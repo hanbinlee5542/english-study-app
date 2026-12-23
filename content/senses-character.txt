@@ -8,3 +8,18 @@ mad|3|감정/취미|형용사|푹 빠진/열광하는|특정한 운동을 아주
 fake|2|쇼핑|형용사|가짜의/위조된/가짜인/모조의|진짜처럼 만든 물건|The bag has a fake label.|그 가방에는 가짜 상표가 붙어 있어요.
 fake|3|쇼핑/취미|명사|가짜/모조품/위조품|진품이 아닌 것이 밝혀진 그림|The painting turned out to be a fake.|그 그림은 가짜로 드러났어요.
 fake|3|감정/일상|동사|가장하다/꾸며 내다/인 척하다/꾸미다|실제로 느끼지 않은 감정을 드러낼 때|I tried to fake a smile.|억지로 웃어 보이려고 했어요.
+sound|1|취미/감정|명사|소리/음향|귀로 듣는 것|I heard the sound of drums.|북소리가 들렸어요.
+sound|2|일상/감정|동사|들리다/~처럼 들리다/~인 것 같다|목소리에서 어떤 인상을 받을 때|You sound tired today.|오늘은 목소리가 피곤하게 들리네요.
+sound|3|일상|동사|울리다/소리를 내다|경보 장치를 작동시킬 때|Please sound the alarm.|경보를 울려 주세요.
+sound|4|직장/건강|형용사|건전한/타당한/튼튼한|근거가 충분하고 믿을 만한 판단|That's sound advice.|그건 타당한 조언이에요.
+question|1|학교/사회|명사|질문/문제/물음|설명을 듣고 나서 궁금한 점을 물을 때|I didn't understand the question. Could you repeat it?|질문을 이해하지 못했어요. 다시 말씀해 주실래요?
+question|3|일상/직장|동사|의문을 제기하다/의심하다/의문을 품다|상대방의 판단이 타당한지 따질 때|I didn't mean to question your judgment.|당신의 판단에 의문을 제기하려던 건 아니었어요.
+question|4|사회|동사|질문하다/심문하다/신문하다|사건의 목격자에게 사실을 물을 때|The police questioned several witnesses.|경찰은 목격자 여러 명에게 질문했어요.
+appear|2|일상/자연|동사|나타나다/등장하다|없던 것이 시야에 들어올 때|A huge ship appeared on the horizon.|수평선에 거대한 배가 나타났어요.
+appear|3|일상/감정|동사|~인 것 같다/~처럼 보이다/보이다|상황을 보고 상대방의 상태를 짐작할 때|She appears to be upset.|그녀는 속이 상한 것 같아요.
+tone|3|감정/일상|명사|어조/말투/목소리|말하는 방식에서 드러나는 감정|I could hear the worry in his tone.|그의 말투에서 걱정이 느껴졌어요.
+tone|3|취미|명사|음색/음/소리|악기에서 나는 독특한 울림|This guitar has a warm tone.|이 기타는 음색이 따뜻해요.
+lack|3|학교/감정|명사|부족/결핍/결여|무언가 필요한 만큼 없을 때|We had to stop for lack of time.|시간이 부족해서 멈춰야 했어요.
+lack|4|직장/감정|동사|부족하다/없다/결여되어 있다|일에 필요한 경험을 갖추지 못했을 때|I lack the experience for this role.|저는 이 역할을 맡기에는 경험이 부족해요.
+attachment|4|직장/기술|명사|첨부 파일/첨부물|이메일과 함께 보낸 문서|The attachment contains the full report.|첨부 파일에 보고서 전체가 들어 있어요.
+attachment|4|감정|명사|애착/정/애정|오랜 시간을 함께한 물건에 느끼는 마음|I have a strong attachment to this house.|저는 이 집에 애착이 많아요.

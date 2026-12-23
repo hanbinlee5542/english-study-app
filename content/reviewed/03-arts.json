@@ -1,0 +1,76 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "art-illustrate",
+      "topic": "취미",
+      "level": 3,
+      "grade": 3,
+      "en": "I illustrate children's books.",
+      "ko": "저는 어린이 책에 삽화를 그려요.",
+      "grammar": "소유 표현",
+      "tip": "children은 이미 복수형이라 소유를 나타낼 때 children's라고 써요.",
+      "alt": [
+        "I draw pictures for children's books."
+      ]
+    },
+    {
+      "id": "art-mystery",
+      "topic": "취미",
+      "level": 3,
+      "grade": 3,
+      "en": "I write mystery novels.",
+      "ko": "저는 추리 소설을 써요.",
+      "grammar": "명사구",
+      "tip": "mystery가 뒤의 novels를 꾸며 어떤 장르인지 알려 줘요.",
+      "alt": [
+        "I write mysteries."
+      ]
+    },
+    {
+      "id": "club-orchestra",
+      "topic": "취미",
+      "level": 3,
+      "grade": 3,
+      "en": "I joined the school orchestra.",
+      "ko": "학교 오케스트라에 들어갔어요.",
+      "grammar": "과거 시제",
+      "tip": "join은 단체 이름을 바로 뒤에 두고 가입한 일을 나타내요.",
+      "alt": [
+        "I joined my school orchestra."
+      ]
+    },
+    {
+      "id": "team-basketball",
+      "topic": "취미",
+      "level": 4,
+      "grade": 3,
+      "en": "Our team won the championship.",
+      "ko": "우리 팀이 선수권 대회에서 우승했어요.",
+      "grammar": "과거 시제",
+      "tip": "win의 과거형 won 뒤에 우승한 대회 이름을 쓰면 돼요."
+    },
+    {
+      "id": "race-swim",
+      "topic": "취미",
+      "level": 3,
+      "grade": 3,
+      "en": "My opponent swims well.",
+      "ko": "제 상대는 수영을 잘해요.",
+      "grammar": "부사",
+      "tip": "동작을 얼마나 잘하는지 말할 때 동사 뒤에 well을 붙여요.",
+      "alt": [
+        "My opponent is a good swimmer.",
+        "My opponent is good at swimming."
+      ]
+    }
+  ]
+}

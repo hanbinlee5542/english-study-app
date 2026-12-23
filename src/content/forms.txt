@@ -1,5 +1,6 @@
 # 원형 뒤에 활용형을 적어요. 뜻에 따라 달라지는 형태는 한글 대표 뜻을 붙여요.
 @verb
+mislead misleads misled misleading
 shine:광을_내다 shines shined shining
 override overrides overrode overridden overriding
 overwrite overwrites overwrote overwritten overwriting
@@ -208,7 +209,7 @@ wolf wolves
 half halves
 wife wives
 shelf shelves
-scarf scarves
+scarf scarves scarfs
 thief thieves
 loaf loaves
 basis bases
@@ -221,6 +222,7 @@ hypothesis hypotheses
 crisis crises
 bacterium bacteria
 @degree
+strong stronger strongest
 safe safer safest
 good better best
 bad worse worst

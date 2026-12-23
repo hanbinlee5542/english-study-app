@@ -398,7 +398,7 @@
 1	일상/사회	명사	news	소식/뉴스	nuz		I have some important news.	중요한 소식이 있어요.
 2	일상/직장/감정	동사	agree	동의하다	əˈɡɹi		I agree with you about the price.	가격에 대해서는 저도 동의해요.	사람의 의견에 동의하면 agree with, 계획을 받아들이면 agree to를 써요.
 2	일상/사회	동사	allow	허락하다/허용하다	əˈlaʊ		The owner allows pets in the apartment.	집주인은 아파트에서 반려동물을 키우는 걸 허락해요.
-2	일상/자연	동사	appear	나타나다/~인 것 같다	əˈpɪɹ		A huge ship appeared on the horizon.	수평선에 거대한 배가 나타났어요.
+2	일상/자연	동사	appear	나타나다/등장하다	əˈpɪɹ	[["2","일상/자연","동사","나타나다/등장하다","없던 것이 시야에 들어올 때","A huge ship appeared on the horizon.","수평선에 거대한 배가 나타났어요.",""],["3","일상/감정","동사","~인 것 같다/~처럼 보이다/보이다","상황을 보고 상대방의 상태를 짐작할 때","She appears to be upset.","그녀는 속이 상한 것 같아요.",""]]
 2	일상	동사	become	~이 되다/되다	bɪˈkʌm		We became friends in high school.	우리는 고등학교 때 친구가 됐어요.	become 뒤에 명사나 형용사를 바로 붙여요.	become popular 인기를 얻다
 2	일상/감정	동사	believe	믿다	bɪˈliv		Do you believe his story?	그 사람 이야기를 믿어요?
 2	일상	동사	break	깨뜨리다/깨다/깨트리다	bɹeɪk	[["2","일상","동사","깨뜨리다/깨다/깨트리다","깨지기 쉬운 물건","Be careful not to break the glass.","유리잔을 깨뜨리지 않게 조심하세요.",""],["2","학교","명사","쉬는 시간/휴식/휴식 시간/휴게 시간","수업 사이에 쉴 때","Let's take a short break.","잠깐 쉬어요.",""],["2","건강","동사","부러뜨리다/부러지다/꺾다","가지와 나무","Try not to break any branches.","나뭇가지를 부러뜨리지 않도록 해요.",""],["2","기술/일상","동사","고장 내다/망가뜨리다/망가트리다","전자 기기","Don't break my phone.","내 휴대폰 망가뜨리지 마세요.",""],["2","일상","동사","고장 나다/망가지다","기계가 멈출 때","Old machines sometimes break.","오래된 기계는 가끔 고장 나요.",""],["3","사회","동사","어기다/위반하다/깨다","규칙을 지키지 않을 때","We mustn't break the rules.","규칙을 어기면 안 돼요.",""]]
@@ -1256,7 +1256,7 @@
 1	취미	명사	film	영화/필름	fɪlm		The actor and actress met while making a film.	그 남자 배우와 여배우는 영화를 찍다가 만났어요.
 1	취미/기술	명사	video	영상/비디오/동영상	ˈvɪdioʊ	[["1","취미/기술","명사","영상/비디오/동영상","수업에서 보는 자료","We watched a short video in class.","수업 시간에 짧은 영상을 봤어요.",""],["1","기술","명사","동영상/영상/비디오","휴대폰으로 촬영한 파일","Can you send me the video?","그 동영상 보내 줄 수 있어요?",""]]
 0	취미/학교/감정/사회	명사	story	이야기/기사	ˈstɔɹi		That's a good story.	좋은 이야기네요.
-1	취미/감정	명사	sound	소리	saʊnd		I heard the sound of drums.	북소리가 들렸어요.
+1	취미/감정	명사	sound	소리/음향	saʊnd	[["1","취미/감정","명사","소리/음향","귀로 듣는 것","I heard the sound of drums.","북소리가 들렸어요.",""],["2","일상/감정","동사","들리다/~처럼 들리다/~인 것 같다","목소리에서 어떤 인상을 받을 때","You sound tired today.","오늘은 목소리가 피곤하게 들리네요.",""],["3","일상","동사","울리다/소리를 내다","경보 장치를 작동시킬 때","Please sound the alarm.","경보를 울려 주세요.",""],["4","직장/건강","형용사","건전한/타당한/튼튼한","근거가 충분하고 믿을 만한 판단","That's sound advice.","그건 타당한 조언이에요.",""]]
 1	취미/사회	명사	concert	공연/콘서트/음악회	ˈkɑnsɚt		Our band's singer was late for the concert.	우리 밴드의 가수가 공연에 늦었어요.
 1	취미	명사	band	밴드/악단	bænd		Our band's singer was late for the concert.	우리 밴드의 가수가 공연에 늦었어요.
 1	취미	명사	guitar	기타	ɡɪˈtɑɹ		I play the guitar and my older sister plays the piano.	저는 기타를 치고 제 누나는 피아노를 쳐요.
@@ -1500,7 +1500,7 @@
 1	학교	명사	homework	숙제	ˈhoʊmˌwɝk		I have math homework tonight.	오늘 밤에 할 수학 숙제가 있어요.	homework는 셀 수 없는 명사예요. 숙제 하나는 a homework assignment라고 해요.
 1	학교	명사	exam	시험	ɪɡˈzæm		Let's study for the science exam.	과학 시험공부를 같이 해요.
 1	학교	명사	test	시험/검사/테스트	tɛst	[["1","학교","명사","시험/검사/테스트","수업에서 치르는 평가","We have a math test tomorrow.","내일 수학 시험이 있어요.",""],["2","기술/직장","동사","시험하다/검사하다/테스트하다/시험해 보다","장비의 작동 확인","Let's test the speakers before the call.","통화 전에 스피커를 테스트해 봐요.",""]]
-1	학교/사회	명사	question	질문/문제	ˈkwɛstʃən		I didn't understand the question. Could you repeat it?	질문을 이해하지 못했어요. 다시 말씀해 주실래요?
+1	학교/사회	명사	question	질문/문제/물음	ˈkwɛstʃən	[["1","학교/사회","명사","질문/문제/물음","설명을 듣고 나서 궁금한 점을 물을 때","I didn't understand the question. Could you repeat it?","질문을 이해하지 못했어요. 다시 말씀해 주실래요?",""],["3","일상/직장","동사","의문을 제기하다/의심하다/의문을 품다","상대방의 판단이 타당한지 따질 때","I didn't mean to question your judgment.","당신의 판단에 의문을 제기하려던 건 아니었어요.",""],["4","사회","동사","질문하다/심문하다/신문하다","사건의 목격자에게 사실을 물을 때","The police questioned several witnesses.","경찰은 목격자 여러 명에게 질문했어요.",""]]
 1	학교	명사	sentence	문장	ˈsɛntəns	[["1","학교","명사","문장","글쓰기의 기본 단위","Read the last sentence aloud.","마지막 문장을 소리 내서 읽으세요.",""],["3","사회","명사","형벌/선고/형량/형","법원의 판결","The judge handed down a short prison sentence.","판사가 짧은 징역형을 선고했어요.",""]]
 1	학교	명사	text	글/본문/텍스트	tɛkst	[["1","학교","명사","글/본문/텍스트","책에서 읽는 내용","Read the text on page ten.","10쪽의 본문을 읽으세요.",""],["1","기술/일상","명사","문자 메시지/문자","휴대폰에 도착한 짧은 소식","I got a text from my sister.","언니한테서 문자가 왔어요.",""],["2","기술/일상","동사","문자를 보내다/문자하다/문자 메시지를 보내다","스마트폰으로 도착을 알리는 행동","Text me when you get home.","집에 도착하면 문자해 줘.",""]]
 1	학교/쇼핑	명사	list	목록/리스트/명단	lɪst	[["1","학교/쇼핑","명사","목록/리스트/명단","항목을 모은 것","Is my name on the list?","명단에 제 이름이 있나요?",""],["2","학교/직장","동사","나열하다/열거하다/목록을 만들다","항목을 하나씩 적기","List the main problems first.","주요 문제를 먼저 나열하세요.",""]]
@@ -2089,7 +2089,7 @@
 4	직장	명사	approval	승인	əˈpɹuvəl
 3	기술	명사	permission	권한/허가/허용	pɚˈmɪʃən	[["3","기술","명사","권한/허가/허용","공유 문서 수정","I don't have permission to edit this file.","저에게는 이 파일을 수정할 권한이 없어요.",""],["4","직장","명사","허가/허락/승인/동의","외출 전에 부모님께","I asked my parents for permission.","부모님께 허락을 구했어요.",""]]
 4	직장	명사	response	응답/반응	ɹɪˈspɑns
-4	직장/기술	명사	attachment	첨부 파일/애착	əˈtætʃmənt
+4	직장/기술	명사	attachment	첨부 파일/첨부물	əˈtætʃmənt	[["4","직장/기술","명사","첨부 파일/첨부물","이메일과 함께 보낸 문서","The attachment contains the full report.","첨부 파일에 보고서 전체가 들어 있어요.",""],["4","감정","명사","애착/정/애정","오랜 시간을 함께한 물건에 느끼는 마음","I have a strong attachment to this house.","저는 이 집에 애착이 많아요.",""]]
 4	직장/기술	명사	instruction	지시/설명/명령	ˌɪnˈstɹʌkʃən
 4	직장	명사	commitment	약속/헌신	kəˈmɪtmənt
 4	직장/감정	명사	expectation	기대	ˌɛkspɛkˈteɪʃən
@@ -5395,3 +5395,256 @@
 4	사회	명사	reconciliation	화해/조정	ˌɹɛkənˌsɪliˈeɪʃən
 4	사회	명사	reconstruction	재건/복원	ˌɹikənˈstɹʌkʃən
 4	사회	명사	reunification	재통일/통일	ɹiˌunəfəˈkeɪʃən
+4	건강	명사	intensity	강도/세기	ɪnˈtɛnsəti
+4	건강	명사	wellness	건강/심신의 건강	ˈwɛlnəs
+4	건강	명사	hydration	수분 공급/수분 보충	haɪˈdɹeɪʃən
+4	건강	명사	perspiration	땀/발한	ˌpɝspɚˈeɪʃən
+4	건강	명사	drowsiness	졸림/졸음	ˈdɹaʊzinəs
+4	건강	명사	alertness	기민함/정신이 또렷함	əˈlɝtnəs
+4	건강	명사	stiffness	뻣뻣함/경직	ˈstɪfnəs
+4	건강	명사	consultation	상담/진료	ˌkɑnsəlˈteɪʃən
+4	감정	명사	unease	불안감/불편한 마음	əˈniz
+4	감정	명사	confusion	혼란	kənˈfjuʒən
+4	감정	명사	reluctance	꺼림/내키지 않음	ɹɪˈlʌktəns
+4	감정	명사	longing	그리움/갈망	ˈlɔŋɪŋ
+4	감정	명사	delight	기쁨	dɪˈlaɪt
+4	감정	명사	temper	성미/기질	ˈtɛmpɚ
+4	감정	명사	shyness	수줍음	ˈʃaɪnəs
+4	감정	명사	hatred	증오	ˈheɪtɹəd
+4	감정	명사	aggression	공격성	əˈɡɹɛʃən
+4	감정	명사	hostility	적대감	hɑˈstɪləti
+4	감정	명사	grief	슬픔/비탄	ɡɹif
+4	감정	명사	disbelief	믿기지 않음/불신	ˌdɪsbɪˈlif
+4	감정	명사	annoyance	짜증/성가심	əˈnɔɪəns
+4	감정	명사	sorrow	슬픔/비애	ˈsɑɹoʊ
+4	감정	명사	impatience	조급함/참을성 없음	ˌɪmˈpeɪʃəns
+4	감정	명사	willingness	기꺼이 하려는 마음/의향	ˈwɪlɪŋnəs
+4	감정	명사	calmness	침착함/평온함	ˈkɑmnəs
+4	감정	명사	fondness	애정/좋아하는 마음	ˈfɑndnəs
+4	감정	형용사	irritated	짜증이 난/신경이 거슬린	ˈɪɹəˌteɪtəd
+4	감정	형용사	upsetting	속상하게 하는	əpˈsɛtɪŋ
+4	감정	형용사	envious	부러워하는/시기하는	ˈɛnviəs
+4	감정	형용사	homesick	향수병에 걸린/집이 그리운	ˈhoʊmˌsɪk
+4	감정	형용사	heartbroken	가슴이 찢어질 듯한/상심한	ˈhɑɹtˌbɹoʊkən
+4	감정	형용사	affectionate	다정한/애정 어린	əˈfɛkʃənət
+4	감정	형용사	discouraged	낙담한/의욕이 꺾인	dɪˈskɝədʒd
+4	감정	형용사	impressed	감명받은	ˌɪmˈpɹɛst
+4	감정	형용사	inspiring	영감을 주는/고무적인	ˌɪnˈspaɪɹɪŋ
+4	감정	형용사	overwhelming	압도적인/감당하기 힘든	ˌoʊvɚˈwɛlmɪŋ
+4	감정	형용사	satisfying	만족스러운	ˈsætɪsˌfaɪɪŋ
+4	감정	형용사	offended	기분이 상한	əˈfɛndəd
+4	감정	형용사	heartwarming	마음이 따뜻해지는	ˈhɑɹˌtwɔɹmɪŋ
+4	감정	형용사	inadequate	부족한/충분하지 않은	ˌɪˈnædəkwət
+4	감정	형용사	hesitant	망설이는/주저하는	ˈhɛzɪtənt
+5	감정	명사	ambivalence	양가감정/상반된 감정	æmˈbɪvələns
+5	감정	명사	apprehension	불안감/걱정	ˌæpɹɪˈhɛnʃən
+5	감정	명사	anticipation	기대감/예상	ænˌtɪsəˈpeɪʃən
+5	감정	명사	irritation	짜증/화	ˌɪɹɪˈteɪʃən
+5	감정	명사	indifference	무관심/냉담함	ˌɪnˈdɪfɚəns
+5	감정	명사	animosity	적의/반감	ˌænəˈmɑsəti
+5	감정	명사	resentment	분개/원망	ɹɪˈzɛntmənt
+5	감정	명사	bitterness	쓰라림/원한	ˈbɪtɚnəs
+5	감정	명사	outrage	격분/분노	ˈaʊˌtɹeɪdʒ
+5	감정	명사	remorse	깊은 후회/자책	ɹɪˈmɔɹs
+5	감정	명사	humiliation	굴욕/모욕감	hjuˌmɪliˈeɪʃən
+5	감정	명사	despair	절망	dɪˈspɛɹ
+5	감정	명사	devotion	헌신/전념	dɪˈvoʊʃən
+5	감정	명사	obsession	집착/강박 관념	əbˈsɛʃən
+5	감정	명사	adoration	흠모/열렬한 애정	ˌædɚˈeɪʃən
+5	감정	명사	aversion	혐오감/반감	əˈvɝʒən
+5	감정	명사	reassurance	안심시키는 말/안도감	ˌɹiəˈʃʊɹəns
+5	감정	명사	intimacy	친밀감/친밀함	ˈɪntəməsi
+5	감정	명사	solitude	고독/혼자 있는 시간	ˈsɑləˌtud
+5	감정	명사	alienation	소외감/소외	ˌeɪliəˈneɪʃən
+5	감정	명사	hesitation	망설임/주저	ˌhɛzəˈteɪʃən
+5	감정	명사	uncertainty	불확실성/확신이 없음	ənˈsɝtənti
+5	감정	명사	nostalgia	향수/옛 시절에 대한 그리움	nɔˈstældʒə
+5	감정	명사	sentiment	정서/감정	ˈsɛntəmənt
+5	감정	명사	melancholy	우울감/쓸쓸함	ˈmɛlənˌkɑli
+5	감정	명사	misery	불행/비참함	ˈmɪzɚi
+5	감정	명사	indignation	분개/의분	ˌɪndɪɡˈneɪʃən
+5	감정	명사	dissatisfaction	불만/불만족	ˌdɪsætɪsˈfækʃən
+5	감정	명사	temptation	유혹	tɛmˈteɪʃən
+5	감정	명사	skepticism	회의적인 태도/의구심	ˈskɛptɪˌsɪzəm
+5	감정	명사	desperation	절박함/자포자기	ˌdɛspɚˈeɪʃən
+5	감정	명사	disapproval	못마땅함/반대	dɪsəˈpɹuvəl
+5	감정	명사	dismay	당혹감/실망	dɪˈsmeɪ
+5	감정	명사	awe	경외감/경탄	ɑ
+5	감정	명사	affinity	친밀감/호감	əˈfɪnəti
+5	감정	명사	apathy	무관심/무감각	ˈæpəθi
+5	감정	명사	dread	두려움/공포	dɹɛd
+5	감정	명사	uneasiness	불안감/불편함	ˌʌˈnizinəs
+5	감정	명사	emptiness	공허함	ˈɛmptinəs
+5	감정	명사	contentment	만족감/흡족함	kənˈtɛntmənt
+5	감정	명사	belonging	소속감	bɪˈlɔŋɪŋ
+5	감정	명사	yearning	갈망/그리움	ˈjɝnɪŋ
+5	감정	명사	self-doubt	자기 의심/자신에 대한 의구심	ˌsɛlfˈdaʊt
+5	감정	형용사	ambivalent	상반된 감정을 가진/마음이 갈리는	æmˈbɪvələnt
+5	감정	형용사	irritable	짜증을 잘 내는	ˈɪɹətəbəl
+5	감정	형용사	nostalgic	향수를 느끼는/옛 시절이 그리운	nɔˈstældʒɪk
+5	감정	형용사	compassionate	인정 많은/연민을 느끼는	kəmˈpæʃənət
+5	감정	형용사	defensive	방어적인	dɪˈfɛnsɪv
+5	감정	형용사	defiant	반항적인/저항하는	dɪˈfaɪənt
+5	감정	형용사	dismissive	대수롭지 않게 여기는/무시하는	dɪˈsmɪsɪv
+5	감정	형용사	insensitive	무신경한/둔감한	ˌɪnˈsɛnsətɪv
+5	감정	형용사	indignant	분개한	ˌɪnˈdɪɡnənt
+5	감정	형용사	sentimental	감상적인/정에 약한	ˌsɛntəˈmɛntəl
+5	감정	형용사	devastated	큰 충격을 받은/망연자실한	ˈdɛvəˌsteɪtɪd
+5	감정	형용사	haunted	불안한 기억에 시달리는	ˈhɔntɪd
+5	감정	형용사	overjoyed	매우 기쁜	ˌoʊvɚˈdʒɔɪd
+5	감정	형용사	disheartened	낙담한/기운이 빠진	dɪsˈhɑɹtənd
+5	감정	형용사	disillusioned	환멸을 느낀	ˌdɪsɪˈluʒənd
+5	감정	형용사	humiliated	굴욕감을 느끼는	hjuˈmɪliˌeɪtɪd
+5	감정	형용사	enraged	격분한	ɛnˈɹeɪdʒd
+5	감정	형용사	astonishing	놀라운	əˈstɑnɪʃɪŋ
+5	감정	형용사	striking	눈에 띄는/인상적인	ˈstɹaɪkɪŋ
+5	감정	형용사	alarming	불안하게 하는/걱정스러운	əˈlɑɹmɪŋ
+5	감정	형용사	endearing	사랑스러운/정이 가는	ɛnˈdiɹɪŋ
+5	감정	형용사	intimidating	주눅 들게 하는/위압적인	ˌɪnˈtɪmɪˌdeɪtɪŋ
+5	감정	형용사	self-conscious	남의 시선을 의식하는/자의식이 강한	ˌsɛlfˈkɑnʃəs
+5	감정	형용사	self-critical	자기 비판적인	ˌsɛlfˈkɹɪtɪkəl
+5	감정	형용사	self-confident	자신감 있는	ˌsɛlfˈkɑnfədənt
+5	감정	형용사	self-centered	자기중심적인	ˈsɛlfˈsɛntɚd
+5	감정	형용사	selfless	사심 없는/이타적인	ˈsɛlfləs
+5	감정	형용사	indecisive	결정을 잘 못하는/우유부단한	ˌɪndɪˈsaɪsɪv
+5	감정	형용사	regretful	후회하는	ɹɪˈɡɹɛtfəl
+5	감정	형용사	frank	솔직한/숨김없는	fɹæŋk
+5	감정	형용사	outraged	격분한	ˈaʊˌtɹeɪdʒd
+5	감정	형용사	reassuring	안심이 되는	ˌɹiəˈʃʊɹɪŋ
+5	감정	형용사	unreasonable	불합리한/무리한	ənˈɹiznəbəl
+5	감정	형용사	uneventful	별일 없는/평온한	ˌʌniˈvɛntfəl
+5	감정	형용사	exhilarating	신나는/짜릿하게 하는	ɪɡˈzɪlɚˌeɪtɪŋ
+5	감정	형용사	calming	마음을 진정시키는	ˈkɑmɪŋ
+5	감정	형용사	wary	조심하는/경계하는	ˈwɛɹi
+5	감정	형용사	witty	재치 있는	ˈwɪti
+5	감정	형용사	elated	의기양양한/매우 기뻐하는	ɪˈleɪtəd
+3	감정	부사	deeply	깊이/매우	ˈdipli
+3	감정	부사	surprisingly	놀랍게도/의외로	sɚˈpɹaɪzɪŋli
+3	감정	부사	calmly	차분하게/침착하게	ˈkɑmli
+3	감정	부사	politely	공손하게/정중하게	pəˈlaɪtli
+3	감정	부사	honestly	솔직히/정직하게	ˈɑnəstli
+3	감정	부사	silently	조용히/말없이	ˈsaɪləntli
+3	감정	부사	angrily	화를 내며	ˈæŋɡɹəli
+3	감정	부사	nervously	긴장한 채로/초조하게	ˈnɝvəsli
+3	감정	부사	gently	부드럽게/살며시	ˈdʒɛntli
+3	감정	부사	kindly	친절하게	ˈkaɪndli
+3	감정	부사	proudly	자랑스럽게	ˈpɹaʊdli
+3	감정	부사	anxiously	초조하게/걱정스럽게	ˈæŋkʃəsli
+3	감정	부사	patiently	참을성 있게/차분히	ˈpeɪʃəntli
+3	감정	부사	cheerfully	쾌활하게/기분 좋게	ˈtʃɪɹfəli
+3	감정	부사	eagerly	간절히/열심히	ˈiɡɚli
+3	감정	부사	closely	주의 깊게	ˈkloʊsli
+3	감정	부사	openly	솔직하게/공개적으로	ˈoʊpənli
+3	감정	부사	softly	부드럽게/나지막이	ˈsɔftli
+3	감정	부사	sincerely	진심으로/진정으로	sɪnˈsɪɹli
+3	학교/감정	명사	lack	부족/결핍/결여	læk	[["3","학교/감정","명사","부족/결핍/결여","무언가 필요한 만큼 없을 때","We had to stop for lack of time.","시간이 부족해서 멈춰야 했어요.",""],["4","직장/감정","동사","부족하다/없다/결여되어 있다","일에 필요한 경험을 갖추지 못했을 때","I lack the experience for this role.","저는 이 역할을 맡기에는 경험이 부족해요.",""]]
+3	학교	명사	suggestion	제안/의견	səˈdʒɛstʃən
+3	감정/일상	명사	tone	어조/말투/목소리	toʊn	[["3","감정/일상","명사","어조/말투/목소리","말하는 방식에서 드러나는 감정","I could hear the worry in his tone.","그의 말투에서 걱정이 느껴졌어요.",""],["3","취미","명사","음색/음/소리","악기에서 나는 독특한 울림","This guitar has a warm tone.","이 기타는 음색이 따뜻해요.",""]]
+3	감정	형용사	acceptable	받아들일 수 있는/괜찮은	ækˈsɛptəbəl
+3	감정	형용사	mixed	복잡한/뒤섞인	mɪkst
+3	감정	형용사	stressful	스트레스가 많은	ˈstɹɛsfəl
+3	감정	형용사	cheery	명랑한/발랄한	ˈtʃɪɹi
+3	감정	형용사	unsure	확신이 없는	ənˈʃʊɹ
+4	감정	동사	unsettle	불안하게 하다/동요시키다	ənˈsɛtəl
+4	감정	동사	displease	불쾌하게 하다	dɪˈspliz
+4	감정	동사	perceive	인식하다/알아차리다	pɚˈsiv
+4	감정	동사	confront	직면하다/맞서다	kənˈfɹʌnt
+4	감정	동사	disrespect	무시하다/존중하지 않다	ˌdɪsɹɪˈspɛkt
+4	감정	동사	abandon	버리다	əˈbændən
+4	감정	동사	sympathize	공감하다/동정하다	ˈsɪmpəˌθaɪz
+4	감정	동사	grieve	슬퍼하다/애도하다	ɡɹiv
+4	감정	부사	intensely	강렬하게/몹시	ˌɪnˈtɛnsli
+4	감정	부사	emotionally	감정적으로/정서적으로	ɪˈmoʊʃnəli
+4	감정	부사	physically	신체적으로/육체적으로	ˈfɪzɪkəli
+4	감정	부사	mentally	정신적으로	ˈmɛntəli
+4	감정	부사	positively	긍정적으로	ˈpɑzətɪvli
+4	감정	부사	negatively	부정적으로	ˈnɛɡətɪvli
+4	감정	부사	frankly	솔직히 말해서/터놓고	ˈfɹæŋkli
+4	감정	부사	absolutely	전적으로/정말	ˌæbsəˈlutli
+4	감정	부사	terribly	몹시/끔찍하게	ˈtɛɹəbli
+4	감정	부사	highly	대단히/매우	ˈhaɪli
+4	감정	부사	personally	개인적으로/직접	ˈpɝsənəli
+4	감정	부사	visibly	눈에 띄게/눈에 보이게	ˈvɪzəbli
+4	감정	부사	hopefully	바라건대/잘되면	ˈhoʊpfəli
+4	감정	부사	regrettably	유감스럽게도	ɹɪˈɡɹɛtəbli
+4	감정	부사	unexpectedly	뜻밖에/예상 밖으로	ˌʌnɪkˈspɛktɪdli
+4	감정	부사	remarkably	놀라울 정도로/두드러지게	ɹɪˈmɑɹkəbli
+4	감정	부사	oddly	이상하게도/특이하게	ˈɑdli
+4	감정	부사	extremely	극도로	ɛkˈstɹimli
+4	감정	부사	desperately	절박하게/간절히	ˈdɛspɚətli
+4	감정	부사	strongly	강하게	ˈstɹɔŋli
+4	감정	부사	deliberately	일부러/의도적으로	dɪˈlɪbɚətli
+4	감정	부사	barely	간신히/거의 못	ˈbɛɹli
+4	감정	부사	slightly	약간/조금	ˈslaɪtli
+4	감정	부사	somewhat	다소/어느 정도	ˈsʌmˈwʌt
+4	감정	부사	roughly	대략/거칠게	ˈɹʌfli
+4	감정	부사	uncomfortably	불편하게/거북하게	ənˈkʌmfɚtəbli
+4	감정	부사	bitterly	몹시/쓰라리게	ˈbɪtɚli
+4	감정	부사	gladly	기꺼이	ˈɡlædli
+4	감정	부사	respectfully	정중하게/공손하게	ɹɪˈspɛktfəli
+4	감정	부사	confidently	자신 있게	ˈkɑnfədəntli
+4	감정	부사	unfairly	부당하게	ənˈfɛɹli
+4	감정	부사	unwillingly	마지못해	ənˈwɪlɪŋli
+4	감정	부사	similarly	비슷하게/마찬가지로	ˈsɪməlɚli
+5	감정	동사	humiliate	창피를 주다/굴욕감을 주다	hjuˈmɪliˌeɪt
+5	감정	동사	enrage	몹시 화나게 하다	ɛnˈɹeɪdʒ
+5	감정	동사	devastate	큰 충격을 주다/황폐하게 하다	ˈdɛvəˌsteɪt
+5	감정	동사	dishearten	낙담시키다	dɪsˈhɑɹtən
+5	감정	동사	disillusion	환멸을 느끼게 하다	ˌdɪsɪˈluʒən
+5	감정	동사	bewilder	어리둥절하게 하다	bɪˈwɪldɚ
+5	감정	동사	resent	분개하다/못마땅하게 여기다	ɹɪˈzɛnt
+5	감정	동사	empathize	공감하다	ˈɛmpəˌθaɪz
+5	감정	동사	overestimate	과대평가하다	ˌoʊvɚˈɛstəˌmeɪt
+5	감정	동사	provoke	자극하다/유발하다	pɹəˈvoʊk
+5	감정	동사	disregard	무시하다/묵살하다	ˌdɪsɹɪˈɡɑɹd
+5	감정	동사	suppress	억누르다/참다	səˈpɹɛs
+5	감정	동사	contemplate	곰곰이 생각하다/숙고하다	ˈkɑntəmˌpleɪt
+5	감정	동사	reconsider	재고하다/다시 생각하다	ˌɹikənˈsɪdɚ
+5	감정	동사	cherish	소중히 여기다	ˈtʃɛɹɪʃ
+5	감정	동사	misjudge	잘못 판단하다	mɪsˈdʒʌdʒ
+5	감정	동사	misinterpret	잘못 해석하다/오해하다	mɪsɪnˈtɝpɹət
+5	감정	동사	mislead	오해하게 하다/잘못 인도하다	mɪˈslid
+5	감정	동사	deceive	속이다/기만하다	dɪˈsiv
+5	감정	동사	manipulate	조종하다/조작하다	məˈnɪpjəˌleɪt
+5	감정	동사	evoke	불러일으키다/떠올리게 하다	ɪˈvoʊk
+5	감정	동사	applaud	박수를 보내다/칭찬하다	əˈplɔd
+5	감정	동사	crave	간절히 원하다/갈망하다	kɹeɪv
+5	감정	동사	soothe	달래다/완화하다	suð
+5	감정	동사	impose	강요하다	ˌɪmˈpoʊz
+5	감정	동사	disguise	감추다/위장하다	dɪsˈɡaɪz
+5	감정	동사	exaggerate	과장하다	ɪɡˈzædʒɚˌeɪt
+5	감정	동사	exhaust	기진맥진하게 하다/다 써 버리다	ɪɡˈzɔst
+5	감정	형용사	dismayed	당혹스러운/실망한	dɪˈsmeɪd
+5	감정	형용사	bittersweet	기쁘면서도 슬픈/달콤쌉싸름한	ˈbɪtɚˌswit
+5	감정	형용사	tactful	요령 있는/사려 깊은	ˈtæktfəl
+5	감정	형용사	overdue	기한이 지난	ˈoʊvɚˈdu
+5	감정	형용사	inclined	마음이 기우는/하는 경향이 있는	ˌɪnˈklaɪnd
+5	감정	형용사	perplexed	난처한/갈피를 못 잡는	pɚˈplɛkst
+5	감정	형용사	withdrawn	내성적인/말이 없어진	wɪθˈdɹɔn
+5	감정	형용사	receptive	잘 받아들이는/수용적인	ɹɪˈsɛptɪv
+5	감정	형용사	vivid	생생한/선명한	ˈvɪvəd
+5	감정	형용사	rewarding	보람 있는	ɹɪˈwɔɹdɪŋ
+5	감정	형용사	touching	감동적인	ˈtʌtʃɪŋ
+5	감정	형용사	stunned	깜짝 놀란/충격을 받은	stʌnd
+6	감정	형용사	unfazed	동요하지 않는/태연한	ənˈfeɪzd
+6	감정	형용사	inconsolable	위로할 수 없을 만큼 슬픈	ˌɪnkənˈsoʊləbəl
+6	감정	형용사	incredulous	믿지 못하는/못 믿겠다는	ˌɪnˈkɹɛdʒələs
+6	감정	형용사	nonchalant	태연한/무심한	ˌnɑnʃəˈlɑnt
+6	감정	형용사	disconcerting	당황스럽게 하는/불안하게 하는	ˌdɪskənˈsɝtɪŋ
+6	감정	형용사	exasperated	몹시 짜증이 난/격분한	ɪɡˈzæspɚˌeɪtɪd
+6	감정	형용사	poignant	가슴을 저미는/애틋한	ˈpɔɪnjənt
+6	감정	형용사	wistful	아쉬워하는/그리워하는	ˈwɪstfəl
+6	감정	형용사	awestruck	경외감에 사로잡힌	ˈɑˌstɹʌk
+6	감정	형용사	despondent	낙담한/의기소침한	dɪˈspɑndənt
+6	감정	형용사	contrite	뉘우치는/깊이 반성하는	kənˈtɹaɪt
+6	감정	형용사	inadvertent	뜻하지 않은/부주의한	ˌɪnədˈvɝtənt
+6	감정	형용사	aloof	냉담한/거리를 두는	əˈluf
+6	감정	형용사	oblivious	알아차리지 못하는/의식하지 못하는	əˈblɪviəs
+6	감정	형용사	grudging	마지못한/인색한	ˈɡɹʌdʒɪŋ
+6	감정	형용사	tenuous	미약한/확실하지 않은	ˈtɛnjəwəs
+6	감정	형용사	palpable	뚜렷이 느껴지는/명백한	ˈpælpəbəl
+6	감정	형용사	visceral	본능적인/직감적인	ˈvɪsɚəl
+6	감정	형용사	reticent	속내를 잘 드러내지 않는/과묵한	ˈɹɛtɪsənt
+6	감정	형용사	unassuming	겸손한/잘난 체하지 않는	ˌʌnəˈsumɪŋ
+6	감정	형용사	unflappable	좀처럼 동요하지 않는	ənˈflæpəbəl
+4	감정	형용사	intense	강렬한/극심한/집중적인	ˌɪnˈtɛns

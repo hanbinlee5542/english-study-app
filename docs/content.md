@@ -13,6 +13,7 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 - 예문에서 학습할 단어나 표현은 실제 형태 그대로 강조한다. 철자 문제에서 같은 자리를 가리고, 목적어가 끼어드는 구동사는 동사와 뒤에 붙는 말 사이의 목적어도 함께 감춘다. `src/content/featured-forms.txt`에 짧은 표현의 활용형을 등록하면 검색과 예문에서 함께 찾을 수 있다. 시제가 다른 활용형은 자동으로 철자 정답에 넣지 않는다.
 - `src/content/forms.txt`와 `content/verb-en.txt`에서 원형과 활용형을 연결한다. 단어 추출과 검색, 문장 해설, 예문 힌트가 이 연결 정보를 공유한다. 철자 힌트는 예문의 표제어와 확인된 활용형을 가리고, 듣기와 발화에서는 답을 드러내는 예문을 숨긴다.
 - `src/content/featured-senses.txt`에는 선별 단어의 추가 용례를, `src/content/relations.txt`에는 뜻별 유의어와 반의어를 둔다. 같은 줄에서 빗금 양쪽은 대조 관계이고, 같은 쪽은 뜻이 가까운 단어다. 다의어는 해당 뜻을 지정한다. 유의어는 객관식에서 오답 보기에 넣지 않으며, 철자 문제의 대체 정답으로 자동 인정하지 않는다.
+- 합성어의 강세를 보완할 때 [Cambridge의 self-doubt](https://dictionary.cambridge.org/pronunciation/english/self-doubt)와 [self-critical](https://dictionary.cambridge.org/us/pronunciation/english/self-critical)의 미국식 발음을 확인했다. [dishearten](https://dictionary.cambridge.org/us/pronunciation/english/dishearten)과 [inconsolable](https://www.ingles.com/pronunciacion/inconsolable)의 발음도 참고했다. 앱에서는 다른 단어와 같은 방식으로 간략히 표기한다.
 - 미국식 발음은 `cmu-pronouncing-dictionary`의 CMUdict 기호를 IPA로 변환하고 `content/pronunciation.txt` 및 뜻별 표기로 보정한다. 강세와 음절 위치는 근사값이다. 원자료 고지와 이용 조건은 [패키지별 고지](../public/licenses/packages.txt)에 포함한다.
 - 빌드에서 `public/data/words.tsv`와 [수량 보고서](../public/data/lexicon.json)를 다시 생성한다. 철자 수, 활용형을 합친 표제어 수, 등급별 수, 발음 누락 수를 구분한다.
 

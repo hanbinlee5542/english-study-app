@@ -1,0 +1,337 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "well-fatigue",
+      "topic": "건강",
+      "level": 3,
+      "grade": 4,
+      "en": "I still feel exhausted.",
+      "ko": "아직도 기운이 다 빠진 것 같아요.",
+      "grammar": "형용사",
+      "tip": "feel 뒤에 상태를 나타내는 exhausted를 붙여요. still은 상태가 계속된다는 뜻이에요.",
+      "alt": [
+        "I'm still exhausted."
+      ]
+    },
+    {
+      "id": "well-stamina",
+      "topic": "건강",
+      "level": 3,
+      "grade": 4,
+      "en": "My stamina has improved.",
+      "ko": "체력이 좋아졌어요.",
+      "grammar": "현재완료",
+      "tip": "과거부터 지금까지 달라진 점을 말해요. stamina는 단수로 보아 has를 써요.",
+      "alt": [
+        "My stamina has gotten better."
+      ]
+    },
+    {
+      "id": "well-pulse",
+      "topic": "건강",
+      "level": 3,
+      "grade": 4,
+      "en": "She checked my pulse.",
+      "ko": "그녀가 제 맥박을 쟀어요.",
+      "grammar": "과거 시제",
+      "tip": "이미 끝난 동작이라 checked를 써요. take someone's pulse로도 표현할 수 있어요.",
+      "alt": [
+        "She took my pulse."
+      ]
+    },
+    {
+      "id": "well-ward",
+      "topic": "건강",
+      "level": 3,
+      "grade": 4,
+      "en": "Where's the children's ward?",
+      "ko": "소아 병동이 어디인가요?",
+      "grammar": "소유 표현",
+      "tip": "children은 불규칙 복수형이에요. 뒤에 's를 붙여 어린이들을 위한 곳임을 나타내요."
+    },
+    {
+      "id": "well-posture",
+      "topic": "건강",
+      "level": 3,
+      "grade": 4,
+      "en": "How's my posture?",
+      "ko": "제 자세가 어때요?",
+      "grammar": "의문문",
+      "tip": "How's는 How is의 줄임말이에요. 여기서 how는 상태에 대한 의견을 물어요.",
+      "alt": [
+        "What do you think of my posture?"
+      ]
+    },
+    {
+      "id": "well-pharmacy",
+      "topic": "건강",
+      "level": 3,
+      "grade": 4,
+      "en": "Is the pharmacist available?",
+      "ko": "약사님과 이야기할 수 있을까요?",
+      "grammar": "의문문",
+      "tip": "be동사를 맨 앞으로 보내 상대방이 지금 시간을 낼 수 있는지 물어요.",
+      "alt": [
+        "Can I speak to the pharmacist?",
+        "May I speak with the pharmacist?"
+      ]
+    },
+    {
+      "id": "well-discomfort",
+      "topic": "건강",
+      "level": 3,
+      "grade": 4,
+      "en": "Do you feel any discomfort?",
+      "ko": "어디 불편한 데가 있나요?",
+      "grammar": "의문문",
+      "tip": "불편한 곳이 있는지 열어 두고 물을 때 any를 써요.",
+      "alt": [
+        "Are you feeling any discomfort?"
+      ]
+    },
+    {
+      "id": "well-anxiety",
+      "topic": "건강",
+      "level": 3,
+      "grade": 4,
+      "en": "We talked about anxiety.",
+      "ko": "우리는 불안감에 대해 이야기했어요.",
+      "grammar": "전치사",
+      "tip": "대화 주제는 talk 뒤에 about을 붙여 이어요.",
+      "alt": [
+        "We discussed anxiety."
+      ]
+    },
+    {
+      "id": "well-rest",
+      "topic": "건강",
+      "level": 4,
+      "grade": 4,
+      "en": "The swelling has gone down.",
+      "ko": "부기가 가라앉았어요.",
+      "grammar": "현재완료",
+      "tip": "go down은 부기 같은 것이 줄어들 때도 써요. go의 과거분사는 gone이에요.",
+      "alt": [
+        "The swelling has decreased."
+      ]
+    },
+    {
+      "id": "well-rehab",
+      "topic": "건강",
+      "level": 4,
+      "grade": 4,
+      "en": "My therapist showed me a new exercise.",
+      "ko": "치료사가 새 운동을 하나 가르쳐 줬어요.",
+      "grammar": "문장 구조",
+      "tip": "show 뒤에 대상인 me와 보여 준 내용인 a new exercise를 차례로 놓아요.",
+      "alt": [
+        "My therapist taught me a new exercise."
+      ]
+    },
+    {
+      "id": "well-habit",
+      "topic": "건강",
+      "level": 4,
+      "grade": 4,
+      "en": "I'm trying to improve my posture.",
+      "ko": "자세를 개선하려고 노력하고 있어요.",
+      "grammar": "부정사",
+      "tip": "try to 뒤에는 해내려고 노력하는 행동을 이어요.",
+      "alt": [
+        "I'm working on improving my posture."
+      ]
+    },
+    {
+      "id": "well-strain",
+      "topic": "건강",
+      "level": 4,
+      "grade": 4,
+      "en": "I felt a strain in my back.",
+      "ko": "등에 무리가 가는 느낌이 들었어요.",
+      "grammar": "전치사",
+      "tip": "어느 부위에 부담이 느껴졌는지 in 뒤에 말해요.",
+      "alt": [
+        "I felt some strain in my back."
+      ]
+    },
+    {
+      "id": "well-record",
+      "topic": "건강",
+      "level": 4,
+      "grade": 4,
+      "en": "She wrote down my medication list.",
+      "ko": "그녀가 제가 복용하는 약 목록을 적었어요.",
+      "grammar": "구동사",
+      "tip": "write down은 잊지 않도록 적어 둔다는 뜻이에요. write의 과거형은 wrote예요.",
+      "alt": [
+        "She wrote my medication list down."
+      ]
+    },
+    {
+      "id": "well-class",
+      "topic": "건강",
+      "level": 4,
+      "grade": 4,
+      "en": "Our nutrition class starts next week.",
+      "ko": "우리 영양학 수업은 다음 주에 시작해요.",
+      "grammar": "현재 시제",
+      "tip": "시간표에 정해진 일정은 앞으로의 일도 현재형으로 말할 수 있어요.",
+      "alt": [
+        "Our nutrition class begins next week."
+      ]
+    },
+    {
+      "id": "well-endurance",
+      "topic": "건강",
+      "level": 4,
+      "grade": 4,
+      "en": "This race tests your endurance.",
+      "ko": "이 경기는 지구력을 시험해요.",
+      "grammar": "현재 시제",
+      "tip": "주어가 단수인 this race이므로 test에 -s를 붙여요.",
+      "alt": [
+        "This race puts your endurance to the test."
+      ]
+    },
+    {
+      "id": "well-track",
+      "topic": "건강",
+      "level": 5,
+      "grade": 4,
+      "en": "I keep a record of my pulse after each run.",
+      "ko": "뛸 때마다 운동을 마치고 맥박을 기록해요.",
+      "grammar": "명사구",
+      "tip": "keep a record of 뒤에는 계속 기록해 두는 대상을 놓아요.",
+      "alt": [
+        "I record my pulse after every run."
+      ]
+    },
+    {
+      "id": "well-week",
+      "topic": "건강",
+      "level": 5,
+      "grade": 4,
+      "en": "My energy level varies from day to day.",
+      "ko": "제 활력은 날마다 달라요.",
+      "grammar": "현재 시제",
+      "tip": "주어의 중심인 level이 단수라서 vary의 y를 ies로 바꿔요.",
+      "alt": [
+        "My energy level changes from day to day."
+      ]
+    },
+    {
+      "id": "well-notes",
+      "topic": "건강",
+      "level": 5,
+      "grade": 4,
+      "en": "I'd like a copy of my test results, please.",
+      "ko": "검사 결과 사본을 한 부 받고 싶어요.",
+      "grammar": "권유와 희망",
+      "tip": "I'd like 뒤에 원하는 물건을 나타내는 명사구를 붙인 정중한 요청이에요.",
+      "alt": [
+        "Could I get a copy of my test results?",
+        "May I have a copy of my test results?"
+      ]
+    },
+    {
+      "id": "well-hour",
+      "topic": "건강",
+      "level": 5,
+      "grade": 4,
+      "en": "The discomfort in my shoulder comes and goes.",
+      "ko": "어깨가 불편했다가 괜찮아졌다가 해요.",
+      "grammar": "병렬 구조",
+      "tip": "comes and goes는 증상이 나타났다가 사라지는 일이 반복된다는 뜻이에요.",
+      "alt": [
+        "The discomfort in my shoulder is on and off."
+      ]
+    },
+    {
+      "id": "well-feeling",
+      "topic": "건강",
+      "level": 5,
+      "grade": 4,
+      "en": "I was surprised by the intensity of the workout.",
+      "ko": "운동 강도가 세서 놀랐어요.",
+      "grammar": "수동태",
+      "tip": "be surprised by 다음에 무엇이 놀라게 했는지 이어요.",
+      "alt": [
+        "I was surprised at how intense the workout was."
+      ]
+    },
+    {
+      "id": "well-recall",
+      "topic": "건강",
+      "level": 6,
+      "grade": 4,
+      "en": "I keep a journal so I can remember when the discomfort started.",
+      "ko": "불편함이 언제 시작됐는지 기억하려고 일지를 써요.",
+      "grammar": "간접의문문",
+      "tip": "remember 뒤에 when과 주어, 동사를 이 순서로 넣어요. 질문의 did는 쓰지 않아요.",
+      "alt": [
+        "I keep a journal to remember when the discomfort began."
+      ]
+    },
+    {
+      "id": "well-energy",
+      "topic": "건강",
+      "level": 6,
+      "grade": 4,
+      "en": "Although my stamina has improved, I still take breaks during practice.",
+      "ko": "체력이 좋아졌지만 연습 중에는 여전히 쉬는 시간을 가져요.",
+      "grammar": "양보절",
+      "tip": "although로 예상과 다른 결과를 소개할 때 주절에 but을 덧붙이지 않아요.",
+      "alt": [
+        "My stamina has improved, but I still take breaks during practice."
+      ]
+    },
+    {
+      "id": "well-cancel",
+      "topic": "건강",
+      "level": 6,
+      "grade": 4,
+      "en": "I canceled my appointment because the swelling had already gone down.",
+      "ko": "이미 부기가 가라앉아서 예약을 취소했어요.",
+      "grammar": "과거완료",
+      "tip": "예약을 취소한 시점보다 부기가 빠진 시점이 먼저라서 had gone down을 써요.",
+      "alt": [
+        "I called off my appointment because the swelling had already gone down."
+      ]
+    },
+    {
+      "id": "well-chat",
+      "topic": "건강",
+      "level": 6,
+      "grade": 4,
+      "en": "The therapist asked how much time I spent sitting each day.",
+      "ko": "치료사가 매일 얼마나 오래 앉아 있는지 물었어요.",
+      "grammar": "간접의문문",
+      "tip": "시간의 양을 묻는 how much time 다음에 I spent를 이어요. spend time 뒤에는 -ing 형태를 써요.",
+      "alt": [
+        "The therapist asked me how long I sat each day."
+      ]
+    },
+    {
+      "id": "well-window",
+      "topic": "건강",
+      "level": 6,
+      "grade": 4,
+      "en": "While I was waiting outside the ward, I called my sister.",
+      "ko": "병동 밖에서 기다리는 동안 여동생에게 전화했어요.",
+      "grammar": "과거진행형",
+      "tip": "기다리던 상황은 was waiting으로, 그때 한 일은 called로 나타내요.",
+      "alt": [
+        "I called my sister while I was waiting outside the ward."
+      ]
+    }
+  ]
+}

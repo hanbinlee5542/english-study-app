@@ -593,3 +593,20 @@ suite|프로그램 모음|office/software @
 suite|모음곡|@ from the ballet
 nonstop|직항의|@ flight/train
 nonstop|쉬지 않고|talk/talked/talking @
+sound|소리|a/the @ of;@ engineer;hear/heard a @
+sound|들리다|@ dismissive/tired/interesting/good/strange/like/great;@ surprisingly frank;how dismissive i @;@ very nervous;that/it @ nice/fun
+sound|울리다|@ the alarm
+sound|건전한|@ advice/judgment
+question|질문|my/the/a/this/that/one/another/your/any/last/first @;answer/ask/asked * @
+question|의문을 제기하다|@ my/your/his/her judgment;@ the decision
+question|질문하다|@ several/the witnesses
+appear|나타나다|@ on the horizon;@ out of
+appear|~인 것 같다|@ to be
+tone|어조|in his/her/your/my @;@ of voice
+tone|음색|guitar has a warm @
+lack|부족|@ of;their @ of
+lack|부족하다|i/we/they @ the;@ experience
+attachment|첨부 파일|open/opening/opened the @;email @;@ contains
+attachment|애착|strong/emotional @ to
+illustrate|삽화를 그리다|@ children's books;@ the book
+mistake|착각하다|@ her/his silence for

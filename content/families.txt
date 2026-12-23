@@ -38,14 +38,14 @@ amaze amazed amazing
 annoy annoyed annoying
 embarrass embarrassed embarrassing
 determine determined
-satisfy satisfied
+satisfy satisfied satisfying
 frustrate frustrated frustrating
 stress stressed
 freeze frozen freezing
 qualify qualified
 disable disabled
 depress depressed
-overwhelm overwhelmed
+overwhelm overwhelmed overwhelming
 relate related
 thank thanks
 swim swimming
@@ -98,7 +98,7 @@ close closed
 thrill thrilled
 puzzle puzzled
 distress distressed
-astonish astonished
+astonish astonished astonishing
 experience experienced
 shop shopping
 garden gardening
@@ -106,7 +106,7 @@ fund funding
 guide guided
 furnish furnished
 demand demanding
-settle unsettled
+unsettle unsettled
 ice iced
 detail detailed
 sport sporting
@@ -164,3 +164,29 @@ integrate integrated
 constrain constrained
 distribute distributed
 retire retired
+alarm alarming
+belong belonging
+calm calming
+discourage discouraged
+impress impressed
+inspire inspiring
+intimidate intimidating
+irritate irritated
+offend offended
+outrage outraged
+reassure reassuring
+strike striking
+upset upsetting
+bewilder bewildered
+delight delighted
+devastate devastated
+dishearten disheartened
+disillusion disillusioned
+dismay dismayed
+enrage enraged
+exhaust exhausted
+humiliate humiliated
+mix mixed
+reward rewarding
+touch touching
+withdraw withdrawn

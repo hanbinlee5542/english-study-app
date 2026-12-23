@@ -1,0 +1,47 @@
+# 학습 문장의 감정·태도·갈등을 설명하는 어휘
+@4 건강 명사
+intensity 강도/세기;wellness 건강/심신의 건강;hydration 수분 공급/수분 보충;perspiration 땀/발한;drowsiness 졸림/졸음;alertness 기민함/정신이 또렷함;stiffness 뻣뻣함/경직;consultation 상담/진료
+@4 감정 명사
+unease 불안감/불편한 마음;confusion 혼란;reluctance 꺼림/내키지 않음;longing 그리움/갈망;delight 기쁨;temper 성미/기질;shyness 수줍음;hatred 증오;aggression 공격성;hostility 적대감
+grief 슬픔/비탄;disbelief 믿기지 않음/불신;annoyance 짜증/성가심;sorrow 슬픔/비애;impatience 조급함/참을성 없음;willingness 기꺼이 하려는 마음/의향;calmness 침착함/평온함;fondness 애정/좋아하는 마음
+@4 감정 형용사
+irritated 짜증이 난/신경이 거슬린;upsetting 속상하게 하는;envious 부러워하는/시기하는;homesick 향수병에 걸린/집이 그리운;heartbroken 가슴이 찢어질 듯한/상심한;affectionate 다정한/애정 어린;discouraged 낙담한/의욕이 꺾인;impressed 감명받은;inspiring 영감을 주는/고무적인;overwhelming 압도적인/감당하기 힘든
+satisfying 만족스러운;offended 기분이 상한;heartwarming 마음이 따뜻해지는;inadequate 부족한/충분하지 않은;hesitant 망설이는/주저하는
+@5 감정 명사
+ambivalence 양가감정/상반된 감정;apprehension 불안감/걱정;anticipation 기대감/예상;irritation 짜증/화;indifference 무관심/냉담함;animosity 적의/반감;resentment 분개/원망;bitterness 쓰라림/원한;outrage 격분/분노;remorse 깊은 후회/자책
+humiliation 굴욕/모욕감;despair 절망;devotion 헌신/전념;obsession 집착/강박 관념;adoration 흠모/열렬한 애정;aversion 혐오감/반감;reassurance 안심시키는 말/안도감;intimacy 친밀감/친밀함;solitude 고독/혼자 있는 시간;alienation 소외감/소외
+hesitation 망설임/주저;uncertainty 불확실성/확신이 없음;nostalgia 향수/옛 시절에 대한 그리움;sentiment 정서/감정;melancholy 우울감/쓸쓸함;misery 불행/비참함;indignation 분개/의분;dissatisfaction 불만/불만족;temptation 유혹;skepticism 회의적인 태도/의구심
+desperation 절박함/자포자기;disapproval 못마땅함/반대;dismay 당혹감/실망;awe 경외감/경탄;affinity 친밀감/호감;apathy 무관심/무감각;dread 두려움/공포;uneasiness 불안감/불편함;emptiness 공허함;contentment 만족감/흡족함
+belonging 소속감;yearning 갈망/그리움;self-doubt 자기 의심/자신에 대한 의구심
+@5 감정 형용사
+ambivalent 상반된 감정을 가진/마음이 갈리는;irritable 짜증을 잘 내는;nostalgic 향수를 느끼는/옛 시절이 그리운;compassionate 인정 많은/연민을 느끼는;defensive 방어적인;defiant 반항적인/저항하는;dismissive 대수롭지 않게 여기는/무시하는;insensitive 무신경한/둔감한;indignant 분개한;sentimental 감상적인/정에 약한
+devastated 큰 충격을 받은/망연자실한;haunted 불안한 기억에 시달리는;overjoyed 매우 기쁜;disheartened 낙담한/기운이 빠진;disillusioned 환멸을 느낀;humiliated 굴욕감을 느끼는;enraged 격분한;astonishing 놀라운;striking 눈에 띄는/인상적인;alarming 불안하게 하는/걱정스러운
+endearing 사랑스러운/정이 가는;intimidating 주눅 들게 하는/위압적인;self-conscious 남의 시선을 의식하는/자의식이 강한;self-critical 자기 비판적인;self-confident 자신감 있는;self-centered 자기중심적인;selfless 사심 없는/이타적인;indecisive 결정을 잘 못하는/우유부단한;regretful 후회하는;frank 솔직한/숨김없는
+outraged 격분한;reassuring 안심이 되는;unreasonable 불합리한/무리한;uneventful 별일 없는/평온한;exhilarating 신나는/짜릿하게 하는;calming 마음을 진정시키는;wary 조심하는/경계하는;witty 재치 있는;elated 의기양양한/매우 기뻐하는
+@3 감정 부사
+deeply 깊이/매우;surprisingly 놀랍게도/의외로;calmly 차분하게/침착하게;politely 공손하게/정중하게;honestly 솔직히/정직하게;silently 조용히/말없이;angrily 화를 내며;nervously 긴장한 채로/초조하게;gently 부드럽게/살며시;kindly 친절하게
+proudly 자랑스럽게;anxiously 초조하게/걱정스럽게;patiently 참을성 있게/차분히;cheerfully 쾌활하게/기분 좋게;eagerly 간절히/열심히;closely 주의 깊게;openly 솔직하게/공개적으로;softly 부드럽게/나지막이;sincerely 진심으로/진정으로
+@3 학교 명사
+lack 부족/결핍;suggestion 제안/의견;tone 어조/말투
+@3 감정 형용사
+acceptable 받아들일 수 있는/괜찮은;mixed 복잡한/뒤섞인;stressful 스트레스가 많은;cheery 명랑한/발랄한;unsure 확신이 없는
+@4 감정 동사
+unsettle 불안하게 하다/동요시키다;displease 불쾌하게 하다;perceive 인식하다/알아차리다;confront 직면하다/맞서다;disrespect 무시하다/존중하지 않다;abandon 버리다;sympathize 공감하다/동정하다;grieve 슬퍼하다/애도하다
+@4 감정 부사
+intensely 강렬하게/몹시;emotionally 감정적으로/정서적으로;physically 신체적으로/육체적으로;mentally 정신적으로;positively 긍정적으로;negatively 부정적으로;frankly 솔직히 말해서/터놓고;absolutely 전적으로/정말;terribly 몹시/끔찍하게;highly 대단히/매우
+personally 개인적으로/직접;visibly 눈에 띄게/눈에 보이게;hopefully 바라건대/잘되면;regrettably 유감스럽게도;unexpectedly 뜻밖에/예상 밖으로;remarkably 놀라울 정도로/두드러지게;oddly 이상하게도/특이하게;extremely 극도로;desperately 절박하게/간절히;strongly 강하게
+deliberately 일부러/의도적으로;barely 간신히/거의 못;slightly 약간/조금;somewhat 다소/어느 정도;roughly 대략/거칠게;uncomfortably 불편하게/거북하게;bitterly 몹시/쓰라리게;gladly 기꺼이;respectfully 정중하게/공손하게;confidently 자신 있게
+unfairly 부당하게;unwillingly 마지못해;similarly 비슷하게/마찬가지로
+@5 감정 동사
+humiliate 창피를 주다/굴욕감을 주다;enrage 몹시 화나게 하다;devastate 큰 충격을 주다/황폐하게 하다;dishearten 낙담시키다;disillusion 환멸을 느끼게 하다;bewilder 어리둥절하게 하다;resent 분개하다/못마땅하게 여기다;empathize 공감하다;overestimate 과대평가하다;provoke 자극하다/유발하다
+disregard 무시하다/묵살하다;suppress 억누르다/참다;contemplate 곰곰이 생각하다/숙고하다;reconsider 재고하다/다시 생각하다;cherish 소중히 여기다;misjudge 잘못 판단하다;misinterpret 잘못 해석하다/오해하다;mislead 오해하게 하다/잘못 인도하다;deceive 속이다/기만하다;manipulate 조종하다/조작하다
+evoke 불러일으키다/떠올리게 하다;applaud 박수를 보내다/칭찬하다;crave 간절히 원하다/갈망하다;soothe 달래다/완화하다;impose 강요하다;disguise 감추다/위장하다;exaggerate 과장하다;exhaust 기진맥진하게 하다/다 써 버리다
+@5 감정 형용사
+dismayed 당혹스러운/실망한;bittersweet 기쁘면서도 슬픈/달콤쌉싸름한;tactful 요령 있는/사려 깊은;overdue 기한이 지난;inclined 마음이 기우는/하는 경향이 있는;perplexed 난처한/갈피를 못 잡는;withdrawn 내성적인/말이 없어진;receptive 잘 받아들이는/수용적인;vivid 생생한/선명한;rewarding 보람 있는
+touching 감동적인;stunned 깜짝 놀란/충격을 받은
+@6 감정 형용사
+unfazed 동요하지 않는/태연한;inconsolable 위로할 수 없을 만큼 슬픈;incredulous 믿지 못하는/못 믿겠다는;nonchalant 태연한/무심한;disconcerting 당황스럽게 하는/불안하게 하는;exasperated 몹시 짜증이 난/격분한;poignant 가슴을 저미는/애틋한;wistful 아쉬워하는/그리워하는;awestruck 경외감에 사로잡힌;despondent 낙담한/의기소침한
+contrite 뉘우치는/깊이 반성하는;inadvertent 뜻하지 않은/부주의한;aloof 냉담한/거리를 두는;oblivious 알아차리지 못하는/의식하지 못하는;grudging 마지못한/인색한;tenuous 미약한/확실하지 않은;palpable 뚜렷이 느껴지는/명백한;visceral 본능적인/직감적인;reticent 속내를 잘 드러내지 않는/과묵한;unassuming 겸손한/잘난 체하지 않는
+unflappable 좀처럼 동요하지 않는
+@4 감정 형용사
+intense 강렬한/극심한/집중적인

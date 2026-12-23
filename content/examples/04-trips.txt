@@ -31,7 +31,7 @@ tennis golf|We played tennis on Saturday and golf on Sunday.|토요일에는 테
 volleyball fun|We play volleyball for fun.|우리는 재미로 배구를 해요.
 hobby|What do you do for a hobby?|취미로 무엇을 하세요?
 film actor actress|The actor and actress met while making a film.|그 남자 배우와 여배우는 영화를 찍다가 만났어요.
-sound drum:drums|I heard the sound of drums.|북소리가 들렸어요.
+drum:drums|I heard the sound of drums.|북소리가 들렸어요.
 concert band singer|Our band's singer was late for the concert.|우리 밴드의 가수가 공연에 늦었어요.
 guitar piano|I play the guitar and my older sister plays the piano.|저는 기타를 치고 제 누나는 피아노를 쳐요.
 violin learn:learning|I'm learning to play the violin.|바이올린 연주를 배우고 있어요.

@@ -135,7 +135,7 @@ agree consent / disagree:동의하지_않다
 allow permit:허락하다 / forbid prohibit
 answer:대답하다 reply:답장하다 respond
 ask:묻다 / answer:대답하다
-appear / disappear
+appear:나타나다 / disappear
 succeed / fail:실패하다
 win / lose:지다
 find / lose:잃다

@@ -1,5 +1,6 @@
 import {expect,it} from 'vitest'
 import {readdirSync,readFileSync,writeFileSync,mkdirSync} from 'node:fs'
+import {limits} from '../scripts/drafts'
 import {grammarIndex,grammar,grammarFor,searchGrammar,wordTopics} from '../src/content/grammar'
 import {decodeLessons} from '../src/content/lessons'
 import {baseItems,loadLexicon,loadLessons,spellings} from '../src/content/bank'
@@ -333,9 +334,12 @@ it('C01–02 the coverage report counts trainable public expressions exactly onc
  expect(report.reviewed.sentences).toBe(approved.length)
  expect(report.reviewed.sources.flatMap((row:{items:string[]})=>row.items)).toEqual(approved.map(i=>i.id))
  expect(report.unique.sentences).toBe(report.selected.sentences+report.reviewed.sentences+report.patternPractice.sentences)
- for(const [topic,level,grade] of [['건강',3,0],['음식',3,3]] as const){
+ const bands:[string,number,number[]][]=[['건강',0,[3]],['음식',3,[3]],['취미',3,[3,4,5]],['건강',4,[3,4,5,6]],['감정',5,[3,4,5,6,7]]]
+ for(const [topic,grade,levels] of bands){
+  for(const level of levels){
    const rows=filterItems(pool,{...initialConfig,topic,level,grade,types:['write']})
-   expect(rows.length).toBeGreaterThanOrEqual(10)
+   expect(rows.length,topic+' '+level+' '+grade).toBeGreaterThanOrEqual(10)
+  }
  }
  for(const [topic,value] of Object.entries(report.byTopic)){
   const values=pool.filter(i=>i.topic===topic)
@@ -736,4 +740,29 @@ it('F03, F04, C04 finds alternate word boundaries before deduplication without j
  const links=wordLinks({id:'user-sample',en:example,ko:'',topic:'일상',level:4,grade:1})
  expect(links.find(l=>l.token==='light bulbs')?.item.en).toBe('lightbulb')
  expect(links.some(l=>l.token==='light'||l.token==='bulbs')).toBe(false)
+})
+it('C02 reviews word counts, boundaries and dictionary lookup for every added question and alternative',()=>{
+ const missing=new Map<string,string>()
+ for(const item of baseItems.filter(i=>i.id.startsWith('lesson:'))){
+  const [min,max]=limits[item.level]
+  const size=item.en.split(/ +/).length
+  expect(size,item.id).toBeGreaterThanOrEqual(min)
+  expect(size,item.id).toBeLessThanOrEqual(max)
+  expect(grammarIndex.has(item.grammar!),item.id).toBe(true)
+  if(item.level>=7){
+   expect(item.chunks!.length,item.id).toBeGreaterThanOrEqual(3)
+   expect(item.literal,item.id).toBe(item.chunks!.map(([,ko])=>ko).join(' / '))
+  }
+  for(const line of [item.en,...(item.alt??[])]){
+   const tokens=tokensOf(line).map(t=>t.toLowerCase())
+   const notes=new Set(notation(line).flatMap(note=>note.short.toLowerCase().split(' ')))
+   for(let n=0;n<tokens.length;n++){
+    const phrase=expressionAt(tokens,n)
+    if(phrase){n+=phrase.parts.length-1;continue}
+    const term=tokens[n]
+    if(term&&!notes.has(term)&&!formCandidates(term).length)missing.set(term,item.id)
+   }
+  }
+ }
+ expect([...missing]).toEqual([])
 })

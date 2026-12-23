@@ -5,34 +5,34 @@
   "usage": "이 앱의 공용 연습 자료",
   "review": "원본 선정 및 자동 형식 검사",
   "phonetics": "CMUdict + Dayling",
-  "spellings": 5430,
-  "headwords": 5234,
-  "basic": 3963,
+  "spellings": 5683,
+  "headwords": 5458,
+  "basic": 3990,
   "byGrade": [
     247,
     860,
     1455,
-    1401,
-    814,
-    367,
-    90
+    1428,
+    887,
+    470,
+    111
   ],
   "contextual": {
-    "words": 596,
-    "meanings": 1480
+    "words": 602,
+    "meanings": 1495
   },
   "missingPhonetics": 0,
   "examples": {
-    "spellings": 2464,
-    "pairs": 2763,
+    "spellings": 2467,
+    "pairs": 2775,
     "missingByGrade": [
       0,
       0,
       356,
-      1349,
-      806,
-      368,
-      87
+      1374,
+      888,
+      490,
+      108
     ]
   }
 }

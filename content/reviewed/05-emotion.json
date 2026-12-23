@@ -1,0 +1,323 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "emotion-tone",
+      "topic": "감정",
+      "level": 3,
+      "grade": 5,
+      "en": "She sounded dismissive.",
+      "ko": "그녀의 말투는 대수롭지 않게 여기는 듯했어요.",
+      "grammar": "형용사",
+      "tip": "sound 뒤에는 듣는 사람에게 어떤 인상을 주었는지 나타내는 형용사가 와요.",
+      "alt": [
+        "Her tone sounded dismissive."
+      ]
+    },
+    {
+      "id": "emotion-ambivalence",
+      "topic": "감정",
+      "level": 3,
+      "grade": 5,
+      "en": "I'm still ambivalent.",
+      "ko": "여전히 마음이 반반이에요.",
+      "grammar": "부사",
+      "tip": "서로 다른 두 감정이 함께 있다는 뜻이에요. 상태가 이어진다는 still을 be동사 뒤에 놓아요.",
+      "alt": [
+        "I still have mixed feelings."
+      ]
+    },
+    {
+      "id": "emotion-hurt",
+      "topic": "감정",
+      "level": 3,
+      "grade": 5,
+      "en": "His indifference hurt.",
+      "ko": "그의 무관심에 상처받았어요.",
+      "grammar": "과거 시제",
+      "tip": "상처를 준 원인을 주어로 두었어요. hurt는 원형과 과거형이 같아요.",
+      "alt": [
+        "His indifference hurt me."
+      ]
+    },
+    {
+      "id": "emotion-lift",
+      "topic": "감정",
+      "level": 3,
+      "grade": 5,
+      "en": "I felt elated.",
+      "ko": "정말 날아갈 듯이 기뻤어요.",
+      "grammar": "형용사",
+      "tip": "felt 뒤의 elated는 큰 기쁨을 느낀 사람의 상태를 나타내요.",
+      "alt": [
+        "I was elated."
+      ]
+    },
+    {
+      "id": "emotion-wait",
+      "topic": "감정",
+      "level": 3,
+      "grade": 5,
+      "en": "My hesitation was obvious.",
+      "ko": "제가 망설이는 게 티 났어요.",
+      "grammar": "주어와 동사",
+      "tip": "hesitation을 주어로 두고 어떤 상태였는지 be동사와 형용사로 나타냈어요.",
+      "alt": [
+        "It was obvious that I was hesitating."
+      ]
+    },
+    {
+      "id": "emotion-hope",
+      "topic": "감정",
+      "level": 3,
+      "grade": 5,
+      "en": "I needed some reassurance.",
+      "ko": "안심할 수 있는 말이 좀 필요했어요.",
+      "grammar": "셀 수 없는 명사",
+      "tip": "상대방의 안심시키는 말이나 행동을 통틀어 가리킬 때 some과 함께 써요.",
+      "alt": [
+        "I needed a little reassurance."
+      ]
+    },
+    {
+      "id": "emotion-anger",
+      "topic": "감정",
+      "level": 3,
+      "grade": 5,
+      "en": "Her resentment grew.",
+      "ko": "그녀의 원망은 커졌어요.",
+      "grammar": "과거 시제",
+      "tip": "grow의 과거형 grew를 써서 감정의 크기가 달라진 것을 표현해요.",
+      "alt": [
+        "Her resentment grew stronger."
+      ]
+    },
+    {
+      "id": "emotion-careful",
+      "topic": "감정",
+      "level": 4,
+      "grade": 5,
+      "en": "I'm wary of making promises.",
+      "ko": "약속하는 게 조심스러워요.",
+      "grammar": "동명사",
+      "tip": "경계하는 대상을 be wary of 뒤에 놓아요. 전치사 뒤에서 동작은 -ing 형태로 써요.",
+      "alt": [
+        "I'm cautious about making promises."
+      ]
+    },
+    {
+      "id": "emotion-trust",
+      "topic": "감정",
+      "level": 4,
+      "grade": 5,
+      "en": "Your calm voice was reassuring.",
+      "ko": "차분한 목소리를 들으니 안심이 됐어요.",
+      "grammar": "형용사",
+      "tip": "안심하게 만드는 대상에는 reassuring, 안심한 사람에게는 reassured를 써요.",
+      "alt": [
+        "Your calm voice reassured me."
+      ]
+    },
+    {
+      "id": "emotion-song",
+      "topic": "감정",
+      "level": 4,
+      "grade": 5,
+      "en": "That song makes me nostalgic.",
+      "ko": "그 노래를 들으면 옛날이 그리워요.",
+      "grammar": "문장 구조",
+      "tip": "make 다음에 감정을 느끼는 사람과 그 사람의 상태를 나타내는 형용사를 이어요.",
+      "alt": [
+        "That song makes me feel nostalgic."
+      ]
+    },
+    {
+      "id": "emotion-sad",
+      "topic": "감정",
+      "level": 4,
+      "grade": 5,
+      "en": "I mistook her silence for indifference.",
+      "ko": "그녀의 침묵을 무관심으로 오해했어요.",
+      "grammar": "전치사",
+      "tip": "mistake A for B는 A를 B로 잘못 생각한다는 뜻이에요. 과거형은 mistook이에요.",
+      "alt": [
+        "I thought her silence meant she didn't care."
+      ]
+    },
+    {
+      "id": "emotion-doubt",
+      "topic": "감정",
+      "level": 4,
+      "grade": 5,
+      "en": "My self-doubt held me back.",
+      "ko": "스스로에 대한 의심 때문에 주저했어요.",
+      "grammar": "구동사",
+      "tip": "hold someone back은 누군가가 나아가지 못하게 막는다는 뜻이에요. 대명사 me는 중간에 놓아요.",
+      "alt": [
+        "Self-doubt held me back."
+      ]
+    },
+    {
+      "id": "emotion-apology",
+      "topic": "감정",
+      "level": 4,
+      "grade": 5,
+      "en": "His apology sounded surprisingly frank.",
+      "ko": "그의 사과는 놀랄 만큼 솔직하게 들렸어요.",
+      "grammar": "부사",
+      "tip": "surprisingly가 형용사 frank를 꾸며 얼마나 의외로 느꼈는지 보여 줘요.",
+      "alt": [
+        "His apology sounded remarkably frank."
+      ]
+    },
+    {
+      "id": "emotion-critical",
+      "topic": "감정",
+      "level": 4,
+      "grade": 5,
+      "en": "Please don't be so self-critical.",
+      "ko": "자신에게 너무 비판적이지는 말아 주세요.",
+      "grammar": "명령문",
+      "tip": "상대방에게 어떤 태도를 취하지 말라고 할 때 Don't be 뒤에 형용사를 붙여요.",
+      "alt": [
+        "Don't be so hard on yourself.",
+        "Don't be so self-critical."
+      ]
+    },
+    {
+      "id": "emotion-unease",
+      "topic": "감정",
+      "level": 5,
+      "grade": 5,
+      "en": "I couldn't hide my dismay at the news.",
+      "ko": "그 소식을 듣고 당혹감을 감출 수 없었어요.",
+      "grammar": "전치사",
+      "tip": "dismay 뒤에 at을 붙여 어떤 일이 그 감정을 일으켰는지 설명해요.",
+      "alt": [
+        "I couldn't hide how dismayed I was by the news."
+      ]
+    },
+    {
+      "id": "emotion-feeling",
+      "topic": "감정",
+      "level": 5,
+      "grade": 5,
+      "en": "I have mixed feelings about moving overseas.",
+      "ko": "해외로 이사하는 걸 두고 마음이 복잡해요.",
+      "grammar": "동명사",
+      "tip": "have mixed feelings about 뒤에 동작이 오면 -ing 형태로 써요.",
+      "alt": [
+        "I'm ambivalent about moving abroad."
+      ]
+    },
+    {
+      "id": "emotion-compassion",
+      "topic": "감정",
+      "level": 5,
+      "grade": 5,
+      "en": "I admire her compassion for complete strangers.",
+      "ko": "전혀 모르는 사람에게도 연민을 보이는 그녀가 존경스러워요.",
+      "grammar": "전치사",
+      "tip": "compassion for 뒤에는 연민을 느끼는 대상을 이어요. complete는 strangers를 강조해요.",
+      "alt": [
+        "I admire the compassion she shows to complete strangers."
+      ]
+    },
+    {
+      "id": "emotion-desire",
+      "topic": "감정",
+      "level": 5,
+      "grade": 5,
+      "en": "He spoke about his childhood with surprising bitterness.",
+      "ko": "그는 뜻밖에도 어린 시절을 이야기하며 쓰라린 감정을 드러냈어요.",
+      "grammar": "전치사",
+      "tip": "about 뒤에는 이야기의 주제를, with 뒤에는 이야기하는 동안 드러난 감정을 붙였어요."
+    },
+    {
+      "id": "emotion-disappointment",
+      "topic": "감정",
+      "level": 5,
+      "grade": 5,
+      "en": "I was deeply disappointed by their lack of empathy.",
+      "ko": "그들의 공감 부족에 깊이 실망했어요.",
+      "grammar": "수동태",
+      "tip": "실망한 사람을 주어로 두고 원인을 by 뒤에 이어 설명해요. deeply는 감정의 정도를 강조해요.",
+      "alt": [
+        "Their lack of empathy deeply disappointed me."
+      ]
+    },
+    {
+      "id": "emotion-day",
+      "topic": "감정",
+      "level": 5,
+      "grade": 5,
+      "en": "We spent the afternoon in comfortable silence.",
+      "ko": "우리는 말없이도 편안하게 오후를 보냈어요.",
+      "grammar": "전치사",
+      "tip": "in silence는 말없이 보낸 상황을 나타내요. comfortable을 더해 어색하지 않았다는 뜻을 전해요.",
+      "alt": [
+        "We spent the afternoon together in comfortable silence."
+      ]
+    },
+    {
+      "id": "emotion-guard",
+      "topic": "감정",
+      "level": 6,
+      "grade": 5,
+      "en": "I get defensive whenever someone questions my judgment.",
+      "ko": "누군가 제 판단에 의문을 제기할 때마다 방어적으로 변해요.",
+      "grammar": "시간 부사절",
+      "tip": "whenever는 같은 상황이 반복될 때 써요. get 뒤의 defensive는 달라지는 태도를 나타내요.",
+      "alt": [
+        "Whenever someone questions my judgment, I become defensive."
+      ]
+    },
+    {
+      "id": "emotion-regret",
+      "topic": "감정",
+      "level": 6,
+      "grade": 5,
+      "en": "What I regret most is how dismissive I sounded.",
+      "ko": "가장 후회되는 건 제 말투가 무시하는 듯했다는 거예요.",
+      "grammar": "명사절",
+      "tip": "What I regret most 전체가 주어예요. is 다음에는 어떤 점이 후회되는지 이어요.",
+      "alt": [
+        "I regret how dismissive I sounded more than anything else."
+      ]
+    },
+    {
+      "id": "emotion-welcome",
+      "topic": "감정",
+      "level": 6,
+      "grade": 5,
+      "en": "Although I enjoyed the solitude, I missed our conversations.",
+      "ko": "혼자 있는 시간도 좋았지만 우리가 나누던 대화가 그리웠어요.",
+      "grammar": "양보절",
+      "tip": "두 감정을 함께 보여 주려고 although로 첫 절을 시작했어요. 뒤에 but을 또 넣지 않아요.",
+      "alt": [
+        "I enjoyed the solitude, but I missed our conversations."
+      ]
+    },
+    {
+      "id": "emotion-privacy",
+      "topic": "감정",
+      "level": 6,
+      "grade": 5,
+      "en": "I didn't realize how self-conscious I was until I saw the video.",
+      "ko": "영상을 보고서야 제가 남의 시선을 얼마나 의식했는지 알았어요.",
+      "grammar": "간접의문문",
+      "tip": "how 뒤에 형용사 self-conscious를 놓고 주어와 동사를 차례로 이어요. not until은 깨달은 시점을 강조해요.",
+      "alt": [
+        "It wasn't until I saw the video that I realized how self-conscious I was."
+      ]
+    }
+  ]
+}

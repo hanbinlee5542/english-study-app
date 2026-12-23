@@ -4,7 +4,7 @@ relative:relatives wedding|All my relatives came to the wedding.|제 친척들�
 invitation receive:received|I received an invitation to her birthday party.|저는 그 친구의 생일 파티에 초대를 받았어요.|무엇에 초대했는지는 an invitation to 뒤에 붙여요.
 conversation continue:continued|We continued our conversation over coffee.|우리는 커피를 마시며 이야기를 이어 갔어요.|가벼운 대화를 시작할 때는 start a conversation이라고 해요.
 agree|I agree with you about the price.|가격에 대해서는 저도 동의해요.|사람의 의견에 동의하면 agree with, 계획을 받아들이면 agree to를 써요.
-appear:appeared huge|A huge ship appeared on the horizon.|수평선에 거대한 배가 나타났어요.
+huge|A huge ship appeared on the horizon.|수평선에 거대한 배가 나타났어요.
 become:became|We became friends in high school.|우리는 고등학교 때 친구가 됐어요.|become 뒤에 명사나 형용사를 바로 붙여요.|become popular 인기를 얻다
 believe|Do you believe his story?|그 사람 이야기를 믿어요?
 collect:collects|My uncle collects old coins.|삼촌은 옛날 동전을 모으세요.

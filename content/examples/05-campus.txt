@@ -3,7 +3,7 @@ classroom twenty|There are twenty students in the classroom.|교실에 학생 �
 notebook dictionary between|Your notebook is between the dictionary and the lamp.|네 공책은 사전과 전등 사이에 있어.
 homework math tonight|I have math homework tonight.|오늘 밤에 할 수학 숙제가 있어요.|homework는 셀 수 없는 명사예요. 숙제 하나는 a homework assignment라고 해요.
 study science exam|Let's study for the science exam.|과학 시험공부를 같이 해요.
-question understand repeat|I didn't understand the question. Could you repeat it?|질문을 이해하지 못했어요. 다시 말씀해 주실래요?
+understand repeat|I didn't understand the question. Could you repeat it?|질문을 이해하지 못했어요. 다시 말씀해 주실래요?
 alphabet English teach|I teach kids the English alphabet.|저는 아이들에게 영어 알파벳을 가르쳐요.|teach 뒤에 배우는 사람과 내용을 순서대로 붙일 수 있어요.
 marker ruler|Use a ruler and a black marker.|자와 검은색 마커펜을 사용하세요.
 bookstore library behind|The bookstore is behind the library.|서점은 도서관 뒤에 있어요.

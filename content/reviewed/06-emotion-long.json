@@ -1,0 +1,148 @@
+{
+  "status": "approved",
+  "source": "dayling-ngram-v1",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "emotion-opening",
+      "topic": "감정",
+      "level": 7,
+      "grade": 5,
+      "en": "You can tell me when you feel overwhelmed without worrying about how I might react.",
+      "ko": "너무 벅차게 느껴질 때는 내가 어떻게 반응할지 걱정하지 말고 말해도 돼.",
+      "grammar": "간접의문문",
+      "tip": "about 뒤에서 how I might react가 걱정하는 내용을 나타내요. 질문과 달리 I가 might보다 앞에 와요.",
+      "alt": [
+        "When you feel overwhelmed, you can tell me without worrying about my reaction."
+      ],
+      "chunks": [
+        [
+          "You can tell me when you feel overwhelmed",
+          "벅찬 기분이 들 때 내게 말해도 돼"
+        ],
+        [
+          "without worrying about",
+          "걱정하지 않고"
+        ],
+        [
+          "how I might react.",
+          "내가 어떻게 반응할지"
+        ]
+      ]
+    },
+    {
+      "id": "emotion-journal",
+      "topic": "감정",
+      "level": 7,
+      "grade": 5,
+      "en": "It wasn't until I wrote about the argument in my journal that night that I understood my own resentment.",
+      "ko": "그날 밤 일기에 다툰 일을 적고 나서야 내 마음에 쌓인 원망을 이해할 수 있었어요.",
+      "grammar": "시간 부사절",
+      "tip": "It wasn't until A that B는 A가 일어난 뒤에야 비로소 B를 했다고 시점을 강조해요.",
+      "alt": [
+        "I only understood my own resentment after I wrote about the argument in my journal that night."
+      ],
+      "chunks": [
+        [
+          "It wasn't until I wrote about the argument",
+          "다툰 일에 대해 글을 쓰고 나서야"
+        ],
+        [
+          "in my journal that night",
+          "그날 밤 내 일기에"
+        ],
+        [
+          "that I understood my own resentment.",
+          "비로소 내 원망을 이해했다"
+        ]
+      ]
+    },
+    {
+      "id": "emotion-call",
+      "topic": "감정",
+      "level": 7,
+      "grade": 5,
+      "en": "If you ever feel discouraged, give me a call and I'll make time to listen.",
+      "ko": "혹시라도 낙담할 때는 전화해. 시간을 내서 네 이야기를 들어 줄게.",
+      "grammar": "조건문",
+      "tip": "미래에 일어날 수 있는 일도 if 뒤에서는 현재형 feel을 써요. 명령문 뒤의 and는 이어질 일을 소개해요.",
+      "alt": [
+        "If you ever feel discouraged, call me and I'll make time to listen."
+      ],
+      "chunks": [
+        [
+          "If you ever feel discouraged,",
+          "혹시 낙담하게 되면"
+        ],
+        [
+          "give me a call",
+          "내게 전화해"
+        ],
+        [
+          "and I'll make time to listen.",
+          "그러면 시간을 내서 들어 줄게"
+        ]
+      ]
+    },
+    {
+      "id": "emotion-opposite",
+      "topic": "감정",
+      "level": 7,
+      "grade": 5,
+      "en": "We both felt relieved when the meeting ended, but for entirely different reasons.",
+      "ko": "회의가 끝나자 우리 둘 다 안도했지만 그 이유는 전혀 달랐어요.",
+      "grammar": "생략",
+      "tip": "but 뒤에 we both felt relieved를 되풀이하지 않고 서로 달랐던 이유만 덧붙였어요.",
+      "alt": [
+        "When the meeting ended, we both felt relieved, but for completely different reasons."
+      ],
+      "chunks": [
+        [
+          "We both felt relieved",
+          "우리 둘 다 안도했어요"
+        ],
+        [
+          "when the meeting ended,",
+          "회의가 끝났을 때"
+        ],
+        [
+          "but for entirely different reasons.",
+          "하지만 전혀 다른 이유로"
+        ]
+      ]
+    },
+    {
+      "id": "emotion-contrast",
+      "topic": "감정",
+      "level": 7,
+      "grade": 5,
+      "en": "What surprised me about our conversation was how easily we spoke about things we had both been afraid to mention.",
+      "ko": "대화를 하면서 놀랐던 건 우리 둘 다 꺼내기 두려워했던 이야기를 무척 쉽게 했다는 점이에요.",
+      "grammar": "명사절",
+      "tip": "What surprised me로 시작하는 절이 주어예요. was 뒤에 어떻게 대화했는지 말하면서 놀란 이유를 설명해요.",
+      "alt": [
+        "I was surprised by how easily we talked about things we had both been afraid to mention."
+      ],
+      "chunks": [
+        [
+          "What surprised me about our conversation",
+          "우리 대화에서 나를 놀라게 한 것은"
+        ],
+        [
+          "was how easily we spoke",
+          "우리가 얼마나 쉽게 말했는지였다"
+        ],
+        [
+          "about things we had both been afraid to mention.",
+          "둘 다 언급하기 두려워했던 일들에 대해"
+        ]
+      ]
+    }
+  ]
+}

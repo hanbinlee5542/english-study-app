@@ -12,11 +12,11 @@ const getItem=(type:Task)=>type==='describe'?coffee:['spelling','meaning','choic
 const wrong='I do not like coffee.'
 const voice='I like coffee.'
 
-async function seed(page:Page,type:Task,item=getItem(type)){
+async function seed(page:Page,type:Task,item=getItem(type),lead?:Task){
  const bank=[item,...['사과','문','고양이','소년'].map((ko,i)=>({...item,ko,id:'d'+i,en:'word'+i}))]
  const q=question(item,type,bank)
  if(type==='blank')q.gap=1
- const s=begin('11종 채점',[q])
+ const s=begin('11종 채점',lead?[question(item,lead,bank),q]:[q])
  const profile=setSession(initialProfile(),s)
  await page.addInitScript(()=>{
   const w=window as unknown as {testSpeech:string,testSound:string[],testAborts:number}
@@ -53,7 +53,7 @@ async function seed(page:Page,type:Task,item=getItem(type)){
   })
  },profile)
  await page.goto('/?fixture=1#study/'+s.id)
- await expect(page.locator('.badges')).toContainText(taskLabel(type))
+ await expect(page.locator('.badges')).toContainText(taskLabel(lead??type))
  return s.id
 }
 
@@ -71,8 +71,7 @@ async function guest(page:Page):Promise<Profile>{
  return unpack(null,parts)
 }
 
-async function answer(page:Page,type:Task,correct:boolean){
- const item=getItem(type)
+async function answer(page:Page,type:Task,correct:boolean,item=getItem(type)){
  switch(type){
   case 'choice':
   case 'listen':{
@@ -192,4 +191,66 @@ test('P11 — 320px illustration, alternate description, concepts and feedback a
  const viewport=await area.boundingBox()
  expect(viewport!.y+viewport!.height).toBeLessThan((await button(page,'다음').boundingBox())!.y)
  await page.screenshot({path:'.local/picture-more320.png',fullPage:true})
+})
+test('A03 — review listening only, graduate after two independent sets and reopen on a new error',async({page})=>{
+ await seed(page,'listen',word,'choice')
+ await answer(page,'choice',true,word)
+ await button(page,'다음').click()
+ await answer(page,'listen',false,word)
+ await button(page,'다음').click()
+ await expect(page.locator('.badges')).toContainText('마무리 복습')
+ await answer(page,'listen',true,word)
+ await button(page,'다음').click()
+ await expect(page.locator('.score')).toHaveText('50%')
+ const {buildProgress}=await import('../src/domain/progress')
+ const p=buildProgress((await guest(page)).attempts)
+ const meaning=p.tracks.get(word.id+'|0')!,listening=p.tracks.get(word.id+'|2')!
+ expect(meaning.errors).toHaveLength(0)
+ expect(+listening.card.due).toBeLessThan(+meaning.card.due)
+ expect(p.wrong).toEqual([listening])
+ for(let round=0;round<2;round++){
+  await page.goto('/#review/wrong')
+  const list=page.locator('.entry-main')
+  await expect(list).toHaveCount(1)
+  await expect(list).toContainText('듣기')
+  await page.getByText('내 오답 보기').click()
+  await expect(page.locator('.error-record')).toContainText('정답 · 커피')
+  await expect(page.locator('.error-record')).toContainText('내 답 ·')
+  await button(page,'이 문제 복습').click()
+  await expect(page.locator('.badges')).toContainText('듣고 뜻 고르기')
+  await answer(page,'listen',true,word)
+  await button(page,'다음').click()
+  await expect(page.locator('.score')).toHaveText('100%')
+ }
+ await page.goto('/#review/wrong')
+ await expect(page.getByText('아직 오답이 없어요')).toBeVisible()
+ await button(page,'졸업 기록').click()
+ await expect(page.locator('.entry-main')).toContainText('듣기')
+ await button(page,'이 문제 복습').click()
+ await answer(page,'listen',false,word)
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ await page.goto('/#review/wrong')
+ await expect(page.locator('.entry-main')).toContainText('오답 2회')
+ await button(page,'졸업 기록').click()
+ await expect(page.locator('.entry-main')).toHaveCount(0)
+})
+test('R06 — the wrong-note entry keeps its original cloze prompt and solution',async({page})=>{
+ await page.setViewportSize({width:320,height:710})
+ await seed(page,'blank')
+ await answer(page,'blank',false)
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ await page.goto('/#review/wrong')
+ await page.getByText('내 오답 보기').click()
+ const record=page.locator('.error-record')
+ await expect(record).toContainText('I _____ coffee.')
+ await expect(record).toContainText('정답 · like')
+ await button(page,'표현과 해설 보기').click()
+ await expect(page.getByRole('dialog')).toContainText('I like coffee.')
+ await button(page,'닫기').click()
+ await expect(record).toBeVisible()
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320)
+ await page.screenshot({path:'.local/mistakes-320.png',fullPage:true})
+ await button(page,'이 문제 복습').click()
+ await answer(page,'blank',true)
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
 })

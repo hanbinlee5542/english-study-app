@@ -33,22 +33,31 @@ export function summarize(records:Attempt[]){
 export function masteryOf(entries:Attempt[]){
  if(!entries.length)return 0
  if(entries.slice(-3).filter(a=>a.rating===1).length>=2)return 1
- const last=entries[entries.length-1]
- const run:Attempt[]=[]
- for(let i=entries.length-1;i>=0&&independent(entries[i]);i--){
-   if(entries[i].session!==run.at(-1)?.session)run.push(entries[i])
+ // A short extra review should not undo a spaced milestone during an
+ // unbroken run. Count a set once even when two devices resume it out of order.
+ const run=new Set<string>()
+ let lastTime=0,reached=2
+ for(const entry of entries){
+   if(!independent(entry)){
+    run.clear()
+    reached=2
+   }else if(!run.has(entry.session)){
+    const days=(entry.time-lastTime)/86400000
+    run.add(entry.session)
+    if(run.size>=4&&days>=30)reached=5
+    else if(run.size>=3&&days>=7)reached=Math.max(4,reached)
+    else if(run.size>=2)reached=Math.max(3,reached)
+    lastTime=entry.time
+   }
  }
- if(run.length<2)return 2
- const gap=(last.time-run[1].time)/86400000
- if(run.length>=4&&gap>=30)return 5
- if(run.length>=3&&gap>=7)return 4
- return 3
+ return reached
 }
 export type Track={item:string,skill:number,card:Card,last:Task, attempts:Attempt[],errors:Attempt[],graduated:boolean}
 export type Progress=ReturnType<typeof buildProgress>
 export function buildProgress(records:Profile['attempts']){
  const all=dedupedAttempts(records)
  const history=new Map<string,Attempt[]>(), days=new Set<string>()
+ const improving=new Map<string,string>()
  const tracks=new Map<string,Track>(),byItem=new Map<string,Track[]>()
  for(const a of all){
    days.add(dateKey(a.time))
@@ -67,10 +76,15 @@ export function buildProgress(records:Profile['attempts']){
    track.last=a.type
    track.attempts.push(a)
    track.card=scheduler.next(track.card,a.time,a.rating).card
-   if(a.rating===1)track.errors.push(a)
-   const [previous,latest]=track.attempts.slice(-2)
-   if(a.rating===1)track.graduated=false
-   else if(track.errors.length&&latest&&independent(previous)&&independent(latest)&&previous.session!==latest.session)track.graduated=true
+   if(a.rating===1){
+     track.errors.push(a)
+     track.graduated=false
+   }
+   if(!independent(a))improving.delete(id)
+   else if(track.errors.length&&!track.graduated&&a.session!==track.errors.at(-1)?.session){
+     if(improving.has(id)&&improving.get(id)!==a.session)track.graduated=true
+     else improving.set(id,a.session)
+   }
  }
  const ordered=[...tracks.values()].sort((a,b)=>a.card.due.getTime()-b.card.due.getTime())
  const wrong=ordered.filter(t=>t.errors.length&&!t.graduated)

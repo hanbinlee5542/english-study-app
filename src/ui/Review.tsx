@@ -1,10 +1,11 @@
 import { useState } from 'react'
 import { CalendarCheck2, CheckCircle2, CircleAlert, Filter, Clock3, Play, Search, Star, X, RotateCcw } from 'lucide-react'
 import {useApp} from '../app'
-import {levels,dateKey,taskTypes,taskLabel,skills,type Item} from '../domain/model'
-import {nextLabel,type Track} from '../domain/progress'
+import {levels,dateKey,taskTypes,taskLabel,skills,type Item,type Attempt} from '../domain/model'
+import {nextLabel} from '../domain/progress'
 import {Empty,Listen} from './primitives'
-import {inSense} from '../domain/senses'
+import {correction,reviewRows,sourceQuestion} from '../domain/review'
+import {useable} from '../domain/plan'
 const category=['오늘 복습','오답노트','취약 영역','복습 예정','졸업 기록']
 export function Review(){
  const {progress,items,profile,go,start,time,route,setOverlay,changeMeta}=useApp()
@@ -26,18 +27,13 @@ export function Review(){
  const upcoming=sorted.filter(t=>+t.card.due>time)
  const groups=[due,wrong,weak,upcoming,graduated]
  const hasFilter=date||level||kind||skill||star
- const trackItem=(t:Track)=>inSense(items.get(t.item)!,(tab===1||tab===4?t.errors:t.attempts).at(-1)?.sense)
- function matches(track:Track,item:Item){
-  const log=tab===1||tab===4?track.errors:track.attempts
-  const m=profile.meta[item.id]
-  const search=[item.en,item.ko,m?.memo,...log.map(a=>a.answer)].join(' ').toLowerCase()
-  return search.includes(query.trim().toLowerCase())&&(!level||item.level===+level)&&(!kind||log.some(a=>a.type===kind))&&
-   (!skill||track.skill===+skill)&&(!date||log.some(a=>dateKey(a.time)===date))&&(!star||m?.favorite)
- }
- const rows=groups[tab].filter(t=>matches(t,trackItem(t))).sort((a,b)=>sort==='new'?b.attempts.at(-1)!.time-a.attempts.at(-1)!.time:
-   sort==='errors'?b.errors.length-a.errors.length:+a.card.due-+b.card.due)
+ const rows=reviewRows(groups[tab],profile,items,tab===1||tab===4,{date,kind,level,skill,star,query}).sort((a,b)=>
+   sort==='new'?b.selected.time-a.selected.time:sort==='errors'?b.track.errors.length-a.track.errors.length:+a.track.card.due-+b.track.card.due)
+ const available=rows.filter(r=>useable(r.item,r.selected.type))
  const clear=()=>{setQuery('');setDate('');setLevel('');setKind('');setSkill('');setStar(false);setSort('due')}
- const review=(tracks:Track[])=>start(category[tab],tracks.slice(0,10).map(t=>({item:trackItem(t),type:tab===1?t.errors.at(-1)!.type:t.last})))
+ const review=(entries:typeof rows)=>start(category[tab],entries.slice(0,10).map(({item,selected})=>({
+  item,type:selected.type,gap:selected.type==='blank'?sourceQuestion(profile,selected)?.gap:undefined
+ })))
  return <div className="stack loose">
    <section className="review-info">
     {[CalendarCheck2,CircleAlert,RotateCcw].map((Icon,i)=>
@@ -62,20 +58,20 @@ export function Review(){
      </div>}
     </>}
     {rows.length>0?<><div className="spread wrap"><p className="sub">{rows.length}개 표현 · 영역별 기록</p>
-    <button className="primary" onClick={()=>review(rows)}><Play size={16} fill="currentColor"/>{Math.min(rows.length,10)}문제 복습하기</button></div>
-    <div className="items">{rows.slice(0,max).map(t=>{
-     const item=trackItem(t)
+    <button className="primary" disabled={!available.length} onClick={()=>review(available)}><Play size={16} fill="currentColor"/>{available.length?Math.min(available.length,10)+'문제 복습하기':'뜻을 추가해 주세요'}</button></div>
+    <div className="items">{rows.slice(0,max).map(row=>{
+     const {item,track:t,selected,errors}=row
      const favorite=profile.meta[t.item]?.favorite
      return <div className="entry" key={t.item+t.skill}>
       <div className="spread">
        <button className="entry-main" onClick={()=>setOverlay({type:'detail',item})}><strong lang="en">{item.en}</strong><span>{item.ko}</span>
         <small>{skills[t.skill]} · Lv. {item.level} · 오답 {t.errors.length}회</small></button>
-       <div className="row entry-tools"><Listen phrase={item.en}/><button className="icon" aria-pressed={!!favorite} aria-label="즐겨찾기" onClick={()=>changeMeta(t.item,{favorite:!favorite})}><Star size={20} fill={favorite?'#ffbc46':'none'} color={favorite?'#ecaa34':'currentColor'}/></button>
-       <button className="icon" onClick={()=>review([t])} aria-label="이 문제 복습"><Play size={18}/></button></div>
+       <div className="row entry-tools"><Listen phrase={item.en}/><button className="icon" aria-pressed={!!favorite} aria-label="즐겨찾기" onClick={()=>changeMeta(t.item,{favorite:!favorite,saved:!!profile.meta[t.item]?.saved||!favorite})}><Star size={20} fill={favorite?'#ffbc46':'none'} color={favorite?'#ecaa34':'currentColor'}/></button>
+       <button className="icon" disabled={!useable(item,selected.type)} onClick={()=>review([row])} aria-label="이 문제 복습"><Play size={18}/></button></div>
       </div>
-      <div className="row">
+      <div className="row wrap">
        <small className="row"><Clock3 size={15}/>{nextLabel(t.card.due)}</small>
-       {!!t.errors.length&&<details className="errors"><summary>내 오답 보기</summary>{t.errors.slice().reverse().map(a=><p key={a.id}>{dateKey(a.time)} · {taskLabel(a.type)} · {a.answer||'정답 공개'}{a.sense&&' → '+a.sense}</p>)}</details>}
+       {!!errors.length&&<Mistakes key={selected.id} item={item} errors={errors}/>}
       </div>
      </div>
     })}</div>
@@ -86,4 +82,25 @@ export function Review(){
     </Empty>}
    </section>
  </div>
+}
+function Mistakes({item,errors}:{item:Item,errors:Attempt[]}){
+ const {profile,setOverlay}=useApp()
+ const [open,setOpen]=useState(false)
+ const [max,setMax]=useState(5)
+ return <details className="errors" onToggle={e=>setOpen(e.currentTarget.open)}>
+   <summary>내 오답 보기</summary>
+   {open&&errors.slice(-max).reverse().map(a=>{
+    const {original,answer,sentence}=correction(profile,item,a)
+    return <section className="error-record" key={a.id}>
+      <small>{dateKey(a.time)} · {taskLabel(a.type)}</small>
+      <strong lang="en">{sentence}</strong>
+      <p>{a.result==='revealed'?'정답을 공개했어요':'내 답 · '+(a.answer||'입력 없음')}</p>
+      <div>정답 · {answer||original.en}</div>
+      {original.ko!==answer&&<small>{original.ko}</small>}
+      {original.ko!==item.ko&&item.id.startsWith('user-')&&<small>풀이 당시의 뜻이에요. 새 문제에는 수정한 뜻을 사용해요.</small>}
+      <button type="button" className="accent text-action" onClick={()=>setOverlay({type:'detail',item:original})}>표현과 해설 보기</button>
+    </section>
+   })}
+   {open&&max<errors.length&&<button className="minor" onClick={()=>setMax(max+5)}>이전 오답 더 보기</button>}
+ </details>
 }

@@ -107,3 +107,9 @@ mark{color:var(--strong);background:var(--tint)}
 .preview-more summary{padding:4px 2px;font-weight:520}
 .preview-more label{font-size:.86rem;margin:8px 0}
 @media(max-width:510px){.preview-item{grid-template-columns:22px minmax(0,1fr);gap:6px}.preview-item>input:not([type=checkbox]){grid-column:2}.preview-item>input[type=checkbox]{align-self:start;margin-top:9px}}
+.error-record{display:grid;gap:6px;padding:15px 17px;margin-top:12px;border-radius:14px;background:var(--soft);overflow-wrap:anywhere}
+.error-record strong{font-size:1.04rem}
+.errors .error-record p{margin-top:3px}
+.error-record div{font-weight:620;color:var(--success)}
+.error-record .text-action{justify-self:start}
+.errors .minor{margin-top:10px}

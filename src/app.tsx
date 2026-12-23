@@ -68,7 +68,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
  }
  function start(title:string,rows:StudyPlan['rows'],endless?:Config){
   try{
-   const queue=rows.map(({item,type})=>question(item,type,bank))
+   const queue=rows.map(({item,type,gap})=>question(item,type,bank,0,gap))
    const s=begin(title,queue,endless?'endless':'normal',[],endless?.types,endless?.grade??profile.prefs.assessed??1)
    if(endless)s.criteria=endless
    launch(s)

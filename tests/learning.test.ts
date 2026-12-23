@@ -178,3 +178,59 @@ it('L05 a continuing set keeps the original grade and topic across reload withou
  expect(p.sessions[s.id].pool).toEqual([])
  expect(p.sessions[s.id].finished).toBe(0)
 })
+it('R04 keeps the best spaced milestone throughout consecutive unaided reviews, without double-counting sessions',async()=>{
+ const {masteryOf}=await import('../src/domain/progress')
+ const i=bank[0]
+ const q=question(i,'spelling',bank),s=begin('run',[q])
+ const sample=Object.values(submit(setSession(initialProfile(),{...s,draft:i.en}),s.id,q.id,i).attempts)[0]
+ const record=(day:number,session=String(day),hint=false)=>({...sample,session,time:day*86400000,hint})
+ const a=record(1),b=record(3),c=record(10),d=record(40),e=record(41)
+ expect([[],[a],[a,b],[a,b,c],[a,b,c,d],[a,b,c,d,e]].map(masteryOf)).toEqual([0,2,3,4,5,5])
+ expect(masteryOf([a,b,c,record(11)])).toEqual(4)
+ expect(masteryOf([a,b,record(10,'1')])).toEqual(3)
+ expect(masteryOf([a,b,c,d,record(41,'41',true),record(42)])).toEqual(2)
+ expect(masteryOf([a,b,c,d,{...e,rating:1,result:'wrong'},{...record(42),rating:1,result:'revealed'}])).toBe(1)
+})
+it('R06 a second question in the failed set and hinted answers do not count toward graduation',()=>{
+ const item=bank[0]
+ const q=question(item,'spelling',bank),s=begin('run',[q])
+ const sample=Object.values(submit(setSession(initialProfile(),{...s,draft:item.en}),s.id,q.id,item).attempts)[0]
+ const log:Profile['attempts']={}
+ function attempt(session:string,result:'correct'|'wrong'='correct',hint=false){
+   const id=String(Object.keys(log).length+1)
+   log[id]={...sample,id,qid:id,session,time:+id*1000,hint,result,rating:result==='wrong'?1:hint?2:3}
+   return buildProgress(log).tracks.get(item.id+'|1')!.graduated
+ }
+ expect(attempt('A','wrong')).toBe(false)
+ expect(attempt('A')).toBe(false)
+ expect(attempt('B')).toBe(false)
+ expect(attempt('C','correct',true)).toBe(false)
+ expect(attempt('D')).toBe(false)
+ expect(attempt('E')).toBe(true)
+ expect(attempt('F','wrong')).toBe(false)
+})
+it('R06 matches the date and type on the same answer and keeps the historical meaning after a personal edit',async()=>{
+ const {correction,reviewRows}=await import('../src/domain/review')
+ const {dateKey}=await import('../src/domain/model')
+ const item:Item={id:'user-morning',en:'early morning',ko:'이른 아침',level:2,grade:1,topic:'내 자료'}
+ let p=initialProfile()
+ const first=new Date(2026,1,1,12).getTime()
+ const second=first+86400000
+ for(const type of ['listen','dictate'] as const){
+   const q=question(item,type,[item,...bank.map(b=>({...b,level:2}))]),s=begin('review',[q])
+   p=submit(setSession(p,{...s,draft:type==='listen'?'오전 늦게':'early evening'}),s.id,q.id,item,false,type==='listen'?first:second)
+ }
+ const now={...item,ko:'이른 아침 시간'}
+ p.meta[item.id]={...emptyMeta(),custom:now,saved:true}
+ const track=buildProgress(p.attempts).wrong
+ const filter={date:dateKey(first),kind:'dictate',query:'',level:'',skill:'',star:false}
+ const search=()=>reviewRows(track,p,new Map([[item.id,now]]),true,filter)
+ expect(search()).toHaveLength(0)
+ filter.kind='listen'
+ filter.query='오전 늦게'
+ const result=search()[0]
+ expect(result.selected.type).toBe('listen')
+ expect(result.errors).toHaveLength(1)
+ expect(correction(p,result.item,result.selected).answer).toBe('이른 아침')
+ expect(result.item.ko).toBe('이른 아침 시간')
+})

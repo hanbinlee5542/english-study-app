@@ -1,5 +1,6 @@
 import {test,expect,type Page} from '@playwright/test'
-import {initialProfile,emptyMeta} from '../src/domain/model'
+import {readFile} from 'node:fs/promises'
+import {initialProfile,emptyMeta,type Profile} from '../src/domain/model'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
 const user={id:'00000000-0000-4000-8000-000000000001',email:'sample@dayling-test.invalid',app_metadata:{provider:'email'},user_metadata:{},aud:'authenticated'}
 const session={access_token:'test-token',refresh_token:'test-refresh',expires_in:3600,expires_at:Math.floor(Date.now()/1000)+3600,token_type:'bearer',user}
@@ -482,4 +483,81 @@ test('D01, D02 — a delayed refresh opens an isolated guest and returns when th
  await expect(page.getByText(/로그인 확인이 늦어져/)).toHaveCount(0)
  await page.getByRole('link',{name:'단어장'}).click()
  await expect(page.locator('.entry-main')).toHaveCount(1)
+})
+
+test('A05 — two offline answers to the same question reconnect in reverse order and round-trip without double counting',async({page,browser})=>{
+ test.setTimeout(60000)
+ const phone=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true})
+ const install=mockCloud()
+ const goHome=async(p:Page)=>p.getByRole('link',{name:'홈',exact:true}).click()
+ const synced=async(p:Page)=>expect(p.getByText(/미전송 0건/)).toBeVisible({timeout:10000})
+ const leave=async(p:Page)=>{
+  await button(p,'학습 나가기').click()
+  await button(p,'저장하고 나가기').click()
+  await expect(button(p,'이어서 학습하기')).toBeVisible()
+  await button(p,'설정').click()
+ }
+ const backup=async(p:Page):Promise<Profile>=>{
+  const f=p.waitForEvent('download')
+  await p.getByRole('button',{name:/전체 기록 백업/}).click()
+  return JSON.parse(await readFile(await (await f).path(),'utf8'))
+ }
+ const pull=async(p:Page)=>{
+  const response=p.waitForResponse(r=>r.url().endsWith('/dayling_exchange')&&r.request().method()==='POST')
+  await button(p,'지금 동기화').click()
+  await response
+  await synced(p)
+ }
+ try{
+  await install(page)
+  await page.goto('/')
+  await signin(page)
+  await synced(page)
+  await goHome(page)
+  await button(page,'학습 시작하기').click()
+  await expect(page.locator('.choices button')).toHaveCount(4)
+  await leave(page)
+  await synced(page)
+  await install(phone)
+  await phone.goto('/')
+  await signin(phone)
+  await synced(phone)
+  for(const p of [page,phone]){
+   await goHome(p)
+   await button(p,'이어서 학습하기').click()
+   await expect(p.locator('.choices button')).toHaveCount(4)
+   await p.context().setOffline(true)
+   await expect.poll(()=>p.evaluate(()=>navigator.onLine)).toBe(false)
+  }
+  expect(await phone.locator('.choices button').allTextContents()).toEqual(await page.locator('.choices button').allTextContents())
+  for(const [i,p] of [page,phone].entries()){
+   await p.locator('.choices button').nth(i).click()
+   await button(p,'확인').click()
+   await expect(p.locator('.result-label')).toBeVisible()
+   await leave(p)
+   await expect(p.getByText(/오프라인 ·/)).toBeVisible()
+  }
+  const first=Object.values((await backup(page)).attempts)[0]
+  const second=Object.values((await backup(phone)).attempts)[0]
+  expect(first.qid).toBe(second.qid)
+  expect(first.time).toBeLessThan(second.time)
+  expect(first.answer).not.toBe(second.answer)
+  for(const p of [phone,page]){
+   await p.context().setOffline(false)
+   await synced(p)
+  }
+  for(const p of [phone,page,phone]){
+   await pull(p)
+   const saved=await backup(p)
+   expect(saved.attempts).toEqual({[first.id]:first,[second.id]:second})
+   expect(Object.values(saved.sessions)).toMatchObject([{submitted:first.id}])
+  }
+  for(const p of [page,phone]){
+   await goHome(p)
+   await expect(p.getByText('1문제',{exact:true})).toBeVisible()
+  }
+ }finally{
+  await page.context().setOffline(false)
+  await phone.close()
+ }
 })

@@ -1,4 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
+import {readFile} from 'node:fs/promises'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
 test('A01, A07 — start immediately, keep a draft offline, finish and return home',async({page})=>{
  const errors:string[]=[]
@@ -236,4 +237,55 @@ test('A08 — a linked phrase wraps alongside its audio button at 200% text on a
  await page.screenshot({path:'.local/picnic320.png'})
  await phrase.locator('.text-action').click()
  await expect(page.getByRole('dialog')).toContainText('피크닉을 하다')
+})
+
+test('A07 — complete a saved lesson, export, reset and recover the exact result without a connection',async({page,context})=>{
+ await page.goto('/#learn')
+ await page.evaluate(()=>navigator.serviceWorker.ready)
+ await page.getByRole('button',{name:/Lv\. 3/}).click()
+ const section=page.locator('section').filter({has:page.getByRole('heading',{name:'문제 유형'})})
+ const write=button(page,'직접 영작')
+ if(await write.getAttribute('aria-pressed')!=='true')await write.click()
+ const selected=await section.getByRole('button',{pressed:true}).allInnerTexts()
+ for(const name of selected.map(s=>s.trim()))if(name!=='직접 영작')await button(page,name).click()
+ await page.getByLabel('주제 직접 입력').fill('I like coffee.')
+ await button(page,'1문제 시작하기').click()
+ await page.getByLabel('내 답').fill('I like cof')
+ await button(page,'학습 나가기').click()
+ await button(page,'저장하고 나가기').click()
+ await expect(button(page,'이어서 학습하기')).toBeVisible()
+ const backup=async()=>{
+  const download=page.waitForEvent('download')
+  await page.getByRole('button',{name:/전체 기록 백업/}).click()
+  return readFile(await (await download).path())
+ }
+ await context.setOffline(true)
+ try{
+  await page.reload()
+  await button(page,'이어서 학습하기').click()
+  await expect(page.getByLabel('내 답')).toHaveValue('I like cof')
+  await page.getByLabel('내 답').fill('I like coffee.')
+  await button(page,'확인').click()
+  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+  await button(page,'다음').click()
+  await expect(page.locator('.score')).toHaveText('100%')
+  await button(page,'홈으로').click()
+  await button(page,'설정').click()
+  const original=await backup()
+  const data=JSON.parse(original.toString('utf8'))
+  expect(Object.keys(data.attempts)).toHaveLength(1)
+  expect(Object.values(data.sessions)).toMatchObject([{finished:expect.any(Number)}])
+  await button(page,'기기 기록 초기화').click()
+  await button(page,'초기화').click()
+  await expect(page.getByText('0문제',{exact:true})).toBeVisible()
+  await button(page,'설정').click()
+  await page.getByLabel('백업 파일').setInputFiles({name:'offline.json',mimeType:'application/json',buffer:original})
+  await button(page,'복원하기').click()
+  await expect(page.getByText('1문제',{exact:true})).toBeVisible()
+  await page.reload()
+  await button(page,'설정').click()
+  const restored=JSON.parse((await backup()).toString('utf8'))
+  expect(restored.attempts).toEqual(data.attempts)
+  expect(restored.sessions).toEqual(data.sessions)
+ }finally{await context.setOffline(false)}
 })

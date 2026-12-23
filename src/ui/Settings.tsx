@@ -196,7 +196,7 @@ function DataSettings(){
     <a href="./licenses/pretendard.txt" target="_blank" rel="noreferrer">Pretendard 이용 조건</a>
     <a href="./licenses/packages.txt" target="_blank" rel="noreferrer">오픈소스 및 글꼴 라이선스</a>
    </details>
-   {(pending||reset)&&<Dialog title={reset?'기기 기록을 지울까요?':cloud.account?'백업을 계정에 합칠까요?':'백업을 복원할까요?'} close={()=>{if(!busy){setPending(null);setReset(false)}}}>
+   {(pending||reset)&&<Dialog busy={busy} title={reset?'기기 기록을 지울까요?':cloud.account?'백업을 계정에 합칠까요?':'백업을 복원할까요?'} close={()=>{if(!busy){setPending(null);setReset(false)}}}>
     <div className="stack">
      {pending&&<strong>풀이 기록 {Object.keys(pending.attempts).length}개 · 저장한 표현 {Object.values(pending.meta).filter(m=>m.saved).length}개</strong>}
      {pending&&!cloud.account&&<Toggle label="현재 학습 기록과 합치기" checked={merge} onChange={setMerge}/>}

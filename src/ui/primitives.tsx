@@ -4,7 +4,7 @@ import type { Item } from '../domain/model'
 import { isSavedSense } from '../domain/senses'
 import { useApp } from '../app'
 import { say, silence } from '../voice'
-export function Dialog({title,children,close,wide=false,pinned=false,navigation}:{title:string,children:ReactNode,close:()=>void,wide?:boolean,pinned?:boolean,navigation?:ReactNode}){
+export function Dialog({title,children,close,busy=false,wide=false,pinned=false,navigation}:{title:string,children:ReactNode,close:()=>void,busy?:boolean,wide?:boolean,pinned?:boolean,navigation?:ReactNode}){
  const ref=useRef<HTMLDialogElement>(null)
  const heading=useId()
  useLayoutEffect(()=>{
@@ -16,9 +16,9 @@ export function Dialog({title,children,close,wide=false,pinned=false,navigation}
     if(from instanceof HTMLElement&&from.isConnected)from.focus({preventScroll:true})
   }
  },[])
- return <dialog ref={ref} aria-labelledby={heading} className={(wide?'wide':'')+(pinned?' pinned':'')} onCancel={e=>{e.preventDefault();e.stopPropagation();close()}} onClick={e=>{if(e.target===ref.current)close()}}>
+ return <dialog ref={ref} aria-busy={busy||undefined} aria-labelledby={heading} className={(wide?'wide':'')+(pinned?' pinned':'')} onCancel={e=>{e.preventDefault();e.stopPropagation();if(!busy)close()}} onClick={e=>{if(!busy&&e.target===ref.current)close()}}>
   <div className="dialog-inside">
-   <header className="spread"><h2 id={heading} className={navigation?'visually-hidden':undefined}>{title}</h2>{navigation}<button type="button" className="icon" onClick={close} aria-label="닫기"><X/></button></header>
+   <header className="spread"><h2 id={heading} className={navigation?'visually-hidden':undefined}>{title}</h2>{navigation}<button type="button" className="icon" onClick={close} disabled={busy} aria-label="닫기"><X/></button></header>
    {children}
   </div>
  </dialog>

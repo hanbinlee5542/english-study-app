@@ -127,11 +127,14 @@ class PageBoundary extends Component<{children:ReactNode},{failed:boolean}>{
  render(){return this.state.failed?<PageRecovery/>:this.props.children}
 }
 function App(){
- const {route,message,overlay,saveError,profile,go,retrySave,flush,temporary}=useApp()
+ const {route,message,overlay,saveError,profile,go,retrySave,flush,temporary,cloud}=useApp()
  useEffect(()=>{document.title=titles[route.page]+' · Dayling'},[route.page])
  const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards key="cards"/>,player:<Cards key="player"/>}
  const content=pagesMap[route.page]
  return <>
+ {cloud.recovery.status==='checking'&&<div className="warning" role="status">로그인 확인이 늦어져 게스트로 열었어요. 지금 공부한 기록은 게스트에 따로 저장돼요.</div>}
+ {cloud.recovery.status==='ready'&&<div className="warning" role="status">로그인을 확인했어요. 지금 학습은 게스트로 이어갈 수 있어요. <button disabled={saveError} onClick={cloud.recovery.resume}>계정으로 돌아가기</button></div>}
+ {cloud.recovery.status==='expired'&&<div className="warning" role="status">다시 로그인하면 계정 기록을 볼 수 있어요. <button onClick={()=>go('settings','account')}>계정 설정</button></div>}
  {!!missingContent.length&&<div className="warning" role="status">{missingContent.join(', ')} 자료{skipped?' 없이 시작했어요.':'를 받지 못했어요.'} 다시 시도하면 저장 후 새로고침해요. <button disabled={temporary||saveError} onClick={()=>void flush().then(()=>location.reload()).catch(()=>{})}>다시 시도</button></div>}
  {route.page!=='settings'&&!saveError&&!!Object.keys(profile.conflicts).length&&<div className="warning" role="status">서로 다르게 편집한 기록을 보관했어요. <button onClick={()=>go('settings','account')}>사본 비교</button></div>}
  {saveError&&<div className="warning" role="alert">기기에 저장하지 못했어요. 나가기 전에 저장 공간을 확보하거나 백업해 주세요. <button onClick={()=>void retrySave().catch(()=>{})}>다시 저장</button> <button onClick={()=>downloadFile(JSON.stringify(profile),'dayling.json')}>기록 백업</button></div>}

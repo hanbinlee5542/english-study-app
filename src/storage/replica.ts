@@ -76,7 +76,7 @@ export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:bool
    }
    if(pending.current){
      if(latest.current===saved.current.profile){
-      discardPending()
+      discardPending(user)
       pending.current=false
      }else retainPending(user,saved.current,latest.current)
    }

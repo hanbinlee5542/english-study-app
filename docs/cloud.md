@@ -16,6 +16,12 @@
 - 숫자 코드를 원하면 Authentication의 메일 양식에서 **Confirm sign up**과 **Magic link or OTP** 두 본문에 `{{ .Token }}`을 넣는다. 앱이 코드 입력도 받는다. [Supabase 비밀번호 없는 이메일 로그인](https://supabase.com/docs/guides/auth/auth-email-passwordless)
 - [기본 발송 서비스](https://supabase.com/docs/guides/auth/auth-smtp)는 조직 팀원 주소만 허용하고 발송 횟수도 제한한다. 지인에게 로그인 기능을 제공하려면 별도 발송 수단을 설정하고 무료 한도를 확인한다. 로그인 목적으로 지인에게 프로젝트 관리 권한을 부여하지 않는다. 게스트와 파일 공유는 이메일이 없어도 쓸 수 있다.
 
+## 접속이 느릴 때
+
+- [저장된 세션 확인](https://supabase.com/docs/reference/javascript/auth-getsession)에 3초 넘게 걸리면 게스트 기록을 먼저 연다. 확인이 끝날 때까지 계정 자료는 표시하지 않는다. 로그인 확인이 끝나면 계정 화면으로 돌아간다. 문제 풀이, 연속 듣기, 열린 편집 창에서는 사용자가 직접 돌아갈 때까지 기다린다.
+- 게스트로 새로 푼 문제는 게스트에 남는다. 첫 로그인에서 명시적으로 합치기를 선택할 때만 계정으로 복사한다. 브라우저 탭에 임시로 보관하는 마지막 답안도 게스트용과 계정용을 구분한다.
+- [현재 기기 로그아웃](https://supabase.com/docs/reference/javascript/auth-signout)은 이 브라우저의 세션을 먼저 닫고 서버에 갱신 권한 해제를 요청한다. 이 기기에서 로그아웃됐지만 서버의 응답을 받지 못했다면 게스트 화면에 알린다. 기기에 저장한 계정 자료는 해당 계정으로 다시 로그인하면 확인할 수 있다.
+
 ## 데이터 처리
 
 - `dayling_private.dayling_documents`에 사용자별 설정, 시도, 진행 중 세트, 단어장 항목, 활동 시간을 나눠 저장한다. 두 테이블은 [행 수준 보안](https://supabase.com/docs/guides/database/postgres/row-level-security)을 적용하며 현재 로그인한 소유자만 자신의 행에 접근한다.

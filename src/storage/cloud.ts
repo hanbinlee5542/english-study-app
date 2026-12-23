@@ -21,7 +21,16 @@ async function client(){
  }
  return instance
 }
-export type Account={id:string,email:string}
+export type Account={id:string,email:string,checking?:boolean}
+const logoutNotice='dayling.logout-notice'
+async function bounded<T>(work:Promise<T>,ms:number){
+ let timer:number|undefined
+ try{
+  return await Promise.race([work,new Promise<undefined>(resolve=>{
+   timer=window.setTimeout(()=>resolve(undefined),ms)
+  })])
+ }finally{clearTimeout(timer)}
+}
 export const localAccount:Account={id:guest,email:''}
 // The initial profile can finish loading before a slow lesson download.
 // Track another tab's sign-in/out without reading the credential itself.
@@ -53,10 +62,22 @@ export async function currentUser(){
    }catch{loginWarning='로그인 링크를 확인하지 못했어요. 이 브라우저에서 새 메일을 요청해 주세요.'}
   }else loginWarning='링크가 만료됐거나 다른 브라우저에서 열렸어요. 메일을 요청한 브라우저에서 열어 주세요.'
  }
+ try{
+  if(sessionStorage.getItem(logoutNotice)==='unconfirmed'){
+   loginWarning='이 기기에서 로그아웃했어요. 서버의 로그아웃 처리는 확인하지 못했어요.'
+   sessionStorage.removeItem(logoutNotice)
+  }
+ }catch{/* A notice must not prevent guest access. */}
  if(!localStorage.getItem(authKey))return localAccount
- const supabase=await client()
- const {data:{session}}=await supabase.auth.getSession()
- return session?{id:session.user.id,email:session.user.email??''}:localAccount
+ // A refresh may have to wait for the network. Only the SDK can select
+ // the account. Keep a separate guest profile usable during that wait.
+ const lookup=client().then(api=>api.auth.getSession())
+ const result=await bounded(lookup,3000).catch(()=>undefined)
+ const session=result?.data.session
+ if(session)return {id:session.user.id,email:session.user.email??''}
+ if(localStorage.getItem(authKey))return {...localAccount,checking:true}
+ if(result?.error)loginWarning='로그인을 확인하지 못했어요. 다시 로그인해 주세요.'
+ return localAccount
 }
 export async function requestCode(email:string){
  const api=await client()
@@ -77,31 +98,103 @@ export async function signIn(email:string,token:string){
  }catch(error){transitioning=false;throw error}
 }
 function goToAccount(){
- sessionStorage.removeItem('playlist')
- sessionStorage.removeItem('last-playing')
+ try{
+  sessionStorage.removeItem('playlist')
+  sessionStorage.removeItem('last-playing')
+ }catch{/* The session transition still has to finish. */}
  location.hash='settings/account'
  location.reload()
 }
 async function logout(id:string,erase=false){
  const api=await client()
  if(erase){
-   const {error}=await api.rpc('dayling_delete_account',{expected_owner:id})
+   const {error}=await api.rpc('dayling_delete_account',{expected_owner:id}).abortSignal(AbortSignal.timeout(20000))
    if(error)throw error
  }
  transitioning=true
- const {error}=await api.auth.signOut({scope:'local'})
- if(error&&!erase){transitioning=false;throw error}
- if(erase)await removeProfile(id)
- goToAccount()
+ try{
+  const result=await bounded(api.auth.signOut({scope:'local'}),6000).catch(()=>undefined)
+  if(!result||result.error){
+   // Local sign-out clears the session before trying server revocation.
+   // A network error must not leave the signed-out profile on screen.
+   if(localStorage.getItem(authKey)&&!erase)throw result?.error??Error('로그아웃을 확인하지 못했어요.')
+   if(!erase)try{sessionStorage.setItem(logoutNotice,'unconfirmed')}catch{/* Optional notice. */}
+  }
+  if(erase)await removeProfile(id)
+  goToAccount()
+ }catch(error){
+  transitioning=false
+  if(!localStorage.getItem(authKey))goToAccount()
+  else throw error
+ }
+}
+function useAccountRecovery(checking:boolean,flush:()=>Promise<void>){
+ const [status,setStatus]=useState<'checking'|'ready'|'expired'|null>(checking?'checking':null)
+ const switching=useRef(false)
+ const resume=useCallback(()=>{
+  if(transitioning||switching.current)return
+  switching.current=true
+  void flush().then(()=>goToAccount()).catch(()=>{
+   switching.current=false
+   setStatus('ready')
+  })
+ },[flush])
+ useEffect(()=>{
+  if(!checking)return
+  let active=true,pending=false
+  let cancel=()=>{}
+  const confirmed=()=>{
+   if(!active||transitioning)return
+   // Never interrupt an exercise, playlist or open editor to switch profiles.
+   if(/^#(study|cards|player)(\/|$)/.test(location.hash)||document.querySelector('dialog[open]')){
+    setStatus('ready')
+   }else resume()
+  }
+  const retry=async()=>{
+   if(!active||pending||!navigator.onLine)return
+   pending=true
+   try{
+    const api=await client()
+    if(!active)return
+    const result=await bounded(api.auth.getSession(),5000)
+    if(result?.data.session)confirmed()
+    else if(active&&!localStorage.getItem(authKey))setStatus('expired')
+   }catch{/* Keep the guest profile while offline. */}
+   finally{pending=false}
+  }
+  void client().then(api=>{
+   if(!active)return
+   const {data}=api.auth.onAuthStateChange((event,session)=>{
+    if(!active)return
+    if(session)confirmed()
+    else if(event==='SIGNED_OUT')setStatus('expired')
+   })
+   cancel=()=>data.subscription.unsubscribe()
+  }).catch(()=>{})
+  const check=()=>void retry()
+  window.addEventListener('online',check)
+  window.addEventListener('focus',check)
+  const timer=setInterval(check,60000)
+  return ()=>{
+   active=false
+   cancel()
+   clearInterval(timer)
+   window.removeEventListener('online',check)
+   window.removeEventListener('focus',check)
+  }
+ },[checking,resume])
+ return {status,resume}
 }
 export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,update:(fn:(p:Profile)=>Profile)=>void,online:boolean,flush:()=>Promise<void>,importRecords:(fn:(p:Profile)=>Profile)=>Promise<void>){
  const account=user.id!==guest
+ const recovery=useAccountRecovery(!!user.checking,flush)
  const [stamp,setStamp]=useState<SyncStamp>()
  const stampRef=useRef<SyncStamp|undefined>(undefined)
  const [mergeCandidate,setCandidate]=useState<Profile|null>(null)
  const [mergeError,setMergeError]=useState(false)
  const [busy,setBusy]=useState(false)
  const [error,setError]=useState(false)
+ const [initialLoad,setInitialLoad]=useState(0)
  const lock=useRef(false)
  const alive=useRef(true)
  const sync=useCallback(async()=>{
@@ -133,11 +226,17 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
   if(!enabled)return
   if(!account){
    const onSignin=(e:StorageEvent)=>{
-     if(e.key===authKey&&e.newValue&&!transitioning)goToAccount()
+     if(e.key===authKey&&e.newValue&&!transitioning&&!user.checking)goToAccount()
    }
    window.addEventListener('storage',onSignin)
    return ()=>window.removeEventListener('storage',onSignin)
   }
+  const onStorage=(event:StorageEvent)=>{
+   // Supabase normally announces sign-out over BroadcastChannel. The browser
+   // storage event still works on devices without that API.
+   if(!transitioning&&(event.key===authKey||event.key===null)&&!event.newValue)goToAccount()
+  }
+  window.addEventListener('storage',onStorage)
   let cancel=()=>{}
   void (async()=>{
    const api=await client()
@@ -160,8 +259,19 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
    setStamp(previous)
    void sync()
   })().catch(()=>setError(true))
-  return ()=>{alive.current=false;cancel()}
- },[account,sync,user.id])
+  return ()=>{
+   alive.current=false
+   cancel()
+   window.removeEventListener('storage',onStorage)
+  }
+ },[account,sync,user.id,user.checking,initialLoad])
+ async function retrySync(){
+  if(!stampRef.current&&account&&error&&!mergeCandidate){
+   // Reload the baseline and consent choice before any upload.
+   setError(false)
+   setInitialLoad(n=>n+1)
+  }else await sync()
+ }
  async function decideMerge(accept:boolean){
    if(!mergeCandidate||lock.current)return
    lock.current=true
@@ -194,6 +304,6 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
   check()
   return ()=>{clearInterval(interval);window.removeEventListener('online',check);window.removeEventListener('focus',check)}
  },[account,online,sync])
- return {account,user,enabled,error,busy,at:stamp?.at||0,pending,sync,mergeCandidate,mergeError,decideMerge,
+ return {account,user,recovery,enabled,error,busy,at:stamp?.at||0,pending,sync:retrySync,mergeCandidate,mergeError,decideMerge,
    logout:(erase=false)=>logout(user.id,erase)}
 }

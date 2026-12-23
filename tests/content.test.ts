@@ -1,5 +1,5 @@
 import {expect,it} from 'vitest'
-import {readdirSync,readFileSync} from 'node:fs'
+import {readdirSync,readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 import {grammarIndex,grammar,grammarFor,searchGrammar,wordTopics} from '../src/content/grammar'
 import {decodeLessons} from '../src/content/lessons'
 import {baseItems,loadLexicon,loadLessons} from '../src/content/bank'
@@ -42,7 +42,7 @@ it('C06 links words by sense and prioritizes matching topics in grammar searches
  const linked=new Set<string>()
  for(const {topic,en,pos,ko} of wordTopics){
   expect(grammarIndex.has(topic),topic).toBe(true)
-  const words=formCandidates(en).filter(i=>i.en.toLowerCase()===en&&i.pos===pos&&(!ko||i.ko===ko))
+  const words=pos==='표현'?baseItems.filter(i=>i.id.startsWith('phrase:')&&i.en.toLowerCase()===en):formCandidates(en).filter(i=>i.en.toLowerCase()===en&&i.pos===pos&&(!ko||i.ko===ko))
   expect(words.length,en+' '+pos+' '+ko).toBeGreaterThan(0)
   for(const item of words){
    const key=item.id+' '+item.ko
@@ -58,6 +58,7 @@ it('C06 links words by sense and prioritizes matching topics in grammar searches
  expect(grammarFor(inSense(can,'~해도 되다'))).toBe('가능성과 허락')
  expect(grammarFor(inSense(can,'캔'))).toBeUndefined()
  expect(grammarFor({...can,id:'personal-word'})).toBeUndefined()
+ expect(searchGrammar('Would you mind')[0][0]).toBe('정중한 부탁')
  expect(searchGrammar('  YOURSELVES ')[0][0]).toBe('재귀대명사')
  expect(searchGrammar('셀수없는명사')[0][0]).toBe('셀 수 없는 명사')
  expect(searchGrammar('I')[0][0]).toBe('인칭대명사')
@@ -463,6 +464,16 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  expect(word('What is the temperature of the water?','temperature')).toEqual(['온도'])
  expect(word('It looks pale blue.','pale')).toEqual(['연한'])
  expect(word('We met by chance.','chance')).toEqual(['우연'])
+ expect(word('Could you show me the way?','Could')).toEqual(['해 주시겠어요'])
+ expect(word('Could you swim when you were six?','Could')).toEqual(['할 수 있었다'])
+ expect(word('Could I use your phone?','Could')).toEqual(['해도 될까요'])
+ expect(word('I should have called you.','should')).toEqual(['했어야 했다'])
+ expect(word('I must have left my wallet at home.','must')).toEqual(['했음이 틀림없다'])
+ expect(word('I must have a ticket.','must')).toEqual([])
+ expect(word('Would you like some tea?','Would you like')).toEqual(['~하시겠어요'])
+ expect(word('Would you please call me?','Would')).toEqual(['해 주시겠어요'])
+ expect(word('Would you mind waiting?','Would you mind')).toEqual(['~해 주시겠어요'])
+ expect(word('We would have helped.','would')).toEqual(['했을 것이다'])
  expect(word('I copied the text.','text')).toEqual(['글'])
  expect(word('Please text me when you arrive.','text')).toEqual(['문자를 보내다'])
  expect(word('A glass of water, please.','glass')).toEqual(['유리잔'])
@@ -516,6 +527,7 @@ it('F04, C02 links conjugated actions to an approved phrase and dictionary sense
 it('F04 leaves uncertain word links open instead of inventing a translation',()=>{
  const missing=new Map<string,number>()
  const unresolved=new Map<string,number>(),problems:string[]=[]
+ const audit=process.env.DAYLING_LINKS==='1' ? new Map<string,string[][]>() : null
  let total=0,open=0
  for(const item of baseItems){
   if(item.level<2)continue
@@ -537,6 +549,11 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
    seen.add(id)
    if(!link.ambiguous)continue
    const term=link.token.toLowerCase()
+   if(audit){
+    const rows=audit.get(term)??[]
+    rows.push([item.pattern??'',item.slot??'',item.en])
+    audit.set(term,rows)
+   }
    unresolved.set(term,(unresolved.get(term)??0)+1)
    open++
   }
@@ -547,6 +564,10 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
   console.log('Word links',total-open,'resolved /',open,'open')
   console.log('Missing '+missing.size+' '+[...missing].sort((a,b)=>b[1]-a[1]).map(([word,n])=>word+'='+n).join(' '))
   console.log([...unresolved].sort((a,b)=>b[1]-a[1]).slice(0,95).map(([word,n])=>word+' '+n).join(' · '))
+ }
+ if(audit){
+  mkdirSync('.local',{recursive:true})
+  writeFileSync('.local/open-choices.json',JSON.stringify(Object.fromEntries(audit)))
  }
  expect([...missing.keys()]).toEqual([])
 },30000)

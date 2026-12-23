@@ -48,5 +48,4 @@ replay|Can you replay the last part?|마지막 부분을 다시 재생해 줄래
 dial|Dial zero for the front desk.|안내 데스크에 연결하려면 0번을 누르세요.
 worse|Today's traffic is worse than yesterday's.|오늘은 어제보다 차가 더 밀려요.
 worst|That was the worst day of our trip.|그날이 우리 여행 중 최악의 하루였어요.
-earlier|I woke up earlier than usual.|평소보다 일찍 일어났어요.
 earliest|Who gets up the earliest in your family?|가족 중 누가 가장 일찍 일어나요?

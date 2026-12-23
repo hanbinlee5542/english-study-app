@@ -301,7 +301,7 @@ cleaner|청소기|vacuum @
 cleaner|세제|glass/window/floor/carpet @
 cleaner|청소부|the/our office @ comes
 form|양식|fill/filling/filled out a/the/this/that @;a/the/this application @;copies of the @;turn in the @;submit the @
-form|형태|a/one/another @ of;in the @ of
+form|형태|a/one/another @ of;@ of payment;in the @ of
 form|형성하다|@ a circle/team/group
 trade|무역|fair/free/international/foreign @;@ between the two countries
 trade|교환하다|@ seats/places
@@ -332,7 +332,7 @@ mask|마스크|surgical @;@ at the hospital/clinic
 mask|가면|fox/animal/halloween/tiger @
 pale|창백한|look/looked/looks @ $;look/looked/looks a little @ $
 pale|연한|@ blue/yellow/green/pink
-chance|기회|give/gave/giving * a/another @;@ to speak/try
+chance|기회|give/gave/giving * a/another @;get/got a @ to;take that @;@ to speak/try
 chance|가능성|@ of rain/snow;@ that
 chance|우연|by @
 secret|비밀|keep/kept a @;keep/kept it a @
@@ -349,3 +349,51 @@ throughout|내내|@ the day/year/movie/night/week/month/journey/meeting/morning/
 throughout|도처에|@ the world/country/city/region/park
 though|그렇지만|@ $
 though|비록 이지만|even @;@ i/you/he/she/it/we/they/the
+must|했음이 틀림없다|@ have left/lost/forgotten/missed/done/been/seen/taken/known/heard
+must|해야 한다|@ wear/finish/pay/leave/show/follow/bring;@ be submitted/paid/returned
+must|임에 틀림없다|@ be tired/late/exhausted/joking/hungry/excited/mistaken
+could|할 수 있었다|@ swim/read/write when;@ you swim/read/write when;@ tell from;@ tell you were;than i @ count;@ safely skip;we @ still order;until i @ compare;so i @;so you @ focus
+could|해 주시겠어요|@ you please;^ @ you help/tell/show/get/add/take/check/bring/gift-wrap/hold/recommend/introduce/let/ask/drop/give/put/pass/open/close/send;@ you let me know;@ you tell me/them;@ you make sure;@ you put * on;appreciate it if you @
+could|해도 될까요|^ @ i use/try/sit/go/borrow/leave
+could|할 수 있었을 텐데|@ have avoided;@ have won if
+could|할 수도 있다|it @ rain/snow/happen;@ be changed;things i @ try
+would|해 주시겠어요|@ you mind/please;@ you be willing;@ it be possible
+would|하시겠어요|@ you like
+would|했을 것이다|@ have helped/left/devoted/made/offered/developed/waited/been/done/finished/written;@ probably have left
+would|하곤 했다|every summer/winter we @;every summer/winter i @
+would|할 거라고|said it/he/she/i/they/we @;knew that it @;promised he/she/i/we @
+would|할 것이다|@ stay longer;@ have little choice;@ probably still be;how much @;what @ i need;what advice @
+should|했어야 했다|@ have called/asked/left/told/checked/brought/known/seen
+should|해야 한다|^ @ i/we;what @;you @ take/try/ask/call/visit;in advance i @
+should|할 것이다|@ arrive soon;@ be open/able/ready/here
+think|생각하다|i/he/she/we/they @ i/you/it/they/we/he/she/my;ever/never/had @ about/to;@ about becoming
+thought|생각|a/another @;@ occurred
+surprise|놀라게 하다|what @ me;that @ me
+surprised|놀란|was/were @ when;was/were @ to
+certain|확신하는|almost @ that;are you @
+chance|기회|gives/gave/give us a @ to
+store|상점|goods/electronics/clothing/convenience/pet/hardware/online @
+other|다른|the @ side;@ beginners/students/people
+her|그녀의|@ final remark;@ speech;@ father/mother/book/job/eyes/work/phone/brother/sister
+job|직업|the @ requires;the @ has changed;do my @
+use|사용하다|can/could/should/might/will/must @;@ them/it/this/that
+around|주위에|@ here;go/going/went @ the block
+as|~처럼|@ we had agreed;@ we had originally
+water|물|sparkling/clean/fresh/warm/running/bottled @
+interview|면접|job @;feel this * after an @;before a job @
+interview|인터뷰|an @ with;read an @;tv/radio @
+short|짧은|@ story/stories/break/visit/trip/walk/time
+cost|비용|the @ of;total @
+cost|비용이 들다|@ for this/that;delivery @ for
+meet|만나다|have @ otherwise;@ a teacher/doctor/friend/nurse;study group @;@ a person
+set|맞추다|@ a reminder;@ the alarm
+earlier|아까|@ today;tables/table/felt/here @ $
+earlier|더 일찍|@ than;arrive/arrived @
+access|접근|about/on @ to;have/has/need @ to
+far|멀리|how @;as @ as
+across|건너서|in/is/are/live/lives @ the street/road
+across|가로질러|walk/walked/walking/ran/run/drive/drove @ the street/road/bridge
+short|부족한|@ on time/money;@ of time/money
+as|비록 이지만|compelling/strange/difficult @ the/it/this;much @ i wanted
+set aside|따로 떼어 놓다|@ an hour;@ some time/money;time i'd/we'd @
+set aside|잠시 제쳐 두다|@ this/the issue/question/plan

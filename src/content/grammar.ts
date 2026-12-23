@@ -16,7 +16,7 @@ export const grammar:GrammarEntry[]=[
  ['동명사','동사-ing','동작을 명사처럼 사용해요. enjoy나 finish 뒤에 행동을 쓸 때는 동명사가 와요.','I enjoy swimming.','저는 수영하는 걸 좋아해요.'],
  ['관계절','명사 + who / which / that + 절','앞 명사를 설명해요. 사람에는 who, 사물에는 which를 쓸 수 있어요. 목적어를 대신하는 경우 생략할 수도 있어요.','This is the café that I told you about.','여기가 제가 말씀드린 카페예요.'],
  ['수동태','be + 과거분사','행동을 받는 쪽을 주어로 둬요. 행위자를 밝히고 싶다면 by 뒤에 덧붙여요.','The letter was delivered yesterday.','편지가 어제 배달됐어요.'],
- ['가정법','If + 주어 + had + 과거분사, 주어 + would have + 과거분사','실제로 일어나지 않은 과거와 그에 따른 결과를 가정해요.',"If I'd known, I would have called.",'알았더라면 전화했을 거예요.'],
+ ['가정법','If + 주어 + had + 과거분사, 주어 + would have + 과거분사','실제로 일어나지 않은 과거와 그에 따른 결과를 가정해요. 가능했던 일을 말할 때는 would 대신 could를 쓸 수 있어요.',"If I'd known, I would have called.",'알았더라면 전화했을 거예요.'],
  ['분사구문','현재분사·과거분사 + 구, 주절','주절과 주어가 같은 부사절을 줄일 때 써요. 능동이면 보통 -ing, 수동이면 과거분사를 써요.','Walking home, I saw a rainbow.','집으로 걸어가다가 무지개를 봤어요.'],
  ['비교급과 최상급','-er than / more … than / the most …','비교급은 두 대상을 비교하고 최상급은 범위 안에서 가장 두드러진 것을 나타내요.','This route is faster than that one.','이 길이 저 길보다 빨라요.'],
  ['조건문','If + 현재형, 주어 + will / can + 동사','미래의 실제 가능한 조건에는 if 절에 현재형을 사용해요.',"If it rains, I'll stay home.",'비가 오면 집에 있을게요.'],
@@ -53,7 +53,14 @@ export const grammar:GrammarEntry[]=[
  ['수량 표현','many / few + 복수 명사, much / little + 셀 수 없는 명사','개수는 many, few로, 양은 much, little로 나타내요. few와 little은 거의 없다는 뜻이고 a few와 a little은 조금 있다는 뜻이에요.','We have a few cups but very little tea.','컵은 몇 개 있지만 차는 거의 없어요.'],
  ['위치를 나타내는 전치사','위치 + 기준이 되는 대상','above는 기준보다 높은 곳, below는 낮은 곳에 써요. 두 물건 사이에는 between A and B를, 여럿에 둘러싸여 있을 때는 among을 쓸 수 있어요.','The clock is above the door.','시계가 문 위쪽에 있어요.'],
  ['이동을 나타내는 전치사','동사 + into / onto / toward + 장소','into는 안으로, onto는 표면 위로 옮겨 가는 움직임을 말해요. toward는 어느 쪽으로 가는지 방향을 알려 줘요.','A cat jumped onto the bench.','고양이 한 마리가 벤치 위로 뛰어올랐어요.'],
- ['가능성과 허락','may / might / can + 동사원형','불확실한 일이 일어날 수도 있을 때 may나 might를 써요. 허락을 구할 때는 Can I…? 또는 조금 더 격식 있게 May I…?라고 물어요.','It might rain, so may I borrow your umbrella?','비가 올지도 모르는데 우산을 빌려도 될까요?'],
+ ['정중한 부탁','Could you + 동사원형? / Would you mind + 동사-ing?','상대방에게 부탁할 때 Could you 뒤에 원하는 행동을 말해요. Would you mind로 시작할 때는 그 행동을 동명사로 나타내요.',"Would you mind turning the music down?",'음악 소리 좀 줄여 주시겠어요?'],
+ ['권유와 희망','Would you like + 명사? / would like to + 동사원형','음식이나 음료를 권할 때 Would you like 뒤에 대상을 붙여요. 같이 할 일을 제안할 때는 그 뒤에 to와 동사원형을 붙일 수 있어요.','Would you like to join us?','우리와 함께하실래요?'],
+ ['과거의 습관','과거 시점 + would + 동사원형','예전의 어느 때인지 알려 준 다음, 그때 반복해서 했던 행동을 말할 수 있어요. 과거의 상태까지 나타낼 때는 used to를 쓸 수 있어요.','When I was a child, we would go camping every July.','어릴 때 우리 가족은 7월마다 캠핑을 가곤 했어요.'],
+ ['현재와 다른 가정','If + 주어 + 과거형, 주어 + would + 동사원형','현재 사실과 다른 상상을 말해요. 여기서 if절의 과거형은 상상이 현실과 떨어져 있다는 걸 나타내요.','If I lived closer, I would walk to work.','더 가까이 산다면 걸어서 출근할 텐데요.'],
+ ['과거에 대한 후회','should have + 과거분사','지난 일에 대해 달리 행동하는 편이 좋았을 거라고 말해요. 하지 말았어야 했다는 뜻은 should not have 다음에 과거분사를 붙여요.',"I should have asked for help.",'도움을 청했어야 했어요.'],
+ ['과거에 대한 추측','must have + 과거분사','과거에 그런 일이 일어났다고 강하게 추측해요. 반면 must 뒤에 동사원형을 바로 써서 현재의 상황을 짐작할 수 있어요.',"She must have missed the bus.",'그녀가 버스를 놓친 게 틀림없어요.'],
+ ['조언과 예상','should + 동사원형','사람에게 권하는 일이나 상황상 일어날 가능성이 높은 일을 말해요. 같은 should라도 문맥에 따라 달라져요.','The store should be open by now.','지금쯤이면 가게가 열려 있을 거예요.'],
+ ['가능성과 허락','may / might / can + 동사원형','어떤 일이 일어날 수도 있을 때 may, might, could를 써요. 허락을 구할 때는 Can I…?, Could I…? 또는 좀 더 격식 있게 May I…?라고 물어요.','It might rain, so may I borrow your umbrella?','비가 올지도 모르는데 우산을 빌려도 될까요?'],
  ['조건을 나타내는 unless','unless + 주어 + 동사','unless는 보통 if … not과 비슷하게 ‘~하지 않는 한’이라는 뜻이에요. 미래 일을 말해도 조건을 나타내는 절에서는 보통 현재형을 써요.',"We'll walk unless it rains.",'비가 오지 않는 한 걸어갈 거예요.'],
  ['의문사 없는 간접의문문','whether / if + 주어 + 동사','예나 아니요로 답하는 질문을 문장 속에 넣을 때 whether나 if를 써요. whether 뒤에 or not을 붙여 양쪽 가능성을 보여 줄 수 있어요.',"I'm not sure whether the store is open.",'가게가 열려 있는지 잘 모르겠어요.'],
  ['생략','(공통되거나 분명한 말) + 핵심 표현','상황상 뜻이 분명한 말은 가벼운 대화에서 생략하기도 해요. 완전한 문장과 함께 익혀 보세요.','Ready to go?','갈 준비 됐어?']
@@ -66,21 +73,23 @@ export const wordTopics=wordLinks.split(/\r?\n/).flatMap(row=>{
  const [topic,pos,words]=row.split('|')
  return words.trim().split(/\s+/).map(word=>{
   const [en,gloss]=word.split(':')
-  return {topic,pos,en,ko:gloss?.replaceAll('_',' ')}
+  return {topic,pos,en:en.replaceAll('_',' '),ko:gloss?.replaceAll('_',' ')}
  })
 })
 
 export function grammarFor(item:Item){
  if(item.grammar)return item.grammar
- if(item.level!==1||!item.pos||!item.id.startsWith('base-'))return
+ const pos=item.level===2&&item.id.startsWith('phrase:')?'표현':
+    item.level===1&&item.id.startsWith('base-')?item.pos:undefined
+ if(!pos)return
  const en=item.en.toLowerCase()
- return wordTopics.find(link=>link.en===en&&link.pos===item.pos&&(!link.ko||link.ko===item.ko))?.topic
+ return wordTopics.find(link=>link.en===en&&link.pos===pos&&(!link.ko||link.ko===item.ko))?.topic
 }
 
 export function searchGrammar(query:string){
  const term=query.toLowerCase().replace(/\s+/g,'')
  if(!term)return grammar
- const topics=new Set(wordTopics.filter(link=>link.en===term).map(link=>link.topic))
+ const topics=new Set(wordTopics.filter(link=>link.en.replaceAll(' ','')===term).map(link=>link.topic))
  const singleWord=/^[a-z]+$/.test(term)&&topics.size?new RegExp('\\b'+term+'\\b','i'):undefined
  const matches:GrammarEntry[]=[],others:GrammarEntry[]=[]
  for(const row of grammar){

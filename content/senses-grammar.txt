@@ -6,3 +6,25 @@ throughout|2|일상|전치사|내내/동안 내내/내내 계속|처음부터 �
 throughout|3|여행/사회|전치사|도처에/곳곳에/전역에/전체에 걸쳐|한 지역의 여러 장소|The company has stores throughout the country.|그 회사는 전국 곳곳에 매장이 있어요.
 though|2|일상|접속사|비록 이지만/이지만/일지라도/비록 그럴지라도|생각과 달랐던 결과를 한 문장으로 말할 때|I enjoyed the trip though it rained every day.|매일 비가 왔지만 여행이 즐거웠어요.
 though|3|일상|부사|그렇지만/하지만/그래도|말끝에 앞 내용과 다른 의견을 덧붙일 때|The room is small. I like it, though.|방은 작아요. 그래도 마음에 들어요.
+must|1|일상|조동사|해야 한다/해야 하다/해야 된다/해야만 한다|꼭 지켜야 할 규칙|We must wear badges at work.|회사에서는 명찰을 꼭 달아야 해요.
+must|2|일상|조동사|임에 틀림없다/틀림없다/분명하다/일 것이다|정황으로 보아 거의 확신하는 추측|You must be tired after the trip.|여행을 마쳐서 무척 피곤하시겠어요.
+must|3|일상|조동사|했음이 틀림없다/했을 것이다/했나 보다|지난 일을 뒤늦게 짐작할 때|I must have left my keys in the car.|차에 열쇠를 두고 내렸나 봐요.
+could|1|일상|조동사|할 수 있었다/할 줄 알았다|어릴 때 갖고 있던 능력|I could swim when I was six.|저는 여섯 살 때 수영할 수 있었어요.
+could|1|일상/여행/직장|조동사|해 주시겠어요/해 주실래요/해 줄 수 있나요/해 줄래요/해 주시겠습니까|상대방에게 정중히 부탁할 때|Could you show me the way?|길을 알려 주시겠어요?
+could|2|일상/음식|조동사|해도 될까요/해도 되나요/해도 되겠습니까/할 수 있을까요|조심스럽게 허락을 구할 때|Could I use your phone?|전화기를 써도 될까요?
+could|2|일상|조동사|할 수도 있다/일 수도 있다/일지도 모른다/할 수 있다|일어날 가능성 중 하나|It could rain later.|나중에 비가 올 수도 있어요.
+could|3|일상|조동사|할 수 있었을 텐데/할 수도 있었을 텐데/할 수도 있었다/할 수 있었다|실제로 하지 못해 아쉬운 과거의 일|We could have won if we had practiced more.|더 연습했더라면 이길 수 있었을 텐데요.
+should|1|일상|조동사|해야 한다/하는 것이 좋다/해야 하다/해야 된다/하는 게 좋다|친구에게 조언할 때|You should take a break.|좀 쉬는 게 좋겠어요.
+should|2|일상|조동사|할 것이다/일 것이다/할 것 같다/할 텐데|일정대로라면 예상되는 상황|The bus should arrive soon.|버스가 곧 도착할 거예요.
+should|3|일상|조동사|했어야 했다/할 걸 그랬다/했어야 한다|하지 않은 일을 후회할 때|I should have called you sooner.|더 일찍 전화할 걸 그랬어요.
+would|1|일상|조동사|할 것이다/할 텐데/하겠다/할 것 같다|현실과 다른 상황을 가정할 때|If I had time, I would stay longer.|시간이 있다면 더 오래 머물 텐데요.
+would|2|일상/직장|조동사|해 주시겠어요/해 주실래요/해 주시겠습니까/해 주실 수 있나요|상대의 의향을 물으며 정중히 부탁할 때|Would you mind closing the door?|문 좀 닫아 주시겠어요?
+would|2|일상/음식|조동사|하시겠어요/할래요/원하시나요/드시겠어요|상대방에게 음식을 권할 때|Would you like some tea?|차 좀 드시겠어요?
+would|3|일상|조동사|하곤 했다/하곤 하다/하곤 했었다|예전에 반복해서 한 일|Every summer, we would visit our grandparents.|여름마다 우리는 조부모님을 찾아뵙곤 했어요.
+would|3|일상|조동사|했을 것이다/했을 텐데/했을 거다|이미 지난 상황을 다르게 가정할 때|I would have helped if I had known.|알았더라면 도와줬을 거예요.
+would|3|일상/직장|조동사|할 거라고/할 것이라고/하겠다고/할 것이다|지난 대화에서 앞으로의 일을 전할 때|She said she would call me later.|그녀는 나중에 전화하겠다고 했어요.
+earlier|1|일상|부사|더 일찍/더 빨리/보다 일찍|평소 시각과 비교할 때|I woke up earlier than usual.|평소보다 일찍 일어났어요.
+earlier|2|일상|부사|아까/이전에/앞서/조금 전에|같은 날 이미 한 일을 돌아볼 때|I left it here earlier.|아까 그걸 여기 두고 갔어요.
+short|2|일상/직장|형용사|부족한/모자란|시간이나 돈이 충분하지 않을 때|We're short on time today.|오늘은 시간이 부족해요.
+interview|2|사회/취미|명사|인터뷰/회견/대담|기자가 작가에게 질문하는 자리|I read an interview with the author.|그 작가와의 인터뷰를 읽었어요.
+as|4|학교/사회|접속사|비록 이지만/이지만/비록 일지라도/일지라도|형용사를 맨 앞에 두고 예상과 다른 결과를 강조할 때|Strange as it sounds, the story is true.|이상하게 들리겠지만 그 이야기는 사실이에요.

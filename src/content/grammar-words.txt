@@ -10,8 +10,17 @@
 수량 표현|한정사|few little many much
 be동사|동사|be
 관사|관사|a an the
-조동사|조동사|can:할_수_있다 could should must would
-가능성과 허락|조동사|can:~해도_되다 may might
+조동사|조동사|can:할_수_있다 could:할_수_있었다 must:해야_한다 must:임에_틀림없다
+정중한 부탁|조동사|could:해_주시겠어요 would:해_주시겠어요
+권유와 희망|조동사|would:하시겠어요
+과거의 습관|조동사|would:하곤_했다
+현재와 다른 가정|조동사|would:할_것이다
+간접화법|조동사|would:할_거라고
+가정법|조동사|would:했을_것이다 could:할_수_있었을_텐데
+과거에 대한 후회|조동사|should:했어야_했다
+과거에 대한 추측|조동사|must:했음이_틀림없다
+조언과 예상|조동사|should:해야_한다 should:할_것이다
+가능성과 허락|조동사|can:~해도_되다 may might could:해도_될까요 could:할_수도_있다
 미래 표현|조동사|will
 제안|조동사|shall
 위치를 나타내는 전치사|전치사|above below underneath opposite under beside between among behind near
@@ -32,3 +41,13 @@ be동사|동사|be
 비교급과 최상급|형용사|better best
 비교급과 최상급|부사|more most less
 부사|부사|usually often never sometimes always seldom
+권유와 희망|표현|would_you_like would_like would_like_to
+정중한 부탁|표현|would_you_mind
+수량 표현|표현|a_few a_little
+제안|표현|how_about
+시간 부사절|표현|as_soon_as
+위치를 나타내는 전치사|표현|next_to across_from
+구동사|표현|put_it_off drop_me_off try_on pick_up look_up turn_in back_up turn_on turn_off shut_down plug_in hold_up type_up
+요청 표현|표현|could_i_have
+구동사|표현|set_aside
+양보절|접속사|as:비록_이지만

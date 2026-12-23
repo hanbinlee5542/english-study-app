@@ -14,3 +14,5 @@
 5|학교|고려하다/고려에 넣다/감안하다/반영하다|계획이나 분석에 변수를 포함할 때|Our estimate didn't account for changes in rent.|우리의 추정치는 임대료 변동을 반영하지 못했어요.|판단할 때 빠뜨린 요소 앞에 account for를 써요.
 @hold up|hoʊld ˈʌp|날씨나 물건의 상태
 3|여행|지연시키다/지체시키다/붙잡아 두다|교통 흐름을 방해할 때|The roadwork held up traffic.|도로 공사 때문에 차가 밀렸어요.|길이 막혀 늦었다면 I was held up in traffic이라고 할 수 있어요.
+@set aside|sɛt əˈsaɪd|시간이나 돈을 특정 용도로 확보할 때
+3|직장|잠시 제쳐 두다/제쳐 두다/미루다/접어 두다|논의를 나중에 다시 하기로 할 때|Let's set aside this issue for now.|일단 이 문제는 잠시 제쳐 둡시다.|문제 자체가 사라진 것은 아니고 다른 일을 먼저 하기 위해 미룬다는 뜻이에요.

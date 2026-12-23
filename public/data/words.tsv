@@ -313,79 +313,79 @@
 1	일상	부사	maybe	아마	ˈmeɪbi		Maybe we can go tomorrow.	어쩌면 내일 갈 수 있을 거예요.
 1	일상	부사	only	오직/단지	ˈoʊnli		Only one person knows the answer.	딱 한 사람만 답을 알아요.
 1	일상	부사	please	부디/제발	pliz		Please give me a minute.	잠시만 시간을 주세요.
-2	일상	명사	entrance	입구	ˈɛntɹəns
+2	일상	명사	entrance	입구	ˈɛntɹəns		The main entrance is just past the garden gate.	정원 대문을 지나면 바로 주 출입구가 나와요.
 2	여행/일상	명사	exit	출구/나가는 곳	ˈɛɡzɪt	[["2","여행/일상","명사","출구/나가는 곳","건물 안내","Where is the nearest exit?","가장 가까운 출구가 어디예요?",""],["3","여행/기술","동사","나가다/빠져나가다/종료하다","떠나는 동작","Please exit through the front door.","앞문으로 나가 주세요.",""]]
-2	일상	명사	gate	대문/탑승구	ɡeɪt
-2	일상	명사	roof	지붕	ɹuf
-2	일상	명사	ceiling	천장	ˈsilɪŋ
-2	일상/여행	명사	stairs	계단	stɛɹz
-2	일상	명사	hall	복도/홀	hɔl
-2	일상	명사	corner	모퉁이/구석	ˈkɔɹnɚ
-2	일상	명사	basement	지하실	ˈbeɪsmənt
-2	일상	명사	garage	차고	ɡɚˈɑʒ
-2	일상	명사	balcony	발코니	ˈbælkəni
-2	일상	명사	furniture	가구	ˈfɝnɪtʃɚ
-2	일상	명사	shelf	선반	ʃɛlf
-2	일상	명사	drawer	서랍	dɹɔɹ
-2	일상	명사	carpet	카펫	ˈkɑɹpət
-2	일상	명사	curtain	커튼	ˈkɝtən
-2	일상	명사	pillow	베개	ˈpɪloʊ
-2	일상	명사	blanket	담요	ˈblæŋkət
-2	일상	명사	sheet	시트/한 장	ʃit
-2	일상	명사	closet	벽장/옷장	ˈklɑzət
-2	일상	명사	basket	바구니	ˈbæskət
-2	일상	명사	towel	수건	ˈtaʊəl
-2	일상/건강	명사	soap	비누	soʊp
+2	일상	명사	gate	대문/탑승구	ɡeɪt		The main entrance is just past the garden gate.	정원 대문을 지나면 바로 주 출입구가 나와요.
+2	일상	명사	roof	지붕	ɹuf		The garage roof needs repairs.	차고 지붕을 수리해야 해요.
+2	일상	명사	ceiling	천장	ˈsilɪŋ		The ceiling is too high for me to reach.	제가 손을 뻗어도 닿지 않을 만큼 천장이 높아요.
+2	일상/여행	명사	stairs	계단	stɛɹz		These stairs go down to the basement.	이 계단은 지하실로 내려가요.
+2	일상	명사	hall	복도/홀	hɔl		At the end of the hall, turn the corner.	복도 끝에서 모퉁이를 도세요.
+2	일상	명사	corner	모퉁이/구석	ˈkɔɹnɚ		At the end of the hall, turn the corner.	복도 끝에서 모퉁이를 도세요.
+2	일상	명사	basement	지하실	ˈbeɪsmənt		These stairs go down to the basement.	이 계단은 지하실로 내려가요.
+2	일상	명사	garage	차고	ɡɚˈɑʒ		The garage roof needs repairs.	차고 지붕을 수리해야 해요.
+2	일상	명사	balcony	발코니	ˈbælkəni		There's a balcony on the east side of the building.	건물 동쪽에 발코니가 있어요.
+2	일상	명사	furniture	가구	ˈfɝnɪtʃɚ		The furniture is old but comfortable.	가구가 낡았지만 편안해요.	가구 한 점은 a piece of furniture라고 해요.
+2	일상	명사	shelf	선반	ʃɛlf		I found a towel on the shelf.	선반에서 수건 하나를 찾았어요.
+2	일상	명사	drawer	서랍	dɹɔɹ		Pull the drawer open slowly.	서랍을 천천히 당겨 여세요.
+2	일상	명사	carpet	카펫	ˈkɑɹpət		The curtains are the same color as the carpet.	커튼 색이 카펫과 같아요.
+2	일상	명사	curtain	커튼	ˈkɝtən		The curtains are the same color as the carpet.	커튼 색이 카펫과 같아요.
+2	일상	명사	pillow	베개	ˈpɪloʊ		Could I have a soft pillow and a blanket?	부드러운 베개와 담요를 좀 주시겠어요?
+2	일상	명사	blanket	담요	ˈblæŋkət		Could I have a soft pillow and a blanket?	부드러운 베개와 담요를 좀 주시겠어요?
+2	일상	명사	sheet	시트/한 장	ʃit		I put clean sheets in the closet.	깨끗한 침대 시트를 벽장에 넣었어요.
+2	일상	명사	closet	벽장/옷장	ˈklɑzət		I put clean sheets in the closet.	깨끗한 침대 시트를 벽장에 넣었어요.
+2	일상	명사	basket	바구니	ˈbæskət		The laundry basket is full.	빨래 바구니가 가득 찼어요.
+2	일상	명사	towel	수건	ˈtaʊəl		Here's a towel and some soap.	수건과 비누 여기 있어요.
+2	일상/건강	명사	soap	비누	soʊp		Here's a towel and some soap.	수건과 비누 여기 있어요.
 2	일상	명사	brush	솔/브러시/빗	bɹʌʃ	[["2","일상","명사","솔/브러시/빗","머리 손질","I need a brush for my hair.","머리를 빗을 빗이 필요해요.",""],["2","취미","명사","붓/그림붓/브러시","그림 그리기","Wash your brush after painting.","그림을 그린 후에 붓을 씻으세요.",""],["2","건강","동사","솔질하다/솔로 털다/털다","옷에 묻은 먼지","Brush the dust off your coat.","솔로 코트의 먼지를 털어 내세요.",""]]
-2	일상	명사	comb	빗	koʊm
-2	일상	명사	toothbrush	칫솔	ˈtuθbɹəʃ
-2	일상	명사	toothpaste	치약	ˈtuθˌpeɪst
-2	일상	명사	dryer	건조기	ˈdɹaɪɚ
-2	일상	명사	washer	세탁기	ˈwɑʃɚ
-2	일상/기술	명사	machine	기계	məˈʃin
+2	일상	명사	comb	빗	koʊm		My comb is next to my toothbrush.	제 빗은 칫솔 옆에 있어요.
+2	일상	명사	toothbrush	칫솔	ˈtuθbɹəʃ		My comb is next to my toothbrush.	제 빗은 칫솔 옆에 있어요.
+2	일상	명사	toothpaste	치약	ˈtuθˌpeɪst		I need a new tube of toothpaste.	새 치약 한 통이 필요해요.
+2	일상	명사	dryer	건조기	ˈdɹaɪɚ		We bought a washer and a dryer.	세탁기와 건조기를 샀어요.
+2	일상	명사	washer	세탁기	ˈwɑʃɚ		We bought a washer and a dryer.	세탁기와 건조기를 샀어요.
+2	일상/기술	명사	machine	기계	məˈʃin		Can you fix the washing machine?	세탁기를 고칠 수 있어요?
 1	일상/취미	명사	fan	선풍기/팬	fæn		Could you turn on the fan?	선풍기를 켜 주실래요?
-2	일상	명사	refrigerator	냉장고	ɹəˈfɹɪdʒɚˌeɪtɚ
-2	일상	명사	freezer	냉동고	ˈfɹizɚ
-2	일상	명사	oven	오븐	ˈʌvən
-2	일상	명사	stove	조리용 화로/가스레인지	stoʊv
+2	일상	명사	refrigerator	냉장고	ɹəˈfɹɪdʒɚˌeɪtɚ		The freezer is above the refrigerator.	냉동실은 냉장실 위에 있어요.
+2	일상	명사	freezer	냉동고	ˈfɹizɚ		The freezer is above the refrigerator.	냉동실은 냉장실 위에 있어요.
+2	일상	명사	oven	오븐	ˈʌvən		The bread is in the oven and the soup is on the stove.	빵은 오븐 안에 있고 수프는 가스레인지 위에 있어요.
+2	일상	명사	stove	조리용 화로/가스레인지	stoʊv		The bread is in the oven and the soup is on the stove.	빵은 오븐 안에 있고 수프는 가스레인지 위에 있어요.
 2	일상	명사	sink	싱크대/세면대	sɪŋk	[["2","일상","명사","싱크대/세면대","부엌 설비","Put the dishes in the sink.","그릇은 싱크대에 넣으세요.",""],["3","자연","동사","가라앉다/침몰하다","물에 넣은 물체","A stone will sink in water.","돌은 물에 가라앉아요.",""]]
 1	일상	동사	lock	잠그다/잠가 두다	lɑk	[["1","일상","동사","잠그다/잠가 두다","외출 전","Don't forget to lock the door.","문 잠그는 것 잊지 마세요.",""],["2","일상","명사","자물쇠/잠금장치","물건의 일부","The lock on this door is broken.","이 문의 잠금장치가 고장 났어요.",""]]
-2	일상	명사	alarm	경보기/알람	əˈlɑɹm
-2	일상	명사	battery	건전지/배터리	ˈbætɚi
-2	일상/기술	명사	charger	충전기	ˈtʃɑɹdʒɚ
-2	일상/자연	명사	rubbish	쓰레기	ˈɹʌbɪʃ
-2	일상/자연	명사	trash	쓰레기	tɹæʃ
+2	일상	명사	alarm	경보기/알람	əˈlɑɹm		The smoke alarm needs a new battery.	화재경보기의 건전지를 바꿔야 해요.
+2	일상	명사	battery	건전지/배터리	ˈbætɚi		The smoke alarm needs a new battery.	화재경보기의 건전지를 바꿔야 해요.
+2	일상/기술	명사	charger	충전기	ˈtʃɑɹdʒɚ		Could you lend me your charger?	충전기 좀 빌려주실래요?	빌려주는 쪽은 lend, 빌리는 쪽은 borrow를 써요.
+2	일상/자연	명사	rubbish	쓰레기	ˈɹʌbɪʃ		The bin is full of rubbish.	쓰레기통에 쓰레기가 가득해요.	미국에서는 일상 쓰레기를 보통 trash나 garbage라고 해요.
+2	일상/자연	명사	trash	쓰레기	tɹæʃ		Throw the paper in the trash.	종이는 쓰레기통에 버리세요.
 2	일상/자연	명사	waste	낭비/허비	weɪst	[["2","일상/자연","명사","낭비/허비","시간을 아깝게 쓸 때","That's a waste of time.","그건 시간 낭비예요.",""],["2","자연","동사","낭비하다/허비하다","자원 절약","Don't waste water.","물을 낭비하지 마세요.",""],["3","자연/사회","명사","폐기물/쓰레기","환경과 분리수거","Food waste goes in this bin.","음식물 쓰레기는 이 통에 넣어요.",""]]
-2	일상/자연	명사	dust	먼지	dʌst
-2	일상	명사	laundry	세탁물/세탁	ˈlɔndɹi
-2	일상	명사	chore	집안일	tʃɔɹ
+2	일상/자연	명사	dust	먼지	dʌst		There's dust under the sofa.	소파 밑에 먼지가 있어요.
+2	일상	명사	laundry	세탁물/세탁	ˈlɔndɹi		The laundry basket is full.	빨래 바구니가 가득 찼어요.
+2	일상	명사	chore	집안일	tʃɔɹ		We do the chores together.	우리는 집안일을 함께 해요.
 2	일상	명사	repair	수리/보수	ɹɪˈpɛɹ	[["2","일상","명사","수리/보수","고장 난 물건","How much will the repair cost?","수리비가 얼마나 나올까요?",""],["3","기술","동사","수리하다/고치다/보수하다","고장 난 자전거","Can you repair this bike?","이 자전거를 수리해 주실 수 있나요?",""]]
-2	일상/기술	명사	tool	도구	tul
-2	일상	명사	hammer	망치	ˈhæmɚ
-2	일상	명사	nail	못/손톱	neɪl
-2	일상	명사	rope	밧줄	ɹoʊp
-2	일상	명사	string	끈	stɹɪŋ
-2	일상/자연	명사	plastic	플라스틱	ˈplæstɪk
+2	일상/기술	명사	tool	도구	tul		I keep my hammer with the other tools.	망치는 다른 도구들과 함께 보관해요.
+2	일상	명사	hammer	망치	ˈhæmɚ		I keep my hammer with the other tools.	망치는 다른 도구들과 함께 보관해요.
+2	일상	명사	nail	못/손톱	neɪl		Hit the nail with the hammer.	망치로 못을 치세요.
+2	일상	명사	rope	밧줄	ɹoʊp		Be careful not to trip over the rope.	밧줄에 걸려 넘어지지 않도록 조심하세요.
+2	일상	명사	string	끈	stɹɪŋ		Tie the box with a piece of string.	끈으로 상자를 묶으세요.
+2	일상/자연	명사	plastic	플라스틱	ˈplæstɪk		I prefer metal shelves to plastic ones.	저는 플라스틱 선반보다 금속 선반이 더 좋아요.
 1	일상/자연	명사	wood	나무 재료/목재/나무	wʊd		The house is made of wood and stone.	그 집은 나무와 돌로 지었어요.
-2	일상/자연	명사	metal	금속	ˈmɛtəl
+2	일상/자연	명사	metal	금속	ˈmɛtəl		I prefer metal shelves to plastic ones.	저는 플라스틱 선반보다 금속 선반이 더 좋아요.
 2	일상	명사	glass	유리	ɡlæs	[["2","일상","명사","유리","창문을 만드는 투명한 재료","The door is made of glass.","문은 유리로 만들어졌어요.",""],["2","음식/일상","명사","유리잔/잔/컵","물을 담아 마시는 그릇","Could I have a glass of water?","물 한 잔 주시겠어요?",""]]
 1	일상/자연	명사	stone	돌	stoʊn		The house is made of wood and stone.	그 집은 나무와 돌로 지었어요.
 2	일상/자연	명사	shape	모양/형태/생김새	ʃeɪp	[["2","일상/자연","명사","모양/형태/생김새","겉으로 보이는 모습","I like the shape of this vase.","이 꽃병 모양이 마음에 들어요.",""],["2","학교","명사","도형/모양","수학 수업","Which shape has three sides?","어떤 도형의 변이 세 개인가요?",""]]
-2	일상/학교/자연	명사	size	크기/치수	saɪz
-2	일상	명사	color	색/색깔	ˈkʌlɚ
+2	일상/학교/자연	명사	size	크기/치수	saɪz		Choose the size that fits your room.	방에 맞는 크기를 선택하세요.
+2	일상	명사	color	색/색깔	ˈkʌlɚ		The curtains are the same color as the carpet.	커튼 색이 카펫과 같아요.
 2	일상	명사	circle	원/동그라미/원형	ˈsɝkəl	[["2","일상","명사","원/동그라미/원형","기하 시간","Draw a circle on the board.","칠판에 원을 그리세요.",""],["2","학교","동사","동그라미를 치다/동그라미 치다/원으로 표시하다","문제지에 표시할 때","Circle the correct answer.","맞는 답에 동그라미를 치세요.",""]]
-2	일상	명사	square	정사각형/광장	skwɛɹ
-2	일상	명사	line	선/줄	laɪn
-2	일상	명사	side	옆/측면	saɪd
+2	일상	명사	square	정사각형/광장	skwɛɹ		Draw a line across the square.	정사각형을 가로지르는 선을 그리세요.
+2	일상	명사	line	선/줄	laɪn		Draw a line across the square.	정사각형을 가로지르는 선을 그리세요.
+2	일상	명사	side	옆/측면	saɪd		There's a balcony on the east side of the building.	건물 동쪽에 발코니가 있어요.
 2	일상/여행	명사	top	맨 위/꼭대기/위/상단	tɑp	[["2","일상/여행","명사","맨 위/꼭대기/위/상단","계단을 끝까지 오른 곳","I'll wait at the top of the stairs.","계단 맨 위에서 기다릴게요.",""],["2","쇼핑","명사","상의/윗옷","바지와 맞춰 입는 옷","This top goes well with jeans.","이 상의는 청바지에 잘 어울려요.",""],["3","직장/학교","형용사","최고의/가장 중요한/최상위의","순위가 매우 높을 때","Safety is our top priority.","안전이 우리의 최우선 과제예요.",""]]
-2	일상/자연	명사	bottom	바닥/맨 아래	ˈbɑtəm
-2	일상	명사	middle	가운데/중간	ˈmɪdəl
-2	일상	명사	front	앞/정면	fɹʌnt
-2	일상/자연	명사	space	공간/우주	speɪs
-2	일상/자연/사회	명사	area	지역/면적	ˈɛɹiə
-2	일상/사회	명사	neighborhood	동네/근처/이웃	ˈneɪbɚˌhʊd
-2	일상/사회	명사	owner	주인/소유자	ˈoʊnɚ
-2	일상/사회	명사	visitor	방문객	ˈvɪzɪtɚ
+2	일상/자연	명사	bottom	바닥/맨 아래	ˈbɑtəm		My keys were at the bottom of my bag.	열쇠가 가방 맨 밑에 있었어요.
+2	일상	명사	middle	가운데/중간	ˈmɪdəl		Leave some space in the middle.	가운데에 공간을 좀 남겨 두세요.
+2	일상	명사	front	앞/정면	fɹʌnt		Knock on the front door.	현관문을 두드리세요.
+2	일상/자연	명사	space	공간/우주	speɪs		Leave some space in the middle.	가운데에 공간을 좀 남겨 두세요.
+2	일상/자연/사회	명사	area	지역/면적	ˈɛɹiə		Is this area safe at night?	이 지역은 밤에 안전한가요?
+2	일상/사회	명사	neighborhood	동네/근처/이웃	ˈneɪbɚˌhʊd		A local artist painted a map of our neighborhood.	지역 예술가가 우리 동네 지도를 그렸어요.
+2	일상/사회	명사	owner	주인/소유자	ˈoʊnɚ		The owner allows pets in the apartment.	집주인은 아파트에서 반려동물을 키우는 걸 허락해요.
+2	일상/사회	명사	visitor	방문객	ˈvɪzɪtɚ		We'd like to invite visitors to our studio.	저희 작업실에 방문객을 초대하고 싶어요.
 2	일상/사회	명사	couple	한 쌍/부부/커플	ˈkʌpəl
 2	일상/사회	명사	adult	어른/성인	əˈdʌlt
 2	일상/사회	명사	teenager	십 대 청소년/십 대	ˈtiˌneɪdʒɚ
@@ -397,14 +397,14 @@
 1	일상/학교/기술/사회	명사	message	메시지/전갈	ˈmɛsədʒ		I'll send you a message soon.	곧 메시지를 보낼게요.
 1	일상/사회	명사	news	소식/뉴스	nuz		I have some important news.	중요한 소식이 있어요.
 2	일상/직장/감정	동사	agree	동의하다	əˈɡɹi
-2	일상/사회	동사	allow	허락하다/허용하다	əˈlaʊ
+2	일상/사회	동사	allow	허락하다/허용하다	əˈlaʊ		The owner allows pets in the apartment.	집주인은 아파트에서 반려동물을 키우는 걸 허락해요.
 2	일상/자연	동사	appear	나타나다/~인 것 같다	əˈpɪɹ
 2	일상	동사	become	~이 되다/되다	bɪˈkʌm
 2	일상/감정	동사	believe	믿다	bɪˈliv
 2	일상	동사	break	깨뜨리다/깨다/깨트리다	bɹeɪk	[["2","일상","동사","깨뜨리다/깨다/깨트리다","깨지기 쉬운 물건","Be careful not to break the glass.","유리잔을 깨뜨리지 않게 조심하세요.",""],["2","학교","명사","쉬는 시간/휴식/휴식 시간/휴게 시간","수업 사이에 쉴 때","Let's take a short break.","잠깐 쉬어요.",""],["2","건강","동사","부러뜨리다/부러지다/꺾다","가지와 나무","Try not to break any branches.","나뭇가지를 부러뜨리지 않도록 해요.",""],["2","기술/일상","동사","고장 내다/망가뜨리다/망가트리다","전자 기기","Don't break my phone.","내 휴대폰 망가뜨리지 마세요.",""],["2","일상","동사","고장 나다/망가지다","기계가 멈출 때","Old machines sometimes break.","오래된 기계는 가끔 고장 나요.",""],["3","사회","동사","어기다/위반하다/깨다","규칙을 지키지 않을 때","We mustn't break the rules.","규칙을 어기면 안 돼요.",""]]
 2	일상	동사	build	짓다/건설하다/세우다	bɪld	[["2","일상","동사","짓다/건설하다/세우다","공사 현장","They're going to build a bridge here.","여기에 다리를 지을 거래요.",""],["3","기술","동사","구축하다/만들다/구성하다","정보 시스템","We need to build a database.","데이터베이스를 구축해야 해요.",""]]
 2	일상/자연	동사	catch	잡다/붙잡다/받다	kætʃ	[["2","일상/자연","동사","잡다/붙잡다/받다","공놀이","Can you catch the ball?","공을 잡을 수 있어요?",""],["3","건강","동사","걸리다/병에 걸리다/감염되다","몸 상태와 감기","I don't want to catch a cold.","감기에 걸리고 싶지 않아요.",""]]
-2	일상/학교/감정	동사	choose	고르다/선택하다	tʃuz
+2	일상/학교/감정	동사	choose	고르다/선택하다	tʃuz		Choose the size that fits your room.	방에 맞는 크기를 선택하세요.
 2	일상/자연/사회	동사	collect	모으다/수집하다	kəˈlɛkt
 2	일상/학교	동사	continue	계속하다	kənˈtɪnju
 2	일상/직장	동사	decide	결정하다	ˌdɪˈsaɪd
@@ -416,15 +416,15 @@
 1	자연	명사	fall	가을	fɔl	[["1","자연","명사","가을","계절","The leaves turn red in the fall.","가을에는 나뭇잎이 붉게 물들어요.",""],["1","일상/자연","동사","떨어지다/낙하하다","높은 곳에서 아래로","Leaves fall from the trees.","나무에서 잎이 떨어져요.",""],["2","건강","동사","넘어지다/쓰러지다","균형을 잃을 때","Be careful not to fall.","넘어지지 않게 조심하세요.",""]]
 1	일상/건강/감정	동사	feel	느끼다	fil		I feel thirsty. Can I have some water with ice?	목이 말라요. 얼음을 넣은 물을 좀 주실래요?
 2	일상	동사	fill	채우다	fɪl
-2	일상	동사	fix	고치다/수리하다	fɪks
+2	일상	동사	fix	고치다/수리하다	fɪks		Can you fix the washing machine?	세탁기를 고칠 수 있어요?
 2	일상	동사	happen	일어나다/발생하다	ˈhæpən
 2	일상/감정/자연	동사	hide	숨기다/숨다	haɪd
-2	일상	동사	hit	치다/때리다	hɪt
+2	일상	동사	hit	치다/때리다	hɪt		Hit the nail with the hammer.	망치로 못을 치세요.
 1	일상/감정	동사	hope	희망하다/바라다/기대하다	hoʊp	[["1","일상/감정","동사","희망하다/바라다/기대하다","친구에게 바라는 일","I hope you can come.","네가 올 수 있으면 좋겠어.",""],["1","감정","명사","희망/기대","힘든 시기를 보낼 때","Your letter gave me hope.","네 편지가 내게 희망을 줬어.",""]]
-2	일상/감정	동사	invite	초대하다	ˌɪnˈvaɪt
+2	일상/감정	동사	invite	초대하다	ˌɪnˈvaɪt		We'd like to invite visitors to our studio.	저희 작업실에 방문객을 초대하고 싶어요.
 2	일상/학교/사회	동사	join	참여하다/가입하다/들어가다	dʒɔɪn	[["2","일상/학교/사회","동사","참여하다/가입하다/들어가다","새 회원","I'd like to join the chess club.","체스 동아리에 가입하고 싶어요.",""],["2","직장","동사","합류하다/함께하다/같이하다/참여하다","일행과의 약속","Can I join you for lunch?","점심 같이 먹어도 될까요?",""]]
-2	일상	동사	knock	두드리다	nɑk
-2	일상/직장	동사	lend	빌려주다	lɛnd
+2	일상	동사	knock	두드리다	nɑk		Knock on the front door.	현관문을 두드리세요.
+2	일상/직장	동사	lend	빌려주다	lɛnd		Could you lend me your charger?	충전기 좀 빌려주실래요?
 2	일상	동사	let	~하게 두다/허락하다	lɛt
 2	일상/학교	동사	mean	의미하다/뜻하다	min
 1	감정/일상	동사	miss	그리워하다/보고 싶다	mɪs	[["1","감정/일상","동사","그리워하다/보고 싶다","가족과 떨어져 지낼 때","I miss my family.","가족이 보고 싶어요.",""],["2","여행","동사","놓치다/타지 못하다","기차 시간","Hurry or we'll miss the train.","서둘러요. 그러다 기차를 놓치겠어요.",""]]
@@ -433,9 +433,9 @@
 2	일상/직장	동사	order	주문하다/시키다	ˈɔɹdɚ	[["2","일상/직장","동사","주문하다/시키다","음식점","Are you ready to order?","주문하시겠어요?",""],["2","직장","명사","주문/주문한 것/주문 내역","배달 내역","Your order is ready.","주문하신 상품이 준비됐어요.",""],["2","학교/일상","명사","순서/차례","알파벳 배열","Put these words in alphabetical order.","이 단어들을 알파벳순으로 정리하세요.",""],["3","직장/사회","동사","명령하다/지시하다","지시를 내릴 때","Only the captain can order us to stop.","우리에게 멈추라고 명령할 수 있는 건 선장뿐이에요.",""],["3","사회","명사","명령/지시","상급자의 말","We received an order to leave.","떠나라는 명령을 받았어요.",""]]
 2	일상	동사	pass	지나가다/통과하다/지나다/지나치다	pæs	[["2","일상","동사","지나가다/통과하다/지나다/지나치다","길을 안내할 때","You'll pass a bank on your left.","왼편에 은행을 지나게 돼요.",""],["2","학교","동사","합격하다/통과하다/붙다","시험 결과","Did you pass the test?","시험에 합격했어요?",""]]
 2	일상/직장	동사	plan	계획하다/예정하다/계획을 세우다	plæn	[["2","일상/직장","동사","계획하다/예정하다/계획을 세우다","앞으로 할 일","We plan to visit my aunt in June.","6월에 이모를 찾아뵐 계획이에요.",""],["2","직장","명사","계획/방안/안/대책","준비한 일","Do you have a backup plan?","대안이 있나요?",""]]
-2	일상/취미/감정	동사	prefer	더 좋아하다/선호하다	pɹəˈfɝ
+2	일상/취미/감정	동사	prefer	더 좋아하다/선호하다	pɹəˈfɝ		I prefer metal shelves to plastic ones.	저는 플라스틱 선반보다 금속 선반이 더 좋아요.
 2	일상/감정	동사	promise	약속하다/맹세하다	ˈpɹɑməs	[["2","일상/감정","동사","약속하다/맹세하다","다짐을 전할 때","I promise I'll be on time.","시간을 꼭 지키겠다고 약속할게요.",""],["2","감정","명사","약속/다짐","서로 정한 일","Please keep your promise.","약속을 지켜 주세요.",""]]
-2	일상	동사	pull	당기다	pʊl
+2	일상	동사	pull	당기다	pʊl		Pull the drawer open slowly.	서랍을 천천히 당겨 여세요.
 2	일상	동사	push	밀다	pʊʃ
 2	일상/여행	동사	reach	도착하다/손이 닿다	ɹitʃ
 2	일상/직장	동사	receive	받다	ɹəˈsiv
@@ -445,7 +445,7 @@
 2	일상/취미/기술/감정/사회	동사	share	나누다/나눠 먹다/나누어 먹다	ʃɛɹ	[["2","일상/취미/기술/감정/사회","동사","나누다/나눠 먹다/나누어 먹다","여럿이 먹을 때","Let's share a pizza.","피자 한 판을 나눠 먹어요.",""],["2","기술/일상","동사","공유하다/나누다","온라인 문서","Can you share the file with me?","그 파일을 저와 공유해 주실래요?",""],["3","직장","명사","몫/분담금/부담분","비용 분담","I'll pay my share.","제 몫은 제가 낼게요.",""],["4","직장","명사","주식/주/지분","회사 소유권","He owns one share in the company.","그는 그 회사 주식을 한 주 갖고 있어요.",""]]
 2	일상/감정	동사	shout	소리치다	ʃaʊt
 2	일상/취미	동사	spend	쓰다/보내다	spɛnd
-2	일상/자연	동사	throw	던지다	θɹoʊ
+2	일상/자연	동사	throw	던지다	θɹoʊ		Throw the paper in the trash.	종이는 쓰레기통에 버리세요.
 2	일상/건강	동사	touch	만지다/닿다	tʌtʃ
 1	일상/여행	동사	visit	방문하다	ˈvɪzɪt		I usually visit my parents on Sunday afternoon.	저는 보통 일요일 오후에 부모님을 찾아뵈어요.
 2	일상/감정	동사	wish	바라다/기원하다/빌다	wɪʃ	[["2","일상/감정","동사","바라다/기원하다/빌다","상대방을 축복할 때","I wish you a safe trip.","안전한 여행이 되길 바라요.",""],["2","감정","명사","소원/바람","생일 케이크 앞에서","Make a wish.","소원을 빌어요.",""]]
@@ -456,10 +456,10 @@
 2	일상/감정	형용사	amazing	놀라운	əˈmeɪzɪŋ
 2	일상/직장/기술/사회	형용사	available	이용 가능한/시간이 되는	əˈveɪləbəl
 2	일상/기술	형용사	basic	기본적인/기초적인/필수적인	ˈbeɪsɪk	[["2","일상/기술","형용사","기본적인/기초적인/필수적인","꼭 필요한 것","Food is a basic need.","음식은 기본적으로 필요한 것이에요.",""],["2","학교","형용사","기초적인/기본적인/기초의/기본의","입문 단계","The class covers basic grammar.","이 수업에서는 기초 문법을 다뤄요.",""]]
-2	일상/건강	형용사	careful	조심하는/주의 깊은	ˈkɛɹfəl
+2	일상/건강	형용사	careful	조심하는/주의 깊은	ˈkɛɹfəl		Be careful not to trip over the rope.	밧줄에 걸려 넘어지지 않도록 조심하세요.
 2	일상	형용사	certain	확실한/분명한/확실하다	ˈsɝtən	[["2","일상","형용사","확실한/분명한/확실하다","결과가 정해진 경우","One thing is certain.","한 가지는 확실해요.",""],["2","일상","한정사","어떤/특정한/일부의/몇몇의","일부에만 해당하는 경우","Only certain seats are available.","특정 좌석만 이용할 수 있어요.",""],["3","감정","형용사","확신하는/확신하다/확실한","자신의 판단을 말할 때","I'm certain I locked the door.","문을 잠갔다고 확신해요.",""]]
 2	일상/학교	형용사	clear	분명한/명확한/확실한	klɪɹ	[["2","일상/학교","형용사","분명한/명확한/확실한","설명이나 지시","Your instructions were clear.","설명이 명확했어요.",""],["2","자연","형용사","맑은/깨끗한","하늘의 상태","The sky is clear today.","오늘은 하늘이 맑아요.",""],["2","일상/직장","동사","치우다/정리하다","식사 후 뒤처리","Please clear the table after dinner.","저녁을 먹고 나서 식탁을 치워 주세요.",""],["3","기술","동사","비우다/지우다/삭제하다","기기에 남은 데이터","You can clear the clipboard now.","이제 클립보드를 비울 수 있어요.",""]]
-2	일상/여행/감정	형용사	comfortable	편안한	ˈkʌmfɚtəbəl
+2	일상/여행/감정	형용사	comfortable	편안한	ˈkʌmfɚtəbəl		The furniture is old but comfortable.	가구가 낡았지만 편안해요.
 2	일상/자연/사회	형용사	common	흔한/공통의	ˈkɑmən
 2	일상	형용사	complete	완전한/전체의/빠짐없는/온전한	kəmˈplit	[["2","일상","형용사","완전한/전체의/빠짐없는/온전한","빠진 부분이 없는 상태","Is this the complete list?","이게 전체 목록인가요?",""],["2","학교","동사","완성하다/작성하다/완료하다/마치다","과제의 마지막 단계","Please complete the form online.","온라인으로 양식을 작성해 주세요.",""]]
 2	일상/학교	형용사	correct	올바른/맞는/맞다/정확한	kɚˈɛkt	[["2","일상/학교","형용사","올바른/맞는/맞다/정확한","답안 확인","Is my answer correct?","제 답이 맞나요?",""],["2","학교","동사","고치다/바로잡다/수정하다/교정하다","틀린 부분을 발견했을 때","Please correct the spelling.","철자를 고쳐 주세요.",""]]
@@ -477,19 +477,19 @@
 2	일상/감정	형용사	helpful	도움이 되는	ˈhɛlpfəl
 2	일상/자연	형용사	huge	거대한	hjudʒ
 1	감정/일상	형용사	kind	친절한/다정한/상냥한	kaɪnd	[["1","감정/일상","형용사","친절한/다정한/상냥한","사람의 성격","Our new neighbor is very kind.","새로 이사 온 이웃은 아주 친절해요.",""],["2","일상/쇼핑","명사","종류/유형","기호를 물을 때","What kind of music do you like?","어떤 종류의 음악을 좋아해요?",""]]
-2	일상/직장/자연/사회	형용사	local	현지의/지역의	ˈloʊkəl
+2	일상/직장/자연/사회	형용사	local	현지의/지역의	ˈloʊkəl		A local artist painted a map of our neighborhood.	지역 예술가가 우리 동네 지도를 그렸어요.
 2	일상/감정	형용사	lucky	운이 좋은	ˈlʌki
-2	일상/학교/사회	형용사	main	주요한	meɪn
+2	일상/학교/사회	형용사	main	주요한	meɪn		The main entrance is just past the garden gate.	정원 대문을 지나면 바로 주 출입구가 나와요.
 2	일상/사회	형용사	modern	현대의/현대적인/오늘날의	ˈmɑdɚn	[["2","일상/사회","형용사","현대의/현대적인/오늘날의","과거와 다른 생활","Phones are part of modern life.","휴대폰은 현대 생활의 일부예요.",""],["2","기술","형용사","현대적인/현대의/모던한","건축 양식","The hotel has a modern design.","호텔은 현대적인 디자인을 갖추고 있어요.",""]]
 1	일상	전치사	near	근처에/가까이에/근처/가까이	nɪɹ	[["1","일상","전치사","근처에/가까이에/근처/가까이","기준 장소","I live near the station.","저는 역 근처에 살아요.",""],["1","일상","부사","가까이/가까이로","시간이 다가올 때","As winter drew near, the days grew shorter.","겨울이 가까워질수록 낮이 짧아졌어요.",""],["2","일상","형용사","가까운/머지않은","앞으로의 시간","Let's meet again in the near future.","가까운 시일 내에 다시 만나요.",""]]
 2	일상/직장/사회	형용사	necessary	필요한	ˈnɛsəˌsɛɹi
 2	일상/사회	형용사	normal	보통의/정상적인	ˈnɔɹməl
 2	일상/사회	형용사	possible	가능한	ˈpɑsəbəl
 2	일상	형용사	quick	빠른	kwɪk
-2	일상/자연/사회	형용사	safe	안전한	seɪf
+2	일상/자연/사회	형용사	safe	안전한	seɪf		Is this area safe at night?	이 지역은 밤에 안전한가요?
 2	일상	형용사	simple	간단한	ˈsɪmpəl
 2	일상	형용사	single	하나의/독신인	ˈsɪŋɡəl
-2	일상/자연	형용사	soft	부드러운	sɑft
+2	일상/자연	형용사	soft	부드러운	sɑft		Could I have a soft pillow and a blanket?	부드러운 베개와 담요를 좀 주시겠어요?
 2	일상/감정	형용사	strange	이상한/낯선	stɹeɪndʒ
 2	일상	형용사	useful	유용한	ˈjusfəl
 1	일상/자연	형용사	wet	젖은	wɛt		The water was deep enough to get my shoes wet.	신발이 젖을 만큼 물이 깊었어요.
@@ -1136,7 +1136,7 @@
 3	여행/직장/건강	명사	insurance	보험	ˌɪnˈʃʊɹəns
 3	여행/사회	명사	license	면허/허가증/면허증	ˈlaɪsəns
 3	여행	명사	rental	임대/대여	ˈɹɛntəl
-3	여행	명사	host	주인/진행자	hoʊst
+3	여행/일상	명사	host	주인/집주인/주최자/초대한 사람	hoʊst	[["3","여행/일상","명사","주인/집주인/주최자/초대한 사람","집에 손님을 초대했을 때","Our host made us feel at home.","집주인이 편히 지낼 수 있도록 배려해 줬어요.",""],["3","사회/취미","명사","진행자/사회자","방송에서 출연자에게 질문하는 사람","The host introduced the guests.","진행자가 초대 손님을 소개했어요.",""],["3","사회/취미","동사","주최하다/개최하다/열다","행사를 맡아서 진행할 때","Our city will host the festival.","우리 도시에서 축제를 개최할 거예요.",""]]
 3	여행	명사	acquaintance	아는 사람/지인	əˈkweɪntəns
 2	여행/사회	명사	tradition	전통	tɹəˈdɪʃən
 2	여행/사회	명사	custom	관습/풍습	ˈkʌstəm
@@ -1292,7 +1292,7 @@
 2	취미/학교/사회	명사	member	회원/구성원/의원	ˈmɛmbɚ
 2	취미/직장/사회	명사	competition	대회/경쟁	ˌkɑmpəˈtɪʃən
 1	자연	명사	field	들판/밭/경작지	fild	[["1","자연","명사","들판/밭/경작지","농촌의 풍경","We walked through a field of corn.","우리는 옥수수밭 사이를 걸었어요.",""],["2","취미","명사","운동장/경기장/필드","축구 연습 장소","The players ran onto the field.","선수들이 운동장으로 뛰어나갔어요.",""],["3","학교/직장","명사","분야/영역/부문","경력과 전공","How long have you worked in this field?","이 분야에서 일한 지 얼마나 되셨어요?",""]]
-2	취미/사회	명사	court	코트/법원/법정	kɔɹt
+2	취미	명사	court	코트/경기장	kɔɹt	[["2","취미","명사","코트/경기장","테니스나 농구 경기를 하는 곳","The tennis court is wet.","테니스 코트가 젖어 있어요.",""],["3","사회","명사","법원/법정/재판소","판사가 사건을 심리하는 곳","He appeared in court yesterday.","그는 어제 법정에 출석했어요.",""],["4","사회","명사","궁정/왕실","왕과 신하들이 지내던 곳","The poet lived at court for years.","그 시인은 몇 해 동안 궁정에서 살았어요.",""]]
 2	취미	명사	gym	체육관/헬스장	dʒɪm
 2	취미	명사	stadium	경기장	ˈsteɪdiəm
 2	취미/학교/직장	명사	training	훈련/교육	ˈtɹeɪnɪŋ
@@ -1534,7 +1534,7 @@
 2	학교	명사	course	강좌/과정	kɔɹs
 2	학교	명사	grade	성적/학년	ɡɹeɪd
 2	학교	명사	level	수준/단계	ˈlɛvəl
-2	학교	명사	term	학기/용어	tɝm
+2	학교	명사	term	학기	tɝm	[["2","학교","명사","학기","수업을 듣는 기간","The new term starts on Monday.","월요일에 새 학기가 시작돼요.",""],["3","학교/기술","명사","용어/전문 용어/말","어떤 개념의 이름","What does this technical term mean?","이 기술 용어는 무슨 뜻이에요?",""],["4","사회","명사","임기/재임 기간","선출된 사람이 직책을 맡는 기간","The mayor won a second term.","시장이 재선에 성공했어요.",""]]
 2	학교	명사	semester	학기	səˈmɛstɚ
 2	학교	명사	project	과제/프로젝트/과제물	ˈpɹɑdʒɛkt	[["2","학교","명사","과제/프로젝트/과제물","학교에서 맡은 일","Our science project is almost finished.","과학 과제가 거의 끝났어요.",""],["2","직장","명사","사업/프로젝트/계획","지역 개발","The city approved the housing project.","시에서 주택 사업을 승인했어요.",""]]
 2	학교/직장	명사	note	필기/메모/쪽지	noʊt	[["2","학교/직장","명사","필기/메모/쪽지","짧게 적어 둔 글","I left a note on your desk.","책상에 쪽지를 남겼어요.",""],["3","직장/학교","동사","유의하다/적어 두다/주목하다/언급하다","알림이나 주의 사항","Please note the new date.","바뀐 날짜에 유의해 주세요.",""]]
@@ -1973,7 +1973,7 @@
 2	직장	형용사	monthly	매달의	ˈmʌnθli
 2	직장	형용사	annual	연간의	ˈænjuəl
 2	직장	형용사	regular	정기적인/규칙적인	ˈɹɛɡjəlɚ
-2	직장/사회	명사	position	직책/위치/지위	pəˈzɪʃən
+2	직장	명사	position	직책/직위/일자리/자리	pəˈzɪʃən	[["2","직장","명사","직책/직위/일자리/자리","구인 공고에서 지원할 대상","Is the position still open?","아직 그 자리를 채용 중인가요?",""],["2","일상/여행","명사","위치/자리","지도에 표시된 장소","The blue dot shows your position.","파란 점이 현재 위치를 보여 줘요.",""],["3","사회/직장","명사","입장/견해/태도","어떤 사안에 대한 생각","What's your position on the proposal?","그 제안에 대해 어떤 입장이세요?",""],["3","건강","명사","자세/몸의 위치","편하게 앉거나 누울 때","Find a comfortable position.","편안한 자세를 찾아보세요.",""]]
 3	직장	명사	occupation	직업/직무	ˌɑkjəˈpeɪʃən
 2	자연	명사	branch	나뭇가지/가지	bɹæntʃ	[["2","자연","명사","나뭇가지/가지","나무에서","A bird landed on a branch.","새 한 마리가 나뭇가지에 내려앉았어요.",""],["3","직장","명사","지점/분점","은행이나 가게","Our bank has a branch in Seoul.","우리 은행에는 서울 지점이 있어요.",""]]
 0	건강	명사	head	머리	hɛd	[["0","건강","명사","머리","목 위의 신체 부위","My head hurts.","머리가 아파요.",""],["2","여행","동사","향하다/가다/향해 가다","목적지로 이동할 때","Let's head to the station.","역으로 가요.",""],["3","직장","명사","본부장/책임자/우두머리/장","조직을 이끄는 사람","She's the head of our department.","그분은 우리 부서의 책임자예요.",""]]
@@ -2129,7 +2129,7 @@
 4	직장	명사	retail	소매	ˈɹiˌteɪl
 4	직장	명사	economics	경제학	ˌɛkəˈnɑmɪks
 4	직장	명사	marketing	마케팅	ˈmɑɹkətɪŋ
-3	직장/사회	명사	campaign	캠페인/운동/선거 운동	kæmˈpeɪn
+3	직장/사회	명사	campaign	캠페인/운동/홍보 활동	kæmˈpeɪn	[["3","직장/사회","명사","캠페인/운동/홍보 활동","환경을 보호하기 위한 공동 활동","Our school launched a recycling campaign.","우리 학교가 재활용 캠페인을 시작했어요.",""],["3","사회","명사","선거 운동/선거전","후보자가 유권자를 만날 때","The candidate began her campaign in May.","그 후보는 5월에 선거 운동을 시작했어요.",""],["4","사회","동사","운동을 벌이다/캠페인을 벌이다","특정 목표를 위해 대중에게 호소할 때","Residents plan to campaign for safer roads.","주민들은 더 안전한 도로를 위해 운동을 벌일 계획이에요.",""]]
 4	직장	동사	recruit	모집하다/채용하다	ɹəˈkɹut
 4	직장	동사	resign	사직하다	ɹɪˈzaɪn
 4	직장	동사	supervise	감독하다	ˈsupɚˌvaɪz
@@ -2284,7 +2284,7 @@
 2	기술	명사	microphone	마이크	ˈmaɪkɹəˌfoʊn
 2	기술	명사	cable	케이블/전선	ˈkeɪbəl
 2	기술/자연	명사	electricity	전기	ɪˌlɛkˈtɹɪsəti
-2	기술/자연/사회	명사	power	전력/힘/권력	ˈpaʊɚ
+2	기술/자연	명사	power	전력/전기/전원	ˈpaʊɚ	[["2","기술/자연","명사","전력/전기/전원","콘센트나 배터리와 관련된 에너지","The storm cut off the power.","폭풍으로 전기가 끊겼어요.",""],["3","일상/감정","명사","힘/능력/영향력","사람의 생각을 바꾸는 효과","Stories have the power to change us.","이야기에는 우리를 변화시키는 힘이 있어요.",""],["3","사회","명사","권력/정권/권한","정부를 이끄는 지위","The party came to power last year.","그 정당은 작년에 집권했어요.",""]]
 2	기술/건강/자연	명사	energy	에너지/활력	ˈɛnɚdʒi
 2	기술	동사	click	클릭하다	klɪk
 2	기술	동사	press	누르다/밀다	pɹɛs	[["2","기술","동사","누르다/밀다","버튼을 조작할 때","Press the green button.","초록색 버튼을 누르세요.",""],["3","사회","명사","언론/신문/언론계/취재진/기자단","기자 회견","The mayor spoke to the press.","시장이 언론에 입장을 밝혔어요.",""]]
@@ -2634,7 +2634,7 @@
 4	건강	명사	remedy	치료법/해결책	ˈɹɛmədi
 4	건강	명사	cure	치료법/치유/치료제	kjʊɹ	[["4","건강","명사","치료법/치유/치료제","소설 속 병을 낫게 하는 방법","In the story, they search for a cure.","이야기 속에서 그들은 치료법을 찾아요.",""],["4","건강","동사","치료하다/낫게 하다/고치다/완치하다","동화 속 마법","In the fairy tale, a song can cure the prince.","동화에서는 노래 한 곡으로 왕자의 병을 고칠 수 있어요.",""]]
 4	건강	명사	prevention	예방	pɹiˈvɛnʃən
-3	건강/감정	명사	relief	완화/안도/안심	ɹɪˈlif
+3	건강	명사	relief	완화/경감	ɹɪˈlif	[["3","건강","명사","완화/경감","통증이 줄어들 때","I felt some relief from the pain.","통증이 조금 줄어든 걸 느꼈어요.",""],["3","감정","명사","안도/안심/안도감","걱정이 사라지는 기분","What a relief to hear you're safe!","네가 무사하다니 정말 다행이야!",""],["4","사회","명사","구호/구제/지원","재난 피해 지역의 주민을 도울 때","They raised money for flood relief.","그들은 수해 구호 기금을 모았어요.",""]]
 4	건강	명사	medication	약물/약	ˌmɛdəˈkeɪʃən
 4	건강	명사	antibiotic	항생제	ˌæntibaɪˈɑtɪk
 4	건강	명사	bacterium	세균/박테리아	bækˈtɪɹiəm
@@ -2986,7 +2986,7 @@
 4	감정	동사	motivate	동기를 부여하다	ˈmoʊtəˌveɪt
 4	감정	동사	amuse	즐겁게 하다	əˈmjuz
 4	감정	동사	fascinate	매료하다	ˈfæsəˌneɪt
-4	감정	동사	appeal	마음을 끌다/호소하다	əˈpil
+4	감정/쇼핑	동사	appeal	마음을 끌다/마음에 들다/매력적으로 다가오다	əˈpil	[["4","감정/쇼핑","동사","마음을 끌다/마음에 들다/매력적으로 다가오다","상품이 사람들의 관심을 불러일으킬 때","Bright colors appeal to me.","저는 밝은 색에 마음이 끌려요.",""],["4","사회","동사","호소하다/간청하다","도움을 정중하게 부탁할 때","We appeal to everyone for help.","모두에게 도움을 호소합니다.",""],["4","사회","동사","항소하다/이의를 제기하다","재판의 결정에 불복할 때","They plan to appeal the decision.","그들은 그 결정에 항소할 계획이에요.",""],["4","감정/취미","명사","매력/호소력","사람의 관심을 이끄는 특성","The game has a wide appeal.","그 게임은 많은 사람이 좋아할 만한 매력이 있어요.",""]]
 4	감정	동사	burst	터지다/터뜨리다	bɝst
 4	감정	동사	weep	울다/눈물을 흘리다	wip
 4	감정	동사	sigh	한숨 쉬다	saɪ
@@ -3439,7 +3439,7 @@
 3	자연	명사	peak	산봉우리/정점	pik
 3	자연	명사	slope	비탈/경사면	sloʊp
 3	자연	명사	mountaintop	산꼭대기	ˈmaʊntənˌtɑp
-3	자연	명사	range	산맥/범위	ɹeɪndʒ
+3	자연	명사	range	산맥	ɹeɪndʒ	[["3","자연","명사","산맥","연이어 솟은 산들","The mountain range stretches across two countries.","그 산맥은 두 나라에 걸쳐 뻗어 있어요.",""],["3","직장/쇼핑","명사","범위/폭/다양한 종류","여러 선택지나 가격의 상하한","What price range do you have in mind?","어느 정도 가격대를 생각하세요?",""],["4","사회/쇼핑","동사","범위에 걸치다/다양하다/~에서 ~까지 이르다","두 수치 사이에서 달라질 때","Prices range from ten to fifty dollars.","가격은 10달러에서 50달러까지 다양해요.",""]]
 3	자연	명사	meadow	초원/풀밭	ˈmɛˌdoʊ
 3	자연	명사	bay	만/해안의 만	beɪ
 3	자연	명사	tide	조수/밀물과 썰물	taɪd
@@ -4279,8 +4279,8 @@
 2	직장	명사	kickoff	시작/착수	ˈkɪˌkɔf
 2	직장	명사	follow-up	후속 조치/추가 확인	ˈfɑloʊˌʌp
 2	직장	명사	coworker	직장 동료/동료	ˈkoʊˈwɝkɚ
-2	직장	명사	claim	주장/청구	kleɪm
-2	직장	명사	figure	수치/숫자	ˈfɪɡjɚ
+2	직장/사회	명사	claim	주장/단언	kleɪm	[["2","직장/사회","명사","주장/단언","근거가 있는지 검토할 내용","What evidence supports that claim?","그 주장을 뒷받침하는 근거가 뭔가요?",""],["3","쇼핑/직장","명사","청구/청구서/청구권","피해 보상을 위한 서류","I filed an insurance claim.","보험금을 청구했어요.",""],["3","사회","동사","주장하다/단언하다","사실임을 내세울 때","They claim the report is accurate.","그들은 그 보고서가 정확하다고 주장해요.",""],["3","여행/쇼핑","동사","찾다/수령하다/되찾다","수하물을 돌려받을 때","Where can I claim my bags?","어디서 짐을 찾을 수 있나요?",""]]
+2	직장/학교	명사	figure	수치/숫자	ˈfɪɡjɚ	[["2","직장/학교","명사","수치/숫자","통계 표를 읽을 때","That figure includes tax.","그 수치에는 세금이 포함돼요.",""],["3","사회","명사","인물/유명 인사","특정 분야에서 큰 역할을 한 사람","She was a key figure in the movement.","그녀는 그 운동의 핵심 인물이었어요.",""],["3","학교","명사","그림/도표/도형","교과서에서 번호를 붙인 자료","Look at the figure below.","아래 그림을 보세요.",""],["3","일상","동사","생각하다/판단하다/짐작하다","미국식 대화에서 나름대로 내린 결론","I figure we have an hour left.","한 시간 정도 남은 것 같아요.",""]]
 3	직장	명사	technician	기술자/기사	tɛkˈnɪʃən
 3	직장	명사	representative	대표/담당자	ˌɹɛpɹəˈzɛntətɪv
 3	직장	명사	copywriter	광고 문안 작성자/카피라이터	ˈkɑpiˌɹaɪtɚ
@@ -5231,3 +5231,167 @@
 3	여행	동사	roam	돌아다니다/이리저리 걷다	ɹoʊm
 4	학교	형용사	learned	학식이 깊은/박식한	ˈlɝnɪd
 1	여행	명사	restroom	화장실/공중 화장실	ˈɹɛˌstɹum		Excuse me, where's the restroom?	실례하지만 화장실이 어디예요?	미국에서 식당이나 역의 화장실을 찾을 때 쓰기 좋은 표현이에요.
+2	사회	명사	villager	마을 사람/마을 주민	ˈvɪlɪdʒɚ
+2	사회	명사	township	소도시/행정 구역	ˈtaʊnʃɪp
+2	사회	명사	plaza	광장/쇼핑 단지	ˈplɑzə
+2	사회	명사	synagogue	유대교 회당	ˈsɪnəˌɡɔɡ
+2	사회	명사	chapel	예배당/작은 교회	ˈtʃæpəl
+2	사회	명사	cemetery	공동묘지	ˈsɛməˌtɛɹi
+2	사회	명사	auditorium	강당/객석	ˌɔdəˈtɔɹiəm
+2	사회	명사	ministry	부처	ˈmɪnəstɹi
+2	사회	명사	policewoman	여성 경찰관/여경	pəˈliˌswʊmən
+2	사회	명사	helpline	상담 전화/도움 전화	ˈhɛlpˌlaɪn
+2	사회	명사	hotline	직통 전화/긴급 전화	ˈhɑtˌlaɪn
+2	사회	명사	spectator	관중/구경꾼	ˈspɛkteɪtɚ
+2	사회	명사	participant	참가자/참여자	pɑɹˈtɪsəpənt
+2	사회	명사	organizer	주최자/기획자	ˈɔɹɡəˌnaɪzɚ
+2	사회	명사	sponsor	후원자/후원사	ˈspɑnsɚ
+2	사회	명사	bulletin	공지/속보	ˈbʊlɪtən
+2	사회	명사	newsletter	소식지/뉴스레터	ˈnuzˌlɛtɚ
+2	사회	명사	publisher	발행인/출판사	ˈpʌblɪʃɚ
+2	사회	명사	poll	여론 조사/투표	poʊl
+2	사회	명사	ballot	투표용지/투표	ˈbælət
+2	사회	명사	petition	청원/탄원서	pəˈtɪʃən
+3	사회	명사	citizenship	시민권/국적	ˈsɪtɪzənˌʃɪp
+3	사회	명사	residency	거주/거주 자격	ˈɹɛzɪdənsi
+3	사회	명사	inhabitant	거주민/주민	ɪnˈhæbətənt
+3	사회	명사	household	가구/세대	ˈhaʊsˌhoʊld
+3	사회	명사	outsider	외부인/문외한	aʊtˈsaɪdɚ
+3	사회	명사	emigration	해외 이주/국외 이민	ˌɛməˈɡɹeɪʃən
+3	사회	명사	asylum	망명/보호	əˈsaɪləm
+3	사회	명사	minority	소수 집단/소수	maɪˈnɔɹəti
+3	사회	명사	majority	다수/대다수	məˈdʒɔɹəti
+3	사회	명사	infant	영아/유아	ˈɪnfənt
+3	사회	명사	toddler	걸음마를 배우는 아이/유아	ˈtɑdlɚ
+3	사회	명사	youngster	어린이/청소년	ˈjʌŋstɚ
+3	사회	명사	adolescent	청소년/사춘기 아이	ˌædəˈlɛsənt
+3	사회	명사	retiree	은퇴자/퇴직자	ɹiˈtaɪˈɹi
+3	사회	명사	pensioner	연금 수령자	ˈpɛnʃənɚ
+3	사회	명사	guardian	보호자/후견인	ˈɡɑɹdiən
+3	사회	명사	orphan	고아	ˈɔɹfən
+3	사회	명사	ancestor	조상	ˈænˌsɛstɚ
+3	사회	명사	descendant	후손/자손	dɪˈsɛndənt
+3	사회	명사	ancestry	혈통/가계	ˈænsɛstɹi
+3	사회	명사	ethnicity	민족적 배경/민족성	ɛθˈnɪsɪti
+3	사회	명사	gender	성별/젠더	ˈdʒɛndɚ
+3	사회	명사	ritual	의식/의례	ˈɹɪtʃuəl
+3	사회	명사	worship	예배/숭배	ˈwɝʃəp
+3	사회	명사	prejudice	편견/선입견	ˈpɹɛdʒədɪs
+3	사회	명사	stereotype	고정관념/정형화된 이미지	ˈstɛɹiəˌtaɪp
+3	사회	명사	bias	편향/편견	ˈbaɪəs
+3	사회	명사	discrimination	차별	dɪˌskɹɪməˈneɪʃən
+3	사회	명사	racism	인종 차별/인종주의	ˈɹeɪˌsɪzəm
+3	사회	명사	injustice	부당함/불의	ˌɪnˈdʒʌstɪs
+3	사회	명사	privilege	특권/특혜	ˈpɹɪvlədʒ
+3	사회	명사	inclusion	포용/포함	ˌɪnˈkluʒən
+3	사회	명사	tolerance	관용/포용력	ˈtɑlɚəns
+3	사회	명사	liberty	자유	ˈlɪbɚˌti
+3	사회	명사	unity	단결/통합	ˈjunəti
+3	사회	명사	solidarity	연대/결속	ˌsɑləˈdɛɹəti
+3	사회	명사	welfare	복지/안녕	ˈwɛlˌfɛɹ
+3	사회	명사	homelessness	노숙 문제/주거지 상실	ˈhoʊmləsnəs
+3	사회	명사	famine	기근	ˈfæmən
+3	사회	명사	utility	공공 서비스/공공요금	juˈtɪləti
+3	사회	명사	sewage	하수/오수	ˈsuədʒ
+3	사회	명사	drainage	배수/배수 시설	ˈdɹeɪnədʒ
+3	사회	명사	landfill	쓰레기 매립지	ˈlændˌfɪl
+3	사회	명사	dump	쓰레기장	dʌmp
+3	사회	명사	renovation	개보수/새 단장	ˌɹɛnəˈveɪʃən
+3	사회	명사	publicity	홍보/세간의 관심	pəˈblɪsəti
+3	사회	명사	evacuation	대피/피난	ɪˌvækjəˈweɪʃən
+3	사회/학교	명사	aid	원조/지원/도움/구호	eɪd	[["3","사회/학교","명사","원조/지원/도움/구호","어려운 상황에서 제공하는 자원","Students can apply for financial aid.","학생들은 재정 지원을 신청할 수 있어요.",""],["4","건강/사회","동사","돕다/지원하다/도움을 주다","회복에 보탬이 될 때","The program aims to aid recovery.","그 프로그램은 회복을 돕는 것이 목표예요.",""]]
+3	사회	명사	fundraiser	모금 행사/모금 활동가	ˈfʌnˌdɹeɪzɚ
+3	사회	명사	nonprofit	비영리 단체	nɑnˈpɹɑfət
+3	사회	명사	foundation	재단	faʊnˈdeɪʃən
+3	사회/학교	명사	grant	보조금/지원금/연구비	ɡɹænt	[["3","사회/학교","명사","보조금/지원금/연구비","프로젝트를 위해 받은 돈","We received a grant to study local birds.","지역의 조류를 연구할 지원금을 받았어요.",""],["4","직장/사회","동사","허가하다/부여하다/승인하다","신청한 권한을 줄 때","Only the manager can grant access.","관리자만 접근 권한을 줄 수 있어요.",""]]
+3	사회	명사	allowance	수당	əˈlaʊəns
+3	사회	명사	outreach	지역 사회 지원 활동/봉사 활동	ˈaʊˌtɹitʃ
+3	사회	동사	disapprove	찬성하지 않다/못마땅해하다	ˌdɪsəˈpɹuv
+3	사회	동사	boycott	불매하다/참여를 거부하다	ˈbɔɪˌkɑt
+3	사회	동사	immigrate	이민 오다	ˈɪməˌɡɹeɪt
+3	사회	동사	emigrate	이민 가다/다른 나라로 이주하다	ˈɛməˌɡɹeɪt
+3	사회	동사	adopt	입양하다	əˈdɑpt
+3	사회	동사	mourn	애도하다/슬퍼하다	mɔɹn
+3	사회	동사	evacuate	대피하다	ɪˈvækjəˌeɪt
+3	사회	동사	reform	개혁하다	ɹəˈfɔɹm
+3	사회	형용사	suburban	교외의	səˈbɝbən
+3	사회	형용사	municipal	시립의/지방 자치의	mjuˈnɪsəpəl
+3	사회	형용사	residential	주거용의/주택가의	ˌɹɛzɪˈdɛnʃəl
+3	사회	형용사	industrial	산업의	ˌɪnˈdʌstɹiəl
+3	사회	형용사	ethnic	민족의/인종의	ˈɛθnɪk
+3	사회	형용사	racial	인종의/인종에 관한	ˈɹeɪʃəl
+3	사회	형용사	multicultural	다문화의/여러 문화가 공존하는	ˌmʌltiˈkʌltʃɚəl
+3	사회	형용사	diverse	다양한	daɪˈvɝs
+3	사회	형용사	unequal	불평등한/동등하지 않은	əˈnikwəl
+3	사회	형용사	unemployed	실업 상태인/직장이 없는	ˌʌnɛmˈplɔɪd
+3	사회	형용사	retired	은퇴한/퇴직한	ɹɪˈtaɪɹd
+3	사회	형용사	passive	수동적인/소극적인	ˈpæsɪv
+3	사회	형용사	voluntary	자발적인/자원봉사의	ˈvɑləntɛɹi
+3	사회	형용사	compulsory	의무적인/필수의	kəmˈpʌlsɚi
+3	사회	형용사	charitable	자선의/관대한	ˈtʃæɹətəbəl
+3	사회	형용사	unwilling	꺼리는/마지못해 하는	ənˈwɪlɪŋ
+3	사회	부사	publicly	공개적으로/공식적으로	ˈpʌblɪkli
+4	사회	명사	municipality	지방 자치 단체/자치구	ˌmjunɪsəˈpæləti
+4	사회	명사	mayoralty	시장직	ˈmeɪɚəlti
+4	사회	명사	councilor	지방 의회 의원/시의원	ˈkaʊnsəlɚ
+4	사회	명사	commissioner	위원/청장	kəˈmɪʃənɚ
+4	사회	명사	presidency	대통령직/회장직	ˈpɹɛzədənsi
+4	사회	명사	senate	상원	ˈsɛnət
+4	사회	명사	congressman	하원 의원/의원	ˈkɑŋɡɹəsmən
+4	사회	명사	legislature	입법부/의회	ˈlɛdʒəˌsleɪtʃɚ
+4	사회	명사	legislator	입법자/국회 의원	ˈlɛdʒəˌsleɪtɚ
+4	사회	명사	ambassador	대사/홍보 대사	æmˈbæsədɚ
+4	사회	명사	diplomat	외교관	ˈdɪpləˌmæt
+4	사회	명사	diplomacy	외교/외교술	dɪˈploʊməsi
+4	사회	명사	treaty	조약/협정	ˈtɹiti
+4	사회	명사	alliance	동맹/연합	əˈlaɪəns
+4	사회	명사	coalition	연립 정부/연합	ˌkoʊəˈlɪʃən
+4	사회	명사	opposition	반대/야당	ˌɑpəˈzɪʃən
+4	사회	명사	nomination	지명/후보 추천	ˌnɑməˈneɪʃən
+4	사회	명사	nominee	지명자/후보자	ˌnɑməˈni
+4	사회	명사	electorate	유권자 전체/선거인단	ɪˈlɛktɚət
+4	사회	명사	referendum	국민 투표/주민 투표	ˌɹɛfɚˈɛndəm
+4	사회	명사	turnout	투표율/참석자 수	ˈtɝˌnaʊt
+4	사회	명사	constituency	선거구/지지층	kənˈstɪtʃuənsi
+4	사회	명사	mandate	권한/위임	ˈmænˌdeɪt
+4	사회	명사	chamber	의회/회의실	ˈtʃeɪmbɚ
+4	사회	명사	assembly	의회/집회	əˈsɛmbli
+4	사회	명사	agency	기관	ˈeɪdʒənsi
+4	사회	명사	administration	행정부/행정	ædˌmɪnɪˈstɹeɪʃən
+4	사회	명사	bureau	부서/국	ˈbjʊɹoʊ
+4	사회	명사	bureaucracy	관료제/관료주의	bjʊˈɹɑkɹəsi
+4	사회	명사	constitution	헌법/구성	ˌkɑnstəˈtuʃən
+4	사회	명사	monarchy	군주제/왕정	ˈmɑnɑɹki
+4	사회	명사	dictatorship	독재 정권/독재	dɪkˈteɪtɚˌʃɪp
+4	사회	명사	regime	정권/체제	ɹəˈʒim
+4	사회	명사	ideology	이념/사상	ˌaɪdiˈɑlədʒi
+4	사회	명사	socialism	사회주의	ˈsoʊʃəˌlɪzəm
+4	사회	명사	capitalism	자본주의	ˈkæpɪtəˌlɪzəm
+4	사회	명사	nationalism	민족주의/국가주의	ˈnæʃənəˌlɪzəm
+4	사회	명사	sovereignty	주권/통치권	ˈsɑvɹənti
+4	사회	명사	autonomy	자치권/자율성	ɔˈtɑnəmi
+4	사회	명사	boundary	경계	ˈbaʊndɚi
+4	사회	명사	frontier	국경 지대/미개척 분야	fɹənˈtɪɹ
+4	사회	명사	mainland	본토/대륙	ˈmeɪnˌlænd
+4	사회	명사	colony	식민지/군집	ˈkɑləni
+4	사회	명사	dynasty	왕조	ˈdaɪnəsti
+4	사회	명사	monarch	군주	ˈmɑˌnɑɹk
+4	사회	명사	reign	통치 기간/치세	ɹeɪn
+4	사회	명사	revolution	혁명	ˌɹɛvəˈluʃən
+4	사회	명사	revolt	반란/봉기	ɹɪˈvoʊlt
+4	사회	명사	rebellion	반란/저항	ɹɪˈbɛljən
+4	사회	명사	uprising	봉기/반란	əˈpɹaɪzɪŋ
+4	사회	명사	riot	폭동/소요	ˈɹaɪət
+4	사회	명사	sanction	제재/제재 조치/처벌	ˈsæŋkʃən	[["4","사회","명사","제재/제재 조치/처벌","규정 위반에 대한 불이익","The league can impose a sanction for breaking the rules.","연맹은 규정 위반에 대해 제재를 가할 수 있어요.",""],["5","사회/직장","명사","승인/인가/허가","공식적으로 동의를 얻을 때","The plan has the board's sanction.","계획이 이사회의 승인을 받았어요.",""],["5","사회/직장","동사","승인하다/허가하다/인가하다","기관에서 새로운 사업을 받아들일 때","The committee agreed to sanction the project.","위원회는 사업을 승인하기로 했어요.",""],["5","사회","동사","제재하다/처벌하다","규칙을 어긴 조직에 불이익을 줄 때","The board may sanction teams that break the rules.","이사회는 규칙을 어긴 팀을 제재할 수 있어요.",""]]
+4	사회	명사	embargo	금수 조치/통상 금지	ɛmˈbɑɹɡoʊ
+4	사회	명사	intervention	개입/중재	ˌɪntɚˈvɛnʃən
+4	사회	명사	invasion	침공/침입	ˌɪnˈveɪʒən
+4	사회	명사	troop	부대/무리	tɹup
+4	사회	명사	veteran	참전 군인/베테랑	ˈvɛtɚən
+4	사회	명사	civilian	민간인	səˈvɪljən
+4	사회	명사	casualty	사상자/피해자	ˈkæʒəwəlti
+4	사회	명사	truce	휴전/중지	tɹus
+4	사회	명사	ceasefire	휴전/정전	ˈsisˈfaɪɚ
+4	사회	명사	reconciliation	화해/조정	ˌɹɛkənˌsɪliˈeɪʃən
+4	사회	명사	reconstruction	재건/복원	ˌɹikənˈstɹʌkʃən
+4	사회	명사	reunification	재통일/통일	ɹiˌunəfəˈkeɪʃən

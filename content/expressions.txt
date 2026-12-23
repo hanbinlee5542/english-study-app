@@ -63,3 +63,8 @@
 3|직장|cover for|대신 일하다/대신 맡다/대신 근무하다|Can you cover for me on Friday?|금요일에 나 대신 근무해 줄 수 있어?|for 뒤에는 자리를 비우는 사람을 붙여요.|covers for;covered for;covering for
 3|자연|hold up|유지되다/계속되다/버티다|I hope the weather holds up.|날씨가 계속 좋으면 좋겠어요.|날씨가 계속 좋거나 물건이 오래 견딜 때 쓸 수 있어요.|holds up;held up;holding up
 3|직장|type up|문서로 정리하다/타이핑해서 정리하다/타자로 치다|Please type up these notes.|이 메모를 문서로 정리해 주세요.|손으로 써 둔 글을 키보드로 입력해서 정리하는 상황이에요.|types up;typed up;typing up
+2|여행|baggage claim ticket|수하물 확인표/수하물 인환증/수하물 보관증|May I see your baggage claim ticket?|수하물 확인표를 보여 주실래요?|짐을 부치거나 맡길 때 받은 표를 가리켜요. baggage claim은 공항에서 짐을 찾는 장소예요.|baggage claim tickets
+1|여행|post office|우체국|The post office is next to the bank.|우체국은 은행 옆에 있어요.|편지나 소포를 보내는 곳을 말해요.|post offices
+2|여행|car rental|렌터카 대여/자동차 대여/렌터카|How much is a car rental for one day?|하루 자동차 대여료가 얼마예요?|대여한 차 자체는 a rental car라고 해요.|car rentals
+3|사회|solar power|태양광 발전/태양 에너지/태양광 전력|The school runs on solar power.|그 학교는 태양광 전력으로 운영돼요.|power는 여기서 전력을 가리켜요. run on 뒤에는 사용되는 에너지원을 붙여요.
+4|사회|take office|취임하다/임기를 시작하다|The new mayor takes office in January.|새 시장은 1월에 취임해요.|목적어 office 앞에 관사를 붙이지 않아요.|takes office;took office;taken office;taking office

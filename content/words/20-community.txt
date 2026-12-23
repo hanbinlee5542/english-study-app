@@ -1,0 +1,27 @@
+# 이웃과 공공장소, 지역 소식
+@2 사회 명사
+villager 마을 사람/마을 주민;township 소도시/행정 구역;plaza 광장/쇼핑 단지;synagogue 유대교 회당;chapel 예배당/작은 교회;cemetery 공동묘지;auditorium 강당/객석;ministry 부처;policewoman 여성 경찰관/여경;helpline 상담 전화/도움 전화
+hotline 직통 전화/긴급 전화;spectator 관중/구경꾼;participant 참가자/참여자;organizer 주최자/기획자;sponsor 후원자/후원사;bulletin 공지/속보;newsletter 소식지/뉴스레터;publisher 발행인/출판사;poll 여론 조사/투표;ballot 투표용지/투표
+petition 청원/탄원서
+@3 사회 명사
+citizenship 시민권/국적;residency 거주/거주 자격;inhabitant 거주민/주민;household 가구/세대;outsider 외부인/문외한;emigration 해외 이주/국외 이민;asylum 망명/보호;minority 소수 집단/소수;majority 다수/대다수;infant 영아/유아
+toddler 걸음마를 배우는 아이/유아;youngster 어린이/청소년;adolescent 청소년/사춘기 아이;retiree 은퇴자/퇴직자;pensioner 연금 수령자;guardian 보호자/후견인;orphan 고아;ancestor 조상;descendant 후손/자손;ancestry 혈통/가계
+ethnicity 민족적 배경/민족성;gender 성별/젠더;ritual 의식/의례;worship 예배/숭배;prejudice 편견/선입견;stereotype 고정관념/정형화된 이미지;bias 편향/편견;discrimination 차별;racism 인종 차별/인종주의;injustice 부당함/불의
+privilege 특권/특혜;inclusion 포용/포함;tolerance 관용/포용력;liberty 자유;unity 단결/통합;solidarity 연대/결속;welfare 복지/안녕;homelessness 노숙 문제/주거지 상실;famine 기근;utility 공공 서비스/공공요금
+sewage 하수/오수;drainage 배수/배수 시설;landfill 쓰레기 매립지;dump 쓰레기장;renovation 개보수/새 단장;publicity 홍보/세간의 관심;evacuation 대피/피난;aid 원조;fundraiser 모금 행사/모금 활동가;nonprofit 비영리 단체
+foundation 재단;grant 보조금;allowance 수당;outreach 지역 사회 지원 활동/봉사 활동
+@3 사회 동사
+disapprove 찬성하지 않다/못마땅해하다;boycott 불매하다/참여를 거부하다;immigrate 이민 오다;emigrate 이민 가다/다른 나라로 이주하다;adopt 입양하다;mourn 애도하다/슬퍼하다;evacuate 대피하다;reform 개혁하다
+@3 사회 형용사
+suburban 교외의;municipal 시립의/지방 자치의;residential 주거용의/주택가의;industrial 산업의;ethnic 민족의/인종의;racial 인종의/인종에 관한;multicultural 다문화의/여러 문화가 공존하는;diverse 다양한;unequal 불평등한/동등하지 않은;unemployed 실업 상태인/직장이 없는
+retired 은퇴한/퇴직한;passive 수동적인/소극적인;voluntary 자발적인/자원봉사의;compulsory 의무적인/필수의;charitable 자선의/관대한;unwilling 꺼리는/마지못해 하는
+@3 사회 부사
+publicly 공개적으로/공식적으로
+@4 사회 명사
+municipality 지방 자치 단체/자치구;mayoralty 시장직;councilor 지방 의회 의원/시의원;commissioner 위원/청장;presidency 대통령직/회장직;senate 상원;congressman 하원 의원/의원;legislature 입법부/의회;legislator 입법자/국회 의원;ambassador 대사/홍보 대사
+diplomat 외교관;diplomacy 외교/외교술;treaty 조약/협정;alliance 동맹/연합;coalition 연립 정부/연합;opposition 반대/야당;nomination 지명/후보 추천;nominee 지명자/후보자;electorate 유권자 전체/선거인단;referendum 국민 투표/주민 투표
+turnout 투표율/참석자 수;constituency 선거구/지지층;mandate 권한/위임;chamber 의회/회의실;assembly 의회/집회;agency 기관;administration 행정부/행정;bureau 부서/국;bureaucracy 관료제/관료주의;constitution 헌법/구성
+monarchy 군주제/왕정;dictatorship 독재 정권/독재;regime 정권/체제;ideology 이념/사상;socialism 사회주의;capitalism 자본주의;nationalism 민족주의/국가주의;sovereignty 주권/통치권;autonomy 자치권/자율성;boundary 경계
+frontier 국경 지대/미개척 분야;mainland 본토/대륙;colony 식민지/군집;dynasty 왕조;monarch 군주;reign 통치 기간/치세;revolution 혁명;revolt 반란/봉기;rebellion 반란/저항;uprising 봉기/반란
+riot 폭동/소요;sanction 제재/승인;embargo 금수 조치/통상 금지;intervention 개입/중재;invasion 침공/침입;troop 부대/무리;veteran 참전 군인/베테랑;civilian 민간인;casualty 사상자/피해자;truce 휴전/중지
+ceasefire 휴전/정전;reconciliation 화해/조정;reconstruction 재건/복원;reunification 재통일/통일

@@ -1,0 +1,46 @@
+# 사회, 직장과 일상에서 쓰는 서로 다른 의미
+sanction|4|사회|명사|제재/제재 조치/처벌|규정 위반에 대한 불이익|The league can impose a sanction for breaking the rules.|연맹은 규정 위반에 대해 제재를 가할 수 있어요.
+sanction|5|사회/직장|명사|승인/인가/허가|공식적으로 동의를 얻을 때|The plan has the board's sanction.|계획이 이사회의 승인을 받았어요.
+sanction|5|사회/직장|동사|승인하다/허가하다/인가하다|기관에서 새로운 사업을 받아들일 때|The committee agreed to sanction the project.|위원회는 사업을 승인하기로 했어요.
+sanction|5|사회|동사|제재하다/처벌하다|규칙을 어긴 조직에 불이익을 줄 때|The board may sanction teams that break the rules.|이사회는 규칙을 어긴 팀을 제재할 수 있어요.
+grant|3|사회/학교|명사|보조금/지원금/연구비|프로젝트를 위해 받은 돈|We received a grant to study local birds.|지역의 조류를 연구할 지원금을 받았어요.
+grant|4|직장/사회|동사|허가하다/부여하다/승인하다|신청한 권한을 줄 때|Only the manager can grant access.|관리자만 접근 권한을 줄 수 있어요.
+aid|3|사회/학교|명사|원조/지원/도움/구호|어려운 상황에서 제공하는 자원|Students can apply for financial aid.|학생들은 재정 지원을 신청할 수 있어요.
+aid|4|건강/사회|동사|돕다/지원하다/도움을 주다|회복에 보탬이 될 때|The program aims to aid recovery.|그 프로그램은 회복을 돕는 것이 목표예요.
+relief|3|건강|명사|완화/경감|통증이 줄어들 때|I felt some relief from the pain.|통증이 조금 줄어든 걸 느꼈어요.
+relief|3|감정|명사|안도/안심/안도감|걱정이 사라지는 기분|What a relief to hear you're safe!|네가 무사하다니 정말 다행이야!
+relief|4|사회|명사|구호/구제/지원|재난 피해 지역의 주민을 도울 때|They raised money for flood relief.|그들은 수해 구호 기금을 모았어요.
+claim|2|직장/사회|명사|주장/단언|근거가 있는지 검토할 내용|What evidence supports that claim?|그 주장을 뒷받침하는 근거가 뭔가요?
+claim|3|쇼핑/직장|명사|청구/청구서/청구권|피해 보상을 위한 서류|I filed an insurance claim.|보험금을 청구했어요.
+claim|3|사회|동사|주장하다/단언하다|사실임을 내세울 때|They claim the report is accurate.|그들은 그 보고서가 정확하다고 주장해요.
+claim|3|여행/쇼핑|동사|찾다/수령하다/되찾다|수하물을 돌려받을 때|Where can I claim my bags?|어디서 짐을 찾을 수 있나요?
+term|2|학교|명사|학기|수업을 듣는 기간|The new term starts on Monday.|월요일에 새 학기가 시작돼요.
+term|3|학교/기술|명사|용어/전문 용어/말|어떤 개념의 이름|What does this technical term mean?|이 기술 용어는 무슨 뜻이에요?
+term|4|사회|명사|임기/재임 기간|선출된 사람이 직책을 맡는 기간|The mayor won a second term.|시장이 재선에 성공했어요.
+power|2|기술/자연|명사|전력/전기/전원|콘센트나 배터리와 관련된 에너지|The storm cut off the power.|폭풍으로 전기가 끊겼어요.
+power|3|일상/감정|명사|힘/능력/영향력|사람의 생각을 바꾸는 효과|Stories have the power to change us.|이야기에는 우리를 변화시키는 힘이 있어요.
+power|3|사회|명사|권력/정권/권한|정부를 이끄는 지위|The party came to power last year.|그 정당은 작년에 집권했어요.
+campaign|3|직장/사회|명사|캠페인/운동/홍보 활동|환경을 보호하기 위한 공동 활동|Our school launched a recycling campaign.|우리 학교가 재활용 캠페인을 시작했어요.
+campaign|3|사회|명사|선거 운동/선거전|후보자가 유권자를 만날 때|The candidate began her campaign in May.|그 후보는 5월에 선거 운동을 시작했어요.
+campaign|4|사회|동사|운동을 벌이다/캠페인을 벌이다|특정 목표를 위해 대중에게 호소할 때|Residents plan to campaign for safer roads.|주민들은 더 안전한 도로를 위해 운동을 벌일 계획이에요.
+court|2|취미|명사|코트/경기장|테니스나 농구 경기를 하는 곳|The tennis court is wet.|테니스 코트가 젖어 있어요.
+court|3|사회|명사|법원/법정/재판소|판사가 사건을 심리하는 곳|He appeared in court yesterday.|그는 어제 법정에 출석했어요.
+court|4|사회|명사|궁정/왕실|왕과 신하들이 지내던 곳|The poet lived at court for years.|그 시인은 몇 해 동안 궁정에서 살았어요.
+host|3|여행/일상|명사|주인/집주인/주최자/초대한 사람|집에 손님을 초대했을 때|Our host made us feel at home.|집주인이 편히 지낼 수 있도록 배려해 줬어요.
+host|3|사회/취미|명사|진행자/사회자|방송에서 출연자에게 질문하는 사람|The host introduced the guests.|진행자가 초대 손님을 소개했어요.
+host|3|사회/취미|동사|주최하다/개최하다/열다|행사를 맡아서 진행할 때|Our city will host the festival.|우리 도시에서 축제를 개최할 거예요.
+figure|2|직장/학교|명사|수치/숫자|통계 표를 읽을 때|That figure includes tax.|그 수치에는 세금이 포함돼요.
+figure|3|사회|명사|인물/유명 인사|특정 분야에서 큰 역할을 한 사람|She was a key figure in the movement.|그녀는 그 운동의 핵심 인물이었어요.
+figure|3|학교|명사|그림/도표/도형|교과서에서 번호를 붙인 자료|Look at the figure below.|아래 그림을 보세요.
+figure|3|일상|동사|생각하다/판단하다/짐작하다|미국식 대화에서 나름대로 내린 결론|I figure we have an hour left.|한 시간 정도 남은 것 같아요.
+range|3|자연|명사|산맥|연이어 솟은 산들|The mountain range stretches across two countries.|그 산맥은 두 나라에 걸쳐 뻗어 있어요.
+range|3|직장/쇼핑|명사|범위/폭/다양한 종류|여러 선택지나 가격의 상하한|What price range do you have in mind?|어느 정도 가격대를 생각하세요?
+range|4|사회/쇼핑|동사|범위에 걸치다/다양하다/~에서 ~까지 이르다|두 수치 사이에서 달라질 때|Prices range from ten to fifty dollars.|가격은 10달러에서 50달러까지 다양해요.
+position|2|직장|명사|직책/직위/일자리/자리|구인 공고에서 지원할 대상|Is the position still open?|아직 그 자리를 채용 중인가요?
+position|2|일상/여행|명사|위치/자리|지도에 표시된 장소|The blue dot shows your position.|파란 점이 현재 위치를 보여 줘요.
+position|3|사회/직장|명사|입장/견해/태도|어떤 사안에 대한 생각|What's your position on the proposal?|그 제안에 대해 어떤 입장이세요?
+position|3|건강|명사|자세/몸의 위치|편하게 앉거나 누울 때|Find a comfortable position.|편안한 자세를 찾아보세요.
+appeal|4|감정/쇼핑|동사|마음을 끌다/마음에 들다/매력적으로 다가오다|상품이 사람들의 관심을 불러일으킬 때|Bright colors appeal to me.|저는 밝은 색에 마음이 끌려요.
+appeal|4|사회|동사|호소하다/간청하다|도움을 정중하게 부탁할 때|We appeal to everyone for help.|모두에게 도움을 호소합니다.
+appeal|4|사회|동사|항소하다/이의를 제기하다|재판의 결정에 불복할 때|They plan to appeal the decision.|그들은 그 결정에 항소할 계획이에요.
+appeal|4|감정/취미|명사|매력/호소력|사람의 관심을 이끄는 특성|The game has a wide appeal.|그 게임은 많은 사람이 좋아할 만한 매력이 있어요.

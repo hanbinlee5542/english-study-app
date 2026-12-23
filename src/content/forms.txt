@@ -185,6 +185,8 @@ stir stirs stirred stirring
 program programs programmed programming
 panic panics panicked panicking
 @noun
+congressman congressmen
+policewoman policewomen
 child children
 person people
 man men

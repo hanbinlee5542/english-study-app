@@ -1,5 +1,5 @@
-import {useMemo,useState} from 'react'
-import {Check,ChevronDown,GraduationCap,Play,SlidersHorizontal, Sparkles, ChevronRight,Infinity as InfinityIcon} from 'lucide-react'
+import {useEffect,useMemo,useRef,useState} from 'react'
+import {ArrowUp,Check,ChevronDown,GraduationCap,Play,SlidersHorizontal, Sparkles, ChevronRight,Infinity as InfinityIcon} from 'lucide-react'
 import {useApp} from '../app'
 import {grades,gradeLabels,levels,taskLabel,taskTypes,type Config,type Task,topics,initialConfig} from '../domain/model'
 import {exampleForSet} from '../domain/selection'
@@ -9,6 +9,17 @@ import { Toggle } from './primitives'
 export function Learn(){
  const {profile:p,bank,progress,changePrefs,start,setOverlay,route,active,go}=useApp()
  const c=p.prefs.config
+ const levelsTitle=useRef<HTMLHeadingElement>(null)
+ const settingsTitle=useRef<HTMLHeadingElement>(null)
+ const summary=useRef<HTMLDivElement>(null)
+ const [atSettings,setAtSettings]=useState(false)
+ useEffect(()=>{
+  const panel=settingsTitle.current?.closest('aside')
+  if(!panel||!window.IntersectionObserver)return
+  const observer=new IntersectionObserver(([entry])=>setAtSettings(entry.isIntersecting),{rootMargin:'0px 0px -215px'})
+  observer.observe(panel)
+  return ()=>observer.disconnect()
+ },[])
  const [open,setOpen]=useState(route.id==='settings')
  const [ownSize,setOwnSize]=useState(![5,10,20,0].includes(c.size))
  const [sizeValue,setSize]=useState(String(c.size||10))
@@ -39,6 +50,11 @@ export function Learn(){
  const suggestions=useMemo(()=>invalidSize?[]:suggestChanges(bank,c,count),[bank,c,count,invalidSize])
  const applied=undo&&undo.expected===JSON.stringify(c)?undo:undefined
  const unavailable=c.types.filter(t=>!pool.some(i=>useable(i,t)))
+ const jump=()=>{
+  const target=atSettings?levelsTitle.current:!count&&!invalidSize?summary.current:settingsTitle.current
+  target?.focus({preventScroll:true})
+  target?.scrollIntoView({block:'start'})
+ }
  const play=()=>{
   if(count&&!invalidSize)start(desc+' 학습',preview.rows,c.size?undefined:c)
  }
@@ -49,7 +65,7 @@ export function Learn(){
     {active.map(s=><button key={s.id} className="link-row" onClick={()=>go('study',s.id)}><Play size={18}/><span>{s.title}<small>{s.queue.slice(0,s.cursor).filter(q=>!q.retry).length}문제 완료</small></span><ChevronRight size={18}/></button>)}
    </div>}
    <section>
-    <div className="section-heading"><h2>학습 단계</h2><button className="text-action accent" onClick={()=>setOverlay({type:'diagnosis'})}><GraduationCap size={18}/> 실력 진단</button></div>
+    <div className="section-heading"><h2 ref={levelsTitle} tabIndex={-1}>학습 단계</h2><button className="text-action accent" onClick={()=>setOverlay({type:'diagnosis'})}><GraduationCap size={18}/> 실력 진단</button></div>
     <div className="levels">{levels.map((label,i)=><button className="paper level" key={label} aria-pressed={c.level===i+1} onClick={()=>setLevel(i+1)}>
      <span className="level-no">Lv. {i+1}</span><strong>{label}</strong>
      <span className="indicator">{c.level===i+1&&<Check size={14} strokeWidth={3}/>}</span>
@@ -69,23 +85,25 @@ export function Learn(){
    </section>
    <section className="paper pad stack">
     <div className="spread"><h2>문제 유형</h2><button className="text-action accent" onClick={()=>change({types:recommendedTypes(c.level),manualTypes:false})}><Sparkles size={15}/> 추천 구성</button></div>
-    <div className="chips">{taskTypes.map(t=>{
+    <div className="chips type-options">{taskTypes.filter(t=>supported.has(t)||c.types.includes(t)).map(t=>{
       const enabled=supported.has(t)||c.types.includes(t)&&c.types.length>1
-      return <button key={t} disabled={!enabled} aria-pressed={c.types.includes(t)} onClick={()=>toggle(t)}>{c.types.includes(t)&&<Check size={15}/>}{taskLabel(t)}</button>
+      return <button key={t} disabled={!enabled} aria-pressed={c.types.includes(t)} onClick={()=>toggle(t)}>{c.types.includes(t)&&<Check size={15}/>}<span>{taskLabel(t)}</span></button>
     })}</div>
     {incompatible.length?<p className="sub unavailable-types" role="status">
      {incompatible.map(taskLabel).join(', ')} 유형은 Lv. {c.level}에서 쓸 수 없어요. {count?'나머지 유형으로 연습할 수 있어요.':'다른 유형을 선택하거나 추천 구성을 눌러 주세요.'}
-    </p>:<p className="sub">여러 유형을 함께 연습할 수 있어요. 그림 묘사는 3~4단계에서 제공해요.</p>}
+    </p>:<p className="sub">여러 유형을 함께 고를 수 있어요.{!supported.has('describe')&&' 그림 묘사는 Lv. 3·4에서 선택해요.'}</p>}
    </section>
    <section className="paper pad stack">
-    <h2>학습 주제</h2>
-    <div className="chips">{['',...topics].map(t=><button key={t} aria-pressed={c.topic===t} onClick={()=>change({topic:t})}>{t||'전체 랜덤'}</button>)}</div>
+    <div className="spread"><h2>학습 주제</h2>
+     <button className="text-action all-topics" aria-pressed={!c.topic} onClick={()=>change({topic:''})}>{!c.topic&&<Check size={15}/>}전체 랜덤</button>
+    </div>
+    <div className="chips topic-options">{topics.map(t=><button key={t} aria-pressed={c.topic===t} onClick={()=>change({topic:c.topic===t?'':t})}>{t}</button>)}</div>
     <input value={c.query} type="search" onChange={e=>change({query:e.target.value})} aria-label="주제 직접 입력" placeholder="주제나 단어로 검색해 보세요" maxLength={80}/>
    </section>
   </div>
   <aside className="stack panel-side">
    <section className="paper pad stack">
-    <div className="spread"><h2>학습 설정</h2><button className="text-action" onClick={()=>{setUndo(undefined);changePrefs({config:initialConfig});setOwnSize(false);go('learn')}}>초기화</button></div>
+    <div className="spread"><h2 ref={settingsTitle} tabIndex={-1}>학습 설정</h2><button className="text-action" onClick={()=>{setUndo(undefined);changePrefs({config:initialConfig});setOwnSize(false);go('learn')}}>초기화</button></div>
     <div className="stack tight"><h3>문제 수</h3>
     <div className="chips">{[5,10,20,0].map(n=><button key={n} aria-pressed={!ownSize&&c.size===n} onClick={()=>{setOwnSize(false);change({size:n})}}>{n?n+'개':<><InfinityIcon size={16}/>무제한</>}</button>)}
     <button aria-pressed={ownSize} onClick={()=>{setOwnSize(true);setSize(String(c.size||10));change({size:c.size||10})}}>직접 입력</button></div>
@@ -97,7 +115,7 @@ export function Learn(){
      <label>복습 비율<select value={c.review} onChange={e=>change({review:+e.target.value})}><option value={-1}>자동 조절 (기본 40%)</option>{Array.from({length:11},(_,i)=><option value={i*10} key={i}>{i*10}%</option>)}</select></label>
      <Toggle label="엄격하게 채점" note="대소문자와 구두점까지 확인해요." checked={p.prefs.strict} onChange={strict=>changePrefs({strict})}/>
     </div>}
-    <div className="preview stack tight" aria-live="polite">
+    <div ref={summary} tabIndex={-1} className="preview stack tight" aria-live="polite">
       <strong>Lv. {c.level} · {levels[c.level-1]}{c.grade!==null&&' · '+grades[c.grade]}</strong>
       {invalidSize?<p>1~200 사이의 정수를 입력하세요.</p>:!count?<p>일치하는 문제가 없어요.{incompatible.length===c.types.length?' 문제 유형이나 단계를 조정해 보세요.':suggestions.length===0&&' 주제나 어휘 수준을 조정해 보세요.'}</p>:<>
        <p>새 표현 {preview.fresh}개 · 복습 {preview.reviews}개</p>
@@ -115,7 +133,15 @@ export function Learn(){
        </button>)}
       </div>}
     </div>
-    <div className="launchbar"><button className="primary" disabled={!count||invalidSize} onClick={play}><Play size={17} fill="currentColor"/>{!count?'조건을 변경해 주세요':!c.size?'무제한 시작하기':count+'문제 시작하기'}</button></div>
+    <div className="learn-actions">
+     <button type="button" className="secondary learn-jump" onClick={jump}>
+      {atSettings?<><ArrowUp size={17}/>학습 단계</>:<><SlidersHorizontal size={17}/>{!count&&!invalidSize?'조건 보기':'문제 수'}</>}
+     </button>
+     <div className="launchbar"><button className="primary" disabled={!count||invalidSize} onClick={play}>
+      {!!count&&!invalidSize&&<Play size={17} fill="currentColor"/>}
+      {invalidSize?'문제 수를 확인해 주세요':!count?'조건을 변경해 주세요':!c.size?'무제한 시작하기':count+'문제 시작하기'}
+     </button></div>
+    </div>
    </section>
   </aside>
  </div>

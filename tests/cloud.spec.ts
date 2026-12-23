@@ -475,6 +475,58 @@ test('D05 — confirm the signed-in address before deleting, preserve guest data
  await expect(page.locator('.entry-main')).toHaveCount(1)
  expect(calls).toBe(2)
 })
+test('D05 — recover a failed local erase after server confirmation without deleting twice or touching the guest',async({page})=>{
+ test.setTimeout(45000)
+ await mockCloud()(page)
+ let calls=0
+ await page.route('**/rest/v1/rpc/dayling_delete_account',async route=>{
+  calls++
+  await route.fulfill({json:{}})
+ })
+ await page.addInitScript(id=>{
+  const drop=IDBObjectStore.prototype.delete
+  IDBObjectStore.prototype.delete=function(key){
+   if(this.name==='profiles'&&key===id&&sessionStorage.getItem('simulate-storage-failure')){
+    throw new DOMException('Storage blocked','QuotaExceededError')
+   }
+   return drop.call(this,key)
+  }
+ },user.id)
+ await page.goto('/')
+ await button(page,'단어장에 저장').click()
+ await expect(page.getByText('단어장에 저장했어요.')).toBeVisible()
+ await signin(page)
+ await button(page,'게스트 기록을 따로 유지').click()
+ await expect(page.getByText(/미전송 0건/)).toBeVisible()
+ await page.getByLabel('표시 이름').fill('삭제 대상 계정')
+ await button(page,'이름 저장').click()
+ await expect(page.locator('.profile')).toContainText('삭제 대상 계정')
+ await page.evaluate(()=>sessionStorage.setItem('simulate-storage-failure','1'))
+ await button(page,'계정 삭제').click()
+ await page.getByLabel('이메일을 입력해 확인하세요').fill(user.email)
+ await button(page,'계정과 학습 기록 영구 삭제').click()
+ const retry=button(page,'남은 기기 사본 지우기')
+ await expect(retry).toBeVisible({timeout:12000})
+ await expect(page.locator('body')).not.toContainText(user.email)
+ await expect(page.locator('body')).not.toContainText('삭제 대상 계정')
+ await retry.click()
+ await expect(page.getByText(/기기 저장소를 확인한 뒤/)).toBeVisible()
+ // A late restoration of the revoked session must not reopen the old profile.
+ await page.evaluate(value=>localStorage.setItem('dayling.session.dayling-test.invalid',JSON.stringify(value)),session)
+ await page.reload()
+ await expect(retry).toBeVisible()
+ await expect(page.locator('body')).not.toContainText(user.email)
+ await expect(page.locator('body')).not.toContainText('삭제 대상 계정')
+ await page.evaluate(()=>sessionStorage.removeItem('simulate-storage-failure'))
+ await retry.click()
+ await expect(page.getByText(/기기 사본을 모두 정리했어요/)).toBeVisible()
+ await page.reload()
+ await expect(button(page,'이메일로 로그인')).toBeVisible()
+ await expect(retry).toHaveCount(0)
+ await page.getByRole('link',{name:'단어장',exact:true}).click()
+ await expect(page.locator('.entry-main')).toHaveCount(1)
+ expect(calls).toBe(1)
+})
 test('D02, L06 — finishing a refresh does not replace an active guest exercise or copy its draft',async({page})=>{
  const install=mockCloud()
  await install(page)

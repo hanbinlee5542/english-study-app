@@ -1,7 +1,9 @@
-import {useRef,useState} from 'react'
+import {useEffect,useRef,useState} from 'react'
 import { Cloud,RefreshCcw,LogIn, LogOut } from 'lucide-react'
 import { useApp } from '../app'
 import {requestCode,signIn,loginWarning} from '../storage/cloud'
+import {pendingErasures,removeProfile} from '../storage/db'
+import {discardAccountDraft} from '../storage/pending'
 import {resolveConflict} from '../storage/merge'
 import { Dialog } from './primitives'
 
@@ -19,6 +21,37 @@ export function MergeNotice(){
    <button className="secondary" disabled={cloud.busy} onClick={()=>void cloud.decideMerge(false)}>게스트 기록을 따로 유지</button>
   </div>
  </Dialog>
+}
+function UnfinishedErasure(){
+ const [copies,setCopies]=useState<string[]>([])
+ const [status,setStatus]=useState<'ready'|'busy'|'failed'|'done'>('ready')
+ useEffect(()=>{
+  let active=true
+  void pendingErasures().then(ids=>{if(active)setCopies(ids)}).catch(()=>{if(active)setStatus('failed')})
+  return ()=>{active=false}
+ },[])
+ async function retry(){
+  if(status==='busy')return
+  setStatus('busy')
+  try{
+   for(const id of copies){
+    await removeProfile(id,'retry')
+    discardAccountDraft(id)
+   }
+   const remaining=await pendingErasures()
+   setCopies(remaining)
+   setStatus(remaining.length?'failed':'done')
+  }catch{setStatus('failed')}
+ }
+ if(status==='done')return <p role="status">삭제한 계정의 기기 사본을 모두 정리했어요.</p>
+ if(!copies.length&&status==='ready')return null
+ return <div className="info-box stack tight">
+  {copies.length>0&&<p role="alert">서버에서 계정을 삭제했지만 이 브라우저에 사본이 남아 있어요. 게스트 기록은 유지돼요.</p>}
+  {status==='failed'&&<small className="danger" role="alert">기기 저장소를 확인한 뒤 다시 시도해 주세요.</small>}
+  <button className="secondary" disabled={status==='busy'} onClick={()=>void retry()}>
+   {status==='busy'?'확인 중…':copies.length?'남은 기기 사본 지우기':'저장소 다시 확인'}
+  </button>
+ </div>
 }
 export function Connection(){
  const {cloud,online,temporary,saveError}=useApp()
@@ -49,6 +82,7 @@ export function Connection(){
  if(temporary)return <p className="danger">임시 학습 중이에요. 창을 닫으면 기록이 사라지니 백업을 먼저 해 주세요.</p>
  if(!cloud.enabled)return <p className="sub">현재 이 기기에만 저장돼요. 다른 기기에서 이어가려면 아래에서 전체 기록을 백업하고 불러오세요.</p>
  return <>
+  {!cloud.account&&<UnfinishedErasure/>}
   {!cloud.account&&loginWarning&&<p className="danger" role="alert">{loginWarning}</p>}
   {cloud.account?<div className="stack">
     <div className="row"><Cloud size={18}/><strong>{cloud.user.email}</strong></div>

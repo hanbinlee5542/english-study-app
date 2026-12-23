@@ -1,5 +1,5 @@
 import {useCallback,useEffect,useRef,useState} from 'react'
-import {type Profile} from '../domain/model'
+import {initialProfile,type Profile} from '../domain/model'
 import {writeLocal,emptyHead,headKey,replaceLocal,readParts,writeParts,type LocalHead,type LocalSnapshot} from './db'
 import {mergeProfiles,same} from './merge'
 import {discardPending,recoverPending,retainPending} from './pending'
@@ -10,6 +10,7 @@ export async function commitLocal(user:string,base:LocalSnapshot,local:Profile,t
  return writeLocal(async tx=>{
  const profiles=tx.objectStore('profiles'),sync=tx.objectStore('sync')
  const head:LocalHead=await sync.get(headKey(user))??emptyHead
+ if(head.erased)return {snapshot:{...head,profile:initialProfile()},replaced:true,write:false}
  const replaced=base.generation!==head.generation
  const changed=replaced||base.revision!==head.revision
  let disk=base.profile

@@ -1,5 +1,5 @@
 import { dateKey, uid } from '../domain/model'
-import { reminderKey, writeLocal } from './db'
+import { headKey, reminderKey, writeLocal } from './db'
 
 export type ReminderPermission = NotificationPermission | 'unsupported'
 
@@ -56,9 +56,10 @@ async function display(stillActive: () => boolean) {
 // The time limit allows another tab to recover if the owner disappears.
 type Claim = { day: string; token?: string; expires?: number }
 
-async function reserve(key: string, day: string, token: string) {
+async function reserve(owner: string, key: string, day: string, token: string) {
   return writeLocal(async (tx) => {
     const store = tx.objectStore('sync')
+    if ((await store.get(headKey(owner)))?.erased) return false
     const current: Claim | undefined = await store.get(key)
     if (current?.day === day && (!current.token || (current.expires ?? 0) > Date.now()))
       return false
@@ -97,7 +98,7 @@ export async function sendReminder(owner: string, schedule: string, stillActive:
     try {
       const token = uid()
       // Keep the memory and localStorage fallbacks for restricted contexts.
-      const reserved = await reserve(key, day, token).catch(() => undefined)
+      const reserved = await reserve(owner, key, day, token).catch(() => undefined)
       if (reserved === false) return
       let sent = false
       try {

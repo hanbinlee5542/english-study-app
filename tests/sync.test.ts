@@ -9,7 +9,7 @@ import {buildProgress} from '../src/domain/progress'
 import {baseItems} from '../src/content/bank'
 import 'fake-indexeddb/auto'
 import {planWrites,userRange} from '../src/storage/parts'
-import {db,replaceLocal,readProfile,removeProfile,writeLocal,readLocal,writeParts,readStamp,saveStamp} from '../src/storage/db'
+import {db,markErasure,pendingErasures,replaceLocal,readProfile,removeProfile,writeLocal,readLocal,writeParts,readStamp,saveStamp} from '../src/storage/db'
 import {commitLocal} from '../src/storage/replica'
 
 const uid1='00000000-0000-4000-8000-000000000001'
@@ -216,6 +216,36 @@ test('D04 all devices retain both conflicting notes and a decision propagates wi
    expect(next.stamp.revision).toBe(resolved.stamp.revision)
  }
 })
+test('D05 — completed deletion prevents later writes and only confirmed accounts can be cleaned up',async()=>{
+ const account='00000000-0000-4000-8000-000000000099'
+ const other='00000000-0000-4000-8000-000000000098'
+ const local=await replaceLocal(account,initial)
+ await replaceLocal(other,initial)
+ const stamp={...emptyStamp(),base:initial}
+ await saveStamp(account,stamp)
+ await expect(markErasure('guest')).rejects.toThrow()
+ await expect(removeProfile('guest','retry')).rejects.toThrow()
+ await removeProfile(other,'retry')
+ expect(await readProfile(other)).toEqual(initial)
+ await markErasure(account)
+ expect(await pendingErasures()).toEqual([account])
+ expect(await readStamp(account)).toBeUndefined()
+ expect(await readProfile(account)).toEqual(initialProfile())
+ expect((await commitLocal(account,local,initial)).write).toBe(false)
+ expect(await saveStamp(account,{...stamp,revision:2})).toBe(false)
+ await expect(replaceLocal(account,initial)).rejects.toThrow('이미 삭제한 계정')
+ await removeProfile(account,'retry')
+ expect(await pendingErasures()).toEqual([])
+ await removeProfile(account,'retry')
+ const cleared=await readLocal(account)
+ expect(cleared.erased).toBe(true)
+ expect((await commitLocal(account,cleared,initial)).write).toBe(false)
+ expect(await saveStamp(account,{...stamp,revision:3})).toBe(false)
+ expect(await (await db()).get('sync',account)).toBeUndefined()
+ expect(await readProfile(other)).toEqual(initial)
+ await removeProfile(other)
+})
+
 test('D03 a slow response cannot move another tab back to an older server revision',async()=>{
  const user='stamps-in-flight'
  const fresh={revision:5,at:200,base:initial}

@@ -24,11 +24,22 @@ type Pending={
  ancestor:Patch
 }
 
+const erasedAccounts=new Set<string>()
+export function discardAccountDraft(user:string){
+ if(user==='guest')return
+ erasedAccounts.add(user)
+ try{
+  migrateGuest()
+  const raw=sessionStorage.getItem(originalKey)
+  if(raw&&JSON.parse(raw)?.user===user)sessionStorage.removeItem(originalKey)
+ }catch{/* Do not remove an unrelated tab draft. */}
+}
 export function discardPending(user:string='guest'){
  try{sessionStorage.removeItem(keyFor(user))}catch{/* Storage access is optional. */}
 }
 
 export function retainPending(user:string,saved:LocalSnapshot,current:Profile){
+ if(saved.erased||erasedAccounts.has(user)){discardAccountDraft(user);return}
  if(current===saved.profile){discardPending(user);return}
  try{
   const patch=changes(saved.profile,current)
@@ -48,6 +59,7 @@ export function retainPending(user:string,saved:LocalSnapshot,current:Profile){
 
 export function recoverPending(user:string,saved:LocalSnapshot):Profile{
  const disk=saved.profile
+ if(saved.erased||erasedAccounts.has(user)){discardAccountDraft(user);return disk}
  try{
   migrateGuest()
   const raw=sessionStorage.getItem(keyFor(user))

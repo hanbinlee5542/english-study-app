@@ -4,7 +4,7 @@ import {begin,edit,setSession,submit} from '../src/domain/session'
 import {baseItems} from '../src/content/bank'
 import {question} from '../src/domain/plan'
 import {editMeta} from '../src/storage/merge'
-import {discardPending,recoverPending,retainPending} from '../src/storage/pending'
+import {discardAccountDraft,discardPending,recoverPending,retainPending} from '../src/storage/pending'
 
 const item=baseItems[0]
 const q=question(item,'spelling',baseItems)
@@ -105,4 +105,21 @@ it('L06 migrates guest input saved in the pre-recovery tab slot',()=>{
  expect(values.size).toBe(1)
  discardPending()
  expect(values.size).toBe(0)
+})
+
+it('D05 removes only the erased account draft and preserves a legacy guest copy',()=>{
+ retainPending('guest',disk,edited)
+ const saved=[...values.values()][0]
+ values.clear()
+ values.set('dayling.pending.v1',saved)
+ discardAccountDraft('legacy-deleted')
+ expect(recoverPending('guest',disk)).toEqual(edited)
+ retainPending('first-deleted',disk,edited)
+ discardAccountDraft('second-deleted')
+ expect(recoverPending('first-deleted',disk)).toEqual(edited)
+ discardAccountDraft('first-deleted')
+ retainPending('first-deleted',disk,edited)
+ expect(values.size).toBe(1)
+ expect(recoverPending('first-deleted',disk)).toBe(disk.profile)
+ expect(recoverPending('guest',disk)).toEqual(edited)
 })

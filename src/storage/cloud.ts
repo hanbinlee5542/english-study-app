@@ -1,7 +1,8 @@
 import type {SupabaseClient} from '@supabase/supabase-js'
 import {useCallback,useEffect,useMemo,useRef,useState,type RefObject} from 'react'
 import {initialProfile,type Profile} from '../domain/model'
-import {readProfile,guest,removeProfile,readStamp,saveStamp} from './db'
+import {readProfile,guest,markErasure,removeProfile,readStamp,saveStamp} from './db'
+import {discardAccountDraft} from './pending'
 import {changes,emptyStamp,exchange,mergeProfiles,pendingCounter,type SyncStamp} from './merge'
 
 const integration=import.meta.env.MODE==='integration'
@@ -84,7 +85,10 @@ export async function currentUser():Promise<Account>{
   }else loginWarning='링크가 만료됐거나 다른 브라우저에서 열렸어요. 메일을 요청한 브라우저에서 열어 주세요.'
  }
  try{
-  if(sessionStorage.getItem(logoutNotice)==='unconfirmed'){
+  if(sessionStorage.getItem(logoutNotice)==='storage-failed'){
+   loginWarning='서버에서 계정을 삭제했지만 이 브라우저의 자료를 지우지 못했어요. 남길 기록을 백업한 뒤 사이트 데이터를 지워 주세요.'
+   sessionStorage.removeItem(logoutNotice)
+  }else if(sessionStorage.getItem(logoutNotice)==='unconfirmed'){
    loginWarning='이 기기에서 로그아웃했어요. 서버의 로그아웃 처리는 확인하지 못했어요.'
    sessionStorage.removeItem(logoutNotice)
   }
@@ -129,11 +133,34 @@ function goToAccount(){
  location.hash='settings/account'
  location.reload()
 }
+// A revoked session can outlive the deletion request if the SDK is still
+// waiting on a refresh. Only drop this account's copy, never a new sign-in.
+export function forgetErasedAccount(id:string){
+ clearPlaylist()
+ discardAccountDraft(id)
+ try{
+  const raw=localStorage.getItem(authKey)
+  if(raw&&JSON.parse(raw)?.user?.id===id)localStorage.removeItem(authKey)
+ }catch{/* The local deletion record also prevents reopening this account. */}
+}
 async function logout(id:string,erase=false){
  const api=await client()
  if(erase){
    const {error}=await api.rpc('dayling_delete_account',{expected_owner:id}).abortSignal(AbortSignal.timeout(20000))
    if(error)throw error
+   transitioning=true
+   // Once acknowledged, no subsequent error may issue a second deletion
+   // or fall back to the signed-in view. Persist the retry before sign-out.
+   const marked=await markErasure(id).then(()=>true,()=>false)
+   await bounded(api.auth.signOut({scope:'local'}),6000).catch(()=>undefined)
+   forgetErasedAccount(id)
+   try{
+    await removeProfile(id,'confirmed')
+   }catch{
+    if(!marked)try{sessionStorage.setItem(logoutNotice,'storage-failed')}catch{/* Storage is unavailable. */}
+   }
+   goToAccount()
+   return
  }
  transitioning=true
  try{
@@ -141,10 +168,9 @@ async function logout(id:string,erase=false){
   if(!result||result.error){
    // Local sign-out clears the session before trying server revocation.
    // A network error must not leave the signed-out profile on screen.
-   if(localStorage.getItem(authKey)&&!erase)throw result?.error??Error('로그아웃을 확인하지 못했어요.')
-   if(!erase)try{sessionStorage.setItem(logoutNotice,'unconfirmed')}catch{/* Optional notice. */}
+   if(localStorage.getItem(authKey))throw result?.error??Error('로그아웃을 확인하지 못했어요.')
+   try{sessionStorage.setItem(logoutNotice,'unconfirmed')}catch{/* Optional notice. */}
   }
-  if(erase)await removeProfile(id)
   goToAccount()
  }catch(error){
   transitioning=false
@@ -249,7 +275,7 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
  const lock=useRef(false)
  const alive=useRef(true)
  const sync=useCallback(async()=>{
-   if(!account||lock.current||!stampRef.current||!navigator.onLine)return
+   if(transitioning||!account||lock.current||!stampRef.current||!navigator.onLine)return
    lock.current=true
    setBusy(true)
    try{
@@ -260,7 +286,7 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
        if(error||!data||typeof data.accepted!=='boolean'||!Number.isSafeInteger(data.revision))throw new Error('동기화를 완료하지 못했어요.')
        return data
      })
-     if(!alive.current)return
+     if(!alive.current||transitioning)return
      const cloud=result.profile
      if(snapshot!==cloud)update(p=>p===snapshot?cloud:mergeProfiles(p,cloud,snapshot))
      await flush()

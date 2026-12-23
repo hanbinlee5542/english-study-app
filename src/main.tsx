@@ -7,7 +7,7 @@ import './styles/base.css'
 import './styles/home.css'
 import { type Route, Provider,useApp } from './app'
 import { readLocal,emptyHead,downloadFile } from './storage/db'
-import { currentUser, watchStartupAccount } from './storage/cloud'
+import { currentUser, forgetErasedAccount,localAccount,watchStartupAccount } from './storage/cloud'
 import {prepareLessons,type MissingContent} from './content/startup'
 import { MergeNotice } from './ui/Cloud'
 import { initialProfile, fullDate } from './domain/model'
@@ -189,7 +189,12 @@ async function startApp() {
   const stop=watchStartupAccount(()=>{changed=true})
   const openProfile=async()=>{
     const user=await currentUser()
-    return {user,initial:await readLocal(user.id)}
+    const initial=await readLocal(user.id)
+    if(initial.erased&&user.id!==localAccount.id){
+      forgetErasedAccount(user.id)
+      return {user:localAccount,initial:await readLocal(localAccount.id)}
+    }
+    return {user,initial}
   }
   const [snapshot,library]=await Promise.allSettled([openProfile(),materials])
   let data=snapshot

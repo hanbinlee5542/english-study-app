@@ -60,3 +60,6 @@ altogether|부사:모두 합쳐|구입한 물건의 총액을 물을 때|How muc
 stick|동사:지키다|처음 세운 계획을 계속 따를 때|Let's stick to the plan.|우리 계획대로 하자.|계획이나 약속을 계속 따르겠다는 뜻으로 stick to 뒤에 명사를 이어요.|stick to a schedule 일정을 지키다
 attempt|동사|해낼 수 있을지 모르는 일에 도전할 때|They attempted to climb the mountain in one day.|그들은 하루 만에 그 산을 오르려고 했어요.|시도할 동작 앞에 to를 붙여요. 일상 대화에서는 try to도 많이 써요.|attempt to solve a problem 문제를 풀려고 시도하다
 mad|형용사:화가 난|상대에게 기분이 상한 상태|Are you still mad at me?|나한테 아직도 화났어?|미국식 대화에서 누군가에게 화가 났을 때 be mad at 뒤에 사람을 말해요.|get mad at someone 누구에게 화가 나다
+pickup|명사:수거|주문한 물건을 매장에서 직접 받을 때|Your order is ready for pickup.|주문하신 물건을 찾아가실 수 있어요.|물건을 찾으러 가는 동작은 pick up처럼 두 단어로 써요.|pick up an order 주문한 물건을 찾아가다
+sleeper|명사:자는 사람|어떤 식으로 잠드는지 설명할 때|I'm a light sleeper.|저는 잠귀가 밝아요.|평소 얼마나 깊이 자는지 앞에 형용사를 붙여 말할 수 있어요.|a heavy sleeper 잠귀가 어두운 사람
+suite|명사:스위트룸|거실과 침실이 따로 있는 호텔 객실|We stayed in a family suite.|우리는 가족용 스위트룸에 묵었어요.|달콤하다는 뜻의 sweet와 같은 소리가 나요. 정장을 뜻하는 suit와 발음이 달라요.|a hotel suite 호텔 스위트룸

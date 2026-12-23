@@ -24,3 +24,6 @@ toward|towards
 afterward|afterwards
 backward|backwards
 well-being|wellbeing
+hardworking|hard-working
+whale-watching|whale watching
+nonstop|non-stop

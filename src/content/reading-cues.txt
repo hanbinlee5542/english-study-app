@@ -560,3 +560,36 @@ bookmark|책갈피에 추가하다|@ this/the page/site
 bookmark|책갈피|as a @
 floss|치실|dental @
 floss|치실을 사용하다|@ before bed
+brew|우려낸 음료|cold @ $
+brew|우리다|@ some/the coffee;@ a cup
+punch|과일 펀치|fruit @
+punch|구멍을 뚫다|@ a hole;@ two holes
+punch|주먹으로 치다|@ the bag
+platter|모둠 요리|seafood/cheese @
+platter|큰 접시|on a large @
+tart|타르트|a fruit/lemon/chocolate @
+tart|새콤한|a little @;taste/tastes @
+scoop|한 스쿱|@ of vanilla/chocolate/ice
+scoop|뜨다|@ the rice;@ it out
+scoop|특종|reporter got her first @
+sparkling|탄산이 든|@ water/wine
+sparkling|반짝이는|@ eyes/sea
+pickup|픽업|airport/hotel @
+pickup|수거|ready for @;in-store @
+pickup|픽업트럭|a @ truck;into a @ $
+confirmation|확인서|booking/reservation @
+confirmation|확인|@ of the date
+rail|철도|by @;regional @
+rail|난간|hold/held the @
+sleeper|침대칸|@ compartment;book/booked a @
+sleeper|자는 사람|light/heavy @
+spot|장소|parking @;@ for a picnic
+spot|얼룩|@ on my/your shirt
+spot|발견하다|@ me/him/her in
+slot|시간대|time/morning/afternoon @
+slot|투입구|card/coin @;into the @
+suite|스위트룸|family/hotel @
+suite|프로그램 모음|office/software @
+suite|모음곡|@ from the ballet
+nonstop|직항의|@ flight/train
+nonstop|쉬지 않고|talk/talked/talking @

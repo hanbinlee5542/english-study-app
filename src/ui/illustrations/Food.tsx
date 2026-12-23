@@ -10,7 +10,7 @@ function Saucer({x=192,y=155}:{x?:number,y?:number}){
  </g>
 }
 
-function Mug({x,y,scale,coffee=false}:{x:number,y:number,scale:number,coffee?:boolean}){
+export function Mug({x,y,scale,coffee=false}:{x:number,y:number,scale:number,coffee?:boolean}){
  const [light,shade,inner]=coffee?['#fffdf6','#d1dfef','#a7bfd8']:['#49c185','#20976c','#297c60']
  return <g transform={'translate('+x+' '+y+') scale('+scale+')'}>
   <ellipse cx="55" cy="8" rx="29" ry="27" fill="none" stroke={shade} strokeWidth="14"/>

@@ -1,12 +1,22 @@
 import type {ComponentType} from 'react'
 import {pictureData,type SceneName} from '../content/scenes'
 import {Apples,BackPack,Banana,CoffeePicture,CupOnTable,Toast} from './illustrations/Food'
-import {Kite,Moon,Rain,Snow,Sunny,Sunset,Umbrella,Wind} from './illustrations/Weather'
+import {Kite,Moon,Rain,Snow,Sunny,Sunset,Umbrella,Wind,FiveStars} from './illustrations/Weather'
 import {Ball,Books,Cat,Clock,Flowers,Puppy} from './illustrations/Inside'
 import {Bench,Bike,Bus,Butterfly,Tennis} from './illustrations/Outdoors'
-import {Boat,Bridge,Castle,Duck,Fish} from './illustrations/Water'
+import {Boat,Bridge,Castle,Duck,Ducklings,Fish} from './illustrations/Water'
+import {Rabbit,Birds,Branch} from './illustrations/FirstAnimals'
+import {Balloons,Pencil,Crayons,YellowFlower,Cap} from './illustrations/FirstObjects'
+import {RedCar,SteamTrain,Cottage,Airplane} from './illustrations/FirstTrips'
+import {BallUnderTable,CatOnBed,GreenBook,CupInBox,Eggs} from './illustrations/FirstHome'
 
 export const artwork:Record<SceneName,ComponentType>={
+ tableball:BallUnderTable,kitten:CatOnBed,deskbook:GreenBook,boxcup:CupInBox,eggs:Eggs,
+ ducklings:Ducklings,
+ stars:FiveStars,
+ redcar:RedCar,train:SteamTrain,cottage:Cottage,airplane:Airplane,
+ rabbit:Rabbit,birds:Birds,branch:Branch,
+ balloons:Balloons,pencil:Pencil,crayons:Crayons,yellowflower:YellowFlower,cap:Cap,
  apples:Apples,bag:BackPack,banana:Banana,coffee:CoffeePicture,mug:CupOnTable,toast:Toast,
  kite:Kite,moon:Moon,rain:Rain,snow:Snow,sun:Sunny,sunset:Sunset,umbrella:Umbrella,windy:Wind,
  ball:Ball,books:Books,cat:Cat,clock:Clock,flowers:Flowers,puppy:Puppy,

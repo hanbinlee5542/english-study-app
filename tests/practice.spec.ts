@@ -1,4 +1,5 @@
 import { test,expect,type Page } from '@playwright/test'
+import {scenes} from '../src/content/scenes'
 import {unpack} from '../src/storage/parts'
 import { begin,setSession } from '../src/domain/session'
 import { initialProfile,taskTypes,taskLabel,type Item,type Task,type Profile } from '../src/domain/model'
@@ -360,4 +361,36 @@ test('P02 — compare a spelling mistake against the nearest accepted form',asyn
  await expect(page.locator('.diff .missing')).toHaveText('n')
  await expect(page.locator('.letter-diff small')).toHaveText('6번째 · 빠진 글자 ‘n’')
  await page.screenshot({path:'.local/letter-diff320.png',animations:'disabled'})
+})
+for(const level of [3,4])test('P11 — choose ten different starter scenes and answer them at 320px, level '+level,async({page})=>{
+ await page.setViewportSize({width:320,height:670})
+ await page.goto('/#learn')
+ await page.getByRole('button',{name:new RegExp('^Lv. '+level+' ')}).click()
+ await page.getByLabel('어휘 수준').selectOption('0')
+ await button(page,'그림 묘사').click()
+ for(const task of ['객관식','빈칸 채우기','단어 배열','직접 영작'])await button(page,task).click()
+ await button(page,'10문제 시작하기').click()
+ const seen=new Set<string>()
+ for(let n=0;n<10;n++){
+  const field=page.getByLabel('내 답')
+  await expect(field).toBeVisible()
+  const image=page.locator('.exercise .scene')
+  await expect(image).toBeInViewport()
+  expect((await image.boundingBox())!.width).toBeGreaterThan(200)
+  const label=await image.getAttribute('aria-label')
+  const data=Object.values(scenes).find(s=>s.label===label)!
+  expect(data,label||'missing label').toBeTruthy()
+  expect(seen.has(data.label),data.label).toBe(false)
+  seen.add(data.label)
+  await expect(page.locator('.exercise')).not.toContainText(data.examples[0])
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320)
+  if(n===0)await page.screenshot({path:'.local/intro-picture-'+level+'.png',animations:'disabled'})
+  await field.fill(data.examples[0])
+  await button(page,'확인').click()
+  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+  await expect(page.locator('.picture-feedback')).not.toContainText('내가 쓴 핵심어 · 없음')
+  await button(page,'다음').click()
+ }
+ await expect(button(page,'다음 학습')).toBeVisible()
+ expect(seen.size).toBe(10)
 })

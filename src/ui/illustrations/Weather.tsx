@@ -113,3 +113,17 @@ export function Umbrella(){
   <path d="M294 135l-6 15m27-22-4 11M87 138l-5 12m18 6-4 8" stroke="#608dc4" strokeWidth={5} strokeLinecap="round"/>
  </>
 }
+export function FiveStars(){
+ return <Sky type="night">
+  <path d="M-10 167Q66 130 165 164T396 150v78H-10Z" fill="#4c589c"/>
+  <path d="M0 172Q79 202 191 170T385 165v60H0Z" fill="#394681"/>
+  <path d="M0 178Q95 152 190 187T384 183v37H0Z" fill="#29366a"/>
+  {[[43,91,.75],[113,48,.87],[187,106,1.1],[264,58,.97],[339,102,.76]].map(([x,y,s])=>
+    <g transform={'translate('+x+' '+y+') scale('+s+')'} key={x}>
+     <circle r="46" fill="#ffe38b" opacity=".1"/>
+     <path fill="#ffc23d" d="M0-34l10 22 25 3-17 17 4 25L0 21l-22 12 4-25-17-17 25-3Z"/>
+     <path fill="#ffed89" d="M0-34l10 22 25 3-22 13 1 16L0 12l-22 21 4-25-17-17 25-3Z"/>
+     <path d="M0-18l-5 11-11 2" stroke="#fffec6" strokeWidth="5" strokeLinecap="round" fill="none"/>
+    </g>)}
+ </Sky>
+}

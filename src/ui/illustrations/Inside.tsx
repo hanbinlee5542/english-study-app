@@ -1,6 +1,6 @@
 import {Chair,Studio,Shadow} from './Backdrop'
 
-function Book({x,y,color,spine,reverse=false}:{x:number,y:number,color:string,spine:string,reverse?:boolean}){
+export function Book({x,y,color,spine,reverse=false}:{x:number,y:number,color:string,spine:string,reverse?:boolean}){
  return <g transform={'translate('+x+' '+y+') scale('+(reverse?-1:1)+' 1)'}>
   <path d="M85 1H-75q-23 0-23 21t23 21H85" fill={spine} stroke={spine} strokeLinejoin="round" strokeWidth={6}/>
   <path d="M-71 6H80v31H-71Z" fill="#fffbe7"/>

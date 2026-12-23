@@ -11,8 +11,18 @@ function Lake(){
 }
 
 export function Duck(){
+ return <><Lake/><Swimmer/></>
+}
+export function Ducklings(){
  return <>
   <Lake/>
+  <g transform="translate(145 21) scale(.74)"><Swimmer/></g>
+  <g transform="translate(-8 76) scale(.62)"><Swimmer/></g>
+  <path d="M251 194h52m8 0h5" fill="none" stroke="#abebf7" strokeWidth="5" strokeLinecap="round"/>
+ </>
+}
+function Swimmer(){
+ return <>
   <ellipse cx="188" cy="162" rx="115" ry="14" fill="#37a3cf"/>
   <path d="M101 151l-59-9m59 23-81 5m90 6-36 8" stroke="#ecfbff" strokeWidth="4" strokeLinecap="round"/>
   <path d="M251 116q10 40-31 48H150q-42-2-60-55 25 13 87-2l24-4 20-40Z" fill="#ffce46"/>

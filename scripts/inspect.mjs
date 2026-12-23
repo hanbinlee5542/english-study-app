@@ -7,7 +7,7 @@ const page=await browser.newPage({locale:'ko-KR',timezoneId:'Asia/Seoul'})
 page.on('pageerror',e=>console.error(e))
 page.on('console',c=>{if(['error','warning'].includes(c.type())) console.log(c.text())})
 await page.goto('http://localhost:3000/#'+route,{waitUntil:'networkidle'})
-if(route==='artwork'){
+if(route.split('/')[0]==='artwork'){
   await page.evaluate(async()=>{await import('/scripts/gallery.tsx')})
   await page.locator('figure').first().waitFor()
 }

@@ -123,12 +123,21 @@ it('P11 offers a named illustration, concept prompts and picture-only answers fo
  const items=baseItems.filter(i=>i.picture)
  expect(items.map(i=>i.picture).sort()).toEqual(Object.keys(scenes).sort())
  expect(items.map(i=>i.picture).sort()).toEqual(Object.keys(artwork).sort())
- expect(items.filter(i=>i.level===3).length).toBeGreaterThanOrEqual(10)
- expect(items.filter(i=>i.level===4).length).toBeGreaterThanOrEqual(10)
+ for(const level of [3,4]){
+  for(const grade of [0,1]){
+   const rows=filterItems(baseItems,{...initialConfig,level,grade,types:['describe']})
+   expect(new Set(rows.map(i=>i.picture)).size,level+' / '+grade).toBeGreaterThanOrEqual(10)
+  }
+ }
  for(const item of items){
   const q=question(item,'describe',baseItems)
   const current=pictureData(item.picture)!
   expect(current.label).toMatch(/[가-힣]/)
+  expect(new Set(current.examples).size).toBeGreaterThanOrEqual(3)
+  const examples=[item.en,...(item.alt??[]),...current.examples]
+  for(const [n,group] of current.concepts.entries()){
+   expect(examples.some(line=>imageConcepts(item,line)[n].found),item.en+' / '+group[0]).toBe(true)
+  }
   expect(imageConcepts(item,item.en).some(c=>c.found),item.en).toBe(true)
   expect(check(item,q,'That could be something else.')).toBe('self')
   for(const sample of current.examples)expect(check(item,q,sample)).toBe('correct')

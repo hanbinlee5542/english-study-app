@@ -7,7 +7,7 @@ import './styles/base.css'
 import './styles/home.css'
 import { type Route, Provider,useApp } from './app'
 import { readLocal,emptyHead,downloadFile } from './storage/db'
-import { currentUser } from './storage/cloud'
+import { currentUser, watchStartupAccount } from './storage/cloud'
 import {prepareLessons,type MissingContent} from './content/startup'
 import { MergeNotice } from './ui/Cloud'
 import { initialProfile, fullDate } from './domain/model'
@@ -182,8 +182,21 @@ async function startApp() {
       action.onclick=()=>location.reload()
     }
   })
-  const profile=currentUser().then(async user=>({user,initial:await readLocal(user.id)}))
-  const [data,library]=await Promise.allSettled([profile,materials])
+  let changed=false
+  const stop=watchStartupAccount(()=>{changed=true})
+  const openProfile=async()=>{
+    const user=await currentUser()
+    return {user,initial:await readLocal(user.id)}
+  }
+  const [snapshot,library]=await Promise.allSettled([openProfile(),materials])
+  let data=snapshot
+  // Discard snapshots captured under the previous account before React can paint.
+  while(changed){
+    changed=false
+    const [updated]=await Promise.allSettled([openProfile()])
+    data=updated
+  }
+  stop()
   clearTimeout(slow)
   if(library.status==='rejected')missingContent=['확장 어휘','문장 연습']
   if(data.status==='fulfilled'){

@@ -207,3 +207,74 @@ test('A06 — copy only learning content to a different account, preserve indepe
  await expect(original).toContainText('저녁 스케치')
  await expect(original).not.toContainText(/받은 사본|저녁에 그린 그림/)
 })
+test('D02 — logout during another tab’s startup never displays the old account', async ({page, context}) => {
+  const install=mockCloud()
+  await install(page)
+  await page.goto('/')
+  await signin(page)
+  await expect(page.getByText(/미전송 0건/)).toBeVisible()
+  const other=await context.newPage()
+  await install(other)
+  let release!:()=>void
+  const slow=new Promise<void>(resolve=>{release=resolve})
+  await other.route('**/data/lessons.bin',async route=>{
+    await slow
+    await route.continue().catch(()=>{})
+  })
+  await other.addInitScript(({id,email})=>{
+    const original=IDBObjectStore.prototype.get
+    IDBObjectStore.prototype.get=function(key){
+      if(this.name==='profiles'&&key===id)sessionStorage.setItem('accountRead','yes')
+      return original.call(this,key)
+    }
+    new MutationObserver(()=>{
+      if(document.body?.textContent?.includes(email))sessionStorage.setItem('staleAccount','visible')
+    }).observe(document,{subtree:true,childList:true,characterData:true})
+  },user)
+  await other.goto('/#settings',{waitUntil:'domcontentloaded'})
+  await expect.poll(()=>other.evaluate(()=>sessionStorage.getItem('accountRead'))).toBe('yes')
+  await expect(other.locator('#startup')).toBeVisible()
+  await button(page,'로그아웃').click()
+  await page.getByRole('dialog').getByRole('button',{name:'로그아웃'}).click()
+  await expect(button(page,'이메일로 로그인')).toBeVisible()
+  release()
+  await expect(other.locator('#startup')).toHaveCount(0)
+  await expect(button(other,'이메일로 로그인')).toBeVisible()
+  expect(await other.evaluate(()=>sessionStorage.getItem('staleAccount'))).toBeNull()
+  await other.close()
+})
+test('D02 — sign-in during guest startup respects a decision to keep guest notes separate',async({page,context})=>{
+  const install=mockCloud()
+  await install(page)
+  await page.goto('/')
+  await button(page,'단어장에 저장').click()
+  await expect(page.getByText('단어장에 저장했어요.')).toBeVisible()
+  const other=await context.newPage()
+  await install(other)
+  let release!:()=>void
+  const slow=new Promise<void>(resolve=>{release=resolve})
+  await other.route('**/data/words.tsv',async route=>{
+    await slow
+    await route.continue().catch(()=>{})
+  })
+  await other.addInitScript(()=>{
+    const get=IDBObjectStore.prototype.get
+    IDBObjectStore.prototype.get=function(key){
+      if(this.name==='profiles'&&key==='guest')sessionStorage.setItem('guestRead','yes')
+      return get.call(this,key)
+    }
+    new MutationObserver(()=>{
+      if(document.querySelector('.entry-main'))sessionStorage.setItem('staleBook','visible')
+    }).observe(document,{subtree:true,childList:true})
+  })
+  await other.goto('/#words',{waitUntil:'domcontentloaded'})
+  await expect.poll(()=>other.evaluate(()=>sessionStorage.getItem('guestRead'))).toBe('yes')
+  await signin(page)
+  await button(page,'게스트 기록을 따로 유지').click()
+  await expect(page.getByText(/미전송 0건/)).toBeVisible()
+  release()
+  await expect(other.locator('.profile')).toContainText(user.email)
+  await expect(other.locator('.entry-main')).toHaveCount(0)
+  expect(await other.evaluate(()=>sessionStorage.getItem('staleBook'))).toBeNull()
+  await other.close()
+})

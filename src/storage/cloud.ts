@@ -23,6 +23,16 @@ async function client(){
 }
 export type Account={id:string,email:string}
 export const localAccount:Account={id:guest,email:''}
+// The initial profile can finish loading before a slow lesson download.
+// Track another tab's sign-in/out without reading the credential itself.
+export function watchStartupAccount(change:()=>void){
+ if(!enabled)return ()=>{}
+ const listener=(event:StorageEvent)=>{
+  if(event.key===authKey||event.key===null)change()
+ }
+ window.addEventListener('storage',listener)
+ return ()=>window.removeEventListener('storage',listener)
+}
 export async function currentUser(){
  if(!enabled)return localAccount
  const url=new URL(location.href)
@@ -133,8 +143,8 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
    const api=await client()
    if(!alive.current)return
    const {data}=api.auth.onAuthStateChange((event,session)=>{
-    if(transitioning||event==='INITIAL_SESSION')return
-    if(session?.user.id!==user.id&&event==='SIGNED_IN'||account&&event==='SIGNED_OUT')goToAccount()
+    if(transitioning)return
+    if(event==='SIGNED_OUT'||(event==='SIGNED_IN'||event==='INITIAL_SESSION')&&session?.user.id!==user.id)goToAccount()
    })
    cancel=()=>data.subscription.unsubscribe()
    const saved=await readStamp(user.id)

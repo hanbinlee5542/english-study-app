@@ -1,5 +1,6 @@
 # 원형 뒤에 활용형을 적어요. 뜻에 따라 달라지는 형태는 한글 대표 뜻을 붙여요.
 @verb
+gift-wrap gift-wraps gift-wrapped gift-wrapping
 be am are is was were been being
 have has had having
 do does did done doing
@@ -188,6 +189,7 @@ hypothesis hypotheses
 crisis crises
 bacterium bacteria
 @degree
+safe safer safest
 good better best
 bad worse worst
 big bigger biggest
@@ -214,3 +216,5 @@ heavy heavier heaviest
 busy busier busiest
 large larger largest
 cheap cheaper cheapest
+@pronoun
+other others

@@ -4,7 +4,7 @@ import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
 import {relatedTo} from '../domain/relations'
 import {inSense} from '../domain/senses'
-import {tokensOf,wordLinks,type WordLink} from '../content/reading'
+import {notation,tokensOf,wordLinks,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
 import {pictureData} from '../content/scenes'
@@ -50,6 +50,7 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
  const words=tokensOf(item.en).filter(Boolean)
  const found=open?wordLinks(item):[]
  const phrase=phraseFor(item)
+ const notes=open?notation(item.en):[]
  const variants=variantsOf(item)
  const chunked=!!item.chunks
  return <div className="explanation">
@@ -78,6 +79,13 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
    {variants&&<p><strong>활용형</strong>{variants}</p>}
    {chunked&&<div><strong>끊어 듣기</strong>{item.chunks?.map(([en,ko],i)=><div className="spread chunk" key={i}><span>{en}<small>{ko}</small></span><Listen phrase={en}/></div>)}</div>}
    {item.literal&&<p><strong>직역</strong>{item.literal}</p>}
+   {!!notes.length&&<div><strong>표현 풀어 읽기</strong>{notes.map(({short,long})=>{
+    const translated=/[가-힣]/.test(long)
+    return <div className="spread reading-note" key={short+' '+long}>
+     <span><span lang="en">{short}</span> → <span lang={translated?'ko':'en'}>{long}</span></span>
+     <Listen phrase={translated?short:long}/>
+    </div>
+   })}</div>}
    {found.length>0&&<DictionaryLinks links={found} inspect={inspect}/>}
    {words.length>1&&<div><strong>단어별로 듣기</strong><div className="row word-listen">{[...new Set(words)].map(w=><span key={w}>{w}<Listen phrase={w} label={w+' 발음 듣기'}/></span>)}</div></div>}
    {!item.tip&&!item.example&&!item.related&&!links&&!chunked&&words.length===1&&<p>이 표현을 저장하고 나만의 예문과 메모를 추가해 보세요.</p>}

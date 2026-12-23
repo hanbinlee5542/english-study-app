@@ -862,7 +862,7 @@
 2	쇼핑	형용사	loose	헐렁한/느슨한	lus
 2	쇼핑	형용사	medium	중간의	ˈmidiəm
 2	쇼핑/감정	형용사	lovely	사랑스러운/예쁜/아름다운	ˈlʌvli	[["2","쇼핑/감정","형용사","사랑스러운/예쁜/아름다운","미소를 칭찬할 때","He has a lovely smile.","그는 미소가 사랑스러워요.",""],["2","자연","형용사","아름다운/멋진/예쁜/사랑스러운","자연 풍경","What a lovely view!","정말 아름다운 풍경이네요!",""]]
-3	쇼핑	명사	refund	환불	ɹɪˈfʌnd
+3	쇼핑	명사	refund	환불/환불금/반환금	ˈɹifʌnd	[["3","쇼핑","명사","환불/환불금/반환금","반품 후 받는 돈","I'd like a full refund.","전액 환불을 받고 싶어요.","ˈɹifʌnd"],["3","쇼핑","동사","환불하다/돌려주다/환불해 주다","판매자가 돈을 돌려주는 행동","We'll refund the shipping fee.","배송비를 환불해 드릴게요.","ɹɪˈfʌnd"]]
 3	쇼핑/직장	명사	payment	지불/지급/납부	ˈpeɪmənt
 3	쇼핑	명사	purchase	구매/구입/매입	ˈpɝtʃəs	[["3","쇼핑","명사","구매/구입/매입","영수증의 내역","Keep the receipt as proof of purchase.","구매 증빙으로 영수증을 보관하세요.",""],["4","직장","동사","구매하다/구입하다/사다/매입하다","온라인 예매","You can purchase tickets online.","온라인으로 표를 구매할 수 있어요.",""]]
 3	쇼핑/직장	명사	budget	예산	ˈbʌdʒɪt
@@ -1285,7 +1285,7 @@
 1	취미/건강	동사	exercise	운동하다	ˈɛksɚˌsaɪz	[["1","취미/건강","동사","운동하다","일과 중 신체 활동","I exercise before breakfast.","아침 식사 전에 운동해요.",""],["1","건강","명사","운동/신체 활동","평소 몸을 움직이는 일","Walking is my favorite form of exercise.","제가 가장 좋아하는 운동은 걷기예요.",""],["2","학교","명사","연습 문제/연습/문제","교재에서 풀 때","Do the first exercise on page ten.","10쪽 첫 번째 연습 문제를 푸세요.",""]]
 2	취미/학교	명사	score	점수/득점/스코어	skɔɹ	[["2","취미/학교","명사","점수/득점/스코어","경기 중간 집계","What's the score now?","지금 점수가 어떻게 돼요?",""],["3","취미","동사","득점하다/점을 내다/골을 넣다","골을 넣을 때","Did our team score again?","우리 팀이 또 득점했어요?",""]]
 2	취미/직장/감정	명사	goal	목표/골	ɡoʊl
-2	취미/학교	명사	point	점/점수/요점	pɔɪnt
+2	취미/학교	명사	point	점/점수/포인트	pɔɪnt	[["2","취미/학교","명사","점/점수/포인트","경기나 시험의 수치","Our team won by one point.","우리 팀이 1점 차로 이겼어요.",""],["2","학교/직장","명사","요점/핵심/논점","이야기의 중심 내용","What's the main point of the article?","그 글의 요점은 뭐예요?",""],["2","여행/일상","동사","가리키다/손가락으로 가리키다","손이나 화살표의 방향","Could you point to the station on this map?","이 지도에서 역을 가리켜 주시겠어요?",""]]
 2	취미	명사	winner	우승자/승자	ˈwɪnɚ
 2	취미	명사	loser	패자	ˈluzɚ
 2	취미	명사	coach	코치/감독	koʊtʃ
@@ -1537,7 +1537,7 @@
 2	학교	명사	term	학기/용어	tɝm
 2	학교	명사	semester	학기	səˈmɛstɚ
 2	학교	명사	project	과제/프로젝트/과제물	ˈpɹɑdʒɛkt	[["2","학교","명사","과제/프로젝트/과제물","학교에서 맡은 일","Our science project is almost finished.","과학 과제가 거의 끝났어요.",""],["2","직장","명사","사업/프로젝트/계획","지역 개발","The city approved the housing project.","시에서 주택 사업을 승인했어요.",""]]
-2	학교	명사	note	필기/메모	noʊt
+2	학교/직장	명사	note	필기/메모/쪽지	noʊt	[["2","학교/직장","명사","필기/메모/쪽지","짧게 적어 둔 글","I left a note on your desk.","책상에 쪽지를 남겼어요.",""],["3","직장/학교","동사","유의하다/적어 두다/주목하다/언급하다","알림이나 주의 사항","Please note the new date.","바뀐 날짜에 유의해 주세요.",""]]
 2	학교/사회	명사	rule	규칙/규정/원칙	ɹul	[["2","학교/사회","명사","규칙/규정/원칙","교실의 약속","That's an important rule in our class.","그건 우리 학급의 중요한 규칙이에요.",""],["3","사회","동사","다스리다/통치하다/지배하다","왕과 국가","She was the first queen to rule the country.","그녀는 그 나라를 다스린 최초의 여왕이었어요.",""]]
 2	학교/감정	명사	mistake	실수/잘못/착오	mɪˈsteɪk	[["2","학교/감정","명사","실수/잘못/착오","시험이나 일에서 생긴 오류","I made a mistake on the last question.","마지막 문제에서 실수했어요.",""],["3","일상","동사","착각하다/잘못 알다/오인하다","다른 사람으로 알아볼 때","People often mistake me for my brother.","사람들이 자주 저를 제 형으로 착각해요.",""]]
 2	학교/사회	명사	fact	사실	fækt
@@ -1976,7 +1976,7 @@
 2	직장/사회	명사	position	직책/위치/지위	pəˈzɪʃən
 3	직장	명사	occupation	직업/직무	ˌɑkjəˈpeɪʃən
 2	자연	명사	branch	나뭇가지/가지	bɹæntʃ	[["2","자연","명사","나뭇가지/가지","나무에서","A bird landed on a branch.","새 한 마리가 나뭇가지에 내려앉았어요.",""],["3","직장","명사","지점/분점","은행이나 가게","Our bank has a branch in Seoul.","우리 은행에는 서울 지점이 있어요.",""]]
-0	직장/건강	명사	head	본부장/머리	hɛd
+0	건강	명사	head	머리	hɛd	[["0","건강","명사","머리","목 위의 신체 부위","My head hurts.","머리가 아파요.",""],["2","여행","동사","향하다/가다/향해 가다","목적지로 이동할 때","Let's head to the station.","역으로 가요.",""],["3","직장","명사","본부장/책임자/우두머리/장","조직을 이끄는 사람","She's the head of our department.","그분은 우리 부서의 책임자예요.",""]]
 3	직장	명사	supervisor	관리자/감독자	ˈsupɚˌvaɪzɚ
 3	직장	명사	accountant	회계사	əˈkaʊntənt
 3	직장	명사	consultant	상담가/컨설턴트	kənˈsʌltənt
@@ -1988,7 +1988,7 @@
 3	직장	명사	intern	인턴	ˈɪntɚn
 3	직장/사회	명사	responsibility	책임/담당 업무	ɹiˌspɑnsəˈbɪləti
 3	직장/사회	명사	duty	의무/직무	ˈduti
-3	직장	명사	shift	교대 근무/변화	ʃɪft
+3	직장	명사	shift	교대 근무/근무 시간/근무조	ʃɪft	[["3","직장","명사","교대 근무/근무 시간/근무조","야간 또는 주간 근무","I'm on the night shift this week.","이번 주에는 야간 근무예요.",""],["3","사회","명사","변화/전환/이동","여론이나 흐름의 차이","We noticed a shift in public opinion.","우리는 여론의 변화를 알아차렸어요.",""],["3","사회/직장","동사","바뀌다/바꾸다/이동하다/옮기다","관점이나 방향이 달라질 때","Public opinion can shift quickly.","여론은 빠르게 바뀔 수 있어요.",""]]
 3	직장	명사	workload	업무량	ˈwɝˌkloʊd
 3	직장	명사	overtime	초과 근무	ˈoʊvɚˌtaɪm
 3	직장	명사	contract	계약/계약서	ˈkɑntrækt	[["3","직장","명사","계약/계약서","서명","I haven't signed the contract yet.","아직 계약서에 서명하지 않았어요.","ˈkɑntrækt"],["4","자연","동사","수축하다/줄어들다","온도에 따른 부피 변화","Most metals contract as they cool.","대부분의 금속은 식으면서 수축해요.","kənˈtrækt"]]
@@ -3142,7 +3142,7 @@
 1	일상	한정사	each	각각의/각	itʃ
 1	일상	한정사	any	어떤/아무	ˈɛni
 1	일상	한정사	another	또 하나의/다른 하나의/하나 더/또 한/한 번 더	əˈnʌðɚ	[["1","일상","한정사","또 하나의/다른 하나의/하나 더/또 한/한 번 더","추가로 주문할 때","Could I have another glass of water?","물 한 잔 더 주시겠어요?",""],["2","일상","대명사","또 하나/다른 하나/다른 것/하나 더","명사를 반복하지 않을 때","This pen is dry. Can I try another?","이 펜은 안 나와요. 다른 걸 써 봐도 될까요?",""],["2","일상","한정사","또 다른/다른/다른 하나의","대안을 제시할 때","Let's find another way.","다른 방법을 찾아봐요.",""]]
-1	일상	한정사	other	다른	ˈʌðɚ
+1	일상	한정사	other	다른/그 밖의	ˈʌðɚ	[["1","일상","한정사","다른/그 밖의","두 개 중 나머지 하나를 꾸밀 때","Where is the other shoe?","나머지 신발 한 짝은 어디 있나요?",""],["2","일상","대명사","나머지 하나/다른 것/다른 사람/나머지 사람들","이미 말한 명사를 대신할 때","One cup is blue and the other is red.","한 컵은 파란색이고 나머지 하나는 빨간색이에요.",""]]
 1	일상	한정사/대명사	both	둘 다/양쪽의	boʊθ
 1	일상	한정사	enough	충분한	ɪˈnʌf
 1	일상	한정사	much	많은/많이	mʌtʃ
@@ -3919,7 +3919,7 @@
 3	일상	명사	silence	침묵/고요	ˈsaɪləns
 3	일상	명사	saying	속담/격언	ˈseɪɪŋ
 3	일상	명사	disagreement	의견 차이/불일치	dɪsəˈɡɹimənt
-3	일상	명사	matter	문제/일	ˈmætɚ
+3	일상/직장	명사	matter	문제/일/사안	ˈmætɚ	[["3","일상/직장","명사","문제/일/사안","논의할 안건","It's a private matter.","개인적인 일이에요.",""],["3","감정/사회","동사","중요하다/상관이 있다/의미가 있다","가치나 영향에 관해","Your ideas matter to us.","여러분의 의견은 저희에게 중요해요.",""]]
 3	일상	명사	surroundings	주위 환경	sɚˈaʊndɪŋz
 3	일상	명사	relation	관계	ɹiˈleɪʃən
 3	일상	명사	adulthood	성인기	əˈdʌltˌhʊd
@@ -4108,3 +4108,341 @@
 3	사회	명사	crisis	위기/위기 상황	ˈkɹaɪsəs
 3	사회	명사	basis	기초/근거/기반	ˈbeɪsəs
 4	학교	명사	axis	축/좌표축	ˈæksəs
+1	음식	명사	latte	라테/라떼	ˈlɑˌteɪ
+1	음식	명사	smoothie	스무디	ˈsmuði
+1	음식	명사	veggie	채소/야채	ˈvɛdʒi
+1	음식	명사	mint	민트/박하	mɪnt
+1	음식	명사	cappuccino	카푸치노	ˌkæˌpuˈtʃinoʊ
+1	음식	명사	espresso	에스프레소	ˌɛˈspɹɛsoʊ
+1	음식	명사	americano	아메리카노	əˌmɛɹɪˈkɑnoʊ
+1	음식	명사	chai	차이/향신료를 넣은 차	tʃaɪ
+1	음식	명사	matcha	말차	ˈmɑtʃə
+1	음식	명사	cider	사과 음료/사과즙	ˈsaɪdɚ
+1	음식	명사	bagel	베이글	ˈbeɪɡəl
+1	음식	명사	omelet	오믈렛	ˈɑmlət
+1	음식	명사	burrito	부리토	bɚˈitoʊ
+1	음식	명사	cheeseburger	치즈버거	ˈtʃizbɚɡɚ
+1	음식	명사	taco	타코	ˈtɑkoʊ
+1	음식	명사	spaghetti	스파게티	spəˈɡɛti
+1	음식	명사	curry	카레	ˈkʌɹi
+1	음식	명사	ramen	라면/라멘	ˈɹɑmən
+1	음식	명사	sushi	초밥/스시	ˈsuʃi
+1	음식	명사	dumpling	만두	ˈdʌmplɪŋ
+1	음식	명사	brownie	브라우니	ˈbɹaʊni
+1	음식	명사	cheesecake	치즈케이크	ˈtʃizˌkeɪk
+1	음식	명사	muffin	머핀	ˈmʌfən
+1	음식	명사	croissant	크루아상	ˌkwɑˈsɑnt
+1	음식	명사	scone	스콘	skoʊn
+2	음식	명사	decaf	디카페인 커피/디카페인	ˈdikæf
+2	음식	명사	brew	양조한 음료/우려낸 음료	bɹu
+2	음식	명사	punch	과일 화채 음료/펀치	pʌntʃ
+2	음식	명사	pepperoni	페퍼로니	ˌpɛpɚˈoʊni
+2	음식	명사	hummus	후무스/병아리콩 퓌레	ˈhʊməs
+2	음식	명사	pita	피타 빵/피타	ˈpitə
+2	음식	명사	platter	큰 접시/모둠 요리	ˈplætɚ
+2	음식	명사	tart	타르트	tɑɹt
+2	음식	명사	scoop	한 스쿱/한 숟갈	skup
+2	음식	명사	sampler	모둠 시식 세트/맛보기 세트	ˈsæmplɚ
+2	음식	명사	parfait	파르페	ˌpɑɹˈfeɪ
+2	음식	명사	cranberry	크랜베리	ˈkɹænˌbɛɹi
+2	음식	명사	mac	마카로니	mæk
+1	음식	형용사	iced	얼음을 넣은/차갑게 한/아이스	aɪst
+2	음식	형용사	herbal	허브의/약초의	ˈɝbəl
+2	음식	형용사	frothy	거품이 이는/거품이 있는	ˈfɹɔθi
+2	음식	형용사	sparkling	탄산이 든/거품이 이는	ˈspɑɹklɪŋ
+1	여행	명사	cab	택시	kæb
+1	여행	명사	ID	신분증/신분 확인증	ˌaɪˈdi
+1	여행	명사	guidebook	안내서/여행 안내서	ˈɡaɪdˌbʊk
+1	여행	명사	cottage	시골집/작은 별장	ˈkɑtədʒ
+1	여행	명사	villa	별장/휴양 주택	ˈvɪlə
+1	여행	명사	picnic	소풍/피크닉	ˈpɪkˌnɪk
+1	여행	명사	campsite	야영지/캠핑장	ˈkæmpˌsaɪt
+1	여행	명사	agent	대리인/직원/중개인	ˈeɪdʒənt
+2	여행	명사	pickup	픽업/마중/수거	ˈpɪˌkʌp
+2	여행	명사	confirmation	확인/확정/확인서	ˌkɑnfɚˈmeɪʃən
+2	여행	명사	carry-on	기내 반입 수하물/기내 수하물	ˈkæɹiˌɑn
+2	여행	명사	rail	철도/철로	ɹeɪl
+2	여행	명사	sleeper	침대칸/침대 열차	ˈslipɚ
+2	여행	명사	spot	장소/자리/지점	spɑt
+2	여행	명사	slot	시간대/예약 시간	slɑt
+2	여행	명사	waterfront	물가/해안가	ˈwɔtɚˌfɹʌnt
+2	여행	명사	pier	부두/잔교	pɪɹ
+2	여행	명사	suite	스위트룸/특실	swit
+2	여행	명사	footbridge	보행자용 다리/육교	ˈfʊtˌbɹɪdʒ
+2	여행	명사	riverside	강변/강가	ˈɹɪvɚˌsaɪd
+2	여행	명사	memorial	기념비/기념관	məˈmɔɹiəl
+2	여행	명사	whale-watching	고래 관찰/고래 관광	ˈweɪlˌwɑtʃɪŋ
+3	여행	명사	extension	연장/연장 기간	ɪkˈstɛnʃən
+3	여행	명사	kitchenette	간이 주방/작은 부엌	ˌkɪtʃəˈnɛt
+3	여행	명사	arch	아치/아치형 구조물	ɑɹtʃ
+2	여행	형용사	nonstop	직항의/중간에 서지 않는/직행의	ˌnɑnˈstɑp
+2	여행	형용사	guided	안내가 있는/가이드가 동행하는	ˈɡaɪdəd
+2	여행	형용사	pet-friendly	반려동물 동반이 가능한/반려동물 친화적인	ˌpɛtˈfɹɛndli
+2	여행	형용사	late-night	심야의/늦은 밤의	ˈleɪtˌnaɪt
+2	여행	형용사	furnished	가구가 딸린/가구가 갖춰진	ˈfɝnɪʃt
+3	여행	형용사	wheelchair-accessible	휠체어로 접근할 수 있는/휠체어 이용이 가능한	ˌwiltʃɛɹəkˈsɛsəbəl
+2	여행	부사	safely	안전하게/무사히	ˈseɪfli
+2	여행	부사	separately	따로/각각	ˈsɛpɚətli
+1	학교	명사	textbook	교과서/교재	ˈtɛkstˌbʊk
+1	학교	명사	quiz	쪽지 시험/퀴즈/짧은 시험	kwɪz
+1	학교	명사	calculator	계산기	ˈkælkjəˌleɪtɚ
+1	학교	명사	worksheet	학습지/활동지	ˈwɝkˌʃit
+1	학교	명사	workbook	문제집/연습장	ˈwɝkˌbʊk
+1	학교	명사	flashcard	낱말 카드/암기 카드/플래시카드	ˈflæʃˌkɑɹd
+1	학교	명사	sketchbook	스케치북	ˈskɛtʃˌbʊk
+1	학교	명사	paintbrush	그림붓/붓	ˈpeɪntˌbɹʌʃ
+2	학교	명사	thought	생각/사고	θɔt
+2	학교	명사	handout	유인물/배포 자료	ˈhænˌdaʊt
+2	학교	명사	hint	힌트/단서	hɪnt
+2	학교	명사	passage	지문/구절	ˈpæsədʒ
+2	학교	명사	session	수업 시간/모임/세션	ˈsɛʃən
+2	학교	명사	timeline	연표/시간 순서표	ˈtaɪmlaɪn
+2	학교	명사	sum	합계/총액/합	sʌm
+2	학교	명사	outline	개요/윤곽	ˈaʊtˌlaɪn
+2	학교	명사	elective	선택 과목	ɪˈlɛktɪv
+2	학교	명사	planner	일정표/수첩	ˈplænɚ
+2	학교	명사	stationery	문구류/문방구	ˈsteɪʃəˌnɛɹi
+2	학교	형용사	irregular	불규칙한/일정하지 않은	ˌɪˈɹɛɡjəlɚ
+2	학교	형용사	incomplete	미완성의/불완전한	ˌɪnkəmˈplit
+2	학교	형용사	brief	짧은/간단한	bɹif
+2	학교	형용사	detailed	상세한/자세한	dɪˈteɪld
+2	학교	형용사	initial	처음의/초기의	ˌɪˈnɪʃəl
+2	학교	동사	skip	건너뛰다/빼먹다	skɪp
+2	학교	동사	interrupt	방해하다/말을 끊다	ˌɪntɚˈʌpt
+2	학교	동사	quote	인용하다	kwoʊt
+2	학교	동사	differ	다르다/차이가 나다	ˈdɪfɚ
+2	학교	동사	master	숙달하다/통달하다/익히다	ˈmæstɚ
+3	학교	형용사	demanding	힘이 드는/요구가 많은/까다로운	dɪˈmændɪŋ
+3	학교	형용사	real-world	실생활의/현실 세계의	ˈɹilˌwɝld
+3	학교	형용사	conventional	전통적인/관습적인/일반적인	kənˈvɛnʃənəl
+4	학교	형용사	compelling	설득력 있는/강렬한	kəmˈpɛlɪŋ
+4	학교	형용사	invaluable	매우 귀중한/값을 매길 수 없는	ˌɪnˈvæljəbəl
+4	학교	형용사	subtle	미묘한/섬세한	ˈsʌtəl
+3	학교	부사	precisely	정확히/정밀하게	pɹɪˈsaɪsli
+3	학교	부사	adequately	적절히/충분히	ˈædəkwətli
+3	학교	부사	considerably	상당히/꽤	kənˈsɪdɚəbli
+3	학교	명사	finding	연구 결과/발견	ˈfaɪndɪŋ
+3	학교	명사	remark	발언/말/언급	ɹɪˈmɑɹk
+3	학교	명사	consideration	고려/배려	kənˌsɪdɚˈeɪʃən
+3	학교	명사	extent	정도/범위	ɪkˈstɛnt
+2	학교	접속사	nor	~도 아니다/또한 아니다/~도 안 하다	nɔɹ
+1	일상	부사	aside	옆으로/한쪽으로	əˈsaɪd
+2	일상	부사	gradually	점차/서서히	ˈɡɹædʒuəli
+2	일상	부사	entirely	완전히/전적으로	ɪnˈtaɪɚli
+2	일상	부사	otherwise	그렇지 않으면/달리	ˈʌðɚˌwaɪz
+2	일상	부사	originally	원래/본래	ɚˈɪdʒənəli
+2	일상	부사	currently	현재/지금	ˈkɝəntli
+2	일상	부사	seriously	진지하게/심각하게	ˈsɪɹiəsli
+2	일상	부사	unusually	평소와 달리/유난히	ənˈjuˌʒuəli
+2	일상	부사	fully	완전히/충분히	ˈfʊli
+3	일상	부사	genuinely	진심으로/진정으로	ˈdʒɛnjəwənli
+1	일상	동사	suppose	생각하다/추측하다	səˈpoʊz
+1	일상	동사	rely	의존하다/의지하다	ɹɪˈlaɪ
+2	일상	명사	advance	전진/진보/발전	ədˈvæns
+2	일상	명사	meantime	그동안/그 사이	ˈminˌtaɪm
+2	일상	명사	reminder	알림/생각나게 하는 것	ɹiˈmaɪndɚ
+2	일상	명사	slip	쪽지/작은 종잇조각	slɪp
+2	일상	명사	hairbrush	머리빗/헤어브러시	ˈhɛɹˌbɹʌʃ
+2	일상	명사	sandcastle	모래성	ˈsændˌkæsəl
+2	일상	형용사	noticeable	눈에 띄는/두드러지는	ˈnoʊtəsəbəl
+2	일상	형용사	dusty	먼지투성이인/먼지가 많은	ˈdʌsti
+3	일상	동사	devote	바치다/쏟다	dɪˈvoʊt
+3	일상	동사	expire	만료되다/기한이 끝나다	ɪkˈspaɪɹ
+3	일상	동사	persist	계속되다/지속되다	pɚˈsɪst
+3	일상	동사	fade	색이 바래다/희미해지다	feɪd
+3	일상	동사	fulfill	이행하다/충족하다	fʊlˈfɪl
+3	일상	동사	isolate	고립시키다/격리하다	ˈaɪsəˌleɪt
+3	일상	동사	refresh	기분을 상쾌하게 하다/새로 고치다	ɹɪˈfɹɛʃ
+3	일상	동사	furnish	가구를 비치하다/제공하다	ˈfɝnɪʃ
+4	일상	형용사	unacceptable	받아들일 수 없는/용납할 수 없는	ˌʌnækˈsɛptəbəl
+1	기술	명사	TV	텔레비전/티브이	ˌtiˈvi
+1	기술	명사	Wi-Fi	와이파이/무선 인터넷	ˈwaɪˌfaɪ
+1	기술	명사	volume	음량/볼륨	ˈvɑljum
+1	기술	명사	manual	설명서/안내서/매뉴얼	ˈmænjuəl
+1	기술	명사	adapter	어댑터/변환 장치	əˈdæptɚ
+2	기술	명사	PDF	피디에프/휴대용 문서 형식/PDF 파일	ˌpiˌdiˈɛf
+2	기술	명사	QR	큐알/빠른 응답	ˌkjuˈɑɹ
+2	기술	명사	screenshot	화면 캡처/스크린샷	ˈskɹinˌʃɑt
+2	기술	명사	wallpaper	배경 화면/바탕 화면	ˈwɔlˌpeɪpɚ
+2	기술	명사	brightness	밝기	ˈbɹaɪtnəs
+2	기술	명사	mode	모드/방식	moʊd
+2	기술	명사	font	글꼴/폰트	fɑnt
+2	기술	명사	layout	배치/레이아웃	ˈleɪˌaʊt
+2	기술	명사	clipboard	클립보드/임시 저장 영역	ˈklɪpˌbɔɹd
+2	기술	명사	router	공유기/라우터	ˈɹutɚ
+2	기술	명사	projector	프로젝터/영사기	pɹəˈdʒɛktɚ
+2	기술	명사	spreadsheet	스프레드시트/표 계산 문서	ˈspɹɛdˌʃit
+2	직장	명사	binder	바인더/서류철	ˈbaɪndɚ
+2	직장	명사	kit	도구 세트/키트/용품 세트	kɪt
+2	직장	명사	registration	등록/접수	ˌɹɛdʒɪˈstɹeɪʃən
+2	직장	명사	shipment	발송/배송/화물	ˈʃɪpmənt
+2	직장	명사	kickoff	시작/착수	ˈkɪˌkɔf
+2	직장	명사	follow-up	후속 조치/추가 확인	ˈfɑloʊˌʌp
+2	직장	명사	coworker	직장 동료/동료	ˈkoʊˈwɝkɚ
+2	직장	명사	claim	주장/청구	kleɪm
+2	직장	명사	figure	수치/숫자	ˈfɪɡjɚ
+3	직장	명사	technician	기술자/기사	tɛkˈnɪʃən
+3	직장	명사	representative	대표/담당자	ˌɹɛpɹəˈzɛntətɪv
+3	직장	명사	copywriter	광고 문안 작성자/카피라이터	ˈkɑpiˌɹaɪtɚ
+3	직장	명사	analyst	분석가/분석원	ˈænəlɪst
+3	직장	명사	auditor	회계 감사인/감사인	ˈɔdɪtɚ
+3	직장	명사	inspector	검사관/조사관	ˌɪnˈspɛktɚ
+3	직장	명사	cartographer	지도 제작자	kɑɹˈtɑɡɹəfɚ
+3	직장	명사	curator	전시 기획자/학예사/큐레이터	kjʊˈɹeɪtɚ
+3	직장	명사	conservator	보존 전문가/보존 처리사	kənˈsɝvətɚ
+3	직장	명사	biologist	생물학자	baɪˈɑlədʒɪst
+3	직장	명사	archaeologist	고고학자	ˌɑɹkiˈɑlədʒɪst
+3	직장	명사	meteorologist	기상학자	ˌmitiɚˈɑlədʒɪst
+3	직장	명사	filmmaker	영화 제작자/영화인	ˈfɪlˌmeɪkɚ
+1	직장	명사	baker	제빵사/빵집 주인	ˈbeɪkɚ
+1	직장	명사	librarian	사서/도서관 사서	laɪˈbɹɛˌɹiən
+1	직장	명사	scientist	과학자	ˈsaɪəntɪst
+1	직장	명사	barista	바리스타	bɑˈɹistə
+1	직장	명사	carpenter	목수	ˈkɑɹpəntɚ
+1	직장	명사	florist	꽃집 주인/플로리스트	ˈflɑɹɪst
+1	직장	명사	hairdresser	미용사	ˈhɛɹˌdɹɛsɚ
+1	직장	명사	diver	잠수부/다이버	ˈdaɪvɚ
+2	직장	명사	veterinarian	수의사	ˌvɛtɹəˈnɛɹiən
+2	직장	명사	plumber	배관공	ˈplʌmɚ
+2	직장	명사	electrician	전기 기사/전기 기술자	ɪlɛkˈtɹɪʃən
+2	직장	명사	interpreter	통역사/통역자	ˌɪnˈtɝpɹətɚ
+2	직장	명사	attendant	안내원/승무원	əˈtɛndənt
+2	직장	명사	construction	건설/공사	kənˈstɹʌkʃən
+3	직장	형용사	experienced	경험이 많은/경험이 풍부한/숙련된	ɪkˈspɪɹiənst
+3	직장	형용사	hectic	정신없이 바쁜/분주한	ˈhɛktɪk
+3	직장	형용사	work-life	일과 삶의/직장과 개인 생활의	ˈwɝkˌlaɪf
+4	직장	동사	incur	비용을 부담하게 되다/초래하다/발생시키다	ˌɪnˈkɝ
+1	쇼핑	명사	hoodie	후드 티/후드티	ˈhʊdi
+1	쇼핑	명사	cardigan	카디건	ˈkɑɹdɪɡən
+1	쇼핑	명사	vest	조끼	vɛst
+1	쇼핑	명사	blouse	블라우스	blaʊs
+1	쇼핑	명사	parka	파카/두꺼운 외투	ˈpɑɹkə
+1	쇼핑	명사	apron	앞치마	ˈeɪpɹən
+1	쇼핑	명사	bracelet	팔찌	ˈbɹeɪslət
+1	쇼핑	명사	tote	토트백/손가방	toʊt
+1	쇼핑	명사	grocery	식료품	ˈɡɹoʊsɚi
+1	쇼핑	명사	shopping	쇼핑/장보기	ˈʃɑpɪŋ
+2	쇼핑	명사	blazer	블레이저/재킷	ˈbleɪzɚ
+2	쇼핑	명사	turtleneck	목폴라/터틀넥	ˈtɝtəlˌnɛk
+2	쇼핑	명사	windbreaker	바람막이/방풍 재킷	ˈwɪndˌbɹeɪkɚ
+2	쇼핑	명사	electronics	전자 제품/전자 기기	ˌɪˌlɛkˈtɹɑnɪks
+2	쇼핑	동사	gift-wrap	선물용으로 포장하다/선물 포장하다	ˈɡɪftˌɹæp
+2	쇼핑	형용사	sporting	스포츠용의/스포츠와 관련된	ˈspɔɹtɪŋ
+1	취미	명사	hockey	하키	ˈhɑki
+1	취미	명사	badminton	배드민턴	ˈbædˌmɪntən
+1	취미	명사	softball	소프트볼	ˈsɔftˌbɔl
+1	취미	명사	bowling	볼링	ˈboʊlɪŋ
+1	취미	명사	skiing	스키 타기/스키	ˈskiɪŋ
+1	취미	명사	snowboarding	스노보드 타기/스노보드	ˈsnoʊˌbɔɹdɪŋ
+1	취미	명사	skateboarding	스케이트보드 타기	ˈskeɪtˌbɔɹdɪŋ
+1	취미	명사	jogging	조깅	ˈdʒɑɡɪŋ
+1	취미	명사	gardening	정원 가꾸기/원예	ˈɡɑɹdənɪŋ
+1	취미	명사	photography	사진 촬영/사진술	fəˈtɑɡɹəfi
+1	취미	명사	racket	라켓/테니스 채	ˈɹækɪt
+1	취미	명사	frisbee	원반/프리스비	ˈfɹɪsbi
+1	취미	명사	karaoke	노래방/가라오케	ˌkɛɹiˈoʊki
+1	취미	명사	seashell	조개껍데기/조개껍질	ˈsiˌʃɛl
+1	취미	명사	wildflower	야생화/들꽃	ˈwaɪldˌflaʊɚ
+2	취미	명사	pickleball	피클볼	ˈpɪkəlˌbɔl
+2	취미	명사	squash	스쿼시	skwɑʃ
+2	취미	명사	pottery	도자기/도예	ˈpɑtɚi
+2	취미	명사	kayaking	카약 타기	ˈkaɪˌækɪŋ
+2	취미	명사	canoeing	카누 타기	kəˈnuɪŋ
+2	취미	명사	horseback	말 등/말의 등	ˈhɔɹsˌbæk
+2	취미	명사	watercolor	수채화/수채 물감	ˈwɔtɚˌkʌlɚ
+2	취미	명사	origami	종이접기	ˌɔɹiˈɡɑˌmi
+2	취미	명사	Pilates	필라테스	pɪˈlɑtiz
+2	취미	명사	jewelry	보석류/장신구	ˈdʒuəlɹi
+2	취미	명사	push-up	팔굽혀펴기/팔 굽혀 펴기	ˈpʊˌʃʌp
+2	취미	명사	squat	스쿼트/쪼그려 앉기	skwɑt
+2	취미	명사	darts	다트 놀이/다트	dɑɹts
+2	취미	명사	birdwatching	조류 관찰/탐조	ˈbɝdˌwɑtʃɪŋ
+2	취미	명사	stargazing	별 관찰/천체 관측	ˈstɑɹˌɡeɪzɪŋ
+2	취미	명사	riddle	수수께끼/퍼즐	ˈɹɪdəl
+2	취미	명사	trivia	잡학/퀴즈 상식	ˈtɹɪviə
+2	취미	명사	rink	스케이트장/링크	ɹɪŋk
+2	취미	명사	alley	골목/볼링장	ˈæli
+2	취미	명사	arena	경기장/공연장	ɚˈinə
+1	일상	명사	bench	벤치/긴 의자	bɛntʃ
+1	일상	명사	dresser	서랍장/화장대	ˈdɹɛsɚ
+1	일상	명사	maker	만드는 사람/제조기/제조사	ˈmeɪkɚ
+1	일상	명사	cooker	조리 기구/취사기	ˈkʊkɚ
+1	일상	명사	purifier	정화기/청정기	ˈpjʊɹəˌfaɪɚ
+2	여행	명사	aquarium	수족관/어항	əˈkwɛɹiəm
+2	여행	명사	planetarium	천체 투영관/천문관	ˌplænəˈtɛɹiəm
+2	여행	명사	lighthouse	등대	ˈlaɪtˌhaʊs
+2	여행	명사	bronze	청동/동메달	bɹɑnz
+2	여행	형용사	royal	왕실의/왕의	ˈɹɔɪəl
+2	여행	형용사	folk	민속의/전통의	foʊk
+2	여행	형용사	Italian	이탈리아의/이탈리아식의	ˌɪˈtæljən
+2	여행	형용사	double	두 배의/두 사람용의/이중의	ˈdʌbəl
+3	자연	형용사	marine	바다의/해양의	mɚˈin
+2	감정	형용사	uneasy	불안한/마음이 편치 않은	əˈnizi
+2	감정	형용사	helpless	무력한/어찌할 수 없는	ˈhɛlpləs
+2	감정	형용사	apologetic	미안해하는/사과하는	əˌpɑləˈdʒɛtɪk
+3	감정	형용사	flustered	당황한/허둥대는	ˈflʌstɚd
+3	감정	형용사	bewildered	어리둥절한/당혹한	bɪˈwɪldɚd
+3	감정	형용사	skeptical	회의적인/의심하는	ˈskɛptəkəl
+3	감정	형용사	respectful	공손한/존중하는	ɹɪˈspɛktfəl
+3	감정	명사	appreciation	감사/감사하는 마음/이해	əˌpɹiʃiˈeɪʃən
+3	감정	명사	isolation	고립/격리	ˌaɪsəˈleɪʃən
+3	감정	명사	insecurity	불안감/불안정	ˌɪnsɪkˈjʊɹɪti
+2	자연	형용사	mild	온화한/따뜻한/순한	maɪld
+2	자연	형용사	breezy	산들바람이 부는	ˈbɹizi
+2	자연	형용사	frosty	서리가 내린/싸늘한	ˈfɹɔsti
+2	자연	형용사	overcast	흐린/구름이 잔뜩 낀	ˈoʊvɚˌkæst
+3	자연	형용사	muggy	후텁지근한/무더운	ˈmʌɡi
+3	자연	형용사	sweltering	푹푹 찌는/몹시 더운	ˈswɛltɚɪŋ
+3	자연	형용사	hazy	안개가 낀/흐릿한/뿌연	ˈheɪzi
+3	자연	형용사	unsettled	변덕스러운/불안정한	ənˈsɛtəld
+2	건강	명사	workout	운동/운동 시간	ˈwɝˌkaʊt
+2	건강	명사	jaw	턱/아래턱	dʒɔ
+2	건강	명사	blade	날/칼날	bleɪd
+2	건강	명사	cage	우리/새장	keɪdʒ
+2	건강	명사	cramp	경련/쥐	kɹæmp
+2	건강	명사	heartburn	속쓰림/가슴 쓰림	ˈhɑɹtˌbɝn
+2	건강	명사	dizziness	어지러움/어지럼증	ˈdɪzinəs
+2	건강	명사	blister	물집	ˈblɪstɚ
+2	건강	형용사	slight	약간의/가벼운	slaɪt
+2	건강	형용사	hoarse	목이 쉰/쉰 소리의	hɔɹs
+2	건강	형용사	stuffy	코가 막힌/답답한	ˈstʌfi
+2	건강	형용사	runny	콧물이 나는/흐르는	ˈɹʌni
+2	사회	명사	protection	보호/방호	pɹəˈtɛkʃən
+2	사회	명사	youth	청소년/젊은이/젊음	juθ
+2	사회	명사	column	칼럼/기고문	ˈkɑləm
+2	사회	명사	panel	토론자단/심사단/패널	ˈpænəl
+3	사회	명사	funding	자금 지원/예산/재원	ˈfʌndɪŋ
+3	사회	명사	moderator	사회자/진행자	ˈmɑdɚˌeɪtɚ
+3	사회	명사	inequality	불평등/격차	ˌɪnɪˈkwɑləti
+3	사회	명사	heritage	유산/문화유산	ˈhɛɹətədʒ
+3	사회	명사	diversity	다양성	dɪˈvɝsɪti
+3	사회	명사	mobility	이동성/이동 능력	moʊˈbɪləti
+3	사회	명사	engagement	참여/관여	ɛnˈɡeɪdʒmənt
+3	사회	명사	preservation	보존/보호	ˌpɹɛzɚˈveɪʃən
+3	사회	명사	conservation	보전/보호	ˌkɑnsɚˈveɪʃən
+3	사회	명사	restoration	복원/회복	ˌɹɛstɚˈeɪʃən
+4	사회	명사	walkability	보행 편의성/걷기 좋은 정도	ˌwɔkəˈbɪləti
+4	사회	명사	preparedness	대비 태세/준비 상태	pɹiˈpɛɹədnəs
+4	사회	명사	forestry	임업/산림 관리	ˈfɔɹəstɹi
+4	사회	명사	stormwater	빗물/우수	ˈstɔɹmˌwɔtɚ
+4	사회	명사	retrospect	회고/돌이켜 봄	ˈɹɛtɹəˌspɛkt
+4	사회	명사	token	증표/표시	ˈtoʊkən
+4	자연	명사	erosion	침식/부식	ɪˈɹoʊʒən
+4	자연	명사	habitat	서식지/생육지	ˈhæbəˌtæt
+4	자연	명사	biodiversity	생물 다양성	ˌbaɪoʊdaɪˈvɝsəti
+5	사회	명사	scrutiny	면밀한 조사/정밀 검토/엄밀한 검토	ˈskɹutəni
+2	사회	형용사	regional	지역의/지역적인	ˈɹidʒənəl
+2	사회	형용사	after-school	방과 후의/방과 후	ˌæftɚˈskul
+2	사회	형용사	neutral	중립적인/중립의	ˈnutɹəl
+2	사회	형용사	long-term	장기적인/장기간의	ˈlɔŋˈtɝm
+3	사회	형용사	inclusive	포용적인/모두를 아우르는	ˌɪnˈklusɪv
+3	사회	형용사	civic	시민의/시민 사회의	ˈsɪvɪk
+3	사회	형용사	widespread	널리 퍼진/광범위한	ˈwaɪdˈspɹɛd
+4	사회	형용사	intergenerational	세대 간의/세대를 아우르는	ˌɪntɚˈdʒɛnɚˈeɪʃənəl
+4	사회	형용사	debatable	논란의 여지가 있는/논쟁의 여지가 있는	dəˈbeɪtəbəl
+4	사회	형용사	understated	절제된/과장하지 않은	ˈʌndɚˌsteɪtɪd
+4	사회	동사	endorse	공개적으로 지지하다/지지하다	ɛnˈdɔɹs
+4	사회	동사	dismiss	일축하다/묵살하다	dɪˈsmɪs
+4	사회	동사	intervene	개입하다/중재하다	ˌɪntɚˈvin
+4	사회	동사	spark	촉발하다/불러일으키다	spɑɹk
+4	직장	부사	duly	적절히/정식으로/마땅히	ˈduli

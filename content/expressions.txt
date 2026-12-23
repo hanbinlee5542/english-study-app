@@ -35,3 +35,23 @@
 2|여행|pick up|찾으러 가다/수령하다/찾아오다|I'll pick up the tickets tonight.|오늘 저녁에 표를 찾으러 갈게요.|미리 주문한 상품이나 표를 직접 받으러 가는 상황에 써요.|picked up;picks up;picking up
 1|여행|go back|돌아가다/다시 가다|We went back to the hotel.|우리는 호텔로 돌아갔어요.|있던 곳이나 이전 상태로 되돌아갈 때 써요.|went back;goes back;going back;gone back
 1|여행|on foot|걸어서/도보로|We got there on foot.|그곳까지 걸어서 갔어요.|이동 수단을 나타낼 때 by 대신 on을 써요.
+1|음식|Caesar salad|시저 샐러드|I'd like a Caesar salad, please.|시저 샐러드 하나 주세요.|Caesar는 메뉴 이름의 일부라서 첫 글자를 대문자로 써요.
+1|음식|mac and cheese|맥앤치즈/마카로니 앤 치즈/치즈 마카로니|We had mac and cheese for lunch.|우리는 점심으로 맥앤치즈를 먹었어요.|이 요리 이름에서 mac은 macaroni를 줄인 말이에요.
+2|건강|shoulder blade|날개뼈/견갑골|My right shoulder blade hurts.|오른쪽 날개뼈가 아파요.|등 위쪽 양쪽에 있는 납작한 뼈예요.|shoulder blades
+3|건강|rib cage|흉곽/갈비뼈로 둘러싸인 부분|The rib cage protects the heart and lungs.|흉곽은 심장과 폐를 보호해요.|갈비뼈들이 가슴을 둘러싼 구조를 하나의 단위로 부르는 표현이에요.
+1|여행|baggage claim|수하물 찾는 곳/수하물 수취대/수하물 찾기|Where's baggage claim?|수하물 찾는 곳은 어디인가요?|공항에서 부친 짐을 찾는 곳이에요. baggage claim ticket은 짐을 받을 때 쓰는 수하물 확인표예요.
+2|직장|figure out|알아내다/이해하다/해결하다|I figured out how to fix it.|어떻게 고치는지 알아냈어요.|생각하거나 시도해서 답을 찾아냈을 때 써요.|figures out;figured out;figuring out
+2|학교|be supposed to|~하기로 되어 있다/하기로 되어 있다/~해야 하다/해야 하다|We're supposed to meet at nine.|우리는 아홉 시에 만나기로 되어 있어요.|약속한 일이나 규칙상 기대되는 행동을 말해요.|am supposed to;is supposed to;are supposed to;was supposed to;were supposed to;I'm supposed to;you're supposed to;we're supposed to;they're supposed to;she's supposed to;he's supposed to;it's supposed to
+2|직장|point out|짚어 주다/지적하다/알려 주다|She pointed out a mistake in the report.|그분이 보고서에서 실수 하나를 짚어 줬어요.|상대가 미처 보지 못한 정보에 주의를 돌릴 때 써요.|points out;pointed out;pointing out
+2|학교|look up|찾아보다/검색하다|I looked up the word in a dictionary.|사전에서 그 단어를 찾아봤어요.|정보를 찾아볼 때 써요. 대명사 it은 looked it up처럼 두 단어 사이에 놓아요.|looks up;looked up;looking up
+2|학교|turn in|제출하다/내다|Please turn in the form by Friday.|금요일까지 그 양식을 제출해 주세요.|과제나 서류를 담당자에게 내는 상황에서 써요.|turns in;turned in;turning in
+2|일상|work out|운동하다/몸을 단련하다|She works out before breakfast.|그녀는 아침 식사 전에 운동해요.|운동하다라는 동사는 두 단어로 띄어 써요. 운동을 뜻하는 명사는 workout이에요.|works out;worked out;working out
+2|일상|instead of|~ 대신에/대신에/대신|We walked instead of driving.|차를 타는 대신 걸었어요.|of 뒤에는 명사나 -ing 형태가 와요.
+2|일상|get together|모이다/만나다|We got together after school.|우리는 방과 후에 만났어요.|친구나 가족이 시간을 내서 모일 때 써요.|gets together;got together;getting together
+2|기술|back up|백업하다/예비 사본을 만들다|I backed up my files yesterday.|어제 파일을 백업했어요.|데이터를 잃지 않도록 복사본을 만들 때 써요. 명사 backup은 붙여 써요.|backs up;backed up;backing up
+1|기술|turn on|켜다/작동시키다|Can you turn on the camera?|카메라를 켜 줄래요?|불이나 전자 기기를 켜는 행동이에요. 대명사를 쓸 때는 turn it on이라고 해요.|turns on;turned on;turning on
+1|기술|turn off|끄다/전원을 끄다|I turned off the lights.|불을 껐어요.|기기나 스위치의 전원을 끄는 상황에서 써요.|turns off;turned off;turning off
+2|기술|log out|로그아웃하다/접속을 종료하다|Remember to log out.|잊지 말고 로그아웃하세요.|접속을 끝낼 계정을 덧붙일 때는 log out of를 써요.|logs out;logged out;logging out
+2|기술|shut down|종료하다/전원을 끄다|Shut down your computer first.|먼저 컴퓨터를 종료하세요.|컴퓨터나 기기의 작동을 끝내는 표현이에요.|shuts down;shutting down
+2|기술|plug in|꽂다/전원에 연결하다|Please plug in the charger.|충전기를 꽂아 주세요.|연결할 기기를 뒤에 말해요. 콘센트까지 말할 때는 plug it into the outlet처럼 써요.|plugs in;plugged in;plugging in
+2|기술|QR code|큐알 코드/큐알코드/QR코드|Scan this QR code with your phone.|휴대폰으로 이 QR 코드를 스캔하세요.|QR은 quick response의 머리글자예요.|QR codes

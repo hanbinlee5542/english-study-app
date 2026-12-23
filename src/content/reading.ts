@@ -1,5 +1,6 @@
 import type {Item} from '../domain/model'
 import {inSense} from '../domain/senses'
+import {contractions} from '../domain/grade'
 import {actionFor,expressionAt} from './anchors'
 import {formCandidates} from './forms'
 import cues from './reading-cues.txt?raw'
@@ -22,6 +23,16 @@ for(const line of cues.split(/\r?\n/)){
 
 export function tokensOf(text:string){
  return text.trim().split(/\s+/).map(word=>word.replaceAll('’',"'").replace(/^[^a-zA-ZÀ-ÿ]+|[^a-zA-ZÀ-ÿ]+$/g,''))
+}
+const fixedNotes=new Map([
+ ['Boston','보스턴'],['Chicago','시카고'],['New York','뉴욕'],['Seattle','시애틀'],["o'clock",'시각을 나타내는 ~시']
+])
+export function notation(text:string){
+ const notes=contractions(text)
+ for(const [short,long] of fixedNotes){
+  if(text.includes(short)&&new RegExp('\\b'+short+'\\b').test(text))notes.push({short,long})
+ }
+ return notes
 }
 function fits(expected:string[][],words:string[],start:number){
  return expected.every((options,n)=>{
@@ -47,6 +58,7 @@ export function wordLinks(item:Item):WordLink[]{
  const action=actionFor(item)
  const raw=tokensOf(item.en)
  const words=raw.map(w=>w.toLowerCase())
+ const other=new Set(notation(item.en).map(note=>note.short))
  const result=new Map<string,WordLink>()
  function add(word:Item,token:string,choices?:Item[]){
   const key=choices?'?'+token.toLowerCase():word.id+'|'+word.ko
@@ -73,6 +85,7 @@ export function wordLinks(item:Item):WordLink[]{
    continue
   }
   if(action&&index>=action.offset&&index<action.offset+action.skip)continue
+  if(other.has(token)||other.has(token+' '+raw[index+1])||other.has(raw[index-1]+' '+token))continue
   const candidates=formCandidates(word)
   if(!candidates.length)continue
   if(action&&index===action.offset){

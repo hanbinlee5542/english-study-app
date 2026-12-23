@@ -9,8 +9,8 @@ import {begin,setSession,submit,next,edit} from '../src/domain/session'
 import {inSense} from '../src/domain/senses'
 import {relatedTo,similarTerms} from '../src/domain/relations'
 import {findWord,extractForms,formCandidates} from '../src/content/forms'
-import {wordLinks,cueEntries,tokensOf} from '../src/content/reading'
-import {actionFor,phraseFor} from '../src/content/anchors'
+import {wordLinks,cueEntries,tokensOf,notation} from '../src/content/reading'
+import {actionFor,phraseFor,expressionAt} from '../src/content/anchors'
 import {pickOptions} from '../src/domain/catalog'
 import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
@@ -332,9 +332,13 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
  for(const item of baseItems){
   if(item.level<2)continue
   const seen=new Set<string>()
-  if(process.env.DAYLING_COVERAGE)for(const word of tokensOf(item.en)){
-   const key=word.toLowerCase()
-   if(!key||formCandidates(word).length)continue
+  const tokens=tokensOf(item.en).map(w=>w.toLowerCase())
+  const annotated=new Set(notation(item.en).flatMap(note=>note.short.toLowerCase().split(' ')))
+  for(let i=0;i<tokens.length;i++){
+   const key=tokens[i]
+   const match=expressionAt(tokens,i)
+   if(match){i+=match.parts.length-1;continue}
+   if(!key||annotated.has(key)||formCandidates(key).length)continue
    missing.set(key,(missing.get(key)??0)+1)
   }
   for(const link of wordLinks(item)){
@@ -356,4 +360,16 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
   console.log('Missing '+missing.size+' '+[...missing].sort((a,b)=>b[1]-a[1]).map(([word,n])=>word+'='+n).join(' '))
   console.log([...unresolved].sort((a,b)=>b[1]-a[1]).slice(0,95).map(([word,n])=>word+' '+n).join(' · '))
  }
+ expect([...missing.keys()]).toEqual([])
 },30000)
+it('F01, F04 distinguishes auxiliary verbs, city names and possessives',()=>{
+ expect(notation("If I'd known, I'd have called.")).toEqual([{short:"I'd",long:'I had'},{short:"I'd",long:'I would'}])
+ expect(notation("It's been a while.")).toEqual([{short:"It's",long:'It has'}])
+ expect(notation("The moderator’s notes are ready.")).toEqual([])
+ expect(notation("It'll be cold in New York.")).toContainEqual({short:"It'll",long:'It will'})
+ expect(notation("It'll be cold in New York.")).toContainEqual({short:'New York',long:'뉴욕'})
+ expect(wordLinks({id:'user-xyz',en:'I live in New York.',ko:'',topic:'일상',grade:1,level:4}).some(row=>row.item.en==='new')).toBe(false)
+ for(const item of baseItems.filter(i=>i.pattern==='task-repeat')){
+  expect(notation(item.en).find(v=>v.short==="I'd"),item.id).toHaveProperty('long','I had')
+ }
+})

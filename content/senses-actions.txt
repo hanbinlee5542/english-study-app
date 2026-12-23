@@ -93,3 +93,21 @@ next|2|여행|부사|옆에/바로 옆에|to와 함께 위치 안내|I sat next 
 like|2|음식/일상|동사|원하다/~하고 싶다/하고 싶다|would 다음에 정중하게 바라는 일|I'd like some water, please.|물 좀 주시겠어요?
 as|2|일상|부사|~만큼/만큼|정도나 수량이 같을 때|He's as tall as his brother.|그 친구는 형만큼 키가 커요.
 as|3|일상|접속사|~처럼/대로/~듯이/듯이|방법이나 방식이 같을 때|Please do as I showed you.|제가 보여 드린 대로 해 보세요.
+# 같은 표기의 품사와 강세, 업무·이동·인체 문맥
+refund|3|쇼핑|명사|환불/환불금/반환금|반품 후 받는 돈|I'd like a full refund.|전액 환불을 받고 싶어요.|ˈɹifʌnd
+refund|3|쇼핑|동사|환불하다/돌려주다/환불해 주다|판매자가 돈을 돌려주는 행동|We'll refund the shipping fee.|배송비를 환불해 드릴게요.|ɹɪˈfʌnd
+point|2|취미/학교|명사|점/점수/포인트|경기나 시험의 수치|Our team won by one point.|우리 팀이 1점 차로 이겼어요.
+point|2|학교/직장|명사|요점/핵심/논점|이야기의 중심 내용|What's the main point of the article?|그 글의 요점은 뭐예요?
+point|2|여행/일상|동사|가리키다/손가락으로 가리키다|손이나 화살표의 방향|Could you point to the station on this map?|이 지도에서 역을 가리켜 주시겠어요?
+head|0|건강|명사|머리|목 위의 신체 부위|My head hurts.|머리가 아파요.
+head|3|직장|명사|본부장/책임자/우두머리/장|조직을 이끄는 사람|She's the head of our department.|그분은 우리 부서의 책임자예요.
+head|2|여행|동사|향하다/가다/향해 가다|목적지로 이동할 때|Let's head to the station.|역으로 가요.
+shift|3|직장|명사|교대 근무/근무 시간/근무조|야간 또는 주간 근무|I'm on the night shift this week.|이번 주에는 야간 근무예요.
+shift|3|사회|명사|변화/전환/이동|여론이나 흐름의 차이|We noticed a shift in public opinion.|우리는 여론의 변화를 알아차렸어요.
+shift|3|사회/직장|동사|바뀌다/바꾸다/이동하다/옮기다|관점이나 방향이 달라질 때|Public opinion can shift quickly.|여론은 빠르게 바뀔 수 있어요.
+matter|3|일상/직장|명사|문제/일/사안|논의할 안건|It's a private matter.|개인적인 일이에요.
+matter|3|감정/사회|동사|중요하다/상관이 있다/의미가 있다|가치나 영향에 관해|Your ideas matter to us.|여러분의 의견은 저희에게 중요해요.
+note|2|학교/직장|명사|필기/메모/쪽지|짧게 적어 둔 글|I left a note on your desk.|책상에 쪽지를 남겼어요.
+note|3|직장/학교|동사|유의하다/적어 두다/주목하다/언급하다|알림이나 주의 사항|Please note the new date.|바뀐 날짜에 유의해 주세요.
+other|1|일상|한정사|다른/그 밖의|두 개 중 나머지 하나를 꾸밀 때|Where is the other shoe?|나머지 신발 한 짝은 어디 있나요?
+other|2|일상|대명사|나머지 하나/다른 것/다른 사람/나머지 사람들|이미 말한 명사를 대신할 때|One cup is blue and the other is red.|한 컵은 파란색이고 나머지 하나는 빨간색이에요.

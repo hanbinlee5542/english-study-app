@@ -35,7 +35,7 @@ function plural(word:string){
 }
 const exact=new Map<string,Item>()
 const derived=new Map<string,Item[]>()
-function formKey(word:string){return word.toLowerCase().replaceAll('’',"'")}
+function formKey(word:string){return word.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replaceAll('’',"'")}
 
 function indexForms(bank:Item[]){
  exact.clear()
@@ -49,7 +49,8 @@ function indexForms(bank:Item[]){
    const verb=parts.includes('동사')
    const degree=parts.some(pos=>['형용사','부사','한정사'].includes(pos))
    const forms=verb?irregular.get('verb '+term+':'+sense.ko)??irregular.get('verb '+term)??regularVerb(term)
-     :noun?irregular.get('noun '+term):degree?irregular.get('degree '+term):undefined
+     :noun?irregular.get('noun '+term):degree?irregular.get('degree '+term):
+      parts.includes('대명사')?irregular.get('pronoun '+term):undefined
    sense.variants=forms?.length?forms.join(' · '):undefined
    if(item.ko===sense.ko)item.variants=sense.variants
    // Regular plurals help dictionary lookup. Uncountable nouns have no plural label.

@@ -77,6 +77,13 @@ it('F01 respects strict mode and the tense of common contractions',()=>{
  for(const [a,b] of [
    ["I'd like a ticket.","I would like a ticket."],
    ["I'd known him for years.","I had known him for years."],
+   ["It’ll rain.","It will rain."],
+   ["I'd already reset the device.","I had already reset the device."],
+   ["I'd already know.","I would already know."],
+   ["I'd already shut the door.","I had already shut the door."],
+   ["I'd already set the alarm.","I had already set the alarm."],
+   ["You'd been busy.","You had been busy."],
+   ["I'd set the alarm if I were you.","I would set the alarm if I were you."],
    ["We'd need two more chairs.","We would need two more chairs."],
    ["She’s been busy.","She has been busy."],
    ["He's eaten lunch.","He has eaten lunch."],

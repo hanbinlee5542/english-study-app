@@ -52,22 +52,22 @@
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 207,
+    "sentences": 274,
     "byLevel": [
       0,
       72,
       65,
-      43,
-      14,
-      10,
-      3
+      53,
+      44,
+      28,
+      12
     ],
     "byGrade": [
       61,
-      13,
+      70,
       0,
       16,
-      25,
+      35,
       51,
       41
     ],
@@ -512,6 +512,177 @@
           "lesson:work-growth",
           "lesson:work-inspect"
         ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:kind-notice",
+          "lesson:kind-schedule",
+          "lesson:kind-keep",
+          "lesson:kind-rude",
+          "lesson:kind-key",
+          "lesson:kind-hesitate",
+          "lesson:kind-assume",
+          "lesson:kind-warning",
+          "lesson:kind-late",
+          "lesson:kind-step"
+        ]
+      },
+      {
+        "source": "dayling-ngram-v2",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:life-fridays",
+          "lesson:life-twins",
+          "lesson:life-toast",
+          "lesson:life-duet"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:life-door",
+          "lesson:life-glasses",
+          "lesson:life-cross",
+          "lesson:life-snow",
+          "lesson:life-message",
+          "lesson:life-cycle",
+          "lesson:life-key",
+          "lesson:life-visit"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:meal-ice",
+          "lesson:meal-eggs",
+          "lesson:meal-choice",
+          "lesson:meal-orange",
+          "lesson:meal-bottle",
+          "lesson:meal-clock",
+          "lesson:meal-hot",
+          "lesson:meal-banana",
+          "lesson:meal-salad"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:play-water",
+          "lesson:play-park",
+          "lesson:play-picture",
+          "lesson:play-song",
+          "lesson:play-library",
+          "lesson:play-ball",
+          "lesson:play-photo",
+          "lesson:play-skate",
+          "lesson:play-show"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:day-dog",
+          "lesson:day-hat",
+          "lesson:day-late",
+          "lesson:day-laundry",
+          "lesson:day-room",
+          "lesson:day-sofa",
+          "lesson:day-visit",
+          "lesson:day-shop",
+          "lesson:day-rain"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:share-bread",
+          "lesson:share-colors",
+          "lesson:share-two",
+          "lesson:share-dish",
+          "lesson:share-little",
+          "lesson:share-park",
+          "lesson:share-cake",
+          "lesson:share-order",
+          "lesson:share-salt"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:routine-breakfast",
+          "lesson:routine-kitchen",
+          "lesson:routine-town",
+          "lesson:routine-library",
+          "lesson:routine-clean",
+          "lesson:routine-bus",
+          "lesson:routine-window",
+          "lesson:routine-sleep",
+          "lesson:routine-parents"
+        ]
       }
     ]
   },
@@ -539,22 +710,22 @@
   },
   "unique": {
     "phrases": 1259,
-    "sentences": 30878,
+    "sentences": 30945,
     "byLevel": [
       1259,
       3018,
       5019,
-      6147,
-      6691,
-      5486,
-      4517
+      6157,
+      6721,
+      5504,
+      4526
     ],
     "byGrade": [
       246,
-      2768,
+      2825,
       11742,
       9867,
-      4975,
+      4985,
       2166,
       373
     ]
@@ -562,41 +733,41 @@
   "byTopic": {
     "일상": {
       "phrases": 107,
-      "sentences": 1701,
+      "sentences": 1739,
       "byLevel": [
         107,
         296,
         344,
-        339,
-        286,
-        235,
-        201
+        349,
+        296,
+        244,
+        210
       ],
       "byGrade": [
         85,
-        548,
+        576,
         744,
         231,
-        188,
+        198,
         12,
         0
       ]
     },
     "음식": {
       "phrases": 90,
-      "sentences": 2768,
+      "sentences": 2787,
       "byLevel": [
         90,
         263,
         592,
         582,
-        582,
-        416,
+        592,
+        425,
         333
       ],
       "byGrade": [
         20,
-        363,
+        382,
         1411,
         731,
         250,
@@ -628,19 +799,19 @@
     },
     "취미": {
       "phrases": 92,
-      "sentences": 2603,
+      "sentences": 2613,
       "byLevel": [
         92,
         260,
         470,
         517,
-        574,
+        584,
         401,
         381
       ],
       "byGrade": [
         0,
-        206,
+        216,
         1468,
         641,
         208,

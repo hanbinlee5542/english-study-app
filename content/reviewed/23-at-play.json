@@ -1,0 +1,138 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "play-water",
+      "topic": "취미",
+      "level": 6,
+      "grade": 1,
+      "en": "I go swimming with my little sister on Saturdays.",
+      "ko": "토요일마다 여동생과 수영하러 가요.",
+      "grammar": "동명사",
+      "tip": "go swimming은 수영하러 간다는 말이에요. on Saturdays라고 하면 토요일마다 하는 일을 나타내요.",
+      "alt": [
+        "I go swimming with my little sister every Saturday.",
+        "On Saturdays, I go swimming with my little sister."
+      ]
+    },
+    {
+      "id": "play-park",
+      "topic": "취미",
+      "level": 6,
+      "grade": 1,
+      "en": "Let's play soccer in the park after school.",
+      "ko": "학교가 끝나면 공원에서 축구하자.",
+      "grammar": "제안",
+      "tip": "운동 이름 앞에는 보통 the를 붙이지 않아요. in the park로 장소를, after school로 시간을 말해요.",
+      "alt": [
+        "Let's play soccer after school in the park.",
+        "How about playing soccer in the park after school?"
+      ]
+    },
+    {
+      "id": "play-picture",
+      "topic": "취미",
+      "level": 6,
+      "grade": 1,
+      "en": "What color do you want to paint the sky?",
+      "ko": "하늘을 무슨 색으로 칠하고 싶어요?",
+      "grammar": "의문문",
+      "tip": "묻고 싶은 말 what color를 문장 맨 앞에 놓아요. want to paint는 칠하고 싶다는 뜻이에요.",
+      "alt": [
+        "What color would you like to paint the sky?",
+        "What color do you want the sky to be?"
+      ]
+    },
+    {
+      "id": "play-song",
+      "topic": "취미",
+      "level": 6,
+      "grade": 1,
+      "en": "Can you sing this song with me again?",
+      "ko": "이 노래를 저랑 다시 불러 줄 수 있어요?",
+      "grammar": "요청 표현",
+      "tip": "can you 뒤에 할 일인 sing을 써요. with me는 함께할 사람을, again은 한 번 더 한다는 뜻을 알려 줘요.",
+      "alt": [
+        "Can you sing this song with me one more time?",
+        "Could you sing this song with me again?"
+      ]
+    },
+    {
+      "id": "play-library",
+      "topic": "취미",
+      "level": 6,
+      "grade": 1,
+      "en": "I read two books at home last week.",
+      "ko": "지난주에 집에서 책을 두 권 읽었어요.",
+      "grammar": "과거 시제",
+      "tip": "read는 현재형과 과거형의 철자가 같아요. last week가 지난 일을 알려 주므로 여기서는 red와 같은 소리로 읽어요.",
+      "alt": [
+        "Last week, I read two books at home."
+      ]
+    },
+    {
+      "id": "play-ball",
+      "topic": "취미",
+      "level": 6,
+      "grade": 1,
+      "en": "My friends are playing basketball in the park now.",
+      "ko": "친구들이 지금 공원에서 농구를 하고 있어요.",
+      "grammar": "현재진행형",
+      "tip": "지금 하고 있는 행동이라 are playing을 써요. 주어 friends가 여러 명이라서 are를 골라요.",
+      "alt": [
+        "My friends are playing basketball in the park right now.",
+        "Right now, my friends are playing basketball in the park."
+      ]
+    },
+    {
+      "id": "play-photo",
+      "topic": "취미",
+      "level": 6,
+      "grade": 1,
+      "en": "I like taking pictures of birds in the morning.",
+      "ko": "저는 아침에 새 사진을 찍는 걸 좋아해요.",
+      "grammar": "동명사",
+      "tip": "like 뒤에 취미로 하는 일을 taking으로 시작했어요. 사진을 찍는 대상은 pictures of 뒤에 말해요.",
+      "alt": [
+        "I like to take pictures of birds in the morning.",
+        "I like taking photos of birds in the morning."
+      ]
+    },
+    {
+      "id": "play-skate",
+      "topic": "취미",
+      "level": 6,
+      "grade": 1,
+      "en": "It's raining, so we can't ride our bikes today.",
+      "ko": "비가 와서 오늘은 자전거를 탈 수 없어요.",
+      "grammar": "접속사",
+      "tip": "비가 온다는 이유 뒤에 so를 써서 그 결과를 말해요. can't 뒤에는 동사원형 ride가 와요.",
+      "alt": [
+        "We can't ride our bikes today because it's raining.",
+        "It's raining today so we can't ride our bikes."
+      ]
+    },
+    {
+      "id": "play-show",
+      "topic": "취미",
+      "level": 6,
+      "grade": 1,
+      "en": "My older brother and I watch movies together every Friday.",
+      "ko": "저는 금요일마다 형과 함께 영화를 봐요.",
+      "grammar": "주어와 동사",
+      "tip": "두 사람을 and로 이은 주어에는 watch를 써요. 자신을 다른 사람과 함께 말할 때 I는 보통 뒤에 놓아요.",
+      "alt": [
+        "Every Friday, my older brother and I watch movies together.",
+        "My older brother and I watch movies together on Fridays."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "routine-breakfast",
+      "topic": "일상",
+      "level": 8,
+      "grade": 1,
+      "en": "On school days, I get up at six and eat breakfast with my mom before I leave the house at seven.",
+      "ko": "학교에 가는 날에는 여섯 시에 일어나서 엄마와 아침을 먹고 일곱 시에 집을 나서요.",
+      "grammar": "시간 부사절",
+      "tip": "두 가지 아침 일과를 and로 연결해요. before 다음에는 그보다 나중에 하는 일과 시각을 말해요.",
+      "alt": [
+        "On school days, I get up at six and have breakfast with my mom before I leave home at seven."
+      ],
+      "chunks": [
+        [
+          "On school days,",
+          "학교에 가는 날에는"
+        ],
+        [
+          "I get up at six",
+          "나는 여섯 시에 일어난다"
+        ],
+        [
+          "and eat breakfast with my mom",
+          "그리고 엄마와 아침을 먹는다"
+        ],
+        [
+          "before I leave the house at seven.",
+          "일곱 시에 집을 나서기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "routine-kitchen",
+      "topic": "일상",
+      "level": 8,
+      "grade": 1,
+      "en": "My dad is in the kitchen and my mom is in the garden, but I don't know where my little brother is.",
+      "ko": "아빠는 부엌에 계시고 엄마는 정원에 계시는데 남동생은 어디 있는지 모르겠어요.",
+      "grammar": "간접의문문",
+      "tip": "따로 물으면 Where is my little brother?예요. I don't know 다음에는 where my little brother is로 순서가 달라져요.",
+      "alt": [
+        "My father is in the kitchen and my mother is in the garden, but I don't know where my younger brother is."
+      ],
+      "chunks": [
+        [
+          "My dad is in the kitchen",
+          "아빠는 부엌에 계신다"
+        ],
+        [
+          "and my mom is in the garden,",
+          "그리고 엄마는 정원에 계신다"
+        ],
+        [
+          "but I don't know",
+          "하지만 나는 모른다"
+        ],
+        [
+          "where my little brother is.",
+          "남동생이 어디 있는지"
+        ]
+      ]
+    },
+    {
+      "id": "routine-town",
+      "topic": "일상",
+      "level": 8,
+      "grade": 1,
+      "en": "There's a small park across from my house, and I go there with my dog after dinner every day.",
+      "ko": "우리 집 맞은편에 작은 공원이 있어서 매일 저녁을 먹고 개와 함께 그곳에 가요.",
+      "grammar": "위치를 나타내는 전치사",
+      "tip": "across from은 길이나 공간을 사이에 두고 맞은편이라는 뜻이에요. go there의 there가 그 공원을 다시 가리켜요.",
+      "alt": [
+        "There is a little park across from my house, and I go there with my dog every day after dinner.",
+        "There's a small park opposite my house and I go there with my dog after dinner every day."
+      ],
+      "chunks": [
+        [
+          "There's a small park",
+          "작은 공원이 하나 있다"
+        ],
+        [
+          "across from my house,",
+          "우리 집 맞은편에"
+        ],
+        [
+          "and I go there with my dog",
+          "그리고 나는 개와 함께 그곳에 간다"
+        ],
+        [
+          "after dinner every day.",
+          "매일 저녁을 먹은 뒤에"
+        ]
+      ]
+    },
+    {
+      "id": "routine-library",
+      "topic": "일상",
+      "level": 8,
+      "grade": 1,
+      "en": "I have two books to read this weekend, but I want to play outside with my friends this afternoon.",
+      "ko": "이번 주말에 읽어야 할 책이 두 권 있지만 오늘 오후에는 친구들이랑 밖에서 놀고 싶어요.",
+      "grammar": "부정사",
+      "tip": "two books to read에서 to read는 어떤 책인지 알려 줘요. want to play의 to play는 하고 싶은 일을 말해요.",
+      "alt": [
+        "I need to read two books this weekend, but I want to play outside with my friends this afternoon."
+      ],
+      "chunks": [
+        [
+          "I have two books to read",
+          "나는 읽을 책이 두 권 있다"
+        ],
+        [
+          "this weekend,",
+          "이번 주말에"
+        ],
+        [
+          "but I want to play outside",
+          "하지만 나는 밖에서 놀고 싶다"
+        ],
+        [
+          "with my friends this afternoon.",
+          "오늘 오후에 친구들과"
+        ]
+      ]
+    },
+    {
+      "id": "routine-clean",
+      "topic": "일상",
+      "level": 8,
+      "grade": 1,
+      "en": "Can you put your shoes by the door and take your bag to your room before you sit down for dinner?",
+      "ko": "저녁 먹으러 앉기 전에 신발은 문 옆에 놓고 가방은 방에 가져다 놓을래?",
+      "grammar": "요청 표현",
+      "tip": "Can you가 put과 take 두 동사에 모두 이어져요. 물건과 장소가 각각 어떻게 짝지어지는지 들어 보세요.",
+      "alt": [
+        "Could you put your shoes by the door and take your bag to your room before you sit down for dinner?",
+        "Before you sit down for dinner, can you put your shoes by the door and take your bag to your room?"
+      ],
+      "chunks": [
+        [
+          "Can you put your shoes by the door",
+          "신발을 문 옆에 놓아 줄래"
+        ],
+        [
+          "and take your bag",
+          "그리고 가방을 가져다 줄래"
+        ],
+        [
+          "to your room",
+          "네 방으로"
+        ],
+        [
+          "before you sit down for dinner?",
+          "저녁 먹으러 앉기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "routine-bus",
+      "topic": "일상",
+      "level": 8,
+      "grade": 1,
+      "en": "I usually take the bus to school, but today my friend and I walked to school together because the weather was nice.",
+      "ko": "보통 버스로 학교에 가는데 오늘은 날씨가 좋아서 친구와 함께 걸어갔어요.",
+      "grammar": "과거 시제",
+      "tip": "평소 습관에는 현재형 take를, 오늘 이미 끝난 일에는 과거형 walked를 써요. because 뒤는 걸어간 이유예요.",
+      "alt": [
+        "I usually go to school by bus, but today my friend and I walked to school together because the weather was nice."
+      ],
+      "chunks": [
+        [
+          "I usually take the bus to school,",
+          "나는 보통 버스를 타고 학교에 간다"
+        ],
+        [
+          "but today my friend and I",
+          "하지만 오늘은 친구와 내가"
+        ],
+        [
+          "walked to school together",
+          "함께 학교까지 걸었다"
+        ],
+        [
+          "because the weather was nice.",
+          "날씨가 좋았기 때문에"
+        ]
+      ]
+    },
+    {
+      "id": "routine-window",
+      "topic": "일상",
+      "level": 8,
+      "grade": 1,
+      "en": "It's very warm in this room, so please open the window and let some cool air in before we go to bed.",
+      "ko": "방이 너무 더우니 자기 전에 창문을 열어서 시원한 바람이 들어오게 해 주세요.",
+      "grammar": "명령문",
+      "tip": "please 다음에는 부탁할 일인 open과 let을 and로 이어요. let some cool air in은 시원한 공기가 들어오도록 해 달라는 뜻이에요.",
+      "alt": [
+        "It's very warm in here, so please open the window and let in some cool air before we go to bed."
+      ],
+      "chunks": [
+        [
+          "It's very warm in this room,",
+          "이 방은 매우 덥다"
+        ],
+        [
+          "so please open the window",
+          "그러니 창문을 열어 주세요"
+        ],
+        [
+          "and let some cool air in",
+          "그리고 시원한 공기가 들어오게 해 주세요"
+        ],
+        [
+          "before we go to bed.",
+          "우리가 잠자리에 들기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "routine-sleep",
+      "topic": "일상",
+      "level": 8,
+      "grade": 1,
+      "en": "At night, I put my phone on the desk, turn off the light and listen to music in bed for ten minutes.",
+      "ko": "밤에는 휴대폰을 책상 위에 놓고 불을 끈 다음 침대에서 10분 동안 음악을 들어요.",
+      "grammar": "병렬 구조",
+      "tip": "한 사람의 세 가지 행동을 put, turn off, listen으로 나란히 놓아요. 마지막에 for로 음악을 듣는 시간을 말해요.",
+      "alt": [
+        "At night, I put my phone on my desk, switch off the light and listen to music in bed for ten minutes.",
+        "At night I put my phone on the desk, turn the light off and listen to music in bed for ten minutes."
+      ],
+      "chunks": [
+        [
+          "At night,",
+          "밤에는"
+        ],
+        [
+          "I put my phone on the desk,",
+          "나는 휴대폰을 책상 위에 놓는다"
+        ],
+        [
+          "turn off the light",
+          "불을 끈다"
+        ],
+        [
+          "and listen to music in bed",
+          "그리고 침대에서 음악을 듣는다"
+        ],
+        [
+          "for ten minutes.",
+          "10분 동안"
+        ]
+      ]
+    },
+    {
+      "id": "routine-parents",
+      "topic": "일상",
+      "level": 8,
+      "grade": 1,
+      "en": "My parents live in a small town near the sea, and we visit them every summer for two weeks.",
+      "ko": "부모님이 바닷가 작은 마을에 사셔서 우리는 여름마다 2주 동안 부모님을 뵈러 가요.",
+      "grammar": "인칭대명사",
+      "tip": "visit 뒤에 부모님을 뜻하는 them을 썼어요. every summer는 얼마나 자주인지, for two weeks는 얼마나 오래인지 알려 줘요.",
+      "alt": [
+        "My parents live in a small town by the sea, and we visit them for two weeks every summer."
+      ],
+      "chunks": [
+        [
+          "My parents live in a small town",
+          "부모님은 작은 마을에 사신다"
+        ],
+        [
+          "near the sea,",
+          "바다 근처에"
+        ],
+        [
+          "and we visit them",
+          "그리고 우리는 부모님을 찾아간다"
+        ],
+        [
+          "every summer for two weeks.",
+          "매년 여름 2주 동안"
+        ]
+      ]
+    }
+  ]
+}

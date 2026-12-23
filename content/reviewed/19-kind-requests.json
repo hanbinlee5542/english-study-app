@@ -1,0 +1,156 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "kind-notice",
+      "topic": "일상",
+      "level": 5,
+      "grade": 4,
+      "en": "I apologize for the short notice.",
+      "ko": "너무 촉박하게 알려 드려서 죄송해요.",
+      "grammar": "전치사",
+      "tip": "apologize for 뒤에 사과하는 이유를 놓아요. short notice는 준비할 시간이 거의 없을 만큼 늦은 통보를 말해요.",
+      "alt": [
+        "I'm sorry for the short notice.",
+        "Sorry for the short notice.",
+        "I apologize for letting you know so late."
+      ]
+    },
+    {
+      "id": "kind-schedule",
+      "topic": "일상",
+      "level": 5,
+      "grade": 4,
+      "en": "Would you mind postponing our dinner until Friday?",
+      "ko": "저녁 약속을 금요일로 미뤄도 괜찮을까요?",
+      "grammar": "정중한 부탁",
+      "tip": "Would you mind 다음에는 postponing처럼 동명사를 써요. until Friday는 미룬 약속의 새 날짜예요.",
+      "alt": [
+        "Could we postpone our dinner until Friday?",
+        "Would it be okay to put off our dinner until Friday?",
+        "Could we move our dinner to Friday?"
+      ]
+    },
+    {
+      "id": "kind-keep",
+      "topic": "일상",
+      "level": 5,
+      "grade": 4,
+      "en": "I'd rather keep this between us for now.",
+      "ko": "지금은 이 얘기를 우리끼리만 알고 싶어요.",
+      "grammar": "선호 표현",
+      "tip": "would rather 뒤에 동사원형 keep을 써요. between us는 다른 사람에게 말하지 말아 달라는 뜻을 전해요.",
+      "alt": [
+        "I'd prefer to keep this between us for now.",
+        "For now, I'd rather keep this between us."
+      ]
+    },
+    {
+      "id": "kind-rude",
+      "topic": "일상",
+      "level": 5,
+      "grade": 4,
+      "en": "I didn't mean to sound so rude.",
+      "ko": "그렇게 무례하게 말하려던 건 아니었어요.",
+      "grammar": "부정사",
+      "tip": "mean to 뒤에 의도한 행동을 말해요. sound 뒤에는 rude처럼 상대에게 비친 인상을 나타내는 형용사가 와요.",
+      "alt": [
+        "I didn't mean to come across as rude.",
+        "I didn't intend to sound so rude."
+      ]
+    },
+    {
+      "id": "kind-key",
+      "topic": "일상",
+      "level": 5,
+      "grade": 4,
+      "en": "Could you keep a spare key in case of emergencies?",
+      "ko": "혹시 급한 일이 생기면 쓰게 여분의 열쇠를 맡아 주실래요?",
+      "grammar": "정중한 부탁",
+      "tip": "keep a spare key는 여분의 열쇠를 갖고 있어 달라는 뜻이에요. in case of 다음에는 대비할 상황을 명사로 써요.",
+      "alt": [
+        "Could you hold on to a spare key in case of an emergency?",
+        "Would you mind keeping a spare key in case of emergencies?"
+      ]
+    },
+    {
+      "id": "kind-hesitate",
+      "topic": "일상",
+      "level": 5,
+      "grade": 4,
+      "en": "Please don't hesitate to ask for help.",
+      "ko": "도움이 필요하면 주저하지 말고 말씀해 주세요.",
+      "grammar": "부정사",
+      "tip": "hesitate to는 어떤 행동을 망설인다는 뜻이에요. 부정 명령으로 쓰면 편하게 부탁해도 된다고 안심시키는 표현이 돼요.",
+      "alt": [
+        "Don't hesitate to ask for help.",
+        "Please feel free to ask for help."
+      ]
+    },
+    {
+      "id": "kind-assume",
+      "topic": "일상",
+      "level": 5,
+      "grade": 4,
+      "en": "I shouldn't have assumed you were free.",
+      "ko": "시간이 되실 거라고 지레짐작하지 말았어야 했어요.",
+      "grammar": "과거에 대한 후회",
+      "tip": "shouldn't have 다음에 과거분사 assumed를 써요. you were free는 내가 그때 짐작한 내용이에요.",
+      "alt": [
+        "I shouldn't have assumed that you were free.",
+        "I shouldn't have assumed you were available."
+      ]
+    },
+    {
+      "id": "kind-warning",
+      "topic": "일상",
+      "level": 5,
+      "grade": 4,
+      "en": "I'd appreciate it if you called in advance.",
+      "ko": "미리 전화해 주시면 감사하겠어요.",
+      "grammar": "조건문",
+      "tip": "I'd appreciate it if 다음에 과거형 called를 써서 앞으로의 부탁을 조심스럽게 전해요. 과거의 전화를 뜻하지는 않아요.",
+      "alt": [
+        "I'd appreciate it if you could call in advance.",
+        "I'd appreciate it if you called ahead.",
+        "I'd be grateful if you called in advance."
+      ]
+    },
+    {
+      "id": "kind-late",
+      "topic": "일상",
+      "level": 5,
+      "grade": 4,
+      "en": "Something urgent came up, so I had to leave.",
+      "ko": "급한 일이 생겨서 자리를 떠나야 했어요.",
+      "grammar": "구동사",
+      "tip": "come up은 일이 갑자기 생길 때 쓰는 표현이에요. something을 꾸미는 urgent는 그 뒤에 놓아요.",
+      "alt": [
+        "I had to leave because something urgent came up.",
+        "Something urgent came up and I had to leave."
+      ]
+    },
+    {
+      "id": "kind-step",
+      "topic": "일상",
+      "level": 5,
+      "grade": 4,
+      "en": "I'd love to, but I've already made other plans.",
+      "ko": "그러고 싶지만 이미 다른 약속이 있어요.",
+      "grammar": "생략",
+      "tip": "제안받은 행동이 분명할 때 I'd love to 뒤에서 그 말을 생략해요. but 다음에 사양하는 이유를 덧붙여요.",
+      "alt": [
+        "I'd love to, but I already have other plans.",
+        "I'd love to, but I've got other plans."
+      ]
+    }
+  ]
+}

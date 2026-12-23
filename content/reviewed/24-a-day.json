@@ -1,0 +1,265 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "day-dog",
+      "topic": "일상",
+      "level": 7,
+      "grade": 1,
+      "en": "Every morning, I take our dog for a walk before I go to work.",
+      "ko": "저는 아침마다 출근 전에 우리 개를 산책시켜요.",
+      "grammar": "시간 부사절",
+      "tip": "before 뒤에 나중에 할 일을 놓아요. take our dog for a walk는 우리 개를 데리고 산책한다는 말이에요.",
+      "alt": [
+        "I walk our dog every morning before I go to work.",
+        "Before I go to work, I take our dog for a walk every morning."
+      ],
+      "chunks": [
+        [
+          "Every morning,",
+          "매일 아침"
+        ],
+        [
+          "I take our dog for a walk",
+          "나는 우리 개를 산책시킨다"
+        ],
+        [
+          "before I go to work.",
+          "내가 출근하기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "day-hat",
+      "topic": "일상",
+      "level": 7,
+      "grade": 1,
+      "en": "My hat is on the chair, but I can't find my new shoes.",
+      "ko": "모자는 의자 위에 있는데 새 신발은 못 찾겠어요.",
+      "grammar": "접속사",
+      "tip": "위치를 아는 물건과 찾을 수 없는 물건을 but으로 대비해요. can't find 뒤에 찾는 물건을 말해요.",
+      "alt": [
+        "My hat is on the chair, but I can't find my new pair of shoes.",
+        "I can't find my new shoes, but my hat is on the chair."
+      ],
+      "chunks": [
+        [
+          "My hat is on the chair,",
+          "내 모자는 의자 위에 있다"
+        ],
+        [
+          "but I can't find",
+          "하지만 나는 찾을 수 없다"
+        ],
+        [
+          "my new shoes.",
+          "내 새 신발을"
+        ]
+      ]
+    },
+    {
+      "id": "day-late",
+      "topic": "일상",
+      "level": 7,
+      "grade": 1,
+      "en": "I missed the bus, so I had to walk all the way here.",
+      "ko": "버스를 놓쳐서 여기까지 내내 걸어와야 했어요.",
+      "grammar": "과거 시제",
+      "tip": "miss의 과거형은 missed예요. 해야 한다는 have to를 지난 일로 말하면 had to가 돼요.",
+      "alt": [
+        "I had to walk all the way here because I missed the bus.",
+        "I missed my bus, so I had to walk all the way here."
+      ],
+      "chunks": [
+        [
+          "I missed the bus,",
+          "나는 버스를 놓쳤다"
+        ],
+        [
+          "so I had to walk",
+          "그래서 걸어와야 했다"
+        ],
+        [
+          "all the way here.",
+          "여기까지 줄곧"
+        ]
+      ]
+    },
+    {
+      "id": "day-laundry",
+      "topic": "일상",
+      "level": 7,
+      "grade": 1,
+      "en": "My white shirt is dirty, so I'm wearing the blue one today.",
+      "ko": "흰 셔츠가 더러워서 오늘은 파란 셔츠를 입고 있어요.",
+      "grammar": "현재진행형",
+      "tip": "one은 앞에서 나온 단수 명사 shirt를 대신해요. I'm wearing은 지금 입고 있는 옷을 말해요.",
+      "alt": [
+        "I'm wearing the blue shirt today because my white shirt is dirty.",
+        "My white shirt is dirty, so I'm wearing the blue shirt today."
+      ],
+      "chunks": [
+        [
+          "My white shirt is dirty,",
+          "내 흰 셔츠는 더럽다"
+        ],
+        [
+          "so I'm wearing",
+          "그래서 나는 입고 있다"
+        ],
+        [
+          "the blue one today.",
+          "오늘은 파란 것을"
+        ]
+      ]
+    },
+    {
+      "id": "day-room",
+      "topic": "일상",
+      "level": 7,
+      "grade": 1,
+      "en": "Can you help me clean my room before my friends come over?",
+      "ko": "친구들이 놀러 오기 전에 방 청소 좀 도와줄래?",
+      "grammar": "요청 표현",
+      "tip": "help me 뒤에는 도와줄 일인 clean my room을 놓아요. come over는 다른 사람의 집으로 놀러 온다는 말이에요.",
+      "alt": [
+        "Can you help me to clean my room before my friends come over?",
+        "Could you help me clean my room before my friends come over?"
+      ],
+      "chunks": [
+        [
+          "Can you help me",
+          "나를 도와줄 수 있어"
+        ],
+        [
+          "clean my room",
+          "내 방을 청소하는 것을"
+        ],
+        [
+          "before my friends come over?",
+          "친구들이 놀러 오기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "day-sofa",
+      "topic": "일상",
+      "level": 7,
+      "grade": 1,
+      "en": "There are two bags on the sofa, and the red one is mine.",
+      "ko": "소파 위에 가방 두 개가 있는데 빨간 게 제 거예요.",
+      "grammar": "소유 표현",
+      "tip": "가방이 두 개라서 There are로 시작해요. mine은 my bag을 다시 말하는 대신 쓰는 표현이에요.",
+      "alt": [
+        "There are two bags on the couch, and the red one is mine.",
+        "There are two bags on the sofa and the red bag is mine."
+      ],
+      "chunks": [
+        [
+          "There are two bags",
+          "가방이 두 개 있다"
+        ],
+        [
+          "on the sofa,",
+          "소파 위에"
+        ],
+        [
+          "and the red one is mine.",
+          "그리고 빨간 것은 내 것이다"
+        ]
+      ]
+    },
+    {
+      "id": "day-visit",
+      "topic": "일상",
+      "level": 7,
+      "grade": 1,
+      "en": "My aunt lives near us, so I see her every Saturday and Sunday.",
+      "ko": "이모가 가까이 사셔서 토요일과 일요일마다 만나요.",
+      "grammar": "인칭대명사",
+      "tip": "near us의 us는 우리를 뜻하는 목적격이에요. see 뒤에서는 my aunt를 her로 바꿔 말했어요.",
+      "alt": [
+        "I see my aunt every Saturday and Sunday because she lives near us.",
+        "My aunt lives close to us, so I see her every Saturday and Sunday."
+      ],
+      "chunks": [
+        [
+          "My aunt lives near us,",
+          "우리 이모는 우리 가까이에 사신다"
+        ],
+        [
+          "so I see her",
+          "그래서 나는 이모를 만난다"
+        ],
+        [
+          "every Saturday and Sunday.",
+          "매주 토요일과 일요일에"
+        ]
+      ]
+    },
+    {
+      "id": "day-shop",
+      "topic": "일상",
+      "level": 7,
+      "grade": 1,
+      "en": "We need some soap, so let's stop at the store on the way home.",
+      "ko": "비누가 좀 필요하니까 집에 가는 길에 가게에 들르자.",
+      "grammar": "제안",
+      "tip": "let's 뒤에 동사원형을 써서 같이 할 일을 제안해요. on the way home은 귀가하는 도중이라는 뜻이에요.",
+      "alt": [
+        "Let's stop at the store on the way home because we need some soap.",
+        "We need some soap so let's stop by the store on our way home."
+      ],
+      "chunks": [
+        [
+          "We need some soap,",
+          "우리는 비누가 좀 필요하다"
+        ],
+        [
+          "so let's stop at the store",
+          "그래서 가게에 들르자"
+        ],
+        [
+          "on the way home.",
+          "집에 가는 길에"
+        ]
+      ]
+    },
+    {
+      "id": "day-rain",
+      "topic": "일상",
+      "level": 7,
+      "grade": 1,
+      "en": "It's raining outside, but I have a big umbrella and we can share it.",
+      "ko": "밖에 비가 오지만 큰 우산이 있으니까 같이 써도 돼요.",
+      "grammar": "인칭대명사",
+      "tip": "첫 문장의 It은 날씨를 말할 때 쓰는 주어예요. 끝의 it은 앞에 나온 큰 우산을 대신해요.",
+      "alt": [
+        "It's raining outside, but I have a big umbrella we can share.",
+        "It's raining outside, but we can share my big umbrella."
+      ],
+      "chunks": [
+        [
+          "It's raining outside,",
+          "밖에 비가 내린다"
+        ],
+        [
+          "but I have a big umbrella",
+          "하지만 나는 큰 우산이 있다"
+        ],
+        [
+          "and we can share it.",
+          "그래서 우리는 그것을 함께 쓸 수 있다"
+        ]
+      ]
+    }
+  ]
+}

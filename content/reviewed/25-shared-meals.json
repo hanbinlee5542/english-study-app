@@ -1,0 +1,266 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "share-bread",
+      "topic": "음식",
+      "level": 7,
+      "grade": 1,
+      "en": "I can make sandwiches for you and your friends if you bring some bread.",
+      "ko": "네가 빵을 좀 가져오면 너랑 친구들한테 샌드위치를 만들어 줄 수 있어.",
+      "grammar": "조건문",
+      "tip": "if 뒤에는 필요한 조건을 말해요. 빵은 보통 양으로 말하기 때문에 some bread를 써요.",
+      "alt": [
+        "If you bring some bread, I can make sandwiches for you and your friends.",
+        "I can make you and your friends sandwiches if you bring some bread."
+      ],
+      "chunks": [
+        [
+          "I can make sandwiches",
+          "샌드위치를 만들 수 있다"
+        ],
+        [
+          "for you and your friends",
+          "너와 네 친구들을 위해"
+        ],
+        [
+          "if you bring some bread.",
+          "네가 빵을 좀 가져오면"
+        ]
+      ]
+    },
+    {
+      "id": "share-colors",
+      "topic": "음식",
+      "level": 7,
+      "grade": 1,
+      "en": "There are red apples in the big bowl and green apples in the small one.",
+      "ko": "큰 그릇에는 빨간 사과가 있고 작은 그릇에는 초록 사과가 있어요.",
+      "grammar": "생략",
+      "tip": "and 뒤에서는 There are를 반복하지 않아요. the small one에서 one은 bowl을 가리켜요.",
+      "alt": [
+        "There are red apples in the big bowl and green apples in the small bowl.",
+        "The red apples are in the big bowl and the green apples are in the small one."
+      ],
+      "chunks": [
+        [
+          "There are red apples",
+          "빨간 사과가 있다"
+        ],
+        [
+          "in the big bowl",
+          "큰 그릇에"
+        ],
+        [
+          "and green apples in the small one.",
+          "그리고 초록 사과는 작은 그릇에"
+        ]
+      ]
+    },
+    {
+      "id": "share-two",
+      "topic": "음식",
+      "level": 7,
+      "grade": 1,
+      "en": "I'd like two cups of coffee, one with milk and one without milk.",
+      "ko": "커피 두 잔 주세요. 한 잔은 우유를 넣고 한 잔은 빼 주세요.",
+      "grammar": "수량 표현",
+      "tip": "커피를 잔으로 셀 땐 cups of coffee라고 해요. one과 one으로 한 잔씩 주문 내용을 나눠 말할 수 있어요.",
+      "alt": [
+        "I'd like two coffees, one with milk and one without.",
+        "Could I have two cups of coffee, one with milk and one without?",
+        "I'd like two cups of coffee, one with milk and one without."
+      ],
+      "chunks": [
+        [
+          "I'd like two cups of coffee,",
+          "커피 두 잔을 원한다"
+        ],
+        [
+          "one with milk",
+          "한 잔은 우유를 넣어"
+        ],
+        [
+          "and one without milk.",
+          "그리고 한 잔은 우유 없이"
+        ]
+      ]
+    },
+    {
+      "id": "share-dish",
+      "topic": "음식",
+      "level": 7,
+      "grade": 1,
+      "en": "Please wash the tomatoes and put them on the table next to the eggs.",
+      "ko": "토마토를 씻어서 탁자 위 달걀 옆에 놓아 주세요.",
+      "grammar": "인칭대명사",
+      "tip": "씻는 것과 내려놓는 것은 같은 토마토예요. tomatoes가 복수이므로 두 번째 동사 뒤에 them을 써요.",
+      "alt": [
+        "Please wash the tomatoes and put them next to the eggs on the table.",
+        "Could you wash the tomatoes and put them on the table next to the eggs?"
+      ],
+      "chunks": [
+        [
+          "Please wash the tomatoes",
+          "토마토를 씻어 주세요"
+        ],
+        [
+          "and put them on the table",
+          "그리고 그것들을 탁자 위에 놓아 주세요"
+        ],
+        [
+          "next to the eggs.",
+          "달걀 옆에"
+        ]
+      ]
+    },
+    {
+      "id": "share-little",
+      "topic": "음식",
+      "level": 7,
+      "grade": 1,
+      "en": "I'm not very hungry, so I'll have some soup and a piece of bread.",
+      "ko": "별로 배가 고프지 않아서 수프랑 빵 한 조각을 먹을게요.",
+      "grammar": "셀 수 없는 명사",
+      "tip": "수프의 양은 some으로 말하고 빵은 a piece of를 붙여 한 조각으로 세요. I'll have는 음식을 고를 때도 쓸 수 있어요.",
+      "alt": [
+        "I'm not very hungry so I'll have some soup and a slice of bread.",
+        "I'll have some soup and a piece of bread because I'm not very hungry."
+      ],
+      "chunks": [
+        [
+          "I'm not very hungry,",
+          "나는 별로 배고프지 않다"
+        ],
+        [
+          "so I'll have some soup",
+          "그래서 수프를 좀 먹겠다"
+        ],
+        [
+          "and a piece of bread.",
+          "그리고 빵 한 조각을"
+        ]
+      ]
+    },
+    {
+      "id": "share-park",
+      "topic": "음식",
+      "level": 7,
+      "grade": 1,
+      "en": "Let's buy some fruit at the market and eat it in the park.",
+      "ko": "시장에서 과일을 좀 사서 공원에서 먹자.",
+      "grammar": "제안",
+      "tip": "Let's 다음에 buy와 eat을 and로 이어요. 과일을 통틀어 fruit라고 했기 때문에 it으로 다시 받아요.",
+      "alt": [
+        "Let's get some fruit at the market and eat it in the park.",
+        "Let's buy some fruit at the market and have it in the park."
+      ],
+      "chunks": [
+        [
+          "Let's buy some fruit",
+          "과일을 좀 사자"
+        ],
+        [
+          "at the market",
+          "시장에서"
+        ],
+        [
+          "and eat it in the park.",
+          "그리고 그것을 공원에서 먹자"
+        ]
+      ]
+    },
+    {
+      "id": "share-cake",
+      "topic": "음식",
+      "level": 7,
+      "grade": 1,
+      "en": "My dad made a cake for my birthday, and we ate it after dinner.",
+      "ko": "아빠가 제 생일에 케이크를 만들어 주셔서 저녁 식사 후에 같이 먹었어요.",
+      "grammar": "과거 시제",
+      "tip": "만들다와 먹다는 둘 다 과거형이 불규칙해요. make는 made로, eat은 ate로 바뀌어요.",
+      "alt": [
+        "My father made a cake for my birthday and we ate it after dinner.",
+        "My dad made me a birthday cake and we had it after dinner."
+      ],
+      "chunks": [
+        [
+          "My dad made a cake",
+          "아빠가 케이크를 만드셨다"
+        ],
+        [
+          "for my birthday,",
+          "내 생일을 위해"
+        ],
+        [
+          "and we ate it after dinner.",
+          "그리고 우리는 저녁 식사 후 그것을 먹었다"
+        ]
+      ]
+    },
+    {
+      "id": "share-order",
+      "topic": "음식",
+      "level": 7,
+      "grade": 1,
+      "en": "Could we have one large pizza and two small salads for the three of us?",
+      "ko": "저희 세 명이 먹을 큰 피자 하나랑 작은 샐러드 두 개 주시겠어요?",
+      "grammar": "요청 표현",
+      "tip": "Could we have로 함께 먹을 음식을 주문해요. the three of us는 우리 세 명을 가리켜요.",
+      "alt": [
+        "Can we have one large pizza and two small salads for the three of us?",
+        "We'd like one large pizza and two small salads for the three of us."
+      ],
+      "chunks": [
+        [
+          "Could we have",
+          "저희가 받을 수 있을까요"
+        ],
+        [
+          "one large pizza and two small salads",
+          "큰 피자 하나와 작은 샐러드 두 개를"
+        ],
+        [
+          "for the three of us?",
+          "우리 세 명을 위해"
+        ]
+      ]
+    },
+    {
+      "id": "share-salt",
+      "topic": "음식",
+      "level": 7,
+      "grade": 1,
+      "en": "The soup is good, but I think it needs a little more salt.",
+      "ko": "수프가 맛있는데 소금이 조금만 더 들어가면 좋겠어요.",
+      "grammar": "명사절",
+      "tip": "I think 뒤에 의견을 나타내는 문장이 와요. a little more는 지금보다 조금 더라는 뜻이에요.",
+      "alt": [
+        "I think the soup is good, but it needs a little more salt.",
+        "The soup is good, but I think it needs a bit more salt."
+      ],
+      "chunks": [
+        [
+          "The soup is good,",
+          "수프가 맛있다"
+        ],
+        [
+          "but I think",
+          "하지만 나는 생각한다"
+        ],
+        [
+          "it needs a little more salt.",
+          "그것에 소금이 조금 더 필요하다고"
+        ]
+      ]
+    }
+  ]
+}

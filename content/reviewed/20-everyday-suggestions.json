@@ -1,0 +1,70 @@
+{
+  "status": "approved",
+  "source": "dayling-ngram-v2",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "life-fridays",
+      "topic": "일상",
+      "level": 6,
+      "grade": 1,
+      "en": "Let's meet on the second and fourth Fridays of the month.",
+      "ko": "매달 둘째, 넷째 금요일에 만나요.",
+      "grammar": "제안",
+      "tip": "Let's 다음에 동사원형 meet을 써요. 한 달에 두 번 만나는 날을 함께 말하니까 Fridays라고 해요.",
+      "alt": [
+        "Let's meet on the second and fourth Fridays of each month.",
+        "Let's meet on the second Friday and the fourth Friday of every month."
+      ]
+    },
+    {
+      "id": "life-twins",
+      "topic": "일상",
+      "level": 6,
+      "grade": 1,
+      "en": "Could you tell me and my twin apart?",
+      "ko": "쌍둥이인 저희 둘을 구별하실 수 있나요?",
+      "grammar": "의문문",
+      "tip": "tell과 apart 사이에 구별할 두 사람을 넣어요. could로 상대가 구별할 수 있을지 물어봐요.",
+      "alt": [
+        "Can you tell me and my twin apart?",
+        "Can you tell my twin and me apart?",
+        "Could you tell my twin and me apart?"
+      ]
+    },
+    {
+      "id": "life-toast",
+      "topic": "음식",
+      "level": 6,
+      "grade": 1,
+      "en": "I'd like butter and jam on my toast.",
+      "ko": "토스트에 버터와 잼을 발라 주세요.",
+      "grammar": "권유와 희망",
+      "tip": "I'd like 뒤에 원하는 것을 놓아요. 토스트 위에 바를 두 가지를 and로 연결했어요.",
+      "alt": [
+        "Could I have butter and jam on my toast?",
+        "I'd like some butter and jam on my toast."
+      ]
+    },
+    {
+      "id": "life-duet",
+      "topic": "취미",
+      "level": 6,
+      "grade": 1,
+      "en": "I'll play the guitar and my older sister will play the piano.",
+      "ko": "제가 기타를 치고 언니가 피아노를 칠 거예요.",
+      "grammar": "미래 표현",
+      "tip": "두 사람의 계획을 and로 이어요. 앞의 I'll은 I will을 줄인 말이에요.",
+      "alt": [
+        "My older sister will play the piano and I'll play the guitar.",
+        "I'll play guitar and my older sister will play piano."
+      ]
+    }
+  ]
+}

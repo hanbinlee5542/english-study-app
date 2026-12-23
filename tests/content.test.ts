@@ -343,7 +343,7 @@ it('C01–02 the coverage report counts trainable public expressions exactly onc
  expect(report.reviewed.sentences).toBe(approved.length)
  expect(report.reviewed.sources.flatMap((row:{items:string[]})=>row.items)).toEqual(approved.map(i=>i.id))
  expect(report.unique.sentences).toBe(report.selected.sentences+report.reviewed.sentences+report.patternPractice.sentences)
- const bands:[string,number,number[]][]=[['건강',0,[3]],['여행',0,[3,4]],['학교',0,[4]],['사회',0,[3]],['음식',0,[3,4]],['자연',0,[3,4]],['건강',1,[5]],['쇼핑',1,[5]],['자연',1,[5]],['음식',3,[3]],['취미',3,[3,4,5]],['건강',4,[3,4,5,6]],['감정',5,[3,4,5,6,7]],['직장',5,[4,5]],['사회',6,[3,4,5,6,7,8]],['직장',6,[3]]]
+ const bands:[string,number,number[]][]=[['건강',0,[3]],['여행',0,[3,4]],['학교',0,[4]],['사회',0,[3]],['음식',0,[3,4]],['자연',0,[3,4]],['건강',1,[5]],['쇼핑',1,[5]],['자연',1,[5]],['일상',1,[6,7,8]],['음식',1,[6,7]],['취미',1,[6]],['음식',3,[3]],['취미',3,[3,4,5]],['건강',4,[3,4,5,6]],['일상',4,[5]],['감정',5,[3,4,5,6,7]],['직장',5,[4,5]],['사회',6,[3,4,5,6,7,8]],['직장',6,[3]]]
  for(const [topic,grade,levels] of bands){
   for(const level of levels){
    const rows=filterItems(pool,{...initialConfig,topic,level,grade,types:['write']})

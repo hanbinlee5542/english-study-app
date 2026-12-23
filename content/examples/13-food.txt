@@ -6,7 +6,7 @@ reservation|I have a reservation for two under Kim.|김이라는 이름으로 �
 napkin tray|I put a napkin on each tray.|쟁반마다 냅킨을 하나씩 놓았어요.
 straw extra|Could I get an extra straw?|빨대 하나 더 주시겠어요?
 pan fry|Fry the potatoes in a large pan.|큰 팬에 감자를 기름에 익혀 주세요.|pan은 주로 손잡이가 달린 낮은 팬을 가리켜요.
-kettle boil|Boil some water in the kettle.|주전자에 물을 좀 끓이세요.
+kettle|Boil some water in the kettle.|주전자에 물을 좀 끓이세요.
 jar lid|I can't get the lid off this jar.|이 병의 뚜껑이 안 열려요.|jar는 입구가 넓은 병이에요.|a jar of jam 잼 한 병
 mug pour|Pour the hot milk into a mug.|뜨거운 우유를 머그잔에 부으세요.
 container|Store the leftovers in a plastic container.|남은 음식은 플라스틱 용기에 보관하세요.

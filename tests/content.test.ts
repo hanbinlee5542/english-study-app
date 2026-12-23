@@ -147,7 +147,7 @@ it('P11 offers a named illustration, concept prompts and picture-only answers fo
  expect(items.map(i=>i.picture).sort()).toEqual(Object.keys(scenes).sort())
  expect(items.map(i=>i.picture).sort()).toEqual(Object.keys(artwork).sort())
  for(const level of [3,4]){
-  for(const grade of [0,1]){
+  for(const grade of [0,1,2]){
    const rows=filterItems(baseItems,{...initialConfig,level,grade,types:['describe']})
    expect(new Set(rows.map(i=>i.picture)).size,level+' / '+grade).toBeGreaterThanOrEqual(10)
   }
@@ -492,6 +492,12 @@ it('F04, C06 understands known objects inside separable phrasal verbs and preser
   if(gloss)expect(match?.entry.senses?.some(s=>s.ko===gloss),en).toBe(true)
  }
  expect(expressionAt(['try','it','on'],0)?.entry.en).toBe('try it on')
+ expect(inspect('The rocket is taking off.').find(l=>l.item.en==='take off')?.item.ko).toBe('이륙하다')
+ expect(inspect('Please take your coat off.').find(l=>l.item.en==='take off')?.item.ko).toBe('벗다')
+ expect(inspect('She took Friday off.').find(l=>l.item.en==='take off')?.item.ko).toBe('쉬다')
+ expect(inspect('He took it off.').find(l=>l.item.en==='take off')?.ambiguous).toBe(true)
+ expect(inspect('They put on a play.').find(l=>l.item.en==='put on')?.item.ko).toBe('공연하다')
+ expect(inspect('Take the trash out.').find(l=>l.item.en==='take out')?.item.ko).toBe('내다 버리다')
  const sound=inspect('Please turn the music down.')
  expect(sound.find(l=>l.item.en==='turn down')?.item.ko).toBe('낮추다')
  expect(sound.some(l=>l.token==='music')).toBe(true)
@@ -525,6 +531,13 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
    formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss)
   expect(registered,lemma+' '+gloss).toBe(true)
  }
+ expect(word('The soup is boiling.','boiling')).toEqual(['끓다'])
+ expect(word('The leaves are falling.','leaves')).toEqual(['잎'])
+ expect(word('The leaves are falling.','falling')).toEqual(['떨어지다'])
+ expect(word('The phone is charging.','charging')).toEqual(['충전하다'])
+ expect(word('The rocket is rising.','rising')).toEqual(['오르다'])
+ expect(word('A ladder is against the wall.','against')).toEqual(['기대어'])
+ expect(word('A crab is between two shells.','shells')).toEqual(['껍데기'])
  expect(word('Open this link in a new tab.','tab')).toEqual(['탭'])
  expect(word('Put these drinks on my tab.','tab')).toEqual(['계산서'])
  expect(word('Pull the tab to open the can.','tab')).toEqual(['손잡이'])

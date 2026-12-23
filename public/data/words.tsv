@@ -655,7 +655,7 @@
 2	음식	명사	lemonade	레모네이드	ˈlɛməˈneɪd		This bottle holds a liter of lemonade.	이 병에는 레모네이드가 1리터 들어가요.
 2	음식/학교	동사	add	더하다/첨가하다	æd		Garlic adds flavor to the soup.	마늘을 넣으면 수프에 풍미가 더해져요.
 2	음식	동사	mix	섞다	mɪks		Mix the peas with the rice.	완두콩을 밥과 섞으세요.
-2	음식	동사	boil	끓이다/삶다	bɔɪl		Boil some water in the kettle.	주전자에 물을 좀 끓이세요.
+2	음식	동사	boil	끓이다/가열하다	bɔɪl	[["2","음식","동사","끓이다/가열하다","주전자에 물을 데울 때","Boil some water in the kettle.","주전자에 물을 좀 끓이세요.",""],["2","음식","동사","끓다/끓어오르다","국물에서 기포가 올라올 때","The water is boiling now.","지금 물이 끓고 있어요.",""],["2","음식","동사","삶다/물에 익히다","달걀이나 감자를 뜨거운 물에 익힐 때","Boil the potatoes until they are soft.","감자가 부드러워질 때까지 삶으세요.",""]]
 2	음식	동사	fry	튀기다/볶다	fɹaɪ		Fry the potatoes in a large pan.	큰 팬에 감자를 기름에 익혀 주세요.
 2	음식	동사	bake	굽다/오븐에 굽다	beɪk		I bake bread every Sunday.	저는 일요일마다 빵을 구워요.	오븐의 열로 빵이나 케이크를 구울 때 써요.
 2	음식	동사	grill	그릴에 굽다	ɡɹɪl		Let's grill some salmon for dinner.	저녁으로 연어를 구워 먹자.
@@ -866,7 +866,7 @@
 3	쇼핑/직장	명사	payment	지불/지급/납부	ˈpeɪmənt
 3	쇼핑	명사	purchase	구매/구입/매입	ˈpɝtʃəs	[["3","쇼핑","명사","구매/구입/매입","영수증의 내역","Keep the receipt as proof of purchase.","구매 증빙으로 영수증을 보관하세요.",""],["4","직장","동사","구매하다/구입하다/사다/매입하다","온라인 예매","You can purchase tickets online.","온라인으로 표를 구매할 수 있어요.",""]]
 3	쇼핑/직장	명사	budget	예산	ˈbʌdʒɪt
-3	쇼핑	명사	charge	요금/청구액/비용/수수료	tʃɑɹdʒ	[["3","쇼핑","명사","요금/청구액/비용/수수료","호텔 조식 결제","Is there an extra charge for breakfast?","아침 식사에 추가 요금이 있나요?",""],["3","여행","동사","청구하다/요금을 받다/부과하다","비용을 받는 방식","How much do you charge per hour?","시간당 요금을 얼마 받으세요?",""],["3","기술","동사","충전하다/충전시키다","배터리 잔량이 적을 때","I need to charge my phone.","휴대폰을 충전해야 해요.",""],["4","사회","동사","기소하다/혐의를 적용하다","수사 결과에 따라 재판에 넘기는 행위","The prosecutor decided to charge him with fraud.","검사는 그를 사기 혐의로 기소하기로 했어요.",""],["4","사회","명사","혐의/기소 내용/죄목","법원에서 다루는 범죄 사실","She denied the charge of theft.","그녀는 절도 혐의를 부인했어요.",""]]
+3	쇼핑	명사	charge	요금/청구액/비용/수수료	tʃɑɹdʒ	[["3","쇼핑","명사","요금/청구액/비용/수수료","호텔 조식 결제","Is there an extra charge for breakfast?","아침 식사에 추가 요금이 있나요?",""],["3","여행","동사","청구하다/요금을 받다/부과하다","비용을 받는 방식","How much do you charge per hour?","시간당 요금을 얼마 받으세요?",""],["3","기술","동사","충전하다/충전시키다/충전되다","배터리 잔량이 적을 때","I need to charge my phone.","휴대폰을 충전해야 해요.",""],["4","사회","동사","기소하다/혐의를 적용하다","수사 결과에 따라 재판에 넘기는 행위","The prosecutor decided to charge him with fraud.","검사는 그를 사기 혐의로 기소하기로 했어요.",""],["4","사회","명사","혐의/기소 내용/죄목","법원에서 다루는 범죄 사실","She denied the charge of theft.","그녀는 절도 혐의를 부인했어요.",""]]
 3	쇼핑	명사	fee	수수료/요금	fi
 2	쇼핑/직장/사회	명사	tax	세금	tæks		The total amount includes tax.	총액에는 세금이 포함돼요.
 3	쇼핑/사회	명사	value	가치/값/효용	ˈvælju	[["3","쇼핑/사회","명사","가치/값/효용","가성비를 말할 때","This pass is good value for money.","이 이용권은 가격 대비 가치가 높아요.",""],["4","감정","동사","소중히 여기다/존중하다/중시하다/가치 있게 여기다","중요하게 생각할 때","I value your opinion.","당신의 의견을 소중하게 생각해요.",""]]

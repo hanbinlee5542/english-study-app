@@ -118,3 +118,6 @@
 2|학교|give me a hint|힌트를 주다/나에게 힌트를 주다/힌트를 알려 주다|Could you give me a hint?|힌트 하나만 주실 수 있어요?|힌트를 받을 사람을 give 뒤에 바로 놓아요.|gives me a hint;gave me a hint;given me a hint;giving me a hint
 2|일상|set a reminder|알림을 설정하다/알림을 맞추다|I set a reminder for six.|여섯 시에 알림을 설정했어요.|시간을 지정할 때 for 뒤에 알림을 받을 시각을 붙여요.|sets a reminder;setting a reminder
 2|학교|study for a test|시험을 준비하다/시험공부를 하다|We studied for a test together.|우리는 시험공부를 함께 했어요.|시험이나 평가 이름 앞에 for를 붙여 무엇에 대비하는지 말해요.|studies for a test;studied for a test;studying for a test
+2|여행|take off|이륙하다/날아오르다/떠오르다|Our plane took off on time.|우리 비행기는 제시간에 이륙했어요.|비행기가 땅에서 떨어져 날기 시작할 때 써요. 명사 이륙은 takeoff로 붙여 써요.|takes off;took off;taken off;taking off
+2|일상|put on|입다/신다/쓰다/착용하다/끼다|Put on your coat before you go outside.|밖에 나가기 전에 코트를 입어요.|옷을 입는 동작에는 put on, 이미 입은 상태에는 wear를 써요.|puts on;putting on
+2|일상|take out|꺼내다/꺼내 놓다/빼내다|I took out my phone to check the time.|시간을 확인하려고 휴대폰을 꺼냈어요.|무언가를 안에서 밖으로 꺼낼 때 써요. 대명사는 take it out처럼 가운데 넣어요.|takes out;took out;taken out;taking out

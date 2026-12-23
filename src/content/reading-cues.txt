@@ -649,7 +649,7 @@ pick|고르다|@ a number/word/color/card;@ one/which
 pick|따다|@ apples/berries/flowers/strawberries/cherries;@ the apples/flowers
 charge|요금|extra/additional/monthly/service @;@ for delivery/breakfast
 charge|청구하다|@ per hour/night;@ for shipping
-charge|충전하다|@ my/your/the phone/battery/laptop/tablet
+charge|충전하다|@ my/your/the phone/battery/laptop/tablet;phone/battery is @;phone is being @
 charge|기소하다|@ him/her/them with;was/were @ with fraud/theft
 charge|혐의|criminal @;denied the @;@ of theft/fraud
 order|질서|public @;restored/restore @
@@ -977,3 +977,26 @@ bore|지루한 사람|a real @;such a @
 bore|구멍을 뚫다|@ a hole
 thrill|설레게 하다|@ the crowd/audience
 thrill|짜릿함|the @ of;a real @
+boil|끓이다|@ some/the water
+boil|끓다|water/soup is @;water/soup @
+boil|삶다|@ the/some eggs/potatoes;@ eggs/potatoes
+against|기대어|ladder is @;@ the wall
+shell|껍데기|between two @;@ on the beach
+ring|울리다|bell/phone is @;phone/bell @
+ring|반지|silver/gold/wedding/diamond @
+leaf|잎|@ are falling;@ turn red;@ fall from;red/yellow/autumn @
+fall|떨어지다|leaves are @;leaves @;@ from the tree/trees
+fall|가을|in the @;this/last/next @
+laugh|웃다|baby is @;makes me @
+take off|이륙하다|plane/flight/rocket/aircraft @;plane/flight/rocket/aircraft is/was/will @;@ on time
+take off|벗다|@ your/the/my/his/her/our shoes/coat/jacket/hat/gloves/boots/sunglasses/socks/mask/glasses
+take off|쉬다|@ work;@ a day/week
+take off|급성장하다|business/career/sales @;business really @
+put on|입다|@ your/a/the/my/his/her/our shoes/coat/jacket/hat/gloves/boots/sunglasses/socks/mask/glasses
+put on|틀다|@ some/the/a music/movie/video/song
+put on|공연하다|@ a/the play/show
+take out|꺼내다|@ your/my/his/her/the phone/keys/wallet/pen/pencil/book
+take out|내다 버리다|@ the trash/garbage
+take out|데리고 나가다|@ the whole team for dinner;@ my/her/his family/parents for
+take out|대출을 받다|@ a/the loan
+rise|오르다|rocket is @

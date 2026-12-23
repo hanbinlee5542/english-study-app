@@ -25,3 +25,13 @@ break down|나누어 설명하다|problem;idea;cost;costs;task;process;question;
 break down||it;them
 wake up|깨우다|me;you;him;her;us;them;baby;dad;mom;brother;sister;kids;children
 put off||them;that;this;meeting;party;trip;dinner;appointment;visit;event;decision;task;tasks;project;homework;work
+take off|벗다|coat;coats;jacket;shoes;boots;hat;cap;sweater;shirt;socks;scarf;gloves;glasses;sunglasses;mask
+take off|쉬다|day;week;afternoon;morning;monday;tuesday;wednesday;thursday;friday;tomorrow;two days;some time
+take off||it;them
+put on|입다|coat;coats;jacket;shoes;boots;hat;cap;sweater;shirt;socks;scarf;gloves;glasses;sunglasses;mask
+put on|틀다|music;movie;video;song;album
+put on||it;them;this;that
+take out|꺼내다|wallet;phone;keys;book;notebook;pen;pencil;laptop
+take out|내다 버리다|trash;garbage
+take out|데리고 나가다|parents;family;mom;dad;team
+take out||it;them

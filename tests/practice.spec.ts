@@ -362,11 +362,11 @@ test('P02 — compare a spelling mistake against the nearest accepted form',asyn
  await expect(page.locator('.letter-diff small')).toHaveText('6번째 · 빠진 글자 ‘n’')
  await page.screenshot({path:'.local/letter-diff320.png',animations:'disabled'})
 })
-for(const level of [3,4])test('P11 — choose ten different starter scenes and answer them at 320px, level '+level,async({page})=>{
+for(const grade of [0,1,2])for(const level of [3,4])test('P11 — choose ten different scenes and answer them at 320px, level '+level+', grade '+grade,async({page})=>{
  await page.setViewportSize({width:320,height:670})
  await page.goto('/#learn')
  await page.getByRole('button',{name:new RegExp('^Lv. '+level+' ')}).click()
- await page.getByLabel('어휘 수준').selectOption('0')
+ await page.getByLabel('어휘 수준').selectOption(String(grade))
  await button(page,'그림 묘사').click()
  for(const task of ['객관식','빈칸 채우기','단어 배열','직접 영작'])await button(page,task).click()
  await button(page,'10문제 시작하기').click()
@@ -384,7 +384,7 @@ for(const level of [3,4])test('P11 — choose ten different starter scenes and a
   seen.add(data.label)
   await expect(page.locator('.exercise')).not.toContainText(data.examples[0])
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320)
-  if(n===0)await page.screenshot({path:'.local/intro-picture-'+level+'.png',animations:'disabled'})
+  if(n===0)await page.screenshot({path:'.local/intro-picture-'+level+'-'+grade+'.png',animations:'disabled'})
   await field.fill(data.examples[0])
   await button(page,'확인').click()
   await expect(page.locator('.result-label')).toHaveText('정답이에요!')

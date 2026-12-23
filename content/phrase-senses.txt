@@ -27,3 +27,14 @@
 4|감정|인상을 주다/보이다/느껴지다/비치다|상대가 나를 어떻게 받아들이는지 말할 때|I hope I didn't come across as rude.|제가 무례하게 비치지 않았으면 좋겠어요.|come across as 다음에 어떤 느낌이었는지 형용사로 설명해요.
 @wake up|weɪk ˈʌp|자고 있다가 눈을 떴을 때
 2|일상|깨우다/잠을 깨우다|다른 사람이 더 자지 않게 할 때|Don't wake up the baby.|아기를 깨우지 마세요.|누구를 깨우는지 대명사로 말하면 wake me up처럼 두 단어 사이에 넣어요.
+@take off|teɪk ˈɔf|비행기가 활주로를 떠날 때
+2|일상|벗다/벗어 놓다/빼다/벗어 두다|실내에 들어오며 신발을 정리할 때|Please take off your shoes here.|여기서 신발을 벗어 주세요.|목적어를 가운데에 넣을 수도 있어요. 대명사라면 take them off처럼 꼭 가운데에 놓아요.
+3|직장|쉬다/휴가를 내다/휴가를 쓰다|일정을 조정해 하루 출근하지 않을 때|I'm taking off work on Friday.|금요일에는 일을 쉬려고 해요.|날짜를 가운데에 넣어 take Friday off라고 할 수 있어요.
+4|직장|급성장하다/인기를 얻다/잘되기 시작하다|사업이 빠르게 자리를 잡아 갈 때|The business really took off last year.|작년에 사업이 정말 빠르게 성장했어요.|비행기가 날아오르듯 일이 잘 풀리기 시작하는 상황에도 써요.
+@put on|pʊt ˈɑn|외출할 때 옷이나 신발을 갖추는 동작
+2|취미|틀다/재생하다|음악을 들으려고 할 때|Can you put on some music?|음악 좀 틀어 줄래요?|음악이나 영화를 골라 들려주거나 보여 줄 때 써요.
+3|취미|공연하다/무대에 올리다/상연하다|학생들이 연극을 관객 앞에서 선보일 때|Our class put on a play.|우리 반은 연극을 무대에 올렸어요.|공연을 준비해 사람들 앞에서 선보인다는 뜻이에요.
+@take out|teɪk ˈaʊt|가방이나 주머니 안의 물건
+2|일상|내다 버리다/내놓다/버리다/내다|집 안의 쓰레기를 처리할 때|I'll take out the trash tonight.|오늘 밤에는 제가 쓰레기를 내다 버릴게요.|목적어를 옮겨서 take the trash out이라고도 해요.
+3|음식|데리고 나가다/외식을 대접하다/식사를 대접하다|누군가에게 밖에서 저녁을 사 줄 때|Let's take out the whole team for dinner.|팀원 모두에게 저녁을 대접하자.|사람을 가운데에 넣으면 take the team out for dinner가 돼요.
+3|직장|대출을 받다/대출받다|은행에서 돈을 빌릴 때|They took out a loan to buy a van.|그들은 승합차를 사려고 대출을 받았어요.|a loan과 함께 써서 금융 기관에서 돈을 빌리는 일을 표현해요.

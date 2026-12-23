@@ -10,7 +10,19 @@ import {Balloons,Pencil,Crayons,YellowFlower,Cap} from './illustrations/FirstObj
 import {RedCar,SteamTrain,Cottage,Airplane} from './illustrations/FirstTrips'
 import {BallUnderTable,CatOnBed,GreenBook,CupInBox,Eggs} from './illustrations/FirstHome'
 
+import {BoilingSoup,ChargingPhone,LadderAtWall,StrawberryBasket} from './illustrations/Everyday'
+
+import {FallingLeaves,MeltingSnowman} from './illustrations/Seasons'
+
+import {RingingBell,Launch,LaughingBaby} from './illustrations/Actions'
+
+import {SeaTurtle,CrabAndShells,RiverTent} from './illustrations/Coast'
+
 export const artwork:Record<SceneName,ComponentType>={
+ seaturtle:SeaTurtle,crab:CrabAndShells,rivertent:RiverTent,
+ ringbell:RingingBell,rocket:Launch,baby:LaughingBaby,
+ autumn:FallingLeaves,melting:MeltingSnowman,
+ boilpot:BoilingSoup,charging:ChargingPhone,ladder:LadderAtWall,berries:StrawberryBasket,
  tableball:BallUnderTable,kitten:CatOnBed,deskbook:GreenBook,boxcup:CupInBox,eggs:Eggs,
  ducklings:Ducklings,
  stars:FiveStars,

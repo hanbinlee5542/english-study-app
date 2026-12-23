@@ -144,7 +144,7 @@ build:짓다 construct / destroy
 create:창조하다 produce:생산하다
 fix repair:수리하다
 connect / disconnect
-open:열다 / close:닫다 shut
+open:열다 / close:닫다 shut:닫다
 lock:잠그다 / unlock
 increase:증가하다 rise:오르다 / decrease:감소하다 fall:떨어지다 decline:감소하다
 grow / shrink
@@ -261,3 +261,5 @@ indoors / outdoors
 forward:앞으로 / backward
 quietly / loudly
 luckily / unfortunately
+lightbulb bulb:전구
+glasses eyeglasses

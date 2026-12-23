@@ -1,0 +1,48 @@
+bathe|I like to bathe before bed.|저는 잠자기 전에 목욕하는 걸 좋아해요.|동사 끝의 th는 목이 울리는 소리예요. 일상에서는 take a bath도 많이 써요.|take a bath 목욕하다
+clap:clapped|Everyone clapped when the show ended.|공연이 끝나자 모두가 박수를 쳤어요.|과거형 clapped와 진행형 clapping에는 p가 두 번 들어가요.
+contain:contains|This soup contains milk.|이 수프에는 우유가 들어 있어요.|무엇이 안에 들어 있는지 말할 때 용기나 음식이 주어가 돼요.|contain nuts 견과류가 들어 있다
+hurry|There's no need to hurry.|서두를 필요 없어요.|상대에게 시간이 충분하다고 말할 때 쓰기 좋아요.|Take your time. 천천히 하세요.
+cushion:cushions|We put two new cushions on the sofa.|소파에 새 쿠션 두 개를 놓았어요.
+mat|Please wipe your feet on the mat.|깔개에 신발 바닥을 닦아 주세요.|문 앞에 두는 발판은 doormat이라고도 해요.
+cloth|Wipe the screen with a soft cloth.|부드러운 천으로 화면을 닦아 주세요.|천 한 장은 a cloth, 입는 옷은 clothes라고 해요.
+rag|I used an old shirt as a rag.|낡은 셔츠를 걸레로 썼어요.
+sponge|Do you have a sponge for the dishes?|설거지할 때 쓸 수세미 있어요?
+bucket|He filled the bucket with water.|그는 양동이에 물을 가득 채웠어요.|a bucket of 뒤에 담은 물건을 이어 말해요.|a bucket of ice 얼음 한 통
+ladder|We need a taller ladder to reach the roof.|지붕에 닿으려면 더 높은 사다리가 필요해요.
+needle|I found a needle in the sewing box.|반짇고리에서 바늘 하나를 찾았어요.|바늘의 실을 꿰는 구멍은 eye라고 해요.|the eye of a needle 바늘귀
+hanger|Can you put this jacket on a hanger?|이 재킷을 옷걸이에 걸어 줄래요?|바닥에 두지 않고 거는 도구를 말해요.|a coat hanger 옷걸이
+doorway|Someone was standing in the doorway.|누군가가 출입구에 서 있었어요.|문을 열고 오갈 수 있는 공간을 가리켜요.
+staircase|A narrow staircase leads to the roof.|좁은 계단이 옥상으로 이어져 있어요.|계단 전체 구조를 한 덩어리로 가리켜요.
+porch|There's a box on the front porch.|현관 앞에 상자가 하나 있어요.|주로 집 입구와 이어진 지붕 있는 바깥 공간이에요.
+patio|Let's have lunch out on the patio.|야외 테라스에서 점심을 먹자.|집 옆 뜰에 돌이나 벽돌 등을 깔아 만든 자리를 말해요.
+brick:bricks|This wall is made of red bricks.|이 벽은 빨간 벽돌로 만들었어요.
+pipe|There's a leak in the pipe under the sink.|싱크대 아래 배관에서 물이 새요.|수도관을 말할 때 water pipe를 써요.
+lightbulb|We need a new lightbulb for this lamp.|이 스탠드에 끼울 새 전구가 필요해요.|light bulb처럼 두 단어로 쓰기도 해요.
+candle:candles|She blew out all the candles at once.|그녀는 촛불을 한 번에 다 불어 껐어요.|촛불에 불을 붙일 때는 light를 써요.|light a candle 초에 불을 붙이다
+flashlight|I keep a flashlight in the car.|차에 손전등을 하나 두고 다녀요.|주로 미국에서 쓰는 말이에요. 영국에서는 torch라고도 해요.
+heater|Could you turn the heater down a little?|난방기 온도를 조금 낮춰 줄래요?
+envelope|Please put the letter in this envelope.|편지를 이 봉투에 넣어 주세요.
+mailbox|I check the mailbox every morning.|저는 아침마다 우편함을 확인해요.
+parcel|A parcel arrived for you this morning.|오늘 아침에 당신 앞으로 소포가 왔어요.|미국에서는 물건을 포장해 보낸 소포를 package라고도 해요.
+mess|Sorry about the mess in the kitchen.|주방이 어질러져 있어서 미안해요.|어질러진 상태는 a mess로 나타낼 수 있어요.|My room is a mess. 내 방이 엉망이야.
+dishwasher|It's your turn to empty the dishwasher.|이번에는 네가 식기세척기에서 그릇을 꺼낼 차례야.|그릇을 넣는 동작은 load를 써요.|load the dishwasher 식기세척기에 그릇을 넣다
+toaster|I put two slices of bread in the toaster.|토스터에 식빵 두 장을 넣었어요.
+teaspoon|Add a teaspoon of sugar.|설탕을 한 작은술 넣으세요.|조리법에서 teaspoon은 흔히 tsp로 줄여 써요.
+tablespoon:tablespoons|We need two tablespoons of olive oil.|올리브유 두 큰술이 필요해요.|조리법에서 큰술은 보통 tbsp로 줄여 써요.
+vase|The flowers look lovely in that vase.|저 꽃병에 꽃을 꽂으니 정말 예쁘네요.
+pocket|My ticket is in my coat pocket.|표는 외투 주머니에 있어요.|주머니가 달린 옷 이름을 앞에 붙일 수 있어요.|a shirt pocket 셔츠 주머니
+underwear|Did you pack enough underwear?|속옷은 넉넉히 챙겼어요?|보통 셀 수 없는 명사로 써요. 앞에 an을 붙이지 않아요.
+pajamas|He was still in his pajamas at noon.|그는 정오에도 여전히 잠옷 차림이었어요.|잠옷 한 벌을 말할 때도 복수형으로 써요.|a pair of pajamas 잠옷 한 벌
+swimsuit|I forgot to bring my swimsuit.|수영복을 가져오는 걸 잊었어요.
+eyeglasses|I need new eyeglasses.|새 안경이 필요해요.|대화에서는 보통 glasses라고 줄여 말해요.|a pair of glasses 안경 한 개
+handbag|She put the receipt in her handbag.|그녀는 영수증을 핸드백에 넣었어요.|미국에서는 purse라고도 불러요.
+fold|Fold the paper in half.|종이를 반으로 접어 보세요.|빨래를 갤 때도 fold를 써요.|fold the laundry 빨래를 개다
+hang:hung|I hung my coat by the door.|문 옆에 외투를 걸어 뒀어요.|물건을 걸 때 쓰는 hang은 과거형과 과거분사가 모두 hung이에요.
+unlock:unlocked|I unlocked the front door with a spare key.|여분의 열쇠로 현관문을 열었어요.|휴대폰 같은 기기의 잠금을 풀 때도 써요.|unlock your phone 휴대폰 잠금을 풀다
+untie|Can you help me untie this knot?|이 매듭 푸는 것 좀 도와줄래요?|tie는 묶다, untie는 묶은 것을 풀다예요.|untie your shoes 신발 끈을 풀다
+sew:sewed|I sewed a button onto my coat.|외투에 단추를 달았어요.|철자와 달리 so와 같은 소리가 나요.|sew on a button 단추를 달다
+knit:knitted|My aunt knitted me a scarf.|고모가 제게 목도리를 떠 주셨어요.|맨 앞 k는 소리 내지 않아요.
+wipe|Please wipe the table after lunch.|점심을 먹고 나면 식탁을 닦아 주세요.|표면을 천이나 손으로 문질러 닦을 때 써요.|wipe your hands 손을 닦다
+sweep:swept|I swept the kitchen floor.|부엌 바닥을 쓸었어요.|빗자루로 바닥을 쓸 때 써요. 과거형과 과거분사는 swept예요.
+spill:spilled|I spilled coffee on my shirt.|셔츠에 커피를 쏟았어요.|미국에서는 과거형으로 spilled를 주로 쓰고, spilt도 쓰여요.
+greet:greeted|The host greeted us at the door.|주인이 문 앞에서 우리를 반갑게 맞이했어요.|greet 다음에 인사를 받는 사람을 바로 붙여요.|greet a guest 손님을 맞이하다

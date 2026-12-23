@@ -12,9 +12,9 @@ abroad 해외에서/해외로;everywhere 모든 곳에/어디에나;somewhere �
 @2 일상 동사
 bathe 목욕하다;clap 박수 치다;contain 포함하다/들어 있다;hurry 서두르다
 @2 일상 명사
-frame 틀/액자;hook 걸이/갈고리;cushion 쿠션/방석;mat 깔개/매트;cloth 천/헝겊;rag 걸레/헝겊;sponge 스펀지/수세미;bucket 양동이;ladder 사다리;needle 바늘;thread 실;pin 핀;hanger 옷걸이;wardrobe 옷장;doorway 출입구;staircase 계단;porch 현관/현관 앞 공간;patio 야외 테라스;brick 벽돌;pipe 관/파이프;plug 플러그/마개;switch 스위치/전원 버튼;lightbulb 전구;bulb 전구/구근;socket 콘센트;wire 전선/철사;candle 양초/초;flashlight 손전등;heater 난방기/히터;envelope 봉투/편지 봉투;stamp 우표;mail 우편/우편물;mailbox 우편함;parcel 소포;journal 일지;mess 엉망/어질러진 상태;vacuum 진공/진공청소기;dishwasher 식기세척기;toaster 토스터;teaspoon 찻숟가락/티스푼;tablespoon 큰술/테이블스푼;vase 꽃병;pocket 주머니;underwear 속옷;pajamas 잠옷;swimsuit 수영복;eyeglasses 안경;handbag 핸드백
+frame 틀/액자;hook 걸이/갈고리;cushion 쿠션/방석;mat 깔개/매트;cloth 천/헝겊;rag 걸레/헝겊;sponge 스펀지/수세미;bucket 양동이;ladder 사다리;needle 바늘;thread 실;pin 핀;hanger 옷걸이;wardrobe 옷장;doorway 출입구;staircase 계단;porch 현관/현관 앞 공간;patio 야외 테라스;brick 벽돌;pipe 관/파이프/배관/수도관;plug 플러그/마개;switch 스위치/전원 버튼;lightbulb 전구;bulb 전구/구근;socket 콘센트;wire 전선/철사;candle 양초/초;flashlight 손전등;heater 난방기/히터;envelope 봉투/편지 봉투;stamp 우표;mail 우편/우편물;mailbox 우편함;parcel 소포;journal 일지;mess 엉망/어질러진 상태/난장판;vacuum 진공/진공청소기;dishwasher 식기세척기;toaster 토스터;teaspoon 찻숟가락/티스푼/작은술;tablespoon 큰술/테이블스푼/큰 숟가락;vase 꽃병;pocket 주머니;underwear 속옷;pajamas 잠옷/파자마;swimsuit 수영복;eyeglasses 안경;handbag 핸드백
 @2 일상 동사
-fold 접다;hang 걸다/걸리다;unlock 열쇠로 열다;untie 풀다;sew 바느질하다;knit 뜨개질하다;wipe 닦다;sweep 쓸다;sort 분류하다;tidy 정리하다;spill 쏟다/흘리다;shut 닫다/닫히다;greet 인사하다/맞이하다
+fold 접다;hang 걸다/걸리다;unlock 열쇠로 열다/잠금을 풀다/잠금 해제하다;untie 풀다/매듭을 풀다;sew 바느질하다;knit 뜨개질하다;wipe 닦다;sweep 쓸다;sort 분류하다;tidy 정리하다;spill 쏟다/흘리다;shut 닫다/닫히다;greet 인사하다/맞이하다
 @3 일상 명사
 occasion 경우/행사;possibility 가능성;favor 부탁/호의;weakness 약점;excuse 변명/이유;trick 속임수/요령;greeting 인사/인사말;chat 잡담/대화;silence 침묵/고요;saying 속담/격언;disagreement 의견 차이/불일치;matter 문제/일;surroundings 주위 환경;relation 관계;adulthood 성인기;bride 신부;groom 신랑;honeymoon 신혼여행;birthplace 출생지/고향;hometown 고향;stranger 낯선 사람;newcomer 새로 온 사람;cyclist 자전거를 타는 사람;motorist 운전자;expert 전문가;appearance 외모/모습;beauty 아름다움;activity 활동
 @3 일상 형용사

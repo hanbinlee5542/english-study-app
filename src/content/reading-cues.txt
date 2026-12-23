@@ -492,3 +492,30 @@ sadly|슬프게|smiled @
 sadly|안타깝게도|^ @ the/i/it/we
 altogether|모두 합쳐|how much is it/that @;dollars @
 altogether|전적으로|not @ sure
+frame|틀|window/door/bike @
+frame|액자|picture/photo @
+frame|프레임|@ by frame;frame by @
+frame|표현하다|@ the/a question
+hook|걸이|coat @;@ by the door
+hook|갈고리|fish/fishing @
+thread|실|needle and @;black/white/cotton @
+thread|글타래|email/message/discussion @;in the wrong @
+thread|실을 꿰다|@ the/this/a needle
+wardrobe|옷장|in the @
+bulb|구근|tulip/flower @
+bulb|전구|light @
+socket|콘센트|electrical/wall/power @
+socket|눈구멍|eye @
+wire|전선|electrical @
+wire|송금하다|@ me/the money
+stamp|우표|postage @;@ for this/the letter
+stamp|도장|@ in my/your passport
+stamp|발을 구르다|@ my/her/his/our/their/your feet
+journal|일지|in my @;keep a @
+journal|학술지|medical/academic/scientific @
+sort|종류|what/which/this/that/some @ of
+sort|분류하다|@ the/your/these clothes/photos/recycling/documents/files
+tidy|정리하다|@ up;@ my/your/the room/desk
+tidy|깔끔한|so/very @;neat and @
+shut|닫다|@ the door/window
+shut|닫힌|eyes @

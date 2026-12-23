@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Pause, CircleCheck, Keyboard, Turtle, BookOpen } from 'lucide-react'
 import {useApp,useStudyTimer} from '../app'
 import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
@@ -66,8 +66,12 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   if(keyboard){
     options.current?.children[index]?.scrollIntoView({block:'nearest'})
   }
-  submitButton.current?.focus({preventScroll:true})
+  if(ready)submitButton.current?.focus({preventScroll:true})
  }
+ // The first choice enables the submit button only after React commits the draft.
+ useLayoutEffect(()=>{
+  if(ready&&choice&&!a&&!modal&&!overlay)submitButton.current?.focus({preventScroll:true})
+ },[ready,choice,s.draft])
  const play=(speed=1)=>{
   const request=++playback.current
   setAudioError(false)
@@ -111,7 +115,8 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  useEffect(()=>{
   if(assessment&&a)update(v=>next(v,s.id,a.id,bank))
  },[assessment,a?.id])
- useEffect(()=>{
+ // Register the shortcut before the first frame of each new question.
+ useLayoutEffect(()=>{
   const onKey=(e:KeyboardEvent)=>{
     if(modal||overlay||e.isComposing||e.keyCode===229||e.repeat||document.querySelector('dialog[open]'))return
     const typing=e.target instanceof HTMLTextAreaElement||e.target instanceof HTMLInputElement

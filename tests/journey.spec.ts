@@ -289,3 +289,23 @@ test('A07 — complete a saved lesson, export, reset and recover the exact resul
   expect(restored.sessions).toEqual(data.sessions)
  }finally{await context.setOffline(false)}
 })
+test('F05, A01 — accept a shortcut as soon as the choices appear, then submit a clicked option with Enter',async({page})=>{
+ await page.goto('/')
+ await button(page,'학습 시작하기').waitFor()
+ await page.evaluate(()=>{
+  const observer=new MutationObserver(()=>{
+   if(document.querySelectorAll('.choices button').length!==4)return
+   observer.disconnect()
+   window.dispatchEvent(new KeyboardEvent('keydown',{key:'2',code:'Digit2',bubbles:true,cancelable:true}))
+  })
+  observer.observe(document.body,{subtree:true,childList:true})
+ })
+ await button(page,'학습 시작하기').click()
+ const choices=page.locator('.choices button')
+ await expect(choices.nth(1)).toHaveAttribute('aria-pressed','true')
+ await expect(button(page,'확인')).toBeFocused()
+ await choices.first().click()
+ await expect(choices.first()).toHaveAttribute('aria-pressed','true')
+ await page.keyboard.press('Enter')
+ await expect(page.locator('.result-label')).toBeVisible()
+})

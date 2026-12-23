@@ -1,4 +1,4 @@
-import { z } from 'zod'
+import * as z from 'zod/mini'
 
 export const levels=['단어','짧은 표현','초단문','기초 문장','확장 문장','복합 문장','장문','심화 장문']
 export const grades=['Pre-A1','A1','A2','B1','B2','C1','C2']
@@ -13,70 +13,79 @@ export type Task = typeof taskTypes[number]
 export const skillOf:Record<Task,number>={meaning:0,spelling:1,choice:0,blank:4,order:4,write:4,dictate:2,listen:2,repeat:3,speak:3,describe:4}
 export const taskLabel=(t: Task)=>kinds[taskTypes.indexOf(t)]
 
-const key=z.string().min(1).max(180).refine(x=>!Object.hasOwn(Object.prototype,x)&&x!=='prototype'&&!/[\0-\x1f]/.test(x))
-const text=z.string().max(3000).refine(v=>!v.includes('\u0000'))
-const time=z.int().nonnegative().max(8640000000000000)
-const level=z.int().min(1).max(8)
-const grade=z.int().min(0).max(6)
+const intBetween=(min:number,max:number)=>z.int().check(z.gte(min),z.lte(max))
+const index=z.int().check(z.gte(0))
+const seconds=z.number().check(z.gte(0))
+const key=z.string().check(z.minLength(1),z.maxLength(180),
+ z.refine(x=>!Object.hasOwn(Object.prototype,x)&&x!=='prototype'&&!/[\0-\x1f]/.test(x)))
+const text=z.string().check(z.maxLength(3000),z.refine(v=>!v.includes('\u0000')))
+const filled=text.check(z.minLength(1))
+const optionalText=z.optional(text)
+const textList=z.array(text)
+const optionalList=z.optional(textList)
+const time=intBetween(0,8640000000000000)
+const level=intBetween(1,8)
+const grade=intBetween(0,6)
 const task=z.enum(taskTypes)
-const idList=z.array(key)
 const configSchema=z.object({
-  level, grade:grade.nullable(), types:z.array(task).min(1), manualTypes:z.boolean().optional(), topic:text, query:text,
-  size:z.int().min(0).max(200), review:z.int().min(-1).max(100)
+ level,grade:z.nullable(grade),types:z.array(task).check(z.minLength(1)),manualTypes:z.optional(z.boolean()),topic:text,query:text,
+ size:intBetween(0,200),review:intBetween(-1,100)
 })
 export type Config=z.infer<typeof configSchema>
 const prefsSchema=z.object({
- updated:time, name:text, theme:z.enum(['light','dark','system']),goal:z.int().min(1).max(720),
- audioRate:z.number().min(.4).max(2), voice:text, repeats:z.int().min(1).max(5), playQuestion:z.boolean(), playAnswer:z.boolean(),
- strict:z.boolean(), config:configSchema, assessed:grade.nullable(), assessedAt:time,
- reminder:z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$|^$/), bilingual:z.boolean()
+ updated:time,name:text,theme:z.enum(['light','dark','system']),goal:intBetween(1,720),
+ audioRate:z.number().check(z.gte(.4),z.lte(2)),voice:text,repeats:intBetween(1,5),playQuestion:z.boolean(),playAnswer:z.boolean(),
+ strict:z.boolean(),config:configSchema,assessed:z.nullable(grade),assessedAt:time,
+ reminder:z.string().check(z.regex(/^([01]\d|2[0-3]):[0-5]\d$|^$/)),bilingual:z.boolean()
 })
 export type Prefs=z.infer<typeof prefsSchema>
 const senseSchema=z.object({
- en:text.min(1).optional(),alt:z.array(text).optional(),grade,topic:text,topics:z.array(text),ko:text.min(1),meanings:z.array(text),pos:text,ipa:text,
- context:text.optional(),example:text.optional(),exampleKo:text.optional(),tip:text.optional(),related:text.optional(),variants:text.optional()
+ en:z.optional(filled),alt:optionalList,grade,topic:text,topics:textList,ko:filled,meanings:textList,pos:text,ipa:text,
+ context:optionalText,example:optionalText,exampleKo:optionalText,tip:optionalText,related:optionalText,variants:optionalText
 })
 export type Sense=z.infer<typeof senseSchema>
 export const itemSchema=z.object({
- senses:z.array(senseSchema).optional(),context:text.optional(),pattern:key.optional(),slot:key.optional(),
- id:key,en:text.min(1),ko:text,topic:text,topics:z.array(text).optional(),grade,level,
- alt:z.array(text).optional(), meanings:z.array(text).optional(), example:text.optional(), exampleKo:text.optional(),
- grammar:text.optional(), tip:text.optional(), pos:text.optional(), ipa:text.optional(), variants:text.optional(),
- related:text.optional(),opposite:text.optional(),synonym:text.optional(), literal:text.optional(),
- chunks:z.array(z.tuple([text,text])).optional(),picture:text.optional(), keywords:z.array(text).optional(),
+ senses:z.optional(z.array(senseSchema)),context:optionalText,pattern:z.optional(key),slot:z.optional(key),
+ id:key,en:filled,ko:text,topic:text,topics:optionalList,grade,level,
+ alt:optionalList,meanings:optionalList,example:optionalText,exampleKo:optionalText,
+ grammar:optionalText,tip:optionalText,pos:optionalText,ipa:optionalText,variants:optionalText,
+ related:optionalText,opposite:optionalText,synonym:optionalText,literal:optionalText,
+ chunks:z.optional(z.array(z.tuple([text,text]))),picture:optionalText,keywords:optionalList,
 })
 export type Item=z.infer<typeof itemSchema>
 const metaSchema=z.object({
- updated:time,saved:z.boolean(),favorite:z.boolean(),known:z.boolean(),folder:text,tags:z.array(text),memo:text,
- manual:z.int().min(0).max(5).nullable(),sense:text.min(1).optional(),custom:itemSchema.optional(),deleted:z.boolean().optional()
+ updated:time,saved:z.boolean(),favorite:z.boolean(),known:z.boolean(),folder:text,tags:textList,memo:text,
+ manual:z.nullable(intBetween(0,5)),sense:z.optional(filled),custom:z.optional(itemSchema),deleted:z.optional(z.boolean())
 })
 export type Meta=z.infer<typeof metaSchema>
 export function emptyMeta():Meta{
  return {updated:0,saved:false,favorite:false,known:false,folder:'기본',tags:[],memo:'',manual:null}
 }
 const questionSchema=z.object({
- personal:z.object({en:text.min(1),ko:text.min(1)}).optional(),
- id:key, item:key,sense:text.optional(),cue:text.optional(),type:task, retry:z.int().min(0).max(2), choices:z.array(text), words:z.array(z.int().nonnegative()), gap:z.int().nonnegative(), backup:task.optional()
+ personal:z.optional(z.object({en:filled,ko:filled})),
+ id:key,item:key,sense:optionalText,cue:optionalText,type:task,retry:intBetween(0,2),choices:textList,words:z.array(index),gap:index,backup:z.optional(task)
 })
 export type Question=z.infer<typeof questionSchema>
 const attemptSchema=z.object({
- id:key,session:key, qid:key, item:key,sense:text.optional(),type:task, retry:z.int().min(0).max(2),time,updated:time,answer:text,
- result:z.enum(['correct','wrong','self','revealed']), hint:z.boolean(), rating:z.union([z.literal(1),z.literal(2),z.literal(3),z.literal(4)]),
- duration:z.number().nonnegative(),assessment:z.boolean(), selfOK:z.boolean().optional()
+ id:key,session:key,qid:key,item:key,sense:optionalText,type:task,retry:intBetween(0,2),time,updated:time,answer:text,
+ result:z.enum(['correct','wrong','self','revealed']),hint:z.boolean(),rating:z.union([z.literal(1),z.literal(2),z.literal(3),z.literal(4)]),
+ duration:seconds,assessment:z.boolean(),selfOK:z.optional(z.boolean())
 })
 export type Attempt=z.infer<typeof attemptSchema>
 const sessionSchema=z.object({
  id:key,title:text,updated:time,started:time,finished:time,mode:z.enum(['normal','test','endless']),
- queue:z.array(questionSchema).min(1), cursor:z.int().nonnegative(), total:z.int().nonnegative(),
- draft:text, order:z.array(z.int().nonnegative()), hints:z.array(text), submitted:key.nullable(), pool:idList,criteria:configSchema.optional(),poolSenses:z.record(key,text).optional(), types:z.array(task),
- estimate:grade, activeSeconds:z.number().nonnegative(), finalRound:z.boolean()
-}).refine(s=>s.cursor<s.queue.length)
+ queue:z.array(questionSchema).check(z.minLength(1)),cursor:index,total:index,
+ draft:text,order:z.array(index),hints:textList,submitted:z.nullable(key),pool:z.array(key),criteria:z.optional(configSchema),
+ poolSenses:z.optional(z.record(key,text)),types:z.array(task),estimate:grade,activeSeconds:seconds,finalRound:z.boolean()
+}).check(z.refine(s=>s.cursor<s.queue.length))
 export type Session=z.infer<typeof sessionSchema>
-const conflictSchema=z.object({id:z.string().min(1).max(215),item:key,version:metaSchema})
+const conflictId=z.string().check(z.minLength(1),z.maxLength(215))
+const conflictSchema=z.object({id:conflictId,item:key,version:metaSchema})
 export type Conflict=z.infer<typeof conflictSchema>
 export const profileSchema=z.object({
- version:z.literal(1),prefs:prefsSchema, meta:z.record(key,metaSchema), attempts:z.record(key,attemptSchema),
- sessions:z.record(key,sessionSchema), seconds:z.record(key,z.number().nonnegative()), conflicts:z.record(z.string().min(1).max(215).refine(x=>!Object.hasOwn(Object.prototype,x)),conflictSchema)
+ version:z.literal(1),prefs:prefsSchema,meta:z.record(key,metaSchema),attempts:z.record(key,attemptSchema),
+ sessions:z.record(key,sessionSchema),seconds:z.record(key,seconds),
+ conflicts:z.record(conflictId.check(z.refine(x=>!Object.hasOwn(Object.prototype,x))),conflictSchema)
 })
 export type Profile=z.infer<typeof profileSchema>
 export const initialConfig:Config={level:1,grade:null,types:['choice','spelling','meaning'],topic:'',query:'',size:10,review:-1}

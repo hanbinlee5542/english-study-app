@@ -62,3 +62,31 @@ test('D03–05 retained history can include two legitimate branches and offline 
  const result=verify({...profile,attempts:{...profile.attempts,[branch.id]:branch}})
  expect(Object.keys(result.attempts)).toHaveLength(2)
 })
+test('D05 enforces size, time, flag and identifier bounds on both backups and incoming records',()=>{
+ const modify:((p:Profile)=>void)[]=[
+  p=>p.prefs.goal=0,p=>p.prefs.goal=721,p=>p.prefs.goal=.5,
+  p=>p.prefs.reminder='24:00',p=>p.prefs.reminder='1:02',p=>p.prefs.updated=8640000000000001,
+  p=>p.prefs.audioRate=2.01,p=>p.prefs.audioRate=.39,p=>p.prefs.config.grade=7,
+  p=>p.prefs.config.types=[],p=>p.prefs.config.size=201,p=>p.prefs.config.review=-2,
+  p=>p.meta[item.id].manual=6,p=>p.meta[item.id].memo='메'.repeat(3001),
+  p=>p.meta[item.id].custom!.en='',p=>p.meta[item.id].custom!.ko='뜻\u0000',
+  p=>p.sessions[s.id].queue[0].retry=3,p=>p.sessions[s.id].queue[0].gap=-1,
+  p=>p.sessions[s.id].activeSeconds=Infinity,p=>p.attempts[answer.id].duration=-1,
+  p=>p.meta['constructor']=emptyMeta(),p=>p.meta['prototype']=emptyMeta(),p=>p.meta['bad\nkey']=emptyMeta(),
+ ]
+ for(const mutate of modify){
+  const input=structuredClone(profile)
+  mutate(input)
+  expect(()=>verify(input),mutate.toString()).toThrow()
+ }
+ expect(()=>applyPatch(profile,{['meta/'+item.id]:{...custom,manual:7}})).toThrow()
+ const valid=structuredClone(profile)
+ valid.prefs.goal=720
+ valid.prefs.reminder='23:59'
+ valid.prefs.audioRate=.4
+ valid.prefs.config.grade=0
+ valid.prefs.config.size=200
+ valid.prefs.config.manualTypes=false
+ valid.meta[item.id].memo='한'.repeat(3000)
+ expect(verify(valid)).toEqual(valid)
+})

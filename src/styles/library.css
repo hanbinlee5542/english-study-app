@@ -109,7 +109,7 @@ mark{color:var(--strong);background:var(--tint)}
 .explain-body .other-sense .text-action{max-width:100%;text-align:left}
 .grammar-note > strong{font-size:1rem;line-height:1.55}
 .grammar-note p{line-height:1.65}
-.back-word{justify-content:flex-start;text-align:left;max-width:100%;gap:6px}
+.text-action.back-word{justify-content:flex-start;text-align:left;min-width:0;min-height:40px;flex:1 1 auto;gap:6px}
 .back-word span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .explain-body .chips button{flex-wrap:wrap;min-width:0;overflow-wrap:anywhere}
 .explain-body .phrase-link .text-action{flex:0 1 auto;min-width:0;min-height:40px;text-align:left;overflow-wrap:anywhere;font-size:1rem}
@@ -117,10 +117,14 @@ mark{color:var(--strong);background:var(--tint)}
 .explain-body .word-links button{gap:4px}
 .explain-body .word-links button[aria-expanded=true]{border-color:var(--accent);color:var(--strong)}
 .word-links [aria-expanded=true] svg{transform:rotate(180deg)}
-.word-meanings{margin-top:10px;padding:12px;background:var(--paper);border-radius:12px}
-.word-meanings button{display:flex;gap:12px;flex-wrap:wrap;padding:10px 0;text-align:left;width:100%}
+.word-meanings{flex:1 1 100%;min-width:0;padding:12px;background:var(--paper);border-radius:12px;border:1px solid var(--line)}
+.word-links>button,.word-meanings button{scroll-margin-block:12px}
+main:not(:has(dialog)) .word-links button{scroll-margin-bottom:110px}
+.explain-body .word-meanings button{display:flex;align-items:baseline;justify-content:flex-start;gap:5px 10px;padding:10px 4px;text-align:left;width:100%;color:var(--text);line-height:1.45;border-radius:7px}
+.word-meanings button>span:last-child{flex:1 1 120px;min-width:0}
 .word-meanings [lang=en]{font-weight:700;color:var(--strong)}
-.word-meanings small{display:block}
+.word-meanings small{display:block;font-weight:450;line-height:1.45}
+.word-meanings button small{margin-top:2px}
 .word-meanings button+button{border-top:1px solid var(--line)}
 .pager{display:flex;justify-content:center;align-items:center;gap:5px;flex-wrap:wrap}
 .pager span{min-width:64px;text-align:center;color:var(--muted);font-variant-numeric:tabular-nums;font-size:.93rem}

@@ -1,4 +1,4 @@
-import { useMemo,useState } from 'react'
+import { useLayoutEffect,useMemo,useRef,useState } from 'react'
 import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil, X } from 'lucide-react'
 import { useApp } from '../app'
 import { emptyMeta, grades,levels,topics,mastery,skills,taskLabel, type Meta,type Item,type Task } from '../domain/model'
@@ -12,7 +12,7 @@ import {Grammar} from './Grammar'
 import {Organize} from './Organize'
 import {tagNames} from '../storage/organize'
 import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
-import { Explanation } from './Feedback'
+import { Explanation,type ReadingPosition } from './Feedback'
 import { ImportDialog,ExportDialog } from './Import'
 
 
@@ -153,20 +153,33 @@ export function Words(){
  </div>
 }
 
+type DetailEntry={item:Item,position?:ReadingPosition}
 export function Detail({item,close}:{item:Item,close:()=>void}){
- const [history,setHistory]=useState<Item[]>([])
- const active=history.at(-1)??item
- const earlier=history.length>0?(history.at(-2)??item):undefined
- function inspect(target:Item){
-   const path=[item,...history]
-   const found=path.findIndex(i=>i.id===target.id&&i.ko===target.ko)
-   setHistory(found<0?[...history,target]:history.slice(0,found))
+ const [path,setPath]=useState<DetailEntry[]>([{item}])
+ const active=path.at(-1)!
+ function inspect(target:Item,position:ReadingPosition){
+   const found=path.findIndex(({item:i})=>i.id===target.id&&i.ko===target.ko)
+   setPath(found<0?[...path.slice(0,-1),{item:active.item,position},{item:target}]:path.slice(0,found+1))
  }
- const back=()=>setHistory(stack=>stack.slice(0,-1))
- return <WordSheet key={active.id+'|'+active.ko} item={active} close={close} earlier={earlier} inspect={inspect} back={back}/>
+ const back=()=>setPath(stack=>stack.length>1?stack.slice(0,-1):stack)
+ return <WordSheet key={active.item.id+'|'+active.item.ko} {...active} close={close} earlier={path.at(-2)?.item} inspect={inspect} back={back}/>
 }
 
-function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,earlier?:Item,back:()=>void,inspect:(other:Item)=>void}){
+function WordSheet({item,position,close,earlier,back,inspect}:DetailEntry&{close:()=>void,earlier?:Item,back:()=>void,inspect:(other:Item,position:ReadingPosition)=>void}){
+ const body=useRef<HTMLDivElement>(null)
+ useLayoutEffect(()=>{
+   const sheet=body.current
+   const dialog=sheet?.closest('dialog')
+   if(!position||!sheet||!dialog)return
+   const opener=Array.from(sheet.querySelectorAll<HTMLButtonElement>('button[data-lookup]')).find(b=>b.dataset.lookup===position.lookup)
+   dialog.scrollTop=position.scroll
+   opener?.focus({preventScroll:true})
+   if(opener){
+    const {top,bottom}=opener.getBoundingClientRect(),bounds=dialog.getBoundingClientRect()
+    const start=dialog.querySelector('header')?.getBoundingClientRect().bottom??bounds.top
+    if(top<start||bottom>bounds.bottom)opener.scrollIntoView({block:'nearest'})
+   }
+ },[position])
  const {profile:p,progress,changeMeta,start,route}=useApp()
  const m=p.meta[item.id]??emptyMeta()
  const stored=savedItem(item,m)
@@ -194,9 +207,9 @@ function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,e
    close()
  }
  const focus=(type:Task)=>{close();start('집중 학습',[{item,type}])}
- return <Dialog title={editing?'표현 편집':'표현 상세'} close={close} wide>
-   <div className="stack">
-    {earlier&&!editing&&<button type="button" className="text-action accent back-word" onClick={back}><ArrowLeft size={17}/><span>이전 표현 · {earlier.en} ({earlier.ko})</span></button>}
+ return <Dialog title={editing?'표현 편집':'표현 상세'} close={close} wide pinned
+  navigation={earlier&&!editing&&<button type="button" className="text-action accent back-word" onClick={back}><ArrowLeft size={17}/><span>이전 표현 · {earlier.en} ({earlier.ko})</span></button>}>
+   <div className="stack" ref={body}>
     <div className="spread wrap">
      <h2 lang="en">{item.en}</h2>
      <div className="row entry-tools"><Listen phrase={item.en}/><button type="button" aria-label="즐겨찾기" aria-pressed={m.favorite} className="icon" onClick={()=>changeMeta(item.id,favoriteChange(item,m))}><Star size={20} fill={m.favorite?'#ffbc46':'none'} color={m.favorite?'#ecaa34':'currentColor'}/></button><Save item={item}/></div>
@@ -214,7 +227,7 @@ function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,e
      <div className="spread wrap">{(m.saved||m.tags.length>0)&&<span className="sub">{m.saved?m.folder:''} {m.tags.map(t=>' #'+t)}</span>}
       <button className="text-action accent" onClick={startEditing}><Pencil size={15}/> {m.custom?'뜻 · ':''}폴더 · 메모 편집</button></div>
      {m.memo&&<blockquote>{m.memo}</blockquote>}
-     <Explanation item={item} expanded onInspect={inspect}/>
+     <Explanation item={item} expanded onInspect={inspect} position={position}/>
      <hr/>
      <div className="spread wrap"><strong>학습 기록</strong><small>{log.length}회 · {summary.rate===null?'정답률 기록 없음':summary.rate+'%'} {earliest?'· 다음 복습 '+nextLabel(earliest):''}</small></div>
      {tracks.map(t=>{

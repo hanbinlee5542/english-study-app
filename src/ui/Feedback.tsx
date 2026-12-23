@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { Fragment, useId, useLayoutEffect, useRef, useState, type MouseEvent } from 'react'
 import { CircleCheck, CircleX, BookOpen,ChevronDown, Lightbulb } from 'lucide-react'
 import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
@@ -40,36 +40,69 @@ export function ExampleText({item}:{item:Item}){
  )}</span>
 }
 
-function DictionaryLinks({links,inspect}:{links:WordLink[],inspect:(item:Item)=>void}){
- const [selected,setSelected]=useState('')
- const choices=links.find(l=>l.choices&&l.token===selected)?.choices
- return <div><strong>{links.some(link=>link.item.level===2)?'문장 속 단어와 표현':'문장 속 단어'}</strong><div className="chips word-links">
-  {links.map(({item,token,choices})=>choices?
-   <button key={'?'+token} type="button" aria-expanded={token===selected} onClick={()=>setSelected(token===selected?'':token)}>
-    <span lang="en">{token}</span> · 뜻 {choices.length}개<ChevronDown size={14}/>
-   </button>:
-   <button key={item.id+'|'+item.ko} type="button" onClick={()=>inspect(item)}>
-    <span lang="en">{token.toLowerCase()!==item.en.toLowerCase()?token+' → ':''}{item.en}</span> · {item.ko}
-   </button>)}
-  </div>
-  {choices&&<div className="word-meanings">
-    <small><span lang="en">{selected}</span>에 맞는 뜻을 선택하세요.</small>
-    {choices.map(i=><button type="button" key={i.id+'|'+i.ko} onClick={()=>inspect(i)}>
-      <span lang="en">{i.en}</span><span>{i.ko}<small>{i.pos} · {i.context||i.topic}</small></span>
-    </button>)}
-  </div>}
- </div>
+type Lookup=(other:Item)=>{'data-lookup':string,onClick:(event:MouseEvent<HTMLButtonElement>)=>void}
+function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup:Lookup,selected:string,select:(token:string)=>void}){
+ const panel=useId()
+ const choices=useRef<HTMLDivElement>(null)
+ const reveal=useRef(false)
+ useLayoutEffect(()=>{
+  if(!reveal.current)return
+  reveal.current=false
+  // Keep the first option in view even when a previous choice list collapsed above it.
+  const group=choices.current
+  if(group){
+   group.previousElementSibling?.scrollIntoView({block:'nearest'})
+   group.querySelector('button')?.scrollIntoView({block:'nearest'})
+  }
+ },[selected])
+ return <div><strong>{links.some(link=>link.item.level===2)?'문장 속 단어와 표현':'문장 속 단어'}</strong><div className="chips word-links" onKeyDown={event=>{
+    if(event.key!=='Escape'||!selected)return
+    event.preventDefault()
+    event.stopPropagation()
+    const opener=choices.current?.previousElementSibling
+    if(opener instanceof HTMLButtonElement)opener.focus()
+    select('')
+  }}>
+  {links.map(({item,token,choices:meanings})=>{
+    if(!meanings)return <button key={item.id+'|'+item.ko} type="button" {...lookup(item)}>
+     <span lang="en">{token.toLowerCase()!==item.en.toLowerCase()?token+' → ':''}{item.en}</span> · {item.ko}
+    </button>
+    const active=token===selected
+    return <Fragment key={'?'+token}>
+     <button type="button" aria-expanded={active} aria-controls={active?panel:undefined} onClick={()=>{
+       reveal.current=!active
+       select(active?'':token)
+     }}>
+      <span lang="en">{token}</span> · 뜻 {meanings.length}개<ChevronDown size={14}/>
+     </button>
+     {active&&<div id={panel} ref={choices} className="word-meanings" role="group" aria-label={token+'의 뜻'}>
+       <small>문장에 맞는 뜻을 선택하세요.</small>
+       {meanings.map(i=><button type="button" key={i.id+'|'+i.ko} {...lookup(i)}>
+         {i.en.toLowerCase()!==token.toLowerCase()&&<span lang="en">{i.en}</span>}<span>{i.ko}<small>{i.pos} · {i.context||i.topic}</small></span>
+       </button>)}
+     </div>}
+    </Fragment>
+  })}
+ </div></div>
 }
 
-export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?:boolean,onInspect?:(other:Item)=>void}){
+export type ReadingPosition={token:string,lookup:string,scroll:number}
+export function Explanation({item,expanded=false,onInspect,position}:{item:Item,expanded?:boolean,onInspect?:(other:Item,position:ReadingPosition)=>void,position?:ReadingPosition}){
  const [open,setOpen]=useState(expanded)
+ const [selected,select]=useState(position?.token??'')
  const {setOverlay}=useApp()
- const inspect=onInspect??((other:Item)=>setOverlay({type:'detail',item:other}))
+ const lookup:Lookup=other=>{
+  const key=other.id+'|'+other.ko
+  return {'data-lookup':key,onClick:event=>{
+    if(onInspect)onInspect(other,{token:selected,lookup:key,scroll:event.currentTarget.closest('dialog')?.scrollTop??0})
+    else setOverlay({type:'detail',item:other})
+  }}
+ }
  const links=relatedTo(item)
  function relations(title:string,list?:Item[]){
   if(!list?.length)return null
   return <div><strong>{title}</strong><div className="chips">{list.map(other=>
-    <button key={other.id+other.ko} type="button" onClick={()=>inspect(other)}>
+    <button key={other.id+other.ko} type="button" {...lookup(other)}>
       <span lang="en">{other.en}</span> · {other.ko}
     </button>)}</div></div>
  }
@@ -89,7 +122,7 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
     {grammar&&<GrammarLink name={grammar} showName={!item.grammar}/>}
    </div>}
    {phrase&&<div className="phrase-link"><strong>핵심 표현</strong>
-    <div className="spread"><button type="button" className="text-action accent" onClick={()=>inspect(phrase)}>
+    <div className="spread"><button type="button" className="text-action accent" {...lookup(phrase)}>
      <span lang="en">{phrase.en}</span><ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/>
     </button><Listen phrase={phrase.en}/></div><p className="sub">{phrase.ko}</p>
    </div>}
@@ -97,7 +130,7 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
    {item.related&&<p><strong>관련 표현</strong>{item.related}</p>}
    {item.alt?.length?<p><strong>{item.level===1?'함께 인정하는 표기':'이렇게도 말해요'}</strong>{item.alt.join(' · ')}</p>:null}
    {item.senses?.map(s=>s.ko===item.ko?null:<div key={s.ko} className="other-sense">
-      <button type="button" className="text-action accent" aria-label={s.ko+' 뜻 상세 보기'} onClick={()=>inspect(inSense(item,s.ko))}>{s.pos} · {s.context||s.topic}<ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/></button>
+      <button type="button" className="text-action accent" aria-label={s.ko+' 뜻 상세 보기'} {...lookup(inSense(item,s.ko))}>{s.pos} · {s.context||s.topic}<ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/></button>
       <p>{[s.ko,...s.meanings].join(' · ')}{s.ipa!==item.ipa?' /'+s.ipa+'/':''}</p>
       {s.example&&<><div className="row"><ExampleText item={inSense(item,s.ko)}/><Listen phrase={s.example}/></div><p className="sub">{s.exampleKo}</p></>}
     </div>)}
@@ -116,7 +149,7 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
      <Listen phrase={translated?short:long}/>
     </div>
    })}</div>}
-   {found.length>0&&<DictionaryLinks links={found} inspect={inspect}/>}
+   {found.length>0&&<DictionaryLinks links={found} lookup={lookup} selected={selected} select={select}/>}
    {words.length>1&&<div><strong>단어별로 듣기</strong><div className="row word-listen">{[...new Set(words)].map(w=><span key={w}>{w}<Listen phrase={w} label={w+' 발음 듣기'}/></span>)}</div></div>}
    {!item.tip&&!grammar&&!item.example&&!item.related&&!links&&!chunked&&words.length===1&&<p>이 표현을 저장하고 나만의 예문과 메모를 추가해 보세요.</p>}
   </div>}

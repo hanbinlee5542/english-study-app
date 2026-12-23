@@ -296,3 +296,29 @@ apply|신청하다|@ for
 apply|적용하다|@ this/the rule
 argue|다투다|@ about;@ with
 argue|주장하다|@ that
+cleaner|세탁소|dry @
+cleaner|청소기|vacuum @
+cleaner|세제|glass/window/floor/carpet @
+cleaner|청소부|the/our office @ comes
+form|양식|fill/filling/filled out a/the/this/that @;a/the/this application @;copies of the @;turn in the @;submit the @
+form|형태|a/one/another @ of;in the @ of
+form|형성하다|@ a circle/team/group
+trade|무역|fair/free/international/foreign @;@ between the two countries
+trade|교환하다|@ seats/places
+trade|기능직|learn/learned/learning a @
+loss|손실|at a @;financial @
+loss|분실|the @ of my/his/her bag/passport
+loss|패배|@ of the season;@ to the team
+loss|상실|the @ of her/his/my father/mother
+tablet|태블릿|on this/that/my/your/the @;charge/charging/charged the/this/my/your @;@ computer
+tablet|정제|take/taking/took one/two @;@ a day;box contains twelve @
+speaker|스피커|portable/bluetooth/wireless @;connect the @
+speaker|발표자|guest/next/keynote @
+speaker|화자|native/english/french/korean/spanish @;@ of english/spanish/korean/french
+energy|에너지|solar/wind/renewable/clean @;@ consumption
+energy|활력|full of @;no @ left
+code|코드|source @;mistake/bug/error in the @;write/writing/wrote @
+code|번호|six-digit/four-digit/verification/security @
+code|부호|morse @
+code|코딩하다|how to @;learn/learned to @
+code|규정|dress @;@ of conduct

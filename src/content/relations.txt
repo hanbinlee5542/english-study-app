@@ -239,3 +239,12 @@ fill / empty:비우다
 cover:덮다 / uncover
 tie:묶다 / untie
 watch:보다 observe
+regular / irregular
+full-time / part-time
+colleague coworker
+occupation profession
+profit / loss:손실
+victory / loss:패배
+trade:교환하다 exchange:교환하다
+upload / download
+install / uninstall

@@ -1,0 +1,27 @@
+cleaner|2|직장|명사|청소부/청소 직원/청소원|사무실의 바닥과 창을 닦는 사람|The office cleaner comes in at six.|사무실 청소 직원은 6시에 출근해요.
+cleaner|2|일상/쇼핑|명사|세제/세정제|얼룩을 지우는 데 쓰는 제품|We're out of glass cleaner.|유리 세정제가 다 떨어졌어요.
+cleaner|2|일상/쇼핑|명사|청소기|바닥의 먼지를 빨아들이는 기계|The vacuum cleaner is in the closet.|진공청소기는 벽장 안에 있어요.
+cleaner|2|일상|명사|세탁소/세탁업자|옷을 맡기러 들르는 곳|My suit is still at the dry cleaner's.|제 정장은 아직 세탁소에 있어요.
+form|2|직장/학교|명사|양식/서식|빈칸에 이름과 주소를 적을 때|Please fill out this form.|이 양식을 작성해 주세요.
+form|2|학교/사회|명사|형태/방식|어떤 것의 한 종류를 말할 때|Dance is a form of art.|춤은 예술의 한 형태예요.
+form|3|일상/학교|동사|형성하다/만들다/이루다|사람들이 모여 둥글게 설 때|Let's form a circle.|다 같이 원을 만들어요.
+trade|2|직장/사회|명사|무역/교역|국가 간에 상품을 사고팔 때|Trade between the two countries grew last year.|지난해 두 나라 사이의 무역이 늘었어요.
+trade|3|일상/쇼핑|동사|교환하다/바꾸다|둘이 서로 가진 물건을 주고받을 때|Can I trade seats with you?|저랑 자리를 바꾸실래요?
+trade|3|직장/사회|동사|거래하다/무역하다|다른 나라와 물건을 사고팔 때|Many small companies trade with Japan.|많은 작은 회사가 일본과 거래해요.
+trade|4|직장|명사|기능직/기술직/생업|손기술을 익혀 하는 일|He learned a trade after high school.|그는 고등학교를 마친 뒤 기능직 일을 배웠어요.
+loss|2|직장|명사|손실/적자/손해|비용이 매출보다 많을 때|The shop ran at a loss for two months.|그 가게는 두 달 동안 적자로 운영됐어요.
+loss|2|여행/일상|명사|분실/잃어버림|가방이 사라진 일을 신고할 때|I reported the loss of my bag.|가방 분실을 신고했어요.
+loss|3|취미|명사|패배/패전|경기에서 졌을 때|It was our first loss of the season.|이번 시즌 첫 패배였어요.
+loss|3|감정|명사|상실/사별|가까운 사람을 떠나보낸 상황|The loss of her father was hard for her.|그녀는 아버지를 잃고 힘들어했어요.
+tablet|2|기술/쇼핑|명사|태블릿/태블릿 컴퓨터/태블릿 PC|화면에 직접 글을 쓰는 전자 기기|I take notes on my tablet.|저는 태블릿에 필기를 해요.
+tablet|2|건강|명사|정제/알약|가루를 눌러 둥글거나 납작하게 만든 약|The box contains twelve tablets.|상자 안에 알약이 열두 개 들어 있어요.
+speaker|2|기술/쇼핑|명사|스피커/확성기|음악을 크게 들려주는 장치|Is this portable speaker waterproof?|이 휴대용 스피커는 방수가 되나요?
+speaker|2|학교/직장|명사|발표자/연사/연설자|청중 앞에서 이야기하는 사람|The next speaker is a local artist.|다음 연사는 지역 예술가예요.
+speaker|3|학교/사회|명사|화자/구사자|특정 언어를 쓰는 사람|She's a native speaker of Spanish.|그녀는 스페인어 원어민이에요.
+energy|2|기술/자연|명사|에너지/동력|태양이나 바람으로 얻는 것|The city uses wind energy.|그 도시는 풍력 에너지를 사용해요.
+energy|2|건강/일상|명사|활력/기운/힘/에너지|운동하거나 뛰어놀 수 있는 상태|The children are full of energy.|아이들이 기운이 넘쳐요.
+code|2|기술|명사|코드/소스 코드/프로그램 코드|프로그래머가 수정하는 내용|I found a mistake in the code.|코드에서 오류를 찾았어요.
+code|2|기술/일상|명사|번호/인증 번호/인증 코드/비밀번호/코드|문자를 받고 본인 확인을 할 때|I got a six-digit code by text.|문자로 여섯 자리 인증 번호를 받았어요.
+code|3|기술/사회|명사|부호/암호/코드|점과 선을 조합해 소식을 전할 때|We learned to send messages in Morse code.|우리는 모스 부호로 메시지를 보내는 법을 배웠어요.
+code|3|기술|동사|코딩하다/프로그래밍하다|컴퓨터 프로그램을 작성할 때|My sister taught me how to code.|누나가 코딩하는 법을 가르쳐 줬어요.
+code|4|학교/직장/사회|명사|규정/규범/규칙|학교에서 정한 옷차림 기준|Does your school have a dress code?|다니는 학교에 복장 규정이 있나요?

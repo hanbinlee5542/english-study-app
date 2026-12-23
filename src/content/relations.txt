@@ -272,3 +272,12 @@ balmy mild:온화한 / harsh
 cloudless clear:맑은 / cloudy
 gusty blustery
 evaporate / condense
+creek brook
+summit peak
+riverbank bank:강둑
+gorge canyon ravine
+seaside seashore
+fertile / barren
+highland / lowland
+freshwater / saltwater
+freeze / thaw

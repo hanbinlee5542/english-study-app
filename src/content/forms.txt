@@ -417,3 +417,14 @@ large larger largest
 cheap cheaper cheapest
 @pronoun
 other others
+@verb
+dive dives dived dove diving
+@noun
+oasis oases
+plateau plateaus plateaux
+@degree
+sticky stickier stickiest
+misty mistier mistiest
+hilly hillier hilliest
+gusty gustier gustiest
+harsh harsher harshest

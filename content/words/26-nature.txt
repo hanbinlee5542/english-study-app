@@ -24,3 +24,33 @@ meteorology 기상학;barometer 기압계;precipitation 강수/강수량;cosmos 
 blustery 바람이 거세게 부는/바람이 몰아치는;frigid 몹시 추운/혹한의;balmy 온화하고 상쾌한/따뜻하고 쾌적한;torrential 억수같이 쏟아지는/세차게 내리는;autumnal 가을의/가을 같은;thunderous 우레 같은/천둥 같은
 @5 자연 동사
 condense 응결하다/응결시키다
+# 지형과 바닷가, 야외 활동
+@2 여행 명사
+campground 캠핑장/야영장;seaside 바닷가/해변
+@2 자연 명사
+pebble 조약돌/자갈 한 알;seaweed 해조류/해초;ash 재/잿가루;hilltop 언덕 꼭대기
+@2 자연 동사
+dive 물속으로 뛰어들다/잠수하다/다이빙하다
+@3 자연 명사
+seashore 바닷가/해변;shoreline 물가의 경계선/해안선;seawater 바닷물/해수;creek 개울/시내;brook 시냇물/개울;riverbank 강둑/강가;riverbed 강바닥/하상;hillside 언덕 비탈/산비탈;dam 댐/둑;glacier 빙하
+iceberg 빙산;canyon 협곡/깊은 골짜기;wilderness 야생의 땅/황야;gravel 자갈/자갈돌;dune 모래 언덕/사구;boulder 큰 바위/둥글고 큰 돌;summit 산꼭대기/정상;swamp 늪/늪지;reef 암초/산호초;seabird 바닷새
+lava 용암;eruption 분출/화산 폭발;oasis 오아시스;gulf 만/큰 만;mudslide 산사태/진흙 사태;tsunami 쓰나미/지진 해일
+@3 여행 명사
+ranger 공원 관리원/산림 관리원;lookout 전망대/망을 보는 곳
+@3 자연 동사
+overflow 넘치다/범람하다;leak 새다/새어 나오다;drown 물에 빠져 죽다/익사하다;splash 물을 튀기다/물을 끼얹다;thaw 녹다/녹이다
+@3 자연 형용사
+hilly 언덕이 많은/구릉이 많은;mountainous 산이 많은/산악 지대의;inland 내륙의;freshwater 민물의/담수의;saltwater 바닷물의/해수의
+@4 자연 명사
+basin 분지/유역;ridge 산등성이/능선;lagoon 석호/산호초 안쪽의 얕은 바다;inlet 작은 만/후미;seabed 해저/바다 밑바닥;strait 해협;delta 삼각주;plateau 고원/대지;gorge 협곡/좁고 깊은 골짜기;highland 고지대/고원 지대
+lowland 저지대/낮은 지대;grassland 초원/초지;prairie 대초원/북아메리카의 초원;wetland 습지;marsh 습지/늪지;reservoir 저수지/저수 시설;ore 광석;limestone 석회암;fossil 화석;pasture 목초지/방목장
+sandbank 모래톱;foothill 산기슭의 작은 언덕/낮은 구릉;ripple 잔물결/파문;timber 목재/재목
+@4 자연 형용사
+rugged 바위투성이의/험준한;alpine 고산 지대의/알프스의;lush 초목이 무성한/푸르게 우거진;fertile 비옥한/기름진;barren 척박한/불모의;panoramic 탁 트인/전경을 보여 주는
+@5 자연 명사
+estuary 강어귀/하구;headland 곶/바다로 돌출된 육지;watershed 유역/분수령;ravine 깊은 골짜기/협곡;crevice 바위 틈/갈라진 틈;floodplain 범람원;flatland 평지/평탄한 땅;steppe 스텝 초원/나무가 없는 대초원;tundra 툰드라/동토 지대;magma 마그마/지하의 녹은 암석
+desertification 사막화
+@5 자연 형용사
+arid 건조한/메마른;swampy 늪이 많은/늪 같은
+@5 자연 동사
+converge 한데 모이다/한곳으로 모이다

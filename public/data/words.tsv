@@ -6771,3 +6771,92 @@
 5	자연	형용사	autumnal	가을의/가을 같은	ɔˈtʌmnəl		The painter chose warm, autumnal colors.	화가는 따뜻한 가을빛 색깔을 골랐어요.
 5	자연	형용사	thunderous	우레 같은/천둥 같은	ˈθʌndɚəs		The waterfall made a thunderous roar.	폭포에서 천둥 같은 굉음이 났어요.	thunderous applause는 우레와 같은 박수예요.
 5	자연	동사	condense	응결하다/응결시키다	kənˈdɛns		Water vapor condenses on the cold glass.	수증기가 차가운 유리잔 표면에 물방울로 맺혀요.	기체가 액체로 변해 맺힐 때 써요.
+2	여행	명사	campground	캠핑장/야영장	ˈkæmpˌɡɹaʊnd		Is there a shower at the campground?	캠핑장에 샤워 시설이 있나요?	미국에서는 여러 사람이 야영하는 시설 전체를 campground라고 해요.	a campsite for two 두 사람이 쓸 야영 자리
+2	여행	명사	seaside	바닷가/해변	ˈsiˌsaɪd		We spent a week at the seaside.	우리는 바닷가에서 일주일을 보냈어요.
+2	자연	명사	pebble	조약돌/자갈 한 알	ˈpɛbəl		I found a smooth pebble by the lake.	호숫가에서 매끈한 조약돌을 주웠어요.
+2	자연	명사	seaweed	해조류/해초	ˈsiˌwid		We had rice and seaweed soup for breakfast.	아침에 밥과 미역국을 먹었어요.	종류를 가리지 않고 바다에서 자라는 해조류를 두루 가리켜요.
+2	자연	명사	ash	재/잿가루	æʃ		There was a little ash in the fireplace.	벽난로에 재가 조금 남아 있었어요.
+2	자연	명사	hilltop	언덕 꼭대기	ˈhɪlˌtɑp		We had lunch on the hilltop.	우리는 언덕 꼭대기에서 점심을 먹었어요.
+2	자연	동사	dive	물속으로 뛰어들다/잠수하다/다이빙하다	daɪv		She dove into the pool.	그녀는 수영장으로 뛰어들었어요.	미국에서는 과거형으로 dove와 dived를 둘 다 써요. 과거분사는 dived예요.	dive into a book 책에 푹 빠지다
+3	자연	명사	seashore	바닷가/해변	ˈsiˌʃɔɹ		We collected shells along the seashore.	우리는 바닷가를 따라 걸으며 조개껍데기를 모았어요.
+3	자연	명사	shoreline	물가의 경계선/해안선	ˈʃɔɹˌlaɪn		The trail follows the shoreline of the lake.	산책로가 호숫가를 따라 이어져요.	바다뿐 아니라 호수와 육지가 맞닿는 경계에도 쓸 수 있어요.
+3	자연	명사	seawater	바닷물/해수	ˈsiˌwɑtɚ		A wave splashed seawater onto my shoes.	파도가 내 신발에 바닷물을 튀겼어요.	splash 뒤에는 튀긴 액체를, onto 뒤에는 그 액체가 닿은 곳을 말해요.
+3	자연	명사	creek	개울/시내	kɹik		A narrow bridge crosses the creek.	좁은 다리가 개울 위로 놓여 있어요.	미국에서 작은 하천을 가리킬 때 흔히 써요.
+3	자연	명사	brook	시냇물/개울	bɹʊk		We could hear a brook behind the cottage.	오두막 뒤에서 시냇물 소리가 들렸어요.
+3	자연	명사	riverbank	강둑/강가	ˈɹɪvɚˌbæŋk		Two boys were fishing on the riverbank.	남자아이 두 명이 강둑에서 낚시하고 있었어요.
+3	자연	명사	riverbed	강바닥/하상	ˈɹɪvɚˌbɛd		The water was so clear that I could see the riverbed.	물이 아주 맑아서 강바닥이 보였어요.	강 양옆의 땅은 riverbank, 물이 흐르는 바닥은 riverbed라고 해요.
+3	자연	명사	hillside	언덕 비탈/산비탈	ˈhɪlˌsaɪd		Small houses dotted the hillside.	언덕 비탈에 작은 집들이 드문드문 있었어요.	건물이나 나무 등이 여기저기 흩어져 있을 때 dot을 동사로 쓸 수 있어요.
+3	자연	명사	dam	댐/둑	dæm		The town built a dam across the river.	마을에서 강을 가로질러 댐을 지었어요.
+3	자연	명사	glacier	빙하	ˈɡleɪʃɚ		A huge iceberg broke off the glacier.	거대한 빙산이 빙하에서 떨어져 나왔어요.	얼음 덩어리가 바다에 떠 있는 모습에는 iceberg를 써요.
+3	자연	명사	iceberg	빙산	ˈaɪsbɚɡ		A huge iceberg broke off the glacier.	거대한 빙산이 빙하에서 떨어져 나왔어요.
+3	자연	명사	canyon	협곡/깊은 골짜기	ˈkænjən		A river runs through the bottom of the canyon.	협곡 아래로 강이 흘러요.
+3	자연	명사	wilderness	야생의 땅/황야	ˈwɪldɚnəs		We spent three days hiking in the wilderness.	우리는 사흘 동안 사람의 손이 닿지 않은 대자연 속을 걸었어요.	개발되지 않은 자연을 가리킬 때 the wilderness라고 해요.
+3	자연	명사	gravel	자갈/자갈돌	ˈɡɹævəl		I heard tires crunching on the gravel.	타이어가 자갈을 밟으며 내는 자그락거리는 소리가 들렸어요.	작은 돌들을 모아 가리킬 때 보통 셀 수 없는 명사로 써요.	a gravel road 자갈길
+3	자연	명사	dune	모래 언덕/사구	dun		The beach was hidden behind the sand dunes.	모래 언덕 뒤로 해변이 가려져 있었어요.
+3	자연	명사	boulder	큰 바위/둥글고 큰 돌	ˈboʊldɚ		A large boulder blocked the narrow path.	큰 바위가 좁은 길을 막고 있었어요.
+3	자연	명사	summit	산꼭대기/정상	ˈsʌmət		We reached the summit just before sunrise.	우리는 해가 뜨기 직전에 정상에 도착했어요.	reach 뒤에 도착한 장소를 바로 붙여요.	at the summit 정상에서
+3	자연	명사	swamp	늪/늪지	swɑmp		We took a boat through the swamp.	우리는 배를 타고 늪지대를 지나갔어요.
+3	자연	명사	reef	암초/산호초	ɹif		Small fish swam above the coral reef.	작은 물고기들이 산호초 위로 헤엄쳤어요.	coral reef는 산호초를 말해요.
+3	자연	명사	seabird	바닷새	ˈsibɝd		Seabirds followed the fishing boat back to shore.	바닷새들이 해안으로 돌아오는 어선을 따라왔어요.
+3	자연	명사	lava	용암	ˈlɑvə		During the eruption, lava flowed down the mountain.	화산이 폭발하는 동안 산 아래로 용암이 흘렀어요.
+3	자연	명사	eruption	분출/화산 폭발	ˌiˈɹʌpʃən		During the eruption, lava flowed down the mountain.	화산이 폭발하는 동안 산 아래로 용암이 흘렀어요.
+3	자연	명사	oasis	오아시스	oʊˈeɪsɪs		The travelers rested in the shade at an oasis.	여행자들은 오아시스의 그늘에서 쉬었어요.	복수형은 oases예요.
+3	자연	명사	gulf	만/큰 만	ɡʌlf		We took a ferry across the gulf.	우리는 여객선을 타고 만을 건넜어요.	육지 쪽으로 깊숙이 들어온 바다를 가리켜요.
+3	자연	명사	mudslide	산사태/진흙 사태	ˈmʌdslaɪd		A mudslide closed the mountain road for a week.	산에서 진흙이 쏟아져 내려 산길이 일주일간 통제됐어요.
+3	자연	명사	tsunami	쓰나미/지진 해일	tsuˈnɑmi		The harbor was rebuilt after the tsunami.	쓰나미가 지나간 뒤 항구를 다시 지었어요.
+3	여행	명사	ranger	공원 관리원/산림 관리원	ˈɹeɪndʒɚ		A park ranger showed us the trail to the lookout.	공원 관리원이 전망대로 가는 길을 알려 줬어요.	전망이 좋은 지점을 lookout 또는 lookout point라고 해요.
+3	여행	명사	lookout	전망대/망을 보는 곳	ˈlʊˌkaʊt		A park ranger showed us the trail to the lookout.	공원 관리원이 전망대로 가는 길을 알려 줬어요.
+3	자연	동사	overflow	넘치다/범람하다	ˌoʊvɚˈfloʊ		The river overflowed its banks after two days of rain.	이틀간 내린 비로 강물이 둑을 넘어 범람했어요.	강물이 둑을 넘어갈 때 overflow its banks라고 해요.
+3	자연	동사	leak	새다/새어 나오다	lik		Water is leaking through the tent roof.	텐트 천장에서 물이 새고 있어요.	물이나 공기가 새어 나오는 곳은 through나 from 뒤에 말해요.
+3	자연	동사	drown	물에 빠져 죽다/익사하다	dɹaʊn		A lifeguard saved the boy from drowning.	인명 구조원이 물에 빠져 죽을 뻔한 소년을 구했어요.	save someone from 뒤에 위험한 상황을 동명사로 이을 수 있어요.
+3	자연	동사	splash	물을 튀기다/물을 끼얹다	splæʃ		A wave splashed seawater onto my shoes.	파도가 내 신발에 바닷물을 튀겼어요.
+3	자연	동사	thaw	녹다/녹이다	θɔ		The ground begins to thaw in March.	3월이면 얼었던 땅이 녹기 시작해요.	냉동식품을 해동할 때도 써요.
+3	자연	형용사	hilly	언덕이 많은/구릉이 많은	ˈhɪli		The route is short but quite hilly.	이 코스는 짧지만 오르내리는 언덕이 꽤 많아요.
+3	자연	형용사	mountainous	산이 많은/산악 지대의	ˈmaʊntənəs		Most of this region is mountainous.	이 지역은 대부분 산지예요.
+3	자연	형용사	inland	내륙의	ˈɪnˌlænd		We drove through several small inland towns.	우리는 내륙의 작은 마을 여러 곳을 차로 지나갔어요.	해안에서 안쪽으로 떨어진 곳을 가리켜요.
+3	자연	형용사	freshwater	민물의/담수의	ˈfɹɛʃˌwɔtɚ		The aquarium has separate tanks for freshwater and saltwater fish.	수족관에는 민물고기와 바닷물고기용 수조가 따로 있어요.	명사 앞에서는 freshwater fish와 saltwater fish처럼 붙여 써요.
+3	자연	형용사	saltwater	바닷물의/해수의	ˌsɔlˈtwɑtɚ		The aquarium has separate tanks for freshwater and saltwater fish.	수족관에는 민물고기와 바닷물고기용 수조가 따로 있어요.
+4	자연	명사	basin	분지/유역	ˈbeɪsən		The city lies in a basin surrounded by mountains.	그 도시는 산으로 둘러싸인 분지에 자리 잡고 있어요.	river basin은 한 강으로 물이 모이는 유역이에요.
+4	자연	명사	ridge	산등성이/능선	ɹɪdʒ		We followed the ridge to the next peak.	우리는 능선을 따라 다음 봉우리까지 갔어요.	a mountain ridge는 산봉우리 사이로 길게 이어진 능선이에요.
+4	자연	명사	lagoon	석호/산호초 안쪽의 얕은 바다	ləˈɡun		A narrow strip of sand separates the lagoon from the sea.	가느다란 모래 띠가 석호와 바다를 가르고 있어요.	separate A from B는 A와 B를 가른다는 뜻이에요.
+4	자연	명사	inlet	작은 만/후미	ˈɪnˌlɛt		They anchored the boat in a quiet inlet.	그들은 잔잔한 작은 만에 배를 정박했어요.
+4	자연	명사	seabed	해저/바다 밑바닥	ˈsiˌbɛd		The divers found an old anchor on the seabed.	잠수부들이 해저에서 오래된 닻을 발견했어요.	바다 밑바닥에 놓인 것은 on the seabed로 나타내요.
+4	자연	명사	strait	해협	stɹeɪt		A narrow strait separates the two islands.	좁은 해협이 두 섬 사이를 가르고 있어요.	좁은 물길을 뜻하는 strait는 straight와 소리가 같아요.
+4	자연	명사	delta	삼각주	ˈdɛltə		The river splits into several channels as it enters the delta.	강은 삼각주에 이르러 여러 물길로 나뉘어요.
+4	자연	명사	plateau	고원/대지	plæˈtoʊ		The village sits on a high plateau.	마을은 높은 고원 위에 자리 잡고 있어요.	높은 곳에 넓고 평평하게 펼쳐진 지형이에요.
+4	자연	명사	gorge	협곡/좁고 깊은 골짜기	ɡɔɹdʒ		A footbridge spans the gorge.	보행자용 다리가 협곡을 가로질러 놓여 있어요.	span은 다리가 양쪽을 잇는 모습을 표현할 수 있어요.
+4	자연	명사	highland	고지대/고원 지대	ˈhaɪlənd		We left the snowy highlands and headed for the warmer lowlands.	눈 덮인 고지대를 떠나 더 따뜻한 저지대로 향했어요.	넓은 지역을 가리킬 때는 the highlands와 the lowlands처럼 복수형을 흔히 써요.
+4	자연	명사	lowland	저지대/낮은 지대	ˈloʊˌlænd		We left the snowy highlands and headed for the warmer lowlands.	눈 덮인 고지대를 떠나 더 따뜻한 저지대로 향했어요.
+4	자연	명사	grassland	초원/초지	ˈɡɹæˌslænd		The forest gradually gave way to open grassland.	숲을 지나자 점차 탁 트인 초원이 나타났어요.	A gives way to B라고 하면 A에 이어 B가 나타나요.
+4	자연	명사	prairie	대초원/북아메리카의 초원	ˈpɹɛɹi		Tall grass swayed in the wind across the prairie.	대초원 곳곳에서 키 큰 풀이 바람에 일렁였어요.
+4	자연	명사	wetland	습지	ˈwɛtˌlænd		The protected wetlands include several salt marshes.	보호 습지에는 염분이 있는 습지가 여러 곳 포함돼요.	wetland는 물에 젖어 있는 땅을 넓게 가리켜요.
+4	자연	명사	marsh	습지/늪지	mɑɹʃ		The protected wetlands include several salt marshes.	보호 습지에는 염분이 있는 습지가 여러 곳 포함돼요.
+4	자연	명사	reservoir	저수지/저수 시설	ˈɹɛzəvˌwɑɹ		The reservoir behind the dam supplies water to three towns.	댐 뒤쪽의 저수지는 마을 세 곳에 물을 공급해요.	supply water to는 어느 곳에 물을 공급하는지 말할 때 써요.
+4	자연	명사	ore	광석	ɔɹ		The last train carrying iron ore left the mine at noon.	철광석을 실은 마지막 열차가 정오에 광산을 떠났어요.	광물 이름을 앞에 붙이면 어떤 광석인지 나타낼 수 있어요.
+4	자연	명사	limestone	석회암	ˈlaɪmˌstoʊn		We found small fossils in a piece of limestone.	석회암 조각에서 작은 화석들을 발견했어요.
+4	자연	명사	fossil	화석	ˈfɑsəl		We found small fossils in a piece of limestone.	석회암 조각에서 작은 화석들을 발견했어요.
+4	자연	명사	pasture	목초지/방목장	ˈpæstʃɚ		The farmer led the cows out to pasture.	농부가 소들을 목초지로 이끌고 나갔어요.	풀을 먹이러 내보낼 때 out to pasture라고 해요.
+4	자연	명사	sandbank	모래톱	ˈsændbæŋk		The boat got stuck on a sandbank at low tide.	썰물 때 배가 모래톱에 걸렸어요.	at low tide는 바닷물이 가장 많이 빠졌을 때예요.
+4	자연	명사	foothill	산기슭의 작은 언덕/낮은 구릉	ˈfʊtˌhɪl		We spent the night in a village in the foothills.	우리는 산기슭 마을에서 하룻밤을 보냈어요.	산맥 아래쪽의 낮은 언덕들을 말할 때 보통 복수형을 써요.
+4	자연	명사	ripple	잔물결/파문	ˈɹɪpəl		The stone sent ripples across the pond.	돌이 떨어지자 연못에 잔물결이 퍼졌어요.
+4	자연	명사	timber	목재/재목	ˈtɪmbɚ		The cabin was built from local timber.	그 오두막은 인근에서 난 목재로 지었어요.
+4	자연	형용사	rugged	바위투성이의/험준한	ˈɹʌɡəd		The path winds along a rugged coastline.	길은 험준한 해안선을 따라 구불구불 이어져요.
+4	자연	형용사	alpine	고산 지대의/알프스의	ˈælˌpaɪn		These alpine flowers grow above the tree line.	이 고산 지대의 꽃들은 나무가 자라지 못하는 높은 곳에서 피어요.	the tree line은 산에서 나무가 자랄 수 있는 높이의 경계를 말해요.
+4	자연	형용사	lush	초목이 무성한/푸르게 우거진	lʌʃ		After the rains, the hills were lush and green.	비가 내리고 나니 언덕에 초목이 푸르게 우거졌어요.
+4	자연	형용사	fertile	비옥한/기름진	ˈfɝtəl		One side of the valley was fertile, but the other was barren.	계곡 한쪽은 비옥했지만 다른 쪽은 척박했어요.	둘 중 나머지 한쪽은 the other라고 해요.
+4	자연	형용사	barren	척박한/불모의	ˈbæɹən		One side of the valley was fertile, but the other was barren.	계곡 한쪽은 비옥했지만 다른 쪽은 척박했어요.
+4	자연	형용사	panoramic	탁 트인/전경을 보여 주는	ˌpænɚˈæmɪk		The top floor offers a panoramic view of the bay.	꼭대기 층에서는 만의 전경이 한눈에 들어와요.	a panoramic view는 넓게 펼쳐진 전망을 말해요.
+5	자연	명사	estuary	강어귀/하구	ˈɛstʃuˌɛɹi		Fresh water mixes with seawater in the estuary.	강어귀에서 민물과 바닷물이 섞여요.
+5	자연	명사	headland	곶/바다로 돌출된 육지	ˈhɛdlənd		A lighthouse stands at the tip of the headland.	바다로 튀어나온 곶의 끝에 등대가 서 있어요.	at the tip of는 무언가의 맨 끝부분을 가리켜요.
+5	자연	명사	watershed	유역/분수령	ˈwɔtɚˌʃɛd		The stream is part of a much larger watershed.	이 개울은 훨씬 더 넓은 유역의 일부예요.	미국에서는 하나의 강이나 호수 등으로 물이 모이는 지역을 뜻해요.
+5	자연	명사	ravine	깊은 골짜기/협곡	ɹəˈvin		A narrow road runs along the edge of a deep ravine.	깊은 골짜기 가장자리를 따라 좁은 길이 이어져요.
+5	자연	명사	crevice	바위 틈/갈라진 틈	ˈkɹɛvəs		A small plant grew in a crevice in the rock.	바위 틈에서 작은 식물이 자랐어요.
+5	자연	명사	floodplain	범람원	ˈflʌdˌpleɪn		Heavy rains flooded the fields on the floodplain.	폭우로 범람원에 있는 밭들이 물에 잠겼어요.
+5	자연	명사	flatland	평지/평탄한 땅	ˈflætˌlænd		The train crossed miles of flatland before reaching the hills.	기차는 넓은 평지를 한참 가로질러 언덕 지대에 이르렀어요.
+5	자연	명사	steppe	스텝 초원/나무가 없는 대초원	stɛp		Horses grazed on the open steppe.	드넓은 스텝 초원에서 말들이 풀을 뜯었어요.
+5	자연	명사	tundra	툰드라/동토 지대	ˈtʌndɹə		The film follows a herd of reindeer across the tundra.	이 영화는 툰드라 지대를 가로지르는 순록 무리를 따라가요.
+5	자연	명사	magma	마그마/지하의 녹은 암석	ˈmæɡmə		Magma rose toward the surface beneath the volcano.	화산 아래에서 마그마가 지표면을 향해 올라왔어요.	땅속에서는 magma, 지표면으로 나온 뒤에는 lava라고 해요.
+5	자연	명사	desertification	사막화	dɪˌzɝtəfəˈkeɪʃən		The farmers are working together to slow desertification in this arid region.	농민들은 이 건조한 지역에서 사막화를 늦추기 위해 힘을 모으고 있어요.
+5	자연	형용사	arid	건조한/메마른	ˈæɹəd		The farmers are working together to slow desertification in this arid region.	농민들은 이 건조한 지역에서 사막화를 늦추기 위해 힘을 모으고 있어요.
+5	자연	형용사	swampy	늪이 많은/늪 같은	ˈswɑmpi		A wooden walkway crosses the swampy ground.	늪지 위로 나무로 만든 보행로가 나 있어요.
+5	자연	동사	converge	한데 모이다/한곳으로 모이다	kənˈvɝdʒ		Three hiking trails converge at the foot of the hill.	언덕 아래에서 등산로 세 개가 한곳으로 모여요.	여러 길이나 사람들이 모이는 지점은 at 뒤에 말해요.

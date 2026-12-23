@@ -90,6 +90,8 @@ it('C06, F04 links the construction in the sentence and distinguishes similar pa
  expect(searchGrammar('so that')[0][0]).toBe('목적을 나타내는 so that')
  expect(searchGrammar('get used to')[0][0]).toBe('익숙해지는 과정')
  expect(searchGrammar('should have')[0][0]).toBe('과거에 대한 후회')
+ expect(searchGrammar('neither ~ nor')[0][0]).toBe('두 가지를 잇는 접속사')
+ expect(searchGrammar('either of')[0][0]).toBe('둘 중 하나 또는 둘 다 아님')
 })
 
 it('C06 links selected grammar topics to a definition and a bilingual example',()=>{
@@ -533,6 +535,11 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  expect(word('Does this translate into higher sales?','translate')).toEqual(['이어지다'])
  expect(word('Our rooms overlook the sea.','overlook')).toEqual(['내려다보다'])
  expect(word('Do not overlook the risks.','overlook')).toEqual(['간과하다'])
+ expect(word('Turn left after the bowling alley.','bowling alley')).toEqual(['볼링장'])
+ expect(word('The number of orders doubled in May.','doubled')).toEqual(['두 배가 되다'])
+ expect(word('She slipped a note into my bag.','slipped')).toEqual(['슬쩍 넣다'])
+ expect(word('She can neither read nor write.','neither')).toEqual(['둘 다 하지 않다'])
+ expect(word('Neither of them knew the answer.','Neither')).toEqual(['둘 다 아님'])
  expect(word('Our neighbors play the drums.','play')).toEqual(['연주하다'])
  expect(word('Can you play chess?','play')).toEqual(['놀이를 하다'])
  expect(word('My friends are playing basketball in the park.','playing')).toEqual(['경기하다'])

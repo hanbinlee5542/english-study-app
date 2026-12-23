@@ -824,3 +824,22 @@ issue|호|latest @ of
 issue|발급하다|@ a new ticket;@ a passport
 switch|바꾸다|sensor @;@ modes
 detail|세부 정보|spatial @
+neither|둘 다 하지 않다|@ to endorse;@ tea nor;@ read nor;@ my brother nor
+neither|둘 다 아님|@ of them/us/you;@ is
+neither|둘 다 아닌|@ answer/time/side/team
+either|둘 중 어느 한쪽이든|@ stay or;@ read or;@ tea or
+either|둘 중 하나|@ of us/them/you;@ is
+either|둘 중 하나의|@ door/day/side/room
+aquarium|수족관|at the @;visit the @;ticket to the @
+aquarium|어항|fish in a small @;my/your/home @
+bronze|청동|@ statue;made of @
+bronze|동메달|won/win/winning @
+double|두 사람용의|@ bed/room
+double|두 배의|@ espresso;@ the usual;@ the price
+double|이중의|@ layer
+double|두 배가 되다|orders/sales/profits @
+advance|발전|a big @;@ in technology/science
+advance|나아가다|winners @;@ to the final
+slip|쪽지|a @ of paper
+slip|미끄러지다|@ on the ice/floor/steps
+slip|슬쩍 넣다|@ a note into

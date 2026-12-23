@@ -1,0 +1,29 @@
+pdf|Could you send it as a PDF?|그걸 PDF 파일로 보내 주시겠어요?|파일 형식을 말할 때 as a PDF라고 해요.|save as a PDF PDF로 저장하다
+qr|Scan the QR code to see the menu.|메뉴를 보려면 QR 코드를 스캔하세요.|QR은 Quick Response의 머리글자예요. 보통 뒤에 code를 붙여요.
+screenshot|I took a screenshot of the map.|지도 화면을 캡처했어요.|화면을 캡처할 때 take a screenshot이라고 해요.
+wallpaper|I set this photo as my wallpaper.|이 사진을 배경 화면으로 설정했어요.|set A as B는 A를 B로 설정한다는 뜻이에요.
+brightness|How do I turn down the brightness?|화면 밝기를 어떻게 낮추나요?|밝기를 올리려면 turn up을 써요.|screen brightness 화면 밝기
+mode|Is your phone in airplane mode?|휴대폰이 비행기 모드인가요?|어떤 설정으로 작동 중인지 in 뒤에 넣어요.|in dark mode 다크 모드로
+font layout|I changed the font but kept the layout.|글꼴만 바꾸고 배치는 그대로 뒀어요.|글꼴의 크기는 font size라고 해요.
+clipboard|I copied the link to the clipboard.|링크를 클립보드에 복사했어요.|복사해 둔 내용을 붙여 넣을 때는 paste를 써요.
+router|The router is next to the TV.|공유기는 TV 옆에 있어요.|기기들을 네트워크에 연결해 주는 장치예요.|a wireless router 무선 공유기
+projector|Can you connect my laptop to the projector?|제 노트북을 프로젝터에 연결해 줄 수 있어요?|connect A to B는 A를 B에 연결한다는 뜻이에요.
+spreadsheet|I put the travel costs in a spreadsheet.|여행 경비를 스프레드시트에 입력했어요.|행과 열로 나뉜 표에 자료를 입력하고 계산할 수 있어요.
+binder|Keep these forms in the blue binder.|이 서류들은 파란 서류철에 보관하세요.|종이에 구멍을 뚫어 고리로 묶어 두는 서류철을 가리켜요.
+kit|I keep a small tool kit in the car.|차에 작은 공구 세트를 두고 다녀요.|특정 용도에 맞게 모아 둔 물건들을 가리켜요.|a first aid kit 구급상자
+registration|Registration starts at nine.|접수는 아홉 시에 시작해요.|행사 등록은 registration for 뒤에 행사 이름을 붙여요.
+shipment|Our first shipment arrived this morning.|오늘 아침에 첫 배송 물량이 도착했어요.|한 번에 보내는 물건들을 통틀어 말할 때도 써요.|track a shipment 배송을 조회하다
+kickoff|The project kickoff is next Monday.|프로젝트 시작일은 다음 주 월요일이에요.|명사는 kickoff 한 단어로 쓰고 시작한다는 동작은 kick off로 띄어 써요.
+follow-up|Let's schedule a follow-up for next week.|다음 주에 후속 일정을 잡죠.|처음 만남이나 조치 뒤에 이어지는 일을 말해요.|a follow-up meeting 후속 회의
+coworker|A coworker showed me around the office.|직장 동료가 사무실을 안내해 줬어요.|함께 일하는 사람을 가리켜요.|a former coworker 예전 직장 동료
+veterinarian|My sister wants to be a veterinarian.|제 여동생은 수의사가 되고 싶어 해요.|일상 대화에서는 vet이라고 줄여 부르기도 해요.
+plumber|We called a plumber to fix the sink.|싱크대를 고치려고 배관공을 불렀어요.|철자 가운데 b는 소리 내지 않아요.
+electrician|The electrician checked the wires.|전기 기사가 전선을 점검했어요.|전기 설비를 설치하고 수리하는 사람을 말해요.
+interpreter|We need an interpreter for the meeting.|회의에 통역사가 필요해요.|말로 전하는 사람은 interpreter, 글을 옮기는 사람은 translator라고 해요.
+attendant|The flight attendant helped me find my seat.|승무원이 제 자리를 찾아줬어요.|flight attendant는 비행기 안에서 승객을 돕는 승무원이에요.
+construction|The new library is under construction.|새 도서관은 공사 중이에요.|under construction을 한 덩어리로 익혀 두세요.
+blazer turtleneck|He wore a blazer over a black turtleneck.|그는 검은 목폴라 위에 블레이저를 입었어요.|다른 옷 위에 겹쳐 입을 때 over로 두 옷을 이어요.
+windbreaker|Pack a windbreaker for the boat trip.|배를 타러 갈 때 입을 바람막이를 챙겨요.|바람을 막아 주는 얇은 겉옷이에요.
+electronics|Where's the electronics department?|전자 제품 매장은 어디에 있나요?|여러 종류의 전자 기기를 통틀어 말할 때 써요.
+gift-wrap|Could you gift-wrap this for me?|이거 선물용으로 포장해 주시겠어요?|물건을 사면서 포장을 부탁할 때 써요.|Is gift wrapping free? 선물 포장은 무료인가요?
+sporting|We bought the ball at a sporting goods store.|우리는 스포츠용품점에서 그 공을 샀어요.|sporting goods는 운동할 때 쓰는 용품을 통틀어 가리켜요.

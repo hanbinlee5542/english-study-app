@@ -66,3 +66,10 @@ be동사|동사|be
 동명사|표현|look_forward_to
 위치를 나타내는 전치사|표현|in_front_of
 전치사|표현|in_case_of in_person
+둘 중 하나 또는 둘 다 아님|대명사|either neither
+둘 중 하나 또는 둘 다 아님|한정사|either neither
+두 가지를 잇는 접속사|접속사|nor either neither
+부분 부정|부사|necessarily
+명사구|표현|bowling_alley ice_rink flight_attendant double_bed double_room registration_desk kickoff_meeting follow-up_meeting airplane_mode dark_mode a_slip_of_paper first_aid_kit sporting_goods a_piece_of_jewelry
+전치사|표현|in_pairs by_mistake
+동사구|표현|give_me_a_hint set_a_reminder study_for_a_test

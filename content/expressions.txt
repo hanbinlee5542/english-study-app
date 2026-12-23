@@ -99,3 +99,22 @@
 2|일상|for the first time|처음으로/난생처음|I saw snow for the first time last year.|작년에 처음으로 눈을 봤어요.|어떤 일을 처음 경험한 시점을 말할 때 자주 써요.
 3|일상|in case of|~에 대비해/~의 경우에/~할 경우에|Who should I call in case of an emergency?|비상시에는 누구에게 전화해야 하나요?|of 뒤에는 명사를 넣어요. 주어와 동사로 설명할 때는 in case 다음에 바로 절을 이어요.
 3|일상|just in time|때맞춰/간신히 제시간에/아슬아슬하게 제때|We got there just in time for dinner.|저녁 식사에 딱 맞춰 도착했어요.|늦기 직전에 맞춰 도착했을 때 써요. for 뒤에 행사를 붙일 수 있어요.
+2|취미|bowling alley|볼링장|The bowling alley closes at ten.|볼링장은 열 시에 문을 닫아요.|한 단어로 쓸 때 alley는 골목이라는 뜻이에요. 두 단어를 함께 익혀 두세요.|bowling alleys
+2|취미|ice rink|아이스링크/스케이트장/빙상장|There's an ice rink near my school.|학교 근처에 스케이트장이 있어요.|앞의 ice가 어떤 종류의 스케이트장인지 알려 줘요.|ice rinks
+2|여행|flight attendant|승무원/객실 승무원/항공 승무원|A flight attendant brought us some water.|승무원이 물을 좀 가져다줬어요.|비행기 객실에서 승객을 돕는 사람을 가리켜요.|flight attendants
+2|여행|double bed|더블 침대/2인용 침대/두 사람용 침대|Does this room have a double bed?|이 방에는 더블 침대가 있나요?|보통 두 사람이 함께 쓰는 침대 한 개를 뜻해요. 침대 두 개가 필요하면 two beds라고 말해요.|double beds
+2|여행|double room|2인실/더블룸/두 사람용 방|I'd like to book a double room for two nights.|이틀 밤 묵을 2인실을 예약하고 싶어요.|두 사람이 묵을 방을 뜻해요. 침대 구성은 따로 확인해 보세요.|double rooms
+2|직장|registration desk|접수처/등록 창구/안내 데스크|Meet me at the registration desk.|접수처에서 만나요.|행사나 수업에 등록하는 장소를 말해요.|registration desks
+2|직장|kickoff meeting|첫 회의/착수 회의/킥오프 회의|Our kickoff meeting is on Monday.|첫 회의는 월요일이에요.|프로젝트를 시작할 때 여는 회의예요.|kickoff meetings
+2|직장|follow-up meeting|후속 회의/추가 회의|Let's have a follow-up meeting next week.|다음 주에 후속 회의를 합시다.|앞선 회의 내용이나 진행 상황을 확인하기 위해 다시 만나는 자리예요.|follow-up meetings
+2|기술|airplane mode|비행기 모드/비행 모드|Turn on airplane mode before the flight.|비행 전에는 비행기 모드를 켜세요.|이 모드로 바꾸려면 switch to airplane mode라고도 해요.
+2|기술|dark mode|다크 모드/어두운 화면 모드|I use dark mode at night.|밤에는 다크 모드를 써요.|화면 배경이 어두운 설정을 가리켜요.
+2|일상|a slip of paper|종이 한 조각/쪽지 한 장/종이쪽지|She handed me a slip of paper.|그녀가 내게 쪽지 한 장을 건넸어요.|작은 종이 한 장을 말해요. 여러 장이면 slips of paper라고 해요.|slips of paper
+2|일상|first aid kit|구급상자/구급함/구급용품 세트|There's a first aid kit in the car.|차에 구급상자가 있어요.|first aid는 응급 처치, kit는 한데 모은 용품을 가리켜요.|first aid kits
+2|쇼핑|sporting goods|스포츠용품/스포츠 용품/운동용품|They sell sporting goods on the second floor.|2층에서 스포츠용품을 팔아요.|여기서 goods는 판매하는 물건들이에요.
+2|쇼핑|a piece of jewelry|장신구 한 점/보석 한 점/장신구 하나|This is my favorite piece of jewelry.|이건 제가 가장 좋아하는 장신구예요.|jewelry를 셀 때 piece를 사용해요.|piece of jewelry;pieces of jewelry
+2|학교|in pairs|둘씩/두 명씩/짝을 지어|Please work in pairs.|둘씩 짝을 지어 활동하세요.|두 명씩 짝을 지을 때 쓰는 표현이에요.
+2|일상|by mistake|실수로/잘못해서|I took your umbrella by mistake.|제가 실수로 우산을 잘못 가져갔어요.|일부러 한 일이 아니라고 설명할 때 문장 뒤에 덧붙여요.
+2|학교|give me a hint|힌트를 주다/나에게 힌트를 주다/힌트를 알려 주다|Could you give me a hint?|힌트 하나만 주실 수 있어요?|힌트를 받을 사람을 give 뒤에 바로 놓아요.|gives me a hint;gave me a hint;given me a hint;giving me a hint
+2|일상|set a reminder|알림을 설정하다/알림을 맞추다|I set a reminder for six.|여섯 시에 알림을 설정했어요.|시간을 지정할 때 for 뒤에 알림을 받을 시각을 붙여요.|sets a reminder;setting a reminder
+2|학교|study for a test|시험을 준비하다/시험공부를 하다|We studied for a test together.|우리는 시험공부를 함께 했어요.|시험이나 평가 이름 앞에 for를 붙여 무엇에 대비하는지 말해요.|studies for a test;studied for a test;studying for a test

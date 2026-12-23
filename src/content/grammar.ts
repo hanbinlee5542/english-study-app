@@ -85,6 +85,8 @@ export const grammar:GrammarEntry[]=[
  ['부분 부정','not necessarily / not always / not all','모든 경우에 해당하는 것은 아니라고 말해요. not necessarily는 꼭 그렇지는 않다는 뜻이고 not always는 항상 그렇지는 않다는 뜻이에요.','The most expensive option is not necessarily the best.','가장 비싼 선택지가 반드시 가장 좋은 건 아니에요.'],
  ['함께 변하는 두 요소','the + 비교급 …, the + 비교급 …','한쪽이 바뀔수록 다른 쪽이 어떻게 달라지는지 말해요. 두 비교급 앞에 각각 the를 붙여요. 두 변화의 방향은 같을 수도, 다를 수도 있어요.','The more I practice, the easier it gets.','연습할수록 더 쉬워져요.'],
  ['only로 시작하는 도치','Only after + 주어 + 동사, 조동사 + 주어 + 동사','어떤 일이 있고 나서야 다음 일이 일어났다고 강조해요. after로 시작하는 부분은 평소 어순을 유지하고 주절에서만 조동사를 주어 앞으로 옮겨요.','Only after I got home did I notice the mistake.','집에 와서야 실수를 알아차렸어요.'],
+ ['둘 중 하나 또는 둘 다 아님','either + 단수 명사 / neither + 단수 명사','either는 두 가지 중 어느 하나, neither는 두 가지 모두 해당되지 않을 때 써요. 둘을 가리키는 말이 이미 있다면 either of them이나 neither of them으로도 표현할 수 있어요.','Either day is fine, but neither time works for me.','날짜는 어느 쪽이든 괜찮지만 시간은 둘 다 안 돼요.'],
+ ['두 가지를 잇는 접속사','either A or B / neither A nor B','둘 중 선택할 때는 either와 or를, 둘 다 부정할 때는 neither와 nor를 짝지어 써요. A와 B에는 역할이 같은 말을 나란히 놓아요.',"The shop sells neither tea nor coffee.",'그 가게에서는 차도 커피도 팔지 않아요.'],
  ['생략','(공통되거나 분명한 말) + 핵심 표현','상황상 뜻이 분명한 말은 가벼운 대화에서 생략하기도 해요. 완전한 문장과 함께 익혀 보세요.','Ready to go?','갈 준비 됐어?']
 ]
 
@@ -126,6 +128,8 @@ const patterns=new Map<string,string>([
  ['과거의 계획','was going to|were going to'],
  ['조심스럽게 부탁하기',"I'd appreciate it|I would appreciate it|appreciate it if"],
  ['함께 변하는 두 요소','the more|the more the more|the more the less|the 비교급 the 비교급'],
+ ['두 가지를 잇는 접속사','neither nor|either or|neither ... nor|either ... or|상관접속사'],
+ ['둘 중 하나 또는 둘 다 아님','either of|neither of'],
  ['부분 부정','not necessarily|not always|not all'],
  ['only로 시작하는 도치','only after|only 도치'],
  ['도치','not until|부정어 도치'],

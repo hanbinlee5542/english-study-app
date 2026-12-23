@@ -98,3 +98,8 @@ hold|3|직장/사회|동사|열다/개최하다/주최하다|모임이나 행사
 hold|3|일상/음식|동사|담을 수 있다/수용하다/들어가다|용기의 크기나 공간의 정원|This bottle can hold two liters.|이 병에는 2리터가 들어가요.
 toilet|1|일상/여행|명사|화장실|볼일을 보러 가는 장소|I need to go to the toilet.|화장실에 가야 해요.
 toilet|1|일상|명사|변기/양변기|욕실에서 물을 내려 쓰는 설비|The toilet is next to the bathtub.|변기는 욕조 옆에 있어요.
+advance|2|일상/학교/기술|명사|발전/진보/전진|기술이 한 단계 나아질 때|This is a big advance in battery design.|배터리 설계에서 큰 발전이에요.
+advance|3|일상/취미|동사|나아가다/진출하다/전진하다|경기에서 다음 단계로 갈 때|The winners advance to the final.|승자들은 결승에 진출해요.
+slip|2|일상|명사|쪽지/작은 종잇조각/종이쪽지|번호를 적어 줄 때|He wrote his number on a slip of paper.|그는 작은 쪽지에 자기 번호를 적었어요.
+slip|2|일상/건강|동사|미끄러지다/미끄러져 넘어지다|얼음 위에서 균형을 잃을 때|Be careful not to slip on the ice.|얼음 위에서 미끄러지지 않도록 조심하세요.
+slip|3|일상|동사|슬쩍 넣다/살짝 넣다|물건을 조용히 주머니에 넣을 때|She slipped a note into my bag.|그녀는 내 가방에 쪽지를 슬쩍 넣었어요.

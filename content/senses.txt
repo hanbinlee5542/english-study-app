@@ -832,3 +832,5 @@ broadcast|3|사회|동사|방송하다/방영하다/송출하다/내보내다|TV
 since|2|일상|접속사|이므로/때문에/하니까/이니까|이유를 덧붙일 때|Since you're here, let's start.|네가 왔으니 시작하자.
 as|2|일상|접속사|이므로/때문에/해서|이유를 말할 때|As it was late, we went home.|늦었기 때문에 우리는 집에 갔어요.
 vote|3|사회|명사|표/득표/한 표|선거 결과|She won by a single vote.|그녀는 한 표 차로 이겼어요.
+either|2|일상/학교|접속사|둘 중 어느 한쪽이든/어느 쪽이든/어느 하나|or와 짝을 지어 고를 때|You can either stay or come with us.|남아 있어도 되고 우리와 같이 가도 돼요.
+neither|2|일상/학교|접속사|둘 다 하지 않다/둘 다 아니다/양쪽 모두 아닌|nor와 짝을 지어 부정할 때|She can neither read nor write.|그녀는 읽지도 쓰지도 못해요.

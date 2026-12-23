@@ -1,5 +1,6 @@
 # 원형 뒤에 활용형을 적어요. 뜻에 따라 달라지는 형태는 한글 대표 뜻을 붙여요.
 @verb
+slip slips slipped slipping
 misread misreads misreading
 foresee foresees foresaw foreseen foreseeing
 offset offsets offsetting

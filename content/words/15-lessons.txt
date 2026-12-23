@@ -80,7 +80,7 @@ sporting 스포츠용의/스포츠와 관련된
 @1 취미 명사
 hockey 하키;badminton 배드민턴;softball 소프트볼;bowling 볼링;skiing 스키 타기/스키;snowboarding 스노보드 타기/스노보드;skateboarding 스케이트보드 타기;jogging 조깅;gardening 정원 가꾸기/원예;photography 사진 촬영/사진술;racket 라켓/테니스 채;frisbee 원반/프리스비;karaoke 노래방/가라오케;seashell 조개껍데기/조개껍질;wildflower 야생화/들꽃
 @2 취미 명사
-pickleball 피클볼;squash 스쿼시;pottery 도자기/도예;kayaking 카약 타기;canoeing 카누 타기;horseback 말 등/말의 등;watercolor 수채화/수채 물감;origami 종이접기;Pilates 필라테스;jewelry 보석류/장신구;push-up 팔굽혀펴기/팔 굽혀 펴기;squat 스쿼트/쪼그려 앉기;darts 다트 놀이/다트;birdwatching 조류 관찰/탐조;stargazing 별 관찰/천체 관측;riddle 수수께끼/퍼즐;trivia 잡학/퀴즈 상식;rink 스케이트장/링크;alley 골목/볼링장;arena 경기장/공연장
+pickleball 피클볼;squash 스쿼시;pottery 도자기/도예;kayaking 카약 타기;canoeing 카누 타기;horseback 말 등/말의 등;watercolor 수채화/수채 물감;origami 종이접기;Pilates 필라테스;jewelry 보석류/장신구;push-up 팔굽혀펴기/팔 굽혀 펴기;squat 스쿼트/쪼그려 앉기;darts 다트 놀이/다트;birdwatching 조류 관찰/탐조;stargazing 별 관찰/천체 관측;riddle 수수께끼/퍼즐;trivia 잡학/퀴즈 상식;rink 스케이트장/링크;alley 골목/골목길;arena 경기장/공연장
 @1 일상 명사
 bench 벤치/긴 의자;dresser 서랍장/화장대;maker 만드는 사람/제조기/제조사;cooker 조리 기구/취사기;purifier 정화기/청정기
 @2 여행 명사

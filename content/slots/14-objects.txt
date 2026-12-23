@@ -1,0 +1,77 @@
+@일상|noun|possession,home-object
+mine-key|0|my key|제 열쇠
+mine-book|0|my book|제 책
+mine-bag|0|my bag|제 가방
+mine-ball|0|my ball|제 공
+mine-pen|0|my pen|제 펜
+mine-pencil|0|my pencil|제 연필
+mine-cup|0|my cup|제 컵
+mine-hat|0|my hat|제 모자
+mine-coat|0|my coat|제 코트|object-distract
+mine-toy|0|my toy|제 장난감
+mine-doll|0|my doll|제 인형
+mine-phone|0|my phone|제 휴대폰
+mine-card|0|my card|제 카드
+mine-robot|0|my toy robot|제 장난감 로봇|object-distract
+mine-picture|0|my picture|제 그림
+mine-box|0|my box|제 상자
+mine-diary|1|my diary|제 일기장
+mine-towel|1|my towel|제 수건
+mine-mug|1|my mug|제 머그잔
+mine-watch|1|my watch|제 손목시계
+mine-jacket|1|my jacket|제 재킷
+mine-dry|1|my umbrella|제 우산|object-distract
+mine-bottle|1|my water bottle|제 물병
+mine-camera|1|my camera|제 카메라
+mine-wallet|1|my wallet|제 지갑
+mine-scarf|1|my scarf|제 목도리
+mine-ring|1|my ring|제 반지
+mine-belt|1|my belt|제 벨트
+mine-sock|1|my other sock|나머지 양말 한 짝|object-distract,object-found-desk,object-assist
+mine-library|1|my library card|제 도서관 회원증
+mine-id|1|my ID|제 신분증
+mine-gym|1|my gym bag|제 운동 가방|object-distract
+mine-remote|2|my remote control|제 리모컨|object-distract
+mine-brush|2|my hairbrush|제 머리빗
+mine-charger|2|my charger|제 충전기
+mine-comb|2|my comb|제 빗
+mine-folder|2|my folder|제 서류철
+mine-cal|2|my planner|제 일정 수첩
+mine-purse|2|my purse|제 핸드백
+mine-medicine|2|my pill case|제 약통
+@학교|noun|possession,school-object
+mine-case|1|my pencil case|제 필통
+mine-paper|1|my worksheet|제 학습지
+mine-ebook|1|my textbook|제 교과서
+mine-notes|0|my notebook|제 공책
+mine-crayon|0|my crayon|제 크레용
+mine-map|0|my map|제 지도
+mine-badge|2|my name tag|제 이름표
+mine-pass|1|my student ID|제 학생증
+mine-lunch|1|my lunch box|제 도시락통
+mine-eraser|0|my eraser|제 지우개
+mine-ruler|1|my ruler|제 자
+mine-sketch|2|my sketchbook|제 스케치북
+mine-workbook|2|my workbook|제 문제집
+mine-brush-two|1|my paintbrush|제 붓
+mine-marker|1|my marker|제 마커펜
+mine-calc|2|my calculator|제 계산기
+@여행|noun|possession,travel-object
+mine-passport|1|my passport|제 여권
+mine-ticket|0|my ticket|제 표
+mine-backpack|1|my backpack|제 배낭|object-check
+mine-luggage|1|my suitcase|제 여행 가방|object-check,object-distract,object-table
+mine-boarding|2|my boarding pass|제 탑승권
+mine-guidebook|2|my guidebook|제 여행 안내서|object-check
+mine-hotel|2|my room key|제 객실 열쇠|object-check
+mine-pillow|1|my travel pillow|제 여행용 베개|object-check,object-distract
+mine-sun|1|my sun hat|제 햇볕 가리개 모자|object-check
+mine-transit|2|my transit card|제 교통 카드
+mine-adapter|2|my travel adapter|제 여행용 어댑터|object-check
+mine-power|2|my portable charger|제 보조 배터리|object-check
+mine-handle|2|my luggage tag|제 수하물 이름표
+mine-license|2|my driver's license|제 운전면허증
+mine-pack|2|my carry-on bag|제 기내용 가방|object-check,object-table
+mine-stub|2|my baggage claim ticket|제 수하물 확인표
+mine-tote|2|my tote bag|제 토트백|object-check
+mine-booking|2|my reservation confirmation|제 예약 확인서

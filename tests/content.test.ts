@@ -13,7 +13,7 @@ import {pickOptions} from '../src/domain/catalog'
 import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
 import {artwork} from '../src/ui/Picture'
-import {check,imageConcepts} from '../src/domain/grade'
+import {check,imageConcepts,normalize} from '../src/domain/grade'
 
 loadLexicon(readFileSync('public/data/words.tsv','utf8'))
 loadLessons(decodeLessons(readFileSync('public/data/lessons.bin')))
@@ -185,3 +185,26 @@ it('C01–02 the coverage report counts trainable public expressions exactly onc
   expect(value).toMatchObject({byLevel:Array.from({length:7},(_,n)=>values.filter(i=>i.level===n+2).length),byGrade:Array.from({length:7},(_,n)=>values.filter(i=>i.grade===n).length)})
  }
 })
+it('C01 excludes contracted repeats and confirms every published answer is usable in the learner interface',()=>{
+ const byText=new Map<string,string>()
+ const problems:string[]=[]
+ const pool=baseItems.filter(item=>item.level>1)
+ for(const item of pool){
+   const text=normalize(item.en).replace(/[^a-z0-9é]/g,'')
+   const previous=byText.get(text)
+   if(previous)problems.push(previous+' = '+item.id)
+   byText.set(text,item.id)
+ }
+ for(const item of pool){
+   const q=question(item,item.level===2?'spelling':'write',baseItems)
+   for(const target of [item.en,...(item.alt??[])]){
+     const primary=byText.get(normalize(target).replace(/[^a-z0-9é]/g,''))
+     if(primary&&primary!==item.id)problems.push('Alternate '+primary+' = '+item.id)
+     if(check(item,q,target,false)!=='correct'||check(item,q,target,true)!=='correct')problems.push('Rejected '+item.id)
+   }
+   const opts=pickOptions(item,baseItems)
+   if(opts.length!==4||new Set(opts).size!==4||!opts.includes(item.ko))problems.push('Choices '+item.id)
+ }
+ expect(problems.slice(0,12)).toEqual([])
+ expect(pool.filter(i=>i.level>=3).length).toBeGreaterThanOrEqual(30000)
+},30000)

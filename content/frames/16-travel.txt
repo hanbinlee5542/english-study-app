@@ -1,0 +1,29 @@
+@reservation
+travel-phrase|2|1|동사구|book {en}|{k} 예약하기|book은 여기서 예약하다는 뜻의 동사예요. 예약 대상을 바로 뒤에 붙여요.
+travel-need|3|1|현재 시제|I need {en}.|{k:이} 필요해요.|need 뒤에 여행 중 필요한 것을 바로 말할 수 있어요.
+travel-can|3|1|조동사|Can I book {en}?|{k:을} 예약할 수 있나요?|예약할 수 있는지 Can I로 물어봐요.||Can I reserve {en}?
+travel-ask|4|1|요청 표현|I'd like to book {en}.|{k:을} 예약하고 싶어요.|예약을 요청할 때 I'd like to를 쓰면 I want to보다 한결 부드러워요.||I would like to book {en}.;I'd like to reserve {en}.
+travel-reserve|4|1|과거 시제|We booked {en} yesterday.|어제 {k:을} 예약했어요.|yesterday가 어제라는 시점을 알려 주므로 과거형 booked를 써요.||We reserved {en} yesterday.
+travel-availability|4|2|부사|Is {en} still available?|{k:을} 아직 예약할 수 있나요?|still available은 아직 예약할 수 있는 자리가 있는지 확인할 때 쓰는 표현이에요.
+travel-support|5|2|요청 표현|Could you help me book {en}?|{k} 예약을 좀 도와주시겠어요?|help me 뒤에 동사원형 book을 붙이면 어떤 도움을 원하는지 구체적으로 말할 수 있어요.||Could you help me reserve {en}?
+travel-online|5|2|의문문|Where can I reserve {en} online?|{k:은} 온라인으로 어디에서 예약할 수 있나요?|where와 can I를 함께 써서 예약할 수 있는 곳을 물어요.||Where can I book {en} online?
+travel-advance|5|2|조동사|Should I book {en} in advance?|{k:은} 미리 예약하는 게 좋을까요?|Should I는 조언을 구할 때 써요. in advance는 미리라는 말이에요.
+travel-success|5|3|부정사|I finally managed to book {en}.|드디어 {k:을} 예약할 수 있었어요.|manage to는 어려움이 있었지만 결국 해냈다는 뉘앙스를 전해요.
+travel-forgot|6|2|시간 부사절|I forgot to book {en} before we left.|출발 전에 {k:을} 예약하는 걸 깜빡했어요.|forget to do는 할 일을 잊는다는 뜻이에요. before 뒤에서 출발 시점을 밝혀요.
+travel-how|6|3|간접의문문|Do you know how far in advance I should book {en}?|{k:은} 얼마나 일찍 예약해야 하는지 아세요?|how far in advance로 얼마나 미리 해야 하는지 물어요. 간접 질문이므로 I가 should 앞에 와요.
+travel-late|6|2|부정사|Do you think it's too late to book {en}?|지금 {k:을} 예약하기엔 너무 늦은 것 같나요?|too late to로 어떤 일을 하기에는 너무 늦었는지 물어요.
+travel-try|6|3|현재완료진행|I've been trying to book {en} since this morning.|오늘 아침부터 {k:을} 예약하려고 계속 시도하고 있어요.|have been trying으로 지금까지 이어진 시도를 말하고 since 뒤에 시작한 때를 붙여요.
+travel-resend|7|3|현재완료|I booked {en} through your website,~but I still haven't received~a confirmation email.|홈페이지에서 {k:을} 예약했는데 아직 확인 메일을 못 받았어요.|예약한 일은 과거형 booked로, 아직도 메일을 받지 못한 상태는 현재완료 haven't received로 나눠 말해요.|홈페이지에서 {k:을} 예약했다~하지만 여전히 받지 못했다~확인 이메일을
+travel-change|7|3|조건문|If I book {en} today,~can I change the date later~without paying an extra fee?|오늘 {k:을} 예약하면 추가 비용을 내지 않고 나중에 날짜를 바꿀 수 있나요?|without 다음에는 paying을 써서 추가 요금 없이 바꿀 수 있는지 묻고 있어요.|내가 오늘 {k:을} 예약하면~나중에 날짜를 바꿀 수 있나요~추가 비용을 내지 않고
+travel-concierge|7|3|부정사|The woman at the front desk~offered to book {en} for us~while we were checking in.|체크인하는 동안 프런트 직원이 저희 대신 {k:을} 예약해 주겠다고 했어요.|offer to는 해 주겠다고 먼저 나서는 말이에요. 제안하는 사람과 행동하는 사람이 같아요.|안내 데스크에서 일하던 분이~우리에게 {k:을} 예약해 주겠다고 했다~우리가 체크인하는 동안
+travel-problem|7|3|시간 부사절|Every time I try to book {en},~the page freezes~just before I can confirm the reservation.|{k:을} 예약하려고 할 때마다 예약을 확정하기 직전에 화면이 멈춰요.|Every time 뒤에 반복되는 상황을 붙여요. freeze는 화면이 더는 반응하지 않는다는 뜻으로도 쓰여요.|{k:을} 예약하려고 할 때마다~페이지가 멈춘다~내가 예약을 확정하기 직전에
+travel-book-early|7|4|과거완료|By the time I called back~to book {en},~the last available spot had already been taken.|{k:을} 예약하려고 다시 전화했더니 마지막 남은 자리까지 이미 예약이 끝났어요.|주절에서 had been taken을 써서 전화를 걸기 전에 이미 다른 사람이 예약했다는 점을 강조해요.|내가 다시 전화했을 무렵에는~{k:을} 예약하려고~마지막 남은 자리가 이미 차 있었다
+travel-split|8|4|접속사|I thought my sister had already booked {en},~and she assumed I had taken care of it,~so neither of us realized~that we still needed a reservation.|저는 언니가 이미 {k:을} 예약한 줄 알았고 언니는 제가 한 줄 알아서 둘 다 아직 예약해야 한다는 걸 몰랐어요.|한 사람씩 서로 다르게 생각한 내용을 and로 잇고 그 결과를 so 뒤에 말해요. neither of us는 우리 둘 다 아니라는 뜻이에요.|나는 언니가 이미 {k:을} 예약했다고 생각했다~언니는 내가 처리했다고 생각했다~그래서 우리 둘 다 알아차리지 못했다~아직 예약이 필요하다는 것을
+travel-confirm|8|4|간접의문문|Before I enter my payment details,~could you tell me whether I can book {en} now~and pay when I arrive,~or whether I need to pay in full today?|결제 정보를 입력하기 전에 {k:을} 지금 예약하고 도착해서 결제해도 되는지, 오늘 전액을 내야 하는지 알려 주시겠어요?|두 가지 선택지를 whether와 or whether로 연결했어요. pay in full은 금액 전부를 지불한다는 뜻이에요.|결제 정보를 입력하기 전에~지금 {k:을} 예약해도 되는지 알려 주시겠어요~도착했을 때 결제하고~아니면 오늘 전액을 지불해야 하는지
+travel-storm|8|4|조건문|If the storm forces us to change our travel plans~after we've booked {en},~would it be possible to move the reservation~to another day that same week?|{k:을} 예약한 뒤 폭풍 때문에 여행 일정을 바꿔야 한다면 같은 주의 다른 날로 예약을 옮길 수 있을까요?|force someone to do는 원하지 않아도 어떤 일을 해야 하는 상황을 나타내요. would it be possible로 변경이 가능한지 정중하게 물어요.|폭풍 때문에 우리가 여행 계획을 바꾸게 된다면~{k:을} 예약한 뒤에~예약을 옮길 수 있을까요~같은 주의 다른 날로
+travel-desk|8|5|관계절|The agent who helped me book {en}~sent me a detailed email explaining~which parts of the reservation could be changed~and which would incur an additional charge.|{k} 예약을 도와준 직원이 어떤 부분은 변경할 수 있고 어떤 부분은 추가 요금이 생기는지 이메일로 자세히 알려 줬어요.|who절이 담당자를 설명하고 explaining 이하가 이메일 내용을 설명해요. incur a charge는 비용이 발생한다는 뜻이에요.|내 {k} 예약을 도와준 직원이~내게 상세한 설명을 이메일로 보냈다~예약에서 어떤 부분을 변경할 수 있는지~어떤 부분에 추가 비용이 붙는지
+@stay
+stay-two|5|2|전치사|How much would two nights in {en} cost?|{k}에서 이틀 밤 묵으면 얼마인가요?|would와 cost 사이에 주어인 two nights in과 객실 이름을 넣어 요금을 물어요.
+stay-arrive|6|2|접속사|I booked {en}, but I'll be arriving after midnight.|{k:을} 예약했는데 자정이 지나 도착할 예정이에요.|I'll be arriving은 정해진 도착 계획을 부드럽게 전하는 표현이에요.
+stay-check|7|3|과거 시제|When we arrived at the hotel,~we asked for {en}~as far from the elevator as possible.|호텔에 도착해서 엘리베이터에서 최대한 멀리 떨어진 {k:을} 요청했어요.|as far from A as possible은 A에서 가능한 한 멀리라는 뜻이에요.|호텔에 도착했을 때~우리는 {k:을} 요청했다~엘리베이터에서 최대한 멀리
+stay-swap|8|4|양보절|Although we had requested {en}~when we made the reservation,~the hotel couldn't guarantee it~until the morning of our arrival.|예약할 때 {k:을} 요청했지만 호텔에서는 저희가 도착하는 날 아침이 돼야 확답을 줄 수 있다고 했어요.|couldn't와 until을 함께 써서 어느 시점이 되어서야 가능했음을 말해요. it은 요청한 객실을 가리켜요.|비록 우리는 {k:을} 요청했지만~예약을 했을 때~호텔은 그걸 보장할 수 없었다~우리가 도착하는 날 아침까지

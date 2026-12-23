@@ -1,0 +1,82 @@
+@건강|noun|body-area
+body-head|0|my head|머리
+body-back|0|my back|등
+body-leg|0|my leg|다리
+body-arm|0|my arm|팔
+body-hand|0|my hand|손
+body-finger|0|my finger|손가락
+body-foot|0|my foot|발
+body-ear|0|my ear|귀
+body-throat|1|my throat|목 안쪽
+body-stomach|1|my stomach|배
+body-shoulder|1|my shoulder|어깨
+body-neck|1|my neck|목
+body-knee|1|my knee|무릎
+body-elbow|2|my elbow|팔꿈치
+body-ankle|2|my ankle|발목
+body-heel|2|my heel|발뒤꿈치
+body-thumb|2|my thumb|엄지손가락
+body-wrist|2|my wrist|손목
+body-calf|3|my calf|종아리
+body-jaw|2|my jaw|턱
+body-toe|1|my big toe|엄지발가락
+body-hip|3|my hip|고관절
+body-shin|3|my shin|정강이
+body-thigh|2|my thigh|허벅지
+body-lower|3|my lower back|허리
+body-blade|4|my shoulder blade|날개뼈
+body-rib|3|my rib cage|흉곽|body-night
+@건강|noun|symptom
+symptom-headache|1|a headache|두통
+symptom-cold|1|a cold|감기 증상|symptom-time,symptom-journal,symptom-record
+symptom-cough|1|a cough|기침
+symptom-fever|1|a fever|열
+symptom-ear|2|an earache|귀 통증
+symptom-tooth|2|a toothache|치통
+symptom-mouth|2|a sore throat|목 통증
+symptom-stomach|2|a stomachache|복통
+symptom-nose|2|a stuffy nose|코막힘|symptom-work
+symptom-runny|2|a runny nose|콧물|symptom-work
+symptom-bruises|3|a bruise on my arm|팔에 든 멍|symptom-work,symptom-record
+symptom-blister|3|a blister on my foot|발에 생긴 물집|symptom-work,symptom-report,symptom-record
+symptom-red|3|a rash on my hand|손에 난 발진|symptom-work
+symptom-neck|2|a stiff neck|목이 뻣뻣한 증상
+symptom-cramp|3|a cramp in my leg|다리 경련
+symptom-chill|3|a slight chill|가벼운 오한
+symptom-heartburn|3|heartburn|속 쓰림
+symptom-back|2|back pain|요통
+symptom-fatigue|3|a dry cough|마른기침
+symptom-voice|3|a hoarse voice|목이 쉰 증상
+symptom-dizzy|3|dizziness|어지럼증|symptom-report
+symptom-ring|4|a ringing in my ears|귀에서 울리는 소리|symptom-work
+@건강|verb|habit
+habit-water|1|drink more water|물을 더 마시다|habit-difficult
+habit-fruit|1|eat more fruit|과일을 더 먹다|habit-difficult
+habit-breakfast|1|eat breakfast at home|집에서 아침을 먹다
+habit-early|1|go to bed early|일찍 잠자리에 들다
+habit-sleep|1|get enough sleep|잠을 충분히 자다|habit-progress,habit-phone
+habit-cook|1|cook at home|집에서 요리하다
+habit-slow|1|eat more slowly|더 천천히 먹다|habit-plan,habit-progress,habit-phone,habit-change
+habit-stairs|1|take the stairs|계단을 이용하다|habit-difficult,habit-plan,habit-phone,habit-change
+habit-rest|1|take short breaks|짧게 쉬다
+habit-bike|2|bike to work|자전거로 출근하다
+habit-fresh|1|get some fresh air|바깥 공기를 쐬다
+habit-sugar|2|cut back on sugar|설탕 섭취를 줄이다|habit-difficult,habit-progress,habit-phone
+habit-journal|2|keep a food diary|식사 일기를 쓰다
+habit-screen|2|limit screen time|화면을 보는 시간을 제한하다|habit-difficult,habit-progress
+habit-plan|2|plan my meals|식단을 미리 짜다|habit-goal
+habit-wind|3|unwind before bed|잠들기 전에 긴장을 풀다
+habit-tea|1|drink tea instead of coffee|커피 대신 차를 마시다|habit-difficult
+habit-park|1|walk in the park|공원에서 걷다
+habit-noon|1|pack my lunch|점심 도시락을 싸다
+habit-out|1|spend more time outside|야외에서 더 많은 시간을 보내다
+habit-phone|2|put my phone away at night|밤에 휴대폰을 치워 두다|habit-difficult
+habit-stretch|2|stretch before work|일하기 전에 스트레칭을 하다
+habit-routine|3|stick to a sleep schedule|일정한 수면 시간을 지키다|habit-difficult
+habit-late|2|avoid late-night snacks|야식을 피하다|habit-difficult,habit-progress
+habit-run|2|run before breakfast|아침 식사 전에 달리다
+habit-teeth|2|floss before bed|자기 전에 치실을 쓰다|habit-change
+habit-lights|2|turn off the lights early|일찍 불을 끄다|habit-difficult,habit-plan,habit-change
+habit-cardio|3|track my workouts|운동 기록을 남기다
+habit-calm|2|take time to relax|쉴 시간을 내다|habit-difficult
+habit-walk|2|get off the bus one stop early|버스에서 한 정거장 일찍 내리다|habit-difficult,habit-plan

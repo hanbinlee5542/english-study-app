@@ -1,0 +1,60 @@
+@여행|noun|reservation,stay
+book-room|1|a room for two|2인실|travel-concierge
+book-single|1|a single room|1인실|travel-concierge
+book-double|2|a room with a double bed|더블 침대가 있는 방|travel-concierge
+book-twin|2|a room with two beds|침대 두 개가 있는 방|travel-concierge
+book-view|1|a room with a view|전망 좋은 방|travel-concierge
+book-river|2|a room overlooking the river|강이 내려다보이는 방|travel-concierge
+book-balcony|2|a room with a balcony|발코니가 있는 방|travel-concierge
+book-suite|2|a family suite|가족용 스위트룸|travel-concierge
+book-quiet|1|a quiet room|조용한 방|travel-concierge
+book-floor|2|a room on the first floor|1층에 있는 방|travel-concierge
+book-top|2|a room on the top floor|꼭대기 층에 있는 방|travel-concierge
+book-access|3|a wheelchair-accessible room|휠체어로 이용할 수 있는 방|travel-concierge
+book-kitchen|3|a room with a kitchenette|간이 주방이 있는 방|travel-concierge
+book-bath|2|a room with a private bathroom|개인 욕실이 있는 방|travel-concierge
+book-lake|2|a cabin by the lake|호숫가 오두막|stay-check,stay-swap,travel-concierge,travel-book-early
+book-beach|2|a cottage near the beach|해변 근처의 작은 별장|stay-check,stay-swap,travel-concierge,travel-book-early
+book-family|2|a house for six|여섯 명이 지낼 집|stay-check,stay-swap,travel-concierge,travel-book-early
+book-apartment|2|a furnished apartment|가구가 갖춰진 아파트|stay-check,stay-swap,travel-concierge,travel-book-early
+book-pets|3|a pet-friendly room|반려동물과 묵을 수 있는 방|travel-concierge
+book-hostel|2|a bed in a hostel|호스텔 침대 한 자리|stay-check,stay-swap,travel-concierge,stay-two
+book-site|2|a campsite|캠핑장 자리|stay-check,stay-swap,travel-concierge,stay-two
+book-villa|2|a villa with a pool|수영장이 있는 별장|stay-check,stay-swap,travel-concierge,travel-book-early
+@여행|noun|reservation,ride
+book-airport|2|a ride to the airport|공항까지 가는 차량
+book-taxi|1|a taxi to the hotel|호텔까지 가는 택시|travel-desk
+book-shuttle|2|a seat on the airport shuttle|공항 셔틀 좌석|travel-confirm
+book-bus|2|a bus ticket to Boston|보스턴행 버스표|travel-confirm
+book-train|2|a train ticket to Chicago|시카고행 기차표|travel-confirm
+book-ferry|2|a ferry ticket to the island|섬으로 가는 여객선 표|travel-confirm
+book-flight|2|a flight to New York|뉴욕행 항공편|travel-confirm
+book-nonstop|3|a nonstop flight to Seattle|시애틀행 직항 항공편|travel-confirm
+book-car|1|a rental car|렌터카
+book-van|2|a van for eight people|여덟 명이 탈 승합차
+book-bike|1|a rental bike|대여용 자전거|travel-desk
+book-transfer|3|a private airport transfer|공항 전용 차량 서비스
+book-sleeper|3|a sleeper compartment|열차 침대칸|travel-confirm
+book-aisle|2|an aisle seat|통로 쪽 좌석|travel-concierge,travel-change,travel-storm,travel-confirm,travel-desk,travel-split
+book-window|1|a window seat|창가 좌석|travel-concierge,travel-change,travel-storm,travel-confirm,travel-desk,travel-split
+@여행|noun|reservation,excursion
+book-walk|2|a walking tour|도보 투어
+book-harbor|2|a harbor cruise|항구 유람선 관광
+book-boat|2|a boat tour|보트 투어
+book-castle|2|a guided tour of the castle|가이드와 함께하는 성 투어
+book-city|2|a city tour|시내 관광
+book-evening|2|a sunset cruise|일몰 유람선 관광
+book-food|2|a food tour|맛집 투어
+book-mountain|2|a guided hike|가이드와 함께하는 산행
+book-market|2|a tour of the local market|현지 시장 투어
+book-bike-trip|2|a bike tour|자전거 투어
+book-whale|3|a whale-watching trip|고래 관찰 여행
+book-photo|3|a photography workshop|사진 촬영 강좌
+book-surfer|2|a surfing lesson|서핑 강습
+book-ski|2|a private ski lesson|개인 스키 강습
+book-paddling|3|a kayaking trip|카약 여행
+book-baking|2|a cooking class|요리 강좌
+book-lunch|1|a table for four|네 명이 앉을 자리|travel-confirm,travel-desk
+book-show|2|a ticket to the evening show|저녁 공연 표|travel-confirm
+book-event|2|a museum visit|박물관 관람
+book-bathhouse|2|a spa appointment|스파 이용 시간

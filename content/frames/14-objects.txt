@@ -1,0 +1,34 @@
+@possession
+object-mine|2|0|명사구|{en}|{k}|my를 명사 앞에 두면 내 물건임을 나타내요.
+object-point|3|0|be동사|This is {en}.|이건 {k:이에요}.|가까이에 있는 물건 하나를 가리킬 때 This is로 시작해요.
+object-where|3|0|의문문|Where is {en}?|{k:이} 어디에 있어요?|Where is로 하나의 물건이 어디에 있는지 물어봐요.||Where's {en}?
+object-lost|3|1|과거 시제|I lost {en}.|{k:을} 잃어버렸어요.|lose의 과거형은 lost예요. 무엇을 잃어버렸는지 뒤에 붙여요.
+object-lend|3|0|명령문|Take {en}.|{k:을} 가져가세요.|누군가에게 물건을 가져가라고 할 때 동사원형 take로 시작해요.
+object-here|3|1|부사|{en} is here.|{k:이} 여기 있어요.|here는 여기에라는 뜻이라 앞에 in이나 at을 붙이지 않아요.||Here's {en}.
+object-home|4|1|과거 시제|I left {en} at home.|{k:을} 집에 두고 왔어요.|leave의 과거형 left 다음에 물건을 쓰고 그 뒤에 두고 온 곳을 말해요.
+object-see|4|1|현재완료|Have you seen {en}?|혹시 {k} 봤어요?|물건을 찾을 때 지금까지 본 적이 있는지 현재완료로 물어요.
+object-find|4|1|조동사|I can't find {en}.|{k:을} 못 찾겠어요.|can't는 cannot을 줄인 말이에요. 뒤에는 동사원형 find를 써요.||I cannot find {en}.
+object-yours|4|0|be동사|That isn't {en}.|저건 {k:이} 아니에요.|멀리 있는 물건을 that으로 가리키고 isn't를 써서 부정해요.||That's not {en}.;That is not {en}.
+object-looking|4|1|현재진행형|I'm looking for {en}.|{k:을} 찾고 있어요.|look for는 찾고 있다는 뜻이고 find는 찾는 데 성공했다는 뜻이에요.||I am looking for {en}.
+object-ask|5|2|요청 표현|Could you hold {en} for a second?|{k:을} 잠깐 들어 주실래요?|for a second는 아주 짧은 동안을 뜻해요. Could you와 함께 가벼운 부탁을 해요.||Could you hold {en} for a moment?
+object-table|5|1|전치사|I put {en} on the table earlier.|아까 {k:을} 탁자 위에 뒀어요.|put의 과거형도 put이에요. on the table로 놓은 곳을 나타내요.
+object-help|5|1|요청 표현|Can you help me find {en}?|{k:을} 찾는 것 좀 도와줄래요?|help 뒤에 도움받는 사람 me와 동사원형 find를 이어 써요.||Can you help me look for {en}?;Could you help me find {en}?
+object-by|5|1|전치사|I found {en} by the door this morning.|오늘 아침에 문 옆에서 {k:을} 찾았어요.|여기서 by는 가까운 위치를 뜻해요. found는 find의 과거형이에요.
+object-back|5|2|구동사|I went back to get {en}.|{k:을} 가지러 되돌아갔어요.|went back은 되돌아갔다는 말이고 to get은 그 목적을 알려 줘요.
+object-where-do|6|2|간접의문문|Do you remember where I put {en}?|제가 {k:을} 어디에 뒀는지 기억나요?|문장 안의 where 다음에는 주어 I와 동사 put이 순서대로 와요.
+object-call|6|2|조건문|If you find {en}, please call me.|{k:을} 찾으면 전화해 주세요.|조건을 앞에 두고 상대방에게 바라는 행동을 뒤에 넣어요.||Please call me if you find {en}.
+object-run|6|2|이유 부사절|I was late because I couldn't find {en}.|{k:을} 못 찾아서 늦었어요.|couldn't find로 과거에 찾지 못했다는 점을 밝혀요.||I was late because I could not find {en}.
+object-return|6|2|관계절|You're the one who found {en}, right?|{k:을} 찾아 주신 분이 맞죠?|the one은 그 사람이라는 뜻이에요. who 뒤에서 어떤 사람인지 구체적으로 말해요.
+object-call-help|7|3|시간 부사절|Just as I was about to leave,~I realized~I didn't have {en} with me.|막 나가려던 참에 {k:을} 안 챙겼다는 걸 깨달았어요.|be about to는 막 무언가를 하려는 순간이에요. just as로 두 일이 거의 동시에 일어났다고 말해요.|막 떠나려는 순간에~나는 깨달았다~{k:을} 지니고 있지 않다는 것을
+object-distract|7|3|과거진행형|I must have left {en} on the counter~while I was paying for lunch~and talking to the cashier.|점심값을 내면서 계산원과 이야기하다가 {k:을} 계산대에 두고 온 게 틀림없어요.|must have left는 과거에 두고 온 것이 거의 확실하다는 추측이에요. while 아래에서 두 동작이 was를 공유해요.|{k:을} 계산대에 두고 왔음이 틀림없다~점심값을 내고 있는 동안~그리고 계산원과 이야기하면서
+object-found|7|3|과거완료|After searching the whole place for {en},~I finally found it~right where I had left it.|{k:을} 찾느라 온 곳을 뒤진 끝에 제가 두었던 바로 그 자리에서 찾았어요.|right는 여기서 정확히라는 뜻이에요. had left는 찾은 때보다 앞서 물건을 놓아둔 일이에요.|{k:을} 찾으려고 온 곳을 뒤진 뒤~나는 마침내 그것을 발견했다~내가 두었던 바로 그곳에서
+object-assist|7|3|조건문|If anyone asks about {en},~could you tell them~that I'll be back to pick it up tomorrow?|누가 {k}에 대해 물어보면 제가 내일 찾으러 온다고 전해 주실 수 있을까요?|앞의 anyone을 뒤에서 them으로 받아요. pick it up은 맡긴 물건을 찾아간다는 뜻이에요.|누가 {k}에 대해 물어보면~그 사람에게 말해 주실래요~내일 내가 그것을 가지러 다시 온다고
+object-seat|8|4|도치|Not until the bus had pulled away~did I realize that I'd left {en}~on the seat next to me~and had no way to get it back that night.|버스가 떠나고 나서야 옆자리에 {k:을} 두고 내려서 그날 밤에는 되찾을 길이 없다는 걸 깨달았어요.|Not until로 시점을 먼저 강조하면 주절에서 did가 I 앞으로 나와요. pull away는 차가 출발한다는 뜻이에요.|버스가 떠난 후에야~나는 {k:을} 두고 온 걸 깨달았다~내 옆자리에~그리고 그날 밤에는 되찾을 방법이 없다는 것을
+object-found-desk|8|4|간접화법|The woman at the front desk said~that someone had turned in {en}~just a few minutes after I called~to ask whether anyone had seen it.|안내 데스크 직원은 제가 {k:을} 본 사람이 있는지 전화로 묻고 몇 분 만에 누군가 그걸 맡기고 갔다고 했어요.|turn in은 여기서 주운 물건을 맡긴다는 뜻이에요. 다른 사람의 말을 전하는 said 뒤에서 had turned in으로 먼저 일어난 일을 말해요.|안내 데스크 여성이 말했다~누군가 {k:을} 맡겼다고~내가 전화한 지 단 몇 분 뒤에~본 사람이 있는지 묻기 위해
+object-worry|8|4|가정법|If you hadn't reminded me to check the back seat~before we got out of the taxi,~I would probably have left {en} there~without even noticing.|택시에서 내리기 전에 뒷좌석을 확인하라고 알려 주지 않았다면 {k:을} 두고 내린 줄도 몰랐을 거예요.|remind someone to do는 잊지 않도록 알려 준다는 말이에요. without even noticing은 알아차리지도 못한 채라는 뜻이에요.|당신이 뒷좌석을 확인하라고 일러 주지 않았다면~우리가 택시에서 내리기 전에~아마 {k:을} 거기에 두고 왔을 것이다~알아차리지도 못한 채
+@travel-object
+object-check|5|2|요청 표현|Do I need to show {en} here?|여기서 {k:을} 보여 드려야 하나요?|Do I need to는 어떤 행동이 필요한지 물어보는 표현이에요.
+object-disappeared|7|3|시간 부사절|I had {en} with me~when I went through security,~but now I can't find it anywhere.|보안 검색대를 지날 때까지는 {k:을} 갖고 있었는데 지금은 아무리 찾아도 없어요.|have something with me는 물건을 지니고 있다는 뜻이에요. 부정문에서 anywhere는 어디에도라는 뜻이에요.|나는 {k:을} 지니고 있었다~보안 검색대를 통과할 때~하지만 지금은 어디에서도 찾을 수 없다
+@school-object
+object-class|5|2|명령문|Please put {en} back on my desk.|{k:을} 제 책상 위에 다시 놓아 주세요.|put something back은 물건을 원래 자리에 돌려놓는다는 뜻이에요.
+object-talk|7|3|간접의문문|Could you ask the teacher~whether I left {en} in the classroom~after our last class yesterday?|어제 마지막 수업이 끝나고 제가 교실에 {k:을} 두고 갔는지 선생님께 여쭤봐 줄래요?|ask 뒤에 질문받을 사람과 질문할 내용을 순서대로 붙여요. whether는 그런지 아닌지라는 말이에요.|선생님께 물어봐 줄래요~제가 교실에 {k:을} 두고 갔는지~어제 마지막 수업 뒤에

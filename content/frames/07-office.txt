@@ -1,0 +1,27 @@
+@office
+office-who|4|1|의문문|Who will {en}?|누가 {을} 건가요?|누가 맡을지 물을 때 who 뒤에 will과 동사원형을 붙여요.||Who's going to {en}?
+office-by|5|2|전치사|Can you {en} by noon?|정오까지 {을} 수 있어요?|by noon은 늦어도 정오까지는 마친다는 뜻이에요.||Could you {en} by noon?
+office-volunteer|5|2|제안|I'll {en} if that helps.|도움이 된다면 제가 {을}게요.|제안 끝에 if that helps를 붙이면 조심스럽게 도움을 건넬 수 있어요.
+office-anyone|5|2|현재완료|Has anyone {pp} yet?|혹시 벌써 {은} 분 있나요?|anyone은 단수로 받아요. 지금까지 끝낸 일이 있는지 Has anyone으로 물어봐요.
+office-favor|6|3|요청 표현|Could you {en} while I'm out of the office?|제가 자리를 비운 동안 {어} 주실 수 있을까요?|out of the office는 사무실에 없는 상태예요. while 뒤에 그 기간을 말해요.
+office-cover|6|3|조건문|If you're too busy to {en}, I can do it.|너무 바빠서 {을} 수 없다면 제가 할 수 있어요.|too busy to 다음에는 바빠서 하기 힘든 행동을 넣어요.
+office-person|6|3|부정사|Is it my responsibility to {en} this week?|이번 주에는 제가 {는} 일을 맡는 건가요?|it으로 문장을 시작하고 실제로 책임질 일은 to 뒤에서 설명해요.
+office-cal|6|3|시간 부사절|I'll {en} as soon as I get back to my desk.|자리로 돌아가는 대로 {을}게요.|약속할 때는 I'll을 쓰고 as soon as 뒤에는 현재형 get을 써요.
+office-free|7|3|요청 표현|When you have a moment,~could you {en}~and let me know once it's done?|시간 되실 때 {v}고 다 되면 제게 알려 주시겠어요?|when you have a moment는 상대에게 여유가 있을 때 해 달라는 표현이에요.|잠깐 시간 나실 때~{어} 주시겠어요~그리고 다 되면 알려 주시겠어요
+office-switch|7|3|조건문|If you can take care of the calls this morning,~I'll have enough time~to {en} before lunch.|오늘 아침에 전화 응대를 맡아 주시면 제가 점심 전에 {을} 시간이 충분히 생길 거예요.|take care of는 여기서 업무를 맡아 처리한다는 뜻이에요.|오늘 오전에 전화 응대를 맡아 주실 수 있다면~저는 시간이 충분히 날 거예요~점심 전에 {을}
+office-end|7|4|간접의문문|Please let me know by the end of the day~whether you'll be able to {en}~before the team comes in tomorrow.|내일 팀원들이 출근하기 전에 {을} 수 있을지 오늘 퇴근 전까지 알려 주세요.|by the end of the day는 답변이 필요한 기한이고 before는 실제 작업의 기한을 나타내요.|오늘 일과가 끝날 때까지 알려 주세요~{을} 수 있을지~내일 팀원들이 출근하기 전에
+office-got|7|4|과거진행형|I was planning to {en} this afternoon,~but a client called~and I had to put it off until tomorrow.|오늘 오후에 {려고} 했는데 고객에게 전화가 와서 내일로 미뤄야 했어요.|put off는 일정을 미룬다는 뜻이에요. 대명사를 쓸 때는 put it off 순서예요.|오늘 오후에 {려고} 했다~그런데 고객에게 전화가 왔다~그래서 내일로 미뤄야 했다
+office-shift|8|4|가정법|If I'd known you were short on time,~I would have offered to {en}~so you could focus on getting ready~for this afternoon's meeting.|시간이 부족하신 줄 알았더라면 오늘 오후 회의 준비에 집중하실 수 있게 제가 {v}겠다고 먼저 말씀드렸을 거예요.|be short on time은 시간이 부족하다는 뜻이에요. offer to는 어떤 일을 먼저 맡겠다고 하는 표현이에요.|시간이 부족한 줄 알았더라면~내가 {v}겠다고 제안했을 것이다~준비하는 데 집중할 수 있도록~오늘 오후 회의를 위해
+office-confusion|8|5|명사절|The reason no one had thought to {en}~was that each of us had assumed~someone else on the team~had already taken care of it.|아무도 {을} 생각을 못 했던 건 팀원 모두가 다른 누군가 벌써 처리했을 거라고 생각했기 때문이에요.|The reason과 was 사이에는 설명할 상황이, that 뒤에는 그 원인이 와요.|아무도 {을} 생각을 못 한 이유는~우리 각자가 짐작했기 때문이었다~팀의 다른 누군가가~이미 처리했다고
+@writing,analysis
+office-promise|8|5|조건문|Provided that I can get someone to cover for me~during tomorrow's training session,~I should be able to {en}~without asking for an extension.|내일 교육 시간에 제 일을 대신해 줄 사람을 구할 수 있다면 기한 연장을 요청하지 않고도 {을} 수 있을 것 같아요.|provided that은 조건이 충족될 경우를 뜻해요. cover for someone은 그 사람의 업무를 대신 맡는다는 말이에요.|대신할 사람을 구할 수 있다면~내일 교육 시간에~나는 {을} 수 있을 것 같다~기한 연장을 요청하지 않고도
+@office
+office-action|8|5|도치|Not until the meeting was nearly over~did anyone think to ask~who was actually going to {en}~and how much time they would need.|회의가 거의 끝날 때가 돼서야 누군가 실제로 누가 {을} 건지, 시간이 얼마나 필요한지 물을 생각을 했어요.|부정 표현 Not until이 문장 맨 앞으로 가면 주절에서는 did가 주어 앞에 나와요.|회의가 거의 끝나서야~누군가 물을 생각을 했다~실제로 누가 {을} 예정인지~그리고 그 사람에게 시간이 얼마나 필요할지
+@writing,analysis
+office-deadline|7|4|간접화법|Our manager asked whether we could {en} by Thursday~instead of Friday,~as we had originally agreed.|팀장님이 원래 합의한 금요일 대신 목요일까지 {을} 수 있는지 물어보셨어요.|원래의 합의가 질문보다 앞서 있었기 때문에 had agreed를 써요.|팀장님이 목요일까지 {을} 수 있느냐고 물으셨다~금요일 대신~원래 합의했던
+@project
+office-condition|8|5|수동태|We've been asked to {en}~before the next round of discussions,~but we haven't been told~which version of the plan to work from.|다음 논의 전에 {어} 달라는 요청을 받았지만 어느 버전의 계획을 기준으로 삼아야 하는지는 듣지 못했어요.|have been asked와 haven't been told를 나란히 두어 전달된 내용과 빠진 내용을 대조해요.|우리는 {어} 달라는 요청을 받았다~다음 논의가 시작되기 전에~하지만 듣지 못했다~어느 버전의 계획을 기준으로 일할지
+@writing,analysis
+office-divide|8|5|관계절|The colleague who normally helps me {en}~is away on leave this week,~so I've asked someone from another team~to go over the process with me.|평소에 제가 {는} 걸 도와주는 동료가 이번 주 휴가라 다른 팀 분에게 절차를 같이 살펴봐 달라고 부탁했어요.|who normally helps me부터가 동료를 설명하는 부분이에요. go over는 차근차근 검토하다는 뜻이에요.|평소에 내가 {는} 걸 돕는 동료가~이번 주에 휴가 중이다~그래서 다른 팀 사람에게 부탁했다~나와 함께 절차를 검토해 달라고
+@project
+office-accountability|8|6|가정법|Were the deadline to be brought forward again,~we would have little choice but to {en}~on the basis of the information currently available,~incomplete though it may be.|마감일이 다시 앞당겨진다면 정보가 불완전하더라도 지금 확보한 내용을 바탕으로 {을} 수밖에 없을 거예요.|Were the deadline to는 만약 마감일이 그렇게 된다면이라는 격식 있는 가정이에요. little choice but to는 달리 선택의 여지가 거의 없다는 뜻이에요.|마감일이 또 앞당겨진다면~우리는 {을} 수밖에 없을 것이다~지금 확보한 정보를 바탕으로~그 정보가 불완전할지라도

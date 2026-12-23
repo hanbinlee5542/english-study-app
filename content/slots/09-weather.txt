@@ -1,0 +1,33 @@
+@자연|adj|weather,heat
+weather-hot|1|hot|덥다~더워~더운~더웠~더우면~더울
+weather-warm|1|warm|따뜻하다~따뜻해~따뜻한~따뜻했~따뜻하면~따뜻할|day-beach
+weather-sunny|1|sunny|화창하다~화창해~화창한~화창했~화창하면~화창할|day-beach
+weather-humid|2|humid|습하다~습해~습한~습했~습하면~습할
+weather-muggy|3|muggy|후텁지근하다~후텁지근해~후텁지근한~후텁지근했~후텁지근하면~후텁지근할
+weather-bright|2|bright and sunny|햇살이 눈부시다~햇살이 눈부셔~햇살이 눈부신~햇살이 눈부셨~햇살이 눈부시면~햇살이 눈부실|day-beach
+weather-sweltering|4|sweltering|푹푹 찌다~푹푹 쪄~푹푹 찌는~푹푹 쪘~푹푹 찌면~푹푹 찔
+weather-dry|2|hot and dry|덥고 건조하다~덥고 건조해~덥고 건조한~덥고 건조했~덥고 건조하면~덥고 건조할
+@자연|adj|weather,cold
+weather-cold|1|cold|춥다~추워~추운~추웠~추우면~추울
+weather-cool|1|cool|선선하다~선선해~선선한~선선했~선선하면~선선할|day-beach
+weather-freezing|2|freezing|몹시 춥다~몹시 추워~몹시 추운~몹시 추웠~몹시 추우면~몹시 추울
+weather-chilly|2|chilly|쌀쌀하다~쌀쌀해~쌀쌀한~쌀쌀했~쌀쌀하면~쌀쌀할
+weather-snowy|1|snowy|눈이 오다~눈이 와~눈이 오는~눈이 왔~눈이 오면~눈이 올
+weather-cold-wind|2|cold and windy|춥고 바람이 불다~춥고 바람이 불어~춥고 바람이 부는~춥고 바람이 불었~춥고 바람이 불면~춥고 바람이 불
+weather-frost|3|frosty|서리가 내리다~서리가 내려~서리가 내리는~서리가 내렸~서리가 내리면~서리가 내릴
+weather-drizzly|3|cold and damp|춥고 축축하다~춥고 축축해~춥고 축축한~춥고 축축했~춥고 축축하면~춥고 축축할
+@자연|adj|weather
+weather-clear|1|clear|맑다~맑아~맑은~맑았~맑으면~맑을|day-beach
+weather-mild|2|mild|포근하다~포근해~포근한~포근했~포근하면~포근할|day-beach
+weather-breeze|2|breezy|산들바람이 불다~산들바람이 불어~산들바람이 부는~산들바람이 불었~산들바람이 불면~산들바람이 불|day-beach
+weather-cloudy|1|cloudy|흐리다~흐려~흐린~흐렸~흐리면~흐릴
+weather-fog|2|foggy|안개가 끼다~안개가 껴~안개가 낀~안개가 꼈~안개가 끼면~안개가 낄
+weather-wind|1|windy|바람이 불다~바람이 불어~바람이 부는~바람이 불었~바람이 불면~바람이 불
+weather-storm|2|stormy|폭풍이 불다~폭풍이 불어~폭풍이 부는~폭풍이 불었~폭풍이 불면~폭풍이 불|day-beach
+weather-rain|1|rainy|비가 오다~비가 와~비가 오는~비가 왔~비가 오면~비가 올
+weather-dust|3|dusty|먼지가 많다~먼지가 많아~먼지가 많은~먼지가 많았~먼지가 많으면~먼지가 많을
+weather-haze|3|hazy|연무가 끼다~연무가 껴~연무가 낀~연무가 꼈~연무가 끼면~연무가 낄
+weather-gloom|2|gray and gloomy|흐리고 우중충하다~흐리고 우중충해~흐리고 우중충한~흐리고 우중충했~흐리고 우중충하면~흐리고 우중충할
+weather-clear-cool|2|cool and clear|선선하고 맑다~선선하고 맑아~선선하고 맑은~선선하고 맑았~선선하고 맑으면~선선하고 맑을|day-beach
+weather-unsettled|4|unsettled|날씨가 변덕스럽다~날씨가 변덕스러워~날씨가 변덕스러운~날씨가 변덕스러웠~날씨가 변덕스러우면~날씨가 변덕스러울
+weather-overcast|3|overcast|구름이 잔뜩 끼다~구름이 잔뜩 껴~구름이 잔뜩 낀~구름이 잔뜩 꼈~구름이 잔뜩 끼면~구름이 잔뜩 낄

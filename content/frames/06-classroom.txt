@@ -1,0 +1,22 @@
+@study
+class-together|4|1|제안|Shall we {en} together?|우리 같이 {을}까요?|함께 할 일을 부드럽게 제안할 때 Shall we를 쓸 수 있어요.||Do you want to {en} together?
+class-cant|5|2|부정사|I need more time to {en}.|{려면} 시간이 더 필요해요.|more time 뒤에 to부정사를 붙여 어떤 일에 시간이 필요한지 알려 줘요.
+class-help|5|2|의문문|Who can help me {en}?|제가 {는} 걸 누가 도와줄 수 있어요?|질문에서 who가 주어 역할을 해요. help 다음에는 사람과 동사원형을 이어 써요.
+class-pairs|5|2|전치사|Let's {en} in pairs.|둘씩 짝을 지어 {어}요.|in pairs는 두 명씩 한 조를 이루어 활동한다는 뜻이에요.
+class-teach|6|3|간접화법|Our teacher told us to {en} before class.|선생님이 수업 전에 {라고} 하셨어요.|tell 다음에 말을 듣는 사람과 to부정사를 붙이면 지시를 전달할 수 있어요.
+class-ten|6|2|부정사|We have ten minutes to {en} before the bell rings.|종이 울리기 전까지 {을} 시간이 10분 있어요.|시간을 먼저 말하고 to부정사로 그 안에 해야 하는 일을 덧붙여요.
+class-rubric|6|3|의문문|Does it matter how we {en}?|어떤 방법으로 {는}지가 중요한가요?|Does it matter는 어떤 점이 중요한지, 결과에 영향을 주는지 물어보는 표현이에요.
+class-study|7|3|제안|Why don't we get together after school~and {en}~while everything is still fresh in our minds?|배운 내용이 아직 생생할 때 방과 후에 모여서 {는} 게 어때?|fresh in our minds는 방금 경험한 일이 아직 생생하게 기억난다는 뜻이에요.|우리 방과 후에 모이는 게 어때~그리고 {는} 건~모든 것이 아직 기억에 생생할 때
+class-assign|7|3|간접의문문|I missed the last part of class,~so I'm not sure~whether we have to {en} by Friday.|수업 마지막 부분을 놓쳐서 금요일까지 {어}야 하는지 잘 모르겠어요.|기한을 나타내는 by는 그 시각까지 해당 일을 마쳐야 한다는 뜻이에요.|수업 마지막 부분을 놓쳤다~그래서 확실하지 않다~금요일까지 {어}야 하는지
+class-feedback|7|4|부정사|Instead of telling us exactly what to do,~she gave us a few hints~to help us {en}.|선생님은 해야 할 일을 일일이 알려 주는 대신 저희가 {을} 수 있도록 힌트를 몇 가지 주셨어요.|instead of 다음에는 동명사를 써요. to help us부터는 힌트를 준 목적을 나타내요.|무엇을 할지 정확히 알려 주는 대신~선생님은 우리에게 몇 가지 힌트를 주셨다~우리가 {는} 걸 도우려고
+class-method|8|4|비교급과 최상급|It took us longer to {en}~than we had anticipated,~not because the assignment was difficult~but because we kept interrupting each other.|과제가 어려워서가 아니라 서로 자꾸 말을 끊는 바람에 {는} 데 예상보다 오래 걸렸어요.|not because A but because B는 예상과 다른 실제 이유를 분명하게 강조해요.|우리가 {는} 데 시간이 더 걸렸다~우리가 예상했던 것보다~과제가 어려워서가 아니라~서로의 말을 계속 끊었기 때문에
+class-panic|8|5|가정법|Had I known that we'd be asked~to explain how we managed to {en},~I would have made a note of the steps~instead of relying on my memory.|어떻게 {을} 수 있었는지 설명해야 할 줄 알았다면 기억에만 의존하지 않고 과정을 적어 뒀을 거예요.|Had I known은 과거에 미처 몰랐던 사실을 가정해요. make a note of는 기록으로 남겨 두다는 뜻이에요.|우리가 요청받을 줄 알았다면~어떻게 {을} 수 있었는지를 설명해 달라고~과정을 적어 뒀을 것이다~기억에 의존하는 대신
+class-focus|8|5|양보절|Much as I wanted to {en}~before the study group met,~I had to set that goal aside~when a more urgent assignment came up.|스터디 모임 전에 꼭 {v}고 싶었지만 더 급한 과제가 생겨 그 목표를 잠시 미뤄 둬야 했어요.|Much as I wanted to는 아주 하고 싶긴 했지만이라는 양보 표현이에요. set aside는 잠시 미룬다는 뜻이에요.|내가 아무리 {v}고 싶었어도~스터디 모임이 시작하기 전에~그 목표를 잠시 접어 둬야 했다~더 급한 과제가 생겼을 때
+@read-task
+reading-evidence|7|4|시간 부사절|Before we {en},~let's go back to the passage~and underline the key sentences.|{v}기 전에 지문으로 돌아가서 핵심 문장에 밑줄을 긋자.|앞에 나온 자료를 다시 살펴볼 때 go back to라고 해요.|우리가 {v}기 전에~지문으로 돌아가자~그리고 핵심 문장에 밑줄을 긋자
+reading-criteria|8|5|명사절|What the instructor emphasized~was that we should be able to {en}~without looking at anyone else's work,~even if we discussed the text as a group.|강사님은 다 같이 글을 토론하더라도 남의 결과물을 보지 않고 {을} 수 있어야 한다고 강조하셨어요.|what으로 시작한 절 전체가 주어예요. 강조한 내용은 was that 뒤에 나와요.|강사님이 강조한 것은~우리가 {을} 수 있어야 한다는 점이었다~다른 사람의 결과물을 보지 않고~설령 다 같이 글을 토론하더라도
+@campus
+campus-where|5|1|의문문|Where can I {en}?|어디서 {을} 수 있어요?|할 수 있는 장소를 물을 때 Where와 can I를 연결해요.
+campus-fee|6|2|부정사|Do I need to bring anything to {en}?|{려면} 뭘 가져가야 하나요?|필요한 물건이 있는지 물을 때 anything을 써요. 마지막 to는 목적을 나타내요.
+campus-step|7|3|간접의문문|Could you tell me~what I need to do first~if I want to {en} this week?|이번 주에 {려면} 먼저 뭘 해야 하는지 알려 주실 수 있나요?|직접 질문은 What do I need이지만 다른 문장 안에서는 what I need 순서예요.|말씀해 주시겠어요~제가 무엇을 먼저 해야 하는지~이번 주에 {v}고 싶다면
+campus-delay|8|4|이유 부사절|Since the student services office will be closed on Monday,~I thought it would be safer to {en} today~than to risk missing the deadline~by waiting until next week.|학생지원실이 월요일에 문을 닫아서 다음 주까지 기다리다 기한을 놓칠 수 있으니 오늘 {는} 게 더 안전하겠다고 생각했어요.|it would be safer to A than to B는 더 안전한 선택지를 비교할 때 써요.|학생지원실이 월요일에 문을 닫을 예정이니~오늘 {는} 게 더 안전하겠다고 생각했다~기한을 놓칠 위험을 감수하는 것보다~다음 주까지 기다리다가

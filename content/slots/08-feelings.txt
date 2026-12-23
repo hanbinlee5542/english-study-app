@@ -1,0 +1,62 @@
+@감정|adj|feeling,pleasant
+feel-happy|1|happy|행복하다~행복해~행복한~행복했~행복하면~행복할
+feel-glad|1|glad|기쁘다~기뻐~기쁜~기뻤~기쁘면~기쁠
+feel-pleased|2|pleased|흐뭇하다~흐뭇해~흐뭇한~흐뭇했~흐뭇하면~흐뭇할
+feel-proud|2|proud|뿌듯하다~뿌듯해~뿌듯한~뿌듯했~뿌듯하면~뿌듯할
+feel-excited|1|excited|설레다~설레~설렌~설렜~설레면~설렐
+feel-hopeful|2|hopeful|희망차다~희망차~희망찬~희망찼~희망차면~희망찰
+feel-confident|2|confident|자신이 있다~자신이 있어~자신 있는~자신이 있었~자신이 있으면~자신이 있을
+feel-cheerful|2|cheerful|유쾌하다~유쾌해~유쾌한~유쾌했~유쾌하면~유쾌할
+feel-calm|2|calm|차분하다~차분해~차분한~차분했~차분하면~차분할
+feel-relaxed|2|relaxed|마음이 편안하다~마음이 편안해~마음이 편안한~마음이 편안했~마음이 편안하면~마음이 편안할
+feel-comfortable|1|comfortable|편하다~편해~편한~편했~편하면~편할
+feel-content|3|content|만족스럽다~만족스러워~만족스러운~만족스러웠~만족스러우면~만족스러울
+feel-satisfied|2|satisfied|만족하다~만족해~만족한~만족했~만족하면~만족할
+feel-grateful|2|grateful|감사하다~감사해~감사한~감사했~감사하면~감사할
+feel-thrilled|3|thrilled|감격스럽다~감격스러워~감격스러운~감격스러웠~감격스러우면~감격스러울
+feel-optimistic|3|optimistic|낙관적이다~낙관적이~낙관적인~낙관적이었~낙관적이면~낙관적일
+feel-fulfilled|4|fulfilled|보람차다~보람차~보람찬~보람찼~보람차면~보람찰
+feel-refreshed|3|refreshed|상쾌하다~상쾌해~상쾌한~상쾌했~상쾌하면~상쾌할
+feel-at-ease|3|at ease|마음이 놓이다~마음이 놓여~마음이 놓인~마음이 놓였~마음이 놓이면~마음이 놓일
+feel-joyful|3|joyful|즐겁다~즐거워~즐거운~즐거웠~즐거우면~즐거울
+@감정|adj|feeling,uneasy
+feel-sad|1|sad|슬프다~슬퍼~슬픈~슬펐~슬프면~슬플
+feel-tired|1|tired|피곤하다~피곤해~피곤한~피곤했~피곤하면~피곤할
+feel-worried|1|worried|걱정스럽다~걱정스러워~걱정스러운~걱정스러웠~걱정스러우면~걱정스러울
+feel-nervous|1|nervous|긴장되다~긴장돼~긴장된~긴장됐~긴장되면~긴장될
+feel-anxious|2|anxious|불안하다~불안해~불안한~불안했~불안하면~불안할
+feel-upset|2|upset|속상하다~속상해~속상한~속상했~속상하면~속상할
+feel-angry|1|angry|화나다~화나~화난~화났~화나면~화날
+feel-alone|1|lonely|외롭다~외로워~외로운~외로웠~외로우면~외로울
+feel-confused|2|confused|혼란스럽다~혼란스러워~혼란스러운~혼란스러웠~혼란스러우면~혼란스러울
+feel-lost|2|lost|막막하다~막막해~막막한~막막했~막막하면~막막할
+feel-embarrassed|2|embarrassed|창피하다~창피해~창피한~창피했~창피하면~창피할
+feel-sorry|4|apologetic|미안하다~미안해~미안한~미안했~미안하면~미안할
+feel-scared|1|scared|무섭다~무서워~무서운~무서웠~무서우면~무서울
+feel-uncomfortable|2|uncomfortable|불편하다~불편해~불편한~불편했~불편하면~불편할
+feel-bored|1|bored|지루하다~지루해~지루한~지루했~지루하면~지루할
+feel-worn|3|worn out|지치다~지쳐~지친~지쳤~지치면~지칠
+feel-frustrated|2|frustrated|답답하다~답답해~답답한~답답했~답답하면~답답할
+feel-disappointed|2|disappointed|실망스럽다~실망스러워~실망스러운~실망스러웠~실망스러우면~실망스러울
+feel-awkward|2|awkward|어색하다~어색해~어색한~어색했~어색하면~어색할
+feel-uneasy|3|uneasy|마음이 불편하다~마음이 불편해~마음이 불편한~마음이 불편했~마음이 불편하면~마음이 불편할
+feel-overwhelmed|3|overwhelmed|벅차다~벅차~벅찬~벅찼~벅차면~벅찰
+feel-uncertain|3|uncertain|확신이 없다~확신이 없어~확신이 없는~확신이 없었~확신이 없으면~확신이 없을
+feel-irritated|3|irritated|짜증이 나다~짜증이 나~짜증이 난~짜증이 났~짜증이 나면~짜증이 날
+feel-tense|2|tense|신경이 곤두서다~신경이 곤두서~신경이 곤두선~신경이 곤두섰~신경이 곤두서면~신경이 곤두설
+feel-discouraged|3|discouraged|낙담하다~낙담해~낙담한~낙담했~낙담하면~낙담할
+feel-blue|3|down|울적하다~울적해~울적한~울적했~울적하면~울적할
+feel-ashamed|3|ashamed|부끄럽다~부끄러워~부끄러운~부끄러웠~부끄러우면~부끄러울
+feel-guilty|3|guilty|죄책감이 들다~죄책감이 들어~죄책감이 든~죄책감이 들었~죄책감이 들면~죄책감이 들
+feel-impatient|3|impatient|조급하다~조급해~조급한~조급했~조급하면~조급할
+feel-jealous|2|jealous|질투가 나다~질투가 나~질투가 난~질투가 났~질투가 나면~질투가 날
+feel-insecure|3|insecure|자신이 없다~자신이 없어~자신이 없는~자신이 없었~자신이 없으면~자신이 없을
+feel-isolated|4|isolated|고립감을 느끼다~고립감을 느껴~고립감을 느낀~고립감을 느꼈~고립감을 느끼면~고립감을 느낄
+feel-cornered|4|trapped|갇힌 기분이 들다~갇힌 기분이 들어~갇힌 기분이 든~갇힌 기분이 들었~갇힌 기분이 들면~갇힌 기분이 들
+feel-helpless|3|helpless|무력하다~무력해~무력한~무력했~무력하면~무력할
+feel-skeptical|4|skeptical|회의적이다~회의적이~회의적인~회의적이었~회의적이면~회의적일|mood-reassure
+feel-flustered|4|flustered|당황하다~당황해~당황한~당황했~당황하면~당황할
+feel-restless|3|restless|안절부절못하다~안절부절못해~안절부절못한~안절부절못했~안절부절못하면~안절부절못할
+feel-vulnerable|4|vulnerable|마음이 약해지다~마음이 약해져~마음이 약해진~마음이 약해졌~마음이 약해지면~마음이 약해질
+feel-bewildered|4|bewildered|어리둥절하다~어리둥절해~어리둥절한~어리둥절했~어리둥절하면~어리둥절할
+feel-apprehensive|5|apprehensive|불안한 마음이 들다~불안한 마음이 들어~불안한 마음이 든~불안한 마음이 들었~불안한 마음이 들면~불안한 마음이 들

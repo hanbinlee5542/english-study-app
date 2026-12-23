@@ -1,0 +1,63 @@
+@학교|verb|task,study,read-task
+study-page|1|read the first page|첫 페이지를 읽다|reading-evidence,class-panic
+study-story|2|finish the short story|단편 소설을 끝까지 읽다|reading-evidence
+study-chapter|2|read the next chapter|다음 장을 읽다|reading-evidence
+study-question|1|check the answers|답을 확인하다|reading-evidence
+study-words|1|review the new words|새 단어를 복습하다|reading-evidence
+study-list|1|make a vocabulary list|단어 목록을 만들다|reading-evidence
+study-cards|2|make flashcards|낱말 카드를 만들다|reading-evidence
+study-poem|2|memorize the poem|시를 외우다|reading-evidence
+study-verb|2|review the verb forms|동사 활용을 복습하다|reading-evidence
+study-vocab|1|look up the new words|새 단어를 찾아보다|reading-evidence
+study-verb-list|2|practice the irregular verbs|불규칙 동사를 연습하다|reading-evidence
+study-summary|2|summarize the article|글을 요약하다
+study-main|2|identify the main idea|중심 내용을 파악하다
+study-notes|2|organize the class notes|수업 필기를 정리하다|reading-evidence
+study-title|2|choose a title for the essay|에세이 제목을 정하다
+study-edit|3|revise the introduction|서론을 수정하다
+study-outline|3|write a rough outline|대략적인 개요를 쓰다
+study-end|2|write the conclusion|결론을 쓰다
+study-error|2|correct the spelling mistakes|철자 오류를 고치다|reading-evidence
+study-evidence|3|find evidence in the text|본문에서 근거를 찾다
+study-compare|3|compare the two passages|두 지문을 비교하다|reading-evidence
+study-sources|3|check the sources|출처를 확인하다|reading-evidence
+study-quote|3|add the missing citations|빠진 인용 표시를 추가하다|reading-evidence
+study-draft|2|finish the first draft|초고를 완성하다
+study-translation|2|translate the paragraph|문단을 번역하다
+@학교|verb|task,study,assign
+study-puzzle|2|solve the math problem|수학 문제를 풀다
+study-equation|3|solve the equation|방정식을 풀다
+study-table|2|fill in the table|표를 채우다
+study-page-two|1|finish the worksheet|학습지를 끝내다
+study-quiz|2|take the practice quiz|연습 퀴즈를 풀다
+study-graph|2|draw a graph|그래프를 그리다
+study-distance|2|calculate the distance|거리를 계산하다
+study-area|3|measure the area|면적을 측정하다
+study-timeline|3|create a timeline|연표를 만들다
+study-model|2|build a model bridge|모형 다리를 만들다
+study-sketch|2|draw a map|지도를 그리다
+study-project|2|choose a project topic|과제 주제를 정하다
+study-research|3|collect the survey results|설문 결과를 수집하다
+study-slides|2|prepare the slides|발표 자료를 준비하다
+study-rehearse|2|practice the speech|연설을 연습하다
+study-listen|2|listen to the recording|녹음 내용을 듣다|class-panic
+study-spell|1|practice spelling|철자를 연습하다|class-panic
+study-feedback|3|review the feedback|받은 의견을 검토하다
+study-list-plan|2|make a study plan|공부 계획을 세우다
+@학교|verb|task,campus
+campus-return|1|return the library books|도서관 책을 반납하다
+campus-enroll|2|sign up for the class|수강 신청을 하다
+campus-tuition|2|check the tuition deadline|등록금 납부 기한을 확인하다|campus-delay
+campus-card|2|pick up the student ID|학생증을 찾다
+campus-print|1|print the class schedule|시간표를 인쇄하다|campus-delay
+campus-book|2|reserve a study room|스터디룸을 예약하다
+campus-planner|1|check the exam dates|시험 날짜를 확인하다|campus-delay
+campus-tour|2|book a campus tour|캠퍼스 투어를 예약하다
+campus-rent|2|rent a locker|사물함을 빌리다
+campus-apply|3|apply for the scholarship|장학금을 신청하다
+campus-forms|2|fill out the application|지원서를 작성하다
+campus-consent|2|turn in the permission slip|동의서를 제출하다
+campus-team|1|join the school club|학교 동아리에 가입하다
+campus-register|2|register for the exam|시험에 접수하다
+campus-activity|2|choose an elective|선택 과목을 고르다
+campus-visit|2|schedule a meeting with the teacher|선생님과의 면담 일정을 잡다|campus-delay

@@ -1,0 +1,33 @@
+@feeling
+mood-state|2|1|형용사|so {en}|무척 {은}|so 뒤에 기분을 나타내는 말을 붙여 감정의 정도를 강조해요.
+mood-i|3|1|be동사|I'm {en}.|저는 {요}.|기분을 나타내는 말 앞에 주어에 맞는 be동사를 써요.
+mood-feel|3|1|형용사|I feel {en}.|{은} 기분이에요.|감각이나 상태를 나타내는 feel 뒤에 형용사를 붙여 지금 기분을 말해요.
+mood-are|3|1|의문문|Are you {en}?|{요}?|상대의 기분을 물을 때 be동사를 you 앞으로 보내요.
+mood-friend|4|2|현재 시제|You seem {en} today.|오늘 {은} 것 같네요.|상대의 마음을 단정하지 않고 짐작할 때 seem을 쓸 수 있어요.
+mood-yesterday|4|1|과거 시제|I was {en} yesterday.|어제는 {었}어요.|어제의 기분은 현재형 am 대신 과거형 was로 표현해요.
+mood-still|4|2|부사|Do you still feel {en}?|아직도 {요}?|still을 일반동사 feel 앞에 두면 그 기분이 계속되는지 묻는 뜻이에요.
+mood-understand|5|2|명사절|I know why you felt {en}.|왜 {었}는지 알아요.|why 뒤에는 질문 어순을 쓰지 않고 주어와 동사를 이어 줘요.
+mood-makes|5|2|문장 구조|What made you feel {en}?|무슨 일 때문에 {었}어요?|make 뒤에는 사람과 동사원형이 와요. 무엇이 그런 기분이 들게 했는지 묻는 질문이에요.
+mood-guess|5|2|과거 시제|I thought you were {en}.|네가 {은} 줄 알았어.|과거에 그렇게 생각했다는 말이라서 thought와 were를 함께 썼어요.
+mood-never|5|3|현재완료|I've never felt this {en}.|이렇게까지 {은} 적은 없어요.|여기서 this는 이 정도로라는 뜻으로 감정의 정도를 강조해요.||I have never felt this {en} before.
+@feeling
+mood-reaction|6|2|시간 부사절|I felt {en} when I heard the news.|그 소식을 들었을 때 {었}어요.|feel의 과거형은 felt이고 hear의 과거형은 heard예요.
+mood-tell|6|3|명사절|I could tell you were {en} by your voice.|목소리만 들어도 네가 {은} 걸 알 수 있었어.|could tell은 말할 수 있었다보다 알아차릴 수 있었다는 뜻으로 자주 써요.
+mood-normal|6|3|의문문|Is it normal to feel this {en} after an interview?|면접이 끝나고 이렇게 {을} 수도 있는 건가요?|It is normal to를 질문하는 형태로 바꿔 어떤 반응이 자연스러운지 물어요.
+mood-recent|6|3|현재완료진행|How long have you been feeling {en}?|언제부터 {은} 기분이 들었어요?|how long과 현재완료진행을 함께 써서 지금까지 이어진 기간을 물어요.
+mood-truth|6|3|부정사|To be honest, I didn't expect to feel {en}.|솔직히 {을} 줄은 몰랐어요.|to be honest는 본심을 털어놓기 전에 자주 쓰는 표현이에요.
+mood-talk|7|3|간접의문문|I couldn't put into words~how {en} I felt~when I saw everyone waiting for me.|다들 저를 기다리는 모습을 봤을 때 얼마나 {었}는지 말로 다 표현할 수 없었어요.|put into words는 생각이나 감정을 말로 옮긴다는 뜻이에요.|나는 말로 표현할 수 없었다~내가 얼마나 {었}는지~모두가 나를 기다리는 걸 봤을 때
+mood-admit|7|3|시간 부사절|It wasn't until we talked about it~that I realized~how {en} you'd been all week.|그 일에 대해 이야기하고 나서야 네가 한 주 내내 얼마나 {었}는지 알았어.|It wasn't until A that B로 A하고 나서야 비로소 B했다는 뜻을 나타내요.|그 이야기를 나눈 뒤에야~나는 깨달았다~네가 한 주 내내 얼마나 {었}는지
+mood-respect|7|4|명사절|What matters to me~is that you can tell me when you're {en}~without worrying about my reaction.|내게 중요한 건 네가 {을} 때 내 반응을 걱정하지 않고 내게 말할 수 있다는 거야.|What matters to me는 내게 중요한 것이라는 명사절이에요. without 뒤에는 동명사가 이어져요.|내게 중요한 것은~네가 {을} 때 내게 말할 수 있다는 것이다~내 반응을 걱정하지 않고
+mood-vivid|7|3|관계절|I still remember~how {en} I was~the first time I spoke in front of a crowd.|여러 사람 앞에서 처음 말했을 때 얼마나 {었}는지 아직도 기억나요.|the first time 뒤에 주어와 동사를 바로 붙여 처음 경험한 때를 말해요.|나는 아직도 기억한다~내가 얼마나 {었}는지~사람들 앞에서 처음으로 말했을 때
+mood-acting|8|4|양보절|Although I tried to keep my expression neutral,~my sister could tell from the way I spoke~that I was feeling {en}~about what had just happened.|애써 표정을 드러내지 않으려 했지만 여동생은 말투만 듣고도 방금 있었던 일로 제가 {은} 걸 알아챘어요.|the way I spoke는 내가 말하는 방식을 뜻해요. had just happened는 그보다 바로 앞서 일어난 일을 나타내요.|표정을 드러내지 않으려 했지만~여동생은 내가 말하는 방식으로 알 수 있었다~내가 {은} 기분이라는 걸~방금 일어난 일에 관해서
+mood-letter|8|4|가정법|If someone had told me a year ago~that I'd feel this {en}~on the day I finally moved out,~I probably wouldn't have believed them.|1년 전에 누가 드디어 독립하는 날 이렇게 {은} 기분이 들 거라고 말했더라면 아마 믿지 않았을 거예요.|someone의 성별을 정하지 않고 다시 가리킬 때 단수 의미로 them을 쓸 수 있어요.|누군가 일 년 전에 내게 말해 줬더라면~내가 이렇게 {은} 기분일 거라고~마침내 독립하는 날에~나는 아마 그 말을 믿지 않았을 것이다
+mood-answer|8|5|명사절|What surprised me about our conversation~wasn't that we both felt {en},~but that we had reached that point~for entirely different reasons.|대화하면서 놀란 건 우리 둘 다 {었}다는 사실보다 각자 전혀 다른 이유로 그런 감정을 느꼈다는 점이에요.|wasn't that A, but that B처럼 두 절을 대응시켜 정말 의외였던 점을 밝힐 수 있어요.|우리 대화에서 나를 놀라게 한 점은~둘 다 {었}다는 것이 아니라~그런 감정에 이르게 됐다는 것이었다~완전히 다른 이유로
+@uneasy
+mood-break|6|2|조건문|If you're feeling {en}, we can take a break.|{면} 잠깐 쉬어도 돼요.|상대가 쉬어도 된다고 부담 없이 말할 때 we can을 쓸 수 있어요.
+mood-listen|7|3|조건문|If you ever feel {en} again,~just give me a call~and I'll make time to listen.|혹시 또 {면} 그냥 전화해. 시간 내서 네 얘기를 들어 줄게.|if you ever는 혹시라도라는 느낌을 줘요. make time for는 시간을 일부러 내는 거예요.|혹시 다시 {면}~그냥 내게 전화해~시간을 내서 들어 줄게
+mood-reassure|8|4|양보절|Even if you feel {en} right now,~please remember~that you don't have to make a decision~until you've had time to think it through.|지금 당장은 {어}도 충분히 생각해 볼 때까지 결정하지 않아도 된다는 걸 기억해 줘요.|don't have to는 하지 않아도 된다는 뜻이에요. 금지를 나타내는 must not과 구별해요.|지금은 {어}도~기억해 주세요~결정할 필요가 없다는 것을~충분히 생각해 볼 시간이 생길 때까지
+@pleasant
+mood-good|6|2|현재 시제|It makes me smile to see you so {en}.|네가 그렇게 {은} 모습을 보니 나도 미소가 나와.|make me smile은 나를 미소 짓게 한다는 뜻이에요. smile 앞에는 to를 붙이지 않아요.
+mood-memory|7|3|부정사|I wanted to remember~how {en} I felt,~so I wrote about it in my journal that night.|얼마나 {었}는지 기억하고 싶어서 그날 밤 일기에 적어 뒀어요.|remember 뒤에 how로 시작하는 절을 붙여 기억하고 싶은 기분을 구체적으로 나타내요.|나는 기억하고 싶었다~내가 얼마나 {었}는지~그래서 그날 밤 일기에 적었다
+mood-future|8|5|간접의문문|Whenever I start to doubt my decision,~I try to remind myself~of how {en} I felt~when I first decided to take that chance.|내 결정에 의문이 생길 때마다 처음 용기를 내 보기로 했을 때 얼마나 {었}는지 떠올리려고 해요.|remind myself of는 스스로 무언가를 다시 떠올린다는 뜻이에요. whenever는 그때마다를 나타내요.|내 결정을 의심하기 시작할 때마다~나는 스스로 떠올리려고 한다~내가 얼마나 {었}는지를~처음 그 기회를 잡기로 했을 때

@@ -1,0 +1,68 @@
+@기술|verb|task,assist,digital,files
+doc-save|1|save the file|파일을 저장하다
+doc-open|1|open the attachment|첨부 파일을 열다
+doc-attach|2|attach the receipt|영수증을 첨부하다
+doc-print|1|print the tickets|표를 인쇄하다
+doc-upload|2|upload the video|동영상을 올리다
+doc-download|2|download the manual|설명서를 내려받다
+doc-scan|2|scan the document|문서를 스캔하다
+doc-delete|2|delete the old files|예전 파일을 지우다
+doc-compress|3|compress the folder|폴더를 압축하다
+doc-create|1|create a new folder|새 폴더를 만들다
+doc-rename|2|rename the file|파일 이름을 바꾸다
+doc-transfer|2|transfer the photos|사진을 옮기다
+doc-backup|2|back up the data|데이터를 백업하다
+doc-restore|3|restore the backup|백업을 복원하다
+doc-sort|2|sort the photos by date|사진을 날짜순으로 정리하다
+doc-share|2|share the link|링크를 공유하다
+doc-export|3|export the report as a PDF|보고서를 피디에프 파일로 내보내다
+doc-import|3|import the contact list|연락처 목록을 가져오다
+doc-copy|1|copy the text|글을 복사하다
+doc-paste|2|paste the address|주소를 붙여 넣다
+doc-record|2|record a voice message|음성 메시지를 녹음하다
+doc-edit|2|edit the recording|녹음 파일을 편집하다
+@기술|verb|task,assist,digital,device
+device-screen|2|take a screenshot|화면을 캡처하다
+device-install|1|install the app|앱을 설치하다
+device-update|1|update the software|소프트웨어를 업데이트하다
+device-app|2|restart the app|앱을 다시 실행하다
+device-calendar|2|sync the calendars|달력을 동기화하다
+device-settings|2|check the settings|설정을 확인하다
+device-desktop|2|change the wallpaper|배경 화면을 바꾸다
+device-volume|1|turn down the volume|음량을 낮추다
+device-brightness|2|adjust the screen brightness|화면 밝기를 조절하다
+device-notices|2|turn off notifications|알림을 끄다
+device-contrast|3|enable dark mode|다크 모드를 켜다
+device-text|2|change the font size|글자 크기를 바꾸다
+device-language|1|change the language|언어를 바꾸다
+device-layout|3|switch the keyboard layout|키보드 배열을 바꾸다
+device-alert|1|set the alarm|알람을 맞추다
+device-privacy|3|review the privacy settings|개인정보 보호 설정을 검토하다
+device-mark|2|bookmark the page|페이지를 즐겨찾기에 추가하다
+device-program|2|close the browser|브라우저를 닫다
+device-clipboard|3|clear the clipboard|클립보드를 비우다
+device-wifi|2|connect to Wi-Fi|와이파이에 연결하다
+device-tablet|2|pair the headphones|헤드폰을 페어링하다
+device-share|2|share the screen|화면을 공유하다
+device-mic|2|mute the microphone|마이크를 음소거하다
+device-audio|2|test the speakers|스피커를 테스트하다
+device-video|2|turn on the camera|카메라를 켜다
+device-join|1|join the video call|영상 통화에 참여하다
+device-log|2|log out of the account|계정에서 로그아웃하다
+device-reset|2|reset the password|비밀번호를 재설정하다
+device-email|1|check the email address|이메일 주소를 확인하다
+device-number|1|enter the phone number|전화번호를 입력하다
+device-qr|2|scan the QR code|큐알 코드를 스캔하다
+device-list|2|add a new contact|새 연락처를 추가하다
+device-info|2|update the profile|프로필을 수정하다
+@기술|verb|task,assist,hardware
+wire-power|1|plug in the charger|충전기를 꽂다
+wire-cable|2|replace the cable|케이블을 교체하다
+wire-battery|1|charge the battery|배터리를 충전하다
+wire-print|2|set up the printer|프린터를 설정하다
+wire-desk|1|start the computer|컴퓨터를 켜다
+wire-router|2|restart the router|공유기를 다시 시작하다
+wire-monitor|2|connect the second monitor|두 번째 모니터를 연결하다
+wire-laptop|2|shut down the laptop|노트북을 종료하다
+wire-bluetooth|2|test the wireless mouse|무선 마우스를 테스트하다
+wire-home|2|install the new keyboard|새 키보드를 설치하다

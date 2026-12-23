@@ -39,7 +39,12 @@ function verbForms(en,ko){
  const k=koVerbs.find(([stem])=>ko.endsWith(stem))
  assert(k?.length===8,'Missing Korean verb '+ko)
  const [dict,present,done,future,when,active,intent,prior]=k.map(w=>ko.slice(0,-k[0].length)+w)
- return {en:base,third,past,pp,ing,k:dict,v:dict.slice(0,-1),어:present,은:done,을:future,면:when,는:active,려고:intent,었:prior}
+ return {en:base,third,past,pp,ing,k:dict,v:dict.slice(0,-1),어:present,은:done,을:future,면:when,는:active,려고:intent,었:prior,려면:intent.replace(/고$/,'면'),라고:intent.replace(/려고$/,'라고')}
+}
+function stateForms(en,ko){
+ const [k,present,description,past,condition,prospective]=ko.split('~')
+ assert(present&&description&&past&&condition&&prospective&&k.endsWith('다'),'Missing state form '+ko)
+ return {en,k,article:/^[aeiou]/i.test(en)?'an':'a',v:k.slice(0,-1),어:present,요:present+(k.endsWith('이다')?'에요':'요'),은:description,었:past,면:condition,을:prospective}
 }
 function fill(template,values){
  return template.replace(/\{([^}]+)\}/g,(_,token)=>{
@@ -50,12 +55,16 @@ function fill(template,values){
 }
 const key=s=>s.toLowerCase().replaceAll('’',"'").replace(/[^a-z0-9가-힣é]/g,'')
 const reserve=new Set()
+const alternatives=new Set()
 const curated=[]
 const release='2026.12.2'
 const licenses={source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',release}
 for(const path of ['featured','sentences','long']){
  for(const row of await lines('src/content/'+path+'.txt')){
-  const [level,grade,topic,en]=row.split('|')
+  const fields=row.split('|')
+  const [level,grade,topic,en]=fields
+  const also=path==='sentences'?fields[6]:path==='featured'?fields[12]:''
+  if(also)for(const v of also.split(','))if(v.trim())alternatives.add(key(v))
   const title=key(en)
   if(+level>1){
    assert(!reserve.has(title),'Duplicate phrase or sentence '+en)
@@ -67,7 +76,7 @@ for(const path of ['featured','sentences','long']){
 await groups('slots',([topic,kind,groups],[id,grade,en,ko,exception],file)=>{
  assert(!slots.has(id)&&/^[a-z0-9-]+$/.test(id)&&subjects.includes(topic)&&['noun','verb','place','adj','clause'].includes(kind),file+' '+id)
  assert(/^[0-6]$/.test(grade)&&en&&ko&&/[가-힣]/.test(ko),'Invalid slot '+id)
- const forms=kind==='verb'?verbForms(en,ko):{en,k:ko}
+ const forms=kind==='verb'?verbForms(en,ko):kind==='adj'?stateForms(en,ko):{en,k:ko}
  slots.set(id,{topic,grade:+grade,forms,exception:new Set(exception?.split(',')??[])})
  for(const group of groups.split(',')){
    if(!tags.has(group))tags.set(group,[])
@@ -107,9 +116,16 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
   assert(+level<7||parts.length>=3,label+' needs chunks')
   assert(/^[A-Za-z]/.test(english)&&!/[가-힣]/.test(english)&&/[가-힣]/.test(translation),label)
   assert(+level===2||/[.?!]$/.test(english),label+' missing punctuation')
+  assert(!/\ba (?:[aei]|o(?!ne\b)|u(?!ni|se|til|su))|\ban [bcdfgjklmpqrstvwxz]/i.test(english),label+' review indefinite article')
+  if(+level>=7)assert(english.split(/\s+/).length>=(+level===7?12:18),label+' short for level')
   assert(expected.every(s=>s!==english&&!/[가-힣]/.test(s)),label+' invalid alternative')
-  if(reserve.has(key(english))){duplicates++;continue}
+  if(reserve.has(key(english))||alternatives.has(key(english))){
+    if(process.argv.includes('--omitted'))console.log('Omitted',id,slot,english)
+    duplicates++
+    continue
+  }
   reserve.add(key(english))
+  for(const variant of expected)alternatives.add(key(variant))
   coverage.add(slot)
   rows.push([idx,slot,value.topic,Math.max(+grade,value.grade),first,translation,parts,expected])
   if(!examples.has(id))examples.set(id,[english,translation])

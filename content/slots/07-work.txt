@@ -1,0 +1,108 @@
+@직장|verb|task,office,writing,project
+work-agenda|2|send out the agenda|안건을 공유하다
+@직장|verb|task,office,writing
+work-kickoff|2|schedule the kickoff meeting|착수 회의 일정을 잡다
+work-room|1|book a meeting room|회의실을 예약하다
+work-invite|2|send the invitations|초대장을 보내다
+work-notes|2|type up the meeting notes|회의 내용을 문서로 정리하다
+work-minutes|3|review the meeting minutes|회의록을 검토하다
+@직장|verb|task,office,writing,project
+work-presentation|2|update the presentation|발표 자료를 수정하다
+work-handout|2|print the handouts|배포 자료를 인쇄하다
+@직장|verb|task,office,writing
+work-link|1|send the meeting link|회의 링크를 보내다
+work-slot|2|confirm the time slot|시간대를 확인하다
+@직장|verb|task,office,writing,project
+work-brief|3|write the project brief|프로젝트 개요서를 쓰다
+work-report|2|finish the weekly report|주간 보고서를 완성하다
+work-paragraph|2|rewrite the last paragraph|마지막 문단을 다시 쓰다
+work-summary|2|summarize the discussion|논의 내용을 요약하다
+work-edit|3|proofread the draft|초안의 오탈자를 확인하다
+@직장|verb|task,office,writing
+work-announcement|2|post the announcement|공지 사항을 게시하다
+@직장|verb|task,office,writing,project
+work-contract|3|review the contract|계약서를 검토하다
+work-amend|4|revise the proposal|제안서를 수정하다
+@직장|verb|task,office,writing
+work-translate|2|translate the email|이메일을 번역하다
+@직장|verb|task,office,writing,project
+work-draft|3|draft a response|답변 초안을 작성하다
+@직장|verb|task,office,writing
+work-reply|2|reply to the client|고객에게 답장하다
+work-confirm|3|confirm the delivery date|배송 날짜를 확인하다
+@직장|verb|task,office,writing,project
+work-sales|3|prepare a price quote|견적서를 준비하다
+work-promo|3|update the product description|제품 설명을 수정하다
+work-banner|2|approve the new design|새 디자인을 승인하다
+@직장|verb|task,office,writing
+work-file|2|file the documents|서류를 정리하다
+@직장|verb|task,office,writing,project
+work-manual|3|update the training manual|교육 자료를 개정하다
+@직장|verb|task,office,writing
+work-customers|3|respond to the complaint|불만 사항에 답변하다
+@직장|verb|task,office,writing,project
+work-pr|3|prepare the press release|보도 자료를 준비하다
+@직장|verb|task,office,writing
+work-posting|3|publish the job listing|채용 공고를 올리다
+work-travel|2|confirm the hotel reservation|호텔 예약을 확인하다
+@직장|verb|task,office,analysis,project
+work-pricing|2|compare the prices|가격을 비교하다
+work-costs|2|estimate the costs|비용을 추산하다
+work-budget|3|update the budget|예산안을 수정하다
+work-actual|3|check the sales figures|매출 수치를 확인하다
+@직장|verb|task,office,analysis
+work-invoice|3|send the invoice|청구서를 보내다
+work-pay|2|confirm the payment|입금 내역을 확인하다
+work-claim|2|submit the expense report|경비 보고서를 제출하다
+work-forms|2|process the request|요청을 처리하다
+work-orders|2|check the pending orders|처리 대기 중인 주문을 확인하다
+work-inventory|3|count the remaining stock|남은 재고를 세다
+@직장|verb|task,office,analysis,project
+work-calc|3|calculate the total|합계를 계산하다
+work-sheet|2|update the spreadsheet|스프레드시트를 수정하다
+@직장|verb|task,office,analysis
+work-names|2|check the spelling of the names|이름의 철자를 확인하다
+@직장|verb|task,office,analysis,project
+work-trends|3|analyze the sales trends|매출 추이를 분석하다
+work-survey|3|review the survey data|설문 자료를 검토하다
+@직장|verb|task,office,analysis
+work-collect|2|collect feedback from the team|팀의 의견을 모으다
+@직장|verb|task,office,analysis,project
+work-metric|4|define the success criteria|성공 기준을 정하다
+@직장|verb|task,office,analysis
+work-shipment|3|track the shipment|배송 현황을 조회하다
+work-audit|4|verify the account balances|계좌 잔액을 검증하다
+@직장|verb|task,office,analysis,project
+work-forecast|4|revise the forecast|전망치를 수정하다
+work-issues|2|list the main problems|주요 문제를 나열하다
+work-priority|3|set the priorities|우선순위를 정하다
+work-goal|2|review the monthly targets|월간 목표를 검토하다
+work-risks|4|assess the risks|위험 요소를 평가하다
+work-results|4|interpret the results|결과를 해석하다
+@직장|verb|task,office,analysis
+work-calendar|2|check the team calendar|팀 일정을 확인하다
+work-deadline|2|confirm the deadline|마감일을 확인하다
+@직장|verb|task,office,analysis,project
+work-schedule|2|update the schedule|일정을 수정하다
+@직장|verb|task,office,analysis
+work-request|2|process the refund|환불을 처리하다
+@직장|verb|task,office,analysis,project
+work-supplier|3|compare the suppliers|공급업체를 비교하다
+work-totals|3|double-check the numbers|숫자를 재확인하다
+@직장|verb|task,office,operations
+work-arrange|1|set up the chairs|의자를 배치하다
+work-desk|1|clear the desk|책상을 치우다
+work-display|2|test the projector|프로젝터를 테스트하다
+work-hall|2|prepare the conference room|회의실을 준비하다
+work-meal|1|order lunch for the team|팀원들 점심을 주문하다
+work-parcel|2|mail the package|소포를 부치다
+work-sample|2|pack the samples|견본을 포장하다
+work-supplies|2|order office supplies|사무용품을 주문하다
+work-signs|2|put up the signs|안내판을 설치하다
+work-tickets|1|book the train tickets|기차표를 예매하다
+work-label|2|label the boxes|상자에 라벨을 붙이다
+work-bind|3|organize the binders|서류철을 정리하다
+work-equipment|2|check the equipment|장비를 점검하다
+work-prep|2|prepare the welcome kits|환영 선물 세트를 준비하다
+work-copies|1|make copies of the form|양식을 복사하다
+work-station|3|set up the registration desk|접수대를 설치하다

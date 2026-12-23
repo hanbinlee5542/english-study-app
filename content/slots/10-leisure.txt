@@ -1,0 +1,111 @@
+@취미|verb|play,sport,partners
+play-ball|1|play basketball|농구를 하다
+play-soccer|1|play soccer|축구를 하다
+play-tennis|1|play tennis|테니스를 치다
+play-golf|1|play golf|골프를 치다
+play-base|1|play baseball|야구를 하다
+play-hockey|2|play ice hockey|아이스하키를 하다
+play-table|2|play table tennis|탁구를 치다
+play-volley|1|play volleyball|배구를 하다
+play-pickle|2|play pickleball|피클볼을 치다
+play-badminton|2|play badminton|배드민턴을 치다
+play-catch|1|play catch|캐치볼을 하다|partner-place
+play-soft|2|play softball|소프트볼을 하다
+play-throw|2|throw a frisbee|원반을 던지다|play-view,play-health,partner-place
+play-beach|2|play beach volleyball|비치발리볼을 하다
+play-squash|2|play squash|스쿼시를 치다
+play-pool|2|play pool|포켓볼을 치다
+@취미|verb|play,sport,outing
+out-bowling|1|go bowling|볼링을 치다
+out-gym|1|go to the gym|헬스장에 가다|play-old
+out-skates|2|go ice skating|스케이트를 타다
+out-climb|2|go rock climbing|암벽 등반을 하다
+out-bike|1|go for a bike ride|자전거를 타러 가다
+out-snow|2|go snowboarding|스노보드를 타다|play-despite,play-view,play-every
+out-ski|2|go skiing|스키를 타다|play-despite,play-view,play-every
+out-board|2|go skateboarding|스케이트보드를 타다
+out-horse|2|go horseback riding|승마를 하다
+out-trail|2|go trail running|산길을 달리다
+out-water|2|go kayaking|카약을 타다
+out-canoe|2|go canoeing|카누를 타다
+out-surf|2|go surfing|서핑을 하다
+out-sail|2|go sailing|요트를 타다
+@건강|verb|play,sport,fitness
+fit-walk|0|go for a walk|산책하다
+fit-run|1|go for a run|달리기를 하다
+fit-jog|1|go jogging|조깅을 하다
+fit-swim|1|go swimming|수영하다
+fit-yoga|1|do yoga|요가를 하다
+fit-lift|2|lift weights|웨이트 트레이닝을 하다|play-old
+fit-skip|2|jump rope|줄넘기를 하다
+fit-pilates|2|do Pilates|필라테스를 하다|play-old
+fit-stretch|2|do some stretches|스트레칭을 하다|sport-warm
+fit-workout|1|work out at home|집에서 운동하다|play-view
+fit-push|2|do push-ups|팔 굽혀 펴기를 하다|play-view,play-health
+fit-squat|2|do squats|스쿼트를 하다|play-view,play-health
+fit-class|2|take a dance class|댄스 수업을 듣다
+fit-zumba|2|take a fitness class|운동 수업을 듣다|play-old
+fit-meditate|2|meditate in silence|조용히 명상하다|play-view,play-tradition,play-old,sport-warm
+@취미|verb|play,leisure,partners
+game-chess|1|play chess|체스를 두다
+game-board|1|play board games|보드게임을 하다
+game-cards|1|play cards|카드놀이를 하다|partner-place
+game-video|1|play video games|비디오 게임을 하다|play-tradition,partner-place
+game-darts|2|play darts|다트를 하다
+game-clue|2|solve puzzles|퍼즐을 풀다
+game-go|2|play Go|바둑을 두다|partner-place
+game-karaoke|2|sing karaoke|노래방에서 노래를 부르다
+game-quiz|2|play trivia games|상식 퀴즈 게임을 하다|play-health,partner-place
+game-watch|1|watch movies|영화를 보다|partner-place
+game-try|1|try new restaurants|새로운 식당에 가 보다|partner-place
+game-concert|2|go to concerts|공연을 보러 가다|partner-place
+game-house|2|have a picnic|피크닉을 하다|partner-place
+game-exhibit|2|visit art galleries|미술관을 둘러보다|partner-place
+game-riddle|2|solve riddles|수수께끼를 풀다|partner-place
+@취미|verb|play,leisure,create
+art-paint|1|paint pictures|그림을 그리다
+art-watercolor|2|paint with watercolors|수채화를 그리다
+art-portrait|2|draw portraits|초상화를 그리다
+art-comic|2|draw comics|만화를 그리다
+art-sketch|2|sketch buildings|건물을 스케치하다
+art-sculpt|3|make pottery|도자기를 만들다
+art-flowers|2|arrange flowers|꽃꽂이를 하다
+art-jewelry|2|make jewelry|장신구를 만들다|play-old
+art-knit|2|knit scarves|목도리를 뜨다
+art-sewing|2|sew clothes|옷을 만들다
+art-candle|2|make candles|양초를 만들다
+art-model|2|build model planes|모형 비행기를 만들다
+art-fold|2|do origami|종이접기를 하다
+art-camera|1|take pictures|사진을 찍다|play-tradition
+art-film|2|make short films|단편 영화를 만들다|play-tradition
+art-cut|2|edit videos|영상을 편집하다|play-tradition
+art-poem|2|write poetry|시를 쓰다
+art-story|2|write short stories|단편 소설을 쓰다
+art-song|2|write songs|곡을 쓰다
+art-guitar|1|play the guitar|기타를 치다
+art-piano|1|play the piano|피아노를 치다
+art-drums|1|play the drums|드럼을 치다
+art-violin|2|play the violin|바이올린을 연주하다
+art-practice|2|practice singing|노래를 연습하다
+art-lamp|2|restore old furniture|오래된 가구를 복원하다|play-old
+@자연|verb|play,land
+land-hike|1|go hiking|등산하다
+land-camp|1|go camping|캠핑을 하다
+land-fish|1|go fishing|낚시하러 가다
+land-forest|2|walk in the woods|숲길을 걷다
+land-trees|1|plant trees|나무를 심다|play-despite,play-view,play-every,play-regular
+land-garden|2|work in the garden|정원을 가꾸다
+land-herbs|2|grow herbs|허브를 키우다|play-despite,play-view,play-every,play-sis,play-again,play-yesterday,play-invite,play-today,play-try,play-regular,play-can,play-together,play-friend,play-better,play-frequency,play-rare,land-check,land-trip
+land-tomato|1|grow tomatoes|토마토를 키우다|play-despite,play-view,play-every,play-sis,play-again,play-yesterday,play-invite,play-today,play-try,play-regular,play-can,play-together,play-friend,play-better,play-frequency,play-rare,land-check,land-trip
+land-flowers|1|plant flowers|꽃을 심다|play-despite,play-view,play-every
+land-birds|2|go birdwatching|새를 관찰하러 가다
+land-sunset|1|watch the sunset|노을을 보다|play-view
+land-stars|2|go stargazing|별을 보러 가다
+land-photo|2|photograph wildflowers|야생화 사진을 찍다|play-tradition
+land-butterfly|2|watch butterflies|나비를 관찰하다
+land-trace|2|explore nature trails|자연 탐방로를 둘러보다
+land-shells|2|collect seashells|조개껍데기를 모으다
+land-draw|2|sketch landscapes|풍경을 스케치하다
+land-clean|2|pick up litter in the park|공원에서 쓰레기를 줍다|land-holiday
+land-clouds|1|watch the clouds|구름을 바라보다|play-view
+land-lake|2|walk around the lake|호수 주위를 걷다

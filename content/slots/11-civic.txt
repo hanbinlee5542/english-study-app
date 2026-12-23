@@ -1,0 +1,76 @@
+# Public issues discussed in a community forum. Each expression takes singular agreement.
+@사회|noun|public-topic,local-topic
+bus-service|2|bus service|버스 운행
+road-safety|2|road safety|도로 안전
+clean-water|2|access to clean water|깨끗한 물을 이용할 권리
+city-planning|3|city planning|도시 계획
+school-lunches|3|school meal funding|학교 급식 예산
+waste-collection|3|garbage collection|쓰레기 수거
+public-art|2|public art|공공 미술
+library-funding|3|library funding|도서관 예산
+childcare|3|child care|아동 돌봄
+elder-care|3|care for older adults|노인 돌봄
+town-housing|3|affordable housing|저렴한 주택 공급
+public-space|3|the use of public space|공공 공간 활용
+street-lighting|3|street lighting|가로등 설치와 관리
+regional-rail|4|regional rail service|광역 철도 운행
+school-safety|2|school safety|학교 안전
+park-upkeep|3|park maintenance|공원 관리
+arts-funding|3|funding for the arts|예술 지원 예산
+food-access|4|access to fresh food|신선 식품 접근성
+walkability|5|neighborhood walkability|동네 보행 편의성
+youth-jobs|3|youth employment|청년 고용
+after-school-care|3|after-school care|방과 후 돌봄
+city-wifi|3|free public Wi-Fi|무료 공공 와이파이
+sports-facilities|4|access to sports facilities|체육 시설 이용 여건
+disaster-readiness|4|disaster preparedness|재난 대비
+bus-access|4|access to public transportation|대중교통 접근성
+historic-sites|4|historic preservation|역사 유산 보존
+@사회|noun|public-topic,social-topic
+inclusive-classrooms|4|inclusive education|통합 교육
+work-life|3|work-life balance|일과 삶의 균형
+regional-gaps|5|regional inequality|지역 간 불평등
+media-literacy|4|media literacy|미디어 이해력
+job-security|3|job security|고용 안정
+equal-pay|3|equal pay|동일 임금
+public-health|4|public health|공중 보건
+housing-crisis|4|the housing shortage|주택 부족
+data-privacy|4|data privacy|개인정보 보호
+fair-trade|4|fair trade|공정 무역
+paid-leave|3|paid family leave|유급 가족 휴가
+cost-of-living|3|the cost of living|생활비
+education-costs|3|the cost of college|대학 교육비
+elder-isolation|4|social isolation|사회적 고립
+language-access|4|access to language services|언어 지원 서비스 접근성
+cultural-heritage|4|cultural heritage|문화유산
+diversity|4|cultural diversity|문화 다양성
+online-safety|3|online safety|온라인 안전
+volunteer-work|3|volunteering|자원봉사
+consumer-protection|4|consumer protection|소비자 보호
+economic-mobility|5|economic mobility|경제적 계층 이동
+press-freedom|4|freedom of the press|언론의 자유
+civic-engagement|5|civic engagement|시민 참여
+income-inequality|4|income inequality|소득 불평등
+public-confidence|5|public trust in government|정부에 대한 국민의 신뢰
+public-accountability|5|government accountability|정부의 책무성
+intergenerational|6|intergenerational equity|세대 간 형평성
+long-term-care|4|long-term care|장기 요양
+food-insecurity|5|food insecurity|식량 불안정
+digital-access|4|the digital divide|정보 격차
+@자연|noun|public-topic,local-topic,eco-topic
+urban-forest|4|urban forestry|도시 숲 관리
+river-quality|3|river water quality|강물의 수질
+stormwater|5|stormwater management|빗물 관리
+air-quality|3|air quality|대기질
+coastal-erosion|5|coastal erosion|해안 침식
+habitat-restoration|5|habitat restoration|서식지 복원
+water-conservation|4|water conservation|물 절약
+biodiversity|5|biodiversity|생물 다양성
+community-garden|3|community gardening|공동 텃밭 가꾸기
+outdoor-light|4|light pollution|빛 공해
+neighborhood-noise|4|noise pollution|소음 공해
+wind-development|4|wind energy|풍력 에너지
+solar-development|3|solar power|태양광 발전
+wildlife-protection|3|wildlife protection|야생 동물 보호
+tree-planting|2|tree planting|나무 심기
+local-recycling|2|recycling|재활용

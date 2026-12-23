@@ -150,9 +150,17 @@ it('C02, F04 keeps aligned English and Korean segments, matching particles and a
  expect(rows.get('drill:play-sis:play-tennis')?.en).toContain('often plays tennis')
  expect(rows.has('drill:play-tradition:game-video')).toBe(false)
  expect(rows.has('drill:office-accountability:work-arrange')).toBe(false)
+ expect(rows.get('drill:people-iam:role-electrician')?.en).toBe("I'm an electrician.")
+ expect(rows.get('drill:people-iam:role-doctor')?.ko).toBe('저는 의사예요.')
+ expect(rows.get('drill:shop-try:shop-shirt')?.alt).toContain('Can I try on this shirt?')
+ expect(rows.get('drill:shop-head:shop-cap')?.ko).toContain('써 봐도')
+ expect(rows.has('drill:shop-size:shop-fan')).toBe(false)
+ expect(rows.has('drill:shop-install:shop-shirt')).toBe(false)
+ expect(rows.get('drill:debate-missing:road-safety')?.alt).toContain('Road safety was not mentioned in the article.')
  const sentences=new Set<string>()
  for(const item of rows.values()){
    const normalized=item.en.toLowerCase().replace(/[^a-z0-9é]/g,'')
+   if(item.level>2&&item.alt?.some(s=>!/^[A-Z].+[.!?]$/.test(s)))throw Error('Alternative '+item.id)
    if(sentences.has(normalized)||!item.tip||!item.grammar||!item.slot||!item.ko||!item.en||
      item.level>=7&&(!item.literal||!item.chunks||item.chunks.length<3||item.chunks.some(v=>!v[1])))throw Error('Invalid '+item.id)
    sentences.add(normalized)

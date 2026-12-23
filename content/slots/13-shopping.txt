@@ -1,0 +1,132 @@
+# Demonstratives keep the speaker pointing at a particular item in a store.
+@쇼핑|noun|shop-item,wearable,garment,wear-upper
+shop-tee|0|this T-shirt|이 티셔츠
+shop-shirt|0|this shirt|이 셔츠
+shop-dress|0|this dress|이 원피스
+shop-coat|0|this coat|이 코트
+@쇼핑|noun|shop-item,wearable,garment,wear-head
+shop-hat|0|this hat|이 모자
+@쇼핑|noun|shop-item,wearable,garment,wear-upper
+shop-skirt|0|this skirt|이 치마
+shop-sweater|1|this sweater|이 스웨터
+shop-suit|1|this suit|이 정장
+shop-jacket|1|this jacket|이 재킷
+shop-hoodie|1|this hoodie|이 후드 티
+shop-uniform|1|this uniform|이 유니폼
+shop-cardigan|2|this cardigan|이 카디건
+shop-vest|2|this vest|이 조끼
+shop-raincoat|1|this raincoat|이 비옷
+@쇼핑|noun|shop-item,wearable,garment,wear-head
+shop-cap|1|this baseball cap|이 야구 모자
+@쇼핑|noun|shop-item,wearable,garment,wear-upper
+shop-blouse|2|this blouse|이 블라우스
+shop-parka|3|this parka|이 파카
+shop-blazer|3|this blazer|이 블레이저
+shop-swimsuit|2|this swimsuit|이 수영복
+shop-apron|2|this apron|이 앞치마
+shop-turtleneck|3|this turtleneck|이 목폴라
+shop-windbreaker|3|this windbreaker|이 바람막이
+@쇼핑|noun|shop-item,wearable,wear-body
+shop-belt|1|this belt|이 벨트
+@쇼핑|noun|shop-item,wearable,wear-body,wrap-gift
+shop-ring|1|this ring|이 반지
+shop-watch|1|this watch|이 손목시계
+shop-necklace|2|this necklace|이 목걸이
+shop-bracelet|2|this bracelet|이 팔찌
+shop-scarf|1|this scarf|이 목도리
+shop-tie|1|this tie|이 넥타이
+@쇼핑|noun|shop-item,wearable,wear-head
+shop-helmet|2|this helmet|이 헬멧
+@쇼핑|noun|shop-item,portable
+shop-bag|0|this bag|이 가방
+shop-box|0|this box|이 상자
+@쇼핑|noun|shop-item,portable,wrap-gift
+shop-toy|0|this toy|이 장난감
+@쇼핑|noun|shop-item,portable
+shop-cup|0|this cup|이 컵
+@쇼핑|noun|shop-item,portable,wrap-gift
+shop-pen|0|this pen|이 펜
+@쇼핑|noun|shop-item,portable
+shop-umbrella|1|this umbrella|이 우산
+shop-backpack|1|this backpack|이 배낭
+@쇼핑|noun|shop-item,portable,wrap-gift
+shop-wallet|1|this wallet|이 지갑
+@쇼핑|noun|shop-item,portable
+shop-purse|2|this purse|이 핸드백
+shop-suitcase|1|this suitcase|이 여행 가방
+@쇼핑|noun|shop-item,portable,wrap-gift
+shop-mug|1|this mug|이 머그잔
+@쇼핑|noun|shop-item,portable
+shop-lunch|1|this lunch box|이 도시락통
+shop-bottle|1|this water bottle|이 물병
+@쇼핑|noun|shop-item,portable,wrap-gift
+shop-notebook|1|this notebook|이 공책
+@쇼핑|noun|shop-item,portable
+shop-case|1|this pencil case|이 필통
+shop-plate|1|this plate|이 접시
+shop-cushion|2|this cushion|이 쿠션
+shop-blanket|1|this blanket|이 담요
+shop-towel|1|this towel|이 수건
+@쇼핑|noun|shop-item,portable,wrap-gift
+shop-frame|2|this picture frame|이 액자
+@쇼핑|noun|shop-item,portable
+shop-ball|1|this soccer ball|이 축구공
+@쇼핑|noun|shop-item,portable,wrap-gift
+shop-doll|1|this doll|이 인형
+@쇼핑|noun|shop-item,portable
+shop-mat|2|this yoga mat|이 요가 매트
+shop-basket|1|this basket|이 바구니
+@쇼핑|noun|shop-item,portable,wrap-gift
+shop-candle|2|this candle|이 양초
+shop-vase|2|this vase|이 꽃병
+@쇼핑|noun|shop-item,portable
+shop-pan|2|this frying pan|이 프라이팬
+@쇼핑|noun|shop-item,portable,wrap-gift
+shop-mirror|1|this mirror|이 거울
+shop-album|2|this photo album|이 사진첩
+@쇼핑|noun|shop-item,portable
+shop-cover|2|this phone case|이 휴대폰 케이스
+@쇼핑|noun|shop-item,appliance
+shop-fan|1|this fan|이 선풍기
+@쇼핑|noun|shop-item,appliance,ship-large,repairable
+shop-tv|1|this TV|이 텔레비전
+@쇼핑|noun|shop-item,appliance,repairable
+shop-camera|1|this camera|이 카메라
+@쇼핑|noun|shop-item,appliance
+shop-radio|1|this radio|이 라디오
+@쇼핑|noun|shop-item,appliance,repairable
+shop-laptop|1|this laptop|이 노트북
+shop-phone|1|this phone|이 휴대폰
+@쇼핑|noun|shop-item,appliance,ship-large,repairable
+shop-oven|2|this oven|이 오븐
+@쇼핑|noun|shop-item,appliance
+shop-blender|2|this blender|이 믹서
+shop-toaster|2|this toaster|이 토스터
+@쇼핑|noun|shop-item,appliance,ship-large,repairable
+shop-fridge|1|this refrigerator|이 냉장고
+shop-washer|2|this washing machine|이 세탁기
+@쇼핑|noun|shop-item,appliance,repairable
+shop-cleaner|2|this vacuum cleaner|이 진공청소기
+@쇼핑|noun|shop-item,appliance
+shop-dryer|2|this hair dryer|이 헤어드라이어
+shop-speaker|2|this portable speaker|이 휴대용 스피커
+@쇼핑|noun|shop-item,appliance,repairable
+shop-tablet|2|this tablet|이 태블릿
+@쇼핑|noun|shop-item,appliance
+shop-keyboard|2|this keyboard|이 키보드
+@쇼핑|noun|shop-item,appliance,repairable
+shop-machine|2|this coffee maker|이 커피 메이커
+shop-rice|2|this rice cooker|이 전기밥솥
+shop-air|3|this air purifier|이 공기 청정기
+shop-printer|2|this printer|이 프린터
+@쇼핑|noun|shop-item,furniture
+shop-bed|0|this bed|이 침대
+shop-desk|0|this desk|이 책상
+shop-table|0|this table|이 탁자
+shop-chair|0|this chair|이 의자
+shop-sofa|1|this sofa|이 소파
+shop-shelf|1|this bookshelf|이 책장
+shop-dresser|2|this dresser|이 서랍장
+shop-cabinet|2|this cabinet|이 수납장
+shop-stool|2|this stool|이 스툴
+shop-bench|1|this bench|이 벤치

@@ -1,0 +1,73 @@
+# Roles in a community. Adjective and noun include the correct spoken article.
+@사회|noun|occupation,public-work
+role-teacher|0|a teacher|교사
+role-doctor|0|a doctor|의사
+role-nurse|1|a nurse|간호사
+role-farmer|1|a farmer|농부
+role-cook|1|a cook|요리사
+role-artist|1|an artist|예술가
+role-singer|1|a singer|가수
+role-driver|1|a bus driver|버스 기사
+role-baker|1|a baker|제빵사
+role-pilot|1|a pilot|조종사
+role-firefighter|1|a firefighter|소방관
+role-dentist|1|a dentist|치과 의사
+role-police|1|a police officer|경찰관
+role-writer|1|a writer|작가
+role-actor|1|an actor|배우
+role-musician|1|a musician|음악가
+role-mechanic|2|a mechanic|정비사
+role-vet|2|a veterinarian|수의사
+role-librarian|2|a librarian|사서
+role-reporter|2|a reporter|기자
+role-scientist|2|a scientist|과학자
+role-photographer|2|a photographer|사진작가
+role-barista|2|a barista|바리스타
+role-carpenter|2|a carpenter|목수
+role-mail|2|a mail carrier|우편 집배원
+role-guide|2|a tour guide|관광 안내원
+role-chef|2|a chef|셰프
+role-coach|2|a basketball coach|농구 코치
+role-builder|2|a construction worker|건설 노동자
+role-engineer|2|an engineer|엔지니어
+role-architect|2|an architect|건축가
+role-plumber|2|a plumber|배관공
+role-designer|2|a fashion designer|패션 디자이너
+role-electrician|3|an electrician|전기 기사
+role-pharmacist|3|a pharmacist|약사
+role-florist|3|a florist|플로리스트
+role-translator|3|a translator|번역가
+role-interpreter|3|an interpreter|통역사
+role-paramedic|3|a paramedic|응급 구조사
+role-worker|3|a social worker|사회복지사
+role-therapist|3|a physical therapist|물리치료사
+role-lawyer|2|a lawyer|변호사
+role-attendant|2|a flight attendant|항공 승무원
+role-salon|2|a hairdresser|미용사
+role-diver|3|a rescue diver|구조 잠수사
+role-doc|4|a documentary filmmaker|다큐멘터리 감독
+role-archaeologist|4|an archaeologist|고고학자
+role-biologist|4|a marine biologist|해양 생물학자
+role-meteorologist|4|a meteorologist|기상학자
+role-inspector|4|a building inspector|건축물 검사관
+role-urban|4|an urban planner|도시 계획가
+role-cartographer|5|a cartographer|지도 제작자
+role-curator|4|a museum curator|박물관 학예사
+role-conductor|3|an orchestra conductor|오케스트라 지휘자
+role-conservator|5|an art conservator|미술품 보존 전문가
+@직장|noun|occupation,company-role
+role-sales|2|a sales representative|영업 담당자
+role-accountant|2|an accountant|회계사
+role-developer|2|a software developer|소프트웨어 개발자
+role-editor|2|an editor|편집자
+role-product|3|a product designer|제품 디자이너
+role-copywriter|3|a copywriter|광고 문안 작성자
+role-producer|3|a radio producer|라디오 프로듀서
+role-assistant|2|an office assistant|사무 보조원
+role-receptionist|2|a receptionist|접수 담당자
+role-analyst|3|a data analyst|데이터 분석가
+role-auditor|4|an auditor|회계 감사인
+role-stage|3|a stage manager|무대 감독
+role-sound|3|a sound engineer|음향 엔지니어
+role-consultant|3|a management consultant|경영 컨설턴트
+role-researcher|4|a market researcher|시장 조사원

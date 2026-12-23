@@ -104,12 +104,13 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
   if(value.exception.has(id)){skipped.add(slot+':'+id);continue}
   const render=source=>fill(source,value.forms)
   const sentence=render(en)
-  const first=+level===2?sentence:sentence[0].toUpperCase()+sentence.slice(1)
+  const format=text=>+level===2?text:text.charAt(0).toUpperCase()+text.slice(1)
+  const first=format(sentence)
   const translation=render(ko)
   const chunks=first.split('~')
   const english=chunks.join(' ')
   const parts=literal?render(literal).split('~'):[]
-  const expected=alt?alt.split(';').map(render):[]
+  const expected=alt?alt.split(';').map(render).map(format):[]
   const label=id+' / '+slot
   assert(!/[{}]|  |\s~|~\s/.test(first+translation+parts.join('~')+expected.join(' ')),label+' unresolved template')
   assert(chunks.every(s=>s.length)&&(!parts.length||parts.length===chunks.length&&parts.every(s=>s.length)),label+' missing gloss')
@@ -118,7 +119,7 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
   assert(+level===2||/[.?!]$/.test(english),label+' missing punctuation')
   assert(!/\ba (?:[aei]|o(?!ne\b)|u(?!ni|se|til|su))|\ban [bcdfgjklmpqrstvwxz]/i.test(english),label+' review indefinite article')
   if(+level>=7)assert(english.split(/\s+/).length>=(+level===7?12:18),label+' short for level')
-  assert(expected.every(s=>s!==english&&!/[가-힣]/.test(s)),label+' invalid alternative')
+  assert(expected.every(s=>s&&s!==english&&!/[가-힣{}~]/.test(s)&&(+level===2||/^[A-Z].+[.?!]$/.test(s))),label+' invalid alternative')
   if(reserve.has(key(english))||alternatives.has(key(english))){
     if(process.argv.includes('--omitted'))console.log('Omitted',id,slot,english)
     duplicates++

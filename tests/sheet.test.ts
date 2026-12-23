@@ -39,3 +39,21 @@ it('C05 reads UTF-16 and Korean legacy CSV, and keeps ordinary words that resemb
  expect(hasHeader([['Meaning','Sentence'],['안녕','Hi.']])).toBe(true)
  await expect(parseSheet(new File([data],'test.docx'))).rejects.toThrow(/XLSX/)
 })
+it('C04 keeps names and abbreviations together while respecting intentional line breaks',()=>{
+ const lines=[
+  'Dr. Lee and Mr. Kim met at 8 a.m. on Jan. 5.',
+  'Did A. B. Cole pay $3.50?',
+  'We waited on St. Paul Street.',
+  'The bus came at 6 p.m.',
+  'Meet me later.','He chose plan A.','We chose plan B.',
+  'She said, “See you soon!”','Will you join us?'
+ ]
+ const split=()=>splitText(lines.join(' ')+'\r\nA second line\nOne last line','sentences').map(([en])=>en)
+ const expected=[...lines,'A second line','One last line']
+ expect(split()).toEqual(expected)
+ const previous=Intl.Segmenter
+ try{
+  Object.defineProperty(Intl,'Segmenter',{value:undefined})
+  expect(split()).toEqual(expected)
+ }finally{Object.defineProperty(Intl,'Segmenter',{value:previous})}
+})

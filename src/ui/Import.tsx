@@ -1,6 +1,7 @@
 import { useMemo,useState } from 'react'
 import { ArrowLeft, Download, Share2, Upload, Check } from 'lucide-react'
 import {useApp} from '../app'
+import {tagNames} from '../storage/organize'
 import {extractForms} from '../content/forms'
 import {bookmark,inSense} from '../domain/senses'
 import { type Item,type Meta,emptyMeta,uid,dateKey } from '../domain/model'
@@ -89,6 +90,9 @@ export function ImportDialog({close}:{close:()=>void}){
  const {profile:p,bank,update,notifyStored}=useApp()
  const [method,setMethod]=useState<'single'|'lines'|'sentences'|'words'|'file'>('single')
  const [input,setInput]=useState('')
+ const [sentences,setSentences]=useState<string>()
+ const boundaries=method==='sentences'&&sentences!==undefined
+ const divided=boundaries?sentences.split(/\r?\n/).map(v=>v.trim()).filter(Boolean):[]
  const [korean,setKorean]=useState('')
  const [example,setExample]=useState('')
  const [folder,setFolder]=useState('기본')
@@ -154,6 +158,11 @@ export function ImportDialog({close}:{close:()=>void}){
  }
  function loadText(){
   if(method==='file')return
+  if(method==='sentences'){
+    if(boundaries)start(divided.map(line=>[line,'']))
+    else setSentences(splitText(input,'sentences').map(([en])=>en).join('\n'))
+    return
+  }
   const rows=method==='single'?[[input.trim(),korean.trim(),example.trim()]]:splitText(input,method)
   start(method==='words'&&roots?extractForms(rows):rows)
  }
@@ -166,7 +175,7 @@ export function ImportDialog({close}:{close:()=>void}){
     const id=!custom&&base?base.id:'user-'+uid()
     const m=p.meta[id]??emptyMeta()
     entries[id]={...m,updated:Date.now(),...(!custom&&base?bookmark(base):{saved:true}),folder:row.folder.trim()||folder.trim()||'기본',
-     tags:row.tags.split(/[,#]/).map(t=>t.trim()).filter(Boolean),
+     tags:tagNames(row.tags),
      ...(custom?{custom:{id,en:en.trim(),ko:ko.trim(),example:example.trim(),topic:'내 자료',grade:base?.grade??1,level:levelOf(en)}}:{})}
   }
   update(prev=>({...prev,meta:{...prev.meta,...entries}}))
@@ -188,9 +197,17 @@ export function ImportDialog({close}:{close:()=>void}){
     {single?<><label>영어<input value={input} maxLength={3000} onChange={e=>setInput(e.target.value)} placeholder="예: take a break" lang="en"/></label>
      <label>뜻 또는 해석<input value={korean} maxLength={3000} onChange={e=>setKorean(e.target.value)} placeholder="예: 잠시 쉬다"/></label>
      <label>예문 (선택)<input value={example} maxLength={3000} onChange={e=>setExample(e.target.value)} placeholder="Let's take a break."/></label>
-    </>:<label>{method==='lines'?'한 줄에 하나씩 입력하세요':'영어 지문을 붙여 넣으세요'}<textarea rows={7} value={input} maxLength={100000} onChange={e=>setInput(e.target.value)} placeholder={method==='lines'?'coffee | 커피\nmorning | 아침':'I love coffee. I drink it every morning.'}/></label>}
+    </>:boundaries?<div className="stack tight">
+      <div className="spread wrap"><strong>분리한 문장 {divided.length}개</strong>
+       <button type="button" className="text-action" onClick={()=>{setSentences(undefined);setError('')}}><ArrowLeft size={16}/>원문으로</button>
+      </div>
+      <label>한 줄에 한 문장씩 확인하세요
+       <textarea rows={8} lang="en" value={sentences} maxLength={100000} onChange={e=>setSentences(e.target.value)}/>
+      </label>
+      <small>줄을 바꾸면 문장이 나뉘고, 줄바꿈을 지우면 한 문장으로 합쳐져요. 다음 화면에서 뜻을 추가할 수 있어요.</small>
+    </div>:<label>{method==='lines'?'한 줄에 하나씩 입력하세요':'영어 지문을 붙여 넣으세요'}<textarea rows={7} value={input} maxLength={100000} onChange={e=>setInput(e.target.value)} placeholder={method==='lines'?'coffee | 커피\nmorning | 아침':'I love coffee. I drink it every morning.'}/></label>}
     {method==='words'&&<Toggle label="원형으로 묶기" note="사전에 등록된 활용형은 같은 단어로 묶어요. 예를 들어 went는 go로 저장해요." checked={roots} onChange={setRoots}/>}
-    <button className="primary" disabled={!input.trim()} onClick={loadText}>추가할 내용 확인</button>
+    <button className="primary" disabled={boundaries?!divided.length:!input.trim()} onClick={loadText}>{method==='sentences'&&!boundaries?'문장별로 나누기':'추가할 내용 확인'}</button>
    </>}
    </>:<>
     <button className="text-action" onClick={()=>setData([])}><ArrowLeft size={16}/> 다시 입력하기</button>

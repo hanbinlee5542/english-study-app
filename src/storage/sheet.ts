@@ -1,3 +1,4 @@
+import {splitPassage} from '../domain/passage'
 import { strToU8, unzipSync, zipSync } from 'fflate'
 import type { Item,Meta } from '../domain/model'
 import {asWords,normalize} from '../domain/grade'
@@ -233,8 +234,7 @@ export function splitText(text:string,method:'lines'|'words'|'sentences'):string
   return [...new Set(matches.map(w=>w.toLowerCase()))].map(w=>[w,''])
  }
  if(method==='sentences'){
-  const segmenter=new Intl.Segmenter('en',{granularity:'sentence'})
-  return [...segmenter.segment(text)].flatMap(s=>s.segment.trim()?[[s.segment.trim(),'']]:[])
+  return splitPassage(text).map(sentence=>[sentence,''])
  }
  return text.split(/\r?\n/).filter(l=>l.trim()).map(l=>l.split(/\t|\s+[-–]\s+|\|/).map(v=>v.trim()))
 }

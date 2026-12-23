@@ -1,0 +1,43 @@
+recharge|I need to recharge my phone before we leave.|출발하기 전에 휴대폰을 다시 충전해야 해요.|충전한다는 동사 charge 앞에 re-를 붙이면 다시 채운다는 뜻이 돼요.
+unplug|Did you unplug the charger?|충전기 플러그 뽑았어요?|전원에서 분리할 때 쓰는 말이에요.
+reboot|I had to reboot my laptop twice.|노트북을 두 번이나 다시 시작해야 했어요.|기기가 꺼졌다가 운영 체제가 다시 시작될 때 써요.
+uninstall|How do I uninstall this app?|이 앱은 어떻게 삭제하나요?|설치된 프로그램을 기기에서 제거할 때 써요.
+reconnect|My phone took a minute to reconnect to Wi-Fi.|휴대폰이 와이파이에 다시 연결되는 데 1분 걸렸어요.|다시 연결되는 대상 앞에 to를 써요.
+zoom|Can you zoom in on the map?|지도를 좀 확대해 줄래요?|zoom in은 확대, zoom out은 축소하는 동작이에요.
+rotate|Rotate the picture to the left.|사진을 왼쪽으로 돌리세요.|중심을 기준으로 방향을 바꿀 때 써요.
+resize|How can I resize this image?|이 이미지 크기는 어떻게 바꾸나요?|이미지의 일부를 잘라 내는 동작은 crop이라고 해요.
+redo|I had to redo the last part of the video.|영상 마지막 부분을 다시 만들어야 했어요.|do의 불규칙한 변화가 그대로 이어져서 과거형은 redid예요.
+erase|I didn't mean to erase the whole page.|페이지 전체를 지우려던 건 아니었어요.|I didn't mean to 뒤에 실수로 한 일을 이어요.
+reload|Try to reload the page.|페이지를 새로 불러와 보세요.|이미 열어 둔 페이지를 다시 불러올 때 써요.
+unmute|Could you unmute your microphone?|마이크 음소거를 풀어 주실 수 있나요?|화상 회의에서 짧게 Could you unmute yourself?라고도 해요.
+rewind|Can you rewind the video a few seconds?|영상을 몇 초만 뒤로 돌려 줄래요?|wind는 여기서 바람이 아니라 감는 동작이라 뒤쪽이 find와 같은 소리예요.
+fast-forward|Let's fast-forward to the end.|끝부분까지 빨리 돌려 보자.|어디까지 넘길지는 to 뒤에 말해요.
+unsubscribe|I'd like to unsubscribe from these emails.|이 이메일 구독을 해지하고 싶어요.|구독을 중단할 대상 앞에 from을 써요.
+unfollow|You can unfollow an account at any time.|언제든지 계정 팔로우를 취소할 수 있어요.|더는 소식을 받아 보고 싶지 않을 때 써요.
+unblock|How can I unblock this number?|이 번호의 차단을 어떻게 해제하나요?|block으로 막아 두었던 연락을 다시 허용할 때 써요.
+deactivate|Can I deactivate my account for a month?|제 계정을 한 달 동안 비활성화할 수 있을까요?|기능을 꺼 두는 동작이에요. 기록을 지우는 delete와 구분해요.
+vibrate|I felt my phone vibrate in my pocket.|주머니에서 휴대폰이 진동하는 게 느껴졌어요.|feel 뒤에 대상과 동사원형을 이어서 느낀 동작을 말해요.
+offline|Does this app have an offline mode?|이 앱에는 오프라인 모드가 있나요?|인터넷에 연결되지 않은 상태를 가리켜요.
+wired|I still use wired headphones.|저는 아직 유선 헤드폰을 써요.|선 없이 연결하는 제품은 wireless라고 해요.
+analog|My grandfather wears an analog watch.|할아버지는 바늘이 있는 아날로그시계를 차세요.|시곗바늘은 영어로 hands라고 불러요.
+rechargeable|This flashlight uses rechargeable batteries.|이 손전등은 충전식 배터리를 써요.|동사 recharge에 -able을 붙이면 다시 충전할 수 있다는 뜻이에요.
+wearable|A smartwatch is a wearable device.|스마트워치는 몸에 착용하는 기기예요.|몸에 걸치거나 차는 기기를 설명할 때 써요.
+hands-free|This speaker lets me make hands-free calls.|이 스피커로 휴대폰을 손에 들지 않고 통화할 수 있어요.|두 손을 다른 일에 쓸 수 있다는 뜻이에요.
+cordless|I bought a small cordless vacuum.|작은 무선 청소기를 샀어요.|전원 코드 없이 쓸 수 있는 가전제품에 자주 써요.
+water-resistant|Is this watch water-resistant?|이 시계는 생활 방수가 되나요?|물에 어느 정도 견딘다는 뜻이에요. 정도는 제품에 따라 달라요.
+blurry|The photo came out blurry.|사진이 흐리게 나왔어요.|찍고 난 사진이 어떻게 나왔는지 말할 때 come out 뒤에 형용사를 써요.
+pixelated|The picture looks pixelated on a big screen.|큰 화면에서 보니 사진의 화소가 깨져 보여요.|작은 네모 칸이 도드라져 보일 때 쓰는 표현이에요.
+visible|Is the text visible from the back row?|맨 뒷줄에서도 글자가 보이나요?|어느 위치에서 보이는지 from 뒤에 말해요.
+invisible|The tiny mark is almost invisible.|그 작은 자국은 거의 보이지 않아요.|visible 앞에 in-을 붙여 보이지 않는다는 뜻이 돼요.
+outdated|The map on the website is outdated.|웹사이트에 있는 지도는 오래돼서 지금과 맞지 않아요.|정보나 방식이 현재와 맞지 않을 때 써요.
+user-friendly|The new menu is very user-friendly.|새 메뉴는 정말 사용하기 편해요.|처음 쓰는 사람도 다루기 쉽다는 뜻이에요.
+responsive|The screen is more responsive now.|이제 화면이 더 빠르게 반응해요.|터치나 입력에 바로 반응하는 기기를 설명할 때 써요.
+readable|The text is still readable on my phone.|휴대폰에서도 글씨를 읽을 수는 있어요.|화면의 글씨가 알아볼 수 있을 만큼 선명한지 말할 때 써요.
+clickable|The blue text is clickable.|파란색 글씨는 클릭할 수 있어요.|click에 -able을 붙여 클릭할 수 있다는 뜻을 만들어요.
+keyword|Try a different keyword.|다른 검색어로 찾아보세요.|원하는 정보를 찾을 때 입력하는 핵심 단어예요.
+pop-up|A pop-up covered the whole screen.|팝업 창이 화면을 전부 가렸어요.|화면 위에 갑자기 뜨는 작은 창을 말해요.
+checkbox|Select the checkbox next to your name.|이름 옆의 확인란을 선택하세요.|확인란을 선택하는 동작은 check the box라고도 해요.
+drop-down|Pick your language from the drop-down menu.|펼침 메뉴에서 언어를 고르세요.|누르면 아래로 목록이 펼쳐지는 메뉴예요.
+slider|Move the slider to adjust the volume.|슬라이더를 움직여 음량을 조절하세요.|값을 조금씩 바꿀 수 있는 조절 막대예요.
+template|I used a free template for my invitation.|초대장을 만들 때 무료 서식을 썼어요.|내용을 바꿔서 쓸 수 있는 기본 틀이에요.
+timestamp|The timestamp shows when the photo was taken.|시간 표시를 보면 사진을 언제 찍었는지 알 수 있어요.|파일이나 메시지에 남은 날짜와 시각 정보를 말해요.

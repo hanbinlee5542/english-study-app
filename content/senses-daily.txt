@@ -116,3 +116,12 @@ column|4|여행|명사|기둥/원기둥|건물의 지붕을 받치는 구조물|
 panel|2|사회/직장|명사|토론자단/토론자들/패널/토론단|청중의 질문에 답하는 전문가들|The panel took questions from the audience.|토론자들이 청중의 질문을 받았어요.
 panel|3|학교/직장|명사|심사단/심사 위원단/심사위원단/심사 위원회|수상자를 고르는 사람들|A panel of judges chose the winner.|심사위원단이 우승자를 선정했어요.
 panel|3|기술|명사|조작판/패널/제어판|버튼과 스위치가 모여 있는 부분|The buttons are on the front panel.|버튼은 앞쪽 조작판에 있어요.
+bear|0|자연|명사|곰/곰 한 마리|숲에 사는 큰 동물을 말할 때|A bear came out of the woods.|숲에서 곰이 한 마리 나왔어요.
+bear|3|감정/일상|동사|견디다/참다/감당하다|소음이 너무 심할 때|I can't bear the noise.|그 소음을 참을 수가 없어요.
+bear|4|직장/사회|동사|부담하다/떠맡다/지다|비용이나 책임을 맡을 때|Who will bear the cost of repairs?|수리 비용은 누가 부담하나요?
+bear|4|사회/일상|동사|지니다/가지고 있다/띠다|이름이나 표시가 적혀 있을 때|Each box bears the maker's name.|상자마다 제작자의 이름이 적혀 있어요.
+bore|2|감정|동사|지루하게 하다/따분하게 하다|이야기에 흥미를 잃게 만들 때|I won't bore you with the details.|자세한 얘기로 지루하게 하진 않을게요.
+bore|3|감정|명사|지루한 사람/따분한 사람/재미없는 사람|함께 있으면 하품이 나는 상대|He can be a real bore at parties.|그 사람은 파티에서 정말 따분할 때가 있어요.
+bore|4|기술/일상|동사|구멍을 뚫다/뚫다|드릴로 나무판을 가공할 때|Use this drill to bore a hole in the wood.|이 드릴로 나무에 구멍을 뚫으세요.
+thrill|2|감정|동사|설레게 하다/열광시키다/흥분시키다|관객에게 짜릿한 즐거움을 줄 때|The final goal thrilled the crowd.|마지막 골에 관중이 열광했어요.
+thrill|3|감정/취미|명사|짜릿함/전율/설렘/스릴|처음 파도를 탈 때의 기분|I'll never forget the thrill of my first ride.|처음 탔을 때의 짜릿함을 절대 잊지 못할 거예요.

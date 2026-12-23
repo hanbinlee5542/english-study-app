@@ -284,7 +284,7 @@ it('C02, F04, C06 verifies bilingual examples against the learner dictionary and
   }
  }
  expect(report).toEqual({spellings,pairs:pairs.size,missingByGrade})
- expect(missingByGrade.slice(0,2)).toEqual([0,0])
+ expect(missingByGrade.slice(0,3)).toEqual([0,0,0])
  expect(findWord('toilet')?.related).toContain("Where's the restroom?")
  expect(inSense(findWord('toilet')!,'변기').related).toBeFalsy()
  for(const file of readdirSync('content/examples').filter(f=>f.endsWith('.txt'))){
@@ -525,6 +525,16 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
    formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss)
   expect(registered,lemma+' '+gloss).toBe(true)
  }
+ expect(word('Open this link in a new tab.','tab')).toEqual(['탭'])
+ expect(word('Put these drinks on my tab.','tab')).toEqual(['계산서'])
+ expect(word('Pull the tab to open the can.','tab')).toEqual(['손잡이'])
+ expect(word('They barred cars from the square.','barred')).toEqual(['금지하다'])
+ expect(word('I bought a bar of dark chocolate.','bar')).toEqual(['한 개'])
+ expect(word('We met at a small bar near the station.','bar')).toEqual(['술집'])
+ expect(word('Add a pinch of salt.','pinch')).toEqual(['한 꼬집'])
+ expect(word("I can't bear the noise.",'bear')).toEqual(['견디다'])
+ expect(word('A bear came out of the woods.','bear')).toEqual(['곰'])
+ expect(word('Why should they bear the cost?','bear')).toEqual(['부담하다'])
  expect(word('The music room is free.','free')).toEqual(['비어 있는'])
  expect(word('Admission is free today.','free')).toEqual(['무료인'])
  expect(word('They attribute the discrepancy to a sensor.','attribute')).toEqual(['원인을 돌리다'])

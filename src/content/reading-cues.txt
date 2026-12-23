@@ -897,3 +897,83 @@ fancy|화려한|@ restaurant/hotel/dinner
 fancy|~하고 싶다|do you @
 compact|소형의|@ camera/car
 compact|다지다|@ the soil
+pointer|포인터|move the @;mouse @
+pointer|조언|a few @;@ on public speaking
+tab|탭|new/browser @;open a @
+tab|계산서|on my/your/our @;pick up the @
+tab|손잡이|pull the @
+bar|막대|search/address/menu/tool/progress @
+bar|한 개|@ of chocolate/soap;@ of dark/milk chocolate
+bar|술집|at a small @;wine/sports @
+bar|카운터|sitting/sat at the @
+bar|금지하다|@ cars/people from
+banner|배너|click the @;@ at the top of the page
+banner|현수막|a welcome @;hung a @
+alert|알림|weather/news @;got an @
+alert|정신을 바짝 차린|stay/remain/keep @
+alert|알리다|@ the staff/police/manager
+follower|팔로워|more @ than i;instagram @
+follower|추종자|leader spoke to his @
+caption|설명 문구|@ for the photo/picture;photo @
+caption|자막|english/closed @;turn on the @
+thumbnail|미리 보기 이미지|click the @;video @
+thumbnail|엄지손톱|broke my @
+filter|필터|water/coffee/air @
+filter|사진 필터|black-and-white/photo @;@ on the photo
+filter|걸러 내다|@ the results;@ by price
+archive|보관소|online/digital @
+archive|보관하다|@ these messages/emails
+messenger|메신저|@ app
+messenger|전달자|@ arrived
+hotspot|무선 접속 지점|mobile/wi-fi @
+hotspot|인기 명소|tourist @
+pinch|두 손가락으로 오므리다|@ the screen
+pinch|꼬집다|@ my/his/her arm
+pinch|한 꼬집|a @ of
+undo|실행을 취소하다|@ the last change/edit
+undo|풀다|@ this/the knot/button
+dim|어둡게 하다|@ the screen/lights
+dim|어두운|too @ to;@ light/room
+domain|도메인|@ name
+domain|영역|my/his/her @ $
+toggle|전환 버튼|tap the @
+toggle|전환하다|@ between
+indicator|표시기|battery/charge @
+indicator|지표|@ of interest/growth
+preview|미리 보기|print @
+preview|미리 보다|can @;@ your post
+orientation|방향|screen/page @
+orientation|오리엔테이션|at @;student @
+gesture|손동작|made a @ for;hand @
+gesture|표시|a @ of thanks/goodwill
+gesture|손짓하다|@ toward/towards
+status|상태|order/flight/delivery @
+status|지위|social @
+retry|재시도|one/another @;@ button
+retry|다시 시도하다|please @;@ the download
+plaza|광장|main/town/central @
+plaza|쇼핑 단지|shopping @
+organizer|주최자|event @
+organizer|정리함|desk/drawer @
+sponsor|후원자|main/official @
+sponsor|후원하다|to @ the race/event
+bulletin|공지|school/weekly @
+bulletin|속보|news @
+poll|여론 조사|recent/opinion @;@ showed
+poll|투표|@ in our group chat
+poll|의견을 묻다|@ local residents
+ballot|투표용지|fold your @;@ in half
+ballot|투표|secret @
+petition|청원|signed/sign a/the @
+petition|청원하다|@ the city
+crossing|횡단보도|pedestrian/railroad @;a new @
+crossing|횡단|ferry/sea @
+bear|곰|a @ came out;polar/brown/black @
+bear|견디다|can't/cannot @;@ the noise/pain
+bear|부담하다|@ the cost/costs/responsibility
+bear|지니다|@ the maker's name;@ his/her name
+bore|지루하게 하다|@ you/me/us with;@ the audience
+bore|지루한 사람|a real @;such a @
+bore|구멍을 뚫다|@ a hole
+thrill|설레게 하다|@ the crowd/audience
+thrill|짜릿함|the @ of;a real @

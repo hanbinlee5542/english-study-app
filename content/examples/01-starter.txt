@@ -107,7 +107,6 @@ ten eleven|The store opens at ten, not eleven.|그 가게는 열한 시가 아�
 grass cow|The cow is eating grass.|소가 풀을 먹고 있어요.
 pig sheep|We saw a pig and two sheep.|돼지 한 마리와 양 두 마리를 봤어요.
 animal tiger|What animal has stripes like a tiger?|어떤 동물에게 호랑이 같은 줄무늬가 있나요?
-bear|A bear came out of the woods.|숲에서 곰이 한 마리 나왔어요.
 lion monkey|The monkey watched the lion from a tree.|원숭이는 나무 위에서 사자를 지켜봤어요.
 grandparent:grandparents|My grandparents live nearby.|조부모님은 근처에 사세요.|grandparent는 할아버지나 할머니 한 분을 가리켜요.
 mommy daddy|Mommy, where's Daddy?|엄마, 아빠는 어디 있어?

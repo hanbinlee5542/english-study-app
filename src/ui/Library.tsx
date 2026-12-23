@@ -9,6 +9,8 @@ import {formCandidates} from '../content/forms'
 import {expressionAt} from '../content/anchors'
 import {bookmark,favoriteChange,savedItem} from '../domain/senses'
 import {Grammar} from './Grammar'
+import {Organize} from './Organize'
+import {tagNames} from '../storage/organize'
 import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
 import { Explanation } from './Feedback'
 import { ImportDialog,ExportDialog } from './Import'
@@ -26,7 +28,7 @@ export function Words(){
  const [folderFilter,setFolder]=useState('')
  const [hide,setHide]=useState(false)
  const [tagFilter,setTag]=useState('')
- const [modal,setModal]=useState<'import'|'export'|'share'|null>(null)
+ const [modal,setModal]=useState<'import'|'export'|'share'|'organize'|null>(null)
  const [kind,setKind]=useState(0)
  const [favorite,setFavorite]=useState(false)
  const [topic,setTopic]=useState('')
@@ -111,6 +113,7 @@ export function Words(){
      {isGrammar?<Grammar query={query}/>:list.length?<><div className="spread wrap">
       <div className="library-summary">
        <strong>{!matches.direct.length?'예문·해설 검색 결과':folder||(!all?'저장한 표현':query?'검색 결과':'전체 자료')} {list.length.toLocaleString('ko-KR')}개</strong>
+       {!all&&<button className="text-action accent" onClick={()=>setModal('organize')}><Pencil size={15}/>선택 편집</button>}
        {!!complete&&<small>암기 완료 {complete.toLocaleString('ko-KR')}개</small>}
        {!!matches.direct.length&&!!matches.examples.length&&<button className="text-action accent" aria-pressed={examples} onClick={()=>{setExamples(!examples);setMax(25)}}>
         예문·해설 {matches.examples.length.toLocaleString('ko-KR')}개 {examples?'제외':'포함'}
@@ -144,7 +147,8 @@ export function Words(){
      </Empty>}
    </section>
    {modal==='import'&&<ImportDialog close={()=>{setModal(null);switchTab(0)}}/>}
-   {modal&&modal!=='import'&&<ExportDialog list={list} share={modal==='share'} close={()=>setModal(null)}/>}
+   {modal==='organize'&&<Organize list={list} folders={folders} tags={tags} close={()=>setModal(null)} viewFolder={folder=>{setModal(null);switchTab(0);setFolder(folder)}}/>}
+   {(modal==='export'||modal==='share')&&<ExportDialog list={list} share={modal==='share'} close={()=>setModal(null)}/>}
  </div>
 }
 
@@ -183,7 +187,7 @@ function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,e
    setEditing(m)
  }
  const save=()=>{
-   changeMeta(item.id,{...(!editing?.saved?bookmark(item):{}),folder:folder.trim()||'기본',memo,tags:[...new Set(tags.split(/[,#]/).map(t=>t.trim()).filter(Boolean))],
+   changeMeta(item.id,{...(!editing?.saved?bookmark(item):{}),folder:folder.trim()||'기본',memo,tags:tagNames(tags),
     ...(editing?.custom?{custom:{...editing.custom,ko:ko.trim(),example:example.trim()}}:{})},editing??undefined)
    setEditing(null)
    close()

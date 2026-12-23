@@ -139,3 +139,8 @@ mark{color:var(--strong);background:var(--tint)}
 .error-record div{font-weight:620;color:var(--success)}
 .error-record .text-action{justify-self:start}
 .errors .minor{margin-top:10px}
+.organize-list{max-height:min(46vh,360px)}
+.organize-list .export-row{align-items:center}
+.organize-list .export-row:has(:checked){color:var(--strong)}
+.organize-back{align-self:flex-start}
+.organize-preview{margin-top:-12px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}

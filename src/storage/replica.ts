@@ -5,7 +5,7 @@ import {mergeProfiles,same} from './merge'
 
 // An IDB readwrite transaction serializes the compare, merge and write in all tabs.
 // Every explicit reset changes the generation so an old tab cannot restore erased data.
-export async function commitLocal(user:string,base:LocalSnapshot,local:Profile){
+export async function commitLocal(user:string,base:LocalSnapshot,local:Profile,transform?:Update){
  return writeLocal(async tx=>{
  const profiles=tx.objectStore('profiles'),sync=tx.objectStore('sync')
  const head:LocalHead=await sync.get(headKey(user))??emptyHead
@@ -13,7 +13,9 @@ export async function commitLocal(user:string,base:LocalSnapshot,local:Profile){
  const changed=replaced||base.revision!==head.revision
  let disk=base.profile
  if(changed)disk=await readParts(profiles,user)
- const profile=replaced||local===base.profile?disk:!changed?local:mergeProfiles(local,disk,base.profile)
+ const merged=replaced||local===base.profile?disk:!changed?local:mergeProfiles(local,disk,base.profile)
+ // Apply conditional batch edits to the newest revision under the same write lock.
+ const profile=transform&&!replaced?transform(merged):merged
  const write=profile!==disk&&(!changed||!same(profile,disk))
  const revision=head.revision+Number(write)
  if(write){
@@ -57,7 +59,7 @@ export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:bool
    }else{
     const snapshot=latest.current
     if(!read&&!transform&&snapshot===previous.profile)return
-    const result=await commitLocal(user,previous,transform?transform(snapshot):snapshot)
+    const result=await commitLocal(user,previous,snapshot,transform)
     saved.current=result.snapshot
     const combined=result.snapshot.profile
     if(result.replaced){

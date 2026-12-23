@@ -104,7 +104,7 @@ before:하기_전에 / after:한_뒤에
 always / never:결코_~않다
 often frequently / rarely seldom
 sometimes occasionally
-usually normally
+usually normally:보통
 almost nearly
 perhaps maybe
 really truly
@@ -255,3 +255,9 @@ lucky / unlucky
 anger rage
 joy happiness pleasure / sadness
 thanks gratitude
+ad advertisement
+upstairs / downstairs
+indoors / outdoors
+forward:앞으로 / backward
+quietly / loudly
+luckily / unfortunately

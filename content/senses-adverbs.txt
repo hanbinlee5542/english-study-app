@@ -1,0 +1,36 @@
+anywhere|2|일상/여행|부사|어디든/어디에나/어디라도|원하는 장소를 자유롭게 고를 수 있을 때|You can sit anywhere you like.|마음에 드는 곳 어디든 앉아도 돼요.
+anywhere|2|일상/여행|부사|어딘가에/어딘가로/어디에|행선지가 있는지 물어볼 때|Are you going anywhere this weekend?|이번 주말에 어디 가세요?
+anywhere|2|일상|부사|아무 데도/어디에도/아무 곳에도|찾아봐도 물건이 보이지 않을 때|I can't find my keys anywhere.|열쇠를 아무 데서도 못 찾겠어요.
+ahead|2|일상/여행|부사|앞으로/앞에/전방에|시선이 향한 방향에 있는 거리|The station is just ahead.|역이 바로 앞에 있어요.
+ahead|2|일상/직장|부사|미리/앞서서|일어날 일에 대비할 때|Let's plan ahead for the trip.|여행 계획을 미리 세우자.
+ahead|3|취미|부사|앞서서/앞서/이기고|경기에서 점수가 더 높을 때|Our team is two points ahead.|우리 팀이 2점 앞서고 있어요.
+forward|2|일상|부사|앞으로/앞쪽으로|바라보는 방향으로 몸을 움직일 때|Please take one step forward.|한 걸음 앞으로 나와 주세요.
+forward|3|직장/기술|동사|전달하다/전송하다/전달해 주다|받은 이메일을 다른 사람에게 보낼 때|Could you forward that email to me?|그 이메일을 저에게 전달해 주시겠어요?
+forward|3|취미|명사|공격수/포워드|농구에서 선수의 포지션을 말할 때|She plays forward on our basketball team.|그녀는 우리 농구팀에서 포워드로 뛰어요.
+anyway|2|일상|부사|어쨌든/하여튼|다른 얘기를 끝내고 원래 화제로 돌아갈 때|Anyway, what were you saying?|어쨌든 무슨 얘기 하고 있었어요?
+anyway|2|일상|부사|그래도/그럼에도/어차피|비가 왔지만 계획을 그대로 실행할 때|It was raining, but we went anyway.|비가 왔지만 우리는 그래도 갔어요.
+actually|2|일상|부사|사실은/실은/사실|상대가 오해한 내용을 부드럽게 정정할 때|Actually, my name is June.|사실 제 이름은 준이에요.
+actually|2|일상/학교|부사|실제로/정말로|예상과 달리 효과가 있었다고 강조할 때|The idea actually worked!|그 아이디어가 실제로 통했어요!
+certainly|2|일상|부사|확실히/분명히/틀림없이|어떤 판단에 강한 확신을 보일 때|It certainly looks better now.|지금 보니 확실히 더 나아 보여요.
+certainly|2|일상/직장|부사|물론/그럼요/물론이죠|상대방의 요청에 흔쾌히 응답할 때|Certainly, I'll get you a chair.|물론이죠. 의자를 갖다 드릴게요.
+possibly|2|일상|부사|어쩌면/아마/어쩌면 ~일지도|가능성을 열어 두고 예상할 때|It could possibly snow tonight.|오늘 밤에 어쩌면 눈이 올지도 몰라요.
+possibly|3|일상/직장|부사|혹시/혹시라도|상대방에게 정중하게 부탁할 때|Could you possibly call me back?|혹시 저한테 다시 전화해 주실 수 있나요?
+exactly|2|일상|부사|정확히/정확하게/딱|도착 시각이 한 치의 오차도 없을 때|The train arrived at exactly noon.|기차가 정확히 정오에 도착했어요.
+exactly|2|일상|부사|바로/딱/정말로|자신이 원하던 것과 일치할 때|That's exactly what I wanted.|그게 바로 제가 원하던 거예요.
+normally|2|일상|부사|보통/대개/평소에는|평소의 습관을 설명할 때|I normally get up at seven.|저는 보통 일곱 시에 일어나요.
+normally|3|기술/건강|부사|정상적으로/평소대로|고장이 해결되어 기기가 잘 작동할 때|The printer is working normally again.|프린터가 다시 정상적으로 작동하고 있어요.
+ever|2|일상|부사|언젠가/혹시라도|앞으로 어떤 일이 생긴다면|If you ever need help, call me.|언젠가 도움이 필요하면 전화해요.
+ever|2|여행/일상|부사|한 번이라도/이전에/지금까지/언젠가|살면서 겪어 본 경험이 있는지 물을 때|Have you ever been to New York?|뉴욕에 한 번이라도 가 본 적 있어요?
+ever|3|일상/감정|부사|지금까지/여태껏/역대|경험 중 가장 좋았던 것을 꼽을 때|It's the best meal I've ever had.|지금까지 먹어 본 음식 중에 가장 맛있어요.
+rather|2|일상|부사|다소/꽤/약간|예상보다 정도가 강하다고 완곡하게 말할 때|The room was rather small.|방이 다소 작았어요.
+rather|2|일상|부사|차라리/오히려/그러느니|두 가지 중 하나를 더 선호할 때|I'd rather walk than take a taxi.|택시를 타느니 차라리 걷겠어요.
+directly|2|일상/여행|부사|곧장/곧바로/바로|다른 곳에 들르지 않고 이동할 때|We went directly to the station.|우리는 곧장 역으로 갔어요.
+directly|2|직장/일상|부사|직접/직접적으로|다른 사람을 거치지 않고 이야기할 때|Please contact me directly.|저에게 직접 연락해 주세요.
+clearly|2|일상/학교|부사|분명하게/또렷하게/명확하게|소리를 알아듣기 좋게 말할 때|Please speak slowly and clearly.|천천히 또렷하게 말해 주세요.
+clearly|3|일상/직장|부사|분명히/명백히/확실히|증거를 바탕으로 확신을 나타낼 때|Clearly, we need more time.|분명히 우리에게는 시간이 더 필요해요.
+simply|2|일상/학교|부사|간단히/쉽게/간단하게|복잡한 내용을 이해하기 좋게 바꿀 때|Can you explain it more simply?|좀 더 쉽게 설명해 주실 수 있나요?
+simply|2|일상|부사|단지/그저/그냥|다른 특별한 의도는 없다고 말할 때|I simply wanted to say thank you.|그저 고맙다고 말하고 싶었어요.
+sadly|2|감정/일상|부사|슬프게/슬픈 표정으로|기분이 얼굴에 드러나는 모습|She smiled sadly and said goodbye.|그녀는 슬프게 미소 지으며 작별을 고했어요.
+sadly|2|일상/감정|부사|안타깝게도/유감스럽게도/아쉽게도|좋지 않은 소식을 전할 때|Sadly, the concert was canceled.|안타깝게도 콘서트가 취소됐어요.
+altogether|2|쇼핑/일상|부사|모두 합쳐/전부 합해서/총/합계로|구입한 물건의 총액을 물을 때|How much is that altogether?|그거 모두 합쳐 얼마예요?
+altogether|3|일상|부사|전적으로/완전히/전부|어떤 의견에 동의하는 정도를 말할 때|I'm not altogether sure.|아주 확신하는 건 아니에요.

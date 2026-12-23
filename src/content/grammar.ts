@@ -63,6 +63,14 @@ export const grammar:GrammarEntry[]=[
  ['가능성과 허락','may / might / can + 동사원형','어떤 일이 일어날 수도 있을 때 may, might, could를 써요. 허락을 구할 때는 Can I…?, Could I…? 또는 좀 더 격식 있게 May I…?라고 물어요.','It might rain, so may I borrow your umbrella?','비가 올지도 모르는데 우산을 빌려도 될까요?'],
  ['조건을 나타내는 unless','unless + 주어 + 동사','unless는 보통 if … not과 비슷하게 ‘~하지 않는 한’이라는 뜻이에요. 미래 일을 말해도 조건을 나타내는 절에서는 보통 현재형을 써요.',"We'll walk unless it rains.",'비가 오지 않는 한 걸어갈 거예요.'],
  ['의문사 없는 간접의문문','whether / if + 주어 + 동사','예나 아니요로 답하는 질문을 문장 속에 넣을 때 whether나 if를 써요. whether 뒤에 or not을 붙여 양쪽 가능성을 보여 줄 수 있어요.',"I'm not sure whether the store is open.",'가게가 열려 있는지 잘 모르겠어요.'],
+ ['선호 표현','would rather + 동사원형 (+ than + 동사원형)','선택지 중 더 원하는 쪽을 먼저 말해요. 동사 앞에 to를 붙이지 않아요. 하고 싶지 않을 때는 would rather not을 써요.',"I'd rather wait here than walk in the rain.",'비를 맞으며 걷느니 여기서 기다리겠어요.'],
+ ['경험을 묻는 현재완료','Have you ever + 과거분사?','지금까지 한 번이라도 해 본 적이 있는지 물어요. 답할 때 경험이 없으면 never를 쓸 수 있어요. 구체적인 과거 시점이 나오면 보통 과거형을 써요.','Have you ever seen a whale?','고래를 본 적 있나요?'],
+ ['대안을 나타내는 표현','instead / instead of + 명사 또는 동사-ing','대안을 말한 뒤에 instead를 붙일 수 있어요. 무엇을 대신하는지도 말할 때는 instead of 뒤에 그 대상을 이어요.','I made tea instead of buying coffee.','커피를 사는 대신 차를 끓였어요.'],
+ ['방향과 장소를 나타내는 부사','go / come / stay + 장소 부사','upstairs, downstairs, abroad, indoors 같은 부사는 이동 방향이나 머무는 곳을 나타내요. 이때 go upstairs처럼 앞에 to를 붙이지 않아요.','We went upstairs after dinner.','저녁을 먹고 위층으로 올라갔어요.'],
+ ['막연한 장소 표현','somewhere / anywhere / nowhere / everywhere + 형용사','어딘지 정하지 않고 말할 때 써요. 형용사로 장소를 꾸밀 때는 somewhere warm처럼 뒤에 붙여요. nowhere만으로 부정의 뜻이 나요.',"Let's sit somewhere quiet.",'어디 조용한 곳에 앉자.'],
+ ['부정의 뜻을 가진 부사','주어 + hardly / rarely / seldom + 일반동사','hardly는 정도가 아주 낮을 때, rarely와 seldom은 횟수가 드물 때 써요. 이미 부정의 뜻이 있어서 같은 의미로 not을 덧붙이지 않아요.','I hardly ever watch TV.','저는 TV를 거의 보지 않아요.'],
+ ['정도를 나타내는 부사','very / quite / rather + 형용사 또는 부사','성질이나 동작이 어느 정도인지 덧붙여요. rather는 예상과 다르거나 조금 의외라는 느낌을 줄 수 있어요.','The soup was rather salty.','수프가 좀 짰어요.'],
+ ['문장 전체를 꾸미는 부사','Luckily / Unfortunately / Sadly, + 문장','문장 앞에서 뒤에 나오는 일에 대한 말하는 사람의 태도나 판단을 덧붙여요. 문두의 부사 뒤에는 흔히 쉼표를 써요.','Luckily, we caught the last bus.','다행히 우리는 막차를 탔어요.'],
  ['생략','(공통되거나 분명한 말) + 핵심 표현','상황상 뜻이 분명한 말은 가벼운 대화에서 생략하기도 해요. 완전한 문장과 함께 익혀 보세요.','Ready to go?','갈 준비 됐어?']
 ]
 

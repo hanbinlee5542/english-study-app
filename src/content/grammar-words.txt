@@ -40,7 +40,7 @@ be동사|동사|be
 비교급과 최상급|전치사|than
 비교급과 최상급|형용사|better best
 비교급과 최상급|부사|more most less
-부사|부사|usually often never sometimes always seldom
+부사|부사|usually often never sometimes always frequently regularly occasionally normally:보통
 권유와 희망|표현|would_you_like would_like would_like_to
 정중한 부탁|표현|would_you_mind
 수량 표현|표현|a_few a_little
@@ -51,3 +51,13 @@ be동사|동사|be
 요청 표현|표현|could_i_have
 구동사|표현|set_aside
 양보절|접속사|as:비록_이지만
+선호 표현|표현|would_rather
+선호 표현|부사|rather:차라리
+경험을 묻는 현재완료|부사|ever:한_번이라도
+대안을 나타내는 표현|부사|instead
+대안을 나타내는 표현|표현|instead_of
+방향과 장소를 나타내는 부사|부사|upstairs downstairs indoors outdoors abroad forward:앞으로 backward
+막연한 장소 표현|부사|somewhere anywhere nowhere everywhere
+부정의 뜻을 가진 부사|부사|seldom hardly rarely
+정도를 나타내는 부사|부사|very quite rather:다소
+문장 전체를 꾸미는 부사|부사|luckily unfortunately sadly:안타깝게도 clearly:분명히

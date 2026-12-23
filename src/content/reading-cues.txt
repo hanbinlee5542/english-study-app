@@ -440,3 +440,55 @@ fur|모피|made of real @;@ coat
 fur|털|soft gray @
 flood|홍수|the @ damaged;during/after the @
 flood|침수시키다|rain @;@ the/our basement
+society|사회|our/modern/today's @;@ as a whole
+society|학회|history/debating/literary @
+celebration|축하|calls for a @
+cinema|영화관|to the @;at the @
+cinema|영화|korean/french/american/world @
+association|협회|neighborhood/homeowners' @
+association|연관성|@ between
+association|연상|happy/negative/positive @ with
+nation|국가|from many/different @
+nation|국민|whole/entire @
+law|법학|studies/study/studied @;@ school;degree in @
+law|법칙|@ of motion/physics/gravity
+law|법|a new @;break/broke/pass/passed/obey the @;against the @
+national|국가의|@ flower/flag/park/anthem/team
+national|전국적인|@ contest/competition/survey
+national|국민|a french/german/japanese/british/chinese/korean @ $
+anywhere|어디든|@ you want/like
+anywhere|어딘가에|going/go @ this/tonight/tomorrow;going @ $
+anywhere|아무 데도|can't/cannot/couldn't find * * @;didn't go @
+ahead|앞으로|just/straight @;look @
+ahead|미리|plan/planned/planning/book/call @
+ahead|앞서서|points/point @
+forward|앞으로|step/steps/move/walk/lean @
+forward|전달하다|@ this/the/that email/message;@ it to
+forward|공격수|play/plays @ on
+anyway|어쨌든|^ @ what/let's/thank/thanks
+anyway|그래도|went @ $
+actually|사실은|^ @ my/i/we
+actually|실제로|@ happened/worked/works
+certainly|확실히|it/that/he/she @ is/looks/was
+certainly|물론|^ @ i'll;^ @ $
+possibly|어쩌면|it could/might @
+possibly|혹시|could you @;could i @
+exactly|정확히|at @;@ noon
+exactly|바로|that's @ what/why;is @ what/why
+normally|보통|i/we/they/you @ get/go/do;@ wake up
+normally|정상적으로|working/breathing/functioning @
+ever|한 번이라도|have/has/had/did you/we/he/she/they @
+ever|언젠가|if you/i/we @
+ever|지금까지|i've/we've @ eaten/had/seen/heard/visited/met;best/worst * @ $
+rather|다소|@ small/large/late/quiet/expensive/difficult/unusual
+rather|차라리|i'd/we'd/would/you'd/he'd/she'd/they'd @;would you @
+directly|곧장|went/head/go @ to
+directly|직접|contact/ask me/us @;speak/talk @ to
+clearly|분명하게|slowly and @;speak/see/hear @
+clearly|분명히|^ @ we/it/i/they
+simply|간단히|more @;put @
+simply|단지|i/we @ want/wanted
+sadly|슬프게|smiled @
+sadly|안타깝게도|^ @ the/i/it/we
+altogether|모두 합쳐|how much is it/that @;dollars @
+altogether|전적으로|not @ sure

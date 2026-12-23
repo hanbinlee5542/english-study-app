@@ -3583,34 +3583,34 @@
 1	사회	명사	flag	깃발/국기	flæɡ		The president stood next to the flag.	대통령은 국기 옆에 서 있었어요.
 1	사회	형용사	rich	부유한/풍부한	ɹɪtʃ		The story is about a rich man and a poor man.	부자와 가난한 남자에 관한 이야기예요.
 1	사회	형용사	poor	가난한/열악한	puɹ		The story is about a rich man and a poor man.	부자와 가난한 남자에 관한 이야기예요.
-2	사회	명사	society	사회	səˈsaɪəti
-2	사회	명사	community	지역 사회/공동체	kəˈmjunəti
-2	사회	명사	celebration	기념행사/축하	ˌsɛləˈbɹeɪʃən
-2	사회	명사	parade	퍼레이드/행진	pɚˈeɪd
-2	사회	명사	cinema	영화관/영화	ˈsɪnəmə
-2	사회	명사	association	협회/단체	əˌsoʊsiˈeɪʃən
-2	사회	명사	crowd	군중/사람들	kɹaʊd
+2	사회	명사	society	사회	səˈsaɪəti	[["2","사회","명사","사회","사람들이 관계를 맺고 함께 살아가는 전체","Technology is changing our society.","기술이 우리 사회를 바꾸고 있어요.",""],["3","학교/취미","명사","학회/협회/동아리/단체","관심 분야가 같은 사람들이 만든 모임","I joined the history society at school.","학교에서 역사 동아리에 가입했어요.",""]]
+2	사회	명사	community	지역 사회/공동체	kəˈmjunəti		The new park brought our community together.	새 공원이 우리 지역 사람들을 하나로 모았어요.	같은 지역에 살거나 관심사를 공유하는 사람들을 가리켜요.	a community center 주민 센터
+2	일상/사회	명사	celebration	기념행사/축하 행사/잔치	ˌsɛləˈbɹeɪʃən	[["2","일상/사회","명사","기념행사/축하 행사/잔치","도시가 세워진 날을 맞아 열린 큰 모임","We went to the city's anniversary celebration.","우리는 시 창립 기념행사에 갔어요.",""],["3","일상/감정","명사","축하/기념","기쁜 소식을 함께 즐기는 일","This calls for a celebration!","이건 축하할 일이네요!",""]]
+2	사회	명사	parade	퍼레이드/행진	pɚˈeɪd		A large crowd gathered to watch the parade.	퍼레이드를 보려고 많은 사람이 모였어요.	거리에서 여러 사람이 줄지어 행진하는 행사예요.
+2	사회/취미	명사	cinema	영화관/극장	ˈsɪnəmə	[["2","사회/취미","명사","영화관/극장","런던에서 새로 나온 작품을 보러 간 곳","We went to the cinema in London.","우리는 런던에서 영화관에 갔어요.","","","미국에서 영화 보러 가자는 말로는 go to the movies를 많이 써요.","a movie theater 영화관"],["3","취미/사회","명사","영화/영화 예술","한 나라의 영상 작품이나 예술 분야","She's studying Korean cinema.","그녀는 한국 영화를 공부하고 있어요.",""]]
+2	사회/직장	명사	association	협회/단체/조합	əˌsoʊsiˈeɪʃən	[["2","사회/직장","명사","협회/단체/조합","공통의 목적을 가진 사람들이 만든 조직","Our neighborhood association meets every month.","우리 동네 주민회는 매달 모여요.",""],["4","사회/학교","명사","연관성/관련성/관계","두 현상 사이에 연결 고리가 있을 때","The study found an association between sleep and mood.","연구에서 수면과 기분 사이의 연관성을 발견했어요.",""],["4","감정/일상","명사","연상/연상 작용","어떤 향을 맡고 기억이 떠오를 때","I have happy associations with that smell.","그 냄새를 맡으면 행복한 기억들이 떠올라요.",""]]
+2	사회	명사	crowd	군중/사람들	kɹaʊd		A large crowd gathered to watch the parade.	퍼레이드를 보려고 많은 사람이 모였어요.
 2	사회	명사	volunteer	자원봉사자/봉사자	ˌvɑlənˈtɪɹ	[["2","사회","명사","자원봉사자/봉사자","도움을 주는 사람","A volunteer showed us the way.","자원봉사자가 길을 알려 줬어요.",""],["3","사회","동사","자원하다/봉사하다/자원봉사하다","스스로 나서서 돕는 활동","I volunteer at the library on Saturdays.","토요일마다 도서관에서 자원봉사를 해요.",""]]
-2	사회	명사	childhood	어린 시절/유년기	ˈtʃaɪldˌhʊd
-2	사회	명사	century	세기	ˈsɛntʃɚi
-2	사회	명사	difference	차이	ˈdɪfɚəns
+2	사회	명사	childhood	어린 시절/유년기	ˈtʃaɪldˌhʊd		This song reminds me of my childhood.	이 노래를 들으면 어린 시절이 생각나요.	뒤에 다른 명사를 붙여 어린 시절과 관련된 것을 말할 수 있어요.	a childhood friend 어릴 적 친구
+2	사회	명사	century	세기	ˈsɛntʃɚi		This bridge was built in the last century.	이 다리는 지난 세기에 지어졌어요.	100년을 가리켜요. 세기를 말할 때는 보통 앞에 the를 붙여요.	in the twentieth century 20세기에
+2	사회	명사	difference	차이	ˈdɪfɚəns		What's the difference between these two plans?	이 두 요금제의 차이가 뭔가요?	둘을 비교할 때 between A and B를 붙여요.	tell the difference 차이를 구별하다
 2	여행/사회	명사	state	주/행정 구역	steɪt	[["2","여행/사회","명사","주/행정 구역","미국 지도","Which state do you live in?","어느 주에 살아요?",""],["3","일상/건강","명사","상태/상황","보존이나 건강","The old books are in a poor state.","오래된 책들의 상태가 나빠요.",""],["4","직장/학교","동사","명시하다/진술하다/말하다","사유를 밝힐 때","Please state your reason clearly.","이유를 명확히 밝혀 주세요.",""]]
-2	사회	명사	nation	국가/민족	ˈneɪʃən
-2	사회	명사	government	정부	ˈɡʌvɚmənt
-2	사회	명사	law	법/법률	lɔ
-2	사회	명사	war	전쟁	wɔɹ
-2	사회	명사	army	군대/육군	ˈɑɹmi
-2	사회	명사	soldier	군인/병사	ˈsoʊldʒɚ
-2	사회	명사	crime	범죄	kɹaɪm
-2	사회	명사	thief	도둑	θif
-2	사회	명사	prison	교도소/감옥	ˈpɹɪzən
-2	사회	명사	population	인구	ˌpɑpjəˈleɪʃən
-2	사회	명사	reporter	기자	ɹɪˈpɔɹtɚ
-2	사회	명사	ad	광고	æd
-2	사회	형용사	national	국가의/전국적인	ˈnæʃənəl
-2	사회	형용사	ordinary	평범한/보통의	ˈɔɹdəˌnɛɹi
-2	사회	형용사	impossible	불가능한	ˌɪmˈpɑsəbəl
-2	사회	형용사	homeless	집이 없는	ˈhoʊmləs
+2	사회/여행	명사	nation	국가/나라	ˈneɪʃən	[["2","사회/여행","명사","국가/나라","각국 선수들이 참가하는 국제 행사","Athletes from many nations took part in the games.","여러 나라의 선수들이 대회에 참가했어요.",""],["3","사회","명사","국민/전 국민/온 국민","나라 전체의 사람들이 경기를 지켜볼 때","The whole nation watched the final.","온 국민이 결승전을 지켜봤어요.",""],["4","사회","명사","민족/민족 공동체","역사와 정체성을 공유하는 사람들","They see themselves as one nation despite the border.","그들은 국경을 사이에 두고도 스스로를 한 민족이라고 여겨요.",""]]
+2	사회	명사	government	정부	ˈɡʌvɚmənt		The local government opened a new library.	지방 정부가 새 도서관을 열었어요.	local government는 시나 군 같은 지역을 맡는 정부예요.
+2	사회	명사	law	법/법률/법령	lɔ	[["2","사회","명사","법/법률/법령","의회에서 제정한 규칙","The city passed a new law last year.","그 도시는 작년에 새 법을 통과시켰어요.",""],["3","학교/직장","명사","법학","대학교에서 배우는 전공 분야","My sister studies law in Boston.","제 여동생은 보스턴에서 법학을 공부해요.","","","학문 이름으로 쓸 때는 보통 앞에 관사를 붙이지 않아요.","law school 법학 전문 대학원"],["3","학교/자연","명사","법칙/자연 법칙","과학 시간에 배운 자연의 원리","We learned about the laws of motion.","우리는 운동 법칙을 배웠어요.",""]]
+2	사회	명사	war	전쟁	wɔɹ		The museum tells the stories of children during the war.	이 박물관은 전쟁 중 아이들의 이야기를 들려줘요.
+2	사회	명사	army	군대/육군	ˈɑɹmi		My grandfather was a soldier in the army.	우리 할아버지는 육군에서 복무하셨어요.	군대 전체나 그중에서도 육군을 가리켜요. 해군은 navy, 공군은 air force예요.
+2	사회	명사	soldier	군인/병사	ˈsoʊldʒɚ		My grandfather was a soldier in the army.	우리 할아버지는 육군에서 복무하셨어요.
+2	사회	명사	crime	범죄	kɹaɪm		The police are still investigating the crime.	경찰은 여전히 그 범죄를 수사하고 있어요.	특정 범죄 한 건에는 a나 the를 붙일 수 있어요.	commit a crime 범죄를 저지르다
+2	사회	명사	thief	도둑	θif		The thieves took two bikes from our garage.	도둑들이 우리 차고에서 자전거 두 대를 훔쳐 갔어요.	복수형 thieves에서는 f가 v로 바뀌어요.
+2	사회	명사	prison	교도소/감옥	ˈpɹɪzən		The old prison is now a museum.	옛 교도소가 지금은 박물관이에요.	수감 중인 상태는 관사 없이 in prison이라고 해요.
+2	사회	명사	population	인구	ˌpɑpjəˈleɪʃən		What's the population of your city?	사는 도시의 인구는 몇 명이에요?	인구를 물을 때는 What으로 시작할 수 있어요.	a population of one million 인구 백만 명
+2	사회	명사	reporter	기자	ɹɪˈpɔɹtɚ		A reporter asked the coach a few questions.	기자가 코치에게 몇 가지 질문을 했어요.	어느 분야나 매체에서 일하는지 앞에 붙이기도 해요.	a sports reporter 스포츠 기자
+2	사회	명사	ad	광고	æd		I saw an ad for a used bike online.	인터넷에서 중고 자전거 광고를 봤어요.	advertisement를 줄인 말이에요. 모음으로 시작해서 an ad라고 해요.
+2	사회/여행	형용사	national	국가의/나라의/국립의	ˈnæʃənəl	[["2","사회/여행","형용사","국가의/나라의/국립의","한 나라를 대표하는 상징","What's your national flower?","여러분 나라의 국화는 무엇인가요?",""],["2","사회/직장","형용사","전국적인/전국의","여러 지역에서 동시에 열린 대회","Our team won a national contest.","우리 팀이 전국 대회에서 우승했어요.",""],["4","사회/여행","명사","국민/국적자","외국에서 여권을 확인할 때","My neighbor is a French national.","제 이웃은 프랑스 국적자예요.",""]]
+2	사회	형용사	ordinary	평범한/보통의	ˈɔɹdəˌnɛɹi		It started out as an ordinary Monday.	처음에는 평범한 월요일이었어요.	특별하거나 눈에 띄는 점이 없을 때 써요.	out of the ordinary 평범하지 않은
+2	사회	형용사	impossible	불가능한	ˌɪmˈpɑsəbəl		It's impossible to finish this in five minutes.	이걸 5분 안에 끝내는 건 불가능해요.	무엇이 불가능한지 to와 동사원형으로 이어 줘요.
+2	사회	형용사	homeless	집이 없는	ˈhoʊmləs		The flood left many families homeless.	홍수로 많은 가정이 집을 잃었어요.	home 뒤에 ‘없는’을 뜻하는 -less가 붙은 형용사예요.
 2	사회	형용사	welcome	환영받는/환영하는/환영받다/환영받는 사람	ˈwɛlkəm	[["2","사회","형용사","환영받는/환영하는/환영받다/환영받는 사람","누구나 참여할 수 있는 모임","Everyone is welcome here.","이곳에서는 누구나 환영받아요.",""],["3","사회","동사","환영하다/반기다/맞이하다","새로 온 사람과 인사","Let's welcome our new teammate.","새 팀원을 환영해요.",""]]
 3	사회	명사	citizen	시민/국민	ˈsɪtəzən
 3	사회	명사	resident	주민/거주자	ˈɹɛzɪdənt
@@ -3795,54 +3795,54 @@
 1	음식	명사	mango	망고	ˈmæŋɡoʊ		This smoothie has kiwi and mango in it.	이 스무디에는 키위와 망고가 들어가요.
 1	음식	명사	milkshake	밀크셰이크	ˈmɪlkˌʃeɪk		He ordered a donut and a chocolate milkshake.	그는 도넛 하나와 초콜릿 밀크셰이크를 주문했어요.
 1	음식	명사	donut	도넛	ˈdoʊˌnʌt		He ordered a donut and a chocolate milkshake.	그는 도넛 하나와 초콜릿 밀크셰이크를 주문했어요.
-2	일상	부사	abroad	해외에서/해외로	əˈbɹɔd
-2	일상	부사	everywhere	모든 곳에/어디에나	ˈɛvɹiˌwɛɹ
-2	일상	부사	somewhere	어딘가에	ˈsʌmˌwɛɹ
-2	일상	부사	anywhere	어디든/어딘가에	ˈɛniˌwɛɹ
-2	일상	부사	nowhere	아무 데도/어디에도	ˈnoʊˌwɛɹ
-2	일상	부사	downstairs	아래층으로/아래층에서	ˈdaʊnˈstɛɹz
-2	일상	부사	upstairs	위층으로/위층에서	əpˈstɛɹz
-2	일상	부사	indoors	실내에서/실내로	ˈɪnˌdɔɹz
-2	일상	부사	outdoors	야외에서/야외로	ˈaʊtˈdɔɹz
-2	일상	부사	ahead	앞으로/앞에	əˈhɛd
-2	일상	부사	forward	앞으로	ˈfɔɹwɚd
-2	일상	부사	backward	뒤로/거꾸로	ˈbækwɚd
-2	일상	부사	apart	떨어져/따로	əˈpɑɹt
-2	일상	부사	instead	대신에	ˌɪnˈstɛd
-2	일상	부사	else	그 밖에/다른	ɛls
-2	일상	부사	anyway	어쨌든	ˈɛniˌweɪ
-2	일상	부사	actually	사실은/실제로	ˈækˌtʃuəli
-2	일상	부사	certainly	확실히/물론	ˈsɝtənli
-2	일상	부사	probably	아마도/십중팔구	ˈpɹɑbəˌbli
-2	일상	부사	possibly	어쩌면/혹시	ˈpɑsəbli
-2	일상	부사	exactly	정확히/바로	ɪɡˈzæktli
-2	일상	부사	especially	특히	əˈspɛʃli
-2	일상	부사	normally	보통/정상적으로	ˈnɔɹməli
-2	일상	부사	regularly	규칙적으로/정기적으로	ˈɹɛɡjəlɚli
-2	일상	부사	mostly	주로/대부분	ˈmoʊstli
-2	일상	부사	generally	일반적으로	ˈdʒɛnɚəli
-2	일상	부사	recently	최근에	ˈɹisəntli
-2	일상	부사	immediately	즉시/바로	ˌɪˈmiˌdiətli
-2	일상	부사	ever	언젠가/한 번이라도	ˈɛvɚ
-2	일상	부사	hardly	거의 안/거의 못	ˈhɑɹdli
-2	일상	부사	suddenly	갑자기	ˈsʌdənli
-2	일상	부사	completely	완전히	kəmˈplitli
-2	일상	부사	nearly	거의	ˈnɪɹli
-2	일상	부사	rather	다소/꽤	ˈɹæðɚ
-2	일상	부사	directly	곧장/직접	dɚˈɛktli
-2	일상	부사	differently	다르게	ˈdɪfɹəntli
-2	일상	부사	correctly	정확하게/올바르게	kɚˈɛktli
-2	일상	부사	clearly	분명하게/또렷하게	ˈklɪɹli
-2	일상	부사	simply	간단히/단지	ˈsɪmpli
-2	일상	부사	quietly	조용히	ˈkwaɪətli
-2	일상	부사	loudly	큰 소리로	ˈlaʊdli
-2	일상	부사	happily	행복하게/기쁘게	ˈhæpəli
-2	일상	부사	sadly	슬프게/안타깝게도	ˈsædli
-2	일상	부사	luckily	다행히	ˈlʌkəli
-2	일상	부사	unfortunately	불행하게도/안타깝게도	ənˈfɔɹtʃənətli
-2	일상	부사	frequently	자주	ˈfɹikwəntli
-2	일상	부사	rarely	드물게/좀처럼 안	ˈɹɛɹli
-2	일상	부사	altogether	모두 합쳐/전적으로	ˌɔltəˈɡɛðɚ
+2	일상	부사	abroad	해외에서/해외로	əˈbɹɔd		My cousin wants to study abroad next year.	사촌이 내년에 외국에서 공부하고 싶어 해요.	abroad 자체에 방향이나 장소의 뜻이 들어 있어서 go abroad처럼 바로 붙여요.	live abroad 해외에 살다
+2	일상	부사	everywhere	모든 곳에/어디에나	ˈɛvɹiˌwɛɹ		I've looked everywhere for my keys.	열쇠를 찾으려고 온 곳을 다 뒤졌어요.	문장 끝에도 자주 써요.	I see it everywhere. 어디서나 보여요.
+2	일상	부사	somewhere	어딘가에	ˈsʌmˌwɛɹ		Let's go somewhere quiet.	우리 조용한 데로 가자.	somewhere를 꾸미는 형용사는 뒤에 와요.	somewhere warm 따뜻한 곳
+2	일상/여행	부사	anywhere	어디든/어디에나/어디라도	ˈɛniˌwɛɹ	[["2","일상/여행","부사","어디든/어디에나/어디라도","원하는 장소를 자유롭게 고를 수 있을 때","You can sit anywhere you like.","마음에 드는 곳 어디든 앉아도 돼요.",""],["2","일상/여행","부사","어딘가에/어딘가로/어디에","행선지가 있는지 물어볼 때","Are you going anywhere this weekend?","이번 주말에 어디 가세요?",""],["2","일상","부사","아무 데도/어디에도/아무 곳에도","찾아봐도 물건이 보이지 않을 때","I can't find my keys anywhere.","열쇠를 아무 데서도 못 찾겠어요.",""]]
+2	일상	부사	nowhere	아무 데도/어디에도	ˈnoʊˌwɛɹ		There was nowhere to sit on the bus.	버스에 앉을 자리가 전혀 없었어요.	nowhere만으로 부정의 뜻이 나요.	nowhere to go 갈 곳이 없는
+2	일상	부사	downstairs	아래층으로/아래층에서	ˈdaʊnˈstɛɹz		I'll wait for you downstairs.	아래층에서 기다릴게요.	장소와 방향 모두 나타내서 go downstairs라고 해요.
+2	일상	부사	upstairs	위층으로/위층에서	əpˈstɛɹz		I left my phone upstairs.	위층에 휴대폰을 두고 왔어요.	위층으로 이동할 때도 써요.	come upstairs 위층으로 올라오다
+2	일상	부사	indoors	실내에서/실내로	ˈɪnˌdɔɹz		We stayed indoors all afternoon.	오후 내내 실내에 있었어요.	부사로는 끝에 s가 붙어요. 명사 앞에 쓰는 형용사는 indoor예요.	an indoor pool 실내 수영장
+2	일상	부사	outdoors	야외에서/야외로	ˈaʊtˈdɔɹz		I'd rather eat outdoors today.	오늘은 야외에서 먹고 싶어요.	밖에서 하는 활동을 꾸밀 때는 outdoor를 써요.	outdoor activities 야외 활동
+2	일상/여행	부사	ahead	앞으로/앞에/전방에	əˈhɛd	[["2","일상/여행","부사","앞으로/앞에/전방에","시선이 향한 방향에 있는 거리","The station is just ahead.","역이 바로 앞에 있어요.",""],["2","일상/직장","부사","미리/앞서서","일어날 일에 대비할 때","Let's plan ahead for the trip.","여행 계획을 미리 세우자.",""],["3","취미","부사","앞서서/앞서/이기고","경기에서 점수가 더 높을 때","Our team is two points ahead.","우리 팀이 2점 앞서고 있어요.",""]]
+2	일상	부사	forward	앞으로/앞쪽으로	ˈfɔɹwɚd	[["2","일상","부사","앞으로/앞쪽으로","바라보는 방향으로 몸을 움직일 때","Please take one step forward.","한 걸음 앞으로 나와 주세요.",""],["3","직장/기술","동사","전달하다/전송하다/전달해 주다","받은 이메일을 다른 사람에게 보낼 때","Could you forward that email to me?","그 이메일을 저에게 전달해 주시겠어요?",""],["3","취미","명사","공격수/포워드","농구에서 선수의 포지션을 말할 때","She plays forward on our basketball team.","그녀는 우리 농구팀에서 포워드로 뛰어요.",""]]
+2	일상	부사	backward	뒤로/거꾸로	ˈbækwɚd		Take one step backward.	한 걸음 뒤로 물러서세요.	미국에서는 방향을 말할 때 backward와 backwards를 둘 다 써요.
+2	일상	부사	apart	떨어져/따로	əˈpɑɹt		The two shops are a block apart.	두 가게는 한 블록 떨어져 있어요.	거리나 시간의 간격을 apart 앞에 둬요.	ten minutes apart 10분 간격으로
+2	일상	부사	instead	대신에	ˌɪnˈstɛd		We missed the train, so we took a bus instead.	기차를 놓쳐서 대신 버스를 탔어요.	무엇을 대신하는지 말할 때는 instead of를 쓰고 뒤에 명사나 동명사를 붙여요.	instead of driving 운전하는 대신
+2	일상	부사	else	그 밖에/다른	ɛls		Is there anything else I can do for you?	그 밖에 더 도와드릴 게 있을까요?	anything이나 someone 같은 말 뒤에 붙여 다른 대상을 나타내요.	who else 또 누가
+2	일상	부사	anyway	어쨌든/하여튼	ˈɛniˌweɪ	[["2","일상","부사","어쨌든/하여튼","다른 얘기를 끝내고 원래 화제로 돌아갈 때","Anyway, what were you saying?","어쨌든 무슨 얘기 하고 있었어요?",""],["2","일상","부사","그래도/그럼에도/어차피","비가 왔지만 계획을 그대로 실행할 때","It was raining, but we went anyway.","비가 왔지만 우리는 그래도 갔어요.",""]]
+2	일상	부사	actually	사실은/실은/사실	ˈækˌtʃuəli	[["2","일상","부사","사실은/실은/사실","상대가 오해한 내용을 부드럽게 정정할 때","Actually, my name is June.","사실 제 이름은 준이에요.",""],["2","일상/학교","부사","실제로/정말로","예상과 달리 효과가 있었다고 강조할 때","The idea actually worked!","그 아이디어가 실제로 통했어요!",""]]
+2	일상	부사	certainly	확실히/분명히/틀림없이	ˈsɝtənli	[["2","일상","부사","확실히/분명히/틀림없이","어떤 판단에 강한 확신을 보일 때","It certainly looks better now.","지금 보니 확실히 더 나아 보여요.",""],["2","일상/직장","부사","물론/그럼요/물론이죠","상대방의 요청에 흔쾌히 응답할 때","Certainly, I'll get you a chair.","물론이죠. 의자를 갖다 드릴게요.",""]]
+2	일상	부사	probably	아마도/십중팔구	ˈpɹɑbəˌbli		I'll probably be a little late.	아마 조금 늦을 것 같아요.	will 같은 조동사 뒤에 자주 와요.	probably not 아마 아닐 거예요
+2	일상	부사	possibly	어쩌면/아마/어쩌면 ~일지도	ˈpɑsəbli	[["2","일상","부사","어쩌면/아마/어쩌면 ~일지도","가능성을 열어 두고 예상할 때","It could possibly snow tonight.","오늘 밤에 어쩌면 눈이 올지도 몰라요.",""],["3","일상/직장","부사","혹시/혹시라도","상대방에게 정중하게 부탁할 때","Could you possibly call me back?","혹시 저한테 다시 전화해 주실 수 있나요?",""]]
+2	일상	부사	exactly	정확히/정확하게/딱	ɪɡˈzæktli	[["2","일상","부사","정확히/정확하게/딱","도착 시각이 한 치의 오차도 없을 때","The train arrived at exactly noon.","기차가 정확히 정오에 도착했어요.",""],["2","일상","부사","바로/딱/정말로","자신이 원하던 것과 일치할 때","That's exactly what I wanted.","그게 바로 제가 원하던 거예요.",""]]
+2	일상	부사	especially	특히	əˈspɛʃli		I love fresh fruit, especially peaches.	저는 신선한 과일을 좋아해요. 특히 복숭아요.	여럿 중에서 하나를 강조할 때 써요.
+2	일상	부사	normally	보통/대개/평소에는	ˈnɔɹməli	[["2","일상","부사","보통/대개/평소에는","평소의 습관을 설명할 때","I normally get up at seven.","저는 보통 일곱 시에 일어나요.",""],["3","기술/건강","부사","정상적으로/평소대로","고장이 해결되어 기기가 잘 작동할 때","The printer is working normally again.","프린터가 다시 정상적으로 작동하고 있어요.",""]]
+2	일상	부사	regularly	규칙적으로/정기적으로	ˈɹɛɡjəlɚli		Do you exercise regularly?	규칙적으로 운동하세요?	일정한 간격으로 반복하는 습관을 나타내요.
+2	일상	부사	mostly	주로/대부분	ˈmoʊstli		I mostly work from home.	저는 주로 집에서 일해요.	대부분의 경우가 그렇다고 말할 때 써요.
+2	일상	부사	generally	일반적으로	ˈdʒɛnɚəli		The buses here are generally on time.	이곳 버스는 대체로 제시간에 와요.	전반적인 경향을 소개할 때 문장 첫머리에도 써요.	generally speaking 일반적으로 말하면
+2	일상	부사	recently	최근에	ˈɹisəntli		Have you seen Mia recently?	최근에 미아를 본 적 있어요?	최근까지의 경험을 묻는 현재완료와 잘 어울려요.
+2	일상	부사	immediately	즉시/바로	ˌɪˈmiˌdiətli		He answered my message immediately.	그는 제 메시지에 바로 답했어요.	기다리는 시간 없이 바로 이어지는 동작이에요.	right away 곧바로
+2	일상	부사	ever	언젠가/혹시라도	ˈɛvɚ	[["2","일상","부사","언젠가/혹시라도","앞으로 어떤 일이 생긴다면","If you ever need help, call me.","언젠가 도움이 필요하면 전화해요.",""],["2","여행/일상","부사","한 번이라도/이전에/지금까지/언젠가","살면서 겪어 본 경험이 있는지 물을 때","Have you ever been to New York?","뉴욕에 한 번이라도 가 본 적 있어요?","","","지금까지의 경험을 묻는 Have you ever 뒤에는 과거분사가 와요.","Have you ever tried it? 해 본 적 있어요?"],["3","일상/감정","부사","지금까지/여태껏/역대","경험 중 가장 좋았던 것을 꼽을 때","It's the best meal I've ever had.","지금까지 먹어 본 음식 중에 가장 맛있어요.",""]]
+2	일상	부사	hardly	거의 안/거의 못	ˈhɑɹdli		I can hardly hear you.	말소리가 거의 안 들려요.	hardly 안에 이미 부정의 의미가 있어요. ‘열심히’라는 뜻의 hard와 구별해요.	hardly ever 거의 한 번도 안
+2	일상	부사	suddenly	갑자기	ˈsʌdənli		The lights suddenly went out.	불이 갑자기 꺼졌어요.
+2	일상	부사	completely	완전히	kəmˈplitli		I completely forgot about the appointment.	약속을 완전히 잊고 있었어요.	동사를 강조할 때 그 앞에 자주 와요.	completely different 완전히 다른
+2	일상	부사	nearly	거의	ˈnɪɹli		It took nearly an hour.	한 시간 가까이 걸렸어요.	시간이나 수량에 조금 못 미친다는 뜻으로 써요.	nearly ready 거의 준비된
+2	일상	부사	rather	다소/꽤/약간	ˈɹæðɚ	[["2","일상","부사","다소/꽤/약간","예상보다 정도가 강하다고 완곡하게 말할 때","The room was rather small.","방이 다소 작았어요.",""],["2","일상","부사","차라리/오히려/그러느니","두 가지 중 하나를 더 선호할 때","I'd rather walk than take a taxi.","택시를 타느니 차라리 걷겠어요.","","","would rather 뒤에는 to 없이 동사원형을 붙여요. 다른 선택지는 than으로 이어요.","I'd rather stay home. 차라리 집에 있을래요."]]
+2	일상/여행	부사	directly	곧장/곧바로/바로	dɚˈɛktli	[["2","일상/여행","부사","곧장/곧바로/바로","다른 곳에 들르지 않고 이동할 때","We went directly to the station.","우리는 곧장 역으로 갔어요.",""],["2","직장/일상","부사","직접/직접적으로","다른 사람을 거치지 않고 이야기할 때","Please contact me directly.","저에게 직접 연락해 주세요.",""]]
+2	일상	부사	differently	다르게	ˈdɪfɹəntli		We see things differently.	우리는 생각이 달라요.	무언가를 하는 방식이 서로 다를 때 써요.
+2	일상	부사	correctly	정확하게/올바르게	kɚˈɛktli		Did I pronounce your name correctly?	제가 이름을 제대로 발음했나요?	옳은 방법으로 했는지를 나타내요.
+2	일상/학교	부사	clearly	분명하게/또렷하게/명확하게	ˈklɪɹli	[["2","일상/학교","부사","분명하게/또렷하게/명확하게","소리를 알아듣기 좋게 말할 때","Please speak slowly and clearly.","천천히 또렷하게 말해 주세요.",""],["3","일상/직장","부사","분명히/명백히/확실히","증거를 바탕으로 확신을 나타낼 때","Clearly, we need more time.","분명히 우리에게는 시간이 더 필요해요.",""]]
+2	일상/학교	부사	simply	간단히/쉽게/간단하게	ˈsɪmpli	[["2","일상/학교","부사","간단히/쉽게/간단하게","복잡한 내용을 이해하기 좋게 바꿀 때","Can you explain it more simply?","좀 더 쉽게 설명해 주실 수 있나요?",""],["2","일상","부사","단지/그저/그냥","다른 특별한 의도는 없다고 말할 때","I simply wanted to say thank you.","그저 고맙다고 말하고 싶었어요.",""]]
+2	일상	부사	quietly	조용히	ˈkwaɪətli		Please close the door quietly.	문을 조용히 닫아 주세요.
+2	일상	부사	loudly	큰 소리로	ˈlaʊdli		They laughed so loudly that I woke up.	그들이 너무 크게 웃어서 잠이 깼어요.	소리가 크다는 뜻의 loud에서 온 부사예요.
+2	일상	부사	happily	행복하게/기쁘게	ˈhæpəli		The children played happily in the yard.	아이들이 마당에서 즐겁게 놀았어요.
+2	감정/일상	부사	sadly	슬프게/슬픈 표정으로	ˈsædli	[["2","감정/일상","부사","슬프게/슬픈 표정으로","기분이 얼굴에 드러나는 모습","She smiled sadly and said goodbye.","그녀는 슬프게 미소 지으며 작별을 고했어요.",""],["2","일상/감정","부사","안타깝게도/유감스럽게도/아쉽게도","좋지 않은 소식을 전할 때","Sadly, the concert was canceled.","안타깝게도 콘서트가 취소됐어요.",""]]
+2	일상	부사	luckily	다행히	ˈlʌkəli		Luckily, the last train was still there.	다행히 막차가 아직 떠나지 않았어요.	문장 앞에서 뒤의 일이 다행이라는 느낌을 전해요.
+2	일상	부사	unfortunately	불행하게도/안타깝게도	ənˈfɔɹtʃənətli		Unfortunately, the tickets are sold out.	안타깝게도 표가 다 팔렸어요.	좋지 않은 소식을 조심스럽게 전할 때 쓸 수 있어요.
+2	일상	부사	frequently	자주	ˈfɹikwəntli		How frequently do the trains run?	기차가 얼마나 자주 다녀요?	often보다 격식을 차린 느낌을 줄 수 있어요.	frequently asked questions 자주 묻는 질문
+2	일상	부사	rarely	드물게/좀처럼 안	ˈɹɛɹli		I rarely eat out during the week.	저는 평일에 외식을 거의 안 해요.	빈도가 아주 낮을 때 쓰며 보통 일반 동사 앞에 와요.
+2	쇼핑/일상	부사	altogether	모두 합쳐/전부 합해서/총/합계로	ˌɔltəˈɡɛðɚ	[["2","쇼핑/일상","부사","모두 합쳐/전부 합해서/총/합계로","구입한 물건의 총액을 물을 때","How much is that altogether?","그거 모두 합쳐 얼마예요?","","","금액이나 수량을 합칠 때 한 단어로 써요. ‘다 같이’는 두 단어 all together예요.","ten dollars altogether 모두 합쳐 10달러"],["3","일상","부사","전적으로/완전히/전부","어떤 의견에 동의하는 정도를 말할 때","I'm not altogether sure.","아주 확신하는 건 아니에요.",""]]
 2	일상	동사	bathe	목욕하다	beɪð
 2	일상	동사	clap	박수 치다	klæp
 2	일상	동사	contain	포함하다/들어 있다	kənˈteɪn

@@ -203,6 +203,67 @@ test('D05 — account backup merge is explicit, restores personal content and pr
  await expect(second.getByText('Private backup note')).toBeVisible()
  await second.close()
 })
+test('D04, D06 — a large notebook resumes after a failed batch and reload, with no repeated confirmed entries',async({page,browser})=>{
+ test.setTimeout(60000)
+ const install=mockCloud()
+ await install(page)
+ await page.goto('/')
+ await signin(page)
+ await expect(page.getByText(/미전송 0건/)).toBeVisible()
+ const source=initialProfile()
+ const count=420
+ for(let i=0;i<count;i++){
+  const id='user-phrase-'+i
+  source.meta[id]={...emptyMeta(),updated:2,saved:true,memo:'예문'.repeat(520),
+   custom:{id,en:'Example number '+i,ko:'예시 '+i,topic:'내 자료',level:2,grade:2}}
+ }
+ const acknowledged:string[]=[]
+ let release!:()=>void,refused=false
+ const gate=new Promise<void>(resolve=>{release=resolve})
+ await page.route('**/rest/v1/rpc/dayling_exchange',async route=>{
+  const {patch}=route.request().postDataJSON()
+  const keys=Object.keys(patch).filter(k=>k.startsWith('meta/'))
+  if(!keys.length)return route.fallback()
+  expect(Buffer.byteLength(JSON.stringify(patch))).toBeLessThanOrEqual(512*1024)
+  if(acknowledged.length&&!refused){
+   refused=true
+   await gate
+   return route.fulfill({status:413,json:{message:'batch rejected'}})
+  }
+  acknowledged.push(...keys)
+  return route.fallback()
+ })
+ await page.locator('input[type=file]').setInputFiles({name:'notes.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(source))})
+ await button(page,'계정에 합치기').click()
+ try{
+  await expect(button(page,'학습 시작하기')).toBeVisible()
+  await button(page,'설정').click()
+  await expect.poll(()=>refused,{timeout:10000}).toBe(true)
+  await expect(page.getByText('동기화 중 · '+acknowledged.length+' / '+count+'건',{exact:false})).toBeVisible()
+ }finally{release()}
+ const remaining=count-acknowledged.length
+ expect(remaining).toBeGreaterThan(0)
+ await expect(page.getByText(/동기화 보류 · 기기에 저장됨/)).toContainText('미전송 '+remaining+'건')
+ const backup=async(p:Page):Promise<Profile>=>{
+  const download=p.waitForEvent('download')
+  await p.getByRole('button',{name:/전체 기록 백업/}).click()
+  return JSON.parse(await readFile(await (await download).path(),'utf8'))
+ }
+ expect((await backup(page)).meta).toEqual(source.meta)
+ await page.reload()
+ await expect(page.getByText(/미전송 0건/)).toBeVisible({timeout:15000})
+ expect(acknowledged).toHaveLength(count)
+ expect(new Set(acknowledged).size).toBe(count)
+ const other=await browser.newPage()
+ try{
+  await install(other)
+  await other.goto('/')
+  await signin(other)
+  await expect(other.getByText(/미전송 0건/)).toBeVisible({timeout:15000})
+  expect((await backup(other)).meta).toEqual(source.meta)
+ }finally{await other.close()}
+})
+
 test('A06 — copy only learning content to a different account, preserve independent edits and history',async({page,browser})=>{
  const {readFile}=await import('node:fs/promises')
  const {question}=await import('../src/domain/plan')

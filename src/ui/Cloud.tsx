@@ -79,6 +79,9 @@ export function Connection(){
    else setError(prompt!=='login'?'요청을 처리하지 못했어요. 연결 상태를 확인하고 다시 시도해 주세요.':!sent?'코드를 보낼 수 없어요. 이메일 주소와 연결 상태를 확인해 주세요.':'코드가 올바른지, 만료되지 않았는지 확인해 주세요.')
   }finally{setPending(false)}
  }
+ const syncLabel=saveError?'기기 저장 확인 필요':
+  !online?'오프라인':cloud.busy?cloud.transfer?'동기화 중 · '+cloud.transfer.sent+' / '+cloud.transfer.total+'건':'동기화 중…':
+  cloud.error?'동기화 보류 · 기기에 저장됨':'미전송 '+cloud.pending+'건'
  if(temporary)return <p className="danger">임시 학습 중이에요. 창을 닫으면 기록이 사라지니 백업을 먼저 해 주세요.</p>
  if(!cloud.enabled)return <p className="sub">현재 이 기기에만 저장돼요. 다른 기기에서 이어가려면 아래에서 전체 기록을 백업하고 불러오세요.</p>
  return <>
@@ -86,7 +89,7 @@ export function Connection(){
   {!cloud.account&&loginWarning&&<p className="danger" role="alert">{loginWarning}</p>}
   {cloud.account?<div className="stack">
     <div className="row"><Cloud size={18}/><strong>{cloud.user.email}</strong></div>
-    <small>{saveError?'기기 저장 확인 필요':!online?'오프라인':cloud.error?'동기화 보류 · 기기에 저장됨':cloud.busy?'동기화 중…':'미전송 '+cloud.pending+'건'} · {cloud.at?new Date(cloud.at).toLocaleString('ko-KR'):'동기화 대기 중'}</small>
+    <small>{syncLabel}{(!online||cloud.error)&&!cloud.busy&&!saveError&&cloud.pending>0?' · 미전송 '+cloud.pending+'건':''}{cloud.at?' · 최종 완료 '+new Date(cloud.at).toLocaleString('ko-KR'):''}</small>
     <button className="secondary" disabled={!online||cloud.busy} onClick={()=>void cloud.sync()}><RefreshCcw size={17}/>지금 동기화</button>
     <div className="spread"><button className="text-action" disabled={cloud.busy} onClick={()=>setPrompt('logout')}><LogOut size={16}/>로그아웃</button>
     <button className="text-action danger" disabled={cloud.busy||!online} onClick={()=>{setEmail('');setPrompt('delete')}}>계정 삭제</button></div>

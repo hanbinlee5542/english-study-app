@@ -3,7 +3,7 @@ import {useCallback,useEffect,useMemo,useRef,useState,type RefObject} from 'reac
 import {initialProfile,type Profile} from '../domain/model'
 import {readProfile,guest,markErasure,removeProfile,readStamp,saveStamp} from './db'
 import {discardAccountDraft} from './pending'
-import {changes,emptyStamp,exchange,mergeProfiles,pendingCounter,type SyncStamp} from './merge'
+import {changes,emptyStamp,exchange,mergeProfiles,pendingCounter,type SyncResult,type SyncStamp,type TransferProgress} from './merge'
 
 const integration=import.meta.env.MODE==='integration'
 const endpoint=integration?'https://dayling-test.invalid':import.meta.env.VITE_SUPABASE_URL as string|undefined
@@ -271,6 +271,7 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
  const [mergeError,setMergeError]=useState(false)
  const [busy,setBusy]=useState(false)
  const [error,setError]=useState(false)
+ const [transfer,setTransfer]=useState<TransferProgress>()
  const [initialLoad,setInitialLoad]=useState(0)
  const lock=useRef(false)
  const alive=useRef(true)
@@ -281,22 +282,26 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
    try{
      const api=await client()
      const snapshot=latest.current
+     const save=async(result:SyncResult)=>{
+       if(!alive.current||transitioning)return
+       const cloud=result.profile
+       if(snapshot!==cloud)update(p=>p===snapshot?cloud:mergeProfiles(p,cloud,snapshot))
+       await flush()
+       if(!alive.current||transitioning)return
+       await saveStamp(user.id,result.stamp)
+       stampRef.current=result.stamp
+       setStamp(result.stamp)
+     }
      const result=await exchange(snapshot,stampRef.current,async(revision,patch)=>{
+       if(!alive.current||transitioning||!navigator.onLine)throw Error('동기화를 멈췄어요.')
        const {data,error}=await api.rpc('dayling_exchange',{expected:revision,patch,expected_owner:user.id}).abortSignal(AbortSignal.timeout(20000))
        if(error||!data||typeof data.accepted!=='boolean'||!Number.isSafeInteger(data.revision))throw new Error('동기화를 완료하지 못했어요.')
        return data
-     })
-     if(!alive.current||transitioning)return
-     const cloud=result.profile
-     if(snapshot!==cloud)update(p=>p===snapshot?cloud:mergeProfiles(p,cloud,snapshot))
-     await flush()
-     if(!alive.current||transitioning)return
-     await saveStamp(user.id,result.stamp)
-     stampRef.current=result.stamp
-     setStamp(result.stamp)
+     },{progress:setTransfer,interrupted:save})
+     await save(result)
      setError(false)
    }catch{if(alive.current)setError(true)}
-   finally{lock.current=false;if(alive.current)setBusy(false)}
+   finally{lock.current=false;if(alive.current){setBusy(false);setTransfer(undefined)}}
  },[account,latest,user.id,update,flush])
  useEffect(()=>{
   alive.current=true
@@ -374,6 +379,6 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
   check()
   return ()=>{clearInterval(interval);window.removeEventListener('online',check);window.removeEventListener('focus',check)}
  },[account,online,sync])
- return {account,user,recovery,enabled,error,busy,at:stamp?.at||0,pending,sync:retrySync,mergeCandidate,mergeError,decideMerge,
+ return {account,user,recovery,enabled,error,busy,transfer,at:stamp?.at||0,pending,sync:retrySync,mergeCandidate,mergeError,decideMerge,
    logout:(erase=false)=>logout(user.id,erase)}
 }

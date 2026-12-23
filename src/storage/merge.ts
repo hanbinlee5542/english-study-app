@@ -1,5 +1,6 @@
 import { emptyMeta,initialProfile, type Attempt, type Meta, type Prefs, type Session, type Profile, type Conflict } from '../domain/model'
 import { verify } from './db'
+import {uploadBatches} from './uploads'
 import { compare } from '../domain/progress'
 export type SyncStamp={revision:number,base:Profile,at:number}
 export type Patch=Record<string,unknown>
@@ -183,18 +184,54 @@ export function resolveConflict(p:Profile,c:Conflict,useMine:boolean):Profile{
  return {...p,conflicts,meta:{...p.meta,[c.item]:{...(useMine?c.version:p.meta[c.item]),updated:Date.now()}}}
 }
 export type Rpc=(revision:number,changes:Patch)=>Promise<{revision:number,accepted:boolean,documents:Patch}>
-export async function exchange(initial:Profile,prior:SyncStamp,rpc:Rpc){
+export type SyncResult={profile:Profile,stamp:SyncStamp}
+export type TransferProgress={sent:number,total:number}
+type TransferOptions={
+ limit?:number
+ progress?:(value:TransferProgress|undefined)=>void
+ interrupted?:(saved:SyncResult)=>Promise<void>
+}
+export async function exchange(initial:Profile,prior:SyncStamp,rpc:Rpc,options:TransferOptions={}):Promise<SyncResult>{
  let current=initial
  let stamp=prior
- // A server-side revision check guarantees that concurrent writes are reconciled before retry.
+ // Successful batches don't consume conflict retries. Newer remote changes
+ // must be compared with the actual accepted prefix, not our old baseline.
  for(let i=0;i<5;i++){
    const patch=changes(stamp.base,current)
-   const result=await rpc(stamp.revision,patch)
-   if(result.accepted)return {profile:current,stamp:{base:structuredClone(current),revision:result.revision,at:Date.now()}}
-   if(result.revision<=stamp.revision)throw new Error('동기화 기준 버전을 확인해 주세요.')
-   const remote=applyPatch(stamp.base,result.documents)
-   current=mergeProfiles(current,remote,stamp.base)
-   stamp={revision:result.revision,base:remote,at:prior.at}
+   const batches=uploadBatches(patch,options.limit)
+   const total=Object.keys(patch).length
+   const accepted:Patch={}
+   let revision=stamp.revision,sent=0
+   const checkpoint=():SyncStamp=>revision===stamp.revision?stamp:{
+     base:applyPatch(stamp.base,accepted),revision,at:prior.at
+   }
+   try{
+    for(const batch of batches){
+     options.progress?.(batches.length>1?{sent,total}:undefined)
+     const result=await rpc(revision,batch)
+     if(!Number.isSafeInteger(result.revision))throw Error('동기화 버전을 확인할 수 없어요.')
+     if(!result.accepted){
+       if(result.revision<=revision)throw Error('동기화 기준 버전을 확인해 주세요.')
+       const base=checkpoint().base
+       const remote=applyPatch(base,result.documents)
+       current=mergeProfiles(current,remote,base)
+       stamp={revision:result.revision,base:remote,at:prior.at}
+       break
+     }
+     const count=Object.keys(batch).length
+     if(result.revision!==revision+Number(count>0))throw Error('저장된 변경분을 확인할 수 없어요.')
+     sent+=count
+     revision=result.revision
+     if(sent===total)return {profile:current,stamp:{base:structuredClone(current),revision,at:Date.now()}}
+     Object.assign(accepted,batch)
+    }
+   }catch(error){
+    // Keep the full local work. Only advance the confirmed server copy.
+    // Last completed sync time changes only after every batch has succeeded.
+    if(revision>prior.revision&&options.interrupted)await options.interrupted({profile:current,stamp:checkpoint()})
+    throw error
+   }
  }
- throw new Error('다른 기기가 기록을 저장 중이에요. 잠시 후 다시 시도해 주세요.')
+ if(options.interrupted&&stamp.revision>prior.revision)await options.interrupted({profile:current,stamp})
+ throw Error('다른 기기가 기록을 저장 중이에요. 잠시 후 다시 시도해 주세요.')
 }

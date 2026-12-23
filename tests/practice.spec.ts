@@ -254,3 +254,84 @@ test('R06 — the wrong-note entry keeps its original cloze prompt and solution'
  await answer(page,'blank',true)
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
 })
+async function modelFixture(page:Page,mode:'available'|'downloadable'|'slow'){
+ await page.addInitScript(mode=>{
+  const calls={sessions:0,prompts:0,destroyed:0,aborts:0}
+  Object.assign(window,{calls})
+  Object.defineProperty(window,'LanguageModel',{configurable:true,value:{
+   availability:async()=>mode==='downloadable'?mode:'available',
+   create:async()=>{
+    calls.sessions++
+    return {
+     prompt:async(_:string,{signal}:{signal:AbortSignal})=>{
+      calls.prompts++
+      signal.addEventListener('abort',()=>calls.aborts++)
+      return mode==='slow'?new Promise(()=>{}):'"paraphrase"'
+     },
+     destroy(){calls.destroyed++}
+    }
+   }
+  }})
+ },mode)
+}
+const calls=(page:Page)=>page.evaluate(()=>Reflect.get(window,'calls'))
+async function submitAlternative(page:Page){
+ await seed(page,'write')
+ await page.getByLabel('내 답').fill('I enjoy coffee.')
+ await button(page,'확인').click()
+ await expect(page.locator('.answered mark')).toHaveText('enjoy')
+ await expect(page.locator('.solution mark')).toHaveText('like')
+}
+
+test('F02 — local advice is optional and can never change the self review or score',async({page})=>{
+ await page.setViewportSize({width:320,height:708})
+ await modelFixture(page,'available')
+ await submitAlternative(page)
+ const trigger=button(page,'이 기기의 AI로 비교')
+ await expect(trigger).toBeVisible()
+ expect(await calls(page)).toMatchObject({sessions:0,prompts:0})
+ await page.context().setOffline(true)
+ await trigger.click()
+ await expect(page.locator('.on-device')).toContainText('핵심 뜻이 비슷해 보여요')
+ expect(await calls(page)).toMatchObject({sessions:1,prompts:1,destroyed:1})
+ await expect(button(page,'다음')).toBeDisabled()
+ const first=Object.values((await guest(page)).attempts)
+ expect(first).toHaveLength(1)
+ expect(first[0].result).toBe('self')
+ expect(first[0].selfOK).toBeUndefined()
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320)
+ await page.screenshot({path:'.local/compare320.png',fullPage:true})
+ await button(page,'뜻이 맞아요').click()
+ await button(page,'다음').click()
+ await expect(page.locator('.score')).toHaveText('기록 없음')
+ await expect(page.locator('.score-grid')).toContainText('직접 확인1')
+ expect(JSON.stringify(await guest(page))).not.toContain('핵심 뜻이 비슷해')
+})
+test('F02 — no model download and no request on exact, negative or manually compared answers',async({page})=>{
+ await modelFixture(page,'downloadable')
+ await submitAlternative(page)
+ await expect(page.locator('.on-device')).toHaveCount(0)
+ await button(page,'다시 연습').click()
+ await button(page,'다음').click()
+ await answer(page,'write',true)
+ await expect(page.locator('.result-label')).toHaveClass(/correct/)
+ await expect(page.locator('.on-device')).toHaveCount(0)
+ expect(await calls(page)).toMatchObject({sessions:0,prompts:0})
+})
+test('F02 — cancel, retry or leave a comparison in progress without blocking the manual choice',async({page})=>{
+ await modelFixture(page,'slow')
+ await submitAlternative(page)
+ await button(page,'이 기기의 AI로 비교').click()
+ await expect.poll(()=>calls(page)).toMatchObject({prompts:1})
+ await button(page,'비교 취소').click()
+ await expect.poll(()=>calls(page)).toMatchObject({aborts:1,destroyed:1})
+ await button(page,'이 기기의 AI로 비교').click()
+ await expect.poll(()=>calls(page)).toMatchObject({prompts:2})
+ await button(page,'다시 연습').click()
+ await button(page,'다음').click()
+ await expect(page.locator('.badges')).toContainText('마무리 복습')
+ await expect.poll(()=>calls(page)).toEqual({sessions:2,prompts:2,aborts:2,destroyed:2})
+ await answer(page,'write',false)
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ await expect(page.locator('.on-device')).toHaveCount(0)
+})

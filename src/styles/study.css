@@ -125,3 +125,7 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
  }
  .exercise:has(.choices.long button[aria-pressed=true]) .hint-box button{scroll-margin-bottom:125px}
 }
+.changed-word{border-radius:.18em;background:var(--tint);color:var(--strong);text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.11em}
+.on-device{color:var(--muted);font-size:.925rem;line-height:1.55}
+.on-device b{display:block;color:var(--text);font-size:.86rem;margin-bottom:.2rem}
+.on-device .text-action{min-height:38px}

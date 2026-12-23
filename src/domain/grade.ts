@@ -141,3 +141,29 @@ export function alignment(input:string,target:string,letters=false,strict=false)
  }
  return out.reverse()
 }
+// Select a reference only for explaining a deferred answer. This never awards a score.
+export function closestExample(value:string, examples:string[], strict=false) {
+ const matches=examples.slice(0,12).map(example=>{
+  const diff=alignment(value,example,false,strict)
+  const same=diff.filter(part=>part.type==='same').length
+  return {example,diff,edits:diff.length-same,same}
+ })
+ return matches.sort((a,b)=>a.edits-b.edits||b.same-a.same)[0]
+}
+
+// Keep the original case and contractions when markings use the normalized alignment.
+export function contrastWords(text:string,diff:Diff[],side:'from'|'to',strict=false) {
+ const source=asWords(text)
+ const parts=diff.filter(d=>d[side])
+ const normalized=asWords(normalize(text,strict))
+ const count=source.map(token=>asWords(normalize(token,strict)).length)
+ if(parts.length!==normalized.length||count.reduce((n,k)=>n+k,0)!==normalized.length)return
+ let offset=0
+ const result=source.map((word,i)=>{
+  const highlight=parts.slice(offset,offset+count[i]).some(d=>d.type!=='same')
+  offset+=count[i]
+  return {word,highlight}
+ })
+ if(result.every(w=>w.highlight)||result.every(w=>!w.highlight))return
+ return result
+}

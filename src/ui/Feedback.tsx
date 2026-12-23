@@ -8,8 +8,9 @@ import {notation,tokensOf,wordLinks,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
 import {pictureData} from '../content/scenes'
-import {alignment,solutions,normalize,imageConcepts,semanticDifference} from '../domain/grade'
+import {alignment,solutions,normalize,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
 import {adjust} from '../domain/session'
+import { ComparedText, LocalComparison } from './Comparison'
 import { Picture } from './Picture'
 import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
@@ -98,11 +99,15 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  const correct=a.result==='correct',personal=a.result==='self',revealed=a.result==='revealed'
  const meaning=['meaning','choice','listen'].includes(q.type)
  const letter=q.type==='spelling'||q.type==='blank'
- const target=solutions(item,q)[0]
- const diff=correct||revealed||meaning?[]:alignment(a.answer,target,letter,profile.prefs.strict)
+ const strict=profile.prefs.strict&&q.type!=='speak'
+ const options=solutions(item,q)
+ const comparison=personal&&(q.type==='write'||q.type==='speak')?closestExample(a.answer,options,strict):undefined
+ const target=comparison?.example??options[0]
+ const diff=comparison?.diff??(correct||revealed||meaning?[]:alignment(a.answer,target,letter,strict))
+ const strictOnly=comparison&&strict&&normalize(a.answer)===normalize(target)
  const mismatch=diff.filter(x=>x.type!=='same')
  const semantic=meaning||correct||revealed?undefined:semanticDifference(a.answer,target)
- const typo=personal&&!meaning&&q.type!=='describe'&&mismatch.length===1&&mismatch[0].type==='typo'&&
+ const typo=personal&&!strictOnly&&!meaning&&q.type!=='describe'&&mismatch.length===1&&mismatch[0].type==='typo'&&
   mismatch[0].to.length>=4&&alignment(mismatch[0].from,mismatch[0].to,true).filter(d=>d.type!=='same').length===1
  const scene=q.type==='describe'?pictureData(item.picture):undefined
  const example=scene?.examples.find(line=>normalize(a.answer)!==normalize(line)&&normalize(line)!==normalize(item.en))
@@ -115,13 +120,16 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
    {personal?meaning?'뜻을 직접 비교해 보세요':typo?'철자 한 글자가 달라요':'예문과 비교해 보세요':revealed?'정답을 확인했어요':correct?a.hint?'힌트와 함께 맞혔어요!':'정답이에요!':letter?'철자를 다시 살펴보세요':'한 번 더 연습해 봐요'}
   </div>
   {scene&&<Picture name={item.picture}/>}
-  {(!correct||scene)&&!revealed&&<div className="answered"><small>내 답</small><span>{a.answer}</span></div>}
+  {(!correct||scene)&&!revealed&&<div className="answered"><small>내 답</small><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={comparison?.diff} side="from" strict={strict}/></span></div>}
   <div className="solution">
    {scene&&<small>묘사 예시</small>}
-   <div className="spread"><strong lang="en">{item.en}</strong><div className="row"><Listen phrase={item.en}/><Save item={item}/></div></div>
+   {comparison&&target!==item.en&&<small>내 답과 가장 가까운 등록 예문</small>}
+   <div className="spread"><strong lang="en"><ComparedText text={comparison?target:item.en} diff={comparison?.diff} side="to" strict={strict}/></strong><div className="row"><Listen phrase={comparison?target:item.en}/><Save item={item}/></div></div>
    <p>{item.ko}</p>
    {q.type==='blank'&&<p className="accent">빈칸 · {target}</p>}
    {semantic&&!personal&&<p className="sub">{semantic==='negative'?'부정 표현에 따라 뜻이 달라져요. 긍정과 부정을 확인해 보세요.':'숫자가 달라요. 수량과 시간을 확인해 보세요.'}</p>}
+   {comparison&&target!==item.en&&<p className="sub">기본 예문 · <span lang="en">{item.en}</span></p>}
+   {strictOnly&&<p className="sub">일반 채점에서 인정되는 표현이에요. 엄격한 채점에서는 대소문자와 문장 부호, 축약형도 비교해요.</p>}
    {typo&&<p className="sub">입력한 ‘{mismatch[0].from}’과 예문의 ‘{mismatch[0].to}’를 비교해 보세요.</p>}
    {concepts.length>0&&<div className="picture-feedback stack tight">
       <strong>그림에서 찾을 수 있는 표현</strong>
@@ -135,8 +143,10 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
    </div>}
    {item.tip&&<p className="sub">{item.tip}</p>}
   </div>
-  {personal?<div className="stack tight"><p className="sub">등록된 답과 달라 자동 채점을 보류했어요. 내 판단은 복습 일정에만 반영돼요.</p>
+  {personal?<div className="stack tight">
+    <p className="sub">자동 채점을 보류했어요. 내 선택은 복습 일정에만 반영돼요.</p>
     <div className="chips"><button aria-pressed={a.selfOK===false} onClick={()=>change(1)}>다시 연습</button><button aria-pressed={a.selfOK===true} onClick={()=>change(3)}>뜻이 맞아요</button></div>
+    {comparison&&!strictOnly&&!typo&&<LocalComparison key={a.id+'|'+target} reference={target} answer={a.answer}/>}
   </div>:correct&&!a.retry&&<div className="spread difficulty"><small>체감 난이도</small><div className="chips">{([2,3,4] as const).map(r=><button key={r} aria-pressed={a.rating===r} onClick={()=>change(r)}>{labels[r-1]}</button>)}</div></div>}
   <Explanation item={item}/>
  </div>

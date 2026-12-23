@@ -141,10 +141,10 @@ export function alignment(input:string,target:string,letters=false,strict=false)
  }
  return out.reverse()
 }
-// Select a reference only for explaining a deferred answer. This never awards a score.
-export function closestExample(value:string, examples:string[], strict=false) {
+// Select a reference for feedback only. This never awards a score.
+export function closestExample(value:string, examples:string[], strict=false,letters=false) {
  const matches=examples.slice(0,12).map(example=>{
-  const diff=alignment(value,example,false,strict)
+  const diff=alignment(value,example,letters,strict)
   const same=diff.filter(part=>part.type==='same').length
   return {example,diff,edits:diff.length-same,same}
  })

@@ -2,7 +2,7 @@ import { useMemo,useState } from 'react'
 import { ArrowLeft, Download, Share2, Upload, Check } from 'lucide-react'
 import {useApp} from '../app'
 import {tagNames} from '../storage/organize'
-import {extractForms} from '../content/forms'
+import {extractForms,pairedSpelling} from '../content/forms'
 import {bookmark,inSense} from '../domain/senses'
 import { type Item,type Meta,emptyMeta,uid,dateKey } from '../domain/model'
 import { SheetError,maxRows,parseSheet, splitText, columns, fields, detectColumns, hasHeader, normalizeTerm, levelOf, exportGroups,makeRows, toCSV,toXLSX, type Row } from '../storage/sheet'
@@ -163,7 +163,7 @@ export function ImportDialog({close}:{close:()=>void}){
     else setSentences(splitText(input,'sentences').map(([en])=>en).join('\n'))
     return
   }
-  const rows=method==='single'?[[input.trim(),korean.trim(),example.trim()]]:splitText(input,method)
+  const rows=method==='single'?[[input.trim(),korean.trim(),example.trim()]]:splitText(input,method,roots?pairedSpelling:undefined)
   start(method==='words'&&roots?extractForms(rows):rows)
  }
  function register(){
@@ -206,7 +206,7 @@ export function ImportDialog({close}:{close:()=>void}){
       </label>
       <small>줄을 바꾸면 문장이 나뉘고, 줄바꿈을 지우면 한 문장으로 합쳐져요. 다음 화면에서 뜻을 추가할 수 있어요.</small>
     </div>:<label>{method==='lines'?'한 줄에 하나씩 입력하세요':'영어 지문을 붙여 넣으세요'}<textarea rows={7} value={input} maxLength={100000} onChange={e=>setInput(e.target.value)} placeholder={method==='lines'?'coffee | 커피\nmorning | 아침':'I love coffee. I drink it every morning.'}/></label>}
-    {method==='words'&&<Toggle label="원형으로 묶기" note="사전에 등록된 활용형은 같은 단어로 묶어요. 예를 들어 went는 go로 저장해요." checked={roots} onChange={setRoots}/>}
+    {method==='words'&&<Toggle label="원형으로 묶기" note="went는 go로, cell phone은 cellphone으로 묶어요." checked={roots} onChange={setRoots}/>}
     <button className="primary" disabled={boundaries?!divided.length:!input.trim()} onClick={loadText}>{method==='sentences'&&!boundaries?'문장별로 나누기':'추가할 내용 확인'}</button>
    </>}
    </>:<>

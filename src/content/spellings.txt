@@ -1,0 +1,26 @@
+# Headword, optional gloss and accepted spelling variants. The first form remains the US prompt.
+cafe|café
+resume:이력서|résumé|resumé
+email|e-mail
+website|web site
+webpage|web page
+homepage|home page
+username|user name
+cellphone|cell phone
+wi-fi|WiFi
+t-shirt|tee shirt
+lightbulb|light bulb
+donut|doughnut
+goodbye|good-bye
+okay|OK
+coworker|co-worker
+startup|start-up
+nonprofit|non-profit
+gray|grey
+theater|theatre
+catalog|catalogue
+judgment|judgement
+toward|towards
+afterward|afterwards
+backward|backwards
+well-being|wellbeing

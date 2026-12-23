@@ -2,7 +2,7 @@ import type {Item} from '../domain/model'
 import {inSense} from '../domain/senses'
 import {contractions} from '../domain/grade'
 import {actionFor,expressionAt} from './anchors'
-import {formCandidates} from './forms'
+import {formCandidates,pairedSpelling} from './forms'
 import cues from './reading-cues.txt?raw'
 
 type Rule={gloss:string,before:string[][],after:string[][]}
@@ -89,6 +89,11 @@ export function wordLinks(item:Item):WordLink[]{
   }
   if(action&&index>=action.offset&&index<action.offset+action.skip)continue
   if(other.has(token)||other.has(token+' '+raw[index+1])||other.has(raw[index-1]+' '+token))continue
+  const pair=pairedSpelling(word,words[index+1])
+  if(pair&&(!action||action.offset!==index&&action.offset!==index+1)){
+   add(pair,token+' '+raw[++index])
+   continue
+  }
   const candidates=formCandidates(word)
   if(!candidates.length)continue
   if(action&&index===action.offset){

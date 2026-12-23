@@ -9,6 +9,8 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 - `content/senses*.txt`에는 다의어의 문맥, 품사, 번역, 예문, 뜻별 발음을 기록한다. 같은 품사에 여러 뜻이 있으면 `src/content/usage.txt`에서 `명사:화장실`처럼 대표 뜻까지 지정해 팁을 붙인다. 저장된 문제에서 뜻을 복원할 때 한국어 첫 표기를 사용하므로 이 값은 유지한다.
 - `content/examples/`에는 뜻이 한 가지인 단어의 한영 예문을 둔다. 한 줄에 공백으로 구분한 표제어, 영문, 번역을 세로줄로 나눠 쓴다. 예를 들어 `child:children three|Three children are playing outside.|아이 셋이 밖에서 놀고 있어요.`는 두 단어에 예문을 연결한다. 뒤에 붙이는 학습 팁과 관련 표현은 첫 표제어에만 적용한다.
 - `node scripts/lexicon.mjs --inspect --examples 1`로 예문이 빠진 A1 항목을 확인한다. 0~6 중 원하는 등급으로 바꿀 수 있다. 수량 보고서의 `examples`에서 모든 뜻에 한영 예문이 있는 표기 수, 중복을 한 번만 센 영어·한국어 예문 쌍, 등급별 누락 표기 수를 구분한다. 예문은 문장 문제 수에 더하지 않는다.
+- `src/content/spellings.txt`에는 같은 뜻으로 인정하는 영어 표기만 등록한다. `lightbulb|light bulb`는 두 표기를 모두 인정한다. `resume:이력서|résumé|resumé`처럼 특정 뜻만 지정하면 다른 뜻의 채점에는 영향을 주지 않는다. 별도 단어 수에는 더하지 않는다. 하이픈이나 띄어쓰기를 모든 답에서 일괄 삭제하면 `workout`과 `work out`을 구분할 수 없으므로 각 항목을 확인한다.
+- 예문에서 학습할 단어나 표현은 실제 형태 그대로 강조한다. 철자 문제에서 같은 자리를 가리고, 목적어가 끼어드는 구동사는 동사와 뒤에 붙는 말 사이의 목적어도 함께 감춘다. `src/content/featured-forms.txt`에 짧은 표현의 활용형을 등록하면 검색과 예문에서 함께 찾을 수 있다. 시제가 다른 활용형은 자동으로 철자 정답에 넣지 않는다.
 - `src/content/forms.txt`와 `content/verb-en.txt`에서 원형과 활용형을 연결한다. 단어 추출과 검색, 문장 해설, 예문 힌트가 이 연결 정보를 공유한다. 철자 힌트는 예문의 표제어와 확인된 활용형을 가리고, 듣기와 발화에서는 답을 드러내는 예문을 숨긴다.
 - `src/content/featured-senses.txt`에는 선별 단어의 추가 용례를, `src/content/relations.txt`에는 뜻별 유의어와 반의어를 둔다. 같은 줄에서 빗금 양쪽은 대조 관계이고, 같은 쪽은 뜻이 가까운 단어다. 다의어는 해당 뜻을 지정한다. 유의어는 객관식에서 오답 보기에 넣지 않으며, 철자 문제의 대체 정답으로 자동 인정하지 않는다.
 - 미국식 발음은 `cmu-pronouncing-dictionary`의 CMUdict 기호를 IPA로 변환하고 `content/pronunciation.txt` 및 뜻별 표기로 보정한다. 강세와 음절 위치는 근사값이다. 원자료 고지와 이용 조건은 [패키지별 고지](../public/licenses/packages.txt)에 포함한다.

@@ -2,14 +2,15 @@ import {expect,it} from 'vitest'
 import {readdirSync,readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 import {grammarIndex,grammar,grammarFor,searchGrammar,wordTopics} from '../src/content/grammar'
 import {decodeLessons} from '../src/content/lessons'
-import {baseItems,loadLexicon,loadLessons} from '../src/content/bank'
+import {baseItems,loadLexicon,loadLessons,spellings} from '../src/content/bank'
 import {emptyMeta,itemSchema,initialConfig,initialProfile,levels,profileSchema,type Profile} from '../src/domain/model'
 import {filterItems,question,plan} from '../src/domain/plan'
 import {buildProgress} from '../src/domain/progress'
 import {begin,setSession,submit,next,edit} from '../src/domain/session'
 import {inSense} from '../src/domain/senses'
 import {relatedTo,similarTerms} from '../src/domain/relations'
-import {findWord,extractForms,formCandidates} from '../src/content/forms'
+import {splitText} from '../src/storage/sheet'
+import {findWord,extractForms,formCandidates,pairedSpelling} from '../src/content/forms'
 import {wordLinks,cueEntries,tokensOf,notation} from '../src/content/reading'
 import {actionFor,phraseFor,expressionAt,separableRules} from '../src/content/anchors'
 import {pickOptions} from '../src/domain/catalog'
@@ -17,7 +18,7 @@ import {searchLibrary} from '../src/domain/library'
 import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
 import {artwork} from '../src/ui/Picture'
-import {check,imageConcepts,normalize} from '../src/domain/grade'
+import {check,imageConcepts,normalize,closestExample} from '../src/domain/grade'
 import {exampleRuns,hintsFor,maskedExample} from '../src/domain/hints'
 
 loadLexicon(readFileSync('public/data/words.tsv','utf8'))
@@ -694,4 +695,45 @@ it('C02, F03, F04 locates the learning target in reviewed examples without rewri
   }
  }
  expect(missing).toEqual([])
+})
+it('P02, C06 accepts only reviewed spelling variants and respects the selected meaning',()=>{
+ const publicWords=baseItems.filter(i=>i.level===1)
+ const canonical=new Set(publicWords.map(i=>i.en.toLowerCase()))
+ const seen=new Set<string>()
+ for(const [word,rule] of spellings){
+  const entry=publicWords.find(i=>i.en.toLowerCase()===word)!
+  expect(entry,word).toBeTruthy()
+  expect(rule.forms.length).toBeGreaterThan(0)
+  const item=inSense(entry,rule.gloss)
+  expect(item.alt,word).toEqual(rule.forms)
+  for(const form of rule.forms){
+   const key=form.toLowerCase()
+   expect(key.split(' ').length).toBeLessThanOrEqual(2)
+   expect(seen.has(key)||canonical.has(key),form).toBe(false)
+   seen.add(key)
+   expect(findWord(form),form).toMatchObject({id:entry.id,ko:item.ko})
+   expect(check(item,question(item,'spelling',baseItems),form,true),form).toBe('correct')
+   expect(maskedExample({...item,example:'Learn '+form+' today.'})).toBe('Learn _____ today.')
+   expect(searchLibrary(publicWords,{},form)[0]?.id,form).toBe(entry.id)
+  }
+ }
+ const resume=findWord('resume')!
+ const verb=inSense(resume,'재개하다')
+ expect(verb.alt).toBeUndefined()
+ expect(check(verb,question(verb,'spelling',baseItems),'résumé')).toBe('wrong')
+ expect(formCandidates('résumé').map(word=>word.ko)).toEqual(['이력서'])
+ expect(formCandidates('résumés').map(word=>word.ko)).toEqual(['이력서'])
+ expect(closestExample('doughnutr',['donut','doughnut'],false,true)?.example).toBe('doughnut')
+ const workout=findWord('workout')!
+ expect(check(workout,question(workout,'spelling',baseItems),'work out')).toBe('wrong')
+})
+it('F03, F04, C04 finds alternate word boundaries before deduplication without joining separate sentences',()=>{
+ const words=splitText('Phone, cell phones, cell phone, cell. Phone! café re\u0301sume\u0301; light\nbulb','words',pairedSpelling)
+ expect(words.map(r=>r[0])).toEqual(['phone','cell phones','cell phone','cell','café','résumé','light','bulb'])
+ expect(extractForms(words).map(r=>r[0])).toEqual(['phone','cellphone','cell','cafe','resume','light','bulb'])
+ const example='I bought two light bulbs for my desk.'
+ expect(maskedExample({...findWord('lightbulb')!,example})).toBe('I bought two _____ for my desk.')
+ const links=wordLinks({id:'user-sample',en:example,ko:'',topic:'일상',level:4,grade:1})
+ expect(links.find(l=>l.token==='light bulbs')?.item.en).toBe('lightbulb')
+ expect(links.some(l=>l.token==='light'||l.token==='bulbs')).toBe(false)
 })

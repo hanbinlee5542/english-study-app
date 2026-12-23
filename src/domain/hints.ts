@@ -1,6 +1,6 @@
 import type {Item,Question} from './model'
 import {asWords,solutions,normalize} from './grade'
-import {formCandidates} from '../content/forms'
+import {formCandidates,pairedSpelling} from '../content/forms'
 import {expressionAt} from '../content/anchors'
 
 const symbol=/[\p{L}\p{N}]/u
@@ -40,7 +40,8 @@ export function exampleRuns(item:Item){
   const phrase=item.level===2?expressionAt(words,n):undefined
   const derived=item.level===1&&formCandidates(words[n]).some(candidate=>candidate.id===item.id)
   const phraseLength=phrase?.entry.id===item.id?phrase.parts.length:0
-  const count=Math.max(exact?.length??0,derived?1:0,phraseLength)
+  const pair=item.level===1&&pairedSpelling(words[n],words[n+1])?.id===item.id
+  const count=Math.max(exact?.length??0,derived?1:0,pair?2:0,phraseLength)
   if(!count)continue
   const first=tokens[n],last=tokens[n+count-1]
   add(first.index,'plain')

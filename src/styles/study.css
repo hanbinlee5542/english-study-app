@@ -59,6 +59,10 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .diff{display:flex;flex-wrap:wrap;gap:6px}
 .diff span{border-radius:3px;padding:2px;font-weight:650}
 .diff .missing,.diff .typo{color:var(--success);background:var(--green-bg)}
+.letter-diff{min-width:0;overflow-wrap:anywhere}
+.letter-diff small{display:block;color:var(--text);margin-bottom:7px}
+.letter-diff [lang=en]{line-height:1.85}
+.letter-diff .missing,.letter-diff .typo{text-decoration:underline;text-underline-offset:3px}
 .diff .extra{color:var(--danger);background:var(--red-bg)}
 .difficulty{border-top:1px solid var(--line);padding-top:16px;flex-wrap:wrap}
 .difficulty .chips button{padding:7px 13px;min-height:35px}

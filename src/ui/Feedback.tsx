@@ -9,13 +9,30 @@ import {notation,tokensOf,wordLinks,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
 import {pictureData} from '../content/scenes'
-import {alignment,solutions,normalize,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
+import {type Diff,alignment,solutions,normalize,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
 import {adjust} from '../domain/session'
 import { ComparedText, LocalComparison } from './Comparison'
 import { Picture } from './Picture'
 import { grammarFor } from '../content/grammar'
 import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
+
+function SpellingDifference({diff}:{diff:Diff[]}){
+ const index=diff.findIndex(d=>d.type!=='same')
+ if(index<0)return null
+ const first=diff[index]
+ const letter=(text:string)=>text===' '?'공백':'‘'+text+'’'
+ const message=first.type==='missing'?'빠진 글자 '+letter(first.to)
+  :first.type==='extra'?'불필요한 글자 '+letter(first.from)
+  :letter(first.from)+' → '+letter(first.to)
+ const count=diff.filter(d=>d.type!=='same').length
+ return <div className="letter-diff">
+  <small>{count===1?'':`차이 ${count}곳 중 처음은 `}{index+1}번째 · {message}</small>
+  <div lang="en">{diff.map((part,i)=><span key={i} className={part.type}>
+   {part.type==='extra'?<del>{part.from===' '?'␣':part.from}</del>:part.to===' '&&part.type!=='same'?'␣':part.to}
+  </span>)}</div>
+ </div>
+}
 
 export function ExampleText({item}:{item:Item}){
  return <span className="example-text" lang="en">{exampleRuns(item).map((run,n)=>
@@ -78,7 +95,7 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
    </div>}
    {item.example&&<div><strong>예문</strong><div className="row"><ExampleText item={item}/><Listen phrase={item.example}/></div><p className="sub">{item.exampleKo}</p></div>}
    {item.related&&<p><strong>관련 표현</strong>{item.related}</p>}
-   {item.alt?.length?<p><strong>이렇게도 말해요</strong>{item.alt.join(' · ')}</p>:null}
+   {item.alt?.length?<p><strong>{item.level===1?'함께 인정하는 표기':'이렇게도 말해요'}</strong>{item.alt.join(' · ')}</p>:null}
    {item.senses?.map(s=>s.ko===item.ko?null:<div key={s.ko} className="other-sense">
       <button type="button" className="text-action accent" aria-label={s.ko+' 뜻 상세 보기'} onClick={()=>inspect(inSense(item,s.ko))}>{s.pos} · {s.context||s.topic}<ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/></button>
       <p>{[s.ko,...s.meanings].join(' · ')}{s.ipa!==item.ipa?' /'+s.ipa+'/':''}</p>
@@ -114,9 +131,10 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  const strict=profile.prefs.strict&&q.type!=='speak'
  const options=solutions(item,q)
  const comparison=personal&&(q.type==='write'||q.type==='speak')?closestExample(a.answer,options,strict):undefined
- const target=comparison?.example??options[0]
- const diff=comparison?.diff??(correct||revealed||meaning?[]:alignment(a.answer,target,letter,strict))
- const strictOnly=comparison&&strict&&normalize(a.answer)===normalize(target)
+ const spelling=letter&&!revealed&&options.length>1?closestExample(a.answer,options,strict,true):undefined
+ const target=comparison?.example??spelling?.example??options[0]
+ const diff=comparison?.diff??spelling?.diff??(correct||revealed||meaning?[]:alignment(a.answer,target,letter,strict))
+ const strictOnly=!correct&&!revealed&&strict&&(letter||comparison)&&normalize(a.answer)===normalize(target)
  const mismatch=diff.filter(x=>x.type!=='same')
  const semantic=meaning||correct||revealed?undefined:semanticDifference(a.answer,target)
  const typo=personal&&!strictOnly&&!meaning&&q.type!=='describe'&&mismatch.length===1&&mismatch[0].type==='typo'&&
@@ -139,6 +157,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
    <div className="spread"><strong lang="en"><ComparedText text={comparison?target:item.en} diff={comparison?.diff} side="to" strict={strict}/></strong><div className="row"><Listen phrase={comparison?target:item.en}/><Save item={item}/></div></div>
    <p>{item.ko}</p>
    {q.type==='blank'&&<p className="accent">빈칸 · {target}</p>}
+   {q.type==='spelling'&&target!==item.en&&<p className="sub">{correct?'입력한 표기도 맞아요':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}
    {semantic&&!personal&&<p className="sub">{semantic==='negative'?'부정 표현에 따라 뜻이 달라져요. 긍정과 부정을 확인해 보세요.':'숫자가 달라요. 수량과 시간을 확인해 보세요.'}</p>}
    {comparison&&target!==item.en&&<p className="sub">기본 예문 · <span lang="en">{item.en}</span></p>}
    {strictOnly&&<p className="sub">일반 채점에서 인정되는 표현이에요. 엄격한 채점에서는 대소문자와 문장 부호, 축약형도 비교해요.</p>}
@@ -150,7 +169,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
       {example&&<div><small>다른 묘사 예시</small><div className="spread"><span lang="en">{example}</span><Listen phrase={example}/></div></div>}
    </div>}
    {mismatch.length>0&&!personal&&<div className="diff">
-    {letter?<div lang="en">{diff.map((d,i)=><span key={i} className={d.type}>{d.type==='extra'?<del>{d.from}</del>:d.to}</span>)}</div>:
+    {letter?<SpellingDifference diff={diff}/>:
      mismatch.map((d,i)=><span key={i} className={d.type}>{d.type==='missing'?'누락 '+d.to:d.type==='extra'?'추가 '+d.from:d.from+' → '+d.to}</span>)}
    </div>}
    {item.tip&&<p className="sub">{item.tip}</p>}

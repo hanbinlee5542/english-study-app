@@ -57,7 +57,8 @@ export function Words(){
  const forms=useMemo(()=>{
   const words=query.trim().normalize('NFKC').toLowerCase().replaceAll('’',"'").split(/\s+/)
   if(!words[0])return []
-  if(words.length===1)return formCandidates(words[0])
+  const spellings=formCandidates(words.join(' '))
+  if(words.length===1||spellings.length)return spellings
   const match=expressionAt(words,0)
   return match?.parts.length===words.length?[inSense(match.entry,match.gloss)]:[]
  },[query])

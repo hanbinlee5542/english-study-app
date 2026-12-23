@@ -228,10 +228,25 @@ export function levelOf(en:string){
  const n=asWords(en).length
  return n===1?1:n<=3&&!/[.?!]$/.test(en)?2:n<=3?3:n<=6?4:n<=9?5:n<=13?6:n<=19?7:8
 }
-export function splitText(text:string,method:'lines'|'words'|'sentences'):string[][]{
+export function splitText(text:string,method:'lines'|'words'|'sentences',join?:(left:string,right:string)=>unknown):string[][]{
  if(method==='words'){
-  const matches=text.match(/[a-zA-Z]+(?:['’-][a-zA-Z]+)*/g)??[]
-  return [...new Set(matches.map(w=>w.toLowerCase()))].map(w=>[w,''])
+  const source=text.normalize('NFC').toLowerCase()
+  const words=new Set<string>()
+  let pending='',end=0
+  for(const match of source.matchAll(/\p{Script=Latin}+(?:['’-]\p{Script=Latin}+)*/gu)){
+   const word=match[0]
+   // Join before deduplication, and never bridge a comma or a line break.
+   if(pending&&join&&/^[ \t]+$/.test(source.slice(end,match.index))&&join(pending,word)){
+    words.add(pending+' '+word)
+    pending=''
+   }else{
+    if(pending)words.add(pending)
+    pending=word
+   }
+   end=match.index+word.length
+  }
+  if(pending)words.add(pending)
+  return [...words].map(word=>[word,''])
  }
  if(method==='sentences'){
   return splitPassage(text).map(sentence=>[sentence,''])

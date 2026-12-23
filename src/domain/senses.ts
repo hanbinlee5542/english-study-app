@@ -4,7 +4,7 @@ import type {Attempt, Config, Item, Meta, Sense} from './model'
 export function inSense(item:Item,gloss?:string):Item{
  if(!gloss||gloss===item.ko)return item
  const sense=item.senses?.find(s=>s.ko===gloss)
- return sense?{...item,related:undefined,tip:undefined,variants:undefined,...sense}:item
+ return sense?{...item,alt:undefined,related:undefined,tip:undefined,variants:undefined,...sense}:item
 }
 
 // A bookmark points to one dictionary sense. Older bookmarks used the first.
@@ -32,7 +32,7 @@ type Condition=Pick<Config,'topic'|'grade'>
 function matches(s:Item|Sense,en:string,config:Condition,query:string){
  return (!config.topic||s.topic===config.topic||s.topics?.includes(config.topic))&&
    (config.grade===null||s.grade===config.grade)&&
-   (!query||[s.en??en,s.ko,s.context,s.topic,s.example,s.exampleKo,...(s.meanings??[]),...(s.topics??[])].some(t=>t?.toLowerCase().includes(query)))
+   (!query||[s.en??en,...(s.alt??[]),s.ko,s.context,s.topic,s.example,s.exampleKo,...(s.meanings??[]),...(s.topics??[])].some(t=>t?.toLowerCase().includes(query)))
 }
 export function matchingSenses(item:Item,config:Condition,query:string){
  const choices=item.senses?.filter(s=>matches(s,item.en,config,query))??[]

@@ -11,7 +11,7 @@ function index(i:Entry,base:Item){
  let data=terms.get(i)
  if(!data){
   const en=lower(i.en??base.en),ko=lower(i.ko)
-  const aliases=[...(i.meanings??[]),...(base.alt??[])].map(lower)
+  const aliases=[...(i.meanings??[]),...(i.alt??[])].map(lower)
   const metadata=lower([base.grammar,i.topic,i.context,i.pos,i.variants,...(i.topics??[])].filter(Boolean).join('\u0001'))
   const extra=lower([i.example,i.exampleKo,i.related,i.tip].filter(Boolean).join('\u0001'))
   data={en,ko,aliases,short:compact(ko),alternates:aliases.map(compact),metadata,extra}

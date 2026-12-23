@@ -35,11 +35,26 @@ function plural(word:string){
 }
 const exact=new Map<string,Item>()
 const derived=new Map<string,Item[]>()
+const spellings=new Map<string,Item[]>()
+const startsPair=new Set<string>()
+
+function registerForm(index:Map<string,Item[]>,key:string,item:Item){
+ const matches=index.get(key)
+ if(matches){
+  if(!matches.some(v=>v.id===item.id&&v.ko===item.ko))matches.push(item)
+ }else index.set(key,[item])
+}
+
+function spellingKey(word:string){
+ return word.normalize('NFKC').toLowerCase().replaceAll('’',"'").trim().replace(/\s+/g,' ').replace(/'s$/,'')
+}
 function formKey(word:string){return word.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replaceAll('’',"'")}
 
 function indexForms(bank:Item[]){
  exact.clear()
  derived.clear()
+ spellings.clear()
+ startsPair.clear()
  for(const item of bank)if(item.level===1)exact.set(formKey(item.en),item)
  for(const [term,item] of exact){
   const senses=item.senses??[item]
@@ -55,12 +70,16 @@ function indexForms(bank:Item[]){
    if(item.ko===sense.ko)item.variants=sense.variants
    // Regular plurals help dictionary lookup. Uncountable nouns have no plural label.
    const candidates=forms??(noun&&(!term.endsWith('s')||/(?:ss|us)$/.test(term))?[plural(term)]:[])
-   if(!candidates.length)continue
+   if(!candidates.length&&!sense.alt?.length)continue
    const selected=inSense(item,sense.ko)
-   for(const form of candidates){
-    const matches=derived.get(form)
-    if(matches)matches.push(selected)
-    else derived.set(form,[selected])
+   for(const form of candidates)registerForm(derived,form,selected)
+   // Try registered accents before folding them. The résumé noun must not
+   // point at the verb resume, even though the two share one headword ID.
+   for(const variant of sense.alt??[]){
+    const key=spellingKey(variant)
+    registerForm(spellings,key,selected)
+    if(key.includes(' '))startsPair.add(key.split(' ')[0])
+    if(noun&&term!=='wi-fi'&&term!=='well-being'&&candidates.includes(plural(term)))registerForm(spellings,plural(key),selected)
    }
   }
  }
@@ -74,9 +93,18 @@ export function variantsOf(item:Item){
  return item.variants??(entry?inSense(entry,item.ko).variants:undefined)
 }
 
+// Only reviewed two-word spellings are joined. Adjacent words in general
+// are not interchangeable with closed compounds such as "workout".
+export function pairedSpelling(left:string,right?:string){
+ if(right&&startsPair.has(left))return spellings.get(left+' '+right)?.[0]
+}
+
 /** Include competing lemmas only for callers that can use sentence context. */
 export function formCandidates(word:string):Item[]{
- const key=formKey(word).replace(/'s$/,'')
+ const raw=spellingKey(word)
+ const matches=spellings.get(raw)
+ if(matches)return matches
+ const key=formKey(raw)
  const base=exact.get(key)
  const forms=derived.get(key)??[]
  if(!base)return forms
@@ -85,7 +113,10 @@ export function formCandidates(word:string):Item[]{
 }
 
 export function findWord(word:string){
- const key=formKey(word).replace(/'s$/,'')
+ const raw=spellingKey(word)
+ const matches=spellings.get(raw)
+ if(matches)return matches[0]
+ const key=formKey(raw)
  const direct=exact.get(key)
  if(direct)return direct
  const candidates=derived.get(key)

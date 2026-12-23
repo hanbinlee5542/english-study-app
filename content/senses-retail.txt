@@ -21,3 +21,22 @@ crack|2|쇼핑/일상|명사|금/균열/갈라진 틈|제품 표면이 갈라진
 crack|3|음식/일상|동사|깨다/금이 가다/갈라지다|달걀 껍질을 열 때|Crack two eggs into the bowl.|그릇에 달걀 두 개를 깨 넣으세요.
 swipe|2|쇼핑|동사|카드를 긁다/카드를 통과시키다|결제 단말기에서|Swipe your card here.|여기에서 카드를 긁어 주세요.
 swipe|2|기술|동사|화면을 넘기다/휙 넘기다/스와이프하다/쓸어 넘기다|휴대폰으로 사진을 볼 때|Swipe left to see the next photo.|왼쪽으로 쓸어 넘기면 다음 사진을 볼 수 있어요.
+lace|2|쇼핑|명사|레이스/레이스 천/장식용 천|작은 구멍이 꽃무늬를 이루는 옷감|The dress has a white lace collar.|그 원피스에는 흰 레이스 깃이 달려 있어요.
+lace|2|쇼핑/일상|명사|신발 끈/끈/구두끈/장식용 끈|운동화를 신고 매듭을 지을 때|One of my laces came undone.|신발 끈이 한쪽 풀렸어요.
+lace|3|일상|동사|끈을 매다/끈을 꿰다|부츠를 신고 발에 맞출 때|I sat down to lace up my boots.|부츠 끈을 매려고 앉았어요.
+gown|2|쇼핑|명사|긴 드레스/드레스/예복|격식을 갖춘 저녁 파티에서 입을 옷|She wore a silver evening gown.|그녀는 은빛 이브닝드레스를 입었어요.
+gown|2|건강/학교|명사|가운/긴 겉옷|병원에서 검사를 받기 전에 입는 옷|I changed into a hospital gown.|병원 가운으로 갈아입었어요.
+clutch|2|쇼핑|명사|클러치 백/손가방/클러치백|끈이 없어 손에 들고 다니는 작은 패션 소품|Her phone just fits in her black clutch.|그녀의 검은 클러치 백에 휴대폰이 간신히 들어가요.
+clutch|3|일상|동사|꽉 쥐다/움켜쥐다/꽉 잡다|아이가 손가락을 놓지 않으려 할 때|The baby clutched my finger.|아기가 제 손가락을 꽉 쥐었어요.
+clutch|4|여행/기술|명사|클러치/동력 전달 장치|수동 자동차에서 기어를 바꿀 때 밟는 페달|Press the clutch before you change gears.|기어를 바꾸기 전에 클러치를 밟으세요.
+sole|2|쇼핑|명사|신발 밑창/밑창/신발 바닥|바닥에 닿아 닳는 신발의 일부|The sole of my shoe is coming off.|신발 밑창이 떨어지고 있어요.
+sole|3|건강|명사|발바닥|맨발로 걸을 때 땅에 닿는 부위|I got a cut on the sole of my foot.|발바닥이 베였어요.
+sole|3|일상/직장|형용사|유일한/단 하나의/단독의|이유가 오직 한 가지일 때|That was the sole reason I stayed.|제가 남은 이유는 그것뿐이었어요.
+crystal|2|쇼핑/자연|명사|수정/크리스털|목걸이에 다는 투명한 보석|She gave me a clear crystal on a chain.|그녀가 투명한 수정이 달린 목걸이를 줬어요.
+crystal|3|자연/학교|명사|결정/결정체|소금이나 얼음이 규칙적인 모양을 이룰 때|Tiny ice crystals formed on the window.|창문에 작은 얼음 결정이 생겼어요.
+casual|2|쇼핑|형용사|편안한/격식을 차리지 않은/캐주얼한|청바지나 운동화 같은 옷차림|You can wear casual clothes to the party.|파티에는 편한 옷을 입고 와도 돼요.
+casual|3|일상|형용사|가벼운/무심한/대수롭지 않은|깊이 생각하지 않고 던진 한마디|It was just a casual remark.|그냥 가볍게 한 말이었어요.
+fancy|2|쇼핑/음식|형용사|화려한/고급의/고급스러운/멋진|특별한 날 예약하는 근사한 식당|They took us to a fancy restaurant.|그들은 우리를 고급 식당에 데려갔어요.
+fancy|3|일상/음식|동사|~하고 싶다/원하다/당기다|영국에서 간식이나 음료를 권할 때|Do you fancy a cup of tea?|차 한 잔 할래요?
+compact|2|쇼핑/여행|형용사|소형의/아담한/작은|가방 안에 쉽게 들어가는 크기|I need a compact camera for my trip.|여행에 쓸 소형 카메라가 필요해요.
+compact|4|자연/기술|동사|다지다/압축하다/꾹 누르다|흙을 누르고 단단하게 만들 때|The workers used a roller to compact the soil.|작업자들이 롤러로 흙을 다졌어요.|kəmˈpækt

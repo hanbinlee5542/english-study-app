@@ -878,3 +878,22 @@ crack|금|a @ in the screen/wall/glass
 crack|깨다|@ two eggs;@ an egg
 swipe|카드를 긁다|@ your/the/my card
 swipe|화면을 넘기다|@ left/right/up/down
+lace|레이스|white/black @ collar/dress
+lace|신발 끈|@ came undone;tie your @
+lace|끈을 매다|@ up * boots/shoes
+gown|긴 드레스|evening/wedding @
+gown|가운|hospital/graduation @
+clutch|클러치 백|black/leather @
+clutch|꽉 쥐다|@ my/her/his finger/arm
+clutch|클러치|press/release the @
+sole|신발 밑창|@ of * shoe/shoes/boot
+sole|발바닥|@ of * foot/feet
+sole|유일한|@ reason/owner/purpose
+crystal|수정|@ on a chain
+crystal|결정|ice/salt/sugar @
+casual|편안한|@ clothes/shoes/wear
+casual|가벼운|@ remark/comment/conversation
+fancy|화려한|@ restaurant/hotel/dinner
+fancy|~하고 싶다|do you @
+compact|소형의|@ camera/car
+compact|다지다|@ the soil

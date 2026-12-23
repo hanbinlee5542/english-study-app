@@ -44,10 +44,11 @@ export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:bool
  const broadcast=useCallback(()=>{
   try{channel.current?.postMessage(saved.current.revision)}catch{/* Re-read on window focus. */}
  },[])
- const persist=useCallback((read=false,replacement?:Profile)=>{
+ const persist=useCallback((read=false,replacement?:Profile,transform?:Update)=>{
   const action=async()=>{
    if(temporary){
     if(replacement){onReplace(false);apply(replacement)}
+    if(transform)apply(transform(latest.current))
     return
    }
    const previous=saved.current
@@ -58,13 +59,14 @@ export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:bool
     broadcast()
    }else{
     const snapshot=latest.current
-    if(!read&&snapshot===previous.profile)return
-    const result=await commitLocal(user,previous,snapshot)
+    if(!read&&!transform&&snapshot===previous.profile)return
+    const result=await commitLocal(user,previous,transform?transform(snapshot):snapshot)
     saved.current=result.snapshot
     const combined=result.snapshot.profile
     if(result.replaced){
      apply(combined)
      onReplace(true)
+     if(transform)throw new Error("기기 기록이 변경됐어요.")
     }else if(combined!==snapshot){
      // Retain any input made while the IDB transaction was running.
      apply(latest.current===snapshot?combined:mergeProfiles(latest.current,combined,snapshot))
@@ -74,7 +76,7 @@ export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:bool
    setSaveError(false)
   }
   const request=chain.current.then(action)
-  chain.current=request.catch(()=>{if(!replacement)setSaveError(true)})
+  chain.current=request.catch(()=>{if(!replacement&&!transform)setSaveError(true)})
   return request
  },[apply,broadcast,onReplace,temporary,user])
  const update=useCallback((fn:Update)=>{
@@ -85,6 +87,7 @@ export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:bool
  },[apply,persist])
  const flush=useCallback(()=>persist(),[persist])
  const retrySave=useCallback(()=>persist(true),[persist])
+ const importRecords=useCallback((transform:Update)=>persist(true,undefined,transform),[persist])
  const replace=useCallback((value:Profile)=>persist(false,value),[persist])
  useEffect(()=>{
   if(temporary)return
@@ -104,5 +107,5 @@ export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:bool
    document.removeEventListener('visibilitychange',refresh)
   }
  },[user,temporary,persist])
- return {profile,latest,update,flush,replace,retrySave,saveError}
+ return {profile,latest,update,flush,replace,importRecords,retrySave,saveError}
 }

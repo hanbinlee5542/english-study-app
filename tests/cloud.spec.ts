@@ -1,4 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
+import {initialProfile,emptyMeta} from '../src/domain/model'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
 const user={id:'00000000-0000-4000-8000-000000000001',email:'sample@dayling-test.invalid',app_metadata:{provider:'email'},user_metadata:{},aud:'authenticated'}
 const session={access_token:'test-token',refresh_token:'test-refresh',expires_in:3600,expires_at:Math.floor(Date.now()/1000)+3600,token_type:'bearer',user}
@@ -97,4 +98,45 @@ test('D02 a link opened outside the original browser cannot change the active pr
  await expect(page).toHaveURL(/\/#settings\/account$/)
  await expect(page.getByRole('alert')).toContainText('다른 브라우저')
  await expect(button(page,'이메일로 로그인')).toBeVisible()
+})
+test('D05 — account backup merge is explicit, restores personal content and preserves existing preferences',async({page,browser})=>{
+ const install=mockCloud()
+ await install(page)
+ await page.goto('/')
+ await signin(page)
+ await expect(page.getByText(/미전송 0건/)).toBeVisible()
+ await page.getByLabel('표시 이름').fill('기존 계정')
+ await button(page,'이름 저장').click()
+ const source=initialProfile()
+ source.prefs.name='백업 이름'
+ const id='user-new'
+ source.meta[id]={...emptyMeta(),updated:2,saved:true,memo:'Private backup note',custom:{id,en:'Riverside walk',ko:'강변 산책',topic:'내 자료',level:2,grade:1}}
+ const upload=()=>page.locator('input[type=file]').setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(source))})
+ await upload()
+ const prompt=page.getByRole('dialog')
+ await expect(prompt).toContainText(user.email)
+ await expect(prompt).toContainText('개인 메모')
+ await button(page,'취소').click()
+ await button(page,'지금 동기화').click()
+ await expect(page.getByText(/미전송 0건/)).toBeVisible()
+ await page.getByRole('link',{name:'단어장'}).click()
+ await expect(page.locator('.entry-main')).toHaveCount(0)
+ await button(page,'설정').click()
+ await upload()
+ await button(page,'계정에 합치기').click()
+ await expect(button(page,'학습 시작하기')).toBeVisible()
+ await button(page,'설정').click()
+ await expect(page.getByLabel('표시 이름')).toHaveValue('기존 계정')
+ await button(page,'지금 동기화').click()
+ await expect(page.getByText(/미전송 0건/)).toBeVisible()
+ const second=await browser.newPage()
+ await install(second)
+ await second.goto('/')
+ await signin(second)
+ await expect(second.getByLabel('표시 이름')).toHaveValue('기존 계정')
+ await second.getByRole('link',{name:'단어장'}).click()
+ await expect(second.locator('.entry-main')).toHaveCount(1)
+ await second.locator('.entry-main').click()
+ await expect(second.getByText('Private backup note')).toBeVisible()
+ await second.close()
 })

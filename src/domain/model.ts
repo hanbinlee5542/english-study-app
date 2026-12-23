@@ -12,8 +12,8 @@ export type Task = typeof taskTypes[number]
 export const skillOf:Record<Task,number>={meaning:0,spelling:1,choice:0,blank:4,order:4,write:4,dictate:2,listen:2,repeat:3,speak:3,describe:4}
 export const taskLabel=(t: Task)=>kinds[taskTypes.indexOf(t)]
 
-const key=z.string().min(1).max(180).refine(x=>!['__proto__','prototype','constructor'].includes(x))
-const text=z.string().max(3000)
+const key=z.string().min(1).max(180).refine(x=>!Object.hasOwn(Object.prototype,x)&&x!=='prototype'&&!/[\0-\x1f]/.test(x))
+const text=z.string().max(3000).refine(v=>!v.includes('\u0000'))
 const time=z.int().nonnegative().max(8640000000000000)
 const level=z.int().min(1).max(8)
 const grade=z.int().min(0).max(6)
@@ -54,6 +54,7 @@ export function emptyMeta():Meta{
  return {updated:0,saved:false,favorite:false,known:false,folder:'기본',tags:[],memo:'',manual:null}
 }
 const questionSchema=z.object({
+ personal:z.object({en:text.min(1),ko:text.min(1)}).optional(),
  id:key, item:key,sense:text.optional(),cue:text.optional(),type:task, retry:z.int().min(0).max(2), choices:z.array(text), words:z.array(z.int().nonnegative()), gap:z.int().nonnegative(), backup:task.optional()
 })
 export type Question=z.infer<typeof questionSchema>
@@ -74,7 +75,7 @@ const conflictSchema=z.object({id:z.string().min(1).max(215),item:key,version:me
 export type Conflict=z.infer<typeof conflictSchema>
 export const profileSchema=z.object({
  version:z.literal(1),prefs:prefsSchema, meta:z.record(key,metaSchema), attempts:z.record(key,attemptSchema),
- sessions:z.record(key,sessionSchema), seconds:z.record(key,z.number().nonnegative()), conflicts:z.record(z.string().max(215),conflictSchema)
+ sessions:z.record(key,sessionSchema), seconds:z.record(key,z.number().nonnegative()), conflicts:z.record(z.string().min(1).max(215).refine(x=>!Object.hasOwn(Object.prototype,x)),conflictSchema)
 })
 export type Profile=z.infer<typeof profileSchema>
 export const initialConfig:Config={level:1,grade:null,types:['choice','spelling','meaning'],topic:'',query:'',size:10,review:-1}

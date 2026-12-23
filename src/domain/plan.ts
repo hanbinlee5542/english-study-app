@@ -41,7 +41,8 @@ export function question(item:Item,type:Task,bank:Item[],retry=0):Question{
  const gap=gaps.length?gaps[Math.floor(Math.random()*gaps.length)]:0
  const choices=['choice','listen'].includes(type)?pickOptions(item,bank):[]
  if(['choice','listen'].includes(type)&&choices.length!==4)throw new Error('보기 네 개를 만들 수 없어요. 다른 유형을 골라 주세요.')
- return {id:uid(),item:item.id,...(type==='spelling'?{cue:spellingCue(item,bank)}:{}),...(item.senses?{sense:item.ko}:{}),type,retry,choices,words,gap}
+ const personal=item.id.startsWith('user-')?{en:item.en,ko:item.ko}:undefined
+ return {id:uid(),item:item.id,...(personal?{personal}:{}),...(type==='spelling'?{cue:spellingCue(item,bank)}:{}),...(item.senses?{sense:item.ko}:{}),type,retry,choices,words,gap}
 }
 export type StudyPlan={rows:{item:Item,type:Task}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}
 type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean}

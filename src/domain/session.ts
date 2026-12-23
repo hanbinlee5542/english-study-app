@@ -18,13 +18,18 @@ export function edit(p:Profile,id:string,patch:Partial<Session>){
  if(!s||s.finished)return p
  return setSession(p,{...s,...patch,updated:Date.now()})
 }
+// The answer key for a personal entry stays stable while a set is in progress.
+export function askedItem(item:Item,q:Question):Item{
+ return q.personal&&item.id.startsWith('user-')?{...item,...q.personal}:inSense(item,q.sense)
+}
 export const answer=(s:Session,item:Item)=>s.queue[s.cursor].type==='order'?s.order.map(i=>asWords(item.en)[i]).join(' '):s.draft.trim()
 
 export function submit(p:Profile,id:string,qid:string,item:Item,reveal=false,now=Date.now()):Profile{
  const s=p.sessions[id]
  if(!s||s.finished||s.submitted)return p
- const q=s.queue[s.cursor],value=answer(s,item)
- item=inSense(item,q.sense)
+ const q=s.queue[s.cursor]
+ item=askedItem(item,q)
+ const value=answer(s,item)
  if(q.id!==qid||q.item!==item.id||(!reveal&&!value))return p
  // Two submissions can share a millisecond. The retry must always follow the first attempt.
  if(s.cursor>0){

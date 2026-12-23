@@ -43,7 +43,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   go('home')
   notify('다른 창에서 기록을 초기화하거나 복원해 새로 불러왔어요.')
  },[notify])
- const {profile,latest,update,flush,replace,retrySave,saveError}=useLocalProfile(account.id,initial,temporary,onReplace)
+ const {profile,latest,update,flush,replace,importRecords,retrySave,saveError}=useLocalProfile(account.id,initial,temporary,onReplace)
  const cloud=useSync(account,latest,profile,update,online,flush)
  const changePrefs=(patch:Partial<Prefs>)=>update(p=>({...p,prefs:{...p.prefs,...patch,updated:Date.now()}}))
  const changeMeta=(id:string,patch:Partial<Meta>,editing?:Meta)=>update(p=>editMeta(p,id,patch,editing))
@@ -124,7 +124,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
     return ()=>clearTimeout(id)
    }
  },[message])
- return {route,profile,update,replace,flush,retrySave,changePrefs,changeMeta,toggleSave,items,bank,progress,active,start,diagnose,go,
+ return {route,profile,update,replace,flush,importRecords,retrySave,changePrefs,changeMeta,toggleSave,items,bank,progress,active,start,diagnose,go,
   notify,notifyStored,overlay,setOverlay,time,online,openList,playlist,tick,message,saveError,cloud,temporary}
 }
 type Controller=ReturnType<typeof useController>

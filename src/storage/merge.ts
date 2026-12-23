@@ -109,6 +109,13 @@ export function mergeProfiles(local:Profile,remote:Profile,base:Profile):Profile
  }
  return {version:1,prefs:mergeFields(local.prefs,remote.prefs,base.prefs),attempts,sessions,seconds,meta,conflicts}
 }
+// Import into an existing account appends history. Account settings stay in place
+// unless explicitly selected, and simultaneous edits remain available as copies.
+export function mergeBackup(current:Profile,imported:Profile,settings=false):Profile{
+ const combined=mergeProfiles(imported,current,initialProfile())
+ combined.prefs=settings?{...imported.prefs,updated:Date.now()}:current.prefs
+ return verify(combined)
+}
 export function resolveConflict(p:Profile,c:Conflict,useMine:boolean):Profile{
  if(!p.conflicts[c.id]||!p.meta[c.item])return p
  const conflicts={...p.conflicts}

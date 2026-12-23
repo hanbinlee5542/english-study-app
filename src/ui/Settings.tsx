@@ -3,6 +3,7 @@ import { Bell,Check, ChevronRight,Database, Download, GraduationCap, Headphones,
 import { useApp } from '../app'
 import {dateKey, initialProfile,grades,type Profile} from '../domain/model'
 import {downloadFile,verify} from '../storage/db'
+import {mergeBackup} from '../storage/merge'
 import {say,voices} from '../voice'
 import {Dialog,LinkRow,Toggle} from './primitives'
 import {Connection,ConflictList} from './Cloud'
@@ -81,18 +82,22 @@ function Account(){
  </section>
 }
 function DataSettings(){
- const {profile,replace:replaceStored,notify,setOverlay,go,cloud}=useApp()
+ const {profile,items,importRecords,temporary,replace:replaceStored,notify,setOverlay,go,cloud}=useApp()
  const [busy,setBusy]=useState(false)
  const [pending,setPending]=useState<Profile|null>(null)
+ const [merge,setMerge]=useState(cloud.account)
+ const [settings,setSettings]=useState(false)
  const [reset,setReset]=useState(false)
  const [error,setError]=useState('')
  const file=useRef<HTMLInputElement>(null)
  async function load(source:File){
    setError('')
    setPending(null)
+   setMerge(cloud.account)
+   setSettings(false)
    try{
     if(source.size>100*1024*1024)throw new Error('size')
-    const content=verify(JSON.parse(await source.text()))
+    const content=verify(JSON.parse(await source.text()),items)
     setPending(content)
    }catch{setError('올바른 Dayling 백업이 아니거나 지원하지 않는 버전이에요. 현재 기록은 유지했어요.')}
  }
@@ -101,36 +106,43 @@ function DataSettings(){
    if(busy)return
    setBusy(true)
    setError('')
-   try{await replaceStored(value)}catch{
+   try{
+    if(!reset&&merge)await importRecords(p=>mergeBackup(p,value,settings))
+    else await replaceStored(value)
+   }catch{
     setError('저장하지 못했어요. 저장 공간을 확인하고 다시 시도해 주세요. 기존 기록은 유지했어요.')
     return
    }finally{setBusy(false)}
    setReset(false);setPending(null)
-   notify(reset?'기기 기록을 초기화했어요.':'학습 기록을 복원했어요.')
+   notify(temporary?'이 창에서만 유지돼요.':reset?'기기 기록을 초기화했어요.':merge?'백업과 현재 기록을 합쳤어요.':'학습 기록을 복원했어요.')
    go('home')
  }
  return <section className="paper pad">
    <h2><Database/>기기와 데이터</h2>
    <LinkRow icon={<Download size={20}/>} heading="전체 기록 백업" note="개인 메모와 학습 진도를 포함한 JSON 파일" onClick={backup}/>
    <input type="file" aria-label="백업 파일" ref={file} accept=".json" hidden onChange={e=>{const selected=e.target.files?.[0];if(selected)void load(selected);e.target.value=''}}/>
-   {!cloud.account&&<LinkRow icon={<Upload size={20}/>} heading="백업 불러오기" onClick={()=>file.current?.click()}/>}
+   <LinkRow icon={<Upload size={20}/>} heading="백업 불러오기" onClick={()=>file.current?.click()}/>
    {error&&!pending&&!reset&&<p role="alert" className="danger">{error}</p>}
    <LinkRow icon={<Download size={20}/>} heading="앱 설치 안내" onClick={()=>setOverlay({type:'install'})}/>
    {!cloud.account&&<LinkRow icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>{setError('');setReset(true)}}/>}
-   {cloud.account&&<p className="sub">게스트 백업 복원과 기기 초기화는 로그아웃한 뒤 할 수 있어요.</p>}
+   {cloud.account&&<p className="sub">로그아웃한 뒤 기기에 남아 있는 게스트 기록을 초기화할 수 있어요.</p>}
    <details className="notices"><summary>학습 자료와 오픈소스 안내</summary>
     <p>어휘 수준은 학습용 추정치예요. 확장 어휘의 미국식 발음은 CMUdict 자료에서 간략하게 변환해 발음과 강세가 문맥에 따라 달라질 수 있어요.</p>
     <a href="./licenses/cmudict.txt" target="_blank" rel="noreferrer">CMUdict 이용 조건</a>
     <a href="./licenses/pretendard.txt" target="_blank" rel="noreferrer">Pretendard 이용 조건</a>
     <a href="./licenses/packages.txt" target="_blank" rel="noreferrer">오픈소스 및 글꼴 라이선스</a>
    </details>
-   {(pending||reset)&&<Dialog title={reset?'기기 기록을 지울까요?':'백업을 복원할까요?'} close={()=>{setPending(null);setReset(false)}}>
+   {(pending||reset)&&<Dialog title={reset?'기기 기록을 지울까요?':cloud.account?'백업을 계정에 합칠까요?':'백업을 복원할까요?'} close={()=>{if(!busy){setPending(null);setReset(false)}}}>
     <div className="stack">
      {pending&&<strong>풀이 기록 {Object.keys(pending.attempts).length}개 · 저장한 표현 {Object.values(pending.meta).filter(m=>m.saved).length}개</strong>}
-     <p>{reset?'현재 기기의 게스트 학습 기록, 개인 자료와 설정이 모두 삭제돼요.':'현재 학습 기록, 메모, 설정을 선택한 파일의 내용으로 교체해요.'} 이전 기록이 필요하다면 먼저 백업해 주세요.</p>
+     {pending&&!cloud.account&&<Toggle label="현재 학습 기록과 합치기" checked={merge} onChange={setMerge}/>}
+     {pending&&merge?<><p>지금까지 푼 문제는 유지하고 같은 풀이 기록은 한 번만 반영해요. 다른 내용의 메모는 사본으로 보관해요.</p>
+      {cloud.account&&<div className="info-box"><strong>{cloud.user.email}</strong><p>개인 메모와 저장한 표현, 진행 중인 학습도 포함돼요. 연결되면 이 계정으로 동기화해요.</p></div>}
+      <Toggle label="백업의 설정도 가져오기" note="표시 이름, 목표, 진단 결과와 환경 설정이 바뀌어요." checked={settings} onChange={setSettings}/></>:
+      <p>{reset?'현재 기기의 게스트 학습 기록, 개인 자료와 설정이 모두 삭제돼요.':'현재 학습 기록, 메모, 설정을 선택한 파일의 내용으로 교체해요.'} 이전 기록이 필요하다면 먼저 백업해 주세요.</p>}
      {error&&<p className="danger" role="alert">{error}</p>}
      <button className="secondary" onClick={backup}>현재 기록 백업</button>
-     <div className="actions"><button className="minor" onClick={()=>{setPending(null);setReset(false)}}>취소</button><button className="primary" disabled={busy} onClick={()=>void replace(pending??initialProfile())}><Check size={17}/>{reset?'초기화':'복원하기'}</button></div>
+     <div className="actions"><button className="minor" disabled={busy} onClick={()=>{setPending(null);setReset(false)}}>취소</button><button className="primary" disabled={busy} onClick={()=>void replace(pending??initialProfile())}><Check size={17}/>{reset?'초기화':merge?cloud.account?'계정에 합치기':'합치기':'복원하기'}</button></div>
     </div>
    </Dialog>}
  </section>

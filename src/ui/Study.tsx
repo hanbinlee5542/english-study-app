@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Pause, CircleCheck, Keyboard, Turtle, BookOpen } from 'lucide-react'
 import {useApp,useStudyTimer} from '../app'
-import {edit,submit,next,recordsFor,finish} from '../domain/session'
+import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
 import {summarize,independent} from '../domain/progress'
 import {grades,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
 import {asWords} from '../domain/grade'
@@ -17,13 +17,13 @@ import {Picture} from './Picture'
 
 export function Study(){
  const {profile,route,items,go}=useApp()
- const s=profile.sessions[route.id]
+ const s=Object.hasOwn(profile.sessions,route.id)?profile.sessions[route.id]:undefined
  if(!s)return <Missing/>
  if(s.finished)return <Results/>
  const q=s.queue[s.cursor],item=items.get(q.item)
  if(!item)return <div className="center paper stack"><p>저장된 학습 자료를 찾지 못했어요.</p><button className="primary" onClick={()=>go('home')}>홈으로</button></div>
  const active=q.type==='describe'&&!item.picture?{...item,picture:legacyScene(item.id)}:item
- return <Exercise key={q.id+q.type} item={inSense(active,q.sense)} s={s} q={q}/>
+ return <Exercise key={q.id+q.type} item={askedItem(active,q)} s={s} q={q}/>
 }
 function Missing(){
  const {go}=useApp()
@@ -137,7 +137,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
         s.order.map(i=><button key={i} onClick={()=>save({order:s.order.filter(x=>x!==i)})}>{words[i]}</button>)}</div>
        <div className="word-pool">{q.words.map(i=><button key={i} disabled={s.order.includes(i)} onClick={()=>save({order:[...s.order,i]})}>{words[i]}</button>)}
        <button className="undo" onClick={()=>save({order:[]})} aria-label="다시 배열하기"><Undo2 size={17}/></button></div>
-      </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={1000} value={s.draft} onChange={e=>draft(e.target.value)} placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
+      </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={3000} value={s.draft} onChange={e=>draft(e.target.value)} placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
      {!spoken&&!choice&&q.type!=='meaning'&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(s.draft)&&<small className="sub" role="status">영어로 답하는 문제예요. 키보드의 한/영 또는 지구본 버튼으로 바꿀 수 있어요.</small>}
      {listening&&<button className="text-action" onClick={fallback}><Keyboard size={18}/> 입력 문제로 바꾸기</button>}
      {!assessment&&(!listening||heard)&&<Hints s={s} item={item} q={q} expanded={hintPanel} setExpanded={setHintPanel} reveal={()=>confirm(true)}/>}
@@ -186,7 +186,7 @@ function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Que
 }
 export function Results(){
  const {route,profile:p,go,items,start}=useApp()
- const s=p.sessions[route.id]
+ const s=Object.hasOwn(p.sessions,route.id)?p.sessions[route.id]:undefined
  if(!s)return <Missing/>
  const log=recordsFor(p,s.id)
  const stats=summarize(log)

@@ -1,5 +1,6 @@
 import {test,expect,type Page} from '@playwright/test'
 import {readFile} from 'node:fs/promises'
+import {initialProfile,emptyMeta} from '../src/domain/model'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
 test('goals, dark mode, validated backup restoration and cross-page storage',async({page})=>{
  await page.goto('/')
@@ -85,4 +86,41 @@ test('A08 — navigation, zoom and narrow screens',async({page})=>{
   await expect(page.locator('h1')).toContainText(name==='홈'?'오늘의 학습':name)
   expect(await page.evaluate(()=>document.documentElement.scrollWidth),name).toBe(640)
  }
+})
+test('D04–05 canceled or failed backup never replaces local data and a guest can choose to combine',async({page})=>{
+ await page.addInitScript(()=>{
+  const put=IDBObjectStore.prototype.put
+  IDBObjectStore.prototype.put=function(...args){
+    if(this.name==='sync'&&sessionStorage.getItem('quota'))throw new DOMException('quota','QuotaExceededError')
+    return put.apply(this,args)
+  }
+ })
+ await page.goto('/')
+ await button(page,'단어장에 저장').click()
+ await expect(page.getByText('단어장에 저장했어요.')).toBeVisible()
+ await button(page,'설정').click()
+ const data=initialProfile()
+ data.prefs.name='통합 성공'
+ data.prefs.goal=45
+ data.meta['base-coffee']={...emptyMeta(),saved:true,memo:'함께 외우기'}
+ const load=()=>page.locator('input[type=file]').setInputFiles({name:'combine.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(data))})
+ data.seconds['2026-02-30-X']=45
+ await load()
+ await expect(page.getByRole('alert')).toContainText('현재 기록은 유지했어요')
+ data.seconds={}
+ await load()
+ await page.evaluate(()=>sessionStorage.setItem('quota','1'))
+ await button(page,'복원하기').click()
+ await expect(page.getByRole('alert')).toContainText('기존 기록은 유지했어요')
+ await page.evaluate(()=>sessionStorage.removeItem('quota'))
+ await page.reload()
+ await expect(page.getByLabel('표시 이름')).toHaveValue('')
+ await load()
+ await page.getByRole('switch',{name:'현재 학습 기록과 합치기'}).check()
+ await page.getByRole('switch',{name:/백업의 설정도 가져오기/}).check()
+ await button(page,'합치기').click()
+ await expect(page.getByText('목표 45분')).toBeVisible()
+ await page.getByRole('link',{name:'단어장'}).click()
+ await page.reload()
+ await expect(page.locator('.entry-main')).toHaveCount(2)
 })

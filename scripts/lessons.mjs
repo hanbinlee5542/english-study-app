@@ -3,6 +3,7 @@ import {readFile,readdir,mkdir,writeFile} from 'node:fs/promises'
 import {gzipSync} from 'node:zlib'
 import {strict as assert} from 'node:assert'
 import {isDeepStrictEqual} from 'node:util'
+import {reviewedBatches} from './review.ts'
 
 const lines=async path=>(await readFile(path,'utf8')).split(/\r?\n/).map(s=>s.trim()).filter(s=>s&&!s.startsWith('#'))
 const groups=async (name,handle)=>{
@@ -84,7 +85,7 @@ for(const row of await lines('content/phrase-senses.txt')){
    definition[2].push([+grade,topic,ko,context,example,translation,tip])
  }
 }
-const release='2026.12.2'
+const release='2026.12.3'
 const licenses={source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',release}
 for(const path of ['featured','sentences','long']){
  for(const row of await lines('src/content/'+path+'.txt')){
@@ -209,7 +210,12 @@ const levels=Array(9).fill(0)
 for(const row of rows)levels[frames[row[0]][1]]++
 const metadata={version:1,origin:'Dayling',slots:slots.size,frames:frames.length,actions:Object.fromEntries(actions),levels,...licenses}
 const generated=rows.map(([n,,topic,grade])=>({level:frames[n][1],topic,grade}))
-const overview=[...curated,...generated]
+const publications=[]
+for(const file of (await readdir('content/reviewed')).filter(name=>name.endsWith('.json')).sort()){
+  publications.push(JSON.parse(await readFile('content/reviewed/'+file,'utf8')))
+}
+const {sources,items:edited}=reviewedBatches(publications,subjects,new Set([...reserve,...alternatives]),key)
+const overview=[...curated,...edited,...generated]
 function totals(data){
  const counts=Array(7).fill(0),byGrade=Array(7).fill(0)
  for(const {level,grade} of data){counts[level-2]++;byGrade[grade]++}
@@ -218,10 +224,10 @@ function totals(data){
 const summary={
  schema:1,...licenses,units:{situations:slots.size,patterns:frames.length},
  labels:{byLevel:['Lv.2','Lv.3','Lv.4','Lv.5','Lv.6','Lv.7','Lv.8'],byGrade:['Pre-A1','A1','A2','B1','B2','C1','C2']},
- selected:totals(curated),patternPractice:totals(generated),unique:totals(overview),
+ selected:totals(curated),reviewed:{...totals(edited),sources},patternPractice:totals(generated),unique:totals(overview),
  byTopic:Object.fromEntries(subjects.map(topic=>[topic,totals(overview.filter(item=>item.topic===topic))]))
 }
-const buffer=gzipSync(JSON.stringify([metadata,frames,rows,expressions]),{level:7})
+const buffer=gzipSync(JSON.stringify([metadata,frames,rows,expressions,edited]),{level:7})
 await mkdir('public/data',{recursive:true})
 const report='public/data/lessons.json'
 const json=JSON.stringify(summary,null,2)+'\n'

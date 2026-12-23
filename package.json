@@ -7,6 +7,7 @@
   "scripts": {
     "dev": "node scripts/lexicon.mjs && node scripts/lessons.mjs && vite --host localhost --port 3000",
     "test:connection": "node scripts/check-connection.mjs",
+    "candidates": "node scripts/candidates.mjs",
     "content": "node scripts/lexicon.mjs && node scripts/lessons.mjs",
     "build": "node scripts/lexicon.mjs && node scripts/lessons.mjs && tsc --noEmit && vite build && node scripts/precache.mjs",
     "preview": "vite preview --host 127.0.0.1",

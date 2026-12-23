@@ -1,0 +1,103 @@
+{
+  "status": "approved",
+  "source": "dayling-ngram-v1",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "open-mouth",
+      "topic": "건강",
+      "level": 3,
+      "grade": 0,
+      "en": "Open your mouth.",
+      "ko": "입을 벌리세요.",
+      "grammar": "명령문",
+      "tip": "상대에게 하는 말이라 주어 you를 생략해요. 신체 부위 앞에는 your를 붙여요."
+    },
+    {
+      "id": "lobster-order",
+      "topic": "음식",
+      "level": 3,
+      "grade": 3,
+      "en": "He ordered a lobster roll.",
+      "ko": "그는 랍스터 롤 하나를 주문했어요.",
+      "grammar": "과거 시제",
+      "tip": "lobster roll은 바닷가재 살을 빵에 끼운 샌드위치예요. 하나를 주문해서 a를 써요."
+    },
+    {
+      "id": "knit-scarves",
+      "topic": "취미",
+      "level": 3,
+      "grade": 3,
+      "en": "I want to knit scarves.",
+      "ko": "저는 목도리를 여러 개 뜨고 싶어요.",
+      "grammar": "부정사",
+      "tip": "knit은 실로 뜨는 동작을 뜻해요. scarf의 복수형은 scarves 또는 scarfs예요.",
+      "alt": [
+        "I'd like to knit scarves.",
+        "I want to knit scarfs."
+      ]
+    },
+    {
+      "id": "make-jewelry",
+      "topic": "취미",
+      "level": 3,
+      "grade": 3,
+      "en": "I want to make jewelry.",
+      "ko": "저는 장신구를 만들고 싶어요.",
+      "grammar": "부정사",
+      "tip": "jewelry는 여러 장신구를 통틀어 가리킬 수 있어요. 한 점은 a piece of jewelry라고 해요.",
+      "alt": [
+        "I'd like to make jewelry.",
+        "I want to make jewellery."
+      ]
+    },
+    {
+      "id": "how-often-run",
+      "topic": "건강",
+      "level": 5,
+      "grade": 1,
+      "en": "How often do you go for a run?",
+      "ko": "얼마나 자주 달리러 가세요?",
+      "grammar": "의문문",
+      "tip": "how often은 횟수나 빈도를 물어요. 거리를 물을 때는 how far를 써요.",
+      "alt": [
+        "How often do you go running?"
+      ]
+    },
+    {
+      "id": "home-exercise",
+      "topic": "건강",
+      "level": 5,
+      "grade": 1,
+      "en": "We worked out at home together.",
+      "ko": "우리는 집에서 함께 운동했어요.",
+      "grammar": "구동사",
+      "tip": "운동하다는 work out이에요. 과거를 나타낼 때는 work만 worked로 바꿔요.",
+      "alt": [
+        "We exercised together at home.",
+        "We worked out together at home.",
+        "We exercised at home together."
+      ]
+    },
+    {
+      "id": "cheaper-shirt",
+      "topic": "쇼핑",
+      "level": 5,
+      "grade": 1,
+      "en": "My shirt is cheaper than the one online.",
+      "ko": "제 셔츠는 온라인에 있는 셔츠보다 싸요.",
+      "grammar": "비교급과 최상급",
+      "tip": "같은 종류의 물건을 다시 말할 때 앞의 shirt를 one으로 바꿀 수 있어요.",
+      "alt": [
+        "My shirt costs less than the one online.",
+        "My shirt is less expensive than the one online."
+      ]
+    }
+  ]
+}

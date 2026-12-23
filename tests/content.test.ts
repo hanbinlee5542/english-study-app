@@ -296,6 +296,14 @@ it('C01–02 the coverage report counts trainable public expressions exactly onc
  expect(report.unique.phrases).toBe(pool.filter(i=>i.level===2).length)
  expect(report.unique.sentences).toBe(pool.filter(i=>i.level>2).length)
  expect(report.patternPractice.sentences).toBe(drills.filter(i=>i.level>2).length)
+ const approved=pool.filter(i=>i.id.startsWith('lesson:'))
+ expect(report.reviewed.sentences).toBe(approved.length)
+ expect(report.reviewed.sources.flatMap((row:{items:string[]})=>row.items)).toEqual(approved.map(i=>i.id))
+ expect(report.unique.sentences).toBe(report.selected.sentences+report.reviewed.sentences+report.patternPractice.sentences)
+ for(const [topic,level,grade] of [['건강',3,0],['음식',3,3]] as const){
+   const rows=filterItems(pool,{...initialConfig,topic,level,grade,types:['write']})
+   expect(rows.length).toBeGreaterThanOrEqual(10)
+ }
  for(const [topic,value] of Object.entries(report.byTopic)){
   const values=pool.filter(i=>i.topic===topic)
   expect(value).toMatchObject({byLevel:Array.from({length:7},(_,n)=>values.filter(i=>i.level===n+2).length),byGrade:Array.from({length:7},(_,n)=>values.filter(i=>i.grade===n).length)})

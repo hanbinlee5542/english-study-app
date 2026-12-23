@@ -3,7 +3,7 @@
   "source": "Dayling",
   "usage": "이 앱의 공용 연습 자료",
   "review": "원본 선정 및 자동 형식 검사",
-  "release": "2026.12.2",
+  "release": "2026.12.3",
   "units": {
     "situations": 1020,
     "patterns": 498
@@ -50,6 +50,50 @@
       7
     ]
   },
+  "reviewed": {
+    "phrases": 0,
+    "sentences": 7,
+    "byLevel": [
+      0,
+      4,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "byGrade": [
+      1,
+      3,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "sources": [
+      {
+        "source": "dayling-ngram-v1",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:open-mouth",
+          "lesson:lobster-order",
+          "lesson:knit-scarves",
+          "lesson:make-jewelry",
+          "lesson:how-often-run",
+          "lesson:home-exercise",
+          "lesson:cheaper-shirt"
+        ]
+      }
+    ]
+  },
   "patternPractice": {
     "phrases": 1146,
     "sentences": 30280,
@@ -74,21 +118,21 @@
   },
   "unique": {
     "phrases": 1230,
-    "sentences": 30391,
+    "sentences": 30398,
     "byLevel": [
       1230,
-      2910,
+      2914,
       4908,
-      6059,
+      6062,
       6623,
       5431,
       4460
     ],
     "byGrade": [
-      166,
-      2754,
+      167,
+      2757,
       11739,
-      9847,
+      9850,
       4947,
       2025,
       143
@@ -119,10 +163,10 @@
     },
     "음식": {
       "phrases": 89,
-      "sentences": 2748,
+      "sentences": 2749,
       "byLevel": [
         89,
-        253,
+        254,
         582,
         582,
         582,
@@ -133,7 +177,7 @@
         1,
         363,
         1410,
-        730,
+        731,
         250,
         83,
         0
@@ -163,10 +207,10 @@
     },
     "취미": {
       "phrases": 91,
-      "sentences": 2588,
+      "sentences": 2590,
       "byLevel": [
         91,
-        253,
+        255,
         466,
         513,
         574,
@@ -177,7 +221,7 @@
         0,
         206,
         1468,
-        625,
+        627,
         208,
         172,
         0
@@ -251,19 +295,19 @@
     },
     "쇼핑": {
       "phrases": 127,
-      "sentences": 3550,
+      "sentences": 3551,
       "byLevel": [
         127,
         417,
         579,
-        666,
+        667,
         833,
         621,
         434
       ],
       "byGrade": [
         45,
-        570,
+        571,
         1554,
         984,
         420,
@@ -273,19 +317,19 @@
     },
     "건강": {
       "phrases": 84,
-      "sentences": 1771,
+      "sentences": 1774,
       "byLevel": [
         84,
-        114,
+        115,
         287,
-        368,
+        370,
         416,
         334,
         252
       ],
       "byGrade": [
-        9,
-        147,
+        10,
+        149,
         736,
         660,
         246,

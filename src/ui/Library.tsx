@@ -1,10 +1,12 @@
 import { useMemo,useState } from 'react'
-import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil } from 'lucide-react'
+import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil, X } from 'lucide-react'
 import { useApp } from '../app'
-import { emptyMeta, grades,mastery,skills,taskLabel, type Meta,type Item,type Task } from '../domain/model'
+import { emptyMeta, grades,levels,topics,mastery,skills,taskLabel, type Meta,type Item,type Task } from '../domain/model'
 import { nextLabel,summarize } from '../domain/progress'
 import {shuffle} from '../domain/plan'
-import {searchLibrary} from '../domain/library'
+import {matchingLabel,searchLibrary} from '../domain/library'
+import {formCandidates} from '../content/forms'
+import {expressionAt} from '../content/anchors'
 import {bookmark,favoriteChange,savedItem} from '../domain/senses'
 import {Grammar} from './Grammar'
 import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
@@ -12,7 +14,8 @@ import { Explanation } from './Feedback'
 import { ImportDialog,ExportDialog } from './Import'
 
 
-const tabs=['저장한 표현','단어','문장','즐겨찾기','문법 사전','전체 자료']
+const tabs=['저장한 표현','전체 자료','문법 사전']
+const categories=['모두','단어','짧은 표현','문장']
 export function Words(){
  const {profile:p,bank,items,progress,start,setOverlay,openList}=useApp()
  const [tab,setTab]=useState(0)
@@ -23,30 +26,50 @@ export function Words(){
  const [hide,setHide]=useState(false)
  const [tagFilter,setTag]=useState('')
  const [modal,setModal]=useState<'import'|'export'|'share'|null>(null)
- const isGrammar=tab===4
+ const [kind,setKind]=useState(0)
+ const [favorite,setFavorite]=useState(false)
+ const [topic,setTopic]=useState('')
+ const [grade,setGrade]=useState<number|null>(null)
+ const [level,setLevel]=useState(0)
+ const isGrammar=tab===2
  const saved=useMemo(()=>Object.entries(p.meta).flatMap(([id,m])=>{
   const item=items.get(id)
   return m.saved&&item?[savedItem(item,m)]:[]
  }).sort((a,b)=>p.meta[b.id].updated-p.meta[a.id].updated),[p.meta,items])
- const all=tab===5
+ const all=tab===1
  const source=useMemo(()=>all?bank.map(i=>i.senses?savedItem(i,p.meta[i.id]):i):saved,[all,bank,saved,p.meta])
  const folders=useMemo(()=>[...new Set(saved.map(i=>p.meta[i.id].folder))],[p.meta,saved])
  const tags=useMemo(()=>[...new Set(saved.flatMap(i=>p.meta[i.id].tags))],[p.meta,saved])
  const folder=folders.includes(folderFilter)?folderFilter:''
  const tag=tags.includes(tagFilter)?tagFilter:''
+ const activeFilters=[topic,grade===null?'':grades[grade],level?'Lv. '+level:'',folder,tag?'#'+tag:'',hide?'암기 완료 숨김':''].filter(Boolean)
+ const advanced=activeFilters.length>0
+ const constrained=!!(advanced||kind||favorite)
  const state=(id:string)=>p.meta[id]?.manual??progress.states.get(id)??0
  const filtered=useMemo(()=>isGrammar?[]:source.filter(i=>{
   const m=p.meta[i.id]
   return (!folder||m?.folder===folder)&&(!tag||m?.tags.includes(tag))&&(!hide||state(i.id)<4)&&
-   (tab!==1||i.level<3)&&(tab!==2||i.level>=3)&&(tab!==3||m?.favorite)
- }),[source,p.meta,progress.states,folder,tag,hide,tab,isGrammar])
- const list=useMemo(()=>searchLibrary(filtered,p.meta,query),[filtered,p.meta,query])
+   (!kind||(kind===3?i.level>=3:i.level===kind))&&(!level||i.level===level)&&(!favorite||m?.favorite)
+ }),[source,p.meta,progress.states,folder,tag,hide,kind,level,favorite,isGrammar])
+ const forms=useMemo(()=>{
+  const words=query.trim().normalize('NFKC').toLowerCase().replaceAll('’',"'").split(/\s+/)
+  if(!words[0])return []
+  if(words.length===1)return formCandidates(words[0])
+  const match=expressionAt(words,0)
+  return match?.parts.length===words.length?[match.entry]:[]
+ },[query])
+ const list=useMemo(()=>searchLibrary(filtered,p.meta,query,{allSenses:all,forms,grade,topic}),[filtered,p.meta,query,all,forms,grade,topic])
  const complete=useMemo(()=>list.filter(i=>state(i.id)>=4).length,[list,p.meta,progress.states])
  function practice(){
   const selected=shuffle(list.filter(i=>i.ko.trim())).slice(0,10)
   start('단어장 학습',selected.map((item,index)=>({item,type:index%2===0?'choice':item.level<3?'spelling':'order'})))
  }
- function switchTab(i:number){setTab(i);setQuery('');setMax(25);setFolder('');setTag('');setFilter(false);setHide(false)}
+ function clearAdvanced(){
+  setMax(25);setFolder('');setTag('');setHide(false)
+  setTopic('');setGrade(null);setLevel(0)
+ }
+ function clearFilters(){clearAdvanced();setKind(0);setFavorite(false)}
+ function switchTab(i:number,search=''){setTab(i);setQuery(search);setFilter(false);clearFilters()}
  return <div className="stack loose">
    <div className="spread wrap">
     <div className="row">
@@ -54,21 +77,36 @@ export function Words(){
      <button className="minor" disabled={isGrammar||!list.length} onClick={()=>setModal('export')}><Download size={17}/>내보내기</button>
      <button className="minor" disabled={isGrammar||!list.length} onClick={()=>setModal('share')}><Share2 size={17}/>공유</button>
     </div>
-    <span className="sub">저장한 표현 {saved.length}개</span>
+    <span className="sub saved-total">저장한 표현 {saved.length}개</span>
    </div>
    <section className="paper pad stack">
-     <div className="tabs">{tabs.map((label,i)=><button aria-pressed={i===tab} onClick={()=>switchTab(i)} key={label}>{label}</button>)}</div>
+     <div className="tabs" role="group" aria-label="자료 범위">{tabs.map((label,i)=><button aria-pressed={i===tab} onClick={()=>switchTab(i)} key={label}>{label}</button>)}</div>
+     <div className="stack tight">
      <div className="row filters">
-      <div className="search"><Search size={18}/><input type="search" aria-label="단어장 검색" placeholder={isGrammar?'문법이나 예문 검색':'영어, 뜻, 메모, 태그 검색'} value={query} onChange={e=>{setQuery(e.target.value);setMax(25)}}/></div>
-      {!isGrammar&&<button aria-expanded={filter} className="minor" onClick={()=>setFilter(!filter)}><Filter size={17}/>필터{(folder||tag||hide)?' · 적용 중':''}</button>}
+      <div className="search"><Search size={18}/><input type="search" aria-label="단어장 검색" placeholder={isGrammar?'문법이나 예문 검색':'영어, 뜻, 메모 검색'} value={query} onChange={e=>{setQuery(e.target.value);setMax(25)}}/></div>
+      {!isGrammar&&<button aria-expanded={filter} className={'minor'+(advanced?' applied':'')} onClick={()=>setFilter(!filter)}><Filter size={17}/>필터</button>}
      </div>
-     {!isGrammar&&filter&&<div className="filter-panel">
-      <label>폴더<select value={folder} onChange={e=>setFolder(e.target.value)}><option value="">전체</option>{folders.map(f=><option key={f}>{f}</option>)}</select></label>
-      <label>태그<select value={tag} onChange={e=>setTag(e.target.value)}><option value="">전체</option>{tags.map(f=><option key={f}>{f}</option>)}</select></label>
+     {!isGrammar&&(all||saved.length>0)&&<div className="chips library-kinds" role="group" aria-label="자료 종류">
+      {categories.map((label,i)=><button key={label} aria-pressed={kind===i} onClick={()=>{setKind(i);setLevel(0);setMax(25)}}>{label}</button>)}
+      <button aria-label="즐겨찾기" title="즐겨찾기만 표시" aria-pressed={favorite} onClick={()=>{setFavorite(!favorite);setMax(25)}}>
+       <Star size={16} fill={favorite?'currentColor':'none'}/><span>즐겨찾기</span>
+      </button>
+     </div>}
+     {!filter&&advanced&&<button className="text-action active-filter" onClick={clearAdvanced} aria-label={activeFilters.join(', ')+' 필터 해제'}>
+       <span>{activeFilters.join(' · ')}</span><X size={15}/>
+     </button>}
+     </div>
+     {!isGrammar&&filter&&<div className="filter-panel" onChange={()=>setMax(25)}>
+      <label>주제<select value={topic} onChange={e=>setTopic(e.target.value)}><option value="">전체</option>{topics.map(t=><option key={t}>{t}</option>)}<option>내 자료</option></select></label>
+      <label>어휘 수준<select value={grade??-1} onChange={e=>setGrade(+e.target.value===-1?null:+e.target.value)}><option value="-1">전체</option>{grades.map((g,n)=><option value={n} key={g}>{g}</option>)}</select></label>
+      {kind===3&&<label>문장 단계<select value={level} onChange={e=>setLevel(+e.target.value)}><option value="0">전체</option>{levels.slice(2).map((label,i)=><option key={label} value={i+3}>Lv. {i+3} · {label}</option>)}</select></label>}
+      {folders.length>0&&<label>폴더<select value={folder} onChange={e=>setFolder(e.target.value)}><option value="">전체</option>{folders.map(f=><option key={f}>{f}</option>)}</select></label>}
+      {tags.length>0&&<label>태그<select value={tag} onChange={e=>setTag(e.target.value)}><option value="">전체</option>{tags.map(f=><option key={f}>{f}</option>)}</select></label>}
       <Toggle checked={hide} label="암기 완료 숨기기" onChange={setHide}/>
+      <button className="text-action accent" onClick={clearFilters} disabled={!constrained}>필터 초기화</button>
      </div>}
      {isGrammar?<Grammar query={query}/>:list.length?<><div className="spread wrap">
-      <div className="stack tight"><strong>{folder||tabs[tab]} · {list.length}개</strong><small>암기 완료 {complete}개</small></div>
+      <div className="library-summary"><strong>{folder||(!all?'저장한 표현':query?'검색 결과':'전체 자료')} {list.length.toLocaleString('ko-KR')}개</strong>{!!complete&&<small>암기 완료 {complete.toLocaleString('ko-KR')}개</small>}</div>
       <div className="row">
        <button className="minor" onClick={()=>openList(list,'cards')}><Layers3 size={17}/>카드</button>
        <button className="minor" onClick={()=>openList(list,'player')}><Headphones size={17}/>연속 듣기</button>
@@ -77,19 +115,21 @@ export function Words(){
      </div>
      <div className="items">{list.slice(0,max).map(item=>{
       const m=p.meta[item.id]
+      const match=matchingLabel(item,query,forms)
       return <div className="entry spread" key={item.id}>
        <button className="entry-main" onClick={()=>setOverlay({type:'detail',item})}>
         <strong lang="en">{m?.favorite&&<Star size={15} color="#ecaa34" fill="#ffbc46"/>}{item.en}</strong>
-        <span>{item.ko||'뜻을 추가해 주세요'}</span>
+        <span>{item.ko||'뜻을 추가해 주세요'}{match&&<span className="match-label"> · {match}</span>}</span>
         <small>{m?.saved?m.folder:item.topic} · {mastery[state(item.id)]} {m?.tags.map(t=>' #'+t)}</small>
        </button>
        <div className="row entry-tools"><Listen phrase={item.en}/><Save item={item}/></div>
       </div>
      })}</div>
      {list.length>max&&<button className="minor" onClick={()=>setMax(max+25)}>더 보기</button>}</>:
-     <Empty icon={query?<Search/>:<BookMarked/>} title={query||folder||tag||hide?'일치하는 표현이 없어요':tab===3?'즐겨찾기가 비어 있어요':'첫 표현을 저장해 보세요'}
-      note={query||folder||tag||hide?'다른 검색어나 필터를 사용해 보세요.':'표현을 직접 추가하거나 학습 중 북마크 아이콘을 누르면 이곳에 모여요.'}>
-       <button className="secondary" onClick={()=>switchTab(5)}><BookOpen size={18}/>전체 자료 둘러보기</button>
+     <Empty icon={query?<Search/>:<BookMarked/>} title={query||advanced||kind?'일치하는 표현이 없어요':favorite?'즐겨찾기가 비어 있어요':'첫 표현을 저장해 보세요'}
+      note={query||advanced||kind?'다른 검색어나 필터를 사용해 보세요.':favorite?'표현 상세에서 별표를 누르면 이곳에 모여요.':'표현을 직접 추가하거나 학습 중 북마크 아이콘을 누르면 이곳에 모여요.'}>
+       {constrained?<button className="secondary" onClick={clearFilters}>모든 필터 해제</button>:
+       <button className="secondary" onClick={()=>switchTab(1,!all?query:'')}><BookOpen size={18}/>{!all&&query.trim()?'전체 자료에서 검색':'전체 자료 둘러보기'}</button>}
      </Empty>}
    </section>
    {modal==='import'&&<ImportDialog close={()=>{setModal(null);switchTab(0)}}/>}

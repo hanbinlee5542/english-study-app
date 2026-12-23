@@ -10,12 +10,18 @@
 .tabs button{padding:2px 0 14px;border-bottom:3px solid transparent;color:var(--muted);white-space:nowrap;min-height:42px;font-weight:600}
 .tabs button[aria-pressed=true]{color:var(--strong);border-color:var(--accent);font-weight:720}
 .tabs button:hover{color:var(--strong)}
+.library-kinds{gap:6px}
+.library-kinds button{border-radius:20px;background:transparent;min-height:38px;padding:7px 13px}
+.library-kinds button:last-child{margin-left:auto}
+.library-summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
 .search{position:relative;display:flex;align-items:center;flex:1;min-width:135px}
 .search svg{position:absolute;left:15px;color:var(--faint)}
 .search input[type=search]{padding:11px 13px 11px 43px;background:var(--soft)}
 .filter-panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px;padding:18px;background:var(--soft);border-radius:14px;align-items:center}
 .filter-panel label{font-size:.91rem;min-width:0}
 .filters .minor{min-height:46px}
+.filters .applied{color:var(--strong);background:var(--tint);border-color:var(--accent)}
+.library-kinds+.active-filter{align-self:flex-start;color:var(--strong);font-size:.9rem;padding:4px 8px;text-align:left}
 .items{min-width:0}
 .entry{padding:18px 0;border-bottom:1px solid var(--line)}
 .entry:first-child{padding-top:0}
@@ -24,6 +30,7 @@
 .entry-main strong{font-size:1.09rem;line-height:1.55;font-weight:700;letter-spacing:-.015em}
 .entry-main strong svg{display:inline;vertical-align:middle;margin:-2px 6px 0 0}
 .entry-main span{color:var(--muted)}
+.entry-main .match-label{color:var(--strong);font-weight:600}
 .entry-main:hover strong{color:var(--strong)}
 .entry-main small{color:var(--faint)}
 .entry-tools{gap:5px;flex-shrink:0}
@@ -55,6 +62,11 @@ blockquote{padding:12px 15px;background:var(--amber-bg);border-radius:12px;white
 .flash p{font-size:1.07rem}
 mark{color:var(--strong);background:var(--tint)}
 @media(max-width:740px){
+ .saved-total{display:none}
+ .library-kinds{gap:4px}
+ .library-kinds button{padding:6px 10px;font-size:.88rem}
+ .library-kinds button:last-child{min-width:38px;padding:6px}
+ .library-kinds button:last-child span{display:none}
  .review-info{gap:8px}
  .review-count{padding:15px 3px;flex-direction:column;text-align:center;gap:9px;font-size:.9rem;border-radius:16px}
  .review-count strong{font-size:1.3rem}
@@ -74,6 +86,7 @@ mark{color:var(--strong);background:var(--tint)}
  .flash strong{font-size:1.35rem}
 }
 @media(max-width:410px){
+ .library-kinds button:not(:last-child){padding-inline:8px}
  .entry .entry-tools{max-width:39px}
  .page-words .minor,.page-words .primary,.page-words .secondary{padding:9px 10px;font-size:.85rem}
  .page-words .secondary svg{display:none}

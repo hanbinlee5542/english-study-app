@@ -3,22 +3,21 @@ import {ArrowLeft,ChevronLeft,ChevronRight,Pause,Play,RotateCcw,Shuffle} from 'l
 import {useApp,useStudyTimer} from '../app'
 import { type Item } from '../domain/model'
 import {shuffle} from '../domain/plan'
-import {savedItem} from '../domain/senses'
+import {inSense,savedItem} from '../domain/senses'
 import {say,silence,voices} from '../voice'
 import {elapsedByDay} from '../domain/activity'
-import {rememberList,rememberedList,readPosition,rememberPosition} from '../storage/player'
+import {makeList,rememberList,rememberedList,readPosition,rememberPosition} from '../storage/player'
 import {Empty,Listen,Save,Toggle} from './primitives'
 export function Cards(){
  const {route,playlist,items,go,profile,changePrefs,setOverlay,notify,tick,cloud,overlay}=useApp()
  const audio=route.page==='player'
  const view=audio?'player':'cards'
  const owner=cloud.user.id
- const [ids,setIds]=useState(()=>{
-  const prior=rememberedList(owner,view)
-  return prior.length?prior:playlist
- })
+ const [selection,setSelection]=useState(()=>rememberedList(owner,view)??
+   (playlist?.owner===owner&&playlist.view===view?playlist:makeList(owner,view,[])))
+ const {ids,senses}=selection
  const list=useMemo(()=>ids.map(id=>items.get(id)).filter((i):i is Item=>!!i)
-   .map(i=>i.senses?savedItem(i,profile.meta[i.id]):i),[ids,items,profile.meta])
+   .map(i=>i.senses?inSense(savedItem(i,profile.meta[i.id]),senses?.[i.id]):i),[ids,senses,items,profile.meta])
  const [position,setPosition]=useState(()=>audio?readPosition(owner,list.map(i=>i.id)):0)
  const [flip,setFlip]=useState(false),[playing,setPlaying]=useState(false)
  const [finished,setFinished]=useState(false),[ko,setKo]=useState(false)
@@ -79,8 +78,11 @@ export function Cards(){
    return ()=>window.removeEventListener('keydown',handler)
  })
  const reset=(newIds:string[])=>{
-  setIds(newIds);setPosition(0);setFinished(false);setReview([]);setFlip(false)
-  rememberList(owner,view,newIds,true)
+  const available=new Map(list.map(i=>[i.id,i]))
+  const next=makeList(owner,view,newIds.map(id=>available.get(id)).filter((i):i is Item=>!!i))
+  setSelection(next)
+  setPosition(0);setFinished(false);setReview([]);setFlip(false)
+  rememberList(next,true)
  }
  const exit=()=>{silence();go('words')}
  if(!item)return <div className="center paper"><Empty icon={<RotateCcw/>} title="학습할 표현이 없어요" note="단어장에서 표현을 선택해 주세요."><button onClick={exit} className="secondary">단어장으로</button></Empty></div>

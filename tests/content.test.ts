@@ -13,6 +13,7 @@ import {findWord,extractForms,formCandidates} from '../src/content/forms'
 import {wordLinks,cueEntries,tokensOf,notation} from '../src/content/reading'
 import {actionFor,phraseFor,expressionAt} from '../src/content/anchors'
 import {pickOptions} from '../src/domain/catalog'
+import {searchLibrary} from '../src/domain/library'
 import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
 import {artwork} from '../src/ui/Picture'
@@ -116,6 +117,27 @@ it('P03 all public words have four distinct answers with only one matching sense
   const options=pickOptions(item,baseItems)
   if(new Set(options).size!==4||options.filter(v=>allMeanings(item).includes(v)).length!==1)throw Error(item.en+' '+options.join(','))
  }
+})
+it('C03, C06 puts the matching meaning or inflected lemma first without changing bookmarks',()=>{
+ const bank=findWord('bank')!
+ const shortlist=[bank]
+ const folders={[bank.id]:{...emptyMeta(),saved:true,sense:'은행'}}
+ const lookup=(word:string)=>searchLibrary(baseItems,folders,word,{forms:formCandidates(word)})[0]
+ expect(lookup('강기슭')).toMatchObject({en:'bank',ko:'강둑'})
+ expect(lookup('booked')).toMatchObject({en:'book',ko:'예약하다'})
+ expect(lookup('lain')).toMatchObject({en:'lie',ko:'눕다'})
+ expect(lookup('PIN')).toMatchObject({en:'PIN',ko:'비밀번호'})
+ expect(lookup('pin')).toMatchObject({en:'pin',ko:'핀'})
+ expect(lookup('wound')).toMatchObject({en:'wound',ko:'상처'})
+ expect(searchLibrary(shortlist,folders,'강기슭',{allSenses:false})).toHaveLength(0)
+ const nature={grade:3,topic:'자연'}
+ expect(searchLibrary(shortlist,folders,'bank',nature)[0]).toMatchObject({en:'bank',ko:'강둑'})
+ expect(searchLibrary(shortlist,folders,'',nature)[0]).toMatchObject({en:'bank',ko:'강둑'})
+ expect(searchLibrary(shortlist,folders,'은행',nature)).toHaveLength(0)
+ expect(searchLibrary(shortlist,folders,'',{...nature,allSenses:false})).toHaveLength(0)
+ expect(searchLibrary(shortlist,folders,'bank',{...nature,grade:1})).toHaveLength(0)
+ expect(bank.ko).toBe('은행')
+ expect(folders[bank.id].sense).toBe('은행')
 })
 it('P01–03 recognizes dictionary placeholder marks and supplies a clue for ambiguous phrases',()=>{
  const seem=findWord('seem')!

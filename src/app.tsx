@@ -7,7 +7,7 @@ import {bookmark,isSavedSense} from './domain/senses'
 import {begin,setSession} from './domain/session'
 import {question,testQuestion,type StudyPlan} from './domain/plan'
 import {silence} from './voice'
-import {rememberList} from './storage/player'
+import {makeList,rememberList,type PlayList} from './storage/player'
 import type {LocalSnapshot} from './storage/db'
 import {editMeta} from './storage/merge'
 import {useLocalProfile} from './storage/replica'
@@ -30,7 +30,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
  const [message,setMessage]=useState('')
  const [overlay,setOverlay]=useState<Overlay>(null)
  const [time,setTime]=useState(Date.now)
- const [playlist,setPlaylist]=useState<string[]>([])
+ const [playlist,setPlaylist]=useState<PlayList>()
  const [online,setOnline]=useState(navigator.onLine)
  const notify=useCallback((v:string)=>setMessage(v),[])
  const epoch=useRef(0)
@@ -38,7 +38,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   epoch.current++
   silence()
   setOverlay(null)
-  setPlaylist([])
+  setPlaylist(undefined)
   try{sessionStorage.removeItem('playlist');sessionStorage.removeItem('last-playing')}catch{/* no session storage */}
   if(!external)return
   go('home')
@@ -78,9 +78,9 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
  }
  const diagnose=()=>launch(begin('어휘 실력 진단',[testQuestion(baseItems,1,[])],'test'))
  const openList=(list:Item[],view:'cards'|'player')=>{
-  const ids=list.map(i=>i.id)
-  setPlaylist(ids)
-  rememberList(account.id,view,ids)
+  const selection=makeList(account.id,view,list)
+  setPlaylist(selection)
+  rememberList(selection)
   setOverlay(null)
   go(view)
  }

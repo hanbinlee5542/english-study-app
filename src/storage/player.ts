@@ -1,19 +1,35 @@
+import type {Item} from '../domain/model'
 type View='player'|'cards'
-export type PlayList={owner:string,view:View,ids:string[]}
+export type PlayList={owner:string,view:View,ids:string[],senses?:Record<string,string>}
 
-export function rememberedList(owner:string,view:View):string[]{
+export function makeList(owner:string,view:View,list:Item[]):PlayList{
+ const ids=list.map(i=>i.id)
+ const meanings=list.filter(i=>i.senses?.length).map(i=>[i.id,i.ko])
+ return {owner,view,ids,...(meanings.length?{senses:Object.fromEntries(meanings)}:{})}
+}
+
+export function rememberedList(owner:string,view:View):PlayList|undefined{
  try{
   const value:PlayList=JSON.parse(sessionStorage.getItem('playlist')??'null')
-  if(!value||value.owner!==owner||value.view!==view||!Array.isArray(value.ids)||!value.ids.every(s=>typeof s==='string'))return []
-  return value.ids
- }catch{return []}
+  if(!value||value.owner!==owner||value.view!==view||!Array.isArray(value.ids)||!value.ids.every(s=>typeof s==='string'))return
+  if(value.senses&&(
+   typeof value.senses!=='object'||Array.isArray(value.senses)||
+   !Object.values(value.senses).every(s=>typeof s==='string')
+  ))return
+  return value
+ }catch{return}
 }
-export function rememberList(owner:string,view:View,ids:string[],reset=false){
+export function rememberList(list:PlayList,reset=false){
  try{
-  const previous=rememberedList(owner,view)
-  if(reset||previous.length!==ids.length||ids.some((id,i)=>previous[i]!==id))sessionStorage.removeItem('last-playing')
-  sessionStorage.setItem('playlist',JSON.stringify({owner,view,ids}))
- }catch{/* Private windows may only be able to retain the in-memory list. */}
+  const {owner,view,ids,senses}=list
+  const prior=rememberedList(owner,view)
+  if(reset||!prior||prior.ids.length!==ids.length||
+   ids.some((id,i)=>prior.ids[i]!==id||prior.senses?.[id]!==senses?.[id])){
+   sessionStorage.removeItem('last-playing')
+  }
+  sessionStorage.removeItem('playlist')
+  sessionStorage.setItem('playlist',JSON.stringify(list))
+ }catch{/* In private windows keep the list in memory. */}
 }
 export function readPosition(owner:string,ids:string[]){
  try{

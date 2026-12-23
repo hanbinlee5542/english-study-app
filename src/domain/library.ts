@@ -1,38 +1,96 @@
-import {type Item,type Meta} from './model'
+import type {Item,Meta,Sense} from './model'
+import {inSense} from './senses'
+
 const lower=(value:string)=>value.normalize('NFKC').toLowerCase().replace(/[‘’]/g,"'").replace(/\s+/g,' ').trim()
-const termCache=new WeakMap<Item,{en:string,ko:string,full:string}>()
-const noteCache=new WeakMap<Meta,string>()
-function index(i:Item){
- let data=termCache.get(i)
+const compact=(s:string)=>s.replace(/[\s~∼]/g,'')
+type Entry=Item|Sense
+type SearchFields={en:string,ko:string,aliases:string[],short:string,alternates:string[],extra:string}
+const terms=new WeakMap<Entry,SearchFields>()
+const notes=new WeakMap<Meta,string>()
+function index(i:Entry,base:Item){
+ let data=terms.get(i)
  if(!data){
-   const en=lower(i.en),ko=lower(i.ko)
-   const all=[i.grammar,i.topic,i.context,i.example,i.exampleKo,i.pos,i.variants,...(i.alt??[]),...(i.topics??[]),...(i.meanings??[]),
-    ...(i.senses??[]).flatMap(s=>[s.ko,...s.meanings,...s.topics,s.example,s.exampleKo,s.context,s.variants])].filter(Boolean)
-   data={en,ko,full:lower(all.join('\u0001'))}
-   termCache.set(i,data)
+  const en=lower(i.en??base.en),ko=lower(i.ko)
+  const aliases=[...(i.meanings??[]),...(base.alt??[])].map(lower)
+  const extra=lower([base.grammar,i.topic,i.context,i.example,i.exampleKo,i.pos,i.variants,i.related,...(i.topics??[])].filter(Boolean).join('\u0001'))
+  data={en,ko,aliases,short:compact(ko),alternates:aliases.map(compact),extra}
+  terms.set(i,data)
  }
  return data
 }
 function note(m:Meta){
- let text=noteCache.get(m)
+ let text=notes.get(m)
  if(text===undefined){
   text=lower([m.memo,m.folder,...m.tags].join('\u0001'))
-  noteCache.set(m,text)
+  notes.set(m,text)
  }
  return text
 }
 
-export function searchLibrary(source:Item[],meta:Record<string,Meta>,query:string){
+type SearchOptions={
+ // All materials can offer another sense. A saved folder represents its bookmarks.
+ allSenses?:boolean,
+ forms?:Item[],
+ topic?:string,
+ grade?:number|null
+}
+const END=5
+export function searchLibrary(source:Item[],meta:Record<string,Meta>,query:string,options:SearchOptions={}){
  const needle=lower(query)
- if(!needle)return source
- const rank:Item[][]=[[],[],[],[]]
+ if(!needle&&!options.topic&&options.grade==null)return source
+ const spelling=query.normalize('NFKC').trim()
+ const korean=/[가-힣]/.test(needle)?compact(needle):''
+ const forms=new Map<string,Set<string>>()
+ for(const form of options.forms??[]){
+  if(lower(form.en)===needle)continue
+  if(!forms.has(form.id))forms.set(form.id,new Set())
+  forms.get(form.id)!.add(form.ko)
+ }
+ const rank:Item[][]=Array.from({length:END},()=>[])
+ function eligible(entry:Entry,item:Item){
+  return (!options.topic||entry.topic===options.topic||entry.topics?.includes(options.topic))&&
+   (options.grade==null||entry.grade===options.grade&&!item.id.startsWith('user-'))
+ }
+ function score(entry:Entry,item:Item){
+  if(!needle)return 0
+  const {en,ko,aliases,short,alternates,extra}=index(entry,item)
+  if(en===needle||ko===needle||korean&&short===korean)return 0
+  if(forms.get(item.id)?.has(entry.ko)||aliases.includes(needle)||korean&&alternates.includes(korean))return 1
+  if(en.startsWith(needle)||ko.startsWith(needle)||aliases.some(v=>v.startsWith(needle)))return 2
+  if(en.includes(needle)||ko.includes(needle)||aliases.some(v=>v.includes(needle)))return 3
+  if(extra.includes(needle))return 4
+  return END
+ }
  for(const item of source){
-   const {en,ko,full}=index(item)
-   const m=meta[item.id]
-   if(en===needle||ko===needle)rank[0].push(item)
-   else if(en.startsWith(needle)||ko.startsWith(needle))rank[1].push(item)
-   else if(en.includes(needle)||ko.includes(needle)||m&&note(m).includes(needle))rank[2].push(item)
-   else if(full.includes(needle))rank[3].push(item)
+  let first=eligible(item,item)?item.ko:undefined
+  let best=first===undefined?END:score(item,item),gloss=item.ko
+  if(options.allSenses!==false&&item.senses){
+   for(const sense of item.senses){
+    if(sense.ko===item.ko||!eligible(sense,item))continue
+    first??=sense.ko
+    const n=score(sense,item)
+    // Distinguish a case-sensitive spelling such as PIN from the everyday noun pin.
+    if(n<best||n===0&&sense.en===spelling&&item.en!==spelling){
+     best=n
+     gloss=sense.ko
+    }
+   }
+  }
+  const m=meta[item.id]
+  if(first!==undefined&&best>3&&m&&note(m).includes(needle)){
+   best=3
+   gloss=first
+  }
+  if(best<END)rank[best].push(inSense(item,gloss))
  }
  return rank.flat()
+}
+
+/** Explain an exact secondary match without replacing the canonical headword. */
+export function matchingLabel(item:Item,query:string,forms:Item[]){
+ const needle=lower(query)
+ if(!needle||lower(item.en)===needle||lower(item.ko)===needle)return
+ const alias=item.meanings?.find(s=>lower(s)===needle)
+ if(alias)return alias
+ if(forms.some(f=>f.id===item.id&&f.ko===item.ko))return query.trim()
 }

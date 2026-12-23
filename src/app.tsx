@@ -44,7 +44,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   notify('다른 창에서 기록을 초기화하거나 복원해 새로 불러왔어요.')
  },[notify])
  const {profile,latest,update,flush,replace,importRecords,retrySave,saveError}=useLocalProfile(account.id,initial,temporary,onReplace)
- const cloud=useSync(account,latest,profile,update,online,flush)
+ const cloud=useSync(account,latest,profile,update,online,flush,importRecords)
  const changePrefs=(patch:Partial<Prefs>)=>update(p=>({...p,prefs:{...p.prefs,...patch,updated:Date.now()}}))
  const changeMeta=(id:string,patch:Partial<Meta>,editing?:Meta)=>update(p=>editMeta(p,id,patch,editing))
  const notifyStored=(message:string)=>{

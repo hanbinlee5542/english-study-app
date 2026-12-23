@@ -12,20 +12,69 @@ function canonical(value:unknown):string{
  }
  return JSON.stringify(value)
 }
-export const same=(a:unknown,b:unknown)=>a===b||canonical(a)===canonical(b)
-function documents(p:Profile){
- const docs=new Map<string,unknown>([['prefs',p.prefs]])
- for(const type of ['attempts','sessions','meta','seconds'] as const){
-  for(const [id,value] of Object.entries(p[type]))docs.set(type+'/'+id,value)
+export function same(a:unknown,b:unknown):boolean{
+ if(a===b)return true
+ if(!a||!b||typeof a!=='object'||typeof b!=='object')return false
+ if(Array.isArray(a)||Array.isArray(b))return Array.isArray(a)&&Array.isArray(b)&&a.length===b.length&&a.every((v,i)=>same(v,b[i]))
+ const left=a as Record<string,unknown>,right=b as Record<string,unknown>
+ for(const key of Object.keys(left))if(!same(left[key],right[key]))return false
+ for(const key of Object.keys(right))if(right[key]!==undefined&&!Object.hasOwn(left,key))return false
+ return true
+}
+const groups=['attempts','sessions','meta','seconds'] as const
+type Group=typeof groups[number]
+type Note=Meta&{copies?:Record<string,Conflict>}
+function notes(p:Profile):Record<string,Note>{
+ const conflicts=Object.values(p.conflicts)
+ if(!conflicts.length)return p.meta
+ const result:Record<string,Note>={...p.meta}
+ for(const c of conflicts){
+   if(!result[c.item].copies)result[c.item]={...result[c.item],copies:{}}
+   result[c.item].copies![c.id]=c
  }
- return docs
+ return result
+}
+function differences(type:Group,base:Profile,p:Profile,patch?:Patch){
+ if(base[type]===p[type]&&(type!=='meta'||base.conflicts===p.conflicts))return 0
+ const prev=type==='meta'?notes(base):base[type]
+ const next=type==='meta'?notes(p):p[type]
+ let count=0
+ for(const id of Object.keys(next)){
+  if(same(prev[id],next[id]))continue
+  if(patch)patch[type+'/'+id]=next[id]
+  count++
+ }
+ return count
 }
 export function changes(base:Profile,p:Profile){
- const docs=documents(base)
- return Object.fromEntries([...documents(p)].filter(([key,value])=>!same(docs.get(key),value)))
+ const patch:Patch={}
+ if(!same(base.prefs,p.prefs))patch.prefs=p.prefs
+ for(const type of groups)differences(type,base,p,patch)
+ return patch
+}
+// Reuse counts for immutable sections. A typed letter changes one session, not the vocabulary.
+export function pendingCounter(base:Profile){
+ const cache=new Map<Group,{value:unknown,extra:unknown,count:number}>()
+ return (p:Profile)=>{
+   let total=Number(!same(base.prefs,p.prefs))
+   for(const type of groups){
+    const previous=cache.get(type)
+    const value=p[type],extra=type==='meta'?p.conflicts:undefined
+    if(previous&&previous.value===value&&previous.extra===extra)total+=previous.count
+    else{
+      const count=differences(type,base,p)
+      cache.set(type,{value,extra,count})
+      total+=count
+    }
+   }
+   return total
+ }
 }
 export function applyPatch(base:Profile,patch:Patch){
- const merged={...base,meta:{...base.meta},sessions:{...base.sessions},attempts:{...base.attempts},seconds:{...base.seconds}}
+ const merged={...base,conflicts:{...base.conflicts},meta:{...base.meta},sessions:{...base.sessions},attempts:{...base.attempts},seconds:{...base.seconds}}
+ for(const c of Object.values(base.conflicts)){
+   if(Object.hasOwn(patch,'meta/'+c.item))delete merged.conflicts[c.id]
+ }
  for(const [k,v] of Object.entries(patch)){
   if(k==='prefs'){merged.prefs=v as Prefs;continue}
   const idx=k.indexOf('/')
@@ -34,7 +83,17 @@ export function applyPatch(base:Profile,patch:Patch){
   const id=k.slice(idx+1)
   if(['__proto__','constructor','prototype'].includes(id)||!id)throw new Error('잘못된 자료 이름')
   switch(type){
-   case 'meta':merged.meta[id]=v as Meta;break
+   case 'meta':{
+    const {copies,...body}=v as Note
+    merged.meta[id]=body
+    if(copies){
+      for(const [key,c] of Object.entries(copies)){
+        if(key!==c.id||id!==c.item||Object.hasOwn(Object.prototype,key))throw new Error('보관 사본이 일치하지 않아요.')
+        merged.conflicts[key]=c
+      }
+    }
+    break
+   }
    case 'sessions':merged.sessions[id]=v as Session;break
    case 'attempts':merged.attempts[id]=v as Attempt;break
    case 'seconds':merged.seconds[id]=v as number;break
@@ -130,7 +189,7 @@ export async function exchange(initial:Profile,prior:SyncStamp,rpc:Rpc){
  for(let i=0;i<5;i++){
    const patch=changes(stamp.base,current)
    const result=await rpc(stamp.revision,patch)
-   if(result.accepted)return {profile:current,stamp:{base:structuredClone({...current,conflicts:{}}),revision:result.revision,at:Date.now()}}
+   if(result.accepted)return {profile:current,stamp:{base:structuredClone(current),revision:result.revision,at:Date.now()}}
    if(result.revision<=stamp.revision)throw new Error('동기화 기준 버전을 확인해 주세요.')
    const remote=applyPatch(stamp.base,result.documents)
    current=mergeProfiles(current,remote,stamp.base)

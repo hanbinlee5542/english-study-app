@@ -1,4 +1,5 @@
 import { test,expect,type Page } from '@playwright/test'
+import {unpack} from '../src/storage/parts'
 import { begin,setSession } from '../src/domain/session'
 import { initialProfile,taskTypes,taskLabel,type Item,type Task,type Profile } from '../src/domain/model'
 import { question } from '../src/domain/plan'
@@ -57,16 +58,17 @@ async function seed(page:Page,type:Task,item=getItem(type)){
 }
 
 async function guest(page:Page):Promise<Profile>{
- return page.evaluate(async()=>{
+ const parts=await page.evaluate(async()=>{
    const open=indexedDB.open('dayling')
-   return new Promise((resolve,reject)=>{
+   return new Promise<Parameters<typeof unpack>[1]>((resolve,reject)=>{
     open.onsuccess=()=>{
-      const read=open.result.transaction('profiles').objectStore('profiles').get('guest')
+      const read=open.result.transaction('profiles').objectStore('profiles').getAll(IDBKeyRange.bound(['guest'],['guest',[]]))
       read.onsuccess=()=>{open.result.close();resolve(read.result)}
       read.onerror=()=>reject(read.error)
     }
    })
  })
+ return unpack(null,parts)
 }
 
 async function answer(page:Page,type:Task,correct:boolean){

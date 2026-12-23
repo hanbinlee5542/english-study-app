@@ -1,6 +1,6 @@
 import {useCallback,useEffect,useRef,useState} from 'react'
-import {initialProfile,type Profile} from '../domain/model'
-import {writeLocal,emptyHead,headKey,replaceLocal,verify,type LocalHead,type LocalSnapshot} from './db'
+import {type Profile} from '../domain/model'
+import {writeLocal,emptyHead,headKey,replaceLocal,readParts,writeParts,type LocalHead,type LocalSnapshot} from './db'
 import {mergeProfiles,same} from './merge'
 
 // An IDB readwrite transaction serializes the compare, merge and write in all tabs.
@@ -12,19 +12,16 @@ export async function commitLocal(user:string,base:LocalSnapshot,local:Profile){
  const replaced=base.generation!==head.generation
  const changed=replaced||base.revision!==head.revision
  let disk=base.profile
- if(changed){
-  const raw=await profiles.get(user)
-  disk=raw?verify(raw):initialProfile()
- }
+ if(changed)disk=await readParts(profiles,user)
  const profile=replaced||local===base.profile?disk:!changed?local:mergeProfiles(local,disk,base.profile)
  const write=profile!==disk&&(!changed||!same(profile,disk))
  const revision=head.revision+Number(write)
  if(write){
-   const next={revision,generation:head.generation}
-   await profiles.put(profile,user)
+   const next={revision,generation:head.generation,partitioned:true}
+   await writeParts(profiles,user,profile,head.partitioned?disk:undefined)
    await sync.put(next,headKey(user))
  }
- const snapshot:LocalSnapshot={revision,generation:head.generation,profile}
+ const snapshot:LocalSnapshot={...head,...(write?{partitioned:true}:{}),revision,profile}
  return {snapshot,replaced,write}
  })
 }

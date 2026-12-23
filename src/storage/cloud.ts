@@ -1,8 +1,8 @@
 import type {SupabaseClient} from '@supabase/supabase-js'
 import {useCallback,useEffect,useMemo,useRef,useState,type RefObject} from 'react'
 import {initialProfile,type Profile} from '../domain/model'
-import {db,readProfile,guest,removeProfile} from './db'
-import {changes,emptyStamp,exchange,mergeProfiles,type SyncStamp} from './merge'
+import {readProfile,guest,removeProfile,readStamp,saveStamp} from './db'
+import {changes,emptyStamp,exchange,mergeProfiles,pendingCounter,type SyncStamp} from './merge'
 
 const integration=import.meta.env.MODE==='integration'
 const endpoint=integration?'https://dayling-test.invalid':import.meta.env.VITE_SUPABASE_URL as string|undefined
@@ -84,11 +84,12 @@ async function logout(id:string,erase=false){
  if(erase)await removeProfile(id)
  goToAccount()
 }
-export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,update:(fn:(p:Profile)=>Profile)=>void,online:boolean,flush:()=>Promise<void>){
+export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,update:(fn:(p:Profile)=>Profile)=>void,online:boolean,flush:()=>Promise<void>,importRecords:(fn:(p:Profile)=>Profile)=>Promise<void>){
  const account=user.id!==guest
  const [stamp,setStamp]=useState<SyncStamp>()
  const stampRef=useRef<SyncStamp|undefined>(undefined)
  const [mergeCandidate,setCandidate]=useState<Profile|null>(null)
+ const [mergeError,setMergeError]=useState(false)
  const [busy,setBusy]=useState(false)
  const [error,setError]=useState(false)
  const lock=useRef(false)
@@ -110,7 +111,7 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
      if(snapshot!==cloud)update(p=>p===snapshot?cloud:mergeProfiles(p,cloud,snapshot))
      await flush()
      if(!alive.current||transitioning)return
-     await (await db()).put('sync',result.stamp,user.id)
+     await saveStamp(user.id,result.stamp)
      stampRef.current=result.stamp
      setStamp(result.stamp)
      setError(false)
@@ -120,6 +121,13 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
  useEffect(()=>{
   alive.current=true
   if(!enabled)return
+  if(!account){
+   const onSignin=(e:StorageEvent)=>{
+     if(e.key===authKey&&e.newValue&&!transitioning)goToAccount()
+   }
+   window.addEventListener('storage',onSignin)
+   return ()=>window.removeEventListener('storage',onSignin)
+  }
   let cancel=()=>{}
   void (async()=>{
    const api=await client()
@@ -129,9 +137,7 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
     if(session?.user.id!==user.id&&event==='SIGNED_IN'||account&&event==='SIGNED_OUT')goToAccount()
    })
    cancel=()=>data.subscription.unsubscribe()
-   if(!account)return
-   const storage=await db()
-   const saved=await storage.get('sync',user.id)
+   const saved=await readStamp(user.id)
    if(!saved){
     const candidate=await readProfile(guest)
     if(Object.keys(changes(initialProfile(),candidate)).length>0){
@@ -147,16 +153,23 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
   return ()=>{alive.current=false;cancel()}
  },[account,sync,user.id])
  async function decideMerge(accept:boolean){
-   if(!mergeCandidate)return
-   if(accept)update(p=>mergeProfiles(mergeCandidate,p,initialProfile()))
-   const previous=emptyStamp()
-   stampRef.current=previous
-   setStamp(previous)
-   setCandidate(null)
-   await (await db()).put('sync',previous,user.id)
+   if(!mergeCandidate||lock.current)return
+   lock.current=true
+   setBusy(true)
+   setMergeError(false)
+   try{
+    if(accept)await importRecords(p=>mergeProfiles(mergeCandidate,p,initialProfile()))
+    const previous=emptyStamp()
+    await saveStamp(user.id,previous)
+    stampRef.current=previous
+    setStamp(previous)
+    setCandidate(null)
+   }catch{setMergeError(true);return}
+   finally{lock.current=false;setBusy(false)}
    void sync()
  }
- const pending=useMemo(()=>!account||!stamp?0:Object.keys(changes(stamp.base,profile)).length,[account,stamp,profile])
+ const countPending=useMemo(()=>stamp&&pendingCounter(stamp.base),[stamp])
+ const pending=useMemo(()=>countPending?.(profile)??0,[countPending,profile])
  useEffect(()=>{
   if(!account||!stamp||!online||!pending||error)return
   const t=setTimeout(()=>void sync(),1900)
@@ -171,6 +184,6 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
   check()
   return ()=>{clearInterval(interval);window.removeEventListener('online',check);window.removeEventListener('focus',check)}
  },[account,online,sync])
- return {account,user,enabled,error,busy,at:stamp?.at||0,pending,sync,mergeCandidate,decideMerge,
+ return {account,user,enabled,error,busy,at:stamp?.at||0,pending,sync,mergeCandidate,mergeError,decideMerge,
    logout:(erase=false)=>logout(user.id,erase)}
 }

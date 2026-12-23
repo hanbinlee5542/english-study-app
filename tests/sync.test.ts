@@ -2,13 +2,14 @@ import {test,expect} from 'vitest'
 import {PGlite} from '@electric-sql/pglite'
 import {readFile} from 'node:fs/promises'
 import {emptyMeta,initialProfile,type Profile} from '../src/domain/model'
-import {type Rpc,mergeProfiles,resolveConflict,changes,emptyStamp,exchange} from '../src/storage/merge'
+import {type Rpc,mergeProfiles,resolveConflict,changes,emptyStamp,exchange,pendingCounter,editMeta} from '../src/storage/merge'
 import {question} from '../src/domain/plan'
 import {begin,edit,setSession,submit} from '../src/domain/session'
 import {buildProgress} from '../src/domain/progress'
 import {baseItems} from '../src/content/bank'
 import 'fake-indexeddb/auto'
-import {replaceLocal,readProfile,removeProfile,writeLocal,readLocal} from '../src/storage/db'
+import {planWrites,userRange} from '../src/storage/parts'
+import {db,replaceLocal,readProfile,removeProfile,writeLocal,readLocal,writeParts,readStamp,saveStamp} from '../src/storage/db'
 import {commitLocal} from '../src/storage/replica'
 
 const uid1='00000000-0000-4000-8000-000000000001'
@@ -81,7 +82,7 @@ test('D03–06 PostgreSQL migration, offline reverse order, RLS and self deletio
  const second=await exchange(initialProfile(),emptyStamp(),rpc)
  expect(second.profile.sessions[s.id]).toEqual(initial.sessions[s.id])
  const p1=answerAt(first.profile,'wrong',1000),p2=answerAt(second.profile,item.en,4000)
- p1.seconds['2026-12-23-A']=10;p2.seconds['2026-12-23-B']=20
+ p1.seconds={'2026-12-23-A':10};p2.seconds={'2026-12-23-B':20}
  const pushed=await exchange(p2,second.stamp,rpc)
  const reconciled=await exchange(p1,first.stamp,rpc)
  const after=await exchange(pushed.profile,pushed.stamp,rpc)
@@ -144,4 +145,87 @@ test('D04 a resolved edit stays resolved when another tab updates unrelated fiel
  expect(profile.conflicts).toEqual({})
  expect(profile.meta[item.id].memo).toBe(conflict.version.memo)
  expect(profile.prefs.goal).toBe(45)
+})
+test('D01, D05 migration keeps legacy data on interruption and removes all parts on account deletion',async()=>{
+ const user='legacy-reader'
+ const other='legacy-reader-2'
+ const storage=await db()
+ await storage.put('profiles',initial,user)
+ const before=await readLocal(user)
+ expect(before.profile).toEqual(initial)
+ const drafted=edit(initial,s.id,{draft:'keep typing'})
+ await expect(writeLocal(async tx=>{
+   await writeParts(tx.objectStore('profiles'),user,drafted)
+   throw new Error('rollback')
+ })).rejects.toThrow('rollback')
+ expect(await storage.get('profiles',user)).toEqual(initial)
+ expect(await storage.getAll('profiles',userRange(user))).toHaveLength(0)
+ await commitLocal(user,before,drafted)
+ expect(await readProfile(user)).toEqual(drafted)
+ expect(await storage.get('profiles',user)).toBeUndefined()
+ const parts=await storage.getAll('profiles',userRange(user))
+ expect(parts.map(p=>p.kind).sort()).toEqual(['prefs','questions','session'])
+ await replaceLocal(other,initial)
+ await removeProfile(user)
+ expect(await storage.getAll('profiles',userRange(user))).toHaveLength(0)
+ expect(await readProfile(other)).toEqual(initial)
+})
+test('D06 draft and hint writes never serialize the vocabulary, past attempts or question queue',()=>{
+ const p=setSession(initial,{...s,pool:Array.from({length:10000},(_,i)=>String(i))})
+ const draft=edit(p,s.id,{draft:'start',hints:['글자']})
+ const operations=planWrites('guest',draft,p)
+ expect(operations).toHaveLength(1)
+ expect(operations[0].data).toMatchObject({kind:'session',data:{draft:'start',hints:['글자']}})
+ expect(operations[0].data?.data).not.toHaveProperty('queue')
+ expect(operations[0].data?.data).not.toHaveProperty('pool')
+})
+test('D04 all devices retain both conflicting notes and a decision propagates without reviving the copy',async()=>{
+ let revision=0
+ let docs:Record<string,unknown>={}
+ const rpc:Rpc=async(r,patch)=>{
+   if(r!==revision)return {accepted:false,revision,documents:structuredClone(docs)}
+   if(Object.keys(patch).length){
+    revision++
+    docs={...docs,...structuredClone(patch)}
+   }
+   return {accepted:true,revision,documents:{}}
+ }
+ const start=editMeta(initialProfile(),item.id,{saved:true,memo:'원본'},undefined,1)
+ const one=await exchange(start,emptyStamp(),rpc)
+ const two=await exchange(initialProfile(),emptyStamp(),rpc)
+ const edited=await exchange(editMeta(one.profile,item.id,{memo:'첫 기기'},undefined,2),one.stamp,rpc)
+ const combined=await exchange(editMeta(two.profile,item.id,{memo:'다른 기기'},undefined,3),two.stamp,rpc)
+ expect(Object.keys(combined.profile.conflicts)).toHaveLength(1)
+ const third=await exchange(initialProfile(),emptyStamp(),rpc)
+ expect(third.profile).toEqual(combined.profile)
+ const c=Object.values(third.profile.conflicts)[0]
+ const resolve=resolveConflict(third.profile,c,true)
+ const counter=pendingCounter(third.stamp.base)
+ expect(counter(third.profile)).toBe(0)
+ expect(counter(resolve)).toBe(1)
+ expect(counter(setSession(resolve,s))).toBe(2)
+ const resolved=await exchange(resolve,third.stamp,rpc)
+ expect(resolved.profile.meta[item.id].memo).toBe('다른 기기')
+ for(const prior of [edited,combined]){
+   const next=await exchange(prior.profile,prior.stamp,rpc)
+   expect(next.profile).toEqual(resolved.profile)
+   expect(next.profile.conflicts).toEqual({})
+   expect(next.stamp.revision).toBe(resolved.stamp.revision)
+ }
+})
+test('D03 a slow response cannot move another tab back to an older server revision',async()=>{
+ const user='stamps-in-flight'
+ const fresh={revision:5,at:200,base:initial}
+ const older={revision:3,at:240,base:initialProfile()}
+ expect(await saveStamp(user,fresh)).toBe(true)
+ expect(await saveStamp(user,older)).toBe(false)
+ expect(await saveStamp(user,{...fresh,at:100})).toBe(false)
+ expect(await readStamp(user)).toEqual(fresh)
+ await saveStamp(user,{...fresh,at:260})
+ expect(await readStamp(user)).toEqual({...fresh,at:260})
+ const same=await (await db()).get('sync',user)
+ expect(same.at).toBe(200)
+ await removeProfile(user)
+ expect(await readStamp(user)).toBeUndefined()
+ expect(await saveStamp(user,emptyStamp())).toBe(true)
 })

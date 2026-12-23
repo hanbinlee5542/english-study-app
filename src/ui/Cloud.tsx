@@ -14,8 +14,9 @@ export function MergeNotice(){
    <p>이 브라우저에서 게스트로 공부한 기록을 {cloud.user.email} 계정에 복사할 수 있어요. 개인 메모와 설정도 포함돼요.</p>
    <div className="info-box">풀이 기록 {Object.keys(source.attempts).length}개 · 저장한 표현 {Object.values(source.meta).filter(m=>m.saved).length}개</div>
    <p>원래 게스트 기록은 기기에 유지돼요. 공용 기기라면 본인의 기록인지 확인해 주세요.</p>
-   <button className="primary" onClick={()=>void cloud.decideMerge(true)}>계정에 합치기</button>
-   <button className="secondary" onClick={()=>void cloud.decideMerge(false)}>게스트 기록을 따로 유지</button>
+   {cloud.mergeError&&<p className="danger" role="alert">선택을 저장하지 못했어요. 기기 저장 공간을 확인하고 다시 시도해 주세요.</p>}
+   <button className="primary" disabled={cloud.busy} onClick={()=>void cloud.decideMerge(true)}>계정에 합치기</button>
+   <button className="secondary" disabled={cloud.busy} onClick={()=>void cloud.decideMerge(false)}>게스트 기록을 따로 유지</button>
   </div>
  </Dialog>
 }

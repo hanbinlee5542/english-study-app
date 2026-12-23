@@ -196,7 +196,7 @@ encourage / discourage
 discover find
 respond react
 delete remove
-search seek
+search:찾다 seek
 get obtain
 arrive reach
 understand comprehend

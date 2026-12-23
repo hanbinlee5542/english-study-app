@@ -232,3 +232,34 @@ type|타이핑하다|@ up;@ your name/password
 rate|요금|room/hourly @;@ for a room
 rate|비율|growth/unemployment/heart @
 rate|평가하다|@ our/your/the service/experience
+counter|조리대|wipe/wiped/wipes/wiping/clean/cleaned/cleans/cleaning the @;kitchen @
+counter|계산대|at the @;the @ while i was paying
+counter|반박하다|@ his/her/their/the argument
+downtown|시내로|go/went/drive/drove/bus/head/heading @ $
+downtown|도심의|@ hotel/office/building
+tip|끝|the @ of
+tip|팁|leave/left a @;the @ for the service
+tip|조언|a @ for remembering;study @
+gas|휘발유|get/buy/pump @;@ station;out of @
+gas|기체|vapor is a @
+gas|도시가스|@ for cooking
+reception|안내 데스크|at @
+reception|피로연|wedding @
+reception|수신 상태|cell/phone @
+goal|목표|my/our/your @ is;that @ aside;a @ i could;achieve/reach/set * @
+goal|골|score/scored a/the @;scored the first @
+member|의원|@ of congress/parliament;senate/council @
+member|회원|@ of the club;team/family @
+direct|안내하다|@ me/us/you to
+direct|직행의|@ flight/train/bus
+direct|연출하다|@ a/the film/movie
+character|등장인물|favorite/main @
+character|성격|true @
+character|문자|counts as one @
+department|부서|which @ handles;finance/sales @
+department|매장|shoe/clothing @
+experience|경력|years of @ in
+experience|경험|great/good/wonderful @
+search|검색하다|@ the site/web/internet
+search|찾다|@ for our/my/the missing
+act|연기|comedy @

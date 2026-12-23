@@ -446,6 +446,11 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  expect(word('I picked up litter.','picked up')).toEqual(['줍다'])
  expect(word('I booked a meeting room.','meeting')).toEqual(['회의'])
  expect(word('Come as soon as you can.','as soon as')).toEqual(['~하자마자'])
+ expect(word('We need to wipe the counter.','counter')).toEqual(['조리대'])
+ expect(word('I paid at the counter.','counter')).toEqual(['계산대'])
+ expect(word('We took a bus downtown.','downtown')).toEqual(['시내로'])
+ expect(word('The tip of my pencil broke.','tip')).toEqual(['끝'])
+ expect(word('We stopped to get gas.','gas')).toEqual(['휘발유'])
  expect(word('We talked about the spring.','spring')).toEqual([])
 })
 it('F04, C02 links conjugated actions to an approved phrase and dictionary sense for every generated sentence',()=>{

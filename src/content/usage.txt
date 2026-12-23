@@ -31,3 +31,8 @@ more|한정사|추가로 더 필요한 양|We need more chairs.|의자가 더 �
 read|동사|글이나 책|I read a few pages every morning.|아침마다 몇 쪽씩 읽어요.|현재형 read는 /ɹid/, 과거형과 과거분사 read는 /ɹɛd/로 읽어요. 철자는 같아요.
 proofread|동사|글의 오탈자|I'll proofread your report after lunch.|점심 후에 보고서의 오탈자를 확인해 줄게요.|read와 마찬가지로 과거형과 과거분사는 끝부분을 /ɹɛd/로 발음해요.
 wound|명사|피부가 다쳤을 때|The wound on my knee is healing.|무릎에 난 상처가 아물고 있어요.|‘상처’는 /wund/, wind가 ‘감다’일 때의 과거형 wound는 /waʊnd/로 발음해요.
+downtown|부사|버스를 타고 이동하는 방향|We took a bus downtown.|우리는 버스를 타고 시내로 갔어요.|시내로 간다고 할 때 downtown 앞에 to를 쓰지 않아요.|go downtown 시내로 가다
+gas|명사:휘발유|자동차에 넣는 연료|We stopped to get gas.|우리는 주유하려고 잠깐 멈췄어요.|미국에서는 gasoline을 흔히 gas라고 줄여 말해요.|a gas station 주유소
+reception|명사:안내 데스크|호텔에서 열쇠를 받는 곳|You can get a city map at reception.|안내 데스크에서 시내 지도를 받을 수 있어요.|미국 호텔에서는 the front desk라는 표현도 자주 써요.|at the front desk 프런트에서
+search|동사:찾다|잃어버린 물건을 두고 주변을 살필 때|We searched for our missing bags.|잃어버린 가방들을 찾으려고 여기저기 살펴봤어요.|찾는 대상은 search for 뒤에 놓고, 뒤지는 장소는 search 바로 뒤에 놓아요.|search my bag 내 가방을 뒤지다
+direct|동사:안내하다|길을 물어보는 상황|Could you direct me to the nearest bank?|가장 가까운 은행으로 가는 길을 알려 주시겠어요?|direct 뒤에 사람을, to 뒤에 목적지를 넣어요.

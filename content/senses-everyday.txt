@@ -1,0 +1,42 @@
+# 장소·사물에 따라 뜻이 달라지는 일상 단어
+downtown|2|여행/사회|명사|도심/시내|상점과 사무실이 모인 구역|Downtown is quiet on Sundays.|일요일에는 도심이 한산해요.
+downtown|2|여행|부사|시내로/도심으로/시내에서|버스를 타고 이동하는 방향|We took a bus downtown.|우리는 버스를 타고 시내로 갔어요.
+downtown|3|여행/사회|형용사|도심의/시내의|중심가에 위치한 건물을 꾸밀 때|We stayed at a downtown hotel.|우리는 시내 호텔에 묵었어요.
+counter|2|음식/쇼핑|명사|계산대/카운터|주문하고 돈을 내는 곳|Please pay at the counter.|계산대에서 결제해 주세요.
+counter|2|일상/음식|명사|조리대/주방 작업대|부엌에서 채소를 써는 곳|Wipe the kitchen counter after cooking.|요리를 마친 뒤 주방 조리대를 닦으세요.
+counter|5|직장/사회|동사|반박하다/대응하다|상대의 주장을 논리로 되받을 때|She used the survey results to counter his argument.|그녀는 설문 결과로 그의 주장을 반박했어요.
+tip|2|음식/여행|명사|팁/봉사료|식당 직원에게 따로 남긴 돈|We left a tip for the excellent service.|서비스가 훌륭해서 팁을 남겼어요.
+tip|2|학교/직장|명사|조언/요령/도움말|공부할 때 도움이 되는 방법|Here's a tip for remembering names.|이름을 기억하는 요령 한 가지를 알려 드릴게요.
+tip|3|일상|명사|끝/끝부분|연필에서 뾰족한 부분|The tip of my pencil broke.|연필 끝이 부러졌어요.
+gas|2|여행|명사|휘발유/가솔린|자동차에 넣는 연료|We stopped to get gas.|우리는 주유하려고 잠깐 멈췄어요.
+gas|3|자연/학교|명사|기체/가스|고체와 액체 외의 물질 상태|Water vapor is a gas.|수증기는 기체예요.
+gas|3|일상|명사|도시가스/연료용 가스|집에서 요리할 때 쓰는 연료|We use gas for cooking.|우리는 요리할 때 가스를 써요.
+reception|2|여행/직장|명사|안내 데스크/접수처/프런트|호텔에서 열쇠를 받는 곳|You can get a city map at reception.|안내 데스크에서 시내 지도를 받을 수 있어요.
+reception|3|일상|명사|피로연/환영회|결혼식이 끝난 뒤의 모임|The wedding reception starts at six.|결혼식 피로연은 6시에 시작해요.
+reception|3|기술|명사|수신 상태/수신 감도|휴대전화 신호의 세기|There's no cell reception in the tunnel.|터널 안에서는 휴대전화가 안 터져요.
+goal|2|취미/직장/감정/학교/건강|명사|목표/목적|계획을 세울 때 정하는 것|My goal is to read a book a week.|제 목표는 일주일에 책을 한 권씩 읽는 거예요.
+goal|2|취미|명사|골/득점|축구 경기의 점수|Our team scored the first goal.|우리 팀이 선제골을 넣었어요.
+coach|2|취미|명사|코치/감독|연습과 경기를 지도하는 사람|Our coach canceled training because of the rain.|코치님은 비 때문에 훈련을 취소했어요.
+coach|3|취미/직장|동사|지도하다/훈련시키다|기술을 가르치고 연습을 도울 때|My aunt used to coach a soccer team.|이모는 예전에 축구팀을 지도했어요.
+member|2|취미/학교/사회|명사|회원/구성원/일원|동아리에 가입한 사람|I'm a member of the chess club.|저는 체스 동아리 회원이에요.
+member|4|사회|명사|의원|의회에서 지역을 대표하는 사람|We wrote to a member of Congress.|우리는 연방 의원에게 편지를 썼어요.
+character|2|취미|명사|등장인물/인물/캐릭터|소설 속 주인공이나 주변 사람|Who is your favorite character in the book?|그 책에서 가장 좋아하는 등장인물은 누구예요?
+character|3|감정/사회|명사|성격/인품/성품|어떤 사람인지 보여 주는 됨됨이|His actions show his true character.|그의 행동을 보면 진짜 성품을 알 수 있어요.
+character|3|기술/학교|명사|문자/글자|입력할 때 한 칸을 차지하는 기호|Each space counts as one character.|공백 하나도 한 글자로 세요.
+act|2|취미|명사|연기/공연|무대에서 보여 주는 재주|Their comedy act made everyone laugh.|그들의 코미디 연기에 모두 웃었어요.
+act|3|사회/감정|명사|행동/행위|선의를 보이는 일|It was a small act of kindness.|작은 친절을 베푼 행동이었어요.
+act|2|취미|동사|연기하다/출연하다|연극에서 배역을 맡을 때|I'd like to act in a play.|연극에 출연하고 싶어요.
+act|3|일상/사회|동사|행동하다/조치를 취하다|필요한 일에 바로 나설 때|We have to act quickly.|우리는 빨리 조치를 취해야 해요.
+act|4|사회|명사|법률/법/법령|의회가 통과시킨 규정|Congress passed a new act last year.|의회는 작년에 새 법률을 통과시켰어요.
+department|2|직장/학교|명사|부서/부/과|회사 안에서 특정 업무를 맡은 조직|Which department handles returns?|어느 부서에서 반품을 담당하나요?
+department|2|쇼핑|명사|매장/판매 코너/매대|백화점 안에서 신발을 파는 곳|The shoe department is on the second floor.|신발 매장은 2층에 있어요.
+experience|2|여행/학교/감정|명사|경험/체험|직접 해 본 일|My first train trip was a great experience.|제 첫 기차 여행은 멋진 경험이었어요.
+experience|3|직장|명사|경력/실무 경험|지원하는 직무에서 일한 기간|She has five years of experience in sales.|그녀는 영업 경력이 5년이에요.
+experience|3|여행/감정|동사|경험하다/겪다/체험하다|다른 문화를 직접 접할 때|I wanted to experience life on an island.|저는 섬 생활을 경험해 보고 싶었어요.
+search|2|여행/자연|동사|찾다/수색하다|잃어버린 물건을 두고 주변을 살필 때|We searched for our missing bags.|잃어버린 가방들을 찾으려고 여기저기 살펴봤어요.
+search|2|기술/학교|동사|검색하다/조회하다|인터넷에 이름을 입력할 때|You can search the site by topic.|그 사이트에서 주제별로 검색할 수 있어요.
+search|3|기술/사회|명사|검색/수색/탐색|필요한 정보를 찾아보는 과정|The search took less than a minute.|검색에 1분도 안 걸렸어요.
+direct|2|여행|동사|안내하다/길을 알려 주다|길을 물어보는 상황|Could you direct me to the nearest bank?|가장 가까운 은행으로 가는 길을 알려 주시겠어요?
+direct|3|직장|동사|지시하다/지휘하다|팀에 할 일을 정해 줄 때|She directs a team of designers.|그녀는 디자이너 팀을 지휘해요.
+direct|3|취미|동사|연출하다/감독하다|영화를 만들 때|He wants to direct a film.|그는 영화를 연출하고 싶어 해요.
+direct|2|여행|형용사|직행의/직항의/곧장 가는|비행기를 갈아탈 필요가 없을 때|Is there a direct flight to Seattle?|시애틀로 가는 직항편이 있나요?

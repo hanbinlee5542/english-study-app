@@ -1,7 +1,7 @@
 import type { Item, Meta, Sense } from '../domain/model'
 import {indexRelations} from '../domain/relations'
 import links from './relations.txt?raw'
-import {indexForms} from './forms'
+import {indexPhrases} from './anchors'
 import words from './featured.txt?raw'
 import secondary from './featured-senses.txt?raw'
 import phrases from './sentences.txt?raw'
@@ -36,7 +36,12 @@ for(const [en,grade,topic,pos,gloss,context,example,exampleKo,tip,related] of pa
  item.senses.push({grade:+grade,topic,topics:[topic],pos,ko,meanings,ipa:item.ipa,context,example,exampleKo,tip,related})
 }
 export const baseItems=[...handpicked]
-indexForms(baseItems)
+// Optional dictionary features register when the study or library view loads.
+const indexes=new Set<(items:Item[])=>void>()
+export function registerIndex(build:(items:Item[])=>void){
+ indexes.add(build)
+ build(baseItems)
+}
 export function loadLexicon(text:string){
  const data=parseTsv(text)
  baseItems.splice(handpicked.length)
@@ -49,11 +54,12 @@ export function loadLexicon(text:string){
   if(sense)Object.assign(sense,{context,example,exampleKo,tip})
   if(item.pos===pos)Object.assign(item,{context,example,exampleKo,tip})
  }
- indexForms(baseItems)
+ for(const build of indexes)build(baseItems)
  indexRelations(baseItems,links)
 }
 export function loadLessons(lessons:Item[]){
  for(const item of lessons)baseItems.push(item)
+ indexPhrases(baseItems)
 }
 function parseTsv(text:string):Item[]{
  return text.trim().split(/\r?\n/).filter(Boolean).map(line=>{

@@ -1,0 +1,38 @@
+# 원형|뜻|앞뒤 단어의 예. @는 현재 단어, /는 택일, *는 한 단어, ^와 $는 시작과 끝
+book|책|a/the/this/that/my/your/our/his/her/their/these/those/library/new/old @;read/reading/borrow/borrowed/return @;@ about/on
+book|예약하다|to/i/we/you/should/could/will/can/me/please/let's @;@ a/the/our/my/your/an/two/three;@ weeks/in/ahead;^ @ *
+bank|강둑|river/stream @;@ of the river;@ of the stream
+bank|은행|near the @;at/to/from the @;my/your/local @;@ account/loan/statement/teller
+watch|손목시계|my/her/your/his/this/that/a/new/old @;on my @
+watch|보다|@ tv/television/movies/videos/films;@ a/the movie/show/film/game;to/let's/we/i/they/you/often @
+check|계산서|bring/get/have the @;on my @;us/me the @;the @ please
+check|수표|by @;write/cash a @;@ for dollars
+check|확인하다|let's/to/you/me/we/i/can/please @;@ whether/if/how/the/your/our/my
+train|기차|the/a/this/my/last/first/next @;@ station/ticket/tickets/platform
+train|훈련시키다|@ our/new/staff/them
+train|훈련하다|@ twice/every/daily/together
+leave|남기다|@ a message;@ my/your/their/his/her/our/it;@ out;@ * at/on/behind;@ * * at/on/behind
+leave|휴가|on @;sick/paid/parental @
+leave|떠나다|i/we/they/you/he/she/just/already/had/will/to @;@ the room/campsite/office;@ for/early/now
+left|왼쪽의|turn/keep/the/your/my/on @;@ side/hand/turn
+left|남은|any * @;is/are/was/were/much/one/two/food/time/bread/water/milk/money/days @;@ over
+lie|눕다|@ down/on/in;is/was/been @ down
+lie|거짓말하다|don't/never @ to;@ about/to
+lie|거짓말|a/another/white/that/big @
+lay|알을 낳다|@ an egg;@ eggs
+wind|바람|@ energy/farm/speed;the/cold/strong @
+wind|감다|@ the string/rope/clock/watch;@ it around
+wound|상처|a/the/open/deep @;@ on my/your/his/her
+light|빛|the/a/bright/sun/faint/natural @;@ came/through
+light|가벼운|bag/backpack is @;travel @;as @ as
+light|불을 붙이다|@ the/a candles/candle/fire
+ticket|딱지|parking/speeding @
+ticket|표|train/flight/movie/concert/my/your/the/a @
+work|일|from/for/of/at/to/much/my/your/his/her/our/the/their/else's @;@ on the project
+work|일하다|@ from home;@ as/at;still/i/you/they/we/to @
+work|작동하다|it/phone/camera/printer/system/app @;does * @
+mind|꺼리다|would/do you @;don't/wouldn't @
+record|녹음하다|@ a voice/message/song;@ the meeting
+record|기록하다|@ your/my/the results
+record|기록|a/the/new/world @
+play|놀다|we/let's @ together

@@ -94,6 +94,9 @@ mark{color:var(--strong);background:var(--tint)}
 .back-word{justify-content:flex-start;text-align:left;max-width:100%;gap:6px}
 .back-word span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .explain-body .chips button{flex-wrap:wrap;min-width:0;overflow-wrap:anywhere}
+.explain-body .phrase-link .text-action{min-width:0;min-height:40px;text-align:left;overflow-wrap:anywhere;font-size:1rem}
+.explain-body .phrase-link .text-action svg{flex-shrink:0}
+.explain-body .word-links button{gap:4px}
 .pager{display:flex;justify-content:center;align-items:center;gap:5px;flex-wrap:wrap}
 .pager span{min-width:64px;text-align:center;color:var(--muted);font-variant-numeric:tabular-nums;font-size:.93rem}
 .pager .icon{width:38px;height:38px}

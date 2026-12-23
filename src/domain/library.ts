@@ -7,7 +7,7 @@ function index(i:Item){
  if(!data){
    const en=lower(i.en),ko=lower(i.ko)
    const all=[i.grammar,i.topic,i.context,i.example,i.exampleKo,i.pos,i.variants,...(i.alt??[]),...(i.topics??[]),...(i.meanings??[]),
-    ...(i.senses??[]).flatMap(s=>[s.ko,...s.meanings,...s.topics,s.example,s.exampleKo,s.context])].filter(Boolean)
+    ...(i.senses??[]).flatMap(s=>[s.ko,...s.meanings,...s.topics,s.example,s.exampleKo,s.context,s.variants])].filter(Boolean)
    data={en,ko,full:lower(all.join('\u0001'))}
    termCache.set(i,data)
  }

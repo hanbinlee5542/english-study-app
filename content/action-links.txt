@@ -1,0 +1,42 @@
+# 문장에 쓰인 동사의 대표 뜻 | 상황 ID. 숫자는 단어 하나로 풀이하면 안 되는 묶음의 길이.
+치우다|table work-desk
+비우다|device-clipboard
+바꾸다|linens device-desktop device-text device-language
+저장하다|doc-save
+스캔하다|doc-scan device-qr
+생성하다|doc-create
+창조하다|study-timeline
+전송하다|doc-transfer
+공유하다|doc-share device-share
+내보내다|doc-export
+가져오다|doc-import
+복사하다|doc-copy
+녹음하다|doc-record
+확인하다|device-settings device-email study-question study-sources campus-tuition campus-planner work-actual work-orders work-names work-calendar
+검사하다|work-equipment
+조정하다|device-brightness
+활성화하다|device-contrast
+맞추다|device-alert
+정하다|work-priority
+검토하다|device-privacy study-feedback work-minutes work-contract work-survey work-goal
+복습하다|study-words study-verb
+참여하다|device-join campus-team
+입력하다|device-number
+충전하다|wire-battery
+끝내다|study-draft study-page-two work-report
+마치다|study-story
+짓다|study-model art-model
+반납하다|campus-return
+빌리다|campus-rent
+철하다|work-file
+게시하다|work-posting
+추적하다|work-shipment
+기록하다|habit-cardio
+주문하다|work-meal work-supplies
+일하다|land-garden
+정리하다|art-flowers
+탐험하다|land-trace
+달리다|habit-run
+2|trash hang-clothes groceries doc-backup device-volume device-notices device-video device-log wire-power wire-print wire-laptop study-vocab study-table campus-card campus-forms campus-consent work-agenda work-arrange work-signs work-station fit-workout land-clean habit-routine habit-lights habit-walk
+3|campus-enroll habit-sugar habit-early
+1|beds device-screen study-quiz fit-class fit-zumba art-camera game-house habit-stairs habit-rest habit-calm habit-fresh habit-sleep habit-phone

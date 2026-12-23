@@ -27,6 +27,16 @@ function marked(noun,particle){
 }
 const tags=new Map()
 const slots=new Map()
+const actions=new Map()
+const readings=new Map()
+for(const line of await lines('content/action-links.txt')){
+ const [sense,ids]=line.split('|')
+ assert(sense&&ids,'Invalid action assignment '+line)
+ for(const id of ids.split(' ')){
+  assert(!readings.has(id),'Repeated action assignment '+id)
+  readings.set(id,sense)
+ }
+}
 const templates=new Map()
 const subjects=['일상','음식','여행','취미','학교','직장','감정','쇼핑','건강','자연','사회','기술']
 const koVerbs=(await lines('content/verb-ko.txt')).map(l=>l.split(' ')).sort((a,b)=>b[0].length-a[0].length)
@@ -77,12 +87,19 @@ await groups('slots',([topic,kind,groups],[id,grade,en,ko,exception],file)=>{
  assert(!slots.has(id)&&/^[a-z0-9-]+$/.test(id)&&subjects.includes(topic)&&['noun','verb','place','adj','clause'].includes(kind),file+' '+id)
  assert(/^[0-6]$/.test(grade)&&en&&ko&&/[가-힣]/.test(ko),'Invalid slot '+id)
  const forms=kind==='verb'?verbForms(en,ko):kind==='adj'?stateForms(en,ko):{en,k:ko}
+ if(kind==='verb'){
+  const sense=readings.get(id)
+  if(sense&&/^\d+$/.test(sense))assert(+sense>=1&&+sense<=en.split(' ').length,'Invalid phrase length '+id)
+  actions.set(id,sense?[en,sense]:[en])
+  readings.delete(id)
+ }
  slots.set(id,{topic,grade:+grade,forms,exception:new Set(exception?.split(',')??[])})
  for(const group of groups.split(',')){
    if(!tags.has(group))tags.set(group,[])
    tags.get(group).push(id)
  }
 })
+assert(!readings.size,'Unknown action '+Array.from(readings.keys()))
 const coverage=new Set()
 const rows=[]
 let duplicates=0
@@ -97,7 +114,8 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
   for(const slot of tags.get(tag))candidates.add(slot)
  }
  const idx=templates.size
- templates.set(id,[id,+level,grammar,tip])
+ const frame=[id,+level,grammar,tip]
+ templates.set(id,frame)
  let used=0
  for(const slot of candidates){
   const value=slots.get(slot)
@@ -109,6 +127,16 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
   const translation=render(ko)
   const chunks=first.split('~')
   const english=chunks.join(' ')
+  if(actions.has(slot)){
+    // Count the words before the conjugated action, independent of its length.
+    const match=en.match(/\{(en|third|past|pp|ing)\}/)
+    assert(match,'Missing verb '+id)
+    const before=en.slice(0,match.index)
+    const offset=before.trim()?before.trim().split(/[~\s]+/).filter(Boolean).length:0
+    if(frame.length===4)frame.push(offset)
+    assert.equal(frame[4],offset,'Inconsistent verb position '+id)
+    assert.equal(english.split(' ')[offset].toLowerCase().replace(/[.,?!;:]+$/,''),value.forms[match[1]].split(' ')[0].toLowerCase(),'Incorrect verb position '+id+' '+slot)
+  }
   const parts=literal?render(literal).split('~'):[]
   const expected=alt?alt.split(';').map(render).map(format):[]
   const label=id+' / '+slot
@@ -139,7 +167,7 @@ assert.equal(coverage.size,slots.size,'Unused entries '+[...slots.keys()].filter
 const frames=[...templates.values()]
 const levels=Array(9).fill(0)
 for(const row of rows)levels[frames[row[0]][1]]++
-const metadata={version:1,origin:'Dayling',slots:slots.size,frames:frames.length,levels,...licenses}
+const metadata={version:1,origin:'Dayling',slots:slots.size,frames:frames.length,actions:Object.fromEntries(actions),levels,...licenses}
 const generated=rows.map(([n,,topic,grade])=>({level:frames[n][1],topic,grade}))
 const overview=[...curated,...generated]
 function totals(data){

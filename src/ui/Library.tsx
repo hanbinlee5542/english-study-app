@@ -155,7 +155,7 @@ function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,e
     </form>:<>
      <div><p>{item.ko||'뜻을 추가한 뒤 문제로 연습할 수 있어요.'}</p><small>Lv. {item.level} · {m.custom?'직접 추가':grades[item.grade]+' · '+item.topic}</small></div>
      {stored.ko!==item.ko&&<small>저장된 뜻은 ‘{stored.ko}’예요. 북마크를 누르면 지금 보고 있는 뜻으로 바뀌어요.</small>}
-     <div className="spread wrap"><span className="sub">{m.saved?m.folder:''} {m.tags.map(t=>' #'+t)}</span>
+     <div className="spread wrap">{(m.saved||m.tags.length>0)&&<span className="sub">{m.saved?m.folder:''} {m.tags.map(t=>' #'+t)}</span>}
       <button className="text-action accent" onClick={startEditing}><Pencil size={15}/> {m.custom?'뜻 · ':''}폴더 · 메모 편집</button></div>
      {m.memo&&<blockquote>{m.memo}</blockquote>}
      <Explanation item={item} expanded onInspect={inspect}/>

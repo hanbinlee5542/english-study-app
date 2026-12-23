@@ -1,0 +1,77 @@
+import type {Item} from '../domain/model'
+import {actionFor} from './anchors'
+import {formCandidates} from './forms'
+import cues from './reading-cues.txt?raw'
+
+type Rule={gloss:string,before:string[][],after:string[][]}
+const rules=new Map<string,Rule[]>()
+export const cueEntries:{lemma:string,gloss:string}[]=[]
+for(const line of cues.split(/\r?\n/)){
+ if(!line.trim()||line.startsWith('#'))continue
+ const [lemma,gloss,examples]=line.split('|')
+ cueEntries.push({lemma,gloss})
+ if(!rules.has(lemma))rules.set(lemma,[])
+ for(const expression of examples.split(';')){
+   const tokens=expression.trim().split(/ +/).map(token=>token.split('/'))
+   const mark=tokens.findIndex(options=>options[0]==='@')
+   if(mark<0||tokens.length===1)throw Error('Invalid dictionary context '+expression)
+   rules.get(lemma)!.push({gloss,before:tokens.slice(0,mark),after:tokens.slice(mark+1)})
+ }
+}
+
+export function tokensOf(text:string){
+ return text.trim().split(/\s+/).map(word=>word.replaceAll('’',"'").replace(/^[^a-zA-ZÀ-ÿ]+|[^a-zA-ZÀ-ÿ]+$/g,''))
+}
+function fits(expected:string[][],words:string[],start:number){
+ return expected.every((options,n)=>{
+  const position=start+n
+  if(position<0)return options.includes('^')
+  if(position>=words.length)return options.includes('$')
+  return options.includes(words[position])||options.includes('*')
+ })
+}
+function byCue(candidates:Item[],words:string[],index:number){
+ for(const lemma of new Set(candidates.map(i=>i.en.toLowerCase()))){
+  for(const rule of rules.get(lemma)??[]){
+   if(!fits(rule.before,words,index-rule.before.length)||!fits(rule.after,words,index+1))continue
+   const selected=candidates.find(i=>i.ko===rule.gloss&&i.en.toLowerCase()===lemma)
+   if(selected)return selected
+  }
+ }
+}
+
+export type WordLink={item:Item,token:string,ambiguous:boolean}
+export function wordLinks(item:Item):WordLink[]{
+ if(item.level===1)return []
+ const action=actionFor(item)
+ const raw=tokensOf(item.en)
+ const words=raw.map(w=>w.toLowerCase())
+ const result=new Map<string,WordLink>()
+ function add(word:Item,token:string,ambiguous=false){
+  const key=word.id+'|'+(ambiguous?'':word.ko)
+  if(!result.has(key))result.set(key,{item:word,token,ambiguous})
+ }
+ for(const [index,word] of words.entries()){
+  if(!word)continue
+  const token=raw[index]
+  if(action&&index>=action.offset&&index<action.offset+action.skip)continue
+  const candidates=formCandidates(word)
+  if(!candidates.length)continue
+  if(action&&index===action.offset){
+   const lemma=action.phrase.split(' ')[0]
+   const verbs=candidates.filter(i=>i.pos==='동사'&&i.en===lemma&&(!action.sense||i.ko===action.sense))
+   if(verbs.length===1){add(verbs[0],token);continue}
+  }
+  if(candidates.length===1){add(candidates[0],token);continue}
+  const selected=byCue(candidates,words,index)
+  if(selected){add(selected,token);continue}
+  // Ambiguous spellings stay explorable without presenting a guessed translation.
+  const lemmas=new Map<string,Item[]>()
+  for(const candidate of candidates){
+   if(!lemmas.has(candidate.id))lemmas.set(candidate.id,[])
+   lemmas.get(candidate.id)!.push(candidate)
+  }
+  for(const list of lemmas.values())add(list[0],token,list.length>1||lemmas.size>1)
+ }
+ return [...result.values()]
+}

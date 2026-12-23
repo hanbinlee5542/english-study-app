@@ -4,7 +4,9 @@ import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
 import {relatedTo} from '../domain/relations'
 import {inSense} from '../domain/senses'
-import {findWord} from '../content/forms'
+import {tokensOf,wordLinks} from '../content/reading'
+import {phraseFor} from '../content/anchors'
+import {variantsOf} from '../content/forms'
 import {pictureData} from '../content/scenes'
 import {alignment,solutions,normalize,imageConcepts,semanticDifference} from '../domain/grade'
 import {adjust} from '../domain/session'
@@ -14,7 +16,7 @@ import { Save,Listen } from './primitives'
 
 export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?:boolean,onInspect?:(other:Item)=>void}){
  const [open,setOpen]=useState(expanded)
- const {items,setOverlay}=useApp()
+ const {setOverlay}=useApp()
  const inspect=onInspect??((other:Item)=>setOverlay({type:'detail',item:other}))
  const links=relatedTo(item)
  function relations(title:string,list?:Item[]){
@@ -24,14 +26,21 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
       <span lang="en">{other.en}</span> · {other.ko}
     </button>)}</div></div>
  }
- const words=item.en.match(/[A-Za-z'-]+/g)??[]
- const found=[...new Set(words.map(w=>findWord(w)??items.get('base-'+w.toLowerCase())))].filter((w):w is Item=>!!w&&w.id!==item.id)
+ const words=tokensOf(item.en).filter(Boolean)
+ const found=open?wordLinks(item):[]
+ const phrase=phraseFor(item)
+ const variants=variantsOf(item)
  const chunked=!!item.chunks
  return <div className="explanation">
   {!expanded&&<button className="spread expand" aria-expanded={open} onClick={()=>setOpen(!open)}><BookOpen size={18}/>자세한 해설<ChevronDown size={18}/></button>}
   {open&&<div className="explain-body stack">
    {item.ipa&&<p>{item.pos} · /{item.ipa}/</p>}
    {item.tip&&<div><p><strong>{item.grammar||'학습 팁'}</strong>{item.tip}</p>{item.grammar&&<GrammarLink name={item.grammar}/>}</div>}
+   {phrase&&<div className="phrase-link"><strong>핵심 표현</strong>
+    <div className="spread"><button type="button" className="text-action accent" onClick={()=>inspect(phrase)}>
+     <span lang="en">{phrase.en}</span><ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/>
+    </button><Listen phrase={phrase.en}/></div><p className="sub">{phrase.ko}</p>
+   </div>}
    {item.example&&<div><strong>예문</strong><div className="row"><span lang="en">{item.example}</span><Listen phrase={item.example}/></div><p className="sub">{item.exampleKo}</p></div>}
    {item.related&&<p><strong>관련 표현</strong>{item.related}</p>}
    {item.alt?.length?<p><strong>이렇게도 말해요</strong>{item.alt.join(' · ')}</p>:null}
@@ -45,10 +54,13 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
    {relations('반의어',links?.opposite)}
    {item.synonym&&<p><strong>유의어</strong>{item.synonym}</p>}
    {item.opposite&&<p><strong>반의어</strong>{item.opposite}</p>}
-   {item.variants&&<p><strong>활용형</strong>{item.variants}</p>}
+   {variants&&<p><strong>활용형</strong>{variants}</p>}
    {chunked&&<div><strong>끊어 듣기</strong>{item.chunks?.map(([en,ko],i)=><div className="spread chunk" key={i}><span>{en}<small>{ko}</small></span><Listen phrase={en}/></div>)}</div>}
    {item.literal&&<p><strong>직역</strong>{item.literal}</p>}
-   {found.length>0&&<div><strong>문장 속 단어</strong><div className="chips">{found.map(i=><button key={i.id} onClick={()=>inspect(i)}>{i.en} · {i.ko}</button>)}</div></div>}
+   {found.length>0&&<div><strong>문장 속 단어</strong><div className="chips word-links">{found.map(({item:i,token,ambiguous})=>
+    <button type="button" key={i.id+'|'+(ambiguous?'':i.ko)} onClick={()=>inspect(i)}>
+     <span lang="en">{token.toLowerCase()!==i.en.toLowerCase()?token+' → ':''}{i.en}</span> · {ambiguous?(i.senses?.length?'뜻 '+i.senses.length+'개':'뜻 보기'):i.ko}
+    </button>)}</div></div>}
    {words.length>1&&<div><strong>단어별로 듣기</strong><div className="row word-listen">{[...new Set(words)].map(w=><span key={w}>{w}<Listen phrase={w} label={w+' 발음 듣기'}/></span>)}</div></div>}
    {!item.tip&&!item.example&&!item.related&&!links&&!chunked&&words.length===1&&<p>이 표현을 저장하고 나만의 예문과 메모를 추가해 보세요.</p>}
   </div>}

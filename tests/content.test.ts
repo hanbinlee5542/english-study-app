@@ -9,6 +9,8 @@ import {begin,setSession,submit,next,edit} from '../src/domain/session'
 import {inSense} from '../src/domain/senses'
 import {relatedTo,similarTerms} from '../src/domain/relations'
 import {findWord,extractForms,formCandidates} from '../src/content/forms'
+import {wordLinks,cueEntries,tokensOf} from '../src/content/reading'
+import {actionFor,phraseFor} from '../src/content/anchors'
 import {pickOptions} from '../src/domain/catalog'
 import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
@@ -277,3 +279,62 @@ it('C02, C06 every verb in the built-in patterns can be looked up in all five fo
  }
  expect(issues).toEqual([])
 })
+it('F04 opens the correct lemma in recurring contexts without guessing an unresolved sense',()=>{
+ const word=(en:string,raw:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'}).filter(w=>w.token===raw&&!w.ambiguous).map(w=>w.item.ko)
+ for(const {lemma,gloss} of cueEntries)expect(formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss),lemma+' '+gloss).toBe(true)
+ expect(word('I had left my notebook at home.','left')).toEqual(['남기다'])
+ expect(word('Turn left here.','left')).toEqual(['왼쪽의'])
+ expect(word('We left for work.','left')).toEqual(['떠나다'])
+ expect(word('Is there any bread left?','left')).toEqual(['남은'])
+ expect(word('I bought a book.','book')).toEqual(['책'])
+ expect(word('I want to book a room.','book')).toEqual(['예약하다'])
+ expect(word('We sat on the bank of the river.','bank')).toEqual(['강둑'])
+ expect(word('We were near the bank.','bank')).toEqual(['은행'])
+ expect(word('My watch is broken.','watch')).toEqual(['손목시계'])
+ expect(word("Let's watch a movie.",'watch')).toEqual(['보다'])
+ expect(word('The wound is healing.','wound')).toEqual(['상처'])
+ expect(word('I wound the string around the stick.','wound')).toEqual(['감다'])
+ expect(word('We talked about the spring.','spring')).toEqual([])
+})
+it('F04, C02 links conjugated actions to an approved phrase and dictionary sense for every generated sentence',()=>{
+ const issues:string[]=[]
+ let links=0
+ for(const item of baseItems){
+  const action=actionFor(item)
+  if(!action)continue
+  const phrase=item.level===2?item:phraseFor(item)
+  if(!phrase||phrase.en!==action.phrase||!phrase.example||!phrase.exampleKo)issues.push('Missing phrase/example '+item.id)
+  const token=tokensOf(item.en)[action.offset]
+  const lemma=action.phrase.split(' ')[0]
+  const actions=formCandidates(token).filter(i=>i.pos==='동사'&&i.en===lemma&&(!action.sense||i.ko===action.sense))
+  if(!action.skip&&actions.length!==1)issues.push('Check '+item.slot+' '+lemma+' '+action.sense)
+  if(!action.skip&&actions.length===1&&!wordLinks(item).some(l=>l.item.id===actions[0].id&&l.item.ko===actions[0].ko&&!l.ambiguous))issues.push('Wrong link '+item.id)
+  links++
+ }
+ expect([...new Set(issues)].slice(0,16)).toEqual([])
+ expect(links).toBeGreaterThanOrEqual(11000)
+})
+it('F04 leaves uncertain word links open instead of inventing a translation',()=>{
+ const unresolved=new Map<string,number>(),problems:string[]=[]
+ let total=0,open=0
+ for(const item of baseItems){
+  if(item.level<2)continue
+  const seen=new Set<string>()
+  for(const link of wordLinks(item)){
+   total++
+   const id=link.item.id+'|'+(link.ambiguous?'':link.item.ko)
+   if(seen.has(id)||link.item.level!==1||!link.item.ko)problems.push(item.id+' / '+id)
+   seen.add(id)
+   if(!link.ambiguous)continue
+   const term=link.token.toLowerCase()
+   unresolved.set(term,(unresolved.get(term)??0)+1)
+   open++
+  }
+ }
+ expect(problems.slice(0,8)).toEqual([])
+ expect(total).toBeGreaterThan(150000)
+ if(process.env.DAYLING_COVERAGE){
+  console.log('Word links',total-open,'resolved /',open,'open')
+  console.log([...unresolved].sort((a,b)=>b[1]-a[1]).slice(0,95).map(([word,n])=>word+' '+n).join(' · '))
+ }
+},30000)

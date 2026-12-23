@@ -1,5 +1,6 @@
 import type {Item} from '../domain/model'
 import {inSense} from '../domain/senses'
+import {registerIndex} from './bank'
 import source from './forms.txt?raw'
 import lessonVerbs from '../../content/verb-en.txt?raw'
 
@@ -36,7 +37,7 @@ const exact=new Map<string,Item>()
 const derived=new Map<string,Item[]>()
 function formKey(word:string){return word.toLowerCase().replaceAll('’',"'")}
 
-export function indexForms(bank:Item[]){
+function indexForms(bank:Item[]){
  exact.clear()
  derived.clear()
  for(const item of bank)if(item.level===1)exact.set(formKey(item.en),item)
@@ -62,6 +63,14 @@ export function indexForms(bank:Item[]){
    }
   }
  }
+}
+registerIndex(indexForms)
+
+// Related words may have been selected before this optional index was loaded.
+export function variantsOf(item:Item){
+ if(item.level!==1||item.id.startsWith('user-'))return item.variants
+ const entry=exact.get(formKey(item.en))
+ return item.variants??(entry?inSense(entry,item.ko).variants:undefined)
 }
 
 /** Include competing lemmas only for callers that can use sentence context. */

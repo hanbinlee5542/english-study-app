@@ -27,7 +27,7 @@ export function Grammar({query}:{query:string}){
   <GrammarNote entry={entry}/></details>)}</div>:<Empty icon={<Search/>} title="검색 결과가 없어요" note="다른 문법 이름이나 영어 표현으로 검색해 보세요."/>
 }
 
-export function GrammarLink({name,showName=false}:{name:string,showName?:boolean}){
+export function GrammarLink({name,showName=false,back='해설로 돌아가기'}:{name:string,showName?:boolean,back?:string}){
  const [open,setOpen]=useState(false)
  const entry=grammarIndex.get(name)
  if(!entry)return null
@@ -41,7 +41,7 @@ export function GrammarLink({name,showName=false}:{name:string,showName?:boolean
    {open&&<Dialog title={name} close={()=>setOpen(false)}>
      <div className="stack">
        <GrammarNote entry={entry}/>
-       <button type="button" className="secondary" onClick={()=>setOpen(false)}>해설로 돌아가기</button>
+       <button type="button" className="secondary" onClick={()=>setOpen(false)}>{back}</button>
      </div>
    </Dialog>}
  </>

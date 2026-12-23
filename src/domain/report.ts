@@ -1,4 +1,5 @@
-import { dateKey,shift,skillOf,skills,type Profile,type Item,pct } from './model'
+import { dateKey,shift,skillOf,skills,type Profile,type Item,type Attempt,pct } from './model'
+import {inSense} from './senses'
 import { dailyTime,first,type Progress,streak,summarize } from './progress'
 
 export const periods=['오늘','주간','월간','연간','전체']
@@ -13,6 +14,23 @@ export function periodBounds(start:number|Date,index:number,n=0){
   default:return new Date(0)
  }
 }
+// Scheduling is per skill. A report keeps the actual meaning of each missed question.
+function openErrors(progress:Progress,items:Map<string,Item>,from:number,to:number){
+ const grouped=new Map<string,{item:Item,skill:number,count:number,selected:Attempt}>()
+ for(const track of progress.wrong){
+  const base=items.get(track.item)
+  if(!base)continue
+  for(const attempt of track.errors){
+   if(attempt.time<from||attempt.time>to)continue
+   const item=inSense(base,attempt.sense)
+   const key=JSON.stringify([item.id,track.skill,item.ko])
+   const previous=grouped.get(key)
+   grouped.set(key,{item,skill:track.skill,count:(previous?.count??0)+1,selected:attempt})
+  }
+ }
+ return [...grouped.values()].sort((a,b)=>b.count-a.count||b.selected.time-a.selected.time)
+}
+
 export function statsFor(p:Profile,progress:Progress,items:Map<string,Item>,time:number,period:number){
  const from=+periodBounds(time,period)
  const previous=+periodBounds(time,period,-1)
@@ -20,8 +38,12 @@ export function statsFor(p:Profile,progress:Progress,items:Map<string,Item>,time
  const before=progress.all.filter(a=>a.time>=previous&&a.time<from)
  const summary=summarize(log),prev=summarize(before)
  const days=new Set(log.map(a=>dateKey(a.time)))
+ const lastDays=new Set(before.map(a=>dateKey(a.time)))
  const byDay=dailyTime(p.seconds)
- const sum=(min:number,max:number)=>Object.entries(byDay).filter(([key])=>dateKey(min)<=key&&key<dateKey(max)).reduce((n,[,s])=>n+s,0)
+ const sum=(min:number,max:number)=>{
+  const start=dateKey(min),end=dateKey(max)
+  return Object.entries(byDay).reduce((n,[key,s])=>start<=key&&key<end?n+s:n,0)
+ }
  const seconds=sum(from,+shift(time,1))
  const prevSeconds=sum(previous,from)
  const skillStats=skills.map((name,i)=>{
@@ -31,15 +53,21 @@ export function statsFor(p:Profile,progress:Progress,items:Map<string,Item>,time
  })
  const learned=[...new Set(log.filter(first).map(a=>a.item))]
  const mastered=learned.filter(id=>(p.meta[id]?.manual??progress.states.get(id)??0)>=4).length
- const weak=progress.wrong.filter(t=>t.errors.some(a=>a.time>=from)).sort((a,b)=>b.errors.length-a.errors.length)
- const weakGrammar=new Set(weak.map(t=>items.get(t.item)?.grammar).filter((g):g is string=>!!g))
+ const weak=openErrors(progress,items,from,time)
  const streaks=streak(progress.days,time)
- return {summary,prev,days,byDay,seconds,prevSeconds,skillStats,learned,mastered,
-  mastery:pct(mastered,learned.length),weak,weakGrammar,streaks}
+ return {summary,prev,days,lastDays,byDay,from,previous,seconds,prevSeconds,skillStats,learned,mastered,
+  mastery:pct(mastered,learned.length),weak,streaks}
 }
 export function monthDates(view:Date){
  const year=view.getFullYear(),month=view.getMonth()
  const first=new Date(year,month,1)
  return [...Array.from({length:(first.getDay()+6)%7},()=>null),
  ...Array.from({length:new Date(year,month+1,0).getDate()},(_,i)=>new Date(year,month,i+1))]
+}
+
+export function monthSelection(view:Date,today:Date,days:Set<string>){
+ if(view.getFullYear()===today.getFullYear()&&view.getMonth()===today.getMonth())return dateKey(today)
+ const dates=monthDates(view)
+ const latest=dates.reverse().find(date=>date&&days.has(dateKey(date)))
+ return dateKey(latest??new Date(view.getFullYear(),view.getMonth(),1))
 }

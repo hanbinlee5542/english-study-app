@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { ArrowRight,CalendarDays, Check, ChevronRight, Clock3, Flame, ListChecks, Pencil, Play, Sparkles, BookOpen, Quote, CircleCheck } from 'lucide-react'
 import { useApp } from '../app'
-import { type Task, dateKey, shift,levels,duration,grades, type Item } from '../domain/model'
+import { type Task, dateKey, shift,levels,duration,grades,gradeLabels, type Item } from '../domain/model'
 import {inSense} from '../domain/senses'
 import { plan,suggested,filterItems } from '../domain/plan'
 import { dailyTime,streak } from '../domain/progress'
@@ -43,12 +43,12 @@ export function Home(){
     prefs.assessed!==null?'진단 결과 '+grades[grade]+'에 맞춰 골랐어요.':
     level===1?'처음엔 기초 어휘부터 익혀요.':'새 표현으로 문장 감각을 길러요.'
  const completed=current?.queue.slice(0,current.cursor+Number(!!current.submitted)).filter(q=>!q.retry).length??0
- const title=current?.title??(level===1?['입문','기초','초급','중급','중상급','고급','심화'][grade]+' 단어 익히기':levels[level-1]+' 연습하기')
+ const title=current?.title??(level===1?gradeLabels[grade]+' 단어 익히기':levels[level-1]+' 연습하기')
  function choose(i:number){
    const choice=quick[i]
    const pool=filterItems(bank,{...prefs.config,level:choice.level,types:choice.types,topic:'',query:''}).filter(i=>!i.id.startsWith('user-'))
    const set=plan({pool,progress,types:choice.types,grade,meta:p.meta,ratio:prefs.config.review,size:10,scope:{grade:prefs.config.grade,topic:'',query:''}})
-   if(!set.rows.length){notify('선택한 어휘 수준의 문제가 없어요. 학습 > 세부 설정에서 조정해 주세요.');go('learn','settings');return}
+   if(!set.rows.length){notify('선택한 어휘 수준의 문제가 없어요. 학습 화면에서 어휘 수준을 조정해 주세요.');go('learn','settings');return}
    start(choice.title,set.rows)
  }
  function review(){

@@ -122,3 +122,12 @@ export function testQuestion(bank:Item[],grade:number,used:string[]){
  if(!selected)throw new Error('진단에 쓸 단어가 부족해요.')
  return question(selected,'choice',bank)
 }
+export const recommendedTypes=(level:number)=>[...new Set(suggested(level))]
+
+// A custom choice remains explicit when switching to an incompatible level.
+// Older profiles only stored the list, so keep any non-default selection.
+export function typesForLevel(config:Config,level:number){
+ const defaults=recommendedTypes(config.level)
+ const manual=config.manualTypes??(defaults.length!==config.types.length||!defaults.every((t,n)=>t===config.types[n]))
+ return {level,types:manual?config.types:recommendedTypes(level),manualTypes:manual}
+}

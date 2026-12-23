@@ -1,11 +1,11 @@
 import {useMemo,useState} from 'react'
 import {Check,ChevronDown,GraduationCap,Play,SlidersHorizontal, Sparkles, ChevronRight,Infinity as InfinityIcon} from 'lucide-react'
 import {useApp} from '../app'
-import {grades,levels,taskLabel,taskTypes,type Config,type Task,topics,initialConfig} from '../domain/model'
-import {filterItems,plan,suggested,useable} from '../domain/plan'
+import {grades,gradeLabels,levels,taskLabel,taskTypes,type Config,type Task,topics,initialConfig} from '../domain/model'
+import {exampleForSet} from '../domain/selection'
+import {filterItems,plan,recommendedTypes,typesForLevel,useable} from '../domain/plan'
 import {suggestChanges,type Suggestion} from '../domain/suggestions'
 import { Toggle } from './primitives'
-const examples=['coffee','a cup of coffee','I like coffee.','I drink coffee every morning.','I usually drink coffee before work.','I skipped coffee today because I was late.','I left home too late to make coffee, so I bought a cup on my way to work.','Although I usually make coffee at home, I stopped at a café this morning because I had run out of beans.']
 export function Learn(){
  const {profile:p,bank,progress,changePrefs,start,setOverlay,route,active,go}=useApp()
  const c=p.prefs.config
@@ -27,14 +27,13 @@ export function Learn(){
  const preview=useMemo(()=>plan({pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:c.grade??estimate,scope:c}),[pool,progress,p.meta,c,estimate])
  const count=preview.rows.length
  const desc=c.topic||c.query||levels[c.level-1]
- const setLevel=(level:number)=>{
-   const matches=bank.filter(i=>i.level===level)
-   const keep=c.types.filter(t=>matches.some(i=>useable(i,t)))
-   change({level,types:keep.length?keep:[...new Set(suggested(level))]})
- }
+ const example=useMemo(()=>exampleForSet(pool,preview.rows,c.grade??estimate,c.grade==null&&p.prefs.assessed==null&&!c.topic&&!c.query.trim()),[pool,preview.rows,c,estimate,p.prefs.assessed])
+ const supported=useMemo(()=>new Set(taskTypes.filter(t=>bank.some(i=>i.level===c.level&&useable(i,t)))),[bank,c.level])
+ const incompatible=c.types.filter(t=>!supported.has(t))
+ const setLevel=(level:number)=>change(typesForLevel(c,level))
  const toggle=(type:Task)=>{
   const types=c.types.includes(type)?c.types.filter(t=>t!==type):[...c.types,type]
-  if(types.length)change({types})
+  if(types.length)change({types,manualTypes:true})
  }
  const invalidSize=ownSize&&(!Number.isInteger(+sizeValue)||+sizeValue<1||+sizeValue>200)
  const suggestions=useMemo(()=>invalidSize?[]:suggestChanges(bank,c,count),[bank,c,count,invalidSize])
@@ -55,15 +54,28 @@ export function Learn(){
      <span className="level-no">Lv. {i+1}</span><strong>{label}</strong>
      <span className="indicator">{c.level===i+1&&<Check size={14} strokeWidth={3}/>}</span>
     </button>)}</div>
-    <div className="example"><span>예시</span><span lang="en">{examples[c.level-1]}</span></div>
+    <div className="paper level-sample">
+     <label>어휘 수준
+      <select value={c.grade??-1} onChange={e=>change({grade:+e.target.value<0?null:+e.target.value})}>
+       <option value={-1}>자동 추천 · {grades[estimate]} 기준</option>
+       {grades.map((g,i)=><option key={g} value={i}>{g} · {gradeLabels[i]}</option>)}
+      </select>
+     </label>
+     <div className="example">
+      {example?<><span>예시</span><span lang="en">{example.en}</span></>
+        :<small>{count?`조건에 맞는 표현 ${pool.length}개는 학습에서 확인해요.`:incompatible.length===c.types.length?'이 단계에 맞는 문제 유형을 선택하세요.':'일치하는 문제가 없어요. 주제나 어휘 수준을 조정해 보세요.'}</small>}
+     </div>
+    </div>
    </section>
    <section className="paper pad stack">
-    <div className="spread"><h2>문제 유형</h2><button className="text-action accent" onClick={()=>change({types:[...new Set(suggested(c.level))]})}><Sparkles size={15}/> 추천 구성</button></div>
+    <div className="spread"><h2>문제 유형</h2><button className="text-action accent" onClick={()=>change({types:recommendedTypes(c.level),manualTypes:false})}><Sparkles size={15}/> 추천 구성</button></div>
     <div className="chips">{taskTypes.map(t=>{
-      const enabled=bank.some(i=>i.level===c.level&&useable(i,t))
+      const enabled=supported.has(t)||c.types.includes(t)&&c.types.length>1
       return <button key={t} disabled={!enabled} aria-pressed={c.types.includes(t)} onClick={()=>toggle(t)}>{c.types.includes(t)&&<Check size={15}/>}{taskLabel(t)}</button>
     })}</div>
-    <p className="sub">이 단계에서 가능한 유형을 여러 개 선택할 수 있어요. 그림 묘사는 3~4단계에서 제공해요.</p>
+    {incompatible.length?<p className="sub unavailable-types" role="status">
+     {incompatible.map(taskLabel).join(', ')} 유형은 Lv. {c.level}에서 쓸 수 없어요. {count?'나머지 유형으로 연습할 수 있어요.':'다른 유형을 선택하거나 추천 구성을 눌러 주세요.'}
+    </p>:<p className="sub">여러 유형을 함께 연습할 수 있어요. 그림 묘사는 3~4단계에서 제공해요.</p>}
    </section>
    <section className="paper pad stack">
     <h2>학습 주제</h2>
@@ -82,15 +94,12 @@ export function Learn(){
     <hr/>
     <button className="spread expand" aria-expanded={open} onClick={()=>setOpen(!open)}><SlidersHorizontal size={18}/>세부 설정<ChevronDown size={18}/></button>
     {open&&<div className="stack">
-     <label>어휘 수준<select value={c.grade??-1} onChange={e=>change({grade:+e.target.value<0?null:+e.target.value})}>
-       <option value={-1}>자동 추천 ({grades[estimate]})</option>{grades.map((g,i)=><option key={g} value={i}>{g}</option>)}
-     </select></label>
      <label>복습 비율<select value={c.review} onChange={e=>change({review:+e.target.value})}><option value={-1}>자동 조절 (기본 40%)</option>{Array.from({length:11},(_,i)=><option value={i*10} key={i}>{i*10}%</option>)}</select></label>
      <Toggle label="엄격하게 채점" note="대소문자와 구두점까지 확인해요." checked={p.prefs.strict} onChange={strict=>changePrefs({strict})}/>
     </div>}
     <div className="preview stack tight" aria-live="polite">
       <strong>Lv. {c.level} · {levels[c.level-1]}{c.grade!==null&&' · '+grades[c.grade]}</strong>
-      {invalidSize?<p>1~200 사이의 정수를 입력하세요.</p>:!count?<p>일치하는 문제가 없어요.{suggestions.length===0&&' 주제나 어휘 수준을 조정해 보세요.'}</p>:<>
+      {invalidSize?<p>1~200 사이의 정수를 입력하세요.</p>:!count?<p>일치하는 문제가 없어요.{incompatible.length===c.types.length?' 문제 유형이나 단계를 조정해 보세요.':suggestions.length===0&&' 주제나 어휘 수준을 조정해 보세요.'}</p>:<>
        <p>새 표현 {preview.fresh}개 · 복습 {preview.reviews}개</p>
        {count<c.size&&<small>조건에 맞는 {count}문제만 출제해요.</small>}
        {preview.replaced!==0&&<small>{preview.replaced<0?'복습':'신규'} {Math.abs(preview.replaced)}개를 {preview.replaced<0?'새 표현':'복습'}으로 대체했어요.</small>}

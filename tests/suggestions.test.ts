@@ -1,6 +1,7 @@
 import {expect,it} from 'vitest'
 import {initialConfig,type Item,type Config} from '../src/domain/model'
-import {filterItems} from '../src/domain/plan'
+import {exampleForSet} from '../src/domain/selection'
+import {filterItems,typesForLevel} from '../src/domain/plan'
 import {suggestChanges} from '../src/domain/suggestions'
 
 function items(count:number, fields:Partial<Item>={}):Item[] {
@@ -38,4 +39,24 @@ it('L04 preserves a requested picture task and avoids unrelated level changes',(
  expect(suggestChanges(items(4),{...c,query:'unknown'},0)).toEqual([
   {label:'검색어 지우기',change:{query:''},count:4}
  ])
+})
+it('L03, L04 keeps custom types through level changes and follows recommended defaults automatically',()=>{
+ const auto=typesForLevel(initialConfig,8)
+ expect(auto.types).toEqual(['choice','blank','order','write'])
+ expect(typesForLevel({...initialConfig,...auto},1).types).toEqual(initialConfig.types)
+ expect(typesForLevel({...initialConfig,types:['spelling']},8)).toEqual({types:['spelling'],manualTypes:true,level:8})
+ expect(typesForLevel({...initialConfig,manualTypes:true},2).types).toEqual(initialConfig.types)
+})
+it('L03 preview stays within the pool, outside the queued answers and away from personal data',()=>{
+ const [target,variant,personal,near,far]=items(5)
+ target.alt=['I pack my luggage.']
+ variant.en='I pack my luggage.'
+ personal.id='user-private'
+ near.en='I check my bag.'
+ far.en='I inspect my luggage.'
+ far.grade=5
+ expect(exampleForSet([target],[{item:target}],2)).toBeUndefined()
+ expect(exampleForSet([target,variant,personal],[{item:target}],2)).toBeUndefined()
+ expect(exampleForSet([target,variant,personal,near,far],[{item:target}],5)).toBe(far)
+ expect(exampleForSet([target,variant,personal,near,far],[{item:target}],2)).toBe(near)
 })

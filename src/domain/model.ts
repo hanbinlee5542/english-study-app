@@ -2,6 +2,7 @@ import { z } from 'zod'
 
 export const levels=['단어','짧은 표현','초단문','기초 문장','확장 문장','복합 문장','장문','심화 장문']
 export const grades=['Pre-A1','A1','A2','B1','B2','C1','C2']
+export const gradeLabels=['입문','기초','초급','중급','중상급','고급','심화']
 export const kinds=['영어 → 한국어','한국어 → 영어','객관식','빈칸 채우기','단어 배열','직접 영작','받아쓰기','듣고 뜻 고르기','따라 말하기','영어로 말하기','그림 묘사']
 export const skills=['뜻 이해','철자','듣기','말하기','문장 활용']
 export const mastery=['미학습','취약','학습 중','익숙함','암기 완료','장기 기억']
@@ -20,7 +21,7 @@ const grade=z.int().min(0).max(6)
 const task=z.enum(taskTypes)
 const idList=z.array(key)
 const configSchema=z.object({
-  level, grade:grade.nullable(), types:z.array(task).min(1), topic:text, query:text,
+  level, grade:grade.nullable(), types:z.array(task).min(1), manualTypes:z.boolean().optional(), topic:text, query:text,
   size:z.int().min(0).max(200), review:z.int().min(-1).max(100)
 })
 export type Config=z.infer<typeof configSchema>

@@ -59,3 +59,31 @@ export function diverseFresh(buckets:Map<number,Item[]>,target:number,source:Map
  }
  return selected
 }
+// Keep the planning examples comparable across levels. A filtered preview
+// always comes from the active pool and never from the questions about to start.
+const stepExamples=[
+ 'coffee','a cup of coffee','I like coffee.','I drink coffee every morning.',
+ 'I usually drink coffee before work.','I skipped coffee today because I was late.',
+ 'I left home too late to make coffee, so I bought a cup on my way to work.',
+ 'Although I usually make coffee at home, I stopped at a café this morning because I had run out of beans.'
+]
+
+export function exampleForSet(pool:Item[],selected:{item:Item}[],target:number,compareLevels=false){
+ if(!selected.length||selected.length>=pool.length)return
+ const hidden=new Set<string>()
+ for(const {item} of selected){
+  hidden.add(item.id)
+  for(const answer of [item.en,...(item.alt??[])])hidden.add(answer.toLowerCase())
+ }
+ let best:Item|undefined
+ let score=Infinity
+ for(const item of pool){
+  if(item.id.startsWith('user-')||hidden.has(item.id)||hidden.has(item.en.toLowerCase()))continue
+  const reference=stepExamples[item.level-1]
+  if(compareLevels&&item.en===reference)return item
+  const distance=Math.abs(item.grade-target)
+  const rating=distance*10+(item.en===reference?0:item.en==='inevitable'?1:item.id.startsWith('base-')?2:3)
+  if(rating<score){best=item;score=rating}
+ }
+ return best
+}

@@ -4,7 +4,7 @@ import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
 import {relatedTo} from '../domain/relations'
 import {inSense} from '../domain/senses'
-import {tokensOf,wordLinks} from '../content/reading'
+import {tokensOf,wordLinks,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
 import {pictureData} from '../content/scenes'
@@ -13,6 +13,27 @@ import {adjust} from '../domain/session'
 import { Picture } from './Picture'
 import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
+
+function DictionaryLinks({links,inspect}:{links:WordLink[],inspect:(item:Item)=>void}){
+ const [selected,setSelected]=useState('')
+ const choices=links.find(l=>l.choices&&l.token===selected)?.choices
+ return <div><strong>{links.some(link=>link.item.level===2)?'문장 속 단어와 표현':'문장 속 단어'}</strong><div className="chips word-links">
+  {links.map(({item,token,choices})=>choices?
+   <button key={'?'+token} type="button" aria-expanded={token===selected} onClick={()=>setSelected(token===selected?'':token)}>
+    <span lang="en">{token}</span> · 뜻 {choices.length}개<ChevronDown size={14}/>
+   </button>:
+   <button key={item.id+'|'+item.ko} type="button" onClick={()=>inspect(item)}>
+    <span lang="en">{token.toLowerCase()!==item.en.toLowerCase()?token+' → ':''}{item.en}</span> · {item.ko}
+   </button>)}
+  </div>
+  {choices&&<div className="word-meanings">
+    <small><span lang="en">{selected}</span>에 맞는 뜻을 선택하세요.</small>
+    {choices.map(i=><button type="button" key={i.id+'|'+i.ko} onClick={()=>inspect(i)}>
+      <span lang="en">{i.en}</span><span>{i.ko}<small>{i.pos} · {i.context||i.topic}</small></span>
+    </button>)}
+  </div>}
+ </div>
+}
 
 export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?:boolean,onInspect?:(other:Item)=>void}){
  const [open,setOpen]=useState(expanded)
@@ -57,10 +78,7 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
    {variants&&<p><strong>활용형</strong>{variants}</p>}
    {chunked&&<div><strong>끊어 듣기</strong>{item.chunks?.map(([en,ko],i)=><div className="spread chunk" key={i}><span>{en}<small>{ko}</small></span><Listen phrase={en}/></div>)}</div>}
    {item.literal&&<p><strong>직역</strong>{item.literal}</p>}
-   {found.length>0&&<div><strong>문장 속 단어</strong><div className="chips word-links">{found.map(({item:i,token,ambiguous})=>
-    <button type="button" key={i.id+'|'+(ambiguous?'':i.ko)} onClick={()=>inspect(i)}>
-     <span lang="en">{token.toLowerCase()!==i.en.toLowerCase()?token+' → ':''}{i.en}</span> · {ambiguous?(i.senses?.length?'뜻 '+i.senses.length+'개':'뜻 보기'):i.ko}
-    </button>)}</div></div>}
+   {found.length>0&&<DictionaryLinks links={found} inspect={inspect}/>}
    {words.length>1&&<div><strong>단어별로 듣기</strong><div className="row word-listen">{[...new Set(words)].map(w=><span key={w}>{w}<Listen phrase={w} label={w+' 발음 듣기'}/></span>)}</div></div>}
    {!item.tip&&!item.example&&!item.related&&!links&&!chunked&&words.length===1&&<p>이 표현을 저장하고 나만의 예문과 메모를 추가해 보세요.</p>}
   </div>}

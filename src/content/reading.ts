@@ -1,5 +1,6 @@
 import type {Item} from '../domain/model'
-import {actionFor} from './anchors'
+import {inSense} from '../domain/senses'
+import {actionFor,expressionAt} from './anchors'
 import {formCandidates} from './forms'
 import cues from './reading-cues.txt?raw'
 
@@ -40,20 +41,37 @@ function byCue(candidates:Item[],words:string[],index:number){
  }
 }
 
-export type WordLink={item:Item,token:string,ambiguous:boolean}
+export type WordLink={item:Item,token:string,ambiguous:boolean,choices?:Item[]}
 export function wordLinks(item:Item):WordLink[]{
  if(item.level===1)return []
  const action=actionFor(item)
  const raw=tokensOf(item.en)
  const words=raw.map(w=>w.toLowerCase())
  const result=new Map<string,WordLink>()
- function add(word:Item,token:string,ambiguous=false){
-  const key=word.id+'|'+(ambiguous?'':word.ko)
-  if(!result.has(key))result.set(key,{item:word,token,ambiguous})
+ function add(word:Item,token:string,choices?:Item[]){
+  const key=choices?'?'+token.toLowerCase():word.id+'|'+word.ko
+  if(!result.has(key))result.set(key,{item:word,token,ambiguous:!!choices,choices})
  }
- for(const [index,word] of words.entries()){
+ for(let index=0;index<words.length;index++){
+  const word=words[index]
   if(!word)continue
   const token=raw[index]
+  const phrase=expressionAt(words,index)
+  const overlapsVerb=phrase&&action&&!action.skip&&index<=action.offset&&index+phrase.parts.length>action.offset
+  if(phrase&&!overlapsVerb){
+   if(phrase.entry.id!==item.id){
+    const entry=phrase.entry
+    const spelling=raw.slice(index,index+phrase.parts.length).join(' ')
+    if(entry.senses){
+     const choices=entry.senses.map(s=>inSense(entry,s.ko))
+     const context=[...words.slice(0,index),entry.en,...words.slice(index+phrase.parts.length)]
+     const selected=byCue(choices,context,index)
+     add(selected??choices[0],spelling,selected?undefined:choices)
+    }else add(entry,spelling)
+   }
+   index+=phrase.parts.length-1
+   continue
+  }
   if(action&&index>=action.offset&&index<action.offset+action.skip)continue
   const candidates=formCandidates(word)
   if(!candidates.length)continue
@@ -66,12 +84,7 @@ export function wordLinks(item:Item):WordLink[]{
   const selected=byCue(candidates,words,index)
   if(selected){add(selected,token);continue}
   // Ambiguous spellings stay explorable without presenting a guessed translation.
-  const lemmas=new Map<string,Item[]>()
-  for(const candidate of candidates){
-   if(!lemmas.has(candidate.id))lemmas.set(candidate.id,[])
-   lemmas.get(candidate.id)!.push(candidate)
-  }
-  for(const list of lemmas.values())add(list[0],token,list.length>1||lemmas.size>1)
+  add(candidates[0],token,candidates)
  }
  return [...result.values()]
 }

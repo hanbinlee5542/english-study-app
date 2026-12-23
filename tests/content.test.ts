@@ -242,13 +242,13 @@ it('P01 every sense carries an example and accepts only appropriate registered K
    }
    const choices=pickOptions(item,baseItems)
    if(!choices.includes(gloss.ko)||choices.length!==4)issues.push(item.en+' / options')
-   senses++
+   if(base.level===1)senses++
   }
  }
  expect(issues.slice(0,15)).toEqual([])
  expect(senses).toBeGreaterThanOrEqual(800)
  const stats=JSON.parse(readFileSync('public/data/lexicon.json','utf8'))
- expect(stats.contextual).toEqual({words:baseItems.filter(i=>i.senses).length,meanings:senses})
+ expect(stats.contextual).toEqual({words:baseItems.filter(i=>i.level===1&&i.senses).length,meanings:senses})
 })
 it('C04, C06 limits inflected forms to the right sense and part of speech',()=>{
  const lie=findWord('lie')!
@@ -281,7 +281,11 @@ it('C02, C06 every verb in the built-in patterns can be looked up in all five fo
 })
 it('F04 opens the correct lemma in recurring contexts without guessing an unresolved sense',()=>{
  const word=(en:string,raw:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'}).filter(w=>w.token===raw&&!w.ambiguous).map(w=>w.item.ko)
- for(const {lemma,gloss} of cueEntries)expect(formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss),lemma+' '+gloss).toBe(true)
+ for(const {lemma,gloss} of cueEntries){
+  const registered=lemma.includes(' ')?baseItems.find(i=>i.en===lemma)?.senses?.some(s=>s.ko===gloss):
+   formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss)
+  expect(registered,lemma+' '+gloss).toBe(true)
+ }
  expect(word('I had left my notebook at home.','left')).toEqual(['남기다'])
  expect(word('Turn left here.','left')).toEqual(['왼쪽의'])
  expect(word('We left for work.','left')).toEqual(['떠나다'])
@@ -294,6 +298,13 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  expect(word("Let's watch a movie.",'watch')).toEqual(['보다'])
  expect(word('The wound is healing.','wound')).toEqual(['상처'])
  expect(word('I wound the string around the stick.','wound')).toEqual(['감다'])
+ expect(word('I took care of the calls.','took care of')).toEqual(['맡아서 처리하다'])
+ expect(word('I take care of my little brother.','take care of')).toEqual(['돌보다'])
+ expect(word('I picked up the tickets.','picked up')).toEqual(['찾으러 가다'])
+ expect(word('I picked up my daughter.','picked up')).toEqual(['데리러 가다'])
+ expect(word('I picked up litter.','picked up')).toEqual(['줍다'])
+ expect(word('I booked a meeting room.','meeting')).toEqual(['회의'])
+ expect(word('Come as soon as you can.','as soon as')).toEqual(['~하자마자'])
  expect(word('We talked about the spring.','spring')).toEqual([])
 })
 it('F04, C02 links conjugated actions to an approved phrase and dictionary sense for every generated sentence',()=>{
@@ -315,15 +326,22 @@ it('F04, C02 links conjugated actions to an approved phrase and dictionary sense
  expect(links).toBeGreaterThanOrEqual(11000)
 })
 it('F04 leaves uncertain word links open instead of inventing a translation',()=>{
+ const missing=new Map<string,number>()
  const unresolved=new Map<string,number>(),problems:string[]=[]
  let total=0,open=0
  for(const item of baseItems){
   if(item.level<2)continue
   const seen=new Set<string>()
+  if(process.env.DAYLING_COVERAGE)for(const word of tokensOf(item.en)){
+   const key=word.toLowerCase()
+   if(!key||formCandidates(word).length)continue
+   missing.set(key,(missing.get(key)??0)+1)
+  }
   for(const link of wordLinks(item)){
    total++
-   const id=link.item.id+'|'+(link.ambiguous?'':link.item.ko)
-   if(seen.has(id)||link.item.level!==1||!link.item.ko)problems.push(item.id+' / '+id)
+   const id=link.ambiguous?'?'+link.token.toLowerCase():link.item.id+'|'+link.item.ko
+   if(link.ambiguous&&(link.choices?.length??0)<2)problems.push(item.id+' missing alternatives')
+   if(seen.has(id)||link.item.level>2||!link.item.ko||link.item.id===item.id)problems.push(item.id+' / '+id)
    seen.add(id)
    if(!link.ambiguous)continue
    const term=link.token.toLowerCase()
@@ -335,6 +353,7 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
  expect(total).toBeGreaterThan(150000)
  if(process.env.DAYLING_COVERAGE){
   console.log('Word links',total-open,'resolved /',open,'open')
+  console.log('Missing '+missing.size+' '+[...missing].sort((a,b)=>b[1]-a[1]).map(([word,n])=>word+'='+n).join(' '))
   console.log([...unresolved].sort((a,b)=>b[1]-a[1]).slice(0,95).map(([word,n])=>word+' '+n).join(' · '))
  }
 },30000)

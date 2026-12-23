@@ -1,0 +1,11 @@
+# @기본 표현|미국식 발음|첫 번째 뜻의 문맥
+# 등급|주제|뜻|문맥|예문|해석|팁
+@take care of|teɪk ˈkɛɹ əv|가족이나 반려동물
+2|직장|맡아서 처리하다/처리하다/맡아서 하다/해결하다/맡다|업무 분담|I'll take care of the calls this morning.|오늘 아침 전화 응대는 제가 맡을게요.|take care of 뒤에 할 일을 붙여 그 일을 책임진다고 말해요.
+@check out|tʃɛk ˈaʊt|호텔을 떠날 때
+2|취미|살펴보다/확인해 보다/구경하다/보러 가다|새로운 것에 관심을 보일 때|Let's check out that new bookstore.|저 새 서점에 한번 가 봐요.|가게나 전시처럼 관심이 가는 장소를 직접 보자고 할 때 써요.
+@get back|ɡɛt ˈbæk|원래 있던 장소로 이동
+3|쇼핑|되찾다/돌려받다/다시 받다|잃은 물건이나 지불한 돈|When can I get back the money I paid?|제가 낸 돈은 언제 돌려받을 수 있나요?|목적어가 짧으면 get my money back처럼 get과 back 사이에도 놓을 수 있어요.
+@pick up|pɪk ˈʌp|미리 주문한 물건
+2|여행|데리러 가다/데리러 오다/태우다|차에 사람을 태울 때|Can you pick up my sister at the station?|역에 제 여동생을 데리러 가 줄 수 있어요?|사람을 목적어로 두고 약속 장소를 at 뒤에 덧붙여요.
+2|일상|줍다/집어 들다/주워 들다|바닥에 떨어진 물건|Please pick up the trash on the floor.|바닥에 떨어진 쓰레기를 주워 주세요.|물건을 바닥에서 들어 올리는 동작이에요. 대명사는 pick it up처럼 가운데 두어요.

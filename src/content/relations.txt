@@ -114,7 +114,7 @@ especially particularly
 also too:역시
 here / there
 together / apart
-more:더_많은 / less
+more:더_많은 / less:더_적은
 many / few
 much / little:조금의
 all:모두 / none

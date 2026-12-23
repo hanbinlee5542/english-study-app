@@ -36,3 +36,123 @@ record|녹음하다|@ a voice/message/song;@ the meeting
 record|기록하다|@ your/my/the results
 record|기록|a/the/new/world @
 play|놀다|we/let's @ together
+# 대명사와 문장 연결
+that|그|@ goal/point/night/chance/morning/column/line/same/day/house/book/man/woman/car/place/time
+that|저것|@ is/isn't/was/helps/looks/sounds;is @ your/the;^ @ $
+that|~하는|@ leads/doesn't/added/brought/failed/rarely/came;street/detour/tradition/conclusion/knowledge/price/key @
+that|라는 것|out/shows/says/said/me/you/them/kids/us/remember/explained/known/realized/realize/mentioned/explain/assumption @;is/was/wasn't/but/certain/provided/spoke/ago/it/working/myself @ i/you/he/she/they/a/we/our/the/each/i'd/i'll/we'd/it/another/residents/someone
+about|막 ~하려는|am/is/are/was/were/i'm/he's/she's/we're @ to
+about|약|@ one/two/three/four/five/six/seven/eight/nine/ten/twenty/thirty/half
+about|관하여|most/knew/talked/worrying/me/wrote/clearly/like/discussion/it's/reading/article/questions/disagree/column/more/story/read/argument/people/meeting/notice/talking/directly/thought/book/instead/asks/less/than @;@ my/our/the/this/that/it/what/how
+can|캔|a/the/soda/empty @;@ of
+can|~해도 되다|^ @ i ask/use/try/sit/come/go/leave/return/exchange/change;@ we walk
+can|할 수 있다|i/you/it/he/she/they/we/who/where/panel/that @;@ i/we/you/they/she/he/it
+when|언제|@ does/do/did/will/can/should/was/is/are/would;remember/exactly/know @
+when|할 때|@ i/we/a/you/you're/he/she/it/the/my/i'm/they;even @
+before|하기 전에|@ i/we/you/they/he/she/it/everyone;@ the bell/sun/team/doctor
+before|전에|@ breakfast/lunch/dinner/class/bed/noon/school/changing/deciding/leaving/so;@ $;@ the next
+after|한 뒤에|@ i/we/you/they/he/she/it/we've
+after|후에|@ school/dinner/midnight/a/an/the/our/searching/breakfast/lunch/work
+since|한 이후로|@ i/we/she/he/they;ever @
+since|이후로|@ monday/last/this/yesterday/january/may
+since|이므로|^ @ the/my/it/you're;@ my suitcase
+until|할 때까지|@ i/we/they/you/he/she/it/you've;@ the meeting/bus;@ my schedule
+until|까지|@ tomorrow/next/late/noon/midnight;@ the morning
+so|~하도록|@ i/we/you/they can/could/won't/wouldn't;@ i'm not
+so|그래서|@ there/i'd/i've/it's/the/i/you'll/neither;@ we had
+so|그렇게|@ early/busy/far/many/much/late/tired;^ @ *;see you @
+as|로서|work/working/experience/began @;@ a/an
+as|~만큼|@ much/often/far;as much/often @;@ possible
+as|~처럼|@ usual;just @ we
+as|하면서|just @ i
+more|더 많은|@ time/times/days/people/water/food/chairs/money
+more|더|@ urgent/about/comfortable/often/to/than;the @ i
+most|대부분의|@ of;^ @ people
+most|가장|@ about/clearly/when/was;the @ $;me/miss/enjoy/appreciated @
+less|더 적은|@ space/time/sugar/water
+less|덜|@ demanding/than/hectic/about/expensive
+meeting|회의|a/the/our/my/your/this/next/kickoff/afternoon's @;@ room
+meet|만나다|@ people/him/her/them/me/us;we/i/you/they @
+people|사람들|@ *;@ $
+thanks|감사|@ for;^ @ $
+like|원하다|i'd/we'd/you'd/who'd/would @;would you @
+like|좋아하다|i/you/we/they/do @;@ to play
+like|처럼|looks/look/sounds/tastes/seems/it's @
+next|옆에|@ to
+next|다음에|@ $;do @
+next|다음의|@ week/time/round/step/few/issue/stop/day/year/month
+back|뒤쪽|@ seat/door/window;the @ of
+back|뒤로|go/walked/walk/come/went/get/got/called/be/this/it @;@ to/from/because/within/on
+still|여전히|i'm/i/we/you/they/he/she/can/could/is/are/was/were @;@ need/sends/feel/remember/waiting
+never|결코 안|i've/we've/they've/he's/she's/had/have/has @;@ been/considered
+never|결코 ~않다|might/it/order/i'll/will @;@ came/went/forget
+# 식당, 일과, 시점과 위치
+ask|요청하다|@ for;@ me/us/you/him/her/them to;@ to *;@ someone from
+ask|묻다|@ whether/why/who/what/how/when/where;@ me whether;@ the cashier/teacher/mayor
+ask|질문하다|@ a question;@ questions
+order|주문하다|i/we/they/to/still/just/left/who/you're/remember @;@ anything/online/lunch/breakfast/dinner
+order|주문|my/your/an @;the @ never
+order|순서|in @;in the correct/right @
+store|상점|the/a/another/nearby/grocery/department/local/book @
+store|저장하다|to/can @;@ data/files
+call|전화하다|i/you/client/to/please/we @;@ back/me/us/them
+call|통화|phone/video/a/the/your/my @
+call|부르다|@ it a;@ him by
+change|바꾸다|@ tables;@ my/your/the;to @
+change|변하다|sky/haven't/have/has/wasn't/had @;@ for the season;@ since/over
+change|거스름돈|keep the @;here's your @
+first|첫 번째의|@ time/page/draft/step/day/year/class/meeting/floor/flight/question
+first|먼저|@ $;i @ decided/saw/noticed;do @ if
+last|마지막의|@ time/part/available/one;our @ class
+last|마지막으로|we @;i @ saw/met
+last|지난|@ night/week/month/weekend/year/summer
+one|한 사람|no @;@ who
+one|하나|@ of;@ last;@ day
+one|것|the @ online;old/new @
+another|또 다른|@ team/color/store/branch/day/city/person/way
+another|또 하나의|@ ten/two/three/five/cup/glass
+another|또 하나|@ $
+near|근처에|@ my/the/our/her/his/this/a/an
+anyone|누구든지|if @;@ who's/who
+anyone|아무나|has/did/know/whether/at @
+help|돕다|@ me/us/them/him/her;to @;can/you @
+help|도움|without/your/my/our/some @
+all|모든|@ week/month/year/day/my/the/our/these
+all|모두|@ of;we/they @
+start|시작하다|to/we/i/they/you @;@ with
+start|시작|the @ of
+little|조금의|@ choice/time/water
+little|작은|@ boy/girl/dog/cat
+home|집|at/my/your/our/the @
+home|집으로|get/got/go/went/come/came/walked/way @
+public|공공의|@ library/transportation/transport/school/health/park/space/access/safety
+public|대중|the @;in @
+public|공적인|@ opinion
+show|보여주다|@ me/us/you/him/her/other;can/could you @;to @
+show|공연|the/a/tv @
+off|꺼져|were/are/is @ $
+right|올바른|@ way/answer/question/person/choice/time/size;you are @
+right|오른쪽의|turn/keep @;on the @;@ side/hand
+right|권리|the @ to;human @
+once|일단 하면|^ @ someone/you/i/we/they/he/she;know @ it's;@ we reached
+once|한 번|@ a week/month/year/day;at least @
+report|보고서|traffic/the/a/weekly/this/that @;@ on
+free|무료인|for @;@ admission/tickets
+free|시간이 있는|you're/who's @;@ this weekend
+open|열린|is/still/remain @;@ on sundays
+open|열다|to/can/you/please @;@ a/the/your/my
+phone|전화기|my/a/the/your/his/her/new @;@ number
+water|물|of/cold/hot/more/the/some/drinking @
+water|물을 주다|@ the/my/your flowers/plants/garden
+schedule|일정|my/your/the/sleep/work @;on @
+schedule|일정을 잡다|to @;@ an/a/the
+# 전체 표현을 한 단위로 보고 주변 문맥에 맞는 뜻을 연결해요.
+take care of|맡아서 처리하다|@ the calls/dishes/paperwork/bill/arrangements;@ it/this/that/everything
+take care of|돌보다|@ yourself/himself/herself/themselves/him/her/them;@ my/their/your/our/the family/little/sister/brother/dog/cat/children/kids/baby/parents
+check out|체크아웃하다|@ by/at/before;@ of the hotel
+check out|살펴보다|@ this/that/the/a/my/your/his/her/our/their
+get back|돌아오다|@ to/from/home;@ $
+get back|되찾다|@ the/my/your/our money
+pick up|찾으러 가다|@ the/my/your tickets/keys/parcel/order/student/package/mail
+pick up|데리러 가다|@ my/your/our/the sister/brother/kids/children/mom/dad/friend/daughter/son
+pick up|줍다|@ litter/trash/garbage;@ the litter/trash/garbage

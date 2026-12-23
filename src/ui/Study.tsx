@@ -136,7 +136,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
        {visible?<div className="center-row"><span lang="en">{item.en}</span>{!assessment&&<Listen phrase={item.en}/>}</div>:q.type==='blank'?<>
        <div lang="en">{words.map((w,i)=>q.gap===i?'______':w).join(' ')}</div><p>{item.ko}</p></>:<p>{item.ko}</p>}
       </div>}
-     {item.level===1&&(item.senses||item.context||q.cue)&&q.type!=='dictate'&&<div className="context-clue">
+     {item.level<=2&&(item.senses||item.context||q.cue)&&q.type!=='dictate'&&<div className="context-clue">
        <small>{[item.pos,item.context||item.topic,q.cue].filter(Boolean).join(' · ')}</small>
        {masked&&masked.includes('_____')&&<span lang="en">{masked}</span>}
        {visible&&item.example&&<span lang="en">{item.example}</span>}

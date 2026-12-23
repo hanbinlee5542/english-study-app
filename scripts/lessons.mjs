@@ -67,6 +67,23 @@ const key=s=>s.toLowerCase().replaceAll('’',"'").replace(/[^a-z0-9가-힣é]/g
 const reserve=new Set()
 const alternatives=new Set()
 const curated=[]
+const expressions=[]
+const matchPhrases=new Set()
+const meanings=new Map()
+let definition
+for(const row of await lines('content/phrase-senses.txt')){
+ if(row.startsWith('@')){
+   const [phrase,ipa,context]=row.slice(1).split('|')
+   assert(phrase&&ipa&&context&&!meanings.has(phrase),'Invalid phrase senses '+row)
+   definition=[ipa,context,[]]
+   meanings.set(phrase,definition)
+ }else{
+   const [grade,topic,ko,context,example,translation,tip,...extra]=row.split('|')
+   assert(definition&&!extra.length&&/^[0-6]$/.test(grade)&&subjects.includes(topic),'Invalid phrase sense '+row)
+   assert([ko,context,translation,tip].every(s=>/[가-힣]/.test(s))&&/^[A-Z].*[.!?]$/.test(example),'Incomplete phrase sense '+row)
+   definition[2].push([+grade,topic,ko,context,example,translation,tip])
+ }
+}
 const release='2026.12.2'
 const licenses={source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',release}
 for(const path of ['featured','sentences','long']){
@@ -83,6 +100,29 @@ for(const path of ['featured','sentences','long']){
   reserve.add(title)
  }
 }
+for(const row of await lines('content/expressions.txt')){
+ const [grade,topic,en,ko,example,translation,tip,forms='',...extra]=row.split('|')
+ const variants=forms?forms.split(';'):[]
+ const matches=[en,...variants].map(s=>s.toLowerCase().replaceAll('’',"'"))
+ assert(extra.length===0&&/^[0-6]$/.test(grade)&&subjects.includes(topic)&&en&&ko&&example&&translation&&tip,'Invalid expression '+row)
+ assert(!reserve.has(key(en))&&!alternatives.has(key(en)),'Duplicate expression '+en)
+ assert([ko,translation,tip].every(s=>/[가-힣]/.test(s))&&/^[A-Z]/.test(example)&&/[.!?]$/.test(example),'Check example '+en)
+ assert(matches.some(s=>example.toLowerCase().replaceAll('’',"'").includes(s)),'Example missing expression '+en)
+ for(const match of matches){
+  assert(!matchPhrases.has(match)&&/^[a-z'-]+(?: [a-z'-]+)+$/.test(match),'Check expression form '+match)
+  matchPhrases.add(match)
+ }
+ reserve.add(key(en))
+ curated.push({level:2,grade:+grade,topic})
+ const senses=meanings.get(en)
+ if(senses){
+  assert(senses[2].length,'No second sense '+en)
+  for(const [, , , ,sentence] of senses[2])assert(matches.some(s=>sentence.toLowerCase().includes(s)),'Check example '+sentence)
+  meanings.delete(en)
+ }
+ expressions.push([+grade,topic,en,ko,example,translation,tip,variants,...(senses?[senses]:[])])
+}
+assert(!meanings.size,'Missing expressions '+[...meanings.keys()])
 await groups('slots',([topic,kind,groups],[id,grade,en,ko,exception],file)=>{
  assert(!slots.has(id)&&/^[a-z0-9-]+$/.test(id)&&subjects.includes(topic)&&['noun','verb','place','adj','clause'].includes(kind),file+' '+id)
  assert(/^[0-6]$/.test(grade)&&en&&ko&&/[가-힣]/.test(ko),'Invalid slot '+id)
@@ -181,7 +221,7 @@ const summary={
  selected:totals(curated),patternPractice:totals(generated),unique:totals(overview),
  byTopic:Object.fromEntries(subjects.map(topic=>[topic,totals(overview.filter(item=>item.topic===topic))]))
 }
-const buffer=gzipSync(JSON.stringify([metadata,frames,rows]),{level:7})
+const buffer=gzipSync(JSON.stringify([metadata,frames,rows,expressions]),{level:7})
 await mkdir('public/data',{recursive:true})
 const report='public/data/lessons.json'
 const json=JSON.stringify(summary,null,2)+'\n'

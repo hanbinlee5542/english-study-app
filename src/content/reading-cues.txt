@@ -213,7 +213,7 @@ stock|재고|remaining @;@ level/levels
 stock|주식|@ market/price/prices;company's @
 stock|육수|chicken/beef/vegetable @
 sale|할인 판매|the @ had;the @ ends
-sale|판매|for @
+sale|판매|for @;@ fell/rose/were/increased/decreased
 fair|공정한|@ trade/chance
 fair|박람회|county/book/science @
 fair|적당한|@ price/rate
@@ -292,7 +292,7 @@ speech|말|fast/natural @
 article|기사|@ about;in my/the @;summarize/summarized/summarizes/summarizing the @
 symbol|상징|a @ of
 quarter|15분|@ past;@ to six/seven/eight/nine/ten
-quarter|분기|last/next/third/fourth @
+quarter|분기|last/next/third/fourth/consecutive @
 quarter|사분의 일|a/one @ of
 partner|동업자|business @
 apply|신청하다|@ for
@@ -398,7 +398,7 @@ across|건너서|in/is/are/live/lives @ the street/road
 across|가로질러|walk/walked/walking/ran/run/drive/drove @ the street/road/bridge
 short|부족한|@ on time/money;@ of time/money
 as|비록 이지만|compelling/strange/difficult @ the/it/this;much @ i wanted
-set aside|따로 떼어 놓다|@ an hour;@ some time/money;time i'd/we'd @
+set aside|따로 떼어 놓다|@ funds/money/time;@ an hour;@ some time/money;time i'd/we'd @
 set aside|잠시 제쳐 두다|@ this/the issue/question/plan
 nature|자연|@ trails/trail/park;closer to @;enjoy @
 nature|본성|in his/her/my @;human @;@ of the problem/work
@@ -421,7 +421,7 @@ globe|지구|across/around the @
 flat|아파트|@ in london;rent a @
 flat|평평한|@ surface/land/spot/area/ground
 flat|바람이 빠진|@ tire/tyre;the tire is @
-rise|오르다|prices/costs/temperatures/temperature @;prices usually @
+rise|오르다|revenue has @;prices/costs/temperatures/temperature @;prices usually @
 rise|뜨다|sun/moon @
 rise|증가|a sharp @;a @ in
 rose|장미|red/pink/white @;a/some @
@@ -657,7 +657,7 @@ seat|좌석|my/your @ is in;@ in row;window/aisle @;take a @
 seat|의석|@ on the council/board/committee;@ in parliament/congress
 delegate|대표|each/every @;two/three/some/several @;@ voted/abstained
 delegate|위임하다|@ routine tasks;@ responsibility/authority/tasks/work;to @ more
-control|통제권|@ over spending/policy/the;take/took/gain/lost/lose/has @ of/over;in @ of
+control|통제권|relinquish/relinquished @;@ over spending/policy/the;take/took/gain/lost/lose/has @ of/over;in @ of
 control|통제하다|@ his/her/my/your anger;to @ costs/spending/inflation
 court|법원|@ ruled/overturned/granted/denied/ordered/upheld/rejected/found/decided;supreme/district/criminal/federal/appeals @;@ hearing/order;in @;go to @
 court|코트|tennis/basketball/volleyball/badminton @
@@ -678,7 +678,7 @@ board|이사회|seat on the @;@ of directors/trustees;@ voted/approved/decided/m
 board|게시판|bulletin/notice/message @
 board|칠판|wrote/write on the @
 board|탑승하다|@ the train/plane/flight/bus/ship
-fund|기금|scholarship/relief/trust/emergency @;@ were allocated/raised;raise/raised @
+fund|기금|set aside @;scholarship/relief/trust/emergency @;@ were allocated/raised;raise/raised @
 fund|자금을 대다|@ the program/project/research;to @ a/the
 sentence|형벌|prison/life/shorter @;appeal the @;@ of * years
 sentence|형을 선고하다|judge/court will @;@ him/her/them to;was/were @ to
@@ -694,3 +694,29 @@ veto|거부권|mayor's/president's/governor's @;override the/a @;@ power
 veto|거부권을 행사하다|@ the bill/proposal/plan
 ruler|자|use a @;draw with a @;plastic/wooden @
 ruler|통치자|@ of the kingdom/country/empire;kingdom had a new @
+# 직장과 계약
+slow|느린|is/was/seems/too/very @;a @ bus/train/start;@ process
+slow|느려지다|traffic/growth @;has/have/had @;@ down
+face|얼굴|wash/washed/washing my/your/his/her @;on his/her/your/my @;@ and hands
+face|향하다|@ north/south/east/west;@ the park/sea/ocean/door/window/audience
+face|직면하다|@ insolvency/delays/competition/bankruptcy/difficulties;@ a difficult/tough/hard choice/decision;@ a problem/challenge
+firm|회사|law/accounting/consulting/our/this @;the @ faces/hires/hired/intends;small @;work for a @
+firm|단단한|@ mattress/surface/pillow
+firm|단호한|@ no/answer/decision;stand/stood @
+term|학기|new/school/fall/spring @;@ starts/ends
+term|용어|technical/medical/legal @;what does the @
+term|임기|second/first @ in office;mayor won a second @
+term|조건|renegotiate/negotiate/accept the/these @;agreed to the new @;@ of the contract;payment @
+party|파티|birthday/dinner/surprise/welcome @;coming to the @;go to a @
+party|당사자|both @ agreed/accepted/signed;each @ signed;either @ may/can;third @;@ to the agreement
+party|정당|political/opposition/ruling @;@ won/lost the election
+side|옆|east/north/west/south/other/left/right @ of;by my/his/her @
+side|편|both @ agreed/accepted/signed;on our/their @
+payroll|급여 명부|on the @
+payroll|급여 총액|monthly/annual @;@ rose/fell/increased
+payroll|급여 관리|@ processing;handle/handles/outsource @
+executive|경영진의|@ remuneration/pay/compensation
+executive|행정의|@ power/order/branch
+executive|경영진|chief/senior @ $;the @ met
+acquisition|인수|@ of a company/firm/business;@ of a small company/firm;mergers and @
+acquisition|습득|language/skill/vocabulary @

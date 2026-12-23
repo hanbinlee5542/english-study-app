@@ -343,7 +343,7 @@ it('C01–02 the coverage report counts trainable public expressions exactly onc
  expect(report.reviewed.sentences).toBe(approved.length)
  expect(report.reviewed.sources.flatMap((row:{items:string[]})=>row.items)).toEqual(approved.map(i=>i.id))
  expect(report.unique.sentences).toBe(report.selected.sentences+report.reviewed.sentences+report.patternPractice.sentences)
- const bands:[string,number,number[]][]=[['건강',0,[3]],['여행',0,[3,4]],['학교',0,[4]],['사회',0,[3]],['음식',0,[3,4]],['자연',0,[3,4]],['건강',1,[5]],['쇼핑',1,[5]],['자연',1,[5]],['음식',3,[3]],['취미',3,[3,4,5]],['건강',4,[3,4,5,6]],['감정',5,[3,4,5,6,7]],['사회',6,[3,4,5,6,7,8]]]
+ const bands:[string,number,number[]][]=[['건강',0,[3]],['여행',0,[3,4]],['학교',0,[4]],['사회',0,[3]],['음식',0,[3,4]],['자연',0,[3,4]],['건강',1,[5]],['쇼핑',1,[5]],['자연',1,[5]],['음식',3,[3]],['취미',3,[3,4,5]],['건강',4,[3,4,5,6]],['감정',5,[3,4,5,6,7]],['직장',5,[4,5]],['사회',6,[3,4,5,6,7,8]],['직장',6,[3]]]
  for(const [topic,grade,levels] of bands){
   for(const level of levels){
    const rows=filterItems(pool,{...initialConfig,topic,level,grade,types:['write']})
@@ -484,6 +484,12 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
    formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss)
   expect(registered,lemma+' '+gloss).toBe(true)
  }
+ expect(word('Sales fell short of our projections.','fell short of')).toEqual(['~에 미치지 못하다'])
+ expect(word('We outsource payroll processing.','payroll')).toEqual(['급여 관리'])
+ expect(word('The company is facing insolvency.','facing')).toEqual(['직면하다'])
+ expect(word('Can we renegotiate the terms?','terms')).toEqual(['조건'])
+ expect(word('Staff attrition has slowed.','slowed')).toEqual(['느려지다'])
+ expect(word('Both sides accepted arbitration.','sides')).toEqual(['편'])
  expect(word('The chair opened the meeting.','chair')).toEqual(['의장'])
  expect(word('Will you chair the discussion?','chair')).toEqual(['주재하다'])
  expect(word('We need a table and two chairs.','chairs')).toEqual(['의자'])

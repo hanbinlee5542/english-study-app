@@ -83,7 +83,7 @@ public:공공의 / private
 open:열린 / closed
 available / unavailable
 busy / free:시간이_있는
-fast:빠른 quick / slow
+fast:빠른 quick / slow:느린
 early:이른 / late:늦은
 new / old:오래된
 modern:현대의 / traditional

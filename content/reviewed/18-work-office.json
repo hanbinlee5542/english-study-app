@@ -1,0 +1,291 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "work-approval",
+      "topic": "직장",
+      "level": 4,
+      "grade": 5,
+      "en": "Is attendance mandatory for all staff?",
+      "ko": "모든 직원이 의무적으로 참석해야 하나요?",
+      "grammar": "의문문",
+      "tip": "attendance를 주어로 두고 mandatory로 의무 여부를 물어요. 누구에게 해당하는지는 for로 연결해요.",
+      "alt": [
+        "Do all staff members have to attend?",
+        "Is attendance required for all staff?"
+      ]
+    },
+    {
+      "id": "work-payment",
+      "topic": "직장",
+      "level": 4,
+      "grade": 5,
+      "en": "Who authorized this particular payment?",
+      "ko": "이 건의 대금 지급은 누가 승인했나요?",
+      "grammar": "의문문",
+      "tip": "who가 승인한 사람을 묻는 주어예요. 주어를 물을 때는 과거형 동사를 그대로 써요.",
+      "alt": [
+        "Who approved this payment?",
+        "Who authorized this payment?"
+      ]
+    },
+    {
+      "id": "work-subsidiary",
+      "topic": "직장",
+      "level": 4,
+      "grade": 5,
+      "en": "Our subsidiary finally turned a profit.",
+      "ko": "우리 자회사가 마침내 흑자를 냈어요.",
+      "grammar": "과거 시제",
+      "tip": "turn a profit은 이익을 내기 시작하거나 흑자를 기록한다는 표현이에요. finally는 동사 바로 앞에 놓았어요.",
+      "alt": [
+        "Our subsidiary finally made a profit."
+      ]
+    },
+    {
+      "id": "work-bonus",
+      "topic": "직장",
+      "level": 4,
+      "grade": 5,
+      "en": "Am I eligible for a bonus?",
+      "ko": "저도 상여금을 받을 자격이 있나요?",
+      "grammar": "형용사",
+      "tip": "eligible 뒤에 for와 받을 수 있는 혜택을 붙여요. 혜택을 받을 자격과 지급 확정은 구분해요.",
+      "alt": [
+        "Do I qualify for a bonus?",
+        "Am I eligible to receive a bonus?"
+      ]
+    },
+    {
+      "id": "work-forecast",
+      "topic": "직장",
+      "level": 4,
+      "grade": 5,
+      "en": "Sales fell short of our projections.",
+      "ko": "매출이 우리 예상치에 못 미쳤어요.",
+      "grammar": "과거 시제",
+      "tip": "fall short of 뒤에 미치지 못한 기준을 놓아요. projections는 수치로 내다본 예상치를 가리켜요.",
+      "alt": [
+        "Sales were below our projections.",
+        "Sales fell short of our forecasts."
+      ]
+    },
+    {
+      "id": "work-feasibility",
+      "topic": "직장",
+      "level": 4,
+      "grade": 5,
+      "en": "We questioned the feasibility of expanding overseas.",
+      "ko": "우리는 해외 진출이 가능한지 의문을 제기했어요.",
+      "grammar": "동명사",
+      "tip": "feasibility of 다음에는 실행할 일을 명사처럼 써요. expanding overseas는 해외로 사업을 넓히는 일이에요.",
+      "alt": [
+        "We questioned whether expanding overseas was feasible.",
+        "We questioned the feasibility of overseas expansion."
+      ]
+    },
+    {
+      "id": "work-reviewer",
+      "topic": "직장",
+      "level": 4,
+      "grade": 5,
+      "en": "Who will oversee the annual audit?",
+      "ko": "연례 감사는 누가 감독할 예정인가요?",
+      "grammar": "미래 표현",
+      "tip": "oversee는 어떤 일이 제대로 진행되는지 감독할 때 써요. will 뒤에는 동사원형을 놓아요.",
+      "alt": [
+        "Who is going to oversee the annual audit?",
+        "Who will supervise the annual audit?"
+      ]
+    },
+    {
+      "id": "work-delays",
+      "topic": "직장",
+      "level": 4,
+      "grade": 5,
+      "en": "We anticipate further delays in delivery.",
+      "ko": "배송이 더 지연될 것으로 예상해요.",
+      "grammar": "현재 시제",
+      "tip": "anticipate 다음에 예상하는 일을 명사로 넣었어요. further는 지연이 추가로 생길 수 있음을 나타내요.",
+      "alt": [
+        "We expect further delays in delivery.",
+        "We anticipate additional delivery delays."
+      ]
+    },
+    {
+      "id": "work-merge",
+      "topic": "직장",
+      "level": 4,
+      "grade": 5,
+      "en": "The proposed merger requires shareholder approval.",
+      "ko": "제안된 합병에는 주주 승인이 필요해요.",
+      "grammar": "주어와 동사",
+      "tip": "주어의 중심은 단수인 merger라서 requires를 써요. shareholder가 어떤 승인이 필요한지 설명해요.",
+      "alt": [
+        "Shareholders must approve the proposed merger.",
+        "The proposed merger needs shareholder approval."
+      ]
+    },
+    {
+      "id": "work-process",
+      "topic": "직장",
+      "level": 4,
+      "grade": 5,
+      "en": "How can we streamline the approval process?",
+      "ko": "승인 절차를 어떻게 간소화할 수 있을까요?",
+      "grammar": "의문문",
+      "tip": "how로 방법을 물어요. streamline에는 불필요한 단계를 줄여 더 효율적으로 만든다는 뜻이 있어요.",
+      "alt": [
+        "How can we simplify the approval process?"
+      ]
+    },
+    {
+      "id": "work-funds",
+      "topic": "직장",
+      "level": 5,
+      "grade": 5,
+      "en": "We've set aside funds for unexpected expenses.",
+      "ko": "예상 밖의 지출에 대비해 자금을 따로 마련해 뒀어요.",
+      "grammar": "현재완료",
+      "tip": "set aside의 과거분사도 set aside예요. 미리 준비한 자금이 지금도 남아 있다는 뜻이에요.",
+      "alt": [
+        "We have put aside funds for unexpected expenses.",
+        "We've set money aside for unexpected expenses."
+      ]
+    },
+    {
+      "id": "work-backup",
+      "topic": "직장",
+      "level": 5,
+      "grade": 5,
+      "en": "Do we have a contingency plan for delays?",
+      "ko": "지연에 대비한 비상 계획이 있나요?",
+      "grammar": "의문문",
+      "tip": "contingency plan은 예상과 다르게 일이 흘러갈 때 쓸 대책이에요. 대비하는 상황은 for 뒤에 놓아요.",
+      "alt": [
+        "Have we got a contingency plan for delays?",
+        "Do we have a backup plan in case of delays?"
+      ]
+    },
+    {
+      "id": "work-duty",
+      "topic": "직장",
+      "level": 5,
+      "grade": 5,
+      "en": "Suppliers must comply with our safety guidelines.",
+      "ko": "공급업체는 우리 안전 지침을 준수해야 해요.",
+      "grammar": "조동사",
+      "tip": "must로 의무를 표현해요. comply 뒤에는 with를 써서 준수할 규정이나 지침을 연결해요.",
+      "alt": [
+        "Our suppliers must follow our safety guidelines.",
+        "Suppliers have to comply with our safety guidelines."
+      ]
+    },
+    {
+      "id": "work-notice",
+      "topic": "직장",
+      "level": 5,
+      "grade": 5,
+      "en": "Please notify all applicants of the revised deadline.",
+      "ko": "변경된 마감일을 모든 지원자에게 알려 주세요.",
+      "grammar": "요청 표현",
+      "tip": "notify 다음에 통보를 받을 사람을 먼저 놓고 of 다음에 알릴 내용을 말해요.",
+      "alt": [
+        "Please inform all applicants of the revised deadline.",
+        "Please let all applicants know about the revised deadline."
+      ]
+    },
+    {
+      "id": "work-cash",
+      "topic": "직장",
+      "level": 5,
+      "grade": 5,
+      "en": "The new policy places a substantial burden on small firms.",
+      "ko": "새 정책은 소규모 업체에 상당한 부담을 줘요.",
+      "grammar": "동사구",
+      "tip": "place a burden on 다음에 부담을 지는 사람이나 단체를 둬요. substantial은 부담의 크기가 상당함을 나타내요.",
+      "alt": [
+        "The new policy puts a substantial burden on small firms.",
+        "The new policy places a significant burden on small businesses."
+      ]
+    },
+    {
+      "id": "work-contract",
+      "topic": "직장",
+      "level": 5,
+      "grade": 5,
+      "en": "Either party may terminate the agreement in writing.",
+      "ko": "어느 쪽이든 서면으로 계약을 해지할 수 있어요.",
+      "grammar": "가능성과 허락",
+      "tip": "either 뒤에는 단수 명사 party를 써요. 여기서 may는 계약이 허용하는 행동을 나타내요.",
+      "alt": [
+        "Either party can terminate the agreement in writing.",
+        "Either party may end the agreement in writing."
+      ]
+    },
+    {
+      "id": "work-pending",
+      "topic": "직장",
+      "level": 5,
+      "grade": 5,
+      "en": "The offer remains open pending final approval.",
+      "ko": "최종 승인이 날 때까지 제안은 유효해요.",
+      "grammar": "전치사",
+      "tip": "pending 다음에는 결정을 기다리는 대상을 써요. remains open은 제안이 계속 유효하다는 뜻이에요.",
+      "alt": [
+        "The offer will remain open until final approval.",
+        "The offer is still open pending final approval."
+      ]
+    },
+    {
+      "id": "work-labor",
+      "topic": "직장",
+      "level": 5,
+      "grade": 5,
+      "en": "The company plans to expand its workforce by ten percent.",
+      "ko": "회사는 직원 수를 10퍼센트 늘릴 계획이에요.",
+      "grammar": "전치사",
+      "tip": "증가 폭은 by로 나타내요. to를 쓰면 늘어난 뒤의 최종 수치가 와요.",
+      "alt": [
+        "The company plans to increase its workforce by ten percent.",
+        "The firm intends to expand its workforce by ten percent."
+      ]
+    },
+    {
+      "id": "work-growth",
+      "topic": "직장",
+      "level": 5,
+      "grade": 5,
+      "en": "Revenue has risen for three consecutive quarters.",
+      "ko": "매출이 세 분기 연속으로 늘었어요.",
+      "grammar": "현재완료",
+      "tip": "rise의 과거분사는 risen이에요. consecutive는 중간에 한 번도 끊기지 않았다는 뜻이에요.",
+      "alt": [
+        "Revenue has increased for three consecutive quarters.",
+        "Revenue has grown for three quarters in a row."
+      ]
+    },
+    {
+      "id": "work-inspect",
+      "topic": "직장",
+      "level": 5,
+      "grade": 5,
+      "en": "The audit revealed a discrepancy between the two reports.",
+      "ko": "감사 결과 두 보고서가 서로 일치하지 않는 부분이 드러났어요.",
+      "grammar": "전치사",
+      "tip": "a discrepancy between A and B는 서로 같아야 할 두 내용이 어긋나는 부분을 말해요.",
+      "alt": [
+        "The audit uncovered a discrepancy between the two reports.",
+        "The audit found a discrepancy between the two reports."
+      ]
+    }
+  ]
+}

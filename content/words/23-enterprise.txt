@@ -1,0 +1,63 @@
+# 일터와 채용, 직무, 일정
+@2 직장 명사
+nameplate 명패;photocopier 복사기;barber 이발사
+@3 직장 명사
+founder 설립자;repairman 수리 기사;welder 용접공;locksmith 자물쇠 수리공;trainer 교육 담당자;maid 가사 도우미;recruiter 채용 담당자;trainee 연수생;workday 근무일
+lunchroom 구내식당;storeroom 창고;setup 준비/설치;booking 예약;typist 타자원;memo 메모;canteen 구내식당;freelancer 자유 계약자
+@3 직장 동사
+intend 의도하다/작정하다/할 생각이다;manufacture 제조하다
+@3 직장 형용사
+hourly 시간당의/매시간의;required 필수의;organized 정리를 잘하는;skilled 숙련된
+@4 직장 명사
+dispatcher 배차 담당자;contractor 계약업자;subcontractor 하청업체;consultancy 컨설팅 회사;economist 경제학자;strategist 전략가;chemist 화학자;surveyor 측량사;superintendent 관리 책임자;observer 관찰자/참관인
+accountancy 회계 업무;apprentice 견습생;artisan 장인;craftsman 숙련공;beekeeper 양봉업자;brewer 양조업자;gardener 정원사;fisherman 어부;miner 광부;rancher 목장주
+bricklayer 벽돌공;housekeeper 가사 관리인;undertaker 장의사;choreographer 안무가;illustrator 삽화가;proofreader 교정자;columnist 칼럼니스트;novelist 소설가;biographer 전기 작가;archivist 기록 관리사
+laborer 육체노동자;foreman 현장 반장;porter 짐 운반원;butcher 정육점 주인;nutritionist 영양사;janitor 건물 관리인;bartender 바텐더;nanny 아이 돌보미;lifeguard 인명 구조원;bodyguard 경호원
+optician 안경사;vocation 천직/소명;interviewer 면접관;interviewee 면접 대상자;apprenticeship 도제 훈련/견습 기간;referral 추천/소개;supervision 감독;mentor 조언자/멘토;guidance 지도;certification 자격 인증
+punctuality 시간 엄수;childcare 보육;sponsorship 후원;machinery 기계류;preparation 준비;acknowledgment 수신 확인/인정;expansion 확장/확대;factor 요인/요소;gain 이득;advertiser 광고주
+commerce 상업;minimum 최솟값;maximum 최댓값
+@4 직장 동사
+simplify 단순화하다/간소화하다;rearrange 재배치하다;reopen 다시 열다;await 기다리다;accomplish 완수하다;commit 전념하다;specialize 전문으로 하다;cease 중단하다
+@4 직장 형용사
+organizational 조직의;managerial 경영의/관리자의;latter 후자의;subsequent 그다음의;interim 임시의;punctual 시간을 잘 지키는;unqualified 자격이 없는;unpaid 무급의;upcoming 다가오는;ongoing 진행 중인
+adequate 충분한;worthwhile 가치가 있는;achievable 달성할 수 있는;limited 제한된;indispensable 없어서는 안 될;realistic 현실적인;crucial 중대한;steady 꾸준한;rapid 급속한;considerable 상당한
+outstanding 뛰어난
+@4 직장 부사
+annually 매년;quarterly 분기마다;previously 이전에;constantly 끊임없이;approximately 대략;typically 일반적으로;repeatedly 반복해서;properly 제대로;equally 동등하게;confidentially 비밀리에
+promptly 신속히;proportionally 비례하여;briefly 짧게
+# 급여, 고용, 회계와 경제
+@3 직장 명사
+paycheck 급여/급여 수표;payday 급여일;spending 지출;workweek 주당 근무 시간/일주일의 근무일;businesswoman 여성 기업인/여성 사업가;handbook 안내서;payslip 급여 명세서;timesheet 근무 시간 기록표;workstation 개인 작업대;daycare 어린이집/주간 돌봄
+workbench 작업대;earnings 수입;bookkeeper 장부 담당자;entry 입장;checkbook 수표책;deduction 공제;lifestyle 생활 방식
+@4 직장 명사
+lender 대출 기관/돈을 빌려주는 사람;borrower 대출받는 사람/차용인;debtor 채무자;creditor 채권자;policyholder 보험 계약자;layoff 정리 해고;payoff 성과/보람;stake 지분;stockholder 주주;headcount 인원수
+overwork 과로;timekeeping 근무 시간 관리;networking 인맥 형성;mentoring 멘토링/지도;standby 대기 상태;shipper 화주/발송인;leasing 임대;marketplace 시장;bankruptcy 파산;downturn 경기 침체
+upturn 경기 회복;recession 경기 침체;renter 세입자;estate 부동산;proprietor 소유주;negotiator 협상가;marketer 마케팅 담당자;copyright 저작권;tourism 관광 산업;urgency 긴급성
+opening 개점;category 범주;evaluation 평가;coverage 보장 범위
+@4 직장 동사
+emerge 나타나다;regain 되찾다;discontinue 중단하다;accumulate 축적하다;deduct 공제하다;insure 보험에 들다
+@4 직장 형용사
+bankrupt 파산한;jobless 무직인;taxable 과세 대상인;monetary 통화의/금전적인;discounted 할인된;promotional 판촉용의;wasteful 낭비가 심한;renewable 재생 가능한;reduced 줄어든
+@5 직장 명사
+severance 퇴직 보상금/해고 수당;termination 계약 종료/해지;clause 조항;addendum 추가 조항/부록;alignment 조율/일치;takeover 기업 인수;buyout 지분 매수/인수;momentum 추진력/탄력;venture 모험적 사업/벤처 사업;entrepreneurship 기업가 정신
+monopoly 독점;royalty 저작권 사용료/로열티;repayment 상환;prepayment 선납금;liquidity 유동성;bond 채권;collateral 담보;brokerage 중개업;deflation 물가 하락;financing 자금 조달
+volatility 변동성;stagnation 침체;slowdown 둔화;downfall 몰락;competency 역량;franchisee 가맹점주;conglomerate 복합 기업;synergy 상승 효과;liaison 연락 담당자;outsourcing 외부 위탁
+suspension 정직/중단;incompetence 무능;favoritism 편애;morale 사기;trustee 수탁자;historian 역사학자;downsizing 감원/규모 축소;grievance 고충/불만;hazard 위험 요소
+practitioner 실무자;workmanship 솜씨/마감 품질;beneficiary 수혜자;consolidation 통합;aspiration 포부;outlay 지출액;abundance 풍부함;treasury 재무부/국고;multinational 다국적 기업;accrual 발생액/누적
+@5 직장 동사
+reallocate 재배분하다;restructure 구조를 개편하다;sustain 유지하다;yield 산출하다;fluctuate 오르내리다;rebound 반등하다;offset 상쇄하다;commence 시작하다;diversify 다각화하다;foresee 예견하다
+accrue 쌓이다/발생하다;refinance 대출을 갈아타다;accommodate 수용하다;exempt 면제하다;opt 선택하다;diminish 감소하다;prosper 번영하다;thrive 번창하다;capitalize 자본화하다;innovate 혁신하다
+steer 이끌다;exploit 활용하다
+@5 직장 형용사
+understaffed 인력이 부족한;gross 공제 전의/총액의;net 공제 후의/순액의;unprofitable 수익이 나지 않는;lucrative 수익성이 높은;viable 실행 가능한;accountable 책임이 있는;provisional 잠정적인;foreseeable 예측할 수 있는;integral 핵심적인;contractual 계약상의
+respective 각각의;short-term 단기적인;inconsistent 일관성 없는;sustainable 지속 가능한;measurable 측정 가능한;negotiable 협상 가능한;existing 기존의;favorable 유리한;unauthorized 허가받지 않은;compliant 규정을 준수하는
+unforeseen 예상하지 못한;prosperous 번영하는;rational 합리적인;deliberate 의도적인;prudent 신중한;adept 능숙한
+@6 직장 명사
+arbitrage 차익 거래;oligopoly 과점;acumen 통찰력/수완;amortization 분할 상환;turnaround 실적 회복/전환;stewardship 관리 책임;repercussion 여파;crunch 위기/압박/부족 사태;insider 내부자;rigor 엄격함
+divestiture 자산 처분;macroeconomics 거시 경제학;microeconomics 미시 경제학;irregularity 부정 행위;embezzlement 횡령;misappropriation 부정 사용/유용;speculation 투기;stalemate 교착 상태;monetization 수익화
+@6 직장 동사
+overstate 과장하다;understate 축소해서 말하다;divest 처분하다;flourish 번창하다;circumvent 우회하다;disburse 지출하다;reap 거두다;foreclose 담보권을 행사하다;overhaul 전면 개편하다;downsize 규모를 줄이다
+retrench 지출을 줄이다
+@6 직장 형용사
+stringent 엄격한;insolvent 지급 능력이 없는;negligible 무시할 만한;precarious 불안정한;meritocratic 능력주의의;untenable 유지하기 어려운;imperative 반드시 필요한;fledgling 신생의;imminent 임박한;protracted 장기화된
+sporadic 산발적인

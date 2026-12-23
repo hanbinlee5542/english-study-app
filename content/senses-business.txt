@@ -1,0 +1,21 @@
+# 업무, 계약, 협상
+slow|0|일상|형용사|느린/더딘|다른 것에 비해 속도가 낮을 때|This bus is slow.|이 버스는 느려요.
+slow|3|여행/직장|동사|느려지다/늦추다/둔화되다/속도를 줄이다|이동하거나 변화하는 속도가 줄어들 때|Traffic slows near the school.|학교 근처에서는 차들이 속도를 줄여요.
+face|0|건강|명사|얼굴/낯|눈과 코와 입이 있는 곳|Wash your face and hands.|얼굴과 손을 씻으세요.
+face|2|일상/여행|동사|향하다/마주 보다/바라보다|창문이 어느 방향으로 나 있는지 말할 때|Our windows face the park.|우리 집 창문은 공원 쪽으로 나 있어요.
+face|3|일상/직장|동사|직면하다/마주하다/맞닥뜨리다|어려운 상황이나 문제를 겪을 때|We face a difficult choice.|우리는 어려운 선택을 앞두고 있어요.
+firm|4|직장|명사|회사/업체|전문 서비스를 제공하는 조직|She works for a law firm.|그녀는 법률 회사에서 일해요.
+firm|4|일상|형용사|단단한/딱딱한|쉽게 눌리지 않는 물체의 감촉|I prefer a firm mattress.|저는 단단한 매트리스가 좋아요.
+firm|4|감정/직장|형용사|단호한/확고한|결정을 쉽게 바꾸지 않는 태도|Her answer was a firm no.|그녀의 대답은 단호한 거절이었어요.
+side|2|일상|명사|옆/측면/쪽|건물의 방향을 말할 때|There's a balcony on the east side of the building.|건물 동쪽에 발코니가 있어요.
+side|3|직장/사회|명사|편/측/입장|협상이나 논쟁에 참여하는 사람들|Both sides agreed to meet again.|양측 모두 다시 만나기로 했어요.
+term|4|직장|명사|조건/조항/계약 조건|계약을 맺을 때 서로 합의한 내용|We agreed to the new terms.|우리는 새 조건에 동의했어요.
+party|4|직장/사회|명사|당사자/관계자|합의를 맺거나 분쟁에 관여한 개인이나 단체|Each party signed the agreement.|양측이 각각 합의서에 서명했어요.
+executive|4|직장|명사|경영진/임원|주요 의사 결정을 맡은 사람|The executives met in private.|임원들은 비공개로 만났어요.
+executive|4|직장|형용사|경영진의/임원용의/임원의|기업의 고위 간부와 관련된 대상|The board reviewed executive pay.|이사회가 경영진 보수를 검토했어요.
+executive|5|사회|형용사|행정의/행정부의|정부에서 법을 집행하는 부문|The class discussed executive power.|수업 시간에 행정권에 관해 토론했어요.
+acquisition|5|학교|명사|습득/터득|연습과 경험을 통해 능력을 갖추는 과정|We studied language acquisition.|우리는 언어 습득에 관해 공부했어요.
+acquisition|5|직장|명사|인수/취득/매입|다른 기업이나 자산을 사들일 때|The board approved the acquisition of a small firm.|이사회가 작은 회사의 인수를 승인했어요.
+payroll|5|직장|명사|급여 명부/급여 대장|급여를 받는 직원들의 이름이 있는 목록|We have twenty people on the payroll.|우리 회사에서 급여를 받는 사람은 스무 명이에요.
+payroll|5|직장|명사|급여 관리/급여 처리|직원에게 줄 임금을 계산하고 지급하는 일|Who handles payroll here?|여기서 급여 업무는 누가 맡나요?
+payroll|5|직장|명사|급여 총액/인건비 총액|직원들에게 지급하는 임금의 합계|Our monthly payroll rose by five percent.|월 급여 총액이 5퍼센트 올랐어요.

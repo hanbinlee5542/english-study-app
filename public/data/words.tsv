@@ -70,7 +70,7 @@
 0	일상/여행	형용사	short	짧은/짧다	ʃɔɹt	[["0","일상/여행","형용사","짧은/짧다","시간이나 길이","Let's take a short break.","잠깐 쉬어요.",""],["1","일상","형용사","키가 작은/키가 작다","사람의 키","I was short for my age.","저는 또래에 비해 키가 작았어요.",""],["2","일상/직장","형용사","부족한/모자란","시간이나 돈이 충분하지 않을 때","We're short on time today.","오늘은 시간이 부족해요.",""]]
 0	일상	형용사	tall	키가 큰/높은	tɔl		My younger brother is very tall.	제 남동생은 키가 아주 커요.
 0	일상	형용사	fast	빠른/신속한	fæst	[["0","일상","형용사","빠른/신속한","속도를 나타내는 말","That's a fast train.","저건 빠른 기차예요.",""],["1","일상","부사","빨리/빠르게/신속하게","뛰는 방식","I can't run that fast.","전 그렇게 빨리 못 달려요.",""]]
-0	일상	형용사	slow	느린	sloʊ		This bus is slow.	이 버스는 느려요.
+0	일상	형용사	slow	느린/더딘	sloʊ	[["0","일상","형용사","느린/더딘","다른 것에 비해 속도가 낮을 때","This bus is slow.","이 버스는 느려요.",""],["3","여행/직장","동사","느려지다/늦추다/둔화되다/속도를 줄이다","이동하거나 변화하는 속도가 줄어들 때","Traffic slows near the school.","학교 근처에서는 차들이 속도를 줄여요.",""]]
 0	일상/감정	형용사	nice	좋은/친절한	naɪs		Have a nice day!	좋은 하루 보내세요!
 0	일상/사회	형용사	young	어린/젊은	jʌŋ		A young man opened the door.	젊은 남자가 문을 열었어요.
 1	일상/사회	명사	apartment	아파트	əˈpɑɹtmənt		My apartment is in that tall building.	제가 사는 아파트는 저 높은 건물에 있어요.	미국에서는 아파트 한 세대를 apartment라고 해요.	an apartment building 아파트 건물
@@ -99,7 +99,7 @@
 1	일상	명사	toy	장난감	tɔɪ		This toy was a special gift.	이 장난감은 특별한 선물이었어요.
 1	일상/사회	명사	gift	선물	ɡɪft		This toy was a special gift.	이 장난감은 특별한 선물이었어요.
 1	일상	명사	birthday	생일	ˈbɝθˌdeɪ		I'll bring the birthday cake.	생일 케이크는 제가 가져올게요.
-1	일상/취미	명사	party	파티/잔치/모임	ˈpɑɹti	[["1","일상/취미","명사","파티/잔치/모임","생일을 축하할 때","Are you coming to the party?","파티에 올 거예요?",""],["3","사회","명사","정당/당","선거에서","The party won the election.","그 정당이 선거에서 이겼어요.",""]]
+1	일상/취미	명사	party	파티/잔치/모임	ˈpɑɹti	[["1","일상/취미","명사","파티/잔치/모임","생일을 축하할 때","Are you coming to the party?","파티에 올 거예요?",""],["3","사회","명사","정당/당","선거에서","The party won the election.","그 정당이 선거에서 이겼어요.",""],["4","직장/사회","명사","당사자/관계자","합의를 맺거나 분쟁에 관여한 개인이나 단체","Each party signed the agreement.","양측이 각각 합의서에 서명했어요.",""]]
 1	일상	명사	cake	케이크	keɪk		I'll bring the birthday cake.	생일 케이크는 제가 가져올게요.
 1	일상/사회	명사	holiday	휴일/공휴일	ˈhɑləˌdeɪ		Most shops close on this holiday.	이 휴일에는 대부분의 가게가 문을 닫아요.
 1	일상	명사	clothes	옷/의류	kloʊðz		I need to wash my dirty clothes.	더러워진 옷을 빨아야 해요.
@@ -376,7 +376,7 @@
 2	일상	명사	circle	원/동그라미/원형	ˈsɝkəl	[["2","일상","명사","원/동그라미/원형","기하 시간","Draw a circle on the board.","칠판에 원을 그리세요.",""],["2","학교","동사","동그라미를 치다/동그라미 치다/원으로 표시하다","문제지에 표시할 때","Circle the correct answer.","맞는 답에 동그라미를 치세요.",""]]
 2	일상	명사	square	정사각형/광장	skwɛɹ		Draw a line across the square.	정사각형을 가로지르는 선을 그리세요.
 2	일상	명사	line	선/줄	laɪn		Draw a line across the square.	정사각형을 가로지르는 선을 그리세요.
-2	일상	명사	side	옆/측면	saɪd		There's a balcony on the east side of the building.	건물 동쪽에 발코니가 있어요.
+2	일상	명사	side	옆/측면/쪽	saɪd	[["2","일상","명사","옆/측면/쪽","건물의 방향을 말할 때","There's a balcony on the east side of the building.","건물 동쪽에 발코니가 있어요.",""],["3","직장/사회","명사","편/측/입장","협상이나 논쟁에 참여하는 사람들","Both sides agreed to meet again.","양측 모두 다시 만나기로 했어요.",""]]
 2	일상/여행	명사	top	맨 위/꼭대기/위/상단	tɑp	[["2","일상/여행","명사","맨 위/꼭대기/위/상단","계단을 끝까지 오른 곳","I'll wait at the top of the stairs.","계단 맨 위에서 기다릴게요.",""],["2","쇼핑","명사","상의/윗옷","바지와 맞춰 입는 옷","This top goes well with jeans.","이 상의는 청바지에 잘 어울려요.",""],["3","직장/학교","형용사","최고의/가장 중요한/최상위의","순위가 매우 높을 때","Safety is our top priority.","안전이 우리의 최우선 과제예요.",""]]
 2	일상/자연	명사	bottom	바닥/맨 아래	ˈbɑtəm		My keys were at the bottom of my bag.	열쇠가 가방 맨 밑에 있었어요.
 2	일상	명사	middle	가운데/중간	ˈmɪdəl		Leave some space in the middle.	가운데에 공간을 좀 남겨 두세요.
@@ -1534,7 +1534,7 @@
 2	학교	명사	course	강좌/과정/수업/강의	kɔɹs	[["2","학교","명사","강좌/과정/수업/강의","한 학기 동안 수강하는 것","I'm taking a course in photography.","사진 강좌를 듣고 있어요.",""],["3","음식","명사","코스/요리/한 가지 요리","식사 중 순서대로 나오는 음식","Fish was the main course.","주요리는 생선이었어요.",""],["4","여행","명사","항로/진로/경로","배가 나아가는 방향","The ship changed course to avoid the storm.","배는 폭풍을 피하려고 항로를 바꿨어요.",""]]
 2	학교	명사	grade	성적/점수	ɡɹeɪd	[["2","학교","명사","성적/점수","시험 결과","I got a good grade on the test.","시험에서 좋은 점수를 받았어요.",""],["2","학교","명사","학년","학교에서 몇 번째 해인지 말할 때","My brother is in third grade.","제 남동생은 3학년이에요.","","","미국식 영어에서 학년은 in 뒤에 서수와 grade를 붙여 나타내요.","in sixth grade 6학년에 재학 중인"],["3","학교","동사","채점하다/성적을 매기다","교사가 시험지를 검토할 때","I have to grade these papers tonight.","오늘 밤 이 시험지들을 채점해야 해요.",""]]
 2	학교	명사	level	수준/단계	ˈlɛvəl		This class is just right for my level.	이 수업은 제 수준에 딱 맞아요.
-2	학교	명사	term	학기	tɝm	[["2","학교","명사","학기","수업을 듣는 기간","The new term starts on Monday.","월요일에 새 학기가 시작돼요.",""],["3","학교/기술","명사","용어/전문 용어/말","어떤 개념의 이름","What does this technical term mean?","이 기술 용어는 무슨 뜻이에요?",""],["4","사회","명사","임기/재임 기간","선출된 사람이 직책을 맡는 기간","The mayor won a second term.","시장이 재선에 성공했어요.",""]]
+2	학교	명사	term	학기	tɝm	[["2","학교","명사","학기","수업을 듣는 기간","The new term starts on Monday.","월요일에 새 학기가 시작돼요.",""],["3","학교/기술","명사","용어/전문 용어/말","어떤 개념의 이름","What does this technical term mean?","이 기술 용어는 무슨 뜻이에요?",""],["4","직장","명사","조건/조항/계약 조건","계약을 맺을 때 서로 합의한 내용","We agreed to the new terms.","우리는 새 조건에 동의했어요.",""],["4","사회","명사","임기/재임 기간","선출된 사람이 직책을 맡는 기간","The mayor won a second term.","시장이 재선에 성공했어요.",""]]
 2	학교	명사	semester	학기	səˈmɛstɚ		I'm taking biology this semester.	저는 이번 학기에 생물학을 수강하고 있어요.
 2	학교	명사	project	과제/프로젝트/과제물	ˈpɹɑdʒɛkt	[["2","학교","명사","과제/프로젝트/과제물","학교에서 맡은 일","Our science project is almost finished.","과학 과제가 거의 끝났어요.",""],["2","직장","명사","사업/프로젝트/계획","지역 개발","The city approved the housing project.","시에서 주택 사업을 승인했어요.",""]]
 2	학교/직장	명사	note	필기/메모/쪽지	noʊt	[["2","학교/직장","명사","필기/메모/쪽지","짧게 적어 둔 글","I left a note on your desk.","책상에 쪽지를 남겼어요.",""],["3","직장/학교","동사","유의하다/적어 두다/주목하다/언급하다","알림이나 주의 사항","Please note the new date.","바뀐 날짜에 유의해 주세요.",""]]
@@ -1837,7 +1837,7 @@
 5	학교	명사	reliability	신뢰성	ɹiˌlaɪəˈbɪləti
 5	학교	명사	relevance	관련성	ˈɹɛləvəns
 4	직장	명사	expertise	전문성/전문 지식/전문 기술	ˌɛkspɚˈtiz	[["4","직장","명사","전문성/전문 지식/전문 기술","숙련된 기술 수준","The project requires technical expertise.","이 사업에는 기술 전문성이 필요해요.",""],["5","학교","명사","전문 지식/전문성/전문 기술","특정 분야의 실력","We need your expertise in design.","디자인 분야에서 당신의 전문 지식이 필요해요.",""]]
-5	학교/직장	명사	acquisition	습득/인수	ˌækwəˈzɪʃən
+5	학교	명사	acquisition	습득/터득	ˌækwəˈzɪʃən	[["5","학교","명사","습득/터득","연습과 경험을 통해 능력을 갖추는 과정","We studied language acquisition.","우리는 언어 습득에 관해 공부했어요.",""],["5","직장","명사","인수/취득/매입","다른 기업이나 자산을 사들일 때","The board approved the acquisition of a small firm.","이사회가 작은 회사의 인수를 승인했어요.",""]]
 5	학교	명사	proficiency	숙련도	pɹəˈfɪʃənsi
 5	학교	명사	competence	역량/능력	ˈkɑmpətɪns
 5	학교	명사	plagiarism	표절	ˈpleɪdʒɚˌɪzəm
@@ -2120,8 +2120,8 @@
 4	직장	명사	import	수입/수입품	ˈɪmpɔɹt	[["4","직장","명사","수입/수입품","다른 나라에서 사 온 물건","Coffee is a major import here.","이곳에서 커피는 주요 수입품이에요.","ˈɪmpɔɹt"],["4","직장","동사","수입하다","해외에서 상품을 들여오는 행동","They import tea from India.","그들은 인도에서 차를 수입해요.","ɪmˈpɔɹt"],["4","기술","동사","가져오다/불러오다","앱에 외부 자료를 추가할 때","You can import your contact list.","연락처 목록을 가져올 수 있어요.","ɪmˈpɔɹt"]]
 4	직장	명사	enterprise	기업/사업	ˈɛntɚˌpɹaɪz
 4	직장	명사	corporation	주식회사/법인	ˌkɔɹpɚˈeɪʃən
-4	직장	명사	firm	회사	fɝm
-4	직장	명사	executive	경영진/임원	ɪɡˈzɛkjətɪv
+4	직장	명사	firm	회사/업체	fɝm	[["4","직장","명사","회사/업체","전문 서비스를 제공하는 조직","She works for a law firm.","그녀는 법률 회사에서 일해요.",""],["4","일상","형용사","단단한/딱딱한","쉽게 눌리지 않는 물체의 감촉","I prefer a firm mattress.","저는 단단한 매트리스가 좋아요.",""],["4","감정/직장","형용사","단호한/확고한","결정을 쉽게 바꾸지 않는 태도","Her answer was a firm no.","그녀의 대답은 단호한 거절이었어요.",""]]
+4	직장	명사	executive	경영진/임원	ɪɡˈzɛkjətɪv	[["4","직장","명사","경영진/임원","주요 의사 결정을 맡은 사람","The executives met in private.","임원들은 비공개로 만났어요.",""],["4","직장","형용사","경영진의/임원용의/임원의","기업의 고위 간부와 관련된 대상","The board reviewed executive pay.","이사회가 경영진 보수를 검토했어요.",""],["5","사회","형용사","행정의/행정부의","정부에서 법을 집행하는 부문","The class discussed executive power.","수업 시간에 행정권에 관해 토론했어요.",""]]
 4	직장	명사	shareholder	주주	ˈʃɛɹˌhoʊldɚ
 4	직장	명사	investor	투자자	ˌɪnˈvɛstɚ
 4	직장	명사	entrepreneur	기업가	ˌɑntɹəpɹəˈnɝ
@@ -2191,7 +2191,7 @@
 5	직장/기술	명사	authorization	승인/권한 부여	ˌɔθɚəˈzeɪʃən
 5	직장	명사	workforce	노동력/전체 직원	ˈwɝkˌfɔɹs
 5	직장	명사	personnel	인사/직원	ˌpɝsəˈnɛl
-5	직장	명사	payroll	급여 명부	ˈpeɪˌɹoʊl
+5	직장	명사	payroll	급여 명부/급여 대장	ˈpeɪˌɹoʊl	[["5","직장","명사","급여 명부/급여 대장","급여를 받는 직원들의 이름이 있는 목록","We have twenty people on the payroll.","우리 회사에서 급여를 받는 사람은 스무 명이에요.",""],["5","직장","명사","급여 관리/급여 처리","직원에게 줄 임금을 계산하고 지급하는 일","Who handles payroll here?","여기서 급여 업무는 누가 맡나요?",""],["5","직장","명사","급여 총액/인건비 총액","직원들에게 지급하는 임금의 합계","Our monthly payroll rose by five percent.","월 급여 총액이 5퍼센트 올랐어요.",""]]
 5	직장	명사	hierarchy	계층 구조	ˈhaɪɚˌɑɹki
 5	직장	명사	coordination	조정/협력	koʊˌɔɹdəˈneɪʃən
 5	직장	명사	delegation	대표단/위임	ˌdɛləˈɡeɪʃən
@@ -2431,7 +2431,7 @@
 6	기술	형용사	obsolete	구식의/더 이상 쓰이지 않는	ˈɑbsəˌlit
 6	기술	형용사	scalable	확장 가능한	ˈskeɪləbəl
 0	건강	명사	body	몸/신체	ˈbɑdi		Stretch your whole body.	온몸을 쭉 펴세요.
-0	건강	명사	face	얼굴	feɪs		Wash your face and hands.	얼굴과 손을 씻으세요.
+0	건강	명사	face	얼굴/낯	feɪs	[["0","건강","명사","얼굴/낯","눈과 코와 입이 있는 곳","Wash your face and hands.","얼굴과 손을 씻으세요.",""],["2","일상/여행","동사","향하다/마주 보다/바라보다","창문이 어느 방향으로 나 있는지 말할 때","Our windows face the park.","우리 집 창문은 공원 쪽으로 나 있어요.",""],["3","일상/직장","동사","직면하다/마주하다/맞닥뜨리다","어려운 상황이나 문제를 겪을 때","We face a difficult choice.","우리는 어려운 선택을 앞두고 있어요.",""]]
 0	건강	명사	hair	머리카락/머리털/머리/모발	hɛɹ	[["0","건강","명사","머리카락/머리털/머리/모발","샤워 후","My hair is still wet.","아직 머리카락이 젖어 있어요.",""],["3","자연","명사","털/동물의 털/털 한 올","동물의 겉모습","The cat left hair on the sofa.","고양이 털이 소파에 묻었어요.",""]]
 0	건강	명사	eye	눈	aɪ		Close your eyes and touch your nose.	눈을 감고 코를 만져 보세요.
 0	건강	명사	ear	귀	iɹ		My ears are cold.	귀가 시려요.
@@ -6233,3 +6233,339 @@
 6	사회	형용사	complicit	공모한/연루된	kəmˈplɪsət
 4	일상	형용사	longtime	오랜/오랫동안 계속된	ˈlɔŋˌtaɪm
 5	사회	명사	sentencing	양형/형량 선고	ˈsɛntənsɪŋ
+2	직장	명사	nameplate	명패	ˈneɪmˌpleɪt
+2	직장	명사	photocopier	복사기	ˈfoʊtoʊˌkɑpiɚ
+2	직장	명사	barber	이발사	ˈbɑɹbɚ
+3	직장	명사	founder	설립자	ˈfaʊndɚ
+3	직장	명사	repairman	수리 기사	ɹɪˈpɛɹˌmæn
+3	직장	명사	welder	용접공	ˈwɛldɚ
+3	직장	명사	locksmith	자물쇠 수리공	ˈlɑkˌsmɪθ
+3	직장	명사	trainer	교육 담당자	ˈtɹeɪnɚ
+3	직장	명사	maid	가사 도우미	meɪd
+3	직장	명사	recruiter	채용 담당자	ɹɪˈkɹutɚ
+3	직장	명사	trainee	연수생	ˈtɹeɪˈni
+3	직장	명사	workday	근무일	ˈwɝkˌdeɪ
+3	직장	명사	lunchroom	구내식당	ˈlʌntʃˌɹum
+3	직장	명사	storeroom	창고	ˈstɔɹˌɹum
+3	직장	명사	setup	준비/설치	ˈsɛˌtʌp
+3	직장	명사	booking	예약	ˈbʊkɪŋ
+3	직장	명사	typist	타자원	ˈtaɪpɪst
+3	직장	명사	memo	메모	ˈmɛˌmoʊ
+3	직장	명사	canteen	구내식당	kænˈtin
+3	직장	명사	freelancer	자유 계약자	ˈfɹiˌlænsɚ
+3	직장	동사	intend	의도하다/작정하다/할 생각이다	ˌɪnˈtɛnd
+3	직장	동사	manufacture	제조하다	ˌmænjəˈfæktʃɚ
+3	직장	형용사	hourly	시간당의/매시간의	ˈaʊɹli
+3	직장	형용사	required	필수의	ɹiˈkwaɪɚd
+3	직장	형용사	organized	정리를 잘하는	ˈɔɹɡəˌnaɪzd
+3	직장	형용사	skilled	숙련된	skɪld
+4	직장	명사	dispatcher	배차 담당자	dɪˈspætʃɚ
+4	직장	명사	contractor	계약업자	ˈkɑnˌtɹæktɚ
+4	직장	명사	subcontractor	하청업체	səbˈkɑnˌtɹæktɚ
+4	직장	명사	consultancy	컨설팅 회사	kənˈsʌltənsi
+4	직장	명사	economist	경제학자	ɪˈkɑnəmɪst
+4	직장	명사	strategist	전략가	ˈstɹætɪdʒɪst
+4	직장	명사	chemist	화학자	ˈkɛmɪst
+4	직장	명사	surveyor	측량사	sɚˈveɪɚ
+4	직장	명사	superintendent	관리 책임자	ˌsupɚənˈtɛndənt
+4	직장	명사	observer	관찰자/참관인	əbˈzɝvɚ
+4	직장	명사	accountancy	회계 업무	əˈkaʊntənsi
+4	직장	명사	apprentice	견습생	əˈpɹɛntəs
+4	직장	명사	artisan	장인	ˈɑɹtəzən
+4	직장	명사	craftsman	숙련공	ˈkɹæftsmən
+4	직장	명사	beekeeper	양봉업자	ˈbiˌkipɚ
+4	직장	명사	brewer	양조업자	ˈbɹuɚ
+4	직장	명사	gardener	정원사	ˈɡɑɹdənɚ
+4	직장	명사	fisherman	어부	ˈfɪʃɚˌmæn
+4	직장	명사	miner	광부	ˈmaɪnɚ
+4	직장	명사	rancher	목장주	ˈɹæntʃɚ
+4	직장	명사	bricklayer	벽돌공	ˈbɹɪˌkleɪɚ
+4	직장	명사	housekeeper	가사 관리인	ˈhaʊˌskipɚ
+4	직장	명사	undertaker	장의사	ˈʌndɚˌteɪkɚ
+4	직장	명사	choreographer	안무가	ˌkɔɹiˈɑɡɹəfɚ
+4	직장	명사	illustrator	삽화가	ˈɪləˌstɹeɪtɚ
+4	직장	명사	proofreader	교정자	ˈpɹufˌɹidɚ
+4	직장	명사	columnist	칼럼니스트	ˈkɑləmnəst
+4	직장	명사	novelist	소설가	ˈnɑvələst
+4	직장	명사	biographer	전기 작가	baɪˈɑɡɹəfɚ
+4	직장	명사	archivist	기록 관리사	ˈɑɹkəvɪst
+4	직장	명사	laborer	육체노동자	ˈleɪbɚɚ
+4	직장	명사	foreman	현장 반장	ˈfɔɹmən
+4	직장	명사	porter	짐 운반원	ˈpɔɹtɚ
+4	직장	명사	butcher	정육점 주인	ˈbʊtʃɚ
+4	직장	명사	nutritionist	영양사	nuˈtɹɪʃənɪst
+4	직장	명사	janitor	건물 관리인	ˈdʒænətɚ
+4	직장	명사	bartender	바텐더	ˈbɑɹˌtɛndɚ
+4	직장	명사	nanny	아이 돌보미	ˈnæni
+4	직장	명사	lifeguard	인명 구조원	ˈlaɪfˌɡɑɹd
+4	직장	명사	bodyguard	경호원	ˈbɑdiˌɡɑɹd
+4	직장	명사	optician	안경사	ɑpˈtɪʃən
+4	직장	명사	vocation	천직/소명	voʊˈkeɪʃən
+4	직장	명사	interviewer	면접관	ˈɪntɚˌvjuɚ
+4	직장	명사	interviewee	면접 대상자	ˌɪntɚvjuˈi
+4	직장	명사	apprenticeship	도제 훈련/견습 기간	əˈpɹɛntəsˌʃɪp
+4	직장	명사	referral	추천/소개	ɹɪˈfɝəl
+4	직장	명사	supervision	감독	ˌsupɚˈvɪʒən
+4	직장	명사	mentor	조언자/멘토	ˈmɛnˌtɔɹ
+4	직장	명사	guidance	지도	ˈɡaɪdəns
+4	직장	명사	certification	자격 인증	ˌsɝtəfəˈkeɪʃən
+4	직장	명사	punctuality	시간 엄수	ˌpʌŋktʃuˈælɪti
+4	직장	명사	childcare	보육	ˈtʃaɪldˌkɛɹ
+4	직장	명사	sponsorship	후원	ˈspɑnsɚˌʃɪp
+4	직장	명사	machinery	기계류	məˈʃinɚi
+4	직장	명사	preparation	준비	ˌpɹɛpɚˈeɪʃən
+4	직장	명사	acknowledgment	수신 확인/인정	ækˈnɑlɪdʒmənt
+4	직장	명사	expansion	확장/확대	ɪkˈspænʃən
+4	직장	명사	factor	요인/요소	ˈfæktɚ
+4	직장	명사	gain	이득	ɡeɪn
+4	직장	명사	advertiser	광고주	ˈædvɚˌtaɪzɚ
+4	직장	명사	commerce	상업	ˈkɑmɚs
+4	직장	명사	minimum	최솟값	ˈmɪnəməm
+4	직장	명사	maximum	최댓값	ˈmæksəməm
+4	직장	동사	simplify	단순화하다/간소화하다	ˈsɪmpləˌfaɪ
+4	직장	동사	rearrange	재배치하다	ˌɹiɚˈeɪndʒ
+4	직장	동사	reopen	다시 열다	ɹiˈoʊpən
+4	직장	동사	await	기다리다	əˈweɪt
+4	직장	동사	accomplish	완수하다	əˈkɑmplɪʃ
+4	직장	동사	commit	전념하다	kəˈmɪt
+4	직장	동사	specialize	전문으로 하다	ˈspɛʃəˌlaɪz
+4	직장	동사	cease	중단하다	sis
+4	직장	형용사	organizational	조직의	ˌɔɹɡənəˈzeɪʃənəl
+4	직장	형용사	managerial	경영의/관리자의	ˌmænɪˈdʒɪɹiəl
+4	직장	형용사	latter	후자의	ˈlætɚ
+4	직장	형용사	subsequent	그다음의	ˈsʌbsəkwənt
+4	직장	형용사	interim	임시의	ˈɪntɚəm
+4	직장	형용사	punctual	시간을 잘 지키는	ˈpʌŋktʃuəl
+4	직장	형용사	unqualified	자격이 없는	ənˈkwɑlɪˌfaɪd
+4	직장	형용사	unpaid	무급의	ənˈpeɪd
+4	직장	형용사	upcoming	다가오는	ˈʌpˌkʌmɪŋ
+4	직장	형용사	ongoing	진행 중인	ˈɑnˌɡoʊɪŋ
+4	직장	형용사	adequate	충분한	ˈædəkwət
+4	직장	형용사	worthwhile	가치가 있는	ˈwɝθˈwaɪl
+4	직장	형용사	achievable	달성할 수 있는	əˈtʃivəbəl
+4	직장	형용사	limited	제한된	ˈlɪmətəd
+4	직장	형용사	indispensable	없어서는 안 될	ˌɪndɪˈspɛnsəbəl
+4	직장	형용사	realistic	현실적인	ˌɹiəˈlɪstɪk
+4	직장	형용사	crucial	중대한	ˈkɹuʃəl
+4	직장	형용사	steady	꾸준한	ˈstɛdi
+4	직장	형용사	rapid	급속한	ˈɹæpəd
+4	직장	형용사	considerable	상당한	kənˈsɪdɚəbəl
+4	직장	형용사	outstanding	뛰어난	ˌaʊtˈstændɪŋ
+4	직장	부사	annually	매년	ˈænjuəli
+4	직장	부사	quarterly	분기마다	ˈkwɔɹtɚli
+4	직장	부사	previously	이전에	ˈpɹiviəsli
+4	직장	부사	constantly	끊임없이	ˈkɑnstəntli
+4	직장	부사	approximately	대략	əˈpɹɑksəmətli
+4	직장	부사	typically	일반적으로	ˈtɪpɪkli
+4	직장	부사	repeatedly	반복해서	ɹɪˈpitɪdli
+4	직장	부사	properly	제대로	ˈpɹɑpɚli
+4	직장	부사	equally	동등하게	ˈikwəli
+4	직장	부사	confidentially	비밀리에	ˌkɑnfəˈdɛnʃəli
+4	직장	부사	promptly	신속히	ˈpɹɑmptli
+4	직장	부사	proportionally	비례하여	pɹəˈpɔɹʃənəli
+4	직장	부사	briefly	짧게	ˈbɹifli
+3	직장	명사	paycheck	급여/급여 수표	ˈpeɪˌtʃɛk
+3	직장	명사	payday	급여일	ˈpeɪˌdeɪ
+3	직장	명사	spending	지출	ˈspɛndɪŋ
+3	직장	명사	workweek	주당 근무 시간/일주일의 근무일	ˈwɝˌkwik
+3	직장	명사	businesswoman	여성 기업인/여성 사업가	ˈbɪznɪˌswʊmən
+3	직장	명사	handbook	안내서	ˈhændˌbʊk
+3	직장	명사	payslip	급여 명세서	ˈpeɪslɪp
+3	직장	명사	timesheet	근무 시간 기록표	ˈtaɪmʃit
+3	직장	명사	workstation	개인 작업대	ˈwɝkˌsteɪʃən
+3	직장	명사	daycare	어린이집/주간 돌봄	ˈdeɪˌkɛɹ
+3	직장	명사	workbench	작업대	ˈwɝkˌbɛntʃ
+3	직장	명사	earnings	수입	ˈɝnɪŋz
+3	직장	명사	bookkeeper	장부 담당자	ˈbʊkˌkipɚ
+3	직장	명사	entry	입장	ˈɛntɹi
+3	직장	명사	checkbook	수표책	ˈtʃɛkˌbʊk
+3	직장	명사	deduction	공제	dɪˈdʌkʃən
+3	직장	명사	lifestyle	생활 방식	ˈlaɪfˌstaɪl
+4	직장	명사	lender	대출 기관/돈을 빌려주는 사람	ˈlɛndɚ
+4	직장	명사	borrower	대출받는 사람/차용인	ˈbɑɹoʊɚ
+4	직장	명사	debtor	채무자	ˈdɛtɚ
+4	직장	명사	creditor	채권자	ˈkɹɛdətɚ
+4	직장	명사	policyholder	보험 계약자	ˈpɑləsiˌhoʊldɚ
+4	직장	명사	layoff	정리 해고	ˈleɪˌɔf
+4	직장	명사	payoff	성과/보람	ˈpeɪˌɔf
+4	직장	명사	stake	지분	steɪk
+4	직장	명사	stockholder	주주	ˈstɑkˌhoʊldɚ
+4	직장	명사	headcount	인원수	ˈhɛdˌkaʊnt
+4	직장	명사	overwork	과로	ˌoʊvɚˈwɝk
+4	직장	명사	timekeeping	근무 시간 관리	ˈtaɪmˌkipɪŋ
+4	직장	명사	networking	인맥 형성	ˈnɛˌtwɝkɪŋ
+4	직장	명사	mentoring	멘토링/지도	ˈmɛntɚɪŋ
+4	직장	명사	standby	대기 상태	ˈstændˈbaɪ
+4	직장	명사	shipper	화주/발송인	ˈʃɪpɚ
+4	직장	명사	leasing	임대	ˈlisɪŋ
+4	직장	명사	marketplace	시장	ˈmɑɹkətˌpleɪs
+4	직장	명사	bankruptcy	파산	ˈbæŋkɹəpsi
+4	직장	명사	downturn	경기 침체	ˈdaʊnˌtɝn
+4	직장	명사	upturn	경기 회복	əpˈtɝn
+4	직장	명사	recession	경기 침체	ɹɪˈsɛʃən
+4	직장	명사	renter	세입자	ˈɹɛntɚ
+4	직장	명사	estate	부동산	ɪˈsteɪt
+4	직장	명사	proprietor	소유주	pɹəˈpɹaɪətɚ
+4	직장	명사	negotiator	협상가	nəˈɡoʊʃiˌeɪtɚ
+4	직장	명사	marketer	마케팅 담당자	ˈmɑɹkətɚ
+4	직장	명사	copyright	저작권	ˈkɑpiˌɹaɪt
+4	직장	명사	tourism	관광 산업	ˈtʊˌɹɪzəm
+4	직장	명사	urgency	긴급성	ˈɝdʒənsi
+4	직장	명사	opening	개점	ˈoʊpənɪŋ
+4	직장	명사	category	범주	ˈkætəˌɡɔɹi
+4	직장	명사	evaluation	평가	ɪˌvæljuˈeɪʃən
+4	직장	명사	coverage	보장 범위	ˈkʌvɚədʒ
+4	직장	동사	emerge	나타나다	ɪˈmɝdʒ
+4	직장	동사	regain	되찾다	ɹɪˈɡeɪn
+4	직장	동사	discontinue	중단하다	dɪskənˈtɪnju
+4	직장	동사	accumulate	축적하다	əkˈjumjəˌleɪt
+4	직장	동사	deduct	공제하다	dɪˈdʌkt
+4	직장	동사	insure	보험에 들다	ˌɪnˈʃʊɹ
+4	직장	형용사	bankrupt	파산한	ˈbæŋkɹəpt
+4	직장	형용사	jobless	무직인	ˈdʒɑbləs
+4	직장	형용사	taxable	과세 대상인	ˈtæksəbəl
+4	직장	형용사	monetary	통화의/금전적인	ˈmɑnəˌtɛɹi
+4	직장	형용사	discounted	할인된	ˈdɪˌskaʊntɪd
+4	직장	형용사	promotional	판촉용의	pɹəˈmoʊʃənəl
+4	직장	형용사	wasteful	낭비가 심한	ˈweɪstfəl
+4	직장	형용사	renewable	재생 가능한	ɹiˈnuəbəl
+4	직장	형용사	reduced	줄어든	ɹəˈdust
+5	직장	명사	severance	퇴직 보상금/해고 수당	ˈsɛˌvɝəns
+5	직장	명사	termination	계약 종료/해지	tɚməˈneɪʃən
+5	직장	명사	clause	조항	klɔz
+5	직장	명사	addendum	추가 조항/부록	əˈdɛndəm
+5	직장	명사	alignment	조율/일치	əˈlaɪnmənt
+5	직장	명사	takeover	기업 인수	ˈteɪˌkoʊvɚ
+5	직장	명사	buyout	지분 매수/인수	ˈbaɪˌaʊt
+5	직장	명사	momentum	추진력/탄력	moʊˈmɛntəm
+5	직장	명사	venture	모험적 사업/벤처 사업	ˈvɛntʃɚ
+5	직장	명사	entrepreneurship	기업가 정신	ˌɑntɹəpɹəˈnɝʃɪp
+5	직장	명사	monopoly	독점	məˈnɑpəli
+5	직장	명사	royalty	저작권 사용료/로열티	ˈɹɔɪəlti
+5	직장	명사	repayment	상환	ɹiˈpeɪmənt
+5	직장	명사	prepayment	선납금	pɹiˈpeɪmənt
+5	직장	명사	liquidity	유동성	lɪˈkwɪdəti
+5	직장	명사	bond	채권	bɑnd
+5	직장	명사	collateral	담보	kəˈlætɚəl
+5	직장	명사	brokerage	중개업	ˈbɹoʊkɚɪdʒ
+5	직장	명사	deflation	물가 하락	dɪˈfleɪʃən
+5	직장	명사	financing	자금 조달	fəˈnænsɪŋ
+5	직장	명사	volatility	변동성	ˌvɑləˈtɪləti
+5	직장	명사	stagnation	침체	stæɡˈneɪʃən
+5	직장	명사	slowdown	둔화	ˈsloʊˌdaʊn
+5	직장	명사	downfall	몰락	ˈdaʊnˌfɔl
+5	직장	명사	competency	역량	ˈkɑmpətɪnsi
+5	직장	명사	franchisee	가맹점주	ˈfɹænˌtʃaɪˈzi
+5	직장	명사	conglomerate	복합 기업	kənˈɡlɑmɚət
+5	직장	명사	synergy	상승 효과	ˈsɪnɚdʒi
+5	직장	명사	liaison	연락 담당자	liˈeɪˌzɑn
+5	직장	명사	outsourcing	외부 위탁	ˌaʊtˈsɔɹsɪŋ
+5	직장	명사	suspension	정직/중단	səˈspɛnʃən
+5	직장	명사	incompetence	무능	ˌɪnˈkɑmpətəns
+5	직장	명사	favoritism	편애	ˈfeɪvɚɪˌtɪzəm
+5	직장	명사	morale	사기	mɚˈæl
+5	직장	명사	trustee	수탁자	ˌtɹʌˈsti
+5	직장	명사	historian	역사학자	hɪˈstɔɹiən
+5	직장	명사	downsizing	감원/규모 축소	ˈdaʊnˌsaɪzɪŋ
+5	직장	명사	grievance	고충/불만	ˈɡɹivəns
+5	직장	명사	hazard	위험 요소	ˈhæzɚd
+5	직장	명사	practitioner	실무자	pɹækˈtɪʃənɚ
+5	직장	명사	workmanship	솜씨/마감 품질	ˈwɝkmənˌʃɪp
+5	직장	명사	beneficiary	수혜자	ˌbɛnəˈfɪʃiˌɛɹi
+5	직장	명사	consolidation	통합	kənˌsɑləˈdeɪʃən
+5	직장	명사	aspiration	포부	ˌæspɚˈeɪʃən
+5	직장	명사	outlay	지출액	ˈaʊtˌleɪ
+5	직장	명사	abundance	풍부함	əˈbʌndəns
+5	직장	명사	treasury	재무부/국고	ˈtɹɛʒɚi
+5	직장	명사	multinational	다국적 기업	ˌmʌlˌtaɪˈnæʃənəl
+5	직장	명사	accrual	발생액/누적	əˈkɹuəl
+5	직장	동사	reallocate	재배분하다	ɹiˈæləkeɪt
+5	직장	동사	restructure	구조를 개편하다	ɹiˈstɹʌktʃɚ
+5	직장	동사	sustain	유지하다	səˈsteɪn
+5	직장	동사	yield	산출하다	jild
+5	직장	동사	fluctuate	오르내리다	ˈflʌktʃəˌweɪt
+5	직장	동사	rebound	반등하다	ɹiˈbaʊnd
+5	직장	동사	offset	상쇄하다	ɔfˈsɛt
+5	직장	동사	commence	시작하다	kəˈmɛns
+5	직장	동사	diversify	다각화하다	daɪˈvɝsəˌfaɪ
+5	직장	동사	foresee	예견하다	fɔɹˈsi
+5	직장	동사	accrue	쌓이다/발생하다	əˈkɹu
+5	직장	동사	refinance	대출을 갈아타다	ˌɹifəˈnæns
+5	직장	동사	accommodate	수용하다	əˈkɑməˌdeɪt
+5	직장	동사	exempt	면제하다	ɪɡˈzɛmpt
+5	직장	동사	opt	선택하다	ɑpt
+5	직장	동사	diminish	감소하다	dɪˈmɪnɪʃ
+5	직장	동사	prosper	번영하다	ˈpɹɑspɚ
+5	직장	동사	thrive	번창하다	θɹaɪv
+5	직장	동사	capitalize	자본화하다	ˈkæpətəˌlaɪz
+5	직장	동사	innovate	혁신하다	ˈɪnəˌveɪt
+5	직장	동사	steer	이끌다	stɪɹ
+5	직장	동사	exploit	활용하다	ˈɛkˌsplɔɪt
+5	직장	형용사	understaffed	인력이 부족한	ˌʌndɚˈstæft
+5	직장	형용사	gross	공제 전의/총액의	ɡɹoʊs
+5	직장	형용사	net	공제 후의/순액의	nɛt
+5	직장	형용사	unprofitable	수익이 나지 않는	ənˈpɹɑfɪtəbəl
+5	직장	형용사	lucrative	수익성이 높은	ˈlukɹətɪv
+5	직장	형용사	viable	실행 가능한	ˈvaɪəbəl
+5	직장	형용사	accountable	책임이 있는	əˈkaʊntəbəl
+5	직장	형용사	provisional	잠정적인	pɹəˈvɪʒənəl
+5	직장	형용사	foreseeable	예측할 수 있는	fɔɹˈsiəbəl
+5	직장	형용사	integral	핵심적인	ˈɪntəɡɹəl
+5	직장	형용사	contractual	계약상의	kənˈtɹæktʃuəl
+5	직장	형용사	respective	각각의	ɹɪˈspɛktɪv
+5	직장	형용사	short-term	단기적인	ˌʃɔɹtˈtɝm
+5	직장	형용사	inconsistent	일관성 없는	ˌɪnkənˈsɪstənt
+5	직장	형용사	sustainable	지속 가능한	səˈsteɪnəbəl
+5	직장	형용사	measurable	측정 가능한	ˈmɛʒɚəbəl
+5	직장	형용사	negotiable	협상 가능한	nəˈɡoʊʃəbəl
+5	직장	형용사	existing	기존의	ɪɡˈzɪstɪŋ
+5	직장	형용사	favorable	유리한	ˈfeɪvɚəbəl
+5	직장	형용사	unauthorized	허가받지 않은	əˈnɔθɚˌaɪzd
+5	직장	형용사	compliant	규정을 준수하는	kəmˈplaɪənt
+5	직장	형용사	unforeseen	예상하지 못한	ˌʌnfɔɹˈsin
+5	직장	형용사	prosperous	번영하는	ˈpɹɑspɚəs
+5	직장	형용사	rational	합리적인	ˈɹæʃənəl
+5	직장	형용사	deliberate	의도적인	dɪˈlɪbɚət
+5	직장	형용사	prudent	신중한	ˈpɹudənt
+5	직장	형용사	adept	능숙한	əˈdɛpt
+6	직장	명사	arbitrage	차익 거래	ˈɑɹbɪˌtɹɑʒ
+6	직장	명사	oligopoly	과점	ˌɑlɪˈɡɑpəli
+6	직장	명사	acumen	통찰력/수완	əkˈjumən
+6	직장	명사	amortization	분할 상환	ˌæmɚtɪˈzeɪʃən
+6	직장	명사	turnaround	실적 회복/전환	ˈtɝnɚˌaʊnd
+6	직장	명사	stewardship	관리 책임	ˈstuɚdˌʃɪp
+6	직장	명사	repercussion	여파	ˌɹipɚˈkʌʃən
+6	직장	명사	crunch	위기/압박/부족 사태	kɹʌntʃ
+6	직장	명사	insider	내부자	ˌɪnˈsaɪdɚ
+6	직장	명사	rigor	엄격함	ˈɹɪɡɚ
+6	직장	명사	divestiture	자산 처분	dɪˈvɛstɪtʃɚ
+6	직장	명사	macroeconomics	거시 경제학	ˌmækɹoʊɛkəˈnɑmɪks
+6	직장	명사	microeconomics	미시 경제학	ˌmaɪkɹoʊˌɛkəˈnɑmɪks
+6	직장	명사	irregularity	부정 행위	ˌɪˌɹɛɡjəˈlɛɹəti
+6	직장	명사	embezzlement	횡령	ɛmˈbɛzəlmənt
+6	직장	명사	misappropriation	부정 사용/유용	ˌmɪsəˌpɹoʊpɹiˈeɪʃən
+6	직장	명사	speculation	투기	ˌspɛkjəˈleɪʃən
+6	직장	명사	stalemate	교착 상태	ˈsteɪlˌmeɪt
+6	직장	명사	monetization	수익화	ˌmɑnətaɪˈzeɪʃən
+6	직장	동사	overstate	과장하다	ˈoʊvɚˌsteɪt
+6	직장	동사	understate	축소해서 말하다	ˈʌndɚˌsteɪt
+6	직장	동사	divest	처분하다	daɪˈvɛst
+6	직장	동사	flourish	번창하다	ˈflɝɪʃ
+6	직장	동사	circumvent	우회하다	ˌsɝkəmˈvɛnt
+6	직장	동사	disburse	지출하다	dɪsˈbɝs
+6	직장	동사	reap	거두다	ɹip
+6	직장	동사	foreclose	담보권을 행사하다	fɔɹˈkloʊz
+6	직장	동사	overhaul	전면 개편하다	ˈoʊvɚˌhɔl
+6	직장	동사	downsize	규모를 줄이다	ˈdaʊnˌsaɪz
+6	직장	동사	retrench	지출을 줄이다	ɹiˈtɹɛntʃ
+6	직장	형용사	stringent	엄격한	ˈstɹɪndʒənt
+6	직장	형용사	insolvent	지급 능력이 없는	ˌɪnˈsɑlvənt
+6	직장	형용사	negligible	무시할 만한	ˈnɛɡlədʒəbəl
+6	직장	형용사	precarious	불안정한	pɹiˈkɛɹiəs
+6	직장	형용사	meritocratic	능력주의의	ˌmɛɹɪtəˈkɹætɪk
+6	직장	형용사	untenable	유지하기 어려운	ənˈtɛnəbəl
+6	직장	형용사	imperative	반드시 필요한	ˌɪmˈpɛɹətɪv
+6	직장	형용사	fledgling	신생의	ˈflɛdʒlɪŋ
+6	직장	형용사	imminent	임박한	ˈɪmənənt
+6	직장	형용사	protracted	장기화된	pɹoʊˈtɹæktɪd
+6	직장	형용사	sporadic	산발적인	spɚˈædɪk

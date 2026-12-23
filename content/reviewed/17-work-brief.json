@@ -1,0 +1,147 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "work-revisit",
+      "topic": "직장",
+      "level": 3,
+      "grade": 6,
+      "en": "Can we renegotiate the terms?",
+      "ko": "조건을 다시 협상할 수 있을까요?",
+      "grammar": "가능성과 허락",
+      "tip": "renegotiate는 이미 합의했거나 논의한 내용을 놓고 다시 협상한다는 말이에요.",
+      "alt": [
+        "Could we renegotiate the terms?",
+        "Can we renegotiate these terms?"
+      ]
+    },
+    {
+      "id": "work-arbitration",
+      "topic": "직장",
+      "level": 3,
+      "grade": 6,
+      "en": "Both sides accepted arbitration.",
+      "ko": "양측 모두 중재를 받아들였어요.",
+      "grammar": "과거 시제",
+      "tip": "both 뒤에는 sides처럼 복수 명사를 써요. arbitration은 제삼자에게 분쟁 해결을 맡기는 절차예요.",
+      "alt": [
+        "Both parties agreed to arbitration."
+      ]
+    },
+    {
+      "id": "work-delivery",
+      "topic": "직장",
+      "level": 3,
+      "grade": 6,
+      "en": "Please expedite the shipment.",
+      "ko": "배송을 서둘러 주세요.",
+      "grammar": "요청 표현",
+      "tip": "expedite는 공식적인 요청에서 절차나 일정을 앞당겨 달라고 할 때 쓰는 동사예요.",
+      "alt": [
+        "Please speed up the shipment.",
+        "Could you expedite the shipment?"
+      ]
+    },
+    {
+      "id": "work-pay-disclosure",
+      "topic": "직장",
+      "level": 3,
+      "grade": 6,
+      "en": "Is executive remuneration disclosed?",
+      "ko": "경영진 보수를 공개하나요?",
+      "grammar": "수동태",
+      "tip": "공개되는 대상인 executive remuneration을 주어로 놓아요. 보수 전체를 가리켜 단수로 받아요.",
+      "alt": [
+        "Do you disclose executive remuneration?",
+        "Is executive pay disclosed?"
+      ]
+    },
+    {
+      "id": "work-employment",
+      "topic": "직장",
+      "level": 3,
+      "grade": 6,
+      "en": "Staff attrition has slowed.",
+      "ko": "퇴사에 따른 인력 감소세가 둔화됐어요.",
+      "grammar": "현재완료",
+      "tip": "attrition은 퇴사한 자리를 다시 채우지 않아 인원이 줄어드는 현상이에요. has slowed는 그 추세가 지금까지 느려졌다는 말이에요.",
+      "alt": [
+        "Staff attrition has slowed down."
+      ]
+    },
+    {
+      "id": "work-insolvency",
+      "topic": "직장",
+      "level": 3,
+      "grade": 6,
+      "en": "The firm faces insolvency.",
+      "ko": "그 회사는 지급 불능 위기에 놓였어요.",
+      "grammar": "현재 시제",
+      "tip": "face에 상황을 나타내는 명사를 바로 붙여요. insolvency는 만기가 된 빚을 갚기 어려운 상태예요.",
+      "alt": [
+        "The company faces insolvency.",
+        "The firm is facing insolvency."
+      ]
+    },
+    {
+      "id": "work-control",
+      "topic": "직장",
+      "level": 3,
+      "grade": 6,
+      "en": "Who relinquished control?",
+      "ko": "누가 경영권을 내려놓았나요?",
+      "grammar": "의문문",
+      "tip": "who 자체가 주어일 때는 did 없이 과거형을 써요. relinquish는 권리나 권한을 스스로 내준다는 뜻이에요.",
+      "alt": [
+        "Who gave up control?"
+      ]
+    },
+    {
+      "id": "work-outsourcing",
+      "topic": "직장",
+      "level": 3,
+      "grade": 6,
+      "en": "We outsource payroll processing.",
+      "ko": "저희는 급여 처리를 외부에 맡겨요.",
+      "grammar": "현재 시제",
+      "tip": "outsource 뒤에 맡기는 업무를 붙여요. payroll processing은 급여를 계산하고 지급하는 업무예요.",
+      "alt": [
+        "We outsource our payroll processing."
+      ]
+    },
+    {
+      "id": "work-administration",
+      "topic": "직장",
+      "level": 3,
+      "grade": 6,
+      "en": "Liquidation seemed inevitable.",
+      "ko": "회사를 청산하는 게 불가피해 보였어요.",
+      "grammar": "형용사",
+      "tip": "seem 뒤의 형용사 inevitable은 주어의 상황을 설명해요. 과거의 판단이라 seemed를 썼어요.",
+      "alt": [
+        "Liquidation appeared inevitable."
+      ]
+    },
+    {
+      "id": "work-renew",
+      "topic": "직장",
+      "level": 3,
+      "grade": 6,
+      "en": "Renewal is at our discretion.",
+      "ko": "갱신 여부는 저희 재량에 달려 있어요.",
+      "grammar": "전치사",
+      "tip": "at our discretion은 우리 쪽이 상황에 따라 결정할 권한을 갖는다는 말이에요. 소유 표현으로 결정 주체를 바꿀 수 있어요.",
+      "alt": [
+        "Renewal is up to us."
+      ]
+    }
+  ]
+}

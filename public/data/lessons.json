@@ -29,10 +29,10 @@
     ]
   },
   "selected": {
-    "phrases": 90,
+    "phrases": 95,
     "sentences": 130,
     "byLevel": [
-      90,
+      95,
       39,
       40,
       14,
@@ -43,21 +43,21 @@
     "byGrade": [
       20,
       72,
-      75,
-      27,
-      11,
+      76,
+      28,
+      14,
       8,
       7
     ]
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 177,
+    "sentences": 207,
     "byLevel": [
       0,
-      62,
-      55,
-      33,
+      72,
+      65,
+      43,
       14,
       10,
       3
@@ -68,8 +68,8 @@
       0,
       16,
       25,
-      31,
-      31
+      51,
+      41
     ],
     "sources": [
       {
@@ -456,6 +456,62 @@
           "lesson:civic-judicial",
           "lesson:civic-subsidy"
         ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:work-revisit",
+          "lesson:work-arbitration",
+          "lesson:work-delivery",
+          "lesson:work-pay-disclosure",
+          "lesson:work-employment",
+          "lesson:work-insolvency",
+          "lesson:work-control",
+          "lesson:work-outsourcing",
+          "lesson:work-administration",
+          "lesson:work-renew"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:work-approval",
+          "lesson:work-payment",
+          "lesson:work-subsidiary",
+          "lesson:work-bonus",
+          "lesson:work-forecast",
+          "lesson:work-feasibility",
+          "lesson:work-reviewer",
+          "lesson:work-delays",
+          "lesson:work-merge",
+          "lesson:work-process",
+          "lesson:work-funds",
+          "lesson:work-backup",
+          "lesson:work-duty",
+          "lesson:work-notice",
+          "lesson:work-cash",
+          "lesson:work-contract",
+          "lesson:work-pending",
+          "lesson:work-labor",
+          "lesson:work-growth",
+          "lesson:work-inspect"
+        ]
       }
     ]
   },
@@ -482,13 +538,13 @@
     ]
   },
   "unique": {
-    "phrases": 1254,
-    "sentences": 30848,
+    "phrases": 1259,
+    "sentences": 30878,
     "byLevel": [
-      1254,
-      3008,
-      5009,
-      6137,
+      1259,
+      3018,
+      5019,
+      6147,
       6691,
       5486,
       4517
@@ -496,11 +552,11 @@
     "byGrade": [
       246,
       2768,
-      11741,
-      9866,
-      4972,
-      2146,
-      363
+      11742,
+      9867,
+      4975,
+      2166,
+      373
     ]
   },
   "byTopic": {
@@ -615,13 +671,13 @@
       ]
     },
     "직장": {
-      "phrases": 102,
-      "sentences": 3568,
+      "phrases": 107,
+      "sentences": 3598,
       "byLevel": [
-        102,
-        204,
-        482,
-        716,
+        107,
+        214,
+        492,
+        726,
         809,
         714,
         643
@@ -629,11 +685,11 @@
       "byGrade": [
         0,
         43,
-        874,
-        1605,
-        767,
-        346,
-        35
+        875,
+        1606,
+        770,
+        366,
+        45
       ]
     },
     "감정": {

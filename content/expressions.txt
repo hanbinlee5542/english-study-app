@@ -74,3 +74,8 @@
 2|여행|set out|출발하다/길을 나서다/떠나다|We set out before sunrise.|우리는 해가 뜨기 전에 길을 나섰어요.|여행이나 긴 길을 시작하는 상황에 써요.|sets out;setting out
 3|일상|set aside|따로 떼어 놓다/따로 두다/비워 두다/할애하다|I set aside an hour to read every day.|저는 매일 한 시간을 독서 시간으로 따로 떼어 둬요.|특정 목적을 위해 시간이나 돈을 확보하는 상황이에요.|sets aside;setting aside
 3|일상|would rather|차라리 ~하겠다/차라리 하겠다/하는 편이 좋겠다/하는 게 낫겠다|I'd rather walk than wait for the bus.|버스를 기다리느니 차라리 걷겠어요.|선호하는 행동은 동사원형으로 말해요. 두 번째 선택은 than 뒤에 붙여요.|I'd rather;you'd rather;she'd rather;he'd rather;we'd rather;they'd rather
+2|직장|break room|휴게실/직원 휴게실|I left my lunch in the break room.|점심 도시락을 휴게실에 두고 왔어요.|직원들이 잠시 쉬거나 식사하는 방을 가리켜요.|break rooms
+4|직장|fall short of|~에 미치지 못하다/미치지 못하다/못 미치다/부족하다|Sales fell short of our target.|매출이 목표에 못 미쳤어요.|of 다음에 도달하지 못한 목표나 기준을 놓아요.|falls short of;fell short of;fallen short of;falling short of
+4|직장|turn a profit|이익을 내다/흑자를 내다/수익을 내다|The store finally turned a profit in May.|가게가 5월에 마침내 흑자를 냈어요.|장사나 사업을 해서 이익이 날 때 쓰는 표현이에요.|turns a profit;turned a profit;turning a profit
+4|직장|comply with|~을 준수하다/준수하다/따르다/지키다|We must comply with the new rules.|우리는 새 규정을 준수해야 해요.|with 다음에 법이나 규정, 요구 사항을 놓아요.|complies with;complied with;complying with
+3|직장|in writing|서면으로/글로/문서로|Please send your request in writing.|요청 사항은 서면으로 보내 주세요.|말로 주고받은 내용을 문서로 남기고 싶을 때 써요.

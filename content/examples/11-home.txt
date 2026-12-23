@@ -4,7 +4,7 @@ roof garage|The garage roof needs repairs.|차고 지붕을 수리해야 해요.
 ceiling|The ceiling is too high for me to reach.|제가 손을 뻗어도 닿지 않을 만큼 천장이 높아요.
 stairs basement|These stairs go down to the basement.|이 계단은 지하실로 내려가요.
 hall corner|At the end of the hall, turn the corner.|복도 끝에서 모퉁이를 도세요.
-balcony side|There's a balcony on the east side of the building.|건물 동쪽에 발코니가 있어요.
+balcony|There's a balcony on the east side of the building.|건물 동쪽에 발코니가 있어요.
 furniture comfortable|The furniture is old but comfortable.|가구가 낡았지만 편안해요.|가구 한 점은 a piece of furniture라고 해요.
 shelf|I found a towel on the shelf.|선반에서 수건 하나를 찾았어요.
 bottom|My keys were at the bottom of my bag.|열쇠가 가방 맨 밑에 있었어요.

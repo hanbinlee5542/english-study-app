@@ -43,7 +43,7 @@ good story|That's a good story.|좋은 이야기네요.
 bad food|The food smells bad.|음식에서 나쁜 냄새가 나요.
 purple crayon|Can I use the purple crayon?|보라색 크레용을 써도 될까요?
 hot soup|Be careful. The soup is hot.|조심하세요. 수프가 뜨거워요.
-slow bus|This bus is slow.|이 버스는 느려요.
+bus|This bus is slow.|이 버스는 느려요.
 here|Please sit here.|여기 앉으세요.
 there|Put the box over there.|상자를 저기에 놓으세요.
 cup tea|Would you like a cup of tea?|차 한 잔 하실래요?|차 한 잔은 a cup of tea, 두 잔은 two cups of tea라고 해요.
@@ -74,7 +74,7 @@ pen pencil but|I have a pencil but no pen.|연필은 있지만 펜은 없어요.
 eraser|Can I borrow your eraser?|지우개 좀 빌릴 수 있을까요?
 word|What does this word mean?|이 단어는 무슨 뜻이에요?
 body|Stretch your whole body.|온몸을 쭉 펴세요.
-face hand:hands|Wash your face and hands.|얼굴과 손을 씻으세요.
+hand:hands|Wash your face and hands.|얼굴과 손을 씻으세요.
 eye:eyes nose|Close your eyes and touch your nose.|눈을 감고 코를 만져 보세요.
 ear:ears|My ears are cold.|귀가 시려요.
 mouth|Open your mouth wide.|입을 크게 벌려 보세요.

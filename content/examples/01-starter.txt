@@ -1,0 +1,114 @@
+# 한 문장에 나온 표제어(필요 시 원형:활용형) | 영어 예문 | 우리말 뜻 | 첫 단어 팁 | 관련 표현
+house door red|Our house has a red door.|우리 집은 문이 빨간색이에요.
+wall clock on|The clock is on the wall.|시계가 벽에 걸려 있어요.|시계가 벽에 붙어 있으므로 on the wall이라고 해요.|a brick wall 벽돌담
+floor bag|My bag is on the floor.|가방이 바닥에 있어요.
+chair:chairs table two|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해요.
+room bed small|There's a small bed in my room.|제 방에는 작은 침대가 있어요.
+box shoe:shoes in|Your shoes are in the box.|네 신발은 상자 안에 있어.
+bottle green|The green bottle is empty.|초록색 병은 비었어요.
+key desk your|Is this the key to your desk?|이게 네 책상 열쇠야?
+ball under|The ball rolled under the bed.|공이 침대 밑으로 굴러갔어요.
+hat yellow|I like your yellow hat.|네 노란 모자가 마음에 들어.
+shirt blue boy|The boy in the blue shirt is my friend.|파란 셔츠를 입은 소년은 제 친구예요.
+coat long black|She wore a long black coat.|그녀는 긴 검은색 코트를 입었어요.
+dress girl pink|The girl is wearing a pink dress.|소녀가 분홍색 원피스를 입고 있어요.
+mom dad and|Mom and Dad are here.|엄마랑 아빠가 오셨어.
+family four our|There are four people in our family.|우리 가족은 네 명이에요.
+mother teacher|My mother is a teacher.|저희 어머니는 선생님이에요.
+father car white|My father has a white car.|저희 아버지는 흰색 차가 있어요.
+baby night|The baby slept all night.|아기가 밤새 잘 잤어요.
+brother tall very|My younger brother is very tall.|제 남동생은 키가 아주 커요.|brother만으로는 형인지 남동생인지 구별하지 않아요.|my older brother 손위 남자 형제
+sister she|She is my older sister.|그녀는 제 언니예요.|누나나 언니는 older sister, 여동생은 younger sister예요.
+son he|He is their only son.|그는 그 집 외아들이에요.
+daughter their|Their daughter is six years old.|그들의 딸은 여섯 살이에요.
+man young|A young man opened the door.|젊은 남자가 문을 열었어요.
+woman dog|The woman is walking her dog.|그 여자는 개를 산책시키고 있어요.
+child:children three|Three children are playing outside.|아이 셋이 밖에서 놀고 있어요.|child의 복수형은 children이에요.
+kid:kids|The kids are at home.|아이들은 집에 있어요.|일상 대화에서는 children 대신 kids를 자주 써요.
+name|How do you spell your name?|이름 철자가 어떻게 되세요?
+day nice|Have a nice day!|좋은 하루 보내세요!
+time now|Do you have time now?|지금 시간 있어요?
+year new|I started a new job this year.|올해 새 일을 시작했어요.
+today sunny|It's sunny today.|오늘은 날씨가 화창해요.
+tomorrow|See you tomorrow.|내일 봐요.
+yesterday rainy|It was rainy yesterday.|어제는 비가 왔어요.
+week seven|There are seven days in a week.|일주일은 7일이에요.
+month:months twelve|There are twelve months in a year.|일 년은 열두 달이에요.
+hour|I'll be back in an hour.|한 시간 후에 돌아올게요.|hour의 h는 소리가 나지 않아 앞에 an을 붙여요.
+minute:minutes five|Give me five minutes.|5분만 주세요.
+money some|I saved some money for the trip.|여행을 위해 돈을 조금 모았어요.
+picture draw|Draw a picture of your family.|가족 그림을 그려 보세요.
+big elephant|An elephant has big ears.|코끼리는 귀가 커요.
+good story|That's a good story.|좋은 이야기네요.
+bad food|The food smells bad.|음식에서 나쁜 냄새가 나요.
+purple crayon|Can I use the purple crayon?|보라색 크레용을 써도 될까요?
+hot soup|Be careful. The soup is hot.|조심하세요. 수프가 뜨거워요.
+slow bus|This bus is slow.|이 버스는 느려요.
+here|Please sit here.|여기 앉으세요.
+there|Put the box over there.|상자를 저기에 놓으세요.
+cup tea|Would you like a cup of tea?|차 한 잔 하실래요?|차 한 잔은 a cup of tea, 두 잔은 two cups of tea라고 해요.
+milk drink|I drink milk every morning.|저는 매일 아침 우유를 마셔요.
+bread cheese|Do we have bread and cheese?|우리 빵이랑 치즈 있어요?
+rice chicken eat|I often eat chicken and rice for lunch.|저는 점심으로 닭고기와 밥을 자주 먹어요.
+meat cook|Cook the meat for ten minutes.|고기를 10분 동안 익히세요.
+banana fruit|I have a banana every day. It's my favorite fruit.|저는 매일 바나나를 하나 먹어요. 제가 가장 좋아하는 과일이에요.
+grape:grapes|I washed the grapes.|포도를 씻었어요.|포도 한 알은 a grape, 여러 알은 grapes라고 해요.
+juice or|Would you like water or juice?|물과 주스 중 어느 걸 드릴까요?
+cookie candy|You can have a cookie or some candy.|쿠키 하나나 사탕을 조금 먹어도 돼.
+duck swim|Can a duck swim?|오리는 수영할 수 있나요?
+boat sea|We saw a little boat at sea.|바다에서 작은 배 한 척을 봤어요.
+plane sky|Look at that plane in the sky!|하늘에 있는 저 비행기를 봐!
+road map|Find this road on the map.|지도에서 이 도로를 찾아봐요.
+hotel at|I'll meet you at the hotel.|호텔에서 만나요.
+song sing|Let's sing a song together.|함께 노래를 불러요.
+dance|Can you show me that dance?|그 춤을 보여 줄 수 있어요?
+game movie|Shall we play a game or watch a movie?|게임을 할까요, 영화를 볼까요?
+cat pet|My first pet was a cat.|제 첫 반려동물은 고양이였어요.
+bird tree|There's a bird in the tree.|나무에 새가 한 마리 있어요.
+paint flower:flowers|I like to paint flowers.|저는 꽃 그림을 그리는 걸 좋아해요.
+jump rabbit|Can your rabbit jump that high?|네 토끼는 그렇게 높이 뛸 수 있어?
+star:stars moon|We saw the moon and the stars.|우리는 달과 별을 봤어요.
+school to|We walk to school every day.|우리는 매일 걸어서 학교에 가요.
+student class|One student missed class today.|오늘 학생 한 명이 수업에 빠졌어요.
+pen pencil but|I have a pencil but no pen.|연필은 있지만 펜은 없어요.
+eraser|Can I borrow your eraser?|지우개 좀 빌릴 수 있을까요?
+word|What does this word mean?|이 단어는 무슨 뜻이에요?
+body|Stretch your whole body.|온몸을 쭉 펴세요.
+face hand:hands|Wash your face and hands.|얼굴과 손을 씻으세요.
+eye:eyes nose|Close your eyes and touch your nose.|눈을 감고 코를 만져 보세요.
+ear:ears|My ears are cold.|귀가 시려요.
+mouth|Open your mouth wide.|입을 크게 벌려 보세요.
+tooth|My first tooth fell out today.|오늘 처음으로 이가 빠졌어요.|이가 여러 개일 때는 teeth라고 해요.
+foot|My left foot hurts.|왼발이 아파요.
+leg:legs horse|A horse has four legs.|말은 다리가 네 개예요.
+arm|Raise your right arm.|오른팔을 들어 보세요.
+sick sad|I felt sad when my dog was sick.|반려견이 아플 때 슬펐어요.
+tired not|I'm not tired yet.|아직 피곤하지 않아요.
+angry him|Are you angry with him?|그 사람한테 화났어요?
+you who|Who are you waiting for?|누구를 기다리고 있어요?
+them|I know them well.|저는 그들을 잘 알아요.
+his|His bike is outside.|그의 자전거는 밖에 있어요.
+yes|Yes, please.|네, 부탁해요.
+no|No, thank you.|아니요, 괜찮아요.
+then|I was ten years old then.|저는 그때 열 살이었어요.
+from nine|We're open from nine to five.|저희는 아홉 시부터 다섯 시까지 문을 열어요.|시작과 끝을 함께 말할 때 from A to B를 써요.
+for|This gift is for you.|널 위한 선물이야.
+with grandma|I live with my grandma.|저는 할머니와 함께 살아요.
+of mountain|We reached the top of the mountain.|우리는 산의 정상에 도착했어요.
+hello sir|Hello, sir. Can I help you?|안녕하세요, 손님. 도와드릴까요?|상대에게 정중하게 인사를 건넬 때 써요.
+hi grandpa|Hi, Grandpa!|할아버지, 안녕하세요!
+goodbye|It's time to say goodbye.|이제 작별 인사를 할 시간이에요.
+bye|Bye! See you soon!|잘 가! 곧 또 보자!
+wow balloon:balloons|Wow, look at all those balloons!|와, 저 많은 풍선 좀 봐!
+oh|Oh, I see.|아, 그렇군요.
+zero|The score is two to zero.|점수는 2대 0이에요.
+six eight|I get up at six and leave at eight.|저는 여섯 시에 일어나서 여덟 시에 나가요.
+ten eleven|The store opens at ten, not eleven.|그 가게는 열한 시가 아니라 열 시에 열어요.
+grass cow|The cow is eating grass.|소가 풀을 먹고 있어요.
+pig sheep|We saw a pig and two sheep.|돼지 한 마리와 양 두 마리를 봤어요.
+animal tiger|What animal has stripes like a tiger?|어떤 동물에게 호랑이 같은 줄무늬가 있나요?
+bear|A bear came out of the woods.|숲에서 곰이 한 마리 나왔어요.
+lion monkey|The monkey watched the lion from a tree.|원숭이는 나무 위에서 사자를 지켜봤어요.
+grandparent:grandparents|My grandparents live nearby.|조부모님은 근처에 사세요.|grandparent는 할아버지나 할머니 한 분을 가리켜요.
+mommy daddy|Mommy, where's Daddy?|엄마, 아빠는 어디 있어?
+lady|The lady in the blue coat smiled.|파란 코트를 입은 여자분이 미소를 지었어요.

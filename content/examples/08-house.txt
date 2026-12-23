@@ -1,0 +1,43 @@
+# 집
+stair:stairs attic|The stairs lead up to the attic.|계단이 다락방으로 이어져요.|한 단은 a stair, 여러 단이 이어진 계단은 stairs라고 해요.
+bathtub|The bathtub is next to the shower.|욕조는 샤워기 옆에 있어요.
+bath|I take a bath before bed.|저는 자기 전에 목욕해요.
+shampoo|We're out of shampoo.|샴푸가 다 떨어졌어요.
+rug couch|There's a small rug in front of the couch.|소파 앞에 작은 깔개가 있어요.
+armchair stool|She sat in an armchair and put her feet on a stool.|그녀는 팔걸이의자에 앉아서 발을 작은 스툴 위에 올렸어요.|팔걸이의자에 앉는다고 할 때 sit in an armchair라고 해요.
+bookcase carpenter|A carpenter made this bookcase.|목수가 이 책장을 만들었어요.
+bookshelf|The dictionary is on the top bookshelf.|사전은 맨 위 책꽂이에 있어요.
+cupboard|Put the cups back in the cupboard.|컵을 다시 찬장에 넣으세요.
+cabinet fridge|The cabinet above the fridge is empty.|냉장고 위 수납장은 비어 있어요.
+broom|I used a broom to sweep the floor.|빗자루로 바닥을 쓸었어요.
+purse|I keep my keys in my purse.|저는 열쇠를 핸드백에 넣고 다녀요.|미국에서 purse는 손에 들거나 어깨에 메는 가방을 가리키기도 해요.
+bell|The school bell rang at noon.|정오에 학교 종이 울렸어요.
+doorbell|Someone rang the doorbell.|누군가 초인종을 눌렀어요.
+dresser|My socks are in the dresser.|제 양말은 서랍장에 있어요.
+maker|The maker of this guitar lives nearby.|이 기타를 만든 사람은 근처에 살아요.
+cooker|I left the rice in the rice cooker.|밥을 밥솥에 두었어요.
+purifier|Can you turn on the air purifier?|공기청정기를 켜 줄래요?
+clothing|Pack some warm clothing.|따뜻한 옷을 좀 챙기세요.|개수를 말하려면 two items of clothing처럼 표현해요.
+trousers vest|His vest matches his trousers.|그의 조끼는 바지와 잘 어울려요.|미국에서는 바지를 가리킬 때 pants도 흔히 써요.
+shorts t-shirt|I wore shorts and a T-shirt to the beach.|저는 해변에 반바지와 티셔츠를 입고 갔어요.
+sneaker:sneakers shoelace|One shoelace on my sneakers came loose.|운동화 끈 하나가 풀렸어요.
+slipper:slippers|I wear slippers in the house.|집에서는 실내화를 신어요.
+sandal:sandals|I bought a pair of sandals for the trip.|여행 갈 때 신을 샌들 한 켤레를 샀어요.
+hoodie sweatshirt|Would you like a hoodie or a sweatshirt without a hood?|후드 티와 모자 없는 맨투맨 중 어떤 게 좋아요?
+cardigan blouse|She wore a cardigan over her blouse.|그녀는 블라우스 위에 카디건을 걸쳤어요.
+parka|It's cold enough for a parka.|파카를 입어야 할 만큼 추워요.
+apron baker|The baker put on a clean apron.|제빵사가 깨끗한 앞치마를 둘렀어요.
+bracelet|I made a bracelet with glass beads.|유리구슬로 팔찌를 만들었어요.
+tote grocery shopping|I use this tote for grocery shopping.|저는 장을 보러 갈 때 이 가방을 써요.
+overcoat collar|He turned up the collar of his overcoat.|그는 외투 깃을 세웠어요.
+bra|I need a new sports bra for running.|달릴 때 입을 새 스포츠 브라가 필요해요.
+stripe denim|My denim jacket has a white stripe down the back.|제 청재킷 등에는 흰색 줄무늬가 하나 있어요.
+striped polka-dot|Do you like the striped skirt or the polka-dot one?|줄무늬 치마와 물방울무늬 치마 중 어느 게 좋아요?
+spotted|We saw a spotted dog at the park.|공원에서 얼룩무늬 개를 봤어요.
+# 매장에서
+storefront florist|The florist decorated the storefront with roses.|꽃집 주인이 장미로 가게 앞을 꾸몄어요.
+checkout|There was a long line at the checkout.|계산대 앞에 줄이 길게 늘어서 있었어요.
+till shopkeeper|The shopkeeper put the cash in the till.|가게 주인이 현금을 금전 등록기에 넣었어요.
+superstore|We bought a desk at a furniture superstore.|가구 대형 매장에서 책상을 샀어요.
+drugstore|Is there a drugstore nearby?|근처에 약국이 있나요?|미국에서는 약 외에도 생활용품 등을 파는 가게를 뜻해요.
+boutique outfit|I found a new outfit at a little boutique.|작은 옷 가게에서 새로 입을 옷 한 벌을 찾았어요.

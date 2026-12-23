@@ -1,0 +1,31 @@
+# 카페와 식당
+breadstick|Can I have another breadstick?|막대 빵 하나 더 주실 수 있어요?
+burger fries|I'd like a burger and fries.|햄버거와 감자튀김 주세요.
+kiwi mango smoothie|This smoothie has kiwi and mango in it.|이 스무디에는 키위와 망고가 들어가요.
+milkshake donut|He ordered a donut and a chocolate milkshake.|그는 도넛 하나와 초콜릿 밀크셰이크를 주문했어요.
+latte iced|Could I get an iced latte to go?|아이스 라테 한 잔 포장해 주실래요?|포장 주문은 끝에 to go를 붙여 말해요.
+veggie omelet|I'll have the veggie omelet.|저는 채소 오믈렛으로 할게요.|veggie는 일상에서 vegetable을 줄여 부르는 말이에요.
+mint|Would you like some mint in your tea?|차에 민트를 좀 넣어 드릴까요?
+barista cappuccino|The barista made a heart on my cappuccino.|바리스타가 제 카푸치노에 하트를 그려 줬어요.
+espresso americano|An americano is espresso with added water.|아메리카노는 에스프레소에 물을 더한 음료예요.
+chai matcha|Do you prefer chai or matcha?|차이가 좋아요, 말차가 좋아요?
+cider|We drank warm apple cider.|우리는 따뜻한 사과 음료를 마셨어요.
+bagel|Can you toast my bagel?|베이글을 살짝 구워 주실래요?
+burrito taco|Would you like a burrito or a taco?|부리토와 타코 중 무엇을 드릴까요?
+cheeseburger|Can I get a cheeseburger without onions?|양파를 뺀 치즈버거로 주실래요?
+spaghetti|We made spaghetti with tomato sauce.|토마토소스로 스파게티를 만들었어요.
+curry|This curry is a little spicy.|이 카레는 조금 매워요.
+ramen dumpling:dumplings|I ordered ramen and three dumplings.|라면과 만두 세 개를 주문했어요.
+sushi|Let's get sushi for lunch.|점심으로 초밥을 먹어요.
+brownie cheesecake|We shared a brownie and a slice of cheesecake.|브라우니 하나와 치즈케이크 한 조각을 나눠 먹었어요.
+muffin croissant|I'll take a muffin and a plain croissant.|머핀 하나와 기본 크루아상 하나 주세요.
+scone|The scone came with cream and jam.|스콘에 크림과 잼이 함께 나왔어요.
+chopstick|I dropped one chopstick.|젓가락 한 짝을 떨어뜨렸어요.|한 짝이면 one chopstick, 한 벌이면 a pair of chopsticks예요.
+restroom|Excuse me, where's the restroom?|실례하지만 화장실이 어디예요?|미국에서 식당이나 역의 화장실을 찾을 때 쓰기 좋은 표현이에요.
+cab|Can you call a cab for me?|택시 한 대 불러 주시겠어요?
+id|May I see your ID?|신분증을 보여 주시겠어요?|ID는 두 글자를 각각 읽어요.
+guidebook|The guidebook has a map of the city.|안내서에 시내 지도가 있어요.
+cottage|We rented a cottage by the lake.|호숫가에 작은 시골집을 빌렸어요.
+villa|The villa has a pool.|그 별장에는 수영장이 있어요.
+campsite|Is there a shower at the campsite?|야영지에 샤워 시설이 있나요?
+agent|A travel agent booked our flights.|여행사 직원이 우리 비행기 표를 예약해 줬어요.

@@ -5,7 +5,6 @@ import {indexPhrases} from './anchors'
 import words from './featured.txt?raw'
 import secondary from './featured-senses.txt?raw'
 import phrases from './sentences.txt?raw'
-import usage from './usage.txt?raw'
 import long from './long.txt?raw'
 
 function parse(file:string){
@@ -46,14 +45,6 @@ export function loadLexicon(text:string){
  const data=parseTsv(text)
  baseItems.splice(handpicked.length)
  for(const entry of data)baseItems.push(entry)
- const byName=new Map(baseItems.filter(i=>i.level===1).map(i=>[i.en,i]))
- for(const [en,pos,context,example,exampleKo,tip] of parse(usage)){
-  const item=byName.get(en)
-  if(!item)continue
-  const sense=item.senses?.find(s=>s.pos===pos)
-  if(sense)Object.assign(sense,{context,example,exampleKo,tip})
-  if(item.pos===pos)Object.assign(item,{context,example,exampleKo,tip})
- }
  for(const build of indexes)build(baseItems)
  indexRelations(baseItems,links)
 }
@@ -63,16 +54,16 @@ export function loadLessons(lessons:Item[]){
 }
 function parseTsv(text:string):Item[]{
  return text.trim().split(/\r?\n/).filter(Boolean).map(line=>{
-  const [grade,topic,pos,en,gloss,ipa,data]=line.split('\t')
+  const [grade,topic,pos,en,gloss,ipa,data,example,exampleKo,tip,related,context]=line.split('\t')
   const [ko,...meanings]=gloss.split('/')
   const topics=topic.split('/')
   const item={id:itemId(en),grade:Number(grade),topic:topics[0],topics,pos,en,ko,meanings,ipa,level:1}
-  if(!data)return item
+  if(!data)return example?{...item,example,exampleKo,tip,related,context}:item
   const rows:string[][]=JSON.parse(data)
-  const senses:Sense[]=rows.map(([g,t,p,k,context,example,exampleKo,pron,spelling])=>{
+  const senses:Sense[]=rows.map(([g,t,p,k,context,example,exampleKo,pron,spelling,tip,related])=>{
    const [ko,...meanings]=k.split('/')
    const topics=t.split('/')
-   return {en:spelling||en,grade:+g,topic:topics[0],topics,pos:p,ko,meanings,context,example,exampleKo,ipa:pron||ipa}
+   return {en:spelling||en,grade:+g,topic:topics[0],topics,pos:p,ko,meanings,context,example,exampleKo,ipa:pron||ipa,tip,related}
   })
   return {...item,...senses[0],senses}
  })

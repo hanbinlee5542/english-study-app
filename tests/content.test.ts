@@ -1,5 +1,5 @@
 import {expect,it} from 'vitest'
-import {readFileSync} from 'node:fs'
+import {readdirSync,readFileSync} from 'node:fs'
 import {grammarIndex,grammar} from '../src/content/grammar'
 import {decodeLessons} from '../src/content/lessons'
 import {baseItems,loadLexicon,loadLessons} from '../src/content/bank'
@@ -18,6 +18,7 @@ import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
 import {artwork} from '../src/ui/Picture'
 import {check,imageConcepts,normalize} from '../src/domain/grade'
+import {hintsFor,maskedExample} from '../src/domain/hints'
 
 loadLexicon(readFileSync('public/data/words.tsv','utf8'))
 loadLessons(decodeLessons(readFileSync('public/data/lessons.bin')))
@@ -200,6 +201,56 @@ it('C01 counts distinct headwords once across grades and excludes inflection fam
  expect([...grades.values()].filter(v=>v<=3).length).toBe(stats.basic)
  expect(stats.basic).toBeGreaterThanOrEqual(3000)
  expect(words.filter(i=>!i.ipa).map(i=>i.en)).toEqual([])
+})
+it('C02, F04, C06 verifies bilingual examples against the learner dictionary and counts unique pairs',()=>{
+ const report=JSON.parse(readFileSync('public/data/lexicon.json','utf8')).examples
+ const pairs=new Set<string>()
+ const missingByGrade=Array(7).fill(0)
+ const dictionary=new Map(baseItems.filter(i=>i.level===1).map(i=>[i.en.toLowerCase(),i]))
+ let spellings=0
+ for(const word of dictionary.values()){
+  const entries=word.senses??[word]
+  if(entries.every(s=>s.example&&s.exampleKo))spellings++
+  else missingByGrade[word.grade]++
+  for(const sense of entries){
+   if(!sense.example&&!sense.exampleKo)continue
+   if(!sense.example||!sense.exampleKo)throw Error('Incomplete bilingual example '+word.en)
+   pairs.add(sense.example.toLowerCase().trim()+'\t'+sense.exampleKo.trim())
+  }
+ }
+ expect(report).toEqual({spellings,pairs:pairs.size,missingByGrade})
+ expect(missingByGrade.slice(0,2)).toEqual([0,0])
+ expect(findWord('toilet')?.related).toContain("Where's the restroom?")
+ expect(inSense(findWord('toilet')!,'변기').related).toBeFalsy()
+ for(const file of readdirSync('content/examples').filter(f=>f.endsWith('.txt'))){
+  for(const row of readFileSync('content/examples/'+file,'utf8').split(/\r?\n/)){
+   if(!row||row.startsWith('#'))continue
+   const [targets,en,ko]=row.split('|')
+   for(const ref of targets.toLowerCase().split(' ')){
+    const [base,token=base]=ref.split(':')
+    const word=dictionary.get(base)
+    if(!word||word.example!==en||word.exampleKo!==ko)throw Error('Mismatched example '+ref)
+    if(!formCandidates(token).some(i=>i.id===word.id))throw Error('Check example inflection '+ref)
+   }
+  }
+ }
+})
+it('F03 allows a spelling example without giving away the word or an inflected form',()=>{
+ const child=findWord('child')!
+ expect(hintsFor(child,question(child,'spelling',baseItems)).example).toBe('Three _____ are playing outside.')
+ expect(maskedExample(findWord('chair')!)).toContain('two _____.')
+ expect(maskedExample({...child,example:'One child and five children.'})).toBe('One _____ and five _____.')
+ expect(maskedExample({...child,example:'Child!'})).toBe('')
+ expect(maskedExample({...child,example:'I have a pencil.'})).toBe('')
+ const holiday=inSense(findWord('book')!,'예약하다')
+ expect(maskedExample(holiday)).toBe("I'd like to _____ a room for two nights.")
+ expect(hintsFor(holiday,question(holiday,'spelling',baseItems)).example).toBe('')
+ expect(hintsFor(holiday,question(holiday,'choice',baseItems)).example).toBe('')
+ const pickup=baseItems.find(i=>i.en==='pick up')!
+ expect(maskedExample({...pickup,example:'I picked up the tickets.'})).toBe('I _____ the tickets.')
+ for(const type of ['listen','dictate','speak'] as const){
+  expect(hintsFor(child,question(child,type,baseItems))).toMatchObject({example:'',tip:''})
+ }
 })
 
 it('C02, F04 keeps aligned English and Korean segments, matching particles and alternative forms',()=>{

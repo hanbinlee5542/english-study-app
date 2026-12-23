@@ -1,0 +1,43 @@
+# 자연과 동물
+air countryside|The air is fresh in the countryside.|시골은 공기가 상쾌해요.
+earth ocean|The ocean covers most of the Earth.|바다는 지구 표면의 대부분을 덮고 있어요.|행성 이름으로 쓸 때 Earth라고도 적어요.
+ground leaf:leaves autumn|In autumn, leaves fall to the ground.|가을이 되면 나뭇잎이 땅에 떨어져요.
+hill grow wildflower:wildflowers|Wildflowers grow on the hill.|언덕에 들꽃이 자라요.
+sand summer|We played in the sand all summer.|우리는 여름 내내 모래밭에서 놀았어요.
+fire winter|In winter, we sit by the fire.|겨울이면 우리는 난롯불 곁에 앉아요.
+rainbow|A rainbow appeared after the rain.|비가 그친 뒤 무지개가 떴어요.
+puppy kitten|The puppy and the kitten are asleep.|강아지와 새끼 고양이가 잠들어 있어요.
+goat brown|A brown goat stood by the fence.|갈색 염소가 울타리 옆에 서 있었어요.
+frog turtle|The frog jumped over the turtle.|개구리가 거북이를 뛰어넘었어요.
+snake|We saw a snake in the grass.|풀숲에서 뱀을 봤어요.
+zebra giraffe|A giraffe is taller than a zebra.|기린은 얼룩말보다 키가 커요.
+penguin swimming|The penguin is good at swimming.|펭귄은 수영을 잘해요.
+panda|The panda is eating bamboo.|판다가 대나무를 먹고 있어요.
+kangaroo tail|A kangaroo has a strong tail.|캥거루는 꼬리에 힘이 세요.
+whale dolphin|Was that a whale or a dolphin?|저건 고래였어요, 돌고래였어요?
+shark|The shark swam past the boat.|상어가 배 옆을 헤엄쳐 지나갔어요.
+fox wild|I've never seen a wild fox.|야생 여우를 본 적이 없어요.
+deer|Two deer crossed the road.|사슴 두 마리가 길을 건넜어요.|deer는 한 마리든 여러 마리든 모양이 같아요.
+wolf gray|A gray wolf looked back at us.|회색 늑대가 우리를 돌아봤어요.
+bee butterfly|A bee and a butterfly landed on the same flower.|벌과 나비가 같은 꽃에 내려앉았어요.
+insect ant spider|An ant is an insect, but a spider isn't.|개미는 곤충이지만 거미는 아니에요.
+cloudy windy|It was cloudy and windy at the beach.|해변은 흐리고 바람이 불었어요.
+snowy|I stay indoors on snowy days.|저는 눈이 오는 날에는 실내에 있어요.
+# 가족과 이웃
+king queen|The king and queen waved from the balcony.|왕과 왕비가 발코니에서 손을 흔들었어요.
+prince princess|The prince and the princess lived in a castle.|왕자와 공주는 성에 살았어요.
+president flag|The president stood next to the flag.|대통령은 국기 옆에 서 있었어요.
+rich poor|The story is about a rich man and a poor man.|부자와 가난한 남자에 관한 이야기예요.
+grandson granddaughter|They have one grandson and one granddaughter.|그들에게는 손자와 손녀가 한 명씩 있어요.
+grandchild|I was their first grandchild.|제가 두 분의 첫 손주였어요.
+nephew niece|My niece is a year older than my nephew.|제 여자 조카는 남자 조카보다 한 살 많아요.
+teen:teens|The library has a book club for teens.|도서관에 십 대를 위한 독서 모임이 있어요.
+twin|Can you tell me and my twin apart?|저와 제 쌍둥이 형제를 구별할 수 있나요?
+boyfriend girlfriend|My boyfriend and I had lunch with my brother and his girlfriend.|남자 친구와 저는 오빠 커플과 점심을 먹었어요.
+gentleman|The gentleman held the door open for me.|그 신사분이 제가 지나갈 수 있게 문을 잡아 주셨어요.
+male female|The form has boxes marked male and female.|양식에는 남성과 여성으로 표시된 칸이 있어요.
+roommate lot|My roommate and I have a lot in common.|저와 룸메이트는 공통점이 많아요.
+bit|I'm a bit hungry.|조금 배가 고파요.|a bit은 형용사 앞에서 정도를 약하게 해요.
+moment|Can I talk to you for a moment?|잠깐 이야기할 수 있어요?
+midday|The sun was high at midday.|정오에는 해가 높이 떠 있었어요.
+beginning|Let's read the story from the beginning.|이야기를 처음부터 읽어 봐요.

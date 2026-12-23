@@ -96,3 +96,5 @@ hold|1|일상|동사|잡다/들다/쥐다/붙들다|손에서 물건을 놓지 �
 hold|2|쇼핑|동사|맡아 두다/보관하다/따로 두다/남겨 두다|손님이 나중에 사러 올 때까지|Could you hold this for me until six?|여섯 시까지 이걸 따로 맡아 주실래요?
 hold|3|직장/사회|동사|열다/개최하다/주최하다|모임이나 행사를 준비할 때|We hold a meeting every Friday.|우리는 금요일마다 회의를 열어요.
 hold|3|일상/음식|동사|담을 수 있다/수용하다/들어가다|용기의 크기나 공간의 정원|This bottle can hold two liters.|이 병에는 2리터가 들어가요.
+toilet|1|일상/여행|명사|화장실|볼일을 보러 가는 장소|I need to go to the toilet.|화장실에 가야 해요.
+toilet|1|일상|명사|변기/양변기|욕실에서 물을 내려 쓰는 설비|The toilet is next to the bathtub.|변기는 욕조 옆에 있어요.

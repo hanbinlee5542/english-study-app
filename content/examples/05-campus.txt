@@ -1,0 +1,53 @@
+# 학교와 직장
+classroom twenty|There are twenty students in the classroom.|교실에 학생 스무 명이 있어요.
+notebook dictionary between|Your notebook is between the dictionary and the lamp.|네 공책은 사전과 전등 사이에 있어.
+homework math tonight|I have math homework tonight.|오늘 밤에 할 수학 숙제가 있어요.|homework는 셀 수 없는 명사예요. 숙제 하나는 a homework assignment라고 해요.
+study science exam|Let's study for the science exam.|과학 시험공부를 같이 해요.
+question understand repeat|I didn't understand the question. Could you repeat it?|질문을 이해하지 못했어요. 다시 말씀해 주실래요?
+alphabet English teach|I teach kids the English alphabet.|저는 아이들에게 영어 알파벳을 가르쳐요.|teach 뒤에 배우는 사람과 내용을 순서대로 붙일 수 있어요.
+marker ruler|Use a ruler and a black marker.|자와 검은색 마커펜을 사용하세요.
+bookstore library behind|The bookstore is behind the library.|서점은 도서관 뒤에 있어요.
+college ago|I started college two years ago.|저는 2년 전에 대학에 입학했어요.|미국에서 go to college는 대학에 다닌다는 뜻이에요.
+university Korean|She studies Korean at a university in Seoul.|그녀는 서울의 한 대학교에서 한국어를 공부해요.
+classmate example|My classmate gave me a good example.|같은 반 친구가 좋은 예를 들어 줬어요.
+idea problem|I have an idea for solving this problem.|이 문제를 풀 방법이 하나 떠올랐어요.
+spell slowly|Could you spell your name slowly?|이름 철자를 천천히 말씀해 주시겠어요?
+guess|Can you guess the answer?|답을 짐작할 수 있나요?
+smart quickly|Our dog is smart and learns quickly.|우리 개는 똑똑해서 금방 배워요.
+office third|My office is on the third floor.|제 사무실은 3층에 있어요.
+business|My aunt runs a small business.|이모는 작은 사업을 하세요.
+company factory worker:workers hundred|The company has a hundred factory workers.|그 회사에는 공장 근로자가 100명 있어요.
+email meeting|I'll send you an email after the meeting.|회의가 끝나면 이메일을 보낼게요.
+manager salesperson|The salesperson asked the manager for help.|판매원이 관리자에게 도움을 청했어요.
+boss workplace|My boss showed me around my new workplace.|상사가 새 직장을 안내해 줬어요.
+doctor nurse hospital|My dad is a nurse and my mom is a doctor at the same hospital.|아빠는 간호사이고 엄마는 같은 병원에서 의사로 일하세요.
+police someone|Someone called the police.|누군가 경찰을 불렀어요.|경찰 전체를 부를 땐 the police, 한 명은 a police officer라고 해요.
+dentist twice|I see the dentist twice a year.|저는 일 년에 두 번 치과 진료를 받아요.
+leader each|Each group needs a leader.|각 모둠에는 리더가 필요해요.
+laptop screen|My laptop screen is dark.|제 노트북 화면이 어두워요.
+Internet without|Can I use this app without the Internet?|인터넷 없이 이 앱을 쓸 수 있나요?
+website password|I forgot my password for this website.|이 웹사이트의 비밀번호를 잊어버렸어요.
+app|The app helps me remember new words.|그 앱은 새 단어를 기억하는 데 도움이 돼요.
+# 몸과 마음
+neck shoulder:shoulders|Slowly move your neck and shoulders.|목과 어깨를 천천히 움직이세요.
+finger:fingers toe:toes|My fingers and toes are cold.|손가락과 발가락이 시려요.
+knee hurt:hurts|My left knee hurts when I walk.|걸으면 왼쪽 무릎이 아파요.|아픈 부위를 주어로 두고 hurts를 붙일 수 있어요.
+stomach|I can hear my stomach growling.|배에서 꼬르륵 소리가 나는 게 들려요.
+health heart|They talked about heart health.|그들은 심장 건강에 관해 이야기했어요.
+lip|I bit my lower lip.|아랫입술을 깨물었어요.
+medicine fever|He took some medicine for his fever.|그는 열이 나서 약을 먹었어요.|약을 먹는다고 말할 때는 take medicine이라고 해요.
+headache|I have a headache.|머리가 아파요.
+pain|Do you feel any pain in your back?|허리에 통증이 있나요?
+cry|The baby started to cry.|아기가 울기 시작했어요.
+ill because|I stayed home because I was ill.|저는 아파서 집에 있었어요.
+sleepy during|I felt sleepy during the movie.|영화를 보는 동안 졸렸어요.
+feeling:feelings|It's hard to talk about my feelings.|제 감정을 말하기가 어려워요.
+luck|Good luck on your exam!|시험 잘 봐요!
+hate|I hate waiting in line.|저는 줄 서서 기다리는 걸 정말 싫어해요.
+afraid|Are you afraid of spiders?|거미가 무서워요?|afraid of 뒤에 두려워하는 대상을 붙여요.
+scared|I was scared when the lights went out.|불이 꺼졌을 때 무서웠어요.
+sorry okay|I'm sorry. Are you okay?|미안해요. 괜찮아요?
+glad|I'm glad you're here.|와 주셔서 기뻐요.
+excited|We're excited about the trip.|우리는 여행을 앞두고 신이 났어요.
+bored easily|I get bored easily.|저는 쉽게 지루해져요.|내가 지루함을 느끼면 bored, 무언가가 지루함을 주면 boring이에요.
+shy quite|I was quite shy as a child.|저는 어릴 때 수줍음이 꽤 많았어요.

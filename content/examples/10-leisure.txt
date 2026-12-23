@@ -1,0 +1,52 @@
+# 여가, 주변 기기, 생활 표현
+swing|Swing your arms as you walk.|걸으면서 팔을 흔들어 보세요.
+slide|Watch the penguins slide across the ice.|펭귄들이 얼음 위를 미끄러져 가는 모습을 보세요.
+shoot|I learned how to shoot an arrow.|화살을 쏘는 법을 배웠어요.
+spin|The wheels spin faster as we ride downhill.|우리가 내리막길을 달리면 바퀴가 더 빨리 돌아요.
+textbook quiz|Read page ten of your textbook before the quiz.|쪽지 시험 전에 교과서 10쪽을 읽으세요.
+calculator worksheet|Can we use a calculator for this worksheet?|이 학습지를 풀 때 계산기를 써도 돼요?
+workbook|Open your workbook to page twelve.|문제집 12쪽을 펴세요.
+flashcard:flashcards|I use flashcards to study new words.|새 단어를 외울 때 낱말 카드를 써요.
+sketchbook paintbrush|I packed a sketchbook and a paintbrush.|스케치북과 그림붓을 챙겼어요.
+aside|Please step aside for a moment.|잠시 옆으로 비켜 주세요.
+suppose|I suppose you're right.|네 말이 맞는 것 같아.|단정하지 않고 조심스럽게 의견을 말할 때 I suppose를 써요.
+rely|You can rely on me.|저를 믿고 의지해도 돼요.|의지하는 대상은 rely on 뒤에 놓아요.
+tv volume|Can you turn down the TV volume?|텔레비전 소리를 좀 줄여 줄래요?
+wi-fi|Is there free Wi-Fi here?|여기 무료 와이파이가 있나요?
+manual adapter|The manual shows which adapter to use.|설명서에 어떤 어댑터를 써야 하는지 나와 있어요.
+librarian|The librarian helped me find a book.|사서가 책을 찾는 걸 도와줬어요.
+scientist|My aunt is a scientist who studies the ocean.|우리 이모는 바다를 연구하는 과학자예요.
+hairdresser|My hairdresser works near the station.|제 머리를 해 주는 미용사는 역 근처에서 일해요.
+diver|The diver took photos underwater.|잠수부가 물속에서 사진을 찍었어요.
+hockey|They play hockey on the frozen lake.|그들은 얼어붙은 호수에서 하키를 해요.
+badminton racket|May I borrow your badminton racket?|배드민턴 라켓 좀 빌려도 돼요?
+softball|My daughter plays softball after school.|제 딸은 방과 후에 소프트볼을 해요.
+bowling|Let's go bowling this Friday.|이번 금요일에 볼링 치러 가요.
+skiing snowboarding|I like skiing more than snowboarding.|저는 스노보드보다 스키 타는 걸 좋아해요.
+skateboard skateboarding|I borrowed a skateboard to try skateboarding.|스케이트보드를 타 보려고 보드를 빌렸어요.
+jogging|I go jogging twice a week.|일주일에 두 번 조깅을 해요.
+gardening photography|Her hobbies are gardening and photography.|그녀의 취미는 정원 가꾸기와 사진 촬영이에요.
+frisbee|We threw a frisbee in the park.|공원에서 원반을 던지며 놀았어요.
+karaoke|We went to a karaoke room after dinner.|저녁을 먹고 노래방에 갔어요.
+seashell|I found a pink seashell on the beach.|해변에서 분홍색 조개껍데기를 발견했어요.
+bench jog|I jog to that bench and back.|저 벤치까지 가볍게 뛰었다가 돌아와요.
+cellphone|I left my cellphone at home.|휴대 전화를 집에 두고 왔어요.
+telephone handset|She picked up the telephone handset.|그녀는 전화기 수화기를 들었어요.
+webcam headset|I tested my webcam and headset before the call.|통화 전에 웹캠과 헤드셋을 점검했어요.
+earbud|I lost one earbud on the train.|기차에서 이어버드 한 쪽을 잃어버렸어요.
+smartwatch|My smartwatch counts my steps.|스마트워치가 제 걸음 수를 세요.
+console|We connected the game console to the TV.|게임기를 TV에 연결했어요.
+scanner|The scanner is next to the printer.|스캐너가 프린터 옆에 있어요.
+stereo cord|The power cord for the stereo is too short.|스테레오 전원 코드가 너무 짧아요.
+timer|Set a timer for ten minutes.|타이머를 10분으로 맞추세요.
+flash selfie|Let's take a selfie without the flash.|플래시를 끄고 셀카를 찍어요.
+emoji|She sent me a heart emoji.|그녀가 하트 이모지를 보내 줬어요.
+voicemail|I left a voicemail for my teacher.|선생님께 음성 메시지를 남겼어요.
+inbox|Check your inbox for the code.|받은 편지함에서 코드를 확인하세요.
+ringtone|I changed my ringtone yesterday.|어제 전화 벨소리를 바꿨어요.
+replay|Can you replay the last part?|마지막 부분을 다시 재생해 줄래요?
+dial|Dial zero for the front desk.|안내 데스크에 연결하려면 0번을 누르세요.
+worse|Today's traffic is worse than yesterday's.|오늘은 어제보다 차가 더 밀려요.
+worst|That was the worst day of our trip.|그날이 우리 여행 중 최악의 하루였어요.
+earlier|I woke up earlier than usual.|평소보다 일찍 일어났어요.
+earliest|Who gets up the earliest in your family?|가족 중 누가 가장 일찍 일어나요?

@@ -14,6 +14,8 @@
 .library-kinds button{border-radius:20px;background:transparent;min-height:38px;padding:7px 13px}
 .library-kinds button:last-child{margin-left:auto}
 .library-summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.library-summary .text-action{font-size:.87rem}
+.entry-main small.match-excerpt{border-left:2px solid var(--line);padding:0 8px;color:var(--muted);line-height:1.65}
 .search{position:relative;display:flex;align-items:center;flex:1;min-width:135px}
 .search svg{position:absolute;left:15px;color:var(--faint)}
 .search input[type=search]{padding:11px 13px 11px 43px;background:var(--soft)}

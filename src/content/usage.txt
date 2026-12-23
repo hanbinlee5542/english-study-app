@@ -1,4 +1,5 @@
-# 영어|한정할 품사|문맥|예문|뜻|학습 팁
+# 영어|한정할 품사(필요하면 :대표 뜻)|문맥|예문|뜻|학습 팁|관련 표현
+toilet|명사:화장실|볼일을 보러 가는 장소|I need to go to the toilet.|화장실에 가야 해요.|미국에서는 공공장소에서 화장실을 물어볼 때 restroom을 자주 써요.|Where's the restroom? 화장실이 어디예요?
 a|관사|처음 말하는 한 가지|I need a pen.|펜 한 자루가 필요해요.|다음 단어가 자음 소리로 시작하면 a를 써요. a university는 첫소리가 /j/예요.
 an|관사|처음 말하는 한 가지|She ate an apple.|사과를 하나 먹었어요.|모음 소리 앞에는 an을 써요. hour는 h가 묵음이라 an hour예요.
 the|관사|서로 아는 특정 대상|Please shut the door.|문을 닫아 주세요.|어느 문인지 두 사람이 모두 알 때 the를 붙여요.

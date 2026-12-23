@@ -4,7 +4,7 @@ import {inSense} from './senses'
 const lower=(value:string)=>value.normalize('NFKC').toLowerCase().replace(/[‘’]/g,"'").replace(/\s+/g,' ').trim()
 const compact=(s:string)=>s.replace(/[\s~∼]/g,'')
 type Entry=Item|Sense
-type SearchFields={en:string,ko:string,aliases:string[],short:string,alternates:string[],extra:string}
+type SearchFields={en:string,ko:string,aliases:string[],short:string,alternates:string[],metadata:string,extra:string}
 const terms=new WeakMap<Entry,SearchFields>()
 const notes=new WeakMap<Meta,string>()
 function index(i:Entry,base:Item){
@@ -12,8 +12,9 @@ function index(i:Entry,base:Item){
  if(!data){
   const en=lower(i.en??base.en),ko=lower(i.ko)
   const aliases=[...(i.meanings??[]),...(base.alt??[])].map(lower)
-  const extra=lower([base.grammar,i.topic,i.context,i.example,i.exampleKo,i.pos,i.variants,i.related,...(i.topics??[])].filter(Boolean).join('\u0001'))
-  data={en,ko,aliases,short:compact(ko),alternates:aliases.map(compact),extra}
+  const metadata=lower([base.grammar,i.topic,i.context,i.pos,i.variants,...(i.topics??[])].filter(Boolean).join('\u0001'))
+  const extra=lower([i.example,i.exampleKo,i.related,i.tip].filter(Boolean).join('\u0001'))
+  data={en,ko,aliases,short:compact(ko),alternates:aliases.map(compact),metadata,extra}
   terms.set(i,data)
  }
  return data
@@ -36,8 +37,12 @@ type SearchOptions={
 }
 const END=5
 export function searchLibrary(source:Item[],meta:Record<string,Meta>,query:string,options:SearchOptions={}){
+ const {direct,examples}=libraryMatches(source,meta,query,options)
+ return examples.length?[...direct,...examples]:direct
+}
+export function libraryMatches(source:Item[],meta:Record<string,Meta>,query:string,options:SearchOptions={}){
  const needle=lower(query)
- if(!needle&&!options.topic&&options.grade==null)return source
+ if(!needle&&!options.topic&&options.grade==null)return {direct:source,examples:[] as Item[]}
  const spelling=query.normalize('NFKC').trim()
  const korean=/[가-힣]/.test(needle)?compact(needle):''
  const forms=new Map<string,Set<string>>()
@@ -53,11 +58,11 @@ export function searchLibrary(source:Item[],meta:Record<string,Meta>,query:strin
  }
  function score(entry:Entry,item:Item){
   if(!needle)return 0
-  const {en,ko,aliases,short,alternates,extra}=index(entry,item)
+  const {en,ko,aliases,short,alternates,metadata,extra}=index(entry,item)
   if(en===needle||ko===needle||korean&&short===korean)return 0
   if(forms.get(item.id)?.has(entry.ko)||aliases.includes(needle)||korean&&alternates.includes(korean))return 1
   if(en.startsWith(needle)||ko.startsWith(needle)||aliases.some(v=>v.startsWith(needle)))return 2
-  if(en.includes(needle)||ko.includes(needle)||aliases.some(v=>v.includes(needle)))return 3
+  if(en.includes(needle)||ko.includes(needle)||aliases.some(v=>v.includes(needle))||metadata.includes(needle))return 3
   if(extra.includes(needle))return 4
   return END
  }
@@ -83,7 +88,11 @@ export function searchLibrary(source:Item[],meta:Record<string,Meta>,query:strin
   }
   if(best<END)rank[best].push(inSense(item,gloss))
  }
- return rank.flat()
+ return {direct:rank.slice(0,4).flat(),examples:rank[4]}
+}
+export function matchedExcerpt(item:Item,query:string){
+ const needle=lower(query)
+ return [item.example,item.exampleKo,item.related,item.tip].find(field=>field&&lower(field).includes(needle))
 }
 
 /** Explain an exact secondary match without replacing the canonical headword. */

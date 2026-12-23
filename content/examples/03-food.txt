@@ -1,0 +1,43 @@
+# 아침과 외식
+breakfast cereal|We had cereal for breakfast.|아침으로 시리얼을 먹었어요.|아침으로 무엇을 먹었는지 말할 때 for breakfast를 써요.
+lunch sandwich|I packed a sandwich for lunch.|점심으로 먹을 샌드위치를 쌌어요.
+dinner pasta|We're making pasta for dinner.|저녁으로 파스타를 만들고 있어요.
+meal delicious|Thank you for the delicious meal.|맛있는 식사를 대접해 주셔서 고마워요.
+snack healthy yogurt|Plain yogurt is a healthy snack.|플레인 요구르트는 건강에 좋은 간식이에요.
+dish restaurant famous|Which dish is this restaurant famous for?|이 식당은 어떤 요리로 유명해요?
+menu waiter|The waiter brought us a menu.|남자 종업원이 메뉴판을 가져다줬어요.|음식 목록은 menu, 각각의 요리는 dish라고 불러요.
+cafe bakery|The cafe is next to a bakery.|카페는 빵집 옆에 있어요.
+chef popular|The chef showed us how to make a popular dish.|요리사가 인기 있는 요리의 조리법을 보여 줬어요.
+waitress plate:plates|The waitress cleared the plates.|여자 종업원이 접시를 치웠어요.|성별을 구분하지 않고 식당 직원을 말할 때 server를 쓸 수 있어요.
+bowl spoon|Put the spoon next to the bowl.|그릇 옆에 숟가락을 놓으세요.
+knife fork|I need a knife and a fork.|나이프와 포크가 필요해요.|knife의 k는 발음하지 않아요.
+chopsticks noodle:noodles|Can you eat noodles with chopsticks?|젓가락으로 국수를 먹을 수 있나요?|두 짝을 합쳐 a pair of chopsticks라고 해요.
+salt pepper|Add some salt and pepper.|소금과 후추를 조금 넣으세요.
+sugar cream|Do you take sugar or cream in your coffee?|커피에 설탕이나 크림을 넣어 드세요?
+oil onion:onions|Cook the onions in a little oil.|기름을 조금 두르고 양파를 익히세요.
+butter jam toast|I like butter and jam on my toast.|토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
+honey lemon|I made tea with honey and lemon.|꿀과 레몬을 넣어 차를 만들었어요.
+chocolate sweet|This chocolate is too sweet for me.|이 초콜릿은 제 입맛에는 너무 달아요.
+vegetable:vegetables fresh|Where can I buy fresh vegetables?|신선한 채소를 어디서 살 수 있어요?
+tomato:tomatoes carrot:carrots salad|We put tomatoes and carrots in the salad.|샐러드에 토마토와 당근을 넣었어요.
+potato:potatoes beef|We're having beef and potatoes tonight.|오늘 저녁에는 소고기와 감자를 먹어요.
+mushroom:mushrooms pizza|Would you like mushrooms on your pizza?|피자에 버섯을 올려 드릴까요?
+corn|We had corn on the cob.|옥수수를 통째로 먹었어요.|알갱이를 떼지 않은 통옥수수는 corn on the cob라고 해요.
+pork|Does this soup have pork in it?|이 수프에 돼지고기가 들어가나요?
+hamburger soda|I'd like a hamburger and a small soda.|햄버거 하나와 작은 탄산음료 한 잔 주세요.
+pie peach:peaches|We made a pie with fresh peaches.|신선한 복숭아로 파이를 만들었어요.
+pancake:pancakes strawberry:strawberries|I put sliced strawberries on my pancakes.|팬케이크 위에 얇게 썬 딸기를 올렸어요.
+pear sour|This pear is a little sour.|이 배는 약간 시어요.
+melon watermelon|Do you like melon or watermelon better?|멜론과 수박 중에 뭐가 더 좋아요?
+ice thirsty feel|I feel thirsty. Can I have some water with ice?|목이 말라요. 얼음을 넣은 물을 좀 주실래요?
+beer wine|They serve both beer and wine.|그곳에선 맥주와 와인 모두 팔아요.
+salty|The soup tastes a little salty.|수프가 조금 짜요.
+price dollar:dollars|The price is ten dollars.|가격은 10달러예요.
+cent:cents coin:coins|These two coins are worth fifty cents.|이 동전 두 개를 합하면 50센트예요.
+cash wallet|I have some cash in my wallet.|지갑에 현금이 좀 있어요.
+supermarket sell|Does the supermarket sell flowers?|그 슈퍼마켓에서는 꽃도 파나요?
+mall customer:customers|The mall was full of customers.|쇼핑몰에 손님이 가득했어요.
+jeans belt|I need a belt for these jeans.|이 청바지에 쓸 허리띠가 필요해요.
+cap backpack|My cap is in my backpack.|내 모자는 배낭 안에 있어.
+glove:gloves scarf|Don't forget your scarf and gloves.|목도리와 장갑을 잊지 마세요.
+cheap expensive|The tickets were cheap, but the food was expensive.|표는 저렴했지만 음식은 비쌌어요.

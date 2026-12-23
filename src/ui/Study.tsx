@@ -5,7 +5,7 @@ import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
 import {summarize,independent} from '../domain/progress'
 import {grades,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
 import {asWords} from '../domain/grade'
-import {hintsFor} from '../domain/hints'
+import {hintsFor,maskedExample} from '../domain/hints'
 import {inSense} from '../domain/senses'
 import {question} from '../domain/plan'
 import {say,silence} from '../voice'
@@ -40,7 +40,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const options=useRef<HTMLDivElement>(null)
  const submitButton=useRef<HTMLButtonElement>(null)
  const textarea=useRef<HTMLTextAreaElement>(null)
- const masked=q.type==='spelling'&&item.context&&item.example&&/^[a-z-]+$/i.test(item.en)?item.example.replace(new RegExp('\\b'+item.en+'\\b','gi'),'_____'):''
+ const masked=q.type==='spelling'&&item.context?maskedExample(item):''
  const choice=q.type==='choice'||q.type==='listen'
  const listening=q.type==='dictate'||q.type==='listen'
  const spoken=q.type==='speak'||q.type==='repeat'
@@ -190,7 +190,7 @@ function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Que
    {!!words&&!!hint.words.length&&<p>{hint.words.slice(0,words).join(' ')}…</p>}
    {has('뜻')&&hint.meaning&&<p>{hint.meaning}</p>}
    {has('문법')&&hint.grammar&&<p>{hint.grammar}</p>}
-   {has('예문')&&hint.example&&<p>{hint.example}</p>}{has('팁')&&hint.tip&&<p>{hint.tip}</p>}
+   {has('예문')&&hint.example&&<p lang="en">{hint.example}</p>}{has('팁')&&hint.tip&&<p>{hint.tip}</p>}
    <small>힌트 사용과 정답 공개는 복습 일정에 반영돼요.</small>
   </div>}
  </div>

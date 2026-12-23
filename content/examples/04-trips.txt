@@ -1,0 +1,47 @@
+# 길을 찾고 여행을 준비할 때
+trip vacation|We took a short trip during our vacation.|휴가 중에 짧은 여행을 다녀왔어요.|날짜를 정해 다녀오는 여행 한 번은 a trip이라고 해요.
+travel language|Travel is a fun way to learn a language.|여행은 언어를 배우는 즐거운 방법이에요.|여행이라는 활동 자체를 뜻할 때는 보통 a를 붙이지 않아요.
+taxi airport|We took a taxi to the airport.|우리는 공항까지 택시를 탔어요.|take a taxi로 택시를 이용한다고 말해요.
+subway station|Which exit is closest to the subway station?|어느 출구가 지하철역에서 가장 가까워요?
+ride bicycle|Can you ride a bicycle?|자전거를 탈 줄 알아요?|자전거나 말처럼 위에 올라타는 대상에는 ride를 써요.
+truck driver|My uncle is a truck driver.|우리 삼촌은 트럭 운전사예요.
+flight arrive|What time does your flight arrive?|비행기가 몇 시에 도착하나요?
+pilot passenger:passengers|The pilot welcomed the passengers.|조종사가 승객들에게 환영 인사를 했어요.
+seat fourteen fifteen|My seat is in row fourteen and yours is in row fifteen.|제 좌석은 14열이고 당신 좌석은 15열이에요.
+island beach|There's a quiet beach on the island.|그 섬에는 조용한 해변이 있어요.
+bridge cross village|Cross the bridge to reach the village.|다리를 건너면 마을이 나와요.
+farm farmer|The farmer showed us around the farm.|농부가 농장을 안내해 줬어요.
+museum center history|The history museum is in the center of town.|역사 박물관은 시내 중심에 있어요.
+zoo|We saw many animals at the zoo.|우리는 동물원에서 많은 동물을 봤어요.
+passport suitcase|Don't pack your passport in your suitcase.|여권은 여행 가방에 넣지 마세요.
+traffic|There's a lot of traffic this morning.|오늘 아침에는 차가 많이 밀려요.|차가 많이 다니는 상황은 heavy traffic이나 a lot of traffic이라고 해요.
+path climb|Follow the path and climb the steps.|길을 따라가다가 계단을 오르세요.
+north south|The road runs from north to south.|이 도로는 북쪽에서 남쪽으로 이어져요.
+east west|The sun rises in the east and sets in the west.|해는 동쪽에서 떠서 서쪽으로 져요.
+guide tour explain:explained|Our tour guide explained the map.|관광 안내원이 지도를 설명해 줬어요.
+vacancy|Do you have a vacancy for tonight?|오늘 밤 묵을 빈방이 있나요?
+church beside|The church is beside the school.|교회가 학교 옆에 있어요.
+deep wet|The water was deep enough to get my shoes wet.|신발이 젖을 만큼 물이 깊었어요.
+die|These plants will die without water.|이 식물들은 물이 없으면 죽을 거예요.|die는 동사이고 dead는 죽은 상태를 나타내는 형용사예요.
+# 여가와 운동
+sport soccer|Soccer is my favorite sport.|제가 제일 좋아하는 운동은 축구예요.|미국 영어에서는 축구를 soccer라고 해요.
+football team player:players|A football team has eleven players on the field.|미식축구는 한 팀에 열한 명씩 경기장에 나와요.
+baseball basketball both|I play both baseball and basketball.|저는 야구와 농구를 둘 다 해요.
+tennis golf|We played tennis on Saturday and golf on Sunday.|토요일에는 테니스를 치고 일요일에는 골프를 쳤어요.
+volleyball fun|We play volleyball for fun.|우리는 재미로 배구를 해요.
+hobby|What do you do for a hobby?|취미로 무엇을 하세요?
+film actor actress|The actor and actress met while making a film.|그 남자 배우와 여배우는 영화를 찍다가 만났어요.
+sound drum:drums|I heard the sound of drums.|북소리가 들렸어요.
+concert band singer|Our band's singer was late for the concert.|우리 밴드의 가수가 공연에 늦었어요.
+guitar piano|I play the guitar and my older sister plays the piano.|저는 기타를 치고 제 누나는 피아노를 쳐요.
+violin learn:learning|I'm learning to play the violin.|바이올린 연주를 배우고 있어요.
+comic cartoon funny|We read a funny comic and watched a cartoon.|재미있는 만화책을 읽고 만화 영화를 봤어요.
+painting drawing artist|The artist showed us a painting and a pencil drawing.|작가는 회화 한 점과 연필화 한 점을 보여 줬어요.
+writer reader:readers|The writer answered questions from readers.|작가가 독자들의 질문에 답했어요.
+runner win|Which runner will win the race?|어느 선수가 달리기 경주에서 이길까요?
+bead:beads count:counted thirteen|I counted thirteen blue beads.|파란 구슬 열세 개를 셌어요.
+kite|Let's fly a kite in the park.|공원에 가서 연을 날려요.
+doll|My younger sister made a dress for her doll.|여동생이 인형에게 입힐 원피스를 만들었어요.
+puzzle enjoy|I enjoy doing a puzzle before bed.|저는 자기 전에 퍼즐 맞추는 걸 즐겨요.
+kick|Kick the ball to me.|공을 내 쪽으로 차 줘.
+newspaper boring|I thought the newspaper article was boring.|그 신문 기사가 지루하다고 생각했어요.

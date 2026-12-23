@@ -101,6 +101,59 @@ for(const row of [...await source('senses'),...await source('senses-actions'),..
  if(spelling&&spelling.toLowerCase()!==term)throw Error('Invalid casing '+row)
  entry.variants.push([grade,topic,part,ko,context,example,translation,ipa||'',...(spelling?[spelling]:[])])
 }
+// Examples attached to a single-meaning headword are separate from graded
+// questions. A shared sentence counts once, even when it illustrates two words.
+const examples=new Map(),pairs=new Set(),withExamples=new Set()
+const rememberExample=(term,en,ko)=>{
+ if(!en||!ko)throw Error('Missing translation for '+term)
+ withExamples.add(term.toLowerCase())
+ pairs.add(en.toLowerCase().trim()+'\t'+ko.trim())
+}
+for(const row of samples){
+ const [,,,term,,,en,ko]=row.split('|')
+ rememberExample(term,en,ko)
+}
+const usage=(await readFile('src/content/usage.txt','utf8')).split(/\r?\n/).filter(l=>l&&!l.startsWith('#'))
+for(const row of usage){
+ const [word,ref,context,en,ko,tip,related='',...extra]=row.split('|')
+ const [part,meaning]=ref.split(':')
+ const term=word.toLowerCase()
+ const entry=index.get(term)
+ const matches=entry?.variants.filter(s=>s[2]===part&&(!meaning||split(s[3])[0]===meaning))
+ if(!entry||matches?.length!==1||extra.length||!context||!tip||!en||!ko)throw Error('Invalid usage target '+word+' '+ref)
+ if(entry.variants.length>1){
+  const target=matches[0]
+  if(target[9])throw Error('Repeated usage '+term)
+  target[4]=context
+  target[5]=en
+  target[6]=ko
+  target[8]??=''
+  target[9]=tip
+  target[10]=related
+ }else{
+  if(examples.has(term))throw Error('Repeated usage '+term)
+  examples.set(term,[en,ko,tip,related,context])
+  rememberExample(term,en,ko)
+ }
+}
+const dir='content/examples'
+for(const file of (await readdir(dir)).filter(f=>f.endsWith('.txt')).sort()){
+ for(const line of (await readFile(dir+'/'+file,'utf8')).split(/\r?\n/)){
+  if(!line||line.startsWith('#'))continue
+  const [refs,en,ko,tip='',related='',...extra]=line.split('|')
+  if(extra.length||!/[a-z]/i.test(en??'')||!/[.!?]["']?$/.test(en??'')||!/[가-힣]/.test(ko??'')||line.includes('\t'))throw Error('Check example '+line)
+  const tokens=new Set(en.toLowerCase().match(/[a-z]+(?:-[a-z]+)*/g))
+  for(const [j,ref] of refs.toLowerCase().split(' ').entries()){
+   const [term,word=term,...more]=ref.split(':')
+   const entry=index.get(term)
+   if(!entry||more.length||!tokens.has(word))throw Error('Check example reference '+ref+' / '+en)
+   if(entry.variants.length>1||withExamples.has(term))throw Error('An example already exists for '+term+' / '+file)
+   rememberExample(term,en,ko)
+   // A usage tip or related phrase belongs only to the first named word.
+   examples.set(term,[en,ko,...(j?[]:[tip,related])])
+  }
+ }
+}
 for(const [term,{word,variants}] of index){
  const primaryGlosses=variants.map(s=>split(s[3])[0].replaceAll(' ',''))
  if(new Set(primaryGlosses).size!==variants.length)throw Error('Repeated meaning, review topic/part of speech for '+term)
@@ -109,7 +162,8 @@ for(const [term,{word,variants}] of index){
  const ipa=sound||pronunciation(term)
  if(!ipa)missing.push(term)
  const extra=variants.length>1||variants[0][4] ? JSON.stringify(variants):''
- terms.push([level,topic,part,word,ko,ipa,extra])
+ for(const variant of variants)if(variant[5])rememberExample(term,variant[5],variant[6])
+ terms.push([level,topic,part,word,ko,ipa,extra,...(examples.get(term)??[])])
  skills[+level]++
 }
 const family=new Map()
@@ -136,8 +190,19 @@ const byGrade=Array.from({length:7},(_,n)=>[...primaryGrade.values()].filter(g=>
 const multi=[...index.values()].filter(i=>i.variants.length>1)
 const extraExamples=(await readFile('src/content/featured-senses.txt','utf8')).split(/\r?\n/).filter(s=>s&&!s.startsWith('#'))
 const extraTerms=new Set(extraExamples.map(line=>line.split('|')[0])).size
+for(const row of extraExamples){
+ const [term,,,,,,en,ko]=row.split('|')
+ rememberExample(term,en,ko)
+}
 const contextual={words:multi.length+extraTerms,meanings:multi.reduce((n,item)=>n+item.variants.length,0)+extraTerms+extraExamples.length}
 const report={schema:1,version:'2026.12.2',source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',phonetics:'CMUdict + Dayling',spellings:seen.size,headwords,basic,byGrade,contextual,missingPhonetics:missing.length}
+const uncovered=terms.filter(row=>!withExamples.has(row[3].toLowerCase()))
+report.examples={spellings:withExamples.size,pairs:pairs.size,missingByGrade:skills.map((_,g)=>uncovered.filter(row=>+row[0]===g).length)}
+console.log('Bilingual examples:',withExamples.size,'spellings /',pairs.size,'sentence pairs')
+if(process.argv.includes('--examples')){
+ const g=process.argv[process.argv.indexOf('--examples')+1]
+ console.log(uncovered.filter(row=>!g||row[0]===g).map(row=>row[3]+' '+row[4].split('/')[0]).join(';'))
+}
 console.log('Pre-A1 through B1, grouped:',basic)
 console.log('Distinct spellings:',seen.size,'Consolidated lemmas:',headwords)
 console.log('Grade counts for supplemental vocabulary:',skills.join('/'))

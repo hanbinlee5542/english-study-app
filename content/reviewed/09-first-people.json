@@ -1,0 +1,157 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "job-hospital",
+      "topic": "사회",
+      "level": 3,
+      "grade": 0,
+      "en": "My mom is a nurse.",
+      "ko": "우리 엄마는 간호사예요.",
+      "grammar": "관사",
+      "tip": "한 사람의 직업을 말할 때 nurse 앞에 a를 붙여요.",
+      "alt": [
+        "My mother is a nurse."
+      ]
+    },
+    {
+      "id": "job-school",
+      "topic": "사회",
+      "level": 3,
+      "grade": 0,
+      "en": "We are students.",
+      "ko": "우리는 학생이에요.",
+      "grammar": "주어와 동사",
+      "tip": "여러 사람을 가리키는 we에는 are가 어울려요. 학생도 여러 명이라 students로 써요."
+    },
+    {
+      "id": "job-teacher",
+      "topic": "사회",
+      "level": 3,
+      "grade": 0,
+      "en": "Who is your teacher?",
+      "ko": "선생님이 누구예요?",
+      "grammar": "의문문",
+      "tip": "사람이 누구인지 물을 때는 who를 써요. your teacher는 상대방의 선생님을 가리켜요."
+    },
+    {
+      "id": "job-town",
+      "topic": "사회",
+      "level": 3,
+      "grade": 0,
+      "en": "I live here.",
+      "ko": "저는 여기에 살아요.",
+      "grammar": "방향과 장소를 나타내는 부사",
+      "tip": "지금 있는 곳을 뜻하는 here는 live 바로 뒤에 쓸 수 있어요."
+    },
+    {
+      "id": "job-neighbor",
+      "topic": "사회",
+      "level": 3,
+      "grade": 0,
+      "en": "Meet my friend.",
+      "ko": "제 친구를 소개할게요.",
+      "grammar": "명령문",
+      "tip": "사람을 소개할 때 Meet 뒤에 그 사람을 말하면 자연스러워요.",
+      "alt": [
+        "This is my friend."
+      ]
+    },
+    {
+      "id": "job-police",
+      "topic": "사회",
+      "level": 3,
+      "grade": 0,
+      "en": "Can you help us?",
+      "ko": "저희를 도와주실 수 있어요?",
+      "grammar": "요청 표현",
+      "tip": "도움을 받는 쪽이 우리일 때 동사 help 뒤에는 us를 써요.",
+      "alt": [
+        "Could you help us?"
+      ]
+    },
+    {
+      "id": "school-page",
+      "topic": "학교",
+      "level": 4,
+      "grade": 0,
+      "en": "Open your book to page ten.",
+      "ko": "책 10쪽을 펴세요.",
+      "grammar": "명령문",
+      "tip": "몇 쪽을 펼지 알려 줄 때 to page 뒤에 숫자를 붙여요.",
+      "alt": [
+        "Open your books to page ten."
+      ]
+    },
+    {
+      "id": "school-write",
+      "topic": "학교",
+      "level": 4,
+      "grade": 0,
+      "en": "Please write your name here.",
+      "ko": "여기에 이름을 써 주세요.",
+      "grammar": "명령문",
+      "tip": "write 뒤에 쓸 내용인 your name을 먼저 두고, 그 뒤에 위치를 나타내는 here를 놓아요.",
+      "alt": [
+        "Write your name here, please."
+      ]
+    },
+    {
+      "id": "school-box",
+      "topic": "학교",
+      "level": 4,
+      "grade": 0,
+      "en": "My pen is under the desk.",
+      "ko": "제 펜은 책상 밑에 있어요.",
+      "grammar": "위치를 나타내는 전치사",
+      "tip": "책상 아래의 위치는 under the desk라고 해요. desk 앞에 the를 붙여 어떤 책상인지 알려 줘요."
+    },
+    {
+      "id": "school-spell",
+      "topic": "학교",
+      "level": 4,
+      "grade": 0,
+      "en": "How do you spell this word?",
+      "ko": "이 단어의 철자가 어떻게 돼요?",
+      "grammar": "의문문",
+      "tip": "철자를 하나씩 알려 달라고 할 때 How do you spell 뒤에 묻고 싶은 단어를 말해요.",
+      "alt": [
+        "How is this word spelled?"
+      ]
+    },
+    {
+      "id": "school-crayon",
+      "topic": "학교",
+      "level": 4,
+      "grade": 0,
+      "en": "Can I use your red crayon?",
+      "ko": "네 빨간 크레용을 써도 될까?",
+      "grammar": "가능성과 허락",
+      "tip": "물건을 써도 되는지 물을 때 Can I use로 시작해요. 색깔은 crayon 앞에 말해요.",
+      "alt": [
+        "May I use your red crayon?"
+      ]
+    },
+    {
+      "id": "school-class",
+      "topic": "학교",
+      "level": 4,
+      "grade": 0,
+      "en": "How many students are in your class?",
+      "ko": "너희 반에는 학생이 몇 명이야?",
+      "grammar": "수량 표현",
+      "tip": "학생이 몇 명인지 물으므로 How many 다음에 복수형 students를 붙여요.",
+      "alt": [
+        "How many students are there in your class?"
+      ]
+    }
+  ]
+}

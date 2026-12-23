@@ -52,18 +52,18 @@
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 84,
+    "sentences": 121,
     "byLevel": [
       0,
-      24,
-      18,
+      46,
+      33,
       28,
       9,
       5,
       0
     ],
     "byGrade": [
-      1,
+      38,
       13,
       0,
       16,
@@ -246,6 +246,82 @@
           "lesson:nature-beach",
           "lesson:nature-sun"
         ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:trip-bus",
+          "lesson:trip-stop",
+          "lesson:trip-hotel",
+          "lesson:trip-cab",
+          "lesson:trip-train",
+          "lesson:trip-bag",
+          "lesson:trip-view",
+          "lesson:trip-red-bus",
+          "lesson:trip-where",
+          "lesson:trip-map",
+          "lesson:trip-on",
+          "lesson:trip-plane",
+          "lesson:trip-bags",
+          "lesson:trip-home",
+          "lesson:trip-window",
+          "lesson:trip-two"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:job-hospital",
+          "lesson:job-school",
+          "lesson:job-teacher",
+          "lesson:job-town",
+          "lesson:job-neighbor",
+          "lesson:job-police",
+          "lesson:school-page",
+          "lesson:school-write",
+          "lesson:school-box",
+          "lesson:school-spell",
+          "lesson:school-crayon",
+          "lesson:school-class"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:food-water",
+          "lesson:food-cold",
+          "lesson:food-apple",
+          "lesson:food-eggs",
+          "lesson:food-rice",
+          "lesson:food-juice",
+          "lesson:food-soup",
+          "lesson:food-bread",
+          "lesson:food-tea"
+        ]
       }
     ]
   },
@@ -273,18 +349,18 @@
   },
   "unique": {
     "phrases": 1236,
-    "sentences": 30475,
+    "sentences": 30512,
     "byLevel": [
       1236,
-      2934,
-      4926,
+      2956,
+      4941,
       6087,
       6632,
       5436,
       4460
     ],
     "byGrade": [
-      167,
+      204,
       2768,
       11741,
       9866,
@@ -318,10 +394,10 @@
     },
     "음식": {
       "phrases": 90,
-      "sentences": 2749,
+      "sentences": 2758,
       "byLevel": [
         90,
-        254,
+        263,
         582,
         582,
         582,
@@ -329,7 +405,7 @@
         333
       ],
       "byGrade": [
-        1,
+        10,
         363,
         1411,
         731,
@@ -340,18 +416,18 @@
     },
     "여행": {
       "phrases": 167,
-      "sentences": 2997,
+      "sentences": 3013,
       "byLevel": [
         167,
-        328,
-        473,
+        335,
+        482,
         625,
         579,
         542,
         450
       ],
       "byGrade": [
-        5,
+        21,
         213,
         1552,
         893,
@@ -384,18 +460,18 @@
     },
     "학교": {
       "phrases": 79,
-      "sentences": 2381,
+      "sentences": 2387,
       "byLevel": [
         79,
         202,
-        367,
+        373,
         546,
         513,
         418,
         335
       ],
       "byGrade": [
-        20,
+        26,
         219,
         925,
         909,
@@ -516,10 +592,10 @@
     },
     "사회": {
       "phrases": 171,
-      "sentences": 3410,
+      "sentences": 3416,
       "byLevel": [
         171,
-        334,
+        340,
         500,
         637,
         693,
@@ -527,7 +603,7 @@
         583
       ],
       "byGrade": [
-        6,
+        12,
         138,
         559,
         1018,

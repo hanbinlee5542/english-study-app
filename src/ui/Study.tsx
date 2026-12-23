@@ -14,6 +14,7 @@ import {ExampleText,Feedback} from './Feedback'
 import {Speak} from './Speak'
 import {legacyScene} from '../content/scenes'
 import {Picture} from './Picture'
+import {watchAnswerViewport} from './answerViewport'
 
 export function Study(){
  const {profile,route,items,go}=useApp()
@@ -49,6 +50,9 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const assessment=s.mode==='test'
  const a=s.submitted?p.attempts[s.submitted]:undefined
  const reviewing=!!a&&!assessment
+ useEffect(()=>{
+  if(!reviewing&&textarea.current)return watchAnswerViewport(textarea.current)
+ },[reviewing])
  const words=asWords(item.en)
  const ready=(!listening||heard)&&(q.type==='order'?s.order.length===words.length:!!s.draft.trim())
  const canSubmit=a?(a.result!=='self'||a.selfOK!==undefined):ready
@@ -156,7 +160,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
         s.order.map(i=><button key={i} onClick={()=>save({order:s.order.filter(x=>x!==i)})}>{words[i]}</button>)}</div>
        <div className="word-pool">{q.words.map(i=><button key={i} disabled={s.order.includes(i)} onClick={()=>save({order:[...s.order,i]})}>{words[i]}</button>)}
        <button className="undo" onClick={()=>save({order:[]})} aria-label="다시 배열하기"><Undo2 size={17}/></button></div>
-      </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={3000} value={s.draft} onChange={e=>draft(e.target.value)} placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
+      </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} enterKeyHint="done" className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={3000} value={s.draft} onChange={e=>draft(e.target.value)} placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
      {!spoken&&!choice&&q.type!=='meaning'&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(s.draft)&&<small className="sub" role="status">영어로 답하는 문제예요. 키보드의 한/영 또는 지구본 버튼으로 바꿀 수 있어요.</small>}
      {listening&&<button className="text-action" onClick={fallback}><Keyboard size={18}/> 입력 문제로 바꾸기</button>}
      {!assessment&&(!listening||heard)&&<Hints s={s} item={item} q={q} expanded={hintPanel} setExpanded={setHintPanel} reveal={()=>confirm(true)}/>}

@@ -135,3 +135,12 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .on-device{color:var(--muted);font-size:.925rem;line-height:1.55}
 .on-device b{display:block;color:var(--text);font-size:.86rem;margin-bottom:.2rem}
 .on-device .text-action{min-height:38px}
+.study-shell.keyboard-open{padding-bottom:calc(28px + var(--keyboard-inset))}
+.keyboard-open textarea.answer{max-height:var(--answer-limit);resize:none;scroll-margin-bottom:84px}
+.keyboard-open .study-footer{
+ position:sticky;bottom:var(--keyboard-inset);z-index:1;padding-block:9px;
+ background:var(--paper);box-shadow:0 -14px 15px -13px var(--paper)
+}
+.keyboard-open .shortcut{display:none}
+.keyboard-open .study-footer .primary{min-height:46px}
+.keyboard-open .hint-box button{scroll-margin-bottom:84px}

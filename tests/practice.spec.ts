@@ -394,3 +394,40 @@ for(const level of [3,4])test('P11 — choose ten different starter scenes and a
  await expect(button(page,'다음 학습')).toBeVisible()
  expect(seen.size).toBe(10)
 })
+test('F05 mobile flow keeps the answer and submit target above a reduced visual viewport',async({page})=>{
+ await page.setViewportSize({width:360,height:780})
+ await seed(page,'write')
+ const input=page.getByRole('textbox',{name:'내 답'})
+ const submit=button(page,'확인')
+ await input.click()
+ await input.fill('I like coffee.')
+ // Playwright has no software keyboard. Simulate browsers that shrink only
+ // the visual viewport and pan it vertically, leaving the layout unchanged.
+ const viewport=async(height:number,offsetTop=0,scale=1)=>page.evaluate(values=>{
+  const view=window.visualViewport!
+  for(const [key,value] of Object.entries(values))Object.defineProperty(view,key,{configurable:true,value})
+  view.dispatchEvent(new Event('resize'))
+ },{height,offsetTop,scale})
+ await viewport(330)
+ const inView=async()=>page.evaluate(()=>{
+  const visual=window.visualViewport!
+  const field=document.querySelector('textarea.answer')!.getBoundingClientRect()
+  const confirm=document.querySelector('.study-footer button')!.getBoundingClientRect()
+  return field.top>=visual.offsetTop-1&&field.bottom<=confirm.top&&confirm.bottom<=visual.offsetTop+visual.height+1
+ })
+ await expect.poll(inView).toBe(true)
+ await expect(input).toHaveAttribute('enterkeyhint','done')
+ await viewport(310,26)
+ await expect.poll(inView).toBe(true)
+ await viewport(300,0,1.5)
+ await expect(page.locator('.study-footer')).toHaveCSS('position','static')
+ await viewport(350)
+ await expect.poll(inView).toBe(true)
+ await input.dispatchEvent('keydown',{key:'Enter',isComposing:true,bubbles:true})
+ await expect(input).toHaveValue('I like coffee.')
+ await submit.click()
+ await viewport(780)
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect(page.locator('.study-footer')).toHaveCSS('position','static')
+ await expect(page.locator('.study-shell')).toHaveCSS('padding-bottom','15px')
+})

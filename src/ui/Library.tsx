@@ -7,7 +7,7 @@ import {shuffle} from '../domain/plan'
 import {libraryMatches,matchedExcerpt,matchingLabel} from '../domain/library'
 import {formCandidates} from '../content/forms'
 import {expressionAt} from '../content/anchors'
-import {bookmark,favoriteChange,savedItem} from '../domain/senses'
+import {bookmark,favoriteChange,inSense,savedItem} from '../domain/senses'
 import {Grammar} from './Grammar'
 import {Organize} from './Organize'
 import {tagNames} from '../storage/organize'
@@ -59,7 +59,7 @@ export function Words(){
   if(!words[0])return []
   if(words.length===1)return formCandidates(words[0])
   const match=expressionAt(words,0)
-  return match?.parts.length===words.length?[match.entry]:[]
+  return match?.parts.length===words.length?[inSense(match.entry,match.gloss)]:[]
  },[query])
  const matches=useMemo(()=>libraryMatches(filtered,p.meta,query,{allSenses:all,forms,grade,topic}),[filtered,p.meta,query,all,forms,grade,topic])
  const list=useMemo(()=>!matches.direct.length?matches.examples:

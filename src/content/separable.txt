@@ -1,0 +1,19 @@
+# 구동사|대표 뜻 또는 공란|동사와 부사 사이에 올 수 있는 목적어. 관사와 소유 한정사는 선택 사항이다.
+pick up|데리러 가다|sister;brother;kids;children;mom;dad;friend;friends;daughter;son;parents
+pick up|찾으러 가다|order;package;packages;mail;parcel;tickets;student id
+pick up|줍다|litter;trash;garbage
+pick up||me;us;you;him;her;them;it;bag;bags;book;books;keys;phone
+set aside|따로 떼어 놓다|hour;time;money;some time;some money;day;afternoon;morning;ten minutes;half an hour
+set aside|잠시 제쳐 두다|goal;goals;issue;issues;question;questions;plan;plans;proposal;differences;problem;problems
+set aside||it;them;that;this
+turn on||it;them;light;lights;tv;television;phone;fan;computer;radio;music;heater;oven;camera;microphone;air conditioner
+turn off||it;them;light;lights;tv;television;phone;fan;computer;radio;music;heater;oven;camera;microphone;air conditioner;notifications
+shut down||it;them;computer;computers;laptop;system;device
+plug in||it;them;phone;charger;laptop;computer;cable;device
+try on||it;them;shoes;coat;dress;shirt;hat;jacket;sweater;jeans;pants;skirt;boots;suit;new shoes
+look up||it;them;word;words;name;number;address;meaning;phrase;new words
+turn in||it;them;paper;papers;essay;essay draft;homework;assignment;assignments;report;forms;form
+point out||it;them;mistake;mistakes;error;errors;problem
+type up||it;them;notes;report;letter;minutes
+find out||it;truth;answer;reason
+back up||file;files;computer;photos;data;phone;document;documents;folder

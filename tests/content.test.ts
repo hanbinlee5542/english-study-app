@@ -11,7 +11,7 @@ import {inSense} from '../src/domain/senses'
 import {relatedTo,similarTerms} from '../src/domain/relations'
 import {findWord,extractForms,formCandidates} from '../src/content/forms'
 import {wordLinks,cueEntries,tokensOf,notation} from '../src/content/reading'
-import {actionFor,phraseFor,expressionAt} from '../src/content/anchors'
+import {actionFor,phraseFor,expressionAt,separableRules} from '../src/content/anchors'
 import {pickOptions} from '../src/domain/catalog'
 import {searchLibrary} from '../src/domain/library'
 import {allMeanings} from '../src/domain/senses'
@@ -42,7 +42,7 @@ it('C06 links words by sense and prioritizes matching topics in grammar searches
  const linked=new Set<string>()
  for(const {topic,en,pos,ko} of wordTopics){
   expect(grammarIndex.has(topic),topic).toBe(true)
-  const words=pos==='표현'?baseItems.filter(i=>i.id.startsWith('phrase:')&&i.en.toLowerCase()===en):formCandidates(en).filter(i=>i.en.toLowerCase()===en&&i.pos===pos&&(!ko||i.ko===ko))
+  const words=pos==='표현'?baseItems.filter(i=>i.level===2&&(i.id.startsWith('phrase:')||i.id.startsWith('base-'))&&i.en.toLowerCase()===en):formCandidates(en).filter(i=>i.en.toLowerCase()===en&&i.pos===pos&&(!ko||i.ko===ko))
   expect(words.length,en+' '+pos+' '+ko).toBeGreaterThan(0)
   for(const item of words){
    const key=item.id+' '+item.ko
@@ -429,6 +429,32 @@ it('C02, C06 every verb in the built-in patterns can be looked up in all five fo
  }
  expect(issues).toEqual([])
 })
+it('F04, C06 understands known objects inside separable phrasal verbs and preserves the object',()=>{
+ const inspect=(en:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'})
+ for(const {phrase,gloss,noun} of separableRules){
+  const [verb,particle]=phrase.split(' ')
+  const en=[verb==='try'?'tried':verb,noun,particle].join(' ')
+  const match=expressionAt(en.split(' '),0)
+  expect(match?.separated,en).toBe(true)
+  expect(match?.entry.en,en).toBe(phrase)
+  if(gloss)expect(match?.entry.senses?.some(s=>s.ko===gloss),en).toBe(true)
+ }
+ expect(expressionAt(['try','it','on'],0)?.entry.en).toBe('try it on')
+ const goal=inspect('I set that goal aside for now.')
+ expect(goal.find(l=>l.item.en==='set aside')?.item.ko).toBe('잠시 제쳐 두다')
+ expect(goal.some(l=>l.token==='goal')).toBe(true)
+ expect(goal.some(l=>l.token==='aside')).toBe(false)
+ const sister=inspect('I picked my sister up after class.')
+ expect(sister.find(l=>l.item.en==='pick up')?.item.ko).toBe('데리러 가다')
+ expect(sister.some(l=>l.token==='sister')).toBe(true)
+ expect(inspect('Pick it up.').find(l=>l.item.en==='pick up')?.ambiguous).toBe(true)
+ expect(inspect('She picked the trash up.').find(l=>l.item.en==='pick up')?.item.ko).toBe('줍다')
+ expect(inspect('They picked flowers up on the hill.').some(l=>l.item.en==='pick up')).toBe(false)
+ expect(inspect('I turn it on and turn it off.').filter(l=>l.item.level===2).map(l=>l.item.en)).toEqual(['turn on','turn off'])
+ const entry=baseItems.find(i=>i.en==='set aside'&&i.level===2)!
+ expect(maskedExample({...entry,example:'She set the money aside on Friday.'})).toBe('She _____ on Friday.')
+})
+
 it('F04 opens the correct lemma in recurring contexts without guessing an unresolved sense',()=>{
  const word=(en:string,raw:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'}).filter(w=>w.token===raw&&!w.ambiguous).map(w=>w.item.ko)
  for(const {lemma,gloss} of cueEntries){

@@ -47,7 +47,7 @@ be동사|동사|be
 제안|표현|how_about
 시간 부사절|표현|as_soon_as
 위치를 나타내는 전치사|표현|next_to across_from
-구동사|표현|put_it_off drop_me_off try_on pick_up look_up turn_in back_up turn_on turn_off shut_down plug_in hold_up type_up
+구동사|표현|put_it_off drop_me_off try_on try_it_on pick_up look_up turn_in back_up turn_on turn_off shut_down plug_in hold_up type_up
 요청 표현|표현|could_i_have
 구동사|표현|set_aside
 양보절|접속사|as:비록_이지만

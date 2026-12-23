@@ -64,7 +64,9 @@ export function wordLinks(item:Item):WordLink[]{
   const key=choices?'?'+token.toLowerCase():word.id+'|'+word.ko
   if(!result.has(key))result.set(key,{item:word,token,ambiguous:!!choices,choices})
  }
+ let particle=-1
  for(let index=0;index<words.length;index++){
+  if(index===particle)continue
   const word=words[index]
   if(!word)continue
   const token=raw[index]
@@ -77,11 +79,12 @@ export function wordLinks(item:Item):WordLink[]{
     if(entry.senses){
      const choices=entry.senses.map(s=>inSense(entry,s.ko))
      const context=[...words.slice(0,index),entry.en,...words.slice(index+phrase.parts.length)]
-     const selected=byCue(choices,context,index)
+     const selected=phrase.separated?choices.find(i=>i.ko===phrase.gloss):byCue(choices,context,index)
      add(selected??choices[0],spelling,selected?undefined:choices)
     }else add(entry,spelling)
    }
-   index+=phrase.parts.length-1
+   if(phrase.separated)particle=index+phrase.parts.length-1
+   else index+=phrase.parts.length-1
    continue
   }
   if(action&&index>=action.offset&&index<action.offset+action.skip)continue

@@ -79,7 +79,7 @@ export const wordTopics=wordLinks.split(/\r?\n/).flatMap(row=>{
 
 export function grammarFor(item:Item){
  if(item.grammar)return item.grammar
- const pos=item.level===2&&item.id.startsWith('phrase:')?'표현':
+ const pos=item.level===2&&(item.id.startsWith('phrase:')||item.id.startsWith('base-'))?'표현':
     item.level===1&&item.id.startsWith('base-')?item.pos:undefined
  if(!pos)return
  const en=item.en.toLowerCase()

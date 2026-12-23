@@ -248,3 +248,10 @@ victory / loss:패배
 trade:교환하다 exchange:교환하다
 upload / download
 install / uninstall
+birth / death
+illness disease
+healthy / unhealthy
+lucky / unlucky
+anger rage
+joy happiness pleasure / sadness
+thanks gratitude

@@ -322,3 +322,22 @@ code|번호|six-digit/four-digit/verification/security @
 code|부호|morse @
 code|코딩하다|how to @;learn/learned to @
 code|규정|dress @;@ of conduct
+chest|가슴|to his/her/my @;@ pain
+chest|궤짝|wooden/treasure @
+height|높이|@ of this/that/the building/tower/mountain;@ above sea
+temperature|체온|took/take/check/checked my/his/her/your @;body @
+temperature|기온|@ outside;outdoor/air @
+temperature|온도|@ of the water;water @;room @
+mask|마스크|surgical @;@ at the hospital/clinic
+mask|가면|fox/animal/halloween/tiger @
+pale|창백한|look/looked/looks @ $;look/looked/looks a little @ $
+pale|연한|@ blue/yellow/green/pink
+chance|기회|give/gave/giving * a/another @;@ to speak/try
+chance|가능성|@ of rain/snow;@ that
+chance|우연|by @
+secret|비밀|keep/kept a @;keep/kept it a @
+secret|비밀의|@ room/door/garden
+crazy|열광하는|@ about
+crazy|말도 안 되는|@ idea/plan
+social|사교적인|@ person;very @ $
+social|사회의|@ worker/workers/issue/issues/services/problems/problem/change

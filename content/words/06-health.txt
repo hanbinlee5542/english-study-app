@@ -13,7 +13,7 @@ brain 뇌/두뇌;chest 가슴;throat 목구멍/목;stomachache 복통/배탈;too
 @2 건강 동사
 breathe 숨 쉬다/호흡하다;cough 기침하다;sneeze 재채기하다;burn 데다/화상을 입다;fall 넘어지다;break 부러뜨리다/부러지다;die 죽다;relax 긴장을 풀다/쉬다;exercise 운동하다;dream 꿈꾸다;touch 만지다;smell 냄새를 맡다;taste 맛보다;lift 들어 올리다;brush 솔질하다;cover 덮다/가리다
 @2 건강 형용사
-sore 아픈/쓰린;fit 건강한/몸 상태가 좋은;pale 창백한;blind 눈이 먼;deaf 귀가 안 들리는;alive 살아 있는;dead 죽은;active 활동적인;unhealthy 건강에 해로운;upset 속이 불편한;careful 조심하는;sweet 단
+sore 아픈/쓰린;fit 건강한/몸 상태가 좋은;pale 창백한;blind 앞을 볼 수 없는/눈이 먼/시각 장애가 있는;deaf 귀가 안 들리는/청각 장애가 있는;alive 살아 있는;dead 죽은;active 활동적인;unhealthy 건강에 해로운;upset 속이 불편한;careful 조심하는;sweet 단
 @3 건강 명사
 lung 폐/허파;liver 간;forehead 이마;eyebrow 눈썹;eyelid 눈꺼풀;eyelash 속눈썹;mustache 콧수염;heel 발꿈치/뒤꿈치;shin 정강이;hip 엉덩이/엉덩관절;thigh 허벅지;rib 갈비뼈;spine 척추/등뼈;joint 관절;palm 손바닥;fist 주먹;fingernail 손톱;heart 심장;heartbeat 심장 박동;breathing 호흡;oxygen 산소;life 생명;birth 출생/탄생;death 죽음/사망;disease 질병;symptom 증상;virus 바이러스;infection 감염;allergy 알레르기;asthma 천식;diabetes 당뇨병;cancer 암;backache 요통;headache 두통;sight 시력/광경;hearing 청력;vision 시력/시야;sense 감각;ache 쑤시는 통증;wound 상처/부상;bruise 멍;cut 베인 상처;mark 자국;scar 흉터;itch 가려움;stress 스트레스;energy 활력/에너지;strength 힘/체력;fat 지방;recovery 회복;treatment 치료;care 돌봄/보살핌;operation 수술;surgery 수술/외과;surgeon 외과 의사;specialist 전문의/전문가;appointment 진료 예약;prescription 처방전/처방;drug 약/약물;painkiller 진통제;vaccine 백신;injection 주사;checkup 건강 검진/검진;thermometer 체온계/온도계;wheelchair 휠체어;emergency 위급 상황;insurance 보험;daylight 햇빛/일광;sunburn 햇볕으로 입은 화상/일광 화상;sunscreen 자외선 차단제/선크림
 @3 건강 동사

@@ -1,0 +1,24 @@
+# 기기, 소통, 화면 조작
+@1 기술 명사
+cellphone 휴대 전화/핸드폰;telephone 전화기/전화;desktop 데스크톱 컴퓨터/바탕 화면;webcam 웹캠;earbud 이어버드/인이어 이어폰;headset 헤드셋;handset 전화기/수화기;smartwatch 스마트워치;console 게임기/제어판;scanner 스캐너
+stereo 스테레오 음향 기기;cord 전선/코드;timer 타이머/시간 측정기;flash 플래시/섬광;selfie 셀카/셀피;emoji 이모지/그림 문자;voicemail 음성 사서함/음성 메시지;inbox 받은 편지함;ringtone 벨소리
+@2 기술 명사
+touchscreen 터치스크린/터치 화면;stylus 터치펜/스타일러스;keypad 키패드/버튼판;cursor 커서;pointer 포인터/화살표;toolbar 도구 모음;homepage 홈페이지/첫 화면;webpage 웹페이지;tab 탭;bar 막대/표시줄
+sidebar 사이드바/옆 메뉴;banner 배너/현수막;avatar 아바타;username 사용자 이름/아이디;nickname 별명/닉네임;passcode 비밀번호/암호;fingerprint 지문;login 로그인/접속;logout 로그아웃;sign-up 가입/회원 가입
+subscriber 구독자/가입자;alert 알림/경고;follower 팔로워/구독자;hashtag 해시태그;caption 설명 문구/자막;thumbnail 미리 보기 이미지/썸네일;livestream 생방송/실시간 방송;podcast 팟캐스트;blog 블로그;blogger 블로거
+vlog 영상 일기/브이로그;playlist 재생 목록;graphics 그래픽/도형;filter 필터/거르개;clip 짧은 영상/클립;archive 보관소/기록 보관 파일;junk 쓸모없는 것/잡동사니;spam 스팸/광고성 메시지;typo 오타/오식;outbox 보낼 편지함
+forum 게시판/토론장;chatroom 채팅방;messenger 메신저/전달자;hotspot 무선 접속 지점/핫스폿;modem 모뎀;Bluetooth 블루투스;USB 유에스비/범용 직렬 버스;GPS 위성 위치 확인 시스템/지피에스;SIM 가입자 식별 모듈/심 카드
+@1 기술 동사
+replay 다시 재생하다;dial 전화를 걸다/다이얼을 돌리다
+@2 기술 동사
+recharge 다시 충전하다/재충전하다;unplug 플러그를 뽑다;reboot 재부팅하다/다시 시작하다;uninstall 설치를 제거하다/삭제하다;reconnect 다시 연결하다;zoom 확대하거나 축소하다;pinch 두 손가락으로 오므리다/꼬집다;rotate 회전시키다/돌리다;resize 크기를 조절하다;undo 실행을 취소하다/되돌리다
+redo 다시 하다/다시 실행하다;erase 지우다/삭제하다;reload 다시 불러오다;unmute 음소거를 해제하다;rewind 되감다;fast-forward 빨리 감다/앞으로 빨리 돌리다;unsubscribe 구독을 해지하다;unfollow 팔로우를 취소하다;unblock 차단을 해제하다;deactivate 비활성화하다/작동을 멈추다
+vibrate 진동하다/떨리다;dim 어둡게 하다/흐려지다
+@2 기술 형용사
+offline 오프라인의/인터넷이 연결되지 않은;wired 유선의;analog 아날로그의;rechargeable 충전식의;wearable 착용할 수 있는;hands-free 손을 쓰지 않고 사용할 수 있는;cordless 전선이 없는/무선의;water-resistant 생활 방수가 되는;blurry 흐릿한/선명하지 않은;pixelated 화소가 깨져 보이는
+visible 보이는/눈에 띄는;invisible 보이지 않는;outdated 구식의/시대에 뒤진;user-friendly 사용하기 쉬운;responsive 반응이 빠른/즉각 반응하는;readable 읽기 쉬운/판독 가능한;clickable 클릭할 수 있는
+@3 기술 명사
+gadget 소형 기기/장치;appliance 가전제품/기구;receiver 수신기;transmitter 송신기;antenna 안테나;amplifier 증폭기/앰프;microchip 마이크로칩/소형 반도체 칩;motherboard 메인보드/주기판;cartridge 카트리지/교체용 통;connector 연결 단자/커넥터
+dock 거치대/연결 장치;drone 드론/무인 항공기;joystick 조이스틱/조종간;controller 제어 장치/조종기;pixel 화소/픽셀;lens 렌즈;shutter 셔터;tripod 삼각대;megabyte 메가바이트;gigabyte 기가바이트
+byte 바이트;kilobyte 킬로바이트;terabyte 테라바이트;glitch 일시적인 오류/작은 결함;malfunction 오작동/고장;outage 서비스 중단/정전;provider 서비스 제공자/공급자;roaming 로밍;renewal 갱신/연장;verification 확인/검증
+customization 맞춤 설정;personalization 개인화/개인 맞춤 설정;visibility 가시성/공개 범위

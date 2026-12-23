@@ -149,3 +149,5 @@ think thought
 warn warning
 wear worn
 wrinkle wrinkled
+wire wired
+roam roaming

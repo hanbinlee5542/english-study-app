@@ -156,3 +156,79 @@ get back|되찾다|@ the/my/your/our money
 pick up|찾으러 가다|@ the/my/your tickets/keys/parcel/order/student/package/mail
 pick up|데리러 가다|@ my/your/our/the sister/brother/kids/children/mom/dad/friend/daughter/son
 pick up|줍다|@ litter/trash/garbage;@ the litter/trash/garbage
+# 한 단어가 기기 기능과 사물을 모두 가리키는 경우
+account|계좌|@ balance/balances;bank/savings/checking @
+account|계정|log/logged/logs/logging/sign/signed/signs/signing out of * @;log/logged/logging/sign/signed/signing in to * @;log/logged/logging/sign/signed/signing into * @;create/delete your/an/new @;your email @
+outlet|할인 매장|@ mall;shoe/factory @
+outlet|콘센트|plug * into the @;power/electrical @
+port|연결 단자|usb/charging @
+cell|셀|@ in the spreadsheet
+desktop|바탕 화면|on/to your/my/the @
+button|버튼|which @;power/volume/home/play @;press/tap/click the @
+backup|백업|restore the @;make a @;@ file
+text|글|discussed/copy/copied/in the @
+text|문자를 보내다|@ me/him/her/us/them/you
+text|문자 메시지|got/received/sent a @
+stream|스트리밍하다|@ the/a movie/video/show
+stream|시내|across the @;cross/crossed a/the @
+follow|따르다|@ the rules/instructions/steps
+follow|따라가다|@ me/him/her/us/them
+drive|운전하다|to @ to;@ home
+drive|드라이브|for a @
+drive|저장 장치|hard/external/flash/usb @
+link|링크|meeting/this @;share/copy/tap/click/follow the @;@ in the email
+link|연관성|@ between
+feed|먹이를 주다|@ the/my/our cat/dog/fish/birds
+feed|게시물 목록|in my/your @
+view|전망|with a @;a @ of the lake/river/mountain/sea/city
+view|견해|@ on;in my/your/his/her/their @
+pin|비밀번호|enter your/the @;@ number
+comment|댓글|leave/left/post/write a @
+glass|유리잔|@ of water/milk/lemonade/juice/iced/apple/fruit/wine
+glass|유리|made of @;@ door/window/bottle
+account for|고려하다|@ the experiences;@ changes/variations
+account for|설명하다|@ the delay/difference
+account for|차지하다|@ half/most
+# 결제와 매장
+pack|포장하다|@ the/my/your/our lunch/samples/food
+pack|짐을 싸다|@ an extra;@ my/the/your bag/bags/suitcase;@ for the/a trip
+pack|묶음|a @ of
+cover|덮다|@ your/my/his/her eyes/face/mouth/nose
+cover|부담하다|@ by the/your warranty/insurance;@ the cost/costs/fee/fees/bill;@ repairs
+cover|표지|on the @;the @ of the/this book
+hold|맡아 두다|@ this/that/it for;@ * * for me until;@ * * * for me until
+hold|열다|@ a/the meeting/party/conference
+hold|잡다|@ my/his/her/your hand/bag/hands
+hold up|유지되다|weather @
+hold up|지연시키다|@ traffic;@ in traffic
+top|맨 위|@ of;@ floor
+top|상의|this @ goes;striped @
+top|최고의|@ priority
+suit|정장|this/that/my/a/your/dark @
+suit|어울리다|colors/color @;@ you well
+stock|재고|remaining @;@ level/levels
+stock|주식|@ market/price/prices;company's @
+stock|육수|chicken/beef/vegetable @
+sale|할인 판매|the @ had;the @ ends
+sale|판매|for @
+fair|공정한|@ trade/chance
+fair|박람회|county/book/science @
+fair|적당한|@ price/rate
+bill|계산서|our/the/my @ please;on our/the @;pay the @
+bill|지폐|dollar/twenty-dollar @
+pay|급여|equal @;@ is good/low/high
+pay|지불하다|i/we/you/to/and/can @;@ separately/for/in/when/with/by
+ship|선박|the/a/cruise @
+ship|발송하다|@ your/the order;@ to
+return|반납하다|@ the library;@ my/the books
+return|반품하다|can/could i @ this/these
+return|돌아오다|@ home;@ to work/school/their
+register|등록하다|@ for
+register|계산대|at/to the @
+credit|학점|@ to graduate;course @
+credit|공로|all the @
+type|종류|@ of
+type|타이핑하다|@ up;@ your name/password
+rate|요금|room/hourly @;@ for a room
+rate|비율|growth/unemployment/heart @
+rate|평가하다|@ our/your/the service/experience

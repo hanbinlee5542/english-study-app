@@ -84,7 +84,7 @@ for(const file of (await readdir('content/words')).filter(f=>f.endsWith('.txt'))
 // A reviewed homograph replaces automatically collected senses in full.
 const specified=new Set()
 const compactKorean=text=>text.normalize('NFKC').replace(/[~\s]/g,'')
-for(const row of [...await source('senses'),...await source('senses-actions')]){
+for(const row of [...await source('senses'),...await source('senses-actions'),...await source('senses-daily')]){
  const [term,grade,topic,part,ko,context,example,translation,ipa,spelling]=row.split('|')
  const entry=index.get(term)
  if(!entry||!split(topic).every(t=>topics.includes(t))||!part||!ko||!example||!translation||!context||!/^[0-6]$/.test(grade))throw Error('Check sense '+row)

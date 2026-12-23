@@ -97,7 +97,7 @@ east / west
 left:왼쪽의 / right:오른쪽의
 inside / outside
 front / back:뒤쪽
-top / bottom
+top:맨_위 / bottom
 above / below
 up / down
 before:하기_전에 / after:한_뒤에
@@ -219,7 +219,7 @@ permit authorize
 provide supply:공급하다
 check:확인하다 confirm
 collect gather
-follow / lead:이끌다
+follow:따라가다 / lead:이끌다
 expand / contract:수축하다
 combine mix / separate:분리하다
 divide split
@@ -236,6 +236,6 @@ obtain acquire
 think believe
 annoy irritate
 fill / empty:비우다
-cover / uncover
+cover:덮다 / uncover
 tie:묶다 / untie
 watch:보다 observe

@@ -223,7 +223,7 @@
 1	일상	동사	wear	입다/착용하다	wɛɹ
 1	일상	동사	bring	가져오다	bɹɪŋ
 1	일상	동사	buy	사다/구매하다	baɪ
-1	일상/직장	동사	pay	지불하다/내다	peɪ
+1	일상/직장/쇼핑	동사	pay	지불하다/내다/계산하다	peɪ	[["1","일상/직장/쇼핑","동사","지불하다/내다/계산하다","물건의 값을 치를 때","Can I pay with my card?","카드로 결제할 수 있나요?",""],["2","직장","명사","급여/임금/보수/급료","일하는 대가로 받는 돈","The pay is good, but the hours are long.","보수는 좋지만 일하는 시간이 길어요.",""]]
 1	일상/직장	동사	send	보내다	sɛnd
 1	일상/학교	동사	read	읽다	ɹid
 1	일상/학교	동사	write	쓰다/작성하다	ɹaɪt
@@ -234,9 +234,9 @@
 1	일상	동사	lose	잃다/잃어버리다	luz	[["1","일상","동사","잃다/잃어버리다","물건","I often lose my keys.","저는 열쇠를 자주 잃어버려요.",""],["1","취미","동사","지다/패하다","경기 결과","I hate to lose a game.","저는 경기에서 지는 게 싫어요.",""]]
 1	일상/직장	동사	carry	나르다/들고 가다	ˈkæɹi
 1	일상	동사	show	보여주다/보이다	ʃoʊ	[["1","일상","동사","보여주다/보이다","사진 공유","Can I show you my photos?","내 사진 보여 줄까?",""],["2","취미/사회","명사","공연/쇼/방송","무대 위 행사","The show starts at seven.","공연은 7시에 시작해요.",""]]
-1	일상	동사	hold	잡다/들다	hoʊld
+1	일상	동사	hold	잡다/들다/쥐다/붙들다	hoʊld	[["1","일상","동사","잡다/들다/쥐다/붙들다","손에서 물건을 놓지 않을 때","Can you hold my bag for a minute?","잠깐 제 가방을 들어 줄 수 있어요?",""],["2","쇼핑","동사","맡아 두다/보관하다/따로 두다/남겨 두다","손님이 나중에 사러 올 때까지","Could you hold this for me until six?","여섯 시까지 이걸 따로 맡아 주실래요?",""],["3","직장/사회","동사","열다/개최하다/주최하다","모임이나 행사를 준비할 때","We hold a meeting every Friday.","우리는 금요일마다 회의를 열어요.",""],["3","일상/음식","동사","담을 수 있다/수용하다/들어가다","용기의 크기나 공간의 정원","This bottle can hold two liters.","이 병에는 2리터가 들어가요.",""]]
 1	일상/자연	동사	pick	고르다/따다/꺾다	pɪk
-1	일상	동사	follow	따라가다/따르다	ˈfɑloʊ
+1	일상/여행	동사	follow	따라가다/따르다/뒤따르다	ˈfɑloʊ	[["1","일상/여행","동사","따라가다/따르다/뒤따르다","앞서 걷는 사람의 뒤에서","Follow me to the exit.","출구까지 저를 따라오세요.",""],["2","기술","동사","팔로우하다/소식을 받아 보다/구독하다","소셜 미디어에서 새 글을 받을 때","Do you follow this artist online?","온라인에서 이 작가를 팔로우하세요?",""],["2","학교/직장","동사","따르다/지키다/준수하다","절차나 규칙대로 움직일 때","Please follow the instructions.","안내에 따라 주세요.",""]]
 1	일상/학교/감정	동사	remember	기억하다	ɹɪˈmɛmbɚ
 1	일상/감정	동사	forget	잊다	fɚˈɡɛt
 1	일상	동사	change	바꾸다/변경하다/교체하다	tʃeɪndʒ	[["1","일상","동사","바꾸다/변경하다/교체하다","예약 수정","Can I change my seat?","좌석을 바꿀 수 있나요?",""],["2","직장/사회","명사","변화/변경/변동","계획 조정","There's a small change in the schedule.","일정에 작은 변화가 있어요.",""],["2","자연","동사","변하다/바뀌다/변화하다","계절에 따른 자연 현상","Leaves change color in the fall.","가을에 나뭇잎의 색이 변해요.",""],["2","쇼핑","명사","거스름돈/잔돈/거스름","현금 결제 후","Here's your change.","거스름돈 여기 있습니다.",""]]
@@ -368,7 +368,7 @@
 2	일상/자연	명사	plastic	플라스틱	ˈplæstɪk
 1	일상/자연	명사	wood	나무 재료/목재/나무	wʊd
 2	일상/자연	명사	metal	금속	ˈmɛtəl
-2	일상	명사	glass	유리/유리잔	ɡlæs
+2	일상	명사	glass	유리	ɡlæs	[["2","일상","명사","유리","창문을 만드는 투명한 재료","The door is made of glass.","문은 유리로 만들어졌어요.",""],["2","음식/일상","명사","유리잔/잔/컵","물을 담아 마시는 그릇","Could I have a glass of water?","물 한 잔 주시겠어요?",""]]
 1	일상/자연	명사	stone	돌	stoʊn
 2	일상/자연	명사	shape	모양/형태/생김새	ʃeɪp	[["2","일상/자연","명사","모양/형태/생김새","겉으로 보이는 모습","I like the shape of this vase.","이 꽃병 모양이 마음에 들어요.",""],["2","학교","명사","도형/모양","수학 수업","Which shape has three sides?","어떤 도형의 변이 세 개인가요?",""]]
 2	일상/학교/자연	명사	size	크기/치수	saɪz
@@ -377,7 +377,7 @@
 2	일상	명사	square	정사각형/광장	skwɛɹ
 2	일상	명사	line	선/줄	laɪn
 2	일상	명사	side	옆/측면	saɪd
-2	일상	명사	top	맨 위/꼭대기	tɑp
+2	일상/여행	명사	top	맨 위/꼭대기/위/상단	tɑp	[["2","일상/여행","명사","맨 위/꼭대기/위/상단","계단을 끝까지 오른 곳","I'll wait at the top of the stairs.","계단 맨 위에서 기다릴게요.",""],["2","쇼핑","명사","상의/윗옷","바지와 맞춰 입는 옷","This top goes well with jeans.","이 상의는 청바지에 잘 어울려요.",""],["3","직장/학교","형용사","최고의/가장 중요한/최상위의","순위가 매우 높을 때","Safety is our top priority.","안전이 우리의 최우선 과제예요.",""]]
 2	일상/자연	명사	bottom	바닥/맨 아래	ˈbɑtəm
 2	일상	명사	middle	가운데/중간	ˈmɪdəl
 2	일상	명사	front	앞/정면	fɹʌnt
@@ -439,7 +439,7 @@
 2	일상	동사	push	밀다	pʊʃ
 2	일상/여행	동사	reach	도착하다/손이 닿다	ɹitʃ
 2	일상/직장	동사	receive	받다	ɹəˈsiv
-2	일상	동사	return	돌아오다/돌아가다/귀가하다	ɹɪˈtɝn	[["2","일상","동사","돌아오다/돌아가다/귀가하다","여행을 마친 뒤","When will you return home?","언제 집에 돌아오세요?",""],["2","학교","동사","반납하다/돌려주다/반환하다","빌린 책","Please return the book by Monday.","월요일까지 책을 반납해 주세요.",""]]
+2	일상	동사	return	돌아오다/돌아가다/귀가하다	ɹɪˈtɝn	[["2","일상","동사","돌아오다/돌아가다/귀가하다","여행을 마친 뒤","When will you return home?","언제 집에 돌아오세요?",""],["2","학교","동사","반납하다/돌려주다/반환하다","빌린 책","Please return the book by Monday.","월요일까지 책을 반납해 주세요.",""],["2","쇼핑","동사","반품하다/돌려주다/반환하다","산 물건이 맞지 않아 매장에 갈 때","Can I return this jacket?","이 재킷을 반품할 수 있나요?",""],["3","여행","명사","귀환/복귀/돌아옴","집으로 돌아오는 일","We celebrated his return home.","우리는 그가 집에 돌아온 걸 축하했어요.",""]]
 1	일상/자연	동사	save	구하다/살리다/구조하다	seɪv	[["1","일상/자연","동사","구하다/살리다/구조하다","위험에 처한 생명","They tried to save the injured bird.","그들은 다친 새를 구하려 했어요.",""],["2","쇼핑/일상","동사","저축하다/돈을 모으다","목돈 마련","I'm trying to save for a new bike.","새 자전거를 사려고 돈을 모으고 있어요.",""],["2","기술/직장","동사","저장하다/저장해 두다","컴퓨터와 파일","Save your work before you log out.","로그아웃하기 전에 작업 내용을 저장하세요.",""],["2","일상/쇼핑","동사","절약하다/아끼다","쓰는 양을 줄일 때","This shortcut will save us time.","이 지름길로 가면 시간을 아낄 수 있어요.",""]]
 2	일상	동사	seem	~인 것 같다	sim
 2	일상/취미/기술/감정/사회	동사	share	나누다/나눠 먹다/나누어 먹다	ʃɛɹ	[["2","일상/취미/기술/감정/사회","동사","나누다/나눠 먹다/나누어 먹다","여럿이 먹을 때","Let's share a pizza.","피자 한 판을 나눠 먹어요.",""],["2","기술/일상","동사","공유하다/나누다","온라인 문서","Can you share the file with me?","그 파일을 저와 공유해 주실래요?",""],["3","직장","명사","몫/분담금/부담분","비용 분담","I'll pay my share.","제 몫은 제가 낼게요.",""],["4","직장","명사","주식/주/지분","회사 소유권","He owns one share in the company.","그는 그 회사 주식을 한 주 갖고 있어요.",""]]
@@ -468,7 +468,7 @@
 1	일상/자연	형용사	deep	깊은	dip
 1	일상/자연	형용사	dry	마른/건조한	dɹaɪ
 2	일상/학교	형용사	excellent	훌륭한/뛰어난	ˈɛksələnt
-2	일상/감정	형용사	fair	공정한	fɛɹ
+2	일상/감정/사회	형용사	fair	공정한/공평한/정당한	fɛɹ	[["2","일상/감정/사회","형용사","공정한/공평한/정당한","사람마다 차별을 두지 않을 때","Everyone deserves a fair chance.","누구에게나 공정한 기회가 주어져야 해요.",""],["2","취미/사회","명사","박람회/장터/축제","지역 주민이 모이는 야외 행사","We went to the county fair.","우리는 지역 축제에 다녀왔어요.",""],["3","쇼핑","형용사","적당한/합리적인/타당한","물건의 값이 알맞을 때","That sounds like a fair price.","그 정도면 합리적인 가격 같아요.",""]]
 1	일상/사회	형용사	famous	유명한	ˈfeɪməs
 1	일상	부사	far	멀리/멀게	fɑɹ	[["1","일상","부사","멀리/멀게","이동한 거리","We didn't walk far.","우리는 멀리 걷지 않았어요.",""],["2","일상","형용사","먼/멀리 있는/저쪽의","반대편에 있는 위치","The exit is at the far end of the hall.","출구는 복도 저 끝에 있어요.",""]]
 2	일상	형용사	favorite	가장 좋아하는	ˈfeɪvɚɪt
@@ -531,7 +531,7 @@
 1	음식	명사	chef	요리사	ʃɛf
 1	음식	명사	waiter	남자 종업원/웨이터	ˈweɪtɚ
 1	음식	명사	waitress	여자 종업원/웨이트리스	ˈweɪtɹəs
-1	음식	명사	bill	계산서/청구서/지폐	bɪl
+1	음식/일상	명사	bill	계산서/청구서/고지서	bɪl	[["1","음식/일상","명사","계산서/청구서/고지서","식당에서 식사 후 얼마인지 볼 때","Could we have the bill, please?","계산서 좀 주시겠어요?",""],["2","쇼핑/여행","명사","지폐/종이돈","미국에서 동전 대신 쓰는 것","Can you break a twenty-dollar bill?","20달러짜리 지폐를 잔돈으로 바꿔 주실래요?",""],["4","사회","명사","법안/법률안","의회에서 표결할 때","They voted on the new bill.","그들은 새 법안에 대해 표결했어요.",""],["4","직장","동사","청구하다/비용을 청구하다","고객에게 대금을 요청할 때","We'll bill you at the end of the month.","월말에 대금을 청구할게요.",""]]
 1	음식	명사	plate	접시	pleɪt
 1	음식	명사	bowl	그릇/사발	boʊl
 1	음식	명사	knife	칼	naɪf
@@ -666,8 +666,8 @@
 2	음식/건강	동사	swallow	삼키다	ˈswɑloʊ
 2	음식	동사	smoke	훈제하다/훈연하다	smoʊk	[["2","음식","동사","훈제하다/훈연하다","음식 조리법","They smoke the fish over wood chips.","나무 조각을 태운 연기로 생선을 훈제해요.",""],["2","자연","명사","연기","공기 중에 보이는 것","Smoke rose from the chimney.","굴뚝에서 연기가 피어올랐어요.",""],["2","건강/사회","동사","담배를 피우다/흡연하다/담배 피다","금연 공간","You can't smoke inside.","실내에서는 담배를 피우면 안 돼요.",""]]
 2	음식	동사	heat	데우다/가열하다/뜨겁게 하다	hit	[["2","음식","동사","데우다/가열하다/뜨겁게 하다","요리 준비","Heat the oil in a pan.","팬에 기름을 데우세요.",""],["2","자연","명사","더위/열기/열","여름 날씨","We stayed inside to escape the heat.","더위를 피하려고 실내에 있었어요.",""]]
-1	음식/자연	동사	feed	먹이를 주다/먹이다	fid
-2	음식	동사	pack	포장하다/짐을 싸다	pæk
+1	음식/자연	동사	feed	먹이를 주다/먹이다/밥을 주다	fid	[["1","음식/자연","동사","먹이를 주다/먹이다/밥을 주다","배고픈 반려동물을 돌볼 때","It's my turn to feed the cat.","제가 고양이 밥을 줄 차례예요.",""],["3","기술","명사","게시물 목록/피드/소식란","소셜 미디어에서 새 소식을 훑어볼 때","That video appeared in my feed.","그 영상이 제 피드에 떴어요.",""]]
+2	음식/직장	동사	pack	포장하다/싸다/꾸리다	pæk	[["2","음식/직장","동사","포장하다/싸다/꾸리다","점심이나 작은 물건을 챙겨 담을 때","I pack my lunch every morning.","저는 매일 아침 점심 도시락을 싸요.",""],["2","여행","동사","짐을 싸다/짐을 꾸리다/챙기다","여행을 위해 가방을 준비할 때","I still need to pack for the trip.","아직 여행 짐을 싸야 해요.",""],["2","쇼핑","명사","묶음/한 팩/팩","여러 개가 한 포장으로 나올 때","We need a pack of batteries.","건전지 한 묶음이 필요해요.",""]]
 2	음식	형용사	spicy	매운	ˈspaɪsi
 2	음식	형용사	raw	날것의/익히지 않은	ɹɑ
 2	음식	형용사	bitter	쓴/씁쓸한	ˈbɪtɚ
@@ -805,15 +805,15 @@
 1	쇼핑	명사	supermarket	슈퍼마켓	ˈsupɚˌmɑɹkɪt
 1	쇼핑	명사	mall	쇼핑몰	mɔl
 1	쇼핑/직장	명사	customer	고객/손님	ˈkʌstəmɚ
-1	쇼핑	명사	sale	판매/할인 판매	seɪl
-1	쇼핑	명사	suit	정장/한 벌	sut
+1	쇼핑	명사	sale	판매/매각	seɪl	[["1","쇼핑","명사","판매/매각","돈을 받고 물건을 넘기는 거래","That painting is not for sale.","저 그림은 판매용이 아니에요.",""],["1","쇼핑","명사","할인 판매/세일/할인","평소보다 저렴하게 사는 행사","These boots are on sale this week.","이 부츠는 이번 주에 세일해요.",""]]
+1	쇼핑	명사	suit	정장/한 벌/양복	sut	[["1","쇼핑","명사","정장/한 벌/양복","격식 있는 일정을 앞두고","He wore a dark suit to the interview.","그는 면접에 짙은 색 정장을 입고 갔어요.",""],["2","쇼핑/일상","동사","어울리다/잘 어울리다","색깔이 얼굴과 조화를 이룰 때","Warm colors suit you.","따뜻한 색이 잘 어울려요.",""],["3","일상/직장","동사","적합하다/편하다/괜찮다/맞다","약속 시간에 대해 물을 때","Would Friday suit you?","금요일이 괜찮으세요?",""]]
 1	쇼핑	명사	uniform	제복/교복/유니폼	ˈjunəˌfɔɹm	[["1","쇼핑","명사","제복/교복/유니폼","등교할 때 입는 옷","I wear a uniform to school.","저는 교복을 입고 학교에 가요.",""],["1","직장","명사","유니폼/경기복/제복","운동 경기","Our team has a new uniform.","우리 팀에 새 유니폼이 생겼어요.",""]]
 1	쇼핑	명사	jeans	청바지	dʒinz
 1	쇼핑	명사	cap	챙이 있는 모자/모자	kæp
 1	쇼핑	명사	glove	장갑	ɡlʌv
 1	쇼핑	명사	scarf	목도리/스카프	skɑɹf
 1	쇼핑	명사	belt	허리띠/벨트	bɛlt
-1	쇼핑/기술	명사	button	단추/버튼	ˈbʌtən
+1	쇼핑/일상	명사	button	단추	ˈbʌtən	[["1","쇼핑/일상","명사","단추","셔츠 앞을 여밀 때","My shirt is missing a button.","셔츠에 단추 하나가 떨어졌어요.",""],["1","기술","명사","버튼/누름 단추","기기를 켤 때","Press the power button.","전원 버튼을 누르세요.",""]]
 1	쇼핑	명사	tie	넥타이	taɪ	[["1","쇼핑","명사","넥타이","정장 차림","He wore a blue tie.","그는 파란색 넥타이를 맸어요.",""],["2","일상","동사","묶다/매다","신발 끈","Can you tie your shoes?","신발 끈을 묶을 수 있어요?",""]]
 1	쇼핑	명사	backpack	배낭/책가방	ˈbækˌpæk
 1	쇼핑	형용사	cheap	싼/저렴한	tʃip
@@ -832,7 +832,7 @@
 2	쇼핑/자연	명사	silver	은	ˈsɪlvɚ
 2	쇼핑	명사	cashier	계산원	kæˈʃɪɹ
 1	학교/직장	동사	check	확인하다/점검하다/살펴보다	tʃɛk	[["1","학교/직장","동사","확인하다/점검하다/살펴보다","출발 전 준비","Check the time before you leave.","출발하기 전에 시간을 확인하세요.",""],["2","쇼핑/직장","명사","수표/은행 수표","은행에서 쓰는 지급 수단","Can I pay by check?","수표로 결제할 수 있나요?",""],["2","음식/여행","명사","계산서/청구서","미국 식당에서 식사를 마친 뒤","Could we get the check, please?","계산서 좀 주시겠어요?",""],["2","직장","명사","확인/점검/검사","업무 마무리","Let's do one final check.","마지막으로 한 번 점검해 봐요.",""],["3","건강","동사","검사하다/점검하다/확인하다","기기 정비","A mechanic will check the brakes.","정비사가 브레이크를 검사할 거예요.",""]]
-2	쇼핑	명사	credit	신용/외상	ˈkɹɛdət
+2	쇼핑	명사	credit	신용/외상	ˈkɹɛdət	[["2","쇼핑","명사","신용/외상","나중에 결제하는 방식","We bought the sofa on credit.","우리는 소파를 외상으로 샀어요.",""],["3","학교","명사","학점/이수 학점","대학 졸업 요건을 채울 때","I need one more credit to graduate.","졸업하려면 한 학점이 더 필요해요.",""],["3","직장","명사","공로/인정","누가 성과를 이뤘는지 밝힐 때","She gave her team all the credit.","그녀는 모든 공을 팀에 돌렸어요.",""]]
 2	쇼핑	명사	deal	거래/합의/계약	dil	[["2","쇼핑","명사","거래/합의/계약","협상을 마쳤을 때","We finally made a deal.","마침내 거래가 성사됐어요.",""],["3","감정","동사","다루다/대처하다/처리하다","문제 해결","How do you deal with stress?","스트레스에 어떻게 대처하세요?",""]]
 2	쇼핑/직장	명사	delivery	배달/배송	dɪˈlɪvɚi
 2	쇼핑	명사	package	소포/꾸러미	ˈpækədʒ
@@ -880,8 +880,8 @@
 3	쇼핑	명사	tag	꼬리표/태그	tæɡ
 3	쇼핑	명사	barcode	바코드	ˈbɑɹˌkoʊd
 3	쇼핑	명사	coupon	할인권/쿠폰	ˈkuˌpɔn
-3	쇼핑	명사	stock	재고/주식	stɑk
-3	쇼핑	명사	outlet	할인 매장/콘센트	ˈaʊtˌlɛt
+3	쇼핑/직장	명사	stock	재고/재고품	stɑk	[["3","쇼핑/직장","명사","재고/재고품","가게에 남아 있는 수량","Do you have these in stock?","이 상품 재고가 있나요?",""],["3","사회/직장","명사","주식/주가","증권 거래 소식","The company's stock fell today.","그 회사의 주가가 오늘 떨어졌어요.",""],["3","음식","명사","육수/국물","고기나 채소를 우린 물","Add a cup of chicken stock.","닭 육수를 한 컵 넣으세요.",""],["4","쇼핑","동사","갖춰 놓다/비축하다/구비하다","매장에서 특정 물건을 취급할 때","Do you stock this brand?","이 브랜드 제품을 갖춰 놓고 판매하시나요?",""]]
+3	쇼핑	명사	outlet	할인 매장/아울렛/판매점	ˈaʊtˌlɛt	[["3","쇼핑","명사","할인 매장/아울렛/판매점","옷을 저렴하게 살 때","We stopped at a shoe outlet.","신발 할인 매장에 들렀어요.",""],["3","기술/일상","명사","콘센트/전원 소켓","벽에 플러그를 꽂는 곳","Is there an outlet near the desk?","책상 근처에 콘센트가 있나요?",""],["4","감정","명사","분출구/해소 수단","쌓인 스트레스를 풀 때","Music is a great outlet for my stress.","음악은 제게 좋은 스트레스 해소 수단이에요.",""]]
 3	쇼핑	명사	aisle	통로	aɪl
 3	쇼핑	명사	cashback	현금 환급	ˈkæʃˌbæk
 3	쇼핑/직장	명사	option	선택권/선택지/대안/선택 사항	ˈɑpʃən	[["3","쇼핑/직장","명사","선택권/선택지/대안/선택 사항","가능한 여러 가지 방법","We still have one more option.","아직 선택지가 하나 더 있어요.",""],["3","기술","명사","옵션/선택 사항/선택지","제품의 추가 기능","A larger battery is an option.","더 큰 배터리는 선택할 수 있는 옵션이에요.",""],["4","기술","명사","선택 항목/선택지/옵션/항목","설정 화면","Select the first option on the menu.","메뉴에서 첫 번째 항목을 선택하세요.",""]]
@@ -966,7 +966,7 @@
 1	여행	명사	subway	지하철	ˈsʌbˌweɪ
 1	여행	명사	bicycle	자전거	ˈbaɪsɪkəl
 1	여행	명사	truck	트럭	tɹʌk
-1	여행	명사	ship	선박/배	ʃɪp
+1	여행	명사	ship	선박/배	ʃɪp	[["1","여행","명사","선박/배","바다를 건널 때","The ship reached the island at dawn.","배는 새벽에 섬에 도착했어요.",""],["2","쇼핑/직장","동사","발송하다/배송하다/보내다/운송하다","주문한 제품이 출고될 때","We'll ship your order tomorrow.","주문하신 상품은 내일 발송할게요.",""]]
 1	여행	명사	flight	항공편/비행	flaɪt
 1	여행/직장	명사	driver	운전사/운전자	ˈdɹaɪvɚ
 1	여행	명사	pilot	조종사	ˈpaɪlət
@@ -976,7 +976,7 @@
 1	여행/취미	명사	pool	수영장	pul	[["1","여행/취미","명사","수영장","물놀이 시설","The pool closes at six.","수영장은 6시에 문을 닫아요.",""],["2","자연","명사","웅덩이/고인 물/물웅덩이","물이 샌 흔적","There was a pool of water under the sink.","싱크대 아래에 물이 웅덩이처럼 고여 있었어요.",""]]
 1	여행/자연	명사	island	섬	ˈaɪlənd
 1	여행/자연/사회	명사	bridge	다리/교량	bɹɪdʒ
-1	여행/자연	명사	port	항구	pɔɹt
+1	여행/자연	명사	port	항구/항만	pɔɹt	[["1","여행/자연","명사","항구/항만","배가 들어오는 곳","The ship left the port at noon.","배는 정오에 항구를 떠났어요.",""],["3","기술","명사","연결 단자/포트/단자","컴퓨터에 케이블을 꽂는 곳","Use the USB port on the left.","왼쪽 USB 단자를 쓰세요.",""]]
 1	여행/자연	명사	farm	농장	fɑɹm
 1	여행/사회	명사	village	마을	ˈvɪlədʒ
 1	여행/사회	명사	museum	박물관	mjuˈziəm
@@ -995,7 +995,7 @@
 1	여행	명사	guide	안내원/가이드	ɡaɪd
 1	여행	명사	tour	관광/여행	tʊɹ
 1	여행	명사	vacancy	빈방/빈자리	ˈveɪkənsi
-1	여행	동사	drive	운전하다	dɹaɪv
+1	여행/일상	동사	drive	운전하다/차를 몰다	dɹaɪv	[["1","여행/일상","동사","운전하다/차를 몰다","자동차를 움직일 때","Can you drive us to the station?","역까지 차로 데려다줄 수 있어요?",""],["2","여행","명사","드라이브/자동차 여행/차로 가는 길","바닷길로 기분 전환을 나갈 때","Let's go for a drive along the coast.","해안 도로로 드라이브하러 가요.",""],["3","기술","명사","저장 장치/드라이브","컴퓨터 파일을 담는 기기","Save a copy on an external drive.","외장 드라이브에 사본을 저장하세요.",""],["4","감정/직장","명사","추진력/의욕/열정","스스로 목표를 향해 나아가는 힘","She has the drive to finish this project.","그녀에겐 이 프로젝트를 끝낼 추진력이 있어요.",""]]
 1	여행	동사	ride	타다	ɹaɪd
 1	여행/자연	동사	fly	날다/비행기로 가다	flaɪ	[["1","여행/자연","동사","날다/비행기로 가다","하늘에서","Birds fly over the lake.","새들이 호수 위로 날아요.",""],["2","자연","명사","파리","작은 곤충","There's a fly on the wall.","벽에 파리 한 마리가 있어요.",""]]
 1	여행	동사	arrive	도착하다	ɚˈaɪv
@@ -1061,7 +1061,7 @@
 2	여행/사회	명사	theater	극장/연극	ˈθiətɚ
 2	여행/사회	명사	monument	기념물/기념비	ˈmɑnjumənt
 2	여행	명사	checklist	점검표	ˈtʃɛˌklɪst
-2	여행/자연	명사	view	전망/견해/경치	vju
+2	여행/자연	명사	view	전망/경치/풍경	vju	[["2","여행/자연","명사","전망/경치/풍경","높은 곳에서 멀리 내다볼 때","The room has a view of the river.","방에서 강이 보여요.",""],["3","일상/사회","명사","견해/관점/의견/입장","논의 중 자신의 생각을 밝힐 때","In my view, we need more time.","제 생각에는 시간이 더 필요해요.",""],["3","기술","동사","보다/열람하다/조회하다","웹에서 문서를 열 때","You can view your receipt online.","온라인으로 영수증을 볼 수 있어요.",""]]
 2	여행/학교/직장/감정	명사	experience	경험/경력	ɪkˈspɪɹiəns
 2	여행/사회	명사	culture	문화	ˈkʌltʃɚ
 1	여행/학교/사회	명사	language	언어	ˈlæŋɡwədʒ
@@ -1502,7 +1502,7 @@
 1	학교	명사	test	시험/검사/테스트	tɛst	[["1","학교","명사","시험/검사/테스트","수업에서 치르는 평가","We have a math test tomorrow.","내일 수학 시험이 있어요.",""],["2","기술/직장","동사","시험하다/검사하다/테스트하다/시험해 보다","장비의 작동 확인","Let's test the speakers before the call.","통화 전에 스피커를 테스트해 봐요.",""]]
 1	학교/사회	명사	question	질문/문제	ˈkwɛstʃən
 1	학교	명사	sentence	문장	ˈsɛntəns	[["1","학교","명사","문장","글쓰기의 기본 단위","Read the last sentence aloud.","마지막 문장을 소리 내서 읽으세요.",""],["3","사회","명사","형벌/선고/형량/형","법원의 판결","The judge handed down a short prison sentence.","판사가 짧은 징역형을 선고했어요.",""]]
-1	학교	명사	text	글/본문	tɛkst
+1	학교	명사	text	글/본문/텍스트	tɛkst	[["1","학교","명사","글/본문/텍스트","책에서 읽는 내용","Read the text on page ten.","10쪽의 본문을 읽으세요.",""],["1","기술/일상","명사","문자 메시지/문자","휴대폰에 도착한 짧은 소식","I got a text from my sister.","언니한테서 문자가 왔어요.",""],["2","기술/일상","동사","문자를 보내다/문자하다/문자 메시지를 보내다","스마트폰으로 도착을 알리는 행동","Text me when you get home.","집에 도착하면 문자해 줘.",""]]
 1	학교/쇼핑	명사	list	목록/리스트/명단	lɪst	[["1","학교/쇼핑","명사","목록/리스트/명단","항목을 모은 것","Is my name on the list?","명단에 제 이름이 있나요?",""],["2","학교/직장","동사","나열하다/열거하다/목록을 만들다","항목을 하나씩 적기","List the main problems first.","주요 문제를 먼저 나열하세요.",""]]
 1	학교	명사	alphabet	알파벳	ˈælfəˌbɛt
 1	학교	명사	marker	마커펜/표시 도구	ˈmɑɹkɚ
@@ -2019,7 +2019,7 @@
 2	직장/감정/사회	명사	relationship	관계	ɹiˈleɪʃənˌʃɪp
 3	직장	명사	contact	연락/접촉/교류	ˈkɑnˌtækt	[["3","직장","명사","연락/접촉/교류","멀리 있는 사람과의 관계","We're still in contact.","우리는 아직도 연락을 주고받아요.",""],["3","직장","동사","연락하다/접촉하다/문의하다","문의할 곳","Who should I contact about this?","이 일은 누구에게 연락해야 하나요?",""]]
 3	직장	명사	expense	비용/지출	ɪkˈspɛns
-2	직장/기술	명사	account	계좌/계정	əˈkaʊnt
+2	쇼핑/직장	명사	account	계좌/통장/은행 계좌	əˈkaʊnt	[["2","쇼핑/직장","명사","계좌/통장/은행 계좌","은행에 돈을 넣을 때","I opened a savings account.","저축 계좌를 개설했어요.",""],["2","기술","명사","계정/사용자 계정","앱에서 로그인할 때","Create a new account with your email.","이메일로 새 계정을 만드세요.",""],["4","사회","명사","설명/보고/기록","목격자가 전하는 사건 경위","She gave a detailed account of the incident.","그녀는 사건 경위를 자세히 설명했어요.",""]]
 3	직장	명사	debt	빚/부채	dɛt
 3	직장	명사	loan	대출/대출금	loʊn
 2	취미/감정	명사	interest	관심/흥미	ˈɪntɹəst	[["2","취미/감정","명사","관심/흥미","좋아하는 활동","I have an interest in photography.","저는 사진에 관심이 있어요.",""],["3","직장/쇼핑","명사","이자","대출과 저축","How much interest do you pay each month?","한 달에 이자를 얼마나 내세요?",""]]
@@ -2027,7 +2027,7 @@
 3	직장	명사	growth	성장	ɡɹoʊθ
 3	직장	명사	fund	기금/자금	fʌnd
 3	직장/사회	명사	finance	재정/금융/금융업/재무	fəˈnæns	[["3","직장/사회","명사","재정/금융/금융업/재무","산업과 진로","She works in finance.","그녀는 금융 분야에서 일해요.",""],["4","직장","동사","자금을 조달하다/자금을 대다/재정을 지원하다/자금을 마련하다","사업을 시작할 자금","How will you finance the project?","사업 자금을 어떻게 조달할 건가요?",""]]
-3	직장	명사	rate	비율/요금	ɹeɪt
+3	직장/사회	명사	rate	비율/률/속도	ɹeɪt	[["3","직장/사회","명사","비율/률/속도","시간에 따른 증가 정도","Sales are growing at a steady rate.","매출이 일정한 속도로 증가하고 있어요.",""],["3","쇼핑/여행","명사","요금/가격/단가","호텔에 하루 묵는 비용","What's the rate for a single room?","1인실 요금은 얼마인가요?",""],["3","쇼핑/기술","동사","평가하다/평점을 매기다/점수를 주다","서비스 이용 후 별점을 줄 때","How would you rate our service?","저희 서비스를 어떻게 평가하시겠어요?",""]]
 3	직장/사회	명사	wealth	부/재산	wɛlθ
 3	직장/사회	명사	benefit	혜택/이익	ˈbɛnəfɪt
 3	직장/사회	명사	economy	경제	ɪˈkɑnəmi
@@ -2273,11 +2273,11 @@
 2	기술	명사	hardware	하드웨어	ˈhɑɹdˌwɛɹ
 2	기술	명사	data	데이터/자료	ˈdeɪtə
 2	기술	명사	code	코드/부호	koʊd
-2	기술	명사	link	링크/연결	lɪŋk
+2	기술	명사	link	링크/연결 주소	lɪŋk	[["2","기술","명사","링크/연결 주소","클릭하면 다른 웹페이지로 이동","Tap the link in the email.","이메일에 있는 링크를 누르세요.",""],["3","사회/학교","명사","연관성/관련성/관계","두 현상 사이에 공통점이 있을 때","Is there a link between sleep and memory?","수면과 기억력 사이에 연관성이 있을까요?",""],["3","기술/사회","동사","연결하다/관련짓다/연동하다","별도의 두 서비스를 하나로 쓸 때","Link your account to the app.","계정을 앱에 연결하세요.",""]]
 2	기술	명사	user	사용자	ˈjuzɚ
 2	기술	명사	profile	프로필	ˈpɹoʊˌfaɪl
 2	기술	명사	post	게시물/글/포스트/게시글	poʊst	[["2","기술","명사","게시물/글/포스트/게시글","소셜 미디어 이용","I read your latest post.","최신 게시물을 읽었어요.",""],["2","기술/사회","동사","게시하다/올리다/공개하다","웹에 소식을 올릴 때","Can I post this photo online?","이 사진을 온라인에 올려도 될까요?",""]]
-2	기술/사회	명사	comment	댓글/의견/논평	ˈkɑmɛnt
+2	기술	명사	comment	댓글/답글	ˈkɑmɛnt	[["2","기술","명사","댓글/답글","게시물 아래에 남기는 글","I left a comment under her video.","그녀의 영상에 댓글을 남겼어요.",""],["3","사회/직장","명사","의견/논평/말/발언","회의에서 생각을 덧붙일 때","Can I make a quick comment?","한마디 해도 될까요?",""],["3","사회","동사","논평하다/의견을 말하다/언급하다","질문을 받고 입장을 밝힐 때","They declined to comment on the report.","그들은 그 보도에 대한 논평을 거부했어요.",""]]
 2	기술	명사	speaker	스피커/발표자	ˈspikɚ
 2	기술	명사	headphones	헤드폰	ˈhɛdˌfoʊnz
 2	기술	명사	earphone	이어폰	ˈɪɹˌfoʊn
@@ -2288,7 +2288,7 @@
 2	기술/건강/자연	명사	energy	에너지/활력	ˈɛnɚdʒi
 2	기술	동사	click	클릭하다	klɪk
 2	기술	동사	press	누르다/밀다	pɹɛs	[["2","기술","동사","누르다/밀다","버튼을 조작할 때","Press the green button.","초록색 버튼을 누르세요.",""],["3","사회","명사","언론/신문/언론계/취재진/기자단","기자 회견","The mayor spoke to the press.","시장이 언론에 입장을 밝혔어요.",""]]
-2	기술	동사	type	타이핑하다/입력하다	taɪp
+2	기술/직장	동사	type	타이핑하다/입력하다/타자를 치다	taɪp	[["2","기술/직장","동사","타이핑하다/입력하다/타자를 치다","키보드로 문장을 쓸 때","Type your name here.","여기에 이름을 입력하세요.",""],["2","일상/학교","명사","종류/유형/형태","여러 가지 중 어떤 것인지 물을 때","What type of music do you like?","어떤 종류의 음악을 좋아하세요?",""]]
 2	기술	동사	download	내려받다/다운로드하다	ˈdaʊnˌloʊd
 2	기술	동사	upload	올리다/업로드하다	ˈʌˌploʊd
 2	기술	동사	delete	삭제하다	dɪˈlit
@@ -2319,8 +2319,8 @@
 3	기술	명사	server	서버	ˈsɝvɚ
 3	기술	명사	disk	디스크	dɪsk
 3	기술	명사	storage	저장 공간/보관	ˈstɔɹədʒ
-3	기술	명사	backup	백업/지원	ˈbæˌkʌp
-1	기술/자연	명사	cloud	클라우드/구름	klaʊd
+3	기술	명사	backup	백업/백업 파일/예비 사본	ˈbæˌkʌp	[["3","기술","명사","백업/백업 파일/예비 사본","파일을 잃을 때를 대비해","Make a backup before the update.","업데이트 전에 백업해 두세요.",""],["3","직장","명사","지원/지원 인력/보조 인력","일손이 부족할 때","We need backup at the front desk.","안내 데스크에 지원 인력이 필요해요.",""]]
+1	기술	명사	cloud	클라우드/온라인 저장 공간	klaʊd	[["1","기술","명사","클라우드/온라인 저장 공간","여러 기기에서 파일을 열 때","I keep my photos in the cloud.","저는 사진을 클라우드에 보관해요.",""],["1","자연","명사","구름","하늘에서 해를 가리는 것","A cloud covered the sun.","구름 한 점이 해를 가렸어요.",""]]
 3	기술	명사	audio	음향/오디오	ˈɑdiˌoʊ
 2	기술/사회	명사	channel	채널/방송 채널/방송국	ˈtʃænəl	[["2","기술/사회","명사","채널/방송 채널/방송국","TV를 켰을 때","Which channel is the game on?","경기는 몇 번 채널에서 하나요?",""],["3","자연","명사","해협/수로/물길","바다에서 배가 지나는 곳","The boat entered a narrow channel.","배가 좁은 수로로 들어섰어요.",""]]
 2	기술/사회	명사	media	매체/미디어	ˈmidiə
@@ -2373,7 +2373,7 @@
 4	기술	동사	convert	변환하다	ˈkɑnvɚt
 4	기술	동사	transmit	전송하다/전달하다	tɹænzˈmɪt
 4	기술	동사	communicate	소통하다/전달하다	kəˈmjunəˌkeɪt
-4	기술	동사	register	등록하다	ˈɹɛdʒɪstɚ
+2	기술/학교	동사	register	등록하다/신청하다	ˈɹɛdʒɪstɚ	[["2","기술/학교","동사","등록하다/신청하다","행사에 참가할 때","You can register for the workshop online.","워크숍은 온라인으로 신청할 수 있어요.",""],["2","쇼핑","명사","계산대/금전 등록기","매장에서 줄을 서서 결제할 때","Please pay at the register.","계산대에서 결제해 주세요.",""]]
 4	기술	동사	subscribe	구독하다	səbˈskɹaɪb
 4	기술	동사	interact	상호작용하다	ˌɪntɚˈækt
 4	기술	형용사	compatible	호환되는	kəmˈpætəbəl
@@ -2504,7 +2504,7 @@
 2	건강	동사	breathe	숨 쉬다/호흡하다	bɹið
 2	건강	동사	sneeze	재채기하다	sniz
 2	건강	동사	burn	데다/화상을 입다/뜨거운 것에 데다	bɝn	[["2","건강","동사","데다/화상을 입다/뜨거운 것에 데다","뜨거운 냄비를 만질 때","Be careful not to burn your hand.","손을 데지 않게 조심하세요.",""],["2","자연","동사","타다/불타다/연소하다","불이 붙은 나무","Dry logs burn easily.","마른 장작은 잘 타요.",""],["2","일상","동사","태우다/태워 버리다/불태우다","요리 중에","Don't burn the toast.","토스트를 태우지 마세요.",""]]
-2	건강/자연	동사	cover	덮다/가리다	ˈkʌvɚ
+2	건강/자연	동사	cover	덮다/가리다	ˈkʌvɚ	[["2","건강/자연","동사","덮다/가리다","손으로 눈앞이 안 보이게 할 때","Cover your eyes with your hands.","두 손으로 눈을 가려 봐요.",""],["2","학교/일상","명사","표지/덮개","책의 맨 앞면","Look at the cover of this book.","이 책 표지를 봐요.",""],["3","직장/쇼핑","동사","부담하다/보장하다/지불하다/충당하다","누가 비용을 맡는지 물을 때","Does the warranty cover repairs?","보증으로 수리비가 처리되나요?",""],["3","직장/학교","동사","다루다/포함하다","수업에서 배우는 내용","We'll cover the last chapter today.","오늘은 마지막 장을 다룰 거예요.",""]]
 2	건강	형용사	sore	아픈/쓰린	sɔɹ
 2	건강	형용사	pale	창백한	peɪl
 2	건강	형용사	blind	눈이 먼	blaɪnd
@@ -2607,7 +2607,7 @@
 4	건강	명사	skull	두개골	skʌl
 4	건강	명사	nerve	신경	nɝv
 4	건강	명사	tissue	조직/화장지	ˈtɪsˌju
-4	건강	명사	cell	세포	sɛl
+4	건강/자연	명사	cell	세포	sɛl	[["4","건강/자연","명사","세포","생물의 가장 기본적인 단위","The cell divides into two.","세포가 둘로 나뉘어요.",""],["4","사회","명사","감방/독방","교도소 안의 작은 방","The door of the cell was locked.","감방 문은 잠겨 있었어요.",""],["4","기술/직장","명사","셀/칸","스프레드시트에서 값을 넣는 곳","Type the total in the last cell.","맨 마지막 칸에 합계를 입력하세요.",""]]
 4	건강	명사	organ	장기/기관	ˈɔɹɡən
 4	건강	명사	pulse	맥박	pʌls
 4	건강	명사	circulation	순환/혈액 순환	ˈsɝkjəˌleɪʃən
@@ -3325,7 +3325,7 @@
 2	자연	명사	jungle	정글/밀림	ˈdʒʌŋɡəl
 2	자연	명사	waterfall	폭포	ˈwɔtɚˌfɔl
 2	자연	명사	pond	연못	pɑnd
-2	자연	명사	stream	시내/개울	stɹim
+2	자연	명사	stream	시내/개울/시냇물	stɹim	[["2","자연","명사","시내/개울/시냇물","산길을 따라 물이 흐르는 곳","We crossed a little stream.","작은 개울을 건넜어요.",""],["3","기술/취미","동사","스트리밍하다/실시간으로 재생하다/온라인으로 재생하다","내려받지 않고 인터넷으로 영상을 볼 때","You can stream the movie here.","여기서 그 영화를 스트리밍할 수 있어요.",""]]
 2	자연	명사	shore	물가/해안	ʃɔɹ
 2	자연	명사	wave	파도/물결	weɪv	[["2","자연","명사","파도/물결","바닷가","A wave knocked me over.","파도에 맞아 넘어졌어요.",""],["3","자연","동사","흔들다/손을 흔들다/손을 흔들어 인사하다","작별 인사","Wave to Grandma!","할머니께 손을 흔들어 봐!",""]]
 2	자연	명사	cave	동굴	keɪv
@@ -3858,7 +3858,7 @@
 2	일상	명사	ladder	사다리	ˈlædɚ
 2	일상	명사	needle	바늘	ˈnidəl
 2	일상	명사	thread	실	θɹɛd
-2	일상	명사	pin	핀	pɪn
+2	일상/쇼핑	명사	pin	핀/고정 핀/옷핀	pɪn	[["2","일상/쇼핑","명사","핀/고정 핀/옷핀","천을 임시로 고정하는 작은 물건","Hold the fabric in place with a pin.","핀으로 천을 고정하세요.",""],["2","기술/쇼핑","명사","비밀번호/개인 식별 번호/핀 번호","카드 결제 때 입력하는 숫자","Enter your PIN here.","여기에 비밀번호를 입력하세요.","pɪn","PIN"],["3","기술","동사","고정하다/상단에 고정하다","채팅방 위에 공지를 남길 때","Can you pin that message?","그 메시지를 상단에 고정해 줄래요?",""]]
 2	일상	명사	hanger	옷걸이	ˈhæŋɚ
 2	일상	명사	wardrobe	옷장	ˈwɔɹˌdɹoʊb
 2	일상	명사	doorway	출입구	ˈdɔɹˌweɪ
@@ -4746,3 +4746,145 @@
 4	쇼핑	동사	dispose	처리하다/버리다	dɪˈspoʊz
 4	쇼핑	동사	procure	조달하다/구하다	pɹoʊkˈjʊɹ
 4	쇼핑	동사	undervalue	과소평가하다/가치를 낮게 매기다	ˈʌndɚˌvælju
+1	기술	명사	cellphone	휴대 전화/핸드폰	ˈsɛlfoʊn
+1	기술	명사	telephone	전화기/전화	ˈtɛləˌfoʊn
+1	기술	명사	desktop	데스크톱 컴퓨터/데스크톱	ˈdɛskˌtɑp	[["1","기술","명사","데스크톱 컴퓨터/데스크톱","노트북과 달리 한곳에 두고 쓰는 기기","I use a desktop at work.","직장에서는 데스크톱 컴퓨터를 써요.",""],["2","기술","명사","바탕 화면","컴퓨터의 여러 아이콘이 보일 때","Drag the folder to your desktop.","폴더를 바탕 화면으로 끌어다 놓으세요.",""]]
+1	기술	명사	webcam	웹캠	ˈwɛbˌkæm
+1	기술	명사	earbud	이어버드/인이어 이어폰	ˈɪɹˌbʌd
+1	기술	명사	headset	헤드셋	ˈhɛdˌsɛt
+1	기술	명사	handset	전화기/수화기	ˈhændˌsɛt
+1	기술	명사	smartwatch	스마트워치	ˈsmɑɹtˌwɑtʃ
+1	기술	명사	console	게임기/제어판	ˈkɑnsoʊl
+1	기술	명사	scanner	스캐너	ˈskænɚ
+1	기술	명사	stereo	스테레오 음향 기기	ˈstɛɹiˌoʊ
+1	기술	명사	cord	전선/코드	kɔɹd
+1	기술	명사	timer	타이머/시간 측정기	ˈtaɪmɚ
+1	기술	명사	flash	플래시/섬광	flæʃ
+1	기술	명사	selfie	셀카/셀피	ˈsɛlˌfi
+1	기술	명사	emoji	이모지/그림 문자	ɪˈmoʊdʒi
+1	기술	명사	voicemail	음성 사서함/음성 메시지	ˈvɔɪˌsmeɪl
+1	기술	명사	inbox	받은 편지함	ˈɪnˌbɑks
+1	기술	명사	ringtone	벨소리	ˈɹɪŋˌtoʊn
+2	기술	명사	touchscreen	터치스크린/터치 화면	ˈtʌtʃˌskɹin
+2	기술	명사	stylus	터치펜/스타일러스	ˈstaɪləs
+2	기술	명사	keypad	키패드/버튼판	ˈkiˌpæd
+2	기술	명사	cursor	커서	ˈkɝsɚ
+2	기술	명사	pointer	포인터/화살표	ˈpɔɪntɚ
+2	기술	명사	toolbar	도구 모음	ˈtulˌbɑɹ
+2	기술	명사	homepage	홈페이지/첫 화면	ˈhoʊmˌpeɪdʒ
+2	기술	명사	webpage	웹페이지	ˈwɛbˌpeɪdʒ
+2	기술	명사	tab	탭	tæb
+2	기술	명사	bar	막대/표시줄	bɑɹ
+2	기술	명사	sidebar	사이드바/옆 메뉴	ˈsaɪdˌbɑɹ
+2	기술	명사	banner	배너/현수막	ˈbænɚ
+2	기술	명사	avatar	아바타	ˈævəˌtɑɹ
+2	기술	명사	username	사용자 이름/아이디	ˈjuzɚˌneɪm
+2	기술	명사	nickname	별명/닉네임	ˈnɪkˌneɪm
+2	기술	명사	passcode	비밀번호/암호	ˈpæsˌkoʊd
+2	기술	명사	fingerprint	지문	ˈfɪŋɡɚˌpɹɪnt
+2	기술	명사	login	로그인/접속	ˈlɔˌɡɪn
+2	기술	명사	logout	로그아웃	ˈlɔˌɡaʊt
+2	기술	명사	sign-up	가입/회원 가입	ˈsaɪnˌʌp
+2	기술	명사	subscriber	구독자/가입자	səbˈskɹaɪbɚ
+2	기술	명사	alert	알림/경고	əˈlɝt
+2	기술	명사	follower	팔로워/구독자	ˈfɑloʊɚ
+2	기술	명사	hashtag	해시태그	ˈhæʃˌtæɡ
+2	기술	명사	caption	설명 문구/자막	ˈkæpʃən
+2	기술	명사	thumbnail	미리 보기 이미지/썸네일	ˈθʌmˌneɪl
+2	기술	명사	livestream	생방송/실시간 방송	ˈlaɪvˌstɹim
+2	기술	명사	podcast	팟캐스트	ˈpɔdˌkæst
+2	기술	명사	blog	블로그	blɔɡ
+2	기술	명사	blogger	블로거	ˈblɔɡɚ
+2	기술	명사	vlog	영상 일기/브이로그	vlɑɡ
+2	기술	명사	playlist	재생 목록	ˈpleɪlɪst
+2	기술	명사	graphics	그래픽/도형	ˈɡɹæfɪks
+2	기술	명사	filter	필터/거르개	ˈfɪltɚ
+2	기술/취미	명사	clip	짧은 영상/영상 클립/동영상 클립	klɪp	[["2","기술/취미","명사","짧은 영상/영상 클립/동영상 클립","동영상의 한 부분","We watched a clip from the movie.","영화의 한 장면을 봤어요.",""],["2","일상/학교","명사","클립/집게","종이를 묶어 두는 물건","I need a clip for these papers.","이 서류들을 묶을 클립이 필요해요.",""],["3","일상","동사","집게로 고정하다/끼우다/고정하다","옷깃에 마이크를 달 때","Clip the microphone to your shirt.","마이크를 셔츠에 고정하세요.",""]]
+2	기술	명사	archive	보관소/기록 보관 파일	ˈɑɹˌkaɪv
+2	기술	명사	junk	쓸모없는 것/잡동사니	dʒʌŋk
+2	기술	명사	spam	스팸/광고성 메시지	spæm
+2	기술	명사	typo	오타/오식	ˈtaɪpoʊ
+2	기술	명사	outbox	보낼 편지함	ˈaʊtˌbɑks
+2	기술	명사	forum	게시판/토론장	ˈfɔɹəm
+2	기술	명사	chatroom	채팅방	ˈtʃætˌɹum
+2	기술	명사	messenger	메신저/전달자	ˈmɛsəndʒɚ
+2	기술	명사	hotspot	무선 접속 지점/핫스폿	ˈhɑtˌspɑt
+2	기술	명사	modem	모뎀	ˈmoʊdəm
+2	기술	명사	Bluetooth	블루투스	ˈbluˌtuθ
+2	기술	명사	USB	유에스비/범용 직렬 버스	ˌjuˌɛsˈbi
+2	기술	명사	GPS	위성 위치 확인 시스템/지피에스	ˌdʒiˌpiˈɛs
+2	기술	명사	SIM	가입자 식별 모듈/심 카드	sɪm
+1	기술	동사	replay	다시 재생하다	ɹiˈpleɪ
+1	기술	동사	dial	전화를 걸다/다이얼을 돌리다	ˈdaɪəl
+2	기술	동사	recharge	다시 충전하다/재충전하다	ɹiˈtʃɑɹdʒ
+2	기술	동사	unplug	플러그를 뽑다	ənˈplʌɡ
+2	기술	동사	reboot	재부팅하다/다시 시작하다	ɹiˈbut
+2	기술	동사	uninstall	설치를 제거하다/삭제하다	ˌʌnɪnˈstɔl
+2	기술	동사	reconnect	다시 연결하다	ɹikəˈnɛkt
+2	기술	동사	zoom	확대하거나 축소하다	zum
+2	기술	동사	pinch	두 손가락으로 오므리다/꼬집다	pɪntʃ
+2	기술	동사	rotate	회전시키다/돌리다	ˈɹoʊˌteɪt
+2	기술	동사	resize	크기를 조절하다	ˌɹiˈsaɪz
+2	기술	동사	undo	실행을 취소하다/되돌리다	ənˈdu
+2	기술	동사	redo	다시 하다/다시 실행하다	ɹiˈdu
+2	기술	동사	erase	지우다/삭제하다	ɪˈɹeɪs
+2	기술	동사	reload	다시 불러오다	ɹiˈloʊd
+2	기술	동사	unmute	음소거를 해제하다	ˌʌnˈmjut
+2	기술	동사	rewind	되감다	ˌɹiˈwaɪnd
+2	기술	동사	fast-forward	빨리 감다/앞으로 빨리 돌리다	ˌfæstˈfɔɹwɚd
+2	기술	동사	unsubscribe	구독을 해지하다	ənsəbˈskɹaɪb
+2	기술	동사	unfollow	팔로우를 취소하다	ʌnˈfɑloʊ
+2	기술	동사	unblock	차단을 해제하다	ʌnˈblɑk
+2	기술	동사	deactivate	비활성화하다/작동을 멈추다	ˌdiˈæktɪˌveɪt
+2	기술	동사	vibrate	진동하다/떨리다	ˈvaɪˌbɹeɪt
+2	기술	동사	dim	어둡게 하다/흐려지다	dɪm
+2	기술	형용사	offline	오프라인의/인터넷이 연결되지 않은	ˈɔˌflaɪn
+2	기술	형용사	wired	유선의	ˈwaɪɚd
+2	기술	형용사	analog	아날로그의	ˈænəˌlɔɡ
+2	기술	형용사	rechargeable	충전식의	ɹiˈtʃɑɹdʒəbəl
+2	기술	형용사	wearable	착용할 수 있는	ˈwɛɹəbəl
+2	기술	형용사	hands-free	손을 쓰지 않고 사용할 수 있는	ˌhændzˈfɹi
+2	기술	형용사	cordless	전선이 없는/무선의	ˈkɔɹdləs
+2	기술	형용사	water-resistant	생활 방수가 되는	ˌwɔtɚɹɪˈzɪstənt
+2	기술	형용사	blurry	흐릿한/선명하지 않은	ˈblɝi
+2	기술	형용사	pixelated	화소가 깨져 보이는	ˈpɪksəˌleɪtəd
+2	기술	형용사	visible	보이는/눈에 띄는	ˈvɪzəbəl
+2	기술	형용사	invisible	보이지 않는	ˌɪnˈvɪzəbəl
+2	기술	형용사	outdated	구식의/시대에 뒤진	ˈaʊtˌdeɪtɪd
+2	기술	형용사	user-friendly	사용하기 쉬운	ˌjuzɚˈfɹɛndli
+2	기술	형용사	responsive	반응이 빠른/즉각 반응하는	ɹɪˈspɑnsɪv
+2	기술	형용사	readable	읽기 쉬운/판독 가능한	ˈɹidəbəl
+2	기술	형용사	clickable	클릭할 수 있는	ˈklɪkəbəl
+3	기술	명사	gadget	소형 기기/장치	ˈɡædʒət
+3	기술	명사	appliance	가전제품/기구	əˈplaɪəns
+3	기술	명사	receiver	수신기	ɹəˈsivɚ
+3	기술	명사	transmitter	송신기	tɹænˈsmɪtɚ
+3	기술	명사	antenna	안테나	ænˈtɛnə
+3	기술	명사	amplifier	증폭기/앰프	ˈæmpləˌfaɪɚ
+3	기술	명사	microchip	마이크로칩/소형 반도체 칩	ˈmaɪkɹoʊˌtʃɪp
+3	기술	명사	motherboard	메인보드/주기판	ˈmʌðɚˌbɔɹd
+3	기술	명사	cartridge	카트리지/교체용 통	ˈkɑɹtɹədʒ
+3	기술	명사	connector	연결 단자/커넥터	kəˈnɛktɚ
+3	기술	명사	dock	거치대/연결 장치	dɑk
+3	기술	명사	drone	드론/무인 항공기	dɹoʊn
+3	기술	명사	joystick	조이스틱/조종간	ˈdʒɔɪˌstɪk
+3	기술	명사	controller	제어 장치/조종기	kənˈtɹoʊlɚ
+3	기술	명사	pixel	화소/픽셀	ˈpɪksəl
+3	기술	명사	lens	렌즈	lɛnz
+3	기술	명사	shutter	셔터	ˈʃʌtɚ
+3	기술	명사	tripod	삼각대	ˈtɹaɪˌpɑd
+3	기술	명사	megabyte	메가바이트	ˈmɛɡəˌbaɪt
+3	기술	명사	gigabyte	기가바이트	ˈɡɪɡəˌbaɪt
+3	기술	명사	byte	바이트	baɪt
+3	기술	명사	kilobyte	킬로바이트	ˈkɪloʊˌbaɪt
+3	기술	명사	terabyte	테라바이트	ˌtɛɹəˈbaɪt
+3	기술	명사	glitch	일시적인 오류/작은 결함	ɡlɪtʃ
+3	기술	명사	malfunction	오작동/고장	mælˈfʌŋkʃən
+3	기술	명사	outage	서비스 중단/정전	ˈaʊtədʒ
+3	기술	명사	provider	서비스 제공자/공급자	pɹəˈvaɪdɚ
+3	기술	명사	roaming	로밍	ˈɹoʊmɪŋ
+3	기술	명사	renewal	갱신/연장	ɹɪˈnuəl
+3	기술	명사	verification	확인/검증	ˌvɛɹəfəˈkeɪʃən
+3	기술	명사	customization	맞춤 설정	ˌkʌstəməˈzeɪʃən
+3	기술	명사	personalization	개인화/개인 맞춤 설정	ˌpɝsənələˈzeɪʃən
+3	기술	명사	visibility	가시성/공개 범위	ˌvɪzəˈbɪlɪti

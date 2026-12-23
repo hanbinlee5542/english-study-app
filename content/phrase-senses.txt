@@ -9,3 +9,8 @@
 @pick up|pɪk ˈʌp|미리 주문한 물건
 2|여행|데리러 가다/데리러 오다/태우다|차에 사람을 태울 때|Can you pick up my sister at the station?|역에 제 여동생을 데리러 가 줄 수 있어요?|사람을 목적어로 두고 약속 장소를 at 뒤에 덧붙여요.
 2|일상|줍다/집어 들다/주워 들다|바닥에 떨어진 물건|Please pick up the trash on the floor.|바닥에 떨어진 쓰레기를 주워 주세요.|물건을 바닥에서 들어 올리는 동작이에요. 대명사는 pick it up처럼 가운데 두어요.
+@account for|əˈkaʊnt fɚ|결과가 나온 이유를 물을 때
+4|사회|차지하다/비중을 차지하다/구성하다|전체에서 일부의 비율|Buses account for half of all trips.|전체 이동의 절반은 버스가 차지해요.|뒤에 절반이나 비율을 나타내는 말을 두어 전체에서 차지하는 몫을 설명해요.
+5|학교|고려하다/고려에 넣다/감안하다/반영하다|계획이나 분석에 변수를 포함할 때|Our estimate didn't account for changes in rent.|우리의 추정치는 임대료 변동을 반영하지 못했어요.|판단할 때 빠뜨린 요소 앞에 account for를 써요.
+@hold up|hoʊld ˈʌp|날씨나 물건의 상태
+3|여행|지연시키다/지체시키다/붙잡아 두다|교통 흐름을 방해할 때|The roadwork held up traffic.|도로 공사 때문에 차가 밀렸어요.|길이 막혀 늦었다면 I was held up in traffic이라고 할 수 있어요.

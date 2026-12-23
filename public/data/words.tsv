@@ -678,76 +678,76 @@
 2	음식	형용사	juicy	즙이 많은	ˈdʒusi		This pineapple is sweet and juicy.	이 파인애플은 달고 과즙이 많아요.
 1	음식/취미/사회	형용사	popular	인기 있는	ˈpɑpjəlɚ		The chef showed us how to make a popular dish.	요리사가 인기 있는 요리의 조리법을 보여 줬어요.
 2	음식/감정	형용사	personal	개인적인	ˈpɝsɪnəl		May I ask you a personal question?	개인적인 질문 하나 해도 될까요?
-3	음식	명사	appetizer	전채 요리	ˈæpəˌtaɪzɚ
-3	음식	명사	portion	한 사람 몫/일인분	ˈpɔɹʃən
-3	음식	명사	buffet	뷔페	bəˈfeɪ
-3	음식	명사	beverage	음료	ˈbɛvɚɪdʒ
-3	음식	명사	broth	육수/국물	bɹɔθ
-3	음식	명사	dairy	유제품	ˈdɛɹi
-3	음식	명사	leftovers	남은 음식	ˈlɛfˌtoʊvɚz
-3	음식	명사	tofu	두부	ˈtoʊfu
-3	음식	명사	herb	허브/약초	ɝb
-3	음식	명사	dough	반죽	doʊ
-3	음식	명사	yeast	효모/이스트	jist
-3	음식	명사	crust	빵 껍질	kɹʌst
-3	음식	명사	crumb	부스러기	kɹʌm
-3	음식	명사	filling	속재료	ˈfɪlɪŋ
-3	음식	명사	dressing	드레싱	ˈdɹɛsɪŋ
-3	음식	명사	dip	찍어 먹는 소스	dɪp
-3	음식	명사	pastry	페이스트리	ˈpeɪstɹi
-3	음식	명사	groceries	식료품	ˈɡɹoʊsɚiz
+3	음식	명사	appetizer	전채 요리	ˈæpəˌtaɪzɚ		Would you like to share an appetizer?	전채 요리 하나를 같이 먹을까요?	미국 식당에서 본 요리 전에 먹는 가벼운 음식을 뜻해요.	start with an appetizer 전채 요리로 시작하다
+3	음식	명사	portion	한 사람 몫/일인분	ˈpɔɹʃən		Is this portion big enough for two?	이거 두 사람이 먹기에 양이 충분할까요?	한 번에 담아 주는 음식의 양을 말해요.
+3	음식	명사	buffet	뷔페	bəˈfeɪ		Does the room rate include the breakfast buffet?	객실 요금에 아침 뷔페가 포함돼 있나요?	음식을 골라 먹는 뷔페를 말할 때는 끝의 t를 소리 내지 않아요.
+3	음식	명사	beverage	음료	ˈbɛvɚɪdʒ		Your meal comes with a beverage of your choice.	식사에 원하시는 음료 한 잔이 포함돼요.	메뉴나 안내문에서 자주 쓰고 대화에서는 drink도 자연스러워요.
+3	음식	명사	broth	육수/국물	bɹɔθ		Could I have some extra broth for my noodles?	국수에 넣을 국물 좀 더 주시겠어요?	국물의 종류는 chicken broth처럼 재료를 앞에 붙여 말해요.
+3	음식	명사	dairy	유제품	ˈdɛɹi		Does this soup contain any dairy?	이 수프에 유제품이 들어가나요?	우유나 치즈 같은 유제품을 통틀어 말해요.	dairy products 유제품
+3	음식	명사	leftovers	남은 음식	ˈlɛfˌtoʊvɚz		I'll have the leftovers for lunch tomorrow.	남은 음식은 내일 점심으로 먹을게요.	먹고 남은 음식은 보통 leftovers라고 복수형으로 써요.
+3	음식	명사	tofu	두부	ˈtoʊfu		Can I get tofu instead of chicken?	닭고기 대신 두부로 바꿀 수 있을까요?	대신할 재료는 먼저 말하고 원래 재료는 instead of 뒤에 말해요.
+3	음식	명사	herb	허브/약초	ɝb		Which herbs did you put in the sauce?	소스에 어떤 허브를 넣었어요?	미국 영어에서는 herb의 h를 보통 발음하지 않아요.
+3	음식	명사	dough	반죽	doʊ		I forgot to add yeast to the dough.	빵 반죽에 이스트 넣는 걸 잊었어요.	add A to B는 B에 A를 넣는다는 뜻이에요.
+3	음식	명사	yeast	효모/이스트	jist		I forgot to add yeast to the dough.	빵 반죽에 이스트 넣는 걸 잊었어요.
+3	음식	명사	crust	빵 껍질	kɹʌst		I like bread with a thick crust.	저는 껍질이 두꺼운 빵이 좋아요.	피자 가장자리도 crust라고 해요.
+3	음식	명사	crumb	부스러기	kɹʌm		There are a few crumbs on the table.	식탁 위에 빵 부스러기가 조금 있어요.
+3	음식	명사	filling	속재료	ˈfɪlɪŋ		What's in the filling of these dumplings?	이 만두 속에는 뭐가 들어가요?	음식 안을 채운 재료를 통틀어 말해요.
+3	음식	명사	dressing	드레싱	ˈdɹɛsɪŋ		Could I have the dressing on the side?	드레싱은 따로 주시겠어요?	on the side는 음식 위에 붓지 말고 따로 달라는 뜻이에요.
+3	음식	명사	dip	찍어 먹는 소스	dɪp		The chips come with a spicy dip.	칩에 매콤한 소스가 함께 나와요.	음식을 직접 찍어 먹는 걸쭉한 소스를 가리켜요.
+3	음식	명사	pastry	페이스트리	ˈpeɪstɹi		I picked up a pastry on my way to work.	출근길에 페이스트리 하나를 샀어요.
+3	음식	명사	groceries	식료품	ˈɡɹoʊsɚiz		Could you help me carry the groceries inside?	장 본 것들 안으로 옮기는 것 좀 도와줄래요?	장에서 산 식료품을 통틀어 groceries라고 해요.	go grocery shopping 장을 보러 가다
 2	직장/자연	동사	produce	생산하다/만들다/제조하다	pɹəˈdus	[["2","직장/자연","동사","생산하다/만들다/제조하다","공장의 제품","These machines produce paper.","이 기계들은 종이를 생산해요.","pɹəˈdus"],["3","음식","명사","농산물/청과물/신선 농산물","시장 신선 식품 코너","The market sells local produce.","그 시장에서는 지역 농산물을 팔아요.","ˈpɹoʊdus"]]
-3	음식	명사	protein	단백질	ˈpɹoʊˌtin
-3	음식	명사	fiber	섬유질	ˈfaɪbɚ
-3	음식	명사	vitamin	비타민	ˈvaɪtəmən
-3	음식	명사	calorie	열량/칼로리	ˈkælɚi
-3	음식	명사	appetite	식욕	ˈæpəˌtaɪt
-3	음식	명사	vegetarian	채식주의자	ˌvɛdʒəˈtɛˌɹiən
-3	음식	명사	vegan	완전 채식주의자	ˈvɛɡən
-3	음식	명사	blender	믹서기	ˈblɛndɚ
-3	음식	명사	microwave	전자레인지	ˈmaɪkɹəˌweɪv
-3	음식	명사	spatula	뒤집개	ˈspætʃələ
-3	음식	명사	beet	비트	bit
-3	음식	명사	parsley	파슬리	ˈpɑɹsli
-3	음식	명사	basil	바질	ˈbæzəl
-3	음식	명사	oat	귀리	oʊt
-3	음식	명사	barley	보리	ˈbɑɹli
+3	음식	명사	protein	단백질	ˈpɹoʊˌtin		The label lists the amount of protein and fiber per serving.	라벨에는 1회 제공량당 단백질과 섬유질의 양이 적혀 있어요.	per serving은 한 번 먹는 양을 기준으로 한다는 뜻이에요.
+3	음식	명사	fiber	섬유질	ˈfaɪbɚ		The label lists the amount of protein and fiber per serving.	라벨에는 1회 제공량당 단백질과 섬유질의 양이 적혀 있어요.
+3	음식	명사	vitamin	비타민	ˈvaɪtəmən		Which vitamins are in this juice?	이 주스에는 어떤 비타민이 들어 있나요?
+3	음식	명사	calorie	열량/칼로리	ˈkælɚi		The menu shows how many calories are in each dish.	메뉴에 음식마다 열량이 표시돼 있어요.
+3	음식	명사	appetite	식욕	ˈæpəˌtaɪt		That long walk gave me quite an appetite.	한참 걸었더니 입맛이 확 도네요.	work up an appetite도 몸을 움직여 배가 고파졌다는 표현이에요.
+3	음식	명사	vegetarian	채식주의자	ˌvɛdʒəˈtɛˌɹiən		I'm a vegetarian, and my sister is a vegan.	저는 채식주의자이고 여동생은 완전 채식주의자예요.	사람을 말할 때는 두 단어 모두 앞에 a를 붙일 수 있어요.
+3	음식	명사	vegan	완전 채식주의자	ˈvɛɡən		I'm a vegetarian, and my sister is a vegan.	저는 채식주의자이고 여동생은 완전 채식주의자예요.
+3	음식	명사	blender	믹서기	ˈblɛndɚ		Use a blender to make the soup smooth.	수프가 부드러워지도록 믹서기로 갈아 주세요.	make 뒤에 대상을 말하고 그 결과를 형용사로 붙여요.
+3	음식	명사	microwave	전자레인지	ˈmaɪkɹəˌweɪv		Can I heat this up in the microwave?	이거 전자레인지에 데워도 될까요?	heat it up은 음식을 데운다는 말이에요.
+3	음식	명사	spatula	뒤집개	ˈspætʃələ		She flipped the pancake with a spatula.	그녀가 뒤집개로 팬케이크를 뒤집었어요.	도구를 말할 때는 with를 써요.
+3	음식	명사	beet	비트	bit		The beets turned my hands red.	비트 때문에 손이 빨갛게 물들었어요.
+3	음식	명사	parsley	파슬리	ˈpɑɹsli		Is this parsley or basil?	이거 파슬리예요, 바질이에요?
+3	음식	명사	basil	바질	ˈbæzəl		Is this parsley or basil?	이거 파슬리예요, 바질이에요?
+3	음식	명사	oat	귀리	oʊt		We keep oats and barley in separate jars.	귀리와 보리는 각각 다른 병에 보관해요.	식재료인 귀리는 보통 oats라고 해요.
+3	음식	명사	barley	보리	ˈbɑɹli		We keep oats and barley in separate jars.	귀리와 보리는 각각 다른 병에 보관해요.
 2	음식/자연	명사	wheat	밀	wit		Wheat is a grain used to make bread.	밀은 빵을 만드는 데 쓰는 곡물이에요.
-3	음식	명사	avocado	아보카도	ˌævəˈkɑdoʊ
-3	음식	명사	raspberry	라즈베리	ˈɹæzˌbɛɹi
-3	음식	명사	blueberry	블루베리	ˈbluˌbɛɹi
-3	음식	명사	walnut	호두	ˈwɔlˌnʌt
-3	음식	명사	cinnamon	계피	ˈsɪnəmən
-3	음식	명사	vanilla	바닐라	vəˈnɪlə
-3	음식	명사	coconut	코코넛	ˈkoʊkəˌnʌt
-3	음식	명사	biscuit	비스킷	ˈbɪskɪt
-3	음식	동사	stir	휘젓다/젓다	stɝ
-3	음식	동사	peel	껍질을 벗기다	pil
-3	음식	동사	chop	잘게 썰다	tʃɑp
+3	음식	명사	avocado	아보카도	ˌævəˈkɑdoʊ		How can I tell if this avocado is ripe?	이 아보카도가 익었는지 어떻게 알 수 있어요?	How can I tell if로 구별하는 법을 물을 수 있어요.
+3	음식	명사	raspberry	라즈베리	ˈɹæzˌbɛɹi		I'd like a raspberry muffin and a blueberry muffin.	라즈베리 머핀 하나와 블루베리 머핀 하나 주세요.	과일 이름으로 머핀의 종류를 나타낼 때는 단수형을 써요.
+3	음식	명사	blueberry	블루베리	ˈbluˌbɛɹi		I'd like a raspberry muffin and a blueberry muffin.	라즈베리 머핀 하나와 블루베리 머핀 하나 주세요.
+3	음식	명사	walnut	호두	ˈwɔlˌnʌt		Would you like walnuts on your salad?	샐러드에 호두를 올려 드릴까요?
+3	음식	명사	cinnamon	계피	ˈsɪnəmən		I added a little cinnamon to the vanilla ice cream.	바닐라 아이스크림에 계피를 조금 뿌렸어요.
+3	음식	명사	vanilla	바닐라	vəˈnɪlə		I added a little cinnamon to the vanilla ice cream.	바닐라 아이스크림에 계피를 조금 뿌렸어요.
+3	음식	명사	coconut	코코넛	ˈkoʊkəˌnʌt		Do you use coconut milk in this curry?	이 카레에 코코넛 밀크가 들어가나요?
+3	음식	명사	biscuit	비스킷	ˈbɪskɪt		I had a warm biscuit with butter and honey.	따뜻한 비스킷에 버터와 꿀을 곁들여 먹었어요.	미국에서 biscuit은 겉이 노릇하고 속이 부드러운 작은 빵을 뜻하기도 해요.
+3	음식	동사	stir	휘젓다/젓다	stɝ		Stir until the butter melts.	버터가 녹을 때까지 저어 주세요.	until 뒤에 어디까지 계속할지를 문장으로 말해요.
+3	음식	동사	peel	껍질을 벗기다	pil		Do I need to peel the apples first?	사과 껍질부터 벗겨야 하나요?
+3	음식	동사	chop	잘게 썰다	tʃɑp		Could you chop the onion into small pieces?	양파를 잘게 썰어 줄래요?	chop 뒤에 재료를, into 뒤에 썰어 낼 모양이나 크기를 말해요.
 1	자연	명사	season	계절/철	ˈsizən	[["1","자연","명사","계절/철","일 년의 구분","Which season do you like best?","어느 계절을 제일 좋아하세요?",""],["3","음식","동사","양념하다/간을 하다/간하다","음식에 풍미를 더할 때","Season the vegetables with salt and pepper.","채소에 소금과 후추로 간을 하세요.",""]]
-3	음식/자연	동사	spread	펴 바르다/퍼뜨리다/퍼지다	spɹɛd
-3	음식/자연	동사	roll	굴리다/말다/구르다	ɹoʊl
-3	음식	동사	roast	굽다/볶다	ɹoʊst
-3	음식/자연	동사	melt	녹다/녹이다	mɛlt
-3	음식/자연	동사	freeze	얼다/얼리다	fɹiz
-3	음식	동사	steam	찌다	stim
-3	음식/건강	동사	weigh	무게를 재다/무게가 나가다	weɪ
+3	음식/자연	동사	spread	펴 바르다/퍼뜨리다/퍼지다	spɹɛd		Spread a little butter on each slice of bread.	빵 한 쪽마다 버터를 조금씩 발라 주세요.	spread A on B는 A를 B 위에 펴 바른다는 뜻이에요.
+3	음식/자연	동사	roll	굴리다/말다/구르다	ɹoʊl		Roll the dough into small balls.	반죽을 굴려 작은 공 모양으로 만들어요.
+3	음식	동사	roast	굽다/볶다	ɹoʊst		Let's roast the vegetables in the oven.	오븐에 채소를 구워요.	주로 오븐의 뜨거운 공기로 익힐 때 roast를 써요.
+3	음식/자연	동사	melt	녹다/녹이다	mɛlt		Stir until the butter melts.	버터가 녹을 때까지 저어 주세요.
+3	음식/자연	동사	freeze	얼다/얼리다	fɹiz		I freeze ripe bananas so I always have frozen fruit for smoothies.	스무디에 넣을 냉동 과일을 늘 쓸 수 있도록 잘 익은 바나나를 얼려 둬요.	freeze는 얼리다, frozen은 이미 언 상태를 나타내요.
+3	음식	동사	steam	찌다	stim		I usually steam broccoli for a few minutes.	저는 보통 브로콜리를 몇 분간 쪄요.	물에 넣고 삶을 때는 boil, 수증기로 찔 때는 steam을 써요.
+3	음식/건강	동사	weigh	무게를 재다/무게가 나가다	weɪ		Could you weigh these apples for me?	이 사과들 무게 좀 재 주시겠어요?	How much does it weigh?는 무게가 얼마나 나가는지 묻는 말이에요.
 3	음식/학교/자연	동사	measure	측정하다/재다	ˈmɛʒɚ	[["3","음식/학교/자연","동사","측정하다/재다","정확한 크기나 양을 확인할 때","Measure the width of the table.","탁자 너비를 재세요.",""],["4","사회","명사","조치/대책/방안","문제를 해결하기 위해 정부가 마련하는 수단","The measure passed by one vote.","그 방안은 한 표 차이로 통과됐어요.",""]]
-3	음식/기술	동사	combine	합치다/결합하다	kəmˈbaɪn
-3	음식/감정	동사	avoid	피하다	əˈvɔɪd
-3	음식	동사	squeeze	짜다/짜내다	skwiz
-3	음식	동사	split	나누다/쪼개다	splɪt
-3	음식	형용사	crunchy	아삭아삭한/바삭한	ˈkɹʌntʃi
-3	음식	형용사	crispy	바삭바삭한	ˈkɹɪspi
-3	음식/자연	형용사	smooth	매끄러운/부드러운	smuð
-3	음식	형용사	organic	유기농의	ɔɹˈɡænɪk
-3	음식	형용사	ripe	익은/잘 익은	ɹaɪp
-3	음식	형용사	frozen	냉동된/언	ˈfɹoʊzən
-3	음식	형용사	homemade	집에서 만든	ˌhoʊmˈmeɪd
-3	음식	형용사	tasty	맛있는	ˈteɪsti
+3	음식/기술	동사	combine	합치다/결합하다	kəmˈbaɪn		Combine the flour and sugar in a large bowl.	큰 그릇에 밀가루와 설탕을 넣고 섞어 주세요.	두 재료를 섞을 때 combine A and B라고 해요.
+3	음식/감정	동사	avoid	피하다	əˈvɔɪd		I try to avoid eating too late at night.	밤에 너무 늦게 먹지 않으려고 해요.	avoid 뒤에 행동을 말할 때는 동명사를 써요.
+3	음식	동사	squeeze	짜다/짜내다	skwiz		Squeeze a little lemon juice over the fish.	생선 위에 레몬즙을 조금 짜 주세요.
+3	음식	동사	split	나누다/쪼개다	splɪt		Want to split a pizza?	피자 한 판 같이 나눠 먹을래요?	친한 사이에서는 Do you를 줄여서 Want to로 물을 수 있어요.	split the bill 각자 나눠서 계산하다
+3	음식	형용사	crunchy	아삭아삭한/바삭한	ˈkɹʌntʃi		I like my carrots fresh and crunchy.	저는 당근이 신선하고 아삭한 게 좋아요.	단단한 음식을 깨물 때 나는 소리나 식감을 표현해요.
+3	음식	형용사	crispy	바삭바삭한	ˈkɹɪspi		The fries are crispy on the outside and soft on the inside.	감자튀김이 겉은 바삭하고 속은 부드러워요.	얇게 튀겨지거나 구워진 표면의 바삭함을 표현할 때 잘 어울려요.
+3	음식/자연	형용사	smooth	매끄러운/부드러운	smuð		Use a blender to make the soup smooth.	수프가 부드러워지도록 믹서기로 갈아 주세요.
+3	음식	형용사	organic	유기농의	ɔɹˈɡænɪk		How much are these organic eggs?	이 유기농 달걀은 얼마예요?
+3	음식	형용사	ripe	익은/잘 익은	ɹaɪp		How can I tell if this avocado is ripe?	이 아보카도가 익었는지 어떻게 알 수 있어요?
+3	음식	형용사	frozen	냉동된/언	ˈfɹoʊzən		I freeze ripe bananas so I always have frozen fruit for smoothies.	스무디에 넣을 냉동 과일을 늘 쓸 수 있도록 잘 익은 바나나를 얼려 둬요.
+3	음식	형용사	homemade	집에서 만든	ˌhoʊmˈmeɪd		Your homemade jam is really tasty.	직접 만든 잼이 정말 맛있네요.	homemade는 집에서 직접 만들었다는 뜻이에요.
+3	음식	형용사	tasty	맛있는	ˈteɪsti		Your homemade jam is really tasty.	직접 만든 잼이 정말 맛있네요.
 3	음식	형용사	plain	담백한/아무것도 넣지 않은/플레인의/무첨가의	pleɪn	[["3","음식","형용사","담백한/아무것도 넣지 않은/플레인의/무첨가의","요구르트의 종류","I'd like some plain yogurt.","아무것도 넣지 않은 요구르트를 주세요.",""],["3","자연","명사","평야/평지","지리와 지형","A river runs across the plain.","강이 평야를 가로질러 흘러요.",""],["3","일상","형용사","평범한/수수한/소박한","화려하지 않은 옷","She wore a plain black dress.","그녀는 수수한 검은색 원피스를 입었어요.",""],["3","학교","형용사","분명한/명백한/쉬운","쉽게 이해되는 설명","Please explain it in plain English.","쉬운 영어로 설명해 주세요.",""]]
 3	음식	형용사	artificial	인공적인/인공의/합성의	ˌɑɹtəˈfɪʃəl	[["3","음식","형용사","인공적인/인공의/합성의","제품의 성분","This drink contains no artificial colors.","이 음료에는 인공 색소가 없어요.",""],["4","기술","형용사","인공의/인공적인","기술과 지능","We talked about artificial intelligence.","우리는 인공지능에 대해 이야기했어요.",""]]
-3	음식	형용사	rotten	썩은	ˈɹɑtən
+3	음식	형용사	rotten	썩은	ˈɹɑtən		One of the apples in the bag was rotten.	봉지 속 사과 중 하나가 썩어 있었어요.	one of 뒤의 명사는 복수지만 주어의 중심이 one이라 was를 써요.
 4	음식	명사	cuisine	요리 방식/요리	kwɪˈzin
 4	음식	명사	texture	식감/질감	ˈtɛkstʃɚ
 4	음식/건강	명사	nutrition	영양	nuˈtɹɪʃən

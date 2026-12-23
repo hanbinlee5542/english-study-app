@@ -1,0 +1,52 @@
+appetizer|Would you like to share an appetizer?|전채 요리 하나를 같이 먹을까요?|미국 식당에서 본 요리 전에 먹는 가벼운 음식을 뜻해요.|start with an appetizer 전채 요리로 시작하다
+portion|Is this portion big enough for two?|이거 두 사람이 먹기에 양이 충분할까요?|한 번에 담아 주는 음식의 양을 말해요.
+buffet|Does the room rate include the breakfast buffet?|객실 요금에 아침 뷔페가 포함돼 있나요?|음식을 골라 먹는 뷔페를 말할 때는 끝의 t를 소리 내지 않아요.
+beverage|Your meal comes with a beverage of your choice.|식사에 원하시는 음료 한 잔이 포함돼요.|메뉴나 안내문에서 자주 쓰고 대화에서는 drink도 자연스러워요.
+broth|Could I have some extra broth for my noodles?|국수에 넣을 국물 좀 더 주시겠어요?|국물의 종류는 chicken broth처럼 재료를 앞에 붙여 말해요.
+dairy|Does this soup contain any dairy?|이 수프에 유제품이 들어가나요?|우유나 치즈 같은 유제품을 통틀어 말해요.|dairy products 유제품
+leftovers|I'll have the leftovers for lunch tomorrow.|남은 음식은 내일 점심으로 먹을게요.|먹고 남은 음식은 보통 leftovers라고 복수형으로 써요.
+tofu|Can I get tofu instead of chicken?|닭고기 대신 두부로 바꿀 수 있을까요?|대신할 재료는 먼저 말하고 원래 재료는 instead of 뒤에 말해요.
+herb:herbs|Which herbs did you put in the sauce?|소스에 어떤 허브를 넣었어요?|미국 영어에서는 herb의 h를 보통 발음하지 않아요.
+dough yeast|I forgot to add yeast to the dough.|빵 반죽에 이스트 넣는 걸 잊었어요.|add A to B는 B에 A를 넣는다는 뜻이에요.
+crust|I like bread with a thick crust.|저는 껍질이 두꺼운 빵이 좋아요.|피자 가장자리도 crust라고 해요.
+crumb:crumbs|There are a few crumbs on the table.|식탁 위에 빵 부스러기가 조금 있어요.
+filling|What's in the filling of these dumplings?|이 만두 속에는 뭐가 들어가요?|음식 안을 채운 재료를 통틀어 말해요.
+dressing|Could I have the dressing on the side?|드레싱은 따로 주시겠어요?|on the side는 음식 위에 붓지 말고 따로 달라는 뜻이에요.
+dip|The chips come with a spicy dip.|칩에 매콤한 소스가 함께 나와요.|음식을 직접 찍어 먹는 걸쭉한 소스를 가리켜요.
+pastry|I picked up a pastry on my way to work.|출근길에 페이스트리 하나를 샀어요.
+groceries|Could you help me carry the groceries inside?|장 본 것들 안으로 옮기는 것 좀 도와줄래요?|장에서 산 식료품을 통틀어 groceries라고 해요.|go grocery shopping 장을 보러 가다
+protein fiber|The label lists the amount of protein and fiber per serving.|라벨에는 1회 제공량당 단백질과 섬유질의 양이 적혀 있어요.|per serving은 한 번 먹는 양을 기준으로 한다는 뜻이에요.
+vitamin:vitamins|Which vitamins are in this juice?|이 주스에는 어떤 비타민이 들어 있나요?
+calorie:calories|The menu shows how many calories are in each dish.|메뉴에 음식마다 열량이 표시돼 있어요.
+appetite|That long walk gave me quite an appetite.|한참 걸었더니 입맛이 확 도네요.|work up an appetite도 몸을 움직여 배가 고파졌다는 표현이에요.
+vegetarian vegan|I'm a vegetarian, and my sister is a vegan.|저는 채식주의자이고 여동생은 완전 채식주의자예요.|사람을 말할 때는 두 단어 모두 앞에 a를 붙일 수 있어요.
+blender smooth|Use a blender to make the soup smooth.|수프가 부드러워지도록 믹서기로 갈아 주세요.|make 뒤에 대상을 말하고 그 결과를 형용사로 붙여요.
+microwave|Can I heat this up in the microwave?|이거 전자레인지에 데워도 될까요?|heat it up은 음식을 데운다는 말이에요.
+spatula|She flipped the pancake with a spatula.|그녀가 뒤집개로 팬케이크를 뒤집었어요.|도구를 말할 때는 with를 써요.
+beet:beets|The beets turned my hands red.|비트 때문에 손이 빨갛게 물들었어요.
+parsley basil|Is this parsley or basil?|이거 파슬리예요, 바질이에요?
+oat:oats barley|We keep oats and barley in separate jars.|귀리와 보리는 각각 다른 병에 보관해요.|식재료인 귀리는 보통 oats라고 해요.
+avocado ripe|How can I tell if this avocado is ripe?|이 아보카도가 익었는지 어떻게 알 수 있어요?|How can I tell if로 구별하는 법을 물을 수 있어요.
+raspberry blueberry|I'd like a raspberry muffin and a blueberry muffin.|라즈베리 머핀 하나와 블루베리 머핀 하나 주세요.|과일 이름으로 머핀의 종류를 나타낼 때는 단수형을 써요.
+walnut:walnuts|Would you like walnuts on your salad?|샐러드에 호두를 올려 드릴까요?
+cinnamon vanilla|I added a little cinnamon to the vanilla ice cream.|바닐라 아이스크림에 계피를 조금 뿌렸어요.
+coconut|Do you use coconut milk in this curry?|이 카레에 코코넛 밀크가 들어가나요?
+biscuit|I had a warm biscuit with butter and honey.|따뜻한 비스킷에 버터와 꿀을 곁들여 먹었어요.|미국에서 biscuit은 겉이 노릇하고 속이 부드러운 작은 빵을 뜻하기도 해요.
+stir melt:melts|Stir until the butter melts.|버터가 녹을 때까지 저어 주세요.|until 뒤에 어디까지 계속할지를 문장으로 말해요.
+peel|Do I need to peel the apples first?|사과 껍질부터 벗겨야 하나요?
+chop|Could you chop the onion into small pieces?|양파를 잘게 썰어 줄래요?|chop 뒤에 재료를, into 뒤에 썰어 낼 모양이나 크기를 말해요.
+spread|Spread a little butter on each slice of bread.|빵 한 쪽마다 버터를 조금씩 발라 주세요.|spread A on B는 A를 B 위에 펴 바른다는 뜻이에요.
+roll|Roll the dough into small balls.|반죽을 굴려 작은 공 모양으로 만들어요.
+roast|Let's roast the vegetables in the oven.|오븐에 채소를 구워요.|주로 오븐의 뜨거운 공기로 익힐 때 roast를 써요.
+freeze frozen|I freeze ripe bananas so I always have frozen fruit for smoothies.|스무디에 넣을 냉동 과일을 늘 쓸 수 있도록 잘 익은 바나나를 얼려 둬요.|freeze는 얼리다, frozen은 이미 언 상태를 나타내요.
+steam|I usually steam broccoli for a few minutes.|저는 보통 브로콜리를 몇 분간 쪄요.|물에 넣고 삶을 때는 boil, 수증기로 찔 때는 steam을 써요.
+weigh|Could you weigh these apples for me?|이 사과들 무게 좀 재 주시겠어요?|How much does it weigh?는 무게가 얼마나 나가는지 묻는 말이에요.
+combine|Combine the flour and sugar in a large bowl.|큰 그릇에 밀가루와 설탕을 넣고 섞어 주세요.|두 재료를 섞을 때 combine A and B라고 해요.
+avoid|I try to avoid eating too late at night.|밤에 너무 늦게 먹지 않으려고 해요.|avoid 뒤에 행동을 말할 때는 동명사를 써요.
+squeeze|Squeeze a little lemon juice over the fish.|생선 위에 레몬즙을 조금 짜 주세요.
+split|Want to split a pizza?|피자 한 판 같이 나눠 먹을래요?|친한 사이에서는 Do you를 줄여서 Want to로 물을 수 있어요.|split the bill 각자 나눠서 계산하다
+crunchy|I like my carrots fresh and crunchy.|저는 당근이 신선하고 아삭한 게 좋아요.|단단한 음식을 깨물 때 나는 소리나 식감을 표현해요.
+crispy|The fries are crispy on the outside and soft on the inside.|감자튀김이 겉은 바삭하고 속은 부드러워요.|얇게 튀겨지거나 구워진 표면의 바삭함을 표현할 때 잘 어울려요.
+organic|How much are these organic eggs?|이 유기농 달걀은 얼마예요?
+homemade tasty|Your homemade jam is really tasty.|직접 만든 잼이 정말 맛있네요.|homemade는 집에서 직접 만들었다는 뜻이에요.
+rotten|One of the apples in the bag was rotten.|봉지 속 사과 중 하나가 썩어 있었어요.|one of 뒤의 명사는 복수지만 주어의 중심이 one이라 was를 써요.

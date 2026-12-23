@@ -1,0 +1,43 @@
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
+import { Bookmark, ChevronRight, X, Volume2, Pause } from 'lucide-react'
+import type { Item } from '../domain/model'
+import { useApp } from '../app'
+import { say, silence } from '../voice'
+export function Dialog({title,children,close,wide=false}:{title:string,children:ReactNode,close:()=>void,wide?:boolean}){
+ const ref=useRef<HTMLDialogElement>(null)
+ const heading=useId()
+ useEffect(()=>{
+  const d=ref.current!
+  d.showModal()
+  return ()=>d.close()
+ },[])
+ return <dialog ref={ref} aria-labelledby={heading} className={wide?'wide':''} onCancel={e=>{e.preventDefault();close()}} onClick={e=>{if(e.target===ref.current)close()}}>
+  <div className="dialog-inside">
+   <header className="spread"><h2 id={heading}>{title}</h2><button className="icon" onClick={close} aria-label="닫기"><X/></button></header>
+   {children}
+  </div>
+ </dialog>
+}
+export function Listen({phrase,speed=1,label='발음 듣기',className='sound icon'}:{phrase:string,speed?:number,label?:string,className?:string}){
+ const {profile,notify}=useApp()
+ const [playing,setPlaying]=useState(false)
+ return <button type="button" className={className} aria-label={playing?'재생 중지':label} title={playing?'재생 중지':label} onClick={()=>{
+   if(playing){silence();setPlaying(false);return}
+   setPlaying(true)
+   say(phrase,profile.prefs,{speed}).catch(()=>notify('이 기기에서 음성을 재생할 수 없어요.')).finally(()=>setPlaying(false))
+ }}>{playing?<Pause size={19}/>:<Volume2 size={20}/>}</button>
+}
+export function Save({item}:{item:Item}){
+ const {profile,toggleSave}=useApp()
+ const saved=!!profile.meta[item.id]?.saved
+ return <button type="button" className={'icon save'+(saved?' saved':'')} title={saved?'단어장에서 빼기':'단어장에 저장'} aria-label={saved?'단어장에서 빼기':'단어장에 저장'} aria-pressed={saved} onClick={()=>toggleSave(item)}><Bookmark size={21} fill={saved?'currentColor':'none'}/></button>
+}
+export function LinkRow({icon,heading,note,onClick}:{icon:ReactNode,heading:string,note?:string,onClick:()=>void}){
+ return <button className="link-row" onClick={onClick}>{icon}<span><strong>{heading}</strong>{note&&<small>{note}</small>}</span><ChevronRight size={18}/></button>
+}
+export function Empty({icon,title,note,children}:{icon:ReactNode,title:string,note:string,children?:ReactNode}){
+ return <div className="empty"><span>{icon}</span><h3>{title}</h3><p>{note}</p>{children}</div>
+}
+export function Toggle({checked,onChange,label,note}:{checked:boolean,onChange:(v:boolean)=>void,label:string,note?:string}){
+ return <label className="toggle spread"><span>{label}{note&&<small>{note}</small>}</span><input type="checkbox" role="switch" checked={checked} onChange={e=>onChange(e.target.checked)}/></label>
+}

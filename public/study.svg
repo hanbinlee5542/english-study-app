@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 288" fill="none">
+ <defs>
+  <linearGradient id="c" x1=".1" y1="0" x2=".7" y2="1"><stop stop-color="#9977fc"/><stop offset="1" stop-color="#5835cc"/></linearGradient>
+  <linearGradient id="p"><stop stop-color="#fff"/><stop offset=".55" stop-color="#fffbfa"/><stop offset="1" stop-color="#d4c7fe"/></linearGradient>
+  <linearGradient id="r"><stop stop-color="#ddd5ff"/><stop offset=".2" stop-color="#f9f6ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <linearGradient id="s" x2="0.3" y2="1"><stop stop-color="#ffec85"/><stop offset=".7" stop-color="#ffc947"/><stop offset="1" stop-color="#fea82d"/></linearGradient>
+  <linearGradient id="ink" x2=".15" y2="1"><stop stop-color="#9878ff"/><stop offset="1" stop-color="#6a46f0"/></linearGradient>
+  <radialGradient id="shadow"><stop stop-color="#7953dd" stop-opacity=".28"/><stop offset="1" stop-color="#8f79e1" stop-opacity="0"/></radialGradient>
+  <path id="shine" d="M0-17Q2-3 15 0Q2 3 0 17Q-2 3-15 0Q-2-3 0-17Z"/>
+ </defs>
+ <path d="M9 181C-2 105 88 82 79 119S3 126 50 69Q64 53 89 47M289 87c95 1 79 99 28 73-25-13 8-48 48 4" stroke="#b6a1fc" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="5 8"/>
+ <ellipse cx="189" cy="253" rx="164" ry="19" fill="url(#shadow)"/>
+ <use href="#shine" transform="translate(55 159) scale(.85)" fill="#a98bff"/>
+ <use href="#shine" transform="translate(213 27) scale(.65)" fill="white"/>
+ <use href="#shine" transform="translate(308 54) scale(1.1)" fill="url(#s)"/>
+ <use href="#shine" transform="translate(338 199) scale(.8)" fill="#fff"/>
+ <circle cx="98" cy="93" r="4.5" fill="#fff"/>
+ <circle cx="278" cy="81" r="4.2" fill="#a58afb"/>
+ <circle cx="31" cy="62" r="3.5" fill="#faac36"/>
+ <g transform="translate(93 38) rotate(-12 43 38)">
+  <path d="M4 18Q4 4 20 4H80Q95 4 95 19V55Q95 70 80 70H65L50 83Q45 86 45 81V70H19Q4 70 4 54Z" fill="#6943da"/>
+  <path d="M1 15Q1 1 17 1H77Q92 1 92 16V52Q92 67 77 67H62L47 80Q42 83 42 78V67H16Q1 67 1 51Z" fill="url(#ink)"/>
+  <path fill="white" fill-rule="evenodd" d="M18 49 30 18Q31 16 34 16H37Q40 16 41 19L52 49H44L42 42H28L26 49ZM30 36H40L35 23ZM55 31Q56 23 67 23Q78 23 78 34V49H71V46Q68 50 63 50Q54 50 54 42Q54 33 71 34V33Q71 28 66 29Q63 29 62 32ZM71 39Q61 38 61 42Q61 46 67 44Q71 43 71 39Z"/>
+ </g>
+ <g transform="translate(238 39) rotate(31 13 59)">
+  <rect width="26" height="109" y="3" rx="7" fill="#e89437"/>
+  <rect width="21" height="109" y="1" rx="7" fill="#ffcd57"/>
+  <rect width="8" height="100" x="3" y="6" rx="3" fill="#ffe884"/>
+  <path d="M0 103 13 131 26 103 20 107 13 103 7 107Z" fill="#ffdaa4"/>
+  <path d="M8 121 13 131 18 121Z" fill="#3e2c7a"/>
+  <path d="M0 18V7Q0 0 7 0H19Q26 0 26 7V18Z" fill="#ff947b"/><path d="M0 15H26V27H0Z" fill="#fdf8ff"/><path d="M20 15H26V27H20Z" fill="#cdc1f6"/>
+ </g>
+ <g transform="rotate(-6 198 189)">
+  <path d="M60 142Q118 114 186 154Q245 109 311 134L332 224Q335 234 325 236Q256 221 205 256Q196 262 185 257Q131 229 67 244Q54 247 54 236Z" fill="#5432bc"/>
+  <path d="M54 135Q121 113 186 152Q254 103 316 128L333 218Q335 228 325 229Q256 214 205 249Q196 255 185 250Q131 222 67 237Q54 240 54 229Z" fill="url(#c)"/>
+  <path d="M66 125Q131 102 186 148Q247 104 306 118L321 215Q257 205 197 241Q140 211 65 226Z" fill="#d9cfff"/>
+  <path d="M69 120Q124 101 186 145Q256 92 303 112L317 209Q250 204 197 237Q152 206 67 220Z" fill="#f7f5ff"/>
+  <path d="M71 111Q125 94 186 144L197 232Q143 198 69 215Z" fill="#d6cafb"/>
+  <path d="M78 101Q137 86 186 143L197 231Q151 190 74 206Z" fill="url(#p)"/>
+  <path d="M186 143Q226 90 291 101L314 204Q255 191 197 231Z" fill="#d7caf5"/>
+  <path d="M186 143Q227 81 286 93L305 197Q241 189 197 231Z" fill="url(#r)"/>
+  <g stroke-width="5" stroke-linecap="round">
+   <path d="M101 129Q137 131 163 151" stroke="#b19bfd"/>
+   <path d="M101 148Q133 148 165 169M101 166Q127 166 149 176" stroke="#dfd6fc"/>
+   <path d="M210 149Q236 122 269 120M213 166Q241 141 272 140M218 183Q239 164 260 161" stroke="#d9d0fa"/>
+  </g>
+  <path d="M247 200Q257 196 275 195L285 248 268 239 255 255Z" fill="url(#s)"/>
+ </g>
+ <use href="#shine" transform="translate(62 84) scale(1.12)" fill="url(#s)"/>
+</svg>

@@ -1,0 +1,49 @@
+# level|grade|topic|English|한국어|additional answers|example|translation|note|phonetics|part|related|alternatives in English
+1|1|일상|morning|아침|오전|I go for a walk every morning.|매일 아침 산책해요.|시간을 말할 때 in the morning을 써요. every 앞에는 in이 필요 없어요.|ˈmɔːrnɪŋ|명사|early in the morning 이른 아침에
+1|1|일상|window|창문|창|Can you open the window?|창문 좀 열어 줄래요?|window의 첫 음절에 강세를 줘요.|ˈwɪndoʊ|명사|by the window 창가에
+1|1|일상|umbrella|우산||Don't forget your umbrella.|우산 잊지 마세요.|모음 소리로 시작해서 an umbrella라고 해요.|ʌmˈbrelə|명사|open an umbrella 우산을 펴다
+1|1|음식|coffee|커피||I like my coffee hot.|저는 뜨거운 커피를 좋아해요.|한 잔을 주문할 때는 a coffee라고 줄여 말할 수 있어요.|ˈkɔːfi|명사|a cup of coffee 커피 한 잔
+1|1|여행|ticket|표|티켓,승차권,입장권|I bought a train ticket.|기차표를 샀어요.|ticket 앞에 교통수단이나 공연 이름을 붙여요.|ˈtɪkɪt|명사|a round-trip ticket 왕복표
+1|1|감정|happy|행복한|기쁜,행복하다,기쁘다|I'm happy to see you.|만나서 기뻐요.|happy to 뒤에 동사원형을 붙여 기쁜 이유를 말해요.|ˈhæpi|형용사|happy about ~이 기쁜
+1|1|학교|lesson|수업|과,교훈|Our lesson starts at nine.|우리 수업은 9시에 시작해요.|lesson은 수업 외에 배운 교훈을 뜻하기도 해요.|ˈlesən|명사|take a lesson 수업을 받다
+1|1|일상|quiet|조용한|고요한,조용하다|The house is quiet at night.|밤에는 집이 조용해요.|quite와 철자 순서가 달라요. quiet은 두 음절이에요.|ˈkwaɪət|형용사|keep quiet 조용히 하다
+1|1|음식|hungry|배고픈|배가 고픈,배고프다,배가 고프다|I'm getting hungry.|배가 고파지고 있어요.|배고픈 상태는 be hungry로 나타내요.|ˈhʌŋɡri|형용사|feel hungry 배고픔을 느끼다
+1|1|일상|friend|친구||This is my friend Mia.|이쪽은 제 친구 미아예요.|friend는 한 음절로 발음해요.|frend|명사|a close friend 친한 친구
+1|0|음식|apple|사과||I ate an apple after lunch.|점심을 먹고 사과 하나를 먹었어요.|모음 소리 앞에서 an을 사용해요.|ˈæpəl|명사|apple pie 사과 파이
+1|0|일상|book|책|도서|I read a book on the bus.|버스에서 책을 읽었어요.|book은 동사로 쓰일 때 예약하다는 뜻도 있어요.|bʊk|명사|read a book 책을 읽다
+1|0|취미|music|음악||I listen to music on my way home.|집에 가는 길에 음악을 들어요.|음악을 듣는다고 할 때 listen 다음에 to를 넣어요.|ˈmjuːzɪk|명사|live music 라이브 음악
+1|0|자연|sun|태양|해|The sun is bright today.|오늘은 햇빛이 밝아요.|우리가 아는 하나의 태양을 말할 때 the sun이라고 해요.|sʌn|명사|in the sun 햇빛 아래
+1|2|건강|appointment|예약|약속,진료 예약|I have a doctor's appointment.|병원 진료 예약이 있어요.|사람과 정한 일정을 뜻해요. 호텔이나 식당 예약은 보통 reservation이라고 해요.|əˈpɔɪntmənt|명사|make an appointment 약속을 잡다
+1|2|여행|luggage|수하물|짐,수화물|Where can I leave my luggage?|짐을 어디에 맡길 수 있나요?|셀 수 없는 명사로 써요. 짐 한 개는 a piece of luggage예요.|ˈlʌɡɪdʒ|명사|carry-on luggage 기내 수하물
+1|2|쇼핑|receipt|영수증||May I have a receipt?|영수증 받을 수 있을까요?|p를 소리 내지 않아요.|rɪˈsiːt|명사|keep the receipt 영수증을 보관하다
+1|2|취미|practice|연습|연습하다|A little practice helps a lot.|조금만 연습해도 큰 도움이 돼요.|미국식 영어에서는 동사와 명사의 철자가 같아요.|ˈpræktɪs|명사·동사|practice speaking 말하기를 연습하다
+1|2|일상|borrow|빌리다|빌려오다|Can I borrow your pen?|펜 좀 빌릴 수 있을까요?|내가 빌리는 것은 borrow, 남에게 빌려주는 것은 lend예요.|ˈbɑːroʊ|동사|borrow from ~에게 빌리다
+1|2|자연|weather|날씨||What's the weather like outside?|밖에 날씨가 어때요?|날씨를 물을 때는 What's the weather like?가 자연스러워요.|ˈweðər|명사|warm weather 따뜻한 날씨
+1|3|감정|relieved|안도한|안심한,마음이 놓인|I was relieved to hear the news.|그 소식을 듣고 안심했어요.|be relieved to 뒤에 안심하게 된 계기를 붙여요.|rɪˈliːvd|형용사|feel relieved 안도감을 느끼다
+1|3|일상|convenient|편리한|편한,편리하다|Is Friday convenient for you?|금요일이 편하세요?|시간이나 장소가 적절할 때도 써요.|kənˈviːniənt|형용사|convenient for ~에게 편한
+1|3|직장|deadline|마감일|기한,마감,마감 기한|We met the deadline.|우리는 마감일을 지켰어요.|마감일을 지키다는 meet the deadline이에요.|ˈdedlaɪn|명사|miss a deadline 마감을 놓치다
+1|3|여행|recommend|추천하다|권하다,추천|Can you recommend a good café?|괜찮은 카페를 추천해 줄 수 있나요?|recommend 뒤에는 명사 또는 동명사를 쓸 수 있어요.|ˌrekəˈmend|동사|highly recommend 강력히 추천하다
+1|4|직장|negotiate|협상하다|교섭하다,협의하다|We negotiated a better price.|협상해서 더 좋은 가격을 받았어요.|negotiate with 뒤에는 협상 상대를 써요.|nɪˈɡoʊʃieɪt|동사|negotiate a contract 계약을 협상하다
+1|4|감정|reluctant|내키지 않는|꺼리는,주저하는|She seemed reluctant to leave.|그녀는 떠나기 내키지 않는 것 같았어요.|행동을 꺼릴 때 reluctant to 뒤에 동사원형을 써요.|rɪˈlʌktənt|형용사|be reluctant to ~하기를 꺼리다
+1|4|사회|perspective|관점|시각,견해|I see it from a different perspective.|저는 다른 관점에서 봐요.|사람의 관점은 from one's perspective로 표현해요.|pərˈspektɪv|명사|a fresh perspective 새로운 시각
+1|5|사회|inevitable|불가피한|피할 수 없는,필연적인|Some delays were inevitable.|어느 정도 지연은 불가피했어요.|두 번째 음절에 강세를 둬요.|ɪnˈevɪtəbəl|형용사|an inevitable result 필연적인 결과
+1|5|기술|ambiguous|모호한|애매한,불분명한|The instructions were ambiguous.|안내가 모호했어요.|둘 이상의 해석이 가능한 경우에 써요.|æmˈbɪɡjuəs|형용사|an ambiguous statement 모호한 진술
+1|5|직장|meticulous|꼼꼼한|세심한,철저한|He's meticulous about details.|그는 세부 사항까지 꼼꼼히 챙겨요.|작은 것까지 주의를 기울이는 모습을 표현해요.|məˈtɪkjələs|형용사|meticulous planning 꼼꼼한 계획
+1|6|사회|ubiquitous|어디에나 있는|도처에 있는,흔히 볼 수 있는|Wireless networks are ubiquitous.|무선 네트워크는 어디서나 볼 수 있어요.|격식 있는 글에서 흔히 쓰는 표현이에요.|juːˈbɪkwɪtəs|형용사|become ubiquitous 보편화되다
+1|6|직장|pragmatic|실용적인|실용주의적인,현실적인|Let's take a pragmatic approach.|실용적인 접근법을 택합시다.|이론보다 실제 효과를 고려한다는 뜻이에요.|præɡˈmætɪk|형용사|a pragmatic solution 현실적인 해결책
+1|6|감정|apprehensive|불안해하는|걱정하는,염려하는|I felt apprehensive about the move.|이사에 대한 걱정이 들었어요.|앞으로의 일을 불안해할 때 써요.|ˌæprɪˈhensɪv|형용사|apprehensive about ~을 걱정하는
+2|1|음식|a cup of coffee|커피 한 잔|커피 한잔|I'd like a cup of coffee.|커피 한 잔 주세요.|음료의 양을 셀 때 단위 뒤에 of를 붙여요.
+2|1|일상|in the morning|아침에|오전에|I run in the morning.|아침에 달려요.|하루 중 아침, 오후, 저녁 앞에 in을 써요.
+2|1|여행|on the left|왼쪽에|왼편에|It's on the left.|왼쪽에 있어요.|방향을 나타내는 left 앞에는 the를 넣어요.
+2|1|일상|right now|지금 당장|바로 지금,지금|I'm busy right now.|지금은 바빠요.|right는 시간을 강조해요.
+2|1|취미|go for a walk|산책하러 가다|산책하다|Let's go for a walk.|산책하러 가요.|go for a 뒤에 짧은 활동을 나타내는 명사를 써요.
+2|2|일상|on my way|가는 중|가는 길에|I'm on my way.|지금 가는 중이에요.|목적지는 to 뒤에 붙이지만 home 앞에는 to를 쓰지 않아요.
+2|2|여행|around the corner|모퉁이를 돌면|바로 근처에|The park is around the corner.|모퉁이를 돌면 공원이 있어요.|시간에 쓰면 얼마 남지 않았다는 뜻도 있어요.
+2|2|쇼핑|try it on|입어 보다|입어보다,신어 보다|Can I try it on?|입어 봐도 될까요?|대명사 it은 try와 on 사이에 둬요.
+2|2|건강|get some rest|좀 쉬다|휴식을 취하다|You should get some rest.|좀 쉬는 게 좋겠어요.|rest는 여기서 셀 수 없는 명사예요.
+2|3|직장|run out of time|시간이 다 되다|시간이 부족해지다|We ran out of time.|시간이 다 됐어요.|run out of 뒤에는 다 쓴 대상을 넣어요.
+2|3|감정|a bit nervous|조금 긴장한|약간 긴장한|I'm a bit nervous.|조금 긴장돼요.|a bit은 형용사의 정도를 낮춰 줘요.
+2|3|일상|every now and then|가끔씩|때때로,가끔|I bake every now and then.|가끔 빵을 구워요.|once in a while로 바꾸어 말할 수 있어요.
+2|4|직장|on short notice|갑작스러운 통보로|촉박한 일정으로|Thanks for coming on short notice.|갑자기 불렀는데 와 주셔서 감사해요.|준비할 시간이 부족한 상황에서 써요.
+2|5|사회|in retrospect|돌이켜 보면|돌이켜보면|In retrospect, it was a mistake.|돌이켜 보면 그건 실수였어요.|과거를 현재의 관점에서 다시 판단할 때 써요.
+2|6|사회|by the same token|같은 이유로|같은 논리로|By the same token, we should listen to them.|같은 이유로 우리도 그들의 말을 들어야 해요.|앞 문장의 논리를 다른 경우에 적용할 때 써요.

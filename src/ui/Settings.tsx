@@ -1,0 +1,142 @@
+import { useEffect, useRef,useState } from 'react'
+import { Bell,Check, ChevronRight,Database, Download, GraduationCap, Headphones, Laptop, Moon, Palette, Sun, Timer, Trash2, Upload, UserRound, Volume2 } from 'lucide-react'
+import { useApp } from '../app'
+import {dateKey, initialProfile,grades,type Profile} from '../domain/model'
+import {downloadFile,verify} from '../storage/db'
+import {say,voices} from '../voice'
+import {Dialog,LinkRow,Toggle} from './primitives'
+import '../styles/settings.css'
+
+function Appearance(){
+ const {profile:{prefs},changePrefs}=useApp()
+ return <section className="paper pad stack">
+  <h2><Palette/>화면</h2>
+  <div className="theme-picker">{([['light','라이트',Sun],['dark','다크',Moon],['system','기기 설정',Laptop]] as const).map(([v,label,Icon])=>
+   <button key={v} aria-pressed={prefs.theme===v} onClick={()=>changePrefs({theme:v})}><Icon size={21}/>{label}</button>)}</div>
+ </section>
+}
+function Schedule(){
+ const {profile:{prefs},changePrefs,notify,setOverlay}=useApp()
+ const [error,setError]=useState('')
+ const canNotify='Notification' in window&&window.isSecureContext
+ const toggle=async(on:boolean)=>{
+  setError('')
+  if(!on){changePrefs({reminder:''});return}
+  try{
+    if(!canNotify||await Notification.requestPermission()!=='granted'){
+      setError('기기에서 알림을 지원하지 않거나 접근을 허용하지 않았어요.');return
+    }
+    changePrefs({reminder:'19:00'})
+    notify('오후 7시에 학습 알림을 드릴게요.')
+  }catch{setError('알림을 허용할 수 없어요. 브라우저 설정을 확인해 주세요.')}
+ }
+ return <section className="paper pad stack">
+  <h2><Timer/>학습</h2>
+  <button className="spread pref-row" onClick={()=>setOverlay({type:'goal'})}>하루 학습 목표 <span>{prefs.goal}분<ChevronRight size={16}/></span></button>
+  <button className="spread pref-row" onClick={()=>setOverlay({type:'diagnosis'})}>어휘 실력 진단 <span>{prefs.assessed!==null?grades[prefs.assessed]:'진단 전'}<GraduationCap size={19}/></span></button>
+  <Toggle label="엄격하게 채점" checked={prefs.strict} note="입력 문제에서 대소문자와 구두점까지 확인해요." onChange={strict=>changePrefs({strict})}/>
+  <Toggle label="학습 알림" checked={!!prefs.reminder} note={canNotify?'앱이 열려 있을 때만 기기 알림을 보내요.':'이 브라우저는 알림을 지원하지 않아요.'} onChange={toggle}/>
+  {prefs.reminder&&<label className="spread"><span className="row"><Bell size={16}/>알림 시간</span><input type="time" aria-label="알림 시간" value={prefs.reminder} onChange={e=>{if(e.target.value)changePrefs({reminder:e.target.value})}}/></label>}
+  {error&&<p role="alert" className="danger">{error}</p>}
+ </section>
+}
+function Sound(){
+ const {profile:{prefs},changePrefs}=useApp()
+ const [list,setList]=useState(()=>voices())
+ const [error,setError]=useState('')
+ useEffect(()=>{
+   const update=()=>setList(voices())
+   window.speechSynthesis?.addEventListener('voiceschanged',update)
+   return ()=>window.speechSynthesis?.removeEventListener('voiceschanged',update)
+ },[])
+ return <section className="paper pad stack">
+   <h2><Headphones/>음성</h2>
+   <label>미국식 영어 음성<select value={prefs.voice} onChange={e=>changePrefs({voice:e.target.value})}><option value="">기기 추천 음성</option>
+    {list.map(v=><option value={v.voiceURI} key={v.voiceURI}>{v.name}{v.localService?' · 기기 내장':''}</option>)}
+   </select></label>
+   <label>재생 속도 · {prefs.audioRate.toFixed(1)}배<input type="range" value={prefs.audioRate} onChange={e=>changePrefs({audioRate:+e.target.value})} min=".5" max="1.5" step=".1"/></label>
+   <div className="spread wrap"><span>반복 재생</span><div className="chips">{[1,2,3,4,5].map(n=><button key={n} aria-pressed={prefs.repeats===n} onClick={()=>changePrefs({repeats:n})}>{n}회</button>)}</div></div>
+   <button className="secondary" onClick={()=>{setError('');void say('Take your time.',prefs).catch(()=>setError('미국식 영어 음성을 사용할 수 없어요. 기기의 음성 설정을 확인해 주세요.'))}}><Volume2 size={18}/>미리 듣기</button>
+   {error&&<p role="alert" className="danger">{error}</p>}
+   <hr/>
+   <Toggle label="문제 자동 재생" note="영어가 보이는 문제에서 발음을 들려줘요." checked={prefs.playQuestion} onChange={playQuestion=>changePrefs({playQuestion})}/>
+   <Toggle label="정답 자동 재생" checked={prefs.playAnswer} onChange={playAnswer=>changePrefs({playAnswer})}/>
+   <Toggle label="영어 → 한국어 → 영어" checked={prefs.bilingual} note="단어장 연속 듣기에 적용돼요." onChange={bilingual=>changePrefs({bilingual})}/>
+ </section>
+}
+function Account(){
+ const {profile:{prefs},changePrefs}=useApp()
+ const [name,setName]=useState(prefs.name)
+ return <section id="account" className="paper pad stack">
+  <h2><UserRound/>내 정보</h2>
+  <form className="stack tight" onSubmit={e=>{e.preventDefault();changePrefs({name:name.trim()})}}>
+   <label>표시 이름<input value={name} maxLength={24} placeholder="게스트" onChange={e=>setName(e.target.value)}/></label>
+   {prefs.name!==name.trim()&&<button className="secondary">이름 저장</button>}
+  </form>
+  <p className="sub">게스트로 사용 중이에요. 이 브라우저의 사이트 데이터를 지우면 학습 기록도 사라져요. 기기를 바꾸기 전에 백업해 주세요.</p>
+ </section>
+}
+function DataSettings(){
+ const {profile,update,notify,setOverlay,go}=useApp()
+ const [pending,setPending]=useState<Profile|null>(null)
+ const [reset,setReset]=useState(false)
+ const [error,setError]=useState('')
+ const file=useRef<HTMLInputElement>(null)
+ async function load(source:File){
+   setError('')
+   try{
+    if(source.size>100*1024*1024)throw new Error('size')
+    const content=verify(JSON.parse(await source.text()))
+    setPending(content)
+   }catch{setError('올바른 Dayling 백업이 아니거나 지원하지 않는 버전이에요. 현재 기록은 유지했어요.')}
+ }
+ const backup=()=>downloadFile(JSON.stringify(profile),'Dayling-backup-'+dateKey()+'.json')
+ function replace(value:Profile){
+   update(()=>value);setReset(false);setPending(null)
+   sessionStorage.removeItem('playlist')
+   notify(reset?'기기 기록을 초기화했어요.':'학습 기록을 복원했어요.')
+   go('home')
+ }
+ return <section className="paper pad">
+   <h2><Database/>기기와 데이터</h2>
+   <LinkRow icon={<Download size={20}/>} heading="전체 기록 백업" note="개인 메모와 학습 진도를 포함한 JSON 파일" onClick={backup}/>
+   <input type="file" aria-label="백업 파일" ref={file} accept=".json" hidden onChange={e=>{const selected=e.target.files?.[0];if(selected)void load(selected);e.target.value=''}}/>
+   <LinkRow icon={<Upload size={20}/>} heading="백업 불러오기" onClick={()=>file.current?.click()}/>
+   {error&&<p role="alert" className="danger">{error}</p>}
+   <LinkRow icon={<Download size={20}/>} heading="앱 설치 안내" onClick={()=>setOverlay({type:'install'})}/>
+   <LinkRow icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>setReset(true)}/>
+   {(pending||reset)&&<Dialog title={reset?'기기 기록을 지울까요?':'백업을 복원할까요?'} close={()=>{setPending(null);setReset(false)}}>
+    <div className="stack">
+     {pending&&<strong>풀이 기록 {Object.keys(pending.attempts).length}개 · 저장한 표현 {Object.values(pending.meta).filter(m=>m.saved).length}개</strong>}
+     <p>{reset?'현재 기기의 게스트 학습 기록, 개인 자료와 설정이 모두 삭제돼요.':'현재 학습 기록, 메모, 설정을 선택한 파일의 내용으로 교체해요.'} 이전 기록이 필요하다면 먼저 백업해 주세요.</p>
+     <button className="secondary" onClick={backup}>현재 기록 백업</button>
+     <div className="actions"><button className="minor" onClick={()=>{setPending(null);setReset(false)}}>취소</button><button className="primary" onClick={()=>replace(pending??initialProfile())}><Check size={17}/>{reset?'초기화':'복원하기'}</button></div>
+    </div>
+   </Dialog>}
+ </section>
+}
+export function SettingsPage(){
+ return <div className="settings-layout">
+  <div className="stack"><Account/><Schedule/><Appearance/></div>
+  <div className="stack"><Sound/><DataSettings/></div>
+ </div>
+}
+export function Reminders(){
+ const {profile:{prefs},time}=useApp()
+ useEffect(()=>{
+  if(!prefs.reminder||!('Notification' in window)||Notification.permission!=='granted')return
+  const d=new Date(time)
+  const now=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')
+  if(now!==prefs.reminder)return
+  try{
+    if(localStorage.getItem('last-reminder')===dateKey(time))return
+    localStorage.setItem('last-reminder',dateKey(time))
+    const title='Dayling · 오늘의 영어'
+    const options={body:'오늘의 표현을 연습할 시간이에요.',tag:'daily',icon:'./icon-192.png'}
+    if('serviceWorker' in navigator&&navigator.serviceWorker.controller){
+     void navigator.serviceWorker.ready.then(reg=>reg.showNotification(title,options)).catch(()=>{})
+    }else new Notification(title,options)
+  }catch{ /* optional notifications */ }
+ },[prefs.reminder,time])
+ return null
+}

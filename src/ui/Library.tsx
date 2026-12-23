@@ -1,0 +1,157 @@
+import { useEffect, useState } from 'react'
+import { BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, ChevronDown, Pencil } from 'lucide-react'
+import { useApp } from '../app'
+import { emptyMeta, grades,mastery,skills,taskLabel, type Item,type Task } from '../domain/model'
+import { nextLabel,summarize } from '../domain/progress'
+import { shuffle } from '../domain/plan'
+import { grammar } from '../content/grammar'
+import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
+import { Explanation } from './Feedback'
+import { ImportDialog,ExportDialog } from './Import'
+import '../styles/library.css'
+export {Review} from './Review'
+export {Cards} from './Cards'
+
+function Grammar({query}:{query:string}){
+ const list=grammar.filter(row=>row.join(' ').toLowerCase().includes(query.toLowerCase().trim()))
+ return list.length?<div className="grammar-list">{list.map(([title,structure,description,sample,ko])=>
+  <details key={title}><summary>{title}<ChevronDown size={18}/></summary>
+  <div className="stack tight"><strong className="accent">{structure}</strong><p>{description}</p>
+  <div className="row"><span lang="en">{sample}</span><Listen phrase={sample}/></div><small>{ko}</small></div></details>)}</div>:<Empty icon={<Search/>} title="검색 결과가 없어요" note="다른 문법 이름이나 영어 표현으로 검색해 보세요."/>
+}
+
+const tabs=['저장한 표현','단어','문장','즐겨찾기','문법 사전','전체 자료']
+export function Words(){
+ const {profile:p,bank,progress,start,setOverlay,openList}=useApp()
+ const [tab,setTab]=useState(0)
+ const [query,setQuery]=useState('')
+ const [max,setMax]=useState(25)
+ const [filter,setFilter]=useState(false)
+ const [folder,setFolder]=useState('')
+ const [hide,setHide]=useState(false)
+ const [tag,setTag]=useState('')
+ const [modal,setModal]=useState<'import'|'export'|'share'|null>(null)
+ const isGrammar=tab===4
+ const saved=bank.filter(i=>p.meta[i.id]?.saved)
+ const all=tab===5
+ const source=all?bank:saved
+ const folders=[...new Set(saved.map(i=>p.meta[i.id].folder))]
+ const tags=[...new Set(saved.flatMap(i=>p.meta[i.id].tags))]
+ const state=(id:string)=>p.meta[id]?.manual??progress.states.get(id)??0
+ const list=source.filter(i=>{
+  const m=p.meta[i.id]
+  const search=[i.ko,i.en,i.topic,i.example,m?.memo,...(m?.tags??[])].join(' ').toLowerCase()
+  return search.includes(query.toLowerCase().trim())&&
+   (!folder||m?.folder===folder)&&(!tag||m?.tags.includes(tag))&&(!hide||state(i.id)<4)&&
+   (tab!==1||i.level<3)&&(tab!==2||i.level>=3)&&(tab!==3||m?.favorite)
+ }).sort((a,b)=>all?0:(p.meta[b.id]?.updated??0)-(p.meta[a.id]?.updated??0))
+ const complete=list.filter(i=>state(i.id)>=4).length
+ function practice(){
+  const selected=shuffle(list.filter(i=>i.ko.trim())).slice(0,10)
+  start('단어장 학습',selected.map((item,index)=>({item,type:index%2===0?'choice':item.level<3?'spelling':'order'})))
+ }
+ function switchTab(i:number){setTab(i);setQuery('');setMax(25);setFolder('');setTag('');setFilter(false);setHide(false)}
+ return <div className="stack loose">
+   <div className="spread wrap">
+    <div className="row">
+     <button className="primary" onClick={()=>setModal('import')}><Plus size={18}/>표현 추가</button>
+     <button className="minor" disabled={isGrammar||!list.length} onClick={()=>setModal('export')}><Download size={17}/>내보내기</button>
+     <button className="minor" disabled={isGrammar||!list.length} onClick={()=>setModal('share')}><Share2 size={17}/>공유</button>
+    </div>
+    <span className="sub">저장한 표현 {saved.length}개</span>
+   </div>
+   <section className="paper pad stack">
+     <div className="tabs">{tabs.map((label,i)=><button aria-pressed={i===tab} onClick={()=>switchTab(i)} key={label}>{label}</button>)}</div>
+     <div className="row filters">
+      <div className="search"><Search size={18}/><input type="search" aria-label="단어장 검색" placeholder={isGrammar?'문법이나 예문 검색':'영어, 뜻, 메모, 태그 검색'} value={query} onChange={e=>{setQuery(e.target.value);setMax(25)}}/></div>
+      {!isGrammar&&<button aria-expanded={filter} className="minor" onClick={()=>setFilter(!filter)}><Filter size={17}/>필터{(folder||tag||hide)?' · 적용 중':''}</button>}
+     </div>
+     {!isGrammar&&filter&&<div className="filter-panel">
+      <label>폴더<select value={folder} onChange={e=>setFolder(e.target.value)}><option value="">전체</option>{folders.map(f=><option key={f}>{f}</option>)}</select></label>
+      <label>태그<select value={tag} onChange={e=>setTag(e.target.value)}><option value="">전체</option>{tags.map(f=><option key={f}>{f}</option>)}</select></label>
+      <Toggle checked={hide} label="암기 완료 숨기기" onChange={setHide}/>
+     </div>}
+     {isGrammar?<Grammar query={query}/>:list.length?<><div className="spread wrap">
+      <div className="stack tight"><strong>{folder||tabs[tab]} · {list.length}개</strong><small>암기 완료 {complete}개</small></div>
+      <div className="row">
+       <button className="minor" onClick={()=>openList(list,'cards')}><Layers3 size={17}/>카드</button>
+       <button className="minor" onClick={()=>openList(list,'player')}><Headphones size={17}/>연속 듣기</button>
+       <button className="secondary" disabled={!list.some(i=>i.ko.trim())} onClick={practice}><Play size={16}/>학습</button>
+      </div>
+     </div>
+     <div className="items">{list.slice(0,max).map(item=>{
+      const m=p.meta[item.id]
+      return <div className="entry spread" key={item.id}>
+       <button className="entry-main" onClick={()=>setOverlay({type:'detail',item})}>
+        <strong lang="en">{m?.favorite&&<Star size={15} color="#ecaa34" fill="#ffbc46"/>}{item.en}</strong>
+        <span>{item.ko||'뜻을 추가해 주세요'}</span>
+        <small>{m?.saved?m.folder:item.topic} · {mastery[state(item.id)]} {m?.tags.map(t=>' #'+t)}</small>
+       </button>
+       <div className="row entry-tools"><Listen phrase={item.en}/><Save item={item}/></div>
+      </div>
+     })}</div>
+     {list.length>max&&<button className="minor" onClick={()=>setMax(max+25)}>더 보기</button>}</>:
+     <Empty icon={query?<Search/>:<BookMarked/>} title={query||folder||tag||hide?'일치하는 표현이 없어요':tab===3?'즐겨찾기가 비어 있어요':'첫 표현을 저장해 보세요'}
+      note={query||folder||tag||hide?'다른 검색어나 필터를 사용해 보세요.':'표현을 직접 추가하거나 학습 중 북마크 아이콘을 누르면 이곳에 모여요.'}>
+       <button className="secondary" onClick={()=>switchTab(5)}><BookOpen size={18}/>전체 자료 둘러보기</button>
+     </Empty>}
+   </section>
+   {modal==='import'&&<ImportDialog close={()=>{setModal(null);switchTab(0)}}/>}
+   {modal&&modal!=='import'&&<ExportDialog list={list} share={modal==='share'} close={()=>setModal(null)}/>}
+ </div>
+}
+
+export function Detail({item,close}:{item:Item,close:()=>void}){
+ const {profile:p,progress,changeMeta,start,route}=useApp()
+ const m=p.meta[item.id]??emptyMeta()
+ const [editing,setEditing]=useState(false)
+ const [memo,setMemo]=useState(m.memo),[folder,setFolder]=useState(m.folder),[tags,setTags]=useState(m.tags.join(', '))
+ const [ko,setKo]=useState(item.ko),[example,setExample]=useState(item.example??'')
+ const tracks=progress.byItem.get(item.id)??[]
+ const log=progress.history.get(item.id)??[]
+ const summary=summarize(log)
+ const automatic=progress.states.get(item.id)??0
+ const folders=[...new Set(Object.values(p.meta).filter(v=>v.saved).map(v=>v.folder))]
+ const earliest=tracks.map(t=>t.card.due).sort((a,b)=>+a-+b)[0]
+ useEffect(()=>{setMemo(m.memo);setFolder(m.folder);setTags(m.tags.join(', '));setKo(item.ko);setExample(item.example??'');setEditing(false)},[item.id])
+ const save=()=>{
+   changeMeta(item.id,{saved:true,folder:folder.trim()||'기본',memo,tags:[...new Set(tags.split(/[,#]/).map(t=>t.trim()).filter(Boolean))],
+    ...(m.custom?{custom:{...item,ko:ko.trim(),example:example.trim()}}:{})})
+   setEditing(false)
+   close()
+ }
+ const focus=(type:Task)=>{close();start('집중 학습',[{item,type}])}
+ return <Dialog title={editing?'표현 편집':'표현 상세'} close={close} wide>
+   <div className="stack">
+    <div className="spread wrap">
+     <h2 lang="en">{item.en}</h2>
+     <div className="row entry-tools"><Listen phrase={item.en}/><button type="button" aria-label="즐겨찾기" aria-pressed={m.favorite} className="icon" onClick={()=>changeMeta(item.id,{favorite:!m.favorite,saved:m.saved||!m.favorite})}><Star size={20} fill={m.favorite?'#ffbc46':'none'} color={m.favorite?'#ecaa34':'currentColor'}/></button><Save item={item}/></div>
+    </div>
+    {editing?<form className="stack" onSubmit={e=>{e.preventDefault();save()}}>
+     {m.custom&&<><label>뜻 또는 해석<input value={ko} maxLength={3000} onChange={e=>setKo(e.target.value)}/></label><label>예문<input value={example} maxLength={3000} onChange={e=>setExample(e.target.value)}/></label></>}
+     <label>폴더<input list="folders" maxLength={80} value={folder} onChange={e=>setFolder(e.target.value)}/></label>
+     <datalist id="folders">{folders.map(f=><option key={f}>{f}</option>)}</datalist>
+     <label>태그<input value={tags} maxLength={500} onChange={e=>setTags(e.target.value)} placeholder="쉼표로 구분하세요"/></label>
+     <label>개인 메모<textarea maxLength={3000} value={memo} onChange={e=>setMemo(e.target.value)} placeholder="나만의 기억 방법이나 예문을 적어 보세요."/></label>
+     <div className="actions"><button type="button" className="minor" onClick={()=>setEditing(false)}>취소</button><button className="primary">단어장에 저장</button></div>
+    </form>:<>
+     <div><p>{item.ko||'뜻을 추가한 뒤 문제로 연습할 수 있어요.'}</p><small>Lv. {item.level} · {m.custom?'직접 추가':grades[item.grade]+' · '+item.topic}</small></div>
+     <div className="spread wrap"><span className="sub">{m.saved?m.folder:''} {m.tags.map(t=>' #'+t)}</span>
+      <button className="text-action accent" onClick={()=>setEditing(true)}><Pencil size={15}/> {m.custom?'뜻 · ':''}폴더 · 메모 편집</button></div>
+     {m.memo&&<blockquote>{m.memo}</blockquote>}
+     <Explanation item={item} expanded/>
+     <hr/>
+     <div className="spread wrap"><strong>학습 기록</strong><small>{log.length}회 · {summary.rate===null?'정답률 기록 없음':summary.rate+'%'} {earliest?'· 다음 복습 '+nextLabel(earliest):''}</small></div>
+     {tracks.map(t=>{
+      const rate=summarize(t.attempts).rate
+      return <div className="spread wrap" key={t.skill}><span>{skills[t.skill]} · {rate===null?'직접 확인':rate+'%'}</span><button className="minor" onClick={()=>focus(t.last)}>{taskLabel(t.last)} 연습</button></div>
+     })}
+     <label>암기 상태<select value={m.manual??-1} onChange={e=>changeMeta(item.id,{manual:+e.target.value===-1?null:+e.target.value})}>
+      <option value="-1">자동 · {mastery[automatic]}</option>{mastery.map((v,i)=><option value={i} key={v}>{v}</option>)}
+     </select></label>
+     <Toggle label="이미 아는 표현" note="복습 기한은 유지하고 추천 빈도만 줄여요." checked={m.known} onChange={known=>changeMeta(item.id,{known})}/>
+     {route.page!=='study'&&<button className="primary" disabled={!item.ko.trim()} onClick={()=>focus(item.level<3?'spelling':'write')}>집중 학습</button>}
+    </>}
+   </div>
+ </Dialog>
+}

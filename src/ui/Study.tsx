@@ -1,0 +1,194 @@
+import { useEffect, useRef, useState } from 'react'
+import { ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Pause, CircleCheck, Keyboard, Turtle, BookOpen } from 'lucide-react'
+import {useApp,useStudyTimer} from '../app'
+import {edit,submit,next,recordsFor,finish} from '../domain/session'
+import {summarize,independent} from '../domain/progress'
+import {grades,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
+import {asWords,solutions} from '../domain/grade'
+import {question} from '../domain/plan'
+import {say,silence} from '../voice'
+import {Dialog,Empty,Listen} from './primitives'
+import {Feedback} from './Feedback'
+import {Speak} from './Speak'
+import {Picture} from './Picture'
+import '../styles/study.css'
+
+export function Study(){
+ const {profile,route,items,go}=useApp()
+ const s=profile.sessions[route.id]
+ if(!s)return <Missing/>
+ if(s.finished)return <Results/>
+ const q=s.queue[s.cursor],item=items.get(q.item)
+ if(!item)return <div className="center paper stack"><p>저장된 학습 자료를 찾지 못했어요.</p><button className="primary" onClick={()=>go('home')}>홈으로</button></div>
+ return <Exercise key={q.id+q.type} item={item} s={s} q={q}/>
+}
+function Missing(){
+ const {go}=useApp()
+ return <div className="center paper"><Empty icon={<BookOpen/>} title="학습 기록을 찾지 못했어요" note="이 기기에서 새로운 학습을 시작해 보세요."><button className="primary" onClick={()=>go('home')}>홈으로</button></Empty></div>
+}
+function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
+ const {profile:p,update,go,bank,overlay}=useApp()
+ const {prefs}=p
+ const [audioError,setAudioError]=useState(false)
+ const [heard,setHeard]=useState(false)
+ const [playing,setPlaying]=useState(false)
+ const [modal,setModal]=useState<'exit'|'help'|null>(null)
+ const [hintPanel,setHintPanel]=useState(false)
+ const submitButton=useRef<HTMLButtonElement>(null)
+ const textarea=useRef<HTMLTextAreaElement>(null)
+ const choice=q.type==='choice'||q.type==='listen'
+ const listening=q.type==='dictate'||q.type==='listen'
+ const spoken=q.type==='speak'||q.type==='repeat'
+ const visible=['choice','meaning','repeat'].includes(q.type)
+ const assessment=s.mode==='test'
+ const a=s.submitted?p.attempts[s.submitted]:undefined
+ const reviewing=!!a&&!assessment
+ const words=asWords(item.en)
+ const ready=(!listening||heard)&&(q.type==='order'?s.order.length===words.length:!!s.draft.trim())
+ const canSubmit=a?(a.result!=='self'||a.selfOK!==undefined):ready
+ const idx=s.queue.slice(0,s.cursor).filter(v=>!v.retry).length
+ const count=idx+(q.retry?0:1)
+ const save=(patch:Partial<Session>)=>update(v=>edit(v,s.id,patch))
+ const draft=(draft:string)=>save({draft})
+ const play=(speed=1)=>{
+  setAudioError(false)
+  setPlaying(true)
+  say(item.en,prefs,{speed}).then(completed=>{if(completed)setHeard(true)}).catch(()=>setAudioError(true)).finally(()=>setPlaying(false))
+ }
+ const fallback=()=>{
+  silence()
+  const type=q.type==='listen'?'choice':item.level<3?'spelling':'write'
+  const replacement=question(item,type,bank,q.retry)
+  const queue=s.queue.map(x=>x.id===q.id?{...replacement,backup:q.type}:x)
+  save({queue,draft:'',order:[],hints:[]})
+ }
+ const confirm=(reveal=false)=>{
+   if(a) {
+    if(!canSubmit)return
+    update(v=>next(v,s.id,a.id,bank))
+   }else if(ready||reveal){
+    update(v=>submit(v,s.id,q.id,item,reveal))
+    setHintPanel(false)
+   }
+   window.scrollTo(0,0)
+ }
+ useStudyTimer(s.id,!modal&&!overlay)
+ useEffect(()=>{
+  if(!a&&!assessment&&(listening||visible&&prefs.playQuestion))play()
+  if(a&&!assessment&&prefs.playAnswer)play()
+  if(a||choice)submitButton.current?.focus({preventScroll:true})
+  if(!a&&!choice&&matchMedia('(pointer:fine)').matches)textarea.current?.focus()
+  return ()=>silence()
+ },[a?.id])
+ useEffect(()=>{
+  if(assessment&&a)update(v=>next(v,s.id,a.id,bank))
+ },[assessment,a?.id])
+ useEffect(()=>{
+  const onKey=(e:KeyboardEvent)=>{
+    if(modal||overlay||e.isComposing||e.keyCode===229||e.repeat||document.querySelector('dialog[open]'))return
+    const typing=e.target instanceof HTMLTextAreaElement||e.target instanceof HTMLInputElement
+    if(e.key==='Escape'){setModal('exit');return}
+    if(!typing&&!a&&choice&&/^[1-4]$/.test(e.key))draft(q.choices[Number(e.key)-1])
+    if(e.key==='Enter'&&!e.shiftKey&&!(e.target instanceof HTMLButtonElement&&e.target!==submitButton.current)){
+     e.preventDefault()
+     confirm()
+    }
+    if(e.altKey&&e.code==='KeyP'&&(visible||listening||a)&&!assessment){e.preventDefault();play()}
+    if(e.altKey&&e.code==='KeyH'&&!a&&!assessment){e.preventDefault();setHintPanel(!hintPanel)}
+  }
+  window.addEventListener('keydown',onKey)
+  return ()=>window.removeEventListener('keydown',onKey)
+ })
+ const paused=()=>{silence();setModal('exit')}
+ const end=()=>{update(v=>finish(v,s.id));setModal(null);go('result',s.id)}
+ return <main className="study-shell">
+   <header className="study-nav">
+    <button className="icon" onClick={paused} aria-label="학습 나가기"><X/></button>
+    <div className="progress-track" role="progressbar" aria-label="학습 진행도" aria-valuenow={Math.round((idx+Number(!!a&&!q.retry))/s.total*100)}><span style={{width:((idx+Number(!!a&&!q.retry))/s.total*100)+'%'}}/></div>
+    <strong>{count}{s.mode!=='endless'&&<small> / {s.total}</small>}</strong>
+    <button className="icon" onClick={()=>setModal('help')} aria-label="단축키 도움말"><HelpCircle size={21}/></button>
+   </header>
+   <article className="exercise paper">
+    <div className="badges"><span className="tag">{assessment?'어휘 진단':q.retry===1?'다시 연습':q.retry===2?'마무리 복습':'Lv. '+item.level}</span>
+    <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}</div>
+    {reviewing?<Feedback q={q} item={item} a={a!}/>:<>
+     <h1>{taskPrompt[q.type]}</h1>
+     {listening?<div className="audio-prompt center-row"><button className="speak" aria-label={playing?'재생 중지':'다시 듣기'} onClick={()=>playing?silence():play()}>{playing?<Pause/>:<Volume2 size={32}/>}</button><button className="icon slow" onClick={()=>play(.65)} aria-label="느리게 듣기"><Turtle/></button></div>:
+      q.type==='describe'?<Picture name={item.picture}/>:<div className="prompt">
+       {visible?<div className="center-row"><span lang="en">{item.en}</span>{!assessment&&<Listen phrase={item.en}/>}</div>:q.type==='blank'?<>
+       <div lang="en">{words.map((w,i)=>q.gap===i?'______':w).join(' ')}</div><p>{item.ko}</p></>:<p>{item.ko}</p>}
+      </div>}
+     {audioError&&<p role="status" className="sub">음성을 재생하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.</p>}
+     {choice?<div className={'choices'+(item.level>=5?' long':'')}>{q.choices.map((option,i)=><button key={option} aria-pressed={s.draft===option} onClick={()=>{draft(option);submitButton.current?.focus({preventScroll:true})}}><span>{i+1}</span>{option}{s.draft===option&&<Check size={17}/>}</button>)}</div>:
+      q.type==='order'?<div className="sorter">
+       <div className="drop-zone" aria-label="완성 중인 문장">{s.order.length===0?<span className="sub">아래 단어를 선택해 문장을 완성하세요.</span>:
+        s.order.map(i=><button key={i} onClick={()=>save({order:s.order.filter(x=>x!==i)})}>{words[i]}</button>)}</div>
+       <div className="word-pool">{q.words.map(i=><button key={i} disabled={s.order.includes(i)} onClick={()=>save({order:[...s.order,i]})}>{words[i]}</button>)}
+       <button className="undo" onClick={()=>save({order:[]})} aria-label="다시 배열하기"><Undo2 size={17}/></button></div>
+      </div>:spoken?<Speak answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={1000} value={s.draft} onChange={e=>draft(e.target.value)} placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
+     {listening&&<button className="text-action" onClick={fallback}><Keyboard size={18}/> 입력 문제로 바꾸기</button>}
+     {!assessment&&(!listening||heard)&&<Hints s={s} item={item} q={q} expanded={hintPanel} setExpanded={setHintPanel} reveal={()=>confirm(true)}/>}
+    </>}
+    <footer className="study-footer">
+     <button className="primary" ref={submitButton} disabled={!canSubmit} onClick={()=>confirm()}>{a?'다음':'확인'} <ArrowRight size={19}/></button>
+     {!assessment&&<small className="shortcut"><kbd>Enter</kbd> 키로 {a?'다음 문제':'제출'}</small>}
+    </footer>
+   </article>
+   {s.mode==='endless'&&<button onClick={end} className="text-action">학습 끝내고 결과 보기</button>}
+   {modal==='exit'&&<Dialog title="학습을 잠시 멈출까요?" close={()=>setModal(null)}><div className="stack"><p>현재 문제와 작성 중인 답까지 저장해 두고 홈에서 이어갈 수 있어요.</p><button className="primary" onClick={()=>setModal(null)}><Play size={16}/> 계속 학습하기</button><button className="secondary" onClick={()=>go('home')}>저장하고 나가기</button><button className="text-action" onClick={end}>{assessment?'진단 종료하기':'여기까지 학습하고 결과 보기'}</button></div></Dialog>}
+   {modal==='help'&&<Dialog title="키보드 단축키" close={()=>setModal(null)}><div className="stack">{[['답 확인 · 다음','Enter'],['보기 선택','1 – 4'],['음성 다시 듣기','Alt + P'],['힌트 열기','Alt + H'],['학습 나가기','Esc']].map(([a,b])=><div key={b} className="spread">{a}<kbd>{b}</kbd></div>)}<p className="sub">진단 중에는 힌트와 음성을 사용할 수 없어요.</p></div></Dialog>}
+ </main>
+}
+function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Question,expanded:boolean,setExpanded:(open:boolean)=>void,reveal:()=>void}){
+ const {update,profile:p}=useApp()
+ const goal=solutions(item,q)[0]
+ const more=s.hints.filter(v=>v==='글자').length
+ const words=s.hints.filter(v=>v==='단어').length
+ const has=(k:string)=>s.hints.includes(k)
+ function useHint(key:string){
+   update(v=>edit(v,s.id,{hints:[...s.hints,key]}))
+   if(key==='음성')void say(item.en,p.prefs).catch(()=>{})
+ }
+ const canPlay=['spelling','blank','write','speak'].includes(q.type)
+ return <div className="hint-box">
+  <button className="text-action" onClick={()=>setExpanded(!expanded)} aria-expanded={expanded}><Lightbulb size={17}/> {expanded?'힌트 닫기':'힌트 보기'}{s.hints.length>0&&' · 사용함'}</button>
+  {expanded&&<div className="stack tight"><div className="chips">
+    <button onClick={()=>useHint('글자')} disabled={more>=goal.length}>{more?'다음 글자':'첫 글자'}</button>
+    <button onClick={()=>useHint('길이')} disabled={has('길이')}>글자 수</button>
+    {goal.includes(' ')&&<button onClick={()=>useHint('단어')} disabled={words>=asWords(goal).length}>단어 공개</button>}
+    {canPlay&&<button onClick={()=>useHint('음성')}>발음 듣기</button>}
+    {item.example&&<button onClick={()=>useHint('예문')} disabled={has('예문')}>예문</button>}
+    {item.tip&&<button onClick={()=>useHint('팁')} disabled={has('팁')}>학습 팁</button>}
+    <button onClick={reveal}>정답 보기</button>
+   </div>
+   {!!more&&<p>{goal.slice(0,more)}…</p>}{has('길이')&&<p>공백 포함 {goal.length}글자</p>}
+   {!!words&&<p>{asWords(goal).slice(0,words).join(' ')}…</p>}{has('예문')&&<p>{item.example}</p>}{has('팁')&&<p>{item.tip}</p>}
+   <small>힌트 사용과 정답 공개는 복습 일정에 반영돼요.</small>
+  </div>}
+ </div>
+}
+export function Results(){
+ const {route,profile:p,go,items,start}=useApp()
+ const s=p.sessions[route.id]
+ if(!s)return <Missing/>
+ const log=recordsFor(p,s.id)
+ const stats=summarize(log)
+ const test=s.mode==='test'
+ const missed=log.flatMap(a=>{
+   const item=items.get(a.item)
+   return item&&stats.unresolved.includes(a.item)&&!a.retry?[{item,type:a.type}]:[]
+ })
+ return <main className="study-shell">
+   <section className="exercise paper results stack">
+    <CircleCheck size={52}/>
+    <h1>{test?log.length>=s.total?'진단을 마쳤어요':'진단을 종료했어요':'학습을 마쳤어요!'}</h1>
+    {test?<><strong className="score">{log.length>=s.total?grades[s.estimate]:'결과 유지'}</strong><p>총 {log.length}문제 중 {log.filter(independent).length}개 정답</p><p className="sub">단어 이해만 측정한 참고 등급이에요. 공식 인증 시험 결과와는 다를 수 있어요.</p></>:<>
+      <p className="sub">첫 시도 정답률</p>
+      <strong className="score">{stats.rate===null?'기록 없음':stats.rate+'%'}</strong>
+      <div className="score-grid">{[['무힌트 정답',stats.correct+' / '+stats.eligible],['힌트 사용',stats.hinted],['직접 확인',stats.manual],['재도전 성공',stats.fixed],['미해결',stats.unresolved.length]].map(([k,v])=><span key={k}>{k}<strong>{v}</strong></span>)}</div>
+      {missed.length>0&&<button className="secondary" onClick={()=>start('미해결 복습',missed)}>미해결 {missed.length}문제 연습하기</button>}
+    </>}
+    <div className="actions"><button className="minor" onClick={()=>go('home')}>홈으로</button><button className="primary" onClick={()=>go('learn')}>다음 학습 <ArrowRight size={17}/></button></div>
+   </section>
+ </main>
+}

@@ -1,12 +1,23 @@
-import { Apple, Coffee, CloudRain, Sun, Backpack, CircleDot } from 'lucide-react'
+import type {ComponentType} from 'react'
+import {pictureData,type SceneName} from '../content/scenes'
+import {Apples,BackPack,Banana,CoffeePicture,CupOnTable,Toast} from './illustrations/Food'
+import {Kite,Moon,Rain,Snow,Sunny,Sunset,Umbrella,Wind} from './illustrations/Weather'
+import {Ball,Books,Cat,Clock,Flowers,Puppy} from './illustrations/Inside'
+import {Bench,Bike,Bus,Butterfly,Tennis} from './illustrations/Outdoors'
+import {Boat,Bridge,Castle,Duck,Fish} from './illustrations/Water'
+
+export const artwork:Record<SceneName,ComponentType>={
+ apples:Apples,bag:BackPack,banana:Banana,coffee:CoffeePicture,mug:CupOnTable,toast:Toast,
+ kite:Kite,moon:Moon,rain:Rain,snow:Snow,sun:Sunny,sunset:Sunset,umbrella:Umbrella,windy:Wind,
+ ball:Ball,books:Books,cat:Cat,clock:Clock,flowers:Flowers,puppy:Puppy,
+ bench:Bench,bike:Bike,bus:Bus,butterfly:Butterfly,tennis:Tennis,
+ boat:Boat,bridge:Bridge,castle:Castle,duck:Duck,fish:Fish
+}
 export function Picture({name}:{name?:string}){
- const images:Record<string,React.ReactNode>={
-   apples:<><Apple size={62} fill="#fb7568" color="#943a38"/><Apple size={62} fill="#ee6254" color="#943a38"/></>,
-   coffee:<Coffee size={84} fill="#deb089" color="#77462a"/>,
-   sun:<Sun size={88} color="#f49a31" fill="#ffd75b"/>,
-   rain:<CloudRain size={88} fill="white" color="#5895dc"/>,
-   bag:<Backpack size={88} color="#2a61b3" fill="#5a99ff"/>,
-   tennis:<><svg viewBox="0 0 100 100" height={94} width={94} aria-hidden><g transform="rotate(38 50 50)" stroke="#226c68" strokeWidth="6" strokeLinecap="round"><path d="M50 57V99"/><ellipse cx="50" cy="32" rx="22" ry="30" fill="#b6f7df"/><path d="M33 20h34M30 33h40M33 45h34M42 6v53M56 6v53" strokeWidth="1.4"/></g></svg><CircleDot size={26} fill="#e6fa65" color="#689b24"/></>
- }
- return <div className="scene" role="img" aria-label="영어로 표현할 그림">{images[name??'']}</div>
+ const data=pictureData(name)
+ if(!data)return <p>그림을 찾지 못했어요.</p>
+ const Scene=artwork[name as SceneName]
+ return <svg className="scene" viewBox="0 0 384 216" role="img" aria-label={data.label}>
+  <Scene/>
+ </svg>
 }

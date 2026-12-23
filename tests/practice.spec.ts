@@ -6,7 +6,8 @@ import { question } from '../src/domain/plan'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
 const word:Item={id:'base-coffee',en:'coffee',ko:'커피',level:1,topic:'음식',grade:1}
 const sentence:Item={id:'base-i-like-coffee',en:'I like coffee.',ko:'저는 커피를 좋아해요.',level:3,topic:'일상',grade:1,picture:'coffee'}
-const getItem=(type:Task)=>['spelling','meaning','choice'].includes(type)?word:sentence
+const coffee:Item={...sentence,id:'base-the-coffee-is-hot',en:'The coffee is hot.',ko:'커피가 뜨거워요.'}
+const getItem=(type:Task)=>type==='describe'?coffee:['spelling','meaning','choice'].includes(type)?word:sentence
 const wrong='I do not like coffee.'
 const voice='I like coffee.'
 
@@ -162,4 +163,31 @@ test('P07 — preserve the retry path when the browser reports an audio failure'
  const p=await guest(page)
  expect(Object.keys(p.attempts)).toHaveLength(1)
  expect(p.attempts[p.sessions[id].submitted!]).toMatchObject({type:'write',result:'correct'})
+})
+test('P11 — 320px illustration, alternate description, concepts and feedback after refresh',async({page})=>{
+ await page.setViewportSize({width:320,height:675})
+ await seed(page,'describe')
+ const image=page.getByRole('img',{name:/따뜻한 커피/})
+ await expect(image).toBeVisible()
+ expect((await image.boundingBox())!.width).toBeGreaterThan(200)
+ await expect(page.locator('.exercise')).not.toContainText('The coffee is hot.')
+ await page.screenshot({path:'.local/picture320.png',fullPage:true})
+ await page.getByLabel('내 답').fill("There's a cup of coffee.")
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await page.reload()
+ await expect(image).toBeVisible()
+ await expect(page.locator('.picture-feedback')).toContainText('내가 쓴 핵심어 · coffee')
+ await expect(page.locator('.answered')).toContainText("There's a cup of coffee.")
+ await expect(page.locator('.solution')).toContainText('커피가 뜨거워요.')
+ await expect(button(page,'다음')).toBeInViewport()
+ await expect(page.locator('.picture-feedback')).not.toContainText("There's a cup of coffee.")
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320)
+ await page.screenshot({path:'.local/picture-result320.png',fullPage:true})
+ const area=page.getByRole('region',{name:'채점 결과와 해설'})
+ await area.evaluate(node=>{node.scrollTop=node.scrollHeight})
+ await expect(button(page,'자세한 해설')).toBeInViewport()
+ const viewport=await area.boundingBox()
+ expect(viewport!.y+viewport!.height).toBeLessThan((await button(page,'다음').boundingBox())!.y)
+ await page.screenshot({path:'.local/picture-more320.png',fullPage:true})
 })

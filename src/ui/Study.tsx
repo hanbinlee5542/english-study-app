@@ -12,6 +12,7 @@ import {say,silence} from '../voice'
 import {Dialog,Empty,Listen} from './primitives'
 import {Feedback} from './Feedback'
 import {Speak} from './Speak'
+import {legacyScene} from '../content/scenes'
 import {Picture} from './Picture'
 
 export function Study(){
@@ -21,7 +22,8 @@ export function Study(){
  if(s.finished)return <Results/>
  const q=s.queue[s.cursor],item=items.get(q.item)
  if(!item)return <div className="center paper stack"><p>저장된 학습 자료를 찾지 못했어요.</p><button className="primary" onClick={()=>go('home')}>홈으로</button></div>
- return <Exercise key={q.id+q.type} item={inSense(item,q.sense)} s={s} q={q}/>
+ const active=q.type==='describe'&&!item.picture?{...item,picture:legacyScene(item.id)}:item
+ return <Exercise key={q.id+q.type} item={inSense(active,q.sense)} s={s} q={q}/>
 }
 function Missing(){
  const {go}=useApp()

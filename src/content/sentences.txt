@@ -2,8 +2,8 @@
 3|1|일상|Take your time.|천천히 하세요.|서두를 필요가 없다는 뜻으로 상대를 안심시킬 때 써요.|No rush.,There's no rush.|||명령문
 3|1|감정|I'm happy.|저는 행복해요.|기분이나 상태를 나타내는 형용사 앞에 be동사를 써요.|I feel happy.|||be동사
 3|1|음식|I'm hungry.|배가 고파요.|hungry는 형용사라서 I hungry라고 할 수 없어요.|I'm feeling hungry.,I feel hungry.|||형용사
-3|1|일상|I like coffee.|저는 커피를 좋아해요.|일반적인 기호를 말할 때 현재형을 써요.||coffee|coffee|현재 시제
-3|1|취미|I play tennis.|저는 테니스를 쳐요.|운동 종목 앞에는 보통 관사를 쓰지 않아요.||tennis|tennis|관사
+3|1|일상|I like coffee.|저는 커피를 좋아해요.|일반적인 기호를 말할 때 현재형을 써요.||||현재 시제
+3|1|취미|I play tennis.|저는 테니스를 쳐요.|운동 종목 앞에는 보통 관사를 쓰지 않아요.||||관사
 3|1|여행|I'm lost.|길을 잃었어요.|지금 길을 잃은 상태를 나타내요.|I've lost my way.|||be동사
 3|1|일상|It's raining.|비가 와요.|날씨를 나타내는 주어 it과 현재진행형을 써요.|It is raining outside.|rain|raining,rain|현재진행형
 3|1|일상|I'm home.|집에 왔어요.|집에 도착했다는 인사로 자주 써요.||||be동사
@@ -18,7 +18,7 @@
 3|6|직장|Duly noted.|잘 유념하겠습니다.|상대의 말을 알았다는 격식 있는 표현이에요.||||생략
 4|1|일상|I drink coffee every morning.|저는 매일 아침 커피를 마셔요.|반복되는 습관은 현재형으로 표현해요.|Every morning I drink coffee.|||현재 시제
 4|1|자연|The sun is shining.|해가 밝게 빛나요.|지금 일어나고 있는 일에 be동사와 -ing를 써요.||sun|sun,shining|현재진행형
-4|1|학교|My bag is blue.|제 가방은 파란색이에요.|소유를 나타내는 my를 명사 앞에 붙여요.||bag|blue,bag|형용사
+4|1|학교|My bag is blue.|제 가방은 파란색이에요.|소유를 나타내는 my를 명사 앞에 붙여요.||||형용사
 4|1|음식|There are two apples.|사과가 두 개 있어요.|복수 명사 앞에는 There are를 써요.||apples|two,apples|존재 표현
 4|1|일상|The door is open.|문이 열려 있어요.|open은 여기서 열려 있는 상태를 뜻하는 형용사예요.||||형용사
 4|1|감정|I'm glad you're here.|와 줘서 기뻐요.|glad 다음에는 이유를 나타내는 절이 이어져요.|I'm happy you're here.|||명사절
@@ -59,3 +59,30 @@
 6|4|직장|I declined because the terms were unacceptable.|조건을 받아들일 수 없어서 거절했어요.|decline은 refuse보다 완곡하게 거절을 표현해요.||||이유 부사절
 6|5|사회|Even if we disagree, we can remain respectful.|의견이 다르더라도 서로 예의를 지킬 수 있어요.|even if는 어떤 조건에도 결과가 달라지지 않음을 강조해요.||||조건문
 6|6|기술|Unless we intervene, the discrepancy will persist.|개입하지 않으면 그 불일치는 계속될 거예요.|unless는 if not의 의미로 조건을 나타내요.||||조건문
+3|1|자연|It's snowing.|눈이 와요.|지금 내리는 눈을 말할 때 날씨의 주어 it과 현재진행형을 써요.|It is snowing.|snow|snowing|현재진행형
+3|1|자연|It's windy.|바람이 불어요.|바람이 많이 부는 날은 명사 wind에 -y를 붙인 windy로 날씨를 설명해요.|It is windy.|windy|windy|형용사
+3|2|자연|The sun is setting.|해가 지고 있어요.|해가 질 때 쓰는 동사는 set이고 현재진행형에서는 t를 하나 더 써요.|The sun is going down.|sunset|sun,setting|현재진행형
+3|1|자연|The moon is bright.|달이 밝아요.|bright는 빛의 세기를 설명하는 형용사예요.||moon|moon,bright|형용사
+3|1|일상|The dog is sleeping.|개가 자고 있어요.|지금 자고 있다는 동작은 is sleeping, 잠든 상태는 is asleep으로 말해요.|The dog is asleep.|puppy|dog,sleeping|현재진행형
+3|2|자연|The butterfly is flying.|나비가 날고 있어요.|fly는 -ing를 붙일 때 y를 그대로 두고 flying으로 써요.||butterfly|butterfly,flying|현재진행형
+3|1|음식|It's toast.|토스트예요.|음식인 toast는 보통 셀 수 없어서 한 조각은 a slice of toast라고 해요.|This is toast.|toast|toast|be동사
+3|1|취미|The kite is red.|연은 빨간색이에요.|이미 보고 있는 연을 가리킬 때 the를 붙여요.||kite|kite,red|관사
+3|1|학교|I see three books.|책이 세 권 보여요.|숫자 three 다음에는 복수형 books가 와요.|I can see three books.|books|three,books|문장 구조
+3|0|음식|It's a banana.|바나나예요.|하나의 대상을 말하는 셀 수 있는 단수 명사 앞에 a를 붙여요.|This is a banana.|banana|banana|관사
+3|1|자연|The duck is swimming.|오리가 헤엄치고 있어요.|swim의 끝 자음 m을 한 번 더 적고 -ing를 붙여요.||duck|duck,swimming|현재진행형
+4|2|자연|The bench is next to the tree.|벤치는 나무 바로 옆에 있어요.|next to는 두 대상이 바로 옆에 있다는 뜻이에요.|The bench is beside the tree.|bench|bench,tree|전치사
+4|2|취미|A red bike is by the fence.|빨간 자전거가 울타리 옆에 있어요.|by는 여기서 가까운 위치를 나타내요.|A red bicycle is by the fence.|bike|red,bike,fence|전치사
+4|1|일상|A yellow umbrella is open.|노란 우산이 펼쳐져 있어요.|open은 지금 열린 상태를 뜻해요. umbrella 앞에 yellow가 오면 a를 써요.||umbrella|umbrella,yellow|형용사
+4|1|일상|The cat is under the chair.|고양이는 의자 아래에 있어요.|위아래의 위치를 나타낼 때 under 뒤에 기준이 되는 물건을 놓아요.|The cat is underneath the chair.|cat|cat,under,chair|전치사
+4|1|일상|The cup is on the table.|컵이 탁자 위에 있어요.|물건이 표면에 닿아 있을 때는 on을 사용해요.|The mug is on the table.|mug|cup,table|전치사
+4|1|일상|A red ball is in the box.|상자 안에 빨간 공이 있어요.|상자처럼 경계가 있는 공간 안은 in으로 표현해요.|There is a red ball in the box.|ball|red,ball,box|전치사
+4|1|자연|Three fish are swimming.|물고기 세 마리가 헤엄치고 있어요.|한 종류의 물고기 여러 마리는 보통 복수형도 fish예요. 동사는 복수형 are를 써요.||fish|three,fish,swimming|주어와 동사
+4|2|여행|A boat is on the lake.|호수에 배가 떠 있어요.|수면 위에 떠 있을 때는 on the lake라고 해요.|There is a boat on the lake.|boat|boat,lake|전치사
+4|2|여행|A sandcastle is on the beach.|해변에 모래성이 있어요.|모래를 뜻하는 sand와 성을 뜻하는 castle이 합쳐진 단어예요.|There is a sandcastle on the beach.|castle|sandcastle,beach|전치사
+4|1|일상|It's three o'clock now.|지금 세 시예요.|정각을 나타내려면 숫자 뒤에 o'clock을 붙여요.|It is three now.,It's 3:00 now.|clock|three,clock|be동사
+4|2|일상|Pink flowers are in the vase.|꽃병 안에 분홍색 꽃들이 있어요.|꽃이 여러 송이여서 flowers에 맞춰 are를 써요.|There are pink flowers in the vase.|flowers|pink,flowers,vase|주어와 동사
+4|1|여행|The bus is at the stop.|버스가 정류장에 있어요.|정류장처럼 위치를 하나의 지점으로 생각할 때는 at을 써요.|The bus is at the bus stop.|bus|bus,stop|전치사
+4|2|여행|A bridge crosses the river.|다리가 강을 가로질러요.|주어가 단수이고 cross가 s로 끝나서 -es를 붙여요.|A bridge goes across the river.|bridge|bridge,river|현재 시제
+3|1|음식|The coffee is hot.|커피가 뜨거워요.|커피의 상태를 설명할 때는 is 뒤에 hot을 붙여요.||coffee|coffee,hot|형용사
+3|1|취미|I see a tennis racket.|테니스 라켓이 보여요.|racket과 racquet 모두 테니스 라켓을 뜻해요.|I see a tennis racquet.|tennis|tennis,racket|관사
+4|1|학교|The backpack is blue.|배낭은 파란색이에요.|색깔을 말할 때는 be동사 뒤에 색을 나타내는 형용사를 놓아요.|The bag is blue.|bag|blue,backpack|형용사

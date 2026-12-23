@@ -7,6 +7,10 @@ const page=await browser.newPage({locale:'ko-KR',timezoneId:'Asia/Seoul'})
 page.on('pageerror',e=>console.error(e))
 page.on('console',c=>{if(['error','warning'].includes(c.type())) console.log(c.text())})
 await page.goto('http://localhost:3000/#'+route,{waitUntil:'networkidle'})
+if(route==='artwork'){
+  await page.evaluate(async()=>{await import('/scripts/gallery.tsx')})
+  await page.locator('figure').first().waitFor()
+}
 await page.evaluate(()=>document.fonts.ready)
 for (const width of (process.argv.length>3?process.argv.slice(3).map(Number):[1440,390,320,1024])){
  await page.setViewportSize({width,height:width>1000?900:844})

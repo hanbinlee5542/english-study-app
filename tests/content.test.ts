@@ -11,7 +11,9 @@ import {relatedTo,similarTerms} from '../src/domain/relations'
 import {findWord,extractForms} from '../src/content/forms'
 import {pickOptions} from '../src/domain/catalog'
 import {allMeanings} from '../src/domain/senses'
-import {check} from '../src/domain/grade'
+import {scenes,pictureData} from '../src/content/scenes'
+import {artwork} from '../src/ui/Picture'
+import {check,imageConcepts} from '../src/domain/grade'
 
 loadLexicon(readFileSync('public/data/words.tsv','utf8'))
 loadLessons(decodeLessons(readFileSync('public/data/lessons.bin')))
@@ -78,6 +80,23 @@ it('C06 keeps related expressions attached to the right sense and excludes synon
   expect(choices).toHaveLength(4)
   expect(choices).not.toContain(glad.ko)
  }
+})
+it('P11 offers a named illustration, concept prompts and picture-only answers for every scene',()=>{
+ const items=baseItems.filter(i=>i.picture)
+ expect(items.map(i=>i.picture).sort()).toEqual(Object.keys(scenes).sort())
+ expect(items.map(i=>i.picture).sort()).toEqual(Object.keys(artwork).sort())
+ expect(items.filter(i=>i.level===3).length).toBeGreaterThanOrEqual(10)
+ expect(items.filter(i=>i.level===4).length).toBeGreaterThanOrEqual(10)
+ for(const item of items){
+  const q=question(item,'describe',baseItems)
+  const current=pictureData(item.picture)!
+  expect(current.label).toMatch(/[가-힣]/)
+  expect(imageConcepts(item,item.en).some(c=>c.found),item.en).toBe(true)
+  expect(check(item,q,'That could be something else.')).toBe('self')
+  for(const sample of current.examples)expect(check(item,q,sample)).toBe('correct')
+ }
+ const coffee=items.find(i=>i.picture==='coffee')!
+ expect(check(coffee,question(coffee,'write',baseItems),"There's a cup of coffee.")).toBe('self')
 })
 it('C04, C06 groups irregular forms, keeps exact headwords and rejects ambiguous guesses',()=>{
  expect(extractForms(['went','go','gone','children','opened','opens','churches','dogs','walking','coffee','coffee'].map(x=>[x,''])).map(([w])=>w)).toEqual(['go','child','open',findWord('church')?'church':'churches',findWord('dog')?'dog':'dogs','walk','coffee'])

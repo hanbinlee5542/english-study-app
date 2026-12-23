@@ -1,3 +1,4 @@
+import {pictureData} from '../content/scenes'
 import type { Item, Question, Task, Attempt } from './model'
 
 const expansions: Record<string,string>={
@@ -48,7 +49,13 @@ export function solutions(item:Item,q:Question){
   }
   return [...new Set(valid)]
  }
+ if(q.type==='describe')return [...new Set([item.en,...(item.alt??[]),...(pictureData(item.picture)?.examples??[])])]
  return [item.en,...(item.alt??[])]
+}
+export function imageConcepts(item:Item,answer:string){
+ const concepts=pictureData(item.picture)?.concepts??item.keywords?.map(word=>[word])??[]
+ const tokens=' '+normalize(answer).replace(/[^a-z0-9é:'-]+/g,' ').trim()+' '
+ return concepts.map(group=>({label:group[0],found:group.find(term=>tokens.includes(' '+normalize(term)+' '))}))
 }
 export const isOpen=(type:Task)=>['describe','write','speak','meaning'].includes(type)
 

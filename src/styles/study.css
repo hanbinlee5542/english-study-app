@@ -33,7 +33,7 @@ textarea.answer{background:var(--soft);padding:17px;resize:vertical;font-size:1.
 .speak.listening{background:var(--danger);box-shadow:0 0 0 8px var(--red-bg)}
 .speech{align-items:center}
 .slow{background:var(--tint);width:48px;height:48px;color:var(--strong)}
-.scene{background:var(--soft);border-radius:18px;display:flex;justify-content:center;align-items:center;gap:10px;padding:30px}
+.scene{display:block;width:min(100%,420px);height:auto;align-self:center;overflow:hidden;border-radius:17px}
 .hint-box{display:grid;place-items:center}
 .hint-box .stack{padding:19px 0 0}
 .hint-box .chips{justify-content:center}
@@ -90,4 +90,30 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
  .result-label{font-size:1.04rem;padding:12px}
  .solution .spread{flex-wrap:wrap}
  .explain-body{padding:14px}
+}
+.picture-feedback{border-top:1px solid var(--line);margin-top:14px;padding-top:16px}
+.picture-feedback .row{gap:6px}
+.picture-feedback .tag{display:inline-flex;gap:5px;align-items:center;background:var(--paper);color:var(--muted)}
+.picture-feedback .matched{color:var(--success)}
+.picture-feedback .spread{align-items:center}
+.feedback .scene{width:min(100%,222px);border-radius:12px}
+.picture-feedback .spread>span{min-width:0;overflow-wrap:anywhere}
+@media(min-height:540px){
+ .study-shell:has(.exercise>.feedback){
+   height:100vh;height:100dvh;display:flex;flex-direction:column;
+   padding-bottom:calc(15px + env(safe-area-inset-bottom))
+ }
+ .study-shell:has(.exercise>.feedback) .study-nav{margin-bottom:clamp(14px,3.2vh,42px)}
+ .exercise:has(>.feedback){width:100%;min-height:0;gap:16px;padding-block:22px;overflow:hidden}
+ .exercise>.feedback{min-height:0;overflow:auto;overscroll-behavior-y:contain;margin:-6px -12px;padding:6px 12px;scrollbar-width:thin;scrollbar-color:var(--track) transparent;scroll-padding:10px}
+ .exercise>.feedback>*{flex-shrink:0}
+ .feedback+.study-footer{padding-top:14px;flex-shrink:0}
+ .feedback:focus-visible{outline-offset:-3px}
+}
+@media(min-height:540px) and (max-width:630px){
+ .exercise:has(>.feedback){padding-block:18px;margin-bottom:0;gap:12px}
+ .exercise>.feedback{margin-inline:-13px;padding-inline:13px}
+ .feedback .scene{width:min(70%,200px)}
+ .feedback .solution .spread:not(.picture-feedback .spread){gap:6px}
+ .feedback .solution strong[lang=en]{font-size:1.32rem}
 }

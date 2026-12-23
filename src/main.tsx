@@ -8,7 +8,7 @@ import './styles/home.css'
 import { type Route, Provider,useApp } from './app'
 import { readLocal,emptyHead,downloadFile } from './storage/db'
 import { currentUser } from './storage/cloud'
-import {loadLexicon,loadLessons} from './content/bank'
+import {prepareLessons,type MissingContent} from './content/startup'
 import { MergeNotice } from './ui/Cloud'
 import { initialProfile, fullDate } from './domain/model'
 import { Home } from './ui/Home'
@@ -132,7 +132,7 @@ function App(){
  const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards key="cards"/>,player:<Cards key="player"/>}
  const content=pagesMap[route.page]
  return <>
- {!!missingContent.length&&<div className="warning" role="status">{missingContent.join(', ')} 자료를 받지 못했어요. 연결 후 새로고침하면 다시 받아요. <button disabled={temporary||saveError} onClick={()=>void flush().then(()=>location.reload()).catch(()=>{})}>다시 시도</button></div>}
+ {!!missingContent.length&&<div className="warning" role="status">{missingContent.join(', ')} 자료{skipped?' 없이 시작했어요.':'를 받지 못했어요.'} 다시 시도하면 저장 후 새로고침해요. <button disabled={temporary||saveError} onClick={()=>void flush().then(()=>location.reload()).catch(()=>{})}>다시 시도</button></div>}
  {route.page!=='settings'&&!saveError&&!!Object.keys(profile.conflicts).length&&<div className="warning" role="status">서로 다르게 편집한 기록을 보관했어요. <button onClick={()=>go('settings','account')}>사본 비교</button></div>}
  {saveError&&<div className="warning" role="alert">기기에 저장하지 못했어요. 나가기 전에 저장 공간을 확보하거나 백업해 주세요. <button onClick={()=>void retrySave().catch(()=>{})}>다시 저장</button> <button onClick={()=>downloadFile(JSON.stringify(profile),'dayling.json')}>기록 백업</button></div>}
  <PageBoundary key={route.page}>
@@ -147,24 +147,51 @@ function App(){
  </>
 }
 const root=createRoot(document.getElementById('root')!)
-let missingContent:string[]=[]
-async function prepareLessons(){
- const asset=async(name:string)=>{
-  const r=await fetch('./data/'+name)
-  if(!r.ok)throw Error('자료를 받지 못했어요.')
-  return r
- }
- const [words,lessons]=await Promise.allSettled([
-  asset('words.tsv').then(r=>r.text()),
-  Promise.all([asset('lessons.bin').then(r=>r.arrayBuffer()),import('./content/lessons')]).then(([buffer,m])=>m.decodeLessons(new Uint8Array(buffer)))
- ])
- if(words.status==='fulfilled'){
-  try{loadLexicon(words.value)}catch{missingContent.push('확장 어휘')}
- }else missingContent.push('확장 어휘')
- if(lessons.status==='fulfilled')loadLessons(lessons.value)
- else missingContent.push('문장 연습')
+let missingContent:MissingContent[]=[]
+let skipped=false
+
+async function startApp() {
+  const loading=document.getElementById('startup')!
+  const status=loading.querySelector<HTMLElement>('[role=status]')!
+  const action=loading.querySelector('button')!
+  const controller=new AbortController()
+  let ready=false
+  const slow=window.setTimeout(()=>{
+    action.hidden=false
+    if (ready) {
+      status.textContent='기기에 저장된 학습 기록을 여는 중이에요.'
+      action.textContent='다시 열기'
+      action.onclick=()=>location.reload()
+    } else {
+      status.textContent='자료를 받는 데 시간이 걸리고 있어요.'
+      action.onclick=()=>{
+        action.hidden=true
+        skipped=true
+        controller.abort()
+      }
+    }
+  },4000)
+
+  const materials=prepareLessons(controller.signal).then(missing=>{
+    ready=true
+    missingContent=missing
+    if (!action.hidden||skipped) {
+      status.textContent='기기에 저장된 학습 기록을 여는 중이에요.'
+      action.hidden=false
+      action.textContent='다시 열기'
+      action.onclick=()=>location.reload()
+    }
+  })
+  const profile=currentUser().then(async user=>({user,initial:await readLocal(user.id)}))
+  const [data,library]=await Promise.allSettled([profile,materials])
+  clearTimeout(slow)
+  if(library.status==='rejected')missingContent=['확장 어휘','문장 연습']
+  if(data.status==='fulfilled'){
+    const {user,initial}=data.value
+    root.render(<Provider initial={initial} user={user}><App/></Provider>)
+  } else {
+    root.render(<section className="center paper stack"><h2>기기 저장소를 열 수 없어요</h2><p>브라우저의 저장소 설정을 확인하거나 일반 창으로 다시 열어 주세요. 임시 학습은 새로고침하면 기록이 사라져요.</p><button className="primary" onClick={()=>location.reload()}>다시 시도</button><button className="secondary" onClick={()=>root.render(<Provider temporary initial={{...emptyHead,profile:initialProfile()}}><App/></Provider>)}>임시로 학습하기</button></section>)
+  }
+  prepareOffline()
 }
-Promise.all([currentUser(),prepareLessons()]).then(async ([user])=>({user,initial:await readLocal(user.id)})).then(({initial,user})=>root.render(<Provider initial={initial} user={user}><App/></Provider>)).catch(()=>{
- root.render(<section className="center paper stack"><h2>기기 저장소를 열 수 없어요</h2><p>브라우저의 저장소 설정을 확인하거나 일반 창으로 다시 열어 주세요. 임시 학습은 새로고침하면 기록이 사라져요.</p><button className="primary" onClick={()=>location.reload()}>다시 시도</button><button className="secondary" onClick={()=>root.render(<Provider temporary initial={{...emptyHead,profile:initialProfile()}}><App/></Provider>)}>임시로 학습하기</button></section>)
-})
-prepareOffline()
+void startApp()

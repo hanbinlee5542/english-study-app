@@ -1,5 +1,5 @@
 import type {Item} from './model'
-import {normalize} from './grade'
+import {normalize} from './normalize'
 import {similarTerms} from './relations'
 import {allMeanings} from './senses'
 

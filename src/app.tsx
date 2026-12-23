@@ -4,7 +4,7 @@ import {type Prefs,type Item,type Meta,type Config,type Session,uid} from './dom
 import {creditTime,StudyClock,type TimeTarget} from './domain/activity'
 import {buildProgress} from './domain/progress'
 import {bookmark,isSavedSense} from './domain/senses'
-import {begin,setSession} from './domain/session'
+import {begin,setSession} from './domain/start'
 import {question,testQuestion,type StudyPlan} from './domain/plan'
 import {silence} from './voice'
 import {makeList,rememberList,type PlayList} from './storage/player'

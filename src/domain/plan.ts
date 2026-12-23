@@ -3,7 +3,7 @@ import { type Progress, type Track } from './progress'
 import {diverseFresh} from './selection'
 import {pickOptions,chooseForTest,spellingCue,sample} from './catalog'
 import {forTopic,inSense,matchingSenses,nextSense,type SenseScope} from './senses'
-import { asWords,tidy } from './grade'
+import { asWords,tidy } from './normalize'
 
 export function shuffle<T>(input:T[]){
  const out=input.slice()

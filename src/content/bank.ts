@@ -66,6 +66,9 @@ export function registerIndex(build:(items:Item[])=>void){
 }
 export function loadLexicon(text:string){
  const data=parseTsv(text)
+ // A static host can return an HTML fallback with status 200 for a missing file.
+ if(!data.length||data.some(item=>!item.en?.trim()||!item.ko?.trim()||!item.pos||!item.topic||
+   !Number.isInteger(item.grade)||item.grade<0||item.grade>6))throw Error('어휘 자료 오류')
  baseItems.splice(handpicked.length)
  for(const entry of data)baseItems.push(entry)
  for(const build of indexes)build(baseItems)

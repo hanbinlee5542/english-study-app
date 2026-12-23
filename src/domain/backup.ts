@@ -1,5 +1,5 @@
 import {profileSchema,type Profile,type Question,type Meta,type Item} from './model'
-import {asWords,normalize} from './grade'
+import {asWords,normalize} from './normalize'
 
 function requireValid(valid:unknown,field:string):asserts valid{
  if(!valid)throw new Error(field+' 기록을 확인해 주세요.')

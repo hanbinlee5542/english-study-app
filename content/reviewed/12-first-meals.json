@@ -1,0 +1,82 @@
+{
+  "status": "approved",
+  "source": "dayling-ngram-v2",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "meal-egg",
+      "topic": "음식",
+      "level": 4,
+      "grade": 0,
+      "en": "I'd like a boiled egg.",
+      "ko": "삶은 달걀 하나 주세요.",
+      "grammar": "요청 표현",
+      "tip": "음식을 주문할 때 I'd like로 시작해요. boiled egg는 물에 삶은 달걀이에요.",
+      "alt": [
+        "I would like one boiled egg.",
+        "Can I have a boiled egg?"
+      ]
+    },
+    {
+      "id": "meal-apple",
+      "topic": "음식",
+      "level": 4,
+      "grade": 0,
+      "en": "Please cut the apple in half.",
+      "ko": "사과를 반으로 잘라 주세요.",
+      "grammar": "명령문",
+      "tip": "사과를 똑같이 두 조각으로 나눌 때 cut the apple 뒤에 in half를 붙여요.",
+      "alt": [
+        "Cut the apple in half, please.",
+        "Please cut the apple into two equal pieces."
+      ]
+    },
+    {
+      "id": "meal-water",
+      "topic": "음식",
+      "level": 4,
+      "grade": 0,
+      "en": "Would you like a glass of water?",
+      "ko": "물 한 잔 드릴까요?",
+      "grammar": "권유와 희망",
+      "tip": "무언가를 권할 때 Would you like로 시작해요. 한 잔은 a glass of로 말해요.",
+      "alt": [
+        "Do you want a glass of water?"
+      ]
+    },
+    {
+      "id": "meal-lunch",
+      "topic": "음식",
+      "level": 4,
+      "grade": 0,
+      "en": "I eat chicken and rice for lunch.",
+      "ko": "점심으로 닭고기와 밥을 먹어요.",
+      "grammar": "전치사",
+      "tip": "어느 끼니에 먹는지 말할 때 for lunch처럼 for 뒤에 식사 이름을 말해요.",
+      "alt": [
+        "I have chicken and rice for lunch.",
+        "For lunch, I eat chicken and rice."
+      ]
+    },
+    {
+      "id": "meal-tea",
+      "topic": "음식",
+      "level": 4,
+      "grade": 0,
+      "en": "I'd like a cup of tea.",
+      "ko": "차 한 잔 주세요.",
+      "grammar": "셀 수 없는 명사",
+      "tip": "차를 한 잔 단위로 셀 때 tea 앞에 a cup of를 넣어요. 컵이 여러 개면 cups라고 해요.",
+      "alt": [
+        "Can I have a cup of tea?",
+        "I'd like one cup of tea."
+      ]
+    }
+  ]
+}

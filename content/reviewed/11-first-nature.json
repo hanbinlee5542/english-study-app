@@ -1,0 +1,177 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "first-sun",
+      "topic": "자연",
+      "level": 3,
+      "grade": 0,
+      "en": "It's sunny today.",
+      "ko": "오늘 날씨가 맑아요.",
+      "grammar": "be동사",
+      "tip": "날씨를 이야기할 때는 it으로 시작해요. sunny는 해가 쨍쨍한 상태예요.",
+      "alt": [
+        "Today is sunny."
+      ]
+    },
+    {
+      "id": "first-horse",
+      "topic": "자연",
+      "level": 3,
+      "grade": 0,
+      "en": "Is that a horse?",
+      "ko": "저건 말인가요?",
+      "grammar": "지시 표현",
+      "tip": "멀리 있는 동물 한 마리를 가리킬 때는 that을 써요. 동물이 맞는지 물으려면 Is를 앞에 놓아요."
+    },
+    {
+      "id": "first-moon",
+      "topic": "자연",
+      "level": 3,
+      "grade": 0,
+      "en": "Look at the moon.",
+      "ko": "달을 봐요.",
+      "grammar": "명령문",
+      "tip": "함께 달을 바라보자는 뜻으로 Look at을 써요. 하늘에 보이는 달은 the moon이라고 불러요."
+    },
+    {
+      "id": "first-bears",
+      "topic": "자연",
+      "level": 3,
+      "grade": 0,
+      "en": "Bears can swim.",
+      "ko": "곰은 수영할 수 있어요.",
+      "grammar": "조동사",
+      "tip": "곰이라는 동물 전체를 말할 때 bears를 써요. can 뒤에 swim을 그대로 놓아요.",
+      "alt": [
+        "A bear can swim."
+      ]
+    },
+    {
+      "id": "first-trees",
+      "topic": "자연",
+      "level": 3,
+      "grade": 0,
+      "en": "This tree is tall.",
+      "ko": "이 나무는 키가 커요.",
+      "grammar": "형용사",
+      "tip": "나무나 사람의 키가 크다고 할 때는 tall을 써요. this는 가까이에 있는 나무를 가리켜요."
+    },
+    {
+      "id": "first-hear-rain",
+      "topic": "자연",
+      "level": 3,
+      "grade": 0,
+      "en": "I hear the rain.",
+      "ko": "빗소리가 들려요.",
+      "grammar": "현재 시제",
+      "tip": "애쓰지 않아도 소리가 들릴 때는 hear를 써요. 뒤에 소리를 내는 대상을 말해요.",
+      "alt": [
+        "I can hear the rain."
+      ]
+    },
+    {
+      "id": "first-fish",
+      "topic": "자연",
+      "level": 3,
+      "grade": 0,
+      "en": "Where are the fish?",
+      "ko": "물고기들은 어디에 있어요?",
+      "grammar": "의문문",
+      "tip": "여기서는 여러 마리를 찾고 있어서 are를 써요. 물고기를 셀 때는 여러 마리도 보통 fish예요."
+    },
+    {
+      "id": "first-legs",
+      "topic": "자연",
+      "level": 4,
+      "grade": 0,
+      "en": "A horse has four legs.",
+      "ko": "말은 다리가 네 개예요.",
+      "grammar": "주어와 동사",
+      "tip": "주어가 말 한 마리이므로 have 대신 has를 써요. 다리 네 개는 four legs예요.",
+      "alt": [
+        "Horses have four legs."
+      ]
+    },
+    {
+      "id": "first-see",
+      "topic": "자연",
+      "level": 4,
+      "grade": 0,
+      "en": "Can you see the mountain?",
+      "ko": "산이 보이나요?",
+      "grammar": "의문문",
+      "tip": "산이 눈에 들어오는지 물을 때 Can you see 뒤에 the mountain을 붙여요.",
+      "alt": [
+        "Do you see the mountain?"
+      ]
+    },
+    {
+      "id": "first-mother",
+      "topic": "자연",
+      "level": 4,
+      "grade": 0,
+      "en": "The baby elephant is with its mother.",
+      "ko": "아기 코끼리가 어미와 함께 있어요.",
+      "grammar": "소유 표현",
+      "tip": "누구와 함께인지 말할 때 with를 써요. its mother는 그 코끼리의 어미를 가리켜요.",
+      "alt": [
+        "The baby elephant is with its mom."
+      ]
+    },
+    {
+      "id": "first-trees-road",
+      "topic": "자연",
+      "level": 4,
+      "grade": 0,
+      "en": "There is a tree by the road.",
+      "ko": "길가에 나무 한 그루가 있어요.",
+      "grammar": "존재 표현",
+      "tip": "나무 한 그루가 있다는 말은 There is a tree로 시작해요. by the road는 길 바로 옆이에요.",
+      "alt": [
+        "There is a tree next to the road."
+      ]
+    },
+    {
+      "id": "first-flowers-choice",
+      "topic": "자연",
+      "level": 4,
+      "grade": 0,
+      "en": "Are these flowers red or pink?",
+      "ko": "이 꽃들은 빨간색이에요, 분홍색이에요?",
+      "grammar": "대안을 나타내는 표현",
+      "tip": "두 색깔 중 하나를 고르는 질문이에요. or를 사이에 두고 red와 pink를 이어 말해요."
+    },
+    {
+      "id": "first-grass",
+      "topic": "자연",
+      "level": 4,
+      "grade": 0,
+      "en": "The cows are eating grass.",
+      "ko": "소들이 풀을 먹고 있어요.",
+      "grammar": "현재진행형",
+      "tip": "소들이 지금 하는 동작은 are eating으로 말해요. 먹고 있는 풀은 grass라고 해요."
+    },
+    {
+      "id": "first-bird",
+      "topic": "자연",
+      "level": 4,
+      "grade": 0,
+      "en": "What color is that bird?",
+      "ko": "저 새는 무슨 색이에요?",
+      "grammar": "의문문",
+      "tip": "색깔을 물을 때 What color를 앞에 놓아요. 저 새 한 마리는 that bird예요.",
+      "alt": [
+        "What is the color of that bird?"
+      ]
+    }
+  ]
+}

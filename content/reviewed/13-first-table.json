@@ -1,0 +1,63 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "meal-more",
+      "topic": "음식",
+      "level": 4,
+      "grade": 0,
+      "en": "Do you want more soup?",
+      "ko": "수프 더 먹을래요?",
+      "grammar": "수량 표현",
+      "tip": "더 먹고 싶은지 물을 때 more를 음식 이름 앞에 붙여요. soup는 양을 기준으로 말해요.",
+      "alt": [
+        "Would you like more soup?",
+        "Do you want some more soup?"
+      ]
+    },
+    {
+      "id": "meal-juice",
+      "topic": "음식",
+      "level": 4,
+      "grade": 0,
+      "en": "Is this milk or orange juice?",
+      "ko": "이건 우유예요, 오렌지 주스예요?",
+      "grammar": "대안을 나타내는 표현",
+      "tip": "두 음료 중 무엇인지 물을 때는 두 이름 사이에 or를 넣어요."
+    },
+    {
+      "id": "meal-breakfast",
+      "topic": "음식",
+      "level": 4,
+      "grade": 0,
+      "en": "We eat breakfast at home.",
+      "ko": "우리는 집에서 아침을 먹어요.",
+      "grammar": "현재 시제",
+      "tip": "평소 아침을 먹는 장소를 말해요. at home은 집에 있는 상태를 나타내요.",
+      "alt": [
+        "We have breakfast at home."
+      ]
+    },
+    {
+      "id": "meal-cookies",
+      "topic": "음식",
+      "level": 4,
+      "grade": 0,
+      "en": "How many cookies do you want?",
+      "ko": "쿠키 몇 개 먹을래요?",
+      "grammar": "수량 표현",
+      "tip": "쿠키처럼 개수를 셀 수 있으면 How many 뒤에 복수형을 써요. 한 개는 a cookie라고 해요.",
+      "alt": [
+        "How many cookies would you like?"
+      ]
+    }
+  ]
+}

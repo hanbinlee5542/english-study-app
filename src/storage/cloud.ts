@@ -1,0 +1,175 @@
+import type {SupabaseClient} from '@supabase/supabase-js'
+import {useCallback,useEffect,useMemo,useRef,useState,type RefObject} from 'react'
+import {initialProfile,type Profile} from '../domain/model'
+import {db,readProfile,guest,saveProfile,removeProfile} from './db'
+import {changes,emptyStamp,exchange,mergeProfiles,type SyncStamp} from './merge'
+
+const integration=import.meta.env.MODE==='integration'
+const endpoint=integration?'https://dayling-test.invalid':import.meta.env.VITE_SUPABASE_URL as string|undefined
+const publishable=integration?'sb_publishable_local_test':import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string|undefined
+export const enabled=integration||!!(endpoint&&/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/i.test(endpoint)&&publishable?.startsWith('sb_publishable_'))
+const authKey=enabled?'dayling.session.'+new URL(endpoint!).hostname:''
+const requested=authKey+'.pending'
+export let loginWarning=''
+let instance:SupabaseClient|undefined
+let transitioning=false
+async function client(){
+ if(!enabled)throw new Error('이 설치본은 기기 저장 모드예요.')
+ if(!instance){
+   const {createClient}=await import('@supabase/supabase-js')
+   instance=createClient(endpoint!,publishable!,{auth:{storageKey:authKey,flowType:'pkce',detectSessionInUrl:false}})
+ }
+ return instance
+}
+export type Account={id:string,email:string}
+export const localAccount:Account={id:guest,email:''}
+export async function currentUser(){
+ if(!enabled)return localAccount
+ const url=new URL(location.href)
+ const code=url.searchParams.get('code')
+ const hash=new URLSearchParams(url.hash.slice(1))
+ if(code||url.searchParams.has('error_code')||hash.has('error_code')){
+  // An authorization link must be redeemed on the browser that started this sign-in.
+  history.replaceState(null,'',url.pathname+'#settings/account')
+  const started=Number(localStorage.getItem(requested))
+  if(code&&started>0&&Date.now()-started<=3600000){
+   try{
+    const api=await client()
+    const {data,error}=await api.auth.exchangeCodeForSession(code)
+    if(error||!data.session)throw new Error('login')
+    localStorage.removeItem(requested)
+    sessionStorage.removeItem('playlist')
+    sessionStorage.removeItem('last-playing')
+   }catch{loginWarning='로그인 링크를 확인하지 못했어요. 이 브라우저에서 새 메일을 요청해 주세요.'}
+  }else loginWarning='링크가 만료됐거나 다른 브라우저에서 열렸어요. 메일을 요청한 브라우저에서 열어 주세요.'
+ }
+ if(!localStorage.getItem(authKey))return localAccount
+ const supabase=await client()
+ const {data:{session}}=await supabase.auth.getSession()
+ return session?{id:session.user.id,email:session.user.email??''}:localAccount
+}
+export async function requestCode(email:string){
+ const api=await client()
+ const emailRedirectTo=location.origin+location.pathname
+ const {error}=await api.auth.signInWithOtp({email,options:{shouldCreateUser:true,emailRedirectTo}})
+ if(error)throw error
+ loginWarning=''
+ localStorage.setItem(requested,String(Date.now()))
+}
+export async function signIn(email:string,token:string){
+ const api=await client()
+ transitioning=true
+ try{
+  const {error}=await api.auth.verifyOtp({email,token,type:'email'})
+  if(error)throw error
+  localStorage.removeItem(requested)
+  goToAccount()
+ }catch(error){transitioning=false;throw error}
+}
+function goToAccount(){
+ sessionStorage.removeItem('playlist')
+ sessionStorage.removeItem('last-playing')
+ location.hash='settings/account'
+ location.reload()
+}
+async function logout(id:string,erase=false){
+ const api=await client()
+ if(erase){
+   const {error}=await api.rpc('dayling_delete_account',{expected_owner:id})
+   if(error)throw error
+ }
+ transitioning=true
+ const {error}=await api.auth.signOut({scope:'local'})
+ if(error&&!erase){transitioning=false;throw error}
+ if(erase)await removeProfile(id)
+ goToAccount()
+}
+export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,update:(fn:(p:Profile)=>Profile)=>void,online:boolean){
+ const account=user.id!==guest
+ const [stamp,setStamp]=useState<SyncStamp>()
+ const stampRef=useRef<SyncStamp|undefined>(undefined)
+ const [mergeCandidate,setCandidate]=useState<Profile|null>(null)
+ const [busy,setBusy]=useState(false)
+ const [error,setError]=useState(false)
+ const lock=useRef(false)
+ const alive=useRef(true)
+ const sync=useCallback(async()=>{
+   if(!account||lock.current||!stampRef.current||!navigator.onLine)return
+   lock.current=true
+   setBusy(true)
+   try{
+     const api=await client()
+     const snapshot=latest.current
+     const result=await exchange(snapshot,stampRef.current,async(revision,patch)=>{
+       const {data,error}=await api.rpc('dayling_exchange',{expected:revision,patch,expected_owner:user.id}).abortSignal(AbortSignal.timeout(20000))
+       if(error||!data||typeof data.accepted!=='boolean'||!Number.isSafeInteger(data.revision))throw new Error('동기화를 완료하지 못했어요.')
+       return data
+     })
+     if(!alive.current)return
+     const cloud=result.profile
+     if(snapshot!==cloud)update(p=>p===snapshot?cloud:mergeProfiles(p,cloud,snapshot))
+     await saveProfile(user.id,latest.current)
+     await (await db()).put('sync',result.stamp,user.id)
+     stampRef.current=result.stamp
+     setStamp(result.stamp)
+     setError(false)
+   }catch{if(alive.current)setError(true)}
+   finally{lock.current=false;if(alive.current)setBusy(false)}
+ },[account,latest,user.id,update])
+ useEffect(()=>{
+  alive.current=true
+  if(!enabled)return
+  let cancel=()=>{}
+  void (async()=>{
+   const api=await client()
+   if(!alive.current)return
+   const {data}=api.auth.onAuthStateChange((event,session)=>{
+    if(transitioning||event==='INITIAL_SESSION')return
+    if(session?.user.id!==user.id&&event==='SIGNED_IN'||account&&event==='SIGNED_OUT')goToAccount()
+   })
+   cancel=()=>data.subscription.unsubscribe()
+   if(!account)return
+   const storage=await db()
+   const saved=await storage.get('sync',user.id)
+   if(!saved){
+    const candidate=await readProfile(guest)
+    if(Object.keys(changes(initialProfile(),candidate)).length>0){
+     setCandidate(candidate)
+     return
+    }
+   }
+   const previous=saved??emptyStamp()
+   stampRef.current=previous
+   setStamp(previous)
+   void sync()
+  })().catch(()=>setError(true))
+  return ()=>{alive.current=false;cancel()}
+ },[account,sync,user.id])
+ async function decideMerge(accept:boolean){
+   if(!mergeCandidate)return
+   if(accept)update(p=>mergeProfiles(mergeCandidate,p,initialProfile()))
+   const previous=emptyStamp()
+   stampRef.current=previous
+   setStamp(previous)
+   setCandidate(null)
+   await (await db()).put('sync',previous,user.id)
+   void sync()
+ }
+ const pending=useMemo(()=>!account||!stamp?0:Object.keys(changes(stamp.base,profile)).length,[account,stamp,profile])
+ useEffect(()=>{
+  if(!account||!stamp||!online||!pending||error)return
+  const t=setTimeout(()=>void sync(),1900)
+  return ()=>clearTimeout(t)
+ },[account,online,pending,stamp,sync,error])
+ useEffect(()=>{
+  if(!account||!online)return
+  const check=()=>{if(!document.hidden)void sync()}
+  window.addEventListener('online',check)
+  window.addEventListener('focus',check)
+  const interval=setInterval(check,90000)
+  check()
+  return ()=>{clearInterval(interval);window.removeEventListener('online',check);window.removeEventListener('focus',check)}
+ },[account,online,sync])
+ return {account,user,enabled,error,busy,at:stamp?.at||0,pending,sync,mergeCandidate,decideMerge,
+   logout:(erase=false)=>logout(user.id,erase)}
+}

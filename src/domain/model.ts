@@ -31,8 +31,14 @@ const prefsSchema=z.object({
  reminder:z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$|^$/), bilingual:z.boolean()
 })
 export type Prefs=z.infer<typeof prefsSchema>
+const senseSchema=z.object({
+ grade,topic:text,topics:z.array(text),ko:text.min(1),meanings:z.array(text),pos:text,ipa:text,
+ context:text.optional(),example:text.optional(),exampleKo:text.optional()
+})
+export type Sense=z.infer<typeof senseSchema>
 export const itemSchema=z.object({
- id:key,en:text.min(1),ko:text,topic:text,grade,level,
+ senses:z.array(senseSchema).optional(),context:text.optional(),
+ id:key,en:text.min(1),ko:text,topic:text,topics:z.array(text).optional(),grade,level,
  alt:z.array(text).optional(), meanings:z.array(text).optional(), example:text.optional(), exampleKo:text.optional(),
  grammar:text.optional(), tip:text.optional(), pos:text.optional(), ipa:text.optional(), variants:text.optional(),
  related:text.optional(),opposite:text.optional(),synonym:text.optional(), literal:text.optional(),
@@ -48,11 +54,11 @@ export function emptyMeta():Meta{
  return {updated:0,saved:false,favorite:false,known:false,folder:'기본',tags:[],memo:'',manual:null}
 }
 const questionSchema=z.object({
- id:key, item:key,type:task, retry:z.int().min(0).max(2), choices:z.array(text), words:z.array(z.int().nonnegative()), gap:z.int().nonnegative(), backup:task.optional()
+ id:key, item:key,sense:text.optional(),type:task, retry:z.int().min(0).max(2), choices:z.array(text), words:z.array(z.int().nonnegative()), gap:z.int().nonnegative(), backup:task.optional()
 })
 export type Question=z.infer<typeof questionSchema>
 const attemptSchema=z.object({
- id:key,session:key, qid:key, item:key,type:task, retry:z.int().min(0).max(2),time,updated:time,answer:text,
+ id:key,session:key, qid:key, item:key,sense:text.optional(),type:task, retry:z.int().min(0).max(2),time,updated:time,answer:text,
  result:z.enum(['correct','wrong','self','revealed']), hint:z.boolean(), rating:z.union([z.literal(1),z.literal(2),z.literal(3),z.literal(4)]),
  duration:z.number().nonnegative(),assessment:z.boolean(), selfOK:z.boolean().optional()
 })
@@ -60,15 +66,15 @@ export type Attempt=z.infer<typeof attemptSchema>
 const sessionSchema=z.object({
  id:key,title:text,updated:time,started:time,finished:time,mode:z.enum(['normal','test','endless']),
  queue:z.array(questionSchema).min(1), cursor:z.int().nonnegative(), total:z.int().nonnegative(),
- draft:text, order:z.array(z.int().nonnegative()), hints:z.array(text), submitted:key.nullable(), pool:idList, types:z.array(task),
+ draft:text, order:z.array(z.int().nonnegative()), hints:z.array(text), submitted:key.nullable(), pool:idList,poolSenses:z.record(key,text).optional(), types:z.array(task),
  estimate:grade, activeSeconds:z.number().nonnegative(), finalRound:z.boolean()
 }).refine(s=>s.cursor<s.queue.length)
 export type Session=z.infer<typeof sessionSchema>
-const conflictSchema=z.object({id:key,item:key,version:metaSchema})
+const conflictSchema=z.object({id:z.string().min(1).max(215),item:key,version:metaSchema})
 export type Conflict=z.infer<typeof conflictSchema>
 export const profileSchema=z.object({
  version:z.literal(1),prefs:prefsSchema, meta:z.record(key,metaSchema), attempts:z.record(key,attemptSchema),
- sessions:z.record(key,sessionSchema), seconds:z.record(key,z.number().nonnegative()), conflicts:z.record(key,conflictSchema)
+ sessions:z.record(key,sessionSchema), seconds:z.record(key,z.number().nonnegative()), conflicts:z.record(z.string().max(215),conflictSchema)
 })
 export type Profile=z.infer<typeof profileSchema>
 export const initialConfig:Config={level:1,grade:null,types:['choice','spelling','meaning'],topic:'',query:'',size:10,review:-1}

@@ -5,6 +5,7 @@ import {edit,submit,next,recordsFor,finish} from '../domain/session'
 import {summarize,independent} from '../domain/progress'
 import {grades,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
 import {asWords,solutions} from '../domain/grade'
+import {inSense} from '../domain/senses'
 import {question} from '../domain/plan'
 import {say,silence} from '../voice'
 import {Dialog,Empty,Listen} from './primitives'
@@ -20,7 +21,7 @@ export function Study(){
  if(s.finished)return <Results/>
  const q=s.queue[s.cursor],item=items.get(q.item)
  if(!item)return <div className="center paper stack"><p>저장된 학습 자료를 찾지 못했어요.</p><button className="primary" onClick={()=>go('home')}>홈으로</button></div>
- return <Exercise key={q.id+q.type} item={item} s={s} q={q}/>
+ return <Exercise key={q.id+q.type} item={inSense(item,q.sense)} s={s} q={q}/>
 }
 function Missing(){
  const {go}=useApp()
@@ -118,6 +119,10 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
        {visible?<div className="center-row"><span lang="en">{item.en}</span>{!assessment&&<Listen phrase={item.en}/>}</div>:q.type==='blank'?<>
        <div lang="en">{words.map((w,i)=>q.gap===i?'______':w).join(' ')}</div><p>{item.ko}</p></>:<p>{item.ko}</p>}
       </div>}
+     {item.level===1&&item.senses&&q.type!=='dictate'&&<div className="context-clue">
+       <small>{item.pos} · {item.context||item.topic}</small>
+       {visible&&item.example&&<span lang="en">{item.example}</span>}
+      </div>}
      {audioError&&<p role="status" className="sub">음성을 재생하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.</p>}
      {choice?<div className={'choices'+(item.level>=5?' long':'')}>{q.choices.map((option,i)=><button key={option} aria-pressed={s.draft===option} onClick={()=>{draft(option);submitButton.current?.focus({preventScroll:true})}}><span>{i+1}</span>{option}{s.draft===option&&<Check size={17}/>}</button>)}</div>:
       q.type==='order'?<div className="sorter">
@@ -176,7 +181,7 @@ export function Results(){
  const test=s.mode==='test'
  const missed=log.flatMap(a=>{
    const item=items.get(a.item)
-   return item&&stats.unresolved.includes(a.item)&&!a.retry?[{item,type:a.type}]:[]
+   return item&&stats.unresolved.includes(a.item)&&!a.retry?[{item:inSense(item,a.sense),type:a.type}]:[]
  })
  return <main className="study-shell">
    <section className="exercise paper results stack">

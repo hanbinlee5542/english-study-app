@@ -10,6 +10,9 @@
 .settings-layout .toggle{padding:0}
 .settings-layout .link-row{font-size:.96rem}
 .settings-layout .link-row strong{font-weight:600}
+.notices{margin-top:14px;font-size:.93rem}
+.notices a{display:block;color:var(--strong);margin:6px 0}
+.notices p{margin:10px 0;color:var(--muted)}
 .settings-layout .link-row:last-child,.settings-layout .link-row:last-child svg:first-child{color:var(--danger)}
 .theme-picker{display:flex;gap:9px}
 .theme-picker button{display:flex;flex:1;align-items:center;gap:8px;justify-content:center;flex-direction:column;min-width:0;border-radius:14px;padding:16px 2px;border:1px solid var(--line);font-size:.94rem;font-weight:610}

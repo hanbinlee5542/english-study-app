@@ -1,4 +1,5 @@
 import { type Profile, type Session, type Attempt, type Task, type Item,type Question,uid } from './model'
+import { inSense } from './senses'
 import { asWords,check } from './grade'
 import { question,shuffle,testQuestion,useable } from './plan'
 import { dedupedAttempts,independent } from './progress'
@@ -23,11 +24,18 @@ export function submit(p:Profile,id:string,qid:string,item:Item,reveal=false,now
  const s=p.sessions[id]
  if(!s||s.finished||s.submitted)return p
  const q=s.queue[s.cursor],value=answer(s,item)
+ item=inSense(item,q.sense)
  if(q.id!==qid||q.item!==item.id||(!reveal&&!value))return p
+ // Two submissions can share a millisecond. The retry must always follow the first attempt.
+ if(s.cursor>0){
+  const previous=s.queue[s.cursor-1].id
+  const prior=Object.values(p.attempts).find(a=>a.qid===previous)
+  if(prior)now=Math.max(now,prior.time+1)
+ }
  const hint=s.hints.length>0||reveal
  const result=reveal?'revealed':check(item,q,value,p.prefs.strict)
  const easy=s.activeSeconds>0&&s.activeSeconds<4&&Object.values(p.attempts).some(a=>a.item===q.item&&a.type===q.type&&independent(a))
- const a:Attempt={id:uid(),item:q.item,qid,session:id,type:q.type,duration:s.activeSeconds,assessment:s.mode==='test',retry:q.retry,answer:value,time:now,updated:now,result,hint,
+ const a:Attempt={id:uid(),item:q.item,...(q.sense?{sense:q.sense}:{}),qid,session:id,type:q.type,duration:s.activeSeconds,assessment:s.mode==='test',retry:q.retry,answer:value,time:now,updated:now,result,hint,
   rating:result!=='correct'?1:hint?2:easy?4:3}
  return setSession({...p,attempts:{...p.attempts,[a.id]:a}},{...s,submitted:a.id,updated:now})
 }
@@ -52,6 +60,7 @@ function extend(s:Session,bank:Item[]){
  if(!available.length)return []
  const last=s.queue.at(-1)!.item
  return shuffle(available).sort((a,b)=>Number(a.id===last)-Number(b.id===last)).slice(0,10).map(item=>{
+  item=inSense(item,s.poolSenses?.[item.id])
   const type=shuffle(s.types.filter(t=>useable(item,t)))[0]
   return question(item,type,bank)
  })

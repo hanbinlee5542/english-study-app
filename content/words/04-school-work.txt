@@ -1,0 +1,39 @@
+@0 학교 명사
+school 학교;student 학생;teacher 선생님/교사;class 수업/학급;pen 펜;pencil 연필;eraser 지우개;word 단어/말;story 이야기;page 쪽/페이지;name 이름;desk 책상;friend 친구
+@1 학교 명사
+classroom 교실;notebook 공책;dictionary 사전;homework 숙제;exam 시험;test 시험/검사;question 질문/문제;answer 대답/정답;sentence 문장;text 글/본문;list 목록;letter 글자/편지;alphabet 알파벳;board 칠판/게시판;marker 마커펜/표시 도구;ruler 자/통치자;bookstore 서점;library 도서관;college 대학;university 대학교;teacher 교사;English 영어;Korean 한국어;math 수학;science 과학;history 역사;club 동아리;classmate 반 친구;group 모임/그룹;example 예/예시;problem 문제;idea 생각/아이디어;classroom 교실;language 언어;lesson 수업
+@1 학교 동사
+learn 배우다;study 공부하다/연구하다;teach 가르치다;read 읽다;write 쓰다;listen 듣다;understand 이해하다;repeat 반복하다;count 세다/계산하다;spell 철자를 쓰다/철자를 말하다;ask 질문하다;check 확인하다/점검하다;explain 설명하다;guess 추측하다
+@1 학교 형용사
+smart 똑똑한;easy 쉬운;hard 어려운;wrong 틀린;right 맞는;good 좋은;important 중요한
+@2 학교 명사
+subject 과목/주제/주어;course 강좌/과정;grade 성적/학년;level 수준/단계;term 학기/용어;semester 학기;break 쉬는 시간;project 과제/프로젝트;report 보고서;note 필기/메모;rule 규칙;mistake 실수/잘못;point 요점/점수;practice 연습;score 점수;fact 사실;opinion 의견;meaning 의미/뜻;reason 이유;piece 조각;exercise 연습 문제;education 교육;training 훈련;research 연구;information 정보;knowledge 지식;reading 읽기/독서;writing 쓰기/글쓰기;discussion 토론/논의;speech 연설/말;message 메시지;topic 주제;article 기사/관사;paragraph 문단;grammar 문법;vocabulary 어휘;pronunciation 발음;accent 억양/강세;spelling 철자;translation 번역;symbol 기호/상징;sign 기호;chart 도표;graph 그래프;number 수/번호;shape 도형;size 크기;pair 쌍;total 합계;half 절반;quarter 사분의 일/4분의 1;percent 퍼센트/백분율;dictionary 사전;page 페이지
+science 과학;geography 지리/지리학;biology 생물학;chemistry 화학;physics 물리학;art 미술;design 디자인;math 수학;professor 교수;principal 교장;headteacher 교장;playground 운동장/놀이터;hallway 복도;locker 사물함;laboratory 실험실;campus 교정/대학 구내;pupil 학생/동공;beginner 초보자;partner 짝/동료;team 팀;member 구성원;parent 학부모;seat 자리;desk 책상;scissors 가위;glue 풀/접착제;tape 테이프;paper 종이;folder 파일철/폴더;page 페이지;map 지도;clock 시계
+@2 학교 동사
+improve 향상시키다/나아지다;correct 고치다/바로잡다;translate 번역하다;remember 기억하다;review 복습하다/검토하다;discuss 논의하다/토론하다;prepare 준비하다;pass 합격하다;fail 실패하다/낙제하다;solve 풀다/해결하다;describe 묘사하다;choose 선택하다;compare 비교하다;copy 복사하다;complete 완성하다;finish 마치다;return 반납하다;borrow 빌리다;join 참여하다;underline 밑줄을 긋다;circle 동그라미를 치다;add 더하다;divide 나누다;include 포함하다;continue 계속하다;graduate 졸업하다
+@2 학교 형용사
+clear 분명한;difficult 어려운;correct 올바른;false 거짓의/틀린;true 참인;bright 영리한;excellent 뛰어난;absent 결석한/없는;present 참석한/현재의;academic 학업의/학문적인;basic 기초적인;advanced 고급의/진보한;equal 동등한/같은;final 최종의;general 일반적인;main 주요한;similar 비슷한
+@3 학교 명사
+assignment 과제/임무;essay 에세이/논술문;task 과업/할 일;lecture 강의;major 전공;degree 학위/정도;certificate 증명서/수료증;diploma 졸업장;scholarship 장학금;tuition 수업료/등록금;application 신청서/지원/응용;admission 입학/입장;qualification 자격/자격 요건;requirement 요건/요구 사항;deadline 마감일;semester 학기;curriculum 교육과정;attendance 출석/참석;absence 결석/부재;grade 성적;rank 순위/계급;result 결과;feedback 의견/피드백;improvement 향상/개선;progress 진전/발전;achievement 성취/업적;success 성공;failure 실패;effort 노력;attention 주의/관심;concentration 집중/집중력;focus 초점/집중;behavior 행동/태도;attitude 태도;habit 습관;motivation 동기/의욕;memory 기억/기억력;intelligence 지능/정보;experience 경험;ability 능력;approach 접근법;method 방법;technique 기술/기법;system 체계/시스템;theory 이론;experiment 실험;object 물체/목적어;detail 세부 사항;description 설명/묘사;definition 정의;statement 진술/성명;explanation 설명;argument 논쟁/주장;debate 토론/논쟁;conclusion 결론;introduction 소개/서론;summary 요약;purpose 목적;argumentation 논증;reference 참고 자료/참조;source 출처/원천;evidence 증거;material 자료;concept 개념;context 맥락/문맥;phrase 구절/어구;expression 표현/표정;idiom 관용구/숙어;verb 동사;noun 명사;adjective 형용사;adverb 부사;tense 시제;comma 쉼표;period 마침표/기간;digit 숫자/자릿수;symbol 상징;formula 공식/수식;average 평균;fraction 분수/일부분;equation 방정식/등식;angle 각도;triangle 삼각형;rectangle 직사각형;pattern 패턴/양식;scale 척도/규모;diagram 도표/그림
+@3 학교 동사
+attend 참석하다/다니다;apply 신청하다/지원하다/적용하다;award 수여하다;achieve 성취하다/달성하다;manage 관리하다/해내다;organize 정리하다/조직하다;research 연구하다;prove 증명하다;support 지지하다/지원하다;present 발표하다/제시하다;review 검토하다;focus 집중하다;concentrate 집중하다;disagree 의견이 다르다;argue 주장하다/다투다;debate 토론하다;identify 확인하다/식별하다;recognize 알아보다/인정하다;define 정의하다;introduce 소개하다;connect 연결하다;relate 관련시키다;develop 발전시키다/개발하다;imagine 상상하다;consider 고려하다;respond 응답하다;refer 언급하다/참조하다;mean 의미하다;mention 언급하다;predict 예측하다;suggest 제안하다;explore 탐구하다;compare 비교하다;express 표현하다;pronounce 발음하다;memorize 암기하다;review 복습하다;calculate 계산하다;multiply 곱하다/늘리다;subtract 빼다;measure 측정하다;improve 개선하다;train 훈련시키다
+@3 학교 형용사
+intelligent 지적인/영리한;formal 격식을 갖춘/공식적인;informal 격식 없는/비공식적인;accurate 정확한;exact 정확한;logical 논리적인;critical 비판적인/중대한;effective 효과적인;practical 실용적인/실제적인;technical 기술적인;scientific 과학적인;natural 자연스러운/자연의;complex 복잡한;creative 창의적인;curious 호기심이 많은;related 관련된;independent 독립적인;successful 성공적인;confident 자신 있는;responsible 책임이 있는;fluent 유창한
+@4 학교 명사
+analysis 분석;assessment 평가;criterion 기준;standard 표준/기준;objective 목표/목적;insight 통찰;interpretation 해석/통역;assumption 가정/추정;hypothesis 가설;observation 관찰;outcome 결과;approach 접근 방식;discipline 훈육/학문 분야;scholar 학자;faculty 교수진/학부;instructor 강사;workshop 실습 강좌/작업장;seminar 세미나;enrollment 등록;institution 기관/제도;thesis 학위 논문/논지;tutor 개인 교사/지도 교사;questionnaire 설문지;survey 조사/설문;sample 표본/견본;comparison 비교;contrast 대조;exception 예외;principle 원칙/원리;abstract 초록/요약;researcher 연구자;mathematics 수학;philosophy 철학;psychology 심리학;linguistics 언어학;statistics 통계학/통계;variable 변수;dimension 차원/크기;proportion 비율/균형;ratio 비율;probability 확률/가능성;accuracy 정확성;literacy 문해력;comprehension 이해/이해력;fluency 유창함;revision 수정/개정;quotation 인용/견적;citation 인용/출처 표시
+@4 학교 동사
+analyze 분석하다;assess 평가하다;evaluate 평가하다;examine 조사하다/검사하다;investigate 조사하다;assume 가정하다/추정하다;estimate 추정하다/어림잡다;interpret 해석하다/통역하다;indicate 나타내다/가리키다;specify 명시하다;clarify 명확히 하다;emphasize 강조하다;distinguish 구별하다;determine 결정하다/알아내다;confirm 확인하다;revise 수정하다;reflect 반영하다/곰곰이 생각하다;summarize 요약하다;justify 정당화하다;conclude 결론짓다;reject 거부하다/거절하다;qualify 자격을 얻다;submit 제출하다;demonstrate 입증하다;participate 참여하다;investigate 조사하다;criticize 비판하다;highlight 강조하다;convey 전달하다;illustrate 예를 들어 설명하다
+@4 학교 형용사
+relevant 관련 있는;abstract 추상적인;significant 중요한/상당한;consistent 일관된;reliable 신뢰할 수 있는;precise 정밀한/정확한;complex 복잡한;appropriate 적절한;valid 타당한/유효한;essential 필수적인;comprehensive 포괄적인;theoretical 이론적인;fundamental 근본적인;alternative 대안의;particular 특정한/특별한;specific 구체적인/특정한;obvious 명백한;intellectual 지적인
+@5 학교 명사
+methodology 방법론;ambiguity 모호성;coherence 일관성/응집성;consensus 합의;inference 추론;premise 전제;correlation 상관관계;causation 인과관계;distinction 구별/차이;distortion 왜곡;discrepancy 불일치/차이;constraint 제약;parameter 매개변수/범위;phenomenon 현상;implication 함의/영향;validity 타당성/유효성;reliability 신뢰성;relevance 관련성;expertise 전문 지식;acquisition 습득/인수;proficiency 숙련도;competence 역량/능력;plagiarism 표절;syllabus 강의 계획서;dissertation 학위 논문;undergraduate 학부생;postgraduate 대학원생;specialization 전문화/전공;enquiry 문의/조사
+@5 학교 동사
+infer 추론하다;deduce 추론하다/연역하다;imply 암시하다/내포하다;derive 얻다/유래하다;elaborate 상세히 설명하다;articulate 분명하게 표현하다;formulate 정립하다/만들어 내다;integrate 통합하다;validate 검증하다/확인하다;verify 확인하다/검증하다;classify 분류하다;contradict 모순되다/반박하다;acknowledge 인정하다;illustrate 예시하다;cite 인용하다;retain 유지하다/기억하다;acquire 습득하다/얻다;facilitate 촉진하다/용이하게 하다;exceed 초과하다;encompass 포함하다/아우르다;critique 비평하다;quantify 수량화하다
+@5 학교 형용사
+empirical 경험에 근거한/실증적인;coherent 일관성 있는/조리 있는;inherent 내재된;explicit 명시적인;implicit 암묵적인;plausible 그럴듯한;tentative 잠정적인;rigorous 엄격한/철저한;systematic 체계적인;preliminary 예비의/예비적인;conclusive 결정적인;applicable 적용 가능한;substantial 상당한/실질적인;qualitative 질적인;quantitative 양적인;equivalent 동등한/상당하는
+@6 학교 명사
+anomaly 이례적인 현상/이상;fallacy 오류/그릇된 생각;paradox 역설;paradigm 사고의 틀/패러다임;conjecture 추측/추정;dichotomy 이분법;nuance 미묘한 차이;discourse 담론/담화;analogy 유추/비유;axiom 공리/자명한 이치;paraphrase 바꾸어 쓴 표현
+@6 학교 동사
+substantiate 입증하다;corroborate 뒷받침하다/확증하다;refute 반박하다/논박하다;scrutinize 면밀히 살피다;extrapolate 추정하다/외삽하다;elucidate 명료하게 설명하다;delineate 윤곽을 그리다/상세히 기술하다;contextualize 맥락 속에서 설명하다
+@6 학교 형용사
+unequivocal 명백한/모호하지 않은;convoluted 복잡하게 얽힌;inconclusive 결론이 나지 않은;redundant 불필요한/중복된;salient 두드러진;pedagogical 교육학적인;interdisciplinary 학제적인;counterintuitive 직관에 어긋나는;hypothetical 가상의/가설적인

@@ -1,5 +1,6 @@
 import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } from './model'
 import { type Progress, type Track } from './progress'
+import {allMeanings,forTopic} from './senses'
 import { asWords, normalize,tidy } from './grade'
 
 export function shuffle<T>(input:T[]){
@@ -23,17 +24,21 @@ export const useable=(item:Item,type:Task)=>{
 }
 export function filterItems(items:Item[],config:Config){
  const search=config.query.trim().toLowerCase()
- return items.filter(i=>i.level===config.level && (!config.topic||config.topic===i.topic) &&
-   (config.grade===null||config.grade===i.grade)&&(!search||[i.en,i.ko,i.topic,i.example].some(t=>t?.toLowerCase().includes(search))) &&
-   config.types.some(type=>useable(i,type)))
+ const pool:Item[]=[]
+ for(const item of items){
+  if(item.level!==config.level)continue
+  const projected=forTopic(item,config,search)
+  if(projected&&config.types.some(type=>useable(projected,type)))pool.push(projected)
+ }
+ return pool
 }
 function disjointOptions(item:Item,bank:Item[]){
  const normKo=(s:string)=>normalize(s).replaceAll(' ','')
- const seen=new Set([item.ko,...(item.meanings??[])].map(normKo))
+ const seen=new Set(allMeanings(item).map(normKo))
  const possibilities=bank.filter(i=>i.level===item.level&&i.ko&&i.id!==item.id&&i.en.toLowerCase()!==item.en.toLowerCase())
  const choices=[item.ko]
  for(const other of shuffle(possibilities)){
-   const meanings=[other.ko,...(other.meanings??[])].map(normKo)
+   const meanings=allMeanings(other).map(normKo)
    if(meanings.some(m=>seen.has(m)))continue
    meanings.forEach(m=>seen.add(m))
    choices.push(other.ko)
@@ -49,7 +54,7 @@ export function question(item:Item,type:Task,bank:Item[],retry=0):Question{
  const gap=gaps.length?gaps[Math.floor(Math.random()*gaps.length)]:0
  const choices=['choice','listen'].includes(type)?disjointOptions(item,bank):[]
  if(['choice','listen'].includes(type)&&choices.length!==4)throw new Error('보기 네 개를 만들 수 없어요. 다른 유형을 골라 주세요.')
- return {id:uid(),item:item.id,type,retry,choices,words,gap}
+ return {id:uid(),item:item.id,...(item.senses?{sense:item.ko}:{}),type,retry,choices,words,gap}
 }
 export type StudyPlan={rows:{item:Item,type:Task}[],fresh:number,reviews:number,adjusted:boolean}
 type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number}

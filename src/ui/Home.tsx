@@ -2,6 +2,7 @@ import { useMemo } from 'react'
 import { ArrowRight,CalendarDays, Check, ChevronRight, Clock3, Flame, ListChecks, Pencil, Play, Sparkles, BookOpen, Quote, CircleCheck } from 'lucide-react'
 import { useApp } from '../app'
 import { type Task, dateKey, shift,levels,duration, type Item } from '../domain/model'
+import {inSense} from '../domain/senses'
 import { plan,suggested } from '../domain/plan'
 import { dailyTime,streak } from '../domain/progress'
 import { todaysPhrase } from '../content/bank'
@@ -15,7 +16,7 @@ const quick:{title:string,types:Task[],level:number}[]=[
  {title:'영작',types:['order','write'],level:4}
 ]
 export function Home(){
- const {profile:p,go,active,start,bank,time,progress,setOverlay}=useApp()
+ const {profile:p,go,active,start,bank,items,time,progress,setOverlay}=useApp()
  const {prefs}=p
  const current=active[0]
  const phrase=todaysPhrase(new Date(time))
@@ -29,7 +30,7 @@ export function Home(){
  const done=progress.all.filter(a=>dateKey(a.time)===dateKey(time)&&!a.retry).length
  const week=Array.from({length:7},(_,i)=>shift(now,i-(now.getDay()+6)%7))
  const {current:days}=streak(progress.days,time)
- const due=progress.due(time)
+ const due=progress.due(time).filter(t=>items.has(t.item))
  const rec=useMemo(()=>{
   const pool=bank.filter(i=>i.level===level&&!i.id.startsWith('user-'))
   return plan({pool,progress,types:suggested(level),grade,meta:p.meta,ratio:prefs.config.review,size:10})
@@ -43,7 +44,7 @@ export function Home(){
    start(choice.title,set.rows)
  }
  function review(){
-   const rows=due.flatMap(t=>{const item=bank.find(i=>i.id===t.item);return item?[{item,type:t.last}]:[]})
+   const rows=due.slice(0,10).map(t=>({item:inSense(items.get(t.item)!,t.attempts.at(-1)?.sense),type:t.last}))
    if(rows.length)start('오늘의 복습',rows.slice(0,10))
    else go('review')
  }

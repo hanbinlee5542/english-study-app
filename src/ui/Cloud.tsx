@@ -1,0 +1,73 @@
+import {useState} from 'react'
+import { Cloud,RefreshCcw,LogIn, LogOut } from 'lucide-react'
+import { useApp } from '../app'
+import {requestCode,signIn,loginWarning} from '../storage/cloud'
+import {resolveConflict} from '../storage/merge'
+import { Dialog } from './primitives'
+
+export function MergeNotice(){
+ const {cloud}=useApp()
+ const source=cloud.mergeCandidate
+ if(!source)return null
+ return <Dialog title="기기 기록을 합칠까요?" close={()=>void cloud.decideMerge(false)}>
+  <div className="stack">
+   <p>이 브라우저에서 게스트로 공부한 기록을 {cloud.user.email} 계정에 복사할 수 있어요. 개인 메모와 설정도 포함돼요.</p>
+   <div className="info-box">풀이 기록 {Object.keys(source.attempts).length}개 · 저장한 표현 {Object.values(source.meta).filter(m=>m.saved).length}개</div>
+   <p>원래 게스트 기록은 기기에 유지돼요. 공용 기기라면 본인의 기록인지 확인해 주세요.</p>
+   <button className="primary" onClick={()=>void cloud.decideMerge(true)}>계정에 합치기</button>
+   <button className="secondary" onClick={()=>void cloud.decideMerge(false)}>게스트 기록을 따로 유지</button>
+  </div>
+ </Dialog>
+}
+export function Connection(){
+ const {cloud,online,profile,items,update,temporary}=useApp()
+ const [prompt,setPrompt]=useState<'login'|'logout'|'delete'|null>(null)
+ const [email,setEmail]=useState(''),[code,setCode]=useState('')
+ const [sent,setSent]=useState(false),[error,setError]=useState(''),[pending,setPending]=useState(false)
+ function close(){setPrompt(null);setError('');setCode('');setSent(false)}
+ async function submit(){
+  setPending(true);setError('')
+  try{
+   if(prompt==='logout'||prompt==='delete')await cloud.logout(prompt==='delete')
+   else if(!sent){await requestCode(email.trim());setSent(true)}
+   else await signIn(email.trim(),code.trim())
+  }catch(e){
+   const code=(e as {code?:string}).code
+   if(code==='email_address_not_authorized')setError('현재 서비스에서는 등록된 팀의 이메일만 사용할 수 있어요. 게스트로 계속 학습할 수 있어요.')
+   else if(code==='over_email_send_rate_limit'||code==='over_request_rate_limit')setError('메일 발송 한도에 도달했어요. 잠시 후 다시 시도해 주세요.')
+   else setError(prompt!=='login'?'요청을 처리하지 못했어요. 연결 상태를 확인하고 다시 시도해 주세요.':!sent?'코드를 보낼 수 없어요. 이메일 주소와 연결 상태를 확인해 주세요.':'코드가 올바른지, 만료되지 않았는지 확인해 주세요.')
+  }finally{setPending(false)}
+ }
+ if(temporary)return <p className="danger">임시 학습 중이에요. 창을 닫으면 기록이 사라지니 백업을 먼저 해 주세요.</p>
+ if(!cloud.enabled)return <p className="sub">현재 이 기기에만 저장돼요. 다른 기기에서 이어가려면 아래에서 전체 기록을 백업하고 불러오세요.</p>
+ return <>
+  {!cloud.account&&loginWarning&&<p className="danger" role="alert">{loginWarning}</p>}
+  {cloud.account?<div className="stack">
+    <div className="row"><Cloud size={18}/><strong>{cloud.user.email}</strong></div>
+    <small>{!online?'오프라인':cloud.error?'동기화 보류 · 기기에 저장됨':cloud.busy?'동기화 중…':'미전송 '+cloud.pending+'건'} · {cloud.at?new Date(cloud.at).toLocaleString('ko-KR'):'동기화 대기 중'}</small>
+    <button className="secondary" disabled={!online||cloud.busy} onClick={()=>void cloud.sync()}><RefreshCcw size={17}/>지금 동기화</button>
+    {Object.values(profile.conflicts).map(c=><div key={c.id} className="info-box">
+      <strong>{items.get(c.item)?.en} · 변경사항 선택</strong>
+      <p>두 기기에서 편집한 내용이 달라요. 사용할 사본을 골라 주세요.</p>
+      {[true,false].map(mine=>{
+       const data=mine?c.version:profile.meta[c.item]
+       return <button key={String(mine)} className="minor" onClick={()=>update(p=>resolveConflict(p,c,mine))}>{mine?'이 기기':'다른 기기'} · {data.saved?data.memo||data.custom?.ko||data.folder:'저장 해제'}</button>
+      })}
+    </div>)}
+    <div className="spread"><button className="text-action" disabled={cloud.busy} onClick={()=>setPrompt('logout')}><LogOut size={16}/>로그아웃</button>
+    <button className="text-action danger" disabled={cloud.busy||!online} onClick={()=>{setEmail('');setPrompt('delete')}}>계정 삭제</button></div>
+   </div>:<button className="secondary" disabled={!online} onClick={()=>setPrompt('login')}><LogIn size={17}/>{online?'이메일로 로그인':'온라인에서 로그인할 수 있어요'}</button>}
+  {prompt&&<Dialog title={prompt==='login'?'이메일로 로그인':prompt==='delete'?'계정을 삭제할까요?':'로그아웃할까요?'} close={close}>
+   <form className="stack" onSubmit={e=>{e.preventDefault();void submit()}}>
+    {prompt==='login'?<><p>{sent?'이메일의 로그인 링크를 이 브라우저에서 열어 주세요. 숫자 코드가 왔다면 아래에 입력하세요.':'이메일로 가입하거나 로그인할 수 있어요. 계정에 연결한 학습 기록은 동기화 서버에 저장돼요.'}</p>
+      <label>이메일<input type="email" value={email} onChange={e=>setEmail(e.target.value)} disabled={sent} autoComplete="email" required/></label>
+      {sent&&<label>인증 코드<input inputMode="numeric" autoComplete="one-time-code" value={code} onChange={e=>setCode(e.target.value)} pattern="[0-9]{6,12}" maxLength={12} required/></label>}</>:
+      prompt==='delete'?<><p>이 계정의 서버 기록과 현재 브라우저에 저장된 계정 자료가 삭제돼요. 게스트 기록은 남아요. 다른 기기의 로컬 사본은 별도로 지워야 해요. 삭제 후 복원할 수 없어요.</p><label>이메일을 입력해 확인하세요<input type="email" value={email} onChange={e=>setEmail(e.target.value)} required/></label></>:
+      <p>기존 게스트 화면으로 돌아가요. {cloud.pending>0?'아직 전송하지 못한 기록은 이 기기에서 다시 로그인하면 동기화할 수 있어요.':''}</p>}
+    {error&&<span className="danger" role="alert">{error}</span>}
+    <button type="submit" className="primary" disabled={pending||prompt==='delete'&&email!==cloud.user.email}>{pending?'처리 중…':prompt==='login'?sent?'로그인':'로그인 메일 받기':prompt==='delete'?'계정과 학습 기록 영구 삭제':'로그아웃'}</button>
+    <button className="minor" type="button" onClick={close}>취소</button>
+   </form>
+  </Dialog>}
+ </>
+}

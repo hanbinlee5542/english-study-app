@@ -1,0 +1,49 @@
+# 단어|수준|주제|품사|등록 뜻/허용 답안|한국어 단서|예문|번역|발음(다를 경우)
+bank|1|여행/직장|명사|은행|현금을 찾을 때|I went to the bank to get some cash.|현금을 찾으러 은행에 갔어요.
+bank|3|자연|명사|강둑/둑/강기슭|강가에서|We sat on the bank of the river.|우리는 강둑에 앉았어요.
+lie|1|일상/건강|동사|눕다/누워 있다|잠깐 쉴 때|Can I lie down for a minute?|잠깐 누워도 될까요?
+lie|2|일상/감정|동사|거짓말하다/거짓말을 하다|사실과 다른 말|Please don't lie to me.|나한테 거짓말하지 말아 줘요.
+lie|2|일상|명사|거짓말|사실과 다른 말|That was a lie.|그건 거짓말이었어요.
+run|1|일상/건강/취미|동사|달리다/뛰다|아침 운동|I run in the park before breakfast.|아침을 먹기 전에 공원에서 달려요.
+run|3|직장|동사|운영하다/경영하다|가게 관리|They run a small bakery.|그들은 작은 빵집을 운영해요.
+run|3|기술|동사|실행하다/구동하다|컴퓨터 프로그램|Can this computer run the program?|이 컴퓨터로 그 프로그램을 실행할 수 있을까요?
+light|1|일상|명사|빛/불빛/조명|어두운 방|Light came through the window.|창문으로 빛이 들어왔어요.
+light|2|여행/일상|형용사|가벼운|가방 무게|My backpack is light today.|오늘은 배낭이 가벼워요.
+light|3|일상|동사|불을 붙이다/켜다|생일 케이크|Let's light the candles.|초에 불을 붙여요.
+can|0|일상|조동사|할 수 있다/할 줄 알다|능력|I can swim.|저는 수영할 줄 알아요.
+can|2|음식|명사|캔/통조림/깡통|음료 포장|He opened a can of soda.|그가 탄산음료 캔을 땄어요.
+letter|1|일상|명사|편지/서신|우체국에서|I sent my aunt a letter.|이모에게 편지를 보냈어요.
+letter|1|학교|명사|글자/문자/알파벳 글자|영어 알파벳|What is the first letter of your name?|이름의 첫 글자가 뭐예요?
+date|1|일상/직장|명사|날짜/일자|달력에서|What's the date today?|오늘이 며칠이죠?
+date|2|감정/일상|명사|데이트/만남|연인 사이|We went on a date last night.|우리는 어젯밤에 데이트했어요.
+date|3|음식|명사|대추야자/대추야자 열매|말린 과일|I put a date in my smoothie.|스무디에 대추야자 열매 하나를 넣었어요.
+right|1|일상/학교|형용사|올바른/옳은/맞는/정확한|답을 확인할 때|Is this the right answer?|이게 맞는 답인가요?
+right|1|여행/일상|형용사|오른쪽의/오른쪽|길 안내|Stay on the right side of the path.|길 오른쪽으로 다니세요.
+right|3|사회|명사|권리|법과 시민|Everyone has the right to speak.|누구에게나 발언할 권리가 있어요.
+cold|0|일상/자연|형용사|차가운/추운/찬|기온과 온도|It's cold outside.|밖이 추워요.
+cold|1|건강|명사|감기|콧물과 기침|I caught a cold last week.|지난주에 감기에 걸렸어요.
+record|2|취미/기술|동사|녹음하다/녹화하다|오디오와 영상|Can I record this song?|이 노래를 녹음해도 될까요?|ɹɪˈkɔɹd
+record|3|직장/학교|동사|기록하다/기재하다|결과를 적을 때|Please record your results here.|여기에 결과를 기록해 주세요.|ɹɪˈkɔɹd
+record|2|학교/취미|명사|기록/최고 기록|경기 결과|She set a new record.|그녀가 새 기록을 세웠어요.|ˈɹɛkɚd
+subject|1|학교|명사|과목/교과목|학교 시간표|Math is my favorite subject.|수학은 제가 가장 좋아하는 과목이에요.
+subject|2|일상/직장|명사|주제/화제|대화 내용|Can we change the subject?|우리 화제를 바꿀까요?
+subject|3|학교|명사|주어|문장 구조|What is the subject of this sentence?|이 문장의 주어는 무엇인가요?
+present|1|일상|명사|선물|생일 파티|I got a present from my sister.|여동생에게 선물을 받았어요.|ˈpɹɛzənt
+present|2|학교|형용사|참석한/출석한/있는|출석 확인|Everyone was present today.|오늘은 모두 출석했어요.|ˈpɹɛzənt
+present|3|사회|형용사|현재의/현행의|지금 상황|The present system works well.|현재 체계는 잘 작동해요.|ˈpɹɛzənt
+present|3|학교/직장|동사|발표하다/제시하다|회의 중|I'll present our findings tomorrow.|내일 저희의 조사 결과를 발표할게요.|pɹɪˈzɛnt
+resume|2|직장|명사|이력서|입사 지원|I sent my resume yesterday.|어제 이력서를 보냈어요.|ˈɹɛzəˌmeɪ
+resume|4|직장/학교|동사|재개하다/다시 시작하다|휴식이 끝난 뒤|We'll resume the meeting after lunch.|점심 식사 후에 회의를 재개할게요.|ɹɪˈzum
+lead|2|여행/직장|동사|이끌다/안내하다/인도하다|길을 안내할 때|Can you lead the way?|앞장서서 안내해 주실 수 있나요?|lid
+lead|4|기술/자연|명사|납|무거운 금속|Lead is a heavy metal.|납은 무거운 금속이에요.|lɛd
+tear|2|건강/감정|명사|눈물|눈가에서|A tear rolled down her cheek.|눈물 한 방울이 그녀의 볼을 타고 흘렀어요.|tɪɹ
+tear|3|일상|동사|찢다/찢어지다|종이를 다룰 때|Don't tear the paper.|종이를 찢지 마세요.|tɛɹ
+live|1|일상|동사|살다/거주하다|사는 곳|I live near the station.|저는 역 근처에 살아요.|lɪv
+live|3|취미/기술|형용사|실시간의/생방송의/라이브의|온라인 중계|We're watching a live broadcast.|생방송을 보고 있어요.|laɪv
+close|1|일상|동사|닫다/닫히다|창문을 열었다가|Please close the window.|창문을 닫아 주세요.|kloʊz
+close|2|여행|형용사|가까운/근처의|거리|The hotel is close to the beach.|호텔이 해변에서 가까워요.|kloʊs
+close|2|감정|형용사|친한/가까운/친밀한|친구 사이|We're close friends.|우린 친한 친구예요.|kloʊs
+use|1|일상/기술|동사|사용하다/쓰다/이용하다|도구를 쓸 때|Can I use your pen?|펜을 써도 될까요?|juz
+use|2|학교/기술|명사|사용/용도/이용|도구의 쓰임|This tool has more than one use.|이 도구에는 여러 가지 용도가 있어요.|jus
+interest|2|취미/감정|명사|관심/흥미|좋아하는 활동|I have an interest in photography.|저는 사진에 관심이 있어요.
+interest|3|직장/쇼핑|명사|이자|대출과 저축|How much interest do you pay each month?|한 달에 이자를 얼마나 내세요?

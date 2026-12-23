@@ -1,0 +1,55 @@
+@0 여행 명사
+car 자동차/차;bus 버스;train 기차/열차;boat 배/보트;plane 비행기;bike 자전거;road 도로/길;map 지도;hotel 호텔
+@1 여행 명사
+travel 여행;trip 여행/출장;vacation 휴가/방학;airport 공항;station 역/정거장;taxi 택시;subway 지하철;bicycle 자전거;truck 트럭;ship 선박/배;flight 항공편/비행;driver 운전사/운전자;pilot 조종사;passenger 승객;seat 좌석/자리;beach 해변;pool 수영장;island 섬;bridge 다리/교량;port 항구;farm 농장;village 마을;museum 박물관;zoo 동물원;bank 은행/강둑;passport 여권;suitcase 여행 가방;center 중심/센터;traffic 교통/차량 통행;sign 표지판/기호;path 길/오솔길;north 북쪽;south 남쪽;east 동쪽;west 서쪽;guide 안내원/가이드;tour 관광/여행;vacancy 빈방/빈자리
+@1 여행 동사
+drive 운전하다;ride 타다;fly 날다/비행기로 가다;arrive 도착하다;cross 건너다;climb 오르다;visit 방문하다
+@2 여행 명사
+journey 여행/여정;traveler 여행자;tourist 관광객;sightseeing 관광;location 위치/장소;capital 수도/자본;direction 방향/지시;distance 거리;kilometer 킬로미터;mile 마일;meter 미터/측정기;route 노선/경로;railway 철도;platform 승강장/플랫폼;track 선로/자취;ferry 페리/연락선;motorcycle 오토바이;van 승합차;helicopter 헬리콥터;airplane 비행기;vehicle 차량/탈것;engine 엔진;wheel 바퀴;tire 타이어;gas 휘발유/가스;fuel 연료;speed 속도;highway 고속도로;lane 차선/골목;parking 주차;crosswalk 횡단보도;sidewalk 인도/보도;tunnel 터널;signal 신호;accident 사고
+arrival 도착;departure 출발;delay 지연/연기;information 정보;reception 안내 데스크/접수;hostel 호스텔/저렴한 숙소;tent 텐트;camp 캠프/야영지;schedule 일정/시간표;lift 승강기/태워 주기;elevator 엘리베이터/승강기;stairs 계단;escalator 에스컬레이터;downtown 도심/시내;block 구획/블록;church 교회;temple 사원/절;castle 성/성곽;palace 궁전;tower 탑/타워;art 미술/예술;gallery 미술관/화랑;festival 축제;theater 극장;monument 기념물;checklist 점검표;view 전망/견해;experience 경험;culture 문화;language 언어;foreigner 외국인;nationality 국적;visa 비자/입국 사증;baggage 수하물/짐;customs 세관;fare 교통 요금
+@2 여행 동사
+land 착륙하다;enter 들어가다;reach 도착하다;board 탑승하다;depart 출발하다;miss 놓치다;explore 탐험하다/둘러보다;discover 발견하다;sail 항해하다;search 찾다/검색하다;park 주차하다;unpack 짐을 풀다;direct 안내하다/지시하다;lead 이끌다/안내하다;rest 쉬다/휴식하다
+@2 여행 형용사
+foreign 외국의;international 국제적인;public 공공의/대중의;private 사적인/개인의;central 중심의/중앙의;nearby 가까운/근처의;round 둥근;straight 똑바른/곧은;broad 폭넓은/넓은;narrow 좁은;lost 길을 잃은/잃어버린;daily 매일의/일상적인
+@3 여행 명사
+destination 목적지;accommodation 숙소/숙박;transportation 교통수단/운송;terminal 터미널/종점;airline 항공사;security 보안/안전;officer 공무원/경관;crew 승무원/선원;runway 활주로;cabin 객실/오두막;landing 착륙;takeoff 이륙;stopover 도중 체류;transfer 환승/이동;connection 연결/연결편;seatbelt 안전벨트;reservation 예약;boarding 탑승;shuttle 셔틀/정기 왕복 차량;tram 전차;intersection 교차로;suburb 교외;district 구역/지역;border 국경/경계;harbor 항구;coast 해안;continent 대륙;region 지역/지방;valley 계곡;cliff 절벽;desert 사막;landmark 명소/랜드마크;scenery 경치/풍경;souvenir 기념품;postcard 엽서;resort 휴양지;spa 온천/스파;adventure 모험;cruise 유람선 여행/크루즈;insurance 보험;license 면허/허가증;rental 임대/대여;host 주인/진행자;acquaintance 아는 사람/지인;tradition 전통;custom 관습/풍습;equipment 장비/설비;headquarters 본부;fountain 분수;cathedral 대성당;statue 조각상
+@3 여행 동사
+reserve 예약하다;confirm 확인하다/확정하다;arrange 준비하다/정리하다;locate 위치를 찾다;transport 운송하다;approach 접근하다/다가가다;commute 통근하다;survive 살아남다;escape 탈출하다;disappear 사라지다;report 보고하다/신고하다;request 요청하다;extend 연장하다/확장하다;book 예약하다;charge 청구하다;wander 돌아다니다/헤매다
+@3 여행 형용사
+domestic 국내의/가정의;traditional 전통적인;historical 역사와 관련된/역사적인;ancient 고대의;suitable 적합한;comfortable 편안한;unusual 특이한;familiar 익숙한;distant 먼/멀리 떨어진;actual 실제의;unexpected 예상 밖의;uncomfortable 불편한
+@4 여행 명사
+itinerary 여행 일정/여정;layover 경유 대기 시간/경유;transit 환승/통과;immigration 출입국 심사/이민;excursion 짧은 여행/소풍;expedition 탐험/원정;voyage 항해/긴 여행;navigation 항해/길 찾기;accommodation 숙박;landscape 풍경/경관;toll 통행료;pedestrian 보행자;commuter 통근자;congestion 혼잡;collision 충돌;detour 우회로;shortcut 지름길/바로 가기;curb 연석;runway 활주로;checkpoint 검문소;compartment 칸/객실;carrier 운송 업체/통신사;upgrade 등급 향상;destination 목적지;complaint 불만;facility 시설;amenity 편의 시설;departure 출발;voucher 이용권/상품권;hospitality 환대;receptionist 접수 담당자;delay 지연
+@4 여행 동사
+navigate 길을 찾다/항해하다;accompany 동행하다/동반하다;proceed 계속 나아가다/진행하다;approach 접근하다;encounter 마주치다/접하다;overlook 내려다보다/간과하다;settle 정착하다/해결하다;adjust 적응하다/조절하다;postpone 미루다/연기하다;reschedule 일정을 변경하다;declare 신고하다/선언하다;prohibit 금지하다
+@4 여행 형용사
+scenic 경치가 좋은;rural 시골의;urban 도시의;remote 외딴/원격의;accessible 접근 가능한
+@5 여행 명사
+turbulence 난기류/혼란;altitude 고도;latitude 위도;longitude 경도;expatriate 국외 거주자;embassy 대사관;consulate 영사관;archipelago 군도;peninsula 반도;infrastructure 기반 시설;archaeology 고고학
+@5 여행 동사
+embark 승선하다/착수하다;disembark 하선하다/내리다;deviate 벗어나다;relocate 이전하다/이주하다;reimburse 비용을 상환하다
+@0 취미 명사
+song 노래;dance 춤;game 게임/경기;movie 영화;dog 개/강아지;cat 고양이;bird 새;pet 반려동물/애완동물
+@0 취미 동사
+sing 노래하다;swim 수영하다;draw 그리다;paint 그림을 그리다/칠하다;jump 뛰어오르다/점프하다
+@1 취미 명사
+sport 스포츠/운동;soccer 축구;football 미식축구/축구;baseball 야구;basketball 농구/농구공;tennis 테니스;volleyball 배구;golf 골프;race 경주/인종;team 팀;player 선수/연주자;fan 팬;hobby 취미;fun 재미;film 영화/필름;video 영상/비디오;story 이야기;sound 소리;concert 공연/콘서트;band 밴드/악단;guitar 기타;piano 피아노;violin 바이올린;drum 북/드럼;club 동아리/클럽;comic 만화;cartoon 만화/만화 영화;painting 그림/회화;drawing 그림/소묘;artist 예술가/화가;singer 가수;actor 배우;actress 여배우;writer 작가;runner 달리기 선수;reader 독자;pool 수영장;bead 구슬;kite 연;doll 인형;puzzle 퍼즐/수수께끼
+@1 취미 동사
+win 이기다/우승하다;enjoy 즐기다;kick 차다;watch 보다;exercise 운동하다
+@2 취미 명사
+match 경기;score 점수/득점;goal 목표/골;point 점/점수;winner 우승자/승자;loser 패자;coach 코치/감독;member 회원/구성원;competition 대회/경쟁;field 운동장/분야;court 코트/법원;gym 체육관/헬스장;stadium 경기장;training 훈련;athlete 운동선수;fishing 낚시;hiking 하이킹/도보 여행;camping 캠핑/야영;skating 스케이트 타기;ski 스키;snowboard 스노보드;yoga 요가;swimmer 수영하는 사람/수영 선수;cycling 자전거 타기;chess 체스
+newspaper 신문;magazine 잡지;novel 소설;poem 시;poet 시인;diary 일기/일기장;author 저자/작가;title 제목/직함;character 등장인물/성격;hero 영웅/남자 주인공;scene 장면/현장;stage 무대/단계;performance 공연/성과;audience 관객/청중;show 공연;series 시리즈/연속;role 역할;program 프로그램/계획;episode 회차/에피소드;drama 드라마/연극;comedy 코미디;act 연기/행동;star 별/인기인;talent 재능;musician 음악가;instrument 악기/기구;voice 목소리;pop 대중음악;rock 바위/록 음악;jazz 재즈;album 앨범;collection 수집품/모음;photograph 사진;photographer 사진가;poster 포스터;model 모형;painter 화가;craft 공예/기술;brush 붓;paper 종이
+@2 취미 동사
+compete 경쟁하다/겨루다;beat 이기다/두드리다;skate 스케이트를 타다;cycle 자전거를 타다;hike 도보 여행을 하다/등산하다;relax 긴장을 풀다/쉬다;spend 쓰다;perform 공연하다/수행하다;record 녹음하다/기록하다;create 창조하다/만들다;print 인쇄하다;copy 복사하다/베끼다;imagine 상상하다;express 표현하다;share 나누다
+@2 취미 형용사
+interesting 흥미로운;boring 지루한;exciting 신나는/흥미진진한;funny 웃긴/재미있는;creative 창의적인;fantastic 환상적인/멋진;musical 음악의;active 활동적인;indoor 실내의;outdoor 야외의;popular 인기 있는
+@3 취미 명사
+membership 회원 자격/회원권;champion 챔피언/우승자;championship 선수권 대회;tournament 토너먼트/대회;league 연맹/리그;referee 심판;opponent 상대/반대자;supporter 지지자/응원하는 사람;contest 대회/경연;prize 상/상품;award 상/상금;medal 메달;victory 승리;defeat 패배;strength 힘/강점;skill 기술/기량;ability 능력;background 배경;practice 연습;strategy 전략;challenge 도전;injury 부상;balance 균형/잔액;ballet 발레;routine 일과/정해진 순서;fitness 체력/건강;marathon 마라톤;surfing 서핑;trail 오솔길/흔적;helmet 헬멧/안전모
+director 감독/이사;producer 제작자/생산자;animation 애니메이션;plot 줄거리/음모;setting 배경/환경;documentary 다큐멘터리;entertainment 오락/연예;studio 작업실/스튜디오;script 대본/문자;fiction 소설/허구;fantasy 공상/판타지;adventure 모험;mystery 수수께끼/미스터리;poetry 시/시문학;literature 문학;chapter 장/챕터;theme 주제/테마;ending 결말;sequel 속편;style 양식;image 이미지/사진;portrait 초상화;exhibition 전시회;sculpture 조각품/조각;sketch 스케치/밑그림;decoration 장식;inspiration 영감;rhythm 리듬;melody 선율/멜로디;opera 오페라;orchestra 오케스트라;choir 합창단;gathering 모임;leisure 여가;event 행사/사건
+@3 취미 동사
+entertain 즐겁게 하다;attract 끌어들이다/시선을 끌다;admire 감탄하다/존경하다;decorate 장식하다;prefer 선호하다;publish 출판하다/발표하다;edit 편집하다;illustrate 설명하다/삽화를 그리다;train 훈련하다;stretch 늘리다/스트레칭하다;score 득점하다;participate 참가하다;practice 연습하다;cheer 응원하다/환호하다
+@4 취미 명사
+amateur 아마추어/비전문가;professional 전문가;enthusiasm 열정;endurance 지구력;stamina 체력/지구력;opportunity 기회;ceremony 의식/행사;rehearsal 리허설/예행연습;composer 작곡가;conductor 지휘자/차장;chorus 합창/후렴;harmony 조화/화음;lyric 노랫말/가사;genre 장르;critic 평론가/비평가;celebrity 유명인;masterpiece 걸작;portrait 초상화;design 디자인;edition 판/버전;biography 전기;autobiography 자서전;narrator 서술자/해설자;cast 출연진;subtitle 자막/부제;costume 의상;venue 개최 장소/공연장;audition 오디션;creativity 창의력;talent 재능
+@4 취미 동사
+compose 작곡하다/구성하다;rehearse 연습하다/리허설하다;demonstrate 보여 주다/시연하다;inspire 영감을 주다;portray 묘사하다/연기하다;depict 그리다/묘사하다;appreciate 감사하다/감상하다;illustrate 설명하다;capture 포착하다/붙잡다;imitate 모방하다;exhibit 전시하다
+@4 취미 형용사
+artistic 예술적인;classical 고전적인/클래식의;dramatic 극적인;remarkable 주목할 만한;competitive 경쟁적인;athletic 운동을 잘하는/운동의;memorable 기억에 남는;entertaining 재미있는;imaginative 상상력이 풍부한;impressive 인상적인;incredible 믿기 힘든/놀라운

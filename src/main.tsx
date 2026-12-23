@@ -1,21 +1,30 @@
 import { createRoot } from 'react-dom/client'
-import { useState, useEffect, type ReactNode } from 'react'
+import { useState, useEffect, lazy, Suspense,type ReactNode } from 'react'
 import { House,BookOpen, RotateCcw,Bookmark,ChartNoAxesColumn, Settings, CalendarDays, UserRound, Download, ChevronRight, WifiOff, SlidersHorizontal, GraduationCap, CirclePlay } from 'lucide-react'
 import '@fontsource-variable/plus-jakarta-sans/wght.css'
 import 'pretendard/dist/web/variable/pretendardvariable.css'
 import './styles/base.css'
 import './styles/home.css'
 import { type Route, Provider,useApp } from './app'
-import { guest, readProfile,downloadFile } from './storage/db'
+import { readProfile,downloadFile } from './storage/db'
+import { currentUser } from './storage/cloud'
+import {loadLexicon} from './content/bank'
+import { MergeNotice } from './ui/Cloud'
 import { initialProfile, fullDate } from './domain/model'
 import { Home } from './ui/Home'
 import { Dialog,LinkRow } from './ui/primitives'
-import { Learn } from './ui/Learn'
-import { Study, Results } from './ui/Study'
-import { Review, Words, Detail, Cards } from './ui/Library'
-import { Stats } from './ui/Stats'
 import { SettingsPage, Reminders } from './ui/Settings'
 import './styles/pages.css'
+import './styles/library.css'
+
+const Learn=lazy(()=>import('./ui/Learn').then(m=>({default:m.Learn})))
+const Study=lazy(()=>import('./ui/Study').then(m=>({default:m.Study})))
+const Results=lazy(()=>import('./ui/Study').then(m=>({default:m.Results})))
+const Review=lazy(()=>import('./ui/Review').then(m=>({default:m.Review})))
+const Words=lazy(()=>import('./ui/Library').then(m=>({default:m.Words})))
+const Detail=lazy(()=>import('./ui/Library').then(m=>({default:m.Detail})))
+const Cards=lazy(()=>import('./ui/Cards').then(m=>({default:m.Cards})))
+const Stats=lazy(()=>import('./ui/Stats').then(m=>({default:m.Stats})))
 
 const pages = [
  {route:'home',name:'홈',icon:House},{route:'learn',name:'학습',icon:BookOpen},
@@ -27,7 +36,7 @@ function Brand(){
  return <a className="brand" href="#home"><img src="./mark.svg" alt="" width={36} height={36}/>Dayling</a>
 }
 function Shell({children}:{children:ReactNode}){
- const {route,profile,go,setOverlay,time,online}=useApp()
+ const {route,profile,go,setOverlay,time,online,cloud,temporary}=useApp()
  const standalone=window.matchMedia('(display-mode: standalone)').matches
  return <div className="shell">
   <aside className="rail">
@@ -37,7 +46,7 @@ function Shell({children}:{children:ReactNode}){
     </a>)}</nav>
     <div className="rail-bottom">
       {!standalone&&<button className="install" onClick={()=>setOverlay({type:'install'})}><Download size={18}/>앱 설치하기</button>}
-      <button className="profile" onClick={()=>go('settings','account')}><span className="avatar"><UserRound size={21}/></span><span><strong>{profile.prefs.name||'게스트'}</strong><small>이 기기에 저장 중</small></span><ChevronRight size={16}/></button>
+      <button className="profile" onClick={()=>go('settings','account')}><span className="avatar"><UserRound size={21}/></span><span><strong>{profile.prefs.name||cloud.user.email||'게스트'}</strong><small>{temporary?'임시 학습':cloud.account?cloud.pending||cloud.error?'동기화 대기':'계정 연결됨':'이 기기에 저장 중'}</small></span><ChevronRight size={16}/></button>
     </div>
   </aside>
   <main className={'main page-'+route.page}>
@@ -95,15 +104,22 @@ function App(){
  const content=pagesMap[route.page]
  return <>
  {saveError&&<div className="warning" role="alert">저장하지 못했어요. 저장 공간을 확인해 주세요. <button onClick={()=>downloadFile(JSON.stringify(profile),'dayling.json')}>기록 백업</button></div>}
+ <Suspense fallback={<div className="center" role="status">학습 자료를 준비하고 있어요.</div>}>
  {['study','result','cards','player'].includes(route.page)?content:<Shell>{content}</Shell>}
+ </Suspense>
  <Reminders/>
- {overlay&&<Overlay key={overlay.type}/>}
+ <MergeNotice/>
+ <Suspense fallback={null}>{overlay&&<Overlay key={overlay.type}/>}</Suspense>
  {message&&<div className="toast" role="status">{message}</div>}
  </>
 }
 const root=createRoot(document.getElementById('root')!)
-readProfile(guest).then(initial=>root.render(<Provider initial={initial}><App/></Provider>)).catch(()=>{
- root.render(<section className="center paper stack"><h2>기기 저장소를 열 수 없어요</h2><p>브라우저의 저장소 설정을 확인하거나 일반 창으로 다시 열어 주세요.</p><button className="primary" onClick={()=>location.reload()}>다시 시도</button><button className="secondary" onClick={()=>root.render(<Provider initial={initialProfile()}><App/></Provider>)}>임시로 학습하기</button></section>)
+const wordBank=fetch('./data/words.tsv').then(r=>{
+ if(!r.ok)throw new Error('확장 단어장 미설치')
+ return r.text()
+}).then(loadLexicon).catch(()=>console.warn('기본 자료로 학습을 시작합니다.'))
+Promise.all([currentUser(),wordBank]).then(async ([user])=>({user,initial:await readProfile(user.id)})).then(({initial,user})=>root.render(<Provider initial={initial} user={user}><App/></Provider>)).catch(()=>{
+ root.render(<section className="center paper stack"><h2>기기 저장소를 열 수 없어요</h2><p>브라우저의 저장소 설정을 확인하거나 일반 창으로 다시 열어 주세요. 임시 학습은 새로고침하면 기록이 사라져요.</p><button className="primary" onClick={()=>location.reload()}>다시 시도</button><button className="secondary" onClick={()=>root.render(<Provider temporary initial={initialProfile()}><App/></Provider>)}>임시로 학습하기</button></section>)
 })
 if(import.meta.env.PROD&&'serviceWorker' in navigator){
  window.addEventListener('load',()=>{void navigator.serviceWorker.register('./sw.js').catch(()=>console.warn('오프라인 학습 준비 실패'))})

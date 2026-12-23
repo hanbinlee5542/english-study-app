@@ -8,9 +8,6 @@ import { grammar } from '../content/grammar'
 import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
 import { Explanation } from './Feedback'
 import { ImportDialog,ExportDialog } from './Import'
-import '../styles/library.css'
-export {Review} from './Review'
-export {Cards} from './Cards'
 
 function Grammar({query}:{query:string}){
  const list=grammar.filter(row=>row.join(' ').toLowerCase().includes(query.toLowerCase().trim()))
@@ -40,7 +37,7 @@ export function Words(){
  const state=(id:string)=>p.meta[id]?.manual??progress.states.get(id)??0
  const list=source.filter(i=>{
   const m=p.meta[i.id]
-  const search=[i.ko,i.en,i.topic,i.example,m?.memo,...(m?.tags??[])].join(' ').toLowerCase()
+  const search=[i.ko,i.en,i.topic,i.example,...(i.meanings??[]),...(i.senses??[]).flatMap(s=>[s.ko,...s.meanings,...s.topics,s.example]),m?.memo,...(m?.tags??[])].join(' ').toLowerCase()
   return search.includes(query.toLowerCase().trim())&&
    (!folder||m?.folder===folder)&&(!tag||m?.tags.includes(tag))&&(!hide||state(i.id)<4)&&
    (tab!==1||i.level<3)&&(tab!==2||i.level>=3)&&(tab!==3||m?.favorite)

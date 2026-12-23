@@ -29,7 +29,10 @@ export function check(item:Item,q:Question,value:string,strict=false):Attempt['r
  const norm=(v:string)=>q.type==='meaning'?normalize(v).replaceAll(' ',''):normalize(v,exact)
  if(answers.some(a=>norm(a)===norm(value)))return 'correct'
  if(q.type==='describe') return 'self'
- if(q.type==='meaning') return 'self'
+ if(q.type==='meaning'){
+  if(item.senses?.some(s=>s.ko!==item.ko&&[s.ko,...s.meanings].some(v=>norm(v)===norm(value))))return 'wrong'
+  return 'self'
+ }
  if(isOpen(q.type)){
    const tokens=(v:string)=>normalize(v).match(/\b(?:no|not|never|cannot|nothing|nobody|none|\d+)\b/g)?.join(' ')??''
    if(tokens(value)!==tokens(item.en))return 'wrong'

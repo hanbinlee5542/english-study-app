@@ -1,0 +1,58 @@
+@0 음식 명사
+food 음식/식품;water 물;milk 우유;bread 빵;egg 달걀/계란;rice 밥/쌀;fish 물고기/생선;meat 고기;chicken 닭고기/닭;cheese 치즈;banana 바나나;orange 오렌지/주황색;grape 포도;juice 주스;tea 차/차 음료;soup 수프/국;fruit 과일;cookie 쿠키/과자;candy 사탕
+@0 음식 동사
+eat 먹다;drink 마시다;cut 자르다;cook 요리하다
+@1 음식 명사
+breakfast 아침 식사/아침밥;lunch 점심 식사/점심;dinner 저녁 식사/저녁밥;meal 식사/끼니;snack 간식;dish 요리/접시;menu 메뉴/메뉴판;restaurant 식당/레스토랑;cafe 카페/찻집;bakery 빵집;chef 요리사;waiter 남자 종업원/웨이터;waitress 여자 종업원/웨이트리스;bill 계산서/청구서/지폐;plate 접시;bowl 그릇/사발;knife 칼;fork 포크;spoon 숟가락/스푼;chopsticks 젓가락;salt 소금;sugar 설탕;pepper 후추/고추;oil 기름/식용유;butter 버터;honey 꿀;jam 잼;cream 크림;chocolate 초콜릿;yogurt 요구르트/요거트
+vegetable 채소/야채;tomato 토마토;potato 감자;carrot 당근;onion 양파;mushroom 버섯;corn 옥수수;salad 샐러드;beef 소고기/쇠고기;pork 돼지고기;sandwich 샌드위치;pizza 피자;pasta 파스타;noodle 국수/면;hamburger 햄버거;toast 토스트/건배;cereal 시리얼/곡물;pie 파이;pancake 팬케이크;strawberry 딸기;lemon 레몬;peach 복숭아;pear 배/배 과일;melon 멜론;watermelon 수박;ice 얼음;soda 탄산음료;beer 맥주;wine 와인/포도주
+@1 음식 형용사
+sweet 달콤한/단;sour 신/시큼한;fresh 신선한;delicious 맛있는;thirsty 목마른/목이 마른;salty 짠
+@2 음식 명사
+dessert 후식/디저트;recipe 조리법/레시피;ingredient 재료/식재료;flavor 맛/풍미;taste 맛/취향;smell 냄새;choice 선택/선택지;service 서비스/응대;reservation 예약;tip 팁/조언;counter 계산대/조리대;napkin 냅킨;tray 쟁반;straw 빨대/짚;pot 냄비;pan 프라이팬/팬;kettle 주전자;jar 병/단지;mug 머그잔;can 캔/통조림;lid 뚜껑;container 용기/그릇;packet 작은 봉지;slice 얇은 조각/한 조각;piece 조각/한 개;pair 한 쌍;dozen 열두 개/다스;liter 리터;gram 그램;pound 파운드
+garlic 마늘;ginger 생강;bean 콩;pea 완두콩;cabbage 양배추;lettuce 상추/양상추;cucumber 오이;spinach 시금치;broccoli 브로콜리;pumpkin 호박;chili 고추/칠리;pineapple 파인애플;cherry 체리/버찌;plum 자두;berry 베리/산딸기류;nut 견과/견과류;peanut 땅콩;almond 아몬드;olive 올리브;seed 씨앗/씨;grain 곡물/낟알;seafood 해산물;salmon 연어;tuna 참치;shrimp 새우;crab 게;turkey 칠면조;duck 오리;lamb 양고기/어린 양;sausage 소시지;ham 햄;bacon 베이컨;steak 스테이크;flour 밀가루;vinegar 식초;sauce 소스;mustard 겨자/머스터드;mayonnaise 마요네즈;spice 향신료;lemonade 레모네이드
+@2 음식 동사
+add 더하다/첨가하다;mix 섞다;boil 끓이다/삶다;fry 튀기다/볶다;bake 굽다/오븐에 굽다;grill 그릴에 굽다;pour 붓다/따르다;serve 제공하다/차려 주다;prepare 준비하다;chew 씹다;swallow 삼키다;smoke 훈제하다/담배를 피우다;heat 데우다/가열하다;feed 먹이를 주다/먹이다;pack 포장하다/짐을 싸다
+@2 음식 형용사
+spicy 매운;raw 날것의/익히지 않은;bitter 쓴/씁쓸한;healthy 건강한/건강에 좋은;extra 추가의;thin 얇은/마른;thick 두꺼운/진한;juicy 즙이 많은;popular 인기 있는;personal 개인적인
+@3 음식 명사
+appetizer 전채 요리;portion 한 사람 몫/일인분;buffet 뷔페;beverage 음료;broth 육수/국물;dairy 유제품;leftovers 남은 음식;tofu 두부;herb 허브/약초;dough 반죽;yeast 효모/이스트;crust 빵 껍질;crumb 부스러기;filling 속재료;dressing 드레싱;dip 찍어 먹는 소스;pastry 페이스트리;groceries 식료품;produce 농산물;protein 단백질;fiber 섬유질;vitamin 비타민;calorie 열량/칼로리;appetite 식욕;vegetarian 채식주의자;vegan 완전 채식주의자;blender 믹서기;microwave 전자레인지;spatula 뒤집개;beet 비트;parsley 파슬리;basil 바질;oat 귀리;barley 보리;wheat 밀;avocado 아보카도;raspberry 라즈베리;blueberry 블루베리;walnut 호두;cinnamon 계피;vanilla 바닐라;coconut 코코넛;biscuit 비스킷
+@3 음식 동사
+stir 휘젓다/젓다;peel 껍질을 벗기다;chop 잘게 썰다;season 양념하다/간을 하다;spread 펴 바르다/퍼뜨리다;roll 굴리다/말다;roast 굽다/볶다;melt 녹다/녹이다;freeze 얼다/얼리다;steam 찌다;weigh 무게를 재다/무게가 나가다;measure 측정하다/재다;combine 합치다/결합하다;avoid 피하다;squeeze 짜다/짜내다;split 나누다/쪼개다
+@3 음식 형용사
+crunchy 아삭아삭한/바삭한;crispy 바삭바삭한;smooth 매끄러운/부드러운;organic 유기농의;ripe 익은/잘 익은;frozen 냉동된/언;homemade 집에서 만든;tasty 맛있는;plain 담백한/평범한;artificial 인공적인;rotten 썩은
+@4 음식 명사
+cuisine 요리 방식/요리;texture 식감/질감;nutrition 영양;nutrient 영양소;aroma 향기;carbohydrate 탄수화물;allergen 알레르기 유발 물질;flavoring 향료;preservative 방부제;utensil 조리 도구;fermentation 발효;specialty 특선 요리/전문 분야;garnish 고명/장식;seasoning 조미료;condiment 양념/조미료;syrup 시럽;shellfish 조개류/갑각류;cauliflower 콜리플라워;zucchini 주키니 호박
+@4 음식 동사
+simmer 약한 불로 끓이다;marinate 양념에 재우다;sprinkle 뿌리다;rinse 헹구다;grate 강판에 갈다;whisk 거품기로 젓다;drain 물기를 빼다;consume 섭취하다/소비하다;digest 소화하다;defrost 해동하다
+@4 음식 형용사
+savory 감칠맛이 나는/짭짤한;tender 부드러운/다정한;bland 싱거운/자극이 없는;greasy 기름진;edible 먹을 수 있는;nutritious 영양가 있는;stale 신선하지 않은/오래된
+@5 음식 동사
+knead 반죽을 치대다;ferment 발효시키다/발효하다;drizzle 조금씩 뿌리다;gobble 게걸스럽게 먹다;devour 허겁지겁 먹다;savor 음미하다
+@5 음식 형용사
+perishable 상하기 쉬운;aromatic 향긋한;palatable 입맛에 맞는;succulent 즙이 많고 맛있는;rancid 산패한;delectable 아주 맛있는
+@1 쇼핑 명사
+price 가격;dollar 달러;cent 센트;cash 현금;coin 동전;wallet 지갑;supermarket 슈퍼마켓;mall 쇼핑몰;customer 고객/손님;sale 판매/할인 판매;suit 정장/한 벌;uniform 제복/교복;jeans 청바지;cap 챙이 있는 모자/모자;glove 장갑;scarf 목도리/스카프;belt 허리띠/벨트;button 단추/버튼;tie 넥타이;backpack 배낭/책가방
+@1 쇼핑 형용사
+cheap 싼/저렴한;expensive 비싼
+@1 쇼핑 동사
+sell 팔다/판매하다;cost 비용이 들다/값이 나가다
+@2 쇼핑 명사
+discount 할인;brand 상표/브랜드;product 제품/상품;cart 카트/수레;zipper 지퍼;sunglasses 선글라스;cotton 면/목화;leather 가죽;gold 금;silver 은;cashier 계산원;check 수표/확인;credit 신용/외상;deal 거래/합의;delivery 배달/배송;package 소포/꾸러미;quality 품질/자질;model 모델/모형;necklace 목걸이;earring 귀걸이;perfume 향수;fashion 패션/유행;style 스타일/방식;pattern 무늬/양식;design 디자인/설계;shopper 쇼핑객;label 라벨/표지;weight 무게/체중;amount 양/금액;item 물품/항목;department 부서/매장
+@2 쇼핑 동사
+exchange 교환하다/환전하다;fit 맞다/잘 맞다;compare 비교하다;wrap 포장하다/싸다;deliver 배달하다/전달하다;select 선택하다;rent 빌리다/임대하다
+@2 쇼핑 형용사
+tight 꽉 끼는/빡빡한;loose 헐렁한/느슨한;medium 중간의;lovely 사랑스러운
+@3 쇼핑 명사
+refund 환불;payment 지불/지급;purchase 구매/구입;budget 예산;charge 요금/청구;fee 수수료/요금;tax 세금;value 가치;advertisement 광고;advertising 광고 활동;display 진열/전시;material 재료/소재;silk 비단/실크;wool 양모;fabric 직물/천;tag 꼬리표/태그;barcode 바코드;coupon 할인권/쿠폰;stock 재고/주식;outlet 할인 매장/콘센트;aisle 통로;cashback 현금 환급;option 선택권/선택지;review 후기/검토;quantity 수량;trend 추세/유행;goods 상품/물품;chain 체인점/사슬;clerk 점원/사무원
+@3 쇼핑 동사
+afford 살 여유가 있다/감당하다;replace 교체하다/대체하다;reduce 줄이다/감소시키다;advertise 광고하다;promote 홍보하다/승진시키다;complain 불평하다/항의하다;match 어울리다/일치하다;reserve 예약하다/남겨 두다
+@3 쇼핑 형용사
+worth ~의 가치가 있는;reasonable 합리적인/적당한;fashionable 유행하는;original 원래의/독창적인;affordable 가격이 적당한/살 만한;stylish 세련된
+@4 쇼핑 명사
+warranty 보증/보증서;guarantee 보장/보증;merchant 상인;retailer 소매업자;consumer 소비자;transaction 거래;inventory 재고 목록/재고;promotion 판촉/승진;subscription 구독;installment 할부금;packaging 포장재/포장;logo 로고;luxury 사치/호화로움;currency 통화/화폐;demand 수요/요구;supply 공급;complaint 불만/항의;shortage 부족;defect 결함;bid 입찰/입찰가;auction 경매;bargain 싸게 산 물건/흥정;vendor 판매자/노점상
+@4 쇼핑 동사
+browse 둘러보다/훑어보다;overcharge 과다 청구하다;redeem 교환하다/사용하다;distribute 유통하다/분배하다;withdraw 인출하다/철회하다;cancel 취소하다
+@5 쇼핑 명사
+merchandise 판매 상품;reimbursement 비용 상환;clearance 정리 판매/승인;incentive 유인책/장려금;surplus 잉여/과잉;commodity 상품/원자재;appraisal 감정/평가
+@5 쇼핑 형용사
+defective 결함이 있는;counterfeit 위조된;complimentary 무료로 제공되는/칭찬하는;exclusive 독점적인/배타적인;overpriced 지나치게 비싼;refundable 환불 가능한;wholesale 도매의

@@ -1,4 +1,5 @@
-import type { Item, Meta } from '../domain/model'
+import type { Item, Meta, Sense } from '../domain/model'
+import {indexForms} from './forms'
 import words from './featured.txt?raw'
 import phrases from './sentences.txt?raw'
 import long from './long.txt?raw'
@@ -9,7 +10,7 @@ function parse(file:string){
 function itemId(en:string){
  return 'base-'+en.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
 }
-export const baseItems:Item[]=[
+const handpicked:Item[]=[
  ...parse(words).map(([level,grade,topic,en,ko,meanings,example,exampleKo,tip,ipa,pos,related,alt])=>({
   id:itemId(en),en,ko,level:+level,grade:+grade,topic,meanings:meanings?.split(',').filter(Boolean),example,exampleKo,tip,ipa,pos,related,alt:alt?.split(',')
  })),
@@ -22,11 +23,35 @@ export const baseItems:Item[]=[
    chunks:parts.split('~').map((v,i)=>[v.trim(),kParts.split('~')[i]] as [string,string])}
  })
 ]
+export const baseItems=[...handpicked]
+indexForms(baseItems)
+export function loadLexicon(text:string){
+ const data=parseTsv(text)
+ baseItems.splice(handpicked.length)
+ for(const entry of data)baseItems.push(entry)
+ indexForms(baseItems)
+}
+function parseTsv(text:string):Item[]{
+ return text.trim().split(/\r?\n/).filter(Boolean).map(line=>{
+  const [grade,topic,pos,en,gloss,ipa,data]=line.split('\t')
+  const [ko,...meanings]=gloss.split('/')
+  const topics=topic.split('/')
+  const item={id:itemId(en),grade:Number(grade),topic:topics[0],topics,pos,en,ko,meanings,ipa,level:1}
+  if(!data)return item
+  const rows:string[][]=JSON.parse(data)
+  const senses:Sense[]=rows.map(([g,t,p,k,context,example,exampleKo,pron])=>{
+   const [ko,...meanings]=k.split('/')
+   const topics=t.split('/')
+   return {grade:+g,topic:topics[0],topics,pos:p,ko,meanings,context,example,exampleKo,ipa:pron||ipa}
+  })
+  return {...item,...senses[0],senses}
+ })
+}
 export function withUserItems(meta:Record<string,Meta>){
  return [...baseItems,...Object.values(meta).flatMap(m=>m.custom&&!m.deleted?[m.custom]:[])]
 }
 export function todaysPhrase(now=new Date()){
- const entries=baseItems.filter(item=>item.level===3&&item.tip)
+ const entries=handpicked.filter(item=>item.level===3&&item.tip)
  const seed=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000
  return entries[seed%entries.length]
 }

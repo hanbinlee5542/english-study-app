@@ -5,6 +5,7 @@ import {dateKey, initialProfile,grades,type Profile} from '../domain/model'
 import {downloadFile,verify} from '../storage/db'
 import {say,voices} from '../voice'
 import {Dialog,LinkRow,Toggle} from './primitives'
+import {Connection} from './Cloud'
 import '../styles/settings.css'
 
 function Appearance(){
@@ -65,19 +66,21 @@ function Sound(){
  </section>
 }
 function Account(){
- const {profile:{prefs},changePrefs}=useApp()
+ const {profile:{prefs},changePrefs,cloud}=useApp()
  const [name,setName]=useState(prefs.name)
+ useEffect(()=>setName(prefs.name),[prefs.name])
  return <section id="account" className="paper pad stack">
   <h2><UserRound/>내 정보</h2>
   <form className="stack tight" onSubmit={e=>{e.preventDefault();changePrefs({name:name.trim()})}}>
    <label>표시 이름<input value={name} maxLength={24} placeholder="게스트" onChange={e=>setName(e.target.value)}/></label>
    {prefs.name!==name.trim()&&<button className="secondary">이름 저장</button>}
   </form>
-  <p className="sub">게스트로 사용 중이에요. 이 브라우저의 사이트 데이터를 지우면 학습 기록도 사라져요. 기기를 바꾸기 전에 백업해 주세요.</p>
+  {!cloud.account&&<p className="sub">게스트 기록은 이 브라우저의 사이트 데이터를 지우면 사라져요.</p>}
+  <Connection/>
  </section>
 }
 function DataSettings(){
- const {profile,update,notify,setOverlay,go}=useApp()
+ const {profile,update,notify,setOverlay,go,cloud}=useApp()
  const [pending,setPending]=useState<Profile|null>(null)
  const [reset,setReset]=useState(false)
  const [error,setError]=useState('')
@@ -101,10 +104,17 @@ function DataSettings(){
    <h2><Database/>기기와 데이터</h2>
    <LinkRow icon={<Download size={20}/>} heading="전체 기록 백업" note="개인 메모와 학습 진도를 포함한 JSON 파일" onClick={backup}/>
    <input type="file" aria-label="백업 파일" ref={file} accept=".json" hidden onChange={e=>{const selected=e.target.files?.[0];if(selected)void load(selected);e.target.value=''}}/>
-   <LinkRow icon={<Upload size={20}/>} heading="백업 불러오기" onClick={()=>file.current?.click()}/>
+   {!cloud.account&&<LinkRow icon={<Upload size={20}/>} heading="백업 불러오기" onClick={()=>file.current?.click()}/>}
    {error&&<p role="alert" className="danger">{error}</p>}
    <LinkRow icon={<Download size={20}/>} heading="앱 설치 안내" onClick={()=>setOverlay({type:'install'})}/>
-   <LinkRow icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>setReset(true)}/>
+   {!cloud.account&&<LinkRow icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>setReset(true)}/>}
+   {cloud.account&&<p className="sub">게스트 백업 복원과 기기 초기화는 로그아웃한 뒤 할 수 있어요.</p>}
+   <details className="notices"><summary>학습 자료와 오픈소스 안내</summary>
+    <p>어휘 수준은 학습용 추정치예요. 확장 어휘의 미국식 발음은 CMUdict 자료에서 간략하게 변환해 발음과 강세가 문맥에 따라 달라질 수 있어요.</p>
+    <a href="./licenses/cmudict.txt" target="_blank" rel="noreferrer">CMUdict 이용 조건</a>
+    <a href="./licenses/pretendard.txt" target="_blank" rel="noreferrer">Pretendard 이용 조건</a>
+    <a href="./licenses/packages.txt" target="_blank" rel="noreferrer">오픈소스 및 글꼴 라이선스</a>
+   </details>
    {(pending||reset)&&<Dialog title={reset?'기기 기록을 지울까요?':'백업을 복원할까요?'} close={()=>{setPending(null);setReset(false)}}>
     <div className="stack">
      {pending&&<strong>풀이 기록 {Object.keys(pending.attempts).length}개 · 저장한 표현 {Object.values(pending.meta).filter(m=>m.saved).length}개</strong>}

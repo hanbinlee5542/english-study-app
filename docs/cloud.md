@@ -1,0 +1,30 @@
+# 선택적 계정 동기화
+
+게스트 학습에는 서버 설정이 필요 없다. 연결 시에도 주 저장소는 브라우저의 IndexedDB다. 로그인할 때 게스트 자료를 계정으로 복사할지 선택하고, 로그아웃하면 게스트 저장소로 돌아온다. 참여하지 않은 기기의 브라우저 기록을 자동으로 불러오지는 않는다.
+
+## 새 Supabase 프로젝트에 연결하기
+
+1. [조직별 요금제와 무료 프로젝트 수](https://supabase.com/docs/guides/platform/billing-on-supabase)를 확인한다. 이 앱은 초기 비용과 월 비용이 모두 0원인 구성을 전제로 한다. 한도를 넘으면 동기화만 보류한다.
+2. 빈 프로젝트에서 [초기 마이그레이션](../supabase/migrations/20261223133039_dayling_account_sync.sql)을 한 번 적용한다. 이미 같은 버전이 적용된 프로젝트는 건너뛴다. `dayling_private`는 데이터 API에 노출되는 스키마 목록에 추가하지 않는다.
+3. 프로젝트 루트의 `.env.example`을 `.env.local`로 복사한다. `VITE_SUPABASE_URL`에 프로젝트 URL, `VITE_SUPABASE_PUBLISHABLE_KEY`에 `sb_publishable_`로 시작하는 키를 적는다. 웹 빌드에는 입력한 값이 포함된다. 서버 비밀 키, 인증 토큰, DB 암호는 넣지 않는다. [Supabase API 키 구분](https://supabase.com/docs/guides/api/api-keys)
+4. 변경 후 개발 서버를 다시 시작한다. 정적 배포라면 새로 빌드한다. `pnpm run test:connection`으로 인증 서비스 응답과 게스트 동기화 거절을 확인한다. 이 검사는 테스트 메일을 보내거나 사용자를 만들지 않는다.
+
+## 이메일 로그인
+
+- 개발 주소는 `http://localhost:3000/`이다. 앱을 배포하면 Authentication의 URL Configuration에서 Site URL과 허용할 반환 URL에 앱의 정확한 HTTPS 주소를 등록한다. 하위 경로까지 포함한다. [Supabase 반환 URL](https://supabase.com/docs/guides/auth/redirect-urls)
+- 기본 메일의 링크는 요청했던 브라우저에서 연다. 이 브라우저만 가진 검증값으로 인증 코드를 교환하고 주소 표시줄에서 코드를 제거한다. 다른 기기로 링크를 옮겨도 인증되지 않는다. [PKCE 흐름](https://supabase.com/docs/guides/auth/sessions/pkce-flow)
+- 숫자 코드를 원하면 Authentication의 메일 양식에서 **Confirm sign up**과 **Magic link or OTP** 두 본문에 `{{ .Token }}`을 넣는다. 앱이 코드 입력도 받는다. [Supabase 비밀번호 없는 이메일 로그인](https://supabase.com/docs/guides/auth/auth-email-passwordless)
+- [기본 발송 서비스](https://supabase.com/docs/guides/auth/auth-smtp)는 조직 팀원 주소만 허용하고 발송 횟수도 제한한다. 지인에게 로그인 기능을 제공하려면 별도 발송 수단을 설정하고 무료 한도를 확인한다. 로그인 목적으로 지인에게 프로젝트 관리 권한을 부여하지 않는다. 게스트와 파일 공유는 이메일이 없어도 쓸 수 있다.
+
+## 데이터 처리
+
+- `dayling_private.dayling_documents`에 사용자별 설정, 시도, 진행 중 세트, 단어장 항목, 활동 시간을 나눠 저장한다. 두 테이블은 [행 수준 보안](https://supabase.com/docs/guides/database/postgres/row-level-security)을 적용하며 현재 로그인한 소유자만 자신의 행에 접근한다.
+- 공개 함수 `dayling_exchange`는 요청한 계정과 인증 계정이 일치하는지 확인한다. 버전이 다르면 먼저 서버의 변경분을 받아 합치고 다시 전송한다. 동시에 제출한 답안은 기록을 보존하며 문항당 첫 답안만 집계한다. 메모 충돌은 두 사본을 확인하고 선택한다.
+- `dayling_delete_account`는 소유자를 확인하고 비공개 스키마의 함수를 통해 로그인한 계정만 삭제한다. 이때 서버의 관련 행도 함께 삭제한다. 다른 기기의 로컬 사본은 따로 정리한다. [함수 권한과 검색 경로](https://supabase.com/docs/guides/database/functions)
+- 오프라인에서는 기기 저장과 백업을 우선한다. 브라우저의 사이트 데이터를 지우기 전 동기화 대기 건수와 JSON 백업을 확인한다. 개인 메모와 오답이 포함된 백업은 본인만 보관한다. 지인에게는 단어장의 공유 기능을 사용한다.
+
+## 검증
+
+- `pnpm test`는 로컬 PostgreSQL 엔진에 마이그레이션을 적용한 뒤 모의 사용자 두 명으로 계정별 읽기·쓰기, 비로그인 차단, 역순 동기화, 자기 계정 삭제를 시험한다.
+- `pnpm run test:cloud`는 두 브라우저를 열어 모의 인증 및 데이터 API로 로그인, 게스트 병합, 오프라인 변경 복구, 로그아웃을 확인한다. 호스팅 서버에는 연결하지 않는다.
+- 실제 메일 수신과 실기기 간 동기화는 별도 확인이 필요하다. 발송 한도가 있는 환경에서 자동 테스트로 메일을 요청하지 않는다.

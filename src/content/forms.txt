@@ -1,0 +1,202 @@
+# 대표 활용형과 활용형 검색. score count is grouped by lemma.
+be am are is was were been being
+have has had having
+do does did done doing
+say says said saying
+go goes went gone going
+get gets got gotten getting
+make makes made making
+know knows knew known knowing
+think thinks thought thinking
+take takes took taken taking
+see sees saw seen seeing
+come comes came coming
+give gives gave given giving
+find finds found finding
+tell tells told telling
+become becomes became becoming
+show shows showed shown showing
+leave leaves left leaving
+feel feels felt feeling
+put puts putting
+bring brings brought bringing
+begin begins began begun beginning
+keep keeps kept keeping
+hold holds held holding
+write writes wrote written writing
+stand stands stood standing
+hear hears heard hearing
+let lets letting
+mean means meant meaning
+set sets setting
+meet meets met meeting
+run runs ran running
+pay pays paid paying
+sit sits sat sitting
+speak speaks spoke spoken speaking
+lie lies lay lain lying lied
+lead leads led leading
+read reads reading
+grow grows grew grown growing
+lose loses lost losing
+fall falls fell fallen falling
+send sends sent sending
+build builds built building
+understand understands understood understanding
+draw draws drew drawn drawing
+break breaks broke broken breaking
+spend spends spent spending
+cut cuts cutting
+rise rises rose risen rising
+drive drives drove driven driving
+buy buys bought buying
+wear wears wore worn wearing
+choose chooses chose chosen choosing
+eat eats ate eaten eating
+drink drinks drank drunk drinking
+sleep sleeps slept sleeping
+fight fights fought fighting
+throw throws threw thrown throwing
+forget forgets forgot forgotten forgetting
+teach teaches taught teaching
+catch catches caught catching
+sell sells sold selling
+fly flies flew flown flying
+win wins won winning
+hit hits hitting
+learn learns learned learning
+beat beats beaten beating
+swing swings swung swinging
+hide hides hid hidden hiding
+hurt hurts hurting
+shake shakes shook shaken shaking
+lend lends lent lending
+ride rides rode ridden riding
+sing sings sang sung singing
+swim swims swam swum swimming
+ring rings rang rung ringing
+shine shines shone shined shining
+shut shuts shutting
+steal steals stole stolen stealing
+stick sticks stuck sticking
+wake wakes woke woken waking
+shoot shoots shot shooting
+feed feeds fed feeding
+spread spreads spreading
+freeze freezes froze frozen freezing
+blow blows blew blown blowing
+forgive forgives forgave forgiven forgiving
+hang hangs hung hanging
+sweep sweeps swept sweeping
+cost costs costing
+lay lays laid laying
+seek seeks sought seeking
+deal deals dealt dealing
+dig digs dug digging
+tear tears tore torn tearing
+bend bends bent bending
+bind binds bound binding
+bleed bleeds bled bleeding
+bury buries buried burying
+bet bets betting
+bite bites bit bitten biting
+burst bursts bursting
+creep creeps crept creeping
+sink sinks sank sunk sinking
+smell smells smelled smelling
+strike strikes struck striking
+withdraw withdraws withdrew withdrawn withdrawing
+undergo undergoes underwent undergone undergoing
+overcome overcomes overcame overcoming
+undertake undertakes undertook undertaken undertaking
+weave weaves wove woven weaving
+weep weeps wept weeping
+quit quits quitting
+slide slides slid sliding
+split splits splitting
+upset upsets upsetting
+swear swears swore sworn swearing
+dream dreams dreamed dreamt dreaming
+prove proves proved proven proving
+arise arises arose arisen arising
+awaken awakens awakened awakening
+awake awakes awoke awoken awaking
+bless blesses blessed blessing
+broadcast broadcasts broadcasting
+cast casts casting
+climb climbs climbed climbing
+cling clings clung clinging
+drag drags dragged dragging
+forbid forbids forbade forbidden forbidding
+grind grinds ground grinding
+kneel kneels knelt kneeled kneeling
+light lights lit lighted lighting
+misunderstand misunderstands misunderstood misunderstanding
+mistake mistakes mistook mistaken mistaking
+oversee oversees oversaw overseen overseeing
+reset resets resetting
+rebuild rebuilds rebuilt rebuilding
+retell retells retold retelling
+speed speeds sped speeding
+spell spells spelled spelling
+spin spins spun spinning
+spring springs sprang sprung springing
+sting stings stung stinging
+stink stinks stank stunk stinking
+swallow swallows swallowed swallowing
+withstand withstands withstood withstanding
+# 불규칙 복수형
+child children
+person people
+man men
+woman women
+tooth teeth
+foot feet
+mouse mice
+goose geese
+life lives
+knife knives
+leaf leaves
+wolf wolves
+half halves
+wife wives
+shelf shelves
+scarf scarves
+thief thieves
+loaf loaves
+basis bases
+analysis analyses
+axis axes
+criterion criteria
+phenomenon phenomena
+thesis theses
+hypothesis hypotheses
+crisis crises
+bacterium bacteria
+# 비교
+good better best
+bad worse worst
+big bigger biggest
+small smaller smallest
+young younger youngest
+old older oldest
+little less least
+many more most
+much more most
+far farther farthest further furthest
+happy happier happiest
+easy easier easiest
+hard harder hardest
+fast faster fastest
+early earlier earliest
+late later latest
+high higher highest
+low lower lowest
+long longer longest
+short shorter shortest
+hot hotter hottest
+cold colder coldest
+heavy heavier heaviest
+busy busier busiest
+large larger largest
+cheap cheaper cheapest

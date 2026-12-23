@@ -1,6 +1,7 @@
 import { useMemo,useState } from 'react'
 import { ArrowLeft, Download, Share2, Upload, Check } from 'lucide-react'
 import {useApp} from '../app'
+import {extractForms} from '../content/forms'
 import { type Item,type Meta,emptyMeta,uid,dateKey } from '../domain/model'
 import { parseSheet, splitText, columns, fields, detectColumns, hasHeader, normalizeTerm, levelOf, makeRows, toCSV,toXLSX, type Row } from '../storage/sheet'
 import { downloadFile } from '../storage/db'
@@ -39,6 +40,7 @@ export function ImportDialog({close}:{close:()=>void}){
  const [folder,setFolder]=useState('기본')
  const [data,setData]=useState<string[][]>([])
  const [mapping,setMapping]=useState([0,1,2,3,4])
+ const [roots,setRoots]=useState(true)
  const [header,setHeader]=useState(false)
  const [changes,setChanges]=useState<Record<number,Partial<Row>>>({})
  const [skip,setSkip]=useState<Set<number>>(new Set())
@@ -74,7 +76,8 @@ export function ImportDialog({close}:{close:()=>void}){
  }
  function loadText(){
   if(method==='file')return
-  start(method==='single'?[[input.trim(),korean.trim(),example.trim()]]:splitText(input,method))
+  const rows=method==='single'?[[input.trim(),korean.trim(),example.trim()]]:splitText(input,method)
+  start(method==='words'&&roots?extractForms(rows):rows)
  }
  function register(){
   const entries:Record<string,Meta>={}
@@ -106,6 +109,7 @@ export function ImportDialog({close}:{close:()=>void}){
      <label>뜻 또는 해석<input value={korean} maxLength={3000} onChange={e=>setKorean(e.target.value)} placeholder="예: 잠시 쉬다"/></label>
      <label>예문 (선택)<input value={example} maxLength={3000} onChange={e=>setExample(e.target.value)} placeholder="Let's take a break."/></label>
     </>:<label>{method==='lines'?'한 줄에 하나씩 입력하세요':'영어 지문을 붙여 넣으세요'}<textarea rows={7} value={input} maxLength={100000} onChange={e=>setInput(e.target.value)} placeholder={method==='lines'?'coffee | 커피\nmorning | 아침':'I love coffee. I drink it every morning.'}/></label>}
+    {method==='words'&&<Toggle label="원형으로 묶기" note="사전에 등록된 활용형은 같은 단어로 묶어요. 예를 들어 went는 go로 저장해요." checked={roots} onChange={setRoots}/>}
     <button className="primary" disabled={!input.trim()} onClick={loadText}>추가할 내용 확인</button>
    </>}
    </>:<>

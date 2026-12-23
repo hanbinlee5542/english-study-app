@@ -4,7 +4,8 @@ import {type Profile,type Prefs,type Item,type Meta, type Task,type Session,empt
 import {buildProgress} from './domain/progress'
 import {begin,setSession} from './domain/session'
 import {question,testQuestion,type StudyPlan} from './domain/plan'
-import {guest,saveProfile} from './storage/db'
+import {saveProfile} from './storage/db'
+import {localAccount,useSync,type Account} from './storage/cloud'
 
 export const routes=['home','learn','review','words','stats','settings','study','result','cards','player'] as const
 export type Route=typeof routes[number]
@@ -19,7 +20,7 @@ export function go(page:Route,id=''){
 }
 export type Overlay={type:'detail',item:Item}|{type:'install'|'goal'|'account'|'diagnosis'}|null
 type Update=(p:Profile)=>Profile
-function useController(initial:Profile){
+function useController(initial:Profile,account:Account,temporary:boolean){
  const [route,setRoute]=useState(getRoute)
  const [profile,setProfile]=useState(initial)
  const latest=useRef(initial)
@@ -29,15 +30,15 @@ function useController(initial:Profile){
  const [time,setTime]=useState(Date.now)
  const [playlist,setPlaylist]=useState<string[]>([])
  const [online,setOnline]=useState(navigator.onLine)
- const user=useRef(guest)
  const revision=useRef(0)
  const notify=useCallback((v:string)=>setMessage(v),[])
  const store=useCallback((p:Profile)=>{
+  if(temporary)return
   const version=++revision.current
-  void saveProfile(user.current,p).then(()=>{
+  void saveProfile(account.id,p).then(()=>{
     if(version===revision.current)setSaveError(false)
   }).catch(()=>setSaveError(true))
- },[])
+ },[account.id,temporary])
  const update=useCallback((fn:Update)=>{
    const p=fn(latest.current)
    if(p===latest.current)return
@@ -45,6 +46,7 @@ function useController(initial:Profile){
    setProfile(p)
    store(p)
  },[store])
+ const cloud=useSync(account,latest,profile,update,online)
  const changePrefs=(patch:Partial<Prefs>)=>update(p=>({...p,prefs:{...p.prefs,...patch,updated:Date.now()}}))
  const changeMeta=(id:string,patch:Partial<Meta>)=>update(p=>({...p,meta:{...p.meta,[id]:{...(p.meta[id]??emptyMeta()),...patch,updated:Date.now()}}}))
  const toggleSave=(i:Item)=>{
@@ -64,7 +66,9 @@ function useController(initial:Profile){
  function start(title:string,rows:StudyPlan['rows'],endless?:{pool:Item[],types:Task[]}){
   try{
    const queue=rows.map(({item,type})=>question(item,type,bank))
-   launch(begin(title,queue,endless?'endless':'normal',endless?.pool.map(i=>i.id),endless?.types))
+   const s=begin(title,queue,endless?'endless':'normal',endless?.pool.map(i=>i.id),endless?.types)
+   if(endless)s.poolSenses=Object.fromEntries(endless.pool.filter(i=>i.senses&&items.get(i.id)?.ko!==i.ko).map(i=>[i.id,i.ko]))
+   launch(s)
   }catch(e){notify((e as Error).message)}
  }
  const diagnose=()=>launch(begin('어휘 실력 진단',[testQuestion(baseItems,1,[])],'test'))
@@ -123,12 +127,12 @@ function useController(initial:Profile){
    }
  },[message])
  return {route,profile,update,changePrefs,changeMeta,toggleSave,items,bank,progress,active,start,diagnose,go,
-  notify,overlay,setOverlay,time,online,openList,playlist,tick,message,saveError}
+  notify,overlay,setOverlay,time,online,openList,playlist,tick,message,saveError,cloud,temporary}
 }
 type Controller=ReturnType<typeof useController>
 const Context=createContext<Controller|null>(null)
-export function Provider({initial,children}:{initial:Profile,children:ReactNode}){
- const value=useController(initial)
+export function Provider({initial,children,user=localAccount,temporary=false}:{initial:Profile,children:ReactNode,user?:Account,temporary?:boolean}){
+ const value=useController(initial,user,temporary)
  return <Context.Provider value={value}>{children}</Context.Provider>
 }
 export function useApp(){

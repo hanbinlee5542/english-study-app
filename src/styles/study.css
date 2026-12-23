@@ -10,6 +10,9 @@
 .prompt{min-height:92px;display:grid;align-content:center;gap:12px;margin:8px 0 14px;line-height:1.5}
 .prompt [lang=en],.solution strong[lang=en]{font-size:clamp(1.45rem,2vw,1.85rem);font-weight:720;letter-spacing:-.025em}
 .prompt>p{font-size:1.4rem;font-weight:640}
+.context-clue{display:grid;gap:6px;margin-top:-16px;line-height:1.55;color:var(--muted)}
+.context-clue [lang=en]{color:var(--text);font-size:1rem;font-weight:520}
+.other-sense{border-top:1px solid var(--line);padding-top:14px}
 .prompt [lang=en]+p{font-size:1.06rem;color:var(--muted);font-weight:550}
 .choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .choices.long{grid-template-columns:1fr}

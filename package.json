@@ -5,11 +5,14 @@
   "type": "module",
   "packageManager": "pnpm@11.25.0",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
+    "dev": "vite --host localhost --port 3000",
+    "test:connection": "node scripts/check-connection.mjs",
+    "content": "node scripts/lexicon.mjs",
     "build": "tsc --noEmit && vite build && node scripts/precache.mjs",
     "preview": "vite preview --host 127.0.0.1",
     "test": "vitest run",
     "e2e": "playwright test",
+    "test:cloud": "playwright test --config=playwright.cloud.config.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -32,6 +35,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@vitejs/plugin-react": "^6.0.0",
+    "cmu-pronouncing-dictionary": "^3.0.0",
     "fake-indexeddb": "^6.2.9",
     "prettier": "^3.8.0",
     "sharp": "^0.34.5",

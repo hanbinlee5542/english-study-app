@@ -1,0 +1,62 @@
+@1 직장 명사
+job 직업/일;office 사무실;business 사업/업무;company 회사;computer 컴퓨터;meeting 회의/모임;email 이메일;worker 노동자/근로자;manager 관리자/매니저;boss 상사/사장;doctor 의사;nurse 간호사;police 경찰;farmer 농부;driver 운전사;shop 가게;salesperson 판매원;factory 공장;workplace 직장/일터;uniform 유니폼
+@2 직장 명사
+career 직업 경력/경력;profession 직업/전문직;engineer 엔지니어/기술자;dentist 치과 의사;lawyer 변호사;architect 건축가;secretary 비서;mechanic 정비사;builder 건축업자;cleaner 청소부/세제;assistant 조수/보조원;staff 직원/직원들;employee 직원/고용인;employer 고용주;leader 지도자/책임자;colleague 동료/직장 동료;teamwork 팀워크/협동;interview 면접/인터뷰;resume 이력서;salary 급여/월급;wage 임금;income 소득/수입;training 교육/훈련;skill 능력/기술;experience 경력/경험;form 양식/형태;file 파일/서류철;document 문서;paperwork 서류 작업;signature 서명;report 보고서;copy 사본;organization 조직/단체;address 주소;call 통화;reply 답장/대답;discussion 논의;meeting 회의;plan 계획;purpose 목적;future 미래;group 집단;task 업무;problem 문제;solution 해결책/해법;change 변화;project 사업;team 팀;company 회사;office 사무실;product 제품;customer 고객;order 주문;trade 무역/거래;industry 산업;cost 비용;money 돈;profit 이익/수익;loss 손실/분실;businessman 사업가;banker 은행원/금융인
+@2 직장 동사
+apply 지원하다;interview 면접하다/인터뷰하다;accept 받아들이다/수락하다;sign 서명하다;start 시작하다;earn 벌다;pay 지불하다;plan 계획하다;work 일하다;sell 팔다;produce 생산하다;send 보내다;reply 답장하다/대답하다;receive 받다;print 인쇄하다;discuss 상의하다;explain 설명하다;offer 제안하다;check 확인하다;save 저축하다;decide 결정하다;join 합류하다;agree 동의하다;arrange 준비하다;carry 나르다;improve 개선하다
+@2 직장 형용사
+professional 전문적인;full-time 전일제의;part-time 시간제의;weekly 매주의;monthly 매달의;annual 연간의;regular 정기적인/규칙적인;local 지역의;busy 바쁜;available 시간이 되는
+@3 직장 명사
+position 직책/위치;opportunity 기회;occupation 직업/직무;department 부서;branch 지점/나뭇가지;head 본부장/머리;supervisor 관리자/감독자;accountant 회계사;consultant 상담가/컨설턴트;designer 디자이너;editor 편집자;assistant 비서/조수;client 고객/의뢰인;candidate 후보자/지원자;applicant 지원자;intern 인턴;experience 경험;responsibility 책임/담당 업무;duty 의무/직무;shift 교대 근무/변화;workload 업무량;overtime 초과 근무;contract 계약/계약서;agreement 합의/협정;arrangement 준비/합의;notice 통지/안내문;agenda 의제/안건;conference 회의/학술 대회;presentation 발표/프레젠테이션;audience 청중;update 최신 정보/업데이트;appointment 약속;recommendation 추천/권고;advice 조언;proposal 제안/제안서;decision 결정;detail 세부 정보;issue 쟁점/문제;concern 우려/관심;priority 우선순위;pressure 압력/부담;process 과정/절차;step 단계/걸음;goal 목표;result 성과;effect 효과/영향;impact 영향/충격;advantage 이점/장점;disadvantage 단점/불리한 점;success 성공;failure 실패;management 경영/관리;production 생산/제작;development 개발/발전;communication 의사소통/통신;relationship 관계;contact 연락/접촉;connection 연결/관계;teamwork 협업
+cost 비용;expense 비용/지출;price 가격;budget 예산;account 계좌/계정;cash 현금;check 수표;debt 빚/부채;loan 대출/대출금;interest 이자/관심;payment 납부/지불;investment 투자;growth 성장;market 시장;share 몫/주식;fund 기금/자금;finance 재정/금융;exchange 환전/교환;rent 임대료/집세;insurance 보험;rate 비율/요금;tax 세금;wealth 부/재산;benefit 혜택/이익;discount 할인;advertising 광고;competition 경쟁;economy 경제;service 서비스;factory 공장;warehouse 창고;equipment 장비;delivery 배달
+@3 직장 동사
+hire 고용하다;employ 고용하다;manage 관리하다;lead 이끌다;organize 조직하다;arrange 준비하다;provide 제공하다;require 요구하다/필요로 하다;include 포함하다;suggest 제안하다;advise 조언하다;explain 설명하다;inform 알리다;contact 연락하다;remind 상기시키다/생각나게 하다;announce 발표하다/알리다;attend 참석하다;agree 동의하다;accept 수락하다;refuse 거절하다;agree 동의하다;deliver 전달하다;prepare 준비하다;achieve 달성하다;control 통제하다/조절하다;operate 운영하다/작동하다;develop 개발하다;raise 올리다/기르다;increase 증가하다/늘리다;decrease 감소하다/줄이다;improve 향상시키다;reduce 줄이다;handle 처리하다/다루다;encourage 격려하다/장려하다;depend 의존하다/달려 있다;involve 포함하다/관여시키다;invest 투자하다;owe 빚지다;afford 감당하다;borrow 빌리다;lend 빌려주다;own 소유하다;order 주문하다;retire 은퇴하다;quit 그만두다
+@3 직장 형용사
+official 공식적인;urgent 긴급한;likely 가능성이 있는;financial 재정의/금융의;economic 경제의;commercial 상업적인;typical 전형적인;efficient 효율적인;responsible 책임이 있는;necessary 필요한;additional 추가적인;recent 최근의;current 현재의;former 이전의;senior 상급의/고위의;junior 하급의/손아래의;temporary 일시적인;permanent 영구적인/상설의;professional 전문적인;successful 성공적인
+@4 직장 명사
+employment 고용;unemployment 실업;recruitment 채용/모집;resignation 사직/사임;retirement 은퇴/퇴직;promotion 승진;vacation 휴가;leave 휴가;internship 인턴 근무;experience 경험;qualification 자격;expertise 전문성;leadership 지도력/리더십;productivity 생산성;efficiency 효율성;cooperation 협력;collaboration 협업/협력;partnership 동업 관계/협력 관계;negotiation 협상;agreement 합의;requirement 요건;procedure 절차;policy 정책/방침;decision 결정;approval 승인;permission 허가;proposal 제안;strategy 전략;alternative 대안;response 응답/반응;request 요청;arrangement 합의;document 문서;attachment 첨부 파일/애착;notice 통지;signature 서명;instruction 지시/설명;recommendation 권고;exception 예외;opportunity 기회;option 선택지;commitment 약속/헌신;achievement 업적;expectation 기대;performance 성과;standard 기준;target 목표/대상;responsibility 책임;contribution 기여/기부;resource 자원;approach 접근법;implementation 실행/구현
+revenue 매출/수입;turnover 매출액/이직률;invoice 송장/청구서;balance 잔액;deposit 예금/보증금;transaction 거래;transfer 송금/이동;asset 자산;liability 부채/법적 책임;property 재산/부동산;insurance 보험;compensation 보상/보수;commission 수수료/위원회;bonus 상여금/보너스;pension 연금;mortgage 주택 담보 대출;debit 계좌 인출/차변;currency 화폐;savings 저축/저축액;decline 감소/하락;increase 증가;reduction 감소/인하;demand 수요;supply 공급;supplier 공급 업체;manufacturer 제조업체;distributor 유통업체;export 수출;import 수입/수입품;enterprise 기업/사업;corporation 주식회사/법인;firm 회사;executive 경영진/임원;director 이사;board 이사회;shareholder 주주;investor 투자자;entrepreneur 기업가;sector 부문/분야;retail 소매;economics 경제학;marketing 마케팅;brand 상표;advertisement 광고;campaign 캠페인/운동
+@4 직장 동사
+recruit 모집하다/채용하다;resign 사직하다;supervise 감독하다;represent 대표하다/나타내다;assist 돕다/보조하다;cooperate 협력하다;collaborate 협업하다;assign 배정하다/맡기다;recommend 추천하다;propose 제안하다;approve 승인하다;reject 거부하다;distribute 배포하다;respond 응답하다;resolve 해결하다/결심하다;attach 첨부하다/붙이다;consult 상담하다/상의하다;advise 조언하다;arrange 마련하다;confirm 확인하다;organize 정리하다;manage 운영하다;maintain 유지하다/관리하다;deliver 전달하다;generate 발생시키다/창출하다;expand 확장하다;establish 설립하다/확립하다;launch 출시하다/시작하다;purchase 구매하다;finance 자금을 조달하다;compensate 보상하다;obtain 얻다;allocate 할당하다;adapt 적응하다/조정하다;adjust 조절하다;contribute 기여하다;implement 실행하다/구현하다;prioritize 우선순위를 정하다;conduct 수행하다/실시하다;ensure 보장하다;meet 충족하다
+@4 직장 형용사
+corporate 기업의;competitive 경쟁력이 있는;productive 생산적인;efficient 효율적인;flexible 유연한;reliable 믿을 수 있는;qualified 자격이 있는;capable 유능한/할 수 있는;sufficient 충분한;reasonable 합리적인;confidential 기밀의;responsible 책임이 있는;independent 독립적인;valuable 가치 있는;potential 잠재적인;strategic 전략적인;overall 전반적인;previous 이전의;relevant 관련된;successful 성공적인
+@5 직장 명사
+stakeholder 이해관계자;subsidiary 자회사;merger 합병;acquisition 인수;competitor 경쟁자/경쟁사;initiative 주도권/새로운 계획;forecast 예측/전망;projection 추정/전망;prospect 전망/가망;estimate 견적/추정;profitability 수익성;expenditure 지출;dividend 배당금;equity 자기자본/공정성;ownership 소유권;firm 회사;distribution 유통/분배;commission 위임/수수료;compliance 준수;regulation 규정/규제;guideline 지침;obligation 의무;restriction 제한;authorization 승인/권한 부여;incentive 장려책;negotiation 교섭;workforce 노동력/전체 직원;personnel 인사/직원;payroll 급여 명부;hierarchy 계층 구조;coordination 조정/협력;delegation 대표단/위임;logistics 물류;procurement 조달;consistency 일관성;accountability 책무/설명 책임;milestone 주요 단계/이정표;benchmark 기준점;constraint 제약;contingency 만일의 사태;priority 우선순위;feasibility 실현 가능성
+@5 직장 동사
+authorize 승인하다/권한을 부여하다;delegate 위임하다;coordinate 조정하다;negotiate 협상하다;evaluate 평가하다;anticipate 예상하다;undertake 맡다/착수하다;comply 따르다/준수하다;address 다루다/해결하다;notify 통지하다;consolidate 통합하다/강화하다;facilitate 촉진하다;maximize 극대화하다;minimize 최소화하다;optimize 최적화하다;boost 촉진하다/증대시키다;allocate 배분하다;proceed 진행하다;oversee 감독하다;streamline 간소화하다;terminate 종료하다/해지하다;monitor 감시하다/점검하다;compromise 타협하다/위태롭게 하다
+@5 직장 형용사
+mandatory 의무적인;feasible 실현 가능한;profitable 수익성이 있는;substantial 상당한;pending 미결의/보류 중인;eligible 자격이 있는;proactive 주도적인;mutual 상호 간의;prospective 장래의/예상되는;efficient 능률적인;consecutive 연속적인
+@6 직장 명사
+arbitration 중재;liquidation 청산;insolvency 지급 불능;remuneration 보수/급여;indemnity 배상/보상;attrition 자연 감소/소모;redundancy 중복/인원 감축;portfolio 포트폴리오/작품집;subsistence 생계;stipulation 조항/조건;discretion 재량/신중함;prerogative 특권/권한;counterpart 상대방/대응하는 사람;entitlement 권리/자격;impasse 교착 상태
+@6 직장 동사
+relinquish 포기하다/내주다;stipulate 명시하다/규정하다;renegotiate 재협상하다;ratify 비준하다;expedite 신속히 처리하다;outsource 외부에 위탁하다;liquidate 청산하다;subsidize 보조금을 주다;undermine 약화시키다;surpass 능가하다
+@1 기술 명사
+screen 화면/스크린;computer 컴퓨터;phone 전화기;laptop 노트북 컴퓨터/노트북;mouse 마우스/쥐;camera 카메라;Internet 인터넷;website 웹사이트;password 비밀번호;app 앱/응용 프로그램;video 동영상;file 파일;photo 사진;message 메시지;game 게임;email 이메일
+@2 기술 명사
+keyboard 키보드;printer 프린터;monitor 모니터;smartphone 스마트폰;tablet 태블릿/정제;machine 기계;robot 로봇;technology 기술;device 기기/장치;tool 도구;system 체계;network 네트워크/통신망;software 소프트웨어;hardware 하드웨어;data 데이터/자료;code 코드/부호;button 버튼;page 웹페이지;account 계정;link 링크/연결;user 사용자;profile 프로필;post 게시물/우편;comment 댓글/의견;address 주소;image 이미지;speaker 스피커/발표자;headphones 헤드폰;earphone 이어폰;microphone 마이크;charger 충전기;cable 케이블/전선;electricity 전기;power 전력/힘;energy 에너지;engine 동력 장치;signal 신호;memory 기억 장치
+@2 기술 동사
+click 클릭하다;press 누르다;type 타이핑하다/입력하다;download 내려받다/다운로드하다;upload 올리다/업로드하다;connect 연결하다;share 공유하다;post 게시하다;save 저장하다;open 열다;delete 삭제하다;print 인쇄하다;search 검색하다;install 설치하다;update 업데이트하다/갱신하다;use 사용하다
+@2 기술 형용사
+online 온라인의;digital 디지털의;electric 전기의;electronic 전자식의;automatic 자동의;mobile 이동식의/모바일의;modern 현대적인
+@3 기술 명사
+browser 브라우저;application 응용 프로그램;database 데이터베이스;programmer 프로그래머;developer 개발자;design 설계;program 프로그램;website 웹사이트;operation 작동/운영;function 기능/함수;service 서비스;feature 특징/기능;connection 연결;access 접근/이용 권한;setting 설정;option 옵션;error 오류/실수;bug 버그/벌레;version 버전/판;privacy 사생활/개인 정보 보호;safety 안전;permission 권한;information 정보;format 형식;output 출력/생산량;input 입력/투입;signal 신호;button 버튼;menu 메뉴;icon 아이콘/상징;network 연결망;server 서버;disk 디스크;storage 저장 공간/보관;backup 백업/지원;cloud 클라우드/구름;image 이미지;quality 품질;video 영상;audio 음향/오디오;channel 채널/경로;media 매체/미디어;signal 신호;platform 플랫폼;speed 속도;device 장치;chip 칩/조각;screen 화면;machine 기계;vehicle 차량;equipment 장비;invention 발명/발명품;science 과학;research 연구;industry 산업
+@3 기술 동사
+design 설계하다;develop 개발하다;build 구축하다;create 생성하다;program 프로그래밍하다;operate 작동시키다;disconnect 연결을 끊다;remove 제거하다;store 저장하다;replace 교체하다;repair 수리하다;restart 다시 시작하다;reset 초기화하다;select 선택하다;tap 톡 누르다/가볍게 두드리다;drag 끌다;scroll 스크롤하다;scan 훑어보다/스캔하다;publish 게시하다;protect 보호하다;prevent 예방하다/막다;enable 가능하게 하다/활성화하다;disable 비활성화하다;support 지원하다;solve 해결하다;invent 발명하다;combine 결합하다;limit 제한하다;display 표시하다
+@3 기술 형용사
+wireless 무선의;virtual 가상의;technical 기술적인;secure 안전한/안정적인;complex 복잡한;efficient 효율적인;advanced 첨단의;portable 휴대용의;available 이용 가능한;basic 기본적인
+@4 기술 명사
+interface 인터페이스/접점;interaction 상호작용;innovation 혁신;automation 자동화;process 처리 과정;capacity 용량/능력;component 구성 요소/부품;structure 구조;architecture 설계 구조/건축;algorithm 알고리즘/계산 절차;intelligence 지능;simulation 모의실험/시뮬레이션;configuration 구성/설정;instruction 명령/지시;option 선택 항목;installation 설치;maintenance 유지 보수;performance 성능;permission 권한;notification 알림;attachment 첨부 파일;accessibility 접근성;content 콘텐츠/내용;resolution 해상도/해결;bandwidth 대역폭;connection 접속;structure 구조;sensor 감지기/센서;processor 처리 장치;signal 신호;framework 체계/기반 구조;software 소프트웨어;transmission 전송/전달;network 통신망;accuracy 정확성;failure 장애/고장;impact 영향;efficiency 효율
+@4 기술 동사
+generate 생성하다;process 처리하다;integrate 통합하다;automate 자동화하다;configure 설정하다;modify 수정하다;detect 감지하다/발견하다;convert 변환하다;transfer 전송하다;transmit 전송하다/전달하다;communicate 소통하다/전달하다;register 등록하다;subscribe 구독하다;adjust 조정하다;operate 작동하다;calculate 계산하다;expand 확장하다;improve 개선하다;interact 상호작용하다;function 기능하다;access 접근하다;maintain 유지하다
+@4 기술 형용사
+compatible 호환되는;interactive 상호작용하는;artificial 인공의;accessible 접근 가능한;reliable 신뢰할 수 있는;innovative 혁신적인;electrical 전기와 관련된;physical 물리적인/신체의;mechanical 기계의/기계적인;precise 정밀한;stable 안정적인;flexible 유연한
+@5 기술 명사
+prototype 시제품/원형;compatibility 호환성;integration 통합;implementation 구현;optimization 최적화;specification 명세/사양;interface 접점;repository 저장소;dependency 의존성/종속 요소;documentation 문서화/관련 문서;infrastructure 기반 시설;server 서버;concurrency 동시성;latency 지연 시간;bandwidth 대역폭;authentication 인증;authorization 권한 부여;encryption 암호화;synchronization 동기화;constraint 제약 조건;diagnosis 진단;mechanism 작동 원리/기제;architecture 구조;automation 자동화;precision 정밀도;scalability 확장성
+@5 기술 동사
+synchronize 동기화하다;retrieve 불러오다/되찾다;deploy 배포하다/배치하다;incorporate 포함시키다/통합하다;execute 실행하다;simulate 모의실험하다;specify 명시하다;diagnose 진단하다;eliminate 제거하다;validate 검증하다;disrupt 중단시키다/방해하다;analyze 분석하다;compress 압축하다;render 화면에 그리다/표현하다
+@5 기술 형용사
+intuitive 직관적인;sophisticated 정교한/세련된;autonomous 자율적인;simultaneous 동시에 일어나는;seamless 매끄러운/끊김 없는;redundant 중복된;robust 견고한/튼튼한
+@6 기술 명사
+abstraction 추상화;interoperability 상호 운용성;obsolescence 노후화/구식이 됨;throughput 처리량;disruption 중단/혼란;redundancy 중복성;iteration 반복;granularity 세분성/세밀한 정도
+@6 기술 형용사
+proprietary 독점적인/전용의;ubiquitous 어디에나 있는;incremental 점진적인;resilient 회복력이 있는;intermittent 간헐적인;obsolete 구식의/더 이상 쓰이지 않는;scalable 확장 가능한

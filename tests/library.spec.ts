@@ -68,3 +68,17 @@ test('C04 — split text, resolve known words, prevent duplicate registration',a
  await expect(page.getByText('중복',{exact:true})).toBeVisible()
  await expect(button(page,'0개 저장하기')).toBeDisabled()
 })
+test('C04 — group irregular forms only in extraction mode',async({page})=>{
+ await page.goto('/#words')
+ await button(page,'표현 추가').click()
+ await button(page,'단어 추출').click()
+ await page.locator('textarea').fill('Went go going. Children bought tickets.')
+ await button(page,'추가할 내용 확인').click()
+ for(const [i,en] of ['go','child','buy','ticket'].entries()){
+   await expect(field(page,(i+1)+'행 영어')).toHaveValue(en)
+ }
+ await button(page,'다시 입력하기').click()
+ await page.getByRole('switch',{name:/원형으로 묶기/}).click()
+ await button(page,'추가할 내용 확인').click()
+ await expect(field(page,'1행 영어')).toHaveValue('went')
+})

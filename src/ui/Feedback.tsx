@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { CircleCheck, CircleX, BookOpen,ChevronDown, Lightbulb } from 'lucide-react'
 import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
+import {findWord} from '../content/forms'
 import {alignment,solutions,normalize} from '../domain/grade'
 import {adjust} from '../domain/session'
 import { Save,Listen } from './primitives'
@@ -10,7 +11,7 @@ export function Explanation({item,expanded=false}:{item:Item,expanded?:boolean})
  const [open,setOpen]=useState(expanded)
  const {items,setOverlay}=useApp()
  const words=item.en.match(/[A-Za-z'-]+/g)??[]
- const found=[...new Set(words.map(w=>items.get('base-'+w.toLowerCase())))].filter((w):w is Item=>!!w&&w.id!==item.id)
+ const found=[...new Set(words.map(w=>findWord(w)??items.get('base-'+w.toLowerCase())))].filter((w):w is Item=>!!w&&w.id!==item.id)
  const chunked=!!item.chunks
  return <div className="explanation">
   {!expanded&&<button className="spread expand" aria-expanded={open} onClick={()=>setOpen(!open)}><BookOpen size={18}/>자세한 해설<ChevronDown size={18}/></button>}
@@ -20,7 +21,12 @@ export function Explanation({item,expanded=false}:{item:Item,expanded?:boolean})
    {item.example&&<div><strong>예문</strong><div className="row"><span lang="en">{item.example}</span><Listen phrase={item.example}/></div><p className="sub">{item.exampleKo}</p></div>}
    {item.related&&<p><strong>관련 표현</strong>{item.related}</p>}
    {item.alt?.length?<p><strong>이렇게도 말해요</strong>{item.alt.join(' · ')}</p>:null}
-   {item.meanings?.length?<p><strong>다른 뜻과 풀이</strong>{item.meanings.join(' · ')}</p>:null}
+   {item.senses?.map(s=>s.ko===item.ko?null:<div key={s.ko} className="other-sense">
+      <strong>{s.pos} · {s.context||s.topic}</strong>
+      <p>{[s.ko,...s.meanings].join(' · ')}{s.ipa!==item.ipa?' /'+s.ipa+'/':''}</p>
+      {s.example&&<><div className="row"><span lang="en">{s.example}</span><Listen phrase={s.example}/></div><p className="sub">{s.exampleKo}</p></>}
+    </div>)}
+   {item.meanings?.length?<p><strong>함께 인정하는 뜻</strong>{item.meanings.join(' · ')}</p>:null}
    {item.synonym&&<p><strong>유의어</strong>{item.synonym}</p>}
    {item.opposite&&<p><strong>반의어</strong>{item.opposite}</p>}
    {item.variants&&<p><strong>활용형</strong>{item.variants}</p>}

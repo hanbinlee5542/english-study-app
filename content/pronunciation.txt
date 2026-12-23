@@ -1,0 +1,24 @@
+# 미국 영어 기본 표제어 발음 보정. 문맥별 표기는 senses.txt 우선
+live lɪv
+lead lid
+use juz
+read ɹid
+tear tɪɹ
+close kloʊz
+resume ˈɹɛzəˌmeɪ
+subject ˈsʌbdʒɪkt
+dress-up ˈdɹɛsˌʌp
+barcode ˈbɑɹˌkoʊd
+cashback ˈkæʃˌbæk
+headteacher ˈhɛdˌtitʃɚ
+postgraduate ˌpoʊstˈɡɹædʒuət
+contextualize kənˈtɛkstʃuəˌlaɪz
+counterintuitive ˌkaʊntɚɪnˈtuətɪv
+concurrency kənˈkɝənsi
+interoperability ˌɪntɚˌɑpəɹəˈbɪləti
+granularity ˌɡɹænjəˈlɛɹəti
+stomachache ˈstʌməkˌeɪk
+toothache ˈtuθˌeɪk
+earache ˈɪɹˌeɪk
+pallor ˈpælɚ
+self-esteem ˌsɛlfɪˈstim

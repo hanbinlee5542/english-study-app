@@ -15,7 +15,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const req=event.request
   if(req.method!=='GET' || !req.url.startsWith(self.registration.scope)) return
-  const key=req.mode==='navigate'?new URL('./index.html',self.registration.scope).href:req.url
+  const key=req.mode==='navigate'&&!localFiles.has(req.url)?new URL('./index.html',self.registration.scope).href:req.url
   if(!localFiles.has(key)) return
   event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(key)) || fetch(req)))
 })

@@ -1,0 +1,40 @@
+@0 건강 명사
+body 몸/신체;face 얼굴;hair 머리카락/머리털;eye 눈;ear 귀;nose 코;mouth 입;tooth 이/치아;hand 손;foot 발;leg 다리;arm 팔;head 머리
+@0 건강 형용사
+sick 아픈;happy 행복한/기쁜;sad 슬픈;tired 피곤한;hungry 배고픈
+@1 건강 명사
+neck 목;shoulder 어깨;back 등/허리;finger 손가락;toe 발가락;knee 무릎;stomach 위/배;heart 심장/마음;skin 피부;lip 입술;health 건강;hospital 병원;doctor 의사;nurse 간호사;dentist 치과 의사;medicine 약/의학;cold 감기;fever 열/발열;headache 두통;pain 통증/고통;exercise 운동/연습;water 물;rest 휴식
+@1 건강 동사
+hurt 아프다/다치게 하다;cry 울다;smile 미소 짓다/웃다;feel 느끼다;sleep 자다;rest 쉬다;wash 씻다;run 달리다;walk 걷다
+@1 건강 형용사
+healthy 건강한;ill 아픈/병든;well 건강한;strong 강한;weak 약한;sleepy 졸린
+@2 건강 명사
+brain 뇌/두뇌;chest 가슴;throat 목구멍/목;stomachache 복통/배탈;toothache 치통;earache 귀 통증;shoulder 어깨;elbow 팔꿈치;wrist 손목;thumb 엄지손가락;ankle 발목;waist 허리;bone 뼈;blood 피/혈액;muscle 근육;chin 턱;cheek 볼/뺨;tongue 혀;beard 턱수염;neck 목;weight 체중/무게;height 키/높이;breath 숨/호흡;voice 목소리;tear 눈물;illness 질병/병;flu 독감;patient 환자;pharmacy 약국;clinic 의원/진료소;pill 알약;medicine 약;ambulance 구급차;bandage 붕대;emergency 응급 상황/비상사태;accident 사고;injury 부상/상처;problem 문제;diet 식단/식사;habit 습관;fitness 체력/건강;shower 샤워;nap 낮잠;dream 꿈;cough 기침;temperature 체온/온도;sunglasses 선글라스;soap 비누;mask 마스크/가면
+@2 건강 동사
+breathe 숨 쉬다/호흡하다;cough 기침하다;sneeze 재채기하다;burn 데다/화상을 입다;fall 넘어지다;break 부러뜨리다/부러지다;die 죽다;relax 긴장을 풀다/쉬다;exercise 운동하다;dream 꿈꾸다;touch 만지다;smell 냄새를 맡다;taste 맛보다;lift 들어 올리다;brush 솔질하다;cover 덮다/가리다
+@2 건강 형용사
+sore 아픈/쓰린;fit 건강한/몸 상태가 좋은;pale 창백한;blind 눈이 먼;deaf 귀가 안 들리는;alive 살아 있는;dead 죽은;active 활동적인;unhealthy 건강에 해로운;upset 속이 불편한;careful 조심하는;sweet 단
+@3 건강 명사
+lung 폐/허파;liver 간;forehead 이마;eyebrow 눈썹;eyelid 눈꺼풀;eyelash 속눈썹;mustache 콧수염;heel 발꿈치/뒤꿈치;shin 정강이;hip 엉덩이/엉덩관절;thigh 허벅지;rib 갈비뼈;spine 척추/등뼈;joint 관절;palm 손바닥;fist 주먹;fingernail 손톱;heart 심장;heartbeat 심장 박동;breathing 호흡;oxygen 산소;life 생명;birth 출생/탄생;death 죽음/사망;disease 질병;symptom 증상;virus 바이러스;infection 감염;allergy 알레르기;asthma 천식;diabetes 당뇨병;cancer 암;backache 요통;headache 두통;sight 시력/광경;hearing 청력;vision 시력/시야;sense 감각;ache 쑤시는 통증;wound 상처/부상;bruise 멍;cut 베인 상처;mark 자국;scar 흉터;itch 가려움;stress 스트레스;energy 활력/에너지;strength 힘/체력;fat 지방;recovery 회복;treatment 치료;care 돌봄/보살핌;operation 수술;surgery 수술/외과;surgeon 외과 의사;specialist 전문의/전문가;appointment 진료 예약;prescription 처방전/처방;drug 약/약물;painkiller 진통제;vaccine 백신;injection 주사;checkup 건강 검진/검진;thermometer 체온계/온도계;wheelchair 휠체어;emergency 위급 상황;insurance 보험;daylight 햇빛/일광;sunburn 햇볕으로 입은 화상/일광 화상;sunscreen 자외선 차단제/선크림
+@3 건강 동사
+heal 낫다/치유하다;recover 회복하다;treat 치료하다/대하다;examine 진찰하다/검사하다;check 검사하다;prevent 예방하다;catch 걸리다;shake 떨다/흔들다;bleed 피가 나다/출혈하다;suffer 고통받다/앓다;survive 살아남다/생존하다;injure 다치게 하다;stretch 스트레칭하다/늘리다;bend 굽히다/구부리다;twist 삐다/비틀다;sweat 땀을 흘리다;swallow 삼키다;chew 씹다;yawn 하품하다;rub 문지르다;bite 물다;scratch 긁다;blink 눈을 깜박이다;weigh 무게가 나가다
+@3 건강 형용사
+dizzy 어지러운;weak 힘이 없는;unconscious 의식을 잃은/의식이 없는;conscious 의식이 있는;medical 의학의/의료의;mental 정신적인;physical 신체의;serious 심각한;pregnant 임신한;allergic 알레르기가 있는;disabled 장애가 있는;painful 아픈/고통스러운;harmful 해로운;daily 매일의;awake 깨어 있는;asleep 잠든
+@4 건강 명사
+kidney 신장/콩팥;vein 정맥;artery 동맥;skull 두개골;nerve 신경;tissue 조직/화장지;cell 세포;organ 장기/기관;pulse 맥박;pressure 혈압/압력;circulation 순환/혈액 순환;digestion 소화;skeleton 골격/뼈대;movement 움직임/운동;balance 균형;discomfort 불편함/통증;posture 자세;routine 일과/규칙적인 절차;endurance 지구력/인내력;stamina 체력/지구력;strain 긴장/부담;exhaustion 탈진/극심한 피로;fatigue 피로;disorder 장애/질환;depression 우울증/침체;anxiety 불안/걱정;disability 장애;addiction 중독;condition 건강 상태/상태;diagnosis 진단;therapy 치료/요법;therapist 치료사;physician 의사;pharmacist 약사;ward 병동/병실;dose 복용량/투여량;remedy 치료법/해결책;cure 치료법/치유;prevention 예방;relief 완화/안도;medication 약물/약;antibiotic 항생제;bacterium 세균/박테리아;germ 세균;poison 독/독약;epidemic 유행병;fracture 골절/균열;sprain 삠/염좌;rash 발진;swelling 부기/부종;fever 발열;nausea 메스꺼움/구역질;chill 오한;nutrition 영양;obesity 비만;hygiene 위생
+@4 건강 동사
+diagnose 진단하다;prescribe 처방하다;inject 주사하다/주입하다;infect 감염시키다;cure 치료하다;monitor 관찰하다;relieve 완화하다/덜어 주다;ease 완화하다;rescue 구조하다;choke 숨이 막히다/질식하다;faint 기절하다/실신하다;vomit 토하다/구토하다;swell 붓다/부풀다;ache 쑤시다/아프다;inhale 들이마시다;exhale 내쉬다;withdraw 빼내다;donate 기부하다/기증하다;strengthen 강화하다;weaken 약해지다/약화시키다;release 방출하다
+@4 건강 형용사
+chronic 만성적인;acute 급성의/극심한;severe 심한/심각한;minor 경미한;fatal 치명적인;immune 면역이 있는;infectious 전염성의;genetic 유전적인;elderly 연세가 든;overweight 과체중인;insufficient 부족한;beneficial 유익한;toxic 유독한;tense 긴장한;stiff 뻣뻣한/뻐근한;numb 감각이 없는/무감각한
+@5 건강 명사
+anatomy 해부학/신체 구조;abdomen 복부;pelvis 골반;cartilage 연골;ligament 인대;tendon 힘줄/건;marrow 골수;metabolism 신진대사;hormone 호르몬;genetics 유전학;gene 유전자;antibody 항체;immunity 면역/면역력;inflammation 염증;trauma 외상/정신적 충격;complication 합병증/복잡한 문제;deficiency 결핍/부족;insomnia 불면증;dehydration 탈수;malnutrition 영양실조;stroke 뇌졸중;tumor 종양;dementia 치매;arthritis 관절염;vaccination 예방 접종;screening 검진/선별 검사;transplant 이식;rehabilitation 재활;procedure 시술;anesthesia 마취;sanitation 공중위생;outbreak 발병/발생;quarantine 격리/검역;mortality 사망률/죽을 운명;longevity 장수/수명;vitality 활력/생명력;well-being 안녕/행복;caregiver 간병인/돌봄 제공자;midwife 조산사;paramedic 응급 구조사;pediatrician 소아과 의사
+@5 건강 동사
+administer 투여하다;vaccinate 예방 접종을 하다;undergo 겪다/받다;rehabilitate 재활시키다;alleviate 완화하다/덜다;impair 손상시키다/약화시키다;deteriorate 악화되다;contaminate 오염시키다;digest 소화하다;stimulate 자극하다/촉진하다
+@5 건강 형용사
+clinical 임상의;cardiovascular 심혈관의;respiratory 호흡기의;neurological 신경계의;psychological 심리적인;surgical 수술의;dental 치과의;contagious 전염되는;terminal 말기의;hereditary 유전되는;intensive 집중적인;vulnerable 취약한;nutritional 영양의;preventive 예방의
+@6 건강 명사
+prognosis 예후/전망;pathogen 병원체;pallor 창백함;remission 증상 완화/관해;ailment 질환/가벼운 병;convalescence 회복기;placebo 위약;resuscitation 소생술;affliction 고통/질병;relapse 재발
+@6 건강 동사
+aggravate 악화시키다;debilitate 쇠약하게 만들다;exacerbate 악화시키다;recuperate 회복하다;succumb 굴복하다/병으로 죽다
+@6 건강 형용사
+benign 양성의/해가 없는;malignant 악성의;congenital 선천적인;sedentary 주로 앉아서 지내는;lethargic 무기력한;debilitating 심신을 쇠약하게 하는;recurrent 재발하는/되풀이되는;dormant 휴면 상태의

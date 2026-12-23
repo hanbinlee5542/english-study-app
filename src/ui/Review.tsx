@@ -4,6 +4,7 @@ import {useApp} from '../app'
 import {levels,dateKey,taskTypes,taskLabel,skills,type Item} from '../domain/model'
 import {nextLabel,type Track} from '../domain/progress'
 import {Empty,Listen} from './primitives'
+import {inSense} from '../domain/senses'
 const category=['오늘 복습','오답노트','취약 영역','복습 예정','졸업 기록']
 export function Review(){
  const {progress,items,profile,go,start,time,route,setOverlay,changeMeta}=useApp()
@@ -25,6 +26,7 @@ export function Review(){
  const upcoming=sorted.filter(t=>+t.card.due>time)
  const groups=[due,wrong,weak,upcoming,graduated]
  const hasFilter=date||level||kind||skill||star
+ const trackItem=(t:Track)=>inSense(items.get(t.item)!,(tab===1||tab===4?t.errors:t.attempts).at(-1)?.sense)
  function matches(track:Track,item:Item){
   const log=tab===1||tab===4?track.errors:track.attempts
   const m=profile.meta[item.id]
@@ -32,10 +34,10 @@ export function Review(){
   return search.includes(query.trim().toLowerCase())&&(!level||item.level===+level)&&(!kind||log.some(a=>a.type===kind))&&
    (!skill||track.skill===+skill)&&(!date||log.some(a=>dateKey(a.time)===date))&&(!star||m?.favorite)
  }
- const rows=groups[tab].filter(t=>matches(t,items.get(t.item)!)).sort((a,b)=>sort==='new'?b.attempts.at(-1)!.time-a.attempts.at(-1)!.time:
+ const rows=groups[tab].filter(t=>matches(t,trackItem(t))).sort((a,b)=>sort==='new'?b.attempts.at(-1)!.time-a.attempts.at(-1)!.time:
    sort==='errors'?b.errors.length-a.errors.length:+a.card.due-+b.card.due)
  const clear=()=>{setQuery('');setDate('');setLevel('');setKind('');setSkill('');setStar(false);setSort('due')}
- const review=(tracks:Track[])=>start(category[tab],tracks.slice(0,10).map(t=>({item:items.get(t.item)!,type:t.last})))
+ const review=(tracks:Track[])=>start(category[tab],tracks.slice(0,10).map(t=>({item:trackItem(t),type:tab===1?t.errors.at(-1)!.type:t.last})))
  return <div className="stack loose">
    <section className="review-info">
     {[CalendarCheck2,CircleAlert,RotateCcw].map((Icon,i)=>
@@ -62,7 +64,7 @@ export function Review(){
     {rows.length>0?<><div className="spread wrap"><p className="sub">{rows.length}개 표현 · 영역별 기록</p>
     <button className="primary" onClick={()=>review(rows)}><Play size={16} fill="currentColor"/>{Math.min(rows.length,10)}문제 복습하기</button></div>
     <div className="items">{rows.slice(0,max).map(t=>{
-     const item=items.get(t.item)!
+     const item=trackItem(t)
      const favorite=profile.meta[t.item]?.favorite
      return <div className="entry" key={t.item+t.skill}>
       <div className="spread">
@@ -73,7 +75,7 @@ export function Review(){
       </div>
       <div className="row">
        <small className="row"><Clock3 size={15}/>{nextLabel(t.card.due)}</small>
-       {!!t.errors.length&&<details className="errors"><summary>내 오답 보기</summary>{t.errors.slice().reverse().map(a=><p key={a.id}>{dateKey(a.time)} · {taskLabel(a.type)} · {a.answer||'정답 공개'}</p>)}</details>}
+       {!!t.errors.length&&<details className="errors"><summary>내 오답 보기</summary>{t.errors.slice().reverse().map(a=><p key={a.id}>{dateKey(a.time)} · {taskLabel(a.type)} · {a.answer||'정답 공개'}{a.sense&&' → '+a.sense}</p>)}</details>}
       </div>
      </div>
     })}</div>

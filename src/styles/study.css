@@ -17,8 +17,10 @@
 .choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .choices.long{grid-template-columns:1fr}
 .choices button,.sorter button{display:flex;align-items:center;padding:17px;gap:12px;box-shadow:0 2px 0 var(--line);border:1.5px solid var(--line);border-radius:14px;font-size:1.05rem;text-align:left;font-weight:565;min-height:63px}
-.choices button span{background:var(--soft);border-radius:8px;color:var(--muted);flex:0 0 27px;height:27px;display:grid;place-items:center;font-size:.86rem;font-weight:670}
-.choices button svg{margin-left:auto}
+.choices button span{background:var(--soft);border-radius:8px;color:var(--muted);position:relative;flex:0 0 max(27px,1.5em);height:max(27px,1.5em);line-height:1;display:grid;place-items:center;font-size:.86rem;font-weight:670}
+.choices button svg{position:absolute;right:-5px;bottom:-4px;padding:1px;stroke-width:3.5;box-sizing:content-box;border-radius:50%;background:var(--accent);border:1.5px solid var(--tint)}
+.choices.long button{scroll-margin-block:15px 110px}
+.choices.long button span{align-self:flex-start}
 .choices button:hover,.sorter button:hover:not(:disabled){border-color:var(--accent)}
 .choices button[aria-pressed=true],.drop-zone button{background:var(--tint);border-color:var(--accent);color:var(--strong);box-shadow:0 2px 0 var(--accent)}
 .choices button[aria-pressed=true] span{background:var(--accent);color:var(--paper)}
@@ -116,4 +118,10 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
  .feedback .scene{width:min(70%,200px)}
  .feedback .solution .spread:not(.picture-feedback .spread){gap:6px}
  .feedback .solution strong[lang=en]{font-size:1.32rem}
+}
+@media(min-height:520px){
+ .exercise:has(.choices.long button[aria-pressed=true]) .study-footer{
+   position:sticky;bottom:0;z-index:1;padding-block:12px max(12px,env(safe-area-inset-bottom));background:var(--paper);box-shadow:0 -14px 15px -13px var(--paper)
+ }
+ .exercise:has(.choices.long button[aria-pressed=true]) .hint-box button{scroll-margin-bottom:125px}
 }

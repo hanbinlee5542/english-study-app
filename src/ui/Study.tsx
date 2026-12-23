@@ -37,6 +37,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const [playing,setPlaying]=useState(false)
  const [modal,setModal]=useState<'exit'|'help'|null>(null)
  const [hintPanel,setHintPanel]=useState(false)
+ const options=useRef<HTMLDivElement>(null)
  const submitButton=useRef<HTMLButtonElement>(null)
  const textarea=useRef<HTMLTextAreaElement>(null)
  const masked=q.type==='spelling'&&item.context&&item.example&&/^[a-z-]+$/i.test(item.en)?item.example.replace(new RegExp('\\b'+item.en+'\\b','gi'),'_____'):''
@@ -54,6 +55,13 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const count=idx+(q.retry?0:1)
  const save=(patch:Partial<Session>)=>update(v=>edit(v,s.id,patch))
  const draft=(draft:string)=>save({draft})
+ function choose(index:number,keyboard=false){
+  draft(q.choices[index])
+  if(keyboard){
+    options.current?.children[index]?.scrollIntoView({block:'nearest'})
+  }
+  submitButton.current?.focus({preventScroll:true})
+ }
  const play=(speed=1)=>{
   setAudioError(false)
   setPlaying(true)
@@ -95,7 +103,10 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     if(modal||overlay||e.isComposing||e.keyCode===229||e.repeat||document.querySelector('dialog[open]'))return
     const typing=e.target instanceof HTMLTextAreaElement||e.target instanceof HTMLInputElement
     if(e.key==='Escape'){e.preventDefault();silence();setModal('exit');return}
-    if(!typing&&!a&&choice&&/^[1-4]$/.test(e.key))draft(q.choices[Number(e.key)-1])
+    if(!typing&&!a&&choice&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&/^[1-4]$/.test(e.key)){
+      e.preventDefault()
+      choose(Number(e.key)-1,true)
+    }
     if(e.key==='Enter'&&!e.shiftKey&&!(e.target instanceof HTMLButtonElement&&e.target!==submitButton.current)){
      e.preventDefault()
      confirm()
@@ -131,7 +142,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
        {visible&&item.example&&<span lang="en">{item.example}</span>}
       </div>}
      {audioError&&<p role="status" className="sub">음성을 재생하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.</p>}
-     {choice?<div className={'choices'+(item.level>=5?' long':'')}>{q.choices.map((option,i)=><button key={option} aria-pressed={s.draft===option} onClick={()=>{draft(option);submitButton.current?.focus({preventScroll:true})}}><span>{i+1}</span>{option}{s.draft===option&&<Check size={17}/>}</button>)}</div>:
+     {choice?<div ref={options} className={'choices'+(item.level>=5?' long':'')}>{q.choices.map((option,i)=><button key={option} aria-pressed={s.draft===option} onClick={()=>choose(i)}><span>{i+1}{s.draft===option&&<Check size={14} aria-hidden/>}</span>{option}</button>)}</div>:
       q.type==='order'?<div className="sorter">
        <div className="drop-zone" aria-label="완성 중인 문장">{s.order.length===0?<span className="sub">아래 단어를 선택해 문장을 완성하세요.</span>:
         s.order.map(i=><button key={i} onClick={()=>save({order:s.order.filter(x=>x!==i)})}>{words[i]}</button>)}</div>

@@ -178,12 +178,29 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
 function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Question,expanded:boolean,setExpanded:(open:boolean)=>void,reveal:()=>void}){
  const {update,profile:p}=useApp()
  const hint=hintsFor(item,q)
+ const [audio,setAudio]=useState<'idle'|'playing'|'blocked'|'interrupted'>('idle')
  const more=s.hints.filter(v=>v==='글자').length
  const words=s.hints.filter(v=>v==='단어').length
  const has=(k:string)=>s.hints.includes(k)
  function useHint(key:string){
-   update(v=>edit(v,s.id,{hints:[...s.hints,key]}))
-   if(key==='음성')void say(item.en,p.prefs).catch(()=>{})
+   update(v=>{
+    const current=v.sessions[s.id]
+    if(!current||current.submitted||current.queue[current.cursor]?.id!==q.id)return v
+    return edit(v,s.id,{hints:[...current.hints,key]})
+   })
+ }
+ function playHint(){
+  if(audio==='playing'){silence();setAudio('idle');return}
+  setAudio('playing')
+  let counted=false
+  const heard=()=>{
+   if(!counted){counted=true;useHint('음성')}
+  }
+  // Some engines skip the start callback and only report elapsed time on end.
+  void say(item.en,p.prefs,{boundary:heard}).then(completed=>{
+   if(completed)heard()
+   setAudio('idle')
+  }).catch(()=>setAudio(counted?'interrupted':'blocked'))
  }
  return <div className="hint-box">
   <button className="text-action" onClick={()=>setExpanded(!expanded)} aria-expanded={expanded}><Lightbulb size={17}/> {expanded?'힌트 닫기':'힌트 보기'}{s.hints.length>0&&' · 사용함'}</button>
@@ -191,13 +208,15 @@ function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Que
     {!!hint.letters.length&&<button onClick={()=>useHint('글자')} disabled={more>=hint.letters.length}>{more?'다음 글자':'첫 글자'}</button>}
     {!!hint.length&&<button onClick={()=>useHint('길이')} disabled={has('길이')}>글자 수</button>}
     {!!hint.words.length&&<button onClick={()=>useHint('단어')} disabled={words>=hint.words.length}>단어 공개</button>}
-    {hint.audio&&<button onClick={()=>useHint('음성')}>발음 듣기</button>}
+    {hint.audio&&<button onClick={playHint}>{audio==='playing'?'힌트 재생 중지':'발음 듣기'}</button>}
     {hint.meaning&&<button onClick={()=>useHint('뜻')} disabled={has('뜻')}>일부 뜻</button>}
     {hint.grammar&&<button onClick={()=>useHint('문법')} disabled={has('문법')}>문법</button>}
     {hint.example&&<button onClick={()=>useHint('예문')} disabled={has('예문')}>예문</button>}
     {hint.tip&&<button onClick={()=>useHint('팁')} disabled={has('팁')}>학습 팁</button>}
     <button onClick={reveal}>정답 보기</button>
    </div>
+   {audio==='blocked'&&<small role="status">소리를 재생하지 못해 힌트 사용으로 기록하지 않았어요. 다시 눌러 보세요.</small>}
+   {audio==='interrupted'&&<small role="status">재생이 중간에 끊겼어요. 다시 들을 수 있어요.</small>}
    {!!more&&!!hint.letters.length&&<p>{hint.letters[Math.min(more,hint.letters.length)-1]}…</p>}{has('길이')&&!!hint.length&&<p>공백 포함 {hint.length}글자</p>}
    {!!words&&!!hint.words.length&&<p>{hint.words.slice(0,words).join(' ')}…</p>}
    {has('뜻')&&hint.meaning&&<p>{hint.meaning}</p>}

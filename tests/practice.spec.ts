@@ -431,3 +431,36 @@ test('F05 mobile flow keeps the answer and submit target above a reduced visual 
  await expect(page.locator('.study-footer')).toHaveCSS('position','static')
  await expect(page.locator('.study-shell')).toHaveCSS('padding-bottom','15px')
 })
+for(const plays of [false,true])test('F03, V06 — charge an audio hint only when speech starts, retry '+plays,async({page})=>{
+ const id=await seed(page,'spelling')
+ const hints=page.locator('.hint-box')
+ await button(page,'힌트 보기').click()
+ await page.evaluate(()=>{
+  const synth=window.speechSynthesis
+  let first=true
+  synth.speak=utterance=>{
+   if(first){
+    first=false
+    utterance.onerror?.({} as SpeechSynthesisErrorEvent)
+    return
+   }
+   utterance.onstart?.({} as SpeechSynthesisEvent)
+  }
+ })
+ await button(page,'발음 듣기').click()
+ await expect(hints.getByRole('status')).toContainText('힌트 사용으로 기록하지 않았어요')
+ await expect(hints).not.toContainText('사용함')
+ if(plays){
+  await button(page,'발음 듣기').click()
+  await expect(hints).toContainText('사용함')
+  await button(page,'힌트 재생 중지').click()
+  await expect(hints.getByRole('status')).toHaveCount(0)
+ }
+ await page.getByLabel('내 답').fill('coffee')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText(plays?'힌트와 함께 맞혔어요!':'정답이에요!')
+ await expect.poll(async()=>{
+  const profile=await guest(page)
+  return profile.attempts[profile.sessions[id]?.submitted??'']
+ }).toMatchObject({result:'correct',hint:plays,rating:plays?2:3})
+})

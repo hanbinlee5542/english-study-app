@@ -71,3 +71,71 @@ it('V04 — split very long custom text without losing accented characters or of
  expect(pieces.every(({text,start})=>text===sentence.slice(start,start+text.length)&&text.length<=155)).toBe(true)
  expect(pieces.map(v=>v.text).join(' ').replace(/\s+/g,' ')).toBe(sentence.replace(/\s+/g,' '))
 })
+it('V04 stops after a prolonged system pause and ignores late resume and end events',async()=>{
+ const active=setup(),elapsed=vi.fn()
+ const result=expect(say('Wait for me.',{...prefs,repeats:2},{elapsed})).rejects.toThrow('중단')
+ active[0].onstart!(pulse(0,0))
+ await vi.advanceTimersByTimeAsync(400)
+ active[0].onpause!(pulse(0,0))
+ await vi.advanceTimersByTimeAsync(800)
+ await result
+ active[0].onresume!(pulse(0,0))
+ active[0].onend!(pulse(0,0))
+ expect(active).toHaveLength(1)
+ expect(elapsed).toHaveBeenCalledExactlyOnceWith(400)
+})
+it('V04 detects a silently dropped queue after unlocking and excludes the hidden interval',async()=>{
+ const active=setup(),elapsed=vi.fn()
+ const page=Object.assign(new EventTarget(),{hidden:false})
+ vi.stubGlobal('document',page)
+ Object.assign(window.speechSynthesis,{speaking:true,pending:false})
+ const result=expect(say('We should be there by six.',prefs,{elapsed})).rejects.toThrow('중단')
+ active[0].onstart!(pulse(0,0))
+ await vi.advanceTimersByTimeAsync(500)
+ page.hidden=true
+ page.dispatchEvent(new Event('visibilitychange'))
+ await vi.advanceTimersByTimeAsync(3200)
+ Object.assign(window.speechSynthesis,{speaking:false})
+ page.hidden=false
+ page.dispatchEvent(new Event('visibilitychange'))
+ await vi.advanceTimersByTimeAsync(300)
+ await result
+ expect(elapsed).toHaveBeenCalledExactlyOnceWith(500)
+ expect(vi.getTimerCount()).toBe(0)
+})
+it('V03, V06 does not unlock grading on a silent end without playback evidence',async()=>{
+ const active=setup(),elapsed=vi.fn()
+ const result=expect(say('Hello.',prefs,{elapsed})).rejects.toThrow('재생할 수 없어요')
+ active[0].onend!(pulse(0,0))
+ await result
+ expect(elapsed).not.toHaveBeenCalled()
+})
+it('V04 clears a lingering browser pause before starting a new utterance',async()=>{
+ const active=setup()
+ const resume=vi.fn(()=>Object.assign(window.speechSynthesis,{paused:false}))
+ Object.assign(window.speechSynthesis,{paused:true,resume})
+ const result=say('Coffee.',prefs)
+ expect(resume).toHaveBeenCalledOnce()
+ active[0].onstart!(pulse(0,0))
+ active[0].onend!(pulse(0,0))
+ expect(await result).toBe(true)
+})
+
+it('V04 does not stop a working engine on visibility changes and accepts a queued completion',async()=>{
+ const active=setup(),elapsed=vi.fn()
+ const page=Object.assign(new EventTarget(),{hidden:false})
+ vi.stubGlobal('document',page)
+ Object.assign(window.speechSynthesis,{speaking:true,pending:false})
+ const result=say('We should be there by six.',prefs,{elapsed})
+ active[0].onstart!(pulse(0,0))
+ page.hidden=true
+ page.dispatchEvent(new Event('visibilitychange'))
+ await vi.advanceTimersByTimeAsync(1000)
+ page.hidden=false
+ page.dispatchEvent(new Event('visibilitychange'))
+ await vi.advanceTimersByTimeAsync(300)
+ active[0].onend!(pulse(0,0))
+ expect(await result).toBe(true)
+ expect(elapsed).toHaveBeenCalledExactlyOnceWith(1300)
+ expect(vi.getTimerCount()).toBe(0)
+})

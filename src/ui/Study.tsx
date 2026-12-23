@@ -35,6 +35,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const [audioError,setAudioError]=useState(false)
  const [heard,setHeard]=useState(false)
  const [playing,setPlaying]=useState(false)
+ const playback=useRef(0)
  const [modal,setModal]=useState<'exit'|'help'|null>(null)
  const [hintPanel,setHintPanel]=useState(false)
  const options=useRef<HTMLDivElement>(null)
@@ -63,9 +64,16 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   submitButton.current?.focus({preventScroll:true})
  }
  const play=(speed=1)=>{
+  const request=++playback.current
   setAudioError(false)
   setPlaying(true)
-  say(item.en,prefs,{speed}).then(completed=>{if(completed)setHeard(true)}).catch(()=>setAudioError(true)).finally(()=>setPlaying(false))
+  say(item.en,prefs,{speed}).then(completed=>{
+    if(completed&&playback.current===request)setHeard(true)
+  }).catch(()=>{
+    if(playback.current===request)setAudioError(true)
+  }).finally(()=>{
+    if(playback.current===request)setPlaying(false)
+  })
  }
  const flushTime=useStudyTimer(!modal&&!overlay,s.id,a?undefined:q.id)
  const fallback=()=>{
@@ -141,7 +149,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
        {masked&&masked.includes('_____')&&<span lang="en">{masked}</span>}
        {visible&&item.example&&<span lang="en">{item.example}</span>}
       </div>}
-     {audioError&&<p role="status" className="sub">음성을 재생하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.</p>}
+     {audioError&&<p role="status" className="sub">{listening?'음성을 재생하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.':'음성을 재생하지 못했어요. 듣기 버튼을 눌러 다시 시도할 수 있어요.'}</p>}
      {choice?<div ref={options} className={'choices'+(item.level>=5?' long':'')}>{q.choices.map((option,i)=><button key={option} aria-pressed={s.draft===option} onClick={()=>choose(i)}><span>{i+1}{s.draft===option&&<Check size={14} aria-hidden/>}</span>{option}</button>)}</div>:
       q.type==='order'?<div className="sorter">
        <div className="drop-zone" aria-label="완성 중인 문장">{s.order.length===0?<span className="sub">아래 단어를 선택해 문장을 완성하세요.</span>:

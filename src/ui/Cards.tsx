@@ -4,12 +4,12 @@ import {useApp,useStudyTimer} from '../app'
 import { type Item } from '../domain/model'
 import {shuffle} from '../domain/plan'
 import {inSense,savedItem} from '../domain/senses'
-import {say,silence,voices} from '../voice'
+import {say,silence,voices,SpeechInterrupted} from '../voice'
 import {elapsedByDay} from '../domain/activity'
 import {makeList,rememberList,rememberedList,readPosition,rememberPosition} from '../storage/player'
 import {Empty,Listen,Save,Toggle} from './primitives'
 export function Cards(){
- const {route,playlist,items,go,profile,changePrefs,setOverlay,notify,tick,cloud,overlay}=useApp()
+ const {route,playlist,items,go,profile,changePrefs,setOverlay,tick,cloud,overlay}=useApp()
  const audio=route.page==='player'
  const view=audio?'player':'cards'
  const owner=cloud.user.id
@@ -21,16 +21,26 @@ export function Cards(){
  const [position,setPosition]=useState(()=>audio?readPosition(owner,list.map(i=>i.id)):0)
  const [flip,setFlip]=useState(false),[playing,setPlaying]=useState(false)
  const [finished,setFinished]=useState(false),[ko,setKo]=useState(false)
+ const [audioNote,setAudioNote]=useState('')
+ const textOnly=useRef(false)
  const [marker,setMarker]=useState([0,0])
  const [review,setReview]=useState<string[]>([])
  const item=list[position]
  const touch=useRef(0)
  useStudyTimer(!audio&&!finished&&!!item&&!overlay)
+ function togglePlayback(){
+  if(!playing){
+   setAudioNote('')
+   textOnly.current=false
+  }
+  setPlaying(!playing)
+ }
  function seek(i:number){
   if(i<0||i===position&&!finished)return
   silence()
   setFlip(false)
   if(audio)rememberPosition(owner,list[i]?.id)
+  if(!playing)setAudioNote('')
   if(i>=list.length){setPlaying(false);setFinished(true)}
   else{setFinished(false);setPosition(Math.max(0,i))}
  }
@@ -39,20 +49,34 @@ export function Cards(){
    let live=true
    rememberPosition(owner,item.id)
    const elapsed=(ms:number)=>tick(elapsedByDay(ms))
-   const interrupted=()=>{if(live)setPlaying(false)}
+   const interrupted=()=>{
+     if(!live)return
+     setPlaying(false)
+     setAudioNote('재생이 중단됐어요. 재생을 누르면 이 표현부터 다시 들을 수 있어요.')
+   }
+   let timer:ReturnType<typeof setTimeout>|undefined
+   const delay=(n:number)=>new Promise<void>(resolve=>{timer=setTimeout(resolve,n)})
    window.addEventListener('pagehide',interrupted)
    const run=async()=>{
     const prefs=profile.prefs
     const english=()=>say(item.en,prefs,{elapsed,chunks:item.chunks?.map(([part])=>part),boundary:(start,length)=>{if(live)setMarker([start,start+length])}})
-    const delay=(n:number)=>new Promise<void>(r=>setTimeout(r,n))
     setKo(false)
     if(!await english()||!live){interrupted();return}
     setMarker([0,0])
     if(prefs.bilingual&&item.ko){
       setKo(true)
-      if(voices(true).length){
-       if(!await say(item.ko,prefs,{ko:true,once:true,elapsed})||!live){interrupted();return}
-      }else await delay(Math.max(1400,item.ko.length*120))
+      const showTranslation=()=>delay(Math.min(15000,Math.max(1400,item.ko.length*120)))
+      if(!textOnly.current&&voices(true).some(v=>navigator.onLine!==false||v.localService)){
+       try{
+        if(!await say(item.ko,prefs,{ko:true,once:true,elapsed})||!live){interrupted();return}
+       }catch(error){
+        if(!live)return
+        if(error instanceof SpeechInterrupted){interrupted();return}
+        textOnly.current=true
+        setAudioNote('한국어 음성을 재생할 수 없어 번역을 화면에 표시해요.')
+        await showTranslation()
+       }
+      }else await showTranslation()
       if(!live)return
       setKo(false)
       if(!await english()||!live){interrupted();return}
@@ -61,8 +85,13 @@ export function Cards(){
     await delay(500)
     if(live)seek(position+1)
    }
-   run().catch(()=>{if(live){setPlaying(false);notify('음성 재생이 중단됐어요. 이 표현에서 다시 시작할 수 있어요.')}})
-   return ()=>{live=false;window.removeEventListener('pagehide',interrupted);silence();setMarker([0,0]);setKo(false)}
+   run().catch(error=>{
+    if(!live)return
+    if(error instanceof SpeechInterrupted){interrupted();return}
+    setPlaying(false)
+    setAudioNote('영어 음성을 재생하지 못했어요. 기기의 미국식 영어 음성을 확인하고 다시 시도해 주세요.')
+   })
+   return ()=>{live=false;clearTimeout(timer);window.removeEventListener('pagehide',interrupted);silence();setMarker([0,0]);setKo(false)}
  },[audio,playing,position,item?.id,item?.en,item?.ko,profile.prefs.bilingual,owner,tick])
  useEffect(()=>{
    const handler=(e:KeyboardEvent)=>{
@@ -71,7 +100,7 @@ export function Cards(){
     if(e.key==='ArrowLeft')seek(position-1)
     if(e.code==='Space'&&!(e.target instanceof HTMLButtonElement)){
       e.preventDefault()
-      if(!finished){if(audio)setPlaying(!playing);else setFlip(!flip)}
+      if(!finished){if(audio)togglePlayback();else setFlip(!flip)}
     }
    }
    window.addEventListener('keydown',handler)
@@ -80,6 +109,7 @@ export function Cards(){
  const reset=(newIds:string[])=>{
   const available=new Map(list.map(i=>[i.id,i]))
   const next=makeList(owner,view,newIds.map(id=>available.get(id)).filter((i):i is Item=>!!i))
+  setAudioNote('')
   setSelection(next)
   setPosition(0);setFinished(false);setReview([]);setFlip(false)
   rememberList(next,true)
@@ -104,12 +134,13 @@ export function Cards(){
      </button>
      <div className="center-row">
       <button className="icon" onClick={()=>seek(position-1)} aria-label="이전 표현" disabled={position===0}><ChevronLeft/></button>
-      {audio?<button className="primary" onClick={()=>setPlaying(!playing)}>{playing?<><Pause size={19}/>일시 정지</>:<><Play size={19}/>재생</>}</button>:<>
+      {audio?<button className="primary" onClick={togglePlayback}>{playing?<><Pause size={19}/>일시 정지</>:<><Play size={19}/>재생</>}</button>:<>
        <button className="minor" onClick={()=>{if(!review.includes(item.id))setReview([...review,item.id]);seek(position+1)}}>다시 볼래요</button>
        <button className="secondary" onClick={()=>{setReview(review.filter(id=>id!==item.id));seek(position+1)}}>알아요</button></>}
       <button className="icon" onClick={()=>seek(position+1)} aria-label="다음 표현"><ChevronRight/></button>
      </div>
-     {audio?<Toggle label="영어 → 한국어 → 영어" note="한국어 음성이 없으면 번역을 화면에 표시해요. 화면이 잠기면 기기에 따라 재생이 중단될 수 있어요." checked={profile.prefs.bilingual} onChange={bilingual=>changePrefs({bilingual})}/>:<button className="text-action" onClick={()=>setOverlay({type:'detail',item})}>상세 보기</button>}
+     {audio&&audioNote&&<small role="status">{audioNote}</small>}
+     {audio?<Toggle label="영어 → 한국어 → 영어" note="한국어 음성이 없으면 번역을 화면에 표시해요. 화면이 잠기면 기기에 따라 재생이 중단될 수 있어요." checked={profile.prefs.bilingual} onChange={bilingual=>{setAudioNote('');textOnly.current=false;changePrefs({bilingual})}}/>:<button className="text-action" onClick={()=>setOverlay({type:'detail',item})}>상세 보기</button>}
     </>}
    </article>
  </main>

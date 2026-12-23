@@ -28,7 +28,7 @@ async function seed(page:Page,type:Task,item=getItem(type),lead?:Task){
   }})
   Object.defineProperty(window,'speechSynthesis',{value:{
     getVoices:()=>[{localService:true,lang:'en-US',voiceURI:'en'}],
-    speak:(u:{text:string,onend:()=>void})=>{w.testSound.push(u.text);setTimeout(()=>u.onend(),60)},
+    speak:(u:{text:string,onstart:()=>void,onend:()=>void})=>{w.testSound.push(u.text);u.onstart();setTimeout(()=>u.onend(),60)},
     cancel:()=>{},addEventListener:()=>{},removeEventListener:()=>{}
   }})
   Object.defineProperty(window,'SpeechRecognition',{value:class {

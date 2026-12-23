@@ -5,7 +5,7 @@ import {dateKey, initialProfile,grades,type Profile} from '../domain/model'
 import {downloadFile,verify} from '../storage/db'
 import {useOffline,refreshOffline} from '../storage/offline'
 import {mergeBackup} from '../storage/merge'
-import {say,voices} from '../voice'
+import {preferredVoice,say,silence,voices} from '../voice'
 import {Dialog,LinkRow,Toggle} from './primitives'
 import {Connection,ConflictList} from './Cloud'
 import '../styles/settings.css'
@@ -44,8 +44,19 @@ function Schedule(){
  </section>
 }
 function Sound(){
- const {profile:{prefs},changePrefs}=useApp()
+ const {profile:{prefs},changePrefs,online}=useApp()
  const [list,setList]=useState(()=>voices())
+ const [preview,setPreview]=useState(false)
+ const supported=!!(window.speechSynthesis&&window.SpeechSynthesisUtterance)
+ const selected=preferredVoice(list,prefs.voice,online)
+ const option=list.some(v=>v.voiceURI===prefs.voice)?prefs.voice:''
+ const voiceLabel=(v:SpeechSynthesisVoice)=>v.name+(v.localService?' · 기기 내장':' · 온라인')
+ function sample(){
+   setError('')
+   if(preview){silence();return}
+   setPreview(true)
+   void say('Take your time.',prefs,{once:true}).catch(()=>setError('미국식 영어 음성을 사용할 수 없어요. 기기의 음성 설정을 확인해 주세요.')).finally(()=>setPreview(false))
+ }
  const [error,setError]=useState('')
  useEffect(()=>{
    const update=()=>setList(voices())
@@ -54,12 +65,21 @@ function Sound(){
  },[])
  return <section className="paper pad stack">
    <h2><Headphones/>음성</h2>
-   <label>미국식 영어 음성<select value={prefs.voice} onChange={e=>changePrefs({voice:e.target.value})}><option value="">기기 추천 음성</option>
-    {list.map(v=><option value={v.voiceURI} key={v.voiceURI}>{v.name}{v.localService?' · 기기 내장':''}</option>)}
-   </select></label>
+   {list.length>1?<label>미국식 영어 음성<select value={option} onChange={e=>{
+     silence()
+     setError('')
+     changePrefs({voice:e.target.value})
+   }}><option value="">기기 추천 음성</option>
+    {list.map(v=><option value={v.voiceURI} key={v.voiceURI} disabled={!online&&!v.localService}>{voiceLabel(v)}</option>)}
+   </select></label>:<div className="stack tight"><strong>미국식 영어 음성</strong>
+    {list.length===1?<p>{voiceLabel(list[0])}</p>:<small>{!supported?'이 브라우저는 음성 재생을 지원하지 않아요.':'목록을 불러오지 못하면 기기의 기본 설정으로 재생을 시도해요.'}</small>}
+   </div>}
+   {list.length>0&&!selected?<small role="status">오프라인에서 사용할 수 있는 미국식 영어 음성이 없어요.</small>:
+     selected&&prefs.voice&&selected.voiceURI!==prefs.voice?<small role="status">저장된 음성을 사용할 수 없어 {selected.name} 음성으로 재생해요.</small>:null}
+   {selected&&!selected.localService&&<small>온라인 음성은 재생할 텍스트를 기기의 음성 서비스로 전송할 수 있어요.</small>}
    <label>재생 속도 · {prefs.audioRate.toFixed(1)}배<input type="range" value={prefs.audioRate} onChange={e=>changePrefs({audioRate:+e.target.value})} min=".5" max="1.5" step=".1"/></label>
    <div className="spread wrap"><span>반복 재생</span><div className="chips">{[1,2,3,4,5].map(n=><button key={n} aria-pressed={prefs.repeats===n} onClick={()=>changePrefs({repeats:n})}>{n}회</button>)}</div></div>
-   <button className="secondary" onClick={()=>{setError('');void say('Take your time.',prefs).catch(()=>setError('미국식 영어 음성을 사용할 수 없어요. 기기의 음성 설정을 확인해 주세요.'))}}><Volume2 size={18}/>미리 듣기</button>
+   <button className="secondary" disabled={!supported||list.length>0&&!selected} onClick={sample}><Volume2 size={18}/>{preview?'미리 듣기 중지':'미리 듣기'}</button>
    {error&&<p role="alert" className="danger">{error}</p>}
    <hr/>
    <Toggle label="문제 자동 재생" note="영어가 보이는 문제에서 발음을 들려줘요." checked={prefs.playQuestion} onChange={playQuestion=>changePrefs({playQuestion})}/>

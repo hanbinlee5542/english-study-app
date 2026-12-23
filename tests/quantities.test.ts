@@ -1,0 +1,64 @@
+import {expect,it} from 'vitest'
+import {alignment,check,contrastWords,semanticDifference} from '../src/domain/grade'
+import {standardizedNumbers} from '../src/domain/quantities'
+import type {Item} from '../src/domain/model'
+import {question} from '../src/domain/plan'
+
+const item:Item={id:'sample',en:'I need one hundred labels.',ko:'라벨이 백 장 필요해요.',level:3,grade:2,topic:'일상'}
+const writing=question(item,'write',[item])
+const dictation=question(item,'dictate',[item])
+
+it('F01, P07 matches cardinal expressions without rounding or ignoring the sign',()=>{
+ for(const [spoken,digits] of [
+  ['one hundred','100'],['a hundred and twenty-six','126'],['one hundred twenty six','126'],
+  ['five thousand six hundred and forty','5,640'],['a thousand and one','1,001'],
+  ['one hundred and three thousand two hundred nine','103209'],
+  ['minus five','-5'],['negative two point zero five','-2.05'],
+  ['a two-hour trip','a 2-hour trip'],['a twenty-five-year-old','a 25-year-old'],
+  ['zero point one zero','0.10'],['twenty-two','22'],["three o'clock",'3:00'],
+  ['three thirty p.m.','3:30 PM'],['ten am','10:00 a.m.'],["eleven o'clock at night",'11:00 at night']
+ ]){
+  const target={...item,en:'We said '+spoken+'.'}
+  expect(check(target,dictation,'We said '+digits+'.'),spoken).toBe('correct')
+  expect(check(target,dictation,'We said '+digits+'.',true),spoken).toBe('wrong')
+ }
+ for(const [source,expected] of [
+  ['a deal','a deal'],['one and two','1 and 2'],['one one zero','1 1 0'],
+  ['three thousand and five thousand','3000 and 5000'],['minus','minus'],
+  ['negative results','negative results'],['one hundred and one hundred','100 and 100'],
+  ['five minutes','5 minutes'],['not one','not 1'],['a million','a million'],
+  ['003','003'],['the twenty-second','the twenty-second'],['1,2','1,2']
+ ])expect(standardizedNumbers(source),source).toBe(expected)
+ expect(check(item,dictation,'I need 1 labels.')).toBe('wrong')
+ expect(check(item,writing,'I need 100 labels.')).toBe('correct')
+})
+
+it('F01, F02 avoids definitive feedback based on unlike quantities or reordered clauses',()=>{
+ for(const [left,right] of [
+  ['It takes one hour.','It takes sixty minutes.'],
+  ['I paid 500 cents.','I paid five dollars.'],
+  ['At 3:00 pm.','At 15:00.'],['At 9:00.','At nine.'],
+  ['This costs $1.00.','This costs $1.'],
+  ['We have two cats and three dogs.','We have three dogs and two cats.']
+ ]){
+  expect(semanticDifference(left,right),left).toBeUndefined()
+  expect(check({...item,en:left},writing,right)).toBe('self')
+ }
+ for(const [left,right] of [
+  ['It takes two hours.','It takes three hours.'],['At 3:00 pm.','At 3:00 am.'],
+  ['At 3:15.','At 3:50.'],['It is minus five degrees.','It is five degrees.'],
+  ['The code is 023.','The code is 23.'],['She paid $1,500.','She paid $1.50.']
+ ]){
+  expect(semanticDifference(left,right),left).toBe('number')
+  expect(check({...item,en:left},writing,right)).toBe('wrong')
+ }
+})
+it('P07 keeps a multiword quantity intact in partial dictation feedback',()=>{
+ const source="I've packed one hundred and fifty cards."
+ const target='I have packed 150 books.'
+ const diff=alignment(source,target)
+ expect(diff.filter(d=>d.type!=='same')).toEqual([{type:'typo',from:'cards',to:'books'}])
+ expect(contrastWords(source,diff,'from')?.filter(p=>p.highlight)).toEqual([{word:'cards.',highlight:true}])
+ const error=alignment('She has thirty two bags.','She has 23 bags.')
+ expect(contrastWords('She has thirty two bags.',error,'from')?.filter(p=>p.highlight).map(p=>p.word)).toEqual(['thirty','two'])
+})

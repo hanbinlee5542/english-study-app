@@ -1,5 +1,6 @@
 import {pictureData} from '../content/scenes'
 import {standardSpelling} from '../content/spelling'
+import {standardizedNumbers,numericUnits,quantitiesDiffer} from './quantities'
 import type { Item, Question, Task, Attempt } from './model'
 
 import { asWords, normalize, tidy } from './normalize'
@@ -32,20 +33,12 @@ export function imageConcepts(item:Item,answer:string){
 }
 export const isOpen=(type:Task)=>['describe','write','speak','meaning'].includes(type)
 
-const quantities='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ')
-const tens='- - twenty thirty forty fifty sixty seventy eighty ninety'.split(' ')
-function standardizedNumbers(text:string){
- return text.replace(/\b\d{1,3}(?:,\d{3})+\b/g,n=>n.replaceAll(',',''))
-  .replace(/\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:[ -](one|two|three|four|five|six|seven|eight|nine))?\b/g,(_,a:string,b:string)=>String(tens.indexOf(a)*10+(b?quantities.indexOf(b):0)))
-  .replace(/\b[a-z]+\b/g,word=>{const n=quantities.indexOf(word);return n<0?word:String(n)})
-}
 export function semanticDifference(value:string,target:string){
  const a=standardizedNumbers(standardSpelling(normalize(value))),b=standardizedNumbers(standardSpelling(normalize(target)))
  const negative=/\b(no|not|never|cannot|nothing|nobody|none|neither|nowhere|without)\b/
- const numbers=(s:string)=>s.match(/[+-]?\b\d+(?:\.\d+)?\b/g)?.join(' ')??''
  const positive=(s:string)=>s.replace(/\b(?:do|does|did) not\b/g,'').replace(/\bcannot\b/g,'can').replace(/\b(?:never|not|no)\b/g,'').replace(/\s+/g,' ').trim()
  if(negative.test(a)!==negative.test(b)&&positive(a)===positive(b))return 'negative'
- if(numbers(a)&&numbers(b)&&numbers(a)!==numbers(b))return 'number'
+ if(quantitiesDiffer(a,b))return 'number'
 }
 export function strictFor(type:Task,enabled:boolean){
  return enabled&&!['choice','listen','order','speak','repeat','meaning'].includes(type)
@@ -81,13 +74,17 @@ export function check(item:Item,q:Question,value:string,strict=false):Attempt['r
 export type Diff={from:string,to:string,type:'same'|'missing'|'extra'|'typo'}
 // Levenshtein alignment keeps a single omission from shifting the rest of a sentence.
 export function alignment(input:string,target:string,letters=false,strict=false):Diff[]{
- const units=(s:string)=>letters?[...normalize(s,strict)]:asWords(normalize(s,strict)).filter(Boolean)
- const a=units(input),b=units(target)
+ const units=(s:string)=>{
+  const text=normalize(s,strict)
+  if(letters||strict){
+   const raw=letters?[...text]:asWords(text).filter(Boolean)
+   return {raw,keys:raw}
+  }
+  const parts=numericUnits(text)
+  return {raw:parts.map(p=>p.source),keys:parts.map(p=>standardSpelling(p.key))}
+ }
+ const {raw:a,keys:left}=units(input),{raw:b,keys:right}=units(target)
  if(a.length*b.length>200000)return [{from:input,to:target,type:'typo'}]
- // Keep the typed words for feedback, but don't flag accepted spellings
- // as a second mistake when the learner missed a different word.
- const key=(token:string)=>standardizedNumbers(standardSpelling(token))
- const left=letters||strict?a:a.map(key),right=letters||strict?b:b.map(key)
  const grid=Array.from({length:a.length+1},(_,i)=>Array.from({length:b.length+1},(_,j)=>i+j))
  for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){
   grid[i][j]=Math.min(grid[i-1][j]+1,grid[i][j-1]+1,grid[i-1][j-1]+Number(left[i-1]!==right[j-1]))
@@ -115,7 +112,7 @@ export function closestExample(value:string, examples:string[], strict=false,let
 // Keep the original case and contractions when markings use the normalized alignment.
 export function contrastWords(text:string,diff:Diff[],side:'from'|'to',strict=false) {
  const source=asWords(text)
- const parts=diff.filter(d=>d[side])
+ const parts=diff.flatMap(d=>d[side]?asWords(d[side]).map(()=>d):[])
  const normalized=asWords(normalize(text,strict))
  const count=source.map(token=>asWords(normalize(token,strict)).length)
  if(parts.length!==normalized.length||count.reduce((n,k)=>n+k,0)!==normalized.length)return

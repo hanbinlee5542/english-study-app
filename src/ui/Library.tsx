@@ -88,7 +88,7 @@ export function Words(){
      <div className="tabs" role="group" aria-label="자료 범위">{tabs.map((label,i)=><button aria-pressed={i===tab} onClick={()=>switchTab(i)} key={label}>{label}</button>)}</div>
      <div className="stack tight">
      <div className="row filters">
-      <div className="search"><Search size={18}/><input type="search" aria-label="단어장 검색" placeholder={isGrammar?'문법이나 예문 검색':'영어, 뜻, 메모 검색'} value={query} onChange={e=>{setQuery(e.target.value);setExamples(false);setMax(25)}}/></div>
+      <div className="search"><Search size={18}/><input type="search" aria-label="단어장 검색" placeholder={isGrammar?'문법, 영어 단어, 예문 검색':'영어, 뜻, 메모 검색'} value={query} onChange={e=>{setQuery(e.target.value);setExamples(false);setMax(25)}}/></div>
       {!isGrammar&&<button aria-expanded={filter} className={'minor'+(advanced?' applied':'')} onClick={()=>setFilter(!filter)}><Filter size={17}/>필터</button>}
      </div>
      {!isGrammar&&(all||saved.length>0)&&<div className="chips library-kinds" role="group" aria-label="자료 종류">

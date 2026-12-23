@@ -1,6 +1,6 @@
 import {expect,it} from 'vitest'
 import {readdirSync,readFileSync} from 'node:fs'
-import {grammarIndex,grammar} from '../src/content/grammar'
+import {grammarIndex,grammar,grammarFor,searchGrammar,wordTopics} from '../src/content/grammar'
 import {decodeLessons} from '../src/content/lessons'
 import {baseItems,loadLexicon,loadLessons} from '../src/content/bank'
 import {emptyMeta,itemSchema,initialConfig,initialProfile,levels,profileSchema,type Profile} from '../src/domain/model'
@@ -36,6 +36,32 @@ it('validates all content and stable IDs',()=>{
   }
  }
  for(const [n,name] of levels.entries())expect(baseItems.filter(i=>i.level===n+1).length,name).toBeGreaterThanOrEqual(10)
+})
+
+it('C06 links words by sense and prioritizes matching topics in grammar searches',()=>{
+ const linked=new Set<string>()
+ for(const {topic,en,pos,ko} of wordTopics){
+  expect(grammarIndex.has(topic),topic).toBe(true)
+  const words=formCandidates(en).filter(i=>i.en.toLowerCase()===en&&i.pos===pos&&(!ko||i.ko===ko))
+  expect(words.length,en+' '+pos+' '+ko).toBeGreaterThan(0)
+  for(const item of words){
+   const key=item.id+' '+item.ko
+   expect(linked.has(key),key).toBe(false)
+   linked.add(key)
+   expect(grammarFor(item),key).toBe(topic)
+  }
+  expect(searchGrammar(en).map(r=>r[0]),en).toContain(topic)
+ }
+ expect(linked.size).toBeGreaterThanOrEqual(130)
+ const can=findWord('can')!
+ expect(grammarFor(can)).toBe('조동사')
+ expect(grammarFor(inSense(can,'~해도 되다'))).toBe('가능성과 허락')
+ expect(grammarFor(inSense(can,'캔'))).toBeUndefined()
+ expect(grammarFor({...can,id:'personal-word'})).toBeUndefined()
+ expect(searchGrammar('  YOURSELVES ')[0][0]).toBe('재귀대명사')
+ expect(searchGrammar('셀수없는명사')[0][0]).toBe('셀 수 없는 명사')
+ expect(searchGrammar('I')[0][0]).toBe('인칭대명사')
+ expect(searchGrammar('I')).toHaveLength(grammar.filter(row=>row[0]==='인칭대명사'||/\bi\b/i.test(row.join(' '))).length)
 })
 
 it('C06 links selected grammar topics to a definition and a bilingual example',()=>{

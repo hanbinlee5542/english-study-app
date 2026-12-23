@@ -14,6 +14,10 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 - 미국식 발음은 `cmu-pronouncing-dictionary`의 CMUdict 기호를 IPA로 변환하고 `content/pronunciation.txt` 및 뜻별 표기로 보정한다. 강세와 음절 위치는 근사값이다. 원자료 고지와 이용 조건은 [패키지별 고지](../public/licenses/packages.txt)에 포함한다.
 - 빌드에서 `public/data/words.tsv`와 [수량 보고서](../public/data/lexicon.json)를 다시 생성한다. 철자 수, 활용형을 합친 표제어 수, 등급별 수, 발음 누락 수를 구분한다.
 
+### 단어에서 문법으로 이동
+
+`src/content/grammar.ts`에 구조와 우리말 설명, 영어 예문과 번역을 등록한다. `src/content/grammar-words.txt`는 문법 항목 이름과 품사, 연결할 단어를 지정한다. 한 품사에도 용법이 여러 개라면 `can:할_수_있다`처럼 대표 뜻까지 지정한다. 문법 사전에서 영어 단어를 검색하면 이 연결을 먼저 보여 준다. 단어 해설에서는 현재 선택한 품사와 뜻에 맞는 경우에만 문법 링크를 제공한다. 개인 자료에는 자동으로 붙이지 않는다. 테스트가 연결되지 않는 단어와 같은 뜻을 중복해서 연결한 경우를 검사한다.
+
 ### 발음과 품사 확인
 
 CMUdict에 발음이 여러 개 있는 경우 첫 항목이 학습 중인 품사와 다를 수 있다. [graduate](https://dictionary.cambridge.org/us/pronunciation/english/graduate)의 마지막 모음과 [perfect](https://dictionary.cambridge.org/us/pronunciation/english/perfect)의 품사별 강세를 미국식 발음과 대조했다. [accent](https://dictionary.cambridge.org/pronunciation/english/accent), [survey](https://dictionary.cambridge.org/us/pronunciation/english/survey), [impact](https://dictionary.cambridge.org/us/dictionary/english/impact), [transfer](https://dictionary.cambridge.org/pronunciation/english/transfer)도 대조해 뜻별로 대표 발음을 정했다. 표기는 학습용으로 단순화했다. 같은 품사에도 여러 발음이 가능하며 기기 음성이 모든 단독 단어의 문맥을 구분하지 못할 수 있다.

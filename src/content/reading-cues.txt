@@ -341,3 +341,11 @@ crazy|열광하는|@ about
 crazy|말도 안 되는|@ idea/plan
 social|사교적인|@ person;very @ $
 social|사회의|@ worker/workers/issue/issues/services/problems/problem/change
+against|반대하여|vote/voted/voting/votes @;@ the proposal/plan
+against|기대어|lean/leaned/leaning/leans @
+against|맞서|play/played/playing/compete/competed @
+against|대조하여|@ real-world data;@ the actual costs
+throughout|내내|@ the day/year/movie/night/week/month/journey/meeting/morning/afternoon;@ my life
+throughout|도처에|@ the world/country/city/region/park
+though|그렇지만|@ $
+though|비록 이지만|even @;@ i/you/he/she/it/we/they/the

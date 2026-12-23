@@ -1,0 +1,34 @@
+myself|I made this cake myself.|이 케이크는 제가 직접 만들었어요.|문장 끝에 두면 ‘내가 직접’ 했다는 뜻이 강조돼요.|by myself 나 혼자
+yourself|Can you see yourself in the mirror?|거울에 네 모습이 보여?|상대가 한 사람일 때는 yourself를 써요. 여러 사람에게 말할 때는 yourselves를 써요.
+himself|He taught himself to play the guitar.|그는 혼자 힘으로 기타 연주를 배웠어요.|teach oneself to 뒤에 동사원형을 붙이면 스스로 어떤 기술을 익혔다는 뜻이에요.
+herself|She introduced herself to the class.|그녀는 반 친구들에게 자기소개를 했어요.|자기 자신을 소개할 때는 주어에 맞는 재귀대명사를 introduce 뒤에 붙여요.
+itself|The door closed by itself.|문이 저절로 닫혔어요.|by itself는 외부에서 손을 대지 않아도 저절로 일어나는 일을 설명할 수 있어요.
+ourselves|We took a picture of ourselves.|우리는 우리 모습을 사진으로 찍었어요.
+yourselves|Did you two make this table yourselves?|너희 둘이 직접 이 탁자를 만든 거야?|두 명 이상에게 직접 했는지를 물을 때 쓰는 형태예요.|help yourselves 마음껏 드세요
+themselves|The children packed their bags themselves.|아이들이 직접 자기 가방을 챙겼어요.
+anybody|Does anybody have a pen?|누구 펜 있으세요?|의문문에서 불특정한 사람을 물을 수 있어요. anybody가 주어라서 does를 써요.
+none|None of us knew the answer.|우리 중 아무도 답을 몰랐어요.|특정 집단에서 하나도 없을 때 none of 뒤에 복수 명사나 us, them 등을 붙여요.
+whatever|Choose whatever you like.|마음에 드는 건 뭐든 고르세요.|whatever you like는 마음에 드는 것이라면 무엇이든 된다는 뜻이에요.
+above|A lamp hangs above the table.|탁자 위쪽에 조명이 매달려 있어요.|닿아 있지 않아도 더 높은 위치에 있으면 above를 쓸 수 있어요.
+below|We live on the floor below you.|우리는 댁보다 한 층 아래에 살아요.
+underneath|I found my glasses underneath the newspaper.|신문지 바로 밑에서 안경을 찾았어요.
+among|I spotted my sister among the fans.|팬들 사이에서 제 여동생을 발견했어요.|여럿에 둘러싸여 있을 때 그 집단 앞에 among을 써요.
+opposite|There's a park opposite the library.|도서관 맞은편에 공원이 있어요.|건물이나 길 건너편의 장소를 가리켜요.|across from the library 도서관 맞은편에
+beyond|You can see the ocean beyond the hills.|언덕 너머로 바다가 보여요.
+toward|A dog ran toward me.|개 한 마리가 제 쪽으로 달려왔어요.|도착 여부와 관계없이 움직이는 방향을 나타내요.
+onto|The cat jumped onto my lap.|고양이가 제 무릎 위로 뛰어올랐어요.|방향이 있는 움직임에는 onto를, 이미 위에 있는 위치에는 on을 쓸 수 있어요.
+except|We're open every day except Monday.|월요일만 빼고 매일 문을 열어요.
+within|We'll reply within two days.|이틀 안에 답변을 드릴게요.|기준이 되는 기간이 끝나기 전에 할 거라는 뜻이에요.
+than|This box is lighter than that one.|이 상자가 저것보다 가벼워요.|비교급 다음에 than을 쓰고 비교 대상을 붙여요.
+upon|She placed the ring upon the table.|그녀는 탁자 위에 반지를 놓았어요.|on보다 문어적인 느낌을 줄 수 있어요.
+per|You can borrow three books per person.|한 사람당 책을 세 권 빌릴 수 있어요.|per 뒤에 단위를 나타내는 단수 명사를 써요.|per hour 시간당
+although|Although it was late, the cafe was full.|늦은 시간이었지만 카페에는 손님이 가득했어요.|although가 이끄는 절이 앞에 오면 보통 쉼표 뒤에 주절을 이어 써요.
+unless|I won't go unless you come with me.|같이 가 주지 않으면 나도 안 갈 거야.|unless는 ‘~하지 않는 한’이라는 조건을 담고 있어요.
+whether|I don't know whether the bus stops here.|버스가 여기에 서는지 모르겠어요.|서술문 속에 들어간 질문은 whether 뒤에 주어와 동사 순서로 말해요.
+whenever|I call my parents whenever I have time.|시간이 날 때마다 부모님께 전화해요.
+wherever|I take this notebook wherever I go.|어디를 가든 이 공책을 가지고 다녀요.
+might|I might be a little late.|조금 늦을지도 몰라요.|확실하지 않은 가능성을 나타낼 때 might 뒤에 동사원형을 써요.
+shall|Shall we sit by the window?|창가에 앉을까요?|Shall we로 시작하면 상대에게 함께 할 일을 제안할 수 있어요.
+such|I've never seen such a big dog.|이렇게 큰 개는 처음 봐요.|단수 명사를 강조할 때 such 다음에 a나 an을 쓰고 형용사와 명사를 붙여요.
+least|Which route takes the least time?|어느 길로 가야 시간이 가장 적게 걸려요?|양이 가장 적다는 뜻이에요. 개수가 가장 적다면 fewest를 쓸 수 있어요.
+whole|I spent the whole afternoon at the beach.|오후 내내 해변에서 시간을 보냈어요.|정해진 시간 전체를 말할 때 the whole 뒤에 단수 명사를 붙여요.

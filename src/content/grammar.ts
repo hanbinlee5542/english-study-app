@@ -1,3 +1,6 @@
+import type {Item} from '../domain/model'
+import wordLinks from './grammar-words.txt?raw'
+
 export type GrammarEntry=[title:string,structure:string,description:string,example:string,translation:string]
 export const grammar:GrammarEntry[]=[
  ['문장 구조','주어 + 동사 + 목적어','누가 무엇을 하는지 주어와 동사로 시작해요. 행동의 대상이 있으면 동사 뒤에 놓아요.','I read a book.','저는 책을 읽어요.'],
@@ -27,7 +30,7 @@ export const grammar:GrammarEntry[]=[
  ['동사구','동사 + 목적어·부사 등','행동과 그에 딸린 말을 묶어서 익혀요. 시제와 주어에 따라 앞의 동사형이 달라져요.','She takes care of the dog.','그녀는 개를 돌봐요.'],
  ['명령문','동사원형 / Don’t + 동사원형','상대에게 행동을 요청할 때 보통 주어 you를 생략해요. please를 덧붙이면 부탁을 부드럽게 할 수 있어요.','Please close the door.','문을 닫아 주세요.'],
  ['요청 표현','명사구 + please / Could I have …?','가게에서 원하는 것을 말하고 please를 붙이면 짧게 주문할 수 있어요. 문장으로 주문할 때는 Could I have를 써 보세요.','Two tickets, please.','표 두 장 주세요.'],
- ['제안','Let’s + 동사원형 / How about + 동사-ing?','같이 무언가를 하자고 제안해요. Let’s 뒤에 to를 붙이지 않아요.',"Let's eat outside.",'밖에서 먹자.'],
+ ['제안','Let’s + 동사원형 / Shall we + 동사원형?','같이 무언가를 하자고 말할 때 Let’s 뒤에는 동사원형을 써요. Shall we go?는 함께 갈지 묻는 말이에요. How about 뒤에 동명사를 붙여도 제안할 수 있어요.',"Let's eat outside.",'밖에서 먹자.'],
  ['의문문','의문사 + be동사 + 주어?','무엇을 묻는지 먼저 말하고 be동사와 주어의 순서를 바꿔요. 일반동사의 현재형을 물을 때는 보통 do나 does를 써요.','Where is my phone?','내 휴대폰은 어디에 있지?'],
  ['관사','a / an / the + 명사','처음 언급한 하나의 대상을 a나 an으로 소개해요. 특정한 대상을 함께 알고 있다면 the를 써요.','I found a key. The key was under my chair.','열쇠 하나를 찾았어요. 그 열쇠는 의자 밑에 있었어요.'],
  ['존재 표현','There is / are + 명사','무엇이 있음을 처음 소개할 때 써요. 뒤에 나오는 명사가 단수이면 is, 복수이면 are를 써요.','There are three chairs in the room.','방에 의자가 세 개 있어요.'],
@@ -41,7 +44,48 @@ export const grammar:GrammarEntry[]=[
  ['주어와 동사','주어의 수 + 알맞은 동사형','주어와 동사 사이에 꾸미는 말이 길어도 핵심 명사가 단수인지 복수인지 먼저 살펴보세요.','The box of letters is on the desk.','편지가 든 상자는 책상 위에 있어요.'],
  ['병렬 구조','A and B / both A and B','같은 역할을 하는 단어나 구를 연결할 때는 형태도 나란히 맞춰요.','I enjoy reading and writing.','저는 읽는 것과 쓰는 것을 즐겨요.'],
  ['구동사','동사 + 부사·전치사','동사에 짧은 말이 더해져 하나의 뜻을 이루어요. turn off처럼 분리할 수 있는 표현은 대명사를 가운데에 놓아요.','Please turn it off.','그걸 꺼 주세요.'],
+ ['인칭대명사','I → me / she → her / they → them','주어 자리에 I, she, they를 쓰고 동사나 전치사 뒤의 목적어 자리에는 me, her, them을 써요. you와 it은 두 자리에서 형태가 같아요.','She called me, and I thanked her.','그녀가 전화를 해 줘서 제가 고맙다고 했어요.'],
+ ['소유 표현','my + 명사 / mine','소유를 나타내는 my, your, her 뒤에는 명사를 붙여요. 무엇을 가리키는지 분명하면 mine, yours, hers처럼 한 단어로 말할 수 있어요.','Your bag is here. Mine is in the car.','네 가방은 여기 있어. 내 건 차에 있고.'],
+ ['재귀대명사','주어 + 동사 + -self / -selves','행동을 한 사람과 그 대상이 같을 때 써요. 단수는 myself, yourself처럼 -self로, 복수는 ourselves, yourselves처럼 -selves로 끝나요. 주체를 강조하거나 by 뒤에서 혼자 했다는 뜻을 나타내기도 해요.','We taught ourselves to swim.','우리는 수영을 독학했어요.'],
+ ['지시 표현','this / that + 단수, these / those + 복수','가까운 대상을 하나 가리킬 때 this, 여럿이면 these를 써요. 먼 대상에는 that, those를 써요. 명사 없이 단독으로 쓸 수도 있어요.','This is my desk. Those are your books.','이건 내 책상이고 저것들은 네 책이야.'],
+ ['부정대명사','someone / anyone / nothing + 단수 동사','특정하지 않은 사람이나 사물을 가리켜요. -one, -body, -thing으로 끝나는 부정대명사는 주어일 때 일반적으로 단수로 다뤄요. 꾸며 주는 형용사는 뒤에 둬요.','Is anybody here free this afternoon?','여기 오늘 오후에 시간 되는 사람 있나요?'],
+ ['셀 수 없는 명사','some + 명사 / a piece of + 명사','advice, information, furniture처럼 보통 낱개로 세지 않는 명사에는 바로 a를 붙이거나 복수형을 쓰지 않아요. 개수를 셀 때는 알맞은 단위를 더해요.','She gave me two pieces of advice.','그녀가 제게 조언을 두 가지 해 줬어요.'],
+ ['수량 표현','many / few + 복수 명사, much / little + 셀 수 없는 명사','개수는 many, few로, 양은 much, little로 나타내요. few와 little은 거의 없다는 뜻이고 a few와 a little은 조금 있다는 뜻이에요.','We have a few cups but very little tea.','컵은 몇 개 있지만 차는 거의 없어요.'],
+ ['위치를 나타내는 전치사','위치 + 기준이 되는 대상','above는 기준보다 높은 곳, below는 낮은 곳에 써요. 두 물건 사이에는 between A and B를, 여럿에 둘러싸여 있을 때는 among을 쓸 수 있어요.','The clock is above the door.','시계가 문 위쪽에 있어요.'],
+ ['이동을 나타내는 전치사','동사 + into / onto / toward + 장소','into는 안으로, onto는 표면 위로 옮겨 가는 움직임을 말해요. toward는 어느 쪽으로 가는지 방향을 알려 줘요.','A cat jumped onto the bench.','고양이 한 마리가 벤치 위로 뛰어올랐어요.'],
+ ['가능성과 허락','may / might / can + 동사원형','불확실한 일이 일어날 수도 있을 때 may나 might를 써요. 허락을 구할 때는 Can I…? 또는 조금 더 격식 있게 May I…?라고 물어요.','It might rain, so may I borrow your umbrella?','비가 올지도 모르는데 우산을 빌려도 될까요?'],
+ ['조건을 나타내는 unless','unless + 주어 + 동사','unless는 보통 if … not과 비슷하게 ‘~하지 않는 한’이라는 뜻이에요. 미래 일을 말해도 조건을 나타내는 절에서는 보통 현재형을 써요.',"We'll walk unless it rains.",'비가 오지 않는 한 걸어갈 거예요.'],
+ ['의문사 없는 간접의문문','whether / if + 주어 + 동사','예나 아니요로 답하는 질문을 문장 속에 넣을 때 whether나 if를 써요. whether 뒤에 or not을 붙여 양쪽 가능성을 보여 줄 수 있어요.',"I'm not sure whether the store is open.",'가게가 열려 있는지 잘 모르겠어요.'],
  ['생략','(공통되거나 분명한 말) + 핵심 표현','상황상 뜻이 분명한 말은 가벼운 대화에서 생략하기도 해요. 완전한 문장과 함께 익혀 보세요.','Ready to go?','갈 준비 됐어?']
 ]
 
 export const grammarIndex=new Map(grammar.map(entry=>[entry[0],entry]))
+
+export const wordTopics=wordLinks.split(/\r?\n/).flatMap(row=>{
+ if(!row.trim()||row.startsWith('#'))return []
+ const [topic,pos,words]=row.split('|')
+ return words.trim().split(/\s+/).map(word=>{
+  const [en,gloss]=word.split(':')
+  return {topic,pos,en,ko:gloss?.replaceAll('_',' ')}
+ })
+})
+
+export function grammarFor(item:Item){
+ if(item.grammar)return item.grammar
+ if(item.level!==1||!item.pos||!item.id.startsWith('base-'))return
+ const en=item.en.toLowerCase()
+ return wordTopics.find(link=>link.en===en&&link.pos===item.pos&&(!link.ko||link.ko===item.ko))?.topic
+}
+
+export function searchGrammar(query:string){
+ const term=query.toLowerCase().replace(/\s+/g,'')
+ if(!term)return grammar
+ const topics=new Set(wordTopics.filter(link=>link.en===term).map(link=>link.topic))
+ const singleWord=/^[a-z]+$/.test(term)&&topics.size?new RegExp('\\b'+term+'\\b','i'):undefined
+ const matches:GrammarEntry[]=[],others:GrammarEntry[]=[]
+ for(const row of grammar){
+   if(topics.has(row[0])||row[0].toLowerCase().replace(/\s+/g,'')===term)matches.push(row)
+   else if(singleWord?singleWord.test(row.join(' ')):row.join(' ').toLowerCase().replace(/\s+/g,'').includes(term))others.push(row)
+ }
+ return [...matches,...others]
+}

@@ -3190,50 +3190,50 @@
 1	일상	부사	easily	쉽게	ˈizəli		I get bored easily.	저는 쉽게 지루해져요.
 1	일상	부사	out	밖으로	aʊt		She ran out of the house and into the yard.	그녀는 집 밖으로 뛰어나와 마당으로 갔어요.
 1	일상	부사	off	떨어져/멀리	ɔf	[["1","일상","부사","떨어져/멀리","거리와 위치","The village is a mile off.","마을은 1마일 떨어져 있어요.",""],["1","일상","부사","꺼져/꺼진/꺼져 있는/꺼진 상태로","전원 상태","The TV is off.","텔레비전이 꺼져 있어요.",""],["2","일상","전치사","에서 떨어져/에서/위에서/로부터","탁자 위에 있던 컵","The cup fell off the table.","컵이 탁자에서 떨어졌어요.",""]]
-2	일상	대명사	myself	나 자신/나 스스로	ˌmaɪˈsɛlf
-2	일상	대명사	yourself	너 자신/당신 자신	jɚˈsɛlf
-2	일상	대명사	himself	그 자신	hɪmˈsɛlf
-2	일상	대명사	herself	그녀 자신	hɚˈsɛlf
-2	일상	대명사	itself	그것 자체	ˌɪtˈsɛlf
-2	일상	대명사	ourselves	우리 자신/우리끼리	aʊɚˈsɛlvz
-2	일상	대명사	yourselves	너희 자신	jʊɹˈsɛlvz
-2	일상	대명사	themselves	그들 자신/그것들 자체	ðɛmˈsɛlvz
-2	일상	대명사	anybody	누구든지/누군가	ˈɛnibədi
-2	일상	대명사	none	하나도 없음/아무것도 없음	nʌn
+2	일상	대명사	myself	나 자신/나 스스로	ˌmaɪˈsɛlf		I made this cake myself.	이 케이크는 제가 직접 만들었어요.	문장 끝에 두면 ‘내가 직접’ 했다는 뜻이 강조돼요.	by myself 나 혼자
+2	일상	대명사	yourself	너 자신/당신 자신	jɚˈsɛlf		Can you see yourself in the mirror?	거울에 네 모습이 보여?	상대가 한 사람일 때는 yourself를 써요. 여러 사람에게 말할 때는 yourselves를 써요.
+2	일상	대명사	himself	그 자신	hɪmˈsɛlf		He taught himself to play the guitar.	그는 혼자 힘으로 기타 연주를 배웠어요.	teach oneself to 뒤에 동사원형을 붙이면 스스로 어떤 기술을 익혔다는 뜻이에요.
+2	일상	대명사	herself	그녀 자신	hɚˈsɛlf		She introduced herself to the class.	그녀는 반 친구들에게 자기소개를 했어요.	자기 자신을 소개할 때는 주어에 맞는 재귀대명사를 introduce 뒤에 붙여요.
+2	일상	대명사	itself	그것 자체	ˌɪtˈsɛlf		The door closed by itself.	문이 저절로 닫혔어요.	by itself는 외부에서 손을 대지 않아도 저절로 일어나는 일을 설명할 수 있어요.
+2	일상	대명사	ourselves	우리 자신/우리끼리	aʊɚˈsɛlvz		We took a picture of ourselves.	우리는 우리 모습을 사진으로 찍었어요.
+2	일상	대명사	yourselves	너희 자신	jʊɹˈsɛlvz		Did you two make this table yourselves?	너희 둘이 직접 이 탁자를 만든 거야?	두 명 이상에게 직접 했는지를 물을 때 쓰는 형태예요.	help yourselves 마음껏 드세요
+2	일상	대명사	themselves	그들 자신/그것들 자체	ðɛmˈsɛlvz		The children packed their bags themselves.	아이들이 직접 자기 가방을 챙겼어요.
+2	일상	대명사	anybody	누구든지/누군가	ˈɛnibədi		Does anybody have a pen?	누구 펜 있으세요?	의문문에서 불특정한 사람을 물을 수 있어요. anybody가 주어라서 does를 써요.
+2	일상	대명사	none	하나도 없음/아무것도 없음	nʌn		None of us knew the answer.	우리 중 아무도 답을 몰랐어요.	특정 집단에서 하나도 없을 때 none of 뒤에 복수 명사나 us, them 등을 붙여요.
 2	일상	대명사	either	둘 중 하나/어느 쪽이든/둘 중 어느 것이든	ˈiðɚ	[["2","일상","대명사","둘 중 하나/어느 쪽이든/둘 중 어느 것이든","두 가지 중 선택","Either is fine with me.","저는 어느 쪽이든 괜찮아요.",""],["2","일상","한정사","둘 중 하나의/어느 쪽이든/어느 쪽의/둘 중 어느","명사 앞에서 선택을 허용할 때","You can use either door.","둘 중 어느 문을 사용해도 돼요.",""]]
 2	일상	대명사	neither	둘 다 아님/둘 다 아닌/어느 쪽도 아닌/둘 다 아니다	ˈniðɚ	[["2","일상","대명사","둘 다 아님/둘 다 아닌/어느 쪽도 아닌/둘 다 아니다","두 선택지에 대한 부정","Neither of them knew the answer.","두 사람 모두 정답을 몰랐어요.",""],["2","일상","한정사","둘 다 아닌/어느 쪽도 아닌/둘 다 아니다/두 가지 모두 아닌","명사 앞에서 두 선택지를 부정","Neither answer is correct.","두 답 모두 틀렸어요.",""]]
 2	일상	대명사	several	몇몇/몇 개/몇 명/여럿	ˈsɛvɹəl	[["2","일상","대명사","몇몇/몇 개/몇 명/여럿","일부 인원을 가리킬 때","Several of us stayed late.","우리 중 몇 명은 늦게까지 남았어요.",""],["2","일상","한정사","몇몇의/몇 개의/몇 차례의/여러/몇","수를 정확히 밝히지 않을 때","I tried several times.","몇 번이나 시도했어요.",""]]
-2	일상	대명사	whatever	무엇이든지/어떤 것이든	ˌwʌˈtɛvɚ
-2	일상	전치사	above	위에/보다 높은	əˈbʌv
-2	일상	전치사	below	아래에/미만	bɪˈloʊ
-2	일상	전치사	underneath	바로 밑에	ˌʌndɚˈniθ
-2	일상	전치사	against	반대하여/기대어/맞서	əˈɡɛnst
-2	일상	전치사	among	사이에/중에	əˈmʌŋ
-2	일상	전치사	opposite	맞은편에	ˈɑpəzət
-2	일상	전치사	beyond	너머에/넘어	bɪˈɑnd
+2	일상	대명사	whatever	무엇이든지/어떤 것이든	ˌwʌˈtɛvɚ		Choose whatever you like.	마음에 드는 건 뭐든 고르세요.	whatever you like는 마음에 드는 것이라면 무엇이든 된다는 뜻이에요.
+2	일상	전치사	above	위에/보다 높은	əˈbʌv		A lamp hangs above the table.	탁자 위쪽에 조명이 매달려 있어요.	닿아 있지 않아도 더 높은 위치에 있으면 above를 쓸 수 있어요.
+2	일상	전치사	below	아래에/미만	bɪˈloʊ		We live on the floor below you.	우리는 댁보다 한 층 아래에 살아요.
+2	일상	전치사	underneath	바로 밑에	ˌʌndɚˈniθ		I found my glasses underneath the newspaper.	신문지 바로 밑에서 안경을 찾았어요.
+2	일상/사회	전치사	against	반대하여/반대하는/반대해서	əˈɡɛnst	[["2","일상/사회","전치사","반대하여/반대하는/반대해서","새로운 제안에 동의하지 않을 때","We voted against the plan.","우리는 그 계획에 반대표를 던졌어요.",""],["2","일상","전치사","기대어/기대서/붙여서","몸을 벽에 대고 서 있을 때","She leaned against the wall.","그녀는 벽에 기대어 섰어요.",""],["2","취미","전치사","맞서/상대로/맞서서","경기에서 다른 팀과 겨룰 때","We played against a team from Boston.","우리는 보스턴에서 온 팀을 상대로 경기했어요.",""],["4","학교/직장","전치사","대조하여/비교하여/기준으로","예측을 실제 자료와 확인할 때","We checked our estimates against the actual costs.","우리는 추정치를 실제 비용과 대조해 봤어요.",""]]
+2	일상	전치사	among	사이에/중에	əˈmʌŋ		I spotted my sister among the fans.	팬들 사이에서 제 여동생을 발견했어요.	여럿에 둘러싸여 있을 때 그 집단 앞에 among을 써요.
+2	일상	전치사	opposite	맞은편에	ˈɑpəzət		There's a park opposite the library.	도서관 맞은편에 공원이 있어요.	건물이나 길 건너편의 장소를 가리켜요.	across from the library 도서관 맞은편에
+2	일상	전치사	beyond	너머에/넘어	bɪˈɑnd		You can see the ocean beyond the hills.	언덕 너머로 바다가 보여요.
 2	일상	전치사	past	지나서/지나/지나쳐	pæst	[["2","일상","전치사","지나서/지나/지나쳐","목적지로 가는 길","Walk past the bakery.","빵집을 지나서 걸어가세요.",""],["2","사회","명사","과거/지난날/옛날","예전에 있었던 일","We can learn from the past.","우리는 과거에서 배울 수 있어요.",""]]
-2	일상	전치사	throughout	내내/도처에	θɹuˈaʊt
-2	일상	전치사	toward	쪽으로/향하여	təˈwɔɹd
-2	일상	전치사	onto	위로	ˈɑntu
-2	일상	전치사	except	제외하고/빼고	ɪkˈsɛpt
+2	일상	전치사	throughout	내내/동안 내내/내내 계속	θɹuˈaʊt	[["2","일상","전치사","내내/동안 내내/내내 계속","처음부터 끝까지 이어진 시간","He stayed quiet throughout the movie.","그는 영화 내내 조용히 있었어요.",""],["3","여행/사회","전치사","도처에/곳곳에/전역에/전체에 걸쳐","한 지역의 여러 장소","The company has stores throughout the country.","그 회사는 전국 곳곳에 매장이 있어요.",""]]
+2	일상	전치사	toward	쪽으로/향하여	təˈwɔɹd		A dog ran toward me.	개 한 마리가 제 쪽으로 달려왔어요.	도착 여부와 관계없이 움직이는 방향을 나타내요.
+2	일상	전치사	onto	위로	ˈɑntu		The cat jumped onto my lap.	고양이가 제 무릎 위로 뛰어올랐어요.	방향이 있는 움직임에는 onto를, 이미 위에 있는 위치에는 on을 쓸 수 있어요.
+2	일상	전치사	except	제외하고/빼고	ɪkˈsɛpt		We're open every day except Monday.	월요일만 빼고 매일 문을 열어요.
 2	일상	전치사	since	이후로/이래로/부터/이후	sɪns	[["2","일상","전치사","이후로/이래로/부터/이후","지금까지 이어진 기간","I've lived here since May.","5월부터 여기 살고 있어요.",""],["2","일상","접속사","한 이후로/한 이래로/~한 뒤로/이후로/부터","과거 사건을 기준으로","We've been friends since we met at school.","학교에서 만난 이후로 우리는 줄곧 친구예요.",""],["2","일상","접속사","이므로/때문에/하니까/이니까","이유를 덧붙일 때","Since you're here, let's start.","네가 왔으니 시작하자.",""]]
-2	일상	전치사	within	이내에/안에	wɪˈðɪn
+2	일상	전치사	within	이내에/안에	wɪˈðɪn		We'll reply within two days.	이틀 안에 답변을 드릴게요.	기준이 되는 기간이 끝나기 전에 할 거라는 뜻이에요.
 2	일상	전치사	as	로서/으로서/로/으로	æz	[["2","일상","전치사","로서/으로서/로/으로","자격과 역할","She works as a guide.","그녀는 안내원으로 일해요.",""],["2","일상","접속사","하면서/~하면서/할 때/하는 동안","동시에 일어나는 일","He waved as he walked away.","그는 걸어가면서 손을 흔들었어요.",""],["2","일상","접속사","이므로/때문에/해서","이유를 말할 때","As it was late, we went home.","늦었기 때문에 우리는 집에 갔어요.",""],["2","일상","부사","~만큼/만큼","정도나 수량이 같을 때","He's as tall as his brother.","그 친구는 형만큼 키가 커요.",""],["3","일상","접속사","~처럼/대로/~듯이/듯이","방법이나 방식이 같을 때","Please do as I showed you.","제가 보여 드린 대로 해 보세요.",""]]
-2	일상	전치사	than	보다	ðæn
-2	일상	전치사	upon	위에	əˈpɑn
-2	일상	전치사	per	마다/당	pɝ
-2	일상	접속사	although	비록 그럴지라도/비록 이지만	ˌɔlˈðoʊ
-2	일상	접속사	though	비록 이지만/이지만	ðoʊ
-2	일상	접속사	unless	하지 않는 한	ənˈlɛs
-2	일상	접속사	whether	인지 아닌지/인지	ˈwɛðɚ
-2	일상	접속사	whenever	할 때마다	wɛˈnɛvɚ
-2	일상	접속사	wherever	어디에서든	wɛˈɹɛvɚ
-2	일상	조동사	might	일지도 모른다/할 수도 있다	maɪt
-2	일상	조동사	shall	할까요/할 것이다	ʃæl
-2	일상	한정사	such	그러한/그런	sʌtʃ
+2	일상	전치사	than	보다	ðæn		This box is lighter than that one.	이 상자가 저것보다 가벼워요.	비교급 다음에 than을 쓰고 비교 대상을 붙여요.
+2	일상	전치사	upon	위에	əˈpɑn		She placed the ring upon the table.	그녀는 탁자 위에 반지를 놓았어요.	on보다 문어적인 느낌을 줄 수 있어요.
+2	일상	전치사	per	마다/당	pɝ		You can borrow three books per person.	한 사람당 책을 세 권 빌릴 수 있어요.	per 뒤에 단위를 나타내는 단수 명사를 써요.	per hour 시간당
+2	일상	접속사	although	비록 그럴지라도/비록 이지만	ˌɔlˈðoʊ		Although it was late, the cafe was full.	늦은 시간이었지만 카페에는 손님이 가득했어요.	although가 이끄는 절이 앞에 오면 보통 쉼표 뒤에 주절을 이어 써요.
+2	일상	접속사	though	비록 이지만/이지만/일지라도/비록 그럴지라도	ðoʊ	[["2","일상","접속사","비록 이지만/이지만/일지라도/비록 그럴지라도","생각과 달랐던 결과를 한 문장으로 말할 때","I enjoyed the trip though it rained every day.","매일 비가 왔지만 여행이 즐거웠어요.",""],["3","일상","부사","그렇지만/하지만/그래도","말끝에 앞 내용과 다른 의견을 덧붙일 때","The room is small. I like it, though.","방은 작아요. 그래도 마음에 들어요.",""]]
+2	일상	접속사	unless	하지 않는 한	ənˈlɛs		I won't go unless you come with me.	같이 가 주지 않으면 나도 안 갈 거야.	unless는 ‘~하지 않는 한’이라는 조건을 담고 있어요.
+2	일상	접속사	whether	인지 아닌지/인지	ˈwɛðɚ		I don't know whether the bus stops here.	버스가 여기에 서는지 모르겠어요.	서술문 속에 들어간 질문은 whether 뒤에 주어와 동사 순서로 말해요.
+2	일상	접속사	whenever	할 때마다	wɛˈnɛvɚ		I call my parents whenever I have time.	시간이 날 때마다 부모님께 전화해요.
+2	일상	접속사	wherever	어디에서든	wɛˈɹɛvɚ		I take this notebook wherever I go.	어디를 가든 이 공책을 가지고 다녀요.
+2	일상	조동사	might	일지도 모른다/할 수도 있다	maɪt		I might be a little late.	조금 늦을지도 몰라요.	확실하지 않은 가능성을 나타낼 때 might 뒤에 동사원형을 써요.
+2	일상	조동사	shall	할까요/할 것이다	ʃæl		Shall we sit by the window?	창가에 앉을까요?	Shall we로 시작하면 상대에게 함께 할 일을 제안할 수 있어요.
+2	일상	한정사	such	그러한/그런	sʌtʃ		I've never seen such a big dog.	이렇게 큰 개는 처음 봐요.	단수 명사를 강조할 때 such 다음에 a나 an을 쓰고 형용사와 명사를 붙여요.
 2	일상	한정사	less	더 적은/더 적게/덜한	lɛs	[["2","일상","한정사","더 적은/더 적게/덜한","명사 앞에서 양을 비교할 때","Use less sugar next time.","다음에는 설탕을 더 적게 쓰세요.",""],["2","일상","부사","덜/더 적게/그다지 ~않게","행동이나 성질의 정도 비교","This bag is less expensive.","이 가방이 덜 비싸요.",""]]
-2	일상	한정사	least	가장 적은	list
-2	일상/사회	한정사/형용사	whole	전체의	hoʊl
+2	일상	한정사	least	가장 적은	list		Which route takes the least time?	어느 길로 가야 시간이 가장 적게 걸려요?	양이 가장 적다는 뜻이에요. 개수가 가장 적다면 fewest를 쓸 수 있어요.
+2	일상/사회	한정사/형용사	whole	전체의	hoʊl		I spent the whole afternoon at the beach.	오후 내내 해변에서 시간을 보냈어요.	정해진 시간 전체를 말할 때 the whole 뒤에 단수 명사를 붙여요.
 0	자연	명사	moon	달	mun		We saw the moon and the stars.	우리는 달과 별을 봤어요.
 0	자연	명사	sky	하늘	skaɪ		Look at that plane in the sky!	하늘에 있는 저 비행기를 봐!
 0	자연	명사	rain	비/빗물	ɹeɪn	[["0","자연","명사","비/빗물","날씨를 나타내는 명사","The rain stopped at noon.","정오에 비가 그쳤어요.",""],["1","자연","동사","비가 오다/비가 내리다/비 오다","날씨를 나타내는 동작","It might rain tonight.","오늘 밤 비가 올지도 몰라요.",""]]

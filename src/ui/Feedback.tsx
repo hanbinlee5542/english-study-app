@@ -12,6 +12,7 @@ import {alignment,solutions,normalize,imageConcepts,semanticDifference,closestEx
 import {adjust} from '../domain/session'
 import { ComparedText, LocalComparison } from './Comparison'
 import { Picture } from './Picture'
+import { grammarFor } from '../content/grammar'
 import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
 
@@ -53,12 +54,16 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
  const phrase=phraseFor(item)
  const notes=open?notation(item.en):[]
  const variants=variantsOf(item)
+ const grammar=open?grammarFor(item):undefined
  const chunked=!!item.chunks
  return <div className="explanation">
   {!expanded&&<button className="spread expand" aria-expanded={open} onClick={()=>setOpen(!open)}><BookOpen size={18}/>자세한 해설<ChevronDown size={18}/></button>}
   {open&&<div className="explain-body stack">
    {item.ipa&&<p>{item.pos} · /{item.ipa}/</p>}
-   {item.tip&&<div><p><strong>{item.grammar||'학습 팁'}</strong>{item.tip}</p>{item.grammar&&<GrammarLink name={item.grammar}/>}</div>}
+   {(item.tip||grammar)&&<div>
+    {item.tip&&<p><strong>{item.grammar||'학습 팁'}</strong>{item.tip}</p>}
+    {grammar&&<GrammarLink name={grammar} showName={!item.grammar}/>}
+   </div>}
    {phrase&&<div className="phrase-link"><strong>핵심 표현</strong>
     <div className="spread"><button type="button" className="text-action accent" onClick={()=>inspect(phrase)}>
      <span lang="en">{phrase.en}</span><ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/>
@@ -89,7 +94,7 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
    })}</div>}
    {found.length>0&&<DictionaryLinks links={found} inspect={inspect}/>}
    {words.length>1&&<div><strong>단어별로 듣기</strong><div className="row word-listen">{[...new Set(words)].map(w=><span key={w}>{w}<Listen phrase={w} label={w+' 발음 듣기'}/></span>)}</div></div>}
-   {!item.tip&&!item.example&&!item.related&&!links&&!chunked&&words.length===1&&<p>이 표현을 저장하고 나만의 예문과 메모를 추가해 보세요.</p>}
+   {!item.tip&&!grammar&&!item.example&&!item.related&&!links&&!chunked&&words.length===1&&<p>이 표현을 저장하고 나만의 예문과 메모를 추가해 보세요.</p>}
   </div>}
  </div>
 }

@@ -1,0 +1,34 @@
+# Reference title | part of speech | lower-case headwords. Limit one sense with :gloss.
+인칭대명사|대명사|i me you he him she her it we us they them
+소유 표현|한정사|my your his her its our their
+소유 표현|대명사|mine yours hers ours theirs
+재귀대명사|대명사|myself yourself himself herself itself ourselves yourselves themselves
+지시 표현|대명사|this that these those
+지시 표현|한정사|that
+부정대명사|대명사|someone somebody anyone anybody something anything everyone everything nobody nothing
+셀 수 없는 명사|명사|advice information homework money furniture news equipment software luggage
+수량 표현|한정사|few little many much
+be동사|동사|be
+관사|관사|a an the
+조동사|조동사|can:할_수_있다 could should must would
+가능성과 허락|조동사|can:~해도_되다 may might
+미래 표현|조동사|will
+제안|조동사|shall
+위치를 나타내는 전치사|전치사|above below underneath opposite under beside between among behind near
+이동을 나타내는 전치사|전치사|into onto toward through across
+전치사|전치사|in on at
+접속사|접속사|and or but so:그래서
+조건문|접속사|if
+조건을 나타내는 unless|접속사|unless
+이유 부사절|접속사|because since:이므로
+시간 부사절|접속사|when while whenever after before until
+의문사 없는 간접의문문|접속사|whether
+양보절|접속사|although though
+명사절|접속사|that
+관계절|관계대명사|that
+동명사|동사|enjoy suggest finish avoid consider
+부정사|동사|want decide plan choose hope agree refuse
+비교급과 최상급|전치사|than
+비교급과 최상급|형용사|better best
+비교급과 최상급|부사|more most less
+부사|부사|usually often never sometimes always seldom

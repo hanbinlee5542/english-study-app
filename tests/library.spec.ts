@@ -183,3 +183,43 @@ test('C04–05 — review late duplicates, fill a missing gloss, and keep edits 
  await expect(page.locator('.entry-main')).toHaveCount(1)
  await expect(page.locator('.entry-main')).toContainText('unique unknown phrase')
 })
+test('C05 — read the first displayed sheet, wide columns and rich text, skip formulas and keep user edits',async({page})=>{
+ const {zipSync,strToU8}=await import('fflate')
+ const name='ordered.xlsx',mimeType='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'
+ const family='http://schemas.openxmlformats.org/officeDocument/2006/relationships'
+ const xml=(body:string)=>strToU8('<?xml version="1.0" encoding="UTF-8"?>'+body)
+ const workbook=xml('<workbook xmlns:r="'+family+'"><sheets><sheet name="Internal" state="hidden" r:id="id1"/><sheet name="Words" r:id="id3"/><sheet name="Second" r:id="id2"/></sheets></workbook>')
+ const rels=xml('<Relationships>'+[1,2,3].map(n=>'<Relationship Id="id'+n+'" Type="'+family+'/worksheet" Target="/xl/worksheets/sheet'+n+'.xml"/>').join('')+'</Relationships>')
+ const skip=xml('<worksheet><sheetData><row><c r="A1"><v>not displayed</v></c></row></sheetData></worksheet>')
+ const current=xml('<worksheet><sheetData>'+
+ '<row><c r="A1" t="s"><v>0</v></c><c r="AA1" t="s"><v>1</v></c><c r="AB1" t="s"><v>2</v></c></row>'+
+ '<row><c r="A2" t="s"><v>3</v></c><c r="AA2" t="s"><v>4</v></c><c r="AB2" t="str"><f>CONCAT(1,2)</f><v>cached formula value</v></c></row>'+
+ '<row><c r="A3" t="s"/><c r="AA3" t="inlineStr"><is><t>quiet notebook</t></is></c></row>'+
+ '</sheetData></worksheet>')
+ const strings=xml('<sst><si><t>뜻</t></si><si><t>영어</t></si><si><t>예문</t></si><si><r><t>하늘</t></r><r><t>빛 사과</t></r><rPh><t>annotation</t></rPh></si><si><t>sky blue apple</t></si></sst>')
+ const buffer=Buffer.from(zipSync({'xl/workbook.xml':workbook,'xl/_rels/workbook.xml.rels':rels,'xl/worksheets/sheet1.xml':skip,'xl/worksheets/sheet2.xml':skip,'xl/worksheets/sheet3.xml':current,'xl/sharedStrings.xml':strings}))
+ await page.setViewportSize({width:320,height:710})
+ await page.goto('/#words')
+ await button(page,'표현 추가').click()
+ await button(page,'파일').click()
+ const file=page.locator('input[type=file]')
+ await file.setInputFiles({name:'broken.csv',mimeType:'text/csv',buffer:Buffer.from('en,ko\napple,"')})
+ await expect(page.getByRole('alert')).toContainText('따옴표')
+ await file.setInputFiles({name,mimeType,buffer})
+ await expect(field(page,'1행 영어')).toHaveValue('sky blue apple')
+ await expect(field(page,'1행 뜻')).toHaveValue('하늘빛 사과')
+ await expect(field(page,'2행 뜻')).toHaveValue('')
+ await page.getByText('1행 예문 · 폴더 · 태그').click()
+ await expect(field(page,'1행 예문')).toHaveValue('')
+ await field(page,'1행 예문').fill('I painted a sky blue apple.')
+ await field(page,'1행 폴더').fill('표현 모음')
+ await field(page,'1행 태그').fill('색, 과일')
+ const dialog=page.getByRole('dialog')
+ expect(await dialog.evaluate(d=>d.scrollWidth-d.clientWidth)).toBeLessThanOrEqual(1)
+ await page.screenshot({path:'.local/preview-320.png'})
+ await button(page,'2개 저장하기').click()
+ await field(page,'단어장 검색').fill('painted')
+ await expect(page.locator('.entry-main')).toHaveCount(1)
+ await expect(page.locator('.entry-main')).toContainText('표현 모음')
+ await expect(page.locator('.entry-main')).toContainText('#과일')
+})

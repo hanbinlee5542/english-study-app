@@ -3,23 +3,24 @@ import {initialProfile,emptyMeta} from '../src/domain/model'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
 const user={id:'00000000-0000-4000-8000-000000000001',email:'sample@dayling-test.invalid',app_metadata:{provider:'email'},user_metadata:{},aud:'authenticated'}
 const session={access_token:'test-token',refresh_token:'test-refresh',expires_in:3600,expires_at:Math.floor(Date.now()/1000)+3600,token_type:'bearer',user}
-function mockCloud(){
+const recipient={...user,id:'00000000-0000-4000-8000-000000000002',email:'recipient@dayling-test.invalid'}
+function mockCloud(account=user){
  let revision=0
  const documents:Record<string,unknown>={}
  return async (page:Page)=>{
   await page.route('https://dayling-test.invalid/**',async route=>{
    const url=new URL(route.request().url())
    const fulfill=(body:unknown)=>route.fulfill({json:body,headers:{'access-control-allow-origin':'*'}})
-   if(url.pathname.endsWith('/verify'))return fulfill(session)
+   if(url.pathname.endsWith('/verify'))return fulfill({...session,user:account})
    if(url.pathname.endsWith('/token')&&url.searchParams.get('grant_type')==='pkce'){
     expect(route.request().postDataJSON().code_verifier.length).toBeGreaterThanOrEqual(43)
-    return fulfill(session)
+    return fulfill({...session,user:account})
    }
-   if(url.pathname.endsWith('/user'))return fulfill(user)
+   if(url.pathname.endsWith('/user'))return fulfill(account)
    if(url.pathname.endsWith('/otp')||url.pathname.endsWith('/logout'))return fulfill({})
    if(url.pathname.endsWith('/dayling_exchange')){
     const request=route.request().postDataJSON()
-    expect(request.expected_owner).toBe(user.id)
+    expect(request.expected_owner).toBe(account.id)
     if(request.expected!==revision)return fulfill({revision,accepted:false,documents})
     if(Object.keys(request.patch).length){
      Object.assign(documents,request.patch)
@@ -31,10 +32,10 @@ function mockCloud(){
   })
  }
 }
-async function signin(page:Page){
+async function signin(page:Page,account=user){
  await button(page,'설정').click()
  await button(page,'이메일로 로그인').click()
- await page.getByLabel('이메일',{exact:true}).fill(user.email)
+ await page.getByLabel('이메일',{exact:true}).fill(account.email)
  await button(page,'로그인 메일 받기').click()
  await page.getByLabel('인증 코드',{exact:true}).fill('123456')
  await button(page,'로그인').click()
@@ -139,4 +140,70 @@ test('D05 — account backup merge is explicit, restores personal content and pr
  await second.locator('.entry-main').click()
  await expect(second.getByText('Private backup note')).toBeVisible()
  await second.close()
+})
+test('A06 — copy only learning content to a different account, preserve independent edits and history',async({page,browser})=>{
+ const {readFile}=await import('node:fs/promises')
+ const {question}=await import('../src/domain/plan')
+ const {begin,setSession,submit,edit,finish}=await import('../src/domain/session')
+ const {parseCSV}=await import('../src/storage/sheet')
+ const sender=mockCloud()
+ const peer=mockCloud(recipient)
+ const source=initialProfile()
+ const id='user-copied'
+ const item={id,en:'Evening sketch',ko:'저녁 스케치',example:'I finished my evening sketch.',topic:'내 자료',level:2,grade:1}
+ source.meta[id]={...emptyMeta(),saved:true,updated:Date.now(),folder:'그림 동호회',memo:'오늘은 공원에서',tags:['내 스케치'],favorite:true,custom:item}
+ const q=question(item,'spelling',[item])
+ const s=begin('오답 기록용',[q])
+ const profile=finish(submit(edit(setSession(source,s),s.id,{draft:'evening sketsh'}),s.id,q.id,item),s.id)
+ await sender(page)
+ await page.goto('/')
+ await signin(page)
+ await expect(page.getByText(/미전송 0건/)).toBeVisible()
+ await page.locator('input[type=file]').setInputFiles({name:'saved.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(profile))})
+ await button(page,'계정에 합치기').click()
+ await expect(button(page,'학습 시작하기')).toBeVisible()
+ await page.getByRole('link',{name:'단어장'}).click()
+ await button(page,'공유').click()
+ const waiting=page.waitForEvent('download')
+ await button(page,'CSV').click()
+ const file=await readFile(await (await waiting).path())
+ expect(parseCSV(file.toString('utf8'))).toEqual([['영어','뜻','예문'],[item.en,item.ko,item.example]])
+ await button(page,'닫기').click()
+ const other=await browser.newPage()
+ await peer(other)
+ await other.goto('/')
+ await signin(other,recipient)
+ await expect(other.getByText(recipient.email,{exact:true}).first()).toBeVisible()
+ await other.getByRole('link',{name:'단어장'}).click()
+ await expect(other.locator('.entry-main')).toHaveCount(0)
+ await button(other,'표현 추가').click()
+ await button(other,'파일').click()
+ await other.locator('input[type=file]').setInputFiles({name:'shared.csv',mimeType:'text/csv',buffer:file})
+ await button(other,'1개 저장하기').click()
+ await other.locator('.entry-main').click()
+ const detail=other.getByRole('dialog')
+ await expect(detail).toContainText('0회 · 정답률 기록 없음')
+ await expect(detail).not.toContainText(/오늘은 공원에서|그림 동호회|내 스케치|sketsh/)
+ await detail.getByRole('button',{name:/폴더 · 메모 편집/}).click()
+ await detail.getByLabel('뜻 또는 해석').fill('저녁에 그린 그림')
+ await detail.getByLabel('개인 메모').fill('받은 사본')
+ await detail.getByRole('button',{name:'단어장에 저장',exact:true}).last().click()
+ await button(other,'설정').click()
+ await button(other,'지금 동기화').click()
+ await expect(other.getByText(/미전송 0건/)).toBeVisible()
+ await other.reload()
+ await other.getByRole('link',{name:'단어장'}).click()
+ await expect(other.locator('.entry-main')).toContainText('저녁에 그린 그림')
+ await other.close()
+ await button(page,'설정').click()
+ await button(page,'지금 동기화').click()
+ await expect(page.getByText(/미전송 0건/)).toBeVisible()
+ await page.reload()
+ await page.getByRole('link',{name:'단어장'}).click()
+ await page.locator('.entry-main').click()
+ const original=page.getByRole('dialog')
+ await expect(original).toContainText('1회 · 0%')
+ await expect(original).toContainText('오늘은 공원에서')
+ await expect(original).toContainText('저녁 스케치')
+ await expect(original).not.toContainText(/받은 사본|저녁에 그린 그림/)
 })

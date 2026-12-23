@@ -103,3 +103,7 @@ mark{color:var(--strong);background:var(--tint)}
 .export-row:has(:not(:checked)[type=checkbox]) span{color:var(--muted)}
 .export-row small{margin-top:3px}
 @media(max-width:380px){.pager{gap:1px}.pager .icon{width:34px}.pager span{min-width:56px}}
+.preview-more{grid-column:2/-1;font-size:.87rem;color:var(--muted)}
+.preview-more summary{padding:4px 2px;font-weight:520}
+.preview-more label{font-size:.86rem;margin:8px 0}
+@media(max-width:510px){.preview-item{grid-template-columns:22px minmax(0,1fr);gap:6px}.preview-item>input:not([type=checkbox]){grid-column:2}.preview-item>input[type=checkbox]{align-self:start;margin-top:9px}}

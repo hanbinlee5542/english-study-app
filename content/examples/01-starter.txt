@@ -17,7 +17,7 @@ family four our|There are four people in our family.|우리 가족은 네 명이
 mother teacher|My mother is a teacher.|저희 어머니는 선생님이에요.
 father car white|My father has a white car.|저희 아버지는 흰색 차가 있어요.
 baby night|The baby slept all night.|아기가 밤새 잘 잤어요.
-brother tall very|My younger brother is very tall.|제 남동생은 키가 아주 커요.|brother만으로는 형인지 남동생인지 구별하지 않아요.|my older brother 손위 남자 형제
+brother tall|My younger brother is very tall.|제 남동생은 키가 아주 커요.|brother만으로는 형인지 남동생인지 구별하지 않아요.|my older brother 손위 남자 형제
 sister she|She is my older sister.|그녀는 제 언니예요.|누나나 언니는 older sister, 여동생은 younger sister예요.
 son he|He is their only son.|그는 그 집 외아들이에요.
 daughter their|Their daughter is six years old.|그들의 딸은 여섯 살이에요.

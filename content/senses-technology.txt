@@ -1,0 +1,21 @@
+# 기술·학술 문장과 일상에서 달라지는 단어의 의미
+attribute|4|기술/학교|명사|속성/특성/특징|사물을 구분할 때 쓰는 요소|Color is one attribute of an image.|색은 이미지의 속성 중 하나예요.|ˈætɹɪbjut
+attribute|5|기술/학교/직장|동사|원인을 돌리다/탓으로 돌리다/덕분으로 보다/귀속시키다|성공에 무엇이 기여했는지 말할 때|I attribute our success to the team.|우리의 성공은 팀 덕분이라고 생각해요.|əˈtɹɪbjut
+artifact|4|기술|명사|결과물/산출물|프로그램을 빌드해서 나온 파일|The build produced a single artifact.|빌드 과정에서 결과물이 하나 생성됐어요.
+artifact|5|학교/사회|명사|유물/인공물|박물관에 전시된 옛 도구|The museum displays artifacts from ancient Rome.|박물관은 고대 로마의 유물을 전시하고 있어요.
+artifact|6|학교/기술|명사|인위적 오류/측정 과정에서 생긴 현상/허상/착시|자료 처리 방식에서 비롯된 왜곡|The line in the image was an artifact of compression.|이미지에 보이는 줄은 압축 과정에서 생긴 현상이었어요.
+guarantee|4|쇼핑/기술|명사|보장/보증/보증서|제품에 딸린 약속|The printer comes with a two-year guarantee.|프린터에는 2년 보증이 포함돼요.
+guarantee|4|쇼핑/직장/기술|동사|보장하다/보증하다/장담하다|결과를 확실히 약속할 때|Can you guarantee delivery by Friday?|금요일까지 배송을 보장할 수 있나요?
+translate|2|학교|동사|번역하다/옮기다|언어를 바꿀 때|Can you translate this sentence into English?|이 문장을 영어로 번역해 주시겠어요?
+translate|5|기술/직장|동사|이어지다/전환되다/나타나다|변화가 구체적인 결과를 낳을 때|Higher sales do not always translate into higher profits.|판매량이 늘어도 수익이 늘어난다는 보장은 없어요.
+overlook|4|여행|동사|내려다보다/바라보다|숙소 창밖 풍경을 설명할 때|The rooms overlook a small park.|객실에서 작은 공원이 내려다보여요.
+overlook|4|학교/직장/기술|동사|간과하다/놓치다/미처 보지 못하다|중요한 점을 발견하지 못할 때|It's easy to overlook a small error.|작은 오류는 간과하기 쉬워요.
+risk|3|사회/건강|명사|위험/위험성/위험 요소|결정에 따르는 불확실성|Every choice involves some risk.|어떤 선택이든 어느 정도 위험이 따르죠.
+risk|4|사회/기술/건강|동사|위험을 감수하다/무릅쓰다/위태롭게 하다|좋지 않은 일을 초래할 수도 있는 행동|We risk losing the data if we wait.|기다리면 데이터를 잃을 위험이 있어요.
+individual|3|사회|명사|개인/개개인|조직을 구성하는 한 사람|Each individual has a different role.|개인마다 맡은 역할이 달라요.
+individual|4|학교/기술/사회|형용사|개별적인/각각의/개인의|하나씩 따로 볼 때|We checked the individual parts.|부품을 하나씩 따로 확인했어요.
+very|0|일상|부사|매우/아주/정말|정도를 강조할 때|My younger brother is very tall.|제 남동생은 키가 아주 커요.
+very|4|일상/학교/기술|형용사|바로 그/바로 그 자체의/다름 아닌|정확하게 일치하는 대상을 강조할 때|This is the very book I wanted.|이게 제가 원하던 바로 그 책이에요.
+issue|3|직장/사회/기술|명사|쟁점/문제/사안|토론하거나 해결할 내용|We still have one issue to discuss.|아직 의논할 문제가 하나 있어요.
+issue|4|취미/사회|명사|호/발행호/발간호|정기적으로 나오는 잡지 한 권|Did you read the latest issue of the magazine?|그 잡지 최신호 읽어 봤어요?
+issue|4|여행/직장/사회|동사|발급하다/발행하다/발표하다|여행 서류를 내줄 때|Can you issue a new ticket?|표를 새로 발급해 주실 수 있나요?

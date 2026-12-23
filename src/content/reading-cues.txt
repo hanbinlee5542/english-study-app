@@ -798,3 +798,29 @@ would|했을 것이다|@ have arranged
 one|것|red/blue/small/big/new/old/larger/smaller @
 little|작은|@ restaurant/house
 play|놀이를 하다|@ it before we started
+account for|고려하다|@ the rapid obsolescence;@ the cost/costs
+account for|설명하다|@ the apparent improvement
+attribute|원인을 돌리다|@ the discrepancy;@ our/their/your success;@ the delay to
+attribute|속성|an/one/key @;@ of an image
+artifact|인위적 오류|@ of sampling/compression;visual @
+artifact|유물|ancient @;museum displays @;@ from ancient
+artifact|결과물|build produced a single @;build @
+estimate|견적|your/our/their @ of;the @ fails;written/cost @
+estimate|추정하다|can/could/would you @;to @ the
+guarantee|보장|no/a/the @ of;a * @
+guarantee|보장하다|you/we/i @;not @ anonymity;@ delivery
+translate|이어지다|@ into lower/higher/fewer/more/better/less/reduced
+translate|번역하다|@ this/that/the sentence/text/book/email/paragraph;@ from korean;@ into english/korean
+overlook|간과하다|@ the limitations/risks/importance;@ a small error
+overlook|내려다보다|rooms/room/hotel @;@ the sea/river/beach/lake/city
+risk|위험|some/the/a @;at @
+risk|위험을 감수하다|@ losing/obscuring;we @
+individual|개인|each/every @ has
+individual|개별적인|@ delay/parts/part/items/needs/students
+very|바로 그|the @ book/patterns/first/last/same/moment
+very|매우|@ tall/cold/clear/quickly/slowly/happy/easy/small/nice/good/hot/tired/well
+issue|쟁점|@ to discuss;@ with interoperability;underlying @
+issue|호|latest @ of
+issue|발급하다|@ a new ticket;@ a passport
+switch|바꾸다|sensor @;@ modes
+detail|세부 정보|spatial @

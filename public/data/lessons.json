@@ -52,14 +52,14 @@
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 346,
+    "sentences": 364,
     "byLevel": [
       0,
       72,
       65,
       53,
-      44,
-      55,
+      53,
+      64,
       57
     ],
     "byGrade": [
@@ -69,7 +69,7 @@
       43,
       35,
       51,
-      41
+      59
     ],
     "sources": [
       {
@@ -859,6 +859,50 @@
           "lesson:mood-birthday",
           "lesson:mood-move"
         ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:design-precision",
+          "lesson:design-flaw",
+          "lesson:design-speed",
+          "lesson:design-automation",
+          "lesson:design-fidelity",
+          "lesson:design-identity",
+          "lesson:design-format",
+          "lesson:design-mode",
+          "lesson:design-budget"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:choices-trend",
+          "lesson:choices-depend",
+          "lesson:choices-detection",
+          "lesson:choices-pressure",
+          "lesson:choices-adoption",
+          "lesson:choices-duration",
+          "lesson:choices-detail",
+          "lesson:choices-risk",
+          "lesson:choices-test"
+        ]
       }
     ]
   },
@@ -886,14 +930,14 @@
   },
   "unique": {
     "phrases": 1279,
-    "sentences": 31017,
+    "sentences": 31035,
     "byLevel": [
       1279,
       3018,
       5019,
       6157,
-      6721,
-      5531,
+      6730,
+      5540,
       4571
     ],
     "byGrade": [
@@ -903,7 +947,7 @@
       9896,
       4985,
       2166,
-      373
+      391
     ]
   },
   "byTopic": {
@@ -1151,14 +1195,14 @@
     },
     "기술": {
       "phrases": 73,
-      "sentences": 2388,
+      "sentences": 2406,
       "byLevel": [
         73,
         130,
         400,
         520,
-        576,
-        446,
+        585,
+        455,
         316
       ],
       "byGrade": [
@@ -1168,7 +1212,7 @@
         985,
         260,
         56,
-        2
+        20
       ]
     }
   }

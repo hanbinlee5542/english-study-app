@@ -1,0 +1,41 @@
+# 디지털 기기와 기술의 영향, 시스템 설계
+@2 기술 명사
+mousepad 마우스 패드
+@3 기술 명사
+voltage 전압;camcorder 캠코더;earpiece 이어폰/수화기;generator 발전기;circuit 회로
+@3 기술 형용사
+unreliable 믿을 수 없는/신뢰할 수 없는
+@4 기술 명사
+sampling 표본 추출/샘플링;complexity 복잡성;flaw 결함/흠;consequence 결과/영향;simplicity 단순함/간결함;legacy 유산/유물;friction 마찰;logic 논리;overview 개요;microscope 현미경
+telescope 망원경;detector 감지기
+@4 기술 동사
+expose 드러내다/노출하다;distort 왜곡하다
+@4 기술 형용사
+multiplayer 여러 명이 함께 하는;misleading 오해를 불러일으키는/오도하는;apparent 겉으로 보이는/겉보기의;irrelevant 관련 없는;dense 빽빽한/밀집한;uneven 고르지 않은;abrupt 갑작스러운
+@5 기술 명사
+degradation 성능 저하/품질 저하;adoption 도입/채택;anonymity 익명성;novelty 새로움/참신함;standardization 표준화;intrusion 침입;vibration 진동;computing 컴퓨터 연산/컴퓨터 활용;computation 계산/연산;variance 분산
+@5 기술 동사
+degrade 저하되다/저하시키다;induce 유발하다;skew 왜곡하다/편향시키다;obscure 가리다/불분명하게 하다;correlate 상관관계가 있다
+@5 기술 형용사
+traceable 추적 가능한;incidental 부수적인/우연한;brittle 잘 부러지는/깨지기 쉬운;meaningful 의미 있는;unpredictable 예측할 수 없는
+@5 기술 부사
+inherently 본질적으로;partially 부분적으로
+@6 기술 명사
+fidelity 충실도/정확한 재현성;opacity 불투명성;interdependence 상호 의존;provenance 출처/유래
+@6 기술 동사
+conflate 혼동하다/동일시하다;underpin 뒷받침하다
+@6 기술 형용사
+imperceptible 알아차리기 어려운/감지하기 어려운;irrecoverable 복구할 수 없는;downstream 후속 단계의/하류의;intrusive 침해적인/거슬리는;spurious 허위의/겉보기에만 그럴듯한;latent 잠재된
+# 기술의 변화와 영향
+@3 기술 형용사
+sudden 갑작스러운/갑자기 일어난
+@3 기술 명사
+recording 녹음/녹음본/녹화/녹화물
+@4 기술 명사
+limitation 한계/제한;dependence 의존/의존성;illusion 착각/환상/착시
+@4 기술 부사
+necessarily 반드시/필연적으로
+@5 기술 형용사
+cumulative 누적되는/누적된
+@6 기술 명사
+drift 점진적인 변화/느린 변화

@@ -47,7 +47,6 @@ beginner:beginners|This class is for beginners.|이 수업은 초보자를 위�
 scissors|These scissors are sharp.|이 가위는 날이 잘 들어요.|가위 한 자루를 말할 때도 scissors는 복수로 써요.|a pair of scissors 가위 한 자루
 glue tape|You can use tape instead of glue.|풀 대신 테이프를 써도 돼요.
 folder|Keep your drawings in this folder.|그림은 이 파일철에 보관하세요.
-translate|Can you translate this sentence into English?|이 문장을 영어로 번역해 주시겠어요?|번역할 결과 언어 앞에는 into를 써요.|translate from Korean into English 한국어를 영어로 번역하다
 solve|We worked together to solve the puzzle.|우리는 힘을 합쳐 퍼즐을 풀었어요.
 divide|Divide the class into three groups.|반 학생들을 세 모둠으로 나누세요.|하나를 여러 부분으로 나눌 때 divide 다음에 대상을 쓰고 into로 결과를 연결해요.
 include|Please include your name on the first page.|첫 페이지에 이름을 적어 주세요.

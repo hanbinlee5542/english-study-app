@@ -1,0 +1,134 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "design-precision",
+      "topic": "기술",
+      "level": 6,
+      "grade": 6,
+      "en": "Never conflate numerical precision with the accuracy of a measurement.",
+      "ko": "숫자의 정밀도와 측정의 정확도를 절대 혼동하지 마세요.",
+      "grammar": "명령문",
+      "tip": "conflate A with B는 서로 다른 A와 B를 같은 것으로 잘못 본다는 뜻이에요. Never로 주의를 강조해요.",
+      "alt": [
+        "Never confuse numerical precision with measurement accuracy.",
+        "Don't confuse numerical precision with the accuracy of a measurement."
+      ]
+    },
+    {
+      "id": "design-flaw",
+      "topic": "기술",
+      "level": 6,
+      "grade": 6,
+      "en": "Could the apparent improvement be an artifact of sampling bias?",
+      "ko": "겉으로 보이는 개선이 표본 추출 편향 때문에 생긴 착시일 수 있을까요?",
+      "grammar": "조동사",
+      "tip": "Could로 하나의 가능성을 제시해요. 여기서 artifact는 조사 방식 때문에 생긴 의도치 않은 현상을 뜻해요.",
+      "alt": [
+        "Could sampling bias account for the apparent improvement?"
+      ]
+    },
+    {
+      "id": "design-speed",
+      "topic": "기술",
+      "level": 6,
+      "grade": 6,
+      "en": "Higher throughput does not necessarily translate into lower latency.",
+      "ko": "처리량이 많아진다고 해서 반드시 지연 시간이 줄어드는 건 아니에요.",
+      "grammar": "부분 부정",
+      "tip": "not necessarily는 언제나 그렇다고 단정할 수 없다는 뜻이에요. translate into는 여기서 어떤 결과로 이어진다는 말이에요.",
+      "alt": [
+        "Greater throughput does not necessarily mean lower latency.",
+        "Increasing throughput doesn't always reduce latency."
+      ]
+    },
+    {
+      "id": "design-automation",
+      "topic": "기술",
+      "level": 6,
+      "grade": 6,
+      "en": "Which assumptions underpin your estimate of the cost of automation?",
+      "ko": "자동화 비용 추정의 근거가 되는 가정은 무엇인가요?",
+      "grammar": "의문문",
+      "tip": "Which assumptions 자체가 주어라서 do를 넣지 않아요. underpin은 판단의 근거를 제공한다는 뜻이에요.",
+      "alt": [
+        "What assumptions underpin your estimate of the cost of automation?"
+      ]
+    },
+    {
+      "id": "design-fidelity",
+      "topic": "기술",
+      "level": 6,
+      "grade": 6,
+      "en": "Repeated compression can degrade audio fidelity without anyone noticing.",
+      "ko": "압축을 반복하면 아무도 눈치채지 못하는 사이에 음질이 떨어질 수 있어요.",
+      "grammar": "동명사",
+      "tip": "without 뒤에서 행동을 하는 사람을 먼저 말하고 동명사를 이어요. anyone noticing은 누군가 알아차리는 것을 가리켜요.",
+      "alt": [
+        "Repeated compression may reduce audio fidelity without anyone noticing."
+      ]
+    },
+    {
+      "id": "design-identity",
+      "topic": "기술",
+      "level": 6,
+      "grade": 6,
+      "en": "Removing names alone is no guarantee of anonymity.",
+      "ko": "이름을 지우는 것만으로는 익명성이 보장되지 않아요.",
+      "grammar": "주어와 동사",
+      "tip": "Removing names 전체가 하나의 행동을 나타내는 주어예요. 뒤에 복수형 names가 있어도 동사는 is를 써요.",
+      "alt": [
+        "Removing names alone does not guarantee anonymity.",
+        "Removing names by itself is no guarantee of anonymity."
+      ]
+    },
+    {
+      "id": "design-format",
+      "topic": "기술",
+      "level": 6,
+      "grade": 6,
+      "en": "Our reliance on proprietary formats has undermined interoperability.",
+      "ko": "독점 형식에 의존한 탓에 시스템 간 상호 운용성이 떨어졌어요.",
+      "grammar": "현재완료",
+      "tip": "reliance on 뒤에 의존 대상을 놓아요. has undermined는 그로 인한 문제가 지금도 이어짐을 보여 줘요.",
+      "alt": [
+        "Our dependence on proprietary formats has undermined interoperability."
+      ]
+    },
+    {
+      "id": "design-mode",
+      "topic": "기술",
+      "level": 6,
+      "grade": 6,
+      "en": "How much spatial detail is lost when the sensor switches modes?",
+      "ko": "센서가 모드를 바꿀 때 공간의 세부 정보가 얼마나 손실되나요?",
+      "grammar": "수동태",
+      "tip": "손실을 입는 detail에 초점을 두어 is lost를 써요. switch modes는 모드를 바꾸는 동작을 나타내요.",
+      "alt": [
+        "How much spatial detail do we lose when the sensor switches modes?"
+      ]
+    },
+    {
+      "id": "design-budget",
+      "topic": "기술",
+      "level": 6,
+      "grade": 6,
+      "en": "The estimate fails to account for the rapid obsolescence of hardware.",
+      "ko": "추정치에는 하드웨어가 빠르게 구식이 되는 점이 반영되지 않았어요.",
+      "grammar": "부정사",
+      "tip": "fail to 뒤에 하지 못한 일을 말해요. 여기서 account for는 비용을 추정할 때 고려한다는 뜻이에요.",
+      "alt": [
+        "The estimate does not account for the rapid obsolescence of hardware.",
+        "The estimate does not take rapid hardware obsolescence into account."
+      ]
+    }
+  ]
+}

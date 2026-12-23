@@ -82,6 +82,9 @@ export const grammar:GrammarEntry[]=[
  ['조심스럽게 부탁하기',"I’d appreciate it if you + 과거형 / could + 동사원형",'앞으로 해 주었으면 하는 일을 부드럽게 부탁할 때 써요. if 뒤에서 과거형을 쓰면 부탁을 조심스럽게 전할 수 있어요.',"I’d appreciate it if you kept this between us.",'이 얘기는 우리 둘만 알고 있으면 좋겠어요.'],
  ['예전의 습관과 상태','used to + 동사원형','예전에 자주 했던 일이나 지금과 달랐던 상태를 말해요. used to live는 예전에 살았지만 지금은 살지 않는다는 뜻이에요.','We used to live near the station.','우리는 예전에 역 근처에 살았어요.'],
  ['익숙해지는 과정','get used to + 명사 또는 동사-ing','점차 익숙해지는 일을 나타내요. 여기서 to는 전치사라서 뒤에 행동을 넣을 때 동명사를 써요. 이미 익숙하면 be used to라고 해요.',"I’m getting used to working at night.",'밤에 일하는 데 익숙해지고 있어요.'],
+ ['부분 부정','not necessarily / not always / not all','모든 경우에 해당하는 것은 아니라고 말해요. not necessarily는 꼭 그렇지는 않다는 뜻이고 not always는 항상 그렇지는 않다는 뜻이에요.','The most expensive option is not necessarily the best.','가장 비싼 선택지가 반드시 가장 좋은 건 아니에요.'],
+ ['함께 변하는 두 요소','the + 비교급 …, the + 비교급 …','한쪽이 바뀔수록 다른 쪽이 어떻게 달라지는지 말해요. 두 비교급 앞에 각각 the를 붙여요. 두 변화의 방향은 같을 수도, 다를 수도 있어요.','The more I practice, the easier it gets.','연습할수록 더 쉬워져요.'],
+ ['only로 시작하는 도치','Only after + 주어 + 동사, 조동사 + 주어 + 동사','어떤 일이 있고 나서야 다음 일이 일어났다고 강조해요. after로 시작하는 부분은 평소 어순을 유지하고 주절에서만 조동사를 주어 앞으로 옮겨요.','Only after I got home did I notice the mistake.','집에 와서야 실수를 알아차렸어요.'],
  ['생략','(공통되거나 분명한 말) + 핵심 표현','상황상 뜻이 분명한 말은 가벼운 대화에서 생략하기도 해요. 완전한 문장과 함께 익혀 보세요.','Ready to go?','갈 준비 됐어?']
 ]
 
@@ -122,6 +125,9 @@ const patterns=new Map<string,string>([
  ['익숙해지는 과정','get used to|be used to|getting used to'],
  ['과거의 계획','was going to|were going to'],
  ['조심스럽게 부탁하기',"I'd appreciate it|I would appreciate it|appreciate it if"],
+ ['함께 변하는 두 요소','the more|the more the more|the more the less|the 비교급 the 비교급'],
+ ['부분 부정','not necessarily|not always|not all'],
+ ['only로 시작하는 도치','only after|only 도치'],
  ['도치','not until|부정어 도치'],
  ['부정사','to 부정사'],
 ].flatMap(([name,aliases])=>aliases.split('|').map(alias=>[searchKey(alias),name] as const)))

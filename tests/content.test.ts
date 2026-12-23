@@ -364,12 +364,20 @@ it('C01–02 the coverage report counts trainable public expressions exactly onc
  expect(report.reviewed.sentences).toBe(approved.length)
  expect(report.reviewed.sources.flatMap((row:{items:string[]})=>row.items)).toEqual(approved.map(i=>i.id))
  expect(report.unique.sentences).toBe(report.selected.sentences+report.reviewed.sentences+report.patternPractice.sentences)
- const bands:[string,number,number[]][]=[['건강',0,[3]],['여행',0,[3,4]],['학교',0,[4]],['사회',0,[3]],['음식',0,[3,4]],['자연',0,[3,4]],['건강',1,[5]],['쇼핑',1,[5]],['자연',1,[5]],['일상',1,[6,7,8]],['음식',1,[6,7]],['취미',1,[6]],['여행',2,[7,8]],['취미',2,[7,8]],['감정',2,[7]],['음식',3,[3]],['취미',3,[3,4,5]],['건강',4,[3,4,5,6]],['일상',4,[5]],['감정',5,[3,4,5,6,7]],['직장',5,[4,5]],['사회',6,[3,4,5,6,7,8]],['직장',6,[3]]]
- for(const [topic,grade,levels] of bands){
-  for(const level of levels){
-   const rows=filterItems(pool,{...initialConfig,topic,level,grade,types:['write']})
-   expect(rows.length,topic+' '+level+' '+grade).toBeGreaterThanOrEqual(10)
-  }
+ // An available sentence combination should support a full 10-question set.
+ const counts=new Map<string,number>()
+ for(const item of pool){
+  if(item.level<3)continue
+  const key=[item.topic,item.grade,item.level].join(' ')
+  counts.set(key,(counts.get(key)??0)+1)
+ }
+ expect(counts.size).toBeGreaterThanOrEqual(246)
+ for(const [name,count] of counts)expect(count,name).toBeGreaterThanOrEqual(10)
+ for(const [topic,grade,level] of [
+  ['여행',0,3],['학교',3,8],['기술',6,6],['기술',6,7],['사회',6,8]
+ ] as const){
+  const rows=filterItems(pool,{...initialConfig,topic,level,grade,types:['write']})
+  expect(rows.length).toBe(counts.get([topic,grade,level].join(' ')))
  }
  for(const [topic,value] of Object.entries(report.byTopic)){
   const values=pool.filter(i=>i.topic===topic)
@@ -517,6 +525,14 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  }
  expect(word('The music room is free.','free')).toEqual(['비어 있는'])
  expect(word('Admission is free today.','free')).toEqual(['무료인'])
+ expect(word('They attribute the discrepancy to a sensor.','attribute')).toEqual(['원인을 돌리다'])
+ expect(word('The line was an artifact of compression.','artifact')).toEqual(['인위적 오류'])
+ expect(word('We risk obscuring the very patterns we study.','risk')).toEqual(['위험을 감수하다'])
+ expect(word('We risk obscuring the very patterns we study.','very')).toEqual(['바로 그'])
+ expect(word('Can you translate the email?','translate')).toEqual(['번역하다'])
+ expect(word('Does this translate into higher sales?','translate')).toEqual(['이어지다'])
+ expect(word('Our rooms overlook the sea.','overlook')).toEqual(['내려다보다'])
+ expect(word('Do not overlook the risks.','overlook')).toEqual(['간과하다'])
  expect(word('Our neighbors play the drums.','play')).toEqual(['연주하다'])
  expect(word('Can you play chess?','play')).toEqual(['놀이를 하다'])
  expect(word('My friends are playing basketball in the park.','playing')).toEqual(['경기하다'])

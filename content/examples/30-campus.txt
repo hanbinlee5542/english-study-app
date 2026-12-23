@@ -6,3 +6,4 @@ learner:learners|This book is for young learners.|이 책은 어린 학습자를
 stapler|Can I borrow your stapler?|스테이플러 좀 빌려도 돼요?|종이를 찍어 묶는 도구를 말해요.
 dormitory|I live in a dormitory near the library.|저는 도서관 근처 기숙사에 살아요.|일상적인 대화에서는 dorm으로 줄여 말해요.
 midterm|We have a math midterm on Friday.|금요일에 수학 중간고사가 있어요.|과목 이름을 midterm 앞에 놓을 수 있어요.|study for a midterm 중간고사를 준비하다
+mousepad|I left my mousepad in the computer lab.|컴퓨터실에 마우스 패드를 두고 왔어요.|mouse pad처럼 띄어 쓰기도 해요.

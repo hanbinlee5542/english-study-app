@@ -299,7 +299,7 @@
 1	일상	부사	just	방금/단지/그저	dʒʌst		We just arrived.	우리 방금 도착했어요.
 1	일상	부사	also	또한/역시	ˈɔlsoʊ		She can also play the guitar.	그녀는 기타도 칠 수 있어요.
 1	일상	부사	too	너무/지나치게	tu	[["1","일상","부사","너무/지나치게","정도를 넘을 때","It's too hot to go outside.","밖에 나가기에는 너무 더워요.",""],["1","일상","부사","역시/또한/도","문장 끝에서 덧붙일 때","My sister is coming too.","언니도 올 거예요.",""]]
-0	일상	부사	very	매우/아주	ˈvɛɹi		My younger brother is very tall.	제 남동생은 키가 아주 커요.
+0	일상	부사	very	매우/아주/정말	ˈvɛɹi	[["0","일상","부사","매우/아주/정말","정도를 강조할 때","My younger brother is very tall.","제 남동생은 키가 아주 커요.","","","very 뒤에 형용사나 부사를 붙여 정도를 강조해요.","very carefully 아주 조심스럽게"],["4","일상/학교/기술","형용사","바로 그/바로 그 자체의/다름 아닌","정확하게 일치하는 대상을 강조할 때","This is the very book I wanted.","이게 제가 원하던 바로 그 책이에요.",""]]
 1	일상	부사	really	정말로/정말	ˈɹɪli		You did a really great job!	정말 잘했어요!
 1	일상	부사	well	잘/훌륭하게/능숙하게	wɛl	[["1","일상","부사","잘/훌륭하게/능숙하게","솜씨를 말할 때","You play the piano well.","피아노를 잘 치시네요.",""],["1","건강","형용사","건강한/몸이 좋은/아프지 않은/건강하다","몸 상태","I'm not feeling well.","몸 상태가 좋지 않아요.",""],["3","자연","명사","우물","옛 마을의 식수","The village has a deep well.","마을에 깊은 우물이 있어요.",""]]
 1	일상	부사	together	함께/같이	təˈɡɛðɚ		The husband and wife work together.	그 부부는 함께 일해요.
@@ -906,7 +906,7 @@
 3	쇼핑	형용사	affordable	가격이 적당한/살 만한	əˈfɔɹdəbəl
 3	쇼핑	형용사	stylish	세련된	ˈstaɪlɪʃ
 4	쇼핑	명사	warranty	보증/보증서	ˈwɔɹənti
-4	쇼핑	명사	guarantee	보장/보증	ˌɡɛɹənˈti
+4	쇼핑/기술	명사	guarantee	보장/보증/보증서	ˌɡɛɹənˈti	[["4","쇼핑/기술","명사","보장/보증/보증서","제품에 딸린 약속","The printer comes with a two-year guarantee.","프린터에는 2년 보증이 포함돼요.",""],["4","쇼핑/직장/기술","동사","보장하다/보증하다/장담하다","결과를 확실히 약속할 때","Can you guarantee delivery by Friday?","금요일까지 배송을 보장할 수 있나요?",""]]
 4	쇼핑	명사	merchant	상인	ˈmɝtʃənt
 4	쇼핑	명사	retailer	소매업자	ˈɹiˌteɪlɚ
 4	쇼핑	명사	consumer	소비자	kənˈsumɚ
@@ -1199,7 +1199,7 @@
 4	여행	동사	accompany	동행하다/동반하다	əˈkʌmpəni
 4	여행/직장	동사	proceed	계속 나아가다/진행하다	pɹəˈsid
 4	여행	동사	encounter	마주치다/접하다	ɪnˈkaʊntɚ
-4	여행	동사	overlook	내려다보다/간과하다	ˈoʊvɚˌlʊk
+4	여행	동사	overlook	내려다보다/바라보다	ˈoʊvɚˌlʊk	[["4","여행","동사","내려다보다/바라보다","숙소 창밖 풍경을 설명할 때","The rooms overlook a small park.","객실에서 작은 공원이 내려다보여요.",""],["4","학교/직장/기술","동사","간과하다/놓치다/미처 보지 못하다","중요한 점을 발견하지 못할 때","It's easy to overlook a small error.","작은 오류는 간과하기 쉬워요.",""]]
 3	여행/사회	동사	settle	정착하다/해결하다	ˈsɛtəl
 4	여행/직장	동사	adjust	적응하다/익숙해지다	əˈdʒʌst	[["4","여행/직장","동사","적응하다/익숙해지다","달라진 생활","It takes time to adjust to a new job.","새 직장에 적응하려면 시간이 걸려요.",""],["4","기술","동사","조정하다/조절하다/맞추다","높이를 맞출 때","How do I adjust the seat height?","좌석 높이는 어떻게 조절하나요?",""]]
 4	여행	동사	postpone	미루다/연기하다	poʊstˈpoʊn
@@ -1587,7 +1587,7 @@
 2	학교	명사	tape	테이프	teɪp		You can use tape instead of glue.	풀 대신 테이프를 써도 돼요.
 2	학교	명사	folder	파일철/폴더	ˈfoʊldɚ		Keep your drawings in this folder.	그림은 이 파일철에 보관하세요.
 2	학교/직장	동사	improve	향상시키다/개선하다/늘리다/키우다	ˌɪmˈpɹuv	[["2","학교/직장","동사","향상시키다/개선하다/늘리다/키우다","외국어 실력","I want to improve my English.","영어 실력을 키우고 싶어요.",""],["2","학교/직장/기술","동사","개선하다/향상시키다/더 좋게 하다","서비스 품질","How can we improve our service?","서비스를 어떻게 개선할 수 있을까요?",""],["2","건강/일상","동사","나아지다/호전되다/향상되다/좋아지다","점차 달라지는 상황","Things will improve soon.","곧 사정이 나아질 거예요.",""]]
-2	학교	동사	translate	번역하다	tɹænzˈleɪt		Can you translate this sentence into English?	이 문장을 영어로 번역해 주시겠어요?	번역할 결과 언어 앞에는 into를 써요.	translate from Korean into English 한국어를 영어로 번역하다
+2	학교	동사	translate	번역하다/옮기다	tɹænzˈleɪt	[["2","학교","동사","번역하다/옮기다","언어를 바꿀 때","Can you translate this sentence into English?","이 문장을 영어로 번역해 주시겠어요?","","","번역할 결과 언어 앞에는 into를 써요.","translate from Korean into English 한국어를 영어로 번역하다"],["5","기술/직장","동사","이어지다/전환되다/나타나다","변화가 구체적인 결과를 낳을 때","Higher sales do not always translate into higher profits.","판매량이 늘어도 수익이 늘어난다는 보장은 없어요.",""]]
 2	학교/사회	동사	discuss	논의하다/토론하다/의논하다/상의하다	dɪˈskʌs	[["2","학교/사회","동사","논의하다/토론하다/의논하다/상의하다","회의 안건","Let's discuss the budget tomorrow.","내일 예산을 논의해요.",""],["2","직장","동사","상의하다/의논하다/논의하다/이야기하다","결정을 내리기 전","I'll discuss it with my family.","가족과 상의해 볼게요.",""]]
 2	일상/감정	동사	fail	실패하다/해내지 못하다	feɪl	[["2","일상/감정","동사","실패하다/해내지 못하다","계획이나 시도","What if we fail again?","또 실패하면 어떻게 하죠?",""],["2","학교","동사","낙제하다/떨어지다/불합격하다","시험","I don't want to fail the test.","시험에 떨어지고 싶지 않아요.",""]]
 2	학교/기술	동사	solve	풀다/해결하다	sɑlv		We worked together to solve the puzzle.	우리는 힘을 합쳐 퍼즐을 풀었어요.
@@ -2002,7 +2002,7 @@
 2	직장/감정	명사	advice	조언	ædˈvaɪs		Could you give me some advice about the interview?	면접에 관해 조언 좀 해 주시겠어요?	조언 한 가지는 a piece of advice라고 해요.
 3	직장	명사	proposal	제안/제안서	pɹəˈpoʊzəl
 3	직장/감정	명사	decision	결정	dɪˈsɪʒən
-3	직장/사회	명사	issue	쟁점/문제	ˈɪʃu
+3	직장/사회/기술	명사	issue	쟁점/문제/사안	ˈɪʃu	[["3","직장/사회/기술","명사","쟁점/문제/사안","토론하거나 해결할 내용","We still have one issue to discuss.","아직 의논할 문제가 하나 있어요.",""],["4","취미/사회","명사","호/발행호/발간호","정기적으로 나오는 잡지 한 권","Did you read the latest issue of the magazine?","그 잡지 최신호 읽어 봤어요?",""],["4","여행/직장/사회","동사","발급하다/발행하다/발표하다","여행 서류를 내줄 때","Can you issue a new ticket?","표를 새로 발급해 주실 수 있나요?",""]]
 3	직장/감정	명사	concern	우려/걱정/근심	kənˈsɝn	[["3","직장/감정","명사","우려/걱정/근심","앞으로 생길 문제","My main concern is the delay.","가장 우려되는 건 지연이에요.",""],["4","감정","명사","관심사/관심/중요한 문제/우려","중요하게 여기는 문제","Privacy is a major concern for our users.","개인정보 보호는 이용자들의 주요 관심사예요.",""]]
 3	직장	명사	priority	우선순위	pɹaɪˈɔɹəti
 3	직장/건강/감정	명사	pressure	압력/부담/혈압/압박감	ˈpɹɛʃɚ
@@ -3616,7 +3616,7 @@
 3	사회	명사	resident	주민/거주자	ˈɹɛzɪdənt
 3	사회	명사	generation	세대	ˌdʒɛnɚˈeɪʃən
 3	사회	명사	identity	정체성/신원	aɪˈdɛntɪˌti
-3	사회	명사	individual	개인	ˌɪndəˈvɪdʒəwəl
+3	사회	명사	individual	개인/개개인	ˌɪndəˈvɪdʒəwəl	[["3","사회","명사","개인/개개인","조직을 구성하는 한 사람","Each individual has a different role.","개인마다 맡은 역할이 달라요.",""],["4","학교/기술/사회","형용사","개별적인/각각의/개인의","하나씩 따로 볼 때","We checked the individual parts.","부품을 하나씩 따로 확인했어요.",""]]
 3	사회	명사	humanity	인류/인간애	hjuˈmænɪti
 3	사회	명사	origin	기원/출신	ˈɔɹədʒən
 3	사회	명사	province	지방/도	ˈpɹɑvəns
@@ -3656,7 +3656,7 @@
 3	사회	명사	guard	경비원/경비	ɡɑɹd
 3	사회	명사	weapon	무기	ˈwɛpən
 3	사회	명사	violence	폭력	ˈvaɪələns
-3	사회	명사	risk	위험/위험성	ɹɪsk
+3	사회/건강	명사	risk	위험/위험성/위험 요소	ɹɪsk	[["3","사회/건강","명사","위험/위험성/위험 요소","결정에 따르는 불확실성","Every choice involves some risk.","어떤 선택이든 어느 정도 위험이 따르죠.",""],["4","사회/기술/건강","동사","위험을 감수하다/무릅쓰다/위태롭게 하다","좋지 않은 일을 초래할 수도 있는 행동","We risk losing the data if we wait.","기다리면 데이터를 잃을 위험이 있어요.",""]]
 3	사회	명사	policeman	남자 경찰관	pəˈlismən
 3	사회	명사	criminal	범죄자	ˈkɹɪmənəl
 3	사회	명사	prisoner	죄수/수감자	ˈpɹɪzənɚ
@@ -4936,7 +4936,7 @@
 4	기술	명사	integer	정수	ˈɪntədʒɚ
 4	기술	명사	decimal	소수/십진법	ˈdɛsəməl
 4	기술	명사	Boolean	불리언/참과 거짓을 나타내는 논리값	ˈbuliən
-4	기술	명사	attribute	속성/특성	ˈætɹəbˌjut
+4	기술/학교	명사	attribute	속성/특성/특징	ˈætɹɪbjut	[["4","기술/학교","명사","속성/특성/특징","사물을 구분할 때 쓰는 요소","Color is one attribute of an image.","색은 이미지의 속성 중 하나예요.","ˈætɹɪbjut"],["5","기술/학교/직장","동사","원인을 돌리다/탓으로 돌리다/덕분으로 보다/귀속시키다","성공에 무엇이 기여했는지 말할 때","I attribute our success to the team.","우리의 성공은 팀 덕분이라고 생각해요.","əˈtɹɪbjut","","attribute A to B에서 A는 설명할 결과, B는 그 원인이에요. 동사일 때는 두 번째 음절에 강세가 있어요.","attribute a delay to bad weather 지연을 나쁜 날씨 탓으로 돌리다"]]
 4	기술	명사	instance	인스턴스/사례	ˈɪnstəns
 4	기술	명사	module	모듈/구성 단위	ˈmɑdʒul
 4	기술	명사	compiler	컴파일러/번역 프로그램	kəmˈpaɪlɚ
@@ -4962,7 +4962,7 @@
 4	기술	명사	rollback	이전 상태로 복구/롤백	ˈɹoʊlˌbæk
 4	기술	명사	regression	이전 문제의 재발/회귀	ɹəˈɡɹɛʃən
 4	기술	명사	roadmap	단계별 계획/로드맵	ˈɹoʊdˌmæp
-4	기술	명사	artifact	결과물/산출물	ˈɑɹtəˌfækt
+4	기술	명사	artifact	결과물/산출물	ˈɑɹtəˌfækt	[["4","기술","명사","결과물/산출물","프로그램을 빌드해서 나온 파일","The build produced a single artifact.","빌드 과정에서 결과물이 하나 생성됐어요.",""],["5","학교/사회","명사","유물/인공물","박물관에 전시된 옛 도구","The museum displays artifacts from ancient Rome.","박물관은 고대 로마의 유물을 전시하고 있어요.",""],["6","학교/기술","명사","인위적 오류/측정 과정에서 생긴 현상/허상/착시","자료 처리 방식에서 비롯된 왜곡","The line in the image was an artifact of compression.","이미지에 보이는 줄은 압축 과정에서 생긴 현상이었어요.",""]]
 5	기술	명사	protocol	통신 규약/프로토콜	ˈpɹoʊtəˌkɑl
 5	기술	명사	endpoint	접속 지점/끝점	ˈɛndˌpɔɪnt
 5	기술	명사	payload	전송 데이터/탑재량	ˈpeɪˌloʊd
@@ -6621,3 +6621,73 @@
 4	학교	명사	linguist	언어학자	ˈlɪŋɡwɪst
 4	학교	동사	circulate	돌리다/배포하다	ˈsɝkjəˌleɪt
 4	학교	동사	categorize	분류하다	ˈkætəɡɚˌaɪz
+2	기술	명사	mousepad	마우스 패드	ˈmaʊspæd		I left my mousepad in the computer lab.	컴퓨터실에 마우스 패드를 두고 왔어요.	mouse pad처럼 띄어 쓰기도 해요.
+3	기술	명사	voltage	전압	ˈvoʊltədʒ
+3	기술	명사	camcorder	캠코더	ˈkæmˌkɔɹdɚ
+3	기술	명사	earpiece	이어폰/수화기	ˈɪɹpis
+3	기술	명사	generator	발전기	ˈdʒɛnɚˌeɪtɚ
+3	기술	명사	circuit	회로	ˈsɝkət
+3	기술	형용사	unreliable	믿을 수 없는/신뢰할 수 없는	ˌʌnɹɪˈlaɪəbəl
+4	기술	명사	sampling	표본 추출/샘플링	ˈsæmplɪŋ
+4	기술	명사	complexity	복잡성	kəmˈplɛksəti
+4	기술	명사	flaw	결함/흠	flɔ
+4	기술	명사	consequence	결과/영향	ˈkɑnsəkwəns
+4	기술	명사	simplicity	단순함/간결함	sɪmˈplɪsəti
+4	기술	명사	legacy	유산/유물	ˈlɛɡəsi
+4	기술	명사	friction	마찰	ˈfɹɪkʃən
+4	기술	명사	logic	논리	ˈlɑdʒɪk
+4	기술	명사	overview	개요	ˈoʊvɚˌvju
+4	기술	명사	microscope	현미경	ˈmaɪkɹəˌskoʊp
+4	기술	명사	telescope	망원경	ˈtɛləˌskoʊp
+4	기술	명사	detector	감지기	dɪˈtɛktɚ
+4	기술	동사	expose	드러내다/노출하다	ɪkˈspoʊz
+4	기술	동사	distort	왜곡하다	dɪˈstɔɹt
+4	기술	형용사	multiplayer	여러 명이 함께 하는	ˈmʌltiˌpleɪɚ
+4	기술	형용사	misleading	오해를 불러일으키는/오도하는	mɪˈslidɪŋ
+4	기술	형용사	apparent	겉으로 보이는/겉보기의	əˈpɛɹənt
+4	기술	형용사	irrelevant	관련 없는	ˌɪˈɹɛləvənt
+4	기술	형용사	dense	빽빽한/밀집한	dɛns
+4	기술	형용사	uneven	고르지 않은	əˈnivən
+4	기술	형용사	abrupt	갑작스러운	əˈbɹʌpt
+5	기술	명사	degradation	성능 저하/품질 저하	ˌdɛɡɹəˈdeɪʃən
+5	기술	명사	adoption	도입/채택	əˈdɑpʃən
+5	기술	명사	anonymity	익명성	ˌænəˈnɪmɪti
+5	기술	명사	novelty	새로움/참신함	ˈnɑvəlti
+5	기술	명사	standardization	표준화	stændɚdɪˈzeɪʃən
+5	기술	명사	intrusion	침입	ˌɪnˈtɹuʒən
+5	기술	명사	vibration	진동	vaɪˈbɹeɪʃən
+5	기술	명사	computing	컴퓨터 연산/컴퓨터 활용	kəmpˈjutɪŋ
+5	기술	명사	computation	계산/연산	ˌkɑmpjəˈteɪʃən
+5	기술	명사	variance	분산	ˈvɛɹiəns
+5	기술	동사	degrade	저하되다/저하시키다	dɪˈɡɹeɪd
+5	기술	동사	induce	유발하다	ˌɪnˈdus
+5	기술	동사	skew	왜곡하다/편향시키다	skju
+5	기술	동사	obscure	가리다/불분명하게 하다	əbskˈjʊɹ
+5	기술	동사	correlate	상관관계가 있다	ˈkɔɹəˌleɪt
+5	기술	형용사	traceable	추적 가능한	ˈtɹeɪsəbəl
+5	기술	형용사	incidental	부수적인/우연한	ˌɪnsɪˈdɛntəl
+5	기술	형용사	brittle	잘 부러지는/깨지기 쉬운	ˈbɹɪtəl
+5	기술	형용사	meaningful	의미 있는	ˈminɪŋfəl
+5	기술	형용사	unpredictable	예측할 수 없는	ˌʌnpɹɪˈdɪktəbəl
+5	기술	부사	inherently	본질적으로	ɪnˈhɪɹəntli
+5	기술	부사	partially	부분적으로	ˈpɑɹʃəli
+6	기술	명사	fidelity	충실도/정확한 재현성	fəˈdɛləti
+6	기술	명사	opacity	불투명성	oʊˈpæsəti
+6	기술	명사	interdependence	상호 의존	ˌɪntɚdəˈpɛndəns
+6	기술	명사	provenance	출처/유래	ˈpɹɑvənəns
+6	기술	동사	conflate	혼동하다/동일시하다	kənˈfleɪt
+6	기술	동사	underpin	뒷받침하다	ˈʌndɚˌpɪn
+6	기술	형용사	imperceptible	알아차리기 어려운/감지하기 어려운	ˌɪmpɚˈsɛptɪbəl
+6	기술	형용사	irrecoverable	복구할 수 없는	ˌɪɹəˈkʌvɚəbəl
+6	기술	형용사	downstream	후속 단계의/하류의	ˈdaʊnˈstɹim
+6	기술	형용사	intrusive	침해적인/거슬리는	ˌɪnˈtɹusɪv
+6	기술	형용사	spurious	허위의/겉보기에만 그럴듯한	ˈspjʊɹiəs
+6	기술	형용사	latent	잠재된	ˈleɪtənt
+3	기술	형용사	sudden	갑작스러운/갑자기 일어난	ˈsʌdən
+3	기술	명사	recording	녹음/녹음본/녹화/녹화물	ɹəˈkɔɹdɪŋ
+4	기술	명사	limitation	한계/제한	ˌlɪmɪˈteɪʃən
+4	기술	명사	dependence	의존/의존성	dɪˈpɛndəns
+4	기술	명사	illusion	착각/환상/착시	ˌɪˈluʒən
+4	기술	부사	necessarily	반드시/필연적으로	ˌnɛsəˈsɛɹəli
+5	기술	형용사	cumulative	누적되는/누적된	ˈkjumjələtɪv
+6	기술	명사	drift	점진적인 변화/느린 변화	dɹɪft

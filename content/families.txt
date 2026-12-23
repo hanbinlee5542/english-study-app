@@ -235,3 +235,7 @@ speak spoken
 test testing
 understand understanding
 word wording
+compute computing
+mislead misleading
+sample sampling
+record recording

@@ -197,3 +197,10 @@ button.goal-sub:hover strong{color:var(--strong)}
  .dial small{font-size:.7rem}
  .dial strong{font-size:1.23rem}
 }
+.hero .reason{color:#605981;font-size:.91rem;margin-top:6px;line-height:1.4}
+.hero .reason+.start{margin-top:18px}
+[data-theme=dark] .hero .reason{color:#d4caef}
+@media(max-width:740px){
+ .hero .reason{font-size:.81rem}
+ .hero .reason+.start{margin-top:14px}
+}

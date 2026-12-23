@@ -8,7 +8,7 @@ import './styles/home.css'
 import { type Route, Provider,useApp } from './app'
 import { readProfile,downloadFile } from './storage/db'
 import { currentUser } from './storage/cloud'
-import {loadLexicon} from './content/bank'
+import {loadLexicon,loadLessons} from './content/bank'
 import { MergeNotice } from './ui/Cloud'
 import { initialProfile, fullDate } from './domain/model'
 import { Home } from './ui/Home'
@@ -103,6 +103,7 @@ function App(){
  const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards/>,player:<Cards/>}
  const content=pagesMap[route.page]
  return <>
+ {!!missingContent.length&&<div className="warning" role="status">{missingContent.join(', ')} 자료를 받지 못했어요. 연결 후 새로고침하면 다시 받아요. <button onClick={()=>location.reload()}>다시 시도</button></div>}
  {saveError&&<div className="warning" role="alert">저장하지 못했어요. 저장 공간을 확인해 주세요. <button onClick={()=>downloadFile(JSON.stringify(profile),'dayling.json')}>기록 백업</button></div>}
  <Suspense fallback={<div className="center" role="status">학습 자료를 준비하고 있어요.</div>}>
  {['study','result','cards','player'].includes(route.page)?content:<Shell>{content}</Shell>}
@@ -114,11 +115,24 @@ function App(){
  </>
 }
 const root=createRoot(document.getElementById('root')!)
-const wordBank=fetch('./data/words.tsv').then(r=>{
- if(!r.ok)throw new Error('확장 단어장 미설치')
- return r.text()
-}).then(loadLexicon).catch(()=>console.warn('기본 자료로 학습을 시작합니다.'))
-Promise.all([currentUser(),wordBank]).then(async ([user])=>({user,initial:await readProfile(user.id)})).then(({initial,user})=>root.render(<Provider initial={initial} user={user}><App/></Provider>)).catch(()=>{
+let missingContent:string[]=[]
+async function prepareLessons(){
+ const asset=async(name:string)=>{
+  const r=await fetch('./data/'+name)
+  if(!r.ok)throw Error('자료를 받지 못했어요.')
+  return r
+ }
+ const [words,lessons]=await Promise.allSettled([
+  asset('words.tsv').then(r=>r.text()),
+  Promise.all([asset('lessons.bin').then(r=>r.arrayBuffer()),import('./content/lessons')]).then(([buffer,m])=>m.decodeLessons(new Uint8Array(buffer)))
+ ])
+ if(words.status==='fulfilled'){
+  try{loadLexicon(words.value)}catch{missingContent.push('확장 어휘')}
+ }else missingContent.push('확장 어휘')
+ if(lessons.status==='fulfilled')loadLessons(lessons.value)
+ else missingContent.push('문장 연습')
+}
+Promise.all([currentUser(),prepareLessons()]).then(async ([user])=>({user,initial:await readProfile(user.id)})).then(({initial,user})=>root.render(<Provider initial={initial} user={user}><App/></Provider>)).catch(()=>{
  root.render(<section className="center paper stack"><h2>기기 저장소를 열 수 없어요</h2><p>브라우저의 저장소 설정을 확인하거나 일반 창으로 다시 열어 주세요. 임시 학습은 새로고침하면 기록이 사라져요.</p><button className="primary" onClick={()=>location.reload()}>다시 시도</button><button className="secondary" onClick={()=>root.render(<Provider temporary initial={initialProfile()}><App/></Provider>)}>임시로 학습하기</button></section>)
 })
 if(import.meta.env.PROD&&'serviceWorker' in navigator){

@@ -1,0 +1,13 @@
+@chores
+chores-phrase|2|0|동사구|{en}|{k}|동사부터 뜻을 잡고 나머지 부분을 한 덩어리로 말해 보세요.
+chores-please|3|1|명령문|Please {en}.|{어} 주세요.|please 뒤에는 주어 없이 동사원형이 와요.
+chores-us|3|1|제안|Let's {en}.|같이 {v}자.|Let's는 상대에게 함께 행동하자고 제안할 때 써요.||Let us {en}.
+chores-past|4|1|과거 시제|I {past} this morning.|오늘 아침에 {었}어요.|이미 끝난 오늘 아침의 행동을 과거형으로 말해요.
+chores-now|4|1|현재진행형|I'm {ing} right now.|지금 {v}고 있어요.|지금 진행 중인 일을 am과 -ing로 나타내요.
+chores-later|4|1|미래 표현|I'll {en} later.|나중에 {을}게요.|자신이 하겠다고 약속할 때 I'll을 써요.
+chores-tomorrow|5|1|현재 시제|My brother usually {third} before breakfast.|남동생은 보통 아침을 먹기 전에 {어}요.|주어가 3인칭 단수라서 현재형 동사에 -s나 -es가 붙어요.
+chores-finish|5|2|동명사|I just finished {ing}.|방금 {는} 걸 마쳤어요.|finish 뒤에 동작을 붙일 때 -ing 형태로 써요.
+chores-while|6|2|시간 부사절|Could you {en} while I walk the dog?|제가 개를 산책시키는 동안 {어} 주시겠어요?|while을 써서 두 행동이 동시에 일어나는 걸 나타내요.
+chores-remind|6|2|부정사|Remind me to {en} when I get home.|제가 집에 오면 {는} 걸 잊지 않게 알려 주세요.|remind 다음에는 사람을 먼저 쓰고 그 사람이 할 일을 to와 동사원형으로 말해요.
+chores-first|7|2|시간 부사절|As soon as I get home from work,~I'll {en}~so we can relax after dinner.|저녁을 먹고 쉴 수 있게 퇴근하고 집에 오자마자 {을}게요.|as soon as 뒤에는 미래의 일도 현재형으로 써요.|퇴근하고 집에 오자마자~나는 {을} 것이다~우리가 저녁을 먹고 쉴 수 있도록
+chores-rush|8|4|가정법|If I'd known~our friends were going to stop by so early,~I would have {pp}~before I left for work this morning.|친구들이 그렇게 일찍 들를 줄 알았더라면 오늘 아침 출근하기 전에 {었}을 거예요.|과거 사실과 다른 조건에는 if와 과거완료를 쓰고, 그에 따른 결과에는 would have와 과거분사를 써요.|내가 알았더라면~친구들이 그렇게 일찍 들를 예정이라는 걸~나는 {었}을 것이다~오늘 아침 출근하기 전에

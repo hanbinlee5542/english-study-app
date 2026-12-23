@@ -80,7 +80,8 @@ export function Learn(){
       <strong>Lv. {c.level} · {levels[c.level-1]}</strong>
       {invalidSize?<p>1~200 사이의 정수를 입력하세요.</p>:!count?<p>일치하는 문제가 없어요. 주제나 어휘 수준을 조정해 보세요.</p>:<>
        <p>새 표현 {preview.fresh}개 · 복습 {preview.reviews}개</p>
-       {count<c.size?<small>조건에 맞는 {count}문제만 출제해요.</small>:preview.adjusted&&<small>보유한 학습 기록에 맞게 비율을 조정했어요.</small>}
+       {count<c.size&&<small>조건에 맞는 {count}문제만 출제해요.</small>}
+       {preview.replaced!==0&&<small>{preview.replaced<0?'복습':'신규'} {Math.abs(preview.replaced)}개를 {preview.replaced<0?'새 표현':'복습'}으로 대체했어요.</small>}
        {!c.size&&<small>조건에 맞는 {pool.length}개 표현을 반복 연습해요.</small>}
        {unavailable.length>0&&<small>출제 불가 · {unavailable.map(taskLabel).join(', ')}</small>}
       </>}

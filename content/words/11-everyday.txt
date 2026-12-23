@@ -1,0 +1,21 @@
+@0 일상 명사
+grandma 할머니;grandpa 할아버지;grandparent 조부모 중 한 사람;mommy 엄마;daddy 아빠;sir 선생님/남성에 대한 존칭;lady 숙녀/여성;balloon 풍선;crayon 크레용
+@1 일상 명사
+grandson 손자;granddaughter 손녀;grandchild 손주;nephew 남자 조카;niece 여자 조카;teen 십 대;twin 쌍둥이;boyfriend 남자 친구;girlfriend 여자 친구;gentleman 신사;male 남성/수컷;female 여성/암컷;roommate 룸메이트/방을 함께 쓰는 사람;lot 많음/무리;bit 조금/약간;moment 잠깐/순간;midday 정오;beginning 시작
+stair 계단 한 단;attic 다락방;toilet 화장실/변기;bathtub 욕조;bath 목욕;shampoo 샴푸;couch 소파;rug 깔개/작은 카펫;armchair 팔걸이의자;stool 등받이 없는 의자;bookcase 책장;bookshelf 책꽂이;cupboard 찬장;cabinet 수납장/캐비닛;fridge 냉장고;broom 빗자루;mop 대걸레;purse 핸드백/지갑;bell 종/벨;doorbell 초인종
+@1 쇼핑 명사
+clothing 의류/옷;trousers 바지;shorts 반바지;T-shirt 티셔츠;sneaker 운동화;slipper 실내화/슬리퍼;sandal 샌들
+@1 음식 명사
+breadstick 막대 빵;burger 햄버거;fries 감자튀김;kiwi 키위;mango 망고;milkshake 밀크셰이크;donut 도넛
+@2 일상 부사
+abroad 해외에서/해외로;everywhere 모든 곳에/어디에나;somewhere 어딘가에;anywhere 어디든/어딘가에;nowhere 아무 데도/어디에도;downstairs 아래층으로/아래층에서;upstairs 위층으로/위층에서;indoors 실내에서/실내로;outdoors 야외에서/야외로;ahead 앞으로/앞에;forward 앞으로;backward 뒤로/거꾸로;apart 떨어져/따로;instead 대신에;else 그 밖에/다른;anyway 어쨌든;actually 사실은/실제로;certainly 확실히/물론;probably 아마도/십중팔구;possibly 어쩌면/혹시;exactly 정확히/바로;especially 특히;normally 보통/정상적으로;regularly 규칙적으로/정기적으로;mostly 주로/대부분;generally 일반적으로;recently 최근에;immediately 즉시/바로;ever 언젠가/한 번이라도;hardly 거의 안/거의 못;suddenly 갑자기;completely 완전히;nearly 거의;rather 다소/꽤;directly 곧장/직접;differently 다르게;correctly 정확하게/올바르게;clearly 분명하게/또렷하게;simply 간단히/단지;quietly 조용히;loudly 큰 소리로;happily 행복하게/기쁘게;sadly 슬프게/안타깝게도;luckily 다행히;unfortunately 불행하게도/안타깝게도;frequently 자주;rarely 드물게/좀처럼 안;altogether 모두 합쳐/전적으로
+@2 일상 동사
+bathe 목욕하다;clap 박수 치다;contain 포함하다/들어 있다;hurry 서두르다
+@2 일상 명사
+frame 틀/액자;hook 걸이/갈고리;cushion 쿠션/방석;mat 깔개/매트;cloth 천/헝겊;rag 걸레/헝겊;sponge 스펀지/수세미;bucket 양동이;ladder 사다리;needle 바늘;thread 실;pin 핀;hanger 옷걸이;wardrobe 옷장;doorway 출입구;staircase 계단;porch 현관/현관 앞 공간;patio 야외 테라스;brick 벽돌;pipe 관/파이프;plug 플러그/마개;switch 스위치/전원 버튼;lightbulb 전구;bulb 전구/구근;socket 콘센트;wire 전선/철사;candle 양초/초;flashlight 손전등;heater 난방기/히터;envelope 봉투/편지 봉투;stamp 우표;mail 우편/우편물;mailbox 우편함;parcel 소포;journal 일지;mess 엉망/어질러진 상태;vacuum 진공/진공청소기;dishwasher 식기세척기;toaster 토스터;teaspoon 찻숟가락/티스푼;tablespoon 큰술/테이블스푼;vase 꽃병;pocket 주머니;underwear 속옷;pajamas 잠옷;swimsuit 수영복;eyeglasses 안경;handbag 핸드백
+@2 일상 동사
+fold 접다;hang 걸다/걸리다;unlock 열쇠로 열다;untie 풀다;sew 바느질하다;knit 뜨개질하다;wipe 닦다;sweep 쓸다;sort 분류하다;tidy 정리하다;spill 쏟다/흘리다;shut 닫다/닫히다;greet 인사하다/맞이하다
+@3 일상 명사
+occasion 경우/행사;possibility 가능성;favor 부탁/호의;weakness 약점;excuse 변명/이유;trick 속임수/요령;greeting 인사/인사말;chat 잡담/대화;silence 침묵/고요;saying 속담/격언;disagreement 의견 차이/불일치;matter 문제/일;surroundings 주위 환경;relation 관계;adulthood 성인기;bride 신부;groom 신랑;honeymoon 신혼여행;birthplace 출생지/고향;hometown 고향;stranger 낯선 사람;newcomer 새로 온 사람;cyclist 자전거를 타는 사람;motorist 운전자;expert 전문가;appearance 외모/모습;beauty 아름다움;activity 활동
+@3 일상 형용사
+lively 활기찬;handsome 잘생긴;good-looking 잘생긴/멋진;ugly 못생긴/추한;slim 날씬한;curly 곱슬곱슬한;blond 금발의;bald 대머리의;elder 나이가 더 많은/손위의;married 결혼한/기혼의;unlikely 가능성이 낮은;uncertain 불확실한;unnecessary 불필요한;unknown 알려지지 않은;unable 할 수 없는;unavailable 이용할 수 없는;unfriendly 불친절한;aware 알고 있는/의식하는;separate 분리된/별개의;usual 평소의;unique 독특한/유일한;spare 여분의/남는;entire 전체의;perfect 완벽한;useless 쓸모없는;tough 힘든/질긴;ideal 이상적인;sharp 날카로운;dull 무딘/지루한;broken 고장 난/깨진;messy 지저분한/어질러진;neat 깔끔한/단정한;golden 금빛의;colorful 다채로운/알록달록한

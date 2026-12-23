@@ -1,9 +1,9 @@
 import { useMemo } from 'react'
 import { ArrowRight,CalendarDays, Check, ChevronRight, Clock3, Flame, ListChecks, Pencil, Play, Sparkles, BookOpen, Quote, CircleCheck } from 'lucide-react'
 import { useApp } from '../app'
-import { type Task, dateKey, shift,levels,duration, type Item } from '../domain/model'
+import { type Task, dateKey, shift,levels,duration,grades, type Item } from '../domain/model'
 import {inSense} from '../domain/senses'
-import { plan,suggested } from '../domain/plan'
+import { plan,suggested,filterItems } from '../domain/plan'
 import { dailyTime,streak } from '../domain/progress'
 import { todaysPhrase } from '../content/bank'
 import { Listen,Save } from './primitives'
@@ -16,7 +16,7 @@ const quick:{title:string,types:Task[],level:number}[]=[
  {title:'영작',types:['order','write'],level:4}
 ]
 export function Home(){
- const {profile:p,go,active,start,bank,items,time,progress,setOverlay}=useApp()
+ const {profile:p,go,active,start,bank,items,time,progress,setOverlay,notify}=useApp()
  const {prefs}=p
  const current=active[0]
  const phrase=todaysPhrase(new Date(time))
@@ -32,15 +32,23 @@ export function Home(){
  const {current:days}=streak(progress.days,time)
  const due=progress.due(time).filter(t=>items.has(t.item))
  const rec=useMemo(()=>{
-  const pool=bank.filter(i=>i.level===level&&!i.id.startsWith('user-'))
-  return plan({pool,progress,types:suggested(level),grade,meta:p.meta,ratio:prefs.config.review,size:10})
- },[progress,bank,level,p.meta,grade,prefs.config.review])
+  const types=suggested(level)
+  const pool=filterItems(bank,{...prefs.config,types,topic:'',query:''}).filter(i=>!i.id.startsWith('user-'))
+  return plan({pool,progress,types,grade,meta:p.meta,ratio:prefs.config.review,size:10,recommended:prefs.config.grade===null,now:time})
+ },[progress,bank,level,p.meta,grade,prefs.config.review,prefs.config.grade,due.length])
+ const reason=!rec.rows.length?'설정한 수준의 문제가 없어요.':rec.scheduled?
+    '복습할 때가 된 표현 '+rec.scheduled+'개를 담았어요.':rec.reviews?
+    '새 표현 '+rec.fresh+'개와 복습 '+rec.reviews+'개를 섞었어요.':
+    prefs.config.grade!==null?grades[grade]+' 수준의 새 표현이에요.':
+    prefs.assessed!==null?'진단 결과 '+grades[grade]+'에 맞춰 골랐어요.':
+    level===1?'처음엔 기초 어휘부터 익혀요.':'새 표현으로 문장 감각을 길러요.'
  const completed=current?.queue.slice(0,current.cursor+Number(!!current.submitted)).filter(q=>!q.retry).length??0
  const title=current?.title??(level===1?['입문','기초','초급','중급','중상급','고급','심화'][grade]+' 단어 익히기':levels[level-1]+' 연습하기')
  function choose(i:number){
    const choice=quick[i]
-   const pool=bank.filter(item=>item.level===choice.level&&!item.id.startsWith('user-'))
+   const pool=filterItems(bank,{...prefs.config,level:choice.level,types:choice.types,topic:'',query:''}).filter(i=>!i.id.startsWith('user-'))
    const set=plan({pool,progress,types:choice.types,grade,meta:p.meta,ratio:prefs.config.review,size:10})
+   if(!set.rows.length){notify('선택한 어휘 수준의 문제가 없어요. 학습 > 세부 설정에서 조정해 주세요.');go('learn','settings');return}
    start(choice.title,set.rows)
  }
  function review(){
@@ -55,8 +63,9 @@ export function Home(){
       <h2>{title}</h2>
       <div className="hero-meta">{current?<><span>{completed}문제 완료</span><span>{current.mode==='endless'?'무제한':'총 '+current.total+'문제'}</span></>:<>
        <span><BookOpen size={16}/>Lv. {level}</span><span><ListChecks size={17}/>{rec.rows.length}문제</span><span><Clock3 size={15}/>약 {level>5?'10':'5'}분</span></>}</div>
-      <button className="primary start" onClick={()=>current?go('study',current.id):start(title,rec.rows)}>
-       <Play size={17} fill="currentColor" strokeWidth={1.4}/>{current?'이어서 학습하기':'학습 시작하기'}
+      {!current&&<p className="reason">{reason}</p>}
+      <button className="primary start" onClick={()=>current?go('study',current.id):rec.rows.length?start(title,rec.rows):go('learn','settings')}>
+       <Play size={17} fill="currentColor" strokeWidth={1.4}/>{current?'이어서 학습하기':rec.rows.length?'학습 시작하기':'학습 조건 변경'}
       </button>
      </div>
      <img className="hero-art" src="./study.svg" alt=""/>

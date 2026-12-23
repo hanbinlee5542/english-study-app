@@ -1,0 +1,123 @@
+import { test,expect,type Page } from '@playwright/test'
+import { begin,setSession } from '../src/domain/session'
+import { initialProfile,taskTypes,taskLabel,type Item,type Task,type Profile } from '../src/domain/model'
+import { question } from '../src/domain/plan'
+
+const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
+const word:Item={id:'base-coffee',en:'coffee',ko:'커피',level:1,topic:'음식',grade:1}
+const sentence:Item={id:'base-i-like-coffee',en:'I like coffee.',ko:'저는 커피를 좋아해요.',level:3,topic:'일상',grade:1,picture:'coffee'}
+const getItem=(type:Task)=>['spelling','meaning','choice'].includes(type)?word:sentence
+const wrong='I do not like coffee.'
+const voice='I like coffee.'
+
+async function seed(page:Page,type:Task,item=getItem(type)){
+ const bank=[item,...['사과','문','고양이','소년'].map((ko,i)=>({...item,ko,id:'d'+i,en:'word'+i}))]
+ const q=question(item,type,bank)
+ if(type==='blank')q.gap=1
+ const s=begin('11종 채점',[q])
+ const profile=setSession(initialProfile(),s)
+ await page.addInitScript(()=>{
+  const w=window as unknown as {testSpeech:string,testSound:string[]}
+  w.testSpeech=''
+  w.testSound=[]
+  Object.defineProperty(window,'SpeechSynthesisUtterance',{value:class {
+   constructor(public text:string){}
+  }})
+  Object.defineProperty(window,'speechSynthesis',{value:{
+    getVoices:()=>[{localService:true,lang:'en-US',voiceURI:'en'}],
+    speak:(u:{text:string,onend:()=>void})=>{w.testSound.push(u.text);setTimeout(()=>u.onend(),60)},
+    cancel:()=>{},addEventListener:()=>{},removeEventListener:()=>{}
+  }})
+  Object.defineProperty(window,'SpeechRecognition',{value:class {
+    onresult?:(event:unknown)=>void
+    onend?:()=>void
+    start(){setTimeout(()=>{this.onresult?.({results:[[{transcript:w.testSpeech}]]});this.onend?.()},80)}
+    stop(){this.onend?.()}
+    abort(){}
+  }})
+ })
+ await page.goto('/')
+ await page.locator('.dashboard').waitFor()
+ await page.evaluate(async(p)=>{
+  const open=indexedDB.open('dayling')
+  await new Promise<void>((resolve,reject)=>{
+   open.onsuccess=()=>{
+    const tx=open.result.transaction('profiles','readwrite')
+    tx.objectStore('profiles').put(p,'guest')
+    tx.oncomplete=()=>{open.result.close();resolve()}
+    tx.onerror=()=>reject(tx.error)
+   }
+  })
+ },profile)
+ await page.goto('/?fixture=1#study/'+s.id)
+ await expect(page.locator('.badges')).toContainText(taskLabel(type))
+ return s.id
+}
+
+async function guest(page:Page):Promise<Profile>{
+ return page.evaluate(async()=>{
+   const open=indexedDB.open('dayling')
+   return new Promise((resolve,reject)=>{
+    open.onsuccess=()=>{
+      const read=open.result.transaction('profiles').objectStore('profiles').get('guest')
+      read.onsuccess=()=>{open.result.close();resolve(read.result)}
+      read.onerror=()=>reject(read.error)
+    }
+   })
+ })
+}
+
+async function answer(page:Page,type:Task,correct:boolean){
+ const item=getItem(type)
+ switch(type){
+  case 'choice':
+  case 'listen':{
+    const right=page.locator('.choices button').filter({hasText:item.ko})
+    const other=page.locator('.choices button').filter({hasNotText:item.ko})
+    await expect(right).toHaveCount(1)
+    await expect(other).toHaveCount(3)
+    await (correct?right:other.first()).click()
+    break
+  }
+  case 'order':{
+    const words=correct?['I','like','coffee.']:['coffee.','like','I']
+    for(const part of words)await button(page,part).click()
+    break
+  }
+  case 'speak':
+  case 'repeat':
+   if(type==='speak')await expect(page.locator('.exercise')).not.toContainText(voice)
+   await page.evaluate(value=>(window as unknown as {testSpeech:string}).testSpeech=value,correct?voice:wrong)
+   await button(page,'말하기 시작').click()
+   if(!correct)await button(page,'동의하고 말하기').click()
+   await expect(page.locator('.speech p')).toHaveText(correct?voice:wrong)
+   break
+  default:{
+   if(type==='dictate')await expect(page.locator('.exercise')).not.toContainText(voice)
+   const target=type==='meaning'?word.ko:type==='blank'?'like':item.en
+   await page.getByLabel('내 답').fill(correct?target:type==='spelling'?'cofee':type==='meaning'?'아이스커피를 뜻하나요':wrong)
+  }
+ }
+ await button(page,'확인').click()
+}
+for(const type of taskTypes)test('A09 '+type+' first submission, correction and final recall',async({page})=>{
+ const id=await seed(page,type)
+ const deferred=['meaning','describe'].includes(type)
+ await answer(page,type,false)
+ await expect(page.locator('.result-label')).toHaveClass(new RegExp(deferred?'compare':'incorrect'))
+ if(deferred){
+   await expect(button(page,'다음')).toBeDisabled()
+   await button(page,'다시 연습').click()
+ }
+ await button(page,'다음').click()
+ await expect(page.locator('.badges')).toContainText('마무리 복습')
+ await answer(page,type,true)
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await button(page,'다음').click()
+ await expect(page.locator('.score')).toHaveText(deferred?'기록 없음':'0%')
+ await expect(page.locator('.score-grid')).toContainText('재도전 성공1')
+ const profile=await guest(page)
+ const attempts=Object.values(profile.attempts).sort((a,b)=>a.time-b.time)
+ expect(attempts.map(a=>[a.type,a.result,a.retry])).toEqual([[type,deferred?'self':'wrong',0],[type,'correct',2]])
+ expect(profile.sessions[id].finished).toBeTruthy()
+})

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "version": "2026.12.1",
+  "source": "Dayling",
+  "phonetics": "CMUdict + Dayling",
+  "spellings": 4005,
+  "headwords": 3899,
+  "basic": 3013,
+  "byGrade": [
+    247,
+    732,
+    1031,
+    1003,
+    534,
+    261,
+    91
+  ],
+  "missingPhonetics": 0
+}

@@ -6,36 +6,84 @@ const expansions: Record<string,string>={
  "i'll":'i will',"you'll":'you will',"she'll":'she will',"he'll":'he will',"they'll":'they will',"we'll":'we will',
  "don't":'do not',"doesn't":'does not',"didn't":'did not',"won't":'will not',"can't":'cannot',"couldn't":'could not',
  "wouldn't":'would not',"shouldn't":'should not',"isn't":'is not',"aren't":'are not',"wasn't":'was not',"weren't":'were not',
- "haven't":'have not',"hasn't":'has not',"hadn't":'had not'
+ "haven't":'have not',"hasn't":'has not',"hadn't":'had not',
+ "what's":'what is',"where's":'where is',"when's":'when is',"who's":'who is',"how's":'how is',
+ "here's":'here is',"let's":'let us',"mustn't":'must not',"needn't":'need not',"mightn't":'might not',
+ "should've":'should have',"would've":'would have',"could've":'could have',"might've":'might have',"must've":'must have'
+}
+const pastParticiple=/^(?:just |already |never |ever |recently |really )*(?:been|begun|broken|bought|brought|chosen|come|done|driven|eaten|felt|forgotten|found|given|gone|got|gotten|had|heard|kept|known|left|lost|made|met|paid|read|ridden|said|seen|sent|shown|sold|spoken|spent|taken|thought|told|tried|understood|won|worn|written|[a-z]+ed)\b/
+function expand(value:string){
+ return value.replace(/\b([a-z]+)'([a-z]+)\b/g,(full,pronoun:string,part:string,offset:number)=>{
+  const after=value.slice(offset+full.length).trimStart()
+  if(part==='d'&&/^(i|you|they|he|she|we|it|that|who)$/.test(pronoun)){
+   return pronoun+(/^better\b/.test(after)||pastParticiple.test(after)&&!/^(read|need|feed|bleed|succeed|speed|proceed|exceed|come)\b/.test(after)?' had':' would')
+  }
+  if(part==='s'&&/^(he|she|it|that|there|who|what)$/.test(pronoun)&&/^(?:(?:just|already|never|ever|recently) |(?:been|got|bought|brought|eaten|forgotten|gotten|had|known|met|said|seen|taken|thought|won|written)\b)/.test(after)&&pastParticiple.test(after)){
+   return pronoun+' has'
+  }
+  return expansions[full]??full
+ }).replace(/\bcan not\b/g,'cannot')
 }
 export function normalize(text:string,strict=false){
  const value=text.normalize('NFKC').replace(/[‘’]/g,"'").trim().replace(/\s+/g,' ')
  if(strict)return value
- return value.toLowerCase().replace(/[.?!…。！？]+$/g,'').replace(/,\s+/g,' ').replace(/\b[a-z]+('[a-z]+)\b/g,k=>expansions[k]??k).trim()
+ return expand(value.toLowerCase().replace(/[.?!…。！？]+$/g,'').replace(/,\s+/g,' ').trim())
 }
 export const asWords=(s:string)=>s.trim().split(/\s+/)
 export const tidy=(w:string)=>w.replace(/^[“"‘(]+|[!?.,:;”"’)]*$/g,'')
 export function solutions(item:Item,q:Question){
  const isMeaning=['meaning','listen','choice'].includes(q.type)
  if(isMeaning)return [item.ko,...(item.meanings??[])]
- if(q.type==='blank')return [tidy(asWords(item.en)[q.gap])]
+ if(q.type==='blank'){
+  const words=asWords(item.en)
+  const before=words.slice(0,q.gap),after=words.slice(q.gap+1)
+  const valid=[tidy(words[q.gap])]
+  for(const alt of item.alt??[]){
+   const altWords=asWords(alt)
+   const end=altWords.length-after.length
+   if(end<=before.length)continue
+   if([...before,...after].every((word,i)=>word===(i<before.length?altWords[i]:altWords[end+i-before.length]))){
+    valid.push(tidy(altWords.slice(before.length,end).join(' ')))
+   }
+  }
+  return [...new Set(valid)]
+ }
  return [item.en,...(item.alt??[])]
 }
 export const isOpen=(type:Task)=>['describe','write','speak','meaning'].includes(type)
 
+const quantities='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ')
+const tens='- - twenty thirty forty fifty sixty seventy eighty ninety'.split(' ')
+function standardizedNumbers(text:string){
+ return text.replace(/\b\d{1,3}(?:,\d{3})+\b/g,n=>n.replaceAll(',',''))
+  .replace(/\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:[ -](one|two|three|four|five|six|seven|eight|nine))?\b/g,(_,a:string,b:string)=>String(tens.indexOf(a)*10+(b?quantities.indexOf(b):0)))
+  .replace(/\b[a-z]+\b/g,word=>{const n=quantities.indexOf(word);return n<0?word:String(n)})
+}
+export function semanticDifference(value:string,target:string){
+ const a=standardizedNumbers(normalize(value)),b=standardizedNumbers(normalize(target))
+ const negative=/\b(no|not|never|cannot|nothing|nobody|none|neither|nowhere|without)\b/
+ const numbers=(s:string)=>s.match(/[+-]?\b\d+(?:\.\d+)?\b/g)?.join(' ')??''
+ const positive=(s:string)=>s.replace(/\b(?:do|does|did) not\b/g,'').replace(/\bcannot\b/g,'can').replace(/\b(?:never|not|no)\b/g,'').replace(/\s+/g,' ').trim()
+ if(negative.test(a)!==negative.test(b)&&positive(a)===positive(b))return 'negative'
+ if(numbers(a)&&numbers(b)&&numbers(a)!==numbers(b))return 'number'
+}
 export function check(item:Item,q:Question,value:string,strict=false):Attempt['result']{
  const answers=solutions(item,q)
  const exact=strict && !['choice','listen','order','speak','repeat','meaning'].includes(q.type)
- const norm=(v:string)=>q.type==='meaning'?normalize(v).replaceAll(' ',''):normalize(v,exact)
- if(answers.some(a=>norm(a)===norm(value)))return 'correct'
+ const norm=(v:string)=>{
+  if(q.type==='meaning')return normalize(v).replaceAll(' ','')
+  const text=normalize(v,exact)
+  return !exact&&item.level>=3&&['write','repeat','speak','dictate','describe'].includes(q.type)?standardizedNumbers(text):text
+ }
+ const actual=norm(value)
+ if(actual&&answers.some(a=>norm(a)===actual))return 'correct'
  if(q.type==='describe') return 'self'
  if(q.type==='meaning'){
   if(item.senses?.some(s=>s.ko!==item.ko&&[s.ko,...s.meanings].some(v=>norm(v)===norm(value))))return 'wrong'
   return 'self'
  }
  if(isOpen(q.type)){
-   const tokens=(v:string)=>normalize(v).match(/\b(?:no|not|never|cannot|nothing|nobody|none|\d+)\b/g)?.join(' ')??''
-   if(tokens(value)!==tokens(item.en))return 'wrong'
+   if(answers.every(target=>semanticDifference(value,target)))return 'wrong'
    return 'self'
  }
  return 'wrong'

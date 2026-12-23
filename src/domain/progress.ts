@@ -13,15 +13,22 @@ export function dedupedAttempts(records:Record<string,Attempt>){
    return true
  })
 }
+export const reviewKey=(a:Pick<Attempt,'item'|'session'|'type'|'sense'>)=>JSON.stringify([a.session,a.item,skillOf[a.type],a.sense??''])
 export function summarize(records:Attempt[]){
  const primary=records.filter(first)
  const eligible=primary.filter(a=>a.result!=='self')
  const correct=eligible.filter(independent).length
  const retry=records.filter(a=>a.retry>0)
- const fixed=new Set(retry.filter(a=>independent(a)||a.selfOK).map(a=>a.item))
- const unresolved=new Set(primary.filter(a=>a.rating===1&&!fixed.has(a.item)).map(a=>a.item))
+ const fixed=new Set<string>()
+ const pending=new Map<string,Attempt>()
+ for(const a of records){
+  if(a.assessment||a.result==='self'&&a.selfOK===undefined)continue
+  const id=reviewKey(a)
+  if(!a.retry&&a.rating===1){pending.set(id,a);fixed.delete(id)}
+  if(a.retry&&(independent(a)||a.selfOK)){fixed.add(id);pending.delete(id)}
+ }
  return {primary:primary.length,eligible:eligible.length,correct,rate:pct(correct,eligible.length),
-  hinted:primary.filter(a=>a.hint).length, manual:primary.length-eligible.length,retry:retry.length, fixed:fixed.size, unresolved:[...unresolved]}
+  hinted:primary.filter(a=>a.hint).length, manual:primary.length-eligible.length,retry:retry.length, fixed:fixed.size, unresolved:[...pending.values()]}
 }
 export function masteryOf(entries:Attempt[]){
  if(!entries.length)return 0
@@ -62,7 +69,8 @@ export function buildProgress(records:Profile['attempts']){
    track.card=scheduler.next(track.card,a.time,a.rating).card
    if(a.rating===1)track.errors.push(a)
    const [previous,latest]=track.attempts.slice(-2)
-   track.graduated=!!(track.errors.length&&latest&&independent(previous)&&independent(latest)&&previous.session!==latest.session)
+   if(a.rating===1)track.graduated=false
+   else if(track.errors.length&&latest&&independent(previous)&&independent(latest)&&previous.session!==latest.session)track.graduated=true
  }
  const ordered=[...tracks.values()].sort((a,b)=>a.card.due.getTime()-b.card.due.getTime())
  const wrong=ordered.filter(t=>t.errors.length&&!t.graduated)

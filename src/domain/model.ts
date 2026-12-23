@@ -33,11 +33,11 @@ const prefsSchema=z.object({
 export type Prefs=z.infer<typeof prefsSchema>
 const senseSchema=z.object({
  grade,topic:text,topics:z.array(text),ko:text.min(1),meanings:z.array(text),pos:text,ipa:text,
- context:text.optional(),example:text.optional(),exampleKo:text.optional()
+ context:text.optional(),example:text.optional(),exampleKo:text.optional(),tip:text.optional()
 })
 export type Sense=z.infer<typeof senseSchema>
 export const itemSchema=z.object({
- senses:z.array(senseSchema).optional(),context:text.optional(),
+ senses:z.array(senseSchema).optional(),context:text.optional(),pattern:key.optional(),slot:key.optional(),
  id:key,en:text.min(1),ko:text,topic:text,topics:z.array(text).optional(),grade,level,
  alt:z.array(text).optional(), meanings:z.array(text).optional(), example:text.optional(), exampleKo:text.optional(),
  grammar:text.optional(), tip:text.optional(), pos:text.optional(), ipa:text.optional(), variants:text.optional(),
@@ -54,7 +54,7 @@ export function emptyMeta():Meta{
  return {updated:0,saved:false,favorite:false,known:false,folder:'기본',tags:[],memo:'',manual:null}
 }
 const questionSchema=z.object({
- id:key, item:key,sense:text.optional(),type:task, retry:z.int().min(0).max(2), choices:z.array(text), words:z.array(z.int().nonnegative()), gap:z.int().nonnegative(), backup:task.optional()
+ id:key, item:key,sense:text.optional(),cue:text.optional(),type:task, retry:z.int().min(0).max(2), choices:z.array(text), words:z.array(z.int().nonnegative()), gap:z.int().nonnegative(), backup:task.optional()
 })
 export type Question=z.infer<typeof questionSchema>
 const attemptSchema=z.object({

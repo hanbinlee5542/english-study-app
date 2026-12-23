@@ -1,14 +1,18 @@
 import {expect,it} from 'vitest'
 import {readFileSync} from 'node:fs'
-import {baseItems,loadLexicon} from '../src/content/bank'
+import {decodeLessons} from '../src/content/lessons'
+import {baseItems,loadLexicon,loadLessons} from '../src/content/bank'
 import {itemSchema,initialConfig,initialProfile,levels,profileSchema} from '../src/domain/model'
 import {filterItems,question} from '../src/domain/plan'
 import {begin,setSession,submit,next,edit} from '../src/domain/session'
 import {inSense} from '../src/domain/senses'
 import {findWord,extractForms} from '../src/content/forms'
+import {pickOptions} from '../src/domain/catalog'
+import {allMeanings} from '../src/domain/senses'
 import {check} from '../src/domain/grade'
 
 loadLexicon(readFileSync('public/data/words.tsv','utf8'))
+loadLessons(decodeLessons(readFileSync('public/data/lessons.bin')))
 
 it('validates all content and stable IDs',()=>{
  const ids=new Set<string>()
@@ -53,4 +57,46 @@ it('C04, C06 groups irregular forms, keeps exact headwords and rejects ambiguous
  expect(findWord('stopped')?.en).toBe('stop')
  expect(findWord('studied')?.en).toBe('study')
  expect(findWord('unregisteredcustomword')).toBeUndefined()
+})
+it('P03 all public words have four distinct answers with only one matching sense',()=>{
+ for(const item of baseItems.filter(i=>i.level===1)){
+  const options=pickOptions(item,baseItems)
+  if(new Set(options).size!==4||options.filter(v=>allMeanings(item).includes(v)).length!==1)throw Error(item.en+' '+options.join(','))
+ }
+})
+it('C01 counts distinct headwords once across grades and excludes inflection families',()=>{
+ const stats=JSON.parse(readFileSync('public/data/lexicon.json','utf8'))
+ const sources=readFileSync('content/families.txt','utf8').trim().split(/\r?\n/).filter(s=>s&&!s.startsWith('#'))
+ const families=new Map<string,string>()
+ for(const line of sources){
+   const [head,...forms]=line.toLowerCase().split(' ')
+   for(const word of forms)families.set(word,head)
+ }
+ const words=baseItems.filter(i=>i.level===1)
+ const grades=new Map<string,number>()
+ for(const item of words){
+  const word=item.en.toLowerCase()
+  const head=families.get(word)??word
+  grades.set(head,Math.min(grades.get(head)??6,item.grade))
+ }
+ expect(words.length).toBe(stats.spellings)
+ expect(grades.size).toBe(stats.headwords)
+ expect(Array.from({length:7},(_,g)=>[...grades.values()].filter(v=>g===v).length)).toEqual(stats.byGrade)
+ expect([...grades.values()].filter(v=>v<=3).length).toBe(stats.basic)
+ expect(stats.basic).toBeGreaterThanOrEqual(3000)
+ expect(words.filter(i=>!i.ipa).map(i=>i.en)).toEqual([])
+})
+
+it('C02, F04 keeps aligned English and Korean segments, matching particles and alternative forms',()=>{
+ const rows=new Map(baseItems.filter(i=>i.pattern).map(i=>[i.id,i]))
+ expect(rows.get('drill:order-me:iced-tea')).toMatchObject({en:"I'll have a glass of iced tea.",ko:'저는 아이스티 한 잔으로 할게요.',alt:['I will have a glass of iced tea.']})
+ expect(rows.get('drill:order-me:green-tea')?.ko).toBe('저는 녹차로 할게요.')
+ expect(rows.get('drill:chores-rush:dishes')?.chunks?.[2]).toEqual(['I would have washed the dishes','나는 설거지를 했을 것이다'])
+ const sentences=new Set<string>()
+ for(const item of rows.values()){
+   const normalized=item.en.toLowerCase().replace(/[^a-z0-9é]/g,'')
+   if(sentences.has(normalized)||!item.tip||!item.grammar||!item.slot||!item.ko||!item.en||
+     item.level>=7&&(!item.literal||!item.chunks||item.chunks.length<3||item.chunks.some(v=>!v[1])))throw Error('Invalid '+item.id)
+   sentences.add(normalized)
+ }
 })

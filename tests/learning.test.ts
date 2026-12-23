@@ -1,7 +1,7 @@
 import { it,expect } from 'vitest'
-import { type Item,initialProfile,type Profile } from '../src/domain/model'
+import { type Item,emptyMeta,initialProfile,type Profile } from '../src/domain/model'
 import { filterItems,plan,question } from '../src/domain/plan'
-import { alignment,check,normalize } from '../src/domain/grade'
+import { alignment,check,normalize,solutions } from '../src/domain/grade'
 import { buildProgress,summarize } from '../src/domain/progress'
 import { begin,setSession,submit,next,edit,adjust } from '../src/domain/session'
 
@@ -71,4 +71,75 @@ it('F02 excludes uncertain translations from automatic accuracy',()=>{
  expect(buildProgress(p.attempts).tracks.size).toBe(0)
  p=adjust(p,p.sessions[id].submitted!,3)
  expect(buildProgress(p.attempts).tracks.size).toBe(1)
+})
+it('F01 respects strict mode and the tense of common contractions',()=>{
+ for(const [a,b] of [
+   ["I'd like a ticket.","I would like a ticket."],
+   ["I'd known him for years.","I had known him for years."],
+   ["We'd need two more chairs.","We would need two more chairs."],
+   ["She’s been busy.","She has been busy."],
+   ["He's eaten lunch.","He has eaten lunch."],
+   ["Let's go!", "Let us go."],
+   ["I can not forget it.", "I cannot forget it."]
+ ])expect(normalize(a)).toBe(normalize(b))
+ const item={...bank[0],level:4,en:'There are two apples.'}
+ const q=question(item,'write',bank)
+ expect(check(item,q,'There are 2 apples!')).toBe('correct')
+ expect(check(item,q,'There are 2 apples!',true)).toBe('self')
+ expect(check(item,q,'There are 3 apples.')).toBe('wrong')
+ expect(check(item,q,'There are three apples.')).toBe('wrong')
+ expect(check(item,q,'There is a pair of apples.')).toBe('self')
+ const n={...item,en:'This costs 1,000 dollars.'}
+ expect(check(n,q,'This costs 1000 dollars.')).toBe('correct')
+ expect(check(n,q,'This costs 1.00 dollars.')).toBe('wrong')
+ expect(check({...n,en:'This is free.'},q,"You don't have to pay.")).toBe('self')
+ expect(check({...bank[0],en:'one'},question(bank[0],'spelling',bank),'1')).toBe('wrong')
+})
+it('P04 accepts alternatives sharing the entire blank context and no other parts',()=>{
+ const item={...bank[0],level:4,en:'Please call me tomorrow.',alt:['Please phone me tomorrow.','Please get in touch with me tomorrow.','Call me tomorrow.']}
+ const q={...question(item,'blank',bank),gap:1}
+ expect(solutions(item,q)).toEqual(['call','phone','get in touch with'])
+ expect(check(item,q,'phone')).toBe('correct')
+ expect(check(item,q,'get in touch with')).toBe('correct')
+ expect(check(item,q,'me')).toBe('wrong')
+})
+it('R03 a spelling retry cannot resolve a separate listening mistake on the same word',()=>{
+ const item=bank[0]
+ const s=begin('두 영역',[question(item,'spelling',bank),question(item,'dictate',bank)])
+ let p=setSession(initialProfile(),s)
+ const attempt=(draft:string)=>{
+   const current=p.sessions[s.id]
+   const q=current.queue[current.cursor]
+   p=submit(edit(p,s.id,{draft}),s.id,q.id,item)
+   p=next(p,s.id,p.sessions[s.id].submitted!,bank)
+ }
+ attempt('bad')
+ attempt('bad')
+ expect(p.sessions[s.id].queue.slice(2).map(q=>q.type)).toEqual(['spelling','dictate'])
+ attempt(item.en)
+ attempt('bad again')
+ const stats=summarize(buildProgress(p.attempts).all)
+ expect(stats.unresolved.map(a=>a.type)).toEqual(['dictate'])
+ expect(stats).toMatchObject({fixed:1,primary:2,correct:0})
+})
+it('L04, L05 preserves scarce picture slots and reports exact substitutions',()=>{
+ const items=bank.map((i,n)=>({...i,en:i.en+' works.',picture:n===23?'sun':undefined,level:3}))
+ const progress=buildProgress({})
+ const options={pool:items,progress,meta:{},types:['choice' as const,'describe' as const],size:10,ratio:-1,grade:0}
+ const result=plan(options)
+ expect(result).toMatchObject({replaced:-4,reviews:0,fresh:10})
+ expect(result.rows.filter(r=>r.type==='describe').map(r=>r.item.id)).toEqual(['w23'])
+ expect(result.rows.filter(r=>r.type==='choice')).toHaveLength(9)
+ expect(plan({...options,pool:items.slice(0,3)})).toMatchObject({fresh:3,reviews:0,replaced:0})
+})
+it('R05 keeps words marked known below fresh words but allows due reviews',()=>{
+ const {id,p}=start()
+ const item=bank[0]
+ const meta={[item.id]:{...emptyMeta(),known:true}}
+ const options={pool:bank,meta,types:['spelling' as const],size:1,ratio:100,grade:0}
+ const high=plan({...options,progress:buildProgress({})})
+ expect(high.rows[0].item.id).not.toBe(item.id)
+ const missed=submit(edit(p,id,{draft:'error'}),id,p.sessions[id].queue[0].id,item,false,100)
+ const revisiting=plan({...options,progress:buildProgress(missed.attempts)})
+ expect(revisiting.rows[0].item.id).toBe(item.id)
 })

@@ -12,3 +12,4 @@ coverage/
 .local/
 *.tsbuildinfo
 .DS_Store
+/public/data/lessons.bin

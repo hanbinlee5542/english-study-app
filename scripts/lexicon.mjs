@@ -1,5 +1,9 @@
 import { dictionary } from 'cmu-pronouncing-dictionary'
 import { readdir,readFile,writeFile,mkdir } from 'node:fs/promises'
+async function writeChanged(path,text){
+ const prior=await readFile(path,'utf8').catch(()=>null)
+ if(prior!==text)await writeFile(path,text)
+}
 const phonemes={
  AA:'ɑ',AE:'æ',AH:'ʌ',AO:'ɔ',AW:'aʊ',AY:'aɪ',B:'b',CH:'tʃ',D:'d',DH:'ð',EH:'ɛ',ER:'ɝ',EY:'eɪ',F:'f',G:'ɡ',HH:'h',IH:'ɪ',IY:'i',JH:'dʒ',K:'k',L:'l',M:'m',N:'n',NG:'ŋ',OW:'oʊ',OY:'ɔɪ',P:'p',R:'ɹ',S:'s',SH:'ʃ',T:'t',TH:'θ',UH:'ʊ',UW:'u',V:'v',W:'w',Y:'j',Z:'z',ZH:'ʒ',AH0:'ə',ER0:'ɚ'
 }
@@ -42,10 +46,11 @@ const split=s=>s.split('/').filter(Boolean)
 const union=(a,b)=>[...new Set([...split(a),...split(b)])].join('/')
 function addSense(variants,level,topic,part,ko){
  const aliases=new Set(split(ko))
- const existing=variants.find(row=>row[2]===part&&split(row[3]).some(meaning=>aliases.has(meaning)))
+ const existing=variants.find(row=>split(row[3])[0]===split(ko)[0]||split(row[2]).includes(part)&&split(row[3]).some(meaning=>aliases.has(meaning)))
  if(existing){
   existing[0]=Math.min(existing[0],level).toString()
   existing[1]=union(existing[1],topic)
+  existing[2]=union(existing[2],part)
   existing[3]=union(existing[3],ko)
  }else variants.push([level,topic,part,ko])
 }
@@ -87,6 +92,8 @@ for(const row of await source('senses')){
  entry.variants.push([grade,topic,part,ko,context,example,translation,ipa||''])
 }
 for(const [term,{word,variants}] of index){
+ const primaryGlosses=variants.map(s=>split(s[3])[0].replaceAll(' ',''))
+ if(new Set(primaryGlosses).size!==variants.length)throw Error('Repeated meaning, review topic/part of speech for '+term)
  variants.sort((a,b)=>Number(a[0])-Number(b[0]))
  const [level,topic,part,ko,,, ,sound]=variants[0]
  const ipa=sound||pronunciation(term)
@@ -95,7 +102,28 @@ for(const [term,{word,variants}] of index){
  terms.push([level,topic,part,word,ko,ipa,extra])
  skills[+level]++
 }
-console.log('Headwords:',seen.size,'(',samples.length,'featured included). Grade bins:',skills.join('/'))
+const family=new Map()
+for(const row of await source('families')){
+ const [head,...forms]=row.toLowerCase().split(' ')
+ for(const word of [head,...forms]){
+  if(family.has(word))throw Error('Conflicting families for '+word)
+  family.set(word,head)
+ }
+}
+const primaryGrade=new Map()
+for(const word of seen.keys()){
+ const id=family.get(word)??word
+ const level=Number(index.get(word)?.variants[0][0]??samples.find(s=>s.split('|')[3]===word)?.split('|')[1])
+ if(!Number.isInteger(level)||level<0||level>6)throw Error('Missing level '+word)
+ primaryGrade.set(id,Math.min(primaryGrade.get(id)??6,level))
+}
+const headwords=primaryGrade.size
+const basic=[...primaryGrade.values()].filter(grade=>grade<=3).length
+const byGrade=Array.from({length:7},(_,n)=>[...primaryGrade.values()].filter(g=>g===n).length)
+const report={schema:1,version:'2026.12.1',source:'Dayling',phonetics:'CMUdict + Dayling',spellings:seen.size,headwords,basic,byGrade,missingPhonetics:missing.length}
+console.log('Pre-A1 through B1, grouped:',basic)
+console.log('Distinct spellings:',seen.size,'Consolidated lemmas:',headwords)
+console.log('Grade counts for supplemental vocabulary:',skills.join('/'))
 console.log('No CMU entry:',missing.length,missing.slice(0,55).join(' '))
 if(duplicates.length){
  console.log('Consolidated headwords:',duplicates.length)
@@ -103,7 +131,8 @@ if(duplicates.length){
 }
 if(!process.argv.includes('--inspect')){
  await mkdir('public/data',{recursive:true})
- await writeFile('public/data/words.tsv',terms.map(row=>row.join('\t').trimEnd()).join('\n')+'\n')
+ await writeChanged('public/data/lexicon.json',JSON.stringify(report,null,2)+'\n')
+ await writeChanged('public/data/words.tsv',terms.map(row=>row.join('\t').trimEnd()).join('\n')+'\n')
  const licenses=[]
  for (const mod of ['react','react-dom','lucide-react','@fontsource-variable/plus-jakarta-sans','ts-fsrs','idb','fflate','zod','@supabase/supabase-js','cmu-pronouncing-dictionary']){
    const root='node_modules/'+mod+'/'
@@ -111,5 +140,5 @@ if(!process.argv.includes('--inspect')){
    if(file)licenses.push(mod+'\n'+(await readFile(root+file,'utf8')).trim())
    else console.warn('Missing notice',mod)
  }
- await writeFile('public/licenses/packages.txt',licenses.join('\n\n--------------------------------\n\n').replace(/[ \t]+$/gm,'')+'\n')
+ await writeChanged('public/licenses/packages.txt',licenses.join('\n\n--------------------------------\n\n').replace(/[ \t]+$/gm,'')+'\n')
 }

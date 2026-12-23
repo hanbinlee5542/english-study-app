@@ -2,6 +2,7 @@ import type { Item, Meta, Sense } from '../domain/model'
 import {indexForms} from './forms'
 import words from './featured.txt?raw'
 import phrases from './sentences.txt?raw'
+import usage from './usage.txt?raw'
 import long from './long.txt?raw'
 
 function parse(file:string){
@@ -29,7 +30,18 @@ export function loadLexicon(text:string){
  const data=parseTsv(text)
  baseItems.splice(handpicked.length)
  for(const entry of data)baseItems.push(entry)
+ const byName=new Map(baseItems.filter(i=>i.level===1).map(i=>[i.en,i]))
+ for(const [en,pos,context,example,exampleKo,tip] of parse(usage)){
+  const item=byName.get(en)
+  if(!item)continue
+  const sense=item.senses?.find(s=>s.pos===pos)
+  if(sense)Object.assign(sense,{context,example,exampleKo,tip})
+  if(item.pos===pos)Object.assign(item,{context,example,exampleKo,tip})
+ }
  indexForms(baseItems)
+}
+export function loadLessons(lessons:Item[]){
+ for(const item of lessons)baseItems.push(item)
 }
 function parseTsv(text:string):Item[]{
  return text.trim().split(/\r?\n/).filter(Boolean).map(line=>{

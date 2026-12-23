@@ -47,3 +47,44 @@ use|1|일상/기술|동사|사용하다/쓰다/이용하다|도구를 쓸 때|Ca
 use|2|학교/기술|명사|사용/용도/이용|도구의 쓰임|This tool has more than one use.|이 도구에는 여러 가지 용도가 있어요.|jus
 interest|2|취미/감정|명사|관심/흥미|좋아하는 활동|I have an interest in photography.|저는 사진에 관심이 있어요.
 interest|3|직장/쇼핑|명사|이자|대출과 저축|How much interest do you pay each month?|한 달에 이자를 얼마나 내세요?
+wind|1|자연|명사|바람|날씨|The wind is getting stronger.|바람이 점점 세지고 있어요.|wɪnd
+wind|3|일상|동사|감다/돌려 감다|시계나 줄을 다룰 때|Wind the string around the stick.|막대기에 줄을 감아 주세요.|waɪnd
+mouse|1|기술|명사|마우스|컴퓨터 사용|My mouse isn't working.|마우스가 작동하지 않아요.
+mouse|1|자연|명사|생쥐/쥐|동물|A mouse ran under the table.|생쥐 한 마리가 탁자 밑으로 달려갔어요.
+rock|1|자연|명사|바위/돌|산길에서|Let's sit on that rock.|저 바위에 앉아요.
+rock|2|취미|명사|록 음악/록|음악 장르|Do you listen to rock?|록 음악을 들어요?
+branch|2|자연|명사|나뭇가지/가지|나무에서|A bird landed on a branch.|새 한 마리가 나뭇가지에 내려앉았어요.
+branch|3|직장|명사|지점/분점|은행이나 가게|Our bank has a branch in Seoul.|우리 은행에는 서울 지점이 있어요.
+fall|1|자연|명사|가을|계절|The leaves turn red in the fall.|가을에는 나뭇잎이 붉게 물들어요.
+fall|1|일상/자연|동사|떨어지다/낙하하다|높은 곳에서 아래로|Leaves fall from the trees.|나무에서 잎이 떨어져요.
+fall|2|건강|동사|넘어지다/쓰러지다|균형을 잃을 때|Be careful not to fall.|넘어지지 않게 조심하세요.
+fly|1|여행/자연|동사|날다/비행기로 가다|하늘에서|Birds fly over the lake.|새들이 호수 위로 날아요.
+fly|2|자연|명사|파리|작은 곤충|There's a fly on the wall.|벽에 파리 한 마리가 있어요.
+party|1|일상/취미|명사|파티/잔치/모임|생일을 축하할 때|Are you coming to the party?|파티에 올 거예요?
+party|3|사회|명사|정당/당|선거에서|The party won the election.|그 정당이 선거에서 이겼어요.
+capital|1|여행/자연/사회|명사|수도|나라의 중심 도시|Seoul is the capital of South Korea.|서울은 대한민국의 수도예요.
+capital|2|학교|형용사|대문자의/대문자로 된|알파벳 표기|Start your name with a capital letter.|이름의 첫 글자는 대문자로 쓰세요.
+capital|4|직장|명사|자본/자금/자본금|사업을 시작할 때|We need capital to start the business.|사업을 시작하려면 자본이 필요해요.
+race|1|취미|명사|경주/경기/달리기 시합|결승선에서|Who won the race?|경주에서 누가 이겼나요?
+race|3|사회|명사|인종|사회와 다양성|We had a discussion about race and identity.|인종과 정체성에 대해 토론했어요.
+state|2|여행/사회|명사|주/행정 구역|미국 지도|Which state do you live in?|어느 주에 살아요?
+state|3|일상/건강|명사|상태/상황|보존이나 건강|The old books are in a poor state.|오래된 책들의 상태가 나빠요.
+state|4|직장/학교|동사|명시하다/진술하다/말하다|사유를 밝힐 때|Please state your reason clearly.|이유를 명확히 밝혀 주세요.
+case|2|일상/기술|명사|케이스/보호용 덮개/상자|물건을 보관할 때|I need a case for my phone.|휴대폰 케이스가 필요해요.
+case|3|사회|명사|사건/소송|법원에서|Who is the judge in this case?|이 사건의 판사는 누구인가요?
+case|3|일상|명사|경우/상황|조건에 따라 정할 때|In that case, I'll wait.|그런 경우라면 기다릴게요.
+miss|1|감정/일상|동사|그리워하다/보고 싶다|가족과 떨어져 지낼 때|I miss my family.|가족이 보고 싶어요.
+miss|2|여행|동사|놓치다/타지 못하다|기차 시간|Hurry or we'll miss the train.|서둘러요. 그러다 기차를 놓치겠어요.
+kind|1|감정/일상|형용사|친절한/다정한/상냥한|사람의 성격|Our new neighbor is very kind.|새로 이사 온 이웃은 아주 친절해요.
+kind|2|일상/쇼핑|명사|종류/유형|기호를 물을 때|What kind of music do you like?|어떤 종류의 음악을 좋아해요?
+free|1|쇼핑/여행|형용사|무료인/공짜인/무료|입장료|Admission is free today.|오늘은 입장료가 무료예요.
+free|1|일상/직장|형용사|시간이 있는/한가한/시간이 되는|약속을 잡을 때|Are you free this afternoon?|오늘 오후에 시간 있어요?
+free|2|사회|형용사|자유로운/자유인|자신이 결정할 때|You are free to choose.|자유롭게 선택할 수 있어요.
+hard|1|학교/일상|형용사|어려운/힘든|시험이나 과제|That was a hard question.|어려운 질문이었어요.
+hard|2|일상/자연|형용사|단단한/딱딱한|물건의 표면|The ground is hard and dry.|땅이 단단하고 건조해요.
+hard|2|직장/학교|부사|열심히/힘껏|노력을 나타낼 때|They work hard every day.|그들은 매일 열심히 일해요.
+fine|1|감정/일상|형용사|괜찮은/좋은/잘 지내는|안부 인사|I'm fine, thanks.|잘 지내요. 고마워요.
+fine|3|사회/여행|명사|벌금/과태료|주차 규칙을 어겼을 때|I had to pay a parking fine.|주차 위반 과태료를 내야 했어요.
+spring|1|자연/일상|명사|봄|계절|Flowers bloom in spring.|봄에 꽃이 피어요.
+spring|3|자연|명사|샘/샘물|물이 솟아나는 곳|Water flows from a spring.|샘에서 물이 흘러나와요.
+spring|3|기술|명사|용수철/스프링|기계 부품|The spring in the pen broke.|펜 안의 스프링이 망가졌어요.

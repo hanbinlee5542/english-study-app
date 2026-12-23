@@ -1,0 +1,21 @@
+@일상|verb|chores,household,errands,regular
+dishes|1|wash the dishes|설거지를 하다
+floor|1|mop the floor|바닥을 물걸레로 닦다
+table|1|clear the table|식탁을 치우다
+bathroom|1|clean the bathroom|욕실을 청소하다
+trash|1|take out the trash|쓰레기를 버리다
+linens|2|change the sheets|침대 시트를 갈다
+flowers|1|water the plants|화분에 물을 주다
+bins|2|empty the bins|쓰레기통을 비우다
+fold-clothes|2|fold the laundry|빨래를 개다
+hang-clothes|2|hang up the laundry|빨래를 널다
+wash-towels|1|wash the towels|수건을 빨다
+beds|1|make the beds|침대를 정리하다
+groceries|2|put away the groceries|장을 본 물건을 정리하다
+counter|2|wipe the counter|조리대를 닦다
+rug|2|vacuum the rug|진공청소기로 러그를 청소하다
+hall|2|sweep the hallway|복도를 쓸다
+recycle|2|sort the recycling|재활용품을 분류하다
+patio|2|sweep the patio|테라스를 쓸다
+shelves|2|wipe the shelves|선반을 닦다
+fridge|2|clean out the fridge|냉장고를 정리하다

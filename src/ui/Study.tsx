@@ -37,6 +37,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const [hintPanel,setHintPanel]=useState(false)
  const submitButton=useRef<HTMLButtonElement>(null)
  const textarea=useRef<HTMLTextAreaElement>(null)
+ const masked=q.type==='spelling'&&item.context&&item.example&&/^[a-z-]+$/i.test(item.en)?item.example.replace(new RegExp('\\b'+item.en+'\\b','gi'),'_____'):''
  const choice=q.type==='choice'||q.type==='listen'
  const listening=q.type==='dictate'||q.type==='listen'
  const spoken=q.type==='speak'||q.type==='repeat'
@@ -119,8 +120,9 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
        {visible?<div className="center-row"><span lang="en">{item.en}</span>{!assessment&&<Listen phrase={item.en}/>}</div>:q.type==='blank'?<>
        <div lang="en">{words.map((w,i)=>q.gap===i?'______':w).join(' ')}</div><p>{item.ko}</p></>:<p>{item.ko}</p>}
       </div>}
-     {item.level===1&&item.senses&&q.type!=='dictate'&&<div className="context-clue">
-       <small>{item.pos} · {item.context||item.topic}</small>
+     {item.level===1&&(item.senses||item.context||q.cue)&&q.type!=='dictate'&&<div className="context-clue">
+       <small>{[item.pos,item.context||item.topic,q.cue].filter(Boolean).join(' · ')}</small>
+       {masked&&masked.includes('_____')&&<span lang="en">{masked}</span>}
        {visible&&item.example&&<span lang="en">{item.example}</span>}
       </div>}
      {audioError&&<p role="status" className="sub">음성을 재생하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.</p>}
@@ -179,9 +181,9 @@ export function Results(){
  const log=recordsFor(p,s.id)
  const stats=summarize(log)
  const test=s.mode==='test'
- const missed=log.flatMap(a=>{
+ const missed=stats.unresolved.flatMap(a=>{
    const item=items.get(a.item)
-   return item&&stats.unresolved.includes(a.item)&&!a.retry?[{item:inSense(item,a.sense),type:a.type}]:[]
+   return item?[{item:inSense(item,a.sense),type:a.type}]:[]
  })
  return <main className="study-shell">
    <section className="exercise paper results stack">

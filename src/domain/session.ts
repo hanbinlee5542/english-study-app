@@ -2,7 +2,7 @@ import { type Profile, type Session, type Attempt, type Task, type Item,type Que
 import { inSense } from './senses'
 import { asWords,check } from './grade'
 import { question,shuffle,testQuestion,useable } from './plan'
-import { dedupedAttempts,independent } from './progress'
+import { dedupedAttempts,independent,summarize } from './progress'
 
 export function begin(title:string,queue:Question[],mode:Session['mode']='normal',pool:string[]=[],types:Task[]=[],estimate=1):Session{
  const now=Date.now()
@@ -103,13 +103,10 @@ export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.n
   }
   if(cursor===queue.length&&!finalRound){
     finalRound=true
-    const missed=new Set<string>()
-    for(const prev of recordsFor(p,id)){
-     if(prev.rating===1)missed.add(prev.item)
-     else if(independent(prev)||prev.selfOK)missed.delete(prev.item)
-    }
-    for(const item of missed){
-      const original=queue.find(t=>t.item===item)!
+    const {unresolved}=summarize(recordsFor(p,id))
+    for(const missed of unresolved){
+      const original=queue.find(t=>t.id===missed.qid)
+      if(!original)continue
       queue.push(repeatQuestion(original,2))
     }
   }

@@ -1,0 +1,17 @@
+@음식|noun|order,drink,cafe
+iced-latte|1|an iced latte|아이스 라테 한 잔
+black-coffee|1|a cup of black coffee|블랙커피 한 잔
+iced-tea|1|a glass of iced tea|아이스티 한 잔
+green-tea|1|some green tea|녹차
+hot-cocoa|1|a hot chocolate|핫초코 한 잔
+smoothie|1|a banana smoothie|바나나 스무디 한 잔
+decaf|2|a decaf coffee|디카페인 커피 한 잔
+lemon-soda|2|a glass of lemonade|레모네이드 한 잔
+mint-tea|1|a cup of mint tea|민트차 한 잔
+cappuccino|2|a small cappuccino|작은 카푸치노 한 잔
+cold-brew|2|a large cold brew|큰 콜드브루 한 잔
+vanilla-shake|1|a vanilla milkshake|바닐라 밀크셰이크 한 잔
+espresso|2|a double espresso|더블 에스프레소 한 잔
+fresh-juice|2|some fresh orange juice|갓 짠 오렌지 주스
+oat-latte|2|a latte with oat milk|오트 밀크를 넣은 라테 한 잔
+tea-honey|2|a cup of tea with honey|꿀을 넣은 차 한 잔

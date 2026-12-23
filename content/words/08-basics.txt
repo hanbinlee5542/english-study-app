@@ -1,0 +1,40 @@
+@0 일상 대명사
+I 나/저/나는/저는;you 너/당신/너희/여러분;he 그/그는;she 그녀/그녀는;it 그것/그것은;we 우리/우리는;they 그들/그것들;me 나를/저를/나에게/저에게;him 그를/그에게;her 그녀를/그녀에게;us 우리를/우리에게;them 그들을/그것들을/그들에게;this 이것/이;that 저것/그것/저;these 이것들/이것들은;those 저것들/그것들;who 누구/누가;what 무엇/무슨/뭐
+@0 일상 한정사
+my 나의/내/제;your 너의/당신의/여러분의;his 그의;her 그녀의;our 우리의/우리;their 그들의/그것들의;its 그것의;some 약간의/몇몇의;all 모든/전부
+@0 일상 관사
+a 하나의/어떤;an 하나의/어떤;the 그/바로 그
+@0 일상 부사
+not 아니다/않다/아닌;yes 예/네/응;no 아니요/아니;where 어디/어디에;when 언제;why 왜;how 어떻게/얼마나;here 여기/여기에;there 거기/그곳에;now 지금;then 그때/그다음에;too 또한/너무;so 그렇게/매우;more 더;very 매우/아주
+@0 일상 접속사
+and 그리고/와/과;or 또는/혹은;but 하지만/그러나
+@0 일상 전치사
+in 안에/속에/에;on 위에/에;at 에서/에;to 로/에게/까지;from 부터/에서/로부터;for 위해/동안/을 위해;with 함께/와 함께/을 가지고;of 의/중의;under 아래에/밑에
+@0 일상 감탄사
+hello 안녕하세요/안녕;hi 안녕;goodbye 안녕히 가세요/잘 가/작별 인사;bye 잘 가/안녕;wow 와/우와;oh 오/아
+@0 일상 수사
+zero 영/공/0;one 하나/일/1;two 둘/이/2;three 셋/삼/3;four 넷/사/4;five 다섯/오/5;six 여섯/육/6;seven 일곱/칠/7;eight 여덟/팔/8;nine 아홉/구/9;ten 열/십/10;eleven 열하나/십일/11;twelve 열둘/십이/12
+@1 일상 수사
+thirteen 열셋/십삼/13;fourteen 열넷/십사/14;fifteen 열다섯/십오/15;sixteen 열여섯/십육/16;seventeen 열일곱/십칠/17;eighteen 열여덟/십팔/18;nineteen 열아홉/십구/19;twenty 스물/이십/20;thirty 서른/삼십/30;forty 마흔/사십/40;fifty 쉰/오십/50;sixty 예순/육십/60;seventy 일흔/칠십/70;eighty 여든/팔십/80;ninety 아흔/구십/90;hundred 백/100;thousand 천/1000;first 첫 번째/첫째;second 두 번째/둘째;third 세 번째/셋째;fourth 네 번째/넷째;fifth 다섯 번째/다섯째
+@1 일상 대명사
+mine 나의 것/내 것/제 것;yours 너의 것/당신의 것;hers 그녀의 것;ours 우리의 것;theirs 그들의 것;who 누구;which 어느 것/어떤;whose 누구의/누구의 것;everyone 모두/모든 사람;everybody 모두/모든 사람;everything 모든 것;anyone 누구든지/누군가;anything 무엇이든/무언가;someone 누군가/어떤 사람;somebody 누군가/어떤 사람;something 무언가/어떤 것;nobody 아무도/아무도 아닌 사람;nothing 아무것도 없음/아무것도
+@1 일상 한정사
+every 모든/매;each 각각의/각;any 어떤/아무;another 또 하나의/다른 하나의;other 다른;both 둘 다/양쪽의;enough 충분한;much 많은/많이;many 많은;few 거의 없는/몇몇의;little 조금의/거의 없는;more 더 많은;most 대부분의/가장 많은
+@1 일상 조동사
+can 할 수 있다;will 할 것이다/하겠다;must 해야 한다/임에 틀림없다;could 할 수 있었다/할 수도 있다;should 해야 한다/하는 것이 좋다;would 할 것이다/하곤 했다
+@1 일상 접속사
+because 왜냐하면/하기 때문에;if 만약/라면;so 그래서/그러므로;when 할 때;before 하기 전에;after 한 뒤에;while 하는 동안
+@1 일상 전치사
+about 관하여/대해;over 위에/너머로;behind 뒤에;between 사이에;near 근처에/가까이에;beside 옆에;by 옆에/에 의해/까지;into 안으로;through 통과하여/통해;across 건너서/건너편에;around 주위에/둘레에;along 따라/을 따라;before 전에;after 후에/뒤에;during 동안;without 없이;until 까지;like 처럼/같은
+@1 일상 부사
+now 지금;here 여기;there 거기;today 오늘;tomorrow 내일;yesterday 어제;tonight 오늘 밤;ago 전에;before 전에;afterward 나중에/그 후에;later 나중에;soon 곧;early 일찍;late 늦게;first 먼저;last 마지막으로;next 다음에;finally 마침내/마지막으로;once 한 번;twice 두 번;always 항상;usually 보통/대개;often 자주;sometimes 가끔;never 결코 안/한 번도 안;again 다시;also 또한/역시;too 너무/또한;perhaps 아마/어쩌면;maybe 아마;really 정말;quite 꽤/상당히;almost 거의;only 오직/단지;still 아직도;even 심지어;just 방금/그저;already 이미;yet 아직/벌써;very 매우;please 제발/부디;well 잘;badly 나쁘게/몹시;quickly 빠르게/빨리;slowly 천천히;carefully 조심스럽게/주의 깊게;easily 쉽게;hard 열심히;fast 빨리;far 멀리;near 가까이;away 멀리/떨어져;together 함께;alone 혼자;outside 밖에/밖으로;inside 안에/안으로;up 위로;down 아래로;out 밖으로;off 떨어져/꺼져;back 뒤로/돌아와서;around 이리저리/주위에;home 집으로/집에;about 약/대략
+@2 일상 대명사
+myself 나 자신/나 스스로;yourself 너 자신/당신 자신;himself 그 자신;herself 그녀 자신;itself 그것 자체;ourselves 우리 자신/우리끼리;yourselves 너희 자신;themselves 그들 자신/그것들 자체;anybody 누구든지/누군가;everyone 모든 사람;everything 모든 것;something 무언가;nothing 아무것도;none 하나도 없음/아무것도 없음;both 둘 다;either 둘 중 하나;neither 둘 다 아님;several 몇몇/몇 개;another 또 하나/다른 하나;someone 누군가;one 것/한 사람;anyone 아무나;all 모두;whatever 무엇이든지/어떤 것이든
+@2 일상 전치사
+above 위에/보다 높은;below 아래에/미만;underneath 바로 밑에;against 반대하여/기대어/맞서;among 사이에/중에;opposite 맞은편에;behind 뒤에;beyond 너머에/넘어;past 지나서/지나;outside 밖에;inside 안에;throughout 내내/도처에;toward 쪽으로/향하여;across 가로질러;onto 위로;except 제외하고/빼고;since 이후로;until 까지;round 주위를 돌아;within 이내에/안에;as 로서/처럼;than 보다;without 없이;off 에서 떨어져;upon 위에;per 마다/당
+@2 일상 접속사
+although 비록 그럴지라도/비록 이지만;though 비록 이지만/이지만;unless 하지 않는 한;whether 인지 아닌지/인지;until 할 때까지;since 한 이후로/이므로;as 하면서/이므로;whenever 할 때마다;wherever 어디에서든;that 라는 것/라는;once 일단 하면
+@2 일상 조동사
+might 일지도 모른다/할 수도 있다;shall 할까요/할 것이다
+@2 일상 한정사
+several 몇몇의/몇 개의;either 둘 중 하나의/어느 쪽이든;neither 둘 다 아닌;such 그러한/그런;less 더 적은;least 가장 적은;another 또 다른;certain 어떤/특정한;own 자신의;whole 전체의;every 각자의/매

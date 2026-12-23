@@ -1,5 +1,5 @@
 # 집과 생활용품
-entrance gate main|The main entrance is just past the garden gate.|정원 대문을 지나면 바로 주 출입구가 나와요.
+entrance main|The main entrance is just past the garden gate.|정원 대문을 지나면 바로 주 출입구가 나와요.
 roof garage|The garage roof needs repairs.|차고 지붕을 수리해야 해요.
 ceiling|The ceiling is too high for me to reach.|제가 손을 뻗어도 닿지 않을 만큼 천장이 높아요.
 stairs basement|These stairs go down to the basement.|이 계단은 지하실로 내려가요.

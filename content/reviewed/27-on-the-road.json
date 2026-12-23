@@ -1,0 +1,265 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "voyage-bus",
+      "topic": "여행",
+      "level": 7,
+      "grade": 2,
+      "en": "Does this bus stop at the museum, or do I need to change buses downtown?",
+      "ko": "이 버스가 박물관 앞에 서나요, 아니면 시내에서 버스를 갈아타야 하나요?",
+      "grammar": "의문문",
+      "tip": "앞의 주어가 this bus라서 Does로 묻고, or 뒤에서는 주어가 I라서 do로 물어요.",
+      "alt": [
+        "Does this bus stop at the museum, or do I have to change buses downtown?",
+        "Does this bus stop at the museum or should I change buses downtown?"
+      ],
+      "chunks": [
+        [
+          "Does this bus stop at the museum,",
+          "이 버스가 박물관 앞에 서나요"
+        ],
+        [
+          "or do I need to change buses",
+          "아니면 버스를 갈아타야 하나요"
+        ],
+        [
+          "downtown?",
+          "시내에서"
+        ]
+      ]
+    },
+    {
+      "id": "voyage-camera",
+      "topic": "여행",
+      "level": 7,
+      "grade": 2,
+      "en": "I took a picture of the street sign so I could find my hotel again.",
+      "ko": "호텔을 다시 찾을 수 있도록 거리 표지판을 찍어 뒀어요.",
+      "grammar": "접속사",
+      "tip": "so I could 뒤에 사진을 찍은 목적을 말해요. 과거 여행 이야기라 can 대신 could를 썼어요.",
+      "alt": [
+        "I took a photo of the street sign so I could find my hotel again.",
+        "I took a picture of the street sign so that I could find my hotel again."
+      ],
+      "chunks": [
+        [
+          "I took a picture of the street sign",
+          "나는 거리 표지판을 찍었다"
+        ],
+        [
+          "so I could find",
+          "찾을 수 있도록"
+        ],
+        [
+          "my hotel again.",
+          "내 호텔을 다시"
+        ]
+      ]
+    },
+    {
+      "id": "voyage-desk",
+      "topic": "여행",
+      "level": 7,
+      "grade": 2,
+      "en": "Can we leave our bags here for a few hours after we check out?",
+      "ko": "체크아웃한 뒤에 몇 시간만 여기 짐을 맡겨도 될까요?",
+      "grammar": "가능성과 허락",
+      "tip": "Can we로 허락을 구하고, for 다음에 짐을 맡길 기간을 말해요. check out은 숙소에서 퇴실한다는 뜻이에요.",
+      "alt": [
+        "Could we leave our luggage here for a few hours after we check out?",
+        "Can we leave our bags here for a few hours after checking out?"
+      ],
+      "chunks": [
+        [
+          "Can we leave our bags here",
+          "여기에 짐을 둘 수 있을까요"
+        ],
+        [
+          "for a few hours",
+          "몇 시간 동안"
+        ],
+        [
+          "after we check out?",
+          "우리가 체크아웃한 후에"
+        ]
+      ]
+    },
+    {
+      "id": "voyage-gate",
+      "topic": "여행",
+      "level": 7,
+      "grade": 2,
+      "en": "Our flight leaves at nine, so let's go straight to the gate after breakfast.",
+      "ko": "비행기가 아홉 시에 출발하니까 아침을 먹고 바로 탑승구로 가자.",
+      "grammar": "현재 시제",
+      "tip": "시간표에 따라 운행하는 비행기의 출발 시각은 현재형 leaves로 말할 수 있어요. go straight to는 바로 어디로 가자는 말이에요.",
+      "alt": [
+        "Our flight takes off at nine, so let's go straight to the gate after breakfast.",
+        "Our flight leaves at nine so let's head straight to the gate after breakfast."
+      ],
+      "chunks": [
+        [
+          "Our flight leaves at nine,",
+          "우리 비행기는 아홉 시에 출발한다"
+        ],
+        [
+          "so let's go straight",
+          "그러니 바로 가자"
+        ],
+        [
+          "to the gate after breakfast.",
+          "아침 식사 후에 탑승구로"
+        ]
+      ]
+    },
+    {
+      "id": "voyage-information",
+      "topic": "여행",
+      "level": 7,
+      "grade": 2,
+      "en": "Could you tell me where I can buy a ticket for the next train?",
+      "ko": "다음 열차 표를 어디서 살 수 있는지 알려 주시겠어요?",
+      "grammar": "간접의문문",
+      "tip": "Can I buy를 그대로 이어 붙이지 않아요. where 다음에는 I can buy처럼 주어와 조동사 순서로 말해요.",
+      "alt": [
+        "Could you tell me where to buy a ticket for the next train?",
+        "Can you tell me where I can buy a ticket for the next train?"
+      ],
+      "chunks": [
+        [
+          "Could you tell me",
+          "제게 알려 주시겠어요"
+        ],
+        [
+          "where I can buy a ticket",
+          "어디서 표를 살 수 있는지"
+        ],
+        [
+          "for the next train?",
+          "다음 열차의"
+        ]
+      ]
+    },
+    {
+      "id": "voyage-platform",
+      "topic": "여행",
+      "level": 7,
+      "grade": 2,
+      "en": "When we got to the station, the train was already waiting at platform four.",
+      "ko": "우리가 역에 도착했을 때 열차는 이미 4번 승강장에 서 있었어요.",
+      "grammar": "과거진행형",
+      "tip": "도착한 순간은 got으로, 그때 이미 진행 중이던 상황은 was waiting으로 말해요.",
+      "alt": [
+        "The train was already waiting at platform four when we arrived at the station.",
+        "When we arrived at the station, the train was already waiting at platform four."
+      ],
+      "chunks": [
+        [
+          "When we got to the station,",
+          "우리가 역에 도착했을 때"
+        ],
+        [
+          "the train was already waiting",
+          "열차는 이미 기다리고 있었다"
+        ],
+        [
+          "at platform four.",
+          "4번 승강장에서"
+        ]
+      ]
+    },
+    {
+      "id": "voyage-room",
+      "topic": "여행",
+      "level": 7,
+      "grade": 2,
+      "en": "We booked a room with two beds, but there's only one bed in here.",
+      "ko": "침대가 두 개인 방을 예약했는데 여기는 침대가 하나뿐이에요.",
+      "grammar": "전치사",
+      "tip": "with two beds는 방에 침대가 두 개 딸려 있다는 뜻이에요. but 뒤에서는 실제 객실의 상태를 알려 줘요.",
+      "alt": [
+        "We reserved a room with two beds, but there is only one bed in here.",
+        "We booked a room with two beds, but this room only has one."
+      ],
+      "chunks": [
+        [
+          "We booked a room",
+          "우리는 방을 예약했다"
+        ],
+        [
+          "with two beds,",
+          "침대가 두 개 있는"
+        ],
+        [
+          "but there's only one bed in here.",
+          "하지만 여기에는 침대가 하나뿐이다"
+        ]
+      ]
+    },
+    {
+      "id": "voyage-card",
+      "topic": "여행",
+      "level": 7,
+      "grade": 2,
+      "en": "Do I have to pay in cash, or can I use my credit card here?",
+      "ko": "여기서 현금으로 내야 하나요, 아니면 신용카드로 결제해도 되나요?",
+      "grammar": "가능성과 허락",
+      "tip": "have to로 정해진 규칙이 있는지 묻고, can I로 가능한 결제 방법을 확인해요.",
+      "alt": [
+        "Do I need to pay in cash or can I use my credit card here?",
+        "Do I have to pay cash or can I pay by credit card here?"
+      ],
+      "chunks": [
+        [
+          "Do I have to pay in cash,",
+          "현금으로 내야 하나요"
+        ],
+        [
+          "or can I use",
+          "아니면 쓸 수 있나요"
+        ],
+        [
+          "my credit card here?",
+          "여기서 제 신용카드를"
+        ]
+      ]
+    },
+    {
+      "id": "voyage-river",
+      "topic": "여행",
+      "level": 7,
+      "grade": 2,
+      "en": "If we take the road along the river, we can see the old city walls.",
+      "ko": "강을 따라 난 길로 가면 옛 성벽을 볼 수 있어요.",
+      "grammar": "조건문",
+      "tip": "if 뒤에 어떤 길로 갈지 말한 다음, 주절의 can으로 그 길에서 볼 수 있는 것을 알려 줘요.",
+      "alt": [
+        "We can see the old city walls if we take the road along the river.",
+        "If we follow the road along the river, we can see the old city walls."
+      ],
+      "chunks": [
+        [
+          "If we take the road",
+          "우리가 길을 따라가면"
+        ],
+        [
+          "along the river,",
+          "강을 따라 난"
+        ],
+        [
+          "we can see the old city walls.",
+          "우리는 옛 성벽을 볼 수 있다"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "club-racket",
+      "topic": "취미",
+      "level": 7,
+      "grade": 2,
+      "en": "I play badminton with my best friend every Wednesday after our last class.",
+      "ko": "저는 수요일마다 마지막 수업이 끝나면 가장 친한 친구와 배드민턴을 쳐요.",
+      "grammar": "현재 시제",
+      "tip": "every Wednesday 앞에는 on을 붙이지 않아도 돼요. 방과 후에 정기적으로 하는 일이라 현재형 play를 썼어요.",
+      "alt": [
+        "Every Wednesday after our last class, I play badminton with my best friend.",
+        "My best friend and I play badminton every Wednesday after our last class."
+      ],
+      "chunks": [
+        [
+          "I play badminton",
+          "나는 배드민턴을 친다"
+        ],
+        [
+          "with my best friend",
+          "가장 친한 친구와"
+        ],
+        [
+          "every Wednesday after our last class.",
+          "매주 수요일 마지막 수업 뒤에"
+        ]
+      ]
+    },
+    {
+      "id": "club-violin",
+      "topic": "취미",
+      "level": 7,
+      "grade": 2,
+      "en": "I started playing the violin when I was eight, and I still practice every day.",
+      "ko": "여덟 살에 바이올린을 시작해서 지금도 매일 연습해요.",
+      "grammar": "시간 부사절",
+      "tip": "언제 시작했는지는 when I was eight로 말해요. 지금도 이어지는 연습 습관은 현재형 practice를 써요.",
+      "alt": [
+        "I began playing the violin when I was eight and I still practice every day.",
+        "I started to play the violin when I was eight, and I still practice every day."
+      ],
+      "chunks": [
+        [
+          "I started playing the violin",
+          "나는 바이올린을 연주하기 시작했다"
+        ],
+        [
+          "when I was eight,",
+          "여덟 살 때"
+        ],
+        [
+          "and I still practice every day.",
+          "그리고 지금도 매일 연습한다"
+        ]
+      ]
+    },
+    {
+      "id": "club-chess",
+      "topic": "취미",
+      "level": 7,
+      "grade": 2,
+      "en": "Can you teach me how to play chess when you have some free time?",
+      "ko": "시간이 좀 날 때 체스 두는 법을 가르쳐 줄래요?",
+      "grammar": "부정사",
+      "tip": "teach 뒤에는 먼저 배울 사람을, how to 뒤에는 배울 동작을 말해요. 체스는 play chess라고 해요.",
+      "alt": [
+        "When you have some free time, could you teach me how to play chess?",
+        "Could you teach me how to play chess when you're free?"
+      ],
+      "chunks": [
+        [
+          "Can you teach me",
+          "내게 가르쳐 줄 수 있나요"
+        ],
+        [
+          "how to play chess",
+          "체스를 두는 법을"
+        ],
+        [
+          "when you have some free time?",
+          "시간이 좀 날 때"
+        ]
+      ]
+    },
+    {
+      "id": "club-water",
+      "topic": "취미",
+      "level": 7,
+      "grade": 2,
+      "en": "We usually swim outside, but today we're using the small pool inside the sports center.",
+      "ko": "평소엔 야외에서 수영하지만 오늘은 체육관 안에 있는 작은 수영장을 이용하고 있어요.",
+      "grammar": "현재진행형",
+      "tip": "usually swim은 평소 습관이에요. 오늘만 달라진 행동은 we're using으로 표현해요.",
+      "alt": [
+        "We usually swim outdoors, but today we're using the small pool inside the sports center.",
+        "Today we're using the small pool in the sports center, but we usually swim outside."
+      ],
+      "chunks": [
+        [
+          "We usually swim outside,",
+          "우리는 대개 밖에서 수영한다"
+        ],
+        [
+          "but today we're using the small pool",
+          "하지만 오늘은 작은 수영장을 쓰고 있다"
+        ],
+        [
+          "inside the sports center.",
+          "체육관 안에 있는"
+        ]
+      ]
+    },
+    {
+      "id": "club-clay",
+      "topic": "취미",
+      "level": 7,
+      "grade": 2,
+      "en": "I made this cup in my first pottery class and gave it to my dad.",
+      "ko": "첫 도예 수업에서 이 컵을 만들어 아빠에게 드렸어요.",
+      "grammar": "과거 시제",
+      "tip": "make의 과거형은 made, give의 과거형은 gave예요. gave it to 뒤에 선물을 받은 사람을 넣어요.",
+      "alt": [
+        "I made this cup during my first pottery class and gave it to my father.",
+        "I made this cup in my first pottery class and gave it to my father."
+      ],
+      "chunks": [
+        [
+          "I made this cup",
+          "나는 이 컵을 만들었다"
+        ],
+        [
+          "in my first pottery class",
+          "첫 도예 수업에서"
+        ],
+        [
+          "and gave it to my dad.",
+          "그리고 그것을 아빠께 드렸다"
+        ]
+      ]
+    },
+    {
+      "id": "club-dance",
+      "topic": "취미",
+      "level": 7,
+      "grade": 2,
+      "en": "Would you like to join our dance class on Saturday morning at ten?",
+      "ko": "토요일 오전 10시에 저희 댄스 수업에 같이 오실래요?",
+      "grammar": "권유와 희망",
+      "tip": "Would you like to 뒤에 join을 붙여 함께하자고 제안해요. 요일이 있는 아침 앞에는 on을 써요.",
+      "alt": [
+        "Do you want to join our dance class at ten on Saturday morning?",
+        "Would you like to come to our dance class at ten on Saturday morning?"
+      ],
+      "chunks": [
+        [
+          "Would you like to join",
+          "참여해 보시겠어요"
+        ],
+        [
+          "our dance class",
+          "우리 댄스 수업에"
+        ],
+        [
+          "on Saturday morning at ten?",
+          "토요일 오전 10시에"
+        ]
+      ]
+    },
+    {
+      "id": "club-camera",
+      "topic": "취미",
+      "level": 7,
+      "grade": 2,
+      "en": "It's easier to take pictures of birds in the morning when the park is quiet.",
+      "ko": "공원이 조용한 아침에는 새 사진을 찍기가 더 쉬워요.",
+      "grammar": "비교급과 최상급",
+      "tip": "easy의 비교급은 easier예요. 무엇이 더 쉬운지는 뒤에 to take pictures of birds로 설명해요.",
+      "alt": [
+        "Taking pictures of birds is easier in the morning when the park is quiet.",
+        "It's easier to take photos of birds in the morning when the park is quiet."
+      ],
+      "chunks": [
+        [
+          "It's easier to take pictures of birds",
+          "새 사진을 찍는 것이 더 쉽다"
+        ],
+        [
+          "in the morning",
+          "아침에"
+        ],
+        [
+          "when the park is quiet.",
+          "공원이 조용할 때"
+        ]
+      ]
+    },
+    {
+      "id": "club-upstairs",
+      "topic": "취미",
+      "level": 7,
+      "grade": 2,
+      "en": "My neighbors play the drums, but I never hear them when my windows are closed.",
+      "ko": "이웃집에서 드럼을 치는데 창문을 닫아 두면 전혀 안 들려요.",
+      "grammar": "부정의 뜻을 가진 부사",
+      "tip": "never가 한 번도 없다는 뜻이어서 don't를 덧붙이지 않아요. windows가 복수이므로 are를 썼어요.",
+      "alt": [
+        "My neighbors play the drums, but I can't hear them at all when my windows are closed.",
+        "I never hear my neighbors playing the drums when my windows are closed."
+      ],
+      "chunks": [
+        [
+          "My neighbors play the drums,",
+          "이웃들이 드럼을 친다"
+        ],
+        [
+          "but I never hear them",
+          "하지만 나는 그 소리를 전혀 듣지 못한다"
+        ],
+        [
+          "when my windows are closed.",
+          "우리 집 창문들이 닫혀 있을 때"
+        ]
+      ]
+    },
+    {
+      "id": "club-tickets",
+      "topic": "취미",
+      "level": 7,
+      "grade": 2,
+      "en": "We bought our concert tickets online and printed them at the library this afternoon.",
+      "ko": "우리는 온라인으로 공연 표를 사서 오늘 오후에 도서관에서 출력했어요.",
+      "grammar": "인칭대명사",
+      "tip": "them은 앞에 나온 여러 장의 concert tickets를 가리켜요. 먼저 표를 사고 나중에 출력한 순서대로 bought와 printed를 이어요.",
+      "alt": [
+        "We bought tickets for the concert online and printed them at the library this afternoon.",
+        "We bought our concert tickets online and printed them out at the library this afternoon."
+      ],
+      "chunks": [
+        [
+          "We bought our concert tickets online",
+          "우리는 온라인으로 공연 표를 샀다"
+        ],
+        [
+          "and printed them",
+          "그리고 그것들을 출력했다"
+        ],
+        [
+          "at the library this afternoon.",
+          "오늘 오후 도서관에서"
+        ]
+      ]
+    }
+  ]
+}

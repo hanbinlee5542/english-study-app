@@ -4,7 +4,7 @@ kitchen put|Please put the tablecloth in the kitchen.|식탁보를 부엌에 놓
 shower bathroom|The bathroom has a shower but no tub.|욕실에 샤워기는 있지만 욕조는 없어요.|샤워를 하다는 take a shower라고 해요.
 mirror bedroom large|There's a large mirror in the bedroom.|침실에 큰 거울이 있어요.
 garden|We grow tomatoes in our garden.|우리 집 정원에서 토마토를 키워요.
-yard play outside|The kids play outside in the yard.|아이들은 밖에 나가 마당에서 놀아요.
+yard outside|The kids play outside in the yard.|아이들은 밖에 나가 마당에서 놀아요.
 sofa lamp|The lamp is next to the sofa.|소파 옆에 전등이 있어요.
 television radio loud|Turn off the radio. The television is loud enough.|라디오는 꺼 줘요. 텔레비전 소리만으로도 충분히 커요.
 computer|Can I use your computer?|컴퓨터를 써도 될까요?
@@ -70,7 +70,6 @@ sleep often|I often sleep on the train.|저는 기차에서 자주 잠을 자요
 buy already|Did you already buy the tickets?|벌써 표를 샀어요?
 send message|I'll send you a message soon.|곧 메시지를 보낼게요.
 write|Write your name at the top.|맨 위에 이름을 쓰세요.
-turn|Turn the key slowly.|열쇠를 천천히 돌리세요.
 move carry|Help me move this chair and carry the boxes.|이 의자를 옮기고 상자들을 나르는 걸 도와주세요.
 remember always|I always remember her birthday.|저는 언제나 그 친구의 생일을 기억해요.
 forget sometimes|I sometimes forget my keys.|가끔 열쇠를 깜빡하고 놓고 와요.

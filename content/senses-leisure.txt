@@ -1,0 +1,43 @@
+# 여행, 여가, 일상에서 자주 바뀌는 뜻
+free|2|일상/학교/여행|형용사|비어 있는/사용할 수 있는/빈|다른 사람이 쓰지 않는 자리나 공간|Is this seat free?|이 자리 비어 있나요?
+light|2|여행|명사|신호등/교통 신호|운전 중 교차로 앞에서|Turn right at the next light.|다음 신호등에서 오른쪽으로 도세요.
+play|1|일상/취미|동사|놀다/뛰놀다|아이들이 자유롭게 시간을 보낼 때|The kids play outside in the yard.|아이들은 밖에 나가 마당에서 놀아요.
+play|1|취미|동사|경기하다/운동하다/하다/치다/시합하다|축구나 테니스 같은 스포츠|We play tennis after school.|우리는 방과 후에 테니스를 쳐요.
+play|1|취미|동사|연주하다/치다/켜다/불다|악기로 음악을 들려줄 때|My aunt plays the piano.|이모는 피아노를 치세요.
+play|1|취미|동사|놀이를 하다/게임을 하다/하다/두다|체스나 카드처럼 규칙이 있는 활동|Can you play chess?|체스를 둘 줄 아세요?
+play|2|기술/취미|동사|재생하다/틀다|기기로 저장된 영상이나 노래를 들려줄 때|Please play that song again.|그 노래를 다시 틀어 주세요.
+play|2|취미/학교|명사|연극/희곡|무대에서 배우들이 이야기를 펼치는 작품|We saw a play last night.|우리는 어젯밤에 연극을 봤어요.
+play|3|취미|동사|연기하다/역을 맡다/역할을 맡다|영화에서 특정 인물이 될 때|She plays a doctor in the movie.|그녀는 영화에서 의사 역을 맡아요.
+picture|0|일상/취미|명사|그림|연필이나 물감으로 그린 것|Draw a picture of your family.|가족 그림을 그려 보세요.
+picture|1|취미/여행|명사|사진|카메라로 찍은 것|May I take a picture of the lake?|호수 사진을 한 장 찍어도 될까요?
+picture|4|감정|동사|상상하다/마음속에 그리다/떠올리다|눈앞에 없는 모습을 머릿속에 그릴 때|I can picture the room clearly.|방의 모습이 선명하게 떠올라요.
+gate|2|일상|명사|대문/문/출입문|담장이나 울타리의 출입구|The main entrance is just past the garden gate.|정원 대문을 지나면 바로 주 출입구가 나와요.
+gate|2|여행|명사|탑승구/게이트|공항에서 비행기를 타러 가는 곳|Our gate is near the cafe.|우리 탑승구는 카페 근처예요.
+travel|1|여행|명사|여행|다른 곳에 다녀오는 활동 자체|Travel is a fun way to learn a language.|여행은 언어를 배우는 즐거운 방법이에요.
+travel|1|여행|동사|여행하다/이동하다/다니다|교통수단을 이용해 다른 지역으로 갈 때|We travel by train every summer.|우리는 여름마다 기차로 여행해요.
+travel|3|학교/자연|동사|전달되다/전해지다/퍼지다/이동하다|소리나 빛이 공간을 지나갈 때|Sound travels through the air.|소리는 공기를 통해 전달돼요.
+guide|1|여행|명사|안내원/가이드/안내인|관광객에게 명소를 소개하는 사람|Our tour guide explained the map.|관광 안내원이 지도를 설명해 줬어요.
+guide|2|학교/여행|명사|안내서/지침서/가이드북|필요한 정보를 정리한 책자|This guide includes a map of the city.|이 안내서에는 도시 지도가 실려 있어요.
+guide|3|여행/학교|동사|안내하다/이끌다/지도하다|어떤 장소로 사람들을 데려갈 때|She guides visitors through the museum.|그녀는 방문객들에게 박물관을 안내해요.
+player|1|취미|명사|선수/경기자|축구처럼 팀으로 하는 스포츠|A football team has eleven players on the field.|미식축구는 한 팀에 열한 명씩 경기장에 나와요.
+player|2|취미|명사|연주자|악기를 다루는 사람|Our band needs a guitar player.|우리 밴드에는 기타 연주자가 필요해요.
+player|2|기술|명사|재생기/플레이어|음악이나 영화를 틀어 주는 기기|I found my old record player.|예전에 쓰던 레코드 플레이어를 찾았어요.
+room|0|일상/여행|명사|방/객실|침대와 가구가 있는 곳|There's a small bed in my room.|제 방에는 작은 침대가 있어요.
+room|2|일상/여행|명사|공간/자리/여유|사람이나 물건을 더 수용할 수 있는지 말할 때|Is there room for one more person?|한 명 더 들어갈 자리가 있나요?
+time|0|일상|명사|시간/때|바로 지금 무언가를 할 여유|Do you have time now?|지금 시간 있어요?
+time|1|일상|명사|번/회/횟수|같은 일이 몇 차례 있었는지 셀 때|I called her three times.|저는 그녀에게 세 번 전화했어요.
+time|1|일상/여행|명사|시각/시간/시|시계의 숫자로 묻는 하루 중 지점|What time is it?|지금 몇 시예요?
+key|0|일상|명사|열쇠/키|잠금장치를 여는 도구|Is this the key to your desk?|이게 네 책상 열쇠야?
+key|2|기술/취미|명사|키/건반/자판|컴퓨터나 피아노에서 손가락으로 누르는 부분|Press any key to start.|아무 키나 눌러서 시작하세요.
+key|3|학교/직장|형용사|핵심적인/중요한/핵심의|여러 내용 중 가장 중심이 되는 것|Please write down the key points.|핵심 내용을 적어 주세요.
+key|3|학교/직장|명사|비결/해결의 실마리/열쇠|어떤 성과를 이루게 해 주는 중요한 요소|Practice is the key to success.|연습은 성공의 비결이에요.
+key|4|취미|명사|조/조성|음악에서 중심이 되는 음의 체계|Can you sing in a lower key?|좀 더 낮은 조로 노래할 수 있나요?
+turn|1|일상|동사|돌리다/돌다|문을 열려고 손목을 움직일 때|Turn the key slowly.|열쇠를 천천히 돌리세요.
+turn|1|여행|동사|방향을 바꾸다/돌다/꺾다/회전하다|길을 안내할 때|Turn left at the corner.|모퉁이에서 왼쪽으로 도세요.
+turn|2|일상/취미|명사|차례/순서|여러 사람이 번갈아 무엇을 할 때|It's your turn to roll the dice.|이제 네가 주사위를 던질 차례야.
+turn|2|여행|명사|회전/방향 전환/갈림길|길에서 방향이 달라지는 지점|We took a wrong turn.|우리는 길을 잘못 들었어요.
+turn|3|자연/감정|동사|변하다/되다/~해지다|색깔이나 상태가 달라질 때|The leaves turn red in the fall.|가을이면 나뭇잎이 붉게 물들어요.
+class|0|학교|명사|수업/강의|학교에서 선생님에게 배우는 시간|One student missed class today.|오늘 학생 한 명이 수업에 빠졌어요.
+class|1|학교|명사|학급/반/학급 친구들|같은 교실에서 함께 배우는 학생들|Our class took a trip together.|우리 반은 함께 여행을 갔어요.
+class|3|여행|명사|등급/좌석 등급|항공권이나 열차표의 서비스 구분|We flew in economy class.|우리는 일반석을 타고 갔어요.
+class|4|사회|명사|계층/계급|경제적·사회적 지위에 따른 구분|The book is about social class.|그 책은 사회 계층을 다뤄요.

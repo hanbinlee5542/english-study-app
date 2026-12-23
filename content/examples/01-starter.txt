@@ -3,10 +3,10 @@ house door red|Our house has a red door.|우리 집은 문이 빨간색이에요
 wall clock on|The clock is on the wall.|시계가 벽에 걸려 있어요.|시계가 벽에 붙어 있으므로 on the wall이라고 해요.|a brick wall 벽돌담
 floor bag|My bag is on the floor.|가방이 바닥에 있어요.
 table two|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해요.
-room bed small|There's a small bed in my room.|제 방에는 작은 침대가 있어요.
+bed small|There's a small bed in my room.|제 방에는 작은 침대가 있어요.
 box shoe:shoes in|Your shoes are in the box.|네 신발은 상자 안에 있어.
 bottle green|The green bottle is empty.|초록색 병은 비었어요.
-key desk your|Is this the key to your desk?|이게 네 책상 열쇠야?
+desk your|Is this the key to your desk?|이게 네 책상 열쇠야?
 ball under|The ball rolled under the bed.|공이 침대 밑으로 굴러갔어요.
 hat yellow|I like your yellow hat.|네 노란 모자가 마음에 들어.
 shirt blue boy|The boy in the blue shirt is my friend.|파란 셔츠를 입은 소년은 제 친구예요.
@@ -27,7 +27,7 @@ child:children three|Three children are playing outside.|아이 셋이 밖에서
 kid:kids|The kids are at home.|아이들은 집에 있어요.|일상 대화에서는 children 대신 kids를 자주 써요.
 name|How do you spell your name?|이름 철자가 어떻게 되세요?
 day nice|Have a nice day!|좋은 하루 보내세요!
-time now|Do you have time now?|지금 시간 있어요?
+now|Do you have time now?|지금 시간 있어요?
 year new|I started a new job this year.|올해 새 일을 시작했어요.
 today sunny|It's sunny today.|오늘은 날씨가 화창해요.
 tomorrow|See you tomorrow.|내일 봐요.
@@ -37,7 +37,7 @@ month:months twelve|There are twelve months in a year.|일 년은 열두 달이�
 hour|I'll be back in an hour.|한 시간 후에 돌아올게요.|hour의 h는 소리가 나지 않아 앞에 an을 붙여요.
 minute:minutes five|Give me five minutes.|5분만 주세요.
 money some|I saved some money for the trip.|여행을 위해 돈을 조금 모았어요.
-picture draw|Draw a picture of your family.|가족 그림을 그려 보세요.
+draw|Draw a picture of your family.|가족 그림을 그려 보세요.
 big elephant|An elephant has big ears.|코끼리는 귀가 커요.
 good story|That's a good story.|좋은 이야기네요.
 bad food|The food smells bad.|음식에서 나쁜 냄새가 나요.
@@ -69,7 +69,7 @@ paint flower:flowers|I like to paint flowers.|저는 꽃 그림을 그리는 걸
 jump rabbit|Can your rabbit jump that high?|네 토끼는 그렇게 높이 뛸 수 있어?
 star:stars moon|We saw the moon and the stars.|우리는 달과 별을 봤어요.
 school to|We walk to school every day.|우리는 매일 걸어서 학교에 가요.
-student class|One student missed class today.|오늘 학생 한 명이 수업에 빠졌어요.
+student|One student missed class today.|오늘 학생 한 명이 수업에 빠졌어요.
 pen pencil but|I have a pencil but no pen.|연필은 있지만 펜은 없어요.
 eraser|Can I borrow your eraser?|지우개 좀 빌릴 수 있을까요?
 word|What does this word mean?|이 단어는 무슨 뜻이에요?

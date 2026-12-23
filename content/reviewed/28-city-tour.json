@@ -1,0 +1,299 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "tour-ferry",
+      "topic": "여행",
+      "level": 8,
+      "grade": 2,
+      "en": "We wanted to take the last ferry back to the island, but we got to the port ten minutes too late.",
+      "ko": "섬으로 돌아가는 마지막 배를 타려고 했는데 항구에 10분 늦게 도착했어요.",
+      "grammar": "부사",
+      "tip": "ten minutes too late는 필요한 시각보다 10분 늦었다는 뜻이에요. 늦은 시간을 too late 앞에 놓아요.",
+      "alt": [
+        "We wanted to catch the last ferry back to the island, but we arrived at the port ten minutes too late."
+      ],
+      "chunks": [
+        [
+          "We wanted to take the last ferry",
+          "우리는 마지막 배를 타고 싶었다"
+        ],
+        [
+          "back to the island,",
+          "섬으로 돌아가는"
+        ],
+        [
+          "but we got to the port",
+          "하지만 항구에 도착했다"
+        ],
+        [
+          "ten minutes too late.",
+          "10분 늦게"
+        ]
+      ]
+    },
+    {
+      "id": "tour-phone",
+      "topic": "여행",
+      "level": 8,
+      "grade": 2,
+      "en": "My phone stopped working while I was looking at the map, so I asked a woman how to get to the station.",
+      "ko": "지도를 보다가 휴대폰이 작동을 멈춰서 한 여성분께 역으로 가는 길을 물었어요.",
+      "grammar": "과거진행형",
+      "tip": "지도를 보고 있던 중에 휴대폰이 멈췄어요. 먼저 진행 중이던 행동을 while I was looking으로 나타내요.",
+      "alt": [
+        "While I was looking at the map, my phone stopped working, so I asked a woman how to get to the station."
+      ],
+      "chunks": [
+        [
+          "My phone stopped working",
+          "내 휴대폰이 작동을 멈췄다"
+        ],
+        [
+          "while I was looking at the map,",
+          "내가 지도를 보고 있는 동안"
+        ],
+        [
+          "so I asked a woman",
+          "그래서 한 여성에게 물었다"
+        ],
+        [
+          "how to get to the station.",
+          "역으로 가는 방법을"
+        ]
+      ]
+    },
+    {
+      "id": "tour-desk",
+      "topic": "여행",
+      "level": 8,
+      "grade": 2,
+      "en": "Could you write down the name of the hotel and its address so I can show them to the taxi driver?",
+      "ko": "택시 기사님께 보여 드릴 수 있게 호텔 이름과 주소를 적어 주시겠어요?",
+      "grammar": "정중한 부탁",
+      "tip": "write down은 들은 정보나 필요한 내용을 적어 둔다는 말이에요. them이 호텔 이름과 주소 두 가지를 함께 가리켜요.",
+      "alt": [
+        "Could you write down the hotel's name and address so I can show them to the taxi driver?",
+        "Could you write down the name and address of the hotel so that I can show them to the taxi driver?"
+      ],
+      "chunks": [
+        [
+          "Could you write down the name of the hotel",
+          "호텔 이름을 적어 주시겠어요"
+        ],
+        [
+          "and its address",
+          "그리고 그 주소도"
+        ],
+        [
+          "so I can show them",
+          "제가 그것들을 보여 드릴 수 있도록"
+        ],
+        [
+          "to the taxi driver?",
+          "택시 기사님께"
+        ]
+      ]
+    },
+    {
+      "id": "tour-guide",
+      "topic": "여행",
+      "level": 8,
+      "grade": 2,
+      "en": "The guide told us to meet at the front gate at three o'clock and to bring our tickets with us.",
+      "ko": "안내원은 표를 챙겨서 세 시에 정문에서 만나자고 했어요.",
+      "grammar": "부정사",
+      "tip": "told us 다음에 to meet과 to bring을 이어 두 가지 안내를 전해요. 우리에게 한 말이라서 표는 our tickets라고 해요.",
+      "alt": [
+        "The guide told us to meet at the main gate at three o'clock and bring our tickets with us.",
+        "Our guide told us to meet at the front gate at three and to bring our tickets."
+      ],
+      "chunks": [
+        [
+          "The guide told us",
+          "안내원은 우리에게 말했다"
+        ],
+        [
+          "to meet at the front gate",
+          "정문에서 만나라고"
+        ],
+        [
+          "at three o'clock",
+          "세 시에"
+        ],
+        [
+          "and to bring our tickets with us.",
+          "그리고 우리 표를 가져오라고"
+        ]
+      ]
+    },
+    {
+      "id": "tour-cafe",
+      "topic": "여행",
+      "level": 8,
+      "grade": 2,
+      "en": "After we checked in, we left our bags in the room and went out to look for a place to eat.",
+      "ko": "체크인하고 방에 짐을 둔 다음 밥 먹을 곳을 찾으러 나갔어요.",
+      "grammar": "부정사",
+      "tip": "to look for는 외출한 목적을 말해요. a place to eat에서는 to eat이 어떤 장소인지 설명해요.",
+      "alt": [
+        "After we checked in, we left our luggage in the room and went out to find a place to eat.",
+        "We checked in, left our bags in the room and went out to look for a place to eat."
+      ],
+      "chunks": [
+        [
+          "After we checked in,",
+          "체크인한 후에"
+        ],
+        [
+          "we left our bags in the room",
+          "우리는 짐을 방에 두었다"
+        ],
+        [
+          "and went out",
+          "그리고 밖에 나갔다"
+        ],
+        [
+          "to look for a place to eat.",
+          "먹을 곳을 찾으러"
+        ]
+      ]
+    },
+    {
+      "id": "tour-bath",
+      "topic": "여행",
+      "level": 8,
+      "grade": 2,
+      "en": "There's no hot water in my room, so could you send someone to check it before I go out this afternoon?",
+      "ko": "방에 뜨거운 물이 안 나와요. 오늘 오후에 나가기 전에 사람을 보내 확인해 주시겠어요?",
+      "grammar": "정중한 부탁",
+      "tip": "so 앞에는 문제를 설명하고 뒤에는 요청을 말해요. send someone to check는 확인할 사람을 보내 달라는 말이에요.",
+      "alt": [
+        "I don't have any hot water in my room, so could you send someone to check it before I go out this afternoon?"
+      ],
+      "chunks": [
+        [
+          "There's no hot water in my room,",
+          "내 방에 온수가 나오지 않는다"
+        ],
+        [
+          "so could you send someone",
+          "그러니 누군가를 보내 주시겠어요"
+        ],
+        [
+          "to check it",
+          "그걸 확인하러"
+        ],
+        [
+          "before I go out this afternoon?",
+          "오늘 오후에 제가 나가기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "tour-walk",
+      "topic": "여행",
+      "level": 8,
+      "grade": 2,
+      "en": "If you turn right at the next light, you'll see the train station on your left, just past the post office.",
+      "ko": "다음 신호등에서 오른쪽으로 도시면 우체국을 막 지나 왼편에 기차역이 보일 거예요.",
+      "grammar": "조건문",
+      "tip": "길을 안내할 때 if 뒤에는 현재형 turn을 써요. 그다음에 보일 것은 you'll see로 말해요.",
+      "alt": [
+        "Turn right at the next traffic light and you'll see the train station on your left just past the post office."
+      ],
+      "chunks": [
+        [
+          "If you turn right",
+          "오른쪽으로 도시면"
+        ],
+        [
+          "at the next light,",
+          "다음 신호등에서"
+        ],
+        [
+          "you'll see the train station",
+          "기차역이 보일 겁니다"
+        ],
+        [
+          "on your left,",
+          "왼편에"
+        ],
+        [
+          "just past the post office.",
+          "우체국을 바로 지나서"
+        ]
+      ]
+    },
+    {
+      "id": "tour-window",
+      "topic": "여행",
+      "level": 8,
+      "grade": 2,
+      "en": "I usually sit by the window when I travel by train because I like looking at the mountains and small towns along the way.",
+      "ko": "저는 기차 여행 중에 산과 작은 마을을 구경하는 게 좋아서 주로 창가에 앉아요.",
+      "grammar": "이유 부사절",
+      "tip": "when으로 언제 창가에 앉는지, because로 그 자리를 좋아하는 이유를 설명해요. by the window는 창문 옆이라는 뜻이에요.",
+      "alt": [
+        "When I travel by train, I usually sit by the window because I like to look at the mountains and small towns along the way."
+      ],
+      "chunks": [
+        [
+          "I usually sit by the window",
+          "나는 대개 창가에 앉는다"
+        ],
+        [
+          "when I travel by train",
+          "기차로 여행할 때"
+        ],
+        [
+          "because I like looking at the mountains",
+          "산을 구경하는 게 좋기 때문에"
+        ],
+        [
+          "and small towns along the way.",
+          "그리고 가는 길의 작은 마을들도"
+        ]
+      ]
+    },
+    {
+      "id": "tour-morning",
+      "topic": "여행",
+      "level": 8,
+      "grade": 2,
+      "en": "We plan to visit the castle in the morning, have lunch by the river and take a boat back to the town center.",
+      "ko": "오전에 성을 둘러보고 강가에서 점심을 먹은 뒤 배를 타고 시내 중심가로 돌아올 계획이에요.",
+      "grammar": "병렬 구조",
+      "tip": "plan to 다음에 visit, have, take 세 가지 계획을 나란히 놓아요. 두 번째 동사부터는 to를 반복하지 않아도 돼요.",
+      "alt": [
+        "In the morning, we plan to visit the castle, then have lunch by the river and take a boat back to the town center."
+      ],
+      "chunks": [
+        [
+          "We plan to visit the castle in the morning,",
+          "우리는 오전에 성을 방문할 계획이다"
+        ],
+        [
+          "have lunch by the river",
+          "강가에서 점심을 먹고"
+        ],
+        [
+          "and take a boat",
+          "배를 타고"
+        ],
+        [
+          "back to the town center.",
+          "시내 중심가로 돌아올 계획이다"
+        ]
+      ]
+    }
+  ]
+}

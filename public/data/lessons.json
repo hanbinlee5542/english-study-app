@@ -52,20 +52,20 @@
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 274,
+    "sentences": 319,
     "byLevel": [
       0,
       72,
       65,
       53,
       44,
-      28,
-      12
+      55,
+      30
     ],
     "byGrade": [
       61,
       70,
-      0,
+      45,
       16,
       35,
       51,
@@ -683,6 +683,116 @@
           "lesson:routine-sleep",
           "lesson:routine-parents"
         ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:voyage-bus",
+          "lesson:voyage-camera",
+          "lesson:voyage-desk",
+          "lesson:voyage-gate",
+          "lesson:voyage-information",
+          "lesson:voyage-platform",
+          "lesson:voyage-room",
+          "lesson:voyage-card",
+          "lesson:voyage-river"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:tour-ferry",
+          "lesson:tour-phone",
+          "lesson:tour-desk",
+          "lesson:tour-guide",
+          "lesson:tour-cafe",
+          "lesson:tour-bath",
+          "lesson:tour-walk",
+          "lesson:tour-window",
+          "lesson:tour-morning"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:club-racket",
+          "lesson:club-violin",
+          "lesson:club-chess",
+          "lesson:club-water",
+          "lesson:club-clay",
+          "lesson:club-dance",
+          "lesson:club-camera",
+          "lesson:club-upstairs",
+          "lesson:club-tickets"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:hobby-band",
+          "lesson:hobby-board",
+          "lesson:hobby-tent",
+          "lesson:hobby-sketch",
+          "lesson:hobby-class",
+          "lesson:hobby-books",
+          "lesson:hobby-repair",
+          "lesson:hobby-stage",
+          "lesson:hobby-plane"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:feel-ready",
+          "lesson:feel-score",
+          "lesson:feel-move",
+          "lesson:feel-walk",
+          "lesson:feel-message",
+          "lesson:feel-game",
+          "lesson:feel-sorry",
+          "lesson:feel-song",
+          "lesson:feel-show"
+        ]
       }
     ]
   },
@@ -710,20 +820,20 @@
   },
   "unique": {
     "phrases": 1259,
-    "sentences": 30945,
+    "sentences": 30990,
     "byLevel": [
       1259,
       3018,
       5019,
       6157,
       6721,
-      5504,
-      4526
+      5531,
+      4544
     ],
     "byGrade": [
       246,
       2825,
-      11742,
+      11787,
       9867,
       4985,
       2166,
@@ -777,20 +887,20 @@
     },
     "여행": {
       "phrases": 167,
-      "sentences": 3016,
+      "sentences": 3034,
       "byLevel": [
         167,
         337,
         483,
         625,
         579,
-        542,
-        450
+        551,
+        459
       ],
       "byGrade": [
         24,
         213,
-        1552,
+        1570,
         893,
         413,
         88,
@@ -799,20 +909,20 @@
     },
     "취미": {
       "phrases": 92,
-      "sentences": 2613,
+      "sentences": 2631,
       "byLevel": [
         92,
         260,
         470,
         517,
         584,
-        401,
-        381
+        410,
+        390
       ],
       "byGrade": [
         0,
         216,
-        1468,
+        1486,
         641,
         208,
         172,
@@ -865,20 +975,20 @@
     },
     "감정": {
       "phrases": 61,
-      "sentences": 1533,
+      "sentences": 1542,
       "byLevel": [
         61,
         186,
         189,
         247,
         365,
-        306,
+        315,
         240
       ],
       "byGrade": [
         0,
         61,
-        326,
+        335,
         689,
         384,
         134,

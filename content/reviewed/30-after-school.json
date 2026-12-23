@@ -1,0 +1,299 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "hobby-band",
+      "topic": "취미",
+      "level": 8,
+      "grade": 2,
+      "en": "We practice at school on Friday evenings because the music room is free and we can use the piano there.",
+      "ko": "금요일 저녁에는 음악실이 비고 피아노도 쓸 수 있어서 학교에서 연습해요.",
+      "grammar": "이유 부사절",
+      "tip": "because 뒤에 학교에서 연습하는 이유가 두 가지 나와요. free는 이 문장에서 다른 사람이 쓰고 있지 않다는 뜻이에요.",
+      "alt": [
+        "On Friday evenings we practice at school because the music room is free and we can use the piano there.",
+        "We practice at school on Friday evenings because the music room is available and we can use the piano there."
+      ],
+      "chunks": [
+        [
+          "We practice at school",
+          "우리는 학교에서 연습한다"
+        ],
+        [
+          "on Friday evenings",
+          "금요일 저녁마다"
+        ],
+        [
+          "because the music room is free",
+          "음악실이 비어 있기 때문에"
+        ],
+        [
+          "and we can use the piano there.",
+          "그리고 그곳에서 피아노를 쓸 수 있기 때문에"
+        ]
+      ]
+    },
+    {
+      "id": "hobby-board",
+      "topic": "취미",
+      "level": 8,
+      "grade": 2,
+      "en": "I didn't know the rules of the new board game, so my friend showed me how to play it before we started.",
+      "ko": "새 보드게임 규칙을 몰라서 시작하기 전에 친구가 하는 법을 보여 줬어요.",
+      "grammar": "부정사",
+      "tip": "show 뒤에는 설명을 듣는 사람 me가 먼저 와요. 그다음에 how to play it으로 무엇을 보여 줬는지 말해요.",
+      "alt": [
+        "I didn't know the rules of the new board game, so my friend showed me how to play before we started."
+      ],
+      "chunks": [
+        [
+          "I didn't know the rules",
+          "나는 규칙을 몰랐다"
+        ],
+        [
+          "of the new board game,",
+          "새 보드게임의"
+        ],
+        [
+          "so my friend showed me",
+          "그래서 친구가 내게 보여 줬다"
+        ],
+        [
+          "how to play it",
+          "그 게임을 하는 법을"
+        ],
+        [
+          "before we started.",
+          "우리가 시작하기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "hobby-tent",
+      "topic": "취미",
+      "level": 8,
+      "grade": 2,
+      "en": "We like camping near the lake because we can swim during the day and look at the stars from our tent at night.",
+      "ko": "낮에는 수영하고 밤에는 텐트에서 별을 볼 수 있어서 호숫가에서 캠핑하는 걸 좋아해요.",
+      "grammar": "병렬 구조",
+      "tip": "can 다음에 swim과 look을 and로 나란히 연결해요. 낮과 밤에 하는 일을 나누어 들어 보세요.",
+      "alt": [
+        "We enjoy camping by the lake because we can swim during the day and look at the stars from our tent at night."
+      ],
+      "chunks": [
+        [
+          "We like camping near the lake",
+          "우리는 호숫가에서 캠핑하는 걸 좋아한다"
+        ],
+        [
+          "because we can swim during the day",
+          "낮에는 수영할 수 있기 때문에"
+        ],
+        [
+          "and look at the stars",
+          "그리고 별을 바라볼 수 있어서"
+        ],
+        [
+          "from our tent at night.",
+          "밤에는 우리 텐트에서"
+        ]
+      ]
+    },
+    {
+      "id": "hobby-sketch",
+      "topic": "취미",
+      "level": 8,
+      "grade": 2,
+      "en": "When I draw a face, I start with the eyes and then draw the nose and mouth with a soft pencil.",
+      "ko": "얼굴을 그릴 땐 눈부터 시작해서 부드러운 연필로 코와 입을 그려요.",
+      "grammar": "전치사",
+      "tip": "start with 뒤에는 가장 먼저 하는 일을 말해요. 뒤의 with는 그릴 때 쓰는 도구를 나타내요.",
+      "alt": [
+        "When I draw a face, I draw the eyes first and then use a soft pencil to draw the nose and mouth."
+      ],
+      "chunks": [
+        [
+          "When I draw a face,",
+          "얼굴을 그릴 때"
+        ],
+        [
+          "I start with the eyes",
+          "나는 눈부터 시작한다"
+        ],
+        [
+          "and then draw the nose and mouth",
+          "그런 다음 코와 입을 그린다"
+        ],
+        [
+          "with a soft pencil.",
+          "부드러운 연필로"
+        ]
+      ]
+    },
+    {
+      "id": "hobby-class",
+      "topic": "취미",
+      "level": 8,
+      "grade": 2,
+      "en": "I joined a running club last month because I wanted to meet new people and get some exercise after work.",
+      "ko": "새로운 사람들도 만나고 퇴근 후 운동도 하고 싶어서 지난달에 달리기 동호회에 가입했어요.",
+      "grammar": "이유 부사절",
+      "tip": "가입한 일은 joined로 말하고 because 뒤에 가입한 이유를 붙여요. 두 가지 목적을 meet과 get으로 나란히 이어요.",
+      "alt": [
+        "I joined a running club last month because I wanted to meet new people and exercise after work.",
+        "Last month I joined a running club because I wanted to meet new people and get some exercise after work."
+      ],
+      "chunks": [
+        [
+          "I joined a running club last month",
+          "나는 지난달 달리기 동호회에 가입했다"
+        ],
+        [
+          "because I wanted to meet new people",
+          "새로운 사람들을 만나고 싶었기 때문에"
+        ],
+        [
+          "and get some exercise",
+          "그리고 운동을 좀 하고 싶어서"
+        ],
+        [
+          "after work.",
+          "퇴근 후에"
+        ]
+      ]
+    },
+    {
+      "id": "hobby-books",
+      "topic": "취미",
+      "level": 8,
+      "grade": 2,
+      "en": "My friend and I read the same book every month and talk about it over coffee on the last Sunday of the month.",
+      "ko": "친구와 저는 매달 같은 책을 읽고 그달 마지막 일요일에 커피를 마시며 책 이야기를 해요.",
+      "grammar": "전치사",
+      "tip": "over coffee는 커피를 마시면서라는 뜻이에요. on 다음에는 이야기를 나누는 날짜를 붙여요.",
+      "alt": [
+        "Every month my friend and I read the same book and discuss it over coffee on the last Sunday of the month."
+      ],
+      "chunks": [
+        [
+          "My friend and I read the same book",
+          "친구와 나는 같은 책을 읽는다"
+        ],
+        [
+          "every month",
+          "매달"
+        ],
+        [
+          "and talk about it",
+          "그리고 그 책에 대해 이야기한다"
+        ],
+        [
+          "over coffee on the last Sunday of the month.",
+          "그달 마지막 일요일에 커피를 마시며"
+        ]
+      ]
+    },
+    {
+      "id": "hobby-repair",
+      "topic": "취미",
+      "level": 8,
+      "grade": 2,
+      "en": "My bike is old, but I like it because my grandfather helped me fix it when I was a child.",
+      "ko": "제 자전거는 오래됐지만 어릴 때 할아버지와 함께 고친 거라서 좋아해요.",
+      "grammar": "시간 부사절",
+      "tip": "helped me fix는 내가 고치는 것을 도와주셨다는 뜻이에요. when I was a child로 그때가 언제였는지 알려 줘요.",
+      "alt": [
+        "I like my old bike because my grandfather helped me fix it when I was a child.",
+        "My bike is old but I like it because my grandpa helped me fix it when I was a kid."
+      ],
+      "chunks": [
+        [
+          "My bike is old,",
+          "내 자전거는 낡았다"
+        ],
+        [
+          "but I like it",
+          "하지만 나는 그것을 좋아한다"
+        ],
+        [
+          "because my grandfather helped me fix it",
+          "할아버지가 그걸 고치는 걸 도와주셨기 때문에"
+        ],
+        [
+          "when I was a child.",
+          "내가 어릴 때"
+        ]
+      ]
+    },
+    {
+      "id": "hobby-stage",
+      "topic": "취미",
+      "level": 8,
+      "grade": 2,
+      "en": "Would you like to come with us to the school concert on Friday evening and meet the singers after the show?",
+      "ko": "금요일 저녁에 우리랑 학교 공연에 갔다가 끝나고 나서 가수들도 만나 볼래요?",
+      "grammar": "권유와 희망",
+      "tip": "Would you like to 뒤에 두 가지 제안을 붙였어요. 함께 오는 것은 come with us, 가수들을 만나는 것은 meet the singers예요.",
+      "alt": [
+        "Would you like to come to the school concert with us on Friday evening and meet the singers after the show?"
+      ],
+      "chunks": [
+        [
+          "Would you like to come with us",
+          "우리와 함께 오실래요"
+        ],
+        [
+          "to the school concert",
+          "학교 공연에"
+        ],
+        [
+          "on Friday evening",
+          "금요일 저녁에"
+        ],
+        [
+          "and meet the singers after the show?",
+          "그리고 공연이 끝난 뒤 노래한 사람들도 만나실래요"
+        ]
+      ]
+    },
+    {
+      "id": "hobby-plane",
+      "topic": "취미",
+      "level": 8,
+      "grade": 2,
+      "en": "It took me three days to build this model airplane, but I finished it just in time for my little brother's birthday.",
+      "ko": "이 모형 비행기를 만드는 데 사흘이 걸렸지만 남동생 생일에 딱 맞춰 완성했어요.",
+      "grammar": "부정사",
+      "tip": "It took me 다음에 걸린 시간을 말해요. 무엇을 하느라 시간이 들었는지는 to build 뒤에서 알려 줘요.",
+      "alt": [
+        "I spent three days building this model airplane, but I finished it just in time for my little brother's birthday."
+      ],
+      "chunks": [
+        [
+          "It took me three days",
+          "나에게 사흘이 걸렸다"
+        ],
+        [
+          "to build this model airplane,",
+          "이 모형 비행기를 만드는 데"
+        ],
+        [
+          "but I finished it",
+          "하지만 나는 그것을 완성했다"
+        ],
+        [
+          "just in time for my little brother's birthday.",
+          "남동생의 생일에 딱 맞춰"
+        ]
+      ]
+    }
+  ]
+}

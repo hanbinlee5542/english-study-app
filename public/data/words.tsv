@@ -1,6 +1,6 @@
 0	일상/사회	명사	home	집/가정	hoʊm	[["0","일상/사회","명사","집/가정","가족과 사는 곳","Our home is near the park.","우리 집은 공원 근처에 있어요.",""],["1","일상","부사","집으로/집에","퇴근 후의 이동","I usually walk home.","저는 보통 집까지 걸어가요.",""]]
 0	일상	명사	house	주택/집	haʊs		Our house has a red door.	우리 집은 문이 빨간색이에요.
-0	일상	명사	room	방	ɹum		There's a small bed in my room.	제 방에는 작은 침대가 있어요.
+0	일상/여행	명사	room	방/객실	ɹum	[["0","일상/여행","명사","방/객실","침대와 가구가 있는 곳","There's a small bed in my room.","제 방에는 작은 침대가 있어요.",""],["2","일상/여행","명사","공간/자리/여유","사람이나 물건을 더 수용할 수 있는지 말할 때","Is there room for one more person?","한 명 더 들어갈 자리가 있나요?",""]]
 0	일상	명사	door	문	dɔɹ		Our house has a red door.	우리 집은 문이 빨간색이에요.
 0	일상	명사	wall	벽	wɔl		The clock is on the wall.	시계가 벽에 걸려 있어요.	시계가 벽에 붙어 있으므로 on the wall이라고 해요.	a brick wall 벽돌담
 0	일상	명사	floor	바닥/층	flɔɹ		My bag is on the floor.	가방이 바닥에 있어요.
@@ -11,7 +11,7 @@
 0	일상	명사	box	상자	bɑks		Your shoes are in the box.	네 신발은 상자 안에 있어.
 0	일상	명사	cup	컵/잔	kʌp		Would you like a cup of tea?	차 한 잔 하실래요?	차 한 잔은 a cup of tea, 두 잔은 two cups of tea라고 해요.
 0	일상	명사	bottle	병	ˈbɑtəl		The green bottle is empty.	초록색 병은 비었어요.
-0	일상	명사	key	열쇠	ki		Is this the key to your desk?	이게 네 책상 열쇠야?
+0	일상	명사	key	열쇠/키	ki	[["0","일상","명사","열쇠/키","잠금장치를 여는 도구","Is this the key to your desk?","이게 네 책상 열쇠야?",""],["2","기술/취미","명사","키/건반/자판","컴퓨터나 피아노에서 손가락으로 누르는 부분","Press any key to start.","아무 키나 눌러서 시작하세요.",""],["3","학교/직장","형용사","핵심적인/중요한/핵심의","여러 내용 중 가장 중심이 되는 것","Please write down the key points.","핵심 내용을 적어 주세요.",""],["3","학교/직장","명사","비결/해결의 실마리/열쇠","어떤 성과를 이루게 해 주는 중요한 요소","Practice is the key to success.","연습은 성공의 비결이에요.",""],["4","취미","명사","조/조성","음악에서 중심이 되는 음의 체계","Can you sing in a lower key?","좀 더 낮은 조로 노래할 수 있나요?",""]]
 0	일상/기술/사회	명사	phone	전화기/전화/휴대폰	foʊn	[["0","일상/기술/사회","명사","전화기/전화/휴대폰","기기","Your phone is ringing.","전화기가 울리고 있어요.",""],["2","일상","동사","전화하다/전화를 걸다","통화","I'll phone you when I get home.","집에 도착하면 전화할게요.",""]]
 0	일상/학교	명사	clock	시계	klɑk		The clock is on the wall.	시계가 벽에 걸려 있어요.
 0	일상	명사	ball	공	bɔl		The ball rolled under the bed.	공이 침대 밑으로 굴러갔어요.
@@ -39,7 +39,7 @@
 0	일상/학교/사회	명사	name	이름	neɪm		How do you spell your name?	이름 철자가 어떻게 되세요?
 0	일상/자연	명사	day	날/하루/낮	deɪ		Have a nice day!	좋은 하루 보내세요!
 0	일상/자연	명사	night	밤	naɪt		The baby slept all night.	아기가 밤새 잘 잤어요.
-0	일상	명사	time	시간/때	taɪm		Do you have time now?	지금 시간 있어요?
+0	일상	명사	time	시간/때	taɪm	[["0","일상","명사","시간/때","바로 지금 무언가를 할 여유","Do you have time now?","지금 시간 있어요?",""],["1","일상","명사","번/회/횟수","같은 일이 몇 차례 있었는지 셀 때","I called her three times.","저는 그녀에게 세 번 전화했어요.",""],["1","일상/여행","명사","시각/시간/시","시계의 숫자로 묻는 하루 중 지점","What time is it?","지금 몇 시예요?",""]]
 0	일상	명사	year	해/년	jɪɹ		I started a new job this year.	올해 새 일을 시작했어요.
 0	일상	명사/부사	today	오늘	təˈdeɪ		It's sunny today.	오늘은 날씨가 화창해요.
 0	일상	명사/부사	tomorrow	내일	təˈmɑˌɹoʊ		See you tomorrow.	내일 봐요.
@@ -49,7 +49,7 @@
 0	일상	명사	hour	한 시간/시간	ˈaʊɚ		I'll be back in an hour.	한 시간 후에 돌아올게요.	hour의 h는 소리가 나지 않아 앞에 an을 붙여요.
 0	일상	명사	minute	분	ˈmɪnət		Give me five minutes.	5분만 주세요.
 0	일상/직장/사회	명사	money	돈	ˈmʌni		I saved some money for the trip.	여행을 위해 돈을 조금 모았어요.
-0	일상	명사	picture	그림/사진	ˈpɪktʃɚ		Draw a picture of your family.	가족 그림을 그려 보세요.
+0	일상/취미	명사	picture	그림	ˈpɪktʃɚ	[["0","일상/취미","명사","그림","연필이나 물감으로 그린 것","Draw a picture of your family.","가족 그림을 그려 보세요.",""],["1","취미/여행","명사","사진","카메라로 찍은 것","May I take a picture of the lake?","호수 사진을 한 장 찍어도 될까요?",""],["4","감정","동사","상상하다/마음속에 그리다/떠올리다","눈앞에 없는 모습을 머릿속에 그릴 때","I can picture the room clearly.","방의 모습이 선명하게 떠올라요.",""]]
 0	일상	형용사	big	큰/크다	bɪɡ		An elephant has big ears.	코끼리는 귀가 커요.
 0	일상	형용사	small	작은/작다	smɔl		There's a small bed in my room.	제 방에는 작은 침대가 있어요.
 0	일상/학교/감정	형용사	good	좋은/좋다	ɡʊd		That's a good story.	좋은 이야기네요.
@@ -85,7 +85,7 @@
 1	일상	명사	sofa	소파	ˈsoʊfə		The lamp is next to the sofa.	소파 옆에 전등이 있어요.
 0	일상/학교	명사	desk	책상	dɛsk		Is this the key to your desk?	이게 네 책상 열쇠야?
 1	일상	명사	lamp	전등/램프	læmp		The lamp is next to the sofa.	소파 옆에 전등이 있어요.
-1	일상	명사	light	빛/불빛/조명	laɪt	[["1","일상","명사","빛/불빛/조명","어두운 방","Light came through the window.","창문으로 빛이 들어왔어요.",""],["2","여행/일상","형용사","가벼운","가방 무게","My backpack is light today.","오늘은 배낭이 가벼워요.",""],["3","일상","동사","불을 붙이다/켜다","생일 케이크","Let's light the candles.","초에 불을 붙여요.",""]]
+1	일상	명사	light	빛/불빛/조명	laɪt	[["1","일상","명사","빛/불빛/조명","어두운 방","Light came through the window.","창문으로 빛이 들어왔어요.",""],["2","여행/일상","형용사","가벼운","가방 무게","My backpack is light today.","오늘은 배낭이 가벼워요.",""],["2","여행","명사","신호등/교통 신호","운전 중 교차로 앞에서","Turn right at the next light.","다음 신호등에서 오른쪽으로 도세요.",""],["3","일상","동사","불을 붙이다/켜다","생일 케이크","Let's light the candles.","초에 불을 붙여요.",""]]
 1	일상/사회	명사	television	텔레비전/TV	ˈtɛləˌvɪʒən		Turn off the radio. The television is loud enough.	라디오는 꺼 줘요. 텔레비전 소리만으로도 충분히 커요.
 1	일상/사회	명사	radio	라디오	ˈɹeɪdiˌoʊ		Turn off the radio. The television is loud enough.	라디오는 꺼 줘요. 텔레비전 소리만으로도 충분히 커요.
 1	일상/직장/기술	명사	computer	컴퓨터	kəmpˈjutɚ		Can I use your computer?	컴퓨터를 써도 될까요?
@@ -201,7 +201,7 @@
 1	일상	동사	help	돕다/도와주다	hɛlp	[["1","일상","동사","돕다/도와주다","같이 짐을 들 때","Can you help me with this box?","이 상자 옮기는 것 좀 도와줄래요?",""],["2","사회","명사","도움/지원","누군가에게 감사할 때","Thanks for your help.","도와주셔서 고마워요.",""]]
 1	일상	동사	call	전화하다/전화를 걸다/전화 걸다	kɔl	[["1","일상","동사","전화하다/전화를 걸다/전화 걸다","연락할 때","I'll call you after lunch.","점심 먹고 전화할게요.",""],["1","일상","동사","부르다/호출하다","사람을 찾을 때","Please call my name when it's my turn.","제 차례에 제 이름을 불러 주세요.",""],["2","직장","명사","통화/전화","휴대폰으로 연락할 때","I missed your call.","전화 못 받았어요.",""]]
 1	일상/직장	동사	work	일하다/근무하다	wɝk	[["1","일상/직장","동사","일하다/근무하다","직장 생활","I work at a library.","도서관에서 일해요.",""],["2","사회","명사","일/업무/작업","바쁜 하루","We have a lot of work today.","오늘은 일이 많아요.",""],["2","기술/일상","동사","작동하다/되다/동작하다","기계의 상태","Does this camera still work?","이 카메라 아직 작동해요?",""]]
-1	일상	동사	play	놀다/경기하다/연주하다	pleɪ		The kids play outside in the yard.	아이들은 밖에 나가 마당에서 놀아요.
+1	일상/취미	동사	play	놀다/뛰놀다	pleɪ	[["1","일상/취미","동사","놀다/뛰놀다","아이들이 자유롭게 시간을 보낼 때","The kids play outside in the yard.","아이들은 밖에 나가 마당에서 놀아요.",""],["1","취미","동사","경기하다/운동하다/하다/치다/시합하다","축구나 테니스 같은 스포츠","We play tennis after school.","우리는 방과 후에 테니스를 쳐요.",""],["1","취미","동사","연주하다/치다/켜다/불다","악기로 음악을 들려줄 때","My aunt plays the piano.","이모는 피아노를 치세요.","","","악기 이름 앞에는 흔히 the를 넣어요. 미국 영어에서는 the를 생략할 때도 있어요.","play the violin 바이올린을 연주하다"],["1","취미","동사","놀이를 하다/게임을 하다/하다/두다","체스나 카드처럼 규칙이 있는 활동","Can you play chess?","체스를 둘 줄 아세요?",""],["2","기술/취미","동사","재생하다/틀다","기기로 저장된 영상이나 노래를 들려줄 때","Please play that song again.","그 노래를 다시 틀어 주세요.",""],["2","취미/학교","명사","연극/희곡","무대에서 배우들이 이야기를 펼치는 작품","We saw a play last night.","우리는 어젯밤에 연극을 봤어요.",""],["3","취미","동사","연기하다/역을 맡다/역할을 맡다","영화에서 특정 인물이 될 때","She plays a doctor in the movie.","그녀는 영화에서 의사 역을 맡아요.",""]]
 1	일상	동사	try	시도하다/노력하다	tɹaɪ		I want to try this game.	이 게임을 해 보고 싶어요.
 1	일상	동사	find	찾다/발견하다	faɪnd	[["1","일상","동사","찾다/발견하다","어디에 두었는지 모르는 물건","I can't find my other sock.","양말 한 짝을 못 찾겠어요.",""],["3","감정/사회","동사","여기다/느끼다/판단하다/생각하다","사람이나 사물에 대해 평가할 때","I find the story confusing.","저는 그 이야기가 헷갈려요.",""]]
 1	일상/기술	동사	use	사용하다/쓰다/이용하다	juz	[["1","일상/기술","동사","사용하다/쓰다/이용하다","도구를 쓸 때","Can I use your pen?","펜을 써도 될까요?","juz"],["2","학교/기술","명사","사용/용도/이용","도구의 쓰임","This tool has more than one use.","이 도구에는 여러 가지 용도가 있어요.","jus"]]
@@ -227,7 +227,7 @@
 1	일상/직장	동사	send	보내다	sɛnd		I'll send you a message soon.	곧 메시지를 보낼게요.
 1	일상/학교	동사	read	읽다	ɹid		I read a few pages every morning.	아침마다 몇 쪽씩 읽어요.	현재형 read는 /ɹid/, 과거형과 과거분사 read는 /ɹɛd/로 읽어요. 철자는 같아요.		글이나 책
 1	일상/학교	동사	write	쓰다/작성하다	ɹaɪt		Write your name at the top.	맨 위에 이름을 쓰세요.
-1	일상	동사	turn	돌리다/돌다	tɝn		Turn the key slowly.	열쇠를 천천히 돌리세요.
+1	일상	동사	turn	돌리다/돌다	tɝn	[["1","일상","동사","돌리다/돌다","문을 열려고 손목을 움직일 때","Turn the key slowly.","열쇠를 천천히 돌리세요.",""],["1","여행","동사","방향을 바꾸다/돌다/꺾다/회전하다","길을 안내할 때","Turn left at the corner.","모퉁이에서 왼쪽으로 도세요.",""],["2","일상/취미","명사","차례/순서","여러 사람이 번갈아 무엇을 할 때","It's your turn to roll the dice.","이제 네가 주사위를 던질 차례야.",""],["2","여행","명사","회전/방향 전환/갈림길","길에서 방향이 달라지는 지점","We took a wrong turn.","우리는 길을 잘못 들었어요.",""],["3","자연/감정","동사","변하다/되다/~해지다","색깔이나 상태가 달라질 때","The leaves turn red in the fall.","가을이면 나뭇잎이 붉게 물들어요.",""]]
 1	일상/자연	동사	move	움직이다/이사하다	muv		Help me move this chair and carry the boxes.	이 의자를 옮기고 상자들을 나르는 걸 도와주세요.
 1	일상	동사	stay	머무르다	steɪ		It's a beautiful place to stay.	머물기 좋은 아름다운 곳이에요.
 1	일상	동사	leave	떠나다/출발하다/나가다	liv	[["1","일상","동사","떠나다/출발하다/나가다","출발 시간","What time should we leave?","우리 몇 시에 출발할까요?",""],["2","일상/직장","동사","남기다/두다","전화 연결이 안 될 때","Could you leave a message?","메시지를 남겨 주시겠어요?",""],["4","직장","명사","휴가/휴직","직장에서 쉬는 기간","She's on leave this week.","그분은 이번 주 휴가예요.",""]]
@@ -246,7 +246,7 @@
 1	일상/학교	형용사	difficult	어려운	ˈdɪfəkəlt		The first question is easy, but the last one is difficult.	첫 문제는 쉽지만 마지막 문제는 어려워요.
 1	일상/학교/사회	형용사	important	중요한	ˌɪmˈpɔɹtənt		I have some important news.	중요한 소식이 있어요.	news는 끝에 s가 있어도 단수로 다뤄요.
 1	일상/직장/감정/사회	형용사	busy	바쁜	ˈbɪzi		Life in the city is busy.	도시에서의 삶은 바빠요.
-1	쇼핑/여행	형용사	free	무료인/공짜인/무료	fɹi	[["1","쇼핑/여행","형용사","무료인/공짜인/무료","입장료","Admission is free today.","오늘은 입장료가 무료예요.",""],["1","일상/직장","형용사","시간이 있는/한가한/시간이 되는","약속을 잡을 때","Are you free this afternoon?","오늘 오후에 시간 있어요?",""],["2","사회","형용사","자유로운/자유인","자신이 결정할 때","You are free to choose.","자유롭게 선택할 수 있어요.",""]]
+1	쇼핑/여행	형용사	free	무료인/공짜인/무료	fɹi	[["1","쇼핑/여행","형용사","무료인/공짜인/무료","입장료","Admission is free today.","오늘은 입장료가 무료예요.",""],["1","일상/직장","형용사","시간이 있는/한가한/시간이 되는","약속을 잡을 때","Are you free this afternoon?","오늘 오후에 시간 있어요?",""],["2","사회","형용사","자유로운/자유인","자신이 결정할 때","You are free to choose.","자유롭게 선택할 수 있어요.",""],["2","일상/학교/여행","형용사","비어 있는/사용할 수 있는/빈","다른 사람이 쓰지 않는 자리나 공간","Is this seat free?","이 자리 비어 있나요?",""]]
 1	일상	형용사	ready	준비된	ˈɹɛdi		Are you almost ready?	준비 거의 다 됐어요?
 1	일상	형용사	late	늦은/늦다/지각한	leɪt	[["1","일상","형용사","늦은/늦다/지각한","시간에 맞지 않는 상황","Sorry I'm late.","늦어서 미안해요.",""],["1","일상","부사","늦게/뒤늦게","도착한 시각","The train arrived late.","기차가 늦게 도착했어요.",""]]
 1	일상	형용사	early	이른/때 이른	ˈɝli	[["1","일상","형용사","이른/때 이른","하루가 시작될 무렵","We took an early flight.","아침 일찍 출발하는 비행기를 탔어요.",""],["1","일상","부사","일찍/일찌감치","평소보다 앞당긴 시각","I got up early today.","오늘은 일찍 일어났어요.",""]]
@@ -315,7 +315,7 @@
 1	일상	부사	please	부디/제발	pliz		Please give me a minute.	잠시만 시간을 주세요.
 2	일상	명사	entrance	입구	ˈɛntɹəns		The main entrance is just past the garden gate.	정원 대문을 지나면 바로 주 출입구가 나와요.
 2	여행/일상	명사	exit	출구/나가는 곳	ˈɛɡzɪt	[["2","여행/일상","명사","출구/나가는 곳","건물 안내","Where is the nearest exit?","가장 가까운 출구가 어디예요?",""],["3","여행/기술","동사","나가다/빠져나가다/종료하다","떠나는 동작","Please exit through the front door.","앞문으로 나가 주세요.",""]]
-2	일상	명사	gate	대문/탑승구	ɡeɪt		The main entrance is just past the garden gate.	정원 대문을 지나면 바로 주 출입구가 나와요.
+2	일상	명사	gate	대문/문/출입문	ɡeɪt	[["2","일상","명사","대문/문/출입문","담장이나 울타리의 출입구","The main entrance is just past the garden gate.","정원 대문을 지나면 바로 주 출입구가 나와요.",""],["2","여행","명사","탑승구/게이트","공항에서 비행기를 타러 가는 곳","Our gate is near the cafe.","우리 탑승구는 카페 근처예요.",""]]
 2	일상	명사	roof	지붕	ɹuf		The garage roof needs repairs.	차고 지붕을 수리해야 해요.
 2	일상	명사	ceiling	천장	ˈsilɪŋ		The ceiling is too high for me to reach.	제가 손을 뻗어도 닿지 않을 만큼 천장이 높아요.
 2	일상/여행	명사	stairs	계단	stɛɹz		These stairs go down to the basement.	이 계단은 지하실로 내려가요.
@@ -957,7 +957,7 @@
 0	여행/사회	명사	road	도로/길	ɹoʊd		Find this road on the map.	지도에서 이 도로를 찾아봐요.
 0	여행/학교/자연	명사	map	지도	mæp		Find this road on the map.	지도에서 이 도로를 찾아봐요.
 0	여행	명사	hotel	호텔	hoʊˈtɛl		I'll meet you at the hotel.	호텔에서 만나요.
-1	여행	명사	travel	여행	ˈtɹævəl		Travel is a fun way to learn a language.	여행은 언어를 배우는 즐거운 방법이에요.	여행이라는 활동 자체를 뜻할 때는 보통 a를 붙이지 않아요.
+1	여행	명사	travel	여행	ˈtɹævəl	[["1","여행","명사","여행","다른 곳에 다녀오는 활동 자체","Travel is a fun way to learn a language.","여행은 언어를 배우는 즐거운 방법이에요.","","","여행이라는 활동 자체를 뜻할 때는 보통 a를 붙이지 않아요.","air travel 항공 여행"],["1","여행","동사","여행하다/이동하다/다니다","교통수단을 이용해 다른 지역으로 갈 때","We travel by train every summer.","우리는 여름마다 기차로 여행해요.",""],["3","학교/자연","동사","전달되다/전해지다/퍼지다/이동하다","소리나 빛이 공간을 지나갈 때","Sound travels through the air.","소리는 공기를 통해 전달돼요.",""]]
 1	여행	명사	trip	여행/출장	tɹɪp		We took a short trip during our vacation.	휴가 중에 짧은 여행을 다녀왔어요.	날짜를 정해 다녀오는 여행 한 번은 a trip이라고 해요.
 1	여행/직장	명사	vacation	휴가/방학	veɪˈkeɪʃən		We took a short trip during our vacation.	휴가 중에 짧은 여행을 다녀왔어요.
 1	여행	명사	airport	공항	ˈɛɹˌpɔɹt		We took a taxi to the airport.	우리는 공항까지 택시를 탔어요.
@@ -992,7 +992,7 @@
 1	여행/자연	명사	south	남쪽	saʊθ		The road runs from north to south.	이 도로는 북쪽에서 남쪽으로 이어져요.
 1	여행/자연	명사	east	동쪽	ist		The sun rises in the east and sets in the west.	해는 동쪽에서 떠서 서쪽으로 져요.
 1	여행/자연	명사	west	서쪽	wɛst		The sun rises in the east and sets in the west.	해는 동쪽에서 떠서 서쪽으로 져요.
-1	여행	명사	guide	안내원/가이드	ɡaɪd		Our tour guide explained the map.	관광 안내원이 지도를 설명해 줬어요.
+1	여행	명사	guide	안내원/가이드/안내인	ɡaɪd	[["1","여행","명사","안내원/가이드/안내인","관광객에게 명소를 소개하는 사람","Our tour guide explained the map.","관광 안내원이 지도를 설명해 줬어요.",""],["2","학교/여행","명사","안내서/지침서/가이드북","필요한 정보를 정리한 책자","This guide includes a map of the city.","이 안내서에는 도시 지도가 실려 있어요.",""],["3","여행/학교","동사","안내하다/이끌다/지도하다","어떤 장소로 사람들을 데려갈 때","She guides visitors through the museum.","그녀는 방문객들에게 박물관을 안내해요.",""]]
 1	여행	명사	tour	관광/여행	tʊɹ		Our tour guide explained the map.	관광 안내원이 지도를 설명해 줬어요.
 1	여행	명사	vacancy	빈방/빈자리	ˈveɪkənsi		Do you have a vacancy for tonight?	오늘 밤 묵을 빈방이 있나요?
 1	여행/일상	동사	drive	운전하다/차를 몰다	dɹaɪv	[["1","여행/일상","동사","운전하다/차를 몰다","자동차를 움직일 때","Can you drive us to the station?","역까지 차로 데려다줄 수 있어요?",""],["2","여행","명사","드라이브/자동차 여행/차로 가는 길","바닷길로 기분 전환을 나갈 때","Let's go for a drive along the coast.","해안 도로로 드라이브하러 가요.",""],["3","기술","명사","저장 장치/드라이브","컴퓨터 파일을 담는 기기","Save a copy on an external drive.","외장 드라이브에 사본을 저장하세요.",""],["4","감정/직장","명사","추진력/의욕/열정","스스로 목표를 향해 나아가는 힘","She has the drive to finish this project.","그녀에겐 이 프로젝트를 끝낼 추진력이 있어요.",""]]
@@ -1250,7 +1250,7 @@
 1	취미	명사	golf	골프	ɡɑlf		We played tennis on Saturday and golf on Sunday.	토요일에는 테니스를 치고 일요일에는 골프를 쳤어요.
 1	취미	명사	race	경주/경기/달리기 시합	ɹeɪs	[["1","취미","명사","경주/경기/달리기 시합","결승선에서","Who won the race?","경주에서 누가 이겼나요?",""],["3","사회","명사","인종","사회와 다양성","We had a discussion about race and identity.","인종과 정체성에 대해 토론했어요.",""]]
 1	취미/학교/직장/사회	명사	team	팀	tim		A football team has eleven players on the field.	미식축구는 한 팀에 열한 명씩 경기장에 나와요.
-1	취미	명사	player	선수/연주자	ˈpleɪɚ		A football team has eleven players on the field.	미식축구는 한 팀에 열한 명씩 경기장에 나와요.
+1	취미	명사	player	선수/경기자	ˈpleɪɚ	[["1","취미","명사","선수/경기자","축구처럼 팀으로 하는 스포츠","A football team has eleven players on the field.","미식축구는 한 팀에 열한 명씩 경기장에 나와요.",""],["2","취미","명사","연주자","악기를 다루는 사람","Our band needs a guitar player.","우리 밴드에는 기타 연주자가 필요해요.",""],["2","기술","명사","재생기/플레이어","음악이나 영화를 틀어 주는 기기","I found my old record player.","예전에 쓰던 레코드 플레이어를 찾았어요.",""]]
 1	취미	명사	hobby	취미	ˈhɑbi		What do you do for a hobby?	취미로 무엇을 하세요?
 1	취미/감정	명사	fun	재미/즐거움	fʌn		We play volleyball for fun.	우리는 재미로 배구를 해요.
 1	취미	명사	film	영화/필름	fɪlm		The actor and actress met while making a film.	그 남자 배우와 여배우는 영화를 찍다가 만났어요.
@@ -1489,7 +1489,7 @@
 0	학교/사회	명사	school	학교	skul		We walk to school every day.	우리는 매일 걸어서 학교에 가요.
 0	학교/사회	명사	student	학생	ˈstudənt		One student missed class today.	오늘 학생 한 명이 수업에 빠졌어요.
 0	학교/사회	명사	teacher	선생님/교사	ˈtitʃɚ		My mother is a teacher.	저희 어머니는 선생님이에요.
-0	학교	명사	class	수업/학급	klæs		One student missed class today.	오늘 학생 한 명이 수업에 빠졌어요.
+0	학교	명사	class	수업/강의	klæs	[["0","학교","명사","수업/강의","학교에서 선생님에게 배우는 시간","One student missed class today.","오늘 학생 한 명이 수업에 빠졌어요.",""],["1","학교","명사","학급/반/학급 친구들","같은 교실에서 함께 배우는 학생들","Our class took a trip together.","우리 반은 함께 여행을 갔어요.",""],["3","여행","명사","등급/좌석 등급","항공권이나 열차표의 서비스 구분","We flew in economy class.","우리는 일반석을 타고 갔어요.",""],["4","사회","명사","계층/계급","경제적·사회적 지위에 따른 구분","The book is about social class.","그 책은 사회 계층을 다뤄요.",""]]
 0	학교	명사	pen	펜	pɛn		I have a pencil but no pen.	연필은 있지만 펜은 없어요.
 0	학교	명사	pencil	연필	ˈpɛnsəl		I have a pencil but no pen.	연필은 있지만 펜은 없어요.
 0	학교	명사	eraser	지우개	ɪˈɹeɪsɚ		Can I borrow your eraser?	지우개 좀 빌릴 수 있을까요?

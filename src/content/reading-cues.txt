@@ -23,6 +23,7 @@ lay|알을 낳다|@ an egg;@ eggs
 wind|바람|@ energy/farm/speed;the/cold/strong @
 wind|감다|@ the string/rope/clock/watch;@ it around
 wound|상처|a/the/open/deep @;@ on my/your/his/her
+light|신호등|traffic/red/green/yellow @ at the intersection;at the next/first/second/red/traffic @;traffic @;@ turned green/red
 light|빛|the/a/bright/sun/faint/natural @;@ came/through
 light|가벼운|bag/backpack is @;travel @;as @ as
 light|불을 붙이다|@ the/a candles/candle/fire
@@ -35,7 +36,13 @@ mind|꺼리다|would/do you @;don't/wouldn't @
 record|녹음하다|@ a voice/message/song;@ the meeting
 record|기록하다|@ your/my/the results
 record|기록|a/the/new/world @
-play|놀다|we/let's @ together
+play|놀다|we/let's @ together;@ outside/outdoors/inside/indoors;children/kids @ in/with;go out to @
+play|경기하다|@ soccer/basketball/tennis/golf/baseball/badminton/volleyball/pickleball/softball/squash/football/hockey/pool;@ ice hockey;@ beach volleyball;@ table tennis
+play|연주하다|@ the guitar/piano/drums/violin/flute/trumpet/saxophone;@ guitar/piano/violin/drums
+play|놀이를 하다|@ chess/cards/darts/catch/checkers;@ board/video/trivia games;@ this/the game
+play|연극|saw/watch/watched a @;school @;the @ was great
+play|연기하다|@ a doctor/teacher/detective in;@ the role of
+play|재생하다|@ the video/recording/audio/file;@ that song again
 # 대명사와 문장 연결
 that|그|@ goal/point/night/chance/morning/column/line/same/day/house/book/man/woman/car/place/time
 that|저것|@ is/isn't/was/helps/looks/sounds;is @ your/the;^ @ $
@@ -140,8 +147,9 @@ right|권리|the @ to;human @
 once|일단 하면|^ @ someone/you/i/we/they/he/she;know @ it's;@ we reached
 once|한 번|@ a week/month/year/day;at least @
 report|보고서|traffic/the/a/weekly/this/that @;@ on
-free|무료인|for @;@ admission/tickets
-free|시간이 있는|you're/who's @;@ this weekend
+free|무료인|for @;@ admission/tickets/trial/sample/delivery/shipping;admission/entry/delivery/shipping is @
+free|비어 있는|seat/room/desk/table is @;is this/the @ seat;is this seat @;is the room @
+free|시간이 있는|@ time;you were @;are you @;you're/who's @;@ this weekend
 open|열린|is/still/remain @;@ on sundays
 open|열다|to/can/you/please @;@ a/the/your/my
 phone|전화기|my/a/the/your/his/her/new @;@ number
@@ -720,3 +728,52 @@ executive|행정의|@ power/order/branch
 executive|경영진|chief/senior @ $;the @ met
 acquisition|인수|@ of a company/firm/business;@ of a small company/firm;mergers and @
 acquisition|습득|language/skill/vocabulary @
+# 일상과 여행에서 자주 만나는 표현
+free|자유로운|are/is @ to choose;@ speech
+picture|그림|draw/drew/paint/painted a @;draw/drawing/color @
+picture|사진|took/take/taking a @;take/taking/took @ of;@ with a camera
+picture|상상하다|can/could @ the/his/her;@ yourself
+gate|대문|garden/front/school/main @;@ of the garden/school
+gate|탑승구|departure/boarding @;our @ is;to the @ after breakfast;flight leaves from @;at @ number
+travel|여행하다|i/you/we/they/often/usually/to/when @ by/to/with/around/abroad;@ by train/plane/bus/car;we @ every
+travel|여행|air/business/rail/space/international @;@ is a;@ plans/agency/agent
+travel|전달되다|sound/light @
+player|선수|football/soccer/tennis/basketball/hockey/team @;@ on the field
+player|연주자|guitar/piano/violin/bass/flute @
+player|재생기|record/cd/dvd/music/media @
+guide|안내원|tour/local @;@ told us;@ explained/showed/asked
+guide|안내서|user/visitor/travel @ book;@ includes a;@ to the city
+guide|안내하다|@ visitors/passengers/tourists;@ us through
+room|방|my/your/our/his/her/music/living/dining/bed/this/meeting/hotel @;booked/book a @;@ with two beds;the @ is free;the @ after
+room|공간|@ for one/two/more/another;make @ for;no/more/enough @ in/for/to
+key|열쇠|turn/turned the @;spare/house/car/hotel/room @;@ to your desk;this your @;brother's @
+key|키|press/hit/tap any/the @;piano/enter/arrow @;@ on the keyboard
+key|핵심적인|@ points/point/issue/issues/question/role/difference/factor
+key|비결|@ to success
+key|조|in a lower/higher/different @;@ of c
+time|시각|what @;the @ is now;tell me the @
+time|번|first/last/second/third/three/four/five/several/many/two @;@ a day/week/month
+time|시간|free/extra/enough/spare/some/more/much @;have/had @;on @;have a good/great @;in @ for;by the @ i/we
+turn|방향을 바꾸다|@ right/left/around/back;@ at the corner;@ into the street
+turn|회전|a wrong/left/right @;take the next @
+turn|차례|my/your/his/her/our/their @
+turn|돌리다|@ the key/handle/knob/page
+turn|변하다|@ red/green/yellow/brown/black/pink;weather @ cold/cool
+class|등급|economy/first/business @
+class|계층|social/working/middle/upper @
+class|학급|our @ took;everyone in my/our @;students in my/the/our @
+class|수업|after/before/during/missed/miss/attend @;dance/yoga/music/art/pottery/english/math/first/last/next @;@ starts/ends/begins
+score|득점하다|@ twice/a/three/two;team @
+score|점수|@ on the test;exam/test/final/high @
+too|너무|@ late/early/fast/slow/big/small/hot/cold/difficult/easy/tired/much/many
+late|늦게|arrived/arrive/got here @;minutes too @;left home too @;stayed up @
+late|늦은|i'm/we're/was/is/were @;too @ to;@ for class/work
+little|작은|@ brother/sister/boy/girl/kid/child/restaurant/dog/town/shop/park
+little|조금의|a @ more;very @ time;@ milk/water/money/salt
+miss|놓치다|@ the/my/our bus/train/flight;@ class
+find|찾다|@ my/your new shoes;@ my hotel;@ a place
+show|공연|after/before/during the @;talent/tv @
+show|보여주다|@ me/us/them/him/her;@ it to
+call|통화|my/your/his/her @;a phone @;give me a @
+call|전화하다|@ me/her/him tonight/after/later;@ her three times;@ in advance
+check|확인하다|@ it before

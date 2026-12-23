@@ -43,3 +43,6 @@
 포장하다|work-sample habit-noon
 신청하다|campus-apply
 찾다|study-evidence
+경기하다|play-ball play-soccer play-tennis play-golf play-base play-hockey play-table play-volley play-pickle play-badminton play-soft play-beach play-squash play-pool
+연주하다|art-guitar art-piano art-drums art-violin
+놀이를 하다|play-catch game-chess game-board game-cards game-video game-darts game-go game-quiz

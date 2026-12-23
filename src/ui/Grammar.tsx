@@ -32,7 +32,10 @@ export function GrammarLink({name,showName=false}:{name:string,showName?:boolean
  const entry=grammarIndex.get(name)
  if(!entry)return null
  return <>
-   <button type="button" className="grammar-link text-action accent" aria-haspopup="dialog" aria-label={name+' 문법 사전 열기'} onClick={()=>setOpen(true)}>
+   <button type="button" className="grammar-link text-action accent" aria-haspopup="dialog" aria-label={name+' 문법 사전 열기'} onClick={event=>{
+     event.currentTarget.focus({preventScroll:true})
+     setOpen(true)
+   }}>
      <BookOpen size={17}/><span>{showName?name+' 문법 보기':'문법 사전에서 보기'}</span><ChevronRight size={16}/>
    </button>
    {open&&<Dialog title={name} close={()=>setOpen(false)}>

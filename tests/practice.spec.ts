@@ -145,9 +145,11 @@ test('V05, V06 — abort microphone on pause and keep transferred hints out of i
  await page.getByLabel('내 답').fill(voice)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('힌트와 함께 맞혔어요!')
- const p=await guest(page)
- expect(p.attempts[p.sessions[id].submitted!]).toMatchObject({type:'write',rating:2,hint:true})
- expect(Object.keys(p.attempts)).toHaveLength(1)
+ // The UI is optimistic. Check the committed IndexedDB row once its transaction finishes.
+ await expect.poll(async()=>{
+  const p=await guest(page)
+  return {saved:p.attempts[p.sessions[id]?.submitted??''],count:Object.keys(p.attempts).length}
+ }).toMatchObject({saved:{type:'write',rating:2,hint:true},count:1})
 })
 test('P07 — preserve the retry path when the browser reports an audio failure',async({page})=>{
  const id=await seed(page,'dictate')
@@ -161,9 +163,10 @@ test('P07 — preserve the retry path when the browser reports an audio failure'
  await page.getByLabel('내 답').fill(voice)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
- const p=await guest(page)
- expect(Object.keys(p.attempts)).toHaveLength(1)
- expect(p.attempts[p.sessions[id].submitted!]).toMatchObject({type:'write',result:'correct'})
+ await expect.poll(async()=>{
+  const p=await guest(page)
+  return {saved:p.attempts[p.sessions[id]?.submitted??''],count:Object.keys(p.attempts).length}
+ }).toMatchObject({saved:{type:'write',result:'correct'},count:1})
 })
 test('P11 — 320px illustration, alternate description, concepts and feedback after refresh',async({page})=>{
  await page.setViewportSize({width:320,height:675})

@@ -13,6 +13,7 @@
     "preview": "vite preview --host 127.0.0.1",
     "test": "node scripts/lexicon.mjs && node scripts/lessons.mjs && vitest run",
     "e2e": "playwright test",
+    "test:mobile": "playwright test --config=playwright.mobile.config.ts",
     "test:cloud": "node scripts/lexicon.mjs && node scripts/lessons.mjs && playwright test --config=playwright.cloud.config.ts",
     "typecheck": "tsc --noEmit"
   },

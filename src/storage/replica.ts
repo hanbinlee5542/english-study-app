@@ -2,6 +2,7 @@ import {useCallback,useEffect,useRef,useState} from 'react'
 import {type Profile} from '../domain/model'
 import {writeLocal,emptyHead,headKey,replaceLocal,readParts,writeParts,type LocalHead,type LocalSnapshot} from './db'
 import {mergeProfiles,same} from './merge'
+import {discardPending,recoverPending,retainPending} from './pending'
 
 // An IDB readwrite transaction serializes the compare, merge and write in all tabs.
 // Every explicit reset changes the generation so an old tab cannot restore erased data.
@@ -30,8 +31,9 @@ export async function commitLocal(user:string,base:LocalSnapshot,local:Profile,t
 
 type Update=(p:Profile)=>Profile
 export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:boolean,onReplace:(external:boolean)=>void){
- const [profile,setProfile]=useState(initial.profile)
- const latest=useRef(initial.profile)
+ const [profile,setProfile]=useState(()=>temporary?initial.profile:recoverPending(user,initial))
+ const latest=useRef(profile)
+ const pending=useRef(profile!==initial.profile)
  const saved=useRef(initial)
  const chain=useRef(Promise.resolve())
  const [saveError,setSaveError]=useState(false)
@@ -72,6 +74,12 @@ export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:bool
     }
     if(result.write)broadcast()
    }
+   if(pending.current){
+     if(latest.current===saved.current.profile){
+      discardPending()
+      pending.current=false
+     }else retainPending(user,saved.current,latest.current)
+   }
    setSaveError(false)
   }
   const request=chain.current.then(action)
@@ -90,20 +98,31 @@ export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:bool
  const replace=useCallback((value:Profile)=>persist(false,value),[persist])
  useEffect(()=>{
   if(temporary)return
+  const snapshot=()=>{
+   if(latest.current===saved.current.profile&&!pending.current)return
+   retainPending(user,saved.current,latest.current)
+   pending.current=latest.current!==saved.current.profile
+  }
   const refresh=()=>{if(!document.hidden)void persist(true)}
+  const visibility=()=>document.hidden?snapshot():refresh()
   try{
    const events=new BroadcastChannel('dayling.profile.'+user)
    events.onmessage=refresh
    channel.current=events
   }catch{/* IDB transactions still serialize writes without messaging. */}
   window.addEventListener('focus',refresh)
-  document.addEventListener('visibilitychange',refresh)
-  refresh()
+  window.addEventListener('pagehide',snapshot)
+  window.addEventListener('pageshow',refresh)
+  document.addEventListener('visibilitychange',visibility)
+  if(pending.current)void persist(true)
+  else refresh()
   return ()=>{
    channel.current?.close()
    channel.current=null
    window.removeEventListener('focus',refresh)
-   document.removeEventListener('visibilitychange',refresh)
+   window.removeEventListener('pagehide',snapshot)
+   window.removeEventListener('pageshow',refresh)
+   document.removeEventListener('visibilitychange',visibility)
   }
  },[user,temporary,persist])
  return {profile,latest,update,flush,replace,importRecords,retrySave,saveError}

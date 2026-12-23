@@ -519,3 +519,44 @@ tidy|정리하다|@ up;@ my/your/the room/desk
 tidy|깔끔한|so/very @;neat and @
 shut|닫다|@ the door/window
 shut|닫힌|eyes @
+mad|화가 난|@ at me/you/him/her/them/us;got @
+mad|제정신이 아닌|must be @ to
+mad|푹 빠진|@ about baseball/soccer/music/sports
+gloomy|어둑한|@ sky/weather/morning/day
+gloomy|우울한|feel/feeling/felt @
+insecure|자신이 없는|feel/felt @;@ about my/your/her/his
+insecure|불안정한|@ jobs/job
+fake|가짜의|@ name/label/bag/ticket
+fake|가짜|a @ $
+fake|가장하다|@ a smile
+ground|땅|on/to/off/above the @;@ floor
+grind|갈다|@ the/some/these coffee/beans;@ coffee beans
+lower|낮추다|@ the/your/my/his/her voice/price/volume;please @
+low|낮은|a @ price;much @;@ than
+closed|닫힌|is/are/still/was/were @ $;@ on mondays/sundays/weekends
+close|닫다|@ the/a window/door/book
+close|친한|@ friend/friends
+close|가까운|@ to the/our/my station/hotel/beach/office/house
+pause|잠깐 멈추다|@ the/this video/music;@ for a moment
+pause|잠깐의 멈춤|a long/short/brief @
+attempt|시도하다|they/we/i @ to;@ to climb
+attempt|시도|first/second/third/last @;an @ to
+spoil|망치다|@ the/our/my picnic/surprise/ending/fun
+spoil|상하다|milk can @;milk/food @
+spoil|응석받이로 키우다|@ the/their/our kids/children/grandchildren
+rush|서두르다|to @ to;we/they/i @ to
+rush|서두름|in a @;in such a @
+rush|혼잡|lunch/morning @;@ hour
+uncover|덮개를 벗기다|@ the pot
+uncover|드러내다|@ a/the problem/mistake/truth
+stick|붙이다|@ this/the note;@ it on
+stick|막대기|a @ $;a wooden @
+stick|지키다|@ to the/my/our/a plan/schedule/budget
+paste|붙여 넣다|@ the/this address/text/link;copy and @
+paste|반죽|smooth/tomato @
+mute|음소거하다|@ your/the microphone/phone
+mute|음소거|on @
+bookmark|책갈피에 추가하다|@ this/the page/site
+bookmark|책갈피|as a @
+floss|치실|dental @
+floss|치실을 사용하다|@ before bed

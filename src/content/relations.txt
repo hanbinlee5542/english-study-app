@@ -1,11 +1,11 @@
 # Members on the same side are near-synonyms. Opposite sides show a contrast in this sense.
 # Multi-sense headwords use their Korean gloss. Spaces in a gloss become underscores.
 happy glad pleased / unhappy sad
-cheerful joyful / gloomy
+cheerful joyful / gloomy:우울한
 excited thrilled / bored
 calm relaxed / tense:긴장한 nervous
 comfortable / uncomfortable
-confident self-assured / insecure
+confident self-assured / insecure:자신이_없는
 brave courageous / cowardly
 kind:친절한 caring / cruel
 polite courteous / rude impolite
@@ -25,7 +25,7 @@ independent / dependent
 optimistic hopeful / pessimistic
 positive / negative
 grateful thankful / ungrateful
-angry mad furious
+angry mad:화가_난 furious
 afraid scared frightened
 surprised amazed astonished
 upset:속상한 distressed
@@ -77,7 +77,7 @@ true / false
 similar alike / different
 same / different
 clear:분명한 obvious / unclear
-real / fake
+real / fake:가짜의
 natural:천연의 / artificial:인공적인
 public:공공의 / private
 open:열린 / closed
@@ -171,13 +171,13 @@ choose select pick
 decide determine
 check:검사하다 examine inspect
 stop / continue
-pause / resume:재개하다
+pause:잠깐_멈추다 / resume:재개하다
 love:사랑하다 adore / hate dislike
 enjoy like:좋아하다 / dislike
 help:돕다 assist
 protect defend / attack:공격하다
 improve:개선하다 / worsen
-try attempt
+try attempt:시도하다
 want desire:원하다
 need require
 recommend suggest
@@ -201,7 +201,7 @@ get obtain
 arrive reach
 understand comprehend
 save:구하다 rescue
-spoil ruin:망치다
+spoil:망치다 ruin:망치다
 discuss:논의하다 debate:토론하다
 call:전화하다 phone:전화하다
 walk stroll
@@ -210,7 +210,7 @@ shout yell
 smile:미소_짓다 / frown
 cry weep
 relax rest:쉬다
-hurry rush
+hurry rush:서두르다
 remain stay
 own:소유하다 possess
 throw toss
@@ -236,7 +236,7 @@ obtain acquire
 think believe
 annoy irritate
 fill / empty:비우다
-cover:덮다 / uncover
+cover:덮다 / uncover:덮개를_벗기다
 tie:묶다 / untie
 watch:보다 observe
 regular / irregular

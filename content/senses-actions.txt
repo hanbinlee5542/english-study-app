@@ -111,3 +111,26 @@ note|2|학교/직장|명사|필기/메모/쪽지|짧게 적어 둔 글|I left a 
 note|3|직장/학교|동사|유의하다/적어 두다/주목하다/언급하다|알림이나 주의 사항|Please note the new date.|바뀐 날짜에 유의해 주세요.
 other|1|일상|한정사|다른/그 밖의|두 개 중 나머지 하나를 꾸밀 때|Where is the other shoe?|나머지 신발 한 짝은 어디 있나요?
 other|2|일상|대명사|나머지 하나/다른 것/다른 사람/나머지 사람들|이미 말한 명사를 대신할 때|One cup is blue and the other is red.|한 컵은 파란색이고 나머지 하나는 빨간색이에요.
+pause|2|일상/기술|동사|잠깐 멈추다/일시 정지하다/잠시 멈추다/멈추다|영상 재생을 중간에 끊을 때|Could you pause the video for a second?|영상 좀 잠깐 멈춰 줄래요?
+pause|2|일상/직장|명사|잠깐의 멈춤/잠시 멈춤/쉼/침묵|말을 이어 가기 전 짧은 간격|There was a long pause before he answered.|그가 대답하기 전까지 긴 침묵이 흘렀어요.
+attempt|2|일상/학교|동사|시도하다/해 보다/하려고 하다|해낼 수 있을지 모르는 일에 도전할 때|They attempted to climb the mountain in one day.|그들은 하루 만에 그 산을 오르려고 했어요.
+attempt|2|학교/취미|명사|시도/도전|몇 번째에 성공했는지 말할 때|I passed the test on my second attempt.|두 번째 시도에 시험에 합격했어요.
+spoil|2|일상/감정|동사|망치다/버리다/엉망으로 만들다|기대하던 일정이 틀어졌을 때|The rain spoiled our picnic.|비 때문에 소풍을 망쳤어요.
+spoil|2|음식|동사|상하다/상하게 하다/썩다|음식이 오래되어 먹지 못하게 될 때|Milk can spoil quickly in hot weather.|더울 때는 우유가 금방 상할 수 있어요.
+spoil|3|일상|동사|응석받이로 키우다/버릇없이 키우다/버릇을 망치다|원하는 걸 늘 들어 주며 아이를 기를 때|My parents love to spoil their grandchildren.|우리 부모님은 손주들이 원하는 건 뭐든 다 해 주기 좋아하세요.
+rush|2|일상/여행|동사|서두르다/급히 가다/급하게 하다|시간이 부족해 빨리 움직일 때|We had to rush to the station.|우리는 급히 역으로 가야 했어요.
+rush|2|일상/여행|명사|서두름/분주함/바쁨|일정이 바빠 시간이 없을 때|Why are you in such a rush?|왜 그렇게 서두르세요?
+rush|3|여행/직장|명사|혼잡/붐비는 시간/쇄도|한꺼번에 사람이 몰리는 때|We got there before the lunch rush.|우리는 점심시간에 사람들이 몰리기 전에 도착했어요.
+uncover|2|일상/음식|동사|덮개를 벗기다/뚜껑을 열다/덮개를 열다|냄비 안을 확인하기 위해 윗부분을 열 때|Uncover the pot and stir the soup.|냄비 뚜껑을 열고 수프를 저어 주세요.
+uncover|3|직장/사회|동사|드러내다/밝혀내다/발견하다|조사하던 중 숨은 원인을 찾아낼 때|The team uncovered a problem with the design.|팀은 설계상의 문제를 밝혀냈어요.
+stick|2|일상/학교|동사|붙이다/붙다/달라붙다|냉장고에 메모를 고정할 때|Stick this note on the fridge.|이 메모를 냉장고에 붙여 줘.
+stick|2|자연/취미|명사|막대기/나뭇가지/막대|개가 물어 온 가느다란 나무 조각|Our dog brought me a stick.|우리 개가 나뭇가지를 하나 물어 왔어요.
+stick|3|일상/건강|동사|지키다/고수하다/계속 따르다|처음 세운 계획을 계속 따를 때|Let's stick to the plan.|우리 계획대로 하자.
+paste|2|기술/직장|동사|붙여 넣다/붙여넣다|컴퓨터에서 복사한 내용을 옮길 때|Paste the address into this box.|이 칸에 주소를 붙여 넣어 주세요.
+paste|2|음식/일상|명사|반죽/걸쭉한 것/페이스트/풀|재료를 곱게 으깨어 만든 걸쭉한 상태|Mix the flour and water into a smooth paste.|밀가루와 물을 섞어 매끈한 반죽을 만드세요.
+mute|2|기술/직장|동사|음소거하다/소리를 끄다/소리를 죽이다|화상 회의에서 마이크를 끌 때|Please mute your microphone.|마이크를 음소거해 주세요.
+mute|2|기술/일상|명사|음소거/음소거 상태|TV가 켜져 있지만 아무 소리도 나지 않을 때|Is the TV on mute?|TV가 음소거 상태인가요?
+bookmark|2|기술|동사|책갈피에 추가하다/즐겨찾기에 추가하다/북마크하다|나중에 볼 웹페이지를 표시해 둘 때|I'll bookmark this page for later.|나중에 보려고 이 페이지를 즐겨찾기에 추가할게요.
+bookmark|2|일상/학교|명사|책갈피/갈피|읽던 쪽을 표시하는 작은 종이|I used a train ticket as a bookmark.|기차표를 책갈피로 썼어요.
+floss|2|건강|동사|치실을 사용하다/치실로 이를 닦다/치실을 쓰다|실로 치아 사이를 닦을 때|I usually floss before bed.|저는 보통 자기 전에 치실을 사용해요.
+floss|2|건강/쇼핑|명사|치실|치아 사이를 청소할 때 쓰는 가는 실|Where do you keep the dental floss?|치실을 어디에 두세요?

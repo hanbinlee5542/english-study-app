@@ -57,3 +57,6 @@ law|명사:법학|대학교에서 배우는 전공 분야|My sister studies law 
 rather|부사:차라리|두 가지 중 하나를 더 선호할 때|I'd rather walk than take a taxi.|택시를 타느니 차라리 걷겠어요.|would rather 뒤에는 to 없이 동사원형을 붙여요. 다른 선택지는 than으로 이어요.|I'd rather stay home. 차라리 집에 있을래요.
 ever|부사:한 번이라도|살면서 겪어 본 경험이 있는지 물을 때|Have you ever been to New York?|뉴욕에 한 번이라도 가 본 적 있어요?|지금까지의 경험을 묻는 Have you ever 뒤에는 과거분사가 와요.|Have you ever tried it? 해 본 적 있어요?
 altogether|부사:모두 합쳐|구입한 물건의 총액을 물을 때|How much is that altogether?|그거 모두 합쳐 얼마예요?|금액이나 수량을 합칠 때 한 단어로 써요. ‘다 같이’는 두 단어 all together예요.|ten dollars altogether 모두 합쳐 10달러
+stick|동사:지키다|처음 세운 계획을 계속 따를 때|Let's stick to the plan.|우리 계획대로 하자.|계획이나 약속을 계속 따르겠다는 뜻으로 stick to 뒤에 명사를 이어요.|stick to a schedule 일정을 지키다
+attempt|동사|해낼 수 있을지 모르는 일에 도전할 때|They attempted to climb the mountain in one day.|그들은 하루 만에 그 산을 오르려고 했어요.|시도할 동작 앞에 to를 붙여요. 일상 대화에서는 try to도 많이 써요.|attempt to solve a problem 문제를 풀려고 시도하다
+mad|형용사:화가 난|상대에게 기분이 상한 상태|Are you still mad at me?|나한테 아직도 화났어?|미국식 대화에서 누군가에게 화가 났을 때 be mad at 뒤에 사람을 말해요.|get mad at someone 누구에게 화가 나다

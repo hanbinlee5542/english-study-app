@@ -1,8 +1,8 @@
 import { type Profile, type Session, type Attempt, type Task, type Item,type Question,uid } from './model'
 import { inSense } from './senses'
 import { asWords,check } from './grade'
-import { question,shuffle,testQuestion,useable } from './plan'
-import { dedupedAttempts,independent,summarize } from './progress'
+import { filterItems,plan,question,shuffle,testQuestion,useable } from './plan'
+import { buildProgress,dedupedAttempts,independent,summarize } from './progress'
 
 export function begin(title:string,queue:Question[],mode:Session['mode']='normal',pool:string[]=[],types:Task[]=[],estimate=1):Session{
  const now=Date.now()
@@ -59,16 +59,21 @@ export const recordsFor=(p:Profile,id:string)=>dedupedAttempts(p.attempts).filte
 function repeatQuestion(q:Question,retry:number){
  return {...q,id:uid(),retry,words:shuffle(q.words),choices:shuffle(q.choices)}
 }
-function extend(s:Session,bank:Item[]){
- const ids=new Set(s.pool)
- const available=bank.filter(i=>ids.has(i.id)&&s.types.some(t=>useable(i,t)))
+function extend(s:Session,bank:Item[],p:Profile,now:number){
+ const config=s.criteria
+ let available:Item[]
+ if(config)available=filterItems(bank,config)
+ else{
+   const ids=new Set(s.pool)
+   available=bank.filter(i=>ids.has(i.id)&&s.types.some(t=>useable(i,t))).map(i=>inSense(i,s.poolSenses?.[i.id]))
+ }
  if(!available.length)return []
- const last=s.queue.at(-1)!.item
- return shuffle(available).sort((a,b)=>Number(a.id===last)-Number(b.id===last)).slice(0,10).map(item=>{
-  item=inSense(item,s.poolSenses?.[item.id])
-  const type=shuffle(s.types.filter(t=>useable(item,t)))[0]
-  return question(item,type,bank)
- })
+ const recent=new Set(available.length===1?[]:s.queue.slice(-Math.min(12,available.length-1)).map(q=>q.item))
+ const notRecent=available.filter(i=>!recent.has(i.id))
+ const pool=notRecent.length?notRecent:available
+ const result=plan({pool,types:s.types,size:Math.min(pool.length,10),ratio:config?.review??-1,
+     meta:p.meta,grade:s.estimate,progress:buildProgress(p.attempts),now})
+ return result.rows.map(({item,type})=>question(item,type,bank))
 }
 export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.now()):Profile{
  const s=p.sessions[id]
@@ -92,7 +97,7 @@ export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.n
    }
  }else{
   if(s.mode==='endless'&&queue.length-cursor<=4){
-    const more=extend(s,bank)
+    const more=extend(s,bank,p,now)
     queue.push(...more)
     total+=more.length
   }
@@ -117,6 +122,6 @@ export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.n
   }
  }
  const done=cursor>=queue.length
- return setSession(p,{...s,updated:now,estimate,queue,finalRound,total,
+ return setSession(p,{...s,updated:now,estimate,queue:queue.length===s.queue.length?s.queue:queue,finalRound,total,
    ...(done?{finished:now}:{cursor,draft:'',order:[],hints:[],submitted:null,activeSeconds:0})})
 }

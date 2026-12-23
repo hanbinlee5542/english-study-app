@@ -120,7 +120,7 @@ for(const word of seen.keys()){
 const headwords=primaryGrade.size
 const basic=[...primaryGrade.values()].filter(grade=>grade<=3).length
 const byGrade=Array.from({length:7},(_,n)=>[...primaryGrade.values()].filter(g=>g===n).length)
-const report={schema:1,version:'2026.12.1',source:'Dayling',phonetics:'CMUdict + Dayling',spellings:seen.size,headwords,basic,byGrade,missingPhonetics:missing.length}
+const report={schema:1,version:'2026.12.2',source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',phonetics:'CMUdict + Dayling',spellings:seen.size,headwords,basic,byGrade,missingPhonetics:missing.length}
 console.log('Pre-A1 through B1, grouped:',basic)
 console.log('Distinct spellings:',seen.size,'Consolidated lemmas:',headwords)
 console.log('Grade counts for supplemental vocabulary:',skills.join('/'))

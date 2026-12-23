@@ -1,6 +1,6 @@
 import {createContext, useCallback, useContext, useEffect, useMemo, useLayoutEffect, useRef, useState, type ReactNode} from 'react'
 import {baseItems,withUserItems} from './content/bank'
-import {type Prefs,type Item,type Meta, type Task,type Session,uid} from './domain/model'
+import {type Prefs,type Item,type Meta,type Config,type Session,uid} from './domain/model'
 import {creditTime,StudyClock,type TimeTarget} from './domain/activity'
 import {buildProgress} from './domain/progress'
 import {begin,setSession} from './domain/session'
@@ -65,11 +65,11 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   setOverlay(null)
   go('study',s.id)
  }
- function start(title:string,rows:StudyPlan['rows'],endless?:{pool:Item[],types:Task[]}){
+ function start(title:string,rows:StudyPlan['rows'],endless?:Config){
   try{
    const queue=rows.map(({item,type})=>question(item,type,bank))
-   const s=begin(title,queue,endless?'endless':'normal',endless?.pool.map(i=>i.id),endless?.types)
-   if(endless)s.poolSenses=Object.fromEntries(endless.pool.filter(i=>i.senses&&items.get(i.id)?.ko!==i.ko).map(i=>[i.id,i.ko]))
+   const s=begin(title,queue,endless?'endless':'normal',[],endless?.types,endless?.grade??profile.prefs.assessed??1)
+   if(endless)s.criteria=endless
    launch(s)
   }catch(e){notify((e as Error).message)}
  }

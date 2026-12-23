@@ -29,7 +29,7 @@ export function Learn(){
  const invalidSize=ownSize&&(!Number.isInteger(+sizeValue)||+sizeValue<1||+sizeValue>200)
  const unavailable=c.types.filter(t=>!pool.some(i=>useable(i,t)))
  const play=()=>{
-  if(count&&!invalidSize)start(desc+' 학습',preview.rows,c.size?undefined:{pool,types:c.types})
+  if(count&&!invalidSize)start(desc+' 학습',preview.rows,c.size?undefined:c)
  }
  return <div className="columns">
   <div className="stack loose">

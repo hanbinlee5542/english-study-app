@@ -67,7 +67,7 @@ export type Attempt=z.infer<typeof attemptSchema>
 const sessionSchema=z.object({
  id:key,title:text,updated:time,started:time,finished:time,mode:z.enum(['normal','test','endless']),
  queue:z.array(questionSchema).min(1), cursor:z.int().nonnegative(), total:z.int().nonnegative(),
- draft:text, order:z.array(z.int().nonnegative()), hints:z.array(text), submitted:key.nullable(), pool:idList,poolSenses:z.record(key,text).optional(), types:z.array(task),
+ draft:text, order:z.array(z.int().nonnegative()), hints:z.array(text), submitted:key.nullable(), pool:idList,criteria:configSchema.optional(),poolSenses:z.record(key,text).optional(), types:z.array(task),
  estimate:grade, activeSeconds:z.number().nonnegative(), finalRound:z.boolean()
 }).refine(s=>s.cursor<s.queue.length)
 export type Session=z.infer<typeof sessionSchema>

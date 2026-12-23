@@ -150,3 +150,22 @@ it('C02, F04 keeps aligned English and Korean segments, matching particles and a
    sentences.add(normalized)
  }
 })
+it('C01–02 the coverage report counts trainable public expressions exactly once, separate from alternatives',()=>{
+ const report=JSON.parse(readFileSync('public/data/lessons.json','utf8'))
+ const lexicon=JSON.parse(readFileSync('public/data/lexicon.json','utf8'))
+ expect(report.source).toBe('Dayling')
+ expect(report.release).toBe(lexicon.version)
+ expect(report.usage).toBeTruthy()
+ expect(report.review).toBeTruthy()
+ const pool=baseItems.filter(i=>i.level>1)
+ const drills=pool.filter(i=>i.pattern)
+ expect(report.units.patterns).toBe(new Set(drills.map(i=>i.pattern)).size)
+ expect(report.units.situations).toBe(new Set(drills.map(i=>i.slot)).size)
+ expect(report.unique.phrases).toBe(pool.filter(i=>i.level===2).length)
+ expect(report.unique.sentences).toBe(pool.filter(i=>i.level>2).length)
+ expect(report.patternPractice.sentences).toBe(drills.filter(i=>i.level>2).length)
+ for(const [topic,value] of Object.entries(report.byTopic)){
+  const values=pool.filter(i=>i.topic===topic)
+  expect(value).toMatchObject({byLevel:Array.from({length:7},(_,n)=>values.filter(i=>i.level===n+2).length),byGrade:Array.from({length:7},(_,n)=>values.filter(i=>i.grade===n).length)})
+ }
+})

@@ -51,7 +51,7 @@ export function verify(data:unknown,catalog?:ReadonlyMap<string,Item>):Profile{
  }
  for(const [id,s] of Object.entries(p.sessions)){
    requireValid(id===s.id&&s.total>0,'학습 세트')
-   if(s.mode==='endless')requireValid(s.pool.length&&s.types.length,'무제한 학습')
+   if(s.mode==='endless')requireValid((s.criteria?.size===0||s.pool.length)&&s.types.length,'무제한 학습')
    if(s.mode==='test')requireValid(s.total>=10&&s.total<=30&&s.queue.length<=s.total,'진단')
    else requireValid(s.total===s.queue.filter(q=>q.retry===0).length,'문제 수')
    const pool=new Set(s.pool)

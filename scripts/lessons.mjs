@@ -50,8 +50,19 @@ function fill(template,values){
 }
 const key=s=>s.toLowerCase().replaceAll('’',"'").replace(/[^a-z0-9가-힣é]/g,'')
 const reserve=new Set()
+const curated=[]
+const release='2026.12.2'
+const licenses={source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',release}
 for(const path of ['featured','sentences','long']){
- for(const row of await lines('src/content/'+path+'.txt'))reserve.add(key(row.split('|')[3]))
+ for(const row of await lines('src/content/'+path+'.txt')){
+  const [level,grade,topic,en]=row.split('|')
+  const title=key(en)
+  if(+level>1){
+   assert(!reserve.has(title),'Duplicate phrase or sentence '+en)
+   curated.push({level:+level,grade:+grade,topic})
+  }
+  reserve.add(title)
+ }
 }
 await groups('slots',([topic,kind,groups],[id,grade,en,ko,exception],file)=>{
  assert(!slots.has(id)&&/^[a-z0-9-]+$/.test(id)&&subjects.includes(topic)&&['noun','verb','place','adj','clause'].includes(kind),file+' '+id)
@@ -111,11 +122,29 @@ assert.equal(coverage.size,slots.size,'Unused entries '+[...slots.keys()].filter
 const frames=[...templates.values()]
 const levels=Array(9).fill(0)
 for(const row of rows)levels[frames[row[0]][1]]++
-const metadata={version:1,origin:'Dayling',slots:slots.size,frames:frames.length,levels}
+const metadata={version:1,origin:'Dayling',slots:slots.size,frames:frames.length,levels,...licenses}
+const generated=rows.map(([n,,topic,grade])=>({level:frames[n][1],topic,grade}))
+const overview=[...curated,...generated]
+function totals(data){
+ const counts=Array(7).fill(0),byGrade=Array(7).fill(0)
+ for(const {level,grade} of data){counts[level-2]++;byGrade[grade]++}
+ return {phrases:counts[0],sentences:data.length-counts[0],byLevel:counts,byGrade}
+}
+const summary={
+ schema:1,...licenses,units:{situations:slots.size,patterns:frames.length},
+ labels:{byLevel:['Lv.2','Lv.3','Lv.4','Lv.5','Lv.6','Lv.7','Lv.8'],byGrade:['Pre-A1','A1','A2','B1','B2','C1','C2']},
+ selected:totals(curated),patternPractice:totals(generated),unique:totals(overview),
+ byTopic:Object.fromEntries(subjects.map(topic=>[topic,totals(overview.filter(item=>item.topic===topic))]))
+}
 const buffer=gzipSync(JSON.stringify([metadata,frames,rows]),{level:7})
 await mkdir('public/data',{recursive:true})
+const report='public/data/lessons.json'
+const json=JSON.stringify(summary,null,2)+'\n'
+if((await readFile(report,'utf8').catch(()=>''))!==json)await writeFile(report,json)
 const target='public/data/lessons.bin'
 const previous=await readFile(target).catch(()=>null)
 if(!isDeepStrictEqual(buffer,previous))await writeFile(target,buffer)
 console.log('Validated',slots.size,'situations ×',frames.length,'patterns →',rows.length,'items. Levels 2–8:',levels.slice(2).join('/'),'- omitted',duplicates,'duplicates. Size',Math.round(buffer.byteLength/1024),'KiB.')
+console.log('Phrases:',summary.unique.phrases,'Sentences:',summary.unique.sentences,'including',summary.patternPractice.sentences,'pattern exercises')
+if(process.argv.includes('--coverage'))for(const [topic,{byLevel,byGrade}] of Object.entries(summary.byTopic))console.log(topic,byLevel.join('/'),byGrade.join('/'))
 if(process.argv.includes('--examples'))for(const [k,example] of examples)console.log(k,...example)

@@ -1,5 +1,6 @@
 import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } from './model'
 import { type Progress, type Track } from './progress'
+import {diverseFresh} from './selection'
 import {pickOptions,chooseForTest,spellingCue,sample} from './catalog'
 import {forTopic,inSense} from './senses'
 import { asWords,tidy } from './grade'
@@ -72,36 +73,7 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
   if(!buckets.has(priority))buckets.set(priority,[])
   buckets.get(priority)!.push(i)
  }
- const fresh:Item[]=[]
- const pickedPatterns=new Set<string>(),pickedSlots=new Set<string>()
- for(const key of [...buckets.keys()].sort((a,b)=>a-b)){
-  const deferred:Item[]=[]
-  for(const item of sample(buckets.get(key)!)){
-   if(item.pattern&&pickedPatterns.has(item.pattern)||item.slot&&pickedSlots.has(item.slot)){
-    deferred.push(item)
-    continue
-   }
-   fresh.push(item)
-   if(item.pattern)pickedPatterns.add(item.pattern)
-   if(item.slot)pickedSlots.add(item.slot)
-   if(fresh.length>=target)break
-  }
-  if(fresh.length>=target)break
-  for(const item of deferred){
-   if(item.slot&&pickedSlots.has(item.slot))continue
-   if(item.slot)pickedSlots.add(item.slot)
-   fresh.push(item)
-   if(fresh.length>=target)break
-  }
-  if(fresh.length<target){
-   const ids=new Set(fresh.map(i=>i.id))
-   for(const item of deferred){
-    if(!ids.has(item.id))fresh.push(item)
-    if(fresh.length>=target)break
-   }
-  }
-  if(fresh.length>=target)break
- }
+ const fresh=diverseFresh(buckets,target,source,progress.all)
  other.sort((a,b)=>Number(!!meta[a.id]?.known)-Number(!!meta[b.id]?.known)||progress.history.get(a.id)!.at(-1)!.time-progress.history.get(b.id)!.at(-1)!.time)
  const review=[...due.map(t=>recommended?inSense(source.get(t.item)!,t.attempts.at(-1)?.sense):source.get(t.item)!),...other]
  const overdue=due.filter(t=>t.card.due.getTime()<now-86400000).length

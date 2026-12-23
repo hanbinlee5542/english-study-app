@@ -1,0 +1,84 @@
+@여행|place|route,boarding
+city-trains|1|the train station|기차역
+city-terminal|2|the bus terminal|버스 터미널
+city-ferry|2|the ferry terminal|여객선 터미널
+city-pier|2|the pier|선착장
+city-metro|1|the subway station|지하철역
+city-cable|2|the cable car station|케이블카 승강장
+city-airport|1|the airport|공항
+city-taxi|2|the taxi stand|택시 승강장
+city-shuttle|2|the shuttle stop|셔틀버스 정류장
+city-rental|2|the car rental office|렌터카 사무실
+@여행|place|route,tour,venue
+city-museum|1|the history museum|역사박물관
+city-arts|2|the art gallery|미술관
+city-aquarium|2|the aquarium|수족관
+city-science|2|the science museum|과학관
+city-planet|3|the planetarium|천문관
+city-zoo|1|the zoo|동물원
+city-castle|2|the old castle|옛 성
+city-palace|2|the royal palace|왕궁
+city-tower|2|the observation tower|전망탑
+city-temple|2|the temple|사원
+city-village|2|the folk village|민속촌
+city-birthplace|3|the poet's birthplace|시인의 생가
+city-info|2|the visitor center|관광 안내소
+city-lighthouse|2|the lighthouse|등대
+@여행|place|route,landmark
+city-beach|1|the beach|해변
+city-harbor|2|the harbor|항구
+city-square|2|the main square|중앙 광장
+city-clock|2|the clock tower|시계탑
+city-fountain|2|the fountain|분수대
+city-arch|3|the stone arch|돌 아치
+city-hill|1|the top of the hill|언덕 꼭대기
+city-bridge|2|the footbridge|보행자 전용 다리
+city-riverside|2|the riverside park|강변 공원
+city-statue|2|the bronze statue|청동상
+city-monument|2|the war memorial|전쟁 기념비
+city-gate|1|the main gate|정문
+@일상|place|route,venue
+city-post|1|the post office|우체국
+city-library|1|the public library|공공 도서관
+city-pool|1|the swimming pool|수영장
+city-community|2|the community center|지역 문화 센터
+city-bank|1|the bank|은행
+city-hall|1|city hall|시청
+city-cinema|1|the movie theater|영화관
+city-flowers|2|the flower shop|꽃집
+city-cafe|1|the corner cafe|모퉁이 카페
+city-bakery|1|the bakery|빵집
+city-cleaners|2|the dry cleaner's|세탁소
+city-restaurant|1|the Italian restaurant|이탈리아 식당
+@쇼핑|place|route,venue,shopping-site
+city-bookshop|1|the bookstore|서점
+city-market|1|the supermarket|슈퍼마켓
+city-mall|1|the shopping mall|쇼핑몰
+city-outlet|2|the outlet mall|아웃렛 쇼핑몰
+city-farmers|2|the farmers market|농산물 직거래 장터
+city-grocery|2|the grocery store|식료품점
+city-sports|2|the sporting goods store|스포츠용품점
+city-bikes|1|the bike shop|자전거 가게
+city-dept|2|the department store|백화점
+city-electronics|2|the electronics store|전자제품 매장
+city-furniture|2|the furniture store|가구점
+city-hardware|2|the hardware store|철물점
+city-shoes|1|the shoe store|신발 가게
+city-toys|1|the toy store|장난감 가게
+@취미|place|route,venue,arts-site
+city-opera|2|the opera house|오페라 극장
+city-concert|2|the concert hall|콘서트홀
+city-theater|2|the theater|극장
+city-arena|2|the indoor arena|실내 경기장
+city-stadium|1|the stadium|경기장
+city-rink|2|the ice rink|아이스링크
+city-bowling|2|the bowling alley|볼링장
+city-climb|2|the climbing gym|실내 암벽 등반장
+city-studio|2|the dance studio|무용 연습실
+city-ceramics|2|the pottery studio|도예 공방
+@건강|place|route,venue
+city-clinic|2|the dental clinic|치과
+city-pharmacy|2|the pharmacy|약국
+city-health|2|the health center|보건소
+city-sports-center|2|the fitness center|피트니스 센터
+city-yoga|2|the yoga studio|요가원

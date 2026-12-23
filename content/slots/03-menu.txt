@@ -1,0 +1,71 @@
+@음식|noun|order,drink,cafe
+apple-juice|1|a glass of apple juice|사과 주스 한 잔
+iced-americano|1|an iced Americano|아이스 아메리카노 한 잔
+chai-latte|2|a chai latte|차이 라테 한 잔
+pot-tea|2|a pot of herbal tea|허브차 한 주전자
+sparkling-water|2|a bottle of sparkling water|탄산수 한 병
+coffee-milk|1|a coffee with milk|우유를 넣은 커피 한 잔
+berry-smoothie|2|a mixed berry smoothie|모둠 베리 스무디 한 잔
+matcha-latte|2|an iced matcha latte|아이스 말차 라테 한 잔
+milk-tea|2|a cup of milk tea|밀크티 한 잔
+fruit-punch|2|a glass of fruit punch|과일 펀치 한 잔
+hot-cider|2|a cup of hot apple cider|따뜻한 사과 음료 한 잔
+strawberry-shake|1|a strawberry shake|딸기 셰이크 한 잔
+@음식|noun|order,meal,savory
+cheese-toast|1|a grilled cheese sandwich|구운 치즈 샌드위치 하나
+egg-sandwich|1|an egg sandwich|달걀 샌드위치 하나
+veggie-wrap|2|a veggie wrap|채소 랩 하나
+tuna-sandwich|1|a tuna sandwich|참치 샌드위치 하나
+club-sandwich|2|a club sandwich|클럽 샌드위치 하나
+bagel-spread|2|a bagel with cream cheese|크림치즈를 바른 베이글 하나
+egg-toast|2|a slice of avocado toast|아보카도 토스트 한 조각
+mushroom-omelet|2|a mushroom omelet|버섯 오믈렛 하나
+breakfast-burrito|2|a breakfast burrito|아침용 부리토 하나
+chicken-salad|1|a grilled chicken salad|구운 닭고기 샐러드 하나
+caesar|2|a small Caesar salad|작은 시저 샐러드 하나
+fruit-bowl|1|a bowl of fruit|과일 한 그릇
+burger|1|a cheeseburger|치즈버거 하나
+bean-burger|2|a black bean burger|검은콩 버거 하나
+chicken-burger|1|a crispy chicken sandwich|바삭한 치킨 샌드위치 하나
+pizza-slice|1|a slice of pepperoni pizza|페퍼로니 피자 한 조각
+pizza-veggie|1|a medium veggie pizza|중간 크기 채소 피자 한 판
+pizza-mushroom|1|a large mushroom pizza|큰 버섯 피자 한 판
+hummus|3|a plate of hummus with pita bread|피타 빵을 곁들인 후무스 한 접시
+fish-taco|2|a fish taco|생선 타코 하나
+beef-bowl|2|a beef rice bowl|소고기 덮밥 한 그릇
+tofu-bowl|2|a spicy tofu bowl|매콤한 두부 덮밥 한 그릇
+mac-cheese|2|a bowl of mac and cheese|맥앤치즈 한 그릇
+spaghetti|1|a plate of spaghetti|스파게티 한 접시
+rice-shrimp|2|an order of shrimp fried rice|새우볶음밥 하나
+curry|2|a bowl of chicken curry|치킨 카레 한 그릇
+noodles|2|a bowl of beef noodles|소고기 국수 한 그릇
+ramen|1|a bowl of ramen|라멘 한 그릇
+tomato-soup|1|a cup of tomato soup|토마토 수프 한 컵
+chicken-soup|2|a bowl of chicken noodle soup|닭고기 국수 수프 한 그릇
+lobster-roll|3|a lobster roll|랍스터 롤 하나
+salmon|2|a grilled salmon dinner|구운 연어 정식 하나
+sushi|2|a sushi platter|모둠 초밥 한 접시
+dumplings|2|an order of steamed dumplings|찐만두 한 접시
+@음식|noun|order,side
+side-rice|1|a side of rice|곁들일 밥 한 공기
+fries|1|an order of fries|감자튀김 하나
+rings|2|a basket of onion rings|양파 튀김 한 바구니
+garlic-bread|2|a basket of garlic bread|마늘빵 한 바구니
+side-vegetables|1|a side of steamed vegetables|곁들일 찐 채소 한 접시
+potato-salad|2|a side of potato salad|곁들일 감자 샐러드 하나
+baked-potato|1|a baked potato|구운 감자 하나
+@음식|noun|order,dessert,cafe
+brownie|2|a chocolate brownie|초콜릿 브라우니 하나
+cheesecake|2|a slice of cheesecake|치즈케이크 한 조각
+muffin|2|a blueberry muffin|블루베리 머핀 하나
+croissant|2|a butter croissant|버터 크루아상 하나
+cookie|1|a chocolate chip cookie|초콜릿 칩 쿠키 하나
+roll|2|a cinnamon roll|시나몬 롤 하나
+pie|1|a slice of apple pie|애플파이 한 조각
+tart|2|a fruit tart|과일 타르트 하나
+ice-cream|1|a scoop of vanilla ice cream|바닐라 아이스크림 한 스쿱
+dessert-plate|3|a dessert sampler|모둠 디저트 한 접시
+carrot-cake|2|a piece of carrot cake|당근 케이크 한 조각
+lemon-cake|2|a slice of lemon cake|레몬 케이크 한 조각
+yogurt|2|a yogurt parfait|요거트 파르페 하나
+scone|2|a cranberry scone|크랜베리 스콘 하나

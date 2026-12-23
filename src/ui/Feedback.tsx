@@ -9,7 +9,8 @@ import {notation,tokensOf,wordLinks,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
 import {pictureData} from '../content/scenes'
-import {type Diff,check,strictFor,alignment,solutions,normalize,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
+import {blankPrompt} from '../domain/blank'
+import {type Diff,asWords,check,strictFor,alignment,solutions,normalize,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
 import {adjust} from '../domain/session'
 import { ComparedText, LocalComparison } from './Comparison'
 import { Picture } from './Picture'
@@ -160,12 +161,14 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  const {profile,update}=useApp()
  const correct=a.result==='correct',personal=a.result==='self',revealed=a.result==='revealed'
  const meaning=['meaning','choice','listen'].includes(q.type)
- const letter=q.type==='spelling'||q.type==='blank'
+ const phrase=q.type==='blank'&&!!q.gapLength
+ const letter=q.type==='spelling'||q.type==='blank'&&!phrase
  const strict=strictFor(q.type,profile.prefs.strict)
  const options=solutions(item,q)
  const comparison=personal&&(q.type==='write'||q.type==='speak')?closestExample(a.answer,options,strict):undefined
- const spelling=letter&&!revealed&&options.length>1?closestExample(a.answer,options,strict,true):undefined
+ const spelling=(letter||phrase)&&!revealed&&options.length>1?closestExample(a.answer,options,strict,letter):undefined
  const target=comparison?.example??spelling?.example??options[0]
+ const reference=comparison?.example??(q.type==='blank'&&target!==options[0]?blankPrompt(asWords(item.en),q,target):item.en)
  const diff=correct||revealed||meaning?[]:comparison?.diff??spelling?.diff??alignment(a.answer,target,letter,strict)
  const strictOnly=!correct&&!revealed&&strict&&check(item,q,a.answer)==='correct'
  const mismatch=diff.filter(x=>x.type!=='same')
@@ -180,16 +183,17 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  return <div className="stack feedback" role="region" tabIndex={0} aria-label="채점 결과와 해설">
   <div className={'result-label '+(personal||revealed?'compare':correct?'correct':'incorrect')} role="status">
    {personal||revealed?<Lightbulb/>:correct?<CircleCheck/>:<CircleX/>}
-   {personal?meaning?'뜻을 직접 비교해 보세요':typo?'철자 한 글자가 달라요':'예문과 비교해 보세요':revealed?'정답을 확인했어요':correct?a.hint?'힌트와 함께 맞혔어요!':'정답이에요!':letter?'철자를 다시 살펴보세요':'한 번 더 연습해 봐요'}
+   {personal?meaning?'뜻을 직접 비교해 보세요':typo?'철자 한 글자가 달라요':'예문과 비교해 보세요':revealed?'정답을 확인했어요':correct?a.hint?'힌트와 함께 맞혔어요!':'정답이에요!':phrase?'표현을 다시 살펴보세요':letter?'철자를 다시 살펴보세요':'한 번 더 연습해 봐요'}
   </div>
   {scene&&<Picture name={item.picture}/>}
   {(!correct||scene)&&!revealed&&<div className="answered"><small>내 답</small><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={comparison?.diff} side="from" strict={strict}/></span></div>}
   <div className="solution">
    {scene&&<small>묘사 예시</small>}
    {comparison&&target!==item.en&&<small>내 답과 가장 가까운 등록 예문</small>}
-   <div className="spread"><strong lang="en"><ComparedText text={comparison?target:item.en} diff={comparison?.diff} side="to" strict={strict}/></strong><div className="row"><Listen phrase={comparison?target:item.en}/><Save item={item}/></div></div>
+   <div className="spread"><strong lang="en"><ComparedText text={reference} diff={comparison?.diff} side="to" strict={strict}/></strong><div className="row"><Listen phrase={reference}/><Save item={item}/></div></div>
    <p>{item.ko}</p>
-   {q.type==='blank'&&<p className="accent">빈칸 · {target}</p>}
+   {q.type==='blank'&&<p className="accent">빈칸 · <span lang="en">{target}</span></p>}
+   {q.type==='blank'&&options.length>1&&<p className="sub">다른 정답 · <span lang="en">{options.filter(answer=>answer!==target).join(' / ')}</span></p>}
    {q.type==='spelling'&&target!==item.en&&<p className="sub">{correct?'입력한 표기도 맞아요':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}
    {semantic&&!personal&&<p className="sub">{semantic==='negative'?'부정 표현에 따라 뜻이 달라져요. 긍정과 부정을 확인해 보세요.':'숫자가 달라요. 수량과 시간을 확인해 보세요.'}</p>}
    {comparison&&target!==item.en&&<p className="sub">기본 예문 · <span lang="en">{item.en}</span></p>}

@@ -32,9 +32,11 @@ export function Review(){
    sort==='new'?b.selected.time-a.selected.time:sort==='errors'?b.errors.length-a.errors.length:+a.track.card.due-+b.track.card.due)
  const available=rows.filter(r=>useable(r.item,r.selected.type))
  const clear=()=>{setQuery('');setDate('');setLevel('');setKind('');setSkill('');setStar(false);setSort('due')}
- const review=(entries:typeof rows)=>start(category[tab],entries.slice(0,10).map(({item,selected})=>({
-  item,type:selected.type,gap:selected.type==='blank'?sourceQuestion(profile,selected)?.gap:undefined
- })))
+ const review=(entries:typeof rows)=>start(category[tab],entries.slice(0,10).map(({item,selected})=>{
+  const prior=selected.type==='blank'?sourceQuestion(profile,selected):undefined
+  const keep=prior&&(!prior.personal||prior.personal.en===item.en)
+  return {item,type:selected.type,...(keep?{gap:prior.gap,gapLength:prior.gapLength}:{})}
+ }))
  return <div className="stack loose">
    <section className="review-info">
     {[CalendarCheck2,CircleAlert,RotateCcw].map((Icon,i)=>

@@ -56,6 +56,7 @@ for(const [en,...forms] of parse(featuredForms)){
  setPhraseForms(expression,forms)
 }
 export const baseItems=[...handpicked]
+indexPhrases(baseItems)
 // Optional dictionary features register when the study or library view loads.
 const indexes=new Set<(items:Item[])=>void>()
 export function registerIndex(build:(items:Item[])=>void){
@@ -68,6 +69,7 @@ export function loadLexicon(text:string){
  if(!data.length||data.some(item=>!item.en?.trim()||!item.ko?.trim()||!item.pos||!item.topic||
    !Number.isInteger(item.grade)||item.grade<0||item.grade>6))throw Error('어휘 자료 오류')
  baseItems.splice(handpicked.length)
+ indexPhrases(baseItems)
  for(const entry of data)baseItems.push(entry)
  for(const build of indexes)build(baseItems)
  indexRelations(baseItems,links)

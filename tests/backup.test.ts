@@ -90,3 +90,19 @@ test('D05 enforces size, time, flag and identifier bounds on both backups and in
  valid.meta[item.id].memo='한'.repeat(3000)
  expect(verify(valid)).toEqual(valid)
 })
+
+test('P04, L06 validates phrase lengths, keeps existing single blanks and restores a saved phrase',()=>{
+ const entry={...item,en:'Please turn off the light.',ko:'불을 꺼 주세요.',level:4}
+ const target=question(entry,'blank',baseItems,0,1,2)
+ const started=begin('표현 연습',[target])
+ const p=setSession({...initialProfile(),meta:{[entry.id]:{...custom,custom:entry}}},started)
+ expect(verify(p).sessions[started.id].queue[0]).toMatchObject({gap:1,gapLength:2})
+ for(const patch of [{gapLength:0},{gapLength:1},{gapLength:6},{gap:4},{gap:0,gapLength:5},{type:'write' as const}]){
+  const bad=structuredClone(p)
+  Object.assign(bad.sessions[started.id].queue[0],patch)
+  expect(()=>verify(bad)).toThrow()
+ }
+ const prior=structuredClone(p)
+ delete prior.sessions[started.id].queue[0].gapLength
+ expect(verify(prior).sessions[started.id].queue[0].gapLength).toBeUndefined()
+})

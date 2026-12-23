@@ -4,6 +4,7 @@ import {useApp,useStudyTimer} from '../app'
 import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
 import {summarize,independent} from '../domain/progress'
 import {grades,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
+import {blankPrompt} from '../domain/blank'
 import {asWords} from '../domain/grade'
 import {hintsFor,maskedExample} from '../domain/hints'
 import {inSense} from '../domain/senses'
@@ -142,11 +143,11 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     <div className="badges"><span className="tag">{assessment?'어휘 진단':q.retry===1?'다시 연습':q.retry===2?'마무리 복습':'Lv. '+item.level}</span>
     <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}</div>
     {reviewing?<Feedback q={q} item={item} a={a!}/>:<>
-     <h1>{taskPrompt[q.type]}</h1>
+     <h1>{q.type==='blank'&&q.gapLength?'빈칸에 들어갈 표현을 쓰세요':taskPrompt[q.type]}</h1>
      {listening?<div className="audio-prompt center-row"><button className="speak" aria-label={playing?'재생 중지':'다시 듣기'} onClick={()=>playing?silence():play()}>{playing?<Pause/>:<Volume2 size={32}/>}</button><button className="icon slow" onClick={()=>play(.65)} aria-label="느리게 듣기"><Turtle/></button></div>:
       q.type==='describe'?<Picture name={item.picture}/>:<div className="prompt">
        {visible?<div className="center-row"><span lang="en">{item.en}</span>{!assessment&&<Listen phrase={item.en}/>}</div>:q.type==='blank'?<>
-       <div lang="en">{words.map((w,i)=>q.gap===i?'______':w).join(' ')}</div><p>{item.ko}</p></>:<p>{item.ko}</p>}
+       <div lang="en">{blankPrompt(words,q,'______')}</div><p>{item.ko}</p></>:<p>{item.ko}</p>}
       </div>}
      {item.level<=2&&(item.senses||item.context||q.cue)&&q.type!=='dictate'&&<div className="context-clue">
        <small>{[item.pos,item.context||item.topic,q.cue].filter(Boolean).join(' · ')}</small>

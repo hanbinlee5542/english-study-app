@@ -3,7 +3,8 @@ import { type Progress, type Track } from './progress'
 import {diverseFresh} from './selection'
 import {pickOptions,chooseForTest,spellingCue,sample} from './catalog'
 import {forTopic,inSense,matchingSenses,nextSense,type SenseScope} from './senses'
-import { asWords,tidy } from './normalize'
+import {chooseBlank} from './blank'
+import { asWords } from './normalize'
 
 export function shuffle<T>(input:T[]){
  const out=input.slice()
@@ -34,18 +35,17 @@ export function filterItems(items:Item[],config:Config){
  }
  return pool
 }
-export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:number):Question{
+export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:number,gapLength?:number):Question{
  const parts=asWords(item.en)
  const words=type==='order'?shuffle(parts.map((_,i)=>i)):[]
  if(words.length>1&&words.every((v,i)=>v===i))words.push(words.shift()!)
- const gaps=parts.map((_,i)=>i).filter(i=>tidy(parts[i]).length>2)
- const gap=previousGap!==undefined&&previousGap>=0&&previousGap<parts.length?previousGap:gaps.length?gaps[Math.floor(Math.random()*gaps.length)]:0
+ const blank=type==='blank'?chooseBlank(item,parts,previousGap===undefined?undefined:{gap:previousGap,...(gapLength?{gapLength}:{})}):{gap:0}
  const choices=['choice','listen'].includes(type)?pickOptions(item,bank):[]
  if(['choice','listen'].includes(type)&&choices.length!==4)throw new Error('보기 네 개를 만들 수 없어요. 다른 유형을 골라 주세요.')
  const personal=item.id.startsWith('user-')?{en:item.en,ko:item.ko}:undefined
- return {id:uid(),item:item.id,...(personal?{personal}:{}),...(type==='spelling'?{cue:spellingCue(item,bank)}:{}),...(item.senses?{sense:item.ko}:{}),type,retry,choices,words,gap}
+ return {id:uid(),item:item.id,...(personal?{personal}:{}),...(type==='spelling'?{cue:spellingCue(item,bank)}:{}),...(item.senses?{sense:item.ko}:{}),type,retry,choices,words,...blank}
 }
-export type StudyPlan={rows:{item:Item,type:Task,gap?:number}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}
+export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}
 type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean,scope?:SenseScope}
 
 export function plan({pool,types,size,ratio,progress,meta,grade,recommended=false,now=Date.now(),scope}:Options):StudyPlan{

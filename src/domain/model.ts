@@ -61,9 +61,10 @@ export type Meta=z.infer<typeof metaSchema>
 export function emptyMeta():Meta{
  return {updated:0,saved:false,favorite:false,known:false,folder:'기본',tags:[],memo:'',manual:null}
 }
+export const blankLimit=5
 const questionSchema=z.object({
  personal:z.optional(z.object({en:filled,ko:filled})),
- id:key,item:key,sense:optionalText,cue:optionalText,type:task,retry:intBetween(0,2),choices:textList,words:z.array(index),gap:index,backup:z.optional(task)
+ id:key,item:key,sense:optionalText,cue:optionalText,type:task,retry:intBetween(0,2),choices:textList,words:z.array(index),gap:index,gapLength:z.optional(intBetween(2,blankLimit)),backup:z.optional(task)
 })
 export type Question=z.infer<typeof questionSchema>
 const attemptSchema=z.object({

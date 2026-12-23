@@ -19,7 +19,8 @@ import {searchLibrary} from '../src/domain/library'
 import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
 import {artwork} from '../src/ui/Picture'
-import {check,imageConcepts,normalize,closestExample} from '../src/domain/grade'
+import {blankPrompt,fitsBlank} from '../src/domain/blank'
+import {asWords,solutions,check,imageConcepts,normalize,closestExample} from '../src/domain/grade'
 import {exampleRuns,hintsFor,maskedExample} from '../src/domain/hints'
 
 loadLexicon(readFileSync('public/data/words.tsv','utf8'))
@@ -936,4 +937,62 @@ it('C04, C06 inflected adjectives, adverbs and quantifiers lead back to their ow
  expect(formCandidates('better').map(i=>i.en)).toEqual(expect.arrayContaining(['well','good']))
  expect(extractForms(['noisier','noisiest','thinner','simplest','fewer','chopping','transmitted','repelling','incurred'].map(s=>[s])).map(([w])=>w)).toEqual(['noisy','thin','simple','few','chop','transmit','repel','incur'])
  for(const typo of ['noisyer','thiner','paleer','choped','transmited','repeled','incured'])expect(findWord(typo),typo).toBeUndefined()
+})
+
+it('P04 covers complete expressions across the corpus without hiding every word or crossing punctuation',()=>{
+ let phrases=0
+ const forms=new Set<string>()
+ const errors:string[]=[]
+ for(const item of baseItems){
+  if(item.level<2)continue
+  const words=asWords(item.en)
+  if(words.length<2)continue
+  const q=question(item,'blank',baseItems)
+  const target=solutions(item,q)[0]
+  const prompt=blankPrompt(words,q)
+  if(!fitsBlank(words,q)||!target||prompt.replace('_____',target)!==item.en)errors.push(item.en)
+  if(!q.gapLength)continue
+  if(/[.,;:?!] /.test(target)||check(item,q,target)!=='correct'||check(item,q,target,true)!=='correct')errors.push(item.en)
+  if(asWords(target).length!==q.gapLength||!/[a-z]/i.test(prompt))errors.push(item.en)
+  forms.add(target.toLowerCase())
+  phrases++
+ }
+ expect(errors.slice(0,12)).toEqual([])
+ expect(phrases).toBeGreaterThan(5500)
+ expect(forms.size).toBeGreaterThan(110)
+ for(const form of ['took out','sign up for','turn off'])expect(forms.has(form),form).toBe(true)
+ if(process.env.AUDIT_BLANKS){
+  mkdirSync('.local',{recursive:true})
+  writeFileSync('.local/phrase-blanks.json',JSON.stringify({phrases,forms:[...forms].sort()}))
+ }
+})
+
+it('P04 chooses contiguous spans, respects inflections and preserves old single-word gaps',()=>{
+ const original=baseItems.find(i=>i.id==='drill:chores-past:trash')!
+ const q=question(original,'blank',baseItems)
+ expect(q).toMatchObject({gap:1,gapLength:2})
+ expect(solutions(original,q)).toEqual(['took out'])
+ expect(blankPrompt(asWords(original.en),q)).toBe('I _____ the trash this morning.')
+ expect(check(original,q,'take out')).toBe('wrong')
+ expect(check(original,q,'took')).toBe('wrong')
+ expect(hintsFor(original,q).words).toEqual(['took'])
+ const legacy=question(original,'blank',baseItems,0,1)
+ expect(legacy.gapLength).toBeUndefined()
+ expect(blankPrompt(asWords(original.en),legacy)).toBe('I _____ out the trash this morning.')
+ const variant={...original,en:'Please turn off the light.',alt:['Please switch off the light.','Please extinguish the light.','Please turn off the fan.','Could you turn off the light?']}
+ const group=question(variant,'blank',baseItems)
+ expect(solutions(variant,group)).toEqual(['turn off','switch off','extinguish'])
+ expect(check(variant,group,'switch off')).toBe('correct')
+ expect(check(variant,group,'off')).toBe('wrong')
+ expect(check(variant,group,'switch off the light')).toBe('wrong')
+ const separated={...original,en:'Please turn the light off.'}
+ expect(question(separated,'blank',baseItems).gapLength).toBeUndefined()
+ const boundary={...original,en:'Please turn, off the main street.'}
+ expect(question(boundary,'blank',baseItems).gapLength).toBeUndefined()
+ const phrase={...original,level:2,en:'look forward to'}
+ expect(question(phrase,'blank',baseItems).gapLength).toBeUndefined()
+ const final={...original,en:'When did you check in?'}
+ const last=question(final,'blank',baseItems)
+ expect(blankPrompt(asWords(final.en),last)).toBe('When did you _____?')
+ expect(solutions(final,last)).toEqual(['check in'])
 })

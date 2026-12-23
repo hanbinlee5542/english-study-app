@@ -3,26 +3,14 @@ import {standardSpelling} from '../content/spelling'
 import {standardizedNumbers,numericUnits,quantitiesDiffer} from './quantities'
 import type { Item, Question, Task, Attempt } from './model'
 
-import { asWords, normalize, tidy } from './normalize'
+import {blankAnswers} from './blank'
+import { asWords, normalize } from './normalize'
 export { asWords, normalize, tidy, contractions } from './normalize'
 
 export function solutions(item:Item,q:Question){
  const isMeaning=['meaning','listen','choice'].includes(q.type)
  if(isMeaning)return [item.ko,...(item.meanings??[])]
- if(q.type==='blank'){
-  const words=asWords(item.en)
-  const before=words.slice(0,q.gap),after=words.slice(q.gap+1)
-  const valid=[tidy(words[q.gap])]
-  for(const alt of item.alt??[]){
-   const altWords=asWords(alt)
-   const end=altWords.length-after.length
-   if(end<=before.length)continue
-   if([...before,...after].every((word,i)=>word===(i<before.length?altWords[i]:altWords[end+i-before.length]))){
-    valid.push(tidy(altWords.slice(before.length,end).join(' ')))
-   }
-  }
-  return [...new Set(valid)]
- }
+ if(q.type==='blank')return blankAnswers(item,q)
  if(q.type==='describe')return [...new Set([item.en,...(item.alt??[]),...(pictureData(item.picture)?.examples??[])])]
  return [item.en,...(item.alt??[])]
 }

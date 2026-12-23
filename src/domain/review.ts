@@ -2,6 +2,7 @@ import {dateKey,type Profile,type Attempt,type Item,type Question} from './model
 import {type Track} from './progress'
 import {inSense} from './senses'
 import {askedItem} from './session'
+import {blankPrompt,fitsBlank} from './blank'
 import {asWords,solutions} from './grade'
 
 const questions=new WeakMap<Question[],Map<string,Question>>()
@@ -19,9 +20,9 @@ export function correction(p:Profile,item:Item,a:Attempt){
   const q=sourceQuestion(p,a)
   const original=q?askedItem(item,q):inSense(item,a.sense)
   const words=asWords(original.en)
-  const isBlank=q?.type==='blank'&&q.gap<words.length
+  const isBlank=q?.type==='blank'&&fitsBlank(words,q)
   const answer=q&&(q.type!=='blank'||isBlank)?solutions(original,q)[0]:undefined
-  const sentence=isBlank?words.map((word,i)=>i===q.gap?'_____':word).join(' '):original.en
+  const sentence=isBlank?blankPrompt(words,q):original.en
   return {original,answer,sentence}
 }
 export type ReviewFilter={query:string,date:string,kind:string,level:string,skill:string,star:boolean}

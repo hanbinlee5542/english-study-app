@@ -1,4 +1,5 @@
 import {profileSchema,type Profile,type Question,type Meta,type Item} from './model'
+import {fitsBlank} from './blank'
 import {asWords,normalize} from './normalize'
 
 function requireValid(valid:unknown,field:string):asserts valid{
@@ -23,12 +24,13 @@ function validateQuestion(q:Question,entry?:Item){
   requireValid(q.item.startsWith('user-')&&q.personal.en.trim()&&q.personal.ko.trim(),'개인 문제')
   if(pick)requireValid(q.choices.includes(q.personal.ko),'개인 보기')
  }
+ if(q.gapLength!==undefined)requireValid(q.type==='blank','빈칸 유형')
  const en=q.personal?.en??entry?.en
  if(en){
   const length=asWords(en).length
   if(words)requireValid(q.words.length===length,'문장 길이')
-  if(q.type==='blank')requireValid(q.gap<length,'빈칸')
- }else if(q.type==='blank')requireValid(q.gap<3000,'빈칸')
+  if(q.type==='blank')requireValid(fitsBlank(asWords(en),q),'빈칸')
+ }else if(q.type==='blank')requireValid(q.gap+(q.gapLength??1)<=3000,'빈칸')
 }
 
 // Public content may be updated or unavailable offline. Preserve its identifiers and

@@ -13,10 +13,10 @@ const getItem=(type:Task)=>type==='describe'?coffee:['spelling','meaning','choic
 const wrong='I do not like coffee.'
 const voice='I like coffee.'
 
-async function seed(page:Page,type:Task,item=getItem(type),lead?:Task){
+async function seed(page:Page,type:Task,item=getItem(type),lead?:Task,gapLength?:number){
  const bank=[item,...['사과','문','고양이','소년'].map((ko,i)=>({...item,ko,id:'d'+i,en:'word'+i}))]
  const q=question(item,type,bank)
- if(type==='blank')q.gap=1
+ if(type==='blank'){q.gap=1;if(gapLength)q.gapLength=gapLength}
  const s=begin('11종 채점',lead?[question(item,lead,bank),q]:[q])
  const profile=setSession(initialProfile(),s)
  await page.addInitScript(()=>{
@@ -238,6 +238,38 @@ test('A03 — review listening only, graduate after two independent sets and reo
  await button(page,'졸업 기록').click()
  await expect(page.locator('.entry-main')).toHaveCount(0)
 })
+test('P04, F03, R06 — a phrase stays hidden through a hint, resume and a repeat from the wrong-note list',async({page})=>{
+ await page.setViewportSize({width:320,height:710})
+ const sentence:Item={id:'drill:chores-past:trash',en:'I took out the trash this morning.',ko:'오늘 아침에 쓰레기를 버렸어요.',level:4,grade:1,topic:'일상'}
+ await seed(page,'blank',sentence,undefined,2)
+ const prompt=page.locator('.prompt [lang="en"]')
+ await expect(prompt).toHaveText('I ______ the trash this morning.')
+ await expect(page.locator('.exercise')).not.toContainText('took out')
+ await button(page,'힌트 보기').click()
+ await button(page,'단어 공개').click()
+ await expect(page.locator('.hint-box')).toContainText('took…')
+ await expect(button(page,'단어 공개')).toBeDisabled()
+ await page.getByLabel('내 답').fill('took')
+ await page.reload()
+ await expect(prompt).toHaveText('I ______ the trash this morning.')
+ await expect(page.getByLabel('내 답')).toHaveValue('took')
+ await expect(page.locator('.hint-box')).toContainText('사용함')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ await expect(page.locator('.diff')).toContainText('누락 out')
+ await expect(page.locator('.solution')).toContainText('빈칸 · took out')
+ await page.goto('/#review/wrong')
+ await page.getByText('내 오답 보기').click()
+ await expect(page.locator('.error-record')).toContainText('I _____ the trash this morning.')
+ await expect(page.locator('.error-record')).toContainText('정답 · took out')
+ await button(page,'이 문제 복습').click()
+ await expect(prompt).toHaveText('I ______ the trash this morning.')
+ await page.getByLabel('내 답').fill('took out')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320)
+})
+
 test('R06 — the wrong-note entry keeps its original cloze prompt and solution',async({page})=>{
  await page.setViewportSize({width:320,height:710})
  await seed(page,'blank')

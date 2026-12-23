@@ -838,6 +838,18 @@ it('P02, C06 accepts only reviewed spelling variants and respects the selected m
    expect(searchLibrary(publicWords,{},form)[0]?.id,form).toBe(entry.id)
   }
  }
+ expect(formCandidates('travelled').some(i=>i.en==='travel'&&i.pos==='동사')).toBe(true)
+ expect(formCandidates('cancelled').some(i=>i.en==='cancel')).toBe(true)
+ expect(formCandidates('practised').map(i=>i.ko)).toEqual(['연습하다'])
+ expect(findWord('colours')?.en).toBe('color')
+ expect(findWord('organising')?.en).toBe('organize')
+ expect(findWord('analysed')?.en).toBe('analyze')
+ expect(findWord('mouse pads')?.en).toBe('mousepad')
+ const practice=findWord('practice')!
+ expect(inSense(practice,'연습').alt).toBeUndefined()
+ expect(check(inSense(practice,'연습'),question(practice,'spelling',baseItems),'practise')).toBe('wrong')
+ expect(baseItems.flatMap(i=>i.alt??[]).some(alt=>!alt.trim())).toBe(false)
+ expect(check(inSense(practice,'연습하다'),question(practice,'spelling',baseItems),'practise')).toBe('correct')
  const resume=findWord('resume')!
  const verb=inSense(resume,'재개하다')
  expect(verb.alt).toBeUndefined()

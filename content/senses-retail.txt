@@ -1,0 +1,23 @@
+# 매장과 결제, 물건의 모양
+kiosk|2|쇼핑/여행|명사|매점/가판대/작은 매점|길가에서 간식을 파는 작은 가게|We bought drinks at a kiosk near the beach.|해변 근처 매점에서 음료를 샀어요.
+kiosk|2|쇼핑/여행/기술|명사|무인 단말기/무인 주문기/키오스크/무인 발급기|직원 없이 화면을 눌러 표를 살 때|You can print your ticket at the self-service kiosk.|무인 단말기에서 표를 출력할 수 있어요.
+stall|2|쇼핑/음식|명사|노점/가판대/판매대|시장에서 과일을 파는 곳|My parents run a fruit stall at the market.|부모님은 시장에서 과일 노점을 운영하세요.
+stall|3|일상|명사|칸/마구간의 칸|말 한 마리를 두는 공간|The horse was resting in its stall.|말은 마구간 안 자기 칸에서 쉬고 있었어요.
+stall|4|여행/기술|동사|시동이 꺼지다/멈추다|차가 갑자기 움직이지 않을 때|My car stalled at the light.|신호등 앞에서 차 시동이 꺼졌어요.
+stall|4|직장/사회|동사|지연시키다/시간을 끌다/미루다|결정을 늦추려 할 때|They're trying to stall the vote.|그들은 투표를 지연시키려 하고 있어요.
+fitting|2|쇼핑|명사|가봉/옷 맞추기/가봉하기|수선 전 몸에 맞는지 볼 때|My first dress fitting is on Friday.|제 첫 드레스 가봉은 금요일이에요.
+fitting|4|일상|형용사|알맞은/어울리는/적절한|상황과 잘 맞는 마무리|It was a fitting end to a great day.|멋진 하루에 잘 어울리는 마무리였어요.
+circular|2|쇼핑|명사|광고 전단/광고 전단지/홍보 전단|매주 할인 상품을 모아 돌리는 종이|This week's circular lists all the sale prices.|이번 주 광고 전단에는 할인 가격이 전부 나와요.
+circular|3|일상/학교|형용사|원형의/둥근/동그란|탁자의 모양을 설명할 때|The children sat around a circular table.|아이들은 둥근 탁자에 둘러앉았어요.
+giveaway|2|쇼핑|명사|경품/무료 증정품/사은품|물건을 사고 덤으로 받는 선물|This mug was a giveaway at the store.|이 머그잔은 매장에서 받은 사은품이에요.
+giveaway|3|쇼핑/사회|명사|무료 배포 행사/나눔 행사/경품 행사|물건을 사람들에게 나눠 주는 자리|We're holding a book giveaway on Saturday.|토요일에 책 나눔 행사를 열어요.
+bundle|2|쇼핑|명사|묶음 상품/세트 상품/패키지 상품|여러 제품을 한꺼번에 구입할 때|It's cheaper to buy the games as a bundle.|게임을 묶음 상품으로 사면 더 저렴해요.
+bundle|3|일상|명사|묶음/꾸러미/다발|여러 물건을 끈으로 한데 모은 것|He carried a bundle of sticks.|그는 나뭇가지 한 다발을 들고 갔어요.
+reward|2|쇼핑/일상|명사|보상/사례금/혜택/대가|수고나 노력의 결과로 받는 것|She got a reward for finding the lost dog.|그녀는 잃어버린 개를 찾아 줘서 사례금을 받았어요.
+reward|3|학교/직장|동사|보상하다/상을 주다/보답하다|노력에 대한 대가를 줄 때|Our coach rewards hard work.|코치님은 열심히 노력하면 상을 주세요.
+carton|2|쇼핑/일상|명사|종이 상자/판지 상자/상자|달걀을 담을 때|We need a carton of eggs.|달걀이 한 판 필요해요.
+carton|2|쇼핑/음식|명사|팩/갑/종이팩|액체 음료를 담을 때|I drank a small carton of milk.|작은 우유 한 팩을 마셨어요.
+crack|2|쇼핑/일상|명사|금/균열/갈라진 틈|제품 표면이 갈라진 부분|There's a crack in the screen.|화면에 금이 가 있어요.
+crack|3|음식/일상|동사|깨다/금이 가다/갈라지다|달걀 껍질을 열 때|Crack two eggs into the bowl.|그릇에 달걀 두 개를 깨 넣으세요.
+swipe|2|쇼핑|동사|카드를 긁다/카드를 통과시키다|결제 단말기에서|Swipe your card here.|여기에서 카드를 긁어 주세요.
+swipe|2|기술|동사|화면을 넘기다/휙 넘기다/스와이프하다/쓸어 넘기다|휴대폰으로 사진을 볼 때|Swipe left to see the next photo.|왼쪽으로 쓸어 넘기면 다음 사진을 볼 수 있어요.

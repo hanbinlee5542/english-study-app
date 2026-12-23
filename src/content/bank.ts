@@ -31,7 +31,7 @@ function withSpellings(entry:Item){
 
 const handpicked:Item[]=[
  ...parse(words).map(([level,grade,topic,en,ko,meanings,example,exampleKo,tip,ipa,pos,related,alt,context])=>({
-  id:itemId(en),en,ko,level:+level,grade:+grade,topic,meanings:meanings?.split(',').filter(Boolean),example,exampleKo,tip,ipa,pos,related,context,alt:alt?.split(',')
+  id:itemId(en),en,ko,level:+level,grade:+grade,topic,meanings:meanings?.split(',').filter(Boolean),example,exampleKo,tip,ipa,pos,related,context,alt:alt?alt.split(',').filter(Boolean):undefined
  })),
  ...parse(phrases).map(([level,grade,topic,en,ko,tip,alt,picture,keywords,grammar])=>({
   id:itemId(en),en,ko,level:+level,grade:+grade,topic,tip,grammar,alt:alt?.split(',').filter(Boolean),picture,keywords:keywords?.split(',')

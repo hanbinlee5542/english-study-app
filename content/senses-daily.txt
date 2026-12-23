@@ -103,3 +103,16 @@ advance|3|일상/취미|동사|나아가다/진출하다/전진하다|경기에�
 slip|2|일상|명사|쪽지/작은 종잇조각/종이쪽지|번호를 적어 줄 때|He wrote his number on a slip of paper.|그는 작은 쪽지에 자기 번호를 적었어요.
 slip|2|일상/건강|동사|미끄러지다/미끄러져 넘어지다|얼음 위에서 균형을 잃을 때|Be careful not to slip on the ice.|얼음 위에서 미끄러지지 않도록 조심하세요.
 slip|3|일상|동사|슬쩍 넣다/살짝 넣다|물건을 조용히 주머니에 넣을 때|She slipped a note into my bag.|그녀는 내 가방에 쪽지를 슬쩍 넣었어요.
+mild|2|자연|형용사|온화한/포근한/따뜻한|겨울 날씨가 많이 춥지 않을 때|We had a mild winter this year.|올해 겨울은 포근했어요.
+mild|2|음식|형용사|순한/맵지 않은/자극적이지 않은|소스 맛을 설명할 때|Would you like mild or spicy sauce?|순한 소스와 매운 소스 중 어떤 걸 드릴까요?
+mild|3|건강|형용사|가벼운/경미한/약한|증상의 정도를 말할 때|I have a mild headache.|두통이 조금 있어요.
+stuffy|2|건강|형용사|코가 막힌/막힌|감기에 걸려 숨쉬기 불편할 때|It's hard to sleep with a stuffy nose.|코가 막히면 자기 힘들어요.
+stuffy|3|일상|형용사|답답한/텁텁한/공기가 탁한|환기가 잘되지 않는 방|The room feels stuffy. Can I open a window?|방이 답답하네요. 창문 열어도 돼요?
+youth|2|사회|명사|청소년/젊은이/청년/청년층|지역 내 젊은 세대를 가리킬 때|The city offers free classes for local youth.|시에서 지역 청소년을 대상으로 무료 수업을 열어요.
+youth|3|일상|명사|젊은 시절/젊음/어린 시절/청춘|지나간 한 시기를 돌아볼 때|My grandmother spent her youth on an island.|할머니는 젊은 시절을 섬에서 보내셨어요.
+column|2|사회|명사|칼럼/기고문|신문에 정기적으로 실리는 글|She writes a weekly column about books.|그녀는 매주 책에 관한 칼럼을 써요.
+column|3|기술/학교/직장|명사|열/세로줄/세로 칸|표에서 위아래로 이어진 칸|Enter the dates in the first column.|첫 번째 열에 날짜를 입력하세요.
+column|4|여행|명사|기둥/원기둥|건물의 지붕을 받치는 구조물|Four stone columns support the roof.|돌기둥 네 개가 지붕을 받쳐요.
+panel|2|사회/직장|명사|토론자단/토론자들/패널/토론단|청중의 질문에 답하는 전문가들|The panel took questions from the audience.|토론자들이 청중의 질문을 받았어요.
+panel|3|학교/직장|명사|심사단/심사 위원단/심사위원단/심사 위원회|수상자를 고르는 사람들|A panel of judges chose the winner.|심사위원단이 우승자를 선정했어요.
+panel|3|기술|명사|조작판/패널/제어판|버튼과 스위치가 모여 있는 부분|The buttons are on the front panel.|버튼은 앞쪽 조작판에 있어요.

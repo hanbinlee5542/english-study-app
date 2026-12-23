@@ -79,6 +79,7 @@ function indexForms(bank:Item[]){
     const key=spellingKey(variant)
     registerForm(spellings,key,selected)
     if(key.includes(' '))startsPair.add(key.split(' ')[0])
+    if(verb)for(const form of regularVerb(key))registerForm(spellings,form,selected)
     if(noun&&term!=='wi-fi'&&term!=='well-being'&&candidates.includes(plural(term)))registerForm(spellings,plural(key),selected)
    }
   }

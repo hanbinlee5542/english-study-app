@@ -843,3 +843,38 @@ advance|나아가다|winners @;@ to the final
 slip|쪽지|a @ of paper
 slip|미끄러지다|@ on the ice/floor/steps
 slip|슬쩍 넣다|@ a note into
+mild|온화한|@ day/winter/weather/afternoon;be/been/stays/is/was/turns/feel/feels @ today/outside/tomorrow
+mild|순한|@ sauce/curry/flavor;@ or spicy
+mild|가벼운|@ headache/pain/symptoms
+stuffy|코가 막힌|@ nose;nose feels/is @
+stuffy|답답한|room feels/is/was @;@ room/air
+youth|청소년|local @;@ employment/sports
+youth|젊은 시절|my/his/her/their @
+column|칼럼|weekly/monthly/newspaper @;a @ about
+column|열|first/second/third @;@ of the spreadsheet
+column|기둥|stone/marble @
+panel|토론자단|@ took questions;@ discussion
+panel|심사단|@ of judges
+panel|조작판|front/control @
+kiosk|매점|drinks at a @;snack/newspaper @
+kiosk|무인 단말기|self-service @;touchscreen @
+stall|노점|fruit/market/food @
+stall|칸|horse * * in its @
+stall|시동이 꺼지다|car/engine @
+stall|지연시키다|@ the vote/decision/project
+fitting|가봉|dress/suit @
+fitting|알맞은|@ end/choice
+circular|광고 전단|@ lists;this week's @
+circular|원형의|@ table/shape/window
+giveaway|경품|mug was a @
+giveaway|무료 배포 행사|holding a book @
+bundle|묶음 상품|games as a @
+bundle|묶음|@ of sticks/letters/clothes
+reward|보상|a/the @ for
+reward|보상하다|@ hard work;@ employees
+carton|종이 상자|@ of eggs
+carton|팩|@ of milk/juice;milk/juice @
+crack|금|a @ in the screen/wall/glass
+crack|깨다|@ two eggs;@ an egg
+swipe|카드를 긁다|@ your/the/my card
+swipe|화면을 넘기다|@ left/right/up/down

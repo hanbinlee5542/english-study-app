@@ -29,3 +29,27 @@ whale-watching|whale watching
 nonstop|non-stop
 jewelry|jewellery
 adviser|advisor
+mousepad|mouse pad
+watercolor|watercolour
+color|colour
+favorite|favourite
+neighbor|neighbour
+flavor|flavour
+behavior|behaviour
+labor|labour
+humor|humour
+rumor|rumour
+honor|honour
+center|centre
+kilometer|kilometre
+meter:미터|metre
+defense|defence
+license:면허|licence
+tire:타이어|tyre
+organize|organise
+recognize|recognise
+apologize|apologise
+analyze|analyse
+practice:연습하다|practise
+traveler|traveller
+airplane|aeroplane

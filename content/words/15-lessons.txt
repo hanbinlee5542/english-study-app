@@ -100,7 +100,11 @@ mild 온화한/따뜻한/순한;breezy 산들바람이 부는;frosty 서리가 �
 @3 자연 형용사
 muggy 후텁지근한/무더운;sweltering 푹푹 찌는/몹시 더운;hazy 안개가 낀/흐릿한/뿌연;unsettled 변덕스러운/불안정한
 @2 건강 명사
-workout 운동/운동 시간;jaw 턱/아래턱;blade 날/칼날;cage 우리/새장;cramp 경련/쥐;heartburn 속쓰림/가슴 쓰림;dizziness 어지러움/어지럼증;blister 물집
+workout 운동/운동 시간;jaw 턱/아래턱;cramp 경련/쥐;heartburn 속쓰림/가슴 쓰림;dizziness 어지러움/어지럼증;blister 물집
+@2 일상 명사
+blade 날/칼날
+@2 자연 명사
+cage 우리/새장
 @2 건강 형용사
 slight 약간의/가벼운;hoarse 목이 쉰/쉰 소리의;stuffy 코가 막힌/답답한;runny 콧물이 나는/흐르는
 @2 사회 명사

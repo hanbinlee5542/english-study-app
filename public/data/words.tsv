@@ -4377,9 +4377,9 @@
 2	여행	형용사	Italian	이탈리아의/이탈리아식의	ˌɪˈtæljən		We found a small Italian restaurant.	이탈리아 음식점을 하나 찾았는데 아담했어요.	나라 이름에서 나온 형용사는 첫 글자를 대문자로 써요.
 2	여행	형용사	double	두 사람용의/2인용의/더블의	ˈdʌbəl	[["2","여행","형용사","두 사람용의/2인용의/더블의","호텔에서 침대 크기를 설명할 때","We need a room with a double bed.","더블 침대가 있는 방이 필요해요.",""],["2","음식/일상","형용사","두 배의/두 배인","평소와 비교한 양","Use double the usual amount of water.","물을 평소의 두 배로 쓰세요.",""],["3","일상","형용사","이중의/두 겹의","겹친 층을 설명할 때","The box has a double layer of paper.","상자에는 종이가 두 겹으로 덧대어져 있어요.",""],["3","직장/사회","동사","두 배가 되다/두 배로 늘다/두 배로 늘리다","수치가 크게 늘어난 경우","The number of orders doubled in May.","5월에는 주문량이 두 배로 늘었어요.",""]]
 3	자연	형용사	marine	바다의/해양의	mɚˈin
-2	감정	형용사	uneasy	불안한/마음이 편치 않은	əˈnizi
-2	감정	형용사	helpless	무력한/어찌할 수 없는	ˈhɛlpləs
-2	감정	형용사	apologetic	미안해하는/사과하는	əˌpɑləˈdʒɛtɪk
+2	감정	형용사	uneasy	불안한/마음이 편치 않은	əˈnizi		I felt uneasy about the sudden change.	갑작스러운 변화에 마음이 편치 않았어요.	무엇 때문에 불안한지 about 뒤에 말해요.
+2	감정	형용사	helpless	무력한/어찌할 수 없는	ˈhɛlpləs		I felt helpless when my friend started to cry.	친구가 울기 시작하자 어떻게 도와야 할지 몰라 무력감을 느꼈어요.	도와주고 싶지만 할 수 있는 게 없는 기분을 표현해요.
+2	감정	형용사	apologetic	미안해하는/사과하는	əˌpɑləˈdʒɛtɪk		She sounded apologetic on the phone.	통화할 때 그녀는 미안해하는 것 같았어요.	목소리에서 느껴지는 감정을 sound 뒤에 형용사로 이어요.
 3	감정	형용사	flustered	당황한/허둥대는	ˈflʌstɚd
 3	감정	형용사	bewildered	어리둥절한/당혹한	bɪˈwɪldɚd
 3	감정	형용사	skeptical	회의적인/의심하는	ˈskɛptəkəl
@@ -4387,30 +4387,30 @@
 3	감정	명사	appreciation	감사/감사하는 마음/이해	əˌpɹiʃiˈeɪʃən
 3	감정	명사	isolation	고립/격리	ˌaɪsəˈleɪʃən
 3	감정	명사	insecurity	불안감/불안정	ˌɪnsɪkˈjʊɹɪti
-2	자연	형용사	mild	온화한/따뜻한/순한	maɪld
-2	자연	형용사	breezy	산들바람이 부는	ˈbɹizi
-2	자연	형용사	frosty	서리가 내린/싸늘한	ˈfɹɔsti
-2	자연	형용사	overcast	흐린/구름이 잔뜩 낀	ˈoʊvɚˌkæst
+2	자연	형용사	mild	온화한/포근한/따뜻한	maɪld	[["2","자연","형용사","온화한/포근한/따뜻한","겨울 날씨가 많이 춥지 않을 때","We had a mild winter this year.","올해 겨울은 포근했어요.",""],["2","음식","형용사","순한/맵지 않은/자극적이지 않은","소스 맛을 설명할 때","Would you like mild or spicy sauce?","순한 소스와 매운 소스 중 어떤 걸 드릴까요?",""],["3","건강","형용사","가벼운/경미한/약한","증상의 정도를 말할 때","I have a mild headache.","두통이 조금 있어요.",""]]
+2	자연	형용사	breezy	산들바람이 부는	ˈbɹizi		It was a lovely, breezy afternoon.	기분 좋게 산들바람이 부는 오후였어요.	기분 좋게 바람이 부는 날에 쓸 수 있어요.
+2	자연	형용사	frosty	서리가 내린/싸늘한	ˈfɹɔsti		The grass was white on that frosty morning.	서리가 내린 그 아침엔 잔디가 하얬어요.	아침 풍경이나 유리창에 서리가 낀 모습을 표현해요.
+2	자연	형용사	overcast	흐린/구름이 잔뜩 낀	ˈoʊvɚˌkæst		The sky is overcast, but it's still warm.	하늘에 구름이 잔뜩 꼈지만 여전히 따뜻해요.	하늘 대부분이 구름에 가려진 상태를 말해요.
 3	자연	형용사	muggy	후텁지근한/무더운	ˈmʌɡi
 3	자연	형용사	sweltering	푹푹 찌는/몹시 더운	ˈswɛltɚɪŋ
 3	자연	형용사	hazy	안개가 낀/흐릿한/뿌연	ˈheɪzi
 3	자연	형용사	unsettled	변덕스러운/불안정한	ənˈsɛtəld
-2	건강	명사	workout	운동/운동 시간	ˈwɝˌkaʊt
-2	건강	명사	jaw	턱/아래턱	dʒɔ
-2	건강	명사	blade	날/칼날	bleɪd
-2	건강	명사	cage	우리/새장	keɪdʒ
-2	건강	명사	cramp	경련/쥐	kɹæmp
-2	건강	명사	heartburn	속쓰림/가슴 쓰림	ˈhɑɹtˌbɝn
-2	건강	명사	dizziness	어지러움/어지럼증	ˈdɪzinəs
-2	건강	명사	blister	물집	ˈblɪstɚ
-2	건강	형용사	slight	약간의/가벼운	slaɪt
-2	건강	형용사	hoarse	목이 쉰/쉰 소리의	hɔɹs
-2	건강	형용사	stuffy	코가 막힌/답답한	ˈstʌfi
-2	건강	형용사	runny	콧물이 나는/흐르는	ˈɹʌni
-2	사회	명사	protection	보호/방호	pɹəˈtɛkʃən
-2	사회	명사	youth	청소년/젊은이/젊음	juθ
-2	사회	명사	column	칼럼/기고문	ˈkɑləm
-2	사회	명사	panel	토론자단/심사단/패널	ˈpænəl
+2	건강	명사	workout	운동/운동 시간	ˈwɝˌkaʊt		I listen to music during my workout.	운동하는 동안 음악을 들어요.	운동 한 차례를 뜻하는 명사예요. 운동하다는 work out으로 띄어 써요.
+2	건강	명사	jaw	턱/아래턱	dʒɔ		My jaw hurts when I chew.	씹을 때 턱이 아파요.	입을 벌리거나 씹을 때 움직이는 턱을 말해요.
+2	건강	명사	cramp	경련/쥐	kɹæmp		I got a cramp in my leg.	다리에 쥐가 났어요.	어디에 쥐가 났는지 in 뒤에 말해요.
+2	건강	명사	heartburn	속쓰림/가슴 쓰림	ˈhɑɹtˌbɝn		I had heartburn last night.	어젯밤에 속이 쓰렸어요.	가슴 안쪽이 타는 듯 쓰린 느낌을 말할 때 써요.
+2	건강	명사	dizziness	어지러움/어지럼증	ˈdɪzinəs		The dizziness lasted a few minutes.	어지러움이 몇 분 동안 계속됐어요.	형용사로 말할 때는 I felt dizzy라고 해요.
+2	건강	명사	blister	물집	ˈblɪstɚ		My new shoes gave me a blister.	새 신발을 신었더니 물집이 생겼어요.	생긴 부위를 말할 때는 a blister on my heel처럼 써요.
+2	일상	명사	blade	날/칼날	bleɪd		This knife has a very sharp blade.	이 칼은 날이 아주 날카로워요.	칼에서 실제로 자르는 부분을 말해요.	a razor blade 면도날
+2	자연	명사	cage	우리/새장	keɪdʒ		The bird flew out of its cage.	새가 새장에서 날아 나왔어요.	동물이 갇혀 있는 철창이나 새장 같은 공간을 뜻해요.
+2	건강	형용사	slight	약간의/가벼운	slaɪt		I have a slight headache.	머리가 조금 아파요.	slight는 정도가 가볍다는 뜻으로 명사 앞에 놓아요.
+2	건강	형용사	hoarse	목이 쉰/쉰 소리의	hɔɹs		My voice was hoarse after the concert.	공연이 끝나고 나니 목이 쉬었어요.	voice와 함께 쓰면 목소리가 거칠게 변했다는 뜻이에요.
+2	건강	형용사	stuffy	코가 막힌/막힌	ˈstʌfi	[["2","건강","형용사","코가 막힌/막힌","감기에 걸려 숨쉬기 불편할 때","It's hard to sleep with a stuffy nose.","코가 막히면 자기 힘들어요.",""],["3","일상","형용사","답답한/텁텁한/공기가 탁한","환기가 잘되지 않는 방","The room feels stuffy. Can I open a window?","방이 답답하네요. 창문 열어도 돼요?",""]]
+2	건강	형용사	runny	콧물이 나는/흐르는	ˈɹʌni		I have a runny nose today.	오늘 콧물이 나요.	콧물이 나면 a runny nose, 코가 막히면 a stuffy nose라고 해요.
+2	사회	명사	protection	보호/방호	pɹəˈtɛkʃən		This hat offers some protection from the sun.	이 모자는 햇빛을 어느 정도 막아 줘요.	무엇으로부터 보호하는지 from 뒤에 써요.
+2	사회	명사	youth	청소년/젊은이/청년/청년층	juθ	[["2","사회","명사","청소년/젊은이/청년/청년층","지역 내 젊은 세대를 가리킬 때","The city offers free classes for local youth.","시에서 지역 청소년을 대상으로 무료 수업을 열어요.",""],["3","일상","명사","젊은 시절/젊음/어린 시절/청춘","지나간 한 시기를 돌아볼 때","My grandmother spent her youth on an island.","할머니는 젊은 시절을 섬에서 보내셨어요.",""]]
+2	사회	명사	column	칼럼/기고문	ˈkɑləm	[["2","사회","명사","칼럼/기고문","신문에 정기적으로 실리는 글","She writes a weekly column about books.","그녀는 매주 책에 관한 칼럼을 써요.",""],["3","기술/학교/직장","명사","열/세로줄/세로 칸","표에서 위아래로 이어진 칸","Enter the dates in the first column.","첫 번째 열에 날짜를 입력하세요.",""],["4","여행","명사","기둥/원기둥","건물의 지붕을 받치는 구조물","Four stone columns support the roof.","돌기둥 네 개가 지붕을 받쳐요.",""]]
+2	사회/직장	명사	panel	토론자단/토론자들/패널/토론단	ˈpænəl	[["2","사회/직장","명사","토론자단/토론자들/패널/토론단","청중의 질문에 답하는 전문가들","The panel took questions from the audience.","토론자들이 청중의 질문을 받았어요.",""],["3","학교/직장","명사","심사단/심사 위원단/심사위원단/심사 위원회","수상자를 고르는 사람들","A panel of judges chose the winner.","심사위원단이 우승자를 선정했어요.",""],["3","기술","명사","조작판/패널/제어판","버튼과 스위치가 모여 있는 부분","The buttons are on the front panel.","버튼은 앞쪽 조작판에 있어요.",""]]
 3	사회	명사	funding	자금 지원/예산/재원	ˈfʌndɪŋ
 3	사회	명사	moderator	사회자/진행자	ˈmɑdɚˌeɪtɚ
 3	사회	명사	inequality	불평등/격차	ˌɪnɪˈkwɑləti
@@ -4431,10 +4431,10 @@
 4	자연	명사	habitat	서식지/생육지	ˈhæbəˌtæt
 4	자연	명사	biodiversity	생물 다양성	ˌbaɪoʊdaɪˈvɝsəti
 5	사회	명사	scrutiny	면밀한 조사/정밀 검토/엄밀한 검토	ˈskɹutəni
-2	사회	형용사	regional	지역의/지역적인	ˈɹidʒənəl
-2	사회	형용사	after-school	방과 후의/방과 후	ˌæftɚˈskul
-2	사회	형용사	neutral	중립적인/중립의	ˈnutɹəl
-2	사회	형용사	long-term	장기적인/장기간의	ˈlɔŋˈtɝm
+2	사회	형용사	regional	지역의/지역적인	ˈɹidʒənəl		The train connects three regional airports.	그 열차는 지방 공항 세 곳을 연결해요.	특정 지역과 관련이 있음을 나타낼 때 써요.
+2	사회	형용사	after-school	방과 후의/방과 후	ˌæftɚˈskul		I joined an after-school music club.	방과 후 음악 동아리에 가입했어요.	명사 앞에서는 보통 after-school로 연결하고 시간만 나타낼 때는 after school로 띄어 써요.
+2	사회	형용사	neutral	중립적인/중립의	ˈnutɹəl		I tried to stay neutral in the debate.	토론에서 중립을 지키려고 했어요.	어느 쪽의 편도 들지 않을 때 stay neutral이라고 해요.
+2	사회	형용사	long-term	장기적인/장기간의	ˈlɔŋˈtɝm		We need a long-term plan for the park.	공원에 대한 장기 계획이 필요해요.	명사를 꾸밀 때는 long-term으로 연결해요.	in the long term 장기적으로
 3	사회	형용사	inclusive	포용적인/모두를 아우르는	ˌɪnˈklusɪv
 3	사회	형용사	civic	시민의/시민 사회의	ˈsɪvɪk
 3	사회	형용사	widespread	널리 퍼진/광범위한	ˈwaɪdˈspɹɛd
@@ -4454,42 +4454,42 @@
 1	쇼핑	명사	drugstore	약국/잡화점	ˈdɹʌɡˌstɔɹ		Is there a drugstore nearby?	근처에 약국이 있나요?	미국에서는 약 외에도 생활용품 등을 파는 가게를 뜻해요.
 1	쇼핑	명사	boutique	옷 가게/부티크	buˈtik		I found a new outfit at a little boutique.	작은 옷 가게에서 새로 입을 옷 한 벌을 찾았어요.
 1	쇼핑	명사	outfit	옷차림/한 벌의 옷	ˈaʊtˌfɪt		I found a new outfit at a little boutique.	작은 옷 가게에서 새로 입을 옷 한 벌을 찾았어요.
-2	쇼핑	명사	storekeeper	가게 주인	ˈstɔɹˌkipɚ
-2	쇼핑	명사	discounter	할인점	ˈdɪˌskaʊntɚ
-2	쇼핑	명사	showroom	전시장/전시 판매장	ˈʃoʊˌɹʊm
-2	쇼핑	명사	stall	노점/가판대	stɔl
-2	쇼핑	명사	kiosk	매점/무인 단말기	ˈkiˌɔsk
-2	쇼핑	명사	mannequin	마네킹	ˈmænəkɪn
-2	쇼핑	명사	fitting	가봉/옷 맞추기	ˈfɪtɪŋ
-2	쇼핑	명사	catalog	카탈로그/상품 목록	ˈkætəlɔɡ
-2	쇼핑	명사	brochure	안내 책자	bɹoʊˈʃʊɹ
-2	쇼핑	명사	flyer	전단지	ˈflaɪɚ
-2	쇼핑	명사	leaflet	전단/안내지	ˈliflət
-2	쇼핑	명사	circular	광고 전단	ˈsɝkjəlɚ
-2	쇼핑	명사	billboard	광고판	ˈbɪlˌbɔɹd
-2	쇼핑	명사	signage	안내 표지/간판	ˈsaɪnɪdʒ
-2	쇼핑	명사	freebie	무료 증정품/사은품	ˈfɹibi
-2	쇼핑	명사	giveaway	경품/무료 배포 행사	ˈɡɪvəˌweɪ
-2	쇼핑	명사	bundle	묶음 상품/묶음	ˈbʌndəl
-2	쇼핑	명사	rebate	환급금/리베이트	ˈɹiˌbeɪt
-2	쇼핑	명사	subtotal	소계	ˈsʌbˌtoʊtəl
-2	쇼핑	명사	banknote	지폐	ˈbæŋkˌnoʊt
-2	쇼핑	명사	cardholder	카드 소지자	ˈkɑɹdˌhoʊldɚ
-2	쇼핑	명사	reward	보상/사례금/혜택	ɹɪˈwɔɹd
-2	쇼핑	명사	expiry	만료/만기	ˌɛkˈspaɪɹi
-2	쇼핑	명사	expiration	만료/유효 기간 만료	ˌɛkspɚˈeɪʃən
-2	쇼핑	명사	rack	진열대/걸이	ɹæk
-2	쇼핑	명사	stockroom	재고 보관실	ˈstɑˌkɹum
-2	쇼핑	명사	carton	종이 상자/팩	ˈkɑɹtən
-2	쇼핑	명사	crate	운반용 상자	kɹeɪt
-2	쇼핑	명사	wrapper	포장지	ˈɹæpɚ
-2	쇼핑	명사	wrapping	포장	ˈɹæpɪŋ
-2	쇼핑	명사	tube	튜브형 용기	tub
-2	쇼핑	명사	pouch	작은 주머니/파우치	paʊtʃ
-2	쇼핑	명사	replacement	교체품/대체품	ɹɪˈpleɪsmənt
-2	쇼핑	명사	dent	움푹 들어간 곳/찌그러진 자국	dɛnt
-2	쇼핑	명사	stain	얼룩	steɪn
-2	쇼핑	명사	crack	금/균열	kɹæk
+2	쇼핑	명사	storekeeper	가게 주인	ˈstɔɹˌkipɚ		The storekeeper helped me find a gift.	가게 주인이 선물 고르는 걸 도와줬어요.	shopkeeper로 바꿔 말할 수도 있어요.
+2	쇼핑	명사	discounter	할인점	ˈdɪˌskaʊntɚ		We bought the chairs from a local discounter.	동네 할인점에서 의자를 샀어요.	일반적인 가격보다 싸게 판매하는 매장이나 업체를 말해요.
+2	쇼핑	명사	showroom	전시장/전시 판매장	ˈʃoʊˌɹʊm		Can we see this sofa in your showroom?	전시장에서 이 소파를 볼 수 있을까요?	사기 전에 실물을 볼 수 있게 제품을 전시한 곳이에요.
+2	쇼핑/음식	명사	stall	노점/가판대/판매대	stɔl	[["2","쇼핑/음식","명사","노점/가판대/판매대","시장에서 과일을 파는 곳","My parents run a fruit stall at the market.","부모님은 시장에서 과일 노점을 운영하세요.",""],["3","일상","명사","칸/마구간의 칸","말 한 마리를 두는 공간","The horse was resting in its stall.","말은 마구간 안 자기 칸에서 쉬고 있었어요.",""],["4","여행/기술","동사","시동이 꺼지다/멈추다","차가 갑자기 움직이지 않을 때","My car stalled at the light.","신호등 앞에서 차 시동이 꺼졌어요.",""],["4","직장/사회","동사","지연시키다/시간을 끌다/미루다","결정을 늦추려 할 때","They're trying to stall the vote.","그들은 투표를 지연시키려 하고 있어요.",""]]
+2	쇼핑/여행	명사	kiosk	매점/가판대/작은 매점	ˈkiˌɔsk	[["2","쇼핑/여행","명사","매점/가판대/작은 매점","길가에서 간식을 파는 작은 가게","We bought drinks at a kiosk near the beach.","해변 근처 매점에서 음료를 샀어요.",""],["2","쇼핑/여행/기술","명사","무인 단말기/무인 주문기/키오스크/무인 발급기","직원 없이 화면을 눌러 표를 살 때","You can print your ticket at the self-service kiosk.","무인 단말기에서 표를 출력할 수 있어요.",""]]
+2	쇼핑	명사	mannequin	마네킹	ˈmænəkɪn		Do you have the jacket on that mannequin?	저 마네킹이 입은 재킷 있나요?	옷이 어디에 걸쳐 있는지 나타낼 때 on을 써요.
+2	쇼핑	명사	fitting	가봉/옷 맞추기/가봉하기	ˈfɪtɪŋ	[["2","쇼핑","명사","가봉/옷 맞추기/가봉하기","수선 전 몸에 맞는지 볼 때","My first dress fitting is on Friday.","제 첫 드레스 가봉은 금요일이에요.",""],["4","일상","형용사","알맞은/어울리는/적절한","상황과 잘 맞는 마무리","It was a fitting end to a great day.","멋진 하루에 잘 어울리는 마무리였어요.",""]]
+2	쇼핑	명사	catalog	카탈로그/상품 목록	ˈkætəlɔɡ		Can I order this from the catalog?	이건 카탈로그를 보고 주문할 수 있나요?	제품을 사진이나 설명과 함께 모아 둔 목록이에요.
+2	쇼핑	명사	brochure	안내 책자	bɹoʊˈʃʊɹ		Do you have a brochure in Korean?	한국어로 된 안내 책자가 있나요?	여행지나 제품에 대해 소개하는 얇은 책자예요.
+2	쇼핑	명사	flyer	전단지	ˈflaɪɚ		They handed out flyers for the new cafe.	새 카페를 홍보하는 전단지를 나눠 줬어요.	hand out은 여러 사람에게 나눠 주는 동작을 뜻해요.
+2	쇼핑	명사	leaflet	전단/안내지	ˈliflət		The leaflet has a map on the back.	안내지 뒷면에 지도가 있어요.	정보를 담은 종이로 한 장을 접어서 만든 것도 있어요.
+2	쇼핑	명사	circular	광고 전단/광고 전단지/홍보 전단	ˈsɝkjəlɚ	[["2","쇼핑","명사","광고 전단/광고 전단지/홍보 전단","매주 할인 상품을 모아 돌리는 종이","This week's circular lists all the sale prices.","이번 주 광고 전단에는 할인 가격이 전부 나와요.",""],["3","일상/학교","형용사","원형의/둥근/동그란","탁자의 모양을 설명할 때","The children sat around a circular table.","아이들은 둥근 탁자에 둘러앉았어요.",""]]
+2	쇼핑	명사	billboard	광고판	ˈbɪlˌbɔɹd		I saw the ad on a billboard near the station.	역 근처 대형 광고판에서 그 광고를 봤어요.	길가나 건물 밖의 큰 광고판을 말해요.
+2	쇼핑	명사	signage	안내 표지/간판	ˈsaɪnɪdʒ		The new signage makes the exit easy to find.	새 안내 표지 덕분에 출구를 찾기 쉬워요.	여러 표지를 통틀어 말하는 명사라 보통 단수 동사를 써요.
+2	쇼핑	명사	freebie	무료 증정품/사은품	ˈfɹibi		I got this bag as a freebie.	이 가방은 사은품으로 받았어요.	무료로 받은 물건을 가볍게 부르는 말이에요.
+2	쇼핑	명사	giveaway	경품/무료 증정품/사은품	ˈɡɪvəˌweɪ	[["2","쇼핑","명사","경품/무료 증정품/사은품","물건을 사고 덤으로 받는 선물","This mug was a giveaway at the store.","이 머그잔은 매장에서 받은 사은품이에요.",""],["3","쇼핑/사회","명사","무료 배포 행사/나눔 행사/경품 행사","물건을 사람들에게 나눠 주는 자리","We're holding a book giveaway on Saturday.","토요일에 책 나눔 행사를 열어요.",""]]
+2	쇼핑	명사	bundle	묶음 상품/세트 상품/패키지 상품	ˈbʌndəl	[["2","쇼핑","명사","묶음 상품/세트 상품/패키지 상품","여러 제품을 한꺼번에 구입할 때","It's cheaper to buy the games as a bundle.","게임을 묶음 상품으로 사면 더 저렴해요.",""],["3","일상","명사","묶음/꾸러미/다발","여러 물건을 끈으로 한데 모은 것","He carried a bundle of sticks.","그는 나뭇가지 한 다발을 들고 갔어요.",""]]
+2	쇼핑	명사	rebate	환급금/리베이트	ˈɹiˌbeɪt		The store offers a twenty-dollar rebate on this printer.	매장에서 이 프린터를 사면 20달러를 돌려줘요.	물건을 산 뒤 가격의 일부를 돌려받는 경우에 써요.
+2	쇼핑	명사	subtotal	소계	ˈsʌbˌtoʊtəl		The subtotal is thirty dollars before tax.	세금을 더하기 전 소계는 30달러예요.	중간 합계를 말할 때 subtotal, 마지막 합계는 total이라고 해요.
+2	쇼핑	명사	banknote	지폐	ˈbæŋkˌnoʊt		I found an old banknote in this book.	이 책에서 오래된 지폐를 한 장 찾았어요.	미국 일상 대화에서 달러 지폐를 말할 때는 bill도 많이 써요.	a ten-dollar bill 10달러 지폐 한 장
+2	쇼핑	명사	cardholder	카드 소지자	ˈkɑɹdˌhoʊldɚ		The cardholder must sign here.	카드 소지자께서 여기에 서명하셔야 합니다.	해당 카드를 발급받아 사용하는 사람을 가리켜요.
+2	쇼핑/일상	명사	reward	보상/사례금/혜택/대가	ɹɪˈwɔɹd	[["2","쇼핑/일상","명사","보상/사례금/혜택/대가","수고나 노력의 결과로 받는 것","She got a reward for finding the lost dog.","그녀는 잃어버린 개를 찾아 줘서 사례금을 받았어요.",""],["3","학교/직장","동사","보상하다/상을 주다/보답하다","노력에 대한 대가를 줄 때","Our coach rewards hard work.","코치님은 열심히 노력하면 상을 주세요.",""]]
+2	쇼핑	명사	expiry	만료/만기	ˌɛkˈspaɪɹi		Where's the expiry date on this card?	이 카드의 만료일은 어디에 적혀 있죠?	미국에서는 같은 뜻으로 expiration date도 자주 써요.
+2	쇼핑	명사	expiration	만료/유효 기간 만료	ˌɛkspɚˈeɪʃən		Enter the expiration date on your card.	카드에 적힌 만료일을 입력하세요.	언제 효력이 끝나는지 나타내요.	the expiration date on a coupon 쿠폰 만료일
+2	쇼핑	명사	rack	진열대/걸이	ɹæk		Are the shirts on this rack on sale?	이 진열대에 걸린 셔츠는 할인 중인가요?	제품이 놓이거나 걸리는 곳 앞에 on을 붙여요.
+2	쇼핑	명사	stockroom	재고 보관실	ˈstɑˌkɹum		I'll check the stockroom for your size.	재고 보관실에 손님 사이즈가 있는지 확인할게요.	매장에 내놓지 않은 상품을 보관하는 곳이에요.
+2	쇼핑/일상	명사	carton	종이 상자/판지 상자/상자	ˈkɑɹtən	[["2","쇼핑/일상","명사","종이 상자/판지 상자/상자","달걀을 담을 때","We need a carton of eggs.","달걀이 한 판 필요해요.",""],["2","쇼핑/음식","명사","팩/갑/종이팩","액체 음료를 담을 때","I drank a small carton of milk.","작은 우유 한 팩을 마셨어요.",""]]
+2	쇼핑	명사	crate	운반용 상자	kɹeɪt		They delivered a crate of apples.	사과 한 상자가 배달됐어요.	물건을 운반할 때 쓰는 튼튼한 상자를 가리켜요.
+2	쇼핑	명사	wrapper	포장지	ˈɹæpɚ		Don't leave the candy wrapper on the floor.	사탕 포장지를 바닥에 놓아두지 마세요.	낱개 제품을 싸는 종이나 비닐을 말해요.
+2	쇼핑	명사	wrapping	포장	ˈɹæpɪŋ		Is gift wrapping included in the price?	가격에 선물 포장도 포함돼 있나요?	포장하는 일을 가리킬 때 gift wrapping이라고 해요.	wrapping paper 포장지
+2	쇼핑	명사	tube	튜브형 용기	tub		I need a new tube of toothpaste.	치약 한 개를 새로 사야 해요.	짜서 쓰는 용기 하나를 a tube of로 세요.
+2	쇼핑	명사	pouch	작은 주머니/파우치	paʊtʃ		I keep my headphones in a small pouch.	헤드폰을 작은 파우치에 넣어 둬요.	작은 물건을 담는 부드러운 주머니예요.
+2	쇼핑	명사	replacement	교체품/대체품	ɹɪˈpleɪsmənt		Could you send me a replacement?	교체품을 보내 주실 수 있나요?	고장 나거나 잘못 온 제품 대신 다른 것을 요청할 때 써요.
+2	쇼핑	명사	dent	움푹 들어간 곳/찌그러진 자국	dɛnt		There's a dent in the lid.	뚜껑이 한 군데 찌그러져 있어요.	눌려서 들어간 자국을 나타내요. 어디에 생겼는지는 in 뒤에 말해요.
+2	쇼핑	명사	stain	얼룩	steɪn		This shirt has a stain on the sleeve.	이 셔츠 소매에 얼룩이 있어요.	얼룩이 묻은 표면 앞에는 on을 써요.	a coffee stain 커피 얼룩
+2	쇼핑/일상	명사	crack	금/균열/갈라진 틈	kɹæk	[["2","쇼핑/일상","명사","금/균열/갈라진 틈","제품 표면이 갈라진 부분","There's a crack in the screen.","화면에 금이 가 있어요.",""],["3","음식/일상","동사","깨다/금이 가다/갈라지다","달걀 껍질을 열 때","Crack two eggs into the bowl.","그릇에 달걀 두 개를 깨 넣으세요.",""]]
 3	쇼핑	명사	markdown	가격 인하/할인가	ˈmɑɹkˌdaʊn
 3	쇼핑	명사	markup	가격 인상분/가산액	ˈmɑɹˌkʌp
 3	쇼핑	명사	resale	재판매	ˈɹiˌseɪl
@@ -4571,16 +4571,16 @@
 4	쇼핑	명사	noncompliance	미준수/불이행	ˌnɑnkəmˈplaɪəns
 4	쇼핑	명사	restitution	배상/반환	ˌɹɛstɪˈtuʃən
 4	쇼핑	명사	misrepresentation	허위 진술/잘못된 설명	mɪsˌɹɛpɹɪzɛnˈteɪʃən
-2	쇼핑	동사	vend	판매하다/팔다	vɛnd
-2	쇼핑	동사	restock	재고를 다시 채우다/재입고하다	ɹiˈstɑk
-2	쇼핑	동사	swipe	카드를 긁다/휙 넘기다	swaɪp
-2	쇼핑	동사	insert	삽입하다/넣다	ˌɪnˈsɝt
-2	쇼핑	동사	unwrap	포장을 뜯다/포장을 풀다	ənˈɹæp
-2	쇼핑	동사	fasten	채우다/잠그다	ˈfæsən
-2	쇼핑	동사	unfasten	풀다/잠금을 풀다	ʌnˈfæsən
-2	쇼핑	동사	buckle	버클을 채우다	ˈbʌkəl
-2	쇼핑	동사	zip	지퍼를 잠그다	zɪp
-2	쇼핑	동사	unzip	지퍼를 열다	ənˈzɪp
+2	쇼핑	동사	vend	판매하다/팔다	vɛnd		These machines vend drinks and snacks.	이 기계들은 음료와 간식을 판매해요.	동사 vend에서 물건을 파는 기계라는 표현 vending machine이 나왔어요.	a vending machine 자동판매기
+2	쇼핑	동사	restock	재고를 다시 채우다/재입고하다	ɹiˈstɑk		When will you restock these shelves?	이 진열대는 언제 다시 채우시나요?	다 팔리거나 부족해진 물건을 다시 채울 때 써요.
+2	쇼핑	동사	swipe	카드를 긁다/카드를 통과시키다	swaɪp	[["2","쇼핑","동사","카드를 긁다/카드를 통과시키다","결제 단말기에서","Swipe your card here.","여기에서 카드를 긁어 주세요.",""],["2","기술","동사","화면을 넘기다/휙 넘기다/스와이프하다/쓸어 넘기다","휴대폰으로 사진을 볼 때","Swipe left to see the next photo.","왼쪽으로 쓸어 넘기면 다음 사진을 볼 수 있어요.",""]]
+2	쇼핑	동사	insert	삽입하다/넣다	ˌɪnˈsɝt		Please insert your card here.	여기에 카드를 넣어 주세요.	카드를 단말기의 틈에 넣을 때 써요.
+2	쇼핑	동사	unwrap	포장을 뜯다/포장을 풀다	ənˈɹæp		Can I unwrap my present now?	지금 선물 포장을 풀어 봐도 될까요?	wrap은 싸다, unwrap은 감싼 것을 풀다는 뜻이에요.
+2	쇼핑	동사	fasten	채우다/잠그다	ˈfæsən		Can you fasten the top button?	맨 위 단추 좀 채워 줄래요?	옷이나 벨트에 달린 잠금장치를 채울 때 써요.
+2	쇼핑	동사	unfasten	풀다/잠금을 풀다	ʌnˈfæsən		I stopped to unfasten my coat.	코트 단추를 풀려고 잠시 멈췄어요.	fasten 앞에 un-을 붙이면 채운 것을 푼다는 뜻이 돼요.
+2	쇼핑	동사	buckle	버클을 채우다	ˈbʌkəl		Please buckle your seat belt.	안전벨트를 매 주세요.	buckle up이라고 짧게 말해도 돼요.
+2	쇼핑	동사	zip	지퍼를 잠그다	zɪp		Let me zip up your jacket.	재킷 지퍼 올려 줄게.	zip up은 지퍼를 올려 옷을 잠그는 동작이에요.	Zip it up. 지퍼를 올려요.
+2	쇼핑	동사	unzip	지퍼를 열다	ənˈzɪp		Can you unzip this bag for me?	이 가방 지퍼 좀 열어 줄래요?	zip과 반대로 지퍼를 열 때 써요.
 3	쇼핑	동사	haggle	가격을 흥정하다	ˈhæɡəl
 3	쇼핑	동사	splurge	돈을 펑펑 쓰다/큰맘 먹고 돈을 쓰다	splɝdʒ
 3	쇼핑	동사	overspend	과소비하다/예산을 초과해 쓰다	ˈoʊvɚˌspɛnd

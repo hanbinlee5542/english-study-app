@@ -71,8 +71,18 @@ function parseTsv(text:string):Item[]{
   return {...item,...senses[0],senses}
  })
 }
-export function withUserItems(meta:Record<string,Meta>){
- return [...baseItems,...Object.values(meta).flatMap(m=>m.custom&&!m.deleted?[m.custom]:[])]
+export function createLibrary(){
+ let personal:Item[]=[]
+ let collection=baseItems
+ return (meta:Record<string,Meta>)=>{
+   const next:Item[]=[]
+   for(const m of Object.values(meta))if(m.custom&&!m.deleted)next.push(m.custom)
+   if(personal.length!==next.length||next.some((item,n)=>item!==personal[n])){
+    personal=next
+    collection=next.length?[...baseItems,...next]:baseItems
+   }
+   return collection
+ }
 }
 export function todaysPhrase(now=new Date()){
  const entries=handpicked.filter(item=>item.level===3&&item.tip)

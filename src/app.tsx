@@ -1,5 +1,5 @@
 import {createContext, useCallback, useContext, useEffect, useMemo, useLayoutEffect, useRef, useState, type ReactNode} from 'react'
-import {baseItems,withUserItems} from './content/bank'
+import {baseItems,createLibrary} from './content/bank'
 import {type Prefs,type Item,type Meta,type Config,type Session,uid} from './domain/model'
 import {creditTime,StudyClock,type TimeTarget} from './domain/activity'
 import {buildProgress} from './domain/progress'
@@ -56,7 +56,8 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
    changeMeta(i.id,{saved})
    notifyStored(saved?'단어장에 저장했어요.':'단어장에서 뺐어요.')
  }
- const bank=useMemo(()=>withUserItems(profile.meta),[profile.meta])
+ const collect=useMemo(createLibrary,[])
+ const bank=useMemo(()=>collect(profile.meta),[collect,profile.meta])
  const items=useMemo(()=>new Map(bank.map(i=>[i.id,i])),[bank])
  const progress=useMemo(()=>buildProgress(profile.attempts),[profile.attempts])
  const active=useMemo(()=>Object.values(profile.sessions).filter(s=>!s.finished).sort((a,b)=>b.updated-a.updated),[profile.sessions])

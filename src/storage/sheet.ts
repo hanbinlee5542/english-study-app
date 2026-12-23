@@ -126,3 +126,19 @@ export function splitText(text:string,method:'lines'|'words'|'sentences'):string
  }
  return text.split(/\r?\n/).filter(l=>l.trim()).map(l=>l.split(/\t|\s+[-–]\s+|\|/).map(v=>v.trim()))
 }
+// Keep a saved part within both import limits, including tags and XML escaping.
+export function exportGroups(rows:string[][]){
+ const groups:{first:number,rows:string[][]}[]=[]
+ let size=0
+ for(let i=0;i<rows.length;i++){
+  const row=rows[i]
+  const estimate=row.reduce((n,cell)=>n+100+cell.length*5,100)
+  if(!i||groups.at(-1)!.rows.length>=maxRows||size+estimate>limit-2048){
+    groups.push({first:i,rows:[]})
+    size=0
+  }
+  groups.at(-1)!.rows.push(row)
+  size+=estimate
+ }
+ return groups
+}

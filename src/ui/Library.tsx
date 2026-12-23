@@ -1,9 +1,10 @@
-import { useState } from 'react'
+import { useMemo,useState } from 'react'
 import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil } from 'lucide-react'
 import { useApp } from '../app'
 import { emptyMeta, grades,mastery,skills,taskLabel, type Meta,type Item,type Task } from '../domain/model'
 import { nextLabel,summarize } from '../domain/progress'
-import { shuffle } from '../domain/plan'
+import {shuffle} from '../domain/plan'
+import {searchLibrary} from '../domain/library'
 import {Grammar} from './Grammar'
 import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
 import { Explanation } from './Feedback'
@@ -12,30 +13,34 @@ import { ImportDialog,ExportDialog } from './Import'
 
 const tabs=['저장한 표현','단어','문장','즐겨찾기','문법 사전','전체 자료']
 export function Words(){
- const {profile:p,bank,progress,start,setOverlay,openList}=useApp()
+ const {profile:p,bank,items,progress,start,setOverlay,openList}=useApp()
  const [tab,setTab]=useState(0)
  const [query,setQuery]=useState('')
  const [max,setMax]=useState(25)
  const [filter,setFilter]=useState(false)
- const [folder,setFolder]=useState('')
+ const [folderFilter,setFolder]=useState('')
  const [hide,setHide]=useState(false)
- const [tag,setTag]=useState('')
+ const [tagFilter,setTag]=useState('')
  const [modal,setModal]=useState<'import'|'export'|'share'|null>(null)
  const isGrammar=tab===4
- const saved=bank.filter(i=>p.meta[i.id]?.saved)
+ const saved=useMemo(()=>Object.entries(p.meta).flatMap(([id,m])=>{
+  const item=items.get(id)
+  return m.saved&&item?[item]:[]
+ }).sort((a,b)=>p.meta[b.id].updated-p.meta[a.id].updated),[p.meta,items])
  const all=tab===5
  const source=all?bank:saved
- const folders=[...new Set(saved.map(i=>p.meta[i.id].folder))]
- const tags=[...new Set(saved.flatMap(i=>p.meta[i.id].tags))]
+ const folders=useMemo(()=>[...new Set(saved.map(i=>p.meta[i.id].folder))],[p.meta,saved])
+ const tags=useMemo(()=>[...new Set(saved.flatMap(i=>p.meta[i.id].tags))],[p.meta,saved])
+ const folder=folders.includes(folderFilter)?folderFilter:''
+ const tag=tags.includes(tagFilter)?tagFilter:''
  const state=(id:string)=>p.meta[id]?.manual??progress.states.get(id)??0
- const list=source.filter(i=>{
+ const filtered=useMemo(()=>isGrammar?[]:source.filter(i=>{
   const m=p.meta[i.id]
-  const search=[i.ko,i.en,i.topic,i.example,...(i.meanings??[]),...(i.senses??[]).flatMap(s=>[s.ko,...s.meanings,...s.topics,s.example]),m?.memo,...(m?.tags??[])].join(' ').toLowerCase()
-  return search.includes(query.toLowerCase().trim())&&
-   (!folder||m?.folder===folder)&&(!tag||m?.tags.includes(tag))&&(!hide||state(i.id)<4)&&
+  return (!folder||m?.folder===folder)&&(!tag||m?.tags.includes(tag))&&(!hide||state(i.id)<4)&&
    (tab!==1||i.level<3)&&(tab!==2||i.level>=3)&&(tab!==3||m?.favorite)
- }).sort((a,b)=>all?0:(p.meta[b.id]?.updated??0)-(p.meta[a.id]?.updated??0))
- const complete=list.filter(i=>state(i.id)>=4).length
+ }),[source,p.meta,progress.states,folder,tag,hide,tab,isGrammar])
+ const list=useMemo(()=>searchLibrary(filtered,p.meta,query),[filtered,p.meta,query])
+ const complete=useMemo(()=>list.filter(i=>state(i.id)>=4).length,[list,p.meta,progress.states])
  function practice(){
   const selected=shuffle(list.filter(i=>i.ko.trim())).slice(0,10)
   start('단어장 학습',selected.map((item,index)=>({item,type:index%2===0?'choice':item.level<3?'spelling':'order'})))

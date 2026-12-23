@@ -1,18 +1,18 @@
-# level|grade|topic|English|한국어|additional answers|example|translation|note|phonetics|part|related|alternatives in English
+# level|grade|topic|English|한국어|additional answers|example|translation|note|phonetics|part|related|alternatives in English|context
 1|1|일상|morning|아침|오전|I go for a walk every morning.|매일 아침 산책해요.|시간을 말할 때 in the morning을 써요. every 앞에는 in이 필요 없어요.|ˈmɔːrnɪŋ|명사|early in the morning 이른 아침에
-1|1|일상|window|창문|창|Can you open the window?|창문 좀 열어 줄래요?|window의 첫 음절에 강세를 줘요.|ˈwɪndoʊ|명사|by the window 창가에
+1|1|일상|window|창문|창|Can you open the window?|창문 좀 열어 줄래요?|window의 첫 음절에 강세를 줘요.|ˈwɪndoʊ|명사|by the window 창가에||방 안의 환기
 1|1|일상|umbrella|우산||Don't forget your umbrella.|우산 잊지 마세요.|모음 소리로 시작해서 an umbrella라고 해요.|ʌmˈbrelə|명사|open an umbrella 우산을 펴다
 1|1|음식|coffee|커피||I like my coffee hot.|저는 뜨거운 커피를 좋아해요.|한 잔을 주문할 때는 a coffee라고 줄여 말할 수 있어요.|ˈkɔːfi|명사|a cup of coffee 커피 한 잔
-1|1|여행|ticket|표|티켓,승차권,입장권|I bought a train ticket.|기차표를 샀어요.|ticket 앞에 교통수단이나 공연 이름을 붙여요.|ˈtɪkɪt|명사|a round-trip ticket 왕복표
+1|1|여행|ticket|표|티켓,승차권,입장권|I bought a train ticket.|기차표를 샀어요.|ticket 앞에 교통수단이나 공연 이름을 붙여요.|ˈtɪkɪt|명사|a round-trip ticket 왕복표||기차 여행
 1|1|감정|happy|행복한|기쁜,행복하다,기쁘다|I'm happy to see you.|만나서 기뻐요.|happy to 뒤에 동사원형을 붙여 기쁜 이유를 말해요.|ˈhæpi|형용사|happy about ~이 기쁜
 1|1|학교|lesson|수업|과,교훈|Our lesson starts at nine.|우리 수업은 9시에 시작해요.|lesson은 수업 외에 배운 교훈을 뜻하기도 해요.|ˈlesən|명사|take a lesson 수업을 받다
 1|1|일상|quiet|조용한|고요한,조용하다|The house is quiet at night.|밤에는 집이 조용해요.|quite와 철자 순서가 달라요. quiet은 두 음절이에요.|ˈkwaɪət|형용사|keep quiet 조용히 하다
 1|1|음식|hungry|배고픈|배가 고픈,배고프다,배가 고프다|I'm getting hungry.|배가 고파지고 있어요.|배고픈 상태는 be hungry로 나타내요.|ˈhʌŋɡri|형용사|feel hungry 배고픔을 느끼다
 1|1|일상|friend|친구||This is my friend Mia.|이쪽은 제 친구 미아예요.|friend는 한 음절로 발음해요.|frend|명사|a close friend 친한 친구
 1|0|음식|apple|사과||I ate an apple after lunch.|점심을 먹고 사과 하나를 먹었어요.|모음 소리 앞에서 an을 사용해요.|ˈæpəl|명사|apple pie 사과 파이
-1|0|일상|book|책|도서|I read a book on the bus.|버스에서 책을 읽었어요.|book은 동사로 쓰일 때 예약하다는 뜻도 있어요.|bʊk|명사|read a book 책을 읽다
+1|0|일상|book|책|도서|I read a book on the bus.|버스에서 책을 읽었어요.|book은 동사로 쓰일 때 예약하다는 뜻도 있어요.|bʊk|명사|read a book 책을 읽다||독서
 1|0|취미|music|음악||I listen to music on my way home.|집에 가는 길에 음악을 들어요.|음악을 듣는다고 할 때 listen 다음에 to를 넣어요.|ˈmjuːzɪk|명사|live music 라이브 음악
-1|0|자연|sun|태양|해|The sun is bright today.|오늘은 햇빛이 밝아요.|우리가 아는 하나의 태양을 말할 때 the sun이라고 해요.|sʌn|명사|in the sun 햇빛 아래
+1|0|자연|sun|태양|해|The sun rises in the east.|해는 동쪽에서 떠요.|우리가 아는 하나의 태양을 말할 때 the sun이라고 해요.|sʌn|명사|in the sun 햇빛 아래||지구가 공전하는 별
 1|2|건강|appointment|예약|약속,진료 예약|I have a doctor's appointment.|병원 진료 예약이 있어요.|사람과 정한 일정을 뜻해요. 호텔이나 식당 예약은 보통 reservation이라고 해요.|əˈpɔɪntmənt|명사|make an appointment 약속을 잡다
 1|2|여행|luggage|수하물|짐,수화물|Where can I leave my luggage?|짐을 어디에 맡길 수 있나요?|셀 수 없는 명사로 써요. 짐 한 개는 a piece of luggage예요.|ˈlʌɡɪdʒ|명사|carry-on luggage 기내 수하물
 1|2|쇼핑|receipt|영수증||May I have a receipt?|영수증 받을 수 있을까요?|p를 소리 내지 않아요.|rɪˈsiːt|명사|keep the receipt 영수증을 보관하다

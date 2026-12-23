@@ -15,8 +15,8 @@ function itemId(en:string){
  return 'base-'+en.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
 }
 const handpicked:Item[]=[
- ...parse(words).map(([level,grade,topic,en,ko,meanings,example,exampleKo,tip,ipa,pos,related,alt])=>({
-  id:itemId(en),en,ko,level:+level,grade:+grade,topic,meanings:meanings?.split(',').filter(Boolean),example,exampleKo,tip,ipa,pos,related,alt:alt?.split(',')
+ ...parse(words).map(([level,grade,topic,en,ko,meanings,example,exampleKo,tip,ipa,pos,related,alt,context])=>({
+  id:itemId(en),en,ko,level:+level,grade:+grade,topic,meanings:meanings?.split(',').filter(Boolean),example,exampleKo,tip,ipa,pos,related,context,alt:alt?.split(',')
  })),
  ...parse(phrases).map(([level,grade,topic,en,ko,tip,alt,picture,keywords,grammar])=>({
   id:itemId(en),en,ko,level:+level,grade:+grade,topic,tip,grammar,alt:alt?.split(',').filter(Boolean),picture,keywords:keywords?.split(',')
@@ -63,10 +63,10 @@ function parseTsv(text:string):Item[]{
   const item={id:itemId(en),grade:Number(grade),topic:topics[0],topics,pos,en,ko,meanings,ipa,level:1}
   if(!data)return item
   const rows:string[][]=JSON.parse(data)
-  const senses:Sense[]=rows.map(([g,t,p,k,context,example,exampleKo,pron])=>{
+  const senses:Sense[]=rows.map(([g,t,p,k,context,example,exampleKo,pron,spelling])=>{
    const [ko,...meanings]=k.split('/')
    const topics=t.split('/')
-   return {grade:+g,topic:topics[0],topics,pos:p,ko,meanings,context,example,exampleKo,ipa:pron||ipa}
+   return {en:spelling||en,grade:+g,topic:topics[0],topics,pos:p,ko,meanings,context,example,exampleKo,ipa:pron||ipa}
   })
   return {...item,...senses[0],senses}
  })

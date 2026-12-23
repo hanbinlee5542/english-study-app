@@ -208,3 +208,43 @@ it('C01 excludes contracted repeats and confirms every published answer is usabl
  expect(problems.slice(0,12)).toEqual([])
  expect(pool.filter(i=>i.level>=3).length).toBeGreaterThanOrEqual(30000)
 },30000)
+it('P01-02 preserves sense-specific case, glosses and stress without changing the headword identifier',()=>{
+ const march=findWord('March')!
+ const walk=inSense(march,'행진하다')
+ expect(walk.id).toBe(march.id)
+ expect(walk.en).toBe('march')
+ expect(inSense(walk,'3월').en).toBe('March')
+ const q=question(walk,'spelling',baseItems)
+ expect(check(walk,q,'march',true)).toBe('correct')
+ expect(check(walk,q,'March',true)).toBe('wrong')
+ expect(check(walk,q,'March',false)).toBe('correct')
+ const address=findWord('address')!
+ expect(inSense(address,'다루다').ipa).not.toBe(address.ipa)
+ const ask=inSense(findWord('ask')!,'요청하다')
+ const meaning=question(ask,'meaning',baseItems)
+ expect(check(ask,meaning,'부탁하다',false)).toBe('correct')
+ expect(check(ask,meaning,'질문하다',false)).toBe('wrong')
+})
+it('P01 every sense carries an example and accepts only appropriate registered Korean answers',()=>{
+ const issues:string[]=[]
+ let senses=0
+ for(const base of baseItems.filter(i=>i.senses)){
+  for(const gloss of base.senses!){
+   const item=inSense(base,gloss.ko)
+   const q=question(item,'meaning',baseItems)
+   if(!item.example||!item.exampleKo||!item.context||q.sense!==gloss.ko)issues.push(item.en+' / '+gloss.ko)
+   const acceptable=new Set([gloss.ko,...gloss.meanings].map(v=>normalize(v).replaceAll(' ','')))
+   for(const answer of allMeanings(base)){
+     const expected=acceptable.has(normalize(answer).replaceAll(' ',''))?'correct':'wrong'
+     if(check(item,q,answer)!==expected)issues.push(item.en+' / '+gloss.ko+' / '+answer)
+   }
+   const choices=pickOptions(item,baseItems)
+   if(!choices.includes(gloss.ko)||choices.length!==4)issues.push(item.en+' / options')
+   senses++
+  }
+ }
+ expect(issues.slice(0,15)).toEqual([])
+ expect(senses).toBeGreaterThanOrEqual(800)
+ const stats=JSON.parse(readFileSync('public/data/lexicon.json','utf8'))
+ expect(stats.contextual).toEqual({words:baseItems.filter(i=>i.senses).length,meanings:senses})
+})

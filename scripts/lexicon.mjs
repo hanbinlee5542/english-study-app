@@ -83,13 +83,18 @@ for(const file of (await readdir('content/words')).filter(f=>f.endsWith('.txt'))
 }
 // A reviewed homograph replaces automatically collected senses in full.
 const specified=new Set()
+const compactKorean=text=>text.normalize('NFKC').replace(/[~\s]/g,'')
 for(const row of await source('senses')){
- const [term,grade,topic,part,ko,context,example,translation,ipa]=row.split('|')
+ const [term,grade,topic,part,ko,context,example,translation,ipa,spelling]=row.split('|')
  const entry=index.get(term)
  if(!entry||!split(topic).every(t=>topics.includes(t))||!part||!ko||!example||!translation||!context||!/^[0-6]$/.test(grade))throw Error('Check sense '+row)
+ const hiddenAnswers=split(ko).map(compactKorean)
+ if(hiddenAnswers.some(answer=>answer.length>1&&compactKorean(context).includes(answer)))throw Error('Context gives away the answer: '+term+' / '+context)
+ if(!example.toLowerCase().includes(term))throw Error('Check example for '+term+' / '+example)
  if(!specified.has(term)){entry.variants=[];specified.add(term)}
  if(entry.variants.some(v=>split(v[3])[0]===split(ko)[0]))throw Error('Duplicate sense '+row)
- entry.variants.push([grade,topic,part,ko,context,example,translation,ipa||''])
+ if(spelling&&spelling.toLowerCase()!==term)throw Error('Invalid casing '+row)
+ entry.variants.push([grade,topic,part,ko,context,example,translation,ipa||'',...(spelling?[spelling]:[])])
 }
 for(const [term,{word,variants}] of index){
  const primaryGlosses=variants.map(s=>split(s[3])[0].replaceAll(' ',''))
@@ -120,7 +125,11 @@ for(const word of seen.keys()){
 const headwords=primaryGrade.size
 const basic=[...primaryGrade.values()].filter(grade=>grade<=3).length
 const byGrade=Array.from({length:7},(_,n)=>[...primaryGrade.values()].filter(g=>g===n).length)
-const report={schema:1,version:'2026.12.2',source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',phonetics:'CMUdict + Dayling',spellings:seen.size,headwords,basic,byGrade,missingPhonetics:missing.length}
+const multi=[...index.values()].filter(i=>i.variants.length>1)
+const extraExamples=(await readFile('src/content/featured-senses.txt','utf8')).split(/\r?\n/).filter(s=>s&&!s.startsWith('#'))
+const extraTerms=new Set(extraExamples.map(line=>line.split('|')[0])).size
+const contextual={words:multi.length+extraTerms,meanings:multi.reduce((n,item)=>n+item.variants.length,0)+extraTerms+extraExamples.length}
+const report={schema:1,version:'2026.12.2',source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',phonetics:'CMUdict + Dayling',spellings:seen.size,headwords,basic,byGrade,contextual,missingPhonetics:missing.length}
 console.log('Pre-A1 through B1, grouped:',basic)
 console.log('Distinct spellings:',seen.size,'Consolidated lemmas:',headwords)
 console.log('Grade counts for supplemental vocabulary:',skills.join('/'))

@@ -32,7 +32,7 @@ const prefsSchema=z.object({
 })
 export type Prefs=z.infer<typeof prefsSchema>
 const senseSchema=z.object({
- grade,topic:text,topics:z.array(text),ko:text.min(1),meanings:z.array(text),pos:text,ipa:text,
+ en:text.min(1).optional(),grade,topic:text,topics:z.array(text),ko:text.min(1),meanings:z.array(text),pos:text,ipa:text,
  context:text.optional(),example:text.optional(),exampleKo:text.optional(),tip:text.optional(),related:text.optional(),variants:text.optional()
 })
 export type Sense=z.infer<typeof senseSchema>

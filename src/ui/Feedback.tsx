@@ -9,7 +9,7 @@ import {notation,tokensOf,wordLinks,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
 import {pictureData} from '../content/scenes'
-import {type Diff,alignment,solutions,normalize,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
+import {type Diff,check,strictFor,alignment,solutions,normalize,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
 import {adjust} from '../domain/session'
 import { ComparedText, LocalComparison } from './Comparison'
 import { Picture } from './Picture'
@@ -161,13 +161,13 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  const correct=a.result==='correct',personal=a.result==='self',revealed=a.result==='revealed'
  const meaning=['meaning','choice','listen'].includes(q.type)
  const letter=q.type==='spelling'||q.type==='blank'
- const strict=profile.prefs.strict&&q.type!=='speak'
+ const strict=strictFor(q.type,profile.prefs.strict)
  const options=solutions(item,q)
  const comparison=personal&&(q.type==='write'||q.type==='speak')?closestExample(a.answer,options,strict):undefined
  const spelling=letter&&!revealed&&options.length>1?closestExample(a.answer,options,strict,true):undefined
  const target=comparison?.example??spelling?.example??options[0]
- const diff=comparison?.diff??spelling?.diff??(correct||revealed||meaning?[]:alignment(a.answer,target,letter,strict))
- const strictOnly=!correct&&!revealed&&strict&&(letter||comparison)&&normalize(a.answer)===normalize(target)
+ const diff=correct||revealed||meaning?[]:comparison?.diff??spelling?.diff??alignment(a.answer,target,letter,strict)
+ const strictOnly=!correct&&!revealed&&strict&&check(item,q,a.answer)==='correct'
  const mismatch=diff.filter(x=>x.type!=='same')
  const semantic=meaning||correct||revealed?undefined:semanticDifference(a.answer,target)
  const typo=personal&&!strictOnly&&!meaning&&q.type!=='describe'&&mismatch.length===1&&mismatch[0].type==='typo'&&
@@ -193,7 +193,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
    {q.type==='spelling'&&target!==item.en&&<p className="sub">{correct?'입력한 표기도 맞아요':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}
    {semantic&&!personal&&<p className="sub">{semantic==='negative'?'부정 표현에 따라 뜻이 달라져요. 긍정과 부정을 확인해 보세요.':'숫자가 달라요. 수량과 시간을 확인해 보세요.'}</p>}
    {comparison&&target!==item.en&&<p className="sub">기본 예문 · <span lang="en">{item.en}</span></p>}
-   {strictOnly&&<p className="sub">일반 채점에서 인정되는 표현이에요. 엄격한 채점에서는 대소문자와 문장 부호, 축약형도 비교해요.</p>}
+   {strictOnly&&<p className="sub">일반 채점에서는 맞는 답이에요. 엄격하게 채점할 때는 등록된 답의 표기와 문장 부호까지 맞춰 주세요.</p>}
    {typo&&<p className="sub">입력한 ‘{mismatch[0].from}’과 예문의 ‘{mismatch[0].to}’를 비교해 보세요.</p>}
    {concepts.length>0&&<div className="picture-feedback stack tight">
       <strong>그림에서 찾을 수 있는 표현</strong>

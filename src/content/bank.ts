@@ -3,11 +3,13 @@ import {indexRelations} from '../domain/relations'
 import links from './relations.txt?raw'
 import featuredForms from './featured-forms.txt?raw'
 import {indexPhrases,setPhraseForms} from './anchors'
-import spellingRows from './spellings.txt?raw'
+import {spellings} from './spelling'
 import words from './featured.txt?raw'
 import secondary from './featured-senses.txt?raw'
 import phrases from './sentences.txt?raw'
 import long from './long.txt?raw'
+
+export {spellings}
 
 function parse(file:string){
  return file.split(/\r?\n/).filter(l=>l.trim()&&!l.startsWith('#')).map(row=>row.split('|'))
@@ -15,10 +17,6 @@ function parse(file:string){
 function itemId(en:string){
  return 'base-'+en.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
 }
-export const spellings=new Map(parse(spellingRows).map(([name,...forms])=>{
- const [key,gloss]=name.split(':')
- return [key,{gloss,forms}] as const
-}))
 function withSpellings(entry:Item){
  const rule=spellings.get(entry.en.toLowerCase())
  if(!rule)return entry

@@ -1,18 +1,29 @@
-# Headword, optional gloss and accepted spelling variants. The first form remains the US prompt.
-cafe|café
+# Each spelling is registered on its headword, with an optional gloss.
+# Keep ambiguous senses, word boundaries and OK (also a state code) local to the entry.
 resume:이력서|résumé|resumé
-email|e-mail
 website|web site
 webpage|web page
 homepage|home page
 username|user name
 cellphone|cell phone
-wi-fi|WiFi
 t-shirt|tee shirt
 lightbulb|light bulb
+okay|OK
+backward|backwards
+whale-watching|whale watching
+mousepad|mouse pad
+meter:미터|metre
+license:면허|licence
+tire:타이어|tyre
+practice:연습하다|practise
+
+# Also interchangeable as individual tokens within an expression.
+@sentence
+cafe|café
+email|e-mail
+wi-fi|WiFi
 donut|doughnut
 goodbye|good-bye
-okay|OK
 coworker|co-worker
 startup|start-up
 nonprofit|non-profit
@@ -22,14 +33,11 @@ catalog|catalogue
 judgment|judgement
 toward|towards
 afterward|afterwards
-backward|backwards
 well-being|wellbeing
 hardworking|hard-working
-whale-watching|whale watching
 nonstop|non-stop
 jewelry|jewellery
 adviser|advisor
-mousepad|mouse pad
 watercolor|watercolour
 color|colour
 favorite|favourite
@@ -42,14 +50,64 @@ rumor|rumour
 honor|honour
 center|centre
 kilometer|kilometre
-meter:미터|metre
 defense|defence
-license:면허|licence
-tire:타이어|tyre
 organize|organise
 recognize|recognise
 apologize|apologise
 analyze|analyse
-practice:연습하다|practise
 traveler|traveller
 airplane|aeroplane
+
+# Only allow a variant in the same tense or number. These are not additional headwords.
+@inflected
+cafes|cafés
+emails|e-mails
+emailed|e-mailed
+emailing|e-mailing
+donuts|doughnuts
+goodbyes|good-byes
+coworkers|co-workers
+startups|start-ups
+nonprofits|non-profits
+theaters|theatres
+catalogs|catalogues
+judgments|judgements
+advisers|advisors
+watercolors|watercolours
+colors|colours
+colored|coloured
+coloring|colouring
+favorites|favourites
+neighbors|neighbours
+flavors|flavours
+flavored|flavoured
+flavoring|flavouring
+behaviors|behaviours
+rumors|rumours
+honors|honours
+honored|honoured
+honoring|honouring
+centers|centres
+centered|centred
+centering|centring
+kilometers|kilometres
+defenses|defences
+organizes|organises
+organized|organised
+organizing|organising
+recognizes|recognises
+recognized|recognised
+recognizing|recognising
+apologizes|apologises
+apologized|apologised
+apologizing|apologising
+analyzed|analysed
+analyzing|analysing
+travelers|travellers
+airplanes|aeroplanes
+traveled|travelled
+traveling|travelling
+canceled|cancelled
+canceling|cancelling
+labeled|labelled
+labeling|labelling

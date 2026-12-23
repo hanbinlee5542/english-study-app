@@ -103,6 +103,38 @@ it('F01 respects strict mode and the tense of common contractions',()=>{
  expect(check({...n,en:'This is free.'},q,"You don't have to pay.")).toBe('self')
  expect(check({...bank[0],en:'one'},question(bank[0],'spelling',bank),'1')).toBe('wrong')
 })
+it('F01, P04, P07 keeps reviewed spellings consistent across writing, blanks, dictation and speech',()=>{
+ const item={...bank[0],level:4,en:'Our neighbors traveled to the theater.'}
+ const british='Our neighbours travelled to the theatre.'
+ for(const type of ['write','dictate','speak','repeat','describe'] as const){
+  const q=question(item,type,bank)
+  expect(check(item,q,british),type).toBe('correct')
+  expect(check(item,q,british,true),type).toBe(type==='repeat'||type==='speak'?'correct':type==='dictate'?'wrong':'self')
+ }
+ const blank={...question(item,'blank',bank),gap:1}
+ expect(check(item,blank,'neighbours')).toBe('correct')
+ expect(check(item,blank,'neighbour')).toBe('wrong')
+ expect(check(item,blank,'neighbours',true)).toBe('wrong')
+ const input='Our neighbours travelled to the park.'
+ const diff=alignment(input,item.en)
+ expect(diff.filter(d=>d.type!=='same')).toEqual([{from:'park',to:'theater',type:'typo'}])
+ expect(diff[1]).toEqual({from:'neighbours',to:'neighbors',type:'same'})
+ expect(alignment(input,item.en,false,true).filter(d=>d.type!=='same')).toHaveLength(3)
+ expect(alignment('colour','color',true).find(d=>d.type!=='same')).toEqual({from:'u',to:'',type:'extra'})
+ expect(check({...item,en:"They don't like this color."},question(item,'write',bank),'They like this colour.')).toBe('wrong')
+})
+it('F01 never merges ambiguous homographs, arbitrary word boundaries or similar strings',()=>{
+ const item={...bank[0],level:4}
+ const dictation=question(item,'dictate',bank)
+ for(const [target,answer] of [
+  ['I love practice.','I love practise.'],['Please resume.','Please résumé.'],
+  ['The tire is flat.','The tyre is flat.'],['Time to work out.','Time to workout.'],
+  ['I will organize it.','I will organised it.'],['Try this color.','Try this xcolour.'],
+  ['We saw the analyses.','We saw the analyzes.'],['It says OK.','It says Oklahoma.']
+ ])expect(check({...item,en:target},dictation,answer),answer).toBe('wrong')
+ expect(check({...item,en:'A gray cat.'},dictation,'A grey cat.')).toBe('correct')
+ expect(check({...item,en:'A grey cat.'},dictation,'A gray cat.')).toBe('correct')
+})
 it('P04 accepts alternatives sharing the entire blank context and no other parts',()=>{
  const item={...bank[0],level:4,en:'Please call me tomorrow.',alt:['Please phone me tomorrow.','Please get in touch with me tomorrow.','Call me tomorrow.']}
  const q={...question(item,'blank',bank),gap:1}

@@ -1,4 +1,5 @@
 import {pictureData} from '../content/scenes'
+import {standardSpelling} from '../content/spelling'
 import type { Item, Question, Task, Attempt } from './model'
 
 import { asWords, normalize, tidy } from './normalize'
@@ -26,8 +27,8 @@ export function solutions(item:Item,q:Question){
 }
 export function imageConcepts(item:Item,answer:string){
  const concepts=pictureData(item.picture)?.concepts??item.keywords?.map(word=>[word])??[]
- const tokens=' '+normalize(answer).replace(/[^a-z0-9é:'-]+/g,' ').trim()+' '
- return concepts.map(group=>({label:group[0],found:group.find(term=>tokens.includes(' '+normalize(term)+' '))}))
+ const tokens=' '+standardSpelling(normalize(answer)).replace(/[^a-z0-9é:'-]+/g,' ').trim()+' '
+ return concepts.map(group=>({label:group[0],found:group.find(term=>tokens.includes(' '+standardSpelling(normalize(term))+' '))}))
 }
 export const isOpen=(type:Task)=>['describe','write','speak','meaning'].includes(type)
 
@@ -39,16 +40,20 @@ function standardizedNumbers(text:string){
   .replace(/\b[a-z]+\b/g,word=>{const n=quantities.indexOf(word);return n<0?word:String(n)})
 }
 export function semanticDifference(value:string,target:string){
- const a=standardizedNumbers(normalize(value)),b=standardizedNumbers(normalize(target))
+ const a=standardizedNumbers(standardSpelling(normalize(value))),b=standardizedNumbers(standardSpelling(normalize(target)))
  const negative=/\b(no|not|never|cannot|nothing|nobody|none|neither|nowhere|without)\b/
  const numbers=(s:string)=>s.match(/[+-]?\b\d+(?:\.\d+)?\b/g)?.join(' ')??''
  const positive=(s:string)=>s.replace(/\b(?:do|does|did) not\b/g,'').replace(/\bcannot\b/g,'can').replace(/\b(?:never|not|no)\b/g,'').replace(/\s+/g,' ').trim()
  if(negative.test(a)!==negative.test(b)&&positive(a)===positive(b))return 'negative'
  if(numbers(a)&&numbers(b)&&numbers(a)!==numbers(b))return 'number'
 }
+export function strictFor(type:Task,enabled:boolean){
+ return enabled&&!['choice','listen','order','speak','repeat','meaning'].includes(type)
+}
 export function check(item:Item,q:Question,value:string,strict=false):Attempt['result']{
  const answers=solutions(item,q)
- const exact=strict && !['choice','listen','order','speak','repeat','meaning'].includes(q.type)
+ const exact=strictFor(q.type,strict)
+ const expression=!exact&&item.level>1&&['write','repeat','speak','dictate','describe','blank'].includes(q.type)
  const norm=(v:string)=>{
   if(q.type==='meaning'){
    const compact=normalize(v).replaceAll(' ','')
@@ -56,7 +61,9 @@ export function check(item:Item,q:Question,value:string,strict=false):Attempt['r
    return item.level<=2?compact.replace(/(?<!\d)[~∼](?!\d)/g,''):compact
   }
   const text=normalize(v,exact)
-  return !exact&&item.level>=3&&['write','repeat','speak','dictate','describe'].includes(q.type)?standardizedNumbers(text):text
+  if(!expression)return text
+  const spelling=standardSpelling(text)
+  return item.level>=3&&q.type!=='blank'?standardizedNumbers(spelling):spelling
  }
  const actual=norm(value)
  if(actual&&answers.some(a=>norm(a)===actual))return 'correct'
@@ -77,14 +84,18 @@ export function alignment(input:string,target:string,letters=false,strict=false)
  const units=(s:string)=>letters?[...normalize(s,strict)]:asWords(normalize(s,strict)).filter(Boolean)
  const a=units(input),b=units(target)
  if(a.length*b.length>200000)return [{from:input,to:target,type:'typo'}]
+ // Keep the typed words for feedback, but don't flag accepted spellings
+ // as a second mistake when the learner missed a different word.
+ const key=(token:string)=>standardizedNumbers(standardSpelling(token))
+ const left=letters||strict?a:a.map(key),right=letters||strict?b:b.map(key)
  const grid=Array.from({length:a.length+1},(_,i)=>Array.from({length:b.length+1},(_,j)=>i+j))
  for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){
-  grid[i][j]=Math.min(grid[i-1][j]+1,grid[i][j-1]+1,grid[i-1][j-1]+Number(a[i-1]!==b[j-1]))
+  grid[i][j]=Math.min(grid[i-1][j]+1,grid[i][j-1]+1,grid[i-1][j-1]+Number(left[i-1]!==right[j-1]))
  }
  const out:Diff[]=[]
  let i=a.length,j=b.length
  while(i||j){
-  if(i && j && a[i-1]===b[j-1])out.push({from:a[--i],to:b[--j],type:'same'})
+  if(i && j && left[i-1]===right[j-1])out.push({from:a[--i],to:b[--j],type:'same'})
   else if(i && grid[i][j]===grid[i-1][j]+1)out.push({from:a[--i],to:'',type:'extra'})
   else if(j && grid[i][j]===grid[i][j-1]+1)out.push({from:'',to:b[--j],type:'missing'})
   else out.push({from:a[--i],to:b[--j],type:'typo'})

@@ -3,6 +3,7 @@ import {ArrowLeft,ChevronLeft,ChevronRight,Pause,Play,RotateCcw,Shuffle} from 'l
 import {useApp,useStudyTimer} from '../app'
 import { type Item } from '../domain/model'
 import {shuffle} from '../domain/plan'
+import {savedItem} from '../domain/senses'
 import {say,silence,voices} from '../voice'
 import {elapsedByDay} from '../domain/activity'
 import {rememberList,rememberedList,readPosition,rememberPosition} from '../storage/player'
@@ -16,7 +17,8 @@ export function Cards(){
   const prior=rememberedList(owner,view)
   return prior.length?prior:playlist
  })
- const list=useMemo(()=>ids.map(id=>items.get(id)).filter((i):i is Item=>!!i),[ids,items])
+ const list=useMemo(()=>ids.map(id=>items.get(id)).filter((i):i is Item=>!!i)
+   .map(i=>i.senses?savedItem(i,profile.meta[i.id]):i),[ids,items,profile.meta])
  const [position,setPosition]=useState(()=>audio?readPosition(owner,list.map(i=>i.id)):0)
  const [flip,setFlip]=useState(false),[playing,setPlaying]=useState(false)
  const [finished,setFinished]=useState(false),[ko,setKo]=useState(false)
@@ -62,7 +64,7 @@ export function Cards(){
    }
    run().catch(()=>{if(live){setPlaying(false);notify('음성 재생이 중단됐어요. 이 표현에서 다시 시작할 수 있어요.')}})
    return ()=>{live=false;window.removeEventListener('pagehide',interrupted);silence();setMarker([0,0]);setKo(false)}
- },[audio,playing,position,item?.id,profile.prefs.bilingual,owner,tick])
+ },[audio,playing,position,item?.id,item?.en,item?.ko,profile.prefs.bilingual,owner,tick])
  useEffect(()=>{
    const handler=(e:KeyboardEvent)=>{
     if(document.querySelector('dialog[open]')||e.target instanceof HTMLInputElement)return

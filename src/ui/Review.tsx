@@ -6,6 +6,7 @@ import {nextLabel} from '../domain/progress'
 import {Empty,Listen} from './primitives'
 import {correction,reviewRows,sourceQuestion} from '../domain/review'
 import {useable} from '../domain/plan'
+import {favoriteChange} from '../domain/senses'
 const category=['오늘 복습','오답노트','취약 영역','복습 예정','졸업 기록']
 export function Review(){
  const {progress,items,profile,go,start,time,route,setOverlay,changeMeta}=useApp()
@@ -66,7 +67,7 @@ export function Review(){
       <div className="spread">
        <button className="entry-main" onClick={()=>setOverlay({type:'detail',item})}><strong lang="en">{item.en}</strong><span>{item.ko}</span>
         <small>{skills[t.skill]} · Lv. {item.level} · 오답 {t.errors.length}회</small></button>
-       <div className="row entry-tools"><Listen phrase={item.en}/><button className="icon" aria-pressed={!!favorite} aria-label="즐겨찾기" onClick={()=>changeMeta(t.item,{favorite:!favorite,saved:!!profile.meta[t.item]?.saved||!favorite})}><Star size={20} fill={favorite?'#ffbc46':'none'} color={favorite?'#ecaa34':'currentColor'}/></button>
+       <div className="row entry-tools"><Listen phrase={item.en}/><button className="icon" aria-pressed={!!favorite} aria-label="즐겨찾기" onClick={()=>changeMeta(t.item,favoriteChange(item,profile.meta[t.item]))}><Star size={20} fill={favorite?'#ffbc46':'none'} color={favorite?'#ecaa34':'currentColor'}/></button>
        <button className="icon" disabled={!useable(item,selected.type)} onClick={()=>review([row])} aria-label="이 문제 복습"><Play size={18}/></button></div>
       </div>
       <div className="row wrap">

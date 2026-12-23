@@ -1,6 +1,7 @@
 import { useLayoutEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { Bookmark, ChevronRight, X, Volume2, Pause } from 'lucide-react'
 import type { Item } from '../domain/model'
+import { isSavedSense } from '../domain/senses'
 import { useApp } from '../app'
 import { say, silence } from '../voice'
 export function Dialog({title,children,close,wide=false}:{title:string,children:ReactNode,close:()=>void,wide?:boolean}){
@@ -33,8 +34,10 @@ export function Listen({phrase,speed=1,label='발음 듣기',className='sound ic
 }
 export function Save({item}:{item:Item}){
  const {profile,toggleSave}=useApp()
- const saved=!!profile.meta[item.id]?.saved
- return <button type="button" className={'icon save'+(saved?' saved':'')} title={saved?'단어장에서 빼기':'단어장에 저장'} aria-label={saved?'단어장에서 빼기':'단어장에 저장'} aria-pressed={saved} onClick={()=>toggleSave(item)}><Bookmark size={21} fill={saved?'currentColor':'none'}/></button>
+ const meta=profile.meta[item.id]
+ const saved=isSavedSense(item,meta)
+ const label=saved?'단어장에서 빼기':meta?.saved?'이 뜻으로 저장':'단어장에 저장'
+ return <button type="button" className={'icon save'+(saved?' saved':'')} title={label} aria-label={label} aria-pressed={saved} onClick={()=>toggleSave(item)}><Bookmark size={21} fill={saved?'currentColor':'none'}/></button>
 }
 export function LinkRow({icon,heading,note,onClick}:{icon:ReactNode,heading:string,note?:string,onClick:()=>void}){
  return <button className="link-row" onClick={onClick}>{icon}<span><strong>{heading}</strong>{note&&<small>{note}</small>}</span><ChevronRight size={18}/></button>

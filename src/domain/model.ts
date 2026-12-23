@@ -47,7 +47,7 @@ export const itemSchema=z.object({
 export type Item=z.infer<typeof itemSchema>
 const metaSchema=z.object({
  updated:time,saved:z.boolean(),favorite:z.boolean(),known:z.boolean(),folder:text,tags:z.array(text),memo:text,
- manual:z.int().min(0).max(5).nullable(),custom:itemSchema.optional(),deleted:z.boolean().optional()
+ manual:z.int().min(0).max(5).nullable(),sense:text.min(1).optional(),custom:itemSchema.optional(),deleted:z.boolean().optional()
 })
 export type Meta=z.infer<typeof metaSchema>
 export function emptyMeta():Meta{

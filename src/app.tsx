@@ -3,6 +3,7 @@ import {baseItems,createLibrary} from './content/bank'
 import {type Prefs,type Item,type Meta,type Config,type Session,uid} from './domain/model'
 import {creditTime,StudyClock,type TimeTarget} from './domain/activity'
 import {buildProgress} from './domain/progress'
+import {bookmark,isSavedSense} from './domain/senses'
 import {begin,setSession} from './domain/session'
 import {question,testQuestion,type StudyPlan} from './domain/plan'
 import {silence} from './voice'
@@ -52,9 +53,10 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
    void flush().then(()=>notify(message)).catch(()=>{})
  }
  const toggleSave=(i:Item)=>{
-   const saved=!profile.meta[i.id]?.saved
-   changeMeta(i.id,{saved})
-   notifyStored(saved?'단어장에 저장했어요.':'단어장에서 뺐어요.')
+   const meta=profile.meta[i.id]
+   const remove=isSavedSense(i,meta)
+   changeMeta(i.id,remove?{saved:false}:bookmark(i))
+   notifyStored(remove?'단어장에서 뺐어요.':meta?.saved?'단어장에 표시할 뜻을 바꿨어요.':'단어장에 저장했어요.')
  }
  const collect=useMemo(createLibrary,[])
  const bank=useMemo(()=>collect(profile.meta),[collect,profile.meta])

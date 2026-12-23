@@ -1,10 +1,26 @@
-import type {Config, Item, Sense} from './model'
+import type {Config, Item, Meta, Sense} from './model'
 
 /** Keep one headword ID. A question retains the gloss in use when it was created. */
 export function inSense(item:Item,gloss?:string):Item{
  if(!gloss||gloss===item.ko)return item
  const sense=item.senses?.find(s=>s.ko===gloss)
  return sense?{...item,related:undefined,tip:undefined,variants:undefined,...sense}:item
+}
+
+// A bookmark points to one dictionary sense. Older bookmarks used the first.
+export function savedItem(item:Item,meta?:Meta){
+ if(!item.senses?.length||!meta?.saved)return item
+ const match=item.senses.find(s=>s.ko===meta.sense)??item.senses[0]
+ return inSense(item,match.ko)
+}
+export function isSavedSense(item:Item,meta?:Meta){
+ return !!meta?.saved&&savedItem(item,meta).ko===item.ko
+}
+export function bookmark(item:Item){
+ return {saved:true,...(item.senses?.length?{sense:item.ko}:{})}
+}
+export function favoriteChange(item:Item,meta?:Meta){
+ return {favorite:!meta?.favorite,...(!meta?.saved&&!meta?.favorite?bookmark(item):{})}
 }
 
 export function allMeanings(item:Item){

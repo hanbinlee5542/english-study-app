@@ -5,6 +5,7 @@ import { emptyMeta, grades,mastery,skills,taskLabel, type Meta,type Item,type Ta
 import { nextLabel,summarize } from '../domain/progress'
 import {shuffle} from '../domain/plan'
 import {searchLibrary} from '../domain/library'
+import {bookmark,favoriteChange,savedItem} from '../domain/senses'
 import {Grammar} from './Grammar'
 import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
 import { Explanation } from './Feedback'
@@ -25,10 +26,10 @@ export function Words(){
  const isGrammar=tab===4
  const saved=useMemo(()=>Object.entries(p.meta).flatMap(([id,m])=>{
   const item=items.get(id)
-  return m.saved&&item?[item]:[]
+  return m.saved&&item?[savedItem(item,m)]:[]
  }).sort((a,b)=>p.meta[b.id].updated-p.meta[a.id].updated),[p.meta,items])
  const all=tab===5
- const source=all?bank:saved
+ const source=useMemo(()=>all?bank.map(i=>i.senses?savedItem(i,p.meta[i.id]):i):saved,[all,bank,saved,p.meta])
  const folders=useMemo(()=>[...new Set(saved.map(i=>p.meta[i.id].folder))],[p.meta,saved])
  const tags=useMemo(()=>[...new Set(saved.flatMap(i=>p.meta[i.id].tags))],[p.meta,saved])
  const folder=folders.includes(folderFilter)?folderFilter:''
@@ -112,6 +113,7 @@ export function Detail({item,close}:{item:Item,close:()=>void}){
 function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,earlier?:Item,back:()=>void,inspect:(other:Item)=>void}){
  const {profile:p,progress,changeMeta,start,route}=useApp()
  const m=p.meta[item.id]??emptyMeta()
+ const stored=savedItem(item,m)
  const [editing,setEditing]=useState<Meta|null>(null)
  const [memo,setMemo]=useState(m.memo),[folder,setFolder]=useState(m.folder),[tags,setTags]=useState(m.tags.join(', '))
  const [ko,setKo]=useState(item.ko),[example,setExample]=useState(item.example??'')
@@ -130,7 +132,7 @@ function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,e
    setEditing(m)
  }
  const save=()=>{
-   changeMeta(item.id,{saved:true,folder:folder.trim()||'기본',memo,tags:[...new Set(tags.split(/[,#]/).map(t=>t.trim()).filter(Boolean))],
+   changeMeta(item.id,{...(!editing?.saved?bookmark(item):{}),folder:folder.trim()||'기본',memo,tags:[...new Set(tags.split(/[,#]/).map(t=>t.trim()).filter(Boolean))],
     ...(editing?.custom?{custom:{...editing.custom,ko:ko.trim(),example:example.trim()}}:{})},editing??undefined)
    setEditing(null)
    close()
@@ -141,7 +143,7 @@ function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,e
     {earlier&&!editing&&<button type="button" className="text-action accent back-word" onClick={back}><ArrowLeft size={17}/><span>이전 표현 · {earlier.en} ({earlier.ko})</span></button>}
     <div className="spread wrap">
      <h2 lang="en">{item.en}</h2>
-     <div className="row entry-tools"><Listen phrase={item.en}/><button type="button" aria-label="즐겨찾기" aria-pressed={m.favorite} className="icon" onClick={()=>changeMeta(item.id,{favorite:!m.favorite,saved:m.saved||!m.favorite})}><Star size={20} fill={m.favorite?'#ffbc46':'none'} color={m.favorite?'#ecaa34':'currentColor'}/></button><Save item={item}/></div>
+     <div className="row entry-tools"><Listen phrase={item.en}/><button type="button" aria-label="즐겨찾기" aria-pressed={m.favorite} className="icon" onClick={()=>changeMeta(item.id,favoriteChange(item,m))}><Star size={20} fill={m.favorite?'#ffbc46':'none'} color={m.favorite?'#ecaa34':'currentColor'}/></button><Save item={item}/></div>
     </div>
     {editing?<form className="stack" onSubmit={e=>{e.preventDefault();save()}}>
      {m.custom&&<><label>뜻 또는 해석<input value={ko} maxLength={3000} onChange={e=>setKo(e.target.value)}/></label><label>예문<input value={example} maxLength={3000} onChange={e=>setExample(e.target.value)}/></label></>}
@@ -152,6 +154,7 @@ function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,e
      <div className="actions"><button type="button" className="minor" onClick={()=>setEditing(null)}>취소</button><button className="primary">단어장에 저장</button></div>
     </form>:<>
      <div><p>{item.ko||'뜻을 추가한 뒤 문제로 연습할 수 있어요.'}</p><small>Lv. {item.level} · {m.custom?'직접 추가':grades[item.grade]+' · '+item.topic}</small></div>
+     {stored.ko!==item.ko&&<small>저장된 뜻은 ‘{stored.ko}’예요. 북마크를 누르면 지금 보고 있는 뜻으로 바뀌어요.</small>}
      <div className="spread wrap"><span className="sub">{m.saved?m.folder:''} {m.tags.map(t=>' #'+t)}</span>
       <button className="text-action accent" onClick={startEditing}><Pencil size={15}/> {m.custom?'뜻 · ':''}폴더 · 메모 편집</button></div>
      {m.memo&&<blockquote>{m.memo}</blockquote>}

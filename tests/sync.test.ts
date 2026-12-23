@@ -82,11 +82,14 @@ test('D03–06 PostgreSQL migration, offline reverse order, RLS and self deletio
  const second=await exchange(initialProfile(),emptyStamp(),rpc)
  expect(second.profile.sessions[s.id]).toEqual(initial.sessions[s.id])
  const p1=answerAt(first.profile,'wrong',1000),p2=answerAt(second.profile,item.en,4000)
+ p1.meta={...p1.meta,'base-bank':{...emptyMeta(),saved:true,memo:'산책 중 본 강',updated:4}}
+ p2.meta={...p2.meta,'base-bank':{...emptyMeta(),saved:true,sense:'강둑',updated:2}}
  p1.seconds={'2026-12-23-A':10};p2.seconds={'2026-12-23-B':20}
  const pushed=await exchange(p2,second.stamp,rpc)
  const reconciled=await exchange(p1,first.stamp,rpc)
  const after=await exchange(pushed.profile,pushed.stamp,rpc)
  expect(after.profile).toEqual(reconciled.profile)
+ expect(after.profile.meta['base-bank']).toMatchObject({saved:true,sense:'강둑',memo:'산책 중 본 강'})
  expect(after.profile.seconds).toEqual({'2026-12-23-A':10,'2026-12-23-B':20})
  expect(changes(after.stamp.base,after.profile)).toEqual({})
  expect(Object.keys(after.profile.attempts)).toHaveLength(2)

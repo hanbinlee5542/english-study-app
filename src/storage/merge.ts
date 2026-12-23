@@ -108,7 +108,8 @@ function latest<T extends {updated:number}>(a:T,b:T){
 }
 function mergeFields<T extends {updated:number}>(local:T,remote:T,base:T|undefined):T{
  const result={...latest(local,remote)}
- for(const k of Object.keys(local) as (keyof T)[]){
+ const fields=new Set([...Object.keys(local),...Object.keys(remote)] as (keyof T)[])
+ for(const k of fields){
    if(k==='updated')continue
    if(same(local[k],base?.[k]))result[k]=remote[k]
    else if(same(remote[k],base?.[k]))result[k]=local[k]

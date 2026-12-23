@@ -2,6 +2,7 @@ import { useMemo,useState } from 'react'
 import { ArrowLeft, Download, Share2, Upload, Check } from 'lucide-react'
 import {useApp} from '../app'
 import {extractForms} from '../content/forms'
+import {bookmark,inSense} from '../domain/senses'
 import { type Item,type Meta,emptyMeta,uid,dateKey } from '../domain/model'
 import { SheetError,maxRows,parseSheet, splitText, columns, fields, detectColumns, hasHeader, normalizeTerm, levelOf, exportGroups,makeRows, toCSV,toXLSX, type Row } from '../storage/sheet'
 import { downloadFile } from '../storage/db'
@@ -111,7 +112,8 @@ export function ImportDialog({close}:{close:()=>void}){
    return data.slice(header?1:0).map((cells,i)=>{
     const values=Object.fromEntries(columns.map((field,j)=>[field,cells[mapping[j]]?.trim()??''])) as Row
     const key=normalizeTerm(changes[i]?.en??values.en)
-    const base=lookup.get(key)
+    const term=lookup.get(key)
+    const base=term?inSense(term,(changes[i]?.ko??values.ko).trim()):undefined
     const row={...values,ko:values.ko||base?.ko||'',...changes[i]}
     const duplicate=seen.has(key)||saved.has(key)
     const problem=!key||!/[a-z]/i.test(key)?'영문 확인':Object.values(row).some(v=>v.includes('\u0000'))?'문자 확인':Object.values(row).some(v=>v.length>3000)?'길이 초과':duplicate?'중복':''
@@ -163,7 +165,7 @@ export function ImportDialog({close}:{close:()=>void}){
     const custom=!base||en.trim()!==base.en||ko.trim()!==base.ko||!!example&&example!==base.example
     const id=!custom&&base?base.id:'user-'+uid()
     const m=p.meta[id]??emptyMeta()
-    entries[id]={...m,updated:Date.now(),saved:true,folder:row.folder.trim()||folder.trim()||'기본',
+    entries[id]={...m,updated:Date.now(),...(!custom&&base?bookmark(base):{saved:true}),folder:row.folder.trim()||folder.trim()||'기본',
      tags:row.tags.split(/[,#]/).map(t=>t.trim()).filter(Boolean),
      ...(custom?{custom:{id,en:en.trim(),ko:ko.trim(),example:example.trim(),topic:'내 자료',grade:base?.grade??1,level:levelOf(en)}}:{})}
   }

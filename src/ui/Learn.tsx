@@ -14,7 +14,7 @@ export function Learn(){
  const change=(fields:Partial<Config>)=>changePrefs({config:{...c,...fields}})
  const pool=useMemo(()=>filterItems(bank,c),[bank,c])
  const estimate=p.prefs.assessed??1
- const preview=useMemo(()=>plan({pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:c.grade??estimate}),[pool,progress,p.meta,c,estimate])
+ const preview=useMemo(()=>plan({pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:c.grade??estimate,scope:c}),[pool,progress,p.meta,c,estimate])
  const count=preview.rows.length
  const desc=c.topic||c.query||levels[c.level-1]
  const setLevel=(level:number)=>{

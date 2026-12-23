@@ -1,4 +1,4 @@
-import type {Config, Item, Meta, Sense} from './model'
+import type {Attempt, Config, Item, Meta, Sense} from './model'
 
 /** Keep one headword ID. A question retains the gloss in use when it was created. */
 export function inSense(item:Item,gloss?:string):Item{
@@ -27,11 +27,40 @@ export function allMeanings(item:Item){
  return item.senses?.flatMap(s=>[s.ko,...s.meanings])??[item.ko,...(item.meanings??[])]
 }
 
-export function forTopic(item:Item,config:Pick<Config,'topic'|'grade'>,query:string):Item|undefined{
- const matches=(s:Item|Sense)=>(!config.topic||s.topic===config.topic||s.topics?.includes(config.topic))&&
+export type SenseScope=Pick<Config,'topic'|'grade'|'query'>
+type Condition=Pick<Config,'topic'|'grade'>
+function matches(s:Item|Sense,en:string,config:Condition,query:string){
+ return (!config.topic||s.topic===config.topic||s.topics?.includes(config.topic))&&
    (config.grade===null||s.grade===config.grade)&&
-   (!query||[item.en,s.ko,s.context,s.topic,s.example,s.exampleKo,...(s.meanings??[]),...(s.topics??[])].some(t=>t?.toLowerCase().includes(query)))
- if(matches(item))return item
- const match=item.senses?.find(matches)
- if(match)return inSense(item,match.ko)
+   (!query||[s.en??en,s.ko,s.context,s.topic,s.example,s.exampleKo,...(s.meanings??[]),...(s.topics??[])].some(t=>t?.toLowerCase().includes(query)))
+}
+export function matchingSenses(item:Item,config:Condition,query:string){
+ const choices=item.senses?.filter(s=>matches(s,item.en,config,query))??[]
+ if(query&&choices.length>1){
+  // An exact Korean gloss takes priority over incidental matches in examples.
+  const exact=choices.filter(s=>[s.ko,...s.meanings].some(gloss=>gloss.toLowerCase()===query))
+  if(exact.length)return exact
+ }
+ return choices
+}
+export function forTopic(item:Item,config:Condition,query:string):Item|undefined{
+ if(!item.senses?.length)return matches(item,item.en,config,query)?item:undefined
+ const first=matchingSenses(item,config,query)[0]
+ if(first)return inSense(item,first.ko)
+}
+
+// The headword still has one schedule per skill. Between scheduled reviews,
+// let other meanings within the selected topic and grade come up as well.
+export function nextSense(item:Item,choices:Sense[],estimate:number|null|undefined,meta?:Meta,history:Attempt[]=[]){
+ if(!choices.length)return item
+ const primary=item.senses?.[0].ko
+ const latest=history.at(-1)
+ const prior=latest?.sense??primary
+ const preferred=latest?.rating===1?prior:meta?.saved?meta.sense??primary:undefined
+ const seen=new Map<string,number>()
+ for(const a of history)seen.set(a.sense??primary??item.ko,a.time)
+ const distance=(s:Sense)=>estimate==null?0:Math.abs(s.grade-estimate)
+ const order=(s:Sense)=>s.ko===preferred&&(!seen.has(s.ko)||latest?.rating===1)?0:!seen.has(s.ko)?1:2
+ const ranked=[...choices].sort((a,b)=>order(a)-order(b)||(seen.get(a.ko)??0)-(seen.get(b.ko)??0)||distance(a)-distance(b))
+ return inSense(item,ranked[0].ko)
 }

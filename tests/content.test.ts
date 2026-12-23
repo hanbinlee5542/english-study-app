@@ -3,8 +3,9 @@ import {readFileSync} from 'node:fs'
 import {grammarIndex,grammar} from '../src/content/grammar'
 import {decodeLessons} from '../src/content/lessons'
 import {baseItems,loadLexicon,loadLessons} from '../src/content/bank'
-import {itemSchema,initialConfig,initialProfile,levels,profileSchema} from '../src/domain/model'
-import {filterItems,question} from '../src/domain/plan'
+import {emptyMeta,itemSchema,initialConfig,initialProfile,levels,profileSchema,type Profile} from '../src/domain/model'
+import {filterItems,question,plan} from '../src/domain/plan'
+import {buildProgress} from '../src/domain/progress'
 import {begin,setSession,submit,next,edit} from '../src/domain/session'
 import {inSense} from '../src/domain/senses'
 import {relatedTo,similarTerms} from '../src/domain/relations'
@@ -372,4 +373,44 @@ it('F01, F04 distinguishes auxiliary verbs, city names and possessives',()=>{
  for(const item of baseItems.filter(i=>i.pattern==='task-repeat')){
   expect(notation(item.en).find(v=>v.short==="I'd"),item.id).toHaveProperty('long','I had')
  }
+})
+it('L03–05, R01 rotates meanings between reviews and only schedules a matching sense',()=>{
+ const entry=findWord('bank')!
+ const natural=inSense(entry,'강둑')
+ const fixed=Date.UTC(2026,10,12,13)
+ function exercise(p:Profile,when:number,opts:Partial<typeof initialConfig>={},estimate=1){
+   const scope={...initialConfig,...opts}
+   const pool=filterItems([entry],scope)
+   return plan({pool,size:1,ratio:100,types:['meaning'],meta:p.meta,progress:buildProgress(p.attempts),scope,now:when,grade:estimate})
+ }
+ function attempt(sense:string,answer:string){
+   const q=question(inSense(entry,sense),'meaning',baseItems)
+   const s=begin('한 단어의 두 가지 뜻',[q])
+   return submit(edit(setSession(initialProfile(),s),s.id,{draft:answer}),s.id,q.id,entry,false,fixed)
+ }
+ const p=attempt('강둑','강둑')
+ const due=+buildProgress(p.attempts).ordered[0].card.due
+ expect(due).toBeGreaterThan(fixed)
+ expect(exercise(initialProfile(),fixed).rows[0].item.ko).toBe('은행')
+ expect(exercise(initialProfile(),fixed,{},3).rows[0].item.ko).toBe('강둑')
+ expect(exercise(p,fixed+1).rows[0].item.ko).toBe('은행')
+ const actual=exercise(p,due+1)
+ expect(actual.rows[0].item.ko).toBe('강둑')
+ expect(actual.scheduled).toBe(1)
+ for(const opts of [{grade:1},{topic:'여행'},{query:'은행'}]){
+  const result=exercise(p,due+1,opts)
+  expect(result.scheduled).toBe(0)
+  expect(result.rows[0].item.ko).toBe('은행')
+  expect(result.fresh).toBe(0)
+ }
+ expect(exercise(p,due+1,{grade:1,topic:'자연'}).rows).toHaveLength(0)
+ const wrong=attempt('강둑','은행')
+ expect(exercise(wrong,fixed+1).rows[0].item.ko).toBe('강둑')
+ const pref=initialProfile()
+ pref.meta[entry.id]={...emptyMeta(),saved:true,sense:natural.ko}
+ expect(exercise(pref,fixed).rows[0].item.ko).toBe('강둑')
+ expect(exercise(pref,fixed,{grade:1}).rows[0].item.ko).toBe('은행')
+ const retry=exercise(attempt('은행','은행'),fixed+1)
+ expect(retry.rows[0].item.ko).toBe('강둑')
+ expect(retry.fresh).toBe(0)
 })

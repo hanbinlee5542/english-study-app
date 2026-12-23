@@ -2,7 +2,7 @@ import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } f
 import { type Progress, type Track } from './progress'
 import {diverseFresh} from './selection'
 import {pickOptions,chooseForTest,spellingCue,sample} from './catalog'
-import {forTopic,inSense} from './senses'
+import {forTopic,inSense,matchingSenses,nextSense,type SenseScope} from './senses'
 import { asWords,tidy } from './grade'
 
 export function shuffle<T>(input:T[]){
@@ -46,10 +46,19 @@ export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:nu
  return {id:uid(),item:item.id,...(personal?{personal}:{}),...(type==='spelling'?{cue:spellingCue(item,bank)}:{}),...(item.senses?{sense:item.ko}:{}),type,retry,choices,words,gap}
 }
 export type StudyPlan={rows:{item:Item,type:Task,gap?:number}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}
-type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean}
+type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean,scope?:SenseScope}
 
-export function plan({pool,types,size,ratio,progress,meta,grade,recommended=false,now=Date.now()}:Options):StudyPlan{
- const source=new Map(pool.map(i=>[i.id,i]))
+export function plan({pool,types,size,ratio,progress,meta,grade,recommended=false,now=Date.now(),scope}:Options):StudyPlan{
+ const source=new Map<string,Item>()
+ const allowed=new Map<string,Set<string>>()
+ const query=scope?.query.trim().toLowerCase()??''
+ for(const i of pool){
+   if(!scope||!i.senses?.length){source.set(i.id,i);continue}
+   const choices=matchingSenses(i,scope,query)
+   if(!choices.length)continue
+   allowed.set(i.id,new Set(choices.map(s=>s.ko)))
+   source.set(i.id,nextSense(i,choices,grade,meta[i.id],progress.history.get(i.id)))
+ }
  const target=size||10
  const due:Track[]=[]
  const seen=new Set<string>()
@@ -58,15 +67,18 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
  for(const entry of progress.due(now)){
    const i=source.get(entry.item)
    if(!i||seen.has(i.id))continue
+   const previous=entry.attempts.at(-1)?.sense??i.senses?.[0]?.ko
+   if(previous&&allowed.has(i.id)&&!allowed.get(i.id)!.has(previous))continue
    const possible=recommended&&useable(i,entry.last)?[entry.last]:selection(i).filter(t=>skillOf[t]===entry.skill)
    if(!possible.length)continue
+   if(previous&&(scope||recommended))source.set(i.id,inSense(i,previous))
    due.push(entry)
    dueTypes.set(i.id,possible.includes(entry.last)?entry.last:possible[0])
    seen.add(i.id)
  }
  const rank=(i:Item)=>(meta[i.id]?.known?20:0)+(grade==null?0:Math.abs(i.grade-grade))
  const buckets=new Map<number,Item[]>(),other:Item[]=[]
- for(const i of pool){
+ for(const i of source.values()){
   if(seen.has(i.id)||!types.some(t=>useable(i,t)))continue
   if(progress.history.has(i.id)){other.push(i);continue}
   const priority=rank(i)
@@ -75,7 +87,7 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
  }
  const fresh=diverseFresh(buckets,target,source,progress.all)
  other.sort((a,b)=>Number(!!meta[a.id]?.known)-Number(!!meta[b.id]?.known)||progress.history.get(a.id)!.at(-1)!.time-progress.history.get(b.id)!.at(-1)!.time)
- const review=[...due.map(t=>recommended?inSense(source.get(t.item)!,t.attempts.at(-1)?.sense):source.get(t.item)!),...other]
+ const review=[...due.map(t=>source.get(t.item)!),...other]
  const overdue=due.filter(t=>t.card.due.getTime()<now-86400000).length
  const expected=Math.round(target*(ratio===-1?(overdue>=target?.8:overdue>=target/2?.6:.4):ratio/100))
  const nr=Math.min(review.length,Math.max(expected,target-fresh.length))

@@ -34,7 +34,7 @@ export function Home(){
  const rec=useMemo(()=>{
   const types=suggested(level)
   const pool=filterItems(bank,{...prefs.config,types,topic:'',query:''}).filter(i=>!i.id.startsWith('user-'))
-  return plan({pool,progress,types,grade,meta:p.meta,ratio:prefs.config.review,size:10,recommended:prefs.config.grade===null,now:time})
+  return plan({pool,progress,types,grade,meta:p.meta,ratio:prefs.config.review,size:10,recommended:prefs.config.grade===null,now:time,scope:{grade:prefs.config.grade,topic:'',query:''}})
  },[progress,bank,level,p.meta,grade,prefs.config.review,prefs.config.grade,due.length])
  const reason=!rec.rows.length?'설정한 수준의 문제가 없어요.':rec.scheduled?
     '복습할 때가 된 표현 '+rec.scheduled+'개를 담았어요.':rec.reviews?
@@ -47,7 +47,7 @@ export function Home(){
  function choose(i:number){
    const choice=quick[i]
    const pool=filterItems(bank,{...prefs.config,level:choice.level,types:choice.types,topic:'',query:''}).filter(i=>!i.id.startsWith('user-'))
-   const set=plan({pool,progress,types:choice.types,grade,meta:p.meta,ratio:prefs.config.review,size:10})
+   const set=plan({pool,progress,types:choice.types,grade,meta:p.meta,ratio:prefs.config.review,size:10,scope:{grade:prefs.config.grade,topic:'',query:''}})
    if(!set.rows.length){notify('선택한 어휘 수준의 문제가 없어요. 학습 > 세부 설정에서 조정해 주세요.');go('learn','settings');return}
    start(choice.title,set.rows)
  }

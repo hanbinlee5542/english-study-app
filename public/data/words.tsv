@@ -4,7 +4,7 @@
 0	일상	명사	door	문	dɔɹ		Our house has a red door.	우리 집은 문이 빨간색이에요.
 0	일상	명사	wall	벽	wɔl		The clock is on the wall.	시계가 벽에 걸려 있어요.	시계가 벽에 붙어 있으므로 on the wall이라고 해요.	a brick wall 벽돌담
 0	일상	명사	floor	바닥/층	flɔɹ		My bag is on the floor.	가방이 바닥에 있어요.
-0	일상	명사	chair	의자	tʃɛɹ		We need a table and two chairs.	탁자 하나와 의자 두 개가 필요해요.
+0	일상	명사	chair	의자	tʃɛɹ	[["0","일상","명사","의자","앉을 때 쓰는 가구","We need a table and two chairs.","탁자 하나와 의자 두 개가 필요해요.",""],["4","직장/사회","명사","의장/위원장/회장","회의를 진행하는 사람","The chair opened the meeting.","의장이 회의를 시작했어요.",""],["5","직장/사회","동사","주재하다/사회를 보다","토론이나 회의를 이끌 때","Will you chair the discussion?","토론을 진행해 주실래요?",""]]
 0	일상	명사	table	탁자/식탁/테이블	ˈteɪbəl		We need a table and two chairs.	탁자 하나와 의자 두 개가 필요해요.
 0	일상	명사	bed	침대	bɛd		There's a small bed in my room.	제 방에는 작은 침대가 있어요.
 0	일상	명사	bag	가방	bæɡ		My bag is on the floor.	가방이 바닥에 있어요.
@@ -187,7 +187,7 @@
 1	일상	동사	say	말하다	seɪ		Could you say that again?	다시 한번 말해 주시겠어요?
 1	일상	동사	speak	말하다/이야기하다	spik		Please speak slowly.	천천히 말씀해 주세요.	언어를 말할 수 있다고 할 때 speak English처럼 써요.
 1	일상	동사	tell	말해 주다/알려주다	tɛl		Could you tell me the way to the library?	도서관 가는 길을 알려 주실래요?
-1	일상	동사	talk	이야기하다/대화하다	tɔk		Can we talk later?	나중에 이야기할 수 있을까요?
+1	일상	동사	talk	이야기하다/대화하다	tɔk	[["1","일상","동사","이야기하다/대화하다","상대방과 말을 주고받을 때","Can we talk later?","나중에 이야기할 수 있을까요?",""],["3","학교/직장","명사","강연/발표","청중 앞에서 주제를 설명하는 행사","She gave a talk on public health.","그녀는 공중 보건에 관해 강연했어요.",""],["4","사회/직장","명사","회담/협상","서로 다른 입장의 대표들이 공식적으로 만날 때","The peace talks lasted all week.","평화 회담이 한 주 내내 이어졌어요.",""]]
 1	일상	동사	ask	묻다/물어보다/질문하다	æsk	[["1","일상","동사","묻다/물어보다/질문하다","길을 알아볼 때","Let's ask someone for directions.","누군가에게 길을 물어봐요.",""],["1","학교","동사","질문하다/묻다/물어보다","교실에서 궁금한 점","Can I ask a question?","질문 하나 해도 될까요?",""],["2","일상/직장","동사","요청하다/부탁하다/청하다","작은 부탁","May I ask a favor?","부탁 하나 드려도 될까요?",""]]
 1	일상	동사	answer	대답하다/답하다/답변하다	ˈænsɚ	[["1","일상","동사","대답하다/답하다/답변하다","질문에 응할 때","Please answer my question.","제 질문에 답해 주세요.",""],["1","학교/사회","명사","대답/정답/답/해답","문제를 풀 때","I know the answer.","정답을 알아요.",""]]
 1	일상	동사	know	알다	noʊ		Do you know your neighbors?	이웃들을 아세요?
@@ -203,7 +203,7 @@
 1	일상/직장	동사	work	일하다/근무하다	wɝk	[["1","일상/직장","동사","일하다/근무하다","직장 생활","I work at a library.","도서관에서 일해요.",""],["2","사회","명사","일/업무/작업","바쁜 하루","We have a lot of work today.","오늘은 일이 많아요.",""],["2","기술/일상","동사","작동하다/되다/동작하다","기계의 상태","Does this camera still work?","이 카메라 아직 작동해요?",""]]
 1	일상	동사	play	놀다/경기하다/연주하다	pleɪ		The kids play outside in the yard.	아이들은 밖에 나가 마당에서 놀아요.
 1	일상	동사	try	시도하다/노력하다	tɹaɪ		I want to try this game.	이 게임을 해 보고 싶어요.
-1	일상	동사	find	찾다/발견하다	faɪnd		I can't find my other sock.	양말 한 짝을 못 찾겠어요.
+1	일상	동사	find	찾다/발견하다	faɪnd	[["1","일상","동사","찾다/발견하다","어디에 두었는지 모르는 물건","I can't find my other sock.","양말 한 짝을 못 찾겠어요.",""],["3","감정/사회","동사","여기다/느끼다/판단하다/생각하다","사람이나 사물에 대해 평가할 때","I find the story confusing.","저는 그 이야기가 헷갈려요.",""]]
 1	일상/기술	동사	use	사용하다/쓰다/이용하다	juz	[["1","일상/기술","동사","사용하다/쓰다/이용하다","도구를 쓸 때","Can I use your pen?","펜을 써도 될까요?","juz"],["2","학교/기술","명사","사용/용도/이용","도구의 쓰임","This tool has more than one use.","이 도구에는 여러 가지 용도가 있어요.","jus"]]
 0	일상	동사	open	열다/펴다	ˈoʊpən	[["0","일상","동사","열다/펴다","문이나 물건","Please open the door.","문을 열어 주세요.",""],["1","쇼핑/일상","형용사","열린/열려 있는/영업 중인","가게의 상태","Is the store still open?","가게가 아직 열려 있나요?",""]]
 1	일상	동사	close	닫다/닫히다	kloʊz	[["1","일상","동사","닫다/닫히다","창문을 열었다가","Please close the window.","창문을 닫아 주세요.","kloʊz"],["2","여행","형용사","가까운/근처의","거리","The hotel is close to the beach.","호텔이 해변에서 가까워요.","kloʊs"],["2","감정","형용사","친한/가까운/친밀한","친구 사이","We're close friends.","우린 친한 친구예요.","kloʊs"]]
@@ -235,7 +235,7 @@
 1	일상/직장	동사	carry	나르다/들고 가다	ˈkæɹi		Help me move this chair and carry the boxes.	이 의자를 옮기고 상자들을 나르는 걸 도와주세요.
 1	일상	동사	show	보여주다/보이다	ʃoʊ	[["1","일상","동사","보여주다/보이다","사진 공유","Can I show you my photos?","내 사진 보여 줄까?",""],["2","취미/사회","명사","공연/쇼/방송","무대 위 행사","The show starts at seven.","공연은 7시에 시작해요.",""]]
 1	일상	동사	hold	잡다/들다/쥐다/붙들다	hoʊld	[["1","일상","동사","잡다/들다/쥐다/붙들다","손에서 물건을 놓지 않을 때","Can you hold my bag for a minute?","잠깐 제 가방을 들어 줄 수 있어요?",""],["2","쇼핑","동사","맡아 두다/보관하다/따로 두다/남겨 두다","손님이 나중에 사러 올 때까지","Could you hold this for me until six?","여섯 시까지 이걸 따로 맡아 주실래요?",""],["3","직장/사회","동사","열다/개최하다/주최하다","모임이나 행사를 준비할 때","We hold a meeting every Friday.","우리는 금요일마다 회의를 열어요.",""],["3","일상/음식","동사","담을 수 있다/수용하다/들어가다","용기의 크기나 공간의 정원","This bottle can hold two liters.","이 병에는 2리터가 들어가요.",""]]
-1	일상/자연	동사	pick	고르다/따다/꺾다	pɪk		Pick a number from one to ten.	1부터 10까지 숫자 하나를 골라 보세요.
+1	일상/학교	동사	pick	고르다/선택하다/뽑다	pɪk	[["1","일상/학교","동사","고르다/선택하다/뽑다","여러 후보 중 하나를 정할 때","Pick a number from one to ten.","1부터 10까지 숫자 하나를 골라 보세요.",""],["2","자연","동사","따다/꺾다","나무나 줄기에서 열매나 꽃을 떼어 낼 때","We pick apples every fall.","우리는 가을마다 사과를 따요.",""]]
 1	일상/여행	동사	follow	따라가다/따르다/뒤따르다	ˈfɑloʊ	[["1","일상/여행","동사","따라가다/따르다/뒤따르다","앞서 걷는 사람의 뒤에서","Follow me to the exit.","출구까지 저를 따라오세요.",""],["2","기술","동사","팔로우하다/소식을 받아 보다/구독하다","소셜 미디어에서 새 글을 받을 때","Do you follow this artist online?","온라인에서 이 작가를 팔로우하세요?",""],["2","학교/직장","동사","따르다/지키다/준수하다","절차나 규칙대로 움직일 때","Please follow the instructions.","안내에 따라 주세요.",""]]
 1	일상/학교/감정	동사	remember	기억하다	ɹɪˈmɛmbɚ		I always remember her birthday.	저는 언제나 그 친구의 생일을 기억해요.
 1	일상/감정	동사	forget	잊다	fɚˈɡɛt		I sometimes forget my keys.	가끔 열쇠를 깜빡하고 놓고 와요.
@@ -430,7 +430,7 @@
 1	감정/일상	동사	miss	그리워하다/보고 싶다	mɪs	[["1","감정/일상","동사","그리워하다/보고 싶다","가족과 떨어져 지낼 때","I miss my family.","가족이 보고 싶어요.",""],["2","여행","동사","놓치다/타지 못하다","기차 시간","Hurry or we'll miss the train.","서둘러요. 그러다 기차를 놓치겠어요.",""]]
 2	일상/감정/자연	동사	notice	알아차리다/발견하다/눈치채다/알아보다	ˈnoʊtəs	[["2","일상/감정/자연","동사","알아차리다/발견하다/눈치채다/알아보다","평소와 다른 점","Did you notice the new sign?","새 간판 보셨어요?",""],["3","직장/사회","명사","통지/안내문/공지/공고/알림","게시판","There's a notice on the door.","문에 안내문이 붙어 있어요.",""]]
 2	일상/직장/감정	동사	offer	제안하다/제공하다	ˈɔfɚ		She offered a helpful suggestion.	그녀가 도움이 되는 제안을 했어요.
-2	일상/직장	동사	order	주문하다/시키다	ˈɔɹdɚ	[["2","일상/직장","동사","주문하다/시키다","음식점","Are you ready to order?","주문하시겠어요?",""],["2","직장","명사","주문/주문한 것/주문 내역","배달 내역","Your order is ready.","주문하신 상품이 준비됐어요.",""],["2","학교/일상","명사","순서/차례","알파벳 배열","Put these words in alphabetical order.","이 단어들을 알파벳순으로 정리하세요.",""],["3","직장/사회","동사","명령하다/지시하다","지시를 내릴 때","Only the captain can order us to stop.","우리에게 멈추라고 명령할 수 있는 건 선장뿐이에요.",""],["3","사회","명사","명령/지시","상급자의 말","We received an order to leave.","떠나라는 명령을 받았어요.",""]]
+2	일상/직장	동사	order	주문하다/시키다	ˈɔɹdɚ	[["2","일상/직장","동사","주문하다/시키다","음식점","Are you ready to order?","주문하시겠어요?",""],["2","직장","명사","주문/주문한 것/주문 내역","배달 내역","Your order is ready.","주문하신 상품이 준비됐어요.",""],["2","학교/일상","명사","순서/차례","알파벳 배열","Put these words in alphabetical order.","이 단어들을 알파벳순으로 정리하세요.",""],["3","직장/사회","동사","명령하다/지시하다","지시를 내릴 때","Only the captain can order us to stop.","우리에게 멈추라고 명령할 수 있는 건 선장뿐이에요.",""],["3","사회","명사","명령/지시","상급자의 말","We received an order to leave.","떠나라는 명령을 받았어요.",""],["4","사회","명사","질서/안정","공공장소의 혼란을 수습할 때","The staff restored order in the hall.","직원들이 회관 안의 질서를 회복했어요.",""]]
 2	일상	동사	pass	지나가다/통과하다/지나다/지나치다	pæs	[["2","일상","동사","지나가다/통과하다/지나다/지나치다","길을 안내할 때","You'll pass a bank on your left.","왼편에 은행을 지나게 돼요.",""],["2","학교","동사","합격하다/통과하다/붙다","시험 결과","Did you pass the test?","시험에 합격했어요?",""]]
 2	일상/직장	동사	plan	계획하다/예정하다/계획을 세우다	plæn	[["2","일상/직장","동사","계획하다/예정하다/계획을 세우다","앞으로 할 일","We plan to visit my aunt in June.","6월에 이모를 찾아뵐 계획이에요.",""],["2","직장","명사","계획/방안/안/대책","준비한 일","Do you have a backup plan?","대안이 있나요?",""]]
 2	일상/취미/감정	동사	prefer	더 좋아하다/선호하다	pɹəˈfɝ		I prefer metal shelves to plastic ones.	저는 플라스틱 선반보다 금속 선반이 더 좋아요.
@@ -732,7 +732,7 @@
 3	음식/자연	동사	freeze	얼다/얼리다	fɹiz
 3	음식	동사	steam	찌다	stim
 3	음식/건강	동사	weigh	무게를 재다/무게가 나가다	weɪ
-3	음식/학교/자연	동사	measure	측정하다/재다	ˈmɛʒɚ
+3	음식/학교/자연	동사	measure	측정하다/재다	ˈmɛʒɚ	[["3","음식/학교/자연","동사","측정하다/재다","정확한 크기나 양을 확인할 때","Measure the width of the table.","탁자 너비를 재세요.",""],["4","사회","명사","조치/대책/방안","문제를 해결하기 위해 정부가 마련하는 수단","The measure passed by one vote.","그 방안은 한 표 차이로 통과됐어요.",""]]
 3	음식/기술	동사	combine	합치다/결합하다	ˈkɑmbaɪn
 3	음식/감정	동사	avoid	피하다	əˈvɔɪd
 3	음식	동사	squeeze	짜다/짜내다	skwiz
@@ -866,7 +866,7 @@
 3	쇼핑/직장	명사	payment	지불/지급/납부	ˈpeɪmənt
 3	쇼핑	명사	purchase	구매/구입/매입	ˈpɝtʃəs	[["3","쇼핑","명사","구매/구입/매입","영수증의 내역","Keep the receipt as proof of purchase.","구매 증빙으로 영수증을 보관하세요.",""],["4","직장","동사","구매하다/구입하다/사다/매입하다","온라인 예매","You can purchase tickets online.","온라인으로 표를 구매할 수 있어요.",""]]
 3	쇼핑/직장	명사	budget	예산	ˈbʌdʒɪt
-3	쇼핑	명사	charge	요금/청구액/비용/수수료	tʃɑɹdʒ	[["3","쇼핑","명사","요금/청구액/비용/수수료","호텔 조식 결제","Is there an extra charge for breakfast?","아침 식사에 추가 요금이 있나요?",""],["3","여행","동사","청구하다/요금을 받다/부과하다","비용을 받는 방식","How much do you charge per hour?","시간당 요금을 얼마 받으세요?",""],["3","기술","동사","충전하다/충전시키다","배터리 잔량이 적을 때","I need to charge my phone.","휴대폰을 충전해야 해요.",""]]
+3	쇼핑	명사	charge	요금/청구액/비용/수수료	tʃɑɹdʒ	[["3","쇼핑","명사","요금/청구액/비용/수수료","호텔 조식 결제","Is there an extra charge for breakfast?","아침 식사에 추가 요금이 있나요?",""],["3","여행","동사","청구하다/요금을 받다/부과하다","비용을 받는 방식","How much do you charge per hour?","시간당 요금을 얼마 받으세요?",""],["3","기술","동사","충전하다/충전시키다","배터리 잔량이 적을 때","I need to charge my phone.","휴대폰을 충전해야 해요.",""],["4","사회","동사","기소하다/혐의를 적용하다","수사 결과에 따라 재판에 넘기는 행위","The prosecutor decided to charge him with fraud.","검사는 그를 사기 혐의로 기소하기로 했어요.",""],["4","사회","명사","혐의/기소 내용/죄목","법원에서 다루는 범죄 사실","She denied the charge of theft.","그녀는 절도 혐의를 부인했어요.",""]]
 3	쇼핑	명사	fee	수수료/요금	fi
 2	쇼핑/직장/사회	명사	tax	세금	tæks		The total amount includes tax.	총액에는 세금이 포함돼요.
 3	쇼핑/사회	명사	value	가치/값/효용	ˈvælju	[["3","쇼핑/사회","명사","가치/값/효용","가성비를 말할 때","This pass is good value for money.","이 이용권은 가격 대비 가치가 높아요.",""],["4","감정","동사","소중히 여기다/존중하다/중시하다/가치 있게 여기다","중요하게 생각할 때","I value your opinion.","당신의 의견을 소중하게 생각해요.",""]]
@@ -971,7 +971,7 @@
 1	여행/직장	명사	driver	운전사/운전자	ˈdɹaɪvɚ		My uncle is a truck driver.	우리 삼촌은 트럭 운전사예요.
 1	여행	명사	pilot	조종사	ˈpaɪlət		The pilot welcomed the passengers.	조종사가 승객들에게 환영 인사를 했어요.
 1	여행	명사	passenger	승객	ˈpæsəndʒɚ		The pilot welcomed the passengers.	조종사가 승객들에게 환영 인사를 했어요.
-1	여행/학교	명사	seat	좌석/자리	sit		My seat is in row fourteen and yours is in row fifteen.	제 좌석은 14열이고 당신 좌석은 15열이에요.
+1	여행/학교	명사	seat	좌석/자리	sit	[["1","여행/학교","명사","좌석/자리","공연장이나 기차 안","My seat is in row fourteen and yours is in row fifteen.","제 좌석은 14열이고 당신 좌석은 15열이에요.",""],["4","직장/사회","명사","의석/직책/자리","선거로 채우는 대표직","She won a seat on the council.","그녀는 의회에서 의석 하나를 차지했어요.",""]]
 1	여행/자연	명사	beach	해변	bitʃ		There's a quiet beach on the island.	그 섬에는 조용한 해변이 있어요.
 1	여행/취미	명사	pool	수영장	pul	[["1","여행/취미","명사","수영장","물놀이 시설","The pool closes at six.","수영장은 6시에 문을 닫아요.",""],["2","자연","명사","웅덩이/고인 물/물웅덩이","물이 샌 흔적","There was a pool of water under the sink.","싱크대 아래에 물이 웅덩이처럼 고여 있었어요.",""]]
 1	여행/자연	명사	island	섬	ˈaɪlənd		There's a quiet beach on the island.	그 섬에는 조용한 해변이 있어요.
@@ -1501,12 +1501,12 @@
 1	학교	명사	exam	시험	ɪɡˈzæm		Let's study for the science exam.	과학 시험공부를 같이 해요.
 1	학교	명사	test	시험/검사/테스트	tɛst	[["1","학교","명사","시험/검사/테스트","수업에서 치르는 평가","We have a math test tomorrow.","내일 수학 시험이 있어요.",""],["2","기술/직장","동사","시험하다/검사하다/테스트하다/시험해 보다","장비의 작동 확인","Let's test the speakers before the call.","통화 전에 스피커를 테스트해 봐요.",""]]
 1	학교/사회	명사	question	질문/문제/물음	ˈkwɛstʃən	[["1","학교/사회","명사","질문/문제/물음","설명을 듣고 나서 궁금한 점을 물을 때","I didn't understand the question. Could you repeat it?","질문을 이해하지 못했어요. 다시 말씀해 주실래요?",""],["3","일상/직장","동사","의문을 제기하다/의심하다/의문을 품다","상대방의 판단이 타당한지 따질 때","I didn't mean to question your judgment.","당신의 판단에 의문을 제기하려던 건 아니었어요.",""],["4","사회","동사","질문하다/심문하다/신문하다","사건의 목격자에게 사실을 물을 때","The police questioned several witnesses.","경찰은 목격자 여러 명에게 질문했어요.",""]]
-1	학교	명사	sentence	문장	ˈsɛntəns	[["1","학교","명사","문장","글쓰기의 기본 단위","Read the last sentence aloud.","마지막 문장을 소리 내서 읽으세요.",""],["3","사회","명사","형벌/선고/형량/형","법원의 판결","The judge handed down a short prison sentence.","판사가 짧은 징역형을 선고했어요.",""]]
+1	학교	명사	sentence	문장	ˈsɛntəns	[["1","학교","명사","문장","글쓰기의 기본 단위","Read the last sentence aloud.","마지막 문장을 소리 내서 읽으세요.",""],["3","사회","명사","형벌/선고/형량/형","법원의 판결","The judge handed down a short prison sentence.","판사가 짧은 징역형을 선고했어요.",""],["4","사회","동사","형을 선고하다/선고하다","법원이 피고인에 대한 처벌을 정할 때","The judge will sentence him tomorrow.","판사가 내일 그에게 형을 선고할 예정이에요.",""]]
 1	학교	명사	text	글/본문/텍스트	tɛkst	[["1","학교","명사","글/본문/텍스트","책에서 읽는 내용","Read the text on page ten.","10쪽의 본문을 읽으세요.",""],["1","기술/일상","명사","문자 메시지/문자","휴대폰에 도착한 짧은 소식","I got a text from my sister.","언니한테서 문자가 왔어요.",""],["2","기술/일상","동사","문자를 보내다/문자하다/문자 메시지를 보내다","스마트폰으로 도착을 알리는 행동","Text me when you get home.","집에 도착하면 문자해 줘.",""]]
 1	학교/쇼핑	명사	list	목록/리스트/명단	lɪst	[["1","학교/쇼핑","명사","목록/리스트/명단","항목을 모은 것","Is my name on the list?","명단에 제 이름이 있나요?",""],["2","학교/직장","동사","나열하다/열거하다/목록을 만들다","항목을 하나씩 적기","List the main problems first.","주요 문제를 먼저 나열하세요.",""]]
 1	학교	명사	alphabet	알파벳	ˈælfəˌbɛt		I teach kids the English alphabet.	저는 아이들에게 영어 알파벳을 가르쳐요.	teach 뒤에 배우는 사람과 내용을 순서대로 붙일 수 있어요.
 1	학교	명사	marker	마커펜/표시 도구	ˈmɑɹkɚ		Use a ruler and a black marker.	자와 검은색 마커펜을 사용하세요.
-1	학교	명사	ruler	자/통치자	ˈɹulɚ		Use a ruler and a black marker.	자와 검은색 마커펜을 사용하세요.
+1	학교	명사	ruler	자	ˈɹulɚ	[["1","학교","명사","자","선을 그을 때 쓰는 길쭉한 도구","Use a ruler and a black marker.","자와 검은색 마커펜을 사용하세요.",""],["4","사회","명사","통치자/지배자","나라를 다스리는 사람","The kingdom had a new ruler.","왕국에 새로운 통치자가 등장했어요.",""]]
 1	학교	명사	bookstore	서점	ˈbʊkˌstɔɹ		The bookstore is behind the library.	서점은 도서관 뒤에 있어요.
 1	학교/사회	명사	library	도서관	ˈlaɪbɹɛˌɹi		The bookstore is behind the library.	서점은 도서관 뒤에 있어요.
 1	학교/사회	명사	college	대학	ˈkɑlɪdʒ		I started college two years ago.	저는 2년 전에 대학에 입학했어요.	미국에서 go to college는 대학에 다닌다는 뜻이에요.
@@ -1538,7 +1538,7 @@
 2	학교	명사	semester	학기	səˈmɛstɚ		I'm taking biology this semester.	저는 이번 학기에 생물학을 수강하고 있어요.
 2	학교	명사	project	과제/프로젝트/과제물	ˈpɹɑdʒɛkt	[["2","학교","명사","과제/프로젝트/과제물","학교에서 맡은 일","Our science project is almost finished.","과학 과제가 거의 끝났어요.",""],["2","직장","명사","사업/프로젝트/계획","지역 개발","The city approved the housing project.","시에서 주택 사업을 승인했어요.",""]]
 2	학교/직장	명사	note	필기/메모/쪽지	noʊt	[["2","학교/직장","명사","필기/메모/쪽지","짧게 적어 둔 글","I left a note on your desk.","책상에 쪽지를 남겼어요.",""],["3","직장/학교","동사","유의하다/적어 두다/주목하다/언급하다","알림이나 주의 사항","Please note the new date.","바뀐 날짜에 유의해 주세요.",""]]
-2	학교/사회	명사	rule	규칙/규정/원칙	ɹul	[["2","학교/사회","명사","규칙/규정/원칙","교실의 약속","That's an important rule in our class.","그건 우리 학급의 중요한 규칙이에요.",""],["3","사회","동사","다스리다/통치하다/지배하다","왕과 국가","She was the first queen to rule the country.","그녀는 그 나라를 다스린 최초의 여왕이었어요.",""]]
+2	학교/사회	명사	rule	규칙/규정/원칙	ɹul	[["2","학교/사회","명사","규칙/규정/원칙","교실의 약속","That's an important rule in our class.","그건 우리 학급의 중요한 규칙이에요.",""],["3","사회","동사","다스리다/통치하다/지배하다","왕과 국가","She was the first queen to rule the country.","그녀는 그 나라를 다스린 최초의 여왕이었어요.",""],["4","사회","동사","판결하다/결정하다","법원이 판단을 내릴 때","The judge will rule on the request today.","판사가 오늘 그 신청에 대해 결정을 내릴 거예요.",""]]
 2	학교/감정	명사	mistake	실수/잘못/착오	mɪˈsteɪk	[["2","학교/감정","명사","실수/잘못/착오","시험이나 일에서 생긴 오류","I made a mistake on the last question.","마지막 문제에서 실수했어요.",""],["3","일상","동사","착각하다/잘못 알다/오인하다","다른 사람으로 알아볼 때","People often mistake me for my brother.","사람들이 자주 저를 제 형으로 착각해요.",""]]
 2	학교/사회	명사	fact	사실	fækt		Is that a fact or your opinion?	그것은 사실인가요, 본인의 의견인가요?
 2	학교/감정/사회	명사	opinion	의견	əˈpɪnjən		Is that a fact or your opinion?	그것은 사실인가요, 본인의 의견인가요?
@@ -2022,10 +2022,10 @@
 2	쇼핑/직장	명사	account	계좌/통장/은행 계좌	əˈkaʊnt	[["2","쇼핑/직장","명사","계좌/통장/은행 계좌","은행에 돈을 넣을 때","I opened a savings account.","저축 계좌를 개설했어요.",""],["2","기술","명사","계정/사용자 계정","앱에서 로그인할 때","Create a new account with your email.","이메일로 새 계정을 만드세요.",""],["4","사회","명사","설명/보고/기록","목격자가 전하는 사건 경위","She gave a detailed account of the incident.","그녀는 사건 경위를 자세히 설명했어요.",""]]
 3	직장	명사	debt	빚/부채	dɛt
 3	직장	명사	loan	대출/대출금	loʊn
-2	취미/감정	명사	interest	관심/흥미	ˈɪntɹəst	[["2","취미/감정","명사","관심/흥미","좋아하는 활동","I have an interest in photography.","저는 사진에 관심이 있어요.",""],["3","직장/쇼핑","명사","이자","대출과 저축","How much interest do you pay each month?","한 달에 이자를 얼마나 내세요?",""]]
+2	취미/감정	명사	interest	관심/흥미	ˈɪntɹəst	[["2","취미/감정","명사","관심/흥미","좋아하는 활동","I have an interest in photography.","저는 사진에 관심이 있어요.",""],["3","직장/쇼핑","명사","이자","대출과 저축","How much interest do you pay each month?","한 달에 이자를 얼마나 내세요?",""],["4","사회/직장","명사","이해관계/이익","공적인 결정으로 사적인 혜택을 받을 수 있는 상황","She reported a conflict of interest.","그녀는 이해충돌 사실을 알렸어요.",""]]
 3	직장	명사	investment	투자	ˌɪnˈvɛstmənt
 3	직장	명사	growth	성장	ɡɹoʊθ
-3	직장	명사	fund	기금/자금	fʌnd
+3	직장/사회	명사	fund	기금/자금	fʌnd	[["3","직장/사회","명사","기금/자금","장학금이나 사업에 쓰기 위해 모은 돈","The school set up a scholarship fund.","학교는 장학 기금을 마련했어요.",""],["4","직장/사회","동사","자금을 대다/재정을 지원하다/지원하다","사업에 필요한 돈을 제공할 때","Local businesses fund the program.","지역 업체들이 그 사업에 자금을 대요.",""]]
 3	직장/사회	명사	finance	재정/금융/금융업/재무	fəˈnæns	[["3","직장/사회","명사","재정/금융/금융업/재무","산업과 진로","She works in finance.","그녀는 금융 분야에서 일해요.",""],["4","직장","동사","자금을 조달하다/자금을 대다/재정을 지원하다/자금을 마련하다","사업을 시작할 자금","How will you finance the project?","사업 자금을 어떻게 조달할 건가요?",""]]
 3	직장/사회	명사	rate	비율/률/속도	ɹeɪt	[["3","직장/사회","명사","비율/률/속도","시간에 따른 증가 정도","Sales are growing at a steady rate.","매출이 일정한 속도로 증가하고 있어요.",""],["3","쇼핑/여행","명사","요금/가격/단가","호텔에 하루 묵는 비용","What's the rate for a single room?","1인실 요금은 얼마인가요?",""],["3","쇼핑/기술","동사","평가하다/평점을 매기다/점수를 주다","서비스 이용 후 별점을 줄 때","How would you rate our service?","저희 서비스를 어떻게 평가하시겠어요?",""]]
 3	직장/사회	명사	wealth	부/재산	wɛlθ
@@ -2041,7 +2041,7 @@
 3	직장/감정	동사	remind	상기시키다/생각나게 하다	ɹiˈmaɪnd
 3	직장/사회	동사	announce	발표하다/알리다	əˈnaʊns
 3	직장/감정	동사	refuse	거절하다/거부하다	ɹɪˈfjuz	[["3","직장/감정","동사","거절하다/거부하다","요청을 받아들이지 않을 때","I had to refuse the offer.","제안을 거절해야 했어요.","ɹɪˈfjuz"],["5","사회/자연","명사","쓰레기/폐기물","시에서 수거하는 버릴 물건들","The city collects household refuse on Fridays.","시에서는 금요일에 생활 쓰레기를 수거해요.","ˈɹɛfjus"]]
-3	직장/감정	동사	control	통제하다/조절하다	kənˈtɹoʊl
+3	직장/감정	동사	control	통제하다/조절하다/억제하다	kənˈtɹoʊl	[["3","직장/감정","동사","통제하다/조절하다/억제하다","감정을 다스리거나 상황을 관리할 때","He tried to control his anger.","그는 화를 억누르려고 했어요.",""],["4","직장/사회","명사","통제권/권한/통제","정책이나 예산을 결정할 권리","The council has control over spending.","의회에 지출을 결정할 권한이 있어요.",""]]
 3	직장/기술	동사	operate	운영하다/경영하다/관리하다	ˈɑpɚˌeɪt	[["3","직장/기술","동사","운영하다/경영하다/관리하다","매장을 관리할 때","They operate three stores in town.","그들은 시내에 가게 세 곳을 운영해요.",""],["3","기술","동사","작동시키다/조작하다/운전하다","장비 사용법","Can you operate this machine?","이 기계를 작동시킬 수 있나요?",""],["3","기술","동사","작동하다/동작하다/가동되다","배터리로 쓰는 기기","Can this device operate without a battery?","이 장치는 배터리가 없어도 작동하나요?",""]]
 3	직장/자연	동사	raise	올리다/높이다/들어 올리다	ɹeɪz	[["3","직장/자연","동사","올리다/높이다/들어 올리다","높이를 바꿀 때","Could you raise the seat a little?","좌석을 조금 올려 주실래요?",""],["3","사회","동사","모금하다/모으다/마련하다/조달하다","기금 마련","We want to raise money for the library.","도서관을 위해 기금을 모으고 싶어요.",""],["3","일상","동사","기르다/키우다/양육하다","가족과 자녀","They raise three children.","그들은 자녀 셋을 키워요.",""]]
 3	직장	동사	increase	증가하다/오르다/늘다/상승하다	ɪnˈkɹis	[["3","직장","동사","증가하다/오르다/늘다/상승하다","수치 변화","Prices may increase next year.","내년에는 가격이 오를 수도 있어요.","ɪnˈkɹis"],["3","직장","동사","늘리다/높이다/증가시키다","제품 생산 계획","We plan to increase production next year.","내년에 생산량을 늘릴 계획이에요.","ɪnˈkɹis"],["4","직장","명사","증가/늘어남/상승/증가량","자료의 수치 비교","The chart shows an increase in sales.","그래프에서 매출 증가를 확인할 수 있어요.","ˈɪnkɹis"]]
@@ -2173,14 +2173,14 @@
 5	직장	명사	subsidiary	자회사	səbˈsɪdiˌɛɹi
 5	직장	명사	merger	합병	ˈmɝdʒɚ
 5	직장	명사	competitor	경쟁자/경쟁사	kəmˈpɛtətɚ
-5	직장	명사	initiative	주도권/새로운 계획	ˌɪˈnɪʃətɪv
+5	직장	명사	initiative	주도권/솔선수범/진취성	ˌɪˈnɪʃətɪv	[["5","직장","명사","주도권/솔선수범/진취성","남의 지시를 기다리지 않고 먼저 움직이는 태도","She took the initiative and called the client.","그녀가 먼저 나서서 고객에게 전화했어요.",""],["5","사회/직장","명사","새로운 계획/계획/사업","정책의 일환으로 새로운 활동을 시작할 때","The city launched a recycling initiative.","시는 재활용 사업을 시작했어요.",""]]
 3	직장/자연	명사	forecast	예측/전망/예보	ˈfɔɹˌkæst
 5	직장	명사	projection	추정/전망	pɹəˈdʒɛkʃən
 5	직장	명사	prospect	전망/가망	ˈpɹɑspɛkt
 5	직장	명사	profitability	수익성	ˌpɹɑfɪtəˈbɪlɪti
 5	직장	명사	expenditure	지출	ɪkˈspɛndətʃɚ
 5	직장	명사	dividend	배당금	ˈdɪvɪˌdɛnd
-5	직장	명사	equity	자기자본/공정성	ˈɛkwəti
+5	직장	명사	equity	자기자본/자본/지분	ˈɛkwəti	[["5","직장","명사","자기자본/자본/지분","기업의 자산에서 부채를 뺀 금액","The company's equity rose last year.","작년에 그 회사의 자기자본이 늘었어요.",""],["5","사회","명사","형평성/공정성/공평함","사람마다 출발점이 다를 때 자원을 나누는 원칙","Our school is working toward equity in education.","우리 학교는 교육의 형평성을 높이기 위해 노력하고 있어요.",""]]
 5	직장	명사	ownership	소유권	ˈoʊnɚˌʃɪp
 5	직장	명사	distribution	유통/분배	ˌdɪstɹəbˈjuʃən
 5	직장	명사	compliance	준수	kəmˈplaɪəns
@@ -2204,7 +2204,7 @@
 5	직장	명사	contingency	만일의 사태	kənˈtɪndʒənsi
 5	직장	명사	feasibility	실현 가능성	ˌfizəˈbɪləti
 5	직장	동사	authorize	승인하다/권한을 부여하다	ˈɔθɚˌaɪz
-5	직장	동사	delegate	위임하다	ˈdɛləˌɡeɪt
+5	직장	동사	delegate	위임하다/맡기다	ˈdɛləˌɡeɪt	[["5","직장","동사","위임하다/맡기다","관리자가 다른 직원에게 권한이나 업무를 줄 때","I delegate routine tasks to my team.","저는 일상적인 업무를 팀에 맡겨요.","ˈdɛləˌɡeɪt"],["5","사회/직장","명사","대표/대표단의 일원/대의원","회의에 참석해 소속 집단의 입장을 전하는 사람","Each delegate has one vote.","대표 한 명당 한 표를 행사할 수 있어요.","ˈdɛləɡət"]]
 5	직장	동사	coordinate	조정하다	koʊˈɔɹdənət
 5	직장	동사	anticipate	예상하다	ænˈtɪsəˌpeɪt
 5	직장	동사	undertake	맡다/착수하다	ˈʌndɚˌteɪk
@@ -2239,7 +2239,7 @@
 6	직장	명사	portfolio	포트폴리오/작품집	pɔɹtˈfoʊliˌoʊ
 6	직장	명사	subsistence	생계	səbˈsɪstəns
 6	직장	명사	stipulation	조항/조건	ˌstɪpjəˈleɪʃən
-6	직장	명사	discretion	재량/신중함	dɪˈskɹɛʃən
+6	직장/사회	명사	discretion	재량/판단권	dɪˈskɹɛʃən	[["6","직장/사회","명사","재량/판단권","판사나 담당자에게 맡긴 선택의 범위","Judges have some discretion in these cases.","이런 사건에서는 판사에게 어느 정도 재량이 있어요.",""],["6","일상/직장","명사","신중함/분별/사려 깊음","다른 사람의 사생활을 이야기할 때의 태도","Please use discretion when discussing her situation.","그분의 상황을 이야기할 때는 신중을 기해 주세요.",""]]
 6	직장	명사	prerogative	특권/권한	pɹɪˈɹɑɡətɪv
 6	직장	명사	counterpart	상대방/대응하는 사람	ˈkaʊntɚˌpɑɹt
 6	직장	명사	entitlement	권리/자격	ɛnˈtaɪtəlmənt
@@ -2545,7 +2545,7 @@
 3	건강	명사	cancer	암	ˈkænsɚ
 3	건강	명사	backache	요통	ˈbæˌkeɪk
 3	건강	명사	sight	시력/광경	saɪt
-3	건강	명사	hearing	청력	ˈhiɹɪŋ
+3	건강	명사	hearing	청력/청각	ˈhiɹɪŋ	[["3","건강","명사","청력/청각","소리를 감지하는 감각","We had our hearing checked.","우리는 청력 검사를 받았어요.",""],["4","사회","명사","공청회/의견 청취회","주민들에게 정책에 대한 의견을 묻는 자리","The city held a public hearing on housing.","시는 주택 문제를 주제로 공청회를 열었어요.",""],["4","사회","명사","청문회","의회에서 증인 등의 발언을 듣는 자리","The Senate hearing lasted all day.","상원 청문회는 하루 종일 이어졌어요.",""],["5","사회","명사","심리/법정 심리","법원이 당사자의 주장을 듣고 증거를 살피는 절차","The judge scheduled a hearing for Friday.","판사는 금요일에 심리를 열기로 했어요.",""]]
 3	건강	명사	vision	시력/시야	ˈvɪʒən
 3	건강/감정	명사	sense	감각/느낌	sɛns
 3	건강	명사	ache	쑤시는 통증/통증/아픔	eɪk	[["3","건강","명사","쑤시는 통증/통증/아픔","묵직한 느낌","I felt a dull ache in my back.","등이 묵직하게 아팠어요.",""],["4","건강","동사","쑤시다/아프다/욱신거리다","오래 서 있었을 때","My feet ache after a long shift.","오래 일하고 나면 발이 쑤셔요.",""]]
@@ -2986,7 +2986,7 @@
 4	감정	동사	motivate	동기를 부여하다	ˈmoʊtəˌveɪt
 4	감정	동사	amuse	즐겁게 하다	əˈmjuz
 4	감정	동사	fascinate	매료하다	ˈfæsəˌneɪt
-4	감정/쇼핑	동사	appeal	마음을 끌다/마음에 들다/매력적으로 다가오다	əˈpil	[["4","감정/쇼핑","동사","마음을 끌다/마음에 들다/매력적으로 다가오다","상품이 사람들의 관심을 불러일으킬 때","Bright colors appeal to me.","저는 밝은 색에 마음이 끌려요.",""],["4","사회","동사","호소하다/간청하다","도움을 정중하게 부탁할 때","We appeal to everyone for help.","모두에게 도움을 호소합니다.",""],["4","사회","동사","항소하다/이의를 제기하다","재판의 결정에 불복할 때","They plan to appeal the decision.","그들은 그 결정에 항소할 계획이에요.",""],["4","감정/취미","명사","매력/호소력","사람의 관심을 이끄는 특성","The game has a wide appeal.","그 게임은 많은 사람이 좋아할 만한 매력이 있어요.",""]]
+4	감정/쇼핑	동사	appeal	마음을 끌다/마음에 들다/매력적으로 다가오다	əˈpil	[["4","감정/쇼핑","동사","마음을 끌다/마음에 들다/매력적으로 다가오다","상품이 사람들의 관심을 불러일으킬 때","Bright colors appeal to me.","저는 밝은 색에 마음이 끌려요.",""],["4","사회","동사","호소하다/간청하다","도움을 정중하게 부탁할 때","We appeal to everyone for help.","모두에게 도움을 호소합니다.",""],["4","사회","동사","항소하다/이의를 제기하다","재판의 결정에 불복할 때","They plan to appeal the decision.","그들은 그 결정에 항소할 계획이에요.",""],["4","감정/취미","명사","매력/호소력","사람의 관심을 이끄는 특성","The game has a wide appeal.","그 게임은 많은 사람이 좋아할 만한 매력이 있어요.",""],["4","사회","명사","항소/불복 신청/상소","이미 나온 판결을 다시 검토해 달라는 요청","The court granted the appeal.","법원이 항소를 받아들였어요.",""]]
 4	감정	동사	burst	터지다/터뜨리다	bɝst
 4	감정	동사	weep	울다/눈물을 흘리다	wip
 4	감정	동사	sigh	한숨 쉬다	saɪ
@@ -3662,7 +3662,7 @@
 3	사회	명사	prisoner	죄수/수감자	ˈpɹɪzənɚ
 3	사회	명사	suspect	용의자/피의자	ˈsʌspɛkt	[["3","사회","명사","용의자/피의자","경찰이 범인일 가능성을 조사하는 사람","The police questioned a suspect.","경찰이 용의자를 조사했어요.","ˈsʌspɛkt"],["4","일상/사회","동사","의심하다/짐작하다","확실한 증거는 없지만 그렇게 생각할 때","I suspect we missed the last train.","우리가 막차를 놓친 것 같아요.","səˈspɛkt"]]
 3	사회	명사	witness	목격자/증인	ˈwɪtnəs
-3	사회	명사	trial	재판/시험	ˈtɹaɪəl
+3	사회	명사	trial	재판/공판	ˈtɹaɪəl	[["3","사회","명사","재판/공판","법정에서 사건을 심리하는 절차","The trial lasted three weeks.","재판은 3주 동안 계속됐어요.",""],["3","기술/쇼핑","명사","체험/시험 사용/시범 운영","서비스를 이용하기 전에 써 볼 수 있는 기간","The app comes with a free trial.","이 앱은 무료로 체험해 볼 수 있어요.",""],["4","건강/학교","명사","시험/실험/검증 실험","새로운 치료법의 효과를 알아보는 연구","The researchers published the results of the clinical trial.","연구진은 임상 시험 결과를 발표했어요.",""]]
 3	사회	명사	punishment	벌/처벌	ˈpʌnɪʃmənt
 3	사회	명사	theft	절도	θɛft
 3	사회	명사	robbery	강도 사건/강도질	ˈɹɑbɚi
@@ -4674,7 +4674,7 @@
 3	쇼핑	명사	clasp	걸쇠/잠금쇠	klæsp
 3	쇼핑	명사	trademark	등록 상표/상표	ˈtɹeɪdˌmɑɹk
 1	쇼핑	형용사	striped	줄무늬가 있는	stɹaɪpt		Do you like the striped skirt or the polka-dot one?	줄무늬 치마와 물방울무늬 치마 중 어느 게 좋아요?
-1	쇼핑	형용사	spotted	반점이 있는/물방울무늬의	ˈspɑtɪd		We saw a spotted dog at the park.	공원에서 얼룩무늬 개를 봤어요.
+1	쇼핑	형용사	spotted	반점이 있는/물방울무늬의	ˈspɑtɪd		She tried on a spotted skirt.	그녀는 물방울무늬 치마를 입어 봤어요.
 1	쇼핑	형용사	polka-dot	물방울무늬의	ˈpoʊlkəˌdɑt		Do you like the striped skirt or the polka-dot one?	줄무늬 치마와 물방울무늬 치마 중 어느 게 좋아요?
 2	쇼핑	형용사	trendy	유행하는/최신 유행의	ˈtɹɛndi
 2	쇼핑	형용사	casual	편안한/격식을 차리지 않은	ˈkæʒəwəl
@@ -5010,7 +5010,7 @@
 3	기술	동사	fetch	가져오다/불러오다	fɛtʃ
 3	기술	동사	initialize	초기화하다	ˌɪˈnɪʃəˌlaɪz
 3	기술	동사	merge	합치다/병합하다	mɝdʒ
-3	기술	동사	override	우선 적용하다/무시하고 대체하다	ˌoʊvɚˈɹaɪd
+3	기술	동사	override	우선 적용하다/무시하고 대체하다	ˌoʊvɚˈɹaɪd	[["3","기술","동사","우선 적용하다/무시하고 대체하다","기기의 기본 설정 대신 사용자가 직접 값을 지정할 때","You can override the default settings.","기본 설정을 무시하고 원하는 값을 적용할 수 있어요.",""],["5","사회","동사","무효화하다/뒤집다/효력을 정지시키다","의회가 거부권에 맞서 다시 표결할 때","The council voted to override the mayor's veto.","시의회는 투표로 시장의 거부권을 무효화했어요.",""]]
 3	기술	동사	overwrite	덮어쓰다	ˌoʊvɚˈɹaɪt
 3	기술	동사	reorganize	재구성하다/다시 정리하다	ɹiˈɔɹɡəˌnaɪz
 3	기술	동사	reverse	되돌리다	ɹɪˈvɝs
@@ -5355,7 +5355,7 @@
 4	사회	명사	constituency	선거구/지지층	kənˈstɪtʃuənsi
 4	사회	명사	mandate	권한/위임	ˈmænˌdeɪt
 4	사회	명사	chamber	의회/회의실	ˈtʃeɪmbɚ
-4	사회	명사	assembly	의회/집회	əˈsɛmbli
+3	학교	명사	assembly	조회/집회/모임	əˈsɛmbli	[["3","학교","명사","조회/집회/모임","학생들이 한자리에 모이는 학교 행사","We have a school assembly on Friday.","금요일에 학교 전체 조회가 있어요.",""],["4","사회","명사","의회/총회","구성원이 모여 공적인 사안을 결정하는 조직","The assembly passed the bill.","의회가 법안을 통과시켰어요.",""],["4","직장/일상","명사","조립","제품의 부품을 맞추는 작업","The desk requires some assembly.","이 책상은 일부 조립이 필요해요.",""]]
 4	사회	명사	agency	기관	ˈeɪdʒənsi
 4	사회	명사	administration	행정부/행정	ædˌmɪnɪˈstɹeɪʃən
 4	사회	명사	bureau	부서/국	ˈbjʊɹoʊ
@@ -5648,3 +5648,588 @@
 6	감정	형용사	unassuming	겸손한/잘난 체하지 않는	ˌʌnəˈsumɪŋ
 6	감정	형용사	unflappable	좀처럼 동요하지 않는	ənˈflæpəbəl
 4	감정	형용사	intense	강렬한/극심한/집중적인	ˌɪnˈtɛns
+2	사회	명사	crossing	횡단보도/건널목	ˈkɹɔsɪŋ
+3	사회	명사	union	노조/노동조합	ˈjunjən
+3	사회	명사	courtroom	법정	ˈkɔɹˌtɹum
+3	사회	명사	jail	감옥/구치소	dʒeɪl
+3	사회	명사	harm	피해/해	hɑɹm
+3	사회	명사	taxpayer	납세자	ˈtækˌspeɪɚ
+3	사회	명사	threat	위협	θɹɛt
+3	사회	동사	sue	소송을 제기하다/고소하다	su
+3	사회	형용사	needy	형편이 어려운	ˈnidi
+3	사회	형용사	unsafe	안전하지 않은	ənˈseɪf
+4	사회	명사	legislation	법률/입법	ˌlɛdʒəˈsleɪʃən
+4	사회	명사	representation	대표성/대표	ˌɹɛpɹəzɛnˈteɪʃən
+4	사회	명사	demonstration	시위/시범	ˌdɛmənˈstɹeɪʃən
+4	사회	명사	protester	시위 참가자/시위자	ˈpɹoʊˌtɛstɚ
+4	사회	명사	activist	활동가/운동가	ˈæktəvəst
+4	사회	명사	activism	사회 운동/행동주의	ˈæktɪˌvɪzəm
+4	사회	명사	subsidy	보조금/지원금	ˈsʌbsɪdi
+4	사회	명사	taxation	과세/조세 제도	tækˈseɪʃən
+4	사회	명사	chairperson	의장/위원장	ˈtʃɛɹˌpɝsən
+4	사회	명사	spokesperson	대변인	ˈspoʊkspɚsən
+4	사회	명사	enforcement	집행/시행	ɛnˈfɔɹsmənt
+4	사회	명사	regulator	규제 기관/감독관	ˈɹɛɡjəˌleɪtɚ
+4	사회	명사	settlement	합의/합의금	ˈsɛtəlmənt
+4	사회	명사	dialogue	대화/대담	ˈdaɪəˌlɔɡ
+4	사회	명사	participation	참여	pɑɹˌtɪsəˈpeɪʃən
+4	사회	명사	involvement	관여/참여	ˌɪnˈvɑlvmənt
+4	사회	명사	boardroom	이사회 회의실	ˈbɔɹˌdɹum
+4	사회	명사	deputy	부대표/부관	ˈdɛpjəti
+4	사회	명사	attorney	변호사	əˈtɝni
+4	사회	명사	prosecutor	검사	ˈpɹɑsɪkˌjutɚ
+4	사회	명사	defendant	피고인/피고	dɪˈfɛndənt
+4	사회	명사	plaintiff	원고	ˈpleɪntəf
+4	사회	명사	jury	배심원단	ˈdʒʊɹi
+4	사회	명사	juror	배심원	ˈdʒʊɹɚ
+4	사회	명사	testimony	증언	ˈtɛstəˌmoʊni
+4	사회	명사	verdict	평결/판결	ˈvɝdɪkt
+4	사회	명사	parole	가석방	pɚˈoʊl
+4	사회	명사	custody	구금/보호 관리	ˈkʌstədi
+4	사회	명사	probation	보호 관찰	pɹoʊˈbeɪʃən
+4	사회	명사	lawsuit	소송	ˈlɔˌsut
+4	사회	명사	bail	보석금/보석	beɪl
+4	사회	명사	warrant	영장	ˈwɔɹənt
+4	사회	명사	fraud	사기/사기 행위	fɹɔd
+4	사회	명사	murder	살인	ˈmɝdɚ
+4	사회	명사	assault	폭행	əˈsɔlt
+4	사회	명사	misconduct	위법 행위/비행	mɪˈskɑndəkt
+4	사회	명사	wrongdoing	부정행위/비행	ˈɹɔŋduɪŋ
+4	사회	명사	violation	위반/침해	vaɪəˈleɪʃən
+4	사회	명사	corruption	부패/비리	kɚˈʌpʃən
+4	사회	명사	investigation	조사/수사	ˌɪnˌvɛstəˈɡeɪʃən
+4	사회	명사	detective	형사/탐정	dɪˈtɛktɪv
+4	사회	명사	objection	이의/반대	əbˈdʒɛkʃən
+4	사회	명사	harassment	괴롭힘/희롱	hɚˈæsmənt
+4	사회	명사	hostage	인질	ˈhɑstɪdʒ
+4	사회	명사	kidnapping	납치	ˈkɪdˌnæpɪŋ
+4	사회	명사	bribery	뇌물 수수	ˈbɹaɪbɚi
+4	사회	명사	burglary	주거 침입 절도	ˈbɝɡlɚi
+4	사회	명사	smuggling	밀수	ˈsmʌɡlɪŋ
+4	사회	명사	investigator	수사관/조사관	ˌɪnˈvɛstəˌɡeɪtɚ
+4	사회	명사	gang	범죄 조직/패거리	ɡæŋ
+4	사회	명사	inmate	수감자	ˈɪnˌmeɪt
+4	사회	명사	prosecution	기소/검찰	ˌpɹɑsəkˈjuʃən
+4	사회	명사	survivor	생존자	sɚˈvaɪvɚ
+4	사회	동사	convict	유죄를 선고하다/유죄 판결을 내리다/유죄 판결을 하다	kənˈvɪkt	[["4","사회","동사","유죄를 선고하다/유죄 판결을 내리다/유죄 판결을 하다","재판에서 검찰의 혐의가 인정됐을 때","The jury voted to convict him of theft.","배심원단은 그의 절도 혐의에 유죄 평결을 내리기로 했어요.","kənˈvɪkt"],["5","사회","명사","유죄 판결을 받은 사람/수형자/기결수","형사 재판 결과에 따라 처벌을 받는 사람","The novel tells the story of a former convict.","이 소설은 과거에 유죄 판결을 받은 사람의 이야기를 다뤄요.","ˈkɑnvɪkt"]]
+4	사회	동사	detain	구금하다/억류하다	dɪˈteɪn
+4	사회	동사	violate	위반하다/침해하다	ˈvaɪəleɪt
+4	사회	동사	testify	증언하다	ˈtɛstəˌfaɪ
+4	사회	동사	prosecute	기소하다	ˈpɹɑsəkˌjut
+4	사회	동사	abuse	학대하다/남용하다	əbˈjus
+4	사회	동사	bribe	뇌물을 주다	bɹaɪb
+4	사회	동사	harass	괴롭히다	hɚˈæs
+4	사회	동사	kidnap	납치하다	ˈkɪdˌnæp
+4	사회	동사	smuggle	밀수하다	ˈsmʌɡəl
+4	사회	형용사	civil	시민의/민간의	ˈsɪvəl
+4	사회	형용사	judicial	사법의/재판의	dʒuˈdɪʃəl
+4	사회	형용사	constitutional	헌법의/합헌인	ˌkɑnstəˈtuʃənəl
+4	사회	형용사	federal	연방의	ˈfɛdɚəl
+4	사회	형용사	nationwide	전국적인	ˈneɪʃənˈwaɪd
+4	사회	형용사	provincial	지방의/주의	pɹəˈvɪnʃəl
+4	사회	형용사	proposed	제안된	pɹəˈpoʊzd
+4	사회	형용사	lawful	합법적인/적법한	ˈlɔfəl
+4	사회	형용사	unlawful	불법적인/위법한	ənˈlɔfəl
+4	사회	형용사	punishable	처벌할 수 있는	ˈpʌnɪʃəbəl
+4	사회	형용사	binding	구속력이 있는	ˈbaɪndɪŋ
+4	사회	형용사	complicated	복잡한	ˈkɑmpləˌkeɪtəd
+4	사회	형용사	anonymous	익명의	əˈnɑnəməs
+4	사회	형용사	controversial	논란이 많은	ˌkɑntɹəˈvɝʃəl
+5	사회	명사	jurisdiction	관할권/관할 구역	ˌdʒʊɹəsˈdɪkʃən
+5	사회	명사	litigation	소송/법적 분쟁	ˌlɪtəˈɡeɪʃən
+5	사회	명사	statute	성문법/법령	ˈstætʃut
+5	사회	명사	ordinance	조례/법령	ˈɔɹdənəns
+5	사회	명사	decree	법령/명령	dɪˈkɹi
+5	사회	명사	magistrate	치안 판사	ˈmædʒəˌstɹeɪt
+5	사회	명사	counsel	법률 고문/변호인	ˈkaʊnsəl
+5	사회	명사	solicitor	사무 변호사	səˈlɪsətɚ
+5	사회	명사	barrister	법정 변호사	ˈbæɹɪstɚ
+5	사회	명사	amendment	개정안/수정안	əˈmɛndmənt
+4	자연/학교	명사	motion	움직임/운동	ˈmoʊʃən	[["4","자연/학교","명사","움직임/운동","물체의 위치가 변할 때","The camera detects motion in the dark.","그 카메라는 어둠 속에서도 움직임을 감지해요.",""],["5","사회/직장","명사","동의안/안건/제안","회의 중 표결에 부치는 의견","The council voted on the motion.","의회는 그 동의안을 표결에 부쳤어요.",""],["5","사회","명사","신청/신청서","재판 중 판사에게 특정 조치를 요청하는 절차","The judge denied the motion.","판사가 신청을 기각했어요.",""]]
+5	사회	명사	provision	조항/규정	pɹəˈvɪʒən
+5	사회	명사	directive	지시/지침	dɚˈɛktɪv
+5	사회	명사	nuisance	성가신 일/골칫거리	ˈnusəns
+5	사회	명사	pardon	사면	ˈpɑɹdən
+5	사회	명사	allegation	혐의/의혹	ˌæləˈɡeɪʃən
+5	사회	명사	misdemeanor	경범죄	ˌmɪsdəˈminɚ
+5	사회	명사	felony	중범죄	ˈfɛləni
+5	사회	명사	precedent	선례/판례	ˈpɹɛsɪdənt
+5	사회	명사	conviction	유죄 판결/유죄 선고	kənˈvɪkʃən	[["5","사회","명사","유죄 판결/유죄 선고","법원에서 범죄 사실을 인정한 결과","The court overturned the conviction.","법원이 유죄 판결을 뒤집었어요.",""],["5","감정","명사","확신/신념","자신의 생각에 대한 굳은 믿음","She spoke with conviction.","그녀는 확신에 찬 목소리로 말했어요.",""]]
+5	사회	명사	acquittal	무죄 판결	əˈkwɪtəl
+5	사회	명사	indictment	기소/기소장	ˌɪnˈdaɪtmənt
+5	사회	명사	defamation	명예 훼손	ˌdɛfəˈmeɪʃən
+5	사회	명사	negligence	과실/부주의	ˈnɛɡlədʒəns
+5	사회	명사	breach	위반/침해	bɹitʃ
+5	사회	명사	testament	유언장	ˈtɛstəmənt
+5	사회	명사	inheritance	상속/유산	ˌɪnˈhɛɹətəns
+5	사회	명사	executor	유언 집행인	ɪɡˈzɛkjətɚ
+5	사회	명사	mediation	중재/조정	ˌmidiˈeɪʃən
+5	사회	명사	lawmaker	입법자/국회 의원	ˈlɔˌmeɪkɚ
+5	사회	명사	advocate	옹호자/지지자/대변자	ˈædvəkət	[["5","사회","명사","옹호자/지지자/대변자","다른 사람의 권리를 위해 목소리를 내는 사람","He is an advocate for children's rights.","그는 아동의 권리를 옹호하는 사람이에요.","ˈædvəkət"],["5","사회","동사","옹호하다/지지하다/주장하다","정책의 방향에 공개적으로 찬성할 때","We advocate better access to public transit.","우리는 대중교통 접근성을 높여야 한다고 주장해요.","ˈædvəkeɪt"]]
+5	사회	명사	advocacy	권익 옹호/옹호 활동	ˈædvəkəsi
+5	사회	명사	deliberation	숙의/심의	dɪˌlɪbɚˈeɪʃən
+5	사회	명사	interference	간섭/방해	ˌɪntɚˈfɪɹəns
+5	사회/직장	명사	oversight	감독/감시/관리	ˈoʊvɚˌsaɪt	[["5","사회/직장","명사","감독/감시/관리","공적인 업무가 적절하게 이루어지는지 살필 때","The project needs independent oversight.","그 사업에는 독립적인 감독이 필요해요.",""],["5","직장/일상","명사","실수/간과/부주의","챙겨야 할 일을 깜빡했을 때","Leaving your name off the list was an oversight.","명단에서 이름을 빠뜨린 건 실수였어요.",""]]
+5	사회	명사	amnesty	사면/특별 사면	ˈæmnəsti
+5	사회	명사	injunction	법원의 금지 명령/금지 명령	ˌɪnˈdʒʌŋkʃən
+5	사회	명사	impartiality	공정성/불편부당	ˌɪmˌpɑɹʃiˈælɪti
+5	사회	명사	transparency	투명성	tɹænˈspɛɹənsi
+5	사회	명사	obstruction	방해/장애	əbˈstɹʌkʃən
+5	사회	명사	disobedience	불복종	ˌdɪsəˈbidiəns
+5	사회	명사	repeal	폐지/철회	ɹɪˈpil
+5	사회	명사	abduction	유괴/납치	æbˈdʌkʃən
+5	사회	명사	prohibition	금지/금지령	ˌpɹoʊəˈbɪʃən
+5	사회	명사	detention	구금/억류	dɪˈtɛnʃən
+5	사회	명사	surveillance	감시	sɚˈveɪləns
+5	사회	명사	lobbyist	로비스트	ˈlɑbiəst
+5	사회	동사	allege	혐의를 주장하다/주장하다	əˈlɛdʒ
+5	사회	동사	acquit	무죄를 선고하다	əˈkwɪt
+5	사회	동사	indict	기소하다	ˌɪnˈdaɪt
+5	사회	동사	overturn	뒤집다/파기하다	ˈoʊvɚˌtɝn
+5	사회	동사	uphold	지지하다/지키다/옹호하다	əpˈhoʊld	[["5","사회","동사","지지하다/지키다/옹호하다","원칙이나 권리를 보호할 때","We must uphold the rights of workers.","우리는 노동자의 권리를 지켜야 해요.",""],["5","사회","동사","판결을 유지하다/원심을 확정하다/인정하다","상급 법원에서 기존 판단을 그대로 받아들일 때","The judges voted to uphold the ruling.","판사들은 기존 판결을 유지하기로 표결했어요.",""]]
+5	사회	동사	deport	추방하다	dɪˈpɔɹt
+5	사회	동사	extradite	범죄인을 인도하다	ˈɛkstɹəˌdaɪt
+5	사회	동사	seize	압수하다/붙잡다	siz
+5	사회	동사	confiscate	몰수하다/압수하다	ˈkɑnfəˌskeɪt
+5	사회	동사	amend	수정하다/개정하다	əˈmɛnd
+5	사회	동사	enact	제정하다	ɪˈnækt
+5	사회	동사	abolish	폐지하다	əˈbɑlɪʃ
+5	사회	동사	regulate	규제하다	ˈɹɛɡjəˌleɪt
+5	사회	동사	legislate	법을 제정하다	ˈlɛdʒɪˌsleɪt
+5	사회	동사	condemn	규탄하다/비난하다	kənˈdɛm
+5	사회	동사	withhold	보류하다/주지 않다	wɪθˈhoʊld
+5	사회	동사	defer	미루다/연기하다	dɪˈfɝ
+5	사회	동사	mediate	중재하다	ˈmidiˌeɪt
+5	사회	동사	initiate	시작하다	ˌɪˈnɪʃiˌeɪt
+5	사회	동사	obstruct	방해하다	əbˈstɹʌkt
+5	사회	동사	plead	변론하다/간청하다	plid
+5	사회	형용사	unconstitutional	위헌인	ˌʌnˌkɑnstəˈtuʃənəl
+5	사회	형용사	statutory	법률로 정한/법정의	ˈstætʃəˌtɔɹi
+5	사회	형용사	impartial	공정한/치우치지 않은	ˌɪmˈpɑɹʃəl
+5	사회	형용사	legitimate	정당한/합법적인	ləˈdʒɪtəmət
+5	사회	형용사	questionable	의문스러운	ˈkwɛstʃənəbəl
+5	사회	형용사	unjust	부당한/불공정한	ənˈdʒʌst
+5	사회	형용사	procedural	절차상의	pɹəˈsidʒɚəl
+5	사회	형용사	compensatory	보상의/배상하는	kəmˈpɛnsəˌtɔɹi
+5	사회	형용사	punitive	징벌적인	ˈpjunətɪv
+5	사회	형용사	arbitrary	자의적인/임의의	ˈɑɹbəˌtɹɛɹi
+5	사회	형용사	alleged	혐의를 받는/사실로 주장되는	əˈlɛdʒd
+5	사회	형용사	liable	법적 책임이 있는	ˈlaɪəbəl
+5	사회	형용사	fraudulent	사기성의	ˈfɹɔdʒələnt
+5	사회	형용사	negligent	부주의한/태만한	ˈnɛɡlədʒənt
+5	사회	형용사	permissible	허용되는	pɚˈmɪsəbəl
+5	사회	형용사	diplomatic	외교의/외교적인	ˌdɪpləˈmætɪk
+5	사회	형용사	administrative	행정상의	ədˈmɪnəˌstɹeɪtɪv
+6	사회	명사	subpoena	소환장	səˈpinə
+6	사회	명사	affidavit	선서 진술서	ˌæfəˈdeɪvət
+6	사회	명사	culpability	과실 책임/유책성	ˌkʌlpəˈbɪlɪti
+6	사회	명사	constitutionality	합헌성	ˌkɑnstɪˌtuʃəˈnælɪti
+6	사회	명사	petitioner	청원인/신청인	pəˈtɪʃənɚ
+6	사회	명사	recourse	의지할 수단/구제 수단	ˈɹikɔɹs
+6	사회	명사	litigant	소송 당사자	ˈlɪtɪɡənt
+6	사회	명사	arbitrariness	자의성	ˈɑɹbəˌtɹɛɹinəs
+6	사회	명사	admissibility	증거 능력/허용 가능성	ədˌmɪsəˈbɪləti
+6	사회	명사	incarceration	투옥/수감	ˌɪnˌkɑɹsɚˈeɪʃən
+6	사회	명사	impunity	처벌을 면함/무처벌	ˌɪmpˈjunɪti
+6	사회	명사	malpractice	직무상 과실	mælˈpɹæktəs
+6	사회	명사	exoneration	무죄 입증/혐의 해소	ɪɡzɑnɚˈeɪʃən
+6	사회	명사	extradition	범죄인 인도	ˌɛkstɹəˈdɪʃən
+6	사회	명사	hearsay	전해 들은 말/풍문	ˈhiɹˌseɪ
+6	사회	명사	perjury	위증	ˈpɝdʒɚi
+6	사회	명사	retribution	응보/보복	ˌɹɛtɹəbˈjuʃən
+6	사회	명사	codification	성문화	ˌkɑdəfəˈkeɪʃən
+6	사회	명사	infringement	침해/위반	ˌɪnˈfɹɪndʒmənt
+6	사회	동사	adjudicate	판결하다/판정하다	əˈdʒudɪˌkeɪt
+6	사회	동사	exonerate	무죄임을 밝히다/혐의를 벗겨 주다	ɪɡˈzɑnɚˌeɪt
+6	사회	동사	vindicate	정당성을 입증하다/무죄임을 입증하다	ˈvɪndəkeɪt
+6	사회	동사	incriminate	범죄에 연루시키다/유죄로 보이게 하다	ˌɪnˈkɹɪməˌneɪt
+6	사회	동사	codify	법으로 명문화하다	ˈkoʊdəˌfaɪ
+6	사회	동사	annul	무효로 하다	ˈænəl
+6	사회	동사	rescind	철회하다/취소하다	ɹɪˈsɪnd
+6	사회	동사	infringe	침해하다	ˌɪnˈfɹɪndʒ
+6	사회	동사	contravene	위반하다	ˈkɑntɹəˌvin
+6	사회	동사	abrogate	폐지하다/무효로 하다	ˈæbɹəˌɡeɪt
+6	사회	형용사	prosecutorial	검찰의/검사의	ˌpɹɑsɪkjuˈtɔɹiəl
+6	사회	형용사	admissible	증거로 인정되는/허용되는	ədˈmɪsəbəl
+6	사회	형용사	inadmissible	증거로 인정되지 않는/허용되지 않는	ˌɪnədˈmɪsəbəl
+6	사회	형용사	judicious	분별 있는/현명한	dʒuˈdɪʃəs
+6	사회	형용사	exemplary	모범적인	ɪɡˈzɛmplɚi
+6	사회	형용사	vested	기득권이 있는/확정된	ˈvɛstɪd
+6	사회	형용사	remedial	구제를 위한/바로잡기 위한	ɹɪˈmidiəl
+6	사회	형용사	retroactive	소급 적용되는	ˌɹɛtɹoʊˈæktɪv
+6	사회	형용사	discretionary	재량에 맡긴	dɪˈskɹɛʃəˌnɛɹi
+6	사회	형용사	legislative	입법의	ˈlɛdʒəˌsleɪtɪv
+6	사회	형용사	extrajudicial	재판을 거치지 않은/사법 절차 밖의	ˌɛkstɹədʒuˈdɪʃəl
+6	사회	형용사	incontrovertible	논박할 여지가 없는/명백한	ˌɪŋˌkɑntɹoʊˈvɝtɪbəl
+4	사회	명사	polling	투표/여론 조사	ˈpoʊlɪŋ
+4	사회	명사	census	인구 조사	ˈsɛnsəs
+4	사회	명사	precinct	선거구/관할 구역	ˈpɹiˌsɪŋkt
+4	사회	명사	separation	분리/분할	ˌsɛpɚˈeɪʃən
+4	사회	명사	allegiance	충성	əˈlidʒəns
+4	사회	명사	candidacy	입후보/출마	ˈkændɪdəsi
+4	사회	명사	campaigner	운동가/선거 운동원	kæmˈpeɪnɚ
+4	사회	명사	exclusion	배제/제외	ɪkˈskluʒən
+4	사회	명사	donor	기부자	ˈdoʊnɚ
+4	사회	명사	liberal	자유주의자	ˈlɪˌbɝəl
+4	사회	명사	conservative	보수주의자	kənˈsɝvətɪv
+4	사회	명사	democrat	민주주의자	ˈdɛməˌkɹæt
+4	사회	명사	republican	공화주의자	ɹɪˈpʌblɪkən
+4	사회	명사	transition	전환/과도기	tɹænˈzɪʃən
+4	사회	명사	labor	노동/노동력	ˈleɪbɚ
+4	사회	명사	closure	폐쇄/폐회	ˈkloʊʒɚ
+4	사회	명사	livelihood	생계	ˈlaɪvliˌhʊd
+4	사회	명사	zoning	용도 지역 지정	ˈzoʊnɪŋ
+4	사회	명사	relocation	이전/이주	ˌɹiˈloʊˈkeɪʃən
+4	사회	명사	homeland	조국/고국	ˈhoʊmˌlænd
+4	사회	동사	appoint	임명하다	əˈpɔɪnt
+4	사회	동사	nominate	지명하다/추천하다	ˈnɑmənət
+4	사회	동사	commemorate	기념하다	kəˈmɛmɚˌeɪt
+4	사회	동사	occupy	차지하다/점령하다	ˈɑkjəˌpaɪ
+4	사회	동사	evict	퇴거시키다/쫓아내다	ɪˈvɪkt
+4	사회	동사	flee	달아나다/피난하다	fli
+4	사회	형용사	electoral	선거의/선거와 관련된	ɪˈlɛktɚəl
+4	사회	형용사	vacant	비어 있는/공석인	ˈveɪkənt
+4	사회	형용사	structural	구조적인	ˈstɹʌktʃɚəl
+4	사회	형용사	collective	집단의/공동의	kəˈlɛktɪv
+4	사회	형용사	competing	경쟁하는	kəmˈpitɪŋ
+4	사회	형용사	influential	영향력 있는	ˌɪnfluˈɛnʃəl
+4	사회	형용사	universal	보편적인	ˌjunəˈvɝsəl
+4	사회	형용사	indigenous	토착의/원주민의	ˌɪnˈdɪdʒənəs
+5	사회	명사	constituent	지역구 주민/유권자	kənˈstɪtʃuənt
+5	사회	명사	incumbent	현직자/현직 의원	ˌɪnˈkʌmbənt
+5	사회	명사	pollster	여론 조사원	ˈpoʊlstɚ
+5	사회	명사	runoff	결선 투표	ˈɹʌˌnɔf
+5	사회	명사	dissent	반대 의견/이견	dɪˈsɛnt
+5	사회	명사	backlash	반발/역풍	ˈbæˌklæʃ
+5	사회	명사	upheaval	격변/대변동	əpˈhivəl
+5	사회	명사	ratification	비준/승인	ˌɹætəfəˈkeɪʃən
+5	사회	명사	veto	거부권/거부권 행사	ˈviˌtoʊ	[["5","사회","명사","거부권/거부권 행사","안건이 통과되지 못하게 막는 권한","The council voted to override the mayor's veto.","시의회는 표결로 시장의 거부권을 무효화했어요.",""],["5","사회","동사","거부권을 행사하다/거부하다","통과된 법안의 효력을 막을 때","The governor may veto the bill.","주지사가 그 법안에 거부권을 행사할 수도 있어요.",""]]
+5	사회	명사	deadlock	교착 상태	ˈdɛdˌlɑk
+5	사회	명사	polarization	양극화/분열	ˌpoʊlɚəˈzeɪʃən
+5	사회	명사	disparity	격차/불균형	dɪˈspɛɹəti
+5	사회	명사	redistribution	재분배	ˌɹidɪstɹəbˈjuʃən
+5	사회	명사	division	분열/분할	dɪˈvɪʒən
+5	사회	명사	prosperity	번영/번성	pɹɑˈspɛɹəti
+5	사회	명사	cohesion	결속력/응집력	koʊˈhiʒən
+5	사회	명사	unrest	불안/소요	ənˈɹɛst
+5	사회	명사	exodus	대규모 이탈/대탈출	ˈɛksədəs
+5	사회	명사	displacement	강제 이주/이주	dɪˈspleɪsmənt
+5	사회	명사	eviction	강제 퇴거	ɪˈvɪkʃən
+5	사회	명사	redevelopment	재개발	ˌɹidɪˈvɛləpmənt
+5	사회	명사	hardship	고난/생활고	ˈhɑɹdʃɪp
+5	사회	명사	inequity	불공정/불평등	ˌɪˈnɛkwəti
+5	사회	명사	sexism	성차별주의/성차별	ˈsɛksɪzəm
+5	사회	명사	segregation	분리/격리	ˌsɛɡɹəˈɡeɪʃən
+5	사회	명사	dominance	우위/지배력	ˈdɑmənəns
+5	사회	명사	credibility	신뢰성/신빙성	ˌkɹɛdəˈbɪlɪti
+5	사회	명사	neutrality	중립/중립성	nuˈtɹæləti
+5	사회	명사	oppression	억압/탄압	əˈpɹɛʃən
+5	사회	명사	repression	탄압/억압	ɹiˈpɹɛʃən
+5	사회	명사	imprisonment	수감/투옥	ˌɪmˈpɹɪzənmənt
+5	사회	명사	defiance	반항/저항	dɪˈfaɪəns
+5	사회	명사	autocracy	독재 정치	ɔˈtɑkɹəsi
+5	사회	명사	suffrage	참정권/투표권	ˈsʌfɹɪdʒ
+5	사회	명사	dictator	독재자	dɪkˈteɪtɚ
+5	사회	명사	controversy	논쟁/논란	ˈkɑntɹəˌvɝsi
+5	사회	동사	redistribute	재분배하다	ˌɹidɪˈstɹɪbjut
+5	사회	동사	discriminate	차별하다	dɪˈskɹɪməˌneɪt
+5	사회	동사	segregate	분리하다/격리하다	ˈsɛɡɹəˌɡeɪt
+5	사회	동사	displace	살던 곳에서 내몰다/대체하다	dɪˈspleɪs
+5	사회	동사	interfere	간섭하다	ˌɪntɚˈfɪɹ
+5	사회	동사	empower	권한을 부여하다/힘을 실어 주다	ɪmˈpaʊɚ
+5	사회	동사	mobilize	동원하다	ˈmoʊbəˌlaɪz
+5	사회	동사	restrain	제지하다	ɹiˈstɹeɪn
+5	사회	동사	preside	주재하다/사회를 보다	pɹɪˈzaɪd
+5	사회	동사	impeach	탄핵하다	ˌɪmˈpitʃ
+5	사회	동사	prevail	우세하다/이기다	pɹɪˈveɪl
+5	사회	동사	denounce	규탄하다	dɪˈnaʊns
+5	사회	동사	dissolve	해산하다/해체하다	dɪˈzɑlv
+5	사회	동사	reclaim	되찾다/회수하다	ɹiˈkleɪm
+5	사회	형용사	partisan	당파적인/편파적인	ˈpɑɹtəzən
+5	사회	형용사	bipartisan	초당적인	baɪˈpɑɹtɪzən
+5	사회	형용사	unanimous	만장일치의	juˈnænəməs
+5	사회	형용사	secular	세속적인/비종교적인	ˈsɛkjəlɚ
+5	사회	형용사	sovereign	주권을 가진/독립된	ˈsɑvɹən
+5	사회	형용사	radical	급진적인	ˈɹædəkəl
+5	사회	형용사	authoritarian	권위주의적인	əˌθɔɹəˈtɛɹiən
+5	사회	형용사	systemic	제도 전반에 걸친/구조적인	sɪˈstɛmɪk
+5	사회	형용사	equitable	공평한/형평에 맞는	ˈɛkwətəbəl
+5	사회	형용사	privileged	특권을 가진	ˈpɹɪvlədʒd
+5	사회	형용사	underprivileged	혜택을 받지 못한	ˈʌndɚˈpɹɪvlədʒd
+5	사회	형용사	disadvantaged	불리한 처지의/취약한	dɪsədˈvæntɪdʒd
+5	사회	형용사	dominant	지배적인	ˈdɑmənənt
+5	사회	형용사	sweeping	전면적인/광범위한	ˈswipɪŋ
+5	사회	형용사	symbolic	상징적인	sɪmˈbɑlɪk
+5	사회	형용사	pivotal	핵심적인/중추적인	ˈpɪvətəl
+5	사회	형용사	oppressive	억압적인	əˈpɹɛsɪv
+5	사회	형용사	ideological	이념적인	ˌaɪdiəˈlɑdʒɪkəl
+5	사회	형용사	parliamentary	의회의/의회제의	ˌpɑɹləˈmɛntɚi
+6	사회	명사	disenfranchisement	참정권 박탈/선거권 박탈	dɪsɪnˈfɹænˌtʃaɪzmənt
+6	사회	명사	gerrymandering	자의적인 선거구 획정/게리맨더링	ˌdʒɛɹiˈmændɚɪŋ
+6	사회	명사	gentrification	젠트리피케이션/지역 고급화에 따른 원주민 이탈	ˌdʒɛntɹɪfɪˈkeɪʃən
+6	사회	명사	deterrence	억지력/억제	dɪˈtɝəns
+6	사회	명사	pluralism	다원주의	ˈplʊɹəˌlɪzəm
+6	사회	명사	unanimity	만장일치	ˌjunəˈnɪməti
+6	사회	명사	assent	동의/승낙	əˈsɛnt
+6	사회	명사	coercion	강압/강제	koʊˈɝʃən
+6	사회	명사	quorum	의사 정족수/정족수	ˈkwɔɹəm
+6	사회	명사	divestment	투자 철회/자산 매각	daɪˈvɛstmənt
+6	사회	명사	decentralization	분권화/권한 분산	dɪˌsɛntɹəlɪˈzeɪʃən
+6	사회	명사	centralization	중앙 집권화/집중화	ˌsɛntɹəlɪˈzeɪʃən
+6	사회	명사	entrenchment	고착화/확립	ɛnˈtɹɛntʃmənt
+6	사회	명사	disillusionment	환멸/실망	ˌdɪsɪˈluʒənmənt
+6	사회	명사	patronage	후원/비호	ˈpætɹənɪdʒ
+6	사회	명사	nepotism	친족 등용/족벌주의	ˈnɛpəˌtɪzəm
+6	사회	명사	patriotism	애국심	ˈpeɪtɹiəˌtɪzəm
+6	사회	명사	partisanship	당파성	ˈpɑɹtəzənˌʃɪp
+6	사회	명사	grassroots	풀뿌리 대중/일반 시민	ˈɡɹæsˈɹuts
+6	사회	명사	impeachment	탄핵	ˌɪmˈpitʃmənt
+6	사회	명사	dissident	반체제 인사/반정부 인사	ˈdɪsədənt
+6	사회	명사	assimilation	동화/융화	əˌsɪməˈleɪʃən
+6	사회	명사	intolerance	불관용	ˌɪnˈtɑlɚəns
+6	사회	명사	disparagement	비하/폄하	dɪˈspɛɹɪdʒmənt
+6	사회	명사	incumbency	현직 재임/재임 기간	ˌɪnˈkʌmbənsi
+6	사회	명사	legitimacy	정당성/합법성	ləˈdʒɪtəməsi
+6	사회	명사	emancipation	해방	ɪˌmænsəˈpeɪʃən
+6	사회	명사	disarmament	군축/무장 해제	dɪˈsɑɹməmənt
+6	사회	명사	amplification	증폭/확대	ˌæmpləfəˈkeɪʃən
+6	사회	명사	repatriation	본국 송환	ɹiˌpeɪtɹiˈeɪʃən
+6	사회	명사	resettlement	재정착	ɹiˈsɛtəlmənt
+6	사회	명사	disinformation	허위 정보/의도적으로 퍼뜨린 거짓 정보	dɪˌzɪnfɚˈmeɪʃən
+6	사회	명사	misinformation	잘못된 정보/오정보	ˌmɪsɪnfɚˈmeɪʃən
+6	사회	명사	disclosure	공개/폭로	dɪˈskloʊʒɚ
+6	사회	동사	disenfranchise	선거권을 박탈하다	dɪsɪnˈfɹænˌtʃaɪz
+6	사회	동사	marginalize	소외시키다/주변으로 밀어내다	ˈmɑɹdʒənəˌlaɪz
+6	사회	동사	polarize	양극화하다/분열시키다	ˈpoʊlɚˌaɪz
+6	사회	동사	decentralize	분권화하다	dɪˈsɛntɹəˌlaɪz
+6	사회	동사	arbitrate	중재하다	ˈɑɹbəˌtɹeɪt
+6	사회	동사	enfranchise	선거권을 부여하다	ɪnˈfɹænˌtʃaɪz
+6	사회	동사	preclude	불가능하게 하다/막다	pɹɪˈklud
+6	사회	동사	alienate	소외시키다/멀어지게 하다	ˈeɪljəˌneɪt
+6	사회	동사	coerce	강요하다/강압하다	koʊˈɝs
+6	사회	동사	stigmatize	낙인을 찍다	ˈstɪɡməˌtaɪz
+6	사회	동사	encroach	침범하다/잠식하다	ɪnˈkɹoʊtʃ
+6	사회	동사	curtail	축소하다/제한하다	kɚˈteɪl
+6	사회	동사	perpetuate	지속시키다/고착시키다	pɚˈpɛtʃəˌweɪt
+6	사회	동사	instigate	선동하다/유발하다	ˈɪnstəˌɡeɪt
+6	사회	동사	deter	억제하다/단념시키다	dɪˈtɝ
+6	사회	동사	avert	막다/피하다	əˈvɝt
+6	사회	동사	repudiate	거부하다/일축하다	ɹipˈjudiˌeɪt
+6	사회	동사	entrench	확고히 하다/고착시키다	ɛnˈtɹɛntʃ
+6	사회	동사	safeguard	보호하다/지키다	ˈseɪfˌɡɑɹd
+6	사회	동사	convene	소집하다/모이다	kənˈvin
+6	사회	동사	redress	바로잡다/시정하다	ɹɪˈdɹɛs
+6	사회	동사	devolve	권한을 이양하다	dɪˈvɑlv
+6	사회	동사	dismantle	해체하다	dɪˈsmæntəl
+6	사회	동사	reinstate	복귀시키다/복원하다	ˌɹiɪnˈsteɪt
+6	사회	동사	decriminalize	비범죄화하다/형사 처벌 대상에서 제외하다	diˌkɹɪmənəˈlaɪz
+6	사회	형용사	bicameral	양원제의	ˌbaɪˈkæmɚəl
+6	사회	형용사	nonpartisan	비당파적인	nɑnˈpɑɹtəzən
+6	사회	형용사	egalitarian	평등주의의	ɪˌɡæləˈtɛɹiən
+6	사회	형용사	pluralistic	다원적인	ˌplʊɹəˈlɪstɪk
+6	사회	형용사	regressive	역진적인/퇴행적인	ɹəˈɡɹɛsɪv
+6	사회	형용사	coercive	강압적인	koʊˈɝsɪv
+6	사회	형용사	entrenched	뿌리 깊은/고착된	ɛnˈtɹɛntʃt
+6	사회	형용사	unilateral	일방적인	ˌjunəˈlætɚəl
+6	사회	형용사	bilateral	양측의/양자 간의	baɪˈlætɚəl
+6	사회	형용사	multilateral	다자간의	ˌmʌltɪˈlætɚəl
+6	사회	형용사	politicized	정치화된	pəˈlɪtɪˌsaɪzd
+6	사회	형용사	unwarranted	정당한 이유가 없는/부당한	ənˈwɔɹəntɪd
+6	사회	형용사	detrimental	해로운/불리한	ˌdɛtɹəˈmɛntəl
+6	사회	형용사	exclusionary	배제하는/배타적인	ɪkˈskluʒəˌnɛɹi
+6	사회	형용사	disproportionate	불균형한/지나치게 큰	ˌdɪspɹəˈpɔɹʃənɪt
+6	사회	형용사	contentious	논쟁을 일으키는	kənˈtɛnʃəs
+6	사회	형용사	institutional	제도적인/기관의	ˌɪnstɪˈtuʃənəl
+6	사회	형용사	authoritative	권위 있는	əˈθɔɹəˌteɪtɪv
+6	사회	형용사	inflammatory	선동적인/격앙시키는	ɪnˈflæməˌtɔɹi
+6	사회	형용사	discriminatory	차별적인	dɪˈskɹɪmənəˌtɔɹi
+4	사회	명사	eligibility	자격/적격성	ˌɛlɪdʒəˈbɪlɪti
+4	사회	명사	absentee	결석자/부재자	ˌæbsənˈti
+4	사회	명사	commonwealth	연방/공화국	ˈkɑmənˌwɛlθ
+4	사회	명사	slogan	구호/표어	ˈsloʊɡən
+4	사회	명사	outlook	전망/관점	ˈaʊtˌlʊk
+4	사회	명사	refusal	거절/거부	ɹəˈfjuzəl
+4	사회	명사	demolition	철거/파괴	ˌdɛməˈlɪʃən
+4	사회	명사	overcrowding	과밀/과밀 수용	ˈoʊvɚˌkɹaʊdɪŋ
+4	사회	동사	overrule	기각하다/결정을 뒤집다	ˈoʊvɚˌɹul
+4	사회	동사	legalize	합법화하다	ˈliɡəˌlaɪz
+4	사회	동사	certify	증명하다/인증하다	ˈsɝtəˌfaɪ
+4	사회	동사	preserve	보존하다	pɹəˈzɝv
+4	사회	동사	repay	상환하다/갚다	ɹiˈpeɪ
+4	사회	동사	publicize	알리다/공표하다	ˈpʌblɪˌsaɪz
+4	사회	동사	pledge	약속하다/서약하다	plɛdʒ
+5	사회	명사	filibuster	의사진행 방해/필리버스터	ˈfɪləˌbʌstɚ
+5	사회	명사	austerity	긴축 정책/긴축	ˌɔˈstɛɹɪti
+5	사회	명사	precedence	우선권	ˈpɹɛsədəns
+5	사회	명사	inquiry	조사/문의	ˌɪnˈkwaɪˌɹi
+5	사회	명사	ethics	윤리	ˈɛθɪks
+5	사회	명사	humanitarian	인도주의자	ˌhjuˌmænəˈtɛɹiən
+5	사회	명사	reliance	의존/신뢰	ɹɪˈlaɪəns
+5	사회	명사	burden	부담	ˈbɝdən
+5	사회	명사	intimidation	협박/위협	ˌɪnˌtɪmɪˈdeɪʃən
+5	사회	명사	escalation	확대/악화	ˌɛskəˈleɪʃən
+5	사회	명사	facilitator	진행자/조력자	fəˈsɪləˌteɪtɚ
+5	사회	명사	liberation	해방	ˌlɪˌbɝˈeɪʃən
+5	사회	명사	sustainability	지속 가능성	səˌsteɪnəˈbɪlɪti
+5	사회	명사	complicity	공모/연루	kəmˈplɪsəti
+5	사회	명사	adherence	준수/고수	ədˈhɪɹəns
+5	사회	명사	incident	사건	ˈɪnsədənt
+5	사회	명사	suppression	억압/진압	səˈpɹɛʃən
+5	사회	명사	interruption	중단/방해	ˌɪntɚˈʌpʃən
+5	사회	명사	inconsistency	불일치/모순	ˌɪnkənˈsɪstənsi
+5	사회	명사	inefficiency	비효율	ˌɪnɪˈfɪʃənsi
+5	사회	명사	faction	파벌/당파	ˈfækʃən
+5	사회	명사	affiliation	소속/제휴	əˌfɪliˈeɪʃən
+5	사회	형용사	regulatory	규제의/감독하는	ˈɹɛɡjələˌtɔɹi
+5	사회	형용사	fiscal	재정의/재정상의	ˈfɪskəl
+5	사회	형용사	proper	적절한	ˈpɹɑpɚ
+5	사회	형용사	restrictive	제한적인	ɹiˈstɹɪktɪv
+5	사회	형용사	informed	충분한 정보를 갖춘	ˌɪnˈfɔɹmd
+5	사회	형용사	vocal	목소리를 높이는	ˈvoʊkəl
+5	사회	형용사	impending	임박한	ˌɪmˈpɛndɪŋ
+5	사회	형용사	adjacent	인접한	əˈdʒeɪsənt
+6	사회	명사	reciprocity	상호주의/호혜 관계	ˌɹɛsɪˈpɹɑsɪti
+6	사회	명사	incitement	선동/교사	ˌɪnˈsaɪtmənt
+6	사회	명사	disenchantment	환멸/실망	dɪsɪnˈtʃæntmənt
+6	사회	명사	redistricting	선거구 재획정	ɹiˈdɪstɹɪktɪŋ
+6	사회	명사	annexation	합병/병합	ˌænɛkˈseɪʃən
+6	사회	명사	presumption	추정/가정	pɹɪˈzʌmpʃən
+6	사회	명사	purview	권한 범위/소관	ˈpɝˌvju
+6	사회	명사	proportionality	비례성	pɹəˌpɔɹʃəˈnælɪti
+6	사회	명사	levy	부과금/세금	ˈlɛvi
+6	사회	명사	politicization	정치화	pəˌlɪtəsəˈzeɪʃən
+6	사회	명사	enforceability	집행 가능성	ɛnˌfɔɹsəˈbɪlɪti
+6	사회	명사	expropriation	토지 수용/몰수	ˌɛkˌspɹoʊpɹiˈeɪʃən
+6	사회	명사	complacency	안주/자기만족	kəmˈpleɪsənsi
+6	사회	명사	deference	존중/경의	ˈdɛfɚəns
+6	사회	명사	contention	주장/논쟁	kənˈtɛnʃən
+6	사회	명사	resilience	회복력	ɹɪˈzɪliəns
+6	사회	명사	deprivation	결핍/박탈	ˌdɛpɹəˈveɪʃən
+6	사회	명사	moratorium	일시 중단/유예	ˌmɔɹəˈtɔɹiəm
+6	사회	동사	impede	방해하다/지장을 주다	ˌɪmˈpid
+6	사회	동사	supersede	대체하다/대신하다	ˌsupɚˈsid
+6	사회	동사	redraw	다시 그리다/새로 정하다	ɹiˈdɹɔ
+6	사회	동사	preempt	선수를 치다/미리 막다	ˈpɹiˌɛmpt
+6	사회	동사	stifle	억누르다/억압하다	ˈstaɪfəl
+6	사회	동사	subvert	전복하다/약화시키다	səbˈvɝt
+6	사회	동사	intensify	심해지다/강화하다	ɪnˈtɛnsəˌfaɪ
+6	사회	동사	outweigh	능가하다/더 중요하다	ˈaʊˌtweɪ
+6	사회	형용사	institutionalized	제도화된	ˌɪnstɪˈtuʃənəˌlaɪzd
+6	사회	형용사	heterogeneous	이질적인/다양한	ˌhɛtɚəˈdʒinjəs
+6	사회	형용사	homogeneous	동질적인/균질한	ˌhoʊməˈdʒiniəs
+6	사회	형용사	pervasive	만연한/널리 퍼진	pɚˈveɪsɪv
+6	사회	형용사	consequential	중대한/결과로 생긴	ˌkɑnsəˈkwɛnʃəl
+6	사회	형용사	onerous	부담이 큰/힘겨운	ˈoʊnɚəs
+5	사회	부사	politically	정치적으로	pəˈlɪtɪkəli
+5	사회	부사	legally	법적으로/합법적으로	ˈliɡəli
+5	사회	부사	collectively	집단으로/공동으로	kəˈlɛktɪvli
+5	사회	부사	unanimously	만장일치로	juˈnænəməsli
+5	사회	부사	overwhelmingly	압도적으로	ˌoʊvɚˈwɛlmɪŋli
+5	사회	부사	allegedly	알려진 바에 따르면/주장에 따르면	əˈlɛdʒədli
+5	사회	부사	disproportionately	불균형하게/지나치게 많이	ˌdɪspɹəˈpɔɹʃənətli
+5	사회	부사	indirectly	간접적으로	ˌɪndɚˈɛktˌli
+5	사회	부사	systematically	체계적으로	ˌsɪstəˈmætɪkli
+4	사회	명사	margin	차이/격차	ˈmɑɹdʒən
+4	사회	명사	mass	대규모 집단/대중	mæs
+4	사회	명사	innocence	결백/무죄	ˈɪnəsəns
+4	사회	명사	rally	집회/대회	ˈɹæli
+4	사회	명사	ruling	판결/결정	ˈɹulɪŋ
+4	사회	명사	spike	급증/급등	spaɪk
+4	사회	명사	recess	휴회/휴식 시간	ɹɪˈsɛs
+5	사회	명사	policing	치안 유지 활동	pəˈlisɪŋ
+5	사회	명사	proceedings	소송 절차/회의록	pɹoʊˈsidɪŋz
+5	사회	명사	loophole	허점/빠져나갈 구멍	ˈlupˌhoʊl
+5	사회	명사	registrar	등록 담당자/등기 공무원	ˈɹɛdʒɪˌstɹɑɹ
+5	사회	명사	caretaker	관리인/돌보는 사람	ˈkɛɹˌteɪkɚ
+5	사회	명사	viability	실행 가능성/생존 가능성	vaɪəˈbɪləti
+5	사회	명사	arbitrator	중재인	ˈɑɹbɪˌtɹeɪtɚ
+5	사회	명사	coordinator	조정 담당자/진행자	koʊˈɔɹdəˌneɪtɚ
+5	사회	명사	lease	임대차 계약	lis
+5	사회	형용사	conditional	조건부의/조건이 붙은	kənˈdɪʃənəl
+5	사회	동사	soar	급등하다/치솟다	sɔɹ
+5	사회	동사	defy	거부하다/맞서다	dɪˈfaɪ
+5	사회	동사	characterize	특징을 이루다/특징짓다	ˈkɛɹəktɚˌaɪz
+5	사회	동사	abstain	기권하다/삼가다	əbˈsteɪn
+5	사회	동사	plummet	급락하다/곤두박질치다	ˈplʌmət
+6	사회	명사	abstention	기권/자제	əbˈstɛntʃən
+6	사회	명사	foreclosure	담보권 실행/저당 주택 압류	fɔɹˈkloʊʒɚ
+6	사회	명사	backlog	밀린 일/처리 대기 건	ˈbæˌklɑɡ
+6	사회	동사	erode	침식하다/약화시키다	ɪˈɹoʊd
+6	사회	동사	coincide	동시에 일어나다/일치하다	ˌkoʊɪnˈsaɪd
+6	사회	동사	escalate	확대되다/악화하다	ˈɛskəˌleɪt
+6	사회	동사	adjourn	휴회하다/연기하다	əˈdʒɝn
+4	사회	부사	sharply	급격히/가파르게	ˈʃɑɹpli
+4	사회	부사	dramatically	극적으로/급격하게	dɹəˈmætɪkli
+4	사회	부사	substantially	상당히/실질적으로	səbˈstænʃəli
+4	사회	부사	significantly	상당히/의미 있게	sɪɡˈnɪfɪkəntli
+4	사회	부사	partly	부분적으로	ˈpɑɹtli
+4	사회	부사	primarily	주로/우선적으로	pɹaɪˈmɛɹəli
+4	사회	부사	notably	특히/두드러지게	ˈnoʊtəbli
+4	사회	부사	relatively	비교적	ˈɹɛlətɪvli
+4	사회	부사	widely	널리	ˈwaɪdli
+4	사회	부사	steadily	꾸준히	ˈstɛdəli
+4	사회	부사	officially	공식적으로	əˈfɪʃəli
+5	사회	부사	narrowly	간발의 차로/간신히	ˈnɛɹoʊli
+5	사회	부사	largely	대체로/주로	ˈlɑɹdʒli
+5	사회	부사	ultimately	궁극적으로/결국	ˈʌltəmətli
+5	사회	부사	inevitably	불가피하게/필연적으로	ˌɪˈnɛvətəbli
+5	사회	부사	explicitly	명시적으로/분명히	ɪkˈsplɪsətli
+5	사회	부사	critically	비판적으로/매우 중요하게	ˈkɹɪtɪkəli
+5	사회	부사	solely	오로지/단지	ˈsoʊəli
+5	사회	부사	specifically	구체적으로/특별히	spəˈsɪfɪkli
+5	사회	부사	subsequently	그 후에/이어서	ˈsʌbsəkwəntli
+5	사회	부사	reportedly	전하는 바에 따르면	ɹɪˈpɔɹtədli
+5	사회	부사	regardless	상관없이/개의치 않고	ɹəˈɡɑɹdləs
+5	사회	부사	controversially	논란을 일으키며	ˌkɑntɹəˈvɝʃəli
+5	사회	부사	apparently	보아하니/외관상	əˈpɛɹəntli
+5	사회	부사	formerly	이전에/예전에	ˈfɔɹmɚli
+5	사회	부사	increasingly	점점 더	ɪnˈkɹisɪŋli
+5	사회	부사	potentially	잠재적으로	pəˈtɛnʃəli
+5	사회	부사	consistently	일관되게	kənˈsɪstəntli
+5	사회	부사	persistently	끈질기게/지속적으로	pɚˈsɪstəntli
+5	사회	부사	fundamentally	근본적으로	ˌfʌndəˈmɛntəli
+5	사회	명사	standstill	정지/정체 상태	ˈstændˌstɪl
+5	사회	명사	recount	재검표	ɹɪˈkaʊnt
+5	사회	명사	threshold	기준점/문턱	ˈθɹɛˌʃoʊld
+5	사회	명사	rationale	근거/이유	ˌɹæʃəˈnæl
+5	사회	동사	halt	멈추게 하다/중단시키다/멈추다	hɔlt
+5	사회	동사	revive	되살리다/부활시키다	ɹɪˈvaɪv
+5	사회	동사	compel	강요하다	kəmˈpɛl
+5	사회	동사	clash	충돌하다	klæʃ
+4	사회	명사	confession	자백/고백	kənˈfɛʃən
+4	사회	명사	menace	위협/위험한 존재	ˈmɛnəs
+4	사회	명사	acceptance	수용/승낙	ækˈsɛptəns
+4	사회	명사	resistance	저항/반대	ɹɪˈzɪstəns
+4	사회	명사	settler	정착민	ˈsɛtəlɚ
+4	사회	명사	withdrawal	철회/철수	wɪðˈdɹɔəl
+4	사회	명사	absenteeism	잦은 결석/잦은 결근	ˌæbsənˈtiɪzəm
+5	사회	동사	presume	추정하다/간주하다	pɹɪˈzum
+5	사회	동사	attest	증언하다/증명하다	əˈtɛst
+5	사회	명사	legality	적법성/합법성	liˈɡæləti
+5	사회	명사	openness	개방성/솔직함	ˈoʊpənnəs
+5	사회	명사	instability	불안정	ˌɪnstəˈbɪlɪti
+5	사회	명사	clarification	해명/명확한 설명	ˌklɛɹəfəˈkeɪʃən
+5	사회	명사	shortcoming	결점/단점	ˈʃɔɹtˌkʌmɪŋ
+5	사회	명사	mistrust	불신	mɪˈstɹʌst
+5	사회	명사	reversal	번복/반전	ɹɪˈvɝsəl
+5	사회	명사	suspicion	의심/혐의	səˈspɪʃən
+5	사회	명사	subdivision	구획/주택 단지	ˈsʌbdɪˌvɪʒən
+5	사회	명사	contender	경쟁자/후보자	kənˈtɛndɚ
+5	사회	명사	rejection	거절/거부	ɹɪˈdʒɛkʃən
+5	사회	명사	residence	거주지	ˈɹɛzɪdəns
+5	사회	명사	misunderstanding	오해	ˌmɪsəndɚˈstændɪŋ
+6	사회	명사	denunciation	공개적인 비난/규탄	dɪˌnʌnsiˈeɪʃən
+6	사회	명사	compulsion	강제/강박 충동	kəmˈpʌlʃən
+6	사회	명사	rebuttal	반박/반론	ɹɪˈbʌtəl
+6	사회	명사	justification	정당화/정당한 사유	ˌdʒʌstəfəˈkeɪʃən
+6	사회	명사	repudiation	거부/부인	ɹɪpˌjudiˈeɪʃən
+6	사회	명사	contradiction	모순/반박	ˌkɑntɹəˈdɪkʃən
+6	사회	명사	assertion	주장/단언	əˈsɝʃən
+6	사회	형용사	irrefutable	반박할 수 없는	ˌɪɹəˈfjutəbəl
+6	사회	형용사	irreversible	돌이킬 수 없는/되돌릴 수 없는	ˌɪɹɪˈvɝsəbəl
+6	사회	형용사	contingent	조건에 달린	kənˈtɪndʒənt
+6	사회	형용사	undue	지나친/부당한	ənˈdu
+6	사회	형용사	unfounded	근거 없는	ənˈfaʊndɪd
+6	사회	형용사	complicit	공모한/연루된	kəmˈplɪsət
+4	일상	형용사	longtime	오랜/오랫동안 계속된	ˈlɔŋˌtaɪm
+5	사회	명사	sentencing	양형/형량 선고	ˈsɛntənsɪŋ

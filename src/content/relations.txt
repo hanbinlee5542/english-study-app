@@ -138,7 +138,7 @@ ask:묻다 / answer:대답하다
 appear:나타나다 / disappear
 succeed / fail:실패하다
 win / lose:지다
-find / lose:잃다
+find:찾다 / lose:잃다
 bring / take
 build:짓다 construct / destroy
 create:창조하다 produce:생산하다
@@ -166,8 +166,8 @@ remember recall / forget
 teach / learn
 ask:묻다 inquire
 explain clarify
-speak talk
-choose select pick
+speak talk:이야기하다
+choose select pick:고르다
 decide determine
 check:검사하다 examine inspect
 stop / continue
@@ -193,7 +193,7 @@ tell:말해_주다 inform notify
 complete:완성하다 finish:마치다
 adapt adjust:적응하다
 encourage / discourage
-discover find
+discover find:찾다
 respond react
 delete remove
 search:찾다 seek

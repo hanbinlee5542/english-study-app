@@ -90,6 +90,8 @@ never|결코 ~않다|might/it/order/i'll/will @;@ came/went/forget
 ask|요청하다|@ for;@ me/us/you/him/her/them to;@ to *;@ someone from
 ask|묻다|@ whether/why/who/what/how/when/where;@ me whether;@ the cashier/teacher/mayor
 ask|질문하다|@ a question;@ questions
+order|명령|court/executive @;official @ to
+order|명령하다|judge/court @;@ them/him/her to
 order|주문하다|i/we/they/to/still/just/left/who/you're/remember @;@ anything/online/lunch/breakfast/dinner
 order|주문|my/your/an @;the @ never
 order|순서|in @;in the correct/right @
@@ -125,6 +127,7 @@ little|조금의|@ choice/time/water
 little|작은|@ boy/girl/dog/cat
 home|집|at/my/your/our/the @
 home|집으로|get/got/go/went/come/came/walked/way @
+public|공개된|@ hearing/hearings/forum/meeting/debate;made/make * @ $
 public|공공의|@ library/transportation/transport/school/health/park/space/access/safety
 public|대중|the @;in @
 public|공적인|@ opinion
@@ -610,3 +613,84 @@ attachment|첨부 파일|open/opening/opened the @;email @;@ contains
 attachment|애착|strong/emotional @ to
 illustrate|삽화를 그리다|@ children's books;@ the book
 mistake|착각하다|@ her/his silence for
+# 지역 생활과 공적인 결정
+equity|형평성|intergenerational/social/racial/gender/educational @;@ in education/healthcare/schools
+equity|자기자본|shareholders/shareholder/stockholders/shareholder's/company's @;return on @
+hearing|청력|@ aid/aids/loss/test/tests;his/her/your/our/my @ checked;lost my/his/her @
+hearing|공청회|public @;@ on housing/education;city held a @
+hearing|청문회|congressional/senate/committee @;@ was adjourned;adjourned the @
+hearing|심리|court/bail/preliminary @;judge scheduled a @
+hear|듣다|look forward to @ from;after @ about;@ the news
+motion|움직임|in @;slow @;@ sensor/detector;detects @
+motion|동의안|voted/vote on the @;introduced/proposed/seconded a @;council passed/rejected the @
+motion|신청|judge denied/granted the @;filed a @;@ to dismiss
+convict|유죄를 선고하다|to @ him/her/them;was/were/is @ of;@ * of theft/fraud
+convict|유죄 판결을 받은 사람|former/escaped @
+advocate|옹호자|an/the/leading/strong/outspoken @ for/of
+advocate|옹호하다|i/we/they @;to @ for;@ better/greater/reform
+oversight|감독|judicial/independent/regulatory/public/parliamentary @;@ committee/board;@ of the project/program
+oversight|실수|an @ $;an unfortunate @;due to an @
+assembly|조립|requires some @;@ instructions/line;furniture @
+assembly|조회|school/morning @
+assembly|의회|@ passed the bill;national/legislative @
+initiative|주도권|take/takes/took/taken/show/showed the @
+initiative|새로운 계획|launched an @;recycling/housing/community @
+discretion|신중함|use/exercise @ when/in;handled with @
+discretion|재량|prosecutorial/judicial @;have some @;at the @ of
+pick|고르다|@ a number/word/color/card;@ one/which
+pick|따다|@ apples/berries/flowers/strawberries/cherries;@ the apples/flowers
+charge|요금|extra/additional/monthly/service @;@ for delivery/breakfast
+charge|청구하다|@ per hour/night;@ for shipping
+charge|충전하다|@ my/your/the phone/battery/laptop/tablet
+charge|기소하다|@ him/her/them with;was/were @ with fraud/theft
+charge|혐의|criminal @;denied the @;@ of theft/fraud
+order|질서|public @;restored/restore @
+appeal|항소|granted/rejected/filed the @;file/filed an @
+appeal|항소하다|@ the decision/verdict/ruling/sentence
+appeal|호소하다|@ to everyone for
+appeal|마음을 끌다|colors/design @ to
+appeal|매력|wide/universal/main @
+chair|의자|sit/sat on the @;table and two @;wooden/empty/rocking/office/dining @;pull up a @;@ by the window
+chair|의장|the @ discover/discovered/opened/announced/closed/called/adjourned;@ of the committee/board/council
+chair|주재하다|@ the meeting/discussion/session/debate
+seat|좌석|my/your @ is in;@ in row;window/aisle @;take a @
+seat|의석|@ on the council/board/committee;@ in parliament/congress
+delegate|대표|each/every @;two/three/some/several @;@ voted/abstained
+delegate|위임하다|@ routine tasks;@ responsibility/authority/tasks/work;to @ more
+control|통제권|@ over spending/policy/the;take/took/gain/lost/lose/has @ of/over;in @ of
+control|통제하다|@ his/her/my/your anger;to @ costs/spending/inflation
+court|법원|@ ruled/overturned/granted/denied/ordered/upheld/rejected/found/decided;supreme/district/criminal/federal/appeals @;@ hearing/order;in @;go to @
+court|코트|tennis/basketball/volleyball/badminton @
+court|궁정|royal @
+rule|판결하다|court/judge @;@ on the request
+rule|규칙|follow/obey/break/followed/broke the @;school/safety @;against the @
+rule|다스리다|@ the country/kingdom/empire
+find|여기다|@ the * unconstitutional/guilty/innocent/illegal;@ him/her/them guilty/innocent;@ the story confusing;@ it hard/easy/difficult/interesting
+find|찾다|@ my/your/his/her keys/bag/other/phone;@ evidence;@ a way/seat/job/place
+talk|회담|peace/trade @;@ reached an impasse;@ broke down;@ resumed
+talk|강연|give/gave/attend a @;a @ on
+talk|이야기하다|we @ later;@ about/to/with;to @;can we @
+account|설명|corroborated/confirmed/supported/contradicted her/his/their @;backed up her/his/their @;detailed/firsthand @;@ of the incident/events
+interest|이해관계|conflict/conflicts of @;vested @
+interest|이자|@ rate/rates;pay/earn/charge @
+interest|관심|@ in art/music/history/science/learning;showed/show/lost/lose @
+board|이사회|seat on the @;@ of directors/trustees;@ voted/approved/decided/met;school/advisory @
+board|게시판|bulletin/notice/message @
+board|칠판|wrote/write on the @
+board|탑승하다|@ the train/plane/flight/bus/ship
+fund|기금|scholarship/relief/trust/emergency @;@ were allocated/raised;raise/raised @
+fund|자금을 대다|@ the program/project/research;to @ a/the
+sentence|형벌|prison/life/shorter @;appeal the @;@ of * years
+sentence|형을 선고하다|judge/court will @;@ him/her/them to;was/were @ to
+sentence|문장|finish/complete/write/read/translate the/this/a @;first/last/example @
+override|우선 적용하다|@ the default settings;@ default settings
+override|무효화하다|@ the mayor's/president's/governor's veto;@ the/a veto
+trial|재판|@ lasted;stand/awaiting @;on @ for;criminal/jury @
+trial|체험|free @;@ period/version
+trial|시험|clinical/medical/lab @
+conviction|유죄 판결|overturned/upheld/appeal the @;criminal @
+conviction|확신|with/without @;firm/strong/deep @
+veto|거부권|mayor's/president's/governor's @;override the/a @;@ power
+veto|거부권을 행사하다|@ the bill/proposal/plan
+ruler|자|use a @;draw with a @;plastic/wooden @
+ruler|통치자|@ of the kingdom/country/empire;kingdom had a new @

@@ -1,0 +1,211 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "civic-fall",
+      "topic": "사회",
+      "level": 3,
+      "grade": 5,
+      "en": "Voter turnout plummeted.",
+      "ko": "투표율이 급락했어요.",
+      "grammar": "과거 시제",
+      "tip": "plummet은 수치가 가파르게 떨어질 때 써요. turnout은 투표에 실제로 참여한 비율을 말해요.",
+      "alt": [
+        "Voter turnout dropped sharply.",
+        "Turnout fell dramatically."
+      ]
+    },
+    {
+      "id": "civic-housing",
+      "topic": "사회",
+      "level": 3,
+      "grade": 5,
+      "en": "Rents soared downtown.",
+      "ko": "도심의 임대료가 치솟았어요.",
+      "grammar": "방향과 장소를 나타내는 부사",
+      "tip": "soar는 가격이 급격히 오르는 모습을 그려요. downtown은 장소를 나타내는 부사로도 써요.",
+      "alt": [
+        "Downtown rents soared.",
+        "Rents downtown went up sharply."
+      ]
+    },
+    {
+      "id": "civic-silence",
+      "topic": "사회",
+      "level": 3,
+      "grade": 6,
+      "en": "Dissent was stifled.",
+      "ko": "반대 의견이 억눌렸어요.",
+      "grammar": "수동태",
+      "tip": "반대하는 목소리를 막은 사람이 누구인지 밝히지 않고 결과만 말할 때 was stifled를 써요.",
+      "alt": [
+        "Dissent was suppressed."
+      ]
+    },
+    {
+      "id": "civic-pause",
+      "topic": "사회",
+      "level": 3,
+      "grade": 6,
+      "en": "The hearing was adjourned.",
+      "ko": "청문회가 휴회에 들어갔어요.",
+      "grammar": "수동태",
+      "tip": "adjourn은 공식 회의나 심리를 중단한다는 뜻이에요. 여기서는 hearing이 중단된 대상이라 was를 붙여요.",
+      "alt": [
+        "They adjourned the hearing."
+      ]
+    },
+    {
+      "id": "civic-quorum",
+      "topic": "사회",
+      "level": 3,
+      "grade": 6,
+      "en": "We lacked a quorum.",
+      "ko": "우리는 의사 정족수를 채우지 못했어요.",
+      "grammar": "과거 시제",
+      "tip": "회의를 진행하는 데 필요한 최소 인원은 a quorum이에요. 동사 lack 다음에는 of를 넣지 않아요.",
+      "alt": [
+        "We didn't have a quorum."
+      ]
+    },
+    {
+      "id": "civic-redraw",
+      "topic": "사회",
+      "level": 3,
+      "grade": 6,
+      "en": "District boundaries were redrawn.",
+      "ko": "선거구 경계가 다시 그어졌어요.",
+      "grammar": "수동태",
+      "tip": "redraw의 과거형은 redrew, 과거분사는 redrawn이에요. 여러 경계선을 말하므로 were를 써요.",
+      "alt": [
+        "They redrew the district boundaries."
+      ]
+    },
+    {
+      "id": "civic-facts",
+      "topic": "사회",
+      "level": 3,
+      "grade": 6,
+      "en": "The witnesses corroborated her account.",
+      "ko": "증인들이 그녀의 진술을 뒷받침했어요.",
+      "grammar": "과거 시제",
+      "tip": "corroborate는 다른 사람의 진술을 별도의 근거로 뒷받침할 때 써요. account는 여기서 사건을 설명한 말이에요.",
+      "alt": [
+        "The witnesses backed up her account."
+      ]
+    },
+    {
+      "id": "civic-impasse",
+      "topic": "사회",
+      "level": 3,
+      "grade": 6,
+      "en": "Negotiations reached an impasse.",
+      "ko": "협상이 교착 상태에 빠졌어요.",
+      "grammar": "관사",
+      "tip": "reach an impasse는 더는 진전할 수 없게 됐다는 뜻이에요. impasse의 첫소리가 모음이라 an을 써요.",
+      "alt": [
+        "The talks reached an impasse.",
+        "Negotiations came to a standstill."
+      ]
+    },
+    {
+      "id": "civic-rule",
+      "topic": "사회",
+      "level": 3,
+      "grade": 6,
+      "en": "The ordinance was rescinded.",
+      "ko": "그 조례가 철회됐어요.",
+      "grammar": "수동태",
+      "tip": "rescind는 공식적으로 내린 결정을 취소할 때 써요. 철회된 조례를 주어로 두었어요.",
+      "alt": [
+        "They rescinded the ordinance."
+      ]
+    },
+    {
+      "id": "civic-unjust",
+      "topic": "사회",
+      "level": 4,
+      "grade": 6,
+      "en": "The judge found the restriction unconstitutional.",
+      "ko": "판사는 그 제한이 위헌이라고 판단했어요.",
+      "grammar": "문장 구조",
+      "tip": "find 뒤에 판단 대상과 그에 대한 평가를 차례로 말해요. 여기서 found는 판단했다는 뜻이에요.",
+      "alt": [
+        "The judge ruled that the restriction was unconstitutional."
+      ]
+    },
+    {
+      "id": "civic-veto",
+      "topic": "사회",
+      "level": 4,
+      "grade": 6,
+      "en": "The legislature overrode the governor's veto.",
+      "ko": "의회는 주지사의 거부권을 무효화했어요.",
+      "grammar": "과거 시제",
+      "tip": "override의 과거형은 overrode예요. 공식 결정을 뒤집었다는 뜻으로 veto와 함께 쓰여요.",
+      "alt": [
+        "The governor's veto was overridden by the legislature."
+      ]
+    },
+    {
+      "id": "civic-abstain",
+      "topic": "사회",
+      "level": 4,
+      "grade": 6,
+      "en": "Two delegates abstained from the vote.",
+      "ko": "대표 두 명이 표결에서 기권했어요.",
+      "grammar": "전치사",
+      "tip": "abstain from 뒤에 표결을 뜻하는 명사를 쓰거나 voting처럼 동명사를 붙여요.",
+      "alt": [
+        "Two delegates abstained from voting."
+      ]
+    },
+    {
+      "id": "civic-fund",
+      "topic": "사회",
+      "level": 4,
+      "grade": 6,
+      "en": "The council imposed a moratorium on construction.",
+      "ko": "의회가 건설 공사를 한시적으로 중단시켰어요.",
+      "grammar": "전치사",
+      "tip": "a moratorium on 다음에 일시적으로 중단하는 대상을 붙여요. 여기서는 건설 공사를 가리켜요.",
+      "alt": [
+        "The council temporarily halted construction."
+      ]
+    },
+    {
+      "id": "civic-tie",
+      "topic": "사회",
+      "level": 4,
+      "grade": 6,
+      "en": "A runoff broke the deadlock.",
+      "ko": "결선 투표로 교착 상태가 풀렸어요.",
+      "grammar": "과거 시제",
+      "tip": "break the deadlock은 막혀 있던 상황에 돌파구를 냈다는 뜻이에요. 여기서는 결선 투표가 계기가 됐어요.",
+      "alt": [
+        "The deadlock was broken by a runoff."
+      ]
+    },
+    {
+      "id": "civic-inequity",
+      "topic": "사회",
+      "level": 4,
+      "grade": 6,
+      "en": "The policy perpetuates housing inequality.",
+      "ko": "그 정책은 주거 불평등을 고착시켜요.",
+      "grammar": "현재 시제",
+      "tip": "perpetuate는 이미 있는 문제를 계속되게 만들 때 써요. 하나의 정책이 주어라서 끝에 s가 붙어요.",
+      "alt": [
+        "The policy keeps housing inequality in place."
+      ]
+    }
+  ]
+}

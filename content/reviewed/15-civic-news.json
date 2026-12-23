@@ -1,0 +1,140 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "civic-presumption",
+      "topic": "사회",
+      "level": 5,
+      "grade": 6,
+      "en": "The presumption of innocence applies to every defendant.",
+      "ko": "무죄 추정의 원칙은 모든 피고인에게 적용돼요.",
+      "grammar": "주어와 동사",
+      "tip": "주어의 중심 단어는 단수인 presumption이에요. apply to는 규칙이 누구에게 적용되는지 나타내요.",
+      "alt": [
+        "Every defendant is presumed innocent."
+      ]
+    },
+    {
+      "id": "civic-stalemate",
+      "topic": "사회",
+      "level": 5,
+      "grade": 6,
+      "en": "An unexpected abstention cost the mayor a majority.",
+      "ko": "예상치 못한 기권 한 표로 시장은 과반을 확보하지 못했어요.",
+      "grammar": "문장 구조",
+      "tip": "cost 뒤에 영향을 받은 사람과 잃은 것을 차례로 놓아요. 과거형도 cost예요.",
+      "alt": [
+        "The mayor fell short of a majority because of an unexpected abstention."
+      ]
+    },
+    {
+      "id": "civic-turnout",
+      "topic": "사회",
+      "level": 5,
+      "grade": 6,
+      "en": "The incumbent narrowly avoided a runoff.",
+      "ko": "현직 후보가 간발의 차로 결선 투표를 피했어요.",
+      "grammar": "부사",
+      "tip": "narrowly는 어떤 일이 일어날 뻔했음을 보여 줘요. 간발의 차로 피했다는 말은 narrowly avoided예요."
+    },
+    {
+      "id": "civic-claim",
+      "topic": "사회",
+      "level": 5,
+      "grade": 6,
+      "en": "No witness could substantiate that allegation.",
+      "ko": "그 의혹을 입증할 수 있는 증인은 아무도 없었어요.",
+      "grammar": "조동사",
+      "tip": "No witness만으로 이미 부정이 되므로 could 뒤에는 not을 덧붙이지 않아요. substantiate는 근거로 입증하는 일이에요.",
+      "alt": [
+        "None of the witnesses could substantiate that allegation."
+      ]
+    },
+    {
+      "id": "civic-censure",
+      "topic": "사회",
+      "level": 5,
+      "grade": 6,
+      "en": "The committee questioned the legality of the levy.",
+      "ko": "위원회는 그 부과금의 적법성에 의문을 제기했어요.",
+      "grammar": "명사구",
+      "tip": "the legality of 뒤에 법적으로 적절한지 검토하는 대상을 놓아요. question은 여기서 의문을 제기하는 동사예요.",
+      "alt": [
+        "The committee questioned whether the levy was legal."
+      ]
+    },
+    {
+      "id": "civic-autonomy",
+      "topic": "사회",
+      "level": 6,
+      "grade": 6,
+      "en": "Fiscal decentralization gave local councils more control over spending.",
+      "ko": "재정 분권으로 지방 의회가 지출을 더 폭넓게 결정할 수 있게 됐어요.",
+      "grammar": "문장 구조",
+      "tip": "gave 다음에 권한을 받은 곳과 받은 권한을 차례로 놓았어요. control over 뒤에 권한의 대상을 붙여요.",
+      "alt": [
+        "Fiscal decentralization gave local councils greater control over spending."
+      ]
+    },
+    {
+      "id": "civic-plead",
+      "topic": "사회",
+      "level": 6,
+      "grade": 6,
+      "en": "The court ruled that the confession was inadmissible as evidence.",
+      "ko": "법원은 그 자백을 증거로 인정할 수 없다고 판결했어요.",
+      "grammar": "명사절",
+      "tip": "ruled 뒤의 that절이 판결의 내용이에요. as evidence는 무엇으로 인정받을 수 없는지 나타내요.",
+      "alt": [
+        "The court ruled the confession inadmissible as evidence."
+      ]
+    },
+    {
+      "id": "civic-consent",
+      "topic": "사회",
+      "level": 6,
+      "grade": 6,
+      "en": "Consent means little when it is obtained through coercion.",
+      "ko": "강압으로 받아 낸 동의는 의미가 거의 없어요.",
+      "grammar": "시간 부사절",
+      "tip": "when 뒤에서 의미가 없어지는 상황을 설명해요. is obtained는 주어인 it이 동의 자체를 가리키므로 수동태로 써요.",
+      "alt": [
+        "Consent obtained through coercion means very little."
+      ]
+    },
+    {
+      "id": "civic-reform",
+      "topic": "사회",
+      "level": 6,
+      "grade": 6,
+      "en": "Several lawmakers abstained because the amendment had been introduced without notice.",
+      "ko": "사전 예고 없이 개정안이 제출돼서 의원 여러 명이 기권했어요.",
+      "grammar": "과거완료",
+      "tip": "기권하기에 앞서 개정안이 제출됐어요. 더 먼저 일어난 수동의 사건을 had been introduced로 말해요.",
+      "alt": [
+        "Several legislators abstained because the amendment had been introduced without notice."
+      ]
+    },
+    {
+      "id": "civic-rep",
+      "topic": "사회",
+      "level": 6,
+      "grade": 6,
+      "en": "The proposed boundaries would give one district disproportionate influence.",
+      "ko": "제안된 경계대로라면 한 선거구가 지나치게 큰 영향력을 갖게 돼요.",
+      "grammar": "조동사",
+      "tip": "would는 경계가 아직 확정되지 않은 상황에서 예상되는 결과를 말해요. disproportionate는 비율에 맞지 않게 지나치다는 뜻이에요.",
+      "alt": [
+        "One district would have disproportionate influence under the proposed boundaries."
+      ]
+    }
+  ]
+}

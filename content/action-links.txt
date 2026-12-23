@@ -42,3 +42,4 @@
 1|beds device-screen study-quiz fit-class fit-zumba art-camera game-house habit-stairs habit-rest habit-calm habit-fresh habit-sleep habit-phone
 포장하다|work-sample habit-noon
 신청하다|campus-apply
+찾다|study-evidence

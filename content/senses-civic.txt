@@ -1,0 +1,62 @@
+# 공적 의사 결정과 일상생활에서 문맥에 따라 달라지는 뜻
+equity|5|직장|명사|자기자본/자본/지분|기업의 자산에서 부채를 뺀 금액|The company's equity rose last year.|작년에 그 회사의 자기자본이 늘었어요.
+equity|5|사회|명사|형평성/공정성/공평함|사람마다 출발점이 다를 때 자원을 나누는 원칙|Our school is working toward equity in education.|우리 학교는 교육의 형평성을 높이기 위해 노력하고 있어요.
+hearing|3|건강|명사|청력/청각|소리를 감지하는 감각|We had our hearing checked.|우리는 청력 검사를 받았어요.
+hearing|4|사회|명사|공청회/의견 청취회|주민들에게 정책에 대한 의견을 묻는 자리|The city held a public hearing on housing.|시는 주택 문제를 주제로 공청회를 열었어요.
+hearing|4|사회|명사|청문회|의회에서 증인 등의 발언을 듣는 자리|The Senate hearing lasted all day.|상원 청문회는 하루 종일 이어졌어요.
+hearing|5|사회|명사|심리/법정 심리|법원이 당사자의 주장을 듣고 증거를 살피는 절차|The judge scheduled a hearing for Friday.|판사는 금요일에 심리를 열기로 했어요.
+motion|4|자연/학교|명사|움직임/운동|물체의 위치가 변할 때|The camera detects motion in the dark.|그 카메라는 어둠 속에서도 움직임을 감지해요.
+motion|5|사회/직장|명사|동의안/안건/제안|회의 중 표결에 부치는 의견|The council voted on the motion.|의회는 그 동의안을 표결에 부쳤어요.
+motion|5|사회|명사|신청/신청서|재판 중 판사에게 특정 조치를 요청하는 절차|The judge denied the motion.|판사가 신청을 기각했어요.
+convict|4|사회|동사|유죄를 선고하다/유죄 판결을 내리다/유죄 판결을 하다|재판에서 검찰의 혐의가 인정됐을 때|The jury voted to convict him of theft.|배심원단은 그의 절도 혐의에 유죄 평결을 내리기로 했어요.|kənˈvɪkt
+convict|5|사회|명사|유죄 판결을 받은 사람/수형자/기결수|형사 재판 결과에 따라 처벌을 받는 사람|The novel tells the story of a former convict.|이 소설은 과거에 유죄 판결을 받은 사람의 이야기를 다뤄요.|ˈkɑnvɪkt
+advocate|5|사회|명사|옹호자/지지자/대변자|다른 사람의 권리를 위해 목소리를 내는 사람|He is an advocate for children's rights.|그는 아동의 권리를 옹호하는 사람이에요.|ˈædvəkət
+advocate|5|사회|동사|옹호하다/지지하다/주장하다|정책의 방향에 공개적으로 찬성할 때|We advocate better access to public transit.|우리는 대중교통 접근성을 높여야 한다고 주장해요.|ˈædvəkeɪt
+oversight|5|사회/직장|명사|감독/감시/관리|공적인 업무가 적절하게 이루어지는지 살필 때|The project needs independent oversight.|그 사업에는 독립적인 감독이 필요해요.
+oversight|5|직장/일상|명사|실수/간과/부주의|챙겨야 할 일을 깜빡했을 때|Leaving your name off the list was an oversight.|명단에서 이름을 빠뜨린 건 실수였어요.
+initiative|5|직장|명사|주도권/솔선수범/진취성|남의 지시를 기다리지 않고 먼저 움직이는 태도|She took the initiative and called the client.|그녀가 먼저 나서서 고객에게 전화했어요.
+initiative|5|사회/직장|명사|새로운 계획/계획/사업|정책의 일환으로 새로운 활동을 시작할 때|The city launched a recycling initiative.|시는 재활용 사업을 시작했어요.
+discretion|6|직장/사회|명사|재량/판단권|판사나 담당자에게 맡긴 선택의 범위|Judges have some discretion in these cases.|이런 사건에서는 판사에게 어느 정도 재량이 있어요.
+discretion|6|일상/직장|명사|신중함/분별/사려 깊음|다른 사람의 사생활을 이야기할 때의 태도|Please use discretion when discussing her situation.|그분의 상황을 이야기할 때는 신중을 기해 주세요.
+assembly|4|사회|명사|의회/총회|구성원이 모여 공적인 사안을 결정하는 조직|The assembly passed the bill.|의회가 법안을 통과시켰어요.
+assembly|3|학교|명사|조회/집회/모임|학생들이 한자리에 모이는 학교 행사|We have a school assembly on Friday.|금요일에 학교 전체 조회가 있어요.
+assembly|4|직장/일상|명사|조립|제품의 부품을 맞추는 작업|The desk requires some assembly.|이 책상은 일부 조립이 필요해요.
+pick|1|일상/학교|동사|고르다/선택하다/뽑다|여러 후보 중 하나를 정할 때|Pick a number from one to ten.|1부터 10까지 숫자 하나를 골라 보세요.
+pick|2|자연|동사|따다/꺾다|나무나 줄기에서 열매나 꽃을 떼어 낼 때|We pick apples every fall.|우리는 가을마다 사과를 따요.
+charge|4|사회|동사|기소하다/혐의를 적용하다|수사 결과에 따라 재판에 넘기는 행위|The prosecutor decided to charge him with fraud.|검사는 그를 사기 혐의로 기소하기로 했어요.
+charge|4|사회|명사|혐의/기소 내용/죄목|법원에서 다루는 범죄 사실|She denied the charge of theft.|그녀는 절도 혐의를 부인했어요.
+order|4|사회|명사|질서/안정|공공장소의 혼란을 수습할 때|The staff restored order in the hall.|직원들이 회관 안의 질서를 회복했어요.
+chair|0|일상|명사|의자|앉을 때 쓰는 가구|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해요.
+chair|4|직장/사회|명사|의장/위원장/회장|회의를 진행하는 사람|The chair opened the meeting.|의장이 회의를 시작했어요.
+chair|5|직장/사회|동사|주재하다/사회를 보다|토론이나 회의를 이끌 때|Will you chair the discussion?|토론을 진행해 주실래요?
+seat|1|여행/학교|명사|좌석/자리|공연장이나 기차 안|My seat is in row fourteen and yours is in row fifteen.|제 좌석은 14열이고 당신 좌석은 15열이에요.
+seat|4|직장/사회|명사|의석/직책/자리|선거로 채우는 대표직|She won a seat on the council.|그녀는 의회에서 의석 하나를 차지했어요.
+delegate|5|직장|동사|위임하다/맡기다|관리자가 다른 직원에게 권한이나 업무를 줄 때|I delegate routine tasks to my team.|저는 일상적인 업무를 팀에 맡겨요.|ˈdɛləˌɡeɪt
+delegate|5|사회/직장|명사|대표/대표단의 일원/대의원|회의에 참석해 소속 집단의 입장을 전하는 사람|Each delegate has one vote.|대표 한 명당 한 표를 행사할 수 있어요.|ˈdɛləɡət
+override|3|기술|동사|우선 적용하다/무시하고 대체하다|기기의 기본 설정 대신 사용자가 직접 값을 지정할 때|You can override the default settings.|기본 설정을 무시하고 원하는 값을 적용할 수 있어요.
+override|5|사회|동사|무효화하다/뒤집다/효력을 정지시키다|의회가 거부권에 맞서 다시 표결할 때|The council voted to override the mayor's veto.|시의회는 투표로 시장의 거부권을 무효화했어요.
+sentence|4|사회|동사|형을 선고하다/선고하다|법원이 피고인에 대한 처벌을 정할 때|The judge will sentence him tomorrow.|판사가 내일 그에게 형을 선고할 예정이에요.
+interest|4|사회/직장|명사|이해관계/이익|공적인 결정으로 사적인 혜택을 받을 수 있는 상황|She reported a conflict of interest.|그녀는 이해충돌 사실을 알렸어요.
+rule|4|사회|동사|판결하다/결정하다|법원이 판단을 내릴 때|The judge will rule on the request today.|판사가 오늘 그 신청에 대해 결정을 내릴 거예요.
+find|1|일상|동사|찾다/발견하다|어디에 두었는지 모르는 물건|I can't find my other sock.|양말 한 짝을 못 찾겠어요.
+find|3|감정/사회|동사|여기다/느끼다/판단하다/생각하다|사람이나 사물에 대해 평가할 때|I find the story confusing.|저는 그 이야기가 헷갈려요.
+talk|1|일상|동사|이야기하다/대화하다|상대방과 말을 주고받을 때|Can we talk later?|나중에 이야기할 수 있을까요?
+talk|3|학교/직장|명사|강연/발표|청중 앞에서 주제를 설명하는 행사|She gave a talk on public health.|그녀는 공중 보건에 관해 강연했어요.
+talk|4|사회/직장|명사|회담/협상|서로 다른 입장의 대표들이 공식적으로 만날 때|The peace talks lasted all week.|평화 회담이 한 주 내내 이어졌어요.
+control|3|직장/감정|동사|통제하다/조절하다/억제하다|감정을 다스리거나 상황을 관리할 때|He tried to control his anger.|그는 화를 억누르려고 했어요.
+control|4|직장/사회|명사|통제권/권한/통제|정책이나 예산을 결정할 권리|The council has control over spending.|의회에 지출을 결정할 권한이 있어요.
+measure|3|음식/학교/자연|동사|측정하다/재다|정확한 크기나 양을 확인할 때|Measure the width of the table.|탁자 너비를 재세요.
+measure|4|사회|명사|조치/대책/방안|문제를 해결하기 위해 정부가 마련하는 수단|The measure passed by one vote.|그 방안은 한 표 차이로 통과됐어요.
+fund|3|직장/사회|명사|기금/자금|장학금이나 사업에 쓰기 위해 모은 돈|The school set up a scholarship fund.|학교는 장학 기금을 마련했어요.
+fund|4|직장/사회|동사|자금을 대다/재정을 지원하다/지원하다|사업에 필요한 돈을 제공할 때|Local businesses fund the program.|지역 업체들이 그 사업에 자금을 대요.
+uphold|5|사회|동사|지지하다/지키다/옹호하다|원칙이나 권리를 보호할 때|We must uphold the rights of workers.|우리는 노동자의 권리를 지켜야 해요.
+uphold|5|사회|동사|판결을 유지하다/원심을 확정하다/인정하다|상급 법원에서 기존 판단을 그대로 받아들일 때|The judges voted to uphold the ruling.|판사들은 기존 판결을 유지하기로 표결했어요.
+ruler|1|학교|명사|자|선을 그을 때 쓰는 길쭉한 도구|Use a ruler and a black marker.|자와 검은색 마커펜을 사용하세요.
+ruler|4|사회|명사|통치자/지배자|나라를 다스리는 사람|The kingdom had a new ruler.|왕국에 새로운 통치자가 등장했어요.
+trial|3|사회|명사|재판/공판|법정에서 사건을 심리하는 절차|The trial lasted three weeks.|재판은 3주 동안 계속됐어요.
+trial|3|기술/쇼핑|명사|체험/시험 사용/시범 운영|서비스를 이용하기 전에 써 볼 수 있는 기간|The app comes with a free trial.|이 앱은 무료로 체험해 볼 수 있어요.
+trial|4|건강/학교|명사|시험/실험/검증 실험|새로운 치료법의 효과를 알아보는 연구|The researchers published the results of the clinical trial.|연구진은 임상 시험 결과를 발표했어요.
+conviction|5|사회|명사|유죄 판결/유죄 선고|법원에서 범죄 사실을 인정한 결과|The court overturned the conviction.|법원이 유죄 판결을 뒤집었어요.
+conviction|5|감정|명사|확신/신념|자신의 생각에 대한 굳은 믿음|She spoke with conviction.|그녀는 확신에 찬 목소리로 말했어요.
+veto|5|사회|명사|거부권/거부권 행사|안건이 통과되지 못하게 막는 권한|The council voted to override the mayor's veto.|시의회는 표결로 시장의 거부권을 무효화했어요.
+veto|5|사회|동사|거부권을 행사하다/거부하다|통과된 법안의 효력을 막을 때|The governor may veto the bill.|주지사가 그 법안에 거부권을 행사할 수도 있어요.

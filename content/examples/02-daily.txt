@@ -16,7 +16,7 @@ holiday shop:shops|Most shops close on this holiday.|이 휴일에는 대부분�
 clothes wash dirty|I need to wash my dirty clothes.|더러워진 옷을 빨아야 해요.
 pants sweater wear|I usually wear black pants and a sweater.|저는 보통 검은 바지에 스웨터를 입어요.
 skirt jacket same|My jacket and skirt are the same color.|제 재킷과 치마는 같은 색이에요.
-sock find|I can't find my other sock.|양말 한 짝을 못 찾겠어요.
+sock|I can't find my other sock.|양말 한 짝을 못 찾겠어요.
 dress-up cousin:cousins|My cousins love playing dress-up.|제 사촌들은 옷을 바꿔 입으며 분장 놀이를 하는 걸 좋아해요.
 boot:boots|Wear your boots in the rain.|비가 오니 장화를 신으세요.
 glasses see|I can't see well without my glasses.|안경을 벗으면 잘 안 보여요.|안경 하나도 두 렌즈가 한 쌍이라 glasses라고 해요.|a pair of glasses 안경 한 개
@@ -27,7 +27,7 @@ person only|Only one person knows the answer.|딱 한 사람만 답을 알아요
 people different country:countries|I met people from different countries.|여러 나라에서 온 사람들을 만났어요.
 neighbor:neighbors know|Do you know your neighbors?|이웃들을 아세요?
 guest:guests wait:waiting inside|Our guests are waiting inside.|손님들이 안에서 기다리고 계세요.
-number pick|Pick a number from one to ten.|1부터 10까지 숫자 하나를 골라 보세요.
+number|Pick a number from one to ten.|1부터 10까지 숫자 하나를 골라 보세요.
 age|We started school at the same age.|우리는 같은 나이에 학교에 들어갔어요.
 life city busy|Life in the city is busy.|도시에서의 삶은 바빠요.
 world|We all see the world in different ways.|우리는 모두 저마다 다른 방식으로 세상을 봐요.
@@ -60,7 +60,7 @@ look up|Look up at the stars.|고개를 들어 별을 바라봐요.
 hear listen|Listen! Can you hear the birds?|들어 봐요! 새소리가 들려요?|소리가 귀에 들리면 hear, 일부러 귀 기울일 때는 listen to를 써요.
 say again|Could you say that again?|다시 한번 말해 주시겠어요?
 speak|Please speak slowly.|천천히 말씀해 주세요.|언어를 말할 수 있다고 할 때 speak English처럼 써요.
-talk later|Can we talk later?|나중에 이야기할 수 있을까요?
+later|Can we talk later?|나중에 이야기할 수 있을까요?
 think better|I think this plan is better.|제 생각에는 이 계획이 더 좋아요.
 want try|I want to try this game.|이 게임을 해 보고 싶어요.
 stop|Stop at the red light.|빨간불에 멈추세요.

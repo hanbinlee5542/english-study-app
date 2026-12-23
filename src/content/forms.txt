@@ -1,5 +1,14 @@
 # 원형 뒤에 활용형을 적어요. 뜻에 따라 달라지는 형태는 한글 대표 뜻을 붙여요.
 @verb
+veto vetoes vetoed vetoing
+redraw redraws redrew redrawn redrawing
+flee flees fled fleeing
+defer defers deferred deferring
+deter deters deterred deterring
+uphold upholds upheld upholding
+withhold withholds withheld withholding
+kidnap kidnaps kidnapped kidnapping
+plead pleads pleaded pled pleading
 mislead misleads misled misleading
 shine:광을_내다 shines shined shining
 override overrides overrode overridden overriding
@@ -187,6 +196,7 @@ stir stirs stirred stirring
 program programs programmed programming
 panic panics panicked panicking
 @noun
+veto vetoes
 snowman snowmen
 calf calves
 mosquito mosquitoes mosquitos

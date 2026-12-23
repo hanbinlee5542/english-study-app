@@ -54,6 +54,15 @@ income-inequality|4|income inequality|소득 불평등
 public-confidence|5|public trust in government|정부에 대한 국민의 신뢰
 public-accountability|5|government accountability|정부의 책무성
 intergenerational|6|intergenerational equity|세대 간 형평성
+court-discretion|6|judicial discretion|법관의 재량권
+fiscal-decentralization|6|fiscal decentralization|재정 분권
+housing-segregation|6|residential segregation|주거지 분리 현상
+voter-access|6|voter disenfranchisement|유권자 선거권 박탈
+urban-change|6|gentrification|지역 고급화에 따른 원주민 이탈
+district-lines|6|gerrymandering|특정 정당에 유리한 선거구 획정
+regulatory-oversight|5|regulatory oversight|규제 당국의 감독
+electoral-reform|5|electoral reform|선거 제도 개혁
+judicial-independence|5|judicial independence|사법부의 독립
 long-term-care|4|long-term care|장기 요양
 food-insecurity|5|food insecurity|식량 불안정
 digital-access|4|the digital divide|정보 격차

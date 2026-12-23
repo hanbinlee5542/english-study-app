@@ -5,7 +5,7 @@
   "review": "원본 선정 및 자동 형식 검사",
   "release": "2026.12.3",
   "units": {
-    "situations": 1020,
+    "situations": 1029,
     "patterns": 498
   },
   "labels": {
@@ -52,15 +52,15 @@
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 144,
+    "sentences": 177,
     "byLevel": [
       0,
-      53,
-      49,
-      28,
-      9,
-      5,
-      0
+      62,
+      55,
+      33,
+      14,
+      10,
+      3
     ],
     "byGrade": [
       61,
@@ -68,8 +68,8 @@
       0,
       16,
       25,
-      29,
-      0
+      31,
+      31
     ],
     "sources": [
       {
@@ -384,20 +384,92 @@
           "lesson:meal-breakfast",
           "lesson:meal-cookies"
         ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:civic-fall",
+          "lesson:civic-housing",
+          "lesson:civic-silence",
+          "lesson:civic-pause",
+          "lesson:civic-quorum",
+          "lesson:civic-redraw",
+          "lesson:civic-facts",
+          "lesson:civic-impasse",
+          "lesson:civic-rule",
+          "lesson:civic-unjust",
+          "lesson:civic-veto",
+          "lesson:civic-abstain",
+          "lesson:civic-fund",
+          "lesson:civic-tie",
+          "lesson:civic-inequity"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:civic-presumption",
+          "lesson:civic-stalemate",
+          "lesson:civic-turnout",
+          "lesson:civic-claim",
+          "lesson:civic-censure",
+          "lesson:civic-autonomy",
+          "lesson:civic-plead",
+          "lesson:civic-consent",
+          "lesson:civic-reform",
+          "lesson:civic-rep"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:civic-displace",
+          "lesson:civic-board",
+          "lesson:civic-appeal",
+          "lesson:civic-debate",
+          "lesson:civic-focus",
+          "lesson:civic-speaker",
+          "lesson:civic-judicial",
+          "lesson:civic-subsidy"
+        ]
       }
     ]
   },
   "patternPractice": {
-    "phrases": 1146,
-    "sentences": 30280,
+    "phrases": 1164,
+    "sentences": 30541,
     "byLevel": [
-      1146,
-      2880,
-      4878,
-      6045,
-      6610,
-      5419,
-      4448
+      1164,
+      2907,
+      4914,
+      6090,
+      6664,
+      5464,
+      4502
     ],
     "byGrade": [
       165,
@@ -405,21 +477,21 @@
       11666,
       9823,
       4936,
-      2017,
-      136
+      2107,
+      325
     ]
   },
   "unique": {
-    "phrases": 1236,
-    "sentences": 30554,
+    "phrases": 1254,
+    "sentences": 30848,
     "byLevel": [
-      1236,
-      2972,
-      4967,
-      6087,
-      6632,
-      5436,
-      4460
+      1254,
+      3008,
+      5009,
+      6137,
+      6691,
+      5486,
+      4517
     ],
     "byGrade": [
       246,
@@ -427,8 +499,8 @@
       11741,
       9866,
       4972,
-      2054,
-      143
+      2146,
+      363
     ]
   },
   "byTopic": {
@@ -653,16 +725,16 @@
       ]
     },
     "사회": {
-      "phrases": 171,
-      "sentences": 3416,
+      "phrases": 189,
+      "sentences": 3710,
       "byLevel": [
-        171,
-        340,
-        500,
-        637,
-        693,
-        663,
-        583
+        189,
+        376,
+        542,
+        687,
+        752,
+        713,
+        640
       ],
       "byGrade": [
         12,
@@ -670,8 +742,8 @@
         559,
         1018,
         1143,
-        627,
-        90
+        719,
+        310
       ]
     },
     "기술": {

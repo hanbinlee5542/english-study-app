@@ -1,0 +1,129 @@
+# 시민 생활, 재판, 지역 공동체, 선거와 공공 정책
+@2 사회 명사
+crossing 횡단보도/건널목
+@3 사회 명사
+union 노조/노동조합;courtroom 법정;jail 감옥/구치소;harm 피해/해;taxpayer 납세자;threat 위협
+@3 사회 동사
+sue 소송을 제기하다/고소하다
+@3 사회 형용사
+needy 형편이 어려운;unsafe 안전하지 않은
+@4 사회 명사
+legislation 법률/입법;representation 대표성/대표;demonstration 시위/시범;protester 시위 참가자/시위자;activist 활동가/운동가;activism 사회 운동/행동주의;subsidy 보조금/지원금;taxation 과세/조세 제도;chairperson 의장/위원장;spokesperson 대변인
+enforcement 집행/시행;regulator 규제 기관/감독관;settlement 합의/합의금;dialogue 대화/대담;participation 참여;involvement 관여/참여;boardroom 이사회 회의실;deputy 부대표/부관
+@4 사회 명사
+attorney 변호사;prosecutor 검사;defendant 피고인/피고;plaintiff 원고;jury 배심원단;juror 배심원;testimony 증언;verdict 평결/판결;parole 가석방;custody 구금/보호 관리
+probation 보호 관찰;lawsuit 소송;bail 보석금/보석;warrant 영장;fraud 사기/사기 행위;murder 살인;assault 폭행;misconduct 위법 행위/비행;wrongdoing 부정행위/비행;violation 위반/침해
+corruption 부패/비리;investigation 조사/수사;detective 형사/탐정;objection 이의/반대;harassment 괴롭힘/희롱;hostage 인질;kidnapping 납치;bribery 뇌물 수수;burglary 주거 침입 절도;smuggling 밀수
+investigator 수사관/조사관;gang 범죄 조직/패거리;inmate 수감자;prosecution 기소/검찰;survivor 생존자
+@4 사회 동사
+convict 유죄를 선고하다;detain 구금하다/억류하다;violate 위반하다/침해하다;testify 증언하다;prosecute 기소하다;abuse 학대하다/남용하다;bribe 뇌물을 주다;harass 괴롭히다;kidnap 납치하다;smuggle 밀수하다
+@4 사회 형용사
+civil 시민의/민간의;judicial 사법의/재판의;constitutional 헌법의/합헌인;federal 연방의;nationwide 전국적인;provincial 지방의/주의;proposed 제안된;lawful 합법적인/적법한;unlawful 불법적인/위법한;punishable 처벌할 수 있는
+binding 구속력이 있는;complicated 복잡한;anonymous 익명의;controversial 논란이 많은
+@5 사회 명사
+jurisdiction 관할권/관할 구역;litigation 소송/법적 분쟁;statute 성문법/법령;ordinance 조례/법령;decree 법령/명령;magistrate 치안 판사;counsel 법률 고문/변호인;solicitor 사무 변호사;barrister 법정 변호사;amendment 개정안/수정안
+motion 동의안/안건;provision 조항/규정;directive 지시/지침;nuisance 성가신 일/골칫거리;pardon 사면;allegation 혐의/의혹;misdemeanor 경범죄;felony 중범죄;precedent 선례/판례;conviction 유죄 판결
+acquittal 무죄 판결;indictment 기소/기소장;defamation 명예 훼손;negligence 과실/부주의;breach 위반/침해;testament 유언장;inheritance 상속/유산;executor 유언 집행인;mediation 중재/조정;lawmaker 입법자/국회 의원
+advocate 옹호자/지지자;advocacy 권익 옹호/옹호 활동;deliberation 숙의/심의;interference 간섭/방해;oversight 감독/감시;amnesty 사면/특별 사면;injunction 법원의 금지 명령/금지 명령;impartiality 공정성/불편부당;transparency 투명성;obstruction 방해/장애
+disobedience 불복종;repeal 폐지/철회;abduction 유괴/납치;prohibition 금지/금지령;detention 구금/억류;surveillance 감시;lobbyist 로비스트
+@5 사회 동사
+allege 혐의를 주장하다/주장하다;acquit 무죄를 선고하다;indict 기소하다;overturn 뒤집다/파기하다;uphold 지지하다/판결을 유지하다;deport 추방하다;extradite 범죄인을 인도하다;seize 압수하다/붙잡다;confiscate 몰수하다/압수하다;amend 수정하다/개정하다
+enact 제정하다;abolish 폐지하다;regulate 규제하다;legislate 법을 제정하다;condemn 규탄하다/비난하다;withhold 보류하다/주지 않다;defer 미루다/연기하다;mediate 중재하다;initiate 시작하다;obstruct 방해하다
+plead 변론하다/간청하다
+@5 사회 형용사
+unconstitutional 위헌인;statutory 법률로 정한/법정의;impartial 공정한/치우치지 않은;legitimate 정당한/합법적인;questionable 의문스러운;unjust 부당한/불공정한;procedural 절차상의;compensatory 보상의/배상하는;punitive 징벌적인;arbitrary 자의적인/임의의
+alleged 혐의를 받는/사실로 주장되는;liable 법적 책임이 있는;fraudulent 사기성의;negligent 부주의한/태만한;permissible 허용되는;diplomatic 외교의/외교적인;administrative 행정상의
+@6 사회 명사
+subpoena 소환장;affidavit 선서 진술서;culpability 과실 책임/유책성;constitutionality 합헌성;petitioner 청원인/신청인;recourse 의지할 수단/구제 수단;litigant 소송 당사자;arbitrariness 자의성;admissibility 증거 능력/허용 가능성;incarceration 투옥/수감
+impunity 처벌을 면함/무처벌;malpractice 직무상 과실;exoneration 무죄 입증/혐의 해소;extradition 범죄인 인도;hearsay 전해 들은 말/풍문;perjury 위증;retribution 응보/보복;codification 성문화;infringement 침해/위반
+@6 사회 동사
+adjudicate 판결하다/판정하다;exonerate 무죄임을 밝히다/혐의를 벗겨 주다;vindicate 정당성을 입증하다/무죄임을 입증하다;incriminate 범죄에 연루시키다/유죄로 보이게 하다;codify 법으로 명문화하다;annul 무효로 하다;rescind 철회하다/취소하다;infringe 침해하다;contravene 위반하다;abrogate 폐지하다/무효로 하다
+@6 사회 형용사
+prosecutorial 검찰의/검사의;admissible 증거로 인정되는/허용되는;inadmissible 증거로 인정되지 않는/허용되지 않는;judicious 분별 있는/현명한;exemplary 모범적인;vested 기득권이 있는/확정된;remedial 구제를 위한/바로잡기 위한;retroactive 소급 적용되는;discretionary 재량에 맡긴;legislative 입법의
+extrajudicial 재판을 거치지 않은/사법 절차 밖의;incontrovertible 논박할 여지가 없는/명백한
+@4 사회 명사
+polling 투표/여론 조사;census 인구 조사;precinct 선거구/관할 구역;separation 분리/분할;allegiance 충성;candidacy 입후보/출마;campaigner 운동가/선거 운동원;exclusion 배제/제외;donor 기부자;liberal 자유주의자
+conservative 보수주의자;democrat 민주주의자;republican 공화주의자;transition 전환/과도기;labor 노동/노동력;closure 폐쇄/폐회;livelihood 생계;zoning 용도 지역 지정;relocation 이전/이주;homeland 조국/고국
+@4 사회 동사
+appoint 임명하다;nominate 지명하다/추천하다;commemorate 기념하다;occupy 차지하다/점령하다;evict 퇴거시키다/쫓아내다;flee 달아나다/피난하다
+@4 사회 형용사
+electoral 선거의/선거와 관련된;vacant 비어 있는/공석인;structural 구조적인;collective 집단의/공동의;competing 경쟁하는;influential 영향력 있는;universal 보편적인;indigenous 토착의/원주민의
+@5 사회 명사
+constituent 지역구 주민/유권자;incumbent 현직자/현직 의원;pollster 여론 조사원;runoff 결선 투표;dissent 반대 의견/이견;backlash 반발/역풍;upheaval 격변/대변동;ratification 비준/승인;veto 거부권/거부;deadlock 교착 상태
+polarization 양극화/분열;disparity 격차/불균형;redistribution 재분배;division 분열/분할;prosperity 번영/번성;cohesion 결속력/응집력;unrest 불안/소요;exodus 대규모 이탈/대탈출;displacement 강제 이주/이주;eviction 강제 퇴거
+redevelopment 재개발;hardship 고난/생활고;inequity 불공정/불평등;sexism 성차별주의/성차별;segregation 분리/격리;dominance 우위/지배력;credibility 신뢰성/신빙성;neutrality 중립/중립성;oppression 억압/탄압;repression 탄압/억압
+imprisonment 수감/투옥;defiance 반항/저항;autocracy 독재 정치;suffrage 참정권/투표권;dictator 독재자;controversy 논쟁/논란
+@5 사회 동사
+redistribute 재분배하다;discriminate 차별하다;segregate 분리하다/격리하다;displace 살던 곳에서 내몰다/대체하다;interfere 간섭하다;empower 권한을 부여하다/힘을 실어 주다;mobilize 동원하다;restrain 제지하다;preside 주재하다/사회를 보다;impeach 탄핵하다
+prevail 우세하다/이기다;denounce 규탄하다;dissolve 해산하다/해체하다;reclaim 되찾다/회수하다
+@5 사회 형용사
+partisan 당파적인/편파적인;bipartisan 초당적인;unanimous 만장일치의;secular 세속적인/비종교적인;sovereign 주권을 가진/독립된;radical 급진적인;authoritarian 권위주의적인;systemic 제도 전반에 걸친/구조적인;equitable 공평한/형평에 맞는;privileged 특권을 가진
+underprivileged 혜택을 받지 못한;disadvantaged 불리한 처지의/취약한;dominant 지배적인;sweeping 전면적인/광범위한;symbolic 상징적인;pivotal 핵심적인/중추적인;oppressive 억압적인;ideological 이념적인;parliamentary 의회의/의회제의
+@6 사회 명사
+disenfranchisement 참정권 박탈/선거권 박탈;gerrymandering 자의적인 선거구 획정/게리맨더링;gentrification 젠트리피케이션/지역 고급화에 따른 원주민 이탈;deterrence 억지력/억제;pluralism 다원주의;unanimity 만장일치;assent 동의/승낙;coercion 강압/강제;quorum 의사 정족수/정족수;divestment 투자 철회/자산 매각
+decentralization 분권화/권한 분산;centralization 중앙 집권화/집중화;entrenchment 고착화/확립;disillusionment 환멸/실망;patronage 후원/비호;nepotism 친족 등용/족벌주의;patriotism 애국심;partisanship 당파성;grassroots 풀뿌리 대중/일반 시민;impeachment 탄핵
+dissident 반체제 인사/반정부 인사;assimilation 동화/융화;intolerance 불관용;disparagement 비하/폄하;incumbency 현직 재임/재임 기간;legitimacy 정당성/합법성;emancipation 해방;disarmament 군축/무장 해제;amplification 증폭/확대;repatriation 본국 송환
+resettlement 재정착;disinformation 허위 정보/의도적으로 퍼뜨린 거짓 정보;misinformation 잘못된 정보/오정보;disclosure 공개/폭로
+@6 사회 동사
+disenfranchise 선거권을 박탈하다;marginalize 소외시키다/주변으로 밀어내다;polarize 양극화하다/분열시키다;decentralize 분권화하다;arbitrate 중재하다;enfranchise 선거권을 부여하다;preclude 불가능하게 하다/막다;alienate 소외시키다/멀어지게 하다;coerce 강요하다/강압하다;stigmatize 낙인을 찍다
+encroach 침범하다/잠식하다;curtail 축소하다/제한하다;perpetuate 지속시키다/고착시키다;instigate 선동하다/유발하다;deter 억제하다/단념시키다;avert 막다/피하다;repudiate 거부하다/일축하다;entrench 확고히 하다/고착시키다;safeguard 보호하다/지키다;convene 소집하다/모이다
+redress 바로잡다/시정하다;devolve 권한을 이양하다;dismantle 해체하다;reinstate 복귀시키다/복원하다;decriminalize 비범죄화하다/형사 처벌 대상에서 제외하다
+@6 사회 형용사
+bicameral 양원제의;nonpartisan 비당파적인;egalitarian 평등주의의;pluralistic 다원적인;regressive 역진적인/퇴행적인;coercive 강압적인;entrenched 뿌리 깊은/고착된;unilateral 일방적인;bilateral 양측의/양자 간의;multilateral 다자간의
+politicized 정치화된;unwarranted 정당한 이유가 없는/부당한;detrimental 해로운/불리한;exclusionary 배제하는/배타적인;disproportionate 불균형한/지나치게 큰;contentious 논쟁을 일으키는;institutional 제도적인/기관의;authoritative 권위 있는;inflammatory 선동적인/격앙시키는;discriminatory 차별적인
+@4 사회 명사
+eligibility 자격/적격성;absentee 결석자/부재자;commonwealth 연방/공화국;slogan 구호/표어;outlook 전망/관점;refusal 거절/거부;demolition 철거/파괴;overcrowding 과밀/과밀 수용
+@4 사회 동사
+overrule 기각하다/결정을 뒤집다;legalize 합법화하다;certify 증명하다/인증하다;preserve 보존하다;repay 상환하다/갚다;publicize 알리다/공표하다;pledge 약속하다/서약하다
+@5 사회 명사
+filibuster 의사진행 방해/필리버스터;austerity 긴축 정책/긴축;precedence 우선권;inquiry 조사/문의;ethics 윤리;humanitarian 인도주의자;reliance 의존/신뢰;burden 부담;intimidation 협박/위협;escalation 확대/악화
+facilitator 진행자/조력자;liberation 해방;sustainability 지속 가능성;complicity 공모/연루;adherence 준수/고수;incident 사건;suppression 억압/진압;interruption 중단/방해;inconsistency 불일치/모순;inefficiency 비효율
+faction 파벌/당파;affiliation 소속/제휴
+@5 사회 형용사
+regulatory 규제의/감독하는;fiscal 재정의/재정상의;proper 적절한;restrictive 제한적인;informed 충분한 정보를 갖춘;vocal 목소리를 높이는;impending 임박한;adjacent 인접한
+@6 사회 명사
+reciprocity 상호주의/호혜 관계;incitement 선동/교사;disenchantment 환멸/실망;redistricting 선거구 재획정;annexation 합병/병합;presumption 추정/가정;purview 권한 범위/소관;proportionality 비례성;levy 부과금/세금;politicization 정치화
+enforceability 집행 가능성;expropriation 토지 수용/몰수;complacency 안주/자기만족;deference 존중/경의;contention 주장/논쟁;resilience 회복력;deprivation 결핍/박탈;moratorium 일시 중단/유예
+@6 사회 동사
+impede 방해하다/지장을 주다;supersede 대체하다/대신하다;redraw 다시 그리다/새로 정하다;preempt 선수를 치다/미리 막다;stifle 억누르다/억압하다;subvert 전복하다/약화시키다;intensify 심해지다/강화하다;outweigh 능가하다/더 중요하다
+@6 사회 형용사
+institutionalized 제도화된;heterogeneous 이질적인/다양한;homogeneous 동질적인/균질한;pervasive 만연한/널리 퍼진;consequential 중대한/결과로 생긴;onerous 부담이 큰/힘겨운
+@5 사회 부사
+politically 정치적으로;legally 법적으로/합법적으로;collectively 집단으로/공동으로;unanimously 만장일치로;overwhelmingly 압도적으로;allegedly 알려진 바에 따르면/주장에 따르면;disproportionately 불균형하게/지나치게 많이;indirectly 간접적으로;systematically 체계적으로
+@4 사회 명사
+margin 차이/격차;mass 대규모 집단/대중;innocence 결백/무죄;rally 집회/대회;ruling 판결/결정;spike 급증/급등;recess 휴회/휴식 시간
+@5 사회 명사
+policing 치안 유지 활동;proceedings 소송 절차/회의록;loophole 허점/빠져나갈 구멍;registrar 등록 담당자/등기 공무원;caretaker 관리인/돌보는 사람;viability 실행 가능성/생존 가능성;arbitrator 중재인;coordinator 조정 담당자/진행자;lease 임대차 계약
+@5 사회 형용사
+conditional 조건부의/조건이 붙은
+@5 사회 동사
+soar 급등하다/치솟다;defy 거부하다/맞서다;characterize 특징을 이루다/특징짓다;abstain 기권하다/삼가다;plummet 급락하다/곤두박질치다
+@6 사회 명사
+abstention 기권/자제;foreclosure 담보권 실행/저당 주택 압류;backlog 밀린 일/처리 대기 건
+@6 사회 동사
+erode 침식하다/약화시키다;coincide 동시에 일어나다/일치하다;escalate 확대되다/악화하다;adjourn 휴회하다/연기하다
+@4 사회 부사
+sharply 급격히/가파르게;dramatically 극적으로/급격하게;substantially 상당히/실질적으로;significantly 상당히/의미 있게;partly 부분적으로;primarily 주로/우선적으로;notably 특히/두드러지게;relatively 비교적;widely 널리;steadily 꾸준히
+officially 공식적으로
+@5 사회 부사
+narrowly 간발의 차로/간신히;largely 대체로/주로;ultimately 궁극적으로/결국;inevitably 불가피하게/필연적으로;explicitly 명시적으로/분명히;critically 비판적으로/매우 중요하게;solely 오로지/단지;specifically 구체적으로/특별히;subsequently 그 후에/이어서;reportedly 전하는 바에 따르면
+regardless 상관없이/개의치 않고;controversially 논란을 일으키며;apparently 보아하니/외관상;formerly 이전에/예전에;increasingly 점점 더;potentially 잠재적으로;consistently 일관되게;persistently 끈질기게/지속적으로;fundamentally 근본적으로
+@5 사회 명사
+standstill 정지/정체 상태;recount 재검표;threshold 기준점/문턱;rationale 근거/이유
+@5 사회 동사
+halt 멈추게 하다/중단시키다/멈추다;revive 되살리다/부활시키다;compel 강요하다;clash 충돌하다
+@4 사회 명사
+confession 자백/고백;menace 위협/위험한 존재;acceptance 수용/승낙;resistance 저항/반대;settler 정착민;withdrawal 철회/철수;absenteeism 잦은 결석/잦은 결근
+@5 사회 동사
+presume 추정하다/간주하다;attest 증언하다/증명하다
+@5 사회 명사
+legality 적법성/합법성;openness 개방성/솔직함;instability 불안정;clarification 해명/명확한 설명;shortcoming 결점/단점;mistrust 불신;reversal 번복/반전;suspicion 의심/혐의;subdivision 구획/주택 단지;contender 경쟁자/후보자
+rejection 거절/거부;residence 거주지;misunderstanding 오해
+@6 사회 명사
+denunciation 공개적인 비난/규탄;compulsion 강제/강박 충동;rebuttal 반박/반론;justification 정당화/정당한 사유;repudiation 거부/부인;contradiction 모순/반박;assertion 주장/단언
+@6 사회 형용사
+irrefutable 반박할 수 없는;irreversible 돌이킬 수 없는/되돌릴 수 없는;contingent 조건에 달린;undue 지나친/부당한;unfounded 근거 없는;complicit 공모한/연루된
+@4 일상 형용사
+longtime 오랜/오랫동안 계속된
+@5 사회 명사
+sentencing 양형/형량 선고

@@ -44,3 +44,4 @@ appeal|4|감정/쇼핑|동사|마음을 끌다/마음에 들다/매력적으로 
 appeal|4|사회|동사|호소하다/간청하다|도움을 정중하게 부탁할 때|We appeal to everyone for help.|모두에게 도움을 호소합니다.
 appeal|4|사회|동사|항소하다/이의를 제기하다|재판의 결정에 불복할 때|They plan to appeal the decision.|그들은 그 결정에 항소할 계획이에요.
 appeal|4|감정/취미|명사|매력/호소력|사람의 관심을 이끄는 특성|The game has a wide appeal.|그 게임은 많은 사람이 좋아할 만한 매력이 있어요.
+appeal|4|사회|명사|항소/불복 신청/상소|이미 나온 판결을 다시 검토해 달라는 요청|The court granted the appeal.|법원이 항소를 받아들였어요.

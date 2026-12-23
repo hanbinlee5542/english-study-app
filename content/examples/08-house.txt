@@ -33,7 +33,7 @@ overcoat collar|He turned up the collar of his overcoat.|그는 외투 깃을 �
 bra|I need a new sports bra for running.|달릴 때 입을 새 스포츠 브라가 필요해요.
 stripe denim|My denim jacket has a white stripe down the back.|제 청재킷 등에는 흰색 줄무늬가 하나 있어요.
 striped polka-dot|Do you like the striped skirt or the polka-dot one?|줄무늬 치마와 물방울무늬 치마 중 어느 게 좋아요?
-spotted|We saw a spotted dog at the park.|공원에서 얼룩무늬 개를 봤어요.
+spotted|She tried on a spotted skirt.|그녀는 물방울무늬 치마를 입어 봤어요.
 # 매장에서
 storefront florist|The florist decorated the storefront with roses.|꽃집 주인이 장미로 가게 앞을 꾸몄어요.
 checkout|There was a long line at the checkout.|계산대 앞에 줄이 길게 늘어서 있었어요.

@@ -2,7 +2,7 @@
 house door red|Our house has a red door.|우리 집은 문이 빨간색이에요.
 wall clock on|The clock is on the wall.|시계가 벽에 걸려 있어요.|시계가 벽에 붙어 있으므로 on the wall이라고 해요.|a brick wall 벽돌담
 floor bag|My bag is on the floor.|가방이 바닥에 있어요.
-chair:chairs table two|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해요.
+table two|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해요.
 room bed small|There's a small bed in my room.|제 방에는 작은 침대가 있어요.
 box shoe:shoes in|Your shoes are in the box.|네 신발은 상자 안에 있어.
 bottle green|The green bottle is empty.|초록색 병은 비었어요.

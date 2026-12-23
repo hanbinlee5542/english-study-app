@@ -4,22 +4,19 @@ import {useApp} from '../app'
 import {levels,dateKey,taskTypes,taskLabel,skills,type Item,type Attempt} from '../domain/model'
 import {nextLabel} from '../domain/progress'
 import {Empty,Listen} from './primitives'
-import {correction,reviewRows,sourceQuestion} from '../domain/review'
+import {correction,reviewRows} from '../domain/review'
+import {reviewQuestion} from '../domain/replay'
 import {useable} from '../domain/plan'
 import {favoriteChange} from '../domain/senses'
 const category=['오늘 복습','오답노트','취약 영역','복습 예정','졸업 기록']
+const destinations=['','wrong','weak','upcoming','graduated']
+const defaults={query:'',filter:false,date:'',level:'',kind:'',skill:'',sort:'due',star:false,max:30}
 export function Review(){
  const {progress,items,profile,go,start,time,route,setOverlay,changeMeta}=useApp()
- const [tab,setTab]=useState(route.id==='wrong'?1:route.id==='weak'?2:0)
- const [query,setQuery]=useState('')
- const [filter,setFilter]=useState(false)
- const [date,setDate]=useState('')
- const [level,setLevel]=useState('')
- const [kind,setKind]=useState('')
- const [skill,setSkill]=useState('')
- const [sort,setSort]=useState('due')
- const [star,setStar]=useState(false)
- const [max,setMax]=useState(30)
+ const tab=Math.max(0,destinations.indexOf(route.id))
+ const [byTab,storeFilters]=useState<Record<number,typeof defaults>>({})
+ const {query,filter,date,level,kind,skill,sort,star,max}=byTab[tab]??defaults
+ const change=(patch:Partial<typeof defaults>)=>storeFilters(prev=>({...prev,[tab]:{...defaults,...prev[tab],max:30,...patch}}))
  const sorted=progress.ordered.filter(t=>items.has(t.item))
  const due=sorted.filter(t=>+t.card.due<=time)
  const graduated=sorted.filter(t=>t.graduated)
@@ -31,33 +28,30 @@ export function Review(){
  const rows=reviewRows(groups[tab],profile,items,tab===1||tab===4,{date,kind,level,skill,star,query}).sort((a,b)=>
    sort==='new'?b.selected.time-a.selected.time:sort==='errors'?b.errors.length-a.errors.length:+a.track.card.due-+b.track.card.due)
  const available=rows.filter(r=>useable(r.item,r.selected.type))
- const clear=()=>{setQuery('');setDate('');setLevel('');setKind('');setSkill('');setStar(false);setSort('due')}
- const review=(entries:typeof rows)=>start(category[tab],entries.slice(0,10).map(({item,selected})=>{
-  const prior=selected.type==='blank'?sourceQuestion(profile,selected):undefined
-  const keep=prior&&(!prior.personal||prior.personal.en===item.en)
-  return {item,type:selected.type,...(keep?{gap:prior.gap,gapLength:prior.gapLength}:{})}
- }))
+ const clear=()=>change({...defaults,filter})
+ const review=(entries:typeof rows)=>start(category[tab],entries.slice(0,10).map(({item,selected})=>reviewQuestion(profile,item,selected)))
  return <div className="stack loose">
-   <section className="review-info">
-    {[CalendarCheck2,CircleAlert,RotateCcw].map((Icon,i)=>
-     <button key={i} className="paper review-count" onClick={()=>{setTab(i);clear()}} aria-pressed={tab===i}>
-      <span className="stat-icon"><Icon/></span><span>{category[i]}<strong>{groups[i].length}개</strong></span>
+   <section className="review-info" aria-label="복습 목록">
+    {[CalendarCheck2,CircleAlert,RotateCcw,Clock3,CheckCircle2].map((Icon,i)=>
+     <button key={category[i]} className="paper review-count" onClick={()=>go('review',destinations[i])}
+      aria-label={category[i]} aria-describedby={'review-count-'+i} aria-pressed={tab===i}>
+      <span className="stat-icon" aria-hidden="true"><Icon/></span>
+      <span>{category[i]}<strong id={'review-count-'+i}>{groups[i].length.toLocaleString('ko-KR')}개</strong></span>
      </button>)}
    </section>
    <section className="paper pad stack">
-    <div className="tabs">{category.map((label,i)=><button key={label} aria-pressed={tab===i} onClick={()=>{setTab(i);clear();setMax(30)}}>{label}</button>)}</div>
     {(groups[tab].length>0||query||hasFilter)&&<>
      <div className="row filters">
-      <div className="search"><Search size={18}/><input type="search" aria-label="오답 검색" value={query} onChange={e=>setQuery(e.target.value)} placeholder="영어, 뜻, 오답, 메모 검색"/></div>
-      <button className={'minor'+(hasFilter?' accent':'')} onClick={()=>setFilter(!filter)} aria-expanded={filter}><Filter size={16}/>필터 {hasFilter?'· 적용 중':''}</button>
+      <div className="search"><Search size={18}/><input type="search" aria-label="오답 검색" value={query} onChange={e=>change({query:e.target.value})} placeholder="영어, 뜻, 오답, 메모 검색"/></div>
+      <button className={'minor'+(hasFilter?' accent':'')} onClick={()=>change({filter:!filter,max})} aria-expanded={filter}><Filter size={16}/>필터 {hasFilter?'· 적용 중':''}</button>
      </div>
      {filter&&<div className="filter-panel">
-      <label>풀이 날짜<input type="date" value={date} onChange={e=>setDate(e.target.value)}/></label>
-      <label>학습 단계<select value={level} onChange={e=>setLevel(e.target.value)}><option value="">전체</option>{levels.map((l,i)=><option value={i+1} key={l}>{l}</option>)}</select></label>
-      <label>문제 유형<select value={kind} onChange={e=>setKind(e.target.value)}><option value="">전체</option>{taskTypes.map(t=><option value={t} key={t}>{taskLabel(t)}</option>)}</select></label>
-      <label>영역<select value={skill} onChange={e=>setSkill(e.target.value)}><option value="">전체</option>{skills.map((t,i)=><option key={t} value={i}>{t}</option>)}</select></label>
-      <label>정렬<select value={sort} onChange={e=>setSort(e.target.value)}><option value="due">복습일 순</option><option value="errors">오답 많은 순</option><option value="new">최근 풀이 순</option></select></label>
-      <div className="row"><button className="minor" onClick={()=>setStar(!star)} aria-pressed={star}><Star size={17} fill={star?'currentColor':'none'}/>즐겨찾기</button><button className="text-action" onClick={clear}><X size={16}/>초기화</button></div>
+      <label>풀이 날짜<input type="date" value={date} onChange={e=>change({date:e.target.value})}/></label>
+      <label>학습 단계<select value={level} onChange={e=>change({level:e.target.value})}><option value="">전체</option>{levels.map((l,i)=><option value={i+1} key={l}>{l}</option>)}</select></label>
+      <label>문제 유형<select value={kind} onChange={e=>change({kind:e.target.value})}><option value="">전체</option>{taskTypes.map(t=><option value={t} key={t}>{taskLabel(t)}</option>)}</select></label>
+      <label>영역<select value={skill} onChange={e=>change({skill:e.target.value})}><option value="">전체</option>{skills.map((t,i)=><option key={t} value={i}>{t}</option>)}</select></label>
+      <label>정렬<select value={sort} onChange={e=>change({sort:e.target.value})}><option value="due">복습일 순</option><option value="errors">오답 많은 순</option><option value="new">최근 풀이 순</option></select></label>
+      <div className="row"><button className="minor" onClick={()=>change({star:!star})} aria-pressed={star}><Star size={17} fill={star?'currentColor':'none'}/>즐겨찾기</button><button className="text-action" onClick={clear}><X size={16}/>초기화</button></div>
      </div>}
     </>}
     {rows.length>0?<><div className="spread wrap"><p className="sub">{rows.length}개 표현 · 영역별 기록</p>
@@ -78,7 +72,7 @@ export function Review(){
       </div>
      </div>
     })}</div>
-    {max<rows.length&&<button className="secondary" onClick={()=>setMax(max+30)}>더 보기</button>}</>:
+    {max<rows.length&&<button className="secondary" onClick={()=>change({max:max+30})}>더 보기</button>}</>:
     <Empty icon={<CheckCircle2 size={28}/>} title={groups[tab].length?'일치하는 기록이 없어요':['지금 복습할 표현이 없어요','아직 오답이 없어요','취약한 영역이 없어요','예정된 복습이 없어요','아직 졸업한 표현이 없어요'][tab]}
      note={groups[tab].length?'다른 검색어나 필터를 선택해 보세요.':tab===0&&upcoming.length?'다음 복습은 '+nextLabel(upcoming[0].card.due)+'예요.':tab===4?'서로 다른 세트에서 두 번 연속 힌트 없이 맞히면 이곳에 모여요.':'학습을 시작하면 단어와 영역별로 복습 일정이 만들어져요.'}>
      {groups[tab].length?<button className="secondary" onClick={clear}>필터 초기화</button>:<button className="secondary" onClick={()=>go('learn')}>학습하러 가기</button>}

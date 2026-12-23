@@ -4,8 +4,8 @@ const url='http://127.0.0.1:4174/'
 
 export default defineConfig({
  testDir:'tests',
- testMatch:/(mobile\.e2e|journey\.spec|practice\.spec|preferences\.spec|player\.spec|library\.spec)\.ts$/,
- grep:/mobile flow|A01|A07|V0[1-6]|P07|P11.*grade 2|C06|L03, L04/,
+ testMatch:/(mobile\.e2e|journey\.spec|practice\.spec|preferences\.spec|player\.spec|library\.spec|stats\.spec)\.ts$/,
+ grep:/mobile flow|A01|A07|V0[1-6]|P07|P04, F03|R06, A08|P11.*grade 2|C06|L03, L04/,
  outputDir:'.local/mobile-results',
  workers:2,
  timeout:45000,

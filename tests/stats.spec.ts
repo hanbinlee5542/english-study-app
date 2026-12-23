@@ -95,7 +95,43 @@ test('T03, R06 — the frequency on each row follows date and sense filters in t
  await page.locator('.filter-panel input[type=date]').fill('2025-01-02')
  await expect(row).toContainText('오답 1회')
  await expect(row).toContainText('강둑')
+ await button(page,'졸업 기록').click()
+ await expect(page).toHaveURL(/#review\/graduated$/)
+ await expect(page.getByText('아직 졸업한 표현이 없어요')).toBeVisible()
+ await button(page,'취약 영역').click()
+ await expect(page.getByLabel('오답 검색',{exact:true})).toHaveValue('')
+ await page.goBack()
+ await expect(button(page,'졸업 기록')).toHaveAttribute('aria-pressed','true')
+ await page.goBack()
+ await expect(button(page,'오답노트')).toHaveAttribute('aria-pressed','true')
+ await expect(page.getByLabel('오답 검색',{exact:true})).toHaveValue('강둑')
+ await expect(page.locator('.filter-panel input[type=date]')).toHaveValue('2025-01-02')
+ await expect(row).toContainText('오답 1회')
  await page.getByText('내 오답 보기',{exact:true}).click()
  await expect(page.locator('.error-record')).toHaveCount(1)
  await expect(page.locator('.error-record')).toContainText('2025-01-02')
+})
+
+test('R06, A08 — review keeps its current list and all five counts at small and enlarged widths',async({page})=>{
+ await page.setViewportSize({width:320,height:680})
+ await page.goto('/#review')
+ const cards=page.getByRole('region',{name:'복습 목록'}).getByRole('button')
+ await expect(cards).toHaveCount(5)
+ for(const name of ['오늘 복습','오답노트','취약 영역','복습 예정','졸업 기록']){
+  await expect(button(page,name)).toHaveAccessibleDescription('0개')
+ }
+ await button(page,'복습 예정').click()
+ await expect(page).toHaveURL(/#review\/upcoming$/)
+ await page.reload()
+ await expect(button(page,'복습 예정')).toHaveAttribute('aria-pressed','true')
+ await expect(page.getByText('예정된 복습이 없어요')).toBeVisible()
+ for(const width of [320,390,768,1024,1340]){
+  await page.setViewportSize({width,height:760})
+  for(const size of [100,200]){
+   await page.evaluate(n=>{document.documentElement.style.fontSize=n+'%'},size)
+   const wide=await cards.evaluateAll(nodes=>nodes.filter(el=>el.clientWidth===0||el.scrollWidth>el.clientWidth+1).map(el=>el.textContent))
+   expect(wide,width+'px, '+size+'%').toEqual([])
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1)
+  }
+ }
 })

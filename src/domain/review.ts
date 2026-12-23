@@ -1,21 +1,12 @@
-import {dateKey,type Profile,type Attempt,type Item,type Question} from './model'
+import {dateKey,type Profile,type Attempt,type Item} from './model'
 import {type Track} from './progress'
 import {inSense} from './senses'
 import {askedItem} from './session'
 import {blankPrompt,fitsBlank} from './blank'
 import {asWords,solutions} from './grade'
 
-const questions=new WeakMap<Question[],Map<string,Question>>()
-export function sourceQuestion(p:Profile,a:Attempt){
-  const queue=p.sessions[a.session]?.queue
-  if(!queue)return
-  let index=questions.get(queue)
-  if(!index){
-    index=new Map(queue.map(q=>[q.id,q]))
-    questions.set(queue,index)
-  }
-  return index.get(a.qid)
-}
+import {sourceQuestion} from './replay'
+
 export function correction(p:Profile,item:Item,a:Attempt){
   const q=sourceQuestion(p,a)
   const original=q?askedItem(item,q):inSense(item,a.sense)

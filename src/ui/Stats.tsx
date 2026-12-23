@@ -4,7 +4,8 @@ import { useApp } from '../app'
 import { monthDates,monthSelection,periods,statsFor } from '../domain/report'
 import { grades,dateKey,duration,dateFormat,shift,skills,taskLabel,type Attempt } from '../domain/model'
 import { summarize } from '../domain/progress'
-import { correction,sourceQuestion } from '../domain/review'
+import {correction} from '../domain/review'
+import {reviewQuestion,sourceQuestion} from '../domain/replay'
 import { useable } from '../domain/plan'
 import { grammarFor } from '../content/grammar'
 import { GrammarLink } from './Grammar'
@@ -171,9 +172,7 @@ function Focus({weak,period}:{weak:Report['weak'],period:number}){
  const [limit,setLimit]=useState(5)
  const grammar=[...new Set(weak.slice(0,limit).map(w=>grammarFor(w.item)).filter((s):s is string=>!!s))]
  const practice=weak.filter(({item,selected})=>useable(item,selected.type)).slice(0,10)
- const review=()=>start(periods[period]+' 오답 복습',practice.map(({item,selected})=>({
-   item,type:selected.type,gap:selected.type==='blank'?sourceQuestion(profile,selected)?.gap:undefined
- })))
+ const review=()=>start(periods[period]+' 오답 복습',practice.map(({item,selected})=>reviewQuestion(profile,item,selected)))
  return <section className="paper pad stack period-focus">
   <div className="spread wrap"><h2>집중할 표현</h2><button className="text-action accent" onClick={()=>go('review','wrong')}>오답노트 <ArrowRight size={15}/></button></div>
   {weak.length?<><div>{weak.slice(0,limit).map(({selected,item,count,skill})=>

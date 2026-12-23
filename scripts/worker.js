@@ -45,5 +45,12 @@ self.addEventListener('fetch', event => {
 })
 self.addEventListener('notificationclick',event=>{
   event.notification.close()
-  event.waitUntil(self.clients.openWindow(self.registration.scope))
+  event.waitUntil((async()=>{
+    const windows=await self.clients.matchAll({type:'window',includeUncontrolled:true})
+    const open=windows.find(client=>client.url.startsWith(self.registration.scope)&&'focus' in client)
+    if(open){
+      try{await open.focus();return}catch{/* The tab may have closed. */}
+    }
+    await self.clients.openWindow(self.registration.scope)
+  })())
 })

@@ -1,22 +1,36 @@
-import {useEffect} from 'react'
-import {useApp} from '../app'
-import {dateKey} from '../domain/model'
-export function Reminders(){
- const {profile:{prefs},time}=useApp()
- useEffect(()=>{
-  if(!prefs.reminder||!('Notification' in window)||Notification.permission!=='granted')return
-  const d=new Date(time)
-  const now=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')
-  if(now!==prefs.reminder)return
-  try{
-    if(localStorage.getItem('last-reminder')===dateKey(time))return
-    localStorage.setItem('last-reminder',dateKey(time))
-    const title='Dayling · 오늘의 영어'
-    const options={body:'오늘의 표현을 연습할 시간이에요.',tag:'daily',icon:'./icon-192.png'}
-    if('serviceWorker' in navigator&&navigator.serviceWorker.controller){
-     void navigator.serviceWorker.ready.then(reg=>reg.showNotification(title,options)).catch(()=>{})
-    }else new Notification(title,options)
-  }catch{ /* optional notifications */ }
- },[prefs.reminder,time])
- return null
+import { useEffect, useRef } from 'react'
+import { useApp } from '../app'
+import { dateKey } from '../domain/model'
+import { scheduledMinute, sendReminder } from '../storage/reminders'
+
+export function Reminders() {
+  const {
+    profile: { prefs },
+    time,
+    cloud: { user },
+    notify,
+  } = useApp()
+  const reported = useRef('')
+  useEffect(() => {
+    const schedule = prefs.reminder
+    if (!schedule) return
+    let active = true
+    const check = () => {
+      const now = Date.now()
+      if (scheduledMinute(now) !== schedule) return
+      void sendReminder(user.id, schedule, () => active).catch(() => {
+        const key = dateKey(now) + schedule
+        if (!active || reported.current === key) return
+        reported.current = key
+        notify('영어를 연습할 시간이에요. 기기 알림을 표시하지 못해 앱에서 알려드려요.')
+      })
+    }
+    check()
+    window.addEventListener('focus', check)
+    return () => {
+      active = false
+      window.removeEventListener('focus', check)
+    }
+  }, [prefs.reminder, time, user.id, notify])
+  return null
 }

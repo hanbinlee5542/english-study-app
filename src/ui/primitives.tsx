@@ -45,6 +45,6 @@ export function LinkRow({icon,heading,note,onClick}:{icon:ReactNode,heading:stri
 export function Empty({icon,title,note,children}:{icon:ReactNode,title:string,note:string,children?:ReactNode}){
  return <div className="empty"><span>{icon}</span><h3>{title}</h3><p>{note}</p>{children}</div>
 }
-export function Toggle({checked,onChange,label,note}:{checked:boolean,onChange:(v:boolean)=>void,label:string,note?:string}){
- return <label className="toggle spread"><span>{label}{note&&<small>{note}</small>}</span><input type="checkbox" role="switch" checked={checked} onChange={e=>onChange(e.target.checked)}/></label>
+export function Toggle({checked,onChange,label,note,disabled}:{checked:boolean,onChange:(v:boolean)=>void,label:string,note?:string,disabled?:boolean}){
+ return <label className="toggle spread"><span>{label}{note&&<small>{note}</small>}</span><input type="checkbox" role="switch" checked={checked} disabled={disabled} onChange={e=>onChange(e.target.checked)}/></label>
 }

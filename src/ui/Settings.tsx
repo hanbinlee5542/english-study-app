@@ -4,6 +4,7 @@ import { useApp } from '../app'
 import {dateKey, initialProfile,grades,type Profile} from '../domain/model'
 import {downloadFile,verify} from '../storage/db'
 import {useOffline,refreshOffline} from '../storage/offline'
+import {reminderPermission} from '../storage/reminders'
 import {mergeBackup} from '../storage/merge'
 import {preferredVoice,say,silence,voices} from '../voice'
 import {Dialog,LinkRow,Toggle} from './primitives'
@@ -21,24 +22,45 @@ function Appearance(){
 function Schedule(){
  const {profile:{prefs},changePrefs,notifyStored,setOverlay}=useApp()
  const [error,setError]=useState('')
- const canNotify='Notification' in window&&window.isSecureContext
+ const [permission,setPermission]=useState(reminderPermission)
+ const [requesting,setRequesting]=useState(false)
+ useEffect(()=>{
+  const refresh=()=>{setPermission(reminderPermission());setError('')}
+  window.addEventListener('focus',refresh)
+  document.addEventListener('visibilitychange',refresh)
+  return ()=>{
+   window.removeEventListener('focus',refresh)
+   document.removeEventListener('visibilitychange',refresh)
+  }
+ },[])
  const toggle=async(on:boolean)=>{
   setError('')
   if(!on){changePrefs({reminder:''});return}
+  if(requesting)return
+  setRequesting(true)
   try{
-    if(!canNotify||await Notification.requestPermission()!=='granted'){
-      setError('기기에서 알림을 지원하지 않거나 접근을 허용하지 않았어요.');return
-    }
-    changePrefs({reminder:'19:00'})
-    notifyStored('앱이 열려 있으면 오후 7시에 알려드릴게요.')
+    const current=reminderPermission()
+    const access=current==='default'?await Notification.requestPermission():current
+    setPermission(access)
+    if(access==='default')setError('알림 권한을 허용하면 설정할 수 있어요.')
+    if(access!=='granted')return
+    if(!prefs.reminder)changePrefs({reminder:'19:00'})
+    notifyStored('앱이 열려 있으면 '+(prefs.reminder||'19:00')+'에 알려드릴게요.')
   }catch{setError('알림을 허용할 수 없어요. 브라우저 설정을 확인해 주세요.')}
+  finally{setRequesting(false)}
  }
+ const blocked=permission==='denied'||permission==='unsupported'
+ const note=permission==='unsupported'?'이 브라우저는 기기 알림을 지원하지 않아요.':
+  permission==='denied'?'알림이 차단됐어요. 브라우저 설정에서 허용해 주세요.':
+  permission==='default'&&prefs.reminder?'이 기기에서도 알림을 받으려면 권한이 필요해요.':
+  '앱이 열려 있을 때만 기기 알림을 보내요.'
  return <section className="paper pad stack">
   <h2><Timer/>학습</h2>
   <button className="spread pref-row" onClick={()=>setOverlay({type:'goal'})}>하루 학습 목표 <span>{prefs.goal}분<ChevronRight size={16}/></span></button>
   <button className="spread pref-row" onClick={()=>setOverlay({type:'diagnosis'})}>어휘 실력 진단 <span>{prefs.assessed!==null?grades[prefs.assessed]:'진단 전'}<GraduationCap size={19}/></span></button>
   <Toggle label="엄격하게 채점" checked={prefs.strict} note="입력 문제에서 대소문자와 구두점까지 확인해요." onChange={strict=>changePrefs({strict})}/>
-  <Toggle label="학습 알림" checked={!!prefs.reminder} note={canNotify?'앱이 열려 있을 때만 기기 알림을 보내요.':'이 브라우저는 알림을 지원하지 않아요.'} onChange={toggle}/>
+  <Toggle label="학습 알림" checked={!!prefs.reminder} disabled={requesting||(!prefs.reminder&&blocked)} note={note} onChange={toggle}/>
+  {prefs.reminder&&permission==='default'&&<button className="secondary" disabled={requesting} onClick={()=>toggle(true)}>이 기기에서 알림 허용</button>}
   {prefs.reminder&&<label className="spread"><span className="row"><Bell size={16}/>알림 시간</span><input type="time" aria-label="알림 시간" value={prefs.reminder} onChange={e=>{if(e.target.value)changePrefs({reminder:e.target.value})}}/></label>}
   {error&&<p role="alert" className="danger">{error}</p>}
  </section>

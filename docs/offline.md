@@ -24,3 +24,12 @@
 ## 모바일 브라우저 시험
 
 `pnpm exec playwright install webkit`으로 테스트 엔진을 준비한 뒤 `pnpm run build`와 `pnpm run test:mobile`을 실행한다. Chrome과 WebKit에서 각각 Pixel 7과 iPhone 15의 화면 크기와 터치를 모사한다. 두 브라우저 모두 설치용 빌드를 사용한다. 새로고침 시 마지막 답안과 힌트, 학습 설정, 선택한 뜻과 메모가 복원되는지 확인한다. 마이크와 음성 출력은 [음성 시험 절차](audio.md)를 따른다.
+## 학습 알림
+
+처음에는 꺼져 있다. 설정에서 학습 알림을 켤 때만 [알림 권한](https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API/Using_the_Notifications_API)을 요청한다. 기본 시각은 기기 현지 시각 19시다. 설정한 시각은 계정이나 백업을 통해 옮겨질 수 있다. 새 기기의 브라우저에서 권한을 허용해야 기기 알림을 받을 수 있다. 차단 또는 미지원 상태에서도 저장된 알림을 끌 수 있다.
+
+앱이 열린 동안 15초마다, 또 탭이 초점을 되찾았을 때 예약한 분인지 확인한다. 기기가 탭을 중지하거나 앱이 닫히면 그날 알림을 놓칠 수 있다. 서버 예약과 원격 푸시는 사용하지 않는다. 알림에는 고정 안내 문구만 표시한다. [알림을 누르면](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerGlobalScope/notificationclick_event) 열려 있는 앱 창을 먼저 찾고, 없으면 시작 화면을 연다.
+
+[Web Locks](https://developer.mozilla.org/en-US/docs/Web/API/Web_Locks_API)를 쓸 수 있는 브라우저에서는 여러 탭이 같은 계정의 알림을 동시에 처리하지 않도록 순서를 정한다. 표시 요청이 성공하면 이 브라우저에 해당 계정의 마지막 알림 날짜를 남긴다. 저장소가 차단되면 탭별로만 중복을 방지할 수 있다. 표시 요청이 실패하면 앱에 안내하고 같은 분 안에 다시 시도할 수 있다.
+
+`pnpm run e2e tests/reminders.spec.ts`는 권한과 기기 알림 출력을 모의한다. 첫 동의, 차단, 계정 설정 이동, 실패 직후 재시도, 날짜 변경과 여러 탭의 중복 방지를 확인한다. 잠금 화면, 집중 모드와 운영체제별 알림 표시는 실제 기기에서 확인한다.

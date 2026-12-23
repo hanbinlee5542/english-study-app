@@ -130,9 +130,9 @@ buy purchase:구매하다 / sell
 give / receive
 lend / borrow
 send / receive
-accept / refuse reject decline:거절하다
+accept / refuse:거절하다 reject decline:거절하다
 agree consent / disagree:동의하지_않다
-allow permit / forbid prohibit
+allow permit:허락하다 / forbid prohibit
 answer:대답하다 reply:답장하다 respond
 ask:묻다 / answer:대답하다
 appear / disappear
@@ -146,7 +146,7 @@ fix repair:수리하다
 connect / disconnect
 open:열다 / close:닫다 shut
 lock:잠그다 / unlock
-increase:증가하다 rise / decrease fall:떨어지다 decline:감소하다
+increase:증가하다 rise / decrease:감소하다 fall:떨어지다 decline:감소하다
 grow / shrink
 reduce lessen
 save:저축하다 / spend
@@ -215,7 +215,7 @@ remain stay
 own:소유하다 possess
 throw toss
 pass:합격하다 / fail:낙제하다
-permit authorize
+permit:허락하다 authorize
 provide supply:공급하다
 check:확인하다 confirm
 collect gather

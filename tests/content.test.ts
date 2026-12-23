@@ -559,3 +559,17 @@ it('L03–05, R01 rotates meanings between reviews and only schedules a matching
  expect(retry.rows[0].item.ko).toBe('강둑')
  expect(retry.fresh).toBe(0)
 })
+it('C06 distinguishes pronunciation and synonyms by part of speech',()=>{
+ const permit=findWord('permit')!
+ const document=inSense(permit,'허가증')
+ expect(relatedTo(permit)?.similar.map(i=>i.en)).toContain('allow')
+ expect(relatedTo(document)?.similar??[]).toEqual([])
+ expect(document.ipa).toBe('ˈpɝmɪt')
+ expect(permit.ipa).toBe('pɚˈmɪt')
+ const graduate=findWord('graduate')!
+ expect(graduate.ipa).toMatch(/eɪt$/)
+ expect(inSense(graduate,'졸업생').ipa).toMatch(/ət$/)
+ expect(findWord('accent')?.ipa).toBe('ˈæksənt')
+ expect(findWord('perfect')?.ipa).toBe('ˈpɝfɛkt')
+ expect(inSense(findWord('perfect')!,'완성하다').ipa).toBe('pɚˈfɛkt')
+})

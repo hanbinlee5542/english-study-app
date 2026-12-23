@@ -263,3 +263,36 @@ experience|경험|great/good/wonderful @
 search|검색하다|@ the site/web/internet
 search|찾다|@ for our/my/the missing
 act|연기|comedy @
+graduate|졸업하다|@ from;to @ $
+graduate|졸업생|college/school/recent @ $
+survey|조사|the/this/our/a/short/online @;@ data/results
+survey|설문 조사하다|to @ local
+permit|허가증|parking/work/building @
+permit|허락하다|not @;@ visitors
+progress|진전|make/made/making/show/shows/showed @;good/steady @
+object|반대하다|@ to
+decrease|감소|a/the @ in
+perfect|완벽한|a/the @;@ for
+perfect|완성하다|to @ her/his/my/your
+impact|영향|@ on
+impact|충격|on @ $
+conduct|수행하다|@ a/the survey
+instrument|악기|musical @;play/plays an @
+event|행사|the outdoor @;sports/sporting @
+course|강좌|take/taking/took a @;a @ in photography
+course|코스|main @
+course|항로|change/changed @ to
+grade|성적|good/high/low @;@ on the test
+grade|학년|first/second/third/fourth/fifth/sixth/seventh/eighth/ninth/tenth @
+speech|연설|her @ focused;my/his/her @ in front;practice/practiced/practicing/practices the @
+speech|말|fast/natural @
+article|기사|@ about;in my/the @;summarize/summarized/summarizes/summarizing the @
+symbol|상징|a @ of
+quarter|15분|@ past;@ to six/seven/eight/nine/ten
+quarter|분기|last/next/third/fourth @
+quarter|사분의 일|a/one @ of
+partner|동업자|business @
+apply|신청하다|@ for
+apply|적용하다|@ this/the rule
+argue|다투다|@ about;@ with
+argue|주장하다|@ that

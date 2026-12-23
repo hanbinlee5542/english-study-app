@@ -1,0 +1,32 @@
+# 미국식 강세 또는 모음이 달라지는 품사와 문맥
+accent|2|학교/사회|명사|억양/말씨/말투|출신 지역에 따라 다르게 들리는 소리|She speaks English with a French accent.|그녀의 영어에서는 프랑스어 억양이 들려요.|ˈæksənt
+accent|3|학교|명사|강세|단어에서 힘을 주는 음절|The accent falls on the first syllable.|첫 음절에 강세가 와요.|ˈæksənt
+accent|5|학교|동사|강조하다/강세를 두다|특정 음절을 힘주어 읽을 때|Accent the second syllable of the word.|그 단어의 두 번째 음절을 강조해서 읽으세요.|ˈæksɛnt
+graduate|2|학교|동사|졸업하다|학교를 마치는 시점|I graduate from high school next year.|저는 내년에 고등학교를 졸업해요.|ˈɡɹædʒueɪt
+graduate|3|학교/직장|명사|졸업생/졸업자|학업을 마친 사람|My sister is a recent college graduate.|제 여동생은 최근에 대학을 졸업했어요.|ˈɡɹædʒuət
+perfect|3|일상|형용사|완벽한/더할 나위 없는|조건이 모두 맞을 때|It's a perfect day for a picnic.|소풍 가기에 더없이 좋은 날이에요.|ˈpɝfɛkt
+perfect|5|학교/취미|동사|완성하다/완벽하게 다듬다/숙달하다|기술을 계속 연습할 때|She spent years trying to perfect her technique.|그녀는 기술을 완벽하게 다듬으려고 여러 해 동안 노력했어요.|pɚˈfɛkt
+survey|4|학교/사회|명사|조사/설문/설문 조사|여러 사람의 의견을 묻는 양식|Please complete this short survey.|간단한 설문에 응답해 주세요.|ˈsɝveɪ
+survey|4|학교/사회|동사|설문 조사하다/조사하다/의견을 묻다|주민들에게 같은 질문을 할 때|We plan to survey local residents.|우리는 지역 주민을 대상으로 설문 조사할 계획이에요.|ˈsɝveɪ
+impact|3|직장/기술/사회|명사|영향/영향력|가격 변화가 매출에 미치는 효과|The weather had a big impact on sales.|날씨가 매출에 큰 영향을 미쳤어요.|ˈɪmpækt
+impact|4|학교/기술|명사|충격/충돌|물체가 서로 부딪칠 때|The glass broke on impact.|유리가 부딪치면서 깨졌어요.|ˈɪmpækt
+impact|4|사회/직장|동사|영향을 미치다/영향을 주다|다른 사람이나 일에 변화를 일으킬 때|How will the delay impact our plans?|지연이 우리 계획에 어떤 영향을 줄까요?|ɪmˈpækt
+conduct|4|직장/학교|동사|수행하다/실시하다/진행하다|체계적으로 실험이나 연구를 할 때|They conduct a survey every spring.|그들은 매년 봄에 설문 조사를 실시해요.|kənˈdʌkt
+conduct|4|학교/사회|명사|행동/행실/품행|학교의 생활 규정과 관련해|The school has a code of conduct.|그 학교에는 행동 규범이 있어요.|ˈkɑndʌkt
+conduct|4|취미|동사|지휘하다|오케스트라의 연주를 이끌 때|Who will conduct the orchestra tonight?|오늘 밤 누가 오케스트라를 지휘하나요?|kənˈdʌkt
+conduct|5|기술/학교|동사|전도하다/전달하다/통하게 하다|금속을 따라 전기나 열이 이동할 때|Most metals conduct electricity.|대부분의 금속은 전기가 통해요.|kənˈdʌkt
+suspect|3|사회|명사|용의자/피의자|경찰이 범인일 가능성을 조사하는 사람|The police questioned a suspect.|경찰이 용의자를 조사했어요.|ˈsʌspɛkt
+suspect|4|일상/사회|동사|의심하다/짐작하다|확실한 증거는 없지만 그렇게 생각할 때|I suspect we missed the last train.|우리가 막차를 놓친 것 같아요.|səˈspɛkt
+permit|3|사회/학교|동사|허락하다/허용하다|규정상 가능하게 할 때|The library does not permit food inside.|도서관 안에서는 음식물을 허용하지 않아요.|pɚˈmɪt
+permit|3|사회/여행|명사|허가증/허가서|주차할 때 필요한 증명서|Do I need a parking permit?|주차 허가증이 필요한가요?|ˈpɝmɪt
+object|3|학교/일상|명사|물체/물건/사물|만질 수 있는 대상|A small object fell out of my bag.|가방에서 작은 물건이 하나 떨어졌어요.|ˈɑbdʒɛkt
+object|3|학교|명사|목적어|문장에서 동작이 미치는 대상|Find the object of the verb.|동사의 목적어를 찾으세요.|ˈɑbdʒɛkt
+object|4|사회/직장|동사|반대하다/이의를 제기하다|제안에 동의하지 않을 때|Some neighbors object to the plan.|일부 이웃은 그 계획에 반대해요.|əbˈdʒɛkt
+decrease|3|직장/사회|동사|감소하다/줄이다/줄어들다|비용 등이 적어질 때|Our heating bills decrease in spring.|봄에는 난방비가 줄어들어요.|dɪˈkɹis
+decrease|3|직장/사회|명사|감소/감소량/하락|지난 기간보다 수치가 작아진 변화|We saw a decrease in sales.|매출이 감소했어요.|ˈdikɹis
+conflict|3|감정/사회|명사|갈등/충돌/분쟁|의견 차이로 다툼이 생겼을 때|We talked about ways to resolve the conflict.|우리는 갈등을 해결할 방법을 논의했어요.|ˈkɑnflɪkt
+conflict|4|직장|동사|상충하다/겹치다/충돌하다|두 일정이 같은 시간에 잡혔을 때|The dates conflict with my work schedule.|그 날짜들은 제 근무 일정과 겹쳐요.|kənˈflɪkt
+progress|3|학교/사회|명사|진전/발전/진척|실력이 나아지는 정도|You're making good progress.|실력이 잘 늘고 있어요.|ˈpɹɑɡɹɛs
+progress|4|학교/직장|동사|진행되다/진척되다/나아가다|시간이 지나면서 일이 나아갈 때|We will share updates as the project progresses.|사업이 진행되는 대로 소식을 전하겠습니다.|pɹəˈɡɹɛs
+refuse|3|직장/감정|동사|거절하다/거부하다|요청을 받아들이지 않을 때|I had to refuse the offer.|제안을 거절해야 했어요.|ɹɪˈfjuz
+refuse|5|사회/자연|명사|쓰레기/폐기물|시에서 수거하는 버릴 물건들|The city collects household refuse on Fridays.|시에서는 금요일에 생활 쓰레기를 수거해요.|ˈɹɛfjus

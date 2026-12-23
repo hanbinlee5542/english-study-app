@@ -36,3 +36,12 @@ gas|명사:휘발유|자동차에 넣는 연료|We stopped to get gas.|우리는
 reception|명사:안내 데스크|호텔에서 열쇠를 받는 곳|You can get a city map at reception.|안내 데스크에서 시내 지도를 받을 수 있어요.|미국 호텔에서는 the front desk라는 표현도 자주 써요.|at the front desk 프런트에서
 search|동사:찾다|잃어버린 물건을 두고 주변을 살필 때|We searched for our missing bags.|잃어버린 가방들을 찾으려고 여기저기 살펴봤어요.|찾는 대상은 search for 뒤에 놓고, 뒤지는 장소는 search 바로 뒤에 놓아요.|search my bag 내 가방을 뒤지다
 direct|동사:안내하다|길을 물어보는 상황|Could you direct me to the nearest bank?|가장 가까운 은행으로 가는 길을 알려 주시겠어요?|direct 뒤에 사람을, to 뒤에 목적지를 넣어요.
+graduate|동사|학교를 마치는 시점|I graduate from high school next year.|저는 내년에 고등학교를 졸업해요.|학교 앞에 from을 써요. 동사일 때 끝을 /eɪt/로, 사람을 뜻할 때는 /ət/로 읽어요.
+perfect|형용사|조건이 모두 맞을 때|It's a perfect day for a picnic.|소풍 가기에 더없이 좋은 날이에요.|형용사는 첫 음절에 힘을 줘요. 기술을 다듬다는 뜻의 동사는 뒤쪽에 힘을 줘요.
+object|동사|제안에 동의하지 않을 때|Some neighbors object to the plan.|일부 이웃은 그 계획에 반대해요.|반대하는 대상 앞에 to를 붙여요. 동작을 말할 때는 동명사를 써요.|object to paying extra 추가로 내는 것에 반대하다
+permit|동사|규정상 가능하게 할 때|The library does not permit food inside.|도서관 안에서는 음식물을 허용하지 않아요.|동사는 두 번째 음절에, 허가증을 가리키는 명사는 첫 음절에 힘을 줘요.
+grade|명사:학년|학교에서 몇 번째 해인지 말할 때|My brother is in third grade.|제 남동생은 3학년이에요.|미국식 영어에서 학년은 in 뒤에 서수와 grade를 붙여 나타내요.|in sixth grade 6학년에 재학 중인
+quarter|명사:15분|시각을 말할 때|It's a quarter past six.|6시 15분이에요.|past는 정각이 지난 시간을, to는 다음 정각까지 남은 시간을 말해요.|a quarter to six 6시 15분 전
+apply|동사:신청하다|장학금이나 일자리를 구할 때|I plan to apply for a scholarship.|저는 장학금을 신청할 계획이에요.|얻고 싶은 것 앞에는 for, 지원서를 내는 기관 앞에는 to를 써요.|apply to a university 대학에 지원하다
+apply|동사:적용하다|배운 방법을 실제 문제에 쓸 때|Apply this rule to the next problem.|다음 문제에 이 규칙을 적용하세요.|apply 뒤에 사용할 방법을, to 뒤에 그 방법이 쓰일 대상을 말해요.
+argue|동사:다투다|의견이 달라 언성을 높일 때|We sometimes argue about money.|우리는 가끔 돈 문제로 다퉈요.|상대는 with 뒤에, 다툰 이유는 about 뒤에 말해요.|argue with a friend 친구와 다투다

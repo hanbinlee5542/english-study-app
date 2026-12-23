@@ -426,8 +426,8 @@ terminal|3|여행|명사|터미널/여객 터미널|공항 건물|Which terminal
 terminal|5|건강|형용사|말기의/말기인/말기|소설 속 인물의 병|The novel is about a man with a terminal illness.|그 소설은 말기 질환을 앓는 남자의 이야기예요.
 officer|1|사회|명사|경찰관/경관/경찰|거리의 치안|I asked a police officer for directions.|경찰관에게 길을 물어봤어요.
 officer|3|여행|명사|공무원/직원/담당관/공직자|관공서의 담당자|A customs officer checked my bag.|세관 직원이 제 가방을 확인했어요.
-transfer|3|여행/직장|명사|환승/갈아타기|두 노선을 이용할 때|Does the ticket include a free transfer?|이 표로 무료 환승도 되나요?
-transfer|4|기술|동사|전송하다/옮기다/이동하다/보내다|기기 사이의 파일 이동|Can I transfer the photos to my phone?|사진을 휴대폰으로 전송할 수 있나요?
+transfer|3|여행/직장|명사|환승/갈아타기|두 노선을 이용할 때|Does the ticket include a free transfer?|이 표로 무료 환승도 되나요?|ˈtɹænsfɚ
+transfer|4|기술|동사|전송하다/옮기다/이동하다/보내다|기기 사이의 파일 이동|Can I transfer the photos to my phone?|사진을 휴대폰으로 전송할 수 있나요?|tɹænsˈfɝ
 connection|3|여행/직장/기술|명사|연결/연결편/환승편/연계편|항공 일정을 맞출 때|We almost missed our connection in Chicago.|시카고에서 갈아탈 비행기를 놓칠 뻔했어요.
 connection|4|기술|명사|접속/연결/인터넷 연결|인터넷 상태|I lost my internet connection.|인터넷 연결이 끊겼어요.
 arrange|2|여행/직장|동사|준비하다/잡다/마련하다/주선하다|행사를 앞두고|Can you arrange a meeting for Friday?|금요일에 회의를 잡아 줄래요?
@@ -450,9 +450,9 @@ club|3|사회|명사|동호회/클럽/동아리|같은 취미를 가진 사람�
 rest|1|일상|명사|나머지/남은 부분|일부를 쓰고 난 뒤|I'll save the rest for tomorrow.|나머지는 내일을 위해 남겨둘게요.
 public|3|사회|형용사|공개된/공개적인/공개의|모두 볼 수 있는 글|Her post is public.|그녀의 게시물은 공개되어 있어요.
 officer|3|사회|명사|장교/군 장교|군대에서|He served as an army officer.|그는 육군 장교로 복무했어요.
-transfer|3|직장|명사|송금/이체/계좌 이체|은행 앱 이용|The bank transfer went through.|계좌 이체가 처리됐어요.
-transfer|3|여행|동사|환승하다/갈아타다|두 노선을 이용할 때|You can transfer to the red line here.|여기서 빨간 노선으로 갈아탈 수 있어요.
-transfer|4|직장|명사|이동/전근/전보|다른 지점에서 일할 때|My transfer to the Chicago office was approved.|시카고 사무소로의 전근이 승인됐어요.
+transfer|3|직장|명사|송금/이체/계좌 이체|은행 앱 이용|The bank transfer went through.|계좌 이체가 처리됐어요.|ˈtɹænsfɚ
+transfer|3|여행|동사|환승하다/갈아타다|두 노선을 이용할 때|You can transfer to the red line here.|여기서 빨간 노선으로 갈아탈 수 있어요.|tɹænsˈfɝ
+transfer|4|직장|명사|이동/전근/전보|다른 지점에서 일할 때|My transfer to the Chicago office was approved.|시카고 사무소로의 전근이 승인됐어요.|ˈtɹænsfɚ
 connection|3|사회|명사|관계/관련/관련성/연관/연결|두 사건 사이|Is there a connection between the two events?|두 사건 사이에 관련이 있나요?
 arrange|2|일상|동사|정리하다/배열하다/배치하다|책장에 책을 놓을 때|I arrange my books by color.|책을 색깔별로 정리해요.
 report|2|여행|동사|신고하다/알리다|물건을 잃어버렸을 때|Where can I report a lost passport?|여권 분실 신고는 어디에서 할 수 있나요?

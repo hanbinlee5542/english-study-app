@@ -14,6 +14,10 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 - 미국식 발음은 `cmu-pronouncing-dictionary`의 CMUdict 기호를 IPA로 변환하고 `content/pronunciation.txt` 및 뜻별 표기로 보정한다. 강세와 음절 위치는 근사값이다. 원자료 고지와 이용 조건은 [패키지별 고지](../public/licenses/packages.txt)에 포함한다.
 - 빌드에서 `public/data/words.tsv`와 [수량 보고서](../public/data/lexicon.json)를 다시 생성한다. 철자 수, 활용형을 합친 표제어 수, 등급별 수, 발음 누락 수를 구분한다.
 
+### 발음과 품사 확인
+
+CMUdict에 발음이 여러 개 있는 경우 첫 항목이 학습 중인 품사와 다를 수 있다. [graduate](https://dictionary.cambridge.org/us/pronunciation/english/graduate)의 마지막 모음과 [perfect](https://dictionary.cambridge.org/us/pronunciation/english/perfect)의 품사별 강세를 미국식 발음과 대조했다. [accent](https://dictionary.cambridge.org/pronunciation/english/accent), [survey](https://dictionary.cambridge.org/us/pronunciation/english/survey), [impact](https://dictionary.cambridge.org/us/dictionary/english/impact), [transfer](https://dictionary.cambridge.org/pronunciation/english/transfer)도 대조해 뜻별로 대표 발음을 정했다. 표기는 학습용으로 단순화했다. 같은 품사에도 여러 발음이 가능하며 기기 음성이 모든 단독 단어의 문맥을 구분하지 못할 수 있다.
+
 ## 문장
 
 선별한 예문은 `src/content/sentences.txt`, 장문은 `src/content/long.txt`에 둔다. 문형 연습은 직접 작성한 상황 표현과 문형을 같은 태그 안에서 조합한다. 예를 들어 설거지하기라는 동작으로 부탁, 과거 경험, 과거 사실과 다른 가정을 각각 연습한다. 결합 결과는 별도 작문을 한 문장 수와 구분한다.

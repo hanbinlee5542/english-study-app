@@ -1108,7 +1108,7 @@
 3	여행	명사	landing	착륙	ˈlændɪŋ
 3	여행	명사	takeoff	이륙	ˈteɪˌkɔf
 3	여행	명사	stopover	도중 체류	ˈstɑˌpoʊvɚ
-3	여행/직장	명사	transfer	환승/갈아타기	tɹænsˈfɝ	[["3","여행/직장","명사","환승/갈아타기","두 노선을 이용할 때","Does the ticket include a free transfer?","이 표로 무료 환승도 되나요?",""],["3","직장","명사","송금/이체/계좌 이체","은행 앱 이용","The bank transfer went through.","계좌 이체가 처리됐어요.",""],["3","여행","동사","환승하다/갈아타다","두 노선을 이용할 때","You can transfer to the red line here.","여기서 빨간 노선으로 갈아탈 수 있어요.",""],["4","기술","동사","전송하다/옮기다/이동하다/보내다","기기 사이의 파일 이동","Can I transfer the photos to my phone?","사진을 휴대폰으로 전송할 수 있나요?",""],["4","직장","명사","이동/전근/전보","다른 지점에서 일할 때","My transfer to the Chicago office was approved.","시카고 사무소로의 전근이 승인됐어요.",""]]
+3	여행/직장	명사	transfer	환승/갈아타기	ˈtɹænsfɚ	[["3","여행/직장","명사","환승/갈아타기","두 노선을 이용할 때","Does the ticket include a free transfer?","이 표로 무료 환승도 되나요?","ˈtɹænsfɚ"],["3","직장","명사","송금/이체/계좌 이체","은행 앱 이용","The bank transfer went through.","계좌 이체가 처리됐어요.","ˈtɹænsfɚ"],["3","여행","동사","환승하다/갈아타다","두 노선을 이용할 때","You can transfer to the red line here.","여기서 빨간 노선으로 갈아탈 수 있어요.","tɹænsˈfɝ"],["4","기술","동사","전송하다/옮기다/이동하다/보내다","기기 사이의 파일 이동","Can I transfer the photos to my phone?","사진을 휴대폰으로 전송할 수 있나요?","tɹænsˈfɝ"],["4","직장","명사","이동/전근/전보","다른 지점에서 일할 때","My transfer to the Chicago office was approved.","시카고 사무소로의 전근이 승인됐어요.","ˈtɹænsfɚ"]]
 3	여행/직장/기술	명사	connection	연결/연결편/환승편/연계편	kəˈnɛkʃən	[["3","여행/직장/기술","명사","연결/연결편/환승편/연계편","항공 일정을 맞출 때","We almost missed our connection in Chicago.","시카고에서 갈아탈 비행기를 놓칠 뻔했어요.",""],["3","사회","명사","관계/관련/관련성/연관/연결","두 사건 사이","Is there a connection between the two events?","두 사건 사이에 관련이 있나요?",""],["4","기술","명사","접속/연결/인터넷 연결","인터넷 상태","I lost my internet connection.","인터넷 연결이 끊겼어요.",""]]
 3	여행	명사	seatbelt	안전벨트	ˈsitˌbɛlt
 3	여행	명사	boarding	탑승	ˈbɔɹdɪŋ
@@ -1329,40 +1329,40 @@
 2	취미	명사	comedy	코미디	ˈkɑmədi		Let's watch a comedy tonight.	오늘 밤에는 코미디 영화 보자.
 2	취미	명사	act	연기/공연	ækt	[["2","취미","명사","연기/공연","무대에서 보여 주는 재주","Their comedy act made everyone laugh.","그들의 코미디 연기에 모두 웃었어요.",""],["2","취미","동사","연기하다/출연하다","연극에서 배역을 맡을 때","I'd like to act in a play.","연극에 출연하고 싶어요.",""],["3","사회/감정","명사","행동/행위","선의를 보이는 일","It was a small act of kindness.","작은 친절을 베푼 행동이었어요.",""],["3","일상/사회","동사","행동하다/조치를 취하다","필요한 일에 바로 나설 때","We have to act quickly.","우리는 빨리 조치를 취해야 해요.",""],["4","사회","명사","법률/법/법령","의회가 통과시킨 규정","Congress passed a new act last year.","의회는 작년에 새 법률을 통과시켰어요.",""]]
 0	취미/자연	명사	star	별/인기인	stɑɹ		We saw the moon and the stars.	우리는 달과 별을 봤어요.
-2	취미/감정	명사	talent	재능	ˈtælənt
-2	취미	명사	musician	음악가	mjuˈzɪʃən
-2	취미	명사	instrument	악기/기구	ˈɪnstɹəmənt
-2	취미/건강	명사	voice	목소리	vɔɪs
-2	취미	명사	pop	대중음악	pɑp
+2	취미/감정	명사	talent	재능	ˈtælənt		She showed musical talent at an early age.	그녀는 어린 나이에 음악적 재능을 보였어요.
+2	취미	명사	musician	음악가	mjuˈzɪʃən		Local musicians perform here every Friday.	지역 음악가들이 금요일마다 이곳에서 공연해요.
+2	취미/학교	명사	instrument	악기	ˈɪnstɹəmənt	[["2","취미/학교","명사","악기","음악 시간에 연주하는 것","Do you play a musical instrument?","연주하는 악기가 있나요?",""],["4","기술/학교","명사","기구/측정기/계기/도구","실험에서 온도를 잴 때","This instrument measures temperature.","이 기구는 온도를 측정해요.",""]]
+2	취미/건강	명사	voice	목소리	vɔɪs		I recognized his voice right away.	목소리만 듣고도 바로 그인 줄 알았어요.
+2	취미	명사	pop	대중음악	pɑp		I listen to pop in the morning and jazz at night.	아침에는 팝을 듣고 밤에는 재즈를 들어요.
 1	자연	명사	rock	바위/돌	ɹɑk	[["1","자연","명사","바위/돌","산길에서","Let's sit on that rock.","저 바위에 앉아요.",""],["2","취미","명사","록 음악/록","음악 장르","Do you listen to rock?","록 음악을 들어요?",""]]
-2	취미	명사	jazz	재즈	dʒæz
-2	취미	명사	album	앨범	ˈælbəm
+2	취미	명사	jazz	재즈	dʒæz		I listen to pop in the morning and jazz at night.	아침에는 팝을 듣고 밤에는 재즈를 들어요.
+2	취미	명사	album	앨범	ˈælbəm		Their new album sounds fantastic.	이 밴드의 새 앨범은 정말 듣기 좋아요.
 2	취미	명사	collection	수집품/모음/소장품/컬렉션	kəˈlɛkʃən	[["2","취미","명사","수집품/모음/소장품/컬렉션","취미로 모은 물건","I added a rare stamp to my collection.","제 수집품에 희귀 우표 한 장을 더했어요.",""],["3","사회","명사","모금/성금 모으기","기부 행사","We held a collection for the shelter.","보호소를 위해 모금 행사를 열었어요.",""],["3","학교","명사","수집/수거","연구 준비","Data collection took two weeks.","자료 수집에 2주가 걸렸어요.",""]]
 2	취미	명사	photograph	사진	ˈfoʊtəˌɡɹæf	[["2","취미","명사","사진","카메라로 담은 결과물","I found an old photograph of my dad.","아빠의 옛 사진을 찾았어요.",""],["2","취미/자연","동사","사진을 찍다/촬영하다","카메라를 사용하는 동작","We photograph wildflowers in April.","우리는 4월에 야생화 사진을 찍어요.",""]]
-2	취미	명사	photographer	사진가	fəˈtɑɡɹəfɚ
-2	취미/사회	명사	poster	포스터	ˈpoʊstɚ
-2	취미	명사	painter	화가	ˈpeɪntɚ
-2	취미	명사	craft	공예/기술	kɹæft
-2	취미	동사	compete	경쟁하다/겨루다	kəmˈpit
+2	취미	명사	photographer	사진가	fəˈtɑɡɹəfɚ		The photographer found a creative way to use the light.	사진가는 빛을 창의적으로 활용할 방법을 찾아냈어요.
+2	취미/사회	명사	poster	포스터	ˈpoʊstɚ		Let's print a poster for the concert.	공연 포스터를 인쇄하자.
+2	취미	명사	painter	화가	ˈpeɪntɚ		My favorite painter often paints city streets.	제가 가장 좋아하는 화가는 도시의 거리를 자주 그려요.
+2	취미	명사	craft	공예/기술	kɹæft		We learned the traditional craft of basket making.	우리는 전통 공예인 바구니 짜기를 배웠어요.
+2	취미	동사	compete	경쟁하다/겨루다	kəmˈpit		Eight teams will compete for the prize.	여덟 팀이 상을 놓고 겨룰 거예요.	상대 앞에는 against, 얻으려는 것 앞에는 for를 써요.
 2	취미	동사	beat	이기다/물리치다	bit	[["2","취미","동사","이기다/물리치다","상대 팀","We beat the other team by two points.","우리는 상대 팀을 2점 차로 이겼어요.",""],["2","취미","동사","두드리다/치다","악기","She beat the drum in time with the music.","그녀는 음악에 맞춰 북을 쳤어요.",""]]
-2	취미	동사	skate	스케이트를 타다	skeɪt
-2	취미	동사	cycle	자전거를 타다	ˈsaɪkəl
-2	취미	동사	hike	도보 여행을 하다/등산하다	haɪk
+2	취미	동사	skate	스케이트를 타다	skeɪt		Can you teach me how to skate?	스케이트 타는 법을 가르쳐 줄래요?
+2	취미	동사	cycle	자전거를 타다	ˈsaɪkəl		I cycle to work twice a week.	저는 일주일에 두 번 자전거로 출근해요.
+2	취미	동사	hike	도보 여행을 하다/등산하다	haɪk		We hiked through the forest to a lake.	우리는 숲을 가로질러 호수까지 걸어갔어요.
 2	취미/건강/감정	동사	relax	긴장을 풀다/쉬다	ɹɪˈlæks		Yoga helps me relax after work.	요가를 하면 퇴근 후에 긴장이 풀려요.
-2	취미	동사	perform	공연하다/수행하다	pɚˈfɔɹm
+2	취미	동사	perform	공연하다/수행하다	pɚˈfɔɹm		Local musicians perform here every Friday.	지역 음악가들이 금요일마다 이곳에서 공연해요.
 2	취미/기술	동사	record	녹음하다/녹화하다	ɹɪˈkɔɹd	[["2","취미/기술","동사","녹음하다/녹화하다","오디오와 영상","Can I record this song?","이 노래를 녹음해도 될까요?","ɹɪˈkɔɹd"],["2","학교/취미","명사","기록/최고 기록","경기 결과","She set a new record.","그녀가 새 기록을 세웠어요.","ˈɹɛkɚd"],["3","직장/학교","동사","기록하다/기재하다","결과를 적을 때","Please record your results here.","여기에 결과를 기록해 주세요.","ɹɪˈkɔɹd"]]
 2	취미	동사	create	창조하다/만들다/창작하다/창출하다	kɹiˈeɪt	[["2","취미","동사","창조하다/만들다/창작하다/창출하다","창작 활동","I want to create something original.","독창적인 것을 만들고 싶어요.",""],["3","기술","동사","생성하다/만들다/개설하다","서비스 이용 시작","You need to create an account first.","먼저 계정을 만들어야 해요.",""]]
-2	취미/직장/기술	동사	print	인쇄하다	pɹɪnt
+2	취미/직장/기술	동사	print	인쇄하다	pɹɪnt		Let's print a poster for the concert.	공연 포스터를 인쇄하자.
 2	취미/학교	동사	copy	복사하다/복제하다	ˈkɑpi	[["2","취미/학교","동사","복사하다/복제하다","문서 편집","Copy this line into a new file.","이 줄을 새 파일에 복사하세요.",""],["2","직장","명사","사본/복사본","제출할 서류","Please bring a copy of your ID.","신분증 사본을 가져오세요.",""],["2","학교","동사","베끼다/따라 하다","숙제할 때","Don't copy your friend's answer.","친구의 답을 베끼지 마세요.",""]]
-2	취미/학교/감정	동사	imagine	상상하다	ˌɪˈmædʒən
-2	취미/학교/감정	동사	express	표현하다	ɪkˈspɹɛs
-2	취미/감정	형용사	interesting	흥미로운	ˈɪntɹəstɪŋ
+2	취미/학교/감정	동사	imagine	상상하다	ˌɪˈmædʒən		Can you imagine living on the moon?	달에서 사는 모습을 상상할 수 있나요?	어떤 행동을 상상한다고 할 때 imagine 뒤에 동명사를 써요.
+2	취미/학교/감정	동사	express	표현하다	ɪkˈspɹɛs		I find it easier to express my feelings in writing.	저는 감정을 글로 표현하는 게 더 쉬워요.
+2	취미/감정	형용사	interesting	흥미로운	ˈɪntɹəstɪŋ		That sounds like an interesting idea.	흥미로운 생각 같아요.	흥미를 불러일으키는 대상은 interesting, 흥미를 느끼는 사람은 interested로 표현해요.
 1	취미/감정	형용사	boring	지루한	ˈbɔɹɪŋ		I thought the newspaper article was boring.	그 신문 기사가 지루하다고 생각했어요.
-2	취미/감정	형용사	exciting	신나는/흥미진진한	ɪkˈsaɪtɪŋ
+2	취미/감정	형용사	exciting	신나는/흥미진진한	ɪkˈsaɪtɪŋ		The final few minutes of the game were exciting.	경기 마지막 몇 분이 아주 흥미진진했어요.
 1	취미/감정	형용사	funny	웃긴/재미있는	ˈfʌni		We read a funny comic and watched a cartoon.	재미있는 만화책을 읽고 만화 영화를 봤어요.
-2	취미/학교/감정	형용사	creative	창의적인	kɹiˈeɪtɪv
-2	취미	형용사	fantastic	환상적인/멋진	fænˈtæstɪk
-2	취미	형용사	musical	음악의	ˈmjuzɪkəl
+2	취미/학교/감정	형용사	creative	창의적인	kɹiˈeɪtɪv		The photographer found a creative way to use the light.	사진가는 빛을 창의적으로 활용할 방법을 찾아냈어요.
+2	취미	형용사	fantastic	환상적인/멋진	fænˈtæstɪk		Their new album sounds fantastic.	이 밴드의 새 앨범은 정말 듣기 좋아요.
+2	취미	형용사	musical	음악의	ˈmjuzɪkəl		She showed musical talent at an early age.	그녀는 어린 나이에 음악적 재능을 보였어요.
 2	취미/건강/사회	형용사	active	활동적인/활발한/활동적이다	ˈæktɪv	[["2","취미/건강/사회","형용사","활동적인/활발한/활동적이다","몸을 자주 움직일 때","My grandfather is still very active.","저희 할아버지는 여전히 무척 활동적이세요.",""],["3","감정","형용사","적극적인/활발한/능동적인","토론에 나설 때","She took an active part in the debate.","그녀는 토론에 적극적으로 참여했어요.",""]]
 2	취미	형용사	indoor	실내의	ˈɪnˌdɔɹ		There's an indoor skating rink near my house.	집 근처에 실내 스케이트장이 있어요.
 2	취미/자연	형용사	outdoor	야외의	ˈaʊtˌdɔɹ		Cycling is my favorite outdoor activity.	제가 가장 좋아하는 야외 활동은 자전거 타기예요.
@@ -1381,12 +1381,12 @@
 3	취미	명사	victory	승리	ˈvɪktɚi
 3	취미	명사	defeat	패배	dɪˈfit
 3	취미/건강	명사	strength	힘/강점/체력	stɹɛŋkθ
-2	취미/직장	명사	skill	기술/기량/능력	skɪl
+2	취미/직장	명사	skill	기술/기량/능력	skɪl		Listening is a skill you can practice every day.	듣기는 매일 연습할 수 있는 기술이에요.
 3	취미/학교	명사	ability	능력	əˈbɪləˌti
 3	취미/사회	명사	background	배경/출신	ˈbækˌɡɹaʊnd
 3	취미/직장	명사	strategy	전략	ˈstɹætədʒi
 3	취미/감정	명사	challenge	도전	ˈtʃæləndʒ
-2	취미/건강	명사	injury	부상/상처	ˈɪndʒɚi
+2	취미/건강	명사	injury	부상/상처	ˈɪndʒɚi		A knee injury kept him out of the game.	무릎 부상 때문에 그는 경기에 나가지 못했어요.
 3	취미/직장/건강	명사	balance	균형/잔액	ˈbæləns
 3	취미	명사	ballet	발레	bæˈleɪ
 3	취미/건강	명사	routine	일과/정해진 순서/규칙적인 절차	ɹuˈtin
@@ -1413,7 +1413,7 @@
 3	취미	명사	theme	주제/테마	θim
 3	취미	명사	ending	결말	ˈɛndɪŋ
 3	취미	명사	sequel	속편	ˈsikwəl
-2	취미/기술	명사	image	이미지/사진	ˈɪmədʒ
+2	취미/기술	명사	image	이미지/사진	ˈɪmədʒ		Tap the image to make it larger.	이미지를 누르면 더 크게 볼 수 있어요.
 3	취미	명사	portrait	초상화	ˈpɔɹtɹət
 2	취미/사회	명사	exhibition	전시회	ˌɛksəˈbɪʃən		The art gallery has a new exhibition.	미술관에서 새 전시회가 열리고 있어요.
 3	취미	명사	sculpture	조각품/조각	ˈskʌlptʃɚ
@@ -1427,7 +1427,7 @@
 3	취미	명사	choir	합창단	ˈkwaɪɚ
 3	취미	명사	gathering	모임	ˈɡæðɚɪŋ
 3	취미	명사	leisure	여가	ˈlɛʒɚ
-2	취미/사회	명사	event	행사/사건	ɪˈvɛnt
+2	취미/사회	명사	event	행사/이벤트	ɪˈvɛnt	[["2","취미/사회","명사","행사/이벤트","사람들을 초대한 모임","The outdoor event starts at noon.","야외 행사는 정오에 시작해요.",""],["3","사회/학교","명사","사건/일","역사에 남는 일","The book describes the events of that day.","그 책은 그날 일어난 사건들을 묘사해요.",""],["3","취미","명사","경기 종목/종목","수영 대회에서 출전하는 분야","She competed in three events.","그녀는 세 종목에 출전했어요.",""]]
 3	취미	동사	entertain	즐겁게 하다	ˌɛntɚˈteɪn
 3	취미/감정	동사	attract	끌어들이다/불러 모으다/유치하다/끌다	əˈtɹækt	[["3","취미/감정","동사","끌어들이다/불러 모으다/유치하다/끌다","행사의 방문객 수","The festival could attract more visitors this year.","올해는 축제에 방문객을 더 많이 끌어들일 수 있을 거예요.",""],["4","감정","동사","마음을 끌다/매력을 느끼게 하다/끌어당기다","사람이 매력을 느끼는 이유","What qualities attract you to a person?","사람의 어떤 점에 마음이 끌리세요?",""]]
 3	취미/감정	동사	admire	감탄하다/존경하다	ædˈmaɪɹ
@@ -1531,79 +1531,79 @@
 1	학교	동사	guess	추측하다	ɡɛs		Can you guess the answer?	답을 짐작할 수 있나요?
 1	학교	형용사	smart	똑똑한	smɑɹt		Our dog is smart and learns quickly.	우리 개는 똑똑해서 금방 배워요.
 1	학교	명사	subject	과목/교과목	ˈsʌbdʒɪkt	[["1","학교","명사","과목/교과목","학교 시간표","Math is my favorite subject.","수학은 제가 가장 좋아하는 과목이에요.",""],["2","일상/직장","명사","주제/화제","대화 내용","Can we change the subject?","우리 화제를 바꿀까요?",""],["3","학교","명사","주어","문장 구조","What is the subject of this sentence?","이 문장의 주어는 무엇인가요?",""]]
-2	학교	명사	course	강좌/과정	kɔɹs
-2	학교	명사	grade	성적/학년	ɡɹeɪd
-2	학교	명사	level	수준/단계	ˈlɛvəl
+2	학교	명사	course	강좌/과정/수업/강의	kɔɹs	[["2","학교","명사","강좌/과정/수업/강의","한 학기 동안 수강하는 것","I'm taking a course in photography.","사진 강좌를 듣고 있어요.",""],["3","음식","명사","코스/요리/한 가지 요리","식사 중 순서대로 나오는 음식","Fish was the main course.","주요리는 생선이었어요.",""],["4","여행","명사","항로/진로/경로","배가 나아가는 방향","The ship changed course to avoid the storm.","배는 폭풍을 피하려고 항로를 바꿨어요.",""]]
+2	학교	명사	grade	성적/점수	ɡɹeɪd	[["2","학교","명사","성적/점수","시험 결과","I got a good grade on the test.","시험에서 좋은 점수를 받았어요.",""],["2","학교","명사","학년","학교에서 몇 번째 해인지 말할 때","My brother is in third grade.","제 남동생은 3학년이에요.","","","미국식 영어에서 학년은 in 뒤에 서수와 grade를 붙여 나타내요.","in sixth grade 6학년에 재학 중인"],["3","학교","동사","채점하다/성적을 매기다","교사가 시험지를 검토할 때","I have to grade these papers tonight.","오늘 밤 이 시험지들을 채점해야 해요.",""]]
+2	학교	명사	level	수준/단계	ˈlɛvəl		This class is just right for my level.	이 수업은 제 수준에 딱 맞아요.
 2	학교	명사	term	학기	tɝm	[["2","학교","명사","학기","수업을 듣는 기간","The new term starts on Monday.","월요일에 새 학기가 시작돼요.",""],["3","학교/기술","명사","용어/전문 용어/말","어떤 개념의 이름","What does this technical term mean?","이 기술 용어는 무슨 뜻이에요?",""],["4","사회","명사","임기/재임 기간","선출된 사람이 직책을 맡는 기간","The mayor won a second term.","시장이 재선에 성공했어요.",""]]
-2	학교	명사	semester	학기	səˈmɛstɚ
+2	학교	명사	semester	학기	səˈmɛstɚ		I'm taking biology this semester.	저는 이번 학기에 생물학을 수강하고 있어요.
 2	학교	명사	project	과제/프로젝트/과제물	ˈpɹɑdʒɛkt	[["2","학교","명사","과제/프로젝트/과제물","학교에서 맡은 일","Our science project is almost finished.","과학 과제가 거의 끝났어요.",""],["2","직장","명사","사업/프로젝트/계획","지역 개발","The city approved the housing project.","시에서 주택 사업을 승인했어요.",""]]
 2	학교/직장	명사	note	필기/메모/쪽지	noʊt	[["2","학교/직장","명사","필기/메모/쪽지","짧게 적어 둔 글","I left a note on your desk.","책상에 쪽지를 남겼어요.",""],["3","직장/학교","동사","유의하다/적어 두다/주목하다/언급하다","알림이나 주의 사항","Please note the new date.","바뀐 날짜에 유의해 주세요.",""]]
 2	학교/사회	명사	rule	규칙/규정/원칙	ɹul	[["2","학교/사회","명사","규칙/규정/원칙","교실의 약속","That's an important rule in our class.","그건 우리 학급의 중요한 규칙이에요.",""],["3","사회","동사","다스리다/통치하다/지배하다","왕과 국가","She was the first queen to rule the country.","그녀는 그 나라를 다스린 최초의 여왕이었어요.",""]]
 2	학교/감정	명사	mistake	실수/잘못/착오	mɪˈsteɪk	[["2","학교/감정","명사","실수/잘못/착오","시험이나 일에서 생긴 오류","I made a mistake on the last question.","마지막 문제에서 실수했어요.",""],["3","일상","동사","착각하다/잘못 알다/오인하다","다른 사람으로 알아볼 때","People often mistake me for my brother.","사람들이 자주 저를 제 형으로 착각해요.",""]]
-2	학교/사회	명사	fact	사실	fækt
-2	학교/감정/사회	명사	opinion	의견	əˈpɪnjən
-2	학교	명사	meaning	의미/뜻	ˈminɪŋ
-2	학교/감정	명사	reason	이유	ˈɹizən
-2	학교/사회	명사	education	교육	ˌɛdʒəˈkeɪʃən
+2	학교/사회	명사	fact	사실	fækt		Is that a fact or your opinion?	그것은 사실인가요, 본인의 의견인가요?
+2	학교/감정/사회	명사	opinion	의견	əˈpɪnjən		Is that a fact or your opinion?	그것은 사실인가요, 본인의 의견인가요?
+2	학교	명사	meaning	의미/뜻	ˈminɪŋ		Can you guess the meaning from the context?	문맥에서 뜻을 짐작할 수 있나요?
+2	학교/감정	명사	reason	이유	ˈɹizən		Is there a reason you were absent yesterday?	어제 결석한 이유가 있나요?
+2	학교/사회	명사	education	교육	ˌɛdʒəˈkeɪʃən		My grandparents helped pay for my education.	조부모님께서 제 교육비를 보태 주셨어요.
 2	학교/기술	명사	research	연구/조사	ɹiˈsɝtʃ	[["2","학교/기술","명사","연구/조사","학술 활동","His research focuses on birds.","그의 연구는 새에 초점을 맞춰요.",""],["3","학교","동사","연구하다/조사하다/알아보다","발표를 준비할 때","We need to research this topic.","이 주제를 조사해야 해요.",""]]
-2	학교	명사	knowledge	지식	ˈnɑlədʒ
-2	학교	명사	reading	읽기/독서	ˈɹidɪŋ
-2	학교	명사	writing	쓰기/글쓰기	ˈɹaɪtɪŋ
-2	학교/직장/사회	명사	discussion	토론/논의	dɪˈskʌʃən
-2	학교/사회	명사	speech	연설/말	spitʃ
-2	학교/사회	명사	topic	주제	ˈtɑpɪk
-2	학교/사회	명사	article	기사/관사/글	ˈɑɹtəkəl
-2	학교	명사	paragraph	문단	ˈpæɹəˌɡɹæf
-2	학교	명사	grammar	문법	ˈɡɹæmɚ
-2	학교	명사	vocabulary	어휘	voʊˈkæbjəˌlɛɹi
-2	학교	명사	pronunciation	발음	pɹoʊˌnʌnsiˈeɪʃən
-2	학교/사회	명사	accent	억양/강세/말씨	əkˈsɛnt
-2	학교	명사	spelling	철자	ˈspɛlɪŋ
-2	학교/사회	명사	translation	번역	tɹænzˈleɪʃən
-2	학교/사회	명사	symbol	기호/상징	ˈsɪmbəl
-2	학교	명사	chart	도표	tʃɑɹt
-2	학교	명사	graph	그래프	ɡɹæf
-2	학교	명사	total	합계	ˈtoʊtəl
-2	학교	명사	half	절반	hæf
-2	학교	명사	quarter	사분의 일/4분의 1	ˈkwɔɹtɚ
-2	학교	명사	percent	퍼센트/백분율	pɚˈsɛnt
-2	학교/자연	명사	geography	지리/지리학	dʒiˈɑɡɹəfi
-2	학교	명사	biology	생물학	baɪˈɑlədʒi
-2	학교	명사	chemistry	화학	ˈkɛməstɹi
-2	학교	명사	physics	물리학	ˈfɪzɪks
-2	학교	명사	professor	교수	pɹəˈfɛsɚ
-2	학교	명사	principal	교장	ˈpɹɪnsəpəl
-2	학교	명사	headteacher	교장	ˈhɛdˌtitʃɚ
-2	학교	명사	playground	운동장/놀이터	ˈpleɪˌɡɹaʊnd
-2	학교	명사	hallway	복도	ˈhɔlˌweɪ
-2	학교	명사	locker	사물함	ˈlɑkɚ
-2	학교	명사	laboratory	실험실	ˈlæbɹəˌtɔɹi
-2	학교	명사	campus	교정/대학 구내	ˈkæmpəs
-2	학교	명사	pupil	학생/동공	ˈpjupəl
-2	학교	명사	beginner	초보자	bɪˈɡɪnɚ
-2	학교/사회	명사	partner	짝/동료/동반자	ˈpɑɹtnɚ
-2	학교	명사	scissors	가위	ˈsɪzɚz
-2	학교	명사	glue	풀/접착제	ɡlu
-2	학교	명사	tape	테이프	teɪp
-2	학교	명사	folder	파일철/폴더	ˈfoʊldɚ
+2	학교	명사	knowledge	지식	ˈnɑlədʒ		The quiz tests your knowledge of history.	이 퀴즈는 역사 지식을 평가해요.	knowledge of 뒤에 어떤 분야의 지식인지 넣어요.
+2	학교	명사	reading	읽기/독서	ˈɹidɪŋ		Reading and writing are separate skills.	읽기와 쓰기는 서로 다른 능력이에요.
+2	학교	명사	writing	쓰기/글쓰기	ˈɹaɪtɪŋ		Reading and writing are separate skills.	읽기와 쓰기는 서로 다른 능력이에요.
+2	학교/직장/사회	명사	discussion	토론/논의	dɪˈskʌʃən		What's the topic of today's discussion?	오늘 토론의 주제는 뭐예요?
+2	학교/사회	명사	speech	연설/발표	spitʃ	[["2","학교/사회","명사","연설/발표","청중 앞에서 준비한 내용을 말할 때","I practiced my speech in front of the mirror.","저는 거울 앞에서 연설을 연습했어요.",""],["3","학교/기술","명사","말/말하기/음성/말투","듣기 자료에서 사람의 소리를 다룰 때","Fast speech can be hard to follow.","빠른 말은 알아듣기 어려울 수 있어요.",""]]
+2	학교/사회	명사	topic	주제	ˈtɑpɪk		What's the topic of today's discussion?	오늘 토론의 주제는 뭐예요?
+2	학교/사회	명사	article	기사/글/기고문	ˈɑɹtəkəl	[["2","학교/사회","명사","기사/글/기고문","신문이나 잡지에서 읽는 내용","I read an article about electric cars.","전기차에 관한 기사를 읽었어요.",""],["3","학교","명사","관사","영어 문법에서 명사 앞의 a나 the","The word “an” is an article.","an은 관사예요.",""],["5","사회","명사","조항/조문/조","법률이나 조약에서 번호가 붙은 부분","Article three explains the rules for voting.","제3조에서는 투표 규칙을 설명해요.",""]]
+2	학교	명사	paragraph	문단	ˈpæɹəˌɡɹæf		Underline the last sentence of each paragraph.	각 문단의 마지막 문장에 밑줄을 그으세요.
+2	학교	명사	grammar	문법	ˈɡɹæmɚ		The book covers both grammar and vocabulary.	그 책은 문법과 어휘를 모두 다뤄요.
+2	학교	명사	vocabulary	어휘	voʊˈkæbjəˌlɛɹi		The book covers both grammar and vocabulary.	그 책은 문법과 어휘를 모두 다뤄요.
+2	학교	명사	pronunciation	발음	pɹoʊˌnʌnsiˈeɪʃən		Check the spelling and pronunciation of each word.	각 단어의 철자와 발음을 확인하세요.	동사는 pronounce이지만 명사는 가운데 o가 빠진 pronunciation이에요.
+2	학교/사회	명사	accent	억양/말씨/말투	ˈæksənt	[["2","학교/사회","명사","억양/말씨/말투","출신 지역에 따라 다르게 들리는 소리","She speaks English with a French accent.","그녀의 영어에서는 프랑스어 억양이 들려요.","ˈæksənt"],["3","학교","명사","강세","단어에서 힘을 주는 음절","The accent falls on the first syllable.","첫 음절에 강세가 와요.","ˈæksənt"],["5","학교","동사","강조하다/강세를 두다","특정 음절을 힘주어 읽을 때","Accent the second syllable of the word.","그 단어의 두 번째 음절을 강조해서 읽으세요.","ˈæksɛnt"]]
+2	학교	명사	spelling	철자	ˈspɛlɪŋ		Check the spelling and pronunciation of each word.	각 단어의 철자와 발음을 확인하세요.
+2	학교/사회	명사	translation	번역	tɹænzˈleɪʃən		I read the novel in translation.	저는 그 소설을 번역본으로 읽었어요.
+2	학교/기술	명사	symbol	기호/표시/부호	ˈsɪmbəl	[["2","학교/기술","명사","기호/표시/부호","수학에서 덧셈을 나타내는 표식","A plus sign is the symbol for addition.","더하기 표시는 덧셈 기호예요.",""],["3","사회/취미","명사","상징/상징물","평화를 나타내는 비둘기","The dove is a symbol of peace.","비둘기는 평화의 상징이에요.",""]]
+2	학교	명사	chart	도표	tʃɑɹt		The chart shows how the class voted.	도표를 보면 반 친구들이 어떻게 투표했는지 알 수 있어요.
+2	학교	명사	graph	그래프	ɡɹæf		Draw a graph of the daily temperatures.	날짜별 기온을 그래프로 그리세요.
+2	학교	명사	total	합계	ˈtoʊtəl		The total came to thirty dollars.	합계는 30달러였어요.	금액을 합산한 결과를 말할 때 come to를 써요.
+2	학교	명사	half	절반	hæf		Half of the seats were empty.	좌석의 절반이 비어 있었어요.	half of 뒤의 명사가 seats처럼 복수이면 동사도 복수에 맞춰요.
+2	학교	명사	quarter	사분의 일/4분의 1	ˈkwɔɹtɚ	[["2","학교","명사","사분의 일/4분의 1","같은 크기 네 부분 중 한 부분","We ate a quarter of the pie.","우리는 파이의 4분의 1을 먹었어요.",""],["2","일상","명사","15분/십오 분","시각을 말할 때","It's a quarter past six.","6시 15분이에요.","","","past는 정각이 지난 시간을, to는 다음 정각까지 남은 시간을 말해요.","a quarter to six 6시 15분 전"],["2","쇼핑/여행","명사","25센트 동전/쿼터","1달러를 똑같은 동전 네 개로 바꿨을 때","Four quarters make a dollar.","25센트짜리 동전 네 개는 1달러예요.",""],["4","직장","명사","분기","회사의 세 달치 매출을 이야기할 때","Sales rose in the last quarter.","지난 분기에 매출이 올랐어요.",""]]
+2	학교	명사	percent	퍼센트/백분율	pɚˈsɛnt		Eighty percent of the students ride the bus.	학생의 80퍼센트가 버스를 타요.	숫자가 커져도 percent 뒤에 s를 붙이지 않아요.
+2	학교/자연	명사	geography	지리/지리학	dʒiˈɑɡɹəfi		We studied rivers in geography today.	오늘 지리 시간에는 강에 대해 배웠어요.
+2	학교	명사	biology	생물학	baɪˈɑlədʒi		I'm taking biology this semester.	저는 이번 학기에 생물학을 수강하고 있어요.
+2	학교	명사	chemistry	화학	ˈkɛməstɹi		Our chemistry class meets in the laboratory.	화학 수업은 실험실에서 진행돼요.	학문을 나타내는 chemistry 앞에는 보통 관사를 쓰지 않아요.
+2	학교	명사	physics	물리학	ˈfɪzɪks		My physics professor showed us how a magnet works.	물리학 교수님이 자석의 원리를 보여 주셨어요.
+2	학교	명사	professor	교수	pɹəˈfɛsɚ		My physics professor showed us how a magnet works.	물리학 교수님이 자석의 원리를 보여 주셨어요.
+2	학교	명사	principal	교장/학교장	ˈpɹɪnsəpəl	[["2","학교","명사","교장/학교장","학교 운영을 책임지는 사람","Our principal welcomed the new students.","교장 선생님이 신입생들을 환영하셨어요.",""],["4","학교/직장","형용사","주된/주요한/가장 중요한","여러 원인 중 가장 큰 것을 꾸밀 때","What was the principal reason for the delay?","지연된 주된 이유가 뭐였나요?",""]]
+2	학교	명사	headteacher	교장	ˈhɛdˌtitʃɚ		At my old school in London, we called the principal the headteacher.	제가 다니던 런던 학교에서는 교장 선생님을 headteacher라고 불렀어요.	영국식 headteacher에 해당하는 미국식 표현은 principal이에요.
+2	학교	명사	playground	운동장/놀이터	ˈpleɪˌɡɹaʊnd		The children are playing on the playground.	아이들이 운동장에서 놀고 있어요.
+2	학교	명사	hallway	복도	ˈhɔlˌweɪ		My locker is at the end of the hallway.	제 사물함은 복도 끝에 있어요.
+2	학교	명사	locker	사물함	ˈlɑkɚ		My locker is at the end of the hallway.	제 사물함은 복도 끝에 있어요.
+2	학교	명사	laboratory	실험실	ˈlæbɹəˌtɔɹi		Our chemistry class meets in the laboratory.	화학 수업은 실험실에서 진행돼요.
+2	학교	명사	campus	교정/대학 구내	ˈkæmpəs		Do you live on campus?	학교 안에서 살고 있나요?	대학 안에서 지내거나 활동하는 경우 on campus라고 해요.	off campus 교외에서
+2	학교	명사	pupil	학생/초등학생	ˈpjupəl	[["2","학교","명사","학생/초등학생","학교에서 배우는 어린이","Each pupil received a notebook.","학생마다 공책을 한 권씩 받았어요.",""],["4","건강/학교","명사","동공/눈동자","밝기에 따라 크기가 달라지는 눈의 일부","The pupil gets smaller in bright light.","밝은 곳에서는 동공이 작아져요.",""]]
+2	학교	명사	beginner	초보자	bɪˈɡɪnɚ		This class is for beginners.	이 수업은 초보자를 위한 거예요.
+2	학교/취미	명사	partner	짝/파트너/상대	ˈpɑɹtnɚ	[["2","학교/취미","명사","짝/파트너/상대","수업에서 둘씩 활동할 때","Practice the conversation with a partner.","짝과 함께 대화를 연습하세요.",""],["3","직장","명사","동업자/사업 파트너","함께 사업을 운영하는 사람","I started a bakery with my business partner.","동업자와 함께 빵집을 열었어요.",""],["3","일상/사회","명사","동반자/연인/배우자","삶을 함께하는 사람","My partner and I live in Seattle.","저는 제 동반자와 시애틀에 살아요.",""]]
+2	학교	명사	scissors	가위	ˈsɪzɚz		These scissors are sharp.	이 가위는 날이 잘 들어요.	가위 한 자루를 말할 때도 scissors는 복수로 써요.	a pair of scissors 가위 한 자루
+2	학교	명사	glue	풀/접착제	ɡlu		You can use tape instead of glue.	풀 대신 테이프를 써도 돼요.
+2	학교	명사	tape	테이프	teɪp		You can use tape instead of glue.	풀 대신 테이프를 써도 돼요.
+2	학교	명사	folder	파일철/폴더	ˈfoʊldɚ		Keep your drawings in this folder.	그림은 이 파일철에 보관하세요.
 2	학교/직장	동사	improve	향상시키다/개선하다/늘리다/키우다	ˌɪmˈpɹuv	[["2","학교/직장","동사","향상시키다/개선하다/늘리다/키우다","외국어 실력","I want to improve my English.","영어 실력을 키우고 싶어요.",""],["2","학교/직장/기술","동사","개선하다/향상시키다/더 좋게 하다","서비스 품질","How can we improve our service?","서비스를 어떻게 개선할 수 있을까요?",""],["2","건강/일상","동사","나아지다/호전되다/향상되다/좋아지다","점차 달라지는 상황","Things will improve soon.","곧 사정이 나아질 거예요.",""]]
-2	학교	동사	translate	번역하다	tɹænzˈleɪt
+2	학교	동사	translate	번역하다	tɹænzˈleɪt		Can you translate this sentence into English?	이 문장을 영어로 번역해 주시겠어요?	번역할 결과 언어 앞에는 into를 써요.	translate from Korean into English 한국어를 영어로 번역하다
 2	학교/사회	동사	discuss	논의하다/토론하다/의논하다/상의하다	dɪˈskʌs	[["2","학교/사회","동사","논의하다/토론하다/의논하다/상의하다","회의 안건","Let's discuss the budget tomorrow.","내일 예산을 논의해요.",""],["2","직장","동사","상의하다/의논하다/논의하다/이야기하다","결정을 내리기 전","I'll discuss it with my family.","가족과 상의해 볼게요.",""]]
 2	일상/감정	동사	fail	실패하다/해내지 못하다	feɪl	[["2","일상/감정","동사","실패하다/해내지 못하다","계획이나 시도","What if we fail again?","또 실패하면 어떻게 하죠?",""],["2","학교","동사","낙제하다/떨어지다/불합격하다","시험","I don't want to fail the test.","시험에 떨어지고 싶지 않아요.",""]]
-2	학교/기술	동사	solve	풀다/해결하다	sɑlv
-2	학교	동사	underline	밑줄을 긋다	ˈʌndɚˌlaɪn
-2	학교/사회	동사	divide	나누다	dɪˈvaɪd
-2	학교/직장	동사	include	포함하다	ˌɪnˈklud
-2	학교	동사	graduate	졸업하다	ˈɡɹædʒəwət
-2	학교/사회	형용사	false	거짓의/틀린/잘못된	fɔls
-2	학교	형용사	absent	결석한/없는	ˈæbsənt
+2	학교/기술	동사	solve	풀다/해결하다	sɑlv		We worked together to solve the puzzle.	우리는 힘을 합쳐 퍼즐을 풀었어요.
+2	학교	동사	underline	밑줄을 긋다	ˈʌndɚˌlaɪn		Underline the last sentence of each paragraph.	각 문단의 마지막 문장에 밑줄을 그으세요.
+2	학교/사회	동사	divide	나누다	dɪˈvaɪd		Divide the class into three groups.	반 학생들을 세 모둠으로 나누세요.	하나를 여러 부분으로 나눌 때 divide 다음에 대상을 쓰고 into로 결과를 연결해요.
+2	학교/직장	동사	include	포함하다	ˌɪnˈklud		Please include your name on the first page.	첫 페이지에 이름을 적어 주세요.
+2	학교	동사	graduate	졸업하다	ˈɡɹædʒueɪt	[["2","학교","동사","졸업하다","학교를 마치는 시점","I graduate from high school next year.","저는 내년에 고등학교를 졸업해요.","ˈɡɹædʒueɪt","","학교 앞에 from을 써요. 동사일 때 끝을 /eɪt/로, 사람을 뜻할 때는 /ət/로 읽어요.",""],["3","학교/직장","명사","졸업생/졸업자","학업을 마친 사람","My sister is a recent college graduate.","제 여동생은 최근에 대학을 졸업했어요.","ˈɡɹædʒuət"]]
+2	학교/사회	형용사	false	거짓의/틀린/잘못된	fɔls		Is this statement true or false?	이 설명은 참인가요, 거짓인가요?
+2	학교	형용사	absent	결석한/없는	ˈæbsənt		Is there a reason you were absent yesterday?	어제 결석한 이유가 있나요?
 1	일상	명사	present	선물	ˈpɹɛzənt	[["1","일상","명사","선물","생일 파티","I got a present from my sister.","여동생에게 선물을 받았어요.","ˈpɹɛzənt"],["2","학교","형용사","참석한/출석한/있는","출석 확인","Everyone was present today.","오늘은 모두 출석했어요.","ˈpɹɛzənt"],["3","사회","형용사","현재의/현행의","지금 상황","The present system works well.","현재 체계는 잘 작동해요.","ˈpɹɛzənt"],["3","학교/직장","동사","발표하다/제시하다","회의 중","I'll present our findings tomorrow.","내일 저희의 조사 결과를 발표할게요.","pɹɪˈzɛnt"]]
-2	학교	형용사	academic	학업의/학문적인	ˌækəˈdɛmɪk
+2	학교	형용사	academic	학업의/학문적인	ˌækəˈdɛmɪk		The academic year begins in the fall.	새 학년은 가을에 시작해요.
 2	학교	형용사	advanced	고급의/고급/상급의/수준 높은	ədˈvænst	[["2","학교","형용사","고급의/고급/상급의/수준 높은","수업의 난이도","I'm taking an advanced English class.","저는 고급 영어 수업을 듣고 있어요.",""],["3","기술","형용사","첨단의/첨단/진보한/발달한/앞선","신기술과 장비","The lab uses advanced equipment.","그 연구소는 첨단 장비를 사용해요.",""]]
-2	학교/사회	형용사	equal	동등한/같은/평등한	ˈikwəl
-2	학교	형용사	final	최종의	ˈfaɪnəl
+2	학교/사회	형용사	equal	동등한/같은/평등한	ˈikwəl		Everyone gets an equal amount of time.	모두에게 같은 시간이 주어져요.
+2	학교	형용사	final	최종의	ˈfaɪnəl		I'll send you the final version tomorrow.	내일 최종본을 보내 드릴게요.
 2	학교/사회	형용사	general	일반적인/전반적인/대략적인/개괄적인	ˈdʒɛnɚəl	[["2","학교/사회","형용사","일반적인/전반적인/대략적인/개괄적인","구체적인 설명에 앞서","Let me give you a general idea.","대략적인 내용을 알려 드릴게요.",""],["3","사회","명사","장군","군대의 계급","The general spoke to the soldiers.","장군이 병사들에게 이야기했어요.",""]]
-2	학교/사회	형용사	similar	비슷한	ˈsɪməlɚ
+2	학교/사회	형용사	similar	비슷한	ˈsɪməlɚ		Your idea is similar to mine.	네 생각은 내 생각과 비슷해.	비교하는 대상은 similar 뒤에 to로 연결해요.
 3	학교	명사	assignment	과제/임무	əˈsaɪnmənt
 3	학교	명사	essay	에세이/논술문	ɛˈseɪ
 2	직장	명사	task	업무/과업/할 일/임무	tæsk	[["2","직장","명사","업무/과업/할 일/임무","회사에서 맡은 일","My first task is to check the schedule.","제 첫 업무는 일정을 확인하는 거예요.",""],["3","학교","명사","과업/할 일/작업/임무/업무","과제를 나눌 때","Choose one task from the list.","목록에서 할 일 하나를 고르세요.",""]]
@@ -1625,7 +1625,7 @@
 3	학교	명사	result	결과/결과물	ɹɪˈzʌlt	[["3","학교","명사","결과/결과물","시험이 끝난 뒤","When will we know the result?","결과는 언제 알 수 있을까요?",""],["3","직장","명사","성과/결과/결실","노력의 보람","The new campaign produced a great result.","새 캠페인은 훌륭한 성과를 냈어요.",""]]
 3	학교	명사	feedback	의견/피드백	ˈfidˌbæk
 3	학교/사회	명사	improvement	향상/개선	ˌɪmˈpɹuvmənt
-3	학교/사회	명사	progress	진전/발전	ˈpɹɑˌɡɹɛs
+3	학교/사회	명사	progress	진전/발전/진척	ˈpɹɑɡɹɛs	[["3","학교/사회","명사","진전/발전/진척","실력이 나아지는 정도","You're making good progress.","실력이 잘 늘고 있어요.","ˈpɹɑɡɹɛs"],["4","학교/직장","동사","진행되다/진척되다/나아가다","시간이 지나면서 일이 나아갈 때","We will share updates as the project progresses.","사업이 진행되는 대로 소식을 전하겠습니다.","pɹəˈɡɹɛs"]]
 3	학교/직장/감정	명사	achievement	성취/업적	əˈtʃivmənt
 3	학교/직장/감정	명사	success	성공	səkˈsɛs
 3	학교/직장/감정	명사	failure	실패	ˈfeɪljɚ	[["3","학교/직장/감정","명사","실패","도전과 좌절","Don't be afraid of failure.","실패를 두려워하지 마세요.",""],["4","기술","명사","장애/고장/중단/정전","기계 작동에 문제가 생긴 경우","A power failure stopped the machines.","전력 공급 장애로 기계들이 멈췄어요.",""]]
@@ -1635,16 +1635,16 @@
 3	학교	명사	focus	초점/중점/핵심/주안점	ˈfoʊkəs	[["3","학교","명사","초점/중점/핵심/주안점","오늘 배울 내용","The focus of today's lesson is rhythm.","오늘 수업의 초점은 리듬이에요.",""],["3","학교","동사","집중하다/집중시키다/초점을 맞추다","주의를 한곳에 모을 때","I can't focus on my work.","일에 집중할 수가 없어요.",""]]
 3	학교/감정	명사	behavior	행동/태도	bɪˈheɪvjɚ
 3	학교/감정	명사	attitude	태도	ˈætəˌtud
-2	학교/건강	명사	habit	습관	ˈhæbət
+2	학교/건강	명사	habit	습관	ˈhæbət		I have a habit of checking my phone before bed.	저는 자기 전에 휴대전화를 확인하는 습관이 있어요.	habit of 뒤에는 습관처럼 하는 행동을 동명사로 말해요.
 3	학교/감정	명사	motivation	동기/의욕	ˌmoʊtəˈveɪʃən
 2	학교/감정	명사	memory	기억/기억력	ˈmɛmɚi	[["2","학교/감정","명사","기억/기억력","생각해 내는 능력","I have a good memory for faces.","저는 사람 얼굴을 잘 기억해요.",""],["2","기술","명사","기억 장치/메모리/기억장치","컴퓨터의 데이터 보관","This laptop needs more memory.","이 노트북에는 메모리가 더 필요해요.",""],["2","감정","명사","추억/기억","어린 시절 이야기","What's your favorite childhood memory?","어린 시절에 가장 좋아하는 추억은 뭐예요?",""]]
 3	학교/기술	명사	intelligence	지능/정보	ˌɪnˈtɛlədʒəns
 3	학교	명사	method	방법	ˈmɛθəd
 3	학교	명사	technique	기술/기법	tɛkˈnik
-2	학교/기술	명사	system	체계/시스템	ˈsɪstəm
+2	학교/기술	명사	system	체계/시스템	ˈsɪstəm		We use a simple system for sorting books.	우리는 간단한 체계로 책을 분류해요.
 3	학교	명사	theory	이론	ˈθɪɹi
 3	학교	명사	experiment	실험	ɪkˈspɛɹəmənt
-3	학교	명사	object	물체/목적어	ˈɑbdʒɛkt
+3	학교/일상	명사	object	물체/물건/사물	ˈɑbdʒɛkt	[["3","학교/일상","명사","물체/물건/사물","만질 수 있는 대상","A small object fell out of my bag.","가방에서 작은 물건이 하나 떨어졌어요.","ˈɑbdʒɛkt"],["3","학교","명사","목적어","문장에서 동작이 미치는 대상","Find the object of the verb.","동사의 목적어를 찾으세요.","ˈɑbdʒɛkt"],["4","사회/직장","동사","반대하다/이의를 제기하다","제안에 동의하지 않을 때","Some neighbors object to the plan.","일부 이웃은 그 계획에 반대해요.","əbˈdʒɛkt","","반대하는 대상 앞에 to를 붙여요. 동작을 말할 때는 동명사를 써요.","object to paying extra 추가로 내는 것에 반대하다"]]
 3	학교	명사	detail	세부 사항/세부/디테일/세세한 부분	dɪˈteɪl	[["3","학교","명사","세부 사항/세부/디테일/세세한 부분","작은 부분까지 볼 때","Pay attention to every detail.","세세한 부분까지 신경 쓰세요.",""],["3","직장","명사","세부 정보/세부 사항/세부 내용","예약 확인서","There's one detail missing from the booking.","예약 내역에 세부 정보 하나가 빠졌어요.",""]]
 3	학교	명사	description	설명/묘사	dɪˈskɹɪpʃən
 3	학교	명사	definition	정의	ˌdɛfəˈnɪʃən
@@ -1655,7 +1655,7 @@
 3	학교	명사	conclusion	결론	kənˈkluʒən
 3	학교	명사	introduction	소개/서론	ˌɪntɹəˈdʌkʃən
 3	학교	명사	summary	요약	ˈsʌmɚi
-2	학교/직장/사회	명사	purpose	목적	ˈpɝpəs
+2	학교/직장/사회	명사	purpose	목적	ˈpɝpəs		What's the purpose of this exercise?	이 연습의 목적이 뭐예요?
 3	학교	명사	argumentation	논증	ˌɑɹɡjəmɛnˈteɪʃən
 3	학교	명사	reference	참고 자료/참조	ˈɹɛfɚəns
 3	학교/사회	명사	source	출처/원천	sɔɹs
@@ -1683,7 +1683,7 @@
 3	학교	명사	scale	척도/기준/등급	skeɪl	[["3","학교","명사","척도/기준/등급","점수를 매길 때","Rate it on a scale of one to five.","1점에서 5점까지의 척도로 평가하세요.",""],["3","자연","명사","비늘/물고기 비늘","물고기 표면","I found a fish scale on the cutting board.","도마에서 생선 비늘 하나를 발견했어요.",""],["3","직장","명사","규모/범위","사업의 크기","We underestimated the scale of the project.","우리는 사업 규모를 너무 작게 잡았어요.",""],["3","일상","명사","저울/체중계","부엌 도구","Put the bowl on the scale.","그릇을 저울 위에 올리세요.",""]]
 3	학교	명사	diagram	도표/그림	ˈdaɪəˌɡɹæm
 3	학교/직장/사회	동사	attend	참석하다/다니다	əˈtɛnd
-2	학교/직장	동사	apply	신청하다/지원하다/적용하다	əˈplaɪ
+2	학교/직장	동사	apply	신청하다/지원하다	əˈplaɪ	[["2","학교/직장","동사","신청하다/지원하다","장학금이나 일자리를 구할 때","I plan to apply for a scholarship.","저는 장학금을 신청할 계획이에요.","","","얻고 싶은 것 앞에는 for, 지원서를 내는 기관 앞에는 to를 써요.","apply to a university 대학에 지원하다"],["3","학교/직장","동사","적용하다/활용하다","배운 방법을 실제 문제에 쓸 때","Apply this rule to the next problem.","다음 문제에 이 규칙을 적용하세요.","","","apply 뒤에 사용할 방법을, to 뒤에 그 방법이 쓰일 대상을 말해요.",""],["3","건강/일상","동사","바르다/칠하다","피부에 크림을 펴 놓을 때","I apply the cream with a brush.","저는 솔로 크림을 발라요.",""]]
 3	학교/직장	동사	achieve	성취하다/달성하다	əˈtʃiv
 3	학교/직장	동사	manage	관리하다/조절하다	ˈmænədʒ	[["3","학교/직장","동사","관리하다/조절하다","시간 활용","How do you manage your time?","시간을 어떻게 관리하세요?",""],["3","직장","동사","해내다/어떻게든 해내다/성공하다","어려운 일을 끝낸 뒤","How did you manage to finish so quickly?","어떻게 그렇게 빨리 끝낼 수 있었어요?",""],["4","직장","동사","운영하다/경영하다/관리하다","가게를 맡아 일할 때","My parents manage a small hotel.","부모님은 작은 호텔을 운영하세요.",""]]
 3	학교/직장/사회	동사	organize	정리하다/조직하다	ˈɔɹɡəˌnaɪz
@@ -1691,12 +1691,12 @@
 2	감정/사회	명사	support	지지/지원/성원/응원	səˈpɔɹt	[["2","감정/사회","명사","지지/지원/성원/응원","찬성하는 마음","We appreciate your support.","여러분의 지지에 감사드려요.",""],["2","학교/직장","동사","지원하다/돕다/도와주다/뒷받침하다","도움이 필요할 때","We're here to support our students.","저희는 학생들을 돕기 위해 이곳에 있어요.",""],["3","학교/기술/감정/사회","동사","지지하다/응원하다/찬성하다","의견에 찬성할 때","I support your decision.","네 결정을 지지해.",""]]
 3	학교	동사	concentrate	집중하다	ˈkɑnsənˌtɹeɪt
 3	학교	동사	disagree	의견이 다르다/동의하지 않다/의견이 맞지 않다	dɪsəˈɡɹi	[["3","학교","동사","의견이 다르다/동의하지 않다/의견이 맞지 않다","생각이 일치하지 않을 때","We disagree about the cost.","우리는 비용에 대해 의견이 달라요.",""],["3","감정","동사","동의하지 않다/반대하다/의견이 다르다","반대 견해","I disagree with that statement.","그 말에 동의하지 않아요.",""]]
-2	학교/감정/사회	동사	argue	주장하다/다투다/말다툼하다	ˈɑɹɡju
+2	학교/사회	동사	argue	주장하다/논증하다	ˈɑɹɡju	[["2","학교/사회","동사","주장하다/논증하다","토론에서 근거를 들어 의견을 말할 때","Some people argue that the park should stay open.","공원을 계속 개방해야 한다고 주장하는 사람들이 있어요.",""],["2","감정/일상","동사","다투다/말다툼하다/언쟁하다/싸우다","의견이 달라 언성을 높일 때","We sometimes argue about money.","우리는 가끔 돈 문제로 다퉈요.","","","상대는 with 뒤에, 다툰 이유는 about 뒤에 말해요.","argue with a friend 친구와 다투다"]]
 3	학교	동사	identify	확인하다/식별하다	aɪˈdɛntəˌfaɪ
 3	학교/감정	동사	recognize	알아보다/인정하다	ˈɹɛkəɡˌnaɪz
 3	학교	동사	define	정의하다	dɪˈfaɪn
 3	학교	동사	introduce	소개하다	ˌɪntɹəˈdus
-2	학교/기술	동사	connect	연결하다	kəˈnɛkt
+2	학교/기술	동사	connect	연결하다	kəˈnɛkt		A bridge connects the two buildings.	다리가 두 건물을 연결해요.
 3	학교	동사	relate	관련시키다	ɹɪˈleɪt
 3	학교/직장/기술	동사	develop	발전시키다/개발하다	dɪˈvɛləp
 3	학교	동사	consider	고려하다	kənˈsɪdɚ
@@ -1752,7 +1752,7 @@
 4	학교	명사	thesis	학위 논문/논지	ˈθisəs
 4	학교	명사	tutor	개인 교사/지도 교사	ˈtutɚ
 4	학교	명사	questionnaire	설문지	ˌkwɛstʃəˈnɛɹ
-4	학교	명사	survey	조사/설문	sɚˈveɪ
+4	학교/사회	명사	survey	조사/설문/설문 조사	ˈsɝveɪ	[["4","학교/사회","명사","조사/설문/설문 조사","여러 사람의 의견을 묻는 양식","Please complete this short survey.","간단한 설문에 응답해 주세요.","ˈsɝveɪ"],["4","학교/사회","동사","설문 조사하다/조사하다/의견을 묻다","주민들에게 같은 질문을 할 때","We plan to survey local residents.","우리는 지역 주민을 대상으로 설문 조사할 계획이에요.","ˈsɝveɪ"]]
 4	학교	명사	sample	표본/견본	ˈsæmpəl
 4	학교	명사	comparison	비교	kəmˈpɛɹəsən
 4	학교	명사	contrast	대조	ˈkɑntɹæst
@@ -2009,7 +2009,7 @@
 3	직장	명사	process	과정/절차/프로세스	ˈpɹɑˌsɛs	[["3","직장","명사","과정/절차/프로세스","일을 진행하는 단계","The hiring process takes two weeks.","채용 절차는 2주 걸려요.",""],["4","기술","명사","처리 과정/과정/절차/처리/프로세스","작업이 진행되는 순서","The whole process takes a few seconds.","처리 과정 전체에 몇 초가 걸려요.",""],["4","기술","동사","처리하다/진행하다","접수 후 해야 할 일","We need a day to process your order.","주문을 처리하는 데 하루가 필요해요.",""]]
 3	직장	명사	step	단계/걸음	stɛp
 3	직장	명사	effect	효과/영향	ɪˈfɛkt
-3	직장/기술/사회	명사	impact	영향/충격	ˌɪmˈpækt
+3	직장/기술/사회	명사	impact	영향/영향력	ˈɪmpækt	[["3","직장/기술/사회","명사","영향/영향력","가격 변화가 매출에 미치는 효과","The weather had a big impact on sales.","날씨가 매출에 큰 영향을 미쳤어요.","ˈɪmpækt"],["4","학교/기술","명사","충격/충돌","물체가 서로 부딪칠 때","The glass broke on impact.","유리가 부딪치면서 깨졌어요.","ˈɪmpækt"],["4","사회/직장","동사","영향을 미치다/영향을 주다","다른 사람이나 일에 변화를 일으킬 때","How will the delay impact our plans?","지연이 우리 계획에 어떤 영향을 줄까요?","ɪmˈpækt"]]
 3	직장	명사	advantage	이점/장점	ædˈvæntɪdʒ
 3	직장/사회	명사	disadvantage	단점/불리한 점	ˌdɪsədˈvæntɪdʒ
 3	직장	명사	management	경영/관리	ˈmænədʒmənt
@@ -2040,12 +2040,12 @@
 3	직장/사회	동사	inform	알리다	ˌɪnˈfɔɹm
 3	직장/감정	동사	remind	상기시키다/생각나게 하다	ɹiˈmaɪnd
 3	직장/사회	동사	announce	발표하다/알리다	əˈnaʊns
-3	직장/감정	동사	refuse	거절하다	ɹəˈfjuz
+3	직장/감정	동사	refuse	거절하다/거부하다	ɹɪˈfjuz	[["3","직장/감정","동사","거절하다/거부하다","요청을 받아들이지 않을 때","I had to refuse the offer.","제안을 거절해야 했어요.","ɹɪˈfjuz"],["5","사회/자연","명사","쓰레기/폐기물","시에서 수거하는 버릴 물건들","The city collects household refuse on Fridays.","시에서는 금요일에 생활 쓰레기를 수거해요.","ˈɹɛfjus"]]
 3	직장/감정	동사	control	통제하다/조절하다	kənˈtɹoʊl
 3	직장/기술	동사	operate	운영하다/경영하다/관리하다	ˈɑpɚˌeɪt	[["3","직장/기술","동사","운영하다/경영하다/관리하다","매장을 관리할 때","They operate three stores in town.","그들은 시내에 가게 세 곳을 운영해요.",""],["3","기술","동사","작동시키다/조작하다/운전하다","장비 사용법","Can you operate this machine?","이 기계를 작동시킬 수 있나요?",""],["3","기술","동사","작동하다/동작하다/가동되다","배터리로 쓰는 기기","Can this device operate without a battery?","이 장치는 배터리가 없어도 작동하나요?",""]]
 3	직장/자연	동사	raise	올리다/높이다/들어 올리다	ɹeɪz	[["3","직장/자연","동사","올리다/높이다/들어 올리다","높이를 바꿀 때","Could you raise the seat a little?","좌석을 조금 올려 주실래요?",""],["3","사회","동사","모금하다/모으다/마련하다/조달하다","기금 마련","We want to raise money for the library.","도서관을 위해 기금을 모으고 싶어요.",""],["3","일상","동사","기르다/키우다/양육하다","가족과 자녀","They raise three children.","그들은 자녀 셋을 키워요.",""]]
 3	직장	동사	increase	증가하다/오르다/늘다/상승하다	ɪnˈkɹis	[["3","직장","동사","증가하다/오르다/늘다/상승하다","수치 변화","Prices may increase next year.","내년에는 가격이 오를 수도 있어요.","ɪnˈkɹis"],["3","직장","동사","늘리다/높이다/증가시키다","제품 생산 계획","We plan to increase production next year.","내년에 생산량을 늘릴 계획이에요.","ɪnˈkɹis"],["4","직장","명사","증가/늘어남/상승/증가량","자료의 수치 비교","The chart shows an increase in sales.","그래프에서 매출 증가를 확인할 수 있어요.","ˈɪnkɹis"]]
-3	직장	동사	decrease	감소하다/줄이다	dɪˈkɹis
+3	직장/사회	동사	decrease	감소하다/줄이다/줄어들다	dɪˈkɹis	[["3","직장/사회","동사","감소하다/줄이다/줄어들다","비용 등이 적어질 때","Our heating bills decrease in spring.","봄에는 난방비가 줄어들어요.","dɪˈkɹis"],["3","직장/사회","명사","감소/감소량/하락","지난 기간보다 수치가 작아진 변화","We saw a decrease in sales.","매출이 감소했어요.","ˈdikɹis"]]
 3	직장	동사	handle	처리하다/다루다/담당하다/맡다	ˈhændəl	[["3","직장","동사","처리하다/다루다/담당하다/맡다","회사 업무","I handle customer requests.","저는 고객 요청을 처리해요.",""],["3","감정","동사","대처하다/다루다/감당하다/처리하다","예상치 못한 상황","How do you handle pressure?","부담감에 어떻게 대처하세요?",""]]
 3	직장/감정	동사	encourage	격려하다/장려하다	ɛnˈkɝɪdʒ
 3	직장	동사	depend	의존하다/의지하다/기대다	dɪˈpɛnd	[["3","직장","동사","의존하다/의지하다/기대다","필요한 자원","These plants depend on rain.","이 식물들은 비에 의존해요.",""],["3","감정","동사","의지하다/믿다/기대다/의존하다","다른 사람을 믿을 때","You can depend on me.","저한테 의지해도 돼요.",""],["3","일상","동사","달려 있다/좌우되다/따르다","조건에 따라 달라지는 계획","Our plans depend on the weather.","우리 계획은 날씨에 달려 있어요.",""]]
@@ -2155,7 +2155,7 @@
 4	직장	동사	contribute	기여하다	kənˈtɹɪbjut
 4	직장	동사	implement	실행하다/구현하다	ˈɪmpləmənt
 4	직장	동사	prioritize	우선순위를 정하다	pɹaɪˈɔɹəˌtaɪz
-4	직장	동사	conduct	수행하다/실시하다	kənˈdʌkt
+4	직장/학교	동사	conduct	수행하다/실시하다/진행하다	kənˈdʌkt	[["4","직장/학교","동사","수행하다/실시하다/진행하다","체계적으로 실험이나 연구를 할 때","They conduct a survey every spring.","그들은 매년 봄에 설문 조사를 실시해요.","kənˈdʌkt"],["4","학교/사회","명사","행동/행실/품행","학교의 생활 규정과 관련해","The school has a code of conduct.","그 학교에는 행동 규범이 있어요.","ˈkɑndʌkt"],["4","취미","동사","지휘하다","오케스트라의 연주를 이끌 때","Who will conduct the orchestra tonight?","오늘 밤 누가 오케스트라를 지휘하나요?","kənˈdʌkt"],["5","기술/학교","동사","전도하다/전달하다/통하게 하다","금속을 따라 전기나 열이 이동할 때","Most metals conduct electricity.","대부분의 금속은 전기가 통해요.","kənˈdʌkt"]]
 4	직장	동사	ensure	보장하다	ɛnˈʃʊɹ
 4	직장	형용사	corporate	기업의	ˈkɔɹpɚət
 4	직장	형용사	productive	생산적인	pɹəˈdʌktɪv
@@ -2954,7 +2954,7 @@
 4	감정	명사	judgment	판단/판단력	ˈdʒʌdʒmənt
 4	감정	명사	preference	선호/취향	ˈpɹɛfɚəns
 4	감정	명사	tendency	경향/성향	ˈtɛndənsi
-3	감정/사회	명사	conflict	갈등/충돌/분쟁	ˈkɑnflɪkt
+3	감정/사회	명사	conflict	갈등/충돌/분쟁	ˈkɑnflɪkt	[["3","감정/사회","명사","갈등/충돌/분쟁","의견 차이로 다툼이 생겼을 때","We talked about ways to resolve the conflict.","우리는 갈등을 해결할 방법을 논의했어요.","ˈkɑnflɪkt"],["4","직장","동사","상충하다/겹치다/충돌하다","두 일정이 같은 시간에 잡혔을 때","The dates conflict with my work schedule.","그 날짜들은 제 근무 일정과 겹쳐요.","kənˈflɪkt"]]
 4	감정	명사	criticism	비판/비평	ˈkɹɪtɪˌsɪzəm
 4	감정	명사	insult	모욕/모욕적인 말/무례	ˈɪnˌsʌlt	[["4","감정","명사","모욕/모욕적인 말/무례","상처가 되는 말","He took it as an insult.","그는 그 말을 모욕으로 받아들였어요.","ˈɪnˌsʌlt"],["4","감정","동사","모욕하다/무례하게 굴다/욕하다","상대방에게 무례하게 대할 때","I didn't mean to insult you.","당신을 모욕할 뜻은 없었어요.","ɪnˈsʌlt"]]
 4	감정	명사	offense	모욕/위반	əˈfɛns
@@ -3660,7 +3660,7 @@
 3	사회	명사	policeman	남자 경찰관	pəˈlismən
 3	사회	명사	criminal	범죄자	ˈkɹɪmənəl
 3	사회	명사	prisoner	죄수/수감자	ˈpɹɪzənɚ
-3	사회	명사	suspect	용의자	ˈsʌspɛkt
+3	사회	명사	suspect	용의자/피의자	ˈsʌspɛkt	[["3","사회","명사","용의자/피의자","경찰이 범인일 가능성을 조사하는 사람","The police questioned a suspect.","경찰이 용의자를 조사했어요.","ˈsʌspɛkt"],["4","일상/사회","동사","의심하다/짐작하다","확실한 증거는 없지만 그렇게 생각할 때","I suspect we missed the last train.","우리가 막차를 놓친 것 같아요.","səˈspɛkt"]]
 3	사회	명사	witness	목격자/증인	ˈwɪtnəs
 3	사회	명사	trial	재판/시험	ˈtɹaɪəl
 3	사회	명사	punishment	벌/처벌	ˈpʌnɪʃmənt
@@ -3712,7 +3712,7 @@
 3	사회	동사	rob	털다/강탈하다	ɹɑb
 3	사회	동사	punish	처벌하다	ˈpʌnɪʃ
 3	사회	동사	obey	따르다/복종하다	oʊˈbeɪ
-3	사회	동사	permit	허락하다	pɚˈmɪt
+3	사회/학교	동사	permit	허락하다/허용하다	pɚˈmɪt	[["3","사회/학교","동사","허락하다/허용하다","규정상 가능하게 할 때","The library does not permit food inside.","도서관 안에서는 음식물을 허용하지 않아요.","pɚˈmɪt","","동사는 두 번째 음절에, 허가증을 가리키는 명사는 첫 음절에 힘을 줘요.",""],["3","사회/여행","명사","허가증/허가서","주차할 때 필요한 증명서","Do I need a parking permit?","주차 허가증이 필요한가요?","ˈpɝmɪt"]]
 3	사회	동사	ban	금지하다	bæn
 3	사회	동사	belong	속하다	bɪˈlɔŋ
 3	사회	동사	honor	기리다/존경하다	ˈɑnɚ
@@ -3959,7 +3959,7 @@
 3	일상	형용사	unique	독특한/유일한	juˈnik
 3	일상	형용사	spare	여분의/남는	spɛɹ
 3	일상	형용사	entire	전체의	ɪnˈtaɪɚ
-3	일상	형용사	perfect	완벽한	pɚˈfɛkt
+3	일상	형용사	perfect	완벽한/더할 나위 없는	ˈpɝfɛkt	[["3","일상","형용사","완벽한/더할 나위 없는","조건이 모두 맞을 때","It's a perfect day for a picnic.","소풍 가기에 더없이 좋은 날이에요.","ˈpɝfɛkt","","형용사는 첫 음절에 힘을 줘요. 기술을 다듬다는 뜻의 동사는 뒤쪽에 힘을 줘요.",""],["5","학교/취미","동사","완성하다/완벽하게 다듬다/숙달하다","기술을 계속 연습할 때","She spent years trying to perfect her technique.","그녀는 기술을 완벽하게 다듬으려고 여러 해 동안 노력했어요.","pɚˈfɛkt"]]
 3	일상	형용사	useless	쓸모없는	ˈjusləs
 3	일상	형용사	tough	힘든/질긴	tʌf
 3	일상	형용사	ideal	이상적인	aɪˈdil

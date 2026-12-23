@@ -1,4 +1,5 @@
-import { dateKey } from '../domain/model'
+import { dateKey, uid } from '../domain/model'
+import { reminderKey, writeLocal } from './db'
 
 export type ReminderPermission = NotificationPermission | 'unsupported'
 
@@ -50,11 +51,38 @@ async function display(stillActive: () => boolean) {
   return true
 }
 
+// A Web Lock alone does not ensure a second renderer sees the latest
+// localStorage value. Claim the day under an IndexedDB write transaction.
+// The time limit allows another tab to recover if the owner disappears.
+type Claim = { day: string; token?: string; expires?: number }
+
+async function reserve(key: string, day: string, token: string) {
+  return writeLocal(async (tx) => {
+    const store = tx.objectStore('sync')
+    const current: Claim | undefined = await store.get(key)
+    if (current?.day === day && (!current.token || (current.expires ?? 0) > Date.now()))
+      return false
+    await store.put({ day, token, expires: Date.now() + 20_000 }, key)
+    return true
+  })
+}
+
+async function complete(key: string, day: string, token: string, sent: boolean) {
+  return writeLocal(async (tx) => {
+    const store = tx.objectStore('sync')
+    const current: Claim | undefined = await store.get(key)
+    // A local reset or a newer claim wins over a late delivery result.
+    if (current?.token !== token) return
+    if (sent) await store.put({ day }, key)
+    else await store.delete(key)
+  })
+}
+
 // A failed delivery leaves the minute available for a retry. The account
 // identifier never goes into the notification or its click destination.
 export async function sendReminder(owner: string, schedule: string, stillActive: () => boolean) {
   if (reminderPermission() !== 'granted' || !schedule) return
-  const key = 'dayling.reminder.' + owner
+  const key = reminderKey(owner)
   const day = dateKey(Date.now())
   const valid = () =>
     stillActive() && scheduledMinute(Date.now()) === schedule && dateKey(Date.now()) === day
@@ -67,12 +95,22 @@ export async function sendReminder(owner: string, schedule: string, stillActive:
     }
     active.add(key)
     try {
-      if (!(await display(valid))) return
-      memory.set(key, day)
+      const token = uid()
+      // Keep the memory and localStorage fallbacks for restricted contexts.
+      const reserved = await reserve(key, day, token).catch(() => undefined)
+      if (reserved === false) return
+      let sent = false
       try {
-        localStorage.setItem(key, day)
-      } catch {
-        /* Private storage can be blocked. */
+        sent = await display(valid)
+        if (!sent) return
+        memory.set(key, day)
+        try {
+          localStorage.setItem(key, day)
+        } catch {
+          /* Private storage can be blocked. */
+        }
+      } finally {
+        if (reserved) await complete(key, day, token, sent).catch(() => {})
       }
     } finally {
       active.delete(key)

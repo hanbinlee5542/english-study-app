@@ -15,6 +15,7 @@ export const guest='guest'
 export type LocalHead={revision:number,generation:string,partitioned?:boolean}
 export type LocalSnapshot=LocalHead&{profile:Profile}
 export const headKey=(user:string)=>'local/'+user
+export const reminderKey=(user:string)=>'dayling.reminder.'+user
 export const emptyHead:LocalHead={revision:0,generation:''}
 export async function readLocal(user:string):Promise<LocalSnapshot>{
  const tx=(await db()).transaction(['profiles','sync'],'readonly')
@@ -91,8 +92,10 @@ export async function removeProfile(user:string){
    await tx.objectStore('profiles').delete(userRange(user))
    await tx.objectStore('sync').delete(user)
    await tx.objectStore('sync').delete(cloudHead(user))
+   await tx.objectStore('sync').delete(reminderKey(user))
    await tx.objectStore('sync').put({generation:uid(),revision:0},headKey(user))
  })
+ try{localStorage.removeItem(reminderKey(user))}catch{/* Storage may be blocked. */}
 }
 export function downloadFile(data:BlobPart,name:string,type='application/json'){
  const url=URL.createObjectURL(new Blob([data],{type}))

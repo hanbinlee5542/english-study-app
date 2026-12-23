@@ -170,3 +170,64 @@ test('T02 desktop delivery errors remain retryable before a worker becomes activ
   await expect.poll(() => read(page, 'dayling.reminder.guest')).toBe('2026-06-12')
   expect(await read(page, 'desktop')).toBe('2')
 })
+test('T02 serializes reminders with IndexedDB when the two tabs cannot share a localStorage marker or Web Locks',async({page,context})=>{
+  await fixture(context)
+  await context.addInitScript(()=>{
+    Object.defineProperty(navigator,'locks',{value:undefined})
+    const write=Storage.prototype.setItem
+    const read=Storage.prototype.getItem
+    Storage.prototype.setItem=function(k,v){
+      if(k.startsWith('dayling.reminder.'))throw new DOMException('Full','QuotaExceededError')
+      return write.call(this,k,v)
+    }
+    Storage.prototype.getItem=function(k){
+      if(k.startsWith('dayling.reminder.'))return null
+      return read.call(this,k)
+    }
+  })
+  await openSettings(page)
+  await toggle(page).click()
+  await expect(page.getByLabel('알림 시간')).toHaveValue('19:00')
+  const other=await context.newPage()
+  await openSettings(other)
+  await expect(toggle(other)).toBeChecked()
+  await page.clock.setFixedTime(day(12))
+  await Promise.all([focus(page),focus(other)])
+  await expect.poll(()=>read(page,'delivered')).toBe('1')
+  await other.reload()
+  await expect(toggle(other)).toBeChecked()
+  await focus(other)
+  // A new renderer must see the durable claim, including after reloading.
+  await other.evaluate(async()=>{
+    const registration=await navigator.serviceWorker.ready
+    if(!registration.active)throw Error('worker not ready')
+    await new Promise(resolve=>setTimeout(resolve,150))
+  })
+  expect(await read(page,'attempts')).toBe('1')
+  expect(await read(page,'delivered')).toBe('1')
+})
+test('T02 recovers the same minute after the tab holding a reservation disappears',async({page,context})=>{
+  await fixture(context)
+  await openSettings(page)
+  await toggle(page).click()
+  await expect(page.getByLabel('알림 시간')).toHaveValue('19:00')
+  const timestamp=day(12).getTime()
+  await page.evaluate(expires=>new Promise<void>((resolve,reject)=>{
+    const open=indexedDB.open('dayling')
+    open.onerror=()=>reject(open.error)
+    open.onsuccess=()=>{
+      const tx=open.result.transaction('sync','readwrite')
+      tx.objectStore('sync').put({day:'2026-06-12',token:'closed-tab',expires},'dayling.reminder.guest')
+      tx.oncomplete=()=>{open.result.close();resolve()}
+      tx.onabort=()=>reject(tx.error)
+    }
+  }),timestamp+20000)
+  await page.clock.setFixedTime(timestamp)
+  await focus(page)
+  await page.evaluate(()=>navigator.locks.request('dayling.reminder.guest',()=>{}))
+  expect(await read(page,'attempts')).toBeNull()
+  await page.clock.setFixedTime(timestamp+21000)
+  await focus(page)
+  await expect.poll(()=>read(page,'delivered')).toBe('1')
+  expect(await read(page,'attempts')).toBe('1')
+})

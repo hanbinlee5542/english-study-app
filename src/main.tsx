@@ -16,6 +16,7 @@ import { Dialog,LinkRow } from './ui/primitives'
 import { SettingsPage, Reminders } from './ui/Settings'
 import './styles/pages.css'
 import './styles/library.css'
+import './styles/study.css'
 
 const Learn=lazy(()=>import('./ui/Learn').then(m=>({default:m.Learn})))
 const Study=lazy(()=>import('./ui/Study').then(m=>({default:m.Study})))
@@ -100,7 +101,7 @@ function Overlay(){
 function App(){
  const {route,message,overlay,saveError,profile}=useApp()
  useEffect(()=>{document.title=titles[route.page]+' · Dayling'},[route.page])
- const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards/>,player:<Cards/>}
+ const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards key="cards"/>,player:<Cards key="player"/>}
  const content=pagesMap[route.page]
  return <>
  {!!missingContent.length&&<div className="warning" role="status">{missingContent.join(', ')} 자료를 받지 못했어요. 연결 후 새로고침하면 다시 받아요. <button onClick={()=>location.reload()}>다시 시도</button></div>}

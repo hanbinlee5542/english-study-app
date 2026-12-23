@@ -5,6 +5,7 @@ import { type Item,type Question,type Attempt,labels } from '../domain/model'
 import {findWord} from '../content/forms'
 import {alignment,solutions,normalize,semanticDifference} from '../domain/grade'
 import {adjust} from '../domain/session'
+import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
 
 export function Explanation({item,expanded=false}:{item:Item,expanded?:boolean}){
@@ -17,7 +18,7 @@ export function Explanation({item,expanded=false}:{item:Item,expanded?:boolean})
   {!expanded&&<button className="spread expand" aria-expanded={open} onClick={()=>setOpen(!open)}><BookOpen size={18}/>자세한 해설<ChevronDown size={18}/></button>}
   {open&&<div className="explain-body stack">
    {item.ipa&&<p>{item.pos} · /{item.ipa}/</p>}
-   {item.tip&&<p><strong>{item.grammar||'학습 팁'}</strong>{item.tip}</p>}
+   {item.tip&&<div><p><strong>{item.grammar||'학습 팁'}</strong>{item.tip}</p>{item.grammar&&<GrammarLink name={item.grammar}/>}</div>}
    {item.example&&<div><strong>예문</strong><div className="row"><span lang="en">{item.example}</span><Listen phrase={item.example}/></div><p className="sub">{item.exampleKo}</p></div>}
    {item.related&&<p><strong>관련 표현</strong>{item.related}</p>}
    {item.alt?.length?<p><strong>이렇게도 말해요</strong>{item.alt.join(' · ')}</p>:null}

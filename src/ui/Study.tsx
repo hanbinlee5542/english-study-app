@@ -4,7 +4,8 @@ import {useApp,useStudyTimer} from '../app'
 import {edit,submit,next,recordsFor,finish} from '../domain/session'
 import {summarize,independent} from '../domain/progress'
 import {grades,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
-import {asWords,solutions} from '../domain/grade'
+import {asWords} from '../domain/grade'
+import {hintsFor} from '../domain/hints'
 import {inSense} from '../domain/senses'
 import {question} from '../domain/plan'
 import {say,silence} from '../voice'
@@ -12,7 +13,6 @@ import {Dialog,Empty,Listen} from './primitives'
 import {Feedback} from './Feedback'
 import {Speak} from './Speak'
 import {Picture} from './Picture'
-import '../styles/study.css'
 
 export function Study(){
  const {profile,route,items,go}=useApp()
@@ -57,24 +57,27 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   setPlaying(true)
   say(item.en,prefs,{speed}).then(completed=>{if(completed)setHeard(true)}).catch(()=>setAudioError(true)).finally(()=>setPlaying(false))
  }
+ const flushTime=useStudyTimer(!modal&&!overlay,s.id,a?undefined:q.id)
  const fallback=()=>{
+  flushTime()
   silence()
   const type=q.type==='listen'?'choice':item.level<3?'spelling':'write'
   const replacement=question(item,type,bank,q.retry)
   const queue=s.queue.map(x=>x.id===q.id?{...replacement,backup:q.type}:x)
-  save({queue,draft:'',order:[],hints:[]})
+  save({queue,draft:'',order:[],activeSeconds:0})
  }
  const confirm=(reveal=false)=>{
    if(a) {
     if(!canSubmit)return
+    flushTime()
     update(v=>next(v,s.id,a.id,bank))
    }else if(ready||reveal){
+    flushTime()
     update(v=>submit(v,s.id,q.id,item,reveal))
     setHintPanel(false)
    }
    window.scrollTo(0,0)
  }
- useStudyTimer(s.id,!modal&&!overlay)
  useEffect(()=>{
   if(!a&&!assessment&&(listening||visible&&prefs.playQuestion))play()
   if(a&&!assessment&&prefs.playAnswer)play()
@@ -89,7 +92,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   const onKey=(e:KeyboardEvent)=>{
     if(modal||overlay||e.isComposing||e.keyCode===229||e.repeat||document.querySelector('dialog[open]'))return
     const typing=e.target instanceof HTMLTextAreaElement||e.target instanceof HTMLInputElement
-    if(e.key==='Escape'){setModal('exit');return}
+    if(e.key==='Escape'){e.preventDefault();silence();setModal('exit');return}
     if(!typing&&!a&&choice&&/^[1-4]$/.test(e.key))draft(q.choices[Number(e.key)-1])
     if(e.key==='Enter'&&!e.shiftKey&&!(e.target instanceof HTMLButtonElement&&e.target!==submitButton.current)){
      e.preventDefault()
@@ -102,13 +105,13 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   return ()=>window.removeEventListener('keydown',onKey)
  })
  const paused=()=>{silence();setModal('exit')}
- const end=()=>{update(v=>finish(v,s.id));setModal(null);go('result',s.id)}
+ const end=()=>{flushTime();update(v=>finish(v,s.id));setModal(null);go('result',s.id)}
  return <main className="study-shell">
    <header className="study-nav">
     <button className="icon" onClick={paused} aria-label="학습 나가기"><X/></button>
     <div className="progress-track" role="progressbar" aria-label="학습 진행도" aria-valuenow={Math.round((idx+Number(!!a&&!q.retry))/s.total*100)}><span style={{width:((idx+Number(!!a&&!q.retry))/s.total*100)+'%'}}/></div>
     <strong>{count}{s.mode!=='endless'&&<small> / {s.total}</small>}</strong>
-    <button className="icon" onClick={()=>setModal('help')} aria-label="단축키 도움말"><HelpCircle size={21}/></button>
+    <button className="icon" onClick={()=>{silence();setModal('help')}} aria-label="단축키 도움말"><HelpCircle size={21}/></button>
    </header>
    <article className="exercise paper">
     <div className="badges"><span className="tag">{assessment?'어휘 진단':q.retry===1?'다시 연습':q.retry===2?'마무리 복습':'Lv. '+item.level}</span>
@@ -132,7 +135,8 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
         s.order.map(i=><button key={i} onClick={()=>save({order:s.order.filter(x=>x!==i)})}>{words[i]}</button>)}</div>
        <div className="word-pool">{q.words.map(i=><button key={i} disabled={s.order.includes(i)} onClick={()=>save({order:[...s.order,i]})}>{words[i]}</button>)}
        <button className="undo" onClick={()=>save({order:[]})} aria-label="다시 배열하기"><Undo2 size={17}/></button></div>
-      </div>:spoken?<Speak answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={1000} value={s.draft} onChange={e=>draft(e.target.value)} placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
+      </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={1000} value={s.draft} onChange={e=>draft(e.target.value)} placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
+     {!spoken&&!choice&&q.type!=='meaning'&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(s.draft)&&<small className="sub" role="status">영어로 답하는 문제예요. 키보드의 한/영 또는 지구본 버튼으로 바꿀 수 있어요.</small>}
      {listening&&<button className="text-action" onClick={fallback}><Keyboard size={18}/> 입력 문제로 바꾸기</button>}
      {!assessment&&(!listening||heard)&&<Hints s={s} item={item} q={q} expanded={hintPanel} setExpanded={setHintPanel} reveal={()=>confirm(true)}/>}
     </>}
@@ -148,7 +152,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
 }
 function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Question,expanded:boolean,setExpanded:(open:boolean)=>void,reveal:()=>void}){
  const {update,profile:p}=useApp()
- const goal=solutions(item,q)[0]
+ const hint=hintsFor(item,q)
  const more=s.hints.filter(v=>v==='글자').length
  const words=s.hints.filter(v=>v==='단어').length
  const has=(k:string)=>s.hints.includes(k)
@@ -156,20 +160,24 @@ function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Que
    update(v=>edit(v,s.id,{hints:[...s.hints,key]}))
    if(key==='음성')void say(item.en,p.prefs).catch(()=>{})
  }
- const canPlay=['spelling','blank','write','speak'].includes(q.type)
  return <div className="hint-box">
   <button className="text-action" onClick={()=>setExpanded(!expanded)} aria-expanded={expanded}><Lightbulb size={17}/> {expanded?'힌트 닫기':'힌트 보기'}{s.hints.length>0&&' · 사용함'}</button>
   {expanded&&<div className="stack tight"><div className="chips">
-    <button onClick={()=>useHint('글자')} disabled={more>=goal.length}>{more?'다음 글자':'첫 글자'}</button>
-    <button onClick={()=>useHint('길이')} disabled={has('길이')}>글자 수</button>
-    {goal.includes(' ')&&<button onClick={()=>useHint('단어')} disabled={words>=asWords(goal).length}>단어 공개</button>}
-    {canPlay&&<button onClick={()=>useHint('음성')}>발음 듣기</button>}
-    {item.example&&<button onClick={()=>useHint('예문')} disabled={has('예문')}>예문</button>}
-    {item.tip&&<button onClick={()=>useHint('팁')} disabled={has('팁')}>학습 팁</button>}
+    {!!hint.letters.length&&<button onClick={()=>useHint('글자')} disabled={more>=hint.letters.length}>{more?'다음 글자':'첫 글자'}</button>}
+    {!!hint.length&&<button onClick={()=>useHint('길이')} disabled={has('길이')}>글자 수</button>}
+    {!!hint.words.length&&<button onClick={()=>useHint('단어')} disabled={words>=hint.words.length}>단어 공개</button>}
+    {hint.audio&&<button onClick={()=>useHint('음성')}>발음 듣기</button>}
+    {hint.meaning&&<button onClick={()=>useHint('뜻')} disabled={has('뜻')}>일부 뜻</button>}
+    {hint.grammar&&<button onClick={()=>useHint('문법')} disabled={has('문법')}>문법</button>}
+    {hint.example&&<button onClick={()=>useHint('예문')} disabled={has('예문')}>예문</button>}
+    {hint.tip&&<button onClick={()=>useHint('팁')} disabled={has('팁')}>학습 팁</button>}
     <button onClick={reveal}>정답 보기</button>
    </div>
-   {!!more&&<p>{goal.slice(0,more)}…</p>}{has('길이')&&<p>공백 포함 {goal.length}글자</p>}
-   {!!words&&<p>{asWords(goal).slice(0,words).join(' ')}…</p>}{has('예문')&&<p>{item.example}</p>}{has('팁')&&<p>{item.tip}</p>}
+   {!!more&&!!hint.letters.length&&<p>{hint.letters[Math.min(more,hint.letters.length)-1]}…</p>}{has('길이')&&!!hint.length&&<p>공백 포함 {hint.length}글자</p>}
+   {!!words&&!!hint.words.length&&<p>{hint.words.slice(0,words).join(' ')}…</p>}
+   {has('뜻')&&hint.meaning&&<p>{hint.meaning}</p>}
+   {has('문법')&&hint.grammar&&<p>{hint.grammar}</p>}
+   {has('예문')&&hint.example&&<p>{hint.example}</p>}{has('팁')&&hint.tip&&<p>{hint.tip}</p>}
    <small>힌트 사용과 정답 공개는 복습 일정에 반영돼요.</small>
   </div>}
  </div>

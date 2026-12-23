@@ -1,21 +1,14 @@
 import { useEffect, useState } from 'react'
-import { BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, ChevronDown, Pencil } from 'lucide-react'
+import { BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil } from 'lucide-react'
 import { useApp } from '../app'
 import { emptyMeta, grades,mastery,skills,taskLabel, type Item,type Task } from '../domain/model'
 import { nextLabel,summarize } from '../domain/progress'
 import { shuffle } from '../domain/plan'
-import { grammar } from '../content/grammar'
+import {Grammar} from './Grammar'
 import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
 import { Explanation } from './Feedback'
 import { ImportDialog,ExportDialog } from './Import'
 
-function Grammar({query}:{query:string}){
- const list=grammar.filter(row=>row.join(' ').toLowerCase().includes(query.toLowerCase().trim()))
- return list.length?<div className="grammar-list">{list.map(([title,structure,description,sample,ko])=>
-  <details key={title}><summary>{title}<ChevronDown size={18}/></summary>
-  <div className="stack tight"><strong className="accent">{structure}</strong><p>{description}</p>
-  <div className="row"><span lang="en">{sample}</span><Listen phrase={sample}/></div><small>{ko}</small></div></details>)}</div>:<Empty icon={<Search/>} title="검색 결과가 없어요" note="다른 문법 이름이나 영어 표현으로 검색해 보세요."/>
-}
 
 const tabs=['저장한 표현','단어','문장','즐겨찾기','문법 사전','전체 자료']
 export function Words(){

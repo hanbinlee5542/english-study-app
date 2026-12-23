@@ -96,7 +96,7 @@ function DataSettings(){
  const backup=()=>downloadFile(JSON.stringify(profile),'Dayling-backup-'+dateKey()+'.json')
  function replace(value:Profile){
    update(()=>value);setReset(false);setPending(null)
-   sessionStorage.removeItem('playlist')
+   try{sessionStorage.removeItem('playlist');sessionStorage.removeItem('last-playing')}catch{/* unavailable */}
    notify(reset?'기기 기록을 초기화했어요.':'학습 기록을 복원했어요.')
    go('home')
  }

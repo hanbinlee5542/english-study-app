@@ -1,8 +1,9 @@
-export const grammar=[
+export type GrammarEntry=[title:string,structure:string,description:string,example:string,translation:string]
+export const grammar:GrammarEntry[]=[
  ['문장 구조','주어 + 동사 + 목적어','누가 무엇을 하는지 주어와 동사로 시작해요. 행동의 대상이 있으면 동사 뒤에 놓아요.','I read a book.','저는 책을 읽어요.'],
  ['be동사','주어 + am / are / is + 상태','I에는 am, you와 복수에는 are, he·she·it에는 is를 붙여요. 형용사가 어떤 상태인지 설명해요.',"I'm hungry.",'배가 고파요.'],
  ['현재 시제','주어 + 동사원형 / 동사-s','습관과 일반적인 사실에 써요. he·she·it처럼 3인칭 단수 주어 뒤에서는 보통 -s를 붙여요.','She takes the bus every day.','그녀는 매일 버스를 타요.'],
- ['현재진행','am / are / is + 동사-ing','지금 일어나고 있거나 현재 진행 중인 일을 말해요.','They are making dinner.','그들은 저녁을 준비하고 있어요.'],
+ ['현재진행형','am / are / is + 동사-ing','지금 일어나고 있거나 현재 진행 중인 일을 말해요.','They are making dinner.','그들은 저녁을 준비하고 있어요.'],
  ['현재완료','have / has + 과거분사','과거의 일이 지금과 연결될 때 써요. 완료된 정확한 과거 시점을 말할 때는 보통 과거형을 사용해요.',"I've lost my keys.",'열쇠를 잃어버려서 지금 없어요.'],
  ['현재완료진행','have / has been + 동사-ing','과거부터 이어진 활동 자체나 지속 기간을 강조해요.',"I've been waiting for an hour.",'한 시간째 기다리고 있어요.'],
  ['과거완료','had + 과거분사','과거의 한 시점을 기준으로 그보다 먼저 일어난 일을 표현해요.','The bus had already left when I arrived.','제가 도착했을 때 버스는 이미 떠났어요.'],
@@ -18,5 +19,29 @@ export const grammar=[
  ['조건문','If + 현재형, 주어 + will / can + 동사','미래의 실제 가능한 조건에는 if 절에 현재형을 사용해요.',"If it rains, I'll stay home.",'비가 오면 집에 있을게요.'],
  ['간접의문문','의문사 + 주어 + 동사','질문을 다른 문장에 넣을 때 주어와 동사의 순서에 유의해요.','Do you know where she lives?','그녀가 어디에 사는지 아세요?'],
  ['양보절','Although / Even though + 절','예상과 어긋나는 결과 앞에 배경을 제시해요. 같은 문장의 주절에 but을 겹쳐 쓰지 않아요.','Although it was cold, I went out.','추웠지만 밖에 나갔어요.'],
- ['도치','부정어구 + 조동사 + 주어 + 동사','부정어구를 앞으로 보내 강조할 때 조동사와 주어의 순서가 바뀌어요.','Never have I seen such a view.','이런 풍경은 처음 봐요.']
+ ['도치','부정어구 + 조동사 + 주어 + 동사','부정어구를 앞으로 보내 강조할 때 조동사와 주어의 순서가 바뀌어요.','Never have I seen such a view.','이런 풍경은 처음 봐요.'],
+ ['과거 시제','주어 + 동사의 과거형','과거에 끝난 일을 이야기해요. 규칙동사에는 보통 -ed를 붙이고 go처럼 불규칙한 동사는 따로 익혀요.','We went to the park yesterday.','어제 공원에 갔어요.'],
+ ['과거진행형','was / were + 동사-ing','과거 특정 시각에 하고 있던 일을 말해요. I was wondering은 지금 하는 부탁을 부드럽게 꺼낼 때도 써요.','I was cooking when you called.','전화했을 때 저는 요리하고 있었어요.'],
+ ['미래 표현','will / be going to + 동사원형','말하는 순간에 결정한 일이나 약속에는 will을 많이 써요. 이미 세운 계획은 be going to로 말할 수 있어요.',"I'll call you tonight.",'오늘 밤에 전화할게요.'],
+ ['명사구','(관사) + (형용사) + 명사','사람이나 사물을 가리키는 말들을 한 덩어리로 묶어요. 수량이나 종류가 드러나도록 명사 앞뒤에 정보를 더할 수 있어요.','A glass of cold water would be nice.','찬물 한 잔이면 좋겠어요.'],
+ ['동사구','동사 + 목적어·부사 등','행동과 그에 딸린 말을 묶어서 익혀요. 시제와 주어에 따라 앞의 동사형이 달라져요.','She takes care of the dog.','그녀는 개를 돌봐요.'],
+ ['명령문','동사원형 / Don’t + 동사원형','상대에게 행동을 요청할 때 보통 주어 you를 생략해요. please를 덧붙이면 부탁을 부드럽게 할 수 있어요.','Please close the door.','문을 닫아 주세요.'],
+ ['요청 표현','명사구 + please / Could I have …?','가게에서 원하는 것을 말하고 please를 붙이면 짧게 주문할 수 있어요. 문장으로 주문할 때는 Could I have를 써 보세요.','Two tickets, please.','표 두 장 주세요.'],
+ ['제안','Let’s + 동사원형 / How about + 동사-ing?','같이 무언가를 하자고 제안해요. Let’s 뒤에 to를 붙이지 않아요.',"Let's eat outside.",'밖에서 먹자.'],
+ ['의문문','의문사 + be동사 + 주어?','무엇을 묻는지 먼저 말하고 be동사와 주어의 순서를 바꿔요. 일반동사의 현재형을 물을 때는 보통 do나 does를 써요.','Where is my phone?','내 휴대폰은 어디에 있지?'],
+ ['관사','a / an / the + 명사','처음 언급한 하나의 대상을 a나 an으로 소개해요. 특정한 대상을 함께 알고 있다면 the를 써요.','I found a key. The key was under my chair.','열쇠 하나를 찾았어요. 그 열쇠는 의자 밑에 있었어요.'],
+ ['존재 표현','There is / are + 명사','무엇이 있음을 처음 소개할 때 써요. 뒤에 나오는 명사가 단수이면 is, 복수이면 are를 써요.','There are three chairs in the room.','방에 의자가 세 개 있어요.'],
+ ['형용사','형용사 + 명사 / 주어 + 연결동사 + 형용사','명사 앞 또는 be, seem, look 같은 동사 뒤에서 성질이나 상태를 설명해요.','The soup smells good.','수프 냄새가 좋아요.'],
+ ['부사','주어 + 빈도부사 + 일반동사','부사는 동작의 빈도나 방식, 시간 등을 덧붙여요. usually 같은 빈도부사는 보통 일반동사 앞, be동사 뒤에 와요.','I usually walk to work.','저는 보통 걸어서 출근해요.'],
+ ['접속사','절 + and / but / so + 절','비슷한 내용을 이을 때는 and, 대조할 때는 but, 결과를 말할 때는 so를 써요.','It was late, so we took a taxi.','늦은 시간이라 택시를 탔어요.'],
+ ['이유 부사절','주절 + because + 주어 + 동사','왜 그랬는지 설명하는 절을 because로 연결해요. 명사로 이유를 말할 때는 because of를 쓸 수 있어요.','I turned on the light because it was dark.','어두워서 불을 켰어요.'],
+ ['시간 부사절','when / while / as soon as + 주어 + 동사','행동의 시점이나 순서를 말해요. 미래의 일을 나타내는 시간 부사절에는 보통 현재형을 써요.',"I'll text you when I arrive.",'도착하면 문자할게요.'],
+ ['간접화법','주어 + said (that) + 절','누군가 한 말을 자신의 관점에서 전해요. 과거의 말을 전할 때 인칭이나 시제, 시간 표현이 달라질 수 있어요.','He said he was ready.','그는 준비가 됐다고 했어요.'],
+ ['명사절','that / what / whether + 절','문장이 다른 문장 안에서 주어나 목적어 같은 명사 역할을 해요. what은 보통 ‘~하는 것’으로 해석해요.','What you said helped me.','네가 한 말이 내게 도움이 됐어.'],
+ ['주어와 동사','주어의 수 + 알맞은 동사형','주어와 동사 사이에 꾸미는 말이 길어도 핵심 명사가 단수인지 복수인지 먼저 살펴보세요.','The box of letters is on the desk.','편지가 든 상자는 책상 위에 있어요.'],
+ ['병렬 구조','A and B / both A and B','같은 역할을 하는 단어나 구를 연결할 때는 형태도 나란히 맞춰요.','I enjoy reading and writing.','저는 읽는 것과 쓰는 것을 즐겨요.'],
+ ['구동사','동사 + 부사·전치사','동사에 짧은 말이 더해져 하나의 뜻을 이루어요. turn off처럼 분리할 수 있는 표현은 대명사를 가운데에 놓아요.','Please turn it off.','그걸 꺼 주세요.'],
+ ['생략','(공통되거나 분명한 말) + 핵심 표현','상황상 뜻이 분명한 말은 가벼운 대화에서 생략하기도 해요. 완전한 문장과 함께 익혀 보세요.','Ready to go?','갈 준비 됐어?']
 ]
+
+export const grammarIndex=new Map(grammar.map(entry=>[entry[0],entry]))

@@ -1,5 +1,6 @@
 import {expect,it} from 'vitest'
 import {readFileSync} from 'node:fs'
+import {grammarIndex,grammar} from '../src/content/grammar'
 import {decodeLessons} from '../src/content/lessons'
 import {baseItems,loadLexicon,loadLessons} from '../src/content/bank'
 import {itemSchema,initialConfig,initialProfile,levels,profileSchema} from '../src/domain/model'
@@ -29,6 +30,12 @@ it('validates all content and stable IDs',()=>{
  for(const [n,name] of levels.entries())expect(baseItems.filter(i=>i.level===n+1).length,name).toBeGreaterThanOrEqual(10)
 })
 
+it('C06 links selected grammar topics to a definition and a bilingual example',()=>{
+ expect(grammarIndex.size).toBe(grammar.length)
+ expect(grammar.every(row=>row.length===5&&row.every(t=>!!t.trim()))).toBe(true)
+ const labels=new Set(baseItems.filter(item=>item.level>=3).map(item=>item.grammar))
+ expect([...labels].filter(name=>!name||!grammarIndex.has(name))).toEqual([])
+})
 it('P01 separates senses across topics, restoration, grading and retries',()=>{
  const basic=baseItems.find(i=>i.en==='bank')!
  const river=filterItems([basic],{...initialConfig,topic:'자연',grade:3})[0]

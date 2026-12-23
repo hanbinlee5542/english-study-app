@@ -1,9 +1,12 @@
-import {createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode} from 'react'
+import {createContext, useCallback, useContext, useEffect, useMemo, useLayoutEffect, useRef, useState, type ReactNode} from 'react'
 import {baseItems,withUserItems} from './content/bank'
-import {type Profile,type Prefs,type Item,type Meta, type Task,type Session,emptyMeta,dateKey,uid} from './domain/model'
+import {type Profile,type Prefs,type Item,type Meta, type Task,type Session,emptyMeta,uid} from './domain/model'
+import {creditTime,StudyClock,type TimeTarget} from './domain/activity'
 import {buildProgress} from './domain/progress'
 import {begin,setSession} from './domain/session'
 import {question,testQuestion,type StudyPlan} from './domain/plan'
+import {silence} from './voice'
+import {rememberList} from './storage/player'
 import {saveProfile} from './storage/db'
 import {localAccount,useSync,type Account} from './storage/cloud'
 
@@ -75,26 +78,20 @@ function useController(initial:Profile,account:Account,temporary:boolean){
  const openList=(list:Item[],view:'cards'|'player')=>{
   const ids=list.map(i=>i.id)
   setPlaylist(ids)
-  try{sessionStorage.setItem('playlist',JSON.stringify(ids))}catch{ /* memory fallback */ }
+  rememberList(account.id,view,ids)
   setOverlay(null)
   go(view)
  }
  const timerKey=useRef(uid())
- const tick=useCallback((id:string,seconds:number)=>{
-  if(seconds<=0)return
-  const key=dateKey()+'-'+timerKey.current
-  update(p=>{
-    const s=p.sessions[id]
-    const sessions=!s||s.finished||s.submitted?p.sessions:{...p.sessions,[id]:{...s,activeSeconds:s.activeSeconds+seconds}}
-    return {...p,sessions,seconds:{...p.seconds,[key]:(p.seconds[key]??0)+seconds}}
-  })
+ const tick=useCallback((days:Record<string,number>,target?:TimeTarget)=>{
+  update(p=>creditTime(p,timerKey.current,days,target))
  },[update])
  useEffect(()=>{
   const onRoute=()=>{
    setRoute(getRoute())
    setOverlay(null)
    window.scrollTo(0,0)
-   window.speechSynthesis?.cancel()
+   silence()
   }
   const check=()=>setOnline(navigator.onLine)
   const clock=window.setInterval(()=>setTime(Date.now()),15000)
@@ -140,32 +137,41 @@ export function useApp(){
  if(!ctx)throw Error('Missing provider')
  return ctx
 }
-export function useStudyTimer(id:string,enabled:boolean){
+export function useStudyTimer(enabled:boolean,session?:string,question?:string){
  const {tick}=useApp()
- useEffect(()=>{
+ const current=useRef<StudyClock|null>(null)
+ useLayoutEffect(()=>{
   if(!enabled)return
-  let last=performance.now(),active=last,pending=0
-  function flush(){
-   if(pending>=.1){tick(id,Math.round(pending*10)/10);pending=0}
-  }
-  function count(){
-    const now=performance.now()
-    if(!document.hidden&&now-active<60000&&now-last<4000) pending+=(now-last)/1000
-    last=now
-    if(pending>=5)flush()
-  }
-  const signal=()=>{count();active=performance.now()}
-  const onHide=()=>{if(document.hidden)flush();else signal()}
-  const interval=window.setInterval(count,1000)
-  for(const event of ['pointerdown','keydown','touchstart','scroll'])window.addEventListener(event,signal,{passive:true})
-  document.addEventListener('visibilitychange',onHide)
-  window.addEventListener('pagehide',flush)
+  const target=session&&question?{session,question}:undefined
+  const clock=new StudyClock(performance.now(),!document.hidden,days=>tick(days,target))
+  current.current=clock
+  const pulse=()=>clock.advance(performance.now())
+  const signal=()=>clock.interact(performance.now())
+  const suspend=()=>clock.setRunning(false,performance.now())
+  const resume=()=>clock.setRunning(!document.hidden,performance.now())
+  const interval=window.setInterval(pulse,1000)
+  const events=['pointerdown','keydown','touchstart','scroll','input']
+  for(const event of events)window.addEventListener(event,signal,{passive:true})
+  window.addEventListener('blur',suspend)
+  window.addEventListener('focus',resume)
+  window.addEventListener('pagehide',suspend)
+  window.addEventListener('pageshow',resume)
+  document.addEventListener('visibilitychange',resume)
   return ()=>{
     clearInterval(interval)
-    count();flush()
-    for(const event of ['pointerdown','keydown','touchstart','scroll'])window.removeEventListener(event,signal)
-    document.removeEventListener('visibilitychange',onHide)
-    window.removeEventListener('pagehide',flush)
+    current.current=null
+    for(const event of events)window.removeEventListener(event,signal)
+    window.removeEventListener('blur',suspend)
+    window.removeEventListener('focus',resume)
+    window.removeEventListener('pagehide',suspend)
+    window.removeEventListener('pageshow',resume)
+    document.removeEventListener('visibilitychange',resume)
+    suspend()
   }
- },[tick,id,enabled])
+ },[tick,session,question,enabled])
+ return useCallback(()=>{
+    const clock=current.current
+    clock?.advance(performance.now())
+    clock?.flush()
+ },[])
 }

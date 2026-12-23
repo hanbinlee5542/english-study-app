@@ -1,62 +1,68 @@
-import {useEffect,useRef,useState} from 'react'
+import {useEffect,useMemo,useRef,useState} from 'react'
 import {ArrowLeft,ChevronLeft,ChevronRight,Pause,Play,RotateCcw,Shuffle} from 'lucide-react'
 import {useApp,useStudyTimer} from '../app'
 import { type Item } from '../domain/model'
 import {shuffle} from '../domain/plan'
 import {say,silence,voices} from '../voice'
+import {elapsedByDay} from '../domain/activity'
+import {rememberList,rememberedList,readPosition,rememberPosition} from '../storage/player'
 import {Empty,Listen,Save,Toggle} from './primitives'
-function restored():string[]{
- try{return JSON.parse(sessionStorage.getItem('playlist')??'[]')}catch{return []}
-}
 export function Cards(){
- const {route,playlist,items,go,profile,changePrefs,setOverlay,notify}=useApp()
+ const {route,playlist,items,go,profile,changePrefs,setOverlay,notify,tick,cloud,overlay}=useApp()
  const audio=route.page==='player'
- const [ids,setIds]=useState(playlist.length?playlist:restored)
- const list=ids.map(id=>items.get(id)).filter((i):i is Item=>!!i)
- const [position,setPosition]=useState(()=>{
-  const val=Number(sessionStorage.getItem('last-playing')||0)
-  return audio&&!playlist.length&&val>=0&&val<list.length?val:0
+ const view=audio?'player':'cards'
+ const owner=cloud.user.id
+ const [ids,setIds]=useState(()=>{
+  const prior=rememberedList(owner,view)
+  return prior.length?prior:playlist
  })
+ const list=useMemo(()=>ids.map(id=>items.get(id)).filter((i):i is Item=>!!i),[ids,items])
+ const [position,setPosition]=useState(()=>audio?readPosition(owner,list.map(i=>i.id)):0)
  const [flip,setFlip]=useState(false),[playing,setPlaying]=useState(false)
  const [finished,setFinished]=useState(false),[ko,setKo]=useState(false)
  const [marker,setMarker]=useState([0,0])
  const [review,setReview]=useState<string[]>([])
  const item=list[position]
  const touch=useRef(0)
- useStudyTimer('',audio?playing:true)
+ useStudyTimer(!audio&&!finished&&!!item&&!overlay)
  function seek(i:number){
-  if(i===position&&!finished)return
+  if(i<0||i===position&&!finished)return
   silence()
   setFlip(false)
+  if(audio)rememberPosition(owner,list[i]?.id)
   if(i>=list.length){setPlaying(false);setFinished(true)}
   else{setFinished(false);setPosition(Math.max(0,i))}
  }
  useEffect(()=>{
    if(!playing||!audio||!item)return
    let live=true
-   try{sessionStorage.setItem('last-playing',String(position))}catch{/* keep listening */}
+   rememberPosition(owner,item.id)
+   const elapsed=(ms:number)=>tick(elapsedByDay(ms))
+   const interrupted=()=>{if(live)setPlaying(false)}
+   window.addEventListener('pagehide',interrupted)
    const run=async()=>{
     const prefs=profile.prefs
-    const english=()=>say(item.en,prefs,{boundary:(start,length)=>{if(live)setMarker([start,start+length])}})
+    const english=()=>say(item.en,prefs,{elapsed,chunks:item.chunks?.map(([part])=>part),boundary:(start,length)=>{if(live)setMarker([start,start+length])}})
     const delay=(n:number)=>new Promise<void>(r=>setTimeout(r,n))
     setKo(false)
-    if(!await english()||!live)return
+    if(!await english()||!live){interrupted();return}
     setMarker([0,0])
     if(prefs.bilingual&&item.ko){
       setKo(true)
       if(voices(true).length){
-       if(!await say(item.ko,prefs,{ko:true,once:true})||!live)return
+       if(!await say(item.ko,prefs,{ko:true,once:true,elapsed})||!live){interrupted();return}
       }else await delay(Math.max(1400,item.ko.length*120))
       if(!live)return
       setKo(false)
-      if(!await english()||!live)return
+      if(!await english()||!live){interrupted();return}
     }
+    setMarker([0,0])
     await delay(500)
     if(live)seek(position+1)
    }
    run().catch(()=>{if(live){setPlaying(false);notify('음성 재생이 중단됐어요. 이 표현에서 다시 시작할 수 있어요.')}})
-   return ()=>{live=false;silence();setMarker([0,0]);setKo(false)}
- },[playing,position,item?.id,profile.prefs.bilingual])
+   return ()=>{live=false;window.removeEventListener('pagehide',interrupted);silence();setMarker([0,0]);setKo(false)}
+ },[audio,playing,position,item?.id,profile.prefs.bilingual,owner,tick])
  useEffect(()=>{
    const handler=(e:KeyboardEvent)=>{
     if(document.querySelector('dialog[open]')||e.target instanceof HTMLInputElement)return
@@ -72,9 +78,9 @@ export function Cards(){
  })
  const reset=(newIds:string[])=>{
   setIds(newIds);setPosition(0);setFinished(false);setReview([]);setFlip(false)
-  try{sessionStorage.setItem('playlist',JSON.stringify(newIds))}catch{/* no persistence */}
+  rememberList(owner,view,newIds,true)
  }
- const exit=()=>go('words')
+ const exit=()=>{silence();go('words')}
  if(!item)return <div className="center paper"><Empty icon={<RotateCcw/>} title="학습할 표현이 없어요" note="단어장에서 표현을 선택해 주세요."><button onClick={exit} className="secondary">단어장으로</button></Empty></div>
  return <main className="study-shell">
    <header className="study-nav"><button className="icon" aria-label="단어장으로" onClick={exit}><ArrowLeft/></button><strong>{audio?'연속 듣기':'플래시카드'}</strong><div className="progress-track"><span style={{width:((position+1)/list.length*100)+'%'}}/></div>

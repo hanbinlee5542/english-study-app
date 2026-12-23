@@ -15,8 +15,8 @@ const handpicked:Item[]=[
  ...parse(words).map(([level,grade,topic,en,ko,meanings,example,exampleKo,tip,ipa,pos,related,alt])=>({
   id:itemId(en),en,ko,level:+level,grade:+grade,topic,meanings:meanings?.split(',').filter(Boolean),example,exampleKo,tip,ipa,pos,related,alt:alt?.split(',')
  })),
- ...parse(phrases).map(([level,grade,topic,en,ko,tip,alt,picture,keywords])=>({
-  id:itemId(en),en,ko,level:+level,grade:+grade,topic,tip,alt:alt?.split(',').filter(Boolean),picture,keywords:keywords?.split(',')
+ ...parse(phrases).map(([level,grade,topic,en,ko,tip,alt,picture,keywords,grammar])=>({
+  id:itemId(en),en,ko,level:+level,grade:+grade,topic,tip,grammar,alt:alt?.split(',').filter(Boolean),picture,keywords:keywords?.split(',')
  })),
  ...parse(long).map(([level,grade,topic,parts,ko,kParts,grammar,tip])=>{
    const en=parts.replaceAll('~','')

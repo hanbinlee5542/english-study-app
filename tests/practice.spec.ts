@@ -17,9 +17,10 @@ async function seed(page:Page,type:Task,item=getItem(type)){
  const s=begin('11종 채점',[q])
  const profile=setSession(initialProfile(),s)
  await page.addInitScript(()=>{
-  const w=window as unknown as {testSpeech:string,testSound:string[]}
+  const w=window as unknown as {testSpeech:string,testSound:string[],testAborts:number}
   w.testSpeech=''
   w.testSound=[]
+  w.testAborts=0
   Object.defineProperty(window,'SpeechSynthesisUtterance',{value:class {
    constructor(public text:string){}
   }})
@@ -31,9 +32,9 @@ async function seed(page:Page,type:Task,item=getItem(type)){
   Object.defineProperty(window,'SpeechRecognition',{value:class {
     onresult?:(event:unknown)=>void
     onend?:()=>void
-    start(){setTimeout(()=>{this.onresult?.({results:[[{transcript:w.testSpeech}]]});this.onend?.()},80)}
+    start(){if(w.testSpeech==='hold')return;setTimeout(()=>{this.onresult?.({results:[[{transcript:w.testSpeech}]]});this.onend?.()},80)}
     stop(){this.onend?.()}
-    abort(){}
+    abort(){w.testAborts++}
   }})
  })
  await page.goto('/')
@@ -120,4 +121,45 @@ for(const type of taskTypes)test('A09 '+type+' first submission, correction and 
  const attempts=Object.values(profile.attempts).sort((a,b)=>a.time-b.time)
  expect(attempts.map(a=>[a.type,a.result,a.retry])).toEqual([[type,deferred?'self':'wrong',0],[type,'correct',2]])
  expect(profile.sessions[id].finished).toBeTruthy()
+})
+test('V05, V06 — abort microphone on pause and keep transferred hints out of independent accuracy',async({page})=>{
+ const id=await seed(page,'speak')
+ await page.evaluate(()=>(window as unknown as {testSpeech:string}).testSpeech='hold')
+ await button(page,'힌트 보기').click()
+ await expect(page.locator('.hint-box')).not.toContainText('발음 듣기')
+ await button(page,'첫 글자').click()
+ await button(page,'말하기 시작').click()
+ await button(page,'동의하고 말하기').click()
+ await expect(button(page,'말하기 중지')).toBeVisible()
+ await page.keyboard.press('Escape')
+ await expect(page.getByRole('dialog')).toBeVisible()
+ await expect.poll(()=>page.evaluate(()=>(window as unknown as {testAborts:number}).testAborts)).toBe(1)
+ await button(page,'계속 학습하기').click()
+ await expect(button(page,'말하기 시작')).toBeVisible()
+ await expect(page.locator('.exercise')).not.toContainText(voice)
+ await button(page,'입력 문제로 바꾸기').click()
+ await page.getByLabel('내 답').fill('영어')
+ await expect(page.getByText(/키보드의 한/)).toBeVisible()
+ await page.getByLabel('내 답').fill(voice)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('힌트와 함께 맞혔어요!')
+ const p=await guest(page)
+ expect(p.attempts[p.sessions[id].submitted!]).toMatchObject({type:'write',rating:2,hint:true})
+ expect(Object.keys(p.attempts)).toHaveLength(1)
+})
+test('P07 — preserve the retry path when the browser reports an audio failure',async({page})=>{
+ const id=await seed(page,'dictate')
+ await page.evaluate(()=>{
+   window.speechSynthesis.speak=u=>u.onerror?.({} as SpeechSynthesisErrorEvent)
+ })
+ await button(page,'느리게 듣기').click()
+ await expect(page.getByText(/음성을 재생하지 못했어요/)).toBeVisible()
+ await expect(page.locator('.exercise')).not.toContainText(voice)
+ await button(page,'입력 문제로 바꾸기').click()
+ await page.getByLabel('내 답').fill(voice)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ const p=await guest(page)
+ expect(Object.keys(p.attempts)).toHaveLength(1)
+ expect(p.attempts[p.sessions[id].submitted!]).toMatchObject({type:'write',result:'correct'})
 })

@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
+import { useLayoutEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { Bookmark, ChevronRight, X, Volume2, Pause } from 'lucide-react'
 import type { Item } from '../domain/model'
 import { useApp } from '../app'
@@ -6,12 +6,16 @@ import { say, silence } from '../voice'
 export function Dialog({title,children,close,wide=false}:{title:string,children:ReactNode,close:()=>void,wide?:boolean}){
  const ref=useRef<HTMLDialogElement>(null)
  const heading=useId()
- useEffect(()=>{
+ useLayoutEffect(()=>{
   const d=ref.current!
+  const from=document.activeElement
   d.showModal()
-  return ()=>d.close()
+  return ()=>{
+    d.close()
+    if(from instanceof HTMLElement&&from.isConnected)from.focus({preventScroll:true})
+  }
  },[])
- return <dialog ref={ref} aria-labelledby={heading} className={wide?'wide':''} onCancel={e=>{e.preventDefault();close()}} onClick={e=>{if(e.target===ref.current)close()}}>
+ return <dialog ref={ref} aria-labelledby={heading} className={wide?'wide':''} onCancel={e=>{e.preventDefault();e.stopPropagation();close()}} onClick={e=>{if(e.target===ref.current)close()}}>
   <div className="dialog-inside">
    <header className="spread"><h2 id={heading}>{title}</h2><button className="icon" onClick={close} aria-label="닫기"><X/></button></header>
    {children}

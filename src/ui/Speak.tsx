@@ -12,16 +12,56 @@ type Recognition={
 const w=window as typeof window & {SpeechRecognition?:new()=>Recognition,webkitSpeechRecognition?:new()=>Recognition}
 const Recognizer=w.SpeechRecognition||w.webkitSpeechRecognition
 let consent=false
-export function Speak({answer,record,fallback}:{answer:string,record:(value:string)=>void,fallback:()=>void}){
+function release(r:Recognition,stop=false){
+ r.onresult=null
+ r.onend=null
+ r.onerror=null
+ if(stop)try{r.abort()}catch{/* The browser may already have stopped this recording. */}
+}
+
+export function Speak({answer,record,fallback,paused}:{answer:string,record:(value:string)=>void,fallback:()=>void,paused:boolean}){
  const ref=useRef<Recognition|null>(null)
  const [error,setError]=useState(!Recognizer?'이 브라우저에서는 음성 인식을 지원하지 않아요.':'')
  const [listening,setListening]=useState(false)
  const [ask,setAsk]=useState(false)
- useEffect(()=>()=>{if(ref.current){ref.current.onresult=null;ref.current.onend=null;ref.current.onerror=null;ref.current.abort()}},[])
+ const timeout=useRef<number|undefined>(undefined)
+ function abort(){
+  clearTimeout(timeout.current)
+  const r=ref.current
+  if(r){ref.current=null;release(r,true)}
+ }
+ function interrupt(){
+  if(!ref.current)return
+  abort()
+  setListening(false)
+  setError('음성 인식을 중단했어요. 다시 말하거나 입력 문제로 바꿀 수 있어요.')
+ }
+ useEffect(()=>{
+  if(paused)interrupt()
+ },[paused])
+ useEffect(()=>{
+  const hide=()=>{if(document.hidden)interrupt()}
+  window.addEventListener('pagehide',interrupt)
+  window.addEventListener('offline',interrupt)
+  document.addEventListener('visibilitychange',hide)
+  return ()=>{
+   abort()
+   document.removeEventListener('visibilitychange',hide)
+   window.removeEventListener('pagehide',interrupt)
+   window.removeEventListener('offline',interrupt)
+  }
+ },[])
+ function replace(){
+  abort()
+  setAsk(false)
+  fallback()
+ }
  function listen(){
-  if(!Recognizer)return
+  if(!Recognizer||paused)return
+  if(!navigator.onLine){setError('오프라인에서는 음성 인식이 제한돼요. 입력 문제로 바꾸거나 연결 후 다시 시도해 주세요.');return}
   if(!consent){setAsk(true);return}
-  if(listening){ref.current?.stop();return}
+  if(listening){try{ref.current?.stop()}catch{interrupt()}return}
+  abort()
   silence()
   try{
     const r=new Recognizer()
@@ -32,29 +72,41 @@ export function Speak({answer,record,fallback}:{answer:string,record:(value:stri
     let captured=false
     r.onresult=e=>{
      const value=e.results[0]?.[0]?.transcript
-     if(value){captured=true;record(value);setError('')}
+     if(value&&ref.current===r){captured=true;record(value.slice(0,1000));setError('')}
     }
     r.onerror=e=>{
+     if(ref.current!==r)return
      captured=true
+     clearTimeout(timeout.current)
+     ref.current=null
+     release(r,true)
      setError(e.error==='not-allowed'?'마이크 접근이 꺼져 있어요. 기기 권한을 확인하거나 입력 문제로 바꿔 주세요.':'소리를 인식하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.')
      setListening(false)
     }
-    r.onend=()=>{setListening(false);if(!captured)setError('말소리를 듣지 못했어요. 다시 시도해 주세요.')}
+    r.onend=()=>{
+     if(ref.current!==r)return
+     ref.current=null
+     release(r)
+     clearTimeout(timeout.current)
+     setListening(false)
+     if(!captured)setError('말소리를 듣지 못했어요. 다시 시도해 주세요.')
+    }
     record('')
     setError('')
     setListening(true)
+    timeout.current=window.setTimeout(interrupt,60000)
     r.start()
-  }catch{setListening(false);setError('마이크를 시작하지 못했어요.')}
+  }catch{abort();setListening(false);setError('마이크를 시작하지 못했어요.')}
  }
  return <div className="stack speech">
    {Recognizer&&<button className={'speak'+(listening?' listening':'')} onClick={listen} aria-label={listening?'말하기 중지':'말하기 시작'}>{listening?<Square fill="currentColor"/>:<Mic size={30}/>}</button>}
    <p aria-live="polite">{error||answer||(listening?'듣고 있어요…':'마이크를 누르고 말해 보세요.')}</p>
-   <button className="text-action" onClick={fallback}><Keyboard size={18}/> 입력 문제로 바꾸기</button>
+   <button className="text-action" onClick={replace}><Keyboard size={18}/> 입력 문제로 바꾸기</button>
    {ask&&<Dialog title="음성 인식 사용" close={()=>setAsk(false)}>
      <div className="stack"><p>발화 내용을 확인하려면 마이크 접근이 필요해요. 브라우저에 따라 음성이 인식 서비스로 전송될 수 있어요.</p>
      <p>앱에는 인식된 글자만 학습 기록으로 남고 녹음 파일은 저장하지 않아요.</p>
      <button className="primary" onClick={()=>{consent=true;setAsk(false);listen()}}>동의하고 말하기</button>
-     <button className="minor" onClick={fallback}>입력 문제로 바꾸기</button></div>
+     <button className="minor" onClick={replace}>입력 문제로 바꾸기</button></div>
    </Dialog>}
  </div>
 }

@@ -1,0 +1,141 @@
+{
+  "status": "approved",
+  "source": "dayling-ngram-v1",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "health-training",
+      "topic": "건강",
+      "level": 5,
+      "grade": 1,
+      "en": "We worked out at home today.",
+      "ko": "우리는 오늘 집에서 운동했어요.",
+      "grammar": "구동사",
+      "tip": "work out이 운동하다는 뜻일 때는 두 단어로 써요. 과거의 일은 worked out이라고 해요.",
+      "alt": [
+        "We exercised at home today."
+      ]
+    },
+    {
+      "id": "health-slow",
+      "topic": "건강",
+      "level": 5,
+      "grade": 1,
+      "en": "My goal is to eat more slowly.",
+      "ko": "음식을 더 천천히 먹는 게 제 목표예요.",
+      "grammar": "부정사",
+      "tip": "is 다음에 to eat을 붙여 목표가 어떤 행동인지 밝혀요. more slowly는 먹는 속도를 비교해요.",
+      "alt": [
+        "Eating more slowly is my goal."
+      ]
+    },
+    {
+      "id": "shopping-cheaper",
+      "topic": "쇼핑",
+      "level": 5,
+      "grade": 1,
+      "en": "This cap is cheaper than the one online.",
+      "ko": "이 모자가 온라인에서 본 것보다 더 싸요.",
+      "grammar": "비교급과 최상급",
+      "tip": "cheaper 다음에 than을 붙여 가격을 비교해요. the one은 앞에서 말한 cap을 대신해요.",
+      "alt": [
+        "This hat costs less than the one online."
+      ]
+    },
+    {
+      "id": "shopping-price",
+      "topic": "쇼핑",
+      "level": 5,
+      "grade": 1,
+      "en": "I got this pencil case for half price.",
+      "ko": "이 필통을 반값에 샀어요.",
+      "grammar": "전치사",
+      "tip": "얼마에 물건을 샀는지는 for 뒤에 말해요. half price는 원래 가격의 절반이에요.",
+      "alt": [
+        "I bought this pencil case at half price."
+      ]
+    },
+    {
+      "id": "shopping-stock",
+      "topic": "쇼핑",
+      "level": 5,
+      "grade": 1,
+      "en": "Do you sell this water bottle in blue?",
+      "ko": "이 물병은 파란색도 파나요?",
+      "grammar": "의문문",
+      "tip": "가게에서 물건을 파는지 물을 때 Do you sell로 시작해요. in blue는 색상을 지정해요.",
+      "alt": [
+        "Do you have this water bottle in blue?"
+      ]
+    },
+    {
+      "id": "nature-snake",
+      "topic": "자연",
+      "level": 5,
+      "grade": 1,
+      "en": "I saw a snake in the garden.",
+      "ko": "정원에서 뱀 한 마리를 봤어요.",
+      "grammar": "과거 시제",
+      "tip": "see의 과거형은 saw예요. 뱀을 처음 언급하므로 a snake라고 해요.",
+      "alt": [
+        "I saw a snake out in the garden."
+      ]
+    },
+    {
+      "id": "nature-lake",
+      "topic": "자연",
+      "level": 5,
+      "grade": 1,
+      "en": "We sit by the lake every summer.",
+      "ko": "우리는 여름마다 호숫가에 앉아요.",
+      "grammar": "위치를 나타내는 전치사",
+      "tip": "by the lake에서 by는 바로 옆이라는 뜻이에요. every summer 앞에는 전치사를 붙이지 않아요.",
+      "alt": [
+        "Every summer, we sit beside the lake.",
+        "We sit beside the lake every summer."
+      ]
+    },
+    {
+      "id": "nature-flowers",
+      "topic": "자연",
+      "level": 5,
+      "grade": 1,
+      "en": "A bee landed on a yellow flower.",
+      "ko": "벌 한 마리가 노란 꽃에 내려앉았어요.",
+      "grammar": "전치사",
+      "tip": "어디 위에 내려앉았는지 말할 때 land on을 써요. landed의 끝은 한 음절 더 발음해요."
+    },
+    {
+      "id": "nature-beach",
+      "topic": "자연",
+      "level": 5,
+      "grade": 1,
+      "en": "We found a quiet beach on the island.",
+      "ko": "우리는 그 섬에서 조용한 해변을 찾았어요.",
+      "grammar": "과거 시제",
+      "tip": "find의 과거형은 found예요. 섬에 있는 장소를 말할 때 on the island라고 해요.",
+      "alt": [
+        "We discovered a quiet beach on the island."
+      ]
+    },
+    {
+      "id": "nature-sun",
+      "topic": "자연",
+      "level": 5,
+      "grade": 1,
+      "en": "The sun is shining through the trees.",
+      "ko": "나무 사이로 햇살이 비치고 있어요.",
+      "grammar": "현재진행형",
+      "tip": "지금 햇빛이 비치는 모습을 is shining으로 말해요. through는 빛이 나무 사이를 통과하는 모습을 나타내요.",
+      "alt": [
+        "The sun is shining between the trees."
+      ]
+    }
+  ]
+}

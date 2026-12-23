@@ -334,7 +334,7 @@ it('C01–02 the coverage report counts trainable public expressions exactly onc
  expect(report.reviewed.sentences).toBe(approved.length)
  expect(report.reviewed.sources.flatMap((row:{items:string[]})=>row.items)).toEqual(approved.map(i=>i.id))
  expect(report.unique.sentences).toBe(report.selected.sentences+report.reviewed.sentences+report.patternPractice.sentences)
- const bands:[string,number,number[]][]=[['건강',0,[3]],['음식',3,[3]],['취미',3,[3,4,5]],['건강',4,[3,4,5,6]],['감정',5,[3,4,5,6,7]]]
+ const bands:[string,number,number[]][]=[['건강',0,[3]],['건강',1,[5]],['쇼핑',1,[5]],['자연',1,[5]],['음식',3,[3]],['취미',3,[3,4,5]],['건강',4,[3,4,5,6]],['감정',5,[3,4,5,6,7]]]
  for(const [topic,grade,levels] of bands){
   for(const level of levels){
    const rows=filterItems(pool,{...initialConfig,topic,level,grade,types:['write']})

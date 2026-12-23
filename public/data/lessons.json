@@ -52,19 +52,19 @@
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 74,
+    "sentences": 84,
     "byLevel": [
       0,
       24,
       18,
-      18,
+      28,
       9,
       5,
       0
     ],
     "byGrade": [
       1,
-      3,
+      13,
       0,
       16,
       25,
@@ -223,6 +223,29 @@
           "lesson:emotion-opposite",
           "lesson:emotion-contrast"
         ]
+      },
+      {
+        "source": "dayling-ngram-v1",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:health-training",
+          "lesson:health-slow",
+          "lesson:shopping-cheaper",
+          "lesson:shopping-price",
+          "lesson:shopping-stock",
+          "lesson:nature-snake",
+          "lesson:nature-lake",
+          "lesson:nature-flowers",
+          "lesson:nature-beach",
+          "lesson:nature-sun"
+        ]
       }
     ]
   },
@@ -250,19 +273,19 @@
   },
   "unique": {
     "phrases": 1236,
-    "sentences": 30465,
+    "sentences": 30475,
     "byLevel": [
       1236,
       2934,
       4926,
-      6077,
+      6087,
       6632,
       5436,
       4460
     ],
     "byGrade": [
       167,
-      2758,
+      2768,
       11741,
       9866,
       4972,
@@ -427,19 +450,19 @@
     },
     "쇼핑": {
       "phrases": 127,
-      "sentences": 3551,
+      "sentences": 3554,
       "byLevel": [
         127,
         417,
         579,
-        667,
+        670,
         833,
         621,
         434
       ],
       "byGrade": [
         45,
-        571,
+        574,
         1554,
         984,
         420,
@@ -449,19 +472,19 @@
     },
     "건강": {
       "phrases": 84,
-      "sentences": 1799,
+      "sentences": 1801,
       "byLevel": [
         84,
         123,
         294,
-        375,
+        377,
         421,
         334,
         252
       ],
       "byGrade": [
         10,
-        149,
+        151,
         736,
         660,
         271,
@@ -471,19 +494,19 @@
     },
     "자연": {
       "phrases": 83,
-      "sentences": 1790,
+      "sentences": 1795,
       "byLevel": [
         83,
         202,
         249,
-        306,
+        311,
         401,
         340,
         292
       ],
       "byGrade": [
         0,
-        130,
+        135,
         551,
         520,
         391,

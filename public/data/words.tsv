@@ -4446,3 +4446,303 @@
 4	사회	동사	intervene	개입하다/중재하다	ˌɪntɚˈvin
 4	사회	동사	spark	촉발하다/불러일으키다	spɑɹk
 4	직장	부사	duly	적절히/정식으로/마땅히	ˈduli
+1	쇼핑	명사	storefront	가게 앞면/매장 정면	ˈstɔɹˌfɹɑnt
+1	쇼핑	명사	checkout	계산대/결제	ˈtʃɛˌkaʊt
+1	쇼핑	명사	till	금전 등록기	tɪl
+1	쇼핑	명사	shopkeeper	가게 주인	ˈʃɑpˌkipɚ
+1	쇼핑	명사	superstore	대형 매장	ˈsupɚˌstɔɹ
+1	쇼핑	명사	drugstore	약국/잡화점	ˈdɹʌɡˌstɔɹ
+1	쇼핑	명사	boutique	옷 가게/부티크	buˈtik
+1	쇼핑	명사	outfit	옷차림/한 벌의 옷	ˈaʊtˌfɪt
+2	쇼핑	명사	storekeeper	가게 주인	ˈstɔɹˌkipɚ
+2	쇼핑	명사	discounter	할인점	ˈdɪˌskaʊntɚ
+2	쇼핑	명사	showroom	전시장/전시 판매장	ˈʃoʊˌɹʊm
+2	쇼핑	명사	stall	노점/가판대	stɔl
+2	쇼핑	명사	kiosk	매점/무인 단말기	ˈkiˌɔsk
+2	쇼핑	명사	mannequin	마네킹	ˈmænəkɪn
+2	쇼핑	명사	fitting	가봉/옷 맞추기	ˈfɪtɪŋ
+2	쇼핑	명사	catalog	카탈로그/상품 목록	ˈkætəlɔɡ
+2	쇼핑	명사	brochure	안내 책자	bɹoʊˈʃʊɹ
+2	쇼핑	명사	flyer	전단지	ˈflaɪɚ
+2	쇼핑	명사	leaflet	전단/안내지	ˈliflət
+2	쇼핑	명사	circular	광고 전단	ˈsɝkjəlɚ
+2	쇼핑	명사	billboard	광고판	ˈbɪlˌbɔɹd
+2	쇼핑	명사	signage	안내 표지/간판	ˈsaɪnɪdʒ
+2	쇼핑	명사	freebie	무료 증정품/사은품	ˈfɹibi
+2	쇼핑	명사	giveaway	경품/무료 배포 행사	ˈɡɪvəˌweɪ
+2	쇼핑	명사	bundle	묶음 상품/묶음	ˈbʌndəl
+2	쇼핑	명사	rebate	환급금/리베이트	ˈɹiˌbeɪt
+2	쇼핑	명사	subtotal	소계	ˈsʌbˌtoʊtəl
+2	쇼핑	명사	banknote	지폐	ˈbæŋkˌnoʊt
+2	쇼핑	명사	cardholder	카드 소지자	ˈkɑɹdˌhoʊldɚ
+2	쇼핑	명사	reward	보상/사례금/혜택	ɹɪˈwɔɹd
+2	쇼핑	명사	expiry	만료/만기	ˌɛkˈspaɪɹi
+2	쇼핑	명사	expiration	만료/유효 기간 만료	ˌɛkspɚˈeɪʃən
+2	쇼핑	명사	rack	진열대/걸이	ɹæk
+2	쇼핑	명사	stockroom	재고 보관실	ˈstɑˌkɹum
+2	쇼핑	명사	carton	종이 상자/팩	ˈkɑɹtən
+2	쇼핑	명사	crate	운반용 상자	kɹeɪt
+2	쇼핑	명사	wrapper	포장지	ˈɹæpɚ
+2	쇼핑	명사	wrapping	포장	ˈɹæpɪŋ
+2	쇼핑	명사	tube	튜브형 용기	tub
+2	쇼핑	명사	pouch	작은 주머니/파우치	paʊtʃ
+2	쇼핑	명사	replacement	교체품/대체품	ɹɪˈpleɪsmənt
+2	쇼핑	명사	dent	움푹 들어간 곳/찌그러진 자국	dɛnt
+2	쇼핑	명사	stain	얼룩	steɪn
+2	쇼핑	명사	crack	금/균열	kɹæk
+3	쇼핑	명사	markdown	가격 인하/할인가	ˈmɑɹkˌdaʊn
+3	쇼핑	명사	markup	가격 인상분/가산액	ˈmɑɹˌkʌp
+3	쇼핑	명사	resale	재판매	ˈɹiˌseɪl
+3	쇼핑	명사	reseller	재판매업자	ɹiˈsɛlɚ
+3	쇼핑	명사	wholesaler	도매업자	ˈhoʊlˌseɪlɚ
+3	쇼핑	명사	importer	수입업자	ˌɪmˈpɔɹtɚ
+3	쇼핑	명사	exporter	수출업자	ɪkˈspɔɹtɚ
+3	쇼핑	명사	broker	중개인	ˈbɹoʊkɚ
+3	쇼핑	명사	middleman	중간상/중개인	ˈmɪdəlˌmæn
+3	쇼핑	명사	bidder	입찰자	ˈbɪdɚ
+3	쇼핑	명사	buyer	구매자	ˈbaɪɚ
+3	쇼핑	명사	seller	판매자	ˈsɛlɚ
+3	쇼핑	명사	patron	단골손님/후원자	ˈpeɪtɹən
+3	쇼핑	명사	clientele	고객층	ˌklaɪənˈtɛl
+3	쇼핑	명사	franchise	가맹점/가맹 사업	ˈfɹænˌtʃaɪz
+3	쇼핑	명사	competitiveness	경쟁력	kəmˈpɛtɪtɪvnɪs
+3	쇼핑	명사	popularity	인기	ˌpɑpjəˈlɛɹəti
+3	쇼핑	명사	reputation	평판/명성	ˌɹɛpjəˈteɪʃən
+3	쇼핑	명사	retention	고객 유지/보유	ɹiˈtɛnʃən
+3	쇼핑	명사	shortfall	부족분/미달액	ˈʃɔɹtˌfɔl
+3	쇼핑	명사	consumption	소비/소비량	kənˈsʌmpʃən
+3	쇼핑	명사	availability	재고 여부/이용 가능 여부	əˌveɪləˈbɪləti
+3	쇼핑	명사	selection	선택의 폭/선택	səˈlɛkʃən
+3	쇼핑	명사	assortment	구색/다양한 모음	əˈsɔɹtmənt
+3	쇼핑	명사	variety	다양성	vɚˈaɪəti
+3	쇼핑	명사	substitute	대체품	ˈsʌbstəˌtut
+3	쇼핑	명사	imitation	모조품/모방	ˌɪməˈteɪʃən
+3	쇼핑	명사	knockoff	모조품/복제품	ˈnɑˌkɔf
+3	쇼핑	명사	replica	복제품	ˈɹɛplɪkə
+3	쇼핑	명사	authenticity	진품 여부/진정성	ˌɔθənˈtɪsɪti
+3	쇼핑	명사	durability	내구성	dɚəˈbɪlɪti
+3	쇼핑	명사	lifespan	수명	ˈlaɪfˌspæn
+3	쇼핑	명사	dispute	분쟁/다툼	dɪspˈjut
+3	쇼핑	명사	overpayment	초과 지급액	ˈoʊvɚˌpeɪmənt
+3	쇼핑	명사	penalty	위약금/벌금	ˈpɛnəlti
+3	쇼핑	명사	surcharge	추가 요금	sɚˈtʃɑɹdʒ
+3	쇼핑	명사	pricing	가격 책정	ˈpɹaɪsɪŋ
+3	쇼핑	명사	affordability	가격 적정성/지불 가능성	əˌfɔɹdəˈbɪləti
+3	쇼핑	명사	downside	단점/불리한 면	ˈdaʊnˌsaɪd
+3	쇼핑	명사	perk	특전/추가 혜택	pɝk
+3	쇼핑	명사	courier	배송 기사/택배 회사	ˈkɝiɚ
+3	쇼핑	명사	dispatch	발송/출고	dɪˈspætʃ
+3	쇼핑	명사	postage	우편 요금	ˈpoʊstədʒ
+3	쇼핑	명사	shipping	배송/배송비	ˈʃɪpɪŋ
+3	쇼핑	명사	tracking	추적/배송 조회	ˈtɹækɪŋ
+3	쇼핑	명사	sender	발송인	ˈsɛndɚ
+3	쇼핑	명사	recipient	수령인/받는 사람	ɹəˈsɪpiənt
+3	쇼핑	명사	doorstep	문 앞	ˈdɔɹˌstɛp
+3	쇼핑	명사	tariff	관세	ˈtɛɹəf
+3	쇼핑	명사	freight	화물/운송료	fɹeɪt
+3	쇼핑	명사	handling	취급/처리	ˈhændlɪŋ
+3	쇼핑	명사	preorder	예약 주문	ˌpɹiˈɔɹdɚ
+3	쇼핑	명사	backorder	재입고 대기 주문	ˈbækˌɔɹdɚ
+3	쇼핑	명사	stockpile	비축품/비축량	ˈstɑkˌpaɪl
+3	쇼핑	명사	overstock	과잉 재고	ˈoʊvɚˈstɑk
+3	쇼핑	명사	inspection	검사/점검	ˌɪnˈspɛkʃən
+4	쇼핑	명사	merchandising	상품 기획/판매 촉진	ˈmɝtʃənˌdaɪzɪŋ
+4	쇼핑	명사	endorsement	홍보 모델 활동/지지	ɛnˈdɔɹsmənt
+4	쇼핑	명사	testimonial	사용 후기/추천사	ˌtɛstəˈmoʊniəl
+4	쇼핑	명사	premium	할증금/추가 비용	ˈpɹimiəm
+4	쇼핑	명사	exemption	면제	ɪɡˈzɛmpʃən
+4	쇼핑	명사	waiver	권리 포기/적용 면제	ˈweɪvɚ
+4	쇼핑	명사	counteroffer	역제안/수정 제안	ˈkaʊntɚˌɔfɚ
+4	쇼핑	명사	leverage	협상력/영향력	ˈlɛvɚɪdʒ
+4	쇼핑	명사	concession	양보/할인 혜택	kənˈsɛʃən
+4	쇼핑	명사	redemption	교환/상환	ɹɪˈdɛmpʃən
+4	쇼핑	명사	appraiser	감정인/평가자	əˈpɹeɪzɚ
+4	쇼핑	명사	depreciation	가치 하락/감가상각	dɪˌpɹiʃiˈeɪʃən
+4	쇼핑	명사	scarcity	희소성/부족	ˈskɛɹsɪti
+4	쇼핑	명사	inflation	물가 상승/인플레이션	ˌɪnˈfleɪʃən
+4	쇼핑	명사	fluctuation	변동/등락	ˌflʌktʃuˈeɪʃən
+4	쇼핑	명사	valuation	가치 평가/평가액	væljuˈeɪʃən
+4	쇼핑	명사	allocation	할당/배정	ˌæləˈkeɪʃən
+4	쇼핑	명사	deficit	적자	ˈdɛfəsət
+4	쇼핑	명사	overhead	간접비/관리비	ˈoʊvɚˈhɛd
+4	쇼핑	명사	consignment	위탁 판매/탁송품	kənˈsaɪnmənt
+4	쇼핑	명사	fulfillment	주문 이행/처리	fʊlˈfɪlmənt
+4	쇼핑	명사	traceability	이력 추적 가능성	ˌtɹeɪsəˈbɪlɪti
+4	쇼핑	명사	noncompliance	미준수/불이행	ˌnɑnkəmˈplaɪəns
+4	쇼핑	명사	restitution	배상/반환	ˌɹɛstɪˈtuʃən
+4	쇼핑	명사	misrepresentation	허위 진술/잘못된 설명	mɪsˌɹɛpɹɪzɛnˈteɪʃən
+2	쇼핑	동사	vend	판매하다/팔다	vɛnd
+2	쇼핑	동사	restock	재고를 다시 채우다/재입고하다	ɹiˈstɑk
+2	쇼핑	동사	swipe	카드를 긁다/휙 넘기다	swaɪp
+2	쇼핑	동사	insert	삽입하다/넣다	ˌɪnˈsɝt
+2	쇼핑	동사	unwrap	포장을 뜯다/포장을 풀다	ənˈɹæp
+2	쇼핑	동사	fasten	채우다/잠그다	ˈfæsən
+2	쇼핑	동사	unfasten	풀다/잠금을 풀다	ʌnˈfæsən
+2	쇼핑	동사	buckle	버클을 채우다	ˈbʌkəl
+2	쇼핑	동사	zip	지퍼를 잠그다	zɪp
+2	쇼핑	동사	unzip	지퍼를 열다	ənˈzɪp
+3	쇼핑	동사	haggle	가격을 흥정하다	ˈhæɡəl
+3	쇼핑	동사	splurge	돈을 펑펑 쓰다/큰맘 먹고 돈을 쓰다	splɝdʒ
+3	쇼핑	동사	overspend	과소비하다/예산을 초과해 쓰다	ˈoʊvɚˌspɛnd
+3	쇼핑	동사	underpay	제값보다 적게 지불하다	ˌʌndɚˈpeɪ
+3	쇼핑	동사	overpay	너무 많이 지불하다/초과 지급하다	ˈoʊvɚˌpeɪ
+3	쇼핑	동사	renew	갱신하다/연장하다	ɹɪˈnu
+3	쇼핑	동사	waive	면제하다/포기하다	weɪv
+3	쇼핑	동사	replenish	보충하다/다시 채우다	ɹiˈplɛnɪʃ
+3	쇼핑	동사	customize	맞춤 제작하다/사용자에 맞게 바꾸다	ˈkʌstəˌmaɪz
+3	쇼핑	동사	personalize	개인에 맞추다/이름을 새기다	ˈpɝsənəˌlaɪz
+3	쇼핑	동사	engrave	새기다/각인하다	ɪnˈɡɹeɪv
+3	쇼핑	동사	shorten	짧게 하다/줄이다	ˈʃɔɹtən
+3	쇼핑	동사	lengthen	늘이다/연장하다	ˈlɛŋθən
+3	쇼핑	동사	loosen	느슨하게 하다/풀다	ˈlusən
+3	쇼핑	동사	tighten	조이다/단단히 하다	ˈtaɪtən
+3	쇼핑	동사	widen	넓히다	ˈwaɪdən
+3	쇼핑	동사	outgrow	자라서 맞지 않게 되다	ˌaʊtˈɡɹoʊ
+3	쇼핑	동사	resell	되팔다/재판매하다	ɹiˈsɛl
+3	쇼핑	동사	outbid	더 높은 값을 부르다	ˈaʊtˌbɪd
+3	쇼핑	동사	undercut	더 싼 값에 팔다/가격을 낮춰 경쟁하다	ˈʌndɚˌkʌt
+3	쇼핑	동사	outsell	더 많이 팔다	aʊtˈsɛl
+3	쇼핑	동사	reorder	다시 주문하다/재주문하다	ɹiˈɔɹdɚ
+1	쇼핑	명사	sweatshirt	맨투맨 셔츠/운동용 긴팔 셔츠	ˈswɛtˌʃɝt
+1	쇼핑	명사	overcoat	외투/오버코트	ˈoʊvɚˌkoʊt
+1	쇼핑	명사	shoelace	신발 끈	ˈʃuˌleɪs
+1	쇼핑	명사	bra	브래지어	bɹɑ
+1	쇼핑	명사	collar	옷깃/칼라	ˈkɑlɚ
+1	쇼핑	명사	stripe	줄무늬	stɹaɪp
+1	쇼핑	명사	denim	데님/청바지 원단	ˈdɛnəm
+2	쇼핑	명사	sleeve	소매	sliv
+2	쇼핑	명사	cuff	소맷부리	kʌf
+2	쇼핑	명사	seam	솔기/봉제선	sim
+2	쇼핑	명사	hem	옷단/단	hɛm
+2	쇼핑	명사	waistband	허리 밴드/허리띠	ˈweɪstˌbænd
+2	쇼핑	명사	lining	안감	ˈlaɪnɪŋ
+2	쇼핑	명사	lace	레이스/장식용 끈	leɪs
+2	쇼핑	명사	ribbon	리본	ˈɹɪbən
+2	쇼핑	명사	handkerchief	손수건	ˈhæŋkɚtʃɪf
+2	쇼핑	명사	cape	망토	keɪp
+2	쇼핑	명사	tuxedo	턱시도	ˌtʌkˈsidoʊ
+2	쇼핑	명사	gown	긴 드레스/가운	ɡaʊn
+2	쇼핑	명사	robe	가운/예복	ɹoʊb
+2	쇼핑	명사	cloak	망토	kloʊk
+2	쇼핑	명사	overalls	멜빵바지/작업복	ˈoʊvɚˌɔlz
+2	쇼핑	명사	leggings	레깅스	ˈlɛɡɪŋz
+2	쇼핑	명사	tights	타이츠	taɪts
+2	쇼핑	명사	stocking	스타킹	ˈstɑkɪŋ
+2	쇼핑	명사	mitten	벙어리장갑/손모아장갑	ˈmɪtən
+2	쇼핑	명사	poncho	판초/남미식 망토	ˈpɑntʃoʊ
+2	쇼핑	명사	clutch	클러치 백/손가방	klʌtʃ
+2	쇼핑	명사	sole	신발 밑창/밑창	soʊl
+2	쇼핑	명사	high-tops	발목을 덮는 운동화	ˈhaɪˌtɑps
+2	쇼핑	명사	loafer	로퍼/끈 없는 구두	ˈloʊfɚ
+2	쇼핑	명사	pendant	펜던트/목걸이 장식	ˈpɛndənt
+2	쇼핑	명사	gem	보석	dʒɛm
+2	쇼핑	명사	crystal	수정/크리스털	ˈkɹɪstəl
+2	쇼핑	명사	pearl	진주	pɝl
+2	쇼핑	명사	emerald	에메랄드	ˈɛmɹəld
+2	쇼핑	명사	ruby	루비	ˈɹubi
+2	쇼핑	명사	platinum	백금/플래티넘	ˈplætnəm
+3	쇼핑	명사	garment	의류/옷 한 벌	ˈɡɑɹmənt
+3	쇼핑	명사	apparel	의복/의류	əˈpæɹəl
+3	쇼핑	명사	attire	복장/옷차림	əˈtaɪɚ
+3	쇼핑	명사	footwear	신발류	ˈfʊˌtwɛɹ
+3	쇼핑	명사	accessory	액세서리/부속품	ækˈsɛsɚi
+3	쇼핑	명사	tailor	재단사/양복점 주인	ˈteɪlɚ
+3	쇼핑	명사	seamstress	재봉사	ˈsimstɹɪs
+3	쇼핑	명사	alteration	수선/수정	ˌɔltɚˈeɪʃən
+3	쇼핑	명사	patch	덧댄 천/헝겊 조각	pætʃ
+3	쇼핑	명사	embroidery	자수	ɛmˈbɹɔɪdɚi
+3	쇼핑	명사	stitch	바늘땀/한 땀	stɪtʃ
+3	쇼핑	명사	wrinkle	주름	ˈɹɪŋkəl
+3	쇼핑	명사	crease	접힌 자국/주름	kɹis
+3	쇼핑	명사	pleat	주름 장식	plit
+3	쇼핑	명사	textile	직물/섬유	ˈtɛkˌstaɪl
+3	쇼핑	명사	velvet	벨벳	ˈvɛlvət
+3	쇼핑	명사	linen	아마포/리넨	ˈlɪnən
+3	쇼핑	명사	nylon	나일론	ˈnaɪˌlɑn
+3	쇼핑	명사	polyester	폴리에스터	ˌpɑˌliˈɛstɚ
+3	쇼핑	명사	suede	스웨이드/기모 가죽	sweɪd
+3	쇼핑	명사	fleece	플리스/양털	flis
+3	쇼핑	명사	canvas	캔버스천/두꺼운 면직물	ˈkænvəs
+3	쇼핑	명사	cashmere	캐시미어	ˈkæʒmɪɹ
+3	쇼핑	명사	plaid	격자무늬/체크무늬	plæd
+3	쇼핑	명사	satin	새틴/공단	ˈsætən
+3	쇼핑	명사	elastic	고무줄/탄성 소재	ɪˈlæstɪk
+3	쇼핑	명사	fringe	술 장식	fɹɪndʒ
+3	쇼핑	명사	yarn	뜨개실/실	jɑɹn
+3	쇼핑	명사	silhouette	윤곽/실루엣	ˌsɪləˈwɛt
+3	쇼핑	명사	brooch	브로치/장식 핀	bɹutʃ
+3	쇼핑	명사	clasp	걸쇠/잠금쇠	klæsp
+3	쇼핑	명사	trademark	등록 상표/상표	ˈtɹeɪdˌmɑɹk
+1	쇼핑	형용사	striped	줄무늬가 있는	stɹaɪpt
+1	쇼핑	형용사	spotted	반점이 있는/물방울무늬의	ˈspɑtɪd
+1	쇼핑	형용사	polka-dot	물방울무늬의	ˈpoʊlkəˌdɑt
+2	쇼핑	형용사	trendy	유행하는/최신 유행의	ˈtɹɛndi
+2	쇼핑	형용사	casual	편안한/격식을 차리지 않은	ˈkæʒəwəl
+2	쇼핑	형용사	fancy	화려한/고급의	ˈfænsi
+2	쇼핑	형용사	worn	닳은/해진	wɔɹn
+2	쇼핑	형용사	torn	찢어진	tɔɹn
+2	쇼핑	형용사	wrinkled	구겨진/주름진	ˈɹɪŋkəld
+2	쇼핑	형용사	oversized	크게 나온/큰 치수의	ˈoʊvɚˌsaɪzd
+2	쇼핑	형용사	baggy	헐렁한/통이 넓은	ˈbæɡi
+2	쇼핑	형용사	sleeveless	민소매의/소매 없는	ˈslivlɪs
+2	쇼핑	형용사	waterproof	방수의/물이 스며들지 않는	ˈwɔtɚˌpɹuf
+2	쇼핑	형용사	washable	세탁할 수 있는	ˈwɑʃəbəl
+2	쇼핑	형용사	disposable	일회용의/쓰고 버리는	dɪˈspoʊzəbəl
+2	쇼핑	형용사	reusable	재사용할 수 있는	ɹiˈuzəbəl
+2	쇼핑	형용사	refillable	다시 채울 수 있는	ˌɹiˈfɪləbəl
+2	쇼핑	형용사	adjustable	조절 가능한	əˈdʒʌstəbəl
+2	쇼핑	형용사	compact	소형의/아담한	ˈkɑmpækt
+2	쇼핑	형용사	bulky	부피가 큰	ˈbʌlki
+2	쇼핑	형용사	worthless	가치 없는/쓸모없는	ˈwɝθləs
+2	쇼핑	형용사	luxurious	호화로운/고급스러운	ləɡˈʒɝiəs
+2	쇼핑	형용사	secondhand	중고의/남이 쓰던	ˈsɛkəndˌhænd
+2	쇼핑	형용사	handmade	손으로 만든/수제의	ˈhændˈmeɪd
+2	쇼핑	형용사	brand-new	완전히 새것인/새로 산	ˈbɹændˌnu
+3	쇼핑	형용사	chic	세련된/멋진	ʃik
+3	쇼핑	형용사	elegant	우아한/고상한	ˈɛləɡənt
+3	쇼핑	형용사	timeless	유행을 타지 않는/오래가는	ˈtaɪmləs
+3	쇼핑	형용사	vintage	오래된 멋이 있는/빈티지의	ˈvɪntɪdʒ
+3	쇼핑	형용사	flattering	잘 어울리는/돋보이게 하는	ˈflætɚɪŋ
+3	쇼핑	형용사	snug	꼭 맞는/아늑한	snʌɡ
+3	쇼핑	형용사	stretchy	잘 늘어나는	ˈstɹɛtʃi
+3	쇼핑	형용사	breathable	통기성이 좋은	ˈbɹiðəbəl
+3	쇼핑	형용사	durable	내구성이 좋은/오래가는	ˈdʊɹəbəl
+3	쇼핑	형용사	flimsy	엉성한/얇고 약한	ˈflɪmzi
+3	쇼핑	형용사	fragile	깨지기 쉬운/연약한	ˈfɹædʒəl
+3	쇼핑	형용사	sturdy	튼튼한/견고한	ˈstɝdi
+3	쇼핑	형용사	delicate	섬세한/다루기 조심스러운	ˈdɛləkət
+3	쇼핑	형용사	transparent	투명한/속이 비치는	tɹænˈspɛɹənt
+3	쇼핑	형용사	opaque	불투명한	oʊˈpeɪk
+3	쇼핑	형용사	unisex	남녀 공용의	ˈjunɪˌsɛks
+3	쇼핑	형용사	synthetic	합성의/인조의	sɪnˈθɛtɪk
+3	쇼핑	형용사	biodegradable	생분해되는	ˌbaɪoʊdəˈɡɹeɪdəbəl
+3	쇼핑	형용사	recyclable	재활용할 수 있는	ɹiˈsaɪkləbəl
+3	쇼핑	형용사	nonrefundable	환불되지 않는/환불 불가의	nɑnɹɪˈfʌndəbəl
+3	쇼핑	형용사	faulty	결함이 있는/고장이 난	ˈfɔlti
+3	쇼핑	형용사	economical	경제적인/절약되는	ˌɛkəˈnɑmɪkəl
+3	쇼핑	형용사	sensible	합리적인/분별 있는	ˈsɛnsəbəl
+3	쇼핑	형용사	excessive	과도한/지나친	ɪkˈsɛsɪv
+3	쇼핑	형용사	optional	선택 사항인/선택할 수 있는	ˈɑpʃənəl
+4	쇼핑	형용사	versatile	다용도의/활용도가 높은	ˈvɝsətəl
+4	쇼핑	형용사	lavish	호화로운/아낌없는	ˈlævɪʃ
+4	쇼핑	형용사	refined	세련된/품위 있는	ɹəˈfaɪnd
+4	쇼핑	형용사	conspicuous	눈에 띄는/두드러진	kənˈspɪkjuəs
+4	쇼핑	형용사	tailored	맞춤형의/몸에 맞게 지은	ˈteɪlɚd
+4	쇼핑	형용사	bespoke	주문 제작한	bʊˈspoʊk
+4	쇼핑	형용사	immaculate	흠잡을 데 없이 깔끔한	ˌɪˈmækjulɪt
+4	쇼핑	형용사	pristine	새것처럼 깨끗한/손상되지 않은	ˈpɹɪstin
+4	쇼핑	형용사	exorbitant	터무니없이 비싼/과도한	ɪɡˈzɔɹbɪtənt
+4	쇼핑	형용사	prohibitive	너무 비싸서 엄두가 안 나는	pɹoʊˈhɪbətɪv
+4	쇼핑	형용사	deceptive	속이는/오해를 불러일으키는	dɪˈsɛptɪv
+4	쇼핑	형용사	interchangeable	서로 바꿔 쓸 수 있는	ˌɪntɚˈtʃeɪndʒəbəl
+4	쇼핑	형용사	seasonal	계절에 따른/제철의	ˈsizənəl
+4	쇼핑	형용사	ethical	윤리적인	ˈɛθɪkəl
+4	쇼핑	형용사	unsolicited	요청하지 않은/청하지 않은	ˌʌnsəˈlɪsɪtɪd
+4	쇼핑	동사	appraise	가치를 매기다/평가하다	əˈpɹeɪz
+4	쇼핑	동사	authenticate	진품임을 확인하다/인증하다	ɔˈθɛntəˌkeɪt
+4	쇼핑	동사	monopolize	독점하다	məˈnɑpəˌlaɪz
+4	쇼핑	동사	inflate	부풀리다/올리다	ɪnˈfleɪt
+4	쇼핑	동사	depreciate	가치가 떨어지다/감가상각하다	dɪˈpɹiʃiˌeɪt
+4	쇼핑	동사	dispose	처리하다/버리다	dɪˈspoʊz
+4	쇼핑	동사	procure	조달하다/구하다	pɹoʊkˈjʊɹ
+4	쇼핑	동사	undervalue	과소평가하다/가치를 낮게 매기다	ˈʌndɚˌvælju

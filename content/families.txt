@@ -41,7 +41,7 @@ determine determined
 satisfy satisfied
 frustrate frustrated frustrating
 stress stressed
-freeze frozen
+freeze frozen freezing
 qualify qualified
 disable disabled
 depress depressed
@@ -54,7 +54,7 @@ read reading
 write writing
 train training
 advertise advertising
-pack packaging
+pack package packaging
 spell spelling
 cycle cycling
 hike hiking
@@ -118,3 +118,34 @@ jog jogging
 kayak kayaking
 canoe canoeing
 bowl bowling
+fit fitting
+wrap wrapping
+price pricing
+ship shipping
+track tracking
+handle handling
+advance advanced
+crowd crowded
+debilitate debilitating
+find finding
+flavor flavoring
+gather gathering
+grocery groceries
+house housing
+leave left
+line lining
+live living
+lose lost
+merchandise merchandising
+recycle recycling
+relieve relieved
+reserve reserved
+set setting
+spot spotted
+stripe striped
+tailor tailored
+tear torn
+think thought
+warn warning
+wear worn
+wrinkle wrinkled

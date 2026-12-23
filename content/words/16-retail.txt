@@ -1,0 +1,53 @@
+# 매장, 결제, 배송 및 상품 안내
+@1 쇼핑 명사
+storefront 가게 앞면/매장 정면;checkout 계산대/결제;till 금전 등록기;shopkeeper 가게 주인;superstore 대형 매장;drugstore 약국/잡화점;boutique 옷 가게/부티크;outfit 옷차림/한 벌의 옷
+@2 쇼핑 명사
+storekeeper 가게 주인;discounter 할인점;showroom 전시장/전시 판매장;stall 노점/가판대;kiosk 매점/무인 단말기;mannequin 마네킹;fitting 가봉/옷 맞추기;catalog 카탈로그/상품 목록;brochure 안내 책자
+flyer 전단지;leaflet 전단/안내지;circular 광고 전단;billboard 광고판;signage 안내 표지/간판;freebie 무료 증정품/사은품;giveaway 경품/무료 배포 행사;bundle 묶음 상품/묶음;rebate 환급금/리베이트;subtotal 소계
+banknote 지폐;cardholder 카드 소지자;reward 보상/사례금/혜택;expiry 만료/만기;expiration 만료/유효 기간 만료;rack 진열대/걸이;stockroom 재고 보관실;carton 종이 상자/팩;crate 운반용 상자
+wrapper 포장지;wrapping 포장;tube 튜브형 용기;pouch 작은 주머니/파우치;replacement 교체품/대체품;dent 움푹 들어간 곳/찌그러진 자국;stain 얼룩;crack 금/균열
+@3 쇼핑 명사
+markdown 가격 인하/할인가;markup 가격 인상분/가산액;resale 재판매;reseller 재판매업자;wholesaler 도매업자;importer 수입업자;exporter 수출업자;broker 중개인;middleman 중간상/중개인;bidder 입찰자
+buyer 구매자;seller 판매자;patron 단골손님/후원자;clientele 고객층;franchise 가맹점/가맹 사업;competitiveness 경쟁력;popularity 인기;reputation 평판/명성;retention 고객 유지/보유;shortfall 부족분/미달액
+consumption 소비/소비량;availability 재고 여부/이용 가능 여부;selection 선택의 폭/선택;assortment 구색/다양한 모음;variety 다양성;substitute 대체품;imitation 모조품/모방;knockoff 모조품/복제품;replica 복제품;authenticity 진품 여부/진정성
+durability 내구성;lifespan 수명;dispute 분쟁/다툼;overpayment 초과 지급액;penalty 위약금/벌금;surcharge 추가 요금;pricing 가격 책정;affordability 가격 적정성/지불 가능성;downside 단점/불리한 면;perk 특전/추가 혜택
+courier 배송 기사/택배 회사;dispatch 발송/출고;postage 우편 요금;shipping 배송/배송비;tracking 추적/배송 조회;sender 발송인;recipient 수령인/받는 사람;doorstep 문 앞;tariff 관세;freight 화물/운송료
+handling 취급/처리;preorder 예약 주문;backorder 재입고 대기 주문;stockpile 비축품/비축량;overstock 과잉 재고;inspection 검사/점검
+@4 쇼핑 명사
+merchandising 상품 기획/판매 촉진;endorsement 홍보 모델 활동/지지;testimonial 사용 후기/추천사;premium 할증금/추가 비용;exemption 면제;waiver 권리 포기/적용 면제;counteroffer 역제안/수정 제안;leverage 협상력/영향력;concession 양보/할인 혜택;redemption 교환/상환
+appraiser 감정인/평가자;depreciation 가치 하락/감가상각;scarcity 희소성/부족;inflation 물가 상승/인플레이션;fluctuation 변동/등락;valuation 가치 평가/평가액;allocation 할당/배정;deficit 적자;overhead 간접비/관리비;consignment 위탁 판매/탁송품
+fulfillment 주문 이행/처리;traceability 이력 추적 가능성;noncompliance 미준수/불이행;restitution 배상/반환;misrepresentation 허위 진술/잘못된 설명
+@2 쇼핑 동사
+vend 판매하다/팔다;restock 재고를 다시 채우다/재입고하다;swipe 카드를 긁다/휙 넘기다;insert 삽입하다/넣다;unwrap 포장을 뜯다/포장을 풀다;fasten 채우다/잠그다;unfasten 풀다/잠금을 풀다;buckle 버클을 채우다;zip 지퍼를 잠그다;unzip 지퍼를 열다
+@3 쇼핑 동사
+haggle 가격을 흥정하다;splurge 돈을 펑펑 쓰다/큰맘 먹고 돈을 쓰다;overspend 과소비하다/예산을 초과해 쓰다;underpay 제값보다 적게 지불하다;overpay 너무 많이 지불하다/초과 지급하다;renew 갱신하다/연장하다;waive 면제하다/포기하다;replenish 보충하다/다시 채우다;customize 맞춤 제작하다/사용자에 맞게 바꾸다;personalize 개인에 맞추다/이름을 새기다
+engrave 새기다/각인하다;shorten 짧게 하다/줄이다;lengthen 늘이다/연장하다;loosen 느슨하게 하다/풀다;tighten 조이다/단단히 하다;widen 넓히다;outgrow 자라서 맞지 않게 되다;resell 되팔다/재판매하다;outbid 더 높은 값을 부르다;undercut 더 싼 값에 팔다/가격을 낮춰 경쟁하다
+outsell 더 많이 팔다;reorder 다시 주문하다/재주문하다
+# 옷, 액세서리, 소재와 수선
+@1 쇼핑 명사
+sweatshirt 맨투맨 셔츠/운동용 긴팔 셔츠;overcoat 외투/오버코트;shoelace 신발 끈;bra 브래지어;collar 옷깃/칼라;stripe 줄무늬;denim 데님/청바지 원단
+@2 쇼핑 명사
+sleeve 소매;cuff 소맷부리;seam 솔기/봉제선;hem 옷단/단;waistband 허리 밴드/허리띠;lining 안감;lace 레이스/장식용 끈;ribbon 리본;handkerchief 손수건;cape 망토
+tuxedo 턱시도;gown 긴 드레스/가운;robe 가운/예복;cloak 망토;overalls 멜빵바지/작업복;leggings 레깅스;tights 타이츠;stocking 스타킹;mitten 벙어리장갑/손모아장갑;poncho 판초/남미식 망토
+clutch 클러치 백/손가방;sole 신발 밑창/밑창;high-tops 발목을 덮는 운동화;loafer 로퍼/끈 없는 구두;pendant 펜던트/목걸이 장식;gem 보석;crystal 수정/크리스털;pearl 진주;emerald 에메랄드;ruby 루비
+platinum 백금/플래티넘
+@3 쇼핑 명사
+garment 의류/옷 한 벌;apparel 의복/의류;attire 복장/옷차림;footwear 신발류;accessory 액세서리/부속품;tailor 재단사/양복점 주인;seamstress 재봉사;alteration 수선/수정;patch 덧댄 천/헝겊 조각;embroidery 자수
+stitch 바늘땀/한 땀;wrinkle 주름;crease 접힌 자국/주름;pleat 주름 장식;textile 직물/섬유;velvet 벨벳;linen 아마포/리넨;nylon 나일론;polyester 폴리에스터;suede 스웨이드/기모 가죽
+fleece 플리스/양털;canvas 캔버스천/두꺼운 면직물;cashmere 캐시미어;plaid 격자무늬/체크무늬;satin 새틴/공단;elastic 고무줄/탄성 소재;fringe 술 장식;yarn 뜨개실/실;silhouette 윤곽/실루엣;brooch 브로치/장식 핀
+clasp 걸쇠/잠금쇠;trademark 등록 상표/상표
+@1 쇼핑 형용사
+striped 줄무늬가 있는;spotted 반점이 있는/물방울무늬의;polka-dot 물방울무늬의
+@2 쇼핑 형용사
+trendy 유행하는/최신 유행의;casual 편안한/격식을 차리지 않은;fancy 화려한/고급의;worn 닳은/해진;torn 찢어진;wrinkled 구겨진/주름진;oversized 크게 나온/큰 치수의;baggy 헐렁한/통이 넓은;sleeveless 민소매의/소매 없는;waterproof 방수의/물이 스며들지 않는
+washable 세탁할 수 있는;disposable 일회용의/쓰고 버리는;reusable 재사용할 수 있는;refillable 다시 채울 수 있는;adjustable 조절 가능한;compact 소형의/아담한;bulky 부피가 큰;worthless 가치 없는/쓸모없는;luxurious 호화로운/고급스러운;secondhand 중고의/남이 쓰던
+handmade 손으로 만든/수제의;brand-new 완전히 새것인/새로 산
+@3 쇼핑 형용사
+chic 세련된/멋진;elegant 우아한/고상한;timeless 유행을 타지 않는/오래가는;vintage 오래된 멋이 있는/빈티지의;flattering 잘 어울리는/돋보이게 하는;snug 꼭 맞는/아늑한;stretchy 잘 늘어나는;breathable 통기성이 좋은;durable 내구성이 좋은/오래가는;flimsy 엉성한/얇고 약한
+fragile 깨지기 쉬운/연약한;sturdy 튼튼한/견고한;delicate 섬세한/다루기 조심스러운;transparent 투명한/속이 비치는;opaque 불투명한;unisex 남녀 공용의;synthetic 합성의/인조의;biodegradable 생분해되는;recyclable 재활용할 수 있는;nonrefundable 환불되지 않는/환불 불가의
+faulty 결함이 있는/고장이 난;economical 경제적인/절약되는;sensible 합리적인/분별 있는;excessive 과도한/지나친;optional 선택 사항인/선택할 수 있는
+@4 쇼핑 형용사
+versatile 다용도의/활용도가 높은;lavish 호화로운/아낌없는;refined 세련된/품위 있는;conspicuous 눈에 띄는/두드러진;tailored 맞춤형의/몸에 맞게 지은;bespoke 주문 제작한;immaculate 흠잡을 데 없이 깔끔한;pristine 새것처럼 깨끗한/손상되지 않은;exorbitant 터무니없이 비싼/과도한;prohibitive 너무 비싸서 엄두가 안 나는
+deceptive 속이는/오해를 불러일으키는;interchangeable 서로 바꿔 쓸 수 있는;seasonal 계절에 따른/제철의;ethical 윤리적인;unsolicited 요청하지 않은/청하지 않은
+@4 쇼핑 동사
+appraise 가치를 매기다/평가하다;authenticate 진품임을 확인하다/인증하다;monopolize 독점하다;inflate 부풀리다/올리다;depreciate 가치가 떨어지다/감가상각하다;dispose 처리하다/버리다;procure 조달하다/구하다;undervalue 과소평가하다/가치를 낮게 매기다

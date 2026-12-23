@@ -1,5 +1,16 @@
 # 원형 뒤에 활용형을 적어요. 뜻에 따라 달라지는 형태는 한글 대표 뜻을 붙여요.
 @verb
+zip zips zipped zipping
+unzip unzips unzipped unzipping
+unwrap unwraps unwrapped unwrapping
+overspend overspends overspent overspending
+underpay underpays underpaid underpaying
+overpay overpays overpaid overpaying
+outgrow outgrows outgrew outgrown outgrowing
+resell resells resold reselling
+outbid outbids outbidding
+undercut undercuts undercutting
+outsell outsells outsold outselling
 gift-wrap gift-wraps gift-wrapped gift-wrapping
 be am are is was were been being
 have has had having

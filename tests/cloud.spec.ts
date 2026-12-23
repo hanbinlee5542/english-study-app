@@ -94,6 +94,67 @@ test('D02 opens a magic link in the initiating browser and removes the code from
  await expect(page.getByText(/미전송 0건/)).toBeVisible()
 })
 
+for(const success of [true,false]){
+ test('D02 — a delayed link opens the guest once and '+(success?'asks before copying new records':'offers a fresh login after rejection'),async({page})=>{
+  await mockCloud()(page)
+  await page.goto('/#settings')
+  await button(page,'이메일로 로그인').click()
+  await page.getByLabel('이메일',{exact:true}).fill(user.email)
+  await button(page,'로그인 메일 받기').click()
+  await page.getByLabel('인증 코드',{exact:true}).waitFor()
+  let release!:()=>void,calls=0
+  const held=new Promise<void>(resolve=>{release=resolve})
+  await page.route('**/auth/v1/token**',async route=>{
+   calls++
+   await held
+   if(success)return route.fallback()
+   await route.fulfill({status:400,json:{error:'invalid_grant',error_description:'expired link'},headers:{'access-control-allow-origin':'*'}})
+  })
+  try{
+   await page.goto('/?code=delayed-authorization-code',{waitUntil:'domcontentloaded'})
+   await expect(page.getByText(/로그인 확인이 늦어져/)).toBeVisible({timeout:7000})
+   await expect(page).toHaveURL(/\/#settings\/account$/)
+   await expect(button(page,'이메일로 로그인')).toHaveCount(0)
+   if(success){
+    await page.getByRole('link',{name:'홈',exact:true}).click()
+    await button(page,'단어장에 저장').click()
+    await expect(page.getByText('단어장에 저장했어요.')).toBeVisible()
+   }
+  }finally{release()}
+  if(success){
+   await button(page,'게스트 기록을 따로 유지').click()
+   await expect(page.getByText(/미전송 0건/)).toBeVisible()
+   await page.getByRole('link',{name:'단어장',exact:true}).click()
+   await expect(page.locator('.entry-main')).toHaveCount(0)
+  }else{
+   await expect(page.getByText(/로그인 링크를 확인하지/)).toBeVisible()
+   await expect(button(page,'이메일로 로그인')).toBeVisible()
+  }
+  expect(calls).toBe(1)
+ })
+}
+
+test('D02 — cancelling a slow mail request does not open a stale verification form',async({page})=>{
+ await mockCloud()(page)
+ let release!:()=>void
+ const held=new Promise<void>(resolve=>{release=resolve})
+ await page.route('**/auth/v1/otp**',async route=>{await held;await route.fallback()})
+ await page.goto('/#settings')
+ await button(page,'이메일로 로그인').click()
+ await page.getByLabel('이메일',{exact:true}).fill(user.email)
+ try{
+  const started=page.waitForRequest('**/auth/v1/otp**')
+  await button(page,'로그인 메일 받기').click()
+  await started
+  await button(page,'취소').click()
+  await expect(button(page,'이메일로 로그인')).toBeDisabled()
+ }finally{release()}
+ await button(page,'이메일로 로그인').click()
+ await expect(page.getByLabel('이메일',{exact:true})).toBeEditable()
+ await expect(button(page,'로그인 메일 받기')).toBeVisible()
+ await expect(page.getByLabel('인증 코드',{exact:true})).toHaveCount(0)
+})
+
 test('D02 a link opened outside the original browser cannot change the active profile',async({page})=>{
  await mockCloud()(page)
  await page.goto('/?code=another-browser')
@@ -439,6 +500,12 @@ test('D02, L06 — finishing a refresh does not replace an active guest exercise
  }finally{release()}
  await expect(button(page,'계정으로 돌아가기')).toBeVisible({timeout:10000})
  await expect(page.getByLabel('내 답')).toHaveValue('guest draft')
+ await button(page,'학습 나가기').click()
+ await button(page,'저장하고 나가기').click()
+ await expect(button(page,'이어서 학습하기')).toBeVisible()
+ await page.evaluate(()=>{window.dispatchEvent(new Event('focus'));window.dispatchEvent(new Event('online'))})
+ await button(page,'설정').click()
+ await expect(button(page,'로그인한 계정 열기')).toBeVisible()
  await button(page,'계정으로 돌아가기').click()
  await button(page,'게스트 기록을 따로 유지').click()
  await expect(page.getByText(/미전송 0건/)).toBeVisible()
@@ -452,6 +519,33 @@ test('D02, L06 — finishing a refresh does not replace an active guest exercise
  await page.getByRole('link',{name:'홈',exact:true}).click()
  await button(page,'이어서 학습하기').click()
  await expect(page.getByLabel('내 답')).toHaveValue('guest draft')
+})
+
+test('D02, L06 — signing in and out in a second tab preserves the active guest answer',async({page,context})=>{
+ const install=mockCloud()
+ await install(page)
+ await page.goto('/')
+ const other=await context.newPage()
+ await install(other)
+ await other.goto('/')
+ await button(page,'학습 시작하기').click()
+ await expect(page.locator('.choices button')).toHaveCount(4)
+ await page.keyboard.press('1')
+ await page.keyboard.press('Enter')
+ await expect(page.locator('.result-label')).toBeVisible()
+ await page.keyboard.press('Enter')
+ await page.getByLabel('내 답').fill('local answer')
+ await signin(other)
+ await button(other,'게스트 기록을 따로 유지').click()
+ await expect(other.getByText(/미전송 0건/)).toBeVisible()
+ await expect(button(page,'계정으로 돌아가기')).toBeVisible()
+ await expect(page.getByLabel('내 답')).toHaveValue('local answer')
+ await button(other,'로그아웃').click()
+ await other.getByRole('dialog').getByRole('button',{name:'로그아웃'}).click()
+ await expect(button(other,'이메일로 로그인')).toBeVisible()
+ await expect(button(page,'계정으로 돌아가기')).toHaveCount(0)
+ await expect(page.getByLabel('내 답')).toHaveValue('local answer')
+ await other.close()
 })
 
 test('D01, D02 — a delayed refresh opens an isolated guest and returns when the saved session is confirmed',async({page})=>{

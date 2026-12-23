@@ -13,15 +13,37 @@ const requested=authKey+'.pending'
 export let loginWarning=''
 let instance:SupabaseClient|undefined
 let transitioning=false
+// Only put a transport deadline on interactive sign-in requests. SDK refresh
+// and explicitly abortable database requests keep their own retry policy.
+const authFetch:typeof fetch=(input,init)=>{
+ const url=new URL(input instanceof Request?input.url:String(input))
+ if(!url.pathname.endsWith('/auth/v1/otp')&&!url.pathname.endsWith('/auth/v1/verify')&&
+   !(url.pathname.endsWith('/auth/v1/token')&&url.searchParams.get('grant_type')==='pkce'))return fetch(input,init)
+ const signal=init?.signal??(input instanceof Request?input.signal:undefined)
+ const deadline=AbortSignal.timeout(15000)
+ return fetch(input,{...init,signal:signal&&AbortSignal.any?AbortSignal.any([signal,deadline]):signal??deadline})
+}
+async function redeemLink(code:string){
+ try{
+  const api=await client()
+  const {data,error}=await api.auth.exchangeCodeForSession(code)
+  if(error||!data.session)throw Error('login')
+  localStorage.removeItem(requested)
+  return true
+ }catch{
+  loginWarning='로그인 링크를 확인하지 못했어요. 이 브라우저에서 새 메일을 요청해 주세요.'
+  return false
+ }
+}
 async function client(){
  if(!enabled)throw new Error('이 설치본은 기기 저장 모드예요.')
  if(!instance){
    const {createClient}=await import('@supabase/supabase-js')
-   instance=createClient(endpoint!,publishable!,{auth:{storageKey:authKey,flowType:'pkce',detectSessionInUrl:false}})
+   instance??=createClient(endpoint!,publishable!,{global:{fetch:authFetch},auth:{storageKey:authKey,flowType:'pkce',detectSessionInUrl:false}})
  }
  return instance
 }
-export type Account={id:string,email:string,checking?:boolean}
+export type Account={id:string,email:string,checking?:boolean,link?:Promise<boolean>}
 const logoutNotice='dayling.logout-notice'
 async function bounded<T>(work:Promise<T>,ms:number){
  let timer:number|undefined
@@ -42,7 +64,7 @@ export function watchStartupAccount(change:()=>void){
  window.addEventListener('storage',listener)
  return ()=>window.removeEventListener('storage',listener)
 }
-export async function currentUser(){
+export async function currentUser():Promise<Account>{
  if(!enabled)return localAccount
  const url=new URL(location.href)
  const code=url.searchParams.get('code')
@@ -51,15 +73,14 @@ export async function currentUser(){
   // An authorization link must be redeemed on the browser that started this sign-in.
   history.replaceState(null,'',url.pathname+'#settings/account')
   const started=Number(localStorage.getItem(requested))
-  if(code&&started>0&&Date.now()-started<=3600000){
-   try{
-    const api=await client()
-    const {data,error}=await api.auth.exchangeCodeForSession(code)
-    if(error||!data.session)throw new Error('login')
-    localStorage.removeItem(requested)
-    sessionStorage.removeItem('playlist')
-    sessionStorage.removeItem('last-playing')
-   }catch{loginWarning='로그인 링크를 확인하지 못했어요. 이 브라우저에서 새 메일을 요청해 주세요.'}
+  const age=Date.now()-started
+  if(code&&started>0&&age>=0&&age<=3600000){
+   const link=redeemLink(code)
+   // Keep this exact exchange alive once. Retrying the authorization
+   // code from a second component would lose the one-time verifier.
+   const signedIn=await bounded(link,3000)
+   if(signedIn===undefined)return {...localAccount,checking:true,link}
+   if(signedIn)clearPlaylist()
   }else loginWarning='링크가 만료됐거나 다른 브라우저에서 열렸어요. 메일을 요청한 브라우저에서 열어 주세요.'
  }
  try{
@@ -97,11 +118,14 @@ export async function signIn(email:string,token:string){
   goToAccount()
  }catch(error){transitioning=false;throw error}
 }
-function goToAccount(){
+function clearPlaylist(){
  try{
   sessionStorage.removeItem('playlist')
   sessionStorage.removeItem('last-playing')
  }catch{/* The session transition still has to finish. */}
+}
+function goToAccount(){
+ clearPlaylist()
  location.hash='settings/account'
  location.reload()
 }
@@ -128,49 +152,76 @@ async function logout(id:string,erase=false){
   else throw error
  }
 }
-function useAccountRecovery(checking:boolean,flush:()=>Promise<void>){
+function useAccountRecovery(user:Account,flush:()=>Promise<void>){
+ const {checking,link}=user
  const [status,setStatus]=useState<'checking'|'ready'|'expired'|null>(checking?'checking':null)
  const switching=useRef(false)
+ const holding=useRef(false)
  const resume=useCallback(()=>{
   if(transitioning||switching.current)return
   switching.current=true
   void flush().then(()=>goToAccount()).catch(()=>{
    switching.current=false
+   holding.current=true
    setStatus('ready')
   })
  },[flush])
+ const confirmed=useCallback(()=>{
+  if(transitioning)return
+  const dialog=document.querySelector('dialog[open]')
+  // Never interrupt guest work. Once notified, keep the choice explicit
+  // across focus, reconnect and subsequent session confirmations.
+  if(holding.current||/^#(study|cards|player)(\/|$)/.test(location.hash)||
+    (dialog?!dialog.querySelector('[data-signin]'):document.activeElement?.matches('input,textarea,[contenteditable]'))){
+   holding.current=true
+   setStatus('ready')
+  }else resume()
+ },[resume])
+ useEffect(()=>{
+  if(!enabled||user.id!==guest)return
+  const onSignin=(event:StorageEvent)=>{
+   if(transitioning||event.key!==authKey&&event.key!==null)return
+   if(!event.newValue){
+    holding.current=false
+    setStatus(checking?'expired':null)
+   }else if(!checking||status==='expired')confirmed()
+  }
+  window.addEventListener('storage',onSignin)
+  return ()=>window.removeEventListener('storage',onSignin)
+ },[user.id,checking,status,confirmed])
  useEffect(()=>{
   if(!checking)return
-  let active=true,pending=false
+  let active=true,pending=false,exchanging=!!link
   let cancel=()=>{}
-  const confirmed=()=>{
-   if(!active||transitioning)return
-   // Never interrupt an exercise, playlist or open editor to switch profiles.
-   if(/^#(study|cards|player)(\/|$)/.test(location.hash)||document.querySelector('dialog[open]')){
-    setStatus('ready')
-   }else resume()
-  }
   const retry=async()=>{
-   if(!active||pending||!navigator.onLine)return
+   if(!active||pending||exchanging||!navigator.onLine)return
    pending=true
    try{
     const api=await client()
     if(!active)return
     const result=await bounded(api.auth.getSession(),5000)
+    if(!active)return
     if(result?.data.session)confirmed()
-    else if(active&&!localStorage.getItem(authKey))setStatus('expired')
+    else if(!localStorage.getItem(authKey))setStatus('expired')
    }catch{/* Keep the guest profile while offline. */}
    finally{pending=false}
   }
-  void client().then(api=>{
+  void (async()=>{
+   if(link){
+    const ok=await link
+    if(!active)return
+    exchanging=false
+    if(!ok&&!localStorage.getItem(authKey)){setStatus('expired');return}
+   }
+   const api=await client()
    if(!active)return
    const {data}=api.auth.onAuthStateChange((event,session)=>{
     if(!active)return
     if(session)confirmed()
-    else if(event==='SIGNED_OUT')setStatus('expired')
+    else if(event==='SIGNED_OUT'||event==='INITIAL_SESSION'&&!localStorage.getItem(authKey))setStatus('expired')
    })
    cancel=()=>data.subscription.unsubscribe()
-  }).catch(()=>{})
+  })().catch(()=>{if(active)setStatus('expired')})
   const check=()=>void retry()
   window.addEventListener('online',check)
   window.addEventListener('focus',check)
@@ -182,12 +233,12 @@ function useAccountRecovery(checking:boolean,flush:()=>Promise<void>){
    window.removeEventListener('online',check)
    window.removeEventListener('focus',check)
   }
- },[checking,resume])
+ },[checking,link,confirmed])
  return {status,resume}
 }
 export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,update:(fn:(p:Profile)=>Profile)=>void,online:boolean,flush:()=>Promise<void>,importRecords:(fn:(p:Profile)=>Profile)=>Promise<void>){
  const account=user.id!==guest
- const recovery=useAccountRecovery(!!user.checking,flush)
+ const recovery=useAccountRecovery(user,flush)
  const [stamp,setStamp]=useState<SyncStamp>()
  const stampRef=useRef<SyncStamp|undefined>(undefined)
  const [mergeCandidate,setCandidate]=useState<Profile|null>(null)
@@ -223,14 +274,7 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
  },[account,latest,user.id,update,flush])
  useEffect(()=>{
   alive.current=true
-  if(!enabled)return
-  if(!account){
-   const onSignin=(e:StorageEvent)=>{
-     if(e.key===authKey&&e.newValue&&!transitioning&&!user.checking)goToAccount()
-   }
-   window.addEventListener('storage',onSignin)
-   return ()=>window.removeEventListener('storage',onSignin)
-  }
+  if(!enabled||!account)return
   const onStorage=(event:StorageEvent)=>{
    // Supabase normally announces sign-out over BroadcastChannel. The browser
    // storage event still works on devices without that API.

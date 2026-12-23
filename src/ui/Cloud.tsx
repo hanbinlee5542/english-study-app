@@ -1,4 +1,4 @@
-import {useState} from 'react'
+import {useRef,useState} from 'react'
 import { Cloud,RefreshCcw,LogIn, LogOut } from 'lucide-react'
 import { useApp } from '../app'
 import {requestCode,signIn,loginWarning} from '../storage/cloud'
@@ -25,17 +25,20 @@ export function Connection(){
  const [prompt,setPrompt]=useState<'login'|'logout'|'delete'|null>(null)
  const [email,setEmail]=useState(''),[code,setCode]=useState('')
  const [sent,setSent]=useState(false),[error,setError]=useState(''),[pending,setPending]=useState(false)
- function close(){setPrompt(null);setError('');setCode('');setSent(false)}
- const locked=pending&&prompt!=='login'
+ const promptId=useRef(0)
+ function close(){promptId.current++;setPrompt(null);setError('');setCode('');setSent(false)}
+ const locked=pending&&(prompt!=='login'||sent)
  const disabled=pending||prompt==='delete'&&(email!==cloud.user.email||!online)
  async function submit(){
   if(disabled)return
+  const id=promptId.current
   setPending(true);setError('')
   try{
    if(prompt==='logout'||prompt==='delete')await cloud.logout(prompt==='delete')
-   else if(!sent){await requestCode(email.trim());setSent(true)}
+   else if(!sent){await requestCode(email.trim());if(id===promptId.current)setSent(true)}
    else await signIn(email.trim(),code.trim())
   }catch(e){
+   if(id!==promptId.current)return
    const code=(e as {code?:string}).code
    if(code==='email_address_not_authorized')setError('현재 서비스에서는 등록된 팀의 이메일만 사용할 수 있어요. 게스트로 계속 학습할 수 있어요.')
    else if(code==='over_email_send_rate_limit'||code==='over_request_rate_limit')setError('메일 발송 한도에 도달했어요. 잠시 후 다시 시도해 주세요.')
@@ -53,9 +56,11 @@ export function Connection(){
     <button className="secondary" disabled={!online||cloud.busy} onClick={()=>void cloud.sync()}><RefreshCcw size={17}/>지금 동기화</button>
     <div className="spread"><button className="text-action" disabled={cloud.busy} onClick={()=>setPrompt('logout')}><LogOut size={16}/>로그아웃</button>
     <button className="text-action danger" disabled={cloud.busy||!online} onClick={()=>{setEmail('');setPrompt('delete')}}>계정 삭제</button></div>
-   </div>:<button className="secondary" disabled={!online} onClick={()=>setPrompt('login')}><LogIn size={17}/>{online?'이메일로 로그인':'온라인에서 로그인할 수 있어요'}</button>}
+   </div>:cloud.recovery.status==='checking'&&cloud.user.link?<p className="sub">로그인 링크를 확인하고 있어요. 기다리는 동안 게스트로 공부할 수 있어요.</p>:
+    cloud.recovery.status==='ready'?<button className="secondary" disabled={saveError} onClick={cloud.recovery.resume}>로그인한 계정 열기</button>:
+    <button className="secondary" disabled={!online||pending} onClick={()=>setPrompt('login')}><LogIn size={17}/>{online?'이메일로 로그인':'온라인에서 로그인할 수 있어요'}</button>}
   {prompt&&<Dialog busy={locked} title={prompt==='login'?'이메일로 로그인':prompt==='delete'?'계정을 삭제할까요?':'로그아웃할까요?'} close={close}>
-   <form className="stack" onSubmit={e=>{e.preventDefault();void submit()}}>
+   <form data-signin={prompt==='login'?'':undefined} className="stack" onSubmit={e=>{e.preventDefault();void submit()}}>
     {prompt==='login'?<><p>{sent?'이메일의 로그인 링크를 이 브라우저에서 열어 주세요. 숫자 코드가 왔다면 아래에 입력하세요.':'이메일로 가입하거나 로그인할 수 있어요. 계정에 연결한 학습 기록은 동기화 서버에 저장돼요.'}</p>
       <label>이메일<input type="email" value={email} onChange={e=>setEmail(e.target.value)} disabled={sent||pending} autoComplete="email" required/></label>
       {sent&&<label>인증 코드<input inputMode="numeric" autoComplete="one-time-code" value={code} disabled={pending} onChange={e=>setCode(e.target.value)} pattern="[0-9]{6,12}" maxLength={12} required/></label>}</>:

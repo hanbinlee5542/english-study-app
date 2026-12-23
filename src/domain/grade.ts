@@ -100,7 +100,11 @@ export function check(item:Item,q:Question,value:string,strict=false):Attempt['r
  const answers=solutions(item,q)
  const exact=strict && !['choice','listen','order','speak','repeat','meaning'].includes(q.type)
  const norm=(v:string)=>{
-  if(q.type==='meaning')return normalize(v).replaceAll(' ','')
+  if(q.type==='meaning'){
+   const compact=normalize(v).replaceAll(' ','')
+   // ~ marks a placeholder in dictionary entries such as "~인 것 같다".
+   return item.level<=2?compact.replace(/(?<!\d)[~∼](?!\d)/g,''):compact
+  }
   const text=normalize(v,exact)
   return !exact&&item.level>=3&&['write','repeat','speak','dictate','describe'].includes(q.type)?standardizedNumbers(text):text
  }

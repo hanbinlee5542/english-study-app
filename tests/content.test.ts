@@ -117,6 +117,46 @@ it('P03 all public words have four distinct answers with only one matching sense
   if(new Set(options).size!==4||options.filter(v=>allMeanings(item).includes(v)).length!==1)throw Error(item.en+' '+options.join(','))
  }
 })
+it('P01–03 recognizes dictionary placeholder marks and supplies a clue for ambiguous phrases',()=>{
+ const seem=findWord('seem')!
+ const q=question(seem,'meaning',baseItems)
+ for(const answer of ['인 것 같다','~인 것 같다','～인것같다','∼ 인 것 같다.']){
+  expect(check(seem,q,answer)).toBe('correct')
+ }
+ expect(check(seem,q,'아닌 것 같다')).not.toBe('correct')
+ expect(check({...seem,ko:'2~3일'},q,'23일')).not.toBe('correct')
+ for(const [word,gloss] of [['before','하기 전에'],['until','할 때까지']]){
+  const clause=inSense(findWord(word)!,gloss)
+  const answer=word==='before'?'전에':'까지'
+  expect(check(clause,q,'~'+answer)).toBe('correct')
+  expect(check(clause,q,answer)).toBe('correct')
+ }
+ const find=baseItems.find(i=>i.en==='find out')!
+ const figure=baseItems.find(i=>i.en==='figure out')!
+ expect(find.ko).toBe(figure.ko)
+ expect(question(find,'spelling',baseItems).cue).toMatch(/4 · 3글자/)
+ expect(question(figure,'spelling',baseItems).cue).toMatch(/6 · 3글자/)
+ for(const [form,head] of [['zipped','zip'],['overspent','overspend'],['outgrown','outgrow'],['resold','resell'],['outbidding','outbid']]){
+  expect(findWord(form)?.en).toBe(head)
+ }
+})
+it('P03, P08 match word category, phrase function or a common sentence frame where possible',()=>{
+ const coat=findWord('overcoat')!
+ const clothing=new Set(baseItems.filter(i=>i.level===1&&i.grade===coat.grade&&i.pos===coat.pos&&i.topic===coat.topic).map(i=>i.ko))
+ const order=baseItems.find(i=>i.en==='Could I have an iced latte instead?')!
+ const variations=new Set(baseItems.filter(i=>i.level===order.level&&(i.pattern===order.pattern||i.slot===order.slot)).map(i=>i.ko))
+ const chore=baseItems.find(i=>i.pattern==='chores-phrase')!
+ const actions=new Set(baseItems.filter(i=>i.level===2&&i.topic===chore.topic&&(
+   i.grammar==='동사구'||i.pos==='동사구'||/(?:다|하기)$/.test(i.ko)
+ )).map(i=>i.ko))
+ for(const [target,group] of [[coat,clothing],[order,variations],[chore,actions]] as const){
+  for(let round=0;round<10;round++){
+   const options=question(target,round%2?'choice':'listen',baseItems).choices
+   expect(options).toHaveLength(4)
+   expect(options.every(v=>group.has(v)),options.join(' / ')).toBe(true)
+  }
+ }
+})
 it('C01 counts distinct headwords once across grades and excludes inflection families',()=>{
  const stats=JSON.parse(readFileSync('public/data/lexicon.json','utf8'))
  const sources=readFileSync('content/families.txt','utf8').trim().split(/\r?\n/).filter(s=>s&&!s.startsWith('#'))
@@ -236,9 +276,10 @@ it('P01 every sense carries an example and accepts only appropriate registered K
    const item=inSense(base,gloss.ko)
    const q=question(item,'meaning',baseItems)
    if(!item.example||!item.exampleKo||!item.context||q.sense!==gloss.ko)issues.push(item.en+' / '+gloss.ko)
-   const acceptable=new Set([gloss.ko,...gloss.meanings].map(v=>normalize(v).replaceAll(' ','')))
+   const asGloss=(v:string)=>normalize(v).replace(/[ ~]/g,'')
+   const acceptable=new Set([gloss.ko,...gloss.meanings].map(asGloss))
    for(const answer of allMeanings(base)){
-     const expected=acceptable.has(normalize(answer).replaceAll(' ',''))?'correct':'wrong'
+     const expected=acceptable.has(asGloss(answer))?'correct':'wrong'
      if(check(item,q,answer)!==expected)issues.push(item.en+' / '+gloss.ko+' / '+answer)
    }
    const choices=pickOptions(item,baseItems)

@@ -13,7 +13,32 @@ export function* sample<T>(input:readonly T[]){
   yield input[pick]
  }
 }
-const key=(t:string)=>normalize(t).replace(/[\s·~()~～-]+/g,'')
+const key=(t:string)=>normalize(t).replace(/[\s·~()∼-]+/g,'')
+function phraseType(item:Item){
+ if(item.pos||item.grammar)return item.pos??item.grammar
+ if(/(?:다|하기)$/.test(item.ko))return '동사구'
+ if(/(?:한|운|은|는)$/.test(item.ko))return '형용사'
+ return '기타'
+}
+// Favor choices that require understanding the prompt. In a sentence drill,
+// vary the object OR the sentence pattern so both kinds of cues get practice.
+function optionGroups(i:Item){
+ const level='L'+i.level
+ if(i.level===1){
+  const pos='P'+i.pos
+  const grade=pos+'-'+i.grade
+  return [grade+'-'+i.topic,grade,pos,level]
+ }
+ if(i.level===2){
+  const form='F'+phraseType(i)
+  return [form+'-'+i.topic,form+'-'+i.grade,form,level]
+ }
+ const kind=level+(/\?$/.test(i.en)?'?':'.')
+ const groups=[kind+'-'+i.topic,kind,level]
+ if(i.pattern)groups.unshift('M'+i.pattern)
+ if(i.slot)groups.unshift(level+'-S'+i.slot)
+ return groups
+}
 function index(bank:Item[]){
  const groups=new Map<string,Item[]>()
  const ambiguities=new Map<string,Set<string>>()
@@ -23,17 +48,15 @@ function index(bank:Item[]){
  }
  for(const i of bank){
   if(!i.ko.trim())continue
-  add('L'+i.level,i)
-  if(i.level!==1)continue
+  for(const group of optionGroups(i))add(group,i)
+  if(i.level>2)continue
   const word=i.en.toLowerCase()
   for(const gloss of allMeanings(i)){
-   const id=key(gloss)
+   const id=i.level+':'+key(gloss)
    if(!ambiguities.has(id))ambiguities.set(id,new Set())
    ambiguities.get(id)!.add(word)
   }
-  add('P'+i.pos,i)
-  add('G'+i.grade+'-'+i.pos,i)
-  if(!i.id.startsWith('user-'))add('T'+i.grade,i)
+  if(i.level===1&&!i.id.startsWith('user-'))add('T'+i.grade,i)
  }
  return {groups,ambiguities,length:bank.length,tail:bank.at(-1)}
 }
@@ -59,7 +82,10 @@ export function chooseForTest(bank:Item[],grade:number,used:Set<string>){
 export function pickOptions(item:Item,bank:Item[]){
  if(!item.ko.trim())return []
  const {groups}=catalog(bank)
- const order=item.level===1?['G'+item.grade+'-'+item.pos,'P'+item.pos,'L1']:['L'+item.level]
+ const order=optionGroups(item)
+ if(item.level>=3&&item.pattern&&item.slot&&Math.random()<.5){
+  ;[order[0],order[1]]=[order[1],order[0]]
+ }
  const meanings=new Set(allMeanings(item).map(key))
  const terms=new Set([item.en,...(item.alt??[])].map(normalizeTerm))
  const choices=[item.ko]
@@ -85,11 +111,22 @@ export function pickOptions(item:Item,bank:Item[]){
 }
 
 export function spellingCue(item:Item,bank:Item[]){
- if(item.level!==1)return
- const words=catalog(bank).ambiguities.get(key(item.ko))
+ if(item.level>2)return
+ const words=catalog(bank).ambiguities.get(item.level+':'+key(item.ko))
  if(!words||words.size<2)return
  const target=item.en.toLowerCase()
  const others=[...words].filter(w=>w!==target)
+ if(item.level===2){
+  const lengths=(w:string)=>w.split(/\s+/).map(part=>part.length).join(' · ')
+  const same=others.filter(w=>lengths(w)===lengths(target))
+  const count=target.split(/\s+/).length+'단어'
+  if(!same.length)return count+' ('+lengths(target)+'글자)'
+  const first=target.split(/\s+/).map((w,i)=>{
+   const n=same.some(s=>s.split(/\s+/)[i]!==w)?1:0
+   return w.slice(0,n)+'_'.repeat(w.length-n)
+  }).join(' ')
+  return count+' · '+first
+ }
  let n=0
  while(n<target.length-1&&others.some(w=>w.length===target.length&&w.slice(0,n)===target.slice(0,n)))n++
  if(!n)return target.length+'글자'

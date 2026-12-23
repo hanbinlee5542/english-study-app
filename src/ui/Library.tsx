@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil } from 'lucide-react'
+import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil } from 'lucide-react'
 import { useApp } from '../app'
 import { emptyMeta, grades,mastery,skills,taskLabel, type Item,type Task } from '../domain/model'
 import { nextLabel,summarize } from '../domain/progress'
@@ -92,6 +92,19 @@ export function Words(){
 }
 
 export function Detail({item,close}:{item:Item,close:()=>void}){
+ const [history,setHistory]=useState<Item[]>([])
+ const active=history.at(-1)??item
+ const earlier=history.length>0?(history.at(-2)??item):undefined
+ function inspect(target:Item){
+   const path=[item,...history]
+   const found=path.findIndex(i=>i.id===target.id&&i.ko===target.ko)
+   setHistory(found<0?[...history,target]:history.slice(0,found))
+ }
+ const back=()=>setHistory(stack=>stack.slice(0,-1))
+ return <WordSheet key={active.id+'|'+active.ko} item={active} close={close} earlier={earlier} inspect={inspect} back={back}/>
+}
+
+function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,earlier?:Item,back:()=>void,inspect:(other:Item)=>void}){
  const {profile:p,progress,changeMeta,start,route}=useApp()
  const m=p.meta[item.id]??emptyMeta()
  const [editing,setEditing]=useState(false)
@@ -113,6 +126,7 @@ export function Detail({item,close}:{item:Item,close:()=>void}){
  const focus=(type:Task)=>{close();start('집중 학습',[{item,type}])}
  return <Dialog title={editing?'표현 편집':'표현 상세'} close={close} wide>
    <div className="stack">
+    {earlier&&!editing&&<button type="button" className="text-action accent back-word" onClick={back}><ArrowLeft size={17}/><span>이전 표현 · {earlier.en} ({earlier.ko})</span></button>}
     <div className="spread wrap">
      <h2 lang="en">{item.en}</h2>
      <div className="row entry-tools"><Listen phrase={item.en}/><button type="button" aria-label="즐겨찾기" aria-pressed={m.favorite} className="icon" onClick={()=>changeMeta(item.id,{favorite:!m.favorite,saved:m.saved||!m.favorite})}><Star size={20} fill={m.favorite?'#ffbc46':'none'} color={m.favorite?'#ecaa34':'currentColor'}/></button><Save item={item}/></div>
@@ -129,7 +143,7 @@ export function Detail({item,close}:{item:Item,close:()=>void}){
      <div className="spread wrap"><span className="sub">{m.saved?m.folder:''} {m.tags.map(t=>' #'+t)}</span>
       <button className="text-action accent" onClick={()=>setEditing(true)}><Pencil size={15}/> {m.custom?'뜻 · ':''}폴더 · 메모 편집</button></div>
      {m.memo&&<blockquote>{m.memo}</blockquote>}
-     <Explanation item={item} expanded/>
+     <Explanation item={item} expanded onInspect={inspect}/>
      <hr/>
      <div className="spread wrap"><strong>학습 기록</strong><small>{log.length}회 · {summary.rate===null?'정답률 기록 없음':summary.rate+'%'} {earliest?'· 다음 복습 '+nextLabel(earliest):''}</small></div>
      {tracks.map(t=>{

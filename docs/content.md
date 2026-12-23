@@ -7,6 +7,7 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 - `content/words/`의 각 묶음에 어휘 등급, 주제, 품사를 지정한다. 0~6은 Pre-A1, A1, A2, B1, B2, C1, C2 참고 구분이다. 공식 CEFR 평가나 등급 인증을 받은 자료는 아니다.
 - `src/content/featured.txt`에는 예문과 팁이 있는 선별 항목을 둔다. 같은 철자를 여러 번 등록해도 한 단어로 묶는다. `content/families.txt`에서 기본형과 활용형을 연결해 수량을 계산한다. 하나의 표제어가 여러 수준에 속하면 가장 낮은 수준으로 한 번만 센다. 초기 목표의 기초 범위는 B1까지로 정했다.
 - `content/senses.txt`는 다의어의 문맥, 품사, 예문, 뜻별 발음을 작성하는 곳이다. `src/content/usage.txt`에서 특정 품사의 용례를 보완할 수 있다. 뜻을 나타내는 한국어 첫 표기는 저장된 문제를 복원할 때에도 사용하므로 임의로 바꾸지 않는다.
+- `src/content/featured-senses.txt`에는 선별 단어의 추가 용례를, `src/content/relations.txt`에는 뜻별 유의어와 반의어를 둔다. 같은 줄에서 빗금 양쪽은 대조 관계이고, 같은 쪽은 뜻이 가까운 단어다. 다의어는 해당 뜻을 지정한다. 유의어는 객관식에서 오답 보기에 넣지 않으며, 철자 문제의 대체 정답으로 자동 인정하지 않는다.
 - 미국식 발음은 `cmu-pronouncing-dictionary`의 CMUdict 기호를 IPA로 변환하고 `content/pronunciation.txt` 및 뜻별 표기로 보정한다. 강세와 음절 위치는 근사값이다. 원자료 고지와 이용 조건은 [패키지별 고지](../public/licenses/packages.txt)에 포함한다.
 - 빌드에서 `public/data/words.tsv`와 [수량 보고서](../public/data/lexicon.json)를 다시 생성한다. 철자 수, 활용형을 합친 표제어 수, 등급별 수, 발음 누락 수를 구분한다.
 

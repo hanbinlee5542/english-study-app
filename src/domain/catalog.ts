@@ -1,5 +1,6 @@
 import type {Item} from './model'
 import {normalize} from './grade'
+import {similarTerms} from './relations'
 import {allMeanings} from './senses'
 
 /** Partial Fisher-Yates. Only allocate entries actually inspected. */
@@ -63,7 +64,7 @@ export function pickOptions(item:Item,bank:Item[]){
  const terms=new Set([item.en,...(item.alt??[])].map(normalizeTerm))
  const choices=[item.ko]
  function normalizeTerm(v:string){return normalize(v)}
- const visited=new Set([item.id])
+ const visited=new Set([item.id,...(similarTerms(item)??[])])
  for(const group of order){
   for(const other of sample(groups.get(group)??[])){
    if(visited.has(other.id))continue
@@ -75,6 +76,7 @@ export function pickOptions(item:Item,bank:Item[]){
    if(aliases.some(m=>!m||meanings.has(m)))continue
    aliases.forEach(m=>meanings.add(m))
    english.forEach(v=>terms.add(v))
+   for(const id of similarTerms(other)??[])visited.add(id)
    choices.push(other.ko)
    if(choices.length===4)return [...sample(choices)]
   }

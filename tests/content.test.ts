@@ -7,6 +7,7 @@ import {itemSchema,initialConfig,initialProfile,levels,profileSchema} from '../s
 import {filterItems,question} from '../src/domain/plan'
 import {begin,setSession,submit,next,edit} from '../src/domain/session'
 import {inSense} from '../src/domain/senses'
+import {relatedTo,similarTerms} from '../src/domain/relations'
 import {findWord,extractForms} from '../src/content/forms'
 import {pickOptions} from '../src/domain/catalog'
 import {allMeanings} from '../src/domain/senses'
@@ -54,6 +55,29 @@ it('P01 separates senses across topics, restoration, grading and retries',()=>{
  expect(retry).toMatchObject({retry:2,sense:'강둑'})
  expect(check(inSense(basic,retry.sense),retry,'강기슭')).toBe('correct')
  expect(check(river,q,'강의 가장자리')).toBe('self')
+})
+it('C06 keeps related expressions attached to the right sense and excludes synonyms from distractors',()=>{
+ const light=findWord('light')!
+ const weight=inSense(light,'가벼운')
+ expect(relatedTo(light)?.opposite??[]).toEqual([])
+ expect(relatedTo(weight)?.opposite.map(i=>i.en)).toEqual(['heavy'])
+ expect(relatedTo(findWord('heavy')!)?.opposite[0].ko).toBe('가벼운')
+ expect(relatedTo(findWord('short')!)?.opposite[0].en).toBe('long')
+ expect(relatedTo(inSense(findWord('short')!,'키가 작은'))?.opposite[0].en).toBe('tall')
+ const reserved=inSense(findWord('book')!,'예약하다')
+ expect(reserved.related).toMatch(/book a table/)
+ expect(reserved.variants).toMatch(/booked/)
+ expect(relatedTo(reserved)?.similar[0].en).toBe('reserve')
+ expect(inSense(reserved,'책').example).toBe('I read a book on the bus.')
+ expect(inSense(reserved,'책').variants).toBeUndefined()
+ const happy=findWord('happy')!,glad=findWord('glad')!
+ expect(similarTerms(happy)?.has(glad.id)).toBe(true)
+ const limited=[happy,glad,...['book','green','day'].map(w=>findWord(w)!)]
+ for(let i=0;i<10;i++){
+  const choices=pickOptions(happy,limited)
+  expect(choices).toHaveLength(4)
+  expect(choices).not.toContain(glad.ko)
+ }
 })
 it('C04, C06 groups irregular forms, keeps exact headwords and rejects ambiguous guesses',()=>{
  expect(extractForms(['went','go','gone','children','opened','opens','churches','dogs','walking','coffee','coffee'].map(x=>[x,''])).map(([w])=>w)).toEqual(['go','child','open',findWord('church')?'church':'churches',findWord('dog')?'dog':'dogs','walk','coffee'])

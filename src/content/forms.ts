@@ -31,10 +31,14 @@ export function indexForms(bank:Item[]){
  const direct=new Map<string,Item>()
  for(const item of bank)if(item.level===1)direct.set(item.en.toLowerCase(),item)
  for(const [term,item] of direct){
-  const verb=item.pos==='동사'||item.senses?.some(s=>s.pos==='동사')
-  const noun=item.pos==='명사'||item.senses?.some(s=>s.pos==='명사')
+  const isVerb=(pos?:string)=>pos?.split(/[·/]/).includes('동사')
+  const isNoun=(pos?:string)=>pos?.split(/[·/]/).includes('명사')
+  const verb=isVerb(item.pos)||item.senses?.some(s=>isVerb(s.pos))
+  const noun=isNoun(item.pos)||item.senses?.some(s=>isNoun(s.pos))
   const forms=irregular.get(term)??(verb?regularVerb(term):[])
-  if(forms.length&&!item.variants)item.variants=forms.join(' · ')
+  const display=(pos?:string)=>forms.length&&(!verb||isVerb(pos))?forms.join(' · '):undefined
+  item.variants=display(item.pos)
+  for(const s of item.senses??[])s.variants=display(s.pos)
   const inflections=new Set(forms)
   if(noun&&!irregular.has(term)&&!term.endsWith('s'))inflections.add(plural(term))
   for(const form of inflections){

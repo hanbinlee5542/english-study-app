@@ -1,0 +1,16 @@
+@2 감정 형용사
+joyful 기쁨에 찬/즐거운;gloomy 우울한/침울한;thrilled 아주 신이 난/정말 기쁜;insecure 자신이 없는/불안한;courageous 용기 있는/용감한;impolite 예의 없는/무례한;caring 자상한/남을 잘 돌보는;truthful 정직한/진실한;dishonest 정직하지 않은/부정직한;wise 현명한/지혜로운;foolish 어리석은/바보 같은;hardworking 부지런한/근면한;mad 화가 난/화난;astonished 깜짝 놀란/몹시 놀란;puzzled 어리둥절한/당황한
+@3 감정 형용사
+self-assured 자신감 있는/자신만만한;cowardly 비겁한/겁이 많은;courteous 공손한/예의 바른;stingy 인색한/구두쇠인;insincere 진심이 아닌/성의 없는;cautious 신중한/조심스러운;irresponsible 무책임한;indifferent 무관심한/관심 없는;diligent 부지런한/성실한;dependent 의존하는/의존적인;ungrateful 감사할 줄 모르는;distressed 괴로워하는/괴로운
+@2 쇼핑 형용사
+costly 비용이 많이 드는/비싼;inexpensive 저렴한/값이 싼;fake 가짜의/위조된
+@2 일상 형용사
+unimportant 중요하지 않은/사소한;incorrect 틀린/잘못된;alike 비슷한/서로 닮은;unclear 분명하지 않은/불분명한;closed 닫힌/문을 닫은
+@2 일상 부사
+seldom 좀처럼 ~않는/드물게;occasionally 가끔/때때로;truly 정말로/진심으로;eventually 결국/마침내;rapidly 빠르게/급속히;particularly 특히/특별히
+@3 직장 형용사
+assertive 자기주장이 분명한/당당한;attentive 세심한/주의 깊은;cooperative 협조적인/협동적인;trustworthy 믿을 만한/신뢰할 수 있는;adaptable 적응력이 좋은/적응을 잘하는;competent 유능한/능숙한;capricious 변덕스러운
+@4 감정 형용사
+resentful 분개한/원망하는;restless 안절부절못하는/불안한;blunt 직설적인/무딘;inconsiderate 배려가 없는/사려 깊지 못한;sympathetic 동정적인/공감하는;empathetic 공감 능력이 있는/공감하는;talkative 말이 많은/수다스러운;observant 관찰력이 좋은/주의 깊은;outspoken 거침없이 말하는/솔직한;reserved 내성적인/말수가 적은;impulsive 충동적인/즉흥적인;bossy 남에게 이래라저래라 하는/고압적인;moody 기분 변화가 심한/변덕스러운
+@4 감정 명사
+perseverance 끈기/인내;dignity 존엄성/품위;humility 겸손/겸손함;integrity 진실성/청렴함;assertiveness 자기주장이 분명한 태도

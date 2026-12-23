@@ -1,0 +1,5 @@
+# term|grade|topic|pos|glosses|context|sentence|translation|tip|collocation
+book|2|여행|동사|예약하다/예매하다|숙소나 표|I'd like to book a room for two nights.|이틀 묵을 방을 예약하고 싶어요.|book 뒤에 예약하는 대상과 기간을 차례로 말해요.|book a table 식당 자리를 예약하다
+window|2|기술|명사|창/화면 창|컴퓨터 화면|Open a new window in your browser.|브라우저에서 새 창을 여세요.|프로그램에서 독립적으로 열리는 화면을 window라고 해요.|a pop-up window 팝업 창
+ticket|2|여행|명사|딱지/위반 통지서/범칙금 통지서|주차 위반|I got a parking ticket this morning.|오늘 아침에 주차 위반 딱지를 받았어요.|교통 규칙 위반으로 발급받는 통지서도 ticket이라고 해요.|a speeding ticket 과속 위반 딱지
+sun|1|자연|명사|햇볕/햇빛|날씨와 햇살|Let's sit in the sun.|햇볕이 드는 곳에 앉자.|in the sun은 햇볕이 드는 곳을 말해요.|stay out of the sun 햇볕을 피하다

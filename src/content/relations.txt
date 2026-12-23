@@ -1,0 +1,241 @@
+# Members on the same side are near-synonyms. Opposite sides show a contrast in this sense.
+# Multi-sense headwords use their Korean gloss. Spaces in a gloss become underscores.
+happy glad pleased / unhappy sad
+cheerful joyful / gloomy
+excited thrilled / bored
+calm relaxed / tense:긴장한 nervous
+comfortable / uncomfortable
+confident self-assured / insecure
+brave courageous / cowardly
+kind:친절한 caring / cruel
+polite courteous / rude impolite
+generous / selfish stingy
+honest truthful / dishonest
+patient:참을성_있는 / impatient
+sincere genuine / insincere
+friendly:친근한 / unfriendly
+careful cautious / careless
+responsible:책임감_있는 / irresponsible
+humble modest / arrogant
+wise / foolish
+smart clever intelligent / stupid
+curious:호기심이_많은 / indifferent
+hardworking diligent / lazy
+independent / dependent
+optimistic hopeful / pessimistic
+positive / negative
+grateful thankful / ungrateful
+angry mad furious
+afraid scared frightened
+surprised amazed astonished
+upset:속상한 distressed
+confused puzzled
+quiet silent / loud noisy
+beautiful pretty / ugly
+young / old:나이_든
+rich wealthy / poor
+healthy / sick ill
+well:잘 / badly
+awake / asleep
+alive / dead
+strong powerful / weak:약한
+energetic / tired exhausted
+big large / small little:작은
+huge enormous / tiny
+tall / short:키가_작은
+long / short:짧은
+high / low
+wide broad / narrow
+thick / thin
+heavy / light:가벼운
+empty:비어_있는 / full
+hard:단단한 / soft
+smooth / rough
+deep / shallow
+tight / loose
+sharp / dull
+wet / dry
+clean:깨끗한 / dirty
+hot / cold:차가운
+warm:따뜻한 / cool:시원한
+bright:밝은 / dark
+sweet / bitter
+delicious tasty
+fresh / stale
+expensive costly / cheap inexpensive
+easy simple / difficult tough hard:어려운
+possible / impossible
+safe / dangerous
+useful helpful / useless
+important essential / unimportant
+necessary / unnecessary
+common / rare
+usual / unusual
+normal ordinary
+correct:올바른 accurate right:올바른 / incorrect wrong
+true / false
+similar alike / different
+same / different
+clear obvious / unclear
+real / fake
+natural:천연의 / artificial:인공적인
+public:공공의 / private
+open:열린 / closed
+available / unavailable
+busy / free:시간이_있는
+fast:빠른 quick / slow
+early:이른 / late:늦은
+new / old:오래된
+modern:현대의 / traditional
+first:첫_번째의 / last:마지막의
+next:다음의 / previous
+near:가까운 close:가까운 / far:먼
+local / global
+indoor / outdoor
+north / south
+east / west
+left / right:오른쪽의
+inside / outside
+front / back:뒤쪽
+top / bottom
+above / below
+up / down
+before:하기_전에 / after:한_뒤에
+always / never:결코_~않다
+often frequently / rarely seldom
+sometimes occasionally
+usually normally
+almost nearly
+perhaps maybe
+really truly
+finally eventually
+quickly rapidly / slowly
+especially particularly
+also too:역시
+here / there
+together / apart
+more:더_많은 / less
+many / few
+much / little:조금의
+all:모두 / none
+yes / no
+considerate / inconsiderate
+reliable:신뢰할_수_있는 trustworthy
+capable competent
+# Verbs
+begin start:시작하다 / finish:끝내다 end:끝나다
+arrive / leave:떠나다 depart
+come / go
+buy purchase:구매하다 / sell
+give / receive
+lend / borrow
+send / receive
+accept / refuse reject decline:거절하다
+agree consent / disagree:동의하지_않다
+allow permit / forbid prohibit
+answer:대답하다 reply:답장하다 respond
+ask:묻다 / answer:대답하다
+appear / disappear
+succeed / fail:실패하다
+win / lose:지다
+find / lose:잃다
+bring / take
+build:짓다 construct / destroy
+create:창조하다 produce:생산하다
+fix repair:수리하다
+connect / disconnect
+open:열다 / close:닫다 shut
+lock:잠그다 / unlock
+increase:증가하다 rise / decrease fall:떨어지다 decline:감소하다
+grow / shrink
+reduce lessen
+save:저축하다 / spend
+earn / spend
+add / subtract
+include contain / exclude
+attach / detach
+join:참여하다 / leave:떠나다
+enter / exit:나가다
+push / pull
+raise:올리다 / lower
+lift:들어_올리다 / drop
+stand / sit
+live:살다 / die
+wake / sleep
+remember recall / forget
+teach / learn
+ask:묻다 inquire
+explain clarify
+speak talk
+choose select pick
+decide determine
+check:검사하다 examine inspect
+stop / continue
+pause / resume:재개하다
+love:사랑하다 adore / hate dislike
+enjoy like:좋아하다 / dislike
+help:돕다 assist
+protect defend / attack:공격하다
+improve:개선하다 / worsen
+try attempt
+want desire:원하다
+need require
+recommend suggest
+change:바꾸다 alter modify
+delay:미루다 postpone
+reserve book:예약하다
+support:지지하다 / oppose
+trust:믿다 / doubt:의심하다
+hide conceal / reveal
+catch:잡다 / miss:놓치다
+focus:집중하다 concentrate
+tell:말해_주다 inform notify
+complete:완성하다 finish:마치다
+adapt adjust:적응하다
+encourage / discourage
+discover find
+respond react
+delete remove
+search seek
+get obtain
+arrive reach
+understand comprehend
+save:구하다 rescue
+spoil ruin:망치다
+discuss:논의하다 debate:토론하다
+call:전화하다 phone:전화하다
+walk stroll
+jump leap
+shout yell
+smile:미소_짓다 / frown
+cry weep
+relax rest:쉬다
+hurry rush
+remain stay
+own:소유하다 possess
+throw toss
+pass:합격하다 / fail:낙제하다
+permit authorize
+provide supply:공급하다
+check:확인하다 confirm
+collect gather
+follow / lead:이끌다
+expand / contract:수축하다
+combine mix / separate:분리하다
+divide split
+win beat:이기다
+confirm / deny
+encounter meet:만나다
+admit / deny
+blame:탓하다 / praise
+praise compliment:칭찬하다
+attract:끌어들이다 / repel
+quit stop
+involve include
+obtain acquire
+think believe
+annoy irritate
+fill / empty:비우다
+cover / uncover
+tie:묶다 / untie
+watch:보다 observe

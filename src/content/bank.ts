@@ -1,6 +1,9 @@
 import type { Item, Meta, Sense } from '../domain/model'
+import {indexRelations} from '../domain/relations'
+import links from './relations.txt?raw'
 import {indexForms} from './forms'
 import words from './featured.txt?raw'
+import secondary from './featured-senses.txt?raw'
 import phrases from './sentences.txt?raw'
 import usage from './usage.txt?raw'
 import long from './long.txt?raw'
@@ -24,6 +27,14 @@ const handpicked:Item[]=[
    chunks:parts.split('~').map((v,i)=>[v.trim(),kParts.split('~')[i]] as [string,string])}
  })
 ]
+for(const [en,grade,topic,pos,gloss,context,example,exampleKo,tip,related] of parse(secondary)){
+ const item=handpicked.find(i=>i.en===en&&i.level===1)
+ if(!item?.pos||!item.ipa)throw Error('Missing primary word '+en)
+ item.senses??=[{grade:item.grade,topic:item.topic,topics:[item.topic],pos:item.pos,ko:item.ko,meanings:item.meanings??[],
+    ipa:item.ipa,context:item.context,example:item.example,exampleKo:item.exampleKo,tip:item.tip,related:item.related}]
+ const [ko,...meanings]=gloss.split('/')
+ item.senses.push({grade:+grade,topic,topics:[topic],pos,ko,meanings,ipa:item.ipa,context,example,exampleKo,tip,related})
+}
 export const baseItems=[...handpicked]
 indexForms(baseItems)
 export function loadLexicon(text:string){
@@ -39,6 +50,7 @@ export function loadLexicon(text:string){
   if(item.pos===pos)Object.assign(item,{context,example,exampleKo,tip})
  }
  indexForms(baseItems)
+ indexRelations(baseItems,links)
 }
 export function loadLessons(lessons:Item[]){
  for(const item of lessons)baseItems.push(item)

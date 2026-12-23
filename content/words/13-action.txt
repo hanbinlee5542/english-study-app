@@ -1,0 +1,16 @@
+@2 일상 동사
+shrink 줄어들다/오그라들다;lower 낮추다/내리다;pause 잠깐 멈추다/일시 정지하다;dislike 싫어하다;attempt 시도하다/해 보다;spoil 망치다/상하게 하다;stroll 산책하다/거닐다;leap 뛰어오르다/껑충 뛰다;yell 소리치다/고함을 지르다;rush 서두르다/급히 가다;toss 가볍게 던지다/던지다;uncover 덮개를 벗기다/드러내다
+@3 감정 동사
+adore 아주 좋아하다/사랑하다;discourage 의욕을 꺾다/낙담시키다;irritate 짜증 나게 하다/화나게 하다
+@3 직장 동사
+construct 건설하다/짓다;inquire 문의하다/묻다;alter 바꾸다/변경하다;inspect 점검하다/검사하다;reveal 드러내다/공개하다;seek 찾다/구하다;exclude 제외하다/빼다
+@3 기술 동사
+detach 떼어 내다/분리하다
+@3 학교 동사
+forbid 금지하다/허락하지 않다;comprehend 이해하다/파악하다;recall 기억해 내다/떠올리다
+@4 사회 동사
+possess 소유하다/지니다;consent 동의하다/승낙하다;conceal 숨기다/감추다
+@4 자연 동사
+repel 밀어내다/물리치다
+@3 건강 동사
+worsen 악화되다/악화시키다/나빠지다;lessen 줄이다/줄어들다

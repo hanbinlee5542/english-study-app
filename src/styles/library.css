@@ -91,3 +91,6 @@ mark{color:var(--strong);background:var(--tint)}
 .grammar-link.text-action{margin-top:6px;gap:6px}
 .grammar-note > strong{font-size:1rem;line-height:1.55}
 .grammar-note p{line-height:1.65}
+.back-word{justify-content:flex-start;text-align:left;max-width:100%;gap:6px}
+.back-word span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.explain-body .chips button{flex-wrap:wrap;min-width:0;overflow-wrap:anywhere}

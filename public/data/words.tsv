@@ -12,7 +12,7 @@
 0	일상	명사	cup	컵/잔	kʌp
 0	일상	명사	bottle	병	ˈbɑtəl
 0	일상	명사	key	열쇠	ki
-0	일상/기술/사회	명사	phone	전화기/전화	foʊn
+0	일상/기술/사회	명사	phone	전화기/전화/휴대폰	foʊn	[["0","일상/기술/사회","명사","전화기/전화/휴대폰","기기","Your phone is ringing.","전화기가 울리고 있어요.",""],["2","일상","동사","전화하다/전화를 걸다","통화","I'll phone you when I get home.","집에 도착하면 전화할게요.",""]]
 0	일상/학교	명사	clock	시계	klɑk
 0	일상	명사	ball	공	bɔl
 0	일상	명사	hat	모자	hæt
@@ -62,12 +62,12 @@
 0	일상	형용사	white	흰/흰색	waɪt
 0	일상	형용사	pink	분홍색의/분홍색	pɪŋk
 0	일상	형용사	purple	보라색의/보라색	ˈpɝpəl
-0	일상/사회	형용사	old	오래된/나이 든/나이가 많은	oʊld
+0	일상	형용사	old	오래된/낡은/오랜	oʊld	[["0","일상","형용사","오래된/낡은/오랜","물건의 연식","This is an old photo of my family.","이건 우리 가족의 오래된 사진이에요.",""],["1","일상/건강","형용사","나이 든/연세가 많은/늙은","사람이나 동물의 나이","Our dog is old, but she still loves to run.","우리 개는 나이가 들었지만 여전히 달리기를 좋아해요.",""]]
 0	일상/사회	형용사	new	새로운/새로운 것	nu
 0	일상/자연	형용사	hot	뜨거운/더운	hɑt
 0	일상/자연	형용사	cold	차가운/추운/찬	koʊld	[["0","일상/자연","형용사","차가운/추운/찬","기온과 온도","It's cold outside.","밖이 추워요.",""],["1","건강","명사","감기","콧물과 기침","I caught a cold last week.","지난주에 감기에 걸렸어요.",""]]
 0	일상	형용사	long	긴/길다	lɔŋ
-0	일상	형용사	short	짧은/키가 작은	ʃɔɹt
+0	일상/여행	형용사	short	짧은/짧다	ʃɔɹt	[["0","일상/여행","형용사","짧은/짧다","시간이나 길이","Let's take a short break.","잠깐 쉬어요.",""],["1","일상","형용사","키가 작은/키가 작다","사람의 키","I was short for my age.","저는 또래에 비해 키가 작았어요.",""]]
 0	일상	형용사	tall	키가 큰/높은	tɔl
 0	일상	형용사	fast	빠른/빨리	fæst	[["0","일상","형용사","빠른/빨리"],["1","일상","부사","빨리"]]
 0	일상	형용사	slow	느린	sloʊ
@@ -141,7 +141,7 @@
 1	일상/사회	명사	way	길/방법/방식	weɪ
 1	일상	명사	thing	것/물건	θɪŋ
 1	일상	명사	part	부분	pɑɹt
-1	일상	명사	end	끝	ɛnd
+1	일상	명사	end	끝/마지막	ɛnd	[["1","일상","명사","끝/마지막","이야기의 결말","I missed the end of the movie.","영화의 마지막 부분을 놓쳤어요.",""],["2","일상/직장","동사","끝나다/끝내다/종료하다","일정의 마무리","The meeting will end at noon.","회의는 정오에 끝나요.",""]]
 1	일상	명사	start	시작	stɑɹt	[["1","일상","명사","시작"],["2","직장","동사","시작하다"]]
 1	일상	명사	Sunday	일요일	ˈsʌnˌdeɪ
 1	일상	명사	Monday	월요일	ˈmʌndi
@@ -205,7 +205,7 @@
 1	일상	동사	try	시도하다/노력하다	tɹaɪ
 1	일상	동사	find	찾다/발견하다	faɪnd
 1	일상/기술	동사	use	사용하다/쓰다/이용하다	juz	[["1","일상/기술","동사","사용하다/쓰다/이용하다","도구를 쓸 때","Can I use your pen?","펜을 써도 될까요?","juz"],["2","학교/기술","명사","사용/용도/이용","도구의 쓰임","This tool has more than one use.","이 도구에는 여러 가지 용도가 있어요.","jus"]]
-1	일상/기술	동사	open	열다/열린	ˈoʊpən
+0	일상	동사	open	열다/펴다	ˈoʊpən	[["0","일상","동사","열다/펴다","문이나 물건","Please open the door.","문을 열어 주세요.",""],["1","쇼핑/일상","형용사","열린/열려 있는/영업 중인","가게의 상태","Is the store still open?","가게가 아직 열려 있나요?",""]]
 1	일상	동사	close	닫다/닫히다	kloʊz	[["1","일상","동사","닫다/닫히다","창문을 열었다가","Please close the window.","창문을 닫아 주세요.","kloʊz"],["2","여행","형용사","가까운/근처의","거리","The hotel is close to the beach.","호텔이 해변에서 가까워요.","kloʊs"],["2","감정","형용사","친한/가까운/친밀한","친구 사이","We're close friends.","우린 친한 친구예요.","kloʊs"]]
 1	일상	동사	stop	멈추다/그만두다	stɑp
 1	일상	동사	begin	시작하다	bɪˈɡɪn
@@ -231,7 +231,7 @@
 1	일상/자연	동사	move	움직이다/이사하다	muv
 1	일상	동사	stay	머무르다	steɪ
 1	일상	동사	leave	떠나다/남기다	liv	[["1","일상","동사","떠나다/남기다"],["4","직장","명사","휴가"]]
-1	일상	동사	lose	잃다/지다	luz
+1	일상	동사	lose	잃다/잃어버리다	luz	[["1","일상","동사","잃다/잃어버리다","물건","I often lose my keys.","저는 열쇠를 자주 잃어버려요.",""],["1","취미","동사","지다/패하다","경기 결과","I hate to lose a game.","저는 경기에서 지는 게 싫어요.",""]]
 1	일상/직장	동사	carry	나르다/들고 가다	ˈkæɹi
 1	일상	동사	show	보여주다	ʃoʊ	[["1","일상","동사","보여주다"],["2","취미/사회","명사","공연/방송"]]
 1	일상	동사	hold	잡다/들다	hoʊld
@@ -265,7 +265,7 @@
 1	일상/건강	형용사	strong	힘이 센/강한	stɹɔŋ
 1	일상/건강	형용사	weak	약한	wik	[["1","일상/건강","형용사","약한"],["3","건강","형용사","힘이 없는"]]
 1	일상	형용사	full	가득 찬/배부른	fʊl
-1	일상	형용사	empty	비어 있는/빈	ˈɛmpti
+1	일상	형용사	empty	비어 있는/빈	ˈɛmpti	[["1","일상","형용사","비어 있는/빈","용기의 상태","The box is empty.","상자가 비어 있어요.",""],["2","일상","동사","비우다","내용물을 꺼낼 때","Please empty your pockets.","주머니에 있는 물건을 다 꺼내 주세요.",""]]
 1	일상/자연	형용사	dirty	더러운	ˈdɝti
 1	일상/자연	형용사	warm	따뜻한	wɔɹm	[["1","일상/자연","형용사","따뜻한"],["3","자연","동사","따뜻해지다/데우다"]]
 1	일상/자연	형용사	cool	시원한/멋진	kul	[["1","일상/자연","형용사","시원한/멋진"],["2","자연","형용사","서늘한"],["3","자연","동사","식다/식히다"]]
@@ -298,7 +298,7 @@
 1	일상	부사	still	여전히/아직도	stɪl	[["1","일상","부사","여전히/아직도"],["3","자연","형용사","고요한/움직이지 않는"]]
 1	일상	부사	just	방금/단지/그저	dʒʌst
 1	일상	부사	also	또한/역시	ˈɔlsoʊ
-0	일상	부사	too	너무/또한	tu
+1	일상	부사	too	너무/지나치게	tu	[["1","일상","부사","너무/지나치게","정도를 넘을 때","It's too hot to go outside.","밖에 나가기에는 너무 더워요.",""],["1","일상","부사","역시/또한/도","문장 끝에서 덧붙일 때","My sister is coming too.","언니도 올 거예요.",""]]
 0	일상	부사	very	매우/아주	ˈvɛɹi
 1	일상	부사	really	정말로/정말	ˈɹɪli
 1	일상	부사	well	잘	wɛl	[["1","일상","부사","잘"],["1","건강","형용사","건강한"],["3","자연","명사","우물"]]
@@ -308,13 +308,13 @@
 1	일상	부사/전치사	outside	밖에/바깥에/밖으로	ˈaʊtˈsaɪd
 1	일상	부사	up	위로	ʌp
 1	일상	부사	down	아래로	daʊn
-1	일상	부사	back	뒤로/돌아와서	bæk	[["1","일상","부사","뒤로/돌아와서"],["1","건강","명사","등/허리"]]
+1	일상/여행	부사	back	뒤로/돌아와서/다시	bæk	[["1","일상/여행","부사","뒤로/돌아와서/다시","이동하는 방향","Take a step back.","한 발 뒤로 물러서세요.",""],["1","건강","명사","등/허리","신체 부위","My back hurts a little.","허리가 조금 아파요.",""],["2","일상","명사","뒤쪽/뒷부분/뒤","위치","The kids sat in the back of the car.","아이들은 차 뒷좌석에 앉았어요.",""]]
 1	일상	부사	almost	거의	ˈɔlˌmoʊst
 1	일상	부사	maybe	아마	ˈmeɪbi
 1	일상	부사	only	오직/단지	ˈoʊnli
 1	일상	부사	please	부디/제발	pliz
 2	일상	명사	entrance	입구	ˈɛntɹəns
-2	일상	명사	exit	출구	ˈɛɡzɪt
+2	여행/일상	명사	exit	출구/나가는 곳	ˈɛɡzɪt	[["2","여행/일상","명사","출구/나가는 곳","건물 안내","Where is the nearest exit?","가장 가까운 출구가 어디예요?",""],["3","여행/기술","동사","나가다/빠져나가다/종료하다","떠나는 동작","Please exit through the front door.","앞문으로 나가 주세요.",""]]
 2	일상	명사	gate	대문/탑승구	ɡeɪt
 2	일상	명사	roof	지붕	ɹuf
 2	일상	명사	ceiling	천장	ˈsilɪŋ
@@ -349,7 +349,7 @@
 2	일상	명사	oven	오븐	ˈʌvən
 2	일상	명사	stove	조리용 화로/가스레인지	stoʊv
 2	일상	명사	sink	싱크대/세면대	sɪŋk	[["2","일상","명사","싱크대/세면대"],["3","자연","동사","가라앉다"]]
-2	일상	명사	lock	자물쇠	lɑk
+1	일상	동사	lock	잠그다/잠가 두다	lɑk	[["1","일상","동사","잠그다/잠가 두다","외출 전","Don't forget to lock the door.","문 잠그는 것 잊지 마세요.",""],["2","일상","명사","자물쇠/잠금장치","물건의 일부","The lock on this door is broken.","이 문의 잠금장치가 고장 났어요.",""]]
 2	일상	명사	alarm	경보기/알람	əˈlɑɹm
 2	일상	명사	battery	건전지/배터리	ˈbætɚi
 2	일상/기술	명사	charger	충전기	ˈtʃɑɹdʒɚ
@@ -440,7 +440,7 @@
 2	일상/여행	동사	reach	도착하다/손이 닿다	ɹitʃ
 2	일상/직장	동사	receive	받다	ɹəˈsiv
 2	일상	동사	return	돌아오다/돌려주다	ɹɪˈtɝn	[["2","일상","동사","돌아오다/돌려주다"],["2","학교","동사","반납하다"]]
-2	일상/직장/기술/자연	동사	save	구하다/저축하다/저장하다/절약하다	seɪv
+1	일상/자연	동사	save	구하다/살리다/구조하다	seɪv	[["1","일상/자연","동사","구하다/살리다/구조하다","위험에 처한 생명","They tried to save the injured bird.","그들은 다친 새를 구하려 했어요.",""],["2","쇼핑/일상","동사","저축하다/돈을 모으다","목돈 마련","I'm trying to save for a new bike.","새 자전거를 사려고 돈을 모으고 있어요.",""],["2","기술/직장","동사","저장하다/저장해 두다","컴퓨터와 파일","Save your work before you log out.","로그아웃하기 전에 작업 내용을 저장하세요.",""],["2","일상/쇼핑","동사","절약하다/아끼다","쓰는 양을 줄일 때","This shortcut will save us time.","이 지름길로 가면 시간을 아낄 수 있어요.",""]]
 2	일상	동사	seem	~인 것 같다	sim
 2	일상/취미/기술/감정/사회	동사	share	나누다/공유하다	ʃɛɹ	[["2","일상/취미/기술/감정/사회","동사","나누다/공유하다"],["3","직장","명사","몫/주식"]]
 2	일상/감정	동사	shout	소리치다	ʃaʊt
@@ -814,7 +814,7 @@
 1	쇼핑	명사	scarf	목도리/스카프	skɑɹf
 1	쇼핑	명사	belt	허리띠/벨트	bɛlt
 1	쇼핑/기술	명사	button	단추/버튼	ˈbʌtən
-1	쇼핑	명사	tie	넥타이	taɪ
+1	쇼핑	명사	tie	넥타이	taɪ	[["1","쇼핑","명사","넥타이","정장 차림","He wore a blue tie.","그는 파란색 넥타이를 맸어요.",""],["2","일상","동사","묶다/매다","신발 끈","Can you tie your shoes?","신발 끈을 묶을 수 있어요?",""]]
 1	쇼핑	명사	backpack	배낭/책가방	ˈbækˌpæk
 1	쇼핑	형용사	cheap	싼/저렴한	tʃip
 1	쇼핑	형용사	expensive	비싼	ɪkˈspɛnsɪv
@@ -1038,7 +1038,7 @@
 2	여행/건강	명사	accident	사고	ˈæksədənt
 2	여행	명사	arrival	도착	ɚˈaɪvəl
 2	여행	명사	departure	출발	dɪˈpɑɹtʃɚ
-2	여행	명사	delay	지연/연기	dɪˈleɪ
+2	여행	명사	delay	지연/연기	dɪˈleɪ	[["2","여행","명사","지연/연기","기차 운행","There was a short delay.","잠시 지연됐어요.",""],["3","직장/여행","동사","미루다/지연시키다/연기하다","출발 시간","We had to delay our departure.","우리는 출발을 미뤄야 했어요.",""]]
 2	여행/학교/기술/사회	명사	information	정보	ˌɪnfɚˈmeɪʃən
 2	여행	명사	reception	안내 데스크/접수	ɹɪˈsɛpʃən
 2	여행	명사	hostel	호스텔/저렴한 숙소	ˈhɑstəl
@@ -1344,7 +1344,7 @@
 2	취미	명사	painter	화가	ˈpeɪntɚ
 2	취미	명사	craft	공예/기술	kɹæft
 2	취미	동사	compete	경쟁하다/겨루다	kəmˈpit
-2	취미	동사	beat	이기다/두드리다	bit
+2	취미	동사	beat	이기다/물리치다	bit	[["2","취미","동사","이기다/물리치다","상대 팀","We beat the other team by two points.","우리는 상대 팀을 2점 차로 이겼어요.",""],["2","취미","동사","두드리다/치다","악기","She beat the drum in time with the music.","그녀는 음악에 맞춰 북을 쳤어요.",""]]
 2	취미	동사	skate	스케이트를 타다	skeɪt
 2	취미	동사	cycle	자전거를 타다	ˈsaɪkəl
 2	취미	동사	hike	도보 여행을 하다/등산하다	haɪk
@@ -1589,7 +1589,7 @@
 2	학교/직장	동사	improve	향상시키다/나아지다	ˌɪmˈpɹuv	[["2","학교/직장","동사","향상시키다/나아지다"],["2","학교/직장/기술","동사","개선하다"]]
 2	학교	동사	translate	번역하다	tɹænzˈleɪt
 2	학교/사회	동사	discuss	논의하다/토론하다	dɪˈskʌs	[["2","학교/사회","동사","논의하다/토론하다"],["2","직장","동사","상의하다"]]
-2	학교/감정	동사	fail	실패하다/낙제하다	feɪl
+2	일상/감정	동사	fail	실패하다/해내지 못하다	feɪl	[["2","일상/감정","동사","실패하다/해내지 못하다","계획이나 시도","What if we fail again?","또 실패하면 어떻게 하죠?",""],["2","학교","동사","낙제하다/떨어지다/불합격하다","시험","I don't want to fail the test.","시험에 떨어지고 싶지 않아요.",""]]
 2	학교/기술	동사	solve	풀다/해결하다	sɑlv
 2	학교	동사	underline	밑줄을 긋다	ˈʌndɚˌlaɪn
 2	학교/사회	동사	divide	나누다	dɪˈvaɪd
@@ -1991,7 +1991,7 @@
 3	직장	명사	shift	교대 근무/변화	ʃɪft
 3	직장	명사	workload	업무량	ˈwɝˌkloʊd
 3	직장	명사	overtime	초과 근무	ˈoʊvɚˌtaɪm
-3	직장	명사	contract	계약/계약서	ˈkɑnˌtɹækt
+3	직장	명사	contract	계약/계약서	ˈkɑntrækt	[["3","직장","명사","계약/계약서","서명","I haven't signed the contract yet.","아직 계약서에 서명하지 않았어요.","ˈkɑntrækt"],["4","자연","동사","수축하다/줄어들다","온도에 따른 부피 변화","Most metals contract as they cool.","대부분의 금속은 식으면서 수축해요.","kənˈtrækt"]]
 3	직장	명사	agreement	합의/협정	əˈɡɹimənt
 3	직장	명사	arrangement	준비/합의	ɚˈeɪndʒmənt
 3	직장	명사	agenda	의제/안건	əˈdʒɛndə
@@ -2111,7 +2111,7 @@
 4	직장	명사	mortgage	주택 담보 대출	ˈmɔɹɡədʒ
 4	직장	명사	debit	계좌 인출/차변	ˈdɛbɪt
 4	직장	명사	savings	저축/저축액	ˈseɪvɪŋz
-4	직장	명사	decline	감소/하락	dɪˈklaɪn
+3	일상/직장	동사	decline	거절하다/사양하다	dɪˈklaɪn	[["3","일상/직장","동사","거절하다/사양하다","초대나 제안","I had to decline the invitation.","초대를 거절해야 했어요.",""],["4","직장/사회","명사","감소/하락","매출 추세","Sales are in decline.","매출이 줄고 있어요.",""],["4","사회","동사","감소하다/하락하다","수치 변화","The population began to decline.","인구가 줄어들기 시작했어요.",""]]
 4	직장	명사	reduction	감소/인하	ɹəˈdʌkʃən
 4	직장	명사	supplier	공급 업체	səˈplaɪɚ
 4	직장	명사	manufacturer	제조업체	ˌmænjəˈfæktʃɚɚ
@@ -3689,7 +3689,7 @@
 3	사회	명사	monk	수도사/승려	mʌŋk
 3	사회	명사	funeral	장례식	ˈfjunɚəl
 3	사회	명사	anniversary	기념일	ˌænəˈvɝsɚi
-3	사회	명사	ruin	폐허/유적	ˈɹuən
+3	사회	명사	ruin	폐허/유적	ˈɹuən	[["3","사회","명사","폐허/유적","옛 건물","The castle is now a ruin.","그 성은 지금 폐허가 됐어요.",""],["3","일상","동사","망치다/엉망으로 만들다","계획","I don't want to ruin the surprise.","깜짝 선물을 망치고 싶지 않아요.",""]]
 3	사회	명사	treasure	보물	ˈtɹɛʒɚ
 3	사회	명사	dialect	사투리/방언	ˈdaɪəˌlɛkt
 3	사회	명사	translator	번역가	tɹænˈsleɪtɚ
@@ -3954,7 +3954,7 @@
 3	일상	형용사	unavailable	이용할 수 없는	ˌʌnəˈveɪləbəl
 3	일상	형용사	unfriendly	불친절한	ənˈfɹɛndli
 3	일상	형용사	aware	알고 있는/의식하는	əˈwɛɹ
-3	일상	형용사	separate	분리된/별개의	ˈsɛpɚˌeɪt
+3	일상	형용사	separate	분리된/별개의/따로 떨어진	ˈsɛpəɹət	[["3","일상","형용사","분리된/별개의/따로 떨어진","서로 다른 공간","We work in separate rooms.","우리는 각자 다른 방에서 일해요.","ˈsɛpəɹət"],["3","일상","동사","분리하다/나누다","빨래 정리","Separate the towels from the clothes.","수건과 옷을 분리하세요.","ˈsɛpəɹeɪt"]]
 3	일상	형용사	usual	평소의	ˈjuʒəwəl
 3	일상	형용사	unique	독특한/유일한	juˈnik
 3	일상	형용사	spare	여분의/남는	spɛɹ
@@ -3970,3 +3970,101 @@
 3	일상	형용사	neat	깔끔한/단정한	nit
 3	일상	형용사	golden	금빛의	ˈɡoʊldən
 3	일상	형용사	colorful	다채로운/알록달록한	ˈkʌlɚfəl
+2	감정	형용사	joyful	기쁨에 찬/즐거운	ˈdʒɔɪfəl
+2	감정	형용사	gloomy	우울한/침울한	ˈɡlumi
+2	감정	형용사	thrilled	아주 신이 난/정말 기쁜	θɹɪld
+2	감정	형용사	insecure	자신이 없는/불안한	ˈɪnsəkjɚ
+2	감정	형용사	courageous	용기 있는/용감한	kɚˈeɪdʒəs
+2	감정	형용사	impolite	예의 없는/무례한	ˌɪmpəˈlaɪt
+2	감정	형용사	caring	자상한/남을 잘 돌보는	ˈkɛɹɪŋ
+2	감정	형용사	truthful	정직한/진실한	ˈtɹuθfəl
+2	감정	형용사	dishonest	정직하지 않은/부정직한	dɪˈsɑnəst
+2	감정	형용사	wise	현명한/지혜로운	waɪz
+2	감정	형용사	foolish	어리석은/바보 같은	ˈfulɪʃ
+2	감정	형용사	hardworking	부지런한/근면한	ˈhɑɹdˌwɝkɪŋ
+2	감정	형용사	mad	화가 난/화난	mæd
+2	감정	형용사	astonished	깜짝 놀란/몹시 놀란	əˈstɑnɪʃt
+2	감정	형용사	puzzled	어리둥절한/당황한	ˈpʌzəld
+3	감정	형용사	self-assured	자신감 있는/자신만만한	ˌsɛlfəˈʃʊɹd
+3	감정	형용사	cowardly	비겁한/겁이 많은	ˈkaʊɚdli
+3	감정	형용사	courteous	공손한/예의 바른	ˈkɝtiəs
+3	감정	형용사	stingy	인색한/구두쇠인	ˈstɪndʒi
+3	감정	형용사	insincere	진심이 아닌/성의 없는	ˌɪnsɪnˈsɪɹ
+3	감정	형용사	cautious	신중한/조심스러운	ˈkɔʃəs
+3	감정	형용사	irresponsible	무책임한	ˌɪɹəˈspɑnsəbəl
+3	감정	형용사	indifferent	무관심한/관심 없는	ˌɪnˈdɪfɹənt
+3	감정	형용사	diligent	부지런한/성실한	ˈdɪlɪdʒənt
+3	감정	형용사	dependent	의존하는/의존적인	dɪˈpɛndənt
+3	감정	형용사	ungrateful	감사할 줄 모르는	ənˈɡɹeɪtfəl
+3	감정	형용사	distressed	괴로워하는/괴로운	dɪˈstɹɛst
+2	쇼핑	형용사	costly	비용이 많이 드는/비싼	ˈkɑstli
+2	쇼핑	형용사	inexpensive	저렴한/값이 싼	ˌɪnɪkˈspɛnsɪv
+2	쇼핑	형용사	fake	가짜의/위조된	feɪk
+2	일상	형용사	unimportant	중요하지 않은/사소한	ənɪmˈpɔɹtənt
+2	일상	형용사	incorrect	틀린/잘못된	ˌɪnkɚˈɛkt
+2	일상	형용사	alike	비슷한/서로 닮은	əˈlaɪk
+2	일상	형용사	unclear	분명하지 않은/불분명한	ənˈklɪɹ
+2	일상	형용사	closed	닫힌/문을 닫은	kloʊzd
+2	일상	부사	seldom	좀처럼 ~않는/드물게	ˈsɛldəm
+2	일상	부사	occasionally	가끔/때때로	əˈkeɪʒənəli
+2	일상	부사	truly	정말로/진심으로	ˈtɹuli
+2	일상	부사	eventually	결국/마침내	ɪˈvɛntʃəwəli
+2	일상	부사	rapidly	빠르게/급속히	ˈɹæpədli
+2	일상	부사	particularly	특히/특별히	ˌpɑɹˈtɪkjəlɚli
+3	직장	형용사	assertive	자기주장이 분명한/당당한	əˈsɝtɪv
+3	직장	형용사	attentive	세심한/주의 깊은	əˈtɛntɪv
+3	직장	형용사	cooperative	협조적인/협동적인	koʊˈɑpɚˌeɪtɪv
+3	직장	형용사	trustworthy	믿을 만한/신뢰할 수 있는	ˈtɹʌsˌtwɝði
+3	직장	형용사	adaptable	적응력이 좋은/적응을 잘하는	əˈdæptəbəl
+3	직장	형용사	competent	유능한/능숙한	ˈkɑmpətɪnt
+3	직장	형용사	capricious	변덕스러운	kəˈpɹɪʃəs
+4	감정	형용사	resentful	분개한/원망하는	ɹɪˈzɛntfəl
+4	감정	형용사	restless	안절부절못하는/불안한	ˈɹɛstləs
+4	감정	형용사	blunt	직설적인/무딘	blʌnt
+4	감정	형용사	inconsiderate	배려가 없는/사려 깊지 못한	ˌɪnkənˈsɪdəɹət
+4	감정	형용사	sympathetic	동정적인/공감하는	ˌsɪmpəˈθɛtɪk
+4	감정	형용사	empathetic	공감 능력이 있는/공감하는	ˌɛmpəˈθɛtɪk
+4	감정	형용사	talkative	말이 많은/수다스러운	ˈtɔkətɪv
+4	감정	형용사	observant	관찰력이 좋은/주의 깊은	əbˈzɝvənt
+4	감정	형용사	outspoken	거침없이 말하는/솔직한	ˈaʊtˈspoʊkən
+4	감정	형용사	reserved	내성적인/말수가 적은	ɹɪˈzɝvd
+4	감정	형용사	impulsive	충동적인/즉흥적인	ˌɪmˈpʌlsɪv
+4	감정	형용사	bossy	남에게 이래라저래라 하는/고압적인	ˈbɔsi
+4	감정	형용사	moody	기분 변화가 심한/변덕스러운	ˈmudi
+4	감정	명사	perseverance	끈기/인내	ˌpɝsəˈvɪɹəns
+4	감정	명사	dignity	존엄성/품위	ˈdɪɡnəti
+4	감정	명사	humility	겸손/겸손함	hjuˈmɪlɪti
+4	감정	명사	integrity	진실성/청렴함	ˌɪnˈtɛɡɹəti
+4	감정	명사	assertiveness	자기주장이 분명한 태도	əˈsɝtɪvnəs
+2	일상	동사	shrink	줄어들다/오그라들다	ʃɹɪŋk
+2	일상	동사	lower	낮추다/내리다	ˈloʊɚ
+2	일상	동사	pause	잠깐 멈추다/일시 정지하다	pɔz
+2	일상	동사	dislike	싫어하다	dɪˈslaɪk
+2	일상	동사	attempt	시도하다/해 보다	əˈtɛmpt
+2	일상	동사	spoil	망치다/상하게 하다	spɔɪl
+2	일상	동사	stroll	산책하다/거닐다	stɹoʊl
+2	일상	동사	leap	뛰어오르다/껑충 뛰다	lip
+2	일상	동사	yell	소리치다/고함을 지르다	jɛl
+2	일상	동사	rush	서두르다/급히 가다	ɹʌʃ
+2	일상	동사	toss	가볍게 던지다/던지다	tɔs
+2	일상	동사	uncover	덮개를 벗기다/드러내다	ənˈkʌvɚ
+3	감정	동사	adore	아주 좋아하다/사랑하다	əˈdɔɹ
+3	감정	동사	discourage	의욕을 꺾다/낙담시키다	dɪˈskɝɪdʒ
+3	감정	동사	irritate	짜증 나게 하다/화나게 하다	ˈɪɹɪˌteɪt
+3	직장	동사	construct	건설하다/짓다	kənˈstɹʌkt
+3	직장	동사	inquire	문의하다/묻다	ˌɪnˈkwaɪɹ
+3	직장	동사	alter	바꾸다/변경하다	ˈɔltɚ
+3	직장	동사	inspect	점검하다/검사하다	ˌɪnˈspɛkt
+3	직장	동사	reveal	드러내다/공개하다	ɹɪˈvil
+3	직장	동사	seek	찾다/구하다	sik
+3	직장	동사	exclude	제외하다/빼다	ɪkˈsklud
+3	기술	동사	detach	떼어 내다/분리하다	ˈdɪˌtætʃ
+3	학교	동사	forbid	금지하다/허락하지 않다	fɚˈbɪd
+3	학교	동사	comprehend	이해하다/파악하다	ˌkɑmpɹiˈhɛnd
+3	학교	동사	recall	기억해 내다/떠올리다	ˈɹiˌkɔl
+4	사회	동사	possess	소유하다/지니다	pəˈzɛs
+4	사회	동사	consent	동의하다/승낙하다	kənˈsɛnt
+4	사회	동사	conceal	숨기다/감추다	kənˈsil
+4	자연	동사	repel	밀어내다/물리치다	ɹɪˈpɛl
+3	건강	동사	worsen	악화되다/악화시키다/나빠지다	ˈwɝsən
+3	건강	동사	lessen	줄이다/줄어들다	ˈlɛsən

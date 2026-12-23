@@ -4,7 +4,7 @@ import type {Config, Item, Sense} from './model'
 export function inSense(item:Item,gloss?:string):Item{
  if(!gloss||gloss===item.ko)return item
  const sense=item.senses?.find(s=>s.ko===gloss)
- return sense?{...item,...sense}:item
+ return sense?{...item,related:undefined,tip:undefined,variants:undefined,...sense}:item
 }
 
 export function allMeanings(item:Item){

@@ -2,15 +2,26 @@ import { useState } from 'react'
 import { CircleCheck, CircleX, BookOpen,ChevronDown, Lightbulb } from 'lucide-react'
 import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
+import {relatedTo} from '../domain/relations'
+import {inSense} from '../domain/senses'
 import {findWord} from '../content/forms'
 import {alignment,solutions,normalize,semanticDifference} from '../domain/grade'
 import {adjust} from '../domain/session'
 import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
 
-export function Explanation({item,expanded=false}:{item:Item,expanded?:boolean}){
+export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?:boolean,onInspect?:(other:Item)=>void}){
  const [open,setOpen]=useState(expanded)
  const {items,setOverlay}=useApp()
+ const inspect=onInspect??((other:Item)=>setOverlay({type:'detail',item:other}))
+ const links=relatedTo(item)
+ function relations(title:string,list?:Item[]){
+  if(!list?.length)return null
+  return <div><strong>{title}</strong><div className="chips">{list.map(other=>
+    <button key={other.id+other.ko} type="button" onClick={()=>inspect(other)}>
+      <span lang="en">{other.en}</span> · {other.ko}
+    </button>)}</div></div>
+ }
  const words=item.en.match(/[A-Za-z'-]+/g)??[]
  const found=[...new Set(words.map(w=>findWord(w)??items.get('base-'+w.toLowerCase())))].filter((w):w is Item=>!!w&&w.id!==item.id)
  const chunked=!!item.chunks
@@ -23,19 +34,21 @@ export function Explanation({item,expanded=false}:{item:Item,expanded?:boolean})
    {item.related&&<p><strong>관련 표현</strong>{item.related}</p>}
    {item.alt?.length?<p><strong>이렇게도 말해요</strong>{item.alt.join(' · ')}</p>:null}
    {item.senses?.map(s=>s.ko===item.ko?null:<div key={s.ko} className="other-sense">
-      <strong>{s.pos} · {s.context||s.topic}</strong>
+      <button type="button" className="text-action accent" aria-label={s.ko+' 뜻 상세 보기'} onClick={()=>inspect(inSense(item,s.ko))}>{s.pos} · {s.context||s.topic}<ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/></button>
       <p>{[s.ko,...s.meanings].join(' · ')}{s.ipa!==item.ipa?' /'+s.ipa+'/':''}</p>
       {s.example&&<><div className="row"><span lang="en">{s.example}</span><Listen phrase={s.example}/></div><p className="sub">{s.exampleKo}</p></>}
     </div>)}
    {item.meanings?.length?<p><strong>함께 인정하는 뜻</strong>{item.meanings.join(' · ')}</p>:null}
+   {relations('유의어',links?.similar)}
+   {relations('반의어',links?.opposite)}
    {item.synonym&&<p><strong>유의어</strong>{item.synonym}</p>}
    {item.opposite&&<p><strong>반의어</strong>{item.opposite}</p>}
    {item.variants&&<p><strong>활용형</strong>{item.variants}</p>}
    {chunked&&<div><strong>끊어 듣기</strong>{item.chunks?.map(([en,ko],i)=><div className="spread chunk" key={i}><span>{en}<small>{ko}</small></span><Listen phrase={en}/></div>)}</div>}
    {item.literal&&<p><strong>직역</strong>{item.literal}</p>}
-   {found.length>0&&<div><strong>문장 속 단어</strong><div className="chips">{found.map(i=><button key={i.id} onClick={()=>setOverlay({type:'detail',item:i})}>{i.en} · {i.ko}</button>)}</div></div>}
+   {found.length>0&&<div><strong>문장 속 단어</strong><div className="chips">{found.map(i=><button key={i.id} onClick={()=>inspect(i)}>{i.en} · {i.ko}</button>)}</div></div>}
    {words.length>1&&<div><strong>단어별로 듣기</strong><div className="row word-listen">{[...new Set(words)].map(w=><span key={w}>{w}<Listen phrase={w} label={w+' 발음 듣기'}/></span>)}</div></div>}
-   {!item.tip&&!item.example&&!item.related&&!chunked&&words.length===1&&<p>이 표현을 저장하고 나만의 예문과 메모를 추가해 보세요.</p>}
+   {!item.tip&&!item.example&&!item.related&&!links&&!chunked&&words.length===1&&<p>이 표현을 저장하고 나만의 예문과 메모를 추가해 보세요.</p>}
   </div>}
  </div>
 }

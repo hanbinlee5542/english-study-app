@@ -1,6 +1,12 @@
 import { expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { gaps, propose, exampleKey, topics } from "../scripts/drafts";
+import {
+  gaps,
+  propose,
+  proposeWithSources,
+  exampleKey,
+  topics,
+} from "../scripts/drafts";
 import { reviewedBatches } from "../scripts/review";
 
 const entry = { topic: "건강", level: 3, grade: 0 };
@@ -79,4 +85,78 @@ it("C02 accepts only a separate, complete, reviewed group", () => {
       [group.items.find((i: { alt?: string[] }) => i.alt?.length).alt[0]],
     ),
   ).toThrow();
+});
+it("C02 joins one conjugated verb to an intact continuation, with traceable sources", () => {
+  const rows = [
+    "I saw a bird.",
+    "Did you see those clouds?",
+    "We see her friends.",
+    "Did you see my umbrella?",
+    "I saw rain yesterday.",
+    "Leaves fall in autumn.",
+    "I left the house.",
+    "He left his room.",
+    "We left after breakfast.",
+    "She is a teacher.",
+    "I am a student.",
+  ].map((en) => ({ ...entry, en }));
+  const config = {
+    ...entry,
+    limit: 90,
+    verbs: [
+      ["see", "sees", "saw", "seen", "seeing"],
+      ["leave", "leaves", "left", "leaving"],
+    ],
+  };
+  const drafts = proposeWithSources(rows, [], config);
+  expect(proposeWithSources(rows.slice(0, 2), [], config)).toContainEqual({
+    en: "I saw those clouds.",
+    action: "see",
+    prefix: "I saw",
+    ending: "those clouds",
+    sources: ["I saw a bird.", "Did you see those clouds?"],
+  });
+  expect(drafts.length).toBeGreaterThan(1);
+  for (const row of drafts) {
+    const [a, b] = row.sources;
+    expect(a.startsWith(row.prefix + " ")).toBe(true);
+    expect(b.slice(0, -1).endsWith(" " + row.ending)).toBe(true);
+    expect(row.en).toBe(row.prefix + " " + row.ending + a.at(-1));
+    expect(row.en).not.toMatch(
+      /left fall|my umbrella|his room|rain yesterday|a teacher|a student/,
+    );
+  }
+  expect(new Set(drafts.map((d) => d.action + " " + d.ending)).size).toBe(
+    drafts.length,
+  );
+  expect(proposeWithSources(rows, [], config)).toEqual(drafts);
+  expect(propose(rows, [], { ...config, limit: 1 })).toEqual([drafts[0].en]);
+  expect(propose(rows, [], { ...config, grade: 5 })).toEqual([]);
+  expect(() => propose(rows, [], { ...config, seed: NaN })).toThrow();
+});
+it("C02 rejects time, subject, missing object and one-word-function collisions", () => {
+  const config = {
+    ...entry,
+    level: 4,
+    verbs: [
+      ["go", "goes", "gone", "went"],
+      ["wear", "wears", "wore", "worn"],
+    ],
+  };
+  const rows = [
+    "Do you go to the gym?",
+    "I'll go swimming again soon.",
+    "I went for a walk yesterday.",
+    "She wears her new coat.",
+    "I wore my jacket.",
+    "What did you wear to school?",
+    "We stayed in the park.",
+    "I worked in the morning.",
+  ].map((en) => ({ ...entry, en }));
+  for (const draft of propose(rows, [], config)) {
+    expect(draft).not.toMatch(
+      /again soon|yesterday|my jacket|her new coat|wear to school|morning|in the park/,
+    );
+  }
+  expect(propose(rows, [], config)).toContain("I went to the gym.");
 });

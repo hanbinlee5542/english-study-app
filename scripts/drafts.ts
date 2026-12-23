@@ -69,187 +69,252 @@ function randomSource(seed: number) {
   };
 }
 
-// Learn counts of next words after one or two tokens. Use topic-specific transitions
-// where possible. Sampling less frequent transitions helps avoid template copies.
-export function propose(
+type Request = {
+  level: number;
+  topic: string;
+  grade: number;
+  seed?: number;
+  limit?: number;
+  verbs?: string[][];
+};
+export type Suggestion = {
+  en: string;
+  action: string;
+  prefix: string;
+  ending: string;
+  sources: [string, string];
+};
+
+const people = /^(i|you|we|they|he|she)$/;
+const subject = /^(i|you|we|they|he|she)(?:'ll|'d|'ve|'re|'m|'s)?$/;
+const modals =
+  /^(can|could|may|might|will|would|should|must|can't|couldn't|won't|shouldn't|wouldn't)$/;
+const questions =
+  /^(do|does|did|can|could|should|will|would|may|have|has|are|is)$/;
+const auxiliaries =
+  /^(do|don't|did|didn't|does|doesn't|am|is|are|was|were|have|has|had|haven't|hasn't|hadn't|been|not|never|often|sometimes|always|usually|already|just|still|really|also|please)$/;
+const intent =
+  /^(want|wants|wanted|plan|plans|planned|hope|hopes|hoped|need|needs|needed|try|tries|tried|like|love|decided|forgot|remember|remembered|going|able|about)$/;
+const personal =
+  /\b(my|mine|me|myself|our|ours|us|ourselves|you|your|yours|yourself|yourselves|he|him|his|himself|she|her|hers|herself|they|them|their|theirs|themselves|we|i)\b/i;
+const timed =
+  /\b(now|today|tonight|tomorrow|yesterday|ago|already|last|next|every|always|usually|recently|soon|since|later|earlier|before|after|while|when|until|here|again|on (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday))\b/i;
+
+// Index complete sentence continuations at a single shared action. Inflections
+// stay with the original subject and tense. Never splice at "the" or "in a".
+function actionIndex(verbs: string[][]) {
+  const index = new Map<string, string>();
+  const ambiguous = new Set<string>();
+  for (const row of [
+    ...verbs,
+    ["like", "likes", "liked", "liking"],
+    ["love", "loves", "loved", "loving"],
+  ]) {
+    const lemma = row[0];
+    if (!lemma || /^(be|do|have|get|set|run|back|stick|work)$/.test(lemma))
+      continue;
+    for (const form of row) {
+      if (!/^[a-z-]+$/.test(form)) continue;
+      if (index.has(form) && index.get(form) !== lemma) ambiguous.add(form);
+      index.set(form, lemma);
+    }
+  }
+  for (const form of ambiguous) index.delete(form);
+  return index;
+}
+
+type Frame = {
+  line: string;
+  head: string;
+  body: string;
+  person: string;
+  action: string;
+  grade: number;
+  form: string;
+};
+
+// Only ordinary subject/predicate, request and yes/no question frames are
+// interchangeable. Skip inversions, missing objects and reported speech.
+function frame(e: Example, verbs: Map<string, string>): Frame | undefined {
+  const line = e.en.trim().replaceAll("’", "'");
+  if (!/^[A-Z][^.!?]{3,}[.?!]$/.test(line)) return;
+  const words = line.split(/\s+/);
+  const lower = words.map((w) => w.toLowerCase());
+  let i = 0;
+  let person = "you";
+  if (line.endsWith("?")) {
+    if (!questions.test(lower[0]) || !people.test(lower[1])) return;
+    person = lower[1];
+    i = 2;
+  } else if (subject.test(lower[0])) {
+    person = lower[0].split("'")[0];
+    i = 1;
+  } else if (lower[0] === "let's") {
+    person = "we";
+    i = 1;
+  } else if (lower[0] === "please" || lower[0] === "don't") i = 1;
+  else if (!verbs.has(lower[0]) || /ing$/.test(lower[0])) return;
+  while (
+    i < words.length - 1 &&
+    (auxiliaries.test(lower[i]) || modals.test(lower[i]))
+  )
+    i++;
+  if (intent.test(lower[i]) && lower[i + 1] === "to") i += 2;
+  const form = lower[i];
+  const action = verbs.get(form);
+  if (!action || i >= words.length - 1 || (i === 0 && action !== form)) return;
+  if (/^(is|are|were|was|am|can|could|has|have|had|will)$/.test(lower[i + 1]))
+    return;
+  const head = words.slice(0, i + 1).join(" ");
+  const body = words
+    .slice(i + 1)
+    .join(" ")
+    .slice(0, -1);
+  if (
+    !body ||
+    /^[,;:]|^(?:and|or|because|if|although|though|but|so|unless|otherwise)\b/i.test(
+      body,
+    )
+  )
+    return;
+  return { line, head, body, person, action, grade: e.grade, form };
+}
+
+function combine(start: Frame, end: Frame, level: number) {
+  if (start.head === end.head || start.body === end.body) return;
+  if (start.person !== end.person && personal.test(end.body)) return;
+  const tense = (head: string) =>
+    head.toLowerCase().replace(/^(i|we|you|they|he|she) /, "");
+  if (tense(start.head) !== tense(end.head) && timed.test(end.body)) return;
+  if (/\b(because|if|that|so)\b/i.test(end.body) && start.form !== end.form)
+    return;
+  if (
+    /\b(?:like|want|need|love|try) to\b/i.test(start.head) &&
+    /^to\b/.test(end.body)
+  )
+    return;
+  if (
+    /\b(and|but|or|so|then)\b/i.test(end.body) &&
+    (start.person !== end.person || start.form !== end.form)
+  )
+    return;
+  const en = start.head + " " + end.body + start.line.at(-1);
+  const [min, max] = limits[level];
+  const length = en.split(/\s+/).length;
+  if (length < min || length > max) return;
+  if (
+    level >= 6 &&
+    !/\b(because|if|when|and|but|so|that|until|while|though|since|unless|after|before|who|which|once|whether|as)\b/i.test(
+      end.body,
+    )
+  )
+    return;
+  if (/^let's .*(?:with me|for me)\b/i.test(en)) return;
+  return en;
+}
+
+// Estimate frequency of the phrases on each side of an action. Give extra
+// weight to same-grade continuations and vary the sample reproducibly.
+export function proposeWithSources(
   examples: Example[],
   exclude: string[],
-  {
-    level,
-    topic,
-    grade,
-    seed = 1,
-    limit = 24,
-  }: {
-    level: number;
-    topic: string;
-    grade: number;
-    seed?: number;
-    limit?: number;
-  },
-) {
+  { level, topic, grade, seed = 1, limit = 24, verbs = [] }: Request,
+): Suggestion[] {
   if (
     !limits[level] ||
     !topics.includes(topic) ||
     !grades[grade] ||
+    !Number.isInteger(seed) ||
     !Number.isInteger(limit) ||
     limit < 1 ||
     limit > 100
   )
-    throw Error("Invalid topic, level, grade or count");
-  const [min, max] = limits[level];
+    throw Error("Invalid topic, level, grade, seed or count");
   const taken = new Set([
     ...examples.map((e) => exampleKey(e.en)),
     ...exclude.map(exampleKey),
   ]);
   const random = randomSource(seed);
-  const next = new Map<string, Map<string, number>>();
-  const starts = new Set<string>();
-  const endings = new Map<string, Set<string>>();
-  const core = new Set<string>();
-  const background = new Set<string>();
-  const corpus = new Set<string>();
-  const phrases = new Set<string>();
-  for (const e of examples) {
-    if (
-      e.topic !== topic ||
-      e.grade > Math.min(grade + 1, 6) ||
-      e.level > level + 1
-    )
+  const index = actionIndex(verbs);
+  const groups = new Map<string, Frame[]>();
+  const unique = new Set<string>();
+  const counts = new Map<string, number>();
+  for (const row of examples) {
+    if (row.topic !== topic || row.level > level + 1 || row.grade > grade + 1)
       continue;
-    const line = e.en.trim().replaceAll("’", "'");
-    if (
-      !/^[A-Z][^?!]{2,}[.?!]$/.test(line) ||
-      corpus.has(line) ||
-      /[.?!] /.test(line)
-    )
-      continue;
-    corpus.add(line);
-    const tokens = line.split(/\s+/);
-    if (tokens.length > max + 4) continue;
-    const initial = tokens.slice(0, 2).join(" ");
-    starts.add(initial);
-    const stops = endings.get(initial) ?? new Set<string>();
-    stops.add(line.at(-1)!);
-    endings.set(initial, stops);
-    for (const token of tokens)
-      (e.grade === grade ? core : background).add(exampleKey(token));
-    for (let i = 1; i < tokens.length; i++) {
-      const token = tokens[i];
-      for (const size of [1, 2]) {
-        if (size > i) continue;
-        const history = tokens
-          .slice(i - size, i)
-          .join(" ")
-          .toLowerCase();
-        const choices = next.get(history) ?? new Map();
-        choices.set(token, (choices.get(token) ?? 0) + 1);
-        next.set(history, choices);
+    const value = frame(row, index);
+    if (!value || unique.has(value.line)) continue;
+    unique.add(value.line);
+    const rows = groups.get(value.action) ?? [];
+    rows.push(value);
+    groups.set(value.action, rows);
+    for (const key of [value.head, value.action + " " + value.body])
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+  }
+  const results: { suggestion: Suggestion; score: number }[] = [];
+  for (const rows of groups.values()) {
+    if (rows.length < 2) continue;
+    const candidates = rows.filter((row) => row.grade === grade);
+    if (!candidates.length) continue;
+    for (const end of candidates) {
+      // Bound work even if a new pack contains thousands of one action.
+      const offset = Math.floor(random() * rows.length);
+      const size = Math.min(rows.length, 48);
+      for (let i = 0; i < size; i++) {
+        const start = rows[(offset + i) % rows.length];
+        const en = combine(start, end, level);
+        if (!en) continue;
+        const key = exampleKey(en);
+        if (taken.has(key)) continue;
+        taken.add(key);
+        const score =
+          Math.log1p(counts.get(start.head)!) * 0.2 +
+          Math.log1p(counts.get(end.action + " " + end.body)!) * 0.15 +
+          Number(start.grade === grade) * 0.5 +
+          Number(start.line.at(-1) !== end.line.at(-1)) * 0.5 +
+          Number(start.form !== end.form) * 0.4 +
+          random();
+        results.push({
+          suggestion: {
+            en,
+            action: start.action,
+            prefix: start.head,
+            ending: end.body,
+            sources: [start.line, end.line],
+          },
+          score,
+        });
       }
-      if (e.grade === grade)
-        phrases.add([tokens[i - 1], token].join(" ").toLowerCase());
     }
   }
-  const first = [...starts];
-  const results: { en: string; score: number }[] = [];
-  if (!first.length) return [];
-  const options = new Map<string, Array<[string, number]>>();
-  for (const [context, counts] of next) {
-    let total = 0;
-    const weighted: [string, number][] = [];
-    for (const [word, count] of counts)
-      weighted.push([word, (total += Math.sqrt(count))]);
-    options.set(context, weighted);
+  // Do not flood editors with the same sentence after a pronoun change.
+  const chosen: Suggestion[] = [];
+  const used = new Set<string>();
+  const buckets = new Map<string, Suggestion[]>();
+  for (const { suggestion } of results.sort((a, b) => b.score - a.score)) {
+    const key = suggestion.action + " " + suggestion.ending;
+    if (used.has(key)) continue;
+    used.add(key);
+    const bucket = buckets.get(suggestion.action) ?? [];
+    bucket.push(suggestion);
+    buckets.set(suggestion.action, bucket);
   }
-  for (
-    let n = 0;
-    n < Math.max(3000, limit * 180) && results.length < limit * 10;
-    n++
-  ) {
-    const initial = first[Math.floor(random() * first.length)];
-    const parts = initial.split(" ");
-    let breaks = 0,
-      rank = 0;
-    let close = false;
-    while (parts.length < max && !/[.?!]$/.test(parts.at(-1)!)) {
-      const prev = parts.at(-1)!.toLowerCase();
-      const prevTwo = parts.slice(-2).join(" ").toLowerCase();
-      const choices =
-        (random() < 0.93 && options.get(prevTwo)) || options.get(prev);
-      if (!choices?.length) break;
-      const draw = random() * choices.at(-1)![1];
-      const word = choices.find(([, value]) => draw < value)![0];
-      if (
-        word.toLowerCase() === prev ||
-        parts.filter((w) => w === word).length >= 2
-      )
-        break;
-      const key = prev + " " + word.toLowerCase();
-      if (phrases.has(key)) close = true;
-      const wt = next.get(prevTwo)?.get(word);
-      if (!wt) breaks++;
-      else rank += Math.log1p(wt);
-      if (breaks > 1) break;
-      parts.push(word);
+  while (buckets.size) {
+    for (const [action, bucket] of buckets) {
+      chosen.push(bucket.shift()!);
+      if (!bucket.length) buckets.delete(action);
+      if (chosen.length === limit) return chosen;
     }
-    const en = parts.join(" ");
-    if (parts.length < min || !/[.?!]$/.test(en) || taken.has(exampleKey(en)))
-      continue;
-    if (phrases.size && !close) continue;
-    if (!endings.get(initial)!.has(en.at(-1)!)) continue;
-    if (parts.some((x, i) => i > 0 && parts[i - 1] === x)) continue;
-    if (
-      /^(?:Do|Does|Did|Can|May|Will|Should|Could|Have)\s+(?!I\b|you\b|we\b|they\b|he\b|she\b|it\b|the\b|this\b|that\b)/.test(
-        en,
-      )
-    )
-      continue;
-    if (
-      /^(Want|Would|Where|When|How|What|Who|Why|Is it)\b/.test(en) &&
-      !en.endsWith("?")
-    )
-      continue;
-    if (
-      /^(I |I'll |I'd |I'm |Let's |We |You |She |They |He |My |Your )/.test(
-        en,
-      ) &&
-      en.endsWith("?")
-    )
-      continue;
-    if (
-      /^(My |Your |Our |The |A |An )/.test(en) &&
-      !/\b(is|are|was|were|will|can|\w+(?:s|ed))\b/i.test(en)
-    )
-      continue;
-    if (/\b(?:is|are|has|have) (?:is|are|has|have)\b/i.test(en)) continue;
-    if (/^(?:Let's|I'll|I want to) .*(?:with me|for me)\b/i.test(en)) continue;
-    if (
-      !/^[A-Z]/.test(en) ||
-      /\b(a|an|the|to|my|your|his|her|our|of|for|and|or|if|with|before|because)[.?!]$/i.test(
-        en,
-      )
-    )
-      continue;
-    if (/[.?!].|,[.?!]|\b(?:an [bcdfgjklmnpqrstvwxz]|a [aei])\w+/i.test(en))
-      continue;
-    if (
-      level >= 6 &&
-      !/\b(because|if|when|and|but|so|that|until|while|though|since|unless|after|before|who|which|once|whether|as)\b/i.test(
-        en,
-      )
-    )
-      continue;
-    taken.add(exampleKey(en));
-    const rare = parts
-      .map(exampleKey)
-      .filter((w) => core.has(w) && !background.has(w)).length;
-    results.push({
-      en,
-      score: rank / parts.length - breaks * 1.2 + Math.min(1, rare),
-    });
   }
-  return results
-    .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
-    .map((r) => r.en);
+  return chosen;
+}
+
+export function propose(
+  examples: Example[],
+  exclude: string[],
+  request: Request,
+) {
+  return proposeWithSources(examples, exclude, request).map(
+    (draft) => draft.en,
+  );
 }

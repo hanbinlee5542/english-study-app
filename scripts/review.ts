@@ -32,7 +32,7 @@ const entry = z.strictObject({
 });
 const publication = z.strictObject({
   status: z.literal("approved"),
-  source: z.enum(["dayling-ngram-v1", "dayling-original"]),
+  source: z.enum(["dayling-ngram-v1", "dayling-ngram-v2", "dayling-original"]),
   version: z.string().regex(/^\d{4}\.\d+\.\d+$/),
   review: z.strictObject({
     duplicate: z.literal(true),

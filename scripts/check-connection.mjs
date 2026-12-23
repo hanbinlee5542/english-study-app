@@ -13,6 +13,10 @@ assert.equal(settings.status,200,'Auth service was unavailable')
 const options=await settings.json()
 assert.equal(options.external.email,true,'Email sign-in is unavailable')
 console.log('Authentication service connected, email provider enabled.')
-const {status,error}=await s.rpc('dayling_exchange',{expected:0,patch:{},expected_owner:null}).abortSignal(AbortSignal.timeout(12000))
-assert([401,403].includes(status)&&error?.code==='42501','Unexpected guest permissions or RPC availability. Check the migration.')
-console.log('Data API connected. Guest synchronization denied as expected.')
+const args={expected:0,patch:{},expected_owner:null}
+for(const name of ['dayling_exchange','dayling_exchange_page']){
+ const params=name==='dayling_exchange'?args:{...args,after_key:null}
+ const {status,error}=await s.rpc(name,params).abortSignal(AbortSignal.timeout(12000))
+ assert([401,403].includes(status)&&error?.code==='42501','Unexpected guest permissions or RPC availability for '+name+'. Check the migrations.')
+}
+console.log('Data API connected. Guest synchronization denied on both exchange functions.')

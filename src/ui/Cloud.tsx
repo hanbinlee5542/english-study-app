@@ -79,8 +79,9 @@ export function Connection(){
    else setError(prompt!=='login'?'요청을 처리하지 못했어요. 연결 상태를 확인하고 다시 시도해 주세요.':!sent?'코드를 보낼 수 없어요. 이메일 주소와 연결 상태를 확인해 주세요.':'코드가 올바른지, 만료되지 않았는지 확인해 주세요.')
   }finally{setPending(false)}
  }
- const syncLabel=saveError?'기기 저장 확인 필요':
-  !online?'오프라인':cloud.busy?cloud.transfer?'동기화 중 · '+cloud.transfer.sent+' / '+cloud.transfer.total+'건':'동기화 중…':
+ const progress=cloud.received?'기록 받는 중 · '+cloud.received+'건':
+  cloud.transfer?'동기화 중 · '+cloud.transfer.sent+' / '+cloud.transfer.total+'건':'동기화 중…'
+ const syncLabel=saveError?'기기 저장 확인 필요':!online?'오프라인':cloud.busy?progress:
   cloud.error?'동기화 보류 · 기기에 저장됨':'미전송 '+cloud.pending+'건'
  if(temporary)return <p className="danger">임시 학습 중이에요. 창을 닫으면 기록이 사라지니 백업을 먼저 해 주세요.</p>
  if(!cloud.enabled)return <p className="sub">현재 이 기기에만 저장돼요. 다른 기기에서 이어가려면 아래에서 전체 기록을 백업하고 불러오세요.</p>

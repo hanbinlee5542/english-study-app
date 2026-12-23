@@ -19,10 +19,16 @@ function mockCloud(account=user){
    }
    if(url.pathname.endsWith('/user'))return fulfill(account)
    if(url.pathname.endsWith('/otp')||url.pathname.endsWith('/logout'))return fulfill({})
-   if(url.pathname.endsWith('/dayling_exchange')){
+   if(/\/dayling_exchange(?:_page)?$/.test(url.pathname)){
     const request=route.request().postDataJSON()
     expect(request.expected_owner).toBe(account.id)
-    if(request.expected!==revision)return fulfill({revision,accepted:false,documents})
+    if(request.expected!==revision){
+     if(!url.pathname.endsWith('_page'))return fulfill({revision,accepted:false,documents})
+     const keys=Object.keys(documents).sort().filter(k=>!request.after_key||k>request.after_key)
+     const part=keys.slice(0,256)
+     const subset=Object.fromEntries(part.map(k=>[k,documents[k]]))
+     return fulfill({revision,accepted:false,documents:subset,next_key:keys.length>part.length?part.at(-1):null})
+    }
     if(Object.keys(request.patch).length){
      Object.assign(documents,request.patch)
      revision++
@@ -220,7 +226,7 @@ test('D04, D06 — a large notebook resumes after a failed batch and reload, wit
  const acknowledged:string[]=[]
  let release!:()=>void,refused=false
  const gate=new Promise<void>(resolve=>{release=resolve})
- await page.route('**/rest/v1/rpc/dayling_exchange',async route=>{
+ await page.route('**/rest/v1/rpc/dayling_exchange_page',async route=>{
   const {patch}=route.request().postDataJSON()
   const keys=Object.keys(patch).filter(k=>k.startsWith('meta/'))
   if(!keys.length)return route.fallback()
@@ -257,11 +263,47 @@ test('D04, D06 — a large notebook resumes after a failed batch and reload, wit
  const other=await browser.newPage()
  try{
   await install(other)
+  let resume!:()=>void
+  const paused=new Promise<void>(resolve=>{resume=resolve})
+  await other.route('**/rest/v1/rpc/dayling_exchange_page',async route=>{
+   const request=route.request().postDataJSON()
+   if(request.after_key){
+    expect(request.patch).toEqual({})
+    await paused
+   }
+   await route.fallback()
+  })
   await other.goto('/')
   await signin(other)
+  try{
+   await expect(other.getByText(/기록 받는 중 · 256건/)).toBeVisible({timeout:12000})
+   expect((await backup(other)).meta).toEqual({})
+  }finally{resume()}
   await expect(other.getByText(/미전송 0건/)).toBeVisible({timeout:15000})
   expect((await backup(other)).meta).toEqual(source.meta)
  }finally{await other.close()}
+})
+
+test('D03 — only a missing function falls back to the original exchange',async({page})=>{
+ await mockCloud()(page)
+ let modern=0,previous=0
+ await page.route('**/rest/v1/rpc/dayling_exchange_page',async route=>{
+  modern++
+  await route.fulfill({status:404,json:{code:'PGRST202',message:'could not find the function'}})
+ })
+ await page.route('**/rest/v1/rpc/dayling_exchange',async route=>{
+  previous++
+  await route.fallback()
+ })
+ await page.goto('/')
+ await signin(page)
+ await expect(page.getByText(/미전송 0건/)).toBeVisible()
+ await page.getByLabel('표시 이름').fill('이전 버전')
+ await button(page,'이름 저장').click()
+ await button(page,'지금 동기화').click()
+ await expect(page.getByText(/미전송 0건/)).toBeVisible()
+ expect(modern).toBe(1)
+ expect(previous).toBeGreaterThanOrEqual(2)
 })
 
 test('A06 — copy only learning content to a different account, preserve independent edits and history',async({page,browser})=>{
@@ -710,7 +752,7 @@ test('A05 — two offline answers to the same question reconnect in reverse orde
   return JSON.parse(await readFile(await (await f).path(),'utf8'))
  }
  const pull=async(p:Page)=>{
-  const response=p.waitForResponse(r=>r.url().endsWith('/dayling_exchange')&&r.request().method()==='POST')
+  const response=p.waitForResponse(r=>r.url().endsWith('/dayling_exchange_page')&&r.request().method()==='POST')
   await button(p,'지금 동기화').click()
   await response
   await synced(p)

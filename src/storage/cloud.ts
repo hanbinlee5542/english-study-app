@@ -2,6 +2,7 @@ import type {SupabaseClient} from '@supabase/supabase-js'
 import {useCallback,useEffect,useMemo,useRef,useState,type RefObject} from 'react'
 import {initialProfile,type Profile} from '../domain/model'
 import {readProfile,guest,markErasure,removeProfile,readStamp,saveStamp} from './db'
+import {receiveChanges} from './downloads'
 import {discardAccountDraft} from './pending'
 import {changes,emptyStamp,exchange,mergeProfiles,pendingCounter,type SyncResult,type SyncStamp,type TransferProgress} from './merge'
 
@@ -14,6 +15,7 @@ const requested=authKey+'.pending'
 export let loginWarning=''
 let instance:SupabaseClient|undefined
 let transitioning=false
+let legacyExchange=false
 // Only put a transport deadline on interactive sign-in requests. SDK refresh
 // and explicitly abortable database requests keep their own retry policy.
 const authFetch:typeof fetch=(input,init)=>{
@@ -272,6 +274,7 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
  const [busy,setBusy]=useState(false)
  const [error,setError]=useState(false)
  const [transfer,setTransfer]=useState<TransferProgress>()
+ const [received,setReceived]=useState(0)
  const [initialLoad,setInitialLoad]=useState(0)
  const lock=useRef(false)
  const alive=useRef(true)
@@ -292,16 +295,26 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
        stampRef.current=result.stamp
        setStamp(result.stamp)
      }
-     const result=await exchange(snapshot,stampRef.current,async(revision,patch)=>{
+     const result=await exchange(snapshot,stampRef.current,(revision,changes)=>
+      receiveChanges(revision,changes,async(after_key,patch)=>{
        if(!alive.current||transitioning||!navigator.onLine)throw Error('동기화를 멈췄어요.')
-       const {data,error}=await api.rpc('dayling_exchange',{expected:revision,patch,expected_owner:user.id}).abortSignal(AbortSignal.timeout(20000))
-       if(error||!data||typeof data.accepted!=='boolean'||!Number.isSafeInteger(data.revision))throw new Error('동기화를 완료하지 못했어요.')
-       return data
-     },{progress:setTransfer,interrupted:save})
+       const args={expected:revision,patch,expected_owner:user.id}
+       const legacy=()=>api.rpc('dayling_exchange',args).abortSignal(AbortSignal.timeout(20000))
+       let response=legacyExchange?await legacy():
+        await api.rpc('dayling_exchange_page',{...args,after_key}).abortSignal(AbortSignal.timeout(20000))
+       // Old installations can keep using the original function. Never
+       // resend an ambiguous write on timeout, permission or network errors.
+       if(!legacyExchange&&after_key===null&&response.error?.code==='PGRST202'){
+        legacyExchange=true
+        response=await legacy()
+       }
+       if(response.error)throw Error('동기화를 완료하지 못했어요.')
+       return response.data
+      },setReceived),{progress:value=>{setReceived(0);setTransfer(value)},interrupted:save})
      await save(result)
      setError(false)
    }catch{if(alive.current)setError(true)}
-   finally{lock.current=false;if(alive.current){setBusy(false);setTransfer(undefined)}}
+   finally{lock.current=false;if(alive.current){setBusy(false);setTransfer(undefined);setReceived(0)}}
  },[account,latest,user.id,update,flush])
  useEffect(()=>{
   alive.current=true
@@ -379,6 +392,6 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
   check()
   return ()=>{clearInterval(interval);window.removeEventListener('online',check);window.removeEventListener('focus',check)}
  },[account,online,sync])
- return {account,user,recovery,enabled,error,busy,transfer,at:stamp?.at||0,pending,sync:retrySync,mergeCandidate,mergeError,decideMerge,
+ return {account,user,recovery,enabled,error,busy,transfer,received,at:stamp?.at||0,pending,sync:retrySync,mergeCandidate,mergeError,decideMerge,
    logout:(erase=false)=>logout(user.id,erase)}
 }

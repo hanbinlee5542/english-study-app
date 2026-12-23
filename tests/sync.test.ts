@@ -8,7 +8,8 @@ import {begin,edit,setSession,submit} from '../src/domain/session'
 import {buildProgress} from '../src/domain/progress'
 import {baseItems} from '../src/content/bank'
 import 'fake-indexeddb/auto'
-import {saveProfile,readProfile,removeProfile} from '../src/storage/db'
+import {replaceLocal,readProfile,removeProfile,writeLocal,readLocal} from '../src/storage/db'
+import {commitLocal} from '../src/storage/replica'
 
 const uid1='00000000-0000-4000-8000-000000000001'
 const uid2='00000000-0000-4000-8000-000000000002'
@@ -43,8 +44,8 @@ test('D04 notes and removal conflicts must preserve both copies without duplicat
  }
 })
 test('D02, D05 separate guest, local user and logout data',async()=>{
- await saveProfile('guest',initial)
- await saveProfile(uid1,answerAt(initial,'ok',1000))
+ await replaceLocal('guest',initial)
+ await replaceLocal(uid1,answerAt(initial,'ok',1000))
  expect(Object.values((await readProfile('guest')).attempts)).toHaveLength(0)
  expect(Object.values((await readProfile(uid1)).attempts)).toHaveLength(1)
  expect(await readProfile(uid2)).toEqual(initialProfile())
@@ -102,3 +103,45 @@ test('D03–06 PostgreSQL migration, offline reverse order, RLS and self deletio
  expect((await db.query('select * from dayling_private.dayling_documents')).rows.length).toBeGreaterThan(1)
  }finally{await db.close()}
 },30000)
+test('D03–05 independent transactions reconcile concurrent writes, rollback and respect reset',async()=>{
+ const user='concurrent-local'
+ const start=await replaceLocal(user,initial)
+ const first=answerAt(initial,'try',1234)
+ const writes=await Promise.all([
+   commitLocal(user,start,first),
+   commitLocal(user,start,{...initial,prefs:{...initial.prefs,goal:50,updated:3}}),
+   commitLocal(user,start,{...initial,prefs:{...initial.prefs,name:'선호',updated:4}})
+ ])
+ expect(writes.every(result=>result.write)).toBe(true)
+ const combined=await readLocal(user)
+ expect(combined.revision).toBe(4)
+ expect(combined.profile.prefs).toMatchObject({name:'선호',goal:50})
+ expect(combined.profile.attempts).toEqual(first.attempts)
+ await expect(writeLocal(async tx=>{
+   await tx.objectStore('profiles').put(initialProfile(),user)
+   throw new DOMException('Full','QuotaExceededError')
+ })).rejects.toMatchObject({name:'QuotaExceededError'})
+ expect(await readLocal(user)).toEqual(combined)
+ await removeProfile(user)
+ const stale=await commitLocal(user,combined,first)
+ expect(stale).toMatchObject({replaced:true,write:false})
+ expect(stale.snapshot.profile).toEqual(initialProfile())
+ expect(await readLocal(user)).toEqual(stale.snapshot)
+})
+test('D04 a resolved edit stays resolved when another tab updates unrelated fields',async()=>{
+ const user='concurrent-memo'
+ const p=initialProfile()
+ const note={...emptyMeta(),saved:true,memo:'원문',updated:10}
+ p.meta[item.id]=note
+ const before=await replaceLocal(user,p)
+ const change=(memo:string,updated:number)=>({...p,meta:{[item.id]:{...note,memo,updated}}})
+ await Promise.all([commitLocal(user,before,change('갑',12)),commitLocal(user,before,change('을',13))])
+ const both=await readLocal(user)
+ const conflict=Object.values(both.profile.conflicts)[0]
+ expect(conflict.version.memo).not.toBe(both.profile.meta[item.id].memo)
+ await commitLocal(user,both,resolveConflict(both.profile,conflict,true))
+ const {snapshot:{profile}}=await commitLocal(user,both,{...both.profile,prefs:{...p.prefs,goal:45,updated:20}})
+ expect(profile.conflicts).toEqual({})
+ expect(profile.meta[item.id].memo).toBe(conflict.version.memo)
+ expect(profile.prefs.goal).toBe(45)
+})

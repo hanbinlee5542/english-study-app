@@ -1,7 +1,7 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil } from 'lucide-react'
 import { useApp } from '../app'
-import { emptyMeta, grades,mastery,skills,taskLabel, type Item,type Task } from '../domain/model'
+import { emptyMeta, grades,mastery,skills,taskLabel, type Meta,type Item,type Task } from '../domain/model'
 import { nextLabel,summarize } from '../domain/progress'
 import { shuffle } from '../domain/plan'
 import {Grammar} from './Grammar'
@@ -107,7 +107,7 @@ export function Detail({item,close}:{item:Item,close:()=>void}){
 function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,earlier?:Item,back:()=>void,inspect:(other:Item)=>void}){
  const {profile:p,progress,changeMeta,start,route}=useApp()
  const m=p.meta[item.id]??emptyMeta()
- const [editing,setEditing]=useState(false)
+ const [editing,setEditing]=useState<Meta|null>(null)
  const [memo,setMemo]=useState(m.memo),[folder,setFolder]=useState(m.folder),[tags,setTags]=useState(m.tags.join(', '))
  const [ko,setKo]=useState(item.ko),[example,setExample]=useState(item.example??'')
  const tracks=progress.byItem.get(item.id)??[]
@@ -116,11 +116,18 @@ function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,e
  const automatic=progress.states.get(item.id)??0
  const folders=[...new Set(Object.values(p.meta).filter(v=>v.saved).map(v=>v.folder))]
  const earliest=tracks.map(t=>t.card.due).sort((a,b)=>+a-+b)[0]
- useEffect(()=>{setMemo(m.memo);setFolder(m.folder);setTags(m.tags.join(', '));setKo(item.ko);setExample(item.example??'');setEditing(false)},[item.id])
+ function startEditing(){
+   setMemo(m.memo)
+   setFolder(m.folder)
+   setTags(m.tags.join(', '))
+   setKo(m.custom?.ko??item.ko)
+   setExample(m.custom?.example??item.example??'')
+   setEditing(m)
+ }
  const save=()=>{
    changeMeta(item.id,{saved:true,folder:folder.trim()||'기본',memo,tags:[...new Set(tags.split(/[,#]/).map(t=>t.trim()).filter(Boolean))],
-    ...(m.custom?{custom:{...item,ko:ko.trim(),example:example.trim()}}:{})})
-   setEditing(false)
+    ...(editing?.custom?{custom:{...editing.custom,ko:ko.trim(),example:example.trim()}}:{})},editing??undefined)
+   setEditing(null)
    close()
  }
  const focus=(type:Task)=>{close();start('집중 학습',[{item,type}])}
@@ -137,11 +144,11 @@ function WordSheet({item,close,earlier,back,inspect}:{item:Item,close:()=>void,e
      <datalist id="folders">{folders.map(f=><option key={f}>{f}</option>)}</datalist>
      <label>태그<input value={tags} maxLength={500} onChange={e=>setTags(e.target.value)} placeholder="쉼표로 구분하세요"/></label>
      <label>개인 메모<textarea maxLength={3000} value={memo} onChange={e=>setMemo(e.target.value)} placeholder="나만의 기억 방법이나 예문을 적어 보세요."/></label>
-     <div className="actions"><button type="button" className="minor" onClick={()=>setEditing(false)}>취소</button><button className="primary">단어장에 저장</button></div>
+     <div className="actions"><button type="button" className="minor" onClick={()=>setEditing(null)}>취소</button><button className="primary">단어장에 저장</button></div>
     </form>:<>
      <div><p>{item.ko||'뜻을 추가한 뒤 문제로 연습할 수 있어요.'}</p><small>Lv. {item.level} · {m.custom?'직접 추가':grades[item.grade]+' · '+item.topic}</small></div>
      <div className="spread wrap"><span className="sub">{m.saved?m.folder:''} {m.tags.map(t=>' #'+t)}</span>
-      <button className="text-action accent" onClick={()=>setEditing(true)}><Pencil size={15}/> {m.custom?'뜻 · ':''}폴더 · 메모 편집</button></div>
+      <button className="text-action accent" onClick={startEditing}><Pencil size={15}/> {m.custom?'뜻 · ':''}폴더 · 메모 편집</button></div>
      {m.memo&&<blockquote>{m.memo}</blockquote>}
      <Explanation item={item} expanded onInspect={inspect}/>
      <hr/>

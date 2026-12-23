@@ -18,3 +18,5 @@
 .theme-picker button{display:flex;flex:1;align-items:center;gap:8px;justify-content:center;flex-direction:column;min-width:0;border-radius:14px;padding:16px 2px;border:1px solid var(--line);font-size:.94rem;font-weight:610}
 .theme-picker button[aria-pressed=true]{border-color:var(--accent);background:var(--tint);color:var(--strong)}
 @media(max-width:895px){.settings-layout{grid-template-columns:minmax(0,1fr);gap:18px}}
+.copies .minor{align-items:flex-start;background:var(--paper);text-align:left}
+.copies span{max-width:100%;overflow-wrap:anywhere;white-space:pre-wrap}

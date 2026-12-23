@@ -1,0 +1,108 @@
+import {useCallback,useEffect,useRef,useState} from 'react'
+import {initialProfile,type Profile} from '../domain/model'
+import {writeLocal,emptyHead,headKey,replaceLocal,verify,type LocalHead,type LocalSnapshot} from './db'
+import {mergeProfiles,same} from './merge'
+
+// An IDB readwrite transaction serializes the compare, merge and write in all tabs.
+// Every explicit reset changes the generation so an old tab cannot restore erased data.
+export async function commitLocal(user:string,base:LocalSnapshot,local:Profile){
+ return writeLocal(async tx=>{
+ const profiles=tx.objectStore('profiles'),sync=tx.objectStore('sync')
+ const head:LocalHead=await sync.get(headKey(user))??emptyHead
+ const replaced=base.generation!==head.generation
+ const changed=replaced||base.revision!==head.revision
+ let disk=base.profile
+ if(changed){
+  const raw=await profiles.get(user)
+  disk=raw?verify(raw):initialProfile()
+ }
+ const profile=replaced||local===base.profile?disk:!changed?local:mergeProfiles(local,disk,base.profile)
+ const write=profile!==disk&&(!changed||!same(profile,disk))
+ const revision=head.revision+Number(write)
+ if(write){
+   const next={revision,generation:head.generation}
+   await profiles.put(profile,user)
+   await sync.put(next,headKey(user))
+ }
+ const snapshot:LocalSnapshot={revision,generation:head.generation,profile}
+ return {snapshot,replaced,write}
+ })
+}
+
+type Update=(p:Profile)=>Profile
+export function useLocalProfile(user:string,initial:LocalSnapshot,temporary:boolean,onReplace:(external:boolean)=>void){
+ const [profile,setProfile]=useState(initial.profile)
+ const latest=useRef(initial.profile)
+ const saved=useRef(initial)
+ const chain=useRef(Promise.resolve())
+ const [saveError,setSaveError]=useState(false)
+ const channel=useRef<BroadcastChannel|null>(null)
+ const apply=useCallback((p:Profile)=>{
+  latest.current=p
+  setProfile(p)
+ },[])
+ const broadcast=useCallback(()=>{
+  try{channel.current?.postMessage(saved.current.revision)}catch{/* Re-read on window focus. */}
+ },[])
+ const persist=useCallback((read=false,replacement?:Profile)=>{
+  const action=async()=>{
+   if(temporary){
+    if(replacement){onReplace(false);apply(replacement)}
+    return
+   }
+   const previous=saved.current
+   if(replacement){
+    saved.current=await replaceLocal(user,replacement)
+    onReplace(false)
+    apply(saved.current.profile)
+    broadcast()
+   }else{
+    const snapshot=latest.current
+    if(!read&&snapshot===previous.profile)return
+    const result=await commitLocal(user,previous,snapshot)
+    saved.current=result.snapshot
+    const combined=result.snapshot.profile
+    if(result.replaced){
+     apply(combined)
+     onReplace(true)
+    }else if(combined!==snapshot){
+     // Retain any input made while the IDB transaction was running.
+     apply(latest.current===snapshot?combined:mergeProfiles(latest.current,combined,snapshot))
+    }
+    if(result.write)broadcast()
+   }
+   setSaveError(false)
+  }
+  const request=chain.current.then(action)
+  chain.current=request.catch(()=>{if(!replacement)setSaveError(true)})
+  return request
+ },[apply,broadcast,onReplace,temporary,user])
+ const update=useCallback((fn:Update)=>{
+  const value=fn(latest.current)
+  if(value===latest.current)return
+  apply(value)
+  void persist()
+ },[apply,persist])
+ const flush=useCallback(()=>persist(),[persist])
+ const retrySave=useCallback(()=>persist(true),[persist])
+ const replace=useCallback((value:Profile)=>persist(false,value),[persist])
+ useEffect(()=>{
+  if(temporary)return
+  const refresh=()=>{if(!document.hidden)void persist(true)}
+  try{
+   const events=new BroadcastChannel('dayling.profile.'+user)
+   events.onmessage=refresh
+   channel.current=events
+  }catch{/* IDB transactions still serialize writes without messaging. */}
+  window.addEventListener('focus',refresh)
+  document.addEventListener('visibilitychange',refresh)
+  refresh()
+  return ()=>{
+   channel.current?.close()
+   channel.current=null
+   window.removeEventListener('focus',refresh)
+   document.removeEventListener('visibilitychange',refresh)
+  }
+ },[user,temporary,persist])
+ return {profile,latest,update,flush,replace,retrySave,saveError}
+}

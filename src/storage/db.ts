@@ -1,5 +1,5 @@
 import { openDB } from 'idb'
-import { initialProfile, profileSchema, type Profile } from '../domain/model'
+import { uid, initialProfile, profileSchema, type Profile } from '../domain/model'
 
 const access=()=>openDB('dayling',1,{upgrade(db){
  db.createObjectStore('profiles')
@@ -18,18 +18,52 @@ export function verify(data:unknown):Profile{
  }
  return p
 }
-export async function readProfile(user:string){
- const raw=await (await db()).get('profiles',user)
- return raw?verify(raw):initialProfile()
+export type LocalHead={revision:number,generation:string}
+export type LocalSnapshot=LocalHead&{profile:Profile}
+export const headKey=(user:string)=>'local/'+user
+export const emptyHead:LocalHead={revision:0,generation:''}
+export async function readLocal(user:string):Promise<LocalSnapshot>{
+ const tx=(await db()).transaction(['profiles','sync'],'readonly')
+ const [raw,head]=await Promise.all([
+  tx.objectStore('profiles').get(user),tx.objectStore('sync').get(headKey(user))
+ ])
+ await tx.done
+ return {profile:raw?verify(raw):initialProfile(),...(head??emptyHead)}
 }
-export async function saveProfile(user:string,p:Profile){
- await (await db()).put('profiles',p,user)
+export async function readProfile(user:string){
+ return (await readLocal(user)).profile
+}
+function openWrite(database:Awaited<ReturnType<typeof db>>){
+ return database.transaction(['profiles','sync'],'readwrite')
+}
+// A synchronous failure on the second store must also roll back the first one.
+export async function writeLocal<T>(run:(tx:ReturnType<typeof openWrite>)=>Promise<T>):Promise<T>{
+ const tx=openWrite(await db())
+ try{
+   const value=await run(tx)
+   await tx.done
+   return value
+ }catch(error){
+   try{tx.abort()}catch{/* The browser may have aborted the transaction. */}
+   await tx.done.catch(()=>{})
+   throw error
+ }
+}
+export async function replaceLocal(user:string,profile:Profile):Promise<LocalSnapshot>{
+ const next=verify(profile)
+ const head={generation:uid(),revision:1}
+ await writeLocal(async tx=>{
+   await tx.objectStore('profiles').put(next,user)
+   await tx.objectStore('sync').put(head,headKey(user))
+ })
+ return {...head,profile:next}
 }
 export async function removeProfile(user:string){
- const tx=(await db()).transaction(['profiles','sync'],'readwrite')
- await tx.objectStore('profiles').delete(user)
- await tx.objectStore('sync').delete(user)
- await tx.done
+ await writeLocal(async tx=>{
+   await tx.objectStore('profiles').delete(user)
+   await tx.objectStore('sync').delete(user)
+   await tx.objectStore('sync').put({generation:uid(),revision:0},headKey(user))
+ })
 }
 export function downloadFile(data:BlobPart,name:string,type='application/json'){
  const url=URL.createObjectURL(new Blob([data],{type}))

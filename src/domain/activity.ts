@@ -26,7 +26,7 @@ function rounded(n:number){return Math.round(n*1000)/1000}
 
 export function creditTime(p:Profile,source:string,days:Totals,target?:TimeTarget):Profile{
  const total=Object.values(days).reduce((sum,value)=>sum+value,0)
- if(!Number.isFinite(total)||total<=0)return p
+ if(!Number.isFinite(total)||total<=0||target&&!p.sessions[target.session])return p
  const seconds={...p.seconds}
  for(const [day,value] of Object.entries(days)){
   const key=day+'-'+source

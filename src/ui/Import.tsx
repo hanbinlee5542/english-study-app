@@ -32,7 +32,7 @@ export function ExportDialog({list,share,close}:{list:Item[],share:boolean}&Clos
  </Dialog>
 }
 export function ImportDialog({close}:{close:()=>void}){
- const {profile:p,bank,update,notify}=useApp()
+ const {profile:p,bank,update,notifyStored}=useApp()
  const [method,setMethod]=useState<'single'|'lines'|'sentences'|'words'|'file'>('single')
  const [input,setInput]=useState('')
  const [korean,setKorean]=useState('')
@@ -92,7 +92,7 @@ export function ImportDialog({close}:{close:()=>void}){
   }
   update(prev=>({...prev,meta:{...prev.meta,...entries}}))
   close()
-  notify(ready.length+'개를 단어장에 추가했어요.')
+  notifyStored(ready.length+'개를 단어장에 추가했어요.')
  }
  const single=method==='single'
  const folders=[...new Set(Object.values(p.meta).filter(m=>m.saved).map(m=>m.folder))]

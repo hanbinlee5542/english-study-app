@@ -20,7 +20,7 @@ export function MergeNotice(){
  </Dialog>
 }
 export function Connection(){
- const {cloud,online,profile,items,update,temporary}=useApp()
+ const {cloud,online,temporary,saveError}=useApp()
  const [prompt,setPrompt]=useState<'login'|'logout'|'delete'|null>(null)
  const [email,setEmail]=useState(''),[code,setCode]=useState('')
  const [sent,setSent]=useState(false),[error,setError]=useState(''),[pending,setPending]=useState(false)
@@ -44,16 +44,8 @@ export function Connection(){
   {!cloud.account&&loginWarning&&<p className="danger" role="alert">{loginWarning}</p>}
   {cloud.account?<div className="stack">
     <div className="row"><Cloud size={18}/><strong>{cloud.user.email}</strong></div>
-    <small>{!online?'오프라인':cloud.error?'동기화 보류 · 기기에 저장됨':cloud.busy?'동기화 중…':'미전송 '+cloud.pending+'건'} · {cloud.at?new Date(cloud.at).toLocaleString('ko-KR'):'동기화 대기 중'}</small>
+    <small>{saveError?'기기 저장 확인 필요':!online?'오프라인':cloud.error?'동기화 보류 · 기기에 저장됨':cloud.busy?'동기화 중…':'미전송 '+cloud.pending+'건'} · {cloud.at?new Date(cloud.at).toLocaleString('ko-KR'):'동기화 대기 중'}</small>
     <button className="secondary" disabled={!online||cloud.busy} onClick={()=>void cloud.sync()}><RefreshCcw size={17}/>지금 동기화</button>
-    {Object.values(profile.conflicts).map(c=><div key={c.id} className="info-box">
-      <strong>{items.get(c.item)?.en} · 변경사항 선택</strong>
-      <p>두 기기에서 편집한 내용이 달라요. 사용할 사본을 골라 주세요.</p>
-      {[true,false].map(mine=>{
-       const data=mine?c.version:profile.meta[c.item]
-       return <button key={String(mine)} className="minor" onClick={()=>update(p=>resolveConflict(p,c,mine))}>{mine?'이 기기':'다른 기기'} · {data.saved?data.memo||data.custom?.ko||data.folder:'저장 해제'}</button>
-      })}
-    </div>)}
     <div className="spread"><button className="text-action" disabled={cloud.busy} onClick={()=>setPrompt('logout')}><LogOut size={16}/>로그아웃</button>
     <button className="text-action danger" disabled={cloud.busy||!online} onClick={()=>{setEmail('');setPrompt('delete')}}>계정 삭제</button></div>
    </div>:<button className="secondary" disabled={!online} onClick={()=>setPrompt('login')}><LogIn size={17}/>{online?'이메일로 로그인':'온라인에서 로그인할 수 있어요'}</button>}
@@ -70,4 +62,27 @@ export function Connection(){
    </form>
   </Dialog>}
  </>
+}
+
+export function ConflictList(){
+ const {profile,items,update}=useApp()
+ const conflicts=Object.values(profile.conflicts)
+ if(!conflicts.length)return null
+ return <div className="stack" id="copies">
+  {conflicts.map(c=><div key={c.id} className="info-box copies stack tight">
+   <strong>{items.get(c.item)?.en??c.version.custom?.en??'저장한 표현'} · 변경사항 선택</strong>
+   <p>같은 표현을 여러 곳에서 수정했어요. 남길 사본을 선택해 주세요.</p>
+   {[true,false].map(mine=>{
+     const version=mine?c.version:profile.meta[c.item]
+     if(!version)return null
+     return <button key={String(mine)} className="minor stack tight" onClick={()=>update(p=>resolveConflict(p,c,mine))}>
+       <strong>{mine?'보관한 수정본':'현재 표시 중인 사본'}</strong>
+       <small>{version.saved?version.folder:'저장 해제'}{version.tags.length?' · '+version.tags.join(', '):''}</small>
+       {version.custom?.ko&&<span>{version.custom.ko}</span>}
+       {version.custom?.example&&<span>{version.custom.example}</span>}
+       {version.memo&&<span>{version.memo}</span>}
+     </button>
+   })}
+  </div>)}
+ </div>
 }

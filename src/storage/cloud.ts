@@ -1,7 +1,7 @@
 import type {SupabaseClient} from '@supabase/supabase-js'
 import {useCallback,useEffect,useMemo,useRef,useState,type RefObject} from 'react'
 import {initialProfile,type Profile} from '../domain/model'
-import {db,readProfile,guest,saveProfile,removeProfile} from './db'
+import {db,readProfile,guest,removeProfile} from './db'
 import {changes,emptyStamp,exchange,mergeProfiles,type SyncStamp} from './merge'
 
 const integration=import.meta.env.MODE==='integration'
@@ -84,7 +84,7 @@ async function logout(id:string,erase=false){
  if(erase)await removeProfile(id)
  goToAccount()
 }
-export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,update:(fn:(p:Profile)=>Profile)=>void,online:boolean){
+export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,update:(fn:(p:Profile)=>Profile)=>void,online:boolean,flush:()=>Promise<void>){
  const account=user.id!==guest
  const [stamp,setStamp]=useState<SyncStamp>()
  const stampRef=useRef<SyncStamp|undefined>(undefined)
@@ -108,14 +108,15 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
      if(!alive.current)return
      const cloud=result.profile
      if(snapshot!==cloud)update(p=>p===snapshot?cloud:mergeProfiles(p,cloud,snapshot))
-     await saveProfile(user.id,latest.current)
+     await flush()
+     if(!alive.current||transitioning)return
      await (await db()).put('sync',result.stamp,user.id)
      stampRef.current=result.stamp
      setStamp(result.stamp)
      setError(false)
    }catch{if(alive.current)setError(true)}
    finally{lock.current=false;if(alive.current)setBusy(false)}
- },[account,latest,user.id,update])
+ },[account,latest,user.id,update,flush])
  useEffect(()=>{
   alive.current=true
   if(!enabled)return

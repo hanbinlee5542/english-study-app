@@ -1,13 +1,15 @@
 import {createContext, useCallback, useContext, useEffect, useMemo, useLayoutEffect, useRef, useState, type ReactNode} from 'react'
 import {baseItems,withUserItems} from './content/bank'
-import {type Profile,type Prefs,type Item,type Meta, type Task,type Session,emptyMeta,uid} from './domain/model'
+import {type Prefs,type Item,type Meta, type Task,type Session,uid} from './domain/model'
 import {creditTime,StudyClock,type TimeTarget} from './domain/activity'
 import {buildProgress} from './domain/progress'
 import {begin,setSession} from './domain/session'
 import {question,testQuestion,type StudyPlan} from './domain/plan'
 import {silence} from './voice'
 import {rememberList} from './storage/player'
-import {saveProfile} from './storage/db'
+import type {LocalSnapshot} from './storage/db'
+import {editMeta} from './storage/merge'
+import {useLocalProfile} from './storage/replica'
 import {localAccount,useSync,type Account} from './storage/cloud'
 
 export const routes=['home','learn','review','words','stats','settings','study','result','cards','player'] as const
@@ -22,40 +24,37 @@ export function go(page:Route,id=''){
  window.scrollTo(0,0)
 }
 export type Overlay={type:'detail',item:Item}|{type:'install'|'goal'|'account'|'diagnosis'}|null
-type Update=(p:Profile)=>Profile
-function useController(initial:Profile,account:Account,temporary:boolean){
+function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
  const [route,setRoute]=useState(getRoute)
- const [profile,setProfile]=useState(initial)
- const latest=useRef(initial)
  const [message,setMessage]=useState('')
- const [saveError,setSaveError]=useState(false)
  const [overlay,setOverlay]=useState<Overlay>(null)
  const [time,setTime]=useState(Date.now)
  const [playlist,setPlaylist]=useState<string[]>([])
  const [online,setOnline]=useState(navigator.onLine)
- const revision=useRef(0)
  const notify=useCallback((v:string)=>setMessage(v),[])
- const store=useCallback((p:Profile)=>{
-  if(temporary)return
-  const version=++revision.current
-  void saveProfile(account.id,p).then(()=>{
-    if(version===revision.current)setSaveError(false)
-  }).catch(()=>setSaveError(true))
- },[account.id,temporary])
- const update=useCallback((fn:Update)=>{
-   const p=fn(latest.current)
-   if(p===latest.current)return
-   latest.current=p
-   setProfile(p)
-   store(p)
- },[store])
- const cloud=useSync(account,latest,profile,update,online)
+ const epoch=useRef(0)
+ const onReplace=useCallback((external:boolean)=>{
+  epoch.current++
+  silence()
+  setOverlay(null)
+  setPlaylist([])
+  try{sessionStorage.removeItem('playlist');sessionStorage.removeItem('last-playing')}catch{/* no session storage */}
+  if(!external)return
+  go('home')
+  notify('다른 창에서 기록을 초기화하거나 복원해 새로 불러왔어요.')
+ },[notify])
+ const {profile,latest,update,flush,replace,retrySave,saveError}=useLocalProfile(account.id,initial,temporary,onReplace)
+ const cloud=useSync(account,latest,profile,update,online,flush)
  const changePrefs=(patch:Partial<Prefs>)=>update(p=>({...p,prefs:{...p.prefs,...patch,updated:Date.now()}}))
- const changeMeta=(id:string,patch:Partial<Meta>)=>update(p=>({...p,meta:{...p.meta,[id]:{...(p.meta[id]??emptyMeta()),...patch,updated:Date.now()}}}))
+ const changeMeta=(id:string,patch:Partial<Meta>,editing?:Meta)=>update(p=>editMeta(p,id,patch,editing))
+ const notifyStored=(message:string)=>{
+   if(temporary){notify('이 창에서만 유지돼요. 나가기 전에 기록을 백업하세요.');return}
+   void flush().then(()=>notify(message)).catch(()=>{})
+ }
  const toggleSave=(i:Item)=>{
    const saved=!profile.meta[i.id]?.saved
    changeMeta(i.id,{saved})
-   notify(saved?'단어장에 저장했어요.':'단어장에서 뺐어요.')
+   notifyStored(saved?'단어장에 저장했어요.':'단어장에서 뺐어요.')
  }
  const bank=useMemo(()=>withUserItems(profile.meta),[profile.meta])
  const items=useMemo(()=>new Map(bank.map(i=>[i.id,i])),[bank])
@@ -83,9 +82,11 @@ function useController(initial:Profile,account:Account,temporary:boolean){
   go(view)
  }
  const timerKey=useRef(uid())
+ const generation=epoch.current
  const tick=useCallback((days:Record<string,number>,target?:TimeTarget)=>{
+  if(generation!==epoch.current)return
   update(p=>creditTime(p,timerKey.current,days,target))
- },[update])
+ },[update,generation])
  useEffect(()=>{
   const onRoute=()=>{
    setRoute(getRoute())
@@ -123,12 +124,12 @@ function useController(initial:Profile,account:Account,temporary:boolean){
     return ()=>clearTimeout(id)
    }
  },[message])
- return {route,profile,update,changePrefs,changeMeta,toggleSave,items,bank,progress,active,start,diagnose,go,
-  notify,overlay,setOverlay,time,online,openList,playlist,tick,message,saveError,cloud,temporary}
+ return {route,profile,update,replace,flush,retrySave,changePrefs,changeMeta,toggleSave,items,bank,progress,active,start,diagnose,go,
+  notify,notifyStored,overlay,setOverlay,time,online,openList,playlist,tick,message,saveError,cloud,temporary}
 }
 type Controller=ReturnType<typeof useController>
 const Context=createContext<Controller|null>(null)
-export function Provider({initial,children,user=localAccount,temporary=false}:{initial:Profile,children:ReactNode,user?:Account,temporary?:boolean}){
+export function Provider({initial,children,user=localAccount,temporary=false}:{initial:LocalSnapshot,children:ReactNode,user?:Account,temporary?:boolean}){
  const value=useController(initial,user,temporary)
  return <Context.Provider value={value}>{children}</Context.Provider>
 }

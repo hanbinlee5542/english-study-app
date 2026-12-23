@@ -1,4 +1,4 @@
-import { initialProfile, type Attempt, type Meta, type Prefs, type Session, type Profile, type Conflict } from '../domain/model'
+import { emptyMeta,initialProfile, type Attempt, type Meta, type Prefs, type Session, type Profile, type Conflict } from '../domain/model'
 import { verify } from './db'
 import { compare } from '../domain/progress'
 export type SyncStamp={revision:number,base:Profile,at:number}
@@ -65,13 +65,39 @@ function mergeSession(a:Session,b:Session,attempts:Record<string,Attempt>){
  if(!submitted||submitted===pick.submitted)return pick
  return {...pick,submitted,draft:attempts[submitted].answer}
 }
+function combineMeta(id:string,m:Meta,r:Meta|undefined,ancestor:Meta|undefined,conflicts:Profile['conflicts']):Meta{
+ if(!r||same(r,ancestor)||same(r,m))return m
+ if(same(m,ancestor))return r
+ const base=ancestor??emptyMeta()
+ const changed=(field:keyof Meta)=>!same(m[field],r[field])&&!same(m[field],base[field])&&!same(r[field],base[field])
+ const deletion=!!m.deleted!==!!r.deleted||m.saved!==r.saved&&base.saved
+ const merged=mergeFields(m,r,base)
+ if(!changed('memo')&&!changed('custom')&&!deletion)return merged
+ const version=deletion?m:{...merged,memo:changed('memo')?m.memo:merged.memo,custom:changed('custom')?m.custom:merged.custom,updated:m.updated}
+ const visible=deletion?r:{...merged,memo:changed('memo')?r.memo:merged.memo,custom:changed('custom')?r.custom:merged.custom,updated:r.updated}
+ const prefix=id+'@'+m.updated
+ let conflictId=prefix,n=0
+ while(conflicts[conflictId]&&!same(conflicts[conflictId].version,version))conflictId=prefix+'-'+(++n)
+ conflicts[conflictId]={id:conflictId,item:id,version}
+ return visible
+}
+export function editMeta(p:Profile,id:string,patch:Partial<Meta>,editing?:Meta,now=Date.now()):Profile{
+ const current=p.meta[id]
+ const revision={...(editing??current??emptyMeta()),...patch,updated:now}
+ const conflicts={...p.conflicts}
+ const next=editing?combineMeta(id,revision,current,editing,conflicts):revision
+ return {...p,conflicts,meta:{...p.meta,[id]:next}}
+}
 // An immutable history preserves competing submissions. Reports choose the first answer per question.
 export function mergeProfiles(local:Profile,remote:Profile,base:Profile):Profile{
  const attempts={...remote.attempts}
  const sessions={...remote.sessions}
  const seconds={...remote.seconds}
  const meta={...remote.meta}
- const conflicts={...local.conflicts}
+ const conflicts={...remote.conflicts,...local.conflicts}
+ for(const id of Object.keys(base.conflicts)){
+   if(!local.conflicts[id]||!remote.conflicts[id])delete conflicts[id]
+ }
  for(const [id,a] of Object.entries(local.attempts)) attempts[id]=attempts[id]?latest(a,attempts[id]):a
  for(const [id,s] of Object.entries(local.sessions)){
    const r=sessions[id]
@@ -79,21 +105,12 @@ export function mergeProfiles(local:Profile,remote:Profile,base:Profile):Profile
  }
  for(const [id,t] of Object.entries(local.seconds))seconds[id]=Math.max(seconds[id]??0,t)
  for(const [id,m] of Object.entries(local.meta)){
-   const r=meta[id],ancestor=base.meta[id]
-   if(!r||same(r,ancestor)||same(r,m)){meta[id]=m;continue}
-   if(same(m,ancestor))continue
-   const changed=(field:keyof Meta)=>!same(m[field],r[field])&&!same(m[field],ancestor?.[field])&&!same(r[field],ancestor?.[field])
-   const deletion=m.deleted!==r.deleted||m.saved!==r.saved&&(m.saved===ancestor?.saved||r.saved===ancestor?.saved)&&!!ancestor?.saved
-   if(changed('memo')||changed('custom')||deletion){
-     const conflictId=id+'@'+m.updated
-     // The server copy stays visible until the user explicitly chooses.
-     conflicts[conflictId]={id:conflictId,item:id,version:m}
-     meta[id]=r
-   }else meta[id]=mergeFields(m,r,ancestor)
+   meta[id]=combineMeta(id,m,meta[id],base.meta[id],conflicts)
  }
  return {version:1,prefs:mergeFields(local.prefs,remote.prefs,base.prefs),attempts,sessions,seconds,meta,conflicts}
 }
 export function resolveConflict(p:Profile,c:Conflict,useMine:boolean):Profile{
+ if(!p.conflicts[c.id]||!p.meta[c.item])return p
  const conflicts={...p.conflicts}
  delete conflicts[c.id]
  return {...p,conflicts,meta:{...p.meta,[c.item]:{...(useMine?c.version:p.meta[c.item]),updated:Date.now()}}}

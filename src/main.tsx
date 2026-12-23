@@ -6,7 +6,7 @@ import 'pretendard/dist/web/variable/pretendardvariable.css'
 import './styles/base.css'
 import './styles/home.css'
 import { type Route, Provider,useApp } from './app'
-import { readProfile,downloadFile } from './storage/db'
+import { readLocal,emptyHead,downloadFile } from './storage/db'
 import { currentUser } from './storage/cloud'
 import {loadLexicon,loadLessons} from './content/bank'
 import { MergeNotice } from './ui/Cloud'
@@ -37,7 +37,7 @@ function Brand(){
  return <a className="brand" href="#home"><img src="./mark.svg" alt="" width={36} height={36}/>Dayling</a>
 }
 function Shell({children}:{children:ReactNode}){
- const {route,profile,go,setOverlay,time,online,cloud,temporary}=useApp()
+ const {route,profile,go,setOverlay,time,online,cloud,temporary,saveError}=useApp()
  const standalone=window.matchMedia('(display-mode: standalone)').matches
  return <div className="shell">
   <aside className="rail">
@@ -47,7 +47,7 @@ function Shell({children}:{children:ReactNode}){
     </a>)}</nav>
     <div className="rail-bottom">
       {!standalone&&<button className="install" onClick={()=>setOverlay({type:'install'})}><Download size={18}/>앱 설치하기</button>}
-      <button className="profile" onClick={()=>go('settings','account')}><span className="avatar"><UserRound size={21}/></span><span><strong>{profile.prefs.name||cloud.user.email||'게스트'}</strong><small>{temporary?'임시 학습':cloud.account?cloud.pending||cloud.error?'동기화 대기':'계정 연결됨':'이 기기에 저장 중'}</small></span><ChevronRight size={16}/></button>
+      <button className="profile" onClick={()=>go('settings','account')}><span className="avatar"><UserRound size={21}/></span><span><strong>{profile.prefs.name||cloud.user.email||'게스트'}</strong><small>{temporary?'임시 학습':saveError?'기기 저장 확인 필요':cloud.account?cloud.pending||cloud.error?'동기화 대기':'계정 연결됨':'이 기기에 저장 중'}</small></span><ChevronRight size={16}/></button>
     </div>
   </aside>
   <main className={'main page-'+route.page}>
@@ -99,20 +99,21 @@ function Overlay(){
  }
 }
 function App(){
- const {route,message,overlay,saveError,profile}=useApp()
+ const {route,message,overlay,saveError,profile,go,retrySave}=useApp()
  useEffect(()=>{document.title=titles[route.page]+' · Dayling'},[route.page])
  const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards key="cards"/>,player:<Cards key="player"/>}
  const content=pagesMap[route.page]
  return <>
  {!!missingContent.length&&<div className="warning" role="status">{missingContent.join(', ')} 자료를 받지 못했어요. 연결 후 새로고침하면 다시 받아요. <button onClick={()=>location.reload()}>다시 시도</button></div>}
- {saveError&&<div className="warning" role="alert">저장하지 못했어요. 저장 공간을 확인해 주세요. <button onClick={()=>downloadFile(JSON.stringify(profile),'dayling.json')}>기록 백업</button></div>}
+ {route.page!=='settings'&&!saveError&&!!Object.keys(profile.conflicts).length&&<div className="warning" role="status">서로 다르게 편집한 기록을 보관했어요. <button onClick={()=>go('settings','account')}>사본 비교</button></div>}
+ {saveError&&<div className="warning" role="alert">기기에 저장하지 못했어요. 나가기 전에 저장 공간을 확보하거나 백업해 주세요. <button onClick={()=>void retrySave().catch(()=>{})}>다시 저장</button> <button onClick={()=>downloadFile(JSON.stringify(profile),'dayling.json')}>기록 백업</button></div>}
  <Suspense fallback={<div className="center" role="status">학습 자료를 준비하고 있어요.</div>}>
  {['study','result','cards','player'].includes(route.page)?content:<Shell>{content}</Shell>}
  </Suspense>
  <Reminders/>
  <MergeNotice/>
  <Suspense fallback={null}>{overlay&&<Overlay key={overlay.type}/>}</Suspense>
- {message&&<div className="toast" role="status">{message}</div>}
+ {message&&!saveError&&<div className="toast" role="status">{message}</div>}
  </>
 }
 const root=createRoot(document.getElementById('root')!)
@@ -133,8 +134,8 @@ async function prepareLessons(){
  if(lessons.status==='fulfilled')loadLessons(lessons.value)
  else missingContent.push('문장 연습')
 }
-Promise.all([currentUser(),prepareLessons()]).then(async ([user])=>({user,initial:await readProfile(user.id)})).then(({initial,user})=>root.render(<Provider initial={initial} user={user}><App/></Provider>)).catch(()=>{
- root.render(<section className="center paper stack"><h2>기기 저장소를 열 수 없어요</h2><p>브라우저의 저장소 설정을 확인하거나 일반 창으로 다시 열어 주세요. 임시 학습은 새로고침하면 기록이 사라져요.</p><button className="primary" onClick={()=>location.reload()}>다시 시도</button><button className="secondary" onClick={()=>root.render(<Provider temporary initial={initialProfile()}><App/></Provider>)}>임시로 학습하기</button></section>)
+Promise.all([currentUser(),prepareLessons()]).then(async ([user])=>({user,initial:await readLocal(user.id)})).then(({initial,user})=>root.render(<Provider initial={initial} user={user}><App/></Provider>)).catch(()=>{
+ root.render(<section className="center paper stack"><h2>기기 저장소를 열 수 없어요</h2><p>브라우저의 저장소 설정을 확인하거나 일반 창으로 다시 열어 주세요. 임시 학습은 새로고침하면 기록이 사라져요.</p><button className="primary" onClick={()=>location.reload()}>다시 시도</button><button className="secondary" onClick={()=>root.render(<Provider temporary initial={{...emptyHead,profile:initialProfile()}}><App/></Provider>)}>임시로 학습하기</button></section>)
 })
 if(import.meta.env.PROD&&'serviceWorker' in navigator){
  window.addEventListener('load',()=>{void navigator.serviceWorker.register('./sw.js').catch(()=>console.warn('오프라인 학습 준비 실패'))})

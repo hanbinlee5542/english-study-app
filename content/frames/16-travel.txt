@@ -11,7 +11,7 @@ travel-advance|5|2|조동사|Should I book {en} in advance?|{k:은} 미리 예�
 travel-success|5|3|부정사|I finally managed to book {en}.|드디어 {k:을} 예약할 수 있었어요.|manage to는 어려움이 있었지만 결국 해냈다는 뉘앙스를 전해요.
 travel-forgot|6|2|시간 부사절|I forgot to book {en} before we left.|출발 전에 {k:을} 예약하는 걸 깜빡했어요.|forget to do는 할 일을 잊는다는 뜻이에요. before 뒤에서 출발 시점을 밝혀요.
 travel-how|6|3|간접의문문|Do you know how far in advance I should book {en}?|{k:은} 얼마나 일찍 예약해야 하는지 아세요?|how far in advance로 얼마나 미리 해야 하는지 물어요. 간접 질문이므로 I가 should 앞에 와요.
-travel-late|6|2|부정사|Do you think it's too late to book {en}?|지금 {k:을} 예약하기엔 너무 늦은 것 같나요?|too late to로 어떤 일을 하기에는 너무 늦었는지 물어요.
+travel-late|6|2|한계를 나타내는 표현|Do you think it's too late to book {en}?|지금 {k:을} 예약하기엔 너무 늦은 것 같나요?|too late to로 어떤 일을 하기에는 너무 늦었는지 물어요.
 travel-try|6|3|현재완료진행|I've been trying to book {en} since this morning.|오늘 아침부터 {k:을} 예약하려고 계속 시도하고 있어요.|have been trying으로 지금까지 이어진 시도를 말하고 since 뒤에 시작한 때를 붙여요.
 travel-resend|7|3|현재완료|I booked {en} through your website,~but I still haven't received~a confirmation email.|홈페이지에서 {k:을} 예약했는데 아직 확인 메일을 못 받았어요.|예약한 일은 과거형 booked로, 아직도 메일을 받지 못한 상태는 현재완료 haven't received로 나눠 말해요.|홈페이지에서 {k:을} 예약했다~하지만 여전히 받지 못했다~확인 이메일을
 travel-change|7|3|조건문|If I book {en} today,~can I change the date later~without paying an extra fee?|오늘 {k:을} 예약하면 추가 비용을 내지 않고 나중에 날짜를 바꿀 수 있나요?|without 다음에는 paying을 써서 추가 요금 없이 바꿀 수 있는지 묻고 있어요.|내가 오늘 {k:을} 예약하면~나중에 날짜를 바꿀 수 있나요~추가 비용을 내지 않고

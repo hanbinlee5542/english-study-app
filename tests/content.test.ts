@@ -71,6 +71,27 @@ it('C06 links words by sense and prioritizes matching topics in grammar searches
  expect(searchGrammar('I')).toHaveLength(grammar.filter(row=>row[0]==='인칭대명사'||/\bi\b/i.test(row.join(' '))).length)
 })
 
+it('C06, F04 links the construction in the sentence and distinguishes similar patterns',()=>{
+ const lessons=new Map(baseItems.filter(i=>i.id.startsWith('lesson:')).map(i=>[i.id.slice(7),grammarFor(i)]))
+ for(const [id,query,title] of [
+   ['mood-birthday','I wish I had','이미 지난 일에 대한 아쉬움'],
+   ['kind-warning',"I'd appreciate it",'조심스럽게 부탁하기'],
+   ['mood-perform','so ... that','정도와 결과'],
+   ['feel-song','makes me','사역동사 make'],
+   ['emotion-song','목적격 보어','목적어의 상태 설명'],
+   ['meal-hot','too ~ to','한계를 나타내는 표현'],
+   ['campus-study','find it','가목적어 it'],
+   ['costume-sew','used to','예전의 습관과 상태'],
+   ['neighbor-plans','were going to','과거의 계획'],
+ ]){
+  expect(lessons.get(id),id).toBe(title)
+  expect(searchGrammar(query)[0]?.[0],query).toBe(title)
+ }
+ expect(searchGrammar('so that')[0][0]).toBe('목적을 나타내는 so that')
+ expect(searchGrammar('get used to')[0][0]).toBe('익숙해지는 과정')
+ expect(searchGrammar('should have')[0][0]).toBe('과거에 대한 후회')
+})
+
 it('C06 links selected grammar topics to a definition and a bilingual example',()=>{
  expect(grammarIndex.size).toBe(grammar.length)
  expect(grammar.every(row=>row.length===5&&row.every(t=>!!t.trim()))).toBe(true)
@@ -461,6 +482,16 @@ it('F04, C06 understands known objects inside separable phrasal verbs and preser
   if(gloss)expect(match?.entry.senses?.some(s=>s.ko===gloss),en).toBe(true)
  }
  expect(expressionAt(['try','it','on'],0)?.entry.en).toBe('try it on')
+ const sound=inspect('Please turn the music down.')
+ expect(sound.find(l=>l.item.en==='turn down')?.item.ko).toBe('낮추다')
+ expect(sound.some(l=>l.token==='music')).toBe(true)
+ expect(inspect('She turned the offer down.').find(l=>l.item.en==='turn down')?.item.ko).toBe('거절하다')
+ expect(inspect('Turn it down.').find(l=>l.item.en==='turn down')?.ambiguous).toBe(true)
+ expect(inspect('The talks broke down.').find(l=>l.item.en==='break down')?.item.ko).toBe('결렬되다')
+ expect(inspect('The bus broke down.').find(l=>l.item.en==='break down')?.item.ko).toBe('고장 나다')
+ expect(inspect('I wrote it down.').find(l=>l.item.en==='write down')?.token).toBe('wrote it down')
+ expect(inspect('The dog woke me up.').find(l=>l.item.en==='wake up')?.item.ko).toBe('깨우다')
+ expect(inspect('I woke up early.').find(l=>l.item.en==='wake up')?.item.ko).toBe('잠에서 깨다')
  const goal=inspect('I set that goal aside for now.')
  expect(goal.find(l=>l.item.en==='set aside')?.item.ko).toBe('잠시 제쳐 두다')
  expect(goal.some(l=>l.token==='goal')).toBe(true)

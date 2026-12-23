@@ -1,0 +1,300 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "mood-perform",
+      "topic": "감정",
+      "level": 8,
+      "grade": 3,
+      "en": "I was so nervous before I went on stage that I forgot the first line of the song I wrote myself.",
+      "ko": "무대에 오르기 전에 너무 긴장해서 직접 쓴 노래의 첫 소절을 잊어버렸어요.",
+      "grammar": "정도와 결과",
+      "tip": "so nervous로 긴장의 정도를 말하고 that I forgot으로 그 결과를 이어요. myself는 노래를 직접 썼다는 점을 강조해요.",
+      "alt": [
+        "I was so nervous before going on stage that I forgot the first line of the song I wrote myself.",
+        "Before I went on stage, I was so nervous that I forgot the first line of my own song."
+      ],
+      "chunks": [
+        [
+          "I was so nervous",
+          "나는 무척 긴장했다"
+        ],
+        [
+          "before I went on stage",
+          "무대에 오르기 전에"
+        ],
+        [
+          "that I forgot the first line",
+          "그래서 첫 소절을 잊어버렸다"
+        ],
+        [
+          "of the song I wrote myself.",
+          "내가 직접 쓴 노래의"
+        ]
+      ]
+    },
+    {
+      "id": "mood-reply",
+      "topic": "감정",
+      "level": 8,
+      "grade": 3,
+      "en": "I thought you were angry with me because you hadn't replied to my message, but it turned out you were just busy.",
+      "ko": "메시지에 답이 없어서 나한테 화난 줄 알았는데 알고 보니 그냥 바빴던 거구나.",
+      "grammar": "과거완료",
+      "tip": "상대가 화났다고 생각한 시점보다 앞서 답장을 받지 못했어요. 그때까지 답이 없었던 일을 hadn't replied로 말해요.",
+      "alt": [
+        "I thought you were mad at me because you hadn't answered my message, but it turned out you were just busy.",
+        "I thought you were angry with me because you hadn't replied to my message, but it turned out that you were just busy."
+      ],
+      "chunks": [
+        [
+          "I thought you were angry with me",
+          "나는 네가 나에게 화가 났다고 생각했다"
+        ],
+        [
+          "because you hadn't replied to my message,",
+          "네가 내 메시지에 답하지 않았기 때문에"
+        ],
+        [
+          "but it turned out",
+          "하지만 알고 보니"
+        ],
+        [
+          "you were just busy.",
+          "그저 바빴던 것이다"
+        ]
+      ]
+    },
+    {
+      "id": "mood-invite",
+      "topic": "감정",
+      "level": 8,
+      "grade": 3,
+      "en": "I didn't want to go to the party on my own, so I was glad when you offered to come with me.",
+      "ko": "혼자 파티에 가기 싫었는데 네가 같이 가 주겠다고 해서 기뻤어.",
+      "grammar": "시간 부사절",
+      "tip": "on my own은 혼자라는 뜻이에요. 기뻤던 순간은 when 뒤에서 설명하고 offer to로 먼저 제안한 일을 나타내요.",
+      "alt": [
+        "I was glad when you offered to come with me because I didn't want to go to the party alone.",
+        "I didn't want to go to the party alone, so I was happy when you offered to come with me."
+      ],
+      "chunks": [
+        [
+          "I didn't want to go to the party",
+          "나는 파티에 가고 싶지 않았다"
+        ],
+        [
+          "on my own,",
+          "혼자서는"
+        ],
+        [
+          "so I was glad",
+          "그래서 기뻤다"
+        ],
+        [
+          "when you offered to come with me.",
+          "네가 나와 함께 가겠다고 했을 때"
+        ]
+      ]
+    },
+    {
+      "id": "mood-change",
+      "topic": "감정",
+      "level": 8,
+      "grade": 3,
+      "en": "Even though I was disappointed that the trip was canceled, I understood why my parents wanted to stay home that weekend.",
+      "ko": "여행이 취소돼서 실망했지만 부모님이 그 주말에 왜 집에 계시고 싶어 하셨는지 이해했어요.",
+      "grammar": "양보절",
+      "tip": "Even though는 아쉬운 마음과 상대를 이해하는 마음을 한 문장에 담아 줘요. why 다음에는 my parents wanted 순서로 이어요.",
+      "alt": [
+        "Although I was disappointed that the trip was canceled, I understood why my parents wanted to stay home that weekend.",
+        "I was disappointed that the trip was canceled, but I understood why my parents wanted to stay home that weekend."
+      ],
+      "chunks": [
+        [
+          "Even though I was disappointed",
+          "비록 나는 실망했지만"
+        ],
+        [
+          "that the trip was canceled,",
+          "여행이 취소된 것에"
+        ],
+        [
+          "I understood why my parents wanted",
+          "나는 부모님이 왜 원하셨는지 이해했다"
+        ],
+        [
+          "to stay home that weekend.",
+          "그 주말 집에 머물기를"
+        ]
+      ]
+    },
+    {
+      "id": "mood-school",
+      "topic": "감정",
+      "level": 8,
+      "grade": 3,
+      "en": "I used to be afraid of speaking English in class, but now I look forward to talking with the other students.",
+      "ko": "전에는 수업 중에 영어로 말하기가 무서웠는데 이제는 다른 학생들과 이야기하는 시간이 기다려져요.",
+      "grammar": "동명사",
+      "tip": "afraid of와 look forward to에서 of와 to는 둘 다 전치사예요. 그래서 뒤에 speaking과 talking을 붙였어요.",
+      "alt": [
+        "I used to be scared of speaking English in class, but now I look forward to talking to the other students.",
+        "I used to be afraid to speak English in class, but now I look forward to talking with the other students."
+      ],
+      "chunks": [
+        [
+          "I used to be afraid",
+          "예전에 나는 두려워했다"
+        ],
+        [
+          "of speaking English in class,",
+          "수업 시간에 영어로 말하는 것을"
+        ],
+        [
+          "but now I look forward to talking",
+          "하지만 지금은 대화하는 것을 기대한다"
+        ],
+        [
+          "with the other students.",
+          "다른 학생들과"
+        ]
+      ]
+    },
+    {
+      "id": "mood-catch",
+      "topic": "감정",
+      "level": 8,
+      "grade": 3,
+      "en": "I felt much better after I told my friend what was bothering me and she listened without giving me advice.",
+      "ko": "친구에게 고민을 털어놨는데 조언을 덧붙이지 않고 들어 줘서 마음이 한결 편해졌어요.",
+      "grammar": "비교급과 최상급",
+      "tip": "better 앞에 much를 두면 나아진 정도를 강조해요. without 뒤에는 동명사 giving을 써요.",
+      "alt": [
+        "After I told my friend what was bothering me and she listened without giving me advice, I felt much better."
+      ],
+      "chunks": [
+        [
+          "I felt much better",
+          "내 기분이 한결 나아졌다"
+        ],
+        [
+          "after I told my friend",
+          "친구에게 말한 뒤에"
+        ],
+        [
+          "what was bothering me",
+          "무엇이 나를 괴롭히는지"
+        ],
+        [
+          "and she listened without giving me advice.",
+          "그리고 친구가 조언하지 않고 들어 준 뒤에"
+        ]
+      ]
+    },
+    {
+      "id": "mood-race",
+      "topic": "감정",
+      "level": 8,
+      "grade": 3,
+      "en": "What made me proud was seeing my little brother finish the race even after he fell and hurt his knee.",
+      "ko": "동생이 넘어져 무릎을 다치고도 끝까지 달리는 모습을 보니 자랑스러웠어요.",
+      "grammar": "명사절",
+      "tip": "What made me proud 전체가 주어예요. was 뒤에 자랑스러웠던 이유를 seeing으로 시작해 말해요.",
+      "alt": [
+        "I was proud to see my little brother finish the race even after he fell and hurt his knee.",
+        "Seeing my younger brother finish the race even after he fell and hurt his knee made me proud."
+      ],
+      "chunks": [
+        [
+          "What made me proud",
+          "나를 자랑스럽게 한 것은"
+        ],
+        [
+          "was seeing my little brother finish the race",
+          "남동생이 경주를 완주하는 모습을 본 것이었다"
+        ],
+        [
+          "even after he fell",
+          "넘어진 뒤에도"
+        ],
+        [
+          "and hurt his knee.",
+          "그리고 무릎을 다친 뒤에도"
+        ]
+      ]
+    },
+    {
+      "id": "mood-birthday",
+      "topic": "감정",
+      "level": 8,
+      "grade": 3,
+      "en": "I wish I had called you on your birthday instead of sending a short message just before I went to bed.",
+      "ko": "생일에 자기 직전 짧은 메시지만 보내지 말고 전화를 할 걸 그랬어.",
+      "grammar": "이미 지난 일에 대한 아쉬움",
+      "tip": "I wish 다음의 had called는 실제로 하지 않은 전화를 두고 아쉬워하는 표현이에요. 대신 한 일은 instead of 뒤에서 설명해요.",
+      "alt": [
+        "I wish I'd phoned you on your birthday instead of sending a short message just before bed.",
+        "I should have called you on your birthday instead of sending you a short message just before I went to bed."
+      ],
+      "chunks": [
+        [
+          "I wish I had called you",
+          "네게 전화를 했다면 좋았을 텐데"
+        ],
+        [
+          "on your birthday",
+          "네 생일에"
+        ],
+        [
+          "instead of sending a short message",
+          "짧은 메시지를 보내는 대신에"
+        ],
+        [
+          "just before I went to bed.",
+          "내가 잠자리에 들기 바로 전에"
+        ]
+      ]
+    },
+    {
+      "id": "mood-move",
+      "topic": "감정",
+      "level": 8,
+      "grade": 3,
+      "en": "I'm excited about moving to a bigger apartment next month, but I'm going to miss the people who live next door.",
+      "ko": "다음 달에 더 큰 아파트로 이사할 생각에 설레지만 옆집 사람들은 많이 그리울 거예요.",
+      "grammar": "관계절",
+      "tip": "who live next door로 어떤 사람들이 그리울지 알려 줘요. people은 여러 명이므로 live에 s를 붙이지 않아요.",
+      "alt": [
+        "I'm excited about moving to a larger apartment next month, but I'm going to miss my neighbors next door.",
+        "I'm looking forward to moving to a bigger apartment next month, but I'll miss the people who live next door."
+      ],
+      "chunks": [
+        [
+          "I'm excited about moving",
+          "나는 이사할 생각에 설렌다"
+        ],
+        [
+          "to a bigger apartment next month,",
+          "다음 달 더 큰 아파트로"
+        ],
+        [
+          "but I'm going to miss",
+          "하지만 나는 그리워할 것이다"
+        ],
+        [
+          "the people who live next door.",
+          "바로 옆집에 사는 사람들을"
+        ]
+      ]
+    }
+  ]
+}

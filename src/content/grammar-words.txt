@@ -61,3 +61,8 @@ be동사|동사|be
 부정의 뜻을 가진 부사|부사|seldom hardly rarely
 정도를 나타내는 부사|부사|very quite rather:다소
 문장 전체를 꾸미는 부사|부사|luckily unfortunately sadly:안타깝게도 clearly:분명히
+구동사|표현|write_down break_down turn_down come_over come_up put_off get_up wake_up eat_out come_across
+동사구|표현|take_notes ask_for look_for
+동명사|표현|look_forward_to
+위치를 나타내는 전치사|표현|in_front_of
+전치사|표현|in_case_of in_person

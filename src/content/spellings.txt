@@ -28,3 +28,4 @@ hardworking|hard-working
 whale-watching|whale watching
 nonstop|non-stop
 jewelry|jewellery
+adviser|advisor

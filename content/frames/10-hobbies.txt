@@ -18,7 +18,7 @@ play-can|6|2|시간 부사절|I try to {en} whenever I have time.|시간이 날 
 play-start|6|3|동명사|What got you interested in {ing}?|어쩌다가 {는} 데 관심을 갖게 됐어요?|be interested in 다음에는 명사나 동명사가 와요. get은 관심이 생기는 변화를 나타내요.
 play-years|6|3|현재완료|It's been a while since we last {past}.|우리가 마지막으로 {은} 지 꽤 됐네요.|It's been a while since 다음에 마지막으로 했던 일을 과거형으로 말해요.
 play-rare|6|2|이유 부사절|I rarely {en} because I'm so busy these days.|요즘 너무 바빠서 {는} 일이 거의 없어요.|rarely 자체가 거의 하지 않는다는 뜻이라 not을 추가하지 않아요.
-play-old|6|2|조동사|We used to {en} when we were kids.|우리는 어릴 때 {v}곤 했어요.|used to와 동사원형은 지금과는 다른 과거 습관을 설명해요.
+play-old|6|2|예전의 습관과 상태|We used to {en} when we were kids.|우리는 어릴 때 {v}곤 했어요.|used to와 동사원형은 지금과는 다른 과거 습관을 설명해요.
 play-together|7|3|시간 부사절|The next time we {en},~let's invite the neighbors~who just moved in across the street.|다음에 {을} 때는 길 건너편에 막 이사 온 이웃들도 초대하자.|the next time 뒤에는 다음에 함께 할 일을 현재형으로 써요. who는 이웃에 대해 더 설명해요.|다음에 우리가 {을} 때~이웃들을 초대하자~길 건너로 막 이사 온
 play-regular|7|3|현재완료|Ever since I started {ing} regularly,~I've found it much easier~to unwind after a long day.|규칙적으로 {v}기 시작한 뒤로 긴 하루를 보낸 뒤 긴장을 푸는 게 훨씬 쉬워졌어요.|ever since는 시작 시점을 강조해요. unwind는 긴장을 풀고 편히 쉰다는 뜻이에요.|규칙적으로 {v}기 시작한 뒤로~나는 훨씬 쉬워졌다고 느꼈다~긴 하루 끝에 긴장을 푸는 것이
 play-reminder|7|3|관계절|One of the things I miss most~about living near my cousins~is being able to {en} with them whenever I want.|사촌들 근처에 살던 시절이 그리운 큰 이유 중 하나는 언제든 사촌들과 함께 {을} 수 있었다는 거예요.|주어의 중심은 one이라서 뒤에 is를 써요. being able to는 할 수 있는 상황을 나타내요.|내가 가장 그리워하는 것 중 하나는~사촌들 근처에 살던 것에 관해~원할 때마다 그들과 {을} 수 있다는 것이다

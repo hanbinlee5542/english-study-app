@@ -1,0 +1,296 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "campus-notes",
+      "topic": "학교",
+      "level": 8,
+      "grade": 3,
+      "en": "I couldn't take notes during the lecture because I left my notebook at home, so I asked a friend to share hers.",
+      "ko": "집에 공책을 두고 와서 강의 중에 필기를 못 해 친구에게 필기한 걸 보여 달라고 부탁했어요.",
+      "grammar": "소유 표현",
+      "tip": "마지막 hers는 친구가 적은 필기인 her notes를 대신해요. 무엇을 공유해 달라고 했는지는 앞에서 확인할 수 있어요.",
+      "alt": [
+        "I left my notebook at home and couldn't take notes during the lecture, so I asked a friend to share her notes."
+      ],
+      "chunks": [
+        [
+          "I couldn't take notes during the lecture",
+          "강의 중에 나는 필기를 할 수 없었다"
+        ],
+        [
+          "because I left my notebook at home,",
+          "집에 공책을 두고 왔기 때문에"
+        ],
+        [
+          "so I asked a friend",
+          "그래서 친구에게 부탁했다"
+        ],
+        [
+          "to share hers.",
+          "자신의 필기를 공유해 달라고"
+        ]
+      ]
+    },
+    {
+      "id": "campus-partner",
+      "topic": "학교",
+      "level": 8,
+      "grade": 3,
+      "en": "The girl who sits next to me in science class is helping me prepare for the test we have on Friday.",
+      "ko": "과학 시간에 제 옆에 앉는 친구가 금요일 시험 준비를 도와주고 있어요.",
+      "grammar": "관계절",
+      "tip": "who sits next to me가 앞의 girl을 설명해요. 주어를 설명하는 부분이 길어도 중심 동사는 is helping이에요.",
+      "alt": [
+        "The girl who sits beside me in science class is helping me get ready for our test on Friday."
+      ],
+      "chunks": [
+        [
+          "The girl who sits next to me",
+          "내 옆에 앉는 여자아이가"
+        ],
+        [
+          "in science class",
+          "과학 시간에"
+        ],
+        [
+          "is helping me prepare",
+          "내 준비를 도와주고 있다"
+        ],
+        [
+          "for the test we have on Friday.",
+          "우리가 금요일에 보는 시험을 위해"
+        ]
+      ]
+    },
+    {
+      "id": "campus-hall",
+      "topic": "학교",
+      "level": 8,
+      "grade": 3,
+      "en": "We're going to meet in front of the library after lunch to decide which pictures to use in our history presentation.",
+      "ko": "역사 발표에 어떤 사진을 쓸지 정하려고 점심 먹고 도서관 앞에서 만나기로 했어요.",
+      "grammar": "부정사",
+      "tip": "모이는 목적은 to decide로 시작해요. which pictures to use는 사용할 사진을 고르는 일을 나타내요.",
+      "alt": [
+        "We're going to meet outside the library after lunch to decide which photos to use in our history presentation."
+      ],
+      "chunks": [
+        [
+          "We're going to meet",
+          "우리는 만날 예정이다"
+        ],
+        [
+          "in front of the library after lunch",
+          "점심 후 도서관 앞에서"
+        ],
+        [
+          "to decide which pictures to use",
+          "어떤 사진을 쓸지 정하기 위해"
+        ],
+        [
+          "in our history presentation.",
+          "우리 역사 발표에"
+        ]
+      ]
+    },
+    {
+      "id": "campus-question",
+      "topic": "학교",
+      "level": 8,
+      "grade": 3,
+      "en": "Could you explain that last part again a little more slowly so I can write it down in my own words?",
+      "ko": "제 말로 정리해서 적을 수 있게 마지막 부분을 조금만 더 천천히 다시 설명해 주시겠어요?",
+      "grammar": "비교급과 최상급",
+      "tip": "more slowly는 지금보다 더 천천히라는 뜻이에요. a little을 비교급 앞에 놓아 속도를 조금만 바꿔 달라고 부탁해요.",
+      "alt": [
+        "Could you explain the last part again a bit more slowly so I can write it down in my own words?",
+        "Could you explain that last part a little more slowly again so I can write it down in my own words?"
+      ],
+      "chunks": [
+        [
+          "Could you explain that last part again",
+          "마지막 부분을 다시 설명해 주시겠어요"
+        ],
+        [
+          "a little more slowly",
+          "조금 더 천천히"
+        ],
+        [
+          "so I can write it down",
+          "제가 적어 둘 수 있도록"
+        ],
+        [
+          "in my own words?",
+          "제 말로"
+        ]
+      ]
+    },
+    {
+      "id": "campus-notice",
+      "topic": "학교",
+      "level": 8,
+      "grade": 3,
+      "en": "Our teacher said that we didn't have to finish the whole book by Monday, but we had to read the first three chapters.",
+      "ko": "선생님은 월요일까지 책을 전부 읽을 필요는 없지만 처음 세 장은 읽어 와야 한다고 하셨어요.",
+      "grammar": "간접화법",
+      "tip": "선생님이 하신 말씀을 전하면서 과거형을 썼어요. didn't have to는 의무가 없었다는 뜻이고 had to는 해야 했다는 뜻이에요.",
+      "alt": [
+        "Our teacher said we didn't need to finish the entire book by Monday, but we had to read the first three chapters.",
+        "Our teacher said we only had to read the first three chapters by Monday, not the whole book."
+      ],
+      "chunks": [
+        [
+          "Our teacher said",
+          "선생님이 말씀하셨다"
+        ],
+        [
+          "that we didn't have to finish the whole book",
+          "우리가 책을 다 읽을 필요는 없다고"
+        ],
+        [
+          "by Monday,",
+          "월요일까지"
+        ],
+        [
+          "but we had to read the first three chapters.",
+          "하지만 처음 세 장은 읽어야 한다고"
+        ]
+      ]
+    },
+    {
+      "id": "campus-return",
+      "topic": "학교",
+      "level": 8,
+      "grade": 3,
+      "en": "If you finish your work early, please check your answers and leave your paper on my desk before you go.",
+      "ko": "일찍 다 풀면 답을 확인하고 나가기 전에 시험지를 제 책상 위에 두세요.",
+      "grammar": "조건문",
+      "tip": "먼저 if로 누구에게 해당하는 안내인지 알려 줘요. 이어서 check와 leave를 and로 연결해 두 가지 행동을 요청해요.",
+      "alt": [
+        "If you finish early, please check your answers and leave your paper on my desk before you go.",
+        "If you finish your work early, please check your answers and put your paper on my desk before you leave."
+      ],
+      "chunks": [
+        [
+          "If you finish your work early,",
+          "문제를 일찍 다 풀었다면"
+        ],
+        [
+          "please check your answers",
+          "답을 확인해 주세요"
+        ],
+        [
+          "and leave your paper on my desk",
+          "그리고 시험지를 제 책상 위에 놓아 주세요"
+        ],
+        [
+          "before you go.",
+          "나가기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "campus-revise",
+      "topic": "학교",
+      "level": 8,
+      "grade": 3,
+      "en": "I've already written the first part of my report, but I still need to check the dates in the last section.",
+      "ko": "보고서의 첫 부분은 이미 썼지만 마지막 부분에 있는 날짜는 아직 확인해야 해요.",
+      "grammar": "현재완료",
+      "tip": "I've already written은 지금까지 끝낸 일을 알려 줘요. 아직 남은 일은 I still need to 뒤에 덧붙여요.",
+      "alt": [
+        "I've already finished writing the first part of my report, but I still have to check the dates in the last section."
+      ],
+      "chunks": [
+        [
+          "I've already written the first part",
+          "나는 첫 부분을 이미 썼다"
+        ],
+        [
+          "of my report,",
+          "내 보고서의"
+        ],
+        [
+          "but I still need to check",
+          "하지만 여전히 확인할 필요가 있다"
+        ],
+        [
+          "the dates in the last section.",
+          "마지막 부분에 있는 날짜들을"
+        ]
+      ]
+    },
+    {
+      "id": "campus-study",
+      "topic": "학교",
+      "level": 8,
+      "grade": 3,
+      "en": "I find it easier to remember new words when I use them in a short story instead of just reading a list.",
+      "ko": "새 단어는 목록만 읽을 때보다 짧은 이야기에 넣어 볼 때 더 쉽게 기억돼요.",
+      "grammar": "가목적어 it",
+      "tip": "instead of 뒤에는 reading처럼 동명사를 써요. find it easier to remember는 기억하기가 더 쉽다고 느낀다는 말이에요.",
+      "alt": [
+        "It's easier for me to remember new words when I use them in a short story instead of just reading a list."
+      ],
+      "chunks": [
+        [
+          "I find it easier",
+          "나는 더 쉽다고 느낀다"
+        ],
+        [
+          "to remember new words",
+          "새 단어를 기억하는 것이"
+        ],
+        [
+          "when I use them in a short story",
+          "그 단어들을 짧은 이야기에 쓸 때"
+        ],
+        [
+          "instead of just reading a list.",
+          "목록을 읽기만 하는 대신에"
+        ]
+      ]
+    },
+    {
+      "id": "campus-miss",
+      "topic": "학교",
+      "level": 8,
+      "grade": 3,
+      "en": "I missed the first ten minutes of class this morning because the bus broke down on the way to school.",
+      "ko": "오늘 아침 등굣길에 버스가 고장 나서 수업 앞부분 10분을 놓쳤어요.",
+      "grammar": "구동사",
+      "tip": "break down은 기계나 차량이 고장 난다는 뜻이에요. 지난 일이어서 break를 과거형 broke로 바꿔요.",
+      "alt": [
+        "Because the bus broke down on the way to school this morning, I missed the first ten minutes of class.",
+        "I missed the first ten minutes of class this morning because the bus broke down on my way to school."
+      ],
+      "chunks": [
+        [
+          "I missed the first ten minutes of class",
+          "수업 첫 10분을 놓쳤다"
+        ],
+        [
+          "this morning",
+          "오늘 아침에"
+        ],
+        [
+          "because the bus broke down",
+          "버스가 고장 났기 때문에"
+        ],
+        [
+          "on the way to school.",
+          "학교에 가는 길에"
+        ]
+      ]
+    }
+  ]
+}

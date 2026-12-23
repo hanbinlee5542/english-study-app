@@ -230,3 +230,8 @@ outsource outsourcing
 reduce reduced
 spend spending
 understate understated
+head heading
+speak spoken
+test testing
+understand understanding
+word wording

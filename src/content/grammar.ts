@@ -71,6 +71,17 @@ export const grammar:GrammarEntry[]=[
  ['부정의 뜻을 가진 부사','주어 + hardly / rarely / seldom + 일반동사','hardly는 정도가 아주 낮을 때, rarely와 seldom은 횟수가 드물 때 써요. 이미 부정의 뜻이 있어서 같은 의미로 not을 덧붙이지 않아요.','I hardly ever watch TV.','저는 TV를 거의 보지 않아요.'],
  ['정도를 나타내는 부사','very / quite / rather + 형용사 또는 부사','성질이나 동작이 어느 정도인지 덧붙여요. rather는 예상과 다르거나 조금 의외라는 느낌을 줄 수 있어요.','The soup was rather salty.','수프가 좀 짰어요.'],
  ['문장 전체를 꾸미는 부사','Luckily / Unfortunately / Sadly, + 문장','문장 앞에서 뒤에 나오는 일에 대한 말하는 사람의 태도나 판단을 덧붙여요. 문두의 부사 뒤에는 흔히 쉼표를 써요.','Luckily, we caught the last bus.','다행히 우리는 막차를 탔어요.'],
+ ['이미 지난 일에 대한 아쉬움','I wish + 주어 + had + 과거분사','이미 일어난 일이 실제와 달랐다면 좋았을 거라고 말해요. I wish I had called는 전화를 하지 않아서 아쉽다는 뜻이에요.','I wish I had stayed a little longer.','조금 더 머물렀더라면 좋았을 텐데요.'],
+ ['정도와 결과','so + 형용사 또는 부사 + that + 주어 + 동사','so 뒤에서 정도를 말하고 that 뒤에서 그로 인한 결과를 설명해요. so와 that 사이에 얼마나 춥거나 빠른지 같은 정보가 들어가요.','It was so cold that the lake froze.','날씨가 너무 추워서 호수가 얼었어요.'],
+ ['목적을 나타내는 so that','so that + 주어 + can / could + 동사원형','앞 행동을 한 목적을 뒤에서 설명해요. so와 that을 붙여 쓰고 뒤에 어떤 일을 할 수 있게 하려는지 말해요. 대화에서는 that을 빼기도 해요.','I wrote it down so that I could remember it.','기억해 두려고 적어 놓았어요.'],
+ ['사역동사 make','make + 목적어 + 동사원형','누군가 무엇을 하게 만들 때 써요. 행동을 하는 사람을 make 뒤에 놓고 그다음 동사 앞에는 to를 붙이지 않아요.','Her stories always make me laugh.','그 애가 들려주는 이야기는 언제나 나를 웃게 해요.'],
+ ['한계를 나타내는 표현','too + 형용사 또는 부사 + (for + 사람) + to + 동사원형','정도가 지나쳐서 어떤 일을 하기 어렵다고 말해요. 누가 그 일을 하기 어려운지 밝힐 때는 to 앞에 for me처럼 덧붙여요.','The box is too heavy for me to lift.','상자가 너무 무거워서 제가 들 수 없어요.'],
+ ['과거의 계획','was / were going to + 동사원형','과거에 어떤 일을 할 계획이었다고 말해요. 뒤에 but으로 말을 이으면 계획이 어떻게 달라졌는지 설명할 수 있어요.','I was going to walk home, but it started to rain.','걸어서 집에 가려고 했는데 비가 내리기 시작했어요.'],
+ ['목적어의 상태 설명','find / make / keep + 목적어 + 형용사','형용사가 목적어의 상태를 설명해요. find는 그 상태라고 여기거나 느낄 때, make는 그렇게 만들 때, keep은 그 상태를 유지할 때 써요.','I found the final question difficult.','마지막 문제가 어렵게 느껴졌어요.'],
+ ['가목적어 it','find + it + 형용사 + to + 동사원형','어떤 일을 하기 쉽거나 어렵다고 느낄 때 먼저 it을 목적어 자리에 놓아요. 그 일이 무엇인지는 형용사 뒤의 to부정사로 설명해요.','I find it hard to say no.','저는 거절하기가 어려워요.'],
+ ['조심스럽게 부탁하기',"I’d appreciate it if you + 과거형 / could + 동사원형",'앞으로 해 주었으면 하는 일을 부드럽게 부탁할 때 써요. if 뒤에서 과거형을 쓰면 부탁을 조심스럽게 전할 수 있어요.',"I’d appreciate it if you kept this between us.",'이 얘기는 우리 둘만 알고 있으면 좋겠어요.'],
+ ['예전의 습관과 상태','used to + 동사원형','예전에 자주 했던 일이나 지금과 달랐던 상태를 말해요. used to live는 예전에 살았지만 지금은 살지 않는다는 뜻이에요.','We used to live near the station.','우리는 예전에 역 근처에 살았어요.'],
+ ['익숙해지는 과정','get used to + 명사 또는 동사-ing','점차 익숙해지는 일을 나타내요. 여기서 to는 전치사라서 뒤에 행동을 넣을 때 동명사를 써요. 이미 익숙하면 be used to라고 해요.',"I’m getting used to working at night.",'밤에 일하는 데 익숙해지고 있어요.'],
  ['생략','(공통되거나 분명한 말) + 핵심 표현','상황상 뜻이 분명한 말은 가벼운 대화에서 생략하기도 해요. 완전한 문장과 함께 익혀 보세요.','Ready to go?','갈 준비 됐어?']
 ]
 
@@ -94,15 +105,38 @@ export function grammarFor(item:Item){
  return wordTopics.find(link=>link.en===en&&link.pos===pos&&(!link.ko||link.ko===item.ko))?.topic
 }
 
+// Match classroom notation ("too … to") separately from continuous phrases ("so that").
+function searchKey(value:string){
+ return value.toLowerCase().replace(/[‘’]/g,"'").replace(/(?:\.{2,}|[~～…])+/g,'…').replace(/\s+/g,'')
+}
+const patterns=new Map<string,string>([
+ ['이미 지난 일에 대한 아쉬움','I wish|I wish I had|wish had|wish 과거완료'],
+ ['과거에 대한 후회','should have|should have pp|should have p.p.'],
+ ['사역동사 make','make|make me|makes me|made me|make 목적어 동사원형'],
+ ['목적어의 상태 설명','목적격 보어|목적어 형용사|find 목적어 형용사'],
+ ['가목적어 it','find it|found it|가목적어'],
+ ['정도와 결과','so … that|so 형용사 that|so 부사 that'],
+ ['목적을 나타내는 so that','so that'],
+ ['한계를 나타내는 표현','too … to|too to|too 형용사 to|too … for … to'],
+ ['예전의 습관과 상태','used to'],
+ ['익숙해지는 과정','get used to|be used to|getting used to'],
+ ['과거의 계획','was going to|were going to'],
+ ['조심스럽게 부탁하기',"I'd appreciate it|I would appreciate it|appreciate it if"],
+ ['도치','not until|부정어 도치'],
+ ['부정사','to 부정사'],
+].flatMap(([name,aliases])=>aliases.split('|').map(alias=>[searchKey(alias),name] as const)))
+const searchable=grammar.map(row=>({row,key:searchKey(row.join(' '))}))
 export function searchGrammar(query:string){
- const term=query.toLowerCase().replace(/\s+/g,'')
+ const term=searchKey(query)
  if(!term)return grammar
- const topics=new Set(wordTopics.filter(link=>link.en.replaceAll(' ','')===term).map(link=>link.topic))
+ const pattern=patterns.get(term)
+ const topics=new Set(wordTopics.filter(link=>searchKey(link.en)===term).map(link=>link.topic))
  const singleWord=/^[a-z]+$/.test(term)&&topics.size?new RegExp('\\b'+term+'\\b','i'):undefined
  const matches:GrammarEntry[]=[],others:GrammarEntry[]=[]
- for(const row of grammar){
-   if(topics.has(row[0])||row[0].toLowerCase().replace(/\s+/g,'')===term)matches.push(row)
-   else if(singleWord?singleWord.test(row.join(' ')):row.join(' ').toLowerCase().replace(/\s+/g,'').includes(term))others.push(row)
+ for(const {row,key} of searchable){
+   if(row[0]===pattern||searchKey(row[0])===term)matches.unshift(row)
+   else if(topics.has(row[0]))matches.push(row)
+   else if(singleWord?singleWord.test(row.join(' ')):key.includes(term))others.push(row)
  }
  return [...matches,...others]
 }

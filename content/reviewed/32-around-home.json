@@ -1,0 +1,298 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.3",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "neighbor-note",
+      "topic": "일상",
+      "level": 8,
+      "grade": 3,
+      "en": "I was about to leave for work when I noticed a note that my neighbor had left under the front door.",
+      "ko": "막 출근하려는데 이웃이 현관문 밑으로 넣어 둔 쪽지가 눈에 띄었어요.",
+      "grammar": "과거완료",
+      "tip": "쪽지를 발견한 과거 시점보다 먼저 이웃이 쪽지를 놓았어요. 먼저 일어난 행동을 had left로 나타내요.",
+      "alt": [
+        "Just as I was leaving for work, I noticed a note that my neighbor had left under the front door.",
+        "I was about to leave for work when I saw a note my neighbor had left under the front door."
+      ],
+      "chunks": [
+        [
+          "I was about to leave for work",
+          "나는 막 출근하려던 참이었다"
+        ],
+        [
+          "when I noticed a note",
+          "쪽지를 발견했을 때"
+        ],
+        [
+          "that my neighbor had left",
+          "이웃이 미리 놓아둔"
+        ],
+        [
+          "under the front door.",
+          "현관문 아래에"
+        ]
+      ]
+    },
+    {
+      "id": "neighbor-parcel",
+      "topic": "일상",
+      "level": 8,
+      "grade": 3,
+      "en": "If a package arrives while I'm out, could you leave it with the woman who lives in the apartment across the hall?",
+      "ko": "제가 나간 사이에 택배가 오면 복도 건너편 집에 사시는 분께 맡겨 주시겠어요?",
+      "grammar": "관계절",
+      "tip": "who 뒤에 사는 곳을 덧붙여 어느 분인지 설명해요. leave it with 뒤에는 물건을 맡아 줄 사람이 와요.",
+      "alt": [
+        "Could you leave the package with the woman who lives across the hall if it arrives while I'm out?",
+        "If a package comes while I'm out, could you leave it with the woman in the apartment across the hall?"
+      ],
+      "chunks": [
+        [
+          "If a package arrives while I'm out,",
+          "내가 외출한 동안 소포가 도착하면"
+        ],
+        [
+          "could you leave it with the woman",
+          "그것을 그 여성분에게 맡겨 주시겠어요"
+        ],
+        [
+          "who lives in the apartment",
+          "아파트에 사시는"
+        ],
+        [
+          "across the hall?",
+          "복도 건너편의"
+        ]
+      ]
+    },
+    {
+      "id": "neighbor-plans",
+      "topic": "일상",
+      "level": 8,
+      "grade": 3,
+      "en": "We were going to eat out tonight, but my parents decided to come over, so we're making dinner at home instead.",
+      "ko": "오늘 저녁은 외식할 생각이었는데 부모님이 오시기로 해서 대신 집에서 저녁을 준비하고 있어요.",
+      "grammar": "과거의 계획",
+      "tip": "were going to는 전에 세운 계획을 말해요. 바뀌어서 지금 하고 있는 일은 we're making으로 나타내요.",
+      "alt": [
+        "We had planned to eat out tonight, but my parents decided to come over, so we're cooking dinner at home instead.",
+        "We were planning to eat out tonight, but my parents decided to visit, so we're making dinner at home instead."
+      ],
+      "chunks": [
+        [
+          "We were going to eat out tonight,",
+          "우리는 오늘 저녁 외식하려고 했다"
+        ],
+        [
+          "but my parents decided to come over,",
+          "하지만 부모님이 집에 오시기로 했다"
+        ],
+        [
+          "so we're making dinner",
+          "그래서 우리는 저녁을 만들고 있다"
+        ],
+        [
+          "at home instead.",
+          "대신 집에서"
+        ]
+      ]
+    },
+    {
+      "id": "neighbor-key",
+      "topic": "일상",
+      "level": 8,
+      "grade": 3,
+      "en": "I've been keeping an extra key in my bag since the day I locked myself out and had to call my brother.",
+      "ko": "문이 잠겨 집에 못 들어가 형에게 전화해야 했던 날부터 가방에 여분의 열쇠를 넣어 다니고 있어요.",
+      "grammar": "현재완료진행",
+      "tip": "I've been keeping은 과거부터 지금까지 이어 온 습관을 말해요. since 뒤에는 그 습관이 시작된 날을 붙여요.",
+      "alt": [
+        "I've been carrying a spare key in my bag since the day I locked myself out and had to call my brother."
+      ],
+      "chunks": [
+        [
+          "I've been keeping an extra key",
+          "나는 여분의 열쇠를 계속 넣어 두고 있다"
+        ],
+        [
+          "in my bag",
+          "내 가방에"
+        ],
+        [
+          "since the day I locked myself out",
+          "문을 잠가 내가 못 들어갔던 날부터"
+        ],
+        [
+          "and had to call my brother.",
+          "그리고 형에게 전화해야 했던 날부터"
+        ]
+      ]
+    },
+    {
+      "id": "neighbor-quiet",
+      "topic": "일상",
+      "level": 8,
+      "grade": 3,
+      "en": "Would you mind turning down the music a little while I talk to my grandmother on the phone?",
+      "ko": "제가 할머니와 통화하는 동안 음악 소리를 조금만 줄여 주시겠어요?",
+      "grammar": "정중한 부탁",
+      "tip": "Would you mind 다음에는 turning을 써요. turn down은 여기서 소리를 작게 만든다는 뜻이에요.",
+      "alt": [
+        "Could you turn the music down a little while I'm talking to my grandmother on the phone?",
+        "Would you mind turning the music down a bit while I'm on the phone with my grandmother?"
+      ],
+      "chunks": [
+        [
+          "Would you mind turning down the music",
+          "음악 소리를 줄여 주시겠어요"
+        ],
+        [
+          "a little",
+          "조금만"
+        ],
+        [
+          "while I talk to my grandmother",
+          "제가 할머니와 이야기하는 동안"
+        ],
+        [
+          "on the phone?",
+          "전화로"
+        ]
+      ]
+    },
+    {
+      "id": "neighbor-chairs",
+      "topic": "일상",
+      "level": 8,
+      "grade": 3,
+      "en": "We had more guests than we expected, so I brought two chairs from the kitchen and put them next to the sofa.",
+      "ko": "예상보다 손님이 많이 와서 부엌에서 의자 두 개를 가져와 소파 옆에 뒀어요.",
+      "grammar": "비교급과 최상급",
+      "tip": "more guests 다음에 than we expected를 붙여 예상했던 손님 수와 비교해요. them은 가져온 의자 두 개를 말해요.",
+      "alt": [
+        "More guests came than we expected, so I brought two chairs from the kitchen and put them beside the sofa."
+      ],
+      "chunks": [
+        [
+          "We had more guests than we expected,",
+          "우리가 예상한 것보다 손님이 많았다"
+        ],
+        [
+          "so I brought two chairs",
+          "그래서 나는 의자 두 개를 가져왔다"
+        ],
+        [
+          "from the kitchen",
+          "부엌에서"
+        ],
+        [
+          "and put them next to the sofa.",
+          "그리고 그것들을 소파 옆에 놓았다"
+        ]
+      ]
+    },
+    {
+      "id": "neighbor-street",
+      "topic": "일상",
+      "level": 8,
+      "grade": 3,
+      "en": "I used to drive to the supermarket, but now I walk there because a new one opened just around the corner.",
+      "ko": "전에는 차로 마트에 갔는데 모퉁이만 돌면 되는 곳에 새 마트가 생겨서 이제 걸어 다녀요.",
+      "grammar": "과거의 습관",
+      "tip": "used to drive는 지금은 바뀐 예전 습관이에요. a new one에서 one은 앞의 supermarket을 대신해요.",
+      "alt": [
+        "I used to go to the supermarket by car, but now I walk there because a new one opened just around the corner."
+      ],
+      "chunks": [
+        [
+          "I used to drive to the supermarket,",
+          "나는 예전에 차로 마트에 가곤 했다"
+        ],
+        [
+          "but now I walk there",
+          "하지만 이제 그곳에 걸어간다"
+        ],
+        [
+          "because a new one opened",
+          "새 마트가 열렸기 때문에"
+        ],
+        [
+          "just around the corner.",
+          "바로 모퉁이를 돌면 되는 곳에"
+        ]
+      ]
+    },
+    {
+      "id": "neighbor-lost",
+      "topic": "일상",
+      "level": 8,
+      "grade": 3,
+      "en": "Do you remember where we put the extra blankets when we cleaned out the closet at the end of last winter?",
+      "ko": "지난겨울이 끝날 무렵 옷장을 정리하면서 여분의 담요를 어디에 뒀는지 기억나?",
+      "grammar": "간접의문문",
+      "tip": "어디에 뒀는지가 remember의 내용이에요. where 뒤에는 we put처럼 주어와 동사를 차례로 놓아요.",
+      "alt": [
+        "Do you remember where we put the spare blankets when we cleaned out the closet at the end of last winter?",
+        "Can you remember where we put the extra blankets when we cleaned out the closet at the end of last winter?"
+      ],
+      "chunks": [
+        [
+          "Do you remember",
+          "기억하니"
+        ],
+        [
+          "where we put the extra blankets",
+          "우리가 여분의 담요를 어디에 뒀는지"
+        ],
+        [
+          "when we cleaned out the closet",
+          "옷장을 정리할 때"
+        ],
+        [
+          "at the end of last winter?",
+          "지난겨울이 끝날 무렵에"
+        ]
+      ]
+    },
+    {
+      "id": "neighbor-parking",
+      "topic": "일상",
+      "level": 8,
+      "grade": 3,
+      "en": "There's a sign by the entrance that says we can't park here between eight and ten on Monday mornings.",
+      "ko": "입구 옆에 월요일 아침 8시부터 10시까지는 이곳에 주차할 수 없다는 표지판이 있어요.",
+      "grammar": "관계절",
+      "tip": "that says 뒤에는 sign에 적힌 내용을 말해요. between과 and 사이에 시작 시각을 놓고 and 뒤에 끝나는 시각을 붙여요.",
+      "alt": [
+        "A sign by the entrance says we can't park here between eight and ten on Monday mornings.",
+        "There's a sign near the entrance that says we can't park here from eight to ten on Monday mornings."
+      ],
+      "chunks": [
+        [
+          "There's a sign by the entrance",
+          "입구 옆에 표지판이 있다"
+        ],
+        [
+          "that says we can't park here",
+          "우리는 여기에 주차할 수 없다고 적힌"
+        ],
+        [
+          "between eight and ten",
+          "8시와 10시 사이에"
+        ],
+        [
+          "on Monday mornings.",
+          "월요일 아침마다"
+        ]
+      ]
+    }
+  ]
+}

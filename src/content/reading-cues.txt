@@ -777,3 +777,24 @@ show|보여주다|@ me/us/them/him/her;@ it to
 call|통화|my/your/his/her @;a phone @;give me a @
 call|전화하다|@ me/her/him tonight/after/later;@ her three times;@ in advance
 check|확인하다|@ it before
+# 구동사와 일상 회화
+turn down|낮추다|@ the/your/my music/radio/tv/television/heat/sound/volume/lights/temperature
+turn down|거절하다|@ the/his/her/our/my/an/your offer/proposal/request/job/invitation;@ a job offer
+break down|고장 나다|bus/car/machine/engine/train/van/computer/printer/truck @;@ on the way
+break down|나누어 설명하다|@ the/this/a problem/task/sentence/process/costs;@ * * into steps/parts
+break down|결렬되다|talks/negotiations/discussions @
+come up|생기다|something @;something urgent/unexpected @;@ at work
+come up|언급되다|name/topic/subject/question @ during/in;@ during the meeting
+come across|인상을 주다|@ as;how did i @
+come across|우연히 발견하다|@ an old;@ a photograph/photo/book;@ some old
+wake up|잠에서 깨다|@ before/after/at/early/late;usually @ $;@ every morning
+wake up|깨우다|@ the/my/your baby/children/kids/dog;@ my/your brother/sister/mom/dad
+check out|체크아웃하다|after we @;before we @;after @ $;@ of the hotel
+free|무료인|the @ version;@ trial
+too|역시|me @ $;i do @ $;you @ $
+until|할 때까지|@ the committee released
+would|할 거라고|meeting @ be moved
+would|했을 것이다|@ have arranged
+one|것|red/blue/small/big/new/old/larger/smaller @
+little|작은|@ restaurant/house
+play|놀이를 하다|@ it before we started

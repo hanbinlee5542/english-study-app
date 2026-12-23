@@ -29,10 +29,10 @@
     ]
   },
   "selected": {
-    "phrases": 95,
+    "phrases": 115,
     "sentences": 130,
     "byLevel": [
-      95,
+      115,
       39,
       40,
       14,
@@ -42,9 +42,9 @@
     ],
     "byGrade": [
       20,
-      72,
-      76,
-      28,
+      74,
+      92,
+      30,
       14,
       8,
       7
@@ -52,7 +52,7 @@
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 319,
+    "sentences": 346,
     "byLevel": [
       0,
       72,
@@ -60,13 +60,13 @@
       53,
       44,
       55,
-      30
+      57
     ],
     "byGrade": [
       61,
       70,
       45,
-      16,
+      43,
       35,
       51,
       41
@@ -793,6 +793,72 @@
           "lesson:feel-song",
           "lesson:feel-show"
         ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:neighbor-note",
+          "lesson:neighbor-parcel",
+          "lesson:neighbor-plans",
+          "lesson:neighbor-key",
+          "lesson:neighbor-quiet",
+          "lesson:neighbor-chairs",
+          "lesson:neighbor-street",
+          "lesson:neighbor-lost",
+          "lesson:neighbor-parking"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:campus-notes",
+          "lesson:campus-partner",
+          "lesson:campus-hall",
+          "lesson:campus-question",
+          "lesson:campus-notice",
+          "lesson:campus-return",
+          "lesson:campus-revise",
+          "lesson:campus-study",
+          "lesson:campus-miss"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:mood-perform",
+          "lesson:mood-reply",
+          "lesson:mood-invite",
+          "lesson:mood-change",
+          "lesson:mood-school",
+          "lesson:mood-catch",
+          "lesson:mood-race",
+          "lesson:mood-birthday",
+          "lesson:mood-move"
+        ]
       }
     ]
   },
@@ -819,22 +885,22 @@
     ]
   },
   "unique": {
-    "phrases": 1259,
-    "sentences": 30990,
+    "phrases": 1279,
+    "sentences": 31017,
     "byLevel": [
-      1259,
+      1279,
       3018,
       5019,
       6157,
       6721,
       5531,
-      4544
+      4571
     ],
     "byGrade": [
       246,
-      2825,
-      11787,
-      9867,
+      2827,
+      11803,
+      9896,
       4985,
       2166,
       373
@@ -842,32 +908,32 @@
   },
   "byTopic": {
     "일상": {
-      "phrases": 107,
-      "sentences": 1739,
+      "phrases": 117,
+      "sentences": 1748,
       "byLevel": [
-        107,
+        117,
         296,
         344,
         349,
         296,
         244,
-        210
+        219
       ],
       "byGrade": [
         85,
-        576,
-        744,
-        231,
+        578,
+        750,
+        242,
         198,
         12,
         0
       ]
     },
     "음식": {
-      "phrases": 90,
+      "phrases": 91,
       "sentences": 2787,
       "byLevel": [
-        90,
+        91,
         263,
         592,
         582,
@@ -878,7 +944,7 @@
       "byGrade": [
         20,
         382,
-        1411,
+        1412,
         731,
         250,
         83,
@@ -886,10 +952,10 @@
       ]
     },
     "여행": {
-      "phrases": 167,
+      "phrases": 170,
       "sentences": 3034,
       "byLevel": [
-        167,
+        170,
         337,
         483,
         625,
@@ -900,7 +966,7 @@
       "byGrade": [
         24,
         213,
-        1570,
+        1573,
         893,
         413,
         88,
@@ -930,22 +996,22 @@
       ]
     },
     "학교": {
-      "phrases": 79,
-      "sentences": 2390,
+      "phrases": 83,
+      "sentences": 2399,
       "byLevel": [
-        79,
+        83,
         203,
         375,
         546,
         513,
         418,
-        335
+        344
       ],
       "byGrade": [
         29,
         219,
-        925,
-        909,
+        929,
+        918,
         277,
         110,
         0
@@ -974,22 +1040,22 @@
       ]
     },
     "감정": {
-      "phrases": 61,
-      "sentences": 1542,
+      "phrases": 62,
+      "sentences": 1551,
       "byLevel": [
-        61,
+        62,
         186,
         189,
         247,
         365,
         315,
-        240
+        249
       ],
       "byGrade": [
         0,
         61,
-        335,
-        689,
+        336,
+        698,
         384,
         134,
         0
@@ -1062,10 +1128,10 @@
       ]
     },
     "사회": {
-      "phrases": 189,
+      "phrases": 190,
       "sentences": 3710,
       "byLevel": [
-        189,
+        190,
         376,
         542,
         687,
@@ -1076,7 +1142,7 @@
       "byGrade": [
         12,
         138,
-        559,
+        560,
         1018,
         1143,
         719,

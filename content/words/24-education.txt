@@ -1,0 +1,15 @@
+# 학교와 공부, 수업 자료, 학문
+@2 학교 명사
+lab 실험실;graduation 졸업/졸업식;blackboard 칠판;whiteboard 화이트보드;learner 학습자;stapler 스테이플러;dormitory 기숙사;midterm 중간고사
+@3 학교 명사
+section 부분/절/항목;heading 제목/표제;lecturer 강사/강연자;alumnus 남자 졸업생/동문;appendix 부록;punctuation 문장 부호/구두점;correction 교정/수정;geometry 기하학;recorder 녹음기
+examiner 시험관;coursework 수업 과제;testing 검사;wording 표현 방식;understanding 이해
+@3 학교 동사
+enroll 등록하다/입학시키다;misread 잘못 읽다/오해하다;instruct 가르치다/지시하다;recite 암송하다
+@3 학교 형용사
+blank 빈/아무것도 쓰지 않은;due 기한이 된/제출해야 하는;secondary 중등의/이차적인;bilingual 두 언어를 사용하는/이중 언어의;spoken 구어의;educational 교육의
+@4 학교 명사
+combination 조합/결합;composition 작문;publication 출판물;encyclopedia 백과사전;classification 분류;adviser 지도 교사;preschool 유치원;measurement 측정/측정값;addition 덧셈;multiplication 곱셈
+subtraction 뺄셈;algebra 대수학;calculus 미적분학;illustration 삽화;engineering 공학;ecology 생태학;humanities 인문학;linguist 언어학자
+@4 학교 동사
+circulate 돌리다/배포하다;categorize 분류하다

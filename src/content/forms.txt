@@ -1,5 +1,6 @@
 # 원형 뒤에 활용형을 적어요. 뜻에 따라 달라지는 형태는 한글 대표 뜻을 붙여요.
 @verb
+misread misreads misreading
 foresee foresees foresaw foreseen foreseeing
 offset offsets offsetting
 thrive thrives thrived throve thriven thriving
@@ -200,6 +201,8 @@ stir stirs stirred stirring
 program programs programmed programming
 panic panics panicked panicking
 @noun
+alumnus alumni
+appendix appendices appendixes
 businesswoman businesswomen
 addendum addenda addendums
 repairman repairmen

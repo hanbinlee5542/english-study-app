@@ -4,7 +4,7 @@ office-by|5|2|전치사|Can you {en} by noon?|정오까지 {을} 수 있어요?|
 office-volunteer|5|2|제안|I'll {en} if that helps.|도움이 된다면 제가 {을}게요.|제안 끝에 if that helps를 붙이면 조심스럽게 도움을 건넬 수 있어요.
 office-anyone|5|2|현재완료|Has anyone {pp} yet?|혹시 벌써 {은} 분 있나요?|anyone은 단수로 받아요. 지금까지 끝낸 일이 있는지 Has anyone으로 물어봐요.
 office-favor|6|3|요청 표현|Could you {en} while I'm out of the office?|제가 자리를 비운 동안 {어} 주실 수 있을까요?|out of the office는 사무실에 없는 상태예요. while 뒤에 그 기간을 말해요.
-office-cover|6|3|조건문|If you're too busy to {en}, I can do it.|너무 바빠서 {을} 수 없다면 제가 할 수 있어요.|too busy to 다음에는 바빠서 하기 힘든 행동을 넣어요.
+office-cover|6|3|한계를 나타내는 표현|If you're too busy to {en}, I can do it.|너무 바빠서 {을} 수 없다면 제가 할 수 있어요.|too busy to 다음에는 바빠서 하기 힘든 행동을 넣어요.
 office-person|6|3|부정사|Is it my responsibility to {en} this week?|이번 주에는 제가 {는} 일을 맡는 건가요?|it으로 문장을 시작하고 실제로 책임질 일은 to 뒤에서 설명해요.
 office-cal|6|3|시간 부사절|I'll {en} as soon as I get back to my desk.|자리로 돌아가는 대로 {을}게요.|약속할 때는 I'll을 쓰고 as soon as 뒤에는 현재형 get을 써요.
 office-free|7|3|요청 표현|When you have a moment,~could you {en}~and let me know once it's done?|시간 되실 때 {v}고 다 되면 제게 알려 주시겠어요?|when you have a moment는 상대에게 여유가 있을 때 해 달라는 표현이에요.|잠깐 시간 나실 때~{어} 주시겠어요~그리고 다 되면 알려 주시겠어요

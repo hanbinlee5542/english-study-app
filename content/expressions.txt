@@ -79,3 +79,23 @@
 4|직장|turn a profit|이익을 내다/흑자를 내다/수익을 내다|The store finally turned a profit in May.|가게가 5월에 마침내 흑자를 냈어요.|장사나 사업을 해서 이익이 날 때 쓰는 표현이에요.|turns a profit;turned a profit;turning a profit
 4|직장|comply with|~을 준수하다/준수하다/따르다/지키다|We must comply with the new rules.|우리는 새 규정을 준수해야 해요.|with 다음에 법이나 규정, 요구 사항을 놓아요.|complies with;complied with;complying with
 3|직장|in writing|서면으로/글로/문서로|Please send your request in writing.|요청 사항은 서면으로 보내 주세요.|말로 주고받은 내용을 문서로 남기고 싶을 때 써요.
+2|학교|vocabulary notebook|단어장/어휘 노트|I keep a vocabulary notebook for new words.|저는 새로 배운 단어를 단어장에 정리해요.|notebook 앞에 무슨 내용을 적는지 나타내는 vocabulary를 붙여요.|vocabulary notebooks
+2|학교|write down|적어 두다/받아 적다/메모하다/기록하다|Please write down the address.|주소를 적어 두세요.|적을 내용을 it으로 바꾸면 write it down처럼 두 단어 사이에 넣어요.|writes down;wrote down;written down;writing down
+2|학교|take notes|필기하다/메모하다/기록하다|We took notes during the lecture.|우리는 강의를 들으며 필기했어요.|수업 내용을 받아 적는 일은 보통 notes를 복수로 써요.|takes notes;took notes;taken notes;taking notes
+2|학교|look for|찾다/찾아보다|Are you looking for your glasses?|안경을 찾고 계세요?|물건을 찾는 중일 때 look for를 써요. 찾아낸 결과는 find로 말해요.|looks for;looked for;looking for
+2|일상|ask for|요청하다/부탁하다/청하다|Don't be afraid to ask for help.|도움을 요청하는 걸 두려워하지 마세요.|for 뒤에 상대에게 받고 싶은 도움이나 물건을 붙여요.|asks for;asked for;asking for
+2|감정|look forward to|기대하다/손꼽아 기다리다|I'm looking forward to seeing you.|당신을 만날 날을 기다리고 있어요.|이때 to는 전치사라서 뒤에 명사나 동명사가 와요.|looks forward to;looked forward to;looking forward to
+2|여행|break down|고장 나다/멈춰 버리다/작동을 멈추다|The bus broke down near the station.|역 근처에서 버스가 고장 났어요.|자동차나 기계가 작동을 멈추는 상황에 써요. 과거형은 broke down이에요.|breaks down;broke down;broken down;breaking down
+2|일상|turn down|낮추다/줄이다/소리를 줄이다|Could you turn down the TV?|텔레비전 소리를 좀 줄여 주시겠어요?|음량을 낮출 때 써요. 대상을 it으로 말하면 turn it down이라고 해요.|turns down;turned down;turning down
+2|일상|come over|놀러 오다/집에 오다/들르다|Would you like to come over for dinner?|저녁 먹으러 우리 집에 올래요?|상대가 내 집이나 내가 있는 곳에 오는 상황에 많이 써요.|comes over;came over;coming over
+2|일상|come up|생기다/일이 생기다/발생하다|Something came up at work.|직장에서 갑자기 일이 생겼어요.|갑자기 다른 일이 생겨 계획을 바꿀 때 쓸 수 있어요.|comes up;came up;coming up
+2|일상|put off|미루다/연기하다|We put off the trip until Friday.|여행을 금요일로 미뤘어요.|put은 과거형도 같아요. 뒤에 행동을 붙일 때는 동명사를 써요.|puts off;putting off
+1|일상|get up|일어나다/기상하다/잠자리에서 일어나다|I get up at seven on weekdays.|평일에는 일곱 시에 일어나요.|잠에서 깨는 일은 wake up, 잠자리에서 일어나는 일은 get up으로 표현해요.|gets up;got up;gotten up;getting up
+1|일상|wake up|잠에서 깨다/깨다/일어나다|I woke up before my alarm.|알람이 울리기 전에 잠에서 깼어요.|과거형은 woke up, 과거분사는 woken up이에요.|wakes up;woke up;woken up;waking up
+2|음식|eat out|외식하다/밖에서 사 먹다|We eat out on Fridays.|우리는 금요일마다 외식해요.|식당에서 사 먹는다는 말이에요. 야외에서 먹는 건 eat outside라고 해요.|eats out;ate out;eaten out;eating out
+2|사회|in person|직접 만나서/대면으로/직접|Can we talk in person?|직접 만나서 이야기할 수 있을까요?|전화나 메시지 대신 한자리에 모여 이야기할 때 써요.
+2|여행|in front of|~앞에/앞에/바로 앞에|We met in front of the library.|우리는 도서관 앞에서 만났어요.|of 뒤에 위치를 알려 주는 기준이 되는 장소를 붙여요.
+2|여행|on the way|가는 길에/오는 길에/도중에|I saw a friend on the way home.|집에 가는 길에 친구를 봤어요.|목적지 앞에 보통 to를 쓰지만 home은 바로 이어요.
+2|일상|for the first time|처음으로/난생처음|I saw snow for the first time last year.|작년에 처음으로 눈을 봤어요.|어떤 일을 처음 경험한 시점을 말할 때 자주 써요.
+3|일상|in case of|~에 대비해/~의 경우에/~할 경우에|Who should I call in case of an emergency?|비상시에는 누구에게 전화해야 하나요?|of 뒤에는 명사를 넣어요. 주어와 동사로 설명할 때는 in case 다음에 바로 절을 이어요.
+3|일상|just in time|때맞춰/간신히 제시간에/아슬아슬하게 제때|We got there just in time for dinner.|저녁 식사에 딱 맞춰 도착했어요.|늦기 직전에 맞춰 도착했을 때 써요. for 뒤에 행사를 붙일 수 있어요.

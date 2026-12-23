@@ -17,3 +17,11 @@ point out||it;them;mistake;mistakes;error;errors;problem
 type up||it;them;notes;report;letter;minutes
 find out||it;truth;answer;reason
 back up||file;files;computer;photos;data;phone;document;documents;folder
+write down||it;them;this;that;idea;ideas;word;words;answer;answers;name;names;address;number;phone number;question;questions;details;date;dates;directions;points;key points
+turn down|낮추다|music;heat;radio;tv;television;sound;temperature;volume;noise;lights
+turn down|거절하다|offer;job offer;proposal;invitation;request;application;job;opportunity;him;her;me;us
+turn down||it;them;this;that
+break down|나누어 설명하다|problem;idea;cost;costs;task;process;question;sentence;numbers;steps
+break down||it;them
+wake up|깨우다|me;you;him;her;us;them;baby;dad;mom;brother;sister;kids;children
+put off||them;that;this;meeting;party;trip;dinner;appointment;visit;event;decision;task;tasks;project;homework;work

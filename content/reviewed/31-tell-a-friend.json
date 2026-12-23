@@ -100,7 +100,7 @@
       "grade": 2,
       "en": "When I'm sad, a short walk by the river usually makes me feel better.",
       "ko": "슬플 때 강가를 잠깐 걸으면 대개 기분이 나아져요.",
-      "grammar": "문장 구조",
+      "grammar": "사역동사 make",
       "tip": "기분을 바꾸는 주어는 a short walk예요. makes 다음에 대상 me와 동사원형 feel을 차례로 놓아요.",
       "alt": [
         "A short walk by the river usually makes me feel better when I'm sad.",
@@ -212,7 +212,7 @@
       "grade": 2,
       "en": "This song always makes me smile because it reminds me of our first trip together.",
       "ko": "이 노래를 들으면 우리가 처음 같이 여행한 생각이 나서 늘 미소가 나요.",
-      "grammar": "이유 부사절",
+      "grammar": "사역동사 make",
       "tip": "remind me of 뒤에 떠오르는 사람이나 일을 놓아요. it은 앞에서 말한 노래를 가리켜요.",
       "alt": [
         "This song always makes me smile because it reminds me of the first trip we took together.",
@@ -240,7 +240,7 @@
       "grade": 2,
       "en": "I'm so excited about the school trip tomorrow that I can't sleep tonight.",
       "ko": "내일 학교에서 가는 여행이 너무 기대돼서 오늘 밤 잠이 안 와요.",
-      "grammar": "문장 구조",
+      "grammar": "정도와 결과",
       "tip": "so 뒤에서 얼마나 설레는지 말하고 that 뒤에 그 결과를 놓아요. excited about은 기대하는 대상을 연결해요.",
       "alt": [
         "I'm so excited about tomorrow's school trip that I can't sleep tonight.",

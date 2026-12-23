@@ -3,6 +3,7 @@ import { CircleCheck, CircleX, BookOpen,ChevronDown, Lightbulb } from 'lucide-re
 import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
 import {relatedTo} from '../domain/relations'
+import {exampleRuns} from '../domain/hints'
 import {inSense} from '../domain/senses'
 import {notation,tokensOf,wordLinks,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
@@ -15,6 +16,12 @@ import { Picture } from './Picture'
 import { grammarFor } from '../content/grammar'
 import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
+
+export function ExampleText({item}:{item:Item}){
+ return <span className="example-text" lang="en">{exampleRuns(item).map((run,n)=>
+  run.kind==='focus'?<mark key={n}>{run.text}</mark>:run.text
+ )}</span>
+}
 
 function DictionaryLinks({links,inspect}:{links:WordLink[],inspect:(item:Item)=>void}){
  const [selected,setSelected]=useState('')
@@ -69,13 +76,13 @@ export function Explanation({item,expanded=false,onInspect}:{item:Item,expanded?
      <span lang="en">{phrase.en}</span><ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/>
     </button><Listen phrase={phrase.en}/></div><p className="sub">{phrase.ko}</p>
    </div>}
-   {item.example&&<div><strong>예문</strong><div className="row"><span lang="en">{item.example}</span><Listen phrase={item.example}/></div><p className="sub">{item.exampleKo}</p></div>}
+   {item.example&&<div><strong>예문</strong><div className="row"><ExampleText item={item}/><Listen phrase={item.example}/></div><p className="sub">{item.exampleKo}</p></div>}
    {item.related&&<p><strong>관련 표현</strong>{item.related}</p>}
    {item.alt?.length?<p><strong>이렇게도 말해요</strong>{item.alt.join(' · ')}</p>:null}
    {item.senses?.map(s=>s.ko===item.ko?null:<div key={s.ko} className="other-sense">
       <button type="button" className="text-action accent" aria-label={s.ko+' 뜻 상세 보기'} onClick={()=>inspect(inSense(item,s.ko))}>{s.pos} · {s.context||s.topic}<ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/></button>
       <p>{[s.ko,...s.meanings].join(' · ')}{s.ipa!==item.ipa?' /'+s.ipa+'/':''}</p>
-      {s.example&&<><div className="row"><span lang="en">{s.example}</span><Listen phrase={s.example}/></div><p className="sub">{s.exampleKo}</p></>}
+      {s.example&&<><div className="row"><ExampleText item={inSense(item,s.ko)}/><Listen phrase={s.example}/></div><p className="sub">{s.exampleKo}</p></>}
     </div>)}
    {item.meanings?.length?<p><strong>함께 인정하는 뜻</strong>{item.meanings.join(' · ')}</p>:null}
    {relations('유의어',links?.similar)}

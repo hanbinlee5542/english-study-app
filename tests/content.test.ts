@@ -18,7 +18,7 @@ import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
 import {artwork} from '../src/ui/Picture'
 import {check,imageConcepts,normalize} from '../src/domain/grade'
-import {hintsFor,maskedExample} from '../src/domain/hints'
+import {exampleRuns,hintsFor,maskedExample} from '../src/domain/hints'
 
 loadLexicon(readFileSync('public/data/words.tsv','utf8'))
 loadLessons(decodeLessons(readFileSync('public/data/lessons.bin')))
@@ -267,6 +267,7 @@ it('F03 allows a spelling example without giving away the word or an inflected f
  expect(hintsFor(child,question(child,'spelling',baseItems)).example).toBe('Three _____ are playing outside.')
  expect(maskedExample(findWord('chair')!)).toContain('two _____.')
  expect(maskedExample({...child,example:'One child and five children.'})).toBe('One _____ and five _____.')
+ expect(exampleRuns({...child,example:'One child and five children.'}).filter(r=>r.kind==='focus').map(r=>r.text)).toEqual(['child','children'])
  expect(maskedExample({...child,example:'Child!'})).toBe('')
  expect(maskedExample({...child,example:'I have a pencil.'})).toBe('')
  const holiday=inSense(findWord('book')!,'예약하다')
@@ -454,6 +455,7 @@ it('F04, C06 understands known objects inside separable phrasal verbs and preser
  expect(inspect('They picked flowers up on the hill.').some(l=>l.item.en==='pick up')).toBe(false)
  expect(inspect('I turn it on and turn it off.').filter(l=>l.item.level===2).map(l=>l.item.en)).toEqual(['turn on','turn off'])
  const entry=baseItems.find(i=>i.en==='set aside'&&i.level===2)!
+ expect(exampleRuns({...entry,example:'She set the money aside on Friday.'}).filter(r=>r.kind==='focus').map(r=>r.text)).toEqual(['set','aside'])
  expect(maskedExample({...entry,example:'She set the money aside on Friday.'})).toBe('She _____ on Friday.')
 })
 
@@ -669,4 +671,18 @@ it('C06 distinguishes pronunciation and synonyms by part of speech',()=>{
  expect(findWord('accent')?.ipa).toBe('ˈæksənt')
  expect(findWord('perfect')?.ipa).toBe('ˈpɝfɛkt')
  expect(inSense(findWord('perfect')!,'완성하다').ipa).toBe('pɚˈfɛkt')
+})
+it('C02, F03, F04 locates the learning target in reviewed examples without rewriting the original text',()=>{
+ const missing:string[]=[]
+ for(const item of baseItems){
+  if(item.level>2)continue
+  for(const sense of item.senses??[item]){
+   const entry=inSense(item,sense.ko)
+   if(!entry.example)continue
+   const runs=exampleRuns(entry)
+   if(runs.map(run=>run.text).join('')!==entry.example)throw Error('Lost original text '+item.en)
+   if(!runs.some(run=>run.kind==='focus'))missing.push(entry.en+' | '+entry.example)
+  }
+ }
+ expect(missing).toEqual([])
 })

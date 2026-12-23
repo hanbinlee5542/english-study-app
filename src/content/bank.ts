@@ -1,7 +1,8 @@
 import type { Item, Meta, Sense } from '../domain/model'
 import {indexRelations} from '../domain/relations'
 import links from './relations.txt?raw'
-import {indexPhrases} from './anchors'
+import featuredForms from './featured-forms.txt?raw'
+import {indexPhrases,setPhraseForms} from './anchors'
 import words from './featured.txt?raw'
 import secondary from './featured-senses.txt?raw'
 import phrases from './sentences.txt?raw'
@@ -33,6 +34,12 @@ for(const [en,grade,topic,pos,gloss,context,example,exampleKo,tip,related] of pa
     ipa:item.ipa,context:item.context,example:item.example,exampleKo:item.exampleKo,tip:item.tip,related:item.related}]
  const [ko,...meanings]=gloss.split('/')
  item.senses.push({grade:+grade,topic,topics:[topic],pos,ko,meanings,ipa:item.ipa,context,example,exampleKo,tip,related})
+}
+// Recognize inflections for lookup and hints without accepting a different tense as a correct answer.
+for(const [en,...forms] of parse(featuredForms)){
+ const expression=handpicked.find(i=>i.en===en&&i.level===2)
+ if(!expression||!forms.length)throw Error('Missing expression or forms for '+en)
+ setPhraseForms(expression,forms)
 }
 export const baseItems=[...handpicked]
 // Optional dictionary features register when the study or library view loads.

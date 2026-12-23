@@ -601,3 +601,26 @@ test('C04 — review English sentence boundaries before attaching meanings and s
  await expect(page.locator('.study-nav strong')).toHaveText(/1 \/ 1/)
  await expect(page.locator('.prompt')).toContainText(first)
 })
+test('C06 — example highlights show the inflected target at narrow widths',async({page})=>{
+ await page.setViewportSize({width:320,height:740})
+ await page.goto('/#words')
+ await button(page,'전체 자료').click()
+ const search=field(page,'단어장 검색')
+ const first=page.locator('.entry-main').first()
+ const detail=page.getByRole('dialog',{name:'표현 상세'})
+ for(const [typed,lemma,example,target] of [
+  ['ran out of time','run out of time','We ran out of time.','ran out of time'],
+  ['children','child','Three children are playing outside.','children'],
+  ['shined','shine','I shined my shoes before the interview.','shined']
+ ]){
+  await search.fill(typed)
+  await expect(first.locator('strong')).toHaveText(lemma)
+  await first.click()
+  const line=detail.locator('.example-text').filter({hasText:example})
+  await expect(line).toHaveText(example)
+  await expect(line.locator('mark')).toHaveText(target)
+  expect(await detail.evaluate(el=>el.scrollWidth-el.clientWidth)).toBeLessThanOrEqual(1)
+  if(typed==='ran out of time')await page.screenshot({path:'.local/phrase-focus320.png',animations:'disabled'})
+  await page.keyboard.press('Escape')
+ }
+})

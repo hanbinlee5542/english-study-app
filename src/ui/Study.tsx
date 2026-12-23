@@ -10,7 +10,7 @@ import {inSense} from '../domain/senses'
 import {question} from '../domain/plan'
 import {say,silence} from '../voice'
 import {Dialog,Empty,Listen} from './primitives'
-import {Feedback} from './Feedback'
+import {ExampleText,Feedback} from './Feedback'
 import {Speak} from './Speak'
 import {legacyScene} from '../content/scenes'
 import {Picture} from './Picture'
@@ -147,7 +147,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
      {item.level<=2&&(item.senses||item.context||q.cue)&&q.type!=='dictate'&&<div className="context-clue">
        <small>{[item.pos,item.context||item.topic,q.cue].filter(Boolean).join(' · ')}</small>
        {masked&&masked.includes('_____')&&<span lang="en">{masked}</span>}
-       {visible&&item.example&&<span lang="en">{item.example}</span>}
+       {visible&&item.example&&<ExampleText item={item}/>}
       </div>}
      {audioError&&<p role="status" className="sub">{listening?'음성을 재생하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.':'음성을 재생하지 못했어요. 듣기 버튼을 눌러 다시 시도할 수 있어요.'}</p>}
      {choice?<div ref={options} className={'choices'+(item.level>=5?' long':'')}>{q.choices.map((option,i)=><button key={option} aria-pressed={s.draft===option} onClick={()=>choose(i)}><span>{i+1}{s.draft===option&&<Check size={14} aria-hidden/>}</span>{option}</button>)}</div>:
@@ -198,7 +198,7 @@ function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Que
    {!!words&&!!hint.words.length&&<p>{hint.words.slice(0,words).join(' ')}…</p>}
    {has('뜻')&&hint.meaning&&<p>{hint.meaning}</p>}
    {has('문법')&&hint.grammar&&<p>{hint.grammar}</p>}
-   {has('예문')&&hint.example&&<p lang="en">{hint.example}</p>}{has('팁')&&hint.tip&&<p>{hint.tip}</p>}
+   {has('예문')&&hint.example&&<p lang="en">{hint.example===item.example?<ExampleText item={item}/>:hint.example}</p>}{has('팁')&&hint.tip&&<p>{hint.tip}</p>}
    <small>힌트 사용과 정답 공개는 복습 일정에 반영돼요.</small>
   </div>}
  </div>

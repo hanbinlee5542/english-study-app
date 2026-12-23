@@ -14,29 +14,55 @@ export function hintPrefixes(answer:string){
 const sampleWords=(text:string)=>[...text.matchAll(/[a-zÀ-ÿ]+(?:[-'’][a-zÀ-ÿ]+)*/gi)]
 const wordKey=(s:string)=>s.replaceAll('’',"'").toLowerCase()
 
-/** Mask every occurrence, including plurals and the conjugations of short phrases.
- * Never construct a regular expression from an imported entry. */
-export function maskedExample(item:Item){
- const original=item.example
- if(!original||item.level>2)return ''
+export type ExampleRun={text:string,kind:'plain'|'focus'|'object'}
+
+/** The front of a spelling card hides a whole separated phrase. On the
+ * answer side the object remains readable between the two highlighted parts.
+ * Treat imported text as data, never as a regular expression. */
+export function exampleRuns(item:Item){
+ const original=item.example??''
+ const runs:ExampleRun[]=[]
+ if(!original||item.level>2){
+  runs.push({text:original,kind:'plain'})
+  return runs
+ }
  const tokens=sampleWords(original)
  const words=tokens.map(m=>wordKey(m[0]))
  const targets=[item.en,...(item.alt??[])].map(phrase=>sampleWords(phrase).map(m=>wordKey(m[0])))
   .filter(parts=>parts.length).sort((a,b)=>b.length-a.length)
- let cursor=0,out=''
+ let cursor=0
+ function add(until:number,kind:ExampleRun['kind']){
+  if(until>cursor)runs.push({text:original.slice(cursor,until),kind})
+  cursor=until
+ }
  for(let n=0;n<words.length;n++){
   const exact=targets.find(parts=>parts.every((word,k)=>word===words[n+k]))
   const phrase=item.level===2?expressionAt(words,n):undefined
   const derived=item.level===1&&formCandidates(words[n]).some(candidate=>candidate.id===item.id)
-  const count=Math.max(exact?.length??0,derived?1:0,phrase?.entry.id===item.id?phrase.parts.length:0)
+  const phraseLength=phrase?.entry.id===item.id?phrase.parts.length:0
+  const count=Math.max(exact?.length??0,derived?1:0,phraseLength)
   if(!count)continue
-  out+=original.slice(cursor,tokens[n].index)+'_____'
-  const end=tokens[n+count-1]
-  cursor=end.index+end[0].length
+  const first=tokens[n],last=tokens[n+count-1]
+  add(first.index,'plain')
+  if(phrase?.separated&&phraseLength===count){
+   add(first.index+first[0].length,'focus')
+   add(last.index,'object')
+  }
+  add(last.index+last[0].length,'focus')
   n+=count-1
  }
- if(!cursor)return ''
- const masked=out+original.slice(cursor)
+ add(original.length,'plain')
+ return runs
+}
+
+export function maskedExample(item:Item){
+ const runs=exampleRuns(item)
+ if(!runs.some(r=>r.kind==='focus'))return ''
+ const masked=runs.map((run,n)=>{
+  if(run.kind==='plain')return run.text
+  if(run.kind==='object'||runs[n-1]?.kind==='object')return ''
+  return '_____'
+ }).join('')
  return /[a-zÀ-ÿ]/i.test(masked)?masked:''
 }
 export function hintsFor(item:Item,q:Question){

@@ -18,7 +18,7 @@ function register(raw:string,defaultGroup:string){
 register(lessonVerbs,'verb')
 register(source,'verb')
 
-const double=new Set('admit ban beg chat clap commit compel control crop cut dig drag drop equip fit flip forget format grab grin hop hug infer jog knit let map nod occur omit permit plan prefer quit refer regret rub run scan set shop shut sit skip slam slip snap spin split spot step stop submit swim tap tip transfer trap trip rob win wrap'.split(' '))
+const double=new Set('admit ban beg chat chop clap commit compel control crop cut dig drag drop equip fit flip forget format grab grin hop hug incur infer jog knit let map nod occur omit permit plan prefer quit refer regret repel rub run scan set shop shut sit skip slam slip snap spin split spot step stop stun submit swim tap tip transfer transmit trap trip rob win wrap'.split(' '))
 
 function regularVerb(word:string){
  const ies=/[^aeiou]y$/.test(word)
@@ -64,7 +64,7 @@ function indexForms(bank:Item[]){
    const verb=parts.includes('동사')
    const degree=parts.some(pos=>['형용사','부사','한정사'].includes(pos))
    const forms=verb?irregular.get('verb '+term+':'+sense.ko)??irregular.get('verb '+term)??regularVerb(term)
-     :noun?irregular.get('noun '+term):degree?irregular.get('degree '+term):
+     :noun?irregular.get('noun '+term):degree?irregular.get('degree '+term+':'+sense.ko)??irregular.get('degree '+term):
       parts.includes('대명사')?irregular.get('pronoun '+term):undefined
    sense.variants=forms?.length?forms.join(' · '):undefined
    if(item.ko===sense.ko)item.variants=sense.variants

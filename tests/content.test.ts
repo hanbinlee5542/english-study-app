@@ -766,3 +766,22 @@ it('C02 reviews word counts, boundaries and dictionary lookup for every added qu
  }
  expect([...missing]).toEqual([])
 })
+it('C04, C06 inflected adjectives, adverbs and quantifiers lead back to their own sense',()=>{
+ const degrees=readFileSync('src/content/forms.txt','utf8').split('@degree')[1].split('@')[0].trim().split(/\r?\n/)
+ const declared=new Set<string>()
+ for(const entry of degrees){
+  const [word,...forms]=entry.split(' ')
+  const [lemma,gloss]=word.replaceAll('_',' ').split(':')
+  expect(declared.has(word),word).toBe(false)
+  declared.add(word)
+  for(const form of forms)expect(formCandidates(form).some(i=>i.en===lemma&&(!gloss||i.ko===gloss)&&i.variants?.split(' · ').includes(form)),entry).toBe(true)
+ }
+ expect(findWord('freer')).toMatchObject({en:'free',ko:'자유로운'})
+ expect(findWord('free')?.variants).toBeUndefined()
+ expect(formCandidates('less').filter(i=>i.en==='little').map(i=>i.ko)).toEqual(['조금의'])
+ expect(formCandidates('shortest').map(i=>i.ko)).toEqual(['짧은','키가 작은'])
+ expect(findWord('better')?.en).toBe('better')
+ expect(formCandidates('better').map(i=>i.en)).toEqual(expect.arrayContaining(['well','good']))
+ expect(extractForms(['noisier','noisiest','thinner','simplest','fewer','chopping','transmitted','repelling','incurred'].map(s=>[s])).map(([w])=>w)).toEqual(['noisy','thin','simple','few','chop','transmit','repel','incur'])
+ for(const typo of ['noisyer','thiner','paleer','choped','transmited','repeled','incured'])expect(findWord(typo),typo).toBeUndefined()
+})

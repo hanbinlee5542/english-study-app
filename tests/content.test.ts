@@ -807,6 +807,17 @@ it('L03–05, R01 rotates meanings between reviews and only schedules a matching
  expect(retry.rows[0].item.ko).toBe('강둑')
  expect(retry.fresh).toBe(0)
 })
+it('C06 uses one primary stress per word and a reading appropriate for the chosen meaning',()=>{
+ const words=baseItems.filter(i=>i.level===1)
+ const extraStress=words.filter(w=>[w.ipa,...(w.senses??[]).map(s=>s.ipa)].some(ipa=>!ipa||/ˈ.+ˈ/.test(ipa)))
+ expect(extraStress.map(w=>w.en)).toEqual([])
+ const readings:Record<string,string>={
+  buffet:'bəˈfeɪ',combine:'kəmˈbaɪn',discount:'ˈdɪskaʊnt',convert:'kənˈvɝt',compress:'kəmˈpɹɛs',
+  essay:'ˈɛseɪ',recall:'ɹɪˈkɑl',extract:'ɪkˈstɹækt',overflow:'ˌoʊvɚˈfloʊ',sightseeing:'ˈsaɪtˌsiɪŋ'
+ }
+ for(const [word,sound] of Object.entries(readings))expect(findWord(word)?.ipa,word).toBe(sound)
+})
+
 it('C06 distinguishes pronunciation and synonyms by part of speech',()=>{
  const permit=findWord('permit')!
  const document=inSense(permit,'허가증')

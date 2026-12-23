@@ -1,0 +1,70 @@
+occasion|What's the occasion?|오늘 무슨 특별한 일이라도 있어요?|평소와 달리 멋을 냈거나 특별한 음식을 준비했을 때 건네는 말이에요.|on this occasion 이번에는
+possibility|Is there any possibility of meeting a little earlier?|조금 더 일찍 만날 수 있을까요?|가능한지 조심스럽게 물어볼 때 of 뒤에 동명사를 이어요.
+favor|Could you do me a favor and hold the door?|부탁 하나만 할게요. 문 좀 잡아 주시겠어요?|상대방에게 부탁할 때는 do me a favor를 써요.|Can I ask you a favor? 부탁 하나 해도 될까요?
+weakness|My biggest weakness is saying yes too often.|제 가장 큰 약점은 너무 자주 부탁을 받아 준다는 거예요.
+excuse|Being tired is no excuse for being rude.|피곤하다고 해서 무례하게 굴어도 되는 건 아니에요.|명사 excuse는 끝소리가 /s/예요. 변명할 수 없는 행동은 no excuse for 뒤에 이어요.
+trick|I thought the free offer was a trick.|공짜로 준다는 말이 속임수인 줄 알았어요.|무언가를 잘하는 요령을 뜻할 때도 써요.|What's the trick? 비결이 뭐예요?
+greeting|She gave me a warm greeting at the door.|그녀는 문 앞에서 나를 반갑게 맞아 줬어요.
+chat|Do you have time for a quick chat?|잠깐 얘기할 시간 있어요?|짧고 편한 대화를 제안할 때 a quick chat을 써요.|Let's have a chat. 얘기 좀 나눠요.
+silence|We sat in silence for a moment.|우리는 잠시 말없이 앉아 있었어요.|in silence는 아무 말 없이 조용히 있다는 뜻이에요.
+saying|You know the old saying about practice, right?|연습에 관한 그 옛말 알죠?|옛말을 인용할 때 As the saying goes로 말을 시작할 수 있어요.
+disagreement|We had a small disagreement about where to eat.|우리는 어디서 먹을지를 두고 의견이 조금 달랐어요.|의견이 다른 주제는 about이나 over 뒤에 말해요.
+surroundings|It took me a few days to get used to my new surroundings.|새 환경에 익숙해지기까지 며칠 걸렸어요.|주위 환경을 뜻할 때는 보통 복수형으로 써요.
+relation|I don't see any relation between the two events.|저는 두 사건 사이에 어떤 연관이 있는지 모르겠어요.|두 대상 간의 관계는 between A and B로 나타내요.
+adulthood|Their friendship lasted well into adulthood.|두 사람의 우정은 어른이 되고도 한참 이어졌어요.
+bride groom|The bride and groom thanked everyone for coming.|신랑 신부가 와 주신 모든 분께 감사 인사를 했어요.|영어에서는 보통 bride를 groom보다 앞에 말해요.
+honeymoon|Where did you go on your honeymoon?|신혼여행은 어디로 다녀왔어요?|go on a honeymoon은 신혼여행을 떠난다는 말이에요.
+birthplace hometown|My birthplace is Busan, but I think of Seoul as my hometown.|태어난 곳은 부산이지만 고향은 서울이라고 생각해요.|birthplace는 태어난 곳이고 hometown은 자라거나 고향으로 여기는 곳이에요.
+stranger|A stranger helped me find my bag.|모르는 분이 가방 찾는 걸 도와줬어요.
+newcomer|As a newcomer, I had a lot of questions.|저는 새로 온 사람이라 궁금한 게 많았어요.|새로운 모임이나 지역에 막 들어온 사람을 뜻해요.
+cyclist motorist|The motorist waited for the cyclist to pass.|운전자는 자전거를 타는 사람이 지나갈 때까지 기다렸어요.|자동차 운전자는 motorist, 자전거 이용자는 cyclist라고 해요.
+expert|I'm no expert, but that sounds like a good idea.|전문가는 아니지만 괜찮은 생각 같아요.|I'm no expert는 자기 의견을 겸손하게 꺼낼 때 쓸 수 있어요.
+appearance|You can't judge a person by their appearance.|사람을 겉모습만 보고 판단할 수는 없어요.|성별을 밝히지 않을 때 한 사람도 their로 받을 수 있어요.
+beauty|I was struck by the beauty of the garden.|정원의 아름다움에 깊은 인상을 받았어요.|be struck by는 어떤 특징이 마음에 강하게 와닿았다는 뜻이에요.
+activity|What's your favorite outdoor activity?|가장 좋아하는 야외 활동이 뭐예요?
+lively|The market gets lively after dark.|어두워지면 시장에 활기가 돌아요.|get 뒤에 형용사가 오면 상태의 변화를 나타내요.
+handsome|You look handsome in that suit.|그 정장을 입으니 멋져 보여요.
+good-looking|Everyone says my brother is good-looking.|다들 제 남동생이 잘생겼대요.|사람의 외모가 보기 좋다는 뜻으로 성별에 관계없이 쓸 수 있어요.
+ugly|Who put that ugly lamp in the hallway?|누가 저 못생긴 램프를 복도에 놨어요?|사람의 외모에 직접 쓰면 상처를 줄 수 있는 표현이에요.
+slim|This jacket has a slim, straight cut.|이 재킷은 폭이 좁고 일자로 떨어지는 디자인이에요.|옷의 폭이나 물건의 두께가 얇을 때도 써요.
+curly blond|My cousin has curly blond hair.|제 사촌은 금발에 곱슬머리예요.|머리 모양을 먼저 말하고 그 뒤에 색을 붙여요.
+bald|My uncle went bald in his thirties.|삼촌은 서른이 넘어서 머리가 벗겨졌어요.|go bald는 머리카락이 빠져 대머리가 되다는 뜻이에요.
+elder|I'm the elder of the two sisters.|자매 둘 중 제가 언니예요.|가족 중 나이가 더 많은 쪽을 나타내요. 일상에서는 older도 자주 써요.
+married|How long have you been married?|결혼하신 지 얼마나 됐어요?|기간을 물을 때는 결혼한 상태를 나타내는 be married를 써요.|get married 결혼하다
+unlikely|It's unlikely that we'll finish before lunch.|점심 전에 끝낼 가능성은 낮아요.|It’s unlikely that 뒤에 일어날 가능성이 낮은 일을 말해요.
+uncertain|I'm still uncertain about the date.|아직 날짜가 확실하지 않아요.|확신이 없는 대상은 about 뒤에 말해요.
+unnecessary|Let's leave out any unnecessary details.|불필요한 세부 사항은 빼요.|leave out은 무언가를 제외한다는 뜻이에요.
+unknown|The cause of the noise is still unknown.|소음의 원인은 아직 밝혀지지 않았어요.
+unable|I'm afraid I'm unable to join you tonight.|죄송하지만 오늘 저녁에는 함께할 수 없어요.|be unable to 다음에 할 수 없는 일을 덧붙여요.|I can't make it tonight. 오늘 저녁엔 못 가요.
+unavailable|The room is unavailable until Friday.|금요일 전에는 그 방을 쓸 수 없어요.|사람이 시간을 내기 어렵거나 물건을 이용할 수 없을 때 써요.
+unfriendly|I hope I didn't seem unfriendly.|제가 쌀쌀맞게 보이지는 않았으면 좋겠어요.
+aware|Were you aware of the change in plans?|계획이 바뀐 거 알고 계셨어요?|be aware of 뒤에는 명사, be aware that 뒤에는 문장을 이어요.
+usual|Let's meet at the usual place.|늘 만나는 곳에서 봐요.|서로 아는 익숙한 장소를 말할 때 the usual place를 써요.|I'll have the usual. 늘 먹던 걸로 주세요.
+unique|Every neighborhood has its own unique character.|동네마다 나름의 독특한 분위기가 있어요.
+spare|Do you have a spare key?|혹시 여분의 열쇠 있어요?|시간과 함께 쓰면 여가를 뜻해요.|in my spare time 여가 시간에
+entire|We spent the entire day at the beach.|우리는 하루 종일 해변에 있었어요.|the entire day와 the whole day는 비슷한 뜻이에요.
+useless|This remote is useless without batteries.|이 리모컨은 건전지가 없으면 쓸모가 없어요.
+tough|It's been a tough week.|이번 주는 참 힘들었어요.|어려운 일을 겪는 사람에게 That sounds tough라고 공감할 수 있어요.
+ideal|Sunday morning would be ideal for me.|저는 일요일 아침이 가장 좋겠어요.|원하는 시간이나 조건을 부드럽게 제안할 때 쓸 수 있어요.
+sharp dull|This knife used to be sharp, but now it's dull.|이 칼은 예전에 잘 들었는데 지금은 무뎌졌어요.|칼날이 잘 들면 sharp, 무디면 dull이라고 해요.
+broken|Could you take a look at this broken zipper?|이 고장 난 지퍼 좀 봐 주시겠어요?
+messy neat|My desk gets messy fast, but yours always looks neat.|제 책상은 금세 지저분해지는데 당신 책상은 늘 깔끔하네요.|yours는 앞에서 말한 your desk를 대신해요.
+golden|The setting sun filled the room with golden light.|지는 해가 방 안을 금빛으로 가득 채웠어요.|golden은 금빛을 묘사할 때 자주 써요.
+colorful|The walls were covered with colorful posters.|벽에는 알록달록한 포스터가 가득 붙어 있었어요.
+swear|I swear I left my glasses right here.|정말로 안경을 바로 여기에 뒀다니까요.|회화에서는 I swear로 자기가 하는 말이 사실임을 강조하기도 해요.
+bet|I'll bet you a dollar that he'll be late.|그가 늦는다는 데 1달러 걸게요.|금액 없이 I bet으로 시작하면 그럴 거라고 확신하는 말이 되기도 해요.
+cling:clung|My wet shirt clung to my back.|젖은 셔츠가 등에 달라붙었어요.|cling to 뒤에 달라붙는 대상을 말해요. 과거형은 clung이에요.
+awaken:awakened|A sudden noise awakened me.|갑작스러운 소리에 잠에서 깼어요.|일상 대화에서는 woke me up도 자연스러워요.
+bless:blessed|The priest blessed the couple.|신부님이 두 사람을 축복했어요.|재채기한 사람에게는 짧게 Bless you라고 인사하기도 해요.
+weave:wove|My grandmother wove this basket by hand.|할머니가 이 바구니를 손으로 직접 엮으셨어요.|재료를 엮거나 천을 짠다는 뜻일 때 과거형은 wove예요.
+strike:struck|The clock struck twelve just as we arrived.|우리가 도착하자마자 시계가 열두 시를 쳤어요.|시계가 시각을 알리며 울릴 때 strike를 쓸 수 있어요.
+bind:bound|She bound the letters together with a ribbon.|그녀는 편지들을 리본으로 한데 묶었어요.|여럿을 묶을 때 bind them together처럼 써요.
+genuinely|I'm genuinely happy for you.|일이 잘돼서 저도 진심으로 기뻐요.|다른 사람에게 좋은 일이 생겼을 때 happy for you라고 해요.
+devote|I'd like to devote more time to reading.|독서에 시간을 더 쓰고 싶어요.|devote 뒤에 쏟는 시간이나 노력을 말하고 to 뒤에 대상이나 활동을 붙여요.
+expire:expires|My passport expires next month.|제 여권은 다음 달에 만료돼요.|유효 기간이 정해져 있을 때 미래의 일에도 현재형을 쓸 수 있어요.|expiration date 만료일
+persist:persists|If the problem persists, please let us know.|문제가 계속되면 알려 주세요.|문제나 상황이 사라지지 않고 이어질 때 써요.
+fade:faded|The blue curtains faded in the sun.|파란 커튼이 햇볕에 색이 바랬어요.|소리나 기억이 점점 희미해질 때도 fade를 써요.
+fulfill:fulfilled|She fulfilled her promise to call every Sunday.|그녀는 일요일마다 전화하겠다는 약속을 지켰어요.|약속이나 의무를 이행한다는 뜻이에요.|keep a promise 약속을 지키다
+isolate|Try not to isolate yourself when you're stressed.|스트레스를 받을 때 혼자만 있으려 하지 마세요.|isolate yourself는 스스로 다른 사람과 거리를 둔다는 뜻이에요.
+refresh:refreshed|A quick walk outside refreshed me.|잠깐 밖에서 걷고 나니 기분이 상쾌해졌어요.|I felt refreshed처럼 기분이 개운해졌다고 말할 수도 있어요.
+furnish|How much did it cost to furnish the apartment?|아파트에 가구를 들이는 데 얼마 들었어요?|공간을 목적어로 쓰면 그곳에 가구를 갖춰 놓는다는 뜻이에요.

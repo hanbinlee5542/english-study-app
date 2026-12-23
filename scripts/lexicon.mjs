@@ -163,6 +163,9 @@ for(const [term,{word,variants}] of index){
  const [level,topic,part,ko,,, ,sound]=variants[0]
  const ipa=sound||pronunciation(term)
  if(!ipa)missing.push(term)
+ for(const value of [ipa,...variants.map(row=>row[7]).filter(Boolean)]){
+  if(value&&/ˈ.*ˈ/.test(value))throw Error('Check primary stress in content/pronunciation.txt or the sense: '+term+' / '+value)
+ }
  const extra=variants.length>1||variants[0][4] ? JSON.stringify(variants):''
  for(const variant of variants)if(variant[5])rememberExample(term,variant[5],variant[6])
  terms.push([level,topic,part,word,ko,ipa,extra,...(examples.get(term)??[])])
@@ -201,6 +204,19 @@ const report={schema:1,version:'2026.12.3',source:'Dayling',usage:'이 앱의 �
 const uncovered=terms.filter(row=>!withExamples.has(row[3].toLowerCase()))
 report.examples={spellings:withExamples.size,pairs:pairs.size,missingByGrade:skills.map((_,g)=>uncovered.filter(row=>+row[0]===g).length)}
 console.log('Bilingual examples:',withExamples.size,'spellings /',pairs.size,'sentence pairs')
+// List possible stress or vowel differences for editorial review. Alternative
+// dictionary readings can be valid, so they never overwrite the selected IPA.
+if(process.argv.includes('--pronunciations')){
+ for(const [word,{variants}] of index){
+  if(corrections.has(word)||variants.every(v=>v[7])||!Object.hasOwn(dictionary,word+'(2)'))continue
+  const group=[dictionary[word]]
+  for(let n=2;Object.hasOwn(dictionary,word+'('+n+')');n++)group.push(dictionary[word+'('+n+')'])
+  const accent=new Set(group.map(raw=>raw.split(' ').filter(c=>/\d/.test(c)).map((c,i)=>c.endsWith('1')?i+':'+c:'').filter(Boolean).join('/')))
+  if(accent.size<2)continue
+  const candidates=group.map((_,i)=>pronunciation(i?word+'('+(i+1)+')':word))
+  console.log([word,variants.map(v=>v[2]+' '+v[3]).join(' · '),...new Set(candidates)].join('\t'))
+ }
+}
 if(process.argv.includes('--examples')){
  const g=process.argv[process.argv.indexOf('--examples')+1]
  console.log(uncovered.filter(row=>!g||row[0]===g).map(row=>row[3]+' '+row[4].split('/')[0]).join(';'))

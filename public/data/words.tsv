@@ -286,7 +286,7 @@
 1	일상	부사	always	항상/늘	ˈɔlˌweɪz		I always remember her birthday.	저는 언제나 그 친구의 생일을 기억해요.
 1	일상	부사	usually	보통/대개	ˈjuʒəwəli		I usually visit my parents on Sunday afternoon.	저는 보통 일요일 오후에 부모님을 찾아뵈어요.
 1	일상	부사	often	자주	ˈɔfən		I often sleep on the train.	저는 기차에서 자주 잠을 자요.
-1	일상	부사	sometimes	가끔/때때로	səmˈtaɪmz		I sometimes forget my keys.	가끔 열쇠를 깜빡하고 놓고 와요.
+1	일상	부사	sometimes	가끔/때때로	ˈsʌmtaɪmz		I sometimes forget my keys.	가끔 열쇠를 깜빡하고 놓고 와요.
 1	일상	부사	never	결코 ~않다/절대/절대로/결코/절대 안	ˈnɛvɚ	[["1","일상","부사","결코 ~않다/절대/절대로/결코/절대 안","하지 않겠다는 다짐","I'll never forget this day.","이날을 절대 잊지 않을게요.",""],["1","일상","부사","결코 안/한 번도 안/한 번도/전혀/결코","지금까지의 경험","I've never been to Canada.","캐나다에는 한 번도 가 본 적이 없어요.",""]]
 1	일상	부사	again	다시	əˈɡɛn		Could you say that again?	다시 한번 말해 주시겠어요?
 0	일상	부사	now	지금	naʊ		Do you have time now?	지금 시간 있어요?
@@ -305,7 +305,7 @@
 1	일상	부사	together	함께/같이	təˈɡɛðɚ		The husband and wife work together.	그 부부는 함께 일해요.
 1	일상	부사	away	멀리/떨어져	əˈweɪ		We live far away from the city.	우리는 도시에서 멀리 떨어진 곳에 살아요.
 1	일상	부사/전치사	inside	안에/안쪽에/안으로	ˌɪnˈsaɪd		Our guests are waiting inside.	손님들이 안에서 기다리고 계세요.
-1	일상	부사/전치사	outside	밖에/바깥에/밖으로	ˈaʊtˈsaɪd		The kids play outside in the yard.	아이들은 밖에 나가 마당에서 놀아요.
+1	일상	부사/전치사	outside	밖에/바깥에/밖으로	ˌaʊtˈsaɪd		The kids play outside in the yard.	아이들은 밖에 나가 마당에서 놀아요.
 1	일상	부사	up	위로	ʌp		Look up at the stars.	고개를 들어 별을 바라봐요.
 1	일상	부사	down	아래로	daʊn		Please sit down here.	여기 앉아 주세요.
 1	일상/여행	부사	back	뒤로/돌아와서/다시	bæk	[["1","일상/여행","부사","뒤로/돌아와서/다시","이동하는 방향","Take a step back.","한 발 뒤로 물러서세요.",""],["1","건강","명사","등/허리","신체 부위","My back hurts a little.","허리가 조금 아파요.",""],["2","일상","명사","뒤쪽/뒷부분/뒤","위치","The kids sat in the back of the car.","아이들은 차 뒷좌석에 앉았어요.",""],["3","직장/사회","동사","지지하다/지원하다/후원하다","의견에 힘을 보탤 때","Will you back our plan?","저희 계획을 지지하시겠어요?",""]]
@@ -652,7 +652,7 @@
 2	음식	명사	mustard	겨자/머스터드	ˈmʌstɚd		Is there a packet of mustard in the bag?	봉지 안에 겨자 한 봉지가 있나요?
 2	음식	명사	mayonnaise	마요네즈	ˈmeɪəˌneɪz		I mixed tuna with a little mayonnaise.	참치에 마요네즈를 조금 섞었어요.
 2	음식	명사	spice	향신료	spaɪs		I keep my spices next to the stove.	향신료는 가스레인지 옆에 둬요.
-2	음식	명사	lemonade	레모네이드	ˈlɛməˈneɪd		This bottle holds a liter of lemonade.	이 병에는 레모네이드가 1리터 들어가요.
+2	음식	명사	lemonade	레모네이드	ˌlɛməˈneɪd		This bottle holds a liter of lemonade.	이 병에는 레모네이드가 1리터 들어가요.
 2	음식/학교	동사	add	더하다/첨가하다	æd		Garlic adds flavor to the soup.	마늘을 넣으면 수프에 풍미가 더해져요.
 2	음식	동사	mix	섞다	mɪks		Mix the peas with the rice.	완두콩을 밥과 섞으세요.
 2	음식	동사	boil	끓이다/가열하다	bɔɪl	[["2","음식","동사","끓이다/가열하다","주전자에 물을 데울 때","Boil some water in the kettle.","주전자에 물을 좀 끓이세요.",""],["2","음식","동사","끓다/끓어오르다","국물에서 기포가 올라올 때","The water is boiling now.","지금 물이 끓고 있어요.",""],["2","음식","동사","삶다/물에 익히다","달걀이나 감자를 뜨거운 물에 익힐 때","Boil the potatoes until they are soft.","감자가 부드러워질 때까지 삶으세요.",""]]
@@ -680,7 +680,7 @@
 2	음식/감정	형용사	personal	개인적인	ˈpɝsɪnəl		May I ask you a personal question?	개인적인 질문 하나 해도 될까요?
 3	음식	명사	appetizer	전채 요리	ˈæpəˌtaɪzɚ
 3	음식	명사	portion	한 사람 몫/일인분	ˈpɔɹʃən
-3	음식	명사	buffet	뷔페	ˈbʌfət
+3	음식	명사	buffet	뷔페	bəˈfeɪ
 3	음식	명사	beverage	음료	ˈbɛvɚɪdʒ
 3	음식	명사	broth	육수/국물	bɹɔθ
 3	음식	명사	dairy	유제품	ˈdɛɹi
@@ -706,7 +706,7 @@
 3	음식	명사	vegan	완전 채식주의자	ˈvɛɡən
 3	음식	명사	blender	믹서기	ˈblɛndɚ
 3	음식	명사	microwave	전자레인지	ˈmaɪkɹəˌweɪv
-3	음식	명사	spatula	뒤집개	ˈspæˌtʃʊlə
+3	음식	명사	spatula	뒤집개	ˈspætʃələ
 3	음식	명사	beet	비트	bit
 3	음식	명사	parsley	파슬리	ˈpɑɹsli
 3	음식	명사	basil	바질	ˈbæzəl
@@ -720,7 +720,7 @@
 3	음식	명사	cinnamon	계피	ˈsɪnəmən
 3	음식	명사	vanilla	바닐라	vəˈnɪlə
 3	음식	명사	coconut	코코넛	ˈkoʊkəˌnʌt
-3	음식	명사	biscuit	비스킷	ˈbɪskət
+3	음식	명사	biscuit	비스킷	ˈbɪskɪt
 3	음식	동사	stir	휘젓다/젓다	stɝ
 3	음식	동사	peel	껍질을 벗기다	pil
 3	음식	동사	chop	잘게 썰다	tʃɑp
@@ -733,7 +733,7 @@
 3	음식	동사	steam	찌다	stim
 3	음식/건강	동사	weigh	무게를 재다/무게가 나가다	weɪ
 3	음식/학교/자연	동사	measure	측정하다/재다	ˈmɛʒɚ	[["3","음식/학교/자연","동사","측정하다/재다","정확한 크기나 양을 확인할 때","Measure the width of the table.","탁자 너비를 재세요.",""],["4","사회","명사","조치/대책/방안","문제를 해결하기 위해 정부가 마련하는 수단","The measure passed by one vote.","그 방안은 한 표 차이로 통과됐어요.",""]]
-3	음식/기술	동사	combine	합치다/결합하다	ˈkɑmbaɪn
+3	음식/기술	동사	combine	합치다/결합하다	kəmˈbaɪn
 3	음식/감정	동사	avoid	피하다	əˈvɔɪd
 3	음식	동사	squeeze	짜다/짜내다	skwiz
 3	음식	동사	split	나누다/쪼개다	splɪt
@@ -743,7 +743,7 @@
 3	음식	형용사	organic	유기농의	ɔɹˈɡænɪk
 3	음식	형용사	ripe	익은/잘 익은	ɹaɪp
 3	음식	형용사	frozen	냉동된/언	ˈfɹoʊzən
-3	음식	형용사	homemade	집에서 만든	ˈhoʊmˈmeɪd
+3	음식	형용사	homemade	집에서 만든	ˌhoʊmˈmeɪd
 3	음식	형용사	tasty	맛있는	ˈteɪsti
 3	음식	형용사	plain	담백한/아무것도 넣지 않은/플레인의/무첨가의	pleɪn	[["3","음식","형용사","담백한/아무것도 넣지 않은/플레인의/무첨가의","요구르트의 종류","I'd like some plain yogurt.","아무것도 넣지 않은 요구르트를 주세요.",""],["3","자연","명사","평야/평지","지리와 지형","A river runs across the plain.","강이 평야를 가로질러 흘러요.",""],["3","일상","형용사","평범한/수수한/소박한","화려하지 않은 옷","She wore a plain black dress.","그녀는 수수한 검은색 원피스를 입었어요.",""],["3","학교","형용사","분명한/명백한/쉬운","쉽게 이해되는 설명","Please explain it in plain English.","쉬운 영어로 설명해 주세요.",""]]
 3	음식	형용사	artificial	인공적인/인공의/합성의	ˌɑɹtəˈfɪʃəl	[["3","음식","형용사","인공적인/인공의/합성의","제품의 성분","This drink contains no artificial colors.","이 음료에는 인공 색소가 없어요.",""],["4","기술","형용사","인공의/인공적인","기술과 지능","We talked about artificial intelligence.","우리는 인공지능에 대해 이야기했어요.",""]]
@@ -820,7 +820,7 @@
 1	쇼핑	형용사	expensive	비싼	ɪkˈspɛnsɪv		The tickets were cheap, but the food was expensive.	표는 저렴했지만 음식은 비쌌어요.
 1	쇼핑/직장	동사	sell	팔다/판매하다	sɛl		Does the supermarket sell flowers?	그 슈퍼마켓에서는 꽃도 파나요?
 1	쇼핑	동사	cost	비용이 들다/값이 나가다/가격이 얼마다/들다	kɑst	[["1","쇼핑","동사","비용이 들다/값이 나가다/가격이 얼마다/들다","물건값을 물을 때","How much does that bike cost?","저 자전거는 얼마인가요?",""],["2","직장","명사","비용/가격/경비/원가","택배 주문과 결제","The price includes the cost of delivery.","가격에 배송비가 포함되어 있어요.",""]]
-2	쇼핑/직장	명사	discount	할인	dɪˈskaʊnt		Do you offer a discount on these items?	이 물건들도 할인해 주시나요?	무엇을 할인하는지 말할 때 on을 써요.	a student discount 학생 할인
+2	쇼핑/직장	명사	discount	할인	ˈdɪskaʊnt		Do you offer a discount on these items?	이 물건들도 할인해 주시나요?	무엇을 할인하는지 말할 때 on을 써요.	a student discount 학생 할인
 2	쇼핑/직장	명사	brand	상표/브랜드	bɹænd		I use several products from this brand.	저는 이 브랜드의 제품을 여러 가지 사용해요.
 2	쇼핑/직장	명사	product	제품/상품	ˈpɹɑdəkt		I use several products from this brand.	저는 이 브랜드의 제품을 여러 가지 사용해요.
 2	쇼핑	명사	cart	카트/수레	kɑɹt		Shoppers can leave their carts by the door.	쇼핑객은 카트를 문 옆에 두고 가면 돼요.
@@ -870,7 +870,7 @@
 3	쇼핑	명사	fee	수수료/요금	fi
 2	쇼핑/직장/사회	명사	tax	세금	tæks		The total amount includes tax.	총액에는 세금이 포함돼요.
 3	쇼핑/사회	명사	value	가치/값/효용	ˈvælju	[["3","쇼핑/사회","명사","가치/값/효용","가성비를 말할 때","This pass is good value for money.","이 이용권은 가격 대비 가치가 높아요.",""],["4","감정","동사","소중히 여기다/존중하다/중시하다/가치 있게 여기다","중요하게 생각할 때","I value your opinion.","당신의 의견을 소중하게 생각해요.",""]]
-2	쇼핑/직장/사회	명사	advertisement	광고	ædˈvɝtəzmənt		I saw an advertisement for the sale online.	온라인에서 할인 행사 광고를 봤어요.	대화에서는 짧게 ad라고도 해요.
+2	쇼핑/직장/사회	명사	advertisement	광고	ˌædvɚˈtaɪzmənt		I saw an advertisement for the sale online.	온라인에서 할인 행사 광고를 봤어요.	대화에서는 짧게 ad라고도 해요.
 3	쇼핑	명사	advertising	광고 활동/광고/광고업	ˈædvɚˌtaɪzɪŋ	[["3","쇼핑","명사","광고 활동/광고/광고업","회사 예산과 홍보","We spend very little on advertising.","우리는 광고 활동에 돈을 거의 안 써요.",""],["3","직장","명사","광고/광고 활동","온라인 홍보물","Online advertising can reach a wide audience.","온라인 광고는 많은 사람에게 도달할 수 있어요.",""]]
 3	쇼핑	명사	display	진열/전시/전시물	dɪˈspleɪ	[["3","쇼핑","명사","진열/전시/전시물","매장에 놓인 물건","The shoes are on display near the door.","신발은 문 근처에 진열되어 있어요.",""],["3","기술","동사","표시하다/보여주다/나타내다","화면에 보이는 정보","The screen will display your ticket number.","화면에 대기 번호가 표시될 거예요.",""]]
 3	쇼핑/자연	명사	material	재료/소재/물질/원단/천	məˈtɪɹiəl	[["3","쇼핑/자연","명사","재료/소재/물질/원단/천","옷의 구성","What material is this coat made of?","이 코트는 무슨 소재로 만들었나요?",""],["3","학교","명사","자료/교재/학습 자료","수업 준비","The reading material is available online.","읽기 자료는 온라인에서 볼 수 있어요.",""]]
@@ -1004,7 +1004,7 @@
 2	여행	명사	journey	여행/여정	ˈdʒɝni		How was your journey home?	집까지 오는 길은 어땠어요?	한 곳에서 다른 곳까지 가는 과정에 초점을 둬요.
 2	여행	명사	traveler	여행자	ˈtɹævəlɚ		Many travelers carry a small backpack.	많은 여행자가 작은 배낭을 메고 다녀요.
 2	여행	명사	tourist	관광객	ˈtʊɹəst		Most tourists go sightseeing in the morning.	관광객 대부분은 아침에 관광을 나가요.
-2	여행	명사	sightseeing	관광	ˈsaɪtˈsiɪŋ		Most tourists go sightseeing in the morning.	관광객 대부분은 아침에 관광을 나가요.
+2	여행	명사	sightseeing	관광	ˈsaɪtˌsiɪŋ		Most tourists go sightseeing in the morning.	관광객 대부분은 아침에 관광을 나가요.
 2	여행	명사	location	위치/장소	loʊˈkeɪʃən		Please send me your exact location.	지금 계신 정확한 위치를 보내 주세요.
 1	여행/자연/사회	명사	capital	수도	ˈkæpətəl	[["1","여행/자연/사회","명사","수도","나라의 중심 도시","Seoul is the capital of South Korea.","서울은 대한민국의 수도예요.",""],["2","학교","형용사","대문자의/대문자로 된","알파벳 표기","Start your name with a capital letter.","이름의 첫 글자는 대문자로 쓰세요.",""],["4","직장","명사","자본/자금/자본금","사업을 시작할 때","We need capital to start the business.","사업을 시작하려면 자본이 필요해요.",""]]
 2	여행/자연	명사	direction	방향/지시	dɚˈɛkʃən		Which direction is the station in?	역은 어느 방향인가요?
@@ -1048,7 +1048,7 @@
 2	여행	명사	lift	승강기/리프트	lɪft	[["2","여행","명사","승강기/리프트","스키장에서 정상으로 이동","Take the lift to the top.","리프트를 타고 정상으로 올라가세요.",""],["2","건강","동사","들어 올리다/들다/올리다","무거운 상자 옮기기","Can you lift this box?","이 상자를 들어 올릴 수 있나요?",""],["2","여행","명사","태워 주기/차로 데려다주기","도착지까지 차로 이동","Could you give me a lift to the station?","역까지 태워 주시겠어요?",""]]
 2	여행	명사	elevator	엘리베이터/승강기	ˈɛləˌveɪtɚ		Let's take the elevator to the fifth floor.	엘리베이터를 타고 5층으로 가요.
 2	여행	명사	escalator	에스컬레이터	ˈɛskəˌleɪtɚ		The escalator only goes up.	이 에스컬레이터는 올라가기만 해요.
-2	여행/사회	명사	downtown	도심/시내	ˈdaʊnˈtaʊn	[["2","여행/사회","명사","도심/시내","상점과 사무실이 모인 구역","Downtown is quiet on Sundays.","일요일에는 도심이 한산해요.",""],["2","여행","부사","시내로/도심으로/시내에서","버스를 타고 이동하는 방향","We took a bus downtown.","우리는 버스를 타고 시내로 갔어요.","","","시내로 간다고 할 때 downtown 앞에 to를 쓰지 않아요.","go downtown 시내로 가다"],["3","여행/사회","형용사","도심의/시내의","중심가에 위치한 건물을 꾸밀 때","We stayed at a downtown hotel.","우리는 시내 호텔에 묵었어요.",""]]
+2	여행/사회	명사	downtown	도심/시내	ˌdaʊnˈtaʊn	[["2","여행/사회","명사","도심/시내","상점과 사무실이 모인 구역","Downtown is quiet on Sundays.","일요일에는 도심이 한산해요.",""],["2","여행","부사","시내로/도심으로/시내에서","버스를 타고 이동하는 방향","We took a bus downtown.","우리는 버스를 타고 시내로 갔어요.","","","시내로 간다고 할 때 downtown 앞에 to를 쓰지 않아요.","go downtown 시내로 가다"],["3","여행/사회","형용사","도심의/시내의","중심가에 위치한 건물을 꾸밀 때","We stayed at a downtown hotel.","우리는 시내 호텔에 묵었어요.",""]]
 2	여행/사회	명사	block	구획/블록/구역	blɑk	[["2","여행/사회","명사","구획/블록/구역","도시에서 거리를 셀 때","The library is one block away.","도서관은 한 블록 거리에 있어요.",""],["2","기술/일상","동사","막다/차단하다/가로막다","전화나 접근을 제한하는 행동","Can I block calls from this number?","이 번호에서 오는 전화를 차단할 수 있나요?",""]]
 1	여행/사회	명사	church	교회/성당	tʃɝtʃ		The church is beside the school.	교회가 학교 옆에 있어요.
 2	여행/사회	명사	temple	사원/절	ˈtɛmpəl		We visited a nearby temple at sunrise.	해 뜰 무렵 근처 사원에 들렀어요.
@@ -1088,7 +1088,7 @@
 2	여행/사회	형용사	public	공공의/공립의/공공/공적인	ˈpʌblɪk	[["2","여행/사회","형용사","공공의/공립의/공공/공적인","누구나 이용하는 장소","Is there a public library nearby?","근처에 공공 도서관이 있나요?",""],["2","사회","명사","대중/일반인/시민/일반 대중","일반 관람과 입장","The garden is open to the public.","이 정원은 일반인에게 개방돼 있어요.",""],["3","사회","형용사","공적인/공공의/공적","개인과 사회의 구분","He keeps his public and private lives separate.","그는 공적인 생활과 사생활을 구분해요.",""],["3","사회","형용사","공개된/공개적인/공개의","모두 볼 수 있는 글","Her post is public.","그녀의 게시물은 공개되어 있어요.",""]]
 2	여행/사회	형용사	private	사적인/개인의/개인적인	ˈpɹaɪvət		They had a private meeting at the palace.	그들은 궁전에서 비공개로 회의를 했어요.
 2	여행/자연	형용사	central	중심의/중앙의	ˈsɛntɹəl		Our hotel is in a central location.	우리가 묵는 호텔은 중심가에 있어요.
-2	여행	형용사	nearby	가까운/근처의	ˈnɪɹˈbaɪ		We visited a nearby temple at sunrise.	해 뜰 무렵 근처 사원에 들렀어요.
+2	여행	형용사	nearby	가까운/근처의	ˌnɪɹˈbaɪ		We visited a nearby temple at sunrise.	해 뜰 무렵 근처 사원에 들렀어요.
 2	여행/자연	형용사	round	둥근/동그란/원형의	ɹaʊnd	[["2","여행/자연","형용사","둥근/동그란/원형의","탁자의 모양","We sat at a round table.","우리는 둥근 탁자에 앉았어요.",""],["2","일상","전치사","주위를 돌아/둘레를 돌아/주위로/주위를","한 바퀴 도는 경로","The moon goes round the earth.","달은 지구 주위를 돌아요.",""]]
 2	여행	형용사	straight	똑바른/곧은	stɹeɪt		A straight road leads to the sea.	곧게 뻗은 길이 바다까지 이어져요.
 2	여행	형용사	broad	폭넓은/넓은	bɹɔd		The museum offers a broad range of tours.	박물관에서는 다양한 투어를 제공해요.	a broad range of는 폭넓고 다양한 종류를 나타내요.
@@ -1176,20 +1176,20 @@
 4	여행	명사	excursion	짧은 여행/소풍	ɪkˈskɝʒən
 4	여행	명사	expedition	탐험/원정	ˌɛkspəˈdɪʃən
 4	여행	명사	voyage	항해/긴 여행	ˈvɔɪədʒ
-4	여행	명사	navigation	항해/길 찾기	ˈnævəˈɡeɪʃən
+4	여행	명사	navigation	항해/길 찾기	ˌnævəˈɡeɪʃən
 3	여행/자연	명사	landscape	풍경/경관	ˈlændˌskeɪp
 4	여행	명사	toll	통행료	toʊl
 4	여행	명사	pedestrian	보행자	pəˈdɛstɹiən
 4	여행	명사	commuter	통근자	kəˈmjutɚ
 4	여행	명사	congestion	혼잡	kənˈdʒɛstʃən
 4	여행	명사	collision	충돌	kəˈlɪʒən
-4	여행	명사	detour	우회로	dɪˈtʊɹ
+4	여행	명사	detour	우회로	ˈditʊɹ
 4	여행	명사	shortcut	지름길/바로 가기	ˈʃɔɹtˌkʌt
 4	여행	명사	curb	연석	kɝb
 4	여행	명사	checkpoint	검문소	ˈtʃɛkˌpɔɪnt
 4	여행	명사	compartment	칸/객실	kəmˈpɑɹtmənt
 4	여행	명사	carrier	운송 업체/통신사	ˈkæɹiɚ
-4	여행	명사	upgrade	등급 향상	əpˈɡɹeɪd
+4	여행	명사	upgrade	등급 향상	ˈʌpɡɹeɪd
 4	여행	명사	facility	시설	fəˈsɪlɪti
 4	여행	명사	amenity	편의 시설	əˈmɛnəti
 4	여행	명사	voucher	이용권/상품권	ˈvaʊtʃɚ
@@ -1243,7 +1243,7 @@
 1	취미	명사	sport	스포츠/운동	spɔɹt		Soccer is my favorite sport.	제가 제일 좋아하는 운동은 축구예요.	미국 영어에서는 축구를 soccer라고 해요.
 1	취미	명사	soccer	축구	ˈsɑkɚ		Soccer is my favorite sport.	제가 제일 좋아하는 운동은 축구예요.
 1	취미	명사	football	미식축구/축구	ˈfʊtˌbɔl		A football team has eleven players on the field.	미식축구는 한 팀에 열한 명씩 경기장에 나와요.
-1	취미	명사	baseball	야구	ˈbeɪsˈbɔl		I play both baseball and basketball.	저는 야구와 농구를 둘 다 해요.
+1	취미	명사	baseball	야구	ˈbeɪsbɔl		I play both baseball and basketball.	저는 야구와 농구를 둘 다 해요.
 1	취미	명사	basketball	농구/농구공	ˈbæskətˌbɔl		I play both baseball and basketball.	저는 야구와 농구를 둘 다 해요.
 1	취미	명사	tennis	테니스	ˈtɛnəs		We played tennis on Saturday and golf on Sunday.	토요일에는 테니스를 치고 일요일에는 골프를 쳤어요.
 1	취미	명사	volleyball	배구	ˈvɑliˌbɔl		We play volleyball for fun.	우리는 재미로 배구를 해요.
@@ -1461,7 +1461,7 @@
 4	취미	명사	narrator	서술자/해설자	ˈnɛɹeɪtɚ
 4	취미	명사	cast	출연진/배우진	kæst	[["4","취미","명사","출연진/배우진","공연에 참여한 사람들","The cast took a bow.","출연진이 인사했어요.",""],["4","취미","동사","배역을 맡기다/캐스팅하다","극 중 역할","They cast him as the king.","그에게 왕 역할을 맡겼어요.",""],["4","사회","동사","던지다/행사하다/투표하다","선거에서 한 표를","Where can I cast my vote?","어디에서 투표할 수 있나요?",""]]
 4	취미	명사	subtitle	자막/부제	ˈsʌbˌtaɪtəl
-3	취미/사회	명사	costume	의상/복장	kɑˈstum
+3	취미/사회	명사	costume	의상/복장	ˈkɑstum
 4	취미	명사	venue	개최 장소/공연장	ˈvɛnju
 4	취미	명사	audition	오디션	ɑˈdɪʃən
 4	취미	명사	creativity	창의력	ˌkɹieɪˈtɪvəti
@@ -1605,7 +1605,7 @@
 2	학교/사회	형용사	general	일반적인/전반적인/대략적인/개괄적인	ˈdʒɛnɚəl	[["2","학교/사회","형용사","일반적인/전반적인/대략적인/개괄적인","구체적인 설명에 앞서","Let me give you a general idea.","대략적인 내용을 알려 드릴게요.",""],["3","사회","명사","장군","군대의 계급","The general spoke to the soldiers.","장군이 병사들에게 이야기했어요.",""]]
 2	학교/사회	형용사	similar	비슷한	ˈsɪməlɚ		Your idea is similar to mine.	네 생각은 내 생각과 비슷해.	비교하는 대상은 similar 뒤에 to로 연결해요.
 3	학교	명사	assignment	과제/임무	əˈsaɪnmənt
-3	학교	명사	essay	에세이/논술문	ɛˈseɪ
+3	학교	명사	essay	에세이/논술문	ˈɛseɪ
 2	직장	명사	task	업무/과업/할 일/임무	tæsk	[["2","직장","명사","업무/과업/할 일/임무","회사에서 맡은 일","My first task is to check the schedule.","제 첫 업무는 일정을 확인하는 거예요.",""],["3","학교","명사","과업/할 일/작업/임무/업무","과제를 나눌 때","Choose one task from the list.","목록에서 할 일 하나를 고르세요.",""]]
 3	학교	명사	lecture	강의	ˈlɛktʃɚ
 3	학교	명사	major	전공/전공 과목	ˈmeɪdʒɚ	[["3","학교","명사","전공/전공 과목","대학교에서 배울 분야","What's your major?","전공이 뭐예요?",""],["3","사회","형용사","주요한/중대한/큰/중요한","중요도의 크기","Traffic is a major problem here.","여기는 교통이 큰 문제예요.",""]]
@@ -1930,7 +1930,7 @@
 1	직장	명사	workplace	직장/일터	ˈwɝkˌpleɪs		My boss showed me around my new workplace.	상사가 새 직장을 안내해 줬어요.
 2	직장	명사	career	직업 경력/경력	kɚˈɪɹ		She began her career as a nurse.	그녀는 간호사로 직장 생활을 시작했어요.	여러 해에 걸쳐 쌓는 직업 경력을 말해요.	a career change 직업 전환
 2	직장	명사	profession	직업/전문직	pɹəˈfɛʃən		My uncle is a lawyer by profession.	삼촌의 직업은 변호사예요.	전문적인 훈련이 필요한 일을 가리킬 때 자주 써요.
-2	직장	명사	engineer	엔지니어/기술자	ˈɛndʒəˈnɪɹ		The engineer and the architect checked the plans together.	엔지니어와 건축가가 함께 설계도를 확인했어요.
+2	직장	명사	engineer	엔지니어/기술자	ˌɛndʒəˈnɪɹ		The engineer and the architect checked the plans together.	엔지니어와 건축가가 함께 설계도를 확인했어요.
 1	직장/건강	명사	dentist	치과 의사	ˈdɛntəst		I see the dentist twice a year.	저는 일 년에 두 번 치과 진료를 받아요.
 2	직장/사회	명사	lawyer	변호사	ˈlɔjɚ		I met my lawyer at her office.	저는 변호사 사무실에서 제 변호사를 만났어요.
 2	직장	명사	architect	건축가	ˈɑɹkəˌtɛkt		The engineer and the architect checked the plans together.	엔지니어와 건축가가 함께 설계도를 확인했어요.
@@ -1968,7 +1968,7 @@
 2	직장/감정	동사	accept	받아들이다/수락하다	ækˈsɛpt		I decided to accept the offer.	저는 제안을 받아들이기로 했어요.	제안이나 초대를 받아들인다고 할 때 목적어를 바로 이어 써요.
 2	직장	동사	earn	벌다	ɝn		How much do you earn a week?	일주일에 얼마나 버세요?
 2	직장	형용사	full-time	전일제의	ˈfʊlˌtaɪm		I left my part-time job to take a full-time position.	전일제로 일하려고 시간제 일을 그만뒀어요.	근무 시간을 기준으로 구분한 표현이에요.
-2	직장	형용사	part-time	시간제의	ˈpɑɹtˈtaɪm		I left my part-time job to take a full-time position.	전일제로 일하려고 시간제 일을 그만뒀어요.
+2	직장	형용사	part-time	시간제의	ˌpɑɹtˈtaɪm		I left my part-time job to take a full-time position.	전일제로 일하려고 시간제 일을 그만뒀어요.
 2	직장	형용사	weekly	매주의	ˈwikli		We have a weekly meeting on Mondays.	우리는 매주 월요일에 회의를 해요.
 2	직장	형용사	monthly	매달의	ˈmʌnθli		What's your average monthly income?	한 달 평균 소득이 얼마인가요?
 2	직장	형용사	annual	연간의	ˈænjuəl		The job offers an annual salary of sixty thousand dollars.	이 일자리의 연봉은 6만 달러예요.
@@ -2370,7 +2370,7 @@
 4	기술	동사	configure	설정하다	kənˈfɪɡjɚ
 4	기술	동사	modify	수정하다	ˈmɑdəˌfaɪ
 4	기술	동사	detect	감지하다/발견하다	dɪˈtɛkt
-4	기술	동사	convert	변환하다	ˈkɑnvɚt
+4	기술	동사	convert	변환하다	kənˈvɝt
 4	기술	동사	transmit	전송하다/전달하다	tɹænzˈmɪt
 4	기술	동사	communicate	소통하다/전달하다	kəˈmjunəˌkeɪt
 2	기술/학교	동사	register	등록하다/신청하다	ˈɹɛdʒɪstɚ	[["2","기술/학교","동사","등록하다/신청하다","행사에 참가할 때","You can register for the workshop online.","워크숍은 온라인으로 신청할 수 있어요.",""],["2","쇼핑","명사","계산대/금전 등록기","매장에서 줄을 서서 결제할 때","Please pay at the register.","계산대에서 결제해 주세요.",""]]
@@ -2399,7 +2399,7 @@
 4	기술/건강	명사	diagnosis	진단	ˌdaɪəɡˈnoʊsəs
 5	기술	명사	mechanism	작동 원리/기제	ˈmɛkəˌnɪzəm
 5	기술	명사	precision	정밀도	pɹiˈsɪʒən
-5	기술	명사	scalability	확장성	ˈskeɪləˈbɪlɪti
+5	기술	명사	scalability	확장성	ˌskeɪləˈbɪləti
 5	기술	동사	synchronize	동기화하다	ˈsɪŋkɹəˌnaɪz
 5	기술	동사	retrieve	불러오다/되찾다	ɹɪˈtɹiv
 5	기술	동사	deploy	배포하다/배치하다	dɪˈplɔɪ
@@ -2409,7 +2409,7 @@
 4	기술/건강	동사	diagnose	진단하다	ˌdaɪəɡˈnoʊs
 5	기술	동사	eliminate	제거하다	ɪˈlɪməˌneɪt
 5	기술	동사	disrupt	중단시키다/방해하다	dɪsˈɹʌpt
-5	기술	동사	compress	압축하다	ˈkɑmpɹɛs
+5	기술	동사	compress	압축하다	kəmˈpɹɛs
 5	기술	동사	render	화면에 그리다/표현하다	ˈɹɛndɚ
 5	기술	형용사	intuitive	직관적인	ˌɪnˈtuətɪv
 5	기술	형용사	sophisticated	정교한/세련된	səˈfɪstəˌkeɪtɪd
@@ -2434,7 +2434,7 @@
 0	건강	명사	face	얼굴/낯	feɪs	[["0","건강","명사","얼굴/낯","눈과 코와 입이 있는 곳","Wash your face and hands.","얼굴과 손을 씻으세요.",""],["2","일상/여행","동사","향하다/마주 보다/바라보다","창문이 어느 방향으로 나 있는지 말할 때","Our windows face the park.","우리 집 창문은 공원 쪽으로 나 있어요.",""],["3","일상/직장","동사","직면하다/마주하다/맞닥뜨리다","어려운 상황이나 문제를 겪을 때","We face a difficult choice.","우리는 어려운 선택을 앞두고 있어요.",""]]
 0	건강	명사	hair	머리카락/머리털/머리/모발	hɛɹ	[["0","건강","명사","머리카락/머리털/머리/모발","샤워 후","My hair is still wet.","아직 머리카락이 젖어 있어요.",""],["3","자연","명사","털/동물의 털/털 한 올","동물의 겉모습","The cat left hair on the sofa.","고양이 털이 소파에 묻었어요.",""]]
 0	건강	명사	eye	눈	aɪ		Close your eyes and touch your nose.	눈을 감고 코를 만져 보세요.
-0	건강	명사	ear	귀	iɹ		My ears are cold.	귀가 시려요.
+0	건강	명사	ear	귀	ɪɹ		My ears are cold.	귀가 시려요.
 0	건강	명사	nose	코	noʊz		Close your eyes and touch your nose.	눈을 감고 코를 만져 보세요.
 0	건강	명사	mouth	입	maʊθ		Open your mouth wide.	입을 크게 벌려 보세요.
 0	건강	명사	tooth	이/치아	tuθ		My first tooth fell out today.	오늘 처음으로 이가 빠졌어요.	이가 여러 개일 때는 teeth라고 해요.
@@ -2572,7 +2572,7 @@
 3	건강	명사	wheelchair	휠체어	ˈwilˌtʃɛɹ
 2	건강/자연	명사	daylight	햇빛/일광	ˈdeɪˌlaɪt		There's still enough daylight for a walk.	아직 날이 밝아서 산책할 수 있어요.
 3	건강	명사	sunburn	햇볕으로 입은 화상/일광 화상	ˈsʌnˌbɝn
-3	건강	명사	sunscreen	자외선 차단제/선크림	sənˈskɹin
+3	건강	명사	sunscreen	자외선 차단제/선크림	ˈsʌnskɹin
 3	건강	동사	heal	낫다/치유하다	hil
 3	건강	동사	recover	회복하다	ɹɪˈkʌvɚ
 3	건강	동사	treat	치료하다/대하다	tɹit
@@ -2681,7 +2681,7 @@
 4	건강	형용사	stiff	뻣뻣한/뻐근한	stɪf
 4	건강	형용사	numb	감각이 없는/무감각한	nʌm
 5	건강	명사	anatomy	해부학/신체 구조	əˈnætəmi
-5	건강	명사	abdomen	복부	æbˈdoʊmən
+5	건강	명사	abdomen	복부	ˈæbdəmən
 5	건강	명사	pelvis	골반	ˈpɛlvəs
 5	건강	명사	cartilage	연골	ˈkɑɹtələdʒ
 5	건강	명사	ligament	인대	ˈlɪɡəmənt
@@ -3100,13 +3100,13 @@
 0	일상	수사	ten	열/십/10	tɛn		The store opens at ten, not eleven.	그 가게는 열한 시가 아니라 열 시에 열어요.
 0	일상	수사	eleven	열하나/십일/11	ɪˈlɛvən		The store opens at ten, not eleven.	그 가게는 열한 시가 아니라 열 시에 열어요.
 0	일상	수사	twelve	열둘/십이/12	twɛlv		There are twelve months in a year.	일 년은 열두 달이에요.
-1	일상	수사	thirteen	열셋/십삼/13	ˈθɝˈtin		I counted thirteen blue beads.	파란 구슬 열세 개를 셌어요.
-1	일상	수사	fourteen	열넷/십사/14	ˈfɔɹˈtin		My seat is in row fourteen and yours is in row fifteen.	제 좌석은 14열이고 당신 좌석은 15열이에요.
+1	일상	수사	thirteen	열셋/십삼/13	θɝˈtin		I counted thirteen blue beads.	파란 구슬 열세 개를 셌어요.
+1	일상	수사	fourteen	열넷/십사/14	ˌfɔɹˈtin		My seat is in row fourteen and yours is in row fifteen.	제 좌석은 14열이고 당신 좌석은 15열이에요.
 1	일상	수사	fifteen	열다섯/십오/15	fɪfˈtin		My seat is in row fourteen and yours is in row fifteen.	제 좌석은 14열이고 당신 좌석은 15열이에요.
 1	일상	수사	sixteen	열여섯/십육/16	sɪkˈstin		I'm sixteen and my older brother is seventeen.	저는 열여섯 살이고 형은 열일곱 살이에요.
-1	일상	수사	seventeen	열일곱/십칠/17	ˈsɛvənˈtin		I'm sixteen and my older brother is seventeen.	저는 열여섯 살이고 형은 열일곱 살이에요.
+1	일상	수사	seventeen	열일곱/십칠/17	ˌsɛvənˈtin		I'm sixteen and my older brother is seventeen.	저는 열여섯 살이고 형은 열일곱 살이에요.
 1	일상	수사	eighteen	열여덟/십팔/18	eɪˈtin		We need eighteen chairs, but we have nineteen.	의자는 열여덟 개가 필요한데 열아홉 개가 있어요.
-1	일상	수사	nineteen	열아홉/십구/19	ˈnaɪnˈtin		We need eighteen chairs, but we have nineteen.	의자는 열여덟 개가 필요한데 열아홉 개가 있어요.
+1	일상	수사	nineteen	열아홉/십구/19	ˌnaɪnˈtin		We need eighteen chairs, but we have nineteen.	의자는 열여덟 개가 필요한데 열아홉 개가 있어요.
 1	일상	수사	twenty	스물/이십/20	ˈtwɛnti		There are twenty students in the classroom.	교실에 학생 스무 명이 있어요.
 1	일상	수사	thirty	서른/삼십/30	ˈθɝˌdi		The drive takes thirty to forty minutes.	차로 30분에서 40분 걸려요.
 1	일상	수사	forty	마흔/사십/40	ˈfɔɹti		The drive takes thirty to forty minutes.	차로 30분에서 40분 걸려요.
@@ -3731,8 +3731,8 @@
 3	사회	형용사	historic	역사적으로 중요한	hɪˈstɔɹɪk
 3	사회	형용사	native	토박이의/모국어의	ˈneɪtɪv
 3	사회	형용사	violent	폭력적인/격렬한	ˈvaɪələnt
-3	사회	형용사	worldwide	전 세계의	ˈwɝldˈwaɪd
-3	사회	형용사	overseas	해외의	ˈoʊvɚˈsiz
+3	사회	형용사	worldwide	전 세계의	ˈwɝldwaɪd
+3	사회	형용사	overseas	해외의	ˌoʊvɚˈsiz
 3	사회	형용사	various	다양한	ˈvɛɹiəs
 0	일상	명사	grandma	할머니	ˈɡɹændmɑ		I live with my grandma.	저는 할머니와 함께 살아요.
 0	일상	명사	grandpa	할아버지	ˈɡɹændˌpɑ		Hi, Grandpa!	할아버지, 안녕하세요!
@@ -3800,10 +3800,10 @@
 2	일상	부사	somewhere	어딘가에	ˈsʌmˌwɛɹ		Let's go somewhere quiet.	우리 조용한 데로 가자.	somewhere를 꾸미는 형용사는 뒤에 와요.	somewhere warm 따뜻한 곳
 2	일상/여행	부사	anywhere	어디든/어디에나/어디라도	ˈɛniˌwɛɹ	[["2","일상/여행","부사","어디든/어디에나/어디라도","원하는 장소를 자유롭게 고를 수 있을 때","You can sit anywhere you like.","마음에 드는 곳 어디든 앉아도 돼요.",""],["2","일상/여행","부사","어딘가에/어딘가로/어디에","행선지가 있는지 물어볼 때","Are you going anywhere this weekend?","이번 주말에 어디 가세요?",""],["2","일상","부사","아무 데도/어디에도/아무 곳에도","찾아봐도 물건이 보이지 않을 때","I can't find my keys anywhere.","열쇠를 아무 데서도 못 찾겠어요.",""]]
 2	일상	부사	nowhere	아무 데도/어디에도	ˈnoʊˌwɛɹ		There was nowhere to sit on the bus.	버스에 앉을 자리가 전혀 없었어요.	nowhere만으로 부정의 뜻이 나요.	nowhere to go 갈 곳이 없는
-2	일상	부사	downstairs	아래층으로/아래층에서	ˈdaʊnˈstɛɹz		I'll wait for you downstairs.	아래층에서 기다릴게요.	장소와 방향 모두 나타내서 go downstairs라고 해요.
+2	일상	부사	downstairs	아래층으로/아래층에서	ˌdaʊnˈstɛɹz		I'll wait for you downstairs.	아래층에서 기다릴게요.	장소와 방향 모두 나타내서 go downstairs라고 해요.
 2	일상	부사	upstairs	위층으로/위층에서	əpˈstɛɹz		I left my phone upstairs.	위층에 휴대폰을 두고 왔어요.	위층으로 이동할 때도 써요.	come upstairs 위층으로 올라오다
 2	일상	부사	indoors	실내에서/실내로	ˈɪnˌdɔɹz		We stayed indoors all afternoon.	오후 내내 실내에 있었어요.	부사로는 끝에 s가 붙어요. 명사 앞에 쓰는 형용사는 indoor예요.	an indoor pool 실내 수영장
-2	일상	부사	outdoors	야외에서/야외로	ˈaʊtˈdɔɹz		I'd rather eat outdoors today.	오늘은 야외에서 먹고 싶어요.	밖에서 하는 활동을 꾸밀 때는 outdoor를 써요.	outdoor activities 야외 활동
+2	일상	부사	outdoors	야외에서/야외로	ˌaʊtˈdɔɹz		I'd rather eat outdoors today.	오늘은 야외에서 먹고 싶어요.	밖에서 하는 활동을 꾸밀 때는 outdoor를 써요.	outdoor activities 야외 활동
 2	일상/여행	부사	ahead	앞으로/앞에/전방에	əˈhɛd	[["2","일상/여행","부사","앞으로/앞에/전방에","시선이 향한 방향에 있는 거리","The station is just ahead.","역이 바로 앞에 있어요.",""],["2","일상/직장","부사","미리/앞서서","일어날 일에 대비할 때","Let's plan ahead for the trip.","여행 계획을 미리 세우자.",""],["3","취미","부사","앞서서/앞서/이기고","경기에서 점수가 더 높을 때","Our team is two points ahead.","우리 팀이 2점 앞서고 있어요.",""]]
 2	일상	부사	forward	앞으로/앞쪽으로	ˈfɔɹwɚd	[["2","일상","부사","앞으로/앞쪽으로","바라보는 방향으로 몸을 움직일 때","Please take one step forward.","한 걸음 앞으로 나와 주세요.",""],["3","직장/기술","동사","전달하다/전송하다/전달해 주다","받은 이메일을 다른 사람에게 보낼 때","Could you forward that email to me?","그 이메일을 저에게 전달해 주시겠어요?",""],["3","취미","명사","공격수/포워드","농구에서 선수의 포지션을 말할 때","She plays forward on our basketball team.","그녀는 우리 농구팀에서 포워드로 뛰어요.",""]]
 2	일상	부사	backward	뒤로/거꾸로	ˈbækwɚd		Take one step backward.	한 걸음 뒤로 물러서세요.	미국에서는 방향을 말할 때 backward와 backwards를 둘 다 써요.
@@ -3908,68 +3908,68 @@
 2	일상	동사	spill	쏟다/흘리다	spɪl		I spilled coffee on my shirt.	셔츠에 커피를 쏟았어요.	미국에서는 과거형으로 spilled를 주로 쓰고, spilt도 쓰여요.
 2	일상	동사	shut	닫다/닫히다	ʃʌt	[["2","일상","동사","닫다/닫히다","문이나 창문이 더는 열려 있지 않게 할 때","Could you shut the window?","창문 좀 닫아 주시겠어요?",""],["2","일상","형용사","닫힌/문을 닫은/감은","눈을 감고 있는 상태","Keep your eyes shut for a moment.","잠시 눈을 감고 있어요.",""]]
 2	일상	동사	greet	인사하다/맞이하다	ɡɹit		The host greeted us at the door.	주인이 문 앞에서 우리를 반갑게 맞이했어요.	greet 다음에 인사를 받는 사람을 바로 붙여요.	greet a guest 손님을 맞이하다
-3	일상	명사	occasion	경우/행사	əˈkeɪʒən
-3	일상	명사	possibility	가능성	ˌpɑsəˈbɪləˌti
-3	일상	명사	favor	부탁/호의	ˈfeɪvɚ
-3	일상	명사	weakness	약점	ˈwiknəs
-3	일상	명사	excuse	변명/이유	ɪkˈskjus
-3	일상	명사	trick	속임수/요령	tɹɪk
-3	일상	명사	greeting	인사/인사말	ˈɡɹitɪŋ
-3	일상	명사	chat	잡담/대화	tʃæt
-3	일상	명사	silence	침묵/고요	ˈsaɪləns
-3	일상	명사	saying	속담/격언	ˈseɪɪŋ
-3	일상	명사	disagreement	의견 차이/불일치	dɪsəˈɡɹimənt
+3	일상	명사	occasion	경우/행사	əˈkeɪʒən		What's the occasion?	오늘 무슨 특별한 일이라도 있어요?	평소와 달리 멋을 냈거나 특별한 음식을 준비했을 때 건네는 말이에요.	on this occasion 이번에는
+3	일상	명사	possibility	가능성	ˌpɑsəˈbɪləˌti		Is there any possibility of meeting a little earlier?	조금 더 일찍 만날 수 있을까요?	가능한지 조심스럽게 물어볼 때 of 뒤에 동명사를 이어요.
+3	일상	명사	favor	부탁/호의	ˈfeɪvɚ		Could you do me a favor and hold the door?	부탁 하나만 할게요. 문 좀 잡아 주시겠어요?	상대방에게 부탁할 때는 do me a favor를 써요.	Can I ask you a favor? 부탁 하나 해도 될까요?
+3	일상	명사	weakness	약점	ˈwiknəs		My biggest weakness is saying yes too often.	제 가장 큰 약점은 너무 자주 부탁을 받아 준다는 거예요.
+3	일상	명사	excuse	변명/이유	ɪkˈskjus		Being tired is no excuse for being rude.	피곤하다고 해서 무례하게 굴어도 되는 건 아니에요.	명사 excuse는 끝소리가 /s/예요. 변명할 수 없는 행동은 no excuse for 뒤에 이어요.
+3	일상	명사	trick	속임수/요령	tɹɪk		I thought the free offer was a trick.	공짜로 준다는 말이 속임수인 줄 알았어요.	무언가를 잘하는 요령을 뜻할 때도 써요.	What's the trick? 비결이 뭐예요?
+3	일상	명사	greeting	인사/인사말	ˈɡɹitɪŋ		She gave me a warm greeting at the door.	그녀는 문 앞에서 나를 반갑게 맞아 줬어요.
+3	일상	명사	chat	잡담/대화	tʃæt		Do you have time for a quick chat?	잠깐 얘기할 시간 있어요?	짧고 편한 대화를 제안할 때 a quick chat을 써요.	Let's have a chat. 얘기 좀 나눠요.
+3	일상	명사	silence	침묵/고요	ˈsaɪləns		We sat in silence for a moment.	우리는 잠시 말없이 앉아 있었어요.	in silence는 아무 말 없이 조용히 있다는 뜻이에요.
+3	일상	명사	saying	속담/격언	ˈseɪɪŋ		You know the old saying about practice, right?	연습에 관한 그 옛말 알죠?	옛말을 인용할 때 As the saying goes로 말을 시작할 수 있어요.
+3	일상	명사	disagreement	의견 차이/불일치	dɪsəˈɡɹimənt		We had a small disagreement about where to eat.	우리는 어디서 먹을지를 두고 의견이 조금 달랐어요.	의견이 다른 주제는 about이나 over 뒤에 말해요.
 3	일상/직장	명사	matter	문제/일/사안	ˈmætɚ	[["3","일상/직장","명사","문제/일/사안","논의할 안건","It's a private matter.","개인적인 일이에요.",""],["3","감정/사회","동사","중요하다/상관이 있다/의미가 있다","가치나 영향에 관해","Your ideas matter to us.","여러분의 의견은 저희에게 중요해요.",""]]
-3	일상	명사	surroundings	주위 환경	sɚˈaʊndɪŋz
-3	일상	명사	relation	관계	ɹiˈleɪʃən
-3	일상	명사	adulthood	성인기	əˈdʌltˌhʊd
-3	일상	명사	bride	신부	bɹaɪd
-3	일상	명사	groom	신랑	ɡɹum
-3	일상	명사	honeymoon	신혼여행	ˈhʌniˌmun
-3	일상	명사	birthplace	출생지/고향	ˈbɝθˌpleɪs
-3	일상	명사	hometown	고향	ˈhoʊmˌtaʊn
-3	일상	명사	stranger	낯선 사람	ˈstɹeɪndʒɚ
-3	일상	명사	newcomer	새로 온 사람	ˈnuˌkʌmɚ
-3	일상	명사	cyclist	자전거를 타는 사람	ˈsaɪkəlɪst
-3	일상	명사	motorist	운전자	ˈmoʊtɚɪst
-3	일상	명사	expert	전문가	ˈɛkspɚt
-3	일상	명사	appearance	외모/모습	əˈpɪɹəns
-3	일상	명사	beauty	아름다움	ˈbjuti
-3	일상	명사	activity	활동	ækˈtɪvəti
-3	일상	형용사	lively	활기찬	ˈlaɪvli
-3	일상	형용사	handsome	잘생긴	ˈhænsəm
-3	일상	형용사	good-looking	잘생긴/멋진	ˈɡʊdˌlʊkɪŋ
-3	일상	형용사	ugly	못생긴/추한	ˈʌɡli
-3	일상	형용사	slim	날씬한	slɪm
-3	일상	형용사	curly	곱슬곱슬한	ˈkɝli
-3	일상	형용사	blond	금발의	blɑnd
-3	일상	형용사	bald	대머리의	bɔld
-3	일상	형용사	elder	나이가 더 많은/손위의	ˈɛldɚ
-3	일상	형용사	married	결혼한/기혼의	ˈmɛɹid
-3	일상	형용사	unlikely	가능성이 낮은	ənˈlaɪkli
-3	일상	형용사	uncertain	불확실한	ənˈsɝtən
-3	일상	형용사	unnecessary	불필요한	ənˈnɛsəˌsɛɹi
-3	일상	형용사	unknown	알려지지 않은	ənˈnoʊn
-3	일상	형용사	unable	할 수 없는	əˈneɪbəl
-3	일상	형용사	unavailable	이용할 수 없는	ˌʌnəˈveɪləbəl
-3	일상	형용사	unfriendly	불친절한	ənˈfɹɛndli
-3	일상	형용사	aware	알고 있는/의식하는	əˈwɛɹ
+3	일상	명사	surroundings	주위 환경	sɚˈaʊndɪŋz		It took me a few days to get used to my new surroundings.	새 환경에 익숙해지기까지 며칠 걸렸어요.	주위 환경을 뜻할 때는 보통 복수형으로 써요.
+3	일상	명사	relation	관계	ɹiˈleɪʃən		I don't see any relation between the two events.	저는 두 사건 사이에 어떤 연관이 있는지 모르겠어요.	두 대상 간의 관계는 between A and B로 나타내요.
+3	일상	명사	adulthood	성인기	əˈdʌltˌhʊd		Their friendship lasted well into adulthood.	두 사람의 우정은 어른이 되고도 한참 이어졌어요.
+3	일상	명사	bride	신부	bɹaɪd		The bride and groom thanked everyone for coming.	신랑 신부가 와 주신 모든 분께 감사 인사를 했어요.	영어에서는 보통 bride를 groom보다 앞에 말해요.
+3	일상	명사	groom	신랑	ɡɹum		The bride and groom thanked everyone for coming.	신랑 신부가 와 주신 모든 분께 감사 인사를 했어요.
+3	일상	명사	honeymoon	신혼여행	ˈhʌniˌmun		Where did you go on your honeymoon?	신혼여행은 어디로 다녀왔어요?	go on a honeymoon은 신혼여행을 떠난다는 말이에요.
+3	일상	명사	birthplace	출생지/고향	ˈbɝθˌpleɪs		My birthplace is Busan, but I think of Seoul as my hometown.	태어난 곳은 부산이지만 고향은 서울이라고 생각해요.	birthplace는 태어난 곳이고 hometown은 자라거나 고향으로 여기는 곳이에요.
+3	일상	명사	hometown	고향	ˈhoʊmˌtaʊn		My birthplace is Busan, but I think of Seoul as my hometown.	태어난 곳은 부산이지만 고향은 서울이라고 생각해요.
+3	일상	명사	stranger	낯선 사람	ˈstɹeɪndʒɚ		A stranger helped me find my bag.	모르는 분이 가방 찾는 걸 도와줬어요.
+3	일상	명사	newcomer	새로 온 사람	ˈnuˌkʌmɚ		As a newcomer, I had a lot of questions.	저는 새로 온 사람이라 궁금한 게 많았어요.	새로운 모임이나 지역에 막 들어온 사람을 뜻해요.
+3	일상	명사	cyclist	자전거를 타는 사람	ˈsaɪkəlɪst		The motorist waited for the cyclist to pass.	운전자는 자전거를 타는 사람이 지나갈 때까지 기다렸어요.	자동차 운전자는 motorist, 자전거 이용자는 cyclist라고 해요.
+3	일상	명사	motorist	운전자	ˈmoʊtɚɪst		The motorist waited for the cyclist to pass.	운전자는 자전거를 타는 사람이 지나갈 때까지 기다렸어요.
+3	일상	명사	expert	전문가	ˈɛkspɚt		I'm no expert, but that sounds like a good idea.	전문가는 아니지만 괜찮은 생각 같아요.	I'm no expert는 자기 의견을 겸손하게 꺼낼 때 쓸 수 있어요.
+3	일상	명사	appearance	외모/모습	əˈpɪɹəns		You can't judge a person by their appearance.	사람을 겉모습만 보고 판단할 수는 없어요.	성별을 밝히지 않을 때 한 사람도 their로 받을 수 있어요.
+3	일상	명사	beauty	아름다움	ˈbjuti		I was struck by the beauty of the garden.	정원의 아름다움에 깊은 인상을 받았어요.	be struck by는 어떤 특징이 마음에 강하게 와닿았다는 뜻이에요.
+3	일상	명사	activity	활동	ækˈtɪvəti		What's your favorite outdoor activity?	가장 좋아하는 야외 활동이 뭐예요?
+3	일상	형용사	lively	활기찬	ˈlaɪvli		The market gets lively after dark.	어두워지면 시장에 활기가 돌아요.	get 뒤에 형용사가 오면 상태의 변화를 나타내요.
+3	일상	형용사	handsome	잘생긴	ˈhænsəm		You look handsome in that suit.	그 정장을 입으니 멋져 보여요.
+3	일상	형용사	good-looking	잘생긴/멋진	ˈɡʊdˌlʊkɪŋ		Everyone says my brother is good-looking.	다들 제 남동생이 잘생겼대요.	사람의 외모가 보기 좋다는 뜻으로 성별에 관계없이 쓸 수 있어요.
+3	일상	형용사	ugly	못생긴/추한	ˈʌɡli		Who put that ugly lamp in the hallway?	누가 저 못생긴 램프를 복도에 놨어요?	사람의 외모에 직접 쓰면 상처를 줄 수 있는 표현이에요.
+3	일상	형용사	slim	날씬한	slɪm		This jacket has a slim, straight cut.	이 재킷은 폭이 좁고 일자로 떨어지는 디자인이에요.	옷의 폭이나 물건의 두께가 얇을 때도 써요.
+3	일상	형용사	curly	곱슬곱슬한	ˈkɝli		My cousin has curly blond hair.	제 사촌은 금발에 곱슬머리예요.	머리 모양을 먼저 말하고 그 뒤에 색을 붙여요.
+3	일상	형용사	blond	금발의	blɑnd		My cousin has curly blond hair.	제 사촌은 금발에 곱슬머리예요.
+3	일상	형용사	bald	대머리의	bɔld		My uncle went bald in his thirties.	삼촌은 서른이 넘어서 머리가 벗겨졌어요.	go bald는 머리카락이 빠져 대머리가 되다는 뜻이에요.
+3	일상	형용사	elder	나이가 더 많은/손위의	ˈɛldɚ		I'm the elder of the two sisters.	자매 둘 중 제가 언니예요.	가족 중 나이가 더 많은 쪽을 나타내요. 일상에서는 older도 자주 써요.
+3	일상	형용사	married	결혼한/기혼의	ˈmɛɹid		How long have you been married?	결혼하신 지 얼마나 됐어요?	기간을 물을 때는 결혼한 상태를 나타내는 be married를 써요.	get married 결혼하다
+3	일상	형용사	unlikely	가능성이 낮은	ənˈlaɪkli		It's unlikely that we'll finish before lunch.	점심 전에 끝낼 가능성은 낮아요.	It’s unlikely that 뒤에 일어날 가능성이 낮은 일을 말해요.
+3	일상	형용사	uncertain	불확실한	ənˈsɝtən		I'm still uncertain about the date.	아직 날짜가 확실하지 않아요.	확신이 없는 대상은 about 뒤에 말해요.
+3	일상	형용사	unnecessary	불필요한	ənˈnɛsəˌsɛɹi		Let's leave out any unnecessary details.	불필요한 세부 사항은 빼요.	leave out은 무언가를 제외한다는 뜻이에요.
+3	일상	형용사	unknown	알려지지 않은	ənˈnoʊn		The cause of the noise is still unknown.	소음의 원인은 아직 밝혀지지 않았어요.
+3	일상	형용사	unable	할 수 없는	əˈneɪbəl		I'm afraid I'm unable to join you tonight.	죄송하지만 오늘 저녁에는 함께할 수 없어요.	be unable to 다음에 할 수 없는 일을 덧붙여요.	I can't make it tonight. 오늘 저녁엔 못 가요.
+3	일상	형용사	unavailable	이용할 수 없는	ˌʌnəˈveɪləbəl		The room is unavailable until Friday.	금요일 전에는 그 방을 쓸 수 없어요.	사람이 시간을 내기 어렵거나 물건을 이용할 수 없을 때 써요.
+3	일상	형용사	unfriendly	불친절한	ənˈfɹɛndli		I hope I didn't seem unfriendly.	제가 쌀쌀맞게 보이지는 않았으면 좋겠어요.
+3	일상	형용사	aware	알고 있는/의식하는	əˈwɛɹ		Were you aware of the change in plans?	계획이 바뀐 거 알고 계셨어요?	be aware of 뒤에는 명사, be aware that 뒤에는 문장을 이어요.
 3	일상	형용사	separate	분리된/별개의/따로 떨어진	ˈsɛpəɹət	[["3","일상","형용사","분리된/별개의/따로 떨어진","서로 다른 공간","We work in separate rooms.","우리는 각자 다른 방에서 일해요.","ˈsɛpəɹət"],["3","일상","동사","분리하다/나누다","빨래 정리","Separate the towels from the clothes.","수건과 옷을 분리하세요.","ˈsɛpəɹeɪt"]]
-3	일상	형용사	usual	평소의	ˈjuʒəwəl
-3	일상	형용사	unique	독특한/유일한	juˈnik
-3	일상	형용사	spare	여분의/남는	spɛɹ
-3	일상	형용사	entire	전체의	ɪnˈtaɪɚ
+3	일상	형용사	usual	평소의	ˈjuʒəwəl		Let's meet at the usual place.	늘 만나는 곳에서 봐요.	서로 아는 익숙한 장소를 말할 때 the usual place를 써요.	I'll have the usual. 늘 먹던 걸로 주세요.
+3	일상	형용사	unique	독특한/유일한	juˈnik		Every neighborhood has its own unique character.	동네마다 나름의 독특한 분위기가 있어요.
+3	일상	형용사	spare	여분의/남는	spɛɹ		Do you have a spare key?	혹시 여분의 열쇠 있어요?	시간과 함께 쓰면 여가를 뜻해요.	in my spare time 여가 시간에
+3	일상	형용사	entire	전체의	ɪnˈtaɪɚ		We spent the entire day at the beach.	우리는 하루 종일 해변에 있었어요.	the entire day와 the whole day는 비슷한 뜻이에요.
 3	일상	형용사	perfect	완벽한/더할 나위 없는	ˈpɝfɛkt	[["3","일상","형용사","완벽한/더할 나위 없는","조건이 모두 맞을 때","It's a perfect day for a picnic.","소풍 가기에 더없이 좋은 날이에요.","ˈpɝfɛkt","","형용사는 첫 음절에 힘을 줘요. 기술을 다듬다는 뜻의 동사는 뒤쪽에 힘을 줘요.",""],["5","학교/취미","동사","완성하다/완벽하게 다듬다/숙달하다","기술을 계속 연습할 때","She spent years trying to perfect her technique.","그녀는 기술을 완벽하게 다듬으려고 여러 해 동안 노력했어요.","pɚˈfɛkt"]]
-3	일상	형용사	useless	쓸모없는	ˈjusləs
-3	일상	형용사	tough	힘든/질긴	tʌf
-3	일상	형용사	ideal	이상적인	aɪˈdil
-3	일상	형용사	sharp	날카로운	ʃɑɹp
-3	일상	형용사	dull	무딘/지루한	dʌl
-3	일상	형용사	broken	고장 난/깨진	ˈbɹoʊkən
-3	일상	형용사	messy	지저분한/어질러진	ˈmɛsi
-3	일상	형용사	neat	깔끔한/단정한	nit
-3	일상	형용사	golden	금빛의	ˈɡoʊldən
-3	일상	형용사	colorful	다채로운/알록달록한	ˈkʌlɚfəl
+3	일상	형용사	useless	쓸모없는	ˈjusləs		This remote is useless without batteries.	이 리모컨은 건전지가 없으면 쓸모가 없어요.
+3	일상	형용사	tough	힘든/질긴	tʌf		It's been a tough week.	이번 주는 참 힘들었어요.	어려운 일을 겪는 사람에게 That sounds tough라고 공감할 수 있어요.
+3	일상	형용사	ideal	이상적인	aɪˈdil		Sunday morning would be ideal for me.	저는 일요일 아침이 가장 좋겠어요.	원하는 시간이나 조건을 부드럽게 제안할 때 쓸 수 있어요.
+3	일상	형용사	sharp	날카로운	ʃɑɹp		This knife used to be sharp, but now it's dull.	이 칼은 예전에 잘 들었는데 지금은 무뎌졌어요.	칼날이 잘 들면 sharp, 무디면 dull이라고 해요.
+3	일상	형용사	dull	무딘/지루한	dʌl		This knife used to be sharp, but now it's dull.	이 칼은 예전에 잘 들었는데 지금은 무뎌졌어요.
+3	일상	형용사	broken	고장 난/깨진	ˈbɹoʊkən		Could you take a look at this broken zipper?	이 고장 난 지퍼 좀 봐 주시겠어요?
+3	일상	형용사	messy	지저분한/어질러진	ˈmɛsi		My desk gets messy fast, but yours always looks neat.	제 책상은 금세 지저분해지는데 당신 책상은 늘 깔끔하네요.	yours는 앞에서 말한 your desk를 대신해요.
+3	일상	형용사	neat	깔끔한/단정한	nit		My desk gets messy fast, but yours always looks neat.	제 책상은 금세 지저분해지는데 당신 책상은 늘 깔끔하네요.
+3	일상	형용사	golden	금빛의	ˈɡoʊldən		The setting sun filled the room with golden light.	지는 해가 방 안을 금빛으로 가득 채웠어요.	golden은 금빛을 묘사할 때 자주 써요.
+3	일상	형용사	colorful	다채로운/알록달록한	ˈkʌlɚfəl		The walls were covered with colorful posters.	벽에는 알록달록한 포스터가 가득 붙어 있었어요.
 2	감정	형용사	joyful	기쁨에 찬/즐거운	ˈdʒɔɪfəl		It was a joyful day for our family.	우리 가족에게는 기쁨이 가득한 하루였어요.	기쁨을 뜻하는 joy에 -ful이 붙었어요.
 2	감정	형용사	gloomy	우울한/침울한/울적한	ˈɡlumi	[["2","감정","형용사","우울한/침울한/울적한","나쁜 소식을 듣고 기운이 없을 때","I felt gloomy after hearing the news.","그 소식을 듣고 울적했어요.",""],["2","자연/일상","형용사","어둑한/흐린/어두컴컴한","햇빛이 비치지 않는 날씨","We woke up to a gloomy sky.","아침에 일어나 보니 하늘이 잔뜩 흐렸어요.",""]]
 2	감정	형용사	thrilled	아주 신이 난/정말 기쁜/신이 난/신난/매우 기쁜	θɹɪld		I'm thrilled to be here.	여기 오게 돼서 정말 기뻐요.	매우 반갑거나 신나는 일을 말할 때 뒤에 to와 동사를 이을 수 있어요.	thrilled to meet you 만나서 정말 기쁜
@@ -4026,7 +4026,7 @@
 4	감정	형용사	empathetic	공감 능력이 있는/공감하는	ˌɛmpəˈθɛtɪk
 4	감정	형용사	talkative	말이 많은/수다스러운	ˈtɔkətɪv
 4	감정	형용사	observant	관찰력이 좋은/주의 깊은	əbˈzɝvənt
-4	감정	형용사	outspoken	거침없이 말하는/솔직한	ˈaʊtˈspoʊkən
+4	감정	형용사	outspoken	거침없이 말하는/솔직한	ˌaʊtˈspoʊkən
 4	감정	형용사	reserved	내성적인/말수가 적은	ɹɪˈzɝvd
 4	감정	형용사	impulsive	충동적인/즉흥적인	ˌɪmˈpʌlsɪv
 4	감정	형용사	bossy	남에게 이래라저래라 하는/고압적인	ˈbɔsi
@@ -4058,10 +4058,10 @@
 3	직장	동사	reveal	드러내다/공개하다	ɹɪˈvil
 3	직장	동사	seek	찾다/구하다	sik
 3	직장	동사	exclude	제외하다/빼다	ɪkˈsklud
-3	기술	동사	detach	떼어 내다/분리하다	ˈdɪˌtætʃ
+3	기술	동사	detach	떼어 내다/분리하다	dɪˈtætʃ
 3	학교	동사	forbid	금지하다/허락하지 않다	fɚˈbɪd
 3	학교	동사	comprehend	이해하다/파악하다	ˌkɑmpɹiˈhɛnd
-3	학교	동사	recall	기억해 내다/떠올리다	ˈɹiˌkɔl
+3	학교	동사	recall	기억해 내다/떠올리다	ɹɪˈkɑl
 4	사회	동사	possess	소유하다/지니다	pəˈzɛs
 4	사회	동사	consent	동의하다/승낙하다	kənˈsɛnt
 4	사회	동사	conceal	숨기다/감추다	kənˈsil
@@ -4078,14 +4078,14 @@
 2	일상	동사	kneel	무릎을 꿇다/무릎 꿇다	nil		She knelt down to tie her son's shoes.	그녀는 아들의 신발 끈을 묶어 주려고 무릎을 꿇었어요.	맨 앞 k는 묵음이에요. 과거형은 knelt와 kneeled를 모두 써요.
 2	일상	동사	stink	악취가 나다/고약한 냄새가 나다	stɪŋk		The kitchen stank of burnt toast.	주방에 토스트 탄 냄새가 진동했어요.	stink of 뒤에 고약한 냄새의 원인을 말할 수 있어요.
 2	일상	동사	misunderstand	오해하다/잘못 이해하다	ˌmɪsəndɚˈstænd		I think I misunderstood the question.	제가 질문을 잘못 이해한 것 같아요.	mis-를 붙이면 ‘잘못’이라는 의미가 더해져요. 과거형은 misunderstood예요.	Don't misunderstand me. 오해하지 마세요.
-3	일상	동사	swear	맹세하다/선서하다	swɛɹ
-3	일상	동사	bet	내기를 걸다/내기하다	bɛt
-3	일상	동사	cling	달라붙다/매달리다	klɪŋ
-3	일상	동사	awaken	깨우다	əˈweɪkən
-3	일상	동사	bless	축복하다	blɛs
-3	일상	동사	weave	짜다/엮다	wiv
-3	일상	동사	strike	치다/때리다	stɹaɪk
-3	일상	동사	bind	묶다/결속하다	baɪnd
+3	일상	동사	swear	맹세하다/선서하다	swɛɹ		I swear I left my glasses right here.	정말로 안경을 바로 여기에 뒀다니까요.	회화에서는 I swear로 자기가 하는 말이 사실임을 강조하기도 해요.
+3	일상	동사	bet	내기를 걸다/내기하다	bɛt		I'll bet you a dollar that he'll be late.	그가 늦는다는 데 1달러 걸게요.	금액 없이 I bet으로 시작하면 그럴 거라고 확신하는 말이 되기도 해요.
+3	일상	동사	cling	달라붙다/매달리다	klɪŋ		My wet shirt clung to my back.	젖은 셔츠가 등에 달라붙었어요.	cling to 뒤에 달라붙는 대상을 말해요. 과거형은 clung이에요.
+3	일상	동사	awaken	깨우다	əˈweɪkən		A sudden noise awakened me.	갑작스러운 소리에 잠에서 깼어요.	일상 대화에서는 woke me up도 자연스러워요.
+3	일상	동사	bless	축복하다	blɛs		The priest blessed the couple.	신부님이 두 사람을 축복했어요.	재채기한 사람에게는 짧게 Bless you라고 인사하기도 해요.
+3	일상	동사	weave	짜다/엮다	wiv		My grandmother wove this basket by hand.	할머니가 이 바구니를 손으로 직접 엮으셨어요.	재료를 엮거나 천을 짠다는 뜻일 때 과거형은 wove예요.
+3	일상	동사	strike	치다/때리다	stɹaɪk		The clock struck twelve just as we arrived.	우리가 도착하자마자 시계가 열두 시를 쳤어요.	시계가 시각을 알리며 울릴 때 strike를 쓸 수 있어요.
+3	일상	동사	bind	묶다/결속하다	baɪnd		She bound the letters together with a ribbon.	그녀는 편지들을 리본으로 한데 묶었어요.	여럿을 묶을 때 bind them together처럼 써요.
 3	학교	동사	retell	다시 이야기하다/다시 말하다	ɹiˈtɛl
 3	학교	동사	rewrite	다시 쓰다/고쳐 쓰다	ɹiˈɹaɪt
 3	학교	동사	proofread	교정하다/교열하다/오자를 확인하다	ˈpɹufˌɹid		I'll proofread your report after lunch.	점심 후에 보고서의 오탈자를 확인해 줄게요.	read와 마찬가지로 과거형과 과거분사는 끝부분을 /ɹɛd/로 발음해요.		글의 오탈자
@@ -4235,7 +4235,7 @@
 2	일상	부사	seriously	진지하게/심각하게	ˈsɪɹiəsli		Please take this seriously.	이 문제를 진지하게 받아들여 주세요.	take와 seriously 사이에 중요하게 여길 대상을 넣어요.
 2	일상	부사	unusually	평소와 달리/유난히	ənˈjuˌʒuəli		The bus was unusually quiet today.	오늘 버스 안은 평소와 달리 조용했어요.	보통 때와 다른 정도를 강조해요.
 2	일상	부사	fully	완전히/충분히	ˈfʊli		Is your phone fully charged?	휴대폰 충전 다 됐어요?	fully charged는 충전이 끝난 상태예요.
-3	일상	부사	genuinely	진심으로/진정으로	ˈdʒɛnjəwənli
+3	일상	부사	genuinely	진심으로/진정으로	ˈdʒɛnjəwənli		I'm genuinely happy for you.	일이 잘돼서 저도 진심으로 기뻐요.	다른 사람에게 좋은 일이 생겼을 때 happy for you라고 해요.
 1	일상	동사	suppose	생각하다/추측하다	səˈpoʊz		I suppose you're right.	네 말이 맞는 것 같아.	단정하지 않고 조심스럽게 의견을 말할 때 I suppose를 써요.
 1	일상	동사	rely	의존하다/의지하다	ɹɪˈlaɪ		You can rely on me.	저를 믿고 의지해도 돼요.	의지하는 대상은 rely on 뒤에 놓아요.
 2	일상/학교/기술	명사	advance	발전/진보/전진	ədˈvæns	[["2","일상/학교/기술","명사","발전/진보/전진","기술이 한 단계 나아질 때","This is a big advance in battery design.","배터리 설계에서 큰 발전이에요.",""],["3","일상/취미","동사","나아가다/진출하다/전진하다","경기에서 다음 단계로 갈 때","The winners advance to the final.","승자들은 결승에 진출해요.",""]]
@@ -4246,14 +4246,14 @@
 2	일상	명사	sandcastle	모래성	ˈsændˌkæsəl		Let's build a sandcastle on the beach.	해변에서 모래성을 쌓자.	모래성을 쌓을 때는 build를 써요.
 2	일상	형용사	noticeable	눈에 띄는/두드러지는	ˈnoʊtəsəbəl		There was a noticeable change in her voice.	그녀의 목소리에 눈에 띄는 변화가 있었어요.	눈으로 본 것뿐 아니라 귀로 느낄 만큼 뚜렷한 차이에도 써요.
 2	일상	형용사	dusty	먼지투성이인/먼지가 많은	ˈdʌsti		The shelves were old and dusty.	선반은 낡고 먼지가 잔뜩 쌓여 있었어요.	명사 dust에 -y를 붙이면 먼지가 많은 상태를 나타내요.
-3	일상	동사	devote	바치다/쏟다	dɪˈvoʊt
-3	일상	동사	expire	만료되다/기한이 끝나다	ɪkˈspaɪɹ
-3	일상	동사	persist	계속되다/지속되다	pɚˈsɪst
-3	일상	동사	fade	색이 바래다/희미해지다	feɪd
-3	일상	동사	fulfill	이행하다/충족하다	fʊlˈfɪl
-3	일상	동사	isolate	고립시키다/격리하다	ˈaɪsəˌleɪt
-3	일상	동사	refresh	기분을 상쾌하게 하다/새로 고치다	ɹɪˈfɹɛʃ
-3	일상	동사	furnish	가구를 비치하다/제공하다	ˈfɝnɪʃ
+3	일상	동사	devote	바치다/쏟다	dɪˈvoʊt		I'd like to devote more time to reading.	독서에 시간을 더 쓰고 싶어요.	devote 뒤에 쏟는 시간이나 노력을 말하고 to 뒤에 대상이나 활동을 붙여요.
+3	일상	동사	expire	만료되다/기한이 끝나다	ɪkˈspaɪɹ		My passport expires next month.	제 여권은 다음 달에 만료돼요.	유효 기간이 정해져 있을 때 미래의 일에도 현재형을 쓸 수 있어요.	expiration date 만료일
+3	일상	동사	persist	계속되다/지속되다	pɚˈsɪst		If the problem persists, please let us know.	문제가 계속되면 알려 주세요.	문제나 상황이 사라지지 않고 이어질 때 써요.
+3	일상	동사	fade	색이 바래다/희미해지다	feɪd		The blue curtains faded in the sun.	파란 커튼이 햇볕에 색이 바랬어요.	소리나 기억이 점점 희미해질 때도 fade를 써요.
+3	일상	동사	fulfill	이행하다/충족하다	fʊlˈfɪl		She fulfilled her promise to call every Sunday.	그녀는 일요일마다 전화하겠다는 약속을 지켰어요.	약속이나 의무를 이행한다는 뜻이에요.	keep a promise 약속을 지키다
+3	일상	동사	isolate	고립시키다/격리하다	ˈaɪsəˌleɪt		Try not to isolate yourself when you're stressed.	스트레스를 받을 때 혼자만 있으려 하지 마세요.	isolate yourself는 스스로 다른 사람과 거리를 둔다는 뜻이에요.
+3	일상	동사	refresh	기분을 상쾌하게 하다/새로 고치다	ɹɪˈfɹɛʃ		A quick walk outside refreshed me.	잠깐 밖에서 걷고 나니 기분이 상쾌해졌어요.	I felt refreshed처럼 기분이 개운해졌다고 말할 수도 있어요.
+3	일상	동사	furnish	가구를 비치하다/제공하다	ˈfɝnɪʃ		How much did it cost to furnish the apartment?	아파트에 가구를 들이는 데 얼마 들었어요?	공간을 목적어로 쓰면 그곳에 가구를 갖춰 놓는다는 뜻이에요.
 4	일상	형용사	unacceptable	받아들일 수 없는/용납할 수 없는	ˌʌnækˈsɛptəbəl
 1	기술	명사	TV	텔레비전/티브이	ˌtiˈvi		Can you turn down the TV volume?	텔레비전 소리를 좀 줄여 줄래요?
 1	기술	명사	Wi-Fi	와이파이/무선 인터넷	ˈwaɪˌfaɪ		Is there free Wi-Fi here?	여기 무료 와이파이가 있나요?
@@ -4269,7 +4269,7 @@
 2	기술	명사	font	글꼴/폰트	fɑnt		I changed the font but kept the layout.	글꼴만 바꾸고 배치는 그대로 뒀어요.	글꼴의 크기는 font size라고 해요.
 2	기술	명사	layout	배치/레이아웃	ˈleɪˌaʊt		I changed the font but kept the layout.	글꼴만 바꾸고 배치는 그대로 뒀어요.
 2	기술	명사	clipboard	클립보드/임시 저장 영역	ˈklɪpˌbɔɹd		I copied the link to the clipboard.	링크를 클립보드에 복사했어요.	복사해 둔 내용을 붙여 넣을 때는 paste를 써요.
-2	기술	명사	router	공유기/라우터	ˈɹutɚ		The router is next to the TV.	공유기는 TV 옆에 있어요.	기기들을 네트워크에 연결해 주는 장치예요.	a wireless router 무선 공유기
+2	기술	명사	router	공유기/라우터	ˈɹaʊtɚ		The router is next to the TV.	공유기는 TV 옆에 있어요.	기기들을 네트워크에 연결해 주는 장치예요.	a wireless router 무선 공유기
 2	기술	명사	projector	프로젝터/영사기	pɹəˈdʒɛktɚ		Can you connect my laptop to the projector?	제 노트북을 프로젝터에 연결해 줄 수 있어요?	connect A to B는 A를 B에 연결한다는 뜻이에요.
 2	기술	명사	spreadsheet	스프레드시트/표 계산 문서	ˈspɹɛdˌʃit		I put the travel costs in a spreadsheet.	여행 경비를 스프레드시트에 입력했어요.	행과 열로 나뉜 표에 자료를 입력하고 계산할 수 있어요.
 2	직장	명사	binder	바인더/서류철	ˈbaɪndɚ		Keep these forms in the blue binder.	이 서류들은 파란 서류철에 보관하세요.	종이에 구멍을 뚫어 고리로 묶어 두는 서류철을 가리켜요.
@@ -4278,7 +4278,7 @@
 2	직장	명사	shipment	발송/배송/화물	ˈʃɪpmənt		Our first shipment arrived this morning.	오늘 아침에 첫 배송 물량이 도착했어요.	한 번에 보내는 물건들을 통틀어 말할 때도 써요.	track a shipment 배송을 조회하다
 2	직장	명사	kickoff	시작/착수	ˈkɪˌkɔf		The project kickoff is next Monday.	프로젝트 시작일은 다음 주 월요일이에요.	명사는 kickoff 한 단어로 쓰고 시작한다는 동작은 kick off로 띄어 써요.
 2	직장	명사	follow-up	후속 조치/추가 확인	ˈfɑloʊˌʌp		Let's schedule a follow-up for next week.	다음 주에 후속 일정을 잡죠.	처음 만남이나 조치 뒤에 이어지는 일을 말해요.	a follow-up meeting 후속 회의
-2	직장	명사	coworker	직장 동료/동료	ˈkoʊˈwɝkɚ		A coworker showed me around the office.	직장 동료가 사무실을 안내해 줬어요.	함께 일하는 사람을 가리켜요.	a former coworker 예전 직장 동료
+2	직장	명사	coworker	직장 동료/동료	ˈkoʊˌwɝkɚ		A coworker showed me around the office.	직장 동료가 사무실을 안내해 줬어요.	함께 일하는 사람을 가리켜요.	a former coworker 예전 직장 동료
 2	직장/사회	명사	claim	주장/단언	kleɪm	[["2","직장/사회","명사","주장/단언","근거가 있는지 검토할 내용","What evidence supports that claim?","그 주장을 뒷받침하는 근거가 뭔가요?",""],["3","쇼핑/직장","명사","청구/청구서/청구권","피해 보상을 위한 서류","I filed an insurance claim.","보험금을 청구했어요.",""],["3","사회","동사","주장하다/단언하다","사실임을 내세울 때","They claim the report is accurate.","그들은 그 보고서가 정확하다고 주장해요.",""],["3","여행/쇼핑","동사","찾다/수령하다/되찾다","수하물을 돌려받을 때","Where can I claim my bags?","어디서 짐을 찾을 수 있나요?",""]]
 2	직장/학교	명사	figure	수치/숫자	ˈfɪɡjɚ	[["2","직장/학교","명사","수치/숫자","통계 표를 읽을 때","That figure includes tax.","그 수치에는 세금이 포함돼요.",""],["3","사회","명사","인물/유명 인사","특정 분야에서 큰 역할을 한 사람","She was a key figure in the movement.","그녀는 그 운동의 핵심 인물이었어요.",""],["3","학교","명사","그림/도표/도형","교과서에서 번호를 붙인 자료","Look at the figure below.","아래 그림을 보세요.",""],["3","일상","동사","생각하다/판단하다/짐작하다","미국식 대화에서 나름대로 내린 결론","I figure we have an hour left.","한 시간 정도 남은 것 같아요.",""]]
 3	직장	명사	technician	기술자/기사	tɛkˈnɪʃən
@@ -4434,11 +4434,11 @@
 2	사회	형용사	regional	지역의/지역적인	ˈɹidʒənəl		The train connects three regional airports.	그 열차는 지방 공항 세 곳을 연결해요.	특정 지역과 관련이 있음을 나타낼 때 써요.
 2	사회	형용사	after-school	방과 후의/방과 후	ˌæftɚˈskul		I joined an after-school music club.	방과 후 음악 동아리에 가입했어요.	명사 앞에서는 보통 after-school로 연결하고 시간만 나타낼 때는 after school로 띄어 써요.
 2	사회	형용사	neutral	중립적인/중립의	ˈnutɹəl		I tried to stay neutral in the debate.	토론에서 중립을 지키려고 했어요.	어느 쪽의 편도 들지 않을 때 stay neutral이라고 해요.
-2	사회	형용사	long-term	장기적인/장기간의	ˈlɔŋˈtɝm		We need a long-term plan for the park.	공원에 대한 장기 계획이 필요해요.	명사를 꾸밀 때는 long-term으로 연결해요.	in the long term 장기적으로
+2	사회	형용사	long-term	장기적인/장기간의	ˌlɔŋˈtɝm		We need a long-term plan for the park.	공원에 대한 장기 계획이 필요해요.	명사를 꾸밀 때는 long-term으로 연결해요.	in the long term 장기적으로
 3	사회	형용사	inclusive	포용적인/모두를 아우르는	ˌɪnˈklusɪv
 3	사회	형용사	civic	시민의/시민 사회의	ˈsɪvɪk
-3	사회	형용사	widespread	널리 퍼진/광범위한	ˈwaɪdˈspɹɛd
-4	사회	형용사	intergenerational	세대 간의/세대를 아우르는	ˌɪntɚˈdʒɛnɚˈeɪʃənəl
+3	사회	형용사	widespread	널리 퍼진/광범위한	ˌwaɪdˈspɹɛd
+4	사회	형용사	intergenerational	세대 간의/세대를 아우르는	ˌɪntɚdʒɛnəˈɹeɪʃənəl
 4	사회	형용사	debatable	논란의 여지가 있는/논쟁의 여지가 있는	dəˈbeɪtəbəl
 4	사회	형용사	understated	절제된/과장하지 않은	ˈʌndɚˌsteɪtɪd
 4	사회	동사	endorse	공개적으로 지지하다/지지하다	ɛnˈdɔɹs
@@ -4525,7 +4525,7 @@
 3	쇼핑	명사	dispute	분쟁/다툼	dɪspˈjut
 3	쇼핑	명사	overpayment	초과 지급액	ˈoʊvɚˌpeɪmənt
 3	쇼핑	명사	penalty	위약금/벌금	ˈpɛnəlti
-3	쇼핑	명사	surcharge	추가 요금	sɚˈtʃɑɹdʒ
+3	쇼핑	명사	surcharge	추가 요금	ˈsɝtʃɑɹdʒ
 3	쇼핑	명사	pricing	가격 책정	ˈpɹaɪsɪŋ
 3	쇼핑	명사	affordability	가격 적정성/지불 가능성	əˌfɔɹdəˈbɪləti
 3	쇼핑	명사	downside	단점/불리한 면	ˈdaʊnˌsaɪd
@@ -4544,7 +4544,7 @@
 3	쇼핑	명사	preorder	예약 주문	ˌpɹiˈɔɹdɚ
 3	쇼핑	명사	backorder	재입고 대기 주문	ˈbækˌɔɹdɚ
 3	쇼핑	명사	stockpile	비축품/비축량	ˈstɑkˌpaɪl
-3	쇼핑	명사	overstock	과잉 재고	ˈoʊvɚˈstɑk
+3	쇼핑	명사	overstock	과잉 재고	ˈoʊvɚstɑk
 3	쇼핑	명사	inspection	검사/점검	ˌɪnˈspɛkʃən
 4	쇼핑	명사	merchandising	상품 기획/판매 촉진	ˈmɝtʃənˌdaɪzɪŋ
 4	쇼핑	명사	endorsement	홍보 모델 활동/지지	ɛnˈdɔɹsmənt
@@ -4564,7 +4564,7 @@
 4	쇼핑	명사	valuation	가치 평가/평가액	væljuˈeɪʃən
 4	쇼핑	명사	allocation	할당/배정	ˌæləˈkeɪʃən
 4	쇼핑	명사	deficit	적자	ˈdɛfəsət
-4	쇼핑	명사	overhead	간접비/관리비	ˈoʊvɚˈhɛd
+4	쇼핑	명사	overhead	간접비/관리비	ˈoʊvɚhɛd
 4	쇼핑	명사	consignment	위탁 판매/탁송품	kənˈsaɪnmənt
 4	쇼핑	명사	fulfillment	주문 이행/처리	fʊlˈfɪlmənt
 4	쇼핑	명사	traceability	이력 추적 가능성	ˌtɹeɪsəˈbɪlɪti
@@ -4670,7 +4670,7 @@
 3	쇼핑	명사	fringe	술 장식	fɹɪndʒ
 3	쇼핑	명사	yarn	뜨개실/실	jɑɹn
 3	쇼핑	명사	silhouette	윤곽/실루엣	ˌsɪləˈwɛt
-3	쇼핑	명사	brooch	브로치/장식 핀	bɹutʃ
+3	쇼핑	명사	brooch	브로치/장식 핀	bɹoʊtʃ
 3	쇼핑	명사	clasp	걸쇠/잠금쇠	klæsp
 3	쇼핑	명사	trademark	등록 상표/상표	ˈtɹeɪdˌmɑɹk
 1	쇼핑	형용사	striped	줄무늬가 있는	stɹaɪpt		Do you like the striped skirt or the polka-dot one?	줄무늬 치마와 물방울무늬 치마 중 어느 게 좋아요?
@@ -4696,7 +4696,7 @@
 2	쇼핑	형용사	worthless	가치 없는/쓸모없는	ˈwɝθləs		The old ticket is worthless now, but I still keep it.	그 오래된 표는 이젠 가치가 없지만 아직도 간직하고 있어요.	worth에 -less를 붙여 가치가 없다고 표현해요.
 2	쇼핑	형용사	luxurious	호화로운/고급스러운	ləɡˈʒɝiəs		We spent one night in a luxurious hotel.	우리는 호화로운 호텔에서 하룻밤을 보냈어요.	시설이나 분위기가 무척 고급스러울 때 써요.
 2	쇼핑	형용사	secondhand	중고의/남이 쓰던	ˈsɛkəndˌhænd		I bought a secondhand bike from a neighbor.	이웃에게 중고 자전거를 샀어요.	다른 사람이 먼저 쓰던 물건이라는 뜻이에요.
-2	쇼핑	형용사	handmade	손으로 만든/수제의	ˈhændˈmeɪd		She sells handmade soap at the market.	그녀는 시장에서 수제 비누를 팔아요.	by hand로 손수 만들었다는 뜻을 형용사 하나로 표현해요.
+2	쇼핑	형용사	handmade	손으로 만든/수제의	ˌhændˈmeɪd		She sells handmade soap at the market.	그녀는 시장에서 수제 비누를 팔아요.	by hand로 손수 만들었다는 뜻을 형용사 하나로 표현해요.
 2	쇼핑	형용사	brand-new	완전히 새것인/새로 산	ˈbɹændˌnu		These shoes look brand-new after a good cleaning.	깨끗이 닦았더니 이 신발이 완전히 새것 같아요.	new보다 더 강조해서 새것이라고 할 때 써요.
 3	쇼핑	형용사	chic	세련된/멋진	ʃik
 3	쇼핑	형용사	elegant	우아한/고상한	ˈɛləɡənt
@@ -4989,7 +4989,7 @@
 5	기술	명사	compilation	컴파일/편집	ˌkɑmpəˈleɪʃən
 5	기술	명사	aggregation	집계/종합	ˌæɡɹəˈɡeɪʃən
 5	기술	명사	diagnostics	진단 절차/진단 도구	ˌdaɪəɡˈnɑstɪks
-5	기술	명사	workaround	임시 해결책/우회 방법	ˈwɝkɚˈaʊnd
+5	기술	명사	workaround	임시 해결책/우회 방법	ˈwɝkɚaʊnd
 5	기술	명사	fallback	대체 수단/예비책	ˈfɔlˌbæk
 5	기술	명사	vulnerability	취약성/약점	ˌvʌlnɚəˈbɪlɪti
 5	기술	명사	mitigation	완화/경감	ˌmɪtɪˈɡeɪʃən
@@ -5006,7 +5006,7 @@
 3	기술	동사	discard	버리다/폐기하다	dɪˈskɑɹd
 3	기술	동사	duplicate	복제하다/복사하다	ˈdupləˌkeɪt
 3	기술	동사	encode	부호화하다/인코딩하다	ɛnˈkoʊd
-3	기술	동사	extract	추출하다	ˈɛkˌstɹækt
+3	기술	동사	extract	추출하다	ɪkˈstɹækt
 3	기술	동사	fetch	가져오다/불러오다	fɛtʃ
 3	기술	동사	initialize	초기화하다	ˌɪˈnɪʃəˌlaɪz
 3	기술	동사	merge	합치다/병합하다	mɝdʒ
@@ -5076,7 +5076,7 @@
 5	기술	동사	stabilize	안정시키다	ˈsteɪbəˌlaɪz
 5	기술	동사	subdivide	세분하다/다시 나누다	ˌsʌbdəˈvaɪd
 5	기술	동사	truncate	잘라 내다/길이를 줄이다	ˈtɹʌŋˌkeɪt
-5	기술	동사	underestimate	과소평가하다	ˈʌndɚˈɛstəˌmeɪt
+5	기술	동사	underestimate	과소평가하다	ˌʌndɚˈɛstəˌmeɪt
 5	기술	동사	utilize	활용하다/이용하다	ˈjutəˌlaɪz
 3	기술	형용사	automated	자동화된	ˈɔtəˌmeɪtɪd
 3	기술	형용사	customizable	맞춤 설정할 수 있는	ˈkʌstəˌmaɪzəbəl
@@ -5097,7 +5097,7 @@
 3	기술	형용사	visual	시각적인	ˈvɪʒəwəl
 4	기술	형용사	abnormal	비정상적인/이상한	æbˈnɔɹməl
 4	기술	형용사	adaptive	적응형의/순응하는	əˈdæptɪv
-4	기술	형용사	asynchronous	비동기식의	ˈeɪˈsɪŋkɹənəs
+4	기술	형용사	asynchronous	비동기식의	eɪˈsɪŋkɹənəs
 4	기술	형용사	binary	이진법의/둘로 나뉜	ˈbaɪnɚi
 4	기술	형용사	biometric	생체 인식의/생체 측정의	ˌbaɪəˈmɛtɹək
 4	기술	형용사	comparable	비교할 만한/비슷한	ˈkɑmpɚəbəl
@@ -5265,7 +5265,7 @@
 3	사회	명사	toddler	걸음마를 배우는 아이/유아	ˈtɑdlɚ
 3	사회	명사	youngster	어린이/청소년	ˈjʌŋstɚ
 3	사회	명사	adolescent	청소년/사춘기 아이	ˌædəˈlɛsənt
-3	사회	명사	retiree	은퇴자/퇴직자	ɹiˈtaɪˈɹi
+3	사회	명사	retiree	은퇴자/퇴직자	ɹɪˈtaɪɹi
 3	사회	명사	pensioner	연금 수령자	ˈpɛnʃənɚ
 3	사회	명사	guardian	보호자/후견인	ˈɡɑɹdiən
 3	사회	명사	orphan	고아	ˈɔɹfən
@@ -5380,7 +5380,7 @@
 4	사회	명사	revolution	혁명	ˌɹɛvəˈluʃən
 4	사회	명사	revolt	반란/봉기	ɹɪˈvoʊlt
 4	사회	명사	rebellion	반란/저항	ɹɪˈbɛljən
-4	사회	명사	uprising	봉기/반란	əˈpɹaɪzɪŋ
+4	사회	명사	uprising	봉기/반란	ˈʌpˌɹaɪzɪŋ
 4	사회	명사	riot	폭동/소요	ˈɹaɪət
 4	사회	명사	sanction	제재/제재 조치/처벌	ˈsæŋkʃən	[["4","사회","명사","제재/제재 조치/처벌","규정 위반에 대한 불이익","The league can impose a sanction for breaking the rules.","연맹은 규정 위반에 대해 제재를 가할 수 있어요.",""],["5","사회/직장","명사","승인/인가/허가","공식적으로 동의를 얻을 때","The plan has the board's sanction.","계획이 이사회의 승인을 받았어요.",""],["5","사회/직장","동사","승인하다/허가하다/인가하다","기관에서 새로운 사업을 받아들일 때","The committee agreed to sanction the project.","위원회는 사업을 승인하기로 했어요.",""],["5","사회","동사","제재하다/처벌하다","규칙을 어긴 조직에 불이익을 줄 때","The board may sanction teams that break the rules.","이사회는 규칙을 어긴 팀을 제재할 수 있어요.",""]]
 4	사회	명사	embargo	금수 조치/통상 금지	ɛmˈbɑɹɡoʊ
@@ -5391,7 +5391,7 @@
 4	사회	명사	civilian	민간인	səˈvɪljən
 4	사회	명사	casualty	사상자/피해자	ˈkæʒəwəlti
 4	사회	명사	truce	휴전/중지	tɹus
-4	사회	명사	ceasefire	휴전/정전	ˈsisˈfaɪɚ
+4	사회	명사	ceasefire	휴전/정전	ˈsisfaɪɚ
 4	사회	명사	reconciliation	화해/조정	ˌɹɛkənˌsɪliˈeɪʃən
 4	사회	명사	reconstruction	재건/복원	ˌɹikənˈstɹʌkʃən
 4	사회	명사	reunification	재통일/통일	ɹiˌunəfəˈkeɪʃən
@@ -5504,7 +5504,7 @@
 5	감정	형용사	self-conscious	남의 시선을 의식하는/자의식이 강한	ˌsɛlfˈkɑnʃəs
 5	감정	형용사	self-critical	자기 비판적인	ˌsɛlfˈkɹɪtɪkəl
 5	감정	형용사	self-confident	자신감 있는	ˌsɛlfˈkɑnfədənt
-5	감정	형용사	self-centered	자기중심적인	ˈsɛlfˈsɛntɚd
+5	감정	형용사	self-centered	자기중심적인	ˌsɛlfˈsɛntɚd
 5	감정	형용사	selfless	사심 없는/이타적인	ˈsɛlfləs
 5	감정	형용사	indecisive	결정을 잘 못하는/우유부단한	ˌɪndɪˈsaɪsɪv
 5	감정	형용사	regretful	후회하는	ɹɪˈɡɹɛtfəl
@@ -5576,7 +5576,7 @@
 4	감정	부사	deliberately	일부러/의도적으로	dɪˈlɪbɚətli
 4	감정	부사	barely	간신히/거의 못	ˈbɛɹli
 4	감정	부사	slightly	약간/조금	ˈslaɪtli
-4	감정	부사	somewhat	다소/어느 정도	ˈsʌmˈwʌt
+4	감정	부사	somewhat	다소/어느 정도	ˈsʌmwʌt
 4	감정	부사	roughly	대략/거칠게	ˈɹʌfli
 4	감정	부사	uncomfortably	불편하게/거북하게	ənˈkʌmfɚtəbli
 4	감정	부사	bitterly	몹시/쓰라리게	ˈbɪtɚli
@@ -5617,7 +5617,7 @@
 5	감정	형용사	dismayed	당혹스러운/실망한	dɪˈsmeɪd
 5	감정	형용사	bittersweet	기쁘면서도 슬픈/달콤쌉싸름한	ˈbɪtɚˌswit
 5	감정	형용사	tactful	요령 있는/사려 깊은	ˈtæktfəl
-5	감정	형용사	overdue	기한이 지난	ˈoʊvɚˈdu
+5	감정	형용사	overdue	기한이 지난	ˌoʊvɚˈdu
 5	감정	형용사	inclined	마음이 기우는/하는 경향이 있는	ˌɪnˈklaɪnd
 5	감정	형용사	perplexed	난처한/갈피를 못 잡는	pɚˈplɛkst
 5	감정	형용사	withdrawn	내성적인/말이 없어진	wɪθˈdɹɔn
@@ -5725,7 +5725,7 @@
 4	사회	형용사	judicial	사법의/재판의	dʒuˈdɪʃəl
 4	사회	형용사	constitutional	헌법의/합헌인	ˌkɑnstəˈtuʃənəl
 4	사회	형용사	federal	연방의	ˈfɛdɚəl
-4	사회	형용사	nationwide	전국적인	ˈneɪʃənˈwaɪd
+4	사회	형용사	nationwide	전국적인	ˌneɪʃənˈwaɪd
 4	사회	형용사	provincial	지방의/주의	pɹəˈvɪnʃəl
 4	사회	형용사	proposed	제안된	pɹəˈpoʊzd
 4	사회	형용사	lawful	합법적인/적법한	ˈlɔfəl
@@ -5879,7 +5879,7 @@
 4	사회	명사	closure	폐쇄/폐회	ˈkloʊʒɚ
 4	사회	명사	livelihood	생계	ˈlaɪvliˌhʊd
 4	사회	명사	zoning	용도 지역 지정	ˈzoʊnɪŋ
-4	사회	명사	relocation	이전/이주	ˌɹiˈloʊˈkeɪʃən
+4	사회	명사	relocation	이전/이주	ˌɹiloʊˈkeɪʃən
 4	사회	명사	homeland	조국/고국	ˈhoʊmˌlænd
 4	사회	동사	appoint	임명하다	əˈpɔɪnt
 4	사회	동사	nominate	지명하다/추천하다	ˈnɑmənət
@@ -5955,7 +5955,7 @@
 5	사회	형용사	systemic	제도 전반에 걸친/구조적인	sɪˈstɛmɪk
 5	사회	형용사	equitable	공평한/형평에 맞는	ˈɛkwətəbəl
 5	사회	형용사	privileged	특권을 가진	ˈpɹɪvlədʒd
-5	사회	형용사	underprivileged	혜택을 받지 못한	ˈʌndɚˈpɹɪvlədʒd
+5	사회	형용사	underprivileged	혜택을 받지 못한	ˌʌndɚˈpɹɪvəlɪdʒd
 5	사회	형용사	disadvantaged	불리한 처지의/취약한	dɪsədˈvæntɪdʒd
 5	사회	형용사	dominant	지배적인	ˈdɑmənənt
 5	사회	형용사	sweeping	전면적인/광범위한	ˈswipɪŋ
@@ -5982,7 +5982,7 @@
 6	사회	명사	nepotism	친족 등용/족벌주의	ˈnɛpəˌtɪzəm
 6	사회	명사	patriotism	애국심	ˈpeɪtɹiəˌtɪzəm
 6	사회	명사	partisanship	당파성	ˈpɑɹtəzənˌʃɪp
-6	사회	명사	grassroots	풀뿌리 대중/일반 시민	ˈɡɹæsˈɹuts
+6	사회	명사	grassroots	풀뿌리 대중/일반 시민	ˈɡɹæsɹuts
 6	사회	명사	impeachment	탄핵	ˌɪmˈpitʃmənt
 6	사회	명사	dissident	반체제 인사/반정부 인사	ˈdɪsədənt
 6	사회	명사	assimilation	동화/융화	əˌsɪməˈleɪʃən
@@ -6243,7 +6243,7 @@
 3	직장	명사	trainer	교육 담당자	ˈtɹeɪnɚ
 3	직장	명사	maid	가사 도우미	meɪd
 3	직장	명사	recruiter	채용 담당자	ɹɪˈkɹutɚ
-3	직장	명사	trainee	연수생	ˈtɹeɪˈni
+3	직장	명사	trainee	연수생	ˌtɹeɪˈni
 3	직장	명사	workday	근무일	ˈwɝkˌdeɪ
 3	직장	명사	lunchroom	구내식당	ˈlʌntʃˌɹum
 3	직장	명사	storeroom	창고	ˈstɔɹˌɹum
@@ -6341,7 +6341,7 @@
 4	직장	형용사	upcoming	다가오는	ˈʌpˌkʌmɪŋ
 4	직장	형용사	ongoing	진행 중인	ˈɑnˌɡoʊɪŋ
 4	직장	형용사	adequate	충분한	ˈædəkwət
-4	직장	형용사	worthwhile	가치가 있는	ˈwɝθˈwaɪl
+4	직장	형용사	worthwhile	가치가 있는	ˌwɝθˈwaɪl
 4	직장	형용사	achievable	달성할 수 있는	əˈtʃivəbəl
 4	직장	형용사	limited	제한된	ˈlɪmətəd
 4	직장	형용사	indispensable	없어서는 안 될	ˌɪndɪˈspɛnsəbəl
@@ -6395,13 +6395,13 @@
 4	직장	명사	timekeeping	근무 시간 관리	ˈtaɪmˌkipɪŋ
 4	직장	명사	networking	인맥 형성	ˈnɛˌtwɝkɪŋ
 4	직장	명사	mentoring	멘토링/지도	ˈmɛntɚɪŋ
-4	직장	명사	standby	대기 상태	ˈstændˈbaɪ
+4	직장	명사	standby	대기 상태	ˈstændbaɪ
 4	직장	명사	shipper	화주/발송인	ˈʃɪpɚ
 4	직장	명사	leasing	임대	ˈlisɪŋ
 4	직장	명사	marketplace	시장	ˈmɑɹkətˌpleɪs
 4	직장	명사	bankruptcy	파산	ˈbæŋkɹəpsi
 4	직장	명사	downturn	경기 침체	ˈdaʊnˌtɝn
-4	직장	명사	upturn	경기 회복	əpˈtɝn
+4	직장	명사	upturn	경기 회복	ˈʌptɝn
 4	직장	명사	recession	경기 침체	ɹɪˈsɛʃən
 4	직장	명사	renter	세입자	ˈɹɛntɚ
 4	직장	명사	estate	부동산	ɪˈsteɪt
@@ -6455,7 +6455,7 @@
 5	직장	명사	slowdown	둔화	ˈsloʊˌdaʊn
 5	직장	명사	downfall	몰락	ˈdaʊnˌfɔl
 5	직장	명사	competency	역량	ˈkɑmpətɪnsi
-5	직장	명사	franchisee	가맹점주	ˈfɹænˌtʃaɪˈzi
+5	직장	명사	franchisee	가맹점주	ˌfɹæntʃaɪˈzi
 5	직장	명사	conglomerate	복합 기업	kənˈɡlɑmɚət
 5	직장	명사	synergy	상승 효과	ˈsɪnɚdʒi
 5	직장	명사	liaison	연락 담당자	liˈeɪˌzɑn
@@ -6500,7 +6500,7 @@
 5	직장	동사	capitalize	자본화하다	ˈkæpətəˌlaɪz
 5	직장	동사	innovate	혁신하다	ˈɪnəˌveɪt
 5	직장	동사	steer	이끌다	stɪɹ
-5	직장	동사	exploit	활용하다	ˈɛkˌsplɔɪt
+5	직장	동사	exploit	활용하다	ɪkˈsplɔɪt
 5	직장	형용사	understaffed	인력이 부족한	ˌʌndɚˈstæft
 5	직장	형용사	gross	공제 전의/총액의	ɡɹoʊs
 5	직장	형용사	net	공제 후의/순액의	nɛt
@@ -6607,7 +6607,7 @@
 4	학교	명사	encyclopedia	백과사전	ɪnˌsaɪkləˈpidiə
 4	학교	명사	classification	분류	ˌklæsəfəˈkeɪʃən
 4	학교	명사	adviser	지도 교사	ædˈvaɪzɚ
-4	학교	명사	preschool	유치원	pɹiˈskul
+4	학교	명사	preschool	유치원	ˈpɹiskul
 4	학교	명사	measurement	측정/측정값	ˈmɛʒɚmənt
 4	학교	명사	addition	덧셈	əˈdɪʃən
 4	학교	명사	multiplication	곱셈	ˌmʌltəpləˈkeɪʃən
@@ -6615,7 +6615,7 @@
 4	학교	명사	algebra	대수학	ˈældʒəbɹə
 4	학교	명사	calculus	미적분학	ˈkælkjələs
 4	학교	명사	illustration	삽화	ˌɪləˈstɹeɪʃən
-4	학교	명사	engineering	공학	ˈɛndʒəˈnɪɹɪŋ
+4	학교	명사	engineering	공학	ˌɛndʒəˈnɪɹɪŋ
 4	학교	명사	ecology	생태학	ɪˈkɑlədʒi
 4	학교	명사	humanities	인문학	hjuˈmænɪtiz
 4	학교	명사	linguist	언어학자	ˈlɪŋɡwɪst
@@ -6679,7 +6679,7 @@
 6	기술	동사	underpin	뒷받침하다	ˈʌndɚˌpɪn
 6	기술	형용사	imperceptible	알아차리기 어려운/감지하기 어려운	ˌɪmpɚˈsɛptɪbəl
 6	기술	형용사	irrecoverable	복구할 수 없는	ˌɪɹəˈkʌvɚəbəl
-6	기술	형용사	downstream	후속 단계의/하류의	ˈdaʊnˈstɹim
+6	기술	형용사	downstream	후속 단계의/하류의	ˌdaʊnˈstɹim
 6	기술	형용사	intrusive	침해적인/거슬리는	ˌɪnˈtɹusɪv
 6	기술	형용사	spurious	허위의/겉보기에만 그럴듯한	ˈspjʊɹiəs
 6	기술	형용사	latent	잠재된	ˈleɪtənt

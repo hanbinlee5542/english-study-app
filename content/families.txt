@@ -93,7 +93,6 @@ say saying
 sun sunlit
 surround surroundings
 learn learned
-survive survived
 care caring
 close closed
 thrill thrilled
@@ -151,3 +150,16 @@ wear worn
 wrinkle wrinkled
 wire wired
 roam roaming
+program programming
+code coding
+encode encoding
+decode decoding
+automate automated
+hide hidden
+miss missing
+protect protected
+share shared
+embed embedded
+integrate integrated
+constrain constrained
+distribute distributed

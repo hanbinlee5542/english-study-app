@@ -10,7 +10,12 @@ const phonemes={
 async function source(name){
  return (await readFile('content/'+name+'.txt','utf8')).split(/\r?\n/).filter(l=>l&&!l.startsWith('#'))
 }
-const corrections=new Map((await source('pronunciation')).map(row=>row.split(' ')))
+const corrections=new Map()
+for(const row of await source('pronunciation')){
+ const [head,sound,...extra]=row.split(' ')
+ if(!head||!sound||extra.length||corrections.has(head)||!/[aeiouæɑɔəɚɛɝɪʊʌ]/u.test(sound))throw Error('Check pronunciation '+row)
+ corrections.set(head,sound)
+}
 function pronunciation(word){
  if(corrections.has(word))return corrections.get(word)
  const sound=Object.hasOwn(dictionary,word)&&dictionary[word]
@@ -110,11 +115,14 @@ for(const [term,{word,variants}] of index){
 const family=new Map()
 for(const row of await source('families')){
  const [head,...forms]=row.toLowerCase().split(' ')
+ if(!forms.length)throw Error('Empty inflection family '+head)
  for(const word of [head,...forms]){
+  if(!seen.has(word))throw Error('Unknown family member '+word)
   if(family.has(word))throw Error('Conflicting families for '+word)
   family.set(word,head)
  }
 }
+for(const word of corrections.keys())if(!index.has(word))throw Error('Unknown pronunciation '+word)
 const primaryGrade=new Map()
 for(const word of seen.keys()){
  const id=family.get(word)??word

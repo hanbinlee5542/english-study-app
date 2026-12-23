@@ -4888,3 +4888,345 @@
 3	기술	명사	customization	맞춤 설정	ˌkʌstəməˈzeɪʃən
 3	기술	명사	personalization	개인화/개인 맞춤 설정	ˌpɝsənələˈzeɪʃən
 3	기술	명사	visibility	가시성/공개 범위	ˌvɪzəˈbɪlɪti
+2	기술	명사	domain	도메인/영역	doʊˈmeɪn
+2	기술	명사	keyword	검색어/키워드	ˈkiˌwɝd
+2	기술	명사	pop-up	팝업 창	ˈpɑpˌʌp
+2	기술	명사	checkbox	확인란/체크박스	ˈtʃɛkˌbɑks
+2	기술	명사	drop-down	드롭다운 메뉴/펼침 목록	ˈdɹɑpˌdaʊn
+2	기술	명사	slider	슬라이더/조절 막대	ˈslaɪdɚ
+2	기술	명사	toggle	전환 버튼/토글	ˈtɑɡəl
+2	기술	명사	indicator	표시기/지표	ˈɪndəˌkeɪtɚ
+2	기술	명사	preview	미리 보기	ˈpɹiˌvju
+2	기술	명사	template	서식/템플릿/견본	ˈtɛmplət
+2	기술	명사	orientation	방향/화면 방향	ˌɔɹiɛnˈteɪʃən
+2	기술	명사	gesture	손동작/제스처	ˈdʒɛstʃɚ
+2	기술	명사	timestamp	시간 표시/기록 시각	ˈtaɪmˌstæmp
+2	기술	명사	status	상태/상황	ˈstætəs
+2	기술	명사	retry	재시도	ɹiˈtɹaɪ
+3	기술	명사	plugin	플러그인/추가 기능	ˈplʌɡɪn
+3	기술	명사	add-on	추가 기능/부가 장치	ˈædˌɑn
+3	기술	명사	directory	디렉터리/목록	dɚˈɛktɚi
+3	기술	명사	cache	캐시/임시 저장 공간	kæʃ
+3	기술	명사	queue	대기열/줄	kju
+3	기술	명사	redirect	경로 변경/리디렉션	ˌɹidɚˈɛkt
+3	기술	명사	timeout	시간 초과	ˈtaɪˌmaʊt
+3	기술	명사	stability	안정성	stəˈbɪlɪti
+3	기술	명사	startup	시작/시동	ˈstɑɹˌtʌp
+3	기술	명사	shutdown	종료	ˈʃʌtˌdaʊn
+3	기술	명사	downtime	작동 중단 시간	ˈdaʊnˌtaɪm
+3	기술	명사	command	명령/명령어	kəˈmænd
+3	기술	명사	prompt	입력 안내/지시문	pɹɑmpt
+3	기술	명사	row	행/가로줄	ɹoʊ
+3	기술	명사	dashboard	대시보드/현황판	ˈdæʃˌbɔɹd
+3	기술	명사	dataset	데이터 세트/자료 집합	ˈdeɪtəˌsɛt
+3	기술	명사	statistic	통계 수치	stəˈtɪstɪk
+3	기술	명사	percentage	백분율	pɚˈsɛntədʒ
+3	기술	명사	metric	측정 기준/지표	ˈmɛtɹɪk
+3	기술	명사	visualization	시각화	ˌvɪʒwələˈzeɪʃən
+3	기술	명사	workflow	작업 흐름/업무 절차	ˈwɝkˌfloʊ
+4	기술	명사	administrator	관리자	ədˈmɪnəˌstɹeɪtɚ
+4	기술	명사	maintainer	유지 관리 담당자	meɪnˈteɪnɚ
+4	기술	명사	operator	조작원/기계 운전자	ˈɑpɚˌeɪtɚ
+4	기술	명사	programming	프로그래밍	ˈpɹoʊˌɡɹæmɪŋ
+4	기술	명사	coding	코딩	ˈkoʊdɪŋ
+4	기술	명사	syntax	구문/문법	ˈsɪnˌtæks
+4	기술	명사	constant	상수	ˈkɑnstənt
+4	기술	명사	loop	반복문/고리	lup
+4	기술	명사	array	배열	ɚˈeɪ
+4	기술	명사	integer	정수	ˈɪntədʒɚ
+4	기술	명사	decimal	소수/십진법	ˈdɛsəməl
+4	기술	명사	Boolean	불리언/참과 거짓을 나타내는 논리값	ˈbuliən
+4	기술	명사	attribute	속성/특성	ˈætɹəbˌjut
+4	기술	명사	instance	인스턴스/사례	ˈɪnstəns
+4	기술	명사	module	모듈/구성 단위	ˈmɑdʒul
+4	기술	명사	compiler	컴파일러/번역 프로그램	kəmˈpaɪlɚ
+4	기술	명사	runtime	실행 시간/실행 환경	ˈɹʌnˌtaɪm
+4	기술	명사	debugger	디버거/오류 검사기	diˈbʌɡɚ
+4	기술	명사	query	질의/문의	ˈkwiɹi
+4	기술	명사	schema	구조 정의/스키마	ˈskimə
+4	기술	명사	index	색인	ˈɪndɛks
+4	기술	명사	metadata	메타데이터/데이터 설명 정보	ˈmɛtəˌdeɪtə
+4	기술	명사	cluster	군집/무리	ˈklʌstɚ
+4	기술	명사	segment	구간/부분	ˈsɛɡmənt
+4	기술	명사	node	노드/연결점	noʊd
+4	기술	명사	stack	스택/더미	stæk
+4	기술	명사	buffer	완충 장치/임시 기억 공간	ˈbʌfɚ
+4	기술	명사	sequence	순서/연속	ˈsikwəns
+4	기술	명사	interval	간격	ˈɪntɚvəl
+4	기술	명사	pipeline	처리 단계/파이프라인	ˈpaɪˌplaɪn
+4	기술	명사	default	기본 설정/기본값	dɪˈfɔlt
+4	기술	명사	execution	실행/수행	ˌɛksəkˈjuʃən
+4	기술	명사	validation	유효성 검사/검증	ˌvæləˈdeɪʃən
+4	기술	명사	deployment	배포/배치	dɪˈplɔɪmənt
+4	기술	명사	migration	이전/이동	maɪˈɡɹeɪʃən
+4	기술	명사	rollback	이전 상태로 복구/롤백	ˈɹoʊlˌbæk
+4	기술	명사	regression	이전 문제의 재발/회귀	ɹəˈɡɹɛʃən
+4	기술	명사	roadmap	단계별 계획/로드맵	ˈɹoʊdˌmæp
+4	기술	명사	artifact	결과물/산출물	ˈɑɹtəˌfækt
+5	기술	명사	protocol	통신 규약/프로토콜	ˈpɹoʊtəˌkɑl
+5	기술	명사	endpoint	접속 지점/끝점	ˈɛndˌpɔɪnt
+5	기술	명사	payload	전송 데이터/탑재량	ˈpeɪˌloʊd
+5	기술	명사	gateway	관문/게이트웨이	ˈɡeɪˌtweɪ
+5	기술	명사	topology	연결 구조/위상	təˈpɔlədʒi
+5	기술	명사	proxy	대리 서버/대리인	ˈpɹɑksi
+5	기술	명사	virtualization	가상화	ˌvɝtʃuəlɪˈzeɪʃən
+5	기술	명사	sandbox	격리된 실행 환경/모래 놀이터	ˈsændˌbɑks
+5	기술	명사	encapsulation	캡슐화/내부 구현을 감추는 것	ɪnˌkæpsəˈleɪʃən
+5	기술	명사	partition	분할 영역/칸막이	pɑɹˈtɪʃən
+5	기술	명사	confidentiality	기밀성/비밀 유지	ˌkɑnfəˌdɛnʃiˈæləti
+5	기술	명사	usability	사용 편의성	ˌjuzəˈbɪləti
+5	기술	명사	portability	이식성/휴대성	ˌpɔɹtəˈbɪlɪti
+5	기술	명사	extensibility	확장 가능성	ɪkˌstɛnsəˈbɪləti
+5	기술	명사	modularity	모듈성/독립된 단위로 나뉜 특성	ˌmɑdʒəˈlɛɹəti
+5	기술	명사	flexibility	유연성	ˌflɛksəˈbɪləti
+5	기술	명사	overlap	중복/겹침	ˈoʊvɚˌlæp
+5	기술	명사	trade-off	상충 관계/절충	ˈtɹeɪˌdɔf
+5	기술	명사	bottleneck	병목/정체 구간	ˈbɑtəlˌnɛk
+5	기술	명사	compression	압축	kəmˈpɹɛʃən
+5	기술	명사	decompression	압축 풀기	ˌdikəmˈpɹɛʃən
+5	기술	명사	encoding	인코딩/부호화	ɛnˈkoʊdɪŋ
+5	기술	명사	decoding	디코딩/해독	dɪˈkoʊdɪŋ
+5	기술	명사	compilation	컴파일/편집	ˌkɑmpəˈleɪʃən
+5	기술	명사	aggregation	집계/종합	ˌæɡɹəˈɡeɪʃən
+5	기술	명사	diagnostics	진단 절차/진단 도구	ˌdaɪəɡˈnɑstɪks
+5	기술	명사	workaround	임시 해결책/우회 방법	ˈwɝkɚˈaʊnd
+5	기술	명사	fallback	대체 수단/예비책	ˈfɔlˌbæk
+5	기술	명사	vulnerability	취약성/약점	ˌvʌlnɚəˈbɪlɪti
+5	기술	명사	mitigation	완화/경감	ˌmɪtɪˈɡeɪʃən
+5	기술	명사	detection	감지/발견	dɪˈtɛkʃən
+5	기술	명사	remediation	개선/문제 해결	ɹɪˌmidiˈeɪʃən
+5	기술	명사	audit	감사/검사	ˈɔdɪt
+5	기술	명사	governance	관리 체계/거버넌스	ˈɡʌvɚnəns
+3	기술	동사	assemble	조립하다/모으다	əˈsɛmbəl
+3	기술	동사	collapse	접다/축소하다	kəˈlæps
+3	기술	동사	compile	컴파일하다/모아 정리하다	kəmˈpaɪl
+3	기술	동사	corrupt	손상시키다/망가뜨리다	kɚˈʌpt
+3	기술	동사	decompress	압축을 풀다	ˌdikəmˈpɹɛs
+3	기술	동사	decode	해독하다/디코딩하다	dɪˈkoʊd
+3	기술	동사	discard	버리다/폐기하다	dɪˈskɑɹd
+3	기술	동사	duplicate	복제하다/복사하다	ˈdupləˌkeɪt
+3	기술	동사	encode	부호화하다/인코딩하다	ɛnˈkoʊd
+3	기술	동사	extract	추출하다	ˈɛkˌstɹækt
+3	기술	동사	fetch	가져오다/불러오다	fɛtʃ
+3	기술	동사	initialize	초기화하다	ˌɪˈnɪʃəˌlaɪz
+3	기술	동사	merge	합치다/병합하다	mɝdʒ
+3	기술	동사	override	우선 적용하다/무시하고 대체하다	ˌoʊvɚˈɹaɪd
+3	기술	동사	overwrite	덮어쓰다	ˌoʊvɚˈɹaɪt
+3	기술	동사	reorganize	재구성하다/다시 정리하다	ɹiˈɔɹɡəˌnaɪz
+3	기술	동사	reverse	되돌리다	ɹɪˈvɝs
+3	기술	동사	transform	변환하다	tɹænsˈfɔɹm
+3	기술	동사	troubleshoot	문제의 원인을 찾아 고치다/문제를 해결하다	ˈtɹʌbəlˌʃut
+4	기술	동사	accelerate	가속하다/속도를 높이다	ækˈsɛlɚˌeɪt
+4	기술	동사	append	덧붙이다/추가하다	əˈpɛnd
+4	기술	동사	calibrate	보정하다/눈금을 맞추다	ˈkæləˌbɹeɪt
+4	기술	동사	compute	계산하다/연산하다	kəmpˈjut
+4	기술	동사	debug	오류를 찾아 고치다/디버깅하다	diˈbʌɡ
+4	기술	동사	differentiate	구별하다	ˌdɪfɚˈɛnʃiˌeɪt
+4	기술	동사	digitize	디지털화하다	ˈdɪdʒəˌtaɪz
+4	기술	동사	embed	삽입하다/내장하다	ɪmˈbɛd
+4	기술	동사	emulate	모방하다/흉내 내다	ˈɛmjəˌleɪt
+4	기술	동사	enhance	향상시키다	ɛnˈhæns
+4	기술	동사	iterate	반복하다/반복 실행하다	ˈɪtəˌɹeɪt
+4	기술	동사	localize	현지화하다/위치를 알아내다	ˈloʊkəˌlaɪz
+4	기술	동사	migrate	옮기다/이전하다	ˈmaɪˌɡɹeɪt
+4	기술	동사	outperform	능가하다/더 좋은 성과를 내다	ˈaʊtpɚˌfɔɹm
+4	기술	동사	overload	과부하를 주다/지나치게 싣다	ˈoʊvɚˌloʊd
+4	기술	동사	reconcile	조정하다	ˈɹɛkənˌsaɪl
+4	기술	동사	reconstruct	복원하다/재구성하다	ˌɹikənˈstɹʌkt
+4	기술	동사	refine	개선하다/정교하게 하다	ɹəˈfaɪn
+4	기술	동사	reinforce	강화하다	ˌɹiɪnˈfɔɹs
+4	기술	동사	replicate	복제하다/재현하다	ˈɹɛpləˌkeɪt
+4	기술	동사	reproduce	재현하다	ˌɹipɹəˈdus
+4	기술	동사	restrict	제한하다	ɹiˈstɹɪkt
+4	기술	동사	revert	되돌아가다/이전 상태로 복귀하다	ɹɪˈvɝt
+4	기술	동사	standardize	표준화하다	ˈstændɚˌdaɪz
+4	기술	동사	suspend	중단하다	səˈspɛnd
+4	기술	동사	trace	추적하다	tɹeɪs
+4	기술	동사	trigger	촉발하다/일으키다	ˈtɹɪɡɚ
+4	기술	동사	visualize	시각화하다/그려 보다	ˈvɪʒwəˌlaɪz
+5	기술	동사	aggregate	모으다/집계하다	ˈæɡɹəˌɡeɪt
+5	기술	동사	align	정렬하다/맞추다	əˈlaɪn
+5	기술	동사	annotate	주석을 달다	ˈænəˌteɪt
+5	기술	동사	approximate	근사치를 내다/가까워지다	əˈpɹɑksəˌmeɪt
+5	기술	동사	attain	달성하다	əˈteɪn
+5	기술	동사	augment	늘리다/보강하다	ɔɡˈmɛnt
+5	기술	동사	concatenate	이어 붙이다/연결하다	kənˈkætəˌneɪt
+5	기술	동사	constrain	제한하다/제약하다	kənˈstɹeɪn
+5	기술	동사	designate	지정하다	ˈdɛzəɡˌneɪt
+5	기술	동사	disclose	공개하다	dɪˈskloʊz
+5	기술	동사	enforce	적용을 강제하다	ɛnˈfɔɹs
+5	기술	동사	enumerate	열거하다/목록을 만들다	ɪˈnumɚˌeɪt
+5	기술	동사	fine-tune	미세 조정하다/세밀하게 다듬다	ˌfaɪnˈtun
+5	기술	동사	generalize	일반화하다	ˈdʒɛnɚəˌlaɪz
+5	기술	동사	intercept	가로채다/중간에 받다	ˌɪntɚˈsɛpt
+5	기술	동사	interoperate	상호 운용되다/연동되다	ˌɪntɚˈɔpɚət
+5	기술	동사	invalidate	무효화하다	ˌɪnˈvælɪˌdeɪt
+5	기술	동사	invoke	호출하다/불러내다	ˌɪnˈvoʊk
+5	기술	동사	mitigate	완화하다	ˈmɪtəˌɡeɪt
+5	기술	동사	normalize	정규화하다/정상화하다	ˈnɔɹməˌlaɪz
+5	기술	동사	orchestrate	조율하다/총괄하다	ˈɔɹkɪˌstɹeɪt
+5	기술	동사	parameterize	매개변수로 나타내다	pəˈɹæməˌtaɪz
+5	기술	동사	parse	구문을 분석하다/분석하다	pɑɹs
+5	기술	동사	reconfigure	재설정하다/구성을 바꾸다	ˌɹikənˈfɪɡjɚ
+5	기술	동사	refactor	코드 구조를 개선하다/리팩터링하다	ˌɹiˈfæktɚ
+5	기술	동사	reinitialize	다시 초기화하다	ˌɹiɪˈnɪʃəˌlaɪz
+5	기술	동사	repurpose	용도를 바꾸다/다른 용도로 활용하다	ˌɹiˈpɝpəs
+5	기술	동사	reroute	경로를 바꾸다/우회시키다	ɹiˈɹut
+5	기술	동사	serialize	직렬화하다/순차적으로 나열하다	ˈsɪˌɹiəˌlaɪz
+5	기술	동사	stabilize	안정시키다	ˈsteɪbəˌlaɪz
+5	기술	동사	subdivide	세분하다/다시 나누다	ˌsʌbdəˈvaɪd
+5	기술	동사	truncate	잘라 내다/길이를 줄이다	ˈtɹʌŋˌkeɪt
+5	기술	동사	underestimate	과소평가하다	ˈʌndɚˈɛstəˌmeɪt
+5	기술	동사	utilize	활용하다/이용하다	ˈjutəˌlaɪz
+3	기술	형용사	automated	자동화된	ˈɔtəˌmeɪtɪd
+3	기술	형용사	customizable	맞춤 설정할 수 있는	ˈkʌstəˌmaɪzəbəl
+3	기술	형용사	downloadable	내려받을 수 있는	ˈdaʊnˌloʊdəbəl
+3	기술	형용사	external	외부의	ɪkˈstɝnəl
+3	기술	형용사	functional	작동하는/기능적인	ˈfʌŋkʃənəl
+3	기술	형용사	hidden	숨겨진	ˈhɪdən
+3	기술	형용사	inactive	비활성 상태인/활동하지 않는	ˌɪˈnæktɪv
+3	기술	형용사	internal	내부의	ˌɪnˈtɝnəl
+3	기술	형용사	invalid	유효하지 않은/잘못된	ɪnˈvælɪd
+3	기술	형용사	latest	최신의	ˈleɪtəst
+3	기술	형용사	missing	빠진/누락된	ˈmɪsɪŋ
+3	기술	형용사	multiple	다수의	ˈmʌltəpəl
+3	기술	형용사	protected	보호된	pɹəˈtɛktɪd
+3	기술	형용사	random	무작위의	ˈɹændəm
+3	기술	형용사	real-time	실시간의	ˈɹilˌtaɪm
+3	기술	형용사	shared	공유되는	ʃɛɹd
+3	기술	형용사	visual	시각적인	ˈvɪʒəwəl
+4	기술	형용사	abnormal	비정상적인/이상한	æbˈnɔɹməl
+4	기술	형용사	adaptive	적응형의/순응하는	əˈdæptɪv
+4	기술	형용사	asynchronous	비동기식의	ˈeɪˈsɪŋkɹənəs
+4	기술	형용사	binary	이진법의/둘로 나뉜	ˈbaɪnɚi
+4	기술	형용사	biometric	생체 인식의/생체 측정의	ˌbaɪəˈmɛtɹək
+4	기술	형용사	comparable	비교할 만한/비슷한	ˈkɑmpɚəbəl
+4	기술	형용사	continuous	연속적인	kənˈtɪnjuəs
+4	기술	형용사	cutting-edge	최첨단의	ˈkʌtɪŋˌɛdʒ
+4	기술	형용사	dynamic	역동적인/동적인	daɪˈnæmɪk
+4	기술	형용사	embedded	내장된/삽입된	ɛmˈbɛdɪd
+4	기술	형용사	encrypted	암호화된	ɛnˈkɹɪptɪd
+4	기술	형용사	experimental	실험적인	ɪkˌspɛɹɪˈmɛntəl
+4	기술	형용사	frequent	빈번한	ˈfɹikwənt
+4	기술	형용사	generic	일반적인/포괄적인	dʒəˈnɛɹɪk
+4	기술	형용사	graphical	그래픽의/그림으로 나타낸	ˈɡɹæfɪkəl
+4	기술	형용사	high-definition	고화질의	ˌhaɪˌdɛfəˈnɪʃən
+4	기술	형용사	high-resolution	고해상도의	ˌhaɪˌɹɛzəˈluʃən
+4	기술	형용사	identical	동일한	aɪˈdɛntɪkəl
+4	기술	형용사	immediate	즉각적인	ˌɪˈmiˌdiət
+4	기술	형용사	incompatible	호환되지 않는/양립할 수 없는	ˌɪnkəmˈpætəbəl
+4	기술	형용사	indirect	간접적인	ˌɪndɚˈɛkt
+4	기술	형용사	infinite	무한한/끝없는	ˈɪnfənət
+4	기술	형용사	integrated	통합된	ˈɪntəˌɡɹeɪtəd
+4	기술	형용사	magnetic	자성의/자석의	mæɡˈnɛtɪk
+4	기술	형용사	miniature	아주 작은/축소된	ˈmɪniəˌtʃʊɹ
+4	기술	형용사	multimedia	멀티미디어의/여러 매체를 이용하는	ˌmʌltiˈmidiə
+4	기술	형용사	multilingual	여러 언어를 사용하는/다국어의	ˌmʌltiˈlɪŋwəl
+4	기술	형용사	numerical	수치의/숫자로 된	nuˈmɛɹəkəl
+4	기술	형용사	open-source	오픈 소스의/소스 코드가 공개된	ˈoʊpənˌsɔɹs
+4	기술	형용사	optical	광학의/빛의	ˈɑptɪkəl
+4	기술	형용사	optimal	최적의/가장 알맞은	ˈɑptəməl
+4	기술	형용사	parallel	병렬의/평행한	ˈpɛɹəˌlɛl
+4	기술	형용사	partial	부분적인	ˈpɑɹʃəl
+4	기술	형용사	periodic	주기적인	ˌpɪɹiˈɑdɪk
+4	기술	형용사	predictable	예측할 수 있는	pɹɪˈdɪktəbəl
+4	기술	형용사	primary	주요한	ˈpɹaɪˌmɛɹi
+4	기술	형용사	programmable	프로그래밍이 가능한	ˈpɹoʊˌɡɹæməbəl
+4	기술	형용사	read-only	읽기 전용의	ˌɹidˈoʊnli
+4	기술	형용사	resistant	잘 견디는/내성이 있는	ɹɪˈzɪstənt
+4	기술	형용사	sequential	순차적인/연속적인	səˈkwɛnʃəl
+4	기술	형용사	static	정적인/변하지 않는	ˈstætɪk
+4	기술	형용사	statistical	통계의	stəˈtɪstɪkəl
+4	기술	형용사	underlying	근본적인	ˌʌndɚˈlaɪɪŋ
+4	기술	형용사	unlimited	무제한의/한없는	ənˈlɪmətɪd
+4	기술	형용사	unstable	불안정한	ənˈsteɪbəl
+4	기술	형용사	unwanted	원치 않는	ənˈwɔntɪd
+4	기술	형용사	vertical	수직의	ˈvɝtɪkəl
+5	기술	형용사	analogous	유사한/비슷한	əˈnæləɡəs
+5	기술	형용사	auxiliary	보조의/예비의	ɑɡˈzɪljɚi
+5	기술	형용사	computational	계산의/컴퓨터를 이용한	ˌkɑmpjuˈteɪʃənəl
+5	기술	형용사	concurrent	동시에 일어나는/병행하는	kənˈkɝənt
+5	기술	형용사	configurable	설정을 바꿀 수 있는	kənˈfɪɡjɚəbəl
+5	기술	형용사	constrained	제한된/제약을 받는	kənˈstɹeɪnd
+5	기술	형용사	corresponding	상응하는/해당하는	ˌkɔɹəˈspɑndɪŋ
+5	기술	형용사	cost-effective	비용 대비 효과적인	ˌkɔstəˈfɛktɪv
+5	기술	형용사	data-driven	데이터에 근거한	ˈdeɪtəˌdɹɪvən
+5	기술	형용사	decentralized	분산된/중앙 집중식이 아닌	dɪˈsɛntɹəˌlaɪzd
+5	기술	형용사	dedicated	전용의/헌신적인	ˈdɛdəkeɪtəd
+5	기술	형용사	demographic	인구 통계의	ˌdɛməˈɡɹæfɪk
+5	기술	형용사	discrete	별개의/불연속적인	dɪˈskɹit
+5	기술	형용사	distributed	분산된/여러 곳에 나뉜	dɪˈstɹɪbjətəd
+5	기술	형용사	dual	이중의/두 가지의	ˈduəl
+5	기술	형용사	exponential	기하급수적인/지수의	ˌɛkspoʊˈnɛnʃəl
+5	기술	형용사	finite	한정된/유한한	ˈfaɪˌnaɪt
+5	기술	형용사	hierarchical	계층적인/위계적인	ˌhaɪˈɹɑɹkəkəl
+5	기술	형용사	hybrid	혼합형의/잡종의	ˈhaɪbɹəd
+5	기술	형용사	interdependent	상호 의존적인	ˌɪntɚdɪˈpɛndənt
+5	기술	형용사	interoperable	상호 운용이 가능한	ˌɪntɚˈɑpɚəbəl
+5	기술	형용사	intrinsic	본질적인	ˌɪnˈtɹɪnsɪk
+5	기술	형용사	iterative	반복적인/반복해서 개선하는	ˈɪtɚˌeɪtɪv
+5	기술	형용사	linear	선형의/직선적인	ˈlɪniɚ
+5	기술	형용사	modular	모듈식의/독립 단위로 구성된	ˈmɑdʒəlɚ
+5	기술	형용사	multidimensional	다차원의/다면적인	ˌmʌltiˌdɪˈmɛnʃənəl
+5	기술	형용사	nominal	명목상의	ˈnɑmənəl
+5	기술	형용사	nonlinear	비선형의	nɑnˈlɪˌniɚ
+5	기술	형용사	operational	운영상의/가동 가능한	ˌɑpɚˈeɪʃənəl
+5	기술	형용사	peripheral	주변의/부차적인	pɚˈɪfɚəl
+5	기술	형용사	persistent	지속적인	pɚˈsɪstənt
+5	기술	형용사	precautionary	예방을 위한	pɹɪˈkɔʃənɛɹi
+5	기술	형용사	probable	가능성이 높은	ˈpɹɑbəbəl
+5	기술	형용사	proportional	비례하는	pɹəˈpɔɹʃənəl
+5	기술	형용사	randomized	무작위로 정한	ˈɹændəˌmaɪzd
+5	기술	형용사	recursive	재귀적인/자기 자신을 다시 사용하는	ˌɹiˈkɝsɪv
+5	기술	형용사	selective	선택적인	səˈlɛktɪv
+5	기술	형용사	spatial	공간의/공간적인	ˈspeɪʃəl
+5	기술	형용사	synchronous	동기식의/동시에 일어나는	ˈsɪŋkɹənəs
+5	기술	형용사	tangible	실질적인	ˈtændʒəbəl
+5	기술	형용사	unprecedented	전례 없는	ənˈpɹɛsɪˌdɛntɪd
+5	기술	형용사	volatile	변동이 심한/휘발성의	ˈvɑlətəl
+4	기술	부사	automatically	자동으로	ˌɔtəˈmætɪkli
+4	기술	부사	digitally	디지털 방식으로	ˈdɪdʒətəli
+4	기술	부사	electronically	전자적으로	ˌɪˌlɛkˈtɹɑnɪkəˌli
+4	기술	부사	manually	수동으로/직접 손으로	ˈmænjuəli
+4	기술	부사	accurately	정확하게	ˈækjɚətli
+4	기술	부사	efficiently	효율적으로	ɪˈfɪʃəntli
+4	기술	부사	effectively	효과적으로	ɪˈfɛktɪvli
+4	기술	부사	independently	독립적으로	ˌɪndɪˈpɛndəntli
+4	기술	부사	individually	개별적으로	ˌɪndɪˈvɪdʒuəli
+4	기술	부사	initially	처음에	ˌɪˈnɪʃəli
+4	기술	부사	instantly	즉시	ˈɪnstəntli
+4	기술	부사	internally	내부에서/내부적으로	ˌɪnˈtɝnəli
+4	기술	부사	externally	외부에서/외부적으로	ɪkˈstɝnəli
+4	기술	부사	permanently	영구적으로	ˈpɝmənəntli
+4	기술	부사	randomly	무작위로	ˈɹændəmli
+4	기술	부사	remotely	원격으로/멀리서	ɹiˈmoʊtli
+4	기술	부사	securely	안전하게/단단히	sɪkˈjʊɹli
+4	기술	부사	simultaneously	동시에	ˌsaɪməlˈteɪniəsli
+4	기술	부사	statistically	통계적으로	stəˈtɪstɪkəli
+4	기술	부사	technically	기술적으로/엄밀히 말하면	ˈtɛknɪkəli
+4	기술	부사	temporarily	일시적으로	ˌtɛmpɚˈɛɹəli
+4	기술	부사	visually	시각적으로	ˈvɪʒwəli
+1	일상	형용사	worse	더 나쁜/더 심한	wɝs
+1	일상	형용사	worst	가장 나쁜/최악의	wɝst
+1	일상	부사	earlier	더 일찍/이전에	ˈɝliɚ
+1	일상	부사	earliest	가장 일찍	ˈɝliəst
+2	감정	동사	excite	신나게 하다/흥분시키다	ɪkˈsaɪt
+2	감정	동사	bore	지루하게 하다/따분하게 하다	bɔɹ
+2	감정	동사	thrill	설레게 하다/열광시키다	θɹɪl
+2	감정	동사	astonish	깜짝 놀라게 하다/놀라게 하다	əˈstɑnɪʃ
+3	감정	동사	depress	우울하게 하다/의기소침하게 하다	dɪˈpɹɛs
+3	감정	동사	overwhelm	압도하다/감당하기 힘들게 하다	ˌoʊvɚˈwɛlm
+3	감정	동사	distress	괴롭게 하다/고통스럽게 하다	dɪˈstɹɛs
+2	감정	형용사	frightening	무서운/겁나는	ˈfɹaɪtənɪŋ
+2	감정	형용사	shocking	충격적인/놀라운	ˈʃɑkɪŋ
+2	감정	형용사	frustrating	답답한/좌절감을 주는	ˈfɹʌˌstɹeɪtɪŋ
+1	음식	명사	chopstick	젓가락 한 짝/젓가락 하나	ˈtʃɑpˌstɪk
+1	취미	명사	swimming	수영	ˈswɪmɪŋ
+1	취미	명사	skateboard	스케이트보드	ˈskeɪtˌbɔɹd
+2	취미	명사	kayak	카약	ˈkaɪæk
+2	취미	명사	canoe	카누	kəˈnu
+1	취미	동사	jog	가볍게 뛰다/조깅하다	dʒɑɡ
+3	자연	형용사	sunlit	햇빛이 비치는/햇살 가득한	ˈsʌnˌlɪt
+2	일상	동사	surround	둘러싸다/에워싸다	sɚˈaʊnd
+3	여행	동사	roam	돌아다니다/이리저리 걷다	ɹoʊm
+4	학교	형용사	learned	학식이 깊은/박식한	ˈlɝnɪd

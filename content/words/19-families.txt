@@ -1,0 +1,27 @@
+# 기초 단어의 기본형과 자주 쓰이는 비교·분사 형태. 한 표제어로 묶어 세요.
+@1 일상 형용사
+worse 더 나쁜/더 심한;worst 가장 나쁜/최악의
+@1 일상 부사
+earlier 더 일찍/이전에;earliest 가장 일찍
+@2 감정 동사
+excite 신나게 하다/흥분시키다;bore 지루하게 하다/따분하게 하다;thrill 설레게 하다/열광시키다;astonish 깜짝 놀라게 하다/놀라게 하다
+@3 감정 동사
+depress 우울하게 하다/의기소침하게 하다;overwhelm 압도하다/감당하기 힘들게 하다;distress 괴롭게 하다/고통스럽게 하다
+@2 감정 형용사
+frightening 무서운/겁나는;shocking 충격적인/놀라운;frustrating 답답한/좌절감을 주는
+@1 음식 명사
+chopstick 젓가락 한 짝/젓가락 하나
+@1 취미 명사
+swimming 수영;skateboard 스케이트보드
+@2 취미 명사
+kayak 카약;canoe 카누
+@1 취미 동사
+jog 가볍게 뛰다/조깅하다
+@3 자연 형용사
+sunlit 햇빛이 비치는/햇살 가득한
+@2 일상 동사
+surround 둘러싸다/에워싸다
+@3 여행 동사
+roam 돌아다니다/이리저리 걷다
+@4 학교 형용사
+learned 학식이 깊은/박식한

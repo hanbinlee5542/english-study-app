@@ -1,0 +1,51 @@
+# 온라인 작업과 개발 대화에서 자주 쓰는 용어
+@2 기술 명사
+domain 도메인/영역;keyword 검색어/키워드;pop-up 팝업 창;checkbox 확인란/체크박스;drop-down 드롭다운 메뉴/펼침 목록;slider 슬라이더/조절 막대;toggle 전환 버튼/토글;indicator 표시기/지표;preview 미리 보기;template 서식/템플릿/견본
+orientation 방향/화면 방향;gesture 손동작/제스처;timestamp 시간 표시/기록 시각;status 상태/상황;retry 재시도
+@3 기술 명사
+plugin 플러그인/추가 기능;add-on 추가 기능/부가 장치;directory 디렉터리/목록;cache 캐시/임시 저장 공간;queue 대기열/줄;redirect 경로 변경/리디렉션;timeout 시간 초과;stability 안정성;startup 시작/시동;shutdown 종료
+downtime 작동 중단 시간;command 명령/명령어;prompt 입력 안내/지시문;row 행/가로줄;dashboard 대시보드/현황판;dataset 데이터 세트/자료 집합;statistic 통계 수치;percentage 백분율;metric 측정 기준/지표;visualization 시각화
+workflow 작업 흐름/업무 절차
+@4 기술 명사
+administrator 관리자;maintainer 유지 관리 담당자;operator 조작원/기계 운전자;programming 프로그래밍;coding 코딩;syntax 구문/문법;constant 상수;loop 반복문/고리;array 배열;integer 정수
+decimal 소수/십진법;Boolean 불리언/참과 거짓을 나타내는 논리값;attribute 속성/특성;instance 인스턴스/사례;module 모듈/구성 단위;compiler 컴파일러/번역 프로그램;runtime 실행 시간/실행 환경;debugger 디버거/오류 검사기;query 질의/문의;schema 구조 정의/스키마
+index 색인;metadata 메타데이터/데이터 설명 정보;cluster 군집/무리;segment 구간/부분;node 노드/연결점;stack 스택/더미;buffer 완충 장치/임시 기억 공간;sequence 순서/연속;interval 간격;pipeline 처리 단계/파이프라인
+default 기본 설정/기본값;execution 실행/수행;validation 유효성 검사/검증;deployment 배포/배치;migration 이전/이동;rollback 이전 상태로 복구/롤백;regression 이전 문제의 재발/회귀;roadmap 단계별 계획/로드맵;artifact 결과물/산출물
+@5 기술 명사
+protocol 통신 규약/프로토콜;endpoint 접속 지점/끝점;payload 전송 데이터/탑재량;gateway 관문/게이트웨이;topology 연결 구조/위상;proxy 대리 서버/대리인;virtualization 가상화;sandbox 격리된 실행 환경/모래 놀이터;encapsulation 캡슐화/내부 구현을 감추는 것;partition 분할 영역/칸막이
+confidentiality 기밀성/비밀 유지;usability 사용 편의성;portability 이식성/휴대성;extensibility 확장 가능성;modularity 모듈성/독립된 단위로 나뉜 특성;flexibility 유연성;overlap 중복/겹침;trade-off 상충 관계/절충;bottleneck 병목/정체 구간;compression 압축
+decompression 압축 풀기;encoding 인코딩/부호화;decoding 디코딩/해독;compilation 컴파일/편집;aggregation 집계/종합;diagnostics 진단 절차/진단 도구;workaround 임시 해결책/우회 방법;fallback 대체 수단/예비책;vulnerability 취약성/약점;mitigation 완화/경감
+detection 감지/발견;remediation 개선/문제 해결;audit 감사/검사;governance 관리 체계/거버넌스
+# 기기를 설정하고 문제를 설명하는 표현
+@3 기술 동사
+assemble 조립하다/모으다;collapse 접다/축소하다;compile 컴파일하다/모아 정리하다;corrupt 손상시키다/망가뜨리다;decompress 압축을 풀다;decode 해독하다/디코딩하다;discard 버리다/폐기하다;duplicate 복제하다/복사하다;encode 부호화하다/인코딩하다;extract 추출하다
+fetch 가져오다/불러오다;initialize 초기화하다;merge 합치다/병합하다;override 우선 적용하다/무시하고 대체하다;overwrite 덮어쓰다;reorganize 재구성하다/다시 정리하다;reverse 되돌리다;transform 변환하다;troubleshoot 문제의 원인을 찾아 고치다/문제를 해결하다
+@4 기술 동사
+accelerate 가속하다/속도를 높이다;append 덧붙이다/추가하다;calibrate 보정하다/눈금을 맞추다;compute 계산하다/연산하다;debug 오류를 찾아 고치다/디버깅하다;differentiate 구별하다;digitize 디지털화하다;embed 삽입하다/내장하다;emulate 모방하다/흉내 내다;enhance 향상시키다
+iterate 반복하다/반복 실행하다;localize 현지화하다/위치를 알아내다;migrate 옮기다/이전하다;outperform 능가하다/더 좋은 성과를 내다;overload 과부하를 주다/지나치게 싣다;reconcile 조정하다;reconstruct 복원하다/재구성하다;refine 개선하다/정교하게 하다;reinforce 강화하다;replicate 복제하다/재현하다
+reproduce 재현하다;restrict 제한하다;revert 되돌아가다/이전 상태로 복귀하다;standardize 표준화하다;suspend 중단하다;trace 추적하다;trigger 촉발하다/일으키다;visualize 시각화하다/그려 보다
+@5 기술 동사
+aggregate 모으다/집계하다;align 정렬하다/맞추다;annotate 주석을 달다;approximate 근사치를 내다/가까워지다;attain 달성하다;augment 늘리다/보강하다;concatenate 이어 붙이다/연결하다;constrain 제한하다/제약하다;designate 지정하다;disclose 공개하다
+enforce 적용을 강제하다;enumerate 열거하다/목록을 만들다;fine-tune 미세 조정하다/세밀하게 다듬다;generalize 일반화하다;intercept 가로채다/중간에 받다;interoperate 상호 운용되다/연동되다;invalidate 무효화하다;invoke 호출하다/불러내다;mitigate 완화하다;normalize 정규화하다/정상화하다
+orchestrate 조율하다/총괄하다;parameterize 매개변수로 나타내다;parse 구문을 분석하다/분석하다;reconfigure 재설정하다/구성을 바꾸다;refactor 코드 구조를 개선하다/리팩터링하다;reinitialize 다시 초기화하다;repurpose 용도를 바꾸다/다른 용도로 활용하다;reroute 경로를 바꾸다/우회시키다;serialize 직렬화하다/순차적으로 나열하다;stabilize 안정시키다
+subdivide 세분하다/다시 나누다;truncate 잘라 내다/길이를 줄이다;underestimate 과소평가하다;utilize 활용하다/이용하다
+@3 기술 형용사
+automated 자동화된;customizable 맞춤 설정할 수 있는;downloadable 내려받을 수 있는;external 외부의;functional 작동하는/기능적인;hidden 숨겨진;inactive 비활성 상태인/활동하지 않는;internal 내부의;invalid 유효하지 않은/잘못된;latest 최신의
+missing 빠진/누락된;multiple 다수의;protected 보호된;random 무작위의;real-time 실시간의;shared 공유되는;visual 시각적인
+# 데이터와 도구의 특성 설명
+@4 기술 형용사
+abnormal 비정상적인/이상한;adaptive 적응형의/순응하는;asynchronous 비동기식의;binary 이진법의/둘로 나뉜;biometric 생체 인식의/생체 측정의;comparable 비교할 만한/비슷한;continuous 연속적인;cutting-edge 최첨단의;dynamic 역동적인/동적인;embedded 내장된/삽입된
+encrypted 암호화된;experimental 실험적인;frequent 빈번한;generic 일반적인/포괄적인;graphical 그래픽의/그림으로 나타낸;high-definition 고화질의;high-resolution 고해상도의;identical 동일한;immediate 즉각적인;incompatible 호환되지 않는/양립할 수 없는
+indirect 간접적인;infinite 무한한/끝없는;integrated 통합된;magnetic 자성의/자석의;miniature 아주 작은/축소된;multimedia 멀티미디어의/여러 매체를 이용하는;multilingual 여러 언어를 사용하는/다국어의;numerical 수치의/숫자로 된;open-source 오픈 소스의/소스 코드가 공개된;optical 광학의/빛의
+optimal 최적의/가장 알맞은;parallel 병렬의/평행한;partial 부분적인;periodic 주기적인;predictable 예측할 수 있는;primary 주요한;programmable 프로그래밍이 가능한;read-only 읽기 전용의;resistant 잘 견디는/내성이 있는;sequential 순차적인/연속적인
+static 정적인/변하지 않는;statistical 통계의;underlying 근본적인;unlimited 무제한의/한없는;unstable 불안정한;unwanted 원치 않는;vertical 수직의
+@5 기술 형용사
+analogous 유사한/비슷한;auxiliary 보조의/예비의;computational 계산의/컴퓨터를 이용한;concurrent 동시에 일어나는/병행하는;configurable 설정을 바꿀 수 있는;constrained 제한된/제약을 받는;corresponding 상응하는/해당하는;cost-effective 비용 대비 효과적인;data-driven 데이터에 근거한;decentralized 분산된/중앙 집중식이 아닌
+dedicated 전용의/헌신적인;demographic 인구 통계의;discrete 별개의/불연속적인;distributed 분산된/여러 곳에 나뉜;dual 이중의/두 가지의;exponential 기하급수적인/지수의;finite 한정된/유한한;hierarchical 계층적인/위계적인;hybrid 혼합형의/잡종의;interdependent 상호 의존적인
+interoperable 상호 운용이 가능한;intrinsic 본질적인;iterative 반복적인/반복해서 개선하는;linear 선형의/직선적인;modular 모듈식의/독립 단위로 구성된;multidimensional 다차원의/다면적인;nominal 명목상의;nonlinear 비선형의;operational 운영상의/가동 가능한;peripheral 주변의/부차적인
+persistent 지속적인;precautionary 예방을 위한;probable 가능성이 높은;proportional 비례하는;randomized 무작위로 정한;recursive 재귀적인/자기 자신을 다시 사용하는;selective 선택적인;spatial 공간의/공간적인;synchronous 동기식의/동시에 일어나는;tangible 실질적인
+unprecedented 전례 없는;volatile 변동이 심한/휘발성의
+@4 기술 부사
+automatically 자동으로;digitally 디지털 방식으로;electronically 전자적으로;manually 수동으로/직접 손으로;accurately 정확하게;efficiently 효율적으로;effectively 효과적으로;independently 독립적으로;individually 개별적으로;initially 처음에
+instantly 즉시;internally 내부에서/내부적으로;externally 외부에서/외부적으로;permanently 영구적으로;randomly 무작위로;remotely 원격으로/멀리서;securely 안전하게/단단히;simultaneously 동시에;statistically 통계적으로;technically 기술적으로/엄밀히 말하면
+temporarily 일시적으로;visually 시각적으로

@@ -1,0 +1,26 @@
+# 날씨와 계절, 하늘과 천체
+@2 자연 명사
+puddle 물웅덩이/웅덩이;snowflake 눈송이;dirt 흙/먼지;warmth 따뜻함/온기
+@2 자연 형용사
+slippery 미끄러운;sticky 끈적끈적한/끈적이는;starry 별이 많은/별이 빛나는;misty 안개가 낀/안개 낀
+@3 자연 명사
+snowstorm 눈보라/폭설;snowdrift 바람에 쌓인 눈더미/눈더미;downpour 폭우/억수 같은 비;dew 이슬;twilight 황혼/땅거미;sundown 해 질 녘/일몰;springtime 봄철/봄;humidity 습도/습기;moisture 수분/습기;forecaster 예보관/기상 예보관
+gust 돌풍/갑자기 세게 부는 바람;smog 스모그;blizzard 눈보라/강한 눈보라;hailstone 우박 알갱이/우박 한 알;hailstorm 우박이 쏟아지는 폭풍/우박 폭풍;sandstorm 모래 폭풍/모래바람;floodwater 홍수로 넘친 물/범람한 물;compass 나침반;pole 극/지구의 극;astronomer 천문학자
+starlight 별빛;comet 혜성;eclipse 일식이나 월식/일식/월식/식;astronomy 천문학
+@3 기술 명사
+humidifier 가습기
+@3 자연 형용사
+harsh 혹독한/가혹한;cloudless 구름 한 점 없는/구름이 없는;scorching 찌는 듯이 더운/몹시 뜨거운;gusty 돌풍이 부는/바람이 거세게 부는;moist 촉촉한/습기 있는;endless 끝없는/끝이 없는
+@4 자연 명사
+sleet 얼음 알갱이로 내리는 비/빙립/진눈깨비;frostbite 동상;gale 강풍/질풍;cyclone 사이클론/저기압성 폭풍;monsoon 계절풍/몬순;thundercloud 뇌운/천둥구름;thunderbolt 벼락/낙뢰;whirlwind 회오리바람;slush 질척이는 눈/녹아서 질척이는 눈;heatwave 폭염/무더위
+sunspot 흑점/태양 흑점;constellation 별자리;asteroid 소행성;meteor 유성/별똥별;meteorite 운석;crater 분화구/움푹 팬 구덩이;equator 적도;hemisphere 반구;evaporation 증발;avalanche 눈사태
+@4 자연 형용사
+wintry 겨울 같은/겨울의;arctic 북극의/북극 지방의;subtropical 아열대의;blazing 타오르는/눈부시게 뜨거운;weatherproof 비바람을 견디는/비바람에 강한;tidal 조수의/조수에 따른;volcanic 화산의/화산 활동에 의한
+@4 자연 동사
+evaporate 증발하다/증발시키다
+@5 자연 명사
+meteorology 기상학;barometer 기압계;precipitation 강수/강수량;cosmos 우주/질서 있는 우주;solstice 동지나 하지/동지/하지;equinox 춘분이나 추분/춘분/추분
+@5 자연 형용사
+blustery 바람이 거세게 부는/바람이 몰아치는;frigid 몹시 추운/혹한의;balmy 온화하고 상쾌한/따뜻하고 쾌적한;torrential 억수같이 쏟아지는/세차게 내리는;autumnal 가을의/가을 같은;thunderous 우레 같은/천둥 같은
+@5 자연 동사
+condense 응결하다/응결시키다

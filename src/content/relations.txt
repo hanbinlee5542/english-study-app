@@ -263,3 +263,12 @@ quietly / loudly
 luckily / unfortunately
 lightbulb bulb:전구
 glasses eyeglasses
+dirt soil
+foggy misty
+sundown sunset / sunrise
+freezing frigid / scorching
+moist damp / dry
+balmy mild:온화한 / harsh
+cloudless clear:맑은 / cloudy
+gusty blustery
+evaporate / condense

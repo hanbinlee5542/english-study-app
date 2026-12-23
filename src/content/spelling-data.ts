@@ -4,6 +4,7 @@ type Rule=[string,string,...string[]]
 export const wordSpellings:Rule[]=[
  ['resume:이력서','résumé','resumé'],
  ['website','web site'],
+ ['heatwave','heat wave'],
  ['webpage','web page'],
  ['homepage','home page'],
  ['username','user name'],

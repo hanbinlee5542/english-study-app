@@ -1,5 +1,5 @@
 import { createRoot } from 'react-dom/client'
-import { useState, useEffect, lazy, Suspense,type ReactNode } from 'react'
+import { Component, useState, useEffect, lazy, Suspense,type ReactNode } from 'react'
 import { House,BookOpen, RotateCcw,Bookmark,ChartNoAxesColumn, Settings, CalendarDays, UserRound, Download, ChevronRight, WifiOff, SlidersHorizontal, GraduationCap, CirclePlay } from 'lucide-react'
 import '@fontsource-variable/plus-jakarta-sans/wght.css'
 import 'pretendard/dist/web/variable/pretendardvariable.css'
@@ -13,11 +13,13 @@ import { MergeNotice } from './ui/Cloud'
 import { initialProfile, fullDate } from './domain/model'
 import { Home } from './ui/Home'
 import { Dialog,LinkRow } from './ui/primitives'
-import { SettingsPage, Reminders } from './ui/Settings'
+import {Reminders} from './ui/Reminders'
+import {prepareOffline,refreshOffline} from './storage/offline'
 import './styles/pages.css'
 import './styles/library.css'
 import './styles/study.css'
 
+const SettingsPage=lazy(()=>import('./ui/Settings').then(m=>({default:m.SettingsPage})))
 const Learn=lazy(()=>import('./ui/Learn').then(m=>({default:m.Learn})))
 const Study=lazy(()=>import('./ui/Study').then(m=>({default:m.Study})))
 const Results=lazy(()=>import('./ui/Study').then(m=>({default:m.Results})))
@@ -98,21 +100,49 @@ function Overlay(){
  default:return null
  }
 }
+function PageRecovery(){
+ const {online,temporary,saveError,go,profile,flush,route}=useApp()
+ const [loading,setLoading]=useState(false)
+ const retry=async()=>{
+  if(loading||temporary||saveError)return
+  setLoading(true)
+  try{
+   await flush()
+   await refreshOffline(true)
+   location.reload()
+  }catch{setLoading(false)}
+ }
+ return <section className="center paper stack" role="alert">
+  <h2>화면을 열 수 없어요</h2>
+  <p>{!online?'일부 화면이 기기에 없을 수 있어요. 인터넷에 연결한 뒤 다시 열어 주세요.':'필요한 자료를 다시 받아 화면을 열어 보세요.'}</p>
+  {temporary&&<p>임시 학습은 창을 닫거나 새로고침하면 사라져요. 기록을 먼저 백업해 주세요.</p>}
+  {route.page!=='home'&&<button className="primary" onClick={()=>go('home')}>홈으로 돌아가기</button>}
+  {!temporary&&<button className="secondary" disabled={!online||saveError||loading} onClick={()=>void retry()}>{loading?'다시 준비 중…':'화면 다시 열기'}</button>}
+  <button className="minor" onClick={()=>downloadFile(JSON.stringify(profile),'Dayling-recovery.json')}>전체 기록 백업</button>
+ </section>
+}
+class PageBoundary extends Component<{children:ReactNode},{failed:boolean}>{
+ state={failed:false}
+ static getDerivedStateFromError(){return {failed:true}}
+ render(){return this.state.failed?<PageRecovery/>:this.props.children}
+}
 function App(){
- const {route,message,overlay,saveError,profile,go,retrySave}=useApp()
+ const {route,message,overlay,saveError,profile,go,retrySave,flush,temporary}=useApp()
  useEffect(()=>{document.title=titles[route.page]+' · Dayling'},[route.page])
  const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards key="cards"/>,player:<Cards key="player"/>}
  const content=pagesMap[route.page]
  return <>
- {!!missingContent.length&&<div className="warning" role="status">{missingContent.join(', ')} 자료를 받지 못했어요. 연결 후 새로고침하면 다시 받아요. <button onClick={()=>location.reload()}>다시 시도</button></div>}
+ {!!missingContent.length&&<div className="warning" role="status">{missingContent.join(', ')} 자료를 받지 못했어요. 연결 후 새로고침하면 다시 받아요. <button disabled={temporary||saveError} onClick={()=>void flush().then(()=>location.reload()).catch(()=>{})}>다시 시도</button></div>}
  {route.page!=='settings'&&!saveError&&!!Object.keys(profile.conflicts).length&&<div className="warning" role="status">서로 다르게 편집한 기록을 보관했어요. <button onClick={()=>go('settings','account')}>사본 비교</button></div>}
  {saveError&&<div className="warning" role="alert">기기에 저장하지 못했어요. 나가기 전에 저장 공간을 확보하거나 백업해 주세요. <button onClick={()=>void retrySave().catch(()=>{})}>다시 저장</button> <button onClick={()=>downloadFile(JSON.stringify(profile),'dayling.json')}>기록 백업</button></div>}
+ <PageBoundary key={route.page}>
  <Suspense fallback={<div className="center" role="status">학습 자료를 준비하고 있어요.</div>}>
  {['study','result','cards','player'].includes(route.page)?content:<Shell>{content}</Shell>}
  </Suspense>
+ <Suspense fallback={null}>{overlay&&<Overlay key={overlay.type}/>}</Suspense>
+ </PageBoundary>
  <Reminders/>
  <MergeNotice/>
- <Suspense fallback={null}>{overlay&&<Overlay key={overlay.type}/>}</Suspense>
  {message&&!saveError&&<div className="toast" role="status">{message}</div>}
  </>
 }
@@ -137,6 +167,4 @@ async function prepareLessons(){
 Promise.all([currentUser(),prepareLessons()]).then(async ([user])=>({user,initial:await readLocal(user.id)})).then(({initial,user})=>root.render(<Provider initial={initial} user={user}><App/></Provider>)).catch(()=>{
  root.render(<section className="center paper stack"><h2>기기 저장소를 열 수 없어요</h2><p>브라우저의 저장소 설정을 확인하거나 일반 창으로 다시 열어 주세요. 임시 학습은 새로고침하면 기록이 사라져요.</p><button className="primary" onClick={()=>location.reload()}>다시 시도</button><button className="secondary" onClick={()=>root.render(<Provider temporary initial={{...emptyHead,profile:initialProfile()}}><App/></Provider>)}>임시로 학습하기</button></section>)
 })
-if(import.meta.env.PROD&&'serviceWorker' in navigator){
- window.addEventListener('load',()=>{void navigator.serviceWorker.register('./sw.js').catch(()=>console.warn('오프라인 학습 준비 실패'))})
-}
+prepareOffline()

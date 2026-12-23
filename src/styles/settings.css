@@ -20,3 +20,5 @@
 @media(max-width:895px){.settings-layout{grid-template-columns:minmax(0,1fr);gap:18px}}
 .copies .minor{align-items:flex-start;background:var(--paper);text-align:left}
 .copies span{max-width:100%;overflow-wrap:anywhere;white-space:pre-wrap}
+.offline-info{border-top:1px solid var(--line);margin-top:14px;padding:17px 0 8px}
+.offline-info p{font-size:.94rem;color:var(--muted)}

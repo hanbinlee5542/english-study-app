@@ -3,6 +3,7 @@ import { Bell,Check, ChevronRight,Database, Download, GraduationCap, Headphones,
 import { useApp } from '../app'
 import {dateKey, initialProfile,grades,type Profile} from '../domain/model'
 import {downloadFile,verify} from '../storage/db'
+import {useOffline,refreshOffline} from '../storage/offline'
 import {mergeBackup} from '../storage/merge'
 import {say,voices} from '../voice'
 import {Dialog,LinkRow,Toggle} from './primitives'
@@ -81,6 +82,26 @@ function Account(){
   <Connection/>
  </section>
 }
+function OfflineInfo(){
+ const data=useOffline()
+ const {online}=useApp()
+ const messages={
+   development:'개발 중인 화면에서는 인터넷 연결이 필요해요. 설치용 버전에서 오프라인 학습을 준비해요.',
+   unsupported:'이 브라우저에서는 오프라인 저장을 지원하지 않아요.',
+   preparing:'문제와 해설을 기기에 준비하고 있어요.',
+   ready:'오프라인 학습 준비 완료',
+   incomplete:'학습 자료 '+data.missing+'개가 기기에 없어요.',
+   failed:'오프라인 준비를 확인하지 못했어요. 연결 상태와 기기 저장 공간을 확인해 주세요.'
+ }
+ const retry=data.status==='incomplete'||data.status==='failed'
+ return <div className="offline-info stack tight">
+   <strong>오프라인 학습</strong>
+   <p role="status">{messages[data.status]}</p>
+   {data.status==='ready'&&<small>학습 자료 약 {((data.bytes??0)/1024/1024).toFixed(1)}MB · 음성은 기기에 따라 인터넷 연결이 필요해요.</small>}
+   {data.update&&<small>새 버전이 준비됐어요. 학습을 저장하고 이 앱의 모든 창을 닫았다가 다시 열면 적용돼요.</small>}
+   {retry&&<button className="minor" disabled={!online} onClick={()=>void refreshOffline(true)}>{online?'다시 준비하기':'인터넷에 연결한 뒤 다시 시도하세요'}</button>}
+ </div>
+}
 function DataSettings(){
  const {profile,items,importRecords,temporary,replace:replaceStored,notify,setOverlay,go,cloud}=useApp()
  const [busy,setBusy]=useState(false)
@@ -126,6 +147,7 @@ function DataSettings(){
    <LinkRow icon={<Download size={20}/>} heading="앱 설치 안내" onClick={()=>setOverlay({type:'install'})}/>
    {!cloud.account&&<LinkRow icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>{setError('');setReset(true)}}/>}
    {cloud.account&&<p className="sub">로그아웃한 뒤 기기에 남아 있는 게스트 기록을 초기화할 수 있어요.</p>}
+   <OfflineInfo/>
    <details className="notices"><summary>학습 자료와 오픈소스 안내</summary>
     <p>어휘 수준은 학습용 추정치예요. 확장 어휘의 미국식 발음은 CMUdict 자료에서 간략하게 변환해 발음과 강세가 문맥에 따라 달라질 수 있어요.</p>
     <a href="./licenses/cmudict.txt" target="_blank" rel="noreferrer">CMUdict 이용 조건</a>
@@ -152,23 +174,4 @@ export function SettingsPage(){
   <div className="stack"><Account/><Schedule/><Appearance/></div>
   <div className="stack"><Sound/><DataSettings/></div>
  </div>
-}
-export function Reminders(){
- const {profile:{prefs},time}=useApp()
- useEffect(()=>{
-  if(!prefs.reminder||!('Notification' in window)||Notification.permission!=='granted')return
-  const d=new Date(time)
-  const now=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')
-  if(now!==prefs.reminder)return
-  try{
-    if(localStorage.getItem('last-reminder')===dateKey(time))return
-    localStorage.setItem('last-reminder',dateKey(time))
-    const title='Dayling · 오늘의 영어'
-    const options={body:'오늘의 표현을 연습할 시간이에요.',tag:'daily',icon:'./icon-192.png'}
-    if('serviceWorker' in navigator&&navigator.serviceWorker.controller){
-     void navigator.serviceWorker.ready.then(reg=>reg.showNotification(title,options)).catch(()=>{})
-    }else new Notification(title,options)
-  }catch{ /* optional notifications */ }
- },[prefs.reminder,time])
- return null
 }

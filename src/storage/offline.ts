@@ -1,0 +1,90 @@
+import {useEffect,useSyncExternalStore} from 'react'
+
+type Status='development'|'unsupported'|'preparing'|'ready'|'incomplete'|'failed'
+type Report={status:Status,missing?:number,bytes?:number,update?:boolean}
+const available=import.meta.env.PROD&&'serviceWorker' in navigator&&window.isSecureContext
+let report:Report={status:!import.meta.env.PROD?'development':available?'preparing':'unsupported'}
+const listeners=new Set<()=>void>()
+const subscribe=(callback:()=>void)=>{
+ listeners.add(callback)
+ return ()=>{listeners.delete(callback)}
+}
+function publish(value:Report){
+ report=value
+ for(const listener of listeners)listener()
+}
+const observed=new WeakSet<ServiceWorkerRegistration>()
+const workers=new WeakSet<ServiceWorker>()
+let registration:ServiceWorkerRegistration|undefined
+let request=0
+function inspect(worker:ServiceWorker,repair:boolean){
+ return new Promise<Report>((resolve,reject)=>{
+   const {port1,port2}=new MessageChannel()
+   const timer=setTimeout(()=>{port1.close();reject(Error('timeout'))},repair?45000:7000)
+   port1.onmessage=({data})=>{
+    clearTimeout(timer)
+    port1.close()
+    if(!data||!Number.isSafeInteger(data.missing)||data.missing<0||data.missing>data.total){reject(Error('missing'));return}
+    resolve({status:data.missing?'incomplete':'ready',missing:data.missing,bytes:data.bytes})
+   }
+   worker.postMessage(repair?'dayling.repair':'dayling.status',[port2])
+ })
+}
+function observe(reg:ServiceWorkerRegistration){
+ const watch=()=>{
+  const worker=reg.installing??reg.waiting??reg.active
+  if(!worker||workers.has(worker))return
+  workers.add(worker)
+  worker.addEventListener('statechange',()=>{
+    if(worker.state==='activated'||worker.state==='installed'&&reg.active)void refreshOffline()
+    if(worker.state==='redundant'&&!reg.active)publish({status:'failed'})
+  })
+ }
+ if(!observed.has(reg)){
+  reg.addEventListener('updatefound',watch)
+  observed.add(reg)
+ }
+ watch()
+}
+export async function refreshOffline(repair=false){
+ if(!available)return
+ const id=++request
+ if(repair)publish({status:'preparing'})
+ try{
+   if(!registration||!registration.active&&!registration.installing){
+     registration=await navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'})
+   }
+   if(id!==request)return
+   observe(registration)
+   const active=registration.active
+   if(active?.state!=='activated'){
+     publish({status:registration.installing||active?'preparing':'failed'})
+     return
+   }
+   const next=await inspect(active,repair)
+   if(id===request)publish({...next,update:!!registration.waiting})
+ }catch{
+   if(id===request)publish({status:'failed'})
+ }
+}
+export function prepareOffline(){
+ if(!available)return
+ const check=()=>void refreshOffline()
+ navigator.serviceWorker.addEventListener('controllerchange',check)
+ if(document.readyState==='complete')check()
+ else window.addEventListener('load',check,{once:true})
+}
+export function useOffline(){
+ const data=useSyncExternalStore(subscribe,()=>report)
+ useEffect(()=>{
+   const check=()=>void refreshOffline()
+   check()
+   window.addEventListener('focus',check)
+   window.addEventListener('online',check)
+   return ()=>{
+    window.removeEventListener('focus',check)
+    window.removeEventListener('online',check)
+   }
+ },[])
+ return data
+}

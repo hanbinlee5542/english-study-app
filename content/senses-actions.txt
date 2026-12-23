@@ -1,0 +1,80 @@
+# 단어가 행동 또는 사물을 나타낼 때의 차이
+mop|1|일상|명사|대걸레/걸레|청소 도구|I need a mop and a bucket.|대걸레와 양동이가 필요해요.
+mop|2|일상|동사|물걸레로 닦다/대걸레질하다/걸레질하다|바닥 청소 동작|Can you mop the kitchen floor?|주방 바닥을 물걸레로 닦아 줄래요?
+clear|2|일상/학교|형용사|분명한/명확한/확실한|설명이나 지시|Your instructions were clear.|설명이 명확했어요.
+clear|2|자연|형용사|맑은/깨끗한|하늘의 상태|The sky is clear today.|오늘은 하늘이 맑아요.
+clear|2|일상/직장|동사|치우다/정리하다|식사 후 뒤처리|Please clear the table after dinner.|저녁을 먹고 나서 식탁을 치워 주세요.
+clear|3|기술|동사|비우다/지우다/삭제하다|기기에 남은 데이터|You can clear the clipboard now.|이제 클립보드를 비울 수 있어요.
+set|2|자연|동사|지다/저물다|해가 수평선 아래로|The sun will set at six.|해는 여섯 시에 질 거예요.
+set|2|기술/일상|동사|맞추다/설정하다|알람과 시간|I set my alarm for seven.|알람을 일곱 시에 맞췄어요.
+set|2|직장/학교|동사|정하다/세우다/결정하다|목표와 기준|We need to set clear priorities.|우선순위를 명확히 정해야 해요.
+set|3|음식/쇼핑|명사|세트/한 벌/한 조/한 묶음|함께 쓰는 물건들|I bought a set of bowls.|그릇 한 세트를 샀어요.
+set|3|일상/직장|동사|놓다/내려놓다/두다|위치와 배치|Set the tray on the counter.|쟁반을 조리대 위에 놓아 주세요.
+vacuum|2|학교/기술|명사|진공/진공 상태|공기가 없는 공간|Sound cannot travel through a vacuum.|진공에서는 소리가 전달되지 않아요.
+vacuum|2|일상|명사|진공청소기/청소기|먼지를 빨아들이는 기기|Our vacuum is in the closet.|우리 집 청소기는 벽장 안에 있어요.
+vacuum|2|일상|동사|진공청소기로 청소하다/청소기를 돌리다|바닥의 먼지를 없애는 동작|I vacuum the rug every Sunday.|일요일마다 러그에 청소기를 돌려요.
+speed|2|여행/기술|명사|속도/빠르기|거리와 시간의 관계|Reduce your speed on curves.|굽은 길에서는 속도를 줄이세요.
+speed|3|여행|동사|과속하다/빨리 달리다|운전 규칙|Don't speed near the school.|학교 근처에서는 과속하지 마세요.
+awake|3|건강|형용사|깨어 있는/잠들지 않은|수면 상태|Are you still awake?|아직 깨어 있어요?
+awake|4|일상|동사|잠에서 깨다/잠이 깨다/일어나다|아침에 눈을 뜨는 동작|I often awake before dawn.|저는 종종 동트기 전에 잠에서 깨요.
+mistake|2|학교/감정|명사|실수/잘못/착오|시험이나 일에서 생긴 오류|I made a mistake on the last question.|마지막 문제에서 실수했어요.
+mistake|3|일상|동사|착각하다/잘못 알다/오인하다|다른 사람으로 알아볼 때|People often mistake me for my brother.|사람들이 자주 저를 제 형으로 착각해요.
+cast|4|취미|명사|출연진/배우진|공연에 참여한 사람들|The cast took a bow.|출연진이 인사했어요.
+cast|4|취미|동사|배역을 맡기다/캐스팅하다|극 중 역할|They cast him as the king.|그에게 왕 역할을 맡겼어요.
+cast|4|사회|동사|던지다/행사하다/투표하다|선거에서 한 표를|Where can I cast my vote?|어디에서 투표할 수 있나요?
+ring|1|일상/쇼핑|명사|반지|손가락에 끼는 장신구|She wears a silver ring.|그녀는 은반지를 껴요.
+ring|1|일상/학교|동사|울리다/울리게 하다/전화를 걸다|전화나 초인종 소리|Did you hear the phone ring?|전화벨 울리는 소리 들었어요?
+spring|4|일상|동사|튀어 오르다/뛰어오르다/벌떡 일어나다|갑작스러운 움직임|The noise made me spring out of bed.|그 소리에 침대에서 벌떡 일어났어요.
+test|1|학교|명사|시험/검사/테스트|수업에서 치르는 평가|We have a math test tomorrow.|내일 수학 시험이 있어요.
+test|2|기술/직장|동사|시험하다/검사하다/테스트하다/시험해 보다|장비의 작동 확인|Let's test the speakers before the call.|통화 전에 스피커를 테스트해 봐요.
+plug|2|일상/기술|명사|플러그/전원 플러그|전기 코드 끝부분|The plug doesn't fit this outlet.|이 플러그는 콘센트에 맞지 않아요.
+plug|2|기술|동사|꽂다/연결하다|전기 기기와 콘센트|Plug the charger into the wall.|충전기를 벽에 있는 콘센트에 꽂으세요.
+plug|3|일상|명사|마개|배수구를 막는 물건|I pulled the plug out of the sink.|싱크대 마개를 뺐어요.
+mail|2|일상|명사|우편/우편물|편지와 소포|Has the mail arrived yet?|우편물이 벌써 왔나요?
+mail|2|직장/일상|동사|부치다/우편으로 보내다/발송하다|편지를 보내는 행동|I'll mail the package today.|오늘 소포를 부칠게요.
+file|1|직장/기술|명사|파일/서류철|자료를 담은 것|Open the file I sent you.|제가 보낸 파일을 열어 보세요.
+file|3|직장|동사|철하다/정리하다/분류하여 보관하다|사무실에서 서류 보관|Please file the receipts by date.|영수증을 날짜순으로 정리해 주세요.
+file|4|직장/사회|동사|제출하다/접수하다/제기하다|공식적인 신청|You can file a complaint online.|온라인으로 민원을 제기할 수 있어요.
+list|1|학교/쇼핑|명사|목록/리스트/명단|항목을 모은 것|Is my name on the list?|명단에 제 이름이 있나요?
+list|2|학교/직장|동사|나열하다/열거하다/목록을 만들다|항목을 하나씩 적기|List the main problems first.|주요 문제를 먼저 나열하세요.
+sketch|3|취미|명사|스케치/밑그림|그림의 초안|This is a sketch of our house.|우리 집을 그린 스케치예요.
+sketch|3|취미|동사|스케치하다/대강 그리다/밑그림을 그리다|연필로 빠르게 그리는 동작|I like to sketch buildings.|건물을 스케치하는 걸 좋아해요.
+photograph|2|취미|명사|사진|카메라로 담은 결과물|I found an old photograph of my dad.|아빠의 옛 사진을 찾았어요.
+photograph|2|취미/자연|동사|사진을 찍다/촬영하다|카메라를 사용하는 동작|We photograph wildflowers in April.|우리는 4월에 야생화 사진을 찍어요.
+bike|0|여행|명사|자전거|두 바퀴가 달린 탈것|This is my new bike.|이건 제 새 자전거예요.
+bike|2|여행/건강|동사|자전거를 타다/자전거로 가다|통근 방법|I bike to work twice a week.|일주일에 두 번은 자전거로 출근해요.
+label|2|쇼핑|명사|라벨/표지/상표|제품에 붙은 정보|Read the label before you buy it.|사기 전에 라벨을 읽어 보세요.
+label|2|쇼핑/직장|동사|라벨을 붙이다/표시하다/이름표를 붙이다|포장한 상자를 구분하는 동작|Label each box with a number.|각 상자에 번호표를 붙이세요.
+log|3|자연|명사|통나무|잘라 낸 나무토막|We sat on a log by the fire.|우리는 불 옆에 있는 통나무에 앉았어요.
+log|3|기술/직장|동사|기록하다/일지에 적다|작업 시간이나 이동 거리|Please log your hours each day.|매일 일한 시간을 기록해 주세요.
+log|3|기술|명사|일지/기록/로그|시스템에 남은 내역|I checked the error log.|오류 기록을 확인했어요.
+schedule|2|여행/직장|명사|일정/시간표/스케줄|시간을 정리한 표|Is the train on schedule?|기차가 예정대로 운행되나요?
+schedule|2|학교/직장|동사|일정을 잡다/예정하다/일정을 정하다|회의 날짜를 잡는 행동|Could we schedule a meeting for Friday?|금요일로 회의 일정을 잡을 수 있을까요?
+import|4|직장|명사|수입/수입품|다른 나라에서 사 온 물건|Coffee is a major import here.|이곳에서 커피는 주요 수입품이에요.|ˈɪmpɔɹt
+import|4|직장|동사|수입하다|해외에서 상품을 들여오는 행동|They import tea from India.|그들은 인도에서 차를 수입해요.|ɪmˈpɔɹt
+import|4|기술|동사|가져오다/불러오다|앱에 외부 자료를 추가할 때|You can import your contact list.|연락처 목록을 가져올 수 있어요.|ɪmˈpɔɹt
+export|4|직장|명사|수출/수출품|외국에 파는 물건|Rice is a major export of this region.|쌀은 이 지역의 주요 수출품이에요.|ˈɛkspɔɹt
+export|4|직장|동사|수출하다|해외로 상품을 파는 행동|We export cars to Canada.|우리는 캐나다에 자동차를 수출해요.|ɪkˈspɔɹt
+export|4|기술|동사|내보내다/파일로 저장하다|다른 프로그램에서 쓸 자료|Export the report as a PDF.|보고서를 PDF 파일로 내보내세요.|ɪkˈspɔɹt
+block|2|여행/사회|명사|구획/블록/구역|도시에서 거리를 셀 때|The library is one block away.|도서관은 한 블록 거리에 있어요.
+block|2|기술/일상|동사|막다/차단하다/가로막다|전화나 접근을 제한하는 행동|Can I block calls from this number?|이 번호에서 오는 전화를 차단할 수 있나요?
+format|3|기술|명사|형식/서식/포맷|파일 종류|What file format do you need?|어떤 파일 형식이 필요한가요?
+format|3|기술|동사|서식을 지정하다/형식을 정하다/포맷하다|텍스트 꾸미기|Here's how to format a table.|표의 서식을 지정하는 방법은 이래요.
+track|2|여행|명사|선로/철로|철도역에서|The train leaves from track six.|기차는 6번 선로에서 출발해요.
+track|2|자연|명사|자취/발자국/흔적|눈 위에 동물이 남긴 것|We found a bear track in the snow.|눈밭에서 곰 발자국을 발견했어요.
+track|3|쇼핑/기술|동사|추적하다/조회하다/위치를 확인하다|택배가 어디 있는지 알아볼 때|You can track the shipment online.|인터넷으로 배송 현황을 조회할 수 있어요.
+track|3|건강/직장|동사|기록하다/꾸준히 살피다/관리하다|운동량과 변화|I track my workouts on my phone.|휴대폰에 운동 기록을 남겨요.
+switch|2|일상|명사|스위치/전원 버튼|불을 켜는 장치|Where's the light switch?|전등 스위치가 어디 있어요?
+switch|2|기술/여행|동사|바꾸다/전환하다/갈아타다|두 가지 중 다른 것을 선택할 때|Can I switch languages here?|여기서 언어를 바꿀 수 있나요?
+enter|2|여행/일상|동사|들어가다/입장하다|건물이나 방|You can enter through this door.|이 문으로 들어가시면 돼요.
+enter|2|기술|동사|입력하다/기입하다|화면에 정보를 적을 때|Enter your phone number here.|여기에 전화번호를 입력하세요.
+scan|3|학교|동사|훑어보다/빠르게 살피다|글에서 정보를 빨리 찾을 때|Scan the list for your name.|목록을 훑어보고 이름을 찾으세요.
+scan|3|기술|동사|스캔하다/읽어 들이다|휴대폰 카메라나 복합기|Use your camera to scan the code.|카메라로 코드를 스캔하세요.
+enable|3|기술/학교|동사|가능하게 하다/할 수 있게 하다|새로운 능력이나 기회|These tools enable us to work remotely.|이 도구들 덕분에 우리는 원격으로 일할 수 있어요.
+enable|3|기술|동사|활성화하다/켜다/사용하도록 설정하다|설정에서 기능을 선택할 때|You can enable dark mode here.|여기서 다크 모드를 켤 수 있어요.
+draft|3|직장|동사|초안을 작성하다/초안을 쓰다|글의 첫 버전을 만드는 행동|Could you draft a response?|답변 초안을 작성해 주실 수 있나요?
+draft|3|직장/학교|명사|초안/원고/초고|수정 전의 글|Please read my first draft.|제 초고를 읽어 주세요.
+pair|3|기술|동사|페어링하다/연결하다/짝짓다|무선 기기를 함께 쓸 때|Can I pair these headphones with my phone?|이 헤드폰을 휴대폰에 연결할 수 있나요?
+back|3|직장/사회|동사|지지하다/지원하다/후원하다|의견에 힘을 보탤 때|Will you back our plan?|저희 계획을 지지하시겠어요?
+left|1|여행/일상|형용사|왼쪽의/왼쪽|방향을 말할 때|Use the door on the left.|왼쪽 문을 이용하세요.
+left|2|일상/음식|형용사|남은/남아 있는|수량을 물을 때|Is there any bread left?|남은 빵이 있나요?

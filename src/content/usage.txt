@@ -27,3 +27,6 @@ little|한정사|양이 아주 적을 때|We have little time left.|남은 시�
 enough|한정사|필요한 양을 채울 때|We have enough food.|음식이 충분히 있어요.|명사 앞에는 enough food처럼, 형용사 뒤에는 warm enough처럼 써요.
 other|한정사|나머지를 가리킬 때|Where is the other shoe?|나머지 신발 한 짝은 어디 있어요?|두 개 중 남은 하나에는 the other를 자주 써요.
 more|한정사|추가로 더 필요한 양|We need more chairs.|의자가 더 필요해요.|셀 수 있는 명사와 셀 수 없는 명사에 모두 쓸 수 있어요.
+read|동사|글이나 책|I read a few pages every morning.|아침마다 몇 쪽씩 읽어요.|현재형 read는 /ɹid/, 과거형과 과거분사 read는 /ɹɛd/로 읽어요. 철자는 같아요.
+proofread|동사|글의 오탈자|I'll proofread your report after lunch.|점심 후에 보고서의 오탈자를 확인해 줄게요.|read와 마찬가지로 과거형과 과거분사는 끝부분을 /ɹɛd/로 발음해요.
+wound|명사|피부가 다쳤을 때|The wound on my knee is healing.|무릎에 난 상처가 아물고 있어요.|‘상처’는 /wund/, wind가 ‘감다’일 때의 과거형 wound는 /waʊnd/로 발음해요.

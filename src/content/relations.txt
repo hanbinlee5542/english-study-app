@@ -36,7 +36,7 @@ young / old:나이_든
 rich wealthy / poor
 healthy / sick ill
 well:잘 / badly
-awake / asleep
+awake:깨어_있는 / asleep
 alive / dead
 strong powerful / weak:약한
 energetic / tired exhausted
@@ -76,7 +76,7 @@ correct:올바른 accurate right:올바른 / incorrect wrong
 true / false
 similar alike / different
 same / different
-clear obvious / unclear
+clear:분명한 obvious / unclear
 real / fake
 natural:천연의 / artificial:인공적인
 public:공공의 / private
@@ -94,7 +94,7 @@ local / global
 indoor / outdoor
 north / south
 east / west
-left / right:오른쪽의
+left:왼쪽의 / right:오른쪽의
 inside / outside
 front / back:뒤쪽
 top / bottom
@@ -155,7 +155,7 @@ add / subtract
 include contain / exclude
 attach / detach
 join:참여하다 / leave:떠나다
-enter / exit:나가다
+enter:들어가다 / exit:나가다
 push / pull
 raise:올리다 / lower
 lift:들어_올리다 / drop

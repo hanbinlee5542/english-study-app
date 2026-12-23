@@ -8,7 +8,7 @@ import {filterItems,question} from '../src/domain/plan'
 import {begin,setSession,submit,next,edit} from '../src/domain/session'
 import {inSense} from '../src/domain/senses'
 import {relatedTo,similarTerms} from '../src/domain/relations'
-import {findWord,extractForms} from '../src/content/forms'
+import {findWord,extractForms,formCandidates} from '../src/content/forms'
 import {pickOptions} from '../src/domain/catalog'
 import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
@@ -247,4 +247,33 @@ it('P01 every sense carries an example and accepts only appropriate registered K
  expect(senses).toBeGreaterThanOrEqual(800)
  const stats=JSON.parse(readFileSync('public/data/lexicon.json','utf8'))
  expect(stats.contextual).toEqual({words:baseItems.filter(i=>i.senses).length,meanings:senses})
+})
+it('C04, C06 limits inflected forms to the right sense and part of speech',()=>{
+ const lie=findWord('lie')!
+ expect(lie.variants).toBe('lies · lay · lain · lying')
+ expect(inSense(lie,'거짓말하다').variants).toBe('lies · lied · lying')
+ expect(inSense(lie,'거짓말').variants).toBeUndefined()
+ expect(findWord('lied')?.ko).toBe('거짓말하다')
+ expect(findWord('lain')?.ko).toBe('눕다')
+ expect(findWord('booked')?.ko).toBe('예약하다')
+ expect(findWord('wound')).toMatchObject({ko:'상처',ipa:'wund'})
+ expect(formCandidates('wound').map(i=>i.ko)).toEqual(['상처','감다'])
+ expect(inSense(findWord('wind')!,'감다').variants).toContain('wound')
+ expect(findWord('sprang')?.ko).toBe('튀어 오르다')
+ expect(findWord('spring')?.variants).toBeUndefined()
+ expect(formCandidates('left').map(i=>i.ko)).toEqual(expect.arrayContaining(['왼쪽의','남은','떠나다','남기다']))
+ expect(formCandidates('lay').map(i=>i.en)).toEqual(expect.arrayContaining(['lay','lie']))
+ expect(extractForms([['booked',''],['book',''],['lied','']])).toEqual([['book','예약하다'],['lie','거짓말하다']])
+ expect(findWord('read')?.tip).toMatch(/ɹid.*ɹɛd/)
+})
+it('C02, C06 every verb in the built-in patterns can be looked up in all five forms',()=>{
+ const issues:string[]=[]
+ const verbs=readFileSync('content/verb-en.txt','utf8').split(/\r?\n/).filter(s=>s&&!s.startsWith('#'))
+ for(const row of verbs){
+   const [lemma,...forms]=row.split(' ')
+   for(const form of [lemma,...forms]){
+     if(!formCandidates(form).some(i=>i.en.toLowerCase()===lemma&&i.pos==='동사'))issues.push(lemma+' / '+form)
+   }
+ }
+ expect(issues).toEqual([])
 })

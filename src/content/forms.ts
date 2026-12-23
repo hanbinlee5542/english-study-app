@@ -11,7 +11,7 @@ function register(raw:string,defaultGroup:string){
   if(!line.trim()||line.startsWith('#'))continue
   if(line.startsWith('@')){group=line.slice(1);continue}
   const [word,...forms]=line.split(' ')
-  irregular.set(group+' '+word,[...new Set(forms.filter(form=>form!==word))])
+  irregular.set(group+' '+word.replaceAll('_',' '),[...new Set(forms.filter(form=>form!==word))])
  }
 }
 // Keep the same participles and spellings as the offline lessons.

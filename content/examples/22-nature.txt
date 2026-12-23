@@ -1,0 +1,26 @@
+environment|We talked about ways to protect the environment.|우리는 환경을 보호할 방법에 관해 이야기했어요.|자연환경을 뜻할 때는 보통 the environment라고 해요.
+climate|The island has a warm, dry climate.|그 섬은 기후가 따뜻하고 건조해요.|한 지역의 오랜 날씨 특성은 climate, 그날그날의 날씨는 weather라고 해요.
+sunshine|We sat outside and enjoyed the sunshine.|우리는 밖에 앉아서 햇살을 즐겼어요.|따뜻하고 기분 좋은 햇살을 표현할 때 자주 써요.
+sunlight|This room gets plenty of sunlight in the morning.|이 방은 아침에 햇빛이 잘 들어요.|태양에서 오는 빛 자체를 말할 때 자주 써요.
+sunrise|We got up early to watch the sunrise.|우리는 해돋이를 보려고 일찍 일어났어요.
+sunset|The sky turned pink just before sunset.|해가 지기 직전에 하늘이 분홍빛으로 변했어요.|시점을 나타낼 때 at sunset처럼 관사를 생략할 수 있어요.
+moonlight|We walked home in the moonlight.|우리는 달빛을 받으며 집으로 걸어갔어요.
+shadow|I could see my shadow on the wall.|벽에 제 그림자가 보였어요.|빛을 막은 물체의 윤곽이 바닥이나 벽에 드리운 모습이에요.
+thunder lightning|I saw lightning and then heard thunder.|번개가 치는 걸 본 뒤에 천둥소리가 들렸어요.|귀로 듣는 소리는 thunder, 눈으로 보는 빛은 lightning이에요.|a clap of thunder 천둥소리 한 번
+raincoat|I left my raincoat on the bus.|버스에 비옷을 두고 내렸어요.
+fog|We couldn't see the bridge through the fog.|안개 때문에 다리가 보이지 않았어요.
+snowman|We made a snowman in the yard.|마당에서 눈사람을 만들었어요.|눈사람 여러 개는 snowmen이에요.
+snowball|A snowball hit the window.|눈덩이가 창문에 부딪혔어요.
+storm|Last night's storm knocked down two trees.|어젯밤에 폭풍이 불어 나무 두 그루가 쓰러졌어요.
+jungle waterfall|We walked through the jungle to a waterfall.|우리는 정글을 지나 폭포까지 걸어갔어요.
+pond surface|A leaf floated on the surface of the pond.|나뭇잎 하나가 연못 수면에 떠 있었어요.
+shore|We could see the shore from the boat.|배에서 물가가 보였어요.|바다나 호수처럼 넓은 물과 땅이 만나는 곳을 말해요.|on the shore of a lake 호숫가에
+cave|The air felt cold inside the cave.|동굴 안은 공기가 차갑게 느껴졌어요.
+soil|The soil in this pot is still wet.|이 화분의 흙은 아직 젖어 있어요.
+mud|My shoes were covered in mud.|신발에 진흙이 잔뜩 묻었어요.|물에 젖어 질척한 흙을 말해요.
+woodland|A quiet path runs through the woodland.|숲 사이로 조용한 오솔길이 나 있어요.
+bush|A rabbit disappeared behind a bush.|토끼가 덤불 뒤로 사라졌어요.
+rose|She put a red rose in a vase.|그녀는 꽃병에 빨간 장미 한 송이를 꽂았어요.|동사 rise의 과거형도 철자가 rose예요.
+lily:lilies tulip:tulips|The garden is full of lilies and tulips.|정원에 백합과 튤립이 가득해요.|lily의 복수형은 끝의 y를 ies로 바꿔요.
+sunflower|The sunflower grew taller than I did.|해바라기가 저보다 더 크게 자랐어요.
+wildlife|We saw lots of wildlife on our camping trip.|캠핑을 하면서 야생 동물을 많이 봤어요.|여러 동물을 한꺼번에 가리키는 셀 수 없는 명사예요.

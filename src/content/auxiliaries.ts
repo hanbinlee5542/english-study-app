@@ -1,6 +1,6 @@
 import {formCandidates} from './forms'
 
-const subjects=new Set('i we you he she they it anyone someone everyone'.split(' '))
+const subjects=new Set('i we you he she they it anyone someone everyone anybody somebody everybody nobody anything something everything nothing'.split(' '))
 const modifiers=new Set('not never always already both also recently still probably certainly nearly almost finally suddenly ever just really previously once often even originally only actually'.split(' '))
 const participles=new Set('been become begun bent bitten blown bought broken brought built caught chosen come cost cut dealt done drawn driven eaten fallen fed felt found flown forgotten forgiven frozen given gone got gotten grown had heard held hidden hit hung kept known left lent let lost made meant met paid proofread put read ridden risen run said seen sent set reset rewritten shown shrunk shut slept sold spent stood stolen stuck sung swept swum taken taught thought thrown told torn understood woken won worn written'.split(' '))
 const passive=new Set('allowed approved asked assigned brought canceled cancelled changed charged chosen collected completed covered delayed delivered designed discovered divided filled finished found given held included installed invited launched made moved offered opened organized paid picked postponed prepared provided published released repaired replaced requested required returned saved scheduled selected sent served shared shown signed sold stored stolen taken tested told trained updated used washed weighed written'.split(' '))
@@ -46,7 +46,8 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
  if(!question||i>0&&!questionStart.has(words[i-1])&&!['which','what','how'].includes(words[0]))return
  const start=i+1
  if(subjects.has(words[start])){
-  const verb=afterAdverbs(words,start+1)
+  const number=['you','we','they'].includes(words[start])&&['two','three','four'].includes(words[start+1])
+  const verb=afterAdverbs(words,start+(number?2:1))
   return accept(verb)?verb:undefined
  }
  const first=start+Number(determiners.has(words[start]))

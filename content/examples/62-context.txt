@@ -63,7 +63,7 @@ bookshop|She works at a bookshop by the sea.|그녀는 바닷가 서점에서 �
 syllable|The accent falls on the first syllable.|첫 음절에 강세가 와요.|소리 내어 읽을 때 모음 소리를 중심으로 나뉘는 단위예요.|a two-syllable word · 두 음절 단어
 magnet|My physics professor showed us how a magnet works.|물리학 교수님이 자석의 원리를 보여 주셨어요.|철 같은 물질을 끌어당기는 물체예요.|a fridge magnet · 냉장고 자석
 spaceship|Let's pretend we're on a spaceship.|우리가 우주선에 타고 있는 척하자.|우주를 여행할 수 있는 탈것이에요.
-braille|My neighbor is blind and reads books in braille.|제 이웃은 시각 장애가 있어서 점자로 된 책을 읽어요.|손끝으로 돌기를 읽는 문자 체계예요.|in braille · 점자로
+braille|My neighbor is blind and reads books in braille.|제 이웃은 시각 장애가 있고 점자로 책을 읽어요.|손끝으로 돌기를 읽는 문자 체계예요.|in braille · 점자로
 paperback|The paperback outsold the hardcover last month.|지난달에는 종이 표지 책이 양장본보다 더 많이 팔렸어요.|겉표지가 구부러지는 책이에요.|a paperback edition · 종이 표지 판본
 hardcover|The hardcover costs five dollars more.|양장본은 5달러 더 비싸요.|딱딱한 표지를 씌워 튼튼하게 제본한 책이에요.
 cue:cues|We used colors as visual cues on the map.|지도에서 시각적으로 구분하기 쉽도록 색을 썼어요.|어떻게 행동하거나 판단할지 알려 주는 말이나 표시를 뜻해요.|a visual cue · 시각적 단서

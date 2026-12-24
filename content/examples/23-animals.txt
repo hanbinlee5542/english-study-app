@@ -5,7 +5,7 @@ hen chick:chicks|The hen led her chicks across the yard.|암탉이 병아리들�
 rooster|A rooster woke us up at five.|수탉 한 마리가 다섯 시에 우리를 깨웠어요.|영어에서는 수탉이 우는 것을 crow라고 해요.|a rooster crows 수탉이 울다
 hamster|My hamster sleeps during the day.|우리 햄스터는 낮에 자요.
 goldfish|There are two goldfish in the tank.|어항에 금붕어가 두 마리 있어요.|보통 한 마리든 여러 마리든 goldfish로 써요.
-squirrel|A squirrel hid a nut under the leaves.|다람쥐가 나뭇잎 아래에 견과 하나를 숨겼어요.
+squirrel|A squirrel hid a nut under the leaves.|다람쥐가 나뭇잎 밑에 견과류 한 알을 숨겼어요.
 rat|We saw a rat near the garbage cans.|쓰레기통 근처에서 쥐 한 마리를 봤어요.|보통 mouse보다 몸집이 큰 쥐를 가리켜요.
 rhinoceros|The rhinoceros rolled in the mud.|코뿔소가 진흙 속에서 뒹굴었어요.|일상 대화에서는 짧게 rhino라고도 해요.
 camel|We crossed the desert on a camel.|우리는 낙타를 타고 사막을 건넜어요.
@@ -25,8 +25,8 @@ feather|I found a soft white feather on the beach.|해변에서 부드러운 흰
 paw:paws|The puppy put its muddy paws on my jeans.|강아지가 진흙 묻은 발을 제 청바지 위에 올렸어요.|개나 고양이처럼 발바닥에 살이 도톰한 동물의 발이에요.
 octopus|The octopus hid under a rock.|문어가 바위 아래에 숨었어요.|여러 마리를 가리킬 때 octopuses라고 해요.
 jellyfish|A jellyfish floated past us.|해파리 한 마리가 우리 옆을 둥둥 떠갔어요.|끝에 fish가 붙지만 물고기는 아니에요.
-worm|The bird pulled a worm out of the ground.|새가 땅에서 지렁이 한 마리를 잡아당겨 꺼냈어요.|땅속에 사는 지렁이는 earthworm이라고도 해요.
-mosquito:mosquitoes|There are too many mosquitoes out here.|여기는 모기가 너무 많아요.|여러 마리일 때 mosquitoes와 mosquitos를 모두 써요.
+worm|The bird pulled a worm out of the ground.|새가 땅에서 지렁이 한 마리를 끌어냈어요.|땅속에 사는 지렁이는 earthworm이라고도 해요.
+mosquito:mosquitoes|There are too many mosquitoes out here.|밖에는 모기가 너무 많아요.|여러 마리일 때 mosquitoes와 mosquitos를 모두 써요.
 snail|A snail moved slowly across a leaf.|달팽이 한 마리가 잎사귀 위를 천천히 기어갔어요.
 planet|Which planet would you like to visit?|어느 행성에 가 보고 싶어요?|여럿 중 하나를 고르게 할 때 which 뒤에 이처럼 단수 명사를 쓸 수 있어요.
 astronaut rocket|The astronaut waved before getting into the rocket.|우주 비행사는 로켓에 타기 전에 손을 흔들었어요.

@@ -47,12 +47,21 @@ const compoundNotes=new Map([
  ['switch off','전원을 끄다'],['a bit','조금'],['such as','~와 같은'],
  ['on schedule','예정대로'],['in fashion','유행하는'],
  ['shook hands','악수했다'],['shake hands','악수하다'],['record player','레코드판을 재생하는 기기'],
- ['right away','바로, 즉시'],['in time with','~에 박자를 맞춰']
+ ['index finger','검지'],['right away','바로, 즉시'],['in time with','~에 박자를 맞춰']
 ])
 const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')\\b','gi')
 
 // Restrict literal-looking pairs to the object or situation that explains them.
 const contextPairs:[RegExp,string][]=[
+ [/\blighter(?= (?:shade of blue|color)\b)/gi,'더 밝은 (light의 비교급)'],
+ [/\bknocked down(?= two trees\b)/gi,'쓰러뜨렸다'],
+ [/\bknocked me over\b/gi,'나를 넘어뜨렸다'],
+ [/\bgarbage cans\b/gi,'쓰레기통'],
+ [/\bpulled up(?= outside the building\b)/gi,'차를 세웠다'],
+ [/\bout of breath\b/gi,'숨이 찬'],
+ [/\bcame out(?= after the author's death\b)/gi,'출간되었다'],
+ [/\bspeak up(?=\.?$)/gi,'자신의 생각을 말하다'],
+ [/\bgrew up(?= in a loving family\b)/gi,'자랐다'],
  [/\bcut off(?= the power\b)/gi,'끊다'],
  [/\bcomes in(?= at six\b)/gi,'출근하다'],
  [/\bout of(?= (?:glass cleaner|paper again)\b)/gi,'~이 다 떨어진'],

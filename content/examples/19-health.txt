@@ -2,7 +2,7 @@ brain|I took a walk to give my brain a rest.|머리를 좀 식히려고 산책�
 throat sore|I woke up with a sore throat.|아침에 일어나 보니 목이 아팠어요.|목이 아프다고 할 때 a sore throat라고 해요.
 stomachache|I went home early with a stomachache.|배가 아파서 일찍 집에 갔어요.|stomach와 ache를 합쳐 배에 느끼는 통증을 나타내요.
 toothache|I couldn't sleep because of a toothache.|이가 아파서 잠을 못 잤어요.
-earache|My daughter has an earache.|딸아이가 귀가 아프대요.
+earache|My daughter has an earache.|딸아이는 귀가 아파요.
 elbow|I bumped my elbow on the desk.|책상에 팔꿈치를 부딪혔어요.
 wrist|I wear my watch on my right wrist.|저는 오른쪽 손목에 시계를 차요.|첫 글자 w는 소리 내지 않아요.
 thumb|I held the coin between my thumb and index finger.|엄지와 검지 사이에 동전을 끼워 잡았어요.|끝의 b는 소리 내지 않아요.
@@ -10,7 +10,7 @@ ankle|I twisted my ankle playing soccer.|축구를 하다가 발목을 삐었어
 waist|I tied my jacket around my waist.|허리에 재킷을 묶었어요.|허리둘레나 옷이 걸치는 허리 부분을 말해요.|waist size 허리 사이즈
 bone|The dog buried a bone in the yard.|개가 마당에 뼈를 묻었어요.
 blood|There was a drop of blood on my shirt.|셔츠에 피가 한 방울 묻어 있었어요.|oo를 book이나 food와 다르게 /ʌ/로 읽어요.
-muscle|I pulled a muscle in my leg.|다리 근육이 늘어났어요.|pull a muscle은 근육이 늘어나 다치는 걸 말해요.
+muscle|I pulled a muscle in my leg.|다리 근육을 다쳤어요.|pull a muscle은 근육이 무리하게 늘어나 다치는 걸 말해요.
 chin|She rested her chin on her hand.|그녀는 손으로 턱을 괴었어요.|얼굴 아래에서 입술 밑으로 튀어나온 부분을 말해요.
 cheek|He kissed his daughter on the cheek.|그는 딸의 볼에 뽀뽀했어요.|kiss 뒤에 사람을 말하고 on the 뒤에 부위를 붙여요.
 tongue|I burned my tongue on the hot soup.|뜨거운 수프를 먹다가 혀를 데었어요.|끝의 ue는 소리 내지 않아요.
@@ -24,11 +24,11 @@ ambulance|An ambulance pulled up outside the building.|구급차 한 대가 건�
 bandage|She had a bandage around her knee.|그녀는 무릎에 붕대를 감고 있었어요.
 diet|Rice is an important part of my diet.|쌀은 제 식단에서 중요한 부분을 차지해요.|평소 먹는 음식의 종류나 식습관을 뜻할 수 있어요.
 nap|I took a short nap after lunch.|점심을 먹고 잠깐 낮잠을 잤어요.|짧게 잠든다고 할 때 take a nap을 써요.
-breathe|It's easier to breathe out here.|밖에 나오니 숨 쉬기가 더 편해요.|모음이 긴 /i/로 나고 마지막에는 목을 울려 /ð/를 내요.|breathe in and out 숨을 들이쉬고 내쉬다
+breathe|It's easier to breathe outside.|밖에서 숨 쉬기가 더 편해요.|모음이 긴 /i/로 나고 마지막에는 목을 울려 /ð/를 내요.|breathe in and out 숨을 들이쉬고 내쉬다
 sneeze|The dust made me sneeze.|먼지 때문에 재채기가 났어요.
 deaf|My grandfather is deaf in one ear.|할아버지는 한쪽 귀가 들리지 않아요.|어느 쪽 귀인지 in 뒤에 덧붙일 수 있어요.
 alive|Is that plant still alive?|저 식물은 아직 살아 있나요?|살아 있는 상태를 말할 때 보통 be나 stay 뒤에 써요.
-dead|We picked up the dead leaves in the yard.|우리는 마당에서 말라 죽은 잎들을 주웠어요.
+dead|We picked up the dead leaves in the yard.|우리는 마당에서 마른 나뭇잎을 주웠어요.
 unhealthy|I'm trying to change my unhealthy habits.|건강에 해로운 습관을 고치려고 해요.
 birth|Please enter your date of birth.|생년월일을 입력해 주세요.|서류에 생년월일을 쓸 때 date of birth를 자주 봐요.
 death|The book came out after the author's death.|그 책은 작가가 세상을 떠난 뒤에 출간됐어요.

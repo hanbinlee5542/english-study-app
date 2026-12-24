@@ -13,7 +13,7 @@ snowman|We made a snowman in the yard.|마당에서 눈사람을 만들었어요
 snowball|A snowball hit the window.|눈덩이가 창문에 부딪혔어요.
 storm|Last night's storm knocked down two trees.|어젯밤에 폭풍이 불어 나무 두 그루가 쓰러졌어요.
 jungle waterfall|We walked through the jungle to a waterfall.|우리는 정글을 지나 폭포까지 걸어갔어요.
-pond surface|A leaf floated on the surface of the pond.|나뭇잎 하나가 연못 수면에 떠 있었어요.
+pond surface|A leaf floated on the surface of the pond.|나뭇잎 한 장이 연못 수면에 떠 있었어요.
 shore|We could see the shore from the boat.|배에서 물가가 보였어요.|바다나 호수처럼 넓은 물과 땅이 만나는 곳을 말해요.|on the shore of a lake 호숫가에
 cave|The air felt cold inside the cave.|동굴 안은 공기가 차갑게 느껴졌어요.
 soil|The soil in this pot is still wet.|이 화분의 흙은 아직 젖어 있어요.
@@ -22,5 +22,5 @@ woodland|A quiet path runs through the woodland.|숲 사이로 조용한 오솔�
 bush|A rabbit disappeared behind a bush.|토끼가 덤불 뒤로 사라졌어요.
 rose|She put a red rose in a vase.|그녀는 꽃병에 빨간 장미 한 송이를 꽂았어요.|동사 rise의 과거형도 철자가 rose예요.
 lily:lilies tulip:tulips|The garden is full of lilies and tulips.|정원에 백합과 튤립이 가득해요.|lily의 복수형은 끝의 y를 ies로 바꿔요.
-sunflower|The sunflower grew taller than I did.|해바라기가 저보다 더 크게 자랐어요.
+sunflower|The sunflower grew taller than I did.|해바라기가 제 키보다 더 높이 자랐어요.|여기서 did는 앞에서 쓴 grew를 대신해요.
 wildlife|We saw lots of wildlife on our camping trip.|캠핑을 하면서 야생 동물을 많이 봤어요.|여러 동물을 한꺼번에 가리키는 셀 수 없는 명사예요.

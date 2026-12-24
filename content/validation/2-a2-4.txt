@@ -1,0 +1,295 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@2
+base-brain|뇌|0|rfxxnu
+base-chest|가슴|0|xez5rx
+base-throat|목구멍|0|cuvq3d
+base-stomachache|복통|0|1hqiln5
+base-toothache|치통|0|1os8lp3
+base-earache|귀 통증|0|vn815n
+base-elbow|팔꿈치|0|mx1nmn
+base-wrist|손목|0|wvp4qm
+base-thumb|엄지손가락|0|x4ylmt
+base-ankle|발목|0|1iuqwve
+base-waist|허리|0|f5n4eb
+base-bone|뼈|0|8ktxa5
+base-blood|피|0|1ib3y8k
+base-muscle|근육|0|68qba1
+base-chin|턱|0|1hr4n5c
+base-cheek|볼|0|eb220g
+base-tongue|혀|0|1ny8yoa
+base-beard|턱수염|0|18nak9i
+base-height|키|0|tv44fm
+base-height|높이|0|1kc0akw
+base-breath|숨|0|pvbrij
+base-tear|눈물|0|lwou5h
+base-illness|질병|0|1o5gatd
+base-flu|독감|0|6jbf2a
+base-patient|환자|0|606c1k
+base-pharmacy|약국|0|olxn77
+base-clinic|의원|0|8tzwp5
+base-pill|알약|0|11hd9at
+base-ambulance|구급차|0|1myrpk3
+base-bandage|붕대|0|v2j238
+base-emergency|응급 상황|0|i8vz6o
+base-diet|식단|0|qju4nl
+base-nap|낮잠|0|1whw41h
+base-dream|꿈꾸다|0|7s66av
+base-cough|기침|1|ild4ly
+base-cough|기침하다|0|3z2uwv
+base-temperature|체온|0|talrvm
+base-temperature|기온|0|gxgsbk
+base-temperature|온도|0|1o5r53q
+base-mask|마스크|0|cy32q2
+base-mask|가면|0|1kd9uiz
+base-breathe|숨 쉬다|0|1uswc6t
+base-sneeze|재채기하다|0|1d5oago
+base-burn|데다|0|1xayl0o
+base-burn|타다|0|9d1eqa
+base-burn|태우다|0|1t7b7s3
+base-cover|덮다|0|wjxpe2
+base-cover|표지|0|1j2wkh4
+base-sore|아픈|0|4hh4uz
+base-pale|창백한|0|f7xu3y
+base-blind|앞을 볼 수 없는|0|1j95ijc
+base-deaf|귀가 안 들리는|0|ppl970
+base-alive|살아 있는|0|17v8g4p
+base-dead|죽은|0|11t98sn
+base-unhealthy|건강에 해로운|0|1m64yc1
+base-upset|속이 불편한|0|1qgpqeg
+base-upset|속상한|0|1gdkgy0
+base-birth|출생|0|17u0f2q
+base-death|죽음|0|1snu8w5
+base-mark|표시하다|0|ym994c
+base-care|돌봄|0|h3b84g
+base-care|신경 쓰다|0|1amnbnn
+base-care|돌보다|0|1yspu3m
+base-daylight|햇빛|0|1kr1es1
+base-bite|물다|0|h7ykdj
+base-scratch|긁힌 자국|0|1dwhcr2
+base-serious|진지한|0|lop1ib
+base-mind|마음|0|1n52kqm
+base-mind|꺼리다|0|1jy17lt
+base-friendship|우정|0|97ld3f
+base-fear|두려움|0|bpc6ml
+base-fear|두려워하다|0|1ftwqqj
+base-surprise|놀람|0|zsswrj
+base-surprise|놀라게 하다|0|yv7xug
+base-joy|기쁨|0|awg8xm
+base-happiness|행복|0|1n0ohns
+base-sadness|슬픔|0|k0mcfl
+base-anger|분노|0|1i8zeyi
+base-kindness|친절|0|1kqe5ee
+base-trouble|문제|0|1x9ymt9
+base-secret|비밀|0|1lnwqyr
+base-secret|비밀의|0|1hx4by8
+base-thanks|감사|0|6zrkp0
+base-hug|포옹|0|160u7ta
+base-hug|껴안다|0|1gl3hgr
+base-kiss|입맞춤|0|1xgikzo
+base-kiss|입맞추다|0|16penlv
+base-joke|농담|0|1hvugnm
+base-chance|기회|0|1plbjbd
+base-chance|가능성|0|38o9uk
+base-peace|평화|0|1qz0n9u
+base-trust|믿다|0|1erwikc
+base-scream|비명을 지르다|0|1iug8je
+base-thank|감사하다|0|14iekk0
+base-fight|싸우다|0|7j3q3x
+base-fight|싸움|0|6cm8rn
+base-worried|걱정하는|0|1jl7jsg
+base-nervous|긴장한|0|w8sb6m
+base-lonely|외로운|0|no9inx
+base-unhappy|불행한|0|kg4frv
+base-proud|자랑스러운|0|1j5osc1
+base-surprised|놀란|0|3pqqq5
+base-calm|차분한|0|1d6rh0v
+base-crazy|열광하는|0|19ufkct
+base-crazy|말도 안 되는|0|1yd8jy0
+base-silly|어리석은|0|1amtnif
+base-stupid|어리석은|0|10l068y
+base-honest|솔직한|0|1pm5aye
+base-polite|예의 바른|0|7q3p0q
+base-rude|무례한|0|sc1w8m
+base-unlucky|운이 없는|0|16rixmp
+base-lazy|게으른|0|1h9y795
+base-brave|용감한|0|1r5ja8y
+base-clever|영리한|0|w2eejk
+base-loving|다정한|0|1en7jri
+base-interested|관심 있는|0|1gvxzit
+base-scary|무서운|0|7k012
+base-terrible|끔찍한|0|sqtvb4
+base-pleasant|즐거운|0|sauqoo
+base-pleased|기쁜|0|z8icw1
+base-social|사교적인|0|18hb79n
+base-that|라는 것|0|4vp8fa
+base-all|모두|0|1y3f7ns
+base-so|~하도록|0|14065nj
+base-one|것|0|1oa089g
+base-one|한 사람|0|1t0a34v
+base-anyone|아무나|0|1huok7n
+base-another|또 하나|0|djp76r
+base-another|또 다른|0|ru6vzd
+base-other|나머지 하나|0|vtdj79
+base-most|가장|0|mvz2vp
+base-most|가장 많은|0|uxu95z
+base-must|임에 틀림없다|0|1j4pikv
+base-could|해도 될까요|0|1rf6uxn
+base-could|할 수도 있다|0|q5qbhb
+base-should|할 것이다|0|1624l1e
+base-would|해 주시겠어요|0|15e4dts
+base-would|하시겠어요|0|1342qro
+base-about|막 ~하려는|0|eucgvu
+base-across|가로질러|0|m0osnj
+base-around|~쯤|0|nd37pw
+base-until|할 때까지|0|s0o0cp
+base-once|일단 하면|0|1eceb9p
+base-even|짝수의|0|mocv8g
+base-off|에서 떨어져|0|9h0en5
+base-myself|나 자신|0|1i9au8v
+base-yourself|너 자신|0|1xfzx04
+base-himself|그 자신|0|1omokui
+base-herself|그녀 자신|0|1v9mqvh
+base-itself|그것 자체|0|1r0pjkx
+base-ourselves|우리 자신|0|1hxz5lb
+base-yourselves|너희 자신|0|yqt2x2
+base-themselves|그들 자신|0|tyjv7n
+base-anybody|누구든지|0|a3ay94
+base-none|하나도 없음|0|mfxy4f
+base-either|둘 중 하나|0|p2v72c
+base-either|둘 중 하나의|0|pezdzt
+base-either|둘 중 어느 한쪽이든|0|gscebe
+base-neither|둘 다 아님|0|1vw2npv
+base-neither|둘 다 아닌|0|1ibarsw
+base-neither|둘 다 하지 않다|0|rachw9
+base-several|몇몇|0|1nqrkpr
+base-several|몇몇의|0|19etvh0
+base-whatever|무엇이든지|0|bqb7ug
+base-above|위에|0|cf55f6
+base-below|아래에|0|xxrqmp
+base-underneath|바로 밑에|0|1hnuw5n
+base-against|반대하여|0|1rwrvvq
+base-against|기대어|0|1ulo7xk
+base-against|맞서|0|10or7ut
+base-among|사이에|0|t4kusx
+base-opposite|맞은편에|0|1j97rx8
+base-beyond|너머에|0|1s0a9fj
+base-past|지나서|0|ebn10g
+base-past|과거|0|5oqy3v
+base-throughout|내내|0|zr80xo
+base-toward|쪽으로|0|ydyvm0
+base-onto|위로|0|3dz3v0
+base-except|제외하고|0|187p8c7
+base-since|이후로|0|1nr546i
+base-since|한 이후로|0|j99x0r
+base-since|이므로|0|dtf1p4
+base-within|이내에|0|blbqhq
+base-as|로서|0|x8nz98
+base-as|하면서|0|3fvn86
+base-as|이므로|0|1td0xw3
+base-as|~만큼|0|1gkhkh3
+base-than|보다|0|kwc639
+base-upon|위에|0|15pppmc
+base-per|마다|0|1s0q889
+base-although|비록 그럴지라도|0|1jih4ip
+base-though|비록 이지만|0|1il1m48
+base-unless|하지 않는 한|0|gw3ee7
+base-whether|인지 아닌지|0|5iqiz9
+base-whenever|할 때마다|0|13jbl2h
+base-wherever|어디에서든|0|khdyas
+base-might|일지도 모른다|0|1gbumji
+base-shall|할까요|0|12cfbcu
+base-such|그러한|0|o9fzt8
+base-less|더 적은|0|1i2vhjw
+base-less|덜|0|1cdgxer
+base-least|가장 적은|0|1cn3zed
+base-whole|전체의|0|10ok651
+base-earth|흙|0|5xwy9p
+base-forest|산림|0|1k9myw9
+base-plant|심다|0|1472qm8
+base-gray|흐린|0|ap784p
+base-nature|자연|0|1uom5l0
+base-environment|환경|0|6r4ff0
+base-climate|기후|0|1rc2hsj
+base-sunshine|햇빛|0|84ddhi
+base-sunlight|햇빛|0|194sxl4
+base-sunrise|일출|0|1dg0v7b
+base-sunset|일몰|0|7ap4s8
+base-moonlight|달빛|0|7fzcz6
+base-shadow|그림자|0|1r11m6c
+base-shade|그늘|0|68qptb
+base-shade|색조|0|1spli7v
+base-storm|폭풍|0|1c7y6tg
+base-thunder|천둥|0|cl6r1n
+base-lightning|번개|0|1y02q5z
+base-fog|안개|0|1n4cc6w
+base-raincoat|비옷|0|1lll9xo
+base-snowman|눈사람|0|1kbtu7u
+base-snowball|눈덩이|0|qjc4y0
+base-jungle|정글|0|1e9zvze
+base-waterfall|폭포|0|9kh2fa
+base-pond|연못|0|1byzbcq
+base-stream|시내|0|1udjhp2
+base-shore|물가|0|l2q15o
+base-wave|파도|0|6ely0d
+base-cave|동굴|0|v2nrlp
+base-surface|표면|0|fh54w5
+base-soil|흙|0|2vtm0q
+base-mud|진흙|0|1qn16v9
+base-woodland|삼림 지대|0|14nr001
+base-root|뿌리|0|2njs8v
+base-trunk|나무줄기|0|173946x
+base-trunk|트렁크|0|1uz47kw
+base-trunk|코끼리 코|0|wv493v
+base-bush|덤불|0|1cyqtyq
+base-rose|장미|0|8xuo5q
+base-lily|백합|0|1yxsio9
+base-tulip|튤립|0|u7bnd3
+base-sunflower|해바라기|0|1ox1b3a
+base-wildlife|야생 동물|0|a7nl9l
+base-calf|송아지|0|14b4rie
+base-calf|종아리|0|g2160e
+base-bull|황소|0|rm0l5k
+base-donkey|당나귀|0|s7004u
+base-pony|조랑말|0|3d62aa
+base-goose|거위|0|1whb6fc
+base-goose|기러기|0|1e7282f
+base-hen|암탉|0|1haxonb
+base-rooster|수탉|0|qjdkm2
+base-chick|병아리|0|pcgcxk
+base-hamster|햄스터|0|1tygy1v
+base-goldfish|금붕어|0|ayxgzv
+base-squirrel|다람쥐|0|peawyi
+base-rat|쥐|0|1uwdb4e
+base-rhinoceros|코뿔소|0|699sz8
+base-camel|낙타|0|di5lpi
+base-gorilla|고릴라|0|19v0gxf
+base-hippo|하마|0|1y13acj
+base-crocodile|악어|0|11rjbf6
+base-dinosaur|공룡|0|1acmkyh
+base-dragon|용|0|1xj3n3g
+base-bat|박쥐|0|kqc5hr
+base-bat|방망이|0|zi7s8
+base-parrot|앵무새|0|2u712u
+base-owl|부엉이|0|egu75l
+base-eagle|독수리|0|sh927w
+base-swan|백조|0|93lncc
+base-pigeon|비둘기|0|gmgksl
+base-crow|까마귀|0|1vm7ffm
+base-seagull|갈매기|0|11epxwx
+base-nest|둥지|0|xovssu
+base-wing|날개|0|ypwypr
+base-feather|깃털|0|qsv3ku
+base-fur|털|0|hynfof
+base-paw|동물의 발|0|1jobo8t
+base-horn|뿔|0|1qoxouh
+base-horn|경적|0|1geiyu9
+base-octopus|문어|0|19hxqn3
+base-seal|바다표범|0|1m1non
+base-jellyfish|해파리|0|1c8i1g9
+base-shell|껍데기|0|y63wbi
+base-worm|벌레|0|16q3riz
+base-mosquito|모기|0|kdadu4
+base-snail|달팽이|0|g25lcg
+base-planet|행성|0|1ex3f5z
+base-rocket|로켓|0|1yxq685
+base-astronaut|우주 비행사|0|ewqgan

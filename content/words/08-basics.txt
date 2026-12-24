@@ -29,12 +29,12 @@ about 관하여/대해;over 위에/너머로/위로/위;behind 뒤에/뒤;betwee
 @1 일상 부사
 now 지금;here 여기;there 거기;today 오늘;tomorrow 내일;yesterday 어제;tonight 오늘 밤/오늘 저녁;ago 전에/이전에;before 전에;afterward 나중에/그 후에/이후에/그 뒤에;later 나중에;soon 곧;early 일찍;late 늦게;first 먼저;last 마지막으로;next 다음에;finally 마침내/마지막으로/드디어/결국;once 한 번;twice 두 번;always 항상;usually 보통/대개;often 자주;sometimes 가끔;never 결코 안/한 번도 안;again 다시;also 또한/역시;too 너무/또한;perhaps 아마/어쩌면/아마도;maybe 아마;really 정말;quite 꽤/상당히;almost 거의;only 오직/단지;still 아직도;even 심지어;just 방금/그저;already 이미;yet 아직/벌써;very 매우;please 제발/부디;well 잘;badly 나쁘게/몹시/형편없이/심하게;quickly 빠르게/빨리/신속하게;slowly 천천히/느리게;carefully 조심스럽게/주의 깊게/조심히/조심해서;easily 쉽게/손쉽게;hard 열심히;fast 빨리;far 멀리;near 가까이;away 멀리/떨어져;together 함께;alone 혼자;outside 밖에/밖으로;inside 안에/안으로;up 위로;down 아래로;out 밖으로/밖에/밖;off 떨어져/꺼져;back 뒤로/돌아와서;around 이리저리/주위에;home 집으로/집에;about 약/대략
 @2 일상 대명사
-myself 나 자신/나 스스로;yourself 너 자신/당신 자신;himself 그 자신;herself 그녀 자신;itself 그것 자체;ourselves 우리 자신/우리끼리;yourselves 너희 자신;themselves 그들 자신/그것들 자체;anybody 누구든지/누군가;everyone 모든 사람;everything 모든 것;something 무언가;nothing 아무것도;none 하나도 없음/아무것도 없음;both 둘 다;either 둘 중 하나;neither 둘 다 아님;several 몇몇/몇 개;another 또 하나/다른 하나;someone 누군가;one 것/한 사람;anyone 아무나;all 모두;whatever 무엇이든지/어떤 것이든
+myself 나 자신/나 스스로/내가 직접/나 혼자/내 스스로;yourself 너 자신/당신 자신/너 스스로/당신 스스로/너 자신을;himself 그 자신/그 스스로/그 자신이/그가 직접;herself 그녀 자신/그녀 스스로/그녀 자신을/그녀가 직접;itself 그것 자체/그 자체/그것 스스로/자기 자신;ourselves 우리 자신/우리끼리/우리 스스로/우리들 자신/우리가 직접;yourselves 너희 자신/너희들 자신/너희 스스로/여러분 자신/너희가 직접;themselves 그들 자신/그것들 자체/그들 스스로/그들이 직접/그들 자신이/자기들 자신;anybody 누구든지/누군가/누구나/아무나/누구/어떤 사람;everyone 모든 사람;everything 모든 것;something 무언가;nothing 아무것도;none 하나도 없음/아무것도 없음/아무도/아무도 없음/하나도 없는/하나도 없다/아무것도 없다/아무도 없다;both 둘 다;either 둘 중 하나;neither 둘 다 아님;several 몇몇/몇 개;another 또 하나/다른 하나;someone 누군가;one 것/한 사람;anyone 아무나;all 모두;whatever 무엇이든지/어떤 것이든/뭐든지/무엇이든/뭐든/어떤 것이든지
 @2 일상 전치사
-above 위에/보다 높은;below 아래에/미만;underneath 바로 밑에;against 반대하여/기대어/맞서;among 사이에/중에;opposite 맞은편에;behind 뒤에;beyond 너머에/넘어;past 지나서/지나;outside 밖에;inside 안에;throughout 내내/도처에;toward 쪽으로/향하여;across 가로질러;onto 위로;except 제외하고/빼고;since 이후로;until 까지;round 주위를 돌아;within 이내에/안에;as 로서/처럼;than 보다;without 없이;off 에서 떨어져;upon 위에;per 마다/당
+above 위에/보다 높은/위쪽에/더 위에/위/보다 위에;below 아래에/미만/아래/밑에/더 아래에;underneath 바로 밑에/밑에/아래에/바로 아래에/바로 밑;against 반대하여/기대어/맞서;among 사이에/중에/중에서/사이에서/가운데/가운데에;opposite 맞은편에/건너편에/맞은편/반대편에;behind 뒤에;beyond 너머에/넘어/너머/너머로/저편에;past 지나서/지나;outside 밖에;inside 안에;throughout 내내/도처에;toward 쪽으로/향하여/향해/쪽을 향해/방향으로;across 가로질러;onto 위로/위쪽으로;except 제외하고/빼고/제외한/말고/이외에/외에;since 이후로;until 까지;round 주위를 돌아;within 이내에/안에/이내/안으로/내에;as 로서/처럼;than 보다/~보다/비해서;without 없이;off 에서 떨어져;upon 위에;per 마다/당/하나당
 @2 일상 접속사
-although 비록 그럴지라도/비록 이지만;though 비록 이지만/이지만;unless 하지 않는 한;whether 인지 아닌지/인지;until 할 때까지;since 한 이후로/이므로;as 하면서/이므로;whenever 할 때마다;wherever 어디에서든;that 라는 것/라는;once 일단 하면
+although 비록 그럴지라도/비록 이지만/이지만/하지만/에도 불구하고/일지라도/비록 ~하지만;though 비록 이지만/이지만;unless 하지 않는 한/하지 않으면/이 아니라면/이 아닌 한;whether 인지 아닌지/인지/~인지 아닌지/는지/하는지/할지;until 할 때까지;since 한 이후로/이므로;as 하면서/이므로;whenever 할 때마다/할 때면 언제나/언제든지/때마다/언제라도;wherever 어디에서든/어디든지/어디에나/어디를 가든/어디든/어디에서나;that 라는 것/라는;once 일단 하면
 @2 일상 조동사
-might 일지도 모른다/할 수도 있다;shall 할까요/할 것이다
+might 일지도 모른다/할 수도 있다/할지도 모른다/일 수도 있다/일지 모른다;shall 할까요/할 것이다/할까/하는 게 어때요
 @2 일상 한정사
-several 몇몇의/몇 개의;either 둘 중 하나의/어느 쪽이든;neither 둘 다 아닌;such 그러한/그런;less 더 적은;least 가장 적은;another 또 다른;certain 어떤/특정한;own 자신의;whole 전체의;every 각자의/매
+several 몇몇의/몇 개의;either 둘 중 하나의/어느 쪽이든;neither 둘 다 아닌;such 그러한/그런/이러한/이런/그렇게/이렇게;less 더 적은;least 가장 적은/최소의/제일 적은/가장 적게;another 또 다른;certain 어떤/특정한;own 자신의;whole 전체의/전부의/온/전체;every 각자의/매

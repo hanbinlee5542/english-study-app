@@ -24,7 +24,7 @@ text|2|기술/일상|동사|문자를 보내다/문자하다/문자 메시지를
 clip|2|기술/취미|명사|짧은 영상/영상 클립/동영상 클립|동영상의 한 부분|We watched a clip from the movie.|영화의 한 장면을 봤어요.
 clip|2|일상/학교|명사|클립/집게|종이를 묶어 두는 물건|I need a clip for these papers.|이 서류들을 묶을 클립이 필요해요.
 clip|3|일상|동사|집게로 고정하다/끼우다/고정하다|옷깃에 마이크를 달 때|Clip the microphone to your shirt.|마이크를 셔츠에 고정하세요.
-stream|2|자연|명사|시내/개울/시냇물|산길을 따라 물이 흐르는 곳|We crossed a little stream.|작은 개울을 건넜어요.
+stream|2|자연|명사|시내/개울/시냇물/개천/작은 개울|산길을 따라 물이 흐르는 곳|We crossed a little stream.|작은 개울을 건넜어요.
 stream|3|기술/취미|동사|스트리밍하다/실시간으로 재생하다/온라인으로 재생하다|내려받지 않고 인터넷으로 영상을 볼 때|You can stream the movie here.|여기서 그 영화를 스트리밍할 수 있어요.
 follow|1|일상/여행|동사|따라가다/따르다/뒤따르다|앞서 걷는 사람의 뒤에서|Follow me to the exit.|출구까지 저를 따라오세요.
 follow|2|기술|동사|팔로우하다/소식을 받아 보다/구독하다|소셜 미디어에서 새 글을 받을 때|Do you follow this artist online?|온라인에서 이 작가를 팔로우하세요?
@@ -54,7 +54,7 @@ pack|2|음식/직장|동사|포장하다/싸다/꾸리다/도시락을 싸다|�
 pack|2|여행|동사|짐을 싸다/짐을 꾸리다/챙기다/짐싸다/짐을 챙기다|여행을 위해 가방을 준비할 때|I still need to pack for the trip.|아직 여행 짐을 싸야 해요.
 pack|2|쇼핑|명사|묶음/한 팩/팩/한 묶음/꾸러미|여러 개가 한 포장으로 나올 때|We need a pack of batteries.|건전지 한 묶음이 필요해요.
 cover|2|건강/자연|동사|덮다/가리다|손으로 눈앞이 안 보이게 할 때|Cover your eyes with your hands.|두 손으로 눈을 가려 봐요.
-cover|2|학교/일상|명사|표지/덮개|책의 맨 앞면|Look at the cover of this book.|이 책 표지를 봐요.
+cover|2|학교/일상|명사|표지/덮개/책 표지/겉표지/앞표지|책의 맨 앞면|Look at the cover of this book.|이 책 표지를 봐요.
 cover|3|직장/쇼핑|동사|부담하다/보장하다/지불하다/충당하다|누가 비용을 맡는지 물을 때|Does the warranty cover repairs?|보증으로 수리비가 처리되나요?
 cover|3|직장/학교|동사|다루다/포함하다|수업에서 배우는 내용|We'll cover the last chapter today.|오늘은 마지막 장을 다룰 거예요.
 top|2|일상/여행|명사|맨 위/꼭대기/위/상단|계단을 끝까지 오른 곳|I'll wait at the top of the stairs.|계단 맨 위에서 기다릴게요.

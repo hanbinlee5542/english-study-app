@@ -463,3 +463,27 @@ for(const [grade,batch] of batches.entries())if(batch.issued)it(batch.name+' run
   writeFileSync('.local/tasks-'+grade+'.json',JSON.stringify(checks,null,2))
  }
 },120000)
+it('keeps A2 question verbs, superlatives and natural combinations together in examples',()=>{
+ const read=(en:string)=>sentenceReading(word('apple'),en)
+ for(const [en,verb] of [['Does anybody have a pen?','Does anybody have'],['Did you two make this table yourselves?','Did you two make']]){
+  expect(read(en).links.find(l=>l.grammar==='일반동사 의문문')?.token).toBe(verb)
+ }
+ const at=(en:string,token:string)=>read(en).links.find(l=>l.token===token)
+ expect(at('Which route takes the least time?','least')?.item.ko).toBe('가장 적은')
+ expect(at('My neighbor is blind and reads books in braille.','books')?.item.ko).toBe('책')
+ const yard='We picked up the dead leaves in the yard.'
+ expect(at(yard,'picked up')?.item.ko).toBe('줍다')
+ expect(at(yard,'leaves')?.item.ko).toBe('잎')
+ expect(at('We crossed a little stream.','little')?.item.ko).toBe('작은')
+ expect(at('This box is lighter than that one.','lighter')?.usage?.gloss).toBe('더 가벼운')
+ const color=read("I'd like a lighter shade of blue.")
+ expect(color.notes).toContainEqual({short:'lighter',long:'더 밝은 (light의 비교급)'})
+ expect(color.links.some(l=>l.item.ko==='가벼운')).toBe(false)
+ const cough=inSense(word('cough'),'기침')
+ const q=question(cough,'meaning',baseItems)
+ expect(q.edition).toBe(1)
+ expect(check(askedItem(cough,q),q,'마른기침')).toBe('wrong')
+ expect(check(cough,q,'기침')).toBe('correct')
+ const old={...q,edition:undefined}
+ expect(check(askedItem(cough,old),old,'마른기침')).toBe('correct')
+})

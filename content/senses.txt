@@ -664,8 +664,8 @@ patient|3|감정|형용사|참을성 있는/인내심이 있는/인내하는/느
 emergency|2|건강/사회|명사|응급 상황/비상사태/긴급 상황/비상 상황/위급 상황|도움이 급히 필요할 때|Is this an emergency?|지금 응급 상황인가요?
 emergency|3|건강|명사|위급 상황/긴급 상황/비상사태/응급 상황/비상 상황|예기치 않은 위기|The meeting ended early because of an emergency.|위급 상황이 생겨 회의가 일찍 끝났어요.
 dream|1|건강/감정|명사|꿈|잠자는 동안|I had a strange dream last night.|어젯밤에 이상한 꿈을 꿨어요.
-dream|2|건강|동사|꿈꾸다/꿈을 꾸다/바라다|오랫동안 바라는 일|I dream of traveling around the world.|저는 세계 여행을 꿈꿔요.
-cough|2|건강|명사|기침/마른기침|몸 상태 설명|I have a dry cough.|마른기침이 나요.
+dream|2|감정/여행|동사|꿈꾸다/꿈을 꾸다/바라다/희망하다|앞으로 이루고 싶은 일|I dream of traveling around the world.|저는 세계 여행을 꿈꿔요.
+cough|2|건강|명사|기침|몸 상태 설명|I have a dry cough.|마른기침이 나요.
 cough|2|건강|동사|기침하다/기침을 하다/기침이 나다|목이 불편할 때|I cough more at night.|밤에 기침을 더 많이 해요.
 skin|3|자연/취미|명사|가죽/동물 가죽|전통 악기의 재료|The drum is covered with animal skin.|북은 동물 가죽으로 덮여 있어요.
 function|3|학교/기술|명사|함수|수학과 프로그래밍|This function takes two numbers as input.|이 함수는 두 수를 입력으로 받아요.
@@ -673,14 +673,14 @@ architecture|3|학교/취미|명사|건축/건축 양식/건축학|유서 깊은
 dream|1|일상/감정|명사|희망/꿈/바람|미래의 목표|My dream is to open a bakery.|제 꿈은 빵집을 여는 거예요.
 burn|2|건강|동사|데다/화상을 입다/뜨거운 것에 데다|뜨거운 냄비를 만질 때|Be careful not to burn your hand.|손을 데지 않게 조심하세요.
 burn|2|자연|동사|타다/불타다/연소하다|불이 붙은 나무|Dry logs burn easily.|마른 장작은 잘 타요.
-upset|2|건강|형용사|속이 불편한/배탈이 난/속이 안 좋은|식사 후 배의 상태|My stomach feels upset.|속이 불편해요.
-upset|2|감정|형용사|속상한/화가 난/속이 상한/기분이 상한|계획이 취소됐을 때|She was upset about the canceled trip.|그녀는 여행이 취소돼서 속상했어요.
+upset|2|건강|형용사|속이 불편한/배탈이 난/속이 안 좋은/속이 좋지 않은/속이 불편하다|식사 후 배의 상태|My stomach feels upset.|속이 불편해요.
+upset|2|감정|형용사|속상한/화가 난/속이 상한/기분이 상한/속상하다/마음이 상한/기분이 나쁜|계획이 취소됐을 때|She was upset about the canceled trip.|그녀는 여행이 취소돼서 속상했어요.
 upset|3|감정|동사|속상하게 하다/화나게 하다/기분을 상하게 하다|상대방의 감정에 미친 영향|I didn't mean to upset you.|너를 속상하게 하려던 건 아니야.
 ache|3|건강|명사|쑤시는 통증/통증/아픔|묵직한 느낌|I felt a dull ache in my back.|등이 묵직하게 아팠어요.
 ache|4|건강|동사|쑤시다/아프다/욱신거리다|오래 서 있었을 때|My feet ache after a long shift.|오래 일하고 나면 발이 쑤셔요.
-care|2|건강/감정|명사|돌봄/보살핌/관리|아픈 동물의 회복|The puppy needs special care.|강아지에게 특별한 돌봄이 필요해요.
-care|2|감정/사회|동사|신경 쓰다/관심을 갖다/중요하게 생각하다/마음에 두다|중요하게 생각할 때|I care about your opinion.|나는 네 의견을 중요하게 생각해.
-serious|2|감정|형용사|진지한/진심인/진심/진지하다|장난인지 묻는 말|Are you serious?|진심이야?
+care|2|건강/감정|명사|돌봄/보살핌/관리/간호|아픈 동물의 회복|The puppy needs special care.|강아지에게 특별한 돌봄이 필요해요.
+care|2|감정/사회|동사|신경 쓰다/관심을 갖다/중요하게 생각하다/마음에 두다/관심을 가지다/중시하다|상대의 의견을 가볍게 넘기지 않을 때|I care about your opinion.|나는 네 의견을 중요하게 생각해.
+serious|2|감정|형용사|진지한/진심인/진심/진지하다/진심이다|장난인지 묻는 말|Are you serious?|진심이야?
 serious|3|건강|형용사|심각한/중대한/심각하다|문제의 정도|It's a serious problem.|심각한 문제예요.
 cure|4|건강|명사|치료법/치유/치료제|소설 속 병을 낫게 하는 방법|In the story, they search for a cure.|이야기 속에서 그들은 치료법을 찾아요.
 cure|4|건강|동사|치료하다/낫게 하다/고치다/완치하다|동화 속 마법|In the fairy tale, a song can cure the prince.|동화에서는 노래 한 곡으로 왕자의 병을 고칠 수 있어요.
@@ -691,10 +691,10 @@ laugh|1|감정|동사|웃다/웃음을 터뜨리다|재미있는 이야기를 �
 mind|2|감정|명사|마음/생각/머릿속|고민을 물어볼 때|What's on your mind?|무슨 생각을 하고 있어요?
 mind|2|감정|동사|꺼리다/싫어하다/언짢아하다/불편해하다/신경 쓰다|정중하게 허락을 구할 때|Do you mind if I sit here?|제가 여기 앉아도 괜찮을까요?
 mind|3|감정|동사|신경 쓰다/꺼리다/개의하다/상관하다|개인적인 취향|I don't mind the noise.|저는 그 소음이 신경 쓰이지 않아요.
-fear|2|감정/사회|명사|두려움/공포/무서움/공포감|높은 곳에 있을 때|I have a fear of heights.|저는 높은 곳이 무서워요.
-fear|2|감정|동사|두려워하다/무서워하다/겁내다|결과를 염려할 때|Some people fear change.|어떤 사람들은 변화를 두려워해요.
-surprise|2|감정|명사|놀람/뜻밖의 일/깜짝 소식/놀라움|예상하지 못한 소식|What a nice surprise!|뜻밖의 기쁜 일이네요!
-surprise|2|감정|동사|놀라게 하다/깜짝 놀라게 하다|비밀 생일 파티|Let's surprise Dad on his birthday.|아빠 생일에 아빠를 깜짝 놀라게 해 드려요.
+fear|2|감정/사회|명사|두려움/공포/무서움/공포감/두려운 마음/겁|높은 곳에 있을 때|I have a fear of heights.|저는 높은 곳이 무서워요.
+fear|2|감정|동사|두려워하다/무서워하다/겁내다/겁을 내다|결과를 염려할 때|Some people fear change.|어떤 사람들은 변화를 두려워해요.
+surprise|2|감정|명사|놀람/뜻밖의 일/깜짝 소식/놀라움/뜻밖의 소식/놀라운 일|예상하지 못한 소식|What a nice surprise!|뜻밖의 기쁜 일이네요!
+surprise|2|감정|동사|놀라게 하다/깜짝 놀라게 하다|비밀 생일 파티|Let's surprise Dad on his birthday.|생신에 아빠를 깜짝 놀라게 해 드리자.
 hug|2|감정|명사|포옹/안아 주기|반가운 인사|She gave me a hug.|그녀가 저를 안아 줬어요.
 hug|2|감정|동사|껴안다/안다/포옹하다/안아 주다|가까운 사람을 만날 때|Can I hug you?|안아 봐도 될까?
 kiss|2|감정|명사|입맞춤/키스/뽀뽀|가족에게 건네는 인사|Grandma gave me a kiss on the cheek.|할머니가 제 볼에 뽀뽀해 주셨어요.
@@ -703,9 +703,9 @@ joke|2|감정|명사|농담/우스갯소리/우스갯말|재미있는 한마디|
 joke|3|감정|동사|농담하다/농담을 하다/장난치다|가볍게 웃어넘길 때|We often joke about our first meeting.|우리는 처음 만난 날 이야기를 하며 자주 농담해요.
 trust|2|감정|동사|믿다/신뢰하다/의지하다|마음을 맡길 때|I trust my teammates.|저는 팀원들을 믿어요.
 trust|3|감정|명사|신뢰/믿음|관계를 쌓을 때|Trust takes time to build.|신뢰를 쌓는 데는 시간이 걸려요.
-fight|2|감정/사회|동사|싸우다/다투다/말다툼하다|형제간 다툼|My brothers fight over the remote.|남동생들은 리모컨을 두고 다퉈요.
-fight|2|사회|명사|싸움/다툼/말다툼|친구와 다퉜을 때|I had a fight with my best friend.|단짝과 싸웠어요.
-pleasant|2|감정|형용사|즐거운/기분 좋은/유쾌한|하루를 돌아보며|We had a pleasant evening.|우리는 즐거운 저녁을 보냈어요.
+fight|2|감정/사회|동사|싸우다/다투다/말다툼하다|형제간 다툼|My brothers fight over the remote.|제 남동생들은 리모컨을 두고 다퉈요.
+fight|2|사회|명사|싸움/다툼/말다툼/말싸움|친구와 다퉜을 때|I had a fight with my best friend.|단짝과 싸웠어요.
+pleasant|2|감정|형용사|즐거운/기분 좋은/유쾌한/쾌적한/기분 좋다/즐겁다/유쾌하다|하루를 돌아보며|We had a pleasant evening.|우리는 즐거운 저녁을 보냈어요.
 pleasant|3|자연|형용사|쾌적한/기분 좋은/상쾌한|실내 환경|The room was cool and pleasant.|방은 시원하고 쾌적했어요.
 comfort|3|감정|명사|위로/위안|힘든 날의 따뜻한 말|Her words gave me comfort.|그녀의 말에 위로를 받았어요.
 comfort|4|감정|동사|위로하다/위안을 주다/달래다|슬퍼하는 사람 곁에서|I tried to comfort my friend.|친구를 위로하려고 했어요.
@@ -722,7 +722,7 @@ doubt|3|감정|동사|의심하다/의문을 갖다/미심쩍어하다|가능성
 shock|3|감정|명사|충격/놀라움|뜻밖의 소식에 대한 반응|The news came as a shock.|그 소식은 충격으로 다가왔어요.
 shock|3|감정|동사|충격을 주다/놀라게 하다/충격에 빠뜨리다|예상 밖의 반응을 일으킬 때|The ending might shock you.|결말을 보고 충격을 받을지도 몰라요.
 burn|2|일상|동사|태우다/태워 버리다/불태우다|요리 중에|Don't burn the toast.|토스트를 태우지 마세요.
-care|2|일상/건강|동사|돌보다/보살피다/간호하다|가족과 함께 지낼 때|I care for my father at home.|저는 집에서 아버지를 돌봐요.
+care|2|일상/건강|동사|돌보다/보살피다/간호하다/챙기다/돌봐 주다|가족과 함께 지낼 때|I care for my father at home.|저는 집에서 아버지를 돌봐요.
 comfort|3|일상|명사|편안함/안락함/편리함|집에서 쉬는 시간|I miss the comfort of my own bed.|내 침대의 편안함이 그리워요.
 desire|3|감정|명사|욕구/바람/열망/소망|무언가를 하고 싶은 마음|I have a strong desire to travel.|여행을 떠나고 싶은 마음이 간절해요.
 desire|4|감정|동사|원하다/바라다/갈망하다|마음속으로 바라는 일|What do you desire most in life?|인생에서 가장 원하는 게 무엇인가요?
@@ -745,7 +745,7 @@ judge|3|사회|명사|판사/재판관|법정에서|The judge asked a question.|
 her|0|일상|대명사|그녀를/그 사람을/그 여자를|동작을 받는 사람|I met her at the station.|역에서 그녀를 만났어요.
 her|0|일상|한정사|그녀의/그 사람의/그 여자의|소유 관계|Her bag is on the chair.|그녀의 가방은 의자 위에 있어요.
 that|0|일상|대명사|저것/그것/저/그거/저거|떨어져 있는 대상 하나|That is my bike.|저게 제 자전거예요.
-that|2|일상|접속사|라는 것/라는/다는 것/다는/것을/~라고/~다는 것|문장 속에 내용을 이을 때|I know that you're busy.|네가 바쁘다는 걸 알아.
+that|2|일상|접속사|라는 것/라는/다는 것/다는/것을/~라고/~다는 것/~라는 것을/다는 걸/라는 걸|문장 속에 내용을 이을 때|I know that you're busy.|네가 바쁘다는 걸 알아.
 all|0|일상|한정사|모든/전부/모두/전체의|명사 앞에서 범위를 나타낼 때|All students need a pass.|모든 학생이 출입증을 갖고 있어야 해요.
 all|2|일상|대명사|모두/전부/다|여럿을 한꺼번에 가리킬 때|All of us agreed.|우리 모두 동의했어요.
 when|0|일상|부사|언제|시간을 묻는 질문|When does the bus leave?|버스가 언제 출발해요?
@@ -759,10 +759,10 @@ one|2|일상|대명사|것/하나/물건|명사의 반복을 피하는 표현|Wh
 mine|1|일상|대명사|나의 것/내 것/제 것/내 거/제 거|물건의 주인|The blue one is mine.|파란 게 제 거예요.
 mine|3|자연|명사|광산/탄광|석탄을 캐는 곳|My uncle worked in a coal mine.|삼촌은 탄광에서 일했어요.
 anyone|1|일상|대명사|누구든지/누군가/누구/어떤 사람/누구나|질문 속 불특정 인물|Is anyone home?|집에 누구 있어요?
-anyone|2|일상|대명사|아무나/누구나/누구든지|참가 제한이 없을 때|Anyone can join the class.|누구나 이 수업에 참여할 수 있어요.
+anyone|2|일상|대명사|아무나/누구나/누구든지/누구든/누구라도|참가 제한이 없을 때|Anyone can join the class.|누구나 이 수업에 참여할 수 있어요.
 another|1|일상|한정사|또 하나의/다른 하나의/하나 더/또 한/한 번 더|추가로 주문할 때|Could I have another glass of water?|물 한 잔 더 주시겠어요?
-another|2|일상|대명사|또 하나/다른 하나/다른 것/하나 더|명사를 반복하지 않을 때|This pen is dry. Can I try another?|이 펜은 안 나와요. 다른 걸 써 봐도 될까요?
-another|2|일상|한정사|또 다른/다른/다른 하나의|대안을 제시할 때|Let's find another way.|다른 방법을 찾아봐요.
+another|2|일상|대명사|또 하나/다른 하나/다른 것/하나 더/다른 거/또 하나의 것|명사를 반복하지 않을 때|This pen is dry. Can I try another?|이 펜은 잉크가 말랐어요. 다른 걸 써 봐도 될까요?
+another|2|일상|한정사|또 다른/다른/다른 하나의/또 하나의/또 다른 하나의|대안을 제시할 때|Let's find another way.|다른 방법을 찾아봐요.
 before|1|일상|접속사|하기 전에/전에/~하기 전에/기 전에|뒤에 주어와 동사가 올 때|Wash your hands before you eat.|식사하기 전에 손을 씻으세요.
 before|1|일상|전치사/부사|전에/이전에/~전에|기준 시점 앞|Come back before noon.|정오 전에 돌아오세요.
 after|1|일상|접속사|한 뒤에/한 후에/후에/뒤에/~한 뒤에|두 행동의 순서|Let's talk after we finish work.|일을 마친 뒤에 이야기해요.
@@ -779,22 +779,22 @@ around|1|일상|부사|이리저리/여기저기/주위를/주변을|특정 방�
 until|1|일상|전치사|까지/~까지|시간을 나타내는 명사 앞|The store is open until nine.|가게는 9시까지 문을 열어요.
 until|2|일상|접속사|할 때까지/때까지/~할 때까지/까지|뒤에 주어와 동사가 오는 경우|Wait here until I come back.|제가 돌아올 때까지 여기서 기다리세요.
 once|1|일상|부사|한 번/한 차례/한번|경험 횟수|I've been there once.|거기 한 번 가 봤어요.
-once|2|일상|접속사|일단 하면/일단/~하면/하자마자/하면|조건이 충족된 다음|Once you start, it gets easier.|일단 시작하면 점점 쉬워져요.
+once|2|일상|접속사|일단 하면/일단/~하면/하자마자/하면/일단 ~하면/일단 ~하고 나면/~하고 나면|조건이 충족된 다음|Once you start, it gets easier.|일단 시작하면 점점 쉬워져요.
 off|1|일상|부사|떨어져/멀리/떨어져서/떨어져 있는|거리와 위치|The village is a mile off.|마을은 1마일 떨어져 있어요.
 off|1|일상|부사|꺼져/꺼진/꺼져 있는/꺼진 상태로/꺼져 있다|전원 상태|The TV is off.|텔레비전이 꺼져 있어요.
-off|2|일상|전치사|에서 떨어져/에서/위에서/로부터|탁자 위에 있던 컵|The cup fell off the table.|컵이 탁자에서 떨어졌어요.
-either|2|일상|대명사|둘 중 하나/어느 쪽이든/둘 중 어느 것이든|두 가지 중 선택|Either is fine with me.|저는 어느 쪽이든 괜찮아요.
-either|2|일상|한정사|둘 중 하나의/어느 쪽이든/어느 쪽의/둘 중 어느|명사 앞에서 선택을 허용할 때|You can use either door.|둘 중 어느 문을 사용해도 돼요.
-neither|2|일상|대명사|둘 다 아님/둘 다 아닌/어느 쪽도 아닌/둘 다 아니다|두 선택지에 대한 부정|Neither of them knew the answer.|두 사람 모두 정답을 몰랐어요.
-neither|2|일상|한정사|둘 다 아닌/어느 쪽도 아닌/둘 다 아니다/두 가지 모두 아닌|명사 앞에서 두 선택지를 부정|Neither answer is correct.|두 답 모두 틀렸어요.
-several|2|일상|대명사|몇몇/몇 개/몇 명/여럿|일부 인원을 가리킬 때|Several of us stayed late.|우리 중 몇 명은 늦게까지 남았어요.
-several|2|일상|한정사|몇몇의/몇 개의/몇 차례의/여러/몇|수를 정확히 밝히지 않을 때|I tried several times.|몇 번이나 시도했어요.
-past|2|일상|전치사|지나서/지나/지나쳐|목적지로 가는 길|Walk past the bakery.|빵집을 지나서 걸어가세요.
+off|2|일상|전치사|에서 떨어져/에서/위에서/로부터/~에서 떨어져서|탁자 위에 있던 컵|The cup fell off the table.|컵이 탁자에서 떨어졌어요.
+either|2|일상|대명사|둘 중 하나/어느 쪽이든/둘 중 어느 것이든/어느 하나/어느 쪽이든지|두 가지 중 선택|Either is fine with me.|저는 어느 쪽이든 괜찮아요.
+either|2|일상|한정사|둘 중 하나의/어느 쪽이든/어느 쪽의/둘 중 어느/어느 쪽이든지/어느 쪽이나|명사 앞에서 선택을 허용할 때|You can use either door.|둘 중 어느 문을 사용해도 돼요.
+neither|2|일상|대명사|둘 다 아님/둘 다 아닌/어느 쪽도 아닌/둘 다 아니다/어느 쪽도 아니다/둘 중 어느 것도 아닌|두 선택지에 대한 부정|Neither of them knew the answer.|두 사람 모두 정답을 몰랐어요.
+neither|2|일상|한정사|둘 다 아닌/어느 쪽도 아닌/둘 다 아니다/두 가지 모두 아닌/어느 쪽도 아니다/둘 중 어느 쪽도 아닌|명사 앞에서 두 선택지를 부정|Neither answer is correct.|두 답 모두 틀렸어요.
+several|2|일상|대명사|몇몇/몇 개/몇 명/여럿/몇 사람|일부 인원을 가리킬 때|Several of us stayed late.|우리 중 몇 명은 늦게까지 남았어요.
+several|2|일상|한정사|몇몇의/몇 개의/몇 차례의/여러/몇/여러 개의/몇 명의/여러 번의|수를 정확히 밝히지 않을 때|I tried several times.|몇 번이나 시도했어요.
+past|2|일상|전치사|지나서/지나/지나쳐/지나쳐서|목적지로 가는 길|Walk past the bakery.|빵집을 지나서 걸어가세요.
 past|2|사회|명사|과거/지난날/옛날|예전에 있었던 일|We can learn from the past.|우리는 과거에서 배울 수 있어요.
-since|2|일상|전치사|이후로/이래로/부터/이후|지금까지 이어진 기간|I've lived here since May.|5월부터 여기 살고 있어요.
-since|2|일상|접속사|한 이후로/한 이래로/~한 뒤로/이후로/부터|과거 사건을 기준으로|We've been friends since we met at school.|학교에서 만난 이후로 우리는 줄곧 친구예요.
+since|2|일상|전치사|이후로/이래로/부터/이후/이래/이후부터|지금까지 이어진 기간|I've lived here since May.|5월부터 여기 살고 있어요.
+since|2|일상|접속사|한 이후로/한 이래로/~한 뒤로/이후로/부터/한 뒤부터/한 후로/이래로|과거 사건을 기준으로|We've been friends since we met at school.|우리는 학교에서 만난 이후로 쭉 친구로 지냈어요.
 as|2|일상|전치사|로서/으로서/로/으로|자격과 역할|She works as a guide.|그녀는 안내원으로 일해요.
-as|2|일상|접속사|하면서/~하면서/할 때/하는 동안|동시에 일어나는 일|He waved as he walked away.|그는 걸어가면서 손을 흔들었어요.
+as|2|일상|접속사|하면서/~하면서/할 때/하는 동안/~하자/할 때에|동시에 일어나는 일|He waved as he walked away.|그는 걸어가면서 손을 흔들었어요.
 rain|0|자연|명사|비/빗물|날씨를 나타내는 명사|The rain stopped at noon.|정오에 비가 그쳤어요.
 rain|1|자연|동사|비가 오다/비가 내리다/비 오다|날씨를 나타내는 동작|It might rain tonight.|오늘 밤 비가 올지도 몰라요.
 snow|0|자연|명사|눈|하얗게 덮인 풍경|The kids played in the snow.|아이들이 눈 속에서 놀았어요.
@@ -829,8 +829,8 @@ force|3|사회|명사|힘/물리력|물리학에서의 작용|Gravity is a force
 force|3|사회|동사|강요하다/강제로 시키다/강제하다/억지로 시키다|원하지 않는 행동|You can't force someone to agree.|누군가에게 동의를 강요할 수는 없어요.
 broadcast|3|사회|명사|방송/중계/중계방송|실시간으로 경기를 볼 때|We watched a live broadcast of the game.|경기 생중계를 봤어요.
 broadcast|3|사회|동사|방송하다/방영하다/송출하다/내보내다|TV나 라디오로 내보낼 때|They broadcast the news every hour.|그들은 매시간 뉴스를 방송해요.
-since|2|일상|접속사|이므로/때문에/하니까/이니까|이유를 덧붙일 때|Since you're here, let's start.|네가 왔으니 시작하자.
-as|2|일상|접속사|이므로/때문에/해서|이유를 말할 때|As it was late, we went home.|늦었기 때문에 우리는 집에 갔어요.
+since|2|일상|접속사|이므로/때문에/하니까/이니까/하므로/해서/이기 때문에|이유를 덧붙일 때|Since you're here, let's start.|네가 왔으니 시작하자.
+as|2|일상|접속사|이므로/때문에/해서/하므로/하니까/이니까|이유를 말할 때|As it was late, we went home.|늦었기 때문에 우리는 집에 갔어요.
 vote|3|사회|명사|표/득표/한 표|선거 결과|She won by a single vote.|그녀는 한 표 차로 이겼어요.
-either|2|일상/학교|접속사|둘 중 어느 한쪽이든/어느 쪽이든/어느 하나|or와 짝을 지어 고를 때|You can either stay or come with us.|남아 있어도 되고 우리와 같이 가도 돼요.
-neither|2|일상/학교|접속사|둘 다 하지 않다/둘 다 아니다/양쪽 모두 아닌|nor와 짝을 지어 부정할 때|She can neither read nor write.|그녀는 읽지도 쓰지도 못해요.
+either|2|일상/학교|접속사|둘 중 어느 한쪽이든/어느 쪽이든/어느 하나/~하거나/둘 중 하나/혹은/어느 쪽이든지|or와 짝을 지어 고를 때|You can either stay or come with us.|남아 있어도 되고 우리와 같이 가도 돼요.
+neither|2|일상/학교|접속사|둘 다 하지 않다/둘 다 아니다/양쪽 모두 아닌/~도 ~도 아닌/어느 쪽도 아니다/둘 다 못하다|nor와 짝을 지어 부정할 때|She can neither read nor write.|그녀는 읽지도 쓰지도 못해요.

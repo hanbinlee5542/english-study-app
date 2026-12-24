@@ -32,7 +32,7 @@ shut|2|일상|동사|닫다/닫히다|문이나 창문이 더는 열려 있지 �
 shut|2|일상|형용사|닫힌/문을 닫은/감은|눈을 감고 있는 상태|Keep your eyes shut for a moment.|잠시 눈을 감고 있어요.
 floor|0|일상|명사|바닥/마룻바닥|방에서 발을 딛는 면|My bag is on the floor.|가방이 바닥에 있어요.
 floor|1|일상/여행|명사|층/층수|건물 안에서 엘리베이터로 오르내리는 단위|My office is on the third floor.|제 사무실은 3층에 있어요.
-blind|2|건강|형용사|앞을 볼 수 없는/눈이 먼/시각 장애가 있는|시력을 잃었거나 볼 수 없는 상태|My neighbor is blind and reads books in braille.|제 이웃은 시각 장애가 있어서 점자로 된 책을 읽어요.
+blind|2|건강|형용사|앞을 볼 수 없는/눈이 먼/시각 장애가 있는/보지 못하는/시각 장애가 있다|시력을 잃었거나 볼 수 없는 상태|My neighbor is blind and reads books in braille.|제 이웃은 시각 장애가 있고 점자로 책을 읽어요.
 blind|3|일상|명사|블라인드/창 가리개/가림막|창문에서 빛을 가리는 물건|Pull down the blind to keep the sun out.|햇빛을 막게 블라인드를 내려 주세요.
 iron|3|자연|명사|철/쇠/철분|자석에 붙는 금속이나 영양소|That gate is made of iron.|저 문은 철로 만들어졌어요.
 iron|2|일상|명사|다리미|주름을 펼 때 열을 내는 도구|Did I unplug the iron?|내가 다리미 플러그를 뽑았던가?

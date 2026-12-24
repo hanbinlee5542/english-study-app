@@ -1,0 +1,293 @@
+base-brain|뇌|ZwnJR0SCGhG9qgX0
+base-chest|가슴|6AasAnh5j1P6Evn_
+base-throat|목구멍|HCuki26YvW_N4Vvw
+base-stomachache|복통|cDbSVLyJvKCPQHcl
+base-toothache|치통|LIn7zvm2cuusrOf8
+base-earache|귀 통증|Be9S3Zlz5buJdBGK
+base-elbow|팔꿈치|jJEP2S3YdignlpwW
+base-wrist|손목|kN19s8rrxZyb1pPr
+base-thumb|엄지손가락|wBvMzfr1NZyJt0Oa
+base-ankle|발목|T8AYy1Oj5oOq8UJ0
+base-waist|허리|p2n5nHvJ4E5qspKh
+base-bone|뼈|q7BP0BwxRkBh_u3q
+base-blood|피|zIkQqaV-YSzpaMJW
+base-muscle|근육|Ov4qD7k1kkcKbAx4
+base-chin|턱|Z3-LfIx6kYCA97Nf
+base-cheek|볼|tkK998vQtHBiI7Sk
+base-tongue|혀|VuXW5p4a8U1-IID4
+base-beard|턱수염|vIvAGoMCFu8_irnG
+base-height|키|jR5LNBZFv8n0OhUr
+base-height|높이|3qDvNSRoS2KOWDSv
+base-breath|숨|wr-jAsa5K2AKOC8F
+base-tear|눈물|vNT5kpAO811asi1n
+base-illness|질병|_lDhP6AHOAsmHdL5
+base-flu|독감|HkdIn9ow18Ti42Au
+base-patient|환자|63XRNOzXIgFIPc-w
+base-pharmacy|약국|uGU_4DWjCsJfJ1lN
+base-clinic|의원|aCT9Lr1yHKyO-bsj
+base-pill|알약|1lEg20pusVtBNSGL
+base-ambulance|구급차|T9TLOBEELFUSR9Qp
+base-bandage|붕대|lZSclqQ4dGvkfXiX
+base-emergency|응급 상황|NLMJMLaAz81RrkJo
+base-diet|식단|f35wPNrzwzW57oBH
+base-nap|낮잠|1fN1yXMRHPfpekgE
+base-dream|꿈꾸다|cbNkVRsvsac6qxsg
+base-cough|기침|rJg7VS6YNm0gQVBF
+base-cough|기침하다|6018l6ImNIkLhXGm
+base-temperature|체온|0LICU0C7z0JUM9sO
+base-temperature|기온|n-xv7VX7sTRfIpO6
+base-temperature|온도|fXLWXSbrxymNQoYt
+base-mask|마스크|Duni8865IMpp2lrv
+base-mask|가면|N27RSuAiYAq_YEER
+base-breathe|숨 쉬다|dzM-YAynTQpK_sIN
+base-sneeze|재채기하다|teLvqQYqOR_q7R7K
+base-burn|데다|p6j-hy5RVf1HpAih
+base-burn|타다|8QPzHt96DhSd3EnV
+base-burn|태우다|FdEll4NL6kBrR581
+base-cover|덮다|rv3Ck33NW7n-pgFQ
+base-cover|표지|OYNGe7AleRxLeoa0
+base-sore|아픈|zLH6ZT7QFZ7DQvNu
+base-pale|창백한|zgkpS50gcGfbEMDQ
+base-blind|앞을 볼 수 없는|9SvBTOBFfL4BdySB
+base-deaf|귀가 안 들리는|zWB_UZGTU4o6jtqI
+base-alive|살아 있는|TswMKtwJ8KHPcqNr
+base-dead|죽은|x4HmJm2I3QP8rCX0
+base-unhealthy|건강에 해로운|5HxrUQJILX0wx0e2
+base-upset|속이 불편한|aQxHxiq-eCj6LPjc
+base-upset|속상한|lfHiW70Ff0qgISK8
+base-birth|출생|70hxf6wJrCQxF1pt
+base-death|죽음|WNvXNPQ-CxbrK4pw
+base-mark|표시하다|DGqorMl5Pk-sIiO9
+base-care|돌봄|_JxjhUE4zh2m_c9A
+base-care|신경 쓰다|wuTt-ByCuBTDcUVD
+base-care|돌보다|SdUPe5w4LxZVJgmO
+base-daylight|햇빛|O-o3gqHfNdPYHDbG
+base-bite|물다|LmNAGOKGvkWewwsQ
+base-scratch|긁힌 자국|_E-pOs4zrNClIW03
+base-serious|진지한|1iJFIlhNWnHzLtz-
+base-mind|마음|rOb52crOwEvcVCKQ
+base-mind|꺼리다|kfQw7Ao9E7nnvWml
+base-friendship|우정|Ta2A_XVBzogxlOZA
+base-fear|두려움|6V4jORpeucoz5TUM
+base-fear|두려워하다|uJSIAOt3FQ8Vnql2
+base-surprise|놀람|HtyDk35fYYQKJvTn
+base-surprise|놀라게 하다|VggVsPInwNVPpb1b
+base-joy|기쁨|Uhk9eS--vOmq-Nd3
+base-happiness|행복|Es5GSOwI7nyfPiAC
+base-sadness|슬픔|dEP7Ma6g70_O_KXe
+base-anger|분노|3Te88s1HjzfhXzWY
+base-kindness|친절|dNj-6X2sTu-UvWC6
+base-trouble|문제|_wHya-HK9Y9AQ5k1
+base-secret|비밀|OOcbTC42-Uhz105q
+base-secret|비밀의|TZnpp3bmMdpd_Da_
+base-thanks|감사|iFvLkIyC9dsAAXIO
+base-hug|포옹|fGplaf9dYY_8hkJ0
+base-hug|껴안다|6PbRbq688YZ_H-mf
+base-kiss|입맞춤|jse5MHmR23xdO3Gy
+base-kiss|입맞추다|UNcTIGVThpPPMmTn
+base-joke|농담|uzJi18G6KfOnA2MX
+base-chance|기회|Lx11ot2l00P8RDGk
+base-chance|가능성|mamIAQKUOa0QdIfQ
+base-peace|평화|8A1OkFsgt6INaalL
+base-trust|믿다|-Eu39iWNzwu5GSXS
+base-scream|비명을 지르다|-fnH9ZiQ93V4zdaC
+base-thank|감사하다|gYYsi6kMtgG748xB
+base-fight|싸우다|MadVGuEF3SoPT3Gk
+base-fight|싸움|wd6MVvDo_IMrt7ya
+base-worried|걱정하는|9ScBOEwU7DSQFkEU
+base-nervous|긴장한|k-YTYQbuxKWTfeNA
+base-lonely|외로운|qXbspOXFgEkhE5ci
+base-unhappy|불행한|guH_P0mhMHCcdQVs
+base-proud|자랑스러운|JrQxlTEk4vCsaWCh
+base-surprised|놀란|YKV7fbp0IA_gRoO6
+base-calm|차분한|Wj7FtPOY2o3s3r5L
+base-crazy|열광하는|f1Eu0yk7Z82-7MEn
+base-crazy|말도 안 되는|vMIubHsB7xEYSIjN
+base-silly|어리석은|DzmfryLFOpB11NQT
+base-stupid|어리석은|LsK_GuaOBmOyA3kh
+base-honest|솔직한|P9HgX3JVigv6ZXfu
+base-polite|예의 바른|Xf-FI4MwcY4RCHUe
+base-rude|무례한|P3vCkPLFzppwMIip
+base-unlucky|운이 없는|ZQ5UyNH6AteA29iv
+base-lazy|게으른|KmYYdcFlLos2Mo0b
+base-brave|용감한|QzVK5NA4uP-kL6vu
+base-clever|영리한|64n8UxZ20TfVbKUE
+base-loving|다정한|vhX21HhVxKxgx4Qt
+base-interested|관심 있는|Pxwtl-B2uJCzE1MC
+base-scary|무서운|kTTZS-PPLtfCJbLo
+base-terrible|끔찍한|ivxCj7qIwxGj83xT
+base-pleasant|즐거운|ZQB8lrjAxgeJPQz6
+base-pleased|기쁜|GR-VNV_IRLYcGrob
+base-social|사교적인|BdbOEv5KhKgS1SM8
+base-that|라는 것|wocMrRHzHbxSg5AX
+base-all|모두|BXROLrW60L7pzW4s
+base-so|~하도록|rStkZJnZAxLjBIIj
+base-one|것|wTXcQShVmgtO-p16
+base-one|한 사람|1CWXciO9w9LQMZaP
+base-anyone|아무나|jxzH94ckN3xhM6iL
+base-another|또 하나|bfeT16D0mM7xaqBR
+base-another|또 다른|DxIDUYNBrCSLPDqH
+base-other|나머지 하나|1ktRZxHtjaBdUns0
+base-most|가장|Z3-6Ou5TKGqTpjxb
+base-most|가장 많은|6NNP5JnGikbvnqzZ
+base-must|임에 틀림없다|A77Xvc7_x6KUyvI3
+base-could|해도 될까요|nyEqzQWZWPadP1Id
+base-could|할 수도 있다|Eo_4F3fw7noRvgTD
+base-should|할 것이다|LGNxk3F-n1sk28lq
+base-would|해 주시겠어요|2AGd9m8ZHMa-YcaA
+base-would|하시겠어요|DmxP9ZQ8lU0TKhf1
+base-about|막 ~하려는|u87Qe2r5Mah2yIUB
+base-across|가로질러|DW6hwX2WLzt7CuXX
+base-around|~쯤|EPpIRzouxwFk9Xr5
+base-until|할 때까지|wKRNQe2il6vsUNNF
+base-once|일단 하면|NKIKsDKu2WLpp3hI
+base-even|짝수의|UT7np4BC2MnOVR8T
+base-off|에서 떨어져|Tewh-tYzCWW2j69u
+base-myself|나 자신|5lTBcWU1kbm3waPf
+base-yourself|너 자신|yWM8qLYzGgDmzuzB
+base-himself|그 자신|CCzigwsWXZCl3_At
+base-herself|그녀 자신|I3WpLIhrgeDmCvxr
+base-itself|그것 자체|YFR_sPZjC4RDJG7K
+base-ourselves|우리 자신|PRe4WYC4IzooalL-
+base-yourselves|너희 자신|NOmQ6dey5ptWkuhN
+base-themselves|그들 자신|FO6D84ydGSzGlC5w
+base-anybody|누구든지|3s6NLTmAKmI2VtyA
+base-none|하나도 없음|C09g_WmccxMpY_Vj
+base-either|둘 중 하나|u60M4R7Vk3dMkpTi
+base-either|둘 중 하나의|oNFrHRArbIABp3N7
+base-either|둘 중 어느 한쪽이든|1nRpn-RL-DON-gEI
+base-neither|둘 다 아님|KDSRiok7QoXluX_-
+base-neither|둘 다 아닌|zyjsLTrd932o8nyO
+base-neither|둘 다 하지 않다|J8rHwEqM6A9i3Pxk
+base-several|몇몇|j9z-ROoSVentKVNi
+base-several|몇몇의|KBfv2O5heBrC_Gd_
+base-whatever|무엇이든지|VtReWrvUdxr6i5KH
+base-above|위에|_NAJ4IjUHT89vIIY
+base-below|아래에|2enfuSW1iqOi_CkB
+base-underneath|바로 밑에|gbqo6S6Y-WpZBpoS
+base-against|반대하여|7uo-VTEytBZ71_kM
+base-against|기대어|ovukcHfPphVK35DH
+base-against|맞서|kwo2PQypkNuhdUfp
+base-among|사이에|UM6pDked60GEX-3t
+base-opposite|맞은편에|f_tPCxeCXAxZOCOc
+base-beyond|너머에|VnIlQ87bO2E9hBEf
+base-past|지나서|2Ko-DCML4X2eWz2X
+base-past|과거|1E4IsNvio1v57YOO
+base-throughout|내내|tqY_A-4sIqdWcLrc
+base-toward|쪽으로|QMq_xDthTv8AId-A
+base-onto|위로|Oj3GkCWzDgSwOhIv
+base-except|제외하고|0dtJGg7Lof31iAN0
+base-since|이후로|e0KMv2L1KexvhTzO
+base-since|한 이후로|i7hBfxDRqdsOPP48
+base-since|이므로|P50eQnI-Pbryxox-
+base-within|이내에|pEMn95SZwPpLKl04
+base-as|로서|G6MxpIw9wuTYgAYj
+base-as|하면서|pDz4_kvcFy9Vd-na
+base-as|이므로|FJ-J3dhpOV4hjYW6
+base-as|~만큼|LVGf6myNwRFJbZB8
+base-than|보다|OlqeYE6dY7Ztjak3
+base-upon|위에|V6pUv3uMNCt2j2Q2
+base-per|마다|NhrmGHICCbuqsATD
+base-although|비록 그럴지라도|0eXtsYgv_JX3jqBF
+base-though|비록 이지만|bKl9OGDnq55ylGAN
+base-unless|하지 않는 한|2GP6CbngnKpKyi5d
+base-whether|인지 아닌지|2svT5PTxi4Dfrj2x
+base-whenever|할 때마다|QEdRr_E1SZJjGcyy
+base-wherever|어디에서든|cth10bcqm_yWYWhF
+base-might|일지도 모른다|Ls4GMkxfPYbyPPmC
+base-shall|할까요|UkTVVd58qAtjnpXq
+base-such|그러한|Y0OkXzNfBCkYmOSK
+base-less|더 적은|YGZPKmgSH2mbW9qm
+base-less|덜|5bHwl-X_fGMjyf6Y
+base-least|가장 적은|VtfSHi_7Yc-9Gx7H
+base-whole|전체의|DisDPfk-9LicIsyj
+base-earth|흙|rZyf1HOWtaOsZEuW
+base-forest|산림|0BTf-xDo1WfH3zJF
+base-plant|심다|rEsN7d9h_dx9txxA
+base-gray|흐린|O61HSg-b5iGeWpEL
+base-nature|자연|PbcvWXVO_7t4bXvu
+base-environment|환경|5ifsTTiEK5cbQ36D
+base-climate|기후|DXycHTq-PB7AFq5O
+base-sunshine|햇빛|Zd_LBhtdCU1kGdfU
+base-sunlight|햇빛|mD6PJ5Pm5CjsPXB9
+base-sunrise|일출|_rl4ONtqZZUEtXbZ
+base-sunset|일몰|XSoGbsRmgDuLp5tq
+base-moonlight|달빛|zKAxVc15V2FHe48-
+base-shadow|그림자|GERN5XUTunSYI0jd
+base-shade|그늘|rN0-ZvKXk36D23H4
+base-shade|색조|ElUXmZBPWPckk48I
+base-storm|폭풍|8z7eKTj70gDhOK-B
+base-thunder|천둥|4KqTxaf80jYvWWj8
+base-lightning|번개|o-c4MAW4icvrNHQ6
+base-fog|안개|KcFW0_iUV6qi6ozu
+base-raincoat|비옷|39WABwAKjHW6zKO4
+base-snowman|눈사람|jBZW4Ki0KfxbrVP0
+base-snowball|눈덩이|3xpOrn1CvdQ5E73I
+base-jungle|정글|jhwd1cLaoFawak8b
+base-waterfall|폭포|c7r7I8P20qcDXqef
+base-pond|연못|2p_W9afqBAH_K87U
+base-stream|시내|mVnwitJ_i3FvMkwo
+base-shore|물가|3Al_37xsqBppfv8B
+base-wave|파도|nPMCAGvz8PPWXrZs
+base-cave|동굴|0a_J-JopRdOAIu-B
+base-surface|표면|8E-O0O4CGrunQfxM
+base-soil|흙|hdkkvKgBizbmGvLD
+base-mud|진흙|cAuFWFpTIxmYPfrx
+base-woodland|삼림 지대|tWrxcdezRzIrm6xg
+base-root|뿌리|amYC3aRxNrlaMq9l
+base-trunk|나무줄기|HPtk6ZKRjWyuAK61
+base-trunk|트렁크|ZeZC4zBQ5YU6wvPq
+base-trunk|코끼리 코|mnuARq6Yv0O0N5Ij
+base-bush|덤불|f8ij-vHYptsNmeOa
+base-rose|장미|xMuWvJmO4b2sMULA
+base-lily|백합|olhadbcM5N7q6QIo
+base-tulip|튤립|fd2ahd7EGhYcwnV8
+base-sunflower|해바라기|tanOniJNquNPqXR_
+base-wildlife|야생 동물|V7y6kUPNSGrqOWRw
+base-calf|송아지|EhZUNBWyKu80aRIL
+base-calf|종아리|kinjcgjtAipc335l
+base-bull|황소|P9OnBID4RIvAR5eq
+base-donkey|당나귀|A84qohYfUDbLrbgP
+base-pony|조랑말|t1e0YV3yx_29X-5l
+base-goose|거위|4H5QeR5m2SM_se7_
+base-goose|기러기|i6eg08CQ6iMtsgF6
+base-hen|암탉|UP9skhUHYmnN9TkB
+base-rooster|수탉|E8W0bp0QofPi5xXp
+base-chick|병아리|pDmyRmcHOkt_d680
+base-hamster|햄스터|WjBF088HAIxRMhr8
+base-goldfish|금붕어|i5Kw5WfDXQ1dFyP8
+base-squirrel|다람쥐|JnOaTOhNPauLtnAV
+base-rat|쥐|4JSOXg5P2EHQBcME
+base-rhinoceros|코뿔소|XHJYu2Bo96WRZ86j
+base-camel|낙타|UY_gvlSa_-lAIp_z
+base-gorilla|고릴라|cXqYX-bC_xzVd3Ga
+base-hippo|하마|UuCr2XmTSlPEod6A
+base-crocodile|악어|YIcEWYrFYh6EO5TB
+base-dinosaur|공룡|etf6TkxfZf5ymfjC
+base-dragon|용|3A-xtdcIXtIG_4g-
+base-bat|박쥐|-J6Iqo9mO6UultIK
+base-bat|방망이|zQev3xdHJgguyrBO
+base-parrot|앵무새|amMdBqaCweEin_hL
+base-owl|부엉이|dioyz67JJirqk7id
+base-eagle|독수리|InDrn-eMycs_idN0
+base-swan|백조|zg0lgfYyvJnrUs5g
+base-pigeon|비둘기|KPoEQYIfibWXEQ18
+base-crow|까마귀|fBhMZoGA9-qkrqlw
+base-seagull|갈매기|jK6zFlm1ehoKxIT-
+base-nest|둥지|NTQolZ-l2b_T8Q2l
+base-wing|날개|TCsizRerXyiutvNs
+base-feather|깃털|ma17aTIJn_VEJpVS
+base-fur|털|lSKf3aM1D7sLkWGK
+base-paw|동물의 발|5gy_LVRgcFiTeqX_
+base-horn|뿔|W7snZWuiiqwCve6t
+base-horn|경적|uY_tmsW3NzG2LtP0
+base-octopus|문어|iHtwy0AZ1dOd0jip
+base-seal|바다표범|BphHcoe1cvpaGC9U
+base-jellyfish|해파리|3Rels2g2_132L1xd
+base-shell|껍데기|qvzTCl6wpHbkrpjG
+base-worm|벌레|X4R0f4LLz5P3eX4A
+base-mosquito|모기|fXkYyduEj9UKvFWr
+base-snail|달팽이|eU8IS53z3FDZMQ0n
+base-planet|행성|Rf5UQDFtjFO4JttV
+base-rocket|로켓|grMhV7oDrwOLJ6N6
+base-astronaut|우주 비행사|J8iAK_C47FKyigvy

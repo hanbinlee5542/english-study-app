@@ -7,14 +7,14 @@ temperature|2|자연|명사|기온/온도|날씨를 설명할 때|The temperatur
 temperature|2|일상/음식|명사|온도/수온|목욕물이 얼마나 따뜻한지 확인할 때|Can you check the temperature of the water?|물 온도 좀 확인해 줄래요?
 mask|2|건강|명사|마스크/보건용 마스크|코와 입을 가리는 물건|I wore a mask at the clinic.|저는 의원에서 마스크를 썼어요.
 mask|2|취미/일상|명사|가면/탈/마스크|의상 파티에서 얼굴을 가리는 소품|He made a fox mask for the party.|그는 파티에 쓸 여우 가면을 만들었어요.
-pale|2|건강|형용사|창백한/핏기가 없는|얼굴에 혈색이 없어 보일 때|You look a little pale.|얼굴이 좀 창백해 보여요.
+pale|2|건강|형용사|창백한/핏기가 없는/창백하다/핏기 없는/혈색이 없는|얼굴에 혈색이 없어 보일 때|You look a little pale.|얼굴이 좀 창백해 보여요.
 pale|3|일상/쇼핑|형용사|연한/옅은/흐린|색이 아주 약하게 보일 때|We painted the walls pale blue.|우리는 벽을 연한 파란색으로 칠했어요.
-chance|2|일상/감정|명사|기회|한 번 더 해 볼 수 있을 때|Could you give me another chance?|제게 기회를 한 번 더 주시겠어요?
-chance|2|일상/자연|명사|가능성/확률|내일 비가 올지 예상할 때|There's a good chance of rain tomorrow.|내일 비가 올 가능성이 커요.
+chance|2|일상/감정|명사|기회/찬스|한 번 더 해 볼 수 있을 때|Could you give me another chance?|제게 기회를 한 번 더 주시겠어요?
+chance|2|일상/자연|명사|가능성/확률/가망|내일 비가 올지 예상할 때|There's a good chance of rain tomorrow.|내일 비가 올 가능성이 커요.
 chance|3|일상|명사|우연|약속 없이 길에서 마주칠 때|We met by chance at the station.|우리는 역에서 우연히 만났어요.
 secret|2|감정/일상|명사|비밀|남에게 알리지 않는 이야기|Can you keep a secret?|비밀을 지킬 수 있어요?
-secret|2|감정/일상|형용사|비밀의/비밀스러운/숨겨진|다른 사람에게 알려지지 않은 장소|We found a secret door behind the shelves.|선반 뒤에서 비밀 문을 발견했어요.
-crazy|2|감정/취미|형용사|열광하는/푹 빠진/매우 좋아하는|무언가를 아주 좋아할 때|My sister is crazy about baseball.|제 동생은 야구에 푹 빠져 있어요.
-crazy|2|감정/일상|형용사|말도 안 되는/터무니없는/미친|계획이 너무 엉뚱해 보일 때|That sounds like a crazy idea.|그건 말도 안 되는 생각 같아.
-social|2|감정/일상|형용사|사교적인/붙임성 있는|사람들과 어울리기를 좋아하는 성격|She's a very social person.|그녀는 아주 사교적인 사람이에요.
+secret|2|감정/일상|형용사|비밀의/비밀스러운/숨겨진/비밀로 하는/은밀한|다른 사람에게 알려지지 않은 장소|We found a secret door behind the shelves.|선반 뒤에서 비밀 문을 발견했어요.
+crazy|2|감정/취미|형용사|열광하는/푹 빠진/매우 좋아하는/열광하다/푹 빠지다/매우 좋아하다|무언가를 아주 좋아할 때|My sister is crazy about baseball.|제 여동생은 야구에 푹 빠져 있어요.
+crazy|2|감정/일상|형용사|말도 안 되는/터무니없는/미친/황당한/말이 안 되는|계획이 너무 엉뚱해 보일 때|That sounds like a crazy idea.|그건 말도 안 되는 생각 같아.
+social|2|감정/일상|형용사|사교적인/붙임성 있는/사교적이다/붙임성이 있는|사람들과 어울리기를 좋아하는 성격|She's a very social person.|그녀는 아주 사교적인 사람이에요.
 social|3|사회|형용사|사회의/사회적인/사회적|공동체 전체가 겪는 문제를 말할 때|We talked about social issues in class.|수업에서 사회 문제에 관해 이야기했어요.

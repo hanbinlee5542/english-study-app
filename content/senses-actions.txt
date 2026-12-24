@@ -82,12 +82,12 @@ left|2|일상/음식|형용사|남은/남아 있는/남겨진|수량을 물을 �
 that|1|일상|한정사|그/저|명사 앞에서 멀리 있는 대상 지목|Do you see that house?|저 집이 보이나요?
 that|3|학교|관계대명사|~하는/~인/~한/하는/인/한|앞에 나온 명사의 추가 설명|This is the key that opens the gate.|이게 대문을 여는 열쇠예요.
 can|1|일상|조동사|~해도 되다/~해도 된다/해도 되다/해도 된다|상대의 허락을 구할 때|Can I sit here?|여기 앉아도 될까요?
-about|2|일상|형용사|막 ~하려는/막 ~하려고 하는/곧 ~할|be 동사와 to 사이에서 임박한 일|We were about to leave.|우리는 막 나가려던 참이었어요.
-so|2|학교|접속사|~하도록/~하기 위해/할 수 있도록/하도록|행동의 목적을 덧붙일 때|Speak slowly so everyone can follow.|모두가 따라올 수 있도록 천천히 말해 주세요.
+about|2|일상|형용사|막 ~하려는/막 ~하려고 하는/곧 ~할/~하려던 참인/막 하려는|be 동사와 to 사이에서 임박한 일|We were about to leave.|우리는 막 나가려던 참이었어요.
+so|2|학교|접속사|~하도록/~하기 위해/할 수 있도록/하도록/~할 수 있게/~하기 위해서|행동의 목적을 덧붙일 때|Speak slowly so everyone can follow.|모두가 따라올 수 있도록 천천히 말해 주세요.
 most|1|일상|한정사|대부분의/대다수의/대부분|전체 중 아주 큰 비중|Most people like music.|대부분의 사람은 음악을 좋아해요.
 most|2|일상|부사|가장/제일/가장 많이|정도나 양이 최고일 때|What do you miss most?|뭐가 제일 그리워요?
-most|2|학교|한정사|가장 많은/최다의|수를 서로 비교할 때|Which team won the most games?|어느 팀이 가장 많은 경기에서 이겼나요?
-less|2|일상|한정사|더 적은/더 적게/덜한|명사 앞에서 양을 비교할 때|Use less sugar next time.|다음에는 설탕을 더 적게 쓰세요.
+most|2|학교|한정사|가장 많은/최다의/제일 많은|수를 서로 비교할 때|Which team won the most games?|어느 팀이 가장 많은 경기에서 이겼나요?
+less|2|일상|한정사|더 적은/더 적게/덜한/더 적은 양의|명사 앞에서 양을 비교할 때|Use less sugar next time.|다음에는 설탕을 더 적게 쓰세요.
 less|2|일상|부사|덜/더 적게/그다지 ~않게|행동이나 성질의 정도 비교|This bag is less expensive.|이 가방이 덜 비싸요.
 next|2|여행|부사|옆에/바로 옆에|to와 함께 위치 안내|I sat next to my friend.|친구 옆에 앉았어요.
 like|2|음식/일상|동사|원하다/~하고 싶다/하고 싶다/바라다|would 다음에 정중하게 바라는 일|I'd like some water, please.|물 좀 주시겠어요?
@@ -110,7 +110,7 @@ matter|3|감정/사회|동사|중요하다/상관이 있다/의미가 있다|가
 note|2|학교/직장|명사|필기/메모/쪽지|짧게 적어 둔 글|I left a note on your desk.|책상에 쪽지를 남겼어요.
 note|3|직장/학교|동사|유의하다/적어 두다/주목하다/언급하다|알림이나 주의 사항|Please note the new date.|바뀐 날짜에 유의해 주세요.
 other|1|일상|한정사|다른/그 밖의|두 개 중 나머지 하나를 꾸밀 때|Where is the other shoe?|나머지 신발 한 짝은 어디 있나요?
-other|2|일상|대명사|나머지 하나/다른 것/다른 사람/나머지 사람들|이미 말한 명사를 대신할 때|One cup is blue and the other is red.|한 컵은 파란색이고 나머지 하나는 빨간색이에요.
+other|2|일상|대명사|나머지 하나/다른 것/다른 사람/나머지 사람들/나머지/나머지 하나의 것|이미 말한 명사를 대신할 때|One cup is blue and the other is red.|컵 하나는 파란색이고 다른 하나는 빨간색이에요.
 pause|2|일상/기술|동사|잠깐 멈추다/일시 정지하다/잠시 멈추다/멈추다|영상 재생을 중간에 끊을 때|Could you pause the video for a second?|영상 좀 잠깐 멈춰 줄래요?
 pause|2|일상/직장|명사|잠깐의 멈춤/잠시 멈춤/쉼/침묵|말을 이어 가기 전 짧은 간격|There was a long pause before he answered.|그가 대답하기 전까지 긴 침묵이 흘렀어요.
 attempt|2|일상/학교|동사|시도하다/해 보다/하려고 하다|해낼 수 있을지 모르는 일에 도전할 때|They attempted to climb the mountain in one day.|그들은 하루 만에 그 산을 오르려고 했어요.

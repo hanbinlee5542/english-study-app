@@ -1,44 +1,44 @@
 # 매장과 결제, 물건의 모양
-kiosk|2|쇼핑/여행|명사|매점/가판대/작은 매점|길가에서 간식을 파는 작은 가게|We bought drinks at a kiosk near the beach.|해변 근처 매점에서 음료를 샀어요.
-kiosk|2|쇼핑/여행/기술|명사|무인 단말기/무인 주문기/키오스크/무인 발급기|직원 없이 화면을 눌러 표를 살 때|You can print your ticket at the self-service kiosk.|무인 단말기에서 표를 출력할 수 있어요.
-stall|2|쇼핑/음식|명사|노점/가판대/판매대|시장에서 과일을 파는 곳|My parents run a fruit stall at the market.|부모님은 시장에서 과일 노점을 운영하세요.
+kiosk|2|쇼핑/여행|명사|매점/가판대/작은 매점/작은 가게/간이 판매대|길가에서 간식이나 음료를 사는 곳|We bought drinks at a kiosk near the beach.|해변 근처 매점에서 음료를 샀어요.
+kiosk|2|쇼핑/여행/기술|명사|무인 단말기/무인 주문기/키오스크/무인 발급기/무인 주문 단말기/무인 발권기/셀프 주문기|직원 없이 화면을 눌러 표를 살 때|You can print your ticket at the self-service kiosk.|무인 단말기에서 표를 출력할 수 있어요.
+stall|2|쇼핑/음식|명사|노점/가판대/판매대/노점상/노점 매대|시장에서 과일을 파는 곳|My parents run a fruit stall at the market.|부모님은 시장에서 과일 노점을 운영하세요.
 stall|3|일상|명사|칸/마구간의 칸|말 한 마리를 두는 공간|The horse was resting in its stall.|말은 마구간 안 자기 칸에서 쉬고 있었어요.
 stall|4|여행/기술|동사|시동이 꺼지다/멈추다|차가 갑자기 움직이지 않을 때|My car stalled at the light.|신호등 앞에서 차 시동이 꺼졌어요.
 stall|4|직장/사회|동사|지연시키다/시간을 끌다/미루다|결정을 늦추려 할 때|They're trying to stall the vote.|그들은 투표를 지연시키려 하고 있어요.
-fitting|2|쇼핑|명사|가봉/옷 맞추기/가봉하기|수선 전 몸에 맞는지 볼 때|My first dress fitting is on Friday.|제 첫 드레스 가봉은 금요일이에요.
+fitting|2|쇼핑|명사|가봉/옷 맞추기/가봉하기/피팅/옷을 맞춰 봄|수선 전 몸에 맞는지 볼 때|My first dress fitting is on Friday.|제 첫 드레스 가봉은 금요일이에요.
 fitting|4|일상|형용사|알맞은/어울리는/적절한|상황과 잘 맞는 마무리|It was a fitting end to a great day.|멋진 하루에 잘 어울리는 마무리였어요.
-circular|2|쇼핑|명사|광고 전단/광고 전단지/홍보 전단|매주 할인 상품을 모아 돌리는 종이|This week's circular lists all the sale prices.|이번 주 광고 전단에는 할인 가격이 전부 나와요.
+circular|2|쇼핑|명사|광고 전단/광고 전단지/홍보 전단/광고지/홍보물/전단지|매주 할인 상품을 모아 돌리는 종이|This week's circular lists all the sale prices.|이번 주 광고 전단에는 할인 가격이 전부 나와요.
 circular|3|일상/학교|형용사|원형의/둥근/동그란|탁자의 모양을 설명할 때|The children sat around a circular table.|아이들은 둥근 탁자에 둘러앉았어요.
-giveaway|2|쇼핑|명사|경품/무료 증정품/사은품|물건을 사고 덤으로 받는 선물|This mug was a giveaway at the store.|이 머그잔은 매장에서 받은 사은품이에요.
+giveaway|2|쇼핑|명사|경품/무료 증정품/사은품/무료 선물/증정품/공짜 선물|물건을 사고 덤으로 받는 선물|This mug was a giveaway at the store.|이 머그잔은 매장에서 받은 사은품이에요.
 giveaway|3|쇼핑/사회|명사|무료 배포 행사/나눔 행사/경품 행사|물건을 사람들에게 나눠 주는 자리|We're holding a book giveaway on Saturday.|토요일에 책 나눔 행사를 열어요.
-bundle|2|쇼핑|명사|묶음 상품/세트 상품/패키지 상품|여러 제품을 한꺼번에 구입할 때|It's cheaper to buy the games as a bundle.|게임을 묶음 상품으로 사면 더 저렴해요.
+bundle|2|쇼핑|명사|묶음 상품/세트 상품/패키지 상품/묶음/패키지/세트/꾸러미|여러 제품을 한꺼번에 구입할 때|It's cheaper to buy the games as a bundle.|게임을 묶음 상품으로 사면 더 저렴해요.
 bundle|3|일상|명사|묶음/꾸러미/다발|여러 물건을 끈으로 한데 모은 것|He carried a bundle of sticks.|그는 나뭇가지 한 다발을 들고 갔어요.
-reward|2|쇼핑/일상|명사|보상/사례금/혜택/대가|수고나 노력의 결과로 받는 것|She got a reward for finding the lost dog.|그녀는 잃어버린 개를 찾아 줘서 사례금을 받았어요.
+reward|2|쇼핑/일상|명사|보상/사례금/혜택/대가/보상금/포상/상|수고나 노력의 결과로 받는 것|She got a reward for finding the lost dog.|그녀는 잃어버린 개를 찾아 줘서 사례금을 받았어요.
 reward|3|학교/직장|동사|보상하다/상을 주다/보답하다|노력에 대한 대가를 줄 때|Our coach rewards hard work.|코치님은 열심히 노력하면 상을 주세요.
-carton|2|쇼핑/일상|명사|종이 상자/판지 상자/상자|달걀을 담을 때|We need a carton of eggs.|달걀이 한 판 필요해요.
-carton|2|쇼핑/음식|명사|팩/갑/종이팩|액체 음료를 담을 때|I drank a small carton of milk.|작은 우유 한 팩을 마셨어요.
-crack|2|쇼핑/일상|명사|금/균열/갈라진 틈|제품 표면이 갈라진 부분|There's a crack in the screen.|화면에 금이 가 있어요.
+carton|2|쇼핑/일상|명사|종이 상자/판지 상자/상자/한 판/계란판/종이 용기|달걀을 담을 때|We need a carton of eggs.|달걀이 한 판 필요해요.
+carton|2|쇼핑/음식|명사|팩/갑/종이팩/한 팩/한 갑/음료 팩|액체 음료를 담을 때|I drank a small carton of milk.|작은 우유 한 팩을 마셨어요.
+crack|2|쇼핑/일상|명사|금/균열/갈라진 틈/금이 간 곳/갈라진 금/틈|제품 표면이 갈라진 부분|There's a crack in the screen.|화면에 금이 가 있어요.
 crack|3|음식/일상|동사|깨다/금이 가다/갈라지다|달걀 껍질을 열 때|Crack two eggs into the bowl.|그릇에 달걀 두 개를 깨 넣으세요.
-swipe|2|쇼핑|동사|카드를 긁다/카드를 통과시키다|결제 단말기에서|Swipe your card here.|여기에서 카드를 긁어 주세요.
-swipe|2|기술|동사|화면을 넘기다/휙 넘기다/스와이프하다/쓸어 넘기다|휴대폰으로 사진을 볼 때|Swipe left to see the next photo.|왼쪽으로 쓸어 넘기면 다음 사진을 볼 수 있어요.
-lace|2|쇼핑|명사|레이스/레이스 천/장식용 천|작은 구멍이 꽃무늬를 이루는 옷감|The dress has a white lace collar.|그 원피스에는 흰 레이스 깃이 달려 있어요.
-lace|2|쇼핑/일상|명사|신발 끈/끈/구두끈/장식용 끈|운동화를 신고 매듭을 지을 때|One of my laces came undone.|신발 끈이 한쪽 풀렸어요.
+swipe|2|쇼핑|동사|카드를 긁다/카드를 통과시키다/긁다/카드를 읽히다/카드를 긁어서 결제하다|결제 단말기에서|Swipe your card here.|여기에서 카드를 긁어 주세요.
+swipe|2|기술|동사|화면을 넘기다/휙 넘기다/스와이프하다/쓸어 넘기다/밀어서 넘기다/손가락으로 넘기다|휴대폰으로 사진을 볼 때|Swipe left to see the next photo.|왼쪽으로 쓸어 넘기면 다음 사진을 볼 수 있어요.
+lace|2|쇼핑|명사|레이스/레이스 천/장식용 천/레이스 직물|작은 구멍이 꽃무늬를 이루는 옷감|The dress has a white lace collar.|그 원피스에는 흰 레이스 깃이 달려 있어요.
+lace|2|쇼핑/일상|명사|신발 끈/끈/구두끈/장식용 끈/운동화 끈|운동화를 신고 매듭을 지을 때|One of my laces came undone.|신발 끈이 한쪽 풀렸어요.
 lace|3|일상|동사|끈을 매다/끈을 꿰다|부츠를 신고 발에 맞출 때|I sat down to lace up my boots.|부츠 끈을 매려고 앉았어요.
-gown|2|쇼핑|명사|긴 드레스/드레스/예복|격식을 갖춘 저녁 파티에서 입을 옷|She wore a silver evening gown.|그녀는 은빛 이브닝드레스를 입었어요.
-gown|2|건강/학교|명사|가운/긴 겉옷|병원에서 검사를 받기 전에 입는 옷|I changed into a hospital gown.|병원 가운으로 갈아입었어요.
-clutch|2|쇼핑|명사|클러치 백/손가방/클러치백|끈이 없어 손에 들고 다니는 작은 패션 소품|Her phone just fits in her black clutch.|그녀의 검은 클러치 백에 휴대폰이 간신히 들어가요.
+gown|2|쇼핑|명사|긴 드레스/드레스/예복/이브닝드레스/야회복|격식을 갖춘 저녁 파티에서 입을 옷|She wore a silver evening gown.|그녀는 은빛 이브닝드레스를 입었어요.
+gown|2|건강/학교|명사|가운/긴 겉옷/환자복/병원 가운/검사용 가운|병원에서 검사를 받기 전에 입는 옷|I changed into a hospital gown.|병원 가운으로 갈아입었어요.
+clutch|2|쇼핑|명사|클러치 백/손가방/클러치백/클러치/작은 손가방|끈이 없어 손에 들고 다니는 작은 패션 소품|Her phone just fits in her black clutch.|그녀의 휴대폰이 검은 클러치 백에 간신히 들어가요.
 clutch|3|일상|동사|꽉 쥐다/움켜쥐다/꽉 잡다|아이가 손가락을 놓지 않으려 할 때|The baby clutched my finger.|아기가 제 손가락을 꽉 쥐었어요.
 clutch|4|여행/기술|명사|클러치/동력 전달 장치|수동 자동차에서 기어를 바꿀 때 밟는 페달|Press the clutch before you change gears.|기어를 바꾸기 전에 클러치를 밟으세요.
-sole|2|쇼핑|명사|신발 밑창/밑창/신발 바닥|바닥에 닿아 닳는 신발의 일부|The sole of my shoe is coming off.|신발 밑창이 떨어지고 있어요.
+sole|2|쇼핑|명사|신발 밑창/밑창/신발 바닥/구두 밑창/신발의 밑창|바닥에 닿아 닳는 신발의 일부|The sole of my shoe is coming off.|신발 밑창이 떨어지고 있어요.
 sole|3|건강|명사|발바닥|맨발로 걸을 때 땅에 닿는 부위|I got a cut on the sole of my foot.|발바닥이 베였어요.
 sole|3|일상/직장|형용사|유일한/단 하나의/단독의|이유가 오직 한 가지일 때|That was the sole reason I stayed.|제가 남은 이유는 그것뿐이었어요.
-crystal|2|쇼핑/자연|명사|수정/크리스털|목걸이에 다는 투명한 보석|She gave me a clear crystal on a chain.|그녀가 투명한 수정이 달린 목걸이를 줬어요.
+crystal|2|쇼핑/자연|명사|수정/크리스털/크리스탈/수정석|목걸이에 다는 투명한 보석|She gave me a clear crystal on a chain.|그녀가 투명한 수정이 달린 목걸이를 줬어요.
 crystal|3|자연/학교|명사|결정/결정체|소금이나 얼음이 규칙적인 모양을 이룰 때|Tiny ice crystals formed on the window.|창문에 작은 얼음 결정이 생겼어요.
-casual|2|쇼핑|형용사|편안한/격식을 차리지 않은/캐주얼한|청바지나 운동화 같은 옷차림|You can wear casual clothes to the party.|파티에는 편한 옷을 입고 와도 돼요.
+casual|2|쇼핑|형용사|편안한/격식을 차리지 않은/캐주얼한/편한/격식을 차리지 않는/캐주얼|청바지나 운동화 같은 옷차림|You can wear casual clothes to the party.|파티에는 편한 옷을 입고 와도 돼요.
 casual|3|일상|형용사|가벼운/무심한/대수롭지 않은|깊이 생각하지 않고 던진 한마디|It was just a casual remark.|그냥 가볍게 한 말이었어요.
-fancy|2|쇼핑/음식|형용사|화려한/고급의/고급스러운/멋진|특별한 날 예약하는 근사한 식당|They took us to a fancy restaurant.|그들은 우리를 고급 식당에 데려갔어요.
+fancy|2|쇼핑/음식|형용사|화려한/고급의/고급스러운/멋진/근사한/고급인/고급스럽다|특별한 날 정장을 차려입고 가는 식당|They took us to a fancy restaurant.|그들은 우리를 고급 식당에 데려갔어요.
 fancy|3|일상/음식|동사|~하고 싶다/원하다/당기다|영국에서 간식이나 음료를 권할 때|Do you fancy a cup of tea?|차 한 잔 할래요?
-compact|2|쇼핑/여행|형용사|소형의/아담한/작은|가방 안에 쉽게 들어가는 크기|I need a compact camera for my trip.|여행에 쓸 소형 카메라가 필요해요.
+compact|2|쇼핑/여행|형용사|소형의/아담한/작은/소형/작고 간편한/콤팩트한/작다|가방 안에 쉽게 들어가는 크기|I need a compact camera for my trip.|여행에 쓸 소형 카메라가 필요해요.
 compact|4|자연/기술|동사|다지다/압축하다/꾹 누르다|흙을 누르고 단단하게 만들 때|The workers used a roller to compact the soil.|작업자들이 롤러로 흙을 다졌어요.|kəmˈpækt
 clerk|3|쇼핑|명사|점원/판매원|매장에서 손님에게 물건을 찾아 줄 때|The clerk helped me find the right size.|점원이 알맞은 사이즈를 찾아줬어요.
 clerk|3|직장/여행|명사|사무원/직원/담당 직원|시설의 접수 창구에서 일하는 사람|The desk clerk gave us a map of the hotel.|프런트 직원이 호텔 안내도를 줬어요.

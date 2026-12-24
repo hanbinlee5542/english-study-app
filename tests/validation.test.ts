@@ -516,3 +516,28 @@ it('keeps local meanings in an A2 example and shows plural possessives as writte
  expect(check(askedItem(welcome,issued),issued,'환영하는')).toBe('correct')
  expect(check(welcome,current,'환영받다')).toBe('correct')
 })
+it('separates A2 nouns and duration phrases from verb constructions in examples',()=>{
+ const read=(en:string)=>sentenceReading(word('apple'),en)
+ const at=(en:string,token:string)=>read(en).links.find(l=>l.token===token)
+ const gift=read('Is gift wrapping included in the price?')
+ expect(gift.links.filter(l=>l.grammar).map(l=>[l.token,l.grammar])).toEqual([['Is gift wrapping included','수동태']])
+ expect(at('Is she wrapping a gift?','Is she wrapping')?.grammar).toBe('현재진행형')
+ expect(at('How do the two stories differ?','do the two stories differ')?.grammar).toBe('일반동사 의문문')
+ expect(at('We learned ten irregular verbs today.','learned')?.item.ko).toBe('배우다')
+ expect(at('How do I turn down the brightness?','turn down')?.item.ko).toBe('낮추다')
+ expect(at('Did you turn down the invitation?','turn down')?.item.ko).toBe('거절하다')
+ const duration='Can I deactivate my account for a month?'
+ expect(at(duration,'account')?.item.ko).toBe('계정')
+ expect(at(duration,'for')?.usage?.gloss).toBe('~ 동안')
+ expect(at('Fees account for half the cost.','account for')?.item.ko).toBe('차지하다')
+ expect(at('Look for costs that account for the difference.','account for')?.item.ko).toBe('설명하다')
+ const email=read('Your email went straight to my spam folder.')
+ expect(email.notes).toContainEqual({short:'went straight',long:'곧바로 들어갔다'})
+ expect(email.links.some(l=>l.item.ko==='직진하다')).toBe(false)
+ expect(at('We went straight to the station.','went straight')?.item.ko).toBe('직진하다')
+ expect(read('One of my laces came undone.').notes).toContainEqual({short:'came undone',long:'풀렸다'})
+ expect(read('The library is under construction.').notes).toContainEqual({short:'under construction',long:'공사 중인'})
+ for(const [en,ipa] of [['handout','ˈhænd.aʊt'],['initial','ɪˈnɪʃəl'],['arena','əˈɹinə'],['insert','ɪnˈsɝt'],['compact','kəmˈpækt'],['reusable','ˌɹiˈjuzəbəl']]){
+  expect(word(en).ipa,en).toBe(ipa)
+ }
+})

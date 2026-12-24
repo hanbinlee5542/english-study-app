@@ -6,20 +6,20 @@ toolbar|Click the pencil icon on the toolbar.|도구 모음에서 연필 아이�
 homepage|You can find our hours on the homepage.|홈페이지 첫 화면에서 영업시간을 확인할 수 있어요.|사이트에 들어가면 처음 보이는 페이지를 가리켜요.
 webpage|This webpage takes a long time to load.|이 웹페이지는 뜨는 데 시간이 오래 걸려요.|website가 사이트 전체라면 webpage는 그 안의 한 페이지예요.
 sidebar|Choose a folder from the sidebar.|사이드바에서 폴더를 하나 선택하세요.|화면 가장자리에 세로로 놓인 메뉴 영역을 말해요.
-avatar|I chose a small green frog as my avatar.|작은 초록색 개구리를 제 아바타로 골랐어요.|choose A as B는 A를 B로 고르다는 뜻이에요.
+avatar|I chose a small green frog as my avatar.|작은 초록색 개구리를 제 아바타로 골랐어요.|choose A as B는 ‘A를 B로 고르다’라는 뜻이에요.
 username|The username I want is already taken.|제가 쓰려는 아이디는 이미 다른 사람이 쓰고 있어요.|가입할 때 이름이 이미 사용 중이면 taken이라고 해요.
 nickname|My friends call me by my nickname.|친구들은 저를 별명으로 불러요.|이름이나 별명으로 부른다고 할 때 by를 써요.
 passcode|I forgot the passcode for my phone.|휴대폰 비밀번호를 잊어버렸어요.|기기를 열 때 입력하는 짧은 암호를 뜻해요.
-fingerprint|I unlock my phone with my fingerprint.|저는 지문으로 휴대폰 잠금을 풀어요.|수단을 나타낼 때 with 뒤에 말해요.
+fingerprint|I unlock my phone with my fingerprint.|저는 지문으로 휴대폰 잠금을 풀어요.|잠금을 풀 때 쓰는 수단은 with 뒤에 써요.
 login|The login screen appeared again.|로그인 화면이 다시 나타났어요.|화면 이름에서는 login으로 붙여 쓰고 동작은 log in으로 띄어 써요.
 logout|Where's the logout button?|로그아웃 버튼은 어디에 있나요?|동작을 말할 때는 log out으로 띄어 써요.|Don't forget to log out. 로그아웃하는 걸 잊지 마세요.
-sign-up|The sign-up form asks for my email address.|가입 양식에 이메일 주소를 쓰게 돼 있어요.|가입하다는 sign up으로 두 단어예요.
-subscriber|I'm a new subscriber to your newsletter.|저는 소식지를 새로 구독한 독자예요.|무엇을 구독하는지는 to 뒤에 이어요.
+sign-up|The sign-up form asks for my email address.|가입 양식에 이메일 주소를 쓰게 돼 있어요.|‘가입하다’라는 동사 표현은 sign up으로 띄어 써요.
+subscriber|I'm a new subscriber to your newsletter.|저는 이번에 소식지를 구독하기 시작한 새 구독자예요.|구독하는 대상은 to 뒤에 써요.
 hashtag|Use this hashtag to find more photos.|이 해시태그로 사진을 더 찾아보세요.|같은 주제의 글을 쉽게 찾도록 # 뒤에 붙이는 말이에요.
 livestream|The concert livestream starts at eight.|콘서트 생방송은 8시에 시작해요.|인터넷으로 실시간 중계하는 방송을 말해요.
 podcast|I listen to a podcast on my way to work.|출근길에 팟캐스트를 들어요.|listen 뒤에는 to를 붙여 무엇을 듣는지 말해요.
 blog|She writes a blog about life in a small town.|그녀는 작은 마을에서의 생활을 블로그에 써요.|블로그에 글 한 편을 올리는 건 write a blog post라고 해요.
-blogger|A local food blogger recommended this place.|지역 음식 블로거가 이곳을 추천했어요.|blog에 -er를 붙일 때 g를 하나 더 써요.
+blogger|A local food blogger recommended this place.|현지 맛집 블로거가 이곳을 추천했어요.|blog에 -er를 붙일 때 g를 하나 더 써요.
 vlog|We made a short vlog about our first camping trip.|우리는 첫 캠핑 여행을 담은 짧은 브이로그를 만들었어요.|video와 blog가 합쳐진 말이에요.
 playlist|Can you add this song to my playlist?|이 노래를 제 재생 목록에 추가해 줄래요?|add A to B는 A를 B에 추가한다는 말이에요.
 graphics|The new game has amazing graphics.|새 게임은 그래픽이 정말 멋져요.|게임이나 화면 속 시각 효과를 말할 때 보통 복수형으로 써요.
@@ -33,4 +33,4 @@ modem|The light on the modem is blinking.|모뎀에 불이 깜박이고 있어�
 bluetooth|I connected my headphones via Bluetooth.|블루투스로 헤드폰을 연결했어요.|via 뒤에 어떤 방법으로 연결했는지 말해요.
 usb|Does this laptop have a USB port?|이 노트북에 USB 포트가 있나요?|첫 소리가 you와 같아서 앞에 a를 붙여요.
 gps|We used GPS to find the campsite.|GPS로 캠핑장을 찾았어요.|영어로도 알파벳을 하나씩 읽어요.
-sim|Can I use my old SIM card in this phone?|이 휴대폰에서 예전 유심 카드를 쓸 수 있나요?|전화 가입자 정보를 담은 카드를 영어로는 SIM card라고 많이 해요.
+sim|Can I use my old SIM card in this phone?|이 휴대폰에서 예전에 쓰던 심 카드를 쓸 수 있나요?|전화 가입자 정보를 담은 카드를 영어로는 SIM card라고 많이 해요.

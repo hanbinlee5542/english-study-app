@@ -19,10 +19,10 @@ coworker|A coworker showed me around the office.|직장 동료가 사무실을 �
 veterinarian|My sister wants to be a veterinarian.|제 여동생은 수의사가 되고 싶어 해요.|일상 대화에서는 vet이라고 줄여 부르기도 해요.
 plumber|We called a plumber to fix the sink.|싱크대를 고치려고 배관공을 불렀어요.|철자 가운데 b는 소리 내지 않아요.
 electrician|The electrician checked the wires.|전기 기사가 전선을 점검했어요.|전기 설비를 설치하고 수리하는 사람을 말해요.
-interpreter|We need an interpreter for the meeting.|회의에 통역사가 필요해요.|말로 전하는 사람은 interpreter, 글을 옮기는 사람은 translator라고 해요.
-attendant|The flight attendant helped me find my seat.|승무원이 제 자리를 찾아줬어요.|flight attendant는 비행기 안에서 승객을 돕는 승무원이에요.
+interpreter|We need an interpreter for the meeting.|회의에 통역사가 필요해요.|말이나 수어를 통역하는 사람은 interpreter, 글을 번역하는 사람은 translator라고 해요.
+attendant|The flight attendant helped me find my seat.|승무원이 제 좌석을 찾는 걸 도와줬어요.|flight attendant는 비행기 안에서 승객을 돕는 승무원이에요.
 construction|The new library is under construction.|새 도서관은 공사 중이에요.|under construction을 한 덩어리로 익혀 두세요.
-blazer turtleneck|He wore a blazer over a black turtleneck.|그는 검은 목폴라 위에 블레이저를 입었어요.|다른 옷 위에 겹쳐 입을 때 over로 두 옷을 이어요.
+blazer turtleneck|He wore a blazer over a black turtleneck.|그는 검은 목폴라 위에 블레이저를 입었어요.|옷을 겹쳐 입을 때는 over 뒤에 먼저 입은 옷을 써요.
 windbreaker|Pack a windbreaker for the boat trip.|배를 타러 갈 때 입을 바람막이를 챙겨요.|바람을 막아 주는 얇은 겉옷이에요.
 electronics|Where's the electronics department?|전자 제품 매장은 어디에 있나요?|여러 종류의 전자 기기를 통틀어 말할 때 써요.
 gift-wrap|Could you gift-wrap this for me?|이거 선물용으로 포장해 주시겠어요?|물건을 사면서 포장을 부탁할 때 써요.|Is gift wrapping free? 선물 포장은 무료인가요?

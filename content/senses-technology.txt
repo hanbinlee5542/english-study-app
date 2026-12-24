@@ -20,44 +20,44 @@ issue|3|직장/사회/기술|명사|쟁점/문제/사안|토론하거나 해결�
 issue|4|취미/사회|명사|호/발행호/발간호|정기적으로 나오는 잡지 한 권|Did you read the latest issue of the magazine?|그 잡지 최신호 읽어 봤어요?
 issue|4|여행/직장/사회|동사|발급하다/발행하다/발표하다|여행 서류를 내줄 때|Can you issue a new ticket?|표를 새로 발급해 주실 수 있나요?
 # 화면에 보이는 요소와 다른 상황에서의 쓰임
-pointer|2|기술|명사|포인터/화살표/마우스 포인터|마우스를 움직이면 따라오는 표시|Move the pointer over the icon.|아이콘 위로 마우스 포인터를 옮기세요.
+pointer|2|기술|명사|포인터/화살표/마우스 포인터/마우스 화살표/마우스 커서|마우스를 움직이면 따라오는 표시|Move the pointer over the icon.|아이콘 위로 마우스 포인터를 옮기세요.
 pointer|3|학교/직장|명사|조언/요령/도움말|발표를 잘하는 방법을 알려 줄 때|Can you give me a few pointers on public speaking?|대중 앞에서 말하는 요령을 좀 알려 주실래요?
-tab|2|기술|명사|탭|브라우저에서 새 페이지를 따로 열 때|Open this link in a new tab.|이 링크를 새 탭에서 여세요.
+tab|2|기술|명사|탭/브라우저 탭|브라우저에서 새 페이지를 따로 열 때|Open this link in a new tab.|이 링크를 새 탭에서 여세요.
 tab|3|음식/여행|명사|계산서/외상 장부/술값|식당에서 나중에 한꺼번에 낼 금액|Can you put these drinks on my tab?|이 음료도 제 계산서에 추가해 주시겠어요?
 tab|3|일상|명사|손잡이/잡아당기는 부분/당김쇠/고리|음료 캔 뚜껑을 열 때 당기는 것|Pull the tab to open the can.|고리를 잡아당겨 캔을 여세요.
-bar|2|기술/일상|명사|막대/표시줄/검색창|웹 주소를 입력하는 긴 칸|Type the address in the search bar.|검색창에 주소를 입력하세요.
-bar|2|음식/일상|명사|한 개/한 줄/한 덩이/한 장/막대 모양의 한 덩이|초콜릿이나 비누를 세는 단위|I bought a bar of dark chocolate.|다크 초콜릿을 한 개 샀어요.
+bar|2|기술/일상|명사|막대/표시줄/검색창/입력창/막대 모양의 칸/검색 표시줄|브라우저에서 검색어를 입력하는 긴 칸|Type the address in the search bar.|검색창에 주소를 입력하세요.
+bar|2|음식/일상|명사|한 개/한 줄/한 덩이/한 장/막대 모양의 한 덩이/한 덩어리/한 판|초콜릿이나 비누를 세는 단위|I bought a bar of dark chocolate.|다크 초콜릿 한 개를 샀어요.
 bar|2|여행/음식|명사|술집/바/주점|친구와 한잔하러 가는 곳|We met at a small bar near the station.|우리는 역 근처 작은 술집에서 만났어요.
 bar|3|음식/여행|명사|카운터/바 테이블|음료를 만들어 주는 긴 탁자|Two people were sitting at the bar.|두 사람이 바 카운터에 앉아 있었어요.
 bar|4|사회|동사|금지하다/막다/출입을 금하다|특정 장소에 들어가지 못하게 할 때|The new rules bar cars from the square.|새 규정에 따라 자동차는 광장에 들어갈 수 없어요.
-banner|2|기술|명사|배너/띠 광고|사이트 맨 위에 보이는 안내 이미지|Click the banner at the top of the page.|페이지 상단의 배너를 클릭하세요.
-banner|2|사회/일상|명사|현수막/깃발/플래카드|행사장에 걸어 두는 긴 천|They hung a welcome banner above the door.|그들은 문 위에 환영 현수막을 걸었어요.
-alert|2|기술/일상|명사|알림/경고/경보|휴대폰으로 날씨 소식을 받을 때|I got a weather alert on my phone.|휴대폰으로 기상 경보를 받았어요.
+banner|2|기술|명사|배너/띠 광고/배너 광고/광고 배너|사이트 맨 위에 보이는 안내 이미지|Click the banner at the top of the page.|페이지 상단의 배너를 클릭하세요.
+banner|2|사회/일상|명사|현수막/깃발/플래카드/펼침막|행사장에 걸어 두는 긴 천|They hung a welcome banner above the door.|그들은 문 위에 환영 현수막을 걸었어요.
+alert|2|기술/일상|명사|알림/경고/경보/경고 알림/알림 메시지|휴대폰으로 날씨 소식을 받을 때|I got a weather alert on my phone.|휴대폰으로 기상 경보를 받았어요.
 alert|3|일상/여행|형용사|정신을 바짝 차린/주의하는/기민한/경계하는|주변의 변화를 놓치지 않는 상태|A short walk helps me stay alert.|잠깐 걸으면 정신을 또렷이 유지하는 데 도움이 돼요.
 alert|3|일상/직장|동사|알리다/경고하다/주의를 주다|문제를 발견해 담당자에게 전할 때|Please alert the staff if you see a leak.|물이 새는 곳을 보면 직원에게 알려 주세요.
-follower|2|기술|명사|팔로워/구독자|온라인 계정의 새 소식을 받아 보는 사람|My cat has more followers than I do.|제 고양이가 저보다 팔로워가 많아요.
+follower|2|기술|명사|팔로워/구독자/팔로우하는 사람|온라인 계정의 새 소식을 받아 보는 사람|My cat has more followers than I do.|제 고양이가 저보다 팔로워가 많아요.
 follower|3|사회|명사|추종자/지지자/신봉자|한 지도자의 뜻을 따르는 사람|The leader spoke to his followers.|그 지도자는 자신의 지지자들에게 연설했어요.
-caption|2|기술/일상|명사|설명 문구/사진 설명/캡션|사진 아래에 적는 짧은 글|I wrote a funny caption for the photo.|사진에 재미있는 설명 문구를 달았어요.
-caption|2|기술/취미|명사|자막/화면 자막|영상을 볼 때 대화를 글로 읽을 수 있는 기능|Can you turn on the English captions?|영어 자막 좀 켜 줄래요?
-thumbnail|2|기술|명사|미리 보기 이미지/썸네일/섬네일|영상을 누르기 전에 보이는 작은 그림|Click the thumbnail to watch the video.|미리 보기 이미지를 누르면 동영상을 볼 수 있어요.
+caption|2|기술/일상|명사|설명 문구/사진 설명/캡션/사진 설명문/사진에 붙인 설명/설명 글|사진 아래에 적는 짧은 글|I wrote a funny caption for the photo.|사진에 재미있는 설명 문구를 달았어요.
+caption|2|기술/취미|명사|자막/화면 자막/영상 자막/동영상 자막|영상을 볼 때 대화를 글로 읽을 수 있는 기능|Can you turn on the English captions?|영어 자막 좀 켜 줄래요?
+thumbnail|2|기술|명사|미리 보기 이미지/썸네일/섬네일/미리 보기/축소 이미지|영상을 누르기 전에 보이는 작은 그림|Click the thumbnail to watch the video.|미리 보기 이미지를 누르면 동영상을 볼 수 있어요.
 thumbnail|3|건강|명사|엄지손톱|손에서 가장 굵은 손가락 끝에 난 부분|I broke my thumbnail opening a box.|상자를 열다가 엄지손톱이 부러졌어요.
-filter|2|기술/일상|명사|필터/거르개/여과기|물속의 작은 찌꺼기를 빼낼 때 쓰는 물건|It's time to change the water filter.|정수 필터를 교체할 때가 됐어요.
-filter|2|기술/취미|명사|사진 필터/사진 효과/보정 효과|촬영한 사진의 색감을 바꿀 때|I used a black-and-white filter on the photo.|사진에 흑백 필터를 적용했어요.
+filter|2|기술/일상|명사|필터/거르개/여과기/정수 필터/여과 장치|물속의 작은 찌꺼기를 빼낼 때 쓰는 물건|It's time to change the water filter.|정수 필터를 교체할 때가 됐어요.
+filter|2|기술/취미|명사|사진 필터/사진 효과/보정 효과/필터/사진 보정 필터/보정 필터|촬영한 사진의 색감을 바꿀 때|I used a black-and-white filter on the photo.|사진에 흑백 필터를 적용했어요.
 filter|3|기술/쇼핑|동사|걸러 내다/거르다/여과하다/추리다/필터링하다|원하는 조건을 기준으로 상품을 찾을 때|You can filter the results by price.|가격을 기준으로 검색 결과를 추릴 수 있어요.
-archive|2|기술/학교|명사|보관소/기록 보관 파일/자료실/기록 보관소|오래된 자료를 모아 둔 곳|I found the article in an online archive.|온라인 자료실에서 그 기사를 찾았어요.
+archive|2|기술/학교|명사|보관소/기록 보관 파일/자료실/기록 보관소/아카이브/기록 보관함/자료 보관소|오래된 자료를 모아 둔 곳|I found the article in an online archive.|온라인 자료실에서 그 기사를 찾았어요.
 archive|3|기술/직장|동사|보관하다/따로 저장하다|예전 이메일을 지우지 않고 정리할 때|You can archive these messages.|이 메시지들은 보관함으로 옮길 수 있어요.
-messenger|2|기술|명사|메신저/메신저 앱|인터넷에서 짧은 글을 주고받는 프로그램|We use a messenger app to stay in touch.|우리는 메신저 앱으로 연락을 주고받아요.
+messenger|2|기술|명사|메신저/메신저 앱/채팅 앱/메시지 앱|인터넷에서 짧은 글을 주고받는 프로그램|We use a messenger app to stay in touch.|우리는 메신저 앱으로 연락을 주고받아요.
 messenger|3|일상|명사|전달자/전령/심부름꾼|소식이나 편지를 전하러 온 사람|A messenger arrived with a letter.|전령 한 명이 편지를 들고 왔어요.
-hotspot|2|기술|명사|무선 접속 지점/핫스폿/핫스팟/와이파이 접속 지점|밖에서 노트북으로 인터넷을 쓸 때|I used my phone as a mobile hotspot.|휴대폰을 모바일 핫스폿으로 썼어요.
+hotspot|2|기술|명사|무선 접속 지점/핫스폿/핫스팟/와이파이 접속 지점/모바일 핫스팟/무선 인터넷 접속 지점|밖에서 노트북으로 인터넷을 쓸 때|I used my phone as a mobile hotspot.|휴대폰을 모바일 핫스폿으로 썼어요.
 hotspot|3|여행/취미|명사|인기 명소/인기 지역/명소/인기 장소|여행객이 많이 찾는 곳|The island is a tourist hotspot.|그 섬은 관광객에게 인기 있는 명소예요.
-pinch|2|기술|동사|두 손가락으로 오므리다/오므리다|사진을 작게 보려고 화면을 조작할 때|Pinch the screen to zoom out.|화면에서 두 손가락을 오므리면 축소돼요.
-pinch|2|일상|동사|꼬집다/집다|엄지와 다른 손가락으로 피부를 잡을 때|Please don't pinch my arm.|제 팔을 꼬집지 마세요.
-pinch|2|음식|명사|한 꼬집/소량/약간|요리에 소금을 아주 조금만 넣을 때|Add a pinch of salt.|소금을 한 꼬집 넣으세요.
-undo|2|기술|동사|실행을 취소하다/되돌리다/실행 취소하다|방금 한 편집을 원래대로 바꿀 때|How can I undo the last change?|마지막 변경을 어떻게 되돌리나요?
-undo|2|일상|동사|풀다/끄르다|매듭이나 단추를 느슨하게 할 때|Can you undo this knot?|이 매듭 좀 풀어 줄래요?
-dim|2|기술/일상|동사|어둡게 하다/흐려지다/밝기를 낮추다|화면에서 빛을 줄일 때|I dim the screen at night.|밤에는 화면 밝기를 낮춰요.
-dim|2|일상|형용사|어두운/희미한/침침한|조명이 밝지 않은 방|The light was too dim to read by.|조명이 너무 어두워서 글을 읽기 어려웠어요.
-domain|2|기술|명사|도메인/도메인 이름|웹사이트 주소에 들어갈 이름|We chose a short domain name for our website.|웹사이트에 쓸 짧은 도메인 이름을 골랐어요.
+pinch|2|기술|동사|두 손가락으로 오므리다/오므리다/손가락을 오므리다/두 손가락을 오므리다/손가락을 모으다|사진을 작게 보려고 화면을 조작할 때|Pinch the screen to zoom out.|화면에서 두 손가락을 오므리면 축소돼요.
+pinch|2|일상|동사|꼬집다/집다/살을 꼬집다/꼬집어 잡다|엄지와 다른 손가락으로 피부를 잡을 때|Please don't pinch my arm.|제 팔을 꼬집지 마세요.
+pinch|2|음식|명사|한 꼬집/소량/약간/조금/한 꼬집의 양|손가락 끝으로 소금을 집어 넣을 때|Add a pinch of salt.|소금을 한 꼬집 넣으세요.
+undo|2|기술|동사|실행을 취소하다/되돌리다/실행 취소하다/취소하다/실행 취소/원래대로 돌리다/되돌려 놓다|방금 한 편집을 원래대로 바꿀 때|How can I undo the last change?|마지막 변경을 어떻게 되돌리나요?
+undo|2|일상|동사|풀다/끄르다/매듭을 풀다/단추를 풀다|매듭이나 단추를 느슨하게 할 때|Can you undo this knot?|이 매듭 좀 풀어 줄래요?
+dim|2|기술/일상|동사|어둡게 하다/흐려지다/밝기를 낮추다/어둡게 만들다/흐리게 하다/밝기를 줄이다|화면에서 빛을 줄일 때|I dim the screen at night.|밤에는 화면 밝기를 낮춰요.
+dim|2|일상|형용사|어두운/희미한/침침한/어둑한/어둡다/흐린/희미하다|조명이 밝지 않은 방|The light was too dim to read by.|조명이 너무 어두워서 글을 읽기 어려웠어요.
+domain|2|기술|명사|도메인/도메인 이름/도메인명/인터넷 도메인|웹사이트 주소에 들어갈 이름|We chose a short domain name for our website.|웹사이트에 쓸 짧은 도메인 이름을 골랐어요.
 domain|4|직장/학교|명사|영역/분야/범위|전문적으로 다루는 지식의 범주|Design isn't my domain.|디자인은 제 전문 분야가 아니에요.
 toggle|2|기술|명사|전환 버튼/토글/토글 버튼|기능을 켜거나 끄는 화면 요소|Tap the toggle next to the bell.|종 모양 옆에 있는 전환 버튼을 누르세요.
 toggle|3|기술|동사|전환하다/번갈아 바꾸다|두 설정 중 하나를 택할 때|Use this key to toggle between the two views.|이 키로 두 화면을 전환하세요.

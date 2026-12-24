@@ -41,11 +41,11 @@ class|0|학교|명사|수업/강의|학교에서 선생님에게 배우는 시�
 class|1|학교|명사|학급/반/학급 친구들|같은 교실에서 함께 배우는 학생들|Our class took a trip together.|우리 반은 함께 여행을 갔어요.
 class|3|여행|명사|등급/좌석 등급|항공권이나 열차표의 서비스 구분|We flew in economy class.|우리는 일반석을 타고 갔어요.
 class|4|사회|명사|계층/계급|경제적·사회적 지위에 따른 구분|The book is about social class.|그 책은 사회 계층을 다뤄요.
-aquarium|2|여행/취미|명사|수족관/아쿠아리움|해양 동물을 보러 가는 관광지|We spent the afternoon at the aquarium.|수족관에서 오후를 보냈어요.
-aquarium|2|일상/취미|명사|어항/수조|집에서 물고기를 키울 때|I keep two fish in a small aquarium.|작은 어항에서 물고기 두 마리를 길러요.
+aquarium|2|여행/취미|명사|수족관/아쿠아리움/해양 수족관|해양 동물을 보러 가는 관광지|We spent the afternoon at the aquarium.|수족관에서 오후를 보냈어요.
+aquarium|2|일상/취미|명사|어항/수조/물고기 수조|집에서 물고기를 키울 때|I keep two fish in a small aquarium.|작은 어항에서 물고기 두 마리를 길러요.
 bronze|2|여행/취미|명사|청동|동상을 만들 때 쓰는 금속|The statue is made of bronze.|동상은 청동으로 만들었어요.
 bronze|3|취미|명사|동메달/동상|경기에서 3위를 했을 때 받는 상|Our team won bronze in the relay.|우리 팀은 계주에서 동메달을 땄어요.
-double|2|여행|형용사|두 사람용의/2인용의/더블의|호텔에서 침대 크기를 설명할 때|We need a room with a double bed.|더블 침대가 있는 방이 필요해요.
-double|2|음식/일상|형용사|두 배의/두 배인|평소와 비교한 양|Use double the usual amount of water.|물을 평소의 두 배로 쓰세요.
+double|2|여행|형용사|두 사람용의/2인용의/더블의/2인용/두 사람용/두 명이 쓰는|호텔에서 침대 크기를 설명할 때|We need a room with a double bed.|더블 침대가 있는 방이 필요해요.
+double|2|음식/일상|형용사|두 배의/두 배인/갑절의/배가 되는/두 배|평소와 비교한 양|Use double the usual amount of water.|물을 평소의 두 배로 쓰세요.
 double|3|일상|형용사|이중의/두 겹의|겹친 층을 설명할 때|The box has a double layer of paper.|상자에는 종이가 두 겹으로 덧대어져 있어요.
 double|3|직장/사회|동사|두 배가 되다/두 배로 늘다/두 배로 늘리다|수치가 크게 늘어난 경우|The number of orders doubled in May.|5월에는 주문량이 두 배로 늘었어요.

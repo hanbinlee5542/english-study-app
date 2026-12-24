@@ -1,0 +1,362 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@2
+base-spot|빈자리|0|10ev4gi
+base-spot|부위|0|5jqfbt
+base-slot|시간대|0|1ijtsv8
+base-waterfront|물가|0|1nvtihi
+base-pier|부두|0|114o051
+base-suite|스위트룸|0|1rfimzj
+base-footbridge|보행자용 다리|0|1i1ay01
+base-riverside|강변|0|1gmxvr7
+base-memorial|기념비|0|1jw7xwj
+base-whale-watching|고래 관찰|0|1cpj9iv
+base-nonstop|직항의|0|fjsmy7
+base-nonstop|쉬지 않고|0|y3a25i
+base-guided|안내가 있는|0|hyvsv2
+base-pet-friendly|반려동물 동반이 가능한|0|7wmqwz
+base-late-night|심야의|0|4lizml
+base-furnished|가구가 딸린|0|2khvbh
+base-safely|안전하게|0|umxuwk
+base-separately|따로|0|kk4b65
+base-thought|생각|0|1pyvobp
+base-handout|유인물|0|14bm7ng
+base-hint|힌트|0|9w0qtu
+base-passage|지문|0|hx8aop
+base-session|수업 시간|0|6io32j
+base-timeline|연표|0|bzsa1l
+base-sum|합계|0|zqonkf
+base-outline|개요|0|u2spnu
+base-elective|선택 과목|0|vfjkx9
+base-planner|일정표|0|7hnzjx
+base-stationery|문구류|0|nydtkk
+base-irregular|불규칙한|0|ln3vay
+base-incomplete|미완성의|0|9r6efs
+base-brief|짧은|0|1iuypka
+base-detailed|상세한|0|3w26zr
+base-initial|처음의|0|tc1nci
+base-initial|머리글자|0|1v7a6gx
+base-skip|건너뛰다|0|1tb6c58
+base-interrupt|방해하다|0|1izsozh
+base-quote|인용하다|0|10aropn
+base-differ|다르다|0|16u5dl1
+base-master|숙달하다|0|ddb0fc
+base-nor|~도 아니다|0|1o73sij
+base-gradually|점차|0|11twzog
+base-entirely|완전히|0|trek6m
+base-otherwise|그렇지 않으면|0|1d0tloz
+base-originally|원래|0|1fidxpr
+base-currently|현재|0|1x9e7jp
+base-seriously|진지하게|0|1p5019s
+base-unusually|평소와 달리|0|zjfygi
+base-fully|완전히|0|195bf13
+base-advance|발전|0|16vtu1w
+base-meantime|그동안|0|1i6lmli
+base-reminder|알림|0|1mzdhnk
+base-slip|쪽지|0|rmpdty
+base-slip|미끄러지다|0|cud8eg
+base-hairbrush|머리빗|0|fde6cx
+base-sandcastle|모래성|0|w1trsc
+base-noticeable|눈에 띄는|0|35wieh
+base-dusty|먼지투성이인|0|1m0th8n
+base-pdf|피디에프|0|ppmbrh
+base-qr|큐알|0|1ages0r
+base-screenshot|화면 캡처|0|csa8z8
+base-wallpaper|배경 화면|0|km7m90
+base-brightness|밝기|0|i0bk1r
+base-mode|모드|0|17bh8f4
+base-font|글꼴|0|1qemgpi
+base-layout|배치|0|1c3uwti
+base-clipboard|클립보드|0|acjggx
+base-router|공유기|0|11m6wa
+base-projector|프로젝터|0|1oykitk
+base-spreadsheet|스프레드시트|0|r14nss
+base-binder|바인더|0|v5gzt9
+base-kit|도구 세트|0|1hc86ak
+base-registration|등록|0|4v8wf3
+base-shipment|발송|0|kzoabi
+base-kickoff|시작|0|1svk2xf
+base-follow-up|후속 조치|0|1rqpfme
+base-coworker|직장 동료|0|1tzbudz
+base-claim|주장|0|ei2hyw
+base-figure|수치|0|h05l3r
+base-veterinarian|수의사|0|fcseiz
+base-plumber|배관공|0|3o23zq
+base-electrician|전기 기사|0|1ee4dll
+base-interpreter|통역사|0|10kivzu
+base-attendant|안내원|0|15wialu
+base-construction|건설|0|nm4001
+base-blazer|블레이저|0|raijdx
+base-turtleneck|목폴라|0|jmmxp2
+base-windbreaker|바람막이|0|dzwd0h
+base-electronics|전자 제품|0|7on47b
+base-gift-wrap|선물용으로 포장하다|0|1se7y3o
+base-sporting|스포츠용의|0|10teg5v
+base-pickleball|피클볼|0|1ot00a2
+base-squash|스쿼시|0|1anj2kq
+base-pottery|도자기|0|1fqj16a
+base-kayaking|카약 타기|0|ooh52d
+base-canoeing|카누 타기|0|uts2ma
+base-horseback|말 등|0|oomdnf
+base-watercolor|수채화|0|13ma5hy
+base-origami|종이접기|0|rtauwe
+base-pilates|필라테스|0|1062uw3
+base-jewelry|보석류|0|1g466ow
+base-push-up|팔굽혀펴기|0|9jsqxg
+base-squat|스쿼트|0|7ierez
+base-darts|다트 놀이|0|10f5yed
+base-birdwatching|조류 관찰|0|1hjurbs
+base-stargazing|별 관찰|0|1tsswhb
+base-riddle|수수께끼|0|nxwmih
+base-trivia|잡학|0|1n383tb
+base-rink|스케이트장|0|15qmjcp
+base-alley|골목|0|1nxce7b
+base-arena|경기장|0|13sr6ko
+base-aquarium|수족관|0|i53v5d
+base-aquarium|어항|0|ztlu48
+base-planetarium|천체 투영관|0|1uxg0w2
+base-lighthouse|등대|0|nr4g03
+base-bronze|청동|0|ng4i9o
+base-royal|왕실의|0|1auwqeo
+base-folk|민속의|0|1277y0u
+base-italian|이탈리아의|0|1lxsfat
+base-double|두 사람용의|0|1d3znx0
+base-double|두 배의|0|ybz0ug
+base-uneasy|불안한|0|sh4xm3
+base-helpless|무력한|0|1x7kgow
+base-apologetic|미안해하는|0|1qj5516
+base-mild|온화한|0|1cd1hul
+base-mild|순한|0|8u7a4x
+base-breezy|산들바람이 부는|0|coqml6
+base-frosty|서리가 내린|0|1rb8uv3
+base-overcast|흐린|0|1l8a6i3
+base-workout|운동|0|13losp2
+base-jaw|턱|0|1kvq6n1
+base-cramp|경련|0|8re9b4
+base-heartburn|속쓰림|0|tkdg9e
+base-dizziness|어지러움|0|14j1i01
+base-blister|물집|0|juoj3v
+base-blade|날|0|byhrs9
+base-cage|우리|0|y42bv8
+base-slight|약간의|0|1twkzg2
+base-hoarse|목이 쉰|0|1l5d6su
+base-stuffy|코가 막힌|0|1mb1zn7
+base-runny|콧물이 나는|0|2yu3xn
+base-protection|보호|0|1b2b1yp
+base-youth|청소년|0|32ixam
+base-column|칼럼|0|f6ftrt
+base-panel|토론자단|0|49wzel
+base-regional|지역의|0|1789qa1
+base-after-school|방과 후의|0|yqwvph
+base-neutral|중립적인|0|10ar5dc
+base-long-term|장기적인|0|16dvmo6
+base-checkout|퇴실|0|ci6mdt
+base-storekeeper|가게 주인|0|2wykq8
+base-discounter|할인점|0|djjrnm
+base-showroom|전시장|0|1hq7k2y
+base-stall|노점|0|e0nf5c
+base-kiosk|매점|0|qef58r
+base-kiosk|무인 단말기|0|12f41i1
+base-mannequin|마네킹|0|1ucolsq
+base-fitting|가봉|0|12jsm48
+base-catalog|카탈로그|0|1o3hda7
+base-brochure|안내 책자|0|6yhrzl
+base-flyer|전단지|0|uq8epy
+base-leaflet|전단|0|jfzaga
+base-circular|광고 전단|0|hhzt2w
+base-billboard|광고판|0|lr6nsb
+base-signage|안내 표지|0|1ced2im
+base-freebie|무료 증정품|0|2bnqlm
+base-giveaway|경품|0|1xl5wti
+base-bundle|묶음 상품|0|1s8390p
+base-rebate|환급금|0|mjwn8f
+base-subtotal|소계|0|1ruxfzy
+base-banknote|지폐|0|i8mouo
+base-cardholder|카드 소지자|0|1iytqbc
+base-reward|보상|0|9nypin
+base-expiry|만료|0|dx6lcy
+base-expiration|만료|0|q9m1ml
+base-rack|진열대|0|a0u568
+base-stockroom|재고 보관실|0|f1tmar
+base-carton|종이 상자|0|h5yoaa
+base-carton|팩|0|cw7for
+base-crate|운반용 상자|0|1u3jztq
+base-wrapper|포장지|0|xcbnka
+base-wrapping|포장|0|qgiy3
+base-tube|튜브형 용기|0|b7r3we
+base-pouch|작은 주머니|0|1b9mn16
+base-replacement|교체품|0|r20io6
+base-dent|움푹 들어간 곳|0|pzzh6p
+base-stain|얼룩|0|1hw9ii5
+base-crack|금|0|lpq538
+base-substitute|교체 선수|0|9rg6kb
+base-penalty|벌칙|0|a8ls30
+base-overhead|머리 위의|0|1mhpta9
+base-vend|판매하다|0|12uc14q
+base-restock|재고를 다시 채우다|0|2u2ti5
+base-swipe|카드를 긁다|0|1lf67ev
+base-swipe|화면을 넘기다|0|4aipiu
+base-insert|삽입하다|0|1n8l9p8
+base-unwrap|포장을 뜯다|0|1ni8h59
+base-fasten|채우다|0|1vmsm7d
+base-unfasten|풀다|0|eo3669
+base-buckle|버클을 채우다|0|18wqtx8
+base-zip|지퍼를 잠그다|0|1i5jiij
+base-unzip|지퍼를 열다|0|1gw8ak
+base-collar|목걸이|0|y86pdr
+base-sleeve|소매|0|13awt0j
+base-cuff|소맷부리|0|1ix1c15
+base-seam|솔기|0|1nq2rg3
+base-hem|옷단|0|1qsinfr
+base-waistband|허리 밴드|0|1ps8jk4
+base-lining|안감|0|8ifxu5
+base-lace|레이스|0|12z6nbj
+base-lace|신발 끈|0|x9zp62
+base-ribbon|리본|0|12fz4cl
+base-handkerchief|손수건|0|tu25q3
+base-cape|망토|0|rmccjw
+base-tuxedo|턱시도|0|eur9by
+base-gown|긴 드레스|0|y10bs3
+base-gown|가운|0|p86pst
+base-robe|가운|0|1wdytiz
+base-cloak|망토|0|14999ch
+base-overalls|멜빵바지|0|yumeiw
+base-leggings|레깅스|0|oyeona
+base-tights|타이츠|0|1wk6ica
+base-stocking|스타킹|0|1qoszzh
+base-mitten|벙어리장갑|0|1r6o33n
+base-poncho|판초|0|1blrtlf
+base-clutch|클러치 백|0|1ugs794
+base-sole|신발 밑창|0|v3wtb0
+base-high-tops|발목을 덮는 운동화|0|1u04iup
+base-loafer|로퍼|0|t9cnlm
+base-pendant|펜던트|0|tsrfft
+base-gem|보석|0|dbzzf0
+base-crystal|수정|0|1yxhhp9
+base-pearl|진주|0|nsga9d
+base-emerald|에메랄드|0|1e9inym
+base-ruby|루비|0|apfmm
+base-platinum|백금|0|ieg6cb
+base-trendy|유행하는|0|16b7ho9
+base-casual|편안한|0|kdd7f4
+base-fancy|화려한|0|1t4mbts
+base-worn|닳은|0|1saqtf5
+base-torn|찢어진|0|t785dh
+base-wrinkled|구겨진|0|56fyky
+base-oversized|크게 나온|0|gv52di
+base-baggy|헐렁한|0|1t1r7l9
+base-sleeveless|민소매의|0|vrwc05
+base-waterproof|방수의|0|det4o4
+base-washable|세탁할 수 있는|0|1rv4u7i
+base-disposable|일회용의|0|16ifl81
+base-reusable|재사용할 수 있는|0|zjlvt9
+base-refillable|다시 채울 수 있는|0|10l4hn
+base-adjustable|조절 가능한|0|qly02w
+base-compact|소형의|0|2aau70
+base-bulky|부피가 큰|0|ge1x2
+base-worthless|가치 없는|0|1pvhn3p
+base-luxurious|호화로운|0|1syzlw2
+base-secondhand|중고의|0|p2axtc
+base-handmade|손으로 만든|0|1e0m7o6
+base-brand-new|완전히 새것인|0|nfjpee
+base-desktop|바탕 화면|0|gc0trx
+base-touchscreen|터치스크린|0|evt7mw
+base-stylus|터치펜|0|1tebhoo
+base-keypad|키패드|0|1fqvxxc
+base-cursor|커서|0|1bnt91p
+base-pointer|포인터|0|skhk5u
+base-toolbar|도구 모음|0|15frytf
+base-homepage|홈페이지|0|13x5tnw
+base-webpage|웹페이지|0|1smkwlj
+base-tab|탭|0|saa9x7
+base-bar|막대|0|r0im25
+base-bar|한 개|0|1dqtz0s
+base-bar|술집|0|op8lgd
+base-sidebar|사이드바|0|176keai
+base-banner|배너|0|ehftae
+base-banner|현수막|0|41hvo9
+base-avatar|아바타|0|1pvtdf9
+base-username|사용자 이름|0|gr7tac
+base-nickname|별명|0|171389b
+base-passcode|비밀번호|0|ru5mwv
+base-fingerprint|지문|0|d36qgr
+base-login|로그인|0|wmtgju
+base-logout|로그아웃|0|1x3nma1
+base-sign-up|가입|0|am3lk9
+base-subscriber|구독자|0|w9v8ol
+base-alert|알림|0|rba1bw
+base-follower|팔로워|0|txp8qo
+base-hashtag|해시태그|0|tfzr3q
+base-caption|설명 문구|0|1acf8xn
+base-caption|자막|0|tf7o35
+base-thumbnail|미리 보기 이미지|0|89tfbg
+base-livestream|생방송|0|19wot12
+base-podcast|팟캐스트|0|5muzek
+base-blog|블로그|0|1yl0yn0
+base-blogger|블로거|0|1czrr6d
+base-vlog|영상 일기|0|n8n6dg
+base-playlist|재생 목록|0|14lv73d
+base-graphics|그래픽|0|pqbw3v
+base-filter|필터|0|3j6oh5
+base-filter|사진 필터|0|1kmc0hz
+base-clip|짧은 영상|0|1c14syr
+base-clip|클립|0|jk9s2o
+base-archive|보관소|0|16lbrdo
+base-junk|쓸모없는 것|0|fryftp
+base-spam|스팸|0|18earoy
+base-typo|오타|0|1xx2t6z
+base-outbox|보낼 편지함|0|1kukflq
+base-forum|게시판|0|1thflvb
+base-chatroom|채팅방|0|11yefck
+base-messenger|메신저|0|1cu3r3k
+base-hotspot|무선 접속 지점|0|ffs3q6
+base-modem|모뎀|0|12bnltc
+base-bluetooth|블루투스|0|tndymj
+base-usb|유에스비|0|1vit5b7
+base-gps|위성 위치 확인 시스템|0|1tcet71
+base-sim|가입자 식별 모듈|0|192ysmb
+base-recharge|다시 충전하다|0|1fbuifk
+base-unplug|플러그를 뽑다|0|wyyke9
+base-reboot|재부팅하다|0|19ao4cx
+base-uninstall|설치를 제거하다|0|1ynwwow
+base-reconnect|다시 연결하다|0|j8kcwm
+base-zoom|확대하거나 축소하다|0|18gsfr
+base-pinch|두 손가락으로 오므리다|0|z6qqgm
+base-pinch|꼬집다|0|2zb08t
+base-pinch|한 꼬집|0|nwpj6j
+base-rotate|회전시키다|0|6vovby
+base-resize|크기를 조절하다|0|rzpspu
+base-undo|실행을 취소하다|0|1hrgxhb
+base-undo|풀다|0|zj8hcg
+base-redo|다시 하다|0|1enltjw
+base-erase|지우다|0|xuwb6i
+base-reload|다시 불러오다|0|1nv9swy
+base-unmute|음소거를 해제하다|0|imyt5i
+base-rewind|되감다|0|lm2bkj
+base-fast-forward|빨리 감다|0|18dzdkq
+base-unsubscribe|구독을 해지하다|0|1jhakra
+base-unfollow|팔로우를 취소하다|0|qokryn
+base-unblock|차단을 해제하다|0|pstgjy
+base-deactivate|비활성화하다|0|7b36be
+base-vibrate|진동하다|0|4efcy1
+base-dim|어둡게 하다|0|1n4m47w
+base-dim|어두운|0|1uh83g7
+base-offline|오프라인의|0|gckc3w
+base-wired|유선의|0|2sequs
+base-analog|아날로그의|0|rqvlz1
+base-rechargeable|충전식의|0|iapf2g
+base-wearable|착용할 수 있는|0|1s9lawf
+base-hands-free|손을 쓰지 않고 사용할 수 있는|0|5smd57
+base-cordless|전선이 없는|0|1nb6u2d
+base-water-resistant|생활 방수가 되는|0|1gehscd
+base-blurry|흐릿한|0|m6kejk
+base-pixelated|화소가 깨져 보이는|0|1shcyp4
+base-visible|보이는|0|acevka
+base-invisible|보이지 않는|0|71i0uq
+base-outdated|구식의|0|i2swl4
+base-user-friendly|사용하기 쉬운|0|mgswwk
+base-responsive|반응이 빠른|0|w8pwec
+base-readable|읽기 쉬운|0|lnpq50
+base-clickable|클릭할 수 있는|0|1kyxg7g
+base-domain|도메인|0|rmq71y
+base-keyword|검색어|0|1a8f7i2
+base-pop-up|팝업 창|0|1r9bmo8

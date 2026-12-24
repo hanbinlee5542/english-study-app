@@ -26,6 +26,11 @@ export function expressionAt(words:string[],index:number):Match|undefined{
  const adjacent=adjacentExpression(words,index)
  // In "look up at the stars", up indicates the direction of the gaze.
  if(adjacent?.entry.en==='look up'&&words[index+adjacent.parts.length]==='at')return
+ // “Deactivate my account for a month” has a noun and a duration.
+ // “These fees account for a third of the bill” has a verb.
+ if(adjacent?.entry.en==='account for'&&['my','your','his','her','our','their','an','the','this'].includes(words[index-1]))return
+ // “Went straight to the spam folder” describes routing, not walking.
+ if(adjacent?.entry.en==='go straight'&&words[index-1]==='email'&&words[index+2]==='to')return
  if(adjacent)return adjacent
  for(const {entry,parts} of rules){
   const found=separable.find(entry.en,parts,words,index)

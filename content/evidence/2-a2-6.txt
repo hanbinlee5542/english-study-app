@@ -1,0 +1,360 @@
+base-spot|빈자리|C3x2WL55g-8G3AQb
+base-spot|부위|6u0lPK0hItX8BmHy
+base-slot|시간대|D7Gfag0xeq_NoUoF
+base-waterfront|물가|uK39cAn8xUHpizOK
+base-pier|부두|L-ONsJW4asLpO_mW
+base-suite|스위트룸|spIx_7dhOWHy0vZd
+base-footbridge|보행자용 다리|XPc599J37-lxChAK
+base-riverside|강변|0x6qyXPuamZR66VG
+base-memorial|기념비|ydnfiFkP8E1HmWlx
+base-whale-watching|고래 관찰|7_B2Q0xU3CaazxDW
+base-nonstop|직항의|4R4ODITxJgSA-fQS
+base-nonstop|쉬지 않고|dw6j8ld5WT7P6Daw
+base-guided|안내가 있는|FyOXxUYvU4sogDvn
+base-pet-friendly|반려동물 동반이 가능한|gp9aYGKFr4FqoZUX
+base-late-night|심야의|BfuLwRiiLwt3cBfK
+base-furnished|가구가 딸린|-FoRD3F7OvVvDW5R
+base-safely|안전하게|g5U9E0A0-Zk53ntA
+base-separately|따로|25KOZ_puBBrQX9Fk
+base-thought|생각|4qiHIXEQVRk4HjSo
+base-handout|유인물|X0sHZec9uwNFk98Y
+base-hint|힌트|QIZoVMNhWkGPIZwO
+base-passage|지문|-BIyopoMWO7RHsmx
+base-session|수업 시간|CV2Tqt6m50FlkROo
+base-timeline|연표|q-nEaJQ4WmRDoCyM
+base-sum|합계|tbQIHFg2zOUX0FnR
+base-outline|개요|KCE7C_wb5frC4y89
+base-elective|선택 과목|F_0KXO0CNfilh-Xf
+base-planner|일정표|lIapiFQNef8FrXyn
+base-stationery|문구류|B0mOEmTgdsY9s47a
+base-irregular|불규칙한|426b1jcfOqwyxNAk
+base-incomplete|미완성의|wrSHKm0gX7XovPJq
+base-brief|짧은|RB0o44Ys1u3KIkE6
+base-detailed|상세한|ajw011YdF99XAxJ5
+base-initial|처음의|RXNfTfdAsk_eyaNL
+base-initial|머리글자|B3WGrQk-IQ5rwasD
+base-skip|건너뛰다|LZ2Mi2nmkFYoRUDn
+base-interrupt|방해하다|6JJLZ7nOzLNom3yp
+base-quote|인용하다|kyE8XBYqq9bVVPuR
+base-differ|다르다|KDRWtx68t3TvLLDp
+base-master|숙달하다|i424DX1p-v9-STqN
+base-nor|~도 아니다|VwxgnZF4MGr4rL88
+base-gradually|점차|-igPjBQFI5jQndcV
+base-entirely|완전히|f90lKzrGkPFrVOaS
+base-otherwise|그렇지 않으면|QrYZ40EaUedt8CT2
+base-originally|원래|1RUFY6QB98QZjEwi
+base-currently|현재|8SWOWF-2aOMxyw2L
+base-seriously|진지하게|DjhhErBiYT8IGm85
+base-unusually|평소와 달리|Aj3En244-GuTFxG-
+base-fully|완전히|gvRD2hIpEts_qEYZ
+base-advance|발전|kqsL_JRe3W-RkTSx
+base-meantime|그동안|9mLwxmwxbnfbx71H
+base-reminder|알림|Ttfngh45qEfSACUA
+base-slip|쪽지|M_wepj24Gbex-g3h
+base-slip|미끄러지다|v9hKwErI4EBzDrJg
+base-hairbrush|머리빗|2rlXBnlasDjL05Bm
+base-sandcastle|모래성|OHJS7vVej8NKsIgz
+base-noticeable|눈에 띄는|UbT0W6Zg4g78iuY9
+base-dusty|먼지투성이인|_gQyYNsVe7QVojOa
+base-pdf|피디에프|AyeJ5iwm5KYgFk1v
+base-qr|큐알|QWX16aH3doa2T2NJ
+base-screenshot|화면 캡처|VZJMkO-g1BnSUQMv
+base-wallpaper|배경 화면|03Rfk1FQdF0TBftB
+base-brightness|밝기|79ppAgYgNzklh8K6
+base-mode|모드|RAGsI3NW9LnAE8Is
+base-font|글꼴|xoWx7SLLJMls6F7J
+base-layout|배치|pkneb-GdAEO0_rCT
+base-clipboard|클립보드|krucv9EB_Zk_t-LB
+base-router|공유기|COMZiNVL8b5l1yGA
+base-projector|프로젝터|cS-pI7v9jfD0SmCE
+base-spreadsheet|스프레드시트|m9Uz3TldsumGKDh2
+base-binder|바인더|hFSnChoQCh1U5r8v
+base-kit|도구 세트|Bmp0QQBmaBdhQ8-N
+base-registration|등록|4eDxPj7H5m5vd586
+base-shipment|발송|zQkfWVUjrHR1r9mh
+base-kickoff|시작|LhnVJ4_Hb_EDZ8F2
+base-follow-up|후속 조치|wLzWv1bhw-yqcyeI
+base-coworker|직장 동료|l_7Vg1KgliV4Lykl
+base-claim|주장|LI85uieePX3Bw5Z7
+base-figure|수치|bDmTUDRaVroSb8eP
+base-veterinarian|수의사|Kej5O2Dqxc_b_SyX
+base-plumber|배관공|-GvMAKwNk1wACnl5
+base-electrician|전기 기사|2B-orMvtbTZ_Az-P
+base-interpreter|통역사|PqqhuOOCK_8W1CVL
+base-attendant|안내원|u0rlUjdxviZAKOYD
+base-construction|건설|FmtlOXo3_9m-rEFo
+base-blazer|블레이저|f6MaTNu7JwAwJtun
+base-turtleneck|목폴라|CuPvLgb0tqdSdOd5
+base-windbreaker|바람막이|z9ueZ7RVzbDo1fha
+base-electronics|전자 제품|HxF9nJnoyVEMph_l
+base-gift-wrap|선물용으로 포장하다|ll85rwq3LfZUenSX
+base-sporting|스포츠용의|M1Gijch34VL7XNIg
+base-pickleball|피클볼|59lP9ejU1DskrKe3
+base-squash|스쿼시|5XZMfJBmOZspEpm3
+base-pottery|도자기|7SQq3zQ3fCM-sP0r
+base-kayaking|카약 타기|toYTZt_ig_F9Tzra
+base-canoeing|카누 타기|Ab8wG0oWra6vlP_w
+base-horseback|말 등|VSL_FKXmajZRRUmU
+base-watercolor|수채화|nQV82nlDDEEmN9iZ
+base-origami|종이접기|uVcRoiP69MiI0tfh
+base-pilates|필라테스|g8GnmwTagQHcGRtD
+base-jewelry|보석류|LfmZB6QJj9-ZPyAj
+base-push-up|팔굽혀펴기|dHnWOZLxrsoCBI8s
+base-squat|스쿼트|oV32edPgAG88yYQU
+base-darts|다트 놀이|iJbYR9yHUmTpRCb6
+base-birdwatching|조류 관찰|MP_HrQcdz3bULuLu
+base-stargazing|별 관찰|yw2tG-SwlGLQetip
+base-riddle|수수께끼|Sws7lJgzni68j3fl
+base-trivia|잡학|Fm-HJlQMXJHJCQt6
+base-rink|스케이트장|CNQ68-GgZIAFuyl-
+base-alley|골목|_hLIj6Dvx7NLWoEB
+base-arena|경기장|anDgvsKbl2fuCJtB
+base-aquarium|수족관|MRyALRZs5HalnMp7
+base-aquarium|어항|xL5lIm9e0Xc1Q2pb
+base-planetarium|천체 투영관|QDsIksxUq5CVgJgt
+base-lighthouse|등대|iengn71WbsFqsSTR
+base-bronze|청동|uHhgBsqtGalwQ0VU
+base-royal|왕실의|zcM_cj4OqEzz2tKU
+base-folk|민속의|vTd3mSXIEDDFfUeQ
+base-italian|이탈리아의|JIi0ioNagSoqSFML
+base-double|두 사람용의|eUV4fzeTaez40aVa
+base-double|두 배의|G9CxIl8hcfp1JVlV
+base-uneasy|불안한|1NELiDwvreexzo2l
+base-helpless|무력한|vSIgpkt0CVvh8be3
+base-apologetic|미안해하는|2E-pbpHMojOiGFVp
+base-mild|온화한|Jjj7-pMIMel7N1MV
+base-mild|순한|WL8zNyuf_zyrmXJY
+base-breezy|산들바람이 부는|Q95D9Q6_Urq3OSGr
+base-frosty|서리가 내린|A3L0A5JpVdzEfmLs
+base-overcast|흐린|8Svq0b8V0MQNQKpV
+base-workout|운동|RdIcXqnxufypgqCx
+base-jaw|턱|iLgPmOU7nVofkQ_W
+base-cramp|경련|oeM93qFpnFQlcM22
+base-heartburn|속쓰림|nEUU8yZbTXwHjDbG
+base-dizziness|어지러움|z2mjmgg0x7hxl1iU
+base-blister|물집|F527TbPacbkvepFh
+base-blade|날|BKomfT4lYljlujUo
+base-cage|우리|lr4kT5QxEOVw_YRD
+base-slight|약간의|-Bn6wxEiTjdsSidz
+base-hoarse|목이 쉰|fJyv5V_1VNhVAX3G
+base-stuffy|코가 막힌|wnNHrHrhslC6BwWs
+base-runny|콧물이 나는|gGpXraLBhmGU9gYn
+base-protection|보호|1ltu2e4qTZVO_FCu
+base-youth|청소년|WAA1S-7bCatAGkM1
+base-column|칼럼|gVmS6P0lIl9Gcb6j
+base-panel|토론자단|EODt1tVajdJ0acMM
+base-regional|지역의|oAR9fs70kEh3qNls
+base-after-school|방과 후의|ljP-VwxZ4uNFYzrK
+base-neutral|중립적인|F6qA44ywFzkYh0i7
+base-long-term|장기적인|flJJoGowokIPPRy2
+base-checkout|퇴실|g0SIbCFFiC2fxYUq
+base-storekeeper|가게 주인|SfYF7_8Ri9-x1K0Y
+base-discounter|할인점|gk8HqRBDxgCVnhxQ
+base-showroom|전시장|dqZxiALSCAnSW87Z
+base-stall|노점|xTI4MWMWkXY8uKsq
+base-kiosk|매점|DS5baurrGuX-fL3w
+base-kiosk|무인 단말기|y4Yn2Nz_WE5G_hid
+base-mannequin|마네킹|G8cI1azZ5WDbqGFN
+base-fitting|가봉|zQ5uSCKsJG7hdp2a
+base-catalog|카탈로그|VOrHB7LeiJ5qb_yj
+base-brochure|안내 책자|wAWuTfH1qcPfkQ2F
+base-flyer|전단지|OCGcRLumImf2z4Bc
+base-leaflet|전단|p0fQtDXtusyuKa4h
+base-circular|광고 전단|Mpgi1tS-jxEXLKDT
+base-billboard|광고판|j5QspPK03aUSgnIH
+base-signage|안내 표지|jiYGm6opeMz1Ebgh
+base-freebie|무료 증정품|SPMDyrViOG3FkjD2
+base-giveaway|경품|pQ4AgKiSYc5nQBTQ
+base-bundle|묶음 상품|X_xg49Iiq4r7FMry
+base-rebate|환급금|VC3bpYJKmIZowhA7
+base-subtotal|소계|w2pF8bCIeedS5Aai
+base-banknote|지폐|vXGiLfZKfvQea0sF
+base-cardholder|카드 소지자|hnQjbSzM-C1a7UPI
+base-reward|보상|BZNEC-SMwSHHnjgN
+base-expiry|만료|t-N9PFAKif7KGUch
+base-expiration|만료|SYIyFGT2AZLC0zUQ
+base-rack|진열대|WjNJjXVGhwvgUVeH
+base-stockroom|재고 보관실|ljzoZKPkoB2jQv3T
+base-carton|종이 상자|Wlwk-9R5oCprAmaz
+base-carton|팩|klhT_Gu4Dx8WPajv
+base-crate|운반용 상자|eWxyx2UKHc-qS1LO
+base-wrapper|포장지|DcJrxgtLS7GV-ku3
+base-wrapping|포장|ym1uGgnaymXKSEh3
+base-tube|튜브형 용기|5rQOSNk7VkcW4oOl
+base-pouch|작은 주머니|IoWBWL7RV5_YNea3
+base-replacement|교체품|GB3B5A7ze8N7PRPR
+base-dent|움푹 들어간 곳|i1nyMOPEHFEw02Mi
+base-stain|얼룩|JZZj3QB9jNyHMasH
+base-crack|금|kyLCmuvBxM8_WvZ3
+base-substitute|교체 선수|UtTt0ABqNQEPIDzH
+base-penalty|벌칙|xejZMGDWhyfrK9qh
+base-overhead|머리 위의|oNGdPziFkmP9u2vw
+base-vend|판매하다|KPqNRMnnoDFKXjay
+base-restock|재고를 다시 채우다|OvfczGUGfv5LtbSE
+base-swipe|카드를 긁다|kWrTvnOtPmSDVeJo
+base-swipe|화면을 넘기다|lMWcI4_xaTw59cij
+base-insert|삽입하다|iwVsAIyoksX8HVZ1
+base-unwrap|포장을 뜯다|RNTG4n07l2eMYLhD
+base-fasten|채우다|S1p_tmFTfRMqq4Xu
+base-unfasten|풀다|sZCbdd3dA0dkSCpu
+base-buckle|버클을 채우다|cGLhF9TEr16Qrf3m
+base-zip|지퍼를 잠그다|OAWSW7PJpw2DIw3z
+base-unzip|지퍼를 열다|7Vk_m6Oj1HQQN8jt
+base-collar|목걸이|6OF0rn1p7d5NTRw7
+base-sleeve|소매|xShQiN1dgED7rntn
+base-cuff|소맷부리|AukzrPbFTsvECesw
+base-seam|솔기|mKkRnZKhHxTO_h_n
+base-hem|옷단|_ahZDMRckogF3e13
+base-waistband|허리 밴드|Ron-nvib6GsoE4l9
+base-lining|안감|onCPHi-LpvkOAQgN
+base-lace|레이스|zewz0S8wR0LXRjwP
+base-lace|신발 끈|Vy1G7gGahf8l-x3m
+base-ribbon|리본|mM4LQmPif7qERxgh
+base-handkerchief|손수건|Yaq8bAFqe8oio51D
+base-cape|망토|_q6J2Wa3eLjc-7tm
+base-tuxedo|턱시도|QbEBU4Y170bsc3oE
+base-gown|긴 드레스|ausjtWLfvQfMPxfP
+base-gown|가운|ODI0gmXLHeZXKKaa
+base-robe|가운|X8iItHvjns75c9ua
+base-cloak|망토|DCVbU6tt920ib6bp
+base-overalls|멜빵바지|59mlLGocGpdD-S88
+base-leggings|레깅스|AjpW2CX0I9COMFSf
+base-tights|타이츠|S88qkokw5zFZlVYt
+base-stocking|스타킹|SyDJWmttY9v7cjQM
+base-mitten|벙어리장갑|imDgHdamKmKNQy5l
+base-poncho|판초|Rx-dQoK8P41zL085
+base-clutch|클러치 백|TLLjXM74KP_BtgHJ
+base-sole|신발 밑창|F6-Yq9sr5-S_BA2o
+base-high-tops|발목을 덮는 운동화|oDlMJyO2PBxymZzd
+base-loafer|로퍼|bcUZMna-Xr7_Tyze
+base-pendant|펜던트|-6c63VY2nxZZy5QN
+base-gem|보석|Ie3kCLQT6ZBl9eZE
+base-crystal|수정|DBIUI-GZWajOvhdd
+base-pearl|진주|Wh2Abf68iXMVwNfM
+base-emerald|에메랄드|GrTCqNMITVp0wyMr
+base-ruby|루비|TXIrzVCkafLKwcKV
+base-platinum|백금|ZnJrbhD0AWn8BhPn
+base-trendy|유행하는|fIXDL87hWMt3rcNK
+base-casual|편안한|BswySSlcOdLKZRrH
+base-fancy|화려한|gCpqhex1sig4iQz6
+base-worn|닳은|utgHhds7DpCB1CFC
+base-torn|찢어진|EY1w__J4gXu5xk9Q
+base-wrinkled|구겨진|Ej3ivHYdQy0kyvJt
+base-oversized|크게 나온|uHDkpnRS8IgLXCeC
+base-baggy|헐렁한|c5B7eNMdIno-ohpr
+base-sleeveless|민소매의|KhEyokOPruNqPdzp
+base-waterproof|방수의|rXmEdg0js6WTEj2h
+base-washable|세탁할 수 있는|YycqrMYxRWyGqyHU
+base-disposable|일회용의|jhtbaYAkk7nXUR6n
+base-reusable|재사용할 수 있는|YatZNvqqVnv20Swo
+base-refillable|다시 채울 수 있는|ZNOaM_cRQEoyVamu
+base-adjustable|조절 가능한|lZZfWlOOC4bjP8pi
+base-compact|소형의|VZ09jQ_YnmA7Rx1J
+base-bulky|부피가 큰|49_lqtYRQmcMypue
+base-worthless|가치 없는|sY-QiDsZY3ldnc7F
+base-luxurious|호화로운|AvOMQQLC7m6Tl1pY
+base-secondhand|중고의|mcBAqevysoPQD77h
+base-handmade|손으로 만든|lWqgwpjdKsTcGyBb
+base-brand-new|완전히 새것인|4ApfQNEre-pVr9OV
+base-desktop|바탕 화면|gt14vI20B8sReg7C
+base-touchscreen|터치스크린|ESs7pc9faDJ2gwEN
+base-stylus|터치펜|wXQCB0fGqV3L_S23
+base-keypad|키패드|6JcpiZWEWOwyMHIg
+base-cursor|커서|eI743KDPf2CoXrCJ
+base-pointer|포인터|BxZU8XUlDQNUBQqD
+base-toolbar|도구 모음|Nk5SCEVD07Zny6vP
+base-homepage|홈페이지|w5ppP1CbA03eUg9p
+base-webpage|웹페이지|X2C3KpGNPcM5wBC6
+base-tab|탭|lHnbeEPD33F9Fdim
+base-bar|막대|BTGB0eT87MjZIIsY
+base-bar|한 개|LLo9u3Xx062TyuXw
+base-bar|술집|as_urUXrUavnmYRH
+base-sidebar|사이드바|fmJ9SbV-GtZxOXuA
+base-banner|배너|l8YMNkH6knLREC0C
+base-banner|현수막|s0-pZItdV6IxPUHg
+base-avatar|아바타|EX_Jl1sSeKvkGnPz
+base-username|사용자 이름|Wlx0NGjuV4Q3q7Ei
+base-nickname|별명|027JM7JdK2b0Cifo
+base-passcode|비밀번호|KfXyNQ_wsIdpb_la
+base-fingerprint|지문|zhtYlroj27rncFYt
+base-login|로그인|bUbsCc-J5c9ognaN
+base-logout|로그아웃|yIjasO78rbTrcI4e
+base-sign-up|가입|mqBF2Jbx4_j0TmE-
+base-subscriber|구독자|64jEEK3CgGGjU_mw
+base-alert|알림|hBZm0LKcNASJWgb8
+base-follower|팔로워|2uDkDKNKJnGgHWGa
+base-hashtag|해시태그|PN2demYhXM9q6W16
+base-caption|설명 문구|jS-PcjSzkz_R1skx
+base-caption|자막|khO7iY1jBBJuWdma
+base-thumbnail|미리 보기 이미지|OR8nRTwxF6MhnGn0
+base-livestream|생방송|G1H_ZQE2KJKCJ1rP
+base-podcast|팟캐스트|YddmjFQ5gugR3nRL
+base-blog|블로그|dFiULHl1wuE3-XV9
+base-blogger|블로거|CdCyYXGI9JfuMIOX
+base-vlog|영상 일기|wNSMZAV1flAexGIO
+base-playlist|재생 목록|NyMA_VZhpjAavsh3
+base-graphics|그래픽|n0TjuiAycXmaaFxT
+base-filter|필터|wQ1KnU4Q62VWVLJG
+base-filter|사진 필터|sRJBOgnfEJuzD8qY
+base-clip|짧은 영상|BHd0ZoWNIC2pmXgG
+base-clip|클립|nf_yZAQcnpzSz8_Z
+base-archive|보관소|JB0Uc8rYOro5mCBt
+base-junk|쓸모없는 것|m78LCgaZWx0tPBoJ
+base-spam|스팸|ro6c8ugIOA1hG8OD
+base-typo|오타|Jo9--MMNjhMDA923
+base-outbox|보낼 편지함|b04IhukP2n7wKnaf
+base-forum|게시판|KFxJ98qubllfGLEX
+base-chatroom|채팅방|njJFQtBFlE08IJvx
+base-messenger|메신저|q3Lt-A4gqkKGnbh-
+base-hotspot|무선 접속 지점|aFposea4DiA6gYx2
+base-modem|모뎀|oNMj4IPWb7CrnlH9
+base-bluetooth|블루투스|ZkePMXDQoR_puRzP
+base-usb|유에스비|74qoWaaJSCcRoNCf
+base-gps|위성 위치 확인 시스템|rxZfZCEjbS4G3Qiw
+base-sim|가입자 식별 모듈|-S7_bGKsySAhF1o6
+base-recharge|다시 충전하다|0Z0VeE5YS4SkEoea
+base-unplug|플러그를 뽑다|5AMQ00axJbk1Gpho
+base-reboot|재부팅하다|lBi9BzGX6340mXso
+base-uninstall|설치를 제거하다|eGSD9Y-ukkgzI0Gh
+base-reconnect|다시 연결하다|wnwuTYcYZKv_QMpT
+base-zoom|확대하거나 축소하다|X-J5WLwJGpMwtmC7
+base-pinch|두 손가락으로 오므리다|lnpZp7uyqQoSu6um
+base-pinch|꼬집다|frl4MyKu9RtwSzO1
+base-pinch|한 꼬집|xev-f16iBvt_gRPh
+base-rotate|회전시키다|4V5O2bP9Rbjy1WPH
+base-resize|크기를 조절하다|UUfJvUpMy1f6Pozc
+base-undo|실행을 취소하다|2bf7xtYY-8nvOVHu
+base-undo|풀다|E9itssK1pvtZ3C-6
+base-redo|다시 하다|yD6HdSHBdM8UQd4I
+base-erase|지우다|aSkjfGt6tVeciQi6
+base-reload|다시 불러오다|3LItkd9Tk0rnt-to
+base-unmute|음소거를 해제하다|FamvFkP8K-E_gabS
+base-rewind|되감다|JthSZaH2XRzDtT9O
+base-fast-forward|빨리 감다|0FKUf-a9CCDxoYdu
+base-unsubscribe|구독을 해지하다|fnYjnFvZJm3lYhmd
+base-unfollow|팔로우를 취소하다|fScL2wI6ox5j_Dwg
+base-unblock|차단을 해제하다|180WpqIuGC7RX7fB
+base-deactivate|비활성화하다|aSNy7Lkp6-X7Jl9G
+base-vibrate|진동하다|NQ-_XrjXWC-o_2Yk
+base-dim|어둡게 하다|UFgSq6jwgZJMxgIP
+base-dim|어두운|Ln2GqAdicxOAHi6k
+base-offline|오프라인의|Iyi00Zscm1VBvwdb
+base-wired|유선의|OmXb_pyZP7XQA6Po
+base-analog|아날로그의|b992NJ1ocNi8bb_C
+base-rechargeable|충전식의|7Qj43Hv4JG7jfmkD
+base-wearable|착용할 수 있는|EAYWnLft_RalL2O_
+base-hands-free|손을 쓰지 않고 사용할 수 있는|EzQTX5zPj9vgsD-T
+base-cordless|전선이 없는|xsP6vx8Z_uLWcEBZ
+base-water-resistant|생활 방수가 되는|SpWPx9jQoXys8UpC
+base-blurry|흐릿한|t8O_JE7VB69gheF9
+base-pixelated|화소가 깨져 보이는|hy4hfOBm2AhB1plW
+base-visible|보이는|SPSTqbIDEGsSLtMA
+base-invisible|보이지 않는|4m_TBHcIUpbn7uYh
+base-outdated|구식의|LmZARpTKCjtEgkZb
+base-user-friendly|사용하기 쉬운|LaoqilpMujYsU_82
+base-responsive|반응이 빠른|bwTVzSMmBLJu4x2c
+base-readable|읽기 쉬운|hdxaBaS6jAy3XZmu
+base-clickable|클릭할 수 있는|DlPVvCwSUBsih6kI
+base-domain|도메인|yFzyoASF5D-oFNHd
+base-keyword|검색어|MKs0yr8VGiRkx5tq
+base-pop-up|팝업 창|StRdjrQcsBQE6oQ_

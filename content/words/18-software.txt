@@ -1,6 +1,6 @@
 # 온라인 작업과 개발 대화에서 자주 쓰는 용어
 @2 기술 명사
-domain 도메인/영역;keyword 검색어/키워드;pop-up 팝업 창;checkbox 확인란/체크박스;drop-down 드롭다운 메뉴/펼침 목록;slider 슬라이더/조절 막대;toggle 전환 버튼/토글;indicator 표시기/지표;preview 미리 보기;template 서식/템플릿/견본
+domain 도메인/영역;keyword 검색어/키워드/핵심어/핵심 단어/주요 단어;pop-up 팝업 창/팝업;checkbox 확인란/체크박스;drop-down 드롭다운 메뉴/펼침 목록;slider 슬라이더/조절 막대;toggle 전환 버튼/토글;indicator 표시기/지표;preview 미리 보기;template 서식/템플릿/견본
 orientation 방향/화면 방향;gesture 손동작/제스처;timestamp 시간 표시/기록 시각;status 상태/상황;retry 재시도
 @3 기술 명사
 plugin 플러그인/추가 기능;add-on 추가 기능/부가 장치;directory 디렉터리/목록;cache 캐시/임시 저장 공간;queue 대기열/줄;redirect 경로 변경/리디렉션;timeout 시간 초과;stability 안정성;startup 시작/시동;shutdown 종료

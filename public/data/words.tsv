@@ -4163,26 +4163,26 @@
 2	여행	명사	carry-on	기내 반입 수하물/기내 수하물/기내 반입 가방/기내용 가방/휴대 수하물/기내 반입 짐	ˈkæɹiˌɑn		Is this bag small enough to be a carry-on?	이 가방은 기내에 들고 탈 수 있을 만큼 작은가요?	비행기에 직접 들고 타는 짐을 말해요. 항공사에 맡기는 짐은 checked baggage예요.	a carry-on bag 기내용 가방
 2	여행	명사	rail	철도/철로/기차/열차/철도 교통	ɹeɪl	[["2","여행","명사","철도/철로/기차/열차/철도 교통","역에서 출발해 선로를 따라가는 교통수단","We traveled across Canada by rail.","우리는 기차로 캐나다를 횡단했어요.",""],["2","일상/여행","명사","난간/손잡이/난간 손잡이","계단에서 손으로 잡는 부분","He held the rail as he walked down the stairs.","그는 난간을 잡고 계단을 내려갔어요.",""]]
 2	여행	명사	sleeper	침대칸/침대 열차/침대차/침대 객차/침대칸 열차	ˈslipɚ	[["2","여행","명사","침대칸/침대 열차/침대차/침대 객차/침대칸 열차","밤에 누워서 이동하는 기차","We booked a sleeper for the trip north.","북쪽으로 가는 여행길에 침대칸을 예약했어요.",""],["3","건강/일상","명사","자는 사람/잠을 자는 사람","어떤 식으로 잠드는지 설명할 때","I'm a light sleeper.","저는 잠귀가 밝아요.","","","평소 얼마나 깊이 자는지 앞에 형용사를 붙여 말할 수 있어요.","a heavy sleeper 잠귀가 어두운 사람"]]
-2	여행/일상	명사	spot	장소/자리/지점/곳	spɑt	[["2","여행/일상","명사","장소/자리/지점/곳","소풍을 하기 좋은 위치","This is a great spot for a picnic.","여기는 소풍하기 참 좋은 곳이에요.",""],["2","일상","명사","얼룩/반점/점/자국/얼룩점","셔츠에 무언가 튀어 색이 달라졌을 때","There's a dark spot on your shirt.","셔츠에 짙은 얼룩이 있어요.",""],["2","여행/쇼핑","명사","빈자리/자리/남은 자리","예약을 마감하기 전에 남은 인원을 확인할 때","Is there still a spot on the tour?","그 투어에 아직 한 명 더 참가할 수 있나요?",""],["2","건강","명사","부위/지점/곳","통증이 어디에 있는지 가리킬 때","Show me the spot where it hurts.","어디가 아픈지 짚어 보세요.",""],["3","여행/일상","동사","발견하다/알아보다/찾아내다","많은 사람 사이에서 친구를 찾을 때","Can you spot me in this photo?","이 사진에서 저를 찾아낼 수 있나요?",""]]
-2	여행/직장	명사	slot	시간대/예약 시간/시간	slɑt	[["2","여행/직장","명사","시간대/예약 시간/시간","예약 가능한 때를 고를 때","Is the morning slot still open?","오전 시간대에 아직 자리가 있나요?",""],["3","일상/기술","명사","투입구/홈/좁은 구멍/슬롯","기계에 카드를 끼우는 가느다란 부분","Please insert your card into the slot.","카드를 투입구에 넣어 주세요.",""]]
-2	여행	명사	waterfront	물가/해안가	ˈwɔtɚˌfɹʌnt		Our hotel is right on the waterfront.	우리 호텔은 바로 물가에 있어요.	도시에서 바다나 호수, 강과 맞닿아 있는 지역이에요.
-2	여행	명사	pier	부두/잔교	pɪɹ		Let's meet at the end of the pier.	부두 끝에서 만나요.	육지에서 물 위로 길게 뻗은 구조물을 말해요.
+2	여행/일상	명사	spot	장소/자리/지점/곳	spɑt	[["2","여행/일상","명사","장소/자리/지점/곳","소풍을 하기 좋은 위치","This is a great spot for a picnic.","여기는 소풍하기 참 좋은 곳이에요.",""],["2","일상","명사","얼룩/반점/점/자국/얼룩점","셔츠에 무언가 튀어 색이 달라졌을 때","There's a dark spot on your shirt.","셔츠에 짙은 얼룩이 있어요.",""],["2","여행/쇼핑","명사","빈자리/자리/남은 자리/남은 좌석/빈 좌석","예약을 마감하기 전에 남은 인원을 확인할 때","Is there still a spot on the tour?","그 투어에 아직 한 명 더 참가할 수 있나요?",""],["2","건강","명사","부위/지점/곳/부분","통증이 어디에 있는지 가리킬 때","Show me the spot where it hurts.","어디가 아픈지 짚어 보세요.",""],["3","여행/일상","동사","발견하다/알아보다/찾아내다","많은 사람 사이에서 친구를 찾을 때","Can you spot me in this photo?","이 사진에서 저를 찾아낼 수 있나요?",""]]
+2	여행/직장	명사	slot	시간대/예약 시간/시간/예약 시간대/예약 가능 시간	slɑt	[["2","여행/직장","명사","시간대/예약 시간/시간/예약 시간대/예약 가능 시간","예약 가능한 때를 고를 때","Is the morning slot still open?","오전 시간대에 아직 자리가 있나요?",""],["3","일상/기술","명사","투입구/홈/좁은 구멍/슬롯","기계에 카드를 끼우는 가느다란 부분","Please insert your card into the slot.","카드를 투입구에 넣어 주세요.",""]]
+2	여행	명사	waterfront	물가/해안가/수변/물가 지역	ˈwɔtɚˌfɹʌnt		Our hotel is right on the waterfront.	우리 호텔은 바로 물가에 있어요.	도시에서 바다나 호수, 강과 맞닿아 있는 지역이에요.
+2	여행	명사	pier	부두/잔교/선착장	pɪɹ		Let's meet at the end of the pier.	부두 끝에서 만나요.	육지에서 물 위로 길게 뻗은 구조물을 말해요.
 2	여행	명사	suite	스위트룸/특실/스위트	swit	[["2","여행","명사","스위트룸/특실/스위트","거실과 침실이 따로 있는 호텔 객실","We stayed in a family suite.","우리는 가족용 스위트룸에 묵었어요.","","","달콤하다는 뜻의 sweet와 같은 소리가 나요. 정장을 뜻하는 suit와 발음이 달라요.","a hotel suite 호텔 스위트룸"],["3","기술/직장","명사","프로그램 모음/제품군/소프트웨어 패키지","함께 설치해 쓰는 업무용 도구들","The office suite includes a spreadsheet program.","그 사무용 프로그램 모음에는 스프레드시트 프로그램이 포함돼요.",""],["4","취미","명사","모음곡","여러 곡으로 이루어진 음악 작품","The orchestra played a suite from the ballet.","오케스트라가 발레 모음곡을 연주했어요.",""]]
-2	여행	명사	footbridge	보행자용 다리/육교	ˈfʊtˌbɹɪdʒ		We crossed the river on a wooden footbridge.	우리는 나무로 만든 보행자용 다리로 강을 건넜어요.	차량 대신 사람이 걸어서 건너는 다리예요.
+2	여행	명사	footbridge	보행자용 다리/육교/보도교/인도교/보행자 다리/보행자 전용 다리	ˈfʊtˌbɹɪdʒ		We crossed the river on a wooden footbridge.	우리는 나무로 된 보행자용 다리를 이용해 강을 건넜어요.	차량 대신 사람이 걸어서 건너는 다리예요.
 2	여행	명사	riverside	강변/강가	ˈɹɪvɚˌsaɪd		We rented bikes and rode along the riverside.	자전거를 빌려 강변을 따라 달렸어요.
-2	여행	명사	memorial	기념비/기념관	məˈmɔɹiəl		They built a memorial to the sailors.	사람들은 선원들을 기리는 기념비를 세웠어요.	누구를 기리는지 말할 때 to를 쓸 수 있어요.	a memorial to the victims 희생자들을 기리는 기념비
-2	여행	명사	whale-watching	고래 관찰/고래 관광	ˈweɪlˌwɑtʃɪŋ		We booked a whale-watching tour for Saturday.	토요일에 고래를 보러 가는 투어를 예약했어요.	tour 앞에 붙여 어떤 관광인지 설명할 수 있어요.
+2	여행	명사	memorial	기념비/기념관/기념물/추모비/추모 기념비	məˈmɔɹiəl		They built a memorial to the sailors.	사람들은 선원들을 기리는 기념비를 세웠어요.	누구를 기리는지 말할 때 to를 쓸 수 있어요.	a memorial to the victims 희생자들을 기리는 기념비
+2	여행	명사	whale-watching	고래 관찰/고래 관광/고래 구경/고래 관람/고래 보기	ˈweɪlˌwɑtʃɪŋ		We booked a whale-watching tour for Saturday.	우리는 토요일 고래 관찰 투어를 예약했어요.	tour 앞에 붙여 어떤 관광인지 설명할 수 있어요.
 3	여행	명사	extension	연장/연장 기간	ɪkˈstɛnʃən		We asked for a one-day extension on our car rental.	렌터카 대여 기간을 하루 연장해 달라고 했어요.	연장을 요청할 때 ask for an extension이라고 해요.
 3	여행	명사	kitchenette	간이 주방/작은 부엌	ˌkɪtʃəˈnɛt		Does the room have a kitchenette?	방 안에 간이 주방이 있나요?	간단한 조리를 할 수 있는 작은 주방을 가리켜요.
 3	여행	명사	arch	아치/아치형 구조물	ɑɹtʃ		Walk through the stone arch and turn left.	돌로 된 아치 밑을 지나 왼쪽으로 도세요.
-2	여행	형용사	nonstop	직항의/중간에 서지 않는/직행의/무정차의	ˌnɑnˈstɑp	[["2","여행","형용사","직항의/중간에 서지 않는/직행의/무정차의","중간에 다른 공항을 들르지 않는 항공편","Is there a nonstop flight to Seattle?","시애틀로 가는 직항편이 있나요?",""],["2","여행/일상","부사","쉬지 않고/계속해서/멈추지 않고","한 번도 끊기지 않고 이야기가 이어질 때","We talked nonstop for two hours.","우리는 두 시간 동안 쉬지 않고 이야기했어요.",""]]
-2	여행	형용사	guided	안내가 있는/가이드가 동행하는	ˈɡaɪdəd		Does the ticket include a guided tour?	표에 가이드가 안내하는 투어도 포함되나요?	누군가 안내하며 설명해 주는 관광을 말해요.	a guided walk 해설이 있는 도보 여행
-2	여행	형용사	pet-friendly	반려동물 동반이 가능한/반려동물 친화적인	ˌpɛtˈfɹɛndli		Is there a pet-friendly hotel nearby?	이 근처에 반려동물과 묵을 수 있는 호텔이 있나요?	어떤 대상에게 잘 맞거나 편리하다는 뜻으로 뒤에 -friendly를 붙여요.	a family-friendly hotel 가족 여행에 좋은 호텔
-2	여행	형용사	late-night	심야의/늦은 밤의	ˈleɪtˌnaɪt		Is there a late-night bus to the airport?	공항으로 가는 심야 버스가 있나요?	명사 앞에서 늦은 밤에 운영한다는 뜻으로 써요.
-2	여행	형용사	furnished	가구가 딸린/가구가 갖춰진	ˈfɝnɪʃt		We're looking for a furnished apartment.	가구가 딸린 아파트를 찾고 있어요.	부동산 광고에서 가구가 이미 갖춰져 있을 때 써요.	fully furnished 가구가 완비된
+2	여행	형용사	nonstop	직항의/중간에 서지 않는/직행의/무정차의/직항/경유하지 않는/논스톱의/중간에 멈추지 않는	ˌnɑnˈstɑp	[["2","여행","형용사","직항의/중간에 서지 않는/직행의/무정차의/직항/경유하지 않는/논스톱의/중간에 멈추지 않는","목적지까지 한 번에 가는 항공편","Is there a nonstop flight to Seattle?","시애틀로 가는 직항편이 있나요?",""],["2","여행/일상","부사","쉬지 않고/계속해서/멈추지 않고/끊임없이/계속/연이어/내내/연속으로","한 번도 끊기지 않고 이야기가 이어질 때","We talked nonstop for two hours.","우리는 두 시간 동안 쉬지 않고 이야기했어요.",""]]
+2	여행	형용사	guided	안내가 있는/가이드가 동행하는/안내를 받는/가이드가 안내하는/안내원이 있는/가이드와 함께하는	ˈɡaɪdəd		Does the ticket include a guided tour?	이 표로 가이드 투어도 할 수 있나요?	누군가 안내하며 설명해 주는 관광을 말해요.	a guided walk 해설이 있는 도보 여행
+2	여행	형용사	pet-friendly	반려동물 동반이 가능한/반려동물 친화적인/반려동물과 함께 갈 수 있는/반려동물 동반 가능한/애완동물 동반이 가능한/반려동물 동반 가능	ˌpɛtˈfɹɛndli		Is there a pet-friendly hotel nearby?	이 근처에 반려동물과 묵을 수 있는 호텔이 있나요?	어떤 대상에게 잘 맞거나 편리하다는 뜻으로 뒤에 -friendly를 붙여요.	a family-friendly hotel 가족 여행에 좋은 호텔
+2	여행	형용사	late-night	심야의/늦은 밤의/심야에 운행하는/한밤중의	ˈleɪtˌnaɪt		Is there a late-night bus to the airport?	공항으로 가는 심야 버스가 있나요?	명사 앞에서 늦은 밤에 운영한다는 뜻으로 써요.
+2	여행	형용사	furnished	가구가 딸린/가구가 갖춰진/가구가 있는/가구가 비치된/가구가 완비된/가구가 갖추어진	ˈfɝnɪʃt		We're looking for a furnished apartment.	가구가 딸린 아파트를 찾고 있어요.	부동산 광고에서 가구가 이미 갖춰져 있을 때 써요.	fully furnished 가구가 완비된
 3	여행	형용사	wheelchair-accessible	휠체어로 접근할 수 있는/휠체어 이용이 가능한	ˌwiltʃɛɹəkˈsɛsəbəl		Is there a wheelchair-accessible entrance nearby?	근처에 휠체어로 들어갈 수 있는 입구가 있나요?	시설 이름 앞에 붙여 휠체어 이용이 가능한지를 나타내요.
-2	여행	부사	safely	안전하게/무사히	ˈseɪfli		Please text me when you get home safely.	집에 무사히 도착하면 문자 주세요.	safe는 상태를, safely는 어떻게 행동했는지를 나타내요.
-2	여행	부사	separately	따로/각각	ˈsɛpɚətli		Can we pay separately?	저희 따로 계산해도 될까요?	식당에서 각자 계산하고 싶을 때 쓸 수 있어요.	Separate checks, please. 계산서를 따로 주세요.
+2	여행	부사	safely	안전하게/무사히/안전히/탈 없이	ˈseɪfli		Please text me when you get home safely.	집에 무사히 도착하면 문자 주세요.	safe는 상태를, safely는 어떻게 행동했는지를 나타내요.
+2	여행	부사	separately	따로/각각/개별적으로/별도로/따로따로/각자	ˈsɛpɚətli		Can we pay separately?	저희 따로 계산해도 될까요?	식당에서 각자 계산하고 싶을 때 쓸 수 있어요.	Separate checks, please. 계산서를 따로 주세요.
 1	학교	명사	textbook	교과서/교재	ˈtɛkstˌbʊk		Read page ten of your textbook before the quiz.	쪽지 시험 전에 교과서 10쪽을 읽으세요.
 1	학교	명사	quiz	쪽지 시험/퀴즈/짧은 시험	kwɪz		Read page ten of your textbook before the quiz.	쪽지 시험 전에 교과서 10쪽을 읽으세요.
 1	학교	명사	calculator	계산기	ˈkælkjəˌleɪtɚ		Can we use a calculator for this worksheet?	이 학습지를 풀 때 계산기를 써도 돼요?
@@ -4191,27 +4191,27 @@
 1	학교	명사	flashcard	낱말 카드/암기 카드/플래시카드	ˈflæʃˌkɑɹd		I use flashcards to study new words.	새 단어를 외울 때 낱말 카드를 써요.
 1	학교	명사	sketchbook	스케치북	ˈskɛtʃˌbʊk		I packed a sketchbook and a paintbrush.	스케치북과 그림붓을 챙겼어요.
 1	학교	명사	paintbrush	그림붓/붓	ˈpeɪntˌbɹʌʃ		I packed a sketchbook and a paintbrush.	스케치북과 그림붓을 챙겼어요.
-2	학교	명사	thought	생각/사고	θɔt		That thought made me smile.	그 생각에 미소가 났어요.	머릿속에 떠오른 한 가지 생각은 a thought라고 해요.	a nice thought 좋은 생각
-2	학교	명사	handout	유인물/배포 자료	ˈhænˌdaʊt		Read the first passage on the handout.	유인물에 있는 첫 번째 지문을 읽으세요.	종이나 페이지에 적힌 내용 앞에는 on을 써요.
-2	학교	명사	hint	힌트/단서	hɪnt		Can you give me a hint?	힌트를 하나 주실 수 있나요?	정답에 가까워질 단서를 부탁할 때 써요.	a small hint 작은 힌트
-2	학교	명사	passage	지문/구절	ˈpæsədʒ		Read the first passage on the handout.	유인물에 있는 첫 번째 지문을 읽으세요.
-2	학교	명사	session	수업 시간/모임/세션	ˈsɛʃən		Our next study session starts at four.	다음 공부 모임은 네 시에 시작해요.	정해진 시간 동안 무언가를 함께 하는 모임을 뜻해요.
-2	학교	명사	timeline	연표/시간 순서표	ˈtaɪmlaɪn		Put the events on a timeline.	사건들을 연표에 표시해 보세요.	무슨 일이 언제 일어났는지 순서대로 보여 줘요.
-2	학교	명사	sum	합계/총액/합	sʌm		The sum of six and four is ten.	6과 4의 합은 10이에요.	더할 두 수를 of 뒤에서 and로 이어요.
-2	학교	명사	outline	개요/윤곽	ˈaʊtˌlaɪn		I wrote a brief outline of my talk.	발표 내용을 짧게 정리해서 개요를 썼어요.	outline of 뒤에 무엇을 간추렸는지 붙여요.
-2	학교	명사	elective	선택 과목	ɪˈlɛktɪv		I chose art as my elective.	저는 선택 과목으로 미술을 골랐어요.	의무로 듣는 과목과 달리 직접 골라 들을 수 있는 과목이에요.	take an elective 선택 과목을 듣다
-2	학교	명사	planner	일정표/수첩	ˈplænɚ		I wrote the test date in my planner.	시험 날짜를 일정표에 적었어요.	날짜별 일정을 적어 두는 수첩을 말해요.
-2	학교	명사	stationery	문구류/문방구	ˈsteɪʃəˌnɛɹi		They sell pens and other stationery.	거기서는 펜과 다른 문구류를 팔아요.	종이, 펜 같은 문구류를 통틀어 말하므로 보통 복수형을 쓰지 않아요.
-2	학교	형용사	irregular	불규칙한/일정하지 않은	ˌɪˈɹɛɡjəlɚ		We learned ten irregular verbs today.	오늘은 불규칙 동사 열 개를 배웠어요.	go의 과거형 went처럼 일정한 규칙을 따르지 않을 때 써요.
-2	학교	형용사	incomplete	미완성의/불완전한	ˌɪnkəmˈplit		Your answer is still incomplete.	답이 아직 완성되지 않았어요.	필요한 내용이 일부 빠진 상태를 나타내요.
-2	학교	형용사	brief	짧은/간단한	bɹif		I wrote a brief outline of my talk.	발표 내용을 짧게 정리해서 개요를 썼어요.
-2	학교	형용사	detailed	상세한/자세한	dɪˈteɪld		Thanks for the detailed instructions.	자세히 설명해 주셔서 감사합니다.	세세한 내용까지 담았다는 뜻이에요.	a detailed map 상세 지도
-2	학교	형용사	initial	처음의/초기의	ˌɪˈnɪʃəl	[["2","학교","형용사","처음의/초기의","일이나 절차가 막 시작된 시기","Our initial plan was to work in pairs.","처음 계획은 두 명씩 짝을 지어 활동하는 것이었어요.","","","나중에 달라질 수 있는 처음의 계획이나 생각을 말해요.",""],["2","일상","명사","머리글자/이니셜/첫 글자","성이나 이름의 앞부분만 따서 새길 때","Please write your initials here.","여기에 이니셜을 적어 주세요.",""]]
-2	학교	동사	skip	건너뛰다/빼먹다	skɪp		Let's skip this question for now.	이 문제는 일단 건너뛰자.	for now는 나중에 돌아올 수도 있다는 여지를 남겨요.
-2	학교	동사	interrupt	방해하다/말을 끊다	ˌɪntɚˈʌpt		Sorry to interrupt, but I have a question.	말씀 중에 죄송한데 질문이 있어요.	상대가 말하는 도중에 조심스럽게 끼어들 때 써요.
-2	학교	동사	quote	인용하다	kwoʊt		Can I quote a line from this book?	이 책에서 한 구절을 인용해도 될까요?	인용하는 문구 뒤에 from으로 출처를 이어요.
-2	학교	동사	differ	다르다/차이가 나다	ˈdɪfɚ		How do the two stories differ?	두 이야기는 어떻게 다른가요?	비교 대상을 따로 말할 때는 differ from을 써요.	differ from the original 원본과 다르다
-2	학교	동사	master	숙달하다/통달하다/익히다	ˈmæstɚ		It takes time to master a new skill.	새로운 기술을 익히는 데는 시간이 걸려요.	어떤 일을 아주 잘할 수 있을 정도로 익힌다는 뜻이에요.
+2	학교	명사	thought	생각/사고/떠오른 생각/생각한 것	θɔt		That thought made me smile.	그 생각에 미소가 났어요.	머릿속에 떠오른 한 가지 생각은 a thought라고 해요.	a nice thought 좋은 생각
+2	학교	명사	handout	유인물/배포 자료/수업 유인물/나눠 주는 자료	ˈhænd.aʊt		Read the first passage on the handout.	유인물에 있는 첫 번째 지문을 읽으세요.	유인물이나 페이지에 있는 내용은 on the handout, on the page처럼 on으로 위치를 나타내요.
+2	학교	명사	hint	힌트/단서/실마리/귀띔	hɪnt		Can you give me a hint?	힌트를 하나 주실 수 있나요?	정답에 가까워질 단서를 부탁할 때 써요.	a small hint 작은 힌트
+2	학교	명사	passage	지문/구절/문단/글의 일부/한 구절	ˈpæsədʒ		Read the first passage on the handout.	유인물에 있는 첫 번째 지문을 읽으세요.
+2	학교	명사	session	수업 시간/모임/세션/수업/학습 모임/한 차례의 모임	ˈsɛʃən		Our next study session starts at four.	다음 공부 모임은 네 시에 시작해요.	정해진 시간 동안 무언가를 함께 하는 모임을 뜻해요.
+2	학교	명사	timeline	연표/시간 순서표/타임라인/연대표	ˈtaɪmlaɪn		Put the events on a timeline.	사건들을 연표에 표시해 보세요.	무슨 일이 언제 일어났는지 순서대로 보여 줘요.
+2	학교	명사	sum	합계/총액/합/총합/합산한 값	sʌm		The sum of six and four is ten.	6과 4의 합은 10이에요.	두 수를 더한 값은 the sum of A and B로 표현해요.
+2	학교	명사	outline	개요/윤곽/요점/개략적인 내용	ˈaʊtˌlaɪn		I wrote a brief outline of my talk.	발표 개요를 간략하게 작성했어요.	outline of 뒤에 무엇을 간추렸는지 붙여요.
+2	학교	명사	elective	선택 과목/선택 수업/선택 교과목	ɪˈlɛktɪv		I chose art as my elective.	저는 선택 과목으로 미술을 골랐어요.	의무로 듣는 과목과 달리 직접 골라 들을 수 있는 과목이에요.	take an elective 선택 과목을 듣다
+2	학교	명사	planner	일정표/수첩/일정 수첩/다이어리/플래너	ˈplænɚ		I wrote the test date in my planner.	시험 날짜를 일정표에 적었어요.	날짜별 일정을 적어 두는 수첩을 말해요.
+2	학교	명사	stationery	문구류/문방구/문구/필기용품/문방구류/사무용 문구	ˈsteɪʃəˌnɛɹi		They sell pens and other stationery.	그곳에서는 펜을 비롯한 문구류를 팔아요.	종이, 펜 같은 문구류를 통틀어 말하므로 보통 복수형을 쓰지 않아요.
+2	학교	형용사	irregular	불규칙한/일정하지 않은/규칙적이지 않은/불규칙하다/규칙에 맞지 않는	ɪˈɹɛɡjəlɚ		We learned ten irregular verbs today.	오늘은 불규칙 동사 열 개를 배웠어요.	go의 과거형 went처럼 일정한 규칙을 따르지 않을 때 써요.
+2	학교	형용사	incomplete	미완성의/불완전한/완전하지 않은/미완성인/완성되지 않은/불완전하다/미완의	ˌɪnkəmˈplit		Your answer is still incomplete.	답이 아직 완성되지 않았어요.	필요한 내용이 일부 빠진 상태를 나타내요.
+2	학교	형용사	brief	짧은/간단한/간략한/짧다/간결한/간단하다	bɹif		I wrote a brief outline of my talk.	발표 개요를 간략하게 작성했어요.
+2	학교	형용사	detailed	상세한/자세한/구체적인/상세하다/자세하다/세부적인	dɪˈteɪld		Thanks for the detailed instructions.	자세히 설명해 주셔서 감사합니다.	세세한 내용까지 담았다는 뜻이에요.	a detailed map 상세 지도
+2	학교	형용사	initial	처음의/초기의/첫/최초의/초반의/처음	ɪˈnɪʃəl	[["2","학교","형용사","처음의/초기의/첫/최초의/초반의/처음","일이나 절차가 막 시작된 시기","Our initial plan was to work in pairs.","처음 계획은 두 명씩 짝을 지어 활동하는 것이었어요.","","","나중에 달라질 수 있는 처음의 계획이나 생각을 말해요.",""],["2","일상","명사","머리글자/이니셜/첫 글자/앞 글자/첫 자","성이나 이름의 앞부분만 따서 새길 때","Please write your initials here.","여기에 이니셜을 적어 주세요.",""]]
+2	학교	동사	skip	건너뛰다/빼먹다/생략하다/넘어가다/넘기다/빠뜨리다	skɪp		Let's skip this question for now.	이 문제는 일단 건너뛰자.	for now는 나중에 돌아올 수도 있다는 여지를 남겨요.
+2	학교	동사	interrupt	방해하다/말을 끊다/끼어들다/중단시키다/가로막다/말을 가로막다	ˌɪntɚˈʌpt		Sorry to interrupt, but I have a question.	말씀 중에 죄송한데 질문이 있어요.	상대가 말하는 도중에 조심스럽게 끼어들 때 써요.
+2	학교	동사	quote	인용하다/인용해 말하다/인용해 쓰다/따오다	kwoʊt		Can I quote a line from this book?	이 책에서 한 구절을 인용해도 될까요?	어디서 인용했는지는 from 뒤에 써요.
+2	학교	동사	differ	다르다/차이가 나다/차이를 보이다/차이가 있다	ˈdɪfɚ		How do the two stories differ?	두 이야기는 어떻게 다른가요?	비교 대상을 따로 말할 때는 differ from을 써요.	differ from the original 원본과 다르다
+2	학교	동사	master	숙달하다/통달하다/익히다/완전히 익히다/마스터하다/숙지하다/터득하다	ˈmæstɚ		It takes time to master a new skill.	새로운 기술을 익히는 데는 시간이 걸려요.	어떤 일을 아주 잘할 수 있을 정도로 익힌다는 뜻이에요.
 3	학교	형용사	demanding	힘이 드는/요구가 많은/까다로운	dɪˈmændɪŋ		The coursework is demanding, but I enjoy it.	수업 과제는 까다롭지만 재미있어요.
 3	학교	형용사	real-world	실생활의/현실 세계의	ˈɹilˌwɝld		Try to relate the lesson to a real-world example.	수업 내용을 실생활의 예와 연결해 보세요.
 3	학교	형용사	conventional	전통적인/관습적인/일반적인	kənˈvɛnʃənəl		Our teacher takes a less conventional approach to grammar.	우리 선생님은 문법을 조금 색다른 방식으로 가르쳐요.
@@ -4225,27 +4225,27 @@
 3	학교	명사	remark	발언/말/언급	ɹɪˈmɑɹk		Her opening remark made the whole class laugh.	그분의 첫마디에 반 전체가 웃었어요.
 3	학교	명사	consideration	고려/배려	kənˌsɪdɚˈeɪʃən		After careful consideration, I decided to change my major.	신중히 고민한 끝에 전공을 바꾸기로 했어요.	after careful consideration은 충분히 생각하고 내린 결정을 알릴 때 쓰는 표현이에요.
 3	학교	명사	extent	정도/범위	ɪkˈstɛnt		To what extent do you agree with the author?	글쓴이의 의견에 어느 정도 동의하시나요?
-2	학교	접속사	nor	~도 아니다/또한 아니다/~도 안 하다	nɔɹ		Neither my brother nor I can swim.	남동생도 저도 수영을 못해요.	neither A nor B는 A와 B 둘 다 아니라는 뜻이에요. 이때 동사 앞에 not을 다시 넣지 않아요.
+2	학교	접속사	nor	~도 아니다/또한 아니다/~도 안 하다/~도 하지 않다/도 안/도 아닌	nɔɹ		Neither my brother nor I can swim.	남동생도 저도 수영을 못해요.	neither A nor B는 A와 B 둘 다 아니라는 뜻이에요. 이때 동사 앞에 not을 다시 넣지 않아요.
 1	일상	부사	aside	옆으로/한쪽으로	əˈsaɪd		Please step aside for a moment.	잠시 옆으로 비켜 주세요.	step aside는 한 걸음 옆으로 비켜 달라는 말이에요.
-2	일상	부사	gradually	점차/서서히	ˈɡɹædʒuəli		The room gradually became quiet.	방 안이 서서히 조용해졌어요.	한 번에 일어나지 않고 시간을 두고 조금씩 변할 때 써요.
-2	일상	부사	entirely	완전히/전적으로	ɪnˈtaɪɚli		I don't entirely agree with you.	네 말에 전적으로 동의하지는 않아.	not entirely는 어느 정도는 인정하지만 전부는 아니라는 뜻이에요.
-2	일상	부사	otherwise	그렇지 않으면/달리	ˈʌðɚˌwaɪz		Hurry up. Otherwise, we'll be late.	서둘러. 그러지 않으면 늦겠어.	앞에서 말한 대로 하지 않을 때 생길 결과를 이어요.
-2	일상	부사	originally	원래/본래	ɚˈɪdʒənəli		I'm originally from a small town.	제 고향은 작은 마을이에요.	지금 사는 곳과 원래 살던 곳이 다를 때 자주 써요.
-2	일상	부사	currently	현재/지금	ˈkɝəntli		I'm currently looking for a new apartment.	지금 새 아파트를 찾고 있어요.	현재 어떤 일을 하고 있는지 말할 때 써요.
+2	일상	부사	gradually	점차/서서히/점점/조금씩/점진적으로/점차적으로	ˈɡɹædʒuəli		The room gradually became quiet.	방 안이 서서히 조용해졌어요.	한 번에 일어나지 않고 시간을 두고 조금씩 변할 때 써요.
+2	일상	부사	entirely	완전히/전적으로/온전히/모두	ɪnˈtaɪɚli		I don't entirely agree with you.	네 말에 전적으로 동의하지는 않아.	not entirely는 어느 정도는 인정하지만 전부는 아니라는 뜻이에요.
+2	일상	부사	otherwise	그렇지 않으면/달리/아니면/안 그러면/그러지 않으면/그렇지 않다면	ˈʌðɚˌwaɪz		Hurry up. Otherwise, we'll be late.	서둘러. 그러지 않으면 늦겠어.	앞에서 말한 대로 하지 않으면 어떤 일이 생길지 말할 때 써요.
+2	일상	부사	originally	원래/본래/처음에/원래는/애초에	ɚˈɪdʒənəli		I'm originally from a small town.	제 고향은 작은 마을이에요.	지금 사는 곳과 원래 살던 곳이 다를 때 자주 써요.
+2	일상	부사	currently	현재/지금/현시점에서/지금은/현재는	ˈkɝəntli		I'm currently looking for a new apartment.	지금 새 아파트를 찾고 있어요.	현재 어떤 일을 하고 있는지 말할 때 써요.
 2	일상	부사	seriously	진지하게/심각하게	ˈsɪɹiəsli		Please take this seriously.	이 문제를 진지하게 받아들여 주세요.	take와 seriously 사이에 중요하게 여길 대상을 넣어요.
-2	일상	부사	unusually	평소와 달리/유난히	ənˈjuˌʒuəli		The bus was unusually quiet today.	오늘 버스 안은 평소와 달리 조용했어요.	보통 때와 다른 정도를 강조해요.
-2	일상	부사	fully	완전히/충분히	ˈfʊli		Is your phone fully charged?	휴대폰 충전 다 됐어요?	fully charged는 충전이 끝난 상태예요.
+2	일상	부사	unusually	평소와 달리/유난히/이례적으로/유달리/평소보다/특이하게	ənˈjuˌʒuəli		The bus was unusually quiet today.	오늘 버스 안은 평소와 달리 조용했어요.	보통 때와 다른 정도를 강조해요.
+2	일상	부사	fully	완전히/충분히/다/온전히/전적으로	ˈfʊli		Is your phone fully charged?	휴대폰 충전 다 됐어요?	fully charged는 충전이 끝난 상태예요.
 3	일상	부사	genuinely	진심으로/진정으로	ˈdʒɛnjəwənli		I'm genuinely happy for you.	일이 잘돼서 저도 진심으로 기뻐요.	다른 사람에게 좋은 일이 생겼을 때 happy for you라고 해요.
 1	일상	동사	suppose	생각하다/추측하다/짐작하다/가정하다	səˈpoʊz		I suppose you're right.	네 말이 맞는 것 같아.	단정하지 않고 조심스럽게 의견을 말할 때 I suppose를 써요.
 1	일상	동사	rely	의존하다/의지하다/기대다/믿다	ɹɪˈlaɪ		You can rely on me.	저를 믿고 의지해도 돼요.	의지하는 대상은 rely on 뒤에 놓아요.
-2	일상/학교/기술	명사	advance	발전/진보/전진	ədˈvæns	[["2","일상/학교/기술","명사","발전/진보/전진","기술이 한 단계 나아질 때","This is a big advance in battery design.","배터리 설계에서 큰 발전이에요.",""],["3","일상/취미","동사","나아가다/진출하다/전진하다","경기에서 다음 단계로 갈 때","The winners advance to the final.","승자들은 결승에 진출해요.",""]]
-2	일상	명사	meantime	그동안/그 사이	ˈminˌtaɪm		Dinner will be ready soon. In the meantime, have some tea.	저녁이 곧 준비될 거예요. 그동안 차 좀 드세요.	in the meantime은 다음 일이 일어날 때까지의 시간을 가리켜요.
-2	일상	명사	reminder	알림/생각나게 하는 것	ɹiˈmaɪndɚ		I set a reminder for my dentist appointment.	치과 예약을 잊지 않으려고 알림을 설정했어요.	알림을 설정할 때는 set a reminder라고 해요.
-2	일상	명사	slip	쪽지/작은 종잇조각/종이쪽지	slɪp	[["2","일상","명사","쪽지/작은 종잇조각/종이쪽지","번호를 적어 줄 때","He wrote his number on a slip of paper.","그는 작은 쪽지에 자기 번호를 적었어요.",""],["2","일상/건강","동사","미끄러지다/미끄러져 넘어지다","얼음 위에서 균형을 잃을 때","Be careful not to slip on the ice.","얼음 위에서 미끄러지지 않도록 조심하세요.",""],["3","일상","동사","슬쩍 넣다/살짝 넣다","물건을 조용히 주머니에 넣을 때","She slipped a note into my bag.","그녀는 내 가방에 쪽지를 슬쩍 넣었어요.",""]]
-2	일상	명사	hairbrush	머리빗/헤어브러시	ˈhɛɹˌbɹʌʃ		I left my hairbrush in the bathroom.	욕실에 머리빗을 두고 왔어요.	모가 촘촘히 달린 머리빗을 말해요.
+2	일상/학교/기술	명사	advance	발전/진보/전진/진전/발달	ədˈvæns	[["2","일상/학교/기술","명사","발전/진보/전진/진전/발달","기술이 한 단계 나아질 때","This is a big advance in battery design.","이건 배터리 설계에서 큰 진전이에요.",""],["3","일상/취미","동사","나아가다/진출하다/전진하다","경기에서 다음 단계로 갈 때","The winners advance to the final.","승자들은 결승에 진출해요.",""]]
+2	일상	명사	meantime	그동안/그 사이/그동안에/그사이에/그 사이에	ˈminˌtaɪm		Dinner will be ready soon. In the meantime, have some tea.	저녁이 곧 준비될 거예요. 그동안 차 좀 드세요.	in the meantime은 다음 일이 일어날 때까지의 시간을 가리켜요.
+2	일상	명사	reminder	알림/생각나게 하는 것/상기시키는 것/리마인더/알림 메시지	ɹiˈmaɪndɚ		I set a reminder for my dentist appointment.	치과 예약을 잊지 않으려고 알림을 설정했어요.	알림을 설정할 때는 set a reminder라고 해요.
+2	일상	명사	slip	쪽지/작은 종잇조각/종이쪽지/종이 조각/작은 종이	slɪp	[["2","일상","명사","쪽지/작은 종잇조각/종이쪽지/종이 조각/작은 종이","번호를 적어 줄 때","He wrote his number on a slip of paper.","그는 작은 종이에 자신의 전화번호를 적었어요.",""],["2","일상/건강","동사","미끄러지다/미끄러져 넘어지다/미끄러지며 넘어지다","얼음 위에서 균형을 잃을 때","Be careful not to slip on the ice.","얼음 위에서 미끄러지지 않도록 조심하세요.",""],["3","일상","동사","슬쩍 넣다/살짝 넣다","물건을 조용히 주머니에 넣을 때","She slipped a note into my bag.","그녀는 내 가방에 쪽지를 슬쩍 넣었어요.",""]]
+2	일상	명사	hairbrush	머리빗/헤어브러시/빗/헤어브러쉬	ˈhɛɹˌbɹʌʃ		I left my hairbrush in the bathroom.	욕실에 머리빗을 두고 왔어요.	모가 촘촘히 달린 머리빗을 말해요.
 2	일상	명사	sandcastle	모래성	ˈsændˌkæsəl		Let's build a sandcastle on the beach.	해변에서 모래성을 쌓자.	모래성을 쌓을 때는 build를 써요.
-2	일상	형용사	noticeable	눈에 띄는/두드러지는	ˈnoʊtəsəbəl		There was a noticeable change in her voice.	그녀의 목소리에 눈에 띄는 변화가 있었어요.	눈으로 본 것뿐 아니라 귀로 느낄 만큼 뚜렷한 차이에도 써요.
-2	일상	형용사	dusty	먼지투성이인/먼지가 많은	ˈdʌsti		The shelves were old and dusty.	선반은 낡고 먼지가 잔뜩 쌓여 있었어요.	명사 dust에 -y를 붙이면 먼지가 많은 상태를 나타내요.
+2	일상	형용사	noticeable	눈에 띄는/두드러지는/두드러진/뚜렷한/쉽게 알아볼 수 있는/확연한	ˈnoʊtəsəbəl		There was a noticeable change in her voice.	그녀의 목소리가 확연히 달라졌어요.	눈으로 본 것뿐 아니라 귀로 느낄 만큼 뚜렷한 차이에도 써요.
+2	일상	형용사	dusty	먼지투성이인/먼지가 많은/먼지 묻은/먼지가 쌓인/먼지투성이의	ˈdʌsti		The shelves were old and dusty.	선반은 낡고 먼지가 잔뜩 쌓여 있었어요.	명사 dust에 -y를 붙이면 먼지가 많은 상태를 나타내요.
 3	일상	동사	devote	바치다/쏟다	dɪˈvoʊt		I'd like to devote more time to reading.	독서에 시간을 더 쓰고 싶어요.	devote 뒤에 쏟는 시간이나 노력을 말하고 to 뒤에 대상이나 활동을 붙여요.
 3	일상	동사	expire	만료되다/기한이 끝나다	ɪkˈspaɪɹ		My passport expires next month.	제 여권은 다음 달에 만료돼요.	유효 기간이 정해져 있을 때 미래의 일에도 현재형을 쓸 수 있어요.	expiration date 만료일
 3	일상	동사	persist	계속되다/지속되다	pɚˈsɪst		If the problem persists, please let us know.	문제가 계속되면 알려 주세요.	문제나 상황이 사라지지 않고 이어질 때 써요.
@@ -4260,27 +4260,27 @@
 1	기술	명사	volume	음량/볼륨/소리 크기	ˈvɑljum	[["1","기술","명사","음량/볼륨/소리 크기","영상이나 음악을 들을 때 조절하는 소리의 크기","Can you turn down the TV volume?","텔레비전 소리를 좀 줄여 줄래요?",""],["3","학교","명사","부피/용적/체적","입체도형이 공간에서 차지하는 크기를 구할 때","Find the volume of the cube.","정육면체의 부피를 구하세요.",""]]
 1	기술	명사	manual	설명서/안내서/매뉴얼/사용 설명서	ˈmænjuəl	[["1","기술","명사","설명서/안내서/매뉴얼/사용 설명서","장치를 연결하는 방법을 찾아보는 책자","The manual shows which adapter to use.","설명서에 어떤 어댑터를 써야 하는지 나와 있어요.",""],["3","여행/기술","형용사","수동의/손으로 하는/수동/수작업의","자동차의 기어를 직접 바꾸는 방식","Do you have a car with a manual transmission?","수동 변속기 차량이 있나요?",""]]
 1	기술	명사	adapter	어댑터/변환 장치	əˈdæptɚ		The manual shows which adapter to use.	설명서에 어떤 어댑터를 써야 하는지 나와 있어요.
-2	기술	명사	PDF	피디에프/휴대용 문서 형식/PDF 파일	ˌpiˌdiˈɛf		Could you send it as a PDF?	그걸 PDF 파일로 보내 주시겠어요?	파일 형식을 말할 때 as a PDF라고 해요.	save as a PDF PDF로 저장하다
-2	기술	명사	QR	큐알/빠른 응답	ˌkjuˈɑɹ		Scan the QR code to see the menu.	메뉴를 보려면 QR 코드를 스캔하세요.	QR은 Quick Response의 머리글자예요. 보통 뒤에 code를 붙여요.
-2	기술	명사	screenshot	화면 캡처/스크린샷	ˈskɹinˌʃɑt		I took a screenshot of the map.	지도 화면을 캡처했어요.	화면을 캡처할 때 take a screenshot이라고 해요.
-2	기술	명사	wallpaper	배경 화면/바탕 화면	ˈwɔlˌpeɪpɚ		I set this photo as my wallpaper.	이 사진을 배경 화면으로 설정했어요.	set A as B는 A를 B로 설정한다는 뜻이에요.
-2	기술	명사	brightness	밝기	ˈbɹaɪtnəs		How do I turn down the brightness?	화면 밝기를 어떻게 낮추나요?	밝기를 올리려면 turn up을 써요.	screen brightness 화면 밝기
-2	기술	명사	mode	모드/방식	moʊd		Is your phone in airplane mode?	휴대폰이 비행기 모드인가요?	어떤 설정으로 작동 중인지 in 뒤에 넣어요.	in dark mode 다크 모드로
-2	기술	명사	font	글꼴/폰트	fɑnt		I changed the font but kept the layout.	글꼴만 바꾸고 배치는 그대로 뒀어요.	글꼴의 크기는 font size라고 해요.
-2	기술	명사	layout	배치/레이아웃	ˈleɪˌaʊt		I changed the font but kept the layout.	글꼴만 바꾸고 배치는 그대로 뒀어요.
-2	기술	명사	clipboard	클립보드/임시 저장 영역	ˈklɪpˌbɔɹd		I copied the link to the clipboard.	링크를 클립보드에 복사했어요.	복사해 둔 내용을 붙여 넣을 때는 paste를 써요.
-2	기술	명사	router	공유기/라우터	ˈɹaʊtɚ		The router is next to the TV.	공유기는 TV 옆에 있어요.	기기들을 네트워크에 연결해 주는 장치예요.	a wireless router 무선 공유기
-2	기술	명사	projector	프로젝터/영사기	pɹəˈdʒɛktɚ		Can you connect my laptop to the projector?	제 노트북을 프로젝터에 연결해 줄 수 있어요?	connect A to B는 A를 B에 연결한다는 뜻이에요.
-2	기술	명사	spreadsheet	스프레드시트/표 계산 문서	ˈspɹɛdˌʃit		I put the travel costs in a spreadsheet.	여행 경비를 스프레드시트에 입력했어요.	행과 열로 나뉜 표에 자료를 입력하고 계산할 수 있어요.
-2	직장	명사	binder	바인더/서류철	ˈbaɪndɚ		Keep these forms in the blue binder.	이 서류들은 파란 서류철에 보관하세요.	종이에 구멍을 뚫어 고리로 묶어 두는 서류철을 가리켜요.
-2	직장	명사	kit	도구 세트/키트/용품 세트	kɪt		I keep a small tool kit in the car.	차에 작은 공구 세트를 두고 다녀요.	특정 용도에 맞게 모아 둔 물건들을 가리켜요.	a first aid kit 구급상자
-2	직장	명사	registration	등록/접수	ˌɹɛdʒɪˈstɹeɪʃən		Registration starts at nine.	접수는 아홉 시에 시작해요.	행사 등록은 registration for 뒤에 행사 이름을 붙여요.
-2	직장	명사	shipment	발송/배송/화물	ˈʃɪpmənt		Our first shipment arrived this morning.	오늘 아침에 첫 배송 물량이 도착했어요.	한 번에 보내는 물건들을 통틀어 말할 때도 써요.	track a shipment 배송을 조회하다
-2	직장	명사	kickoff	시작/착수	ˈkɪˌkɔf		The project kickoff is next Monday.	프로젝트 시작일은 다음 주 월요일이에요.	명사는 kickoff 한 단어로 쓰고 시작한다는 동작은 kick off로 띄어 써요.
-2	직장	명사	follow-up	후속 조치/추가 확인	ˈfɑloʊˌʌp		Let's schedule a follow-up for next week.	다음 주에 후속 일정을 잡죠.	처음 만남이나 조치 뒤에 이어지는 일을 말해요.	a follow-up meeting 후속 회의
-2	직장	명사	coworker	직장 동료/동료	ˈkoʊˌwɝkɚ		A coworker showed me around the office.	직장 동료가 사무실을 안내해 줬어요.	함께 일하는 사람을 가리켜요.	a former coworker 예전 직장 동료
-2	직장/사회	명사	claim	주장/단언	kleɪm	[["2","직장/사회","명사","주장/단언","근거가 있는지 검토할 내용","What evidence supports that claim?","그 주장을 뒷받침하는 근거가 뭔가요?",""],["3","쇼핑/직장","명사","청구/청구서/청구권","피해 보상을 위한 서류","I filed an insurance claim.","보험금을 청구했어요.",""],["3","사회","동사","주장하다/단언하다","사실임을 내세울 때","They claim the report is accurate.","그들은 그 보고서가 정확하다고 주장해요.",""],["3","여행/쇼핑","동사","찾다/수령하다/되찾다","수하물을 돌려받을 때","Where can I claim my bags?","어디서 짐을 찾을 수 있나요?",""],["3","직장/여행","동사","청구하다/비용을 신청하다/요청하다","회사에 출장비를 돌려받기 위한 서류를 낼 때","How do I claim my travel expenses?","출장 경비는 어떻게 청구하나요?",""]]
-2	직장/학교	명사	figure	수치/숫자	ˈfɪɡjɚ	[["2","직장/학교","명사","수치/숫자","통계 표를 읽을 때","That figure includes tax.","그 수치에는 세금이 포함돼요.",""],["3","사회","명사","인물/유명 인사","특정 분야에서 큰 역할을 한 사람","She was a key figure in the movement.","그녀는 그 운동의 핵심 인물이었어요.",""],["3","학교","명사","그림/도표/도형","교과서에서 번호를 붙인 자료","Look at the figure below.","아래 그림을 보세요.",""],["3","일상","동사","생각하다/판단하다/짐작하다","미국식 대화에서 나름대로 내린 결론","I figure we have an hour left.","한 시간 정도 남은 것 같아요.",""]]
+2	기술	명사	PDF	피디에프/휴대용 문서 형식/PDF 파일/피디에프 파일	ˌpiˌdiˈɛf		Could you send it as a PDF?	그걸 PDF 파일로 보내 주시겠어요?	파일 형식을 말할 때 as a PDF라고 해요.	save as a PDF PDF로 저장하다
+2	기술	명사	QR	큐알/빠른 응답/큐알 코드	ˌkjuˈɑɹ		Scan the QR code to see the menu.	메뉴를 보려면 QR 코드를 스캔하세요.	QR은 Quick Response의 머리글자예요. 보통 뒤에 code를 붙여요.
+2	기술	명사	screenshot	화면 캡처/스크린샷/화면 갈무리/화면 캡쳐/캡처 화면/스크린 캡처	ˈskɹinˌʃɑt		I took a screenshot of the map.	지도 화면을 캡처했어요.	화면을 캡처할 때 take a screenshot이라고 해요.
+2	기술	명사	wallpaper	배경 화면/바탕 화면/배경 이미지	ˈwɔlˌpeɪpɚ		I set this photo as my wallpaper.	이 사진을 배경 화면으로 설정했어요.	set A as B는 A를 B로 설정한다는 뜻이에요.
+2	기술	명사	brightness	밝기/화면 밝기/밝은 정도	ˈbɹaɪtnəs		How do I turn down the brightness?	화면 밝기를 어떻게 낮추나요?	밝기를 올리려면 turn up을 써요.	screen brightness 화면 밝기
+2	기술	명사	mode	모드/방식/작동 방식/작동 모드/설정 모드	moʊd		Is your phone in airplane mode?	휴대폰이 비행기 모드인가요?	어떤 설정으로 작동 중인지 in 뒤에 넣어요.	in dark mode 다크 모드로
+2	기술	명사	font	글꼴/폰트/글자체/서체	fɑnt		I changed the font but kept the layout.	글꼴만 바꾸고 배치는 그대로 뒀어요.	글꼴의 크기는 font size라고 해요.
+2	기술	명사	layout	배치/레이아웃/구성/배치 방식/화면 배치	ˈleɪˌaʊt		I changed the font but kept the layout.	글꼴만 바꾸고 배치는 그대로 뒀어요.
+2	기술	명사	clipboard	클립보드/임시 저장 영역/임시 보관함/복사한 내용을 보관하는 곳	ˈklɪpˌbɔɹd		I copied the link to the clipboard.	링크를 클립보드에 복사했어요.	복사해 둔 내용을 붙여 넣을 때는 paste를 써요.
+2	기술	명사	router	공유기/라우터/인터넷 공유기	ˈɹaʊtɚ		The router is next to the TV.	공유기는 TV 옆에 있어요.	기기들을 네트워크에 연결해 주는 장치예요.	a wireless router 무선 공유기
+2	기술	명사	projector	프로젝터/영사기/빔 프로젝터/투사기	pɹəˈdʒɛktɚ		Can you connect my laptop to the projector?	제 노트북을 프로젝터에 연결해 줄 수 있어요?	connect A to B는 A를 B에 연결한다는 뜻이에요.
+2	기술	명사	spreadsheet	스프레드시트/표 계산 문서/표 계산 프로그램/전자 계산표/전자식 계산표/표 계산 시트	ˈspɹɛdˌʃit		I put the travel costs in a spreadsheet.	여행 경비를 스프레드시트에 입력했어요.	행과 열로 나뉜 표에 자료를 입력하고 계산할 수 있어요.
+2	직장	명사	binder	바인더/서류철/문서철	ˈbaɪndɚ		Keep these forms in the blue binder.	이 서류들은 파란 서류철에 보관하세요.	종이에 구멍을 뚫어 고리로 묶어 두는 서류철을 가리켜요.
+2	직장	명사	kit	도구 세트/키트/용품 세트/세트/도구 모음/장비 세트	kɪt		I keep a small tool kit in the car.	차에 작은 공구 세트를 두고 다녀요.	특정 용도에 맞게 모아 둔 물건들을 가리켜요.	a first aid kit 구급상자
+2	직장	명사	registration	등록/접수/등록 신청/신청	ˌɹɛdʒɪˈstɹeɪʃən		Registration starts at nine.	접수는 아홉 시에 시작해요.	행사 등록은 registration for 뒤에 행사 이름을 붙여요.
+2	직장	명사	shipment	발송/배송/화물/배송 물량/선적/발송물/배송 물품	ˈʃɪpmənt		Our first shipment arrived this morning.	오늘 아침에 첫 배송 물량이 도착했어요.	한 번에 보내는 물건들을 통틀어 말할 때도 써요.	track a shipment 배송을 조회하다
+2	직장	명사	kickoff	시작/착수/출범/시작일/킥오프	ˈkɪk.ɑf		The project kickoff is next Monday.	프로젝트 시작일은 다음 주 월요일이에요.	명사는 kickoff 한 단어로 쓰고 시작한다는 동작은 kick off로 띄어 써요.
+2	직장	명사	follow-up	후속 조치/추가 확인/후속 일정/추후 조치/후속 확인/후속 작업/추후 확인	ˈfɑloʊˌʌp		Let's schedule a follow-up for next week.	다음 주에 후속 일정을 잡죠.	처음 만남이나 조치 뒤에 이어지는 일을 말해요.	a follow-up meeting 후속 회의
+2	직장	명사	coworker	직장 동료/동료/회사 동료/같이 일하는 사람	ˈkoʊˌwɝkɚ		A coworker showed me around the office.	직장 동료가 사무실을 안내해 줬어요.	함께 일하는 사람을 가리켜요.	a former coworker 예전 직장 동료
+2	직장/사회	명사	claim	주장/단언/주장하는 내용	kleɪm	[["2","직장/사회","명사","주장/단언/주장하는 내용","근거가 있는지 검토할 내용","What evidence supports that claim?","그 주장을 뒷받침하는 근거가 뭔가요?",""],["3","쇼핑/직장","명사","청구/청구서/청구권","피해 보상을 위한 서류","I filed an insurance claim.","보험금을 청구했어요.",""],["3","사회","동사","주장하다/단언하다","사실임을 내세울 때","They claim the report is accurate.","그들은 그 보고서가 정확하다고 주장해요.",""],["3","여행/쇼핑","동사","찾다/수령하다/되찾다","수하물을 돌려받을 때","Where can I claim my bags?","어디서 짐을 찾을 수 있나요?",""],["3","직장/여행","동사","청구하다/비용을 신청하다/요청하다","회사에 출장비를 돌려받기 위한 서류를 낼 때","How do I claim my travel expenses?","출장 경비는 어떻게 청구하나요?",""]]
+2	직장/학교	명사	figure	수치/숫자/금액/액수	ˈfɪɡjɚ	[["2","직장/학교","명사","수치/숫자/금액/액수","계산서에 적힌 값을 확인할 때","That figure includes tax.","그 금액에는 세금이 포함돼요.",""],["3","사회","명사","인물/유명 인사","특정 분야에서 큰 역할을 한 사람","She was a key figure in the movement.","그녀는 그 운동의 핵심 인물이었어요.",""],["3","학교","명사","그림/도표/도형","교과서에서 번호를 붙인 자료","Look at the figure below.","아래 그림을 보세요.",""],["3","일상","동사","생각하다/판단하다/짐작하다","미국식 대화에서 나름대로 내린 결론","I figure we have an hour left.","한 시간 정도 남은 것 같아요.",""]]
 3	직장	명사	technician	기술자/기사	tɛkˈnɪʃən		An experienced technician can fix this in an hour.	경험이 많은 기술자라면 한 시간 안에 이걸 고칠 수 있어요.
 3	직장/사회	명사	representative	대표/대표자/대리인	ˌɹɛpɹəˈzɛntətɪv	[["3","직장/사회","명사","대표/대표자/대리인","단체를 대신해 의견을 전하는 사람","Each team chose a representative.","각 팀에서 대표를 한 명씩 뽑았어요.",""],["3","직장/쇼핑","명사","담당자/직원","제품을 파는 회사에 연락할 때","Could I speak to a sales representative?","영업 담당자와 통화할 수 있을까요?",""],["4","학교/사회","형용사","대표적인/전형적인","표본이 전체의 특성을 잘 보여 주는지 물을 때","Is this sample representative of the whole class?","이 표본은 학급 전체를 잘 대표하나요?",""]]
 3	직장	명사	copywriter	광고 문안 작성자/카피라이터	ˈkɑpiˌɹaɪtɚ		The copywriter came up with a new slogan.	카피라이터가 새 광고 문구를 생각해 냈어요.
@@ -4302,12 +4302,12 @@
 1	직장	명사	florist	꽃집 주인/플로리스트	ˈflɑɹɪst		The florist put roses in the storefront window.	꽃집 주인이 가게 앞 유리창 안쪽에 장미를 놓았어요.
 1	직장	명사	hairdresser	미용사/헤어 디자이너	ˈhɛɹˌdɹɛsɚ		My hairdresser works near the station.	제 머리를 해 주는 미용사는 역 근처에서 일해요.
 1	직장	명사	diver	잠수부/다이버	ˈdaɪvɚ		The diver took photos underwater.	잠수부가 물속에서 사진을 찍었어요.	underwater는 ‘물속에서’라는 뜻이에요.
-2	직장	명사	veterinarian	수의사	ˌvɛtɹəˈnɛɹiən		My sister wants to be a veterinarian.	제 여동생은 수의사가 되고 싶어 해요.	일상 대화에서는 vet이라고 줄여 부르기도 해요.
-2	직장	명사	plumber	배관공	ˈplʌmɚ		We called a plumber to fix the sink.	싱크대를 고치려고 배관공을 불렀어요.	철자 가운데 b는 소리 내지 않아요.
-2	직장	명사	electrician	전기 기사/전기 기술자	ɪlɛkˈtɹɪʃən		The electrician checked the wires.	전기 기사가 전선을 점검했어요.	전기 설비를 설치하고 수리하는 사람을 말해요.
-2	직장	명사	interpreter	통역사/통역자	ˌɪnˈtɝpɹətɚ		We need an interpreter for the meeting.	회의에 통역사가 필요해요.	말로 전하는 사람은 interpreter, 글을 옮기는 사람은 translator라고 해요.
-2	직장	명사	attendant	안내원/승무원	əˈtɛndənt		The flight attendant helped me find my seat.	승무원이 제 자리를 찾아줬어요.	flight attendant는 비행기 안에서 승객을 돕는 승무원이에요.
-2	직장	명사	construction	건설/공사	kənˈstɹʌkʃən		The new library is under construction.	새 도서관은 공사 중이에요.	under construction을 한 덩어리로 익혀 두세요.
+2	직장	명사	veterinarian	수의사	ˌvɛtɚɪˈnɛɹiən		My sister wants to be a veterinarian.	제 여동생은 수의사가 되고 싶어 해요.	일상 대화에서는 vet이라고 줄여 부르기도 해요.
+2	직장	명사	plumber	배관공/배관 기사/배관 기술자/수도 배관공	ˈplʌmɚ		We called a plumber to fix the sink.	싱크대를 고치려고 배관공을 불렀어요.	철자 가운데 b는 소리 내지 않아요.
+2	직장	명사	electrician	전기 기사/전기 기술자/전기공/전기 수리공	ɪlɛkˈtɹɪʃən		The electrician checked the wires.	전기 기사가 전선을 점검했어요.	전기 설비를 설치하고 수리하는 사람을 말해요.
+2	직장	명사	interpreter	통역사/통역자/통역	ɪnˈtɝpɹətɚ		We need an interpreter for the meeting.	회의에 통역사가 필요해요.	말이나 수어를 통역하는 사람은 interpreter, 글을 번역하는 사람은 translator라고 해요.
+2	직장	명사	attendant	안내원/승무원/안내 직원/서비스 직원	əˈtɛndənt		The flight attendant helped me find my seat.	승무원이 제 좌석을 찾는 걸 도와줬어요.	flight attendant는 비행기 안에서 승객을 돕는 승무원이에요.
+2	직장	명사	construction	건설/공사/건축/건설 공사/시공	kənˈstɹʌkʃən		The new library is under construction.	새 도서관은 공사 중이에요.	under construction을 한 덩어리로 익혀 두세요.
 3	직장	형용사	experienced	경험이 많은/경험이 풍부한/숙련된	ɪkˈspɪɹiənst		An experienced technician can fix this in an hour.	경험이 많은 기술자라면 한 시간 안에 이걸 고칠 수 있어요.	경험이 풍부한 분야는 experienced in 뒤에 붙여요.
 3	직장	형용사	hectic	정신없이 바쁜/분주한	ˈhɛktɪk		Things get hectic around lunchtime.	점심시간쯤이면 정신없이 바빠져요.
 3	직장	형용사	work-life	일과 삶의/직장과 개인 생활의	ˈwɝkˌlaɪf		I switched jobs for a better work-life balance.	일과 삶의 균형을 더 잘 맞추려고 이직했어요.
@@ -4322,12 +4322,12 @@
 1	쇼핑	명사	tote	토트백/손가방	toʊt		I use this tote for grocery shopping.	저는 장을 보러 갈 때 이 가방을 써요.
 1	쇼핑	명사	grocery	식료품	ˈɡɹoʊsɚi		I use this tote for grocery shopping.	저는 장을 보러 갈 때 이 가방을 써요.
 1	쇼핑	명사	shopping	쇼핑/장보기	ˈʃɑpɪŋ		I use this tote for grocery shopping.	저는 장을 보러 갈 때 이 가방을 써요.
-2	쇼핑	명사	blazer	블레이저/재킷	ˈbleɪzɚ		He wore a blazer over a black turtleneck.	그는 검은 목폴라 위에 블레이저를 입었어요.	다른 옷 위에 겹쳐 입을 때 over로 두 옷을 이어요.
-2	쇼핑	명사	turtleneck	목폴라/터틀넥	ˈtɝtəlˌnɛk		He wore a blazer over a black turtleneck.	그는 검은 목폴라 위에 블레이저를 입었어요.
-2	쇼핑	명사	windbreaker	바람막이/방풍 재킷	ˈwɪndˌbɹeɪkɚ		Pack a windbreaker for the boat trip.	배를 타러 갈 때 입을 바람막이를 챙겨요.	바람을 막아 주는 얇은 겉옷이에요.
-2	쇼핑	명사	electronics	전자 제품/전자 기기	ˌɪˌlɛkˈtɹɑnɪks		Where's the electronics department?	전자 제품 매장은 어디에 있나요?	여러 종류의 전자 기기를 통틀어 말할 때 써요.
-2	쇼핑	동사	gift-wrap	선물용으로 포장하다/선물 포장하다	ˈɡɪftˌɹæp		Could you gift-wrap this for me?	이거 선물용으로 포장해 주시겠어요?	물건을 사면서 포장을 부탁할 때 써요.	Is gift wrapping free? 선물 포장은 무료인가요?
-2	쇼핑	형용사	sporting	스포츠용의/스포츠와 관련된	ˈspɔɹtɪŋ		We bought the ball at a sporting goods store.	우리는 스포츠용품점에서 그 공을 샀어요.	sporting goods는 운동할 때 쓰는 용품을 통틀어 가리켜요.
+2	쇼핑	명사	blazer	블레이저/재킷/정장 재킷/블레이저 재킷	ˈbleɪzɚ		He wore a blazer over a black turtleneck.	그는 검은 목폴라 위에 블레이저를 입었어요.	옷을 겹쳐 입을 때는 over 뒤에 먼저 입은 옷을 써요.
+2	쇼핑	명사	turtleneck	목폴라/터틀넥/목이 올라오는 옷/목이 긴 스웨터/폴라티	ˈtɝtəlˌnɛk		He wore a blazer over a black turtleneck.	그는 검은 목폴라 위에 블레이저를 입었어요.
+2	쇼핑	명사	windbreaker	바람막이/방풍 재킷/바람막이 재킷/방풍복	ˈwɪndˌbɹeɪkɚ		Pack a windbreaker for the boat trip.	배를 타러 갈 때 입을 바람막이를 챙겨요.	바람을 막아 주는 얇은 겉옷이에요.
+2	쇼핑	명사	electronics	전자 제품/전자 기기/전자제품류/전자 용품	ɪˌlɛkˈtɹɑnɪks		Where's the electronics department?	전자 제품 매장은 어디에 있나요?	여러 종류의 전자 기기를 통틀어 말할 때 써요.
+2	쇼핑	동사	gift-wrap	선물용으로 포장하다/선물 포장하다/선물로 포장하다/선물용 포장을 하다	ˈɡɪftˌɹæp		Could you gift-wrap this for me?	이거 선물용으로 포장해 주시겠어요?	물건을 사면서 포장을 부탁할 때 써요.	Is gift wrapping free? 선물 포장은 무료인가요?
+2	쇼핑	형용사	sporting	스포츠용의/스포츠와 관련된/스포츠의/운동용의/운동용/스포츠용	ˈspɔɹtɪŋ		We bought the ball at a sporting goods store.	우리는 스포츠용품점에서 그 공을 샀어요.	sporting goods는 운동할 때 쓰는 용품을 통틀어 가리켜요.
 1	취미	명사	hockey	하키	ˈhɑki		They play hockey after school.	그들은 방과 후에 하키를 해요.
 1	취미	명사	badminton	배드민턴	ˈbædˌmɪntən		May I borrow your badminton racket?	배드민턴 라켓 좀 빌려도 돼요?
 1	취미	명사	softball	소프트볼	ˈsɔftˌbɔl		My daughter plays softball after school.	제 딸은 방과 후에 소프트볼을 해요.
@@ -4343,43 +4343,43 @@
 1	취미	명사	karaoke	노래방/가라오케	ˌkɛɹiˈoʊki		We went to a karaoke room after dinner.	저녁을 먹고 노래방에 갔어요.
 1	취미	명사	seashell	조개껍데기/조개껍질	ˈsiˌʃɛl		I found a pink seashell on the beach.	해변에서 분홍색 조개껍데기를 발견했어요.
 1	취미	명사	wildflower	야생화/들꽃	ˈwaɪldˌflaʊɚ		Wildflowers grow on the hill.	언덕에 들꽃이 자라요.
-2	취미	명사	pickleball	피클볼	ˈpɪkəlˌbɔl		We play pickleball on Saturday mornings.	우리는 토요일 아침마다 피클볼을 쳐요.	on Saturday mornings처럼 요일과 시간대에 복수형을 붙여 규칙적인 일정을 말할 수 있어요.
+2	취미	명사	pickleball	피클볼	ˈpɪkəlˌbɔl		We play pickleball on Saturday mornings.	우리는 토요일 아침마다 피클볼을 쳐요.	매주 같은 시간대에 하는 일은 on Saturday mornings처럼 시간대를 복수형으로 써요.
 2	취미	명사	squash	스쿼시	skwɑʃ		Do you want to play squash after work?	퇴근하고 스쿼시 치러 갈래요?	스포츠 이름 앞에는 보통 관사를 붙이지 않아요.
-2	취미	명사	pottery	도자기/도예	ˈpɑtɚi		I made a bowl in pottery class.	도예 수업에서 그릇을 하나 만들었어요.	완성된 도자기나 도자기를 만드는 활동 모두 가리킬 수 있어요.
-2	취미	명사	kayaking	카약 타기	ˈkaɪˌækɪŋ		Let's go kayaking on the lake.	호수에서 카약 타자.	go kayaking은 카약을 타러 가자는 말에 자주 써요.
-2	취미	명사	canoeing	카누 타기	kəˈnuɪŋ		It was my first time canoeing.	카누를 타 본 건 처음이었어요.	my first time 뒤에 동명사를 이어서 처음 해 본 활동을 말해요.
-2	취미	명사	horseback	말 등/말의 등	ˈhɔɹsˌbæk		We rode through the forest on horseback.	우리는 말을 타고 숲을 지나갔어요.	on horseback은 말을 타고 있다는 뜻이에요.	go horseback riding 승마하러 가다
-2	취미	명사	watercolor	수채화/수채 물감	ˈwɔtɚˌkʌlɚ		She painted the harbor in watercolor.	그녀는 항구를 수채화로 그렸어요.	물감이나 화법을 얘기할 때 in을 쓸 수 있어요.
-2	취미	명사	origami	종이접기	ˌɔɹiˈɡɑˌmi		Can you make an origami bird?	종이로 새를 접을 수 있어요?	종이접기로 만든 것을 말하려면 origami 뒤에 물건 이름을 붙여요.
+2	취미	명사	pottery	도자기/도예/도기/도자기 공예	ˈpɑtɚi		I made a bowl in pottery class.	도예 수업에서 그릇을 하나 만들었어요.	완성된 도자기나 도자기를 만드는 활동 모두 가리킬 수 있어요.
+2	취미	명사	kayaking	카약 타기/카약/카약 타는 것	ˈkaɪˌækɪŋ		Let's go kayaking on the lake.	호수에서 카약 타자.	go kayaking은 카약을 타러 간다는 뜻이에요.
+2	취미	명사	canoeing	카누 타기/카누/카누 타는 것	kəˈnuɪŋ		It was my first time canoeing.	카누를 타 본 건 처음이었어요.	my first time 뒤에 동명사를 이어서 처음 해 본 활동을 말해요.
+2	취미	명사	horseback	말 등/말의 등/말의 등 위	ˈhɔɹsˌbæk		We rode through the forest on horseback.	우리는 말을 타고 숲을 지나갔어요.	on horseback은 말을 타고 있다는 뜻이에요.	go horseback riding 승마하러 가다
+2	취미	명사	watercolor	수채화/수채 물감/수채화 물감	ˈwɔtɚˌkʌlɚ		She painted the harbor in watercolor.	그녀는 항구를 수채화로 그렸어요.	물감이나 화법을 얘기할 때 in을 쓸 수 있어요.
+2	취미	명사	origami	종이접기	ˌɔɹɪˈɡɑmi		Can you make an origami bird?	종이로 새를 접을 수 있어요?	종이접기로 만든 것을 말하려면 origami 뒤에 물건 이름을 붙여요.
 2	취미	명사	Pilates	필라테스	pɪˈlɑtiz		I take a Pilates class twice a week.	저는 일주일에 두 번 필라테스 수업을 들어요.	운동 이름 Pilates는 첫 글자를 대문자로 써요.
-2	취미	명사	jewelry	보석류/장신구	ˈdʒuəlɹi		My aunt makes her own jewelry.	이모는 직접 장신구를 만들어요.	여러 점을 가리켜도 jewelry에 보통 s를 붙이지 않아요.	a piece of jewelry 장신구 한 점
-2	취미	명사	push-up	팔굽혀펴기/팔 굽혀 펴기	ˈpʊˌʃʌp		We did ten push-ups and twenty squats.	우리는 팔굽혀펴기 열 번과 스쿼트 스무 번을 했어요.	운동을 몇 번 했는지 말할 때는 do 뒤에 횟수를 붙여요.
-2	취미	명사	squat	스쿼트/쪼그려 앉기	skwɑt		We did ten push-ups and twenty squats.	우리는 팔굽혀펴기 열 번과 스쿼트 스무 번을 했어요.
-2	취미	명사	darts	다트 놀이/다트	dɑɹts		How about a game of darts?	다트 한 판 어때요?	한 경기를 제안할 때 a game of 뒤에 종목을 써요.
-2	취미	명사	birdwatching	조류 관찰/탐조	ˈbɝdˌwɑtʃɪŋ		We went birdwatching before breakfast.	우리는 아침 식사 전에 새를 관찰하러 갔어요.	자연 속에서 새를 찾아 관찰하는 취미예요.
-2	취미	명사	stargazing	별 관찰/천체 관측	ˈstɑɹˌɡeɪzɪŋ		Tonight is perfect for stargazing.	오늘 밤은 별 보기에 딱 좋아요.	perfect for 뒤에 그날 하기 좋은 활동을 넣어요.
-2	취미	명사	riddle	수수께끼/퍼즐	ˈɹɪdəl		Can you solve this riddle?	이 수수께끼를 풀 수 있어요?	수수께끼를 풀 때 solve를 써요.
-2	취미	명사	trivia	잡학/퀴즈 상식	ˈtɹɪviə		My brother knows a lot of movie trivia.	오빠는 영화에 관한 잡다한 상식을 많이 알아요.	movie trivia처럼 관심 분야를 앞에 붙여 말할 수 있어요.
-2	취미	명사	rink	스케이트장/링크	ɹɪŋk		Meet me at the ice rink at noon.	정오에 스케이트장에서 만나요.	얼음 위에서 스케이트를 타는 곳은 ice rink라고 해요.
-2	취미	명사	alley	골목/골목길	ˈæli		We found a bakery in a narrow alley.	좁은 골목에서 빵집을 하나 발견했어요.	건물 사이로 난 좁은 길을 말해요. bowling alley는 볼링장이라는 뜻이에요.
-2	취미	명사	arena	경기장/공연장	ɚˈinə		Fans waited outside the arena.	팬들은 경기장 밖에서 기다렸어요.	경기나 공연이 열리고 주위에 관중석이 있는 큰 공간이에요.
+2	취미	명사	jewelry	보석류/장신구/보석/액세서리/귀금속/주얼리	ˈdʒuəlɹi		My aunt makes her own jewelry.	이모는 직접 장신구를 만들어요.	여러 점을 가리켜도 jewelry에 보통 s를 붙이지 않아요.	a piece of jewelry 장신구 한 점
+2	취미	명사	push-up	팔굽혀펴기/팔 굽혀 펴기/푸시업/푸쉬업	ˈpʊʃ.ʌp		We did ten push-ups and twenty squats.	우리는 팔굽혀펴기 열 번과 스쿼트 스무 번을 했어요.	운동을 몇 번 했는지 말할 때는 do 뒤에 횟수를 붙여요.
+2	취미	명사	squat	스쿼트/쪼그려 앉기/스쿼트 운동	skwɑt		We did ten push-ups and twenty squats.	우리는 팔굽혀펴기 열 번과 스쿼트 스무 번을 했어요.
+2	취미	명사	darts	다트 놀이/다트/다트 게임	dɑɹts		How about a game of darts?	다트 한 판 어때요?	한 경기를 제안할 때 a game of 뒤에 종목을 써요.
+2	취미	명사	birdwatching	조류 관찰/탐조/새 관찰/새 구경/새를 관찰하는 일	ˈbɝdˌwɑtʃɪŋ		We went birdwatching before breakfast.	우리는 아침 식사 전에 새를 관찰하러 갔어요.	자연 속에서 새를 찾아 관찰하는 취미예요.
+2	취미	명사	stargazing	별 관찰/천체 관측/별 보기/별 관측/별 구경	ˈstɑɹˌɡeɪzɪŋ		Tonight is perfect for stargazing.	오늘 밤은 별 보기에 딱 좋아요.	perfect for 뒤에 그날 하기 좋은 활동을 넣어요.
+2	취미	명사	riddle	수수께끼/퍼즐/수수께끼 문제	ˈɹɪdəl		Can you solve this riddle?	이 수수께끼를 풀 수 있어요?	수수께끼를 풀 때 solve를 써요.
+2	취미	명사	trivia	잡학/퀴즈 상식/잡다한 지식/잡다한 상식/잡학 지식/자질구레한 상식	ˈtɹɪviə		My brother knows a lot of movie trivia.	오빠는 영화에 관한 잡다한 상식을 많이 알아요.	movie trivia처럼 관심 분야를 앞에 붙여 말할 수 있어요.
+2	취미	명사	rink	스케이트장/링크/스케이트 링크/아이스 링크/빙상장	ɹɪŋk		Meet me at the ice rink at noon.	정오에 스케이트장에서 만나요.	얼음 위에서 스케이트를 타는 곳은 ice rink라고 해요.
+2	취미	명사	alley	골목/골목길/좁은 골목길	ˈæli		We found a bakery in a narrow alley.	좁은 골목에서 빵집을 하나 발견했어요.	건물 사이로 난 좁은 길을 말해요. bowling alley는 볼링장이라는 뜻이에요.
+2	취미	명사	arena	경기장/공연장/실내 경기장	əˈɹinə		Fans waited outside the arena.	팬들은 경기장 밖에서 기다렸어요.	경기나 공연이 열리고 주위에 관중석이 있는 큰 공간이에요.
 1	일상	명사	bench	벤치/긴 의자	bɛntʃ		I jog to that bench and back.	저 벤치까지 가볍게 뛰었다가 돌아와요.
 1	일상	명사	dresser	서랍장/화장대	ˈdɹɛsɚ		My socks are in the dresser.	제 양말은 서랍장에 있어요.
 1	일상	명사	maker	만드는 사람/제조기/제조사	ˈmeɪkɚ		The maker of this guitar lives nearby.	이 기타를 만든 사람은 근처에 살아요.
 1	일상	명사	cooker	조리 기구/취사기/조리기/취사 도구	ˈkʊkɚ		I left the rice in the rice cooker.	밥을 밥솥에 두었어요.
 1	일상	명사	purifier	정화기/청정기	ˈpjʊɹəˌfaɪɚ		Can you turn on the air purifier?	공기청정기를 켜 줄래요?
-2	여행/취미	명사	aquarium	수족관/아쿠아리움	əˈkwɛɹiəm	[["2","여행/취미","명사","수족관/아쿠아리움","해양 동물을 보러 가는 관광지","We spent the afternoon at the aquarium.","수족관에서 오후를 보냈어요.",""],["2","일상/취미","명사","어항/수조","집에서 물고기를 키울 때","I keep two fish in a small aquarium.","작은 어항에서 물고기 두 마리를 길러요.",""]]
-2	여행	명사	planetarium	천체 투영관/천문관	ˌplænəˈtɛɹiəm		We saw a star show at the planetarium.	우리는 천체 투영관에서 별자리 영상을 봤어요.	돔 천장에 별과 행성의 모습을 비춰 보여 주는 시설이에요.
+2	여행/취미	명사	aquarium	수족관/아쿠아리움/해양 수족관	əˈkwɛɹiəm	[["2","여행/취미","명사","수족관/아쿠아리움/해양 수족관","해양 동물을 보러 가는 관광지","We spent the afternoon at the aquarium.","수족관에서 오후를 보냈어요.",""],["2","일상/취미","명사","어항/수조/물고기 수조","집에서 물고기를 키울 때","I keep two fish in a small aquarium.","작은 어항에서 물고기 두 마리를 길러요.",""]]
+2	여행	명사	planetarium	천체 투영관/천문관/플라네타륨/천체관/천체 투영실	ˌplænəˈtɛɹiəm		We saw a star show at the planetarium.	우리는 천체 투영관에서 별자리 영상을 봤어요.	돔 천장에 별과 행성의 모습을 비춰 보여 주는 시설이에요.
 2	여행	명사	lighthouse	등대	ˈlaɪtˌhaʊs		The lighthouse is on a small island.	등대는 작은 섬에 있어요.	빛으로 배가 길을 찾도록 돕는 탑이에요.
 2	여행/취미	명사	bronze	청동	bɹɑnz	[["2","여행/취미","명사","청동","동상을 만들 때 쓰는 금속","The statue is made of bronze.","동상은 청동으로 만들었어요.",""],["3","취미","명사","동메달/동상","경기에서 3위를 했을 때 받는 상","Our team won bronze in the relay.","우리 팀은 계주에서 동메달을 땄어요.",""]]
-2	여행	형용사	royal	왕실의/왕의	ˈɹɔɪəl		Can we visit the royal palace today?	오늘 왕궁을 구경할 수 있나요?	royal family는 왕실 가족을 뜻해요.
-2	여행	형용사	folk	민속의/전통의	foʊk		They taught us a local folk dance.	그분들이 그 지역의 민속춤을 가르쳐 줬어요.	오래전부터 사람들에게 전해진 음악이나 춤 앞에 써요.	a folk song 민요
-2	여행	형용사	Italian	이탈리아의/이탈리아식의	ˌɪˈtæljən		We found a small Italian restaurant.	이탈리아 음식점을 하나 찾았는데 아담했어요.	나라 이름에서 나온 형용사는 첫 글자를 대문자로 써요.
-2	여행	형용사	double	두 사람용의/2인용의/더블의	ˈdʌbəl	[["2","여행","형용사","두 사람용의/2인용의/더블의","호텔에서 침대 크기를 설명할 때","We need a room with a double bed.","더블 침대가 있는 방이 필요해요.",""],["2","음식/일상","형용사","두 배의/두 배인","평소와 비교한 양","Use double the usual amount of water.","물을 평소의 두 배로 쓰세요.",""],["3","일상","형용사","이중의/두 겹의","겹친 층을 설명할 때","The box has a double layer of paper.","상자에는 종이가 두 겹으로 덧대어져 있어요.",""],["3","직장/사회","동사","두 배가 되다/두 배로 늘다/두 배로 늘리다","수치가 크게 늘어난 경우","The number of orders doubled in May.","5월에는 주문량이 두 배로 늘었어요.",""]]
+2	여행	형용사	royal	왕실의/왕의/왕가의/왕족의/왕실과 관련된	ˈɹɔɪəl		Can we visit the royal palace today?	오늘 왕궁을 구경할 수 있나요?	royal family는 왕실 가족을 뜻해요.
+2	여행	형용사	folk	민속의/전통의/민속적인/민간의/민속	foʊk		They taught us a local folk dance.	그분들이 우리에게 그 지역의 민속춤을 가르쳐 줬어요.	오래전부터 사람들에게 전해진 음악이나 춤 앞에 써요.	a folk song 민요
+2	여행	형용사	Italian	이탈리아의/이탈리아식의	ɪˈtæljən		We found a small Italian restaurant.	우리는 작은 이탈리아 음식점을 하나 찾았어요.	나라 이름에서 나온 형용사는 첫 글자를 대문자로 써요.
+2	여행	형용사	double	두 사람용의/2인용의/더블의/2인용/두 사람용/두 명이 쓰는	ˈdʌbəl	[["2","여행","형용사","두 사람용의/2인용의/더블의/2인용/두 사람용/두 명이 쓰는","호텔에서 침대 크기를 설명할 때","We need a room with a double bed.","더블 침대가 있는 방이 필요해요.",""],["2","음식/일상","형용사","두 배의/두 배인/갑절의/배가 되는/두 배","평소와 비교한 양","Use double the usual amount of water.","물을 평소의 두 배로 쓰세요.",""],["3","일상","형용사","이중의/두 겹의","겹친 층을 설명할 때","The box has a double layer of paper.","상자에는 종이가 두 겹으로 덧대어져 있어요.",""],["3","직장/사회","동사","두 배가 되다/두 배로 늘다/두 배로 늘리다","수치가 크게 늘어난 경우","The number of orders doubled in May.","5월에는 주문량이 두 배로 늘었어요.",""]]
 3	자연	형용사	marine	바다의/해양의	mɚˈin		Can you name the marine creature in this photo?	이 사진 속 바다 생물의 이름을 말할 수 있나요?
-2	감정	형용사	uneasy	불안한/마음이 편치 않은	əˈnizi		I felt uneasy about the sudden change.	갑작스러운 변화에 마음이 편치 않았어요.	무엇 때문에 불안한지 about 뒤에 말해요.
-2	감정	형용사	helpless	무력한/어찌할 수 없는	ˈhɛlpləs		I felt helpless when my friend started to cry.	친구가 울기 시작하자 어떻게 도와야 할지 몰라 무력감을 느꼈어요.	도와주고 싶지만 할 수 있는 게 없는 기분을 표현해요.
-2	감정	형용사	apologetic	미안해하는/사과하는	əˌpɑləˈdʒɛtɪk		She sounded apologetic on the phone.	통화할 때 그녀는 미안해하는 것 같았어요.	목소리에서 느껴지는 감정을 sound 뒤에 형용사로 이어요.
+2	감정	형용사	uneasy	불안한/마음이 편치 않은/마음이 불편한/불안하다/편치 않은/걱정되는	ʌnˈizi		I felt uneasy about the sudden change.	갑작스러운 변화에 마음이 편치 않았어요.	무엇 때문에 불안한지 about 뒤에 말해요.
+2	감정	형용사	helpless	무력한/어찌할 수 없는/무력하다/속수무책인/아무것도 할 수 없는/힘이 없는	ˈhɛlpləs		I felt helpless when my friend started to cry.	친구가 울기 시작하자 제가 해 줄 수 있는 게 없다고 느꼈어요.	도와주고 싶지만 할 수 있는 게 없는 기분을 표현해요.
+2	감정	형용사	apologetic	미안해하는/사과하는/미안한/사과의 뜻을 담은	əˌpɑləˈdʒɛtɪk		She sounded apologetic on the phone.	통화할 때 그녀는 미안해하는 것 같았어요.	목소리에서 느껴지는 감정은 sound 뒤에 형용사를 써서 표현해요.
 3	감정	형용사	flustered	당황한/허둥대는	ˈflʌstɚd		I got flustered and forgot my own phone number.	당황한 나머지 제 전화번호도 잊어버렸어요.
 3	감정	형용사	bewildered	어리둥절한/당혹한	bɪˈwɪldɚd		The new ticket machine left me completely bewildered.	새 발권기를 어떻게 쓰는 건지 도무지 모르겠더라고요.
 3	감정	형용사	skeptical	회의적인/의심하는	ˈskɛptəkəl		I was skeptical about the plan until I saw the numbers.	수치를 보기 전까지는 그 계획에 회의적이었어요.
@@ -4387,30 +4387,30 @@
 3	감정	명사	appreciation	감사/감사하는 마음/이해	əˌpɹiʃiˈeɪʃən		We wrote our coach a letter to show our appreciation.	감사의 마음을 전하려고 코치님께 편지를 썼어요.
 3	감정	명사	isolation	고립/격리	ˌaɪsəˈleɪʃən		Joining a walking group helped ease my sense of isolation.	걷기 모임에 나가면서 고립감이 조금 줄었어요.
 3	감정	명사	insecurity	불안감/불안정	ˌɪnsɪkˈjʊɹɪti		We talked about our insecurities over dinner.	저녁을 먹으며 각자 어떤 점에서 불안한지 이야기했어요.
-2	자연	형용사	mild	온화한/포근한/따뜻한	maɪld	[["2","자연","형용사","온화한/포근한/따뜻한","겨울 날씨가 많이 춥지 않을 때","We had a mild winter this year.","올해 겨울은 포근했어요.",""],["2","음식","형용사","순한/맵지 않은/자극적이지 않은","소스 맛을 설명할 때","Would you like mild or spicy sauce?","순한 소스와 매운 소스 중 어떤 걸 드릴까요?",""],["3","건강","형용사","가벼운/경미한/약한","증상의 정도를 말할 때","I have a mild headache.","두통이 조금 있어요.",""]]
-2	자연	형용사	breezy	산들바람이 부는	ˈbɹizi		It was a lovely, breezy afternoon.	기분 좋게 산들바람이 부는 오후였어요.	기분 좋게 바람이 부는 날에 쓸 수 있어요.
-2	자연	형용사	frosty	서리가 내린/싸늘한	ˈfɹɔsti		The grass was white on that frosty morning.	서리가 내린 그 아침엔 잔디가 하얬어요.	아침 풍경이나 유리창에 서리가 낀 모습을 표현해요.
-2	자연	형용사	overcast	흐린/구름이 잔뜩 낀	ˈoʊvɚˌkæst		The sky is overcast, but it's still warm.	하늘에 구름이 잔뜩 꼈지만 여전히 따뜻해요.	하늘 대부분이 구름에 가려진 상태를 말해요.
+2	자연	형용사	mild	온화한/포근한/따뜻한/온화하다/따뜻하다/포근하다/춥지 않은	maɪld	[["2","자연","형용사","온화한/포근한/따뜻한/온화하다/따뜻하다/포근하다/춥지 않은","겨울 날씨가 많이 춥지 않을 때","We had a mild winter this year.","올해 겨울은 포근했어요.",""],["2","음식","형용사","순한/맵지 않은/자극적이지 않은/순하다/맵지 않다/자극이 적은","소스 맛을 설명할 때","Would you like mild or spicy sauce?","순한 소스와 매운 소스 중 어떤 걸 드릴까요?",""],["3","건강","형용사","가벼운/경미한/약한","증상의 정도를 말할 때","I have a mild headache.","두통이 조금 있어요.",""]]
+2	자연	형용사	breezy	산들바람이 부는/바람이 살랑살랑 부는/바람이 부는/바람이 솔솔 부는	ˈbɹizi		It was a lovely, breezy afternoon.	기분 좋게 산들바람이 부는 오후였어요.	기분 좋게 바람이 부는 날에 쓸 수 있어요.
+2	자연	형용사	frosty	서리가 내린/싸늘한/서리 낀/서리가 낀/서리 내린/몹시 추운	ˈfɹɔsti		The grass was white on that frosty morning.	서리가 내린 그 아침엔 잔디가 하얬어요.	아침 풍경이나 유리창에 서리가 낀 모습을 표현해요.
+2	자연	형용사	overcast	흐린/구름이 잔뜩 낀/구름 낀/잔뜩 흐린/구름으로 뒤덮인/흐리다	ˈoʊvɚˌkæst		The sky is overcast, but it's still warm.	하늘에 구름이 잔뜩 꼈지만 여전히 따뜻해요.	하늘 대부분이 구름에 가려진 상태를 말해요.
 3	자연	형용사	muggy	후텁지근한/무더운	ˈmʌɡi		It was a muggy night, so we left the fan on.	후텁지근한 밤이라 선풍기를 켜 뒀어요.	덥고 습해서 불쾌할 때 쓰는 말이에요.
 3	자연	형용사	sweltering	푹푹 찌는/몹시 더운	ˈswɛltɚɪŋ		We stood in line for ice cream in the sweltering heat.	찌는 듯한 더위에 아이스크림을 사려고 줄을 섰어요.
 3	자연	형용사	hazy	안개가 낀/흐릿한/뿌연	ˈheɪzi		The mountains were barely visible in the hazy afternoon light.	오후 햇살에 주변이 뿌옇게 보여 산이 겨우 눈에 들어왔어요.
 3	자연	형용사	unsettled	변덕스러운/불안정한	ənˈsɛtəld		The weather looks unsettled for the rest of the week.	이번 주 남은 기간에는 날씨가 변덕스러울 것 같아요.
-2	건강	명사	workout	운동/운동 시간	ˈwɝˌkaʊt		I listen to music during my workout.	운동하는 동안 음악을 들어요.	운동 한 차례를 뜻하는 명사예요. 운동하다는 work out으로 띄어 써요.
-2	건강	명사	jaw	턱/아래턱	dʒɔ		My jaw hurts when I chew.	씹을 때 턱이 아파요.	입을 벌리거나 씹을 때 움직이는 턱을 말해요.
-2	건강	명사	cramp	경련/쥐	kɹæmp		I got a cramp in my leg.	다리에 쥐가 났어요.	어디에 쥐가 났는지 in 뒤에 말해요.
-2	건강	명사	heartburn	속쓰림/가슴 쓰림	ˈhɑɹtˌbɝn		I had heartburn last night.	어젯밤에 속이 쓰렸어요.	가슴 안쪽이 타는 듯 쓰린 느낌을 말할 때 써요.
-2	건강	명사	dizziness	어지러움/어지럼증	ˈdɪzinəs		The dizziness lasted a few minutes.	어지러움이 몇 분 동안 계속됐어요.	형용사로 말할 때는 I felt dizzy라고 해요.
-2	건강	명사	blister	물집	ˈblɪstɚ		My new shoes gave me a blister.	새 신발을 신었더니 물집이 생겼어요.	생긴 부위를 말할 때는 a blister on my heel처럼 써요.
+2	건강	명사	workout	운동/운동 시간/운동 한 차례/한 차례의 운동/트레이닝	ˈwɝ.kaʊt		I listen to music during my workout.	운동하는 동안 음악을 들어요.	한 차례의 운동을 뜻해요. 동사로 ‘운동하다’라고 할 때는 work out으로 띄어 써요.
+2	건강	명사	jaw	턱/아래턱/턱뼈	dʒɔ		My jaw hurts when I chew.	씹을 때 턱이 아파요.	입을 벌리거나 씹을 때 움직이는 턱을 말해요.
+2	건강	명사	cramp	경련/쥐/근육 경련/근육에 쥐가 남	kɹæmp		I got a cramp in my leg.	다리에 쥐가 났어요.	어디에 쥐가 났는지 in 뒤에 말해요.
+2	건강	명사	heartburn	속쓰림/가슴 쓰림/속이 쓰림/가슴이 쓰림	ˈhɑɹtˌbɝn		I had heartburn last night.	어젯밤에 속이 쓰렸어요.	가슴 안쪽이 타는 듯 쓰린 느낌을 말할 때 써요.
+2	건강	명사	dizziness	어지러움/어지럼증/현기증/어지럼/어지러운 증상	ˈdɪzinəs		The dizziness lasted a few minutes.	어지러움이 몇 분 동안 계속됐어요.	형용사로 말할 때는 I felt dizzy라고 해요.
+2	건강	명사	blister	물집/수포	ˈblɪstɚ		My new shoes gave me a blister.	새 신발을 신었더니 물집이 생겼어요.	생긴 부위를 말할 때는 a blister on my heel처럼 써요.
 2	일상	명사	blade	날/칼날	bleɪd		This knife has a very sharp blade.	이 칼은 날이 아주 날카로워요.	칼에서 실제로 자르는 부분을 말해요.	a razor blade 면도날
-2	자연	명사	cage	우리/새장	keɪdʒ		The bird flew out of its cage.	새가 새장에서 날아 나왔어요.	동물이 갇혀 있는 철창이나 새장 같은 공간을 뜻해요.
-2	건강	형용사	slight	약간의/가벼운	slaɪt		I have a slight headache.	머리가 조금 아파요.	slight는 정도가 가볍다는 뜻으로 명사 앞에 놓아요.
-2	건강	형용사	hoarse	목이 쉰/쉰 소리의	hɔɹs		My voice was hoarse after the concert.	공연이 끝나고 나니 목이 쉬었어요.	voice와 함께 쓰면 목소리가 거칠게 변했다는 뜻이에요.
-2	건강	형용사	stuffy	코가 막힌/막힌	ˈstʌfi	[["2","건강","형용사","코가 막힌/막힌","감기에 걸려 숨쉬기 불편할 때","It's hard to sleep with a stuffy nose.","코가 막히면 자기 힘들어요.",""],["3","일상","형용사","답답한/텁텁한/공기가 탁한","환기가 잘되지 않는 방","The room feels stuffy. Can I open a window?","방이 답답하네요. 창문 열어도 돼요?",""]]
-2	건강	형용사	runny	콧물이 나는/흐르는	ˈɹʌni		I have a runny nose today.	오늘 콧물이 나요.	콧물이 나면 a runny nose, 코가 막히면 a stuffy nose라고 해요.
-2	사회	명사	protection	보호/방호	pɹəˈtɛkʃən		This hat offers some protection from the sun.	이 모자는 햇빛을 어느 정도 막아 줘요.	무엇으로부터 보호하는지 from 뒤에 써요.
-2	사회	명사	youth	청소년/젊은이/청년/청년층	juθ	[["2","사회","명사","청소년/젊은이/청년/청년층","지역 내 젊은 세대를 가리킬 때","The city offers free classes for local youth.","시에서 지역 청소년을 대상으로 무료 수업을 열어요.",""],["3","일상","명사","젊은 시절/젊음/어린 시절/청춘","지나간 한 시기를 돌아볼 때","My grandmother spent her youth on an island.","할머니는 젊은 시절을 섬에서 보내셨어요.",""]]
-2	사회	명사	column	칼럼/기고문	ˈkɑləm	[["2","사회","명사","칼럼/기고문","신문에 정기적으로 실리는 글","She writes a weekly column about books.","그녀는 매주 책에 관한 칼럼을 써요.",""],["3","기술/학교/직장","명사","열/세로줄/세로 칸","표에서 위아래로 이어진 칸","Enter the dates in the first column.","첫 번째 열에 날짜를 입력하세요.",""],["4","여행","명사","기둥/원기둥","건물의 지붕을 받치는 구조물","Four stone columns support the roof.","돌기둥 네 개가 지붕을 받쳐요.",""]]
-2	사회/직장	명사	panel	토론자단/토론자들/패널/토론단	ˈpænəl	[["2","사회/직장","명사","토론자단/토론자들/패널/토론단","청중의 질문에 답하는 전문가들","The panel took questions from the audience.","토론자들이 청중의 질문을 받았어요.",""],["3","학교/직장","명사","심사단/심사 위원단/심사위원단/심사 위원회","수상자를 고르는 사람들","A panel of judges chose the winner.","심사위원단이 우승자를 선정했어요.",""],["3","기술","명사","조작판/패널/제어판","버튼과 스위치가 모여 있는 부분","The buttons are on the front panel.","버튼은 앞쪽 조작판에 있어요.",""]]
+2	자연	명사	cage	우리/새장/동물 우리/철창/새우리	keɪdʒ		The bird flew out of its cage.	새가 새장에서 날아 나왔어요.	동물이 갇혀 있는 철창이나 새장 같은 공간을 뜻해요.
+2	건강	형용사	slight	약간의/가벼운/조금의/경미한/미미한/아주 작은	slaɪt		I have a slight headache.	머리가 조금 아파요.	slight는 정도가 가볍다는 뜻으로 명사 앞에 놓아요.
+2	건강	형용사	hoarse	목이 쉰/쉰 소리의/쉰/목소리가 쉰/목이 쉬다/쉰 목소리의	hɔɹs		My voice was hoarse after the concert.	공연이 끝나고 나니 목이 쉬었어요.	voice와 함께 쓰면 목소리가 거칠게 변했다는 뜻이에요.
+2	건강	형용사	stuffy	코가 막힌/막힌/코 막힌/코가 막히는/코가 막히다	ˈstʌfi	[["2","건강","형용사","코가 막힌/막힌/코 막힌/코가 막히는/코가 막히다","감기에 걸려 숨쉬기 불편할 때","It's hard to sleep with a stuffy nose.","코가 막히면 자기 힘들어요.",""],["3","일상","형용사","답답한/텁텁한/공기가 탁한","환기가 잘되지 않는 방","The room feels stuffy. Can I open a window?","방이 답답하네요. 창문 열어도 돼요?",""]]
+2	건강	형용사	runny	콧물이 나는/흐르는/콧물이 흐르는/콧물이 나오는/콧물이 나다	ˈɹʌni		I have a runny nose today.	오늘 콧물이 나요.	콧물이 나면 a runny nose, 코가 막히면 a stuffy nose라고 해요.
+2	사회	명사	protection	보호/방호/보호막/보호 조치	pɹəˈtɛkʃən		This hat offers some protection from the sun.	이 모자는 햇빛을 어느 정도 막아 줘요.	무엇으로부터 보호하는지 from 뒤에 써요.
+2	사회	명사	youth	청소년/젊은이/청년/청년층/젊은 층/젊은 세대/청소년층	juθ	[["2","사회","명사","청소년/젊은이/청년/청년층/젊은 층/젊은 세대/청소년층","지역 내 10대와 20대 등을 통틀어 가리킬 때","The city offers free classes for local youth.","시에서 지역 청소년을 대상으로 무료 수업을 열어요.",""],["3","일상","명사","젊은 시절/젊음/어린 시절/청춘","지나간 한 시기를 돌아볼 때","My grandmother spent her youth on an island.","할머니는 젊은 시절을 섬에서 보내셨어요.",""]]
+2	사회	명사	column	칼럼/기고문/연재 칼럼/신문 칼럼/고정란	ˈkɑləm	[["2","사회","명사","칼럼/기고문/연재 칼럼/신문 칼럼/고정란","신문에 정기적으로 실리는 글","She writes a weekly column about books.","그녀는 매주 책에 관한 칼럼을 써요.",""],["3","기술/학교/직장","명사","열/세로줄/세로 칸","표에서 위아래로 이어진 칸","Enter the dates in the first column.","첫 번째 열에 날짜를 입력하세요.",""],["4","여행","명사","기둥/원기둥","건물의 지붕을 받치는 구조물","Four stone columns support the roof.","돌기둥 네 개가 지붕을 받쳐요.",""]]
+2	사회/직장	명사	panel	토론자단/토론자들/패널/토론단/토론 패널/전문가 패널/토론 위원단	ˈpænəl	[["2","사회/직장","명사","토론자단/토론자들/패널/토론단/토론 패널/전문가 패널/토론 위원단","청중의 질문에 답하는 전문가들","The panel took questions from the audience.","토론자들이 청중의 질문을 받았어요.",""],["3","학교/직장","명사","심사단/심사 위원단/심사위원단/심사 위원회","수상자를 고르는 사람들","A panel of judges chose the winner.","심사위원단이 우승자를 선정했어요.",""],["3","기술","명사","조작판/패널/제어판","버튼과 스위치가 모여 있는 부분","The buttons are on the front panel.","버튼은 앞쪽 조작판에 있어요.",""]]
 3	사회	명사	funding	자금 지원/예산/재원	ˈfʌndɪŋ		The library secured funding for a new reading room.	도서관이 새 열람실을 위한 예산을 확보했어요.
 3	사회	명사	moderator	사회자/진행자	ˈmɑdɚˌeɪtɚ		The moderator gave each speaker two minutes.	사회자는 발표자들에게 각각 2분씩 시간을 줬어요.
 3	사회	명사	inequality	불평등/격차	ˌɪnɪˈkwɑləti		Students researched income inequality in their city.	학생들은 자신들이 사는 도시의 소득 격차를 조사했어요.
@@ -4431,10 +4431,10 @@
 4	자연	명사	habitat	서식지/생육지	ˈhæbəˌtæt
 4	자연	명사	biodiversity	생물 다양성	ˌbaɪoʊdaɪˈvɝsəti
 5	사회	명사	scrutiny	면밀한 조사/정밀 검토/엄밀한 검토	ˈskɹutəni
-2	사회	형용사	regional	지역의/지역적인	ˈɹidʒənəl		The train connects three regional airports.	그 열차는 지방 공항 세 곳을 연결해요.	특정 지역과 관련이 있음을 나타낼 때 써요.
-2	사회	형용사	after-school	방과 후의/방과 후	ˌæftɚˈskul		I joined an after-school music club.	방과 후 음악 동아리에 가입했어요.	명사 앞에서는 보통 after-school로 연결하고 시간만 나타낼 때는 after school로 띄어 써요.
-2	사회	형용사	neutral	중립적인/중립의	ˈnutɹəl		I tried to stay neutral in the debate.	토론에서 중립을 지키려고 했어요.	어느 쪽의 편도 들지 않을 때 stay neutral이라고 해요.
-2	사회	형용사	long-term	장기적인/장기간의	ˌlɔŋˈtɝm		We need a long-term plan for the park.	공원에 대한 장기 계획이 필요해요.	명사를 꾸밀 때는 long-term으로 연결해요.	in the long term 장기적으로
+2	사회	형용사	regional	지역의/지역적인/지방의/지역별의/지역별	ˈɹidʒənəl		The train connects three regional airports.	그 열차는 지방 공항 세 곳을 연결해요.	특정 지역과 관련이 있음을 나타낼 때 써요.
+2	사회	형용사	after-school	방과 후의/방과 후/수업이 끝난 후의/방과 후에 하는	ˌæftɚˈskul		I joined an after-school music club.	방과 후 음악 동아리에 가입했어요.	명사 앞에서는 보통 after-school로 연결하고 시간만 나타낼 때는 after school로 띄어 써요.
+2	사회	형용사	neutral	중립적인/중립의/중립을 지키는/중립적이다/중립인	ˈnutɹəl		I tried to stay neutral in the debate.	토론에서 중립을 지키려고 했어요.	어느 쪽의 편도 들지 않을 때 stay neutral이라고 해요.
+2	사회	형용사	long-term	장기적인/장기간의/장기의/긴 안목의/장기적이다	ˌlɔŋˈtɝm		We need a long-term plan for the park.	공원에 대한 장기 계획이 필요해요.	명사를 꾸밀 때는 long-term으로 연결해요.	in the long term 장기적으로
 3	사회	형용사	inclusive	포용적인/모두를 아우르는	ˌɪnˈklusɪv		How can we make our club more inclusive?	누구나 어울릴 수 있는 동아리를 만들려면 어떻게 해야 할까요?
 3	사회	형용사	civic	시민의/시민 사회의	ˈsɪvɪk		The students won an award for their civic service.	학생들은 지역 사회를 위한 봉사로 상을 받았어요.
 3	사회	형용사	widespread	널리 퍼진/광범위한	ˌwaɪdˈspɹɛd		The proposal received widespread support.	그 제안은 폭넓은 지지를 받았어요.
@@ -4447,49 +4447,49 @@
 4	사회	동사	spark	촉발하다/불러일으키다	spɑɹk
 4	직장	부사	duly	적절히/정식으로/마땅히	ˈduli
 1	쇼핑	명사	storefront	가게 앞면/매장 정면/가게 앞/상점 정면	ˈstɔɹˌfɹɑnt		The florist put roses in the storefront window.	꽃집 주인이 가게 앞 유리창 안쪽에 장미를 놓았어요.
-1	쇼핑	명사	checkout	계산대/결제	ˈtʃɛˌkaʊt	[["1","쇼핑","명사","계산대/결제","마트에서 물건값을 내려고 줄을 설 때","There was a long line at the checkout.","계산대 앞에 줄이 길게 늘어서 있었어요.",""],["2","여행","명사","퇴실/체크아웃/숙소에서 나감","숙소를 떠나면서 방 열쇠를 돌려주는 절차","What time is checkout at this hotel?","이 호텔은 체크아웃이 몇 시예요?",""]]
+1	쇼핑	명사	checkout	계산대/결제	ˈtʃɛk.aʊt	[["1","쇼핑","명사","계산대/결제","마트에서 물건값을 내려고 줄을 설 때","There was a long line at the checkout.","계산대 앞에 줄이 길게 늘어서 있었어요.",""],["2","여행","명사","퇴실/체크아웃/숙소에서 나감/퇴실 절차/객실 퇴실","숙소를 떠나면서 방 열쇠를 돌려주는 절차","What time is checkout at this hotel?","이 호텔의 체크아웃 시간은 몇 시인가요?",""]]
 1	쇼핑	명사	till	금전 등록기/금전출납기	tɪl		The shopkeeper put the cash in the till.	가게 주인이 현금을 금전 등록기에 넣었어요.
 1	쇼핑	명사	shopkeeper	가게 주인	ˈʃɑpˌkipɚ		The shopkeeper put the cash in the till.	가게 주인이 현금을 금전 등록기에 넣었어요.
 1	쇼핑	명사	superstore	대형 매장/대형 마트/대형 상점	ˈsupɚˌstɔɹ		We bought a desk at a furniture superstore.	대형 가구 매장에서 책상을 샀어요.
 1	쇼핑	명사	drugstore	약국/잡화점	ˈdɹʌɡˌstɔɹ		Is there a drugstore nearby?	근처에 약국이 있나요?	미국에서는 약 외에도 생활용품 등을 파는 가게를 뜻해요.
 1	쇼핑	명사	boutique	옷 가게/부티크/의상실	buˈtik		I found a new outfit at a small boutique.	작은 옷 가게에서 새 옷 한 벌을 찾았어요.
 1	쇼핑	명사	outfit	옷차림/한 벌의 옷/복장/옷 한 벌	ˈaʊtˌfɪt		I found a new outfit at a small boutique.	작은 옷 가게에서 새 옷 한 벌을 찾았어요.
-2	쇼핑	명사	storekeeper	가게 주인	ˈstɔɹˌkipɚ		The storekeeper helped me find a gift.	가게 주인이 선물 고르는 걸 도와줬어요.	shopkeeper로 바꿔 말할 수도 있어요.
-2	쇼핑	명사	discounter	할인점	ˈdɪˌskaʊntɚ		We bought the chairs from a local discounter.	동네 할인점에서 의자를 샀어요.	일반적인 가격보다 싸게 판매하는 매장이나 업체를 말해요.
-2	쇼핑	명사	showroom	전시장/전시 판매장	ˈʃoʊˌɹʊm		Can we see this sofa in your showroom?	전시장에서 이 소파를 볼 수 있을까요?	사기 전에 실물을 볼 수 있게 제품을 전시한 곳이에요.
-2	쇼핑/음식	명사	stall	노점/가판대/판매대	stɔl	[["2","쇼핑/음식","명사","노점/가판대/판매대","시장에서 과일을 파는 곳","My parents run a fruit stall at the market.","부모님은 시장에서 과일 노점을 운영하세요.",""],["3","일상","명사","칸/마구간의 칸","말 한 마리를 두는 공간","The horse was resting in its stall.","말은 마구간 안 자기 칸에서 쉬고 있었어요.",""],["4","여행/기술","동사","시동이 꺼지다/멈추다","차가 갑자기 움직이지 않을 때","My car stalled at the light.","신호등 앞에서 차 시동이 꺼졌어요.",""],["4","직장/사회","동사","지연시키다/시간을 끌다/미루다","결정을 늦추려 할 때","They're trying to stall the vote.","그들은 투표를 지연시키려 하고 있어요.",""]]
-2	쇼핑/여행	명사	kiosk	매점/가판대/작은 매점	ˈkiˌɔsk	[["2","쇼핑/여행","명사","매점/가판대/작은 매점","길가에서 간식을 파는 작은 가게","We bought drinks at a kiosk near the beach.","해변 근처 매점에서 음료를 샀어요.",""],["2","쇼핑/여행/기술","명사","무인 단말기/무인 주문기/키오스크/무인 발급기","직원 없이 화면을 눌러 표를 살 때","You can print your ticket at the self-service kiosk.","무인 단말기에서 표를 출력할 수 있어요.",""]]
+2	쇼핑	명사	storekeeper	가게 주인/상점 주인/점주/상점주	ˈstɔɹˌkipɚ		The storekeeper helped me find a gift.	가게 주인이 선물 고르는 걸 도와줬어요.	shopkeeper로 바꿔 말할 수도 있어요.
+2	쇼핑	명사	discounter	할인점/할인 매장/할인 판매점/할인 판매업체	ˈdɪskaʊntɚ		We bought the chairs from a local discounter.	동네 할인점에서 의자를 샀어요.	일반적인 가격보다 싸게 판매하는 매장이나 업체를 말해요.
+2	쇼핑	명사	showroom	전시장/전시 판매장/쇼룸/전시실/상품 전시장	ˈʃoʊˌɹʊm		Can we see this sofa in your showroom?	전시장에서 이 소파를 볼 수 있을까요?	사기 전에 실물을 볼 수 있게 제품을 전시한 곳이에요.
+2	쇼핑/음식	명사	stall	노점/가판대/판매대/노점상/노점 매대	stɔl	[["2","쇼핑/음식","명사","노점/가판대/판매대/노점상/노점 매대","시장에서 과일을 파는 곳","My parents run a fruit stall at the market.","부모님은 시장에서 과일 노점을 운영하세요.",""],["3","일상","명사","칸/마구간의 칸","말 한 마리를 두는 공간","The horse was resting in its stall.","말은 마구간 안 자기 칸에서 쉬고 있었어요.",""],["4","여행/기술","동사","시동이 꺼지다/멈추다","차가 갑자기 움직이지 않을 때","My car stalled at the light.","신호등 앞에서 차 시동이 꺼졌어요.",""],["4","직장/사회","동사","지연시키다/시간을 끌다/미루다","결정을 늦추려 할 때","They're trying to stall the vote.","그들은 투표를 지연시키려 하고 있어요.",""]]
+2	쇼핑/여행	명사	kiosk	매점/가판대/작은 매점/작은 가게/간이 판매대	ˈki.ɑsk	[["2","쇼핑/여행","명사","매점/가판대/작은 매점/작은 가게/간이 판매대","길가에서 간식이나 음료를 사는 곳","We bought drinks at a kiosk near the beach.","해변 근처 매점에서 음료를 샀어요.",""],["2","쇼핑/여행/기술","명사","무인 단말기/무인 주문기/키오스크/무인 발급기/무인 주문 단말기/무인 발권기/셀프 주문기","직원 없이 화면을 눌러 표를 살 때","You can print your ticket at the self-service kiosk.","무인 단말기에서 표를 출력할 수 있어요.",""]]
 2	쇼핑	명사	mannequin	마네킹	ˈmænəkɪn		Do you have the jacket on that mannequin?	저 마네킹이 입은 재킷 있나요?	옷이 어디에 걸쳐 있는지 나타낼 때 on을 써요.
-2	쇼핑	명사	fitting	가봉/옷 맞추기/가봉하기	ˈfɪtɪŋ	[["2","쇼핑","명사","가봉/옷 맞추기/가봉하기","수선 전 몸에 맞는지 볼 때","My first dress fitting is on Friday.","제 첫 드레스 가봉은 금요일이에요.",""],["4","일상","형용사","알맞은/어울리는/적절한","상황과 잘 맞는 마무리","It was a fitting end to a great day.","멋진 하루에 잘 어울리는 마무리였어요.",""]]
-2	쇼핑	명사	catalog	카탈로그/상품 목록	ˈkætəlɔɡ		Can I order this from the catalog?	이건 카탈로그를 보고 주문할 수 있나요?	제품을 사진이나 설명과 함께 모아 둔 목록이에요.
-2	쇼핑	명사	brochure	안내 책자	bɹoʊˈʃʊɹ		Do you have a brochure in Korean?	한국어로 된 안내 책자가 있나요?	여행지나 제품에 대해 소개하는 얇은 책자예요.
-2	쇼핑	명사	flyer	전단지	ˈflaɪɚ		They handed out flyers for the new cafe.	새 카페를 홍보하는 전단지를 나눠 줬어요.	hand out은 여러 사람에게 나눠 주는 동작을 뜻해요.
-2	쇼핑	명사	leaflet	전단/안내지	ˈliflət		The leaflet has a map on the back.	안내지 뒷면에 지도가 있어요.	정보를 담은 종이로 한 장을 접어서 만든 것도 있어요.
-2	쇼핑	명사	circular	광고 전단/광고 전단지/홍보 전단	ˈsɝkjəlɚ	[["2","쇼핑","명사","광고 전단/광고 전단지/홍보 전단","매주 할인 상품을 모아 돌리는 종이","This week's circular lists all the sale prices.","이번 주 광고 전단에는 할인 가격이 전부 나와요.",""],["3","일상/학교","형용사","원형의/둥근/동그란","탁자의 모양을 설명할 때","The children sat around a circular table.","아이들은 둥근 탁자에 둘러앉았어요.",""]]
-2	쇼핑	명사	billboard	광고판	ˈbɪlˌbɔɹd		I saw the ad on a billboard near the station.	역 근처 대형 광고판에서 그 광고를 봤어요.	길가나 건물 밖의 큰 광고판을 말해요.
-2	쇼핑	명사	signage	안내 표지/간판	ˈsaɪnɪdʒ		The new signage makes the exit easy to find.	새 안내 표지 덕분에 출구를 찾기 쉬워요.	여러 표지를 통틀어 말하는 명사라 보통 단수 동사를 써요.
-2	쇼핑	명사	freebie	무료 증정품/사은품	ˈfɹibi		I got this bag as a freebie.	이 가방은 사은품으로 받았어요.	무료로 받은 물건을 가볍게 부르는 말이에요.
-2	쇼핑	명사	giveaway	경품/무료 증정품/사은품	ˈɡɪvəˌweɪ	[["2","쇼핑","명사","경품/무료 증정품/사은품","물건을 사고 덤으로 받는 선물","This mug was a giveaway at the store.","이 머그잔은 매장에서 받은 사은품이에요.",""],["3","쇼핑/사회","명사","무료 배포 행사/나눔 행사/경품 행사","물건을 사람들에게 나눠 주는 자리","We're holding a book giveaway on Saturday.","토요일에 책 나눔 행사를 열어요.",""]]
-2	쇼핑	명사	bundle	묶음 상품/세트 상품/패키지 상품	ˈbʌndəl	[["2","쇼핑","명사","묶음 상품/세트 상품/패키지 상품","여러 제품을 한꺼번에 구입할 때","It's cheaper to buy the games as a bundle.","게임을 묶음 상품으로 사면 더 저렴해요.",""],["3","일상","명사","묶음/꾸러미/다발","여러 물건을 끈으로 한데 모은 것","He carried a bundle of sticks.","그는 나뭇가지 한 다발을 들고 갔어요.",""]]
-2	쇼핑	명사	rebate	환급금/리베이트	ˈɹiˌbeɪt		The store offers a twenty-dollar rebate on this printer.	매장에서 이 프린터를 사면 20달러를 돌려줘요.	물건을 산 뒤 가격의 일부를 돌려받는 경우에 써요.
-2	쇼핑	명사	subtotal	소계	ˈsʌbˌtoʊtəl		The subtotal is thirty dollars before tax.	세금을 더하기 전 소계는 30달러예요.	중간 합계를 말할 때 subtotal, 마지막 합계는 total이라고 해요.
-2	쇼핑	명사	banknote	지폐	ˈbæŋkˌnoʊt		I found an old banknote in this book.	이 책에서 오래된 지폐를 한 장 찾았어요.	미국 일상 대화에서 달러 지폐를 말할 때는 bill도 많이 써요.	a ten-dollar bill 10달러 지폐 한 장
-2	쇼핑	명사	cardholder	카드 소지자	ˈkɑɹdˌhoʊldɚ		The cardholder must sign here.	카드 소지자께서 여기에 서명하셔야 합니다.	해당 카드를 발급받아 사용하는 사람을 가리켜요.
-2	쇼핑/일상	명사	reward	보상/사례금/혜택/대가	ɹɪˈwɔɹd	[["2","쇼핑/일상","명사","보상/사례금/혜택/대가","수고나 노력의 결과로 받는 것","She got a reward for finding the lost dog.","그녀는 잃어버린 개를 찾아 줘서 사례금을 받았어요.",""],["3","학교/직장","동사","보상하다/상을 주다/보답하다","노력에 대한 대가를 줄 때","Our coach rewards hard work.","코치님은 열심히 노력하면 상을 주세요.",""]]
-2	쇼핑	명사	expiry	만료/만기	ˌɛkˈspaɪɹi		Where's the expiry date on this card?	이 카드의 만료일은 어디에 적혀 있죠?	미국에서는 같은 뜻으로 expiration date도 자주 써요.
-2	쇼핑	명사	expiration	만료/유효 기간 만료	ˌɛkspɚˈeɪʃən		Enter the expiration date on your card.	카드에 적힌 만료일을 입력하세요.	언제 효력이 끝나는지 나타내요.	the expiration date on a coupon 쿠폰 만료일
-2	쇼핑	명사	rack	진열대/걸이	ɹæk		Are the shirts on this rack on sale?	이 진열대에 걸린 셔츠는 할인 중인가요?	제품이 놓이거나 걸리는 곳 앞에 on을 붙여요.
-2	쇼핑	명사	stockroom	재고 보관실	ˈstɑˌkɹum		I'll check the stockroom for your size.	재고 보관실에 손님 사이즈가 있는지 확인할게요.	매장에 내놓지 않은 상품을 보관하는 곳이에요.
-2	쇼핑/일상	명사	carton	종이 상자/판지 상자/상자	ˈkɑɹtən	[["2","쇼핑/일상","명사","종이 상자/판지 상자/상자","달걀을 담을 때","We need a carton of eggs.","달걀이 한 판 필요해요.",""],["2","쇼핑/음식","명사","팩/갑/종이팩","액체 음료를 담을 때","I drank a small carton of milk.","작은 우유 한 팩을 마셨어요.",""]]
-2	쇼핑	명사	crate	운반용 상자	kɹeɪt		They delivered a crate of apples.	사과 한 상자가 배달됐어요.	물건을 운반할 때 쓰는 튼튼한 상자를 가리켜요.
-2	쇼핑	명사	wrapper	포장지	ˈɹæpɚ		Don't leave the candy wrapper on the floor.	사탕 포장지를 바닥에 놓아두지 마세요.	낱개 제품을 싸는 종이나 비닐을 말해요.
-2	쇼핑	명사	wrapping	포장	ˈɹæpɪŋ		Is gift wrapping included in the price?	가격에 선물 포장도 포함돼 있나요?	포장하는 일을 가리킬 때 gift wrapping이라고 해요.	wrapping paper 포장지
-2	쇼핑	명사	tube	튜브형 용기	tub		I need a new tube of toothpaste.	치약 한 개를 새로 사야 해요.	짜서 쓰는 용기 하나를 a tube of로 세요.
-2	쇼핑	명사	pouch	작은 주머니/파우치	paʊtʃ		I keep my headphones in a small pouch.	헤드폰을 작은 파우치에 넣어 둬요.	작은 물건을 담는 부드러운 주머니예요.
-2	쇼핑	명사	replacement	교체품/대체품	ɹɪˈpleɪsmənt		Could you send me a replacement?	교체품을 보내 주실 수 있나요?	고장 나거나 잘못 온 제품 대신 다른 것을 요청할 때 써요.
-2	쇼핑	명사	dent	움푹 들어간 곳/찌그러진 자국	dɛnt		There's a dent in the lid.	뚜껑이 한 군데 찌그러져 있어요.	눌려서 들어간 자국을 나타내요. 어디에 생겼는지는 in 뒤에 말해요.
-2	쇼핑	명사	stain	얼룩	steɪn		This shirt has a stain on the sleeve.	이 셔츠 소매에 얼룩이 있어요.	얼룩이 묻은 표면 앞에는 on을 써요.	a coffee stain 커피 얼룩
-2	쇼핑/일상	명사	crack	금/균열/갈라진 틈	kɹæk	[["2","쇼핑/일상","명사","금/균열/갈라진 틈","제품 표면이 갈라진 부분","There's a crack in the screen.","화면에 금이 가 있어요.",""],["3","음식/일상","동사","깨다/금이 가다/갈라지다","달걀 껍질을 열 때","Crack two eggs into the bowl.","그릇에 달걀 두 개를 깨 넣으세요.",""]]
+2	쇼핑	명사	fitting	가봉/옷 맞추기/가봉하기/피팅/옷을 맞춰 봄	ˈfɪtɪŋ	[["2","쇼핑","명사","가봉/옷 맞추기/가봉하기/피팅/옷을 맞춰 봄","수선 전 몸에 맞는지 볼 때","My first dress fitting is on Friday.","제 첫 드레스 가봉은 금요일이에요.",""],["4","일상","형용사","알맞은/어울리는/적절한","상황과 잘 맞는 마무리","It was a fitting end to a great day.","멋진 하루에 잘 어울리는 마무리였어요.",""]]
+2	쇼핑	명사	catalog	카탈로그/상품 목록/목록/상품 안내서	ˈkætəlɔɡ		Can I order this from the catalog?	이 제품은 카탈로그를 보고 주문할 수 있나요?	제품을 사진이나 설명과 함께 모아 둔 목록이에요.
+2	쇼핑	명사	brochure	안내 책자/브로슈어/홍보 책자/팸플릿/안내서	bɹoʊˈʃʊɹ		Do you have a brochure in Korean?	한국어로 된 안내 책자가 있나요?	여행지나 제품에 대해 소개하는 얇은 책자예요.
+2	쇼핑	명사	flyer	전단지/전단/광고 전단/홍보 전단지	ˈflaɪɚ		They handed out flyers for the new cafe.	새 카페를 홍보하는 전단지를 나눠 줬어요.	hand out은 여러 사람에게 나눠 주는 동작을 뜻해요.
+2	쇼핑	명사	leaflet	전단/안내지/전단지/리플릿/안내 전단/소책자	ˈliflət		The leaflet has a map on the back.	안내지 뒷면에 지도가 있어요.	정보를 담은 종이로 한 장을 접어서 만든 것도 있어요.
+2	쇼핑	명사	circular	광고 전단/광고 전단지/홍보 전단/광고지/홍보물/전단지	ˈsɝkjəlɚ	[["2","쇼핑","명사","광고 전단/광고 전단지/홍보 전단/광고지/홍보물/전단지","매주 할인 상품을 모아 돌리는 종이","This week's circular lists all the sale prices.","이번 주 광고 전단에는 할인 가격이 전부 나와요.",""],["3","일상/학교","형용사","원형의/둥근/동그란","탁자의 모양을 설명할 때","The children sat around a circular table.","아이들은 둥근 탁자에 둘러앉았어요.",""]]
+2	쇼핑	명사	billboard	광고판/옥외 광고판/대형 광고판/빌보드	ˈbɪlˌbɔɹd		I saw the ad on a billboard near the station.	역 근처 대형 광고판에서 그 광고를 봤어요.	길가나 건물 밖의 큰 광고판을 말해요.
+2	쇼핑	명사	signage	안내 표지/간판/표지판/안내판/표지/안내 표시	ˈsaɪnɪdʒ		The new signage makes the exit easy to find.	새 안내 표지 덕분에 출구를 찾기 쉬워요.	여러 표지를 통틀어 말하는 명사라 보통 단수 동사를 써요.
+2	쇼핑	명사	freebie	무료 증정품/사은품/공짜 선물/무료 선물/덤/공짜로 받은 물건	ˈfɹibi		I got this bag as a freebie.	이 가방은 사은품으로 받았어요.	무료로 받은 물건을 가볍게 부르는 말이에요.
+2	쇼핑	명사	giveaway	경품/무료 증정품/사은품/무료 선물/증정품/공짜 선물	ˈɡɪvəˌweɪ	[["2","쇼핑","명사","경품/무료 증정품/사은품/무료 선물/증정품/공짜 선물","물건을 사고 덤으로 받는 선물","This mug was a giveaway at the store.","이 머그잔은 매장에서 받은 사은품이에요.",""],["3","쇼핑/사회","명사","무료 배포 행사/나눔 행사/경품 행사","물건을 사람들에게 나눠 주는 자리","We're holding a book giveaway on Saturday.","토요일에 책 나눔 행사를 열어요.",""]]
+2	쇼핑	명사	bundle	묶음 상품/세트 상품/패키지 상품/묶음/패키지/세트/꾸러미	ˈbʌndəl	[["2","쇼핑","명사","묶음 상품/세트 상품/패키지 상품/묶음/패키지/세트/꾸러미","여러 제품을 한꺼번에 구입할 때","It's cheaper to buy the games as a bundle.","게임을 묶음 상품으로 사면 더 저렴해요.",""],["3","일상","명사","묶음/꾸러미/다발","여러 물건을 끈으로 한데 모은 것","He carried a bundle of sticks.","그는 나뭇가지 한 다발을 들고 갔어요.",""]]
+2	쇼핑	명사	rebate	환급금/리베이트/일부 환급/환급/가격 환급금/구매 환급금	ˈɹiˌbeɪt		The store offers a twenty-dollar rebate on this printer.	매장에서 이 프린터를 사면 20달러를 돌려줘요.	물건을 산 뒤 가격의 일부를 돌려받는 경우에 써요.
+2	쇼핑	명사	subtotal	소계/중간 합계/부분 합계/중간 합산액	ˈsʌbˌtoʊtəl		The subtotal is thirty dollars before tax.	세금을 더하기 전 소계는 30달러예요.	중간 합계를 말할 때 subtotal, 마지막 합계는 total이라고 해요.
+2	쇼핑	명사	banknote	지폐/종이돈/은행권	ˈbæŋkˌnoʊt		I found an old banknote in this book.	이 책에서 오래된 지폐를 한 장 찾았어요.	미국 일상 대화에서 달러 지폐를 말할 때는 bill도 많이 써요.	a ten-dollar bill 10달러 지폐 한 장
+2	쇼핑	명사	cardholder	카드 소지자/카드 명의자/카드 보유자/카드 소유자	ˈkɑɹdˌhoʊldɚ		The cardholder must sign here.	카드 소지자께서 여기에 서명하셔야 합니다.	해당 카드를 발급받아 사용하는 사람을 가리켜요.
+2	쇼핑/일상	명사	reward	보상/사례금/혜택/대가/보상금/포상/상	ɹɪˈwɔɹd	[["2","쇼핑/일상","명사","보상/사례금/혜택/대가/보상금/포상/상","수고나 노력의 결과로 받는 것","She got a reward for finding the lost dog.","그녀는 잃어버린 개를 찾아 줘서 사례금을 받았어요.",""],["3","학교/직장","동사","보상하다/상을 주다/보답하다","노력에 대한 대가를 줄 때","Our coach rewards hard work.","코치님은 열심히 노력하면 상을 주세요.",""]]
+2	쇼핑	명사	expiry	만료/만기/기한 만료/기간 만료/유효 기간 만료	ɪkˈspaɪɹi		Where's the expiry date on this card?	이 카드의 만료일은 어디에 적혀 있죠?	미국에서는 같은 뜻으로 expiration date도 자주 써요.
+2	쇼핑	명사	expiration	만료/유효 기간 만료/기간 만료/만기/기한 만료	ˌɛkspɚˈeɪʃən		Enter the expiration date on your card.	카드에 적힌 만료일을 입력하세요.	언제 효력이 끝나는지 나타내요.	the expiration date on a coupon 쿠폰 만료일
+2	쇼핑	명사	rack	진열대/걸이/옷걸이/선반/옷 진열대/행거	ɹæk		Are the shirts on this rack on sale?	이 진열대에 걸린 셔츠는 할인 중인가요?	제품이 놓이거나 걸리는 곳 앞에 on을 붙여요.
+2	쇼핑	명사	stockroom	재고 보관실/창고/재고실/재고 창고/상품 창고	ˈstɑk.ɹum		I'll check the stockroom for your size.	창고에 손님께 맞는 사이즈가 있는지 확인해 볼게요.	매장에 내놓지 않은 상품을 보관하는 곳이에요.
+2	쇼핑/일상	명사	carton	종이 상자/판지 상자/상자/한 판/계란판/종이 용기	ˈkɑɹtən	[["2","쇼핑/일상","명사","종이 상자/판지 상자/상자/한 판/계란판/종이 용기","달걀을 담을 때","We need a carton of eggs.","달걀이 한 판 필요해요.",""],["2","쇼핑/음식","명사","팩/갑/종이팩/한 팩/한 갑/음료 팩","액체 음료를 담을 때","I drank a small carton of milk.","작은 우유 한 팩을 마셨어요.",""]]
+2	쇼핑	명사	crate	운반용 상자/나무 상자/운송용 상자/상자/플라스틱 상자	kɹeɪt		They delivered a crate of apples.	사과 한 상자가 배달됐어요.	물건을 운반할 때 쓰는 튼튼한 상자를 가리켜요.
+2	쇼핑	명사	wrapper	포장지/포장 비닐/싸개/포장재	ˈɹæpɚ		Don't leave the candy wrapper on the floor.	사탕 포장지를 바닥에 놓아두지 마세요.	낱개 제품을 싸는 종이나 비닐을 말해요.
+2	쇼핑	명사	wrapping	포장/포장하기/선물 포장	ˈɹæpɪŋ		Is gift wrapping included in the price?	가격에 선물 포장도 포함돼 있나요?	포장하는 일을 가리킬 때 gift wrapping이라고 해요.	wrapping paper 포장지
+2	쇼핑	명사	tube	튜브형 용기/튜브/튜브 용기/튜브 한 개	tub		I need a new tube of toothpaste.	치약 한 개를 새로 사야 해요.	짜서 쓰는 용기 하나를 a tube of로 세요.
+2	쇼핑	명사	pouch	작은 주머니/파우치/주머니/작은 가방/작은 자루	paʊtʃ		I keep my headphones in a small pouch.	헤드폰을 작은 파우치에 넣어 둬요.	작은 물건을 담는 부드러운 주머니예요.
+2	쇼핑	명사	replacement	교체품/대체품/교환품/대체 물품/교체 제품/교환 제품	ɹɪˈpleɪsmənt		Could you send me a replacement?	교체품을 보내 주실 수 있나요?	고장 나거나 잘못 온 제품 대신 다른 것을 요청할 때 써요.
+2	쇼핑	명사	dent	움푹 들어간 곳/찌그러진 자국/움푹 팬 곳/찌그러짐/찌그러진 곳/패인 자국	dɛnt		There's a dent in the lid.	뚜껑이 한 군데 찌그러져 있어요.	눌려서 들어간 자국을 나타내요. 어디에 생겼는지는 in 뒤에 말해요.
+2	쇼핑	명사	stain	얼룩/얼룩 자국	steɪn		This shirt has a stain on the sleeve.	이 셔츠 소매에 얼룩이 있어요.	얼룩이 묻은 표면 앞에는 on을 써요.	a coffee stain 커피 얼룩
+2	쇼핑/일상	명사	crack	금/균열/갈라진 틈/금이 간 곳/갈라진 금/틈	kɹæk	[["2","쇼핑/일상","명사","금/균열/갈라진 틈/금이 간 곳/갈라진 금/틈","제품 표면이 갈라진 부분","There's a crack in the screen.","화면에 금이 가 있어요.",""],["3","음식/일상","동사","깨다/금이 가다/갈라지다","달걀 껍질을 열 때","Crack two eggs into the bowl.","그릇에 달걀 두 개를 깨 넣으세요.",""]]
 3	쇼핑	명사	markdown	가격 인하/할인가	ˈmɑɹkˌdaʊn		There's a further markdown on winter coats today.	오늘은 겨울 코트 가격을 한 번 더 내렸어요.	가격을 내리는 동사 표현은 mark down처럼 띄어 써요.
 3	쇼핑	명사	markup	가격 인상분/가산액	ˈmɑɹˌkʌp		The markup on these accessories is surprisingly high.	이 액세서리들은 원가에 붙인 금액이 의외로 커요.
 3	쇼핑	명사	resale	재판매	ˈɹiˌseɪl		These sample products are not for resale.	이 견본품은 재판매할 수 없어요.
@@ -4515,7 +4515,7 @@
 3	쇼핑	명사	selection	선택의 폭/선택	səˈlɛkʃən		The downtown store has a wider selection of shoes.	시내 매장은 신발 종류가 더 다양해요.
 3	쇼핑	명사	assortment	구색/다양한 모음	əˈsɔɹtmənt		We ordered an assortment of cookies for the meeting.	회의 때 먹을 쿠키를 여러 종류로 주문했어요.
 3	쇼핑	명사	variety	다양성	vɚˈaɪəti		This market offers a wide variety of fresh fruit.	이 시장에는 신선한 과일이 아주 다양하게 나와요.
-2	취미	명사	substitute	교체 선수/후보 선수	ˈsʌbstəˌtut	[["2","취미","명사","교체 선수/후보 선수","경기 중 다른 선수를 대신해 투입되는 사람","He came on as a substitute.","그는 교체 선수로 들어갔어요.",""],["3","쇼핑","명사","대체품","원래 제품 대신 쓸 수 있는 물건이나 재료","Is there a cheaper substitute for this part?","이 부품을 대신할 더 저렴한 제품이 있나요?",""]]
+2	취미	명사	substitute	교체 선수/후보 선수/대체 선수/교체 투입 선수/교체 요원	ˈsʌbstəˌtut	[["2","취미","명사","교체 선수/후보 선수/대체 선수/교체 투입 선수/교체 요원","경기 중 다른 선수를 대신해 투입되는 사람","He came on as a substitute.","그는 교체 선수로 들어갔어요.",""],["3","쇼핑","명사","대체품","원래 제품 대신 쓸 수 있는 물건이나 재료","Is there a cheaper substitute for this part?","이 부품을 대신할 더 저렴한 제품이 있나요?",""]]
 3	쇼핑	명사	imitation	모조품/모방	ˌɪməˈteɪʃən		At first I thought the necklace was an imitation.	처음에는 그 목걸이가 모조품인 줄 알았어요.
 3	쇼핑	명사	knockoff	모조품/복제품	ˈnɑˌkɔf		How can I tell if this bag is a knockoff?	이 가방이 가짜인지 어떻게 알 수 있나요?	일상 대화에서 유명 제품을 흉내 낸 물건을 가리켜요.
 3	쇼핑	명사	replica	복제품	ˈɹɛplɪkə		The gift shop sells a small replica of the statue.	기념품 가게에서 그 조각상을 작게 복제한 모형을 팔아요.
@@ -4524,7 +4524,7 @@
 3	쇼핑	명사	lifespan	수명	ˈlaɪfˌspæn		What's the average lifespan of this battery?	이 배터리의 평균 수명은 얼마나 돼요?
 3	쇼핑	명사	dispute	분쟁/다툼	dɪspˈjut		I opened a dispute over a charge I didn't recognize.	제가 모르는 결제 건에 이의를 제기했어요.
 3	쇼핑	명사	overpayment	초과 지급액	ˈoʊvɚˌpeɪmənt		When will you refund the overpayment?	더 낸 금액은 언제 돌려주시나요?
-2	취미	명사	penalty	벌칙/페널티/벌점	ˈpɛnəlti	[["2","취미","명사","벌칙/페널티/벌점","경기 규칙을 어겨 받는 불이익","The referee gave us a penalty.","심판이 우리에게 벌칙을 줬어요.",""],["3","쇼핑","명사","위약금/벌금","계약을 취소하거나 늦게 낼 때 부담하는 돈","Can I cancel the order without a penalty?","위약금 없이 주문을 취소할 수 있을까요?",""]]
+2	취미	명사	penalty	벌칙/페널티/벌점/벌/반칙에 대한 벌	ˈpɛnəlti	[["2","취미","명사","벌칙/페널티/벌점/벌/반칙에 대한 벌","경기 규칙을 어겨 받는 불이익","The referee gave us a penalty.","심판이 우리에게 벌칙을 줬어요.",""],["3","쇼핑","명사","위약금/벌금","계약을 취소하거나 늦게 낼 때 부담하는 돈","Can I cancel the order without a penalty?","위약금 없이 주문을 취소할 수 있을까요?",""]]
 3	쇼핑	명사	surcharge	추가 요금	ˈsɝtʃɑɹdʒ		Is there a surcharge for same-day delivery?	당일 배송을 받으려면 추가 요금이 있나요?
 3	쇼핑	명사	pricing	가격 책정	ˈpɹaɪsɪŋ		How does the new pricing work?	새 요금 체계는 어떻게 되나요?	가격 하나를 가리키는 price와 달리 가격을 정하는 방식까지 포함할 수 있어요.
 3	쇼핑	명사	affordability	가격 적정성/지불 가능성	əˌfɔɹdəˈbɪləti		We chose this model for its affordability.	가격이 부담스럽지 않아서 이 모델을 골랐어요.
@@ -4564,7 +4564,7 @@
 4	쇼핑	명사	valuation	가치 평가/평가액	væljuˈeɪʃən
 4	쇼핑	명사	allocation	할당/배정	ˌæləˈkeɪʃən
 4	쇼핑	명사	deficit	적자	ˈdɛfəsət
-2	여행/일상	형용사	overhead	머리 위의/위쪽에 있는/천장에 달린	ˈoʊvɚhɛd	[["2","여행/일상","형용사","머리 위의/위쪽에 있는/천장에 달린","기내에서 올려다보이는 공간을 말할 때","Please close the overhead bins.","머리 위 짐칸을 닫아 주세요.",""],["3","여행/자연","부사","머리 위로/머리 위에/공중에","비행기가 바로 위를 지나갈 때","A plane flew overhead.","비행기 한 대가 머리 위로 날아갔어요.",""],["4","쇼핑","명사","간접비/관리비","회사 운영에 공통으로 드는 월세나 전기료","Rent makes up most of our overhead.","임대료가 우리 간접비의 대부분을 차지해요.",""]]
+2	여행/일상	형용사	overhead	머리 위의/위쪽에 있는/천장에 달린/머리 위에 있는/머리 위에 달린/위의	ˈoʊvɚhɛd	[["2","여행/일상","형용사","머리 위의/위쪽에 있는/천장에 달린/머리 위에 있는/머리 위에 달린/위의","기내에서 올려다보이는 공간을 말할 때","Please close the overhead bins.","머리 위 짐칸을 닫아 주세요.",""],["3","여행/자연","부사","머리 위로/머리 위에/공중에","비행기가 바로 위를 지나갈 때","A plane flew overhead.","비행기 한 대가 머리 위로 날아갔어요.",""],["4","쇼핑","명사","간접비/관리비","회사 운영에 공통으로 드는 월세나 전기료","Rent makes up most of our overhead.","임대료가 우리 간접비의 대부분을 차지해요.",""]]
 4	쇼핑	명사	consignment	위탁 판매/탁송품	kənˈsaɪnmənt
 4	쇼핑	명사	fulfillment	주문 이행/처리	fʊlˈfɪlmənt
 4	쇼핑	명사	traceability	이력 추적 가능성	ˌtɹeɪsəˈbɪlɪti
@@ -4572,15 +4572,15 @@
 4	쇼핑	명사	restitution	배상/반환	ˌɹɛstɪˈtuʃən
 4	쇼핑	명사	misrepresentation	허위 진술/잘못된 설명	mɪsˌɹɛpɹɪzɛnˈteɪʃən
 2	쇼핑	동사	vend	판매하다/팔다	vɛnd		These machines vend drinks and snacks.	이 기계들은 음료와 간식을 판매해요.	동사 vend에서 물건을 파는 기계라는 표현 vending machine이 나왔어요.	a vending machine 자동판매기
-2	쇼핑	동사	restock	재고를 다시 채우다/재입고하다	ɹiˈstɑk		When will you restock these shelves?	이 진열대는 언제 다시 채우시나요?	다 팔리거나 부족해진 물건을 다시 채울 때 써요.
-2	쇼핑	동사	swipe	카드를 긁다/카드를 통과시키다	swaɪp	[["2","쇼핑","동사","카드를 긁다/카드를 통과시키다","결제 단말기에서","Swipe your card here.","여기에서 카드를 긁어 주세요.",""],["2","기술","동사","화면을 넘기다/휙 넘기다/스와이프하다/쓸어 넘기다","휴대폰으로 사진을 볼 때","Swipe left to see the next photo.","왼쪽으로 쓸어 넘기면 다음 사진을 볼 수 있어요.",""]]
-2	쇼핑	동사	insert	삽입하다/넣다	ˌɪnˈsɝt		Please insert your card here.	여기에 카드를 넣어 주세요.	카드를 단말기의 틈에 넣을 때 써요.
-2	쇼핑	동사	unwrap	포장을 뜯다/포장을 풀다	ənˈɹæp		Can I unwrap my present now?	지금 선물 포장을 풀어 봐도 될까요?	wrap은 싸다, unwrap은 감싼 것을 풀다는 뜻이에요.
-2	쇼핑	동사	fasten	채우다/잠그다	ˈfæsən		Can you fasten the top button?	맨 위 단추 좀 채워 줄래요?	옷이나 벨트에 달린 잠금장치를 채울 때 써요.
-2	쇼핑	동사	unfasten	풀다/잠금을 풀다	ʌnˈfæsən		I stopped to unfasten my coat.	코트 단추를 풀려고 잠시 멈췄어요.	fasten 앞에 un-을 붙이면 채운 것을 푼다는 뜻이 돼요.
-2	쇼핑	동사	buckle	버클을 채우다	ˈbʌkəl		Please buckle your seat belt.	안전벨트를 매 주세요.	buckle up이라고 짧게 말해도 돼요.
-2	쇼핑	동사	zip	지퍼를 잠그다	zɪp		Let me zip up your jacket.	재킷 지퍼 올려 줄게.	zip up은 지퍼를 올려 옷을 잠그는 동작이에요.	Zip it up. 지퍼를 올려요.
-2	쇼핑	동사	unzip	지퍼를 열다	ənˈzɪp		Can you unzip this bag for me?	이 가방 지퍼 좀 열어 줄래요?	zip과 반대로 지퍼를 열 때 써요.
+2	쇼핑	동사	restock	재고를 다시 채우다/재입고하다/다시 채우다/재고를 보충하다/다시 입고하다/재고를 채우다	ɹiˈstɑk		When will you restock these shelves?	이 진열대에는 언제 상품을 다시 채우시나요?	다 팔리거나 부족해진 물건을 다시 채울 때 써요.
+2	쇼핑	동사	swipe	카드를 긁다/카드를 통과시키다/긁다/카드를 읽히다/카드를 긁어서 결제하다	swaɪp	[["2","쇼핑","동사","카드를 긁다/카드를 통과시키다/긁다/카드를 읽히다/카드를 긁어서 결제하다","결제 단말기에서","Swipe your card here.","여기에서 카드를 긁어 주세요.",""],["2","기술","동사","화면을 넘기다/휙 넘기다/스와이프하다/쓸어 넘기다/밀어서 넘기다/손가락으로 넘기다","휴대폰으로 사진을 볼 때","Swipe left to see the next photo.","왼쪽으로 쓸어 넘기면 다음 사진을 볼 수 있어요.",""]]
+2	쇼핑	동사	insert	삽입하다/넣다/집어넣다/끼워 넣다/꽂다	ɪnˈsɝt		Please insert your card here.	여기에 카드를 넣어 주세요.	카드를 단말기의 틈에 넣을 때 써요.
+2	쇼핑	동사	unwrap	포장을 뜯다/포장을 풀다/포장지를 벗기다/포장지를 뜯다/포장을 벗기다/포장을 열다	ənˈɹæp		Can I unwrap my present now?	지금 선물 포장을 풀어 봐도 될까요?	wrap은 ‘싸다’, unwrap은 ‘포장을 풀다’라는 뜻이에요.
+2	쇼핑	동사	fasten	채우다/잠그다/고정하다/매다/단추를 채우다/여미다	ˈfæsən		Can you fasten the top button?	맨 위 단추 좀 채워 줄래요?	옷이나 벨트에 달린 잠금장치를 채울 때 써요.
+2	쇼핑	동사	unfasten	풀다/잠금을 풀다/단추를 풀다/잠근 것을 풀다/채운 것을 풀다	ʌnˈfæsən		I stopped to unfasten my coat.	코트 단추를 풀려고 잠시 멈췄어요.	fasten 앞에 un-을 붙이면 채운 것을 푼다는 뜻이 돼요.
+2	쇼핑	동사	buckle	버클을 채우다/채우다/벨트를 매다/안전벨트를 매다/버클로 채우다/버클을 잠그다	ˈbʌkəl		Please buckle your seat belt.	안전벨트를 매 주세요.	buckle up이라고 짧게 말해도 돼요.
+2	쇼핑	동사	zip	지퍼를 잠그다/지퍼를 채우다/지퍼를 올리다/지퍼로 잠그다/지퍼를 닫다	zɪp		Let me zip up your jacket.	재킷 지퍼 올려 줄게.	zip up은 지퍼를 올려 옷을 잠그는 동작이에요.	Zip it up. 지퍼를 올려요.
+2	쇼핑	동사	unzip	지퍼를 열다/지퍼를 내리다/지퍼를 풀다	ənˈzɪp		Can you unzip this bag for me?	이 가방 지퍼 좀 열어 줄래요?	zip과 반대로 지퍼를 열 때 써요.
 3	쇼핑	동사	haggle	가격을 흥정하다	ˈhæɡəl		Do people usually haggle over prices at this market?	이 시장에서는 보통 가격을 흥정하나요?	haggle over 뒤에는 흥정하는 대상이 와요.	haggle with a seller · 판매자와 흥정하다
 3	쇼핑	동사	splurge	돈을 펑펑 쓰다/큰맘 먹고 돈을 쓰다	splɝdʒ		I decided to splurge on a good pair of running shoes.	큰맘 먹고 좋은 러닝화 한 켤레를 사기로 했어요.
 3	쇼핑	동사	overspend	과소비하다/예산을 초과해 쓰다	ˈoʊvɚˌspɛnd		It's easy to overspend during a big sale.	대규모 할인 행사 때는 예산을 넘겨 쓰기 쉬워요.
@@ -4607,40 +4607,40 @@
 1	쇼핑	명사	overcoat	외투/오버코트/코트	ˈoʊvɚˌkoʊt		The collar of my overcoat is black.	제 외투는 옷깃이 검은색이에요.
 1	쇼핑	명사	shoelace	신발 끈/운동화 끈	ˈʃuˌleɪs		One shoelace on my sneakers came loose.	운동화 끈 하나가 풀렸어요.
 1	쇼핑	명사	bra	브래지어/브라	bɹɑ		I need a new sports bra for running.	달릴 때 입을 새 스포츠 브라가 필요해요.
-1	쇼핑/일상	명사	collar	옷깃/칼라/깃	ˈkɑlɚ	[["1","쇼핑/일상","명사","옷깃/칼라/깃","셔츠나 코트에서 목을 감싸는 부분","The collar of my overcoat is black.","제 외투는 옷깃이 검은색이에요.",""],["2","일상/자연","명사","목걸이/개 목걸이/동물 목걸이/목줄","동물의 목에 두르는 띠","Her dog has a blue collar with a name tag.","그녀의 개는 이름표가 달린 파란 목걸이를 하고 있어요.","","","목에 두르는 띠는 collar, 그 띠에 연결해 손에 쥐는 줄은 leash라고 해요.",""]]
+1	쇼핑/일상	명사	collar	옷깃/칼라/깃	ˈkɑlɚ	[["1","쇼핑/일상","명사","옷깃/칼라/깃","셔츠나 코트에서 목을 감싸는 부분","The collar of my overcoat is black.","제 외투는 옷깃이 검은색이에요.",""],["2","일상/자연","명사","목걸이/개 목걸이/동물 목걸이/목줄/개 목줄","동물의 목에 두르는 띠","Her dog has a blue collar with a name tag.","그녀의 개는 이름표가 달린 파란 목걸이를 하고 있어요.","","","목에 두르는 띠는 collar, 그 띠에 연결해 손에 쥐는 줄은 leash라고 해요.",""]]
 1	쇼핑	명사	stripe	줄무늬	stɹaɪp		My denim jacket has a white stripe down the back.	제 청재킷 등에는 흰색 줄무늬가 하나 있어요.
 1	쇼핑	명사	denim	데님/청바지 원단	ˈdɛnəm		My denim jacket has a white stripe down the back.	제 청재킷 등에는 흰색 줄무늬가 하나 있어요.
-2	쇼핑	명사	sleeve	소매	sliv		I got some paint on my sleeve.	소매에 페인트가 좀 묻었어요.	roll up your sleeves는 소매를 걷어 올리라는 말이에요.
-2	쇼핑	명사	cuff	소맷부리	kʌf		One button is missing from the cuff of my shirt.	셔츠 소맷부리에서 단추 하나가 떨어졌어요.	소매 끝에서 손목을 감싸는 부분이에요.
-2	쇼핑	명사	seam	솔기/봉제선	sim		The bag split along the seam.	가방이 솔기를 따라 터졌어요.	천 두 장을 이어서 꿰맨 선을 말해요.
-2	쇼핑	명사	hem	옷단/단	hɛm		Can you shorten the skirt by raising the hem?	치맛단을 올려서 치마를 줄여 주실 수 있나요?	옷자락 끝을 접어 꿰맨 부분이에요.
-2	쇼핑	명사	waistband	허리 밴드/허리띠	ˈweɪstˌbænd		These shorts have a soft waistband.	이 반바지는 허리 밴드가 부드러워요.	옷에서 허리를 둘러싸는 띠 부분이에요.
-2	쇼핑	명사	lining	안감	ˈlaɪnɪŋ		I found a hole in the lining of my coat.	코트 안감에 구멍이 난 걸 발견했어요.	안쪽에 덧댄 천을 가리켜요.
-2	쇼핑	명사	lace	레이스/레이스 천/장식용 천	leɪs	[["2","쇼핑","명사","레이스/레이스 천/장식용 천","작은 구멍이 꽃무늬를 이루는 옷감","The dress has a white lace collar.","그 원피스에는 흰 레이스 깃이 달려 있어요.",""],["2","쇼핑/일상","명사","신발 끈/끈/구두끈/장식용 끈","운동화를 신고 매듭을 지을 때","One of my laces came undone.","신발 끈이 한쪽 풀렸어요.",""],["3","일상","동사","끈을 매다/끈을 꿰다","부츠를 신고 발에 맞출 때","I sat down to lace up my boots.","부츠 끈을 매려고 앉았어요.",""]]
-2	쇼핑	명사	ribbon	리본	ˈɹɪbən		She tied a red ribbon around the box.	그녀는 상자에 빨간 리본을 둘러 묶었어요.	리본으로 묶어 만든 나비 모양 매듭은 bow라고 해요.
-2	쇼핑	명사	handkerchief	손수건	ˈhæŋkɚtʃɪf		My grandfather keeps a handkerchief in his pocket.	할아버지는 주머니에 손수건을 넣고 다니세요.	일상에서는 줄여서 hanky라고도 해요.
-2	쇼핑	명사	cape	망토	keɪp		I made a cape out of an old towel.	낡은 수건으로 망토를 만들었어요.	make A out of B는 B로 A를 만들다는 뜻이에요.
-2	쇼핑	명사	tuxedo	턱시도	ˌtʌkˈsidoʊ		He rented a tuxedo for the wedding.	그는 결혼식에 입을 턱시도를 빌렸어요.	보통 나비넥타이를 매고 입는 남성용 예복이에요.
-2	쇼핑	명사	gown	긴 드레스/드레스/예복	ɡaʊn	[["2","쇼핑","명사","긴 드레스/드레스/예복","격식을 갖춘 저녁 파티에서 입을 옷","She wore a silver evening gown.","그녀는 은빛 이브닝드레스를 입었어요.",""],["2","건강/학교","명사","가운/긴 겉옷","병원에서 검사를 받기 전에 입는 옷","I changed into a hospital gown.","병원 가운으로 갈아입었어요.",""]]
-2	쇼핑	명사	robe	가운/예복	ɹoʊb		There's a clean robe on the back of the bathroom door.	욕실 문 뒤에 깨끗한 가운이 걸려 있어요.	목욕하고 걸치는 가운은 bathrobe라고도 불러요.
-2	쇼핑	명사	cloak	망토	kloʊk		The queen wore a long velvet cloak.	여왕은 긴 벨벳 망토를 입었어요.	이야기에서 온몸을 감싸는 긴 망토를 가리킬 때 자주 나와요.
-2	쇼핑	명사	overalls	멜빵바지/작업복	ˈoʊvɚˌɔlz		He wore old overalls to paint the fence.	그는 울타리에 페인트를 칠하려고 낡은 멜빵바지를 입었어요.	바지처럼 두 다리가 들어가는 옷이라 보통 복수형으로 써요.
-2	쇼핑	명사	leggings	레깅스	ˈlɛɡɪŋz		I wear black leggings to yoga class.	요가 수업에 검은 레깅스를 입고 가요.	한 벌을 셀 때 a pair of leggings라고 해요.
-2	쇼핑	명사	tights	타이츠	taɪts		She wore thick tights under her skirt.	그녀는 치마 안에 두꺼운 타이츠를 신었어요.	발끝에서 허리까지 이어지는 옷이에요.
-2	쇼핑	명사	stocking	스타킹	ˈstɑkɪŋ		There's a small hole in my left stocking.	왼쪽 스타킹에 작은 구멍이 났어요.	양쪽 다리에 따로 신는 스타킹 한 짝을 말할 수 있어요.
-2	쇼핑	명사	mitten	벙어리장갑/손모아장갑	ˈmɪtən		I lost one mitten on the way home.	집에 오는 길에 손모아장갑 한 짝을 잃어버렸어요.	엄지만 따로 넣고 네 손가락은 함께 넣는 장갑이에요.
-2	쇼핑	명사	poncho	판초/남미식 망토	ˈpɑntʃoʊ		I bought a rain poncho at the park.	공원에서 판초 우비를 샀어요.	머리를 넣는 구멍이 있고 어깨에 걸쳐 입어요.
-2	쇼핑	명사	clutch	클러치 백/손가방/클러치백	klʌtʃ	[["2","쇼핑","명사","클러치 백/손가방/클러치백","끈이 없어 손에 들고 다니는 작은 패션 소품","Her phone just fits in her black clutch.","그녀의 검은 클러치 백에 휴대폰이 간신히 들어가요.",""],["3","일상","동사","꽉 쥐다/움켜쥐다/꽉 잡다","아이가 손가락을 놓지 않으려 할 때","The baby clutched my finger.","아기가 제 손가락을 꽉 쥐었어요.",""],["4","여행/기술","명사","클러치/동력 전달 장치","수동 자동차에서 기어를 바꿀 때 밟는 페달","Press the clutch before you change gears.","기어를 바꾸기 전에 클러치를 밟으세요.",""]]
-2	쇼핑	명사	sole	신발 밑창/밑창/신발 바닥	soʊl	[["2","쇼핑","명사","신발 밑창/밑창/신발 바닥","바닥에 닿아 닳는 신발의 일부","The sole of my shoe is coming off.","신발 밑창이 떨어지고 있어요.",""],["3","건강","명사","발바닥","맨발로 걸을 때 땅에 닿는 부위","I got a cut on the sole of my foot.","발바닥이 베였어요.",""],["3","일상/직장","형용사","유일한/단 하나의/단독의","이유가 오직 한 가지일 때","That was the sole reason I stayed.","제가 남은 이유는 그것뿐이었어요.",""]]
-2	쇼핑	명사	high-tops	발목을 덮는 운동화	ˈhaɪˌtɑps		These high-tops look great with jeans.	이 발목까지 올라오는 운동화는 청바지랑 잘 어울려요.	운동화가 발목 위까지 올라오는 모양을 가리켜요.
-2	쇼핑	명사	loafer	로퍼/끈 없는 구두	ˈloʊfɚ		Try these brown loafers with your suit.	정장에 이 갈색 로퍼를 신어 보세요.	끈을 묶지 않고 발을 쏙 넣어 신는 구두예요.
-2	쇼핑	명사	pendant	펜던트/목걸이 장식	ˈpɛndənt		The pendant on her necklace is shaped like a star.	그녀의 목걸이에 달린 펜던트는 별 모양이에요.	목걸이 체인 아래에 매달린 장식이에요.
-2	쇼핑	명사	gem	보석	dʒɛm		The tiny blue gem caught my eye.	작고 푸른 보석이 눈에 띄었어요.	catch my eye는 눈길을 사로잡는다는 표현이에요.
-2	쇼핑/자연	명사	crystal	수정/크리스털	ˈkɹɪstəl	[["2","쇼핑/자연","명사","수정/크리스털","목걸이에 다는 투명한 보석","She gave me a clear crystal on a chain.","그녀가 투명한 수정이 달린 목걸이를 줬어요.",""],["3","자연/학교","명사","결정/결정체","소금이나 얼음이 규칙적인 모양을 이룰 때","Tiny ice crystals formed on the window.","창문에 작은 얼음 결정이 생겼어요.",""]]
+2	쇼핑	명사	sleeve	소매/옷소매/팔소매	sliv		I got some paint on my sleeve.	소매에 페인트가 좀 묻었어요.	roll up your sleeves는 소매를 걷어 올리라는 말이에요.
+2	쇼핑	명사	cuff	소맷부리/소매 끝/소매 단/커프스/소매 끝단	kʌf		One button is missing from the cuff of my shirt.	제 셔츠 소맷부리에 단추 하나가 없어요.	소매 끝에서 손목을 감싸는 부분이에요.
+2	쇼핑	명사	seam	솔기/봉제선/이음새/재봉선/박음질 선	sim		The bag split along the seam.	가방 솔기가 터졌어요.	천 두 장을 이어서 꿰맨 선을 말해요.
+2	쇼핑	명사	hem	옷단/단/밑단/끝단/치맛단	hɛm		Can you shorten the skirt by raising the hem?	단을 올려서 치마 길이를 줄여 주실 수 있나요?	옷자락 끝을 접어 꿰맨 부분이에요.
+2	쇼핑	명사	waistband	허리 밴드/허리띠/허리 부분/허리단	ˈweɪstˌbænd		These shorts have a soft waistband.	이 반바지는 허리 밴드가 부드러워요.	옷에서 허리를 둘러싸는 띠 부분이에요.
+2	쇼핑	명사	lining	안감/안쪽 천/안에 댄 천	ˈlaɪnɪŋ		I found a hole in the lining of my coat.	코트 안감에 구멍이 난 걸 발견했어요.	안쪽에 덧댄 천을 가리켜요.
+2	쇼핑	명사	lace	레이스/레이스 천/장식용 천/레이스 직물	leɪs	[["2","쇼핑","명사","레이스/레이스 천/장식용 천/레이스 직물","작은 구멍이 꽃무늬를 이루는 옷감","The dress has a white lace collar.","그 원피스에는 흰 레이스 깃이 달려 있어요.",""],["2","쇼핑/일상","명사","신발 끈/끈/구두끈/장식용 끈/운동화 끈","운동화를 신고 매듭을 지을 때","One of my laces came undone.","신발 끈이 한쪽 풀렸어요.",""],["3","일상","동사","끈을 매다/끈을 꿰다","부츠를 신고 발에 맞출 때","I sat down to lace up my boots.","부츠 끈을 매려고 앉았어요.",""]]
+2	쇼핑	명사	ribbon	리본/장식용 띠	ˈɹɪbən		She tied a red ribbon around the box.	그녀는 상자에 빨간 리본을 둘러 묶었어요.	리본으로 묶어 만든 나비 모양 매듭은 bow라고 해요.
+2	쇼핑	명사	handkerchief	손수건	ˈhæŋkɚtʃif		My grandfather keeps a handkerchief in his pocket.	할아버지는 주머니에 손수건을 넣고 다니세요.	일상에서는 줄여서 hanky라고도 해요.
+2	쇼핑	명사	cape	망토/케이프	keɪp		I made a cape out of an old towel.	낡은 수건으로 망토를 만들었어요.	make A out of B는 ‘B로 A를 만들다’라는 뜻이에요.
+2	쇼핑	명사	tuxedo	턱시도/남성용 예복	ˌtʌkˈsidoʊ		He rented a tuxedo for the wedding.	그는 결혼식에 입을 턱시도를 빌렸어요.	보통 나비넥타이를 매고 입는 남성용 예복이에요.
+2	쇼핑	명사	gown	긴 드레스/드레스/예복/이브닝드레스/야회복	ɡaʊn	[["2","쇼핑","명사","긴 드레스/드레스/예복/이브닝드레스/야회복","격식을 갖춘 저녁 파티에서 입을 옷","She wore a silver evening gown.","그녀는 은빛 이브닝드레스를 입었어요.",""],["2","건강/학교","명사","가운/긴 겉옷/환자복/병원 가운/검사용 가운","병원에서 검사를 받기 전에 입는 옷","I changed into a hospital gown.","병원 가운으로 갈아입었어요.",""]]
+2	쇼핑	명사	robe	가운/예복/목욕 가운/긴 겉옷	ɹoʊb		There's a clean robe on the back of the bathroom door.	욕실 문 뒤에 깨끗한 가운이 걸려 있어요.	목욕하고 걸치는 가운은 bathrobe라고도 불러요.
+2	쇼핑	명사	cloak	망토/긴 망토	kloʊk		The queen wore a long velvet cloak.	여왕은 긴 벨벳 망토를 입었어요.	이야기에서 온몸을 감싸는 긴 망토를 가리킬 때 자주 나와요.
+2	쇼핑	명사	overalls	멜빵바지/작업복/멜빵 작업복	ˈoʊvɚˌɔlz		He wore old overalls to paint the fence.	그는 울타리에 페인트를 칠하려고 낡은 멜빵바지를 입었어요.	바지를 뜻하는 pants처럼 보통 복수형으로 써요.
+2	쇼핑	명사	leggings	레깅스/몸에 붙는 바지	ˈlɛɡɪŋz		I wear black leggings to yoga class.	요가 수업에 검은 레깅스를 입고 가요.	한 벌을 셀 때 a pair of leggings라고 해요.
+2	쇼핑	명사	tights	타이츠/타이즈/두꺼운 스타킹	taɪts		She wore thick tights under her skirt.	그녀는 치마 안에 두꺼운 타이츠를 신었어요.	발끝에서 허리까지 이어지는 옷이에요.
+2	쇼핑	명사	stocking	스타킹/스타킹 한 짝	ˈstɑkɪŋ		There's a small hole in my left stocking.	왼쪽 스타킹에 작은 구멍이 났어요.	양쪽 다리에 따로 신는 스타킹 한 짝을 말할 수 있어요.
+2	쇼핑	명사	mitten	벙어리장갑/손모아장갑/엄지장갑	ˈmɪtən		I lost one mitten on the way home.	집에 오는 길에 손모아장갑 한 짝을 잃어버렸어요.	엄지만 따로 넣고 네 손가락은 함께 넣는 장갑이에요.
+2	쇼핑	명사	poncho	판초/남미식 망토/판초 우비/판초우의	ˈpɑntʃoʊ		I bought a rain poncho at the park.	공원에서 판초 우비를 샀어요.	머리를 넣는 구멍이 있고 어깨에 걸쳐 입어요.
+2	쇼핑	명사	clutch	클러치 백/손가방/클러치백/클러치/작은 손가방	klʌtʃ	[["2","쇼핑","명사","클러치 백/손가방/클러치백/클러치/작은 손가방","끈이 없어 손에 들고 다니는 작은 패션 소품","Her phone just fits in her black clutch.","그녀의 휴대폰이 검은 클러치 백에 간신히 들어가요.",""],["3","일상","동사","꽉 쥐다/움켜쥐다/꽉 잡다","아이가 손가락을 놓지 않으려 할 때","The baby clutched my finger.","아기가 제 손가락을 꽉 쥐었어요.",""],["4","여행/기술","명사","클러치/동력 전달 장치","수동 자동차에서 기어를 바꿀 때 밟는 페달","Press the clutch before you change gears.","기어를 바꾸기 전에 클러치를 밟으세요.",""]]
+2	쇼핑	명사	sole	신발 밑창/밑창/신발 바닥/구두 밑창/신발의 밑창	soʊl	[["2","쇼핑","명사","신발 밑창/밑창/신발 바닥/구두 밑창/신발의 밑창","바닥에 닿아 닳는 신발의 일부","The sole of my shoe is coming off.","신발 밑창이 떨어지고 있어요.",""],["3","건강","명사","발바닥","맨발로 걸을 때 땅에 닿는 부위","I got a cut on the sole of my foot.","발바닥이 베였어요.",""],["3","일상/직장","형용사","유일한/단 하나의/단독의","이유가 오직 한 가지일 때","That was the sole reason I stayed.","제가 남은 이유는 그것뿐이었어요.",""]]
+2	쇼핑	명사	high-tops	발목을 덮는 운동화/하이탑/하이톱/하이탑 운동화/목이 긴 운동화	ˈhaɪˌtɑps		These high-tops look great with jeans.	이 하이톱 운동화는 청바지랑 잘 어울려요.	운동화가 발목 위까지 올라오는 모양을 가리켜요.
+2	쇼핑	명사	loafer	로퍼/끈 없는 구두/끈이 없는 구두	ˈloʊfɚ		Try these brown loafers with your suit.	정장에 이 갈색 로퍼를 신어 보세요.	끈을 묶지 않고 발을 쏙 넣어 신는 구두예요.
+2	쇼핑	명사	pendant	펜던트/목걸이 장식/목걸이에 달린 장식	ˈpɛndənt		The pendant on her necklace is shaped like a star.	그녀의 목걸이에 달린 펜던트는 별 모양이에요.	목걸이 체인 아래에 매달린 장식이에요.
+2	쇼핑	명사	gem	보석/보석 알	dʒɛm		The tiny blue gem caught my eye.	작고 푸른 보석이 눈에 띄었어요.	catch my eye는 눈길을 사로잡는다는 표현이에요.
+2	쇼핑/자연	명사	crystal	수정/크리스털/크리스탈/수정석	ˈkɹɪstəl	[["2","쇼핑/자연","명사","수정/크리스털/크리스탈/수정석","목걸이에 다는 투명한 보석","She gave me a clear crystal on a chain.","그녀가 투명한 수정이 달린 목걸이를 줬어요.",""],["3","자연/학교","명사","결정/결정체","소금이나 얼음이 규칙적인 모양을 이룰 때","Tiny ice crystals formed on the window.","창문에 작은 얼음 결정이 생겼어요.",""]]
 2	쇼핑	명사	pearl	진주	pɝl		A pearl fell off my grandmother's necklace.	할머니의 목걸이에서 진주 하나가 떨어졌어요.	진주로 만든 장신구 이름 앞에도 써요.	pearl earrings 진주 귀걸이
 2	쇼핑	명사	emerald	에메랄드	ˈɛmɹəld		The green stone in this ring is an emerald.	이 반지의 초록색 보석은 에메랄드예요.	색을 표현할 때는 emerald green이라고 해요.
-2	쇼핑	명사	ruby	루비	ˈɹubi		She chose a ring with a small red ruby.	그녀는 작은 빨간 루비가 박힌 반지를 골랐어요.	여러 개라면 y를 i로 바꾸고 -es를 붙여 rubies라고 해요.
-2	쇼핑	명사	platinum	백금/플래티넘	ˈplætnəm		Is this ring made of silver or platinum?	이 반지는 은으로 만들었나요, 백금으로 만들었나요?	재료를 물을 때는 be made of를 써요.
+2	쇼핑	명사	ruby	루비	ˈɹubi		She chose a ring with a small red ruby.	그녀는 작은 빨간 루비가 박힌 반지를 골랐어요.	ruby의 복수형은 끝의 y를 i로 바꾸고 -es를 붙인 rubies예요.
+2	쇼핑	명사	platinum	백금/플래티넘/플래티늄	ˈplætnəm		Is this ring made of silver or platinum?	이 반지는 은으로 만들었나요, 백금으로 만들었나요?	재료를 물을 때는 be made of를 써요.
 3	쇼핑	명사	garment	의류/옷 한 벌	ˈɡɑɹmənt		Check the label before washing the garment.	옷을 세탁하기 전에 라벨을 확인하세요.	garment는 옷 한 벌을 셀 수 있게 나타내는 말이에요. 주로 상품 설명이나 세탁 안내에 나와요.
 3	쇼핑	명사	apparel	의복/의류	əˈpæɹəl		The second floor is for sports apparel and footwear.	2층은 운동복과 운동화 매장이에요.	apparel은 의복을 통틀어 말하며 주로 매장이나 업계에서 써요.
 3	쇼핑	명사	attire	복장/옷차림	əˈtaɪɚ		What kind of attire is appropriate for the ceremony?	행사에는 어떤 복장이 적절한가요?	어떤 자리에 맞춰 차려입는 옷을 말할 때 자주 써요.	formal attire · 정장 차림
@@ -4676,28 +4676,28 @@
 1	쇼핑	형용사	striped	줄무늬가 있는/줄무늬의/줄무늬	stɹaɪpt		Do you like the striped skirt or the polka-dot one?	줄무늬 치마와 물방울무늬 치마 중 어느 게 좋아요?
 1	쇼핑	형용사	spotted	반점이 있는/물방울무늬의/점박이/점이 있는	ˈspɑtɪd		She tried on a spotted skirt.	그녀는 물방울무늬 치마를 입어 봤어요.
 1	쇼핑	형용사	polka-dot	물방울무늬의/물방울무늬/땡땡이무늬의	ˈpoʊlkəˌdɑt		Do you like the striped skirt or the polka-dot one?	줄무늬 치마와 물방울무늬 치마 중 어느 게 좋아요?
-2	쇼핑	형용사	trendy	유행하는/최신 유행의	ˈtɹɛndi		These jackets are trendy right now.	요즘 이런 재킷이 유행이에요.	옷뿐 아니라 요즘 사람들이 많이 찾는 장소에도 쓸 수 있어요.	a trendy café 인기 있는 카페
-2	쇼핑	형용사	casual	편안한/격식을 차리지 않은/캐주얼한	ˈkæʒəwəl	[["2","쇼핑","형용사","편안한/격식을 차리지 않은/캐주얼한","청바지나 운동화 같은 옷차림","You can wear casual clothes to the party.","파티에는 편한 옷을 입고 와도 돼요.",""],["3","일상","형용사","가벼운/무심한/대수롭지 않은","깊이 생각하지 않고 던진 한마디","It was just a casual remark.","그냥 가볍게 한 말이었어요.",""]]
-2	쇼핑/음식	형용사	fancy	화려한/고급의/고급스러운/멋진	ˈfænsi	[["2","쇼핑/음식","형용사","화려한/고급의/고급스러운/멋진","특별한 날 예약하는 근사한 식당","They took us to a fancy restaurant.","그들은 우리를 고급 식당에 데려갔어요.",""],["3","일상/음식","동사","~하고 싶다/원하다/당기다","영국에서 간식이나 음료를 권할 때","Do you fancy a cup of tea?","차 한 잔 할래요?",""]]
-2	쇼핑	형용사	worn	닳은/해진	wɔɹn		The carpet looks worn near the door.	문 근처의 카펫이 닳아 보여요.	오래 써서 해진 상태를 말해요.
-2	쇼핑	형용사	torn	찢어진	tɔɹn		There's a photo of me in torn jeans.	찢어진 청바지를 입은 제 사진이 있어요.	tear의 과거분사 torn은 찢어진 상태도 나타내요.
-2	쇼핑	형용사	wrinkled	구겨진/주름진	ˈɹɪŋkəld		My shirt got wrinkled in the suitcase.	여행 가방에 넣어 둔 셔츠가 구겨졌어요.	get wrinkled는 구김이 생기는 변화를 나타내요.
-2	쇼핑	형용사	oversized	크게 나온/큰 치수의	ˈoʊvɚˌsaɪzd		I'm looking for an oversized sweater.	넉넉하게 나온 스웨터를 찾고 있어요.	처음부터 크게 입도록 만든 옷을 가리키기도 해요.
-2	쇼핑	형용사	baggy	헐렁한/통이 넓은	ˈbæɡi		These pants are too baggy around the knees.	이 바지는 무릎 부분이 너무 헐렁해요.	옷의 어느 부분이 헐렁한지 around 뒤에 이어요.
-2	쇼핑	형용사	sleeveless	민소매의/소매 없는	ˈslivlɪs		Do you have this dress in a sleeveless style?	이 원피스는 민소매로도 나오나요?	sleeve 뒤에 -less가 붙으면 소매가 없다는 뜻이 돼요.
-2	쇼핑	형용사	waterproof	방수의/물이 스며들지 않는	ˈwɔtɚˌpɹuf		Are these boots waterproof?	이 부츠는 방수가 되나요?	물건에 물이 스며들지 않는지 물을 때 써요.
-2	쇼핑	형용사	washable	세탁할 수 있는	ˈwɑʃəbəl		The seat cover is washable.	이 의자 커버는 세탁할 수 있어요.	machine washable이면 세탁기에 돌릴 수 있다는 뜻이에요.
-2	쇼핑	형용사	disposable	일회용의/쓰고 버리는	dɪˈspoʊzəbəl		We use reusable cups instead of disposable ones.	우리는 일회용 컵 대신 여러 번 쓰는 컵을 써요.	ones는 앞에서 말한 복수 명사 cups를 대신해요.
-2	쇼핑	형용사	reusable	재사용할 수 있는	ɹiˈuzəbəl		We use reusable cups instead of disposable ones.	우리는 일회용 컵 대신 여러 번 쓰는 컵을 써요.
-2	쇼핑	형용사	refillable	다시 채울 수 있는	ˌɹiˈfɪləbəl		Does this shop sell refillable pens?	이 가게에서 잉크를 다시 채울 수 있는 펜을 파나요?	다 쓰고 내용물만 다시 채울 수 있을 때 써요.
-2	쇼핑	형용사	adjustable	조절 가능한	əˈdʒʌstəbəl		I want a bag with an adjustable strap.	끈 길이를 조절할 수 있는 가방이 필요해요.	길이, 높이, 각도 등을 바꿀 수 있다는 뜻이에요.
-2	쇼핑/여행	형용사	compact	소형의/아담한/작은	ˈkɑmpækt	[["2","쇼핑/여행","형용사","소형의/아담한/작은","가방 안에 쉽게 들어가는 크기","I need a compact camera for my trip.","여행에 쓸 소형 카메라가 필요해요.",""],["4","자연/기술","동사","다지다/압축하다/꾹 누르다","흙을 누르고 단단하게 만들 때","The workers used a roller to compact the soil.","작업자들이 롤러로 흙을 다졌어요.","kəmˈpækt"]]
-2	쇼핑	형용사	bulky	부피가 큰	ˈbʌlki		My winter coat is too bulky to pack.	겨울 코트는 부피가 너무 커서 짐에 넣기 어려워요.	크기나 부피 때문에 다루기 불편할 때 써요.
-2	쇼핑	형용사	worthless	가치 없는/쓸모없는	ˈwɝθləs		The old ticket is worthless now, but I still keep it.	그 오래된 표는 이젠 가치가 없지만 아직도 간직하고 있어요.	worth에 -less를 붙여 가치가 없다고 표현해요.
-2	쇼핑	형용사	luxurious	호화로운/고급스러운	ləɡˈʒɝiəs		We spent one night in a luxurious hotel.	우리는 호화로운 호텔에서 하룻밤을 보냈어요.	시설이나 분위기가 무척 고급스러울 때 써요.
-2	쇼핑	형용사	secondhand	중고의/남이 쓰던	ˈsɛkəndˌhænd		I bought a secondhand bike from a neighbor.	이웃에게 중고 자전거를 샀어요.	다른 사람이 먼저 쓰던 물건이라는 뜻이에요.
-2	쇼핑	형용사	handmade	손으로 만든/수제의	ˌhændˈmeɪd		She sells handmade soap at the market.	그녀는 시장에서 수제 비누를 팔아요.	by hand로 손수 만들었다는 뜻을 형용사 하나로 표현해요.
-2	쇼핑	형용사	brand-new	완전히 새것인/새로 산	ˈbɹændˌnu		These shoes look brand-new after a good cleaning.	깨끗이 닦았더니 이 신발이 완전히 새것 같아요.	new보다 더 강조해서 새것이라고 할 때 써요.
+2	쇼핑	형용사	trendy	유행하는/최신 유행의/유행하다/트렌디한/유행에 맞는/유행인	ˈtɹɛndi		These jackets are trendy right now.	요즘 이런 재킷이 유행이에요.	옷뿐 아니라 요즘 사람들이 많이 찾는 장소에도 쓸 수 있어요.	a trendy café 인기 있는 카페
+2	쇼핑	형용사	casual	편안한/격식을 차리지 않은/캐주얼한/편한/격식을 차리지 않는/캐주얼	ˈkæʒəwəl	[["2","쇼핑","형용사","편안한/격식을 차리지 않은/캐주얼한/편한/격식을 차리지 않는/캐주얼","청바지나 운동화 같은 옷차림","You can wear casual clothes to the party.","파티에는 편한 옷을 입고 와도 돼요.",""],["3","일상","형용사","가벼운/무심한/대수롭지 않은","깊이 생각하지 않고 던진 한마디","It was just a casual remark.","그냥 가볍게 한 말이었어요.",""]]
+2	쇼핑/음식	형용사	fancy	화려한/고급의/고급스러운/멋진/근사한/고급인/고급스럽다	ˈfænsi	[["2","쇼핑/음식","형용사","화려한/고급의/고급스러운/멋진/근사한/고급인/고급스럽다","특별한 날 정장을 차려입고 가는 식당","They took us to a fancy restaurant.","그들은 우리를 고급 식당에 데려갔어요.",""],["3","일상/음식","동사","~하고 싶다/원하다/당기다","영국에서 간식이나 음료를 권할 때","Do you fancy a cup of tea?","차 한 잔 할래요?",""]]
+2	쇼핑	형용사	worn	닳은/해진/낡은/닳아 해진/닳아 버린	wɔɹn		The carpet looks worn near the door.	문 근처의 카펫이 닳아 보여요.	오래 써서 해진 상태를 말해요.
+2	쇼핑	형용사	torn	찢어진/찢긴/찢기다/찢어지다	tɔɹn		There's a photo of me in torn jeans.	찢어진 청바지를 입은 제 사진이 있어요.	tear의 과거분사 torn은 찢어진 상태도 나타내요.
+2	쇼핑	형용사	wrinkled	구겨진/주름진/주름이 진/구김이 간/구겨지다	ˈɹɪŋkəld		My shirt got wrinkled in the suitcase.	여행 가방에 넣어 둔 셔츠가 구겨졌어요.	get wrinkled는 구김이 생기는 변화를 나타내요.
+2	쇼핑	형용사	oversized	크게 나온/큰 치수의/넉넉한/큰 사이즈의/오버사이즈의/오버핏의	ˈoʊvɚˌsaɪzd		I'm looking for an oversized sweater.	넉넉하게 나온 스웨터를 찾고 있어요.	처음부터 크게 입도록 만든 옷을 가리키기도 해요.
+2	쇼핑	형용사	baggy	헐렁한/통이 넓은/헐겁다/헐렁하다/품이 넓은	ˈbæɡi		These pants are too baggy around the knees.	이 바지는 무릎 부분이 너무 헐렁해요.	around 뒤에 헐렁한 부분을 말해요. around the knees는 ‘무릎 부분이’라는 뜻이에요.
+2	쇼핑	형용사	sleeveless	민소매의/소매 없는/민소매/소매가 없는	ˈslivlɪs		Do you have this dress in a sleeveless style?	이 원피스는 민소매로도 나오나요?	sleeve 뒤에 -less가 붙으면 소매가 없다는 뜻이 돼요.
+2	쇼핑	형용사	waterproof	방수의/물이 스며들지 않는/방수/방수가 되는/방수되는/방수 기능이 있는	ˈwɔtɚˌpɹuf		Are these boots waterproof?	이 부츠는 방수가 되나요?	물건에 물이 스며들지 않는지 물을 때 써요.
+2	쇼핑	형용사	washable	세탁할 수 있는/빨 수 있는/세탁 가능한/물세탁이 가능한	ˈwɑʃəbəl		The seat cover is washable.	이 의자 커버는 세탁할 수 있어요.	machine washable이면 세탁기에 돌릴 수 있다는 뜻이에요.
+2	쇼핑	형용사	disposable	일회용의/쓰고 버리는/일회용/한 번 쓰고 버리는	dɪˈspoʊzəbəl		We use reusable cups instead of disposable ones.	우리는 일회용 컵 대신 여러 번 쓰는 컵을 써요.	ones는 앞에서 말한 복수 명사 cups를 대신해요.
+2	쇼핑	형용사	reusable	재사용할 수 있는/재사용 가능한/다시 쓸 수 있는/여러 번 쓸 수 있는/다회용의	ˌɹiˈjuzəbəl		We use reusable cups instead of disposable ones.	우리는 일회용 컵 대신 여러 번 쓰는 컵을 써요.
+2	쇼핑	형용사	refillable	다시 채울 수 있는/리필 가능한/다시 채워 쓸 수 있는	ˌɹiˈfɪləbəl		Does this shop sell refillable pens?	이 가게에서 잉크를 다시 채울 수 있는 펜을 파나요?	다 쓰고 내용물만 다시 채울 수 있을 때 써요.
+2	쇼핑	형용사	adjustable	조절 가능한/조절할 수 있는/조정 가능한/조절되는	əˈdʒʌstəbəl		I want a bag with an adjustable strap.	끈 길이를 조절할 수 있는 가방을 원해요.	길이, 높이, 각도 등을 바꿀 수 있다는 뜻이에요.
+2	쇼핑/여행	형용사	compact	소형의/아담한/작은/소형/작고 간편한/콤팩트한/작다	kəmˈpækt	[["2","쇼핑/여행","형용사","소형의/아담한/작은/소형/작고 간편한/콤팩트한/작다","가방 안에 쉽게 들어가는 크기","I need a compact camera for my trip.","여행에 쓸 소형 카메라가 필요해요.",""],["4","자연/기술","동사","다지다/압축하다/꾹 누르다","흙을 누르고 단단하게 만들 때","The workers used a roller to compact the soil.","작업자들이 롤러로 흙을 다졌어요.","kəmˈpækt"]]
+2	쇼핑	형용사	bulky	부피가 큰/부피가 크다/덩치가 큰	ˈbʌlki		My winter coat is too bulky to pack.	겨울 코트는 부피가 너무 커서 짐에 넣기 어려워요.	크기나 부피 때문에 다루기 불편할 때 써요.
+2	쇼핑	형용사	worthless	가치 없는/쓸모없는/가치가 없는/가치가 없다/무가치한/쓸모가 없는	ˈwɝθləs		The old ticket is worthless now, but I still keep it.	그 오래된 표는 이젠 가치가 없지만 아직도 간직하고 있어요.	worth에 -less를 붙여 가치가 없다고 표현해요.
+2	쇼핑	형용사	luxurious	호화로운/고급스러운/호화스러운/호화롭다/사치스러운/럭셔리한	lʌɡˈʒʊɹiəs		We spent one night in a luxurious hotel.	우리는 호화로운 호텔에서 하룻밤을 보냈어요.	시설이나 분위기가 무척 고급스러울 때 써요.
+2	쇼핑	형용사	secondhand	중고의/남이 쓰던/중고/쓰던/다른 사람이 쓰던	ˈsɛkəndˌhænd		I bought a secondhand bike from a neighbor.	이웃에게 중고 자전거를 샀어요.	다른 사람이 먼저 쓰던 물건이라는 뜻이에요.
+2	쇼핑	형용사	handmade	손으로 만든/수제의/수제/수공예의/손수 만든/수작업으로 만든	ˌhændˈmeɪd		She sells handmade soap at the market.	그녀는 시장에서 수제 비누를 팔아요.	by hand로 손수 만들었다는 뜻을 형용사 하나로 표현해요.
+2	쇼핑	형용사	brand-new	완전히 새것인/새로 산/새것의/아주 새로운/완전히 새로운/새것인	ˌbɹændˈnu		These shoes look brand-new after a good cleaning.	깨끗이 닦았더니 이 신발이 완전히 새것 같아요.	new보다 더 강조해서 새것이라고 할 때 써요.
 3	쇼핑	형용사	chic	세련된/멋진	ʃik		That short jacket looks very chic on you.	짧은 재킷을 입으니 아주 세련돼 보여요.
 3	쇼핑	형용사	elegant	우아한/고상한	ˈɛləɡənt		The watch has a timeless, elegant design.	유행을 타지 않는 우아한 디자인의 시계예요.
 3	쇼핑	형용사	timeless	유행을 타지 않는/오래가는	ˈtaɪmləs		The watch has a timeless, elegant design.	유행을 타지 않는 우아한 디자인의 시계예요.
@@ -4748,7 +4748,7 @@
 4	쇼핑	동사	undervalue	과소평가하다/가치를 낮게 매기다	ˈʌndɚˌvælju
 1	기술	명사	cellphone	휴대 전화/핸드폰/휴대폰	ˈsɛlfoʊn		I left my cellphone at home.	휴대 전화를 집에 두고 왔어요.
 1	기술	명사	telephone	전화기/전화	ˈtɛləˌfoʊn		She held the telephone handset.	그녀는 전화기 수화기를 들고 있었어요.
-1	기술	명사	desktop	데스크톱 컴퓨터/데스크톱/데스크탑/데스크탑 컴퓨터	ˈdɛskˌtɑp	[["1","기술","명사","데스크톱 컴퓨터/데스크톱/데스크탑/데스크탑 컴퓨터","노트북과 달리 한곳에 두고 쓰는 기기","I use a desktop at work.","직장에서는 데스크톱 컴퓨터를 써요.",""],["2","기술","명사","바탕 화면","컴퓨터의 여러 아이콘이 보일 때","Drag the folder to your desktop.","폴더를 바탕 화면으로 끌어다 놓으세요.",""]]
+1	기술	명사	desktop	데스크톱 컴퓨터/데스크톱/데스크탑/데스크탑 컴퓨터	ˈdɛskˌtɑp	[["1","기술","명사","데스크톱 컴퓨터/데스크톱/데스크탑/데스크탑 컴퓨터","노트북과 달리 한곳에 두고 쓰는 기기","I use a desktop at work.","직장에서는 데스크톱 컴퓨터를 써요.",""],["2","기술","명사","바탕 화면/데스크톱 화면/컴퓨터 바탕 화면/데스크탑 화면","컴퓨터의 여러 아이콘이 보일 때","Drag the folder to your desktop.","폴더를 바탕 화면으로 끌어다 놓으세요.",""]]
 1	기술	명사	webcam	웹캠/웹 카메라	ˈwɛbˌkæm		I tested my webcam and headset before the call.	통화 전에 웹캠과 헤드셋을 점검했어요.
 1	기술	명사	earbud	이어버드/인이어 이어폰/이어폰	ˈɪɹˌbʌd		I lost one earbud on the train.	기차에서 이어버드 한쪽을 잃어버렸어요.
 1	기술	명사	headset	헤드셋	ˈhɛdˌsɛt		I tested my webcam and headset before the call.	통화 전에 웹캠과 헤드셋을 점검했어요.
@@ -4765,96 +4765,96 @@
 1	기술	명사	voicemail	음성 사서함/음성 메시지	ˈvɔɪˌsmeɪl		I left a voicemail for my teacher.	선생님께 음성 메시지를 남겼어요.
 1	기술	명사	inbox	받은 편지함/수신함/받은 메일함	ˈɪnˌbɑks		Check your inbox for the code.	받은 편지함에서 인증 코드를 확인하세요.
 1	기술	명사	ringtone	벨소리	ˈɹɪŋˌtoʊn		I changed my ringtone yesterday.	어제 전화 벨소리를 바꿨어요.
-2	기술	명사	touchscreen	터치스크린/터치 화면	ˈtʌtʃˌskɹin		You can draw on the touchscreen with your finger.	터치스크린에 손가락으로 그림을 그릴 수 있어요.	손가락으로 화면을 톡 건드리는 동작은 tap이라고 해요.
-2	기술	명사	stylus	터치펜/스타일러스	ˈstaɪləs		I use a stylus to take notes on my tablet.	태블릿에 필기할 때 터치펜을 써요.	화면에 글씨를 쓰거나 그림을 그리는 펜이에요.
-2	기술	명사	keypad	키패드/버튼판	ˈkiˌpæd		Enter your room number on the keypad.	키패드에 방 번호를 입력하세요.	문 옆이나 전화기에 있는 작은 숫자 버튼판에도 써요.
-2	기술	명사	cursor	커서	ˈkɝsɚ		Put the cursor at the end of the sentence.	문장 끝에 커서를 놓으세요.	글자가 입력될 자리를 보여 주는 깜박이는 선을 말할 때 써요.
-2	기술	명사	pointer	포인터/화살표/마우스 포인터	ˈpɔɪntɚ	[["2","기술","명사","포인터/화살표/마우스 포인터","마우스를 움직이면 따라오는 표시","Move the pointer over the icon.","아이콘 위로 마우스 포인터를 옮기세요.",""],["3","학교/직장","명사","조언/요령/도움말","발표를 잘하는 방법을 알려 줄 때","Can you give me a few pointers on public speaking?","대중 앞에서 말하는 요령을 좀 알려 주실래요?",""]]
-2	기술	명사	toolbar	도구 모음	ˈtulˌbɑɹ		Click the pencil icon on the toolbar.	도구 모음에서 연필 아이콘을 누르세요.	도구 모음 위의 아이콘을 가리킬 때 on을 써요.
-2	기술	명사	homepage	홈페이지/첫 화면	ˈhoʊmˌpeɪdʒ		You can find our hours on the homepage.	홈페이지 첫 화면에서 영업시간을 확인할 수 있어요.	사이트에 들어가면 처음 보이는 페이지를 가리켜요.
-2	기술	명사	webpage	웹페이지	ˈwɛbˌpeɪdʒ		This webpage takes a long time to load.	이 웹페이지는 뜨는 데 시간이 오래 걸려요.	website가 사이트 전체라면 webpage는 그 안의 한 페이지예요.
-2	기술	명사	tab	탭	tæb	[["2","기술","명사","탭","브라우저에서 새 페이지를 따로 열 때","Open this link in a new tab.","이 링크를 새 탭에서 여세요.",""],["3","음식/여행","명사","계산서/외상 장부/술값","식당에서 나중에 한꺼번에 낼 금액","Can you put these drinks on my tab?","이 음료도 제 계산서에 추가해 주시겠어요?",""],["3","일상","명사","손잡이/잡아당기는 부분/당김쇠/고리","음료 캔 뚜껑을 열 때 당기는 것","Pull the tab to open the can.","고리를 잡아당겨 캔을 여세요.",""]]
-2	기술/일상	명사	bar	막대/표시줄/검색창	bɑɹ	[["2","기술/일상","명사","막대/표시줄/검색창","웹 주소를 입력하는 긴 칸","Type the address in the search bar.","검색창에 주소를 입력하세요.",""],["2","음식/일상","명사","한 개/한 줄/한 덩이/한 장/막대 모양의 한 덩이","초콜릿이나 비누를 세는 단위","I bought a bar of dark chocolate.","다크 초콜릿을 한 개 샀어요.",""],["2","여행/음식","명사","술집/바/주점","친구와 한잔하러 가는 곳","We met at a small bar near the station.","우리는 역 근처 작은 술집에서 만났어요.",""],["3","음식/여행","명사","카운터/바 테이블","음료를 만들어 주는 긴 탁자","Two people were sitting at the bar.","두 사람이 바 카운터에 앉아 있었어요.",""],["4","사회","동사","금지하다/막다/출입을 금하다","특정 장소에 들어가지 못하게 할 때","The new rules bar cars from the square.","새 규정에 따라 자동차는 광장에 들어갈 수 없어요.",""]]
-2	기술	명사	sidebar	사이드바/옆 메뉴	ˈsaɪdˌbɑɹ		Choose a folder from the sidebar.	사이드바에서 폴더를 하나 선택하세요.	화면 가장자리에 세로로 놓인 메뉴 영역을 말해요.
-2	기술	명사	banner	배너/띠 광고	ˈbænɚ	[["2","기술","명사","배너/띠 광고","사이트 맨 위에 보이는 안내 이미지","Click the banner at the top of the page.","페이지 상단의 배너를 클릭하세요.",""],["2","사회/일상","명사","현수막/깃발/플래카드","행사장에 걸어 두는 긴 천","They hung a welcome banner above the door.","그들은 문 위에 환영 현수막을 걸었어요.",""]]
-2	기술	명사	avatar	아바타	ˈævəˌtɑɹ		I chose a small green frog as my avatar.	작은 초록색 개구리를 제 아바타로 골랐어요.	choose A as B는 A를 B로 고르다는 뜻이에요.
-2	기술	명사	username	사용자 이름/아이디	ˈjuzɚˌneɪm		The username I want is already taken.	제가 쓰려는 아이디는 이미 다른 사람이 쓰고 있어요.	가입할 때 이름이 이미 사용 중이면 taken이라고 해요.
-2	기술	명사	nickname	별명/닉네임	ˈnɪkˌneɪm		My friends call me by my nickname.	친구들은 저를 별명으로 불러요.	이름이나 별명으로 부른다고 할 때 by를 써요.
-2	기술	명사	passcode	비밀번호/암호	ˈpæsˌkoʊd		I forgot the passcode for my phone.	휴대폰 비밀번호를 잊어버렸어요.	기기를 열 때 입력하는 짧은 암호를 뜻해요.
-2	기술	명사	fingerprint	지문	ˈfɪŋɡɚˌpɹɪnt		I unlock my phone with my fingerprint.	저는 지문으로 휴대폰 잠금을 풀어요.	수단을 나타낼 때 with 뒤에 말해요.
-2	기술	명사	login	로그인/접속	ˈlɔˌɡɪn		The login screen appeared again.	로그인 화면이 다시 나타났어요.	화면 이름에서는 login으로 붙여 쓰고 동작은 log in으로 띄어 써요.
-2	기술	명사	logout	로그아웃	ˈlɔˌɡaʊt		Where's the logout button?	로그아웃 버튼은 어디에 있나요?	동작을 말할 때는 log out으로 띄어 써요.	Don't forget to log out. 로그아웃하는 걸 잊지 마세요.
-2	기술	명사	sign-up	가입/회원 가입	ˈsaɪnˌʌp		The sign-up form asks for my email address.	가입 양식에 이메일 주소를 쓰게 돼 있어요.	가입하다는 sign up으로 두 단어예요.
-2	기술	명사	subscriber	구독자/가입자	səbˈskɹaɪbɚ		I'm a new subscriber to your newsletter.	저는 소식지를 새로 구독한 독자예요.	무엇을 구독하는지는 to 뒤에 이어요.
-2	기술/일상	명사	alert	알림/경고/경보	əˈlɝt	[["2","기술/일상","명사","알림/경고/경보","휴대폰으로 날씨 소식을 받을 때","I got a weather alert on my phone.","휴대폰으로 기상 경보를 받았어요.",""],["3","일상/여행","형용사","정신을 바짝 차린/주의하는/기민한/경계하는","주변의 변화를 놓치지 않는 상태","A short walk helps me stay alert.","잠깐 걸으면 정신을 또렷이 유지하는 데 도움이 돼요.",""],["3","일상/직장","동사","알리다/경고하다/주의를 주다","문제를 발견해 담당자에게 전할 때","Please alert the staff if you see a leak.","물이 새는 곳을 보면 직원에게 알려 주세요.",""]]
-2	기술	명사	follower	팔로워/구독자	ˈfɑloʊɚ	[["2","기술","명사","팔로워/구독자","온라인 계정의 새 소식을 받아 보는 사람","My cat has more followers than I do.","제 고양이가 저보다 팔로워가 많아요.",""],["3","사회","명사","추종자/지지자/신봉자","한 지도자의 뜻을 따르는 사람","The leader spoke to his followers.","그 지도자는 자신의 지지자들에게 연설했어요.",""]]
-2	기술	명사	hashtag	해시태그	ˈhæʃˌtæɡ		Use this hashtag to find more photos.	이 해시태그로 사진을 더 찾아보세요.	같은 주제의 글을 쉽게 찾도록 # 뒤에 붙이는 말이에요.
-2	기술/일상	명사	caption	설명 문구/사진 설명/캡션	ˈkæpʃən	[["2","기술/일상","명사","설명 문구/사진 설명/캡션","사진 아래에 적는 짧은 글","I wrote a funny caption for the photo.","사진에 재미있는 설명 문구를 달았어요.",""],["2","기술/취미","명사","자막/화면 자막","영상을 볼 때 대화를 글로 읽을 수 있는 기능","Can you turn on the English captions?","영어 자막 좀 켜 줄래요?",""]]
-2	기술	명사	thumbnail	미리 보기 이미지/썸네일/섬네일	ˈθʌmˌneɪl	[["2","기술","명사","미리 보기 이미지/썸네일/섬네일","영상을 누르기 전에 보이는 작은 그림","Click the thumbnail to watch the video.","미리 보기 이미지를 누르면 동영상을 볼 수 있어요.",""],["3","건강","명사","엄지손톱","손에서 가장 굵은 손가락 끝에 난 부분","I broke my thumbnail opening a box.","상자를 열다가 엄지손톱이 부러졌어요.",""]]
-2	기술	명사	livestream	생방송/실시간 방송	ˈlaɪvˌstɹim		The concert livestream starts at eight.	콘서트 생방송은 8시에 시작해요.	인터넷으로 실시간 중계하는 방송을 말해요.
-2	기술	명사	podcast	팟캐스트	ˈpɔdˌkæst		I listen to a podcast on my way to work.	출근길에 팟캐스트를 들어요.	listen 뒤에는 to를 붙여 무엇을 듣는지 말해요.
+2	기술	명사	touchscreen	터치스크린/터치 화면/터치식 화면/터치 패널	ˈtʌtʃˌskɹin		You can draw on the touchscreen with your finger.	터치스크린에 손가락으로 그림을 그릴 수 있어요.	손가락으로 화면을 톡 건드리는 동작은 tap이라고 해요.
+2	기술	명사	stylus	터치펜/스타일러스/스타일러스 펜/전자 펜	ˈstaɪləs		I use a stylus to take notes on my tablet.	태블릿에 필기할 때 터치펜을 써요.	화면에 글씨를 쓰거나 그림을 그리는 펜이에요.
+2	기술	명사	keypad	키패드/버튼판/숫자판/숫자 키패드/키 입력판	ˈkiˌpæd		Enter your room number on the keypad.	키패드에 방 번호를 입력하세요.	문 옆이나 전화기에 있는 작은 숫자 버튼판에도 써요.
+2	기술	명사	cursor	커서/입력 위치 표시	ˈkɝsɚ		Put the cursor at the end of the sentence.	문장 끝에 커서를 놓으세요.	글자가 입력될 자리를 보여 주는 깜박이는 선을 말할 때 써요.
+2	기술	명사	pointer	포인터/화살표/마우스 포인터/마우스 화살표/마우스 커서	ˈpɔɪntɚ	[["2","기술","명사","포인터/화살표/마우스 포인터/마우스 화살표/마우스 커서","마우스를 움직이면 따라오는 표시","Move the pointer over the icon.","아이콘 위로 마우스 포인터를 옮기세요.",""],["3","학교/직장","명사","조언/요령/도움말","발표를 잘하는 방법을 알려 줄 때","Can you give me a few pointers on public speaking?","대중 앞에서 말하는 요령을 좀 알려 주실래요?",""]]
+2	기술	명사	toolbar	도구 모음/툴바/도구 막대	ˈtulˌbɑɹ		Click the pencil icon on the toolbar.	도구 모음에서 연필 아이콘을 누르세요.	도구 모음 위의 아이콘을 가리킬 때 on을 써요.
+2	기술	명사	homepage	홈페이지/첫 화면/첫 페이지/메인 페이지/시작 페이지	ˈhoʊmˌpeɪdʒ		You can find our hours on the homepage.	홈페이지 첫 화면에서 영업시간을 확인할 수 있어요.	사이트에 들어가면 처음 보이는 페이지를 가리켜요.
+2	기술	명사	webpage	웹페이지/웹 문서/인터넷 페이지	ˈwɛbˌpeɪdʒ		This webpage takes a long time to load.	이 웹페이지는 뜨는 데 시간이 오래 걸려요.	website가 사이트 전체라면 webpage는 그 안의 한 페이지예요.
+2	기술	명사	tab	탭/브라우저 탭	tæb	[["2","기술","명사","탭/브라우저 탭","브라우저에서 새 페이지를 따로 열 때","Open this link in a new tab.","이 링크를 새 탭에서 여세요.",""],["3","음식/여행","명사","계산서/외상 장부/술값","식당에서 나중에 한꺼번에 낼 금액","Can you put these drinks on my tab?","이 음료도 제 계산서에 추가해 주시겠어요?",""],["3","일상","명사","손잡이/잡아당기는 부분/당김쇠/고리","음료 캔 뚜껑을 열 때 당기는 것","Pull the tab to open the can.","고리를 잡아당겨 캔을 여세요.",""]]
+2	기술/일상	명사	bar	막대/표시줄/검색창/입력창/막대 모양의 칸/검색 표시줄	bɑɹ	[["2","기술/일상","명사","막대/표시줄/검색창/입력창/막대 모양의 칸/검색 표시줄","브라우저에서 검색어를 입력하는 긴 칸","Type the address in the search bar.","검색창에 주소를 입력하세요.",""],["2","음식/일상","명사","한 개/한 줄/한 덩이/한 장/막대 모양의 한 덩이/한 덩어리/한 판","초콜릿이나 비누를 세는 단위","I bought a bar of dark chocolate.","다크 초콜릿 한 개를 샀어요.",""],["2","여행/음식","명사","술집/바/주점","친구와 한잔하러 가는 곳","We met at a small bar near the station.","우리는 역 근처 작은 술집에서 만났어요.",""],["3","음식/여행","명사","카운터/바 테이블","음료를 만들어 주는 긴 탁자","Two people were sitting at the bar.","두 사람이 바 카운터에 앉아 있었어요.",""],["4","사회","동사","금지하다/막다/출입을 금하다","특정 장소에 들어가지 못하게 할 때","The new rules bar cars from the square.","새 규정에 따라 자동차는 광장에 들어갈 수 없어요.",""]]
+2	기술	명사	sidebar	사이드바/옆 메뉴/옆쪽 메뉴/측면 메뉴/옆면 표시줄	ˈsaɪdˌbɑɹ		Choose a folder from the sidebar.	사이드바에서 폴더를 하나 선택하세요.	화면 가장자리에 세로로 놓인 메뉴 영역을 말해요.
+2	기술	명사	banner	배너/띠 광고/배너 광고/광고 배너	ˈbænɚ	[["2","기술","명사","배너/띠 광고/배너 광고/광고 배너","사이트 맨 위에 보이는 안내 이미지","Click the banner at the top of the page.","페이지 상단의 배너를 클릭하세요.",""],["2","사회/일상","명사","현수막/깃발/플래카드/펼침막","행사장에 걸어 두는 긴 천","They hung a welcome banner above the door.","그들은 문 위에 환영 현수막을 걸었어요.",""]]
+2	기술	명사	avatar	아바타/온라인 캐릭터/가상 캐릭터	ˈævəˌtɑɹ		I chose a small green frog as my avatar.	작은 초록색 개구리를 제 아바타로 골랐어요.	choose A as B는 ‘A를 B로 고르다’라는 뜻이에요.
+2	기술	명사	username	사용자 이름/아이디/사용자명/계정 이름/사용자 아이디	ˈjuzɚˌneɪm		The username I want is already taken.	제가 쓰려는 아이디는 이미 다른 사람이 쓰고 있어요.	가입할 때 이름이 이미 사용 중이면 taken이라고 해요.
+2	기술	명사	nickname	별명/닉네임/애칭	ˈnɪkˌneɪm		My friends call me by my nickname.	친구들은 저를 별명으로 불러요.	이름이나 별명으로 부른다고 할 때 by를 써요.
+2	기술	명사	passcode	비밀번호/암호/잠금 번호/암호 코드/잠금 암호	ˈpæsˌkoʊd		I forgot the passcode for my phone.	휴대폰 비밀번호를 잊어버렸어요.	기기를 열 때 입력하는 짧은 암호를 뜻해요.
+2	기술	명사	fingerprint	지문/손가락 지문	ˈfɪŋɡɚˌpɹɪnt		I unlock my phone with my fingerprint.	저는 지문으로 휴대폰 잠금을 풀어요.	잠금을 풀 때 쓰는 수단은 with 뒤에 써요.
+2	기술	명사	login	로그인/접속/계정 접속	ˈlɑɡ.ɪn		The login screen appeared again.	로그인 화면이 다시 나타났어요.	화면 이름에서는 login으로 붙여 쓰고 동작은 log in으로 띄어 써요.
+2	기술	명사	logout	로그아웃/접속 종료/계정에서 나가기	ˈlɑɡ.aʊt		Where's the logout button?	로그아웃 버튼은 어디에 있나요?	동작을 말할 때는 log out으로 띄어 써요.	Don't forget to log out. 로그아웃하는 걸 잊지 마세요.
+2	기술	명사	sign-up	가입/회원 가입/등록/가입 신청/회원 등록	ˈsaɪnˌʌp		The sign-up form asks for my email address.	가입 양식에 이메일 주소를 쓰게 돼 있어요.	‘가입하다’라는 동사 표현은 sign up으로 띄어 써요.
+2	기술	명사	subscriber	구독자/가입자/정기 구독자/구독하는 사람	səbˈskɹaɪbɚ		I'm a new subscriber to your newsletter.	저는 이번에 소식지를 구독하기 시작한 새 구독자예요.	구독하는 대상은 to 뒤에 써요.
+2	기술/일상	명사	alert	알림/경고/경보/경고 알림/알림 메시지	əˈlɝt	[["2","기술/일상","명사","알림/경고/경보/경고 알림/알림 메시지","휴대폰으로 날씨 소식을 받을 때","I got a weather alert on my phone.","휴대폰으로 기상 경보를 받았어요.",""],["3","일상/여행","형용사","정신을 바짝 차린/주의하는/기민한/경계하는","주변의 변화를 놓치지 않는 상태","A short walk helps me stay alert.","잠깐 걸으면 정신을 또렷이 유지하는 데 도움이 돼요.",""],["3","일상/직장","동사","알리다/경고하다/주의를 주다","문제를 발견해 담당자에게 전할 때","Please alert the staff if you see a leak.","물이 새는 곳을 보면 직원에게 알려 주세요.",""]]
+2	기술	명사	follower	팔로워/구독자/팔로우하는 사람	ˈfɑloʊɚ	[["2","기술","명사","팔로워/구독자/팔로우하는 사람","온라인 계정의 새 소식을 받아 보는 사람","My cat has more followers than I do.","제 고양이가 저보다 팔로워가 많아요.",""],["3","사회","명사","추종자/지지자/신봉자","한 지도자의 뜻을 따르는 사람","The leader spoke to his followers.","그 지도자는 자신의 지지자들에게 연설했어요.",""]]
+2	기술	명사	hashtag	해시태그/해쉬태그	ˈhæʃˌtæɡ		Use this hashtag to find more photos.	이 해시태그로 사진을 더 찾아보세요.	같은 주제의 글을 쉽게 찾도록 # 뒤에 붙이는 말이에요.
+2	기술/일상	명사	caption	설명 문구/사진 설명/캡션/사진 설명문/사진에 붙인 설명/설명 글	ˈkæpʃən	[["2","기술/일상","명사","설명 문구/사진 설명/캡션/사진 설명문/사진에 붙인 설명/설명 글","사진 아래에 적는 짧은 글","I wrote a funny caption for the photo.","사진에 재미있는 설명 문구를 달았어요.",""],["2","기술/취미","명사","자막/화면 자막/영상 자막/동영상 자막","영상을 볼 때 대화를 글로 읽을 수 있는 기능","Can you turn on the English captions?","영어 자막 좀 켜 줄래요?",""]]
+2	기술	명사	thumbnail	미리 보기 이미지/썸네일/섬네일/미리 보기/축소 이미지	ˈθʌmˌneɪl	[["2","기술","명사","미리 보기 이미지/썸네일/섬네일/미리 보기/축소 이미지","영상을 누르기 전에 보이는 작은 그림","Click the thumbnail to watch the video.","미리 보기 이미지를 누르면 동영상을 볼 수 있어요.",""],["3","건강","명사","엄지손톱","손에서 가장 굵은 손가락 끝에 난 부분","I broke my thumbnail opening a box.","상자를 열다가 엄지손톱이 부러졌어요.",""]]
+2	기술	명사	livestream	생방송/실시간 방송/라이브 방송/실시간 중계/생중계/라이브 스트리밍	ˈlaɪvˌstɹim		The concert livestream starts at eight.	콘서트 생방송은 8시에 시작해요.	인터넷으로 실시간 중계하는 방송을 말해요.
+2	기술	명사	podcast	팟캐스트	ˈpɑd.kæst		I listen to a podcast on my way to work.	출근길에 팟캐스트를 들어요.	listen 뒤에는 to를 붙여 무엇을 듣는지 말해요.
 2	기술	명사	blog	블로그	blɔɡ		She writes a blog about life in a small town.	그녀는 작은 마을에서의 생활을 블로그에 써요.	블로그에 글 한 편을 올리는 건 write a blog post라고 해요.
-2	기술	명사	blogger	블로거	ˈblɔɡɚ		A local food blogger recommended this place.	지역 음식 블로거가 이곳을 추천했어요.	blog에 -er를 붙일 때 g를 하나 더 써요.
-2	기술	명사	vlog	영상 일기/브이로그	vlɑɡ		We made a short vlog about our first camping trip.	우리는 첫 캠핑 여행을 담은 짧은 브이로그를 만들었어요.	video와 blog가 합쳐진 말이에요.
-2	기술	명사	playlist	재생 목록	ˈpleɪlɪst		Can you add this song to my playlist?	이 노래를 제 재생 목록에 추가해 줄래요?	add A to B는 A를 B에 추가한다는 말이에요.
-2	기술	명사	graphics	그래픽/도형	ˈɡɹæfɪks		The new game has amazing graphics.	새 게임은 그래픽이 정말 멋져요.	게임이나 화면 속 시각 효과를 말할 때 보통 복수형으로 써요.
-2	기술/일상	명사	filter	필터/거르개/여과기	ˈfɪltɚ	[["2","기술/일상","명사","필터/거르개/여과기","물속의 작은 찌꺼기를 빼낼 때 쓰는 물건","It's time to change the water filter.","정수 필터를 교체할 때가 됐어요.",""],["2","기술/취미","명사","사진 필터/사진 효과/보정 효과","촬영한 사진의 색감을 바꿀 때","I used a black-and-white filter on the photo.","사진에 흑백 필터를 적용했어요.",""],["3","기술/쇼핑","동사","걸러 내다/거르다/여과하다/추리다/필터링하다","원하는 조건을 기준으로 상품을 찾을 때","You can filter the results by price.","가격을 기준으로 검색 결과를 추릴 수 있어요.",""]]
-2	기술/취미	명사	clip	짧은 영상/영상 클립/동영상 클립	klɪp	[["2","기술/취미","명사","짧은 영상/영상 클립/동영상 클립","동영상의 한 부분","We watched a clip from the movie.","영화의 한 장면을 봤어요.",""],["2","일상/학교","명사","클립/집게","종이를 묶어 두는 물건","I need a clip for these papers.","이 서류들을 묶을 클립이 필요해요.",""],["3","일상","동사","집게로 고정하다/끼우다/고정하다","옷깃에 마이크를 달 때","Clip the microphone to your shirt.","마이크를 셔츠에 고정하세요.",""]]
-2	기술/학교	명사	archive	보관소/기록 보관 파일/자료실/기록 보관소	ˈɑɹˌkaɪv	[["2","기술/학교","명사","보관소/기록 보관 파일/자료실/기록 보관소","오래된 자료를 모아 둔 곳","I found the article in an online archive.","온라인 자료실에서 그 기사를 찾았어요.",""],["3","기술/직장","동사","보관하다/따로 저장하다","예전 이메일을 지우지 않고 정리할 때","You can archive these messages.","이 메시지들은 보관함으로 옮길 수 있어요.",""]]
-2	기술	명사	junk	쓸모없는 것/잡동사니	dʒʌŋk		My desk is full of junk.	책상 위가 잡동사니로 가득해요.	셀 수 없는 명사예요. 원치 않는 광고 메일은 junk mail이라고 해요.
-2	기술	명사	spam	스팸/광고성 메시지	spæm		Your email went straight to my spam folder.	보내 주신 이메일이 바로 스팸 메일함으로 들어갔어요.	광고처럼 원치 않는 메시지를 통틀어 말해요.
-2	기술	명사	typo	오타/오식	ˈtaɪpoʊ		There's a typo in my name on the ticket.	표에 적힌 제 이름에 오타가 있어요.	입력하다 잘못 친 글자를 가리키는 말이에요.	a small typo 사소한 오타
-2	기술	명사	outbox	보낼 편지함	ˈaʊtˌbɑks		The message is still in my outbox.	메시지가 아직 보낼 편지함에 있어요.	받은 편지함은 inbox, 보내기를 기다리는 곳은 outbox예요.
-2	기술	명사	forum	게시판/토론장	ˈfɔɹəm		I asked a question on a travel forum.	여행 게시판에 질문을 올렸어요.	인터넷 게시판에 글을 올릴 때 on을 써요.
-2	기술	명사	chatroom	채팅방	ˈtʃætˌɹum		Only five people were in the chatroom.	채팅방에는 다섯 명밖에 없었어요.	온라인 공간 안에 있다고 말할 때도 in을 써요.
-2	기술	명사	messenger	메신저/메신저 앱	ˈmɛsəndʒɚ	[["2","기술","명사","메신저/메신저 앱","인터넷에서 짧은 글을 주고받는 프로그램","We use a messenger app to stay in touch.","우리는 메신저 앱으로 연락을 주고받아요.",""],["3","일상","명사","전달자/전령/심부름꾼","소식이나 편지를 전하러 온 사람","A messenger arrived with a letter.","전령 한 명이 편지를 들고 왔어요.",""]]
-2	기술	명사	hotspot	무선 접속 지점/핫스폿/핫스팟/와이파이 접속 지점	ˈhɑtˌspɑt	[["2","기술","명사","무선 접속 지점/핫스폿/핫스팟/와이파이 접속 지점","밖에서 노트북으로 인터넷을 쓸 때","I used my phone as a mobile hotspot.","휴대폰을 모바일 핫스폿으로 썼어요.",""],["3","여행/취미","명사","인기 명소/인기 지역/명소/인기 장소","여행객이 많이 찾는 곳","The island is a tourist hotspot.","그 섬은 관광객에게 인기 있는 명소예요.",""]]
+2	기술	명사	blogger	블로거/블로그 운영자/블로그를 쓰는 사람	ˈblɔɡɚ		A local food blogger recommended this place.	현지 맛집 블로거가 이곳을 추천했어요.	blog에 -er를 붙일 때 g를 하나 더 써요.
+2	기술	명사	vlog	영상 일기/브이로그/비디오 블로그/영상 블로그/동영상 일기	vlɑɡ		We made a short vlog about our first camping trip.	우리는 첫 캠핑 여행을 담은 짧은 브이로그를 만들었어요.	video와 blog가 합쳐진 말이에요.
+2	기술	명사	playlist	재생 목록/플레이리스트/곡 목록	ˈpleɪlɪst		Can you add this song to my playlist?	이 노래를 제 재생 목록에 추가해 줄래요?	add A to B는 A를 B에 추가한다는 말이에요.
+2	기술	명사	graphics	그래픽/도형/컴퓨터 그래픽/화면 그래픽	ˈɡɹæfɪks		The new game has amazing graphics.	새 게임은 그래픽이 정말 멋져요.	게임이나 화면 속 시각 효과를 말할 때 보통 복수형으로 써요.
+2	기술/일상	명사	filter	필터/거르개/여과기/정수 필터/여과 장치	ˈfɪltɚ	[["2","기술/일상","명사","필터/거르개/여과기/정수 필터/여과 장치","물속의 작은 찌꺼기를 빼낼 때 쓰는 물건","It's time to change the water filter.","정수 필터를 교체할 때가 됐어요.",""],["2","기술/취미","명사","사진 필터/사진 효과/보정 효과/필터/사진 보정 필터/보정 필터","촬영한 사진의 색감을 바꿀 때","I used a black-and-white filter on the photo.","사진에 흑백 필터를 적용했어요.",""],["3","기술/쇼핑","동사","걸러 내다/거르다/여과하다/추리다/필터링하다","원하는 조건을 기준으로 상품을 찾을 때","You can filter the results by price.","가격을 기준으로 검색 결과를 추릴 수 있어요.",""]]
+2	기술/취미	명사	clip	짧은 영상/영상 클립/동영상 클립/클립/짧은 동영상/영상 일부	klɪp	[["2","기술/취미","명사","짧은 영상/영상 클립/동영상 클립/클립/짧은 동영상/영상 일부","동영상의 한 부분","We watched a clip from the movie.","영화의 한 장면을 봤어요.",""],["2","일상/학교","명사","클립/집게/종이 클립/서류 클립/종이 집게","종이를 묶어 두는 물건","I need a clip for these papers.","이 서류들을 묶을 클립이 필요해요.",""],["3","일상","동사","집게로 고정하다/끼우다/고정하다","옷깃에 마이크를 달 때","Clip the microphone to your shirt.","마이크를 셔츠에 고정하세요.",""]]
+2	기술/학교	명사	archive	보관소/기록 보관 파일/자료실/기록 보관소/아카이브/기록 보관함/자료 보관소	ˈɑɹˌkaɪv	[["2","기술/학교","명사","보관소/기록 보관 파일/자료실/기록 보관소/아카이브/기록 보관함/자료 보관소","오래된 자료를 모아 둔 곳","I found the article in an online archive.","온라인 자료실에서 그 기사를 찾았어요.",""],["3","기술/직장","동사","보관하다/따로 저장하다","예전 이메일을 지우지 않고 정리할 때","You can archive these messages.","이 메시지들은 보관함으로 옮길 수 있어요.",""]]
+2	기술	명사	junk	쓸모없는 것/잡동사니/쓸데없는 것/잡동사니들/쓸모없는 물건	dʒʌŋk		My desk is full of junk.	책상 위가 잡동사니로 가득해요.	셀 수 없는 명사예요. 원치 않는 광고 메일은 junk mail이라고 해요.
+2	기술	명사	spam	스팸/광고성 메시지/스팸 메일/스팸 메시지/광고 메일/원치 않는 메일	spæm		Your email went straight to my spam folder.	보내 주신 이메일이 바로 스팸 메일함으로 들어갔어요.	광고처럼 원치 않는 메시지를 통틀어 말해요.
+2	기술	명사	typo	오타/오식/잘못 친 글자/오탈자/타이핑 실수	ˈtaɪpoʊ		There's a typo in my name on the ticket.	표에 적힌 제 이름에 오타가 있어요.	입력하다 잘못 친 글자를 가리키는 말이에요.	a small typo 사소한 오타
+2	기술	명사	outbox	보낼 편지함/발신 대기함/보낼 메일함/보내기 대기함	ˈaʊtˌbɑks		The message is still in my outbox.	메시지가 아직 보낼 편지함에 있어요.	받은 편지함은 inbox, 보내기를 기다리는 곳은 outbox예요.
+2	기술	명사	forum	게시판/토론장/포럼/토론 게시판/인터넷 게시판	ˈfɔɹəm		I asked a question on a travel forum.	여행 게시판에 질문을 올렸어요.	인터넷 게시판에 글을 올릴 때 on을 써요.
+2	기술	명사	chatroom	채팅방/대화방/채팅 공간	ˈtʃætˌɹum		Only five people were in the chatroom.	채팅방에는 다섯 명밖에 없었어요.	온라인 공간 안에 있다고 말할 때도 in을 써요.
+2	기술	명사	messenger	메신저/메신저 앱/채팅 앱/메시지 앱	ˈmɛsəndʒɚ	[["2","기술","명사","메신저/메신저 앱/채팅 앱/메시지 앱","인터넷에서 짧은 글을 주고받는 프로그램","We use a messenger app to stay in touch.","우리는 메신저 앱으로 연락을 주고받아요.",""],["3","일상","명사","전달자/전령/심부름꾼","소식이나 편지를 전하러 온 사람","A messenger arrived with a letter.","전령 한 명이 편지를 들고 왔어요.",""]]
+2	기술	명사	hotspot	무선 접속 지점/핫스폿/핫스팟/와이파이 접속 지점/모바일 핫스팟/무선 인터넷 접속 지점	ˈhɑtˌspɑt	[["2","기술","명사","무선 접속 지점/핫스폿/핫스팟/와이파이 접속 지점/모바일 핫스팟/무선 인터넷 접속 지점","밖에서 노트북으로 인터넷을 쓸 때","I used my phone as a mobile hotspot.","휴대폰을 모바일 핫스폿으로 썼어요.",""],["3","여행/취미","명사","인기 명소/인기 지역/명소/인기 장소","여행객이 많이 찾는 곳","The island is a tourist hotspot.","그 섬은 관광객에게 인기 있는 명소예요.",""]]
 2	기술	명사	modem	모뎀	ˈmoʊdəm		The light on the modem is blinking.	모뎀에 불이 깜박이고 있어요.	blink는 불빛이 켜졌다 꺼졌다 하는 모습을 나타내요.
 2	기술	명사	Bluetooth	블루투스	ˈbluˌtuθ		I connected my headphones via Bluetooth.	블루투스로 헤드폰을 연결했어요.	via 뒤에 어떤 방법으로 연결했는지 말해요.
 2	기술	명사	USB	유에스비/범용 직렬 버스	ˌjuˌɛsˈbi		Does this laptop have a USB port?	이 노트북에 USB 포트가 있나요?	첫 소리가 you와 같아서 앞에 a를 붙여요.
-2	기술	명사	GPS	위성 위치 확인 시스템/지피에스	ˌdʒiˌpiˈɛs		We used GPS to find the campsite.	GPS로 캠핑장을 찾았어요.	영어로도 알파벳을 하나씩 읽어요.
-2	기술	명사	SIM	가입자 식별 모듈/심 카드	sɪm		Can I use my old SIM card in this phone?	이 휴대폰에서 예전 유심 카드를 쓸 수 있나요?	전화 가입자 정보를 담은 카드를 영어로는 SIM card라고 많이 해요.
+2	기술	명사	GPS	위성 위치 확인 시스템/지피에스/위성 위치 확인 장치/위성 항법 장치/위치 확인 시스템	ˌdʒiˌpiˈɛs		We used GPS to find the campsite.	GPS로 캠핑장을 찾았어요.	영어로도 알파벳을 하나씩 읽어요.
+2	기술	명사	SIM	가입자 식별 모듈/심 카드/심/유심 카드	sɪm		Can I use my old SIM card in this phone?	이 휴대폰에서 예전에 쓰던 심 카드를 쓸 수 있나요?	전화 가입자 정보를 담은 카드를 영어로는 SIM card라고 많이 해요.
 1	기술	동사	replay	다시 재생하다/다시 틀다/반복 재생하다	ɹiˈpleɪ		Can you replay the last part?	마지막 부분을 다시 재생해 줄래요?
 1	기술	동사	dial	전화를 걸다/다이얼을 돌리다/번호를 누르다	ˈdaɪəl		Dial zero for the front desk.	안내 데스크에 연결하려면 0번을 누르세요.
-2	기술	동사	recharge	다시 충전하다/재충전하다	ɹiˈtʃɑɹdʒ		I need to recharge my phone before we leave.	출발하기 전에 휴대폰을 다시 충전해야 해요.	충전한다는 동사 charge 앞에 re-를 붙이면 다시 채운다는 뜻이 돼요.
-2	기술	동사	unplug	플러그를 뽑다	ənˈplʌɡ		Did you unplug the charger?	충전기 플러그 뽑았어요?	전원에서 분리할 때 쓰는 말이에요.
-2	기술	동사	reboot	재부팅하다/다시 시작하다	ɹiˈbut		I had to reboot my laptop twice.	노트북을 두 번이나 다시 시작해야 했어요.	기기가 꺼졌다가 운영 체제가 다시 시작될 때 써요.
-2	기술	동사	uninstall	설치를 제거하다/삭제하다	ˌʌnɪnˈstɔl		How do I uninstall this app?	이 앱은 어떻게 삭제하나요?	설치된 프로그램을 기기에서 제거할 때 써요.
-2	기술	동사	reconnect	다시 연결하다	ɹikəˈnɛkt		My phone took a minute to reconnect to Wi-Fi.	휴대폰이 와이파이에 다시 연결되는 데 1분 걸렸어요.	다시 연결되는 대상 앞에 to를 써요.
-2	기술	동사	zoom	확대하거나 축소하다	zum		Can you zoom in on the map?	지도를 좀 확대해 줄래요?	zoom in은 확대, zoom out은 축소하는 동작이에요.
-2	기술	동사	pinch	두 손가락으로 오므리다/오므리다	pɪntʃ	[["2","기술","동사","두 손가락으로 오므리다/오므리다","사진을 작게 보려고 화면을 조작할 때","Pinch the screen to zoom out.","화면에서 두 손가락을 오므리면 축소돼요.",""],["2","일상","동사","꼬집다/집다","엄지와 다른 손가락으로 피부를 잡을 때","Please don't pinch my arm.","제 팔을 꼬집지 마세요.",""],["2","음식","명사","한 꼬집/소량/약간","요리에 소금을 아주 조금만 넣을 때","Add a pinch of salt.","소금을 한 꼬집 넣으세요.",""]]
-2	기술	동사	rotate	회전시키다/돌리다	ˈɹoʊˌteɪt		Rotate the picture to the left.	사진을 왼쪽으로 돌리세요.	중심을 기준으로 방향을 바꿀 때 써요.
-2	기술	동사	resize	크기를 조절하다	ˌɹiˈsaɪz		How can I resize this image?	이 이미지 크기는 어떻게 바꾸나요?	이미지의 일부를 잘라 내는 동작은 crop이라고 해요.
-2	기술	동사	undo	실행을 취소하다/되돌리다/실행 취소하다	ənˈdu	[["2","기술","동사","실행을 취소하다/되돌리다/실행 취소하다","방금 한 편집을 원래대로 바꿀 때","How can I undo the last change?","마지막 변경을 어떻게 되돌리나요?",""],["2","일상","동사","풀다/끄르다","매듭이나 단추를 느슨하게 할 때","Can you undo this knot?","이 매듭 좀 풀어 줄래요?",""]]
-2	기술	동사	redo	다시 하다/다시 실행하다	ɹiˈdu		I had to redo the last part of the video.	영상 마지막 부분을 다시 만들어야 했어요.	do의 불규칙한 변화가 그대로 이어져서 과거형은 redid예요.
-2	기술	동사	erase	지우다/삭제하다	ɪˈɹeɪs		I didn't mean to erase the whole page.	페이지 전체를 지우려던 건 아니었어요.	I didn't mean to 뒤에 실수로 한 일을 이어요.
-2	기술	동사	reload	다시 불러오다	ɹiˈloʊd		Try to reload the page.	페이지를 새로 불러와 보세요.	이미 열어 둔 페이지를 다시 불러올 때 써요.
-2	기술	동사	unmute	음소거를 해제하다	ˌʌnˈmjut		Could you unmute your microphone?	마이크 음소거를 풀어 주실 수 있나요?	화상 회의에서 짧게 Could you unmute yourself?라고도 해요.
-2	기술	동사	rewind	되감다	ˌɹiˈwaɪnd		Can you rewind the video a few seconds?	영상을 몇 초만 뒤로 돌려 줄래요?	wind는 여기서 바람이 아니라 감는 동작이라 뒤쪽이 find와 같은 소리예요.
-2	기술	동사	fast-forward	빨리 감다/앞으로 빨리 돌리다	ˌfæstˈfɔɹwɚd		Let's fast-forward to the end.	끝부분까지 빨리 돌려 보자.	어디까지 넘길지는 to 뒤에 말해요.
-2	기술	동사	unsubscribe	구독을 해지하다	ənsəbˈskɹaɪb		I'd like to unsubscribe from these emails.	이 이메일 구독을 해지하고 싶어요.	구독을 중단할 대상 앞에 from을 써요.
-2	기술	동사	unfollow	팔로우를 취소하다	ʌnˈfɑloʊ		You can unfollow an account at any time.	언제든지 계정 팔로우를 취소할 수 있어요.	더는 소식을 받아 보고 싶지 않을 때 써요.
-2	기술	동사	unblock	차단을 해제하다	ʌnˈblɑk		How can I unblock this number?	이 번호의 차단을 어떻게 해제하나요?	block으로 막아 두었던 연락을 다시 허용할 때 써요.
-2	기술	동사	deactivate	비활성화하다/작동을 멈추다	ˌdiˈæktɪˌveɪt		Can I deactivate my account for a month?	제 계정을 한 달 동안 비활성화할 수 있을까요?	기능을 꺼 두는 동작이에요. 기록을 지우는 delete와 구분해요.
-2	기술	동사	vibrate	진동하다/떨리다	ˈvaɪˌbɹeɪt		I felt my phone vibrate in my pocket.	주머니에서 휴대폰이 진동하는 게 느껴졌어요.	feel 뒤에 대상과 동사원형을 이어서 느낀 동작을 말해요.
-2	기술/일상	동사	dim	어둡게 하다/흐려지다/밝기를 낮추다	dɪm	[["2","기술/일상","동사","어둡게 하다/흐려지다/밝기를 낮추다","화면에서 빛을 줄일 때","I dim the screen at night.","밤에는 화면 밝기를 낮춰요.",""],["2","일상","형용사","어두운/희미한/침침한","조명이 밝지 않은 방","The light was too dim to read by.","조명이 너무 어두워서 글을 읽기 어려웠어요.",""]]
-2	기술	형용사	offline	오프라인의/인터넷이 연결되지 않은	ˈɔˌflaɪn		Does this app have an offline mode?	이 앱에는 오프라인 모드가 있나요?	인터넷에 연결되지 않은 상태를 가리켜요.
-2	기술	형용사	wired	유선의	ˈwaɪɚd		I still use wired headphones.	저는 아직 유선 헤드폰을 써요.	선 없이 연결하는 제품은 wireless라고 해요.
-2	기술	형용사	analog	아날로그의	ˈænəˌlɔɡ		My grandfather wears an analog watch.	할아버지는 바늘이 있는 아날로그시계를 차세요.	시곗바늘은 영어로 hands라고 불러요.
-2	기술	형용사	rechargeable	충전식의	ɹiˈtʃɑɹdʒəbəl		This flashlight uses rechargeable batteries.	이 손전등은 충전식 배터리를 써요.	동사 recharge에 -able을 붙이면 다시 충전할 수 있다는 뜻이에요.
-2	기술	형용사	wearable	착용할 수 있는	ˈwɛɹəbəl		A smartwatch is a wearable device.	스마트워치는 몸에 착용하는 기기예요.	몸에 걸치거나 차는 기기를 설명할 때 써요.
-2	기술	형용사	hands-free	손을 쓰지 않고 사용할 수 있는	ˌhændzˈfɹi		This speaker lets me make hands-free calls.	이 스피커로 휴대폰을 손에 들지 않고 통화할 수 있어요.	두 손을 다른 일에 쓸 수 있다는 뜻이에요.
-2	기술	형용사	cordless	전선이 없는/무선의	ˈkɔɹdləs		I bought a small cordless vacuum.	작은 무선 청소기를 샀어요.	전원 코드 없이 쓸 수 있는 가전제품에 자주 써요.
-2	기술	형용사	water-resistant	생활 방수가 되는	ˌwɔtɚɹɪˈzɪstənt		Is this watch water-resistant?	이 시계는 생활 방수가 되나요?	물에 어느 정도 견딘다는 뜻이에요. 정도는 제품에 따라 달라요.
-2	기술	형용사	blurry	흐릿한/선명하지 않은	ˈblɝi		The photo came out blurry.	사진이 흐리게 나왔어요.	찍고 난 사진이 어떻게 나왔는지 말할 때 come out 뒤에 형용사를 써요.
-2	기술	형용사	pixelated	화소가 깨져 보이는	ˈpɪksəˌleɪtəd		The picture looks pixelated on a big screen.	큰 화면에서 보니 사진의 화소가 깨져 보여요.	작은 네모 칸이 도드라져 보일 때 쓰는 표현이에요.
-2	기술	형용사	visible	보이는/눈에 띄는	ˈvɪzəbəl		Is the text visible from the back row?	맨 뒷줄에서도 글자가 보이나요?	어느 위치에서 보이는지 from 뒤에 말해요.
-2	기술	형용사	invisible	보이지 않는	ˌɪnˈvɪzəbəl		The tiny mark is almost invisible.	그 작은 자국은 거의 보이지 않아요.	visible 앞에 in-을 붙여 보이지 않는다는 뜻이 돼요.
-2	기술	형용사	outdated	구식의/시대에 뒤진	ˈaʊtˌdeɪtɪd		The map on the website is outdated.	웹사이트에 있는 지도는 오래돼서 지금과 맞지 않아요.	정보나 방식이 현재와 맞지 않을 때 써요.
-2	기술	형용사	user-friendly	사용하기 쉬운	ˌjuzɚˈfɹɛndli		The new menu is very user-friendly.	새 메뉴는 정말 사용하기 편해요.	처음 쓰는 사람도 다루기 쉽다는 뜻이에요.
-2	기술	형용사	responsive	반응이 빠른/즉각 반응하는	ɹɪˈspɑnsɪv		The screen is more responsive now.	이제 화면이 더 빠르게 반응해요.	터치나 입력에 바로 반응하는 기기를 설명할 때 써요.
-2	기술	형용사	readable	읽기 쉬운/판독 가능한	ˈɹidəbəl		The text is still readable on my phone.	휴대폰에서도 글씨를 읽을 수는 있어요.	화면의 글씨가 알아볼 수 있을 만큼 선명한지 말할 때 써요.
-2	기술	형용사	clickable	클릭할 수 있는	ˈklɪkəbəl		The blue text is clickable.	파란색 글씨는 클릭할 수 있어요.	click에 -able을 붙여 클릭할 수 있다는 뜻을 만들어요.
+2	기술	동사	recharge	다시 충전하다/재충전하다/충전하다	ɹiˈtʃɑɹdʒ		I need to recharge my phone before we leave.	출발하기 전에 휴대폰을 다시 충전해야 해요.	충전한다는 동사 charge 앞에 re-를 붙이면 다시 채운다는 뜻이 돼요.
+2	기술	동사	unplug	플러그를 뽑다/전원 플러그를 뽑다/전원 코드를 뽑다/코드를 빼다/플러그를 빼다/전원선을 뽑다	ʌnˈplʌɡ		Did you unplug the charger?	충전기 플러그 뽑았어요?	전원에서 분리할 때 쓰는 말이에요.
+2	기술	동사	reboot	재부팅하다/다시 시작하다/재시작하다/다시 부팅하다	ɹiˈbut		I had to reboot my laptop twice.	노트북을 두 번이나 다시 시작해야 했어요.	기기가 꺼졌다가 운영 체제가 다시 시작될 때 써요.
+2	기술	동사	uninstall	설치를 제거하다/삭제하다/제거하다/설치 해제하다/앱을 지우다/프로그램을 제거하다	ˌʌnɪnˈstɔl		How do I uninstall this app?	이 앱은 어떻게 삭제하나요?	설치된 프로그램을 기기에서 제거할 때 써요.
+2	기술	동사	reconnect	다시 연결하다/재연결하다/다시 접속하다/다시 연결되다	ɹikəˈnɛkt		My phone took a minute to reconnect to Wi-Fi.	휴대폰이 와이파이에 다시 연결되는 데 1분 걸렸어요.	다시 연결되는 대상 앞에 to를 써요.
+2	기술	동사	zoom	확대하거나 축소하다/확대하다/축소하다/확대 축소하다/줌하다	zum		Can you zoom in on the map?	지도를 좀 확대해 줄래요?	zoom in은 확대, zoom out은 축소하는 동작이에요.
+2	기술	동사	pinch	두 손가락으로 오므리다/오므리다/손가락을 오므리다/두 손가락을 오므리다/손가락을 모으다	pɪntʃ	[["2","기술","동사","두 손가락으로 오므리다/오므리다/손가락을 오므리다/두 손가락을 오므리다/손가락을 모으다","사진을 작게 보려고 화면을 조작할 때","Pinch the screen to zoom out.","화면에서 두 손가락을 오므리면 축소돼요.",""],["2","일상","동사","꼬집다/집다/살을 꼬집다/꼬집어 잡다","엄지와 다른 손가락으로 피부를 잡을 때","Please don't pinch my arm.","제 팔을 꼬집지 마세요.",""],["2","음식","명사","한 꼬집/소량/약간/조금/한 꼬집의 양","손가락 끝으로 소금을 집어 넣을 때","Add a pinch of salt.","소금을 한 꼬집 넣으세요.",""]]
+2	기술	동사	rotate	회전시키다/돌리다/회전하다/방향을 돌리다	ˈɹoʊˌteɪt		Rotate the picture to the left.	사진을 왼쪽으로 돌리세요.	중심을 기준으로 방향을 바꿀 때 써요.
+2	기술	동사	resize	크기를 조절하다/크기를 바꾸다/크기를 변경하다/크기를 조정하다/사이즈를 조절하다	ˌɹiˈsaɪz		How can I resize this image?	이 이미지 크기는 어떻게 바꾸나요?	이미지의 일부를 잘라 내는 동작은 crop이라고 해요.
+2	기술	동사	undo	실행을 취소하다/되돌리다/실행 취소하다/취소하다/실행 취소/원래대로 돌리다/되돌려 놓다	ʌnˈdu	[["2","기술","동사","실행을 취소하다/되돌리다/실행 취소하다/취소하다/실행 취소/원래대로 돌리다/되돌려 놓다","방금 한 편집을 원래대로 바꿀 때","How can I undo the last change?","마지막 변경을 어떻게 되돌리나요?",""],["2","일상","동사","풀다/끄르다/매듭을 풀다/단추를 풀다","매듭이나 단추를 느슨하게 할 때","Can you undo this knot?","이 매듭 좀 풀어 줄래요?",""]]
+2	기술	동사	redo	다시 하다/다시 실행하다/재실행하다/다시 만들다/다시 작업하다	ɹiˈdu		I had to redo the last part of the video.	영상 마지막 부분을 다시 만들어야 했어요.	do의 불규칙한 변화가 그대로 이어져서 과거형은 redid예요.
+2	기술	동사	erase	지우다/삭제하다/없애다/지워 버리다	ɪˈɹeɪs		I didn't mean to erase the whole page.	페이지 전체를 지우려던 건 아니었어요.	실수로 한 일을 I didn’t mean to 뒤에 동사원형으로 말해요.
+2	기술	동사	reload	다시 불러오다/새로 고침하다/새로 불러오다/다시 로드하다/새로고침	ɹiˈloʊd		Try to reload the page.	페이지를 새로 불러와 보세요.	이미 열어 둔 페이지를 다시 불러올 때 써요.
+2	기술	동사	unmute	음소거를 해제하다/음소거를 풀다/음소거 해제/소리를 다시 켜다	ˌʌnˈmjut		Could you unmute your microphone?	마이크 음소거를 풀어 주실 수 있나요?	화상 회의에서 짧게 Could you unmute yourself?라고도 해요.
+2	기술	동사	rewind	되감다/뒤로 돌리다/뒤로 감다/뒤로 되감다	ˌɹiˈwaɪnd		Can you rewind the video a few seconds?	영상을 몇 초만 뒤로 돌려 줄래요?	rewind의 wind는 ‘감다’라는 뜻으로 find와 끝소리가 같아요.
+2	기술	동사	fast-forward	빨리 감다/앞으로 빨리 돌리다/빨리 돌리다/앞으로 감다/빨리 넘기다/빨리감기	ˌfæstˈfɔɹwɚd		Let's fast-forward to the end.	끝부분까지 빨리 돌려 보자.	어디까지 넘길지는 to 뒤에 말해요.
+2	기술	동사	unsubscribe	구독을 해지하다/구독을 취소하다/구독을 해제하다/구독 해지/구독 취소/수신 거부하다/구독을 중단하다	ˌʌnsəbˈskɹaɪb		I'd like to unsubscribe from these emails.	이 이메일 구독을 해지하고 싶어요.	구독을 중단할 대상 앞에 from을 써요.
+2	기술	동사	unfollow	팔로우를 취소하다/언팔로우하다/팔로우를 끊다/팔로우를 해제하다/팔로우 취소	ʌnˈfɑloʊ		You can unfollow an account at any time.	언제든지 계정 팔로우를 취소할 수 있어요.	더는 소식을 받아 보고 싶지 않을 때 써요.
+2	기술	동사	unblock	차단을 해제하다/차단을 풀다/차단 해제/차단 해제하다	ʌnˈblɑk		How can I unblock this number?	이 번호의 차단을 어떻게 해제하나요?	block으로 막아 두었던 연락을 다시 허용할 때 써요.
+2	기술	동사	deactivate	비활성화하다/작동을 멈추다/사용을 중지하다/기능을 끄다	ˌdiˈæktɪˌveɪt		Can I deactivate my account for a month?	제 계정을 한 달 동안 비활성화할 수 있을까요?	기능을 꺼 두는 동작이에요. 기록을 지우는 delete와 구분해요.
+2	기술	동사	vibrate	진동하다/떨리다/진동이 울리다/떨다	ˈvaɪˌbɹeɪt		I felt my phone vibrate in my pocket.	주머니에서 휴대폰이 진동하는 게 느껴졌어요.	feel 뒤에 대상과 동사원형을 이어서 느낀 동작을 말해요.
+2	기술/일상	동사	dim	어둡게 하다/흐려지다/밝기를 낮추다/어둡게 만들다/흐리게 하다/밝기를 줄이다	dɪm	[["2","기술/일상","동사","어둡게 하다/흐려지다/밝기를 낮추다/어둡게 만들다/흐리게 하다/밝기를 줄이다","화면에서 빛을 줄일 때","I dim the screen at night.","밤에는 화면 밝기를 낮춰요.",""],["2","일상","형용사","어두운/희미한/침침한/어둑한/어둡다/흐린/희미하다","조명이 밝지 않은 방","The light was too dim to read by.","조명이 너무 어두워서 글을 읽기 어려웠어요.",""]]
+2	기술	형용사	offline	오프라인의/인터넷이 연결되지 않은/오프라인/인터넷에 연결되지 않은/인터넷 연결이 안 된	ˌɑfˈlaɪn		Does this app have an offline mode?	이 앱에는 오프라인 모드가 있나요?	인터넷에 연결되지 않은 상태를 가리켜요.
+2	기술	형용사	wired	유선의/유선/선이 있는/선으로 연결된	ˈwaɪɚd		I still use wired headphones.	저는 아직 유선 헤드폰을 써요.	선 없이 연결하는 제품은 wireless라고 해요.
+2	기술	형용사	analog	아날로그의/아날로그/아날로그 방식의	ˈænəˌlɔɡ		My grandfather wears an analog watch.	할아버지는 바늘이 있는 아날로그시계를 차세요.	시곗바늘은 영어로 hands라고 불러요.
+2	기술	형용사	rechargeable	충전식의/충전식/충전할 수 있는/충전 가능한/재충전이 가능한	ɹiˈtʃɑɹdʒəbəl		This flashlight uses rechargeable batteries.	이 손전등은 충전식 배터리를 써요.	동사 recharge에 -able을 붙이면 다시 충전할 수 있다는 뜻이에요.
+2	기술	형용사	wearable	착용할 수 있는/착용 가능한/웨어러블/착용하는/몸에 착용하는	ˈwɛɹəbəl		A smartwatch is a wearable device.	스마트워치는 몸에 착용하는 기기예요.	몸에 걸치거나 차는 기기를 설명할 때 써요.
+2	기술	형용사	hands-free	손을 쓰지 않고 사용할 수 있는/핸즈프리/손을 쓰지 않는/손을 쓰지 않아도 되는/손에 들지 않고 쓰는	ˌhændzˈfɹi		This speaker lets me make hands-free calls.	이 스피커로 휴대폰을 손에 들지 않고 통화할 수 있어요.	두 손을 다른 일에 쓸 수 있다는 뜻이에요.
+2	기술	형용사	cordless	전선이 없는/무선의/무선/코드가 없는/선이 없는	ˈkɔɹdləs		I bought a small cordless vacuum.	작은 무선 청소기를 샀어요.	전원 코드 없이 쓸 수 있는 가전제품에 자주 써요.
+2	기술	형용사	water-resistant	생활 방수가 되는/생활 방수/물에 강한/방수 기능이 있는/방수성이 있는	ˌwɔtɚɹɪˈzɪstənt		Is this watch water-resistant?	이 시계는 생활 방수가 되나요?	물에 어느 정도 견딘다는 뜻이에요. 정도는 제품에 따라 달라요.
+2	기술	형용사	blurry	흐릿한/선명하지 않은/흐린/흐릿하다/초점이 흐린/뿌연	ˈblɝi		The photo came out blurry.	사진이 흐리게 나왔어요.	찍고 난 사진이 어떻게 나왔는지 말할 때 come out 뒤에 형용사를 써요.
+2	기술	형용사	pixelated	화소가 깨져 보이는/픽셀이 깨진/화질이 깨진/화소가 깨진/픽셀이 보이는	ˈpɪksəˌleɪtəd		The picture looks pixelated on a big screen.	큰 화면에서 보니 사진의 화소가 깨져 보여요.	작은 네모 칸이 도드라져 보일 때 쓰는 표현이에요.
+2	기술	형용사	visible	보이는/눈에 띄는/눈에 보이는/보이다/볼 수 있는	ˈvɪzəbəl		Is the text visible from the back row?	맨 뒷줄에서도 글자가 보이나요?	어느 위치에서 보이는지 from 뒤에 말해요.
+2	기술	형용사	invisible	보이지 않는/안 보이는/눈에 보이지 않는/보이지 않다/눈에 안 보이는	ˌɪnˈvɪzəbəl		The tiny mark is almost invisible.	그 작은 자국은 거의 보이지 않아요.	visible 앞에 in-을 붙여 보이지 않는다는 뜻이 돼요.
+2	기술	형용사	outdated	구식의/시대에 뒤진/구식인/낡은/오래된/시대에 뒤떨어진/최신이 아닌	ˌaʊtˈdeɪtɪd		The map on the website is outdated.	웹사이트에 있는 지도는 오래돼서 지금과 맞지 않아요.	정보나 방식이 현재와 맞지 않을 때 써요.
+2	기술	형용사	user-friendly	사용하기 쉬운/사용자 친화적인/사용하기 편한/쓰기 쉬운/쓰기 편한/다루기 쉬운	ˌjuzɚˈfɹɛndli		The new menu is very user-friendly.	새 메뉴는 정말 사용하기 편해요.	처음 쓰는 사람도 다루기 쉽다는 뜻이에요.
+2	기술	형용사	responsive	반응이 빠른/즉각 반응하는/반응이 좋은/민감하게 반응하는/빠르게 반응하는	ɹɪˈspɑnsɪv		The screen is more responsive now.	이제 화면이 더 빠르게 반응해요.	터치나 입력에 바로 반응하는 기기를 설명할 때 써요.
+2	기술	형용사	readable	읽기 쉬운/판독 가능한/읽을 수 있는/읽기 편한/알아볼 수 있는/가독성이 좋은	ˈɹidəbəl		The text is still readable on my phone.	휴대폰에서도 글씨를 읽을 수는 있어요.	화면의 글씨를 알아볼 수 있을 만큼 선명한지 말할 때 써요.
+2	기술	형용사	clickable	클릭할 수 있는/클릭 가능한/클릭되는/누를 수 있는	ˈklɪkəbəl		The blue text is clickable.	파란색 글씨는 클릭할 수 있어요.	click에 -able을 붙이면 ‘클릭할 수 있는’이라는 뜻이 돼요.
 3	기술	명사	gadget	소형 기기/장치	ˈɡædʒət		What's that little gadget on your desk for?	책상 위에 있는 작은 기기는 어디에 쓰는 거예요?
 3	기술	명사	appliance	가전제품/기구	əˈplaɪəns		Which kitchen appliance do you use most often?	주방 가전 중에서 뭘 가장 자주 쓰세요?
 3	기술	명사	receiver	수신기	ɹəˈsivɚ		The transmitter sends a signal to a receiver across the room.	송신기가 방 건너편에 있는 수신기로 신호를 보내요.
@@ -4888,9 +4888,9 @@
 3	기술	명사	customization	맞춤 설정	ˌkʌstəməˈzeɪʃən		The free version offers limited customization.	무료 버전에서는 맞춤 설정을 일부만 쓸 수 있어요.
 3	기술	명사	personalization	개인화/개인 맞춤 설정	ˌpɝsənələˈzeɪʃən		I turned off ad personalization in the settings.	설정에서 광고 개인화를 껐어요.
 3	자연/여행	명사	visibility	가시성/시야/가시거리	ˌvɪzəˈbɪlɪti	[["3","자연/여행","명사","가시성/시야/가시거리","안개 속에 앞이 얼마나 보이는지 말할 때","Heavy fog reduced visibility on the highway.","짙은 안개로 고속도로에서 앞이 잘 보이지 않았어요.",""],["3","기술","명사","공개 범위/노출 범위","내 게시물을 볼 수 있는 사람을 정할 때","Where can I change the visibility of my posts?","게시물 공개 범위를 어디서 바꿀 수 있어요?",""]]
-2	기술	명사	domain	도메인/도메인 이름	doʊˈmeɪn	[["2","기술","명사","도메인/도메인 이름","웹사이트 주소에 들어갈 이름","We chose a short domain name for our website.","웹사이트에 쓸 짧은 도메인 이름을 골랐어요.",""],["4","직장/학교","명사","영역/분야/범위","전문적으로 다루는 지식의 범주","Design isn't my domain.","디자인은 제 전문 분야가 아니에요.",""]]
-2	기술	명사	keyword	검색어/키워드	ˈkiˌwɝd		Try a different keyword.	다른 검색어로 찾아보세요.	원하는 정보를 찾을 때 입력하는 핵심 단어예요.
-2	기술	명사	pop-up	팝업 창	ˈpɑpˌʌp		A pop-up covered the whole screen.	팝업 창이 화면을 전부 가렸어요.	화면 위에 갑자기 뜨는 작은 창을 말해요.
+2	기술	명사	domain	도메인/도메인 이름/도메인명/인터넷 도메인	doʊˈmeɪn	[["2","기술","명사","도메인/도메인 이름/도메인명/인터넷 도메인","웹사이트 주소에 들어갈 이름","We chose a short domain name for our website.","웹사이트에 쓸 짧은 도메인 이름을 골랐어요.",""],["4","직장/학교","명사","영역/분야/범위","전문적으로 다루는 지식의 범주","Design isn't my domain.","디자인은 제 전문 분야가 아니에요.",""]]
+2	기술	명사	keyword	검색어/키워드/핵심어/핵심 단어/주요 단어	ˈkiˌwɝd		Try a different keyword.	다른 검색어로 찾아보세요.	원하는 정보를 찾을 때 입력하는 핵심 단어예요.
+2	기술	명사	pop-up	팝업 창/팝업	ˈpɑpˌʌp		A pop-up covered the whole screen.	팝업 창이 화면을 전부 가렸어요.	화면 위에 갑자기 뜨는 작은 창을 말해요.
 2	기술	명사	checkbox	확인란/체크박스	ˈtʃɛkˌbɑks		Select the checkbox next to your name.	이름 옆의 확인란을 선택하세요.	확인란을 선택하는 동작은 check the box라고도 해요.
 2	기술	명사	drop-down	드롭다운 메뉴/펼침 목록	ˈdɹɑpˌdaʊn		Pick your language from the drop-down menu.	펼침 메뉴에서 언어를 고르세요.	누르면 아래로 목록이 펼쳐지는 메뉴예요.
 2	기술	명사	slider	슬라이더/조절 막대	ˈslaɪdɚ		Move the slider to adjust the volume.	슬라이더를 움직여 음량을 조절하세요.	값을 조금씩 바꿀 수 있는 조절 막대예요.

@@ -394,7 +394,7 @@ base-maker|만드는 사람|o8HO8pRK_GrD-iUf
 base-cooker|조리 기구|LjJgkAhbtDWMy2xf
 base-purifier|정화기|WOmzf2DDOzn4ayZj
 base-storefront|가게 앞면|hviEzT9O3iPwVQfO
-base-checkout|계산대|x0RqA9fvQxEzKfAx
+base-checkout|계산대|cWMMuVCabPBCopJx
 base-till|금전 등록기|yY6Mht5UtIeoX9a5
 base-shopkeeper|가게 주인|jYpimSgUQSmvm-58
 base-superstore|대형 매장|5C6qW5Z4S8cosixW

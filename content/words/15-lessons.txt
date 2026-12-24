@@ -10,23 +10,23 @@ herbal 허브의/약초의/허브로 만든/약초로 만든/허브가 들어간
 @1 여행 명사
 cab 택시;ID 신분증/신분 확인증/신분 확인 서류;guidebook 안내서/여행 안내서/가이드북;cottage 시골집/작은 별장/작은 집/별장;villa 별장/휴양 주택;picnic 소풍/피크닉;campsite 야영지/캠핑장/캠프장;agent 대리인/직원/중개인
 @2 여행 명사
-pickup 픽업/마중/수거;confirmation 확인/확정/확인서;carry-on 기내 반입 수하물/기내 수하물/기내 반입 가방/기내용 가방/휴대 수하물/기내 반입 짐;rail 철도/철로;sleeper 침대칸/침대 열차;spot 장소/자리/지점;slot 시간대/예약 시간;waterfront 물가/해안가;pier 부두/잔교;suite 스위트룸/특실;footbridge 보행자용 다리/육교;riverside 강변/강가;memorial 기념비/기념관;whale-watching 고래 관찰/고래 관광
+pickup 픽업/마중/수거;confirmation 확인/확정/확인서;carry-on 기내 반입 수하물/기내 수하물/기내 반입 가방/기내용 가방/휴대 수하물/기내 반입 짐;rail 철도/철로;sleeper 침대칸/침대 열차;spot 장소/자리/지점;slot 시간대/예약 시간;waterfront 물가/해안가/수변/물가 지역;pier 부두/잔교/선착장;suite 스위트룸/특실;footbridge 보행자용 다리/육교/보도교/인도교/보행자 다리/보행자 전용 다리;riverside 강변/강가;memorial 기념비/기념관/기념물/추모비/추모 기념비;whale-watching 고래 관찰/고래 관광/고래 구경/고래 관람/고래 보기
 @3 여행 명사
 extension 연장/연장 기간;kitchenette 간이 주방/작은 부엌;arch 아치/아치형 구조물
 @2 여행 형용사
-nonstop 직항의/중간에 서지 않는/직행의;guided 안내가 있는/가이드가 동행하는;pet-friendly 반려동물 동반이 가능한/반려동물 친화적인;late-night 심야의/늦은 밤의;furnished 가구가 딸린/가구가 갖춰진
+nonstop 직항의/중간에 서지 않는/직행의;guided 안내가 있는/가이드가 동행하는/안내를 받는/가이드가 안내하는/안내원이 있는/가이드와 함께하는;pet-friendly 반려동물 동반이 가능한/반려동물 친화적인/반려동물과 함께 갈 수 있는/반려동물 동반 가능한/애완동물 동반이 가능한/반려동물 동반 가능;late-night 심야의/늦은 밤의/심야에 운행하는/한밤중의;furnished 가구가 딸린/가구가 갖춰진/가구가 있는/가구가 비치된/가구가 완비된/가구가 갖추어진
 @3 여행 형용사
 wheelchair-accessible 휠체어로 접근할 수 있는/휠체어 이용이 가능한
 @2 여행 부사
-safely 안전하게/무사히;separately 따로/각각
+safely 안전하게/무사히/안전히/탈 없이;separately 따로/각각/개별적으로/별도로/따로따로/각자
 @1 학교 명사
 textbook 교과서/교재;quiz 쪽지 시험/퀴즈/짧은 시험;calculator 계산기;worksheet 학습지/활동지;workbook 문제집/연습장/워크북/연습 문제집;flashcard 낱말 카드/암기 카드/플래시카드;sketchbook 스케치북;paintbrush 그림붓/붓
 @2 학교 명사
-thought 생각/사고;handout 유인물/배포 자료;hint 힌트/단서;passage 지문/구절;session 수업 시간/모임/세션;timeline 연표/시간 순서표;sum 합계/총액/합;outline 개요/윤곽;elective 선택 과목;planner 일정표/수첩;stationery 문구류/문방구
+thought 생각/사고/떠오른 생각/생각한 것;handout 유인물/배포 자료/수업 유인물/나눠 주는 자료;hint 힌트/단서/실마리/귀띔;passage 지문/구절/문단/글의 일부/한 구절;session 수업 시간/모임/세션/수업/학습 모임/한 차례의 모임;timeline 연표/시간 순서표/타임라인/연대표;sum 합계/총액/합/총합/합산한 값;outline 개요/윤곽/요점/개략적인 내용;elective 선택 과목/선택 수업/선택 교과목;planner 일정표/수첩/일정 수첩/다이어리/플래너;stationery 문구류/문방구/문구/필기용품/문방구류/사무용 문구
 @2 학교 형용사
-irregular 불규칙한/일정하지 않은;incomplete 미완성의/불완전한;brief 짧은/간단한;detailed 상세한/자세한;initial 처음의/초기의
+irregular 불규칙한/일정하지 않은/규칙적이지 않은/불규칙하다/규칙에 맞지 않는;incomplete 미완성의/불완전한/완전하지 않은/미완성인/완성되지 않은/불완전하다/미완의;brief 짧은/간단한/간략한/짧다/간결한/간단하다;detailed 상세한/자세한/구체적인/상세하다/자세하다/세부적인;initial 처음의/초기의
 @2 학교 동사
-skip 건너뛰다/빼먹다;interrupt 방해하다/말을 끊다;quote 인용하다;differ 다르다/차이가 나다;master 숙달하다/통달하다/익히다
+skip 건너뛰다/빼먹다/생략하다/넘어가다/넘기다/빠뜨리다;interrupt 방해하다/말을 끊다/끼어들다/중단시키다/가로막다/말을 가로막다;quote 인용하다/인용해 말하다/인용해 쓰다/따오다;differ 다르다/차이가 나다/차이를 보이다/차이가 있다;master 숙달하다/통달하다/익히다/완전히 익히다/마스터하다/숙지하다/터득하다
 @3 학교 형용사
 demanding 힘이 드는/요구가 많은/까다로운;real-world 실생활의/현실 세계의;conventional 전통적인/관습적인/일반적인
 @4 학교 형용사
@@ -36,19 +36,19 @@ precisely 정확히/정밀하게;adequately 적절히/충분히;considerably 상
 @3 학교 명사
 finding 연구 결과/발견;remark 발언/말/언급;consideration 고려/배려;extent 정도/범위
 @2 학교 접속사
-nor ~도 아니다/또한 아니다/~도 안 하다
+nor ~도 아니다/또한 아니다/~도 안 하다/~도 하지 않다/도 안/도 아닌
 @1 일상 부사
 aside 옆으로/한쪽으로
 @2 일상 부사
-gradually 점차/서서히;entirely 완전히/전적으로;otherwise 그렇지 않으면/달리;originally 원래/본래;currently 현재/지금;seriously 진지하게/심각하게;unusually 평소와 달리/유난히;fully 완전히/충분히
+gradually 점차/서서히/점점/조금씩/점진적으로/점차적으로;entirely 완전히/전적으로/온전히/모두;otherwise 그렇지 않으면/달리/아니면/안 그러면/그러지 않으면/그렇지 않다면;originally 원래/본래/처음에/원래는/애초에;currently 현재/지금/현시점에서/지금은/현재는;seriously 진지하게/심각하게;unusually 평소와 달리/유난히/이례적으로/유달리/평소보다/특이하게;fully 완전히/충분히/다/온전히/전적으로
 @3 일상 부사
 genuinely 진심으로/진정으로
 @1 일상 동사
 suppose 생각하다/추측하다/짐작하다/가정하다;rely 의존하다/의지하다/기대다/믿다
 @2 일상 명사
-advance 전진/진보/발전;meantime 그동안/그 사이;reminder 알림/생각나게 하는 것;slip 쪽지/작은 종잇조각;hairbrush 머리빗/헤어브러시;sandcastle 모래성
+advance 전진/진보/발전;meantime 그동안/그 사이/그동안에/그사이에/그 사이에;reminder 알림/생각나게 하는 것/상기시키는 것/리마인더/알림 메시지;slip 쪽지/작은 종잇조각;hairbrush 머리빗/헤어브러시/빗/헤어브러쉬;sandcastle 모래성
 @2 일상 형용사
-noticeable 눈에 띄는/두드러지는;dusty 먼지투성이인/먼지가 많은
+noticeable 눈에 띄는/두드러지는/두드러진/뚜렷한/쉽게 알아볼 수 있는/확연한;dusty 먼지투성이인/먼지가 많은/먼지 묻은/먼지가 쌓인/먼지투성이의
 @3 일상 동사
 devote 바치다/쏟다;expire 만료되다/기한이 끝나다;persist 계속되다/지속되다;fade 색이 바래다/희미해지다;fulfill 이행하다/충족하다;isolate 고립시키다/격리하다;refresh 기분을 상쾌하게 하다/새로 고치다;furnish 가구를 비치하다/제공하다
 @4 일상 형용사
@@ -56,15 +56,15 @@ unacceptable 받아들일 수 없는/용납할 수 없는
 @1 기술 명사
 TV 텔레비전/티브이/티비;Wi-Fi 와이파이/무선 인터넷;volume 음량/볼륨;manual 설명서/안내서/매뉴얼;adapter 어댑터/변환 장치
 @2 기술 명사
-PDF 피디에프/휴대용 문서 형식/PDF 파일;QR 큐알/빠른 응답;screenshot 화면 캡처/스크린샷;wallpaper 배경 화면/바탕 화면;brightness 밝기;mode 모드/방식;font 글꼴/폰트;layout 배치/레이아웃;clipboard 클립보드/임시 저장 영역;router 공유기/라우터;projector 프로젝터/영사기;spreadsheet 스프레드시트/표 계산 문서
+PDF 피디에프/휴대용 문서 형식/PDF 파일/피디에프 파일;QR 큐알/빠른 응답/큐알 코드;screenshot 화면 캡처/스크린샷/화면 갈무리/화면 캡쳐/캡처 화면/스크린 캡처;wallpaper 배경 화면/바탕 화면/배경 이미지;brightness 밝기/화면 밝기/밝은 정도;mode 모드/방식/작동 방식/작동 모드/설정 모드;font 글꼴/폰트/글자체/서체;layout 배치/레이아웃/구성/배치 방식/화면 배치;clipboard 클립보드/임시 저장 영역/임시 보관함/복사한 내용을 보관하는 곳;router 공유기/라우터/인터넷 공유기;projector 프로젝터/영사기/빔 프로젝터/투사기;spreadsheet 스프레드시트/표 계산 문서/표 계산 프로그램/전자 계산표/전자식 계산표/표 계산 시트
 @2 직장 명사
-binder 바인더/서류철;kit 도구 세트/키트/용품 세트;registration 등록/접수;shipment 발송/배송/화물;kickoff 시작/착수;follow-up 후속 조치/추가 확인;coworker 직장 동료/동료;claim 주장/청구;figure 수치/숫자
+binder 바인더/서류철/문서철;kit 도구 세트/키트/용품 세트/세트/도구 모음/장비 세트;registration 등록/접수/등록 신청/신청;shipment 발송/배송/화물/배송 물량/선적/발송물/배송 물품;kickoff 시작/착수/출범/시작일/킥오프;follow-up 후속 조치/추가 확인/후속 일정/추후 조치/후속 확인/후속 작업/추후 확인;coworker 직장 동료/동료/회사 동료/같이 일하는 사람;claim 주장/청구;figure 수치/숫자
 @3 직장 명사
 technician 기술자/기사;representative 대표/담당자;copywriter 광고 문안 작성자/카피라이터;analyst 분석가/분석원;auditor 회계 감사인/감사인;inspector 검사관/조사관;cartographer 지도 제작자;curator 전시 기획자/학예사/큐레이터;conservator 보존 전문가/보존 처리사;biologist 생물학자;archaeologist 고고학자;meteorologist 기상학자;filmmaker 영화 제작자/영화인
 @1 직장 명사
 baker 제빵사/빵집 주인/빵을 만드는 사람;librarian 사서/도서관 사서;scientist 과학자;barista 바리스타;carpenter 목수;florist 꽃집 주인/플로리스트;hairdresser 미용사/헤어 디자이너;diver 잠수부/다이버
 @2 직장 명사
-veterinarian 수의사;plumber 배관공;electrician 전기 기사/전기 기술자;interpreter 통역사/통역자;attendant 안내원/승무원;construction 건설/공사
+veterinarian 수의사;plumber 배관공/배관 기사/배관 기술자/수도 배관공;electrician 전기 기사/전기 기술자/전기공/전기 수리공;interpreter 통역사/통역자/통역;attendant 안내원/승무원/안내 직원/서비스 직원;construction 건설/공사/건축/건설 공사/시공
 @3 직장 형용사
 experienced 경험이 많은/경험이 풍부한/숙련된;hectic 정신없이 바쁜/분주한;work-life 일과 삶의/직장과 개인 생활의
 @4 직장 동사
@@ -72,43 +72,43 @@ incur 비용을 부담하게 되다/초래하다/발생시키다
 @1 쇼핑 명사
 hoodie 후드 티/후드티/후드티셔츠/후드 달린 티셔츠;cardigan 카디건/가디건;vest 조끼;blouse 블라우스;parka 파카/두꺼운 외투;apron 앞치마;bracelet 팔찌;tote 토트백/손가방;grocery 식료품;shopping 쇼핑/장보기
 @2 쇼핑 명사
-blazer 블레이저/재킷;turtleneck 목폴라/터틀넥;windbreaker 바람막이/방풍 재킷;electronics 전자 제품/전자 기기
+blazer 블레이저/재킷/정장 재킷/블레이저 재킷;turtleneck 목폴라/터틀넥/목이 올라오는 옷/목이 긴 스웨터/폴라티;windbreaker 바람막이/방풍 재킷/바람막이 재킷/방풍복;electronics 전자 제품/전자 기기/전자제품류/전자 용품
 @2 쇼핑 동사
-gift-wrap 선물용으로 포장하다/선물 포장하다
+gift-wrap 선물용으로 포장하다/선물 포장하다/선물로 포장하다/선물용 포장을 하다
 @2 쇼핑 형용사
-sporting 스포츠용의/스포츠와 관련된
+sporting 스포츠용의/스포츠와 관련된/스포츠의/운동용의/운동용/스포츠용
 @1 취미 명사
 hockey 하키;badminton 배드민턴;softball 소프트볼;bowling 볼링;skiing 스키 타기/스키;snowboarding 스노보드 타기/스노보드;skateboarding 스케이트보드 타기/스케이트보드;jogging 조깅;gardening 정원 가꾸기/원예/정원 손질;photography 사진 촬영/사진술/사진 찍기;racket 라켓/테니스 채/테니스 라켓/배드민턴 채;frisbee 원반/프리스비;karaoke 노래방/가라오케;seashell 조개껍데기/조개껍질;wildflower 야생화/들꽃
 @2 취미 명사
-pickleball 피클볼;squash 스쿼시;pottery 도자기/도예;kayaking 카약 타기;canoeing 카누 타기;horseback 말 등/말의 등;watercolor 수채화/수채 물감;origami 종이접기;Pilates 필라테스;jewelry 보석류/장신구;push-up 팔굽혀펴기/팔 굽혀 펴기;squat 스쿼트/쪼그려 앉기;darts 다트 놀이/다트;birdwatching 조류 관찰/탐조;stargazing 별 관찰/천체 관측;riddle 수수께끼/퍼즐;trivia 잡학/퀴즈 상식;rink 스케이트장/링크;alley 골목/골목길;arena 경기장/공연장
+pickleball 피클볼;squash 스쿼시;pottery 도자기/도예/도기/도자기 공예;kayaking 카약 타기/카약/카약 타는 것;canoeing 카누 타기/카누/카누 타는 것;horseback 말 등/말의 등/말의 등 위;watercolor 수채화/수채 물감/수채화 물감;origami 종이접기;Pilates 필라테스;jewelry 보석류/장신구/보석/액세서리/귀금속/주얼리;push-up 팔굽혀펴기/팔 굽혀 펴기/푸시업/푸쉬업;squat 스쿼트/쪼그려 앉기/스쿼트 운동;darts 다트 놀이/다트/다트 게임;birdwatching 조류 관찰/탐조/새 관찰/새 구경/새를 관찰하는 일;stargazing 별 관찰/천체 관측/별 보기/별 관측/별 구경;riddle 수수께끼/퍼즐/수수께끼 문제;trivia 잡학/퀴즈 상식/잡다한 지식/잡다한 상식/잡학 지식/자질구레한 상식;rink 스케이트장/링크/스케이트 링크/아이스 링크/빙상장;alley 골목/골목길/좁은 골목길;arena 경기장/공연장/실내 경기장
 @1 일상 명사
 bench 벤치/긴 의자;dresser 서랍장/화장대;maker 만드는 사람/제조기/제조사;cooker 조리 기구/취사기/조리기/취사 도구;purifier 정화기/청정기
 @2 여행 명사
-aquarium 수족관/어항;planetarium 천체 투영관/천문관;lighthouse 등대;bronze 청동/동메달
+aquarium 수족관/어항;planetarium 천체 투영관/천문관/플라네타륨/천체관/천체 투영실;lighthouse 등대;bronze 청동/동메달
 @2 여행 형용사
-royal 왕실의/왕의;folk 민속의/전통의;Italian 이탈리아의/이탈리아식의;double 두 배의/두 사람용의/이중의
+royal 왕실의/왕의/왕가의/왕족의/왕실과 관련된;folk 민속의/전통의/민속적인/민간의/민속;Italian 이탈리아의/이탈리아식의;double 두 배의/두 사람용의/이중의
 @3 자연 형용사
 marine 바다의/해양의
 @2 감정 형용사
-uneasy 불안한/마음이 편치 않은;helpless 무력한/어찌할 수 없는;apologetic 미안해하는/사과하는
+uneasy 불안한/마음이 편치 않은/마음이 불편한/불안하다/편치 않은/걱정되는;helpless 무력한/어찌할 수 없는/무력하다/속수무책인/아무것도 할 수 없는/힘이 없는;apologetic 미안해하는/사과하는/미안한/사과의 뜻을 담은
 @3 감정 형용사
 flustered 당황한/허둥대는;bewildered 어리둥절한/당혹한;skeptical 회의적인/의심하는;respectful 공손한/존중하는
 @3 감정 명사
 appreciation 감사/감사하는 마음/이해;isolation 고립/격리;insecurity 불안감/불안정
 @2 자연 형용사
-mild 온화한/따뜻한/순한;breezy 산들바람이 부는;frosty 서리가 내린/싸늘한;overcast 흐린/구름이 잔뜩 낀
+mild 온화한/따뜻한/순한;breezy 산들바람이 부는/바람이 살랑살랑 부는/바람이 부는/바람이 솔솔 부는;frosty 서리가 내린/싸늘한/서리 낀/서리가 낀/서리 내린/몹시 추운;overcast 흐린/구름이 잔뜩 낀/구름 낀/잔뜩 흐린/구름으로 뒤덮인/흐리다
 @3 자연 형용사
 muggy 후텁지근한/무더운;sweltering 푹푹 찌는/몹시 더운;hazy 안개가 낀/흐릿한/뿌연;unsettled 변덕스러운/불안정한
 @2 건강 명사
-workout 운동/운동 시간;jaw 턱/아래턱;cramp 경련/쥐;heartburn 속쓰림/가슴 쓰림;dizziness 어지러움/어지럼증;blister 물집
+workout 운동/운동 시간/운동 한 차례/한 차례의 운동/트레이닝;jaw 턱/아래턱/턱뼈;cramp 경련/쥐/근육 경련/근육에 쥐가 남;heartburn 속쓰림/가슴 쓰림/속이 쓰림/가슴이 쓰림;dizziness 어지러움/어지럼증/현기증/어지럼/어지러운 증상;blister 물집/수포
 @2 일상 명사
 blade 날/칼날
 @2 자연 명사
-cage 우리/새장
+cage 우리/새장/동물 우리/철창/새우리
 @2 건강 형용사
-slight 약간의/가벼운;hoarse 목이 쉰/쉰 소리의;stuffy 코가 막힌/답답한;runny 콧물이 나는/흐르는
+slight 약간의/가벼운/조금의/경미한/미미한/아주 작은;hoarse 목이 쉰/쉰 소리의/쉰/목소리가 쉰/목이 쉬다/쉰 목소리의;stuffy 코가 막힌/답답한;runny 콧물이 나는/흐르는/콧물이 흐르는/콧물이 나오는/콧물이 나다
 @2 사회 명사
-protection 보호/방호;youth 청소년/젊은이/젊음;column 칼럼/기고문;panel 토론자단/심사단/패널
+protection 보호/방호/보호막/보호 조치;youth 청소년/젊은이/젊음;column 칼럼/기고문;panel 토론자단/심사단/패널
 @3 사회 명사
 funding 자금 지원/예산/재원;moderator 사회자/진행자;inequality 불평등/격차;heritage 유산/문화유산;diversity 다양성;mobility 이동성/이동 능력;engagement 참여/관여;preservation 보존/보호;conservation 보전/보호;restoration 복원/회복
 @4 사회 명사
@@ -118,7 +118,7 @@ erosion 침식/부식;habitat 서식지/생육지;biodiversity 생물 다양성
 @5 사회 명사
 scrutiny 면밀한 조사/정밀 검토/엄밀한 검토
 @2 사회 형용사
-regional 지역의/지역적인;after-school 방과 후의/방과 후;neutral 중립적인/중립의;long-term 장기적인/장기간의
+regional 지역의/지역적인/지방의/지역별의/지역별;after-school 방과 후의/방과 후/수업이 끝난 후의/방과 후에 하는;neutral 중립적인/중립의/중립을 지키는/중립적이다/중립인;long-term 장기적인/장기간의/장기의/긴 안목의/장기적이다
 @3 사회 형용사
 inclusive 포용적인/모두를 아우르는;civic 시민의/시민 사회의;widespread 널리 퍼진/광범위한
 @4 사회 형용사

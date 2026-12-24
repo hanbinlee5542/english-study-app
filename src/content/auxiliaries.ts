@@ -7,6 +7,7 @@ const passive=new Set('allowed approved asked assigned brought canceled cancelle
 const progressiveExceptions=new Set('amazing annoying boring challenging confusing disappointing embarrassing encouraging exciting exhausting fascinating freezing frustrating interesting missing moving outstanding relaxing rewarding shocking surprising tiring willing'.split(' '))
 const questionStart=new Set('what when where why how who which often long much many time else usually exactly well'.split(' '))
 const determiners=new Set('the a an my our your his her its their this these that those each both any some one two three'.split(' '))
+const subjectNumbers=new Set('two three four five six seven eight nine ten'.split(' '))
 const modalPerfect=new Map([
  ['would','과거에 대한 가정'],['could','과거의 가능성'],['may','과거의 가능성'],['might','과거의 가능성'],
  ['should','과거에 대한 후회'],['must','과거에 대한 추측'],['will','미래완료']
@@ -46,15 +47,21 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
  if(!question||i>0&&!questionStart.has(words[i-1])&&!['which','what','how'].includes(words[0]))return
  const start=i+1
  if(subjects.has(words[start])){
-  const number=['you','we','they'].includes(words[start])&&['two','three','four'].includes(words[start+1])
+  const number=['you','we','they'].includes(words[start])&&subjectNumbers.has(words[start+1])
   const verb=afterAdverbs(words,start+(number?2:1))
   return accept(verb)?verb:undefined
  }
- const first=start+Number(determiners.has(words[start]))
+ let first=start+Number(determiners.has(words[start]))
+ // "How do the two stories differ?" has a number inside its subject.
+ if(first>start&&subjectNumbers.has(words[first]))first++
  for(let j=first;j<first+3&&j+1<words.length;j++){
   const entries=formCandidates(words[j])
   if(entries.some(item=>item.pos==='명사')){
    const verb=afterAdverbs(words,j+1)
+   // In "Is gift wrapping included?" the -ing noun is still part of
+   // the subject. A following passive verb distinguishes this reading.
+   if(ongoing(words[verb])&&passive.has(words[verb+1])&&accept(verb+1)&&
+      formCandidates(words[verb]).some(item=>item.pos==='명사'))return verb+1
    if(accept(verb))return verb
   }else if(!entries.some(item=>item.pos==='형용사'))break
  }

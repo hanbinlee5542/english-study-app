@@ -289,7 +289,7 @@ base-monitor|모니터|nT84eTmoupRKepzh
 base-keyboard|키보드|b8KMoSM_v3_nKGau
 base-printer|프린터|w6UPj1NG3sOENwLX
 base-smartphone|스마트폰|eEevamKwDcSilK8D
-base-tablet|태블릿|T38qHlOMurWQGwly
+base-tablet|태블릿|4YXNeBayVr3WsVth
 base-tablet|정제|4GPwdWgzNxkrHDzE
 base-robot|로봇|GIgG3IoXJDiz4Wnx
 base-technology|기술|uQ-Ab0ymjhQMUpYK

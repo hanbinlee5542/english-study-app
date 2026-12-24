@@ -25,13 +25,13 @@ sleeper|3|건강/일상|명사|자는 사람/잠을 자는 사람|어떤 식으�
 spot|2|여행/일상|명사|장소/자리/지점/곳|소풍을 하기 좋은 위치|This is a great spot for a picnic.|여기는 소풍하기 참 좋은 곳이에요.
 spot|2|일상|명사|얼룩/반점/점/자국/얼룩점|셔츠에 무언가 튀어 색이 달라졌을 때|There's a dark spot on your shirt.|셔츠에 짙은 얼룩이 있어요.
 spot|3|여행/일상|동사|발견하다/알아보다/찾아내다|많은 사람 사이에서 친구를 찾을 때|Can you spot me in this photo?|이 사진에서 저를 찾아낼 수 있나요?
-slot|2|여행/직장|명사|시간대/예약 시간/시간|예약 가능한 때를 고를 때|Is the morning slot still open?|오전 시간대에 아직 자리가 있나요?
+slot|2|여행/직장|명사|시간대/예약 시간/시간/예약 시간대/예약 가능 시간|예약 가능한 때를 고를 때|Is the morning slot still open?|오전 시간대에 아직 자리가 있나요?
 slot|3|일상/기술|명사|투입구/홈/좁은 구멍/슬롯|기계에 카드를 끼우는 가느다란 부분|Please insert your card into the slot.|카드를 투입구에 넣어 주세요.
 suite|2|여행|명사|스위트룸/특실/스위트|거실과 침실이 따로 있는 호텔 객실|We stayed in a family suite.|우리는 가족용 스위트룸에 묵었어요.
 suite|3|기술/직장|명사|프로그램 모음/제품군/소프트웨어 패키지|함께 설치해 쓰는 업무용 도구들|The office suite includes a spreadsheet program.|그 사무용 프로그램 모음에는 스프레드시트 프로그램이 포함돼요.
 suite|4|취미|명사|모음곡|여러 곡으로 이루어진 음악 작품|The orchestra played a suite from the ballet.|오케스트라가 발레 모음곡을 연주했어요.
-nonstop|2|여행|형용사|직항의/중간에 서지 않는/직행의/무정차의|중간에 다른 공항을 들르지 않는 항공편|Is there a nonstop flight to Seattle?|시애틀로 가는 직항편이 있나요?
-nonstop|2|여행/일상|부사|쉬지 않고/계속해서/멈추지 않고|한 번도 끊기지 않고 이야기가 이어질 때|We talked nonstop for two hours.|우리는 두 시간 동안 쉬지 않고 이야기했어요.
+nonstop|2|여행|형용사|직항의/중간에 서지 않는/직행의/무정차의/직항/경유하지 않는/논스톱의/중간에 멈추지 않는|목적지까지 한 번에 가는 항공편|Is there a nonstop flight to Seattle?|시애틀로 가는 직항편이 있나요?
+nonstop|2|여행/일상|부사|쉬지 않고/계속해서/멈추지 않고/끊임없이/계속/연이어/내내/연속으로|한 번도 끊기지 않고 이야기가 이어질 때|We talked nonstop for two hours.|우리는 두 시간 동안 쉬지 않고 이야기했어요.
 boil|2|음식|동사|끓이다/가열하다|주전자의 물이 보글보글해질 때까지 열을 가할 때|Boil some water in the kettle.|주전자에 물을 좀 끓이세요.
 boil|2|음식|동사|끓다/끓어오르다|냄비 속의 물에서 기포가 올라올 때|The water is boiling now.|지금 물이 끓고 있어요.
 boil|2|음식|동사|삶다/물에 익히다|달걀이나 감자를 뜨거운 물에 익힐 때|Boil the potatoes until they are soft.|감자가 부드러워질 때까지 삶으세요.

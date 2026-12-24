@@ -396,7 +396,7 @@ base-maker|만드는 사람|0|p5rigv
 base-cooker|조리 기구|0|190gbl7
 base-purifier|정화기|0|111g6z1
 base-storefront|가게 앞면|0|1944aor
-base-checkout|계산대|0|1w0tj77
+base-checkout|계산대|0|1plc2cv
 base-till|금전 등록기|0|11kc1b7
 base-shopkeeper|가게 주인|0|1j0x8gs
 base-superstore|대형 매장|0|on1bp4

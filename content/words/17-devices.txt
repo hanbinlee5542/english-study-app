@@ -3,20 +3,20 @@
 cellphone 휴대 전화/핸드폰/휴대폰;telephone 전화기/전화;desktop 데스크톱 컴퓨터/바탕 화면;webcam 웹캠/웹 카메라;earbud 이어버드/인이어 이어폰/이어폰;headset 헤드셋;handset 전화기/수화기;smartwatch 스마트워치;console 게임기/제어판/게임 콘솔/콘솔;scanner 스캐너
 stereo 스테레오 음향 기기/스테레오/오디오;cord 전선/코드/전원 코드;timer 타이머/시간 측정기;flash 플래시/섬광;selfie 셀카/셀피;emoji 이모지/그림 문자;voicemail 음성 사서함/음성 메시지;inbox 받은 편지함/수신함/받은 메일함;ringtone 벨소리
 @2 기술 명사
-touchscreen 터치스크린/터치 화면;stylus 터치펜/스타일러스;keypad 키패드/버튼판;cursor 커서;pointer 포인터/화살표;toolbar 도구 모음;homepage 홈페이지/첫 화면;webpage 웹페이지;tab 탭;bar 막대/표시줄
-sidebar 사이드바/옆 메뉴;banner 배너/현수막;avatar 아바타;username 사용자 이름/아이디;nickname 별명/닉네임;passcode 비밀번호/암호;fingerprint 지문;login 로그인/접속;logout 로그아웃;sign-up 가입/회원 가입
-subscriber 구독자/가입자;alert 알림/경고;follower 팔로워/구독자;hashtag 해시태그;caption 설명 문구/자막;thumbnail 미리 보기 이미지/썸네일;livestream 생방송/실시간 방송;podcast 팟캐스트;blog 블로그;blogger 블로거
-vlog 영상 일기/브이로그;playlist 재생 목록;graphics 그래픽/도형;filter 필터/거르개;clip 짧은 영상/클립;archive 보관소/기록 보관 파일;junk 쓸모없는 것/잡동사니;spam 스팸/광고성 메시지;typo 오타/오식;outbox 보낼 편지함
-forum 게시판/토론장;chatroom 채팅방;messenger 메신저/전달자;hotspot 무선 접속 지점/핫스폿;modem 모뎀;Bluetooth 블루투스;USB 유에스비/범용 직렬 버스;GPS 위성 위치 확인 시스템/지피에스;SIM 가입자 식별 모듈/심 카드
+touchscreen 터치스크린/터치 화면/터치식 화면/터치 패널;stylus 터치펜/스타일러스/스타일러스 펜/전자 펜;keypad 키패드/버튼판/숫자판/숫자 키패드/키 입력판;cursor 커서/입력 위치 표시;pointer 포인터/화살표;toolbar 도구 모음/툴바/도구 막대;homepage 홈페이지/첫 화면/첫 페이지/메인 페이지/시작 페이지;webpage 웹페이지/웹 문서/인터넷 페이지;tab 탭;bar 막대/표시줄
+sidebar 사이드바/옆 메뉴/옆쪽 메뉴/측면 메뉴/옆면 표시줄;banner 배너/현수막;avatar 아바타/온라인 캐릭터/가상 캐릭터;username 사용자 이름/아이디/사용자명/계정 이름/사용자 아이디;nickname 별명/닉네임/애칭;passcode 비밀번호/암호/잠금 번호/암호 코드/잠금 암호;fingerprint 지문/손가락 지문;login 로그인/접속/계정 접속;logout 로그아웃/접속 종료/계정에서 나가기;sign-up 가입/회원 가입/등록/가입 신청/회원 등록
+subscriber 구독자/가입자/정기 구독자/구독하는 사람;alert 알림/경고;follower 팔로워/구독자;hashtag 해시태그/해쉬태그;caption 설명 문구/자막;thumbnail 미리 보기 이미지/썸네일;livestream 생방송/실시간 방송/라이브 방송/실시간 중계/생중계/라이브 스트리밍;podcast 팟캐스트;blog 블로그;blogger 블로거/블로그 운영자/블로그를 쓰는 사람
+vlog 영상 일기/브이로그/비디오 블로그/영상 블로그/동영상 일기;playlist 재생 목록/플레이리스트/곡 목록;graphics 그래픽/도형/컴퓨터 그래픽/화면 그래픽;filter 필터/거르개;clip 짧은 영상/클립;archive 보관소/기록 보관 파일;junk 쓸모없는 것/잡동사니/쓸데없는 것/잡동사니들/쓸모없는 물건;spam 스팸/광고성 메시지/스팸 메일/스팸 메시지/광고 메일/원치 않는 메일;typo 오타/오식/잘못 친 글자/오탈자/타이핑 실수;outbox 보낼 편지함/발신 대기함/보낼 메일함/보내기 대기함
+forum 게시판/토론장/포럼/토론 게시판/인터넷 게시판;chatroom 채팅방/대화방/채팅 공간;messenger 메신저/전달자;hotspot 무선 접속 지점/핫스폿;modem 모뎀;Bluetooth 블루투스;USB 유에스비/범용 직렬 버스;GPS 위성 위치 확인 시스템/지피에스/위성 위치 확인 장치/위성 항법 장치/위치 확인 시스템;SIM 가입자 식별 모듈/심 카드/심/유심 카드
 @1 기술 동사
 replay 다시 재생하다/다시 틀다/반복 재생하다;dial 전화를 걸다/다이얼을 돌리다/번호를 누르다
 @2 기술 동사
-recharge 다시 충전하다/재충전하다;unplug 플러그를 뽑다;reboot 재부팅하다/다시 시작하다;uninstall 설치를 제거하다/삭제하다;reconnect 다시 연결하다;zoom 확대하거나 축소하다;pinch 두 손가락으로 오므리다/꼬집다;rotate 회전시키다/돌리다;resize 크기를 조절하다;undo 실행을 취소하다/되돌리다
-redo 다시 하다/다시 실행하다;erase 지우다/삭제하다;reload 다시 불러오다;unmute 음소거를 해제하다;rewind 되감다;fast-forward 빨리 감다/앞으로 빨리 돌리다;unsubscribe 구독을 해지하다;unfollow 팔로우를 취소하다;unblock 차단을 해제하다;deactivate 비활성화하다/작동을 멈추다
-vibrate 진동하다/떨리다;dim 어둡게 하다/흐려지다
+recharge 다시 충전하다/재충전하다/충전하다;unplug 플러그를 뽑다/전원 플러그를 뽑다/전원 코드를 뽑다/코드를 빼다/플러그를 빼다/전원선을 뽑다;reboot 재부팅하다/다시 시작하다/재시작하다/다시 부팅하다;uninstall 설치를 제거하다/삭제하다/제거하다/설치 해제하다/앱을 지우다/프로그램을 제거하다;reconnect 다시 연결하다/재연결하다/다시 접속하다/다시 연결되다;zoom 확대하거나 축소하다/확대하다/축소하다/확대 축소하다/줌하다;pinch 두 손가락으로 오므리다/꼬집다;rotate 회전시키다/돌리다/회전하다/방향을 돌리다;resize 크기를 조절하다/크기를 바꾸다/크기를 변경하다/크기를 조정하다/사이즈를 조절하다;undo 실행을 취소하다/되돌리다
+redo 다시 하다/다시 실행하다/재실행하다/다시 만들다/다시 작업하다;erase 지우다/삭제하다/없애다/지워 버리다;reload 다시 불러오다/새로 고침하다/새로 불러오다/다시 로드하다/새로고침;unmute 음소거를 해제하다/음소거를 풀다/음소거 해제/소리를 다시 켜다;rewind 되감다/뒤로 돌리다/뒤로 감다/뒤로 되감다;fast-forward 빨리 감다/앞으로 빨리 돌리다/빨리 돌리다/앞으로 감다/빨리 넘기다/빨리감기;unsubscribe 구독을 해지하다/구독을 취소하다/구독을 해제하다/구독 해지/구독 취소/수신 거부하다/구독을 중단하다;unfollow 팔로우를 취소하다/언팔로우하다/팔로우를 끊다/팔로우를 해제하다/팔로우 취소;unblock 차단을 해제하다/차단을 풀다/차단 해제/차단 해제하다;deactivate 비활성화하다/작동을 멈추다/사용을 중지하다/기능을 끄다
+vibrate 진동하다/떨리다/진동이 울리다/떨다;dim 어둡게 하다/흐려지다
 @2 기술 형용사
-offline 오프라인의/인터넷이 연결되지 않은;wired 유선의;analog 아날로그의;rechargeable 충전식의;wearable 착용할 수 있는;hands-free 손을 쓰지 않고 사용할 수 있는;cordless 전선이 없는/무선의;water-resistant 생활 방수가 되는;blurry 흐릿한/선명하지 않은;pixelated 화소가 깨져 보이는
-visible 보이는/눈에 띄는;invisible 보이지 않는;outdated 구식의/시대에 뒤진;user-friendly 사용하기 쉬운;responsive 반응이 빠른/즉각 반응하는;readable 읽기 쉬운/판독 가능한;clickable 클릭할 수 있는
+offline 오프라인의/인터넷이 연결되지 않은/오프라인/인터넷에 연결되지 않은/인터넷 연결이 안 된;wired 유선의/유선/선이 있는/선으로 연결된;analog 아날로그의/아날로그/아날로그 방식의;rechargeable 충전식의/충전식/충전할 수 있는/충전 가능한/재충전이 가능한;wearable 착용할 수 있는/착용 가능한/웨어러블/착용하는/몸에 착용하는;hands-free 손을 쓰지 않고 사용할 수 있는/핸즈프리/손을 쓰지 않는/손을 쓰지 않아도 되는/손에 들지 않고 쓰는;cordless 전선이 없는/무선의/무선/코드가 없는/선이 없는;water-resistant 생활 방수가 되는/생활 방수/물에 강한/방수 기능이 있는/방수성이 있는;blurry 흐릿한/선명하지 않은/흐린/흐릿하다/초점이 흐린/뿌연;pixelated 화소가 깨져 보이는/픽셀이 깨진/화질이 깨진/화소가 깨진/픽셀이 보이는
+visible 보이는/눈에 띄는/눈에 보이는/보이다/볼 수 있는;invisible 보이지 않는/안 보이는/눈에 보이지 않는/보이지 않다/눈에 안 보이는;outdated 구식의/시대에 뒤진/구식인/낡은/오래된/시대에 뒤떨어진/최신이 아닌;user-friendly 사용하기 쉬운/사용자 친화적인/사용하기 편한/쓰기 쉬운/쓰기 편한/다루기 쉬운;responsive 반응이 빠른/즉각 반응하는/반응이 좋은/민감하게 반응하는/빠르게 반응하는;readable 읽기 쉬운/판독 가능한/읽을 수 있는/읽기 편한/알아볼 수 있는/가독성이 좋은;clickable 클릭할 수 있는/클릭 가능한/클릭되는/누를 수 있는
 @3 기술 명사
 gadget 소형 기기/장치;appliance 가전제품/기구;receiver 수신기;transmitter 송신기;antenna 안테나;amplifier 증폭기/앰프;microchip 마이크로칩/소형 반도체 칩;motherboard 메인보드/주기판;cartridge 카트리지/교체용 통;connector 연결 단자/커넥터
 dock 거치대/연결 장치;drone 드론/무인 항공기;joystick 조이스틱/조종간;controller 제어 장치/조종기/컨트롤러;pixel 화소/픽셀;lens 렌즈;shutter 셔터;tripod 삼각대;megabyte 메가바이트;gigabyte 기가바이트

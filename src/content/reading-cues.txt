@@ -1106,3 +1106,29 @@ benefit|혜택|health/employee/retirement @;@ of working
 benefit|도움이 되다|can/could/will @ from;will/would @ everyone
 hire|고용하다|to @ a/an/two/someone;we/they @ staff
 hire|신입 사원|new/newest/recent @
+server|서버|web/mail/file/office/game @;@ is down;connect to the @
+server|식당 직원|@ said we could still order;@ brought us/the;ask the @ for
+chip|칩|computer/memory/faster/electronic @;@ inside the phone
+chip|조각|chocolate/wood/paint @
+chip|감자칩|potato @;bag of @
+recording|녹음|edit/editing/edited/edits the @;listen/listened/listening/listens to the @;play the @ again;audio/voice/sound @
+recording|녹화|screen/video @;watch the @
+privacy|사생활|a little/some @;give us/me/them some @;respect my/her/his/their @
+privacy|개인 정보 보호|data/online @;@ settings/policy/controls
+reset|초기화하다|@ my/the/your tablet/phone/device to;@ to factory
+reset|재설정하다|@ the/my/your/his/her password/pin/clock/alarm
+limit|제한하다|@ screen time;to @ the amount;we/they @ access
+limit|한도|speed/time/age/weight @;a @ on;the @ is
+bug|버그|a @ in the app/code/software;software/computer @;fix/fixed the @
+bug|벌레|little/tiny/green @ on;@ flew;@ spray
+bug|가벼운 질병|stomach @;caught a @;a @ going around
+bug|귀찮게 하다|to @ you/me/him/her;it @ me
+error|오류|@ message/code;network/system @
+error|실수|an @ in my/our calculations;human/spelling @;made an @
+track|기록하다|@ my/your workouts
+track|추적하다|@ the/your/my shipment
+share|공유하다|@ the/my/your screen/link/file
+shared|공유되는|a/the/our @ folder/document/account
+hidden|숨겨진|@ files/fees/costs
+missing|빠진|@ information/data/word/words/files
+protected|보호된|@ file/folder/area

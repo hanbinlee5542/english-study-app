@@ -775,6 +775,14 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
 },30000)
 it('F04, P01 uses the contextual sense in each family of recurring exercises',()=>{
  for(const [select,lemma,gloss,min] of [
+  [(i:Item)=>i.pattern==='order-told','server','식당 직원',83],
+  [(i:Item)=>i.slot==='cookie','chip','조각',34],
+  [(i:Item)=>i.slot==='doc-edit'||i.slot==='study-listen','recording','녹음',72],
+  [(i:Item)=>i.slot==='data-privacy'||i.slot==='device-privacy','privacy','개인 정보 보호',69],
+  [(i:Item)=>i.slot==='device-reset','reset','재설정하다',37],
+  [(i:Item)=>i.slot==='habit-screen','limit','제한하다',15],
+  [(i:Item)=>i.slot==='habit-cardio','track','기록하다',15],
+  [(i:Item)=>i.pattern==='digital-error','error','오류',55],
   [(i:Item)=>i.slot==='work-forecast','forecast','예측',42],
   [(i:Item)=>['day-expect','day-change','day-conditions','land-check'].includes(i.pattern??''),'forecast','예보',108],
   [(i:Item)=>i.slot==='role-sales','representative','담당자',34],

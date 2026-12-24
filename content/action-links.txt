@@ -48,3 +48,4 @@
 놀이를 하다|play-catch game-chess game-board game-cards game-video game-darts game-go game-quiz
 번역하다|study-translation work-translate
 보내다|habit-out
+재설정하다|device-reset

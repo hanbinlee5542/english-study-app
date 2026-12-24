@@ -74,3 +74,22 @@ status|2|기술/쇼핑|명사|상태/상황/현황|주문이 어디까지 처리
 status|4|사회|명사|지위/신분/위상|사회에서 개인이 차지하는 위치|We should respect people regardless of their social status.|사회적 지위와 상관없이 사람을 존중해야 해요.
 retry|2|기술|명사|재시도/다시 시도|실패한 뒤 한 번 더 해 볼 수 있는 기회|The app allows one retry.|이 앱에서는 한 번 더 시도할 수 있어요.
 retry|2|기술/일상|동사|다시 시도하다/재시도하다|끊긴 연결을 다시 시작할 때|Please retry the download.|다시 다운로드해 주세요.
+server|3|기술|명사|서버/서버 컴퓨터|파일을 보관하고 요청에 응답하는 컴퓨터|The files are on our office server.|파일은 회사 서버에 있어요.
+server|2|음식/직장|명사|식당 직원/종업원/서빙 직원/웨이터/직원|테이블에서 주문을 받는 사람|Our server brought us some extra plates.|식당 직원이 접시를 몇 개 더 가져다줬어요.
+chip|3|기술|명사|칩/반도체 칩/전자 칩|전자 기기에 들어가는 작은 부품|This phone has a faster chip.|이 휴대폰에는 더 빠른 칩이 들어 있어요.
+chip|2|음식/일상|명사|조각/작은 조각/칩|쿠키 안에 든 작은 초콜릿 덩어리|I baked some chocolate chip cookies.|초콜릿 칩 쿠키를 좀 구웠어요.
+chip|2|음식|명사|감자칩/감자 과자/칩 과자|감자를 얇게 썰어 튀긴 간식|Let's share a bag of potato chips.|감자칩 한 봉지 나눠 먹자.
+recording|3|기술/학교|명사|녹음/녹음본/녹음 파일/녹음 내용|다시 들을 수 있게 남겨 놓은 소리|Could you play the recording again?|녹음한 걸 다시 들려주실래요?
+recording|3|기술/취미|명사|녹화/녹화물/녹화 영상/녹화본|나중에 볼 수 있게 저장한 화면|She sent me a screen recording of the problem.|그녀가 문제가 생긴 화면을 녹화해서 보내 줬어요.
+privacy|3|일상/사회|명사|사생활/프라이버시/사적인 공간|혼자 있을 시간이나 공간이 필요할 때|Could you give us a little privacy?|저희끼리 잠시 이야기할 수 있게 자리를 비켜 주실래요?
+privacy|3|기술/사회|명사|개인 정보 보호/개인정보 보호/사생활 보호/프라이버시 보호|내 정보를 누가 볼 수 있는지 정할 때|Check your privacy settings before you post.|글을 올리기 전에 개인 정보 보호 설정을 확인하세요.
+reset|3|기술|동사|초기화하다/원래 상태로 되돌리다|기기를 처음 상태로 되돌릴 때|I had to reset my tablet to its factory settings.|태블릿을 공장 초기화해야 했어요.
+reset|2|기술/일상|동사|재설정하다/다시 설정하다/다시 맞추다|잊어버린 암호를 새로 정할 때|How do I reset my password?|비밀번호를 어떻게 재설정하나요?
+limit|3|기술/건강|동사|제한하다/한도를 정하다|정해 놓은 시간만 화면을 보려 할 때|I try to limit screen time before bed.|자기 전에는 화면을 보는 시간을 줄이려고 해요.
+limit|2|일상/여행|명사|한도/제한/한계|도로에서 허용되는 최고 속도|What's the speed limit on this road?|이 도로의 제한 속도는 얼마인가요?
+bug|3|기술|명사|버그/프로그램 오류/소프트웨어 오류|앱이 예상과 다르게 동작하는 원인|We found a bug in the app.|앱에서 버그를 발견했어요.
+bug|2|자연/일상|명사|벌레/곤충|창문으로 날아 들어온 작은 생물|There's a little bug on your sleeve.|소매에 작은 벌레가 붙어 있어요.
+bug|3|건강|명사|가벼운 질병/유행병/병/감염증|주변 사람들이 앓는 병을 옮았을 때|I think I caught a stomach bug.|아무래도 장염에 걸린 것 같아요.
+bug|3|감정/일상|동사|귀찮게 하다/거슬리다/성가시게 하다|같은 말을 자꾸 해서 신경 쓰이게 할 때|Sorry to bug you again.|또 귀찮게 해서 미안해요.
+error|3|기술|명사|오류/에러|프로그램에 문제가 있다는 안내|An error message popped up on the screen.|화면에 오류 메시지가 떴어요.
+error|3|학교/직장|명사|실수/잘못/착오|계산할 때 틀린 부분|I made an error in my calculations.|계산하다가 실수했어요.

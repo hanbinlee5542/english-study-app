@@ -519,9 +519,14 @@ test('D02 — open account tabs return to guest on local logout even without Bro
  await expect(other.locator('.profile')).toContainText(user.email)
  await button(page,'로그아웃').click()
  await page.getByRole('dialog').getByRole('button',{name:'로그아웃'}).click()
- await expect(button(page,'이메일로 로그인')).toBeVisible()
- await expect(button(other,'이메일로 로그인')).toBeVisible()
- await expect(other.locator('body')).not.toContainText(user.email)
+ // Both tabs reload the course after sign-out. Check immediately that
+ // the old identity vanishes, then wait for each guest screen to finish.
+ await Promise.all([page,other].map(async tab=>{
+  await expect(tab.locator('body')).not.toContainText(user.email)
+  await expect(button(tab,'이메일로 로그인')).toBeVisible({timeout:15000})
+  await expect(tab.locator('body')).not.toContainText(user.email)
+  await expect(button(tab,'로그아웃')).toHaveCount(0)
+ }))
  await other.close()
 })
 test('D05 — confirm the signed-in address before deleting, preserve guest data on rejection and on completion',async({page})=>{

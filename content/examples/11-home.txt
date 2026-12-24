@@ -34,7 +34,6 @@ plastic metal prefer|I prefer metal shelves to plastic ones.|저는 플라스틱
 size choose|Choose the size that fits your room.|방에 맞는 크기를 선택하세요.
 middle|Leave some space in the middle.|가운데에 공간을 좀 남겨 두세요.
 front knock|Knock on the front door.|현관문을 두드리세요.
-safe|Is this area safe at night?|이 지역은 밤에 안전한가요?
 neighborhood local|A local artist painted a map of our neighborhood.|지역 예술가가 우리 동네 지도를 그렸어요.
 owner allow:allows|The owner allows pets in the apartment.|집주인은 아파트에서 반려동물을 키우는 걸 허락해요.
 visitor:visitors invite|We'd like to invite visitors to our studio.|저희 작업실에 방문객을 초대하고 싶어요.

@@ -31,7 +31,7 @@ snail|A snail moved slowly across a leaf.|달팽이 한 마리가 잎사귀 위�
 planet|Which planet would you like to visit?|어느 행성에 가 보고 싶어요?|여럿 중 하나를 고르게 할 때 which 뒤에 이처럼 단수 명사를 쓸 수 있어요.
 astronaut rocket|The astronaut waved before getting into the rocket.|우주 비행사는 로켓에 타기 전에 손을 흔들었어요.
 pollution|Air pollution is a problem in our city.|우리 도시에서는 대기 오염이 문제예요.|앞에 공기나 물을 나타내는 말을 붙여 오염의 종류를 설명해요.|water pollution 수질 오염
-recycling bin|Put the empty bottles in the recycling bin.|빈 병은 재활용 수거함에 넣어 주세요.|recycling이 bin 앞에서 어떤 용도의 통인지 알려 줘요.
+recycling|Put the empty bottles in the recycling bin.|빈 병은 재활용 수거함에 넣어 주세요.|recycling이 bin 앞에서 어떤 용도의 통인지 알려 줘요.
 garbage|Can you take out the garbage tonight?|오늘 저녁에 쓰레기 좀 내놓을래요?|미국에서는 garbage와 trash를 모두 많이 써요.|take out the trash 쓰레기를 내놓다
 noise|Sorry about the noise upstairs.|위층에서 난 소음 때문에 죄송해요.|소음 전반을 가리킬 때는 보통 셀 수 없는 명사로 써요.|make a noise 소리를 내다
 danger|Are the animals still in danger?|그 동물들은 아직도 위험한 상태인가요?|위험에 처한 상태는 in danger로 표현해요.|out of danger 위험을 벗어난

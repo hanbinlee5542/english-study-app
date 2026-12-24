@@ -6,6 +6,7 @@ const participles=new Set('been become begun bent bitten blown bought broken bro
 const passive=new Set('allowed approved asked assigned brought canceled cancelled changed charged chosen collected completed covered delayed delivered designed discovered divided filled finished found given held included installed invited launched made moved offered opened organized paid picked postponed prepared provided published released repaired replaced requested required returned saved scheduled selected sent served shared shown signed sold stored stolen taken tested told trained updated used washed weighed written'.split(' '))
 const progressiveExceptions=new Set('amazing annoying boring challenging confusing disappointing embarrassing encouraging exciting exhausting fascinating freezing frustrating interesting missing moving outstanding relaxing rewarding shocking surprising tiring willing'.split(' '))
 const questionStart=new Set('what when where why how who which often long much many time else usually exactly well'.split(' '))
+const determiners=new Set('the a an my our your his her its their this these that those each both any some one two three'.split(' '))
 const modalPerfect=new Map([
  ['would','과거에 대한 가정'],['could','과거의 가능성'],['may','과거의 가능성'],['might','과거의 가능성'],
  ['should','과거에 대한 후회'],['must','과거에 대한 추측'],['will','미래완료']
@@ -16,6 +17,10 @@ function base(word:string){
 }
 function ongoing(word:string){
  return !!word&&word.endsWith('ing')&&!progressiveExceptions.has(word)&&formCandidates(word).some(i=>i.pos==='동사'&&i.en!==word)
+}
+function inMotion(words:string[],verb:number,subject:number){
+ return words[verb]==='moving'&&(['along','toward','towards','to','across','through'].includes(words[verb+1])||
+  ['train','bus','car','truck','boat','ferry'].includes(words[subject]))
 }
 function completed(words:string[],index:number){
  const word=words[index]
@@ -35,6 +40,25 @@ function afterAdverbs(words:string[],start:number){
  return n
 }
 
+// Invert only in questions. In particular, "Do your homework" and
+// "Have the tickets ready" are ordinary requests, not auxiliary verbs.
+function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(index:number)=>boolean){
+ if(!question||i>0&&!questionStart.has(words[i-1])&&!['which','what','how'].includes(words[0]))return
+ const start=i+1
+ if(subjects.has(words[start])){
+  const verb=afterAdverbs(words,start+1)
+  return accept(verb)?verb:undefined
+ }
+ const first=start+Number(determiners.has(words[start]))
+ for(let j=first;j<first+3&&j+1<words.length;j++){
+  const entries=formCandidates(words[j])
+  if(entries.some(item=>item.pos==='명사')){
+   const verb=afterAdverbs(words,j+1)
+   if(accept(verb))return verb
+  }else if(!entries.some(item=>item.pos==='형용사'))break
+ }
+}
+
 function precedingModal(words:string[],index:number){
  let start=index-1
  while(start>0&&index-start<=3&&modifiers.has(words[start]))start--
@@ -45,7 +69,7 @@ function precedingModal(words:string[],index:number){
 
 export type Auxiliary={name:string,lemma:string,end:number,start?:number,skip?:number}
 // Mark only the supporting verb. The main verb, subject and adverbs remain searchable.
-export function auxiliaryAt(words:string[],i:number,expansion?:string):Auxiliary|undefined{
+export function auxiliaryAt(words:string[],i:number,expansion?:string,question=false):Auxiliary|undefined{
  const w=words[i]
  const rest=expansion?.toLowerCase().split(' ')
  const negative=rest?.at(-1)==='not'
@@ -54,20 +78,25 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string):Auxiliary
  if(!next)return
  if(['am','is','are','was','were','be'].includes(form)){
   const past=form==='was'||form==='were'
-  const n=afterAdverbs(words,i+1)
+  if(next==='there'&&question&&form!=='be'&&(!i||questionStart.has(words[i-1])))
+   return {name:'존재 표현',lemma:'be',end:i+1,skip:i+1}
+  const inverted=form==='be'?undefined:afterQuestionSubject(words,i,question,n=>passive.has(words[n])||ongoing(words[n])||inMotion(words,n,n-1))
+  const n=inverted??afterAdverbs(words,i+1)
   const verb=words[n]
   if(verb==='being'&&passive.has(words[n+1]))return {name:'진행 수동태',lemma:'be',end:n+1,skip:n}
   if(passive.has(verb)&&!(verb==='used'&&words[n+1]==='to'))return {name:'수동태',lemma:'be',end:n}
   if(form==='be')return
-  if(verb==='going'&&words[n+1]==='to'&&base(words[n+2]))return {name:past?'과거의 계획':'미래 표현',lemma:'be',end:n+1}
+  if(verb==='going'&&words[n+1]==='to'&&base(words[n+2]))return {name:past?'과거의 계획':'미래 표현',lemma:'be',end:n+1,skip:n+1}
   if(verb==='being'&&words[n+1]==='able'&&words[n+2]==='to')return {name:'동명사',lemma:'be',end:n+2}
   const preference=words[0]==='what'&&words[3]==='most'&&
    (words[1]==='helped'||['enjoy','enjoys','love','loves','like','likes','miss','misses'].includes(words[2]))
   if(ongoing(verb)&&(preference||
      ['hobby','hobbies','pastime'].includes(words[i-1])))return {name:'동명사',lemma:'be',end:n}
-  if(ongoing(verb)||verb==='moving'&&(['along','toward','towards','to','across','through'].includes(words[n+1])||['train','bus','car','truck'].includes(words[i-1])))return {name:past?'과거진행형':'현재진행형',lemma:'be',end:n}
+  if(ongoing(verb)||inMotion(words,n,(inverted??i)-1))return {name:past?'과거진행형':'현재진행형',lemma:'be',end:n}
  }
  if(['do','does','did'].includes(form)){
+  const inverted=afterQuestionSubject(words,i,question,n=>base(words[n]))
+  if(inverted!==undefined)return {name:'일반동사 의문문',lemma:'do',end:inverted}
   if(negative||next==='not'){
    const n=afterAdverbs(words,i+1)
    if(base(words[n]))return {name:i===0||words[i-1]==='please'?'명령문':'일반동사 부정문',lemma:'do',end:n}
@@ -76,23 +105,19 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string):Auxiliary
   if(i>0&&!questionStart.has(words[i-1]))return
   const n=afterAdverbs(words,i+2)
   if(subjects.has(next)&&base(words[n]))return {name:'일반동사 의문문',lemma:'do',end:n}
-  if(next==='the'||next==='city'){
-   let last=words.length-1
-   if(['today','tomorrow','yesterday','now'].includes(words[last]))last--
-   if(last>i+2&&last-i<=6&&base(words[last]))return {name:'일반동사 의문문',lemma:'do',end:last}
-  }
  }
  if(!['have','has','had','having'].includes(form))return
- if(next==='to'&&base(words[i+2]))return {name:'의무와 필요',lemma:'have',end:i+2}
- if(next==='yet'&&words[i+2]==='to'&&base(words[i+3]))return {name:'아직 하지 않은 일',lemma:'have',end:i+3}
+ if(next==='to'&&base(words[i+2]))return {name:'의무와 필요',lemma:'have',end:i+2,skip:i+1}
+ if(next==='yet'&&words[i+2]==='to'&&base(words[i+3]))return {name:'아직 하지 않은 일',lemma:'have',end:i+3,skip:i+2}
  if(form==='having')return i===0&&completed(words,i+1)?{name:'완료 분사구문',lemma:'have',end:i+1}:undefined
  const conditional=i===0&&form==='had'&&words.some(w=>['would','could','might'].includes(w))&&!words.includes('if')
  if(conditional&&next==='the'&&formCandidates(words[i+2]??'').some(item=>item.pos==='명사')){
   const part=afterAdverbs(words,i+3)
   if(completed(words,part))return {name:'가정법 도치',lemma:'have',end:part}
  }
- const inverted=subjects.has(next)&&(!i||questionStart.has(words[i-1])||['never','rarely'].includes(words[i-1]))
- const n=afterAdverbs(words,i+(inverted?2:1))
+ const subjectEnd=afterQuestionSubject(words,i,question,n=>completed(words,n))
+ const inverted=subjectEnd!==undefined||subjects.has(next)&&(!i||questionStart.has(words[i-1])||['never','rarely'].includes(words[i-1]))
+ const n=subjectEnd??afterAdverbs(words,i+(inverted?2:1))
  if(!completed(words,n))return
  if(conditional&&inverted)return {name:'가정법 도치',lemma:'have',end:n}
  const prior=precedingModal(words,i)

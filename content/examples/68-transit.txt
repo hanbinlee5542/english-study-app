@@ -1,0 +1,160 @@
+one-way|I'd like a one-way ticket to the city center.|시내까지 가는 편도 표 한 장 주세요.|가는 표만 필요하면 one-way, 돌아올 표도 함께 사면 round-trip을 써요.
+round-trip|How much is a round-trip ticket to the island?|그 섬까지 왕복 표가 얼마인가요?|미국에서 왕복 표는 a round-trip ticket이라고 해요.
+airfare|Does the price include airfare?|이 가격에 항공료도 들어 있나요?
+e-ticket|You can show your e-ticket on your phone.|휴대폰으로 전자 티켓을 보여 주셔도 돼요.
+cancellation|We got a room thanks to a last-minute cancellation.|막판에 취소가 나서 방을 구했어요.|비행기나 기차 운행이 취소될 때도 써요.
+identification|Please show some form of identification at the gate.|탑승구에서 신분증을 제시해 주세요.|여권이나 운전면허증처럼 신분을 확인할 수 있는 것을 말해요.
+toiletries|I packed my toiletries in a small bag.|세면도구를 작은 가방에 챙겼어요.|치약이나 샴푸처럼 씻고 몸을 단장할 때 쓰는 물건을 통틀어 말해요.
+cosmetics|You can buy cosmetics at the airport.|공항에서 화장품을 살 수 있어요.
+converter|Do you sell a voltage converter for this charger?|이 충전기에 쓸 전압 변환기를 파시나요?
+trolley|We put our suitcases on a luggage trolley.|여행 가방을 수하물 카트에 실었어요.
+handrail|She held the handrail on the way down.|그녀는 내려가는 길에 난간을 잡았어요.
+aircraft|Two aircraft are waiting to take off.|항공기 두 대가 이륙을 기다리고 있어요.|한 대도 aircraft, 여러 대도 aircraft예요.
+jet|A small jet flew over the town.|작은 제트기 한 대가 마을 위로 날아갔어요.
+rebook|Can I rebook my flight for tomorrow?|내일 비행기로 예약을 변경할 수 있을까요?
+duty-free|Where is the duty-free shop?|면세점은 어디에 있나요?
+first-class|Does a first-class ticket include a meal?|일등석 표에 식사도 포함되나요?
+cashless|This airport has a cashless parking system.|이 공항은 주차 요금을 현금 없이 결제하는 시스템을 써요.
+contactless|Do you accept contactless payments?|비접촉식 결제도 가능한가요?|카드를 단말기에 가까이 대는 결제는 contactless payment라고 해요.
+prepaid|Can I use a prepaid card here?|여기서 선불 카드를 쓸 수 있나요?
+declaration|Where do I submit my customs declaration?|세관 신고서는 어디에 제출하나요?
+cockpit|The pilot invited us to see the cockpit after landing.|착륙 후에 조종사가 우리에게 조종석을 구경시켜 줬어요.
+copilot|The copilot made an announcement before landing.|착륙 전에 부기장이 안내 방송을 했어요.
+jetliner|The museum has an old jetliner on display.|그 박물관에는 옛 제트 여객기가 전시돼 있어요.
+taxiway|Our plane waited on the taxiway for ten minutes.|우리 비행기는 유도로에서 10분간 기다렸어요.|비행기가 지상에서 활주로와 탑승구 사이를 이동하는 길이에요.
+inconvenience|We apologize for the inconvenience caused by the delay.|지연으로 불편을 드려 죄송합니다.
+long-haul|I prefer an aisle seat on long-haul flights.|저는 장거리 비행 때 통로 쪽 좌석을 선호해요.
+unclaimed|Where do you keep unclaimed luggage?|주인이 찾아가지 않은 짐은 어디에 보관하나요?
+prohibited|I checked the list of prohibited items before packing.|짐을 싸기 전에 금지 물품 목록을 확인했어요.
+unattended|Never leave your bags unattended.|짐을 두고 자리를 비우지 마세요.
+onboard|The onboard Wi-Fi isn't working.|기내 와이파이가 작동하지 않아요.|명사 앞에서 기내 설비를 나타내요. 비행기에 탑승했다는 뜻으로는 on board를 써요.
+airborne|We were finally airborne an hour later.|한 시간 뒤에야 비행기가 드디어 이륙했어요.
+downgrade|Can I downgrade my ticket and get a refund for the difference?|표 등급을 낮추고 차액을 환불받을 수 있나요?
+overbook|Did the airline overbook this flight?|항공사에서 이 항공편에 초과 예약을 받았나요?
+motel|We stayed at a motel near the highway.|우리는 고속도로 근처 모텔에서 묵었어요.
+inn|The village has a small inn by the river.|그 마을에는 강가에 작은 여관이 있어요.
+hideaway|We found a quiet hideaway in the hills.|언덕 사이에 있는 한적한 휴양지를 찾았어요.
+guesthouse|The guesthouse is a short walk from the station.|역에서 조금만 걸으면 게스트하우스가 있어요.
+homestay|My school arranged a homestay for me.|학교에서 제가 지낼 홈스테이 가정을 정해 줬어요.
+housekeeping|Can you send housekeeping to my room?|제 방에 청소 담당 직원을 보내 주실 수 있나요?
+bathrobe|She hung her bathrobe on the bathroom door.|그녀는 욕실 문에 목욕 가운을 걸었어요.
+hairdryer|Is there a hairdryer in the bathroom?|욕실에 드라이어가 있나요?
+minibar|Are the drinks in the minibar included?|미니바 음료도 요금에 포함돼 있나요?
+doorman|The doorman called a taxi for us.|현관 안내원이 우리를 위해 택시를 불러 줬어요.
+bellhop|A bellhop took our bags upstairs.|호텔 직원이 가방을 위층으로 옮겨 줬어요.
+deluxe|What's the difference between a standard room and a deluxe room?|일반 객실과 디럭스 객실이 어떻게 다른가요?
+nonsmoking|Can we have a nonsmoking room?|금연 객실로 주실 수 있을까요?
+nightly|Does the nightly rate include breakfast?|1박 요금에 아침 식사도 포함돼 있나요?|숙소의 1박 가격을 말할 때 nightly rate라고 해요.
+concierge|The concierge helped us book a walking tour.|호텔 안내 직원이 도보 여행 예약을 도와줬어요.|교통편이나 식당 예약 등을 도와주는 직원을 말해요.
+stairwell|The stairwell is next to the elevator.|계단실은 엘리베이터 옆에 있어요.
+gratuity|Is the gratuity already included in the bill?|계산서에 팁이 이미 포함돼 있나요?|계산서에서 tip을 조금 더 격식 있게 표현한 말이에요.
+valet|I gave the car keys to the valet.|주차 대행 직원에게 차 열쇠를 건넸어요.|호텔이나 식당에서 차를 대신 주차해 주는 직원을 말해요.
+adjoining|Can you put us in adjoining rooms?|저희에게 나란히 붙어 있는 방을 주실 수 있나요?|두 객실이 내부 문으로 연결되어야 하면 connecting rooms라고 구체적으로 요청해요.
+oceanfront|We booked an oceanfront room for two nights.|바다 바로 앞에 있는 방을 이틀 밤 예약했어요.
+beachfront|The beachfront hotel has a small pool.|해변 바로 앞에 있는 호텔에는 작은 수영장이 있어요.
+timetable|Where can I find the new bus timetable?|새 버스 시간표는 어디에서 볼 수 있나요?
+metro|We took the metro to the museum.|우리는 지하철을 타고 박물관에 갔어요.
+railroad|The old railroad runs along the river.|옛 철길은 강을 따라 나 있어요.
+streetcar|We rode a streetcar through the old town.|우리는 노면 전차를 타고 구시가지를 지나갔어요.
+minibus|A minibus leaves the hotel every hour.|호텔에서 매시간 미니버스가 출발해요.
+scooter|I rented an electric scooter near the park.|공원 근처에서 전동 킥보드를 빌렸어요.
+motorbike|He goes to work on a motorbike.|그는 오토바이로 출근해요.
+crossroads|Turn right at the next crossroads.|다음 사거리에서 우회전하세요.|한 곳을 가리킬 때도 끝에 s를 붙여 a crossroads라고 해요.
+avenue|The hotel is on the next avenue.|호텔은 다음 큰길에 있어요.
+freeway|Take the next exit off the freeway.|고속도로에서 다음 출구로 나가세요.
+expressway|The expressway cuts our travel time in half.|고속도로를 타면 이동 시간이 절반으로 줄어요.
+roundabout|Take the second exit at the roundabout.|회전 교차로에서 두 번째 출구로 나가세요.
+briefcase|I left my briefcase on the train.|기차에 서류 가방을 두고 내렸어요.
+zone|Your ticket is valid only in this zone.|이 승차권은 이 구역에서만 유효해요.
+underground|An underground passage connects the two stations.|지하 통로가 두 역을 연결해요.
+high-speed|Can I get there by high-speed train?|고속 열차로 거기까지 갈 수 있나요?
+uptown|Is this train going uptown or downtown?|이 열차는 업타운으로 가나요, 다운타운으로 가나요?|도시 안에서 방향을 안내할 때 downtown과 짝을 이뤄 쓰이기도 해요.
+northeast|The wind is coming from the northeast.|북동쪽에서 바람이 불어와요.
+northwest|The hills are in the northwest of the island.|언덕들은 섬의 북서쪽에 있어요.
+southeast|Our room faces the southeast.|우리 방은 남동쪽을 향하고 있어요.
+southwest|There's a small lake to the southwest of the village.|마을 남서쪽에 작은 호수가 있어요.
+eastbound|The eastbound platform is across the bridge.|동쪽 방면 승강장은 다리 건너편에 있어요.
+southbound|Take a southbound train for three stops.|남쪽으로 가는 열차를 타고 세 정거장 가세요.
+northbound|Where is the northbound bus stop?|북쪽 방면 버스 정류장은 어디에 있나요?
+westbound|There's a delay on the westbound line.|서쪽으로 가는 노선이 지연되고 있어요.
+outbound|Can I change just the outbound flight?|가는 항공편만 변경할 수 있을까요?
+inbound|Our inbound flight arrived early.|우리가 탄 항공편이 예정보다 일찍 들어왔어요.
+boulevard|We walked down a wide boulevard lined with trees.|우리는 양옆으로 나무가 늘어선 넓은 대로를 따라 걸었어요.
+underpass|Use the underpass to cross the road.|지하도로 길을 건너세요.
+motorway|We stopped for coffee on the motorway.|우리는 고속도로를 달리다 커피를 마시러 잠시 멈췄어요.|영국에서 고속도로를 가리킬 때 자주 써요. 미국에서는 freeway나 highway도 많이 써요.
+bypass|The new bypass takes traffic around the town.|새 우회 도로 덕분에 차들이 마을을 돌아가요.
+roadside|We bought some peaches by the roadside.|우리는 길가에서 복숭아를 좀 샀어요.
+turnstile|Tap your card at the turnstile.|개찰구에 카드를 대세요.
+rideshare|We used a rideshare app to get to the airport.|우리는 호출 앱으로 차를 불러 공항에 갔어요.
+drop-off|Where is the passenger drop-off area?|승객이 내리는 구역은 어디에 있나요?|차로 데려다주고 내려 주는 동작은 두 단어로 drop off라고 써요.
+carpool|I joined a carpool with two coworkers.|동료 두 명과 카풀을 시작했어요.
+signpost|Follow the signpost to the station.|역으로 가는 이정표를 따라가세요.
+interchange|Stay in the left lane at the interchange.|분기점에서 왼쪽 차로를 유지하세요.
+duration|What's the total duration of the trip?|여행에 걸리는 총시간은 얼마인가요?
+getaway|We're planning a weekend getaway by the sea.|주말에 잠깐 바닷가로 여행을 다녀올 계획이에요.
+reunion|We flew home for a family reunion.|가족 모임에 참석하려고 비행기를 타고 고향에 갔어요.
+staycation|We spent our staycation exploring local parks.|멀리 떠나지 않고 동네 공원을 둘러보며 휴가를 보냈어요.
+backpacker|A backpacker showed me the way to the hostel.|한 배낭여행객이 호스텔 가는 길을 알려 줬어요.
+nightlife|The city is famous for its nightlife.|이 도시는 활기찬 밤 문화로 유명해요.
+phrasebook|I looked up the word for water in my phrasebook.|회화책에서 물을 뜻하는 단어를 찾아봤어요.
+pickpocket|A pickpocket stole my wallet on the train.|기차에서 소매치기에게 지갑을 도둑맞았어요.
+belongings|Please take all your belongings with you.|소지품을 모두 챙겨 가 주세요.|가지고 있는 물건을 통틀어 말할 때 복수형으로 써요.
+valuables|We left our valuables in the hotel safe.|우리는 귀중품을 호텔 금고에 맡겼어요.|가치가 있다는 뜻의 형용사 valuable에 s가 붙으면 귀중품을 가리키는 명사로 쓸 수 있어요.
+relaxation|For me, a quiet walk is the best form of relaxation.|저에게는 조용히 산책하는 게 가장 좋은 휴식이에요.
+recreation|What do people here do for recreation?|이곳 사람들은 여가에 뭘 하나요?
+unplanned|We made an unplanned stop at a small beach.|예정에 없던 작은 해변에 잠시 들렀어요.
+touristy|This street is a bit too touristy for me.|이 거리는 제 취향에는 관광객이 좀 많아요.|관광객을 지나치게 의식한 느낌이 든다는 말로도 써요.
+spontaneous|It was a spontaneous trip with friends.|친구들과 즉흥적으로 떠난 여행이었어요.
+botanical|Is the botanical garden open today?|오늘 식물원 문 여나요?|식물원은 botanical garden이라고 해요.
+trek|Our trek through the mountains took three days.|산을 걸어서 넘는 데 사흘이 걸렸어요.
+keepsake|I kept the train ticket as a keepsake.|기념으로 기차표를 간직했어요.|누군가를 떠올리거나 특별한 순간을 기억하려고 간직하는 물건이에요.
+boardwalk|We walked along the boardwalk at sunset.|해 질 무렵 나무 산책로를 따라 걸었어요.
+travelogue|She wrote a travelogue about her year abroad.|그녀는 외국에서 보낸 한 해를 여행기로 썼어요.
+petrol|We're almost out of petrol.|휘발유가 거의 다 떨어졌어요.|영국에서는 휘발유를 petrol, 미국에서는 보통 gas라고 해요.
+diesel|Does this van run on diesel?|이 승합차는 경유를 쓰나요?
+pump|I paid for the gas at the pump.|주유기에서 바로 기름값을 냈어요.|주유소에서 the pump는 연료를 넣는 주유기를 가리켜요.
+windshield|There is a crack in the windshield.|자동차 앞유리에 금이 갔어요.
+airbag|The mechanic checked the airbag warning light.|정비사가 에어백 경고등을 확인했어요.
+bumper|I noticed a scratch on the rear bumper.|뒤 범퍼에 긁힌 자국이 보였어요.
+headlight|The left headlight is out.|왼쪽 전조등이 나갔어요.
+minivan|We rented a minivan for six people.|여섯 명이 타려고 미니밴을 빌렸어요.
+sedan|Would you prefer a sedan or a minivan?|세단과 미니밴 중 어느 쪽이 좋으세요?
+breakdown|We had a breakdown on the way home.|집에 오는 길에 차가 고장 났어요.|차가 고장 났다는 말은 Our car broke down이라고도 해요.
+automobile|The museum has an early electric automobile.|박물관에 초창기 전기 자동차가 있어요.|일상 대화에서는 보통 car라고 해요.
+tow|Can you tow my car to a garage?|제 차를 정비소까지 견인해 주실 수 있나요?
+puncture|Can you fix a puncture in my bike tire?|자전거 타이어에 난 펑크를 고쳐 주실 수 있나요?
+tailgate|He lowered the tailgate of the truck.|그가 트럭 적재함 뒷문을 내렸어요.
+accelerator|She took her foot off the accelerator.|그녀가 가속 페달에서 발을 뗐어요.
+mileage|Is there a daily mileage limit on the rental car?|렌터카에 하루 주행 거리 제한이 있나요?|거리를 제한하지 않는 조건을 unlimited mileage라고 해요.
+odometer|I took a photo of the odometer before returning the car.|차를 반납하기 전에 주행 거리계를 사진으로 찍었어요.
+hatchback|All our bags fit in a small hatchback.|작은 해치백에 짐이 다 들어갔어요.
+wiper|One windshield wiper stopped working.|앞유리 와이퍼 한쪽이 작동을 멈췄어요.
+speedometer|The speedometer shows both miles and kilometers per hour.|속도계에는 시속이 마일과 킬로미터로 모두 표시돼요.
+roadblock|A roadblock forced us to take a different route.|도로가 막혀서 다른 길로 가야 했어요.
+tollbooth|We waited in line at the tollbooth.|우리는 요금소에서 줄을 서서 기다렸어요.
+taillight|The mechanic replaced a broken taillight.|정비사가 깨진 후미등을 교체했어요.
+convertible|We drove along the coast in a convertible.|우리는 지붕이 열리는 차를 타고 해안을 따라 달렸어요.
+unbuckle|I had trouble trying to unbuckle my seatbelt.|안전띠가 잘 풀리지 않아 애를 먹었어요.
+hitchhike|They used to hitchhike across the country.|그들은 예전에 차를 얻어 타며 전국을 여행하곤 했어요.
+decelerate|I felt the train decelerate as we approached the station.|역에 가까워지자 열차가 속도를 줄이는 게 느껴졌어요.
+yacht|We watched a yacht sail past the island.|요트 한 척이 섬 옆을 지나가는 걸 봤어요.
+raft|We crossed the river on a wooden raft.|우리는 나무 뗏목을 타고 강을 건넜어요.
+lifeboat|The crew lowered a lifeboat into the water.|선원들이 구명정을 물에 내렸어요.
+motorboat|We rented a motorboat for an hour.|모터보트를 한 시간 빌렸어요.
+speedboat|It takes ten minutes by speedboat.|쾌속정으로 10분 걸려요.
+seasick|I get seasick on small boats.|저는 작은 배를 타면 뱃멀미를 해요.
+vessel|Only one vessel can enter the harbor at a time.|한 번에 선박 한 척만 항구에 들어갈 수 있어요.|배를 가리키는 격식 있는 말로 안내 방송이나 공지에서 볼 수 있어요.
+marina|There's a small cafe beside the marina.|요트 정박지 옆에 작은 카페가 있어요.
+ashore|We went ashore to explore the village.|마을을 둘러보려고 배에서 내려 육지로 올라갔어요.
+sickness|He missed a week of school because of sickness.|그는 몸이 아파서 일주일 동안 학교에 가지 못했어요.
+connecting|We have an hour before our connecting flight.|갈아탈 비행기까지 한 시간 남았어요.|다른 도시로 가기 위해 중간에 갈아타는 항공편을 connecting flight라고 해요.
+excess|Is there a fee for excess baggage?|초과 수하물에는 요금이 붙나요?
+rearview|She checked the rearview mirror before moving.|그녀가 출발하기 전에 룸미러를 확인했어요.|미국에서 자동차 실내의 룸미러는 rearview mirror라고 해요.
+airliner|An airliner flew over our house.|여객기 한 대가 우리 집 위를 날아갔어요.
+diversion|A diversion added twenty minutes to our trip.|길을 우회하면서 이동 시간이 20분 늘었어요.
+lag|There's a slight lag between the picture and the sound.|화면과 소리 사이에 약간의 시간 차가 있어요.
+last-minute|The hotel offered a last-minute discount.|그 호텔은 예약 마감 직전에 할인을 해 줬어요.|명사를 꾸밀 때 last-minute로 이어 써요. 마지막 순간에 했다는 뜻은 at the last minute라고 해요.
+rear|Can you open the rear door?|뒷문을 열어 주시겠어요?
+instant|We got an instant reply.|바로 답장이 왔어요.
+anymore|I don't live there anymore.|이제 거기에 살지 않아요.|미국식 영어에서는 보통 부정문 끝에 anymore를 한 단어로 써요.
+reenter|Can I reenter the park with this ticket?|이 표로 공원에 다시 들어갈 수 있나요?|장소에 다시 들어갈 수 있는지 물을 때 써요.

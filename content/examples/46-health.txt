@@ -19,7 +19,7 @@ sight|My grandfather lost his sight in one eye.|할아버지는 한쪽 눈의 �
 vision dizzy|I felt dizzy, and my vision was blurry.|어지럽고 눈앞이 흐릿했어요.
 sense|Does your dog have a good sense of smell?|키우는 개는 후각이 좋은가요?|sense of 뒤에 무엇을 느끼는 감각인지 붙여요.|sense of taste · 미각
 scar|I still have a scar from that fall.|그때 넘어져서 생긴 흉터가 아직 남아 있어요.
-itch scratch|Could you scratch that itch on my back?|등이 가려운데 좀 긁어 주실래요?
+itch|Could you scratch that itch on my back?|등이 가려운데 좀 긁어 주실래요?
 bend|I can't bend my right knee all the way.|오른쪽 무릎을 끝까지 굽힐 수가 없어요.
 shake|My hands always shake before a performance.|공연 전에는 항상 손이 떨려요.
 bleed|My gums sometimes bleed when I brush my teeth.|이를 닦을 때 가끔 잇몸에서 피가 나요.

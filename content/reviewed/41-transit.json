@@ -1,0 +1,1608 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.4",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "gate-zone",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "Is this our gate?",
+      "ko": "여기가 우리 탑승구예요?",
+      "grammar": "be동사",
+      "tip": "눈앞에 보이는 탑승구가 맞는지 Is this로 확인해요.",
+      "alt": [
+        "Are we at the right gate?"
+      ]
+    },
+    {
+      "id": "gate-bags",
+      "topic": "여행",
+      "level": 3,
+      "grade": 2,
+      "en": "Where's baggage claim?",
+      "ko": "수하물 찾는 곳이 어디예요?",
+      "grammar": "의문문",
+      "tip": "공항 안내 표지판에 나오는 baggage claim을 그대로 써서 위치를 물어요.",
+      "alt": [
+        "Where is the baggage claim area?",
+        "Where can I collect my bags?"
+      ]
+    },
+    {
+      "id": "gate-aisle",
+      "topic": "여행",
+      "level": 4,
+      "grade": 1,
+      "en": "Could I have an aisle seat?",
+      "ko": "통로 쪽 자리로 주실 수 있나요?",
+      "grammar": "정중한 부탁",
+      "tip": "aisle의 s는 발음하지 않아요. 앞에는 an을 붙여요.",
+      "alt": [
+        "May I have an aisle seat?",
+        "Could I get an aisle seat?"
+      ]
+    },
+    {
+      "id": "gate-time",
+      "topic": "여행",
+      "level": 4,
+      "grade": 2,
+      "en": "What time does boarding start?",
+      "ko": "탑승은 몇 시에 시작하나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "what time 다음에 does를 놓고, 주어 boarding 뒤에 동사원형을 써요.",
+      "alt": [
+        "When does boarding begin?",
+        "What time does boarding begin?"
+      ]
+    },
+    {
+      "id": "gate-fee",
+      "topic": "여행",
+      "level": 5,
+      "grade": 2,
+      "en": "Does the airfare include a checked bag?",
+      "ko": "항공료에 위탁 수하물 한 개가 포함되나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "checked bag은 항공사에 맡겨서 부치는 짐을 뜻해요.",
+      "alt": [
+        "Is one checked bag included in the airfare?",
+        "Does the fare include one checked bag?"
+      ]
+    },
+    {
+      "id": "gate-delay",
+      "topic": "여행",
+      "level": 5,
+      "grade": 3,
+      "en": "How long has our flight been delayed?",
+      "ko": "우리 비행기는 얼마나 지연됐나요?",
+      "grammar": "완료 수동태",
+      "tip": "has been delayed로 지금까지 이어진 지연을 수동태로 물어요.",
+      "alt": [
+        "How long has our flight been held up?"
+      ]
+    },
+    {
+      "id": "gate-overhead",
+      "topic": "여행",
+      "level": 6,
+      "grade": 2,
+      "en": "Can you help me put this bag in the overhead bin?",
+      "ko": "이 가방을 기내 선반에 올리는 걸 도와주실 수 있나요?",
+      "grammar": "정중한 부탁",
+      "tip": "help me 뒤에 put을 쓰고 in 다음에 가방을 넣을 곳을 말해요.",
+      "alt": [
+        "Could you help me put this bag in the overhead bin?"
+      ]
+    },
+    {
+      "id": "gate-layover",
+      "topic": "여행",
+      "level": 6,
+      "grade": 3,
+      "en": "Will an hour be enough to catch our connecting flight?",
+      "ko": "연결편을 타려면 한 시간이면 충분할까요?",
+      "grammar": "부정사",
+      "tip": "enough 뒤에 to와 동사를 붙여 무엇을 하기에 충분한지 설명해요.",
+      "alt": [
+        "Will one hour be enough to make our connecting flight?"
+      ]
+    },
+    {
+      "id": "gate-seats",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "If you have two seats together, we'd be happy to move a few rows back.",
+      "ko": "붙어 있는 자리가 두 개 있다면 몇 줄 뒤로 옮겨도 좋아요.",
+      "grammar": "조건문",
+      "tip": "자리가 있는 경우를 if로 말해요. we'd be happy to는 기꺼이 하겠다는 뜻이에요.",
+      "alt": [
+        "We'd be happy to move a few rows back if you have two seats together."
+      ],
+      "chunks": [
+        [
+          "If you have two seats together,",
+          "붙어 있는 두 자리가 있다면"
+        ],
+        [
+          "we'd be happy",
+          "저희는 기꺼이 할 거예요"
+        ],
+        [
+          "to move a few rows back.",
+          "몇 줄 뒤로 옮기는 것을"
+        ]
+      ]
+    },
+    {
+      "id": "gate-rebook",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "Could you rebook us on the next flight and make sure our bags go with us?",
+      "ko": "다음 항공편으로 예약을 바꾸고 짐도 같이 가는지 확인해 주실 수 있나요?",
+      "grammar": "병렬 구조",
+      "tip": "Could you 뒤에서 rebook과 make sure를 and로 연결해요. 부탁 두 가지를 한꺼번에 전할 수 있어요.",
+      "alt": [
+        "Can you put us on the next flight and make sure our luggage goes with us?"
+      ],
+      "chunks": [
+        [
+          "Could you rebook us",
+          "저희 예약을 바꿔 주실 수 있나요"
+        ],
+        [
+          "on the next flight",
+          "다음 항공편으로"
+        ],
+        [
+          "and make sure",
+          "그리고 확인해 주세요"
+        ],
+        [
+          "our bags go with us?",
+          "짐도 저희와 함께 가는지"
+        ]
+      ]
+    },
+    {
+      "id": "gate-clear",
+      "topic": "여행",
+      "level": 8,
+      "grade": 4,
+      "en": "Although the departure board still showed our original gate, the cabin crew confirmed that we needed to board at the other end of the terminal.",
+      "ko": "출발 안내판에는 여전히 원래 탑승구가 표시돼 있었지만 객실 승무원은 터미널 반대편 끝에서 탑승해야 한다고 확인해 줬어요.",
+      "grammar": "양보절",
+      "tip": "Although로 안내판의 내용을 먼저 말해요. confirmed 뒤의 that절에는 승무원이 확인해 준 내용을 담아요.",
+      "alt": [
+        "The departure board still showed our original gate, but the cabin crew confirmed that we had to board at the other end of the terminal."
+      ],
+      "chunks": [
+        [
+          "Although the departure board",
+          "출발 안내판에는"
+        ],
+        [
+          "still showed our original gate,",
+          "여전히 원래 탑승구가 나왔지만"
+        ],
+        [
+          "the cabin crew confirmed",
+          "객실 승무원이 확인해 주었어요"
+        ],
+        [
+          "that we needed to board",
+          "우리가 탑승해야 한다고"
+        ],
+        [
+          "at the other end of the terminal.",
+          "터미널 반대편 끝에서"
+        ]
+      ]
+    },
+    {
+      "id": "gate-regret",
+      "topic": "여행",
+      "level": 8,
+      "grade": 5,
+      "en": "Had I known that the airline would charge me for a second bag, I would have packed everything in a single suitcase.",
+      "ko": "항공사에서 두 번째 가방에 요금을 부과할 줄 알았다면 짐을 전부 여행 가방 하나에 쌌을 텐데요.",
+      "grammar": "가정법 도치",
+      "tip": "If I had known에서 if를 생략하고 had를 주어 앞으로 옮겼어요. 결과는 would have packed로 표현해요.",
+      "alt": [
+        "If I had known that the airline would charge me for a second bag, I would have packed everything in one suitcase."
+      ],
+      "chunks": [
+        [
+          "Had I known",
+          "제가 미리 알았다면"
+        ],
+        [
+          "that the airline would charge me",
+          "항공사에서 제게 요금을 부과할 거라는 걸"
+        ],
+        [
+          "for a second bag,",
+          "두 번째 가방에 대해"
+        ],
+        [
+          "I would have packed everything",
+          "저는 전부 쌌을 거예요"
+        ],
+        [
+          "in a single suitcase.",
+          "여행 가방 하나에"
+        ]
+      ]
+    },
+    {
+      "id": "stay-front",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "Where's the front desk?",
+      "ko": "프런트는 어디예요?",
+      "grammar": "의문문",
+      "tip": "Where is를 Where's로 줄여 위치를 물어요.",
+      "alt": [
+        "Where is the reception desk?"
+      ]
+    },
+    {
+      "id": "stay-safe",
+      "topic": "여행",
+      "level": 3,
+      "grade": 2,
+      "en": "Is there a safe?",
+      "ko": "금고가 있나요?",
+      "grammar": "존재 표현",
+      "tip": "한 개의 물건이 있는지 물을 때 Is there a로 시작해요.",
+      "alt": [
+        "Do you have a safe?"
+      ]
+    },
+    {
+      "id": "stay-card",
+      "topic": "여행",
+      "level": 4,
+      "grade": 1,
+      "en": "My key card stopped working.",
+      "ko": "카드 키가 작동을 멈췄어요.",
+      "grammar": "동명사",
+      "tip": "stop 뒤에 동명사를 쓰면 하던 동작을 멈췄다는 뜻이에요.",
+      "alt": [
+        "My key card isn't working anymore.",
+        "My key card no longer works."
+      ]
+    },
+    {
+      "id": "stay-towels",
+      "topic": "여행",
+      "level": 4,
+      "grade": 1,
+      "en": "Could we get two more towels?",
+      "ko": "수건 두 장 더 받을 수 있을까요?",
+      "grammar": "수량 표현",
+      "tip": "two more towels는 지금 있는 수건에 두 장을 추가한다는 뜻이에요.",
+      "alt": [
+        "Could we have two extra towels?",
+        "Can we get two more towels?"
+      ]
+    },
+    {
+      "id": "stay-time",
+      "topic": "여행",
+      "level": 5,
+      "grade": 2,
+      "en": "Is late checkout available on Sunday?",
+      "ko": "일요일에 퇴실 시간을 늦출 수 있나요?",
+      "grammar": "형용사",
+      "tip": "available을 이용해 원하는 서비스를 받을 수 있는지 물어요.",
+      "alt": [
+        "Can we check out late on Sunday?",
+        "Would it be possible to check out late on Sunday?"
+      ]
+    },
+    {
+      "id": "stay-clean",
+      "topic": "여행",
+      "level": 5,
+      "grade": 2,
+      "en": "Could you send housekeeping to my room?",
+      "ko": "제 방으로 청소 직원 좀 보내 주시겠어요?",
+      "grammar": "정중한 부탁",
+      "tip": "send 뒤에 보낼 사람을 두고 to 다음에 목적지를 붙여요.",
+      "alt": [
+        "Could you have housekeeping come to my room?",
+        "Can you send housekeeping to my room?"
+      ]
+    },
+    {
+      "id": "stay-rate",
+      "topic": "여행",
+      "level": 6,
+      "grade": 2,
+      "en": "Does the nightly rate include breakfast for two people?",
+      "ko": "1박 요금에 두 사람의 아침 식사가 포함되나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "요금에 포함된 항목은 include 뒤에, 몇 명분인지는 for 뒤에 말해요.",
+      "alt": [
+        "Is breakfast for two included in the nightly rate?"
+      ]
+    },
+    {
+      "id": "stay-noise",
+      "topic": "여행",
+      "level": 6,
+      "grade": 3,
+      "en": "Do you have a quieter room away from the elevator?",
+      "ko": "엘리베이터에서 떨어진 더 조용한 방이 있나요?",
+      "grammar": "비교급과 최상급",
+      "tip": "quieter는 현재 방보다 조용하다는 뜻이고 away from은 피하고 싶은 위치를 알려 줘요.",
+      "alt": [
+        "Is there a quieter room farther from the elevator?"
+      ]
+    },
+    {
+      "id": "stay-luggage",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "Could we leave our bags at the front desk after we check out and pick them up around six?",
+      "ko": "체크아웃한 뒤 프런트에 가방을 맡겼다가 6시쯤 찾아가도 될까요?",
+      "grammar": "구동사",
+      "tip": "가방을 다시 가리킬 때 대명사 them을 pick과 up 사이에 넣어요.",
+      "alt": [
+        "Could we leave our luggage at the front desk after checkout and collect it around six?"
+      ],
+      "chunks": [
+        [
+          "Could we leave our bags",
+          "가방을 맡겨도 될까요"
+        ],
+        [
+          "at the front desk",
+          "프런트에"
+        ],
+        [
+          "after we check out",
+          "체크아웃한 뒤에"
+        ],
+        [
+          "and pick them up around six?",
+          "그리고 6시쯤 찾아가도 될까요"
+        ]
+      ]
+    },
+    {
+      "id": "stay-charge",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "I noticed a charge for the minibar on my bill, but I didn't take anything from it.",
+      "ko": "계산서에 미니바 요금이 있던데 저는 미니바에서 아무것도 꺼내지 않았어요.",
+      "grammar": "부정대명사",
+      "tip": "부정문에서 anything을 써서 꺼낸 게 전혀 없다는 점을 알려 줘요.",
+      "alt": [
+        "There's a minibar charge on my bill, but I didn't use the minibar."
+      ],
+      "chunks": [
+        [
+          "I noticed a charge",
+          "요금이 보였어요"
+        ],
+        [
+          "for the minibar",
+          "미니바를 사용한 데 대한"
+        ],
+        [
+          "on my bill,",
+          "제 계산서에"
+        ],
+        [
+          "but I didn't take anything from it.",
+          "그런데 거기서 아무것도 꺼내지 않았어요"
+        ]
+      ]
+    },
+    {
+      "id": "stay-change",
+      "topic": "여행",
+      "level": 8,
+      "grade": 4,
+      "en": "When we arrived, the hotel had already given away our original room, so the manager offered us a free upgrade to a suite.",
+      "ko": "우리가 도착했을 때 호텔에서 이미 원래 방을 다른 손님에게 내줘서 지배인이 무료로 스위트룸으로 바꿔 주겠다고 했어요.",
+      "grammar": "과거완료",
+      "tip": "도착한 시점보다 먼저 있었던 일을 had already given away로 나타내요.",
+      "alt": [
+        "By the time we arrived, the hotel had given our room to someone else, so the manager offered to upgrade us to a suite for free."
+      ],
+      "chunks": [
+        [
+          "When we arrived,",
+          "우리가 도착했을 때"
+        ],
+        [
+          "the hotel had already given away",
+          "호텔은 이미 다른 사람에게 내준 상태였어요"
+        ],
+        [
+          "our original room,",
+          "우리의 원래 방을"
+        ],
+        [
+          "so the manager offered us",
+          "그래서 지배인이 우리에게 제안했어요"
+        ],
+        [
+          "a free upgrade to a suite.",
+          "무료로 스위트룸으로 바꿔 주겠다고"
+        ]
+      ]
+    },
+    {
+      "id": "stay-receipt",
+      "topic": "여행",
+      "level": 8,
+      "grade": 5,
+      "en": "I would appreciate it if you could email me a copy of the receipt, as I need to submit it before I can claim my travel expenses.",
+      "ko": "출장비를 청구하려면 먼저 영수증을 제출해야 해서 사본을 이메일로 보내 주시면 감사하겠어요.",
+      "grammar": "조심스럽게 부탁하기",
+      "tip": "I would appreciate it if you could 뒤에 부탁할 일을 놓고 as 뒤에는 이유를 밝혀요.",
+      "alt": [
+        "I'd appreciate it if you could send me a copy of the receipt by email, since I need to submit it before I can claim my travel expenses."
+      ],
+      "chunks": [
+        [
+          "I would appreciate it",
+          "감사하겠어요"
+        ],
+        [
+          "if you could email me",
+          "저에게 이메일로 보내 주시면"
+        ],
+        [
+          "a copy of the receipt,",
+          "영수증 사본을"
+        ],
+        [
+          "as I need to submit it",
+          "제출해야 하거든요"
+        ],
+        [
+          "before I can claim my travel expenses.",
+          "출장비를 청구할 수 있기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "rail-platform",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "Which platform is it?",
+      "ko": "몇 번 승강장이에요?",
+      "grammar": "의문문",
+      "tip": "번호나 위치로 승강장을 구분할 때 which platform으로 물어요.",
+      "alt": [
+        "Which platform do we need?"
+      ]
+    },
+    {
+      "id": "rail-ticket",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "Is my ticket still valid?",
+      "ko": "제 표가 아직 유효한가요?",
+      "grammar": "be동사",
+      "tip": "주어 my ticket의 상태를 나타내는 형용사 valid를 써요.",
+      "alt": [
+        "Can I still use my ticket?"
+      ]
+    },
+    {
+      "id": "rail-stops",
+      "topic": "여행",
+      "level": 4,
+      "grade": 1,
+      "en": "How many stops are left?",
+      "ko": "몇 정거장 남았어요?",
+      "grammar": "수량 표현",
+      "tip": "how many 뒤에는 셀 수 있는 명사의 복수형인 stops가 와요.",
+      "alt": [
+        "How many more stops are there?"
+      ]
+    },
+    {
+      "id": "rail-transfer",
+      "topic": "여행",
+      "level": 4,
+      "grade": 2,
+      "en": "Where do we change trains?",
+      "ko": "우리는 어디서 기차를 갈아타나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "다른 열차로 갈아타는 동작에는 change trains를 써요.",
+      "alt": [
+        "Where do we need to transfer?",
+        "Where should we change trains?"
+      ]
+    },
+    {
+      "id": "rail-airport",
+      "topic": "여행",
+      "level": 5,
+      "grade": 2,
+      "en": "Which line goes to the airport?",
+      "ko": "공항으로 가려면 어느 노선을 타야 하나요?",
+      "grammar": "주어와 동사",
+      "tip": "which line 자체가 주어여서 바로 단수 동사 goes를 붙여요.",
+      "alt": [
+        "Which line takes me to the airport?",
+        "Which line should I take to the airport?"
+      ]
+    },
+    {
+      "id": "rail-skip",
+      "topic": "여행",
+      "level": 5,
+      "grade": 2,
+      "en": "The express train doesn't stop at this station.",
+      "ko": "급행열차는 이 역에 서지 않아요.",
+      "grammar": "일반동사 부정문",
+      "tip": "단수 주어 뒤에 doesn't를 쓰면 stop은 원형 그대로예요.",
+      "alt": [
+        "The express train skips this station."
+      ]
+    },
+    {
+      "id": "rail-stop",
+      "topic": "여행",
+      "level": 6,
+      "grade": 2,
+      "en": "Could you tell me when we reach the next stop?",
+      "ko": "다음 정거장에 도착하면 알려 주시겠어요?",
+      "grammar": "시간 부사절",
+      "tip": "앞으로 도착할 때를 말해도 when절에서는 현재형 reach를 써요.",
+      "alt": [
+        "Could you let me know when we get to the next stop?"
+      ]
+    },
+    {
+      "id": "rail-machine",
+      "topic": "여행",
+      "level": 6,
+      "grade": 3,
+      "en": "I tried to buy a ticket, but the machine wouldn't take my card.",
+      "ko": "표를 사려고 했는데 기계에서 제 카드를 받지 않았어요.",
+      "grammar": "조동사",
+      "tip": "기계가 기대한 대로 작동하지 않았을 때 wouldn't를 쓸 수 있어요.",
+      "alt": [
+        "I tried to buy a ticket, but the machine wouldn't accept my card."
+      ]
+    },
+    {
+      "id": "rail-last",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "We'd better take a taxi to the station if we want to catch the last train home.",
+      "ko": "집에 가는 막차를 타려면 택시를 타고 역까지 가는 게 좋겠어요.",
+      "grammar": "조언과 예상",
+      "tip": "We'd better는 We had better를 줄인 형태예요. 다음에는 동사원형 take가 와요.",
+      "alt": [
+        "If we want to catch the last train home, we'd better take a taxi to the station."
+      ],
+      "chunks": [
+        [
+          "We'd better take a taxi",
+          "우리는 택시를 타는 게 좋겠어요"
+        ],
+        [
+          "to the station",
+          "역까지"
+        ],
+        [
+          "if we want to catch",
+          "놓치지 않고 타고 싶다면"
+        ],
+        [
+          "the last train home.",
+          "집에 가는 마지막 열차를"
+        ]
+      ]
+    },
+    {
+      "id": "rail-opposite",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "I got on the right line, but I was going in the wrong direction for three stops.",
+      "ko": "노선은 제대로 탔는데 반대 방향으로 세 정거장이나 갔어요.",
+      "grammar": "과거진행형",
+      "tip": "승차한 일은 got on으로, 그 뒤 이동하던 상황은 was going으로 나눠 표현해요.",
+      "alt": [
+        "I was on the right line, but I traveled three stops in the wrong direction."
+      ],
+      "chunks": [
+        [
+          "I got on the right line,",
+          "저는 맞는 노선에 탔어요"
+        ],
+        [
+          "but I was going",
+          "그런데 가고 있었어요"
+        ],
+        [
+          "in the wrong direction",
+          "잘못된 방향으로"
+        ],
+        [
+          "for three stops.",
+          "세 정거장 동안"
+        ]
+      ]
+    },
+    {
+      "id": "rail-connection",
+      "topic": "여행",
+      "level": 8,
+      "grade": 4,
+      "en": "By the time we reached the platform, the train had already left, and the next one wasn't due for another hour.",
+      "ko": "우리가 승강장에 도착했을 때 열차는 이미 떠났고, 다음 열차는 한 시간이나 더 기다려야 했어요.",
+      "grammar": "과거완료",
+      "tip": "승강장에 도착한 과거 시점보다 앞서 떠난 일을 had already left로 표현해요.",
+      "alt": [
+        "The train had already gone by the time we got to the platform, and the next one wasn't expected for another hour."
+      ],
+      "chunks": [
+        [
+          "By the time we reached the platform,",
+          "우리가 승강장에 도착했을 무렵"
+        ],
+        [
+          "the train had already left,",
+          "열차는 이미 떠났고"
+        ],
+        [
+          "and the next one",
+          "다음 열차는"
+        ],
+        [
+          "wasn't due for another hour.",
+          "한 시간은 더 지나야 올 예정이었어요"
+        ]
+      ]
+    },
+    {
+      "id": "rail-current",
+      "topic": "여행",
+      "level": 8,
+      "grade": 5,
+      "en": "It wasn't until I checked the timetable that I realized the local train would actually get us there sooner, since we wouldn't have to change trains.",
+      "ko": "시간표를 확인하고 나서야 갈아탈 필요가 없는 완행열차가 오히려 우리를 더 빨리 데려다준다는 걸 알았어요.",
+      "grammar": "문장 구조",
+      "tip": "It wasn't until 뒤에 계기를 놓고 that 뒤에 그제야 알게 된 내용을 적어요.",
+      "alt": [
+        "Only when I checked the timetable did I realize that the local train would get us there sooner because we wouldn't have to change trains."
+      ],
+      "chunks": [
+        [
+          "It wasn't until I checked the timetable",
+          "제가 시간표를 확인하고 나서야"
+        ],
+        [
+          "that I realized",
+          "깨달았어요"
+        ],
+        [
+          "the local train would actually get us there sooner,",
+          "완행열차가 오히려 우리를 더 빨리 데려다줄 거라는 걸"
+        ],
+        [
+          "since we wouldn't have to change trains.",
+          "우리는 열차를 갈아타지 않아도 되니까요"
+        ]
+      ]
+    },
+    {
+      "id": "road-park",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "Can we park here?",
+      "ko": "여기에 주차해도 돼요?",
+      "grammar": "가능성과 허락",
+      "tip": "주차가 허용되는지 Can we로 물어요.",
+      "alt": [
+        "Are we allowed to park here?"
+      ]
+    },
+    {
+      "id": "road-tire",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "The tire is flat.",
+      "ko": "타이어에 바람이 빠졌어요.",
+      "grammar": "형용사",
+      "tip": "타이어를 설명할 때 flat은 바람이 빠졌다는 뜻이에요.",
+      "alt": [
+        "The tire has gone flat."
+      ]
+    },
+    {
+      "id": "road-car",
+      "topic": "여행",
+      "level": 4,
+      "grade": 1,
+      "en": "Where do I return the rental car?",
+      "ko": "렌터카는 어디에 반납하나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "빌린 것을 돌려줄 때 return 뒤에 물건 이름을 써요.",
+      "alt": [
+        "Where can I return the rental car?",
+        "Where should I drop off the rental car?"
+      ]
+    },
+    {
+      "id": "road-fuel",
+      "topic": "여행",
+      "level": 4,
+      "grade": 2,
+      "en": "Does this car take diesel?",
+      "ko": "이 차는 경유를 쓰나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "차량을 주어로 두고 take 뒤에 연료를 넣으면 어떤 연료를 쓰는지 물을 수 있어요.",
+      "alt": [
+        "Does this car run on diesel?"
+      ]
+    },
+    {
+      "id": "road-parking",
+      "topic": "여행",
+      "level": 5,
+      "grade": 2,
+      "en": "Is there a parking lot near the station?",
+      "ko": "역 근처에 주차장이 있나요?",
+      "grammar": "존재 표현",
+      "tip": "장소를 나타내는 near the station은 찾고 있는 시설 뒤에 두어요.",
+      "alt": [
+        "Is there a parking lot close to the station?"
+      ]
+    },
+    {
+      "id": "road-sign",
+      "topic": "여행",
+      "level": 5,
+      "grade": 3,
+      "en": "I missed the exit for the expressway.",
+      "ko": "고속도로로 나가는 출구를 놓쳤어요.",
+      "grammar": "과거 시제",
+      "tip": "missed는 이용하려던 출구나 길을 지나쳐 버렸을 때도 써요.",
+      "alt": [
+        "I drove past the exit for the expressway."
+      ]
+    },
+    {
+      "id": "road-limit",
+      "topic": "여행",
+      "level": 6,
+      "grade": 2,
+      "en": "Is there a mileage limit on this rental car?",
+      "ko": "이 렌터카에는 주행 거리 제한이 있나요?",
+      "grammar": "존재 표현",
+      "tip": "a mileage limit은 주행할 수 있는 거리의 한도예요. on 뒤에 해당 차량을 붙여요.",
+      "alt": [
+        "Does this rental car have a mileage limit?"
+      ]
+    },
+    {
+      "id": "road-damage",
+      "topic": "여행",
+      "level": 6,
+      "grade": 3,
+      "en": "There's a scratch on the rear bumper that wasn't on the form.",
+      "ko": "뒤 범퍼에 서류에 적혀 있지 않은 긁힌 자국이 있어요.",
+      "grammar": "관계절",
+      "tip": "that 이하가 어떤 긁힌 자국인지 덧붙여 설명해요.",
+      "alt": [
+        "The rear bumper has a scratch that wasn't listed on the form."
+      ]
+    },
+    {
+      "id": "road-tank",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "Must I fill up the tank before I return the car, or is fuel included in the price?",
+      "ko": "차를 반납하기 전에 연료를 가득 채워야 하나요, 아니면 요금에 기름값이 포함돼 있나요?",
+      "grammar": "대안을 나타내는 표현",
+      "tip": "두 가지 가능성을 or로 이어요. fill up the tank는 연료를 가득 채운다는 뜻이에요.",
+      "alt": [
+        "Do I have to return the car with a full tank, or is fuel included in the price?"
+      ],
+      "chunks": [
+        [
+          "Must I fill up the tank",
+          "연료를 가득 채워야 하나요"
+        ],
+        [
+          "before I return the car,",
+          "차를 돌려드리기 전에"
+        ],
+        [
+          "or is fuel included in the price?",
+          "아니면 요금에 연료비가 포함되나요"
+        ]
+      ]
+    },
+    {
+      "id": "road-pull",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "Could you pull over near the next gas station so that I can check the map?",
+      "ko": "지도를 확인할 수 있게 다음 주유소 근처에 차를 좀 세워 주시겠어요?",
+      "grammar": "목적을 나타내는 so that",
+      "tip": "먼저 부탁을 한 뒤 so that 다음에 누가 무엇을 할 수 있게 되는지 설명해요.",
+      "alt": [
+        "Could you pull over near the next gas station so I can look at the map?"
+      ],
+      "chunks": [
+        [
+          "Could you pull over",
+          "차를 길가에 세워 주실래요"
+        ],
+        [
+          "near the next gas station",
+          "다음 주유소 근처에서"
+        ],
+        [
+          "so that I can check the map?",
+          "제가 지도를 볼 수 있도록"
+        ]
+      ]
+    },
+    {
+      "id": "road-deduction",
+      "topic": "여행",
+      "level": 8,
+      "grade": 4,
+      "en": "I took photos of the car before we left the parking lot, so I could show the rental company that the scratch was already there.",
+      "ko": "긁힌 자국이 원래부터 있었다는 걸 렌터카 회사에 보여 주려고 주차장을 나서기 전에 차 사진을 찍어 뒀어요.",
+      "grammar": "목적을 나타내는 so that",
+      "tip": "목적을 나타내는 so 뒤에 주어와 could를 두고 할 수 있도록 준비한 일을 설명해요.",
+      "alt": [
+        "Before we left the parking lot, I photographed the car so I could prove to the rental company that the scratch was already there."
+      ],
+      "chunks": [
+        [
+          "I took photos of the car",
+          "저는 차 사진을 찍었어요"
+        ],
+        [
+          "before we left the parking lot,",
+          "우리가 주차장을 나서기 전에"
+        ],
+        [
+          "so I could show the rental company",
+          "렌터카 회사에 보여 줄 수 있도록"
+        ],
+        [
+          "that the scratch was already there.",
+          "긁힌 자국이 이미 있었다는 걸"
+        ]
+      ]
+    },
+    {
+      "id": "road-detail",
+      "topic": "여행",
+      "level": 8,
+      "grade": 5,
+      "en": "What I hadn't realized when I booked the car was that returning it to a different location would almost double the total cost.",
+      "ko": "차를 예약할 때 미처 몰랐던 건 다른 지점에 반납하면 총비용이 거의 두 배로 늘어난다는 점이었어요.",
+      "grammar": "명사절",
+      "tip": "What I hadn't realized가 주어이고 was that 뒤의 내용이 미처 몰랐던 사실이에요.",
+      "alt": [
+        "When I booked the car, I didn't realize that dropping it off at a different location would nearly double the total cost."
+      ],
+      "chunks": [
+        [
+          "What I hadn't realized",
+          "제가 미처 알지 못했던 것은"
+        ],
+        [
+          "when I booked the car",
+          "차를 예약할 때"
+        ],
+        [
+          "was that returning it to a different location",
+          "다른 장소에 반납하는 것이"
+        ],
+        [
+          "would almost double the total cost.",
+          "전체 비용을 거의 두 배로 늘린다는 거였어요"
+        ]
+      ]
+    },
+    {
+      "id": "port-sail",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "When does it sail?",
+      "ko": "배는 언제 출발해요?",
+      "grammar": "일반동사 의문문",
+      "tip": "배의 출항 시각을 물을 때 sail을 쓸 수 있어요.",
+      "alt": [
+        "When does the boat leave?"
+      ]
+    },
+    {
+      "id": "port-sick",
+      "topic": "여행",
+      "level": 3,
+      "grade": 2,
+      "en": "I get seasick easily.",
+      "ko": "저는 뱃멀미를 잘해요.",
+      "grammar": "형용사",
+      "tip": "get 뒤에 seasick을 붙이면 뱃멀미가 난다는 뜻이에요.",
+      "alt": [
+        "I get seasick very easily."
+      ]
+    },
+    {
+      "id": "port-island",
+      "topic": "여행",
+      "level": 4,
+      "grade": 1,
+      "en": "Does this ferry go to the island?",
+      "ko": "이 배는 그 섬까지 가나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "배가 향하는 곳은 go to 다음에 붙여요.",
+      "alt": [
+        "Does this ferry take us to the island?"
+      ]
+    },
+    {
+      "id": "port-boarding",
+      "topic": "여행",
+      "level": 4,
+      "grade": 2,
+      "en": "Can we go on board now?",
+      "ko": "이제 배에 타도 되나요?",
+      "grammar": "가능성과 허락",
+      "tip": "go on board로 배에 올라타는 동작을 말해요.",
+      "alt": [
+        "Can we board the boat now?",
+        "May we board the boat now?"
+      ]
+    },
+    {
+      "id": "port-seats",
+      "topic": "여행",
+      "level": 5,
+      "grade": 2,
+      "en": "Can we sit outside on the deck?",
+      "ko": "밖에 있는 갑판에 앉아도 되나요?",
+      "grammar": "위치를 나타내는 전치사",
+      "tip": "배의 갑판 위에 있을 때는 on the deck이라고 해요.",
+      "alt": [
+        "Could we sit out on the deck?"
+      ]
+    },
+    {
+      "id": "port-ticket",
+      "topic": "여행",
+      "level": 5,
+      "grade": 3,
+      "en": "Does the return ticket cover the evening ferry?",
+      "ko": "돌아오는 표로 저녁 배도 탈 수 있나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "표를 주어로 두고 cover를 쓰면 이용할 수 있는 범위를 물을 수 있어요.",
+      "alt": [
+        "Can I use the return ticket for the evening ferry?"
+      ]
+    },
+    {
+      "id": "port-life",
+      "topic": "여행",
+      "level": 6,
+      "grade": 2,
+      "en": "Do you have a smaller life jacket for my daughter?",
+      "ko": "제 딸이 입을 더 작은 구명조끼가 있나요?",
+      "grammar": "비교급과 최상급",
+      "tip": "지금 것보다 작은 물건을 요청하려면 명사 앞에 smaller를 붙여요.",
+      "alt": [
+        "Is there a smaller life jacket for my daughter?"
+      ]
+    },
+    {
+      "id": "port-deadline",
+      "topic": "여행",
+      "level": 6,
+      "grade": 3,
+      "en": "What time do we have to be back on board?",
+      "ko": "우리는 몇 시까지 배에 돌아와야 하나요?",
+      "grammar": "의무와 필요",
+      "tip": "have to 뒤에 be back을 써서 돌아와 있어야 하는 시각을 물어요.",
+      "alt": [
+        "By what time do we need to be back on the boat?"
+      ]
+    },
+    {
+      "id": "port-late",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "If the last ferry is canceled, we'll have to spend the night on the island.",
+      "ko": "마지막 배가 결항되면 섬에서 하룻밤을 보내야 해요.",
+      "grammar": "조건문",
+      "tip": "if절에서 is canceled로 결항 가능성을 나타내고 그 결과를 will have to로 말해요.",
+      "alt": [
+        "We'll have to stay on the island overnight if the last ferry is canceled."
+      ],
+      "chunks": [
+        [
+          "If the last ferry is canceled,",
+          "마지막 배가 취소된다면"
+        ],
+        [
+          "we'll have to spend the night",
+          "우리는 밤을 보내야 할 거예요"
+        ],
+        [
+          "on the island.",
+          "섬에서"
+        ]
+      ]
+    },
+    {
+      "id": "port-ashore",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "As soon as we went ashore, we found a little cafe with a view of the harbor.",
+      "ko": "배에서 내리자마자 항구가 보이는 작은 카페를 찾았어요.",
+      "grammar": "시간 부사절",
+      "tip": "as soon as 뒤에 먼저 일어난 일을 두면 그 직후 이어진 행동을 설명할 수 있어요.",
+      "alt": [
+        "We found a small cafe overlooking the harbor as soon as we got off the boat."
+      ],
+      "chunks": [
+        [
+          "As soon as we went ashore,",
+          "우리가 배에서 내리자마자"
+        ],
+        [
+          "we found a little cafe",
+          "작은 카페를 찾았어요"
+        ],
+        [
+          "with a view of the harbor.",
+          "항구가 내다보이는"
+        ]
+      ]
+    },
+    {
+      "id": "port-return",
+      "topic": "여행",
+      "level": 8,
+      "grade": 4,
+      "en": "The woman at the ticket office told us to keep our tickets, since we'd need to show them again on the way back.",
+      "ko": "매표소 직원은 돌아오는 길에 표를 다시 보여 줘야 하니 잘 보관하라고 했어요.",
+      "grammar": "간접화법",
+      "tip": "told us to keep은 우리에게 보관하라고 했다는 말이에요. we'd need는 we would need를 줄인 형태예요.",
+      "alt": [
+        "The woman at the ticket office said we should keep our tickets because we'd have to show them again on the return trip."
+      ],
+      "chunks": [
+        [
+          "The woman at the ticket office",
+          "매표소에 있던 여성이"
+        ],
+        [
+          "told us to keep our tickets,",
+          "우리에게 표를 보관하라고 했어요"
+        ],
+        [
+          "since we'd need to show them again",
+          "표를 다시 보여 줄 필요가 있을 테니까요"
+        ],
+        [
+          "on the way back.",
+          "돌아오는 길에"
+        ]
+      ]
+    },
+    {
+      "id": "port-weather",
+      "topic": "여행",
+      "level": 8,
+      "grade": 5,
+      "en": "Even if the wind dies down by the time we reach the pier, there's no guarantee that the captain will decide to sail tonight.",
+      "ko": "우리가 부두에 도착할 때쯤 바람이 잦아들더라도 선장이 오늘 밤 출항을 결정하리라는 보장은 없어요.",
+      "grammar": "양보절",
+      "tip": "Even if는 어떤 조건이 충족되더라도 뒤에 말할 내용이 달라지지 않을 때 써요.",
+      "alt": [
+        "There's no guarantee that the captain will decide to sail tonight, even if the wind dies down by the time we get to the pier."
+      ],
+      "chunks": [
+        [
+          "Even if the wind dies down",
+          "바람이 잦아들더라도"
+        ],
+        [
+          "by the time we reach the pier,",
+          "우리가 부두에 도착할 때쯤"
+        ],
+        [
+          "there's no guarantee",
+          "보장은 없어요"
+        ],
+        [
+          "that the captain will decide to sail tonight.",
+          "선장이 오늘 밤 출항하기로 결정하리라는"
+        ]
+      ]
+    },
+    {
+      "id": "route-bridge",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "Cross the bridge first.",
+      "ko": "먼저 다리를 건너세요.",
+      "grammar": "명령문",
+      "tip": "길을 알려 줄 때는 주어 없이 동사 cross로 시작할 수 있어요.",
+      "alt": [
+        "First, cross the bridge."
+      ]
+    },
+    {
+      "id": "route-distance",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "Is it far from here?",
+      "ko": "여기서 먼가요?",
+      "grammar": "be동사",
+      "tip": "far from 뒤에는 거리를 가늠할 출발 지점을 넣어요.",
+      "alt": [
+        "Is it a long way from here?"
+      ]
+    },
+    {
+      "id": "route-light",
+      "topic": "여행",
+      "level": 4,
+      "grade": 1,
+      "en": "Turn right at the traffic light.",
+      "ko": "신호등에서 오른쪽으로 도세요.",
+      "grammar": "명령문",
+      "tip": "먼저 회전 방향을 말하고 at 뒤에 지점을 붙여요.",
+      "alt": [
+        "Take a right at the traffic light."
+      ]
+    },
+    {
+      "id": "route-stand",
+      "topic": "여행",
+      "level": 4,
+      "grade": 2,
+      "en": "Where's the nearest taxi stand?",
+      "ko": "가장 가까운 택시 승강장이 어디예요?",
+      "grammar": "비교급과 최상급",
+      "tip": "가장 가까운 곳을 물을 때는 the nearest를 명사 앞에 써요.",
+      "alt": [
+        "Where can I find the nearest taxi stand?"
+      ]
+    },
+    {
+      "id": "route-walk",
+      "topic": "여행",
+      "level": 5,
+      "grade": 2,
+      "en": "How long would it take to walk there?",
+      "ko": "거기까지 걸어가면 얼마나 걸릴까요?",
+      "grammar": "의문문",
+      "tip": "How long으로 걸리는 시간을 물어요. to walk there는 시간을 들이는 동작을 밝혀요.",
+      "alt": [
+        "How long would it take to get there on foot?"
+      ]
+    },
+    {
+      "id": "route-sign",
+      "topic": "여행",
+      "level": 5,
+      "grade": 2,
+      "en": "Follow the signs for the city center.",
+      "ko": "시내로 가는 표지판을 따라가세요.",
+      "grammar": "명령문",
+      "tip": "표지판이 안내하는 목적지는 for 다음에 붙여요.",
+      "alt": [
+        "Follow the signs to the city center."
+      ]
+    },
+    {
+      "id": "route-museum",
+      "topic": "여행",
+      "level": 6,
+      "grade": 2,
+      "en": "Is the museum on this side of the river or the other side?",
+      "ko": "박물관은 강 이쪽에 있나요, 건너편에 있나요?",
+      "grammar": "대안을 나타내는 표현",
+      "tip": "this side와 the other side를 or로 이어 두 위치 중 하나를 물어요.",
+      "alt": [
+        "Is the museum on this side of the river or across from here?"
+      ]
+    },
+    {
+      "id": "route-exit",
+      "topic": "여행",
+      "level": 6,
+      "grade": 3,
+      "en": "Take the second exit at the roundabout and keep going straight.",
+      "ko": "회전 교차로에서 두 번째 출구로 나가서 계속 직진하세요.",
+      "grammar": "병렬 구조",
+      "tip": "두 동작을 take와 keep으로 나열하고 keep 뒤에 going을 붙여 계속하라는 뜻을 나타내요.",
+      "alt": [
+        "Leave the roundabout at the second exit and continue straight ahead."
+      ]
+    },
+    {
+      "id": "route-shortcut",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "You can get to the station faster if you walk through the park instead of following the main road.",
+      "ko": "큰길을 따라가지 않고 공원을 가로지르면 역에 더 빨리 갈 수 있어요.",
+      "grammar": "동명사",
+      "tip": "instead of 다음에는 동명사 following을 써서 선택하지 않을 길을 말해요.",
+      "alt": [
+        "Walking through the park is a faster way to reach the station than following the main road."
+      ],
+      "chunks": [
+        [
+          "You can get to the station faster",
+          "역에 더 빨리 갈 수 있어요"
+        ],
+        [
+          "if you walk through the park",
+          "공원을 가로질러 걷는다면"
+        ],
+        [
+          "instead of following the main road.",
+          "큰길을 따라가는 대신"
+        ]
+      ]
+    },
+    {
+      "id": "route-missed",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "I must have taken a wrong turn because I keep passing the same bookstore.",
+      "ko": "같은 서점 앞을 자꾸 지나는 걸 보니 제가 길을 잘못 든 모양이에요.",
+      "grammar": "과거에 대한 추측",
+      "tip": "must have taken은 지금 보이는 단서로 과거의 행동을 짐작하는 표현이에요.",
+      "alt": [
+        "I keep going past the same bookstore, so I must have taken a wrong turn."
+      ],
+      "chunks": [
+        [
+          "I must have taken a wrong turn",
+          "저는 길을 잘못 들었나 봐요"
+        ],
+        [
+          "because I keep passing",
+          "계속 지나치고 있으니까요"
+        ],
+        [
+          "the same bookstore.",
+          "같은 서점을"
+        ]
+      ]
+    },
+    {
+      "id": "route-confusing",
+      "topic": "여행",
+      "level": 8,
+      "grade": 4,
+      "en": "The map made it look as if the two streets met, but one of them actually ran under the other.",
+      "ko": "지도에서는 두 길이 만나는 것처럼 보였지만 실제로는 한 길이 다른 길 아래로 지나갔어요.",
+      "grammar": "목적어의 상태 설명",
+      "tip": "made it look as if 뒤에는 지도를 보고 받은 인상을 붙여요.",
+      "alt": [
+        "On the map it looked as though the two streets met, but one actually ran underneath the other."
+      ],
+      "chunks": [
+        [
+          "The map made it look",
+          "지도에서는 그렇게 보였어요"
+        ],
+        [
+          "as if the two streets met,",
+          "마치 두 길이 만나는 것처럼"
+        ],
+        [
+          "but one of them actually ran",
+          "하지만 한 길은 실제로 지나갔어요"
+        ],
+        [
+          "under the other.",
+          "다른 길 아래로"
+        ]
+      ]
+    },
+    {
+      "id": "route-warning",
+      "topic": "여행",
+      "level": 8,
+      "grade": 5,
+      "en": "Had the driver not pointed out the entrance, I would have walked straight past it, assuming it was just a narrow path between two buildings.",
+      "ko": "기사님이 입구를 가리켜 주지 않으셨다면 건물 두 채 사이 좁은 길인 줄 알고 그대로 지나쳤을 거예요.",
+      "grammar": "가정법 도치",
+      "tip": "Had the driver not은 If the driver had not을 줄여 쓴 형태예요. assuming 뒤에는 당시 했을 법한 생각을 덧붙여요.",
+      "alt": [
+        "If the driver hadn't pointed out the entrance, I would have walked right past it, thinking it was just a narrow path between two buildings."
+      ],
+      "chunks": [
+        [
+          "Had the driver not pointed out the entrance,",
+          "기사님이 입구를 가리켜 주지 않았더라면"
+        ],
+        [
+          "I would have walked straight past it,",
+          "저는 곧장 지나쳤을 거예요"
+        ],
+        [
+          "assuming it was just a narrow path",
+          "그저 좁은 길이라고 생각하면서"
+        ],
+        [
+          "between two buildings.",
+          "두 건물 사이에 있는"
+        ]
+      ]
+    },
+    {
+      "id": "tour-camera",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "Are photos allowed inside?",
+      "ko": "안에서 사진을 찍어도 되나요?",
+      "grammar": "수동태",
+      "tip": "허용되는지를 물을 때 are allowed를 써요. 복수 주어 photos에 맞춰 are를 사용해요.",
+      "alt": [
+        "Can I take photos inside?",
+        "Is photography allowed inside?"
+      ]
+    },
+    {
+      "id": "tour-view",
+      "topic": "여행",
+      "level": 3,
+      "grade": 1,
+      "en": "What a beautiful view!",
+      "ko": "정말 아름다운 전망이네요!",
+      "grammar": "문장 구조",
+      "tip": "감탄할 때 What 뒤에 a와 형용사, 명사를 차례로 놓아요.",
+      "alt": [
+        "What a lovely view!",
+        "The view is beautiful!"
+      ]
+    },
+    {
+      "id": "tour-guided",
+      "topic": "여행",
+      "level": 4,
+      "grade": 1,
+      "en": "Do you offer tours in English?",
+      "ko": "영어로 진행하는 투어가 있나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "투어가 어떤 언어로 진행되는지는 in 뒤에 언어 이름을 넣어 말해요.",
+      "alt": [
+        "Are tours available in English?",
+        "Do you have tours in English?"
+      ]
+    },
+    {
+      "id": "tour-museum",
+      "topic": "여행",
+      "level": 4,
+      "grade": 2,
+      "en": "Is admission free on Sundays?",
+      "ko": "일요일은 입장이 무료인가요?",
+      "grammar": "현재 시제",
+      "tip": "매주 일요일을 가리킬 때 on Sundays처럼 요일을 복수형으로 써요.",
+      "alt": [
+        "Can we get in for free on Sundays?"
+      ]
+    },
+    {
+      "id": "tour-ruins",
+      "topic": "여행",
+      "level": 5,
+      "grade": 2,
+      "en": "How far are the ruins from here?",
+      "ko": "여기서 유적지까지 얼마나 멀어요?",
+      "grammar": "의문문",
+      "tip": "how far로 거리를 물어요. ruins는 복수여서 are와 함께 써요.",
+      "alt": [
+        "How far is it from here to the ruins?"
+      ]
+    },
+    {
+      "id": "tour-map",
+      "topic": "여행",
+      "level": 5,
+      "grade": 3,
+      "en": "Can I get a map of the botanical garden?",
+      "ko": "식물원 지도 한 장 받을 수 있나요?",
+      "grammar": "명사구",
+      "tip": "a map of 다음에 지도에 담긴 장소를 붙여요.",
+      "alt": [
+        "Could I have a map of the botanical garden?"
+      ]
+    },
+    {
+      "id": "tour-hill",
+      "topic": "여행",
+      "level": 6,
+      "grade": 2,
+      "en": "It's worth climbing the hill just for the view.",
+      "ko": "전망만 보러 가더라도 그 언덕에 오를 만해요.",
+      "grammar": "동명사",
+      "tip": "worth 뒤에 동명사 climbing을 써서 할 만한 가치가 있는 일을 알려 줘요.",
+      "alt": [
+        "The view alone makes it worth climbing the hill."
+      ]
+    },
+    {
+      "id": "tour-ticket",
+      "topic": "여행",
+      "level": 6,
+      "grade": 3,
+      "en": "Can we leave the museum and come back with the same ticket?",
+      "ko": "박물관을 나갔다가 같은 표로 다시 들어올 수 있나요?",
+      "grammar": "병렬 구조",
+      "tip": "Can we 뒤에서 leave와 come back을 and로 이어요. with는 사용할 표를 알려 줘요.",
+      "alt": [
+        "Can we reenter the museum with the same ticket after we leave?"
+      ]
+    },
+    {
+      "id": "tour-tip",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "The guide suggested visiting the old town early before the tour buses arrived.",
+      "ko": "안내원은 관광버스가 도착하기 전에 구시가지를 일찍 둘러보라고 제안했어요.",
+      "grammar": "동명사",
+      "tip": "suggest 뒤에 할 일을 바로 붙일 때는 동명사 visiting을 써요.",
+      "alt": [
+        "The guide suggested that we visit the old town early, before the tour buses arrived."
+      ],
+      "chunks": [
+        [
+          "The guide suggested",
+          "안내원이 제안했어요"
+        ],
+        [
+          "visiting the old town early",
+          "구시가지를 일찍 방문하는 것을"
+        ],
+        [
+          "before the tour buses arrived.",
+          "관광버스가 도착하기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "tour-weekend",
+      "topic": "여행",
+      "level": 7,
+      "grade": 3,
+      "en": "We were planning a day trip, but there was so much to see that we stayed overnight.",
+      "ko": "당일치기 여행을 계획했는데 볼거리가 워낙 많아서 하룻밤 묵었어요.",
+      "grammar": "정도와 결과",
+      "tip": "so much 다음에 to see를 붙이면 볼 것이 많다는 뜻이에요. that 이하에서 그 결과를 말해요.",
+      "alt": [
+        "We'd planned to go for the day, but there was so much to see that we spent the night."
+      ],
+      "chunks": [
+        [
+          "We were planning a day trip,",
+          "우리는 당일치기 여행을 계획하고 있었어요"
+        ],
+        [
+          "but there was so much to see",
+          "그런데 볼 것이 너무 많았어요"
+        ],
+        [
+          "that we stayed overnight.",
+          "결국 하룻밤을 묵을 정도로"
+        ]
+      ]
+    },
+    {
+      "id": "tour-best",
+      "topic": "여행",
+      "level": 8,
+      "grade": 4,
+      "en": "Of all the places we visited, the one I remember most clearly is the tiny village where we stopped for lunch on our way to the coast.",
+      "ko": "여행한 곳 중 가장 또렷하게 기억나는 곳은 해안으로 가다 점심을 먹으러 들른 작은 마을이에요.",
+      "grammar": "관계절",
+      "tip": "the one 뒤에 I remember most clearly가 와서 어느 곳인지 좁혀 줘요. where 뒤에는 그 마을에서 한 일을 붙여요.",
+      "alt": [
+        "The place I remember best from our trip is the little village where we stopped for lunch on the way to the coast."
+      ],
+      "chunks": [
+        [
+          "Of all the places we visited,",
+          "우리가 방문한 모든 곳 가운데"
+        ],
+        [
+          "the one I remember most clearly",
+          "가장 선명하게 기억하는 곳은"
+        ],
+        [
+          "is the tiny village",
+          "그 작은 마을이에요"
+        ],
+        [
+          "where we stopped for lunch",
+          "점심을 먹으러 들렀던"
+        ],
+        [
+          "on our way to the coast.",
+          "해안으로 가는 도중에"
+        ]
+      ]
+    },
+    {
+      "id": "tour-plan",
+      "topic": "여행",
+      "level": 8,
+      "grade": 5,
+      "en": "Much as I would have liked to see the exhibition, I couldn't justify spending half of our only day in the city waiting in line.",
+      "ko": "전시를 무척 보고 싶었지만 시내에서 보낼 수 있는 유일한 날의 절반을 줄 서서 보내기는 아까웠어요.",
+      "grammar": "양보절",
+      "tip": "Much as I would have liked to는 하고 싶었던 마음을 먼저 인정해요. justify 뒤에는 동명사 spending이 와요.",
+      "alt": [
+        "Although I really wanted to see the exhibition, I couldn't justify spending half of our only day in the city waiting in line."
+      ],
+      "chunks": [
+        [
+          "Much as I would have liked",
+          "아주 하고 싶기는 했지만"
+        ],
+        [
+          "to see the exhibition,",
+          "전시를 보는 것을"
+        ],
+        [
+          "I couldn't justify spending half of our only day in the city",
+          "시내에서 보내는 단 하루의 절반을 쓰는 건 납득하기 어려웠어요"
+        ],
+        [
+          "waiting in line.",
+          "줄을 서서 기다리며"
+        ]
+      ]
+    }
+  ]
+}

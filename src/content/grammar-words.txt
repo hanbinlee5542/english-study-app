@@ -124,3 +124,16 @@ be동사|동사|be
 동사구|표현|run_late
 구동사|표현|hold_back
 가능성과 허락|표현|is_it_all_right_if
+명사구|표현|jet_lag time_zone boarding_time cabin_crew duty-free_shop excess_baggage window_seat aisle_seat connecting_flight travel_insurance overhead_bin one-way_ticket round-trip_ticket economy_class business_class front_desk key_card room_service late_checkout exchange_rate lost_and_found day_trip scenic_route life_jacket motion_sickness rush_hour traffic_jam traffic_light driver's_license gas_station taxi_stand parking_lot steering_wheel rental_car flat_tire fuel_tank toll_road parking_ticket public_transportation express_train local_train subway_line bike_lane speed_limit road_trip rearview_mirror
+동사구|표현|take_a_taxi get_on_the_bus get_in_the_car go_straight go_through_customs go_ashore run_out_of_gas
+전치사|표현|on_board
+구동사|표현|pull_over slow_down speed_up
+명사구|표현|checked_bag departure_board ticket_office
+동사구|표현|change_trains make_sure
+전치사|표현|on_the_way_back on_the_right_track
+구동사|표현|fill_up die_down
+시간 부사절|표현|by_the_time
+조언과 예상|표현|had_better
+접속사|표현|as_if
+목적을 나타내는 so that|표현|so_that
+의문문|표현|how_long how_far

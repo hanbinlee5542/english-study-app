@@ -13,8 +13,18 @@ export function setPhraseForms(item:Item,forms:string[]){
 export type Match={entry:Item,parts:string[],separated?:boolean,gloss?:string}
 const expressionIndex=new Map<string,Match[]>()
 export const phraseMatches=(word:string)=>expressionIndex.get(word)
+// These common sequences are not fixed expressions before a countable noun
+// ("a little café") or when "right" identifies the correct choice.
+const smallThings=new Set('boy girl baby kid child dog cat bird puppy kitten brother sister cafe café restaurant town village shop store park house cabin hotel room garden boat car box book bag bottle table chair problem gift island'.split(' '))
+const correctChoices=new Set('line bus train platform flight ferry route road page floor team list website form channel day date'.split(' '))
 export function adjacentExpression(words:string[],index:number){
- return phraseMatches(words[index])?.find(rule=>rule.parts.every((word,n)=>word===words[index+n]))
+ return phraseMatches(words[index])?.find(({entry,parts})=>{
+  if(!parts.every((word,n)=>word===words[index+n]))return false
+  const next=words[index+parts.length]
+  if(entry.en==='a little'&&smallThings.has(next))return false
+  if(entry.en==='on the right'&&correctChoices.has(next))return false
+  return true
+ })
 }
 export const actionFor=(item:Item)=>actions.get(item)
 export function phraseFor(item:Item){

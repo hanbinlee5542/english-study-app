@@ -822,6 +822,17 @@ it('F04 links auxiliary constructions to the grammar of this sentence and keeps 
  const inspect=(en:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'})
  for(const [line,token,grammar,verb] of [
   ['Has anyone proofread the draft yet?', 'Has anyone proofread','현재완료','proofread'],
+  ['How long has our flight been delayed?','has our flight been delayed','완료 수동태','delay'],
+  ['Has the meeting been canceled?', 'Has the meeting been canceled','완료 수동태','cancel'],
+  ['Does the airfare include a checked bag?', 'Does the airfare include','일반동사 의문문','include'],
+  ['Does the nightly rate include breakfast?', 'Does the nightly rate include','일반동사 의문문','include'],
+  ['Does this car take diesel?', 'Does this car take','일반동사 의문문','take'],
+  ['What time does boarding start?', 'does boarding start','일반동사 의문문','start'],
+  ['Did your friends arrive?', 'Did your friends arrive','일반동사 의문문','arrive'],
+  ['Are photos allowed inside?', 'Are photos allowed','수동태','allow'],
+  ['Are we allowed to park here?', 'Are we allowed','수동태','allow'],
+  ['Is the bus moving toward us?', 'Is the bus moving','현재진행형','move'],
+  ['Was your sister waiting?', 'Was your sister waiting','과거진행형','wait'],
   ['I had experienced back pain.', 'had experienced','과거완료','experience'],
   ['What helped me most was having a friend.', 'was having','동명사','have'],
   ['The bus has stopped.','has stopped','현재완료','stop'],
@@ -855,7 +866,7 @@ it('F04 links auxiliary constructions to the grammar of this sentence and keeps 
   expect(links.filter(l=>l.grammar).map(l=>[l.token,l.grammar]),line).toEqual([[token,grammar]])
   expect(links.some(l=>!l.grammar&&(l.item.en===verb||l.choices?.some(i=>i.en===verb))),line).toBe(true)
  }
- for(const line of ['I have a dog.','They have fried chicken.','They have mixed feelings.','Do your homework.','This movie is exciting.','She is happy.','The screen is cracked.','I had enough money.']){
+ for(const line of ['I have a dog.','They have fried chicken.','They have mixed feelings.','Do your homework.','Do the dishes now.','Have the tickets ready.','Is my ticket still valid?','This movie is exciting.','She is happy.','The screen is cracked.','I had enough money.']){
   expect(inspect(line).some(l=>!!l.grammar),line).toBe(false)
  }
  const condition=inspect('Had we known, we could have left sooner.')
@@ -863,6 +874,17 @@ it('F04 links auxiliary constructions to the grammar of this sentence and keeps 
  const doTwice=inspect('What do you do?')
  expect(doTwice.map(l=>l.grammar??l.item.en)).toContain('일반동사 의문문')
  expect(doTwice.some(l=>l.item.en==='do'&&!l.grammar)).toBe(true)
+ const delay=inspect('How long has our flight been delayed?')
+ expect(delay.some(l=>l.token==='flight'&&!l.grammar)).toBe(true)
+ expect(delay.some(l=>l.token==='been')).toBe(false)
+ for(const line of ['I have to leave.','We have yet to finish.','I am going to call her.']){
+  expect(inspect(line).some(l=>l.token==='to'),line).toBe(false)
+ }
+ for(const line of ['Is there a safe?','Are there any seats?']){
+  const links=inspect(line)
+  expect(links.filter(l=>l.grammar).map(l=>l.grammar),line).toEqual(['존재 표현'])
+  expect(links.some(l=>l.token==='there'),line).toBe(false)
+ }
 })
 it('F04 opens the correct lemma in recurring contexts without guessing an unresolved sense',()=>{
  const word=(en:string,raw:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'}).filter(w=>w.token===raw&&!w.ambiguous).map(w=>w.item.ko)
@@ -1636,6 +1658,20 @@ it('C02 reviews word counts, boundaries and dictionary lookup for every added qu
    expect(item.literal,item.id).toBe(item.chunks!.map(([,ko])=>ko).join(' / '))
   }
  }
+ if(process.env.DAYLING_READINGS){
+  // Keep the original and alternate answers separate. Their wording may
+  // require different grammatical roles, inflections or word meanings.
+  const readings=baseItems.filter(i=>i.id.startsWith('lesson:')).map(item=>[
+   item.id,[item.en,...item.alt??[]].map((en,n)=>[
+    en,(n?sentenceReading(item,en).links:wordLinks(item)).map(l=>[
+     l.token,l.item.en,l.grammar??(l.ambiguous?'':l.item.ko),
+     ...l.choices?.map(i=>[i.en,i.ko])??[]
+    ])
+   ])
+  ])
+  mkdirSync('.local',{recursive:true})
+  writeFileSync('.local/readings.json',JSON.stringify(Object.fromEntries(readings)))
+ }
  const audit=process.env.DAYLING_CAPTIONS?new Map<string,string[][]>():null
  for(const item of baseItems.filter(i=>i.id.startsWith('lesson:')||i.picture)){
   for(const line of new Set([item.en,...(item.alt??[]),...(pictureData(item.picture)?.examples??[])])){
@@ -1842,4 +1878,78 @@ it('L04, F04, C06 distinguishes courses, objects, ingredients and requests when 
  expect(inSense(refill,'다시 채우다').ipa).not.toEqual(inSense(refill,'리필').ipa)
  expect(findWord('thyme')?.ipa).toBe(findWord('time')?.ipa)
  expect(findWord('drive-thru')?.en).toBe('drive-through')
+})
+it('L04, F04, C06 keeps travel contexts, multiword readings and earlier examples in sync',()=>{
+ const byText=(en:string)=>wordLinks({id:'user-transit',en,ko:'',topic:'일상',level:5,grade:2})
+ for(const [sentence,token,expected] of [
+  ['We waited at the checkout.','checkout','계산대'],
+  ['What time is checkout?','checkout','퇴실'],
+  ['Is this area safe?','safe','안전한'],
+  ['Lock the safe.','safe','금고'],
+  ["Who'd like to play basketball?",'like','원하다'],
+  ['I like to play basketball.','like','좋아하다'],
+  ['We can stay at the hotel.','stay','머무르다'],
+  ['Try to stay calm.','stay','상태를 유지하다'],
+  ['I need a ride to the airport.','ride','차편'],
+  ['Can you check my answer?','check','확인하다'],
+  ['I left my watch in the hotel safe.','safe','금고'],
+  ['You can stay here.','stay','머무르다'],
+  ['Did you enjoy your stay?','stay','숙박'],
+  ['Stay calm.','stay','상태를 유지하다'],
+  ['Can you ride a bike?','ride','타다'],
+  ['Can I get a ride?','ride','차편'],
+  ['It was a long train ride.','ride','타고 가는 길'],
+  ['I left it on my desk.','desk','책상'],
+  ['The express bus stops here.','express','급행의'],
+  ['I find it hard to express my feelings.','express','표현하다'],
+  ['Where can I check my bag?','check','짐을 부치다'],
+  ['Which line goes downtown?','line','노선'],
+  ['I waited in line.','waited in line','줄 서서 기다리다'],
+  ['We stood in line.','line','줄을 선 사람들'],
+  ['Do you have a valid ticket?','valid','유효한'],
+  ['That is a valid argument.','valid','타당한'],
+  ['We found a little cafe.','little','작은'],
+  ['Please add a little sugar.','a little','조금'],
+  ['His house is on the right.','on the right','오른쪽에'],
+  ['I got on the right line.','right','올바른'],
+  ['I got on the right line.','line','노선'],
+  ['We booked a single room.','single','일인용의'],
+  ['I need a standard room.','standard','일반적인'],
+  ['The overhead lights are on.','overhead','머리 위의'],
+  ['Our overhead is low.','overhead','간접비'],
+  ['The bus broke down.','broke down','고장 나다'],
+  ['She asked for a window seat.','window seat','창가 자리'],
+  ['Please close the overhead bins.','overhead bins','기내 선반'],
+  ['The cabin crew welcomed us.','cabin crew','객실 승무원'],
+  ['Try the front desk.','front desk','프런트'],
+  ['I forgot my driver’s license.','driver’s license','운전면허증'],
+  ['The car ran out of gas.','ran out of gas','기름이 떨어지다'],
+  ['Where are my slippers?','slippers','실내화'],
+  ['We visited the ancient ruins.','ruins','폐허'],
+  ['I keep a food diary.','keep','기록하다'],
+  ['I keep passing the same bookstore.','keep','계속하다'],
+  ['She kept changing her mind.','kept','계속하다'],
+  ['We need to keep our tickets.','keep','보관하다'],
+  ['I got on the right line.','got','타다'],
+  ['Could we get two more towels?','get','받다'],
+  ['I get seasick easily.','get','~해지다'],
+  ["There's a scratch on the rear bumper.",'scratch','긁힌 자국'],
+  ['It was just a narrow path.','just','단지'],
+  ['Can we leave our bags at the front desk and pick them up later?','pick them up','찾으러 가다']
+ ])expect.soft(byText(sentence).filter(l=>l.token.toLowerCase().replaceAll("’","'")===token.replaceAll("’","'")&&!l.ambiguous).map(l=>l.item.ko),sentence).toContain(expected)
+ expect(byText('I picked them up.').find(l=>l.token==='picked them up')?.ambiguous).toBe(true)
+ for(const [slot,term] of [['shop-dryer','hairdryer'],['book-window','window seat'],['book-aisle','aisle seat']]){
+  const examples=baseItems.filter(i=>i.slot===slot)
+  expect(examples.length).toBeGreaterThan(5)
+  for(const item of examples)expect(wordLinks(item).some(l=>l.item.en===term&&!l.ambiguous),item.id).toBe(true)
+ }
+ const upgrade=findWord('upgrade')!
+ expect(inSense(upgrade,'등급을 올리다').ipa).toBe('ʌpˈɡɹeɪd')
+ expect(inSense(upgrade,'등급 향상').ipa).toBe('ˈʌpɡɹeɪd')
+ expect(legacySenses.get('base-cabin')).toBe('객실')
+ for(const [en,variant] of [['hairdryer','hair dryer'],['taillight','tail light'],['copilot','co-pilot'],['phrasebook','phrase book'],['nonsmoking','non-smoking']]){
+  expect(findWord(variant)?.en,variant).toBe(en)
+  const item=findWord(en)!
+  expect(check(item,question(item,'spelling',baseItems),variant)).toBe('correct')
+ }
 })

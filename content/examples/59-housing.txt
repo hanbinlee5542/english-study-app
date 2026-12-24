@@ -20,7 +20,6 @@ bungalow|The little bungalow has no stairs.|그 작은 단층집은 계단이 �
 interior|The interior looks brighter with white walls.|벽을 흰색으로 하니 실내가 더 밝아 보여요.
 exterior|We painted the exterior of the house blue.|집 외부를 파란색으로 칠했어요.
 dwelling|The barn was converted into a dwelling.|헛간을 사람이 사는 집으로 개조했어요.|집이나 주거 공간을 격식 있게 표현하는 명사예요.
-occupancy|The apartment will be ready for occupancy in May.|이 아파트는 5월에 입주할 수 있을 거예요.|ready for occupancy는 입주할 준비가 됐다는 뜻이에요.
 lodging|The price includes meals and lodging.|이 요금에는 식사와 숙박이 포함돼요.
 lodge|We stayed at a ski lodge near the mountain.|우리는 산 근처의 스키 산장에 묵었어요.
 sublet|I plan to sublet my room for the summer.|여름 동안 제가 빌린 방을 다른 사람에게 다시 세놓을 생각이에요.|빌린 공간을 다른 사람에게 다시 빌려주는 동사예요. 과거형과 과거분사도 sublet이에요.

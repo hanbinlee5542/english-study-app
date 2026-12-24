@@ -36,7 +36,6 @@ striped polka-dot|Do you like the striped skirt or the polka-dot one?|줄무늬 
 spotted|She tried on a spotted skirt.|그녀는 물방울무늬 치마를 입어 봤어요.
 # 매장에서
 storefront florist|The florist decorated the storefront with roses.|꽃집 주인이 장미로 가게 앞을 꾸몄어요.
-checkout|There was a long line at the checkout.|계산대 앞에 줄이 길게 늘어서 있었어요.
 till shopkeeper|The shopkeeper put the cash in the till.|가게 주인이 현금을 금전 등록기에 넣었어요.
 superstore|We bought a desk at a furniture superstore.|가구 대형 매장에서 책상을 샀어요.
 drugstore|Is there a drugstore nearby?|근처에 약국이 있나요?|미국에서는 약 외에도 생활용품 등을 파는 가게를 뜻해요.

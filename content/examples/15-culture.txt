@@ -16,7 +16,6 @@ discover:discovered|We discovered a quiet beach near our hotel.|호텔 근처에
 unpack|Let's unpack before we go out.|밖에 나가기 전에 짐부터 풀자.
 foreign international|You can exchange foreign currency at the international terminal.|국제선 터미널에서 외화를 환전할 수 있어요.
 central|Our hotel is in a central location.|우리가 묵는 호텔은 중심가에 있어요.
-straight|A straight road leads to the sea.|곧게 뻗은 길이 바다까지 이어져요.
 broad|The museum offers a broad range of tours.|박물관에서는 다양한 투어를 제공해요.|a broad range of는 폭넓고 다양한 종류를 나타내요.
 daily coast|There are daily flights to the coast.|해안 지역으로 가는 항공편이 매일 있어요.
 region valley:valleys|This region is famous for its green valleys.|이 지역은 푸른 계곡으로 유명해요.

@@ -11,7 +11,7 @@ export type Subtopic={
 
 // Reuse the existing topic preference so an endless set keeps its original scope.
 export const subtopics=new Map<string,Subtopic>()
-const byWord=new Map<string,Subtopic[]>()
+const byItem=new Map<string,Subtopic[]>()
 let current:Subtopic|undefined
 for(const line of source.split(/\r?\n/)){
  if(!line.trim()||line.startsWith('#'))continue
@@ -34,11 +34,9 @@ for(const line of source.split(/\r?\n/)){
   const id=word?'base-'+term:term
   if(!term||current.items.has(id))throw Error('Duplicate subtopic term '+id+' in '+current.key)
   current.items.set(id,new Set(glosses?glosses.replaceAll('_',' ').split(','):[]))
-  if(word){
-   const groups=byWord.get(id)??[]
-   groups.push(current)
-   byWord.set(id,groups)
-  }
+  const groups=byItem.get(id)??[]
+  groups.push(current)
+  byItem.set(id,groups)
  }
 }
 
@@ -50,10 +48,10 @@ export function inSubtopic(group:Subtopic,item:Item,sense:Item|Sense){
  return item.senses?.length?meanings.has(sense.ko):!meanings.size||meanings.has(sense.ko)
 }
 
-// A café order also belongs under food. Do not change the primary topic,
-// and keep unrelated senses (such as giving a command) out of that category.
-export function indexWordTopics(item:Item){
- const groups=byWord.get(item.id)
+// A word or expression can be useful in several subjects. Extend only
+// the reviewed meanings and retain the original topic and study ID.
+export function indexStudyTopics(item:Item){
+ const groups=byItem.get(item.id)
  if(!groups)return
  for(const sense of item.senses??[item]){
   for(const group of groups){

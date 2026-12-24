@@ -109,3 +109,42 @@ it('L04, C01 keeps grocery and kitchen words and sentences available at every le
  expect(senses('chill','음식/조리와 주방')).toEqual(['차갑게 식히다'])
  expect(senses('chill','건강/증상과 진료')).toEqual(['오한'])
 })
+it('L04, C01, C02 lets a learner choose every length and the right meaning in each travel topic',()=>{
+ const words=Object.fromEntries(['공항과 비행','호텔과 숙박','교통과 길 찾기','관광과 명소','운전과 렌터카','기차와 대중교통','배와 항구'].map(label=>{
+  const topic='여행/'+label
+  const count=(level:number)=>filterItems(baseItems,{...initialConfig,topic,level,types:[level<=2?'meaning':'write']})
+  expect(count(1).length,label).toBeGreaterThanOrEqual(25)
+  expect(count(2).length,label).toBeGreaterThanOrEqual(5)
+  for(let level=3;level<=8;level++){
+   const reviewed=count(level).filter(i=>i.id.startsWith('lesson:')&&i.alt?.length)
+   expect(reviewed.length,label+' Lv.'+level).toBeGreaterThanOrEqual(2)
+  }
+  return [label,new Map(count(1).map(i=>[i.en,i.ko]))]
+ }))
+ for(const [topic,term,meaning] of [
+  ['공항과 비행','check','짐을 부치다'],
+  ['공항과 비행','cabin','객실'],
+  ['호텔과 숙박','cabin','오두막'],
+  ['호텔과 숙박','checkout','퇴실'],
+  ['호텔과 숙박','desk','안내대'],
+  ['호텔과 숙박','safe','금고'],
+  ['교통과 길 찾기','line','노선'],
+  ['기차와 대중교통','express','급행의'],
+  ['운전과 렌터카','ticket','딱지'],
+  ['관광과 명소','ruin','폐허'],
+  ['배와 항구','captain','선장']
+ ])expect.soft(words[topic].get(term),topic+' '+term).toBe(meaning)
+})
+it('L04 shares a phrase across its reviewed topics while keeping one study ID and the original subject',()=>{
+ const match=(topic:string)=>filterItems(baseItems,{...initialConfig,topic,level:2,types:['meaning'],query:'how long',queryExact:true})
+ const entry=index.get('phrase:how-long')!
+ expect(entry.topic).toBe('일상')
+ expect(entry.topics).toEqual(['일상','여행'])
+ for(const topic of ['','일상','여행','여행/공항과 비행','여행/기차와 대중교통']){
+  expect(match(topic).map(item=>item.id),topic).toEqual([entry.id])
+ }
+ expect(match('여행/호텔과 숙박')).toEqual([])
+ expect(index.get('phrase:die-down')!.topics).toEqual(['자연','여행'])
+ const pickup=index.get('phrase:pick-up')!
+ expect(matchingSenses(pickup,{grade:null,topic:'여행/공항과 비행'},'').map(s=>s.ko)).toEqual(['데리러 가다'])
+})

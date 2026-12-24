@@ -3,7 +3,7 @@ vacation|We took a short trip during our vacation.|휴가 중에 짧은 여행�
 language|Travel is a fun way to learn a language.|여행은 언어를 배우는 즐거운 방법이에요.
 taxi airport|We took a taxi to the airport.|우리는 공항까지 택시를 탔어요.|take a taxi로 택시를 이용한다고 말해요.
 subway station|Which exit is closest to the subway station?|어느 출구가 지하철역에서 가장 가까워요?
-ride bicycle|Can you ride a bicycle?|자전거를 탈 줄 알아요?|자전거나 말처럼 위에 올라타는 대상에는 ride를 써요.
+bicycle|Can you ride a bicycle?|자전거를 탈 줄 알아요?
 truck driver|My uncle is a truck driver.|우리 삼촌은 트럭 운전사예요.
 flight arrive|What time does your flight arrive?|비행기가 몇 시에 도착하나요?
 pilot passenger:passengers|The pilot welcomed the passengers.|조종사가 승객들에게 환영 인사를 했어요.

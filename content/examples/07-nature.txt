@@ -36,7 +36,7 @@ twin|Can you tell me and my twin apart?|저와 제 쌍둥이 형제를 구별할
 boyfriend girlfriend|My boyfriend and I had lunch with my brother and his girlfriend.|남자 친구와 저는 오빠 커플과 점심을 먹었어요.
 gentleman|The gentleman held the door open for me.|그 신사분이 제가 지나갈 수 있게 문을 잡아 주셨어요.
 male female|The form has boxes marked male and female.|양식에는 남성과 여성으로 표시된 칸이 있어요.
-roommate lot|My roommate and I have a lot in common.|저와 룸메이트는 공통점이 많아요.
+roommate|My roommate and I have a lot in common.|저와 룸메이트는 공통점이 많아요.
 bit|I'm a bit hungry.|조금 배가 고파요.|a bit은 형용사 앞에서 정도를 약하게 해요.
 moment|Can I talk to you for a moment?|잠깐 이야기할 수 있어요?
 midday|The sun was high at midday.|정오에는 해가 높이 떠 있었어요.

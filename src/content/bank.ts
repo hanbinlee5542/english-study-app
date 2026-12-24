@@ -4,7 +4,7 @@ import links from './relations.txt?raw'
 import featuredForms from './featured-forms.txt?raw'
 import {indexPhrases,setPhraseForms} from './anchors'
 import {spellings} from './spelling'
-import {indexWordTopics} from './subtopics'
+import {indexStudyTopics} from './subtopics'
 import words from './featured.txt?raw'
 import secondary from './featured-senses.txt?raw'
 import phrases from './sentences.txt?raw'
@@ -19,7 +19,7 @@ function itemId(en:string){
  return 'base-'+en.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
 }
 function prepareWord(entry:Item){
- indexWordTopics(entry)
+ indexStudyTopics(entry)
  const rule=spellings.get(entry.en.toLowerCase())
  if(!rule)return entry
  if(!rule.gloss||entry.ko===rule.gloss)entry.alt=rule.forms
@@ -77,7 +77,10 @@ export function loadLexicon(text:string){
  indexRelations(baseItems,links)
 }
 export function loadLessons(lessons:Item[]){
- for(const item of lessons)baseItems.push(item)
+ for(const item of lessons){
+  if(!item.slot)indexStudyTopics(item)
+  baseItems.push(item)
+ }
  indexPhrases(baseItems)
 }
 function parseTsv(text:string):Item[]{

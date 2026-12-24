@@ -68,7 +68,7 @@ fresh / stale
 expensive costly / cheap inexpensive
 easy simple / difficult tough hard:어려운
 possible / impossible
-safe / dangerous
+safe:안전한 / dangerous
 useful helpful / useless
 important essential / unimportant
 necessary / unnecessary
@@ -214,7 +214,7 @@ smile:미소_짓다 / frown
 cry weep
 relax rest:쉬다
 hurry rush:서두르다
-remain stay
+remain stay:머무르다
 own:소유하다 possess
 throw toss
 pass:합격하다 / fail:낙제하다
@@ -311,7 +311,7 @@ client customer
 activate enable:활성화하다 / deactivate disable
 wired / wireless
 internal / external
-valid / invalid
+valid:유효한 / invalid
 reliable:신뢰할_수_있는 / unreliable
 encode / decode
 compress / decompress
@@ -331,7 +331,7 @@ threaten endanger / protect
 get:사다 take:사다 buy
 get:도착하다 arrive
 get:가져오다 bring fetch
-take:타다 ride
+take:타다 ride:타다
 take:필요로_하다 need
 get:주문하다 order:주문하다
 starter:전채_요리 appetizer
@@ -402,3 +402,16 @@ fizzy carbonated
 ripe / unripe
 overcooked / undercooked
 chill:차갑게_식히다 refrigerate / heat:데우다
+eastbound / westbound
+northbound / southbound
+outbound / inbound
+northeast / southwest
+northwest / southeast
+accelerate / decelerate
+one-way / round-trip
+streetcar tram
+metro subway
+motorbike motorcycle
+petrol gas:휘발유
+uptown / downtown:시내로
+downgrade / upgrade:등급을_올리다

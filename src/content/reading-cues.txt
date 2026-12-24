@@ -82,7 +82,7 @@ meeting|회의|a/the/our/my/your/this/next/kickoff/afternoon's @;@ room
 meet|만나다|@ people/him/her/them/me/us;we/i/you/they @
 people|사람들|@ *;@ $
 thanks|감사|@ for;^ @ $
-like|원하다|i'd/we'd/you'd/who'd/would @;would you @
+like|원하다|i'd/we'd/you'd/he'd/she'd/they'd/who'd/would @;i'd/we'd/you'd/he'd/she'd/they'd/who'd/would @ to;would you/he/she/they/anyone @;would you/he/she/they/anyone @ to
 like|좋아하다|i/you/we/they/do @;@ to play
 like|처럼|looks/look/sounds/tastes/seems/it's @
 next|옆에|@ to
@@ -2009,7 +2009,7 @@ work|효과가 있다|@ in this recipe;will @ just as well;@ for this recipe
 find|찾다|where can i @;can't @ fresh;couldn't @ fresh
 could|해도 될까요|^ @ i get/have/order/see/pay;^ @ we get/have/split/pay/sit/order/see
 could|해 주시겠어요|^ @ you wash/cut/explain/split/bring/make/leave/pass/change;@ you get the cutting board;@ you explain the difference;@ you bring us
-get|주문하다|could/can we @ a table;could i @ a bunch of;@ that iced;@ a/an * latte/coffee/tea
+get|주문하다|could/can we @ a table;could i @ a bunch of;@ that iced;instead of @ one each;@ a/an * latte/coffee/tea
 get|받다|@ the check/bill;@ this to go
 get|가져오다|@ the cutting board
 take|사다|i'll @ half a dozen;i'll @ a dozen
@@ -2041,3 +2041,196 @@ rest|나머지|the @ of the toppings
 share|나누다|one to @;@ between us;main course to @
 have|갖추다|cup @ a lid
 miss|놓치다|@ my name when
+checkout|계산대|at/to/through the @;self/service/self-service/supermarket @;proceed to @;@ counter/line/page/screen/process;cart to @;line at * @
+safe|안전한|feel/feels/felt/is/be/seem/seems/stay/are/keep/was/were/quite/perfectly/very/really/not @;@ to/for/from/enough/and;@ place/way/route/area/environment/distance;keep * @;area/neighborhood @
+stay|머무르다|place/places to @;can/will/could/should/to/please/must @;@ at/in/with/here/there/home/overnight/for/the/until/up;we/they/i/you/he/she @
+ride|타다|can/want/to/usually/should/will/often/let's @;can/could/do you @ a;@ a bicycle/horse/pony/bike;@ a/the/your/my/our/his/her/this/that/bikes/horses/to/home;we/i/he/she/they/you @
+desk|책상|your/my/her/his/wooden/office/teacher's/computer @;on/under/behind/at * @;@ drawer/lamp/chair;clean * @
+express|표현하다|@ my/your/our/their/its/his/her/how/love/concern/interest/an/a/the/gratitude/thanks/appreciation;to/can/could @
+cabin|객실|aircraft/plane/passenger/airplane/ship's/main @;@ crew/pressure/lights/temperature/door/baggage;in the @ of * plane
+checkout|퇴실|late/early/hotel @;@ time/at/is/by;before/after/until @;what time is @
+safe|금고|hotel/room/wall/digital/in-room @;in/inside/from the @;a @ in;open/unlock/lock the @;@ in the room
+stay|숙박|a/my/your/his/her/our/their/short/long/pleasant/comfortable/overnight/weekend/entire @;during * @;length of @
+stay|상태를 유지하다|to/can/should/try/please/we/i/you/they/he/she @ calm/warm/quiet/healthy/safe/focused/active/awake/positive/alert/hydrated/fit/close/still/dry/open/connected;@ calm/warm/quiet/healthy/safe/focused/active/awake/positive/alert/hydrated/fit/close/still/dry/open/connected;@ in touch
+ride|차편|get/got/need/needed/want/offer/offered a @;give/gave * a @;my/your/our @ is/has/was;thanks for the @;a @ home
+ride|타고 가는 길|train/bus/boat/bike/car/bicycle/taxi/subway/horse/plane/ferry/short/long/bumpy/smooth @;for a @;@ lasted/took
+desk|안내대|front/ticket/hotel/help/information/reception/check-in/service/registration @
+express|급행의|@ train/bus/service/delivery/mail/lane/shipping/line
+cabin|오두막|log/mountain/wooden/lakeside/rustic @;@ in the woods/forest/mountains;@ by the lake;rent/rented a @
+line|노선|train/railway/subway/rail/metro/red/blue/green/yellow/orange/westbound/northbound/eastbound/southbound @;which @ goes/do/should;change @ at
+coach|장거리 버스|by @;@ station/ticket/journey/tour;take/took/catch a @;overnight @
+check|짐을 부치다|where can i @ my bag/bags/luggage;@ a bag at;@ my bag through/to;@ baggage/luggage at;@ bags at the airport
+return|돌아오는|@ flight/trip/journey/leg/date
+board|판|wooden/cutting/chopping/ironing/long/narrow/surf @;@ of wood;cut * @
+steer|이끌다|@ the conversation/discussion/debate/team/meeting/project;@ * toward/towards/away
+upgrade|등급 향상|an/the/free/room/seat/complimentary/software/system @;offer/request/get/receive an @;@ to business
+standard|표준|a/the/higher/high/low/minimum/quality/safety/industry @ of;meet/set/raise the @;meet/raise * @;@ for quality/safety
+valid|타당한|@ point/reason/argument/concern/question/criticism/excuse/idea/objection;point/reason/argument is @
+bin|쓰레기통|recycling/trash/garbage/compost/waste @;paper in the @;into the @
+overhead|간접비|our/low/high/monthly/fixed @;@ costs/expenses;reduce/cut * @
+lot|많음|a @ of;a/whole @ more/better/less/easier/faster/longer;@ in common;thanks a @;a @ to;@ of people/time
+manual|설명서|the/a/this/user/instruction/training @;@ shows/says/explains;in the @;read/check * @
+occupancy|입주|ready for @;residential @;for immediate @;certificate of @
+single|하나의|a @ empty;every @;@ day/seat/word/person/item/ticket/step/answer/thing/copy;not a @
+announcement|발표|official/public/formal/important/big @;make/made an @;@ about/on/of/that
+viewpoint|전망대|scenic/popular/mountain @;from this/the @;walk/climb to * @;@ overlooking/above
+attraction|명소|main/tourist/local/popular/biggest/major/top @;@ in * city/town/area;visit * @
+steer|조종하다|@ the/this/my/your/our/a car/boat/bike/ship/van/wheel/truck;@ left/right;@ around
+upgrade|등급을 올리다|to/can/could/will/please @;@ my/your/our/their/this/the/a;can i @ to;we @ to
+standard|일반적인|@ room/size/rate/price/fee/ticket/delivery/shipping/procedure/practice/model/format/feature/seat
+valid|유효한|@ for/until/through/on/in/from;@ passport/ticket/visa/id/license/coupon/receipt/card;ticket/passport/visa/coupon is @;ticket still @;still @ for
+bin|수납함|overhead/storage/plastic/toy @;@ above * seat
+overhead|머리 위의|@ bin/bins/locker/lockers/compartment/compartments/light/lights/wires/sign/signs
+overhead|머리 위로|fly/flew/flying/passed/passing/circled/directly/soared @;birds @
+lot|부지|parking/empty/vacant/building/corner/car @;@ behind the;@ is full
+manual|수동의|@ transmission/controls/control/mode/labor/work/gearbox/operation/entry/adjustment;automatic or @
+occupancy|투숙 인원|single/double/maximum/full/hotel/room @;@ rate/rates/limit
+single|일인용의|@ room/rooms/bed/beds/occupancy
+single|독신인|still/currently/remain/remained/stayed @;@ or married;married or @;@ parent/mother/father
+announcement|안내 방송|hear/heard/missed/catch the @;flight/boarding/station @;@ over the loudspeaker;@ about our gate
+viewpoint|관점|my/your/his/her/our/their/different/personal/political/opposing @;from * @ on
+attraction|매력|instant/strong/mutual/physical/romantic @;@ between them;feel/felt an @ to
+ruin|폐허|ancient/roman/old/historic @;visit/visited/explore/explored the @;in @;the @ of the castle/temple/city
+little|작은|a @ boy/girl/baby/kid/child/dog/cat/bird/puppy/kitten/brother/sister/cafe/café/restaurant/town/village/shop/store/park/house/cabin/hotel/room/garden/boat/car/box/book/bag/bottle/table/chair/problem/gift/island
+right|올바른|on the @ line/bus/train/platform/flight/ferry/route/road/page/floor/team/list/website/form/channel/day/date
+line|노선|right/wrong @ for/to;got on the right/wrong @
+scratch|긁다|@ my/that/his/her/your/its/the;don't/to/please/could @
+offer|제안하다|@ to;@ a/an helpful/possible/new;@ advice/help/support;@ * a/an
+email|이메일|an/the/my/your/new/last/first/second/confirmation/work @;by/via @;@ address/attachment/message;read/write/send/sent * @
+just|방금|@ arrived/left/sent/saw/got/finished/returned/called/started/received/heard/bought/happened/said/told/realized/woke;have/has/had @ arrived/left/sent/finished/seen
+total|합계|the @ is/came/was/comes;in @;a @ of;grand/final @;add * @
+scratch|긁힌 자국|a/the/deep/small/long/tiny @;@ on my/the/this/your;@ was already
+offer|제공하다|@ breakfast/parking/discounts/tours/classes/lessons/free/special/delivery/pickup/service/training/refunds;hotel/store @;@ a discount/shuttle
+offer|제안|job/special/generous/first/latest/the/your/our/another/good/new @;accept/accepted/refuse/refused/decline/declined/reject/rejected/make/made an/the @;@ ends/expires
+email|이메일을 보내다|@ me/us/them/her/him/it/the/this/a;you/please/to/can/will/i'll @
+just|단지|@ looking/for/a/an/one/two/three/five/ten/another/once/the/like/want/wanted/need/needed/enough;it's/was @ a/an
+total|전체의|@ cost/costs/price/amount/charge/time/duration/sales/revenue/number/score/distance/weight/value
+catch|시간에 맞춰 타다|@ a/an/the/my/your/our/this/that flight/ferry/train/bus/plane/subway;@ the/my/our/your next/last/early/first/connecting train/flight/ferry/bus;@ flight
+take|받다|@ cash/cards/credit/debit;@ my/your/this card;@ payments
+take|사용하다|@ diesel/petrol/gas/gasoline;@ regular/unleaded/premium gas/gasoline/petrol
+run|이어지다|road/line/path/railroad/street/tunnel/border/river/railway @ along/beside/under/through/around/past/to;@ under the other;one of them actually @ under
+meet|맞닿다|roads/streets/paths/rivers/lines/trails @;where * roads/streets/rivers @
+claim|청구하다|@ my/your/our/the travel/business/medical/taxi;@ expenses/compensation/benefits;@ a refund
+board|안내판|departure/departures/arrival/arrivals/information/display @;@ showed the gate
+just|바로|@ before/after/past/around/above/below/behind/outside/inside/across/beyond/over/under/as/then;@ in front;@ as we/i/you/they/it/did/was/were/well
+just|방금|@ moved/passed/ordered/booked/checked/ended/landed
+just|단지|@ give/reading/busy/to/trying/curious/asking/wondering/thinking
+announcement|발표|post/posts/posting/posted/make/made an/the @
+total|합계|calculate/calculated/calculating/check/checked/add/adds/added/confirm the @
+desk|책상|clear/cleared/clears/clearing/move/moved the @
+email|이메일|detailed/brief/long/short/important/automated/follow-up @
+bin|쓰레기통|empty/empties/emptied/emptying the @
+single|하나의|a @ sentence/suitcase/step/visit/word/mistake/ticket/thing/drop;@ busy street
+safe|금고|is there a @ $;use the @ in
+standard|표준|adoption of the @;meet the new @
+return|반납하다|@ the/my/your/our/a car/vehicle/van/bike/bicycle/key/keys;@ the/my/your/our/a rental car;@ it to a different location
+return|돌아오는|the @ ticket;@ ticket cover
+train|기차|like/board/catch/take/by/on @;@ station/schedule/platform/ticket/ride/trip
+training|훈련|@ session/sessions/program/programs
+stay|상태를 유지하다|@ fresh/dry/alert/connected/up-to-date/clean
+boarding|탑승|@ start/begin/starts/begins/ends/time;before @;@ at gate;does @
+start|시작하다|does @;does boarding @;boarding @;do we @;when does * @
+seat|좌석|two/three/four empty @;two/three/four @ together;have two @;window/aisle/middle @
+row|좌석 줄|first/last/front/back @;a few @ back;@ of seats
+back|뒤로|a few rows @;move/step @;on the way @
+gate|탑승구|flight/boarding/departure/original @;our @ number;is this our @;at @ #;to @ #;flight leaves from * @
+terminal|터미널|at/to/from/inside the @;end of the @;airport/bus/ferry/train @
+original|원래의|my/our/your/their/the/his/her @ room/gate/time/booking/plan/schedule/reservation/ticket/version
+board|탑승하다|to @ at;passengers to @;ready to @
+single|일인용의|a @ room;one @ room
+room|방|our/my/the original @;a/the quieter @;@ with a view
+rate|요금|nightly/hourly/daily/weekly/discounted @
+keep|유지하다|@ * warm/clean/safe/dry/quiet/cool/fresh/open/closed/organized;@ the door/gate/window/floor/room/classroom/kitchen;@ your feet/eyes/hands/distance/voice/balance;@ my/your/her/his expression neutral;@ the rest of the toppings;@ calm/quiet/still/fit;@ up with
+straight|똑바른|a @ line/road/path;draw a @;@ hair/roads/line/lines/back/teeth;keep your back @;the @ line
+around|~쯤|@ one/two/three/four/five/six/seven/eight/nine/ten/eleven/twelve/noon/midnight/#;@ a hundred/thousand
+get|타다|@ on the/a/this/that train/ferry/subway/plane/tram/boat;@ on the right/wrong train/bus/ferry/subway/line;@ in a/the taxi;@ into the/a/my/your car
+get|데려다주다|@ us/me/you/him/her/them there/home;@ us/me/you/him/her/them to the station/airport/office/hotel
+keep|계속하다|@ making/doing/asking/calling/passing/going/moving/walking/practicing/working/trying/getting/reading/playing/saying/laughing/forgetting/losing/changing/interrupting/flickering/beeping
+cover|이용 범위에 포함하다|ticket/pass @ the;@ the evening ferry;day pass @;tickets @ both
+straight|곧장|walk/go/went/walked/drive/driving/drove/head/headed/run/ran @;@ past/ahead/to/through
+keep|보관하다|@ the/your/my/our/these/this receipt/receipts/ticket/tickets/copy/keys/book/pass/passport/card/change/bag/photo;@ a copy;@ it in;@ a/an spare/extra key
+keep|약속을 지키다|@ the/my/your/our/his/her/a promise/secret/word;@ promises/secrets;@ this between us
+offer|제안|my/your/our/his/her/their/cashier's @ to;turned down * @;a/an/special/generous @ for
+could|해 주시겠어요|^ @ you rebook/pull/find/move/check/collect/call/keep/confirm/book/recommend/show/bring/put/take/wait/print/repeat/turn/note;^ @ you tell me
+could|해도 될까요|^ @ we/i leave/sit/stay/book/change/switch/use/rent/check/go/have
+next|다음의|@ gate/flight/train/ferry/boat/gas/exit/bus/station/one/turn/intersection/stop/corner
+still|여전히|@ showed/shows/valid/working/available/waiting/open/here/there/need/going;is * * @ valid
+that|라는 것|confirmed/heard/thought/believe/know/realize/wrote/discovered/guarantee @ we/you/it/he/she/the/our;show * @ the;was @ returning
+that|~하는|bumper @ wasn't;bag @ was
+other|다른|the @ end/side/way/direction/gate
+other|나머지 하나|under the @ $
+end|끝|the @ of the terminal/road/street/pier/platform/corridor/hallway
+would|할 거라고|airline @ charge;train @ actually;it @ cost;location @ almost
+would|했을 것이다|@ have packed/walked/liked/booked;@ have changed
+second|두 번째|@ bag/suitcase/exit/door/stop/turn/option/night/room/ticket
+pack|짐을 싸다|@ everything in/into;@ my/our/your/his/her bag/bags/suitcase/luggage/backpack
+work|작동하다|card/machine/phone/key/camera/printer stopped @;key card isn't @;card no longer @
+more|더 많은|two/three/four/one/five/six/several/some @ towels/days/tickets/rooms/stops/hours/nights/people
+get|받다|could/can we/i @ two/one/three more;could/can i @ a copy/map/receipt;@ two more towels;could/can i @ an aisle seat
+charge|요금|a @ for/on;a minibar @;extra/room/nightly/additional @;@ on my bill
+bill|계산서|on my/your/our/the @;added to the @;settle/pay/get the @
+take|가져가다|@ anything from;@ it with me/you
+free|무료인|a @ upgrade/shuttle/ride/ticket/drink;admission/entry @;@ parking/entry/breakfast/admission;for @ $
+suite|스위트룸|to a @;a luxury/hotel @;book a @
+copy|사본|a @ of
+as|이므로|receipt @ i;@ i need to
+travel|여행|@ expenses/insurance/agent/plans/time/costs/guide/arrangements
+stop|정류장|how many @;two/three/four/five/more @;for * @
+stop|멈추다|doesn't/won't @ at;train/bus @ at
+last|마지막의|@ flight/train/bus/ferry/boat/stop/exit;catch the @
+home|집으로|train/bus/flight/way/ferry @
+one|것|the next @;the @ i remember;the only @
+due|예정인|wasn't/isn't @ for;@ to leave/arrive;train is @
+another|또 하나의|for @ hour/day/night/week/minute
+actually|실제로|would @ get;@ ran/went/happened;it @ is/was
+park|주차하다|^ can/may/could i/we @;@ here/there;to @ the car
+miss|놓치다|@ the/our/my/your exit/stop/turn/ferry/connection/plane/gate/subway
+exit|출구|@ for;take/took the @;second/third/last/next @
+limit|한도|mileage/speed/weight/time/size @
+form|양식|on the @;fill in * @;complete * @
+must|해야 한다|^ @ i/we;you @ return
+tank|탱크|fill up the @;fill the @ up;full/gas/fuel @
+show|보여주다|@ the rental company;@ them again;@ the driver
+double|두 배가 되다|almost/nearly @ the total/cost/price
+get|~해지다|@ seasick/dizzy
+sit|앉다|we/i @ outside/here/there;@ outside on
+deck|갑판|outside on the @;ship's @;ferry @;on the upper @
+ticket|표|return/ferry/flight/boarding/rail/plane/same @;keep our/your @;this @ for the
+spend|보내다|@ the night/weekend/day/morning/afternoon;@ half of our;@ a day/week/month/night
+find|찾다|we @ a little/small;@ a cafe/restaurant/hotel;@ the stop/exit
+since|이므로|@ we'd need;@ we wouldn't have;@ i need to
+guarantee|보장|no @ that;there's no @
+captain|선장|the @ will decide to sail;ship's @;@ of the ship
+far|먼|is it @ from;@ from here
+near|가까운|@ taxi/bus/train/subway/gas/station/hospital/pharmacy/hotel/airport
+follow|따라가다|@ the signs/sign/road/river/map/path/route/main/trail/coast;instead of @ the
+sign|표지판|@ for the city/airport/station/exit;follow the @
+side|옆|this/the/other @ of the river/street/road;or the other @
+take|이용하다|@ the first/second/third/next/last exit;@ a wrong turn
+fast|빨리|get to * station @;there @ if
+park|공원|through the @
+pass|지나가다|@ the same;@ the park/entrance/hotel/bookstore
+look|~해 보이다|it @ as if;it @ as though
+past|지나서|straight/right @;walk/walked/drove @
+view|전망|beautiful/great/amazing/sea/ocean/mountain/lovely @;for the @;the @ alone
+tour|관광|offer/arrange/book @;@ in english;@ buses/bus
+admission|입장|@ free;@ to the museum;free @
+ruin|폐허|far are the @;@ from here
+climb|오르다|@ the hill/mountain/stairs/ladder
+guide|안내원|the @ suggested/recommended/told/said
+old|오래된|@ town/city/bridge/castle/building
+early|일찍|town @ before;arrive/leave/visit/go @;@ before the tour
+before|하기 전에|@ the tour buses
+place|장소|the @ we visited;all the @ we
+clearly|분명하게|remember most @;most @ is
+as|비록 이지만|much @ i would
+like|원하다|would have @ to
+keep|기록하다|@ a diary/journal/log/record/list;@ a food/daily/weekly/travel diary/journal/log;@ records of
+have|있다|if you @ two seats;@ a quieter room;@ a smaller life jacket;@ two seats together
+end|끝|other @ of;opposite @ of
+would|할 것이다|how long @ it take;@ it take to
+that|라는 것|show * * * @ the;company @ the scratch;@ i realized;* much to see @ we
+appreciate|감사하다|would/i'd @ it if
+would|할 것이다|i @ appreciate it if;@ appreciate
+hold up|지연시키다|flight been @;was @ by traffic;we were @
+pick up|찾으러 가다|bags at the front desk after we check out and @;bags at the front desk and @

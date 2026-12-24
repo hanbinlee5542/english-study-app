@@ -324,3 +324,82 @@ regular|2|직장|형용사|정기적인/규칙적인|일정한 간격을 두고 
 regular|2|일상/음식/쇼핑|형용사|일반적인/보통의/평소의/기본의/통상의|할인이나 특별 행사가 적용되지 않는 평소 가격|Is this the regular price?|이게 평소 가격인가요?
 deal|2|쇼핑|명사|가격 조건/구매 조건/가격/조건|같은 물건을 더 싸게 살 수 있는지 비교할 때|The larger box is a better deal.|큰 상자를 사는 게 가격 면에서 더 이득이에요.
 work|2|일상/음식|동사|효과가 있다/통하다/잘 맞다/효과를 내다/효과가 나다|다른 재료나 방법을 써도 결과가 괜찮은지 따질 때|Would oat milk work in this recipe?|이 조리법에 귀리 우유를 써도 잘 될까요?
+checkout|1|쇼핑|명사|계산대/결제|마트에서 물건값을 내려고 줄을 설 때|There was a long line at the checkout.|계산대 앞에 줄이 길게 늘어서 있었어요.
+safe|2|일상/자연/사회|형용사|안전한|밤에 혼자 다녀도 위험이 없는지 물을 때|Is this area safe at night?|이 지역은 밤에 안전한가요?
+stay|1|일상/여행|동사|머무르다/묵다/지내다|며칠 동안 여행지나 숙소에서 지낼 때|It's a beautiful place to stay.|머물기 좋은 아름다운 곳이에요.
+ride|1|여행|동사|타다|자전거나 말 위에 올라 이동하는 동작|Can you ride a bicycle?|자전거를 탈 줄 알아요?
+desk|0|일상/학교|명사|책상|공부할 때 공책이나 필기구를 올려 두는 가구|Is this the key to your desk?|이게 네 책상 열쇠야?
+express|2|취미/학교/감정|동사|표현하다|자신의 마음을 글이나 말로 전할 때|I find it easier to express my feelings in writing.|저는 감정을 글로 표현하는 게 더 쉬워요.
+cabin|3|여행|명사|객실/기내/선실|비행기 안에서 승무원이 승객을 맞는 공간|The cabin crew welcomed us aboard.|객실 승무원들이 우리를 반갑게 맞아 줬어요.
+checkout|2|여행|명사|퇴실/체크아웃/숙소에서 나감|숙소를 떠나면서 방 열쇠를 돌려주는 절차|What time is checkout at this hotel?|이 호텔은 체크아웃이 몇 시예요?
+safe|2|여행/일상|명사|금고/귀중품 보관함|호텔 방에서 여권이나 현금을 잠가 두는 곳|Is there a safe in the room?|방 안에 금고가 있나요?
+stay|2|여행|명사|숙박/체류/머무는 기간|호텔에서 며칠을 보냈는지 물을 때|How was your stay at our hotel?|저희 호텔에 머무는 동안 어떠셨어요?
+stay|2|일상/건강|동사|상태를 유지하다/계속 ~하다/유지하다|몸을 따뜻하게 하거나 침착함을 잃지 않으려 할 때|How do you stay warm in winter?|겨울에는 어떻게 몸을 따뜻하게 유지하세요?
+ride|2|여행|명사|차편/차로 태워 주기/차를 얻어 타기/태워 주기|역까지 데려다줄 사람을 찾을 때|Can I get a ride to the station?|역까지 태워다 주실 수 있나요?
+ride|2|여행/취미|명사|타고 가는 길/타기/탑승/탈것을 타고 가기/타고 가는 시간|기차나 버스로 이동한 시간을 말할 때|It's a short train ride from here.|여기서 기차로 금방 가요.
+desk|2|여행/일상|명사|안내대/접수대/안내 데스크/창구/데스크|호텔에서 열쇠를 받거나 공항에서 표를 바꾸는 곳|You can leave your key at the front desk.|프런트에 열쇠를 맡기시면 돼요.
+express|2|여행/쇼핑|형용사|급행의/고속의/급행/속달의/특급의|중간에 몇 역을 건너뛰는 열차를 말할 때|The express train skips this station.|급행열차는 이 역에 서지 않아요.
+cabin|2|여행/자연|명사|오두막/통나무집/산장/작은 별장|숲이나 산속에서 휴가를 보낼 때 묵는 작은 집|They rented a cabin in the woods.|그들은 숲속에 오두막 한 채를 빌렸어요.
+line|2|여행|명사|노선/지하철 노선/철도 노선/철도선|어떤 지하철로 갈아타야 하는지 물을 때|Which line goes to the airport?|어느 노선이 공항까지 가나요?
+coach|3|여행|명사|장거리 버스/고속버스/관광버스|도시 사이를 이동하며 승객을 태우는 큰 차량|We traveled by coach from London to Oxford.|우리는 런던에서 옥스퍼드까지 장거리 버스로 이동했어요.
+check|2|여행|동사|짐을 부치다/수하물로 맡기다/부치다/위탁하다|공항에서 가방을 화물칸에 실어 달라고 할 때|Where can I check my bag?|어디서 짐을 부치면 되나요?
+return|2|여행|형용사|돌아오는/귀국하는/돌아갈/귀로의|집으로 향하는 편을 말할 때|Our return flight leaves on Sunday.|돌아오는 비행기는 일요일에 출발해요.
+board|2|일상/음식|명사|판/판자/널빤지/나무판|나무를 넓고 납작하게 자른 조각|I need a wooden board for the shelf.|선반을 만들 나무판이 필요해요.
+steer|5|직장|동사|이끌다|논의가 다른 방향으로 흐르도록 유도할 때|Can you steer the conversation back to our budget?|이야기를 다시 예산 쪽으로 이끌어 주실래요?
+upgrade|4|여행/기술|명사|등급 향상/등급 변경/업그레이드/성능 개선|호텔에서 더 좋은 방으로 변경받는 일|We got a free upgrade to a suite.|우리는 추가 요금 없이 스위트룸으로 방을 바꿨어요.
+standard|4|학교/직장|명사|표준/기준|품질이나 실력을 평가할 때 참고하는 수준|The school sets a high standard for writing.|학교는 글쓰기에 높은 기준을 정해요.
+valid|4|학교|형용사|타당한/일리 있는/정당한|상대방의 주장에 충분한 근거가 있을 때|That's a valid point.|일리 있는 말씀이에요.
+bin|2|자연|명사|쓰레기통|빈 병을 분리 배출할 때 쓰는 통|Put the empty bottles in the recycling bin.|빈 병은 재활용 수거함에 넣어 주세요.
+overhead|4|쇼핑|명사|간접비/관리비|회사 운영에 공통으로 드는 월세나 전기료|Rent makes up most of our overhead.|임대료가 우리 간접비의 대부분을 차지해요.
+lot|1|일상|명사|많음/무리|공통점이 아주 많다고 말할 때|My roommate and I have a lot in common.|저와 룸메이트는 공통점이 많아요.
+manual|1|기술|명사|설명서/안내서/매뉴얼|장치를 연결하는 방법을 찾아보는 책자|The manual shows which adapter to use.|설명서에 어떤 어댑터를 써야 하는지 나와 있어요.
+occupancy|4|사회|명사|입주/점유/거주|이사를 마치고 아파트에 들어가 살기 시작할 때|The apartment will be ready for occupancy in May.|이 아파트는 5월에 입주할 수 있을 거예요.
+single|2|일상|형용사|하나의/단 하나의/한 개의|자리 한 개도 남아 있지 않은 상황|There wasn't a single empty seat.|빈자리가 하나도 없었어요.
+announcement|3|사회|명사|발표/공지/공표|조직에서 새로운 결정을 공식적으로 공개한 일|The company made an announcement about the new store.|회사가 새 매장에 관해 발표했어요.
+viewpoint|2|여행|명사|전망대/전망 지점/전망이 좋은 곳|높은 곳에서 도시 전체가 내려다보이는 자리|You can see the entire bay from this viewpoint.|이 전망대에서는 만 전체가 보여요.
+attraction|2|여행|명사|명소/관광 명소/볼거리/관광지|여행지에서 구경하러 가는 곳|The castle is the town's main attraction.|성은 이 마을을 대표하는 명소예요.
+steer|2|여행|동사|조종하다/방향을 틀다/운전하다/방향을 잡다|차나 배를 원하는 쪽으로 움직일 때|She taught me how to steer the boat.|그녀는 나에게 배를 조종하는 방법을 가르쳐 줬어요.
+upgrade|3|여행/기술|동사|등급을 올리다/업그레이드하다/성능을 높이다/상향하다|일반석을 비즈니스석으로 바꾸려고 할 때|How much would it cost to upgrade my seat?|좌석 등급을 올리려면 비용이 얼마나 들까요?|ʌpˈɡɹeɪd
+standard|2|여행/쇼핑|형용사|일반적인/기본의/표준의/보통의/일반의|호텔의 가장 기본적인 등급을 고를 때|A standard room comes with one bed.|일반 객실에는 침대가 하나 있어요.
+valid|2|여행/쇼핑|형용사|유효한/쓸 수 있는/사용 가능한|기한이 남은 승차권인지 물을 때|Is this ticket still valid?|이 표는 아직 유효해요?
+bin|2|여행/일상|명사|수납함/보관함/짐칸/큰 통/수납칸|기내 좌석 위에 가방을 넣어 두는 공간|Put your backpack in the overhead bin.|배낭은 머리 위 짐칸에 넣어 주세요.
+overhead|2|여행/일상|형용사|머리 위의/위쪽에 있는/천장에 달린|기내에서 올려다보이는 공간을 말할 때|Please close the overhead bins.|머리 위 짐칸을 닫아 주세요.
+overhead|3|여행/자연|부사|머리 위로/머리 위에/공중에|비행기가 바로 위를 지나갈 때|A plane flew overhead.|비행기 한 대가 머리 위로 날아갔어요.
+lot|2|여행/사회|명사|부지/터/땅/주차장|주차하거나 건물을 짓기 위해 확보한 구역|There's an empty lot behind the store.|가게 뒤에 빈터가 있어요.
+manual|3|여행/기술|형용사|수동의/손으로 하는/수동/수작업의|자동차의 기어를 직접 바꾸는 방식|Do you have a car with a manual transmission?|수동 변속기 차량이 있나요?
+occupancy|4|여행/직장|명사|투숙 인원/객실 이용률/투숙률/수용 인원|객실 한 개를 몇 명이 함께 쓸 수 있는지 확인할 때|The maximum occupancy is three guests per room.|객실당 최대 투숙 인원은 세 명이에요.
+single|2|여행|형용사|일인용의/1인용의/한 사람용의/싱글/일인용|혼자 묵을 방이나 침대를 고를 때|Is a single room available tonight?|오늘 밤 일인실이 남아 있나요?
+single|2|일상/사회|형용사|독신인/미혼인/애인이 없는/솔로인|결혼했는지 또는 사귀는 사람이 있는지 말할 때|Both of my brothers are single.|제 형 둘 다 미혼이에요.
+announcement|2|여행/일상|명사|안내 방송/방송/안내|탑승구가 바뀐다는 소리를 스피커로 들을 때|Did you hear the announcement about our gate?|우리 탑승구에 관한 안내 방송 들었어요?
+viewpoint|3|학교/사회|명사|관점/견해/시각/입장|다른 사람이 사안을 어떻게 보는지 이야기할 때|I understand your viewpoint now.|이제 당신의 관점을 이해해요.
+attraction|3|감정/사회|명사|매력/끌림/호감/이끌림|어떤 사람에게 자연스럽게 마음이 쏠릴 때|She felt an instant attraction to him.|그녀는 그에게 첫눈에 끌렸어요.
+scratch|3|건강|동사|긁다|가려운 곳을 손톱으로 문지르는 동작|Could you scratch that itch on my back?|등이 가려운데 좀 긁어 주실래요?
+offer|2|일상/직장/감정|동사|제안하다/권하다|좋은 생각을 다른 사람에게 권할 때|She offered a helpful suggestion.|그녀가 도움이 되는 제안을 했어요.
+email|1|직장/기술/사회|명사|이메일|받은 편지함에서 확인하는 전자 우편|I'll send you an email after the meeting.|회의가 끝나면 이메일을 보낼게요.
+just|1|일상|부사|방금/막/금방|조금 전 도착했다는 걸 알릴 때|We just arrived.|우리 방금 도착했어요.
+total|2|학교|명사|합계|금액을 모두 더한 결과|The total came to thirty dollars.|합계는 30달러였어요.
+scratch|2|여행/쇼핑|명사|긁힌 자국/흠집/긁힌 상처/스크래치|차량을 빌리기 전에 확인하는 작은 손상|There is a scratch on the car door.|차 문에 긁힌 자국이 있어요.
+offer|2|여행/쇼핑/직장|동사|제공하다/내놓다/서비스를 하다|시설이나 서비스 이용이 가능한지 물을 때|Do you offer free parking?|무료 주차를 제공하시나요?
+offer|2|직장/쇼핑|명사|제안/제의/특별 판매/제시 가격|취업 조건을 받아들일지 결정하는 상황|She accepted the job offer.|그녀는 일자리 제안을 받아들였어요.
+email|2|직장/기술/여행|동사|이메일을 보내다/메일을 보내다/이메일로 보내다/메일하다|영수증을 전자 우편으로 부탁하는 동작|Could you email me the receipt?|영수증을 이메일로 보내 주시겠어요?
+just|1|일상|부사|단지/그저/겨우/그냥/오직/딱|거창한 이유 없이 잠깐 보러 왔다고 말할 때|I'm just looking, thanks.|그냥 둘러보는 중이에요. 고마워요.
+total|2|직장/쇼핑/여행|형용사|전체의/총/모두 합한/총계의|세금을 포함하고 나서 내야 할 금액을 물을 때|What's the total cost with tax?|세금을 포함한 총비용은 얼마예요?
+catch|2|여행|동사|시간에 맞춰 타다/놓치지 않고 타다/타다|출발 전에 역이나 공항에 도착해야 하는 상황|We need to hurry to catch the last train.|막차를 타려면 서둘러야 해요.
+take|2|여행/쇼핑|동사|받다/결제 수단으로 받다/취급하다|카드로 결제할 수 있는지 물을 때|Does the machine take credit cards?|이 기계에서 신용카드를 받나요?
+take|3|여행/기술|동사|사용하다/연료로 쓰다/쓰다|차에 어떤 기름을 넣을지 물을 때|Does this truck take regular gas?|이 트럭은 일반 휘발유를 쓰나요?
+run|3|여행/일상|동사|이어지다/나 있다/뻗어 있다/지나가다|도로가 강을 따라 놓인 방향을 설명할 때|A narrow road runs along the coast.|좁은 길이 해안을 따라 나 있어요.
+meet|3|여행/자연|동사|맞닿다/교차하다/만나다/합쳐지다|길이나 강이 한 지점에 모일 때|The two roads meet at the bridge.|두 길은 다리에서 만나요.
+claim|3|직장/여행|동사|청구하다/비용을 신청하다/요청하다|회사에 출장비를 돌려받기 위한 서류를 낼 때|How do I claim my travel expenses?|출장 경비는 어떻게 청구하나요?
+board|2|여행|명사|안내판/전광판/운항 안내판|공항에서 출발 시각을 한눈에 보여 주는 화면|Our flight just appeared on the departure board.|출발 안내판에 우리 항공편이 방금 떴어요.
+just|2|일상/여행|부사|바로/정확히/꼭/마침|특정 시점이나 장소와 매우 가깝다는 것을 강조할 때|The bus stop is just past the bank.|버스 정류장은 은행 바로 지나서 있어요.
+keep|1|일상|동사|유지하다/지키다/그대로 두다|몸이나 물건이 특정 상태에 머물게 할 때|Keep your feet dry.|발을 보송보송하게 유지하세요.
+straight|2|여행|형용사|똑바른/곧은|길이나 선이 휘지 않은 모양|A straight road leads to the sea.|곧게 뻗은 길이 바다까지 이어져요.
+around|2|일상/여행|부사|~쯤/쯤/약/대략/정도/무렵에|약속 시간을 분 단위까지 정하지 않았을 때|I'll be there around five.|5시쯤 거기에 도착할게요.
+get|2|여행|동사|타다/올라타다/승차하다|정류장에 도착해 버스 안으로 들어가는 동작|Did we get on the right bus?|우리 버스를 제대로 탔나요?
+get|2|여행/일상|동사|데려다주다/도착하게 하다/데려가다|교통편이 목적지까지 가는 데 얼마나 걸릴지 물을 때|Will this train get us there on time?|이 기차를 타면 우리가 제시간에 거기에 도착할까요?
+keep|2|일상|동사|계속하다/계속 ~하다/거듭하다|같은 행동을 여러 번 되풀이하는 상황|Why do I keep making the same mistake?|왜 자꾸 같은 실수를 할까요?
+cover|3|여행/쇼핑|동사|이용 범위에 포함하다/포함하다/유효하다/적용되다|표 한 장으로 어떤 시설을 이용할 수 있는지 물을 때|Does the pass cover the airport bus?|이 이용권으로 공항버스도 탈 수 있나요?
+straight|1|여행|부사|곧장/똑바로/바로/직진하여|도중에 방향을 바꾸지 않고 이동할 때|Walk straight to the gate.|탑승구까지 곧장 걸어가세요.
+keep|1|일상/여행|동사|보관하다/간직하다/가지고 있다/가지다|구매 후 영수증을 버리지 않고 챙겨 둘 때|Please keep your receipt.|영수증을 잘 보관해 주세요.
+keep|2|일상/사회|동사|약속을 지키다/어기지 않다/지키다/비밀을 지키다|한 번 한 말을 책임지고 실천하는 동작|I'll keep my promise.|약속을 지킬게요.
+keep|2|학교/건강/일상|동사|기록하다/쓰다/적다/기록해 두다|하루에 먹은 음식을 매일 일기에 남기는 동작|I keep a food diary.|저는 식사 일기를 써요.

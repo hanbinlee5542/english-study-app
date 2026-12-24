@@ -17,7 +17,7 @@ smart quickly|Our dog is smart and learns quickly.|우리 개는 똑똑해서 �
 office third|My office is on the third floor.|제 사무실은 3층에 있어요.
 business|My aunt runs a small business.|이모는 작은 사업을 하세요.
 company factory worker:workers hundred|The company has a hundred factory workers.|그 회사에는 공장 근로자가 100명 있어요.
-email meeting|I'll send you an email after the meeting.|회의가 끝나면 이메일을 보낼게요.
+meeting|I'll send you an email after the meeting.|회의가 끝나면 이메일을 보낼게요.
 manager salesperson|The salesperson asked the manager for help.|판매원이 관리자에게 도움을 청했어요.
 boss workplace|My boss showed me around my new workplace.|상사가 새 직장을 안내해 줬어요.
 doctor nurse hospital|My dad is a nurse and my mom is a doctor at the same hospital.|아빠는 간호사이고 엄마는 같은 병원에서 의사로 일하세요.

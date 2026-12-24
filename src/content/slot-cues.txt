@@ -26,7 +26,6 @@ public|public|대중의|public-confidence
 platter|platter|모둠 요리|sushi
 show|show|공연|book-show
 pool|pool|수영장|book-villa city-pool
-window|window|창문|book-window
 clean|clean|깨끗한|clean-water
 missing|missing|빠진|study-quote
 care|care|돌봄|after-school-care elder-care childcare long-term-care
@@ -125,7 +124,6 @@ terminal|terminal|터미널|city-terminal city-ferry
 store|store|상점|city-furniture city-shoes city-toys
 use|use|사용|public-space
 chair|chair|의자|shop-chair
-hair|hair|머리카락|shop-dryer
 phone|phone|전화기|shop-phone shop-cover
 tablet|tablet|태블릿|shop-tablet
 uniform|uniform|유니폼|shop-uniform
@@ -143,3 +141,4 @@ tie|tie|넥타이|shop-tie
 area|area|넓이|study-area
 table|table|표|study-table
 table|table|탁자|shop-table
+desk|desk|책상|shop-desk

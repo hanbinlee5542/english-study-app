@@ -724,3 +724,55 @@ tangy tangier tangiest
 fizzy fizzier fizziest
 @verb
 can cans canned canning
+@noun
+aircraft
+crossroads
+toiletries
+cosmetics
+belongings
+valuables
+airfare airfares
+identification
+housekeeping
+nightlife
+relaxation
+recreation
+petrol
+diesel
+mileage
+tollbooth tollbooths
+minibus minibuses
+copilot copilots
+doorman doormen
+safe safes
+checkout checkouts
+stay stays
+ride rides
+desk desks
+cabin cabins
+line lines
+coach coaches
+board:판 boards
+slipper slippers
+ruin:폐허 ruins
+@noun
+upgrade upgrades
+announcement announcements
+standard standards
+viewpoint viewpoints
+attraction:명소 attractions
+lot:부지 lots
+manual manuals
+bin bins
+sickness
+lag lags
+diversion diversions
+airliner airliners
+@verb
+steer steers steered steering
+@noun
+scratch scratches
+offer offers
+email emails
+total totals
+board:안내판 boards

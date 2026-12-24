@@ -165,7 +165,7 @@ constrain constrained
 distribute distributed
 retire retired
 alarm alarming
-belong belonging
+belong belonging belongings
 calm calming
 discourage discouraged
 impress impressed
@@ -294,3 +294,6 @@ sale sales
 crave craving
 undercook undercooked
 overcook overcooked
+prohibit prohibited
+valuable valuables
+connect connecting

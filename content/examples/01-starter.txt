@@ -6,7 +6,7 @@ two|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해
 bed small|There's a small bed in my room.|제 방에는 작은 침대가 있어요.
 box shoe:shoes in|Your shoes are in the box.|네 신발은 상자 안에 있어.
 bottle green|The green bottle is empty.|초록색 병은 비었어요.
-desk your|Is this the key to your desk?|이게 네 책상 열쇠야?
+your|Is this the key to your desk?|이게 네 책상 열쇠야?
 ball under|The ball rolled under the bed.|공이 침대 밑으로 굴러갔어요.
 hat yellow|I like your yellow hat.|네 노란 모자가 마음에 들어.
 shirt blue boy|The boy in the blue shirt is my friend.|파란 셔츠를 입은 소년은 제 친구예요.

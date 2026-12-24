@@ -4,7 +4,7 @@ accommodation:accommodations|Are accommodations included in the price?|숙박비
 transportation|What's the best way to get there by public transportation?|대중교통으로 거기 가려면 어떻게 가는 게 제일 좋을까요?
 airline|Which airline are you flying with?|어느 항공사를 이용하세요?|fly with 뒤에 이용하는 항공사를 말해요.
 security|How long does it take to get through security?|보안 검색대를 통과하는 데 얼마나 걸려요?|공항에서는 보안 검색 절차를 짧게 security라고도 해요.
-crew cabin|The cabin crew welcomed us aboard.|객실 승무원들이 우리를 반갑게 맞아 줬어요.|cabin crew는 기내에서 승객을 돕는 승무원들을 뜻해요.
+crew|The cabin crew welcomed us aboard.|객실 승무원들이 우리를 반갑게 맞아 줬어요.|cabin crew는 기내에서 승객을 돕는 승무원들을 뜻해요.
 runway takeoff|We waited on the runway for ten minutes before takeoff.|이륙 전 활주로에서 10분을 기다렸어요.|명사 takeoff는 붙여 쓰고 동사 take off는 띄어 써요.
 landing|That was a smooth landing.|착륙이 부드러웠네요.|반대로 충격이 컸다면 a rough landing이라고 할 수 있어요.
 stopover|We have a two-day stopover in Singapore.|우리는 싱가포르에 이틀간 들렀다가 가요.|two-day처럼 기간으로 명사를 꾸밀 때 day에 s를 붙이지 않아요.

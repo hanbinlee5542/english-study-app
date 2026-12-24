@@ -11,7 +11,6 @@ skate|Can you teach me how to skate?|스케이트 타는 법을 가르쳐 줄래
 cycle|I cycle to work twice a week.|저는 일주일에 두 번 자전거로 출근해요.
 hike:hiked|We hiked through the forest to a lake.|우리는 숲을 가로질러 호수까지 걸어갔어요.
 imagine|Can you imagine living on the moon?|달에서 사는 모습을 상상할 수 있나요?|어떤 행동을 상상한다고 할 때 imagine 뒤에 동명사를 써요.
-express|I find it easier to express my feelings in writing.|저는 감정을 글로 표현하는 게 더 쉬워요.
 interesting|That sounds like an interesting idea.|흥미로운 생각 같아요.|흥미를 불러일으키는 대상은 interesting, 흥미를 느끼는 사람은 interested로 표현해요.
 exciting|The final few minutes of the game were exciting.|경기 마지막 몇 분이 아주 흥미진진했어요.
 skill|Listening is a skill you can practice every day.|듣기는 매일 연습할 수 있는 기술이에요.
@@ -32,7 +31,6 @@ pronunciation spelling|Check the spelling and pronunciation of each word.|각 �
 translation|I read the novel in translation.|저는 그 소설을 번역본으로 읽었어요.
 chart|The chart shows how the class voted.|도표를 보면 반 친구들이 어떻게 투표했는지 알 수 있어요.
 graph|Draw a graph of the daily temperatures.|날짜별 기온을 그래프로 그리세요.
-total|The total came to thirty dollars.|합계는 30달러였어요.|금액을 합산한 결과를 말할 때 come to를 써요.
 half|Half of the seats were empty.|좌석의 절반이 비어 있었어요.|half of 뒤의 명사가 seats처럼 복수이면 동사도 복수에 맞춰요.
 percent|Eighty percent of the students ride the bus.|학생의 80퍼센트가 버스를 타요.|숫자가 커져도 percent 뒤에 s를 붙이지 않아요.
 geography|We studied rivers in geography today.|오늘 지리 시간에는 강에 대해 배웠어요.

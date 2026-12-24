@@ -163,6 +163,13 @@ for(const [term,{word,variants}] of index){
  variants.sort((a,b)=>Number(a[0])-Number(b[0]))
  const [level,topic,part,ko,,, ,sound]=variants[0]
  const ipa=sound||pronunciation(term)
+ // A lower-grade sense can have its own stress. The other senses still
+ // inherit the headword pronunciation, even after sorting by grade.
+ if(sound&&variants.some(v=>!v[7])){
+  const base=pronunciation(term)
+  if(!base)throw Error('Missing default pronunciation for '+term)
+  for(const row of variants)if(!row[7])row[7]=base
+ }
  if(!ipa)missing.push(term)
  for(const value of [ipa,...variants.map(row=>row[7]).filter(Boolean)]){
   if(value&&/ˈ.*ˈ/.test(value))throw Error('Check primary stress in content/pronunciation.txt or the sense: '+term+' / '+value)

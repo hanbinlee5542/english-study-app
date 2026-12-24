@@ -44,6 +44,12 @@ for(const line of cues.split(/\r?\n/)){
  }
 }
 
+// Prefer an exact context like "where can I check my bag" to a generic
+// "I check". Preserve editorial order for rules of the same length.
+for(const group of rules.values()){
+ group.sort((a,b)=>b.before.length+b.after.length-a.before.length-a.after.length)
+}
+
 export function tokensOf(text:string){
  return text.trim().split(/\s+/).map(raw=>{
    const word=raw.replaceAll('’',"'")
@@ -58,7 +64,7 @@ const fixedNotes=new Map([
  ['South Korea','대한민국'],['South America','남아메리카'],['North America','북아메리카'],['New York','뉴욕'],
  ['Morse code','모스 부호'],['Korea','한국'],['Seoul','서울'],['Busan','부산'],['Canada','캐나다'],
  ['Boston','보스턴'],['Chicago','시카고'],['Denver','덴버'],['Seattle','시애틀'],['Texas','텍사스'],
- ['Japan','일본'],['India','인도'],['Singapore','싱가포르'],['Italy','이탈리아'],['Rome','로마'],['London','런던'],['Paris','파리'],
+ ['Japan','일본'],['India','인도'],['Singapore','싱가포르'],['Italy','이탈리아'],['Rome','로마'],['London','런던'],['Oxford','옥스퍼드'],['Paris','파리'],
  ['Mia','미아 (이름)'],['Mina','미나 (이름)'],['Kim','김 (성)'],["o'clock",'시각을 나타내는 ~시'],
  ['cannot','~할 수 없다 · can의 부정형']
 ])
@@ -116,6 +122,7 @@ export function wordLinks(item:Item):WordLink[]{
  const fixed=reviewed?patternRules.get(pattern):undefined
  const inserted=reviewed?slotRules.get(slot):undefined
  const raw=tokensOf(item.en)
+ const question=item.en.trimEnd().endsWith('?')
  // Numbers can disambiguate a following word without becoming dictionary links.
  const original=raw.includes('')?item.en.trim().split(/\s+/):[]
  const words=raw.map((w,index)=>!w&&/^[+-]?\d+(?:[.,]\d+)?[°,.?!]?$/.test(original[index])?'#':w.toLowerCase())
@@ -142,7 +149,7 @@ export function wordLinks(item:Item):WordLink[]{
     if(entry.senses){
      const choices=entry.senses.map(s=>inSense(entry,s.ko))
      const context=[...words.slice(0,index),entry.en,...words.slice(index+phrase.parts.length)]
-     const selected=phrase.separated?choices.find(i=>i.ko===phrase.gloss):byCue(choices,context,index)
+     const selected=phrase.separated&&phrase.gloss?choices.find(i=>i.ko===phrase.gloss):byCue(choices,context,index)
      add(selected??choices[0],spelling,selected?undefined:choices)
     }else add(entry,spelling)
    }
@@ -153,7 +160,7 @@ export function wordLinks(item:Item):WordLink[]{
   if(action&&index>=action.offset&&index<action.offset+action.skip)continue
   if(index===helper)continue
   if(index!==action?.offset){
-   const role=auxiliaryAt(words,index,expanded.get(token))
+   const role=auxiliaryAt(words,index,expanded.get(token),question)
    if(role){
     const entry=findWord(role.lemma)
     if(entry){

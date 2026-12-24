@@ -154,6 +154,19 @@ export default `
 항목|phrase:bottle-opener phrase:room-temperature phrase:go-bad phrase:heat-up phrase:leave-out phrase:bring-the-water-to-a-boil
 
 @여행|공항과 비행
+단어|board=안내판,탑승하다 catch=시간에_맞춰_타다
+항목|phrase:checked-bag phrase:departure-board phrase:how-long phrase:how-far
+항목|lesson:gate-zone lesson:gate-bags lesson:gate-aisle lesson:gate-time lesson:gate-fee lesson:gate-delay lesson:gate-overhead lesson:gate-layover lesson:gate-seats lesson:gate-rebook
+항목|lesson:gate-clear lesson:gate-regret
+단어|one-way round-trip airfare e-ticket cancellation identification toiletries cosmetics converter trolley
+단어|handrail aircraft jet rebook duty-free first-class cashless contactless prepaid declaration
+단어|cockpit copilot jetliner taxiway inconvenience long-haul unclaimed prohibited unattended onboard
+단어|airborne downgrade overbook airliner connecting excess cabin=객실 bin=수납함 overhead=머리_위의 check=짐을_부치다
+단어|upgrade=등급_향상,등급을_올리다 announcement=안내_방송 return=돌아오는 valid=유효한 inbound outbound diversion last-minute refundable nonstop=직항의
+단어|seatbelt lounge compartment insurance nationality expiration border
+항목|phrase:jet-lag phrase:time-zone phrase:boarding-time phrase:cabin-crew phrase:duty-free-shop phrase:excess-baggage phrase:window-seat phrase:aisle-seat phrase:connecting-flight phrase:travel-insurance
+항목|phrase:overhead-bin phrase:one-way-ticket phrase:round-trip-ticket phrase:economy-class phrase:business-class phrase:exchange-rate phrase:lost-and-found phrase:take-a-taxi phrase:go-through-customs phrase:on-board
+항목|phrase:pick-up=데리러_가다
 단어|bag window=창문 aisle
 단어|airport airplane flight gate=탑승구 ticket=표 passenger pilot passport immigration customs security luggage
 단어|baggage suitcase boarding arrival departure delay=지연,미루다 plane land=착륙하다 arrive depart destination transfer=환승,환승하다,이동_서비스
@@ -163,7 +176,15 @@ export default `
 문구|book-window
 항목|phrase:baggage-claim phrase:baggage-claim-ticket phrase:flight-attendant phrase:take-off=이륙하다 phrase:boarding-pass phrase:check-in phrase:conveyor-belt phrase:airport-shuttle lesson:trip-plane lesson:trip-bag lesson:trip-bags lesson:voyage-gate
 @여행|호텔과 숙박
-단어|key=열쇠 stay=머무르다 guest breakfast bed pillow blanket towel bathroom desk balcony cancel quiet night shower card=카드 twin single
+단어|email=이메일을_보내다 offer=제공하다
+항목|lesson:stay-front lesson:stay-safe lesson:stay-card lesson:stay-towels lesson:stay-time lesson:stay-clean lesson:stay-rate lesson:stay-noise lesson:stay-luggage lesson:stay-charge
+항목|lesson:stay-change lesson:stay-receipt
+단어|motel inn hideaway guesthouse homestay housekeeping bathrobe hairdryer minibar doorman
+단어|bellhop deluxe nonsmoking nightly concierge stairwell gratuity valet adjoining oceanfront
+단어|beachfront checkout=퇴실 safe=금고 valuables belongings slipper occupancy=투숙_인원 standard=일반적인 cabin=오두막 upgrade=등급_향상,등급을_올리다
+단어|deposit=보증금 cancellation overnight toiletries
+항목|phrase:front-desk phrase:key-card phrase:room-service phrase:late-checkout phrase:exchange-rate phrase:lost-and-found phrase:parking-lot
+단어|key=열쇠 stay=머무르다,숙박 guest breakfast bed pillow blanket towel bathroom desk=안내대 balcony cancel quiet night shower card=카드 twin single=일인용의
 단어|hotel room=방 reservation book=예약하다 hostel accommodation reception=안내_데스크 double=두_사람용의 suite=스위트룸 floor=층 elevator
 단어|lobby=로비 view=전망 rate=요금 tourist vacancy resort villa cottage
 문구|book-room book-single book-double book-twin book-view book-river book-balcony book-suite book-quiet book-floor book-top book-access
@@ -171,17 +192,35 @@ export default `
 문구|mine-pillow
 항목|phrase:check-in phrase:check-out=체크아웃하다 phrase:double-bed phrase:double-room lesson:trip-hotel lesson:voyage-desk lesson:voyage-room lesson:tour-desk
 @여행|교통과 길 찾기
+항목|lesson:route-bridge lesson:route-distance lesson:route-light lesson:route-stand lesson:route-walk lesson:route-sign lesson:route-museum lesson:route-exit lesson:route-shortcut lesson:route-missed
+항목|lesson:route-confusing lesson:route-warning
+단어|timetable metro railroad streetcar minibus scooter motorbike crossroads avenue freeway
+단어|expressway roundabout briefcase zone underground high-speed uptown northeast northwest southeast
+단어|southwest eastbound southbound northbound westbound outbound inbound boulevard underpass motorway
+단어|bypass roadside turnstile rideshare drop-off carpool signpost interchange duration intersection
+단어|highway tunnel sign=표지판 lane=차선 coach=장거리_버스 express=급행의 cab tram detour
+항목|phrase:one-way-ticket phrase:round-trip-ticket phrase:lost-and-found phrase:scenic-route phrase:rush-hour phrase:traffic-jam phrase:traffic-light phrase:gas-station phrase:taxi-stand phrase:parking-lot
+항목|phrase:public-transportation phrase:express-train phrase:local-train phrase:subway-line phrase:bike-lane phrase:speed-limit phrase:take-a-taxi phrase:get-on-the-bus phrase:get-in-the-car phrase:go-straight
+항목|phrase:pick-up=데리러_가다
 단어|local=현지의
-단어|street line=선 corner entrance
+단어|street line=노선 corner entrance
 단어|map train=기차 bus station stop=정류장,들르다 subway taxi bicycle direction road route turn=방향을_바꾸다,회전
-단어|left=왼쪽의 right=오른쪽의 walk=걸어서_가는_거리 car driver drive=운전하다,드라이브 ride traffic ticket=표 travel=여행,여행하다 transfer=환승,환승하다,이동_서비스 destination
+단어|left=왼쪽의 right=오른쪽의 walk=걸어서_가는_거리 car driver drive=운전하다,드라이브 ride=타다,차편,타고_가는_길 traffic ticket=표 travel=여행,여행하다 transfer=환승,환승하다,이동_서비스 destination
 단어|fare south north west east platform block=구획 departure delay=지연,미루다 cross light=신호등 downtown=도심,시내로,도심의
-단어|straight bridge exit=출구,나가다 passenger rush=혼잡 terminal=터미널 track=선로 seat=좌석 trip=여행
+단어|straight=똑바른,곧장 bridge exit=출구,나가다 passenger rush=혼잡 terminal=터미널 track=선로 seat=좌석 trip=여행
 문구|city-trains city-terminal city-ferry city-pier city-metro city-cable city-airport city-taxi city-shuttle city-rental book-taxi book-bus
 문구|book-train book-ferry book-car book-van book-bike book-sleeper mine-transit mine-license
 항목|phrase:bus-stop phrase:on-foot phrase:car-rental phrase:drop-me-off phrase:next-to phrase:across-from phrase:on-the-right phrase:get-off phrase:in-front-of phrase:on-the-way phrase:get-out-of lesson:trip-bus
 항목|lesson:trip-stop lesson:trip-cab lesson:trip-red-bus lesson:trip-train lesson:trip-map lesson:voyage-bus lesson:voyage-platform lesson:tour-ferry
 @여행|관광과 명소
+항목|phrase:ticket-office phrase:on-the-way-back phrase:how-far
+단어|reenter
+항목|lesson:tour-camera lesson:tour-view lesson:tour-guided lesson:tour-museum lesson:tour-ruins lesson:tour-map lesson:tour-hill lesson:tour-ticket lesson:tour-tip lesson:tour-weekend
+항목|lesson:tour-best lesson:tour-plan
+단어|getaway reunion staycation backpacker viewpoint=전망대 nightlife attraction=명소 phrasebook pickpocket belongings
+단어|valuables relaxation recreation unplanned touristy spontaneous botanical trek keepsake boardwalk
+단어|travelogue ruin=폐허 hotspot=인기_명소 language visitor map cruise ferry pier
+항목|phrase:time-zone phrase:travel-insurance phrase:exchange-rate phrase:lost-and-found phrase:day-trip phrase:scenic-route phrase:public-transportation phrase:road-trip phrase:take-a-taxi phrase:go-straight
 단어|square=광장 area=지역
 단어|architecture=건축
 단어|river lake city market=시장 building photo history
@@ -194,12 +233,57 @@ export default `
 문구|book-whale book-photo book-surfer book-ski book-paddling book-baking book-lunch book-show book-event book-bathhouse mine-guidebook
 항목|phrase:walking-tour phrase:roller-coaster lesson:trip-view lesson:voyage-camera lesson:voyage-river lesson:tour-guide lesson:tour-walk
 
+@여행|운전과 렌터카
+단어|scratch=긁힌_자국 take=사용하다
+항목|phrase:fill-up phrase:how-far
+항목|lesson:road-park lesson:road-tire lesson:road-car lesson:road-fuel lesson:road-parking lesson:road-sign lesson:road-limit lesson:road-damage lesson:road-tank lesson:road-pull
+항목|lesson:road-deduction lesson:road-detail
+단어|petrol diesel pump windshield airbag bumper headlight minivan sedan breakdown
+단어|automobile tow puncture tailgate accelerator mileage odometer hatchback wiper speedometer
+단어|roadblock tollbooth taillight convertible unbuckle hitchhike decelerate rear rearview steer=조종하다
+단어|manual=수동의 lot=부지 rental rent=빌리다 return=반납하다 car driver road drive=운전하다,드라이브 license
+단어|van tire flat=바람이_빠진 wheel seatbelt passenger brake=브레이크,브레이크를_밟다 turn=방향을_바꾸다,회전 traffic parking
+단어|park=주차하다 trunk=트렁크 gas=휘발유 fuel gasoline tank=탱크 toll ticket=딱지 highway freeway
+단어|expressway motorway roadside lane=차선 roundabout intersection accident gps engine=엔진 pickup=픽업트럭
+단어|sign=표지판 speed=속도 light=신호등 damage=손상,손상시키다 insurance ramp collision garage automatic spare
+단어|repair=수리,수리하다 limit=한도
+문구|city-rental book-car book-van mine-license
+항목|phrase:travel-insurance phrase:scenic-route phrase:rush-hour phrase:traffic-jam phrase:traffic-light phrase:driver-s-license phrase:gas-station phrase:parking-lot phrase:steering-wheel phrase:rental-car
+항목|phrase:flat-tire phrase:fuel-tank phrase:toll-road phrase:parking-ticket phrase:bike-lane phrase:speed-limit phrase:road-trip phrase:get-in-the-car phrase:go-straight phrase:pull-over
+항목|phrase:run-out-of-gas phrase:slow-down phrase:speed-up phrase:rearview-mirror phrase:car-rental phrase:break-down=고장_나다
+
+@여행|기차와 대중교통
+단어|catch=시간에_맞춰_타다
+항목|phrase:change-trains phrase:ticket-office phrase:how-long phrase:how-far
+항목|lesson:rail-platform lesson:rail-ticket lesson:rail-stops lesson:rail-transfer lesson:rail-airport lesson:rail-skip lesson:rail-stop lesson:rail-machine lesson:rail-last lesson:rail-opposite
+항목|lesson:rail-connection lesson:rail-current
+단어|train=기차 subway bus station platform line=노선 ticket=표 car rail=철도 track=선로
+단어|travel=여행하다 seat=좌석 passenger transfer=환승,환승하다 departure delay=지연 stop=정류장 destination route timetable
+단어|metro tram streetcar railroad minibus high-speed express=급행의 valid=유효한 coach=장거리_버스 eastbound
+단어|westbound southbound northbound uptown underground turnstile zone miss=놓치다 announcement=안내_방송 board=탑승하다
+단어|pass=이용권 way=길 exit=출구 seatbelt one-way round-trip local=현지의 fare
+문구|city-trains city-metro book-bus book-train book-sleeper mine-transit
+항목|phrase:window-seat phrase:aisle-seat phrase:one-way-ticket phrase:round-trip-ticket phrase:lost-and-found phrase:rush-hour phrase:traffic-jam phrase:taxi-stand phrase:public-transportation phrase:express-train
+항목|phrase:local-train phrase:subway-line phrase:get-on-the-bus phrase:bus-stop phrase:get-off phrase:on-foot
+
+@여행|배와 항구
+단어|catch=시간에_맞춰_타다
+항목|phrase:ticket-office phrase:die-down phrase:on-the-way-back
+항목|lesson:port-sail lesson:port-sick lesson:port-island lesson:port-boarding lesson:port-seats lesson:port-ticket lesson:port-life lesson:port-deadline lesson:port-late lesson:port-ashore
+항목|lesson:port-return lesson:port-weather
+단어|yacht raft lifeboat motorboat speedboat seasick vessel marina ashore boat
+단어|ship=선박 sea harbor pier dock=부두,접안하다 sail=항해하다 ferry captain=선장 cabin=객실 deck=갑판
+단어|passenger ticket=표 shore ocean coast wave=파도 cruise island port=항구 crossing=횡단
+단어|board=탑승하다 boarding return=돌아오는 arrival
+문구|city-ferry city-pier book-ferry book-boat book-harbor
+항목|phrase:one-way-ticket phrase:round-trip-ticket phrase:life-jacket phrase:motion-sickness phrase:on-board phrase:go-ashore lesson:tour-ferry
+
 @일상|집안일
 항목|phrase:throw-away
 단어|home=집,집으로 house clean=청소하다 floor=바닥 sweep mop=대걸레,물걸레로_닦다 wash laundry vacuum=진공청소기,진공청소기로_청소하다 bathroom bedroom
 단어|trash garbage towel fridge refrigerator chore do fold iron=다림질하다 dirty tidy=정리하다,깔끔한 cloth
 단어|detergent wipe dry=말리다 broom sink=싱크대 table=탁자 water=물을_주다 dust bed closet shelf organize
-단어|hang=걸다,걸려_있다 bag empty=비우다 recycle recycling bin basket clothes clothesline counter=조리대 cook=요리하다 plate
+단어|hang=걸다,걸려_있다 bag empty=비우다 recycle recycling bin=쓰레기통 basket clothes clothesline counter=조리대 cook=요리하다 plate
 단어|scrub rubbish rug linen soap
 문구|dishes floor table bathroom trash linens flowers bins fold-clothes hang-clothes wash-towels beds
 문구|groceries counter rug hall recycle patio shelves fridge
@@ -207,7 +291,7 @@ export default `
 @일상|집과 이사
 단어|home=집,집으로 house apartment room=방 bedroom bathroom kitchen sofa furniture rent=빌리다,임대료,임대하다 agent tenant
 단어|landlord lease=임대차_계약,임차하다 neighbor door window=창문 floor=층 garage garden wall roof ceiling stairs
-단어|entrance hallway yard elevator repair=수리 key=열쇠 deposit=보증금 address=주소 pipe light=빛 desk heating
+단어|entrance hallway yard elevator repair=수리 key=열쇠 deposit=보증금 address=주소 pipe light=빛 desk=책상 heating
 단어|leak=새다,누수 bed chair=의자 shelf drawer couch lamp fan=선풍기
 문구|beds floor hall patio shelves mine-key
 항목|phrase:living-room phrase:light-switch phrase:air-conditioner phrase:air-conditioning phrase:bed-frame phrase:bunk-bed phrase:power-outage phrase:smoke-detector phrase:for-rent phrase:move-into=~에_이사하다,~로_이동하다 phrase:move-out-of=~에서_이사_나가다,~에서_벗어나다 phrase:security-deposit
@@ -268,7 +352,7 @@ export default `
 단어|preschooler kindergartner staple classwork tutorial placement tardy oral homeschool dean
 단어|tardiness fieldwork penmanship transcript extracurricular truancy attendance late=늦은 recess=쉬는_시간 junior=3학년생
 단어|senior=4학년생 pupil=학생
-단어|teacher student school class=수업,학급 lesson classroom desk library book=책 pencil pen crayon
+단어|teacher student school class=수업,학급 lesson classroom desk=책상 library book=책 pencil pen crayon
 단어|marker eraser notebook bag board=칠판 backpack ruler=자 uniform=제복 principal=교장 hallway education campus
 단어|lecture college university professor tuition scholarship semester playground exam textbook grade=학년 friend
 단어|classmate subject=과목 group=모임 team club=동아리 enroll course=강좌 graduate=졸업하다,졸업생 diploma locker dormitory
@@ -296,7 +380,7 @@ export default `
 단어|height=높이 equal=동등한,같다
 단어|math mathematics number plus=더하기 minus=빼기 add subtract divide multiply sum fraction formula
 단어|equation digit angle percent percentage circle=원 square=정사각형,제곱의,제곱 triangle graph distance width chart
-단어|shape=모양,도형 count zero solve calculate average total decimal calculator ruler=자 length
+단어|shape=모양,도형 count zero solve calculate average total=합계,전체의 decimal calculator ruler=자 length
 문구|study-equation study-table study-graph study-distance study-area mine-ruler mine-calc study-puzzle
 항목|phrase:give-me-a-hint
 
@@ -313,7 +397,7 @@ export default `
 @기술|파일과 문서
 단어|sort=분류하다
 단어|folder file=파일 copy=복사하다,사본 picture=사진 document spreadsheet photo video=동영상 text=글 download upload print
-단어|attachment=첨부_파일 attach backup=백업 restore scan=스캔하다 link=링크 share=공유하다 email undo=실행을_취소하다 delete save=저장하다 drag
+단어|attachment=첨부_파일 attach backup=백업 restore scan=스캔하다 link=링크 share=공유하다 email=이메일,이메일을_보내다 undo=실행을_취소하다 delete save=저장하다 drag
 단어|paste=붙여_넣다 transfer=전송하다 import=가져오다 export=내보내다 edit format=형식 archive=보관소,보관하다 rename clipboard image icon=아이콘
 문구|doc-save doc-open doc-attach doc-print doc-upload doc-download doc-scan doc-delete doc-compress doc-create doc-rename doc-transfer
 문구|doc-backup doc-restore doc-sort doc-share doc-export doc-import doc-copy doc-paste doc-record doc-edit device-clipboard device-share
@@ -342,9 +426,9 @@ export default `
 @직장|문서와 이메일
 단어|table=표
 단어|notice=통지
-단어|email send reply=답장,답장하다 contact=연락하다 document file=파일 attach attachment=첨부_파일 write message copy=사본 print
-단어|signature sign=서명하다 desk address=주소 confirm review=검토하다 report=보고서 summary draft=초안을_작성하다,초안 contract=계약 detail=세부_사항 form=양식
-단어|data note=필기 request=요청하다,요청 order=주문 letter=편지 envelope edit revise translation translate=번역하다 paragraph manual
+단어|email=이메일,이메일을_보내다 send reply=답장,답장하다 contact=연락하다 document file=파일 attach attachment=첨부_파일 write message copy=사본 print
+단어|signature sign=서명하다 desk=책상 address=주소 confirm review=검토하다 report=보고서 summary draft=초안을_작성하다,초안 contract=계약 detail=세부_사항 form=양식
+단어|data note=필기 request=요청하다,요청 order=주문 letter=편지 envelope edit revise translation translate=번역하다 paragraph manual=설명서
 단어|sheet inbox update=최신_정보 deliver forward=전달하다 recipient
 문구|work-brief work-report work-paragraph work-summary work-edit work-announcement work-contract work-amend work-translate work-draft work-reply work-confirm
 문구|work-file work-manual work-pr work-names work-copies work-label work-bind work-invoice work-forms
@@ -361,7 +445,7 @@ export default `
 항목|phrase:line-of-work phrase:take-on phrase:cover-for phrase:welcome-kit phrase:break-room lesson:work-employment lesson:work-duty lesson:work-pay-disclosure lesson:work-labor lesson:work-bonus
 @직장|매출과 예산
 단어|share=주식 rise=증가
-단어|business company sales=매출 price pay=지불하다 payment bill=계산서 cost=비용 total fee expense revenue
+단어|business company sales=매출 price pay=지불하다 payment bill=계산서 cost=비용 total=합계,전체의 fee expense revenue
 단어|income profit loss=손실 budget estimate=추정하다 finance=재정,자금을_조달하다 investment credit=신용 account=계좌 invoice receipt rate=요금
 단어|tax supplier shipment discount customer client order=주문 metric target amount cash funding
 단어|forecast=예측 check=확인하다 audit growth debt asset refund=환불 calculate figure=수치 data
@@ -482,12 +566,12 @@ export default `
 @쇼핑|전자제품
 단어|camera laptop computer phone=전화기 television speaker=스피커 monitor=모니터 fan=선풍기 radio oven refrigerator blender
 단어|microwave toaster printer tablet=태블릿 keyboard vacuum=진공청소기 battery charger headphones electronic device warranty
-단어|model manual cable screen plug=플러그 price purchase=구매하다
+단어|model manual=설명서 cable screen plug=플러그 price purchase=구매하다
 문구|shop-fan shop-tv shop-camera shop-radio shop-laptop shop-phone shop-oven shop-blender shop-toaster shop-fridge shop-washer shop-cleaner
 문구|shop-dryer shop-speaker shop-tablet shop-keyboard shop-machine shop-rice shop-air shop-printer
 항목|phrase:in-stock phrase:out-of-stock phrase:on-sale phrase:credit-card
 @쇼핑|가구와 생활용품
-단어|chair=의자 table=탁자 bed shelf desk pillow blanket sofa mirror drawer bookshelf lamp
+단어|chair=의자 table=탁자 bed shelf desk=책상 pillow blanket sofa mirror drawer bookshelf lamp
 단어|clock rug basket box bottle mug cup bowl pan plate pot=냄비 towel
 단어|photo frame=액자 candle vase furniture cabinet bench dresser stool album
 문구|shop-cup shop-mug shop-lunch shop-bottle shop-case shop-plate shop-cushion shop-blanket shop-towel shop-frame shop-mat shop-basket
@@ -495,6 +579,7 @@ export default `
 문구|shop-cabinet shop-stool shop-bench
 항목|phrase:in-stock phrase:out-of-stock phrase:gift-receipt
 @쇼핑|매장과 결제
+단어|checkout=계산대 take=받다 offer=제안
 단어|deal=가격_조건 regular=일반적인
 단어|shop
 단어|store=상점 buy sell sale=판매,할인_판매 price pay=지불하다 money cash wallet market customer order=주문

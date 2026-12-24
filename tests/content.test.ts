@@ -12,7 +12,7 @@ import {inSense} from '../src/domain/senses'
 import {relatedTo,similarTerms} from '../src/domain/relations'
 import {splitText} from '../src/storage/sheet'
 import {findWord,extractForms,formCandidates,pairedSpelling} from '../src/content/forms'
-import {wordLinks,cueEntries,patternRules,tokensOf,notation} from '../src/content/reading'
+import {wordLinks,sentenceReading,cueEntries,patternRules,tokensOf,notation} from '../src/content/reading'
 import {actionFor,phraseFor,expressionAt,separableRules} from '../src/content/anchors'
 import {dictationCue,homophones,pickOptions} from '../src/domain/catalog'
 import {searchLibrary} from '../src/domain/library'
@@ -375,6 +375,48 @@ it('C02, F04, C06 verifies bilingual examples against the learner dictionary and
     if(!formCandidates(token).some(i=>i.id===word.id))throw Error('Check example inflection '+ref)
    }
   }
+ }
+})
+it('F04, C06 reads word and phrase examples independently and never links back to the open headword',()=>{
+ const child=findWord('child')!
+ expect(sentenceReading(child,child.example!).links.map(l=>[l.token,l.grammar??l.item.ko])).toEqual([
+   ['Three','셋'],['are playing','현재진행형'],['playing','놀다'],['outside','밖에']
+ ])
+ const stats={examples:0,linked:0,grammar:0,choices:0,terms:0}
+ const report=process.env.DAYLING_EXAMPLES?new Map<string,string[][]>():null
+ const missing=new Map<string,string[]>()
+ for(const entry of baseItems){
+  if(entry.level>2)continue
+  for(const sense of entry.senses??[entry]){
+   if(!sense.example)continue
+   const item=inSense(entry,sense.ko)
+   const {links,notes}=sentenceReading(item,sense.example)
+   stats.examples++
+   if(links.length||notes.length)stats.linked++
+   for(const link of links){
+    if(link.grammar){stats.grammar++;continue}
+    if(link.choices)stats.choices++
+    stats.terms++
+    if(link.item.id===item.id||link.choices?.some(i=>i.id===item.id))throw Error('Self reference in '+sense.example)
+   }
+   if(!report)continue
+   report.set(item.en+'|'+item.ko+'|'+sense.example,links.map(l=>[l.token,l.item.en,l.grammar??l.item.ko,...(l.choices?.map(i=>i.ko)??[])]))
+   const tokens=tokensOf(sense.example).map(t=>t.toLowerCase())
+   const explained=new Set([...notes.flatMap(n=>n.short.toLowerCase().split(' ')),...item.en.toLowerCase().split(' ')])
+   for(let n=0;n<tokens.length;n++){
+    const phrase=expressionAt(tokens,n)
+    if(phrase){n+=phrase.parts.length-1;continue}
+    const token=tokens[n]
+    if(!token||explained.has(token)||formCandidates(token).length)continue
+    if(!missing.has(token))missing.set(token,[])
+    missing.get(token)!.push(sense.example)
+   }
+  }
+ }
+ expect(stats.linked).toBeGreaterThan(5000)
+ if(report){
+  mkdirSync('.local',{recursive:true})
+  writeFileSync('.local/examples.json',JSON.stringify({stats,entries:Object.fromEntries(report),missing:Object.fromEntries(missing)}))
  }
 })
 it('F03 allows a spelling example without giving away the word or an inflected form',()=>{

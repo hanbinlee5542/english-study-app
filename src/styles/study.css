@@ -119,8 +119,14 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .variant-examples{padding:0 0 8px;border-top:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 .variant-examples>.spread strong{margin-bottom:0}
 .variant-examples>.spread .icon{width:36px;height:36px}
-.variant-examples>.caption-tools .caption-terms{background:transparent;padding:4px 0}
-.variant-examples .reading-note{display:block;color:var(--muted);font-size:.91rem}
+.example-section>.spread{align-items:center;flex-wrap:wrap;gap:2px 8px;margin-bottom:3px}
+.example-section>.spread strong{margin-bottom:0}
+.example-section>.spread .row{margin-left:auto;gap:5px}
+.example-section .text-action{min-height:38px;font-size:.88rem;gap:3px}
+.example-section [aria-expanded=true]>svg{transform:rotate(180deg)}
+.example-section>.sub{margin-top:3px}
+.example-section .caption-terms,.variant-examples>.caption-tools .caption-terms{background:transparent;padding:4px 0}
+.example-section .reading-note,.variant-examples .reading-note{display:block;color:var(--muted);font-size:.91rem}
 .caption-tools>.spread{align-items:center;flex-wrap:nowrap}
 .caption-tools .text-action{gap:5px;color:var(--strong);min-height:38px;font-size:.89rem}
 .caption-tools [aria-expanded=true]>svg:last-child{transform:rotate(180deg)}

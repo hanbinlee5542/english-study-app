@@ -183,6 +183,13 @@ export function Detail({item,close}:{item:Item,close:()=>void}){
  </Dialog>
 }
 
+function keepReadingButtonVisible(dialog:HTMLDialogElement,button:HTMLButtonElement){
+ const {top,bottom,height}=button.getBoundingClientRect(),bounds=dialog.getBoundingClientRect()
+ const start=dialog.querySelector('header')?.getBoundingClientRect().bottom??bounds.top
+ if(top<start-1||height>bounds.bottom-start)dialog.scrollTop+=Math.floor(top-start)-5
+ else if(bottom>bounds.bottom+1)dialog.scrollTop+=Math.ceil(bottom-bounds.bottom)+5
+}
+
 function WordSheet({item,position,close,inspect,editing,setEditing}:DetailEntry&{
  close:()=>void,inspect:(other:Item,position:ReadingPosition)=>void,editing:Meta|null,setEditing:(meta:Meta|null)=>void
 }){
@@ -201,13 +208,28 @@ function WordSheet({item,position,close,inspect,editing,setEditing}:DetailEntry&
    const opener=Array.from(sheet.querySelectorAll<HTMLButtonElement>('button[data-lookup]')).find(b=>b.dataset.lookup===position.lookup)
    opener?.focus({preventScroll:true})
    dialog.scrollTop=position.scroll
-   if(opener){
-    const {top,bottom}=opener.getBoundingClientRect(),bounds=dialog.getBoundingClientRect()
-    const start=dialog.querySelector('header')?.getBoundingClientRect().bottom??bounds.top
-    if(top<start-1)dialog.scrollTop+=Math.floor(top-start)-5
-    else if(bottom>bounds.bottom+1)dialog.scrollTop+=Math.ceil(bottom-bounds.bottom)+5
-   }
+   if(opener)keepReadingButtonVisible(dialog,opener)
  },[position])
+ useLayoutEffect(()=>{
+   const sheet=body.current,dialog=sheet?.closest('dialog')
+   if(!sheet||!dialog)return
+   // A zoom change or rotation can move a focused word under the sticky
+   // header. Expanding a section or scrolling manually should not pull it back.
+   const metrics=()=>[dialog.clientWidth,dialog.clientHeight,getComputedStyle(sheet).fontSize].join('|')
+   let previous=metrics()
+   const observer=new ResizeObserver(()=>{
+    const next=metrics()
+    if(next===previous)return
+    previous=next
+    const focused=document.activeElement
+    if(dialog.open&&focused instanceof HTMLButtonElement&&sheet.contains(focused)){
+     keepReadingButtonVisible(dialog,focused)
+    }
+   })
+   observer.observe(sheet)
+   observer.observe(dialog)
+   return ()=>observer.disconnect()
+ },[editing])
  const {profile:p,progress,changeMeta,start,route}=useApp()
  const m=p.meta[item.id]??emptyMeta()
  const stored=savedItem(item,m)

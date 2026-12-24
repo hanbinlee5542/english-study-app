@@ -6,7 +6,7 @@ import {relatedTo} from '../domain/relations'
 import {homophones,matchingHomophone} from '../domain/catalog'
 import {exampleRuns} from '../domain/hints'
 import {inSense} from '../domain/senses'
-import {notation,tokensOf,wordLinks,type WordLink} from '../content/reading'
+import {notation,sentenceReading,tokensOf,wordLinks,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
 import {silence} from '../voice'
@@ -92,23 +92,24 @@ function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup
  </div></div>
 }
 
-type VariantView={index:number,open:boolean,token:string}
-export type ReadingPosition={token:string,lookup:string,scroll:number,variant?:VariantView}
-type VariantReader={view:VariantView,change:(next:VariantView)=>void,lookup:Lookup}
+type ReaderView={index:number,open:boolean,token:string}
+export type ReadingPosition={token:string,lookup:string,scroll:number,variant?:ReaderView,sample?:ReaderView}
+type SentenceReader={view:ReaderView,change:(next:ReaderView)=>void,lookup:Lookup}
 export function Explanation({item,expanded=false,onInspect,position,preferred=0}:{item:Item,expanded?:boolean,preferred?:number,onInspect?:(other:Item,position:ReadingPosition)=>void,position?:ReadingPosition}){
  const [open,setOpen]=useState(expanded)
  const [selected,select]=useState(position?.token??'')
- const [variant,setVariant]=useState<VariantView>(position?.variant??{index:preferred,open:false,token:''})
+ const [variant,setVariant]=useState<ReaderView>(position?.variant??{index:preferred,open:false,token:''})
+ const [sample,setSample]=useState<ReaderView>(position?.sample??{index:0,open:false,token:''})
  const {setOverlay,bank}=useApp()
- const opener=(alternate:boolean):Lookup=>other=>{
-  const key=(alternate?'variant|':'')+other.id+'|'+other.ko
+ const opener=(prefix=''):Lookup=>other=>{
+  const key=prefix+other.id+'|'+other.ko
   return {'data-lookup':key,onClick:event=>{
     silence()
-    if(onInspect)onInspect(other,{variant,token:selected,lookup:key,scroll:event.currentTarget.closest('dialog')?.scrollTop??0})
+    if(onInspect)onInspect(other,{variant,sample,token:selected,lookup:key,scroll:event.currentTarget.closest('dialog')?.scrollTop??0})
     else setOverlay({type:'detail',item:other})
   }}
  }
- const lookup=opener(false)
+ const lookup=opener()
  const links=relatedTo(item)
  function relations(title:string,list?:Item[]){
   if(!list?.length)return null
@@ -138,10 +139,10 @@ export function Explanation({item,expanded=false,onInspect,position,preferred=0}
      <span lang="en">{phrase.en}</span><ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/>
     </button><Listen phrase={phrase.en}/></div><p className="sub">{phrase.ko}</p>
    </div>}
-   {item.example&&<div><strong>예문</strong><div className="row"><ExampleText item={item}/><Listen phrase={item.example}/></div><p className="sub">{item.exampleKo}</p></div>}
+   {item.example&&<ExampleSection item={item} en={item.example} reader={{view:sample,change:setSample,lookup:opener('sample|')}}/>}
    {item.related&&<p><strong>관련 표현</strong>{item.related}</p>}
    {item.alt?.length?item.level>=3?
-    <SentenceExamples item={item} examples={item.alt.map(en=>[en])} reader={{view:variant,change:setVariant,lookup:opener(true)}}/>:
+    <SentenceExamples item={item} examples={item.alt.map(en=>[en])} reader={{view:variant,change:setVariant,lookup:opener('variant|')}}/>:
     <p><strong>{item.level===1?'함께 인정하는 표기':'이렇게도 말해요'}</strong>{item.alt.join(' · ')}</p>:null}
    {otherSenses.length<3&&otherSenses.map(s=><div key={s.ko} className="other-sense">
       <button type="button" className="text-action accent" aria-label={s.ko+' 뜻 상세 보기'} {...lookup(inSense(item,s.ko))}>{s.pos} · {s.context||s.topic}<ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/></button>
@@ -181,12 +182,31 @@ export function Explanation({item,expanded=false,onInspect,position,preferred=0}
  </div>
 }
 
-function CaptionTerms({item,en,reader}:{item:Item,en:string,reader?:VariantReader}){
+function ExampleSection({item,en,reader}:{item:Item,en:string,reader:SentenceReader}){
+ const panel=useId()
+ const reading=sentenceReading(item,en)
+ const {open}=reader.view
+ const useful=reading.links.length+reading.notes.length>0
+ return <section className="example-section" aria-label="예문">
+  <div className="spread">
+   <strong>예문</strong>
+   <div className="row">
+    {useful&&<button type="button" className="text-action accent" aria-expanded={open} aria-controls={panel}
+      aria-label={open?'예문 단어 접기':'예문 단어 보기'} onClick={()=>reader.change({...reader.view,open:!open,token:''})}>
+     단어 {open?'접기':'보기'}<ChevronDown size={15}/>
+    </button>}
+    <Listen phrase={en} label="예문 듣기"/>
+   </div>
+  </div>
+  <ExampleText item={item}/>
+  {item.exampleKo&&<p className="sub">{item.exampleKo}</p>}
+  <div hidden={!open} id={panel}>{useful&&open&&<CaptionTerms reading={reading} reader={reader}/>}</div>
+ </section>
+}
+
+function CaptionTerms({reading:{links,notes},reader}:{reading:ReturnType<typeof sentenceReading>,reader?:SentenceReader}){
  const {setOverlay}=useApp()
  const [selected,select]=useState('')
- // An alternative can have a different verb, sense or tense from its model.
- const links=wordLinks({...item,pattern:undefined,en})
- const notes=notation(en)
  const lookup:Lookup=other=>({'data-lookup':other.id+'|'+other.ko,onClick:()=>{
    silence()
    setOverlay({type:'detail',item:other})
@@ -199,7 +219,7 @@ function CaptionTerms({item,en,reader}:{item:Item,en:string,reader?:VariantReade
  </div>
 }
 
-function CaptionTools({item,en,title,reader}:{item:Item,en:string,title:string,reader?:VariantReader}){
+function CaptionTools({item,en,title,reader}:{item:Item,en:string,title:string,reader?:SentenceReader}){
  const [show,setShow]=useState(false)
  const open=reader?.view.open??show
  const toggle=()=>reader?reader.change({...reader.view,open:!open,token:''}):setShow(!show)
@@ -213,12 +233,12 @@ function CaptionTools({item,en,title,reader}:{item:Item,en:string,title:string,r
    <Listen key={en} phrase={en} label={title+' 듣기'}/>
   </div>
   <div id={panel} hidden={!open}>
-   {open&&<CaptionTerms key={en} item={item} en={en} reader={reader}/>}
+   {open&&<CaptionTerms key={en} reading={sentenceReading(item,en)} reader={reader}/>}
   </div>
  </div>
 }
 
-function SentenceExamples({item,examples,reader}:{item:Item,examples:([string]|Description)[],reader?:VariantReader}){
+function SentenceExamples({item,examples,reader}:{item:Item,examples:([string]|Description)[],reader?:SentenceReader}){
  const [current,setCurrent]=useState(0)
  const position=Math.min(reader?.view.index??current,examples.length-1)
  const [en,ko]=examples[position]

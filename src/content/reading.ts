@@ -179,3 +179,11 @@ export function wordLinks(item:Item):WordLink[]{
  }
  return [...result.values()]
 }
+// Example sentences and alternative answers can use a completely different
+// construction from the target. Read them without the original drill's slots.
+export function sentenceReading(item:Item,en:string){
+ const links=wordLinks({...item,level:3,pattern:undefined,en}).filter(link=>
+  link.grammar||link.item.id!==item.id&&!link.choices?.some(choice=>choice.id===item.id)
+ )
+ return {links,notes:notation(en)}
+}

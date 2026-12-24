@@ -331,13 +331,14 @@ it('C02, F04, C06 verifies bilingual examples against the learner dictionary and
   if(entries.every(s=>s.example&&s.exampleKo))spellings++
   else missingByGrade[word.grade]++
   for(const sense of entries){
+   if(sense.grade<=3&&(!sense.example?.trim()||!sense.exampleKo?.trim()))throw Error('Missing beginner example '+word.en+' / '+sense.ko)
    if(!sense.example&&!sense.exampleKo)continue
    if(!sense.example||!sense.exampleKo)throw Error('Incomplete bilingual example '+word.en)
    pairs.add(sense.example.toLowerCase().trim()+'\t'+sense.exampleKo.trim())
   }
  }
  expect(report).toEqual({spellings,pairs:pairs.size,missingByGrade})
- expect(missingByGrade.slice(0,3)).toEqual([0,0,0])
+ expect(missingByGrade.slice(0,4)).toEqual([0,0,0,0])
  expect(findWord('toilet')?.related).toContain("Where's the restroom?")
  expect(inSense(findWord('toilet')!,'변기').related).toBeFalsy()
  for(const file of readdirSync('content/examples').filter(f=>f.endsWith('.txt'))){
@@ -584,6 +585,19 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
    formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss)
   expect(registered,lemma+' '+gloss).toBe(true)
  }
+ expect(word('This is a legal term.','legal')).toEqual(['법률의'])
+ expect(word('Is it legal to park here?', 'legal')).toEqual(['합법적인'])
+ expect(word('She wore an engagement ring.','engagement')).toEqual(['약혼'])
+ expect(word('We support civic engagement.','engagement')).toEqual(['참여'])
+ expect(word('The education minister spoke.','minister')).toEqual(['장관'])
+ expect(word('The minister preached.','minister')).toEqual(['목사'])
+ expect(word("She's our team captain.",'captain')).toEqual(['주장'])
+ expect(word('I spoke to the captain of the ship.','captain')).toEqual(['선장'])
+ expect(word('The captain announced our flight time.','captain')).toEqual(['기장'])
+ expect(word('He is a captain in the army.','captain')).toEqual(['대위'])
+ expect(word('The local authorities responded.','authorities')).toEqual(['당국'])
+ expect(word('They live in the country.','country')).toEqual(['시골'])
+ expect(word('She listens to country music.','country')).toEqual(['컨트리 음악'])
  expect(word('Take a step back.','step')).toEqual(['걸음'])
  expect(word('The kids sat on the front steps.','steps')).toEqual(['계단'])
  expect(word('Please step aside.','step')).toEqual(['발을 내딛다'])

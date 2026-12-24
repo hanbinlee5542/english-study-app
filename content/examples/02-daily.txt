@@ -24,7 +24,7 @@ grandmother grandfather|My grandmother and grandfather live by the sea.|할머�
 aunt uncle come|My aunt and uncle will come for dinner.|이모와 이모부가 저녁을 먹으러 오실 거예요.|aunt는 부모님의 여자 형제나 삼촌의 배우자를 가리킬 수 있어요.
 husband wife together|The husband and wife work together.|그 부부는 함께 일해요.
 person only|Only one person knows the answer.|딱 한 사람만 답을 알아요.|일상에서는 여러 사람을 가리킬 때 people을 써요.
-people different country:countries|I met people from different countries.|여러 나라에서 온 사람들을 만났어요.
+people different|I met people from different countries.|여러 나라에서 온 사람들을 만났어요.
 neighbor:neighbors know|Do you know your neighbors?|이웃들을 아세요?
 guest:guests wait:waiting inside|Our guests are waiting inside.|손님들이 안에서 기다리고 계세요.
 number|Pick a number from one to ten.|1부터 10까지 숫자 하나를 골라 보세요.

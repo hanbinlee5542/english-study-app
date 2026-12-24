@@ -11,25 +11,25 @@
   "byGrade": [
     247,
     860,
-    1498,
-    1587,
+    1500,
+    1585,
     1340,
     891,
     334
   ],
   "contextual": {
-    "words": 795,
-    "meanings": 1993
+    "words": 813,
+    "meanings": 2032
   },
   "missingPhonetics": 0,
   "examples": {
-    "spellings": 4413,
-    "pairs": 4859,
+    "spellings": 4625,
+    "pairs": 5090,
     "missingByGrade": [
       0,
       0,
       0,
-      212,
+      0,
       1230,
       849,
       333

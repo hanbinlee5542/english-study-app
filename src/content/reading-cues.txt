@@ -1234,3 +1234,42 @@ hot|뜨거운|@ apple cider;tea/coffee/soup is @;tea/coffee/soup is too @
 cold|차가운|milk/drink/coffee/water is @
 cold|감기|with a @ this;with a @ $
 time|시간|how little @;the @ to;the next @;at the same @
+country|나라|which/what/another/foreign/own/my/your/our/different @;@ in europe/asia
+country|시골|live/lives/lived/living/stay in the @;a @ road/lane;move/moved to the @
+country|컨트리 음악|@ music/singer/song/songs
+identity|정체성|part of my/your/his/her @;sense of @;cultural/national @
+identity|신원|confirm/verify/prove your/my/his/her/their @;proof of @;@ card/check
+territory|영토|country's/foreign/national @
+territory|영역|mark/marks/marked/defend its/their @
+minister|장관|education/health/foreign/finance/environment @;@ of education/health/finance
+minister|목사|church @;@ gave a short sermon;@ preached
+authority|권한|the @ to;under the @ of
+authority|당국|local/health/transport @;contact/notify the @
+captain|대위|army @;@ in the army
+captain|선장|ship's/boat's/sea @;@ of the ship/boat/ferry;@ welcomed the passengers aboard the ship
+captain|주장|team/soccer/basketball @;@ of the team;@ scored
+captain|기장|@ announced our/the flight;airline @
+guard|경비원|security/prison/night @
+guard|지키다|to @ the;officers/soldiers @;@ the gate/door/entrance
+spirit|정신|team/community/school @;@ of cooperation
+spirit|영혼|sailor's @;evil/ancestral @
+charity|자선 단체|a/local/registered @;@ that helps
+charity|자선|money for @;donate * to @;for @ $
+priest|사제|catholic/parish @;@ welcomed us at the church
+priest|제사장|high @;@ led a ceremony
+legal|법률의|@ advice/term/terms/services/help/system/action/fees
+legal|합법적인|it @ to;is/was @ in
+engagement|참여|civic/community/public/student @
+engagement|약혼|@ ring/party;announced their @;our @ party
+native|토박이의|@ language/tongue/speaker/speakers
+native|자생하는|@ plants/plant/trees/species;flower/tree/plant is @ to
+religious|종교의|@ ceremonies/ceremony/festival/holidays/freedom/beliefs
+religious|독실한|deeply/very @;@ family
+foundation|재단|charitable/local/private @;@ paid for;@ awarded
+foundation|기초|lay/laid the @;@ for the house;strong/solid @
+allowance|수당|travel/housing/meal @
+allowance|용돈|saved my @;weekly @
+adopt|입양하다|@ a/the dog/cat/child/puppy/baby;@ children
+adopt|채택하다|@ a/the new approach/policy/system;@ this plan/method
+fundraiser|모금 행사|holding/hold/held/organize a @;@ for the library
+fundraiser|모금 활동가|as a @;professional @

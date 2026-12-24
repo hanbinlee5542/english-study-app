@@ -174,7 +174,8 @@ export function Learn(){
   <aside className="stack panel-side">
    <section className="paper pad stack">
     <div className="spread"><h2 ref={settingsTitle} tabIndex={-1}>학습 설정</h2><button className="text-action" onClick={()=>{setUndo(undefined);changePrefs({config:initialConfig});setOwnSize(false);go('learn')}}>초기화</button></div>
-    <div className="stack tight"><h3>문제 수</h3>
+    <div className="stack tight">
+    <div className="row spread"><h3>문제 수</h3><small>출제 가능 {pool.length.toLocaleString('ko-KR')}개</small></div>
     <div className="chips">{[5,10,20,0].map(n=><button key={n} aria-pressed={!ownSize&&c.size===n} onClick={()=>{setOwnSize(false);change({size:n})}}>{n?n+'개':<><InfinityIcon size={16}/>무제한</>}</button>)}
     <button aria-pressed={ownSize} onClick={()=>{setOwnSize(true);setSize(String(c.size||10));change({size:c.size||10})}}>직접 입력</button></div>
     {ownSize&&<input min={1} max={200} type="number" placeholder="1~200" aria-label="문제 수" value={sizeValue} onChange={e=>{setSize(e.target.value);if(+e.target.value>0&&+e.target.value<=200&&Number.isInteger(+e.target.value))change({size:+e.target.value})}}/>}

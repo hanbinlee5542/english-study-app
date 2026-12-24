@@ -3,7 +3,7 @@ import { ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Paus
 import {useApp,useStudyTimer} from '../app'
 import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
 import {summarize,independent} from '../domain/progress'
-import {grades,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
+import {grades,gradeLabels,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
 import {blankPrompt} from '../domain/blank'
 import {asWords} from '../domain/grade'
 import {hintsFor,maskedExample} from '../domain/hints'
@@ -232,6 +232,28 @@ function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Que
   </div>}
  </div>
 }
+function AssessmentResult({s,log}:{s:Session,log:ReturnType<typeof recordsFor>}){
+ const {profile:{prefs},changePrefs,go}=useApp()
+ const done=log.length>=s.total
+ const previous=prefs.assessed
+ const manual=prefs.config.grade
+ const current=done&&previous===s.estimate&&prefs.assessedAt===s.finished
+ function recommend(){
+   changePrefs({config:{...prefs.config,grade:null}})
+   go('learn')
+ }
+ return <>
+  <strong className="score">{done?grades[s.estimate]:previous===null?'미완료':grades[previous]+' 유지'}</strong>
+  {done&&<p>{gradeLabels[s.estimate]} 어휘 · {log.length}문제 중 {log.filter(independent).length}개 정답</p>}
+  {!done&&<p>{s.total}문제 중 {log.length}문제를 풀었어요. {previous===null?'모두 풀어야 어휘 수준을 확인할 수 있어요.':'이전에 완료한 진단 결과를 유지해요.'}</p>}
+  {done&&<p className="sub">단어 이해만 측정한 참고 등급이에요. 듣기와 말하기 실력은 평가하지 않았어요.</p>}
+  {current&&(manual===null?<p className="sub">자동 추천에 이 결과를 사용할게요.</p>:<div className="stack tight">
+    <small>직접 선택한 어휘 수준은 {grades[manual]}예요. 자동 추천을 켜면 이번 진단 결과를 사용해요.</small>
+    <button className="secondary" onClick={recommend}>진단 결과로 자동 추천 받기</button>
+  </div>)}
+ </>
+}
+
 export function Results(){
  const {route,profile:p,go,items,start}=useApp()
  const s=Object.hasOwn(p.sessions,route.id)?p.sessions[route.id]:undefined
@@ -247,7 +269,7 @@ export function Results(){
    <section className="exercise paper results stack">
     <CircleCheck size={52}/>
     <h1>{test?log.length>=s.total?'진단을 마쳤어요':'진단을 종료했어요':'학습을 마쳤어요!'}</h1>
-    {test?<><strong className="score">{log.length>=s.total?grades[s.estimate]:'결과 유지'}</strong><p>총 {log.length}문제 중 {log.filter(independent).length}개 정답</p><p className="sub">단어 이해만 측정한 참고 등급이에요. 공식 인증 시험 결과와는 다를 수 있어요.</p></>:<>
+    {test?<AssessmentResult s={s} log={log}/>:<>
       <p className="sub">첫 시도 정답률</p>
       <strong className="score">{stats.rate===null?'기록 없음':stats.rate+'%'}</strong>
       <div className="score-grid">{[['무힌트 정답',stats.correct+' / '+stats.eligible],['힌트 사용',stats.hinted],['직접 확인',stats.manual],['재도전 성공',stats.fixed],['미해결',stats.unresolved.length]].map(([k,v])=><span key={k}>{k}<strong>{v}</strong></span>)}</div>

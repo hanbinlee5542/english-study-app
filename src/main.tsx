@@ -10,7 +10,7 @@ import { readLocal,emptyHead,downloadFile } from './storage/db'
 import { currentUser, forgetErasedAccount,localAccount,watchStartupAccount } from './storage/cloud'
 import {prepareLessons,type MissingContent} from './content/startup'
 import { MergeNotice } from './ui/Cloud'
-import { initialProfile, fullDate } from './domain/model'
+import { initialProfile, fullDate, grades } from './domain/model'
 import { Home } from './ui/Home'
 import { Dialog,LinkRow } from './ui/primitives'
 import {Reminders} from './ui/Reminders'
@@ -40,7 +40,8 @@ function Brand(){
  return <a className="brand" href="#home"><img src="./mark.svg" alt="" width={36} height={36}/>Dayling</a>
 }
 function Shell({children}:{children:ReactNode}){
- const {route,profile,go,setOverlay,time,online,cloud,temporary,saveError}=useApp()
+ const {route,profile,go,setOverlay,time,online,cloud,temporary,saveError,active,progress}=useApp()
+ const firstVisit=route.page==='home'&&profile.prefs.assessed===null&&profile.prefs.config.grade===null&&!active.length&&!progress.all.length
  const standalone=window.matchMedia('(display-mode: standalone)').matches
  return <div className="shell">
   <aside className="rail">
@@ -56,7 +57,10 @@ function Shell({children}:{children:ReactNode}){
   <main className={'main page-'+route.page}>
     <header className="top">
      <Brand/>
-     <h1>{titles[route.page]}</h1>
+     {firstVisit?<div className="welcome-title">
+      <h1>{titles[route.page]}</h1>
+      <button className="text-action accent" aria-haspopup="dialog" onClick={()=>setOverlay({type:'diagnosis'})}><GraduationCap size={18}/>실력 진단</button>
+     </div>:<h1>{titles[route.page]}</h1>}
      <div className="tools">{!online&&<span className="offline"><WifiOff size={16}/>오프라인</span>}
       <span className="header-date"><CalendarDays size={17}/>{fullDate(time)}</span>
       <button className="icon settings" onClick={()=>go('settings')} title="설정" aria-label="설정"><Settings size={21}/></button>
@@ -71,7 +75,9 @@ let installPrompt:InstallPrompt|undefined
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e as InstallPrompt})
 window.addEventListener('appinstalled',()=>{installPrompt=undefined})
 function Overlay(){
- const {overlay,setOverlay,profile,changePrefs,diagnose,go}=useApp()
+ const {overlay,setOverlay,profile,changePrefs,diagnose,go,active}=useApp()
+ const assessment=active.find(s=>s.mode==='test')
+ const manual=profile.prefs.config.grade
  const [goal,setGoal]=useState(String(profile.prefs.goal))
  const close=()=>setOverlay(null)
  if(!overlay)return null
@@ -94,8 +100,10 @@ function Overlay(){
    <p className="sub">설치 메뉴가 보이지 않는 환경에서도 웹으로 학습할 수 있어요.</p>
   </div></Dialog>
  case 'diagnosis':return <Dialog title="어휘 실력 확인" close={close}>
-  <p>14개의 단어를 풀면 답에 따라 난이도가 달라져요. 결과는 추천 학습에 반영되며, 중간에 멈춰도 이전 결과는 유지돼요.</p>
-  <LinkRow icon={<GraduationCap/>} heading="진단 시작하기" note="약 3분 · 어휘 영역 참고 등급" onClick={diagnose}/>
+  <p>단어 14문제를 풀면서 답에 따라 다음 문제의 난이도가 달라져요. 모두 풀면 어휘 수준을 추정해 드려요.</p>
+  <p className="sub">{manual!==null?'직접 선택한 '+grades[manual]+' 수준은 진단 후에도 유지돼요.':profile.prefs.assessed!==null?'다시 진단하는 동안에는 기존 '+grades[profile.prefs.assessed]+' 결과가 유지돼요.':'진단을 건너뛰고 바로 학습해도 돼요.'}</p>
+  {assessment?<LinkRow icon={<GraduationCap/>} heading="진단 이어서 하기" note={assessment.total+'문제 중 '+assessment.cursor+'문제 완료'} onClick={()=>go('study',assessment.id)}/>:
+   <LinkRow icon={<GraduationCap/>} heading="진단 시작하기" note="약 3분 · 어휘 영역 참고 등급" onClick={diagnose}/>}
   <LinkRow icon={<SlidersHorizontal/>} heading="수준 직접 선택" onClick={()=>{close();go('learn','settings')}}/>
   <LinkRow icon={<CirclePlay/>} heading="나중에 하기" onClick={close}/>
  </Dialog>

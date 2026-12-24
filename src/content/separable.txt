@@ -45,3 +45,4 @@ leave out||it;them;onion;onions;tomato;tomatoes;cilantro;pepper;peppers;garlic;c
 throw away||it;them;trash;food;leftovers;box;boxes;bag;bags;paper;papers;bottle;bottles;receipt;receipts;ticket;tickets;old one;old ones;bread;milk;can;cans;carton;peel;peels;scraps;wrapper;wrappers;package;packaging
 hold back||me;you;him;her;us;them;people;students;children;progress;growth
 fill up||tank;glass;cup;bottle;container;car;van;box;bag;it;them
+sum up||it;them;this;that;discussion;idea;ideas;issue;main points;meeting;argument;story

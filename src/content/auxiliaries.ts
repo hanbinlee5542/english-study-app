@@ -67,7 +67,26 @@ function precedingModal(words:string[],index:number){
  return {modal,start}
 }
 
-export type Auxiliary={name:string,lemma:string,end:number,start?:number,skip?:number}
+const habitualSubjects=new Set('dad mom mother father sister brother parents friends teacher family kids children aunt uncle grandparents grandma grandpa'.split(' '))
+const prepositions=new Set('access according accustomed addition adjacent allergic approach close closer compared contrary dedicated due equivalent exposure forward key listen listening listened next opposed opposition prior related reply respond response similar solution thanks'.split(' '))
+const travelVerbs=new Set('go goes going went gone get gets got getting walk walks walked walking bike bikes biked biking ride rides rode riding drive drives drove driving run runs ran running commute commutes commuted commuting way back heading head heads headed return returned returns returning travel traveled travelled travelling traveling'.split(' '))
+const places=new Set('work school class bed camp church court practice jail market town college office'.split(' '))
+
+// "to" can introduce an action or a destination. A dictionary verb alone
+// cannot distinguish "go to work" from "plan to work".
+function infinitiveEnd(words:string[],i:number){
+ const before=words[i-1]
+ if(prepositions.has(before))return
+ const n=afterAdverbs(words,i+1)
+ const verb=words[n]
+ if(!verb)return
+ if(places.has(verb)&&travelVerbs.has(before)&&!['on','with','for','as','through'].includes(words[n+1]))return
+ if(before==='start'&&verb==='finish'&&words[i-2]==='from')return
+ if((verb==='account'&&words[n+1]==='for')||(verb==='sum'&&words[n+1]==='up'))return n+1
+ if(base(verb))return n
+}
+
+export type Auxiliary={name:string,lemma:string,end:number,start?:number,skip?:number[]}
 // Mark only the supporting verb. The main verb, subject and adverbs remain searchable.
 export function auxiliaryAt(words:string[],i:number,expansion?:string,question=false):Auxiliary|undefined{
  const w=words[i]
@@ -76,17 +95,28 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
  const form=rest?.at(negative?-2:-1)??w
  const next=words[i+1]
  if(!next)return
+ if(form==='to'){
+  const end=infinitiveEnd(words,i)
+  if(end!==undefined)return {name:'부정사',lemma:'to',end}
+  return
+ }
+ if(form==='used'&&next==='to'&&(!i||subjects.has(words[i-1])||habitualSubjects.has(words[i-1])||words[i-1]==='never'||words[i+2]==='be')){
+  const end=infinitiveEnd(words,i+1)
+  if(end!==undefined||!words[i+2])return {name:'예전의 습관과 상태',lemma:'use',end:end??i+1,skip:[i+1]}
+ }
  if(['am','is','are','was','were','be'].includes(form)){
   const past=form==='was'||form==='were'
   if(next==='there'&&question&&form!=='be'&&(!i||questionStart.has(words[i-1])))
-   return {name:'존재 표현',lemma:'be',end:i+1,skip:i+1}
+   return {name:'존재 표현',lemma:'be',end:i+1,skip:[i+1]}
   const inverted=form==='be'?undefined:afterQuestionSubject(words,i,question,n=>passive.has(words[n])||ongoing(words[n])||inMotion(words,n,n-1))
   const n=inverted??afterAdverbs(words,i+1)
   const verb=words[n]
-  if(verb==='being'&&passive.has(words[n+1]))return {name:'진행 수동태',lemma:'be',end:n+1,skip:n}
-  if(passive.has(verb)&&!(verb==='used'&&words[n+1]==='to'))return {name:'수동태',lemma:'be',end:n}
+  if(verb==='being'&&passive.has(words[n+1]))return {name:'진행 수동태',lemma:'be',end:n+1,skip:[n]}
+  if(verb==='used'&&words[n+1]==='to'&&infinitiveEnd(words,n+1)===undefined)
+   return {name:'익숙해지는 과정',lemma:'be',end:n+1,skip:[n,n+1]}
+  if(passive.has(verb))return {name:'수동태',lemma:'be',end:n}
   if(form==='be')return
-  if(verb==='going'&&words[n+1]==='to'&&base(words[n+2]))return {name:past?'과거의 계획':'미래 표현',lemma:'be',end:n+1,skip:n+1}
+  if(verb==='going'&&words[n+1]==='to'&&infinitiveEnd(words,n+1)!==undefined)return {name:past?'과거의 계획':'미래 표현',lemma:'be',end:n+1,skip:[n,n+1]}
   if(verb==='being'&&words[n+1]==='able'&&words[n+2]==='to')return {name:'동명사',lemma:'be',end:n+2}
   const preference=words[0]==='what'&&words[3]==='most'&&
    (words[1]==='helped'||['enjoy','enjoys','love','loves','like','likes','miss','misses'].includes(words[2]))
@@ -107,8 +137,8 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
   if(subjects.has(next)&&base(words[n]))return {name:'일반동사 의문문',lemma:'do',end:n}
  }
  if(!['have','has','had','having'].includes(form))return
- if(next==='to'&&base(words[i+2]))return {name:'의무와 필요',lemma:'have',end:i+2,skip:i+1}
- if(next==='yet'&&words[i+2]==='to'&&base(words[i+3]))return {name:'아직 하지 않은 일',lemma:'have',end:i+3,skip:i+2}
+ if(next==='to'&&base(words[i+2]))return {name:'의무와 필요',lemma:'have',end:i+2,skip:[i+1]}
+ if(next==='yet'&&words[i+2]==='to'&&base(words[i+3]))return {name:'아직 하지 않은 일',lemma:'have',end:i+3,skip:[i+2]}
  if(form==='having')return i===0&&completed(words,i+1)?{name:'완료 분사구문',lemma:'have',end:i+1}:undefined
  const conditional=i===0&&form==='had'&&words.some(w=>['would','could','might'].includes(w))&&!words.includes('if')
  if(conditional&&next==='the'&&formCandidates(words[i+2]??'').some(item=>item.pos==='명사')){
@@ -123,14 +153,14 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
  const prior=precedingModal(words,i)
  const contracted=rest&&modalPerfect.has(rest[0])?rest[0]:undefined
  const modal=form==='have'?modalPerfect.get(contracted??prior.modal):undefined
- if(modal)return {name:modal,lemma:'have',start:contracted?i:prior.start,end:n,skip:words[n]==='been'?n:undefined}
+ if(modal)return {name:modal,lemma:'have',start:contracted?i:prior.start,end:n,skip:words[n]==='been'?[n]:undefined}
  if(form==='have'&&prior.modal==='to')return
  const past=form==='had'
  if(words[n]==='been'){
   const main=afterAdverbs(words,n+1)
-  if(ongoing(words[main]))return {name:past?'과거완료진행':'현재완료진행',lemma:'have',end:main,skip:n}
-  if(passive.has(words[main]))return {name:'완료 수동태',lemma:'have',end:main,skip:n}
+  if(ongoing(words[main]))return {name:past?'과거완료진행':'현재완료진행',lemma:'have',end:main,skip:[n]}
+  if(passive.has(words[main]))return {name:'완료 수동태',lemma:'have',end:main,skip:[n]}
  }
  const name=past?'과거완료':inverted&&next==='you'&&words[i+2]==='ever'?'경험을 묻는 현재완료':'현재완료'
- return {name,lemma:'have',end:n,skip:words[n]==='been'?n:undefined}
+ return {name,lemma:'have',end:n,skip:words[n]==='been'?[n]:undefined}
 }

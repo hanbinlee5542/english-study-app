@@ -830,7 +830,7 @@ it('F04 links auxiliary constructions to the grammar of this sentence and keeps 
   ['What time does boarding start?', 'does boarding start','일반동사 의문문','start'],
   ['Did your friends arrive?', 'Did your friends arrive','일반동사 의문문','arrive'],
   ['Are photos allowed inside?', 'Are photos allowed','수동태','allow'],
-  ['Are we allowed to park here?', 'Are we allowed','수동태','allow'],
+  ['Are we allowed inside?', 'Are we allowed','수동태','allow'],
   ['Is the bus moving toward us?', 'Is the bus moving','현재진행형','move'],
   ['Was your sister waiting?', 'Was your sister waiting','과거진행형','wait'],
   ['I had experienced back pain.', 'had experienced','과거완료','experience'],
@@ -886,6 +886,48 @@ it('F04 links auxiliary constructions to the grammar of this sentence and keeps 
   expect(links.some(l=>l.token==='there'),line).toBe(false)
  }
 })
+it('F04 distinguishes actions, destinations, takeout and past habits without hiding the main verb',()=>{
+ const inspect=(en:string)=>wordLinks({id:'user-grammar',en,ko:'',topic:'일상',level:5,grade:3})
+ const grammar=(en:string)=>inspect(en).filter(l=>l.grammar).map(l=>[l.token,l.grammar])
+ for(const [line,token,verb] of [
+  ['We need to pay now.','to pay','pay'],
+  ['I want to go.','to go','go'],
+  ['We have a chance to go.','to go','go'],
+  ['I try to really listen.','to really listen','listen'],
+  ['I plan to work tomorrow.','to work','work'],
+  ['She ran to catch a flight.','to catch','catch'],
+  ['I need to account for the cost.','to account for','account for'],
+  ['Try to sum up the discussion.','to sum up','sum up']
+ ]){
+  const links=inspect(line)
+  expect(grammar(line),line).toEqual([[token,'부정사']])
+  expect(links.some(l=>!l.grammar&&l.item.en===verb),line).toBe(true)
+  expect(links.some(l=>l.item.en==='to'&&!l.grammar),line).toBe(false)
+ }
+ for(const line of ['I bike to work.','I go to school.','We drove to the airport.','Access to clean water matters.','I listen to music.','We read it from start to finish.']){
+  const links=inspect(line)
+  expect(links.some(l=>!l.grammar&&l.item.en==='to'),line).toBe(true)
+  expect(links.some(l=>l.grammar==='부정사'),line).toBe(false)
+ }
+ expect(grammar('Are we allowed to park here?')).toEqual([['Are we allowed','수동태'],['to park','부정사']])
+ expect(grammar('I used to drive.')).toEqual([['used to drive','예전의 습관과 상태']])
+ expect(grammar('My father used to live here.')).toEqual([['used to live','예전의 습관과 상태']])
+ expect(grammar('I used to.')).toEqual([['used to','예전의 습관과 상태']])
+ expect(grammar("I'm used to driving.")).toEqual([["I'm used to",'익숙해지는 과정']])
+ expect(grammar('This knife is used to slice bread.')).toEqual([['is used','수동태'],['to slice','부정사']])
+ expect(grammar('I am going to work.')).toEqual([['am going','현재진행형']])
+ expect(grammar('I am going to visit them.')).toEqual([['am going to','미래 표현']])
+ expect(inspect('I am going to visit them.').map(l=>l.token)).not.toContain('going')
+ for(const line of ['Can I get this to go?','To go, please.','Can I get a hot chocolate to go?']){
+  expect(inspect(line).some(l=>l.item.en==='to go'&&l.item.ko==='포장해서'),line).toBe(true)
+ }
+ const orders=baseItems.filter(i=>i.pattern==='menu-to-go')
+ expect(orders.length).toBeGreaterThan(75)
+ for(const order of orders)expect(wordLinks(order).some(l=>l.item.en.endsWith('to go')&&!l.grammar),order.en).toBe(true)
+ expect(inspect('She summed it up.').some(l=>l.item.en==='sum up'&&l.token==='summed it up')).toBe(true)
+ expect(inspect('We will be able to help.').some(l=>l.item.en==='be able to')).toBe(true)
+})
+
 it('F04 opens the correct lemma in recurring contexts without guessing an unresolved sense',()=>{
  const word=(en:string,raw:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'}).filter(w=>w.token===raw&&!w.ambiguous).map(w=>w.item.ko)
  for(const {lemma,gloss} of cueEntries){

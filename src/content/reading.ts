@@ -100,7 +100,8 @@ export function wordLinks(item:Item):WordLink[]{
   const key=choices?'?'+token.toLowerCase():word.id+'|'+word.ko
   if(!result.has(key))result.set(key,{item:word,token,ambiguous:!!choices,choices})
  }
- let particle=-1,helper=-1
+ let particle=-1
+ const helpers=new Set<number>()
  for(let index=0;index<words.length;index++){
   if(index===particle)continue
   const word=words[index]
@@ -124,7 +125,7 @@ export function wordLinks(item:Item):WordLink[]{
    continue
   }
   if(action&&index>=action.offset&&index<action.offset+action.skip)continue
-  if(index===helper)continue
+  if(helpers.has(index))continue
   if(index!==action?.offset){
    const role=auxiliaryAt(words,index,expanded.get(token),question)
    if(role){
@@ -133,7 +134,7 @@ export function wordLinks(item:Item):WordLink[]{
      const cue=raw.slice(role.start??index,role.end+1).join(' ')
      const key='!'+role.name+'|'+cue.toLowerCase()
      result.set(key,{item:entry,token:cue,ambiguous:false,grammar:role.name})
-     helper=role.skip??-1
+     if(role.skip)for(const helper of role.skip)helpers.add(helper)
      continue
     }
    }

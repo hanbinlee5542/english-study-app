@@ -17,12 +17,20 @@ export const phraseMatches=(word:string)=>expressionIndex.get(word)
 // ("a little café") or when "right" identifies the correct choice.
 const smallThings=new Set('boy girl baby kid child dog cat bird puppy kitten brother sister cafe café restaurant town village shop store park house cabin hotel room garden boat car box book bag bottle table chair problem gift island'.split(' '))
 const correctChoices=new Set('line bus train platform flight ferry route road page floor team list website form channel day date'.split(' '))
+const takeoutItems=new Set('coffee tea bagel soda order food drink drinks meal brew cappuccino chocolate espresso honey lemonade milkshake latte americano bowl bread brownie burger burrito cake cheese cheeseburger cheesecake cider cookie cream croissant curry dinner dumplings fries fruit juice milk muffin noodles omelet parfait pie pizza platter potato punch ramen rice rings roll salad sampler sandwich scone shake smoothie soup spaghetti taco tart toast vegetables water wrap'.split(' '))
+function takeout(words:string[],i:number){
+ if(words[i+2]&&words[i+2]!=='please')return false
+ if(!i||takeoutItems.has(words[i-1]))return true
+ // A chance to go and a request to pack a meal have different meanings.
+ return ['get','have','take','order','like'].includes(words[i-2])&&['this','that','these','those','it','them'].includes(words[i-1])
+}
 export function adjacentExpression(words:string[],index:number){
  return phraseMatches(words[index])?.find(({entry,parts})=>{
   if(!parts.every((word,n)=>word===words[index+n]))return false
   const next=words[index+parts.length]
   if(entry.en==='a little'&&smallThings.has(next))return false
   if(entry.en==='on the right'&&correctChoices.has(next))return false
+  if(entry.en==='to go'&&!takeout(words,index))return false
   return true
  })
 }

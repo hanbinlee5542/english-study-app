@@ -66,6 +66,7 @@ export default `
 항목|phrase:board-game lesson:club-chess lesson:hobby-board
 
 @음식|카페와 음료
+항목|phrase:to-go
 단어|regular=일반적인
 단어|take=곁들여_마시다 taste=맛,맛이_나다
 항목|lesson:cafe-sweet lesson:cafe-decaf lesson:cafe-cup lesson:cafe-to-go lesson:cafe-iced lesson:cafe-milk lesson:cafe-straw lesson:cafe-wait lesson:cafe-charge lesson:cafe-syrup
@@ -85,6 +86,7 @@ export default `
 문구|milk-tea fruit-punch hot-cider strawberry-shake
 항목|phrase:hot-chocolate phrase:cold-brew phrase:would-like lesson:food-water lesson:food-cold lesson:food-juice lesson:food-tea lesson:meal-water lesson:meal-tea lesson:meal-juice lesson:meal-ice lesson:meal-bottle
 @음식|식사와 주문
+항목|phrase:to-go
 단어|regular=일반적인 check=계산서
 단어|hold=자리를_잡아_두다 pass=건네다
 항목|phrase:lobster-roll phrase:medium-rare phrase:set-menu
@@ -318,6 +320,7 @@ export default `
 항목|lesson:neighbor-parking
 
 @학교|영어와 글쓰기
+항목|phrase:sum-up
 항목|phrase:question-mark phrase:exclamation-point phrase:quotation-mark phrase:capital-letter phrase:active-voice phrase:passive-voice phrase:past-participle phrase:present-participle
 단어|vowel consonant pronoun plural singular dictation uppercase lowercase rhyme apostrophe
 단어|semicolon hyphen slash prefix suffix synonym antonym comparative superlative infinitive
@@ -415,6 +418,7 @@ export default `
 항목|phrase:log-in phrase:log-out phrase:dark-mode phrase:airplane-mode phrase:pop-up phrase:have-a-signal lesson:design-mode
 
 @직장|회의와 발표
+항목|phrase:sum-up phrase:be-able-to
 단어|member=회원 disagree=동의하지_않다
 단어|meeting team presentation purpose agenda schedule=일정 time=시간 discuss=상의하다 discussion opinion point=요점 agree
 단어|prepare report=보고서 idea plan=계획하다,계획 share=공유하다 suggest question=질문 note=필기 attend arrange=준비하다,마련하다 listen speak

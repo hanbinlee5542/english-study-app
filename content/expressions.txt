@@ -366,3 +366,6 @@
 2|일상|how long|얼마나 오래/얼마나 길게/얼마나/얼마 동안|How long will you be away?|얼마나 오래 자리를 비울 거예요?|시간이나 길이가 어느 정도인지 물을 때 써요.
 1|여행|how far|얼마나 멀리/얼마나 먼/거리가 얼마나/얼마나 멀어요|How far is the airport from here?|공항은 여기서 얼마나 멀어요?|거리나 이동한 정도를 물을 때 써요.
 2|일상|on the right track|올바른 방향으로 가는/제대로 하고 있는/바른 방향으로 가는/옳은 방향으로 가는|Are we on the right track?|우리 제대로 하고 있는 거 맞아요?|지금 하는 일이 잘되어 가는지 물을 때 비유적으로 써요.
+1|음식|to go|포장해서/포장으로/포장/가져갈/가지고 갈/테이크아웃으로|Could I get this to go?|이거 포장해 주시겠어요?|미국에서 매장 밖으로 가져갈 음식을 주문할 때 음식이나 음료 뒤에 붙여요. 가고 싶다고 말하는 want to go와 구별하세요.
+2|일상|be able to|~할 수 있다/할 수 있다/할 수 있는/할 수 있게 되다|Will you be able to join us?|함께할 수 있겠어요?|조동사 뒤에서는 can을 겹쳐 쓰지 않고 be able to와 동사원형을 써요. 과거에 실제로 해낸 일에는 was able to도 잘 어울려요.|am able to;is able to;are able to;was able to;were able to;I'm able to;you're able to;we're able to;they're able to;she's able to;he's able to;it's able to;been able to;being able to
+3|학교|sum up|요약하다/간추리다/정리하다/요점을 정리하다|Could you sum up the main points?|핵심 내용을 요약해 주시겠어요?|긴 설명에서 중요한 내용만 뽑아 짧게 말할 때 써요. it처럼 짧은 대명사는 sum it up처럼 가운데 넣어요.|sums up;summed up;summing up

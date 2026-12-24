@@ -4,11 +4,12 @@ import { useApp } from '../app'
 import { emptyMeta, grades,levels,topics,mastery,skills,taskLabel, type Meta,type Item,type Task } from '../domain/model'
 import { nextLabel,summarize } from '../domain/progress'
 import {shuffle} from '../domain/plan'
-import {libraryMatches,matchedExcerpt,matchingLabel} from '../domain/library'
+import {folderCounts,folderName,masteryState,libraryMatches,matchedExcerpt,matchingLabel} from '../domain/library'
 import {formCandidates} from '../content/forms'
 import {expressionAt} from '../content/anchors'
 import {bookmark,favoriteChange,inSense,savedItem} from '../domain/senses'
 import {Grammar} from './Grammar'
+import {Folders} from './Folders'
 import {Organize} from './Organize'
 import {tagNames} from '../storage/organize'
 import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
@@ -41,17 +42,18 @@ export function Words(){
  }).sort((a,b)=>p.meta[b.id].updated-p.meta[a.id].updated),[p.meta,items])
  const all=tab===1
  const source=useMemo(()=>all?bank.map(i=>i.senses?savedItem(i,p.meta[i.id]):i):saved,[all,bank,saved,p.meta])
- const folders=useMemo(()=>[...new Set(saved.map(i=>p.meta[i.id].folder))],[p.meta,saved])
+ const counts=useMemo(()=>folderCounts(saved,p.meta,progress.states),[saved,p.meta,progress.states])
+ const folders=useMemo(()=>Array.from(counts.folders.keys()),[counts])
  const tags=useMemo(()=>[...new Set(saved.flatMap(i=>p.meta[i.id].tags))],[p.meta,saved])
  const folder=folders.includes(folderFilter)?folderFilter:''
  const tag=tags.includes(tagFilter)?tagFilter:''
- const activeFilters=[topic,grade===null?'':grades[grade],level?'Lv. '+level:'',folder,tag?'#'+tag:'',hide?'암기 완료 숨김':''].filter(Boolean)
+ const activeFilters=[topic,grade===null?'':grades[grade],level?'Lv. '+level:'',all?folder:'',tag?'#'+tag:'',hide?'암기 완료 숨김':''].filter(Boolean)
  const advanced=activeFilters.length>0
- const constrained=!!(advanced||kind||favorite)
- const state=(id:string)=>p.meta[id]?.manual??progress.states.get(id)??0
+ const constrained=!!(advanced||folder||kind||favorite)
+ const state=(id:string)=>masteryState(id,p.meta,progress.states)
  const filtered=useMemo(()=>isGrammar?[]:source.filter(i=>{
   const m=p.meta[i.id]
-  return (!folder||m?.folder===folder)&&(!tag||m?.tags.includes(tag))&&(!hide||state(i.id)<4)&&
+  return (!folder||m?.saved&&folderName(m)===folder)&&(!tag||m?.tags.includes(tag))&&(!hide||state(i.id)<4)&&
    (!kind||(kind===3?i.level>=3:i.level===kind))&&(!level||i.level===level)&&(!favorite||m?.favorite)
  }),[source,p.meta,progress.states,folder,tag,hide,kind,level,favorite,isGrammar])
  const forms=useMemo(()=>{
@@ -70,8 +72,8 @@ export function Words(){
   const selected=shuffle(list.filter(i=>i.ko.trim())).slice(0,10)
   start('단어장 학습',selected.map((item,index)=>({item,type:index%2===0?'choice':item.level<3?'spelling':'order'})))
  }
- function clearAdvanced(){
-  setMax(25);setFolder('');setTag('');setHide(false)
+ function clearAdvanced(keepFolder=false){
+  setMax(25);if(!keepFolder)setFolder('');setTag('');setHide(false)
   setTopic('');setGrade(null);setLevel(0)
  }
  function clearFilters(){clearAdvanced();setKind(0);setFavorite(false);setExamples(false)}
@@ -88,6 +90,7 @@ export function Words(){
    <section className="paper pad stack">
      <div className="tabs" role="group" aria-label="자료 범위">{tabs.map((label,i)=><button aria-pressed={i===tab} onClick={()=>switchTab(i)} key={label}>{label}</button>)}</div>
      <div className="stack tight">
+     {tab===0&&folders.length>0&&<Folders {...counts} folder={folder} select={name=>{setFolder(name);setMax(25)}}/>}
      <div className="row filters">
       <div className="search"><Search size={18}/><input type="search" aria-label="단어장 검색" placeholder={isGrammar?'문법, 영어 단어, 예문 검색':'영어, 뜻, 메모 검색'} value={query} onChange={e=>{setQuery(e.target.value);setExamples(false);setMax(25)}}/></div>
       {!isGrammar&&<button aria-expanded={filter} className={'minor'+(advanced?' applied':'')} onClick={()=>setFilter(!filter)}><Filter size={17}/>필터</button>}
@@ -98,7 +101,7 @@ export function Words(){
        <Star size={16} fill={favorite?'currentColor':'none'}/><span>즐겨찾기</span>
       </button>
      </div>}
-     {!filter&&advanced&&<button className="text-action active-filter" onClick={clearAdvanced} aria-label={activeFilters.join(', ')+' 필터 해제'}>
+     {!filter&&advanced&&<button className="text-action active-filter" onClick={()=>clearAdvanced(!all)} aria-label={activeFilters.join(', ')+' 필터 해제'}>
        <span>{activeFilters.join(' · ')}</span><X size={15}/>
      </button>}
      </div>
@@ -113,9 +116,9 @@ export function Words(){
      </div>}
      {isGrammar?<Grammar query={query}/>:list.length?<><div className="spread wrap">
       <div className="library-summary">
-       <strong>{!matches.direct.length?'예문·해설 검색 결과':folder||(!all?'저장한 표현':query?'검색 결과':'전체 자료')} {list.length.toLocaleString('ko-KR')}개</strong>
+       <strong>{!matches.direct.length?'예문·해설 검색 결과':query?'검색 결과':folder||(!all?'저장한 표현':'전체 자료')} {list.length.toLocaleString('ko-KR')}개</strong>
        {!all&&<button className="text-action accent" onClick={()=>setModal('organize')}><Pencil size={15}/>선택 편집</button>}
-       {!!complete&&<small>암기 완료 {complete.toLocaleString('ko-KR')}개</small>}
+       {!!complete&&(all||!!query||advanced||!!kind||favorite)&&<small>암기 완료 {complete.toLocaleString('ko-KR')}개</small>}
        {!!matches.direct.length&&!!matches.examples.length&&<button className="text-action accent" aria-pressed={examples} onClick={()=>{setExamples(!examples);setMax(25)}}>
         예문·해설 {matches.examples.length.toLocaleString('ko-KR')}개 {examples?'제외':'포함'}
        </button>}
@@ -135,7 +138,7 @@ export function Words(){
         <strong lang="en">{m?.favorite&&<Star size={15} color="#ecaa34" fill="#ffbc46"/>}{item.en}</strong>
         <span>{item.ko||'뜻을 추가해 주세요'}{match&&<span className="match-label"> · {match}</span>}</span>
         {excerpt&&<small className="match-excerpt">{excerpt}</small>}
-        <small>{m?.saved?m.folder:item.topic} · {mastery[state(item.id)]} {m?.tags.map(t=>' #'+t)}</small>
+        <small>{m?.saved?folderName(m):item.topic} · {mastery[state(item.id)]} {m?.tags.map(t=>' #'+t)}</small>
        </button>
        <div className="row entry-tools"><Listen phrase={item.en}/><Save item={item}/></div>
       </div>

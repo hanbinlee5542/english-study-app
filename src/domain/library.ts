@@ -103,3 +103,26 @@ export function matchingLabel(item:Item,query:string,forms:Item[]){
  if(alias)return alias
  if(forms.some(f=>f.id===item.id&&f.ko===item.ko))return query.trim()
 }
+
+export type FolderCount={total:number,unseen:number,complete:number}
+export const folderName=(meta:Meta)=>meta.folder.trim()||'기본'
+export const masteryState=(id:string,meta:Record<string,Meta>,states:Map<string,number>)=>meta[id]?.manual??states.get(id)??0
+export function folderCounts(items:Pick<Item,'id'>[],meta:Record<string,Meta>,states:Map<string,number>){
+ const empty=():FolderCount=>({total:0,unseen:0,complete:0})
+ const folders=new Map<string,FolderCount>()
+ const total=empty()
+ for(const {id} of items){
+  const m=meta[id]
+  if(!m?.saved||m.deleted)continue
+  const name=folderName(m)
+  const count=folders.get(name)??empty()
+  const state=masteryState(id,meta,states)
+  for(const row of [count,total]){
+   row.total++
+   if(!state)row.unseen++
+   if(state>=4)row.complete++
+  }
+  folders.set(name,count)
+ }
+ return {folders,total}
+}

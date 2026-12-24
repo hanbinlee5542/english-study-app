@@ -1,5 +1,5 @@
 import {it,expect} from 'vitest'
-import {searchLibrary} from '../src/domain/library'
+import {folderCounts,searchLibrary} from '../src/domain/library'
 import {emptyMeta, type Item} from '../src/domain/model'
 
 it('C03 prioritizes exact terms, keeps separate fields separate, and refreshes edited notes',()=>{
@@ -18,4 +18,15 @@ it('C03 prioritizes exact terms, keeps separate fields separate, and refreshes e
  meta.x={...meta.x,memo:'에스프레소'}
  expect(search('로스팅')).toEqual([])
  expect(search('에스프레소')).toEqual(['x'])
+})
+
+it('C03 counts actual saved items by folder, with explicit mastery choices taking precedence',()=>{
+ const saved={...emptyMeta(),saved:true}
+ const meta={a:saved,b:{...saved,manual:0},c:{...saved,manual:4},d:{...saved,folder:'출근길'},e:{...saved,saved:false,manual:5},f:{...saved,deleted:true},g:{...saved,manual:5}}
+ const items=['a','b','c','d','e','f','missing'].map(id=>({id}))
+ const {total,folders}=folderCounts(items,meta,new Map([['a',5],['b',4],['c',1],['d',2]]))
+ expect(total).toEqual({total:4,unseen:1,complete:2})
+ expect(folders.size).toBe(2)
+ expect(folders.get('기본')).toEqual({total:3,unseen:1,complete:2})
+ expect(folders.get('출근길')).toEqual({total:1,unseen:0,complete:0})
 })

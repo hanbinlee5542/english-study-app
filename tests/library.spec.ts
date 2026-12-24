@@ -1,5 +1,6 @@
 import {test,expect,type Page} from '@playwright/test'
 import {readFile} from 'node:fs/promises'
+import {initialProfile,emptyMeta} from '../src/domain/model'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
 const field=(p:Page,name:string)=>p.getByLabel(name,{exact:true})
 async function add(page:Page){
@@ -681,4 +682,52 @@ test('F04, C06 — open ambiguous meanings by the word and restore the reader, s
  await expect(opener).toBeFocused()
  await page.keyboard.press('Escape')
  await expect(detail).toHaveCount(0)
+})
+
+test('C03 — folder progress includes long-term memory and changes lists without losing the current query',async({page})=>{
+ await page.setViewportSize({width:320,height:735})
+ const p=initialProfile()
+ const meta={...emptyMeta(),saved:true,folder:'아침 공부'}
+ p.meta['base-coffee']={...meta,manual:5,updated:50}
+ p.meta['base-i-like-coffee']={...meta,updated:60}
+ p.meta['base-bank']={...meta,manual:4,saved:false}
+ for(let i=1;i<=27;i++){
+  const id='user-part-'+i
+  p.meta[id]={...meta,folder:i===27?'Weekend Club':'표현 모음 '+i,custom:{id,en:'custom '+i,ko:'직접 만든 표현 '+i,topic:'내 자료',level:2,grade:1}}
+ }
+ await page.goto('/#settings')
+ await page.locator('input[type=file]').setInputFiles({name:'folders.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(p))})
+ await button(page,'복원하기').click()
+ await page.getByRole('link',{name:'단어장',exact:true}).click()
+ const folders=button(page,'폴더별 진도 보기')
+ const dialog=page.getByRole('dialog',{name:'폴더별 진도'})
+ await expect(folders).toContainText('폴더 28개')
+ await expect(folders).toContainText('암기 완료 1 / 29개')
+ await field(page,'단어장 검색').fill('coffee')
+ await folders.click()
+ await expect(dialog.locator('.folder-row')).toHaveCount(26)
+ const morning=dialog.getByRole('button',{name:/아침 공부/})
+ await expect(morning).toContainText('암기 완료 1 / 2개 · 미학습 1개')
+ await page.screenshot({path:'.local/folders320.png',animations:'disabled',scale:'css'})
+ await button(page,'폴더 더 보기 · 3개 남음').click()
+ await expect(dialog.locator('.folder-row')).toHaveCount(29)
+ await field(page,'폴더 검색').fill('ｗｅｅｋｅｎｄ')
+ await expect(dialog.locator('.folder-row')).toHaveCount(1)
+ await dialog.getByRole('button',{name:/Weekend Club/}).click()
+ await expect(field(page,'단어장 검색')).toHaveValue('coffee')
+ await expect(page.locator('.entry-main')).toHaveCount(0)
+ await folders.click()
+ await morning.click()
+ await expect(page.locator('.entry-main')).toHaveCount(2)
+ await expect(folders).toContainText('암기 완료 1 / 2개')
+ await page.screenshot({path:'.local/folder-items320.png',animations:'disabled',scale:'css'})
+ await button(page,'필터').click()
+ await page.getByRole('switch',{name:'암기 완료 숨기기'}).check()
+ await expect(page.locator('.entry-main')).toHaveCount(1)
+ await expect(folders).toContainText('암기 완료 1 / 2개')
+ await page.evaluate(()=>{document.documentElement.style.fontSize='200%'})
+ await folders.click()
+ await expect(morning).toHaveAttribute('aria-pressed','true')
+ expect(await dialog.evaluate(el=>el.scrollWidth-el.clientWidth)).toBeLessThanOrEqual(1)
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(321)
 })

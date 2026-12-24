@@ -71,8 +71,12 @@ export function indexPhrases(bank:Item[]){
  for(const matches of expressionIndex.values())matches.sort((a,b)=>b.parts.length-a.parts.length)
  // Pair a short expression with a complete sentence from the same situation.
  const examples=new Map<Item,Item>()
+ // A menu noun has no verb action, but it has its own short order in
+ // the same situation. Reuse the existing lesson and its translation.
+ const orders=new Map(bank.filter(i=>i.pattern==='order-phrase'&&i.slot).map(i=>[i.slot,i]))
  for(const sentence of bank){
-   const phrase=phraseFor(sentence)
+   const order=sentence.pattern==='order-please'&&sentence.slot?orders.get(sentence.slot):undefined
+   const phrase=order&&order.grade===sentence.grade?order:phraseFor(sentence)
    if(!phrase||phrase.example||sentence.level>5)continue
    const previous=examples.get(phrase)
    if(!previous||sentence.level<previous.level||sentence.level===previous.level&&sentence.en.length<previous.en.length)examples.set(phrase,sentence)

@@ -157,7 +157,9 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .example-section [aria-expanded=true]>svg{transform:rotate(180deg)}
 .example-section>.sub{margin-top:3px}
 .example-section .caption-terms,.variant-examples>.caption-tools .caption-terms{background:transparent;padding:4px 0}
-.example-section .reading-note,.variant-examples .reading-note{display:block;color:var(--muted);font-size:.91rem}
+.caption-terms .reading-note{display:flex;gap:8px;color:var(--muted);font-size:.91rem}
+.caption-terms .reading-note>span{min-width:0;overflow-wrap:anywhere}
+.caption-terms .reading-note>button{flex-shrink:0}
 .caption-tools>.spread{align-items:center;flex-wrap:nowrap}
 .caption-tools .text-action{gap:5px;color:var(--strong);min-height:44px;font-size:.89rem}
 .caption-tools [aria-expanded=true]>svg:last-child{transform:rotate(180deg)}

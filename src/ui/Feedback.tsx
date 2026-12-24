@@ -164,7 +164,13 @@ export function Explanation({item,panel,onInspect,position,preferred=0}:{item:It
  const words=tokensOf(item.en).filter(Boolean)
  const found=open?wordLinks(item):[]
  const phrase=phraseFor(item)
- const notes=open?notation(item.en):[]
+ // Move a shared note beside the sentence being read. Closing the
+ // example or changing alternatives restores the main explanation.
+ const expandedNotes=open?[
+  ...sample.open&&item.example?notation(item.example):[],
+  ...variant.open&&item.level>=3&&item.alt?.length?notation(item.alt[Math.min(variant.index,item.alt.length-1)]):[]
+ ]:[]
+ const notes=open?notation(item.en).filter(n=>!expandedNotes.some(e=>e.short.toLowerCase()===n.short.toLowerCase()&&e.long===n.long)):[]
  const variants=variantsOf(item)
  const grammar=open?grammarFor(item):undefined
  const chunked=!!item.chunks
@@ -228,17 +234,22 @@ export function Explanation({item,panel,onInspect,position,preferred=0}:{item:It
    </div>}
    {!panel&&chunks}
    {item.literal&&<p><strong>직역</strong>{item.literal}</p>}
-   {!!notes.length&&<div><strong>표현 풀어 읽기</strong>{notes.map(({short,long})=>{
-    const translated=/[가-힣]/.test(long)
-    return <div className="spread reading-note" key={short+' '+long}>
-     <span><span lang="en">{short}</span> → <span lang={translated?'ko':'en'}>{long}</span></span>
-     <Listen phrase={translated?short:long}/>
-    </div>
-   })}</div>}
+   {!!notes.length&&<div><strong>표현 풀어 읽기</strong><ReadingNotes notes={notes}/></div>}
    {!panel&&terms}
    {!item.tip&&!grammar&&!item.example&&!item.related&&!links&&!chunked&&words.length===1&&<p>이 표현을 저장하고 나만의 예문과 메모를 추가해 보세요.</p>}
   </div>}
  </div>
+}
+
+function ReadingNotes({notes}:{notes:ReturnType<typeof notation>}){
+ return notes.map(({short,long})=>{
+  const translated=/[가-힣]/.test(long)
+  const spoken=translated?short:long
+  return <div className="spread reading-note" key={short+' '+long}>
+   <span><span lang="en">{short}</span> → <span lang={translated?'ko':'en'}>{long}</span></span>
+   <Listen phrase={spoken} label={spoken+' 표현 듣기'}/>
+  </div>
+ })
 }
 
 function ExampleSection({item,en,reader}:{item:Item,en:string,reader:SentenceReader}){
@@ -271,7 +282,7 @@ function CaptionTerms({reading:{links,notes},reader}:{reading:ReturnType<typeof 
    setOverlay({type:'detail',item:other})
  }})
  return <div className="explain-body caption-terms stack tight">
-   {notes.map(note=><div className="reading-note" key={note.short}><span lang="en">{note.short}</span> → <span lang={/[가-힣]/.test(note.long)?'ko':'en'}>{note.long}</span></div>)}
+   <ReadingNotes notes={notes}/>
    {!!links.length&&<DictionaryLinks links={links} lookup={reader?.lookup??lookup} selected={reader?.view.token??selected}
      select={token=>reader?reader.change({...reader.view,token}):select(token)}/>}
    {!links.length&&!notes.length&&<small>이 문장에서 연결할 수 있는 단어가 없어요.</small>}

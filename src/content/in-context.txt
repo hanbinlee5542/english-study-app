@@ -2078,3 +2078,25 @@ crew|선원들|the @ lowered a lifeboat
 lower|내리다|crew @=lowered a lifeboat
 miss|빠지다|he @=missed a week of school
 have|시간이 남아 있다|we @ an hour before our connecting flight
+if|~인지|do you know @ i can still order
+for|~을|i'm still waiting @;while we wait @ the others
+to|~에|@ my order $
+me|나에게|could you get @;^ remind @ to
+us|우리에게|bringing @
+other|다른 사람들|wait for the @=others
+from|~에서|get home @ work
+walk|산책시키다|while i @ the dog
+fold|개다|@ the laundry
+sheet|침대 시트|@=sheets before breakfast;change/changes/changed/changing the @=sheets
+change|갈다|@ the sheets
+grill|구운|@=grilled salmon dinner
+steam|찐|@=steamed dumplings
+dinner|정식|grilled salmon @
+order|1인분|an @ of shrimp fried rice;an @ of steamed dumplings
+decaf|카페인을 뺀|@ coffee
+double|두 샷을 넣은|@ espresso
+glass|잔|a @ of lemonade
+with|~을 넣은|latte @ oat milk
+with|~을 바른|bagel @ cream cheese
+coupon|쿠폰|the @ is good for
+recycling|재활용품|sort/sorts/sorted/sorting the @

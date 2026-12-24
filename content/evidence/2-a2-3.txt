@@ -149,7 +149,7 @@ base-symbol|기호|qsvSJfwd8WeN1M4s
 base-chart|도표|QjlslDvRD5wa_uX2
 base-graph|그래프|Bbiv4YDsJMgSF3qr
 base-total|합계|kdcEqY5ITVwvZ7PP
-base-total|전체의|lJuB2F74bGLkQr5s
+base-total|전체의|SAMNuwKjhRM1Amxo
 base-half|절반|waOXpr4Fe2VVyGBR
 base-quarter|사분의 일|r8u1C0GRm4j9ng3Y
 base-quarter|15분|trz8KG6GFhY8sZOj

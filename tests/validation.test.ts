@@ -619,3 +619,47 @@ it('checks A2 ordinals and historical gymnasium questions without confusing hete
  expect(inSense(word('bow'),'인사').ipa).toBe('baʊ')
  expect(inSense(word('bow'),'활').ipa).toBe('boʊ')
 })
+it('pairs the 80 A1 and A2 menu names with same-grade orders and reads every alternative as a request',()=>{
+ const patterns=(name:string)=>entries.filter(i=>i.pattern===name&&i.grade<=2)
+ const notes=patterns('order-phrase')
+ expect(notes).toHaveLength(80)
+ for(const item of notes){
+  const sample=units.get('drill:order-please:'+item.slot+'|')!
+  expect([item.grade,item.example,item.exampleKo],item.id).toEqual([sample.grade,sample.en,sample.ko])
+  const example=sentenceReading(item,item.example!)
+  expect(example.links.some(l=>l.ambiguous),item.en).toBe(false)
+  expect(example.links.find(l=>l.token==='please')?.usage?.gloss).toBe('~ 주세요')
+ }
+ const orders=patterns('menu-to-go')
+ expect(orders).toHaveLength(80)
+ for(const item of orders){
+  expect(item.alt).toHaveLength(2)
+  for(const links of [wordLinks(item),...item.alt!.map(en=>sentenceReading(item,en).links)]){
+   const verb=links.find(l=>l.token==='get'||l.token==='have')
+   expect(verb,item.id).toMatchObject({ambiguous:false,item:{ko:'주문하다'}})
+   expect(links.some(l=>l.item.en.endsWith('to go')&&!l.grammar)).toBe(true)
+  }
+ }
+ const unrelated=sentenceReading(orders[0],'Can I have some time to think?')
+ expect(unrelated.links.find(l=>l.token==='have')).not.toMatchObject({ambiguous:false,item:{ko:'주문하다'}})
+ expect(patterns('menu-offer').every(i=>i.grammar==='권유 표현')).toBe(true)
+ for(const item of patterns('order-instead')){
+  expect(sentenceReading(item,item.alt![0]).links.find(l=>l.token==='get')?.item.ko).toBe('주문하다')
+ }
+ for(const item of patterns('order-late'))expect(wordLinks(item).find(l=>l.token==='if')?.usage?.gloss).toBe('~인지')
+ for(const item of patterns('order-another'))expect(wordLinks(item).find(l=>l.token==='If')?.usage).toBeUndefined()
+})
+it('keeps the old A2 chores and ordering answers separate from later corrections',()=>{
+ const drill=(id:string)=>units.get('drill:'+id+'|')!
+ const hall=drill('chores-finish:hall')
+ const current=question(hall,'meaning',baseItems)
+ expect(hall.ko).toBe('방금 복도를 다 쓸었어요.')
+ expect(askedItem(hall,{...current,edition:undefined}).ko).toBe('방금 복도를 쓰는 걸 마쳤어요.')
+ const order=drill('order-for-friend:dumplings')
+ const now=question(order,'order',baseItems)
+ expect(order.en).toBe('I ordered a serving of steamed dumplings for my friend.')
+ expect(askedItem(order,{...now,edition:undefined}).en).toBe('I ordered an order of steamed dumplings for my friend.')
+ expect(wordLinks(drill('chores-while:fridge')).find(l=>l.token==='walk')?.usage?.gloss).toBe('산책시키다')
+ expect(wordLinks(drill('menu-while:veggie-wrap')).some(l=>l.item.ko==='포장하다')).toBe(false)
+ expect(wordLinks(drill('menu-while:veggie-wrap')).find(l=>l.token==='others')?.usage?.gloss).toBe('다른 사람들')
+})

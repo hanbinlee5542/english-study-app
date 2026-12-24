@@ -79,3 +79,101 @@ object-looking|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모�
 object-table|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
 object-help|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
 object-by|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+@5
+# 주문 표현에서 order의 반복을 피하고 음식 이름과 집안일을 자연스럽게 옮긴다.
+chores-finish|dishes|ko|방금 설거지를 하는 걸 마쳤어요.|방금 설거지를 다 했어요.
+chores-remind|dishes|ko|제가 집에 오면 설거지를 하는 걸 잊지 않게 알려 주세요.|제가 집에 오면 설거지를 해야 한다고 알려 주세요.
+chores-finish|floor|ko|방금 바닥을 물걸레로 닦는 걸 마쳤어요.|방금 물걸레로 바닥을 다 닦았어요.
+chores-remind|floor|ko|제가 집에 오면 바닥을 물걸레로 닦는 걸 잊지 않게 알려 주세요.|제가 집에 오면 바닥을 물걸레로 닦아야 한다고 알려 주세요.
+chores-finish|table|ko|방금 식탁을 치우는 걸 마쳤어요.|방금 식탁을 다 치웠어요.
+chores-remind|table|ko|제가 집에 오면 식탁을 치우는 걸 잊지 않게 알려 주세요.|제가 집에 오면 식탁을 치워야 한다고 알려 주세요.
+chores-finish|bathroom|ko|방금 욕실을 청소하는 걸 마쳤어요.|방금 욕실 청소를 마쳤어요.
+chores-remind|bathroom|ko|제가 집에 오면 욕실을 청소하는 걸 잊지 않게 알려 주세요.|제가 집에 오면 욕실을 청소해야 한다고 알려 주세요.
+chores-finish|trash|ko|방금 쓰레기를 버리는 걸 마쳤어요.|방금 쓰레기를 다 버렸어요.
+chores-remind|trash|ko|제가 집에 오면 쓰레기를 버리는 걸 잊지 않게 알려 주세요.|제가 집에 오면 쓰레기를 버려야 한다고 알려 주세요.
+chores-finish|linens|ko|방금 침대 시트를 가는 걸 마쳤어요.|방금 침대 시트를 다 갈았어요.
+chores-remind|linens|ko|제가 집에 오면 침대 시트를 가는 걸 잊지 않게 알려 주세요.|제가 집에 오면 침대 시트를 갈아야 한다고 알려 주세요.
+chores-finish|flowers|ko|방금 화분에 물을 주는 걸 마쳤어요.|방금 화분에 물을 다 줬어요.
+chores-remind|flowers|ko|제가 집에 오면 화분에 물을 주는 걸 잊지 않게 알려 주세요.|제가 집에 오면 화분에 물을 줘야 한다고 알려 주세요.
+chores-finish|bins|ko|방금 쓰레기통을 비우는 걸 마쳤어요.|방금 쓰레기통을 다 비웠어요.
+chores-remind|bins|ko|제가 집에 오면 쓰레기통을 비우는 걸 잊지 않게 알려 주세요.|제가 집에 오면 쓰레기통을 비워야 한다고 알려 주세요.
+chores-finish|fold-clothes|ko|방금 빨래를 개는 걸 마쳤어요.|방금 빨래를 다 갰어요.
+chores-remind|fold-clothes|ko|제가 집에 오면 빨래를 개는 걸 잊지 않게 알려 주세요.|제가 집에 오면 빨래를 개야 한다고 알려 주세요.
+chores-finish|hang-clothes|ko|방금 빨래를 너는 걸 마쳤어요.|방금 빨래를 다 널었어요.
+chores-remind|hang-clothes|ko|제가 집에 오면 빨래를 너는 걸 잊지 않게 알려 주세요.|제가 집에 오면 빨래를 널어야 한다고 알려 주세요.
+chores-finish|wash-towels|ko|방금 수건을 빠는 걸 마쳤어요.|방금 수건을 다 빨았어요.
+chores-remind|wash-towels|ko|제가 집에 오면 수건을 빠는 걸 잊지 않게 알려 주세요.|제가 집에 오면 수건을 빨아야 한다고 알려 주세요.
+chores-finish|beds|ko|방금 침대를 정리하는 걸 마쳤어요.|방금 침대 정리를 마쳤어요.
+chores-remind|beds|ko|제가 집에 오면 침대를 정리하는 걸 잊지 않게 알려 주세요.|제가 집에 오면 침대를 정리해야 한다고 알려 주세요.
+chores-finish|groceries|ko|방금 장을 본 물건을 정리하는 걸 마쳤어요.|방금 장 봐 온 물건을 다 정리했어요.
+chores-remind|groceries|ko|제가 집에 오면 장을 본 물건을 정리하는 걸 잊지 않게 알려 주세요.|제가 집에 오면 장 봐 온 물건을 정리해야 한다고 알려 주세요.
+chores-finish|counter|ko|방금 조리대를 닦는 걸 마쳤어요.|방금 조리대를 다 닦았어요.
+chores-remind|counter|ko|제가 집에 오면 조리대를 닦는 걸 잊지 않게 알려 주세요.|제가 집에 오면 조리대를 닦아야 한다고 알려 주세요.
+chores-finish|rug|ko|방금 진공청소기로 러그를 청소하는 걸 마쳤어요.|방금 진공청소기로 러그를 다 청소했어요.
+chores-remind|rug|ko|제가 집에 오면 진공청소기로 러그를 청소하는 걸 잊지 않게 알려 주세요.|제가 집에 오면 진공청소기로 러그를 청소해야 한다고 알려 주세요.
+chores-finish|hall|ko|방금 복도를 쓰는 걸 마쳤어요.|방금 복도를 다 쓸었어요.
+chores-remind|hall|ko|제가 집에 오면 복도를 쓰는 걸 잊지 않게 알려 주세요.|제가 집에 오면 복도를 쓸어야 한다고 알려 주세요.
+chores-finish|recycle|ko|방금 재활용품을 분류하는 걸 마쳤어요.|방금 재활용품을 다 분류했어요.
+chores-remind|recycle|ko|제가 집에 오면 재활용품을 분류하는 걸 잊지 않게 알려 주세요.|제가 집에 오면 재활용품을 분류해야 한다고 알려 주세요.
+chores-finish|patio|ko|방금 테라스를 쓰는 걸 마쳤어요.|방금 테라스를 다 쓸었어요.
+chores-remind|patio|ko|제가 집에 오면 테라스를 쓰는 걸 잊지 않게 알려 주세요.|제가 집에 오면 테라스를 쓸어야 한다고 알려 주세요.
+chores-finish|shelves|ko|방금 선반을 닦는 걸 마쳤어요.|방금 선반을 다 닦았어요.
+chores-remind|shelves|ko|제가 집에 오면 선반을 닦는 걸 잊지 않게 알려 주세요.|제가 집에 오면 선반을 닦아야 한다고 알려 주세요.
+chores-finish|fridge|ko|방금 냉장고를 정리하는 걸 마쳤어요.|방금 냉장고 정리를 마쳤어요.
+chores-remind|fridge|ko|제가 집에 오면 냉장고를 정리하는 걸 잊지 않게 알려 주세요.|제가 집에 오면 냉장고를 정리해야 한다고 알려 주세요.
+order-phrase|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-phrase|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-please|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-please|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-want|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-want|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-get|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-get|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-me|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-me|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-thanks|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-thanks|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-instead|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-instead|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-add|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-add|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-for-friend|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-for-friend|rice-shrimp dumplings|en|an order of|a serving of
+order-for-friend|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-wait|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-wait|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-late|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-late|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+order-another|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+order-another|rice-shrimp dumplings fries|en|an order of|a serving of
+order-another|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+chores-phrase|groceries|ko|장을 본 물건을|장 봐 온 물건을
+chores-please|groceries|ko|장을 본 물건을|장 봐 온 물건을
+chores-us|groceries|ko|장을 본 물건을|장 봐 온 물건을
+chores-past|groceries|ko|장을 본 물건을|장 봐 온 물건을
+chores-now|groceries|ko|장을 본 물건을|장 봐 온 물건을
+chores-later|groceries|ko|장을 본 물건을|장 봐 온 물건을
+chores-tomorrow|groceries|ko|장을 본 물건을|장 봐 온 물건을
+chores-while|groceries|ko|장을 본 물건을|장 봐 온 물건을
+chores-first|groceries|ko literal|장을 본 물건을|장 봐 온 물건을
+menu-try|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+menu-try|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+menu-here|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+menu-here|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+menu-offer|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+menu-offer|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+menu-someone|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+menu-someone|rice-shrimp dumplings|en|an order of|a serving of
+menu-someone|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+menu-to-go|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+menu-to-go|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+menu-price|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+menu-price|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+menu-nothing|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+menu-nothing|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+menu-free|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+menu-free|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+menu-change|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+menu-change|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+menu-while|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
+menu-while|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프

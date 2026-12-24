@@ -88,6 +88,10 @@ const contextPairs:[RegExp,string][]=[
  [/\bwent up(?= in May\b)/gi,'올랐다'],
  [/\btakes attendance\b/gi,'출석을 확인하다'],
  [/\bgreen onions\b/gi,'파, 쪽파'],
+ [/\bveggie wrap\b/gi,'채소를 얇은 빵에 말아 만든 음식'],
+ [/\b(?:clean|cleans|cleaned|cleaning) out(?= the fridge\b)/gi,'안을 비우고 정리하다'],
+ [/\bcoupon is (good for)\b/gi,'~을 받는 데 쓸 수 있는'],
+ [/\b(?:with|including) tax(?=\?$)/gi,'세금을 포함해서'],
  [/\bthanks to(?= a last-minute cancellation\b)/gi,'~ 덕분에'],
  [/\bsoup stock\b/gi,'육수'],
  [/\bout of(?= the bottle\b)/gi,'~에서 밖으로'],
@@ -245,6 +249,20 @@ function repeatedPart(source:Item,en:string):Repeated|undefined{
  return {action:action?{...action,offset:start}:undefined,start,end:start+phrase.length,slot:source.slot}
 }
 
+// The same menu item can be ordered with either “get” or “have”.
+// These overrides only apply to the opening of a reviewed question or
+// one of its registered answers. They never change a free example.
+function openingSense(pattern:string|undefined,word:string,index:number,reviewed:boolean){
+ if(!reviewed||index!==2)return
+ if((pattern==='order-instead'&&word==='get')||(pattern==='menu-to-go'&&word==='have'))
+  return {lemma:word,gloss:'주문하다'}
+}
+function openingUsage(pattern:string,lemma:string){
+ if(pattern==='menu-try'&&lemma==='try')return '맛보다'
+ if(['order-get','menu-to-go','order-instead'].includes(pattern)&&['can','could'].includes(lemma))return '~을 주시겠어요'
+ if(pattern==='chores-us'&&lemma==='let')return '같이 ~하자'
+}
+
 function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
  if(item.level===1)return []
  const action=repeated?.action??actionFor(item)
@@ -276,7 +294,9 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
   // Some expressions, such as "take a trip", have a helpful local reading
   // without a corresponding dictionary entry. Keep every sense selectable.
   const sameWord=!choices||choices.every(v=>v.id===word.id&&v.en===word.en)
-  const usage=at!==undefined&&sameWord?usageAt(word,token,words,at):undefined
+  const orderPlease=reviewed&&(pattern==='order-please'||pattern==='order-phrase')&&word.en==='please'
+  const context=orderPlease?'~ 주세요':reviewed&&at===0?openingUsage(pattern,word.en):undefined
+  const usage=context?{token,gloss:context}:at!==undefined&&sameWord?usageAt(word,token,words,at):undefined
   const key=(choices?'?'+token.toLowerCase():word.id+'|'+word.ko)+'|'+(usage?.gloss??'')
   if(!result.has(key))result.set(key,{item:word,token,ambiguous:!!choices,choices,usage})
  }
@@ -325,7 +345,9 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
    if(entry)result.set('!measure|'+word,{item:entry,token,ambiguous:false,grammar:'복합 형용사'})
    continue
   }
-  if(explained.has(index))continue
+  // A reviewed main verb still has its own dictionary entry when
+  // a note explains the entire phrase, e.g. “clean out the fridge”.
+  if(explained.has(index)&&index!==action?.offset)continue
   const pair=pairedSpelling(word,words[index+1])
   if(pair&&(!action||action.offset!==index&&action.offset!==index+1)){
    add(pair,token+' '+raw[++index])
@@ -344,7 +366,7 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
   // Never assume a repeated token in the frame means the same thing as the inserted one.
   const within=repeated&&index>=repeated.start&&index<repeated.end
   const assigned=within?slotRules.get(repeated.slot):inserted
-  const rule=fixed?.get(word)??(assigned?.has(word)&&words.indexOf(word)===words.lastIndexOf(word)?assigned.get(word):undefined)
+  const rule=openingSense(pattern,word,index,!!reviewed)??fixed?.get(word)??(assigned?.has(word)&&words.indexOf(word)===words.lastIndexOf(word)?assigned.get(word):undefined)
   const sense=rule?candidates.find(i=>i.en===rule.lemma&&i.ko===rule.gloss):undefined
   const selected=adjective??sense??(range?candidates.find(i=>i.ko===range.gloss):byCue(candidates,words,index))
   if(selected){add(selected,token,undefined,index);continue}
@@ -356,13 +378,17 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
 // These alternatives change only a fixed opening. All remaining words
 // keep the same role in the order, purchase or search.
 const paraphrases=new Map([
- ['order-get',['Can I get ','Could I get ']],['order-me',["I'll have ",'I will have ']],
+ ['order-instead',['Could I have ','Could I get ']],['menu-to-go',['Can I get ','Could I get ','Can I have ']],
+ ['chores-us',["Let's ",'Let us ']],['order-get',['Can I get ','Could I get ']],['order-me',["I'll have ",'I will have ']],
  ['shop-take',["I'll take ",'I will take ']],['object-find',["I can't find ",'I cannot find ']],
  ['object-help',['Can you help me find ','Could you help me find ']]
 ])
 function equivalentPattern(item:Item,en:string){
  const pair=item.pattern&&paraphrases.get(item.pattern)
- if(pair&&item.alt?.includes(en)&&item.en.startsWith(pair[0])&&en===pair[1]+item.en.slice(pair[0].length))return item.pattern
+ if(item.pattern==='order-phrase'&&item.example===en&&en.toLowerCase()===item.en.toLowerCase()+', please.')return item.pattern
+ if(!pair||!item.alt?.includes(en)||!item.en.startsWith(pair[0]))return
+ const body=item.en.slice(pair[0].length)
+ if(pair.slice(1).some(opening=>en===opening+body))return item.pattern
 }
 // Other examples and answers can use a completely different construction.
 export function sentenceReading(item:Item,en:string){

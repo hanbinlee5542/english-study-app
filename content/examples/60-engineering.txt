@@ -1,0 +1,87 @@
+inch|The shelf is an inch too wide.|선반이 딱 1인치 더 넓어서 안 들어가요.|an inch too wide는 필요한 너비보다 1인치 더 넓다는 말이에요.
+centimeter:centimeters|My son grew three centimeters this summer.|아들이 올여름에 3센티미터 컸어요.|미국식 철자는 centimeter, 영국식은 centimetre예요.
+millimeter:millimeters|This glass is five millimeters thick.|이 유리의 두께는 5밀리미터예요.|숫자와 단위 뒤에 thick을 붙여 두께를 표현해요.
+cube:cubes|Cut the cheese into small cubes.|치즈를 작은 정육면체 모양으로 썰어 주세요.|각얼음 한 개는 an ice cube라고 해요.
+cone|The paper hat looks like a cone.|종이 모자가 원뿔처럼 생겼어요.|뾰족한 아이스크림 과자도 cone이라고 불러요.
+curve|There's a sharp curve ahead.|앞에 급커브가 있어요.|완만한 곡선은 a gentle curve라고 해요.
+pyramid|We stacked the cans in a pyramid.|우리는 캔을 피라미드 모양으로 쌓았어요.
+calculation:calculations|Could you check my calculations?|제가 계산한 게 맞는지 봐 주실래요?
+triangular|I folded the paper into a triangular shape.|종이를 삼각형 모양으로 접었어요.
+rectangular|Will this rectangular table fit in the kitchen?|이 직사각형 식탁이 주방에 들어갈까요?
+halfway|Let's meet halfway between our homes.|우리 집과 너희 집의 중간쯤에서 만나자.|meet someone halfway는 의견이 다를 때 서로 조금씩 양보한다는 뜻도 있어요.
+horizontal|Draw a horizontal line across the page.|종이를 가로질러 수평선을 그어 주세요.|위아래로 뻗은 수직선은 a vertical line이라고 해요.
+diagonal|A diagonal stripe runs across the flag.|깃발을 가로지르는 대각선 줄무늬가 하나 있어요.
+cubic|The tank holds two cubic meters of water.|이 탱크에는 물이 2세제곱미터 들어가요.|넓이는 square meters, 부피는 cubic meters로 나타내요.
+diameter|The plate is twenty centimeters in diameter.|이 접시는 지름이 20센티미터예요.|지름이 얼마인지 말할 때 수치 뒤에 in diameter를 붙여요.
+radius|This circle has a radius of five inches.|이 원의 반지름은 5인치예요.|복수형은 radii예요. 반지름을 두 배로 하면 지름인 diameter가 돼요.
+circumference|How do I measure the circumference of a circle?|원의 둘레는 어떻게 재나요?|원의 중심을 가로지르는 길이는 diameter예요.
+thickness|Roll out the dough to a thickness of one inch.|반죽을 밀어 두께가 1인치가 되게 하세요.|to a thickness of 뒤에 원하는 두께를 말해요.
+cylinder|A soup can is shaped like a cylinder.|수프 통조림은 원기둥 모양이에요.
+sphere|A globe is a sphere with a map on it.|지구본은 지도 모양이 그려진 구예요.
+spiral|Draw a spiral from the center of the page.|종이 가운데에서부터 나선을 그려 보세요.
+arc|The ball flew in an arc over the fence.|공이 호를 그리며 담장 너머로 날아갔어요.|궤적을 설명할 때 in an arc라고 해요.
+midpoint|Mark the midpoint of the line segment.|선분의 중점에 표시하세요.
+perpendicular|This street is perpendicular to the river.|이 길은 강과 직각을 이뤄요.|다른 선과 직각을 이룰 때 perpendicular to를 써요. 평행할 때는 parallel to라고 해요.
+cylindrical|We keep posters in cylindrical tubes.|포스터는 원통형 통에 보관해요.
+spherical|The glass beads are almost perfectly spherical.|유리구슬이 거의 완벽한 구 모양이에요.
+strap|Can you make the strap a little shorter?|끈을 조금만 짧게 해 주실래요?|가방의 어깨끈은 a shoulder strap이라고 해요.
+underside|The price is printed on the underside of the bowl.|가격이 그릇 밑면에 인쇄되어 있어요.|바깥쪽의 아랫면을 가리킬 때 써요.
+slit|I slipped the envelope through a slit in the door.|문에 난 가느다란 틈으로 봉투를 밀어 넣었어요.
+groove|The drawer slides along a groove.|서랍이 홈을 따라 미끄러지듯 움직여요.
+notch|I had to tighten my belt by one notch.|허리띠를 한 칸 더 조여야 했어요.|홈의 간격만큼 한 단계씩 바뀔 때 one notch라고 해요.
+slant|The floor has a slight slant.|바닥이 살짝 기울어져 있어요.
+pivot|The board turns around a central pivot.|판이 가운데 회전축을 중심으로 돌아가요.
+density|We compared the density of water and oil.|우리는 물과 기름의 밀도를 비교했어요.|사람이 얼마나 빽빽하게 사는지는 population density로 표현해요.
+velocity|The graph shows the velocity of the cart over time.|이 그래프는 시간에 따른 수레의 속도를 보여 줘요.|물리에서는 방향까지 포함한 속도를 가리켜요. 빠르기만 말할 때는 speed를 써요.
+acceleration|The car's sudden acceleration surprised me.|차가 갑자기 가속해서 깜짝 놀랐어요.
+wavelength:wavelengths|Different colors of light have different wavelengths.|빛은 색에 따라 파장이 달라요.|be on the same wavelength는 서로 생각이 잘 통한다는 말이에요.
+torque|The mechanic checked the torque on each bolt.|정비사가 볼트마다 조여진 토크를 확인했어요.|물체를 돌리는 힘의 효과를 말해요.
+hollow|The tree trunk was hollow inside.|나무줄기 안쪽이 비어 있었어요.
+pointed|The kite has a long, pointed tail.|연에 길고 끝이 뾰족한 꼬리가 달려 있어요.
+lightweight|I packed a lightweight jacket for the trip.|여행 가방에 가벼운 재킷을 챙겼어요.|무게가 적게 나가도록 만든 옷이나 장비를 설명할 때 자주 써요.
+rigid|A rigid frame holds the tent in place.|단단한 골조가 텐트를 지탱해 줘요.|일정이나 규칙이 융통성 없다는 뜻으로도 써요.
+coarse|This wool feels coarse against my skin.|이 양모가 피부에 닿으니 까슬까슬해요.|강좌를 뜻하는 course와 발음이 같아요.
+intact|The box was crushed, but the vase inside was intact.|상자는 찌그러졌지만 안에 든 꽃병은 온전했어요.|손상 없이 도착했다는 말은 arrive intact예요.
+heatproof|Is this bowl heatproof?|이 그릇은 열에 강한가요?
+fireproof|The building has a fireproof door.|그 건물에는 방화문이 있어요.
+stationary|The train remained stationary for ten minutes.|열차가 10분 동안 멈춰 있었어요.|문구류를 뜻하는 stationery와 발음이 같아요. 움직이지 않는다는 뜻에는 a가 들어가요.
+steel|This pan is made of stainless steel.|이 팬은 스테인리스강으로 만들었어요.|재료를 알아볼 수 있을 때 made of를 써요.
+aluminum|The new bike has an aluminum frame.|새 자전거는 알루미늄 프레임을 써요.|미국에서는 aluminum, 영국에서는 aluminium이라고 해요.
+foil|Could you cover the dish with foil?|접시를 포일로 덮어 줄래요?|얇은 알루미늄 포일은 aluminum foil이라고 해요.
+brass|I polished the brass handles on the cabinet.|수납장에 달린 황동 손잡이를 닦았어요.|brass는 구리와 아연을 섞은 합금이에요.
+zinc|The roof is covered with sheets of zinc.|지붕이 아연판으로 덮여 있어요.
+titanium|These glasses have a thin titanium frame.|이 안경에는 얇은 티타늄 테가 달려 있어요.
+alloy|Bronze is an alloy of copper and tin.|청동은 구리와 주석을 섞은 합금이에요.|여기서는 명사라 첫 음절에 강세를 둬요.
+mesh|A fine mesh keeps insects out.|촘촘한 망이 벌레가 들어오는 걸 막아 줘요.
+adhesive|The label left some adhesive on the jar.|라벨을 떼니 병에 접착제가 좀 남았어요.
+resin|Sticky resin dripped from the pine tree.|소나무에서 끈적한 송진이 떨어졌어요.|나무에서 나오는 진이나 이를 본떠 만든 합성수지를 가리켜요.
+asphalt|The crew laid fresh asphalt on the road.|작업자들이 도로에 아스팔트를 새로 깔았어요.
+mortar|The mortar between the bricks is crumbling.|벽돌 사이의 모르타르가 부스러지고 있어요.
+slab|The tabletop is a single slab of marble.|탁자 윗면은 통대리석 판 한 장이에요.|a slab of 뒤에는 두툼하고 평평한 판의 재료를 말해요.
+debris|The storm left debris all over the street.|폭풍이 지나간 뒤 길 곳곳에 잔해가 널려 있었어요.|끝의 s는 발음하지 않아요. 보통 셀 수 없는 명사로 써요.
+ramp|Is there a ramp by the main entrance?|정문 옆에 경사로가 있나요?|휠체어용 경사로는 a wheelchair ramp라고 해요.
+canal|We rode our bikes along the canal.|우리는 운하를 따라 자전거를 탔어요.
+anchor|The boat dropped anchor near the island.|배가 섬 근처에 닻을 내렸어요.|닻을 내릴 때는 drop anchor, 올릴 때는 weigh anchor라고 해요.
+barrier|A concrete barrier separates the two lanes.|콘크리트 차단벽이 차선 두 개를 가르고 있어요.|의사소통이 어려운 원인을 가리킬 때는 a language barrier라고도 해요.
+pillar:pillars|Two stone pillars stand at the entrance.|입구에 돌기둥 두 개가 서 있어요.
+overpass|There's a bus stop under the overpass.|고가 도로 아래에 버스 정류장이 있어요.
+duct|Warm air comes through this duct.|이 통풍관을 통해 따뜻한 공기가 나와요.
+trench|The crew dug a trench for the new pipes.|작업자들이 새 배관을 묻을 도랑을 팠어요.
+moat|A wooden bridge crosses the moat around the castle.|성 주위를 두른 해자 위로 나무다리가 놓여 있어요.
+mason|A mason repaired the old brick wall.|벽돌공이 낡은 벽돌담을 수리했어요.
+blacksmith|The blacksmith made an iron gate by hand.|대장장이는 철문을 손으로 만들었어요.
+woodworker|My grandfather was a skilled woodworker.|우리 할아버지는 솜씨 좋은 목공예가셨어요.
+mill|We bought flour at a local mill.|우리는 동네 제분소에서 밀가루를 샀어요.|종이를 만드는 공장은 a paper mill이라고 해요.
+sawmill|The logs went straight to the sawmill.|통나무는 곧장 제재소로 보내졌어요.
+machinist|The machinist made a replacement part for the engine.|기계공이 엔진 교체용 부품을 만들었어요.
+forewoman|The forewoman introduced me to the rest of the crew.|여성 작업반장이 다른 작업자들에게 저를 소개해 줬어요.|성별을 구분할 필요가 없다면 supervisor라고도 해요.
+craftswoman|A local craftswoman made this wooden bowl.|이 나무 그릇은 지역의 여성 장인이 만들었어요.|성별에 관계없이 장인을 가리킬 때는 artisan이라고도 해요.
+refinery|My uncle works at an oil refinery.|삼촌은 정유 공장에서 일하세요.
+foundry|The museum used to be a foundry.|지금의 박물관 건물은 예전에 주물 공장이었어요.|금속을 녹여 틀에 부어 제품을 만드는 곳을 말해요.
+smelter|The town grew around a copper smelter.|마을은 구리 제련소 주변으로 커졌어요.|광석에서 금속을 추출하는 시설을 말해요.
+blueprint|The architect spread the blueprint across the table.|건축가가 탁자 위에 설계도를 펼쳤어요.|어떤 일을 추진하기 위한 구체적인 계획도 a blueprint라고 해요.
+chute|I dropped the towels down the laundry chute.|세탁물 투입구로 수건을 떨어뜨렸어요.|다른 층으로 물건이 미끄러져 내려가는 통로예요.
+scaffold|The painters put up a scaffold beside the house.|페인트공들이 집 옆에 작업 발판을 세웠어요.
+girder:girders|Steel girders support the bridge.|강철로 만든 보가 다리를 받치고 있어요.
+truss:trusses|The roof rests on wooden trusses.|지붕이 나무 트러스 위에 얹혀 있어요.|삼각형을 이어서 하중을 지탱하는 구조예요.
+brace|An extra brace keeps the shelf steady.|버팀대를 하나 더 대니 선반이 흔들리지 않아요.

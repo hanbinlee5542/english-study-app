@@ -1208,6 +1208,9 @@ lost|길을 잃은|get/got/getting @;@ on the way;@ in the woods/city/forest
 lost|막막한|felt/feeling/feel @ without/when/on;@ without you/her/him
 guilty|죄책감을 느끼는|feel/feeling/felt @;@ about/for
 guilty|유죄인|found him/her/them @;plead/pleaded @;@ of
+point|점|by one/two/three/# @;score one/two/three/# @;lost/lose/scored #/two/three @;@ in the game
+point|요점|main/key/whole @;the @ of the argument/article;get the @;a good @;your @ is
+pointed|끝이 뾰족한|@ nose/tail/ear/ears/teeth/stick/hat/shoes
 point|시점|reached/reach that/a @;at that/this @;at some @
 cold|추운|@ outside/today/tomorrow/tonight/yesterday;@ and windy/damp;@ weather/wind/day/winter
 hot|뜨거운|@ water/soup/drink/coffee/tea;the soup is @
@@ -1548,3 +1551,31 @@ list|나열하다|@ all the
 walk|걸어서 가는 거리|:duration @;minute's/minutes/hour's/hours @;a short @ from/to;a @ away
 walk|산책|a short/long/quick/morning/evening @;for a @;take/took a @;our/my daily @
 walk|걷다|@ down/up/across/along/through/around/to/home/into/past/toward/over/back/with/for/in/on/from/away;@ my/the/our dog;let's/to/we/i/can/you/they @
+load|하중|maximum/heavy/full @;@ on the bridge
+load|짐|a @ of boxes/wood/bricks;shed the @
+load|싣다|@ the/my/our/your truck/car/van/dishwasher;@ the boxes into;@ it into
+load|불러오다|page won't @;@ my/your/their profile;@ the/a page/file/site/website/app;site/page is @;time to @
+frequency|빈도|@ of visits/your/buses/trains/service/use;with increasing @
+frequency|주파수|radio @;what @ is;@ of the signal/wave
+gap|틈|@ in the floor/wall/fence;@ between the doors/boards/train;@ under the door
+gap|차이|pay/wage/gender/age/income/skills @;close/narrow/bridge the @;@ between rich
+gap|공백|@ in my/our/her/his schedule;@ between meetings/classes
+nickel|5센트 동전|a/one/two @;@ and a dime/quarter
+nickel|니켈|contains/contain @;@ and copper/zinc;@ ore
+solid|고체|is a @ $;a @ or a liquid;@ and liquids
+solid|단단한|frozen/froze @;@ ground/ice/rock/wall/object/food
+solid|탄탄한|@ evidence/proof/plan/foundation/record/understanding
+liquid|액체|a @;@ in the/this bottle;@ and solids;@ is flammable
+liquid|액체 상태의|@ soap/detergent/fuel/water/nitrogen/form
+base|밑부분|@ of the mountain/lamp/tower/tree;wide/heavy @;at its @
+base|근거를 두다|@ on;@ this/that/the/your/our/my decision/estimate/report/plan;@ it/this/that on
+base|베이스|first/second/third/home @;steal a @
+base|기지|military/naval/air/research @;set up a @;return to @
+strip|가늘고 긴 조각|a/thin/narrow @ of;@ of paper/tape/fabric/land;into thin @
+strip|벗겨 내다|@ the old paint/wallpaper;@ the paint/wallpaper;@ off
+foam|거품|less/more/milk/white @;@ on top
+foam|발포 고무|@ padding/mattress/rubber/insulation;lined with @;memory @
+contraction|축약형|@ of they/you/it/we/is/do;use/using/avoid @;a @ for
+contraction|수축|muscle/thermal/slight @;@ of the metal/muscle;expansion and @
+point|적립 포인트|reward/rewards/loyalty/bonus @;@ were/are about to expire;@ will expire;use/spend/redeem my/your @;earn @ for/on
+point|도형의 점|@ where the lines;mark/plot the/a @;@ on the graph

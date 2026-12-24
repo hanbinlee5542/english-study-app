@@ -255,3 +255,4 @@ condominium condo
 cockroach roach
 list listing
 heat heating
+point pointed

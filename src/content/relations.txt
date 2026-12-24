@@ -50,7 +50,7 @@ thick / thin
 heavy / light:가벼운
 empty:비어_있는 / full
 hard:단단한 / soft
-smooth / rough
+smooth / rough coarse
 deep / shallow
 tight / loose
 sharp / dull
@@ -349,3 +349,6 @@ renovate remodel
 spotless clean:깨끗한
 rail:난간 railing
 rent:빌리다 lease:임차하다
+lightweight light:가벼운
+horizontal / vertical
+rigid / flexible

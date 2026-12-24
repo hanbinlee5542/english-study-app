@@ -536,3 +536,18 @@ rusty rustier rustiest
 squeaky squeakier squeakiest
 @noun
 heating
+radius radii
+forewoman forewomen
+craftswoman craftswomen
+debris
+asphalt
+steel
+aluminum
+brass
+zinc
+titanium
+torque
+@degree
+coarse coarser coarsest
+@verb
+strip strips stripped stripping

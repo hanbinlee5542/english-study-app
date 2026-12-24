@@ -196,12 +196,14 @@ it('C04, C06 groups irregular forms, keeps exact headwords and rejects ambiguous
   expect(findWord(singular+'s')).toBeUndefined()
  }
  for(const [base,...forms] of [
+   ['radius','radii'],['craftswoman','craftswomen'],['forewoman','forewomen'],['centimeter','centimetres'],['millimeter','millimetres'],
    ['ox','oxen'],['tug','tugged','tugging'],['wag','wagged','wagging'],['pet','petted','petting'],['sneak','sneaked','snuck'],
    ['hoof','hooves','hoofs'],['cactus','cacti','cactuses'],['volcano','volcanoes','volcanos'],['buffalo','buffaloes','buffalos'],
  ]){
   for(const word of forms)expect(findWord(word)?.en,word).toBe(base)
   expect(extractForms([base,...forms].map(w=>[w,''])).map(([w])=>w)).toEqual([base])
  }
+ expect(findWord('debrises')).toBeUndefined()
  expect(findWord('wrote')?.en).toBe('write')
  expect(findWord('bought')?.en).toBe('buy')
  expect(findWord('glasses')?.ko).toBe('안경')
@@ -685,6 +687,13 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  }
  expect(word('It is a twenty-minute walk to the station.', 'walk')).toEqual(['걸어서 가는 거리'])
  expect(word('It is a 15-minute walk.', 'walk')).toEqual(['걸어서 가는 거리'])
+ expect(word('They pointed out that my points were about to expire.', 'points')).toEqual(['적립 포인트'])
+ expect(word('They pointed out that my points were about to expire.', 'pointed out')).toEqual(['짚어 주다'])
+ expect(word('The kite has a pointed tail.', 'pointed')).toEqual(['끝이 뾰족한'])
+ expect(word('Mark the point where the lines meet.', 'point')).toEqual(['도형의 점'])
+ expect(word('Our team won by one point.', 'point')).toEqual(['점'])
+ expect(word('The web page takes a long time to load.', 'load')).toEqual(['불러오다'])
+ expect(word('Could you help me load the truck?', 'load')).toEqual(['싣다'])
  expect(word('We walk to the station.', 'walk')).toEqual(['걷다'])
  expect(word('We went for a walk in the park.', 'went for a walk')).toEqual(['산책하러 가다'])
  expect(word('We took a short walk in the park.', 'walk')).toEqual(['산책'])

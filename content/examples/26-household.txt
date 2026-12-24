@@ -37,7 +37,6 @@ swimsuit|I forgot to bring my swimsuit.|수영복을 가져오는 걸 잊었어�
 eyeglasses|I need new eyeglasses.|새 안경이 필요해요.|대화에서는 보통 glasses라고 줄여 말해요.|a pair of glasses 안경 한 개
 handbag|She put the receipt in her handbag.|그녀는 영수증을 핸드백에 넣었어요.|미국에서는 purse라고도 불러요.
 fold|Fold the paper in half.|종이를 반으로 접어 보세요.|빨래를 갤 때도 fold를 써요.|fold the laundry 빨래를 개다
-hang:hung|I hung my coat by the door.|문 옆에 외투를 걸어 뒀어요.|물건을 걸 때 쓰는 hang은 과거형과 과거분사가 모두 hung이에요.
 unlock:unlocked|I unlocked the front door with a spare key.|여분의 열쇠로 현관문을 열었어요.|휴대폰 같은 기기의 잠금을 풀 때도 써요.|unlock your phone 휴대폰 잠금을 풀다
 untie|Can you help me untie this knot?|이 매듭 푸는 것 좀 도와줄래요?|tie는 묶다, untie는 묶은 것을 풀다예요.|untie your shoes 신발 끈을 풀다
 sew:sewed|I sewed a button onto my coat.|외투에 단추를 달았어요.|철자와 달리 so와 같은 소리가 나요.|sew on a button 단추를 달다

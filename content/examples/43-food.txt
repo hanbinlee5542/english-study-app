@@ -39,7 +39,6 @@ spread|Spread a little butter on each slice of bread.|빵 한 쪽마다 버터�
 roll|Roll the dough into small balls.|반죽을 굴려 작은 공 모양으로 만들어요.
 roast|Let's roast the vegetables in the oven.|오븐에 채소를 구워요.|주로 오븐의 뜨거운 공기로 익힐 때 roast를 써요.
 freeze frozen|I freeze ripe bananas so I always have frozen fruit for smoothies.|스무디에 넣을 냉동 과일을 늘 쓸 수 있도록 잘 익은 바나나를 얼려 둬요.|freeze는 얼리다, frozen은 이미 언 상태를 나타내요.
-steam|I usually steam broccoli for a few minutes.|저는 보통 브로콜리를 몇 분간 쪄요.|물에 넣고 삶을 때는 boil, 수증기로 찔 때는 steam을 써요.
 weigh|Could you weigh these apples for me?|이 사과들 무게 좀 재 주시겠어요?|How much does it weigh?는 무게가 얼마나 나가는지 묻는 말이에요.
 combine|Combine the flour and sugar in a large bowl.|큰 그릇에 밀가루와 설탕을 넣고 섞어 주세요.|두 재료를 섞을 때 combine A and B라고 해요.
 avoid|I try to avoid eating too late at night.|밤에 너무 늦게 먹지 않으려고 해요.|avoid 뒤에 행동을 말할 때는 동명사를 써요.

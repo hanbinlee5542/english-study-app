@@ -181,7 +181,7 @@
 1	일상	동사	put	놓다/두다	pʊt		Please put the tablecloth in the kitchen.	식탁보를 부엌에 놓아 주세요.
 1	일상	동사	make	만들다	meɪk		Let's make a birthday card with this paper.	이 종이로 생일 카드를 만들어요.
 1	일상	동사	see	보다	si		I can't see well without my glasses.	안경을 벗으면 잘 안 보여요.
-1	일상	동사	look	바라보다/보다	lʊk		Look up at the stars.	고개를 들어 별을 바라봐요.
+1	일상	동사	look	바라보다/보다	lʊk	[["1","일상","동사","바라보다/보다","시선을 한쪽으로 향할 때","Look up at the stars.","고개를 들어 별을 바라봐요.",""],["1","감정/일상","동사","~해 보이다/~처럼 보이다/보이다","얼굴이나 겉모습으로 상태를 짐작할 때","You look tired today.","오늘은 피곤해 보여요.",""]]
 1	일상	동사	hear	듣다/들리다	hiɹ		Listen! Can you hear the birds?	들어 봐요! 새소리가 들려요?	소리가 귀에 들리면 hear, 일부러 귀 기울일 때는 listen to를 써요.
 1	일상/학교	동사	listen	귀 기울여 듣다/듣다	ˈlɪsən		Listen! Can you hear the birds?	들어 봐요! 새소리가 들려요?
 1	일상	동사	say	말하다	seɪ		Could you say that again?	다시 한번 말해 주시겠어요?
@@ -207,13 +207,13 @@
 1	일상/기술	동사	use	사용하다/쓰다/이용하다	juz	[["1","일상/기술","동사","사용하다/쓰다/이용하다","도구를 쓸 때","Can I use your pen?","펜을 써도 될까요?","juz"],["2","학교/기술","명사","사용/용도/이용","도구의 쓰임","This tool has more than one use.","이 도구에는 여러 가지 용도가 있어요.","jus"]]
 0	일상	동사	open	열다/펴다	ˈoʊpən	[["0","일상","동사","열다/펴다","문이나 물건","Please open the door.","문을 열어 주세요.",""],["1","쇼핑/일상","형용사","열린/열려 있는/영업 중인","가게의 상태","Is the store still open?","가게가 아직 열려 있나요?",""]]
 1	일상	동사	close	닫다/닫히다	kloʊz	[["1","일상","동사","닫다/닫히다","창문을 열었다가","Please close the window.","창문을 닫아 주세요.","kloʊz"],["2","여행","형용사","가까운/근처의","거리","The hotel is close to the beach.","호텔이 해변에서 가까워요.","kloʊs"],["2","감정","형용사","친한/가까운/친밀한","친구 사이","We're close friends.","우린 친한 친구예요.","kloʊs"]]
-1	일상	동사	stop	멈추다/그만두다	stɑp		Stop at the red light.	빨간불에 멈추세요.
+1	일상	동사	stop	멈추다/그만두다/서다	stɑp	[["1","일상","동사","멈추다/그만두다/서다","움직임이나 행동을 중단할 때","Stop at the red light.","빨간불에 멈추세요.",""],["1","여행","명사","정류장/정거장/버스 정류장","버스나 전철에 타고 내리는 곳","Please get off at the next stop.","다음 정류장에서 내려 주세요.",""],["2","여행/일상","동사","들르다/잠깐 머물다/잠깐 들르다","가던 길에 잠시 방문할 때","Let's stop at the store on the way home.","집에 가는 길에 가게에 들러요.",""]]
 1	일상	동사	begin	시작하다	bɪˈɡɪn		The meeting begins at noon on Wednesday.	회의는 수요일 정오에 시작해요.
 1	일상	동사	finish	끝내다/마치다/다 먹다	ˈfɪnɪʃ	[["1","일상","동사","끝내다/마치다/다 먹다","남은 음식과 식사","I couldn't finish my soup.","수프를 다 먹지 못했어요.",""],["2","학교","동사","마치다/끝내다/완성하다","과제 제출 전","Please finish the report by Friday.","금요일까지 보고서를 마쳐 주세요.",""]]
 1	일상	동사	wait	기다리다	weɪt		Our guests are waiting inside.	손님들이 안에서 기다리고 계세요.
 1	일상/건강/자연	동사	walk	걷다	wɔk		Let's walk down this street.	이 길을 따라 걸어요.
 1	일상/건강/취미	동사	run	달리다/뛰다	ɹʌn	[["1","일상/건강/취미","동사","달리다/뛰다","아침 운동","I run in the park before breakfast.","아침을 먹기 전에 공원에서 달려요.",""],["3","직장","동사","운영하다/경영하다","가게 관리","They run a small bakery.","그들은 작은 빵집을 운영해요.",""],["3","기술","동사","실행하다/구동하다","컴퓨터 프로그램","Can this computer run the program?","이 컴퓨터로 그 프로그램을 실행할 수 있을까요?",""]]
-1	일상	동사	sit	앉다	sɪt		Please sit down here.	여기 앉아 주세요.
+1	일상	동사	sit	앉다/앉아 있다	sɪt	[["1","일상","동사","앉다/앉아 있다","사람이 의자에 몸을 기대는 동작","Please sit down here.","여기 앉아 주세요.",""],["4","일상/여행","동사","놓여 있다/자리하다/위치하다","물건이나 건물이 한곳에 있는 상태","Two empty cups sit on the counter.","빈 컵 두 개가 조리대 위에 놓여 있어요.",""]]
 1	일상	동사	stand	서다	stænd		You can stand next to me.	제 옆에 서도 돼요.
 1	일상/건강	동사	lie	눕다/누워 있다	laɪ	[["1","일상/건강","동사","눕다/누워 있다","잠깐 쉴 때","Can I lie down for a minute?","잠깐 누워도 될까요?",""],["2","일상/감정","동사","거짓말하다/거짓말을 하다","사실과 다른 말","Please don't lie to me.","나한테 거짓말하지 말아 줘요.",""],["2","일상","명사","거짓말","사실과 다른 말","That was a lie.","그건 거짓말이었어요.",""],["3","일상/여행","동사","놓여 있다/위치하다/자리하다","물건이나 장소가 있는 위치","The keys lie beside the phone.","열쇠는 전화기 옆에 놓여 있어요.",""]]
 1	일상/건강	동사	sleep	자다/잠자다	slip		I often sleep on the train.	저는 기차에서 자주 잠을 자요.
@@ -381,7 +381,7 @@
 2	일상/자연	명사	bottom	바닥/맨 아래	ˈbɑtəm		My keys were at the bottom of my bag.	열쇠가 가방 맨 밑에 있었어요.
 2	일상	명사	middle	가운데/중간	ˈmɪdəl		Leave some space in the middle.	가운데에 공간을 좀 남겨 두세요.
 2	일상	명사	front	앞/정면	fɹʌnt		Knock on the front door.	현관문을 두드리세요.
-2	일상/자연	명사	space	공간/우주	speɪs		Leave some space in the middle.	가운데에 공간을 좀 남겨 두세요.
+2	일상	명사	space	공간/자리/여유 공간	speɪs	[["2","일상","명사","공간/자리/여유 공간","물건이 들어갈 만한 빈 곳","Leave some space in the middle.","가운데에 공간을 좀 남겨 두세요.",""],["2","자연/기술","명사","우주/우주 공간","지구의 대기권 밖","The astronauts spent six months in space.","우주 비행사들은 우주에서 6개월을 보냈어요.",""]]
 2	일상/자연/사회	명사	area	지역/면적	ˈɛɹiə		Is this area safe at night?	이 지역은 밤에 안전한가요?
 2	일상/사회	명사	neighborhood	동네/근처/이웃	ˈneɪbɚˌhʊd		A local artist painted a map of our neighborhood.	지역 예술가가 우리 동네 지도를 그렸어요.
 2	일상/사회	명사	owner	주인/소유자	ˈoʊnɚ		The owner allows pets in the apartment.	집주인은 아파트에서 반려동물을 키우는 걸 허락해요.
@@ -401,7 +401,7 @@
 2	일상/자연	동사	appear	나타나다/등장하다	əˈpɪɹ	[["2","일상/자연","동사","나타나다/등장하다","없던 것이 시야에 들어올 때","A huge ship appeared on the horizon.","수평선에 거대한 배가 나타났어요.",""],["3","일상/감정","동사","~인 것 같다/~처럼 보이다/보이다","상황을 보고 상대방의 상태를 짐작할 때","She appears to be upset.","그녀는 속이 상한 것 같아요.",""]]
 2	일상	동사	become	~이 되다/되다	bɪˈkʌm		We became friends in high school.	우리는 고등학교 때 친구가 됐어요.	become 뒤에 명사나 형용사를 바로 붙여요.	become popular 인기를 얻다
 2	일상/감정	동사	believe	믿다	bɪˈliv		Do you believe his story?	그 사람 이야기를 믿어요?
-2	일상	동사	break	깨뜨리다/깨다/깨트리다	bɹeɪk	[["2","일상","동사","깨뜨리다/깨다/깨트리다","깨지기 쉬운 물건","Be careful not to break the glass.","유리잔을 깨뜨리지 않게 조심하세요.",""],["2","학교","명사","쉬는 시간/휴식/휴식 시간/휴게 시간","수업 사이에 쉴 때","Let's take a short break.","잠깐 쉬어요.",""],["2","건강","동사","부러뜨리다/부러지다/꺾다","가지와 나무","Try not to break any branches.","나뭇가지를 부러뜨리지 않도록 해요.",""],["2","기술/일상","동사","고장 내다/망가뜨리다/망가트리다","전자 기기","Don't break my phone.","내 휴대폰 망가뜨리지 마세요.",""],["2","일상","동사","고장 나다/망가지다","기계가 멈출 때","Old machines sometimes break.","오래된 기계는 가끔 고장 나요.",""],["3","사회","동사","어기다/위반하다/깨다","규칙을 지키지 않을 때","We mustn't break the rules.","규칙을 어기면 안 돼요.",""]]
+2	일상	동사	break	깨뜨리다/깨다/깨트리다	bɹeɪk	[["2","일상","동사","깨뜨리다/깨다/깨트리다","깨지기 쉬운 물건","Be careful not to break the glass.","유리잔을 깨뜨리지 않게 조심하세요.",""],["2","학교","명사","쉬는 시간/휴식/휴식 시간/휴게 시간","수업 사이에 쉴 때","Let's take a short break.","잠깐 쉬어요.",""],["2","건강","동사","부러뜨리다/부러지다/꺾다","가지와 나무","Try not to break any branches.","나뭇가지를 부러뜨리지 않도록 해요.",""],["2","기술/일상","동사","고장 내다/망가뜨리다/망가트리다","전자 기기","Don't break my phone.","내 휴대폰 망가뜨리지 마세요.",""],["2","일상","동사","고장 나다/망가지다","기계가 멈출 때","Old machines sometimes break.","오래된 기계는 가끔 고장 나요.",""],["3","사회","동사","어기다/위반하다/깨다","규칙을 지키지 않을 때","We mustn't break the rules.","규칙을 어기면 안 돼요.",""],["4","자연","동사","부서지다/파도가 부서지다/파도가 깨지다","해변에서 물결 끝이 흰 거품으로 변할 때","We watched the waves break on the beach.","해변에 파도가 부서지는 모습을 지켜봤어요.",""]]
 2	일상	동사	build	짓다/건설하다/세우다	bɪld	[["2","일상","동사","짓다/건설하다/세우다","공사 현장","They're going to build a bridge here.","여기에 다리를 지을 거래요.",""],["3","기술","동사","구축하다/만들다/구성하다","정보 시스템","We need to build a database.","데이터베이스를 구축해야 해요.",""]]
 2	일상/자연	동사	catch	잡다/붙잡다/받다	kætʃ	[["2","일상/자연","동사","잡다/붙잡다/받다","공놀이","Can you catch the ball?","공을 잡을 수 있어요?",""],["3","건강","동사","걸리다/병에 걸리다/감염되다","몸 상태와 감기","I don't want to catch a cold.","감기에 걸리고 싶지 않아요.",""]]
 2	일상/학교/감정	동사	choose	고르다/선택하다	tʃuz		Choose the size that fits your room.	방에 맞는 크기를 선택하세요.
@@ -503,7 +503,7 @@
 0	음식/자연	명사	rice	밥/쌀/벼	ɹaɪs		I often eat chicken and rice for lunch.	저는 점심으로 닭고기와 밥을 자주 먹어요.
 0	음식/자연	명사	fish	물고기/어류	fɪʃ	[["0","음식/자연","명사","물고기/어류","물속 동물","I saw a tiny fish in the river.","강에서 아주 작은 물고기를 봤어요.",""],["1","음식","명사","생선/물고기","식사 메뉴","We're having fish for dinner.","오늘 저녁은 생선 요리예요.",""],["2","자연","동사","낚시하다/낚시를 하다/물고기를 잡다","강에서 즐기는 취미","We fish here every summer.","우리는 여름마다 여기서 낚시를 해요.",""]]
 0	음식	명사	meat	고기	mit		Cook the meat for ten minutes.	고기를 10분 동안 익히세요.
-0	음식/자연	명사	chicken	닭고기/닭	ˈtʃɪkən		I often eat chicken and rice for lunch.	저는 점심으로 닭고기와 밥을 자주 먹어요.
+0	음식	명사	chicken	닭고기/닭고기 요리	ˈtʃɪkən	[["0","음식","명사","닭고기/닭고기 요리","점심으로 구워 먹는 음식","I often eat chicken and rice for lunch.","저는 점심으로 닭고기와 밥을 자주 먹어요.",""],["1","자연","명사","닭","농장에서 기르는 새","We have six chickens on our farm.","저희 농장에는 닭이 여섯 마리 있어요.",""]]
 0	음식	명사	cheese	치즈	tʃiz		Do we have bread and cheese?	우리 빵이랑 치즈 있어요?
 0	음식	명사	banana	바나나	bəˈnænə		I have a banana every day. It's my favorite fruit.	저는 매일 바나나를 하나 먹어요. 제가 가장 좋아하는 과일이에요.
 0	음식	명사	orange	오렌지/오렌지 열매	ˈɔɹəndʒ	[["0","음식","명사","오렌지/오렌지 열매","과일 한 개","I peeled an orange.","오렌지 한 개를 깠어요.",""],["1","자연","형용사","주황색의/주황색/오렌지색의/오렌지색","색을 묘사할 때","He wore an orange jacket.","그는 주황색 재킷을 입었어요.",""],["1","일상","명사","주황색/오렌지색/주황","색깔 고르기","My favorite color is orange.","제가 제일 좋아하는 색은 주황색이에요.",""]]
@@ -730,7 +730,7 @@
 3	음식	동사	roast	굽다/볶다	ɹoʊst		Let's roast the vegetables in the oven.	오븐에 채소를 구워요.	주로 오븐의 뜨거운 공기로 익힐 때 roast를 써요.
 3	음식/자연	동사	melt	녹다/녹이다	mɛlt		Stir until the butter melts.	버터가 녹을 때까지 저어 주세요.
 3	음식/자연	동사	freeze	얼다/얼리다	fɹiz		I freeze ripe bananas so I always have frozen fruit for smoothies.	스무디에 넣을 냉동 과일을 늘 쓸 수 있도록 잘 익은 바나나를 얼려 둬요.	freeze는 얼리다, frozen은 이미 언 상태를 나타내요.
-3	음식	동사	steam	찌다	stim		I usually steam broccoli for a few minutes.	저는 보통 브로콜리를 몇 분간 쪄요.	물에 넣고 삶을 때는 boil, 수증기로 찔 때는 steam을 써요.
+3	음식	동사	steam	찌다/쪄서 익히다	stim	[["3","음식","동사","찌다/쪄서 익히다","뜨거운 김으로 요리할 때","I usually steam broccoli for a few minutes.","저는 보통 브로콜리를 몇 분간 쪄요.","","","물에 넣고 삶을 때는 boil, 수증기로 찔 때는 steam을 써요.",""],["3","자연/일상","명사","증기/수증기/김","물이 뜨거워져 주전자에서 올라오는 것","Steam rose from my cup of tea.","내 찻잔에서 김이 올라왔어요.",""]]
 3	음식/건강	동사	weigh	무게를 재다/무게가 나가다	weɪ		Could you weigh these apples for me?	이 사과들 무게 좀 재 주시겠어요?	How much does it weigh?는 무게가 얼마나 나가는지 묻는 말이에요.
 3	음식/학교/자연	동사	measure	측정하다/재다	ˈmɛʒɚ	[["3","음식/학교/자연","동사","측정하다/재다","정확한 크기나 양을 확인할 때","Measure the width of the table.","탁자 너비를 재세요.",""],["4","사회","명사","조치/대책/방안","문제를 해결하기 위해 정부가 마련하는 수단","The measure passed by one vote.","그 방안은 한 표 차이로 통과됐어요.",""]]
 3	음식/기술	동사	combine	합치다/결합하다	kəmˈbaɪn		Combine the flour and sugar in a large bowl.	큰 그릇에 밀가루와 설탕을 넣고 섞어 주세요.	두 재료를 섞을 때 combine A and B라고 해요.
@@ -812,7 +812,7 @@
 1	쇼핑	명사	cap	챙이 있는 모자/모자	kæp		My cap is in my backpack.	내 모자는 배낭 안에 있어.
 1	쇼핑	명사	glove	장갑	ɡlʌv		Don't forget your scarf and gloves.	목도리와 장갑을 잊지 마세요.
 1	쇼핑	명사	scarf	목도리/스카프	skɑɹf		Don't forget your scarf and gloves.	목도리와 장갑을 잊지 마세요.
-1	쇼핑	명사	belt	허리띠/벨트	bɛlt		I need a belt for these jeans.	이 청바지에 쓸 허리띠가 필요해요.
+1	쇼핑	명사	belt	허리띠/벨트/허리 벨트	bɛlt	[["1","쇼핑","명사","허리띠/벨트/허리 벨트","바지 위에 둘러 조이는 용품","I need a belt for these jeans.","이 청바지에 쓸 허리띠가 필요해요.",""],["3","여행/기술","명사","운반 벨트/컨베이어 벨트/수하물 벨트","공항에서 가방을 옮기는 긴 띠","Our suitcase came around on the belt.","수하물 벨트를 따라 우리 여행 가방이 나왔어요.",""]]
 1	쇼핑/일상	명사	button	단추	ˈbʌtən	[["1","쇼핑/일상","명사","단추","셔츠 앞을 여밀 때","My shirt is missing a button.","셔츠에 단추 하나가 떨어졌어요.",""],["1","기술","명사","버튼/누름 단추","기기를 켤 때","Press the power button.","전원 버튼을 누르세요.",""]]
 1	쇼핑	명사	tie	넥타이	taɪ	[["1","쇼핑","명사","넥타이","정장 차림","He wore a blue tie.","그는 파란색 넥타이를 맸어요.",""],["2","일상","동사","묶다/매다","신발 끈","Can you tie your shoes?","신발 끈을 묶을 수 있어요?",""]]
 1	쇼핑	명사	backpack	배낭/책가방	ˈbækˌpæk		My cap is in my backpack.	내 모자는 배낭 안에 있어.
@@ -2147,7 +2147,7 @@
 4	직장	동사	generate	발생시키다/창출하다/생산하다/만들다/발전하다	ˈdʒɛnɚˌeɪt	[["4","직장","동사","발생시키다/창출하다/생산하다/만들다/발전하다","에너지를 만들 때","These panels generate electricity.","이 패널들은 전기를 생산해요.",""],["4","기술","동사","생성하다/만들다/작성하다","자동으로 문서 만들기","The app can generate a report.","앱이 보고서를 생성할 수 있어요.",""]]
 4	직장/기술	동사	expand	확장하다	ɪkˈspænd
 4	직장	동사	establish	설립하다/확립하다	ɪˈstæblɪʃ
-4	직장	동사	launch	출시하다/시작하다	lɔntʃ
+4	직장/기술	동사	launch	출시하다/시작하다/개시하다	lɔntʃ	[["4","직장/기술","동사","출시하다/시작하다/개시하다","새 제품을 시장에 선보일 때","We plan to launch the app next month.","다음 달에 앱을 출시할 계획이에요.",""],["4","기술/자연","동사","발사하다/쏘아 올리다/발사되다","로켓이나 위성을 하늘로 보낼 때","They plan to launch a satellite next year.","내년에 인공위성을 발사할 계획이에요.",""]]
 4	직장	동사	compensate	보상하다	ˈkɑmpənˌseɪt
 4	직장	동사	obtain	얻다	əbˈteɪn
 4	직장	동사	allocate	할당하다/배정하다/배분하다	ˈæləˌkeɪt	[["4","직장","동사","할당하다/배정하다/배분하다","시간 계획","How much time should I allocate to each task?","각 업무에 시간을 얼마나 할당해야 하나요?",""],["5","직장","동사","배분하다/배정하다/분배하다/할당하다","예산 집행","We need to allocate funds fairly.","자금을 공평하게 배분해야 해요.",""]]
@@ -3207,7 +3207,7 @@
 2	일상	전치사	above	위에/보다 높은	əˈbʌv		A lamp hangs above the table.	탁자 위쪽에 조명이 매달려 있어요.	닿아 있지 않아도 더 높은 위치에 있으면 above를 쓸 수 있어요.
 2	일상	전치사	below	아래에/미만	bɪˈloʊ		We live on the floor below you.	우리는 댁보다 한 층 아래에 살아요.
 2	일상	전치사	underneath	바로 밑에	ˌʌndɚˈniθ		I found my glasses underneath the newspaper.	신문지 바로 밑에서 안경을 찾았어요.
-2	일상/사회	전치사	against	반대하여/반대하는/반대해서	əˈɡɛnst	[["2","일상/사회","전치사","반대하여/반대하는/반대해서","새로운 제안에 동의하지 않을 때","We voted against the plan.","우리는 그 계획에 반대표를 던졌어요.",""],["2","일상","전치사","기대어/기대서/붙여서","몸을 벽에 대고 서 있을 때","She leaned against the wall.","그녀는 벽에 기대어 섰어요.",""],["2","취미","전치사","맞서/상대로/맞서서","경기에서 다른 팀과 겨룰 때","We played against a team from Boston.","우리는 보스턴에서 온 팀을 상대로 경기했어요.",""],["4","학교/직장","전치사","대조하여/비교하여/기준으로","예측을 실제 자료와 확인할 때","We checked our estimates against the actual costs.","우리는 추정치를 실제 비용과 대조해 봤어요.",""]]
+2	일상/사회	전치사	against	반대하여/반대하는/반대해서	əˈɡɛnst	[["2","일상/사회","전치사","반대하여/반대하는/반대해서","새로운 제안에 동의하지 않을 때","We voted against the plan.","우리는 그 계획에 반대표를 던졌어요.",""],["2","일상","전치사","기대어/기대서/붙여서","몸을 벽에 대고 서 있을 때","She leaned against the wall.","그녀는 벽에 기대어 섰어요.",""],["2","취미","전치사","맞서/상대로/맞서서","경기에서 다른 팀과 겨룰 때","We played against a team from Boston.","우리는 보스턴에서 온 팀을 상대로 경기했어요.",""],["3","일상/자연","전치사","~에 부딪쳐/~에 부딪혀/~에 닿아","움직이다가 어떤 표면과 맞닿는 방향","Rain beat against the window.","빗방울이 창문을 때렸어요.",""],["4","학교/직장","전치사","대조하여/비교하여/기준으로","예측을 실제 자료와 확인할 때","We checked our estimates against the actual costs.","우리는 추정치를 실제 비용과 대조해 봤어요.",""]]
 2	일상	전치사	among	사이에/중에	əˈmʌŋ		I spotted my sister among the fans.	팬들 사이에서 제 여동생을 발견했어요.	여럿에 둘러싸여 있을 때 그 집단 앞에 among을 써요.
 2	일상	전치사	opposite	맞은편에	ˈɑpəzət		There's a park opposite the library.	도서관 맞은편에 공원이 있어요.	건물이나 길 건너편의 장소를 가리켜요.	across from the library 도서관 맞은편에
 2	일상	전치사	beyond	너머에/넘어	bɪˈɑnd		You can see the ocean beyond the hills.	언덕 너머로 바다가 보여요.
@@ -3896,7 +3896,7 @@
 2	일상	명사	eyeglasses	안경	ˈaɪˌɡlæsəz		I need new eyeglasses.	새 안경이 필요해요.	대화에서는 보통 glasses라고 줄여 말해요.	a pair of glasses 안경 한 개
 2	일상	명사	handbag	핸드백	ˈhændˌbæɡ		She put the receipt in her handbag.	그녀는 영수증을 핸드백에 넣었어요.	미국에서는 purse라고도 불러요.
 2	일상	동사	fold	접다	foʊld		Fold the paper in half.	종이를 반으로 접어 보세요.	빨래를 갤 때도 fold를 써요.	fold the laundry 빨래를 개다
-2	일상	동사	hang	걸다/걸리다	hæŋ		I hung my coat by the door.	문 옆에 외투를 걸어 뒀어요.	물건을 걸 때 쓰는 hang은 과거형과 과거분사가 모두 hung이에요.
+2	일상	동사	hang	걸다/매달다	hæŋ	[["2","일상","동사","걸다/매달다","벽이나 옷걸이에 옷을 둘 때","I usually hang my coat by the door.","주로 문 옆에 외투를 걸어 둬요.","","","옷이나 그림을 걸 때 쓰는 hang은 과거형과 과거분사가 모두 hung이에요.",""],["2","일상","동사","걸려 있다/매달려 있다/걸리다","한쪽 끝이 고정되어 아래로 늘어진 상태","Two lanterns hang from the ceiling.","천장에 등 두 개가 매달려 있어요.",""]]
 2	일상	동사	unlock	열쇠로 열다/잠금을 풀다/잠금 해제하다	ənˈlɑk		I unlocked the front door with a spare key.	여분의 열쇠로 현관문을 열었어요.	휴대폰 같은 기기의 잠금을 풀 때도 써요.	unlock your phone 휴대폰 잠금을 풀다
 2	일상	동사	untie	풀다/매듭을 풀다	ənˈtaɪ		Can you help me untie this knot?	이 매듭 푸는 것 좀 도와줄래요?	tie는 묶다, untie는 묶은 것을 풀다예요.	untie your shoes 신발 끈을 풀다
 2	일상	동사	sew	바느질하다	soʊ		I sewed a button onto my coat.	외투에 단추를 달았어요.	철자와 달리 so와 같은 소리가 나요.	sew on a button 단추를 달다
@@ -4068,7 +4068,7 @@
 4	자연	동사	repel	밀어내다/물리치다	ɹɪˈpɛl
 3	건강	동사	worsen	악화되다/악화시키다/나빠지다	ˈwɝsən		Did the pain worsen overnight?	밤사이에 통증이 더 심해졌나요?
 3	건강	동사	lessen	줄이다/줄어들다	ˈlɛsən		Planning our meals ahead of time helps lessen the stress of a busy week.	식단을 미리 짜 두면 바쁜 한 주의 스트레스를 덜 수 있어요.
-1	취미	동사	swing	흔들다/그네를 타다	swɪŋ		Swing your arms as you walk.	걸으면서 팔을 흔들어 보세요.
+1	취미	동사	swing	흔들다/휘두르다/그네를 타다	swɪŋ	[["1","취미","동사","흔들다/휘두르다/그네를 타다","팔을 움직이거나 놀이터에서 놀 때","Swing your arms as you walk.","걸으면서 팔을 흔들어 보세요.",""],["3","일상","동사","흔들리다/앞뒤로 움직이다","매달린 물체가 저절로 움직일 때","I watched the lamp swing in the wind.","바람에 전등이 흔들리는 것을 봤어요.",""]]
 1	취미	동사	slide	미끄러지다/미끄러져 가다	slaɪd		Watch the penguins slide across the ice.	펭귄들이 얼음 위를 미끄러져 가는 모습을 보세요.
 1	취미	동사	shoot	쏘다/슛을 쏘다	ʃut		I learned how to shoot an arrow.	화살을 쏘는 법을 배웠어요.
 1	취미	동사	spin	빙빙 돌다/회전하다	spɪn		The wheels spin faster as we ride downhill.	우리가 내리막길을 달리면 바퀴가 더 빨리 돌아요.

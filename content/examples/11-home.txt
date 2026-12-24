@@ -33,7 +33,7 @@ string|Tie the box with a piece of string.|끈으로 상자를 묶으세요.
 plastic metal prefer|I prefer metal shelves to plastic ones.|저는 플라스틱 선반보다 금속 선반이 더 좋아요.
 size choose|Choose the size that fits your room.|방에 맞는 크기를 선택하세요.
 square line|Draw a line across the square.|정사각형을 가로지르는 선을 그리세요.
-middle space|Leave some space in the middle.|가운데에 공간을 좀 남겨 두세요.
+middle|Leave some space in the middle.|가운데에 공간을 좀 남겨 두세요.
 front knock|Knock on the front door.|현관문을 두드리세요.
 area safe|Is this area safe at night?|이 지역은 밤에 안전한가요?
 neighborhood local|A local artist painted a map of our neighborhood.|지역 예술가가 우리 동네 지도를 그렸어요.

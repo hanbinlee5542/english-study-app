@@ -132,3 +132,9 @@
 3|여행|conveyor belt|컨베이어 벨트/수하물 벨트/운반 벨트|Our bags came out on the conveyor belt.|수하물 벨트를 타고 우리 가방들이 나왔어요.|공항이나 공장에서 물건을 한쪽으로 옮기는 움직이는 띠를 말해요.|conveyor belts
 3|기술|solar panel|태양광 패널/태양 전지판/태양광 발전 패널|We installed solar panels last year.|작년에 태양광 패널을 설치했어요.|solar는 태양에서 나오는 에너지를 이용한다는 뜻으로 쓰여요.|solar panels
 3|일상|back and forth|앞뒤로/이리저리/왔다 갔다|He walked back and forth while waiting for the bus.|그는 버스를 기다리며 이리저리 걸었어요.|한 방향으로 갔다가 되돌아오는 움직임을 반복할 때 써요.
+1|일상|there is|~이 있다/~가 있다/있다|There is a bench by the gate.|문 옆에 벤치가 하나 있어요.|한 사람이나 한 가지 물건, 또는 셀 수 없는 것이 있다고 말할 때 써요. 말할 때는 there's로 줄이기도 해요.|there was
+1|일상|there are|~이 있다/~가 있다/있다/~들이 있다|There are three cups on the table.|탁자 위에 컵이 세 개 있어요.|사람이나 사물이 둘 이상 있다고 소개할 때 써요. 뒤에 복수 명사를 붙여요.|there were
+1|여행|bus stop|버스 정류장/버스 정거장/정류장|Meet me at the bus stop across the street.|길 건너 버스 정류장에서 만나요.|버스가 승객을 태우려고 서는 곳이에요. 여러 노선이 출발하는 큰 터미널은 bus station이라고 해요.
+3|여행|pull up to|~에 다가가 서다/~에 다가가 멈추다/~에 차를 대다/다가가 멈추다|A taxi pulled up to the hotel entrance.|택시 한 대가 호텔 입구에 와서 섰어요.|차나 배 등이 어떤 장소에 가까이 가서 멈추는 모습을 말해요.|pulls up to;pulled up to;pulling up to
+4|자연|break out of|~을 깨고 나오다/~에서 벗어나다/~에서 빠져나오다/깨고 나오다|The chick is trying to break out of its shell.|병아리가 알을 깨고 나오려고 해요.|껍데기나 갇힌 곳에서 힘을 써서 나올 때 써요. 습관에서 벗어난다는 뜻으로도 써요.|breaks out of;broke out of;broken out of;breaking out of
+2|일상|stop by|잠깐 들르다/들르다/잠시 방문하다|Can you stop by after work?|퇴근하고 잠깐 들러 줄래요?|이동하는 길에 짧게 방문할 때 써요. 장소를 말할 때는 stop by my office처럼 바로 뒤에 붙여요.|stops by;stopped by;stopping by

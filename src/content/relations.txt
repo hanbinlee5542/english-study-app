@@ -160,7 +160,7 @@ enter:들어가다 / exit:나가다
 push / pull
 raise:올리다 / lower
 lift:들어_올리다 / drop
-stand / sit
+stand / sit:앉다
 live:살다 / die
 wake / sleep
 remember recall / forget
@@ -171,7 +171,7 @@ speak talk:이야기하다
 choose select pick:고르다
 decide determine
 check:검사하다 examine inspect
-stop / continue
+stop:멈추다 / continue
 pause:잠깐_멈추다 / resume:재개하다
 love:사랑하다 adore / hate dislike
 enjoy like:좋아하다 / dislike
@@ -231,7 +231,7 @@ admit / deny
 blame:탓하다 / praise
 praise compliment:칭찬하다
 attract:끌어들이다 / repel
-quit stop
+quit stop:멈추다
 involve include
 obtain acquire
 think believe

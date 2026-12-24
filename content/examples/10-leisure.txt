@@ -1,5 +1,4 @@
 # 여가, 주변 기기, 생활 표현
-swing|Swing your arms as you walk.|걸으면서 팔을 흔들어 보세요.
 slide|Watch the penguins slide across the ice.|펭귄들이 얼음 위를 미끄러져 가는 모습을 보세요.
 shoot|I learned how to shoot an arrow.|화살을 쏘는 법을 배웠어요.
 spin|The wheels spin faster as we ride downhill.|우리가 내리막길을 달리면 바퀴가 더 빨리 돌아요.

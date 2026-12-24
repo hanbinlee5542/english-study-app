@@ -1,0 +1,24 @@
+# 짧은 문장과 그림 묘사에서 쓰임이 달라지는 단어
+look|1|일상|동사|바라보다/보다|시선을 한쪽으로 향할 때|Look up at the stars.|고개를 들어 별을 바라봐요.
+look|1|감정/일상|동사|~해 보이다/~처럼 보이다/보이다|얼굴이나 겉모습으로 상태를 짐작할 때|You look tired today.|오늘은 피곤해 보여요.
+stop|1|일상|동사|멈추다/그만두다/서다|움직임이나 행동을 중단할 때|Stop at the red light.|빨간불에 멈추세요.
+stop|1|여행|명사|정류장/정거장/버스 정류장|버스나 전철에 타고 내리는 곳|Please get off at the next stop.|다음 정류장에서 내려 주세요.
+space|2|일상|명사|공간/자리/여유 공간|물건이 들어갈 만한 빈 곳|Leave some space in the middle.|가운데에 공간을 좀 남겨 두세요.
+space|2|자연/기술|명사|우주/우주 공간|지구의 대기권 밖|The astronauts spent six months in space.|우주 비행사들은 우주에서 6개월을 보냈어요.
+steam|3|음식|동사|찌다/쪄서 익히다|냄비에 물을 끓여 그 위에서 음식을 익힐 때|I usually steam broccoli for a few minutes.|저는 보통 브로콜리를 몇 분간 쪄요.
+steam|3|자연/일상|명사|증기/수증기/김|물이 뜨거워져 주전자에서 올라오는 것|Steam rose from my cup of tea.|내 찻잔에서 김이 올라왔어요.
+chicken|0|음식|명사|닭고기/닭고기 요리|점심으로 구워 먹는 음식|I often eat chicken and rice for lunch.|저는 점심으로 닭고기와 밥을 자주 먹어요.
+chicken|1|자연|명사|닭|농장에서 기르는 새|We have six chickens on our farm.|저희 농장에는 닭이 여섯 마리 있어요.
+belt|1|쇼핑|명사|허리띠/벨트/허리 벨트|바지 위에 둘러 조이는 용품|I need a belt for these jeans.|이 청바지에 쓸 허리띠가 필요해요.
+belt|3|여행/기술|명사|운반 벨트/컨베이어 벨트/수하물 벨트|공항에서 가방을 옮기는 긴 띠|Our suitcase came around on the belt.|수하물 벨트를 따라 우리 여행 가방이 나왔어요.
+launch|4|직장/기술|동사|출시하다/시작하다/개시하다|새 제품을 시장에 선보일 때|We plan to launch the app next month.|다음 달에 앱을 출시할 계획이에요.
+launch|4|기술/자연|동사|발사하다/쏘아 올리다/발사되다|로켓이나 위성을 하늘로 보낼 때|They plan to launch a satellite next year.|내년에 인공위성을 발사할 계획이에요.
+sit|1|일상|동사|앉다/앉아 있다|사람이 의자에 몸을 기대는 동작|Please sit down here.|여기 앉아 주세요.
+sit|4|일상/여행|동사|놓여 있다/자리하다/위치하다|물건이나 건물이 한곳에 있는 상태|Two empty cups sit on the counter.|빈 컵 두 개가 조리대 위에 놓여 있어요.
+hang|2|일상|동사|걸다/매달다|옷이나 그림을 벽에 붙이는 동작|I usually hang my coat by the door.|주로 문 옆에 외투를 걸어 둬요.
+hang|2|일상|동사|걸려 있다/매달려 있다/걸리다|한쪽 끝이 고정되어 아래로 늘어진 상태|Two lanterns hang from the ceiling.|천장에 등 두 개가 매달려 있어요.
+swing|1|취미|동사|흔들다/휘두르다/그네를 타다|팔을 움직이거나 놀이터에서 놀 때|Swing your arms as you walk.|걸으면서 팔을 흔들어 보세요.
+swing|3|일상|동사|흔들리다/앞뒤로 움직이다|매달린 물체가 저절로 움직일 때|I watched the lamp swing in the wind.|바람에 전등이 흔들리는 것을 봤어요.
+break|4|자연|동사|부서지다/파도가 부서지다/파도가 깨지다|해변에서 물결 끝이 흰 거품으로 변할 때|We watched the waves break on the beach.|해변에 파도가 부서지는 모습을 지켜봤어요.
+against|3|일상/자연|전치사|~에 부딪쳐/~에 부딪혀/~에 닿아|움직이다가 어떤 표면과 맞닿는 방향|Rain beat against the window.|빗방울이 창문을 때렸어요.
+stop|2|여행/일상|동사|들르다/잠깐 머물다/잠깐 들르다|가던 길에 잠시 방문할 때|Let's stop at the store on the way home.|집에 가는 길에 가게에 들러요.

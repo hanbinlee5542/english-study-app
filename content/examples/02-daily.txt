@@ -56,15 +56,13 @@ have|I have a bike.|저는 자전거가 있어요.
 get|Where can I get a map?|지도는 어디에서 구할 수 있어요?
 give please|Please give me a minute.|잠시만 시간을 주세요.
 take|Take an umbrella with you.|우산을 가지고 가세요.|말하는 곳에서 다른 곳으로 가져가면 take, 여기로 가져오면 bring을 써요.
-look up|Look up at the stars.|고개를 들어 별을 바라봐요.
+up|Look up at the stars.|고개를 들어 별을 바라봐요.
 hear listen|Listen! Can you hear the birds?|들어 봐요! 새소리가 들려요?|소리가 귀에 들리면 hear, 일부러 귀 기울일 때는 listen to를 써요.
 say again|Could you say that again?|다시 한번 말해 주시겠어요?
 speak|Please speak slowly.|천천히 말씀해 주세요.|언어를 말할 수 있다고 할 때 speak English처럼 써요.
 later|Can we talk later?|나중에 이야기할 수 있을까요?
 think better|I think this plan is better.|제 생각에는 이 계획이 더 좋아요.
 want try|I want to try this game.|이 게임을 해 보고 싶어요.
-stop|Stop at the red light.|빨간불에 멈추세요.
-sit|Please sit down here.|여기 앉아 주세요.
 stand|You can stand next to me.|제 옆에 서도 돼요.
 sleep often|I often sleep on the train.|저는 기차에서 자주 잠을 자요.
 buy already|Did you already buy the tickets?|벌써 표를 샀어요?

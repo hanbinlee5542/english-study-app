@@ -37,7 +37,7 @@ cent:cents coin:coins|These two coins are worth fifty cents.|이 동전 두 개�
 cash wallet|I have some cash in my wallet.|지갑에 현금이 좀 있어요.
 supermarket sell|Does the supermarket sell flowers?|그 슈퍼마켓에서는 꽃도 파나요?
 mall customer:customers|The mall was full of customers.|쇼핑몰에 손님이 가득했어요.
-jeans belt|I need a belt for these jeans.|이 청바지에 쓸 허리띠가 필요해요.
+jeans|I need a belt for these jeans.|이 청바지에 쓸 허리띠가 필요해요.
 cap backpack|My cap is in my backpack.|내 모자는 배낭 안에 있어.
 glove:gloves scarf|Don't forget your scarf and gloves.|목도리와 장갑을 잊지 마세요.
 cheap expensive|The tickets were cheap, but the food was expensive.|표는 저렴했지만 음식은 비쌌어요.

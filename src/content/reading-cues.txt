@@ -1348,3 +1348,26 @@ cover|덮다|roof is @ with/in
 earth|지구|orbiting/orbits/around/above the @;around @ $
 around|주위에|@ earth;@ the planet/earth
 hold|잡다|@ a shell
+look|바라보다|@ at;@ up at;@ out of;@ closely;@ around
+look|~해 보이다|@ happy/tired/excited/angry/sad/worried/good/great/nice/beautiful/sick/busy/different/familiar/like;@ very/so/really/too tired/happy/nice/busy/different/good/young;@ a little different;it @ in the photos;it @ hot/warm/sunny/humid/muggy/bright/sweltering/cold/cool/freezing/chilly/snowy/frosty/clear/mild/breezy/cloudy/foggy/windy/stormy/rainy/dusty/hazy/gray/unsettled/overcast
+stop|멈추다|@ at a/the red;@ doing/talking/working/raining/crying/smoking/trying;has/have @;bus @ here/at;^ @ here
+stop|정류장|at the @ $;bus @ $;next/wrong/last/first/nearest/shuttle @;one @ early;@ near my house
+space|공간|some/enough/more/extra/less/little/much/free/storage/parking/office/public @;measure the @;@ for the/a/your;waste of @
+space|우주|outer @;in/into/from @ $;@ station/travel/mission/exploration
+steam|찌다|@ broccoli/rice/vegetables/dumplings;@ the fish/vegetables
+steam|증기|@ train/engine/rose/rises/coming;cloud of @
+chicken|닭고기|fried/grilled/roast/roasted/baked/raw/eat/ate/cook/cooked/order/ordered @;@ and rice;@ soup/salad/sandwich/breast/curry/noodle
+chicken|닭|baby/live/six @;feed the @;@ laid an egg
+belt|허리띠|leather/brown/black/my/this @;@ for these jeans;wear a @
+belt|운반 벨트|suitcase/bag is on the @;on the @ at baggage
+launch|출시하다|@ the/a/an app/product/service/campaign/website;@ a new app/product/service/website
+launch|발사하다|rocket is @;@ a/the rocket/satellite;@ into orbit
+sit|앉다|@ down/here/there;@ on a/the branch/chair/bench/sofa/floor;dog/cat/bird/birds/rabbit is/are @;@ next to me;please @;@ in the shade;i/we @ beside/by;usually @ by
+sit|놓여 있다|suitcase/cups/statue/bottle/box @ on;house/village @ on/at
+hang|걸다|@ my/your/his/her/our/the/this coat/picture/hat/jacket/clothes;@ it on;@ the laundry
+hang|걸려 있다|@ from the;helmet is @;helmet @ on/from;lights/lanterns @ from
+swing|흔들다|@ my/your/his/her/their arms;@ the/a bat;@ at the ball
+swing|흔들리다|bell is @;lamp @ in the wind;door @ open
+break|부서지다|wave/waves are/is @;waves @ on/against
+against|~에 부딪쳐|crash/crashing/crashed/beat/beating/beats/broke/break/breaking @ the rocks/window/wall/shore/glass
+stop|들르다|@ at the store/supermarket/cafe/bakery;@ for coffee/lunch/gas

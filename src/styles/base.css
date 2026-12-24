@@ -63,7 +63,10 @@ hr{border:none;border-top:1px solid var(--line);width:100%;margin:0}
 .secondary{color:var(--strong);background:var(--tint)}
 .minor,.chips button{padding:9px 14px;font-size:.925rem;min-height:40px;border-radius:11px}
 .chips{gap:8px}
-.chips button[aria-pressed=true],.secondary:hover:not(:disabled),.minor:hover:not(:disabled),.chips button:hover{border-color:var(--accent);color:var(--strong);background:var(--tint)}
+.chips button[aria-pressed=true],.secondary:hover:not(:disabled),.minor:hover:not(:disabled){border-color:var(--accent);color:var(--strong);background:var(--tint)}
+@media(hover:hover){
+ .chips button:hover:not(:disabled):not([aria-pressed=true]){color:var(--strong);border-color:var(--line)}
+}
 .text-action{gap:3px;color:var(--muted);font-size:.925rem;min-height:32px;font-weight:550}
 .text-action:hover{color:var(--strong)}
 .text-action.accent,.accent{color:var(--strong)}

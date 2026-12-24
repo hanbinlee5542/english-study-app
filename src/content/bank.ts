@@ -4,6 +4,7 @@ import links from './relations.txt?raw'
 import featuredForms from './featured-forms.txt?raw'
 import {indexPhrases,setPhraseForms} from './anchors'
 import {spellings} from './spelling'
+import {indexWordTopics} from './subtopics'
 import words from './featured.txt?raw'
 import secondary from './featured-senses.txt?raw'
 import phrases from './sentences.txt?raw'
@@ -17,7 +18,8 @@ function parse(file:string){
 function itemId(en:string){
  return 'base-'+en.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
 }
-function withSpellings(entry:Item){
+function prepareWord(entry:Item){
+ indexWordTopics(entry)
  const rule=spellings.get(entry.en.toLowerCase())
  if(!rule)return entry
  if(!rule.gloss||entry.ko===rule.gloss)entry.alt=rule.forms
@@ -48,7 +50,7 @@ for(const [en,grade,topic,pos,gloss,context,example,exampleKo,tip,related] of pa
  const [ko,...meanings]=gloss.split('/')
  item.senses.push({grade:+grade,topic,topics:[topic],pos,ko,meanings,ipa:item.ipa,context,example,exampleKo,tip,related})
 }
-for(const item of handpicked)if(item.level===1)withSpellings(item)
+for(const item of handpicked)if(item.level===1)prepareWord(item)
 // Recognize inflections for lookup and hints without accepting a different tense as a correct answer.
 for(const [en,...forms] of parse(featuredForms)){
  const expression=handpicked.find(i=>i.en===en&&i.level===2)
@@ -84,14 +86,14 @@ function parseTsv(text:string):Item[]{
   const [ko,...meanings]=gloss.split('/')
   const topics=topic.split('/')
   const item={id:itemId(en),grade:Number(grade),topic:topics[0],topics,pos,en,ko,meanings,ipa,level:1}
-  if(!data)return withSpellings(example?{...item,example,exampleKo,tip,related,context}:item)
+  if(!data)return prepareWord(example?{...item,example,exampleKo,tip,related,context}:item)
   const rows:string[][]=JSON.parse(data)
   const senses:Sense[]=rows.map(([g,t,p,k,context,example,exampleKo,pron,spelling,tip,related])=>{
    const [ko,...meanings]=k.split('/')
    const topics=t.split('/')
    return {en:spelling||en,grade:+g,topic:topics[0],topics,pos:p,ko,meanings,context,example,exampleKo,ipa:pron||ipa,tip,related}
   })
-  return withSpellings({...item,...senses[0],senses})
+  return prepareWord({...item,...senses[0],senses})
  })
 }
 export function createLibrary(){

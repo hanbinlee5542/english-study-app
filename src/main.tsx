@@ -14,6 +14,7 @@ import { initialProfile, fullDate, grades } from './domain/model'
 import { Home } from './ui/Home'
 import { Dialog,LinkRow } from './ui/primitives'
 import {Reminders} from './ui/Reminders'
+import {useBarHeight} from './ui/barHeight'
 import {canReloadLocally,prepareOffline,refreshOffline,useRecoveryStatus} from './storage/offline'
 import './styles/pages.css'
 import './styles/library.css'
@@ -41,10 +42,11 @@ function Brand(){
 }
 function Shell({children}:{children:ReactNode}){
  const {route,profile,go,setOverlay,time,online,cloud,temporary,saveError,active,progress}=useApp()
+ const navigation=useBarHeight<HTMLElement>('--rail-height')
  const firstVisit=route.page==='home'&&profile.prefs.assessed===null&&profile.prefs.config.grade===null&&!active.length&&!progress.all.length
  const standalone=window.matchMedia('(display-mode: standalone)').matches
  return <div className="shell">
-  <aside className="rail">
+  <aside className="rail" ref={navigation}>
     <Brand/>
     <nav aria-label="주 메뉴">{pages.map(({route:r,name,icon:Icon})=><a href={'#'+r} key={r} aria-current={route.page===r?'page':undefined}>
       <Icon size={22} strokeWidth={route.page===r?2.45:2.05}/><span>{name}</span>

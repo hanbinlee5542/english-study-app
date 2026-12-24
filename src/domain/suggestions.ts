@@ -1,9 +1,10 @@
 import { grades, levels, type Config, type Item } from './model'
+import {subtopics} from '../content/subtopics'
 import { filterItems, useable } from './plan'
 
 export type Suggestion = {
   label: string
-  change: {grade:number} | {level:number} | {topic:''} | {query:''}
+  change: {grade:number} | {level:number} | {topic:string} | {query:''}
   count: number
 }
 
@@ -34,7 +35,9 @@ export function suggestChanges(bank:Item[], config:Config, available:number):Sug
   }
   const add=(suggestion?:Suggestion)=>{if(suggestion)out.push(suggestion)}
   if(grade!==null)add(near(grade,0,grades.length-1,g=>candidate('어휘 '+grades[g],{grade:g})))
-  if(topic)add(candidate('모든 주제',{topic:''}))
+  const group=subtopics.get(topic)
+  if(group)add(candidate(group.parent+' 전체',{topic:group.parent}))
+  if(topic&&(!group||!out.some(s=>'topic' in s.change)))add(candidate('모든 주제',{topic:''}))
   if(!out.length||query.trim())add(near(level,1,levels.length,n=>candidate('Lv. '+n+' '+levels[n-1],{level:n})))
   if(query.trim()&&out.length<2)add(candidate('검색어 지우기',{query:''}))
   return out.slice(0,2)

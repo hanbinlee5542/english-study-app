@@ -128,10 +128,11 @@ button.goal-sub:hover strong{color:var(--strong)}
  .shell{padding-left:0}
  .rail{position:fixed;inset:auto 0 0 0;width:auto;height:auto;padding:6px 9px max(6px,env(safe-area-inset-bottom));border-top:1px solid var(--line);border-right:0;overflow:visible}
  .rail .brand,.rail-bottom{display:none}
- nav{flex-direction:row;justify-content:space-around;gap:3px}
- nav a{flex:1;font-size:.78rem;min-height:53px;padding:6px 2px;gap:3px}
+ nav{display:grid;grid-template-columns:repeat(5,minmax(max-content,1fr));gap:3px}
+ nav a{min-width:40px;font-size:.78rem;min-height:53px;padding:6px 2px;gap:3px}
  nav a[aria-current]{background:transparent}
- .main{padding:17px 20px calc(98px + env(safe-area-inset-bottom))}
+ .main{padding:17px 20px calc(28px + var(--rail-height,70px))}
+ .main :focus{scroll-margin-bottom:calc(12px + var(--rail-height,70px))}
  .top{flex-wrap:wrap;gap:20px 10px;margin-bottom:18px}
  .top .brand{display:flex;font-size:1.38rem;gap:7px}
  .brand img{width:31px;height:31px}

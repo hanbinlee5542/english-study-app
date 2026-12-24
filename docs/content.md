@@ -63,6 +63,15 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 
 CMUdict에 발음이 여러 개 있는 경우 첫 항목이 학습 중인 품사와 다를 수 있다. [graduate](https://dictionary.cambridge.org/us/pronunciation/english/graduate)의 마지막 모음과 [perfect](https://dictionary.cambridge.org/us/pronunciation/english/perfect)의 품사별 강세를 미국식 발음과 대조했다. [accent](https://dictionary.cambridge.org/pronunciation/english/accent), [survey](https://dictionary.cambridge.org/us/pronunciation/english/survey), [impact](https://dictionary.cambridge.org/us/dictionary/english/impact), [transfer](https://dictionary.cambridge.org/pronunciation/english/transfer)도 대조해 뜻별로 대표 발음을 정했다. 표기는 학습용으로 단순화했다. 같은 품사에도 여러 발음이 가능하며 기기 음성이 모든 단독 단어의 문맥을 구분하지 못할 수 있다.
 
+## 세부 주제
+
+[세부 주제 목록](../src/content/subtopics.txt)은 큰 주제를 고른 다음 선택할 수 있는 연습 범위다. 주제 이름은 설정과 무제한 학습의 저장값에도 쓰이므로 이름을 바꿀 때 기존 기록의 호환성을 확인한다.
+
+- `@취미|축구`로 묶음을 시작한다. `단어|goalkeeper shot=슛`처럼 여러 뜻 중 연습할 뜻을 지정한다. 띄어쓰기는 밑줄, 복수 선택은 쉼표로 구분한다. 해당 뜻에만 상위 주제를 연결하며 기존의 대표 주제를 유지한다.
+- `문구|play-soccer`는 지정된 상황의 짧은 표현과 문장을 함께 연결한다. `항목|phrase:take-off=이륙하다`처럼 개별 구동사의 뜻이나 문장 ID를 지정할 수도 있다. 같은 표제어에 새 뜻을 추가하면 [주제 시험](../tests/subtopics.test.ts)이 빠진 뜻 지정을 찾는다.
+- 문장 해설의 단어 뜻은 [고정 문형](../src/content/pattern-cues.txt)과 [상황별 문구](../src/content/slot-cues.txt)에서 검토한 경우를 구분한다. 개인이 입력한 글에는 공용 수업의 배정을 적용하지 않는다.
+- 주제 목록은 [Vite의 빌드 설정](https://vite.dev/guide/build#chunking-strategy)과 [Rolldown의 코드 분할 설정](https://rolldown.rs/reference/OutputOptions.codeSplitting)을 이용해 별도 파일로 묶는다. 오프라인 설치 목록에도 함께 들어간다.
+
 ## 문장
 
 선별한 예문은 `src/content/sentences.txt`, 장문은 `src/content/long.txt`에 둔다. 문형 연습은 직접 작성한 상황 표현과 문형을 같은 태그 안에서 조합한다. 예를 들어 설거지하기라는 동작으로 부탁, 과거 경험, 과거 사실과 다른 가정을 각각 연습한다. 결합 결과는 별도 작문을 한 문장 수와 구분한다.

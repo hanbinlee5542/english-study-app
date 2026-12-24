@@ -1,13 +1,16 @@
 import {useEffect,useMemo,useRef,useState} from 'react'
 import {ArrowUp,Check,ChevronDown,GraduationCap,Play,SlidersHorizontal, Sparkles, ChevronRight,Infinity as InfinityIcon} from 'lucide-react'
 import {useApp} from '../app'
+import {subtopics} from '../content/subtopics'
 import {grades,gradeLabels,levels,taskLabel,taskTypes,type Config,type Task,topics,initialConfig} from '../domain/model'
 import {exampleForSet} from '../domain/selection'
 import {filterItems,plan,recommendedTypes,typesForLevel,useable} from '../domain/plan'
 import {suggestChanges,type Suggestion} from '../domain/suggestions'
 import { Toggle } from './primitives'
+import {useBarHeight} from './barHeight'
 export function Learn(){
  const {profile:p,bank,progress,changePrefs,start,setOverlay,route,active,go}=useApp()
+ const actions=useBarHeight<HTMLDivElement>('--actions-height')
  const c=p.prefs.config
  const levelsTitle=useRef<HTMLHeadingElement>(null)
  const settingsTitle=useRef<HTMLHeadingElement>(null)
@@ -37,7 +40,18 @@ export function Learn(){
  const estimate=p.prefs.assessed??1
  const preview=useMemo(()=>plan({pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:c.grade??estimate,scope:c}),[pool,progress,p.meta,c,estimate])
  const count=preview.rows.length
- const desc=c.topic||c.query||levels[c.level-1]
+ const group=subtopics.get(c.topic)
+ const parent=group?.parent??c.topic
+ const desc=group?.label||c.topic||c.query||levels[c.level-1]
+ const choices=useMemo(()=>{
+  if(!parent)return []
+  const groups=[...subtopics.values()].filter(g=>g.parent===parent)
+  if(!groups.length)return []
+  const all=group?filterItems(bank,{...c,topic:parent}):pool
+  return [{key:parent,label:parent+' 전체',count:all.length},...groups.map(g=>({
+   key:g.key,label:g.label,count:g===group?pool.length:filterItems(all,{...c,topic:g.key}).length,
+  }))]
+ },[bank,c,parent,group,pool])
  const example=useMemo(()=>exampleForSet(pool,preview.rows,c.grade??estimate,c.grade==null&&p.prefs.assessed==null&&!c.topic&&!c.query.trim()),[pool,preview.rows,c,estimate,p.prefs.assessed])
  const supported=useMemo(()=>new Set(taskTypes.filter(t=>bank.some(i=>i.level===c.level&&useable(i,t)))),[bank,c.level])
  const incompatible=c.types.filter(t=>!supported.has(t))
@@ -76,10 +90,10 @@ export function Learn(){
     </button>)}</div>
     <div className="paper level-sample">
      <label>어휘 수준
-      <select value={c.grade??-1} onChange={e=>change({grade:+e.target.value<0?null:+e.target.value})}>
+      <span className="picker"><select value={c.grade??-1} onChange={e=>change({grade:+e.target.value<0?null:+e.target.value})}>
        <option value={-1}>자동 추천 · {grades[estimate]} 기준</option>
        {grades.map((g,i)=><option key={g} value={i}>{g} · {gradeLabels[i]}</option>)}
-      </select>
+      </select><ChevronDown size={16} aria-hidden="true"/></span>
      </label>
      <div className="example">
       {example?<><span>예시</span><span lang="en">{example.en}</span></>
@@ -101,7 +115,12 @@ export function Learn(){
     <div className="spread"><h2>학습 주제</h2>
      <button className="text-action all-topics" aria-pressed={!c.topic} onClick={()=>change({topic:''})}>{!c.topic&&<Check size={15}/>}전체 랜덤</button>
     </div>
-    <div className="chips topic-options">{topics.map(t=><button key={t} aria-pressed={c.topic===t} onClick={()=>change({topic:c.topic===t?'':t})}>{t}</button>)}</div>
+    <div className="chips topic-options">{topics.map(t=><button key={t} aria-pressed={parent===t} onClick={()=>change({topic:parent===t?'':t})}>{t}</button>)}</div>
+    {choices.length>0&&<label className="subtopic">세부 주제
+     <span className="picker"><select value={c.topic} onChange={e=>change({topic:e.target.value})}>
+      {choices.map(({key,label,count})=><option key={key} value={key} disabled={!count&&key!==parent&&key!==c.topic}>{label} · {count}개</option>)}
+     </select><ChevronDown size={16} aria-hidden="true"/></span>
+    </label>}
     <input value={c.query} type="search" onChange={e=>change({query:e.target.value})} aria-label="주제 직접 입력" placeholder="주제나 단어로 검색해 보세요" maxLength={80}/>
    </section>
   </div>
@@ -120,7 +139,7 @@ export function Learn(){
      <Toggle label="엄격하게 채점" note="대소문자와 구두점까지 확인해요." checked={p.prefs.strict} onChange={strict=>changePrefs({strict})}/>
     </div>}
     <div ref={summary} tabIndex={-1} className="preview stack tight" aria-live="polite">
-      <strong>Lv. {c.level} · {levels[c.level-1]}{c.grade!==null&&' · '+grades[c.grade]}</strong>
+      <strong>Lv. {c.level} · {levels[c.level-1]}{c.grade!==null&&' · '+grades[c.grade]}{group&&' · '+group.label}</strong>
       {invalidSize?<p>1~200 사이의 정수를 입력하세요.</p>:!count?<p>일치하는 문제가 없어요.{incompatible.length===c.types.length?' 문제 유형이나 단계를 조정해 보세요.':suggestions.length===0&&' 주제나 어휘 수준을 조정해 보세요.'}</p>:<>
        <p>새 표현 {preview.fresh}개 · 복습 {preview.reviews}개</p>
        {count<c.size&&<small>조건에 맞는 {count}문제만 출제해요.</small>}
@@ -149,7 +168,7 @@ export function Learn(){
        </button>)}
       </div>}
     </div>
-    <div className="learn-actions">
+    <div className="learn-actions" ref={actions}>
      <button type="button" className="secondary learn-jump" onClick={jump}>
       {atSettings?<><ArrowUp size={17}/>학습 단계</>:<><SlidersHorizontal size={17}/>{!count&&!invalidSize?'조건 보기':'문제 수'}</>}
      </button>

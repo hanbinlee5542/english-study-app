@@ -1,5 +1,6 @@
 import type {Attempt, Config, Item, Meta, Sense} from './model'
 import {recordedSense} from './legacySenses'
+import {inSubtopic,subtopics} from '../content/subtopics'
 
 /** Keep one headword ID. A question retains the gloss in use when it was created. */
 export function inSense(item:Item,gloss?:string):Item{
@@ -44,13 +45,18 @@ export function allMeanings(item:Item){
 
 export type SenseScope=Pick<Config,'topic'|'grade'|'query'>
 type Condition=Pick<Config,'topic'|'grade'>
-function matches(s:Item|Sense,en:string,config:Condition,query:string){
- return (!config.topic||s.topic===config.topic||s.topics?.includes(config.topic))&&
-   (config.grade===null||s.grade===config.grade)&&
-   (!query||[s.en??en,...(s.alt??[]),s.ko,s.context,s.topic,s.example,s.exampleKo,...(s.meanings??[]),...(s.topics??[])].some(t=>t?.toLowerCase().includes(query)))
+function matches(s:Item|Sense,item:Item,config:Condition,query:string){
+ if(config.grade!==null&&s.grade!==config.grade)return false
+ if(config.topic){
+  const group=subtopics.get(config.topic)
+  const parent=group?.parent??config.topic
+  if(s.topic!==parent&&!s.topics?.includes(parent))return false
+  if(group&&!inSubtopic(group,item,s))return false
+ }
+ return !query||[s.en??item.en,...(s.alt??[]),s.ko,s.context,s.topic,s.example,s.exampleKo,...(s.meanings??[]),...(s.topics??[])].some(t=>t?.toLowerCase().includes(query))
 }
 export function matchingSenses(item:Item,config:Condition,query:string){
- const choices=item.senses?.filter(s=>matches(s,item.en,config,query))??[]
+ const choices=item.senses?.filter(s=>matches(s,item,config,query))??[]
  if(query&&choices.length>1){
   // An exact Korean gloss takes priority over incidental matches in examples.
   const exact=choices.filter(s=>[s.ko,...s.meanings].some(gloss=>gloss.toLowerCase()===query))
@@ -59,7 +65,7 @@ export function matchingSenses(item:Item,config:Condition,query:string){
  return choices
 }
 export function forTopic(item:Item,config:Condition,query:string):Item|undefined{
- if(!item.senses?.length)return matches(item,item.en,config,query)?item:undefined
+ if(!item.senses?.length)return matches(item,item,config,query)?item:undefined
  const first=matchingSenses(item,config,query)[0]
  if(first)return inSense(item,first.ko)
 }

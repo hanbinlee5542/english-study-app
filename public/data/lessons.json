@@ -29,12 +29,12 @@
     ]
   },
   "selected": {
-    "phrases": 144,
-    "sentences": 142,
+    "phrases": 148,
+    "sentences": 147,
     "byLevel": [
-      144,
-      47,
-      44,
+      148,
+      51,
+      45,
       14,
       13,
       12,
@@ -43,8 +43,8 @@
     "byGrade": [
       20,
       75,
-      131,
-      31,
+      132,
+      39,
       14,
       8,
       7
@@ -52,10 +52,10 @@
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 364,
+    "sentences": 371,
     "byLevel": [
       0,
-      72,
+      79,
       65,
       53,
       53,
@@ -66,7 +66,7 @@
       61,
       70,
       45,
-      43,
+      50,
       35,
       51,
       59
@@ -903,6 +903,26 @@
           "lesson:choices-risk",
           "lesson:choices-test"
         ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:house-sweater",
+          "lesson:house-batteries",
+          "lesson:house-damp",
+          "lesson:house-windows",
+          "lesson:house-spare",
+          "lesson:house-cubes",
+          "lesson:house-light"
+        ]
       }
     ]
   },
@@ -929,12 +949,12 @@
     ]
   },
   "unique": {
-    "phrases": 1308,
-    "sentences": 31047,
+    "phrases": 1312,
+    "sentences": 31059,
     "byLevel": [
-      1308,
-      3026,
-      5023,
+      1312,
+      3037,
+      5024,
       6157,
       6730,
       5540,
@@ -943,8 +963,8 @@
     "byGrade": [
       246,
       2828,
-      11842,
-      9897,
+      11843,
+      9912,
       4985,
       2166,
       391
@@ -952,11 +972,11 @@
   },
   "byTopic": {
     "일상": {
-      "phrases": 124,
-      "sentences": 1749,
+      "phrases": 125,
+      "sentences": 1759,
       "byLevel": [
-        124,
-        296,
+        125,
+        306,
         345,
         349,
         296,
@@ -967,7 +987,7 @@
         85,
         578,
         758,
-        242,
+        253,
         198,
         12,
         0
@@ -996,10 +1016,10 @@
       ]
     },
     "여행": {
-      "phrases": 174,
+      "phrases": 176,
       "sentences": 3034,
       "byLevel": [
-        174,
+        176,
         337,
         483,
         625,
@@ -1010,8 +1030,8 @@
       "byGrade": [
         24,
         213,
-        1577,
-        893,
+        1578,
+        894,
         413,
         88,
         0
@@ -1107,11 +1127,11 @@
     },
     "쇼핑": {
       "phrases": 129,
-      "sentences": 3555,
+      "sentences": 3556,
       "byLevel": [
         129,
         418,
-        579,
+        580,
         670,
         833,
         621,
@@ -1121,7 +1141,7 @@
         46,
         574,
         1556,
-        984,
+        985,
         420,
         104,
         0
@@ -1194,11 +1214,11 @@
       ]
     },
     "기술": {
-      "phrases": 75,
-      "sentences": 2408,
+      "phrases": 76,
+      "sentences": 2409,
       "byLevel": [
-        75,
-        132,
+        76,
+        133,
         400,
         520,
         585,
@@ -1209,7 +1229,7 @@
         0,
         117,
         1045,
-        985,
+        987,
         260,
         56,
         20

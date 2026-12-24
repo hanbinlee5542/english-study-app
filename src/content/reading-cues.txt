@@ -1273,3 +1273,15 @@ adopt|입양하다|@ a/the dog/cat/child/puppy/baby;@ children
 adopt|채택하다|@ a/the new approach/policy/system;@ this plan/method
 fundraiser|모금 행사|holding/hold/held/organize a @;@ for the library
 fundraiser|모금 활동가|as a @;professional @
+earth|지구|planet @;orbiting/orbits/orbit @;around the @;on @;the @ revolves
+earth|흙|wet/damp/loose/dry/soft @;a little @
+orbit|궤도|in/into @;@ around
+orbit|궤도를 돌다|is/are @;@ earth/mars;@ the sun/earth/planet
+lie|놓여 있다|@ beside/along;passport/book/keys @ next to
+scale|저울|parcel/box/package is on the @;weigh * on the @;on the @ $
+cracked|금이 간|screen/glass/phone is @;@ glass/screen/window
+dock|접안하다|ship/ferry/boat is @
+glass|유리잔|the @ is overflowing
+wave|파도|@ are crashing;@ crash against/on
+cover|덮다|panels @ the roof;solar panels @
+back|등|on its @;on my/his/her @ $

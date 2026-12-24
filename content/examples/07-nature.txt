@@ -1,6 +1,6 @@
 # 자연과 동물
 air countryside|The air is fresh in the countryside.|시골은 공기가 상쾌해요.
-earth ocean|The ocean covers most of the Earth.|바다는 지구 표면의 대부분을 덮고 있어요.|행성 이름으로 쓸 때 Earth라고도 적어요.
+ocean|The ocean covers most of the Earth.|바다는 지구 표면의 대부분을 덮고 있어요.
 ground leaf:leaves autumn|In autumn, leaves fall to the ground.|가을이 되면 나뭇잎이 땅에 떨어져요.
 hill grow wildflower:wildflowers|Wildflowers grow on the hill.|언덕에 들꽃이 자라요.
 sand summer|We played in the sand all summer.|우리는 여름 내내 모래밭에서 놀았어요.

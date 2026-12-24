@@ -215,7 +215,7 @@
 1	일상/건강/취미	동사	run	달리다/뛰다	ɹʌn	[["1","일상/건강/취미","동사","달리다/뛰다","아침 운동","I run in the park before breakfast.","아침을 먹기 전에 공원에서 달려요.",""],["3","직장","동사","운영하다/경영하다","가게 관리","They run a small bakery.","그들은 작은 빵집을 운영해요.",""],["3","기술","동사","실행하다/구동하다","컴퓨터 프로그램","Can this computer run the program?","이 컴퓨터로 그 프로그램을 실행할 수 있을까요?",""]]
 1	일상	동사	sit	앉다	sɪt		Please sit down here.	여기 앉아 주세요.
 1	일상	동사	stand	서다	stænd		You can stand next to me.	제 옆에 서도 돼요.
-1	일상/건강	동사	lie	눕다/누워 있다	laɪ	[["1","일상/건강","동사","눕다/누워 있다","잠깐 쉴 때","Can I lie down for a minute?","잠깐 누워도 될까요?",""],["2","일상/감정","동사","거짓말하다/거짓말을 하다","사실과 다른 말","Please don't lie to me.","나한테 거짓말하지 말아 줘요.",""],["2","일상","명사","거짓말","사실과 다른 말","That was a lie.","그건 거짓말이었어요.",""]]
+1	일상/건강	동사	lie	눕다/누워 있다	laɪ	[["1","일상/건강","동사","눕다/누워 있다","잠깐 쉴 때","Can I lie down for a minute?","잠깐 누워도 될까요?",""],["2","일상/감정","동사","거짓말하다/거짓말을 하다","사실과 다른 말","Please don't lie to me.","나한테 거짓말하지 말아 줘요.",""],["2","일상","명사","거짓말","사실과 다른 말","That was a lie.","그건 거짓말이었어요.",""],["3","일상/여행","동사","놓여 있다/위치하다/자리하다","물건이나 장소가 있는 위치","The keys lie beside the phone.","열쇠는 전화기 옆에 놓여 있어요.",""]]
 1	일상/건강	동사	sleep	자다/잠자다	slip		I often sleep on the train.	저는 기차에서 자주 잠을 자요.
 1	일상	동사	wake	잠에서 깨다	weɪk		I wake up early on weekdays.	평일에는 일찍 잠에서 깨요.
 1	일상/건강	동사	wash	씻다/세탁하다	wɑʃ		I need to wash my dirty clothes.	더러워진 옷을 빨아야 해요.
@@ -3258,7 +3258,7 @@
 0	자연	형용사	rainy	비가 오는	ˈɹeɪni		It was rainy yesterday.	어제는 비가 왔어요.
 1	자연	명사	wind	바람	wɪnd	[["1","자연","명사","바람","날씨","The wind is getting stronger.","바람이 점점 세지고 있어요.","wɪnd"],["3","일상","동사","감다/돌려 감다","시계나 줄을 다룰 때","Wind the string around the stick.","막대기에 줄을 감아 주세요.","waɪnd"]]
 1	자연	명사	air	공기	ɛɹ		The air is fresh in the countryside.	시골은 공기가 상쾌해요.
-1	자연	명사	earth	지구/흙	ɝθ		The ocean covers most of the Earth.	바다는 지구 표면의 대부분을 덮고 있어요.	행성 이름으로 쓸 때 Earth라고도 적어요.
+1	자연/학교	명사	earth	지구	ɝθ	[["1","자연/학교","명사","지구","우리가 사는 행성","The ocean covers most of the Earth.","바다는 지구 표면의 대부분을 덮고 있어요.","","","행성 이름으로 쓸 때 Earth라고도 적어요.",""],["2","자연","명사","흙/땅/토양","정원에 씨앗을 심을 때","Cover the seeds with a little earth.","씨앗 위에 흙을 조금 덮으세요.",""]]
 1	자연	명사	ground	땅/지면	ɡɹaʊnd		In autumn, leaves fall to the ground.	가을이 되면 나뭇잎이 땅에 떨어져요.
 1	자연	명사	river	강	ˈɹɪvɚ		The plane flew over the river.	비행기가 강 위를 날아갔어요.
 1	자연	명사	lake	호수	leɪk		We sat by the lake.	우리는 호수 옆에 앉았어요.
@@ -3464,7 +3464,7 @@
 3	자연	명사	atmosphere	대기/분위기	ˈætməsˌfɪɹ		In science class we drew the layers of Earth's atmosphere.	과학 시간에 지구의 대기층을 그렸어요.
 3	자연	명사	universe	우주	ˈjunəˌvɝs		My son is full of questions about the universe.	아들은 우주에 관해 궁금한 게 무척 많아요.
 3	자연	명사	galaxy	은하	ˈɡæləksi		The picture shows a distant galaxy shaped like a spiral.	사진에는 소용돌이 모양의 멀리 있는 은하가 보여요.
-3	자연	명사	orbit	궤도	ˈɔɹbət		The rocket carried a satellite into orbit.	로켓이 인공위성을 궤도에 올려 보냈어요.	궤도로 진입하는 것은 into orbit, 이미 궤도를 돌고 있는 것은 in orbit으로 표현해요.
+3	자연/기술	명사	orbit	궤도/공전 궤도	ˈɔɹbət	[["3","자연/기술","명사","궤도/공전 궤도","물체가 행성 주위를 돌며 지나는 길","The rocket carried a satellite into orbit.","로켓이 인공위성을 궤도에 올려 보냈어요.","","","궤도로 진입하는 것은 into orbit, 이미 궤도를 돌고 있는 것은 in orbit으로 표현해요.",""],["3","자연/기술","동사","궤도를 돌다/공전하다/주위를 돌다","위성이 행성을 중심으로 움직이는 동작","The moon orbits Earth.","달은 지구 주위를 돌아요.",""]]
 3	자연	명사	satellite	위성/인공위성	ˈsætəˌlaɪt		The rocket carried a satellite into orbit.	로켓이 인공위성을 궤도에 올려 보냈어요.
 3	자연	명사	gravity	중력	ˈɡɹævəti		We watched a short video about gravity on the moon.	달의 중력에 관한 짧은 영상을 봤어요.
 3	자연	명사	species	종/생물종	ˈspiʃiz		The park is home to several endangered species.	이 공원에는 여러 멸종 위기종이 살아요.	species는 단수와 복수의 형태가 같아요. 한 종은 one species예요.
@@ -7002,3 +7002,14 @@
 3	감정	형용사	refreshed	상쾌한/기운을 되찾은/개운한	ɹiˈfɹɛʃt		I felt refreshed after a short walk.	잠깐 산책하고 나니 개운했어요.
 3	감정	형용사	isolated	고립된/소외된/외톨이가 된	ˈaɪsəˌleɪtəd		It's easy to feel isolated when you work from home.	재택근무를 하다 보면 소외감을 느끼기 쉬워요.
 3	감정	형용사	trapped	갇힌/꼼짝 못 하는/옴짝달싹 못 하는	tɹæpt		I felt trapped in a job I didn't enjoy.	즐겁지 않은 일에 발이 묶인 기분이었어요.
+3	일상	명사	faucet	수도꼭지/수전	ˈfɔsət		Could you turn off the faucet for me?	수도꼭지 좀 잠가 주시겠어요?	미국에서는 수도꼭지를 주로 faucet이라고 해요. 물을 틀고 잠글 때는 turn on과 turn off를 써요.
+3	일상	명사	flame	불꽃/불길	fleɪm		The flame went out as soon as I opened the window.	창문을 열자마자 불꽃이 꺼졌어요.
+3	일상	동사	drip	똑똑 떨어지다/방울져 떨어지다	dɹɪp		Water is dripping from the kitchen faucet.	주방 수도꼭지에서 물이 똑똑 떨어지고 있어요.	drip에 -ing를 붙일 때는 끝의 p를 한 번 더 써요.
+3	일상	동사	flicker	깜박이다/일렁이다/깜빡이다	ˈflɪkɚ		The lights flickered during the storm.	폭풍이 치는 동안 불빛이 깜빡였어요.
+3	일상	형용사	cracked	금이 간/갈라진/금 간	kɹækt		I need to replace the cracked glass in the door.	문의 금이 간 유리를 교체해야 해요.	금이 간 상태를 나타낼 때 cracked를 명사 앞에 놓을 수 있어요.
+3	여행	동사	hover	공중에 떠 있다/한곳에 떠 있다/제자리비행을 하다	ˈhʌvɚ		A small bird hovered above the flowers.	작은 새 한 마리가 꽃 위에 떠 있었어요.	한곳에서 공중에 머무는 모습을 말해요.
+3	여행	명사	conveyor	컨베이어/운반 장치/이송 장치	kənˈveɪɚ		The conveyor carries boxes to the next room.	컨베이어가 상자를 옆방으로 나르고 있어요.
+3	여행	명사	handlebars	자전거 핸들/핸들/손잡이	ˈhændəlˌbɑɹz		I adjusted the handlebars on my bike.	자전거 핸들의 위치를 조절했어요.	양손으로 잡는 자전거 핸들은 보통 복수형 handlebars로 말해요.
+3	자연	동사	erupt	분출하다/분화하다/폭발하다	ɪˈɹʌpt		We visited the island years after the volcano erupted.	화산이 분화한 지 몇 년 뒤에 그 섬을 방문했어요.
+3	자연	동사	crawl	기다/기어가다/기어 다니다	kɹɔl		The baby is learning to crawl.	아기가 기는 법을 배우고 있어요.
+3	음식	명사	yolk	노른자/달걀노른자	joʊk		Separate the yolk from the egg white.	노른자와 흰자를 분리하세요.

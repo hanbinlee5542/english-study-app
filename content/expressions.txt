@@ -128,3 +128,7 @@
 2|일상|dry cleaner's|세탁소/드라이클리닝 세탁소|I'll pick up my suit from the dry cleaner's.|세탁소에서 정장을 찾아올게요.|가게 이름처럼 쓸 때 the dry cleaner's 뒤에 shop이 생략되어 있어요.
 2|건강|dry cough|마른기침/가래가 없는 기침|I still have a dry cough at night.|밤이면 아직도 마른기침이 나요.|가래가 나오지 않는 기침을 가리켜요.
 2|자연|go down|지다/저물다/수평선 아래로 내려가다|We watched the sun go down over the ocean.|우리는 바다 너머로 해가 지는 모습을 봤어요.|해가 뜬다고 할 때는 come up을 쓸 수 있어요.|goes down;went down;gone down;going down
+2|여행|boarding pass|탑승권/항공기 탑승권|Can I see your boarding pass, please?|탑승권을 보여 주시겠어요?|항공권을 구매하고 탑승 수속을 마치면 받는 표예요.|boarding passes
+3|여행|conveyor belt|컨베이어 벨트/수하물 벨트/운반 벨트|Our bags came out on the conveyor belt.|수하물 벨트를 타고 우리 가방들이 나왔어요.|공항이나 공장에서 물건을 한쪽으로 옮기는 움직이는 띠를 말해요.|conveyor belts
+3|기술|solar panel|태양광 패널/태양 전지판/태양광 발전 패널|We installed solar panels last year.|작년에 태양광 패널을 설치했어요.|solar는 태양에서 나오는 에너지를 이용한다는 뜻으로 쓰여요.|solar panels
+3|일상|back and forth|앞뒤로/이리저리/왔다 갔다|He walked back and forth while waiting for the bus.|그는 버스를 기다리며 이리저리 걸었어요.|한 방향으로 갔다가 되돌아오는 움직임을 반복할 때 써요.

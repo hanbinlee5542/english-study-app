@@ -18,7 +18,11 @@ import {RingingBell,Launch,LaughingBaby} from './illustrations/Actions'
 
 import {SeaTurtle,CrabAndShells,RiverTent} from './illustrations/Coast'
 
+import {LeakingFaucet,CrackedScreen,OverflowingGlass,CandleFlame,ParcelScale} from './illustrations/Objects'
+
 export const artwork:Record<SceneName,ComponentType>={
+ spill:OverflowingGlass,flame:CandleFlame,weighbox:ParcelScale,
+ tapleak:LeakingFaucet,damage:CrackedScreen,
  seaturtle:SeaTurtle,crab:CrabAndShells,rivertent:RiverTent,
  ringbell:RingingBell,rocket:Launch,baby:LaughingBaby,
  autumn:FallingLeaves,melting:MeltingSnowman,

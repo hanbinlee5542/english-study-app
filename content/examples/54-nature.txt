@@ -46,7 +46,7 @@ carbon|We calculated the carbon footprint of our trip.|우리 여행으로 생�
 atmosphere|In science class we drew the layers of Earth's atmosphere.|과학 시간에 지구의 대기층을 그렸어요.
 universe|My son is full of questions about the universe.|아들은 우주에 관해 궁금한 게 무척 많아요.
 galaxy|The picture shows a distant galaxy shaped like a spiral.|사진에는 소용돌이 모양의 멀리 있는 은하가 보여요.
-orbit satellite|The rocket carried a satellite into orbit.|로켓이 인공위성을 궤도에 올려 보냈어요.|궤도로 진입하는 것은 into orbit, 이미 궤도를 돌고 있는 것은 in orbit으로 표현해요.
+satellite|The rocket carried a satellite into orbit.|로켓이 인공위성을 궤도에 올려 보냈어요.
 gravity|We watched a short video about gravity on the moon.|달의 중력에 관한 짧은 영상을 봤어요.
 species endangered|The park is home to several endangered species.|이 공원에는 여러 멸종 위기종이 살아요.|species는 단수와 복수의 형태가 같아요. 한 종은 one species예요.
 creature marine|Can you name the marine creature in this photo?|이 사진 속 바다 생물의 이름을 말할 수 있나요?

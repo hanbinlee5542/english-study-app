@@ -83,6 +83,8 @@ pay pays paid paying
 sit sits sat sitting
 speak speaks spoke spoken speaking
 lie:눕다 lies lay lain lying
+lie:놓여_있다 lies lay lain lying
+drip drips dripped dripping
 lie:거짓말하다 lies lied lying
 lead leads led leading
 read reads reading

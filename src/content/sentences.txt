@@ -117,3 +117,8 @@
 3|2|자연|A turtle is swimming.|거북이가 헤엄치고 있어요.|swim은 끝에 m을 하나 더 쓰고 -ing를 붙여 swimming으로 만들어요.|The turtle is swimming.|seaturtle|turtle,swimming|현재진행형
 4|2|자연|A crab is between two shells.|게 한 마리가 조개껍데기 두 개 사이에 있어요.|두 물건 사이의 위치는 between을 써서 말해요.|There is a crab between two shells.|crab|crab,between,shells|위치를 나타내는 전치사
 4|2|취미|A tent stands beside the river.|강 옆에 텐트가 서 있어요.|강 바로 옆이라는 뜻으로 beside the river라고 해요.|There is a tent by the river.,A tent is next to the river.|rivertent|tent,river|위치를 나타내는 전치사
+3|3|일상|The faucet is leaking.|수도꼭지에서 물이 새고 있어요.|물이 새는 곳을 주어로 쓰면 The faucet is leaking이 돼요. 물을 주어로 쓰면 Water is leaking from the faucet이라고 해요.|Water is leaking from the faucet.,The faucet is dripping.|tapleak|faucet,leaking|현재진행형
+3|3|기술|The screen is cracked.|화면에 금이 가 있어요.|cracked는 금이 간 상태를 나타내요. 금이 갔다는 변화를 말할 때는 The screen cracked라고 해요.|The screen has a crack in it.,There's a crack in the screen.|damage|screen,cracked|형용사
+3|3|일상|The glass is overflowing.|잔에서 물이 넘치고 있어요.|overflow는 가장자리를 넘어 흘러나온다는 뜻이에요. 그릇이나 물을 주어로 쓸 수 있어요.|Water is overflowing from the glass.|spill|glass,overflowing|현재진행형
+3|3|일상|The candle is flickering.|촛불이 일렁이고 있어요.|flicker는 불빛이 밝아졌다 약해지거나 작게 흔들리는 모습을 나타내요.|The candle flame is flickering.,The flame is flickering.|flame|candle,flickering|현재진행형
+4|3|쇼핑|A parcel is on the scale.|저울 위에 소포가 하나 있어요.|무게를 잴 때 쓰는 scale 앞에 on을 붙여 저울 위의 위치를 말해요.|There is a parcel on the scale.,There's a package on the scale.,A package is on the scale.|weighbox|parcel,scale|위치를 나타내는 전치사

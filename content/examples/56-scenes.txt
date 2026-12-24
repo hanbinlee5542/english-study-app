@@ -1,0 +1,11 @@
+faucet|Could you turn off the faucet for me?|수도꼭지 좀 잠가 주시겠어요?|미국에서는 수도꼭지를 주로 faucet이라고 해요. 물을 틀고 잠글 때는 turn on과 turn off를 써요.
+flame|The flame went out as soon as I opened the window.|창문을 열자마자 불꽃이 꺼졌어요.
+drip:dripping|Water is dripping from the kitchen faucet.|주방 수도꼭지에서 물이 똑똑 떨어지고 있어요.|drip에 -ing를 붙일 때는 끝의 p를 한 번 더 써요.
+flicker:flickered|The lights flickered during the storm.|폭풍이 치는 동안 불빛이 깜빡였어요.
+cracked|I need to replace the cracked glass in the door.|문의 금이 간 유리를 교체해야 해요.|금이 간 상태를 나타낼 때 cracked를 명사 앞에 놓을 수 있어요.
+hover:hovered|A small bird hovered above the flowers.|작은 새 한 마리가 꽃 위에 떠 있었어요.|한곳에서 공중에 머무는 모습을 말해요.
+conveyor|The conveyor carries boxes to the next room.|컨베이어가 상자를 옆방으로 나르고 있어요.
+handlebars|I adjusted the handlebars on my bike.|자전거 핸들의 위치를 조절했어요.|양손으로 잡는 자전거 핸들은 보통 복수형 handlebars로 말해요.
+erupt:erupted|We visited the island years after the volcano erupted.|화산이 분화한 지 몇 년 뒤에 그 섬을 방문했어요.
+crawl|The baby is learning to crawl.|아기가 기는 법을 배우고 있어요.
+yolk|Separate the yolk from the egg white.|노른자와 흰자를 분리하세요.

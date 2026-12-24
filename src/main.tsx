@@ -5,7 +5,7 @@ import '@fontsource-variable/plus-jakarta-sans/wght.css'
 import 'pretendard/dist/web/variable/pretendardvariable.css'
 import './styles/base.css'
 import './styles/home.css'
-import { type Route, Provider,useApp } from './app'
+import { type Route, Provider,useApp,useStoredHere } from './app'
 import { readLocal,emptyHead,downloadFile } from './storage/db'
 import { currentUser, forgetErasedAccount,localAccount,watchStartupAccount } from './storage/cloud'
 import {prepareLessons,type MissingContent} from './content/startup'
@@ -15,7 +15,7 @@ import { Home } from './ui/Home'
 import { Dialog,LinkRow } from './ui/primitives'
 import {Reminders} from './ui/Reminders'
 import {useBarHeight} from './ui/barHeight'
-import {canReloadLocally,prepareOffline,refreshOffline,useRecoveryStatus} from './storage/offline'
+import {canReloadLocally,prepareOffline,refreshOffline,useRecoveryStatus,useOffline,useStandalone} from './storage/offline'
 import './styles/pages.css'
 import './styles/library.css'
 import './styles/study.css'
@@ -45,7 +45,7 @@ function Shell({children}:{children:ReactNode}){
  const review=route.page==='review'?route.id:view.review
  const navigation=useBarHeight<HTMLElement>('--rail-height')
  const firstVisit=route.page==='home'&&profile.prefs.assessed===null&&profile.prefs.config.grade===null&&!active.length&&!progress.all.length
- const standalone=window.matchMedia('(display-mode: standalone)').matches
+ const standalone=useStandalone()
  return <div className="shell">
   <aside className="rail" ref={navigation}>
     <Brand/>
@@ -69,8 +69,27 @@ function Shell({children}:{children:ReactNode}){
       <button className="icon settings" onClick={()=>go('settings')} title="설정" aria-label="설정"><Settings size={21}/></button>
      </div>
     </header>
+    {route.page==='home'&&(!online||cloud.account&&cloud.error)&&<Availability/>}
     {children}
   </main>
+ </div>
+}
+function Availability(){
+ const {online,temporary,saveError,cloud,go}=useApp()
+ const pack=useOffline()
+ const queued=cloud.account&&!temporary&&!saveError&&(!!cloud.pending||!!cloud.error)
+ const stored=useStoredHere(queued)
+ const ready=pack.status==='ready'
+ const checking=pack.status==='preparing'
+ const local=ready?'저장된 문제로 학습할 수 있어요.':checking?'학습 자료를 확인하고 있어요.':
+  pack.status==='incomplete'?'일부 자료는 다시 내려받아야 해요.':'다시 열려면 인터넷 연결이 필요해요.'
+ const action=!online&&!ready&&!checking
+ return <div className="connection-note">
+  <div role="status">
+   {!online&&<p>{local}</p>}
+   {queued&&<p>{stored?'기기에 저장됨':'기기 저장 확인 중'} · {cloud.pending?'동기화 대기 '+cloud.pending+'건':'동기화 보류'}</p>}
+  </div>
+  {(action||queued)&&<button className="text-action accent" onClick={()=>go('settings',action?'data':'account')}>{action?'자료 확인':'동기화 확인'}</button>}
  </div>
 }
 interface InstallPrompt extends Event {prompt:()=>Promise<void>}

@@ -149,6 +149,20 @@ export function useApp(){
  if(!ctx)throw Error('Missing provider')
  return ctx
 }
+// Only confirm the exact profile whose write has completed. A pending server
+// exchange says nothing about the state of the browser's local transaction.
+export function useStoredHere(enabled:boolean){
+ const {profile,flush,temporary,saveError}=useApp()
+ const [stored,setStored]=useState<typeof profile>()
+ const check=enabled&&!temporary&&!saveError
+ useEffect(()=>{
+   if(!check){setStored(undefined);return}
+   let current=true
+   void flush().then(()=>{if(current)setStored(profile)}).catch(()=>{})
+   return ()=>{current=false}
+ },[check,profile,flush])
+ return check&&stored===profile
+}
 export function useStudyTimer(enabled:boolean,session?:string,question?:string){
  const {tick}=useApp()
  const current=useRef<StudyClock|null>(null)

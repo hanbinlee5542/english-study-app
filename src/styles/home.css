@@ -213,3 +213,9 @@ button.goal-sub:hover strong{color:var(--strong)}
  .top .welcome-title h1{order:0;flex-basis:auto}
  .top .welcome-title .text-action{font-size:.88rem}
 }
+.connection-note{display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin:0 0 16px;font-size:.94rem;color:var(--muted)}
+.connection-note .text-action{flex:none}
+@media(max-width:360px){
+ .tools{gap:5px}
+ .offline{gap:6px}
+}

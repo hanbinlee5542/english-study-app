@@ -756,6 +756,10 @@ test('A05 — two offline answers to the same question reconnect in reverse orde
   await button(p,'학습 나가기').click()
   await button(p,'저장하고 나가기').click()
   await expect(button(p,'이어서 학습하기')).toBeVisible()
+  if(!await p.evaluate(()=>navigator.onLine)){
+   await expect(p.locator('.connection-note')).toContainText(/기기에 저장됨 · 동기화 대기 [1-9]\d*건/)
+   await expect(p.locator('.connection-note')).not.toContainText('저장된 문제로 학습할 수 있어요')
+  }
   await button(p,'설정').click()
  }
  const backup=async(p:Page):Promise<Profile>=>{
@@ -796,7 +800,7 @@ test('A05 — two offline answers to the same question reconnect in reverse orde
    await button(p,'확인').click()
    await expect(p.locator('.result-label')).toBeVisible()
    await leave(p)
-   await expect(p.getByText(/오프라인 ·/)).toBeVisible()
+   await expect(p.getByText(/오프라인 · 기기에 저장됨 · 미전송 [1-9]\d*건/)).toBeVisible()
   }
   const first=Object.values((await backup(page)).attempts)[0]
   const second=Object.values((await backup(phone)).attempts)[0]

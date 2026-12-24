@@ -1,6 +1,6 @@
 import {useEffect,useRef,useState} from 'react'
 import { Cloud,RefreshCcw,LogIn, LogOut } from 'lucide-react'
-import { useApp } from '../app'
+import { useApp,useStoredHere } from '../app'
 import {requestCode,signIn,loginWarning} from '../storage/cloud'
 import {pendingErasures,removeProfile} from '../storage/db'
 import {discardAccountDraft} from '../storage/pending'
@@ -81,8 +81,10 @@ export function Connection(){
  }
  const progress=cloud.received?'기록 받는 중 · '+cloud.received+'건':
   cloud.transfer?'동기화 중 · '+cloud.transfer.sent+' / '+cloud.transfer.total+'건':'동기화 중…'
- const syncLabel=saveError?'기기 저장 확인 필요':!online?'오프라인':cloud.busy?progress:
-  cloud.error?'동기화 보류 · 기기에 저장됨':'미전송 '+cloud.pending+'건'
+ const stored=useStoredHere(cloud.account&&(!online||!!cloud.error))
+ const storageLabel=stored?'기기에 저장됨':'기기 저장 확인 중'
+ const syncLabel=saveError?'기기 저장 확인 필요':!online?'오프라인 · '+storageLabel:cloud.busy?progress:
+  cloud.error?'동기화 보류 · '+storageLabel:'미전송 '+cloud.pending+'건'
  if(temporary)return <p className="danger">임시 학습 중이에요. 창을 닫으면 기록이 사라지니 백업을 먼저 해 주세요.</p>
  if(!cloud.enabled)return <p className="sub">현재 이 기기에만 저장돼요. 다른 기기에서 이어가려면 아래에서 전체 기록을 백업하고 불러오세요.</p>
  return <>

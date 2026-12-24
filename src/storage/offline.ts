@@ -1,5 +1,17 @@
 import {useEffect,useState,useSyncExternalStore} from 'react'
 
+const display=window.matchMedia('(display-mode: standalone)')
+function subscribeDisplay(change:()=>void){
+ display.addEventListener('change',change)
+ return ()=>display.removeEventListener('change',change)
+}
+function standalone(){
+ return display.matches||(navigator as Navigator&{standalone?:boolean}).standalone===true
+}
+export function useStandalone(){
+ return useSyncExternalStore(subscribeDisplay,standalone)
+}
+
 type Status='development'|'unsupported'|'preparing'|'connecting'|'ready'|'incomplete'|'failed'
 type Report={status:Status,missing?:number,bytes?:number,update?:boolean}
 const available=import.meta.env.PROD&&'serviceWorker' in navigator&&window.isSecureContext
@@ -28,7 +40,7 @@ function inspect(worker:ServiceWorker,repair:boolean){
     port1.close()
     if(!data||!Number.isSafeInteger(data.total)||data.total<1||!Number.isSafeInteger(data.bytes)||data.bytes<1||
        !Number.isSafeInteger(data.missing)||data.missing<0||data.missing>data.total){reject(Error('missing'));return}
-    resolve({status:data.missing?'incomplete':'ready',missing:data.missing,bytes:data.bytes})
+    resolve({status:data.missing?'incomplete':'ready',missing:data.missing,bytes:data.bytes,update:!!data.update})
    }
    try{worker.postMessage(repair?'dayling.repair':'dayling.status',[port2])}
    catch(error){clearTimeout(timer);port1.close();port2.close();reject(error)}
@@ -77,7 +89,7 @@ export async function refreshOffline(repair=false){
    // document observes "activated", particularly after a WebKit navigation.
    const controlsTab=active===navigator.serviceWorker.controller&&serving(active)
    const status=next.status==='ready'&&!controlsTab?'connecting':next.status
-   publish({...next,status,update:!!registration.waiting})
+   publish({...next,status})
  }catch{
    if(id===request)publish({status:'failed'})
  }

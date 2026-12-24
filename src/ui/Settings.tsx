@@ -3,7 +3,7 @@ import { Bell,Check, ChevronRight,Database, Download, GraduationCap, Headphones,
 import { useApp } from '../app'
 import {dateKey, initialProfile,grades,type Profile} from '../domain/model'
 import {downloadFile,verify} from '../storage/db'
-import {useOffline,refreshOffline} from '../storage/offline'
+import {useOffline,refreshOffline,useStandalone} from '../storage/offline'
 import {reminderPermission} from '../storage/reminders'
 import {mergeBackup} from '../storage/merge'
 import {preferredVoice,say,silence,voices} from '../voice'
@@ -124,7 +124,7 @@ function Account(){
   <Connection/>
  </section>
 }
-function OfflineInfo(){
+function OfflineInfo({installed}:{installed:boolean}){
  const data=useOffline()
  const {online,temporary,saveError,flush}=useApp()
  const [saving,setSaving]=useState(false)
@@ -152,6 +152,7 @@ function OfflineInfo(){
  const retry=data.status==='incomplete'||data.status==='failed'
  return <div className="offline-info stack tight">
    <strong>오프라인 학습</strong>
+   <small>{installed?'홈 화면 앱으로 실행 중':'브라우저에서 실행 중'}</small>
    <p role="status">{messages[data.status]}</p>
    {data.status==='connecting'&&!temporary&&<button className="minor" disabled={saving||!online||saveError} onClick={event=>void reopen(event.currentTarget)}>{saving?'저장 중…':'저장하고 다시 열기'}</button>}
    {data.status==='ready'&&<small>학습 자료 약 {((data.bytes??0)/1024/1024).toFixed(1)}MB · 음성은 기기에 따라 인터넷 연결이 필요해요.</small>}
@@ -160,6 +161,7 @@ function OfflineInfo(){
  </div>
 }
 function DataSettings(){
+ const installed=useStandalone()
  const {profile,items,importRecords,temporary,replace:replaceStored,notify,setOverlay,go,cloud}=useApp()
  const [busy,setBusy]=useState(false)
  const [pending,setPending]=useState<Profile|null>(null)
@@ -201,10 +203,10 @@ function DataSettings(){
    <input type="file" aria-label="백업 파일" ref={file} accept=".json" hidden onChange={e=>{const selected=e.target.files?.[0];if(selected)void load(selected);e.target.value=''}}/>
    <LinkRow icon={<Upload size={20}/>} heading="백업 불러오기" onClick={()=>file.current?.click()}/>
    {error&&!pending&&!reset&&<p role="alert" className="danger">{error}</p>}
-   <LinkRow icon={<Download size={20}/>} heading="앱 설치 안내" onClick={()=>setOverlay({type:'install'})}/>
+   {!installed&&<LinkRow icon={<Download size={20}/>} heading="앱 설치 안내" onClick={()=>setOverlay({type:'install'})}/>}
    {!cloud.account&&<LinkRow danger icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>{setError('');setReset(true)}}/>}
    {cloud.account&&<p className="sub">로그아웃한 뒤 기기에 남아 있는 게스트 기록을 초기화할 수 있어요.</p>}
-   <OfflineInfo/>
+   <OfflineInfo installed={installed}/>
    <details className="notices"><summary>학습 자료와 오픈소스 안내</summary>
     <p>어휘 수준은 학습용 추정치예요. 확장 어휘의 미국식 발음은 CMUdict 자료에서 간략하게 변환해 발음과 강세가 문맥에 따라 달라질 수 있어요.</p>
     <a href="./licenses/cmudict.txt" target="_blank" rel="noreferrer">CMUdict 이용 조건</a>

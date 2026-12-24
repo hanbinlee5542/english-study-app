@@ -512,6 +512,13 @@ test('L04, R06 — mobile flow keeps the cooking meaning through an offline mist
  await page.getByText('내 오답 보기',{exact:true}).click()
  await expect(page.locator('.error-record')).toContainText('오한')
  await expect(page.locator('.error-record')).toContainText('정답 · 차갑게 식히다')
+ await expect.poll(()=>page.evaluate(()=>{
+  const summary=document.querySelector('.errors summary')!.getBoundingClientRect()
+  const record=document.querySelector('.error-record')!.getBoundingClientRect()
+  const nav=document.querySelector('.rail')!.getBoundingClientRect()
+  return summary.top>=0&&record.bottom<nav.top
+ })).toBe(true)
+ await page.screenshot({path:'.local/kitchen-review-320.png',scale:'css',animations:'disabled'})
  await button(page,'이 문제 복습').click()
  await expect(prompt).toContainText('냉장고')
  await expect(prompt).not.toContainText('오한')

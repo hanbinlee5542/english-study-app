@@ -1,3 +1,4 @@
+import {useLayoutEffect,useRef} from 'react'
 import {useListField,useListScroll} from './listView'
 import { CalendarCheck2, CheckCircle2, CircleAlert, Filter, Clock3, Play, Search, Star, X, RotateCcw } from 'lucide-react'
 import {useApp} from '../app'
@@ -15,6 +16,7 @@ export function Review(){
  const {progress,items,profile,go,start,time,route,setOverlay,changeMeta}=useApp()
  const tab=Math.max(0,destinations.indexOf(route.id))
  useListScroll(destinations[tab])
+ const searchLabel=tab===1?'오답 검색':'복습 검색'
  const [byTab,storeFilters]=useListField<Record<number,typeof defaults>>('conditions',{})
  const {query,filter,date,level,kind,skill,sort,star,max}=byTab[tab]??defaults
  const change=(patch:Partial<typeof defaults>)=>storeFilters(prev=>({...prev,[tab]:{...defaults,...prev[tab],max:30,...patch}}))
@@ -43,7 +45,7 @@ export function Review(){
    <section className="paper pad stack">
     {(groups[tab].length>0||query||hasFilter)&&<>
      <div className="row filters">
-      <div className="search"><Search size={18}/><input type="search" aria-label="오답 검색" value={query} onChange={e=>change({query:e.target.value})} placeholder="영어, 뜻, 오답, 메모 검색"/></div>
+      <div className="search"><Search size={18}/><input type="search" aria-label={searchLabel} aria-description="영어, 뜻, 내 답, 메모로 검색할 수 있어요." value={query} onChange={e=>change({query:e.target.value})} placeholder={searchLabel}/></div>
       <button className={'minor'+(hasFilter?' accent':'')} onClick={()=>change({filter:!filter,max})} aria-expanded={filter}><Filter size={16}/>필터 {hasFilter?'· 적용 중':''}</button>
      </div>
      {filter&&<div className="filter-panel">
@@ -86,11 +88,28 @@ function Mistakes({item,errors}:{item:Item,errors:Attempt[]}){
  const key='errors/'+errors[0]?.id
  const [open,setOpen]=useListField(key,false)
  const [max,setMax]=useListField(key+'/limit',5)
- return <details className="errors" open={open} onToggle={e=>setOpen(e.currentTarget.open)}>
+ const panel=useRef<HTMLDetailsElement>(null)
+ const reveal=useRef<number|null>(null)
+ useLayoutEffect(()=>{
+  const index=reveal.current
+  reveal.current=null
+  if(!open||index===null)return
+  const target=panel.current?.querySelectorAll<HTMLElement>('.error-record')[index]
+  if(!target)return
+  if(index>0)target.focus({preventScroll:true})
+  target.scrollIntoView({block:'nearest'})
+  // Keep the disclosure control in view when an answer is taller than the screen.
+  if(index===0)panel.current?.querySelector('summary')?.scrollIntoView({block:'nearest'})
+ },[open,max])
+ return <details ref={panel} className="errors" open={open} onToggle={e=>{
+   // A restored open disclosure must not override the saved list position.
+   if(!open&&e.currentTarget.open)reveal.current=0
+   setOpen(e.currentTarget.open)
+ }}>
    <summary>{open?'내 오답 접기':'내 오답 보기'}</summary>
    {open&&errors.slice(-max).reverse().map(a=>{
     const {original,answer,sentence}=correction(profile,item,a)
-    return <section className="error-record" key={a.id}>
+    return <section className="error-record" tabIndex={-1} key={a.id}>
       <small>{dateKey(a.time)} · {taskLabel(a.type)}</small>
       <strong lang="en">{sentence}</strong>
       <p>{a.result==='revealed'?'정답을 공개했어요':'내 답 · '+(a.answer||'입력 없음')}</p>
@@ -100,6 +119,6 @@ function Mistakes({item,errors}:{item:Item,errors:Attempt[]}){
       <button type="button" className="accent text-action" onClick={()=>setOverlay({type:'detail',item:original})}>표현과 해설 보기</button>
     </section>
    })}
-   {open&&max<errors.length&&<button className="minor" onClick={()=>setMax(max+5)}>이전 오답 더 보기</button>}
+   {open&&max<errors.length&&<button className="minor" onClick={()=>{reveal.current=max;setMax(max+5)}}>이전 오답 더 보기</button>}
  </details>
 }

@@ -4,7 +4,7 @@ import {begin} from '../src/domain/start'
 
 const button=(page:Page,name:string)=>page.getByRole('button',{name,exact:true})
 
-async function reports(page:Page){
+async function reports(page:Page,withOlderMistakes=false){
  const p=initialProfile()
  p.prefs.playQuestion=false
  p.prefs.playAnswer=false
@@ -16,6 +16,7 @@ async function reports(page:Page){
   p.sessions[session.id]={...session,started:time-2500,updated:time,finished:time}
   p.attempts[id]={id,item,session:session.id,qid:q.id,sense,type:q.type,time,updated:time,duration:2.5,assessment:false,retry:0,result:'wrong',answer:'정류장',rating:1,hint:false}
  }
+ if(withOlderMistakes)for(const day of [18,19,20])miss('2024-12-'+day,'early-'+day,'base-bank','강둑')
  miss('2024-12-22','a','base-bank','은행')
  miss('2024-12-27','b','base-bank','강둑')
  miss('2024-12-31','c','base-bank','강둑')
@@ -99,7 +100,7 @@ test('T03, R06 — the frequency on each row follows date and sense filters in t
  await expect(page).toHaveURL(/#review\/graduated$/)
  await expect(page.getByText('아직 졸업한 표현이 없어요')).toBeVisible()
  await button(page,'취약 영역').click()
- await expect(page.getByLabel('오답 검색',{exact:true})).toHaveValue('')
+ await expect(page.getByLabel('복습 검색',{exact:true})).toHaveValue('')
  await page.goBack()
  await expect(button(page,'졸업 기록')).toHaveAttribute('aria-pressed','true')
  await page.goBack()
@@ -134,4 +135,45 @@ test('R06, A08 — review keeps its current list and all five counts at small an
    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1)
   }
  }
+})
+
+test('R06, M09 — mobile flow brings newly revealed mistakes into view and returns to an older one',async({page})=>{
+ await page.setViewportSize({width:320,height:590})
+ await reports(page,true)
+ await page.getByRole('link',{name:'복습',exact:true}).click()
+ await button(page,'오답노트').click()
+ const search=page.getByLabel('오답 검색')
+ await search.fill('bank')
+ const row=page.locator('.entry').filter({hasText:'bank'})
+ const records=row.locator('.error-record')
+ const clearOfTabs=()=>page.evaluate(()=>{
+  const nav=document.querySelector('.rail')!.getBoundingClientRect()
+  const focused=document.activeElement!.getBoundingClientRect()
+  return focused.top>=0&&focused.bottom<nav.top
+ })
+ await row.locator('summary').click()
+ await expect(records).toHaveCount(5)
+ await expect(records.first()).toContainText('2025-01-02')
+ await button(page,'이전 오답 더 보기').click()
+ await expect(records).toHaveCount(7)
+ const older=records.nth(5)
+ await expect(older).toBeFocused()
+ await expect.poll(clearOfTabs).toBe(true)
+ await expect(older).toContainText('2024-12-19')
+ const top=()=>older.evaluate(el=>Math.round(el.getBoundingClientRect().top))
+ const before=await top()
+ await page.getByRole('link',{name:'학습',exact:true}).click()
+ await expect(page.getByLabel('어휘 수준')).toBeVisible()
+ await page.getByRole('link',{name:'복습',exact:true}).click()
+ await expect(search).toHaveValue('bank')
+ await expect(records).toHaveCount(7)
+ await expect.poll(async()=>Math.abs(await top()-before)).toBeLessThan(6)
+ await row.locator('summary').click()
+ await expect(records).toHaveCount(0)
+ await page.evaluate(()=>document.documentElement.style.fontSize='200%')
+ await row.locator('summary').click()
+ await expect(records).toHaveCount(7)
+ await expect(row.locator('summary')).toBeInViewport({ratio:1})
+ await expect(records.first()).toBeInViewport()
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(321)
 })

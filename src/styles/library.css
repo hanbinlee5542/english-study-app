@@ -30,6 +30,11 @@
 .filter-panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px;padding:18px;background:var(--soft);border-radius:14px;align-items:center}
 .filter-panel label{font-size:.91rem;min-width:0}
 .filters .minor{min-height:46px}
+.page-review .search{min-width:min(100%,calc(58px + 4.75rem))}
+.errors summary,.error-record{scroll-margin-block:12px}
+@media(max-width:740px){
+ .error-record{scroll-margin-bottom:calc(12px + var(--rail-height,70px))}
+}
 .filters .applied{color:var(--strong);background:var(--tint);border-color:var(--accent)}
 .library-kinds+.active-filter{align-self:flex-start;color:var(--strong);font-size:.9rem;padding:4px 8px;text-align:left}
 .items{min-width:0}

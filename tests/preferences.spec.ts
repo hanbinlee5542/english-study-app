@@ -205,14 +205,19 @@ test('L03, L04 — select an independent vocabulary band and keep a deliberate t
  await expect(sample).toBeVisible()
  await expect(sample).not.toHaveText('coffee')
  const visible=()=>page.evaluate(()=>{
-  const example=document.querySelector('.level-sample .example')!.getBoundingClientRect()
-  const bar=document.querySelector('.launchbar')!.getBoundingClientRect()
-  return example.top>0&&example.bottom<bar.top
+  const sample=document.querySelector('.level-sample')!.getBoundingClientRect()
+  const bar=document.querySelector('.learn-actions')!.getBoundingClientRect()
+  const start=document.querySelector('.launchbar button')!.getBoundingClientRect()
+  const nav=document.querySelector('.rail')!.getBoundingClientRect()
+  const levels=Array.from(document.querySelectorAll('.levels button'))
+  return sample.top>0&&sample.bottom<bar.top&&start.height>=52&&start.bottom<=nav.top
+    &&levels.length===8&&levels.every(el=>el.getBoundingClientRect().height>=44)
+    &&document.body.scrollWidth<=innerWidth
  })
- await expect.poll(visible).toBe(true)
- await page.setViewportSize({width:320,height:640})
- await expect.poll(visible).toBe(true)
- await page.setViewportSize({width:320,height:740})
+ for(const height of [740,700,640,625,568,740]){
+  await page.setViewportSize({width:320,height})
+  await expect.poll(visible,{message:'C1 preview and controls at 320 × '+height}).toBe(true)
+ }
  await expect(page.locator('.preview')).toContainText('C1')
  await page.screenshot({path:'.local/level-C1-320.png',animations:'disabled'})
  await level(8).click()

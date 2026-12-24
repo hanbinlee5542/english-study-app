@@ -1,0 +1,142 @@
+# 표제어|실제 표기|대표 뜻|공용 문구 ID
+coach|coach|코치|role-coach
+bike|bike|자전거|book-bike-trip book-bike out-bike city-bikes
+building|building|건물|role-inspector
+ticket|ticket|표|book-bus book-ferry
+butter|butter|버터|croissant
+class|class|수업|book-baking study-notes campus-print campus-enroll fit-zumba
+cough|cough|기침|symptom-cough
+fish|fish|생선|fish-taco
+guided|guided|안내가 있는|book-mountain book-castle
+mail|mail|우편|role-mail
+room|room|방|book-pets book-quiet book-single book-access work-hall campus-book
+officer|officer|경찰관|role-police
+transfer|transfer|이동 서비스|book-transfer
+sales|sales|영업|role-sales
+sales|sales|매출|work-trends work-actual
+mixed|mixed|여러 가지가 섞인|berry-smoothie
+pot|pot|주전자|pot-tea
+side|side|곁들임 요리|potato-salad side-rice side-vegetables
+contact|contact|연락처|device-list doc-import
+collection|collection|수거|waste-collection
+run|run|달리기|fit-run
+running|running|달리기|out-trail
+catch|catch|캐치볼|play-catch
+public|public|대중의|public-confidence
+platter|platter|모둠 요리|sushi
+show|show|공연|book-show
+pool|pool|수영장|book-villa city-pool
+window|window|창문|book-window
+clean|clean|깨끗한|clean-water
+missing|missing|빠진|study-quote
+care|care|돌봄|after-school-care elder-care childcare long-term-care
+egg|egg|달걀|egg-sandwich
+fries|fries|감자튀김|fries
+design|design|디자인|work-banner
+back|back|등|symptom-back body-back
+page|page|웹페이지|device-mark
+old|older|나이 든|elder-care
+answer|answers|대답|study-question
+address|address|주소|device-email doc-paste
+date|dates|날짜|campus-planner
+order|orders|주문|work-orders
+figure|figures|수치|work-actual
+setting|settings|설정|device-settings device-privacy
+spelling|spelling|철자|work-names study-error study-spell
+project|project|과제|study-project
+result|results|결과|study-research work-results
+date|date|날짜|work-confirm doc-sort
+monitor|monitor|모니터|wire-monitor
+mistake|mistakes|실수|study-error
+old|old|오래된|doc-delete art-lamp city-castle
+file|files|파일|doc-delete
+more|more|더 많은|habit-fruit
+more|more|더|habit-slow
+video|videos|동영상|art-cut
+cost|costs|비용|work-costs
+application|application|신청서|campus-forms
+draft|draft|초안|study-draft work-edit
+public|public|공공의|city-wifi public-art
+press|press|언론|press-freedom work-pr
+funding|funding|자금 지원|arts-funding library-funding school-lunches
+early|early|일찍|habit-walk habit-early habit-lights
+one|one|하나|habit-walk
+camping|camping|캠핑|land-camp
+fishing|fishing|낚시|land-fish
+hiking|hiking|하이킹|land-hike
+skating|skating|스케이트 타기|out-skates
+jogging|jogging|조깅|fit-jog
+climbing|climbing|등반|out-climb city-climb
+rock|rock|바위|out-climb
+sailing|sailing|요트 타기|out-sail
+swimming|swimming|수영|fit-swim city-pool
+job|job|일자리|job-security work-posting
+club|club|동아리|campus-team
+video|video|영상|device-join game-video
+light|light|빛|outdoor-light
+plan|plan|계획|study-list-plan
+copy|copies|사본|work-copies
+short|short|짧은|art-film habit-rest
+calf|calf|종아리|body-calf
+head|head|머리|body-head
+key|key|열쇠|mine-key
+other|other|다른|mine-sock
+case|case|케이스|mine-case mine-medicine shop-case shop-cover
+picture|picture|그림|mine-picture
+ring|ring|반지|mine-ring shop-ring
+ruler|ruler|자|mine-ruler
+sun|sun|햇볕|mine-sun
+travel|travel|여행|mine-adapter mine-pillow
+water|water|물|mine-bottle river-quality shop-bottle water-conservation
+note|notes|필기|study-notes work-notes
+leave|leave|휴가|paid-leave
+picture|pictures|그림|art-paint
+park|park|공원|park-upkeep land-clean city-riverside habit-park
+darts|darts|다트 놀이|game-darts
+schedule|schedule|일정|campus-print
+refund|refund|환불|work-request
+request|request|요청|work-forms
+trust|trust|신뢰|public-confidence
+groceries|groceries|식료품|groceries
+sign|signs|표지판|work-signs
+page|page|쪽|study-page
+next|next|다음의|study-chapter
+recycling|recycling|재활용|local-recycling recycle
+file|file|파일|doc-rename doc-save
+contract|contract|계약|work-contract
+form|forms|형태|study-verb
+last|last|마지막의|work-paragraph
+chair|chairs|의자|work-arrange
+social|social|사회의|elder-isolation
+orange|orange|오렌지|fresh-juice
+lighting|lighting|조명|street-lighting
+before|before|전에|habit-stretch
+work|work|일|habit-stretch
+report|report|보고서|work-claim
+picture|pictures|사진|art-camera
+break|breaks|쉬는 시간|habit-rest
+practice|practice|연습|study-quiz
+stairs|stairs|계단|habit-stairs
+speaker|speakers|스피커|device-audio
+mouse|mouse|마우스|wire-bluetooth
+aquarium|aquarium|수족관|city-aquarium
+bank|bank|은행|city-bank
+terminal|terminal|터미널|city-terminal city-ferry
+store|store|상점|city-furniture city-shoes city-toys
+use|use|사용|public-space
+chair|chair|의자|shop-chair
+hair|hair|머리카락|shop-dryer
+phone|phone|전화기|shop-phone shop-cover
+tablet|tablet|태블릿|shop-tablet
+uniform|uniform|유니폼|shop-uniform
+vacuum|vacuum|진공청소기|shop-cleaner
+permission|permission|허가|campus-consent
+slip|slip|쪽지|campus-consent
+training|training|훈련|work-manual
+video|video|동영상|doc-upload
+around|around|주위에|land-lake
+cloud|clouds|구름|land-clouds
+plant|plants|식물|flowers
+project|project|사업|work-brief
+fan|fan|선풍기|shop-fan
+tie|tie|넥타이|shop-tie

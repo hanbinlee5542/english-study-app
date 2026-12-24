@@ -41,7 +41,6 @@ magazine|I read a travel magazine on the train.|기차에서 여행 잡지를 �
 novel author|Who is the author of this novel?|이 소설을 쓴 사람은 누구예요?
 poem poet|The poet read a short poem to us.|시인이 우리에게 짧은 시를 읽어 줬어요.|시 한 편은 a poem, 문학 장르로서의 시는 poetry라고 해요.
 diary|I keep a diary in English.|저는 영어로 일기를 써요.|꾸준히 일기를 쓰는 습관은 keep a diary로 표현해요.
-title|I remember the story but not the title.|줄거리는 기억나는데 제목은 생각이 안 나요.
 hero scene|In the last scene, the hero returns home.|마지막 장면에서 영웅은 집으로 돌아와요.
 stage audience|The audience clapped as the band walked onto the stage.|밴드가 무대에 오르자 관객이 박수를 쳤어요.
 series episode|Have you seen the first episode of this series?|이 시리즈의 첫 회를 보셨어요?|series는 한 시리즈든 여러 시리즈든 형태가 같아요.

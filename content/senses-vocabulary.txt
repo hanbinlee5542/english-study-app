@@ -262,3 +262,21 @@ serve|3|직장/일상|동사|역할을 하다/쓰이다/기능하다|무엇의 �
 offense|3|일상|명사|모욕/불쾌감/기분 상함|다른 사람의 말로 마음이 상할 수 있는 상황|I didn't mean to cause offense.|기분을 상하게 할 생각은 없었어요.|əˈfɛns
 offense|4|사회|명사|위반/범죄/범법 행위|법이나 규칙을 어기는 행위|Speeding is a traffic offense.|과속은 교통 법규를 위반하는 행위예요.|əˈfɛns
 offense|3|취미|명사|공격/공격진/공격팀|공을 소유하고 득점을 시도하는 쪽|Our offense scored twice in the first half.|우리 팀 공격진은 전반전에 두 번 득점했어요.|ˈɑfɛns
+mixed|3|감정|형용사|복잡한/복합적인/뒤섞인|서로 다른 감정이 동시에 들 때|I have mixed feelings about leaving home.|집을 떠나려니 기분이 복잡해요.
+living|3|자연|형용사|살아 있는|생물이 현재 생명을 유지하는 상태|The class made a list of living things in the pond.|우리 반은 연못에 사는 생물 목록을 만들었어요.
+title|2|취미|명사|제목/표제|책이나 영화의 이름|I remember the story but not the title.|줄거리는 기억나는데 제목은 생각이 안 나요.
+sales|2|직장|명사|매출/판매액/판매량|회사가 상품을 팔아 올린 금액이나 수량|Our sales went up in May.|5월에 우리 매출이 올랐어요.
+side|2|음식|명사|곁들임 요리/사이드 메뉴/반찬/사이드 디시|식당에서 주된 음식에 추가로 주문하는 한 접시|Can I get a side of rice?|밥을 곁들여 주시겠어요?
+pot|2|음식|명사|주전자/한 주전자/차 주전자|여러 잔 분량의 차나 커피를 담는 그릇|We shared a pot of tea.|우리는 차 한 주전자를 나눠 마셨어요.
+contact|2|기술/일상|명사|연락처/연락처 정보/연락할 사람|휴대폰에 저장하는 사람의 전화번호나 이메일 주소|I'll add you as a contact on my phone.|휴대폰 연락처에 추가할게요.
+catch|2|취미|명사|캐치볼/공 주고받기/공놀이|두 사람이 공을 서로 던지고 받는 놀이|Do you want to play catch?|캐치볼 할래요?
+run|1|건강/취미|명사|달리기/조깅/한 번 달리기|운동을 하러 한 차례 밖에 나갔다 올 때|Let's go for a run in the park.|공원에 달리러 가요.
+transfer|3|여행|명사|이동 서비스/교통편/차량 서비스/공항 이동 서비스|공항과 숙소 사이를 데려다주는 예약 차량|Is the airport transfer included?|공항 이동 서비스가 포함되어 있나요?|ˈtɹænsfɚ
+public|3|사회|형용사|대중의/국민의/일반인의/시민의|사회 구성원들이 가진 의견이나 믿음을 설명할 때|The mistake damaged public trust in the bank.|그 실수로 은행에 대한 대중의 신뢰가 떨어졌어요.
+collection|2|일상/사회|명사|수거/거두어 감/회수|집이나 건물 앞에서 쓰레기 등을 가져가는 일|Garbage collection is on Mondays.|쓰레기 수거일은 월요일이에요.
+ring|2|일상|명사|고리/둥근 자국/원형/링|가운데 구멍이 나 있거나 둥근 모양의 물건|The keys hang on a metal ring.|열쇠는 금속 고리에 걸려 있어요.
+sales|2|직장|명사|영업/판매 업무/판매 부서|회사에서 고객에게 상품이나 서비스를 파는 직무|My brother works in sales.|제 남동생은 영업 일을 해요.
+mixed|2|음식/일상|형용사|여러 가지가 섞인/혼합된/모둠의/다양한 종류의|여러 종류의 과일이나 채소를 한데 담은 상태|We shared a bag of mixed nuts.|우리는 모둠 견과류 한 봉지를 나눠 먹었어요.
+living|2|일상|명사|생계/생활/생활비/밥벌이|매일 필요한 비용을 일해서 충당하는 상황|What do you do for a living?|무슨 일을 하세요?
+title|3|직장|명사|직함/직책/직위|명함에 적힌 회사 내 역할이나 지위|What's your job title?|직함이 어떻게 되세요?
+title|3|취미|명사|우승/챔피언 자리/타이틀/우승 타이틀|대회에서 가장 높은 자리를 차지한 결과|We won the title last year.|우리는 지난해에 우승했어요.

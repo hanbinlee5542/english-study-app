@@ -95,3 +95,4 @@ bow|명사:활|화살을 날리려고 양 끝에 줄을 건 도구|He picked up 
 gum|명사:잇몸|치아를 둘러싸고 있는 부드러운 조직|My gums sometimes bleed when I brush my teeth.|이를 닦을 때 가끔 잇몸에서 피가 나요.|입안의 잇몸을 통틀어 말할 때는 보통 복수형 gums를 써요.
 via|전치사:~을 경유하여|목적지까지 가는 도중에 들르는 곳을 나타낼 때|We flew to Rome via London.|우리는 런던을 거쳐 로마로 갔어요.|목적지는 to 뒤에, 중간에 거치는 곳은 via 뒤에 말해요.
 aim|동사:목표로 하다|달성하려는 결과를 동사로 설명할 때|The program aims to promote healthy eating.|이 프로그램은 건강한 식습관을 장려하는 데 목표를 두고 있어요.|뒤에 동사를 쓰려면 aim to 다음에 원형을 붙여요.
+mixed|형용사:복잡한|서로 다른 감정이 동시에 들 때|I have mixed feelings about leaving home.|집을 떠나려니 기분이 복잡해요.|기대와 걱정처럼 서로 다른 감정을 동시에 느낄 때 have mixed feelings about을 써요.

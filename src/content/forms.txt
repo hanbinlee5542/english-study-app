@@ -657,3 +657,7 @@ agility
 keen keener keenest
 @verb
 bat bats batted batting
+@noun
+running
+sales
+supplies

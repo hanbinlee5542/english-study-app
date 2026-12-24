@@ -1838,7 +1838,7 @@ serve|역할을 하다|@ as a bed/table/reminder/warning;@ as an example
 offense|모욕|take/took/cause/caused/give/gave/no @;@ intended
 offense|위반|traffic/criminal/serious/minor/first @;commit an @
 offense|공격|on @;our/their/the @ scored;play/played/playing/plays @;@ and defense
-fan|선풍기|this @;@ on the desk;@ in my/the room
+fan|선풍기|@ on the desk;@ in my/the room
 final|최종의|@ remark/report/approval/match/game/period/whistle/chapter/page/goal/minute/second/paragraph/time/part/destination/stage/lap
 draw|그리다|@ a graph/comic/cartoon/portrait/sketch/plan;@ comics/portraits/maps/graphs/cartoons;@ the nose/mouth/eyes/line
 name|이름|the/removing @;@ alone;@ on the list;@ on the team roster
@@ -1846,7 +1846,7 @@ game|게임|trivia/dice/arcade @
 game|경기|minute/end/halftime of the @;@ against;@ at the stadium
 pass|지나가다|@ the train station;@ the bank/store/library/park;@ a bank/store;@ by the;@ through
 pass|합격하다|@ the/my/his/her exam/test/interview;@ this test
-tie|넥타이|this/my/his/your/blue/red/black/silk @;wear/wearing/wore a @
+tie|넥타이|my/his/your/blue/red/black/silk @;wear/wearing/wore a @
 tie|묶다|@ your/my/his/her/their shoes/shoelaces/hair;@ it up;@ a knot/bow;@ the rope
 match|경기|tennis/wrestling/soccer/boxing/football/first/final @;won/lost/watch/watched the @;@ ended in a draw
 match|어울리다|@ my/your/her/his shoes/shirt/jacket/dress;@ your eyes;shoes @
@@ -1865,3 +1865,21 @@ line|선|inside/outside the @;crossed the @
 lap|한 바퀴|last/final/first/second @;swim/swimming/swims/swam @
 captain|주장|@ of the team;@ held up the trophy
 set|세트|two/three/four/five @ of;first/last @ of the match
+mixed|복잡한|@ feelings/emotions/reviews/reactions;feel @ about
+living|살아 있는|@ things/creatures/organisms/cells;@ plants/animals
+title|제목|movie/book/film @;@ of the book/movie/film;song @;the @ page;not the @
+sales|매출|@ went up/down;online/annual/monthly/net/total @;@ figures/trends/report/target;@ increased/rose/fell/dropped
+side|곁들임 요리|a @ of rice/fries/salad/vegetables/potato/steamed;@ dish
+pot|주전자|a @ of tea/coffee/herbal/green
+contact|연락처|a new @;as a @;@ list/info/information/details/number;my phone @
+catch|캐치볼|play/plays/played/playing @;a game of @
+run|달리기|for a @;morning/evening/long/short @;a quick @
+transfer|이동 서비스|airport/hotel/private @;@ to the hotel
+public|대중의|@ trust/opinion/perception/support/approval/concern/awareness/demand
+collection|수거|garbage/trash/waste/recycling @;@ of garbage/waste
+ring|고리|metal/key/plastic @;onion @;@ of smoke
+sales|영업|work/works/working/worked in @;@ representative/team/department/manager/staff/job/office;head of @
+mixed|여러 가지가 섞인|@ berries/berry/nuts/vegetables/fruit/salad/greens
+living|생계|a @ $;for a @;cost of @;standard of @;earn/make/making a @
+title|직함|job/official @;@ at the company
+title|우승|win/won/defend/defended/lost the @;national/world/league @

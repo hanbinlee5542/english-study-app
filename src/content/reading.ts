@@ -7,20 +7,26 @@ import {auxiliaryAt} from './auxiliaries'
 import {formCandidates,pairedSpelling,findWord} from './forms'
 import cues from './reading-cues.txt?raw'
 import patternCues from './pattern-cues.txt?raw'
+import slotCues from './slot-cues.txt?raw'
 
-type PatternCue={lemma:string,gloss:string}
-export const patternRules=new Map<string,Map<string,PatternCue>>()
-// Match the fixed part of a reviewed exercise. Its slot can contain many different objects.
-for(const line of patternCues.split(/\r?\n/)){
- if(!line.trim()||line.startsWith('#'))continue
- const [lemma,form,gloss,patterns]=line.split('|')
- for(const name of patterns.split(' ')){
-  const byWord=patternRules.get(name)??new Map<string,PatternCue>()
-  if(!lemma||!form||!gloss||!name||byWord.has(form))throw Error('Invalid word sense in '+line)
-  byWord.set(form,{lemma,gloss})
-  patternRules.set(name,byWord)
+type ReadingCue={lemma:string,gloss:string}
+function readAssignments(source:string){
+ const rules=new Map<string,Map<string,ReadingCue>>()
+ for(const line of source.split(/\r?\n/)){
+  if(!line.trim()||line.startsWith('#'))continue
+  const [lemma,form,gloss,names]=line.split('|')
+  for(const name of names.split(' ')){
+   const byWord=rules.get(name)??new Map<string,ReadingCue>()
+   if(!lemma||!form||!gloss||!name||byWord.has(form))throw Error('Invalid word sense in '+line)
+   byWord.set(form,{lemma,gloss})
+   rules.set(name,byWord)
+  }
  }
+ return rules
 }
+// The sentence frame and its inserted phrase may each clarify a different word.
+export const patternRules=readAssignments(patternCues)
+export const slotRules=readAssignments(slotCues)
 
 type Rule={gloss:string,before:string[][],after:string[][]}
 const rules=new Map<string,Rule[]>()
@@ -105,7 +111,10 @@ export type WordLink={item:Item,token:string,ambiguous:boolean,choices?:Item[],g
 export function wordLinks(item:Item):WordLink[]{
  if(item.level===1)return []
  const action=actionFor(item)
- const fixed=item.pattern&&item.id.startsWith('drill:')?patternRules.get(item.pattern):undefined
+ const {pattern,slot}=item
+ const reviewed=pattern&&slot&&item.id==='drill:'+pattern+':'+slot
+ const fixed=reviewed?patternRules.get(pattern):undefined
+ const inserted=reviewed?slotRules.get(slot):undefined
  const raw=tokensOf(item.en)
  // Numbers can disambiguate a following word without becoming dictionary links.
  const original=raw.includes('')?item.en.trim().split(/\s+/):[]
@@ -178,7 +187,8 @@ export function wordLinks(item:Item):WordLink[]{
   }
   if(candidates.length===1){add(candidates[0],token);continue}
   const adjective=adjectiveAt(item,index)===word?inState(item,word,candidates):undefined
-  const rule=fixed?.get(word)
+  // Never assume a repeated token in the frame means the same thing as the inserted one.
+  const rule=fixed?.get(word)??(inserted?.has(word)&&words.indexOf(word)===words.lastIndexOf(word)?inserted.get(word):undefined)
   const sense=rule?candidates.find(i=>i.en===rule.lemma&&i.ko===rule.gloss):undefined
   const selected=adjective??sense??(range?candidates.find(i=>i.ko===range.gloss):byCue(candidates,words,index))
   if(selected){add(selected,token);continue}

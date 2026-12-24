@@ -288,3 +288,6 @@ injure injured
 repetition rep
 professional pro
 curl curling
+run running
+supply supplies
+sale sales

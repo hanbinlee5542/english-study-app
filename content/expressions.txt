@@ -229,3 +229,15 @@
 2|취미|training session|훈련/훈련 시간/연습 시간|The first training session starts at six.|첫 훈련은 6시에 시작해요.|정해진 시간에 진행하는 한 차례의 훈련을 뜻해요.|training sessions
 2|취미|line up|줄을 서다/줄 서다/일렬로 서다|We lined up outside the gym.|우리는 체육관 밖에서 줄을 섰어요.|동작은 line up으로 쓰고 명단은 lineup으로 붙여 써요.|lines up;lined up;lining up
 3|취미|pass the baton|배턴을 넘기다/바통을 넘기다/역할을 넘기다|She passed the baton to the last runner.|그녀가 마지막 주자에게 배턴을 넘겼어요.|계주에서 배턴을 주고받거나 맡은 일을 다른 사람에게 넘길 때 써요.|passes the baton;passed the baton;passing the baton
+1|쇼핑|department store|백화점|I bought this at a department store.|이건 백화점에서 샀어요.|한 건물 안에 여러 종류의 상품을 파는 매장이 모여 있는 곳이에요.|department stores
+1|일상|remote control|리모컨/원격 조종기/리모트 컨트롤|Have you seen the remote control?|리모컨 봤어요?|대화에서는 the remote라고 줄여서 말하기도 해요.|remote controls
+1|일상|picture frame|액자/사진 액자/그림 액자|This picture frame was a gift.|이 액자는 선물로 받았어요.|사진이나 그림을 넣어 두는 테두리예요.|picture frames
+1|취미|board game|보드게임/보드 게임/판놀이|Do you have any board games?|보드게임이 있나요?|판 위에 말이나 카드를 놓고 하는 게임이에요.|board games
+1|음식|onion rings|양파 튀김/어니언링/양파링|Can I get onion rings instead of fries?|감자튀김 대신 양파 튀김을 받을 수 있을까요?|둥글게 자른 양파에 튀김옷을 입혀 만든 음식이에요.
+2|음식|club sandwich|클럽 샌드위치/클럽샌드위치|I ordered a club sandwich for lunch.|점심으로 클럽 샌드위치를 주문했어요.|빵 사이에 고기와 채소 등을 겹쳐 넣은 샌드위치예요.|club sandwiches
+2|직장|welcome kit|환영 선물 세트/웰컴 키트/환영 키트|Each new employee gets a welcome kit.|신입 직원은 각자 환영 선물 세트를 받아요.|새로 들어온 사람을 위해 준비한 물품이나 안내 자료를 뜻해요.|welcome kits
+2|직장|office supplies|사무용품/사무 용품/사무실 비품|We're running low on office supplies.|사무용품이 얼마 남지 않았어요.|펜과 종이처럼 업무에 쓰는 여러 물품을 가리켜요.
+2|일상|cost of living|생활비/생계비/생활 물가|The cost of living is high here.|여기는 생활비가 비싸요.|한 지역에서 일상생활을 하는 데 드는 돈을 뜻해요.
+2|일상|make a living|생계를 꾸리다/생계를 유지하다/먹고살다/생활비를 벌다|She makes a living as a writer.|그녀는 작가로 일하며 생계를 꾸려요.|수입을 얻는 일을 뒤에 as와 함께 말할 수 있어요.|makes a living;made a living;making a living
+2|음식|side dish|곁들임 요리/반찬/사이드 메뉴|What side dishes come with the meal?|이 식사에 어떤 반찬이 같이 나오나요?|주요리와 함께 먹는 음식을 말해요.|side dishes
+2|여행|airport shuttle|공항 셔틀/공항 셔틀버스/공항 순환 버스|Does the hotel have an airport shuttle?|호텔에 공항 셔틀이 있나요?|공항과 호텔 등을 정해진 구간에 따라 오가는 차량이에요.|airport shuttles

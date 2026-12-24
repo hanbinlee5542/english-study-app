@@ -16,7 +16,7 @@ import {makeList} from '../src/storage/player'
 import {relatedTo,similarTerms} from '../src/domain/relations'
 import {splitText} from '../src/storage/sheet'
 import {findWord,extractForms,formCandidates,pairedSpelling} from '../src/content/forms'
-import {wordLinks,sentenceReading,cueEntries,patternRules,tokensOf,notation} from '../src/content/reading'
+import {wordLinks,sentenceReading,cueEntries,patternRules,slotRules,tokensOf,notation} from '../src/content/reading'
 import {actionFor,phraseFor,expressionAt,separableRules} from '../src/content/anchors'
 import {dictationCue,homophones,pickOptions,pronunciationExample} from '../src/domain/catalog'
 import {searchLibrary} from '../src/domain/library'
@@ -125,7 +125,10 @@ it('P01 separates senses across topics, restoration, grading and retries',()=>{
 })
 it('D01, D05 preserves the original gloss for existing single-sense cards without changing profile data',()=>{
  const items=new Map(baseItems.map(i=>[i.id,i]))
- expect(legacySenses.size).toBeGreaterThanOrEqual(50)
+ expect(legacySenses.size).toBeGreaterThanOrEqual(58)
+ for(const [word,old] of Object.entries({net:'공제 후의',stroke:'뇌졸중',pass:'지나가다',contact:'연락'})){
+  expect(legacySenses.get('base-'+word)).toBe(old)
+ }
  for(const [id,ko] of legacySenses){
   const item=items.get(id)!
   const meta={...emptyMeta(),saved:true}
@@ -775,6 +778,32 @@ it('F04 checks each reviewed verb in every exercise built from the same frame',(
  expect(errors.slice(0,12)).toEqual([])
  expect(count).toBeGreaterThanOrEqual(3000)
 })
+it('F04 selects the reviewed meaning only in its own lesson phrase',()=>{
+ const seen=new Set<string>(),errors=new Set<string>()
+ let count=0
+ for(const item of baseItems){
+  if(!item.slot)continue
+  const rules=slotRules.get(item.slot)
+  if(!rules)continue
+  const tokens=tokensOf(item.en).map(t=>t.toLowerCase())
+  const links=wordLinks(item)
+  for(const [word,{lemma,gloss}] of rules){
+   const key=item.slot+' '+word
+   if(tokens.filter(t=>t===word).length>1)continue
+   seen.add(key)
+   if(!links.some(l=>!l.grammar&&!l.ambiguous&&l.token.toLowerCase()===word&&l.item.en===lemma&&l.item.ko===gloss))errors.add(key+' '+gloss+' / '+item.pattern)
+   count++
+  }
+ }
+ for(const [slot,rules] of slotRules)for(const word of rules.keys())if(!seen.has(slot+' '+word))errors.add(slot+' '+word+' missing')
+ expect([...errors].slice(0,20)).toEqual([])
+ expect(count).toBeGreaterThan(5000)
+ const fan=baseItems.find(i=>i.slot==='shop-fan')!
+ const reading=(item:Item)=>wordLinks(item).filter(l=>l.token.toLowerCase()==='fan').map(l=>l.ambiguous?'?':l.item.ko)
+ expect(reading(fan)).toEqual(['선풍기'])
+ expect(reading({...fan,en:'This fan is here.',id:'user-example'})).toEqual(['?'])
+ expect(reading({...fan,en:'This fan is for that fan.'})).toEqual(['?'])
+})
 it('F04 links auxiliary constructions to the grammar of this sentence and keeps the main verb',()=>{
  const inspect=(en:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'})
  for(const [line,token,grammar,verb] of [
@@ -843,7 +872,8 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  expect(word('The match ended in a draw.', 'draw')).toEqual(['무승부'])
  expect(word('My sister draws portraits.', 'draws')).toEqual(['그리다'])
  expect(word('We drew a crowd.', 'drew')).toEqual(['끌다'])
- expect(word('I love this fan.', 'fan')).toEqual(['선풍기'])
+ expect(word('I love this fan.', 'fan')).toEqual([])
+ expect(word('Turn on the fan.', 'fan')).toEqual(['선풍기'])
  expect(word("I'm a soccer fan.", 'fan')).toEqual(['팬'])
  expect(word('The ball hit the net.', 'net')).toEqual(['그물'])
  expect(word('They named her captain.', 'named')).toEqual(['선정하다'])
@@ -856,6 +886,11 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  expect(word('Our team took the lead.', 'took the lead')).toEqual(['선두에 나서다'])
  expect(word('We warmed up before the race.', 'warmed up')).toEqual(['몸을 풀다'])
  expect(word('We had a warm-up.', 'warm-up')).toEqual(['준비 운동'])
+ expect(word('We ordered a side of rice.', 'side')).toEqual(['곁들임 요리'])
+ expect(word('She works in sales.', 'sales')).toEqual(['영업'])
+ expect(word('He made a living as an artist.', 'made a living')).toEqual(['생계를 꾸리다'])
+ expect(word('I bought a picture frame.', 'picture frame')).toEqual(['액자'])
+ expect(word('Where is the remote control?', 'remote control')).toEqual(['리모컨'])
  expect(word('We caught a bass in the lake.', 'bass')).toEqual(['농어'])
  expect(word('My sister plays bass.', 'bass')).toEqual(['베이스'])
  expect(word('Turn down the bass.', 'bass')).toEqual(['저음'])

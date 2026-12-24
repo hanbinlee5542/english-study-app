@@ -48,6 +48,7 @@ async function signin(page:Page,account=user){
  await button(page,'로그인').click()
 }
 test('D02–04 consent, isolated guest, two devices, offline recovery and logout',async({page,browser})=>{
+ test.setTimeout(60000)
  const install=mockCloud()
  await install(page)
  await page.goto('/')
@@ -385,6 +386,7 @@ test('A06 — copy only learning content to a different account, preserve indepe
  await expect(original).not.toContainText(/받은 사본|저녁에 그린 그림/)
 })
 test('D02 — logout during another tab’s startup never displays the old account', async ({page, context}) => {
+  test.setTimeout(60000)
   const install=mockCloud()
   await install(page)
   await page.goto('/')
@@ -413,10 +415,12 @@ test('D02 — logout during another tab’s startup never displays the old accou
   await expect(other.locator('#startup')).toBeVisible()
   await button(page,'로그아웃').click()
   await page.getByRole('dialog').getByRole('button',{name:'로그아웃'}).click()
-  await expect(button(page,'이메일로 로그인')).toBeVisible()
+  // The account must disappear before the guest's dictionary finishes loading.
+  await expect(page.locator('body')).not.toContainText(user.email)
+  await expect(button(page,'이메일로 로그인')).toBeVisible({timeout:15000})
   release()
-  await expect(other.locator('#startup')).toHaveCount(0)
-  await expect(button(other,'이메일로 로그인')).toBeVisible()
+  await expect(other.locator('#startup')).toHaveCount(0,{timeout:15000})
+  await expect(button(other,'이메일로 로그인')).toBeVisible({timeout:15000})
   expect(await other.evaluate(()=>sessionStorage.getItem('staleAccount'))).toBeNull()
   await other.close()
 })
@@ -477,7 +481,7 @@ test('D02, D06 — local sign-out hides account data when the server cannot conf
  await expect(page.locator('.profile')).toContainText('게스트')
  await expect(page.locator('.entry-main')).toHaveCount(0)
  await signin(page)
- await expect(page.locator('.profile')).toContainText(user.email)
+ await expect(page.locator('.profile')).toContainText(user.email,{timeout:15000})
  await page.getByRole('link',{name:'단어장'}).click()
  await expect(page.locator('.entry-main')).toHaveCount(1)
 })

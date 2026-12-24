@@ -18,7 +18,7 @@ date|1|일상/직장|명사|날짜/일자|달력에서|What's the date today?|�
 date|2|감정/일상|명사|데이트/만남|연인 사이|We went on a date last night.|우리는 어젯밤에 데이트했어요.
 date|3|음식|명사|대추야자/대추야자 열매|말린 과일|I put a date in my smoothie.|스무디에 대추야자 열매 하나를 넣었어요.
 right|1|일상/학교|형용사|올바른/옳은/맞는/정확한|답을 확인할 때|Is this the right answer?|이게 맞는 답인가요?
-right|1|여행/일상|형용사|오른쪽의/오른쪽|길 안내|Stay on the right side of the path.|길 오른쪽으로 다니세요.
+right|1|여행/일상|형용사|오른쪽의/오른쪽|몸의 한쪽을 가리킬 때|Raise your right hand.|오른손을 드세요.
 right|3|사회|명사|권리|법과 시민|Everyone has the right to speak.|누구에게나 발언할 권리가 있어요.
 cold|0|일상/음식|형용사|차가운/찬|냉장고에서 꺼낸 음료의 온도|Can I have some cold water?|찬물 좀 마실 수 있을까요?
 cold|1|건강|명사|감기|콧물과 기침|I caught a cold last week.|지난주에 감기에 걸렸어요.
@@ -77,7 +77,7 @@ miss|1|감정/일상|동사|그리워하다/보고 싶다|가족과 떨어져 �
 miss|2|여행|동사|놓치다/타지 못하다|기차 시간|Hurry or we'll miss the train.|서둘러요. 그러다 기차를 놓치겠어요.
 kind|1|감정/일상|형용사|친절한/다정한/상냥한|사람의 성격|Our new neighbor is very kind.|새로 이사 온 이웃은 아주 친절해요.
 kind|2|일상/쇼핑|명사|종류/유형|기호를 물을 때|What kind of music do you like?|어떤 종류의 음악을 좋아해요?
-free|1|쇼핑/여행|형용사|무료인/공짜인/무료|입장료|Admission is free today.|오늘은 입장료가 무료예요.
+free|1|쇼핑/여행|형용사|무료인/공짜인/무료|박물관 매표소에서|Admission is free today.|오늘은 무료로 입장할 수 있어요.
 free|1|일상/직장|형용사|시간이 있는/한가한/시간이 되는|약속을 잡을 때|Are you free this afternoon?|오늘 오후에 시간 있어요?
 free|2|사회|형용사|자유로운/자유인|자신이 결정할 때|You are free to choose.|자유롭게 선택할 수 있어요.
 hard|1|학교/일상|형용사|어려운/힘든|시험이나 과제|That was a hard question.|어려운 질문이었어요.
@@ -135,12 +135,12 @@ fail|2|학교|동사|낙제하다/떨어지다/불합격하다|시험|I don't wa
 home|0|일상/사회|명사|집/가정|가족과 사는 곳|Our home is near the park.|우리 집은 공원 근처에 있어요.
 home|1|일상|부사|집으로/집에|퇴근 후의 이동|I usually walk home.|저는 보통 집까지 걸어가요.
 fast|0|일상|형용사|빠른/신속한|속도를 나타내는 말|That's a fast train.|저건 빠른 기차예요.
-fast|1|일상|부사|빨리/빠르게/신속하게|뛰는 방식|I can't run that fast.|전 그렇게 빨리 못 달려요.
+fast|1|일상|부사|빨리/빠르게/신속하게|뛰는 방식|I can run very fast.|저는 아주 빨리 달릴 수 있어요.
 watch|1|일상|명사|손목시계/시계|시간을 확인할 때|My watch is five minutes slow.|제 손목시계는 5분 느려요.
 watch|1|취미|동사|보다/시청하다/관람하다|영상 감상|Let's watch a movie tonight.|오늘 저녁에 영화 봐요.
 page|0|일상/학교|명사|쪽/페이지|책을 펼칠 때|Open your book to page ten.|책 10쪽을 펴세요.
 page|2|기술|명사|웹페이지/페이지/웹문서|인터넷을 이용할 때|Reload the page to see the latest price.|최신 가격을 보려면 페이지를 새로고침하세요.
-parent|1|일상|명사|부모 중 한 사람/부모/부모님|자녀와의 관계|Being a parent takes patience.|부모가 되는 데는 인내심이 필요해요.
+parent|1|일상|명사|부모 중 한 사람/부모/부모님|자녀와의 관계|I'm a parent, too.|저도 부모예요.
 parent|2|학교|명사|학부모/부모|학교 면담|Each parent can meet the teacher after class.|학부모는 수업 후에 선생님을 만날 수 있어요.
 address|1|일상/직장/기술/사회|명사|주소|배송지 정보|What's your new address?|새 주소가 어떻게 되나요?|ˈædɹɛs
 address|5|직장|동사|다루다/해결하다/대처하다|회의에서 문제를 논의할 때|We need to address the delay today.|오늘은 지연 문제를 다뤄야 해요.|əˈdɹɛs
@@ -189,7 +189,7 @@ first|1|일상|형용사|첫 번째의/첫째/첫/첫 번째|처음 겪는 경�
 first|1|일상|수사|첫 번째/첫째/처음|순서를 말할 때|I was the first to arrive.|제가 첫 번째로 도착했어요.
 first|1|일상|부사|먼저/우선/가장 먼저|어떤 일을 하기 전에|Wash your hands first.|먼저 손을 씻으세요.
 last|1|일상|형용사|마지막의/마지막/최후의|남은 순서|This is the last train tonight.|이게 오늘 밤 막차예요.
-last|1|일상|부사|마지막으로/마지막/맨 마지막에|순서의 끝|We saved the best song for last.|제일 좋은 노래를 마지막 순서로 남겨 뒀어요.
+last|1|일상|부사|마지막으로/마지막/맨 마지막에|순서의 끝|I finished last.|제가 맨 마지막에 끝냈어요.
 next|1|일상|형용사|다음의/다음|이어지는 차례|Get off at the next stop.|다음 정류장에서 내리세요.
 next|1|일상|부사|다음에/그다음에/이어서|이어지는 행동|What should I do next?|다음에 뭘 해야 할까요?
 weak|1|일상/건강|형용사|약한/약하다/미약한|연결 상태|The signal is weak here.|여기는 신호가 약해요.

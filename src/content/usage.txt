@@ -110,3 +110,6 @@ at|전치사|만나기로 한 장소|I'll meet you at the hotel.|호텔에서 �
 to|전치사|어디로 움직이는지 말할 때|We walk to school every day.|우리는 매일 걸어서 학교에 가요.|walk to school은 ‘학교에 걸어가다’예요. 집으로 걸어갈 때는 walk home이라고 해요.
 sir|명사|성인 남성을 예의 있게 부를 때|Hello, sir. Can I help you?|안녕하세요, 손님. 도와드릴까요?|상점에서 남자 손님을 부를 때 쓸 수 있어요. 학교에서 가르치는 선생님은 teacher예요.
 more|부사|두 가지 정도를 비교할 때|Please speak more slowly.|좀 더 천천히 말해 주세요.|slowly는 ‘천천히’예요. 앞에 more를 붙이면 ‘더 천천히’가 돼요.
+free|형용사:무료인|박물관 매표소에서|Admission is free today.|오늘은 무료로 입장할 수 있어요.|admission은 ‘입장’을 뜻해요. 입장료를 내지 않아도 될 때 Admission is free라고 해요.
+left|형용사:왼쪽의|몸의 한쪽을 가리킬 때|Raise your left hand.|왼손을 드세요.|left hand는 왼손이에요. raise your hand는 ‘손을 들다’라는 뜻이에요.
+right|형용사:오른쪽의|몸의 한쪽을 가리킬 때|Raise your right hand.|오른손을 드세요.|right hand는 오른손이에요. raise your hand는 ‘손을 들다’라는 뜻이에요.

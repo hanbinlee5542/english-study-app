@@ -13,7 +13,7 @@ belt|1|쇼핑|명사|허리띠/벨트/허리 벨트|바지 위에 둘러 조이�
 belt|3|여행/기술|명사|운반 벨트/컨베이어 벨트/수하물 벨트|공항에서 가방을 옮기는 긴 띠|Our suitcase came around on the belt.|수하물 벨트를 따라 우리 여행 가방이 나왔어요.
 launch|4|직장/기술|동사|출시하다/시작하다/개시하다|새 제품을 시장에 선보일 때|We plan to launch the app next month.|다음 달에 앱을 출시할 계획이에요.
 launch|4|기술/자연|동사|발사하다/쏘아 올리다/발사되다|로켓이나 위성을 하늘로 보낼 때|They plan to launch a satellite next year.|내년에 인공위성을 발사할 계획이에요.
-sit|1|일상|동사|앉다/앉아 있다|사람이 의자에 몸을 기대는 동작|Please sit down here.|여기 앉아 주세요.
+sit|1|일상|동사|앉다/앉아 있다|의자나 바닥에 자리를 잡을 때|Please sit down here.|여기 앉아 주세요.
 sit|4|일상/여행|동사|놓여 있다/자리하다/위치하다|물건이나 건물이 한곳에 있는 상태|Two empty cups sit on the counter.|빈 컵 두 개가 조리대 위에 놓여 있어요.
 hang|2|일상|동사|걸다/매달다|옷이나 그림을 벽에 붙이는 동작|I usually hang my coat by the door.|주로 문 옆에 외투를 걸어 둬요.
 hang|2|일상|동사|걸려 있다/매달려 있다/걸리다|한쪽 끝이 고정되어 아래로 늘어진 상태|Two lanterns hang from the ceiling.|천장에 등 두 개가 매달려 있어요.

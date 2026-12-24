@@ -5,11 +5,13 @@ import {readAssignments,readContexts} from '../src/content/readingRules'
 it('F04, C02 reports invalid contexts at the source before a content release',()=>{
  for(const invalid of [
   'of the ship','@','@ here @','@/there now','@ foo//bar','@ a/a','@ I',
-  'the ^ @','@ $ now','@ :other','@ foo;','@ one|extra'
+  'the ^ @','@ $ now','@ :other','@ foo;','@ one|extra','@= finish','@=get @ it','@=GET up','i @=get/got it'
  ]){
   const source='# word | meaning | context\r\n\r\ngate|문|'+invalid
   expect(()=>readContexts(source,true),invalid).toThrow(/reading-cues\.txt:3 /)
  }
+ const exact=readContexts('get|이해하다|^ i @=get it $',true)
+ expect(exact.rules.get('get')?.[0]).toMatchObject({form:'get',before:[['^'],['i']],after:[['it'],['$']]})
  const repeated='gate|문|@ to/in\ngate|탑승구|@ in/to'
  expect(()=>readContexts(repeated,true)).toThrow(/reading-cues\.txt:2 .*reading-cues\.txt:1/)
 })

@@ -48,3 +48,64 @@ be|있다|@ in/on/under the desk/box/tree/water/bed/sky/train/chair/wall/floor/t
 be|있다|@ with its mother/mom
 be|~하다|@ very tall/heavy;@ too hot;@ not tired;@ cold/hot/empty/fresh/wet/tall/slow/sunny/rainy $;@ still wet
 sir|손님|hello @ can i help
+# A1 · 시간, 교통수단, 위치와 일상 회화
+by|~로|@ bus/train/car/bike/subway/plane/boat/taxi/air/bicycle
+at|~에|@ night;@ the start/end of;@ the same age;@ the top $
+at|~을 향해|look/looks/looked/looking up @ the
+in|~에|@ january/february/march/april/may/june/july/august/september/october/november/december;@ the country/yard/city/park
+in|~을 받으며|sit @ the sun
+from|~에서|@ school $;@ school i;people @ different countries;things @ the store
+on|~에서|sleep @ the train
+on|~에|@ the first/second/third/fourth/fifth/sixth floor;@ this holiday;@ weekdays;@ the weekend;@ december #
+to|~까지|from monday @ friday
+for|~에 비해|@ my age
+for|~하러|go @ a run
+for|~을 먹으러|will come @ dinner $
+for|~에 쓸|buy eggs @ breakfast
+with|~로|@ my/this/your/a camera/card/pen;@ this paper
+way|방식|in different @
+will|~할 예정이다|uncle @ come
+tall|높은|@ building
+wear|신다|@ your boots;@ my/your shoes
+wear|끼다|@ a silver ring
+wash|빨다|@ my dirty clothes
+move|옮기다|@ this chair
+move|이사하다|we @ in august
+grow|키우다|@ tomatoes in
+no|~이 없는|but @ tub;@ rush $
+this|이|@ paper/plan/game/street/holiday
+this|이쪽|^ @ is my friend
+this|오늘|@ afternoon $
+those|그|@ shoes $
+that|저|in @ tall building
+that|그 말|say @ again
+which|어느|@ country
+it|날씨를 나타내는 주어|^ @ was raining;because @ rained;^ @ is raining/snowing/windy
+it|시각을 나타내는 주어|what time is @ $;^ @ is three now;^ @ is # $
+it|걸리는 시간을 나타내는 주어|how long does @ take
+what|몇|@ time is it;@ time should
+left|왼쪽으로|turn/turns/turned/turning @ at
+right|오른쪽으로|turn/turns/turned/turning @ at
+down|~을 따라|walk @ this street
+every|~마다|@ morning/saturday
+one|한|@ person knows
+answer|정답|knows the @;the right @
+admission|입장료|^ @ is free
+aunt|이모|my @ and uncle
+uncle|이모부|aunt and @ will
+grandparent|조부모님|my @ live
+parent|부모님|visit my @ on
+loud|소리가 큰|television are too @ $
+other|나머지 한|my @ sock
+full|둥글게 찬|a @ moon;moon is @ $
+play|치다|@ tennis
+play|하다|@ soccer
+can|~해도 되다|^ @ i lie down;you @ stand next to
+can|~해 주실래요|^ @ you open the window;^ @ you hold my bag;^ @ you help me with
+can|~할까요|^ @ i show you
+look|올려다보다|@ up at the stars
+raise|들다|@ your right/left hand
+love|무척 좋아하다|still @ to run;cousins @ playing
+get|알다|^ i @=get it $
+be|있다|@ at the stop;@ at the bus stop;@ in the box;@ under the chair
+be|~하다|@ too loud;@ easy;@ difficult;@ bright

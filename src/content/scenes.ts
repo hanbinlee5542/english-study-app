@@ -436,7 +436,7 @@ export const scenes={
  moon:scene('별이 보이는 밤하늘에 환하게 뜬 보름달','moon|bright/full/shining',[
    ["The moon is shining.","달이 빛나고 있어요."],
    ["It's a full moon.","보름달이에요."],
-   ["The moon is full.","달이 둥글게 꽉 찼어요."]
+   ["The moon is full.","달이 둥글게 찼어요."]
  ]),
  puppy:scene('쿠션 위에서 눈을 감고 잠든 강아지','dog/puppy|asleep/sleeping/sleeps',[
    ["The dog is asleep.","개가 잠들어 있어요."],

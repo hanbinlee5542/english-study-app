@@ -18,7 +18,7 @@
 3|6|직장|Duly noted.|잘 유념하겠습니다.|상대의 말을 알았다는 격식 있는 표현이에요.||||생략
 4|1|일상|I drink coffee every morning.|저는 매일 아침 커피를 마셔요.|반복되는 습관은 현재형으로 표현해요.|Every morning I drink coffee.|||현재 시제
 4|1|자연|The sun is shining.|해가 밝게 빛나요.|지금 일어나고 있는 일에 be동사와 -ing를 써요.||sun|sun,shining|현재진행형
-4|1|학교|My bag is blue.|제 가방은 파란색이에요.|소유를 나타내는 my를 명사 앞에 붙여요.||||형용사
+4|1|학교|My bag is blue.|제 가방은 파란색이에요.|my bag은 ‘내 가방’이에요. 색을 나타내는 형용사 blue를 is 뒤에 놓아요.||||형용사
 4|1|음식|There are two apples.|사과가 두 개 있어요.|복수 명사 앞에는 There are를 써요.||apples|two,apples|존재 표현
 4|1|일상|The door is open.|문이 열려 있어요.|open은 여기서 열려 있는 상태를 뜻하는 형용사예요.||||형용사
 4|1|감정|I'm glad you're here.|와 줘서 기뻐요.|glad 다음에는 이유를 나타내는 절이 이어져요.|I'm happy you're here.|||명사절
@@ -32,7 +32,7 @@
 4|4|감정|I find it compelling.|저는 그것이 설득력 있다고 생각해요.|find 뒤에 목적어와 그 상태를 나타내는 형용사를 써요.||||문장 구조
 4|5|직장|Your proposal seems feasible.|제안이 실현 가능해 보여요.|seem 뒤에 형용사가 와서 주어의 상태를 말해요.||||형용사
 4|6|사회|The evidence remains inconclusive.|증거는 여전히 결정적이지 않아요.|remain 뒤에는 상태를 설명하는 형용사가 올 수 있어요.||||형용사
-5|1|학교|I go to school by bus.|저는 버스로 학교에 가요.|교통수단 앞에 by를 써요.|I take the bus to school.|||전치사
+5|1|학교|I go to school by bus.|저는 버스로 학교에 가요.|버스를 이용한다는 뜻의 by bus에는 a나 the를 넣지 않아요.|I take the bus to school.|||전치사
 5|1|음식|I like milk in my tea.|저는 차에 우유를 넣어 마시는 걸 좋아해요.|in my tea는 우유가 들어가는 곳을 나타내요.||||전치사
 5|1|취미|I play soccer with my friends.|친구들과 축구를 해요.|with 뒤에 함께하는 사람을 넣어요.||||전치사
 5|1|일상|My keys are on the table.|제 열쇠가 탁자 위에 있어요.|표면 위에 닿아 있는 물건에는 on을 써요.||||전치사

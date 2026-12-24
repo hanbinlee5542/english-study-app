@@ -108,7 +108,7 @@ base-there|거기|urCVJ0ay-tEyIVUX
 base-very|매우|W-4ViypmsP35jduI
 base-food|음식|i35GqGs3_FB4xHC0
 base-water|물|qz9RyVgeX83Pi9GA
-base-milk|우유|cGhPVYZ9l0Q8PIH2
+base-milk|우유|mowEBJYssAT2IEuf
 base-bread|빵|7atSa2a_20lvVggO
 base-egg|달걀|vqg4DWff2nY9O4MP
 base-rice|밥|GXaEBXrRbqDKDoyi
@@ -126,7 +126,7 @@ base-fruit|과일|AQs5VNwDXRdQaEAF
 base-cookie|쿠키|sLetcfcS0lKMCsue
 base-candy|사탕|VF0PM5_6ATOOZbW6
 base-eat|먹다|xWpFlNepQNEO6Yog
-base-drink|마시다|oAfm19LbvJb88Nh-
+base-drink|마시다|CdGQH8AmXDBsOguq
 base-cut|자르다|iE0cAPpPZpCsdPa_
 base-cook|요리하다|cQF4alLhQPQ72h6e
 base-can|할 수 있다|s4jXFvnnkv4EnnzE
@@ -468,7 +468,7 @@ lesson:job-hospital||Z1VXaTXI4FLc1BUP
 lesson:job-school||QXKwI8DHVWoqY-wE
 lesson:job-teacher||qfLNsgJK1YOsh2pk
 lesson:job-town||EbRyvP4KNoX8vJkE
-lesson:job-neighbor||k9VKZUeKzD5fr-VE
+lesson:job-neighbor||cZ15TTG29bJDoxf2
 lesson:job-police||sTkH9iS3LwQcPIjt
 lesson:school-page||t-wGF1UzaYpVr9Ng
 lesson:school-write||kv7beqJTYCuc8YpD

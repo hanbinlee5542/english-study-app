@@ -2485,3 +2485,86 @@ chair|의자|will take this @ $
 table|탁자|will take this @ $
 desk|책상|will take this @ $
 bear|곰|^ i see a @ $
+# A1 · 기초 단어와 예문의 의미 구별
+hot|뜨거운|coffee @ $
+start|시작하다|lesson @ at;and @ again in;school @ in
+sit|앉다|let's @ in the sun
+run|달리다|i @ in the morning;to @ $;can @ very fast
+rush|서두름|no @ $
+lost|길을 잃은|^ i'm @ $
+lose|잃다|i've @ my way
+home|집에|^ i'm @ $
+worry|걱정하다|^ don't @ $;do not @ $
+get|이해하다|^ i @=get it $
+head|머리|my @ hurts
+key|열쇠|my @ are on;lose/forget/forgot my @ $
+toast|토스트|^ this is @ $
+egg|달걀|buy @ for breakfast
+help|돕다|and @ my dad
+her|그녀에게|called @ three times
+her|그녀의|@ birthday
+may|~해도 된다|^ @ i take a picture
+love|사랑하다|still @ to run;cousins @ playing
+catch|걸리다|@ a cold last
+that|그|in @ tall building
+that|저것|say @ again
+building|건물|tall @ $
+have|갖추다|bathroom @ a shower
+have|있다|town @ a market;we @ practice on;@ some important news
+window|창문|through the @ $;close the @ $
+slow|느린|minutes @ $
+first|첫 번째의|the @ letter of
+most|대부분의|^ @ shops
+close|닫다|shops @ on
+other|다른|my @ sock
+play|놀다|@ dress-up
+pants|바지|black @ and
+rain|비|boots in the @ $
+well|잘|see @ without
+live|살다|grandfather @ by;grandparents @ in
+take|타다|@ an early flight
+work|일하다|wife @ together
+one|하나|@ person knows;from @ to ten
+one|것|the last @ is
+answer|대답|knows the @ $;the right @ $
+down|아래로|walk @ this street
+meet|만나다|let's @ at the park
+best|최고의|the @ part of
+miss|놓치다|@ the end of the movie
+race|경주|start of the @ $
+parent|부모 중 한 사람|visit my @ on
+practice|연습|we have @ on
+before|전에|comes @ february
+before|하기 전에|minutes @ the train
+turn|돌리다|@ the calendar to
+end|끝나다|class @ in;year @ at
+early|일찍|up @ on weekdays
+bike|자전거|have a @ $
+bike|자전거를 타다|usually @ to work
+leave|떠나다|before the train @ $
+glasses|안경|without my @ $
+look|바라보다|@ up at the
+later|나중에|talk @ $
+plan|계획|this @ is
+better|더 좋은|plan is @ $
+game|게임|try this @ $
+game|경기|lose a @ $
+about|관하여|a song @ love
+when|할 때|name @ it's
+park|공원|in the @ before breakfast;run in the @ $
+page|쪽|a few @ every morning
+top|맨 위|at the @ $
+chair|의자|move this @ and
+should|해야 한다|what time @ we leave
+exit|출구|to the @ $
+seat|좌석|change my @ $
+dry|마른|feet @ $
+question|질문|a hard @ $
+left|왼쪽의|your @ hand
+right|오른쪽의|your @ hand
+hand|손|your left/right @ $
+raise|올리다|^ @ your left/right hand
+too|너무|@ loud $
+too|역시|a parent @ $
+finish|마치다|^ i @ last $
+very|매우|run @ fast $

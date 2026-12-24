@@ -1,12 +1,12 @@
 # 집과 가족
 apartment building|My apartment is in that tall building.|제가 사는 아파트는 저 높은 건물에 있어요.|미국에서는 아파트 한 세대를 apartment라고 해요.|an apartment building 아파트 건물
 kitchen put|Please put the tablecloth in the kitchen.|식탁보를 부엌에 놓아 주세요.
-shower bathroom|The bathroom has a shower but no tub.|욕실에 샤워기는 있지만 욕조는 없어요.|샤워를 하다는 take a shower라고 해요.
+shower bathroom|The bathroom has a shower but no tub.|욕실에 샤워기는 있지만 욕조는 없어요.|‘샤워하다’는 take a shower라고 해요. 욕실에 있는 샤워기도 shower라고 불러요.
 mirror bedroom large|There's a large mirror in the bedroom.|침실에 큰 거울이 있어요.
 garden|We grow tomatoes in our garden.|우리 집 정원에서 토마토를 키워요.
 yard outside|The kids play outside in the yard.|아이들은 밖에 나가 마당에서 놀아요.
 sofa lamp|The lamp is next to the sofa.|소파 옆에 전등이 있어요.
-television radio loud|Turn off the radio. The television is loud enough.|라디오는 꺼 줘요. 텔레비전 소리만으로도 충분히 커요.
+television radio loud|The radio and the television are too loud.|라디오와 텔레비전 소리가 너무 커요.
 computer|Can I use your computer?|컴퓨터를 써도 될까요?
 camera photo|Take a photo with my camera.|제 카메라로 사진을 한 장 찍어 주세요.
 paper make card|Let's make a birthday card with this paper.|이 종이로 생일 카드를 만들어요.
@@ -17,11 +17,11 @@ clothes wash dirty|I need to wash my dirty clothes.|더러워진 옷을 빨아�
 pants sweater wear|I usually wear black pants and a sweater.|저는 보통 검은 바지에 스웨터를 입어요.
 skirt jacket same|My jacket and skirt are the same color.|제 재킷과 치마는 같은 색이에요.
 sock|I can't find my other sock.|양말 한 짝을 못 찾겠어요.
-dress-up cousin:cousins|My cousins love playing dress-up.|제 사촌들은 옷을 바꿔 입으며 분장 놀이를 하는 걸 좋아해요.
+dress-up cousin:cousins|My cousins love playing dress-up.|제 사촌들은 옷을 차려입고 분장 놀이를 하는 걸 좋아해요.
 boot:boots|Wear your boots in the rain.|비가 오니 장화를 신으세요.
-glasses see|I can't see well without my glasses.|안경을 벗으면 잘 안 보여요.|안경 하나도 두 렌즈가 한 쌍이라 glasses라고 해요.|a pair of glasses 안경 한 개
+glasses see|I can't see well without my glasses.|안경을 벗으면 잘 안 보여요.|안경 하나를 말할 때도 복수형 glasses를 써요.|a pair of glasses 안경 하나
 grandmother grandfather|My grandmother and grandfather live by the sea.|할머니와 할아버지는 바닷가에 사세요.
-aunt uncle come|My aunt and uncle will come for dinner.|이모와 이모부가 저녁을 먹으러 오실 거예요.|aunt는 부모님의 여자 형제나 삼촌의 배우자를 가리킬 수 있어요.
+aunt uncle come|My aunt and uncle will come for dinner.|이모와 이모부가 저녁을 먹으러 오실 거예요.|aunt는 이모나 고모, 숙모 등을 말해요. 이 문장에서는 이모를 가리켜요.
 husband wife together|The husband and wife work together.|그 부부는 함께 일해요.
 person only|Only one person knows the answer.|딱 한 사람만 답을 알아요.|일상에서는 여러 사람을 가리킬 때 people을 써요.
 people different|I met people from different countries.|여러 나라에서 온 사람들을 만났어요.
@@ -48,7 +48,7 @@ June July|My class ends in June and starts again in July.|제 수업은 6월에 
 August September|We move in August, just before school starts in September.|우리는 9월에 학교가 시작되기 직전인 8월에 이사해요.
 October November|Is the festival in October or November?|축제가 10월에 열려요, 11월에 열려요?
 December midnight|The year ends at midnight on December 31.|한 해가 12월 31일 자정에 끝나요.
-weekend do|What do you do on the weekend?|주말에는 무엇을 해요?|미국 영어에서는 주말에를 on the weekend라고 해요.
+weekend do|What do you do on the weekend?|주말에는 무엇을 해요?|미국 영어로 ‘주말에’는 on the weekend라고 해요.
 weekday:weekdays wake|I wake up early on weekdays.|평일에는 일찍 잠에서 깨요.|월요일부터 금요일까지를 weekdays라고 해요.
 # 짧은 대화에서 자주 쓰는 동사
 be:is|This is my friend.|이쪽은 제 친구예요.|현재형은 주어에 따라 I am, you are, she is처럼 달라져요.

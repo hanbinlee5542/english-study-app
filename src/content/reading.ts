@@ -64,6 +64,7 @@ function fits(expected:string[][],words:string[],start:number){
 function byCue(candidates:Item[],words:string[],index:number){
  for(const lemma of new Set(candidates.map(i=>i.en.toLowerCase()))){
   for(const rule of rules.get(lemma)??[]){
+   if(rule.form&&rule.form!==words[index])continue
    if(!fits(rule.before,words,index-rule.before.length)||!fits(rule.after,words,index+1))continue
    const selected=candidates.find(i=>i.ko===rule.gloss&&i.en.toLowerCase()===lemma)
    if(selected)return selected
@@ -89,7 +90,7 @@ export type WordLink={item:Item,token:string,ambiguous:boolean,choices?:Item[],g
 function usageAt(word:Item,token:string,words:string[],index:number):Usage|undefined{
  if(word.level!==1)return
  const pattern=usageRules.get(word.en.toLowerCase())?.find(rule=>
-    fits(rule.before,words,index-rule.before.length)&&fits(rule.after,words,index+1))
+    (!rule.form||rule.form===words[index])&&fits(rule.before,words,index-rule.before.length)&&fits(rule.after,words,index+1))
  if(pattern&&pattern.gloss!==word.ko)return {token,gloss:pattern.gloss}
 }
 export function wordLinks(item:Item):WordLink[]{

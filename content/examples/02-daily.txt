@@ -52,10 +52,7 @@ weekend do|What do you do on the weekend?|주말에는 무엇을 해요?|미국 
 weekday:weekdays wake|I wake up early on weekdays.|평일에는 일찍 잠에서 깨요.|월요일부터 금요일까지를 weekdays라고 해요.
 # 짧은 대화에서 자주 쓰는 동사
 be:is|This is my friend.|이쪽은 제 친구예요.|현재형은 주어에 따라 I am, you are, she is처럼 달라져요.
-have|I have a bike.|저는 자전거가 있어요.
-get|Where can I get a map?|지도는 어디에서 구할 수 있어요?
 give please|Please give me a minute.|잠시만 시간을 주세요.
-take|Take an umbrella with you.|우산을 가지고 가세요.|말하는 곳에서 다른 곳으로 가져가면 take, 여기로 가져오면 bring을 써요.
 up|Look up at the stars.|고개를 들어 별을 바라봐요.
 hear listen|Listen! Can you hear the birds?|들어 봐요! 새소리가 들려요?|소리가 귀에 들리면 hear, 일부러 귀 기울일 때는 listen to를 써요.
 say again|Could you say that again?|다시 한번 말해 주시겠어요?

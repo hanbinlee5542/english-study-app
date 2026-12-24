@@ -12,7 +12,7 @@ import {inSense} from '../src/domain/senses'
 import {relatedTo,similarTerms} from '../src/domain/relations'
 import {splitText} from '../src/storage/sheet'
 import {findWord,extractForms,formCandidates,pairedSpelling} from '../src/content/forms'
-import {wordLinks,cueEntries,tokensOf,notation} from '../src/content/reading'
+import {wordLinks,cueEntries,patternRules,tokensOf,notation} from '../src/content/reading'
 import {actionFor,phraseFor,expressionAt,separableRules} from '../src/content/anchors'
 import {dictationCue,homophones,pickOptions} from '../src/domain/catalog'
 import {searchLibrary} from '../src/domain/library'
@@ -599,9 +599,33 @@ it('F04, C06 understands known objects inside separable phrasal verbs and preser
  expect(maskedExample({...entry,example:'She set the money aside on Friday.'})).toBe('She _____ on Friday.')
 })
 
+it('F04 checks each reviewed verb in every exercise built from the same frame',()=>{
+ const seen=new Set<string>(),errors:string[]=[]
+ let count=0
+ for(const item of baseItems){
+  const pattern=item.pattern
+  if(!pattern)continue
+  const rules=patternRules.get(pattern)
+  if(!rules)continue
+  seen.add(pattern)
+  const links=wordLinks(item)
+  const tokens=tokensOf(item.en).map(w=>w.toLowerCase())
+  for(const [word,{lemma,gloss}] of rules){
+   const found=links.some(l=>!l.grammar&&!l.ambiguous&&l.token.toLowerCase()===word&&l.item.en===lemma&&l.item.ko===gloss)
+   if(!found||tokens.filter(w=>w===word).length!==1)errors.push(item.id+' / '+word+' / '+gloss)
+   count++
+  }
+ }
+ expect([...patternRules.keys()].filter(key=>!seen.has(key))).toEqual([])
+ expect(errors.slice(0,12)).toEqual([])
+ expect(count).toBeGreaterThanOrEqual(3000)
+})
 it('F04 links auxiliary constructions to the grammar of this sentence and keeps the main verb',()=>{
  const inspect=(en:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'})
  for(const [line,token,grammar,verb] of [
+  ['Has anyone proofread the draft yet?', 'Has anyone proofread','현재완료','proofread'],
+  ['I had experienced back pain.', 'had experienced','과거완료','experience'],
+  ['What helped me most was having a friend.', 'was having','동명사','have'],
   ['The bus has stopped.','has stopped','현재완료','stop'],
   ["I've already sent it.","I've already sent",'현재완료','send'],
   ['A chick has just hatched.','has just hatched','현재완료','hatch'],
@@ -649,6 +673,32 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
    formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss)
   expect(registered,lemma+' '+gloss).toBe(true)
  }
+ expect(word('Take the bus to school.', 'Take')).toEqual(['타다'])
+ expect(word('Take an umbrella with you.', 'Take')).toEqual(['가져가다'])
+ expect(word('I take my camera everywhere.', 'take')).toEqual(['가져가다'])
+ expect(word('I took a picture of the sign.', 'took')).toEqual(['사진을 찍다'])
+ expect(word('How long does it take?', 'take')).toEqual(['걸리다'])
+ expect(word('Take your time.', 'Take')).toEqual(['시간을 들이다'])
+ expect(word('We took a short break.', 'took a short break')).toEqual(['잠깐 쉬다'])
+ expect(word('Can you take my old one away?', 'take my old one away')).toEqual(['치우다'])
+ expect(word('Can you take it?', 'take')).toEqual([])
+ expect(word('I have a bike.', 'have')).toEqual(['가지다'])
+ expect(word('I have a headache.', 'have')).toEqual(['증상이 있다'])
+ expect(word('I have lunch at noon.', 'have')).toEqual(['먹다'])
+ expect(word("I'll have an iced latte.", 'have')).toEqual(['주문하다'])
+ expect(word('Do you have this in blue?', 'have')).toEqual(['취급하다'])
+ expect(word('We had time to talk.', 'had time')).toEqual(['시간이 있다'])
+ expect(word('I had trouble finding it.', 'had trouble')).toEqual(['어려움을 겪다'])
+ expect(word('Do you have it?', 'have')).toEqual([])
+ expect(word('I got home early.', 'got home')).toEqual(['집에 도착하다'])
+ expect(word('Can I get my money back?', 'get my money back')).toEqual(['되찾다'])
+ expect(word('Can I get my money back?', 'money')).toEqual(['돈'])
+ expect(word('Did you get my message?', 'get')).toEqual(['받다'])
+ expect(word("I'm getting used to the weather.", 'getting used to')).toEqual(['~에 익숙해지다'])
+ expect(word('When do you get to the station?', 'get')).toEqual(['도착하다'])
+ expect(word('I get nervous before a test.', 'get')).toEqual(['~해지다'])
+ expect(word('Can you get everyone to sit down?', 'get')).toEqual(['~하게 하다'])
+ expect(word('I got it.', 'got')).toEqual([])
  expect(word('Can I pet your dog?', 'pet')).toEqual(['쓰다듬다'])
  expect(word('My first pet was a rabbit.', 'pet')).toEqual(['반려동물'])
  expect(word('A dog is a domestic animal.', 'domestic')).toEqual(['가축으로 기르는'])

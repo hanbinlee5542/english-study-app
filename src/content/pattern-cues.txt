@@ -1,0 +1,30 @@
+# 표제어|문형에 실제로 쓰인 형태|대표 뜻|공용 문형 ID
+get|get|얻다|task-chance
+get|got|받다|task-early
+get|got|~하게 하다|play-start
+get|get|사다|shop-place shop-gift
+get|got|사다|shop-half
+get|get|받다|shop-refund menu-time menu-credit menu-fix
+get|get|주문하다|order-get menu-to-go menu-while order-another
+get|get|도착하다|way-arrive way-lost way-right way-scenic way-access body-visit spot-watching
+get|got|도착하다|body-delayed
+get|get|가져오다|object-back
+get|get|~하게 하다|office-promise device-ready
+get|getting|받다|digital-error
+take|take|사다|shop-take
+take|take|걸리다|menu-time
+take|take|이용하다|way-scenic
+take|take|가져가다|object-lend
+take|take|필요로 하다|people-choice
+take|taken|차지하다|travel-book-early
+take|took|걸리다|class-method
+have|have|취급하다|shop-color shop-online-stock shop-size
+have|have|주문하다|order-me
+have|have|시간이 있다|office-switch class-ten visit-trade
+have|have|지니다|object-call-help
+have|had|지니다|object-disappeared
+have|having|있다|habit-question
+have|have|증상이 있다|symptom-state
+have|had|증상이 있다|symptom-before symptom-nurse symptom-seen symptom-concern symptom-work
+have|have|경험이 있다|people-cv
+have|have|~하게 하다|shop-replace

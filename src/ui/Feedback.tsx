@@ -118,6 +118,7 @@ export function Explanation({item,expanded=false,onInspect,position}:{item:Item,
  const variants=variantsOf(item)
  const grammar=open?grammarFor(item):undefined
  const chunked=!!item.chunks
+ const otherSenses=item.senses?.filter(s=>s.ko!==item.ko)??[]
  return <div className="explanation">
   {!expanded&&<button className="spread expand" aria-expanded={open} onClick={()=>setOpen(!open)}><BookOpen size={18}/>자세한 해설<ChevronDown size={18}/></button>}
   {open&&<div className="explain-body stack">
@@ -134,7 +135,7 @@ export function Explanation({item,expanded=false,onInspect,position}:{item:Item,
    {item.example&&<div><strong>예문</strong><div className="row"><ExampleText item={item}/><Listen phrase={item.example}/></div><p className="sub">{item.exampleKo}</p></div>}
    {item.related&&<p><strong>관련 표현</strong>{item.related}</p>}
    {item.alt?.length?<p><strong>{item.level===1?'함께 인정하는 표기':'이렇게도 말해요'}</strong>{item.alt.join(' · ')}</p>:null}
-   {item.senses?.map(s=>s.ko===item.ko?null:<div key={s.ko} className="other-sense">
+   {otherSenses.length<3&&otherSenses.map(s=><div key={s.ko} className="other-sense">
       <button type="button" className="text-action accent" aria-label={s.ko+' 뜻 상세 보기'} {...lookup(inSense(item,s.ko))}>{s.pos} · {s.context||s.topic}<ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/></button>
       <p>{[s.ko,...s.meanings].join(' · ')}{s.ipa!==item.ipa?' /'+s.ipa+'/':''}</p>
       {s.example&&<><div className="row"><ExampleText item={inSense(item,s.ko)}/><Listen phrase={s.example}/></div><p className="sub">{s.exampleKo}</p></>}
@@ -146,6 +147,16 @@ export function Explanation({item,expanded=false,onInspect,position}:{item:Item,
    {item.synonym&&<p><strong>유의어</strong>{item.synonym}</p>}
    {item.opposite&&<p><strong>반의어</strong>{item.opposite}</p>}
    {variants&&<p><strong>활용형</strong>{variants}</p>}
+   {otherSenses.length>=3&&<div>
+    <strong>다른 뜻 {otherSenses.length}개</strong>
+    <div className="chips" role="group" aria-label="다른 뜻">{otherSenses.map(s=>{
+     const description=s.pos+' · '+(s.context||s.topic)
+     return <button type="button" key={s.ko} aria-label={s.ko+' 뜻 상세 보기'} aria-description={description}
+       title={description} {...lookup(inSense(item,s.ko))}>
+      {s.ko}<ChevronRight size={14} aria-hidden="true"/>
+     </button>
+    })}</div>
+   </div>}
    {chunked&&<div><strong>끊어 듣기</strong>{item.chunks?.map(([en,ko],i)=><div className="spread chunk" key={i}><span>{en}<small>{ko}</small></span><Listen phrase={en}/></div>)}</div>}
    {item.literal&&<p><strong>직역</strong>{item.literal}</p>}
    {!!notes.length&&<div><strong>표현 풀어 읽기</strong>{notes.map(({short,long})=>{

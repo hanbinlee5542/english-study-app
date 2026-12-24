@@ -128,7 +128,7 @@ begin start:시작하다 / finish:끝내다 end:끝나다
 arrive / leave:떠나다 depart
 come / go
 buy purchase:구매하다 / sell
-give / receive
+give / receive get:받다
 lend / borrow
 send / receive
 accept / refuse:거절하다 reject decline:거절하다
@@ -140,7 +140,7 @@ appear:나타나다 / disappear
 succeed / fail:실패하다
 win / lose:지다
 find:찾다 / lose:잃다
-bring / take
+bring / take:가져가다
 build:짓다 construct / destroy
 create:창조하다 produce:생산하다
 fix repair:수리하다
@@ -198,7 +198,7 @@ discover find:찾다
 respond react
 delete remove
 search:찾다 seek
-get obtain
+get:얻다 obtain
 arrive reach
 understand comprehend
 save:구하다 rescue
@@ -326,3 +326,9 @@ cute adorable
 cuddle hug:껴안다
 predator / prey
 threaten endanger / protect
+get:사다 take:사다 buy
+get:도착하다 arrive
+get:가져오다 bring fetch
+take:타다 ride
+take:필요로_하다 need
+get:주문하다 order:주문하다

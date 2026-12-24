@@ -2,7 +2,7 @@ import {formCandidates} from './forms'
 
 const subjects=new Set('i we you he she they it anyone someone everyone'.split(' '))
 const modifiers=new Set('not never always already both also recently still probably certainly nearly almost finally suddenly ever just really previously once often even originally only actually'.split(' '))
-const participles=new Set('been become begun bent bitten blown bought broken brought built caught chosen come cost cut dealt done drawn driven eaten fallen fed felt found flown forgotten forgiven frozen given gone got gotten grown had heard gotten held hidden hit hung kept known left lent let lost made meant met paid put read ridden risen run said seen sent set reset rewritten shown shrunk shut slept sold spent stood stolen stuck sung swept swum taken taught thought thrown told torn understood woken won worn written'.split(' '))
+const participles=new Set('been become begun bent bitten blown bought broken brought built caught chosen come cost cut dealt done drawn driven eaten fallen fed felt found flown forgotten forgiven frozen given gone got gotten grown had heard held hidden hit hung kept known left lent let lost made meant met paid proofread put read ridden risen run said seen sent set reset rewritten shown shrunk shut slept sold spent stood stolen stuck sung swept swum taken taught thought thrown told torn understood woken won worn written'.split(' '))
 const passive=new Set('allowed approved asked assigned brought canceled cancelled changed charged chosen collected completed covered delayed delivered designed discovered divided filled finished found given held included installed invited launched made moved offered opened organized paid picked postponed prepared provided published released repaired replaced requested required returned saved scheduled selected sent served shared shown signed sold stored stolen taken tested told trained updated used washed weighed written'.split(' '))
 const progressiveExceptions=new Set('amazing annoying boring challenging confusing disappointing embarrassing encouraging exciting exhausting fascinating freezing frustrating interesting missing moving outstanding relaxing rewarding shocking surprising tiring willing'.split(' '))
 const questionStart=new Set('what when where why how who which often long much many time else usually exactly well'.split(' '))
@@ -25,7 +25,7 @@ function completed(words:string[],index:number){
  const entries=formCandidates(word)
  if(!entries.some(i=>i.pos==='동사'&&i.en!==word))return false
  // Keep "have mixed feelings" and "have fried chicken" out of perfect forms.
- if(words[index+1]&&!(word==='experienced'&&['pain','nausea','dizziness','heartburn','fatigue'].includes(words[index+1]))&&formCandidates(words[index+1]).some(i=>i.pos==='명사')&&
+ if(words[index+1]&&!(word==='experienced'&&['back','chest','pain','nausea','dizziness','heartburn','fatigue'].includes(words[index+1]))&&formCandidates(words[index+1]).some(i=>i.pos==='명사')&&
     (entries.some(i=>i.pos==='형용사')||['fried','boiled','grilled','baked','roasted','mixed','scrambled','steamed'].includes(word)))return false
  return true
 }
@@ -62,7 +62,7 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string):Auxiliary
   if(verb==='going'&&words[n+1]==='to'&&base(words[n+2]))return {name:past?'과거의 계획':'미래 표현',lemma:'be',end:n+1}
   if(verb==='being'&&words[n+1]==='able'&&words[n+2]==='to')return {name:'동명사',lemma:'be',end:n+2}
   const preference=words[0]==='what'&&words[3]==='most'&&
-   ['enjoy','enjoys','love','loves','like','likes','miss','misses'].includes(words[2])
+   (words[1]==='helped'||['enjoy','enjoys','love','loves','like','likes','miss','misses'].includes(words[2]))
   if(ongoing(verb)&&(preference||
      ['hobby','hobbies','pastime'].includes(words[i-1])))return {name:'동명사',lemma:'be',end:n}
   if(ongoing(verb)||verb==='moving'&&(['along','toward','towards','to','across','through'].includes(words[n+1])||['train','bus','car','truck'].includes(words[i-1])))return {name:past?'과거진행형':'현재진행형',lemma:'be',end:n}

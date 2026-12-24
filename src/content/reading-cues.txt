@@ -1395,3 +1395,38 @@ collar|목걸이|dog/cat/dog's/cat's @;@ with a name tag;@ around its neck;leash
 domestic|국내의|@ flights/flight/travel/market/demand/production/affairs/policy/prices
 domestic|가정의|@ chores/work/tasks/life/violence/appliances
 domestic|가축으로 기르는|@ cats/cat/dogs/dog/animal/animals
+get|얻다|@ a map/job/chance/ticket/discount/seat/permit;@ some help/information/exercise;@ permission
+get|받다|@ my/your/her/his/the message/email/text/letter/call/package;@ a full refund;@ a refund/reply;@ an email/answer;@ the same error
+get|도착하다|@ home/there/here;@ to school/work/bed/class;@ to the station/airport/office/hotel/port/clinic/gate/beach/restaurant/museum/bus/train
+get|사다|where did you @ this/that/these/those;@ this pencil case for;@ it for half;@ milk at the store
+get|주문하다|@ an iced latte/coffee/tea;@ a coffee/latte/sandwich/burger;@ a cup of coffee
+get|가져오다|@ my/your/the bag/coat/keys/key/phone from;went back to @ my;@ me a towel
+get|~해지다|@ nervous/angry/defensive/ready/tired/sleepy/thirsty/sick/worse/better/busy/late/dark/old/wet/dirty/hot/warm/cold/cool/hungry;@ a little nervous
+get|~하게 하다|@ someone/everyone/him/her/them/me/us to;@ everything ready;@ you/me/us interested in
+get|이해하다|@ the/that joke;don't/didn't @ it;do you @ it;i @ what you mean
+take|가져가다|@ an umbrella;@ my/your/his/her camera everywhere;@ your bag to;@ it with you;@ this to;@ it home
+take|타다|@ a/the bus/train/plane/taxi/cab/ferry/boat/subway/flight/tram;@ the red/last/first/next bus/train/ferry/subway
+take|걸리다|how long does/did/would/will it @;it @ me/us/him/her/them/about/longer/two/three;@ a long time;@ ten/five minutes
+take|사다|i'll @ this/that/it $;i'll @ the red/blue/green/black one
+take|데리고 가다|@ me/him/her/them/us to;@ our/my/the dog for;@ my/the kids to
+take|이용하다|@ the stairs/road/path/route/elevator/escalator/shortcut/bridge;@ a shortcut
+take|사진을 찍다|@ pictures/photos;@ a/the picture/photo/screenshot;@ some/any/more pictures/photos
+take|복용하다|@ your/my/the medicine/medication/pills;@ a pill/tablet;@ two tablets/pills
+take|잡다|@ my/his/her/your hand;@ hold of
+take|필요로 하다|it @ patience/courage/effort/practice;@ a lot of effort;what it @
+take|차지하다|seat @ $;seat is @;already been @ $;all the seats are @
+take|감수하다|@ a/the/that risk/chance;@ risks/chances
+take|시간을 들이다|@ your/my/his/her/our/their time
+have|가지다|@ a bike/bicycle/dog/cat/car/laptop/phone/pet/ticket;@ a big umbrella;@ my own;@ two books;@ some bread and milk;@ enough food;judges should @ in sentencing;@ a contingency plan
+have|있다|@ a question/friend/brother/sister/test/meeting/plan;@ any questions/plans/friends;@ a few good friends;@ more guests;@ two brothers/sisters;test we @ on;@ a follow-up meeting
+have|시간이 있다|@ ten/two/five/thirty minutes/hours;@ a few minutes;@ enough/more/little/some/no time;@ very little time;@ some free time
+have|먹다|@ breakfast/lunch/dinner;@ a snack;@ some soup and;@ coffee for breakfast;@ eggs for breakfast
+have|증상이 있다|@ a headache/stomachache/fever/cold/cough/toothache;@ a sore throat;@ a dry cough;@ chest/back pain;@ the flu;@ asthma/allergies
+have|주문하다|i'll @ an iced;i'll @ the soup/salad/chicken/fish/steak;i'll @ a coffee/tea/latte;could we @ one large pizza
+have|취급하다|do you @ this in;@ this shirt/t-shirt in;branch might @ it
+have|지니다|@ my/your/his/her/their/our * with me/you/him/her/them/us;@ any cash on
+have|받다|can i @ some water;can i @ two boat tickets;can i @ a copy/receipt/glass
+have|갖추다|@ four/two legs/wheels/arms/eyes;@ a tail;@ a double bed;@ a balcony
+have|품다|@ mixed feelings;@ more confidence;@ no doubt;@ doubts about;@ a feeling
+have|경험이 있다|@ experience in/as/with;@ previous experience
+have|~하게 하다|@ my/your/the/this * delivered/repaired/checked/cleaned/installed/fixed;@ my hair cut;@ someone check/call

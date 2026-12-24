@@ -2248,3 +2248,6 @@ much|얼마|how @ would delivery
 would|~할까요|how much @ delivery cost
 large|더 큰|in a @=larger size
 big|더 큰|in a @=bigger size
+carry-on|기내 반입용|@ bag
+not|~하지 않다|could @ find my
+be|~하다|i @=was late because

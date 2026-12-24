@@ -189,6 +189,29 @@ it('recommends the selected grade and keeps an explicit preview separate from th
   }
  }
 })
+it('distinguishes lost property and objects held for a moment across all A2 answers',()=>{
+ const items=entries.filter(i=>i.grade===2&&i.pattern?.startsWith('object-'))
+ expect(items).toHaveLength(803)
+ for(const item of items){
+  for(const links of [wordLinks(item),...(item.alt??[]).map(s=>sentenceReading(item,s).links)]){
+   expect(links.filter(l=>l.ambiguous).map(l=>l.token),item.id).toEqual([])
+   const word=(en:string)=>links.find(l=>l.item.en===en)
+   if(item.pattern==='object-home')expect(word('leave')?.usage?.gloss).toBe('두고 오다')
+   if(item.pattern==='object-ask')expect(word('hold')?.usage?.gloss).toBe('들고 있다')
+   if(item.pattern==='object-call'||item.pattern==='object-run')expect(word('find')?.item.ko).toBe('찾다')
+   if(item.pattern==='object-call')expect(word('me')?.usage?.gloss).toBe('저에게')
+   if(item.pattern==='object-class')expect(word('back')?.usage?.gloss).toBe('다시')
+   if(item.pattern==='object-return')expect(word('who')?.usage?.gloss).toBe('앞의 사람을 설명하는 말')
+   if(item.slot==='mine-transit')expect(word('transit')).toBeUndefined()
+  }
+ }
+ const card=units.get('drill:object-call:mine-transit|')!
+ expect(sentenceReading(card,card.alt![0]).notes).toContainEqual({short:'transit card',long:'교통 카드'})
+ expect(sentenceReading(card,'I find this useful.').links.find(l=>l.item.en==='find')).not.toMatchObject({item:{ko:'찾다'},ambiguous:false})
+ const ask=units.get('drill:object-ask:mine-sun|')!
+ expect(ask.ko).toBe('제 햇빛 차단용 모자를 잠깐 들고 있어 주실래요?')
+ expect(askedItem(ask,{...question(ask,'write',baseItems),edition:undefined}).ko).toBe('제 햇볕 가리개 모자를 잠깐 들어 주실래요?')
+})
 
 it('honors seven, zero and incomplete inventories without widening during reviews or endless practice',()=>{
  const rows=['home','book','apple','music','sun','car','dog'].map(word)

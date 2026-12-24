@@ -43,6 +43,7 @@ const fixedPattern=new RegExp('\\b(?:'+[...fixedNotes.keys()].join('|')+')\\b','
 // save "shake" as a verb or "hall" as a corridor in the food and city cards.
 const compoundNotes=new Map([
  ['strawberry shake','딸기 셰이크'],['city hall','시청'],['ice cream','아이스크림'],
+ ['transit card','교통 카드'],['tote bag','토트백'],
  ['frying pan','프라이팬'],['coffee maker','커피 메이커'],['rice cooker','밥솥'],['yoga mat','요가 매트'],
  ['green tea','녹차'],['black coffee','블랙커피'],
  ['signed up','신청했다'],['stuck in','~에 갇혀 있는'],['sit down','자리에 앉다'],
@@ -310,6 +311,14 @@ function openingSense(pattern:string|undefined,word:string,index:number,reviewed
 // In a longer forecast, 'it' may refer to the forecast itself.
 const weatherFrames=new Set(['day-yet','day-sky','day-this','day-week','day-weekend','day-usual','day-place','day-often','day-forecast','day-extra'])
 function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boolean){
+ if(pattern==='object-home'&&lemma==='leave')return '두고 오다'
+ if(pattern==='object-ask'&&lemma==='hold')return '들고 있다'
+ if(pattern==='object-class'&&lemma==='back')return '다시'
+ if(pattern==='object-check'&&lemma==='need')return '~할 필요가 있다'
+ if(pattern==='object-return'&&lemma==='who')return '앞의 사람을 설명하는 말'
+ if(pattern==='object-return'&&lemma==='right')return '맞죠?'
+ if(['object-class','object-call'].includes(pattern)&&lemma==='please')return '~해 주세요'
+ if(pattern==='object-call'&&lemma==='me')return '저에게'
  if((pattern==='task-done'||pattern==='office-anyone')&&lemma==='yet'&&question)return '이제, 지금쯤'
  if((pattern==='order-please'||pattern==='order-phrase')&&lemma==='please')return '~ 주세요'
  if(lemma==='it'&&weatherFrames.has(pattern))return pattern==='day-forecast'?'날씨를 나타내는 말':'날씨를 나타내는 주어'
@@ -444,10 +453,14 @@ const paraphrases=new Map([
  ['chores-us',["Let's ",'Let us ']],['order-get',['Can I get ','Could I get ']],['order-me',["I'll have ",'I will have ']],
  ['shop-take',["I'll take ",'I will take ']],['object-find',["I can't find ",'I cannot find ']],
  ['object-help',['Can you help me find ','Could you help me find ']],
+ ['object-run',["I was late because I couldn't find ",'I was late because I could not find ']],
  ['office-by',['Can you ','Could you ']]
 ])
 function equivalentPattern(item:Item,en:string){
  const pair=item.pattern&&paraphrases.get(item.pattern)
+ // Only the time expression or clause order changes in these alternatives.
+ if(item.pattern==='object-ask'&&item.alt?.includes(en)&&en===item.en.replace(/ for a second\?$/,' for a moment?'))return item.pattern
+ if(item.pattern==='object-call'&&item.alt?.includes(en)&&en===item.en.replace(/^If you find (.+), please call me\.$/,'Please call me if you find $1.'))return item.pattern
  if(item.pattern==='task-done'&&item.alt?.includes(en)&&en.startsWith('Have you ')&&en.endsWith(' yet?'))return item.pattern
  if(item.pattern==='way-near'&&item.example===en&&en.toLowerCase()==="let's meet "+item.en.toLowerCase()+'.')return item.pattern
  if(item.pattern==='order-phrase'&&item.example===en&&en.toLowerCase()===item.en.toLowerCase()+', please.')return item.pattern

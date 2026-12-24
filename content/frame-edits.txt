@@ -486,3 +486,86 @@ shop-opinion|shop-cardigan shop-swimsuit shop-helmet shop-purse shop-cushion sho
 shop-opinion|shop-vest shop-blouse shop-apron shop-necklace shop-bracelet shop-frame shop-mat shop-candle shop-cover shop-blender shop-toaster shop-washer shop-cleaner shop-dryer shop-speaker shop-keyboard shop-machine shop-printer|ko|는 어때 보여요?|에 대해 어떻게 생각해요?
 shop-online|shop-cardigan shop-vest shop-blouse shop-swimsuit shop-apron shop-necklace shop-bracelet shop-helmet shop-purse shop-cushion shop-frame shop-mat shop-candle shop-vase shop-pan shop-album shop-cover shop-oven shop-blender shop-toaster shop-washer shop-cleaner shop-dryer shop-speaker shop-tablet shop-keyboard shop-machine shop-rice shop-printer shop-dresser shop-cabinet shop-stool|ko|온라인으로도 파세요?|온라인에서 파세요?
 shop-delivery|shop-bed shop-desk shop-table shop-chair shop-sofa shop-shelf shop-dresser shop-cabinet shop-stool shop-bench shop-tv shop-oven shop-fridge shop-washer|ko|배송비는 얼마인가요?|배송비는 얼마나 나올까요?
+@12
+# Clear requests to hold, find and put back an object
+object-ask|mine-key mine-book mine-bag mine-ball mine-pen mine-pencil mine-cup mine-hat mine-coat mine-toy mine-doll mine-phone mine-card mine-robot mine-picture mine-box mine-diary mine-towel mine-mug mine-watch mine-jacket mine-dry mine-bottle mine-camera mine-wallet mine-scarf mine-ring mine-belt mine-sock mine-library mine-id mine-gym mine-remote mine-brush mine-charger mine-comb mine-folder mine-cal mine-purse mine-medicine mine-case mine-paper mine-ebook mine-notes mine-crayon mine-map mine-badge mine-pass mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc mine-passport mine-ticket mine-backpack mine-luggage mine-boarding mine-guidebook mine-hotel mine-pillow mine-transit mine-adapter mine-power mine-handle mine-license mine-pack mine-stub mine-tote mine-booking|ko|잠깐 들어 주실래요?|잠깐 들고 있어 주실래요?
+object-ask|mine-sun|ko|제 햇볕 가리개 모자를 잠깐 들어 주실래요?|제 햇빛 차단용 모자를 잠깐 들고 있어 주실래요?
+object-back|mine-sun|ko|제 햇볕 가리개 모자를 가지러 되돌아갔어요.|제 햇빛 차단용 모자를 가지러 되돌아갔어요.
+object-where-do|mine-key|ko|제가 제 열쇠를 어디에 뒀는지 기억나요?|제 열쇠를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-book|ko|제가 제 책을 어디에 뒀는지 기억나요?|제 책을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-bag|ko|제가 제 가방을 어디에 뒀는지 기억나요?|제 가방을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-ball|ko|제가 제 공을 어디에 뒀는지 기억나요?|제 공을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-pen|ko|제가 제 펜을 어디에 뒀는지 기억나요?|제 펜을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-pencil|ko|제가 제 연필을 어디에 뒀는지 기억나요?|제 연필을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-cup|ko|제가 제 컵을 어디에 뒀는지 기억나요?|제 컵을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-hat|ko|제가 제 모자를 어디에 뒀는지 기억나요?|제 모자를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-coat|ko|제가 제 코트를 어디에 뒀는지 기억나요?|제 코트를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-toy|ko|제가 제 장난감을 어디에 뒀는지 기억나요?|제 장난감을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-doll|ko|제가 제 인형을 어디에 뒀는지 기억나요?|제 인형을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-phone|ko|제가 제 휴대폰을 어디에 뒀는지 기억나요?|제 휴대폰을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-card|ko|제가 제 카드를 어디에 뒀는지 기억나요?|제 카드를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-robot|ko|제가 제 장난감 로봇을 어디에 뒀는지 기억나요?|제 장난감 로봇을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-picture|ko|제가 제 그림을 어디에 뒀는지 기억나요?|제 그림을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-box|ko|제가 제 상자를 어디에 뒀는지 기억나요?|제 상자를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-diary|ko|제가 제 일기장을 어디에 뒀는지 기억나요?|제 일기장을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-towel|ko|제가 제 수건을 어디에 뒀는지 기억나요?|제 수건을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-mug|ko|제가 제 머그잔을 어디에 뒀는지 기억나요?|제 머그잔을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-watch|ko|제가 제 손목시계를 어디에 뒀는지 기억나요?|제 손목시계를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-jacket|ko|제가 제 재킷을 어디에 뒀는지 기억나요?|제 재킷을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-dry|ko|제가 제 우산을 어디에 뒀는지 기억나요?|제 우산을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-bottle|ko|제가 제 물병을 어디에 뒀는지 기억나요?|제 물병을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-camera|ko|제가 제 카메라를 어디에 뒀는지 기억나요?|제 카메라를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-wallet|ko|제가 제 지갑을 어디에 뒀는지 기억나요?|제 지갑을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-scarf|ko|제가 제 목도리를 어디에 뒀는지 기억나요?|제 목도리를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-ring|ko|제가 제 반지를 어디에 뒀는지 기억나요?|제 반지를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-belt|ko|제가 제 벨트를 어디에 뒀는지 기억나요?|제 벨트를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-sock|ko|제가 나머지 양말 한 짝을 어디에 뒀는지 기억나요?|나머지 양말 한 짝을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-library|ko|제가 제 도서관 회원증을 어디에 뒀는지 기억나요?|제 도서관 회원증을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-id|ko|제가 제 신분증을 어디에 뒀는지 기억나요?|제 신분증을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-gym|ko|제가 제 운동 가방을 어디에 뒀는지 기억나요?|제 운동 가방을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-remote|ko|제가 제 리모컨을 어디에 뒀는지 기억나요?|제 리모컨을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-brush|ko|제가 제 머리빗을 어디에 뒀는지 기억나요?|제 머리빗을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-charger|ko|제가 제 충전기를 어디에 뒀는지 기억나요?|제 충전기를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-comb|ko|제가 제 빗을 어디에 뒀는지 기억나요?|제 빗을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-folder|ko|제가 제 서류철을 어디에 뒀는지 기억나요?|제 서류철을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-cal|ko|제가 제 일정 수첩을 어디에 뒀는지 기억나요?|제 일정 수첩을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-purse|ko|제가 제 핸드백을 어디에 뒀는지 기억나요?|제 핸드백을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-medicine|ko|제가 제 약통을 어디에 뒀는지 기억나요?|제 약통을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-case|ko|제가 제 필통을 어디에 뒀는지 기억나요?|제 필통을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-paper|ko|제가 제 학습지를 어디에 뒀는지 기억나요?|제 학습지를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-ebook|ko|제가 제 교과서를 어디에 뒀는지 기억나요?|제 교과서를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-notes|ko|제가 제 공책을 어디에 뒀는지 기억나요?|제 공책을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-crayon|ko|제가 제 크레용을 어디에 뒀는지 기억나요?|제 크레용을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-map|ko|제가 제 지도를 어디에 뒀는지 기억나요?|제 지도를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-badge|ko|제가 제 이름표를 어디에 뒀는지 기억나요?|제 이름표를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-pass|ko|제가 제 학생증을 어디에 뒀는지 기억나요?|제 학생증을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-lunch|ko|제가 제 도시락통을 어디에 뒀는지 기억나요?|제 도시락통을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-eraser|ko|제가 제 지우개를 어디에 뒀는지 기억나요?|제 지우개를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-ruler|ko|제가 제 자를 어디에 뒀는지 기억나요?|제 자를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-sketch|ko|제가 제 스케치북을 어디에 뒀는지 기억나요?|제 스케치북을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-workbook|ko|제가 제 문제집을 어디에 뒀는지 기억나요?|제 문제집을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-brush-two|ko|제가 제 붓을 어디에 뒀는지 기억나요?|제 붓을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-marker|ko|제가 제 마커펜을 어디에 뒀는지 기억나요?|제 마커펜을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-calc|ko|제가 제 계산기를 어디에 뒀는지 기억나요?|제 계산기를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-passport|ko|제가 제 여권을 어디에 뒀는지 기억나요?|제 여권을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-ticket|ko|제가 제 표를 어디에 뒀는지 기억나요?|제 표를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-backpack|ko|제가 제 배낭을 어디에 뒀는지 기억나요?|제 배낭을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-luggage|ko|제가 제 여행 가방을 어디에 뒀는지 기억나요?|제 여행 가방을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-boarding|ko|제가 제 탑승권을 어디에 뒀는지 기억나요?|제 탑승권을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-guidebook|ko|제가 제 여행 안내서를 어디에 뒀는지 기억나요?|제 여행 안내서를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-hotel|ko|제가 제 객실 열쇠를 어디에 뒀는지 기억나요?|제 객실 열쇠를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-pillow|ko|제가 제 여행용 베개를 어디에 뒀는지 기억나요?|제 여행용 베개를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-sun|ko|제가 제 햇볕 가리개 모자를 어디에 뒀는지 기억나요?|제 햇빛 차단용 모자를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-transit|ko|제가 제 교통 카드를 어디에 뒀는지 기억나요?|제 교통 카드를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-adapter|ko|제가 제 여행용 어댑터를 어디에 뒀는지 기억나요?|제 여행용 어댑터를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-power|ko|제가 제 보조 배터리를 어디에 뒀는지 기억나요?|제 보조 배터리를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-handle|ko|제가 제 수하물 이름표를 어디에 뒀는지 기억나요?|제 수하물 이름표를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-license|ko|제가 제 운전면허증을 어디에 뒀는지 기억나요?|제 운전면허증을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-pack|ko|제가 제 기내용 가방을 어디에 뒀는지 기억나요?|제 기내용 가방을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-stub|ko|제가 제 수하물 확인표를 어디에 뒀는지 기억나요?|제 수하물 확인표를 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-tote|ko|제가 제 토트백을 어디에 뒀는지 기억나요?|제 토트백을 제가 어디에 뒀는지 기억하세요?
+object-where-do|mine-booking|ko|제가 제 예약 확인서를 어디에 뒀는지 기억나요?|제 예약 확인서를 제가 어디에 뒀는지 기억하세요?
+object-call|mine-sun|ko|제 햇볕 가리개 모자를 찾으면 전화해 주세요.|제 햇빛 차단용 모자를 찾으면 전화해 주세요.
+object-run|mine-sun|ko|제 햇볕 가리개 모자를 못 찾아서 늦었어요.|제 햇빛 차단용 모자를 못 찾아서 늦었어요.
+object-return|mine-sun|ko|제 햇볕 가리개 모자를 찾아 주신 분이 맞죠?|제 햇빛 차단용 모자를 찾아 주신 분이 맞죠?
+object-class|mine-case mine-paper mine-ebook mine-notes mine-crayon mine-map mine-badge mine-pass mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc|ko|제 책상 위에 다시 놓아 주세요.|다시 제 책상 위에 놓아 주세요.

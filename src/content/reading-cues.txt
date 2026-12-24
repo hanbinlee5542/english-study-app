@@ -4411,3 +4411,4 @@ clean|깨끗한|access to @ water
 have|취급하다|^ do you @ this * in another color;^ do you @ this * * in another color;^ do you @ this * in a different/larger/bigger color/size;^ do you @ this * * in a different/larger/bigger color/size
 could|해 주시겠어요|^ @ you wrap this
 vacuum|진공|this @ cleaner
+could|할 수 있었다|^ i was late because i @ not find my

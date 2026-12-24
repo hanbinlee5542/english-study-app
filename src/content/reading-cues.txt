@@ -4414,3 +4414,5 @@ vacuum|진공|this @ cleaner
 could|할 수 있었다|^ i was late because i @ not find my
 could|해 주시겠어요|^ @ you look at my
 work|직장|bike/bikes/biked/biking to @ from now on
+reserve|예약하다|we @=reserved an aisle seat
+ride|차편|a @ to the airport

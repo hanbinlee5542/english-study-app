@@ -43,6 +43,7 @@ const fixedPattern=new RegExp('\\b(?:'+[...fixedNotes.keys()].join('|')+')\\b','
 // save "shake" as a verb or "hall" as a corridor in the food and city cards.
 const compoundNotes=new Map([
  ['strawberry shake','딸기 셰이크'],['city hall','시청'],['ice cream','아이스크림'],
+ ['museum visit','박물관 관람'],['spa appointment','스파 예약'],
  ['from now on','앞으로 쭉'],['big toe','엄지발가락'],
  ['transit card','교통 카드'],['tote bag','토트백'],
  ['frying pan','프라이팬'],['coffee maker','커피 메이커'],['rice cooker','밥솥'],['yoga mat','요가 매트'],
@@ -201,6 +202,7 @@ const contextPairs:[RegExp,string][]=[
  [/\bat the age of thirty\b/gi,'서른 살에'],
  [/\bover lunch\b/gi,'점심을 먹으면서'],
  [/\bmail carrier\b/gi,'우편 집배원'],
+ [/\bguided (hike)\b/gi,'산행'],
  [/\bcome with(?= a manual\b)/gi,'~이 함께 제공되다'],
  [/\baccess to(?= clean water\b)/gi,'~을 이용할 수 있는 여건'],
  [/\b[Pp]lay(?:s|ed|ing)? (Go)\b/g,'바둑'],
@@ -316,6 +318,9 @@ function openingSense(pattern:string|undefined,word:string,index:number,reviewed
 // In a longer forecast, 'it' may refer to the forecast itself.
 const weatherFrames=new Set(['day-yet','day-sky','day-this','day-week','day-weekend','day-usual','day-place','day-often','day-forecast','day-extra'])
 function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boolean){
+ if(pattern==='travel-online'&&lemma==='online')return '온라인으로'
+ if(pattern==='travel-availability'&&lemma==='available')return '예약 가능한'
+ if(pattern==='travel-advance'&&lemma==='should')return '~하는 게 좋을까요'
  if(pattern==='symptom-report'&&lemma==='with')return '~이 있는 상태로'
  if(pattern==='body-less'&&lemma==='do')return '앞의 hurt를 대신함'
  if(pattern==='body-less'&&lemma==='it')return '앞에서 말한 부위'
@@ -463,6 +468,7 @@ const paraphrases=new Map([
  ['chores-us',["Let's ",'Let us ']],['order-get',['Can I get ','Could I get ']],['order-me',["I'll have ",'I will have ']],
  ['shop-take',["I'll take ",'I will take ']],['object-find',["I can't find ",'I cannot find ']],
  ['object-help',['Can you help me find ','Could you help me find ']],
+ ['travel-online',['Where can I reserve ','Where can I book ']],
  ['symptom-before',["I've had ",'I have had ']],
  ['body-ask',['Could you take a look at ','Could you look at ']],
  ['object-run',["I was late because I couldn't find ",'I was late because I could not find ']],
@@ -475,6 +481,7 @@ function equivalentPattern(item:Item,en:string){
  if(item.pattern==='object-call'&&item.alt?.includes(en)&&en===item.en.replace(/^If you find (.+), please call me\.$/,'Please call me if you find $1.'))return item.pattern
  if(item.pattern==='body-less'&&item.alt?.includes(en)&&en===item.en.replace(" doesn't hurt "," does not hurt "))return item.pattern
  if(item.pattern==='task-done'&&item.alt?.includes(en)&&en.startsWith('Have you ')&&en.endsWith(' yet?'))return item.pattern
+ if(item.pattern==='travel-phrase'&&item.example===en&&en==='Can I '+item.en+'?')return item.pattern
  if(item.pattern==='way-near'&&item.example===en&&en.toLowerCase()==="let's meet "+item.en.toLowerCase()+'.')return item.pattern
  if(item.pattern==='order-phrase'&&item.example===en&&en.toLowerCase()===item.en.toLowerCase()+', please.')return item.pattern
  if(!pair||!item.alt?.includes(en)||!item.en.startsWith(pair[0]))return

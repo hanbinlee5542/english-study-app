@@ -626,3 +626,80 @@ habit-feel|habit-plan habit-noon habit-phone|ko|몸이 더 가뿐해요.|마음�
 habit-feel|habit-out|ko|몸이 더 가뿐해요.|기분이 더 좋아요.
 habit-feel|habit-teeth|ko|몸이 더 가뿐해요.|기분이 더 상쾌해요.
 habit-goal|habit-phone|ko|매일 밤에|매일 밤
+@14
+# Directions to online booking, rides and estimates for two nights
+travel-phrase|book-airport|ko|공항까지 가는 차량 예약하기|공항까지 가는 차편 예약하기
+travel-need|book-airport|ko|공항까지 가는 차량이 필요해요.|공항까지 가는 차편이 필요해요.
+travel-can|book-airport|ko|공항까지 가는 차량을 예약할 수 있나요?|공항까지 가는 차편을 예약할 수 있나요?
+travel-ask|book-airport|ko|공항까지 가는 차량을 예약하고 싶어요.|공항까지 가는 차편을 예약하고 싶어요.
+travel-reserve|book-airport|ko|어제 공항까지 가는 차량을 예약했어요.|어제 공항까지 가는 차편을 예약했어요.
+travel-availability|book-airport|ko|공항까지 가는 차량을 아직 예약할 수 있나요?|공항까지 가는 차편을 아직 예약할 수 있나요?
+travel-support|book-airport|ko|공항까지 가는 차량 예약을 좀 도와주시겠어요?|공항까지 가는 차편 예약을 좀 도와주시겠어요?
+travel-online|book-room|ko|2인실은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 2인실을 예약할 수 있나요?
+travel-online|book-single|ko|1인실은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 1인실을 예약할 수 있나요?
+travel-online|book-double|ko|더블 침대가 있는 방은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 더블 침대가 있는 방을 예약할 수 있나요?
+travel-online|book-twin|ko|침대 두 개가 있는 방은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 침대 두 개가 있는 방을 예약할 수 있나요?
+travel-online|book-view|ko|전망 좋은 방은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 전망 좋은 방을 예약할 수 있나요?
+travel-online|book-river|ko|강이 내려다보이는 방은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 강이 내려다보이는 방을 예약할 수 있나요?
+travel-online|book-balcony|ko|발코니가 있는 방은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 발코니가 있는 방을 예약할 수 있나요?
+travel-online|book-suite|ko|가족용 스위트룸은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 가족용 스위트룸을 예약할 수 있나요?
+travel-online|book-quiet|ko|조용한 방은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 조용한 방을 예약할 수 있나요?
+travel-online|book-floor|ko|1층에 있는 방은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 1층에 있는 방을 예약할 수 있나요?
+travel-online|book-top|ko|꼭대기 층에 있는 방은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 꼭대기 층에 있는 방을 예약할 수 있나요?
+travel-online|book-bath|ko|개인 욕실이 있는 방은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 개인 욕실이 있는 방을 예약할 수 있나요?
+travel-online|book-lake|ko|호숫가 오두막은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 호숫가 오두막을 예약할 수 있나요?
+travel-online|book-beach|ko|해변 근처의 작은 별장은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 해변 근처의 작은 별장을 예약할 수 있나요?
+travel-online|book-family|ko|여섯 명이 지낼 집은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 여섯 명이 지낼 집을 예약할 수 있나요?
+travel-online|book-apartment|ko|가구가 갖춰진 아파트는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 가구가 갖춰진 아파트를 예약할 수 있나요?
+travel-online|book-hostel|ko|호스텔 침대 한 자리는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 호스텔 침대 한 자리를 예약할 수 있나요?
+travel-online|book-site|ko|캠핑장 자리는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 캠핑장 자리를 예약할 수 있나요?
+travel-online|book-villa|ko|수영장이 있는 별장은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 수영장이 있는 별장을 예약할 수 있나요?
+travel-online|book-airport|ko|공항까지 가는 차량은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 공항까지 가는 차편을 예약할 수 있나요?
+travel-online|book-taxi|ko|호텔까지 가는 택시는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 호텔까지 가는 택시를 예약할 수 있나요?
+travel-online|book-shuttle|ko|공항 셔틀 좌석은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 공항 셔틀 좌석을 예약할 수 있나요?
+travel-online|book-bus|ko|보스턴행 버스표는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 보스턴행 버스표를 예약할 수 있나요?
+travel-online|book-train|ko|시카고행 기차표는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 시카고행 기차표를 예약할 수 있나요?
+travel-online|book-ferry|ko|섬으로 가는 여객선 표는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 섬으로 가는 여객선 표를 예약할 수 있나요?
+travel-online|book-flight|ko|뉴욕행 항공편은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 뉴욕행 항공편을 예약할 수 있나요?
+travel-online|book-car|ko|렌터카는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 렌터카를 예약할 수 있나요?
+travel-online|book-van|ko|여덟 명이 탈 승합차는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 여덟 명이 탈 승합차를 예약할 수 있나요?
+travel-online|book-bike|ko|대여용 자전거는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 대여용 자전거를 예약할 수 있나요?
+travel-online|book-aisle|ko|통로 쪽 좌석은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 통로 쪽 좌석을 예약할 수 있나요?
+travel-online|book-window|ko|창가 좌석은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 창가 좌석을 예약할 수 있나요?
+travel-online|book-walk|ko|도보 투어는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 도보 투어를 예약할 수 있나요?
+travel-online|book-harbor|ko|항구 유람선 관광은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 항구 유람선 관광을 예약할 수 있나요?
+travel-online|book-boat|ko|보트 투어는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 보트 투어를 예약할 수 있나요?
+travel-online|book-castle|ko|가이드와 함께하는 성 투어는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 가이드와 함께하는 성 투어를 예약할 수 있나요?
+travel-online|book-city|ko|시내 관광은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 시내 관광을 예약할 수 있나요?
+travel-online|book-evening|ko|일몰 유람선 관광은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 일몰 유람선 관광을 예약할 수 있나요?
+travel-online|book-food|ko|맛집 투어는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 맛집 투어를 예약할 수 있나요?
+travel-online|book-mountain|ko|가이드와 함께하는 산행은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 가이드와 함께하는 산행을 예약할 수 있나요?
+travel-online|book-market|ko|현지 시장 투어는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 현지 시장 투어를 예약할 수 있나요?
+travel-online|book-bike-trip|ko|자전거 투어는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 자전거 투어를 예약할 수 있나요?
+travel-online|book-surfer|ko|서핑 강습은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 서핑 강습을 예약할 수 있나요?
+travel-online|book-ski|ko|개인 스키 강습은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 개인 스키 강습을 예약할 수 있나요?
+travel-online|book-baking|ko|요리 강좌는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 요리 강좌를 예약할 수 있나요?
+travel-online|book-lunch|ko|네 명이 앉을 자리는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 네 명이 앉을 자리를 예약할 수 있나요?
+travel-online|book-show|ko|저녁 공연 표는 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 저녁 공연 표를 예약할 수 있나요?
+travel-online|book-event|ko|박물관 관람은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 박물관 관람을 예약할 수 있나요?
+travel-online|book-bathhouse|ko|스파 이용 시간은 온라인으로 어디에서 예약할 수 있나요?|어느 사이트에서 스파 이용 시간을 예약할 수 있나요?
+travel-advance|book-airport|ko|공항까지 가는 차량은 미리 예약하는 게 좋을까요?|공항까지 가는 차편은 미리 예약하는 게 좋을까요?
+travel-forgot|book-airport|ko|출발 전에 공항까지 가는 차량을 예약하는 걸 깜빡했어요.|출발 전에 공항까지 가는 차편을 예약하는 걸 깜빡했어요.
+travel-late|book-airport|ko|지금 공항까지 가는 차량을 예약하기엔 너무 늦은 것 같나요?|지금 공항까지 가는 차편을 예약하기엔 너무 늦은 것 같나요?
+stay-two|book-room|ko|2인실에서 이틀 밤 묵으면 얼마인가요?|2인실에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-single|ko|1인실에서 이틀 밤 묵으면 얼마인가요?|1인실에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-double|ko|더블 침대가 있는 방에서 이틀 밤 묵으면 얼마인가요?|더블 침대가 있는 방에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-twin|ko|침대 두 개가 있는 방에서 이틀 밤 묵으면 얼마인가요?|침대 두 개가 있는 방에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-view|ko|전망 좋은 방에서 이틀 밤 묵으면 얼마인가요?|전망 좋은 방에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-river|ko|강이 내려다보이는 방에서 이틀 밤 묵으면 얼마인가요?|강이 내려다보이는 방에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-balcony|ko|발코니가 있는 방에서 이틀 밤 묵으면 얼마인가요?|발코니가 있는 방에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-suite|ko|가족용 스위트룸에서 이틀 밤 묵으면 얼마인가요?|가족용 스위트룸에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-quiet|ko|조용한 방에서 이틀 밤 묵으면 얼마인가요?|조용한 방에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-floor|ko|1층에 있는 방에서 이틀 밤 묵으면 얼마인가요?|1층에 있는 방에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-top|ko|꼭대기 층에 있는 방에서 이틀 밤 묵으면 얼마인가요?|꼭대기 층에 있는 방에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-bath|ko|개인 욕실이 있는 방에서 이틀 밤 묵으면 얼마인가요?|개인 욕실이 있는 방에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-lake|ko|호숫가 오두막에서 이틀 밤 묵으면 얼마인가요?|호숫가 오두막에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-beach|ko|해변 근처의 작은 별장에서 이틀 밤 묵으면 얼마인가요?|해변 근처의 작은 별장에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-family|ko|여섯 명이 지낼 집에서 이틀 밤 묵으면 얼마인가요?|여섯 명이 지낼 집에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-apartment|ko|가구가 갖춰진 아파트에서 이틀 밤 묵으면 얼마인가요?|가구가 갖춰진 아파트에서 이틀 밤 묵으면 얼마쯤 들까요?
+stay-two|book-villa|ko|수영장이 있는 별장에서 이틀 밤 묵으면 얼마인가요?|수영장이 있는 별장에서 이틀 밤 묵으면 얼마쯤 들까요?

@@ -189,6 +189,39 @@ it('recommends the selected grade and keeps an explicit preview separate from th
   }
  }
 })
+it('G33 pairs a booking expression with the same-grade question and preserves a ride and a reserved aisle seat',()=>{
+ const drills=entries.filter(i=>i.pattern==='travel-phrase'&&i.grade<=2)
+ expect(drills).toHaveLength(48)
+ for(const drill of drills){
+  const sample=units.get('drill:travel-can:'+drill.slot+'|')!
+  expect(drill.example).toBe(sample.en)
+  expect(drill.exampleKo).toBe(sample.ko)
+  expect(drill.grade).toBe(sample.grade)
+  expect(sentenceReading(drill,drill.example!).links.filter(l=>l.ambiguous)).toEqual([])
+ }
+ const travel=entries.filter(i=>i.grade===2&&/^(travel|stay)-/.test(i.pattern??''))
+ expect(travel).toHaveLength(519)
+ for(const item of travel){
+  for(const links of [wordLinks(item),...(item.alt??[]).map(s=>sentenceReading(item,s).links)]){
+   expect(links.filter(l=>l.ambiguous).map(l=>l.token),item.id).toEqual([])
+   if(item.slot==='book-airport')expect(links.find(l=>l.token==='ride')?.item.ko).toBe('차편')
+   if(item.pattern==='travel-online')expect(links.find(l=>l.token==='online')?.usage?.gloss).toBe('온라인으로')
+   if(item.pattern==='stay-arrive')expect(links.find(l=>l.grammar==='미래진행형')?.token).toBe("I'll be arriving")
+   if(item.pattern==='travel-availability')expect(links.some(l=>l.grammar==='현재진행형')).toBe(false)
+  }
+ }
+ const hike=units.get('drill:travel-phrase:book-mountain|')!
+ const guided=sentenceReading(hike,hike.example!)
+ expect(guided.links.find(l=>l.token==='guided')?.item.ko).toBe('안내가 있는')
+ expect(guided.links.some(l=>l.token==='hike'&&l.item.pos==='동사')).toBe(false)
+ expect(guided.notes).toContainEqual({short:'hike',long:'산행'})
+ const seat=units.get('drill:travel-reserve:book-aisle|')!
+ expect(sentenceReading(seat,seat.alt![0]).links.find(l=>l.token==='reserved')?.item.ko).toBe('예약하다')
+ const room=units.get('drill:stay-two:book-room|')!
+ expect(wordLinks(room).filter(l=>l.item.en==='two').map(l=>l.usage?.gloss)).toEqual(['두','두 명'])
+ expect(wordLinks(room).find(l=>l.token==='nights')?.usage?.gloss).toBe('박')
+ expect(askedItem(room,{...question(room,'write',baseItems),edition:undefined}).ko).toBe('2인실에서 이틀 밤 묵으면 얼마인가요?')
+})
 it('G32 treats have got as a symptom expression and keeps the affected body part visible',()=>{
  const symptoms=entries.filter(i=>i.pattern==='symptom-state'&&i.grade<=2)
  expect(symptoms).toHaveLength(12)

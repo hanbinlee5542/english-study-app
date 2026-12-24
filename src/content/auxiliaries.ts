@@ -80,6 +80,9 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
    // the subject. A following passive verb distinguishes this reading.
    if(ongoing(words[verb])&&passive.has(words[verb+1])&&accept(verb+1)&&
       formCandidates(words[verb]).some(item=>item.pos==='명사'))return verb+1
+   // “Is a room overlooking the river still available?” has one
+   // long subject. The participle describes the room.
+   if(words[verb]==='overlooking'&&['room','rooms','hotel','hotels'].includes(words[j])&&words.at(-1)==='available')return
    // In a question about opening hours, “store” ends the subject
    // even though it is also a verb (“Does this device store files?”).
    if(words[verb]==='store'&&['open','close'].includes(words[verb+1])&&
@@ -166,7 +169,11 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
   if(verb==='used'&&words[n+1]==='to'&&infinitiveEnd(words,n+1)===undefined)
    return {name:'익숙해지는 과정',lemma:'be',end:n+1,skip:[n,n+1]}
   if(passive.has(verb))return {name:'수동태',lemma:'be',end:n}
-  if(form==='be')return
+  if(form==='be'){
+   const {modal,start}=precedingModal(words,i)
+   if(modal==='will'&&ongoing(verb))return {name:'미래진행형',lemma:'be',start,end:n}
+   return
+  }
   if(verb==='going'&&words[n+1]==='to'&&infinitiveEnd(words,n+1)!==undefined)return {name:past?'과거의 계획':'미래 표현',lemma:'be',end:n+1,skip:[n,n+1]}
   if(verb==='being'&&words[n+1]==='able'&&words[n+2]==='to')return {name:'동명사',lemma:'be',end:n+2}
   const preference=words[0]==='what'&&words[3]==='most'&&

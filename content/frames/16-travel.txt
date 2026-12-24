@@ -1,13 +1,13 @@
 @reservation
-travel-phrase|2|1|동사구|book {en}|{k} 예약하기|book은 여기서 예약하다는 뜻의 동사예요. 예약 대상을 바로 뒤에 붙여요.
+travel-phrase|2|1|동사구|book {en}|{k} 예약하기|동사 book은 ‘예약하다’라는 뜻이에요. 무엇을 예약할지 바로 뒤에 붙여요.
 travel-need|3|1|현재 시제|I need {en}.|{k:이} 필요해요.|need 뒤에 여행 중 필요한 것을 바로 말할 수 있어요.
 travel-can|3|1|조동사|Can I book {en}?|{k:을} 예약할 수 있나요?|예약할 수 있는지 Can I book으로 물어요. 예약을 뜻하는 reserve를 book 대신 쓸 수도 있어요.||Can I reserve {en}?
-travel-ask|4|1|요청 표현|I'd like to book {en}.|{k:을} 예약하고 싶어요.|예약을 요청할 때 I'd like to를 쓰면 I want to보다 한결 부드러워요.||I would like to book {en}.;I'd like to reserve {en}.
-travel-reserve|4|1|과거 시제|We booked {en} yesterday.|어제 {k:을} 예약했어요.|yesterday가 어제라는 시점을 알려 주므로 과거형 booked를 써요.||We reserved {en} yesterday.
-travel-availability|4|2|부사|Is {en} still available?|{k:을} 아직 예약할 수 있나요?|still available은 아직 예약할 수 있는 자리가 있는지 확인할 때 쓰는 표현이에요.
-travel-support|5|2|요청 표현|Could you help me book {en}?|{k} 예약을 좀 도와주시겠어요?|help me 뒤에 동사원형 book을 붙이면 어떤 도움을 원하는지 구체적으로 말할 수 있어요.||Could you help me reserve {en}?
-travel-online|5|2|의문문|Where can I reserve {en} online?|{k:은} 온라인으로 어디에서 예약할 수 있나요?|where와 can I를 함께 써서 예약할 수 있는 곳을 물어요.||Where can I book {en} online?
-travel-advance|5|2|조동사|Should I book {en} in advance?|{k:은} 미리 예약하는 게 좋을까요?|Should I는 조언을 구할 때 써요. in advance는 미리라는 말이에요.
+travel-ask|4|1|요청 표현|I'd like to book {en}.|{k:을} 예약하고 싶어요.|예약을 요청할 때 I’d like to book이라고 하면 부드럽게 들려요. 같은 뜻으로 I’d like to reserve도 쓸 수 있어요.||I would like to book {en}.;I'd like to reserve {en}.
+travel-reserve|4|1|과거 시제|We booked {en} yesterday.|어제 {k:을} 예약했어요.|어제 한 일이라 book의 과거형 booked를 써요. reserved도 ‘예약했다’라는 뜻이에요.||We reserved {en} yesterday.
+travel-availability|4|2|부사|Is {en} still available?|{k:을} 아직 예약할 수 있나요?|Is 뒤에 예약하려는 대상을 놓고 still available을 붙여 아직 예약할 수 있는지 물어요.
+travel-support|5|2|정중한 부탁|Could you help me book {en}?|{k} 예약을 좀 도와주시겠어요?|Could you help me 뒤에 동사원형 book이나 reserve를 붙여 예약을 도와 달라고 부탁해요.||Could you help me reserve {en}?
+travel-online|5|2|의문문|Where can I reserve {en} online?|{k:은} 온라인으로 어디에서 예약할 수 있나요?|Where can I로 예약할 곳을 묻고 끝에 online을 붙여 인터넷으로 예약할 곳을 찾아요. reserve와 book은 모두 ‘예약하다’라는 뜻이에요.||Where can I book {en} online?
+travel-advance|5|2|조언과 예상|Should I book {en} in advance?|{k:은} 미리 예약하는 게 좋을까요?|Should I는 ‘~하는 게 좋을까요?’ 하고 조언을 구할 때 써요. in advance는 ‘미리’라는 뜻이에요.
 travel-success|5|3|부정사|I finally managed to book {en}.|드디어 {k:을} 예약할 수 있었어요.|manage to는 어려움이 있었지만 결국 해냈다는 뉘앙스를 전해요.
 travel-forgot|6|2|시간 부사절|I forgot to book {en} before we left.|출발 전에 {k:을} 예약하는 걸 깜빡했어요.|forget to do는 할 일을 잊는다는 뜻이에요. before 뒤에서 출발 시점을 밝혀요.
 travel-how|6|3|간접의문문|Do you know how far in advance I should book {en}?|{k:은} 얼마나 일찍 예약해야 하는지 아세요?|how far in advance로 얼마나 미리 해야 하는지 물어요. 간접 질문이므로 I가 should 앞에 와요.
@@ -23,7 +23,7 @@ travel-confirm|8|4|간접의문문|Before I enter my payment details,~could you 
 travel-storm|8|4|조건문|If the storm forces us to change our travel plans~after we've booked {en},~would it be possible to move the reservation~to another day that same week?|{k:을} 예약한 뒤 폭풍 때문에 여행 일정을 바꿔야 한다면 같은 주의 다른 날로 예약을 옮길 수 있을까요?|force someone to do는 원하지 않아도 어떤 일을 해야 하는 상황을 나타내요. would it be possible로 변경이 가능한지 정중하게 물어요.|폭풍 때문에 우리가 여행 계획을 바꾸게 된다면~{k:을} 예약한 뒤에~예약을 옮길 수 있을까요~같은 주의 다른 날로
 travel-desk|8|5|관계절|The agent who helped me book {en}~sent me a detailed email explaining~which parts of the reservation could be changed~and which would incur an additional charge.|{k} 예약을 도와준 직원이 어떤 부분은 변경할 수 있고 어떤 부분은 추가 요금이 생기는지 이메일로 자세히 알려 줬어요.|who절이 담당자를 설명하고 explaining 이하가 이메일 내용을 설명해요. incur a charge는 비용이 발생한다는 뜻이에요.|내 {k} 예약을 도와준 직원이~내게 상세한 설명을 이메일로 보냈다~예약에서 어떤 부분을 변경할 수 있는지~어떤 부분에 추가 비용이 붙는지
 @stay
-stay-two|5|2|전치사|How much would two nights in {en} cost?|{k}에서 이틀 밤 묵으면 얼마인가요?|would와 cost 사이에 주어인 two nights in과 객실 이름을 넣어 요금을 물어요.
-stay-arrive|6|2|접속사|I booked {en}, but I'll be arriving after midnight.|{k:을} 예약했는데 자정이 지나 도착할 예정이에요.|I'll be arriving은 정해진 도착 계획을 부드럽게 전하는 표현이에요.
+stay-two|5|2|의문문|How much would two nights in {en} cost?|{k}에서 이틀 밤 묵으면 얼마인가요?|How much would로 예상 요금을 물어요. would와 cost 사이에 two nights in과 숙소 이름을 넣으면 이틀 밤 숙박비를 물을 수 있어요.
+stay-arrive|6|2|미래진행형|I booked {en}, but I'll be arriving after midnight.|{k:을} 예약했는데 자정이 지나 도착할 예정이에요.|과거에 예약한 일을 booked로 말하고, 앞으로의 도착 일정은 I’ll be arriving으로 전해요. after midnight은 ‘자정이 지나서’라는 뜻이에요.
 stay-check|7|3|과거 시제|When we arrived at the hotel,~we asked for {en}~as far from the elevator as possible.|호텔에 도착해서 엘리베이터에서 최대한 멀리 떨어진 {k:을} 요청했어요.|as far from A as possible은 A에서 가능한 한 멀리라는 뜻이에요.|호텔에 도착했을 때~우리는 {k:을} 요청했다~엘리베이터에서 최대한 멀리
 stay-swap|8|4|양보절|Although we had requested {en}~when we made the reservation,~the hotel couldn't guarantee it~until the morning of our arrival.|예약할 때 {k:을} 요청했지만 호텔에서는 저희가 도착하는 날 아침이 돼야 확답을 줄 수 있다고 했어요.|couldn't와 until을 함께 써서 어느 시점이 되어서야 가능했음을 말해요. it은 요청한 객실을 가리켜요.|비록 우리는 {k:을} 요청했지만~예약을 했을 때~호텔은 그걸 보장할 수 없었다~우리가 도착하는 날 아침까지

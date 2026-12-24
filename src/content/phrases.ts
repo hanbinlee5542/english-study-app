@@ -73,7 +73,7 @@ export function indexPhrases(bank:Item[]){
  const examples=new Map<Item,Item>()
  // Pair nonverbal expressions with an existing short sentence only
  // when the situation, grade and expression itself all match.
- const prompts=new Map([['order-please','order-phrase'],['way-meet','way-near']])
+ const prompts=new Map([['order-please','order-phrase'],['way-meet','way-near'],['travel-can','travel-phrase']])
  const forms=new Set(prompts.values())
  const bySlot=new Map(bank.filter(i=>i.pattern&&forms.has(i.pattern)&&i.slot).map(i=>[i.pattern+':'+i.slot,i]))
  for(const sentence of bank){

@@ -2261,3 +2261,18 @@ me|저|hard/difficult for @ to
 me|저에게|friend reminded @ to
 in|~에서|walking @ the park
 try|노력하다|^ i @ to cut/limit/floss/bike/plan/put/keep/stretch/turn/avoid/run
+with|~이 있는|room @ two beds;room @ a balcony/private;villa @ a pool
+two|두 명|room for @ still/online/cost/in/but/before
+two|두|would @ nights in;@ beds
+night|박|would two @=nights in
+six|여섯 명|house for @
+for|~을 위한|house @ six;room @ two still/online/cost/in/but/before;van @ eight people
+on|~에 있는|room @ the top/first floor;seat @ the airport shuttle
+in|~에서|two nights @ a
+in|~에 있는|bed @ a hostel
+private|개인 전용의|@ bathroom;@ ski lesson
+family|가족용|@ suite
+rental|대여용|@ bike
+would|~할까요|how much @ two nights
+much|얼마|how @ would two nights
+me|저를|could you help @ book/reserve

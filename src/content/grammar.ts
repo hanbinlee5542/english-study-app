@@ -27,6 +27,7 @@ export const grammar:GrammarEntry[]=[
  ['도치','부정어구 + 조동사 + 주어 + 동사','부정어구를 앞으로 보내 강조할 때 조동사와 주어의 순서가 바뀌어요.','Never have I seen such a view.','이런 풍경은 처음 봐요.'],
  ['과거 시제','주어 + 동사의 과거형','과거에 끝난 일을 이야기해요. 규칙동사에는 보통 -ed를 붙이고 go처럼 불규칙한 동사는 따로 익혀요.','We went to the park yesterday.','어제 공원에 갔어요.'],
  ['과거진행형','was / were + 동사-ing','과거 특정 시각에 하고 있던 일을 말해요. I was wondering은 지금 하는 부탁을 부드럽게 꺼낼 때도 써요.','I was cooking when you called.','전화했을 때 저는 요리하고 있었어요.'],
+ ['미래진행형','will be + 동사-ing','미래의 어느 시점에 진행 중일 일이나 예정된 일정을 말해요.',"I'll be arriving after midnight.",'자정이 지나 도착할 예정이에요.'],
  ['미래 표현','will / be going to + 동사원형','말하는 순간에 결정한 일이나 약속에는 will을 많이 써요. 이미 세운 계획은 be going to로 말할 수 있어요.',"I'll call you tonight.",'오늘 밤에 전화할게요.'],
  ['명사구','(관사) + (형용사) + 명사','사람이나 사물을 가리키는 말들을 한 덩어리로 묶어요. 수량이나 종류가 드러나도록 명사 앞뒤에 정보를 더할 수 있어요.','A glass of cold water would be nice.','찬물 한 잔이면 좋겠어요.'],
  ['동사구','동사 + 목적어·부사 등','행동과 그에 딸린 말을 묶어서 익혀요. 시제와 주어에 따라 앞의 동사형이 달라져요.','She takes care of the dog.','그녀는 개를 돌봐요.'],

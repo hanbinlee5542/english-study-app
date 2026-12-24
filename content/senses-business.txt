@@ -30,3 +30,26 @@ forecast|2|자연/여행|명사|예보/일기예보/날씨 예보|내일 우산�
 representative|3|직장/사회|명사|대표/대표자/대리인|단체를 대신해 의견을 전하는 사람|Each team chose a representative.|각 팀에서 대표를 한 명씩 뽑았어요.
 representative|3|직장/쇼핑|명사|담당자/직원|제품을 파는 회사에 연락할 때|Could I speak to a sales representative?|영업 담당자와 통화할 수 있을까요?
 representative|4|학교/사회|형용사|대표적인/전형적인|표본이 전체의 특성을 잘 보여 주는지 물을 때|Is this sample representative of the whole class?|이 표본은 학급 전체를 잘 대표하나요?
+duty|3|직장/사회|명사|의무/직무/책임|맡은 역할에 따라 해야 할 일|It's my duty to keep these records safe.|이 기록들을 안전하게 보관하는 게 제 의무예요.
+duty|3|직장/건강|명사|근무/당번|병원에서 오늘 밤 일하는 사람|Which doctor is on duty tonight?|오늘 밤 당직 의사 선생님은 누구세요?
+duty|4|쇼핑/여행|명사|관세/세금|물건을 수입할 때 내는 돈|How much duty do I have to pay on this watch?|이 시계에 관세를 얼마나 내야 하나요?
+arrangement|3|직장/여행|명사|준비/주선/준비 사항|출장 전 항공편과 숙소를 정할 때|I'll make the travel arrangements.|출장 준비는 제가 할게요.
+arrangement|3|직장/일상|명사|합의/약속/협의|두 사람이 정한 조건|We have an arrangement to share the office.|우리는 사무실을 함께 쓰기로 합의했어요.
+arrangement|3|취미/일상|명사|배열/배치/장식|꽃을 보기 좋게 꾸며 놓은 것|I love the flower arrangement by the window.|창가의 꽃꽂이 장식이 정말 마음에 들어요.
+policy|3|직장/사회|명사|정책/방침/규정|회사에서 정한 원칙|What's the company policy on working from home?|회사 재택근무 방침이 어떻게 되나요?
+policy|4|직장/여행|명사|보험 증권/보험 계약/보험증권|여행 중 사고에 대비해 가입한 상품|I need a copy of my travel insurance policy.|여행자 보험 증권 사본이 필요해요.
+entry|3|직장/취미|명사|입장/출입|박물관 관람료 안내|Entry to the museum is free on Sundays.|일요일에는 박물관 입장이 무료예요.
+entry|3|학교/직장/기술|명사|항목/기록/기입 사항|장부에서 잘못 적은 한 줄|I found an error in the last entry.|마지막 항목에서 오류를 발견했어요.
+entry|4|취미/학교|명사|출품작/응모작|사진 대회에 제출한 작품|This photo was my entry in the contest.|이 사진이 제가 대회에 출품한 작품이에요.
+setup|3|직장/일상|명사|준비/행사 준비|행사가 열릴 공간을 미리 꾸밀 때|We need two volunteers to help with setup.|행사 준비를 도울 자원봉사자가 두 명 필요해요.
+setup|3|기술/직장|명사|설치/설정/초기 설정|처음 프린터를 연결할 때|Printer setup took less than a minute.|프린터 설정에 1분도 안 걸렸어요.
+setup|4|직장/기술|명사|구성/배치/환경|책상 위에 장비를 갖춰 둔 모습|I like your new desk setup.|책상 위에 장비를 새로 배치한 게 마음에 들어요.
+entry|3|기술/직장|명사|입력/데이터 입력|종이 문서의 내용을 컴퓨터로 옮길 때|This tool makes data entry faster.|이 도구를 쓰면 데이터 입력이 빨라져요.
+commercial|3|직장/사회|형용사|상업적인/상업용의/영리 목적의|돈을 벌기 위해 사용하는 경우|You need a license for commercial use.|상업적으로 사용하려면 허가가 필요해요.
+commercial|3|쇼핑/기술|명사|광고/방송 광고/광고 방송|방송 도중에 나오는 짧은 영상|I saw your dog in a TV commercial!|TV 광고에서 네 강아지를 봤어!
+trainer|3|직장|명사|교육 담당자/강사|신입 사원에게 업무를 가르치는 사람|Our trainer showed us how to issue a refund.|교육 담당자가 환불 처리 방법을 보여 줬어요.
+trainer|2|건강/취미|명사|운동 지도자/트레이너/개인 코치|운동할 때 자세를 고쳐 주는 사람|My personal trainer checked my posture.|개인 트레이너가 제 자세를 봐 줬어요.
+benefit|3|직장/사회|명사|혜택/이익/장점|급여 외에 회사에서 받을 수 있는 것|Does this job come with health benefits?|이 일자리에는 의료 혜택이 있나요?
+benefit|3|직장/학교/건강|동사|도움이 되다/이익을 주다/혜택을 받다/도움을 받다|누가 좋은 영향을 받는지 말할 때|Everyone can benefit from a short break.|잠깐 쉬면 누구에게나 도움이 돼요.
+hire|3|직장|동사|고용하다/채용하다/뽑다|팀에 일할 사람을 더 구할 때|We're planning to hire a designer.|디자이너를 한 명 채용할 계획이에요.
+hire|3|직장|명사|신입 사원/신규 채용자/신입 직원|최근 입사한 사람을 소개할 때|Meet our newest hire, Mina.|새로 입사한 미나 씨를 소개합니다.

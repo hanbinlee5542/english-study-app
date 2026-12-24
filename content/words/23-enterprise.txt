@@ -2,12 +2,12 @@
 @2 직장 명사
 nameplate 명패;photocopier 복사기;barber 이발사
 @3 직장 명사
-founder 설립자;repairman 수리 기사;welder 용접공;locksmith 자물쇠 수리공;trainer 교육 담당자;maid 가사 도우미;recruiter 채용 담당자;trainee 연수생;workday 근무일
-lunchroom 구내식당;storeroom 창고;setup 준비/설치;booking 예약;typist 타자원;memo 메모;canteen 구내식당;freelancer 자유 계약자
+founder 설립자;repairman 수리 기사;welder 용접공;locksmith 자물쇠 수리공;trainer 교육 담당자;maid 가사 도우미;recruiter 채용 담당자;trainee 연수생;workday 근무일/근무하는 날
+lunchroom 구내식당;storeroom 창고;setup 준비/설치;booking 예약;typist 타자원;memo 메모/공지/전달 사항;canteen 구내식당;freelancer 자유 계약자
 @3 직장 동사
 intend 의도하다/작정하다/할 생각이다;manufacture 제조하다
 @3 직장 형용사
-hourly 시간당의/매시간의;required 필수의;organized 정리를 잘하는;skilled 숙련된
+hourly 시간당의/매시간의;required 필수의;organized 정리를 잘하는/체계적인;skilled 숙련된
 @4 직장 명사
 dispatcher 배차 담당자;contractor 계약업자;subcontractor 하청업체;consultancy 컨설팅 회사;economist 경제학자;strategist 전략가;chemist 화학자;surveyor 측량사;superintendent 관리 책임자;observer 관찰자/참관인
 accountancy 회계 업무;apprentice 견습생;artisan 장인;craftsman 숙련공;beekeeper 양봉업자;brewer 양조업자;gardener 정원사;fisherman 어부;miner 광부;rancher 목장주
@@ -27,7 +27,7 @@ annually 매년;quarterly 분기마다;previously 이전에;constantly 끊임없
 promptly 신속히;proportionally 비례하여;briefly 짧게
 # 급여, 고용, 회계와 경제
 @3 직장 명사
-paycheck 급여/급여 수표;payday 급여일;spending 지출;workweek 주당 근무 시간/일주일의 근무일;businesswoman 여성 기업인/여성 사업가;handbook 안내서;payslip 급여 명세서;timesheet 근무 시간 기록표;workstation 개인 작업대;daycare 어린이집/주간 돌봄
+paycheck 급여/급여 수표;payday 급여일;spending 지출;workweek 주당 근무 시간/일주일의 근무일/주당 근무 일수;businesswoman 여성 기업인/여성 사업가;handbook 안내서/편람;payslip 급여 명세서;timesheet 근무 시간 기록표;workstation 개인 작업대;daycare 어린이집/주간 돌봄
 workbench 작업대;earnings 수입;bookkeeper 장부 담당자;entry 입장;checkbook 수표책;deduction 공제;lifestyle 생활 방식
 @4 직장 명사
 lender 대출 기관/돈을 빌려주는 사람;borrower 대출받는 사람/차용인;debtor 채무자;creditor 채권자;policyholder 보험 계약자;layoff 정리 해고;payoff 성과/보람;stake 지분;stockholder 주주;headcount 인원수

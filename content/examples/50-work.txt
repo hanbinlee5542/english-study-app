@@ -1,0 +1,129 @@
+# 지원과 면접부터 첫 출근까지
+occupation|What should I write under "occupation" on this form?|이 양식의 직업란에 뭐라고 적으면 될까요?|대화에서는 직업을 물을 때 What do you do?를 자주 써요.
+supervisor|Could you check with your supervisor first?|먼저 상사에게 확인해 주실래요?|check with 다음에 확인해 줄 사람을 넣어요.|direct supervisor 직속 상사
+accountant|My accountant asked for last year's receipts.|회계사가 작년 영수증을 보내 달라고 했어요.
+consultant|We brought in a consultant to review our hiring process.|채용 절차를 점검하려고 외부 컨설턴트를 불렀어요.
+designer client|The designer sent three sketches to the client.|디자이너가 의뢰인에게 스케치 세 장을 보냈어요.
+editor|The editor suggested a shorter title.|편집자는 제목을 더 짧게 해 보라고 했어요.
+candidate:candidates|We invited the top three candidates back for a second interview.|상위 세 명의 후보자에게 2차 면접을 보러 오라고 했어요.
+applicant|Each applicant has ten minutes to present a project.|지원자마다 프로젝트를 발표할 시간이 10분씩 있어요.|each 뒤에는 단수 명사를 쓰고 동사도 단수로 맞춰요.
+intern|I started here as a summer intern.|저는 이곳에서 여름 인턴으로 일을 시작했어요.
+responsibility|It's my responsibility to lock up at night.|밤에 문단속하는 건 제 담당이에요.|맡은 일을 to와 동사로 이어 말할 수 있어요.|take responsibility for ~에 책임을 지다
+workload|Can we split the workload more evenly?|업무량을 좀 더 고르게 나눌 수 있을까요?
+overtime|Do you get paid extra for working overtime?|초과 근무를 하면 수당을 따로 받으세요?|work overtime은 정해진 시간보다 더 일한다는 뜻이에요.|overtime pay 초과 근무 수당
+junior|We pair each junior developer with a mentor.|주니어 개발자마다 멘토를 한 명씩 연결해 줘요.|직급이나 경력을 말할 때 직무 이름 앞에 붙여요.
+experienced technician|An experienced technician can fix this in an hour.|경험이 많은 기술자라면 한 시간 안에 이걸 고칠 수 있어요.|경험이 풍부한 분야는 experienced in 뒤에 붙여요.
+recruiter|The recruiter called to ask when I could start.|채용 담당자가 언제부터 일할 수 있는지 전화로 물어봤어요.
+trainee|As a trainee, I spent a week in each department.|연수생 때는 부서마다 일주일씩 근무했어요.
+employ|How many people does the factory employ?|그 공장에서는 몇 명이 일하나요?|hire는 새로 사람을 뽑는 일에, employ는 고용하고 있는 상태에 자주 써요.
+former|I ran into a former colleague on the train.|기차에서 예전 동료를 우연히 만났어요.
+temporary|I'm looking for temporary work over the summer.|여름 동안 잠깐 할 수 있는 일을 찾고 있어요.
+permanent|My contract ends in May, but they've offered me a permanent position.|제 계약은 5월에 끝나는데 정규직 제안을 받았어요.|고용 계약에 쓰이면 기간이 정해져 있지 않다는 뜻이에요.|permanent staff 정규직 직원
+freelancer|As a freelancer, I set my own hours.|프리랜서라서 근무 시간을 직접 정해요.
+retire|My dad plans to retire at sixty.|아버지는 예순에 은퇴하실 계획이에요.
+quit|Why did you quit your last job?|지난 직장은 왜 그만뒀어요?|그만둔 행동을 말할 때는 quit 뒤에 동사의 -ing형을 써요.|quit working nights 야간 근무를 그만두다
+lifestyle|Working from home suits my lifestyle.|재택근무가 제 생활 방식에 잘 맞아요.
+work-life|I switched jobs for a better work-life balance.|일과 삶의 균형을 더 잘 맞추려고 이직했어요.
+# 회의와 협업
+agreement|We finally reached an agreement on the price.|마침내 가격에 합의했어요.|합의한 사안은 on 뒤에, 상대방은 with 뒤에 넣어요.
+agenda|Can we add one more item to the agenda?|회의 안건을 하나 더 추가해도 될까요?|안건에 올라 있는 내용은 on the agenda라고 해요.
+conference presentation|I'm giving my first presentation at a conference tomorrow.|내일 학술 대회에서 처음으로 발표해요.|발표를 할 때 give a presentation이라는 표현을 써요.
+recommendation|Could you write me a letter of recommendation?|추천서를 써 주실 수 있을까요?
+proposal|I'd like to hear your thoughts on my proposal.|제 제안에 대한 의견을 듣고 싶어요.
+decision|We have until Friday to make a decision.|금요일까지 결정을 내리면 돼요.|결정을 내릴 때는 make a decision이라고 해요.
+priority|Getting the store open on time is our top priority.|제시간에 매장 문을 여는 게 최우선이에요.
+communication|Clear communication helps prevent mistakes.|명확하게 소통하면 실수를 줄일 수 있어요.
+cooperation|Thanks for your cooperation during the move.|이사하는 동안 협조해 주셔서 감사합니다.
+urgent|Is it urgent, or can it wait until Monday?|급한 일인가요, 아니면 월요일까지 기다려도 되나요?
+likely|The meeting is likely to run late.|회의가 늦게 끝날 것 같아요.|어떤 일이 일어날 가능성이 클 때 be likely to 다음에 동사를 써요.
+typical workday|What does a typical workday look like for you?|보통 근무하는 날에는 하루를 어떻게 보내세요?
+# 프로젝트와 회사 운영
+effect|What effect did the new hours have on sales?|영업시간을 바꾼 게 매출에 어떤 영향을 줬나요?|영향을 받는 대상은 have an effect on 뒤에 붙여요. 동사로 ‘영향을 미치다’는 affect예요.
+advantage|One advantage of working here is the short commute.|여기서 일하는 장점 중 하나는 출퇴근 시간이 짧다는 거예요.
+disadvantage|The main disadvantage is the lack of storage space.|가장 큰 단점은 수납공간이 부족하다는 거예요.
+management|The course covers the basics of project management.|이 강좌는 프로젝트 관리의 기초를 다뤄요.
+production|We're ready to start production next month.|다음 달에 생산을 시작할 준비가 됐어요.
+development|How long has this product been in development?|이 제품을 개발한 지 얼마나 됐나요?|아직 개발 중인 상태를 in development라고 해요.
+warehouse|Your order just left our warehouse.|주문하신 상품이 방금 물류 창고에서 출발했어요.
+provide|Does the company provide lunch for interns?|회사에서 인턴에게 점심을 제공하나요?|provide 뒤에 제공하는 것을, for 뒤에 받을 사람을 적어요.|provide someone with a laptop 누군가에게 노트북을 제공하다
+require|Does this role require any travel?|이 직무는 출장을 다녀야 하나요?|사람에게 무언가를 요구할 때는 require 뒤에 사람과 to부정사를 이어 써요.
+advise|I'd advise you to keep a copy of the contract.|계약서 사본을 보관해 두시는 게 좋겠어요.|동사 advise와 명사 advice는 끝소리가 달라요. 동사는 /z/, 명사는 /s/로 끝나요.
+inform|Please inform us of any changes to your schedule.|일정이 바뀌면 저희에게 알려 주세요.|알려 주는 대상은 inform 바로 뒤에 써요.
+remind|Could you remind me to send the invoice?|제가 청구서 보내는 걸 잊지 않게 알려 주실래요?|remind 뒤에 사람을 넣고, 할 일을 to와 동사로 이어 말해요.
+announce|When will they announce the results?|결과는 언제 발표하나요?
+encourage|We encourage everyone to ask questions.|누구든 편하게 질문하도록 권하고 있어요.
+involve|What does the job involve?|그 일은 구체적으로 어떤 업무를 하나요?|업무에 어떤 활동이 포함된다면 involve 뒤에 동사의 -ing형을 써요.
+resource|This guide is a useful resource for new staff.|이 안내서는 신입 직원들에게 유용한 자료예요.
+construct|The city plans to construct a new bridge here.|시에서는 여기에 새 다리를 놓을 계획이에요.
+inquire|I'm calling to inquire about your training courses.|교육 과정에 관해 문의하려고 전화드렸어요.|전화나 이메일에서 격식을 갖춰 물어볼 때 inquire about을 써요.
+alter|Can we alter the design without changing the cost?|비용을 그대로 유지하면서 디자인을 바꿀 수 있을까요?
+inspect|We inspect every machine before it leaves the factory.|모든 기계는 공장에서 출고하기 전에 점검해요.
+reveal|The survey didn't reveal any major problems.|조사 결과 큰 문제는 드러나지 않았어요.
+seek|You may want to seek a second opinion.|다른 사람의 의견도 구해 보시는 게 좋겠어요.|seek 바로 뒤에 찾거나 구하는 대상을 써요.
+exclude|These prices exclude delivery charges.|이 가격에는 배송료가 포함돼 있지 않아요.
+double-check booking|Could you double-check the date on my booking?|제가 예약한 날짜를 다시 한번 확인해 주실래요?
+arise|Let me know if any problems arise.|문제가 생기면 알려 주세요.|문제가 저절로 생긴다는 뜻이라 문제가 주어로 와요.
+intend|How long do you intend to stay?|얼마나 머무실 생각인가요?
+manufacture|We manufacture parts for electric bikes.|저희는 전기 자전거 부품을 제조해요.
+additional|Is there an additional charge for weekend delivery?|주말 배송은 추가 요금이 있나요?
+recent|Have you seen the most recent sales report?|가장 최근 매출 보고서 보셨어요?
+# 예산과 급여
+expense|Can I claim the taxi fare as a business expense?|택시비를 업무 경비로 청구해도 되나요?
+debt|It took me two years to pay off my debt.|빚을 다 갚는 데 2년이 걸렸어요.|빚이 있는 상태를 in debt라고 해요.|get out of debt 빚에서 벗어나다
+loan|We took out a loan to open the cafe.|카페를 열려고 대출을 받았어요.|돈을 빌리는 사람은 take out a loan, 빌려 주는 곳은 offer a loan이라고 할 수 있어요.
+investment|The new oven was a good investment.|새 오븐을 산 건 좋은 투자였어요.
+growth|The chart shows steady growth in online sales.|도표를 보면 온라인 매출이 꾸준히 늘고 있어요.
+wealth|His family built up their wealth over several generations.|그의 가족은 여러 세대에 걸쳐 재산을 모았어요.
+economy|Tourism plays a big part in the local economy.|관광은 지역 경제에서 큰 역할을 해요.
+invest|We need to invest more in staff training.|직원 교육에 더 투자해야 해요.|투자 대상은 in 뒤에 써요.
+owe|How much do I owe you for lunch?|점심값으로 제가 얼마 드리면 되죠?|owe 뒤에 돈을 받을 사람과 금액을 차례로 붙여요.|I owe you one. 신세 졌어요.
+financial|We went over our financial goals for the year.|올해 재정 목표를 함께 검토했어요.
+economic|The report looks at the economic impact of the festival.|보고서는 축제가 경제에 미치는 영향을 살펴봐요.|‘경제와 관련된’은 economic, ‘비용이 적게 드는’은 economical이에요.
+hourly|What's the hourly rate for this job?|이 일은 시급이 얼마예요?
+paycheck|I spent my first paycheck on a new laptop.|첫 월급으로 새 노트북을 샀어요.
+payday|Can we wait until payday to order the sofa?|월급날까지 기다렸다가 소파를 주문할까요?
+spending|We cut our monthly spending by cooking at home.|집에서 요리해서 한 달 지출을 줄였어요.
+workweek|Would you prefer a four-day workweek?|주 4일 근무가 더 좋으세요?
+payslip deduction|What's this deduction on my payslip?|급여 명세서에 있는 이 공제 항목은 뭐예요?|미국에서는 급여 명세서를 pay stub이라고도 해요.
+timesheet|Please submit your timesheet by Friday afternoon.|금요일 오후까지 근무 시간 기록표를 제출해 주세요.
+earnings|My earnings vary from month to month.|제 수입은 달마다 달라요.|일해서 번 돈을 가리킬 때는 복수형으로 써요.
+bookkeeper|Our bookkeeper records each payment as it comes in.|장부 담당자가 돈이 들어올 때마다 입금 내역을 기록해요.
+checkbook|I left my checkbook in the car.|수표책을 차에 두고 왔어요.
+# 업무 성향과 직업
+assertive|I'm learning to be more assertive in meetings.|회의에서 제 의견을 좀 더 분명하게 말하는 법을 배우고 있어요.
+attentive|She was attentive to every detail of the event.|그녀는 행사의 세세한 부분까지 신경을 썼어요.|주의를 기울이는 대상 앞에 to를 붙여요.
+cooperative|The staff were very cooperative when we changed the schedule.|일정을 바꿨을 때 직원들이 무척 협조적이었어요.
+trustworthy|I need someone trustworthy to handle the cash.|현금을 관리해 줄 믿을 만한 사람이 필요해요.|someone을 꾸미는 형용사는 그 뒤에 와요.
+adaptable|You have to be adaptable when you work with kids.|아이들과 일할 때는 상황에 따라 유연하게 대응할 수 있어야 해요.
+competent|She's a competent manager who stays calm under pressure.|그녀는 압박을 받아도 침착함을 유지하는 유능한 관리자예요.
+capricious|Our manager was so capricious that the rules changed every week.|관리자가 워낙 변덕스러워서 매주 규칙이 바뀌었어요.
+organized|I use a color-coded calendar to stay organized.|일정을 체계적으로 관리하려고 색깔별로 구분한 달력을 써요.
+required|Which of these courses are required?|이 강좌들 중 어떤 게 필수인가요?
+hectic|Things get hectic around lunchtime.|점심시간쯤이면 정신없이 바빠져요.
+skilled welder|We're looking for a skilled welder to join our team.|우리 팀에서 함께 일할 숙련된 용접공을 구하고 있어요.
+copywriter|The copywriter came up with a new slogan.|카피라이터가 새 광고 문구를 생각해 냈어요.
+analyst|Our analyst spotted a change in shopping habits.|분석가가 소비 습관의 변화를 발견했어요.
+auditor|The auditor asked to see the original invoices.|회계 감사인이 청구서 원본을 보여 달라고 했어요.
+inspector|A safety inspector checked the emergency exits.|안전 검사관이 비상구를 점검했어요.
+cartographer|The cartographer added the new trails to the map.|지도 제작자가 지도에 새로운 탐방로를 추가했어요.
+curator|The curator chose twelve paintings for the exhibition.|전시 기획자가 전시회에 선보일 그림 열두 점을 골랐어요.
+conservator|A conservator carefully cleaned the old painting.|보존 전문가가 오래된 그림의 때를 조심스럽게 닦아 냈어요.
+biologist|My sister is a marine biologist who studies whales.|제 언니는 고래를 연구하는 해양 생물학자예요.
+archaeologist|An archaeologist found a clay pot beneath the floor.|고고학자가 바닥 아래에서 토기를 발견했어요.
+meteorologist|We asked a meteorologist how storms form.|기상학자에게 폭풍이 어떻게 생기는지 물어봤어요.
+filmmaker|The filmmaker followed the team for a whole season.|영화 제작자는 한 시즌 내내 그 팀을 따라다녔어요.
+founder|The company's founder still answers customer emails.|회사 설립자는 지금도 고객 이메일에 직접 답해요.
+repairman|The repairman is coming to look at the washer.|수리 기사님이 세탁기를 보러 오실 거예요.|성별을 특정하지 않고 말할 때는 repair technician이라고 할 수 있어요.
+locksmith|We called a locksmith to open the door.|문을 열려고 열쇠 수리공을 불렀어요.
+maid|The family employed a maid to clean the house.|그 가족은 집을 청소할 가사 도우미를 고용했어요.|요즘은 집안일을 하는 사람을 housekeeper라고도 많이 불러요.
+typist|My grandmother worked as a typist at a law firm.|할머니는 법률 사무소에서 타자원으로 일하셨어요.
+businesswoman|A local businesswoman opened the town's first bookstore.|지역의 한 여성 사업가가 마을에 첫 서점을 열었어요.
+# 일터 안팎
+lunchroom|I left my water bottle in the lunchroom.|구내식당에 물병을 두고 왔어요.
+storeroom|You'll find extra chairs in the storeroom.|여분의 의자는 물품 창고에 있어요.
+memo|Did you get the memo about the office move?|사무실 이전에 관한 공지 받으셨어요?|직장에서는 짧은 사내 공지나 전달 사항을 가리킬 때도 써요.
+canteen|The factory canteen serves breakfast until nine.|공장 구내식당에서는 9시까지 아침 식사를 제공해요.
+handbook|The leave policy is in the employee handbook.|휴가 규정은 직원 안내서에 나와 있어요.
+workstation|Each workstation has two monitors.|개인 작업대마다 모니터가 두 대씩 있어요.
+daycare|I pick up my son from daycare after work.|퇴근하고 어린이집에서 아들을 데려와요.
+workbench|I keep my tools in a drawer under the workbench.|작업대 아래 서랍에 공구를 보관해요.

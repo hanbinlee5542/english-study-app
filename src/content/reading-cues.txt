@@ -1083,3 +1083,26 @@ organized|정리를 잘하는|stay/very/well @;an @ person
 spending|지출|monthly/government/public/household @;cut/reduce @ on
 require|요구하다|@ us/him/her/them/you to;@ by law
 required|필수의|@ course/reading/field/fields/documents
+duty|의무|my/your/his/her/our @ to;sense of @
+duty|근무|on/off @
+duty|관세|pay/import/customs @;how much @
+arrangement|준비|travel/final @;make/made @ for
+arrangement|합의|an @ to;an @ with
+arrangement|배열|flower/floral/seating @;@ of the furniture
+policy|정책|company/refund/return/school/government @;@ on working
+policy|보험 증권|insurance @;@ number
+entry|입장|@ to the museum/building/park;free @;@ fee/ticket
+entry|항목|journal/diary/last @;@ in the log
+entry|출품작|winning @;@ in the contest/competition
+setup|준비|help with @;event @
+setup|설치|printer/device/initial @;@ wizard
+setup|구성|desk/gaming/studio @
+entry|입력|data @
+commercial|상업적인|@ use/space/property/purposes
+commercial|광고|tv/radio @;a @ for
+trainer|교육 담당자|our @ showed;staff/corporate @
+trainer|운동 지도자|personal/fitness @
+benefit|혜택|health/employee/retirement @;@ of working
+benefit|도움이 되다|can/could/will @ from;will/would @ everyone
+hire|고용하다|to @ a/an/two/someone;we/they @ staff
+hire|신입 사원|new/newest/recent @

@@ -7,7 +7,7 @@ import {
   exampleKey,
   topics,
 } from "../scripts/drafts";
-import { reviewedBatches } from "../scripts/review";
+import { reviewedBatches, reviewedEditions } from "../scripts/review";
 
 const entry = { topic: "건강", level: 3, grade: 0 };
 const group = JSON.parse(
@@ -16,6 +16,25 @@ const group = JSON.parse(
 const item = group.items[0];
 const review = (source: unknown[], used: string[] = []) =>
   reviewedBatches(source, topics, new Set(used.map(exampleKey)), exampleKey);
+
+it("C02 keeps published wording and validates each release of a lesson", () => {
+  const patch = { id: item.id, ko: "첫 번째 교정문입니다." };
+  const edit = (changes: unknown) =>
+    reviewedEditions([group], topics, new Set(), exampleKey, changes);
+  const source = item.ko;
+  const { items, previous } = edit([[patch], [{ ...patch, ko: "두 번째 교정문입니다." }]]);
+  expect(items[0].ko).toBe("두 번째 교정문입니다.");
+  expect(previous["lesson:" + item.id].map((entry) => entry.ko)).toEqual([source, patch.ko]);
+  expect(item.ko).toBe(source);
+  for (const invalid of [
+    [[patch, patch]],
+    [[{ ...patch, id: "missing-entry" }]],
+    [[{ ...patch, ko: "English" }]],
+    [[{ ...patch, en: group.items[1].en }]],
+    [[{ ...patch, level: 8 }]],
+    [[patch], [patch]],
+  ]) expect(() => edit(invalid)).toThrow();
+});
 
 it("C02 counts gaps independently for topic, length and vocabulary grade", () => {
   const rows = Array.from({ length: 10 }, (_, i) => ({

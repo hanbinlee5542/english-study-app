@@ -1,0 +1,94 @@
+[
+  [
+    {
+      "id": "shopping-cheaper",
+      "alt": [
+        "This cap costs less than the one online.",
+        "This hat costs less than the one online."
+      ],
+      "ko": "이 모자가 온라인에 있는 것보다 더 싸요."
+    },
+    {
+      "id": "life-fridays",
+      "ko": "매달 둘째 금요일과 넷째 금요일에 만나요.",
+      "tip": "매달 두 번 만날 날짜를 말해요. 둘째와 넷째 금요일을 한꺼번에 말할 때는 Fridays처럼 복수형을 써요."
+    },
+    {
+      "id": "life-twins",
+      "tip": "tell A and B apart는 ‘A와 B를 구별하다’예요. 여기서 Could you는 두 사람을 구별할 수 있는지 묻는 말이에요."
+    },
+    {
+      "id": "life-snow",
+      "tip": "여기서 so는 ‘그래서’라는 뜻이에요. I'm wearing은 지금 입고 있는 모습을 나타내요. have my coat on도 ‘외투를 입고 있다’는 뜻이에요."
+    },
+    {
+      "id": "life-cycle",
+      "tip": "ride my bike와 go by bike는 모두 자전거를 타고 간다는 말이에요. bike를 동사로 써서 I bike to school이라고도 해요."
+    },
+    {
+      "id": "life-visit",
+      "tip": "parents는 부모님 두 분을 가리키므로 동사를 visit으로 써요. every Sunday는 ‘일요일마다’예요."
+    },
+    {
+      "id": "play-water",
+      "tip": "go swimming은 ‘수영하러 가다’예요. my little sister는 나이가 어린 자매, 즉 여동생을 뜻해요. on Saturdays는 ‘토요일마다’예요."
+    },
+    {
+      "id": "play-photo",
+      "ko": "저는 아침에 새를 사진으로 찍는 걸 좋아해요."
+    },
+    {
+      "id": "share-two",
+      "ko": "커피 두 잔 주세요. 한 잔에는 우유를 넣고 다른 한 잔에는 넣지 말아 주세요.",
+      "tip": "two cups of coffee는 커피 두 잔이에요. one with milk는 우유를 넣은 한 잔, one without milk는 우유를 넣지 않은 한 잔을 가리켜요."
+    },
+    {
+      "id": "share-park",
+      "tip": "Let’s 다음에 buy와 eat을 and로 연결했어요. 여기서 fruit는 과일 전체를 가리켜서 it으로 다시 받아요."
+    },
+    {
+      "id": "routine-town",
+      "ko": "우리 집 맞은편에 작은 공원이 있어서 매일 저녁을 먹은 후에 개와 함께 그곳에 가요."
+    },
+    {
+      "id": "routine-window",
+      "ko": "이 방이 너무 더우니 자기 전에 창문을 열어서 시원한 공기가 들어오게 해 주세요."
+    },
+    {
+      "id": "housing-keys",
+      "ko": "열쇠가 어디 있어요?",
+      "tip": "열쇠가 여러 개라서 Where are로 시작해요. 열쇠 한 개를 찾을 때는 Where is the key?라고 물어요."
+    },
+    {
+      "id": "housing-floor",
+      "tip": "층을 말할 때는 on을 써요. 대화에서는 What floor로 시작하고 on을 끝에 두는 경우가 많아요. On what floor로 시작할 수도 있어요."
+    },
+    {
+      "id": "kitchen-stir",
+      "tip": "stir는 ‘젓다’예요. slowly는 ‘천천히’라는 뜻으로 젓는 방법을 알려 줘요. 이 문장에서는 끝에 놓았어요."
+    },
+    {
+      "id": "kitchen-oven",
+      "tip": "오븐 안처럼 둘러싸인 공간에는 in을 써요. 이 문장에서 The bread’s는 The bread is를 줄인 말이에요."
+    },
+    {
+      "id": "order-minutes",
+      "ko": "저희는 시간이 조금 더 필요해요.",
+      "tip": "another minute은 ‘1분 더’예요. 주문을 고르는 중이라면 잠깐 더 기다려 달라는 말로도 써요."
+    },
+    {
+      "id": "stay-card",
+      "ko": "카드 키가 더 이상 작동하지 않아요.",
+      "tip": "stopped working은 ‘작동을 멈췄다’는 뜻이에요. stop 뒤에 동사에 -ing를 붙인 말을 써서 하던 일을 멈췄다고 말해요."
+    },
+    {
+      "id": "port-sail",
+      "tip": "sail은 배가 항해하거나 출항한다는 뜻이에요. 여기서는 배가 언제 출발하는지 물어봐요."
+    },
+    {
+      "id": "tour-view",
+      "grammar": "감탄문",
+      "tip": "경치를 보고 감탄할 때 What a beautiful view!라고 해요. view는 여기서 눈앞에 펼쳐진 전망이에요."
+    }
+  ]
+]

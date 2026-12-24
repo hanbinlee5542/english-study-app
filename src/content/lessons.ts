@@ -8,7 +8,7 @@ type Row=[frame:number,slot:string,topic:string,grade:number,english:string,tran
 type Reading=[grade:number,topic:string,gloss:string,context:string,example:string,translation:string,tip:string]
 type Expression=[grade:number,topic:string,en:string,gloss:string,example:string,translation:string,tip:string,forms:string[],senses?:[string,string,Reading[]]]
 type Earlier={en:string,ko:string,literal:string,alt:string}
-type Pack=[{version:number,previous?:Record<string,Earlier[]>,frames:number,levels:number[],actions?:Record<string,[string,string?]>,insertions?:Record<string,string>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
+type Pack=[{version:number,previous?:Record<string,Earlier[]>,previousLessons?:Record<string,Item[]>,frames:number,levels:number[],actions?:Record<string,[string,string?]>,insertions?:Record<string,string>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
 
 // Check the declared size before allocating space, including when a host
 // returns its HTML error page with a success status.
@@ -77,6 +77,8 @@ export function decodeLessons(bytes:Uint8Array):Item[]{
  }
  for(const item of edited){
    if(!item.id.startsWith('lesson:')||!item.ko.trim()||!item.en.trim()||!item.tip?.trim())throw Error('추가 문장 자료 오류')
+   const history=info.previousLessons?.[item.id]
+   if(history?.length)registerEditions(item,history)
    items.push(item)
  }
  return items

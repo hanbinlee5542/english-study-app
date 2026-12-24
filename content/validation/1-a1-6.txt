@@ -1,0 +1,201 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@1
+base-i-go-to-school-by-bus||0|18iuy8h
+base-i-like-milk-in-my-tea||0|1c1vv9k
+base-i-play-soccer-with-my-friends||0|13fg1tt
+base-my-keys-are-on-the-table||0|buzby1
+base-i-stayed-home-because-it-rained||0|636leq
+base-i-m-hungry-but-dinner-isn-t-ready||0|1oxcez1
+base-i-sing-when-i-m-happy||0|5r0m40
+base-i-get-up-at-seven-eat-breakfast-with-my-family-and-walk-to-school-with-my-brother||0|xvumek
+base-we-have-some-bread-and-milk-but-we-need-to-buy-eggs-for-breakfast-tomorrow||0|lkc4ex
+base-when-i-get-home-from-school-i-put-my-bag-in-my-room-and-help-my-dad-make-dinner-before-we-all-sit-down-to-eat||0|vhevme
+phrase:would-you-like|~하시겠어요|0|13x99qq
+phrase:a-little|조금|0|bnd4s7
+phrase:a-few|몇 개의|0|ua2bzk
+phrase:at-least|적어도|0|10ofh24
+phrase:most-of|~의 대부분|0|17ty4qw
+phrase:one-of|~ 중 하나|0|xig02w
+phrase:all-over-again|처음부터 다시|0|gsbpzb
+phrase:for-free|무료로|0|gwa96z
+phrase:next-to|~ 옆에|0|rw1u5d
+phrase:across-from|~ 맞은편에|0|19orqr9
+phrase:on-the-right|오른쪽에|0|6gthmv
+phrase:get-back|돌아오다|0|z3mbhe
+phrase:go-back|돌아가다|0|7a4ac4
+phrase:on-foot|걸어서|0|1807z7y
+phrase:caesar-salad|시저 샐러드|0|8qi77r
+phrase:mac-and-cheese|맥앤치즈|0|od94e9
+phrase:baggage-claim|수하물 찾는 곳|0|1ch0j0n
+phrase:turn-on|켜다|0|1k4j087
+phrase:turn-off|끄다|0|1348fc4
+phrase:post-office|우체국|0|arnmjr
+phrase:each-other|서로|0|19o2t08
+phrase:get-up|일어나다|0|19e2q8
+phrase:wake-up|잠에서 깨다|0|162054t
+phrase:hot-chocolate|핫초코|0|1g6q3kh
+phrase:there-is|~이 있다|0|awzwd4
+phrase:there-are|~이 있다|0|emry8
+phrase:bus-stop|버스 정류장|0|ujb2ug
+phrase:get-home|집에 도착하다|0|16aor1x
+phrase:get-ready|준비하다|0|nkr7ih
+phrase:take-a-break|잠깐 쉬다|0|1i6a7ym
+phrase:take-a-look-at|~을 살펴보다|0|uxoql6
+phrase:have-time|시간이 있다|0|yy4ebb
+phrase:living-room|거실|0|xvi2ea
+phrase:washing-machine|세탁기|0|1thjpvn
+phrase:trash-can|쓰레기통|0|1olpap5
+phrase:light-switch|전등 스위치|0|zfk0by
+phrase:air-conditioner|에어컨|0|1rtbvix
+phrase:high-school|고등학교|0|pszaru
+phrase:finish-line|결승선|0|zlypfr
+phrase:locker-room|탈의실|0|1vsuy55
+phrase:department-store|백화점|0|1543l3y
+phrase:remote-control|리모컨|0|v0ln4m
+phrase:picture-frame|액자|0|1dldp5q
+phrase:board-game|보드게임|0|10j6hpy
+phrase:onion-rings|양파 튀김|0|8uhez
+phrase:elementary-school|초등학교|0|11ws4x6
+phrase:middle-school|중학교|0|rsjunw
+phrase:question-mark|물음표|0|wm38ia
+phrase:coffee-to-go|포장할 커피|0|j4tzon
+phrase:for-here-or-to-go|매장에서 드시나요 아니면 포장하시나요|0|jve4z6
+phrase:fast-food|패스트푸드|0|1gw8k2d
+phrase:table-tennis|탁구|0|if6n0d
+phrase:window-seat|창가 자리|0|1kl98kz
+phrase:aisle-seat|통로 쪽 자리|0|1tadcns
+phrase:one-way-ticket|편도 표|0|1s5fj40
+phrase:round-trip-ticket|왕복 표|0|wtz3yk
+phrase:front-desk|프런트|0|1wx97fd
+phrase:key-card|카드 키|0|1an5cub
+phrase:traffic-jam|교통 체증|0|40mn0q
+phrase:traffic-light|신호등|0|1q6h9xz
+phrase:gas-station|주유소|0|ofwkbe
+phrase:taxi-stand|택시 승강장|0|11a0cki
+phrase:parking-lot|주차장|0|1pl8q95
+phrase:rental-car|렌터카|0|1dlo7bj
+phrase:subway-line|지하철 노선|1|omarrv
+phrase:road-trip|자동차 여행|0|fegdm9
+phrase:take-a-taxi|택시를 타다|0|1uadbzw
+phrase:get-on-the-bus|버스에 타다|0|1x9v805
+phrase:get-in-the-car|차에 타다|0|1s0j6ci
+phrase:go-straight|직진하다|0|mr9fwn
+phrase:ticket-office|매표소|0|2tl89q
+phrase:how-far|얼마나 멀리|0|jfly71
+phrase:to-go|포장해서|0|1ue9eud
+phrase:best-friend|가장 친한 친구|0|3xe87l
+phrase:would-love-to|정말 ~하고 싶다|0|1cxtwmw
+phrase:study-group|스터디 모임|0|164jl8o
+phrase:cooking-class|요리 수업|0|1bfds
+phrase:after-that|그다음에|0|1dcjsv8
+lesson:how-often-run||0|1ufgxq5
+lesson:home-exercise||0|15y7h2f
+lesson:cheaper-shirt||0|1xh12x3
+lesson:health-training||0|1k4roa0
+lesson:health-slow||0|180o41j
+lesson:shopping-cheaper||1|at1sdn
+lesson:shopping-price||0|wfacvl
+lesson:shopping-stock||0|167bkro
+lesson:nature-snake||0|19quf4u
+lesson:nature-lake||0|9pc62s
+lesson:nature-flowers||0|15zxp4r
+lesson:nature-beach||0|oixbxe
+lesson:nature-sun||0|tp7ror
+lesson:life-fridays||1|ql0a72
+lesson:life-twins||1|cqd5hq
+lesson:life-toast||0|1pcwn7f
+lesson:life-duet||0|hbdeyx
+lesson:life-door||0|3py34c
+lesson:life-glasses||0|hnow55
+lesson:life-cross||0|18dbeub
+lesson:life-snow||1|kyio8a
+lesson:life-message||0|14kh42d
+lesson:life-cycle||1|2cwcxk
+lesson:life-key||0|11ihl18
+lesson:life-visit||1|194lin5
+lesson:meal-ice||0|1qoq90x
+lesson:meal-eggs||0|axdlu3
+lesson:meal-choice||0|r72xfv
+lesson:meal-orange||0|13uv4pt
+lesson:meal-bottle||0|e5pu1o
+lesson:meal-clock||0|1u1z6mn
+lesson:meal-hot||0|rk52yr
+lesson:meal-banana||0|mg7q80
+lesson:meal-salad||0|1nw20kv
+lesson:play-water||1|1wd0mc
+lesson:play-park||0|1ieb6oq
+lesson:play-picture||0|yrwhg9
+lesson:play-song||0|otantm
+lesson:play-library||0|1leeaui
+lesson:play-ball||0|x0kg2n
+lesson:play-photo||1|1k9hdp9
+lesson:play-skate||0|12dqndi
+lesson:play-show||0|13acjz4
+lesson:day-dog||0|kgk1se
+lesson:day-hat||0|10mcwvu
+lesson:day-late||0|bndilf
+lesson:day-laundry||0|cpex2f
+lesson:day-room||0|1c8hvce
+lesson:day-sofa||0|bu2emu
+lesson:day-visit||0|4p9bu1
+lesson:day-shop||0|1l8tzm2
+lesson:day-rain||0|xmfpps
+lesson:share-bread||0|1hub8he
+lesson:share-colors||0|1he4aaz
+lesson:share-two||1|po66f7
+lesson:share-dish||0|1p0k46
+lesson:share-little||0|1bbr43z
+lesson:share-park||1|ok7fjz
+lesson:share-cake||0|11mq6h
+lesson:share-order||0|zv3lki
+lesson:share-salt||0|1dw6oo2
+lesson:routine-breakfast||0|11wtc6y
+lesson:routine-kitchen||0|1l0ol6v
+lesson:routine-town||1|11jo1ca
+lesson:routine-library||0|1tn4olw
+lesson:routine-clean||0|ohx0p6
+lesson:routine-bus||0|v86jj3
+lesson:routine-window||1|1na7x1i
+lesson:routine-sleep||0|1wmwqx4
+lesson:routine-parents||0|13qxm0n
+lesson:housing-rent||0|q2gg1t
+lesson:housing-keys||1|1h5dlwf
+lesson:housing-tour||0|i39de
+lesson:housing-floor||1|10xbwj4
+lesson:market-ripe||0|28mb7v
+lesson:market-onions||0|1ud42yi
+lesson:market-sour||0|1cuz99j
+lesson:market-sold||0|bursfv
+lesson:market-price||0|q0ld2t
+lesson:market-carton||0|81b80q
+lesson:kitchen-soup||0|1jmyhy6
+lesson:kitchen-salt||0|xcxk7g
+lesson:kitchen-stir||1|aogaa9
+lesson:kitchen-plates||0|15u4zgz
+lesson:kitchen-oven||1|19ntju
+lesson:kitchen-wash||0|s96pvd
+lesson:order-minutes||1|cr0jma
+lesson:order-check||0|wqa629
+lesson:cafe-sweet||0|7wsnwr
+lesson:cafe-decaf||0|174imu6
+lesson:cafe-cup||0|yhyhdl
+lesson:cafe-to-go||0|z0w0ih
+lesson:gate-zone||0|b55mjp
+lesson:gate-aisle||0|lwo2xy
+lesson:stay-front||0|9c8zzz
+lesson:stay-card||1|1osecd9
+lesson:stay-towels||0|1o6reg2
+lesson:rail-platform||0|1r6jjff
+lesson:rail-ticket||0|1f1p86l
+lesson:rail-stops||0|1h0ecf4
+lesson:road-park||0|ql5lwm
+lesson:road-tire||0|n3rt1u
+lesson:road-car||0|nvypdb
+lesson:port-sail||1|b4563n
+lesson:port-island||0|1b1qsq4
+lesson:route-bridge||0|mb4n1s
+lesson:route-distance||0|k301py
+lesson:route-light||0|s53b5z
+lesson:tour-camera||0|xedd6g
+lesson:tour-view||1|7uuw44
+lesson:tour-guided||0|1jdai0y

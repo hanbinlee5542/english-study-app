@@ -2864,3 +2864,93 @@ reserve|예약하다|we @=reserved a
 cold|감기|i've got a @ $
 cough|기침|i've got a @ $
 plant|심다|@=planting trees/flowers
+live|살다|my friends @ nearby;she @ near us;aunt @ close to
+get|받다|i @=got this bag for free;could i @ some cold water
+bank|은행|the @ is across from the library
+exit|출구|the @ is on the right
+have|먹다|we @=had mac and cheese;we @=had fast food;to @ rice or bread;and @ it in the park;we @=had it after dinner
+help|돕다|we @ each other
+before|전에|@ my alarm;@ making a salad
+gate|대문|bench by the @
+across|건너서|bus stop @ the street
+sink|싱크대|under the @ $
+find|찾다|can't @ the light switch;can't @ my new pair
+have|있다|do you @ any board games;do you @ a window seat
+get|주문하다|can i @ onion rings
+fries|감자튀김|instead of @=fries $
+last|마지막의|the @ word
+that|저것|is @ for here
+work|작동하다|card doesn't @ $
+should|해야 한다|line @ i take;where @ i drop
+take|타다|which subway line should i @
+block|구획|for two @=blocks $
+after|후에|best friend @ class;call @ class
+join|합류하다|@ you for lunch
+call|전화하다|i'll @ you after
+running|달리기|go @ $
+cost|비용이 들다|@=costs less than;peaches @ per pound
+more|더|@ slowly
+goal|목표|is my @ $
+case|케이스|pencil @ for/at half
+water|물|this @ bottle in blue
+have|취급하다|do you @ this water bottle;do you @ decaffeinated coffee;do you @ tours in english
+second|두 번째|the @ friday
+glasses|안경|my @ are on the table
+so|그래서|today @ i'm;raining @ we can't;today @ we can't;dirty @ i'm;soap @ let's;hungry @ i'll;here @ please;room @ please
+warm|따뜻한|my @ coat;very @ in
+bike|자전거|ride my/our @;by @ with
+bike|자전거를 타다|i @ to school
+little|작은|your @ brother's
+parent|부모 중 한 사람|my @=parents visit/come/live
+egg|달걀|how many @=eggs;next to the @=eggs
+orange|오렌지|an @ and some cheese;cheese and an @
+have|가지다|i @ an orange and some cheese
+back|뒤로|put the milk @ in
+so|그렇게|tea is @ hot
+hot|뜨거운|tea is so @
+like|좋아하다|sister @=likes bananas
+swimming|수영|go @ with my
+park|공원|in the @;a small/little @ across/opposite
+one|하나|@ more time/minute;@ large pizza
+could|해 주시겠어요|^ @ you sing this song
+chair|의자|hat is on the @
+pair|한 쌍|new @ of shoes
+clean|청소하다|help me @ my room;help me to @ my room
+before|하기 전에|@ my friends come over
+mine|나의 것|is @ $
+near|근처에|lives @ us
+her|그녀를|see @ every
+close|가까운|lives @ to us
+share|공유하다|can @ it;can @ my big umbrella;we can @ $
+one|것|@ with milk;and @ without
+very|매우|not @ hungry;@ warm in
+get|사다|let's @ some fruit at the market;let's @ a carton of milk
+have|주문하다|can we @ one large pizza
+more|더 많은|a little/bit @ salt;one @ minute;many @ stops
+leave|떠나다|@ the house at seven;@ home at seven;does the boat @ $
+home|집|leave @ at seven
+cool|시원한|some @ air
+window|창문|please open the @
+key|열쇠|where are the @=keys;where can i find the @=keys
+can|~해도 되다|^ @ i view/see the apartment;^ @ we park here;^ @ i still use;^ @ i take photos inside
+view|보다|i @ the apartment
+could|해도 될까요|^ @ i tour the apartment
+tour|둘러보다|could i @ the apartment
+keep|보관하다|where do you @ the plates
+would|해 주시겠어요|^ @ you wash these carrots
+have|받다|could we @ another minute;may we @ the check;could we @ the bill;can i @ this to go;may i @ an aisle seat;could we @ two extra towels
+bill|계산서|could we have the @
+may|~해도 된다|^ @ i/we have the check;^ @ i use my own cup;^ @ i have an aisle seat
+drink|음료|this a sweet @
+serve|제공하다|do you @ decaf
+right|올바른|at the @ gate
+gate|탑승구|at the right @
+reception|안내 데스크|the @ desk $
+use|사용하다|can i still @ my ticket
+flat|바람이 빠진|tire has gone @
+first|먼저|^ @ cross the bridge
+right|오른쪽의|take a @ at
+lovely|아름다운|what a @ view
+view|전망|the @ is beautiful
+tour|관광|@=tours in english;@=tours available in english
+egg|달걀|do you have @=eggs $

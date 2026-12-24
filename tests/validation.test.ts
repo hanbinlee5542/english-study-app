@@ -291,6 +291,39 @@ it('separates wearing an item from a location and keeps object readings in appro
  expect(cold.ko).toBe('감기에 걸렸어요.')
 })
 
+it('restores a published lesson and phrase at the edition first issued, including retries',()=>{
+ const coffee=lookup.get('lesson:share-two')!
+ const train=lookup.get('phrase:subway-line')!
+ for(const [item,oldAnswer] of [[coffee,'커피 두 잔 주세요. 한 잔은 우유를 넣고 한 잔은 빼 주세요.'],[train,'지하철 선로']] as const){
+  const latest=question(item,'meaning',baseItems,0,undefined,undefined,'verified')
+  expect(latest.edition).toBe(1)
+  for(const q of [latest,{...latest,edition:undefined}]){
+   const s=begin('교정 전후',[q])
+   const restored=verify(JSON.parse(JSON.stringify(setSession(initialProfile(),s))),lookup)
+   const shown=askedItem(item,restored.sessions[s.id].queue[0])
+   expect(check(shown,q,oldAnswer)==='correct').toBe(!q.edition)
+   const skipped=submit(restored,s.id,q.id,shown,true,Date.now(),baseItems)
+   const id=skipped.sessions[s.id].submitted!
+   const retry=next(skipped,s.id,id,baseItems).sessions[s.id].queue[1]
+   expect(retry.edition).toBe(q.edition)
+   expect(askedItem(item,retry).ko).toBe(shown.ko)
+   expect(askedItem(item,retry).meanings).toEqual(shown.meanings)
+  }
+  const bad=setSession(initialProfile(),begin('없는 교정판',[{...latest,edition:2}]))
+  expect(()=>verify(bad,lookup)).toThrow(/버전/)
+ }
+ for(const [id,clue] of [['there-is','하나'],['there-are','세 개'],['a-few','복수형'],['a-little','정도']]){
+  const q=question(lookup.get('phrase:'+id)!,'spelling',baseItems)
+  expect(q.cue).toContain(clue)
+  expect(q.cue).not.toMatch(/[a-z]/i)
+ }
+ const location=lookup.get('lesson:routine-breakfast')!
+ for(const en of [location.en,...location.alt!]){
+  const verb=sentenceReading(location,en).links.find(l=>l.token==='leave')!
+  expect(verb).toMatchObject({ambiguous:false,item:{ko:'떠나다'}})
+ }
+})
+
 for(const [grade,batch] of batches.entries())if(batch.issued)it(batch.name+' runs every released sense through grading, hints, distractors and backup',()=>{
  const pool=verifiedBank(baseItems,grade)
  expect(pool.length).toBe(batch.issued)

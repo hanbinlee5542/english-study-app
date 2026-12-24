@@ -37,6 +37,8 @@ function expandedForm(value:string,full:string,pronoun:string,part:string,offset
    if(completed||(pastParticiple.test(verb)||sameForm.test(verb))&&!baseVerb.test(verb)&&
       (hasObject||verb!==after&&!state&&!/^[a-z-]+ (?:by|as)\b/.test(verb)))return pronoun+' has'
   }
+  // Preserve possessives such as "my brother's key".
+  if(full==="bread's"&&/^in the oven\b/.test(after))return 'bread is'
   return expansions[full]??full
 }
 function expand(value:string){

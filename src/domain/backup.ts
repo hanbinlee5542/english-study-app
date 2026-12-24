@@ -16,7 +16,7 @@ function checkIndexes(values:number[],limit:number){
 }
 
 function validateQuestion(q:Question,entry?:Item){
- requireValid(validEdition(q),'공용 문제 버전')
+ requireValid(validEdition(q,entry),'공용 문제 버전')
  const pick=q.type==='choice'||q.type==='listen'
  const words=q.type==='order'
  const options=new Set(q.choices.map(s=>normalize(s).replaceAll(' ','')))
@@ -77,8 +77,7 @@ export function verify(data:unknown,catalog?:ReadonlyMap<string,Item>):Profile{
  for(const [id,a] of Object.entries(p.attempts)){
   const s=p.sessions[a.session]
   requireValid(id===a.id&&s&&a.assessment===(s.mode==='test'),'풀이 이력')
-  entry(a.item)
-   requireValid(validEdition(a),'공용 문제 이력')
+  requireValid(validEdition(a,entry(a.item)),'공용 문제 이력')
   const ref=questions.get(a.qid)
   // When two offline devices take different branches, the retained queue may
   // omit a question. Its independent attempt is still a valid part of history.

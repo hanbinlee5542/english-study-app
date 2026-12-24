@@ -18,11 +18,13 @@ export function registerEditions(current:Item,previous:Item[]){
 // remain compatible with previously issued questions.
 const oldAnswers=new Map<string,string[][]>([
  ['base-dream|꿈',[['희망']]],
- ['base-lot|많음',[['무리']]]
+ ['base-lot|많음',[['무리']]],
+ ['phrase:subway-line|지하철 노선',[['지하철 호선','지하철 선로']]]
 ])
 
-export function validEdition({item,edition,sense}:Pick<Question,'item'|'edition'|'sense'>){
- if(edition===undefined||item.startsWith('drill:'))return true
+export function validEdition({item,edition,sense}:Pick<Question,'item'|'edition'|'sense'>,current?:Item){
+ if(edition===undefined)return true
+ if(item.startsWith('drill:')||item.startsWith('lesson:'))return !current||edition<=(editions.get(current)?.index??0)
  return !!sense&&edition<=(oldAnswers.get(item+'|'+sense)?.length??0)
 }
 
@@ -37,13 +39,24 @@ export function editionOf(item:Item){
  return editions.get(item)?.index??0
 }
 
+// Reopening the same edition must give the same item, including for a
+// phrase whose spelling and ID stayed fixed when its answer set changed.
+const priorReadings=new WeakMap<Item,Map<string[],Item>>()
 export function issuedEdition(item:Item,q:Pick<Question,'edition'|'sense'>):Item{
  const index=q.edition??0
  if(item.level<=2){
   const ko=recordedSense(item.id,q.sense)??item.senses?.[0]?.ko??item.ko
   const meanings=oldAnswers.get(item.id+'|'+ko)?.[index]
-  if(meanings)return {...item,...(item.ko===ko?{meanings}:{}),
-   senses:item.senses?.map(s=>s.ko===ko?{...s,meanings}:s)}
+  if(meanings){
+   const versions=priorReadings.get(item)??new Map<string[],Item>()
+   const earlier=versions.get(meanings)
+   if(earlier)return earlier
+   const restored={...item,...(item.ko===ko?{meanings}:{}),
+    senses:item.senses?.map(s=>s.ko===ko?{...s,meanings}:s)}
+   versions.set(meanings,restored)
+   priorReadings.set(item,versions)
+   return restored
+  }
  }
  return editions.get(item)?.versions[index]??item
 }

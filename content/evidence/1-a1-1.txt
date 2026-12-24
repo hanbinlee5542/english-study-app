@@ -225,7 +225,7 @@ base-walk|걷다|U_akgfx-Wrrer_p1
 base-walk|산책|kwakPcMITHGWkfdE
 base-run|달리다|kImU4z3Rt_BpCNK3
 base-run|달리기|5fje66BSBebkaBao
-base-sit|앉다|wQ8Jhzz1EAEzMDm4
+base-sit|앉다|W3y9tlrcmIMFZz_D
 base-stand|서다|OLfnnAEoY1CxnAV0
 base-lie|눕다|_RzhBxqwI_FStPia
 base-sleep|자다|v-3Odidh_l6FduEC

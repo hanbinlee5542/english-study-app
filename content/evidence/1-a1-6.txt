@@ -1,0 +1,199 @@
+base-i-go-to-school-by-bus||hjP3Ke29-M-zYfXY
+base-i-like-milk-in-my-tea||r_9n89Xr6QKGIwJX
+base-i-play-soccer-with-my-friends||vXJYYXWya1ZpOGUj
+base-my-keys-are-on-the-table||Y9kDW1lu75FQF-mt
+base-i-stayed-home-because-it-rained||t6OBZiH_wQ-EnJNd
+base-i-m-hungry-but-dinner-isn-t-ready||XCz4_fmwLKL2xjVW
+base-i-sing-when-i-m-happy||eWYHBliu9pYR3JS8
+base-i-get-up-at-seven-eat-breakfast-with-my-family-and-walk-to-school-with-my-brother||HTBxSSSDB5uROvYa
+base-we-have-some-bread-and-milk-but-we-need-to-buy-eggs-for-breakfast-tomorrow||hvacu6x8AWS3lIYz
+base-when-i-get-home-from-school-i-put-my-bag-in-my-room-and-help-my-dad-make-dinner-before-we-all-sit-down-to-eat||r1b_C2nunY3t9tQx
+phrase:would-you-like|~하시겠어요|NG_PynwMlIWdnWG6
+phrase:a-little|조금|ngSq3jzXESu5_p45
+phrase:a-few|몇 개의|W9nXGivPIqv9pTm4
+phrase:at-least|적어도|YRBdfsL6sSk__h_T
+phrase:most-of|~의 대부분|Ss6i00koIXA6CLyd
+phrase:one-of|~ 중 하나|0ZFIBntciTJjKIDT
+phrase:all-over-again|처음부터 다시|Q6YNmmnfZ57zDAHq
+phrase:for-free|무료로|g-JNm68Eq6RkrPZK
+phrase:next-to|~ 옆에|_vmVxgvdkapH9oxr
+phrase:across-from|~ 맞은편에|PIl2EwEvbzLJQg3b
+phrase:on-the-right|오른쪽에|iIygrH0PUcZSL_lj
+phrase:get-back|돌아오다|aB9Gij1EGI-Imu8P
+phrase:go-back|돌아가다|C2GJf09TWbTQga1V
+phrase:on-foot|걸어서|AYmX9DuZF_OCCTJY
+phrase:caesar-salad|시저 샐러드|I_hh9OUUj3WSkhZA
+phrase:mac-and-cheese|맥앤치즈|vx2Kw7WOEQzwCsVi
+phrase:baggage-claim|수하물 찾는 곳|ZQRiA4dob8FNI-Q9
+phrase:turn-on|켜다|eJ_kfUX3cYMLnHWo
+phrase:turn-off|끄다|4OjQUCCc86Lh-U2L
+phrase:post-office|우체국|CR6K5NYEaHMG5n4N
+phrase:each-other|서로|L9pp_zt644aXjflf
+phrase:get-up|일어나다|FEQrY7fTSZ032evG
+phrase:wake-up|잠에서 깨다|EthbwpNl2g3G_4Pp
+phrase:hot-chocolate|핫초코|4awj_6ZfitO0EgmX
+phrase:there-is|~이 있다|OF2qcUnR8m1SRt1P
+phrase:there-are|~이 있다|_q3w8eRvZFeYf0bo
+phrase:bus-stop|버스 정류장|RnGhSs4Kbq0uF7UY
+phrase:get-home|집에 도착하다|riMLNcEOLgCY72xY
+phrase:get-ready|준비하다|4redHWqTVPt8KBvs
+phrase:take-a-break|잠깐 쉬다|GBBJGwVLsMqIwpPO
+phrase:take-a-look-at|~을 살펴보다|P1PCS2My2IEU1daU
+phrase:have-time|시간이 있다|ZiEBrB69yJzVRBPF
+phrase:living-room|거실|S_L_eCKY7TyLzIVW
+phrase:washing-machine|세탁기|lDIQd1df_WZ5TIU4
+phrase:trash-can|쓰레기통|ppMLb6pd83MZ6uIt
+phrase:light-switch|전등 스위치|5l6dnmynIMbao7yM
+phrase:air-conditioner|에어컨|A6ZDZ5XXDoGESOjp
+phrase:high-school|고등학교|MWP-F_Q2ckLGUffe
+phrase:finish-line|결승선|mPdi-s8Ok9eNhvbh
+phrase:locker-room|탈의실|TQmP2mKHS13qWj2I
+phrase:department-store|백화점|rjmX3k3tVF0_sMcx
+phrase:remote-control|리모컨|nMQ-we-Za1aptkVe
+phrase:picture-frame|액자|IYep6XawIPIbvjPq
+phrase:board-game|보드게임|2Jp-VgIkOSSmnhmP
+phrase:onion-rings|양파 튀김|QGlkflhz4_j67U7i
+phrase:elementary-school|초등학교|8TBZrAmKNJtHDk-S
+phrase:middle-school|중학교|YUw18upPatS8e0Fp
+phrase:question-mark|물음표|4GjdRa5ehpHf2zk_
+phrase:coffee-to-go|포장할 커피|ZFhYQH_eC_9j6b8p
+phrase:for-here-or-to-go|매장에서 드시나요 아니면 포장하시나요|E0BylsR73fv-B1MG
+phrase:fast-food|패스트푸드|vU1lpsElTu0ydSjo
+phrase:table-tennis|탁구|11vTxB8PGGIYgvU3
+phrase:window-seat|창가 자리|9nYjrcl1efq2E0gq
+phrase:aisle-seat|통로 쪽 자리|hu3hzY8FyTQMtOjL
+phrase:one-way-ticket|편도 표|8w2SIw48DzjuXZSU
+phrase:round-trip-ticket|왕복 표|X1y4Mh9GfthpXomQ
+phrase:front-desk|프런트|9vyhPcrwLbA5N1Wy
+phrase:key-card|카드 키|htj3EdSYbAS1pwXh
+phrase:traffic-jam|교통 체증|QCdUUEt_bwu9JNRB
+phrase:traffic-light|신호등|203XH7lub3suD-lV
+phrase:gas-station|주유소|5gWqdI9lXfXIeaeZ
+phrase:taxi-stand|택시 승강장|g4Ora8dLhGYkGQK6
+phrase:parking-lot|주차장|lsKX7pUwjtUDqSaS
+phrase:rental-car|렌터카|crkzR1P_l4bE3rGz
+phrase:subway-line|지하철 노선|CflwsaQ9snRW0pvk
+phrase:road-trip|자동차 여행|x3yAtzVTQyfCjXey
+phrase:take-a-taxi|택시를 타다|IoBY_WdI9aEJQ7E8
+phrase:get-on-the-bus|버스에 타다|3MjsD1QuE9_12m06
+phrase:get-in-the-car|차에 타다|5wIrnit-RtEdOiv8
+phrase:go-straight|직진하다|IMGD2MC1WA1zZhpL
+phrase:ticket-office|매표소|zI7QaqZHK63VLZXa
+phrase:how-far|얼마나 멀리|gvfUxMRGCy60dmpl
+phrase:to-go|포장해서|KhiOVUcqVMJ-VHDZ
+phrase:best-friend|가장 친한 친구|1Sci-h1PQ-V6gbNC
+phrase:would-love-to|정말 ~하고 싶다|VUBxxC7_RRJTdynv
+phrase:study-group|스터디 모임|WLM8-ZMYXV4sglWO
+phrase:cooking-class|요리 수업|6WHMWZcuCKWpasWF
+phrase:after-that|그다음에|Zk2c8HGn5bQGU50H
+lesson:how-often-run||Pr4qcm2KcNrv_HlF
+lesson:home-exercise||EyjpDYBA4tHg2F7I
+lesson:cheaper-shirt||BP_Ycet_pdOb4ToK
+lesson:health-training||aOy4Jh55P7-n1-Rb
+lesson:health-slow||2pDfNzMDUmbizM7x
+lesson:shopping-cheaper||xSImcaZU1iGmQPv9
+lesson:shopping-price||5x7xM__nQA05lB3p
+lesson:shopping-stock||27eJT3IlHjjSwTwL
+lesson:nature-snake||W8u5BEv6TwIMjWl3
+lesson:nature-lake||2xYLeM4FSiKg25Ab
+lesson:nature-flowers||UcQLr5bBJ-Gi7V0N
+lesson:nature-beach||4JvGEGWgWGouMKHD
+lesson:nature-sun||_rsh3_Y-HfS4mCJP
+lesson:life-fridays||oJTV6AHlTC8fHXLf
+lesson:life-twins||hmtSE5ycVq5Nyyt_
+lesson:life-toast||KqSwVQJjdEoEH8Z3
+lesson:life-duet||eU5EqwXHWM3OWlVu
+lesson:life-door||s4bC2jhmt7LoSIGg
+lesson:life-glasses||CgUhsVJYeKYMoiW1
+lesson:life-cross||_huhwKHZsmqNsjNG
+lesson:life-snow||RW2Sb5H-Kz7XdHo0
+lesson:life-message||0D-mUWitSQFMCl16
+lesson:life-cycle||CfBYKqzJo5UnOQZB
+lesson:life-key||ul2w2hABvI0j2ez7
+lesson:life-visit||aC6u31um6V6dXdI0
+lesson:meal-ice||2qVmM-inS8iWjPZG
+lesson:meal-eggs||dD9GLKUF8m-4BrER
+lesson:meal-choice||cGvWgUp4p04jmJrx
+lesson:meal-orange||IRicv-MZHeG0JYer
+lesson:meal-bottle||gRZKoU341Y2cXk6e
+lesson:meal-clock||bsplfP_wqzQzw5fK
+lesson:meal-hot||DbpTodwj0ASjVN7n
+lesson:meal-banana||X1_adiC-lSYvSqv4
+lesson:meal-salad||7fKO7_6iiUkZ9ect
+lesson:play-water||WzXlLB7iWrAoUUgC
+lesson:play-park||DhXrOKsFkqpdVSNw
+lesson:play-picture||Xjw-0spYW3fmUXhw
+lesson:play-song||Al-0Bm927tebCb2E
+lesson:play-library||4xb56HQuaZi_yZP1
+lesson:play-ball||6A4UR8KvgAGaC-CO
+lesson:play-photo||ua3LHLYx3UZAdKQH
+lesson:play-skate||tiIfrstHAh_yZzsh
+lesson:play-show||OzO7c2e7SiwLp-XW
+lesson:day-dog||J2rpDrD6Ydg4TAkP
+lesson:day-hat||RXgcrfi8fA-rGqi1
+lesson:day-late||Wd8fU_7NG7Myq1zs
+lesson:day-laundry||t20c8GPbBj8MmHmR
+lesson:day-room||OCgQVpsnBXveRDgG
+lesson:day-sofa||BhGK-mq_CVy8xeDa
+lesson:day-visit||XwsymC1bzUMS6i5S
+lesson:day-shop||vQqg5xYb2RohupdJ
+lesson:day-rain||lUj_rJXIvMidXhYi
+lesson:share-bread||QgPqtj8N8G9s4IRN
+lesson:share-colors||-yFcqvJFIuaLdcFp
+lesson:share-two||5JqeF0DBHFerbmqk
+lesson:share-dish||pdw7TDIJldTy_4dC
+lesson:share-little||sSfBeIg8zZbsAYC2
+lesson:share-park||jZWO4VmvENrgVFhD
+lesson:share-cake||OtY4sVzQx1s_hkuc
+lesson:share-order||6bdAyWgFqxpyWydd
+lesson:share-salt||EoZ52v4FD3ViYnS5
+lesson:routine-breakfast||MR7W1x_21HJt3xjm
+lesson:routine-kitchen||15fFI4hAyhC9IiZC
+lesson:routine-town||TH7PpY7otvXEk2Ug
+lesson:routine-library||FiVQ0s4E6Igxi1_Y
+lesson:routine-clean||kVG1JBXILA7gen7r
+lesson:routine-bus||5cMjbrp2or4THFNP
+lesson:routine-window||BtByF35SkX0wBOaZ
+lesson:routine-sleep||gfwHU8DowCscAcNh
+lesson:routine-parents||4eyY5k1ywVf1lFEQ
+lesson:housing-rent||IJ-PKRcZPj9oJbak
+lesson:housing-keys||ktIgmJJvgrUh1kbd
+lesson:housing-tour||lTJHSdijtSrJDZK3
+lesson:housing-floor||c0-C5nheuWw6yKAP
+lesson:market-ripe||r-KXWPlixHDtYIGj
+lesson:market-onions||gxgZAIqnoqMaiiBC
+lesson:market-sour||q2Zx26pXRLQhgPZz
+lesson:market-sold||dONITXfTwBw5aR5j
+lesson:market-price||H2c88z4VCUDBex4B
+lesson:market-carton||A6rnI78bpsVutfeZ
+lesson:kitchen-soup||LaqNt9Fz7a3b5J67
+lesson:kitchen-salt||q35ym0ZEsP0_ODGL
+lesson:kitchen-stir||Kuuz1ojlQ1wroMpL
+lesson:kitchen-plates||-O-BaxJFfivkpyR3
+lesson:kitchen-oven||zaX_aqeACgTrS3N2
+lesson:kitchen-wash||-uSP1GzuvyRsJAvf
+lesson:order-minutes||WFLmvotAPecqFjkN
+lesson:order-check||oXSn9Ylim3wLl8Yc
+lesson:cafe-sweet||lXKKIiVzBHmK43p-
+lesson:cafe-decaf||wx5ZVs1sRyFi8lV-
+lesson:cafe-cup||3lMJqM_d4l_h_-Vs
+lesson:cafe-to-go||EI1g54cPTSnfYJ9k
+lesson:gate-zone||1UPQ5242pgnIOMgT
+lesson:gate-aisle||hF1iS-2XDMrcfie0
+lesson:stay-front||JBeUV4TwnhArQhVd
+lesson:stay-card||euBEeVKKr30795De
+lesson:stay-towels||c5mGhEgPcjwPzZi6
+lesson:rail-platform||keWjvnOPiu48w_My
+lesson:rail-ticket||m_WWszEFGC5rG5JO
+lesson:rail-stops||kvFYicntvmEPMOR9
+lesson:road-park||uKuQM0NB2lHut3rY
+lesson:road-tire||eIgoIzYWNSfGbYCG
+lesson:road-car||iUamBuRK9eX-Tt3P
+lesson:port-sail||eJTSeXDXcsgnFdUs
+lesson:port-island||XkkvKxKrp9KnUBrt
+lesson:route-bridge||9_tzZ-okeHQCzUS4
+lesson:route-distance||af0H9aB2BvvbxQwS
+lesson:route-light||gqU9XO05SPtd7EQ3
+lesson:tour-camera||v-3QkMkAlKdhJriv
+lesson:tour-view||WTMEZ4SlJ9KAzCad
+lesson:tour-guided||ARtkCOtz-B4xPCLq

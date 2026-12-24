@@ -5,7 +5,7 @@ import {strict as assert} from 'node:assert'
 import {isDeepStrictEqual} from 'node:util'
 import {readSeparable,includesExpression} from '../src/content/separableRules.ts'
 import {readFrameEdits} from './frame-edits.ts'
-import {reviewedBatches} from './review.ts'
+import {reviewedEditions} from './review.ts'
 import {release} from './content-version.mjs'
 
 const lines=async path=>(await readFile(path,'utf8')).split(/\r?\n/).map(s=>s.trim()).filter(s=>s&&!s.startsWith('#'))
@@ -226,7 +226,9 @@ const publications=[]
 for(const file of (await readdir('content/reviewed')).filter(name=>name.endsWith('.json')).sort()){
   publications.push(JSON.parse(await readFile('content/reviewed/'+file,'utf8')))
 }
-const {sources,items:edited}=reviewedBatches(publications,subjects,new Set([...reserve,...alternatives]),key)
+const corrections=JSON.parse(await readFile('content/lesson-edits.json','utf8'))
+const {sources,items:edited,previous:issued}=reviewedEditions(publications,subjects,new Set([...reserve,...alternatives]),key,corrections)
+metadata.previousLessons=issued
 const overview=[...curated,...edited,...generated]
 function totals(data){
  const counts=Array(7).fill(0),byGrade=Array(7).fill(0)

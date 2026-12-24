@@ -50,7 +50,7 @@ base-away|멀리|Fw_DKWBqR3ym2bap
 base-inside|안에|axOnYYcqQz9-qoPE
 base-outside|밖에|lSuRwJ_qNFQfLG1U
 base-up|위로|9HFn135J-9xT6T3u
-base-down|아래로|8xzQobvUohEffc-1
+base-down|아래로|QXpBDD5kORkXfYKh
 base-back|뒤로|dZe2SMzxCeFGjlGV
 base-back|등|xbyZxsgx5D0dCKtO
 base-almost|거의|iqoxkg52bNAI5y6e
@@ -74,7 +74,7 @@ base-hope|희망하다|y9EK3kIagsuXWaht
 base-hope|희망|WpGY14b8rdGY98fH
 base-miss|그리워하다|VFVjPNMwdRVjTZOj
 base-pass|패스하다|CFpuOWykKJp-BYXL
-base-pass|건네다|huO930Nt78FZyJ2P
+base-pass|건네다|xQgftF2VpGKP8Yzw
 base-save|구하다|_cvHnCLXVPMOrzbm
 base-visit|방문하다|sDzTxAU1ZtlDkPV2
 base-alone|혼자|k80BgXs-1wYL2iDZ

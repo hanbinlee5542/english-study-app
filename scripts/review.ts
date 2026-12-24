@@ -92,3 +92,47 @@ export function reviewedBatches(
   );
   return { sources, items };
 }
+
+// Keep the first publication immutable. Each patch group is a release, so
+// changing two fields together creates only one earlier edition. Validate
+// all published combinations, including historical examples and answers.
+const correction = entry
+  .pick({ id: true, en: true, ko: true, alt: true, tip: true, grammar: true, chunks: true })
+  .partial()
+  .required({ id: true });
+const corrections = z.array(z.array(correction).min(1));
+
+export function reviewedEditions(
+  data: unknown[],
+  subjects: string[],
+  reserved: Set<string>,
+  normalize: (s: string) => string,
+  patches: unknown,
+) {
+  const publications = data.map((batch) => publication.parse(batch));
+  const build = () => reviewedBatches(publications, subjects, reserved, normalize);
+  let current = build();
+  type Lesson = (typeof current.items)[number];
+  const previous: Record<string, Lesson[]> = {};
+  for (const group of corrections.parse(patches)) {
+    const edits = new Map(group.map((edit) => [edit.id, edit]));
+    if (edits.size !== group.length) throw Error("Duplicate lesson correction");
+    const originals = new Map(current.items.map((item) => [item.id, item]));
+    for (const publication of publications) {
+      publication.items = publication.items.map((item) => {
+        const edit = edits.get(item.id);
+        if (!edit) return item;
+        edits.delete(item.id);
+        const updated = entry.parse({ ...item, ...edit });
+        if (JSON.stringify(updated) === JSON.stringify(item))
+          throw Error("Unchanged lesson " + item.id);
+        const key = "lesson:" + item.id;
+        (previous[key] ??= []).push(originals.get(key)!);
+        return updated;
+      });
+    }
+    if (edits.size) throw Error("Unknown lesson " + [...edits.keys()].join(", "));
+    current = build();
+  }
+  return { ...current, previous };
+}

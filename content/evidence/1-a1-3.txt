@@ -262,7 +262,7 @@ base-male|남성|CnLgkIpvUAFAZHyb
 base-female|여성|HT74uFkI0cu0VJYt
 base-roommate|룸메이트|2MXEW4OGTFmvnp_-
 base-lot|많음|Q3SLx6LF1S3ru6Ir
-base-bit|조금|I8KP-8twFuF-FVyg
+base-bit|조금|L8KcI4EWUHMLpjvB
 base-moment|잠깐|5kzvIzJ3jyJgyjhf
 base-midday|정오|4tNQwErD3IBogSTA
 base-beginning|시작|UKD72Gb8XCVKxrdi

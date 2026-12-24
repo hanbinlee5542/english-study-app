@@ -407,3 +407,77 @@ four|네 명|table for @
 with|~이 있는|room @ a view
 table|테이블|a @ for four
 much|얼마|how @ is this;how @ does this
+in|~에|milk @ my tea;@ the big/small bowl;@ my bag $
+be|있다|@ across from the library;@ on the right $;@ next to the bank;@ under the sink;@ in the oven;@ in the kitchen/garden;@ in the big/small bowl;@ just outside the station
+be|~하다|tea @ so hot;@ cheaper than;@ less expensive;@ you hungry;@ still valid
+can|~해 주실래요|^ @ you turn on the camera;^ @ you wait for me;^ @ you sing this song;^ @ you wash these carrots;@ you put your shoes
+light|불|off the @=lights;off the @=light;turn the @=light off
+with|~을 할 때|each other @ homework
+alarm|알람|before my @
+it|걸리는 시간을 나타내는 주어|^ @ takes me ten
+could|~을 주시겠어요|^ @ i get this to go;^ @ i get some cold water;^ @ we get the check;^ @ we have one large pizza;^ @ i get an aisle seat;^ @ we get/have two more/extra towels
+can|~을 주시겠어요|^ @ i get onion rings;^ @ i get/have this to go;^ @ we have one large pizza;^ @ we get the check;^ @ i have some cold water with;^ @ we get two more towels
+that|그것|is @ for here
+this|이|@ picture frame;@ photo;@ cap;@ drink;@ song;@ cake;@ ferry
+this|이번|@ weekend
+these|이|@ peaches;@ carrots;@ grapes
+after|~ 뒤에|@ the last word
+in|~할 때|@ middle school $
+in|~에서|@ the living room;@ the hotel parking lot;@ the garden;@ the park after;@ the park right;@ the park now;school @ the park;it @ the park;@ bed for ten
+in|~로|@ blue $;@ english $
+work|작동하다|card no longer @
+nearby|근처에|station @ $
+on|~을 하러|going @ a road trip
+on|~마다|@ tuesdays;@ saturdays i
+on|~에|@ the second friday;@ school days
+on|~에 있는|floor is the apartment @;@ what floor
+for|~을|straight @ two blocks;wait @ me;up @ a cooking class
+for|~에|@ half price
+at|~에|@ half price;@ the front desk
+for|~하러|dog @ a walk
+for|~을 만들려면|@ this/the cake
+for|~에게는|too hot @ me
+for|~을 위해|@ the three of us;@ my birthday;@ you and your friends;carrots @ me
+for|~을 먹으려고|sit down @ dinner
+by|~에서|sit @ the lake
+join|~와 함께하다|@ you for lunch
+me|나에게|call @ at least;pass @ the salt;text @ when
+how|얼마나|@ often;@ many;@ much
+at|~에서|exercised @ home;exercised together @ home;books @ home;out together @ home
+one|한 잔|@ with milk;and @ without
+time|번|one more @
+more|더|one @ time/minute;how many @ stops
+through|사이로|shining @ the trees
+online|온라인에 있는|the one @ $
+land|내려앉다|a bee @=landed on
+cheap|더 싼|is @=cheaper than;ticket @=cheaper $
+tell|구별하다|@ my twin and me apart
+apart|서로 구별하여|my twin and me @ $
+could|~할 수 있다|^ @ you tell my twin and me apart;^ @ you tell me and my twin
+little|나이가 어린|your @ brother's;my @ sister
+parent|부모님|my @=parents visit/come/live
+back|다시|put the milk @ in
+no|~이 없는|with @ ice
+so|너무|tea is @ hot
+that|~해서|so hot @ i can't drink
+walk|산책시키다|@ our dog
+have|입고 있다|@ my warm coat on
+paint|칠하다|@ the sky
+share|함께 쓰다|can @ it;can @ my big umbrella;we can @ $
+see|만나다|i @ her every;i @ my aunt every
+them|그것들을|put @ next to the eggs;put @ on the table
+leave|출발하다|the boat @ $
+much|얼마|how @ is rent;how @ is the rent;how @ are/do these peaches
+sail|출항하다|when does it @ $
+right|오른쪽|take a @ at
+take|돌다|@ a right at the traffic light
+go|~해지다|tire has @=gone flat
+what|정말|^ @ a beautiful/lovely view
+tour|투어|@=tours in english;@=tours available in english
+which|어느|@ platform;@ subway line;@ floor
+way|거리|a long @ from here
+stop|정거장|many @=stops are left;more @=stops are there
+dark|어둠|in the @ $
+stir|젓다|@ the sauce
+couple|두 개|a @ of onions
+on|입은 상태로|my warm coat @ $

@@ -171,8 +171,16 @@ export function pickOptions(item:Item,bank:Item[],listening=false){
  return []
 }
 
+const phraseClues=new Map([
+ ['phrase:there-is','문 옆에 벤치 하나가 있는 상황'],
+ ['phrase:there-are','탁자에 컵 세 개가 있는 상황'],
+ ['phrase:a-little','양이나 정도를 나타낼 때'],
+ ['phrase:a-few','셀 수 있는 명사의 복수형 앞에 쓸 때']
+])
 export function spellingCue(item:Item,bank:Item[]){
  if(item.level>2)return
+ const clue=item.level===2&&phraseClues.get(item.id)
+ if(clue)return clue
  const words=catalog(bank).ambiguities.get(item.level+':'+key(item.ko))
  if(!words||words.size<2)return
  const target=item.en.toLowerCase()

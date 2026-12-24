@@ -14,7 +14,7 @@ import {splitText} from '../src/storage/sheet'
 import {findWord,extractForms,formCandidates,pairedSpelling} from '../src/content/forms'
 import {wordLinks,cueEntries,tokensOf,notation} from '../src/content/reading'
 import {actionFor,phraseFor,expressionAt,separableRules} from '../src/content/anchors'
-import {pickOptions} from '../src/domain/catalog'
+import {dictationCue,homophones,pickOptions} from '../src/domain/catalog'
 import {searchLibrary} from '../src/domain/library'
 import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
@@ -228,6 +228,39 @@ it('P01–03 recognizes dictionary placeholder marks and supplies a clue for amb
  for(const [form,head] of [['zipped','zip'],['overspent','overspend'],['outgrown','outgrow'],['resold','resell'],['outbidding','outbid']]){
   expect(findWord(form)?.en).toBe(head)
  }
+})
+it('P07, P08 distinguish words that share a pronunciation across meanings and question sets',()=>{
+ const sea=findWord('sea')!,see=findWord('see')!
+ const words=baseItems.filter(i=>i.level===1)
+ const sameSounds=words.filter(i=>homophones(i,baseItems).length>0)
+ expect(sameSounds.length).toBeGreaterThan(110)
+ for(const word of sameSounds){
+  const others=homophones(word,baseItems)
+  const q=question(word,'dictate',baseItems)
+  expect(q.cue,word.en).toBeTruthy()
+  expect(q.cue,word.en).not.toMatch(/[a-z]/i)
+  expect(hintsFor(word,q).meaning,word.en).toBe('')
+  expect(check(word,q,word.en),word.en).toBe('correct')
+  const listening=question(word,'listen',baseItems)
+  expect(listening.choices).toHaveLength(4)
+  for(const other of others){
+    expect(other.id).not.toBe(word.id)
+    if(other.ko!==word.ko)expect(listening.choices,word.en).not.toContain(other.ko)
+  }
+ }
+ expect(dictationCue(sea,baseItems)).toBe('바다')
+ expect(dictationCue(see,baseItems)).toBe('보다')
+ expect(dictationCue({...sea,ko:'SEA 바다',meanings:['큰 바다']},baseItems)).toBe('큰 바다')
+ expect(dictationCue({...sea,id:'user-sea'},baseItems)).toBeUndefined()
+ expect(dictationCue(findWord('coffee')!,baseItems)).toBeUndefined()
+ expect(homophones(findWord('two')!,baseItems).map(i=>i.en).sort()).toEqual(['to','too'])
+ const sow=findWord('sow')!
+ expect(homophones(inSense(sow,'씨를 뿌리다'),baseItems).map(i=>i.en)).toContain('sew')
+ expect(homophones(inSense(sow,'암퇘지'),baseItems).map(i=>i.en)).not.toContain('sew')
+ const limited=[sea,see,...['book','apple','garden'].map(w=>findWord(w)!)]
+ for(let n=0;n<20;n++)expect(question(sea,'listen',limited).choices).not.toContain(see.ko)
+ expect(pickOptions(sea,[sea,see,...limited.slice(2,4)],true)).toHaveLength(0)
+ expect(check(sea,question(sea,'dictate',baseItems),'see')).toBe('wrong')
 })
 it('P03, P08 match word category, phrase function or a common sentence frame where possible',()=>{
  const coat=findWord('overcoat')!

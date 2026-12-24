@@ -9,6 +9,7 @@ import {asWords} from '../domain/grade'
 import {hintsFor,maskedExample} from '../domain/hints'
 import {inSense} from '../domain/senses'
 import {question} from '../domain/plan'
+import {dictationCue} from '../domain/catalog'
 import {say,silence} from '../voice'
 import {Dialog,Empty,Listen} from './primitives'
 import {ExampleText,Feedback} from './Feedback'
@@ -47,6 +48,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const choice=q.type==='choice'||q.type==='listen'
  const listening=q.type==='dictate'||q.type==='listen'
  const spoken=q.type==='speak'||q.type==='repeat'
+ const soundCue=q.type==='dictate'&&heard?(q.cue&&!/[a-z]/i.test(q.cue)?q.cue:dictationCue(item,bank)):undefined
  const visible=['choice','meaning','repeat'].includes(q.type)
  const assessment=s.mode==='test'
  const a=s.submitted?p.attempts[s.submitted]:undefined
@@ -154,6 +156,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
        {visible?<div className="center-row"><span lang="en">{item.en}</span>{!assessment&&<Listen phrase={item.en}/>}</div>:q.type==='blank'?<>
        <div lang="en">{blankPrompt(words,q,'______')}</div><p>{item.ko}</p></>:<p>{item.ko}</p>}
       </div>}
+     {soundCue&&<div className="context-clue" role="status"><small>같은 소리 구분 · {soundCue}</small></div>}
      {item.level<=2&&(item.senses||item.context||q.cue)&&q.type!=='dictate'&&<div className="context-clue">
        <small>{[item.pos,item.context||item.topic,q.cue].filter(Boolean).join(' · ')}</small>
        {masked&&masked.includes('_____')&&<span lang="en">{masked}</span>}
@@ -169,7 +172,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
       </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} enterKeyHint="done" className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={3000} value={s.draft} onChange={e=>draft(e.target.value)} placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
      {!spoken&&!choice&&q.type!=='meaning'&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(s.draft)&&<small className="sub" role="status">영어로 답하는 문제예요. 키보드의 한/영 또는 지구본 버튼으로 바꿀 수 있어요.</small>}
      {listening&&<button className="text-action" onClick={fallback}><Keyboard size={18}/> 입력 문제로 바꾸기</button>}
-     {!assessment&&(!listening||heard)&&<Hints s={s} item={item} q={q} expanded={hintPanel} setExpanded={setHintPanel} reveal={()=>confirm(true)}/>}
+     {!assessment&&(!listening||heard)&&<Hints s={s} item={item} q={soundCue?{...q,cue:soundCue}:q} expanded={hintPanel} setExpanded={setHintPanel} reveal={()=>confirm(true)}/>}
     </>}
     <footer className="study-footer">
      <button className="primary" ref={submitButton} disabled={!canSubmit} onClick={()=>confirm()}>{a?'다음':'확인'} <ArrowRight size={19}/></button>

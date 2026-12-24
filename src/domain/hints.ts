@@ -76,7 +76,7 @@ export function hintsFor(item:Item,q:Question){
  const english=!['meaning','choice','listen'].includes(q.type)
  const complete=answers.map(a=>normalize(a)).filter(Boolean)
  const mightReveal=(str?:string)=>str&&complete.some(v=>normalize(str).includes(v))
- const translate=['repeat','dictate','describe'].includes(q.type)
+ const translate=['repeat','dictate','describe'].includes(q.type)&&!(q.type==='dictate'&&q.cue)
  const hasContext=item.level<=2&&!!(item.senses||item.context||q.cue)
  const alreadyShown=hasContext&&['meaning','choice','repeat'].includes(q.type)
  const example=q.type==='spelling'?item.context?'':maskedExample(item):

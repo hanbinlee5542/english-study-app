@@ -1,7 +1,7 @@
 import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } from './model'
 import { type Progress, type Track } from './progress'
 import {diverseFresh} from './selection'
-import {pickOptions,chooseForTest,spellingCue,sample} from './catalog'
+import {pickOptions,chooseForTest,spellingCue,dictationCue,sample} from './catalog'
 import {forTopic,inSense,matchingSenses,nextSense,type SenseScope} from './senses'
 import {chooseBlank} from './blank'
 import { asWords } from './normalize'
@@ -40,10 +40,11 @@ export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:nu
  const words=type==='order'?shuffle(parts.map((_,i)=>i)):[]
  if(words.length>1&&words.every((v,i)=>v===i))words.push(words.shift()!)
  const blank=type==='blank'?chooseBlank(item,parts,previousGap===undefined?undefined:{gap:previousGap,...(gapLength?{gapLength}:{})}):{gap:0}
- const choices=['choice','listen'].includes(type)?pickOptions(item,bank):[]
+ const choices=['choice','listen'].includes(type)?pickOptions(item,bank,type==='listen'):[]
  if(['choice','listen'].includes(type)&&choices.length!==4)throw new Error('보기 네 개를 만들 수 없어요. 다른 유형을 골라 주세요.')
+ const cue=type==='spelling'?spellingCue(item,bank):type==='dictate'?dictationCue(item,bank):undefined
  const personal=item.id.startsWith('user-')?{en:item.en,ko:item.ko}:undefined
- return {id:uid(),item:item.id,...(personal?{personal}:{}),...(type==='spelling'?{cue:spellingCue(item,bank)}:{}),...(item.senses?{sense:item.ko}:{}),type,retry,choices,words,...blank}
+ return {id:uid(),item:item.id,...(personal?{personal}:{}),...(cue?{cue}:{}),...(item.senses?{sense:item.ko}:{}),type,retry,choices,words,...blank}
 }
 export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}
 type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean,scope?:SenseScope}

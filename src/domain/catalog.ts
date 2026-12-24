@@ -1,7 +1,7 @@
 import type {Item} from './model'
 import {normalize} from './normalize'
 import {similarTerms} from './relations'
-import {allMeanings} from './senses'
+import {allMeanings,inSense} from './senses'
 
 /** Partial Fisher-Yates. Only allocate entries actually inspected. */
 export function* sample<T>(input:readonly T[]){
@@ -39,8 +39,12 @@ function optionGroups(i:Item){
  if(i.slot)groups.unshift(level+'-S'+i.slot)
  return groups
 }
+// This is a conservative check for prompts that can sound alike in a
+// device voice. Keep vowels and consonants, ignoring stress and length marks.
+const soundKey=(ipa?:string)=>ipa?.replace(/[ˈˌː.]/g,'')??''
 function index(bank:Item[]){
  const groups=new Map<string,Item[]>()
+ const sounds=new Map<string,Item[]>()
  const ambiguities=new Map<string,Set<string>>()
  function add(group:string,i:Item){
   if(!groups.has(group))groups.set(group,[])
@@ -56,9 +60,19 @@ function index(bank:Item[]){
    if(!ambiguities.has(id))ambiguities.set(id,new Set())
    ambiguities.get(id)!.add(word)
   }
-  if(i.level===1&&!i.id.startsWith('user-'))add('T'+i.grade,i)
+  if(i.level===1&&!i.id.startsWith('user-')){
+    add('T'+i.grade,i)
+    const seen=new Set<string>()
+    for(const sense of i.senses??[i]){
+      const sound=soundKey(sense.ipa)
+      if(!sound||seen.has(sound))continue
+      seen.add(sound)
+      if(!sounds.has(sound))sounds.set(sound,[])
+      sounds.get(sound)!.push(inSense(i,sense.ko))
+    }
+  }
  }
- return {groups,ambiguities,length:bank.length,tail:bank.at(-1)}
+ return {groups,ambiguities,sounds,length:bank.length,tail:bank.at(-1)}
 }
 const catalogs=new WeakMap<Item[],ReturnType<typeof index>>()
 function catalog(bank:Item[]){
@@ -79,7 +93,21 @@ export function chooseForTest(bank:Item[],grade:number,used:Set<string>){
  }
 }
 
-export function pickOptions(item:Item,bank:Item[]){
+export function homophones(item:Item,bank:Item[]):Item[]{
+ if(item.level!==1||!item.ipa||item.id.startsWith('user-'))return []
+ const matches=catalog(bank).sounds.get(soundKey(item.ipa))
+ if(!matches)return []
+ const forms=new Set([item.en,...(item.alt??[])].map(w=>w.toLowerCase()))
+ return matches.filter(i=>i.id!==item.id&&!forms.has(i.en.toLowerCase())&&!i.alt?.some(w=>w.toLowerCase()===item.en.toLowerCase()))
+}
+
+export function dictationCue(item:Item,bank:Item[]){
+ // Never place a Latin-script answer in the prompt, even in a mixed gloss.
+ if(!homophones(item,bank).length)return
+ return [item.ko,...(item.meanings??[]),item.context,item.topic].find(v=>v&&/[가-힣]/.test(v)&&!/[a-z]/i.test(v))
+}
+
+export function pickOptions(item:Item,bank:Item[],listening=false){
  if(!item.ko.trim())return []
  const {groups}=catalog(bank)
  const order=optionGroups(item)
@@ -91,6 +119,7 @@ export function pickOptions(item:Item,bank:Item[]){
  const choices=[item.ko]
  function normalizeTerm(v:string){return normalize(v)}
  const visited=new Set([item.id,...(similarTerms(item)??[])])
+ if(listening)for(const similar of homophones(item,bank))visited.add(similar.id)
  for(const group of order){
   for(const other of sample(groups.get(group)??[])){
    if(visited.has(other.id))continue

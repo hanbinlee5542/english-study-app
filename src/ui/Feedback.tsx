@@ -3,6 +3,7 @@ import { CircleCheck, CircleX, BookOpen,ChevronDown, Lightbulb } from 'lucide-re
 import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
 import {relatedTo} from '../domain/relations'
+import {homophones} from '../domain/catalog'
 import {exampleRuns} from '../domain/hints'
 import {inSense} from '../domain/senses'
 import {notation,tokensOf,wordLinks,type WordLink} from '../content/reading'
@@ -92,7 +93,7 @@ export type ReadingPosition={token:string,lookup:string,scroll:number}
 export function Explanation({item,expanded=false,onInspect,position}:{item:Item,expanded?:boolean,onInspect?:(other:Item,position:ReadingPosition)=>void,position?:ReadingPosition}){
  const [open,setOpen]=useState(expanded)
  const [selected,select]=useState(position?.token??'')
- const {setOverlay}=useApp()
+ const {setOverlay,bank}=useApp()
  const lookup:Lookup=other=>{
   const key=other.id+'|'+other.ko
   return {'data-lookup':key,onClick:event=>{
@@ -139,6 +140,7 @@ export function Explanation({item,expanded=false,onInspect,position}:{item:Item,
    {item.meanings?.length?<p><strong>함께 인정하는 뜻</strong>{item.meanings.join(' · ')}</p>:null}
    {relations('유의어',links?.similar)}
    {relations('반의어',links?.opposite)}
+   {relations('발음이 비슷한 단어',homophones(item,bank))}
    {item.synonym&&<p><strong>유의어</strong>{item.synonym}</p>}
    {item.opposite&&<p><strong>반의어</strong>{item.opposite}</p>}
    {variants&&<p><strong>활용형</strong>{variants}</p>}
@@ -159,9 +161,10 @@ export function Explanation({item,expanded=false,onInspect,position}:{item:Item,
 }
 
 export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
- const {profile,update}=useApp()
+ const {profile,update,bank}=useApp()
  const correct=a.result==='correct',personal=a.result==='self',revealed=a.result==='revealed'
  const meaning=['meaning','choice','listen'].includes(q.type)
+ const heardAs=q.type==='dictate'&&!correct&&!revealed?homophones(item,bank).find(word=>[word.en,...(word.alt??[])].some(w=>normalize(w)===normalize(a.answer))):undefined
  const phrase=q.type==='blank'&&!!q.gapLength
  const letter=q.type==='spelling'||q.type==='blank'&&!phrase
  const strict=strictFor(q.type,profile.prefs.strict)
@@ -197,6 +200,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
    {q.type==='blank'&&<p className="accent">빈칸 · <span lang="en">{target}</span></p>}
    {q.type==='blank'&&options.length>1&&<p className="sub">다른 정답 · <span lang="en">{options.filter(answer=>answer!==target).join(' / ')}</span></p>}
    {q.type==='spelling'&&target!==item.en&&<p className="sub">{correct?'입력한 표기도 맞아요':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}
+   {heardAs&&<p className="sub">소리는 같거나 비슷하지만 뜻이 달라요. <span lang="en">{heardAs.en}</span> · {heardAs.ko} / <span lang="en">{item.en}</span> · {item.ko}</p>}
    {semantic&&!personal&&<p className="sub">{semantic==='negative'?'부정 표현에 따라 뜻이 달라져요. 긍정과 부정을 확인해 보세요.':'숫자가 달라요. 수량과 시간을 확인해 보세요.'}</p>}
    {comparison&&target!==item.en&&<p className="sub">기본 예문 · <span lang="en">{item.en}</span></p>}
    {strictOnly&&<p className="sub">일반 채점에서는 맞는 답이에요. 엄격하게 채점할 때는 등록된 답의 표기와 문장 부호까지 맞춰 주세요.</p>}

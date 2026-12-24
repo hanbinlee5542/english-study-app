@@ -113,7 +113,7 @@ base-lazy|게으른|KmYYdcFlLos2Mo0b
 base-brave|용감한|QzVK5NA4uP-kL6vu
 base-clever|영리한|64n8UxZ20TfVbKUE
 base-loving|다정한|vhX21HhVxKxgx4Qt
-base-interested|관심 있는|Pxwtl-B2uJCzE1MC
+base-interested|관심 있는|EYpgNoLH-lIcXbWI
 base-scary|무서운|kTTZS-PPLtfCJbLo
 base-terrible|끔찍한|ivxCj7qIwxGj83xT
 base-pleasant|즐거운|ZQB8lrjAxgeJPQz6

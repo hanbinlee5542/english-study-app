@@ -4404,3 +4404,7 @@ get|받다|we @=got an instant reply
 reply|답장|an instant @
 live|살다|i don't @ there anymore
 text|문자 메시지|send me a @ when
+about|관하여|^ it is @ bus service;^ it is @ road/school safety;^ it is @ public art;^ it is @ tree planting;^ it is @ recycling;^ it is @ access to clean water
+read|읽다|we are @=reading a story about
+about|관하여|^ let's talk @ bus service;^ let's talk @ road/school safety;^ let's talk @ public art;^ let's talk @ tree planting;^ let's talk @ recycling;^ let's talk @ access to clean water
+clean|깨끗한|access to @ water

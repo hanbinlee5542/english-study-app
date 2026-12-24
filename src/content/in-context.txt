@@ -2210,3 +2210,23 @@ in|~로|movies @ english
 fitness|운동|a @ class
 some|몇 가지|do/doing/does/did @ stretches
 try|가 보다|^ have you @=tried new restaurants;^ have you ever @=tried new restaurants
+# 토론 주제와 직업
+service|운행|bus @
+on|~에 관한|a report @
+on|~에 대한|your thoughts @
+your|여러분의|hear @ thoughts on
+in|~에|interested @
+plant|심기|tree @=planting
+be|~이 되다|want to @ a/an;would like to @ a/an;i'd like to @ a/an
+at|~살에|@ thirty $
+to|~에게|introduce me @
+me|저를|^ could you introduce @ to
+me|제게|^ tell @ about your work;she told @ she
+on|~에서|@ the train yesterday
+office|사무|an @ assistant
+work|일|your @ as
+as|~로|your work @ a/an;work @ a/an
+aunt|이모|my @ is a/an
+sister|언니|my @ became a/an
+know|알다|do you @ a/an
+be|~하다|^ i @=was surprised when she told me

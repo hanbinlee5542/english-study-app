@@ -419,3 +419,61 @@ play-friend|game-concert|en|to concerts|to a concert
 play-invite|game-concert|en|to concerts|to a concert
 partner-evening|game-concert|en|to concerts|to a concert
 partner-else|game-concert|en|to concerts|to a concert
+@10
+# 소개받는 사람, 말하는 사람과 주제의 뜻을 분명하게 한다.
+debate-about|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-on|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-matters|clean-water|ko|깨끗한 물을 이용할 권리는|깨끗한 물을 쓸 수 있는 환경은
+debate-subject|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-suggest|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-read|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-question|clean-water|ko|깨끗한 물을 이용할 권리는|깨끗한 물을 쓸 수 있는 환경은
+debate-interested|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-speech|bus-service road-safety clean-water public-art school-safety tree-planting local-recycling|ko|그분의 연설은|그녀의 연설은
+debate-speech|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-survey|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-last|clean-water|ko|깨끗한 물을 이용할 권리 이야기를 했어요.|깨끗한 물을 쓸 수 있는 환경에 대해 이야기했어요.
+people-ask|role-teacher|ko|교사 한 분을 소개해 주실 수 있나요?|저를 교사 한 분께 소개해 주실 수 있나요?
+people-ask|role-doctor|ko|의사 한 분을 소개해 주실 수 있나요?|저를 의사 한 분께 소개해 주실 수 있나요?
+people-ask|role-nurse|ko|간호사 한 분을 소개해 주실 수 있나요?|저를 간호사 한 분께 소개해 주실 수 있나요?
+people-ask|role-farmer|ko|농부 한 분을 소개해 주실 수 있나요?|저를 농부 한 분께 소개해 주실 수 있나요?
+people-ask|role-cook|ko|요리사 한 분을 소개해 주실 수 있나요?|저를 요리사 한 분께 소개해 주실 수 있나요?
+people-ask|role-artist|ko|예술가 한 분을 소개해 주실 수 있나요?|저를 예술가 한 분께 소개해 주실 수 있나요?
+people-ask|role-singer|ko|가수 한 분을 소개해 주실 수 있나요?|저를 가수 한 분께 소개해 주실 수 있나요?
+people-ask|role-driver|ko|버스 기사 한 분을 소개해 주실 수 있나요?|저를 버스 기사 한 분께 소개해 주실 수 있나요?
+people-ask|role-baker|ko|제빵사 한 분을 소개해 주실 수 있나요?|저를 제빵사 한 분께 소개해 주실 수 있나요?
+people-ask|role-pilot|ko|조종사 한 분을 소개해 주실 수 있나요?|저를 조종사 한 분께 소개해 주실 수 있나요?
+people-ask|role-firefighter|ko|소방관 한 분을 소개해 주실 수 있나요?|저를 소방관 한 분께 소개해 주실 수 있나요?
+people-ask|role-dentist|ko|치과 의사 한 분을 소개해 주실 수 있나요?|저를 치과 의사 한 분께 소개해 주실 수 있나요?
+people-ask|role-police|ko|경찰관 한 분을 소개해 주실 수 있나요?|저를 경찰관 한 분께 소개해 주실 수 있나요?
+people-ask|role-writer|ko|작가 한 분을 소개해 주실 수 있나요?|저를 작가 한 분께 소개해 주실 수 있나요?
+people-ask|role-actor|ko|배우 한 분을 소개해 주실 수 있나요?|저를 배우 한 분께 소개해 주실 수 있나요?
+people-ask|role-musician|ko|음악가 한 분을 소개해 주실 수 있나요?|저를 음악가 한 분께 소개해 주실 수 있나요?
+people-ask|role-mechanic|ko|정비사 한 분을 소개해 주실 수 있나요?|저를 정비사 한 분께 소개해 주실 수 있나요?
+people-ask|role-vet|ko|수의사 한 분을 소개해 주실 수 있나요?|저를 수의사 한 분께 소개해 주실 수 있나요?
+people-ask|role-librarian|ko|사서 한 분을 소개해 주실 수 있나요?|저를 사서 한 분께 소개해 주실 수 있나요?
+people-ask|role-reporter|ko|기자 한 분을 소개해 주실 수 있나요?|저를 기자 한 분께 소개해 주실 수 있나요?
+people-ask|role-scientist|ko|과학자 한 분을 소개해 주실 수 있나요?|저를 과학자 한 분께 소개해 주실 수 있나요?
+people-ask|role-photographer|ko|사진작가 한 분을 소개해 주실 수 있나요?|저를 사진작가 한 분께 소개해 주실 수 있나요?
+people-ask|role-barista|ko|바리스타 한 분을 소개해 주실 수 있나요?|저를 바리스타 한 분께 소개해 주실 수 있나요?
+people-ask|role-carpenter|ko|목수 한 분을 소개해 주실 수 있나요?|저를 목수 한 분께 소개해 주실 수 있나요?
+people-ask|role-mail|ko|우편 집배원 한 분을 소개해 주실 수 있나요?|저를 우편 집배원 한 분께 소개해 주실 수 있나요?
+people-ask|role-guide|ko|관광 안내원 한 분을 소개해 주실 수 있나요?|저를 관광 안내원 한 분께 소개해 주실 수 있나요?
+people-ask|role-chef|ko|셰프 한 분을 소개해 주실 수 있나요?|저를 셰프 한 분께 소개해 주실 수 있나요?
+people-ask|role-coach|ko|농구 코치 한 분을 소개해 주실 수 있나요?|저를 농구 코치 한 분께 소개해 주실 수 있나요?
+people-ask|role-builder|ko|건설 노동자 한 분을 소개해 주실 수 있나요?|저를 건설 노동자 한 분께 소개해 주실 수 있나요?
+people-ask|role-engineer|ko|엔지니어 한 분을 소개해 주실 수 있나요?|저를 엔지니어 한 분께 소개해 주실 수 있나요?
+people-ask|role-architect|ko|건축가 한 분을 소개해 주실 수 있나요?|저를 건축가 한 분께 소개해 주실 수 있나요?
+people-ask|role-plumber|ko|배관공 한 분을 소개해 주실 수 있나요?|저를 배관공 한 분께 소개해 주실 수 있나요?
+people-ask|role-designer|ko|패션 디자이너 한 분을 소개해 주실 수 있나요?|저를 패션 디자이너 한 분께 소개해 주실 수 있나요?
+people-ask|role-lawyer|ko|변호사 한 분을 소개해 주실 수 있나요?|저를 변호사 한 분께 소개해 주실 수 있나요?
+people-ask|role-attendant|ko|항공 승무원 한 분을 소개해 주실 수 있나요?|저를 항공 승무원 한 분께 소개해 주실 수 있나요?
+people-ask|role-salon|ko|미용사 한 분을 소개해 주실 수 있나요?|저를 미용사 한 분께 소개해 주실 수 있나요?
+people-ask|role-sales|ko|영업 담당자 한 분을 소개해 주실 수 있나요?|저를 영업 담당자 한 분께 소개해 주실 수 있나요?
+people-ask|role-accountant|ko|회계사 한 분을 소개해 주실 수 있나요?|저를 회계사 한 분께 소개해 주실 수 있나요?
+people-ask|role-developer|ko|소프트웨어 개발자 한 분을 소개해 주실 수 있나요?|저를 소프트웨어 개발자 한 분께 소개해 주실 수 있나요?
+people-ask|role-editor|ko|편집자 한 분을 소개해 주실 수 있나요?|저를 편집자 한 분께 소개해 주실 수 있나요?
+people-ask|role-assistant|ko|사무 보조원 한 분을 소개해 주실 수 있나요?|저를 사무 보조원 한 분께 소개해 주실 수 있나요?
+people-ask|role-receptionist|ko|접수 담당자 한 분을 소개해 주실 수 있나요?|저를 접수 담당자 한 분께 소개해 주실 수 있나요?
+people-since|role-teacher role-doctor role-nurse role-farmer role-cook role-artist role-singer role-driver role-baker role-pilot role-firefighter role-dentist role-police role-writer role-actor role-musician role-mechanic role-vet role-librarian role-reporter role-scientist role-photographer role-barista role-carpenter role-mail role-guide role-chef role-coach role-builder role-engineer role-architect role-plumber role-designer role-lawyer role-attendant role-salon role-sales role-accountant role-developer role-editor role-assistant role-receptionist|ko|제가 어렸을 때부터 그분은|그는 제가 어렸을 때부터
+people-surprise|role-teacher role-doctor role-nurse role-farmer role-cook role-artist role-singer role-driver role-baker role-pilot role-firefighter role-dentist role-police role-writer role-actor role-musician role-mechanic role-vet role-librarian role-reporter role-scientist role-photographer role-barista role-carpenter role-mail role-guide role-chef role-coach role-builder role-engineer role-architect role-plumber role-designer role-lawyer role-attendant role-salon role-sales role-accountant role-developer role-editor role-assistant role-receptionist|ko|그분이 제게|그녀가 제게 자신이

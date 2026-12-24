@@ -2,23 +2,23 @@
 people-like|2|0|전치사|like {en}|{k}처럼|여기서 like는 누구와 비슷한지 표현하는 전치사예요.
 people-iam|3|0|be동사|I'm {en}.|저는 {k:이에요}.|직업을 소개할 때 I am 뒤에 a나 an과 함께 한 사람을 나타내는 직업 이름을 넣어요.||I am {en}.
 people-are|3|0|의문문|Are you {en}?|{k:이에요}?|상대방의 직업을 물을 때 be동사 are를 you 앞으로 옮겨요.
-people-aunt|3|1|관사|My aunt is {en}.|우리 이모는 {k:이에요}.|여기서 aunt는 이모라는 뜻이에요. 한 사람의 직업을 말할 때 직업 이름 앞에 관사를 붙여요.
+people-aunt|3|1|관사|My aunt is {en}.|우리 이모는 {k:이에요}.|aunt는 부모님의 여자 형제 등을 가리켜요. 여기서는 이모로 옮겼어요. 한 사람의 직업을 말할 때는 직업 앞에 a나 an을 붙여요.
 people-want|4|1|부정사|I want to be {en}.|저는 {k:이} 되고 싶어요.|want to be 뒤에 직업을 넣으면 장래 희망을 말할 수 있어요.||I'd like to be {en}.
-people-know|4|1|의문문|Do you know {en}?|아는 {k:이} 있으세요?|일반동사 know가 들어간 질문은 Do you로 시작해요.
+people-know|4|1|일반동사 의문문|Do you know {en}?|아는 {k:이} 있으세요?|일반동사 know가 들어간 질문은 Do you로 시작해요.
 people-chat|4|1|과거 시제|We talked to {en} today.|오늘 우리는 {k:과} 이야기를 나눴어요.|talked to 다음에 이야기를 나눈 사람을 말해요.||We spoke to {en} today.
 people-next|4|1|전치사|I sat beside {en}.|{k} 옆에 앉았어요.|sat은 sit의 과거형이에요. beside 뒤에 누구의 옆인지 덧붙여요.||I sat next to {en}.
 people-neighbor|4|1|be동사|Our new neighbor is {en}.|새로 이사 온 이웃은 {k:이에요}.|한 명의 이웃을 소개하므로 be동사 is를 써요.
-people-twenty|5|2|과거 시제|My sister became {en} at thirty.|우리 언니는 서른 살에 {k:이} 됐어요.|become의 과거형은 became이에요. at 뒤에 숫자를 붙여 나이를 나타내요.||My sister became {en} at the age of thirty.
-people-ask|5|2|요청 표현|Could you introduce me to {en}?|{k} 한 분을 소개해 주실 수 있나요?|introduce me to로 나를 누구에게 소개해 달라고 부탁해요. introduce 뒤에 소개받는 나를 먼저 넣어요.
-people-reading|5|2|현재진행형|We're reading a story about {en}.|우리는 {k}에 관한 이야기를 읽고 있어요.|지금 읽는 중이므로 are reading을 써요. about 뒤에는 이야기의 주인공을 넣어요.||We are reading a story about {en}.
+people-twenty|5|2|과거 시제|My sister became {en} at thirty.|우리 언니는 서른 살에 {k:이} 됐어요.|became은 become의 과거형이에요. at thirty와 at the age of thirty는 모두 ‘서른 살에’라는 뜻이에요.||My sister became {en} at the age of thirty.
+people-ask|5|2|정중한 부탁|Could you introduce me to {en}?|{k} 한 분을 소개해 주실 수 있나요?|introduce A to B는 ‘A를 B에게 소개하다’예요. 여기서 me가 A이므로 저를 상대방에게 소개해 달라는 부탁이에요.
+people-reading|5|2|현재진행형|We're reading a story about {en}.|우리는 {k}에 관한 이야기를 읽고 있어요.|We’re는 We are를 줄인 말이에요. are reading은 ‘읽고 있다’이고 about 뒤에 누구에 관한 이야기인지 덧붙여요.||We are reading a story about {en}.
 people-train|5|2|전치사|I met {en} on the train yesterday.|어제 기차에서 {k} 한 분을 만났어요.|기차나 버스에 타고 있을 때는 보통 전치사 on을 써요.
-people-imagine|5|2|명령문|Tell me about your work as {en}.|{k:으로} 어떤 일을 하는지 알려 주세요.|as는 어떤 자격이나 역할로 일하는지 나타내요. Tell me about은 소개를 청하는 표현이에요.
+people-imagine|5|2|명령문|Tell me about your work as {en}.|{k:으로} 어떤 일을 하는지 알려 주세요.|Tell me about은 ‘~에 대해 알려 주세요’라는 뜻이에요. work as 뒤에 직업을 써서 어떤 일을 하는지 말해요.
 people-still|5|2|부사|Do you still work as {en}?|아직도 {k:으로} 일하세요?|still은 일이 지금까지 계속된다는 뜻이에요. 여기서는 주어와 일반동사 사이에 놓아요.
 people-since|6|2|현재완료|He's been {en} since I was a kid.|제가 어렸을 때부터 그분은 {k:으로} 일해 왔어요.|He's been은 He has been을 줄인 말이에요. since 뒤에는 시작 시점을 나타내는 절이 와요.||He has been {en} since I was a child.
-people-why|6|2|간접의문문|Can I ask why you became {en}?|왜 {k:이} 되셨는지 여쭤봐도 될까요?|why를 문장 안에 넣을 때는 why did you become 대신 why you became이라고 해요.
+people-why|6|2|간접의문문|Can I ask why you became {en}?|왜 {k:이} 되셨는지 여쭤봐도 될까요?|Can I ask는 ‘여쭤봐도 될까요?’라는 표현이에요. 이유를 묻는 부분은 why you became처럼 why 뒤에 주어와 동사를 써요.
 people-think|6|3|동명사|Have you ever thought about becoming {en}?|{k:이} 되는 걸 생각해 본 적 있나요?|think about에서 about은 전치사이므로 뒤에 동사를 넣을 때는 becoming처럼 동명사를 써요.||Have you ever considered becoming {en}?
 people-day|6|3|명사절|I'd love to know what it's like to be {en}.|{k:으로} 일하는 건 어떤지 정말 궁금해요.|what it's like는 실제로 어떤 느낌이나 경험인지 묻는 표현이에요.
-people-surprise|6|2|시간 부사절|I was surprised when she told me she was {en}.|그분이 제게 {k:이라고} 했을 때 놀랐어요.|tell 뒤에 말을 들은 사람 me를 넣고 그 뒤에 말한 내용을 이어 붙여요.
+people-surprise|6|2|시간 부사절|I was surprised when she told me she was {en}.|그분이 제게 {k:이라고} 했을 때 놀랐어요.|첫 번째 she는 말한 사람이고 다음 she도 여기서는 같은 사람이에요. told me 다음에 그 사람이 한 말을 이어 붙여요.
 people-job|6|3|관계절|The person who showed us around used to be {en}.|우리를 안내해 준 분은 예전에 {k:으로} 일했어요.|who showed us around는 사람을 꾸미고 used to be는 과거의 직업을 설명해요.
 people-choice|7|3|간접의문문|When you decided to become {en},~did you have any idea~how much work it would take?|{k:이} 되기로 했을 때 얼마나 많은 노력이 필요할지 짐작하셨나요?|did you have any idea로 짐작하고 있었는지 묻고 how much work 뒤에는 평서문 어순을 써요.|{k:이} 되기로 했을 때~짐작이라도 했는가~얼마나 많은 수고가 들지
 people-shadow|7|3|동명사|For a school project,~we spent an afternoon with {en}~learning how the job has changed over the years.|학교 과제 때문에 {k:과} 오후 시간을 보내며 그 일이 세월이 흐르는 동안 어떻게 달라졌는지 알아봤어요.|spend time doing은 시간을 내서 무슨 일을 했다는 뜻이에요. 여기서는 그 사이에 누구와 있었는지 덧붙였어요.|학교 과제를 위해~우리는 {k:과} 한나절을 보냈다~그 일이 수년에 걸쳐 어떻게 바뀌었는지 배우며

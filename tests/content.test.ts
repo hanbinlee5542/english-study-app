@@ -914,11 +914,15 @@ it('F04 distinguishes actions, destinations, takeout and past habits without hid
   expect(links.some(l=>!l.grammar&&l.item.en===verb),line).toBe(true)
   expect(links.some(l=>l.item.en==='to'&&!l.grammar),line).toBe(false)
  }
- for(const line of ['I bike to work.','I go to school.','We drove to the airport.','Access to clean water matters.','I listen to music.','We read it from start to finish.']){
+ for(const line of ['I bike to work.','I go to school.','We drove to the airport.','Access to fresh food matters.','I listen to music.','We read it from start to finish.']){
   const links=inspect(line)
   expect(links.some(l=>!l.grammar&&l.item.en==='to'),line).toBe(true)
   expect(links.some(l=>l.grammar==='부정사'),line).toBe(false)
  }
+ // The fixed reading of “Access to” covers the preposition. Keep checking
+ // that “clean” after it is an adjective and no infinitive appears.
+ expect(grammar('Access to clean water matters.')).toEqual([])
+ expect(inspect('Access to clean water matters.').find(l=>l.token==='clean')?.item.pos).toBe('형용사')
  expect(grammar('Are we allowed to park here?')).toEqual([['Are we allowed','수동태'],['to park','부정사']])
  expect(grammar('I used to drive.')).toEqual([['used to drive','예전의 습관과 상태']])
  expect(grammar('My father used to live here.')).toEqual([['used to live','예전의 습관과 상태']])

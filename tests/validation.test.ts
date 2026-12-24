@@ -849,3 +849,40 @@ it('keeps the old restaurant question with its own grammar and checks corrected 
  expect(siblings.filter(i=>/tried trying|try to try|restaurants after dinner/i.test(i.en))).toEqual([])
  expect(siblings.filter(i=>/봐 본|사람 아는 분/.test(i.ko))).toEqual([])
 })
+it('shows the recipient and the person being introduced in all 42 A2 workplace requests',()=>{
+ const people=entries.filter(i=>i.pattern==='people-ask'&&i.grade===2)
+ expect(people).toHaveLength(42)
+ for(const item of people){
+  expect(item.ko).toMatch(/^저를 .+ 한 분께 소개해 주실 수 있나요\?$/)
+  expect(item.grammar).toBe('정중한 부탁')
+  const links=wordLinks(item)
+  expect(links.find(l=>l.token==='me')?.usage?.gloss).toBe('저를')
+  expect(links.find(l=>l.token==='to')?.usage?.gloss).toBe('~에게')
+ }
+ const drill=(key:string)=>units.get('drill:'+key+'|')!
+ const intro=drill('people-ask:role-accountant')
+ expect(askedItem(intro,{...question(intro,'write',baseItems),edition:undefined}).ko).toBe('회계사 한 분을 소개해 주실 수 있나요?')
+ const train=drill('people-train:role-teacher')
+ expect(wordLinks(train).find(l=>l.token==='on')?.usage?.gloss).toBe('~에서')
+ const age=drill('people-twenty:role-doctor')
+ expect(sentenceReading(age,age.alt![0]).notes).toContainEqual({short:'at the age of thirty',long:'서른 살에'})
+})
+it('preserves topic and occupation readings in full forms and alternative expressions',()=>{
+ const examples=entries.filter(i=>i.grade===2&&i.pattern&&['people-reading','debate-subject','debate-suggest'].includes(i.pattern))
+ expect(examples).toHaveLength(56)
+ for(const item of examples){
+  const read=sentenceReading(item,item.alt![0])
+  expect(read.links.filter(l=>l.ambiguous).map(l=>l.token),item.id).toEqual([])
+  expect(read.links.find(l=>l.token==='about')?.item.ko).toBe('관하여')
+  if(item.pattern==='people-reading')expect(read.links.find(l=>l.token==='reading')?.item.ko).toBe('읽다')
+  if(item.slot==='role-mail'){
+   expect(read.notes).toContainEqual({short:'mail carrier',long:'우편 집배원'})
+   expect(read.links.some(l=>l.item.ko==='운송 업체')).toBe(false)
+  }
+ }
+ const water=units.get('drill:debate-matters:clean-water|')!
+ expect(water.ko).toBe('깨끗한 물을 쓸 수 있는 환경은 중요해요.')
+ expect(sentenceReading(water,water.en).notes).toContainEqual({short:'Access to',long:'~을 이용할 수 있는 여건'})
+ const debate=units.get('drill:debate-last:school-safety|')!
+ expect(sentenceReading(debate,debate.en).notes).toContainEqual({short:'over lunch',long:'점심을 먹으면서'})
+})

@@ -8,7 +8,6 @@ class|class|수업|study-notes campus-print campus-enroll fit-zumba
 cough|cough|기침|symptom-cough
 fish|fish|생선|fish-taco
 guided|guided|안내가 있는|book-mountain
-mail|mail|우편|role-mail
 room|room|방|book-pets book-quiet book-single book-access work-hall campus-book
 officer|officer|경찰관|role-police
 transfer|transfer|이동 서비스|book-transfer

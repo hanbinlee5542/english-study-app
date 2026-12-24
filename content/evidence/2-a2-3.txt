@@ -229,7 +229,7 @@ base-cleaner|청소부|oBiOVZjyOwtpaNar
 base-cleaner|세제|KNR7WRdwNroWGWRz
 base-cleaner|청소기|nQHDexqMzn-J_0rI
 base-cleaner|세탁소|c25UFTwHlfZQ15SR
-base-assistant|조수|MkBGRlI24vsyxXr-
+base-assistant|조수|fZaHbhD6B7vxtlqD
 base-staff|직원|0EiWg_2lY33iSPzL
 base-employee|직원|TOMgeEMAXaZkZrbc
 base-employer|고용주|RaROjZyh-o1d4bNV

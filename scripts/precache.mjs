@@ -3,6 +3,8 @@ import { createHash } from 'node:crypto'
 const files=(await readdir('dist',{recursive:true,withFileTypes:true}))
 .filter(e=>e.isFile() && e.name!=='sw.js' && !e.name.endsWith('.map'))
 .map(e=>'./'+(e.parentPath+'/'+e.name).replaceAll('\\','/').replace(/^dist\//,'')).sort()
+// The human-readable export is redundant on the device.
+.filter(file=>file!=='./data/words.tsv')
 const hash=createHash('sha256')
 const manifest={}
 let bytes=0

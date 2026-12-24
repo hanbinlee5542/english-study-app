@@ -29,7 +29,7 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 - [attribute](https://dictionary.cambridge.org/pronunciation/english/attribute)는 명사와 동사의 미국식 강세를 따로 확인했다.
 - 합성어의 강세를 보완할 때 [Cambridge의 self-doubt](https://dictionary.cambridge.org/pronunciation/english/self-doubt)와 [self-critical](https://dictionary.cambridge.org/us/pronunciation/english/self-critical)의 미국식 발음을 확인했다. [extrajudicial](https://dictionary.cambridge.org/pronunciation/english/extrajudicial)의 발음과 [convict](https://dictionary.cambridge.org/pronunciation/english/convict), [advocate](https://dictionary.cambridge.org/pronunciation/english/advocate)의 품사별 발음을 반영했다. [dishearten](https://dictionary.cambridge.org/us/pronunciation/english/dishearten)과 [inconsolable](https://www.ingles.com/pronunciacion/inconsolable)의 발음도 참고했다. 앱에서는 다른 단어와 같은 방식으로 간략히 표기한다.
 - 미국식 발음은 `cmu-pronouncing-dictionary`의 CMUdict 기호를 IPA로 변환하고 `content/pronunciation.txt` 및 뜻별 표기로 보정한다. 강세와 음절 위치는 근사값이다. 원자료 고지와 이용 조건은 [패키지별 고지](../public/licenses/packages.txt)에 포함한다.
-- 빌드에서 `public/data/words.tsv`와 [수량 보고서](../public/data/lexicon.json)를 다시 생성한다. 철자 수, 활용형을 합친 표제어 수, 등급별 수, 발음 누락 수를 구분한다.
+- 빌드에서 `public/data/words.tsv`와 압축본 `public/data/words.bin`, [수량 보고서](../public/data/lexicon.json)를 다시 생성한다. 철자 수, 활용형을 합친 표제어 수, 등급별 수, 발음 누락 수를 구분한다. 앱과 오프라인 설치에는 압축본만 내려받고 검수용 TSV는 제외한다. 테스트에서 압축을 푼 문자열이 원본과 같은지 확인한다.
 
 ### 단어 뜻이 늘어날 때의 기록 호환성
 

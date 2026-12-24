@@ -25,7 +25,7 @@ test('D01, D06 — skip stalled materials, study from the bundled set, then retr
   const skip = page.getByRole('button', { name: '기본 자료로 먼저 시작하기' })
   await expect(skip).toBeVisible({ timeout: 8000 })
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
-  expect(watched.sort()).toEqual(['/data/lessons.bin', '/data/words.tsv'])
+  expect(watched.sort()).toEqual(['/data/lessons.bin', '/data/words.bin'])
   await page.screenshot({ path: '.local/loading320.png', animations: 'disabled' })
   await skip.click()
   await expect(page.locator('.warning')).toContainText('확장 어휘, 문장 연습 자료 없이 시작했어요.')
@@ -45,7 +45,7 @@ test('D01 — malformed content returned with HTTP 200 does not corrupt the lear
 }) => {
   const errors: string[] = []
   page.on('pageerror', (e) => errors.push(e.message))
-  await page.route('**/data/words.tsv', (route) =>
+  await page.route('**/data/words.bin', (route) =>
     route.fulfill({ contentType: 'text/html', body: '<html>not a word list</html>' }),
   )
   await page.goto('/')

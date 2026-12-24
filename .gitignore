@@ -13,5 +13,6 @@ coverage/
 *.tsbuildinfo
 .DS_Store
 /public/data/lessons.bin
+/public/data/words.bin
 # Private planning notes
 /01_서비스기획과_화면설계.md

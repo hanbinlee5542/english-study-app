@@ -8,21 +8,24 @@ export async function prepareLessons(signal: AbortSignal) {
   const asset = async (name: string) => {
     const response = await fetch('./data/' + name, { signal })
     if (!response.ok) throw Error('자료를 받지 못했어요.')
-    return response
+    const buffer = await response.arrayBuffer()
+    if (signal.aborted) throw signal.reason
+    return new Uint8Array(buffer)
   }
   const cancelled = new Promise<never>((_, reject) => {
     if (signal.aborted) reject(signal.reason)
     else signal.addEventListener('abort', () => reject(signal.reason), { once: true })
   })
+  const decoder = import('./lessons')
   const [words, lessons] = await Promise.allSettled([
-    Promise.race([asset('words.tsv').then((response) => response.text()), cancelled]),
     Promise.race([
-      Promise.all([
-        asset('lessons.bin').then((response) => response.arrayBuffer()),
-        import('./lessons'),
-      ]).then(([buffer, module]) => {
+      Promise.all([asset('words.bin'), decoder]).then(([bytes, module]) => module.decodeTextPack(bytes)),
+      cancelled,
+    ]),
+    Promise.race([
+      Promise.all([asset('lessons.bin'), decoder]).then(([bytes, module]) => {
         if (signal.aborted) throw signal.reason
-        return module.decodeLessons(new Uint8Array(buffer))
+        return module.decodeLessons(bytes)
       }),
       cancelled,
     ]),

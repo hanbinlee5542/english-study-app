@@ -317,6 +317,8 @@ test('D03 — only a missing function falls back to the original exchange',async
 })
 
 test('A06 — copy only learning content to a different account, preserve independent edits and history',async({page,browser})=>{
+ // Two independent profiles, two full reloads and two round trips to the mock.
+ test.setTimeout(60000)
  const {readFile}=await import('node:fs/promises')
  const {question}=await import('../src/domain/plan')
  const {begin,setSession,submit,edit,finish}=await import('../src/domain/session')
@@ -428,7 +430,7 @@ test('D02 — sign-in during guest startup respects a decision to keep guest not
   await install(other)
   let release!:()=>void
   const slow=new Promise<void>(resolve=>{release=resolve})
-  await other.route('**/data/words.tsv',async route=>{
+  await other.route('**/data/words.bin',async route=>{
     await slow
     await route.continue().catch(()=>{})
   })

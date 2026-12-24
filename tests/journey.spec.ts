@@ -201,9 +201,12 @@ test('D01, D06 — verify the installed pack, repair a missing asset and reopen 
  const removed=await page.evaluate(async()=>{
    const key=(await caches.keys()).find(k=>k.startsWith('dayling:'))
    if(!key)return false
-   return (await caches.open(key)).delete('./data/lessons.bin')
+   const cache=await caches.open(key)
+   const packed=!!(await cache.match('./data/words.bin'))
+   const exportCopy=!!(await cache.match('./data/words.tsv'))
+   return {packed,exportCopy,deleted:await cache.delete('./data/lessons.bin')}
  })
- expect(removed).toBe(true)
+ expect(removed).toEqual({packed:true,exportCopy:false,deleted:true})
  await context.setOffline(true)
  await button(page,'설정').click()
  await expect(status).toContainText('학습 자료 1개가 기기에 없어요.')

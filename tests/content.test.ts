@@ -2,7 +2,7 @@ import {expect,it} from 'vitest'
 import {readdirSync,readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 import {limits} from '../scripts/drafts'
 import {grammarIndex,grammar,grammarFor,searchGrammar,wordTopics} from '../src/content/grammar'
-import {decodeLessons} from '../src/content/lessons'
+import {decodeLessons,decodeTextPack} from '../src/content/lessons'
 import {baseItems,loadLexicon,loadLessons,spellings} from '../src/content/bank'
 import {emptyMeta,itemSchema,initialConfig,initialProfile,levels,profileSchema,type Item,type Profile} from '../src/domain/model'
 import {filterItems,question,plan} from '../src/domain/plan'
@@ -26,8 +26,22 @@ import {blankPrompt,fitsBlank} from '../src/domain/blank'
 import {asWords,solutions,check,descriptionExamples,imageConcepts,normalize,closestExample} from '../src/domain/grade'
 import {exampleRuns,hintsFor,maskedExample} from '../src/domain/hints'
 
-loadLexicon(readFileSync('public/data/words.tsv','utf8'))
+const wordPack=readFileSync('public/data/words.bin')
+const decodedWords=decodeTextPack(wordPack)
+loadLexicon(decodedWords)
 loadLessons(decodeLessons(readFileSync('public/data/lessons.bin')))
+
+it('D01, C01 opens the complete vocabulary from the smaller offline pack',()=>{
+ const source=readFileSync('public/data/words.tsv')
+ expect(decodedWords).toBe(source.toString('utf8'))
+ expect(wordPack.byteLength).toBeLessThan(source.byteLength)
+ expect(()=>decodeTextPack(new Uint8Array(0))).toThrow()
+ expect(()=>decodeTextPack(new TextEncoder().encode('<html>loading</html>'))).toThrow()
+ const badSize=Buffer.from(wordPack)
+ badSize.writeUInt32LE(0xffffffff,badSize.length-4)
+ expect(()=>decodeTextPack(badSize)).toThrow()
+ expect(()=>decodeTextPack(wordPack.subarray(0,wordPack.length-10))).toThrow()
+})
 
 it('validates all content and stable IDs',()=>{
  const ids=new Set<string>()

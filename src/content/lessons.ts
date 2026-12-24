@@ -8,8 +8,19 @@ type Reading=[grade:number,topic:string,gloss:string,context:string,example:stri
 type Expression=[grade:number,topic:string,en:string,gloss:string,example:string,translation:string,tip:string,forms:string[],senses?:[string,string,Reading[]]]
 type Pack=[{version:number,frames:number,levels:number[],actions?:Record<string,[string,string?]>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
 
+// Check the declared size before allocating space, including when a host
+// returns its HTML error page with a success status.
+export function decodeTextPack(bytes:Uint8Array){
+ if(bytes.length<18||bytes[0]!==31||bytes[1]!==139)throw Error('자료 압축 형식 오류')
+ const size=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength).getUint32(bytes.length-4,true)
+ if(!size||size>32*1024*1024)throw Error('자료 크기 오류')
+ const plain=gunzipSync(bytes)
+ if(plain.byteLength!==size)throw Error('불완전한 학습 자료')
+ return new TextDecoder('utf-8',{fatal:true}).decode(plain)
+}
+
 export function decodeLessons(bytes:Uint8Array):Item[]{
- const [info,frames,rows,expressions=[],edited=[]]=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(gunzipSync(bytes))) as Pack
+ const [info,frames,rows,expressions=[],edited=[]]=JSON.parse(decodeTextPack(bytes)) as Pack
  if(info.version!==1||frames.length!==info.frames||rows.length!==info.levels.reduce((n,x)=>n+x,0))throw Error('문장 자료 버전 오류')
  const items=rows.map(([n,slot,topic,grade,english,ko,korean,alternatives])=>{
   const [pattern,level,grammar,tip,offset]=frames[n]

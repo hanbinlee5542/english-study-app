@@ -1,4 +1,5 @@
 import { dictionary } from 'cmu-pronouncing-dictionary'
+import { gzipSync } from 'node:zlib'
 import { readdir,readFile,writeFile,mkdir } from 'node:fs/promises'
 async function writeChanged(path,text){
  const prior=await readFile(path,'utf8').catch(()=>null)
@@ -232,7 +233,12 @@ if(duplicates.length){
 if(!process.argv.includes('--inspect')){
  await mkdir('public/data',{recursive:true})
  await writeChanged('public/data/lexicon.json',JSON.stringify(report,null,2)+'\n')
- await writeChanged('public/data/words.tsv',terms.map(row=>row.join('\t').trimEnd()).join('\n')+'\n')
+ const exported=terms.map(row=>row.join('\t').trimEnd()).join('\n')+'\n'
+ await writeChanged('public/data/words.tsv',exported)
+ const packed=gzipSync(exported,{level:7})
+ const target='public/data/words.bin'
+ const previous=await readFile(target).catch(()=>null)
+ if(!previous||!packed.equals(previous))await writeFile(target,packed)
  const licenses=[]
  for (const mod of ['react','react-dom','lucide-react','@fontsource-variable/plus-jakarta-sans','ts-fsrs','idb','fflate','zod','@supabase/supabase-js','cmu-pronouncing-dictionary']){
    const root='node_modules/'+mod+'/'

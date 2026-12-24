@@ -83,4 +83,4 @@ CMUdict에 발음이 여러 개 있는 경우 첫 항목이 학습 중인 품사
 
 그림 묘사에서 “I see a red car.”와 “The car is red.”는 같은 그림에 쓸 수 있다. 직접 영작은 제시한 한국어의 뜻에 맞게 별도로 등록된 답안만 자동으로 인정한다. 색깔 같은 요소를 말하지 않아도 자연스러운 묘사가 있으므로 핵심어 수로 채점하지 않는다. 등록한 표현과 다른 답은 학습자가 예문과 비교한다.
 
-개발 중 `pnpm dev`를 실행하고 별도 창에서 `node scripts/inspect.mjs artwork/rabbit/birds/branch 960`을 실행하면 세 장면의 대체 설명과 그림을 한 화면에 모아 확인할 수 있다. `pnpm run e2e tests/practice.spec.ts -g P11`은 320px 화면에서 입문 등급을 직접 선택해 3단계와 4단계 각 10문제를 풀고, 제출 뒤 해설과 새로고침 복원을 확인한다.
+개발 중 `pnpm dev`를 실행하고 별도 창에서 `node scripts/inspect.mjs artwork/rabbit/birds/branch 960`을 실행하면 세 장면의 대체 설명과 그림을 한 화면에 모아 확인할 수 있다. `pnpm run e2e tests/practice.spec.ts -g P11`은 320px 화면에서 Pre-A1, A1, A2, B1 등급을 직접 선택해 3단계와 4단계 각 10문제를 풀고, 제출 뒤 해설과 새로고침 복원을 확인한다.

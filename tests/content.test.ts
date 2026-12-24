@@ -148,7 +148,7 @@ it('P11 offers a named illustration, concept prompts and picture-only answers fo
  expect(items.map(i=>i.picture).sort()).toEqual(Object.keys(scenes).sort())
  expect(items.map(i=>i.picture).sort()).toEqual(Object.keys(artwork).sort())
  for(const level of [3,4]){
-  for(const grade of [0,1,2]){
+  for(const grade of [0,1,2,3]){
    const rows=filterItems(baseItems,{...initialConfig,level,grade,types:['describe']})
    expect(new Set(rows.map(i=>i.picture)).size,level+' / '+grade).toBeGreaterThanOrEqual(10)
   }

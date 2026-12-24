@@ -9,18 +9,19 @@ import {Rabbit,Birds,Branch} from './illustrations/FirstAnimals'
 import {Balloons,Pencil,Crayons,YellowFlower,Cap} from './illustrations/FirstObjects'
 import {RedCar,SteamTrain,Cottage,Airplane} from './illustrations/FirstTrips'
 import {BallUnderTable,CatOnBed,GreenBook,CupInBox,Eggs} from './illustrations/FirstHome'
-
 import {BoilingSoup,ChargingPhone,LadderAtWall,StrawberryBasket} from './illustrations/Everyday'
-
 import {FallingLeaves,MeltingSnowman} from './illustrations/Seasons'
-
 import {RingingBell,Launch,LaughingBaby} from './illustrations/Actions'
-
 import {SeaTurtle,CrabAndShells,RiverTent} from './illustrations/Coast'
-
 import {LeakingFaucet,CrackedScreen,OverflowingGlass,CandleFlame,ParcelScale} from './illustrations/Objects'
+import {HoveringHelicopter,DockingShip,PassportAndPass,HangingHelmet,AirportBelt} from './illustrations/Transit'
+import {EruptingVolcano,CrashingWaves,LightningTower,RooftopSolar,OrbitingSatellite} from './illustrations/Energy'
+import {HatchingChick,LeapingDeer,PenguinOnIce,CaterpillarLeaf,FloatingOtter} from './illustrations/Wildlife'
 
 export const artwork:Record<SceneName,ComponentType>={
+ hatching:HatchingChick,jumper:LeapingDeer,penguin:PenguinOnIce,caterpillar:CaterpillarLeaf,seaotter:FloatingOtter,
+ lava:EruptingVolcano,surf:CrashingWaves,bolt:LightningTower,solarroof:RooftopSolar,orbit:OrbitingSatellite,
+ heli:HoveringHelicopter,dockship:DockingShip,passes:PassportAndPass,cyclehelm:HangingHelmet,baggage:AirportBelt,
  spill:OverflowingGlass,flame:CandleFlame,weighbox:ParcelScale,
  tapleak:LeakingFaucet,damage:CrackedScreen,
  seaturtle:SeaTurtle,crab:CrabAndShells,rivertent:RiverTent,

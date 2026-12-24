@@ -402,7 +402,7 @@ test('P02 — compare a spelling mistake against the nearest accepted form',asyn
  await expect(page.locator('.letter-diff small')).toHaveText('6번째 · 빠진 글자 ‘n’')
  await page.screenshot({path:'.local/letter-diff320.png',animations:'disabled'})
 })
-for(const grade of [0,1,2])for(const level of [3,4])test('P11 — choose ten different scenes and answer them at 320px, level '+level+', grade '+grade,async({page})=>{
+for(const grade of [0,1,2,3])for(const level of [3,4])test('P11 — choose ten different scenes and answer them at 320px, level '+level+', grade '+grade,async({page})=>{
  await page.setViewportSize({width:320,height:670})
  await page.goto('/#learn')
  await page.getByRole('button',{name:new RegExp('^Lv. '+level+' ')}).click()

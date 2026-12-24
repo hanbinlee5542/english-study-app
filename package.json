@@ -20,6 +20,7 @@
     "beta:verify": "node scripts/beta-regression.mjs",
     "beta:status": "node scripts/beta-status.mjs",
     "beta:sites": "node scripts/check-beta-sites.mjs",
+    "test:gateway": "node scripts/check-beta-runtime.mjs",
     "test:beta": "playwright test --config=playwright.beta.config.ts",
     "typecheck": "tsc --noEmit"
   },

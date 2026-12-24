@@ -2,7 +2,7 @@ import {z} from 'zod'
 import {checkCounts,checkPlan,releasePlan} from './beta-policy.ts'
 import {releaseShape,type Release} from '../src/beta/release.ts'
 
-export const suites=['validation','unit','build','beta','pc','mobile','cloud'] as const
+export const suites=['validation','unit','build','gateway','beta','pc','mobile','cloud'] as const
 export const phones=['iphone-browser','iphone-installed','android-browser','android-installed'] as const
 export const realChecks=['check-https','beta-https','external-mail','invited-study','two-device-sync','operator','free-tier'] as const
 const sha=z.string().regex(/^[\da-f]{64}$/)

@@ -6,7 +6,7 @@ import {candidate,writeResult,decision,read} from './beta-candidate.mjs'
 
 const c=candidate()
 const selected=process.argv.slice(2)
-const commands={validation:'validation',unit:'test',build:'build',beta:'test:beta',pc:'e2e',mobile:'test:mobile',cloud:'test:cloud'}
+const commands={validation:'validation',unit:'test',build:'build',gateway:'test:gateway',beta:'test:beta',pc:'e2e',mobile:'test:mobile',cloud:'test:cloud'}
 const run=selected.length?selected:suites
 const failures=[]
 if(run.some(key=>!suites.includes(key)))throw Error('지정한 시험이 없어요.')

@@ -39,7 +39,9 @@ function asset(env:Environment,file:string){
 function post(env:Environment,path:string,body:unknown,auth?:string){
  const headers:Record<string,string>={'Content-Type':'application/json',apikey:env.PUBLISHABLE}
  if(auth)headers.Authorization=auth
- return fetch(env.API+path,{method:'POST',redirect:'error',headers,body:JSON.stringify(body),signal:AbortSignal.timeout(18000)})
+ // This Workers runtime supports manual redirects. Never forward a bearer
+ // token or email to a second destination. Both callers reject non-2xx.
+ return fetch(env.API+path,{method:'POST',redirect:'manual',headers,body:JSON.stringify(body),signal:AbortSignal.timeout(18000)})
 }
 async function readSmall(request:Request){
  if(!request.body||Number(request.headers.get('content-length'))>2048)return

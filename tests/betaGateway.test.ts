@@ -54,6 +54,7 @@ it('T03 forwards only same-origin code actions to a server-selected channel',asy
  let sent:unknown
  vi.stubGlobal('fetch',vi.fn(async(url:string,init:RequestInit)=>{
   expect(url).toBe(env.API+'/functions/v1/dayling-code')
+  expect(init.redirect).toBe('manual')
   sent=JSON.parse(String(init.body))
   return Response.json({challenge:id,extra:'discard'},{status:202})
  }))

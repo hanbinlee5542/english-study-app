@@ -47,8 +47,8 @@ export function writeResult(c,name,tests,log){
  const proof={candidate:c.localid,at:new Date().toISOString(),passed:true,tests,hash:hash(readFileSync(log))}
  writeFileSync(c.folder+'/'+name+'.json',JSON.stringify(proof,null,2))
 }
-export function decision(c){
- const {folder,source}=c
+export function receipts(c){
+ const {folder}=c
  const tracked=(keys,ext)=>Object.fromEntries(keys.flatMap(name=>{
   const file=folder+'/'+name+'.json',evidence=folder+'/'+name+ext
   if(!existsSync(file)||!existsSync(evidence))return []
@@ -58,5 +58,9 @@ export function decision(c){
  const plan=existsSync(folder+'/plan.json')?json(folder+'/plan.json'):{kind:'first',scope:'intro'}
  const live=existsSync(folder+'/live.json')?json(folder+'/live.json'):null
  const evidence={automatic:tracked(suites,'.log'),devices:tracked(phones,'.txt'),real:tracked(realChecks,'.txt')}
- return evaluate(source,evidence,plan,live)
+ return {evidence,plan,live}
+}
+export function decision(c){
+ const {evidence,plan,live}=receipts(c)
+ return evaluate(c.source,evidence,plan,live)
 }

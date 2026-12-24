@@ -6,6 +6,8 @@ const c=candidate()
 const picked=process.argv.slice(2)
 const sites=picked.length?picked:['check','beta']
 if(sites.some(name=>!['check','beta'].includes(name)))throw Error('확인할 수 없는 주소')
+// A failed or interrupted recheck must not reuse a previous passing receipt.
+for(const site of sites)writeFileSync(c.folder+'/'+site+'-https.json',JSON.stringify({candidate:c.localid,passed:false}))
 for(const site of sites){
  const origin='https://'+site+'.dayling-study.workers.dev'
  const hit=path=>fetch(origin+path,{cache:'no-store',redirect:'manual',signal:AbortSignal.timeout(15000)})

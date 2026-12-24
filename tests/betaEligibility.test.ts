@@ -1,6 +1,8 @@
 import {expect,it} from 'vitest'
 import {evaluate,realChecks,suites,phones,type Candidate} from '../scripts/beta-eligibility'
 import {gradeNames} from '../scripts/beta-policy'
+import {betaFixture} from './betaFixture'
+import {firstStatement} from '../scripts/beta-first'
 const intro={kind:'first',scope:'intro'}
 const localid='0'.repeat(64)
 const candidate:Candidate={
@@ -34,3 +36,49 @@ it('T01 requires affirmative evidence matching all builds, actual devices and li
  expect(evaluate({...candidate,preview:true},verified,intro,null).ready).toBe(false)
  expect(evaluate(candidate,verified,intro,{scope:'intro',commit:'f'.repeat(40)}).ready).toBe(false)
 })
+
+it('T01 T10 T12 keeps the beta closed without evidence, rejects stale cutovers and preserves records on pause',async()=>{
+ const pending={...verified,devices:{},real:{'check-https':proof,'beta-https':proof}}
+ const trial=firstStatement('trial',candidate,pending)
+ const publish=firstStatement('publish',candidate,verified)
+ const pause=firstStatement('save',candidate,null)
+ expect(()=>firstStatement('trial',candidate,{...pending,automatic:{}})).toThrow()
+ expect(()=>firstStatement('trial',candidate,{...pending,real:{}})).toThrow()
+ expect(()=>firstStatement('publish',candidate,pending)).toThrow()
+ const {db,set,enter,owner,tester,exchange,manage,person,access,value}=await betaFixture()
+ const apply=async(sql:string)=>{
+  await set('root')
+  return (await db.query<{action:string}>(sql)).rows.map(r=>r.action)
+ }
+ try{
+  expect(await apply(publish)).toEqual([])
+  expect(await apply(trial)).toEqual(['trial'])
+  expect(await apply(publish)).toEqual([])
+  await enter(owner)
+  const friend=person('participant@example.test')
+  expect((await manage('enroll',friend.name)).members[0].status).toBe('closed')
+  await enter(tester)
+  expect((await access(tester)).release).toEqual(candidate.release)
+  expect((await exchange(tester,{'attempts/example':{done:true}})).accepted).toBe(true)
+  const old={...candidate,localid:'e'.repeat(64)}
+  expect(await apply(publish.replaceAll(candidate.localid,old.localid))).toEqual([])
+  await db.exec(`update dayling_private.beta_settings set report=report||'{"quotaBlocked":true}'::jsonb`)
+  expect(await apply(publish)).toEqual([])
+  await db.exec(`update dayling_private.beta_settings set report=report-'quotaBlocked'`)
+  expect(await apply(publish)).toEqual(['publish'])
+  expect(await apply(publish)).toEqual([])
+  expect(await apply(trial)).toEqual([])
+  await enter(friend)
+  expect((await access(friend)).release).toEqual(candidate.release)
+  expect((await exchange(friend,{'meta/new':{memo:'saved'}})).accepted).toBe(true)
+  expect(await apply(pause.replaceAll(candidate.release.id,'d'.repeat(64)))).toEqual([])
+  expect(await apply(pause)).toEqual(['pause'])
+  expect(await apply(publish)).toEqual([])
+  expect(await value("(select count(*)::int from dayling_private.dayling_documents)")).toBe(2)
+  await set(friend)
+  expect((await access(friend)).allowed).toBe(false)
+  await expect(exchange(friend)).rejects.toThrow(/Beta access required/)
+  await set(owner)
+  expect((await manage()).members[0].status).toBe('closed')
+ }finally{await db.close()}
+},40000)

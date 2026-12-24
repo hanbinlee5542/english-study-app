@@ -80,7 +80,7 @@ export async function compile(entry,stem,scope,plugins=[],extra={}){
  // JSX transform together with the React runtime for both release bundles.
  process.env.NODE_ENV='production'
  const result=await build({
-  ...defaults,mode:'production',oxc:{jsx:{development:false}},base:'./',plugins,define:{'import.meta.env.DAYLING_SCOPE':JSON.stringify(scope),
+  ...defaults,mode:'production',oxc:{jsx:{development:false}},base:'./',plugins,define:{__DAYLING_SCOPE__:JSON.stringify(scope),
    'process.env.NODE_ENV':JSON.stringify('production'),...extra},
   build:{target:'es2022',write:false,minify:true,sourcemap:false,cssCodeSplit:false,
    lib:{entry,formats:['es'],fileName:()=>stem+'.js',cssFileName:stem},

@@ -41,14 +41,15 @@ function Brand(){
  return <a className="brand" href="#home"><img src="./mark.svg" alt="" width={36} height={36}/>Dayling</a>
 }
 function Shell({children}:{children:ReactNode}){
- const {route,profile,go,setOverlay,time,online,cloud,temporary,saveError,active,progress}=useApp()
+ const {route,view,profile,go,setOverlay,time,online,cloud,temporary,saveError,active,progress}=useApp()
+ const review=route.page==='review'?route.id:view.review
  const navigation=useBarHeight<HTMLElement>('--rail-height')
  const firstVisit=route.page==='home'&&profile.prefs.assessed===null&&profile.prefs.config.grade===null&&!active.length&&!progress.all.length
  const standalone=window.matchMedia('(display-mode: standalone)').matches
  return <div className="shell">
   <aside className="rail" ref={navigation}>
     <Brand/>
-    <nav aria-label="주 메뉴">{pages.map(({route:r,name,icon:Icon})=><a href={'#'+r} key={r} aria-current={route.page===r?'page':undefined}>
+    <nav aria-label="주 메뉴">{pages.map(({route:r,name,icon:Icon})=><a href={'#'+r+(r==='review'&&review?'/'+review:'')} key={r} aria-current={route.page===r?'page':undefined}>
       <Icon size={22} strokeWidth={route.page===r?2.45:2.05}/><span>{name}</span>
     </a>)}</nav>
     <div className="rail-bottom">
@@ -150,7 +151,7 @@ class PageBoundary extends Component<{children:ReactNode},{failed:boolean}>{
  render(){return this.state.failed?<PageRecovery/>:this.props.children}
 }
 function App(){
- const {route,message,overlay,saveError,profile,go,retrySave,flush,temporary,cloud}=useApp()
+ const {route,view,message,overlay,saveError,profile,go,retrySave,flush,temporary,cloud}=useApp()
  useEffect(()=>{document.title=titles[route.page]+' · Dayling'},[route.page])
  const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words key={route.id}/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards key="cards"/>,player:<Cards key="player"/>}
  const content=pagesMap[route.page]
@@ -161,7 +162,7 @@ function App(){
  {!!missingContent.length&&<div className="warning" role="status">{missingContent.join(', ')} 자료{skipped?' 없이 시작했어요.':'를 받지 못했어요.'} 다시 시도하면 저장 후 새로고침해요. <button disabled={temporary||saveError} onClick={()=>void flush().then(()=>location.reload()).catch(()=>{})}>다시 시도</button></div>}
  {route.page!=='settings'&&!saveError&&!!Object.keys(profile.conflicts).length&&<div className="warning" role="status">서로 다르게 편집한 기록을 보관했어요. <button onClick={()=>go('settings','account')}>사본 비교</button></div>}
  {saveError&&<div className="warning" role="alert">기기에 저장하지 못했어요. 나가기 전에 저장 공간을 확보하거나 백업해 주세요. <button onClick={()=>void retrySave().catch(()=>{})}>다시 저장</button> <button onClick={()=>downloadFile(JSON.stringify(profile),'dayling.json')}>기록 백업</button></div>}
- <PageBoundary key={route.page}>
+ <PageBoundary key={route.page+'-'+view.generation}>
  <Suspense fallback={<div className="center" role="status">학습 자료를 준비하고 있어요.</div>}>
  {['study','result','cards','player'].includes(route.page)?content:<Shell>{content}</Shell>}
  </Suspense>

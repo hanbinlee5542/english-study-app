@@ -1,4 +1,5 @@
 import {createContext, useCallback, useContext, useEffect, useMemo, useLayoutEffect, useRef, useState, type ReactNode} from 'react'
+import type {ReadingPoint} from './ui/listView'
 import {baseItems,createLibrary} from './content/bank'
 import {type Prefs,type Item,type Meta,type Config,type Session,uid} from './domain/model'
 import {creditTime,StudyClock,type TimeTarget} from './domain/activity'
@@ -84,6 +85,8 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
  }
  const timerKey=useRef(uid())
  const generation=epoch.current
+ // A reset, a replaced backup or a different account starts a new visit.
+ const view=useMemo(()=>({generation,fields:new Map<string,unknown>(),positions:new Map<string,ReadingPoint>(),review:''}),[generation,account.id])
  const tick=useCallback((days:Record<string,number>,target?:TimeTarget)=>{
   if(generation!==epoch.current)return
   update(p=>creditTime(p,timerKey.current,days,target))
@@ -132,7 +135,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
     return ()=>clearTimeout(id)
    }
  },[message])
- return {route,profile,update,replace,flush,importRecords,retrySave,changePrefs,changeMeta,toggleSave,items,bank,progress,active,start,diagnose,go,
+ return {route,view,profile,update,replace,flush,importRecords,retrySave,changePrefs,changeMeta,toggleSave,items,bank,progress,active,start,diagnose,go,
   notify,notifyStored,overlay,setOverlay,time,online,openList,openFolder,playlist,tick,message,saveError,cloud,temporary}
 }
 type Controller=ReturnType<typeof useController>

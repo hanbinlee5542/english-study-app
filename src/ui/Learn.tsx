@@ -11,6 +11,7 @@ import {filterItems,plan,recommendedTypes,typesForLevel,useable} from '../domain
 import {suggestChanges,type Suggestion} from '../domain/suggestions'
 import { Toggle } from './primitives'
 import {useBarHeight} from './barHeight'
+import {useListField,useListScroll} from './listView'
 const ImportDialog=lazy(()=>import('./Import').then(m=>({default:m.ImportDialog})))
 
 export function Learn(){
@@ -28,7 +29,8 @@ export function Learn(){
   observer.observe(panel)
   return ()=>observer.disconnect()
  },[])
- const [open,setOpen]=useState(route.id==='settings')
+ useListScroll()
+ const [open,setOpen]=useListField('advanced',route.id==='settings')
  const [ownSize,setOwnSize]=useState(![5,10,20,0].includes(c.size))
  const [sizeValue,setSize]=useState(String(c.size||10))
  const [undo,setUndo]=useState<{change:Partial<Config>,expected:string,label:string}>()

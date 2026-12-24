@@ -1,6 +1,7 @@
 import { useLayoutEffect,useMemo,useRef,useState } from 'react'
 import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil, X } from 'lucide-react'
 import { useApp } from '../app'
+import {useListField,useListScroll} from './listView'
 import { emptyMeta, grades,levels,topics,mastery,skills,taskLabel, type Meta,type Item,type Task } from '../domain/model'
 import { nextLabel,summarize } from '../domain/progress'
 import {shuffle} from '../domain/plan'
@@ -31,20 +32,21 @@ export function Words(){
   return {folder:meta?.saved&&!meta.deleted?folderName(meta):'',session:typeof from.session==='string'?from.session as string:''}
  })
  const resume=visit?.session&&Object.hasOwn(p.sessions,visit.session)?p.sessions[visit.session]:undefined
- const [tab,setTab]=useState(0)
- const [query,setQuery]=useState('')
- const [examples,setExamples]=useState(false)
- const [max,setMax]=useState(25)
- const [filter,setFilter]=useState(false)
- const [folderFilter,setFolder]=useState(visit?.folder??'')
- const [hide,setHide]=useState(false)
- const [tagFilter,setTag]=useState('')
+ useListScroll()
+ const [tab,setTab]=useListField('tab',0)
+ const [query,setQuery]=useListField('query','')
+ const [examples,setExamples]=useListField('examples',false)
+ const [max,setMax]=useListField('max',25)
+ const [filter,setFilter]=useListField('filter',false)
+ const [folderFilter,setFolder]=useListField('folderFilter',visit?.folder??'')
+ const [hide,setHide]=useListField('hide',false)
+ const [tagFilter,setTag]=useListField('tagFilter','')
  const [modal,setModal]=useState<'import'|'export'|'share'|'organize'|null>(null)
- const [kind,setKind]=useState(0)
- const [favorite,setFavorite]=useState(false)
- const [topic,setTopic]=useState('')
- const [grade,setGrade]=useState<number|null>(null)
- const [level,setLevel]=useState(0)
+ const [kind,setKind]=useListField('kind',0)
+ const [favorite,setFavorite]=useListField('favorite',false)
+ const [topic,setTopic]=useListField('topic','')
+ const [grade,setGrade]=useListField<number|null>('grade',null)
+ const [level,setLevel]=useListField('level',0)
  const isGrammar=tab===2
  const saved=useMemo(()=>Object.entries(p.meta).flatMap(([id,m])=>{
   const item=items.get(id)
@@ -144,8 +146,8 @@ export function Words(){
       const m=p.meta[item.id]
       const match=matchingLabel(item,query,forms)
       const excerpt=n>=matches.direct.length&&matchedExcerpt(item,query)
-      return <div className="entry spread" key={item.id}>
-       <button className="entry-main" onClick={()=>setOverlay({type:'detail',item})}>
+      return <div className="entry spread" key={item.id} data-list-row={item.id}>
+       <button className="entry-main" onClick={event=>{event.currentTarget.focus({preventScroll:true});setOverlay({type:'detail',item})}}>
         <strong lang="en">{m?.favorite&&<Star size={15} color="#ecaa34" fill="#ffbc46"/>}{item.en}</strong>
         <span>{item.ko||'뜻을 추가해 주세요'}{match&&<span className="match-label"> · {match}</span>}</span>
         {excerpt&&<small className="match-excerpt">{excerpt}</small>}

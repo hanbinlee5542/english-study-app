@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import {useListField,useListScroll} from './listView'
 import { CalendarCheck2, CheckCircle2, CircleAlert, Filter, Clock3, Play, Search, Star, X, RotateCcw } from 'lucide-react'
 import {useApp} from '../app'
 import {levels,dateKey,taskTypes,taskLabel,skills,type Item,type Attempt} from '../domain/model'
@@ -14,7 +14,8 @@ const defaults={query:'',filter:false,date:'',level:'',kind:'',skill:'',sort:'du
 export function Review(){
  const {progress,items,profile,go,start,time,route,setOverlay,changeMeta}=useApp()
  const tab=Math.max(0,destinations.indexOf(route.id))
- const [byTab,storeFilters]=useState<Record<number,typeof defaults>>({})
+ useListScroll(destinations[tab])
+ const [byTab,storeFilters]=useListField<Record<number,typeof defaults>>('conditions',{})
  const {query,filter,date,level,kind,skill,sort,star,max}=byTab[tab]??defaults
  const change=(patch:Partial<typeof defaults>)=>storeFilters(prev=>({...prev,[tab]:{...defaults,...prev[tab],max:30,...patch}}))
  const sorted=progress.ordered.filter(t=>items.has(t.item))
@@ -59,9 +60,9 @@ export function Review(){
     <div className="items">{rows.slice(0,max).map(row=>{
      const {item,track:t,selected,errors}=row
      const favorite=profile.meta[t.item]?.favorite
-     return <div className="entry" key={t.item+t.skill}>
+     return <div className="entry" key={t.item+t.skill} data-list-row={t.item+'|'+t.skill}>
       <div className="spread">
-       <button className="entry-main" onClick={()=>setOverlay({type:'detail',item})}><strong lang="en">{item.en}</strong><span>{item.ko}</span>
+       <button className="entry-main" onClick={event=>{event.currentTarget.focus({preventScroll:true});setOverlay({type:'detail',item})}}><strong lang="en">{item.en}</strong><span>{item.ko}</span>
         <small>{skills[t.skill]} · Lv. {item.level} · 오답 {errors.length}회</small></button>
        <div className="row entry-tools"><Listen phrase={item.en}/><button className="icon" aria-pressed={!!favorite} aria-label="즐겨찾기" onClick={()=>changeMeta(t.item,favoriteChange(item,profile.meta[t.item]))}><Star size={20} fill={favorite?'#ffbc46':'none'} color={favorite?'#ecaa34':'currentColor'}/></button>
        <button className="icon" disabled={!useable(item,selected.type)} onClick={()=>review([row])} aria-label="이 문제 복습"><Play size={18}/></button></div>
@@ -82,9 +83,10 @@ export function Review(){
 }
 function Mistakes({item,errors}:{item:Item,errors:Attempt[]}){
  const {profile,setOverlay}=useApp()
- const [open,setOpen]=useState(false)
- const [max,setMax]=useState(5)
- return <details className="errors" onToggle={e=>setOpen(e.currentTarget.open)}>
+ const key='errors/'+errors[0]?.id
+ const [open,setOpen]=useListField(key,false)
+ const [max,setMax]=useListField(key+'/limit',5)
+ return <details className="errors" open={open} onToggle={e=>setOpen(e.currentTarget.open)}>
    <summary>내 오답 보기</summary>
    {open&&errors.slice(-max).reverse().map(a=>{
     const {original,answer,sentence}=correction(profile,item,a)

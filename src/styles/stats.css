@@ -87,5 +87,7 @@
  .month-grid button:focus-visible{outline-offset:-3px}
 }
 @media(max-width:360px){
- .report-grid .calendar{margin-inline:-10px;padding-inline:18px}
+ .main.page-stats{padding-inline:4px}
+ .page-stats>.top,.page-stats>.stack>:not(.report-grid),.page-stats .report-grid>:not(.calendar){margin-inline:9px}
+ .report-grid .calendar{padding-inline:18px}
 }

@@ -3,6 +3,7 @@ import {createPortal} from 'react-dom'
 import {BookOpen,ChevronDown,ChevronRight,Search} from 'lucide-react'
 import {searchGrammar,grammarIndex,type GrammarEntry} from '../content/grammar'
 import {Dialog,Empty,Listen} from './primitives'
+import {useListField} from './listView'
 
 // Keep a suffix such as -selves on one line, including in large text.
 function readable(text:string){
@@ -23,8 +24,12 @@ function GrammarNote({entry}:{entry:GrammarEntry}){
 
 export function Grammar({query}:{query:string}){
  const list=searchGrammar(query)
+ const [opened,setOpened]=useListField<string[]>('grammar',[])
+ function toggle(term:string,open:boolean){
+  setOpened(prev=>prev.includes(term)===open?prev:open?[...prev,term]:prev.filter(t=>t!==term))
+ }
  return list.length?<div className="grammar-list">{list.map(entry=>
-  <details key={entry[0]}><summary>{entry[0]}<ChevronDown size={18}/></summary>
+  <details key={entry[0]} data-list-row={entry[0]} open={opened.includes(entry[0])} onToggle={e=>toggle(entry[0],e.currentTarget.open)}><summary>{entry[0]}<ChevronDown size={18}/></summary>
   <GrammarNote entry={entry}/></details>)}</div>:<Empty icon={<Search/>} title="검색 결과가 없어요" note="다른 문법 이름이나 영어 표현으로 검색해 보세요."/>
 }
 

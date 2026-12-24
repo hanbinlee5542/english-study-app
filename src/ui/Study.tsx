@@ -66,7 +66,7 @@ function Missing(){
  return <div className="center paper"><Empty icon={<BookOpen/>} title="학습 기록을 찾지 못했어요" note="이 기기에서 새로운 학습을 시작해 보세요."><button className="primary" onClick={()=>go('home')}>홈으로</button></Empty></div>
 }
 function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
- const {profile:p,update,go,bank,overlay}=useApp()
+ const {profile:p,update,go,bank,overlay,saveError,flush,retrySave,temporary}=useApp()
  const {prefs}=p
  const [audioError,setAudioError]=useState<'interrupted'|'blocked'|null>(null)
  const composing=useRef(false)
@@ -75,6 +75,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const [inExample,setInExample]=useState(false)
  const playback=useRef(0)
  const [modal,setModal]=useState<'exit'|'help'|null>(null)
+ const [leaving,setLeaving]=useState(false)
  const [hintPanel,setHintPanel]=useState(false)
  const askToExit=useCallback(()=>{silence();setModal('exit')},[])
  useStudyBack(askToExit)
@@ -196,6 +197,18 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   window.addEventListener('keydown',onKey)
   return ()=>window.removeEventListener('keydown',onKey)
  })
+ async function saveAndExit(button:HTMLButtonElement){
+  if(leaving)return
+  if(temporary){go('home');return}
+  setLeaving(true)
+  try{
+   await (saveError?retrySave():flush())
+   if(button.isConnected)go('home')
+  }catch{
+   // The global storage alert now offers retry and a backup of the live draft.
+   setModal(null)
+  }finally{setLeaving(false)}
+ }
  const end=()=>{flushTime();update(v=>finish(v,s.id));setModal(null);go('result',s.id)}
  return <main className="study-shell">
    <header className="study-nav">
@@ -252,7 +265,12 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     </footer>
    </article>
    {s.mode==='endless'&&<button onClick={end} className="text-action">학습 끝내고 결과 보기</button>}
-   {modal==='exit'&&<Dialog title="학습을 잠시 멈출까요?" close={()=>setModal(null)}><div className="stack"><p>현재 문제와 작성 중인 답까지 저장해 두고 홈에서 이어갈 수 있어요.</p><button className="primary" onClick={()=>setModal(null)}><Play size={16}/> 계속 학습하기</button><button className="secondary" onClick={()=>go('home')}>저장하고 나가기</button><button className="text-action" onClick={end}>{assessment?'진단 종료하기':'여기까지 학습하고 결과 보기'}</button></div></Dialog>}
+   {modal==='exit'&&<Dialog title="학습을 잠시 멈출까요?" close={()=>setModal(null)} busy={leaving}><div className="stack">
+    <p>{temporary?'이 창에서만 이어갈 수 있어요. 창을 닫거나 새로고침하면 기록이 사라져요.':saveError?'이 기기에 저장하지 못했어요. 저장 공간을 확보한 뒤 다시 시도해 주세요.':'현재 문제와 작성 중인 답까지 저장해 두고 홈에서 이어갈 수 있어요.'}</p>
+    <button className="primary" disabled={leaving} onClick={()=>setModal(null)}><Play size={16}/> 계속 학습하기</button>
+    <button className="secondary" disabled={leaving} onClick={event=>void saveAndExit(event.currentTarget)}>{leaving?'저장 중…':temporary?'이 창에서 이어가기':'저장하고 나가기'}</button>
+    <button className="text-action" disabled={leaving} onClick={end}>{assessment?'진단 종료하기':'여기까지 학습하고 결과 보기'}</button>
+   </div></Dialog>}
    {modal==='help'&&<Dialog title="키보드 단축키" close={()=>setModal(null)}><div className="stack">{[['답 확인 · 다음','Enter'],['보기 선택','1 – 4'],['음성 다시 듣기','Alt + P'],['힌트 열기','Alt + H'],['학습 나가기','Esc']].map(([a,b])=><div key={b} className="spread">{a}<kbd>{b}</kbd></div>)}<p className="sub">진단 중에는 힌트와 음성을 사용할 수 없어요.</p></div></Dialog>}
  </main>
 }

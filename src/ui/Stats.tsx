@@ -1,4 +1,4 @@
-import {useState} from 'react'
+import {useListField,useListScroll} from './listView'
 import { ArrowRight, BookOpen, CheckCircle2,ChevronLeft, ChevronRight, ChevronDown, Clock3, Flame, ListChecks, Target, GraduationCap } from 'lucide-react'
 import { useApp } from '../app'
 import { monthDates,monthSelection,periods,statsFor } from '../domain/report'
@@ -17,7 +17,8 @@ function signed(n:number){return (n>0?'+':'')+n}
 const previousPeriod=['어제','지난주','지난달','지난해']
 export function Stats(){
  const {progress,items,profile:p,setOverlay}=useApp()
- const [period,setPeriod]=useState(1)
+ useListScroll()
+ const [period,setPeriod]=useListField('period',1)
  const now=Date.now()
  const report=statsFor(p,progress,items,now,period)
  const {summary,prev,days,seconds,prevSeconds,skillStats,learned,mastered,mastery,weak}=report
@@ -40,7 +41,7 @@ export function Stats(){
   <div className="metrics">{cards.map(({icon:Icon,name,value,note})=><article key={name} className="paper">
     <h3><Icon size={18}/>{name}</h3><strong>{value}</strong><small>{note}</small>
   </article>)}</div>
-  {compare&&<ComparePeriods report={report} now={now} period={period}/>}
+  {compare&&<ComparePeriods key={period} report={report} now={now} period={period}/>}
   <div className="report-grid">
    <section className="paper pad stack">
     <h2>영역별 정답률</h2>
@@ -70,6 +71,7 @@ export function Stats(){
 type Report=ReturnType<typeof statsFor>
 
 function ComparePeriods({report,now,period}:{report:Report,now:number,period:number}){
+ const [open,setOpen]=useListField('compare/'+period,false)
  const {from,previous,summary,prev,seconds,prevSeconds,days,lastDays}=report
  const range=(start:number,end:number)=>{
    const full=(n:number)=>dateKey(n).replaceAll('-','.')
@@ -87,7 +89,7 @@ function ComparePeriods({report,now,period}:{report:Report,now:number,period:num
   ['직접 확인',prev.manual+'회',summary.manual+'회'],
   ['재도전',prev.retry+'회',summary.retry+'회']
  ]
- return <details className="compare-periods paper">
+ return <details className="compare-periods paper" open={open} onToggle={e=>setOpen(e.currentTarget.open)}>
   <summary><span>{before} · {label} 비교</span><ChevronDown size={17}/></summary>
   <div className="period-body stack tight">
    <small>{before} · {range(previous,+shift(from,-1))}<br/>{label} · {range(from,now)}</small>
@@ -100,7 +102,7 @@ function ComparePeriods({report,now,period}:{report:Report,now:number,period:num
 }
 function Calendar({now,report}:{now:number,report:Report}){
  const {progress}=useApp()
- const [choice,setChoice]=useState('')
+ const [choice,setChoice]=useListField('date','')
  const {byDay,streaks}=report
  const today=new Date(now),todayKey=dateKey(today)
  const selected=choice||todayKey
@@ -144,10 +146,11 @@ function outcome(a:Attempt){
 
 function DayHistory({log,extra}:{log:Attempt[],extra:number}){
  const {items,profile,setOverlay}=useApp()
- const [limit,setLimit]=useState(5)
- const [open,setOpen]=useState(false)
+ const key='history/'+dateKey(log[0].time)
+ const [limit,setLimit]=useListField(key+'/limit',5)
+ const [open,setOpen]=useListField(key,false)
  const summary=summarize(log)
- return <details className="daily-record" onToggle={event=>setOpen(event.currentTarget.open)}>
+ return <details className="daily-record" open={open} onToggle={event=>setOpen(event.currentTarget.open)}>
   <summary>이날의 풀이 기록<ChevronDown size={16}/></summary>
   {open&&<div className="stack tight">
    <small>최초 정답률 {display(summary.rate)} · 재도전 {summary.retry}회{extra>0?' · 진단 '+extra+'문제':''}</small>
@@ -157,7 +160,7 @@ function DayHistory({log,extra}:{log:Attempt[],extra:number}){
      const labelItem=item??sourceQuestion(profile,a)?.personal
      const label=(a.assessment?'진단 · ':a.retry?'재도전 · ':'')+taskLabel(a.type)
      const clock=new Date(a.time).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',hour12:false})
-     return <button type="button" className="report-item" key={a.id} disabled={!item||!base} onClick={()=>item&&setOverlay({type:'detail',item})}>
+     return <button type="button" className="report-item" key={a.id} data-list-row={'day/'+a.id} disabled={!item||!base} onClick={()=>item&&setOverlay({type:'detail',item})}>
        <small>{clock} · {label} · {outcome(a)}</small>
        {labelItem?<><span lang="en">{labelItem.en}</span><small>{labelItem.ko}</small></>:<span>현재 기기에 없는 표현</span>}
      </button>
@@ -169,14 +172,14 @@ function DayHistory({log,extra}:{log:Attempt[],extra:number}){
 
 function Focus({weak,period}:{weak:Report['weak'],period:number}){
  const {setOverlay,profile,start,go}=useApp()
- const [limit,setLimit]=useState(5)
+ const [limit,setLimit]=useListField('weak/'+period,5)
  const grammar=[...new Set(weak.slice(0,limit).map(w=>grammarFor(w.item)).filter((s):s is string=>!!s))]
  const practice=weak.filter(({item,selected})=>useable(item,selected.type)).slice(0,10)
  const review=()=>start(periods[period]+' 오답 복습',practice.map(({item,selected})=>reviewQuestion(profile,item,selected)))
  return <section className="paper pad stack period-focus">
   <div className="spread wrap"><h2>집중할 표현</h2><button className="text-action accent" onClick={()=>go('review','wrong')}>오답노트 <ArrowRight size={15}/></button></div>
   {weak.length?<><div>{weak.slice(0,limit).map(({selected,item,count,skill})=>
-    <button type="button" className="report-item" key={selected.id} onClick={()=>setOverlay({type:'detail',item})}>
+    <button type="button" className="report-item" key={selected.id} data-list-row={'focus/'+selected.id} onClick={()=>setOverlay({type:'detail',item})}>
      <span lang="en">{item.en}</span><small>{item.ko}</small>
      <small>{skills[skill]} · {count}회 오답</small>
     </button>)}</div>

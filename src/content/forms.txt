@@ -445,3 +445,8 @@ silo silos
 thorny thornier thorniest
 @verb
 input inputs inputted inputting
+queue queues queued queuing queueing
+plug plugs plugged plugging
+@noun
+lens lenses
+antenna antennas

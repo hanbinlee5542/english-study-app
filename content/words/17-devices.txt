@@ -19,6 +19,6 @@ offline 오프라인의/인터넷이 연결되지 않은;wired 유선의;analog 
 visible 보이는/눈에 띄는;invisible 보이지 않는;outdated 구식의/시대에 뒤진;user-friendly 사용하기 쉬운;responsive 반응이 빠른/즉각 반응하는;readable 읽기 쉬운/판독 가능한;clickable 클릭할 수 있는
 @3 기술 명사
 gadget 소형 기기/장치;appliance 가전제품/기구;receiver 수신기;transmitter 송신기;antenna 안테나;amplifier 증폭기/앰프;microchip 마이크로칩/소형 반도체 칩;motherboard 메인보드/주기판;cartridge 카트리지/교체용 통;connector 연결 단자/커넥터
-dock 거치대/연결 장치;drone 드론/무인 항공기;joystick 조이스틱/조종간;controller 제어 장치/조종기;pixel 화소/픽셀;lens 렌즈;shutter 셔터;tripod 삼각대;megabyte 메가바이트;gigabyte 기가바이트
-byte 바이트;kilobyte 킬로바이트;terabyte 테라바이트;glitch 일시적인 오류/작은 결함;malfunction 오작동/고장;outage 서비스 중단/정전;provider 서비스 제공자/공급자;roaming 로밍;renewal 갱신/연장;verification 확인/검증
+dock 거치대/연결 장치;drone 드론/무인 항공기;joystick 조이스틱/조종간;controller 제어 장치/조종기/컨트롤러;pixel 화소/픽셀;lens 렌즈;shutter 셔터;tripod 삼각대;megabyte 메가바이트;gigabyte 기가바이트
+byte 바이트;kilobyte 킬로바이트;terabyte 테라바이트;glitch 일시적인 오류/작은 결함/작은 오류;malfunction 오작동/고장;outage 서비스 중단/정전;provider 서비스 제공자/공급자;roaming 로밍;renewal 갱신/연장;verification 확인/검증/인증
 customization 맞춤 설정;personalization 개인화/개인 맞춤 설정;visibility 가시성/공개 범위

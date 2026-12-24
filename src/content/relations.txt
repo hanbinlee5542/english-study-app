@@ -305,3 +305,14 @@ lunchroom canteen
 experienced skilled
 additional extra
 client customer
+activate enable:활성화하다 / deactivate disable
+wired / wireless
+internal / external
+valid / invalid
+reliable:신뢰할_수_있는 / unreliable
+encode / decode
+compress / decompress
+visible / hidden
+merge combine / separate:분리하다
+startup:시작 / shutdown
+expand / collapse:접다

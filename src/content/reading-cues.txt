@@ -1166,3 +1166,37 @@ duplicate|중복된|@ photos/entries/records
 redirect|경로 변경|a @ from/to
 redirect|다른 곳으로 보내다|@ calls/traffic/users;@ me to
 reset|초기화|factory/password/system @;a full @
+tap|톡 누르다|@ the blue/camera/home/menu;@ the icon/screen/button;@ here
+tap|가볍게 두드리다|@ me/her/him on the shoulder;@ on the window
+tap|수도꼭지|turn on/off the @;@ water;kitchen @
+queue|대기열|print/download/playback @;add it to the @
+queue|줄|long/short @ outside;join the @;stand in the @
+queue|줄을 서다|@ up for;to @ outside
+directory|디렉터리|same/root/home @;@ path
+directory|목록|staff/phone/building/company @
+secure|안전한|connection @;@ connection/site/website
+secure|확보하다|@ funding;@ a contract/loan/job/seat
+secure|단단히 고정하다|@ the boxes/bag;@ it with
+prompt|입력 안내|a @ appeared;at the @;command @
+prompt|지시문|writing/essay @;@ for the essay
+prompt|신속한|@ reply/response/service
+prompt|촉발하다|@ you/me/us/him/her to
+dashboard|대시보드|the @ shows;sales/analytics @
+dashboard|자동차 계기판|light * on the @;car @;on the @ of my car
+command|명령|voice/keyboard @;type the @
+command|구사력|good/excellent/strong @ of english/spanish/french
+command|지휘하다|@ the rescue/unit/fleet;@ a team
+collapse|접다|@ the menu/list/sidebar;@ all sections
+collapse|무너지다|roof/bridge/building @;@ under the weight
+collapse|쓰러지다|runner @;he/she @ on the floor
+collapse|붕괴|sudden @ of;@ of the company/market
+assemble|조립하다|@ the desk/chair/bookcase;@ the parts
+assemble|모으다|students/crowd @ in/outside;@ in the gym/hall
+compile|컴파일하다|@ the program/code;@ this file
+compile|모아 정리하다|@ a list/report;@ the results
+corrupt|손상시키다|@ an open file;@ the file/data
+corrupt|부패한|@ officials/politicians/government
+reverse|되돌리다|@ the decision/changes/order;@ its decision
+reverse|후진하다|@ out of the parking/driveway;@ the car
+reverse|반대의|@ order/direction
+reverse|정반대|the @ happened;quite the @

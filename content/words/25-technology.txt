@@ -4,7 +4,7 @@ mousepad 마우스 패드
 @3 기술 명사
 voltage 전압;camcorder 캠코더;earpiece 이어폰/수화기;generator 발전기;circuit 회로
 @3 기술 형용사
-unreliable 믿을 수 없는/신뢰할 수 없는
+unreliable 믿을 수 없는/신뢰할 수 없는/불안정한
 @4 기술 명사
 sampling 표본 추출/샘플링;complexity 복잡성;flaw 결함/흠;consequence 결과/영향;simplicity 단순함/간결함;legacy 유산/유물;friction 마찰;logic 논리;overview 개요;microscope 현미경
 telescope 망원경;detector 감지기

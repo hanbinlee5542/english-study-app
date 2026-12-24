@@ -127,3 +127,37 @@ duplicate|3|기술/일상|형용사|중복된/똑같은/복제된|같은 사진�
 redirect|3|기술|명사|경로 변경/리디렉션/자동 이동|기존 주소에서 새 페이지가 열리도록 할 때|We set up a redirect from the old website.|이전 웹사이트에서 새 사이트로 자동 이동하도록 설정했어요.|ˌɹidɪˈɹɛkt
 redirect|3|기술/직장|동사|다른 곳으로 보내다/돌리다/연결하다/경로를 바꾸다|전화가 올 때 다른 번호로 받으려는 상황|Can we redirect calls to my cell phone?|전화를 제 휴대폰으로 돌릴 수 있을까요?|ˌɹidɪˈɹɛkt
 reset|3|기술|명사|초기화/재설정|기기를 처음 상태로 되돌리는 작업|A factory reset erased my settings.|공장 초기화를 하니 설정이 지워졌어요.|ˈɹisɛt
+tap|3|기술|동사|톡 누르다/가볍게 누르다/탭하다/누르다|앱에서 손가락으로 항목을 선택할 때|Tap the blue button to continue.|계속하려면 파란 버튼을 누르세요.
+tap|2|일상|동사|가볍게 두드리다/톡톡 치다|뒤에서 상대방의 주의를 끌 때|Someone tapped me on the shoulder.|누가 제 어깨를 톡톡 쳤어요.
+tap|3|일상/음식|명사|수도꼭지/꼭지|주방에서 물이 나오는 곳|I forgot to turn off the tap.|수도꼭지 잠그는 걸 깜빡했어요.
+queue|3|기술/일상|명사|대기열/순서 대기 목록|프린터에서 문서가 나올 차례를 기다릴 때|Your file is next in the print queue.|인쇄 대기열을 보니 다음은 요청하신 파일 차례예요.
+queue|3|여행/쇼핑|명사|줄/대기 줄|매표소 앞에 사람들이 늘어섰을 때|There was a long queue outside the theater.|극장 밖에 줄이 길게 늘어서 있었어요.
+queue|3|여행/쇼핑|동사|줄을 서다/차례를 기다리다|사람들이 입장하려고 기다릴 때|We had to queue up for tickets.|우리는 표를 사려고 줄을 서야 했어요.
+directory|3|기술|명사|디렉터리/폴더|파일을 모아 두는 컴퓨터 안의 위치|Save both files in the same directory.|두 파일을 같은 디렉터리에 저장하세요.
+directory|3|직장/일상|명사|목록/명부/안내 책자/안내판|전화번호나 사무실 위치가 정리된 자료|Her number is in the staff directory.|그분 전화번호는 직원 명부에 있어요.
+secure|3|기술/건강|형용사|안전한/안정적인/보안이 유지되는|보호 장치가 있는지 확인할 때|Is this connection secure?|이 연결은 안전한가요?
+secure|3|직장/여행|동사|확보하다/얻다/따내다|회사에 필요한 자금을 구할 때|We managed to secure funding for another year.|한 해 더 쓸 자금을 가까스로 확보했어요.
+secure|3|일상/여행|동사|단단히 고정하다/고정하다/단단히 묶다|운반 중 상자가 움직이지 않게 할 때|Secure the boxes with straps.|끈으로 상자를 단단히 고정하세요.
+prompt|3|기술|명사|입력 안내/입력 요청/프롬프트|화면에 사용자 이름을 적으라는 문구가 뜰 때|A prompt appeared asking for my name.|이름을 입력하라는 안내가 떴어요.
+prompt|3|학교/기술|명사|지시문/글감/질문/과제문|작문을 시작하기 전에 읽는 과제|Read the writing prompt carefully.|작문 지시문을 꼼꼼히 읽으세요.
+prompt|3|직장/일상|형용사|신속한/즉각적인/빠른|답장을 곧바로 받았을 때|Thanks for your prompt reply.|신속한 답변 감사합니다.
+prompt|4|학교/사회|동사|촉발하다/유도하다/하게 하다|어떤 일이 행동의 계기가 되었을 때|What prompted you to move here?|어쩌다 이곳으로 이사 오게 되셨어요?
+dashboard|3|기술/직장|명사|대시보드/현황판/정보 패널|매출 그래프를 한 화면에서 살펴볼 때|The dashboard shows daily sales by store.|현황판에서 매장별 일일 매출을 볼 수 있어요.
+dashboard|3|여행/일상|명사|자동차 계기판/계기판/앞좌석 전면부|운전 중 경고등이 켜지는 곳|A warning light flashed on the dashboard.|계기판에서 경고등이 깜박였어요.
+command|3|기술|명사|명령/명령어|기기에 작업을 시키는 글이나 음성|My phone didn't recognize the voice command.|휴대폰이 음성 명령을 인식하지 못했어요.
+command|4|학교/직장|명사|구사력/숙달/능숙함|외국어를 얼마나 잘 다루는지 설명할 때|She has an excellent command of English.|그녀는 영어 구사력이 뛰어나요.
+command|4|사회|동사|지휘하다/명령하다/통솔하다|여러 명이 정해진 대로 움직이게 할 때|Who commands the rescue team?|누가 구조대를 지휘하나요?
+collapse|3|기술|동사|접다/축소하다/접어 두다|화면에서 목록 일부를 숨길 때|Click the arrow to collapse the menu.|화살표를 클릭해서 메뉴를 접으세요.
+collapse|3|일상/사회|동사|무너지다/붕괴하다/주저앉다|건물이 더는 버티지 못할 때|The roof collapsed under the weight of the snow.|눈의 무게를 이기지 못해 지붕이 무너졌어요.
+collapse|4|건강|동사|쓰러지다/의식을 잃다|사람이 갑자기 바닥에 넘어질 때|A runner collapsed near the finish line.|한 주자가 결승선 근처에서 쓰러졌어요.
+collapse|4|직장/사회|명사|붕괴/몰락/파산|회사가 더 이상 운영될 수 없을 때|The sudden collapse of the company shocked us.|회사가 갑작스레 무너져서 우리는 충격을 받았어요.
+assemble|3|기술/일상|동사|조립하다/맞추다|설명서를 보고 부품을 연결할 때|It took us an hour to assemble the desk.|책상을 조립하는 데 한 시간 걸렸어요.
+assemble|3|학교/사회|동사|모으다/모이다/집합하다|여러 사람이 한곳에 나올 때|The students assembled in the gym.|학생들이 체육관에 모였어요.
+compile|3|기술|동사|컴파일하다/기계어로 번역하다|작성한 코드를 실행할 수 있게 바꿀 때|How long does it take to compile the program?|프로그램을 컴파일하는 데 얼마나 걸리나요?
+compile|3|학교/직장|동사|모아 정리하다/수집하다/편집하다/취합하다|여러 곳에서 얻은 정보를 한데 모을 때|We compiled a list of local suppliers.|현지 공급업체 정보를 모아 목록을 만들었어요.
+corrupt|3|기술|동사|손상시키다/망가뜨리다/훼손하다|파일이 정상적으로 열리지 않게 할 때|A sudden shutdown can corrupt an open file.|갑자기 컴퓨터가 꺼지면 열어 둔 파일이 손상될 수 있어요.
+corrupt|4|사회|형용사|부패한/타락한|돈을 받고 부정한 일을 하는 사람|The report exposed several corrupt officials.|보도에서 부패한 공무원 여러 명의 비리를 밝혔어요.
+reverse|3|기술/직장|동사|되돌리다/번복하다/뒤집다/취소하다|이미 내린 결정을 바꿀 때|Can we reverse the decision?|그 결정을 번복할 수 있을까요?
+reverse|3|여행/일상|동사|후진하다/뒤로 움직이다|차를 뒤로 빼는 상황|She reversed out of the parking space.|그녀는 후진해서 주차 칸을 빠져나왔어요.
+reverse|3|기술/학교|형용사|반대의/역순의/거꾸로 된|목록의 마지막부터 읽을 때|Read the names in reverse order.|이름을 역순으로 읽으세요.
+reverse|4|일상|명사|정반대/반대/역|예상과 전혀 다른 결과를 이야기할 때|I expected a quiet evening, but the reverse happened.|조용한 저녁을 예상했는데 정반대의 일이 벌어졌어요.

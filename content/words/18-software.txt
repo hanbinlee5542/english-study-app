@@ -4,7 +4,7 @@ domain 도메인/영역;keyword 검색어/키워드;pop-up 팝업 창;checkbox �
 orientation 방향/화면 방향;gesture 손동작/제스처;timestamp 시간 표시/기록 시각;status 상태/상황;retry 재시도
 @3 기술 명사
 plugin 플러그인/추가 기능;add-on 추가 기능/부가 장치;directory 디렉터리/목록;cache 캐시/임시 저장 공간;queue 대기열/줄;redirect 경로 변경/리디렉션;timeout 시간 초과;stability 안정성;startup 시작/시동;shutdown 종료
-downtime 작동 중단 시간;command 명령/명령어;prompt 입력 안내/지시문;row 행/가로줄;dashboard 대시보드/현황판;dataset 데이터 세트/자료 집합;statistic 통계 수치;percentage 백분율;metric 측정 기준/지표;visualization 시각화
+downtime 작동 중단 시간;command 명령/명령어;prompt 입력 안내/지시문;row 행/가로줄;dashboard 대시보드/현황판;dataset 데이터 세트/자료 집합/데이터셋;statistic 통계 수치;percentage 백분율/비율/퍼센트;metric 측정 기준/지표;visualization 시각화
 workflow 작업 흐름/업무 절차
 @4 기술 명사
 administrator 관리자;maintainer 유지 관리 담당자;operator 조작원/기계 운전자;programming 프로그래밍;coding 코딩;syntax 구문/문법;constant 상수;loop 반복문/고리;array 배열;integer 정수
@@ -30,8 +30,8 @@ enforce 적용을 강제하다;enumerate 열거하다/목록을 만들다;fine-t
 orchestrate 조율하다/총괄하다;parameterize 매개변수로 나타내다;parse 구문을 분석하다/분석하다;reconfigure 재설정하다/구성을 바꾸다;refactor 코드 구조를 개선하다/리팩터링하다;reinitialize 다시 초기화하다;repurpose 용도를 바꾸다/다른 용도로 활용하다;reroute 경로를 바꾸다/우회시키다;serialize 직렬화하다/순차적으로 나열하다;stabilize 안정시키다
 subdivide 세분하다/다시 나누다;truncate 잘라 내다/길이를 줄이다;underestimate 과소평가하다;utilize 활용하다/이용하다
 @3 기술 형용사
-automated 자동화된;customizable 맞춤 설정할 수 있는;downloadable 내려받을 수 있는;external 외부의;functional 작동하는/기능적인;hidden 숨겨진;inactive 비활성 상태인/활동하지 않는;internal 내부의;invalid 유효하지 않은/잘못된;latest 최신의
-missing 빠진/누락된;multiple 다수의;protected 보호된;random 무작위의;real-time 실시간의;shared 공유되는;visual 시각적인
+automated 자동화된/자동의;customizable 맞춤 설정할 수 있는;downloadable 내려받을 수 있는;external 외부의;functional 작동하는/기능적인;hidden 숨겨진/숨은;inactive 비활성 상태인/활동하지 않는;internal 내부의;invalid 유효하지 않은/잘못된;latest 최신의
+missing 빠진/누락된;multiple 다수의/여러 개의/여러;protected 보호된;random 무작위의;real-time 실시간의;shared 공유되는/공유된/공동의;visual 시각적인
 # 데이터와 도구의 특성 설명
 @4 기술 형용사
 abnormal 비정상적인/이상한;adaptive 적응형의/순응하는;asynchronous 비동기식의;binary 이진법의/둘로 나뉜;biometric 생체 인식의/생체 측정의;comparable 비교할 만한/비슷한;continuous 연속적인;cutting-edge 최첨단의;dynamic 역동적인/동적인;embedded 내장된/삽입된

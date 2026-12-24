@@ -154,6 +154,9 @@ mark{color:var(--strong);background:var(--tint)}
 .explain-body .phrase-link .text-action{flex:0 1 auto;min-width:0;min-height:44px;text-align:left;overflow-wrap:anywhere;font-size:1rem}
 .explain-body .phrase-link .text-action svg{flex-shrink:0}
 .explain-body .word-links button{gap:4px}
+.word-links .reading-form,.word-links .reading-gloss{max-width:100%;min-width:0;text-wrap:balance;overflow-wrap:anywhere}
+.word-links .reading-gloss [lang=en]{display:inline-block;max-width:100%}
+.word-links>button:has(.reading-form){flex-wrap:wrap;gap:2px 4px}
 .explain-body .word-links button[aria-expanded=true]{border-color:var(--accent);color:var(--strong)}
 .word-links [aria-expanded=true] svg{transform:rotate(180deg)}
 .word-meanings{flex:1 1 100%;min-width:0;padding:12px;background:var(--paper);border-radius:12px;border:1px solid var(--line)}

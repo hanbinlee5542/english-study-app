@@ -2186,3 +2186,27 @@ frustrated|답답한|^ so @;feel/feeling/felt/seem @;^ i'm @ $;^ are you @ $;^ i
 embarrassed|창피한|^ so @;feel/feeling/felt/seem @;^ i'm @ $;^ are you @ $;^ i was @ yesterday;thought you were @
 in|~에|sit @ the shade
 feel|~한 기분이 들다|^ i @=feel pleased/proud/hopeful/confident/cheerful/calm/relaxed/satisfied/grateful/anxious/upset/confused/lost/embarrassed/uncomfortable/frustrated/disappointed/awkward/tense/jealous $
+# 운동과 취미
+play|하다|@ ice hockey;@ beach volleyball;@ softball
+play|치다|@ table tennis;@ pickleball/badminton/squash/pool
+play|두다|@ go
+wood|숲|walk/walks/walked/walking in the @=woods
+in|~에서|walk/walks/walking/walked @ the woods;litter @ the park
+grow|키우다|@ herbs
+weight|운동용 추나 역기|lift/lifted/lifting/lifts @=weights
+model|모형|@ planes
+build|만들다|@ model planes
+arrange|꽃꽂이하다|@ flowers
+with|~로|@ watercolors
+watercolor|수채 물감|with @=watercolors
+paint|그리다|@ with watercolors
+to|~에|go/going/goes/went/gone @ concerts;go/going/goes/went/gone @ a concert
+try|~해 보다|^ have you @=tried;^ have you ever @=tried
+try|~하려고 노력하다|^ i @=try to
+so|너무|because i'm @ busy
+because|~해서|@ i'm so busy
+me|저를|my friends invited @ to
+in|~로|movies @ english
+fitness|운동|a @ class
+some|몇 가지|do/doing/does/did @ stretches
+try|가 보다|^ have you @=tried new restaurants;^ have you ever @=tried new restaurants

@@ -173,7 +173,7 @@ base-without|없이|TtYohGNaYO7LjOY7
 base-until|까지|qkpgkg7pQYjdPZwB
 base-tonight|오늘 밤|aOO90Oc818SlNjmh
 base-ago|전에|ZdBZI6iH9uSKcv36
-base-afterward|나중에|50fHbKtBKTznzHld
+base-afterward|나중에|xf5zeb1P23uCMY4c
 base-finally|마침내|Ffa7bWHJ5e4IycBq
 base-once|한 번|hAu23vWsVBHKWNui
 base-twice|두 번|fKfbPXw7iZ7EHLZl
@@ -336,7 +336,7 @@ base-id|신분증|Ff2_9DUg011Kako9
 base-guidebook|안내서|oeiP3Omk8tL7OPDD
 base-cottage|시골집|25YR-I4yK0V_uFNj
 base-villa|별장|Up87Yy1bjFkVN3aw
-base-picnic|소풍|T0A2NhA39Aj8ecEj
+base-picnic|소풍|jV8wiDjNswWUqC15
 base-campsite|야영지|oE45pzyFtJ6dBbUE
 base-agent|대리인|groHO-86m9eOyAVa
 base-textbook|교과서|g4ceUFfmlrTl3ly5
@@ -375,7 +375,7 @@ base-grocery|식료품|9VvWesiPLn5Lkenw
 base-shopping|쇼핑|Rbdyhdc6m-Lj3tD_
 base-hockey|하키|AlUjd2MKnb0BJJHN
 base-badminton|배드민턴|uwKv_xKc71_4lPjL
-base-softball|소프트볼|Oa16nS_QOJsqEdCl
+base-softball|소프트볼|zNsD7g-T25QUGAgp
 base-bowling|볼링|3VU44z2SjGB4gLtO
 base-skiing|스키 타기|3xvc_Gv6TNGwXu8h
 base-snowboarding|스노보드 타기|Ts5_bgV0h5dgjzDs

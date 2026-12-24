@@ -345,3 +345,77 @@ day-place|weather-storm|ko|폭풍이 불었|폭풍우가 쳤
 day-often|weather-storm|ko|폭풍이 불어요|폭풍우가 쳐요
 day-report|weather-storm|ko|폭풍이 불|폭풍우가 칠
 day-forecast|weather-storm|ko|폭풍이 불|폭풍우가 칠
+@9
+# 경험을 묻는 문장, 약속과 함께할 사람, 구체적인 공연에 맞춘 교정
+play-once|game-try|en|Have you tried trying|Have you ever tried
+play-once|game-try|alt|Have you ever tried trying|Have you tried
+play-once|game-try|ko|가 봐 본|가 본
+play-can|game-try|en|I try to try|I like to try
+play-can|game-try|ko|가 보려고 해요.|가 보는 걸 좋아해요.
+partner-evening|game-try|en|after dinner|for dinner
+partner-evening|game-try|ko|저녁 먹고 새로운 식당에 가 보는 게 어때?|저녁은 새로운 식당에서 먹어 보는 게 어때?
+partner-evening|game-house|en|after dinner|this weekend
+partner-evening|game-house|ko|저녁 먹고|이번 주말에
+partner-evening|game-exhibit|en|after dinner|this afternoon
+partner-evening|game-exhibit|ko|저녁 먹고|오늘 오후에
+play-phrase|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-like|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-today|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-you|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-try|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-sis|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-yesterday|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-once|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-once|game-watch|ko|영화를 봐 본 적 있어요?|영어로 영화를 본 적 있어요?
+play-again|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-every|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-better|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-frequency|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-friend|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-invite|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-can|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-rare|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+play-old|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+sport-practice|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+sport-warm|fit-push|ko|팔 굽혀 펴기|팔굽혀펴기
+partner-else|play-ball|ko|또 농구를 하고 싶어 하는 사람 아는 분 있어요?|농구를 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-soccer|ko|또 축구를 하고 싶어 하는 사람 아는 분 있어요?|축구를 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-tennis|ko|또 테니스를 치고 싶어 하는 사람 아는 분 있어요?|테니스를 치고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-golf|ko|또 골프를 치고 싶어 하는 사람 아는 분 있어요?|골프를 치고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-base|ko|또 야구를 하고 싶어 하는 사람 아는 분 있어요?|야구를 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-hockey|ko|또 아이스하키를 하고 싶어 하는 사람 아는 분 있어요?|아이스하키를 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-table|ko|또 탁구를 치고 싶어 하는 사람 아는 분 있어요?|탁구를 치고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-volley|ko|또 배구를 하고 싶어 하는 사람 아는 분 있어요?|배구를 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-pickle|ko|또 피클볼을 치고 싶어 하는 사람 아는 분 있어요?|피클볼을 치고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-badminton|ko|또 배드민턴을 치고 싶어 하는 사람 아는 분 있어요?|배드민턴을 치고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-catch|ko|또 캐치볼을 하고 싶어 하는 사람 아는 분 있어요?|캐치볼을 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-soft|ko|또 소프트볼을 하고 싶어 하는 사람 아는 분 있어요?|소프트볼을 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-throw|ko|또 원반을 던지고 싶어 하는 사람 아는 분 있어요?|원반을 던지고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-beach|ko|또 비치발리볼을 하고 싶어 하는 사람 아는 분 있어요?|비치발리볼을 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-squash|ko|또 스쿼시를 치고 싶어 하는 사람 아는 분 있어요?|스쿼시를 치고 싶어 하는 사람을 또 알고 있어요?
+partner-else|play-pool|ko|또 포켓볼을 치고 싶어 하는 사람 아는 분 있어요?|포켓볼을 치고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-chess|ko|또 체스를 두고 싶어 하는 사람 아는 분 있어요?|체스를 두고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-board|ko|또 보드게임을 하고 싶어 하는 사람 아는 분 있어요?|보드게임을 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-cards|ko|또 카드놀이를 하고 싶어 하는 사람 아는 분 있어요?|카드놀이를 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-video|ko|또 비디오 게임을 하고 싶어 하는 사람 아는 분 있어요?|비디오 게임을 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-darts|ko|또 다트를 하고 싶어 하는 사람 아는 분 있어요?|다트를 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-clue|ko|또 퍼즐을 풀고 싶어 하는 사람 아는 분 있어요?|퍼즐을 풀고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-go|ko|또 바둑을 두고 싶어 하는 사람 아는 분 있어요?|바둑을 두고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-karaoke|ko|또 노래방에서 노래를 부르고 싶어 하는 사람 아는 분 있어요?|노래방에서 노래를 부르고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-quiz|ko|또 상식 퀴즈 게임을 하고 싶어 하는 사람 아는 분 있어요?|상식 퀴즈 게임을 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-watch|ko|또 영화를 보고 싶어 하는 사람 아는 분 있어요?|영화를 보고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-try|ko|또 새로운 식당에 가 보고 싶어 하는 사람 아는 분 있어요?|새로운 식당에 가 보고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-concert|ko|또 공연을 보러 가고 싶어 하는 사람 아는 분 있어요?|공연을 보러 가고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-house|ko|또 피크닉을 하고 싶어 하는 사람 아는 분 있어요?|피크닉을 하고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-exhibit|ko|또 미술관을 둘러보고 싶어 하는 사람 아는 분 있어요?|미술관을 둘러보고 싶어 하는 사람을 또 알고 있어요?
+partner-else|game-riddle|ko|또 수수께끼를 풀고 싶어 하는 사람 아는 분 있어요?|수수께끼를 풀고 싶어 하는 사람을 또 알고 있어요?
+play-once|game-watch|en alt|watching movies?|watching movies in English?
+play-today|game-concert|en|to concerts|to a concert
+play-try|game-concert|en alt|to concerts|to a concert
+play-yesterday|game-concert|en|to concerts|to a concert
+play-again|game-concert|en|to concerts|to a concert
+play-better|game-concert|en|to concerts|to a concert
+play-friend|game-concert|en|to concerts|to a concert
+play-invite|game-concert|en|to concerts|to a concert
+partner-evening|game-concert|en|to concerts|to a concert
+partner-else|game-concert|en|to concerts|to a concert

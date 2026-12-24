@@ -191,6 +191,13 @@ const contextPairs:[RegExp,string][]=[
  [/\bthey say(?= it'll be\b)/gi,'~라고 해요'],
  [/\baround here(?=\?$)/gi,'이 근처에'],
  [/\ball week\b/gi,'일주일 내내'],
+ [/\b[Pp]lay(?:s|ed|ing)? (Go)\b/g,'바둑'],
+ [/\b(?:do|does|did|doing|done) some (stretches)\b/gi,'스트레칭 동작'],
+ [/\b(?:meditate|meditates|meditated|meditating) (in silence)\b/gi,'말없이 조용히'],
+ [/\bhorseback riding\b/gi,'승마'],
+ [/\b(?:take|takes|took|taking|taken)(?= a (?:dance|fitness) class\b)/gi,'수업을 듣다'],
+ [/\banyone else(?= who['’]d like to\b)/gi,'다른 누군가'],
+ [/\b(?:have|having|had|has)(?= a picnic\b)/gi,'소풍을 즐기다'],
  [/\b(?:thanks|thank you) for(?= helping me\b)/gi,'~해 줘서 고마워요'],
 ]
 export function notation(text:string){
@@ -271,12 +278,12 @@ function repeatedPart(source:Item,en:string):Repeated|undefined{
  const tokens=tokensOf(en.toLowerCase())
  // A registered paraphrase may switch between a participle and a past
  // or base form. Keep the object reading only when the verb also matches.
- const taskForm=action&&source.alt?.includes(en)&&(source.pattern==='task-already'||source.pattern==='task-done')
+ const changedVerb=action&&source.alt?.includes(en)&&['task-already','task-done','play-once'].includes(source.pattern)
  const matches=tokens.flatMap((word,n)=>{
   if(!phrase.slice(1).every((part,k)=>part===tokens[n+k+1]))return []
   if(word===phrase[0])return [n]
   const gerund=action&&source.pattern==='play-like'&&word.endsWith('ing')
-  return (taskForm||gerund)&&formCandidates(word).some(i=>i.pos==='동사'&&i.en===phrase[0])?[n]:[]
+  return (changedVerb||gerund)&&formCandidates(word).some(i=>i.pos==='동사'&&i.en===phrase[0])?[n]:[]
  })
  if(matches.length!==1)return
  const start=matches[0]

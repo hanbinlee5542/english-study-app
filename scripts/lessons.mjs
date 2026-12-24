@@ -154,6 +154,17 @@ const insertions=new Map()
 let duplicates=0
 const skipped=new Set()
 const edits=readFrameEdits(await lines('content/frame-edits.txt'))
+// A correction may change the conjugation of the same verb. Check it against
+// the existing slot and retain the shared grammar for the original question.
+const variants=new Map()
+const explanations={}
+for(const row of await lines('content/frame-variants.txt')){
+ const [frame,slot,form,grammar,tip,...extra]=row.split('|')
+ const name=frame+':'+slot
+ assert(!variants.has(name)&&!extra.length&&actions.has(slot)&&['en','third','past','pp','ing'].includes(form),'Invalid verb correction '+name)
+ assert(grammar&&tip&&/[가-힣]/.test(tip),'Missing correction note '+name)
+ variants.set(name,{form,grammar,tip})
+}
 const examples=new Map()
 await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt=''],file)=>{
  assert(!templates.has(id)&&/^[a-z0-9-]+$/.test(id)&&/^[2-8]$/.test(level)&&/^[0-6]$/.test(grade),file+' '+id)
@@ -186,7 +197,17 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
     const offset=before.trim()?before.trim().split(/[~\s]+/).filter(Boolean).length:0
     if(frame.length===4)frame.push(offset)
     assert.equal(frame[4],offset,'Inconsistent slot position '+id)
-    assert.equal(english.split(' ')[offset].toLowerCase().replace(/[.,?!;:]+$/,''),value.forms[match[1]].split(' ')[0].toLowerCase(),'Incorrect slot position '+id+' '+slot)
+    const name=id+':'+slot
+    const variant=variants.get(name)
+    if(variant){
+     assert(copy.en!==original.en&&variant.form!==match[1],'Unchanged verb correction '+name)
+     const phrase=value.forms[variant.form].toLowerCase()
+     const tail=english.split(' ').slice(offset).join(' ').toLowerCase().replace(/[.,?!;:]+$/,'')
+     assert(tail===phrase||tail.startsWith(phrase+' '),'Incorrect corrected verb phrase '+name)
+     explanations[name]=[edits.previous[name].length,variant.grammar,variant.tip]
+     variants.delete(name)
+    }
+    assert.equal(english.split(' ')[offset].toLowerCase().replace(/[.,?!;:]+$/,''),value.forms[variant?.form??match[1]].split(' ')[0].toLowerCase(),'Incorrect slot position '+id+' '+slot)
   }
   const parts=copy.literal?copy.literal.split('~'):[]
   const expected=copy.alt?copy.alt.split(';').map(format):[]
@@ -216,12 +237,13 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
  assert(used>0,'Frame has no unique examples '+id)
 })
 edits.check()
+assert(!variants.size,'Unknown verb corrections '+[...variants.keys()])
 for(const [slot,value] of slots)for(const id of value.exception)assert(skipped.has(slot+':'+id),'Unmatched exclusion '+slot+':'+id)
 assert.equal(coverage.size,slots.size,'Unused entries '+[...slots.keys()].filter(word=>!coverage.has(word)).join(', '))
 const frames=[...templates.values()]
 const levels=Array(9).fill(0)
 for(const row of rows)levels[frames[row[0]][1]]++
-const metadata={version:1,previous:edits.previous,origin:'Dayling',slots:slots.size,frames:frames.length,insertions:Object.fromEntries(insertions),actions:Object.fromEntries(actions),adjectives:Object.fromEntries(adjectives),levels,...licenses}
+const metadata={version:1,explanations,previous:edits.previous,origin:'Dayling',slots:slots.size,frames:frames.length,insertions:Object.fromEntries(insertions),actions:Object.fromEntries(actions),adjectives:Object.fromEntries(adjectives),levels,...licenses}
 const generated=rows.map(([n,,topic,grade])=>({level:frames[n][1],topic,grade}))
 const publications=[]
 for(const file of (await readdir('content/reviewed')).filter(name=>name.endsWith('.json')).sort()){

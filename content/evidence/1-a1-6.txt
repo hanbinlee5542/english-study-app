@@ -59,7 +59,7 @@ phrase:question-mark|물음표|4GjdRa5ehpHf2zk_
 phrase:coffee-to-go|포장할 커피|ZFhYQH_eC_9j6b8p
 phrase:for-here-or-to-go|매장에서 드시나요 아니면 포장하시나요|E0BylsR73fv-B1MG
 phrase:fast-food|패스트푸드|vU1lpsElTu0ydSjo
-phrase:table-tennis|탁구|11vTxB8PGGIYgvU3
+phrase:table-tennis|탁구|t-PVKc_WIq9iXqzk
 phrase:window-seat|창가 자리|9nYjrcl1efq2E0gq
 phrase:aisle-seat|통로 쪽 자리|hu3hzY8FyTQMtOjL
 phrase:one-way-ticket|편도 표|8w2SIw48DzjuXZSU

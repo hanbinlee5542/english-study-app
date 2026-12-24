@@ -19,7 +19,7 @@ type Row=[frame:number,slot:string,topic:string,grade:number,english:string,tran
 type Reading=[grade:number,topic:string,gloss:string,context:string,example:string,translation:string,tip:string]
 type Expression=[grade:number,topic:string,en:string,gloss:string,example:string,translation:string,tip:string,forms:string[],senses?:[string,string,Reading[]]]
 type Earlier={en:string,ko:string,literal:string,alt:string}
-type Pack=[{version:number,reviews?:PracticeReviews,previous?:Record<string,Earlier[]>,previousLessons?:Record<string,Item[]>,frames:number,levels:number[],actions?:Record<string,[string,string?]>,insertions?:Record<string,string>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
+type Pack=[{version:number,reviews?:PracticeReviews,explanations?:Record<string,[number,string,string]>,previous?:Record<string,Earlier[]>,previousLessons?:Record<string,Item[]>,frames:number,levels:number[],actions?:Record<string,[string,string?]>,insertions?:Record<string,string>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
 
 export function decodeLessons(bytes:Uint8Array):Item[]{
  return decodeLessonPack(bytes).items
@@ -28,10 +28,15 @@ export function decodeLessons(bytes:Uint8Array):Item[]{
 export function decodeLessonPack(bytes:Uint8Array,expected:string|undefined=import.meta.env.DAYLING_PRACTICE_TAG){
  const [info,frames,rows,expressions=[],edited=[]]=JSON.parse(decodeTextPack(bytes)) as Pack
  if(info.version!==1||frames.length!==info.frames||rows.length!==info.levels.reduce((n,x)=>n+x,0))throw Error('문장 자료 버전 오류')
- const makeItem=([n,slot,topic,grade,english,ko,korean,alternatives]:Row):Item=>{
+ const makeItem=([n,slot,topic,grade,english,ko,korean,alternatives]:Row,edition=Infinity):Item=>{
   const [pattern,level,grammar,tip,offset]=frames[n]
   const parts=english.split('~')
   const item:Item={id:'drill:'+pattern+':'+slot,pattern,slot,level,grade,topic,grammar,tip,en:parts.join(' '),ko}
+  const note=info.explanations?.[pattern+':'+slot]
+  if(note&&edition>=note[0]){
+   item.grammar=note[1]
+   item.tip=note[2]
+  }
   const action=info.actions?.[slot]
   if(action&&offset!==undefined){
    const [phrase,ref]=action
@@ -57,8 +62,8 @@ export function decodeLessonPack(bytes:Uint8Array,expected:string|undefined=impo
   if(previous?.length){
    const [n,slot,topic,grade]=row
    const format=(text:string)=>item.level===2?text:text.charAt(0).toUpperCase()+text.slice(1)
-   registerEditions(item,previous.map(({en,ko,literal,alt})=>
-    makeItem([n,slot,topic,grade,format(en),ko,literal?literal.split('~'):[],alt?alt.split(';').map(format):[]])
+   registerEditions(item,previous.map(({en,ko,literal,alt},edition)=>
+    makeItem([n,slot,topic,grade,format(en),ko,literal?literal.split('~'):[],alt?alt.split(';').map(format):[]],edition)
    ))
   }
   return item

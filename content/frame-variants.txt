@@ -1,0 +1,2 @@
+# 교정표에서 행동 동사의 활용을 바꾼 경우에만 쓴다. 열 순서는 문형, 상황, 활용형, 문법, 해설이다.
+play-once|game-try|pp|경험을 묻는 현재완료|Have you ever 뒤에 try의 과거분사 tried를 붙여 경험을 물어요. try new restaurants는 ‘새로운 식당에 가 보다’라는 뜻이에요.

@@ -804,3 +804,48 @@ it('explains the next few days as a duration and still lets the learner save sha
  expect(links.find(l=>l.token==='shade')?.item.ko).toBe('그늘')
  expect(drill('day-repeat:weather-storm').ko).toBe('이번 주 내내 폭풍우가 쳤어요.')
 })
+it('preserves each activity and its object in all 104 A2 Have you ever answers',()=>{
+ const items=entries.filter(i=>i.grade===2&&i.pattern==='play-once')
+ expect(items).toHaveLength(104)
+ for(const item of items){
+  const alternate=item.alt![0]
+  const other=sentenceReading(item,alternate)
+  const meanings=(links:ReturnType<typeof wordLinks>)=>links.filter(l=>!l.grammar&&l.item.en!=='ever').map(l=>[l.item.id,l.item.ko,l.usage?.gloss])
+  expect(other.links.filter(l=>l.ambiguous).map(l=>l.token),item.id).toEqual([])
+  expect(meanings(other.links),item.id).toEqual(meanings(wordLinks(item)))
+  expect(check(item,question(item,'write',baseItems),alternate,true)).toBe('correct')
+ }
+ const drill=(key:string)=>units.get('drill:'+key+'|')!
+ for(const [slot,meaning] of [['art-paint','그림'],['art-camera','사진']]){
+  const item=drill('play-once:'+slot)
+  expect(sentenceReading(item,item.alt![0]).links.find(l=>l.token==='pictures')?.item.ko).toBe(meaning)
+ }
+ const go=drill('play-once:game-go')
+ const game=sentenceReading(go,go.alt![0])
+ expect(game.notes).toContainEqual({short:'Go',long:'바둑'})
+ expect(game.links.some(l=>l.item.en==='go')).toBe(false)
+ expect(sentenceReading(go,'Go and play outside.').notes.some(n=>n.long==='바둑')).toBe(false)
+ const forest=drill('play-try:land-forest')
+ for(const en of [forest.en,...forest.alt!]){
+  expect(sentenceReading(forest,en).links.find(l=>l.token==='woods')?.usage?.gloss).toBe('숲')
+ }
+ expect(wordLinks(drill('play-phrase:land-herbs')).find(l=>l.token==='grow')?.usage?.gloss).toBe('키우다')
+})
+it('keeps the old restaurant question with its own grammar and checks corrected conjugation in new sessions',()=>{
+ const item=units.get('drill:play-once:game-try|')!
+ const q=question(item,'write',baseItems)
+ expect(item).toMatchObject({en:'Have you ever tried new restaurants?',ko:'새로운 식당에 가 본 적 있어요?',grammar:'경험을 묻는 현재완료'})
+ expect(item.tip).toContain('과거분사 tried')
+ expect(check(item,q,'Have you tried new restaurants?',true)).toBe('correct')
+ const old={...q,edition:undefined}
+ const s=begin('교정 전 식당 질문',[old])
+ const reopened=verify(JSON.parse(JSON.stringify(setSession(initialProfile(),s))),lookup)
+ const previous=askedItem(item,reopened.sessions[s.id].queue[0])
+ expect(previous).toMatchObject({en:'Have you tried trying new restaurants?',grammar:'동명사'})
+ expect(check(previous,old,previous.alt![0],true)).toBe('correct')
+ expect(check(item,q,previous.en,true)).not.toBe('correct')
+ expect(wordLinks(item).find(l=>l.token==='tried')?.usage?.gloss).toBe('가 보다')
+ const siblings=entries.filter(i=>i.grade===2&&i.slot==='game-try')
+ expect(siblings.filter(i=>/tried trying|try to try|restaurants after dinner/i.test(i.en))).toEqual([])
+ expect(siblings.filter(i=>/봐 본|사람 아는 분/.test(i.ko))).toEqual([])
+})

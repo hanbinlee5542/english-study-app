@@ -29,8 +29,8 @@ light|가벼운|bag/backpack is @;travel @;as @ as
 light|불을 붙이다|@ the/a candles/candle/fire
 ticket|딱지|parking/speeding @
 ticket|표|train/flight/movie/concert/my/your/the/a @
-work|일|from/for/of/at/to/much/my/your/his/her/our/the/their/else's @;@ on the project
-work|일하다|@ from home;@ as/at;still/i/you/they/we/to @
+work|일|from/for/of/at/much/my/your/his/her/our/the/their/else's @;@ on the project
+work|일하다|@ from home;@ as/at;still/i/you/they/we/to @;to @ on/with/from/as/for/in/through
 work|작동하다|it/phone/camera/printer/system/app @;does * @
 mind|꺼리다|would/do you @;don't/wouldn't @
 record|녹음하다|@ a voice/message/song;@ the meeting
@@ -2234,3 +2234,176 @@ appreciate|감사하다|would/i'd @ it if
 would|할 것이다|i @ appreciate it if;@ appreciate
 hold up|지연시키다|flight been @;was @ by traffic;we were @
 pick up|찾으러 가다|bags at the front desk after we check out and @;bags at the front desk and @
+turn|~살이 되다|@ # $/in/next/last/this/today/tomorrow/yesterday/on/years;@ one/two/three/four/five/six/seven/eight/nine/ten/eleven/twelve/thirteen/fourteen/fifteen/sixteen/seventeen/eighteen/nineteen/twenty/thirty/forty/fifty/sixty/seventy/eighty/ninety $/in/next/last/this/today/tomorrow/yesterday/on/years/when/before
+cost|잃게 하다|@ the mayor;@ me/you/him/her/them/us the/a game/job/match/chance/opportunity/contract;@ him/her his/her job
+# 부탁과 간접 의문문에서 쓰는 조동사
+could|해 주시겠어요|if you @ help;wondering if you @;@ you get me;separately @ you put;a moment @ you;so @ you send;^ @ you say/write/schedule/mop/sum;^ @ someone take a look;@ you leave it with;@ you ask them to call
+could|해도 될까요|^ @ we reschedule;@ we check whether
+could|할 수 있었다|realized i @ use them;residents @ ask;models @ not adequately;no witness @;a goal i @ stick to
+could|할 수도 있다|@ the apparent improvement
+would|할 거라고|@ go on sale;thought it @ be safer;the street @ be;promise to myself that i @;the vegetables @ cook
+would|할 것이다|how long it/they @ take/stay;time they @ need;how much work it @ take;which @ incur;or @ i need;boundaries @ give;amendment @ curb;drift @ be;@ be soft enough
+would|했을 것이다|@ have washed/asked/ordered
+may|~일지도 모른다|@ sound;it/delay @ be;@ have misunderstood
+may|~해도 된다|either party @ terminate
+# 일상, 가게와 직장
+come up|생기다|assignment/problem/emergency @ $;urgent assignment @
+come up|표시되다|@ at the register;price/message/error @ on the screen;@ on my screen;price that @ at
+risk|위험을 감수하다|@ having to;@ missing the deadline;than @ losing
+actually|실제로|@ cost;was @ going to;@ the better
+end|끝|on their/our/my/your @ $;the @ of last
+issue|호|in the next @ $;next @ of
+issue|쟁점|sum up the @;@ that users
+debate|토론|during the @;the @ over
+anywhere|아무 데도|can't/couldn't find it/them @;don't/doesn't appear @;didn't/couldn't see it @
+miss|그리워하다|i @ most about;@ our conversations;@ the people who;how much i'd @
+miss|놓치다|@ the deadline;@ the first/last part;@ the first ten minutes
+group|모임|joined the @;join our/the @
+sound|들리다|may/might @ $/it;made it @;mean to @
+close|닫다|about to @ $;@ today $;the window won't @;the door won't @
+closed|닫힌|is/are @ for repairs;was @ yesterday;be @ on monday;store/shop/school/office is @ $
+several|몇몇의|@ readers/students/days/times/lawmakers/weeks/months/years
+exchange|교환하다|to @ this;can i @ this;to @ it $
+process|과정|through the @ $;over the @ with;the approval @
+discuss|논의하다|let's @;spent @;council will @;we @ the text
+question|질문|collecting @ about;their @ several days;an open @
+question|의문을 제기하다|@ the legality/feasibility of
+cost|비용이 들다|actually @ $;for two @ $
+hard|어려운|the @ it becomes;it's @ to;it's @ for me;@ than i had
+fail|실패하다|@ to account;tried and @ to
+live|살다|about @ near;no longer @ in;parents @ in;aunt @ near;i @ here;woman who @ in;people who @ next door;rather @ in
+life|삶|daily @ $
+relaxing|편안하게 해 주는|really @ $
+phone|전화기|our @ $;looking at our @
+manage|해내다|finally @ to;we @ to finish;always @ to
+use|사용하다|can/could i @ a/my/your;which pictures to @
+department|부서|from different @
+branch|지점|another @ might
+work|일하다|i started @ that
+work|작동하다|* stopped @ i;radiator hasn't been @
+work|일|before/after @ $
+guide|안내서|the @ i found online
+guide|안내원|the @ who picked
+room|방|left the @;a @ with a double;the @ and
+test|시험하다|to @ against;race @ your
+test|시험|my @ results;before a @;prepare for the @
+show|보여주다|the app @ that
+meet|만나다|let's @ near/on;hadn't @ a;@ my friend;to @ at the;to @ new people;@ the singers
+join|참여하다|i @ the group;i @ the school orchestra;@ our dance class;i @ a running club
+compelling|설득력 있는|@ as the argument;find it @
+disagree|의견이 다르다|we @ about;even if we @
+own|자신의|my @ resentment;in my @ words
+publish|발표하다|@ a follow-up story;@ a report showing
+address|다루다|can @ them on
+address|주소|and its @ so
+read|읽다|i'm @ about;we're @ a;just @ a
+could|~할 수 있는지|asked whether/if we/i/you/he/she/they @;sure i @ do it
+lead|이어지다|street that @ to;road/path/street/trail/bridge @ to;@ to the station/airport/hotel/beach
+spot|빈자리|last available @;a @ on the tour;any available @;@ left on the tour
+spot|부위|the exact @ where my/your;the @ where it hurts;@ on my back where
+lead|초래하다|@ to mistakes/problems/delays/confusion/stress/errors;@ to a delay
+# 토론, 수업과 프로젝트
+research|연구|spent on @;@ into *;according to the @
+column|칼럼|wrote that/a/the @ about;write a @ for
+interview|인터뷰하다|i @ the residents;months @ people about
+panel|토론자단|the @ can address;discussion @
+sentence|문장|in a single @;key @ $;one complete @
+survey|조사|the two @;compared the @
+latest|최신의|@ findings/news/version
+speaker|발표자|the @ views on;the @ views about
+experience|경험|the @ of those;@ of those who
+experience|경력|have @ as a/an;have work @
+help|돕다|if that @ $
+too|너무|@ busy/tired/late/young/early to
+head|향하다|i'm/we're @ to;we/i @ out to
+repair|수리|closed for @;for the @ $
+block|구획|around the @ $;around the @ to
+cross|건너다|without @ any busy;@ the street/road/bridge
+far|멀리|were @ from the;as @ from the * as possible
+stairs|계단|taking the @;take the @ $;up/down the @
+leave|떠나다|before @ the hotel;@ the hotel at
+search|찾다|after @ the whole
+ask|묻다|if anyone @ about;to @ you again
+pick up|찾으러 가다|i'll be back to @ tomorrow
+pick up|데리러 가다|the guide who @ at the station;driver who @ at;@ at the airport/station
+project|과제|a school @
+her|그녀에게|gave @ an appreciation;gave @ the book
+interview|인터뷰|the/an @ with a/an;@ with the author
+come across|우연히 발견하다|@ an interview;@ an old photo
+answer|대답하다|to @ all my/your;@ my question
+learn|배우다|we @ instead about;i @ how to
+kind|종류|the @ of practical;what @ of
+normally|보통|who @ helps
+page|웹페이지|the @ freezes;this @ freezes
+call|전화하다|i'd @ ahead;@ ahead to
+later|나중에|the date @ without
+press|누르다|to @ to;@ the button/key
+option|선택 항목|the @ it tells;menu @ $
+appear|나타나다|don't/doesn't @ anywhere
+date|날짜|change the @;the @ when i
+force|강요하다|storm @ us to;@ them to change
+plan|계획|our travel @;the @ to work from
+change|바꾸다|could be @ and;the date was @
+enter|입력하다|@ my/your payment;@ my/your password;@ the verification code
+detail|세부 정보|payment @;booking @
+before|하기 전에|@ the study group met
+class|수업|part of @;first ten minutes of @
+mind|마음|fresh in our @;in our @ $
+exactly|정확히|telling us @ what;remember @ when
+notice|통지|a @ about;a @ on the door
+appreciate|감사하다|what i @ most
+directly|직접|the mayor @ about
+memory|기억|relying on my @
+manage|해내다|how we @ to
+# 일상, 여행과 상태
+wake up|잠에서 깨다|when we @ let's;when i @ this morning;i @ with a
+change|변하다|forecast keeps @
+suit|어울리다|@ me $
+promise|약속|making a @
+stick|지키다|goal i could @ to;@ to the plan
+late|늦게|until @ in the
+still|여전히|probably @ be
+change|변화|make a @ $
+fit|맞다|it doesn't @;will @ through;will @ before we
+early|일찍|by so @ i;came in @ this morning;out @ and took
+finish|마치다|i just @
+when|할 때|^ @ this * stopped
+interest|관심|a strong @ in
+cost|비용이 들다|room @ $;two nights @ $
+resume|이력서|us your @;send a @
+outsource|외부에 위탁하다|had been @
+guarantee|보장하다|hotel couldn't @
+picture|사진|take/taking/took @ inside/near
+explore|탐험하다|time to @ the
+share|공유하다|were to @ it
+meet|만나다|hadn't @ an;@ at the entrance
+measure|측정하다|to @ the space
+sun|태양|the @ goes down;before the @ sets
+rest|나머지|for the @ of the
+key|핵심적인|the @ sentences
+room|방|a @ overlooking
+access|접근|@ to clean/healthy/sports/public/language/affordable
+worse|더 나쁜|was @ than it had been
+would|했을 것이다|by so early i @ have
+one|한 사람|my father was @
+home|집에|stay/stays/stayed/staying @;i'm/we're/she's/he's @ today
+title|제목|a @ for the essay
+room|방|a @ with a balcony/private/kitchenette;a @ on the first/top floor
+wake up|잠에서 깨다|i @ with an/heartburn/back
+public|공공의|@ art;free @ wi-fi
+that|저것|is @ city hall
+near|근처에|@ city hall
+far|멀리|@ from city hall
+more|더 많은|@ fruit
+more|더|doing it @ often
+chill|오한|a slight @
+backup|백업|restored/restoring the @
+link|링크|shared/sharing the @
+next|다음의|@ chapter/step/light
+next|다음에|chapter @ $
+text|글|copying the @
+class|수업|the @ notes;notes before @
+training|훈련|@ manual
+litter|쓰레기|picks/pick/picking/picked up @
+access|접근|@ to fresh food
+work|직장|at @ $;go/goes/went/going/get/got/getting/walk/walking/walked/drive/drove/driving/bike/biking/biked/ride/riding/run/commute/commuting/way/back/return/heading to @;on my/your/our/their way to @;back from @;home from @;at @ today;left for @

@@ -4,10 +4,10 @@ bike|bike|자전거|book-bike-trip book-bike out-bike city-bikes
 building|building|건물|role-inspector
 ticket|ticket|표|book-bus book-ferry
 butter|butter|버터|croissant
-class|class|수업|book-baking study-notes campus-print campus-enroll fit-zumba
+class|class|수업|study-notes campus-print campus-enroll fit-zumba
 cough|cough|기침|symptom-cough
 fish|fish|생선|fish-taco
-guided|guided|안내가 있는|book-mountain book-castle
+guided|guided|안내가 있는|book-mountain
 mail|mail|우편|role-mail
 room|room|방|book-pets book-quiet book-single book-access work-hall campus-book
 officer|officer|경찰관|role-police

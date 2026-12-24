@@ -3,6 +3,7 @@ import {readFile,readdir,mkdir,writeFile} from 'node:fs/promises'
 import {gzipSync} from 'node:zlib'
 import {strict as assert} from 'node:assert'
 import {isDeepStrictEqual} from 'node:util'
+import {readSeparable,includesExpression} from '../src/content/separableRules.ts'
 import {reviewedBatches} from './review.ts'
 
 const lines=async path=>(await readFile(path,'utf8')).split(/\r?\n/).map(s=>s.trim()).filter(s=>s&&!s.startsWith('#'))
@@ -70,6 +71,7 @@ const reserve=new Set()
 const alternatives=new Set()
 const curated=[]
 const expressions=[]
+const separable=readSeparable(await readFile('src/content/separable.txt','utf8'))
 const matchPhrases=new Set()
 const meanings=new Map()
 let definition
@@ -109,7 +111,7 @@ for(const row of await lines('content/expressions.txt')){
  assert(extra.length===0&&/^[0-6]$/.test(grade)&&subjects.includes(topic)&&en&&ko&&example&&translation&&tip,'Invalid expression '+row)
  assert(!reserve.has(key(en))&&!alternatives.has(key(en)),'Duplicate expression '+en)
  assert([ko,translation,tip].every(s=>/[가-힣]/.test(s))&&/^[A-Z]/.test(example)&&/[.!?]$/.test(example),'Check example '+en)
- assert(matches.some(s=>example.toLowerCase().replaceAll('’',"'").includes(s)),'Example missing expression '+en)
+ assert(includesExpression(en,matches,example,separable,ko.split('/')[0]),'Example missing expression '+en)
  for(const match of matches){
   assert(!matchPhrases.has(match)&&/^[a-z'-]+(?: [a-z'-]+)+$/.test(match),'Check expression form '+match)
   matchPhrases.add(match)
@@ -119,7 +121,7 @@ for(const row of await lines('content/expressions.txt')){
  const senses=meanings.get(en)
  if(senses){
   assert(senses[2].length,'No second sense '+en)
-  for(const [, , , ,sentence] of senses[2])assert(matches.some(s=>sentence.toLowerCase().includes(s)),'Check example '+sentence)
+  for(const [, ,gloss, ,sentence] of senses[2])assert(includesExpression(en,matches,sentence,separable,gloss.split('/')[0]),'Check example '+sentence)
   meanings.delete(en)
  }
  expressions.push([+grade,topic,en,ko,example,translation,tip,variants,...(senses?[senses]:[])])

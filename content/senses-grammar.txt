@@ -28,3 +28,4 @@ earlier|2|일상|부사|아까/이전에/앞서/조금 전에|같은 날 이미 
 short|2|일상/직장|형용사|부족한/모자란|시간이나 돈이 충분하지 않을 때|We're short on time today.|오늘은 시간이 부족해요.
 interview|2|사회/취미|명사|인터뷰/회견/대담|기자가 작가에게 질문하는 자리|I read an interview with the author.|그 작가와의 인터뷰를 읽었어요.
 as|4|학교/사회|접속사|비록 이지만/이지만/비록 일지라도/일지라도|형용사를 맨 앞에 두고 예상과 다른 결과를 강조할 때|Strange as it sounds, the story is true.|이상하게 들리겠지만 그 이야기는 사실이에요.
+could|3|일상/직장/학교|조동사|~할 수 있는지/할 수 있는지/할 수 있을지/할 수 있는가/할 수 있냐고|다른 사람이 가능 여부를 물어본 일을 전할 때|She asked if we could meet on Friday.|그분이 금요일에 만날 수 있는지 물어봤어요.

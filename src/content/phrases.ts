@@ -27,10 +27,23 @@ function takeout(words:string[],i:number){
 export function adjacentExpression(words:string[],index:number){
  return phraseMatches(words[index])?.find(({entry,parts})=>{
   if(!parts.every((word,n)=>word===words[index+n]))return false
+  if(index===0&&parts.length===words.length)return true
   const next=words[index+parts.length]
   if(entry.en==='a little'&&smallThings.has(next))return false
   if(entry.en==='on the right'&&correctChoices.has(next))return false
   if(entry.en==='to go'&&!takeout(words,index))return false
+  if(entry.en==='no longer'&&next==='than')return false
+  if(entry.en==='on my own'&&['terms','phone','computer','time','birthday','account','page','desk','screen'].includes(next))return false
+  if(entry.en==='head out'&&['my','your','his','her','its','their','our'].includes(words[index-1]))return false
+  if(entry.en==='focus on'&&['the','a','our','my','new','more'].includes(words[index-1]))return false
+  if(['turn into','turn out','look through','rest on','bring forward'].includes(entry.en)){
+   const noun=['the','a','an','my','our','your','his','her','this','that','one'].includes(next)?words[index+parts.length+1]:next
+   if(entry.en==='turn into'&&['street','road','alley','driveway','lane','parking'].includes(noun))return false
+   if(entry.en==='turn out'&&['light','lights','lamp','lamps'].includes(noun))return false
+   if(entry.en==='look through'&&['window','glass','door','hole','lens','telescope','microscope','binoculars'].includes(noun))return false
+   if(entry.en==='rest on'&&!['assumption','assumptions','idea','claim','evidence','premise','fact','principle','theory','decision','ability','support','shoulders'].includes(noun))return false
+   if(entry.en==='bring forward'&&['evidence','witness','argument','proposal','ideas'].includes(noun))return false
+  }
   return true
  })
 }

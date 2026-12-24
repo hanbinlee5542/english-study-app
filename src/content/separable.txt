@@ -6,7 +6,7 @@ pick up||me;us;you;him;her;them;it;bag;bags;book;books;keys;phone
 set aside|따로 떼어 놓다|hour;time;money;some time;some money;day;afternoon;morning;ten minutes;half an hour
 set aside|잠시 제쳐 두다|goal;goals;issue;issues;question;questions;plan;plans;proposal;differences;problem;problems
 set aside||it;them;that;this
-turn on||it;them;light;lights;tv;television;phone;fan;computer;radio;music;heater;oven;camera;microphone;air conditioner
+turn on||it;them;light;lights;tv;television;phone;fan;laptop;computer;radio;music;blender;toaster;refrigerator;washing machine;vacuum cleaner;hair dryer;hairdryer;portable speaker;tablet;keyboard;coffee maker;rice cooker;air purifier;printer;heater;oven;camera;microphone;air conditioner
 turn off||it;them;light;lights;tv;television;phone;fan;computer;radio;music;heater;oven;camera;microphone;air conditioner;notifications
 shut down||it;them;computer;computers;laptop;system;device
 plug in||it;them;phone;charger;laptop;computer;cable;device
@@ -46,3 +46,5 @@ throw away||it;them;trash;food;leftovers;box;boxes;bag;bags;paper;papers;bottle;
 hold back||me;you;him;her;us;them;people;students;children;progress;growth
 fill up||tank;glass;cup;bottle;container;car;van;box;bag;it;them
 sum up||it;them;this;that;discussion;idea;ideas;issue;main points;meeting;argument;story
+bring forward||meeting;appointment;deadline;date;event;flight;interview;launch;it;them
+show around||me;you;us;them;him;her;visitors;visitor;guests;new students;group

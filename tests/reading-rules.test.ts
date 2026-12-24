@@ -1,4 +1,5 @@
 import {expect,it} from 'vitest'
+import {readSeparable,includesExpression} from '../src/content/separableRules'
 import {readAssignments,readContexts} from '../src/content/readingRules'
 
 it('F04, C02 reports invalid contexts at the source before a content release',()=>{
@@ -29,4 +30,19 @@ it('F04, C02 rejects duplicate word assignments, extra columns and missing field
  for(const row of ['keep|kept|유지하다','keep|kept||three','keep|kept|기록하다|two','keep|kept|쓰다|four|five']){
   expect(()=>readAssignments(source+'\n'+row,file),row).toThrow(/slot-cues\.txt:2 /)
  }
+})
+
+it('C02, F04 checks split verb forms and word boundaries when building phrase examples',()=>{
+ const rules=readSeparable('show around||us;guest;new students\nput on|입다|coat')
+ const show=(sentence:string)=>includesExpression('show around',['show around','showed around'],sentence,rules)
+ expect(show('She showed us around.')).toBe(true)
+ expect(show('Please show the new students around.')).toBe(true)
+ expect(show('She showed us her pictures around noon.')).toBe(false)
+ expect(show('Please show everyone around.')).toBe(false)
+ expect(includesExpression('put on',['put on'],'Put your coat on.',rules,'입다')).toBe(true)
+ expect(includesExpression('put on',['put on'],'Put your coat on.',rules,'공연하다')).toBe(false)
+ expect(includesExpression('on board',['on board'],'Please get on board.',rules)).toBe(true)
+ expect(includesExpression('on board',['on board'],'A note on boarding.',rules)).toBe(false)
+ expect(()=>readSeparable('show around||us;us')).toThrow()
+ expect(()=>readSeparable('show around||us|extra')).toThrow()
 })

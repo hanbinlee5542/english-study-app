@@ -45,7 +45,7 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 
 빈칸 문제는 동작에 연결한 구동사와 사전에 등록한 연속 표현을 우선한다. 문장 안에서 붙어 있는 2~5단어를 가리며 처음부터 끝까지 가리거나 문장 부호를 넘기지 않는다. 예를 들어 `I took out the trash.`에서는 `took out`을 한꺼번에 연습한다. 빈칸 앞뒤가 모두 같은 등록 문장이 있으면 그 안의 다른 답도 허용한다. 이전 백업에 길이가 없는 빈칸은 한 단어로 유지한다. 오답 노트는 원래 빈칸을 다시 보여 준다.
 
-`src/content/separable.txt`에는 동사와 부사 사이에 넣을 수 있는 목적어를 적는다. 첫 항목은 `content/expressions.txt`의 기본 표현이다. 뜻을 지정하면 해당 목적어일 때 그 뜻을 우선 표시하고, 여러 뜻으로 읽힐 때는 비워 둔다. 붙어 있는 고정 표현을 먼저 찾고 분리형은 등록된 동사 활용과 목적어가 모두 맞을 때만 인식한다. 문장 해설에서는 목적어도 따로 조회할 수 있다. 예문 힌트에서는 분리된 표현을 포함한 구 전체를 가린다.
+`src/content/separable.txt`에는 동사와 부사 사이에 넣을 수 있는 목적어를 적는다. 첫 항목은 `content/expressions.txt`의 기본 표현이다. 뜻을 지정하면 해당 목적어일 때 그 뜻을 우선 표시하고, 여러 뜻으로 읽힐 때는 비워 둔다. 붙어 있는 고정 표현을 먼저 찾고 분리형은 등록된 동사 활용과 목적어가 모두 맞을 때만 인식한다. 문장 해설에서는 목적어도 따로 조회할 수 있다. 예문 힌트에서는 분리된 표현을 포함한 구 전체를 가린다. `scripts/lessons.mjs`와 앱은 `src/content/separableRules.ts`를 함께 쓴다. `Could you show me around?`의 `show me around`처럼 등록된 목적어와 일치하는지도 검사한다. `on boarding`처럼 단어의 일부분만 일치하는 경우는 `on board` 예문으로 인정하지 않는다.
 
 `src/content/pattern-cues.txt`에는 공용 문형에서 뜻이 고정된 단어를 등록한다. 한 줄에 표제어, 문장에 실제로 쓰인 형태, 해당 뜻의 대표 번역, 공백으로 나눈 문형 ID 목록을 `|`로 구분해 쓴다. 예를 들어 `get|get|주문하다|order-get`은 카페 주문 문형의 모든 메뉴에 적용한다. 검사는 문형마다 해당 단어가 정확히 한 번 등장하는지와 각 문장의 해설이 지정한 뜻을 여는지 확인한다. 직접 입력한 문장은 이 규칙을 사용하지 않는다. 주변 표현으로 뜻을 특정할 수 없으면 학습자가 고를 수 있게 둔다.
 
@@ -53,13 +53,13 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 
 같은 뜻으로 등록한 다른 정답은 기본 문장의 문형을 물려받지 않는다. 각 문장의 문맥으로 단어를 찾는다. `src/content/reading-cues.txt`의 `:duration`은 `ten-minute`, `2-hour`처럼 분이나 시간 단위로 뒤의 명사를 꾸미는 표현에만 해당한다. 예를 들어 `a ten-minute walk`에서 `walk`는 걸어서 가는 거리를 뜻한다. `go for a walk`처럼 사전에 구 전체가 등록된 경우는 구의 뜻을 먼저 보여 준다.
 
-환경 변수 `DAYLING_LINKS`를 `1`로 설정하고 `pnpm exec vitest run tests/content.test.ts`를 실행하면 `.local/open-choices.json`에 여러 뜻 중 선택이 필요한 표현과 해당 공용 문장, 문형 및 상황 ID가 기록된다. 새 문맥을 연결할 때는 이 파일에서 용례를 대조하고 두 가지로 읽힐 수 있는 조합은 그대로 둔다. 이미 한 가지로 해석한 연결의 정확도는 별도로 확인한다. `DAYLING_LOOKUP=have,get`으로 같은 검사를 실행하면 `.local/lookup.json`에서 지정한 표제어에 연결한 문형·상황·표기·선택한 뜻·원문을 확인할 수 있다. 여러 뜻을 제시하는 경우 선택한 뜻을 비워 둔다.
+환경 변수 `DAYLING_LINKS`를 `1`로 설정하고 `pnpm exec vitest run tests/content.test.ts`를 실행하면 `.local/open-choices.json`에 여러 뜻 중 선택이 필요한 표현별로 문형 ID, 상황 ID, 공용 문장과 `표제어|뜻` 후보가 기록된다. 새 문맥을 연결할 때는 이 파일에서 용례를 대조하고 두 가지로 읽힐 수 있는 조합은 그대로 둔다. 이미 한 가지로 해석한 연결의 정확도는 별도로 확인한다. `DAYLING_LOOKUP=have,get`으로 같은 검사를 실행하면 `.local/lookup.json`에서 지정한 표제어에 연결한 문형·상황·표기·선택한 뜻·원문을 확인할 수 있다. 여러 뜻을 제시하는 경우 선택한 뜻을 비워 둔다.
 
 숫자와 단위로 명사를 꾸미는 표현은 `src/domain/quantities.ts`에서 확인한다. `ten-minute`와 `10-minute`, `fifth-floor`와 `5th-floor`는 각각 같은 뜻으로 처리한다. 해설에는 숫자가 포함된 원래 표현을 남기고 문법 사전의 **복합 형용사**로 연결한다. 일반 채점에서는 단위와 값이 같은 등록 표현의 표기를 바꿔 쓸 수 있다. 엄격 채점에서는 적힌 표기까지 대조한다. 단독으로 쓰인 `twenty-second`처럼 뜻이 여러 가지인 표현이나 `11st-floor`처럼 순서가 잘못된 표기는 자동으로 바꾸지 않는다.
 
 일반 영작과 받아쓰기에서는 `two million three hundred thousand`와 `2,300,000`처럼 영어로 읽은 수와 숫자를 비교한다. `trillion`까지 각 단위가 큰 순서로 이어져야 한다. 전화번호처럼 나열한 숫자, 앞자리 0, 부호, 소수점 아래 자릿수를 보존한다. `June first`, `June 1st`, `June 1`은 같은 날짜로 읽고 `the seventh grade`의 순서도 인식한다. `wait a second`의 시간 단위나 `11st`처럼 잘못된 어미는 서수로 처리하지 않는다.
 
-`src/content/auxiliaries.ts`는 have, be, do 등이 문장에서 하는 역할에 따라 동사 묶음을 문법 사전에 연결한다. ‘The bus has stopped.’에서 **has stopped**는 현재완료 해설을 열고, **stopped**는 단어 stop을 연다. ‘I have a bike.’에서는 have의 동사 뜻을 표시한다. `DAYLING_GRAMMAR=1`로 실행하면 `.local/auxiliaries.json`에서 각 문법 묶음의 용례를 검토할 수 있다. 이 규칙은 해설에만 사용하며 답안 채점이나 정답률을 바꾸지 않는다.
+`src/content/auxiliaries.ts`는 have, be, do 등이 문장에서 하는 역할에 따라 동사 묶음을 문법 사전에 연결한다. ‘The bus has stopped.’에서 **has stopped**는 현재완료 해설을 열고, **stopped**는 단어 stop을 연다. ‘I have a bike.’에서는 have의 동사 뜻을 표시한다. ‘I want to go.’의 `to go`는 부정사 설명을 열고, ‘Can I get this to go?’의 `to go`는 음식 포장 표현을 연다. `I go to work.`에서는 장소를 나타내는 전치사와 일터를 가리키는 명사를 각각 조회한다. `DAYLING_GRAMMAR=1`로 실행하면 `.local/auxiliaries.json`에서 각 문법 묶음의 용례를 검토할 수 있다. 이 규칙은 해설에만 사용하며 답안 채점이나 정답률을 바꾸지 않는다.
 
 ### 발음과 품사 확인
 
@@ -83,6 +83,8 @@ CMUdict에 발음이 여러 개 있는 경우 첫 항목이 학습 중인 품사
 3. `content/verb-en.txt`와 `content/verb-ko.txt`에 문형에 필요한 활용형을 둔다. 결합 시 영어와 한국어 형태, 한국어 조사를 문맥에 맞춰 선택한다.
 4. `node scripts/lessons.mjs --examples`로 각 문형의 첫 예문을 확인한다. 나머지 결합도 주제 적합성, 자연스러운 번역, 대체 정답의 동등성, 수준을 확인한다. 문장에 포함된 단어를 다른 시제로 바꾸기만 한 형태를 별도 문형으로 추가하지 않는다.
 5. 실행 시 표시할 ID는 문형과 상황의 고유 ID를 조합한다. 행 순서가 바뀌어도 이전 학습 기록과 연결된다. 문장 검색과 문제 구성에만 결합한 결과를 쓰고, 기기의 전체 백업에는 식별자와 개인 기록을 담는다.
+
+`pnpm run content`는 `src/content/readingRules.ts`로 문형·상황별 단어 지정 및 주변 단어 조건을 확인한다. `@`가 없거나 두 번 나온 경우, 대문자·잘못된 경계·빈 선택지·같은 조건의 중복이 있으면 파일명과 줄 번호를 출력한다. 조건이 겹치면 앞뒤 단어를 더 많이 지정한 쪽을 우선한다. 길이가 같으면 원본 순서를 따른다.
 
 `content/expressions.txt`와 `content/phrase-senses.txt`에는 짧은 표현과 뜻별 예문을 넣는다. `content/action-links.txt`로 문형의 동작과 뜻을 연결한다. `src/content/reading-cues.txt`에서 주변 단어를 보고 뜻을 고르는 조건을 보완한다. 조건에 맞는 뜻이 없고 가능한 뜻이 여러 개면 학습자가 문장 해설에서 직접 선택할 수 있다.
 

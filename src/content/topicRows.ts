@@ -141,6 +141,7 @@ export default `
 항목|phrase:go-bad
 
 @음식|조리와 주방
+항목|phrase:cooking-class
 단어|finely clove=마늘_한_쪽 parsley simmer
 항목|phrase:cutting-board phrase:left-over
 항목|lesson:kitchen-soup lesson:kitchen-salt lesson:kitchen-stir lesson:kitchen-plates lesson:kitchen-oven lesson:kitchen-wash lesson:kitchen-heat lesson:kitchen-garlic lesson:kitchen-oil lesson:kitchen-knife
@@ -178,6 +179,7 @@ export default `
 문구|book-window
 항목|phrase:baggage-claim phrase:baggage-claim-ticket phrase:flight-attendant phrase:take-off=이륙하다 phrase:boarding-pass phrase:check-in phrase:conveyor-belt phrase:airport-shuttle lesson:trip-plane lesson:trip-bag lesson:trip-bags lesson:voyage-gate
 @여행|호텔과 숙박
+항목|phrase:confirmation-email
 단어|email=이메일을_보내다 offer=제공하다
 항목|lesson:stay-front lesson:stay-safe lesson:stay-card lesson:stay-towels lesson:stay-time lesson:stay-clean lesson:stay-rate lesson:stay-noise lesson:stay-luggage lesson:stay-charge
 항목|lesson:stay-change lesson:stay-receipt
@@ -194,6 +196,9 @@ export default `
 문구|mine-pillow
 항목|phrase:check-in phrase:check-out=체크아웃하다 phrase:double-bed phrase:double-room lesson:trip-hotel lesson:voyage-desk lesson:voyage-room lesson:tour-desk
 @여행|교통과 길 찾기
+단어|lead=이어지다
+항목|phrase:head-out
+항목|phrase:ahead-of phrase:at-the-end-of
 항목|lesson:route-bridge lesson:route-distance lesson:route-light lesson:route-stand lesson:route-walk lesson:route-sign lesson:route-museum lesson:route-exit lesson:route-shortcut lesson:route-missed
 항목|lesson:route-confusing lesson:route-warning
 단어|timetable metro railroad streetcar minibus scooter motorbike crossroads avenue freeway
@@ -215,6 +220,10 @@ export default `
 항목|phrase:bus-stop phrase:on-foot phrase:car-rental phrase:drop-me-off phrase:next-to phrase:across-from phrase:on-the-right phrase:get-off phrase:in-front-of phrase:on-the-way phrase:get-out-of lesson:trip-bus
 항목|lesson:trip-stop lesson:trip-cab lesson:trip-red-bus lesson:trip-train lesson:trip-map lesson:voyage-bus lesson:voyage-platform lesson:tour-ferry
 @여행|관광과 명소
+항목|phrase:show-around
+단어|spot=빈자리
+항목|phrase:confirmation-email
+항목|phrase:guided-tour phrase:on-my-own
 항목|phrase:ticket-office phrase:on-the-way-back phrase:how-far
 단어|reenter
 항목|lesson:tour-camera lesson:tour-view lesson:tour-guided lesson:tour-museum lesson:tour-ruins lesson:tour-map lesson:tour-hill lesson:tour-ticket lesson:tour-tip lesson:tour-weekend
@@ -282,7 +291,7 @@ export default `
 
 @일상|집안일
 항목|phrase:throw-away
-단어|home=집,집으로 house clean=청소하다 floor=바닥 sweep mop=대걸레,물걸레로_닦다 wash laundry vacuum=진공청소기,진공청소기로_청소하다 bathroom bedroom
+단어|home=집,집으로,집에 house clean=청소하다 floor=바닥 sweep mop=대걸레,물걸레로_닦다 wash laundry vacuum=진공청소기,진공청소기로_청소하다 bathroom bedroom
 단어|trash garbage towel fridge refrigerator chore do fold iron=다림질하다 dirty tidy=정리하다,깔끔한 cloth
 단어|detergent wipe dry=말리다 broom sink=싱크대 table=탁자 water=물을_주다 dust bed closet shelf organize
 단어|hang=걸다,걸려_있다 bag empty=비우다 recycle recycling bin=쓰레기통 basket clothes clothesline counter=조리대 cook=요리하다 plate
@@ -291,7 +300,7 @@ export default `
 문구|groceries counter rug hall recycle patio shelves fridge
 항목|phrase:washing-machine phrase:trash-can phrase:garbage-disposal lesson:day-laundry lesson:routine-clean lesson:routine-kitchen lesson:housing-washer
 @일상|집과 이사
-단어|home=집,집으로 house apartment room=방 bedroom bathroom kitchen sofa furniture rent=빌리다,임대료,임대하다 agent tenant
+단어|home=집,집으로,집에 house apartment room=방 bedroom bathroom kitchen sofa furniture rent=빌리다,임대료,임대하다 agent tenant
 단어|landlord lease=임대차_계약,임차하다 neighbor door window=창문 floor=층 garage garden wall roof ceiling stairs
 단어|entrance hallway yard elevator repair=수리 key=열쇠 deposit=보증금 address=주소 pipe light=빛 desk=책상 heating
 단어|leak=새다,누수 bed chair=의자 shelf drawer couch lamp fan=선풍기
@@ -311,6 +320,7 @@ export default `
 문구|mine-folder mine-cal mine-purse mine-medicine
 항목|phrase:first-aid-kit phrase:remote-control phrase:teddy-bear lesson:life-glasses lesson:life-key lesson:day-hat lesson:kind-key lesson:neighbor-lost lesson:house-sweater lesson:housing-pocket
 @일상|동네 생활
+항목|phrase:best-friend phrase:ever-since phrase:no-longer phrase:at-the-end-of
 단어|cinema=영화관
 단어|neighbor neighborhood town city library bank=은행 bakery cafe supermarket pool=수영장 park=공원 community
 단어|street restaurant pharmacy store=상점 place=장소 corner school hospital building nearby quiet village
@@ -320,6 +330,8 @@ export default `
 항목|lesson:neighbor-parking
 
 @학교|영어와 글쓰기
+항목|phrase:rest-on phrase:go-so-far-as-to phrase:on-the-basis-of
+항목|phrase:rather-than phrase:turn-into phrase:turn-out
 항목|phrase:sum-up
 항목|phrase:question-mark phrase:exclamation-point phrase:quotation-mark phrase:capital-letter phrase:active-voice phrase:passive-voice phrase:past-participle phrase:present-participle
 단어|vowel consonant pronoun plural singular dictation uppercase lowercase rhyme apostrophe
@@ -338,6 +350,7 @@ export default `
 문구|study-translation study-listen study-spell
 항목|phrase:look-up phrase:vocabulary-notebook phrase:write-down phrase:take-notes phrase:give-me-a-hint lesson:school-page lesson:school-write lesson:school-spell lesson:campus-notes
 @학교|시험과 과제
+항목|phrase:make-a-note-of phrase:focus-on
 항목|phrase:final-exam
 단어|schoolwork classwork oral placement tutorial final=기말고사 bibliography transcript
 단어|correct=올바른,고치다
@@ -349,6 +362,8 @@ export default `
 문구|study-evidence campus-planner
 항목|phrase:be-supposed-to phrase:turn-in phrase:give-me-a-hint phrase:study-for-a-test lesson:campus-revise lesson:campus-study lesson:campus-question
 @학교|학교생활
+항목|phrase:cooking-class
+항목|phrase:study-group phrase:as-a-group phrase:best-friend
 항목|phrase:elementary-school phrase:middle-school phrase:school-supplies
 단어|schoolbag cafeteria lunchbox chalk schoolyard homeroom schoolwork kindergarten gymnasium sharpener
 단어|highlighter handwriting chalkboard notepad elementary counselor freshman sophomore yearbook nursery
@@ -418,6 +433,8 @@ export default `
 항목|phrase:log-in phrase:log-out phrase:dark-mode phrase:airplane-mode phrase:pop-up phrase:have-a-signal lesson:design-mode
 
 @직장|회의와 발표
+항목|phrase:bring-forward phrase:on-the-basis-of phrase:focus-on
+항목|phrase:at-the-same-time phrase:would-love-to
 항목|phrase:sum-up phrase:be-able-to
 단어|member=회원 disagree=동의하지_않다
 단어|meeting team presentation purpose agenda schedule=일정 time=시간 discuss=상의하다 discussion opinion point=요점 agree
@@ -428,6 +445,8 @@ export default `
 문구|work-schedule work-hall work-arrange work-display work-copies work-priority
 항목|phrase:in-advance phrase:point-out phrase:kickoff-meeting phrase:follow-up-meeting phrase:take-questions phrase:time-slot phrase:walk-me-through lesson:work-revisit lesson:work-approval lesson:work-delays
 @직장|문서와 이메일
+항목|phrase:look-through phrase:confirmation-email phrase:make-a-note-of
+항목|phrase:by-the-end-of
 단어|table=표
 단어|notice=통지
 단어|email=이메일,이메일을_보내다 send reply=답장,답장하다 contact=연락하다 document file=파일 attach attachment=첨부_파일 write message copy=사본 print
@@ -440,7 +459,7 @@ export default `
 @직장|취업과 직무
 단어|junior=하급의 senior=상급의 division=사업부
 단어|apply=신청하다
-단어|office work=일하다,일 job=직업,일자리 career profession manager boss staff employee employer colleague coworker
+단어|office work=일하다,일,직장 job=직업,일자리 career profession manager boss staff employee employer colleague coworker
 단어|interview=면접 experience=경험 resume=이력서 skill training salary pay=급여 hire=고용하다 employ candidate internship position=직책
 단어|qualification task=과업 role duty=의무,근무 team industry company business receptionist accountant secretary director
 단어|developer editor assistant analyst consultant designer researcher retire resign quit
@@ -469,6 +488,8 @@ export default `
 문구|body-lower body-blade body-rib
 항목|phrase:lower-back phrase:shoulder-blade phrase:rib-cage lesson:open-mouth lesson:well-pulse lesson:well-posture
 @건강|증상과 진료
+단어|spot=부위
+항목|phrase:feel-better phrase:dull-ache
 단어|acute=급성의
 단어|ache=쑤시는_통증,쑤시다
 단어|headache cold=감기 fever cough=기침,기침하다 pain symptom sore injury doctor nurse hospital clinic
@@ -583,6 +604,7 @@ export default `
 문구|shop-cabinet shop-stool shop-bench
 항목|phrase:in-stock phrase:out-of-stock phrase:gift-receipt
 @쇼핑|매장과 결제
+항목|phrase:full-refund phrase:come-up=표시되다
 단어|checkout=계산대 take=받다 offer=제안
 단어|deal=가격_조건 regular=일반적인
 단어|shop
@@ -616,6 +638,7 @@ export default `
 문구|bus-access historic-sites public-health education-costs elder-isolation housing-crisis volunteer-work language-access digital-access long-term-care
 항목|phrase:in-person lesson:job-town lesson:job-neighbor lesson:civic-housing lesson:civic-fund
 @사회|법과 정치
+항목|phrase:public-opinion
 단어|reform=개혁하다
 단어|law=법 politics government public=공적인 president election vote=투표,투표하다 court=법원 judge=판사 lawyer rule=규칙 right=권리
 단어|legal=법률의,합법적인 crime policy=정책 bill=법안 freedom justice citizen majority minority candidate representative=대표 decision

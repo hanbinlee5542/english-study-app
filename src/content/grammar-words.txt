@@ -137,3 +137,15 @@ be동사|동사|be
 접속사|표현|as_if
 목적을 나타내는 so that|표현|so_that
 의문문|표현|how_long how_far
+의문사 없는 간접의문문|조동사|could:~할_수_있는지
+전치사|표현|by_the_end_of at_the_end_of ahead_of at_the_same_time on_my_own as_a_group
+구동사|표현|turn_out turn_into sum_up
+명사구|표현|best_friend study_group full_refund guided_tour
+현재완료|표현|ever_since
+부정사|표현|would_love_to be_able_to
+명사구|표현|confirmation_email dull_ache
+동사구|표현|make_a_note_of feel_better go_so_far_as_to
+전치사|표현|on_the_basis_of
+구동사|표현|rest_on look_through head_out focus_on bring_forward
+명사구|표현|cooking_class public_opinion
+구동사|표현|show_around

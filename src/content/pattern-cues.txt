@@ -37,3 +37,16 @@ table|tables|탁자|order-recheck
 charge|charged|청구하다|order-recheck
 hold|hold|잡다|object-ask
 hold|held|열다|debate-location
+could|could|해 주시겠어요|office-favor chores-while shop-replace
+miss|miss|그리워하다|sport-practice
+matter|matters|중요하다|debate-matters
+like|like|처럼|people-like
+when|when|할 때|shop-receipt
+open|open|열린|venue-open
+later|later|나중에|chores-later
+cost|cost|비용이 들다|stay-two
+old|old|오래된|shop-replace
+arrange|arrange|마련하다|shop-replace
+separate|separate|분리된|shop-replace
+pickup|pickup|수거|shop-replace
+interview|interview|면접|mood-normal

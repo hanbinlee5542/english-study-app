@@ -369,3 +369,33 @@
 1|음식|to go|포장해서/포장으로/포장/가져갈/가지고 갈/테이크아웃으로|Could I get this to go?|이거 포장해 주시겠어요?|미국에서 매장 밖으로 가져갈 음식을 주문할 때 음식이나 음료 뒤에 붙여요. 가고 싶다고 말하는 want to go와 구별하세요.
 2|일상|be able to|~할 수 있다/할 수 있다/할 수 있는/할 수 있게 되다|Will you be able to join us?|함께할 수 있겠어요?|조동사 뒤에서는 can을 겹쳐 쓰지 않고 be able to와 동사원형을 써요. 과거에 실제로 해낸 일에는 was able to도 잘 어울려요.|am able to;is able to;are able to;was able to;were able to;I'm able to;you're able to;we're able to;they're able to;she's able to;he's able to;it's able to;been able to;being able to
 3|학교|sum up|요약하다/간추리다/정리하다/요점을 정리하다|Could you sum up the main points?|핵심 내용을 요약해 주시겠어요?|긴 설명에서 중요한 내용만 뽑아 짧게 말할 때 써요. it처럼 짧은 대명사는 sum it up처럼 가운데 넣어요.|sums up;summed up;summing up
+2|일상|rather than|~하기보다는/~보다는/~하는 대신에/대신에/보다는/하기보다는|Let's walk rather than wait for a bus.|버스를 기다리느니 걸어갑시다.|서로 비교하는 두 선택의 형태를 맞추면 읽기 쉬워요. 여기서는 walk와 wait가 나란히 쓰였어요.
+2|일상|turn into|~로 변하다/~이 되다/변하다/바뀌다/되다|The rain turned into snow.|비가 눈으로 바뀌었어요.|처음의 상태가 무엇으로 달라졌는지 into 뒤에서 알려 줘요.|turns into;turned into;turning into
+3|일상|turn out|~로 밝혀지다/알고 보니 ~이다/드러나다/밝혀지다|It turned out that we lived on the same street.|알고 보니 우린 같은 거리에 살고 있었어요.|뒤에 that절을 쓰거나 to be 다음에 밝혀진 사실을 붙여요.|turns out;turned out;turning out
+2|일상|ever since|그때부터 줄곧/~한 이후로 계속/그 이후로/그때부터|We've been friends ever since we met at school.|우린 학교에서 만난 뒤로 줄곧 친구예요.|지금까지 이어지는 상태를 강조해요. 언제부터인지 이미 알면 뒤에 문장을 더 쓰지 않아도 돼요.
+1|일상|best friend|가장 친한 친구/제일 친한 친구/단짝/절친|I called my best friend after class.|수업이 끝나고 제일 친한 친구에게 전화했어요.|여럿 중 한 명이라고 말할 때는 one of my best friends로 표현해요.|best friends
+2|일상|on my own|혼자서/스스로/나 혼자/혼자 힘으로/도움 없이|I fixed the chair on my own.|혼자 힘으로 의자를 고쳤어요.|도움 없이 해낸 일을 말할 수 있어요. 남과 함께하지 않고 혼자였다는 뜻도 있어요.|on your own;on her own;on his own;on our own;on their own;on its own
+1|일상|would love to|정말 ~하고 싶다/정말 하고 싶다/기꺼이 ~하겠다/그러고 싶다/꼭 ~하고 싶다|I'd love to join you for lunch.|저도 점심 꼭 같이 먹고 싶어요.|초대에 흔쾌히 응할 때 쓸 수 있어요. 앞에서 제안한 행동이 분명하면 to에서 멈춰도 돼요.|I'd love to;you'd love to;she'd love to;he'd love to;we'd love to;they'd love to
+2|일상|no longer|더 이상 ~않다/더는 ~않다/이제는 ~않다/더 이상/더는|We no longer live on the same street.|이제 우린 같은 거리에 살지 않아요.|과거와 달라진 점을 설명해요. no longer에 이미 부정의 뜻이 있어요.
+1|학교|study group|스터디 모임/공부 모임/학습 모임/스터디 그룹|Our study group meets on Tuesdays.|우리 스터디 모임은 화요일마다 모여요.|여러 사람이 한 모임으로 활동하면 단수 동사 meets를 쓸 수 있어요.|study groups
+2|학교|as a group|다 같이/모둠으로/그룹으로/함께/여럿이서|We chose the topic as a group.|우리는 다 같이 주제를 골랐어요.|개별적으로 한 일과 모두 함께 한 일을 구별할 때 써요.
+2|직장|by the end of|~이 끝날 때까지/~이 끝나기까지/~말까지/끝날 때까지|Please reply by the end of the week.|이번 주가 끝나기 전에 회신해 주세요.|그 시각이 오기 전에 미리 해도 돼요. 마감 시한에 초점이 있어요.
+2|일상|at the end of|~의 끝에/~이 끝날 때/~의 마지막에/끝에/마지막에|The elevator is at the end of the hall.|승강기는 복도 끝에 있어요.|장소나 기간의 맨 끝을 가리켜요. 어떤 일을 끝내야 하는 기한은 by the end of로 나타내요.
+2|여행|ahead of|~보다 앞에/~보다 앞서/~보다 먼저/앞에/앞서|There were two people ahead of me in line.|제 앞에 두 사람이 줄을 서 있었어요.|사람의 위치나 순서가 앞설 때 써요. ahead of schedule처럼 일정보다 앞선다는 말에도 쓸 수 있어요.
+2|여행|guided tour|가이드 투어/안내원이 동행하는 관광/안내 투어/해설이 있는 관람|We took a guided tour of the museum.|안내원의 해설을 들으며 박물관을 둘러봤어요.|안내를 받으면서 여러 장소를 돌아봐요. 참가할 때는 take나 join을 앞에 붙여요.|guided tours
+2|쇼핑|full refund|전액 환불/전액 환급/전액 반환|The store gave me a full refund.|매장에서 결제 금액을 전부 돌려줬어요.|요청할 때는 ask for를, 실제로 돌려받았을 때는 get이나 receive를 써요.|full refunds
+2|직장|at the same time|동시에/같은 시간에/한꺼번에/그와 동시에|Can both teams use the room at the same time?|두 팀이 같은 시간에 이 방을 써도 되나요?|두 일이 함께 일어나는 상황을 말해요. 이야기를 하다가 다른 측면을 덧붙일 때도 쓸 수 있어요.
+4|학교|rest on|~에 근거하다/~에 달려 있다/근거하다/달려 있다/의존하다|Their argument rests on one assumption.|그들의 주장은 한 가지 가정에 근거해요.|주장이나 판단을 뒷받침하는 전제를 on 뒤에 놓아요. 물체나 신체 부위가 닿아 있는 상황과 구분해요.|rests on;rested on;resting on
+2|건강|feel better|상태가 나아지다/몸이 나아지다/기분이 나아지다/좀 낫다/나아지다|I feel better after a short walk.|잠깐 산책하고 나면 기분이 나아져요.|몸의 통증이 줄었을 때와 마음이 한결 편해졌을 때 모두 쓸 수 있어요.|feels better;felt better;feeling better
+2|일상|look through|훑어보다/살펴보다/뒤져 보다/찾아보다|We looked through our old photos.|우리는 옛날 사진을 쭉 살펴봤어요.|사진이나 서류 여러 장을 넘겨 보거나 필요한 것을 찾을 때 써요.|looks through;looked through;looking through
+3|직장|bring forward|앞당기다/일정을 앞당기다/당기다|The deadline was brought forward a week.|마감이 일주일 앞당겨졌어요.|일정을 더 이른 시각이나 날짜로 옮기는 표현이에요. 미국에서는 move up도 자주 써요.|brings forward;brought forward;bringing forward
+4|학교|go so far as to|심지어 ~하기까지 하다/굳이 ~까지 하다/하기까지 하다/~할 정도이다|I wouldn't go so far as to call it a failure.|실패라고까지 하지는 않겠어요.|얼마나 강하게 주장할지 선을 그을 때 써요. to 뒤에는 동사원형이 와요.|goes so far as to;went so far as to;gone so far as to;going so far as to
+2|여행|head out|나서다/출발하다/나가다/외출하다|Let's head out before it gets dark.|어두워지기 전에 출발해요.|어딘가로 떠날 때 편하게 쓰는 표현이에요. 행선지는 for를 붙여 이어요.|heads out;headed out;heading out
+2|학교|make a note of|메모해 두다/적어 두다/기록하다/메모하다|I made a note of the room number.|방 번호를 메모해 뒀어요.|나중에 잊지 않도록 남기는 내용을 of 뒤에 붙여요.|makes a note of;made a note of;making a note of
+2|여행|confirmation email|확인 이메일/예약 확인 메일/확인 메일/예약 확인 이메일|I never got a confirmation email.|확인 이메일이 오지 않았어요.|예약이나 주문을 마쳤다는 안내를 담은 메일이에요. 한 통이라면 a를 붙여 말해요.|confirmation emails
+4|직장|on the basis of|~을 근거로/~에 근거하여/~을 바탕으로/바탕으로/근거로|We chose the design on the basis of customer feedback.|고객 의견을 바탕으로 디자인을 골랐어요.|결정을 내릴 때 참고한 자료나 기준을 of 뒤에 붙여요.
+2|일상|focus on|~에 집중하다/집중하다/초점을 맞추다/주력하다|Let's focus on one task at a time.|한 번에 한 가지 일에 집중해요.|on은 전치사예요. 뒤에 행동을 쓰고 싶다면 동사에 -ing를 붙여요.|focuses on;focused on;focusing on
+2|건강|dull ache|묵직한 통증/은근히 쑤시는 통증/둔통/둔한 통증|There's a dull ache in my shoulder.|어깨가 묵직하게 아파요.|찌르는 듯한 아픔보다 은근히 이어지는 느낌을 말해요. 부위는 in 뒤에 덧붙여요.|dull aches
+2|여행|show around|곳곳을 안내하다/구경시켜 주다/안내하다/둘러보게 해 주다|Could you show me around?|여기 좀 구경시켜 주시겠어요?|누구에게 공간을 소개하는지 show와 around 사이에 넣어요. 둘러볼 장소는 around 다음에 덧붙일 수 있어요.|shows around;showed around;showing around;shown around
+1|음식|cooking class|요리 수업/요리 강좌/쿠킹 클래스/요리 교실|I signed up for a cooking class.|요리 수업을 신청했어요.|수업에 참여한다는 뜻으로 take를 앞에 붙여 말할 수 있어요.|cooking classes
+3|사회|public opinion|여론/대중의 의견/사회 여론|Public opinion has changed since the vote.|투표 이후 여론이 바뀌었어요.|사람들 전체의 일반적인 견해를 가리킬 때는 단수 동사를 써요.

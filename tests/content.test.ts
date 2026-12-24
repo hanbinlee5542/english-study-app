@@ -928,6 +928,73 @@ it('F04 distinguishes actions, destinations, takeout and past habits without hid
  expect(inspect('We will be able to help.').some(l=>l.item.en==='be able to')).toBe(true)
 })
 
+it('F04, C06 reads common phrases in context without turning directions or times into idioms',()=>{
+ const inspect=(en:string)=>wordLinks({id:'user-expression',en,ko:'',topic:'일상',level:6,grade:3})
+ for(const [sentence,form,meaning] of [
+  ['I bike to work.','work','직장'],
+  ['I plan to work tomorrow.','work','일하다'],
+  ['We have a lot of work today.','work','일'],
+  ['This is a cooking class.','cooking class','요리 수업'],
+  ['Public opinion has changed.','Public opinion','여론'],
+  ['I woke up with a slight chill.','chill','오한'],
+  ['We stayed home.','home','집에'],
+  ['They went home.','home','집으로'],
+  ['They were at home.','home','집'],
+  ['This road leads to the station.','leads','이어지다'],
+  ['A lack of sleep can lead to mistakes.','lead','초래하다'],
+  ['Will you show the new students around?','show the new students around','곳곳을 안내하다'],
+  ['The deadline was brought forward.','brought forward','앞당기다'],
+  ['Can you bring the meeting forward?','bring the meeting forward','앞당기다'],
+  ['I woke up with heartburn this morning.','woke up','잠에서 깨다'],
+  ['The argument rests on an assumption.','rests on','~에 근거하다'],
+  ['We looked through our old photos.','looked through','훑어보다'],
+  ['Is there a spot on the tour?','spot','빈자리'],
+  ['Show me the spot where it hurts.','spot','부위'],
+  ['An urgent assignment came up.','came up','생기다'],
+  ['Your name came up during the meeting.','came up','언급되다'],
+  ['A higher price came up at the register.','came up','표시되다'],
+  ['We need a full refund.','full refund','전액 환불'],
+  ['Could you turn this laptop on?','turn this laptop on','켜다'],
+  ['The rain turned into snow.','turned into','~로 변하다'],
+  ['It turned out the store was closed.','turned out','~로 밝혀지다'],
+  ['Turn into the street.','Turn','방향을 바꾸다'],
+  ['My sister turned forty.','turned','~살이 되다'],
+  ['I turned the key.','turned','돌리다'],
+  ['One mistake can cost you the game.','cost','잃게 하다'],
+  ['How much did this shirt actually cost?','cost','비용이 들다'],
+  ['She asked if we could meet on Friday.','could','~할 수 있는지'],
+  ['Could you send me the file?','Could','해 주시겠어요'],
+  ['I have known her ever since.','ever since','그때부터 줄곧'],
+  ['I joined the study group.','study group','스터디 모임'],
+  ['Can we take a guided tour?','guided tour','가이드 투어'],
+  ["I'd love to play tennis.","I'd love to",'정말 ~하고 싶다'],
+  ['Do it on your own.','on your own','혼자서'],
+  ['We no longer live here.','no longer','더 이상 ~않다'],
+  ['The box is at the end of the hall.','at the end of','~의 끝에'],
+  ['Please reply by the end of the week.','by the end of','~이 끝날 때까지'],
+ ]){
+  expect.soft(inspect(sentence).filter(l=>!l.ambiguous&&!l.grammar&&l.token===form).map(l=>l.item.ko),sentence).toContain(meaning)
+ }
+ for(const [sentence,phrase] of [
+  ['I looked through the window.','look through'],
+  ['I stuck my head out the window.','head out'],
+  ['You can rest on the couch.','rest on'],
+  ['It will take no longer than an hour.','no longer'],
+  ['I tried it on my own phone.','on my own'],
+  ['Please turn out the lights.','turn out'],
+  ['Turn into the driveway.','turn into'],
+ ]){
+  expect(inspect(sentence).some(l=>l.item.en===phrase),sentence).toBe(false)
+ }
+ const lead=findWord('lead')!
+ expect(inSense(lead,'납').ipa).toBe('lɛd')
+ expect(inSense(lead,'이어지다').ipa).toBe('lid')
+ expect(inSense(lead,'초래하다').ipa).toBe('lid')
+ for(const item of baseItems.filter(i=>i.slot==='book-castle'||i.slot==='book-mountain')){
+  const key=item.slot==='book-castle'?'guided tour':'guided'
+  expect(wordLinks(item).some(l=>l.item.en===key&&!l.ambiguous),item.id).toBe(true)
+ }
+})
 it('F04 opens the correct lemma in recurring contexts without guessing an unresolved sense',()=>{
  const word=(en:string,raw:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'}).filter(w=>w.token===raw&&!w.ambiguous).map(w=>w.item.ko)
  for(const {lemma,gloss} of cueEntries){
@@ -1412,7 +1479,7 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
    const term=link.token.toLowerCase()
    if(audit){
     const rows=audit.get(term)??[]
-    rows.push([item.pattern??'',item.slot??'',item.en])
+    rows.push([item.pattern??'',item.slot??'',item.en,...(link.choices??[]).map(choice=>choice.en+'|'+choice.ko)])
     audit.set(term,rows)
    }
    unresolved.set(term,(unresolved.get(term)??0)+1)

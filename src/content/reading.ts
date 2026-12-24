@@ -2,7 +2,7 @@ import type {Item} from '../domain/model'
 import {inSense} from '../domain/senses'
 import {contractions} from '../domain/grade'
 import {decadeRange,measureModifier} from '../domain/quantities'
-import {actionFor,adjectiveAt,expressionAt} from './anchors'
+import {actionFor,adjectiveAt,expressionAt,insertionFor} from './anchors'
 import {auxiliaryAt} from './auxiliaries'
 import {formCandidates,pairedSpelling,findWord} from './forms'
 import cues from './reading-cues.txt?raw'
@@ -97,7 +97,7 @@ export type WordLink={item:Item,token:string,ambiguous:boolean,choices?:Item[],g
 // A local translation like “동안” in “for ten minutes” explains this sentence.
 // It must never change a saved dictionary meaning or the item's answer key.
 function usageAt(word:Item,token:string,words:string[],index:number):Usage|undefined{
- if(word.level!==1)return
+ if(word.level!==1&&word.level!==2)return
  const pattern=usageRules.get(word.en.toLowerCase())?.find(rule=>
     (!rule.form||rule.form===words[index])&&fits(rule.before,words,index-rule.before.length)&&fits(rule.after,words,index+1))
  if(pattern&&pattern.gloss!==word.ko)return {token,gloss:pattern.gloss}
@@ -108,20 +108,31 @@ export function wordLinks(item:Item):WordLink[]{
 
 type Action=NonNullable<ReturnType<typeof actionFor>>
 
-// Only an authored example or accepted paraphrase can inherit the exact
-// action. Its offset can change. Never copy the frame's other assignments.
-function repeatedAction(source:Item,en:string){
- const action=actionFor(source)
- if(!action||!source.slot||!source.pattern||source.id!=='drill:'+source.pattern+':'+source.slot)return
+type Repeated={action?:Action,start:number,end:number,slot:string}
+
+// Preserve a reading only inside one unambiguous occurrence of the authored
+// phrase. In "I like painting pictures", the verb has changed form, but the
+// noun still refers to paintings, unlike "taking pictures".
+function repeatedPart(source:Item,en:string):Repeated|undefined{
+ if(!source.slot||!source.pattern||source.id!=='drill:'+source.pattern+':'+source.slot)return
  if(source.example!==en&&!source.alt?.includes(en))return
- const phrase=tokensOf(action.phrase.toLowerCase())
+ const action=actionFor(source)
+ const inserted=action?.phrase??insertionFor(source)
+ if(!inserted)return
+ const phrase=tokensOf(inserted.toLowerCase())
  const tokens=tokensOf(en.toLowerCase())
- const matches=tokens.flatMap((word,n)=>word===phrase[0]&&phrase.every((part,k)=>part===tokens[n+k])?[n]:[])
+ const matches=tokens.flatMap((word,n)=>{
+  if(!phrase.slice(1).every((part,k)=>part===tokens[n+k+1]))return []
+  if(word===phrase[0])return [n]
+  const gerund=action&&source.pattern==='play-like'&&word.endsWith('ing')&&formCandidates(word).some(i=>i.pos==='동사'&&i.en===phrase[0])
+  return gerund?[n]:[]
+ })
  if(matches.length!==1)return
- return {action:{...action,offset:matches[0]},end:matches[0]+phrase.length,slot:source.slot}
+ const start=matches[0]
+ return {action:action?{...action,offset:start}:undefined,start,end:start+phrase.length,slot:source.slot}
 }
 
-function dictionaryLinks(item:Item,repeated?:{action:Action,end:number,slot:string}):WordLink[]{
+function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
  if(item.level===1)return []
  const action=repeated?.action??actionFor(item)
  const {pattern,slot}=item
@@ -163,7 +174,7 @@ function dictionaryLinks(item:Item,repeated?:{action:Action,end:number,slot:stri
      const context=[...words.slice(0,index),entry.en,...words.slice(index+phrase.parts.length)]
      const selected=phrase.separated&&phrase.gloss?choices.find(i=>i.ko===phrase.gloss):byCue(choices,context,index)
      add(selected??choices[0],spelling,selected?undefined:choices)
-    }else add(entry,spelling)
+    }else add(entry,spelling,undefined,index)
    }
    if(phrase.separated)particle=index+phrase.parts.length-1
    else index+=phrase.parts.length-1
@@ -207,7 +218,7 @@ function dictionaryLinks(item:Item,repeated?:{action:Action,end:number,slot:stri
   if(candidates.length===1){add(candidates[0],token,undefined,index);continue}
   const adjective=adjectiveAt(item,index)===word?inState(item,word,candidates):undefined
   // Never assume a repeated token in the frame means the same thing as the inserted one.
-  const within=repeated&&index>=repeated.action.offset&&index<repeated.end
+  const within=repeated&&index>=repeated.start&&index<repeated.end
   const assigned=within?slotRules.get(repeated.slot):inserted
   const rule=fixed?.get(word)??(assigned?.has(word)&&words.indexOf(word)===words.lastIndexOf(word)?assigned.get(word):undefined)
   const sense=rule?candidates.find(i=>i.en===rule.lemma&&i.ko===rule.gloss):undefined
@@ -219,11 +230,11 @@ function dictionaryLinks(item:Item,repeated?:{action:Action,end:number,slot:stri
  return [...result.values()]
 }
 // These alternatives change only a fixed opening. All remaining words
-// keep the same role and the same ordered food or destination.
+// keep the same role in the order, purchase or search.
 const paraphrases=new Map([
  ['order-get',['Can I get ','Could I get ']],['order-me',["I'll have ",'I will have ']],
- ['order-want',["I'd like ",'I would like ']],['order-thanks',['Thanks for ','Thank you for ']],
- ['way-where',['Where is ',"Where's "]],['way-go',["I'm heading to ","I'm on my way to "]]
+ ['shop-take',["I'll take ",'I will take ']],['object-find',["I can't find ",'I cannot find ']],
+ ['object-help',['Can you help me find ','Could you help me find ']]
 ])
 function equivalentPattern(item:Item,en:string){
  const pair=item.pattern&&paraphrases.get(item.pattern)
@@ -231,7 +242,7 @@ function equivalentPattern(item:Item,en:string){
 }
 // Other examples and answers can use a completely different construction.
 export function sentenceReading(item:Item,en:string){
- const links=dictionaryLinks({...item,level:3,pattern:equivalentPattern(item,en),en},repeatedAction(item,en)).filter(link=>
+ const links=dictionaryLinks({...item,level:3,pattern:equivalentPattern(item,en),en},repeatedPart(item,en)).filter(link=>
   link.grammar||link.item.id!==item.id&&!link.choices?.some(choice=>choice.id===item.id)
  )
  return {links,notes:notation(en)}

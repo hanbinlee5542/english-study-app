@@ -249,7 +249,7 @@ base-rest|휴식|qX7EbwVz93Tf6ptm
 base-rest|나머지|lV1LOW1cGf2e-hHG
 base-straight|곧장|JrVNSbUduQNrcSi-
 base-officer|경찰관|ojcPCpCXgzKgZmMi
-base-dance|춤추다|L6pRgwPC1su8qo2S
+base-dance|춤추다|RQPtY5nvu94iLQ9v
 base-game|경기|oFWILNbGWvuhwAmp
 base-sport|스포츠|ELjju8_lnVa6XiEX
 base-soccer|축구|cLYevIV_AD6eyExH

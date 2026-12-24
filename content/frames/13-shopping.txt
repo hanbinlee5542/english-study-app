@@ -1,10 +1,10 @@
 @shop-item
 shop-price-tag|2|1|명사구|the price of {en}|{k}의 가격|of 뒤에 어떤 물건의 가격인지 붙여요.
-shop-price|3|0|의문문|How much is {en}?|{k:은} 얼마예요?|How much로 가격을 묻고 물건이 하나일 때는 is를 써요.||How much does {en} cost?
+shop-price|3|0|의문문|How much is {en}?|{k:은} 얼마예요?|물건 하나의 가격은 How much is로 물어요. How much does 뒤에 물건을 말하고 cost를 붙여도 돼요.||How much does {en} cost?
 shop-nice|3|0|형용사|{en} looks nice.|{k:이} 좋아 보여요.|look 뒤에 형용사를 붙여 보기에 어떤지 말해요.
 shop-take|3|0|미래 표현|I'll take {en}.|{k:으로} 할게요.|가게에서 사기로 결정했다면 I'll take 뒤에 물건을 넣어 말해요.||I will take {en}.
 shop-sale|3|1|전치사|Is {en} on sale?|{k:은} 할인 중인가요?|on sale은 미국 매장에서 보통 할인 판매 중이라는 뜻이에요.
-shop-opinion|4|1|의문문|What do you think of {en}?|{k:은} 어때 보여요?|What do you think of 뒤에 의견을 듣고 싶은 대상을 넣어요.||What do you think about {en}?
+shop-opinion|4|1|의문문|What do you think of {en}?|{k:은} 어때 보여요?|What do you think of 뒤에 의견을 듣고 싶은 물건을 말해요. of 대신 about을 써도 돼요.||What do you think about {en}?
 shop-return|4|1|요청 표현|Can I return {en}?|{k:을} 반품해도 될까요?|물건을 가게에 돌려줄 때 동사 return을 써요.||Could I return {en}?
 shop-place|4|1|과거 시제|Where did you get {en}?|{k:은} 어디서 샀어요?|쇼핑 이야기에서 get은 산다는 뜻으로 자주 쓰여요. did 다음에는 get을 원형으로 써요.||Where did you buy {en}?
 shop-online|4|1|현재 시제|Do you sell {en} online?|{k:을} 온라인으로도 파세요?|online은 여기서 부사라서 앞에 전치사를 넣지 않아요.
@@ -33,9 +33,9 @@ shop-match|8|5|조건문|Would you be willing to match the price~if I showed you
 @wear-upper
 shop-try|4|1|구동사|Can I try {en} on?|{k:을} 입어 봐도 될까요?|try on은 사기 전에 몸에 걸쳐 본다는 뜻이에요. 물건 이름은 try와 on 사이에 놓을 수 있어요.||Can I try on {en}?;Could I try {en} on?
 @wear-head
-shop-head|4|1|구동사|Can I try {en} on?|{k:을} 써 봐도 될까요?|try on은 사기 전에 몸에 걸쳐 본다는 뜻이에요. 물건 이름은 try와 on 사이에 놓을 수 있어요.||Can I try on {en}?;Could I try {en} on?
+shop-head|4|1|구동사|Can I try {en} on?|{k:을} 써 봐도 될까요?|모자를 써 보려면 try on을 써요. 모자 이름은 try와 on 사이나 on 뒤에 넣을 수 있어요.||Can I try on {en}?;Could I try {en} on?
 @wear-body
-shop-wear|4|1|구동사|Can I try {en} on?|{k:을} 착용해 봐도 될까요?|try on은 사기 전에 몸에 걸쳐 본다는 뜻이에요. 물건 이름은 try와 on 사이에 놓을 수 있어요.||Can I try on {en}?;Could I try {en} on?
+shop-wear|4|1|구동사|Can I try {en} on?|{k:을} 착용해 봐도 될까요?|벨트나 시계 같은 물건을 착용해 볼 때도 try on을 써요. 물건 이름은 try와 on 사이나 on 뒤에 넣어요.||Can I try on {en}?;Could I try {en} on?
 @wearable
 shop-suit|5|2|의문문|Do you think {en} suits me?|{k:이} 저한테 잘 어울리는 것 같아요?|suit는 옷이나 액세서리가 사람에게 어울린다는 뜻이에요. 크기가 맞는지는 fit을 써요.||Do you think {en} looks good on me?
 shop-comfort|6|2|비교급과 최상급|{en} is more comfortable than I expected.|{k:은} 생각했던 것보다 더 편하네요.|긴 형용사 comfortable 앞에 more를 붙여 비교하고 than I expected로 예상과 비교해요.

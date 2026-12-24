@@ -24,6 +24,9 @@ export function readSeparable(source:string){
   const limit=Math.min(index+maxObjectSize+2,words.length-1)
   for(let end=index+2;end<=limit;end++){
    if(words[end]!==parts[1])continue
+   // In "put my coat on the table", on starts the location, not a
+   // particle. The phrase index and the example checker must agree.
+   if(phrase==='put on'&&determiners.has(words[end+1]))continue
    const object=words.slice(index+1,end)
    const exact=allowed.get(object.join(' '))
    const gloss=exact??(object.length>1&&determiners.has(object[0])&&!standalone.has(object[1])?allowed.get(object.slice(1).join(' ')):undefined)

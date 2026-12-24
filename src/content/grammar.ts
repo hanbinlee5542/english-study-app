@@ -46,6 +46,7 @@ export const grammar:GrammarEntry[]=[
  ['병렬 구조','A and B / both A and B','같은 역할을 하는 단어나 구를 연결할 때는 형태도 나란히 맞춰요.','I enjoy reading and writing.','저는 읽는 것과 쓰는 것을 즐겨요.'],
  ['구동사','동사 + 부사·전치사','동사에 짧은 말이 더해져 하나의 뜻을 이루어요. turn off처럼 분리할 수 있는 표현은 대명사를 가운데에 놓아요.','Please turn it off.','그걸 꺼 주세요.'],
  ['인칭대명사','I → me / she → her / they → them','주어 자리에 I, she, they를 쓰고 동사나 전치사 뒤의 목적어 자리에는 me, her, them을 써요. you와 it은 두 자리에서 형태가 같아요.','She called me, and I thanked her.','그녀가 전화를 해 줘서 제가 고맙다고 했어요.'],
+ ['증상 말하기','have / have got + 증상','지금 어디가 불편한지 말할 때 have를 써요. 대화에서는 I have 대신 I’ve got도 자주 써요.',"I've got a headache.",'머리가 아파요.'],
  ['소유 표현','my + 명사 / mine','소유를 나타내는 my, your, her 뒤에는 명사를 붙여요. 무엇을 가리키는지 분명하면 mine, yours, hers처럼 한 단어로 말할 수 있어요.','Your bag is here. Mine is in the car.','네 가방은 여기 있어. 내 건 차에 있고.'],
  ['재귀대명사','주어 + 동사 + -self / -selves','행동을 한 사람과 그 대상이 같을 때 써요. 단수는 myself, yourself처럼 -self로, 복수는 ourselves, yourselves처럼 -selves로 끝나요. 주체를 강조하거나 by 뒤에서 혼자 했다는 뜻을 나타내기도 해요.','We taught ourselves to swim.','우리는 수영을 독학했어요.'],
  ['지시 표현','this / that + 단수, these / those + 복수','가까운 대상을 하나 가리킬 때 this, 여럿이면 these를 써요. 먼 대상에는 that, those를 써요. 명사 없이 단독으로 쓸 수도 있어요.','This is my desk. Those are your books.','이건 내 책상이고 저것들은 네 책이야.'],

@@ -46,3 +46,36 @@ task-now|study-vocab|ko|봐요.|보세요.
 task-now|study-page-two|ko|끝내요.|끝내세요.
 task-now|work-link|ko|보내요.|보내세요.
 task-now|work-desk|ko|치워요.|치우세요.
+@4
+# A1 감정과 증상의 번역을 다듬고 햇빛 차단용 모자를 일관되게 표현한다.
+mood-state|feel-excited|ko|설렌|설레는
+mood-state|feel-scared|ko|무서운|겁이 난
+mood-state|feel-bored|ko|지루한|지루해하는
+mood-feel|feel-glad|ko|기쁜 기분이에요.|기뻐요.
+mood-feel|feel-excited|ko|설렌 기분이에요.|마음이 설레요.
+mood-feel|feel-comfortable|ko|편한 기분이에요.|마음이 편해요.
+mood-feel|feel-sad|ko|슬픈 기분이에요.|슬퍼요.
+mood-feel|feel-tired|ko|피곤한 기분이에요.|피곤해요.
+mood-feel|feel-worried|ko|걱정스러운 기분이에요.|걱정이 돼요.
+mood-feel|feel-nervous|ko|긴장된 기분이에요.|긴장이 돼요.
+mood-feel|feel-angry|ko|화난 기분이에요.|화가 나요.
+mood-feel|feel-alone|ko|외로운 기분이에요.|외로워요.
+mood-feel|feel-scared|ko|무서운 기분이에요.|겁이 나요.
+mood-feel|feel-bored|ko|지루한 기분이에요.|지루해요.
+symptom-state|symptom-cold|ko|감기 증상이 있어요.|감기에 걸렸어요.
+symptom-state|symptom-cough|ko|기침이 있어요.|기침이 나요.
+symptom-state|symptom-fever|ko|열이 있어요.|열이 나요.
+object-mine|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-point|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-where|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-lost|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-lend|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-here|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-home|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-see|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-find|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-yours|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-looking|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-table|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-help|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자
+object-by|mine-sun|ko|제 햇볕 가리개 모자|제 햇빛 차단용 모자

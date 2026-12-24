@@ -4,6 +4,10 @@ import splitRules from './separable.txt?raw'
 import {adjacentExpression,phraseMatches,type Match} from './phrases'
 export {actionFor,phraseFor,setAction,indexPhrases,setPhraseForms} from './phrases'
 
+const insertions=new WeakMap<Item,string>()
+export function setInsertion(item:Item,phrase:string){insertions.set(item,phrase)}
+export function insertionFor(item:Item){return insertions.get(item)}
+
 const adjectives=new WeakMap<Item,{offset:number;words:string[]}>()
 export function setAdjectives(item:Item,offset:number,phrase:string){
  adjectives.set(item,{offset,words:phrase.split(' ')})
@@ -25,6 +29,7 @@ export function expressionAt(words:string[],index:number):Match|undefined{
  if(adjacent)return adjacent
  for(const {entry,parts} of rules){
   const found=separable.find(entry.en,parts,words,index)
-  if(found)return {entry,parts:words.slice(index,found.end+1),separated:true,gloss:found.gloss}
+  if(!found)continue
+   return {entry,parts:words.slice(index,found.end+1),separated:true,gloss:found.gloss}
  }
 }

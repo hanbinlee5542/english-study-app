@@ -137,6 +137,8 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
   if(subjects.has(next)&&base(words[n]))return {name:'일반동사 의문문',lemma:'do',end:n}
  }
  if(!['have','has','had','having'].includes(form))return
+ if((form==='have'||form==='has')&&next==='got'&&words[i+2]==='a'&&['cold','cough','fever','headache'].includes(words[i+3])&&!words[i+4])
+  return {name:'증상 말하기',lemma:'have',end:i+1,skip:[i+1]}
  if(next==='to'&&base(words[i+2]))return {name:'의무와 필요',lemma:'have',end:i+2,skip:[i+1]}
  if(next==='yet'&&words[i+2]==='to'&&base(words[i+3]))return {name:'아직 하지 않은 일',lemma:'have',end:i+3,skip:[i+2]}
  if(form==='having')return i===0&&completed(words,i+1)?{name:'완료 분사구문',lemma:'have',end:i+1}:undefined

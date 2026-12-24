@@ -264,6 +264,33 @@ it('keeps issued A1 instructions and order wording separate from corrected versi
  expect(sentenceReading(meal,'I will have time.').links.find(l=>l.token==='have')).not.toMatchObject({ambiguous:false,item:{ko:'주문하다'}})
 })
 
+it('separates wearing an item from a location and keeps object readings in approved paraphrases',()=>{
+ const drill=(name:string)=>units.get('drill:'+name+'|')!
+ const coat=drill('object-table:mine-coat')
+ expect(wordLinks(coat).some(l=>l.item.en==='put on')).toBe(false)
+ expect(wordLinks(coat).map(l=>l.item.ko)).toEqual(expect.arrayContaining(['놓다','외투','위에','탁자']))
+ expect(sentenceReading(coat,'Please put your coat on.').links.find(l=>l.item.en==='put on')?.item.ko).toBe('입다')
+ for(const [name,meaning] of [['shop-head:shop-cap','써 보다'],['shop-wear:shop-watch','착용해 보다'],['shop-try:shop-tee','입어 보다']]){
+  const item=drill(name)
+  for(const links of [wordLinks(item),...item.alt!.map(s=>sentenceReading(item,s).links)]){
+   const phrase=links.find(l=>l.item.en==='try on')!
+   expect(phrase.usage?.gloss??phrase.item.ko).toBe(meaning)
+   expect(links.some(l=>l.item.en==='on')).toBe(false)
+  }
+ }
+ const fan=drill('shop-take:shop-fan')
+ expect(sentenceReading(fan,fan.alt![0]).links.find(l=>l.token==='fan')).toMatchObject({ambiguous:false,item:{ko:'선풍기'}})
+ expect(sentenceReading(fan,'This fan is here.').links.find(l=>l.token==='fan')?.ambiguous).toBe(true)
+ const cold=drill('symptom-state:symptom-cold')
+ const symptoms=sentenceReading(cold,cold.alt![0]).links
+ expect(symptoms.filter(l=>l.grammar).map(l=>l.grammar)).toEqual(['증상 말하기'])
+ expect(symptoms.find(l=>l.token==='cold')?.item.ko).toBe('감기')
+ expect(sentenceReading(cold,"I've got a cold drink.").links.some(l=>l.grammar==='증상 말하기')).toBe(false)
+ const old=askedItem(cold,{...question(cold,'choice',baseItems),edition:undefined})
+ expect(old.ko).toBe('감기 증상이 있어요.')
+ expect(cold.ko).toBe('감기에 걸렸어요.')
+})
+
 for(const [grade,batch] of batches.entries())if(batch.issued)it(batch.name+' runs every released sense through grading, hints, distractors and backup',()=>{
  const pool=verifiedBank(baseItems,grade)
  expect(pool.length).toBe(batch.issued)

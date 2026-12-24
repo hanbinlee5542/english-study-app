@@ -2,7 +2,7 @@
 day-like|2|1|명사구|{article} {en} day|{은} 날|날씨를 나타내는 형용사를 day 앞에 두면 어떤 날인지 말할 수 있어요.
 day-out|3|1|be동사|It's {en} outside.|밖은 {요}.|영어로 날씨를 말할 때 의미상 주어가 없어도 it을 써요.
 day-yet|3|1|의문문|Is it {en} there?|거기는 {요}?|상대가 있는 곳의 날씨를 물을 때 there를 문장 끝에 붙여요.
-day-sky|3|1|형용사|It looks {en}.|{은} 것 같아요.|look 뒤에는 보이는 상태를 나타내는 형용사를 써요.
+day-sky|3|1|형용사|It looks {en}.|{은} 것 같아요.|주어 it은 날씨를 가리켜요. looks 뒤에 형용사를 붙이면 눈으로 보이는 날씨를 말할 수 있어요.
 day-this|4|1|과거 시제|It was {en} this morning.|오늘 아침엔 {었}어요.|이미 지나간 아침의 날씨는 It was로 시작해요.
 day-week|4|2|조동사|It might be {en} tomorrow.|내일은 {을}지도 몰라요.|might 뒤에는 is나 was 대신 동사원형 be를 써요.
 day-weekend|4|1|미래 표현|Will it be {en} this weekend?|이번 주말은 {을}까요?|앞으로의 날씨를 물을 때는 Will it be로 시작할 수 있어요.

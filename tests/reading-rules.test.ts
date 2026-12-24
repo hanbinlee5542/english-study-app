@@ -42,6 +42,7 @@ it('C02, F04 checks split verb forms and word boundaries when building phrase ex
  expect(show('She showed us her pictures around noon.')).toBe(false)
  expect(show('Please show everyone around.')).toBe(false)
  expect(includesExpression('put on',['put on'],'Put your coat on.',rules,'입다')).toBe(true)
+ expect(includesExpression('put on',['put on'],'Put your coat on the bed.',rules,'입다')).toBe(false)
  expect(includesExpression('put on',['put on'],'Put your coat on.',rules,'공연하다')).toBe(false)
  expect(includesExpression('on board',['on board'],'Please get on board.',rules)).toBe(true)
  expect(includesExpression('on board',['on board'],'A note on boarding.',rules)).toBe(false)

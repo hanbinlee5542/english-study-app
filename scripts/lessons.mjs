@@ -148,6 +148,8 @@ await groups('slots',([topic,kind,groups],[id,grade,en,ko,exception],file)=>{
 assert(!readings.size,'Unknown action '+Array.from(readings.keys()))
 const coverage=new Set()
 const rows=[]
+// Store shared noun phrases once so accepted alternatives can keep their own word senses.
+const insertions=new Map()
 let duplicates=0
 const skipped=new Set()
 const edits=readFrameEdits(await lines('content/frame-edits.txt'))
@@ -187,6 +189,7 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
   }
   const parts=copy.literal?copy.literal.split('~'):[]
   const expected=copy.alt?copy.alt.split(';').map(format):[]
+  if(expected.length&&!actions.has(slot)&&!adjectives.has(slot))insertions.set(slot,value.forms.en)
   const label=id+' / '+slot
   assert(!/[{}]|  |\s~|~\s/.test(first+translation+parts.join('~')+expected.join(' ')),label+' unresolved template')
   assert(chunks.every(s=>s.length)&&(!parts.length||parts.length===chunks.length&&parts.every(s=>s.length)),label+' missing gloss')
@@ -217,7 +220,7 @@ assert.equal(coverage.size,slots.size,'Unused entries '+[...slots.keys()].filter
 const frames=[...templates.values()]
 const levels=Array(9).fill(0)
 for(const row of rows)levels[frames[row[0]][1]]++
-const metadata={version:1,previous:edits.previous,origin:'Dayling',slots:slots.size,frames:frames.length,actions:Object.fromEntries(actions),adjectives:Object.fromEntries(adjectives),levels,...licenses}
+const metadata={version:1,previous:edits.previous,origin:'Dayling',slots:slots.size,frames:frames.length,insertions:Object.fromEntries(insertions),actions:Object.fromEntries(actions),adjectives:Object.fromEntries(adjectives),levels,...licenses}
 const generated=rows.map(([n,,topic,grade])=>({level:frames[n][1],topic,grade}))
 const publications=[]
 for(const file of (await readdir('content/reviewed')).filter(name=>name.endsWith('.json')).sort()){

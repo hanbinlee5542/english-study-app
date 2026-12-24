@@ -1,10 +1,10 @@
 @play
 play-phrase|2|0|동사구|{en}|{k}|활동을 나타내는 동사와 뒤에 오는 말을 한 덩어리로 익혀요.
-play-like|3|0|부정사|I like to {en}.|저는 {는} 걸 좋아해요.|좋아하는 활동을 like to 뒤에 동사원형으로 붙여요.||I like {ing}.
+play-like|3|0|부정사|I like to {en}.|저는 {는} 걸 좋아해요.|좋아하는 활동은 like to 뒤에 동사원형을 써서 말해요. like 바로 뒤에 동사에 -ing를 붙인 형태를 써도 돼요.||I like {ing}.
 play-today|3|1|제안|Let's {en} today.|오늘 {v}자.|함께 할 일을 제안한 다음 언제 할지 today로 덧붙여요.
 play-you|3|1|의문문|Do you {en}?|{어}요?|평소에 하는 활동을 물을 때는 Do you 뒤에 동사원형을 써요.
 play-try|4|1|제안|Want to {en} with me?|나랑 같이 {을}래?|친한 사이에서는 Do you want to의 Do you를 생략하고 제안할 수 있어요.||Do you want to {en} with me?;Would you like to {en} with me?
-play-sis|4|1|현재 시제|My sister often {third}.|여동생은 자주 {어}요.|my sister는 한 사람이라서 현재형 동사도 3인칭 단수형을 써요.
+play-sis|4|1|현재 시제|My sister often {third}.|여동생은 자주 {어}요.|sister는 여기서 여동생으로 옮겼어요. 언니나 누나도 sister예요. 한 사람이 평소에 하는 일이므로 동사에 -s나 -es를 붙여요.
 play-yesterday|4|1|과거 시제|We {past} last weekend.|지난 주말에 우리 {었}어요.|언제 했는지 last weekend로 명시해서 과거형을 써요.
 play-once|4|2|동명사|Have you tried {ing}?|{어} 본 적 있어요?|try 다음에 동명사를 붙여서 직접 경험해 보았는지 물어요.||Have you ever tried {ing}?
 play-again|4|1|미래 표현|I'll {en} again soon.|조만간 또 {을}게요.|again은 한 번 더, soon은 머지않은 때를 뜻해요.

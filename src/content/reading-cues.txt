@@ -2856,3 +2856,11 @@ have|먹다|are we @ for supper
 own|자신의|your @ kimchi
 can|할 수 있다|^ @ we walk to
 plant|식물|water the @
+sit|앉다|i @=sat next to
+cost|비용이 들다|how much does this * * @ $
+could|해도 될까요|^ @ i return this
+room|방|a @ for two;single/quiet @ $
+reserve|예약하다|we @=reserved a
+cold|감기|i've got a @ $
+cough|기침|i've got a @ $
+plant|심다|@=planting trees/flowers

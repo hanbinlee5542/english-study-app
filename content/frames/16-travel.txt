@@ -1,7 +1,7 @@
 @reservation
 travel-phrase|2|1|동사구|book {en}|{k} 예약하기|book은 여기서 예약하다는 뜻의 동사예요. 예약 대상을 바로 뒤에 붙여요.
 travel-need|3|1|현재 시제|I need {en}.|{k:이} 필요해요.|need 뒤에 여행 중 필요한 것을 바로 말할 수 있어요.
-travel-can|3|1|조동사|Can I book {en}?|{k:을} 예약할 수 있나요?|예약할 수 있는지 Can I로 물어봐요.||Can I reserve {en}?
+travel-can|3|1|조동사|Can I book {en}?|{k:을} 예약할 수 있나요?|예약할 수 있는지 Can I book으로 물어요. 예약을 뜻하는 reserve를 book 대신 쓸 수도 있어요.||Can I reserve {en}?
 travel-ask|4|1|요청 표현|I'd like to book {en}.|{k:을} 예약하고 싶어요.|예약을 요청할 때 I'd like to를 쓰면 I want to보다 한결 부드러워요.||I would like to book {en}.;I'd like to reserve {en}.
 travel-reserve|4|1|과거 시제|We booked {en} yesterday.|어제 {k:을} 예약했어요.|yesterday가 어제라는 시점을 알려 주므로 과거형 booked를 써요.||We reserved {en} yesterday.
 travel-availability|4|2|부사|Is {en} still available?|{k:을} 아직 예약할 수 있나요?|still available은 아직 예약할 수 있는 자리가 있는지 확인할 때 쓰는 표현이에요.

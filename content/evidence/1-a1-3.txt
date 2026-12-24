@@ -233,8 +233,8 @@ base-ant|개미|s-np6m3zZa8uz2lT
 base-spider|거미|EQSr2K_r5pphh_Xu
 base-insect|곤충|Rd-kzpHhG9CW7Rn6
 base-tail|꼬리|_FNIiMnzcm8dOpSf
-base-cloudy|흐린|20u0JgU2tfcaWHUY
-base-windy|바람이 부는|gjAaymD8c0eTO6w-
+base-cloudy|흐린|RxL0vMCG4wiC9zsn
+base-windy|바람이 부는|DXYOAYBgxmcr-XVv
 base-snowy|눈이 오는|wzt3oXfpgOh5GAct
 base-wild|야생의|Fv0ol3vUic0xdILw
 base-gray|회색의|ykpJo-cYjYGjeQkU

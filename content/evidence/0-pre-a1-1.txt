@@ -67,7 +67,7 @@ base-time|시간|nDWm21jDvtVTCcC7
 base-year|해|aemzBXxTSg1_WK6X
 base-today|오늘|E3FBfYmk6tIjSOM0
 base-tomorrow|내일|Jck2p1LNAKzEu-Sy
-base-yesterday|어제|LbTXO9lA4LteTybU
+base-yesterday|어제|xUTLanltUGblv9oM
 base-week|주|QioEkB4VhY0sHqMC
 base-month|달|_rBHYUN0Vh3U_zqj
 base-hour|한 시간|TsUFA72dv4lGTeNM
@@ -272,7 +272,7 @@ base-tiger|호랑이|PEwPlEgqY74atekU
 base-elephant|코끼리|Xn9PvUW8UlCeB-o8
 base-monkey|원숭이|mOGFmuaSxRlwHZgu
 base-sunny|화창한|q1WDzhpE3p9GSpai
-base-rainy|비가 오는|IZyHsCPhREMB0uxr
+base-rainy|비가 오는|Io2bzDnurK5Tl__i
 base-grandma|할머니|LiDH09PK9uIB5F5B
 base-grandpa|할아버지|1EB6UyGTSSxOlcz1
 base-grandparent|조부모 중 한 사람|cNbaapzorCS9XjxE
@@ -282,28 +282,28 @@ base-sir|선생님|_7PMlN10HGo2VGU0
 base-lady|숙녀|H3eDXGtiiLlPhhhO
 base-balloon|풍선|Ik_6WVpIQrnKSYx8
 base-crayon|크레용|OJexQwRkjbXHL8BM
-drill:play-like:fit-walk||-Jyy2FXjMLpfHhdg
+drill:play-like:fit-walk||fV-7ACYuMKKAmz_E
 drill:people-like:role-teacher||nWPmMH0zjkDyBAZn
 drill:people-like:role-doctor||VVrSZGNu59FbKtvN
 drill:people-iam:role-teacher||pSoQQjAIDREdGgzJ
 drill:people-iam:role-doctor||qozOUnBFflNHx6DH
 drill:people-are:role-teacher||d37F4kmv1W1EHfFJ
 drill:people-are:role-doctor||yYrhLBsMqhcImuYq
-drill:shop-price:shop-tee||Fc3BJbGGy5E4BI8Y
-drill:shop-price:shop-shirt||VH3DX0LKUgwRFh0u
-drill:shop-price:shop-dress||lbmp4KRmrzhVP0dx
-drill:shop-price:shop-coat||xSRZADhIVoAiUKVv
-drill:shop-price:shop-hat||YVL8w-bam8j28l0G
-drill:shop-price:shop-skirt||pijGm6OzyU-d5Sti
-drill:shop-price:shop-bag||T6Y08Ihy7Hf775QI
-drill:shop-price:shop-box||dx5kxSTfL1o-SS0W
-drill:shop-price:shop-toy||FIzFLAurKWsAhrwB
-drill:shop-price:shop-cup||QifUIXjPLAv70aDw
-drill:shop-price:shop-pen||L3cRtQNfqem29kaF
-drill:shop-price:shop-bed||MyoE2da8WhjQjvS6
-drill:shop-price:shop-desk||me98OFFZZajtiUO1
-drill:shop-price:shop-table||0_bT4sdxOjRCBiny
-drill:shop-price:shop-chair||Q-syFxh5DWSph4B0
+drill:shop-price:shop-tee||H55RpE-Jvd1VJfPY
+drill:shop-price:shop-shirt||vR68-ZB3UFZ09OHZ
+drill:shop-price:shop-dress||uzL316KTwz0bJmCC
+drill:shop-price:shop-coat||WJ5tWY-iJJclOI8U
+drill:shop-price:shop-hat||76k1yaxDH3d8jdRF
+drill:shop-price:shop-skirt||PDjYiA0Tyhp-KnNO
+drill:shop-price:shop-bag||oRxAluqXKv-_5yYf
+drill:shop-price:shop-box||wfyQRyxK0tbZhiZp
+drill:shop-price:shop-toy||Q3hW50MSmky0Lntn
+drill:shop-price:shop-cup||ob8nBJsbtbXeEh_q
+drill:shop-price:shop-pen||UmLhAZgh9QnZKExK
+drill:shop-price:shop-bed||rmaYaaHoOV7J4zeZ
+drill:shop-price:shop-desk||UHzIkT50eHWK1-E8
+drill:shop-price:shop-table||wjC629kX94iI6nT1
+drill:shop-price:shop-chair||Wt5AuT7uCSD8ex2O
 drill:shop-nice:shop-tee||hUkagRv_byUXY4Is
 drill:shop-nice:shop-shirt||rg1Q6R7lRBFlK2X9
 drill:shop-nice:shop-dress||QFM80oZG-UPboO5e
@@ -376,7 +376,7 @@ drill:object-point:mine-crayon||WqEzF03vQixuXOOF
 drill:object-point:mine-map||ZiMo5Ic9jT6_Fhas
 drill:object-point:mine-eraser||GMglIf-qu1taUYpy
 drill:object-point:mine-ticket||kCMcZomZI5eoaNhQ
-drill:object-where:mine-key||Xd3KlA3RWkqpav53
+drill:object-where:mine-key||nsknU_2D03RL0cAk
 drill:object-where:mine-book||mgYrYPmStjqu0VMj
 drill:object-where:mine-bag||GqU8OEugrPXVRZ0Q
 drill:object-where:mine-ball||zjPzTEn1BcRFug60
@@ -390,7 +390,7 @@ drill:object-where:mine-doll||WiUZNlhkYlcFNbUM
 drill:object-where:mine-phone||Jcy2nbwqO6QkUZ5F
 drill:object-where:mine-card||6WI0eggQKNC2BXgZ
 drill:object-where:mine-robot||fHKD04KeWCMBcTPj
-drill:object-where:mine-picture||yyU_4rUiSxqS_MJb
+drill:object-where:mine-picture||pheNqLryTM1gPDq1
 drill:object-where:mine-box||R2z9SXNctcaJhLaJ
 drill:object-where:mine-notes||7e8ULjLtDVQ3cNIM
 drill:object-where:mine-crayon||48hUNd5xwmuXp9qq
@@ -418,7 +418,7 @@ drill:object-lend:mine-crayon||nfz1LjB13-_jK1Ub
 drill:object-lend:mine-map||Hc6ilstmyNOmXy_a
 drill:object-lend:mine-eraser||njBo6h-AwUcEdtLx
 drill:object-lend:mine-ticket||OJ-8GIxvWDZqB2xK
-drill:object-yours:mine-key||JQGm2IbkOrPVRq1j
+drill:object-yours:mine-key||MmoOic0wmI4Cqul8
 drill:object-yours:mine-book||k7JZGwyUUQwM9sIy
 drill:object-yours:mine-bag||vo5zagLnjqBiuw8v
 drill:object-yours:mine-ball||i454QBBhylfOxUu4
@@ -432,7 +432,7 @@ drill:object-yours:mine-doll||4xVyuyCaSI3Om9UA
 drill:object-yours:mine-phone||OqD59HjPJh7pz6oU
 drill:object-yours:mine-card||7yNj_ABAN80u2gsn
 drill:object-yours:mine-robot||1T7Zf8idYj6WJpzU
-drill:object-yours:mine-picture||UzzW366s5LQqH66V
+drill:object-yours:mine-picture||Np1hO2W6oBGtSLYF
 drill:object-yours:mine-box||d4aCochDzXrouE0e
 drill:object-yours:mine-notes||VGLDDC7pxnUG8ceu
 drill:object-yours:mine-crayon||y6v_rlcRlW8royBJ
@@ -506,5 +506,5 @@ lesson:meal-lunch||s12z_xoDKeAqZxVI
 lesson:meal-tea||B7Wa2AxoGROaf8yz
 lesson:meal-more||o0Xeyw2IO3BP1V6W
 lesson:meal-juice||yFf9vZyM3KZbZrEB
-lesson:meal-breakfast||M15__1L3lulzn6Ju
+lesson:meal-breakfast||-Bdr5X6Bpm0sCE6R
 lesson:meal-cookies||Sii7MWpghW2Czcnm

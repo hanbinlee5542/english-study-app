@@ -59,7 +59,7 @@ on|~에서|sleep @ the train
 on|~에|@ the first/second/third/fourth/fifth/sixth floor;@ this holiday;@ weekdays;@ the weekend;@ december #
 to|~까지|from monday @ friday
 for|~에 비해|@ my age
-for|~하러|go @ a run
+for|~하러|go/goes/went/going @ a run
 for|~을 먹으러|will come @ dinner $
 for|~에 쓸|buy eggs @ breakfast
 with|~로|@ my/this/your/a camera/card/pen;@ this paper
@@ -374,3 +374,36 @@ can|~해 주실래요|^ @ you help me;^ @ you start/charge/plug
 can|~을 주시겠어요|^ @ i get an iced latte/americano;^ @ i get a cup of black/mint/tomato;^ @ i get a glass of iced/apple;^ @ i get some green tea;^ @ i get a hot chocolate;^ @ i get a banana smoothie;^ @ i get a vanilla milkshake;^ @ i get a coffee with milk;^ @ i get a strawberry shake;^ @ i get a grilled cheese/chicken;^ @ i get an egg sandwich;^ @ i get a tuna sandwich;^ @ i get a bowl of fruit/ramen;^ @ i get a cheeseburger;^ @ i get a crispy chicken;^ @ i get a slice of pepperoni/apple;^ @ i get a medium veggie;^ @ i get a large mushroom;^ @ i get a plate of spaghetti;^ @ i get a side of rice/steamed;^ @ i get an order of fries;^ @ i get a baked potato;^ @ i get a chocolate chip;^ @ i get a scoop of vanilla
 could|~을 주시겠어요|^ @ i get an iced latte/americano;^ @ i get a cup of black/mint/tomato;^ @ i get a glass of iced/apple;^ @ i get some green tea;^ @ i get a hot chocolate;^ @ i get a banana smoothie;^ @ i get a vanilla milkshake;^ @ i get a coffee with milk;^ @ i get a strawberry shake;^ @ i get a grilled cheese/chicken;^ @ i get an egg sandwich;^ @ i get a tuna sandwich;^ @ i get a bowl of fruit/ramen;^ @ i get a cheeseburger;^ @ i get a crispy chicken;^ @ i get a slice of pepperoni/apple;^ @ i get a medium veggie;^ @ i get a large mushroom;^ @ i get a plate of spaghetti;^ @ i get a side of rice/steamed;^ @ i get an order of fries;^ @ i get a baked potato;^ @ i get a chocolate chip;^ @ i get a scoop of vanilla
 try|맛보다|^ @ an iced latte/americano;^ @ a cup of black/mint/tomato;^ @ a glass of iced/apple;^ @ some green tea;^ @ a hot chocolate;^ @ a banana smoothie;^ @ a vanilla milkshake;^ @ a coffee with milk;^ @ a strawberry shake;^ @ a grilled cheese/chicken;^ @ an egg sandwich;^ @ a tuna sandwich;^ @ a bowl of fruit/ramen;^ @ a cheeseburger;^ @ a crispy chicken;^ @ a slice of pepperoni/apple;^ @ a medium veggie;^ @ a large mushroom;^ @ a plate of spaghetti;^ @ a side of rice/steamed;^ @ an order of fries;^ @ a baked potato;^ @ a chocolate chip;^ @ a scoop of vanilla
+so|무척|^ @ happy/glad/excited/comfortable/sad/tired/worried/nervous/angry/lonely/scared/bored $
+be|~하다|@ happy/glad/excited/comfortable/sad/tired/worried/nervous/angry/lonely/scared/bored yesterday;^ @ you happy/glad/excited/comfortable/sad/tired/worried/nervous/angry/lonely/scared/bored $;^ @ it hot/warm/sunny/cold/cool/snowy/clear/cloudy/windy/rainy there;^ it @ hot/warm/sunny/cold/cool/snowy/clear/cloudy/windy/rainy this;^ will it @ hot/warm/sunny/cold/cool/snowy/clear/cloudy/windy/rainy this weekend
+it|날씨를 나타내는 주어|^ is @ hot/warm/sunny/cold/cool/snowy/clear/cloudy/windy/rainy there;^ @ looks/was hot/warm/sunny/cold/cool/snowy/clear/cloudy/windy/rainy this morning;^ @ looks hot/warm/sunny/cold/cool/snowy/clear/cloudy/windy/rainy $;^ @ was sunny/snowy/cloudy/windy/rainy;^ will @ be hot/warm/sunny/cold/cool/snowy/clear/cloudy/windy/rainy this weekend
+this|이번|@ weekend $
+gym|헬스장|go/goes/went/going to the @
+for|~하러|go/goes/went/going @ a bike ride
+ride|타기|a bike @
+at|~에서|work/works/working/worked out @ home;breakfast @ home;eat/have breakfast @ home;cook @ home
+on|~마다|@ saturdays $
+try|가 보다|@ new restaurants
+grow|키우다|@ tomatoes
+drum|드럼|the @=drums
+me|나|with @ $
+to|~와|talked/spoke @ a/an
+this|이|@ sweater/suit/jacket/hoodie/uniform/raincoat/baseball/belt/ring/watch/scarf/tie/umbrella/backpack/wallet/suitcase/mug/lunch/water/notebook/pencil/plate/blanket/towel/soccer/doll/basket/mirror/fan/tv/camera/radio/laptop/phone/refrigerator/sofa/bookshelf/bench
+online|온라인으로|sell this * @;sell this * * @
+try on|써 보다|@ this hat/cap on;@ this baseball cap on;@ on this hat/cap;@ on this baseball cap
+try on|착용해 보다|@ this belt/ring/watch/scarf/tie on;@ on this belt/ring/watch/scarf/tie
+of|~에 대해|think @ this
+phone|휴대폰|this @
+by|~ 옆에서|@ the door this morning
+in|~의|pain @ my
+stomach|배|my @
+sleep|잠|enough @
+in|~에서|walk @ the park
+pack|싸다|@ my lunch
+try|노력하다|^ i @ to drink/eat/go/get/cook/take/walk/pack/spend
+for|~을 위한|room @ two;table @ four
+two|두 명|room for @
+four|네 명|table for @
+with|~이 있는|room @ a view
+table|테이블|a @ for four
+much|얼마|how @ is this;how @ does this

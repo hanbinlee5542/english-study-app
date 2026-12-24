@@ -374,3 +374,52 @@ test('G10 — mobile flow preserves the A1 sense of save across a written altern
  expect((await guest(page)).meta['base-save']?.sense).toBe('저장하다')
  await viewport(page)
 })
+
+async function recordSpeech(page:Page){
+ await page.addInitScript(()=>{
+  const log:{text:string,lang:string,rate:number}[]=[]
+  Object.defineProperty(window,'SpeechSynthesisUtterance',{value:class {constructor(public text:string){}}})
+  Object.defineProperty(window,'speechSynthesis',{value:{
+   log,getVoices:()=>[{localService:true,lang:'en-US',voiceURI:'english'}],
+   speak:(u:{text:string,lang:string,rate:number,onstart:()=>void,onend:()=>void})=>{
+    log.push({text:u.text,lang:u.lang,rate:u.rate})
+    u.onstart()
+    setTimeout(()=>u.onend(),60)
+   },cancel:()=>{},addEventListener:()=>{},removeEventListener:()=>{}
+  }})
+ })
+ return ()=>page.evaluate(()=>(window.speechSynthesis as unknown as {log:{text:string,lang:string,rate:number}[]}).log)
+}
+test('G11 — mobile flow plays the full A1 shopping prompt at both rates and explains trying on a cap',async({page,context})=>{
+ const speech=await recordSpeech(page)
+ const target='Can I try this baseball cap on?'
+ await page.setViewportSize({width:320,height:660})
+ await page.goto('/#learn')
+ await waitForOfflinePack(page)
+ await level(page,4).click()
+ await page.getByLabel('어휘 수준').selectOption('1')
+ await page.getByLabel('주제 직접 입력').fill(target)
+ await button(page,'받아쓰기').click()
+ for(const name of ['객관식','빈칸 채우기','단어 배열','직접 영작'])await button(page,name).click()
+ await context.setOffline(true)
+ await button(page,'1문제 시작하기').click()
+ const q=(await current(page)).queue[0]
+ confirmed(q,1)
+ expect(q).toMatchObject({item:'drill:shop-head:shop-cap',type:'dictate'})
+ await expect.poll(speech).toContainEqual({text:target,lang:'en-US',rate:1})
+ await expect(page.locator('.exercise')).not.toContainText('baseball cap')
+ await button(page,'느리게 듣기').click()
+ await expect.poll(speech).toContainEqual({text:target,lang:'en-US',rate:.65})
+ await page.getByLabel('내 답').fill(target)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await button(page,'자세한 해설').click()
+ const expression=page.locator('.word-links').getByRole('button',{name:/try this baseball cap on.*써 보다/})
+ await expression.scrollIntoViewIfNeeded()
+ await expect(expression).toBeInViewport()
+ await viewport(page)
+ await page.screenshot({path:'.local/grade-cap-320.png',animations:'disabled',scale:'css'})
+ await page.reload()
+ await expect(page.locator('.solution')).toContainText('이 야구 모자를 써 봐도 될까요?')
+ expect((await current(page)).queue[0]).toEqual(q)
+})

@@ -1,14 +1,14 @@
 import {gunzipSync} from 'fflate'
 import {registerEditions} from '../domain/editions'
 import type {Item} from '../domain/model'
-import {setAction,setAdjectives,setPhraseForms} from './anchors'
+import {setAction,setAdjectives,setInsertion,setPhraseForms} from './anchors'
 
 type Frame=[id:string,level:number,grammar:string,tip:string,offset?:number]
 type Row=[frame:number,slot:string,topic:string,grade:number,english:string,translation:string,glosses:string[],alternatives:string[]]
 type Reading=[grade:number,topic:string,gloss:string,context:string,example:string,translation:string,tip:string]
 type Expression=[grade:number,topic:string,en:string,gloss:string,example:string,translation:string,tip:string,forms:string[],senses?:[string,string,Reading[]]]
 type Earlier={en:string,ko:string,literal:string,alt:string}
-type Pack=[{version:number,previous?:Record<string,Earlier[]>,frames:number,levels:number[],actions?:Record<string,[string,string?]>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
+type Pack=[{version:number,previous?:Record<string,Earlier[]>,frames:number,levels:number[],actions?:Record<string,[string,string?]>,insertions?:Record<string,string>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
 
 // Check the declared size before allocating space, including when a host
 // returns its HTML error page with a success status.
@@ -40,7 +40,11 @@ export function decodeLessons(bytes:Uint8Array):Item[]{
     item.literal=korean.join(' / ')
     item.chunks=parts.map((part,i)=>[part,korean[i]])
   }
-  if(alternatives.length)item.alt=alternatives
+  if(alternatives.length){
+    item.alt=alternatives
+    const inserted=info.insertions?.[slot]
+    if(inserted)setInsertion(item,inserted)
+   }
   return item
  }
  const items=rows.map(row=>{

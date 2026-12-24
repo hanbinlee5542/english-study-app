@@ -6,12 +6,12 @@ object-lost|3|1|과거 시제|I lost {en}.|{k:을} 잃어버렸어요.|lose의 �
 object-lend|3|0|명령문|Take {en}.|{k:을} 가져가세요.|누군가에게 물건을 가져가라고 할 때 동사원형 take로 시작해요.
 object-here|3|1|부사|{en} is here.|{k:이} 여기 있어요.|here는 여기에라는 뜻이라 앞에 in이나 at을 붙이지 않아요.||Here's {en}.
 object-home|4|1|과거 시제|I left {en} at home.|{k:을} 집에 두고 왔어요.|leave의 과거형 left 다음에 물건을 쓰고 그 뒤에 두고 온 곳을 말해요.
-object-see|4|1|현재완료|Have you seen {en}?|혹시 {k} 봤어요?|물건을 찾을 때 지금까지 본 적이 있는지 현재완료로 물어요.
+object-see|4|1|현재완료|Have you seen {en}?|혹시 {k} 봤어요?|물건을 찾을 때 Have you seen 뒤에 물건 이름을 붙이면 ‘혹시 ~ 봤어요?’ 하고 물을 수 있어요. seen은 see의 과거분사예요.
 object-find|4|1|조동사|I can't find {en}.|{k:을} 못 찾겠어요.|can't는 cannot을 줄인 말이에요. 뒤에는 동사원형 find를 써요.||I cannot find {en}.
 object-yours|4|0|be동사|That isn't {en}.|저건 {k:이} 아니에요.|멀리 있는 물건을 that으로 가리키고 isn't를 써서 부정해요.||That's not {en}.;That is not {en}.
-object-looking|4|1|현재진행형|I'm looking for {en}.|{k:을} 찾고 있어요.|look for는 찾고 있다는 뜻이고 find는 찾는 데 성공했다는 뜻이에요.||I am looking for {en}.
+object-looking|4|1|현재진행형|I'm looking for {en}.|{k:을} 찾고 있어요.|look for는 찾으려고 살피는 행동을, find는 찾는 데 성공하는 것을 말해요.||I am looking for {en}.
 object-ask|5|2|요청 표현|Could you hold {en} for a second?|{k:을} 잠깐 들어 주실래요?|for a second는 아주 짧은 동안을 뜻해요. Could you와 함께 가벼운 부탁을 해요.||Could you hold {en} for a moment?
-object-table|5|1|전치사|I put {en} on the table earlier.|아까 {k:을} 탁자 위에 뒀어요.|put의 과거형도 put이에요. on the table로 놓은 곳을 나타내요.
+object-table|5|1|전치사|I put {en} on the table earlier.|아까 {k:을} 탁자 위에 뒀어요.|put은 과거형도 put이에요. 여기서 on the table은 물건을 놓은 곳인 ‘탁자 위’를 뜻해요.
 object-help|5|1|요청 표현|Can you help me find {en}?|{k:을} 찾는 것 좀 도와줄래요?|help 뒤에 도움받는 사람 me와 동사원형 find를 이어 써요.||Can you help me look for {en}?;Could you help me find {en}?
 object-by|5|1|전치사|I found {en} by the door this morning.|오늘 아침에 문 옆에서 {k:을} 찾았어요.|여기서 by는 가까운 위치를 뜻해요. found는 find의 과거형이에요.
 object-back|5|2|구동사|I went back to get {en}.|{k:을} 가지러 되돌아갔어요.|went back은 되돌아갔다는 말이고 to get은 그 목적을 알려 줘요.

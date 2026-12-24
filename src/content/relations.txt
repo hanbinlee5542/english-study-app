@@ -317,3 +317,12 @@ visible / hidden
 merge combine / separate:분리하다
 startup:시작 / shutdown
 expand / collapse:접다
+vet veterinarian
+pup puppy
+doghouse kennel
+tame:길들여진 domestic:가축으로_기르는 / wild
+tame:길들이다 domesticate
+cute adorable
+cuddle hug:껴안다
+predator / prey
+threaten endanger / protect

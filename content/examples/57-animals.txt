@@ -1,0 +1,129 @@
+vet|I'm taking my cat to the vet this afternoon.|오늘 오후에 고양이를 데리고 동물 병원에 가요.|일상 대화에서는 veterinarian을 줄여 vet이라고 해요.|take a pet to the vet 반려동물을 동물 병원에 데려가다
+leash|Please keep your dog on a leash in the park.|공원에서는 반려견에게 목줄을 채워 주세요.|목줄을 채운 상태는 on a leash, 풀어 놓은 상태는 off the leash라고 해요.
+companion|My dog has been my walking companion for years.|우리 개는 몇 년째 저와 함께 산책하는 친구예요.|여행이나 산책을 함께하는 사람이나 동물에게 쓸 수 있어요.
+doghouse|Dad built a doghouse in the yard.|아빠가 마당에 개집을 지으셨어요.
+fluffy|This blanket is so soft and fluffy.|이 담요는 정말 부드럽고 폭신해요.
+playful|Our kitten gets playful at night.|우리 아기 고양이는 밤이 되면 장난기가 많아져요.
+adorable|Your puppy is adorable!|강아지가 정말 사랑스러워요!
+furry|I felt something furry touch my leg.|뭔가 털이 복슬복슬한 게 다리에 닿았어요.
+lick:licked|The puppy licked my hand.|강아지가 제 손을 핥았어요.
+sniff:sniffed|The dog sniffed my shoes at the door.|개가 문 앞에서 제 신발 냄새를 맡았어요.
+wag:wagging|Look at that dog wagging its tail!|저 개가 꼬리를 흔드는 것 좀 봐!|짧은 모음 뒤의 g를 한 번 더 써서 wagged, wagging으로 만들어요.|wag one's tail 꼬리를 흔들다
+cuddle|My son likes to cuddle his teddy bear.|아들은 곰 인형을 꼭 안는 걸 좋아해요.
+cub|A bear cub followed its mother.|새끼 곰이 어미를 따라갔어요.|곰이나 사자 같은 동물의 새끼를 가리킬 때 써요.
+pup|The smallest pup fell asleep first.|가장 작은 강아지가 먼저 잠들었어요.|강아지나 물개 같은 동물의 새끼를 가리킬 수 있어요.
+whisker:whiskers|The cat has long white whiskers.|그 고양이는 길고 흰 수염이 있어요.|동물의 코나 입 주변에 난 긴 수염은 보통 복수형 whiskers로 써요.
+piglet:piglets|Three piglets were playing in the mud.|새끼 돼지 세 마리가 진흙에서 놀고 있었어요.
+zookeeper|The zookeeper fed the penguins.|사육사가 펭귄들에게 먹이를 줬어요.
+meow:meows|My cat meows when she's hungry.|저희 고양이는 배가 고프면 야옹 하고 울어요.
+purr:purring|I could hear my cat purring beside me.|고양이가 옆에서 골골거리는 소리가 들렸어요.|고양이가 낮게 진동하듯 내는 소리예요.
+howl:howling|We heard a wolf howling in the distance.|멀리서 늑대가 울부짖는 소리가 들렸어요.
+chirp:chirping|Birds were chirping outside my window.|창문 밖에서 새들이 지저귀고 있었어요.
+harness|The puppy stepped into its new harness.|강아지가 새 가슴줄에 앞발을 넣었어요.|몸에 둘러 고정하는 띠를 말해요. 등반할 때 쓰는 안전 장비에도 이 단어를 써요.
+companionship|I enjoyed her companionship on the long trip.|긴 여행 동안 그녀와 함께할 수 있어 즐거웠어요.|누군가와 함께 지내면서 느끼는 즐거움이나 친밀감을 말해요.
+breeder|The breeder showed us where the puppies slept.|사육자가 강아지들이 자는 곳을 보여 줬어요.
+kennel|We left our dog at a kennel for the weekend.|주말 동안 반려견을 애견 위탁 시설에 맡겼어요.|개 한 마리의 집이나 여러 마리를 맡아 돌보는 시설을 가리켜요.
+obedient|Our dog is usually very obedient.|저희 개는 평소에 말을 아주 잘 들어요.
+stray|A stray cat has been sleeping on our porch.|주인 없는 고양이 한 마리가 요즘 우리 집 현관 앞에서 자요.
+curl:curled|The cat curled up beside the heater.|고양이가 난방기 옆에 몸을 웅크렸어요.|몸을 둥글게 웅크린다고 할 때 curl up을 써요.
+snuggle:snuggled|The puppy snuggled up to me on the couch.|강아지가 소파에서 내 품으로 파고들었어요.|snuggle up to 뒤에는 몸을 기대는 대상을 붙여요.
+tug:tugged|The child tugged at my sleeve.|아이가 제 소매를 잡아당겼어요.
+whine:whined|Our dog whined at the front door.|우리 개가 현관문 앞에서 낑낑거렸어요.
+dash:dashed|We dashed across the yard to get out of the rain.|우리는 비를 피하려고 마당을 가로질러 내달렸어요.
+huddle:huddled|We huddled together under one umbrella.|우리는 우산 하나 아래에 옹기종기 모였어요.
+sneak:snuck|The cat snuck into my room.|고양이가 내 방에 몰래 들어왔어요.|과거형은 sneaked와 snuck을 모두 써요.
+foal|A foal took its first steps in the barn.|망아지가 헛간에서 첫발을 내디뎠어요.
+mare|The brown mare walked over to the fence.|갈색 암말이 울타리 쪽으로 걸어왔어요.
+saddle|Can you help me put the saddle on the horse?|말에 안장을 얹는 것 좀 도와줄래요?
+cattle|A herd of cattle crossed the road.|소 떼가 길을 건넜어요.|여러 마리의 소를 가리켜요. 한 마리를 말할 때는 a cow나 a bull을 쓸 수 있어요.|a herd of cattle 소 떼
+livestock|The farmers moved their livestock to higher ground.|농부들이 가축들을 더 높은 지대로 옮겼어요.|농장에서 기르는 동물을 통틀어 말해요.
+coop|I closed the door of the chicken coop.|닭장 문을 닫았어요.
+den|The fox slipped back into its den.|여우가 재빨리 굴속으로 다시 들어갔어요.
+burrow|A rabbit disappeared into a burrow.|토끼가 땅굴 속으로 사라졌어요.|동물이 직접 파서 사는 굴을 가리켜요.
+swarm|A swarm of bees flew past us.|벌 떼가 우리 옆을 날아 지나갔어요.|벌이나 모기처럼 많은 곤충이 모여 있는 모습을 a swarm of로 나타내요.
+mane|I brushed the pony's mane.|조랑말의 갈기를 빗겨 줬어요.
+tusk:tusks|The elephant had two long tusks.|그 코끼리에게는 긴 엄니가 두 개 있었어요.
+antler:antlers|A deer with huge antlers stood beside the trail.|커다란 뿔이 있는 사슴 한 마리가 오솔길 옆에 서 있었어요.
+snout|The pig pushed the gate with its snout.|돼지가 주둥이로 문을 밀었어요.
+reindeer|We saw a herd of reindeer in the snow.|눈밭에서 순록 떼를 봤어요.|한 마리일 때도 여러 마리일 때도 reindeer라고 써요.
+mule|A mule carried our bags up the mountain.|노새가 우리 짐을 지고 산에 올라갔어요.
+skunk|A skunk wandered into our yard last night.|어젯밤에 스컹크 한 마리가 우리 마당에 들어왔어요.
+chipmunk|The chipmunk stuffed its cheeks with seeds.|다람쥐가 양 볼에 씨앗을 가득 넣었어요.
+coyote|We heard a coyote in the hills last night.|어젯밤 언덕 쪽에서 코요테 울음소리가 들렸어요.
+boar|A wild boar crossed the trail ahead of us.|우리 앞에서 멧돼지 한 마리가 오솔길을 가로질렀어요.
+fierce|The little dog looked fierce.|작은 개가 사나워 보였어요.|동물의 사나운 모습이나 경쟁의 치열함을 나타내요.|fierce competition 치열한 경쟁
+growl:growled|The dog growled at its reflection in the mirror.|개가 거울에 비친 자기 모습을 보고 으르렁거렸어요.
+hiss:hissed|The cat hissed at the new puppy.|고양이가 새로 온 강아지에게 하악질을 했어요.
+peck:pecking|A bird was pecking at the crumbs on the bench.|새 한 마리가 벤치 위의 빵 부스러기를 쪼고 있었어요.
+moo:mooing|I woke up to the sound of cows mooing.|소들이 음매 하고 우는 소리에 잠이 깼어요.
+neigh:neighed|The horse neighed when it saw us.|말이 우리를 보고 히힝 울었어요.
+squeak:squeaked|The old door squeaked as I opened it.|낡은 문을 열자 끽 소리가 났어요.|작은 동물의 울음이나 문에서 나는 높고 짧은 소리를 말해요.
+nibble:nibbled|The rabbit nibbled on a carrot.|토끼가 당근을 야금야금 먹었어요.|nibble on 뒤에 조금씩 베어 먹는 음식을 붙여요.
+obedience|We signed our dog up for obedience training.|우리 개를 복종 훈련에 등록했어요.
+enclosure|The penguins have a pool in their enclosure.|펭귄 사육장에는 수영장이 있어요.
+yelp:yelped|The puppy yelped when the door slammed.|문이 쾅 닫히자 강아지가 깽 하고 울었어요.
+whimper:whimpering|I heard a puppy whimpering under the steps.|계단 밑에서 강아지가 낑낑대는 소리가 들렸어요.
+wriggle:wriggled|The puppy wriggled out of my arms.|강아지가 몸을 꼼지락거리며 제 품에서 빠져나갔어요.
+twitch:twitched|The rabbit's nose twitched.|토끼의 코가 씰룩거렸어요.
+squeal:squealed|The children squealed with delight when the puppy ran in.|강아지가 뛰어 들어오자 아이들이 신이 나서 꺅 소리를 질렀어요.
+pant:panting|I was still panting after the short run.|잠깐 달렸는데도 여전히 숨이 찼어요.
+sniffle:sniffling|Someone behind me kept sniffling during the movie.|영화가 상영되는 내내 뒤에 앉은 누군가가 계속 코를 훌쩍였어요.
+carnivore|The tiger is a carnivore.|호랑이는 육식 동물이에요.|주로 다른 동물을 먹고 사는 동물을 말해요.
+herbivore:herbivores|Horses and rabbits are herbivores.|말과 토끼는 초식 동물이에요.|풀이나 나뭇잎처럼 식물을 먹고 사는 동물을 말해요.
+rodent|A mouse is a small rodent.|생쥐는 몸집이 작은 설치류예요.
+predator:predators|The chicks hid from predators in the tall grass.|새끼 새들은 포식자를 피해 키 큰 풀 속에 숨었어요.
+prey|The owl spotted its prey in the field.|부엉이가 들판에서 먹잇감을 발견했어요.|사냥하는 쪽은 predator, 사냥을 당하는 쪽은 prey라고 해요.
+primate:primates|The book has a chapter on primates.|그 책에는 영장류를 다룬 장이 있어요.
+sanctuary|We helped clean the pond at a bird sanctuary.|조류 보호 구역에서 연못 청소를 도왔어요.|위험을 피해 안전하게 지낼 수 있는 장소를 말해요.
+camouflage|The rabbit's white fur provides camouflage in the snow.|토끼의 흰 털은 눈밭에서 보호색 역할을 해요.
+ox:oxen|A pair of oxen pulled the cart.|황소 두 마리가 수레를 끌었어요.|ox의 복수형은 oxen이에요.
+ram|A ram with curved horns stood by the gate.|뿔이 구부러진 숫양 한 마리가 문 옆에 서 있었어요.
+stallion|She led the stallion out of the stable.|그녀가 수말을 마구간 밖으로 데리고 나왔어요.
+colt|The young colt ran beside its mother.|어린 수망아지가 어미 옆에서 달렸어요.
+gosling:goslings|A line of goslings followed the goose.|새끼 거위들이 줄지어 어미 거위를 따라갔어요.
+lynx|Our guide pointed out the tracks of a lynx.|안내원이 스라소니 발자국을 가리켰어요.
+porcupine|The picture shows a porcupine with its quills raised.|그림에는 가시를 세운 호저가 보여요.
+badger|A badger dug a hole under our fence.|오소리 한 마리가 우리 집 울타리 밑에 구멍을 팠어요.
+weasel|A weasel darted across the path.|족제비가 길을 휙 가로질러 갔어요.
+ferret|My friend's ferret likes to hide socks.|친구의 페럿은 양말 숨기는 걸 좋아해요.
+elk|We saw a herd of elk in the valley.|골짜기에서 엘크 떼를 봤어요.|이 예문에서는 복수형도 elk를 써요. elks라는 복수형도 있어요.
+bison|Several bison were resting near the river.|들소 여러 마리가 강 근처에서 쉬고 있었어요.|단수와 복수의 모양이 같아요.
+hyena|We heard a hyena outside the camp.|야영지 밖에서 하이에나 울음소리가 들렸어요.
+gazelle|A gazelle leaped over a fallen branch.|가젤 한 마리가 떨어진 나뭇가지를 뛰어넘었어요.
+antelope|A herd of antelope ran across the plain.|영양 무리가 평원을 가로질러 달렸어요.
+orangutan|The orangutan reached for a piece of fruit.|오랑우탄이 과일 한 조각을 향해 손을 뻗었어요.
+baboon|A baboon sat in the middle of the road.|개코원숭이 한 마리가 길 한가운데에 앉아 있었어요.
+lemur|The lemur wrapped its tail around its body.|여우원숭이가 꼬리로 몸을 감쌌어요.
+sloth|It took me a while to spot the sloth in the tree.|나무 위에 있는 나무늘보를 찾는 데 시간이 좀 걸렸어요.
+llama|A llama poked its head over the fence.|라마가 울타리 너머로 머리를 쑥 내밀었어요.
+alpaca|I bought a scarf made of alpaca wool.|알파카 털로 만든 목도리를 샀어요.
+jaguar|The camera caught a jaguar crossing the river.|강을 건너는 재규어가 카메라에 찍혔어요.
+cougar|The ranger found cougar tracks in the mud.|공원 관리인이 진흙에서 퓨마 발자국을 발견했어요.
+armadillo|We saw an armadillo digging in the yard.|마당에서 땅을 파는 아르마딜로를 봤어요.
+veterinary|She works at a veterinary clinic downtown.|그녀는 시내 동물 병원에서 일해요.|동물 진료와 관련된 명사 앞에 쓰는 형용사예요.|a veterinary clinic 동물 병원
+nocturnal|We used a camera to watch nocturnal animals.|야행성 동물을 관찰하려고 카메라를 사용했어요.
+venomous|The guide told us which snakes were venomous.|안내원은 어떤 뱀이 독사인지 알려 줬어요.|물거나 쏘아서 독을 주입하는 동물을 가리킬 때 써요.
+webbed|The duck paddled with its webbed feet.|오리가 물갈퀴가 있는 발로 물살을 저었어요.|발가락 사이가 얇은 막으로 이어진 모양을 설명해요.
+hibernate|Do all bears hibernate in winter?|모든 곰이 겨울에 동면하나요?
+gnaw:gnawing|The puppy was gnawing on a stick.|강아지가 나뭇가지를 갉고 있었어요.|맨 앞의 g는 소리가 나지 않아요.
+stalk:stalked|The cat stalked a bird through the tall grass.|고양이가 키 큰 풀 사이로 새를 살금살금 뒤쫓았어요.
+endanger|Plastic waste can endanger marine life.|플라스틱 쓰레기는 해양 생물을 위험에 빠뜨릴 수 있어요.
+domesticate:domesticated|The exhibit explains how people domesticated sheep.|전시에서는 사람들이 어떻게 양을 가축화했는지 설명해요.
+omnivore|A pig is an omnivore.|돼지는 잡식 동물이에요.|동물과 식물을 모두 먹는 동물을 말해요.
+marsupial:marsupials|Kangaroos and koalas are marsupials.|캥거루와 코알라는 유대류예요.
+gibbon|A gibbon swung from one branch to another.|긴팔원숭이가 이 나뭇가지에서 저 나뭇가지로 팔을 뻗어 옮겨 갔어요.
+platypus|We spotted a platypus near the riverbank.|강둑 근처에서 오리너구리를 발견했어요.
+wallaby|A wallaby hopped across the grass.|왈라비 한 마리가 풀밭을 깡충깡충 뛰어갔어요.
+opossum|An opossum knocked over the trash can last night.|어젯밤에 주머니쥐가 쓰레기통을 넘어뜨렸어요.
+mink|A mink slipped into the stream.|밍크 한 마리가 개울 속으로 쏙 들어갔어요.
+jackal|We heard a jackal call just before dawn.|동이 트기 직전에 자칼 울음소리를 들었어요.
+bobcat|A bobcat appeared on our trail camera.|야생 동물 관찰 카메라에 붉은스라소니가 찍혔어요.
+yak:yaks|The yaks carried our supplies over the pass.|야크들이 보급품을 싣고 고갯길을 넘었어요.
+stirrup|I put my left foot in the stirrup.|왼발을 등자에 넣었어요.|말을 탈 때 발을 올려놓는 고리를 말해요.
+bridle|She slipped the bridle over the horse's head.|그녀는 말 머리에 굴레를 씌웠어요.
+stampede|The sudden noise caused a stampede among the cattle.|갑자기 큰 소리가 나자 소들이 떼 지어 내달렸어요.
+snare|The ranger freed a rabbit from a snare.|공원 관리인이 올가미에 걸린 토끼를 풀어 줬어요.
+canine|The vet gave a talk on canine behavior.|수의사가 개의 행동에 관해 강연했어요.
+feline|The shelter has a quiet room for its feline guests.|보호소에는 고양이들이 머물 조용한 방이 있어요.
+forage|The birds forage for food along the shore.|새들이 먹이를 찾아 해안가를 돌아다녀요.
+prowl:prowled|A cat prowled around the barn after dark.|날이 어두워지자 고양이 한 마리가 헛간 주변을 어슬렁거렸어요.

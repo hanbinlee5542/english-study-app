@@ -464,3 +464,27 @@ antenna antennas
 lean leans leaned leant leaning
 @degree
 leaky leakier leakiest
+@verb
+wag wags wagged wagging
+tug tugs tugged tugging
+sneak sneaks sneaked snuck sneaking
+breed breeds bred breeding
+@noun
+ox oxen
+elk elks
+antelope antelopes
+lynx lynxes
+reindeer
+bison
+cattle
+livestock
+prey
+obedience
+companionship
+@degree
+fierce fiercer fiercest
+tame tamer tamest
+fluffy fluffier fluffiest
+furry furrier furriest
+@verb
+pet pets petted petting

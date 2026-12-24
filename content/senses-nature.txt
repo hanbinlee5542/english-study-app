@@ -78,3 +78,27 @@ carousel|4|여행|명사|수하물 컨베이어/수하물 운반대/짐 찾는 �
 carousel|4|취미/여행|명사|회전목마|말 모양의 좌석이 빙글빙글 도는 놀이 기구|The kids rode the carousel twice.|아이들은 회전목마를 두 번 탔어요.
 bolt|4|자연|명사|번개 한 줄기/한 줄기의 번개|천둥이 치는 날 하늘에서 번쩍이는 빛|A bolt of lightning lit up the sky.|번개 한 줄기가 하늘을 환히 밝혔어요.
 bolt|4|일상/기술|명사|볼트/고정 나사|너트와 맞물려 다른 부품을 고정하는 금속 막대|I tightened the loose bolt with a wrench.|렌치로 헐거워진 볼트를 조였어요.
+breed|3|자연/일상|명사|품종/종|같은 종류의 동물 중에 특징이 비슷한 무리|What breed is your dog?|키우시는 개는 어떤 품종인가요?
+breed|4|자연|동사|번식하다/새끼를 낳다|동물들이 자연에서 수를 늘릴 때|These birds breed on the island in spring.|이 새들은 봄에 섬에서 번식해요.
+breed|4|자연|동사|사육하다/교배하다/기르다|사람이 특정한 특징의 동물을 기를 때|My aunt used to breed horses.|이모는 예전에 말을 사육하셨어요.
+tame|3|일상/자연|형용사|길들여진/온순한/사람을 잘 따르는|사람이 다가가도 경계하지 않는 성질|The rabbit was tame enough to eat from my hand.|그 토끼는 사람을 잘 따라서 내 손에 든 먹이도 먹었어요.
+tame|4|자연|동사|길들이다/길을 들이다|야생 동물이 사람을 따르게 할 때|It took months to tame the horse.|그 말을 길들이는 데 몇 달이 걸렸어요.
+muzzle|4|일상|명사|입마개/동물용 입마개|개가 사람을 물지 못하게 채우는 용품|The dog wore a muzzle on the train.|그 개는 기차에서 입마개를 하고 있었어요.
+muzzle|5|자연|명사|동물의 주둥이/주둥이|개나 말의 코와 입이 있는 부분|The old dog had a gray muzzle.|그 늙은 개는 주둥이 털이 희끗희끗했어요.
+groom|3|일상|명사|신랑/새신랑|결혼식에서 신부와 나란히 서 있는 남자|The bride and groom thanked everyone for coming.|신랑 신부가 와 주신 모든 분께 감사 인사를 했어요.
+groom|4|일상/자연|동사|털을 손질하다/털을 다듬다/몸단장하다|반려동물을 빗겨 주거나 고양이가 스스로 단장할 때|I groom my dog in the yard.|저는 마당에서 반려견의 털을 손질해요.
+stable|4|기술/직장|형용사|안정적인/안정된/변함없는|상태가 쉽게 달라지지 않을 때|We need a stable internet connection.|안정적인 인터넷 연결이 필요해요.
+stable|3|자연/취미|명사|마구간/말을 기르는 곳|농장에서 말이 잠을 자는 건물|The horses are back in the stable.|말들이 마구간에 돌아왔어요.
+migrate|4|기술/직장|동사|옮기다/이전하다/이관하다|데이터를 다른 시스템으로 보낼 때|We plan to migrate our files to a new server.|파일을 새 서버로 옮길 계획이에요.
+migrate|3|자연|동사|이동하다/이주하다/철따라 이동하다|동물이 계절에 따라 서식지를 바꿀 때|Many birds migrate south in the fall.|많은 새가 가을에 남쪽으로 이동해요.
+pet|0|취미/자연|명사|반려동물/애완동물|집에서 함께 지내는 동물|My first pet was a cat.|제 첫 반려동물은 고양이였어요.
+pet|2|일상/자연|동사|쓰다듬다/어루만지다|강아지에게 다정하게 손을 뻗는 동작|Can I pet your dog?|강아지를 쓰다듬어 봐도 될까요?
+claw|3|자연|명사|발톱/동물의 발톱|고양이 발끝의 뾰족한 부분|The cat caught its claw in the rug.|고양이 발톱이 깔개에 걸렸어요.
+claw|3|자연|명사|집게발/집게|게가 물건을 잡을 때 쓰는 신체 부위|The lobster raised one large claw.|바닷가재가 큰 집게발 하나를 들어 올렸어요.
+web|3|자연|명사|거미줄|거미가 실을 뽑아 만든 그물|Drops of rain hung from the spider's web.|거미줄에 빗방울이 맺혀 있었어요.
+web|2|기술|명사|웹/인터넷/월드 와이드 웹|브라우저로 페이지를 찾아보는 환경|I found the recipe on the web.|웹에서 그 조리법을 찾았어요.
+collar|1|쇼핑/일상|명사|옷깃/칼라/깃|셔츠나 코트에서 목을 감싸는 부분|He turned up the collar of his overcoat.|그는 외투 깃을 세웠어요.
+collar|2|일상/자연|명사|목걸이/개 목걸이/동물 목걸이/목줄|반려동물의 목에 두르는 띠|Her dog has a blue collar with a name tag.|그녀의 개는 이름표가 달린 파란 목걸이를 하고 있어요.
+domestic|3|여행/사회|형용사|국내의/국내선의/국내|한 나라의 안과 밖을 구분할 때|Which terminal handles domestic flights?|국내선은 어느 터미널에서 타나요?
+domestic|4|일상/사회|형용사|가정의/가정 내의/집안의|집에서 가족이 생활하는 일과 관련될 때|We share the domestic chores.|우리는 집안일을 나눠서 해요.
+domestic|4|자연|형용사|가축으로 기르는/사람이 기르는/길들여진|야생 동물과 구분하는 말|A dog is a domestic animal.|개는 사람이 기르는 동물이에요.

@@ -77,3 +77,6 @@ earth|명사:지구|우리가 사는 행성|The ocean covers most of the Earth.|
 orbit|명사|물체가 행성 주위를 돌며 지나는 길|The rocket carried a satellite into orbit.|로켓이 인공위성을 궤도에 올려 보냈어요.|궤도로 진입하는 것은 into orbit, 이미 궤도를 돌고 있는 것은 in orbit으로 표현해요.
 hang|동사:걸다|벽이나 옷걸이에 옷을 둘 때|I usually hang my coat by the door.|주로 문 옆에 외투를 걸어 둬요.|옷이나 그림을 걸 때 쓰는 hang은 과거형과 과거분사가 모두 hung이에요.
 steam|동사:찌다|뜨거운 김으로 요리할 때|I usually steam broccoli for a few minutes.|저는 보통 브로콜리를 몇 분간 쪄요.|물에 넣고 삶을 때는 boil, 수증기로 찔 때는 steam을 써요.
+domestic|형용사:국내의|한 나라 안에서 이동하는 항공편|Which terminal handles domestic flights?|국내선은 어느 터미널에서 타나요?|국내선은 domestic flights, 국제선은 international flights라고 해요.
+collar|명사:목걸이|동물의 목에 두르는 띠|Her dog has a blue collar with a name tag.|그녀의 개는 이름표가 달린 파란 목걸이를 하고 있어요.|목에 두르는 띠는 collar, 그 띠에 연결해 손에 쥐는 줄은 leash라고 해요.
+pet|동사:쓰다듬다|반려동물에게 다정하게 손을 뻗는 동작|Can I pet your dog?|강아지를 쓰다듬어 봐도 될까요?|과거형 petted와 진행형에 쓰이는 petting에는 t가 두 번 들어가요.

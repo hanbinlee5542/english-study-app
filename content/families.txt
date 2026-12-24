@@ -246,3 +246,5 @@ refresh refreshed
 isolate isolated
 trap trapped
 crack cracked
+endanger endangered
+web webbed

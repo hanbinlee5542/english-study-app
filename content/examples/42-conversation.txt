@@ -12,7 +12,7 @@ disagreement|We had a small disagreement about where to eat.|우리는 어디서
 surroundings|It took me a few days to get used to my new surroundings.|새 환경에 익숙해지기까지 며칠 걸렸어요.|주위 환경을 뜻할 때는 보통 복수형으로 써요.
 relation|I don't see any relation between the two events.|저는 두 사건 사이에 어떤 연관이 있는지 모르겠어요.|두 대상 간의 관계는 between A and B로 나타내요.
 adulthood|Their friendship lasted well into adulthood.|두 사람의 우정은 어른이 되고도 한참 이어졌어요.
-bride groom|The bride and groom thanked everyone for coming.|신랑 신부가 와 주신 모든 분께 감사 인사를 했어요.|영어에서는 보통 bride를 groom보다 앞에 말해요.
+bride|The bride and groom thanked everyone for coming.|신랑 신부가 와 주신 모든 분께 감사 인사를 했어요.|영어에서는 보통 bride를 groom보다 앞에 말해요.
 honeymoon|Where did you go on your honeymoon?|신혼여행은 어디로 다녀왔어요?|go on a honeymoon은 신혼여행을 떠난다는 말이에요.
 birthplace hometown|My birthplace is Busan, but I think of Seoul as my hometown.|태어난 곳은 부산이지만 고향은 서울이라고 생각해요.|birthplace는 태어난 곳이고 hometown은 자라거나 고향으로 여기는 곳이에요.
 stranger|A stranger helped me find my bag.|모르는 분이 가방 찾는 걸 도와줬어요.

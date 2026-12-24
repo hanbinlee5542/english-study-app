@@ -1,0 +1,44 @@
+# 동물 돌보기와 일상에서 관찰하는 행동
+@2 일상 명사
+vet 수의사;leash 목줄/반려견 줄/개줄;companion 동반자/동행/친구;doghouse 개집
+@2 일상 형용사
+fluffy 보송보송한/복슬복슬한/폭신폭신한;playful 장난기 많은/장난스러운;adorable 사랑스러운/아주 귀여운;furry 털이 많은/털로 덮인/복슬복슬한
+@2 일상 동사
+lick 핥다;sniff 킁킁거리다/냄새를 맡다;wag 흔들다/꼬리를 흔들다;cuddle 껴안다/꼭 안다
+@2 자연 명사
+cub 새끼/새끼 동물;pup 강아지/새끼 개/물개 새끼;whisker 동물의 수염/수염;piglet 새끼 돼지/아기 돼지;zookeeper 동물원 사육사/사육사
+@2 자연 동사
+meow 야옹거리다/야옹 울다;purr 가르랑거리다/골골거리다;howl 울부짖다/길게 울다;chirp 짹짹거리다/지저귀다
+@3 일상 명사
+harness 가슴줄/안전띠/하네스;companionship 동료애/함께 지내는 즐거움/우정;breeder 사육자/동물 사육자;kennel 개집/개 사육장/애견 위탁 시설/개를 맡아 주는 곳
+@3 일상 형용사
+obedient 말을 잘 듣는/순종적인;stray 길을 잃은/주인 없는/떠도는;tame 길들여진/온순한
+@3 일상 동사
+curl 웅크리다/둥글게 말다;snuggle 파고들다/바싹 달라붙다/포근히 안기다;tug 잡아당기다/세게 끌다;whine 낑낑거리다/징징거리다;dash 내달리다/돌진하다;huddle 옹기종기 모이다/몸을 바짝 모으다;sneak 살금살금 가다/몰래 움직이다/몰래 가다/살금살금 움직이다
+@3 자연 명사
+breed 품종/종;foal 망아지/새끼 말;mare 암말;saddle 안장/말안장;cattle 소/소 떼;livestock 가축/집짐승;coop 닭장/우리;den 동물의 굴/굴/보금자리;burrow 땅굴/굴;swarm 무리/곤충 떼/벌 떼
+mane 갈기;tusk 엄니/상아;antler 사슴뿔/가지진 뿔;snout 주둥이/동물의 코;reindeer 순록;mule 노새;skunk 스컹크;chipmunk 다람쥐/줄무늬다람쥐;coyote 코요테;boar 멧돼지/수퇘지
+@3 자연 형용사
+fierce 사나운/맹렬한
+@3 자연 동사
+growl 으르렁거리다/으르렁대다;hiss 쉭쉭거리다/쉿 소리를 내다;peck 쪼다/부리로 쪼다;moo 음매 하고 울다/음매 울다;neigh 히힝 울다/말이 울다;squeak 찍찍거리다/끽끽거리다;nibble 조금씩 베어 먹다/야금야금 먹다
+@4 일상 명사
+obedience 복종/순종;muzzle 입마개/동물용 입마개;enclosure 울타리를 친 구역/사육장/우리
+@4 일상 동사
+yelp 깽깽거리다/짧게 비명을 지르다;whimper 낑낑대다/훌쩍이다;wriggle 꿈틀거리다/몸을 꼼지락거리다;twitch 씰룩거리다/움찔하다;squeal 꽥 소리를 지르다/끼익 소리를 내다;pant 헐떡이다/숨을 헐떡이다;sniffle 코를 훌쩍이다
+@4 자연 명사
+carnivore 육식 동물;herbivore 초식 동물;rodent 설치류/쥐목 동물;predator 포식자/천적;prey 먹잇감/사냥감/먹이;primate 영장류;sanctuary 보호 구역/보호소/안식처;camouflage 위장/위장색/보호색
+ox 황소/일소;ram 숫양;stallion 종마/수말;colt 어린 수말/수망아지;gosling 새끼 거위/아기 거위;lynx 스라소니;porcupine 호저;badger 오소리;weasel 족제비;ferret 페럿/흰족제비
+elk 엘크/와피티사슴;bison 들소/바이슨;hyena 하이에나;gazelle 가젤/가젤영양;antelope 영양/영양류;orangutan 오랑우탄;baboon 개코원숭이;lemur 여우원숭이;sloth 나무늘보
+llama 라마;alpaca 알파카;jaguar 재규어;cougar 퓨마/쿠거;armadillo 아르마딜로
+@4 자연 형용사
+veterinary 수의학의/동물 치료의;nocturnal 야행성의/밤에 활동하는;venomous 독이 있는/독을 주입하는;webbed 물갈퀴가 있는
+@4 자연 동사
+hibernate 겨울잠을 자다/동면하다;gnaw 갉아먹다/갉다;stalk 몰래 뒤쫓다/살금살금 접근하다;endanger 위험에 빠뜨리다/위태롭게 하다;domesticate 가축화하다/길들이다
+@5 자연 명사
+omnivore 잡식 동물;marsupial 유대류/주머니 동물;gibbon 긴팔원숭이;platypus 오리너구리;wallaby 왈라비;opossum 주머니쥐/오포섬;mink 밍크;jackal 자칼;bobcat 붉은스라소니/보브캣;yak 야크
+stirrup 등자/말을 탈 때 발을 거는 고리;bridle 굴레/말굴레;stampede 떼 지어 내달림/집단 질주;snare 올가미/덫
+@5 자연 형용사
+canine 개의/개와 관련된;feline 고양이의/고양잇과의
+@5 자연 동사
+forage 먹이를 찾아다니다/먹이를 찾다;prowl 먹이를 찾아 어슬렁거리다/몰래 돌아다니다

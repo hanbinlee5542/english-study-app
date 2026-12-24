@@ -38,7 +38,6 @@ escape:escaped|The dog escaped from the yard.|개가 마당을 빠져나갔어�
 disappear:disappeared|The boat disappeared into the fog.|배가 안개 속으로 사라졌어요.
 extend|Could we extend our stay by one night?|하룻밤 더 묵을 수 있을까요?|늘릴 기간은 by, 새로 정한 마지막 날은 until 뒤에 말해요.
 wander:wandered|We wandered through the narrow streets after dinner.|저녁을 먹고 좁은 골목길을 이리저리 걸었어요.|정해진 목적지 없이 돌아다닐 때 써요.
-domestic|Which terminal handles domestic flights?|국내선은 어느 터미널에서 타나요?|국내선은 domestic flights, 국제선은 international flights라고 해요.
 ancient|We visited the ruins of an ancient city.|우리는 고대 도시의 유적을 방문했어요.
 suitable|Is this trail suitable for beginners?|이 산책로는 초보자가 걷기에도 적당한가요?|be suitable for 뒤에 알맞은 대상이나 목적을 이어요.
 unusual|Is it unusual to see snow here in April?|여기는 4월에 눈이 오는 게 드문가요?

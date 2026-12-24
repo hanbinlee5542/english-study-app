@@ -69,7 +69,7 @@ lizard|A green lizard was resting on a warm rock.|초록색 도마뱀이 따뜻�
 toad|There was a toad under the flowerpot.|화분 밑에 두꺼비 한 마리가 있었어요.
 eel|I ordered grilled eel with rice.|장어구이와 밥을 주문했어요.
 squid|The squid disappeared in a cloud of ink.|오징어가 먹물 속으로 사라졌어요.
-lobster claw|The lobster raised one large claw.|바닷가재가 큰 집게발 하나를 들어 올렸어요.
+lobster|The lobster raised one large claw.|바닷가재가 큰 집게발 하나를 들어 올렸어요.
 coral|We could see colorful coral through the glass bottom of the boat.|유리로 된 배 바닥 너머로 알록달록한 산호가 보였어요.
 starfish shallow|My daughter counted five starfish in the shallow water.|딸아이가 얕은 물속에서 불가사리 다섯 마리를 세었어요.|복수형도 starfish로 쓸 수 있어요. starfishes라는 형태도 있어요.
 fin|A gray fin broke the surface of the water.|회색 지느러미가 수면 위로 솟았어요.
@@ -80,7 +80,6 @@ beetle|I found a shiny green beetle in the garden.|정원에서 초록빛이 반
 dragonfly|A dragonfly hovered above the pond.|잠자리 한 마리가 연못 위에서 제자리비행을 했어요.
 ladybug|My niece counted the spots on a ladybug.|조카가 무당벌레의 점을 세었어요.
 caterpillar|The caterpillar ate a hole in the leaf.|애벌레가 잎을 갉아 먹어 구멍이 났어요.
-web|Drops of rain hung from the spider's web.|거미줄에 빗방울이 맺혀 있었어요.
 flock|A flock of birds flew over the stadium.|새 떼가 경기장 위를 날아갔어요.|새나 양의 무리 앞에는 a flock of를 써요. 소 무리는 a herd of cattle이라고 해요.
 farmland|From the train, we could see miles of farmland.|기차에서 끝없이 펼쳐진 농지가 보였어요.
 crop|Rice is the main crop in this valley.|이 골짜기의 주요 농작물은 벼예요.

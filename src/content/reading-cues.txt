@@ -1371,3 +1371,27 @@ swing|흔들리다|bell is @;lamp @ in the wind;door @ open
 break|부서지다|wave/waves are/is @;waves @ on/against
 against|~에 부딪쳐|crash/crashing/crashed/beat/beating/beats/broke/break/breaking @ the rocks/window/wall/shore/glass
 stop|들르다|@ at the store/supermarket/cafe/bakery;@ for coffee/lunch/gas
+breed|품종|what @;@ of dog/cat/sheep;rare/different @
+breed|번식하다|birds/frogs/animals @ in/on/during/here/there;@ in the spring
+breed|사육하다|@ dogs/horses/sheep/cattle;@ a new variety
+tame|길들여진|@ enough;@ rabbit/bird/animals;very/quite @
+tame|길들이다|@ a/the horse/animal/bird;@ a wild
+muzzle|입마개|wore/wearing/wear a @;a @ on the dog
+muzzle|동물의 주둥이|gray/grey/soft/white @;dog's/horse's @
+groom|신랑|bride and @;@ and bride;@ at the wedding
+groom|털을 손질하다|@ my/your/our/the dog/cat/horse;cats @ themselves;@ each other
+stable|안정적인|@ internet/connection/job/income/condition/prices;remain/remains/stay/stayed @
+stable|마구간|in/to/into the @;clean the @
+migrate|옮기다|@ our/the files/data/database;@ data;@ to the cloud
+migrate|이동하다|birds/whales/butterflies @;@ south/north
+pet|반려동물|first/my/your/favorite @;have a @;@ food/store
+pet|쓰다듬다|@ your/the/my/this dog/cat/puppy/kitten;@ it gently
+claw|발톱|cat's/bear's @;sharp @;@ in the rug
+claw|집게발|crab's/lobster's @;lobster raised one large @
+web|거미줄|spider's/spider @;spin/spun a @
+web|웹|on the @;search/browse/surf the @;@ browser/design/developer
+collar|옷깃|shirt/coat @;@ of his/her/my/the coat/overcoat/shirt;turn up the @
+collar|목걸이|dog/cat/dog's/cat's @;@ with a name tag;@ around its neck;leash to the @
+domestic|국내의|@ flights/flight/travel/market/demand/production/affairs/policy/prices
+domestic|가정의|@ chores/work/tasks/life/violence/appliances
+domestic|가축으로 기르는|@ cats/cat/dogs/dog/animal/animals

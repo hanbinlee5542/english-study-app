@@ -29,7 +29,7 @@ parka|It's cold enough for a parka.|파카를 입어야 할 만큼 추워요.
 apron baker|The baker put on a clean apron.|제빵사가 깨끗한 앞치마를 둘렀어요.
 bracelet|I made a bracelet with glass beads.|유리구슬로 팔찌를 만들었어요.
 tote grocery shopping|I use this tote for grocery shopping.|저는 장을 보러 갈 때 이 가방을 써요.
-overcoat collar|He turned up the collar of his overcoat.|그는 외투 깃을 세웠어요.
+overcoat|He turned up the collar of his overcoat.|그는 외투 깃을 세웠어요.
 bra|I need a new sports bra for running.|달릴 때 입을 새 스포츠 브라가 필요해요.
 stripe denim|My denim jacket has a white stripe down the back.|제 청재킷 등에는 흰색 줄무늬가 하나 있어요.
 striped polka-dot|Do you like the striped skirt or the polka-dot one?|줄무늬 치마와 물방울무늬 치마 중 어느 게 좋아요?

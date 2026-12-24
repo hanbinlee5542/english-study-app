@@ -136,6 +136,12 @@ it('C06 keeps related expressions attached to the right sense and excludes synon
  expect(inSense(reserved,'책').variants).toBeUndefined()
  const happy=findWord('happy')!,glad=findWord('glad')!
  expect(similarTerms(happy)?.has(glad.id)).toBe(true)
+ for(const [en,other] of [['vet','veterinarian'],['pup','puppy'],['adorable','cute'],['cuddle','hug']]){
+  const target=findWord(en)!,synonym=findWord(other)!
+  expect(similarTerms(target)?.has(synonym.id),en).toBe(true)
+  const distractors=['house','red','school'].map(w=>findWord(w)!)
+  expect(pickOptions(target,[target,synonym,...distractors]).sort()).toEqual([target,...distractors].map(i=>i.ko).sort())
+ }
  const limited=[happy,glad,...['book','green','day'].map(w=>findWord(w)!)]
  for(let i=0;i<10;i++){
   const choices=pickOptions(happy,limited)
@@ -185,11 +191,12 @@ it('P11 offers a named illustration, concept prompts and picture-only answers fo
 })
 it('C04, C06 groups irregular forms, keeps exact headwords and rejects ambiguous guesses',()=>{
  expect(extractForms(['went','go','gone','children','opened','opens','churches','dogs','walking','coffee','coffee'].map(x=>[x,''])).map(([w])=>w)).toEqual(['go','child','open',findWord('church')?'church':'churches',findWord('dog')?'dog':'dogs','walk','coffee'])
- for(const singular of ['moose','sheep','deer']){
+ for(const singular of ['moose','sheep','deer','reindeer','bison','cattle','livestock']){
   expect(findWord(singular)?.en).toBe(singular)
   expect(findWord(singular+'s')).toBeUndefined()
  }
  for(const [base,...forms] of [
+   ['ox','oxen'],['tug','tugged','tugging'],['wag','wagged','wagging'],['pet','petted','petting'],['sneak','sneaked','snuck'],
    ['hoof','hooves','hoofs'],['cactus','cacti','cactuses'],['volcano','volcanoes','volcanos'],['buffalo','buffaloes','buffalos'],
  ]){
   for(const word of forms)expect(findWord(word)?.en,word).toBe(base)
@@ -599,6 +606,19 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
    formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss)
   expect(registered,lemma+' '+gloss).toBe(true)
  }
+ expect(word('Can I pet your dog?', 'pet')).toEqual(['쓰다듬다'])
+ expect(word('My first pet was a rabbit.', 'pet')).toEqual(['반려동물'])
+ expect(word('A dog is a domestic animal.', 'domestic')).toEqual(['가축으로 기르는'])
+ expect(word('The domestic flight was canceled.', 'domestic')).toEqual(['국내의'])
+ expect(word('I groom my dog in the yard.', 'groom')).toEqual(['털을 손질하다'])
+ expect(word('The bride and groom danced.', 'groom')).toEqual(['신랑'])
+ expect(word('Many birds migrate south.', 'migrate')).toEqual(['이동하다'])
+ expect(word('We plan to migrate our files.', 'migrate')).toEqual(['옮기다'])
+ expect(word('What breed is your dog?', 'breed')).toEqual(['품종'])
+ expect(word('They breed.', 'breed')).toEqual([])
+ expect(word('The birds breed here.', 'breed')).toEqual(['번식하다'])
+ expect(word('The birds breed in spring.', 'breed')).toEqual(['번식하다'])
+ expect(word('Farmers breed horses.', 'breed')).toEqual(['사육하다'])
  expect(word('The bus is at the stop.','stop')).toEqual(['정류장'])
  expect(word('The bus has stopped.','stopped')).toEqual(['멈추다'])
  expect(word("Let's stop at the store.",'stop')).toEqual(['들르다'])

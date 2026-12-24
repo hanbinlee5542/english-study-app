@@ -1158,7 +1158,7 @@
 3	여행	동사	request	요청하다/신청하다/요구하다	ɹɪˈkwɛst	[["3","여행","동사","요청하다/신청하다/요구하다","공식적인 부탁","You can request a copy by email.","이메일로 사본을 요청할 수 있어요.",""],["4","직장","명사","요청/신청/요구","접수한 사안","We received your request yesterday.","요청을 어제 접수했어요.",""]]
 3	여행	동사	extend	연장하다/확장하다	ɪkˈstɛnd		Could we extend our stay by one night?	하룻밤 더 묵을 수 있을까요?	늘릴 기간은 by, 새로 정한 마지막 날은 until 뒤에 말해요.
 3	여행	동사	wander	돌아다니다/헤매다	ˈwɑndɚ		We wandered through the narrow streets after dinner.	저녁을 먹고 좁은 골목길을 이리저리 걸었어요.	정해진 목적지 없이 돌아다닐 때 써요.
-3	여행/사회	형용사	domestic	국내의/가정의	dəˈmɛstɪk		Which terminal handles domestic flights?	국내선은 어느 터미널에서 타나요?	국내선은 domestic flights, 국제선은 international flights라고 해요.
+3	여행/사회	형용사	domestic	국내의/국내선의/국내	dəˈmɛstɪk	[["3","여행/사회","형용사","국내의/국내선의/국내","한 나라 안에서 이동하는 항공편","Which terminal handles domestic flights?","국내선은 어느 터미널에서 타나요?","","","국내선은 domestic flights, 국제선은 international flights라고 해요.",""],["4","일상/사회","형용사","가정의/가정 내의/집안의","집에서 가족이 생활하는 일과 관련될 때","We share the domestic chores.","우리는 집안일을 나눠서 해요.",""],["4","자연","형용사","가축으로 기르는/사람이 기르는/길들여진","야생 동물과 구분하는 말","A dog is a domestic animal.","개는 사람이 기르는 동물이에요.",""]]
 2	여행/사회	형용사	traditional	전통적인	tɹəˈdɪʃənəl		The festival features traditional dances.	축제에서는 전통 춤을 선보여요.
 2	여행/사회	형용사	historical	역사와 관련된/역사적인	hɪˈstɔɹɪkəl		The tour takes us past several historical monuments.	투어 중에 역사적인 기념물을 여러 곳 지나가요.
 3	여행/사회	형용사	ancient	고대의/아주 오래된	ˈeɪntʃənt		We visited the ruins of an ancient city.	우리는 고대 도시의 유적을 방문했어요.
@@ -1234,7 +1234,7 @@
 0	취미/자연	명사	dog	개/강아지	dɔɡ		The woman is walking her dog.	그 여자는 개를 산책시키고 있어요.
 0	취미/자연	명사	cat	고양이	kæt		My first pet was a cat.	제 첫 반려동물은 고양이였어요.
 0	취미/자연	명사	bird	새	bɝd		There's a bird in the tree.	나무에 새가 한 마리 있어요.
-0	취미/자연	명사	pet	반려동물/애완동물	pɛt		My first pet was a cat.	제 첫 반려동물은 고양이였어요.
+0	취미/자연	명사	pet	반려동물/애완동물	pɛt	[["0","취미/자연","명사","반려동물/애완동물","집에서 함께 지내는 동물","My first pet was a cat.","제 첫 반려동물은 고양이였어요.",""],["2","일상/자연","동사","쓰다듬다/어루만지다","반려동물에게 다정하게 손을 뻗는 동작","Can I pet your dog?","강아지를 쓰다듬어 봐도 될까요?","","","과거형 petted와 진행형에 쓰이는 petting에는 t가 두 번 들어가요.",""]]
 0	취미	동사	sing	노래하다	sɪŋ		Let's sing a song together.	함께 노래를 불러요.
 0	취미/자연	동사	swim	수영하다/헤엄치다	swɪm		Can a duck swim?	오리는 수영할 수 있나요?
 0	취미	동사	draw	그리다	dɹɔ		Draw a picture of your family.	가족 그림을 그려 보세요.
@@ -2382,7 +2382,7 @@
 4	기술	형용사	electrical	전기와 관련된	ɪˈlɛktɹɪkəl
 3	기술/건강	형용사	physical	물리적인/신체의	ˈfɪzɪkəl		The coach asked about my physical and mental health.	코치님이 몸과 마음은 건강한지 물어보셨어요.
 4	기술	형용사	mechanical	기계의/기계적인	məˈkænɪkəl
-4	기술	형용사	stable	안정적인	ˈsteɪbəl
+3	자연/취미	명사	stable	마구간/말을 기르는 곳	ˈsteɪbəl	[["3","자연/취미","명사","마구간/말을 기르는 곳","농장에서 말이 잠을 자는 건물","The horses are back in the stable.","말들이 마구간에 돌아왔어요.",""],["4","기술/직장","형용사","안정적인/안정된/변함없는","상태가 쉽게 달라지지 않을 때","We need a stable internet connection.","안정적인 인터넷 연결이 필요해요.",""]]
 5	기술	명사	prototype	시제품/원형	ˈpɹoʊtəˌtaɪp
 5	기술	명사	compatibility	호환성	kəmˌpætəˈbɪləˌti
 5	기술	명사	integration	통합	ˌɪntəˈɡɹeɪʃən
@@ -3495,14 +3495,14 @@
 3	자연	명사	starfish	불가사리	ˈstɑɹˌfɪʃ		My daughter counted five starfish in the shallow water.	딸아이가 얕은 물속에서 불가사리 다섯 마리를 세었어요.	복수형도 starfish로 쓸 수 있어요. starfishes라는 형태도 있어요.
 3	자연	명사	fin	지느러미	fɪn		A gray fin broke the surface of the water.	회색 지느러미가 수면 위로 솟았어요.
 3	자연	명사	beak	부리	bik		The bird held a twig in its beak.	새가 부리에 잔가지를 물고 있었어요.
-3	자연	명사	claw	발톱/집게발	klɔ		The lobster raised one large claw.	바닷가재가 큰 집게발 하나를 들어 올렸어요.
+3	자연	명사	claw	발톱/동물의 발톱	klɔ	[["3","자연","명사","발톱/동물의 발톱","고양이 발끝의 뾰족한 부분","The cat caught its claw in the rug.","고양이 발톱이 깔개에 걸렸어요.",""],["3","자연","명사","집게발/집게","게가 물건을 잡을 때 쓰는 신체 부위","The lobster raised one large claw.","바닷가재가 큰 집게발 하나를 들어 올렸어요.",""]]
 3	자연	명사	hoof	발굽	huf		The horse lifted one hoof at a time.	말이 발굽을 하나씩 들어 올렸어요.	여러 개일 때 hooves와 hoofs를 모두 쓸 수 있어요.
 3	자연	명사	honeybee	꿀벌	ˈhʌniˌbi		A honeybee landed on my sleeve.	꿀벌 한 마리가 제 소매에 내려앉았어요.
 3	자연	명사	beetle	딱정벌레	ˈbitəl		I found a shiny green beetle in the garden.	정원에서 초록빛이 반짝이는 딱정벌레를 발견했어요.
 3	자연	명사	dragonfly	잠자리	ˈdɹæɡənˌflaɪ		A dragonfly hovered above the pond.	잠자리 한 마리가 연못 위에서 제자리비행을 했어요.
 3	자연	명사	ladybug	무당벌레	ˈleɪdiˌbʌɡ		My niece counted the spots on a ladybug.	조카가 무당벌레의 점을 세었어요.
 3	자연	명사	caterpillar	애벌레	ˈkætəˌpɪlɚ		The caterpillar ate a hole in the leaf.	애벌레가 잎을 갉아 먹어 구멍이 났어요.
-3	자연	명사	web	거미줄	wɛb		Drops of rain hung from the spider's web.	거미줄에 빗방울이 맺혀 있었어요.
+2	기술	명사	web	웹/인터넷/월드 와이드 웹	wɛb	[["2","기술","명사","웹/인터넷/월드 와이드 웹","브라우저로 페이지를 찾아보는 환경","I found the recipe on the web.","웹에서 그 조리법을 찾았어요.",""],["3","자연","명사","거미줄","거미가 실을 뽑아 만든 그물","Drops of rain hung from the spider's web.","거미줄에 빗방울이 맺혀 있었어요.",""]]
 3	자연	명사	herd	무리/떼	hɝd		A herd of buffalo crossed the road in front of us.	들소 한 무리가 우리 앞에서 길을 건넜어요.
 3	자연	명사	flock	새 떼/양 떼	flɑk		A flock of birds flew over the stadium.	새 떼가 경기장 위를 날아갔어요.	새나 양의 무리 앞에는 a flock of를 써요. 소 무리는 a herd of cattle이라고 해요.
 3	자연	명사	farmland	농지	ˈfɑɹmˌlænd		From the train, we could see miles of farmland.	기차에서 끝없이 펼쳐진 농지가 보였어요.
@@ -3924,7 +3924,7 @@
 3	일상	명사	relation	관계	ɹiˈleɪʃən		I don't see any relation between the two events.	저는 두 사건 사이에 어떤 연관이 있는지 모르겠어요.	두 대상 간의 관계는 between A and B로 나타내요.
 3	일상	명사	adulthood	성인기	əˈdʌltˌhʊd		Their friendship lasted well into adulthood.	두 사람의 우정은 어른이 되고도 한참 이어졌어요.
 3	일상	명사	bride	신부	bɹaɪd		The bride and groom thanked everyone for coming.	신랑 신부가 와 주신 모든 분께 감사 인사를 했어요.	영어에서는 보통 bride를 groom보다 앞에 말해요.
-3	일상	명사	groom	신랑	ɡɹum		The bride and groom thanked everyone for coming.	신랑 신부가 와 주신 모든 분께 감사 인사를 했어요.
+3	일상	명사	groom	신랑/새신랑	ɡɹum	[["3","일상","명사","신랑/새신랑","결혼식에서 신부와 나란히 서 있는 남자","The bride and groom thanked everyone for coming.","신랑 신부가 와 주신 모든 분께 감사 인사를 했어요.",""],["4","일상/자연","동사","털을 손질하다/털을 다듬다/몸단장하다","반려동물을 빗겨 주거나 고양이가 스스로 단장할 때","I groom my dog in the yard.","저는 마당에서 반려견의 털을 손질해요.",""]]
 3	일상	명사	honeymoon	신혼여행	ˈhʌniˌmun		Where did you go on your honeymoon?	신혼여행은 어디로 다녀왔어요?	go on a honeymoon은 신혼여행을 떠난다는 말이에요.
 3	일상	명사	birthplace	출생지/고향	ˈbɝθˌpleɪs		My birthplace is Busan, but I think of Seoul as my hometown.	태어난 곳은 부산이지만 고향은 서울이라고 생각해요.	birthplace는 태어난 곳이고 hometown은 자라거나 고향으로 여기는 곳이에요.
 3	일상	명사	hometown	고향	ˈhoʊmˌtaʊn		My birthplace is Busan, but I think of Seoul as my hometown.	태어난 곳은 부산이지만 고향은 서울이라고 생각해요.
@@ -4607,7 +4607,7 @@
 1	쇼핑	명사	overcoat	외투/오버코트	ˈoʊvɚˌkoʊt		He turned up the collar of his overcoat.	그는 외투 깃을 세웠어요.
 1	쇼핑	명사	shoelace	신발 끈	ˈʃuˌleɪs		One shoelace on my sneakers came loose.	운동화 끈 하나가 풀렸어요.
 1	쇼핑	명사	bra	브래지어	bɹɑ		I need a new sports bra for running.	달릴 때 입을 새 스포츠 브라가 필요해요.
-1	쇼핑	명사	collar	옷깃/칼라	ˈkɑlɚ		He turned up the collar of his overcoat.	그는 외투 깃을 세웠어요.
+1	쇼핑/일상	명사	collar	옷깃/칼라/깃	ˈkɑlɚ	[["1","쇼핑/일상","명사","옷깃/칼라/깃","셔츠나 코트에서 목을 감싸는 부분","He turned up the collar of his overcoat.","그는 외투 깃을 세웠어요.",""],["2","일상/자연","명사","목걸이/개 목걸이/동물 목걸이/목줄","동물의 목에 두르는 띠","Her dog has a blue collar with a name tag.","그녀의 개는 이름표가 달린 파란 목걸이를 하고 있어요.","","","목에 두르는 띠는 collar, 그 띠에 연결해 손에 쥐는 줄은 leash라고 해요.",""]]
 1	쇼핑	명사	stripe	줄무늬	stɹaɪp		My denim jacket has a white stripe down the back.	제 청재킷 등에는 흰색 줄무늬가 하나 있어요.
 1	쇼핑	명사	denim	데님/청바지 원단	ˈdɛnəm		My denim jacket has a white stripe down the back.	제 청재킷 등에는 흰색 줄무늬가 하나 있어요.
 2	쇼핑	명사	sleeve	소매	sliv		I got some paint on my sleeve.	소매에 페인트가 좀 묻었어요.	roll up your sleeves는 소매를 걷어 올리라는 말이에요.
@@ -5028,7 +5028,7 @@
 4	기술	동사	enhance	향상시키다	ɛnˈhæns
 4	기술	동사	iterate	반복하다/반복 실행하다	ˈɪtəˌɹeɪt
 4	기술	동사	localize	현지화하다/위치를 알아내다	ˈloʊkəˌlaɪz
-4	기술	동사	migrate	옮기다/이전하다	ˈmaɪˌɡɹeɪt
+3	자연	동사	migrate	이동하다/이주하다/철따라 이동하다	ˈmaɪˌɡɹeɪt	[["3","자연","동사","이동하다/이주하다/철따라 이동하다","동물이 계절에 따라 서식지를 바꿀 때","Many birds migrate south in the fall.","많은 새가 가을에 남쪽으로 이동해요.",""],["4","기술/직장","동사","옮기다/이전하다/이관하다","데이터를 다른 시스템으로 보낼 때","We plan to migrate our files to a new server.","파일을 새 서버로 옮길 계획이에요.",""]]
 4	기술	동사	outperform	능가하다/더 좋은 성과를 내다	ˈaʊtpɚˌfɔɹm
 4	기술	동사	overload	과부하를 주다/지나치게 싣다	ˈoʊvɚˌloʊd
 4	기술	동사	reconcile	조정하다	ˈɹɛkənˌsaɪl
@@ -7026,3 +7026,135 @@
 4	여행	명사	carousel	수하물 컨베이어/수하물 운반대/짐 찾는 곳의 회전대	ˈkɛɹəˌsɛl	[["4","여행","명사","수하물 컨베이어/수하물 운반대/짐 찾는 곳의 회전대","공항에서 도착한 가방이 돌아 나오는 곳","My bag was the last one on the carousel.","제 가방이 수하물 컨베이어에서 맨 마지막으로 나왔어요.",""],["4","취미/여행","명사","회전목마","말 모양의 좌석이 빙글빙글 도는 놀이 기구","The kids rode the carousel twice.","아이들은 회전목마를 두 번 탔어요.",""]]
 4	자연	명사	bolt	번개 한 줄기/한 줄기의 번개	boʊlt	[["4","자연","명사","번개 한 줄기/한 줄기의 번개","천둥이 치는 날 하늘에서 번쩍이는 빛","A bolt of lightning lit up the sky.","번개 한 줄기가 하늘을 환히 밝혔어요.",""],["4","일상/기술","명사","볼트/고정 나사","너트와 맞물려 다른 부품을 고정하는 금속 막대","I tightened the loose bolt with a wrench.","렌치로 헐거워진 볼트를 조였어요.",""]]
 5	자연	동사	spew	내뿜다/뿜어내다/분출하다	spju		Thick smoke was spewing from the chimney.	굴뚝에서 짙은 연기가 뿜어져 나오고 있었어요.	연기나 용암 등이 세차게 나오는 모습을 나타내요.
+2	일상	명사	vet	수의사	vɛt		I'm taking my cat to the vet this afternoon.	오늘 오후에 고양이를 데리고 동물 병원에 가요.	일상 대화에서는 veterinarian을 줄여 vet이라고 해요.	take a pet to the vet 반려동물을 동물 병원에 데려가다
+2	일상	명사	leash	목줄/반려견 줄/개줄	liʃ		Please keep your dog on a leash in the park.	공원에서는 반려견에게 목줄을 채워 주세요.	목줄을 채운 상태는 on a leash, 풀어 놓은 상태는 off the leash라고 해요.
+2	일상	명사	companion	동반자/동행/친구	kəmˈpænjən		My dog has been my walking companion for years.	우리 개는 몇 년째 저와 함께 산책하는 친구예요.	여행이나 산책을 함께하는 사람이나 동물에게 쓸 수 있어요.
+2	일상	명사	doghouse	개집	ˈdɔɡˌhaʊs		Dad built a doghouse in the yard.	아빠가 마당에 개집을 지으셨어요.
+2	일상	형용사	fluffy	보송보송한/복슬복슬한/폭신폭신한	ˈflʌfi		This blanket is so soft and fluffy.	이 담요는 정말 부드럽고 폭신해요.
+2	일상	형용사	playful	장난기 많은/장난스러운	ˈpleɪfəl		Our kitten gets playful at night.	우리 아기 고양이는 밤이 되면 장난기가 많아져요.
+2	일상	형용사	adorable	사랑스러운/아주 귀여운	əˈdɔɹəbəl		Your puppy is adorable!	강아지가 정말 사랑스러워요!
+2	일상	형용사	furry	털이 많은/털로 덮인/복슬복슬한	ˈfɝi		I felt something furry touch my leg.	뭔가 털이 복슬복슬한 게 다리에 닿았어요.
+2	일상	동사	lick	핥다	lɪk		The puppy licked my hand.	강아지가 제 손을 핥았어요.
+2	일상	동사	sniff	킁킁거리다/냄새를 맡다	snɪf		The dog sniffed my shoes at the door.	개가 문 앞에서 제 신발 냄새를 맡았어요.
+2	일상	동사	wag	흔들다/꼬리를 흔들다	wæɡ		Look at that dog wagging its tail!	저 개가 꼬리를 흔드는 것 좀 봐!	짧은 모음 뒤의 g를 한 번 더 써서 wagged, wagging으로 만들어요.	wag one's tail 꼬리를 흔들다
+2	일상	동사	cuddle	껴안다/꼭 안다	ˈkʌdəl		My son likes to cuddle his teddy bear.	아들은 곰 인형을 꼭 안는 걸 좋아해요.
+2	자연	명사	cub	새끼/새끼 동물	kʌb		A bear cub followed its mother.	새끼 곰이 어미를 따라갔어요.	곰이나 사자 같은 동물의 새끼를 가리킬 때 써요.
+2	자연	명사	pup	강아지/새끼 개/물개 새끼	pʌp		The smallest pup fell asleep first.	가장 작은 강아지가 먼저 잠들었어요.	강아지나 물개 같은 동물의 새끼를 가리킬 수 있어요.
+2	자연	명사	whisker	동물의 수염/수염	ˈwɪskɚ		The cat has long white whiskers.	그 고양이는 길고 흰 수염이 있어요.	동물의 코나 입 주변에 난 긴 수염은 보통 복수형 whiskers로 써요.
+2	자연	명사	piglet	새끼 돼지/아기 돼지	ˈpɪɡlɪt		Three piglets were playing in the mud.	새끼 돼지 세 마리가 진흙에서 놀고 있었어요.
+2	자연	명사	zookeeper	동물원 사육사/사육사	ˈzuˌkipɚ		The zookeeper fed the penguins.	사육사가 펭귄들에게 먹이를 줬어요.
+2	자연	동사	meow	야옹거리다/야옹 울다	miˈaʊ		My cat meows when she's hungry.	저희 고양이는 배가 고프면 야옹 하고 울어요.
+2	자연	동사	purr	가르랑거리다/골골거리다	pɝ		I could hear my cat purring beside me.	고양이가 옆에서 골골거리는 소리가 들렸어요.	고양이가 낮게 진동하듯 내는 소리예요.
+2	자연	동사	howl	울부짖다/길게 울다	haʊl		We heard a wolf howling in the distance.	멀리서 늑대가 울부짖는 소리가 들렸어요.
+2	자연	동사	chirp	짹짹거리다/지저귀다	tʃɝp		Birds were chirping outside my window.	창문 밖에서 새들이 지저귀고 있었어요.
+3	일상	명사	harness	가슴줄/안전띠/하네스	ˈhɑɹnəs		The puppy stepped into its new harness.	강아지가 새 가슴줄에 앞발을 넣었어요.	몸에 둘러 고정하는 띠를 말해요. 등반할 때 쓰는 안전 장비에도 이 단어를 써요.
+3	일상	명사	companionship	동료애/함께 지내는 즐거움/우정	kəmˈpænjənˌʃɪp		I enjoyed her companionship on the long trip.	긴 여행 동안 그녀와 함께할 수 있어 즐거웠어요.	누군가와 함께 지내면서 느끼는 즐거움이나 친밀감을 말해요.
+3	일상	명사	breeder	사육자/동물 사육자	ˈbɹidɚ		The breeder showed us where the puppies slept.	사육자가 강아지들이 자는 곳을 보여 줬어요.
+3	일상	명사	kennel	개집/개 사육장/애견 위탁 시설/개를 맡아 주는 곳	ˈkɛnəl		We left our dog at a kennel for the weekend.	주말 동안 반려견을 애견 위탁 시설에 맡겼어요.	개 한 마리의 집이나 여러 마리를 맡아 돌보는 시설을 가리켜요.
+3	일상	형용사	obedient	말을 잘 듣는/순종적인	oʊˈbidiənt		Our dog is usually very obedient.	저희 개는 평소에 말을 아주 잘 들어요.
+3	일상	형용사	stray	길을 잃은/주인 없는/떠도는	stɹeɪ		A stray cat has been sleeping on our porch.	주인 없는 고양이 한 마리가 요즘 우리 집 현관 앞에서 자요.
+3	일상/자연	형용사	tame	길들여진/온순한/사람을 잘 따르는	teɪm	[["3","일상/자연","형용사","길들여진/온순한/사람을 잘 따르는","사람이 다가가도 경계하지 않는 성질","The rabbit was tame enough to eat from my hand.","그 토끼는 사람을 잘 따라서 내 손에 든 먹이도 먹었어요.",""],["4","자연","동사","길들이다/길을 들이다","야생 동물이 사람을 따르게 할 때","It took months to tame the horse.","그 말을 길들이는 데 몇 달이 걸렸어요.",""]]
+3	일상	동사	curl	웅크리다/둥글게 말다	kɝl		The cat curled up beside the heater.	고양이가 난방기 옆에 몸을 웅크렸어요.	몸을 둥글게 웅크린다고 할 때 curl up을 써요.
+3	일상	동사	snuggle	파고들다/바싹 달라붙다/포근히 안기다	ˈsnʌɡəl		The puppy snuggled up to me on the couch.	강아지가 소파에서 내 품으로 파고들었어요.	snuggle up to 뒤에는 몸을 기대는 대상을 붙여요.
+3	일상	동사	tug	잡아당기다/세게 끌다	tʌɡ		The child tugged at my sleeve.	아이가 제 소매를 잡아당겼어요.
+3	일상	동사	whine	낑낑거리다/징징거리다	waɪn		Our dog whined at the front door.	우리 개가 현관문 앞에서 낑낑거렸어요.
+3	일상	동사	dash	내달리다/돌진하다	dæʃ		We dashed across the yard to get out of the rain.	우리는 비를 피하려고 마당을 가로질러 내달렸어요.
+3	일상	동사	huddle	옹기종기 모이다/몸을 바짝 모으다	ˈhʌdəl		We huddled together under one umbrella.	우리는 우산 하나 아래에 옹기종기 모였어요.
+3	일상	동사	sneak	살금살금 가다/몰래 움직이다/몰래 가다/살금살금 움직이다	snik		The cat snuck into my room.	고양이가 내 방에 몰래 들어왔어요.	과거형은 sneaked와 snuck을 모두 써요.
+3	자연/일상	명사	breed	품종/종	bɹid	[["3","자연/일상","명사","품종/종","같은 종류의 동물 중에 특징이 비슷한 무리","What breed is your dog?","키우시는 개는 어떤 품종인가요?",""],["4","자연","동사","번식하다/새끼를 낳다","동물들이 자연에서 수를 늘릴 때","These birds breed on the island in spring.","이 새들은 봄에 섬에서 번식해요.",""],["4","자연","동사","사육하다/교배하다/기르다","사람이 특정한 특징의 동물을 기를 때","My aunt used to breed horses.","이모는 예전에 말을 사육하셨어요.",""]]
+3	자연	명사	foal	망아지/새끼 말	foʊl		A foal took its first steps in the barn.	망아지가 헛간에서 첫발을 내디뎠어요.
+3	자연	명사	mare	암말	mɛɹ		The brown mare walked over to the fence.	갈색 암말이 울타리 쪽으로 걸어왔어요.
+3	자연	명사	saddle	안장/말안장	ˈsædəl		Can you help me put the saddle on the horse?	말에 안장을 얹는 것 좀 도와줄래요?
+3	자연	명사	cattle	소/소 떼	ˈkætəl		A herd of cattle crossed the road.	소 떼가 길을 건넜어요.	여러 마리의 소를 가리켜요. 한 마리를 말할 때는 a cow나 a bull을 쓸 수 있어요.	a herd of cattle 소 떼
+3	자연	명사	livestock	가축/집짐승	ˈlaɪvˌstɑk		The farmers moved their livestock to higher ground.	농부들이 가축들을 더 높은 지대로 옮겼어요.	농장에서 기르는 동물을 통틀어 말해요.
+3	자연	명사	coop	닭장/우리	kup		I closed the door of the chicken coop.	닭장 문을 닫았어요.
+3	자연	명사	den	동물의 굴/굴/보금자리	dɛn		The fox slipped back into its den.	여우가 재빨리 굴속으로 다시 들어갔어요.
+3	자연	명사	burrow	땅굴/굴	ˈbɝoʊ		A rabbit disappeared into a burrow.	토끼가 땅굴 속으로 사라졌어요.	동물이 직접 파서 사는 굴을 가리켜요.
+3	자연	명사	swarm	무리/곤충 떼/벌 떼	swɔɹm		A swarm of bees flew past us.	벌 떼가 우리 옆을 날아 지나갔어요.	벌이나 모기처럼 많은 곤충이 모여 있는 모습을 a swarm of로 나타내요.
+3	자연	명사	mane	갈기	meɪn		I brushed the pony's mane.	조랑말의 갈기를 빗겨 줬어요.
+3	자연	명사	tusk	엄니/상아	tʌsk		The elephant had two long tusks.	그 코끼리에게는 긴 엄니가 두 개 있었어요.
+3	자연	명사	antler	사슴뿔/가지진 뿔	ˈæntlɚ		A deer with huge antlers stood beside the trail.	커다란 뿔이 있는 사슴 한 마리가 오솔길 옆에 서 있었어요.
+3	자연	명사	snout	주둥이/동물의 코	snaʊt		The pig pushed the gate with its snout.	돼지가 주둥이로 문을 밀었어요.
+3	자연	명사	reindeer	순록	ˈɹeɪnˌdɪɹ		We saw a herd of reindeer in the snow.	눈밭에서 순록 떼를 봤어요.	한 마리일 때도 여러 마리일 때도 reindeer라고 써요.
+3	자연	명사	mule	노새	mjul		A mule carried our bags up the mountain.	노새가 우리 짐을 지고 산에 올라갔어요.
+3	자연	명사	skunk	스컹크	skʌŋk		A skunk wandered into our yard last night.	어젯밤에 스컹크 한 마리가 우리 마당에 들어왔어요.
+3	자연	명사	chipmunk	다람쥐/줄무늬다람쥐	ˈtʃɪpməŋk		The chipmunk stuffed its cheeks with seeds.	다람쥐가 양 볼에 씨앗을 가득 넣었어요.
+3	자연	명사	coyote	코요테	kaɪˈoʊti		We heard a coyote in the hills last night.	어젯밤 언덕 쪽에서 코요테 울음소리가 들렸어요.
+3	자연	명사	boar	멧돼지/수퇘지	bɔɹ		A wild boar crossed the trail ahead of us.	우리 앞에서 멧돼지 한 마리가 오솔길을 가로질렀어요.
+3	자연	형용사	fierce	사나운/맹렬한	fɪɹs		The little dog looked fierce.	작은 개가 사나워 보였어요.	동물의 사나운 모습이나 경쟁의 치열함을 나타내요.	fierce competition 치열한 경쟁
+3	자연	동사	growl	으르렁거리다/으르렁대다	ɡɹaʊl		The dog growled at its reflection in the mirror.	개가 거울에 비친 자기 모습을 보고 으르렁거렸어요.
+3	자연	동사	hiss	쉭쉭거리다/쉿 소리를 내다	hɪs		The cat hissed at the new puppy.	고양이가 새로 온 강아지에게 하악질을 했어요.
+3	자연	동사	peck	쪼다/부리로 쪼다	pɛk		A bird was pecking at the crumbs on the bench.	새 한 마리가 벤치 위의 빵 부스러기를 쪼고 있었어요.
+3	자연	동사	moo	음매 하고 울다/음매 울다	mu		I woke up to the sound of cows mooing.	소들이 음매 하고 우는 소리에 잠이 깼어요.
+3	자연	동사	neigh	히힝 울다/말이 울다	neɪ		The horse neighed when it saw us.	말이 우리를 보고 히힝 울었어요.
+3	자연	동사	squeak	찍찍거리다/끽끽거리다	skwik		The old door squeaked as I opened it.	낡은 문을 열자 끽 소리가 났어요.	작은 동물의 울음이나 문에서 나는 높고 짧은 소리를 말해요.
+3	자연	동사	nibble	조금씩 베어 먹다/야금야금 먹다	ˈnɪbəl		The rabbit nibbled on a carrot.	토끼가 당근을 야금야금 먹었어요.	nibble on 뒤에 조금씩 베어 먹는 음식을 붙여요.
+4	일상	명사	obedience	복종/순종	oʊˈbidiəns		We signed our dog up for obedience training.	우리 개를 복종 훈련에 등록했어요.
+4	일상	명사	muzzle	입마개/동물용 입마개	ˈmʌzəl	[["4","일상","명사","입마개/동물용 입마개","개가 사람을 물지 못하게 채우는 용품","The dog wore a muzzle on the train.","그 개는 기차에서 입마개를 하고 있었어요.",""],["5","자연","명사","동물의 주둥이/주둥이","개나 말의 코와 입이 있는 부분","The old dog had a gray muzzle.","그 늙은 개는 주둥이 털이 희끗희끗했어요.",""]]
+4	일상	명사	enclosure	울타리를 친 구역/사육장/우리	ɛnˈkloʊʒɚ		The penguins have a pool in their enclosure.	펭귄 사육장에는 수영장이 있어요.
+4	일상	동사	yelp	깽깽거리다/짧게 비명을 지르다	jɛlp		The puppy yelped when the door slammed.	문이 쾅 닫히자 강아지가 깽 하고 울었어요.
+4	일상	동사	whimper	낑낑대다/훌쩍이다	ˈwɪmpɚ		I heard a puppy whimpering under the steps.	계단 밑에서 강아지가 낑낑대는 소리가 들렸어요.
+4	일상	동사	wriggle	꿈틀거리다/몸을 꼼지락거리다	ˈɹɪɡəl		The puppy wriggled out of my arms.	강아지가 몸을 꼼지락거리며 제 품에서 빠져나갔어요.
+4	일상	동사	twitch	씰룩거리다/움찔하다	twɪtʃ		The rabbit's nose twitched.	토끼의 코가 씰룩거렸어요.
+4	일상	동사	squeal	꽥 소리를 지르다/끼익 소리를 내다	skwil		The children squealed with delight when the puppy ran in.	강아지가 뛰어 들어오자 아이들이 신이 나서 꺅 소리를 질렀어요.
+4	일상	동사	pant	헐떡이다/숨을 헐떡이다	pænt		I was still panting after the short run.	잠깐 달렸는데도 여전히 숨이 찼어요.
+4	일상	동사	sniffle	코를 훌쩍이다	ˈsnɪfəl		Someone behind me kept sniffling during the movie.	영화가 상영되는 내내 뒤에 앉은 누군가가 계속 코를 훌쩍였어요.
+4	자연	명사	carnivore	육식 동물	ˈkɑɹnəvɔɹ		The tiger is a carnivore.	호랑이는 육식 동물이에요.	주로 다른 동물을 먹고 사는 동물을 말해요.
+4	자연	명사	herbivore	초식 동물	ˈhɝbəvɔɹ		Horses and rabbits are herbivores.	말과 토끼는 초식 동물이에요.	풀이나 나뭇잎처럼 식물을 먹고 사는 동물을 말해요.
+4	자연	명사	rodent	설치류/쥐목 동물	ˈɹoʊdənt		A mouse is a small rodent.	생쥐는 몸집이 작은 설치류예요.
+4	자연	명사	predator	포식자/천적	ˈpɹɛdətɚ		The chicks hid from predators in the tall grass.	새끼 새들은 포식자를 피해 키 큰 풀 속에 숨었어요.
+4	자연	명사	prey	먹잇감/사냥감/먹이	pɹeɪ		The owl spotted its prey in the field.	부엉이가 들판에서 먹잇감을 발견했어요.	사냥하는 쪽은 predator, 사냥을 당하는 쪽은 prey라고 해요.
+4	자연	명사	primate	영장류	ˈpɹaɪˌmeɪt		The book has a chapter on primates.	그 책에는 영장류를 다룬 장이 있어요.
+4	자연	명사	sanctuary	보호 구역/보호소/안식처	ˈsæŋktʃuˌɛɹi		We helped clean the pond at a bird sanctuary.	조류 보호 구역에서 연못 청소를 도왔어요.	위험을 피해 안전하게 지낼 수 있는 장소를 말해요.
+4	자연	명사	camouflage	위장/위장색/보호색	ˈkæməˌflɑʒ		The rabbit's white fur provides camouflage in the snow.	토끼의 흰 털은 눈밭에서 보호색 역할을 해요.
+4	자연	명사	ox	황소/일소	ɑks		A pair of oxen pulled the cart.	황소 두 마리가 수레를 끌었어요.	ox의 복수형은 oxen이에요.
+4	자연	명사	ram	숫양	ɹæm		A ram with curved horns stood by the gate.	뿔이 구부러진 숫양 한 마리가 문 옆에 서 있었어요.
+4	자연	명사	stallion	종마/수말	ˈstæljən		She led the stallion out of the stable.	그녀가 수말을 마구간 밖으로 데리고 나왔어요.
+4	자연	명사	colt	어린 수말/수망아지	koʊlt		The young colt ran beside its mother.	어린 수망아지가 어미 옆에서 달렸어요.
+4	자연	명사	gosling	새끼 거위/아기 거위	ˈɡɑzlɪŋ		A line of goslings followed the goose.	새끼 거위들이 줄지어 어미 거위를 따라갔어요.
+4	자연	명사	lynx	스라소니	lɪŋks		Our guide pointed out the tracks of a lynx.	안내원이 스라소니 발자국을 가리켰어요.
+4	자연	명사	porcupine	호저	ˈpɔɹkjəˌpaɪn		The picture shows a porcupine with its quills raised.	그림에는 가시를 세운 호저가 보여요.
+4	자연	명사	badger	오소리	ˈbædʒɚ		A badger dug a hole under our fence.	오소리 한 마리가 우리 집 울타리 밑에 구멍을 팠어요.
+4	자연	명사	weasel	족제비	ˈwizəl		A weasel darted across the path.	족제비가 길을 휙 가로질러 갔어요.
+4	자연	명사	ferret	페럿/흰족제비	ˈfɛɹət		My friend's ferret likes to hide socks.	친구의 페럿은 양말 숨기는 걸 좋아해요.
+4	자연	명사	elk	엘크/와피티사슴	ɛlk		We saw a herd of elk in the valley.	골짜기에서 엘크 떼를 봤어요.	이 예문에서는 복수형도 elk를 써요. elks라는 복수형도 있어요.
+4	자연	명사	bison	들소/바이슨	ˈbaɪsən		Several bison were resting near the river.	들소 여러 마리가 강 근처에서 쉬고 있었어요.	단수와 복수의 모양이 같아요.
+4	자연	명사	hyena	하이에나	haɪˈinə		We heard a hyena outside the camp.	야영지 밖에서 하이에나 울음소리가 들렸어요.
+4	자연	명사	gazelle	가젤/가젤영양	ɡəˈzɛl		A gazelle leaped over a fallen branch.	가젤 한 마리가 떨어진 나뭇가지를 뛰어넘었어요.
+4	자연	명사	antelope	영양/영양류	ˈæntəˌloʊp		A herd of antelope ran across the plain.	영양 무리가 평원을 가로질러 달렸어요.
+4	자연	명사	orangutan	오랑우탄	ɔˈɹæŋətæn		The orangutan reached for a piece of fruit.	오랑우탄이 과일 한 조각을 향해 손을 뻗었어요.
+4	자연	명사	baboon	개코원숭이	bəˈbun		A baboon sat in the middle of the road.	개코원숭이 한 마리가 길 한가운데에 앉아 있었어요.
+4	자연	명사	lemur	여우원숭이	ˈlimɚ		The lemur wrapped its tail around its body.	여우원숭이가 꼬리로 몸을 감쌌어요.
+4	자연	명사	sloth	나무늘보	slɑθ		It took me a while to spot the sloth in the tree.	나무 위에 있는 나무늘보를 찾는 데 시간이 좀 걸렸어요.
+4	자연	명사	llama	라마	ˈlɑmə		A llama poked its head over the fence.	라마가 울타리 너머로 머리를 쑥 내밀었어요.
+4	자연	명사	alpaca	알파카	ælˈpækə		I bought a scarf made of alpaca wool.	알파카 털로 만든 목도리를 샀어요.
+4	자연	명사	jaguar	재규어	ˈdʒæɡˌwɑɹ		The camera caught a jaguar crossing the river.	강을 건너는 재규어가 카메라에 찍혔어요.
+4	자연	명사	cougar	퓨마/쿠거	ˈkuɡɚ		The ranger found cougar tracks in the mud.	공원 관리인이 진흙에서 퓨마 발자국을 발견했어요.
+4	자연	명사	armadillo	아르마딜로	ˌɑɹməˈdɪloʊ		We saw an armadillo digging in the yard.	마당에서 땅을 파는 아르마딜로를 봤어요.
+4	자연	형용사	veterinary	수의학의/동물 치료의	ˈvɛtɚənɛɹi		She works at a veterinary clinic downtown.	그녀는 시내 동물 병원에서 일해요.	동물 진료와 관련된 명사 앞에 쓰는 형용사예요.	a veterinary clinic 동물 병원
+4	자연	형용사	nocturnal	야행성의/밤에 활동하는	nɑkˈtɝnəl		We used a camera to watch nocturnal animals.	야행성 동물을 관찰하려고 카메라를 사용했어요.
+4	자연	형용사	venomous	독이 있는/독을 주입하는	ˈvɛnəməs		The guide told us which snakes were venomous.	안내원은 어떤 뱀이 독사인지 알려 줬어요.	물거나 쏘아서 독을 주입하는 동물을 가리킬 때 써요.
+4	자연	형용사	webbed	물갈퀴가 있는	wɛbd		The duck paddled with its webbed feet.	오리가 물갈퀴가 있는 발로 물살을 저었어요.	발가락 사이가 얇은 막으로 이어진 모양을 설명해요.
+4	자연	동사	hibernate	겨울잠을 자다/동면하다	ˈhaɪbɚˌneɪt		Do all bears hibernate in winter?	모든 곰이 겨울에 동면하나요?
+4	자연	동사	gnaw	갉아먹다/갉다	nɔ		The puppy was gnawing on a stick.	강아지가 나뭇가지를 갉고 있었어요.	맨 앞의 g는 소리가 나지 않아요.
+4	자연	동사	stalk	몰래 뒤쫓다/살금살금 접근하다	stɔk		The cat stalked a bird through the tall grass.	고양이가 키 큰 풀 사이로 새를 살금살금 뒤쫓았어요.
+4	자연	동사	endanger	위험에 빠뜨리다/위태롭게 하다	ɛnˈdeɪndʒɚ		Plastic waste can endanger marine life.	플라스틱 쓰레기는 해양 생물을 위험에 빠뜨릴 수 있어요.
+4	자연	동사	domesticate	가축화하다/길들이다	dəˈmɛstəˌkeɪt		The exhibit explains how people domesticated sheep.	전시에서는 사람들이 어떻게 양을 가축화했는지 설명해요.
+5	자연	명사	omnivore	잡식 동물	ˈɑmnɪvɔɹ		A pig is an omnivore.	돼지는 잡식 동물이에요.	동물과 식물을 모두 먹는 동물을 말해요.
+5	자연	명사	marsupial	유대류/주머니 동물	mɑɹˈsupiəl		Kangaroos and koalas are marsupials.	캥거루와 코알라는 유대류예요.
+5	자연	명사	gibbon	긴팔원숭이	ˈɡɪbən		A gibbon swung from one branch to another.	긴팔원숭이가 이 나뭇가지에서 저 나뭇가지로 팔을 뻗어 옮겨 갔어요.
+5	자연	명사	platypus	오리너구리	ˈplætəˌpʊs		We spotted a platypus near the riverbank.	강둑 근처에서 오리너구리를 발견했어요.
+5	자연	명사	wallaby	왈라비	ˈwɑləˌbi		A wallaby hopped across the grass.	왈라비 한 마리가 풀밭을 깡충깡충 뛰어갔어요.
+5	자연	명사	opossum	주머니쥐/오포섬	əˈpɑsəm		An opossum knocked over the trash can last night.	어젯밤에 주머니쥐가 쓰레기통을 넘어뜨렸어요.
+5	자연	명사	mink	밍크	mɪŋk		A mink slipped into the stream.	밍크 한 마리가 개울 속으로 쏙 들어갔어요.
+5	자연	명사	jackal	자칼	ˈdʒækəl		We heard a jackal call just before dawn.	동이 트기 직전에 자칼 울음소리를 들었어요.
+5	자연	명사	bobcat	붉은스라소니/보브캣	ˈbɑbˌkæt		A bobcat appeared on our trail camera.	야생 동물 관찰 카메라에 붉은스라소니가 찍혔어요.
+5	자연	명사	yak	야크	jæk		The yaks carried our supplies over the pass.	야크들이 보급품을 싣고 고갯길을 넘었어요.
+5	자연	명사	stirrup	등자/말을 탈 때 발을 거는 고리	ˈstɝəp		I put my left foot in the stirrup.	왼발을 등자에 넣었어요.	말을 탈 때 발을 올려놓는 고리를 말해요.
+5	자연	명사	bridle	굴레/말굴레	ˈbɹaɪdəl		She slipped the bridle over the horse's head.	그녀는 말 머리에 굴레를 씌웠어요.
+5	자연	명사	stampede	떼 지어 내달림/집단 질주	stæmˈpid		The sudden noise caused a stampede among the cattle.	갑자기 큰 소리가 나자 소들이 떼 지어 내달렸어요.
+5	자연	명사	snare	올가미/덫	snɛɹ		The ranger freed a rabbit from a snare.	공원 관리인이 올가미에 걸린 토끼를 풀어 줬어요.
+5	자연	형용사	canine	개의/개와 관련된	ˈkeɪˌnaɪn		The vet gave a talk on canine behavior.	수의사가 개의 행동에 관해 강연했어요.
+5	자연	형용사	feline	고양이의/고양잇과의	ˈfiˌlaɪn		The shelter has a quiet room for its feline guests.	보호소에는 고양이들이 머물 조용한 방이 있어요.
+5	자연	동사	forage	먹이를 찾아다니다/먹이를 찾다	ˈfɔɹɪdʒ		The birds forage for food along the shore.	새들이 먹이를 찾아 해안가를 돌아다녀요.
+5	자연	동사	prowl	먹이를 찾아 어슬렁거리다/몰래 돌아다니다	pɹaʊl		A cat prowled around the barn after dark.	날이 어두워지자 고양이 한 마리가 헛간 주변을 어슬렁거렸어요.

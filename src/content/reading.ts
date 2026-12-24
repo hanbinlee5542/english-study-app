@@ -52,7 +52,7 @@ const fixedNotes=new Map([
  ['South Korea','대한민국'],['South America','남아메리카'],['North America','북아메리카'],['New York','뉴욕'],
  ['Morse code','모스 부호'],['Korea','한국'],['Seoul','서울'],['Busan','부산'],['Canada','캐나다'],
  ['Boston','보스턴'],['Chicago','시카고'],['Denver','덴버'],['Seattle','시애틀'],['Texas','텍사스'],
- ['Japan','일본'],['India','인도'],['Singapore','싱가포르'],['Italy','이탈리아'],['Rome','로마'],['London','런던'],
+ ['Japan','일본'],['India','인도'],['Singapore','싱가포르'],['Italy','이탈리아'],['Rome','로마'],['London','런던'],['Paris','파리'],
  ['Mia','미아 (이름)'],['Mina','미나 (이름)'],['Kim','김 (성)'],["o'clock",'시각을 나타내는 ~시'],
  ['cannot','~할 수 없다 · can의 부정형']
 ])

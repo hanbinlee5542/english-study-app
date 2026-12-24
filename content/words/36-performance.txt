@@ -1,3 +1,60 @@
 # 공연과 무대
 @1 취미 명사
 dancer 무용수/춤추는 사람/댄서
+# 음악과 악기
+@2 취미 명사
+blues 블루스;reggae 레게/레게 음악;rap 랩/랩 음악;hip-hop 힙합/힙합 음악;duet 이중창/이중주/듀엣;duo 두 사람으로 이루어진 팀/2인조/듀오;solo 독주/독창/독무/솔로;performer 공연자/연주자/출연자;rapper 래퍼;guitarist 기타 연주자/기타리스트
+pianist 피아니스트/피아노 연주자;flute 플루트;trumpet 트럼펫;saxophone 색소폰;cello 첼로;harp 하프;pedal 페달/발판
+@3 취미 명사
+soul 영혼/혼;quartet 4중주단/사중주단/4인조/사중창단;trio 3인조/트리오/삼중주단;soloist 독주자/독창자/독무자;ensemble 앙상블/합주단/공연단;songwriter 작사 작곡가/송라이터/노래를 만드는 사람;vocalist 보컬/가수;bassist 베이스 연주자/베이시스트;violinist 바이올린 연주자/바이올리니스트;cellist 첼로 연주자/첼리스트
+percussion 타악기/타악기 파트;cymbal 심벌즈/심벌;tambourine 탬버린;clarinet 클라리넷;oboe 오보에;viola 비올라;bass 저음/베이스;harmonica 하모니카;accordion 아코디언;chord 화음/코드
+pitch 음높이/음의 높낮이;verse 절/노래의 절;gig 공연/연주회;symphony 교향곡/심포니;sax 색소폰;tenor 테너/테너 가수;soprano 소프라노/소프라노 가수
+@4 취미 명사
+accompanist 반주자;percussionist 타악기 연주자;bassoon 바순/파곳
+@2 취미 형용사
+catchy 귀에 쏙 들어오는/기억하기 쉬운/귀에 감기는;talented 재능 있는/재주가 많은/재능이 뛰어난
+@3 취미 형용사
+acoustic 전자 증폭을 하지 않는/어쿠스틱의/전기를 쓰지 않는;instrumental 기악의/악기로만 연주하는/보컬이 없는;rhythmic 리듬감 있는/율동적인/리듬을 타는
+@2 취미 동사
+hum 흥얼거리다/콧노래를 부르다
+# 무대와 관객
+@2 취미 명사
+ballerina 발레리나/여성 발레 무용수;booth 부스/매표소/작은 가판대;carnival 축제/카니발/이동식 놀이공원;applause 박수/갈채;comedian 코미디언/희극인/개그맨;magic 마술/마법;magician 마술사;puppet 인형극 인형/꼭두각시;circus 서커스/곡예단;clown 광대/어릿광대
+showtime 공연 시작 시간/상영 시간/공연 시간;autograph 사인/유명인의 서명
+@3 취미 명사
+encore 앙코르/추가 공연;acrobat 곡예사;debut 데뷔/첫 무대/첫 출연;premiere 초연/첫 상영/시사회;intermission 중간 휴식/휴식 시간;spotlight 스포트라이트/집중 조명;mime 마임/무언극;matinee 낮 공연/낮 상영/주간 공연
+@4 취미 명사
+spectacle 장관/구경거리/볼거리;choreography 안무/춤 구성;improvisation 즉흥 연주/즉흥 연기/즉흥적인 행동;theatergoer 연극 관객/극장을 즐겨 찾는 사람
+@2 감정 명사
+fright 놀람/공포/두려움
+@3 취미 부사
+backstage 무대 뒤에서/무대 뒤로;gracefully 우아하게/품위 있게
+@3 취미 동사
+juggle 저글링하다/여러 물건을 번갈아 던지고 받다;improvise 즉흥적으로 연주하다/즉흥적으로 연기하다/즉흥적으로 하다
+@2 취미 형용사
+sold-out 매진된/표가 다 팔린;graceful 우아한/품위 있는/기품 있는
+# 영화·문학
+@2 취미 명사
+makeup 화장/화장품/분장;villain 악당/악역;romance 연애/로맨스/연애 이야기;thriller 스릴러/공포 추리물;sitcom 시트콤/상황 코미디;trailer 예고편/영화 예고편;soundtrack 영화 음악/사운드트랙/삽입곡;fame 명성/유명세;imagination 상상력/상상;legend 전설
+@2 취미 형용사
+animated 애니메이션으로 만든/만화로 만든
+@3 취미 명사
+climax 절정/클라이맥스/최고조;suspense 긴장감/서스펜스/조마조마한 마음;rating 평점/평가 점수;broadcaster 방송인/방송 진행자;close-up 클로즈업/근접 촬영/확대 장면;shot 장면/사진/촬영 장면;narration 해설/내레이션/서술;storyteller 이야기꾼/이야기를 들려주는 사람;classic 고전/명작;artwork 예술 작품/미술 작품
+adaptation 각색/각색 작품;playwright 극작가;screenwriter 영화 각본가/시나리오 작가;scriptwriter 대본 작가/각본가
+@4 취미 명사
+essayist 수필가/에세이 작가;castaway 조난자/표류자
+@3 취미 형용사
+literary 문학의/문학적인/문학과 관련된
+@3 취미 동사
+dub 더빙하다/다른 언어로 녹음하다
+# 공연장 풍경과 반응
+@2 취미 명사
+firework 불꽃/불꽃놀이용 폭죽/폭죽;loudspeaker 확성기/스피커;lighting 조명/조명 장치
+@3 취미 명사
+ovation 열렬한 박수/갈채/큰 박수;sparkler 손에 들고 쓰는 불꽃놀이 막대/불꽃 막대/스파클러
+@4 취미 명사
+cameo 카메오 출연/특별 출연;marquee 극장 입구의 간판/극장 간판/극장 입구의 차양;pyrotechnics 불꽃놀이 기술/화약을 사용한 특수 효과/불꽃 효과
+@3 자연 동사
+twinkle 반짝이다/깜빡이다
+@4 취미 동사
+jeer 야유하다/조롱하다/야유를 보내다

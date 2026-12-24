@@ -61,7 +61,6 @@ plane sky|Look at that plane in the sky!|하늘에 있는 저 비행기를 봐!
 road map|Find this road on the map.|지도에서 이 도로를 찾아봐요.
 hotel at|I'll meet you at the hotel.|호텔에서 만나요.
 song sing|Let's sing a song together.|함께 노래를 불러요.
-dance|Can you show me that dance?|그 춤을 보여 줄 수 있어요?
 game movie|Shall we play a game or watch a movie?|게임을 할까요, 영화를 볼까요?
 cat|My first pet was a cat.|제 첫 반려동물은 고양이였어요.
 bird tree|There's a bird in the tree.|나무에 새가 한 마리 있어요.

@@ -1,6 +1,5 @@
 # 여가, 주변 기기, 생활 표현
 slide|Watch the penguins slide across the ice.|펭귄들이 얼음 위를 미끄러져 가는 모습을 보세요.
-shoot|I learned how to shoot an arrow.|화살을 쏘는 법을 배웠어요.
 spin|The wheels spin faster as we ride downhill.|우리가 내리막길을 달리면 바퀴가 더 빨리 돌아요.
 textbook quiz|Read page ten of your textbook before the quiz.|쪽지 시험 전에 교과서 10쪽을 읽으세요.
 calculator worksheet|Can we use a calculator for this worksheet?|이 학습지를 풀 때 계산기를 써도 돼요?

@@ -368,3 +368,9 @@ aim:목표 goal:목표 purpose
 plus:더하기_기호 / minus:빼기_기호
 plus:더하기 / minus:빼기
 paperback / hardcover
+vocalist singer
+saxophone sax
+applause ovation
+villain / hero
+classic:전형적인 typical
+graceful elegant

@@ -1,4 +1,4 @@
-musical talent|She showed musical talent at an early age.|그녀는 어린 나이에 음악적 재능을 보였어요.
+talent|She showed musical talent at an early age.|그녀는 어린 나이에 음악적 재능을 보였어요.
 musician:musicians perform|Local musicians perform here every Friday.|지역 음악가들이 금요일마다 이곳에서 공연해요.
 voice|I recognized his voice right away.|목소리만 듣고도 바로 그인 줄 알았어요.
 jazz|I listen to pop in the morning and jazz at night.|아침에는 팝을 듣고 밤에는 재즈를 들어요.

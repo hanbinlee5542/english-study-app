@@ -267,3 +267,7 @@ ninety nineties
 technology tech
 time timing
 bookstore bookshop
+rate rating
+shoot shot
+talent talented
+saxophone sax

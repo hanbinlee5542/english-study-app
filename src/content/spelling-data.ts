@@ -26,6 +26,8 @@ export const wordSpellings:Rule[]=[
  ['meter:미터','metre'],
  ['license:면허','licence'],
  ['tire:타이어','tyre'],
+ ['hip-hop','hip hop'],
+ ['makeup:화장','make-up'],
  ['practice:연습하다','practise']
 ]
 
@@ -58,6 +60,9 @@ export const sentenceSpellings:Rule[]=[
  ['nonprofit','non-profit'],
  ['gray','grey'],
  ['theater','theatre'],
+ ['theatergoer','theatregoer'],
+ ['close-up','closeup'],
+ ['matinee','matinée'],
  ['catalog','catalogue'],
  ['ax','axe'],
  ['plow','plough'],

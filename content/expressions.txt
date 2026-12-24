@@ -204,3 +204,12 @@
 3|취미|live action|실사/실사 촬영|The film mixes live action with animation.|이 영화는 실사와 애니메이션을 섞었어요.|실제 인물이나 사물을 카메라로 촬영한 부분이에요.
 2|자연|water vapor|수증기/물의 증기|Water vapor is a gas.|수증기는 기체예요.|물이 기체가 된 상태를 가리켜요.
 2|일상|plenty of|많은/충분한/넉넉한/아주 많은|This room gets plenty of sunlight in the morning.|이 방은 아침에 햇빛이 잘 들어요.|필요한 만큼 또는 그보다 더 많이 있다는 뜻이에요.
+2|취미|sound check|음향 점검/사운드 체크/음향 확인|We have a sound check at four.|4시에 음향 점검이 있어요.|공연 전에 악기와 마이크가 잘 들리는지 확인하는 시간이에요.|sound checks
+2|취미|box office|매표소/극장 매표소|You can pick up your tickets at the box office.|매표소에서 표를 찾으실 수 있어요.|공연장이나 영화관에서 표를 사거나 찾는 곳이에요.|box offices
+2|취미|sell out|매진되다/다 팔리다/매진시키다|The concert sold out in minutes.|콘서트 표가 몇 분 만에 매진됐어요.|콘서트나 상품을 주어로 쓰면 표나 물건이 모두 팔렸다는 뜻이에요.|sells out;sold out;selling out
+2|취미|stage fright|무대 공포증/무대에 설 때의 두려움/발표 불안|I still get stage fright before a show.|저는 지금도 공연 전에는 무대에 설 생각에 긴장돼요.|많은 사람 앞에 서는 것이 두려울 때 get stage fright라고 해요.
+2|취미|opening night|첫 공연일/첫 공연 날/개막일/첫 공연|All the tickets for opening night are gone.|첫 공연 표가 모두 팔렸어요.|공연이 처음 관객을 만나는 날 저녁을 가리켜요.|opening nights
+3|취미|standing ovation|기립 박수/기립박수/기립 갈채|The audience gave her a standing ovation.|관객들이 그녀에게 기립 박수를 보냈어요.|마음에 드는 공연에 관객들이 일어나서 박수를 치는 모습이에요.|standing ovations
+2|취미|theme song|주제가/주제곡|I know the theme song by heart.|저는 주제가를 외우고 있어요.|영화나 방송을 대표하는 노래예요.|theme songs
+2|취미|special effects|특수 효과/특수효과|The special effects looked real.|특수 효과가 진짜 같았어요.|촬영이나 편집으로 만든 장면의 효과를 뜻해요. 보통 복수로 써요.
+3|취미|on stage|무대에서/무대 위에/무대 위로|She looks confident on stage.|그녀는 무대에서 자신감 있어 보여요.|공연 중인 상황을 말할 때 관사를 넣지 않고 on stage라고 해요.

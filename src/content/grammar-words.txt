@@ -95,3 +95,6 @@ be동사|동사|be
 명사구|표현|lower_back high_school
 명사구|표현|roller_coaster dining_table stainless_steel paving_stone live_action water_vapor
 수량 표현|표현|plenty_of
+명사구|표현|sound_check box_office stage_fright opening_night standing_ovation theme_song special_effects
+동사구|표현|sell_out
+전치사|표현|on_stage

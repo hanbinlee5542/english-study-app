@@ -596,3 +596,22 @@ lunchtime
 tech
 plus pluses
 minus minuses
+@verb
+dub dubs dubbed dubbing
+hum hums hummed humming
+rap raps rapped rapping
+@noun
+applause
+fame
+percussion
+suspense
+choreography
+hip-hop
+reggae
+makeup:화장
+magic
+artwork artworks
+lyric lyrics
+bass:농어 bass
+@degree
+catchy catchier catchiest

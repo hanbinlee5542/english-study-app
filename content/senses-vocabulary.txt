@@ -146,10 +146,67 @@ gum|2|음식|명사|껌/풍선껌/추잉검|입에서 계속 씹지만 삼키지
 gum|3|건강|명사|잇몸/치은|치아를 둘러싸고 있는 부드러운 조직|My gums sometimes bleed when I brush my teeth.|이를 닦을 때 가끔 잇몸에서 피가 나요.
 bow|2|취미|명사|인사/절/허리 숙여 하는 인사|공연이 끝나고 무대에서 관객에게 예를 표할 때|The cast took a bow.|출연진이 허리를 숙여 인사했어요.|baʊ
 bow|2|일상|동사|절하다/고개를 숙이다/인사하다/허리를 굽히다|상대에게 예의를 갖춰 몸을 앞으로 기울이는 동작|The dancers bow to the audience.|무용수들이 관객에게 허리를 숙여 인사해요.|baʊ
-bow|3|취미|명사|활|화살을 날리려고 양 끝에 줄을 건 도구|He picked up his bow and arrow.|그는 활과 화살을 집어 들었어요.|boʊ
+bow|3|취미|명사|활|화살을 쏘거나 현악기의 줄을 문질러 소리를 내는 도구|He picked up his bow and arrow.|그는 활과 화살을 집어 들었어요.|boʊ
 bow|3|쇼핑|명사|나비매듭/리본 매듭/리본|선물 상자에 띠를 양쪽으로 둥글게 묶어 만든 장식|She tied the ribbon in a bow.|그녀는 리본을 나비매듭으로 묶었어요.|boʊ
 bow|4|여행|명사|뱃머리/선수|배의 앞쪽 끝부분|We stood at the bow of the ship.|우리는 뱃머리에 서 있었어요.|baʊ
 whistle|2|취미|명사|호루라기/호각|심판이 경기 중 신호를 보낼 때 입으로 부는 도구|The referee blew the whistle to stop the game.|심판이 경기를 멈추려고 호루라기를 불었어요.
 whistle|2|일상|동사|휘파람을 불다/휘파람 불다|입술을 오므리고 가락에 맞춰 소리를 낼 때|Can you whistle this tune?|이 곡을 휘파람으로 불 수 있어요?
 relay|3|취미|명사|계주/릴레이/이어달리기|한 팀이 차례로 구간을 나누어 뛰는 경기|Our team won bronze in the relay.|우리 팀은 계주에서 동메달을 땄어요.
 relay|4|직장|동사|전달하다/전하다/중계하다|다른 사람에게 소식이나 정보를 보내 줄 때|Could you relay the message to her?|그녀에게 이 메시지를 전해 줄 수 있나요?
+soul|3|감정|명사|영혼/혼/정신|사람의 몸과 구분되는 내면의 존재|Music is good for the soul.|음악은 영혼에 좋아요.
+soul|3|취미|명사|소울/소울 음악/솔 음악|강한 리듬과 감정 표현이 특징인 대중음악 장르|He grew up listening to soul music.|그는 소울 음악을 들으며 자랐어요.
+rap|2|취미|명사|랩/랩 음악|박자에 맞춰 말하듯이 가사를 전하는 음악|My brother listens to rap on the bus.|남동생은 버스에서 랩을 들어요.
+rap|3|취미|동사|랩을 하다/랩하다|반주에 맞춰 가사를 말하듯 표현하는 동작|She can rap in two languages.|그녀는 두 언어로 랩을 할 수 있어요.
+solo|2|취미|명사|독주/독창/독무/솔로|여럿이 함께하는 공연 중 한 사람이 맡는 부분|My favorite part was the guitar solo.|제가 가장 좋아한 부분은 기타 독주였어요.
+solo|2|취미|형용사|단독의/혼자 하는/솔로의|다른 사람과 함께하지 않는 공연이나 활동을 꾸밀 때|This is her first solo album.|이것은 그녀의 첫 솔로 앨범이에요.
+solo|3|여행|부사|혼자서/혼자/단독으로|동행 없이 여행하는 방식|Have you ever traveled solo?|혼자 여행해 본 적 있어요?
+bass|3|취미|명사|베이스/베이스 기타/저음 악기|밴드에서 낮은 음역을 담당하는 악기|She plays bass in a jazz band.|그녀는 재즈 밴드에서 베이스를 연주해요.|beɪs
+bass|3|취미|명사|저음/저음부/베이스음|스피커의 음향을 조절할 때 낮게 울리는 소리|Could you turn down the bass?|저음을 좀 줄여 줄래요?|beɪs
+bass|4|자연|명사|농어/배스/농어류|호수나 바다에서 낚을 수 있는 물고기|We caught a bass in the lake.|우리는 호수에서 배스 한 마리를 낚았어요.|bæs
+instrumental|3|취미|형용사|기악의/악기로만 연주하는/보컬이 없는/연주곡의|가수의 노래 없이 연주만 들리는 경우|I prefer the instrumental version of this song.|저는 이 노래의 연주 버전이 더 좋아요.
+instrumental|4|직장/사회|형용사|중요한 역할을 하는/결정적인/큰 역할을 하는|어떤 결과에 크게 기여한 사람을 설명할 때|She was instrumental in saving the theater.|그녀는 극장을 살리는 데 중요한 역할을 했어요.
+pitch|3|취미|명사|음높이/음의 높낮이/음정|소리가 얼마나 높고 낮은지 설명할 때|Raise the pitch of your voice a little.|목소리 높이를 조금 올려 보세요.
+pitch|3|취미|명사|투구/던진 공|야구에서 투수가 타자 쪽으로 보낸 공|He hit the first pitch.|그가 초구를 쳤어요.
+pitch|3|직장|명사|제안/영업 설명/홍보/판매 설명|상품이나 아이디어를 짧게 소개해 상대를 설득할 때|We practiced our sales pitch together.|우리는 함께 영업 설명을 연습했어요.
+pitch|3|직장|동사|제안하다/설득하려고 설명하다/홍보하다|새 사업 아이디어를 투자자에게 내놓는 동작|We pitched the idea to our boss.|우리는 상사에게 아이디어를 제안했어요.
+verse|3|취미|명사|절/노래의 절|노래에서 후렴이 나오기 전에 가사가 달라지는 부분|I only remember the first verse of the song.|저는 노래 1절만 기억해요.
+verse|4|취미/학교|명사|운문/시/시구|산문과 구별되는 글의 형식|The entire play is written in verse.|그 연극은 전체가 운문으로 쓰였어요.
+gig|3|취미|명사|공연/연주회/무대|밴드가 관객 앞에서 연주하는 일정|Our band has a gig on Saturday.|우리 밴드는 토요일에 공연이 있어요.
+gig|3|직장|명사|단기 일자리/일거리/단기 일/임시 일자리|짧은 기간만 맡아 하는 일|I got a weekend gig at a cafe.|카페에서 주말에 일할 자리를 구했어요.
+booth|2|취미/여행|명사|부스/매표소/가판대/판매대|직원이 안에서 표나 물건을 파는 작은 공간|You can buy tickets at the booth by the gate.|입구 옆 매표소에서 표를 살 수 있어요.
+booth|3|음식|명사|칸막이 좌석/칸막이 자리/등받이가 높은 붙박이 좌석|식당에서 테이블 양쪽에 긴 의자가 마주 보는 자리|Can we sit in a booth by the window?|창가에 있는 칸막이 자리에 앉아도 될까요?
+hum|2|취미|동사|흥얼거리다/콧노래를 부르다|가사를 부르지 않고 입을 다문 채 곡조를 따라 하는 동작|Can you hum the tune for me?|그 곡조를 한번 흥얼거려 줄래요?
+hum|3|일상|명사|윙윙거리는 소리/낮은 진동음/웅웅거리는 소리|냉장고나 기계에서 조용히 계속 나는 소리|I can hear the hum of the fridge.|냉장고가 웅웅거리는 소리가 들려요.
+spotlight|3|취미|명사|집중 조명/스포트라이트|무대의 한 사람에게만 비추는 밝은 빛|A spotlight followed the dancer.|무용수를 따라 조명이 움직였어요.
+spotlight|3|사회|명사|주목/관심/세간의 이목|여러 사람의 시선이 한 사람에게 쏠릴 때|She prefers to stay out of the spotlight.|그녀는 남들의 주목을 피하는 편이에요.
+juggle|3|취미|동사|저글링하다/여러 물건을 번갈아 던지고 받다|공 세 개를 떨어뜨리지 않고 손으로 계속 돌리는 묘기|Can you juggle three balls?|공 세 개로 저글링을 할 수 있어요?
+juggle|4|직장/일상|동사|여러 일을 동시에 해내다/병행하다/동시에 처리하다|여러 가지 책임에 시간을 나눠 쓰는 상황|It's hard to juggle work and school.|일과 학업을 병행하기가 어려워요.
+makeup|2|일상/취미|명사|화장/화장품/분장/메이크업|얼굴을 꾸미거나 배역에 맞게 바꾸는 일|She put on her makeup before the show.|그녀는 공연 전에 화장을 했어요.
+makeup|4|사회|명사|구성/구성 요소/구성 비율|한 집단이 어떤 사람들로 이루어져 있는지 나타낼 때|The makeup of the team has changed.|팀 구성이 달라졌어요.
+animated|2|취미|형용사|애니메이션으로 만든/만화로 만든/애니메이션의|그림이나 모형이 움직이게 만든 영상 작품|My kids love animated movies.|우리 아이들은 애니메이션 영화를 좋아해요.
+animated|3|감정/일상|형용사|활기찬/생기 있는/열띤/활발한|대화에 열심히 참여해 표정과 움직임이 풍부할 때|They had an animated discussion about the film.|그들은 그 영화에 대해 열띤 토론을 했어요.
+trailer|2|취미|명사|예고편/영화 예고편|개봉 전에 작품을 짧게 소개하는 영상|Have you seen the trailer for the new movie?|새 영화 예고편 봤어요?
+trailer|3|여행|명사|트레일러/견인식 차량/짐칸 차량|자동차에 연결해 뒤에 끌고 다니는 운송 수단|We pulled a small trailer behind the car.|우리는 차 뒤에 작은 트레일러를 달고 끌고 갔어요.
+rating|3|취미/쇼핑|명사|평점/평가 점수/평가|이용자들이 별 개수로 매기는 점수|The hotel has a high rating.|그 호텔은 평점이 높아요.
+rating|3|취미|명사|시청률|방송을 보는 사람이 얼마나 많은지 나타내는 수치|The show's ratings went up last week.|지난주에 그 프로그램의 시청률이 올랐어요.
+shot|2|취미|명사|사진/장면/촬영 장면/한 컷|카메라로 담은 하나의 화면|I got a great shot of the bridge.|다리 사진을 정말 잘 찍었어요.
+shot|2|취미|명사|슛/슈팅/한 번 던지기|농구 경기에서 골대를 향해 공을 보내는 동작|She missed the last shot of the game.|그녀는 경기 마지막 슛을 놓쳤어요.
+shot|2|건강|명사|주사/예방 주사/예방 접종|병원에서 팔에 약물을 맞는 상황|I got a flu shot yesterday.|어제 독감 예방 주사를 맞았어요.
+shot|3|일상|명사|시도/한번 해 보기/기회|처음 하는 일에 도전해 보라는 말에서 쓰는 명사|Why not give it a shot?|한번 해 보는 건 어때요?
+classic|3|취미|명사|고전/명작/걸작|오랫동안 가치를 인정받는 작품|That movie is a comedy classic.|그 영화는 코미디의 고전이에요.
+classic|3|일상|형용사|전형적인/대표적인/아주 좋은|어떤 특징을 잘 보여 주는 사례를 설명할 때|This is a classic example of teamwork.|이것은 팀워크를 보여 주는 대표적인 예예요.
+classic|3|쇼핑/취미|형용사|고전적인/유행을 타지 않는/클래식한|오랜 시간이 지나도 사랑받는 디자인이나 스타일|I like the classic design of this watch.|저는 이 시계의 고전적인 디자인이 좋아요.
+legend|2|취미/사회|명사|전설/옛이야기|오래전부터 전해 오는 이야기|The guide told us a local legend.|가이드가 지역에 전해 오는 전설을 들려줬어요.
+legend|3|취미|명사|전설적인 인물/전설/거장|한 분야에서 뛰어난 업적으로 오래 기억되는 사람|She became a legend in the world of jazz.|그녀는 재즈계의 전설이 되었어요.
+legend|4|학교/여행|명사|범례/기호 설명|지도의 표시가 무엇을 의미하는지 알려 주는 부분|Check the legend at the bottom of the map.|지도 아래쪽의 범례를 확인하세요.
+dub|3|취미|동사|더빙하다/다른 언어로 녹음하다/대사를 다시 녹음하다|영화에서 배우의 말소리를 바꿔 넣는 작업|They dubbed the movie into Korean.|그들은 영화를 한국어로 더빙했어요.
+dub|4|사회|동사|별명을 붙이다/~라고 부르다/이름을 붙이다|언론이나 팬들이 누군가에게 새 이름을 지어 줄 때|Fans dubbed her the queen of jazz.|팬들은 그녀를 재즈의 여왕이라고 불렀어요.
+adaptation|3|취미|명사|각색/각색 작품/각색한 작품|원작 소설을 영화나 연극으로 바꾸어 만든 결과물|I enjoyed the film adaptation of the novel.|그 소설을 각색한 영화를 재미있게 봤어요.
+adaptation|4|자연/일상|명사|적응/적응 과정|새로운 환경에 맞춰 변화하는 과정|Thick fur is an adaptation to the cold.|두꺼운 털은 추위에 적응한 결과예요.
+dance|0|취미|명사|춤|음악에 맞춰 몸을 움직이는 동작을 가리키는 명사|Can you show me that dance?|그 춤을 보여 줄 수 있어요?
+musical|2|취미|형용사|음악의|연주나 노래와 관련 있는 것을 설명할 때|She showed musical talent at an early age.|그녀는 어린 나이에 음악적 재능을 보였어요.
+shoot|1|취미|동사|쏘다/슛을 쏘다|과녁에 화살을 날리거나 골대로 공을 보낼 때|I learned how to shoot an arrow.|화살을 쏘는 법을 배웠어요.
+dance|1|취미|동사|춤추다/춤을 추다|음악에 맞춰 신체를 움직이는 동작|Do you want to dance with me?|저랑 같이 춤출래요?
+musical|2|취미|명사|뮤지컬/음악극|노래와 대사, 춤을 함께 볼 수 있는 무대 작품|We saw a musical last night.|어젯밤에 뮤지컬을 봤어요.
+shoot|3|취미/직장|동사|촬영하다/찍다/사진을 찍다|카메라로 영상이나 사진을 기록하는 작업|We'll shoot the last scene at night.|우리는 마지막 장면을 밤에 촬영할 거예요.
+shoot|3|자연|명사|새싹/어린 싹/싹/순|땅이나 줄기에서 막 자라 나온 부분|New shoots appeared in the garden.|정원에서 새싹이 돋았어요.

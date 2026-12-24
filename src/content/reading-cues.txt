@@ -1723,3 +1723,66 @@ find|찾다|@ a/the rare/clay/shiny/four-leaf;@ a/the problem with;@ this jacket
 found|설립하다|to @ a/the/an;we/they @ a new company;will/would/could @ a/the/an
 high|최고 기온|@ could reach;expect @ in
 low|최저 기온|@ will be in
+soul|영혼|for the @;heart and @;her/my/his @ $
+soul|소울|@ music/singer/band
+rap|랩|@ music/song;listen/listens/listening to @
+rap|랩을 하다|can/could/to @;@ in two
+solo|독주|guitar/violin/drum/piano/saxophone @;a @ $
+solo|단독의|@ concert/album/show/performance/flight/career
+solo|혼자서|travel/traveling/traveled/flew/fly @
+bass|베이스|play/plays/playing/played @;play/plays the @;@ guitar/player
+bass|저음|turn down/up the @;@ is loud;@ on the speakers
+bass|농어|catch/caught a @;sea @;fish for @
+instrumental|기악의|@ version/music/track/album
+instrumental|중요한 역할을 하는|@ in
+pitch|음높이|@ of your/his/her voice;raise/lower the @;perfect @
+pitch|투구|first/second/third/next @;@ was a fastball
+pitch|제안|sales/business/elevator @;@ to investors
+pitch|제안하다|@ the/an/our/my idea;@ it to
+verse|절|first/second/third/last @;@ of this/the song
+verse|운문|in @;free @
+gig|공연|band has a @;play/played a @;@ at the club
+gig|단기 일자리|weekend/freelance/side/temporary @
+booth|부스|ticket/information/food @;@ by the gate
+booth|칸막이 좌석|sit in a @;@ by the window;table or a @
+hum|흥얼거리다|@ the/a/that/this tune/song/melody;@ along
+hum|윙윙거리는 소리|the @ of;low/quiet/steady @
+spotlight|집중 조명|a @;under the @;@ followed
+spotlight|주목|out of the @;media/public @;in the @
+juggle|저글링하다|@ two/three/four/five balls;@ with balls
+juggle|여러 일을 동시에 해내다|@ work/school/two/several jobs;@ work and;@ school and
+makeup|화장|my/her/your/stage/eye @;wear/wears/wearing @;put on @
+makeup|구성|the @ of the team/group/class;social @
+animated|애니메이션으로 만든|@ series/film/movie/movies/cartoon/video
+animated|활기찬|@ conversation/discussion/debate;became more @
+trailer|예고편|movie/film @;@ for the new;watch/watched the @
+trailer|트레일러|pull/pulled a small @;@ behind the car;boat/camping @
+rating|평점|high/low/average/customer @;@ of five
+rating|시청률|show's/tv @;@ went up/down
+shot|사진|a great/good/nice/wide @ of;opening/final @ of;camera @
+shot|슛|missed/made the last/final @;missed/made the @
+shot|주사|flu/tetanus/allergy/booster @;doctor/nurse gave me a @
+shot|시도|give/gave it a @;give this a @
+classic|고전|a/the comedy/literary @;a @ $;read the @
+classic|전형적인|@ example/case/mistake
+classic|고전적인|@ design/style/look/car
+legend|전설|a local/old @;according to @;@ has it
+legend|전설적인 인물|a @ in the world;a living @;jazz/sports @
+legend|범례|map @;check the @;@ on the map
+dub|더빙하다|@ the movie/film/show;@ into/in korean/english/french
+dub|별명을 붙이다|fans/reporters @;@ him/her the
+adaptation|각색|film/stage/screen/tv @;@ of the novel
+adaptation|적응|@ to the cold;@ to a new
+dance|춤|that/this/a/the/traditional/first @;@ class/lesson/style/teacher/music/school
+musical|음악의|@ ability/instrument/instruments/talent/skills/experience/notes
+shoot|쏘다|@ an/the arrow;@ the ball;@ at the target;@ three/two arrows
+dance|춤추다|to/can/could/we/let's @;@ with me/him/her;@ to the music
+musical|뮤지컬|saw/see/watch/watched a/the @;in a/the @;school @;@ last night
+shoot|촬영하다|@ a/the movie/film/video/photo/scene;@ the last scene;@ videos/photos;@ on location
+shoot|새싹|new/green/young/bamboo @;@ appeared in the garden
+play|연주하다|@ the harp/cello/clarinet/oboe/accordion/harmonica/viola/bassoon/sax/bass/banjo/trombone/tuba/ukulele;@ bass/percussion/sax;@ the blues;@ from memory;quartet/orchestra/pianist/band/violinist @
+play|연극|after/before the @;costumes for our/the @;in the school @
+play|연기하다|@ the villain/hero/lead;@ a/the character
+bow|활|violin/cello @;violinist picked up her/his @;@ across the strings
+film|영화|a/the new @;in this/the @
+dance|춤|@ studio/studios/rehearsal/floor/steps

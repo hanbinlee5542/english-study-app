@@ -67,6 +67,11 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
    // the subject. A following passive verb distinguishes this reading.
    if(ongoing(words[verb])&&passive.has(words[verb+1])&&accept(verb+1)&&
       formCandidates(words[verb]).some(item=>item.pos==='명사'))return verb+1
+   // In a question about opening hours, “store” ends the subject
+   // even though it is also a verb (“Does this device store files?”).
+   if(words[verb]==='store'&&['open','close'].includes(words[verb+1])&&
+      (!words[verb+2]||['time','when'].includes(words[i-1])||['today','tomorrow','early','late','at','on'].includes(words[verb+2]))&&
+      accept(verb+1))return verb+1
    if(accept(verb))return verb
    // A location can be part of a longer subject such as “the drinks
    // in the minibar”. Only cross a complete noun phrase before a passive.

@@ -206,7 +206,7 @@ base-subway|지하철|RA2VKBKC4TkaxodF
 base-bicycle|자전거|qiH3yy1xx_0EWG1w
 base-truck|트럭|br-SfK0ov-wbddGI
 base-ship|선박|-lLA4XChlTb7VWh2
-base-flight|항공편|GPURXXemrimgmsbW
+base-flight|항공편|G-_ev74cJ45Fs1Vf
 base-driver|운전사|iuokmILQLsdEEYdP
 base-pilot|조종사|UMEqQAdZrPOKU4RN
 base-passenger|승객|zB10_V0YPa7rotG2
@@ -237,7 +237,7 @@ base-vacancy|빈방|bjy6pJgfglbCMSmH
 base-drive|운전하다|gPqKhrd8cIeQt7Hl
 base-ride|타다|GI9op82B4AN5EuXI
 base-fly|날다|R0NuZ5TCvvQLo9xQ
-base-arrive|도착하다|Y9TSuCIHB-LEfEQh
+base-arrive|도착하다|f0dBhHWhC9t23fls
 base-cross|건너다|jTQOKJrCm5dv2TL3
 base-climb|오르다|_kEtfqCfsPdGtctZ
 base-capital|수도|mNNcs8ZrkCzSVt-q

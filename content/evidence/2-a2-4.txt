@@ -57,7 +57,7 @@ base-upset|속이 불편한|aQxHxiq-eCj6LPjc
 base-upset|속상한|lfHiW70Ff0qgISK8
 base-birth|출생|70hxf6wJrCQxF1pt
 base-death|죽음|WNvXNPQ-CxbrK4pw
-base-mark|표시하다|DGqorMl5Pk-sIiO9
+base-mark|표시하다|LIikqGVRcFm4x1GC
 base-care|돌봄|_JxjhUE4zh2m_c9A
 base-care|신경 쓰다|wuTt-ByCuBTDcUVD
 base-care|돌보다|SdUPe5w4LxZVJgmO

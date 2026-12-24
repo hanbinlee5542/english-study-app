@@ -89,6 +89,17 @@ const contextPairs:[RegExp,string][]=[
  [/\btakes attendance\b/gi,'출석을 확인하다'],
  [/\bgreen onions\b/gi,'파, 쪽파'],
  [/\bveggie wrap\b/gi,'채소를 얇은 빵에 말아 만든 음식'],
+ [/\bcable car station\b/gi,'케이블카 승강장'],
+ [/\bobservation tower\b/gi,'전망탑'],
+ [/\bvisitor center\b/gi,'관광 안내소'],
+ [/\bcommunity center\b/gi,'지역 주민을 위한 문화 센터'],
+ [/\bmain gate\b/gi,'정문'],
+ [/\bhardware store\b/gi,'철물점'],
+ [/\bopera house\b/gi,'오페라 극장'],
+ [/\bconcert hall\b/gi,'공연장'],
+ [/\bdental clinic\b/gi,'치과'],
+ [/\bon Sundays\b/gi,'일요일마다'],
+ [/\bwalked back(?= from\b)/gi,'걸어 돌아왔다'],
  [/\b(?:clean|cleans|cleaned|cleaning) out(?= the fridge\b)/gi,'안을 비우고 정리하다'],
  [/\bcoupon is (good for)\b/gi,'~을 받는 데 쓸 수 있는'],
  [/\b(?:with|including) tax(?=\?$)/gi,'세금을 포함해서'],
@@ -378,6 +389,7 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
 // These alternatives change only a fixed opening. All remaining words
 // keep the same role in the order, purchase or search.
 const paraphrases=new Map([
+ ['way-arrive',['Text me when ','Send me a text when ']],['way-lost',['Could you show me ','Could you tell me ']],
  ['order-instead',['Could I have ','Could I get ']],['menu-to-go',['Can I get ','Could I get ','Can I have ']],
  ['chores-us',["Let's ",'Let us ']],['order-get',['Can I get ','Could I get ']],['order-me',["I'll have ",'I will have ']],
  ['shop-take',["I'll take ",'I will take ']],['object-find',["I can't find ",'I cannot find ']],
@@ -385,6 +397,7 @@ const paraphrases=new Map([
 ])
 function equivalentPattern(item:Item,en:string){
  const pair=item.pattern&&paraphrases.get(item.pattern)
+ if(item.pattern==='way-near'&&item.example===en&&en.toLowerCase()==="let's meet "+item.en.toLowerCase()+'.')return item.pattern
  if(item.pattern==='order-phrase'&&item.example===en&&en.toLowerCase()===item.en.toLowerCase()+', please.')return item.pattern
  if(!pair||!item.alt?.includes(en)||!item.en.startsWith(pair[0]))return
  const body=item.en.slice(pair[0].length)

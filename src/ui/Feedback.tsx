@@ -14,7 +14,7 @@ import {silence} from '../voice'
 import {pictureData,type Description} from '../content/scenes'
 import {blankPrompt} from '../domain/blank'
 import {amountLabel} from '../domain/quantities'
-import {type Diff,asWords,check,strictFor,alignment,solutions,matchedAlternative,descriptionExamples,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
+import {type Diff,asWords,normalize,check,strictFor,alignment,solutions,matchedAlternative,descriptionExamples,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
 import {adjust} from '../domain/session'
 import {nextLabel,suggestEasy} from '../domain/progress'
 import { ComparedText, LocalComparison } from './Comparison'
@@ -351,7 +351,8 @@ export function Feedback({item,q,a,region,id,panel}:{panel:ExplanationPanel,item
  const alternative=correct?matchedAlternative(item,q,a.answer):-1
  const comparison=personal&&(q.type==='write'||q.type==='speak')?closestExample(a.answer,options,strict):undefined
  const spelling=(letter||phrase)&&!revealed&&options.length>1?closestExample(a.answer,options,strict,letter):undefined
- const target=comparison?.example??spelling?.example??options[0]
+ const acceptedSpelling=correct&&q.type==='spelling'&&item.level===2&&normalize(a.answer)!==normalize(item.en)
+ const target=acceptedSpelling?a.answer.trim():comparison?.example??spelling?.example??options[0]
  const reference=comparison?.example??(q.type==='blank'&&target!==options[0]?blankPrompt(asWords(item.en),q,target):item.en)
  const diff=correct||revealed||meaning?[]:comparison?.diff??spelling?.diff??alignment(a.answer,target,letter,strict)
  const strictOnly=!correct&&!revealed&&strict&&check(item,q,a.answer)==='correct'

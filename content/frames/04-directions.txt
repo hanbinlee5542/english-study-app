@@ -7,20 +7,20 @@ way-there|3|1|의문문|Is that {en}?|저기가 {k:이에요}?|멀리 보이는 
 way-pass|4|1|과거 시제|We just passed {en}.|우리 방금 {k:을} 지나쳤어요.|지나쳤다는 뜻의 pass 뒤에는 장소를 바로 붙여요.
 way-go|4|1|현재진행형|I'm heading to {en}.|{k}에 가는 길이에요.|head to는 ‘~로 향하다’라는 뜻이에요. 지금 가는 중이라면 I'm heading to로 시작해요.||I'm on my way to {en}.
 way-meet|4|1|제안|Let's meet near {en}.|{k} 근처에서 만나요.|만날 장소를 제안할 때 Let's meet 뒤에 위치를 덧붙여요.
-way-map|4|2|명령문|Find {en} on the map.|지도에서 {k:을} 찾아보세요.|지도 위에 표시된 위치를 찾을 때는 on the map이라고 해요.
+way-map|4|2|명령문|Find {en} on the map.|지도에서 {k:을} 찾아보세요.|지도에서 어떤 곳을 찾을 때는 find 뒤에 장소를 말하고 on the map을 붙여요.
 way-first|4|1|전치사|Go straight past {en}.|{k:을} 지나 쭉 가세요.|past는 어떤 지점을 지나쳐서 계속 간다는 뜻이에요.
-way-back|5|2|동사구|We walked back from {en}.|우리는 {k}에서 걸어서 돌아왔어요.|walk back은 걸어서 돌아가거나 돌아오는 것, from 다음은 출발점이에요.
+way-back|5|2|동사구|We walked back from {en}.|우리는 {k}에서 걸어서 돌아왔어요.|walk back은 ‘걸어서 돌아오다’예요. from 뒤에 출발한 장소를 말해요.
 way-here|5|2|의문문|How far is {en} from here?|여기서 {k}까지 얼마나 멀어요?|거리에는 how far를, 걸리는 시간에는 how long을 써요.
 way-walk|5|1|조동사|Can we walk to {en} from here?|여기서 {k}까지 걸어갈 수 있어요?|걸어갈 수 있는지 물으며 출발점을 from here로 덧붙였어요.
-way-left|5|2|명령문|Turn left just before you reach {en}.|{k}에 도착하기 바로 전에 좌회전하세요.|just before는 바로 직전을 뜻해요. 기준이 될 장소를 뒤에 붙여요.
+way-left|5|2|명령문|Turn left just before you reach {en}.|{k}에 도착하기 바로 전에 좌회전하세요.|Turn left는 ‘왼쪽으로 도세요’예요. just before you reach는 그곳에 도착하기 바로 전을 가리켜요.
 way-taxi|5|2|과거 시제|I took a cab to {en} yesterday.|어제 택시를 타고 {k}에 갔어요.|take a cab은 택시를 타는 일이에요. 어제 일이라 took을 썼어요.||I took a taxi to {en} yesterday.
 way-again|5|2|현재완료|Have you ever been to {en}?|{k}에 가 본 적 있어요?|have been to는 그곳에 가 봤다는 경험을 말해요.
 way-drop|5|2|구동사|Could you drop me off near {en}?|{k} 근처에서 내려 주시겠어요?|drop off 사이에 me를 넣으면 나를 차에서 내려 달라는 뜻이에요.
-way-bus|6|2|간접의문문|Do you know which bus goes to {en}?|어느 버스가 {k}에 가는지 아세요?|which bus가 주어라서 뒤에 동사 goes가 바로 와요.
+way-bus|6|2|간접의문문|Do you know which bus goes to {en}?|어느 버스가 {k}에 가는지 아세요?|which bus가 ‘어느 버스’라는 주어예요. 뒤에 바로 goes가 와요.
 way-close|6|2|비교급과 최상급|It was easier to find {en} than I expected.|{k:을} 찾는 게 생각보다 쉬웠어요.|easier than I expected는 예상한 것보다 더 쉬웠다는 표현이에요.
-way-arrive|6|2|시간 부사절|Text me when you get to {en}.|{k}에 도착하면 문자 주세요.|미래에 도착할 때를 말해도 when 뒤에는 현재형 get을 써요.||Send me a text when you get to {en}.
+way-arrive|6|2|시간 부사절|Text me when you get to {en}.|{k}에 도착하면 문자 주세요.|Text me는 ‘문자 주세요’예요. 앞으로 도착할 일도 when 뒤에 현재형 get을 써요.||Send me a text when you get to {en}.
 way-rain|6|3|이유 부사절|We decided to drive to {en} because it was raining.|비가 와서 {k}까지 차로 가기로 했어요.|decide 뒤에 앞으로 할 행동을 붙일 때는 to와 동사원형을 써요.
-way-lost|6|2|간접의문문|Could you show me how to get to {en}?|{k}에 어떻게 가는지 알려 주실 수 있나요?|show me 뒤에 how to와 동사를 쓰면 방법을 알려 달라는 뜻이에요.||Could you tell me how to get to {en}?
+way-lost|6|2|의문사와 to부정사|Could you show me how to get to {en}?|{k}에 어떻게 가는지 알려 주실 수 있나요?|길을 물을 때 show me how to get to 뒤에 가려는 곳을 붙여요. tell me로 바꿔서 갈 길을 설명해 달라고 할 수도 있어요.||Could you tell me how to get to {en}?
 way-right|6|2|의문문|Am I going the right way to get to {en}?|{k}에 가려면 이쪽으로 가는 게 맞나요?|가는 방향을 확인할 때 Am I going the right way를 한 덩어리로 써요.
 way-stop|7|3|시간 부사절|When we get off the bus,~we'll have to walk another ten minutes~to reach {en}.|버스에서 내려서 {k}까지 10분을 더 걸어야 해요.|another와 시간 표현을 함께 쓰면 그만큼 시간이 더 필요하다는 뜻이에요.|버스에서 내리면~우리는 10분을 더 걸어야 할 것이다~{k}에 도착하려면
 way-directions|7|3|과거진행형|I was looking for {en}~when a woman walked up to me~and offered to help.|{k:을} 찾고 있었는데 한 여성분이 다가와서 도와주겠다고 했어요.|무언가를 찾던 중에 일어난 사건이라서 진행 중인 일에는 was looking을 썼어요.|나는 {k:을} 찾고 있었다~한 여성이 내게 다가왔을 때~그리고 도와주겠다고 했다
@@ -34,7 +34,7 @@ way-detour|8|5|가정법|Had we checked the traffic report~before leaving the ho
 venue-open|3|1|형용사|Is {en} open?|{k:이} 문 열었나요?|영업 중이라는 상태는 형용사 open으로 나타내요.
 venue-closed|4|1|과거 시제|{en} was closed yesterday.|어제는 {k:이} 문을 닫았어요.|was closed는 그때 문을 열지 않은 상태였다는 뜻이에요.
 venue-hours|5|2|의문문|What time does {en} close today?|오늘 {k:은} 몇 시에 문을 닫아요?|문을 닫는 동작은 동사 close로 말해요. does가 앞에 오면 close는 원형을 써요.
-venue-sunday|6|2|간접의문문|Let's check if {en} is open on Sundays.|{k:이} 일요일에도 문을 여는지 확인해 보자.|특정 일요일이 아니라 일요일마다를 뜻해서 on Sundays라고 해요.
+venue-sunday|6|2|의문사 없는 간접의문문|Let's check if {en} is open on Sundays.|{k:이} 일요일에도 문을 여는지 확인해 보자.|check if는 ‘~인지 확인하다’예요. on Sundays는 매주 일요일을 가리켜요.
 venue-door|7|3|시간 부사절|By the time we arrived at {en},~the doors were locked~and the lights were off.|우리가 {k}에 도착했을 때는 벌써 문이 잠겨 있고 불도 꺼져 있었어요.|by the time은 기준 시점까지 이미 어떤 상태가 됐음을 나타낼 때 유용해요.|우리가 {k}에 도착했을 무렵~문은 잠겨 있었다~그리고 불은 꺼져 있었다
 venue-holiday|8|4|양보절|Even though the website says~that {en} is open as usual,~I'd call ahead to make sure~its hours haven't changed for the holiday.|홈페이지에는 {k:이} 평소처럼 문을 연다고 나와 있지만 저라면 휴일이라 운영 시간이 바뀌진 않았는지 미리 전화해 볼 거예요.|call ahead는 방문 전에 전화한다는 뜻이에요. I'd call은 나라면 어떻게 할지 말할 때 쓸 수 있어요.|홈페이지에는 나와 있지만~{k:이} 평소처럼 문을 연다고~나라면 미리 전화해서 확인할 것이다~휴일 때문에 운영 시간이 바뀌지 않았는지
 @tour
@@ -48,5 +48,5 @@ store-hold|6|3|간접의문문|Do you think {en} will hold this for me until tom
 store-sell|7|3|현재완료|We've already been to {en} twice,~but we still haven't found~what we're looking for.|{k}에 이미 두 번이나 가 봤는데도 아직 원하는 걸 찾지 못했어요.|have been은 가 본 경험을, still haven't found는 계속되는 미완료를 나타내요.|우리는 {k}에 이미 두 번 갔다~그런데 아직 찾지 못했다~우리가 찾고 있는 것을
 @landmark
 spot-picture|4|1|전치사|We took pictures near {en}.|{k} 근처에서 사진을 찍었어요.|‘사진을 찍다’는 take pictures라고 해요. 지난 일이라서 took을 썼어요.||We took photos near {en}.
-spot-watching|6|2|시간 부사절|Let's get to {en} before the sun goes down.|해가 지기 전에 {k}에 도착하자.|해가 지다는 the sun goes down으로 말할 수 있어요.
+spot-watching|6|2|시간 부사절|Let's get to {en} before the sun goes down.|해가 지기 전에 {k}에 도착하자.|the sun goes down은 ‘해가 진다’는 뜻이에요. 그 전에 도착하자고 할 때 before로 이어 주세요.
 spot-meeting|7|3|제안|Why don't we meet at {en}~so we can walk together~for the rest of the way?|남은 길은 함께 걸을 수 있게 {k}에서 만나는 게 어때요?|Why don't we로 제안한 뒤 so we can으로 목적을 설명해요.|{k}에서 만나면 어떨까~우리가 함께 걸을 수 있게~남은 길은

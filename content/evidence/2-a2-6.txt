@@ -317,7 +317,7 @@ base-unplug|플러그를 뽑다|5AMQ00axJbk1Gpho
 base-reboot|재부팅하다|lBi9BzGX6340mXso
 base-uninstall|설치를 제거하다|eGSD9Y-ukkgzI0Gh
 base-reconnect|다시 연결하다|wnwuTYcYZKv_QMpT
-base-zoom|확대하거나 축소하다|X-J5WLwJGpMwtmC7
+base-zoom|확대하거나 축소하다|TkkhQh1eQIa763vv
 base-pinch|두 손가락으로 오므리다|lnpZp7uyqQoSu6um
 base-pinch|꼬집다|frl4MyKu9RtwSzO1
 base-pinch|한 꼬집|xev-f16iBvt_gRPh

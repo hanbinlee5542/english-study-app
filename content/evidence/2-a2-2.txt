@@ -254,7 +254,7 @@ base-lift|들어 올리다|ZP8La_QAVly3OR0F
 base-lift|태워 주기|cGtAcc1LJRb1CBI8
 base-elevator|엘리베이터|OSsYBhzE4RKkYkzW
 base-escalator|에스컬레이터|gqpUEvNf12ADx0cK
-base-downtown|도심|GSzRH3OzM62FfPFk
+base-downtown|도심|e7WINqyKDvbXLsve
 base-downtown|시내로|lnDWtr6CL6aVawLi
 base-block|구획|BHLUQl9eqPBx3BXw
 base-block|막다|PUMlB3sKeouE2xr-

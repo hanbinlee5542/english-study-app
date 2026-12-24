@@ -937,3 +937,71 @@ test('G19 — mobile flow keeps the A2 adjective and its example about reading a
  await viewport(page)
  expect((await current(page)).queue[0]).toEqual(entry)
 })
+
+async function startTyped(page:Page,grade:number,lv:number,target:string,id:string){
+ await page.setViewportSize({width:320,height:665})
+ await page.goto('/#learn')
+ await waitForOfflinePack(page)
+ await level(page,lv).click()
+ await page.getByLabel('어휘 수준').selectOption(String(grade))
+ await page.getByLabel('주제 직접 입력').fill(target)
+ for(const name of ['객관식','빈칸 채우기','단어 배열'])await button(page,name).click()
+ await button(page,'1문제 시작하기').click()
+ const q=(await current(page)).queue[0]
+ confirmed(q,grade)
+ expect(q).toMatchObject({item:id,type:lv===2?'spelling':'write'})
+ return q
+}
+
+test('G25 — mobile flow shows the exact accepted market spelling and retains it offline',async({page,context})=>{
+ const target='toward the farmers market'
+ const answer="towards the farmers' market"
+ const q=await startTyped(page,2,2,target,'drill:way-toward:city-farmers')
+ await context.setOffline(true)
+ await page.getByLabel('내 답').fill(answer)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await page.reload()
+ const solution=page.locator('.solution')
+ await expect(solution).toContainText(target)
+ await expect(solution).toContainText('입력한 표기도 맞아요')
+ await expect(solution).toContainText(answer)
+ await expect(solution).toContainText('농산물 직거래 장터 쪽으로')
+ expect((await current(page)).queue[0]).toEqual(q)
+ await viewport(page)
+ await page.screenshot({path:'.local/grade-market-320.png',scale:'css',animations:'disabled'})
+})
+
+test('G25 — mobile flow distinguishes a text message from the action on arrival',async({page,context})=>{
+ const speech=await recordSpeech(page)
+ const target='Text me when you get to the concert hall.'
+ const answer='Send me a text when you get to the concert hall.'
+ const q=await startTyped(page,2,6,target,'drill:way-arrive:city-concert')
+ await context.setOffline(true)
+ await page.getByLabel('내 답').fill(answer)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await button(page,'자세한 해설').click()
+ await button(page,'다른 표현 단어 보기').click()
+ const other=page.locator('.variant-examples')
+ await expect(other).toContainText('text · 문자 메시지')
+ await expect(other).toContainText('get · 도착하다')
+ await expect(other).toContainText('concert hall → 공연장')
+ await expect(other).not.toContainText('복도')
+ await expect(page.locator('.explain-body').first()).toContainText(/text · 문자를 보내다/i)
+ await button(page,'concert hall 표현 듣기').click()
+ await expect.poll(speech).toContainEqual({text:'concert hall',lang:'en-US',rate:1})
+ const noun=other.getByRole('button',{name:'text · 문자 메시지'})
+ await noun.scrollIntoViewIfNeeded()
+ await viewport(page)
+ await page.screenshot({path:'.local/grade-hall-320.png',scale:'css',animations:'disabled'})
+ await noun.click()
+ const sheet=page.getByRole('dialog',{name:'표현 상세'})
+ await sheet.getByRole('button',{name:'단어장에 저장'}).click()
+ await expect.poll(async()=> (await guest(page)).meta['base-text']?.sense).toBe('문자 메시지')
+ await page.reload()
+ await expect(page.locator('.answered')).toContainText(answer)
+ expect((await guest(page)).meta['base-text']?.sense).toBe('문자 메시지')
+ expect((await current(page)).queue[0]).toEqual(q)
+ await viewport(page)
+})

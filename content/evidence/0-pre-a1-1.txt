@@ -137,8 +137,8 @@ base-train|기차|gGYNjfnIYXGGWrZC
 base-boat|배|jdkfYjqEFRcMih7I
 base-plane|비행기|KETiiEqcBuRmXiJt
 base-bike|자전거|MpWhbhxwySL9_kEx
-base-road|도로|NYL74KhHkufKTubq
-base-map|지도|H707n4pKl_wE8G1B
+base-road|도로|PgvypSlWlHILrv3d
+base-map|지도|u94vP9NJ6Gu5e-Yo
 base-hotel|호텔|vIYcR3GgLzazQi6R
 base-song|노래|pXLplvFW3wciXrek
 base-dance|춤|GIvlgvZ2TwufEsNd

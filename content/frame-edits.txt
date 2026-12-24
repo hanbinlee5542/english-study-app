@@ -177,3 +177,6 @@ menu-change|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
 menu-change|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
 menu-while|berry-smoothie|ko|모둠 베리 스무디|믹스 베리 스무디
 menu-while|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
+@6
+# 영업이 끝난 시점과 어제 영업하지 않았다는 상태를 구별한다.
+venue-closed|city-arts city-aquarium city-science city-castle city-palace city-tower city-temple city-village city-info city-lighthouse city-community city-flowers city-cleaners city-outlet city-farmers city-grocery city-sports city-dept city-electronics city-furniture city-hardware city-opera city-concert city-theater city-arena city-rink city-bowling city-climb city-studio city-ceramics city-clinic city-pharmacy city-health city-sports-center city-yoga|ko|문을 닫았어요.|문을 열지 않았어요.

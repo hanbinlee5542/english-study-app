@@ -2100,3 +2100,26 @@ with|~을 넣은|latte @ oat milk
 with|~을 바른|bagel @ cream cheese
 coupon|쿠폰|the @ is good for
 recycling|재활용품|sort/sorts/sorted/sorting the @
+near|~ 근처에서|let's meet @;photos/pictures @;drop me off @
+turn|돌다|^ @ left just before
+left|왼쪽으로|^ turn @ just before;^ turn @ here $
+from|~에서|we walked back @
+on|~에서|@ the map $
+on|~에|mark the starting point @ the map
+on|~을|zoom in @ the map
+me|나에게|send @ a text when;could you show/tell @ how to get to
+show|알려 주다|could you @ me how to get to
+which|어느|@ bus goes
+if|~인지|let's check @
+what|몇|^ @ time does
+studio|연습실|dance @
+studio|공방|pottery @
+studio|수련 공간|yoga @
+center|센터|fitness @
+center|센터|health @
+open|문을 연|is @ on sundays
+closed|문을 열지 않은|was @ yesterday
+visit|가 보다|worth @=visiting
+to|~에|when you get @ the;how to get @ the;way to get @ the;let's get @ the;get @ city hall
+to|~까지|we walk @ the;we walk @ city hall
+farmer|농부들|the @=farmers market

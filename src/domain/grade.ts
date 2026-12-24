@@ -64,7 +64,8 @@ export function check(item:Item,q:Question,value:string,strict=false,bank?:Item[
  const answers=solutions(item,q)
  const exact=strictFor(q.type,strict)
  const speech=q.type==='repeat'||q.type==='speak'
- const expression=!exact&&item.level>1&&['write','repeat','speak','dictate','describe','blank'].includes(q.type)
+ const expression=!exact&&item.level>1&&(q.type==='spelling'&&item.level===2||
+  ['write','repeat','speak','dictate','describe','blank'].includes(q.type))
  const norm=(v:string)=>{
   if(q.type==='meaning'){
    const compact=normalize(v).replaceAll(' ','')

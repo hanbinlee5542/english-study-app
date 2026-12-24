@@ -14,5 +14,8 @@ for(const [key,...forms] of [...sentenceSpellings,...inflectedSpellings]){
 // Input has already been lowercased. Keep boundaries, punctuation and accents
 // unless there is a reviewed equivalent for this exact word and inflection.
 export function standardSpelling(text:string){
- return text.replace(/[\p{L}\p{M}\p{N}_-]+/gu,word=>sentenceVariants.get(word)??word)
+ // The market name has three established apostrophe spellings.
+ // Other possessives keep their punctuation.
+ const market=text.replace(/\bfarmer(?:s'|'s)(?= markets?\b)/g,'farmers')
+ return market.replace(/[\p{L}\p{M}\p{N}_-]+/gu,word=>sentenceVariants.get(word)??word)
 }

@@ -663,3 +663,64 @@ it('keeps the old A2 chores and ordering answers separate from later corrections
  expect(wordLinks(drill('menu-while:veggie-wrap')).some(l=>l.item.ko==='포장하다')).toBe(false)
  expect(wordLinks(drill('menu-while:veggie-wrap')).find(l=>l.token==='others')?.usage?.gloss).toBe('다른 사람들')
 })
+it('pairs near with matching plans and preserves the noun and verb in each A2 directions answer',()=>{
+ const patterns=(name:string)=>entries.filter(i=>i.pattern===name&&i.grade<=2)
+ const near=patterns('way-near')
+ expect(near).toHaveLength(74)
+ for(const cue of near){
+  const meeting=units.get('drill:way-meet:'+cue.slot+'|')!
+  expect([cue.grade,cue.example,cue.exampleKo],cue.id).toEqual([meeting.grade,meeting.en,meeting.ko])
+  const read=sentenceReading(cue,cue.example!)
+  expect(read.links.some(l=>l.ambiguous)).toBe(false)
+ }
+ for(const item of [...patterns('way-arrive'),...patterns('way-lost')]){
+  const original=wordLinks(item)
+  const alternate=sentenceReading(item,item.alt![0]).links
+  for(const links of [original,alternate]){
+   expect(links.find(l=>l.token==='get'),item.en).toMatchObject({ambiguous:false,item:{ko:'도착하다'}})
+  }
+  if(item.pattern==='way-arrive'){
+   expect(original.find(l=>l.token==='Text')?.item.ko).toBe('문자를 보내다')
+   expect(alternate.find(l=>l.token==='text')?.item.ko).toBe('문자 메시지')
+  }
+ }
+ const read=(en:string)=>sentenceReading(word('apple'),en)
+ expect(read('Meet me at the concert hall.').notes).toContainEqual({short:'concert hall',long:'공연장'})
+ expect(read('The hardware store is open.').notes).toContainEqual({short:'hardware store',long:'철물점'})
+ expect(read('We walked back from the park.').notes).toContainEqual({short:'walked back',long:'걸어 돌아왔다'})
+ expect(read('Turn left just before you reach the bus terminal.').links.find(l=>l.token==='left')?.usage?.gloss).toBe('왼쪽으로')
+ expect(read('Please mark the starting point on the map.').links.find(l=>l.token==='on')?.usage?.gloss).toBe('~에')
+ expect(read('Find this road on the map.').links.find(l=>l.token==='on')?.usage?.gloss).toBe('~에서')
+})
+it('includes store in the subject of A2 opening hours while retaining the verb store elsewhere',()=>{
+ const hours=entries.filter(i=>i.pattern==='venue-hours'&&i.grade===2)
+ expect(hours).toHaveLength(53)
+ for(const item of hours){
+  const links=wordLinks(item)
+  expect(links.find(l=>l.grammar==='일반동사 의문문')?.token,item.id).toBe(item.en.slice('What time '.length,-' today?'.length))
+  expect(links.find(l=>l.token==='close')?.item.ko).toBe('닫다')
+ }
+ for(const [en,span] of [
+  ['Does this device store files?','Does this device store'],
+  ['Does the grocery store open early?','Does the grocery store open'],
+  ['What time does the department store close?','does the department store close'],
+ ])expect(sentenceReading(word('apple'),en).links.find(l=>l.grammar==='일반동사 의문문')?.token,en).toBe(span)
+ const sunday=units.get('drill:venue-sunday:city-hardware|')!
+ expect(sunday.grammar).toBe('의문사 없는 간접의문문')
+ expect(wordLinks(sunday).find(l=>l.token==='if')?.usage?.gloss).toBe('~인지')
+ const closed=units.get('drill:venue-closed:city-arts|')!
+ expect(closed.ko).toBe('어제는 미술관이 문을 열지 않았어요.')
+ expect(askedItem(closed,{...question(closed,'meaning',baseItems),edition:undefined}).ko).toBe('어제는 미술관이 문을 닫았어요.')
+})
+it('accepts reviewed regional spellings in A2 directions without rewriting unrelated possessives',()=>{
+ const market=units.get('drill:way-toward:city-farmers|')!
+ const q=question(market,'spelling',baseItems)
+ for(const answer of ["toward the farmers' market","towards the farmer’s market",'towards the farmers market']){
+  expect(check(market,q,answer)).toBe('correct')
+  expect(check(market,q,answer,true)).toBe('wrong')
+ }
+ expect(check(market,q,'toward the farmer market')).toBe('wrong')
+ expect(check({...market,en:"toward the farmer's house"},q,'toward the farmers house')).toBe('wrong')
+ const gallery=units.get('drill:way-near:city-sports-center|')!
+ expect(check(gallery,question(gallery,'spelling',baseItems),'near the fitness centre')).toBe('correct')
+})

@@ -4403,3 +4403,4 @@ before|전에|an hour @ our connecting flight
 get|받다|we @=got an instant reply
 reply|답장|an instant @
 live|살다|i don't @ there anymore
+text|문자 메시지|send me a @ when

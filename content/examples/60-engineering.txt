@@ -60,7 +60,7 @@ slab|The tabletop is a single slab of marble.|탁자 윗면은 통대리석 판 
 debris|The storm left debris all over the street.|폭풍이 지나간 뒤 길 곳곳에 잔해가 널려 있었어요.|끝의 s는 발음하지 않아요. 보통 셀 수 없는 명사로 써요.
 ramp|Is there a ramp by the main entrance?|정문 옆에 경사로가 있나요?|휠체어용 경사로는 a wheelchair ramp라고 해요.
 canal|We rode our bikes along the canal.|우리는 운하를 따라 자전거를 탔어요.
-barrier|A concrete barrier separates the two lanes.|콘크리트 차단벽이 차선 두 개를 가르고 있어요.|의사소통이 어려운 원인을 가리킬 때는 a language barrier라고도 해요.
+barrier|A concrete barrier separates the two lanes.|콘크리트 차단벽이 두 차로를 나누고 있어요.|의사소통이 어려운 원인을 가리킬 때는 a language barrier라고도 해요.
 pillar:pillars|Two stone pillars stand at the entrance.|입구에 돌기둥 두 개가 서 있어요.
 overpass|There's a bus stop under the overpass.|고가 도로 아래에 버스 정류장이 있어요.
 duct|Warm air comes through this duct.|이 통풍관을 통해 따뜻한 공기가 나와요.

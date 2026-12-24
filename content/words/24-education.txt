@@ -1,6 +1,6 @@
 # 학교와 공부, 수업 자료, 학문
 @2 학교 명사
-lab 실험실;graduation 졸업/졸업식;blackboard 칠판;whiteboard 화이트보드;learner 학습자;stapler 스테이플러;dormitory 기숙사;midterm 중간고사
+lab 실험실/과학실/과학 실험실/연구실;graduation 졸업/졸업식/졸업 행사;blackboard 칠판/흑판/분필 칠판;whiteboard 화이트보드/백판/흰 칠판;learner 학습자/배우는 사람/공부하는 사람;stapler 스테이플러/호치키스/스테플러;dormitory 기숙사/학생 기숙사/학교 기숙사;midterm 중간고사/중간 시험/중간 평가
 @3 학교 명사
 section 부분/절/항목;heading 제목/표제;lecturer 강사/강연자;alumnus 남자 졸업생/동문;appendix 부록;punctuation 문장 부호/구두점;correction 교정/수정;geometry 기하학;recorder 녹음기
 examiner 시험관;coursework 수업 과제;testing 검사;wording 표현 방식;understanding 이해

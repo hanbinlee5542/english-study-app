@@ -48,7 +48,7 @@ entry|3|기술/직장|명사|입력/데이터 입력|종이 문서의 내용을 
 commercial|3|직장/사회|형용사|상업적인/상업용의/영리 목적의|돈을 벌기 위해 사용하는 경우|You need a license for commercial use.|상업적으로 사용하려면 허가가 필요해요.
 commercial|3|쇼핑/기술|명사|광고/방송 광고/광고 방송|방송 도중에 나오는 짧은 영상|I saw your dog in a TV commercial!|TV 광고에서 네 강아지를 봤어!
 trainer|3|직장|명사|교육 담당자/강사|신입 사원에게 업무를 가르치는 사람|Our trainer showed us how to issue a refund.|교육 담당자가 환불 처리 방법을 보여 줬어요.
-trainer|2|건강/취미|명사|운동 지도자/트레이너/개인 코치|운동할 때 자세를 고쳐 주는 사람|My personal trainer checked my posture.|개인 트레이너가 제 자세를 봐 줬어요.
+trainer|2|건강/취미|명사|운동 지도자/트레이너/개인 코치/코치/운동 코치/운동 강사/헬스 트레이너|운동할 때 자세를 고쳐 주는 사람|My personal trainer checked my posture.|개인 트레이너가 제 자세를 봐 줬어요.
 benefit|3|직장/사회|명사|혜택/이익/장점|급여 외에 회사에서 받을 수 있는 것|Does this job come with health benefits?|이 일자리에는 의료 혜택이 있나요?
 benefit|3|직장/학교/건강|동사|도움이 되다/이익을 주다/혜택을 받다/도움을 받다|누가 좋은 영향을 받는지 말할 때|Everyone can benefit from a short break.|잠깐 쉬면 누구에게나 도움이 돼요.
 hire|3|직장|동사|고용하다/채용하다/뽑다|팀에 일할 사람을 더 구할 때|We're planning to hire a designer.|디자이너를 한 명 채용할 계획이에요.

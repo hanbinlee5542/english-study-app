@@ -142,7 +142,7 @@ base-frame|액자|In309_WEd_9s1ySZ
 base-hook|걸이|SROKbGhONXILVwpV
 base-hook|갈고리|LEufiqDOz1G5xKHH
 base-cushion|쿠션|bfKIp3nw0rYVYcT1
-base-mat|깔개|y-l5WmRsJCBrHNk3
+base-mat|깔개|yDH1MOMIUVXJ_wqn
 base-cloth|천|qQrHkoOgYcftCRhU
 base-rag|걸레|SlZd0sns7HFiugMu
 base-sponge|스펀지|EpB0uxlPlLiJG8WU

@@ -38,8 +38,8 @@ wedge|The fish came with a wedge of lemon.|생선 요리에 레몬 한 조각이
 sprig|I put a sprig of mint on each dessert.|디저트마다 민트 한 줄기씩을 올렸어요.
 crush|Crush the garlic with the flat side of a knife.|칼의 넓은 면으로 마늘을 으깨세요.
 mash|Mash the ripe banana with a fork.|잘 익은 바나나를 포크로 으깨세요.|부드러운 재료를 눌러 으깨는 동작이에요.|mashed potatoes 으깬 감자
-blend|Blend the fruit and yogurt until smooth.|과일과 요구르트를 매끄러워질 때까지 갈아 섞으세요.
-soak|Soak the noodles in warm water.|면을 따뜻한 물에 불리세요.|무엇에 담가 두는지 말할 때는 soak 뒤에 재료를 쓰고 in으로 액체를 이어요.
+blend|Blend the fruit and yogurt until smooth.|과일과 요구르트를 덩어리가 없도록 곱게 갈아 주세요.
+soak|Soak the noodles in warm water.|면을 따뜻한 물에 불리세요.|soak A in B는 ‘A를 B에 담가 두다’라는 뜻이에요.
 reheat|Can I reheat the soup in the microwave?|수프를 전자레인지에 다시 데워도 돼요?
 sip|I like to sip coffee while I read.|책을 읽으면서 커피를 조금씩 마시는 걸 좋아해요.|작게 한 모금씩 마시는 동작이에요. 명사로는 take a sip처럼 써요.
 scrape|Scrape the last bit of sauce out of the jar.|병에 남은 소스를 마지막까지 긁어내세요.
@@ -61,9 +61,9 @@ jelly|I made a peanut butter and jelly sandwich.|땅콩버터와 젤리잼을 �
 topping|What's your favorite pizza topping?|어떤 피자 토핑을 가장 좋아해요?
 gravy|Could I get the gravy on the side?|그레이비소스는 따로 주시겠어요?|소스를 음식 위에 붓지 않고 따로 달라고 할 때 on the side를 써요.
 pickle|Can I have an extra pickle with my burger?|햄버거에 피클 하나 더 주실래요?
-soy|I use soy milk in my coffee.|저는 커피에 두유를 넣어요.|soy milk는 두유, soy sauce는 간장이에요.
+soy|I use soy milk in my coffee.|저는 커피에 두유를 넣어 마셔요.|soy milk는 두유, soy sauce는 간장이에요.
 sesame|Sprinkle sesame seeds on the rice.|밥 위에 참깨를 뿌리세요.|참깨는 sesame seeds, 참기름은 sesame oil이라고 해요.
-powder|Mix the powder with a little water.|가루를 물 조금과 섞어 주세요.
+powder|Mix the powder with a little water.|가루에 물을 조금 넣어 섞어 주세요.
 raisin|There was one raisin left in the box.|상자에 건포도가 하나 남아 있었어요.
 cocoa|We had hot cocoa after skating.|스케이트를 타고 나서 따뜻한 코코아를 마셨어요.
 eggplant|We grilled slices of eggplant for lunch.|점심으로 얇게 썬 가지를 구웠어요.|미국 영어에서는 eggplant, 영국 영어에서는 aubergine이 흔해요.
@@ -120,7 +120,7 @@ brunch|Are you free for brunch this Sunday?|이번 일요일에 브런치 먹을
 stew|The beef stew tastes even better the next day.|소고기 스튜는 다음 날 먹으면 더 맛있어요.
 lasagna|I'll bring a tray of lasagna to the party.|파티에 라자냐 한 판을 가져갈게요.
 baguette|Can you slice this baguette for me?|이 바게트 좀 썰어 주시겠어요?
-tortilla|Wrap the beans and cheese in a warm tortilla.|따뜻한 토르티야에 콩과 치즈를 싸세요.|가운데 ll을 l 두 번으로 읽지 않아요. 뒤쪽을 부드럽게 이어 발음해요.
+tortilla|Wrap the beans and cheese in a warm tortilla.|따뜻한 토르티야에 콩과 치즈를 싸세요.|미국식 영어에서 tortilla의 ll은 yes의 첫소리와 같아요.
 salsa|The chips came with two kinds of salsa.|칩에 살사 소스 두 종류가 곁들여 나왔어요.
 granola|I like to put granola on my yogurt.|저는 요구르트에 그래놀라를 얹어 먹는 걸 좋아해요.
 oatmeal|I make oatmeal with milk every morning.|저는 아침마다 우유로 귀리죽을 만들어요.

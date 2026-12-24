@@ -59,21 +59,21 @@ dim|2|기술/일상|동사|어둡게 하다/흐려지다/밝기를 낮추다/어
 dim|2|일상|형용사|어두운/희미한/침침한/어둑한/어둡다/흐린/희미하다|조명이 밝지 않은 방|The light was too dim to read by.|조명이 너무 어두워서 글을 읽기 어려웠어요.
 domain|2|기술|명사|도메인/도메인 이름/도메인명/인터넷 도메인|웹사이트 주소에 들어갈 이름|We chose a short domain name for our website.|웹사이트에 쓸 짧은 도메인 이름을 골랐어요.
 domain|4|직장/학교|명사|영역/분야/범위|전문적으로 다루는 지식의 범주|Design isn't my domain.|디자인은 제 전문 분야가 아니에요.
-toggle|2|기술|명사|전환 버튼/토글/토글 버튼|기능을 켜거나 끄는 화면 요소|Tap the toggle next to the bell.|종 모양 옆에 있는 전환 버튼을 누르세요.
+toggle|2|기술|명사|전환 버튼/토글/토글 버튼/토글 스위치/전환 스위치/켜고 끄는 버튼|기능을 켜거나 끄는 화면 요소|Tap the toggle next to the bell.|종 모양 옆에 있는 전환 버튼을 누르세요.
 toggle|3|기술|동사|전환하다/번갈아 바꾸다|두 설정 중 하나를 택할 때|Use this key to toggle between the two views.|이 키로 두 화면을 전환하세요.
-indicator|2|기술|명사|표시기/표시등/표시 장치|배터리 잔량을 알려 주는 아이콘|The battery indicator turned red.|배터리 표시가 빨갛게 변했어요.
+indicator|2|기술|명사|표시기/표시등/표시 장치/상태 표시/표시/인디케이터/표시 아이콘|배터리 잔량을 알려 주는 아이콘|The battery indicator turned red.|배터리 표시가 빨간색으로 바뀌었어요.
 indicator|4|사회/학교|명사|지표/척도/징후|변화를 판단하는 데 쓰는 수치|Attendance is one indicator of interest.|참석자 수는 관심도를 보여 주는 지표 중 하나예요.
-preview|2|기술|명사|미리 보기/미리보기 화면|인쇄 결과를 사전에 확인할 때|Check the print preview first.|먼저 인쇄 미리 보기를 확인하세요.
+preview|2|기술|명사|미리 보기/미리보기 화면/사전 확인/인쇄 미리 보기|인쇄 결과를 사전에 확인할 때|Check the print preview first.|먼저 인쇄 미리 보기를 확인하세요.
 preview|3|기술|동사|미리 보다/미리 확인하다|게시하기 전 글의 모양을 살펴볼 때|You can preview your post before sharing it.|글을 공유하기 전에 미리 볼 수 있어요.
-orientation|2|기술|명사|방향/화면 방향/배치 방향|휴대폰을 가로로 돌릴 때 바뀌는 것|The screen orientation changes when you turn the phone.|휴대폰을 돌리면 화면 방향이 바뀌어요.
+orientation|2|기술|명사|방향/화면 방향/배치 방향/화면의 방향/표시 방향|휴대폰을 가로로 돌릴 때 바뀌는 것|The screen orientation changes when you turn the phone.|휴대폰을 돌리면 화면 방향이 바뀌어요.
 orientation|3|학교/직장|명사|오리엔테이션/신입생 안내/입문 교육|새로 온 학생이 학교생활을 소개받는 자리|I met my roommate at orientation.|오리엔테이션에서 룸메이트를 만났어요.
-gesture|2|기술/일상|명사|손동작/제스처/몸짓|말없이 손으로 의사를 전할 때|She made a gesture for me to sit down.|그녀는 제게 앉으라고 손짓했어요.
+gesture|2|기술/일상|명사|손동작/제스처/몸짓/손짓/제스쳐|말없이 손으로 의사를 전할 때|She made a gesture for me to sit down.|그녀는 제게 앉으라고 손짓했어요.
 gesture|3|일상/감정|명사|표시/뜻을 나타내는 행동/성의|작은 선물로 감사의 마음을 전할 때|The flowers were a gesture of thanks.|그 꽃은 감사의 표시였어요.
 gesture|3|일상|동사|손짓하다/몸짓하다|손으로 출구를 가리킬 때|He gestured toward the door.|그는 문 쪽을 가리키며 손짓했어요.
-status|2|기술/쇼핑|명사|상태/상황/현황|주문이 어디까지 처리됐는지 알아볼 때|How can I check my order status?|주문 상태를 어떻게 확인할 수 있나요?
+status|2|기술/쇼핑|명사|상태/상황/현황/진행 상태/처리 상태/진행 상황/주문 상태|주문이 어디까지 처리됐는지 알아볼 때|How can I check my order status?|주문 상태를 어떻게 확인할 수 있나요?
 status|4|사회|명사|지위/신분/위상|사회에서 개인이 차지하는 위치|We should respect people regardless of their social status.|사회적 지위와 상관없이 사람을 존중해야 해요.
-retry|2|기술|명사|재시도/다시 시도|실패한 뒤 한 번 더 해 볼 수 있는 기회|The app allows one retry.|이 앱에서는 한 번 더 시도할 수 있어요.
-retry|2|기술/일상|동사|다시 시도하다/재시도하다|끊긴 연결을 다시 시작할 때|Please retry the download.|다시 다운로드해 주세요.
+retry|2|기술|명사|재시도/다시 시도/재도전/한 번 더 시도|실패한 뒤 한 번 더 해 볼 수 있는 기회|The app allows one retry.|이 앱에서는 한 번 더 시도할 수 있어요.
+retry|2|기술/일상|동사|다시 시도하다/재시도하다/한 번 더 시도하다/재도전하다/다시 해 보다|실패한 다운로드를 한 번 더 해 볼 때|Please retry the download.|다시 다운로드해 주세요.
 server|3|기술|명사|서버/서버 컴퓨터|파일을 보관하고 요청에 응답하는 컴퓨터|The files are on our office server.|파일은 회사 서버에 있어요.
 server|2|음식/직장|명사|식당 직원/종업원/서빙 직원/웨이터/직원/서빙하는 사람/웨이트리스|테이블에서 주문을 받는 사람|Our server brought us some extra plates.|식당 직원이 접시를 몇 개 더 가져다줬어요.
 chip|3|기술|명사|칩/반도체 칩/전자 칩|전자 기기에 들어가는 작은 부품|This phone has a faster chip.|이 휴대폰에는 더 빠른 칩이 들어 있어요.
@@ -115,7 +115,7 @@ startup|3|직장|명사|신생 기업/스타트업/창업 기업|설립한 지 �
 visibility|3|자연/여행|명사|가시성/시야/가시거리|안개 속에 앞이 얼마나 보이는지 말할 때|Heavy fog reduced visibility on the highway.|짙은 안개로 고속도로에서 앞이 잘 보이지 않았어요.
 visibility|3|기술|명사|공개 범위/노출 범위|내 게시물을 볼 수 있는 사람을 정할 때|Where can I change the visibility of my posts?|게시물 공개 범위를 어디서 바꿀 수 있어요?
 row|3|기술/학교|명사|행/가로줄/줄|표에서 가로로 이어진 칸|Add a new row below the totals.|합계 아래에 새 행을 추가해 주세요.|ɹoʊ
-row|2|일상/취미/여행|명사|좌석 줄/열/줄/일렬|극장 좌석에서 앞뒤 위치를 말할 때|We sat in the front row.|우리는 맨 앞줄에 앉았어요.|ɹoʊ
+row|2|일상/취미/여행|명사|좌석 줄/열/줄/일렬/가로줄/좌석의 줄/한 줄|극장 좌석에서 앞뒤 위치를 말할 때|We sat in the front row.|우리는 맨 앞줄에 앉았어요.|ɹoʊ
 row|3|취미/자연|동사|노를 젓다/배를 젓다|작은 배를 타고 호수를 건널 때|Can you row across the lake?|노를 저어 호수 건너편까지 갈 수 있어요?|ɹoʊ
 row|5|감정/일상|명사|말다툼/언쟁/다툼|두 사람이 큰소리로 싸웠을 때|They had a row over money.|그들은 돈 문제로 말다툼을 했어요.|ɹaʊ
 extract|3|기술/직장|동사|추출하다/뽑아내다/뽑다|파일에서 필요한 정보만 가져올 때|Can you extract the names from this list?|이 목록에서 이름만 뽑아 줄 수 있어요?|ɪkˈstɹækt
@@ -162,28 +162,28 @@ reverse|3|여행/일상|동사|후진하다/뒤로 움직이다|차를 뒤로 �
 reverse|3|기술/학교|형용사|반대의/역순의/거꾸로 된|목록의 마지막부터 읽을 때|Read the names in reverse order.|이름을 역순으로 읽으세요.
 reverse|4|일상|명사|정반대/반대/역|예상과 전혀 다른 결과를 이야기할 때|I expected a quiet evening, but the reverse happened.|조용한 저녁을 예상했는데 정반대의 일이 벌어졌어요.
 load|3|기술|명사|하중/무게/적재량|구조물이 견디는 힘|What is the maximum load for this elevator?|이 엘리베이터의 최대 적재량은 얼마인가요?
-load|2|일상|명사|짐/화물/한 짐|한 번에 나르는 물건|We took a load of boxes to the new house.|상자 한 짐을 새집으로 옮겼어요.
-load|2|일상|동사|싣다/짐을 싣다/넣다|차량에 물건을 올릴 때|Can you help me load the truck?|트럭에 짐 싣는 걸 도와줄래요?
+load|2|일상|명사|짐/화물/한 짐/한 번에 나르는 짐/한 차 분량|한 번에 나르는 물건|We took a load of boxes to the new house.|상자 한 짐을 새집으로 옮겼어요.
+load|2|일상|동사|싣다/짐을 싣다/넣다/짐을 올리다/적재하다/짐을 넣다|차량에 물건을 올릴 때|Can you help me load the truck?|트럭에 짐 싣는 걸 도와줄래요?
 load|3|기술|동사|불러오다/로드하다/뜨다|화면에 웹페이지를 표시할 때|The page takes a long time to load.|페이지가 뜨는 데 시간이 오래 걸려요.
 frequency|3|일상|명사|빈도/횟수|같은 일이 얼마나 자주 생기는지 나타낼 때|The app tracks the frequency of your visits.|앱에서 얼마나 자주 방문하는지 기록해요.
 frequency|4|기술|명사|주파수/진동수|라디오에서 방송 신호를 맞출 때|What frequency is the station on?|이 방송국의 주파수가 어떻게 되나요?
-gap|2|일상|명사|틈/틈새/간격|물건 사이에 비어 있는 공간|My key fell through a gap in the floor.|열쇠가 바닥 틈새로 빠졌어요.
+gap|2|일상|명사|틈/틈새/간격/빈틈/벌어진 틈|물건 사이에 비어 있는 공간|My key fell through a gap in the floor.|열쇠가 바닥 틈새로 빠졌어요.
 gap|3|사회|명사|차이/격차/차/간극|두 집단의 소득이나 실력 등을 비교할 때|The pay gap has narrowed.|임금 격차가 줄었어요.
 gap|3|일상|명사|공백/빈 시간/공백기|다음 일정까지 아무 약속이 없는 시간|There's a gap in my schedule after lunch.|점심 먹고 나서 일정이 비어요.
-nickel|2|쇼핑|명사|5센트 동전/오 센트 동전/5센트|미국에서 거스름돈으로 받는 작은 돈|Do you have a nickel?|5센트 동전 하나 있어요?
+nickel|2|쇼핑|명사|5센트 동전/오 센트 동전/5센트/5센트짜리 동전/오센트짜리 동전/니켈 동전|미국에서 1달러의 20분의 1에 해당하는 돈|Do you have a nickel?|5센트 동전 하나 있어요?
 nickel|3|기술|명사|니켈|금속의 한 종류|This alloy contains nickel.|이 합금에는 니켈이 들어 있어요.
-solid|2|학교|명사|고체|얼음처럼 일정한 모양을 유지하는 물질|Ice is a solid.|얼음은 고체예요.
-solid|2|일상|형용사|단단한/딱딱한/견고한|힘을 줘도 쉽게 휘거나 부서지지 않는 성질|The ground was frozen solid.|땅이 꽁꽁 얼어 있었어요.
+solid|2|학교|명사|고체/고체 물질|얼음처럼 일정한 모양을 유지하는 물질|Ice is a solid.|얼음은 고체예요.
+solid|2|일상|형용사|단단한/딱딱한/견고한/튼튼한/단단하다/견고하다/딱딱하다|힘을 줘도 쉽게 휘거나 부서지지 않는 성질|This chair is solid and heavy.|이 의자는 튼튼하고 무거워요.
 solid|3|직장/학교|형용사|탄탄한/확실한/믿을 만한/든든한|자료나 근거가 충분해서 신뢰할 만한 상태|We need solid evidence before we make a decision.|결정을 내리려면 확실한 증거가 필요해요.
-liquid|2|학교|명사|액체/액상 물질|컵에 따른 물의 상태|The liquid in this bottle is clear.|이 병에 든 액체는 투명해요.
+liquid|2|학교|명사|액체/액상 물질/액상/액체 물질|컵에 따른 물의 상태|The liquid in this bottle is clear.|이 병에 든 액체는 투명해요.
 liquid|3|일상|형용사|액체 상태의/액체의/액상의|비누나 세제 등이 흘러내리는 형태일 때|We use liquid soap in the bathroom.|화장실에서는 물비누를 써요.
-base|2|일상|명사|밑부분/밑/받침대/아래쪽/밑면|꽃병이 탁자에 닿는 부분|The lamp has a heavy base.|램프 받침대가 무거워요.
+base|2|일상|명사|밑부분/밑/받침대/아래쪽/밑면/받침/바닥 부분/밑바닥|탁자 위의 조명이 쓰러지지 않도록 지탱하는 부분|The lamp has a heavy base.|이 램프는 받침대가 무거워요.
 base|3|학교/직장|동사|근거를 두다/기초하다/바탕을 두다/기반을 두다|결정이나 판단을 뒷받침하는 자료를 말할 때|What did you base your decision on?|무엇을 근거로 결정했나요?
 base|3|취미|명사|베이스/루|야구에서 주자가 밟는 곳|She ran to first base.|그녀는 1루로 달렸어요.
 base|4|직장/사회|명사|기지/거점/근거지/본거지|탐사대나 단체가 활동의 중심으로 삼는 장소|Our team set up a base near the river.|우리 팀은 강 근처에 거점을 마련했어요.
-strip|2|일상|명사|가늘고 긴 조각/띠/길쭉한 조각|종이를 길게 잘라 놓은 것|Cut a strip of paper for each label.|라벨마다 쓸 종이를 길쭉하게 잘라 주세요.
+strip|2|일상|명사|가늘고 긴 조각/띠/길쭉한 조각/길고 가느다란 조각/얇고 긴 조각/가느다란 띠|종이를 길게 잘라 놓은 것|Cut a strip of paper for each label.|라벨마다 쓸 종이를 길쭉하게 잘라 주세요.
 strip|4|일상|동사|벗겨 내다/벗기다/제거하다/떼어 내다|표면에 붙은 페인트나 벽지를 없앨 때|How do I strip the old paint off this door?|이 문에 칠해진 오래된 페인트를 어떻게 벗겨 내죠?
-foam|2|일상|명사|거품/기포|커피 위나 비눗물 표면에 떠 있는 것|Could I have my latte with less foam?|라테에 거품을 조금만 넣어 주시겠어요?
+foam|2|일상|명사|거품/기포/우유 거품/비누 거품|커피 위나 비눗물 표면에 떠 있는 것|Could I have my latte with less foam?|라테에 거품을 조금만 넣어 주시겠어요?
 foam|3|기술|명사|발포 고무/폼/발포 소재/스펀지|상자 속 물건을 보호하는 푹신한 재료|The case is lined with foam.|케이스 안쪽은 발포 소재로 덧대어져 있어요.
 contraction|3|학교|명사|축약형/줄임형/줄임말|둘 이상의 단어를 아포스트로피로 이어 쓴 말|What's the contraction of "they are"?|‘they are’의 축약형은 뭐예요?
 contraction|4|기술/건강|명사|수축/축소|열을 잃은 재료의 길이가 짧아지거나 근육이 오그라드는 현상|Cooling caused a slight contraction of the metal.|식으면서 금속이 약간 수축했어요.

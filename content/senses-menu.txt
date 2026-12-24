@@ -35,22 +35,22 @@ nonstop|2|여행/일상|부사|쉬지 않고/계속해서/멈추지 않고/끊�
 boil|2|음식|동사|끓이다/가열하다|주전자의 물이 보글보글해질 때까지 열을 가할 때|Boil some water in the kettle.|주전자에 물을 좀 끓이세요.
 boil|2|음식|동사|끓다/끓어오르다|냄비 속의 물에서 기포가 올라올 때|The water is boiling now.|지금 물이 끓고 있어요.
 boil|2|음식|동사|삶다/물에 익히다|달걀이나 감자를 뜨거운 물에 익힐 때|Boil the potatoes until they are soft.|감자가 부드러워질 때까지 삶으세요.
-pitcher|2|음식|명사|물주전자/손잡이가 달린 물병/피처|여럿이 나눠 마시도록 음료를 담는 용기|Could we get a pitcher of water?|물 한 주전자 주시겠어요?
-pitcher|2|취미|명사|투수/야구 투수|야구에서 타자를 향해 공을 던지는 선수|Our pitcher threw a fastball.|우리 팀 투수가 빠른 공을 던졌어요.
+pitcher|2|음식|명사|물주전자/손잡이가 달린 물병/피처/주전자/물병/큰 물병/음료수 주전자|여럿이 나눠 마시도록 음료를 담는 용기|Could we get a pitcher of water?|물 한 주전자 주시겠어요?
+pitcher|2|취미|명사|투수/야구 투수|야구에서 타자를 향해 공을 던지는 선수|Our pitcher threw a fastball.|우리 팀 투수가 직구를 던졌어요.
 batter|3|음식|명사|묽은 반죽/튀김옷/반죽|팬케이크를 부치기 전 그릇에 섞어 둔 재료|Pour the batter into the pan.|팬에 반죽을 부으세요.
 batter|2|취미|명사|타자/야구 타자|야구에서 공을 치려고 기다리는 선수|The next batter hit a home run.|다음 타자가 홈런을 쳤어요.
 drumstick|3|음식|명사|닭다리/닭다리 아랫부분|손에 들고 먹기 좋은 뼈가 붙은 부위|I had a chicken drumstick and some rice.|닭다리 하나에 밥을 좀 먹었어요.
 drumstick|3|취미|명사|북채/드럼 스틱|밴드에서 타악기를 두드릴 때 쓰는 도구|The drummer dropped a drumstick on stage.|드러머가 무대에서 드럼 스틱 하나를 떨어뜨렸어요.
-diner|2|음식/여행|명사|간이식당/미국식 간이식당/다이너|주로 아침이나 간단한 식사를 파는 미국의 가게|We stopped at a diner for breakfast.|우리는 아침을 먹으러 간이식당에 들렀어요.
+diner|2|음식/여행|명사|간이식당/미국식 간이식당/다이너/미국식 식당/작은 식당|주로 아침이나 간단한 식사를 파는 미국의 가게|We stopped at a diner for breakfast.|우리는 아침을 먹으러 간이식당에 들렀어요.
 diner|3|음식|명사|식사하는 손님/손님/식사하는 사람|음식점에 와서 음식을 먹는 사람|Each diner got a bowl of soup.|손님마다 수프 한 그릇씩을 받았어요.
-tin|2|음식/일상|명사|깡통/금속 통/통|과자나 차를 담는 뚜껑 있는 용기|I keep tea in a tin.|저는 금속 통에 차를 보관해요.
+tin|2|음식/일상|명사|깡통/금속 통/통/양철통/틴 케이스|과자나 차를 담는 뚜껑 있는 용기|I keep tea in a tin.|저는 금속 통에 차를 보관해요.
 tin|3|자연/기술|명사|주석/금속 주석|구리와 섞어 청동을 만드는 금속|Bronze contains copper and tin.|청동에는 구리와 주석이 들어 있어요.
 clove|3|음식|명사|마늘 한 쪽/한 쪽/쪽|통마늘을 작게 나눈 한 조각|Crush one clove of garlic.|마늘 한 쪽을 으깨세요.
 clove|4|음식|명사|정향/정향나무 꽃봉오리|향을 내기 위해 쓰는 말린 꽃봉오리|Add a clove to the hot cider.|따뜻한 사과 음료에 정향 하나를 넣으세요.
 pit|3|음식|명사|과일 씨/단단한 씨/씨|복숭아나 아보카도 가운데의 단단한 부분|Remove the pit from the peach.|복숭아에서 씨를 빼세요.
 pit|3|자연|명사|구덩이/구멍/움푹 팬 곳|땅을 깊게 판 자리|We dug a pit in the sand.|우리는 모래에 구덩이를 팠어요.
 bunch|1|음식/자연|명사|송이/다발/묶음/한 송이/한 다발|포도나 꽃처럼 여럿이 붙은 것의 단위|I bought a bunch of grapes.|포도 한 송이를 샀어요.
-bunch|2|일상|명사|무리/여럿/한 무리/많은 수|여러 사람이나 물건을 편하게 가리킬 때|A bunch of friends came over.|친구 여럿이 집에 놀러 왔어요.
+bunch|2|일상|명사|무리/여럿/한 무리/많은 수/여러 명/많은 사람/여러 개|여러 사람이나 물건을 편하게 가리킬 때|A bunch of friends came over.|친구 여럿이 집에 놀러 왔어요.
 kernel|4|음식/자연|명사|알맹이/낟알/알|옥수수에 하나씩 붙어 있는 부분|A kernel of corn fell off the cob.|옥수수 한 알이 이삭에서 떨어졌어요.
 kernel|5|기술|명사|커널/운영 체제의 핵심 부분|컴퓨터의 메모리와 장치를 관리하는 부분|The update includes a new kernel.|이번 업데이트에는 새 커널이 포함돼요.
 kernel|5|사회|명사|핵심/조그마한 요소/알맹이|긴 이야기에서 중요한 작은 부분|There is a kernel of truth in the rumor.|그 소문에도 약간의 진실이 담겨 있어요.
@@ -58,15 +58,15 @@ dice|3|음식|동사|깍둑썰기하다/깍둑썰다/주사위 모양으로 썰�
 dice|2|취미|명사|주사위/주사위 여러 개|보드게임에서 눈이 나오도록 굴리는 물건|Roll the dice again.|주사위를 다시 굴리세요.
 poach|4|음식|동사|끓기 직전의 물에 익히다/수란을 만들다/약한 불로 삶다|달걀 껍데기를 깨고 물에 넣어 조리할 때|Can you show me how to poach an egg?|수란 만드는 법 좀 알려 줄래요?
 poach|4|자연|동사|밀렵하다/불법으로 사냥하다|허가 없이 야생 동물을 잡는 행위|It is illegal to poach deer here.|이곳에서 사슴을 밀렵하는 건 불법이에요.
-starter|2|음식|명사|전채 요리/전채/식전 요리|주요 음식이 나오기 전에 먹는 음식|We shared a salad as a starter.|전채 요리로 샐러드를 나눠 먹었어요.
+starter|2|음식|명사|전채 요리/전채/식전 요리/애피타이저/에피타이저/전채 음식|주요 음식이 나오기 전에 먹는 음식|We shared a salad as a starter.|전채 요리로 샐러드를 나눠 먹었어요.
 starter|3|취미|명사|선발 선수/선발|경기가 시작될 때부터 뛰는 사람|She's a starter on the basketball team.|그녀는 농구팀의 선발 선수예요.
-mixer|2|음식|명사|전동 거품기/반죽기/믹서|재료를 전기로 섞는 주방 기구|Beat the eggs with a hand mixer.|핸드 믹서로 달걀을 푸세요.
+mixer|2|음식|명사|전동 거품기/반죽기/믹서/핸드 믹서/혼합기|재료를 전기로 섞는 주방 기구|Beat the eggs with a hand mixer.|핸드 믹서로 달걀을 푸세요.
 mixer|4|학교/직장|명사|친목 모임/교류 모임/친목 행사|처음 만나는 사람들이 서로 알아가는 자리|I met my roommate at a student mixer.|학생 친목 모임에서 룸메이트를 만났어요.
 steamer|3|음식|명사|찜기/찜통|수증기로 음식을 익히는 조리 기구|Put the dumplings in the steamer.|찜기에 만두를 넣으세요.
 steamer|4|여행|명사|증기선/기선|석탄을 때서 움직이던 배|We crossed the lake on an old steamer.|오래된 증기선을 타고 호수를 건넜어요.
 coaster|3|음식/일상|명사|컵 받침/잔 받침/코스터|탁자에 물자국이 남지 않게 까는 물건|Please put your glass on a coaster.|컵을 받침 위에 올려 주세요.
-coaster|2|취미|명사|롤러코스터/놀이공원의 고속 열차|놀이공원에서 레일을 따라 빠르게 움직이는 탈것|I rode the tallest roller coaster in the park.|공원에서 가장 높은 롤러코스터를 탔어요.
-crisp|2|음식|형용사|아삭한/바삭한/바삭바삭한|한 입 베어 물면 가볍게 부서지는 식감|This apple is crisp and sweet.|이 사과는 아삭하고 달아요.
+coaster|2|취미|명사|롤러코스터/놀이공원의 고속 열차|놀이공원에서 레일을 따라 빠르게 움직이는 탈것|I rode the tallest roller coaster in the park.|놀이공원에서 가장 높은 롤러코스터를 탔어요.
+crisp|2|음식|형용사|아삭한/바삭한/바삭바삭한/아삭아삭한/아삭하다/바삭하다|한 입 베어 물면 가볍게 부서지는 식감|This apple is crisp and sweet.|이 사과는 아삭하고 달아요.
 crisp|3|자연|형용사|상쾌한/시원한/서늘한|공기가 맑고 기분 좋게 쌀쌀할 때|I love the crisp air in October.|10월의 상쾌한 공기가 좋아요.
 crisp|4|기술|형용사|선명한/또렷한/명료한|화면이나 소리가 뚜렷할 때|The new screen shows a crisp image.|새 화면에서는 영상이 선명하게 보여요.
 relish|4|음식|명사|다진 피클 소스/렐리시/피클 소스|핫도그 위에 얹는 잘게 썬 절임 채소 양념|Would you like some relish on your hot dog?|핫도그에 피클 소스를 좀 얹어 드릴까요?

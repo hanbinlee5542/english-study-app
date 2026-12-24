@@ -88,7 +88,7 @@ base-kiss|입맞추다|UNcTIGVThpPPMmTn
 base-joke|농담|uzJi18G6KfOnA2MX
 base-chance|기회|Lx11ot2l00P8RDGk
 base-chance|가능성|mamIAQKUOa0QdIfQ
-base-peace|평화|8A1OkFsgt6INaalL
+base-peace|평화|FEHzW_1moP2rYtDT
 base-trust|믿다|-Eu39iWNzwu5GSXS
 base-scream|비명을 지르다|-fnH9ZiQ93V4zdaC
 base-thank|감사하다|gYYsi6kMtgG748xB
@@ -209,7 +209,7 @@ base-nature|자연|PbcvWXVO_7t4bXvu
 base-environment|환경|5ifsTTiEK5cbQ36D
 base-climate|기후|DXycHTq-PB7AFq5O
 base-sunshine|햇빛|Zd_LBhtdCU1kGdfU
-base-sunlight|햇빛|mD6PJ5Pm5CjsPXB9
+base-sunlight|햇빛|wFbpxyPiGK9832yZ
 base-sunrise|일출|_rl4ONtqZZUEtXbZ
 base-sunset|일몰|XSoGbsRmgDuLp5tq
 base-moonlight|달빛|zKAxVc15V2FHe48-
@@ -255,7 +255,7 @@ base-hen|암탉|UP9skhUHYmnN9TkB
 base-rooster|수탉|E8W0bp0QofPi5xXp
 base-chick|병아리|pDmyRmcHOkt_d680
 base-hamster|햄스터|WjBF088HAIxRMhr8
-base-goldfish|금붕어|i5Kw5WfDXQ1dFyP8
+base-goldfish|금붕어|f8Z2xhJcLLMNHYNd
 base-squirrel|다람쥐|JnOaTOhNPauLtnAV
 base-rat|쥐|4JSOXg5P2EHQBcME
 base-rhinoceros|코뿔소|XHJYu2Bo96WRZ86j

@@ -2,11 +2,11 @@
 @1 학교 명사
 inch 인치;centimeter 센티미터/센티/cm
 @2 학교 명사
-millimeter 밀리미터;cube 정육면체;cone 원뿔;curve 곡선/커브;pyramid 피라미드/각뿔;calculation 계산/산출
+millimeter 밀리미터;cube 정육면체/큐브/주사위 모양/정육면체 모양;cone 원뿔/원추/원뿔 모양/원추형;curve 곡선/커브;pyramid 피라미드/각뿔/피라미드 모양;calculation 계산/산출/계산 결과/셈
 @2 학교 형용사
-triangular 삼각형의/세모난;rectangular 직사각형의/직사각형 모양의
+triangular 삼각형의/세모난/삼각형/삼각형 모양의/세모 모양의/삼각형인;rectangular 직사각형의/직사각형 모양의/직사각형/직사각형인/직사각형 모양
 @2 일상 부사
-halfway 중간까지/절반쯤/도중에
+halfway 중간까지/절반쯤/도중에/중간에/중간쯤에/중간 지점에서/절반까지/반쯤
 @3 학교 형용사
 horizontal 수평의/가로의/가로로 된;diagonal 대각선의/비스듬한;cubic 세제곱의/입방의
 @3 학교 명사
@@ -14,7 +14,7 @@ diameter 지름/직경;radius 반지름/반경;circumference 원주/원의 둘�
 @4 학교 형용사
 perpendicular 수직인/직각을 이루는;cylindrical 원통형의/원기둥 모양의;spherical 구형의/구 모양의/공 모양의
 @2 기술 명사
-gap 틈/틈새/간격;strip 가늘고 긴 조각/띠;strap 끈/띠/어깨끈
+gap 틈/틈새/간격;strip 가늘고 긴 조각/띠;strap 끈/띠/어깨끈/가방 끈/고정 끈/스트랩
 @3 기술 명사
 underside 아랫면/밑면/아래쪽;slit 가늘고 긴 틈/좁은 틈;groove 홈/길게 파인 홈;notch 작은 홈/새김눈/눈금;slant 기울기/경사
 @4 기술 명사
@@ -33,14 +33,14 @@ hollow 속이 빈/텅 빈;pointed 끝이 뾰족한/뾰족한;lightweight 가벼�
 @4 기술 형용사
 intact 온전한/손상되지 않은/그대로인;heatproof 내열성의/열에 강한;fireproof 내화성의/불에 잘 타지 않는;stationary 움직이지 않는/정지한
 @2 기술 명사
-steel 강철/철강/강;aluminum 알루미늄;foil 포일/얇은 금속박/호일;foam 거품/기포
+steel 강철/철강/강;aluminum 알루미늄;foil 포일/얇은 금속박/호일/금속박/알루미늄 포일/알루미늄 호일;foam 거품/기포
 @3 기술 명사
 brass 황동/놋쇠;zinc 아연;nickel 니켈;titanium 티타늄;alloy 합금;mesh 망/그물망;adhesive 접착제
 @4 기술 명사
 resin 수지/진;asphalt 아스팔트;mortar 모르타르/벽돌을 붙이는 반죽;slab 두꺼운 판/석판/널판;debris 잔해/파편/부스러기
 # 건축과 공장
 @2 일상 명사
-ramp 경사로;canal 운하/수로;anchor 닻;base 밑부분/받침대/기초;barrier 장벽/차단막/울타리
+ramp 경사로/비탈길/경사길;canal 운하/수로/인공 수로/물길;anchor 닻;base 밑부분/받침대/기초;barrier 장벽/차단막/울타리/차단벽/차단 장치/분리대/장애물
 @3 일상 명사
 pillar 기둥;overpass 고가 도로/육교;duct 관/배관/통풍관;trench 도랑/참호;moat 해자/성 주위의 도랑
 @3 직장 명사

@@ -4,7 +4,7 @@ chimney|Smoke rose from the chimney.|굴뚝에서 연기가 피어올랐어요.
 mattress|This mattress is a little too firm for me.|저한테는 이 매트리스가 조금 딱딱해요.|단단한 매트리스는 firm, 푹신한 매트리스는 soft로 표현해요.
 condo|My aunt owns a condo near the beach.|이모는 해변 근처에 아파트 한 채를 가지고 계세요.|condominium을 줄인 말이에요. 미국에서는 건물 안에서 각 가구가 따로 소유하는 집을 주로 가리켜요.
 townhouse|We live in a townhouse with a small yard.|우리는 작은 마당이 있는 연립 주택에 살아요.
-loft|We turned the loft into a reading space.|다락을 책 읽는 공간으로 꾸몄어요.
+loft|We turned the loft into a reading space.|우리는 다락을 독서 공간으로 바꿨어요.
 housemate|My housemate and I take turns taking out the trash.|같이 사는 친구와 저는 번갈아 가며 쓰레기를 내다 버려요.|방은 따로 쓰더라도 한집에 살면 housemate라고 할 수 있어요.
 homeowner|The homeowner showed us around the kitchen.|집주인이 우리에게 주방을 구경시켜 줬어요.|homeowner는 집을 소유한 사람이고 landlord는 집을 임대하는 사람이에요.
 landlady|Our landlady lives upstairs.|여성 집주인이 위층에 사세요.|여성 집주인을 가리키는 말이에요. 성별을 구분하지 않고 landlord라고도 해요.
@@ -30,7 +30,7 @@ declutter|I spent the weekend trying to declutter my closet.|주말 내내 옷�
 cozy|The warm lights make this room feel cozy.|따뜻한 조명 덕분에 이 방이 아늑하게 느껴져요.
 spacious|The kitchen is more spacious than I expected.|주방이 생각보다 넓어요.
 roomy|The closet is roomy enough for both of us.|옷장이 우리 둘이 쓰기에 충분히 넓어요.|방뿐 아니라 옷이나 차 안처럼 공간에 여유가 있을 때도 써요.
-unfurnished|Is the apartment furnished or unfurnished?|이 집은 가구가 딸려 있나요, 비어 있나요?|입주할 때 가구가 제공되지 않는 집을 설명해요.
+unfurnished|Is the apartment furnished or unfurnished?|이 아파트에는 가구가 딸려 있나요, 없나요?|입주할 때 가구가 제공되지 않는 집을 설명해요.
 spotless|The kitchen was spotless when we moved in.|우리가 이사 왔을 때 주방은 아주 깨끗했어요.
 cluttered|My desk gets cluttered so quickly.|제 책상은 금세 어질러져요.
 soundproof|The studio walls are soundproof.|스튜디오 벽은 방음이 돼요.
@@ -42,13 +42,13 @@ walkway|A covered walkway connects the two buildings.|지붕이 있는 통로가
 stairway|The stairway leads to the roof.|그 계단은 옥상으로 이어져요.
 railing|Hold on to the railing as you go down.|내려갈 때 난간을 잡으세요.
 courtyard|There's a small fountain in the courtyard.|안뜰에 작은 분수가 있어요.
-cellar|They store jars of jam in the cellar.|그들은 지하 저장실에 잼을 병에 담아 보관해요.|지하 공간 중 물건을 보관하는 용도를 강조할 때 써요.
+cellar|They store jars of jam in the cellar.|그들은 잼이 든 병들을 지하 저장실에 보관해요.|지하 공간 중 물건을 보관하는 용도를 강조할 때 써요.
 entryway|Please leave your shoes in the entryway.|신발은 현관에 벗어 두세요.
 doorframe|He bumped his head on the doorframe.|그는 문틀에 머리를 부딪쳤어요.
 doorknob|I turned the doorknob, but the door wouldn't open.|문손잡이를 돌렸는데 문이 열리지 않았어요.
 knob|Turn the knob to the left.|손잡이를 왼쪽으로 돌리세요.
 padlock|I put a padlock on the shed door.|창고 문에 자물쇠를 달았어요.
-doormat|Please wipe your feet on the doormat.|현관 매트에 신발을 털고 들어오세요.
+doormat|Please wipe your feet on the doormat.|현관 매트에 신발 밑창을 닦고 들어오세요.
 lantern|We hung a lantern outside the tent.|텐트 바깥에 랜턴을 달았어요.
 lampshade|The new lampshade softens the light.|새 전등갓이 빛을 부드럽게 해 줘요.
 veranda|We sat on the veranda and watched the rain.|우리는 베란다에 앉아 비가 내리는 걸 구경했어요.|집 바깥을 따라 지붕을 씌운 공간을 가리켜요.
@@ -74,7 +74,7 @@ downspout|Water poured out of the downspout.|빗물 선홈통에서 물이 쏟�
 rafter|A bird built a nest on a rafter in the barn.|새 한 마리가 헛간 서까래에 둥지를 틀었어요.
 conservatory|We grow lemons in the conservatory.|우리는 유리 온실에서 레몬을 키워요.
 pavement|The pavement is still wet from the rain.|비가 와서 포장된 길이 아직 젖어 있어요.|미국에서는 포장된 도로나 바닥을, 영국에서는 흔히 인도를 가리켜요.
-bookend|A heavy bookend keeps the books upright.|무게가 나가는 책 받침 덕분에 책들이 똑바로 서 있어요.
+bookend|A heavy bookend keeps the books upright.|무거운 책 지지대가 책이 쓰러지지 않게 받쳐 줘요.
 pillowcase|Can I get a clean pillowcase?|깨끗한 베갯잇 하나 받을 수 있을까요?
 bedding|Does the rental include bedding?|이 숙소에 침구도 제공되나요?|이불과 시트처럼 침대에서 쓰는 물건을 한데 묶어 부르는 말이에요.
 comforter|I need a thicker comforter for winter.|겨울에 쓸 더 두꺼운 이불이 필요해요.
@@ -84,7 +84,7 @@ quilt|My grandmother made this quilt by hand.|이 누비이불은 할머니가 �
 washcloth|There's a clean washcloth by the sink.|세면대 옆에 깨끗한 세수 수건이 있어요.
 nightstand|I left my glasses on the nightstand.|안경을 침대 옆 탁자에 두고 왔어요.
 recliner|My dad likes to read in his recliner.|아빠는 등받이가 젖혀지는 의자에 앉아 책 읽기를 좋아하세요.
-bunk|Do you want the top bunk or the bottom bunk?|이층 침대 위에서 잘래, 아래에서 잘래?
+bunk|Do you want the top bunk or the bottom bunk?|이층 침대 위 칸에서 자고 싶어요, 아래 칸에서 자고 싶어요?
 headboard|I propped a pillow against the headboard.|침대 머리판에 베개를 기대 놓았어요.
 bedspread|The blue bedspread matches the curtains.|파란 침대보가 커튼과 잘 어울려요.
 duvet|I washed the duvet cover this morning.|오늘 아침에 이불 커버를 빨았어요.|duvet cover는 두툼한 이불을 넣어 쓰는 커버예요. 끝의 t는 소리 내지 않아요.
@@ -98,9 +98,9 @@ razor|I need a new blade for my razor.|면도기에 쓸 새 면도날이 필요�
 detergent|We're almost out of laundry detergent.|세탁 세제가 거의 다 떨어졌어요.
 bleach|These towels smell like bleach.|이 수건들에서 표백제 냄새가 나요.
 softener|Do you use fabric softener on towels?|수건을 빨 때 섬유 유연제를 쓰세요?
-clothesline|The sheets are drying on the clothesline.|시트가 빨랫줄에 널려 말라 가고 있어요.
+clothesline|The sheets are drying on the clothesline.|빨랫줄에 널어 둔 시트가 마르고 있어요.
 clothespin|One clothespin fell into the grass.|빨래집게 하나가 풀밭에 떨어졌어요.
-duster|I used a long duster to reach the top shelf.|맨 위 선반까지 닿도록 긴 먼지떨이를 썼어요.
+duster|I used a long duster to reach the top shelf.|맨 위 선반까지 닿게 하려고 긴 먼지떨이를 썼어요.
 bidet|Does this bathroom have a bidet?|이 욕실에는 비데가 있나요?|끝의 t를 소리 내지 않고 두 번째 음절에 힘을 줘요.
 plunger|Is there a plunger in the bathroom?|욕실에 뚫어뻥이 있나요?
 dumpster|The dumpster is behind the building.|대형 쓰레기통은 건물 뒤에 있어요.

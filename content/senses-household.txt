@@ -53,7 +53,7 @@ deposit|5|자연|명사|퇴적물/광상/매장층|흙이나 광물이 한곳에
 listing|3|일상|명사|매물 정보/매물/부동산 매물/매물 광고|집을 구할 때 확인하는 사진과 가격 안내|The listing says the apartment has a balcony.|매물 정보에는 아파트에 발코니가 있다고 나와요.
 listing|3|직장|명사|채용 공고/구인 광고/구인 공고|회사에서 직원을 뽑는다고 알리는 글|I found your job listing online.|온라인에서 귀사의 채용 공고를 봤어요.
 unit|3|일상|명사|한 세대/한 가구/주거 공간/한 호|아파트에서 문을 따로 쓰는 독립된 공간|Is the upstairs unit still available?|위층 집은 아직 비어 있나요?
-unit|2|학교|명사|단원/과|교과서에서 한 주제로 묶인 부분|We'll start the next unit on Friday.|금요일에 다음 단원을 시작할 거예요.
+unit|2|학교|명사|단원/과/학습 단원/학습 단위|교과서에서 한 주제로 묶인 부분|We'll start the next unit on Friday.|금요일에 다음 단원을 시작할 거예요.
 unit|3|학교/기술|명사|단위/측정 단위|길이나 무게 등을 잴 때 기준이 되는 양|A meter is a unit of length.|미터는 길이의 단위예요.
 unit|4|직장|명사|부서/팀/조직 단위|회사 안에서 한 가지 업무를 맡은 조직|She leads our research unit.|그녀는 우리 연구 부서를 이끌어요.
 beam|4|일상|명사|들보/대들보/보|건물 구조에서 가로로 놓여 무게를 받치는 목재|A wooden beam supports the roof.|나무 들보가 지붕을 받치고 있어요.
@@ -61,10 +61,10 @@ beam|3|자연/기술|명사|빛줄기/광선/한 줄기 빛|한 방향으로 뻗
 beam|4|감정|동사|활짝 웃다/밝게 웃다/환하게 웃다|기쁜 마음이 얼굴에 드러날 때|She beamed with pride.|그녀는 뿌듯한 마음에 활짝 웃었어요.
 lobby|1|일상/여행|명사|로비/현관 홀|호텔 입구에서 사람을 기다리는 장소|I'll meet you in the lobby.|로비에서 만나요.
 lobby|5|사회|동사|로비하다/영향력을 행사하다/청원 활동을 하다|정책을 바꾸기 위해 결정권자를 설득할 때|Residents plan to lobby for safer streets.|주민들은 더 안전한 거리를 만들도록 관계자들을 설득할 계획이에요.
-deck|2|일상|명사|야외 나무 바닥/데크/야외 테라스|집 뒤에 나무판으로 만든 휴식 공간|We had breakfast on the back deck.|우리는 집 뒤 데크에서 아침을 먹었어요.
+deck|2|일상|명사|야외 나무 바닥/데크/야외 테라스/나무 데크/나무 바닥/목재 데크|집 뒤에 나무판으로 만든 휴식 공간|We had breakfast on the back deck.|우리는 집 뒤 데크에서 아침을 먹었어요.
 deck|3|여행|명사|갑판|배에서 바깥 공기를 쐴 수 있는 곳|Passengers watched the sunset from the upper deck.|승객들이 위쪽 갑판에서 해가 지는 모습을 바라봤어요.
 deck|3|취미|명사|카드 한 벌/한 벌/카드 한 묶음|여럿이 게임할 때 섞어서 나누는 세트|Bring a deck of cards.|카드 한 벌 가져오세요.
-hamper|2|일상|명사|빨래 바구니/세탁물 바구니|더러워진 옷을 모아 두는 곳|Put your socks in the hamper.|양말은 빨래 바구니에 넣어.
+hamper|2|일상|명사|빨래 바구니/세탁물 바구니/빨래통/세탁 바구니/빨랫감 바구니|더러워진 옷을 모아 두는 곳|Put your socks in the hamper.|양말은 빨래 바구니에 넣으세요.
 hamper|4|직장/사회|동사|방해하다/지장을 주다/저해하다|어떤 일을 제때 진행하기 어렵게 만들 때|Heavy snow could hamper deliveries.|폭설로 배송에 지장이 생길 수 있어요.
 drill|3|일상/기술|명사|드릴/전동 드릴/구멍 뚫는 공구|벽이나 판자에 구멍을 낼 때 쓰는 도구|Can I borrow your drill?|드릴 좀 빌릴 수 있을까요?
 drill|3|학교/직장|명사|훈련/반복 연습/연습|비상 상황을 가정해 대처 방법을 익힐 때|We had a fire drill at school.|학교에서 소방 훈련을 했어요.
@@ -73,7 +73,7 @@ rusty|3|일상|형용사|녹슨/녹이 슨|오래된 금속 표면이 갈색으�
 rusty|3|학교/취미|형용사|실력이 녹슨/서툴러진/감이 떨어진/예전 같지 않은|한동안 연습을 하지 못해 예전만큼 잘 안 될 때|My English is a little rusty.|영어를 한동안 안 썼더니 감이 좀 떨어졌어요.
 vanity|3|일상|명사|세면대 수납장/화장대|세면대 아래나 거울 앞에 놓는 가구|We keep spare towels in the bathroom vanity.|욕실 세면대 수납장에 여분의 수건을 보관해요.
 vanity|5|감정|명사|허영심/허영/자만심|겉으로 보이는 모습에 지나치게 신경 쓰는 마음|He bought the watch out of vanity.|그는 허영심에 그 시계를 샀어요.
-beep|2|일상/기술|명사|삐 소리/신호음/전자음|기기에서 짧게 한 번 나는 소리|I heard a beep from the kitchen.|주방에서 삐 소리가 났어요.
-beep|2|일상/기술|동사|삐 소리가 나다/삐 소리를 내다/삐삐 울리다/삑 소리가 나다|전자 기기가 소리로 작동 상태를 알릴 때|The timer will beep when it's ready.|준비되면 타이머에서 삐 소리가 날 거예요.
+beep|2|일상/기술|명사|삐 소리/신호음/전자음/삑 소리/삐 하는 소리/삐삐 소리|기기에서 짧게 한 번 나는 소리|I heard a beep from the kitchen.|주방에서 삐 소리가 들렸어요.
+beep|2|일상/기술|동사|삐 소리가 나다/삐 소리를 내다/삐삐 울리다/삑 소리가 나다/삑 소리를 내다/삐 하고 울리다/삐 소리를 울리다/신호음이 울리다|전자 기기가 소리로 작동 상태를 알릴 때|The timer will beep in five minutes.|5분 후에 타이머에서 삐 소리가 날 거예요.
 draft|3|일상|명사|외풍/틈새바람/샛바람|문이나 창문 틈으로 들어오는 차가운 공기|I can feel a draft by the window.|창가에 외풍이 느껴져요.
 heat|2|일상|명사|난방/난방비|집 안의 온도를 올리거나 그 비용을 낼 때|Does the rent include heat?|월세에 난방비가 포함돼요?

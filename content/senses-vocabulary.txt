@@ -32,13 +32,13 @@ official|2|직장/사회|형용사|공식적인/공식의/공식적이다|기관
 initial|2|학교|형용사|처음의/초기의/첫/최초의/초반의/처음|일이나 절차가 막 시작된 시기|Our initial plan was to work in pairs.|처음 계획은 두 명씩 짝을 지어 활동하는 것이었어요.
 witness|3|사회|명사|목격자/증인|어떤 사건을 직접 본 사람|I was the only witness to the accident.|제가 그 사고의 유일한 목격자였어요.
 crunch|6|직장|명사|위기/압박/부족 사태|기한이나 자금이 빠듯해지는 상황|A sudden cash crunch forced the store to close.|갑자기 자금난이 닥쳐 가게가 문을 닫아야 했어요.
-anchor|2|일상|명사|닻|배가 떠내려가지 않도록 물속에 내리는 쇳덩이|The boat dropped anchor near the island.|배가 섬 근처에 닻을 내렸어요.
-curve|2|학교|명사|곡선/커브|길이나 그래프가 휘어 있는 부분|There's a sharp curve ahead.|앞에 급커브가 있어요.
+anchor|2|일상|명사|닻/배의 닻|배가 떠내려가지 않도록 물속에 내리는 쇳덩이|The boat dropped anchor near the island.|배가 섬 근처에 닻을 내렸어요.
+curve|2|학교|명사|곡선/커브/굽은 길/굽이/굽은 부분|길이나 그래프가 휘어 있는 부분|There's a sharp curve ahead.|앞에 급커브가 있어요.
 narrow|2|여행/자연|형용사|좁은/좁다|양쪽 끝 사이의 폭이 작을 때|The sidewalk is too narrow for a stroller.|유모차가 지나가기엔 인도가 너무 좁아요.
 line|1|일상|명사|줄을 선 사람들/줄/대기 줄/행렬|차례를 기다리는 사람들을 가리킬 때|Is this the line for tickets?|여기가 표 사는 줄인가요?
 line|2|취미|명사|한 줄/글 한 줄/행/가사 한 줄/구절/한 행|시의 맨 앞부분을 외우는 상황|I forgot the first line of the poem.|시의 첫 줄을 잊어버렸어요.
 line|4|일상|동사|안을 대다/덧대다/안감을 대다/안에 깔다|옷이나 용기의 안쪽을 다른 소재로 덮을 때|Line the pan with paper.|팬 안에 종이를 깔아 주세요.
-stack|2|일상|동사|쌓다/포개다/쌓아 올리다|물건을 위로 차곡차곡 놓는 동작|Stack the empty plates here.|빈 접시는 여기 포개 주세요.
+stack|2|일상|동사|쌓다/포개다/쌓아 올리다/겹쳐 쌓다/차곡차곡 쌓다/쌓아 놓다|물건을 위로 차곡차곡 놓는 동작|Stack the empty plates here.|빈 접시는 여기 포개 주세요.
 gain|3|일상|동사|얻다/얻게 되다/쌓다/얻어 내다|사람들의 관심이나 신뢰를 받게 될 때|The new app gained popularity on campus.|새 앱이 학교에서 인기를 얻었어요.
 gain|3|건강|동사|늘다/찌다/늘리다/증가하다|몸무게가 바뀌는 모습을 말할 때|The puppy gained two pounds last month.|강아지는 지난달에 몸무게가 2파운드 늘었어요.
 tutor|3|학교|동사|개인 지도를 하다/과외를 하다/개별 지도하다/가르치다|학생을 일대일로 도와주는 활동|I tutor my neighbor in math.|이웃에게 수학 과외를 해요.
@@ -66,9 +66,9 @@ fifties|2|일상|명사|50대/오십 대|사람의 나이를 열 살 단위로 �
 fifties|3|사회|명사|50년대/오십 년대|한 세기 안에서 어느 시기인지 말할 때|This radio is from the fifties.|이 라디오는 50년대에 나온 거예요.
 sixties|2|일상|명사|60대/육십 대|사람의 나이를 열 살 단위로 말할 때|My parents are both in their sixties.|부모님은 두 분 다 60대세요.
 sixties|3|사회|명사|60년대/육십 년대|한 세기 안에서 어느 시기인지 말할 때|My dad collects records from the sixties.|아빠는 60년대 음반을 모으세요.
-seventies|2|일상|명사|70대/칠십 대|사람의 나이를 열 살 단위로 말할 때|She still runs races in her seventies.|그녀는 70대인 지금도 달리기 대회에 나가요.
+seventies|2|일상|명사|70대/칠십 대|사람의 나이를 열 살 단위로 말할 때|She still runs races in her seventies.|그녀는 70대인 지금도 달리기 대회에 참가해요.
 seventies|3|사회|명사|70년대/칠십 년대|한 세기 안에서 어느 시기인지 말할 때|They opened their first store in the early seventies.|그들은 70년대 초반에 첫 가게를 열었어요.
-eighties|2|일상|명사|80대/팔십 대|사람의 나이를 열 살 단위로 말할 때|My neighbor is in his late eighties.|이웃 할아버지는 80대 후반이세요.
+eighties|2|일상|명사|80대/팔십 대|사람의 나이를 열 살 단위로 말할 때|My neighbor is in his late eighties.|이웃 어르신은 80대 후반이세요.
 eighties|3|사회|명사|80년대/팔십 년대|한 세기 안에서 어느 시기인지 말할 때|I love music from the eighties.|저는 80년대 음악을 좋아해요.
 nineties|2|일상|명사|90대/구십 대|사람의 나이를 열 살 단위로 말할 때|My grandmother lived well into her nineties.|할머니는 아흔을 훌쩍 넘겨 사셨어요.
 nineties|3|사회|명사|90년대/구십 년대|한 세기 안에서 어느 시기인지 말할 때|I grew up in the nineties.|저는 90년대에 자랐어요.
@@ -86,37 +86,37 @@ high|3|자연|명사|최고 기온/최고 온도|날씨 예보에서 하루 중 
 low|3|자연|명사|최저 기온/최저 온도|날씨 예보에서 하루 중 가장 추울 때의 온도|Tonight's low will be forty degrees.|오늘 밤 최저 기온은 화씨 40도일 거예요.
 high|2|일상/자연|부사|높이/높게|하늘 쪽으로 멀리 올라가는 모습|The bird flew high above the trees.|새가 나무 위로 높이 날았어요.
 low|2|일상/자연|부사|낮게/낮은 곳에|새가 지면과 가까운 곳을 나는 모습|The bird flew low over the water.|새가 수면 위로 낮게 날았어요.
-aboard|2|여행|부사|탑승하여/타고/배 안에/기내에/차 안에|교통수단에 올라 승객이 된 상황|The cabin crew welcomed us aboard.|승무원들이 우리를 기내에서 반갑게 맞아 줬어요.
+aboard|2|여행|부사|탑승하여/타고/배 안에/기내에/차 안에/탑승한/탑승한 채로/선상에/배에 타고/비행기에 타고|교통수단에 올라 승객이 된 상황|The cabin crew welcomed us aboard.|승무원들이 우리를 기내에서 반갑게 맞아 줬어요.
 aboard|3|여행|전치사|~에 타고/~에 탑승하여/~을 타고/~에 승선하여|이동할 때 이용하는 교통수단을 바로 뒤에 붙이는 말|There were fifty passengers aboard the ship.|배에는 승객 쉰 명이 타고 있었어요.
-brake|2|여행|명사|브레이크/제동 장치|자동차를 멈추기 위해 점검하는 부품|A mechanic will check the brakes.|정비사가 브레이크를 점검할 거예요.
+brake|2|여행|명사|브레이크/제동 장치/제동기|자동차를 멈추기 위해 점검하는 부품|A mechanic will check the brakes.|정비사가 브레이크를 점검할 거예요.
 brake|3|여행|동사|브레이크를 밟다/제동을 걸다/브레이크를 걸다|자동차를 몰다가 속도를 줄이는 동작|I had to brake suddenly.|갑자기 브레이크를 밟아야 했어요.
-gear|2|여행|명사|기어/변속 장치|운전하면서 속도에 맞춰 바꾸는 것|Press the clutch before you change gears.|기어를 바꾸기 전에 클러치를 밟으세요.
+gear|2|여행|명사|기어/변속 장치/변속 기어|운전하면서 속도에 맞춰 바꾸는 것|Press the clutch before you change gears.|기어를 바꾸기 전에 클러치를 밟으세요.
 gear|3|취미/여행|명사|장비/용품/도구|야외 활동에 필요한 물건을 통틀어 부르는 말|Where do you keep your camping gear?|캠핑 장비는 어디에 보관해요?
 via|3|여행|전치사|~을 경유하여/~을 거쳐/~를 경유해/~을 경유해|목적지까지 가는 도중에 들르는 곳을 나타낼 때|We flew to Rome via London.|우리는 런던을 거쳐 로마로 갔어요.
 via|3|기술/직장|전치사|~을 통해/~를 통해/~으로/~로/~을 이용해|연결하거나 전달하는 방법을 소개할 때|I connected my headphones via Bluetooth.|블루투스로 헤드폰을 연결했어요.
-fairly|2|일상|부사|꽤/상당히/제법/비교적|정도가 어느 정도인지 형용사 앞에서 설명할 때|The test was fairly easy.|시험은 꽤 쉬웠어요.
+fairly|2|일상|부사|꽤/상당히/제법/비교적/어느 정도/꽤나/어지간히|시험이 쉬운 편이었다고 말할 때|The test was fairly easy.|시험은 꽤 쉬웠어요.
 fairly|3|직장/사회|부사|공정하게/공평하게/정당하게|사람을 차별하지 않고 대하거나 몫을 나누는 방식|We need to allocate funds fairly.|우리는 자금을 공정하게 배분해야 해요.
-aim|2|일상/사회|동사|목표로 하다/~하려고 하다/~하는 것을 목표로 하다|달성하려는 결과를 동사로 설명할 때|The program aims to promote healthy eating.|이 프로그램은 건강한 식습관을 장려하는 데 목표를 두고 있어요.
+aim|2|일상/사회|동사|목표로 하다/~하려고 하다/~하는 것을 목표로 하다/목표하다/목표로 삼다/하려고 하다|이 프로그램이 이루려는 일을 설명할 때|The program aims to promote healthy eating.|이 프로그램은 건강한 식습관을 장려하는 것을 목표로 해요.
 aim|2|직장/학교|명사|목표/목적/의도|계획을 세울 때 정하는 도달점|Our main aim is to save time.|우리의 주요 목표는 시간을 절약하는 거예요.
 aim|3|취미|동사|겨누다/조준하다/겨냥하다|화살을 쏘려는 방향에 맞추는 동작|Aim the arrow at the target.|과녁을 향해 화살을 겨누세요.
 stuff|1|일상|명사|물건/것들/짐/물건들|여러 소지품을 한꺼번에 가리키는 편한 표현|Where should I put my stuff?|제 짐을 어디에 두면 될까요?
 stuff|3|일상/자연|동사|잔뜩 채우다/쑤셔 넣다/채워 넣다/가득 채우다|좁은 곳에 무언가를 많이 밀어 넣는 동작|The chipmunk stuffed its cheeks with seeds.|다람쥐가 볼에 씨앗을 잔뜩 채워 넣었어요.
-lap|2|일상|명사|무릎/무릎 위/넓적다리 위|앉은 사람이 고양이를 올려놓을 수 있는 신체 부위|The cat jumped onto my lap.|고양이가 제 무릎 위로 뛰어올랐어요.
-lap|2|취미|명사|한 바퀴/바퀴/한 바퀴 돌기|경기장을 도는 거리를 세는 단위|We ran two laps around the track.|우리는 운동장을 두 바퀴 돌았어요.
-hood|2|쇼핑/일상|명사|후드/옷에 달린 모자/모자|비가 올 때 겉옷에 붙은 부분을 머리에 쓰는 상황|This jacket has a hood.|이 재킷에는 후드가 달려 있어요.
+lap|2|일상|명사|무릎/무릎 위/넓적다리 위/무릎 위쪽/허벅지 위|앉은 사람이 고양이를 올려놓을 수 있는 신체 부위|The cat jumped onto my lap.|고양이가 제 무릎 위로 뛰어올랐어요.
+lap|2|취미|명사|한 바퀴/바퀴/한 바퀴 돌기/트랙 한 바퀴|경기장을 도는 거리를 세는 단위|We ran two laps around the track.|우리는 트랙을 두 바퀴 달렸어요.
+hood|2|쇼핑/일상|명사|후드/옷에 달린 모자/모자/옷에 붙은 모자/두건|비가 올 때 겉옷에 붙은 부분을 머리에 쓰는 상황|This jacket has a hood.|이 재킷에는 후드가 달려 있어요.
 hood|3|여행|명사|보닛/자동차 보닛/후드/엔진 덮개|차량 앞에서 엔진을 확인할 때 여는 부분|The mechanic opened the hood.|정비사가 보닛을 열었어요.
-action|2|일상|명사|행동/행위/행실|어떤 사람이 실제로 하는 일|His actions show his true character.|그의 행동을 보면 진짜 성격을 알 수 있어요.
-action|2|사회/직장|명사|조치/대응/대책|문제를 해결하기 위해 취하는 수단|We need to take action now.|지금 바로 조치를 취해야 해요.
-tank|2|자연|명사|수조/어항|관상용 물고기를 기르는 곳|There are two goldfish in the tank.|어항에 금붕어 두 마리가 있어요.
-tank|2|여행/기술|명사|탱크/저장 탱크/저장통/연료통|액체나 기체를 넣어 보관하는 용기|The gas tank is almost empty.|연료통이 거의 비었어요.
+action|2|일상|명사|행동/행위/행실/행동거지|어떤 사람이 실제로 하는 일|His actions show his true character.|그의 행동을 보면 진짜 성격을 알 수 있어요.
+action|2|사회/직장|명사|조치/대응/대책/조처/해결 조치|문제를 해결하기 위해 취하는 수단|We need to take action now.|지금 바로 조치를 취해야 해요.
+tank|2|자연|명사|수조/어항/물고기 수조/물고기 어항|관상용 물고기를 기르는 곳|There are two goldfish in the tank.|어항에 금붕어 두 마리가 있어요.
+tank|2|여행/기술|명사|탱크/저장 탱크/저장통/연료통/연료 탱크/저장 용기/기름통|액체나 기체를 넣어 보관하는 용기|The gas tank is almost empty.|연료통이 거의 비었어요.
 tank|3|사회|명사|전차/탱크|무한궤도로 움직이는 무장 차량|The museum has an old army tank.|박물관에는 오래된 군용 전차가 있어요.
 reflection|3|자연/일상|명사|비친 모습/반사된 모습/반사/반사된 상|거울이나 물 위에서 자기 얼굴을 볼 때|The dog growled at its reflection in the mirror.|개가 거울에 비친 자기 모습을 보고 으르렁거렸어요.
 reflection|4|감정/학교|명사|성찰/숙고/곰곰이 생각함/반성|결정을 앞두고 깊이 되돌아보는 일|After some reflection, I changed my mind.|곰곰이 생각해 보고 마음을 바꿨어요.
 spray|3|일상|명사|분무제/스프레이/분사제|병에 담아 뿌려 쓰는 제품|Is that spray an insecticide?|저 스프레이는 살충제인가요?
-spray|2|일상/자연|동사|뿌리다/분사하다/분무하다|액체를 작은 방울로 흩어지게 하는 동작|Spray a little water on the leaves.|잎에 물을 조금 뿌려 주세요.
+spray|2|일상/자연|동사|뿌리다/분사하다/분무하다/분무기로 뿌리다/흩뿌리다|액체를 작은 방울로 흩어지게 하는 동작|Spray a little water on the leaves.|잎에 물을 조금 뿌려 주세요.
 snap|3|일상/자연|동사|뚝 부러지다/똑 부러지다/부러뜨리다/부러지다/끊어지다|나뭇가지나 줄이 둘로 갈라질 때|I heard a twig snap behind me.|뒤에서 나뭇가지가 뚝 부러지는 소리가 났어요.
 snap|3|취미|동사|재빨리 찍다/사진을 찍다/찍다|카메라로 한 장면을 빠르게 남길 때|I snapped a photo of the sunset.|일몰 사진을 얼른 한 장 찍었어요.
-paddle|2|취미/자연|동사|물을 젓다/노를 젓다/헤엄치다/물장구를 치다|물 위에서 발이나 도구로 앞으로 나아갈 때|The duck paddled with its webbed feet.|오리가 물갈퀴가 달린 발로 물을 저었어요.
+paddle|2|취미/자연|동사|물을 젓다/노를 젓다/헤엄치다/물장구를 치다/노젓다/물살을 젓다/패들을 젓다|물 위에서 발이나 도구로 앞으로 나아갈 때|The duck paddled with its webbed feet.|오리가 물갈퀴로 물을 저었어요.
 paddle|3|취미|명사|노/패들|두 손에 쥐고 카누를 움직이는 도구|He dropped his paddle in the water.|그는 물에 노를 떨어뜨렸어요.
 streak|3|자연|동사|쏜살같이 지나가다/번개처럼 스쳐 가다/쏜살같이 가다/빠르게 지나가다|아주 빠른 속도로 시야를 가로지르는 움직임|I saw a bright meteor streak across the sky.|밝은 유성 하나가 하늘을 가로질러 쏜살같이 지나가는 걸 봤어요.
 streak|3|자연/일상|명사|줄무늬/줄/가닥|다른 색이 가늘고 길게 난 자국|She has a streak of gray in her hair.|그녀의 머리 한쪽에 흰머리가 한 줄 나 있어요.
@@ -125,7 +125,7 @@ plus|1|학교|명사|더하기 기호/플러스 기호/더하기/플러스|덧�
 plus|1|학교|전치사|더하기/~을 더한/플러스|두 수의 합을 말로 읽을 때|Two plus three is five.|2 더하기 3은 5예요.
 minus|1|학교|명사|빼기 기호/마이너스 기호/빼기/마이너스|뺄셈에서 두 수 사이에 쓰는 부호|You forgot the minus sign.|빼기 기호를 빠뜨렸어요.
 minus|1|학교|전치사|빼기/~을 뺀/마이너스|어떤 수에서 다른 수를 덜어 낼 때|Five minus two is three.|5 빼기 2는 3이에요.
-minus|2|자연|형용사|영하의/영하/마이너스의|기온이 0도 아래인 경우|It was minus five degrees this morning.|오늘 아침 기온은 영하 5도였어요.
+minus|2|자연|형용사|영하의/영하/마이너스의/마이너스/영하인|기온이 0도 아래인 경우|It was minus five degrees this morning.|오늘 아침 기온은 영하 5도였어요.
 french|1|학교|명사|프랑스어/불어/프랑스 말|파리에서 일상적으로 사용하는 언어|Do you speak French?|프랑스어를 하세요?
 french|1|학교/여행|형용사|프랑스의/프랑스식의/프랑스 사람의/프랑스어의|파리가 수도인 나라와 관련된 것을 꾸밀 때|She speaks English with a French accent.|그녀는 프랑스 억양으로 영어를 해요.
 spanish|1|학교|명사|스페인어/서반아어|마드리드와 멕시코시티에서 쓰는 언어|Does your brother speak Spanish?|형은 스페인어를 할 줄 아나요?
@@ -229,7 +229,7 @@ draw|2|취미|명사|무승부/동점/비김|양쪽 점수가 같아서 승자�
 draw|3|일상|동사|끌다/끌어모으다/불러일으키다|사람들의 시선이나 관심을 모으는 동작|The show will draw a large crowd.|그 공연에는 관객이 많이 올 거예요.
 name|2|일상|동사|이름을 짓다/이름을 붙이다/이름 짓다/이름 붙이다/명명하다|새로 키우는 동물을 어떻게 부를지 정할 때|What should we name our puppy?|우리 강아지 이름을 뭐라고 지을까요?
 name|3|일상/취미|동사|선정하다/지명하다/임명하다/뽑다|어떤 사람을 특정 상이나 역할의 대상자로 정할 때|They named her captain of the team.|그들은 그녀를 팀의 주장으로 뽑았어요.
-net|2|취미|명사|그물/네트/그물망|공을 주고받는 코트 중앙이나 골대에 걸어 두는 것|The ball hit the net.|공이 네트에 맞았어요.
+net|2|취미|명사|그물/네트/그물망/골망|공을 주고받는 코트 중앙이나 골대에 걸어 두는 것|The ball hit the net.|공이 네트에 맞았어요.
 penalty|2|취미|명사|벌칙/페널티/벌점/벌/반칙에 대한 벌|경기 규칙을 어겨 받는 불이익|The referee gave us a penalty.|심판이 우리에게 벌칙을 줬어요.
 final|2|취미|명사|결승전/결승|대회 우승자를 가리는 마지막 경기|We made it to the final.|우리는 결승전에 진출했어요.
 lane|3|취미|명사|레인/주로/코스|수영장이나 육상 경기에서 선수 한 명에게 배정된 구역|The swimmer in lane four won.|4번 레인의 수영 선수가 이겼어요.
@@ -276,7 +276,7 @@ public|3|사회|형용사|대중의/국민의/일반인의/시민의|사회 구�
 collection|2|일상/사회|명사|수거/거두어 감/회수|집이나 건물 앞에서 쓰레기 등을 가져가는 일|Garbage collection is on Mondays.|쓰레기 수거일은 월요일이에요.
 ring|2|일상|명사|고리/둥근 자국/원형/링|가운데 구멍이 나 있거나 둥근 모양의 물건|The keys hang on a metal ring.|열쇠는 금속 고리에 걸려 있어요.
 sales|2|직장|명사|영업/판매 업무/판매 부서|회사에서 고객에게 상품이나 서비스를 파는 직무|My brother works in sales.|제 남동생은 영업 일을 해요.
-mixed|2|음식/일상|형용사|여러 가지가 섞인/혼합된/모둠의/다양한 종류의|여러 종류의 과일이나 채소를 한데 담은 상태|We shared a bag of mixed nuts.|우리는 모둠 견과류 한 봉지를 나눠 먹었어요.
+mixed|2|음식/일상|형용사|여러 가지가 섞인/혼합된/모둠의/다양한 종류의/섞인/혼합한/여러 가지가 혼합된/모둠|종류가 다른 견과류를 한 봉지에 담은 상태|We shared a bag of mixed nuts.|우리는 모둠 견과류 한 봉지를 나눠 먹었어요.
 living|2|일상|명사|생계/생활/생활비/밥벌이/생활 수단/생계 수단|매일 필요한 비용을 일해서 충당하는 상황|What do you do for a living?|무슨 일을 하세요?
 title|3|직장|명사|직함/직책/직위|명함에 적힌 회사 내 역할이나 지위|What's your job title?|직함이 어떻게 되세요?
 title|3|취미|명사|우승/챔피언 자리/타이틀/우승 타이틀|대회에서 가장 높은 자리를 차지한 결과|We won the title last year.|우리는 지난해에 우승했어요.
@@ -319,7 +319,7 @@ pass|1|일상/음식|동사|건네다/전해 주다/넘겨주다/전달하다|�
 hold|3|음식/여행|동사|자리를 잡아 두다/비워 두다/자리를 맡아 두다/확보해 두다|손님이 늦는다고 전화해서 예약을 유지해 달라고 할 때|Could you hold my table until six?|6시까지 제 자리를 잡아 두실래요?
 cook|2|음식|동사|익다/익어 가다/조리되다|냄비 안의 재료에 열이 가해져 먹을 수 있게 될 때|The onions will cook in a few minutes.|양파는 몇 분이면 익을 거예요.
 take|3|음식|동사|곁들여 마시다/마시다/넣어 마시다/타서 마시다|커피에 뭘 넣는지 평소 취향을 물을 때|How do you take your coffee?|커피는 어떻게 드세요?
-bunch|2|음식|명사|단/다발/묶음|파나 시금치를 한데 묶어 파는 단위|I'd like a bunch of spinach.|시금치 한 단 주세요.
+bunch|2|음식|명사|단/다발/묶음/한 단/한 다발/한 묶음|파나 시금치를 한데 묶어 파는 단위|I'd like a bunch of spinach.|시금치 한 단 주세요.
 regular|2|직장|형용사|정기적인/규칙적인/정기적이다/규칙적이다/주기적인|일정한 간격을 두고 반복하는 활동|We take regular breaks during long meetings.|긴 회의를 할 때는 규칙적으로 쉬는 시간을 가져요.
 regular|2|일상/음식/쇼핑|형용사|일반적인/보통의/평소의/기본의/통상의/보통/통상적인|할인이나 특별 행사가 적용되지 않는 평소 가격|Is this the regular price?|이게 평소 가격인가요?
 deal|2|쇼핑|명사|가격 조건/구매 조건/가격/조건/거래 조건/가성비|같은 물건을 더 싸게 살 수 있는지 비교할 때|The larger box is a better deal.|더 큰 상자를 사는 게 가격 면에서 이득이에요.
@@ -358,7 +358,7 @@ single|2|일상|형용사|하나의/단 하나의/한 개의/단 한 개의|자�
 announcement|3|사회|명사|발표/공지/공표|조직에서 새로운 결정을 공식적으로 공개한 일|The company made an announcement about the new store.|회사가 새 매장에 관해 발표했어요.
 viewpoint|2|여행|명사|전망대/전망 지점/전망이 좋은 곳|높은 곳에서 도시 전체가 내려다보이는 자리|You can see the entire bay from this viewpoint.|이 전망대에서는 만 전체가 보여요.
 attraction|2|여행|명사|명소/관광 명소/볼거리/관광지|여행지에서 구경하러 가는 곳|The castle is the town's main attraction.|성은 이 마을을 대표하는 명소예요.
-steer|2|여행|동사|조종하다/방향을 틀다/운전하다/방향을 잡다|차나 배를 원하는 쪽으로 움직일 때|She taught me how to steer the boat.|그녀는 나에게 배를 조종하는 방법을 가르쳐 줬어요.
+steer|2|여행|동사|조종하다/방향을 틀다/운전하다/방향을 잡다/핸들을 돌리다/방향을 조절하다/조향하다/몰다|차나 배를 원하는 쪽으로 움직일 때|She taught me how to steer the boat.|그녀는 나에게 배를 조종하는 방법을 가르쳐 줬어요.
 upgrade|3|여행/기술|동사|등급을 올리다/업그레이드하다/성능을 높이다/상향하다|일반석을 비즈니스석으로 바꾸려고 할 때|How much would it cost to upgrade my seat?|좌석 등급을 올리려면 비용이 얼마나 들까요?|ʌpˈɡɹeɪd
 standard|2|여행/쇼핑|형용사|일반적인/기본의/표준의/보통의/일반의/표준적인/보통/표준|호텔의 가장 기본적인 등급을 고를 때|A standard room comes with one bed.|일반 객실에는 침대가 하나 있어요.
 valid|2|여행/쇼핑|형용사|유효한/쓸 수 있는/사용 가능한/유효하다/사용할 수 있는|기한이 남은 승차권인지 물을 때|Is this ticket still valid?|이 표는 아직 유효해요?

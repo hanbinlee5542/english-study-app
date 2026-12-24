@@ -143,7 +143,7 @@ base-many|많은|9F4N2HL71T1qCXb_
 base-few|거의 없는|O1TF2IsCoT5x1m4j
 base-most|대부분의|TssNGyP47XGjgLyp
 base-will|할 것이다|ZbX4xE3mtDtRVDcM
-base-must|해야 한다|SGmTe4qMMGlADqOS
+base-must|해야 한다|DGUbdrQQN5cFopA9
 base-could|할 수 있었다|Lmmz5vvs8Quo0XYc
 base-could|해 주시겠어요|g_hquYvMpLqwUBBA
 base-should|해야 한다|sD6DHzrhrAty-cey
@@ -304,7 +304,7 @@ base-donut|도넛|v-j2LnqPRe3sFhmI
 base-swing|흔들다|3oanZ3qbuVCIqfSg
 base-slide|미끄러지다|jdfPU_-mO71hqy0S
 base-shoot|쏘다|VJ4jp1emF3YYxteS
-base-spin|빙빙 돌다|_TnHCp_AZJeeUAon
+base-spin|빙빙 돌다|5JXqHfxUBACntRjP
 base-latte|라테|IX5Bc-JYYEtx-Bua
 base-smoothie|스무디|xvjHxVduI0lW7KxN
 base-veggie|채소|1fMvynHUCHsZiuur

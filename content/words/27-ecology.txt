@@ -1,8 +1,8 @@
 # Gardens, plant life and local habitats
 @2 일상 명사
-backyard 뒷마당/집 뒤뜰;flowerpot 화분/화초를 심는 그릇
+backyard 뒷마당/집 뒤뜰/뒤뜰/집 뒤의 마당;flowerpot 화분/화초를 심는 그릇/꽃화분/꽃을 심는 그릇
 @2 자연 명사
-barn 헛간/농장 창고;tractor 트랙터/농업용 트랙터
+barn 헛간/농장 창고/곳간/농기구 창고;tractor 트랙터/농업용 트랙터/농기계 트랙터
 @3 자연 명사
 acorn 도토리;twig 잔가지/가는 나뭇가지;bud 꽃봉오리/싹;vine 덩굴/덩굴 식물;thorn 가시/식물의 가시;daisy 데이지/데이지꽃;lavender 라벤더;ivy 담쟁이덩굴/아이비;pollen 꽃가루;hedge 생울타리/산울타리
 willow 버드나무;chestnut 밤/밤나무;pinecone 솔방울;firewood 땔감/장작;farming 농업/농사;scarecrow 허수아비;wasp 말벌/말벌류;grasshopper 메뚜기;firefly 반딧불이/개똥벌레;cockroach 바퀴벌레

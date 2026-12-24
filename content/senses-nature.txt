@@ -70,7 +70,7 @@ orbit|3|자연/기술|동사|궤도를 돌다/공전하다/주위를 돌다|위�
 lie|3|일상/여행|동사|놓여 있다/위치하다/자리하다|물건이나 장소가 있는 위치|The keys lie beside the phone.|열쇠는 전화기 옆에 놓여 있어요.
 butter|1|음식|명사|버터|우유로 만들어 빵에 발라 먹는 식품|I like butter and jam on my toast.|토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
 butter|3|음식|동사|버터를 바르다/버터를 발라 주다|빵에 풍미를 더하는 동작|Could you butter the toast for me?|토스트에 버터 좀 발라 줄래요?
-bubble|2|일상|명사|거품/비눗방울/방울|안에 공기가 든 얇고 둥근 막|A soap bubble landed on my arm.|비눗방울 하나가 팔에 내려앉았어요.
+bubble|2|일상|명사|거품/비눗방울/방울/공기 방울/기포|안에 공기가 든 얇고 둥근 막|A soap bubble landed on my arm.|비눗방울 하나가 팔에 내려앉았어요.
 bubble|3|음식/자연|동사|보글보글 끓다/거품이 일다/부글거리다|액체가 뜨거워지며 작은 공기 방울이 올라올 때|Stir the soup when it starts to bubble.|수프가 보글보글 끓기 시작하면 저어 주세요.
 underwater|3|자연/취미|부사|물속에서/수중에서/물속으로|수면 아래에서 하는 동작을 설명할 때|I can swim underwater.|물속에서 수영할 수 있어요.
 underwater|3|취미/자연|형용사|수중의/물속의/수중에서 하는|수면 아래에 있는 대상이나 장비를 꾸밀 때|I borrowed an underwater camera.|수중 카메라를 빌렸어요.

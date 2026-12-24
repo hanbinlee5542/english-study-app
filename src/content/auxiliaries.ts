@@ -4,7 +4,7 @@ const subjects=new Set('i we you he she they it anyone someone everyone anybody 
 const modifiers=new Set('not never always already both also recently still probably certainly nearly almost finally suddenly ever just really previously once often even originally only actually'.split(' '))
 const participles=new Set('been become begun bent bitten blown bought broken brought built caught chosen come cost cut dealt done drawn driven eaten fallen fed felt found flown forgotten forgiven frozen given gone got gotten grown had heard held hidden hit hung kept known left lent let lost made meant met paid proofread put read ridden risen run said seen sent set reset rewritten shown shrunk shut slept sold spent stood stolen stuck sung swept swum taken taught thought thrown told torn understood woken won worn written'.split(' '))
 const passive=new Set('allowed approved asked assigned brought canceled cancelled changed charged chosen collected completed covered delayed delivered designed discovered divided filled finished found given held included installed invited launched made moved offered opened organized paid picked postponed prepared provided published released repaired replaced requested required returned saved scheduled selected sent served shared shown signed sold stored stolen taken tested told trained updated used washed weighed written'.split(' '))
-const progressiveExceptions=new Set('amazing annoying boring challenging confusing disappointing embarrassing encouraging exciting exhausting fascinating freezing frustrating interesting missing moving outstanding relaxing rewarding shocking surprising tiring willing'.split(' '))
+const progressiveExceptions=new Set('amazing annoying boring challenging confusing disappointing embarrassing encouraging exciting exhausting fascinating freezing frightening frustrating interesting missing moving outstanding relaxing rewarding shocking surprising tiring willing'.split(' '))
 const questionStart=new Set('what when where why how who which often long much many time else usually exactly well'.split(' '))
 const determiners=new Set('the a an my our your his her its their this these that those each both any some one two three'.split(' '))
 const subjectNumbers=new Set('two three four five six seven eight nine ten'.split(' '))
@@ -19,7 +19,12 @@ function base(word:string){
 function ongoing(word:string){
  return !!word&&word.endsWith('ing')&&!progressiveExceptions.has(word)&&formCandidates(word).some(i=>i.pos==='동사'&&i.en!==word)
 }
+const feelingWords=new Set('annoying boring disappointing embarrassing exciting frightening frustrating shocking surprising'.split(' '))
+const objectStarts=new Set('me you him her it us them someone everyone people children the my our his its your their a an'.split(' '))
 function inMotion(words:string[],verb:number,subject:number){
+ // “It was frightening” describes the noise. “It was frightening me”
+ // describes an action and has a direct object.
+ if(feelingWords.has(words[verb])&&objectStarts.has(words[verb+1]))return true
  return words[verb]==='moving'&&(['along','toward','towards','to','across','through'].includes(words[verb+1])||
   ['train','bus','car','truck','boat','ferry'].includes(words[subject]))
 }

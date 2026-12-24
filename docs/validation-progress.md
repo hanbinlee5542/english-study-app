@@ -8,7 +8,7 @@
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Pre-A1 | 510 / 510 (100.00%) | 264 | 23 | 223 | 0 | 0 | 0 |
 | A1 | 4,002 / 4,002 (100.00%) | 1,079 | 370 | 2,553 | 0 | 0 | 0 |
-| A2 | 1,993 / 14,649 (13.61%) | 2,571 | 828 | 11,250 | 0 | 0 | 12,656 |
+| A2 | 2,302 / 14,649 (15.71%) | 2,571 | 828 | 11,250 | 0 | 0 | 12,347 |
 | B1 | 0 / 13,045 (0.00%) | 3,001 | 246 | 9,798 | 0 | 0 | 13,045 |
 | B2 | 0 / 6,872 (0.00%) | 1,847 | 96 | 4,929 | 0 | 0 | 6,872 |
 | C1 | 0 / 3,191 (0.00%) | 1,009 | 33 | 2,149 | 0 | 0 | 3,191 |
@@ -203,6 +203,14 @@
 - gift wrapping의 수동태와 wrapping a gift의 진행형, do the two stories differ의 주어 범위, account for의 숙어와 my account for a month의 명사·기간을 구별했다. 필터·막대·작은 매점과 무인 주문기 등 뜻별 예문을 구분했다. 이름표 풀이를 한 덩어리로 처리할 때 기존 단어 연결이 누락되는 문제를 공통 시험에서 찾아 복구했다.
 - 발음 표기 35건을 수정했다. [insert 동사](https://dictionary.cambridge.org/pronunciation/english/insert), [compact 형용사](https://dictionary.cambridge.org/pronunciation/english/compact), [reusable](https://dictionary.cambridge.org/pronunciation/english/reusable), [offline](https://dictionary.cambridge.org/pronunciation/english/offline) 등의 미국식 강세와 음소를 대조했다. A1 계산대와 A2 호텔 퇴실을 나타내는 [checkout](https://dictionary.cambridge.org/pronunciation/english/checkout)의 발음 및 A2 태블릿 필기 예문의 전치사도 다시 확인했다.
 - 누적 출제 대상 1,995건에서 유형별 채점·저장 14,065건을 확인했다. 전체 자동 검사 205건, 빌드, G20·G21의 PC 2건과 WebKit·Chromium 모바일 모사 4건이 통과했다. 320px에서 figure의 금액 답안과 예문 듣기 요청, 번역·세금 풀이, 200% 글자 크기와 오프라인 재실행을 확인했다. 실제 기기 발음은 미확인이다.
+
+### 일곱 번째 묶음
+
+[문항과 버전](../content/validation/2-a2-7.txt) · [연결된 해설 확인값](../content/evidence/2-a2-7.txt) · 자료 버전 2026.12.19
+
+- 기술·감정·사회·학교·자연·조리·주거·치수·일상 단어의 출제 뜻과 예문 309쌍을 확인했다. 추가 인정 뜻 1,020개, 대체 표기 7개, 활용 안내 47건을 대조하고 본문·정답·발음 281건, 연결된 단어를 포함해 306건을 고쳤다. [spectator](https://dictionary.cambridge.org/pronunciation/english/spectator), [tortilla](https://dictionary.cambridge.org/pronunciation/english/tortilla), [lasagna](https://dictionary.cambridge.org/pronunciation/english/lasagna) 등 발음 26건을 정리했다.
+- hop과 bouquet의 C1 어휘를 토끼와 장미로 바꾸고 상위 단어의 자체 예문은 유지했다. solid는 의자의 단단함과 물질의 상태로 구별했다. was frightening의 형용사와 목적어가 있는 과거진행형, 종이 걸림과 살구 잼, 전치사가 이끄는 나이와 기간, 집에 이사 온 상황, 교대로 쓰레기를 내놓는 문장을 대조했다. 공통 해설과 예문이 바뀐 A1 명찰·바퀴, A2 육지·평화·햇빛·금붕어·깔개도 다시 확인했다.
+- 누적 출제 대상 2,304건에서 유형별 채점·저장 16,228건을 확인했다. 자동 검사 206건과 빌드, G22의 PC 1건, WebKit·Chromium 모바일 모사 2건이 통과했다. 320px에서 형용사 solid에 고체를 제출해 오답 처리한 뒤 오프라인으로 다시 열어 튼튼한을 정답으로 채점하고 의자·무거운의 풀이를 확인했다. 실기기 음성 및 접근성은 미확인이다.
 
 ## 검증 기록을 앱에서 읽는 과정
 

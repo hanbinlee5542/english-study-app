@@ -1,7 +1,7 @@
 # 이웃과 공공장소, 지역 소식
 @2 사회 명사
-villager 마을 사람/마을 주민;township 소도시/행정 구역;plaza 광장/쇼핑 단지;synagogue 유대교 회당;chapel 예배당/작은 교회;cemetery 공동묘지;auditorium 강당/객석;ministry 부처;policewoman 여성 경찰관/여경;helpline 상담 전화/도움 전화
-hotline 직통 전화/긴급 전화;spectator 관중/구경꾼;participant 참가자/참여자;organizer 주최자/기획자;sponsor 후원자/후원사;bulletin 공지/속보;newsletter 소식지/뉴스레터;publisher 발행인/출판사;poll 여론 조사/투표;ballot 투표용지/투표
+villager 마을 사람/마을 주민/동네 사람;township 소도시/행정 구역/마을/작은 마을/읍;plaza 광장/쇼핑 단지;synagogue 유대교 회당/유대교 예배당/유대인 회당/시나고그;chapel 예배당/작은 교회/작은 예배당/경당/채플;cemetery 공동묘지/묘지/묘역/묘지 공원;auditorium 강당/객석/대강당/강연장/공연장;ministry 부처/정부 부처/부/정부 부서/행정부처;policewoman 여성 경찰관/여경/여자 경찰관/여자 경찰/여성 경찰;helpline 상담 전화/도움 전화/전화 상담 서비스/헬프라인/상담 전화번호
+hotline 직통 전화/긴급 전화/전용 전화/핫라인/직통 전화번호/긴급 연락망;spectator 관중/구경꾼/관람객/관객/구경하는 사람;participant 참가자/참여자/참석자/참가하는 사람;organizer 주최자/기획자;sponsor 후원자/후원사;bulletin 공지/속보;newsletter 소식지/뉴스레터/정기 소식지/회보;publisher 발행인/출판사/출판인/출판업자/발행사;poll 여론 조사/투표;ballot 투표용지/투표
 petition 청원/탄원서
 @3 사회 명사
 citizenship 시민권/국적;residency 거주/거주 자격;inhabitant 거주민/주민;household 가구/세대;outsider 외부인/문외한;emigration 해외 이주/국외 이민;asylum 망명/보호;minority 소수 집단/소수;majority 다수/대다수;infant 영아/유아

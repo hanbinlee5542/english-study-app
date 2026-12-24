@@ -1,5 +1,5 @@
 vet|I'm taking my cat to the vet this afternoon.|오늘 오후에 고양이를 데리고 동물 병원에 가요.|일상 대화에서는 veterinarian을 줄여 vet이라고 해요.|take a pet to the vet 반려동물을 동물 병원에 데려가다
-leash|Please keep your dog on a leash in the park.|공원에서는 반려견에게 목줄을 채워 주세요.|목줄을 채운 상태는 on a leash, 풀어 놓은 상태는 off the leash라고 해요.
+leash|Please keep your dog on a leash in the park.|공원에서는 반려견에게 계속 목줄을 채워 두세요.|목줄을 채운 상태는 on a leash, 풀어 놓은 상태는 off the leash라고 해요.
 companion|My dog has been my walking companion for years.|우리 개는 몇 년째 저와 함께 산책하는 친구예요.|여행이나 산책을 함께하는 사람이나 동물에게 쓸 수 있어요.
 doghouse|Dad built a doghouse in the yard.|아빠가 마당에 개집을 지으셨어요.
 fluffy|This blanket is so soft and fluffy.|이 담요는 정말 부드럽고 폭신해요.
@@ -12,7 +12,7 @@ wag:wagging|Look at that dog wagging its tail!|저 개가 꼬리를 흔드는 �
 cuddle|My son likes to cuddle his teddy bear.|아들은 곰 인형을 꼭 안는 걸 좋아해요.
 cub|A bear cub followed its mother.|새끼 곰이 어미를 따라갔어요.|곰이나 사자 같은 동물의 새끼를 가리킬 때 써요.
 pup|The smallest pup fell asleep first.|가장 작은 강아지가 먼저 잠들었어요.|강아지나 물개 같은 동물의 새끼를 가리킬 수 있어요.
-whisker:whiskers|The cat has long white whiskers.|그 고양이는 길고 흰 수염이 있어요.|동물의 코나 입 주변에 난 긴 수염은 보통 복수형 whiskers로 써요.
+whisker:whiskers|The cat has long white whiskers.|그 고양이는 희고 긴 수염이 있어요.|동물의 코나 입 주변에 난 긴 수염은 보통 복수형 whiskers로 써요.
 piglet:piglets|Three piglets were playing in the mud.|새끼 돼지 세 마리가 진흙에서 놀고 있었어요.
 zookeeper|The zookeeper fed the penguins.|사육사가 펭귄들에게 먹이를 줬어요.
 meow:meows|My cat meows when she's hungry.|저희 고양이는 배가 고프면 야옹 하고 울어요.

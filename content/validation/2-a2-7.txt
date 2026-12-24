@@ -1,0 +1,311 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@2
+base-checkbox|확인란|0|1oix4tn
+base-drop-down|드롭다운 메뉴|0|1em5uha
+base-slider|슬라이더|0|1vz786p
+base-toggle|전환 버튼|0|14cct0e
+base-indicator|표시기|0|4m9b2m
+base-preview|미리 보기|0|mejymq
+base-template|서식|0|1y40xxn
+base-orientation|방향|0|75sbfa
+base-gesture|손동작|0|nyy8nt
+base-timestamp|시간 표시|0|150f15k
+base-status|상태|0|p84dkl
+base-retry|재시도|0|1lka8gr
+base-retry|다시 시도하다|0|11ek6qa
+base-row|좌석 줄|0|120kbka
+base-stack|쌓다|0|1o269c5
+base-earlier|아까|0|1sd1od6
+base-excite|신나게 하다|0|1dvp939
+base-bore|지루하게 하다|0|1pjq9v7
+base-thrill|설레게 하다|0|17i4kq0
+base-astonish|깜짝 놀라게 하다|0|lj7ixu
+base-frightening|무서운|0|z52iqu
+base-shocking|충격적인|0|xel87g
+base-frustrating|답답한|0|15tot6w
+base-kayak|카약|0|1wgg33e
+base-canoe|카누|0|4ekoz5
+base-surround|둘러싸다|0|26ofo6
+base-villager|마을 사람|0|1wlgo6l
+base-township|소도시|0|g97z5h
+base-plaza|광장|0|1fasnii
+base-plaza|쇼핑 단지|0|h66lv2
+base-synagogue|유대교 회당|0|1gnan4
+base-chapel|예배당|0|q9nzxs
+base-cemetery|공동묘지|0|1tcryc2
+base-auditorium|강당|0|1wz748m
+base-ministry|부처|0|p8j8hs
+base-policewoman|여성 경찰관|0|1355u8n
+base-helpline|상담 전화|0|1b1wm04
+base-hotline|직통 전화|0|10fgy5r
+base-spectator|관중|0|1xl0kxf
+base-participant|참가자|0|xe5b5d
+base-organizer|주최자|0|1ot1jwi
+base-sponsor|후원자|0|3sezm5
+base-bulletin|공지|0|16lx0p3
+base-newsletter|소식지|0|g47fo
+base-publisher|발행인|0|3vwvgj
+base-poll|여론 조사|0|1vi4erd
+base-poll|투표|0|rkr97f
+base-ballot|투표용지|0|110msmw
+base-petition|청원|0|10e5zjo
+base-allowance|용돈|0|1w3tg2n
+base-mixed|여러 가지가 섞인|0|f1jzbd
+base-crossing|횡단보도|0|ssim3r
+base-division|나눗셈|0|19hw0kf
+base-recess|쉬는 시간|0|1n2va79
+base-nameplate|명패|0|51gaip
+base-photocopier|복사기|0|1t575r1
+base-barber|이발사|0|1kgvrka
+base-trainer|운동 지도자|0|xpg1mh
+base-steer|조종하다|0|1uu7ybi
+base-net|그물|0|199ladu
+base-lab|실험실|0|2ct7vt
+base-graduation|졸업|0|jovocz
+base-blackboard|칠판|0|boknhk
+base-whiteboard|화이트보드|0|iac0j
+base-learner|학습자|0|123e2a4
+base-stapler|스테이플러|0|1m1am94
+base-dormitory|기숙사|0|s7ll48
+base-midterm|중간고사|0|16ri9kl
+base-mousepad|마우스 패드|0|1t5qt71
+base-puddle|물웅덩이|0|147jvmk
+base-snowflake|눈송이|0|7g75ad
+base-dirt|흙|0|nwjwpv
+base-warmth|따뜻함|0|1rovprc
+base-slippery|미끄러운|0|mk2uep
+base-sticky|끈적끈적한|0|dhzdoe
+base-starry|별이 많은|0|ochl0e
+base-misty|안개가 낀|0|bqni45
+base-campground|캠핑장|0|1vxveof
+base-seaside|바닷가|0|1n5ynai
+base-pebble|조약돌|0|9gpd6e
+base-seaweed|해조류|0|1bjvphk
+base-ash|재|0|1jh5qgx
+base-hilltop|언덕 꼭대기|0|1uyl2j6
+base-dive|물속으로 뛰어들다|0|1tnxxb7
+base-backyard|뒷마당|0|ygdcy5
+base-flowerpot|화분|0|f0vecb
+base-barn|헛간|0|4w38q9
+base-tractor|트랙터|0|18n69lh
+base-duckling|새끼 오리|0|piatyh
+base-eggshell|달걀 껍데기|0|xab41c
+base-sailboat|돛단배|0|1jomoez
+base-bubble|거품|0|d0u0xo
+base-vet|수의사|0|wwsfyv
+base-leash|목줄|0|pui35w
+base-companion|동반자|0|98b6b0
+base-doghouse|개집|0|e8l6cr
+base-fluffy|보송보송한|0|zjbatg
+base-playful|장난기 많은|0|1e5ttpr
+base-adorable|사랑스러운|0|1wakl3c
+base-furry|털이 많은|0|10fco0i
+base-lick|핥다|0|94x1vc
+base-sniff|킁킁거리다|0|19zrlku
+base-wag|흔들다|0|1r7woir
+base-cuddle|껴안다|0|1n7nwzv
+base-cub|새끼|0|18zoxdu
+base-pup|강아지|0|kohimy
+base-whisker|동물의 수염|0|1qclpyy
+base-piglet|새끼 돼지|0|nqnhtl
+base-zookeeper|동물원 사육사|0|1gbtst
+base-meow|야옹거리다|0|11tp4lj
+base-purr|가르랑거리다|0|175h0b6
+base-howl|울부짖다|0|6rkj5s
+base-chirp|짹짹거리다|0|g9h9uz
+base-saucepan|편수 냄비|0|2nzryo
+base-ladle|국자|0|150cro5
+base-mixer|전동 거품기|0|18h784s
+base-grater|강판|0|jcrc57
+base-peeler|껍질 벗기는 도구|0|1rgc10n
+base-tongs|집게|0|3n3jhf
+base-saucer|찻잔 받침|0|1ne6j6s
+base-pitcher|물주전자|0|1c733cf
+base-pitcher|투수|0|qqbl1n
+base-dishcloth|행주|0|t7pmgm
+base-pantry|식료품 저장실|0|19exo5q
+base-coaster|롤러코스터|0|1jbi0qs
+base-bunch|무리|0|q7blrc
+base-bunch|단|0|chk246
+base-gallon|갤런|0|145gv1k
+base-ounce|온스|0|1qtl60m
+base-milliliter|밀리리터|0|1jbzjyk
+base-spoonful|한 숟가락|0|7tnwd3
+base-handful|한 줌|0|1to9rb
+base-tin|깡통|0|rc9lgb
+base-serving|일 인분|0|thp691
+base-crush|으깨다|0|1afbp5t
+base-mash|으깨다|0|p34z47
+base-blend|갈아 섞다|0|1smz0d3
+base-soak|담가 두다|0|16hexvh
+base-reheat|다시 데우다|0|7xg5vt
+base-sip|한 모금 마시다|0|22tqn2
+base-dice|주사위|0|s1sm9s
+base-topping|토핑|0|ylhl1f
+base-gravy|고기 소스|0|x8lhxw
+base-pickle|피클|0|10qujzs
+base-soy|콩|0|10dmzzs
+base-sesame|참깨|0|1dhjbxs
+base-powder|가루|0|pq52lz
+base-raisin|건포도|0|pk4cv9
+base-cocoa|코코아|0|1dqxyxe
+base-eggplant|가지|0|21q9ie
+base-celery|셀러리|0|1h5rv97
+base-radish|무|0|1niysoc
+base-lime|라임|0|13ubgk
+base-grapefruit|자몽|0|9cbh1o
+base-blackberry|블랙베리|0|ehfbzf
+base-apricot|살구|0|1eikks9
+base-fig|무화과|0|8m3pox
+base-tangerine|귤|0|1uov2q3
+base-batter|타자|0|14plzrv
+base-diner|간이식당|0|1mk8yph
+base-starter|전채 요리|0|1ma8miu
+base-stew|스튜|0|hv6qph
+base-lasagna|라자냐|0|1sko28t
+base-baguette|바게트|0|bgp197
+base-tortilla|토르티야|0|gvi511
+base-salsa|살사 소스|0|1e2gif2
+base-granola|그래놀라|0|gde5yc
+base-oatmeal|오트밀|0|1qvxlzz
+base-cocktail|칵테일|0|1qd6rsm
+base-creamy|크림처럼 부드러운|0|101vc2r
+base-chewy|쫄깃한|0|rg8dmv
+base-crisp|아삭한|0|1354iu7
+base-leftover|남은|0|v6tfek
+base-condo|콘도|0|qcyy8q
+base-townhouse|연립 주택|0|129nzpx
+base-loft|다락|0|1400hn6
+base-housemate|한집에 사는 사람|0|17itosn
+base-homeowner|주택 소유자|0|1d1tsuf
+base-landlady|여성 집주인|0|u2d73l
+base-skyscraper|고층 빌딩|0|1kvnl7a
+base-mansion|대저택|0|7a5moi
+base-hut|오두막|0|cwl6t9
+base-corridor|복도|0|1tjw1wj
+base-terrace|테라스|0|1q5w7i3
+base-lounge|휴게실|0|r0ellj
+base-unit|단원|0|18y53k7
+base-cozy|아늑한|0|1dlf3mu
+base-spacious|넓은|0|ag3cw6
+base-roomy|넉넉한|0|1m9pjs5
+base-unfurnished|가구가 없는|0|2ttkbw
+base-spotless|티 없이 깨끗한|0|33wk2j
+base-driveway|진입로|0|zalzij
+base-walkway|보행로|0|1rbj8c6
+base-stairway|계단|0|skbetw
+base-railing|난간|0|1g6h4vb
+base-deck|야외 나무 바닥|0|1rl2cp6
+base-courtyard|안뜰|0|1yxq91p
+base-cellar|지하 저장실|0|17k74aw
+base-entryway|현관|0|mz8kvc
+base-doorframe|문틀|0|tna67m
+base-doorknob|둥근 문손잡이|0|1sqhvug
+base-knob|둥근 손잡이|0|1xiniqv
+base-padlock|자물쇠|0|z49cba
+base-doormat|현관 매트|0|1hwmd03
+base-lantern|랜턴|0|1m62uw5
+base-lampshade|전등갓|0|13u8otr
+base-bookend|책꽂이 받침|0|1opqxd2
+base-pillowcase|베갯잇|0|1ssax5w
+base-bedding|침구|0|1p781xd
+base-comforter|두꺼운 이불|0|bjvwf3
+base-crib|아기 침대|0|14qn0gy
+base-cot|간이침대|0|ykoxpa
+base-quilt|누비이불|0|5cnitg
+base-washcloth|세수 수건|0|80ctv8
+base-nightstand|침대 옆 탁자|0|5i9ffs
+base-recliner|등받이가 젖혀지는 의자|0|13l4ygo
+base-bunk|이층 침대의 한 칸|0|ubxgva
+base-tub|욕조|0|8tijll
+base-showerhead|샤워기 헤드|0|19ippiu
+base-dispenser|자동 공급기|0|1iq6ilf
+base-razor|면도기|0|wbxobs
+base-detergent|세제|0|ypzftx
+base-bleach|표백제|0|29v7c3
+base-softener|유연제|0|1vvrnfz
+base-hamper|빨래 바구니|0|hzjiat
+base-clothesline|빨랫줄|0|20nrza
+base-clothespin|빨래집게|0|iooz81
+base-duster|먼지떨이|0|1udgq3p
+base-scrub|문질러 닦다|0|kc7rlc
+base-polish|광을 내다|0|15ydoh2
+base-heating|난방|0|12p4jpf
+base-beep|삐 소리|0|7tk0av
+base-beep|삐 소리가 나다|0|1ihsgl6
+base-millimeter|밀리미터|0|14ce6yx
+base-cube|정육면체|0|1f9xkq7
+base-cone|원뿔|0|69bsed
+base-curve|곡선|0|tmybq0
+base-pyramid|피라미드|0|jiz34t
+base-calculation|계산|0|14a56r3
+base-triangular|삼각형의|0|zamybl
+base-rectangular|직사각형의|0|3trduw
+base-halfway|중간까지|0|1arcxit
+base-gap|틈|0|iwqyf2
+base-strip|가늘고 긴 조각|0|zwm4mj
+base-strap|끈|0|uz7dn4
+base-solid|고체|0|l5bofb
+base-solid|단단한|0|1b2tr35
+base-liquid|액체|0|297b9q
+base-load|짐|0|15m634u
+base-load|싣다|0|c6jyko
+base-steel|강철|0|16d6ip8
+base-aluminum|알루미늄|0|1o09r46
+base-foil|포일|0|1u3om39
+base-foam|거품|0|1lm8u5d
+base-nickel|5센트 동전|0|5n61mz
+base-ramp|경사로|0|33l8k8
+base-canal|운하|0|ght6dn
+base-anchor|닻|0|xditor
+base-base|밑부분|0|1t8owzc
+base-barrier|장벽|0|1u0ziql
+base-twenties|20대|0|1efwoz2
+base-thirties|30대|0|1nhlwdq
+base-forties|40대|0|trwpaj
+base-fifties|50대|0|1dmgvmy
+base-sixties|60대|0|lhh9ri
+base-seventies|70대|0|1mo9kc3
+base-eighties|80대|0|1nabgnh
+base-nineties|90대|0|1fe83ai
+base-aboard|탑승하여|0|1d9qto0
+base-overnight|하룻밤 동안|0|1m3z65b
+base-downhill|내리막으로|0|1clf10v
+base-brake|브레이크|0|n42yvs
+base-stroller|유모차|0|1gaolhj
+base-euro|유로|0|5ged6z
+base-sailor|선원|0|bgptfy
+base-gear|기어|0|semtkg
+base-perfectly|완전히|0|b51xax
+base-lately|최근에|0|gh628w
+base-warmly|따뜻하게|0|65qrg
+base-aloud|소리 내어|0|1p25y44
+base-fairly|꽤|0|111gejo
+base-bump|부딪치다|0|1r6haph
+base-tend|~하는 경향이 있다|0|1epuep4
+base-aim|목표로 하다|0|193dbwc
+base-aim|목표|0|1jqlg59
+base-shiny|빛나는|0|wd2700
+base-heart-shaped|하트 모양의|0|z6be6
+base-lap|무릎|0|8ck5ht
+base-lap|한 바퀴|0|7ki01c
+base-hood|후드|0|1yo0sfr
+base-cardboard|두꺼운 종이|0|ejrgew
+base-layer|층|0|m8aoom
+base-knot|매듭|0|movmgb
+base-action|행동|0|80rv7u
+base-action|조치|0|j6z11n
+base-plenty|많음|0|17cz9e4
+base-badge|배지|0|19f3blw
+base-tank|수조|0|r10tyl
+base-tank|탱크|0|xrtu1
+base-rainwater|빗물|0|31mesm
+base-campfire|모닥불|0|17o2fvb
+base-scent|향기|0|1r1gd2a
+base-farmyard|농장 마당|0|1su27w
+base-bouquet|꽃다발|0|d69ptj
+base-spray|뿌리다|0|vcv54h
+base-hop|깡충 뛰다|0|eiw7fv
+base-sparkle|반짝이다|0|1mh9413
+base-paddle|물을 젓다|0|sutgdj
+base-minus|영하의|0|1k7nbs4

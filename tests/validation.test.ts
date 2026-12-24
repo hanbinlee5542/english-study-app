@@ -541,3 +541,33 @@ it('separates A2 nouns and duration phrases from verb constructions in examples'
   expect(word(en).ipa,en).toBe(ipa)
  }
 })
+it('distinguishes descriptions, classroom terms, names for food and movement in A2 examples',()=>{
+ const read=(en:string)=>sentenceReading(word('apple'),en)
+ const at=(en:string,token:string)=>read(en).links.find(l=>l.token===token)
+ const feeling='That loud noise was frightening.'
+ expect(read(feeling).links.some(l=>l.grammar)).toBe(false)
+ expect(at(feeling,'frightening')?.item.ko).toBe('무서운')
+ expect(at('That noise was frightening me.','was frightening')?.grammar).toBe('과거진행형')
+ expect(at('Is the noise frightening you?','Is the noise frightening')?.grammar).toBe('현재진행형')
+ expect(at('He learned to swim in his thirties.','learned')?.item.ko).toBe('배우다')
+ expect(at('My neighbor is in his late eighties.','late')?.usage?.gloss).toBe('후반')
+ expect(at('He is late.','late')?.usage?.gloss).not.toBe('후반')
+ expect(at('I left my glasses on the nightstand.','glasses')?.item.ko).toBe('안경')
+ expect(at('The recipe calls for one ounce of butter.','butter')?.item.ko).toBe('버터')
+ expect(at('Hold on to the railing as you go down.','go down')?.usage?.gloss).toBe('내려가다')
+ expect(at('The prices go down.','go down')?.item.ko).toBe('떨어지다')
+ expect(at('Her dog has a blue collar with a name tag.','tag')?.item.ko).toBe('이름표')
+ for(const [en,short,long] of [
+  ["There's a paper jam in the photocopier.",'paper jam','종이 걸림'],
+  ['I use soy milk in my coffee.','soy milk','두유'],
+  ['The kitchen was spotless when we moved in.','moved in','이사 왔다'],
+  ['The recipe calls for one ounce of butter.','calls for','필요로 하다'],
+  ["We're almost out of laundry detergent.",'out of','~이 다 떨어진']
+ ])expect(read(en).notes,en).toContainEqual({short,long})
+ expect(at('She spread apricot jam on her toast.','jam')?.item.ko).toBe('잼')
+ for(const en of ['bouquet','hop']){
+  const item=word(en)
+  const {links}=sentenceReading(item,item.example!)
+  expect(links.every(l=>l.item.grade<=item.grade)).toBe(true)
+ }
+})

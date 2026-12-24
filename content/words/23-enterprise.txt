@@ -1,6 +1,6 @@
 # 일터와 채용, 직무, 일정
 @2 직장 명사
-nameplate 명패;photocopier 복사기;barber 이발사
+nameplate 명패/이름판/이름표;photocopier 복사기/복사 기계/문서 복사기;barber 이발사/머리를 깎는 사람
 @3 직장 명사
 founder 설립자;repairman 수리 기사;welder 용접공;locksmith 자물쇠 수리공;trainer 교육 담당자;maid 가사 도우미;recruiter 채용 담당자;trainee 연수생;workday 근무일/근무하는 날
 lunchroom 구내식당;storeroom 창고;setup 준비/설치;booking 예약;typist 타자원;memo 메모/공지/전달 사항;canteen 구내식당;freelancer 자유 계약자

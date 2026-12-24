@@ -1,6 +1,6 @@
 # 디지털 기기와 기술의 영향, 시스템 설계
 @2 기술 명사
-mousepad 마우스 패드
+mousepad 마우스 패드/마우스 받침/마우스 매트
 @3 기술 명사
 voltage 전압;camcorder 캠코더;earpiece 이어폰/수화기;generator 발전기;circuit 회로
 @3 기술 형용사

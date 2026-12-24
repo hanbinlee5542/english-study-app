@@ -2,7 +2,7 @@
 @1 음식 명사
 jug 물병/손잡이가 달린 큰 병/큰 물병/물통;teapot 찻주전자/차 주전자;tablecloth 식탁보
 @2 음식 명사
-saucepan 편수 냄비/손잡이가 긴 냄비/냄비;ladle 국자;mixer 전동 거품기/반죽기/믹서;grater 강판;peeler 껍질 벗기는 도구/감자칼/필러;tongs 집게/음식 집게;saucer 찻잔 받침/잔 받침;pitcher 물주전자/손잡이가 달린 물병/피처;dishcloth 행주;pantry 식료품 저장실/식료품 수납장/찬방
+saucepan 편수 냄비/손잡이가 긴 냄비/냄비/자루 냄비/한 손 냄비/손잡이 냄비;ladle 국자/큰 국자/국을 뜨는 도구;mixer 전동 거품기/반죽기/믹서;grater 강판/치즈 강판/음식을 가는 도구;peeler 껍질 벗기는 도구/감자칼/필러/껍질을 벗기는 도구/껍질 벗기는 칼/채소 필러/채소 껍질 벗기는 칼;tongs 집게/음식 집게/주방 집게/요리 집게;saucer 찻잔 받침/잔 받침/찻잔 받침 접시/받침 접시/컵 받침;pitcher 물주전자/손잡이가 달린 물병/피처;dishcloth 행주/부엌 행주/설거지용 천;pantry 식료품 저장실/식료품 수납장/찬방/식품 저장실/식료품실/팬트리/식품 창고
 @3 음식 명사
 skillet 프라이팬/손잡이가 달린 팬;wok 웍/중화 냄비/둥근 볶음팬;steamer 찜기/찜통;fryer 튀김기/튀김 냄비;strainer 거름망/체;silverware 식사용 나이프와 포크류/식기류/은식기;cutlery 나이프와 포크류/식사 도구/식기류;burner 화구/버너;countertop 조리대 상판/조리대;coaster 컵 받침/잔 받침
 placemat 식탁 매트/개인용 식탁 깔개;corkscrew 코르크 마개 따개/와인 따개;funnel 깔때기
@@ -12,13 +12,13 @@ griddle 넓고 평평한 철판/조리용 철판/철판;broiler 오븐의 윗불
 @1 음식 명사
 bunch 송이/다발/묶음
 @2 음식 명사
-gallon 갤런;ounce 온스;milliliter 밀리리터;spoonful 한 숟가락/한 스푼;handful 한 줌/한 움큼;tin 깡통/금속 통/통;serving 일 인분/한 사람 몫/1인분
+gallon 갤런;ounce 온스;milliliter 밀리리터;spoonful 한 숟가락/한 스푼/한 술/한 숟갈;handful 한 줌/한 움큼/한 주먹;tin 깡통/금속 통/통;serving 일 인분/한 사람 몫/1인분/한 사람분/한 인분/한 번 먹는 양/1회 제공량
 @3 음식 명사
 quart 쿼트;chunk 덩어리/큼직한 조각;lump 작은 덩어리/덩어리;wedge 쐐기 모양 조각/삼각형 조각/쐐기;clove 마늘 한 쪽/한 쪽;pit 과일 씨/단단한 씨/씨
 @4 음식 명사
 kernel 알맹이/낟알;sprig 작은 가지/한 줄기
 @2 음식 동사
-crush 으깨다/부수다;mash 으깨다/짓이기다;blend 갈아 섞다/섞다/혼합하다;soak 담가 두다/불리다/적시다;reheat 다시 데우다/데우다;sip 한 모금 마시다/조금씩 마시다
+crush 으깨다/부수다/으스러뜨리다/눌러 부수다/짓이기다;mash 으깨다/짓이기다/으깨어 뭉개다/뭉개다;blend 갈아 섞다/섞다/혼합하다/뒤섞다/갈다/잘 섞다;soak 담가 두다/불리다/적시다/담그다/물에 불리다/물에 담가 두다;reheat 다시 데우다/데우다/재가열하다/다시 가열하다;sip 한 모금 마시다/조금씩 마시다/홀짝이다/한 모금씩 마시다/홀짝거리다/조금 마시다
 @3 음식 동사
 dice 깍둑썰기하다/깍둑썰다/주사위 모양으로 썰다;scrape 긁어내다/긁다;shred 잘게 채 썰다/가늘게 찢다/잘게 찢다;whip 거품을 내다/휘젓다;stir-fry 센 불에 볶다/볶다;soften 부드럽게 하다/부드러워지다/무르게 하다;preheat 미리 데우다/예열하다;overcook 너무 익히다/지나치게 익히다;undercook 덜 익히다;slurp 후루룩 먹다/후루룩 마시다
 gulp 꿀꺽 삼키다/벌컥 마시다;munch 아작아작 씹다/우적우적 먹다/오물오물 먹다
@@ -28,8 +28,8 @@ broil 윗불로 굽다/직화로 굽다;braise 국물을 조금 넣고 푹 익�
 @1 음식 명사
 ketchup 케첩/토마토케첩/케찹;jelly 젤리/과일 젤리잼/과일잼/젤리잼
 @2 음식 명사
-topping 토핑/위에 얹는 재료;gravy 고기 소스/그레이비/그레이비소스;pickle 피클/오이 피클/절임 채소;soy 콩/대두;sesame 참깨/깨;powder 가루/분말;raisin 건포도;cocoa 코코아/코코아 가루;eggplant 가지;celery 셀러리
-radish 무/래디시/작은 무;lime 라임;grapefruit 자몽;blackberry 블랙베리/검은딸기;apricot 살구;fig 무화과;tangerine 귤/감귤
+topping 토핑/위에 얹는 재료/고명/위에 올리는 재료;gravy 고기 소스/그레이비/그레이비소스/육즙 소스/고기 육즙 소스;pickle 피클/오이 피클/절임 채소/채소 절임/오이 절임;soy 콩/대두/메주콩;sesame 참깨/깨/참깨 씨;powder 가루/분말/가루 물질;raisin 건포도/말린 포도;cocoa 코코아/코코아 가루;eggplant 가지;celery 셀러리/샐러리
+radish 무/래디시/작은 무/빨간 무;lime 라임;grapefruit 자몽;blackberry 블랙베리/검은딸기;apricot 살구;fig 무화과;tangerine 귤/감귤/밀감
 @3 음식 명사
 marinade 재우는 양념/양념장;oregano 오레가노;rosemary 로즈메리;scallion 실파/쪽파/파;marmalade 마멀레이드/감귤 잼;batter 묽은 반죽/튀김옷/반죽;stuffing 속 재료/소/속을 채우는 재료;margarine 마가린;poultry 가금류/닭과 오리 같은 가금류/가금육;cutlet 고기 커틀릿/얇게 썬 고기/커틀릿
 meatball 미트볼/고기 완자;drumstick 닭다리/닭다리 아랫부분;breast 가슴살/가슴;cashew 캐슈너트/캐슈넛;hazelnut 헤이즐넛/개암;pistachio 피스타치오;leek 리크/서양 대파/서양 부추;asparagus 아스파라거스;lentil 렌틸콩/렌즈콩;rye 호밀
@@ -41,10 +41,10 @@ veal 송아지 고기;brisket 소의 양지머리/양지머리/양지;yam 얌/�
 @1 음식 명사
 waffle 와플;pudding 푸딩;barbecue 바비큐/바베큐/야외 구이;brunch 브런치/아침 겸 점심/아점
 @2 음식 명사
-diner 간이식당/미국식 간이식당;starter 전채 요리/전채/식전 요리;stew 스튜/뭉근히 끓인 요리;lasagna 라자냐;baguette 바게트/바게트 빵;tortilla 토르티야/또띠아;salsa 살사 소스/살사;granola 그래놀라;oatmeal 오트밀/귀리죽;cocktail 칵테일
+diner 간이식당/미국식 간이식당;starter 전채 요리/전채/식전 요리;stew 스튜/뭉근히 끓인 요리/고기와 채소를 푹 끓인 요리;lasagna 라자냐/라자니아;baguette 바게트/바게트 빵;tortilla 토르티야/또띠아/토르티야 빵/토티야/토르띠야;salsa 살사 소스/살사;granola 그래놀라/그라놀라;oatmeal 오트밀/귀리죽/귀리로 만든 죽;cocktail 칵테일
 @3 음식 명사
 entree 주 요리/메인 요리/주요리;casserole 오븐에 구운 요리/캐서롤;ravioli 라비올리;guacamole 과카몰리/아보카도 소스
 @4 음식 명사
 tortellini 토르텔리니;gnocchi 뇨키
 @2 음식 형용사
-creamy 크림처럼 부드러운/크림이 든/부드러운;chewy 쫄깃한/질긴/씹는 맛이 있는;crisp 아삭한/바삭한;leftover 남은/먹고 남은
+creamy 크림처럼 부드러운/크림이 든/부드러운/크림 같은/크림이 들어간/크림 맛이 나는;chewy 쫄깃한/질긴/씹는 맛이 있는/쫀득한/쫄깃쫄깃한/쫀득쫀득한/쫄깃하다;crisp 아삭한/바삭한;leftover 남은/먹고 남은/남겨진/쓰고 남은/남겨 둔

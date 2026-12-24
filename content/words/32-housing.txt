@@ -2,8 +2,8 @@
 @1 일상 명사
 dorm 기숙사/학생 기숙사;lobby 로비/현관 홀;fireplace 벽난로;chimney 굴뚝;mattress 매트리스
 @2 일상 명사
-condo 콘도/개인 소유 아파트/분양 아파트;townhouse 연립 주택/타운하우스;loft 다락/다락방/복층 공간;housemate 한집에 사는 사람/하우스메이트/동거인;homeowner 주택 소유자/집주인;landlady 여성 집주인/여자 집주인;skyscraper 고층 빌딩/마천루/초고층 건물;mansion 대저택/저택;hut 오두막/작은 집;corridor 복도/통로
-terrace 테라스/야외 공간;lounge 휴게실/라운지
+condo 콘도/개인 소유 아파트/분양 아파트/콘도미니엄/아파트;townhouse 연립 주택/타운하우스/연립식 주택;loft 다락/다락방/복층 공간/지붕 밑 공간/다락층;housemate 한집에 사는 사람/하우스메이트/동거인/함께 사는 사람/같은 집에 사는 사람;homeowner 주택 소유자/집주인/집 소유자/자가 소유자/주택 보유자;landlady 여성 집주인/여자 집주인/여성 임대인/여자 임대인;skyscraper 고층 빌딩/마천루/초고층 건물/고층 건물/초고층 빌딩;mansion 대저택/저택/큰 저택/호화 저택;hut 오두막/작은 집/오두막집/움막;corridor 복도/통로/긴 복도
+terrace 테라스/야외 공간/야외 테라스;lounge 휴게실/라운지/휴식 공간/휴게 공간
 @3 일상 명사
 condominium 콘도미니엄/개인 소유 아파트/분양 아파트;duplex 두 가구용 주택/두 세대 주택;bungalow 단층집/단층 주택;unit 주거 단위/한 세대/한 가구;listing 매물 정보/매물/등록 정보;interior 내부/실내/안;exterior 외부/외관/바깥
 @4 사회 명사
@@ -13,13 +13,13 @@ lodging 숙소/숙박;lodge 산장/숙박 시설/롯지
 @3 일상 동사
 sublet 전대하다/다시 세놓다/재임대하다;renovate 개조하다/보수하다/새로 단장하다;remodel 구조를 바꾸다/개조하다/리모델링하다;disassemble 분해하다/해체하다;declutter 잡동사니를 치우다/불필요한 물건을 정리하다/정리하다
 @2 일상 형용사
-cozy 아늑한/포근한/편안한;spacious 넓은/널찍한;roomy 넉넉한/널찍한/넓은;unfurnished 가구가 없는/가구가 딸리지 않은;spotless 티 없이 깨끗한/아주 깨끗한
+cozy 아늑한/포근한/편안한/아늑하다/포근하다/따뜻하고 편안한;spacious 넓은/널찍한/넓다/널찍하다/공간이 넓은;roomy 넉넉한/널찍한/넓은/넉넉하다/넓다/여유 있는/공간이 넉넉한;unfurnished 가구가 없는/가구가 딸리지 않은/가구가 비치되지 않은/가구가 제공되지 않는/가구가 없는 상태의;spotless 티 없이 깨끗한/아주 깨끗한/깨끗한/흠잡을 데 없이 깨끗한/얼룩이 없는/티끌 하나 없는/말끔한
 @3 일상 형용사
 cluttered 어수선한/잡동사니가 많은/어지러운;soundproof 방음이 되는/방음 처리된;drafty 외풍이 드는/틈새바람이 드는;airtight 공기가 통하지 않는/밀폐된;bedside 침대 옆의/머리맡의
 # 실내와 실외 공간
 @2 일상 명사
-driveway 진입로/차고 앞길;walkway 보행로/통로/산책로;stairway 계단/계단 통로;railing 난간;deck 야외 나무 바닥/데크/야외 테라스;courtyard 안뜰/마당;cellar 지하 저장실/지하실;entryway 현관/출입구;doorframe 문틀;doorknob 둥근 문손잡이/문손잡이
-knob 둥근 손잡이/조절 손잡이/손잡이;padlock 자물쇠;doormat 현관 매트/발매트;lantern 랜턴/등불;lampshade 전등갓/램프 갓
+driveway 진입로/차고 앞길/집 앞 진입로/차량 진입로;walkway 보행로/통로/산책로/보도/보행자 통로/인도;stairway 계단/계단 통로/층계/계단길;railing 난간/난간대/손잡이 난간;deck 야외 나무 바닥/데크/야외 테라스;courtyard 안뜰/마당/안마당/중정;cellar 지하 저장실/지하실/지하 창고/지하 저장고;entryway 현관/출입구/입구/현관 입구/출입문 주변;doorframe 문틀;doorknob 둥근 문손잡이/문손잡이/문고리/둥근 문고리
+knob 둥근 손잡이/조절 손잡이/손잡이/조절 노브/노브;padlock 자물쇠/맹꽁이자물쇠/휴대용 자물쇠;doormat 현관 매트/발매트/발판/문 앞 매트/현관 발판;lantern 랜턴/등불/휴대용 등;lampshade 전등갓/램프 갓/등갓/전등 덮개
 @3 일상 명사
 veranda 베란다/지붕이 있는 툇마루;foyer 현관 홀/건물 입구/현관;banister 계단 난간/난간 손잡이;awning 차양/차양막;skylight 천창/지붕 창문;gutter 빗물받이/빗물 홈통;drainpipe 배수관/빗물관;doorstop 문 고정 장치/문 멈춤쇠;intercom 인터폰/구내 통화 장치;peephole 들여다보는 구멍/현관문 확인 구멍
 latch 빗장/걸쇠/잠금쇠;hinge 경첩/돌쩌귀;drape 커튼/두꺼운 커튼;rod 막대/봉;chandelier 샹들리에;ornament 장식품/장식물;planter 화분/화초를 심는 상자;mower 잔디 깎는 기계/잔디깎이;sprinkler 살수기/스프링클러
@@ -29,20 +29,20 @@ downspout 빗물 선홈통/낙수관;rafter 지붕 서까래/서까래;beam 들�
 pavement 포장 도로/포장된 길/포장된 바닥
 # 침구와 가구
 @2 일상 명사
-bookend 책꽂이 받침/책 지지대/북엔드;pillowcase 베갯잇/베개 커버;bedding 침구/이부자리;comforter 두꺼운 이불/솜이불;crib 아기 침대;cot 간이침대/접이식 침대;quilt 누비이불/퀼트 이불;washcloth 세수 수건/작은 수건;nightstand 침대 옆 탁자/협탁;recliner 등받이가 젖혀지는 의자/리클라이너
-bunk 이층 침대의 한 칸/침상/간이 침상
+bookend 책꽂이 받침/책 지지대/북엔드/책 받침대/책 고정대;pillowcase 베갯잇/베개 커버/베개 덮개/베개잇/베개보;bedding 침구/이부자리/침구류/이불과 시트;comforter 두꺼운 이불/솜이불/두툼한 이불/차렵이불;crib 아기 침대/유아용 침대/아기용 침대;cot 간이침대/접이식 침대/접는 침대/접이식 간이침대;quilt 누비이불/퀼트 이불/퀼트/누빈 이불;washcloth 세수 수건/작은 수건/세안용 수건/얼굴 닦는 수건/세면 타월;nightstand 침대 옆 탁자/협탁/침대 옆 작은 탁자/침대 옆 테이블/침대 협탁;recliner 등받이가 젖혀지는 의자/리클라이너/안락의자/등받이를 젖힐 수 있는 의자
+bunk 이층 침대의 한 칸/침상/간이 침상/이층 침대 한 자리/이층 침대/간이침대
 @3 일상 명사
 headboard 침대 머리판;bedspread 침대 덮개/침대보;duvet 이불/속이 채워진 이불;futon 요/바닥에 까는 이불/소파 침대;ottoman 발 받침 의자/등받이 없는 의자;vanity 세면대 수납장/화장대;fixture 고정 설비/부착물/설비
 # 청소와 세탁
 @2 일상 명사
-tub 욕조/목욕통;showerhead 샤워기 헤드/샤워기;dispenser 자동 공급기/디스펜서/용기;razor 면도기;detergent 세제/세탁 세제;bleach 표백제;softener 유연제/섬유 유연제;hamper 빨래 바구니/세탁물 바구니;clothesline 빨랫줄;clothespin 빨래집게
-duster 먼지떨이
+tub 욕조/목욕통/목욕용 통;showerhead 샤워기 헤드/샤워기/샤워기 머리/샤워 꼭지;dispenser 자동 공급기/디스펜서/용기/공급기/분배기/자동 공급 장치/펌프 용기;razor 면도기/면도칼;detergent 세제/세탁 세제/빨래 세제/세탁용 세제;bleach 표백제/표백 약품;softener 유연제/섬유 유연제/섬유 린스;hamper 빨래 바구니/세탁물 바구니;clothesline 빨랫줄/빨래를 너는 줄/빨래 줄;clothespin 빨래집게/빨래를 고정하는 집게/옷집게
+duster 먼지떨이/먼지를 터는 도구/먼지 터는 솔
 @3 일상 명사
 bidet 비데;plunger 뚫어뻥/압축기;dumpster 대형 쓰레기통/공용 쓰레기통;disposal 처리/폐기;roach 바퀴벌레;termite 흰개미;mildew 곰팡이/습기 때문에 생기는 곰팡이;rust 녹/쇠에 슨 녹
 @4 일상 명사
 infestation 해충이 들끓음/만연/해충의 침입
 @2 일상 동사
-scrub 문질러 닦다/박박 닦다;polish 광을 내다/윤을 내다/닦다
+scrub 문질러 닦다/박박 닦다/문지르다/박박 문지르다/세게 문질러 닦다/문질러 씻다;polish 광을 내다/윤을 내다/닦다/광내다/윤이 나게 닦다/광택을 내다
 @3 일상 동사
 clog 막히다/막다;unclog 막힌 것을 뚫다/뚫다;creak 삐걱거리다/삐걱 소리가 나다;rattle 달그락거리다/덜컹거리다
 @3 일상 형용사
@@ -61,4 +61,4 @@ roofer 지붕 수리공/지붕 시공 기술자
 flammable 불이 잘 붙는/인화성의/가연성의
 # 집안 기기와 소리
 @2 일상 명사
-heating 난방/난방 시설/난방비;beep 삐 소리/신호음/전자음
+heating 난방/난방 시설/난방비/난방 장치/난방 요금/난방비용;beep 삐 소리/신호음/전자음

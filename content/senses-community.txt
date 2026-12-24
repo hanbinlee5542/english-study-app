@@ -16,20 +16,20 @@ law|3|학교/자연|명사|법칙/자연 법칙|과학 시간에 배운 자연�
 national|2|사회/여행|형용사|국가의/나라의/국립의|한 나라를 대표하는 상징|What's your national flower?|여러분의 나라를 상징하는 꽃은 무엇인가요?
 national|2|사회/직장|형용사|전국적인/전국의/전국 규모의|여러 지역에서 동시에 열린 대회|Our team won a national contest.|우리 팀이 전국 대회에서 우승했어요.
 national|4|사회/여행|명사|국민/국적자|외국에서 여권을 확인할 때|My neighbor is a French national.|제 이웃은 프랑스 국적자예요.
-plaza|2|사회/여행|명사|광장|시내에 사람들이 모이는 넓고 열린 공간|Let's meet in the main plaza.|중앙 광장에서 만나요.
-plaza|2|쇼핑|명사|쇼핑 단지/상가/쇼핑센터|가게가 여러 곳 모인 건물이나 구역|There's a bakery in the shopping plaza.|쇼핑 단지 안에 빵집이 있어요.
-organizer|2|사회/취미|명사|주최자/기획자/행사 주최자|행사 일정과 장소를 정하는 사람|Ask the event organizer about parking.|행사 주최자에게 주차에 관해 물어보세요.
+plaza|2|사회/여행|명사|광장/도시 광장/플라자|시내에 사람들이 모이는 넓고 열린 공간|Let's meet in the main plaza.|중앙 광장에서 만나요.
+plaza|2|쇼핑|명사|쇼핑 단지/상가/쇼핑센터/상가 단지/쇼핑몰/상점가|가게가 여러 곳 모인 건물이나 구역|There's a bakery in the shopping plaza.|쇼핑 단지 안에 빵집이 있어요.
+organizer|2|사회/취미|명사|주최자/기획자/행사 주최자/행사 기획자/주관자/주최 측|행사 일정과 장소를 정하는 사람|Ask the event organizer about parking.|행사 주최자에게 주차에 관해 물어보세요.
 organizer|3|일상/쇼핑|명사|정리함/수납함|작은 물건을 칸별로 나누어 둘 때|I keep my pens in a desk organizer.|펜을 책상 정리함에 넣어 둬요.
-sponsor|2|사회/취미|명사|후원자/후원사/스폰서|행사 비용을 보태 주는 사람이나 회사|A local shop is our team's main sponsor.|지역 상점이 우리 팀의 주 후원사예요.
+sponsor|2|사회/취미|명사|후원자/후원사/스폰서/후원 기업/후원 업체/협찬사/협찬자|행사 비용을 보태 주는 사람이나 회사|A local shop is our team's main sponsor.|지역 상점이 우리 팀의 주 후원사예요.
 sponsor|3|사회/직장|동사|후원하다/지원하다/협찬하다|회사가 행사 비용을 댈 때|Two companies agreed to sponsor the race.|두 회사가 대회를 후원하기로 했어요.
-bulletin|2|사회/학교|명사|공지/공고/소식/회보|학교에서 매주 보내는 알림 글|The school sends out a weekly bulletin.|학교는 매주 소식지를 보내요.
+bulletin|2|사회/학교|명사|공지/공고/소식/회보/소식지/안내문/게시문/공보|학교에서 매주 보내는 알림 글|The school sends out a weekly bulletin.|학교는 매주 소식지를 보내요.
 bulletin|3|사회|명사|속보/뉴스 속보/뉴스 단신|방송 도중 긴급하게 전하는 뉴스|We heard a news bulletin on the radio.|라디오에서 뉴스 속보를 들었어요.
-poll|2|사회/학교|명사|여론 조사/설문 조사/설문|여러 사람의 의견을 모아 결과를 낼 때|A recent poll showed strong support for the plan.|최근 여론 조사에서 그 계획을 지지하는 사람이 많았어요.
-poll|2|기술/일상|명사|투표/온라인 투표|단체 채팅에서 모임 날짜를 고를 때|I made a poll in our group chat.|단체 채팅방에 투표를 만들었어요.
+poll|2|사회/학교|명사|여론 조사/설문 조사/설문/의견 조사|여러 사람의 의견을 모아 결과를 낼 때|A recent poll showed strong support for the plan.|최근 여론 조사에서 그 계획이 큰 지지를 받는 것으로 나타났어요.
+poll|2|기술/일상|명사|투표/온라인 투표/설문 투표/간이 투표|단체 채팅에서 모임 날짜를 고를 때|I made a poll in our group chat.|우리 단체 채팅방에 투표를 올렸어요.
 poll|4|사회|동사|의견을 묻다/설문 조사하다/여론을 조사하다|주민에게 어떤 안을 선호하는지 알아볼 때|We plan to poll local residents.|지역 주민의 의견을 물어볼 계획이에요.
-ballot|2|사회/학교|명사|투표용지/투표지|선택한 후보에 표시하고 상자에 넣는 종이|Fold your ballot in half.|투표용지를 반으로 접으세요.
+ballot|2|사회/학교|명사|투표용지/투표지/투표용 종이/기표 용지|선택한 후보에 표시하고 상자에 넣는 종이|Fold your ballot in half.|투표용지를 반으로 접으세요.
 ballot|3|사회/학교|명사|투표/표결|비밀리에 대표를 뽑는 절차|We chose our leader by secret ballot.|우리는 비밀 투표로 대표를 뽑았어요.
-petition|2|사회|명사|청원/탄원서/청원서|요청에 동의하는 사람들이 서명하는 문서|We signed a petition to save the park.|공원을 지켜 달라는 청원서에 서명했어요.
+petition|2|사회|명사|청원/탄원서/청원서/진정서/탄원|요청에 동의하는 사람들이 서명하는 문서|We signed a petition to save the park.|공원을 지켜 달라는 청원서에 서명했어요.
 petition|4|사회|동사|청원하다/탄원하다/정식으로 요청하다|주민이 시에 공식적으로 요구할 때|Residents petitioned the city for a new crossing.|주민들은 시에 횡단보도를 새로 설치해 달라고 청원했어요.
-crossing|2|사회/여행|명사|횡단보도/건널목|보행자가 길을 건널 수 있는 곳|Cars stopped at the pedestrian crossing.|자동차들이 횡단보도 앞에 멈췄어요.
+crossing|2|사회/여행|명사|횡단보도/건널목/보행자 횡단보도/횡단 지점|보행자가 길을 건널 수 있는 곳|Cars stopped at the pedestrian crossing.|자동차들이 횡단보도 앞에 멈췄어요.
 crossing|3|여행|명사|횡단/건너기/도항|배를 타고 건너편까지 이동할 때|The ferry crossing takes twenty minutes.|연락선으로 건너는 데 20분 걸려요.

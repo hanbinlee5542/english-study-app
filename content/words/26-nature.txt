@@ -1,8 +1,8 @@
 # 날씨와 계절, 하늘과 천체
 @2 자연 명사
-puddle 물웅덩이/웅덩이;snowflake 눈송이;dirt 흙/먼지;warmth 따뜻함/온기
+puddle 물웅덩이/웅덩이/고인 물/작은 물웅덩이;snowflake 눈송이/눈 한 송이/눈 결정;dirt 흙/먼지/흙먼지/때;warmth 따뜻함/온기/따스함
 @2 자연 형용사
-slippery 미끄러운;sticky 끈적끈적한/끈적이는;starry 별이 많은/별이 빛나는;misty 안개가 낀/안개 낀
+slippery 미끄러운/미끄럽다/미끈거리는;sticky 끈적끈적한/끈적이는/끈적한/끈끈한/끈적거리다/끈적끈적하다;starry 별이 많은/별이 빛나는/별이 가득한;misty 안개가 낀/안개 낀/안개가 자욱한/안개가 끼다
 @3 자연 명사
 snowstorm 눈보라/폭설;snowdrift 바람에 쌓인 눈더미/눈더미;downpour 폭우/억수 같은 비;dew 이슬;twilight 황혼/땅거미;sundown 해 질 녘/일몰;springtime 봄철/봄;humidity 습도/습기;moisture 수분/습기;forecaster 예보관/기상 예보관
 gust 돌풍/갑자기 세게 부는 바람;smog 스모그;blizzard 눈보라/강한 눈보라;hailstone 우박 알갱이/우박 한 알;hailstorm 우박이 쏟아지는 폭풍/우박 폭풍;sandstorm 모래 폭풍/모래바람;floodwater 홍수로 넘친 물/범람한 물;compass 나침반;pole 극/지구의 극;astronomer 천문학자
@@ -26,11 +26,11 @@ blustery 바람이 거세게 부는/바람이 몰아치는;frigid 몹시 추운/
 condense 응결하다/응결시키다
 # 지형과 바닷가, 야외 활동
 @2 여행 명사
-campground 캠핑장/야영장;seaside 바닷가/해변
+campground 캠핑장/야영장/야영지/캠핑하는 곳;seaside 바닷가/해변/해안가/바닷가 쪽
 @2 자연 명사
-pebble 조약돌/자갈 한 알;seaweed 해조류/해초;ash 재/잿가루;hilltop 언덕 꼭대기
+pebble 조약돌/자갈 한 알/자갈/작은 돌/작고 둥근 돌;seaweed 해조류/해초/바닷말/바다풀;ash 재/잿가루/불타고 남은 재;hilltop 언덕 꼭대기/언덕 위/언덕 정상
 @2 자연 동사
-dive 물속으로 뛰어들다/잠수하다/다이빙하다
+dive 물속으로 뛰어들다/잠수하다/다이빙하다/뛰어들다/물에 뛰어들다/물에 잠수하다
 @3 자연 명사
 seashore 바닷가/해변;shoreline 물가의 경계선/해안선;seawater 바닷물/해수;creek 개울/시내;brook 시냇물/개울;riverbank 강둑/강가;riverbed 강바닥/하상;hillside 언덕 비탈/산비탈;dam 댐/둑;glacier 빙하
 iceberg 빙산;canyon 협곡/깊은 골짜기;wilderness 야생의 땅/황야;gravel 자갈/자갈돌;dune 모래 언덕/사구;boulder 큰 바위/둥글고 큰 돌;summit 산꼭대기/정상;swamp 늪/늪지;reef 암초/산호초;seabird 바닷새

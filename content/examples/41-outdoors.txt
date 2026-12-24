@@ -1,6 +1,6 @@
 campground|Is there a shower at the campground?|캠핑장에 샤워 시설이 있나요?|미국에서는 여러 사람이 야영하는 시설 전체를 campground라고 해요.|a campsite for two 두 사람이 쓸 야영 자리
 seaside|We spent a week at the seaside.|우리는 바닷가에서 일주일을 보냈어요.
-pebble|I found a smooth pebble by the lake.|호숫가에서 매끈한 조약돌을 주웠어요.
+pebble|I found a smooth pebble by the lake.|호숫가에서 매끈한 조약돌을 발견했어요.
 seaweed|We had rice and seaweed soup for breakfast.|아침에 밥과 미역국을 먹었어요.|종류를 가리지 않고 바다에서 자라는 해조류를 두루 가리켜요.
 ash|There was a little ash in the fireplace.|벽난로에 재가 조금 남아 있었어요.
 hilltop|We had lunch on the hilltop.|우리는 언덕 꼭대기에서 점심을 먹었어요.

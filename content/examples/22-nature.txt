@@ -1,7 +1,7 @@
 environment|We talked about ways to protect the environment.|우리는 환경을 보호할 방법에 관해 이야기했어요.|자연환경을 뜻할 때는 보통 the environment라고 해요.
 climate|The island has a warm, dry climate.|그 섬은 기후가 따뜻하고 건조해요.|한 지역의 오랜 날씨 특성은 climate, 그날그날의 날씨는 weather라고 해요.
 sunshine|We sat outside and enjoyed the sunshine.|우리는 밖에 앉아서 햇살을 즐겼어요.|따뜻하고 기분 좋은 햇살을 표현할 때 자주 써요.
-sunlight|This room gets plenty of sunlight in the morning.|이 방은 아침에 햇빛이 잘 들어요.|태양에서 오는 빛 자체를 말할 때 자주 써요.
+sunlight|This room gets plenty of sunlight in the morning.|이 방에는 아침에 햇빛이 많이 들어와요.|태양에서 오는 빛 자체를 말할 때 자주 써요.
 sunrise|We got up early to watch the sunrise.|우리는 해돋이를 보려고 일찍 일어났어요.
 sunset|The sky turned pink just before sunset.|해가 지기 직전에 하늘이 분홍빛으로 변했어요.|시점을 나타낼 때 at sunset처럼 관사를 생략할 수 있어요.
 moonlight|We walked home in the moonlight.|우리는 달빛을 받으며 집으로 걸어갔어요.

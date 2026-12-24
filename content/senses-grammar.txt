@@ -24,7 +24,7 @@ would|3|일상|조동사|하곤 했다/하곤 하다/하곤 했었다|예전에 
 would|3|일상|조동사|했을 것이다/했을 텐데/했을 거다|이미 지난 상황을 다르게 가정할 때|I would have helped if I had known.|알았더라면 도와줬을 거예요.
 would|3|일상/직장|조동사|할 거라고/할 것이라고/하겠다고/할 것이다|지난 대화에서 앞으로의 일을 전할 때|She said she would call me later.|그녀는 나중에 전화하겠다고 했어요.
 earlier|1|일상|부사|더 일찍/더 빨리/보다 일찍|평소 시각과 비교할 때|I woke up earlier than usual.|평소보다 일찍 잠에서 깼어요.
-earlier|2|일상|부사|아까/이전에/앞서/조금 전에|같은 날 이미 한 일을 돌아볼 때|I left it here earlier.|아까 그걸 여기 두고 갔어요.
+earlier|2|일상|부사|아까/이전에/앞서/조금 전에/좀 전에/그 전에/더 일찍|같은 날 이미 한 일을 돌아볼 때|I left it here earlier.|아까 그걸 여기 두고 갔어요.
 short|2|일상/직장|형용사|부족한/모자란/부족하다/모자라다|시간이나 돈이 충분하지 않을 때|We're short on time today.|오늘은 시간이 부족해요.
 interview|2|사회/취미|명사|인터뷰/회견/대담|기자가 작가에게 질문하는 자리|I read an interview with the author.|그 작가와의 인터뷰를 읽었어요.
 as|4|학교/사회|접속사|비록 이지만/이지만/비록 일지라도/일지라도|형용사를 맨 앞에 두고 예상과 다른 결과를 강조할 때|Strange as it sounds, the story is true.|이상하게 들리겠지만 그 이야기는 사실이에요.

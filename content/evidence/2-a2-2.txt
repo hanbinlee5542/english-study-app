@@ -278,7 +278,7 @@ base-baggage|수하물|g4_OJk2wCNvRj-uT
 base-customs|세관|9EMQrqaALEJxpBK8
 base-fare|교통 요금|ipKmjRol_D8GH1aU
 base-land|착륙하다|2od7KhV47PWhtXEV
-base-land|땅|1GaBqtwE0fekQT4_
+base-land|땅|GCCrn094BMj19vX6
 base-enter|들어가다|ojfyZz_A1kVR7CuH
 base-enter|입력하다|S22-Bw70d_uHSxJs
 base-board|탑승하다|4Bwb-OHcrF4OCOsT

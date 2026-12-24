@@ -211,7 +211,7 @@ base-nature|자연|0|1uom5l0
 base-environment|환경|0|6r4ff0
 base-climate|기후|0|1rc2hsj
 base-sunshine|햇빛|0|84ddhi
-base-sunlight|햇빛|0|194sxl4
+base-sunlight|햇빛|0|12yt95u
 base-sunrise|일출|0|1dg0v7b
 base-sunset|일몰|0|7ap4s8
 base-moonlight|달빛|0|7fzcz6

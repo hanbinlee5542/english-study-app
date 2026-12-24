@@ -47,5 +47,5 @@ bronze|2|여행/취미|명사|청동|동상을 만들 때 쓰는 금속|The stat
 bronze|3|취미|명사|동메달/동상|경기에서 3위를 했을 때 받는 상|Our team won bronze in the relay.|우리 팀은 계주에서 동메달을 땄어요.
 double|2|여행|형용사|두 사람용의/2인용의/더블의/2인용/두 사람용/두 명이 쓰는|호텔에서 침대 크기를 설명할 때|We need a room with a double bed.|더블 침대가 있는 방이 필요해요.
 double|2|음식/일상|형용사|두 배의/두 배인/갑절의/배가 되는/두 배|평소와 비교한 양|Use double the usual amount of water.|물을 평소의 두 배로 쓰세요.
-double|3|일상|형용사|이중의/두 겹의|겹친 층을 설명할 때|The box has a double layer of paper.|상자에는 종이가 두 겹으로 덧대어져 있어요.
+double|3|일상|형용사|이중의/두 겹의|겹친 층을 설명할 때|The box has a double layer of paper.|상자 안쪽에 종이가 두 겹으로 붙어 있어요.
 double|3|직장/사회|동사|두 배가 되다/두 배로 늘다/두 배로 늘리다|수치가 크게 늘어난 경우|The number of orders doubled in May.|5월에는 주문량이 두 배로 늘었어요.

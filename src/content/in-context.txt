@@ -2230,3 +2230,21 @@ aunt|이모|my @ is a/an
 sister|언니|my @ became a/an
 know|알다|do you @ a/an
 be|~하다|^ i @=was surprised when she told me
+this|이|@ cardigan/vest/blouse/swimsuit/apron/necklace/bracelet/helmet/purse/cushion/candle/vase/oven/blender/toaster/tablet/keyboard/printer/dresser/cabinet/stool;@ yoga mat;@ frying pan;@ washing machine;@ vacuum cleaner;@ hair dryer;@ coffee maker;@ rice cooker
+try on|써 보다|@ this helmet on;@ on this helmet
+try on|착용해 보다|@ this necklace/bracelet on;@ on this necklace/bracelet
+in|~으로|@ another color;@ a different color;@ a larger/bigger size
+for|~에|coupon @ this;@ half the usual price
+for|~을 위해|@ me until tomorrow;gift-wrap this * @ me;gift-wrap this * * @ me;get/buy it @ you
+for|~의|delivery cost @ this
+me|저|@ until tomorrow;gift-wrap this * for @;gift-wrap this * * for @;looks good on @
+me|제게|tell @ where
+me|저한테|suits @ $
+on|~에게|looks good @ me
+back|다시|@ because it was damaged
+damage|손상되다|it was @=damaged
+as|~으로|@ a gift $
+much|얼마|how @ would delivery
+would|~할까요|how much @ delivery cost
+large|더 큰|in a @=larger size
+big|더 큰|in a @=bigger size

@@ -391,7 +391,7 @@ base-wildflower|야생화|xdMUzM_yl0WjCiDb
 base-bench|벤치|x_3176rEQX6LbNDz
 base-dresser|서랍장|cl5ZlS30yc3svi1j
 base-maker|만드는 사람|o8HO8pRK_GrD-iUf
-base-cooker|조리 기구|LjJgkAhbtDWMy2xf
+base-cooker|조리 기구|WsPrlL6E2krV63IV
 base-purifier|정화기|WOmzf2DDOzn4ayZj
 base-storefront|가게 앞면|hviEzT9O3iPwVQfO
 base-checkout|계산대|cWMMuVCabPBCopJx

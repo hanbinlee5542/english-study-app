@@ -4408,3 +4408,6 @@ about|관하여|^ it is @ bus service;^ it is @ road/school safety;^ it is @ pub
 read|읽다|we are @=reading a story about
 about|관하여|^ let's talk @ bus service;^ let's talk @ road/school safety;^ let's talk @ public art;^ let's talk @ tree planting;^ let's talk @ recycling;^ let's talk @ access to clean water
 clean|깨끗한|access to @ water
+have|취급하다|^ do you @ this * in another color;^ do you @ this * * in another color;^ do you @ this * in a different/larger/bigger color/size;^ do you @ this * * in a different/larger/bigger color/size
+could|해 주시겠어요|^ @ you wrap this
+vacuum|진공|this @ cleaner

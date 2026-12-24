@@ -43,6 +43,7 @@ const fixedPattern=new RegExp('\\b(?:'+[...fixedNotes.keys()].join('|')+')\\b','
 // save "shake" as a verb or "hall" as a corridor in the food and city cards.
 const compoundNotes=new Map([
  ['strawberry shake','딸기 셰이크'],['city hall','시청'],['ice cream','아이스크림'],
+ ['frying pan','프라이팬'],['coffee maker','커피 메이커'],['rice cooker','밥솥'],['yoga mat','요가 매트'],
  ['green tea','녹차'],['black coffee','블랙커피'],
  ['signed up','신청했다'],['stuck in','~에 갇혀 있는'],['sit down','자리에 앉다'],
  ['switch off','전원을 끄다'],['a bit','조금'],['such as','~와 같은'],
@@ -194,6 +195,7 @@ const contextPairs:[RegExp,string][]=[
  [/\bat the age of thirty\b/gi,'서른 살에'],
  [/\bover lunch\b/gi,'점심을 먹으면서'],
  [/\bmail carrier\b/gi,'우편 집배원'],
+ [/\bcome with(?= a manual\b)/gi,'~이 함께 제공되다'],
  [/\baccess to(?= clean water\b)/gi,'~을 이용할 수 있는 여건'],
  [/\b[Pp]lay(?:s|ed|ing)? (Go)\b/g,'바둑'],
  [/\b(?:do|does|did|doing|done) some (stretches)\b/gi,'스트레칭 동작'],

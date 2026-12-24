@@ -886,3 +886,49 @@ it('preserves topic and occupation readings in full forms and alternative expres
  const debate=units.get('drill:debate-last:school-safety|')!
  expect(sentenceReading(debate,debate.en).notes).toContainEqual({short:'over lunch',long:'점심을 먹으면서'})
 })
+it('keeps the noun in a product name distinct from a verb in a question',()=>{
+ const drill=(id:string)=>units.get('drill:'+id+'|')!
+ for(const product of ['shop-pan','shop-washer']){
+  const price=drill('shop-price:'+product)
+  const sale=drill('shop-sale:'+product)
+  for(const item of [price,sale])expect(wordLinks(item).some(v=>v.grammar==='현재진행형'),item.en).toBe(false)
+  expect(sentenceReading(price,price.alt![0]).links.find(v=>v.grammar)?.token).toMatch(/^does this .+ cost$/)
+ }
+ const pan=drill('shop-price:shop-pan')
+ expect(sentenceReading(pan,pan.en).notes).toContainEqual({short:'frying pan',long:'프라이팬'})
+ expect(wordLinks(pan).some(v=>v.item.en==='fry')).toBe(false)
+ for(const text of ['Is she washing the dishes?','Is the chef frying an egg?','Is this washing machine running?']){
+  expect(sentenceReading(pan,text).links.find(v=>v.grammar)?.grammar,text).toBe('현재진행형')
+ }
+ const manuals=entries.filter(i=>i.pattern==='shop-manual'&&i.grade===2)
+ expect(manuals).toHaveLength(19)
+ for(const item of manuals){
+  expect(wordLinks(item).find(l=>l.grammar)?.token).toMatch(/^Does this .+ come$/)
+  expect(sentenceReading(item,item.en).notes).toContainEqual({short:'come with',long:'~이 함께 제공되다'})
+ }
+ const old=drill('shop-opinion:shop-cardigan')
+ expect(old.ko).toBe('이 카디건에 대해 어떻게 생각해요?')
+ expect(askedItem(old,{...question(old,'write',baseItems),edition:undefined}).ko).toBe('이 카디건은 어때 보여요?')
+})
+
+it('retains shopping senses in all A2 alternatives and reads try on as a unit',()=>{
+ const items=entries.filter(i=>i.grade===2&&i.pattern?.startsWith('shop-'))
+ expect(items).toHaveLength(1231)
+ for(const item of items){
+  for(const links of [wordLinks(item),...(item.alt??[]).map(s=>sentenceReading(item,s).links)]){
+   expect(links.filter(l=>l.ambiguous).map(l=>l.token),item.id).toEqual([])
+   expect(links.find(l=>l.item.en==='this')?.usage?.gloss,item.en).toBe('이')
+   if(['shop-color','shop-size'].includes(item.pattern!)){
+    expect(links.find(l=>l.item.en==='have')?.item.ko).toBe('취급하다')
+    expect(links.find(l=>l.item.en==='in')?.usage?.gloss).toBe('~으로')
+   }
+   if(item.pattern==='shop-wrap')expect(links.find(l=>l.item.en==='could')?.item.ko).toBe('해 주시겠어요')
+   if(item.pattern==='shop-scratch')expect(links.find(l=>l.grammar)?.token).toBe('was damaged')
+   if(['shop-head','shop-wear','shop-try'].includes(item.pattern!)){
+    const link=links.find(l=>l.item.en==='try on')!
+    expect(link.usage?.gloss??link.item.ko).toBe(item.pattern==='shop-head'?'써 보다':item.pattern==='shop-wear'?'착용해 보다':'입어 보다')
+    expect(links.some(l=>l.item.en==='on'||l.item.en==='try')).toBe(false)
+   }
+  }
+ }
+})

@@ -3,7 +3,7 @@ import {formCandidates} from './forms'
 const subjects=new Set('i we you he she they it anyone someone everyone anybody somebody everybody nobody anything something everything nothing'.split(' '))
 const modifiers=new Set('not never always already both also recently still probably certainly nearly almost finally suddenly ever just really previously once often even originally only actually'.split(' '))
 const participles=new Set('been become begun bent bitten blown bought broken brought built caught chosen come cost cut dealt done drawn driven eaten fallen fed felt found flown forgotten forgiven frozen given gone got gotten grown had heard held hidden hit hung kept known left lent let lost made meant met paid proofread put read ridden risen run said seen sent set reset rewritten shown shrunk shut slept sold spent stood stolen stuck sung swept swum taken taught thought thrown told torn understood woken won worn written'.split(' '))
-const passive=new Set('allowed approved asked assigned brought canceled cancelled changed charged chosen collected completed covered delayed delivered designed discovered divided filled finished found given held included installed invited launched made moved offered opened organized paid picked postponed prepared provided published released repaired replaced requested required returned saved scheduled selected sent served shared shown signed sold stored stolen taken tested told trained updated used washed weighed written'.split(' '))
+const passive=new Set('allowed approved asked assigned brought canceled cancelled changed charged chosen collected completed covered damaged delayed delivered designed discovered divided filled finished found given held included installed invited launched made moved offered opened organized paid picked postponed prepared provided published released repaired replaced requested required returned saved scheduled selected sent served shared shown signed sold stored stolen taken tested told trained updated used washed weighed written'.split(' '))
 const progressiveExceptions=new Set('amazing annoying boring challenging confusing disappointing embarrassing encouraging exciting exhausting fascinating freezing frightening frustrating interesting missing moving outstanding relaxing rewarding shocking surprising tiring willing'.split(' '))
 const questionStart=new Set('what when where why how who which often long much many time else usually exactly well'.split(' '))
 const determiners=new Set('the a an my our your his her its their this these that those each both any some one two three'.split(' '))
@@ -46,6 +46,13 @@ function afterAdverbs(words:string[],start:number){
  return n
 }
 
+// In product names, the -ing word modifies the noun. A question about
+// the appliance may have its own verb after the entire subject.
+function productAt(words:string[],i:number){
+ return words[i]==='washing'&&['machine','machines'].includes(words[i+1])||
+        words[i]==='frying'&&['pan','pans'].includes(words[i+1])
+}
+
 // Invert only in questions. In particular, "Do your homework" and
 // "Have the tickets ready" are ordinary requests, not auxiliary verbs.
 function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(index:number)=>boolean){
@@ -59,6 +66,10 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
  let first=start+Number(determiners.has(words[start]))
  // "How do the two stories differ?" has a number inside its subject.
  if(first>start&&subjectNumbers.has(words[first]))first++
+ if(productAt(words,first)){
+  const verb=afterAdverbs(words,first+2)
+  return accept(verb)?verb:undefined
+ }
  for(let j=first;j<first+3&&j+1<words.length;j++){
   const entries=formCandidates(words[j])
   if(entries.some(item=>item.pos==='명사')){
@@ -160,6 +171,7 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
    (words[1]==='helped'||['enjoy','enjoys','love','loves','like','likes','miss','misses'].includes(words[2]))
   if(ongoing(verb)&&(preference||
      ['hobby','hobbies','pastime'].includes(words[i-1])))return {name:'동명사',lemma:'be',end:n}
+  if(question&&inverted===undefined&&productAt(words,n))return
   if(ongoing(verb)||inMotion(words,n,(inverted??i)-1))return {name:past?'과거진행형':'현재진행형',lemma:'be',end:n}
  }
  if(['do','does','did'].includes(form)){

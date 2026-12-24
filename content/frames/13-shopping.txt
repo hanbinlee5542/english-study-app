@@ -5,17 +5,17 @@ shop-nice|3|0|형용사|{en} looks nice.|{k:이} 좋아 보여요.|look 뒤에 �
 shop-take|3|0|미래 표현|I'll take {en}.|{k:으로} 할게요.|가게에서 사기로 결정했다면 I'll take 뒤에 물건을 넣어 말해요.||I will take {en}.
 shop-sale|3|1|전치사|Is {en} on sale?|{k:은} 할인 중인가요?|on sale은 미국 매장에서 보통 할인 판매 중이라는 뜻이에요.
 shop-opinion|4|1|의문문|What do you think of {en}?|{k:은} 어때 보여요?|What do you think of 뒤에 의견을 듣고 싶은 물건을 말해요. of 대신 about을 써도 돼요.||What do you think about {en}?
-shop-return|4|1|요청 표현|Can I return {en}?|{k:을} 반품해도 될까요?|물건을 가게에 돌려줄 때 동사 return을 써요.||Could I return {en}?
-shop-place|4|1|과거 시제|Where did you get {en}?|{k:은} 어디서 샀어요?|쇼핑 이야기에서 get은 산다는 뜻으로 자주 쓰여요. did 다음에는 get을 원형으로 써요.||Where did you buy {en}?
-shop-online|4|1|현재 시제|Do you sell {en} online?|{k:을} 온라인으로도 파세요?|online은 여기서 부사라서 앞에 전치사를 넣지 않아요.
+shop-return|4|1|가능성과 허락|Can I return {en}?|{k:을} 반품해도 될까요?|Can I return 뒤에 반품하려는 물건을 넣어요. Could I로 시작하면 좀 더 공손해요.||Could I return {en}?
+shop-place|4|1|과거 시제|Where did you get {en}?|{k:은} 어디서 샀어요?|쇼핑 이야기에서 get은 ‘사다’라는 뜻으로 자주 쓰여요. did가 과거를 나타내므로 get은 원형으로 써요.||Where did you buy {en}?
+shop-online|4|1|일반동사 의문문|Do you sell {en} online?|{k:을} 온라인으로도 파세요?|Do you sell로 판매하는지 물어요. online은 여기서 부사라서 앞에 전치사를 붙이지 않아요.
 shop-reason|4|1|부정사|I'd like to exchange {en}.|{k:을} 교환하고 싶어요.|I'd like to 뒤에 exchange를 붙여 교환을 정중하게 요청해요.||I would like to exchange {en}.
 shop-color|5|2|전치사|Do you have {en} in another color?|{k:은} 다른 색상도 있나요?|상품의 색상이나 사이즈를 물을 때 전치사 in을 써요.||Do you have {en} in a different color?
-shop-hold|5|2|요청 표현|Could you hold {en} for me until tomorrow?|{k:을} 내일까지 따로 빼 두실 수 있을까요?|매장에서 hold는 다른 사람에게 팔지 않고 잠시 잡아 둔다는 뜻이에요.
+shop-hold|5|2|정중한 부탁|Could you hold {en} for me until tomorrow?|{k:을} 내일까지 따로 빼 두실 수 있을까요?|매장에서 hold는 다른 사람에게 팔지 않고 따로 빼 둔다는 뜻이에요. until 뒤에 언제까지인지 덧붙여요.
 shop-coupon|5|2|조동사|Can I use a coupon for {en}?|{k}에 쿠폰을 쓸 수 있나요?|Can I use로 사용할 수 있는지 물어요. for 뒤에 쿠폰을 적용할 물건을 말해요.
-shop-compare|5|2|비교급과 최상급|{en} is cheaper than the one online.|{k:이} 온라인에 있는 것보다 저렴해요.|비교급 cheaper 뒤에 than을 붙여 비교해요. one은 앞의 상품 종류를 대신해요.
+shop-compare|5|2|비교급과 최상급|{en} is cheaper than the one online.|{k:이} 온라인에 있는 것보다 저렴해요.|cheaper than은 ‘~보다 더 저렴한’이라는 뜻이에요. the one online은 같은 종류의 온라인 상품을 가리켜요.
 shop-half|5|2|과거 시제|I got {en} for half the usual price.|{k:을} 평소 가격의 절반에 샀어요.|get something for 뒤에 실제로 지불한 금액을 붙일 수 있어요.||I bought {en} for half the usual price.
 shop-origin|6|2|수동태|Could you tell me where {en} was made?|{k:은} 어디서 만들었는지 알려 주시겠어요?|제조된 장소를 물어서 was made를 써요. where 뒤는 간접 질문이라 주어가 먼저 와요.
-shop-scratch|6|2|이유 부사절|I brought {en} back because it was damaged.|{k:이} 손상돼서 다시 가져왔어요.|bring something back은 물건을 원래 장소로 다시 가져온다는 뜻이에요. because 뒤에는 이유가 나와요.
+shop-scratch|6|2|이유 부사절|I brought {en} back because it was damaged.|{k:이} 손상돼서 다시 가져왔어요.|brought는 bring의 과거형이에요. brought 뒤에 물건을 말하고 back을 붙이면 그 물건을 다시 가져왔다는 뜻이에요. was damaged는 ‘손상됐다’라는 뜻이에요.
 shop-last|6|3|간접의문문|Do you know if {en} is still in stock?|{k:은} 아직 재고가 있는지 아세요?|if로 재고가 있는지 없는지 물어요. in stock은 재고가 있다는 말이에요.
 shop-gift|6|2|조건문|If you like {en}, I can get it for you.|{k:이} 마음에 들면 제가 사 드릴게요.|if절로 조건을 말하고, get it for you로 대신 사 주겠다는 뜻을 전해요.||If you like {en}, I can buy it for you.
 shop-notice|6|2|시간 부사절|I noticed {en} while I was waiting in line.|줄을 서서 기다리다가 {k:이} 눈에 띄었어요.|기다리는 동안 눈에 들어왔다는 뜻으로 while 뒤에 was waiting을 써요.
@@ -33,18 +33,18 @@ shop-match|8|5|조건문|Would you be willing to match the price~if I showed you
 @wear-upper
 shop-try|4|1|구동사|Can I try {en} on?|{k:을} 입어 봐도 될까요?|try on은 사기 전에 몸에 걸쳐 본다는 뜻이에요. 물건 이름은 try와 on 사이에 놓을 수 있어요.||Can I try on {en}?;Could I try {en} on?
 @wear-head
-shop-head|4|1|구동사|Can I try {en} on?|{k:을} 써 봐도 될까요?|모자를 써 보려면 try on을 써요. 모자 이름은 try와 on 사이나 on 뒤에 넣을 수 있어요.||Can I try on {en}?;Could I try {en} on?
+shop-head|4|1|구동사|Can I try {en} on?|{k:을} 써 봐도 될까요?|모자나 헬멧을 써 볼 때 try on을 써요. 물건 이름은 try와 on 사이나 on 뒤에 넣을 수 있어요.||Can I try on {en}?;Could I try {en} on?
 @wear-body
-shop-wear|4|1|구동사|Can I try {en} on?|{k:을} 착용해 봐도 될까요?|벨트나 시계 같은 물건을 착용해 볼 때도 try on을 써요. 물건 이름은 try와 on 사이나 on 뒤에 넣어요.||Can I try on {en}?;Could I try {en} on?
+shop-wear|4|1|구동사|Can I try {en} on?|{k:을} 착용해 봐도 될까요?|시계나 목걸이 같은 액세서리를 착용해 볼 때도 try on을 써요. 물건 이름은 try와 on 사이나 on 뒤에 넣어요.||Can I try on {en}?;Could I try {en} on?
 @wearable
-shop-suit|5|2|의문문|Do you think {en} suits me?|{k:이} 저한테 잘 어울리는 것 같아요?|suit는 옷이나 액세서리가 사람에게 어울린다는 뜻이에요. 크기가 맞는지는 fit을 써요.||Do you think {en} looks good on me?
-shop-comfort|6|2|비교급과 최상급|{en} is more comfortable than I expected.|{k:은} 생각했던 것보다 더 편하네요.|긴 형용사 comfortable 앞에 more를 붙여 비교하고 than I expected로 예상과 비교해요.
+shop-suit|5|2|의문문|Do you think {en} suits me?|{k:이} 저한테 잘 어울리는 것 같아요?|suit는 옷이나 액세서리가 사람에게 어울린다는 뜻이에요. looks good on me도 같은 뜻이에요. 크기가 맞는지는 fit으로 말해요.||Do you think {en} looks good on me?
+shop-comfort|6|2|비교급과 최상급|{en} is more comfortable than I expected.|{k:은} 생각했던 것보다 더 편하네요.|comfortable 앞에 more를 붙이면 ‘더 편한’이라는 뜻이에요. than I expected는 ‘내가 예상한 것보다’라는 뜻이에요.
 @garment
-shop-size|5|2|요청 표현|Do you have {en} in a larger size?|{k:은} 더 큰 사이즈도 있나요?|in a larger size를 붙여 같은 상품의 더 큰 사이즈를 찾아요.||Do you have {en} in a bigger size?
+shop-size|5|2|비교급과 최상급|Do you have {en} in a larger size?|{k:은} 더 큰 사이즈도 있나요?|in a larger size를 붙여 더 큰 사이즈를 찾아요. larger 대신 bigger를 써도 돼요.||Do you have {en} in a bigger size?
 shop-fit|6|2|조건문|Can I exchange {en} if it doesn't fit?|{k:이} 맞지 않으면 교환할 수 있나요?|fit은 크기나 모양이 몸에 맞는다는 뜻이에요. 조건을 나타내는 if절을 뒤에 붙였어요.
 shop-shrink|7|3|간접의문문|Before I buy {en},~I'd like to know~whether it will shrink in the wash.|{k:을} 사기 전에 세탁하면 줄어드는지 알고 싶어요.|whether로 가능성을 물어요. in the wash는 세탁하는 동안이라는 뜻이에요.|{k:을} 사기 전에~알고 싶다~세탁하면 줄어들지
 @wrap-gift
-shop-wrap|5|2|요청 표현|Could you gift-wrap {en} for me?|{k:을} 선물용으로 포장해 주시겠어요?|gift-wrap은 선물용으로 포장하다는 동사예요. for me를 덧붙여 부탁해요.||Could you wrap {en} as a gift?
+shop-wrap|5|2|정중한 부탁|Could you gift-wrap {en} for me?|{k:을} 선물용으로 포장해 주시겠어요?|gift-wrap은 ‘선물용으로 포장하다’라는 뜻이에요. wrap 뒤에 물건을 말하고 as a gift를 붙여도 돼요.||Could you wrap {en} as a gift?
 shop-gift-slip|7|3|이유 부사절|I'd like a gift receipt for {en}~because I'm giving it to a friend~who might want to exchange it.|친구에게 {k:을} 선물할 건데 친구가 교환하고 싶을 수도 있어서 선물용 영수증을 받고 싶어요.|gift receipt는 가격을 숨기고 교환 등에 쓸 수 있는 영수증이에요. who절로 친구의 상황을 덧붙여요.|{k}의 선물용 영수증이 필요하다~친구에게 선물할 것이기 때문이다~그 물건을 바꾸고 싶어 할지도 모르는
 @appliance
 shop-manual|5|2|구동사|Does {en} come with a manual?|{k:은} 사용 설명서가 같이 들어 있나요?|come with는 상품에 무엇이 함께 제공된다는 뜻이에요.
@@ -53,7 +53,7 @@ shop-receipt|7|3|과거완료|When {en} stopped working,~I realized that I had t
 @repairable
 shop-warranty|7|3|수동태|Could you check~whether {en} is still covered by the warranty~before I pay for the repair?|수리비를 내기 전에 {k:이} 아직 보증 대상인지 확인해 주시겠어요?|be covered by the warranty는 보증 범위에 든다는 뜻이에요. whether로 보증 여부를 물어요.|확인해 주시겠어요~{k:이} 아직 보증 대상인지~제가 수리비를 내기 전에
 @furniture,ship-large
-shop-delivery|5|2|의문문|How much would delivery cost for {en}?|{k} 배송비는 얼마인가요?|How much 다음에 would와 주어 delivery를 넣어서 예상 비용을 물어봐요.
+shop-delivery|5|2|의문문|How much would delivery cost for {en}?|{k} 배송비는 얼마인가요?|How much would 뒤에 주어 delivery와 동사 cost를 차례로 붙여 예상 배송비를 물어요.
 shop-door|6|3|명사절|I'm not sure {en} will fit through my front door.|{k:이} 우리 집 현관문으로 들어갈지 모르겠어요.|fit through는 어떤 틈이나 입구를 통과할 수 있는 크기라는 뜻이에요.
 shop-space|7|3|부정사|We need to measure the space again~to make sure {en} will fit~before we place an order.|주문하기 전에 {k:이} 들어갈지 확인하려고 공간을 다시 재 봐야 해요.|to make sure는 무엇을 확실히 하려는지 목적을 말할 때 써요. place an order는 주문한다는 뜻이에요.|우리는 공간을 다시 재야 한다~{k:이} 들어갈지 확인하기 위해~주문하기 전에
 @ship-large

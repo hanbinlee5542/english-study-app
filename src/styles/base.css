@@ -2,7 +2,7 @@
  --bg:#f7f8fc;--paper:#fff;--text:#1c2031;--muted:#666e82;--faint:#81889b;--line:#e8eaf2;
  --tint:#f0edff;--track:#efecfc;--accent:#6b4df4;--strong:#6040df;--soft:#f6f7fb;--warn:#ae4b0e;--success:#0e7354;--danger:#b9314c;
  --green-bg:#e7f8f0;--red-bg:#fff0ef;--amber-bg:#fff5de;
- --radius:22px;--shadow:0 3px 6px #27265f03;--rail:224px;
+ --primary-height:52px;--radius:22px;--shadow:0 3px 6px #27265f03;--rail:224px;
  --english:'Plus Jakarta Sans Variable','Pretendard Variable',Arial,sans-serif;
  font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;
  color:var(--text);background:var(--bg);font-size:16px;font-weight:500;line-height:1.55;letter-spacing:-.02em;
@@ -20,7 +20,7 @@ body,h1,h2,h3,h4,p,blockquote,figure,fieldset{margin:0}
 body{min-width:280px}
 button,input,textarea,select{font:inherit;color:inherit;letter-spacing:inherit}
 a,button{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-button{cursor:pointer;border:none;padding:0;background:none;transition:background .16s,color .16s,transform .16s,border-color .16s,box-shadow .16s}
+button{cursor:pointer;border:none;padding:0;background:none;transition:background .1s,color .1s,transform .1s,border-color .1s,box-shadow .1s}
 button:active:not(:disabled){transform:scale(.98)}
 button:disabled{cursor:not-allowed;opacity:.45}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
@@ -57,7 +57,7 @@ hr{border:none;border-top:1px solid var(--line);width:100%;margin:0}
 .icon:hover,.save.saved,.sound{background:var(--tint);color:var(--accent)}
 .sound{width:36px;height:36px}
 .primary,.secondary,.minor,.chips button{border-radius:13px;padding:13px 21px;min-height:48px;max-width:100%;text-align:center}
-.primary{background:#6a4aee;color:#fff;box-shadow:0 4px 10px #6143ed14}
+.primary{min-height:var(--primary-height);background:#6a4aee;color:#fff;box-shadow:0 4px 10px #6143ed14}
 .primary:hover:not(:disabled){background:#5c3cdc;box-shadow:0 4px 14px #5f46db2b}
 .secondary,.minor,.chips button{background:var(--soft);border:1px solid transparent;color:var(--muted)}
 .secondary{color:var(--strong);background:var(--tint)}
@@ -131,6 +131,15 @@ dialog p{color:var(--muted);line-height:1.65}
  .section-heading{margin-bottom:12px}
  .actions>*{flex:auto}
 }
+/* Make a small glyph easy to press without enlarging the glyph itself. */
+@media(max-width:740px),(any-pointer:coarse){
+ :root{--tap:44px}
+ button,summary,.toggle,a[href],input[type=range]{min-height:var(--tap)}
+ button,a[href]{min-width:var(--tap)}
+ .icon,.chips button,.minor,.text-action,.warning button{min-height:var(--tap);min-width:var(--tap)}
+ .icon{width:var(--tap);height:var(--tap)}
+}
 @media(prefers-reduced-motion:reduce){
+ button:active:not(:disabled){transform:none;filter:brightness(.92)}
  *,*::after,*::before{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 }

@@ -1,4 +1,4 @@
-import { useEffect, useId, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react'
+import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react'
 import { ArrowDown, ArrowUp, ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Pause, CircleCheck, Keyboard, Turtle, BookOpen } from 'lucide-react'
 import {useApp,useStudyTimer} from '../app'
 import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
@@ -16,6 +16,7 @@ import {ExampleText,Feedback} from './Feedback'
 import {Speak} from './Speak'
 import {legacyScene} from '../content/scenes'
 import {Picture} from './Picture'
+import {returnToFeedback,useStudyBack} from './useExplanation'
 import {watchAnswerViewport} from './answerViewport'
 
 function FeedbackScroll({region,id}:{region:RefObject<HTMLDivElement|null>,id:string}){
@@ -75,6 +76,9 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const playback=useRef(0)
  const [modal,setModal]=useState<'exit'|'help'|null>(null)
  const [hintPanel,setHintPanel]=useState(false)
+ const askToExit=useCallback(()=>{silence();setModal('exit')},[])
+ useStudyBack(askToExit)
+ const paused=()=>{if(!returnToFeedback())askToExit()}
  const options=useRef<HTMLDivElement>(null)
  const submitButton=useRef<HTMLButtonElement>(null)
  const touchPress=useRef(false)
@@ -176,7 +180,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
      if(e.key==='Enter'&&!e.shiftKey&&(typing||e.target===submitButton.current))e.preventDefault()
      return
     }
-    if(e.key==='Escape'){e.preventDefault();silence();setModal('exit');return}
+    if(e.key==='Escape'){e.preventDefault();paused();return}
     if(!typing&&!a&&choice&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&/^[1-4]$/.test(e.key)){
       e.preventDefault()
       choose(Number(e.key)-1,true)
@@ -191,16 +195,17 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   window.addEventListener('keydown',onKey)
   return ()=>window.removeEventListener('keydown',onKey)
  })
- const paused=()=>{silence();setModal('exit')}
  const end=()=>{flushTime();update(v=>finish(v,s.id));setModal(null);go('result',s.id)}
  return <main className="study-shell">
    <header className="study-nav">
-    <button className="icon" onClick={paused} aria-label="학습 나가기"><X/></button>
+    <button className="icon" onClick={event=>{event.currentTarget.focus({preventScroll:true});paused()}} aria-label="학습 나가기"><X/></button>
     <div className="progress-track" role="progressbar" aria-label="학습 진행도" aria-valuenow={Math.round((idx+Number(!!a&&!q.retry))/s.total*100)}><span style={{width:((idx+Number(!!a&&!q.retry))/s.total*100)+'%'}}/></div>
     <strong>{count}{s.mode!=='endless'&&<small> / {s.total}</small>}</strong>
     <button className="icon" onClick={()=>{silence();setModal('help')}} aria-label="단축키 도움말"><HelpCircle size={21}/></button>
    </header>
-   <article className="exercise paper">
+   <article className="exercise paper" onPointerDownCapture={e=>{
+    if(!submitButton.current?.contains(e.target as Node))submittedAt.current=-Infinity
+   }}>
     <div className="badges"><span className="tag">{assessment?'어휘 진단':q.retry===1?'다시 연습':q.retry===2?'마무리 복습':'Lv. '+item.level}</span>
     <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}
      {reviewing&&<FeedbackScroll region={region} id={feedbackId}/>}

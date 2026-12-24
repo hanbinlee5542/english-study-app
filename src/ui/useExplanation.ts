@@ -13,6 +13,43 @@ function remember(place:Position){
  }
 }
 
+function topDialog(){
+ return Array.from(document.querySelectorAll<HTMLDialogElement>('dialog[open]')).at(-1)
+}
+function dismiss(dialog:HTMLDialogElement){
+ dialog.dispatchEvent(new Event('cancel',{cancelable:true}))
+}
+
+// The guard belongs to the active set, not the current question. Reuse the
+// same entry when progressing, returning from another tab or refreshing.
+export function useStudyBack(onExit:()=>void){
+ useLayoutEffect(()=>{
+  const url=location.href
+  function enter(){
+   if(history.state?.daylingStudy||history.state?.daylingRead)return false
+   try{history.pushState({daylingStudy:true},'')}catch{return false}
+   return true
+  }
+  function back(){
+   if(location.href!==url||!enter())return
+   const dialog=topDialog()
+   if(dialog)dismiss(dialog)
+   else onExit()
+  }
+  enter()
+  window.addEventListener('popstate',back)
+  return ()=>window.removeEventListener('popstate',back)
+ },[onExit])
+}
+
+// Called by the visible close control as well as keyboard navigation.
+export function returnToFeedback(){
+ const panel=document.querySelector<HTMLButtonElement>('.feedback .explanation>.expand[aria-expanded=true]')
+ if(!panel)return false
+ panel.click()
+ return true
+}
+
 export function useExplanation(attempt?:string){
  const button=useRef<HTMLButtonElement>(null)
  const origin=useRef(entry(attempt))
@@ -44,26 +81,17 @@ export function useExplanation(attempt?:string){
    }
    if(!origin.current)return
    // A nested word or grammar sheet gets the first Back action.
-   const modal=Array.from(document.querySelectorAll<HTMLDialogElement>('dialog[open]')).at(-1)
+   const modal=topDialog()
    if(modal){
     remember(origin.current)
-    modal.dispatchEvent(new Event('cancel',{cancelable:true}))
+    dismiss(modal)
     return
    }
    setOpen(false)
   }
-  function escape(e:KeyboardEvent){
-   if(e.key!=='Escape'||!origin.current||e.isComposing||e.repeat||document.querySelector('dialog[open]'))return
-   e.preventDefault()
-   e.stopPropagation()
-   if(entry(attempt))history.back()
-   else setOpen(false)
-  }
   window.addEventListener('popstate',back)
-  window.addEventListener('keydown',escape,true)
   return ()=>{
    window.removeEventListener('popstate',back)
-   window.removeEventListener('keydown',escape,true)
    // Advancing to the next question should not leave a spurious Back
    // step. Real navigation (e.g. to a folder) must keep its return point.
    if(location.href===url&&entry(attempt))history.back()

@@ -1,4 +1,5 @@
 import type {Attempt, Config, Item, Meta, Sense} from './model'
+import {canStudy} from './validation'
 import {recordedSense} from './legacySenses'
 import {inSubtopic,subtopics} from '../content/subtopics'
 import {exactStudyMatch,matchesStudyText} from './search'
@@ -44,8 +45,8 @@ export function allMeanings(item:Item){
  return item.senses?.flatMap(s=>[s.ko,...s.meanings])??[item.ko,...(item.meanings??[])]
 }
 
-export type SenseScope=Pick<Config,'topic'|'grade'|'query'|'queryExact'>
-type Condition=Pick<Config,'topic'|'grade'|'queryExact'>
+export type SenseScope=Pick<Config,'topic'|'grade'|'query'|'queryExact'|'access'>
+type Condition=Pick<Config,'topic'|'grade'|'queryExact'|'access'>
 function matches(s:Item|Sense,item:Item,config:Condition,query:string){
  if(config.grade!==null&&s.grade!==config.grade)return false
  if(config.topic){
@@ -54,7 +55,7 @@ function matches(s:Item|Sense,item:Item,config:Condition,query:string){
   if(s.topic!==parent&&!s.topics?.includes(parent))return false
   if(group&&!inSubtopic(group,item,s))return false
  }
- return matchesStudyText(item,s,query,config.queryExact)
+ return matchesStudyText(item,s,query,config.queryExact)&&canStudy(inSense(item,s.ko),config.access)
 }
 export function matchingSenses(item:Item,config:Condition,query:string){
  const choices=item.senses?.filter(s=>matches(s,item,config,query))??[]

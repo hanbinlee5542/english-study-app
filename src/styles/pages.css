@@ -116,3 +116,12 @@
  .level-sample .example{margin-top:5px;padding-top:5px}
  .learn-actions{padding-block:6px}
 }
+.material-scope{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;background:var(--soft);border-radius:13px;padding:3px;margin-top:10px}
+.material-scope button{min-height:44px;padding:5px;border-radius:10px;font-weight:600;color:var(--muted);font-size:.93rem}
+.material-scope [aria-pressed=true]{background:var(--paper);box-shadow:0 1px 4px #27265f13;color:var(--strong);font-weight:730}
+.scope-note,.preview-option{color:var(--muted);font-size:.89rem;margin-top:8px}
+.preview-option{display:grid;justify-items:start;gap:4px}
+.preview-option button{min-height:44px}
+.scope-notice{color:var(--strong);font-weight:650}
+.usage-here{background:var(--tint);color:var(--strong);padding:10px 14px;border-radius:12px}
+@media (forced-colors:active){.material-scope [aria-pressed=true]{outline:2px solid Highlight;outline-offset:-2px}}

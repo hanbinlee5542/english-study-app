@@ -3,7 +3,7 @@ import { ArrowDown, ArrowUp, ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X
 import {useApp,useStudyTimer} from '../app'
 import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
 import {summarize,independent} from '../domain/progress'
-import {grades,gradeLabels,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
+import {uid,grades,gradeLabels,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
 import {blankPrompt} from '../domain/blank'
 import {issuedPersonal} from '../domain/personal'
 import {asWords} from '../domain/grade'
@@ -139,7 +139,8 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   flushTime()
   silence()
   const type=q.type==='listen'?'choice':item.level<3?'spelling':'write'
-  const replacement=question(item,type,bank,q.retry)
+  // An audio failure must not redraw a different set of answer choices.
+  const replacement:Question=q.type==='listen'?{...q,id:uid(),type}:question(item,type,bank,q.retry)
   const queue=s.queue.map(x=>x.id===q.id?{...replacement,backup:q.type}:x)
   save({queue,draft:missingPicture?s.draft:'',order:[],activeSeconds:0})
  }
@@ -340,7 +341,7 @@ function AssessmentResult({s,log}:{s:Session,log:ReturnType<typeof recordsFor>})
  const manual=prefs.config.grade
  const current=done&&previous===s.estimate&&prefs.assessedAt===s.finished
  function recommend(){
-   changePrefs({config:{...prefs.config,grade:null}})
+   changePrefs({config:{...prefs.config,grade:null,access:'verified'}})
    go('learn')
  }
  return <>

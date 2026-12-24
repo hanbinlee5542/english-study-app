@@ -6,7 +6,7 @@ import {recordedItem} from '../domain/senses'
 import {reviewQuestion} from '../domain/replay'
 import { plan,suggested,filterItems,useable } from '../domain/plan'
 import { dailyTime,streak } from '../domain/progress'
-import { todaysPhrase } from '../content/bank'
+import {dailyExpression,studyConfig} from '../domain/recommendation'
 import { Listen,Save } from './primitives'
 import { QuickArt } from './Artwork'
 
@@ -20,9 +20,10 @@ export function Home(){
  const {profile:p,go,active,start,bank,items,time,progress,setOverlay,notify}=useApp()
  const {prefs}=p
  const current=active[0]
- const phrase=todaysPhrase(new Date(time))
  const level=prefs.config.level
- const grade=prefs.config.grade??prefs.assessed??1
+ const config=useMemo(()=>studyConfig({...prefs.config,types:suggested(level),size:10,topic:'',query:''},prefs.assessed),[prefs.config,prefs.assessed,level])
+ const grade=config.grade!
+ const phrase=dailyExpression(bank,grade,new Date(time))
  const goal=prefs.goal
  const now=new Date(time)
  const seconds=dailyTime(p.seconds)
@@ -32,25 +33,29 @@ export function Home(){
  const week=Array.from({length:7},(_,i)=>shift(now,i-(now.getDay()+6)%7))
  const {current:days}=streak(progress.days,time)
  const due=progress.due(time).filter(t=>items.has(t.item))
- const rec=useMemo(()=>{
-  const types=suggested(level)
-  const pool=filterItems(bank,{...prefs.config,types,topic:'',query:''}).filter(i=>!i.id.startsWith('user-'))
-  return plan({pool,progress,types,grade,meta:p.meta,ratio:prefs.config.review,size:10,recommended:prefs.config.grade===null,now:time,scope:{grade:prefs.config.grade,topic:'',query:''}})
- },[progress,bank,level,p.meta,grade,prefs.config.review,prefs.config.grade,due.length])
- const reason=!rec.rows.length?'설정한 수준의 문제가 없어요.':rec.scheduled?
-    '복습할 때가 된 표현 '+rec.scheduled+'개를 담았어요.':rec.reviews?
-    '새 표현 '+rec.fresh+'개와 복습 '+rec.reviews+'개를 섞었어요.':
-    prefs.config.grade!==null?grades[grade]+' 수준의 새 표현이에요.':
-    prefs.assessed!==null?'진단 결과 '+grades[grade]+'에 맞춰 골랐어요.':
-    level===1?'처음엔 기초 어휘부터 익혀요.':'새 표현으로 문장 감각을 길러요.'
+ const rec=useMemo(()=>plan({
+  pool:filterItems(bank,config),progress,types:config.types,grade,meta:p.meta,ratio:config.review,size:10,
+  recommended:prefs.config.grade===null,now:time,scope:config,
+ }),[progress,bank,p.meta,grade,config,prefs.config.grade,due.length])
+ const gradeSource=prefs.config.grade!==null?'직접 선택한 '+grades[grade]:
+    prefs.assessed!==null?'진단 결과 '+grades[grade]:'Pre-A1'
+ const reason=!rec.rows.length?gradeSource+' · 이 단계에서 검증을 마친 문제가 아직 없어요.':
+   rec.rows.length<10?gradeSource+' · 검증된 '+rec.rows.length+'문제만 연습해요.':
+   rec.scheduled?gradeSource+' · 복습할 표현 '+rec.scheduled+'개를 담았어요.':
+   rec.reviews?gradeSource+' · 새 표현 '+rec.fresh+'개와 복습 '+rec.reviews+'개예요.':
+   gradeSource+' · 검증된 문제로 연습해요.'
  const completed=current?.queue.slice(0,current.cursor+Number(!!current.submitted)).filter(q=>!q.retry).length??0
  const title=current?.title??(level===1?gradeLabels[grade]+' 단어 익히기':levels[level-1]+' 연습하기')
  function choose(i:number){
    const choice=quick[i]
-   const pool=filterItems(bank,{...prefs.config,level:choice.level,types:choice.types,topic:'',query:''}).filter(i=>!i.id.startsWith('user-'))
-   const set=plan({pool,progress,types:choice.types,grade,meta:p.meta,ratio:prefs.config.review,size:10,scope:{grade:prefs.config.grade,topic:'',query:''}})
-   if(!set.rows.length){notify('선택한 어휘 수준의 문제가 없어요. 학습 화면에서 어휘 수준을 조정해 주세요.');go('learn','settings');return}
-   start(choice.title,set.rows)
+   const criteria={...config,level:choice.level,types:choice.types}
+   const set=plan({pool:filterItems(bank,criteria),progress,types:choice.types,grade,meta:p.meta,ratio:config.review,size:10,scope:criteria})
+   if(!set.rows.length){
+    notify(grades[grade]+'에서 검증된 '+choice.title+' 문제가 아직 없어요. 다른 단계나 검토 중인 자료를 선택할 수 있어요.')
+    go('learn','settings')
+    return
+   }
+   start(choice.title,set.rows,criteria)
  }
  function review(){
    const rows=due.filter(t=>useable(items.get(t.item)!,t.last)).slice(0,10).map(t=>{
@@ -66,9 +71,9 @@ export function Home(){
       <div className="eyebrow"><Sparkles size={15} fill="currentColor"/>{current?'학습 진행 중':'오늘의 추천'}</div>
       <h2>{title}</h2>
       <div className="hero-meta">{current?<><span>{completed}문제 완료</span><span>{current.mode==='endless'?'무제한':'총 '+current.total+'문제'}</span></>:<>
-       <span><BookOpen size={16}/>Lv. {level}</span><span><ListChecks size={17}/>{rec.rows.length}문제</span><span><Clock3 size={15}/>약 {level>5?'10':'5'}분</span></>}</div>
+       <span><BookOpen size={16}/>Lv. {level}</span><span><ListChecks size={17}/>{rec.rows.length}문제</span>{!!rec.rows.length&&<span><Clock3 size={15}/>약 {Math.ceil(rec.rows.length*(level>5?1:.5))}분</span>}</>}</div>
       {!current&&<p className="reason">{reason}</p>}
-      <button className="primary start" onClick={()=>current?go('study',current.id):rec.rows.length?start(title,rec.rows):go('learn','settings')}>
+      <button className="primary start" onClick={()=>current?go('study',current.id):rec.rows.length?start(title,rec.rows,config):go('learn','settings')}>
        <Play size={17} fill="currentColor" strokeWidth={1.4}/>{current?'이어서 학습하기':rec.rows.length?'학습 시작하기':'학습 조건 변경'}
       </button>
      </div>
@@ -79,7 +84,7 @@ export function Home(){
     <div className="quick-grid">{quick.map((q,i)=><button className="tile paper" key={q.title} onClick={()=>choose(i)}>
       <QuickArt index={i}/><span>{q.title}</span></button>)}</div>
    </section>
-   <Expression item={phrase}/>
+   {phrase?<Expression item={phrase}/>:<section className="expression paper stack"><h2>오늘의 표현</h2><p>{grades[grade]} 자료를 검토 중이에요.</p><button className="text-action accent" onClick={()=>go('learn')}>학습 자료 선택하기 <ChevronRight size={16}/></button></section>}
    <section className="goal paper">
      <div className="spread"><h2>오늘의 목표</h2><button className="icon pencil" title="목표 시간 변경" aria-label="목표 시간 변경" onClick={()=>setOverlay({type:'goal'})}><Pencil size={17}/></button></div>
      <button className="dial" onClick={()=>setOverlay({type:'goal'})} aria-label={'학습 시간 '+duration(elapsed)+' / '+goal+'분, 목표 수정'}>

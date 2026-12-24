@@ -10,6 +10,9 @@ import secondary from './featured-senses.txt?raw'
 import phrases from './sentences.txt?raw'
 import long from './long.txt?raw'
 
+import {installReceipts} from '../domain/validation'
+
+installReceipts(import.meta.glob('../../content/validation/*.txt',{query:'?raw',import:'default',eager:true}))
 export {spellings}
 
 function parse(file:string){
@@ -111,9 +114,4 @@ export function createLibrary(){
    }
    return collection
  }
-}
-export function todaysPhrase(now=new Date()){
- const entries=handpicked.filter(item=>item.level===3&&item.tip)
- const seed=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000
- return entries[seed%entries.length]
 }

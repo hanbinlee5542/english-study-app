@@ -472,6 +472,7 @@ for(const grade of [0,1,2,3])for(const level of [3,4])test('P11 — choose ten d
  await page.setViewportSize({width:320,height:670})
  await page.goto('/#learn')
  await page.getByRole('button',{name:new RegExp('^Lv. '+level+' ')}).click()
+ if(grade>0)await button(page,'검토 중 포함').click()
  await page.getByLabel('어휘 수준').selectOption(String(grade))
  await button(page,'그림 묘사').click()
  for(const task of ['객관식','빈칸 채우기','단어 배열','직접 영작'])await button(page,task).click()

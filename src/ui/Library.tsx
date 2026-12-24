@@ -9,6 +9,8 @@ import {folderCounts,folderName,masteryState,libraryMatches,matchedExcerpt,match
 import {formCandidates} from '../content/forms'
 import {searchText} from '../domain/search'
 import {expressionAt} from '../content/anchors'
+import {canStudy,materialState} from '../domain/validation'
+import type {Usage} from '../content/reading'
 import {bookmark,favoriteChange,inSense,savedItem} from '../domain/senses'
 import {Grammar} from './Grammar'
 import {Folders} from './Folders'
@@ -83,7 +85,7 @@ export function Words(){
   examples?[...matches.direct,...matches.examples]:matches.direct,[matches,examples])
  const complete=useMemo(()=>list.filter(i=>state(i.id)>=4).length,[list,p.meta,progress.states])
  function practice(){
-  const selected=shuffle(list.filter(i=>i.ko.trim())).slice(0,10)
+  const selected=shuffle(list.filter(i=>canStudy(i))).slice(0,10)
   start('단어장 학습',selected.map((item,index)=>({item,type:index%2===0?'choice':item.level<3?'spelling':'order'})))
  }
  function clearAdvanced(keepFolder=false){
@@ -131,6 +133,7 @@ export function Words(){
      </div>}
      {isGrammar?<Grammar query={query}/>:list.length?<><div className="spread wrap">
       <div className="library-summary">
+       {list.some(i=>materialState(i)==='pending')&&<small>검토 중인 자료 포함</small>}
        <strong>{!matches.direct.length?'예문·해설 검색 결과':query?'검색 결과':folder||(!all?'저장한 표현':'전체 자료')} {list.length.toLocaleString('ko-KR')}개</strong>
        {!all&&<button className="text-action accent" onClick={()=>setModal('organize')}><Pencil size={15}/>선택 편집</button>}
        {!!complete&&(all||!!query||advanced||!!kind||favorite)&&<small>암기 완료 {complete.toLocaleString('ko-KR')}개</small>}
@@ -141,19 +144,20 @@ export function Words(){
       <div className="row">
        <button className="minor" onClick={()=>openList(list,'cards')}><Layers3 size={17}/>카드</button>
        <button className="minor" onClick={()=>openList(list,'player')}><Headphones size={17}/>연속 듣기</button>
-       <button className="secondary" disabled={!list.some(i=>i.ko.trim())} onClick={practice}><Play size={16}/>학습</button>
+       <button className="secondary" disabled={!list.some(i=>canStudy(i))} onClick={practice}><Play size={16}/>학습</button>
       </div>
      </div>
      <div className="items">{list.slice(0,max).map((item,n)=>{
       const m=p.meta[item.id]
       const match=matchingLabel(item,query,forms)
+      const status=materialState(item)
       const excerpt=n>=matches.direct.length&&matchedExcerpt(item,query)
       return <div className="entry spread" key={item.id} data-list-row={item.id}>
        <button className="entry-main" onClick={event=>{event.currentTarget.focus({preventScroll:true});setOverlay({type:'detail',item})}}>
         <strong lang="en">{m?.favorite&&<Star size={15} color="#ecaa34" fill="#ffbc46"/>}{item.en}</strong>
         <span>{item.ko||'뜻을 추가해 주세요'}{match&&<span className="match-label"> · {match}</span>}</span>
         {excerpt&&<small className="match-excerpt">{excerpt}</small>}
-        <small>{m?.saved?folderName(m):item.topic} · {mastery[state(item.id)]} {m?.tags.map(t=>' #'+t)}</small>
+        <small>{m?.saved?folderName(m):item.topic} · {mastery[state(item.id)]}{status==='pending'?' · 검토 중':status==='excluded'&&!m?.custom?' · 출제 보류':''} {m?.tags.map(t=>' #'+t)}</small>
        </button>
        <div className="row entry-tools"><Listen phrase={item.en}/><Save item={item}/></div>
       </div>
@@ -171,13 +175,13 @@ export function Words(){
  </div>
 }
 
-type DetailEntry={item:Item,position?:ReadingPosition}
-export function Detail({item,close}:{item:Item,close:()=>void}){
- const [path,setPath]=useState<DetailEntry[]>([{item}])
+type DetailEntry={item:Item,position?:ReadingPosition,usage?:Usage}
+export function Detail({item,usage,close}:DetailEntry&{close:()=>void}){
+ const [path,setPath]=useState<DetailEntry[]>([{item,usage}])
  const active=path.at(-1)!
- function inspect(target:Item,position:ReadingPosition){
+ function inspect(target:Item,position:ReadingPosition,usage?:Usage){
    const found=path.findIndex(({item:i})=>i.id===target.id&&i.ko===target.ko)
-   setPath(found<0?[...path.slice(0,-1),{item:active.item,position},{item:target}]:path.slice(0,found+1))
+   setPath(found<0?[...path.slice(0,-1),{...active,position},{item:target,usage}]:path.slice(0,found+1))
  }
  const back=()=>setPath(stack=>stack.length>1?stack.slice(0,-1):stack)
  const earlier=path.at(-2)?.item
@@ -195,8 +199,8 @@ function keepReadingButtonVisible(dialog:HTMLDialogElement,button:HTMLButtonElem
  else if(bottom>bounds.bottom+1)dialog.scrollTop+=Math.ceil(bottom-bounds.bottom)+5
 }
 
-function WordSheet({item,position,close,inspect,editing,setEditing}:DetailEntry&{
- close:()=>void,inspect:(other:Item,position:ReadingPosition)=>void,editing:Meta|null,setEditing:(meta:Meta|null)=>void
+function WordSheet({item,usage,position,close,inspect,editing,setEditing}:DetailEntry&{
+ close:()=>void,inspect:(other:Item,position:ReadingPosition,usage?:Usage)=>void,editing:Meta|null,setEditing:(meta:Meta|null)=>void
 }){
  const body=useRef<HTMLDivElement>(null)
  useLayoutEffect(()=>{
@@ -279,7 +283,8 @@ function WordSheet({item,position,close,inspect,editing,setEditing}:DetailEntry&
      <label>개인 메모<textarea maxLength={3000} value={memo} onChange={e=>setMemo(e.target.value)} placeholder="나만의 기억 방법이나 예문을 적어 보세요."/></label>
      <div className="actions"><button type="button" className="minor" onClick={()=>setEditing(null)}>취소</button><button className="primary">단어장에 저장</button></div>
     </form>:<>
-     <div><p>{item.ko||'뜻을 추가한 뒤 문제로 연습할 수 있어요.'}</p><small>Lv. {item.level} · {m.custom?'직접 추가':grades[item.grade]+' · '+item.topic}</small></div>
+     {usage&&<p className="usage-here"><strong>이 문장에서는</strong> <span lang="en">{usage.token}</span> · {usage.gloss}</p>}
+     <div><p>{usage&&<small>사전 뜻 · </small>}{item.ko||'뜻을 추가한 뒤 문제로 연습할 수 있어요.'}</p><small>Lv. {item.level} · {m.custom?'직접 추가':grades[item.grade]+' · '+item.topic+' · '+(materialState(item)==='verified'?'검증 완료':materialState(item)==='excluded'?'출제 보류':'검토 중')}</small></div>
      {stored.ko!==item.ko&&<small>저장된 뜻은 ‘{stored.ko}’예요. 북마크를 누르면 지금 보고 있는 뜻으로 바뀌어요.</small>}
      <div className="spread wrap">{(m.saved||m.tags.length>0)&&<div className="row bookmark-tags">
       {m.saved&&(route.page==='study'?<FolderLink item={stored}/>:<span className="sub">{folderName(m)}</span>)}
@@ -292,13 +297,13 @@ function WordSheet({item,position,close,inspect,editing,setEditing}:DetailEntry&
      <div className="spread wrap"><strong>학습 기록</strong><small>{log.length}회 · {summary.rate===null?'정답률 기록 없음':summary.rate+'%'} {earliest?'· 다음 복습 '+nextLabel(earliest):''}</small></div>
      {tracks.map(t=>{
       const rate=summarize(t.attempts).rate
-      return <div className="spread wrap" key={t.skill}><span>{skills[t.skill]} · {rate===null?'직접 확인':rate+'%'}</span><button className="minor" onClick={()=>focus(t.last)}>{taskLabel(t.last)} 연습</button></div>
+      return <div className="spread wrap" key={t.skill}><span>{skills[t.skill]} · {rate===null?'직접 확인':rate+'%'}</span><button className="minor" disabled={!canStudy(item)} onClick={()=>focus(t.last)}>{taskLabel(t.last)} 연습</button></div>
      })}
      <label>암기 상태<select value={m.manual??-1} onChange={e=>changeMeta(item.id,{manual:+e.target.value===-1?null:+e.target.value})}>
       <option value="-1">자동 · {mastery[automatic]}</option>{mastery.map((v,i)=><option value={i} key={v}>{v}</option>)}
      </select></label>
      <Toggle label="이미 아는 표현" note="복습 기한은 유지하고 추천 빈도만 줄여요." checked={m.known} onChange={known=>changeMeta(item.id,{known})}/>
-     {route.page!=='study'&&<button className="primary" disabled={!item.ko.trim()} onClick={()=>focus(item.level<3?'spelling':'write')}>집중 학습</button>}
+     {route.page!=='study'&&<button className="primary" disabled={!canStudy(item)} onClick={()=>focus(item.level<3?'spelling':'write')}>집중 학습</button>}
      {route.page==='words'&&m.custom&&<RemovePersonal target={m} close={close}/>}
     </>}
    </div>

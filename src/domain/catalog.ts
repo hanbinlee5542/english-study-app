@@ -1,4 +1,5 @@
 import type {Item} from './model'
+import {canStudy} from './validation'
 import {normalize} from './normalize'
 import {standardizedNumbers} from './quantities'
 import {similarTerms} from './relations'
@@ -52,7 +53,7 @@ function index(bank:Item[]){
   groups.get(group)!.push(i)
  }
  for(const i of bank){
-  if(!i.ko.trim())continue
+  if(!canStudy(i))continue
   for(const group of optionGroups(i))add(group,i)
   if(i.level>2)continue
   const word=i.en.toLowerCase()

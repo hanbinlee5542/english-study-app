@@ -9,7 +9,11 @@ export default defineConfig({
     rolldownOptions: {
       output: {
         codeSplitting: {
-          groups: [{name:'study-topics',test:/[\\/]content[\\/]topicRows\.ts$/}],
+          groups: [
+            {name:'study-topics',test:/[\\/]content[\\/]topicRows\.ts$/},
+            {name:'word-forms',test:/[\\/]content[\\/]forms\.txt/},
+            {name:'grade-reviews',test:/[\\/]content[\\/]validation[\\/]/},
+          ],
         },
       },
     },

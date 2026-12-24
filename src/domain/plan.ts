@@ -1,3 +1,5 @@
+import {canStudy,type Access} from './validation'
+import {verifiedBank} from './recommendation'
 import {editionOf} from './editions'
 import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } from './model'
 import { type Progress, type Track } from './progress'
@@ -19,7 +21,7 @@ export function shuffle<T>(input:T[]){
  return out
 }
 export const useable=(item:Item,type:Task)=>{
- if(!item.ko.trim())return false
+ if(!canStudy(item))return false
  switch(type){
    case 'order':return asWords(item.en).length>=2
    case 'write':return item.level>=3
@@ -39,12 +41,13 @@ export function filterItems(items:Item[],config:Config){
  }
  return pool
 }
-export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:number,gapLength?:number):Question{
+export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:number,gapLength?:number,access?:Access):Question{
+ if(!canStudy(item,access))throw Error('지금은 이 표현으로 새 문제를 만들 수 없어요.')
  const parts=asWords(item.en)
  const words=type==='order'?shuffle(parts.map((_,i)=>i)):[]
  if(words.length>1&&words.every((v,i)=>v===i))words.push(words.shift()!)
  const blank=type==='blank'?chooseBlank(item,parts,previousGap===undefined?undefined:{gap:previousGap,...(gapLength?{gapLength}:{})}):{gap:0}
- const choices=['choice','listen'].includes(type)?pickOptions(item,bank,type==='listen'):[]
+ const choices=['choice','listen'].includes(type)?pickOptions(item,access==='verified'?verifiedBank(bank,item.grade):bank,type==='listen'):[]
  if(['choice','listen'].includes(type)&&choices.length!==4)throw new Error('보기 네 개를 만들 수 없어요. 다른 유형을 골라 주세요.')
  const cue=type==='spelling'?spellingCue(item,bank):type==='dictate'?dictationCue(item,bank):undefined
  const personal=item.id.startsWith('user-')?{en:item.en,ko:item.ko}:undefined
@@ -76,7 +79,10 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
  const allowed=new Map<string,Set<string>>()
  const query=searchText(scope?.query??'')
  for(const i of pool){
-   if(!scope||!i.senses?.length){source.set(i.id,i);continue}
+   if(!scope||!i.senses?.length){
+    if(canStudy(i,scope?.access)&&(scope?.grade==null||i.grade===scope.grade))source.set(i.id,i)
+    continue
+   }
    const choices=matchingSenses(i,scope,query)
    if(!choices.length)continue
    allowed.set(i.id,new Set(choices.map(s=>s.ko)))
@@ -100,10 +106,18 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
    seen.add(i.id)
  }
  const rank=(i:Item)=>(meta[i.id]?.known?20:0)+(grade==null?0:Math.abs(i.grade-grade))
+ // A review of another sense should not turn a newly introduced word into
+ // a review in the verified track. Keep the shared skill schedule intact.
+ const studied=(i:Item)=>{
+  const history=progress.history.get(i.id)
+  if(!history)return false
+  if(scope?.access!=='verified'||!i.senses)return true
+  return history.some(a=>(recordedSense(i.id,a.sense)??i.senses![0].ko)===i.ko)
+ }
  const buckets=new Map<number,Item[]>(),other:Item[]=[]
  for(const i of source.values()){
   if(seen.has(i.id)||!types.some(t=>useable(i,t)))continue
-  if(progress.history.has(i.id)){other.push(i);continue}
+  if(studied(i)){other.push(i);continue}
   const priority=rank(i)
   if(!buckets.has(priority))buckets.set(priority,[])
   buckets.get(priority)!.push(i)
@@ -126,7 +140,6 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
  const extra=hasPictures?shuffle([...source.values()].filter(i=>hasPicture(i.picture)&&!chosen.has(i.id)&&!dueTypes.has(i.id)))
     .sort((a,b)=>rank(a)-rank(b)):[]
  if(hasPictures)free.sort((a,b)=>Number(hasPicture(a.picture))-Number(hasPicture(b.picture)))
- const studied=(i:Item)=>progress.history.has(i.id)
  const rows=selected.map(item=>{
    const fixed=dueTypes.get(item.id)
    if(fixed)return {item,type:fixed}

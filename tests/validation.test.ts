@@ -1,0 +1,231 @@
+import {checkEvidence,evidenceStamp,countUnique} from './validationEvidence'
+import {expect,it} from 'vitest'
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
+import {baseItems,loadLessons,loadLexicon} from '../src/content/bank'
+import {decodeLessons,decodeTextPack} from '../src/content/lessons'
+import {wordLinks,sentenceReading} from '../src/content/reading'
+import {allMeanings,bookmark,inSense,savedItem} from '../src/domain/senses'
+import {asWords,check,solutions} from '../src/domain/grade'
+import {fitsBlank} from '../src/domain/blank'
+import {hintsFor} from '../src/domain/hints'
+import {filterItems,plan,question,suggested,useable} from '../src/domain/plan'
+import {initialConfig,initialProfile,grades,emptyMeta,taskTypes,type Question} from '../src/domain/model'
+import {askedItem,begin,edit,next,submit,setSession} from '../src/domain/session'
+import {dailyExpression,studyConfig,verifiedBank} from '../src/domain/recommendation'
+import {canStudy,unitKey,contentStamp,materialState,receipts,readReceipts} from '../src/domain/validation'
+import {buildProgress} from '../src/domain/progress'
+import {verify} from '../src/domain/backup'
+
+const bundled=baseItems.slice()
+loadLexicon(decodeTextPack(readFileSync('public/data/words.bin')))
+loadLessons(decodeLessons(readFileSync('public/data/lessons.bin')))
+const lookup=new Map(baseItems.map(i=>[i.id,i]))
+const word=(en:string)=>lookup.get('base-'+en)!
+const entries=baseItems.flatMap(item=>(item.senses??[item]).map(s=>inSense(item,s.ko)))
+const units=new Map(entries.map(i=>[unitKey(i),i]))
+const report=process.env.DAYLING_STATUS==='1'||process.env.npm_lifecycle_event==='validation'
+const issues=checkEvidence(entries,receipts,report)
+const changedLinks=new Set(issues)
+const aliases=countUnique(entries)
+const batches=grades.map((name,g)=>{
+ const rows=entries.filter(i=>i.grade===g)
+ const all=rows.filter(i=>!aliases.has(unitKey(i)))
+ const state=(item:typeof entries[number])=>changedLinks.has(unitKey(item))?'pending':materialState(item)
+ const issued=rows.filter(item=>state(item)==='verified').length
+ const status=all.map(state)
+ const changed=all.filter((i,n)=>status[n]!=='verified'&&status[n]!=='excluded'&&receipts.has(unitKey(i)))
+ const count=(level:number)=>all.filter(i=>Math.min(i.level,3)===level).length
+ const complete=status.filter(s=>s==='verified').length
+ const excluded=status.filter(s=>s==='excluded').length
+ return {name,total:all.length,word:count(1),phrase:count(2),sentence:count(3),complete,excluded,changed:changed.length,
+  pending:all.length-complete-excluded-changed.length,percent:(100*complete/all.length).toFixed(2),
+  aliases:rows.length-all.length,aliasOpen:rows.length-all.length-(issued-complete),issued}
+})
+
+it('counts each sense and issued lesson only once, with no stale or orphaned review records',()=>{
+ expect(entries.length).toBe(units.size)
+ expect(batches.map(v=>v.total+v.aliases)).toEqual([510,4004,14651,13048,6874,3194,734])
+ expect(batches.map(v=>v.total)).toEqual([510,4002,14649,13045,6872,3191,734])
+ expect(aliases.get('base-ask|질문하다')).toBe('base-ask|묻다')
+ expect(aliases.get('base-video|동영상')).toBe('base-video|영상')
+ expect(aliases.has('base-home|집으로')).toBe(false)
+ expect(aliases.has('base-home|집에')).toBe(false)
+ const errors=[...issues]
+ for(const [key,record] of receipts){
+  const item=units.get(key)
+  if(!item||item.grade!==record.grade||materialState(item)==='pending')errors.push(key+' '+record.batch)
+ }
+ if(report){
+  writeFileSync('.local/validation.json',JSON.stringify(batches,null,2))
+  writeFileSync('.local/validation/issues.json',JSON.stringify(errors,null,2))
+  writeFileSync('.local/validation/duplicates.json',JSON.stringify(Object.fromEntries(aliases),null,2))
+  console.table(batches)
+ }
+ expect(errors.slice(0,20)).toEqual([])
+ expect(batches[0].complete).toBe(510)
+})
+
+it('invalidates a changed answer, cue, level, IPA or translation independently of other senses',()=>{
+ const home=word('home'),other=inSense(home,'집으로')
+ const stamp=contentStamp(home)
+ expect(evidenceStamp({...home,example:'This is my home.'})).not.toBe(evidenceStamp({...home,example:'I am at home.'}))
+ const row=unitKey(home)+'|0|'+stamp
+ const checked=readReceipts({'sample.txt':'@0\n'+row})
+ expect(materialState(home,checked)).toBe('verified')
+ expect(materialState(other,checked)).toBe('pending')
+ for(const change of [{ko:'다른 뜻'},{ipa:'x'},{grade:1},{level:2},{tip:'교정'},{alt:['alternative']},{exampleKo:'수정한 번역'}]){
+  expect(materialState({...home,...change},checked)).toBe('pending')
+ }
+ const blocked=readReceipts({'bad.txt':'@0\n'+row+'|오역'})
+ expect(materialState({...home,example:'revision'},blocked)).toBe('excluded')
+ expect(()=>readReceipts({'duplicate.txt':'@0\n'+row+'\n'+row})).toThrow(/검증 기록 오류/)
+ expect(canStudy({...home,ko:''},'preview')).toBe(false)
+ expect(canStudy({...home,id:'user-a'},'verified')).toBe(false)
+ expect(canStudy({...home,id:'user-a'},'preview')).toBe(true)
+})
+
+it('recommends the selected grade and keeps an explicit preview separate from the home screen',()=>{
+ expect(studyConfig(initialConfig,null)).toMatchObject({access:'verified',grade:0})
+ expect(studyConfig(initialConfig,4)).toMatchObject({access:'verified',grade:4})
+ const manual={...initialConfig,grade:2,access:'preview' as const}
+ expect(studyConfig(manual,4)).toMatchObject({grade:2,access:'verified'})
+ expect(studyConfig(manual,4,true)).toMatchObject({grade:2,access:'preview'})
+ expect(studyConfig(initialConfig,null,true)).toMatchObject({grade:null,access:'preview'})
+ const stock=verifiedBank(bundled,0).filter(i=>i.level===1)
+ expect(stock.length).toBeGreaterThanOrEqual(4)
+ for(const item of stock)expect(question(item,'choice',bundled,0,undefined,undefined,'verified').choices).toHaveLength(4)
+ for(let g=0;g<grades.length;g++){
+  const phrase=dailyExpression(baseItems,g,new Date(2026,11,24))
+  if(phrase)expect([phrase.grade,materialState(phrase)]).toEqual([g,'verified'])
+  for(const level of [1,2,3,4,5,6,7,8]){
+   const config=studyConfig({...initialConfig,level,types:suggested(level)},g)
+   const pool=filterItems(baseItems,config)
+   expect(pool.every(i=>i.grade===g&&materialState(i)==='verified')).toBe(true)
+  }
+ }
+})
+
+it('honors seven, zero and incomplete inventories without widening during reviews or endless practice',()=>{
+ const rows=['home','book','apple','music','sun','car','dog'].map(word)
+ const pending={...word('chair'),id:'base-uncertain',en:'unscreened'}
+ const extra=[pending,{...word('water'),id:'user-mine'},word('coffee')]
+ const stock=[...rows,...extra]
+ const config=studyConfig({...initialConfig,size:0,review:100},null)
+ const pool=filterItems(stock,config)
+ const classic=studyConfig(initialConfig,null,true)
+ expect(filterItems(stock,classic).length).toBe(10)
+ expect(filterItems(extra,config)).toHaveLength(0)
+ expect(pool).toHaveLength(7)
+ const p=initialProfile()
+ p.meta[word('home').id]={...emptyMeta(),...bookmark(inSense(word('home'),'집으로'))}
+ for(const [index,item] of [inSense(word('home'),'집으로'),pending,word('coffee'),word('apple')].entries()){
+  const q=question(item,'spelling',baseItems)
+  const session=begin('다른 이력',[q])
+  p.attempts[q.id]={id:q.id,qid:q.id,session:session.id,answer:'miss',item:item.id,sense:item.ko,type:q.type,time:1000+index,updated:1000+index,
+   duration:2,assessment:false,result:'wrong',hint:false,rating:1,retry:0}
+ }
+ const progress=buildProgress(p.attempts)
+ const fixed=plan({pool,types:config.types,size:10,ratio:100,progress,meta:p.meta,grade:0,scope:config,recommended:true})
+ expect(fixed.rows).toHaveLength(7)
+ expect(fixed.scheduled).toBe(1)
+ expect(fixed.reviews).toBe(1)
+ expect(fixed.fresh).toBe(6)
+ expect(fixed.rows.find(r=>r.item.en==='home')?.item.ko).toBe('집')
+ const questions=fixed.rows.map(({item,type})=>question(item,type,stock,0,undefined,undefined,'verified'))
+ const session=begin('기초 어휘',questions,'endless',[],config.types,0)
+ session.criteria=config
+ let current=setSession(p,session)
+ let missed=false
+ for(let n=0;n<25;n++){
+  const s=current.sessions[session.id],q=s.queue[s.cursor]
+  const item=askedItem(lookup.get(q.item)!,q)
+  if(!missed&&q.item==='base-home')missed=true
+  current=edit(current,s.id,{draft:solutions(item,q)[0]})
+  const marked=submit(current,s.id,q.id,item,q.item==='base-home'&&!q.retry&&n<7,Date.now()+200*n,stock)
+  current=next(marked,s.id,marked.sessions[s.id].submitted!,stock)
+ }
+ const issued=current.sessions[session.id].queue
+ expect(missed).toBe(true)
+ expect(issued.length).toBeGreaterThan(25)
+ expect(issued.every(q=>rows.some(i=>i.id===q.item)&&(!q.sense||q.sense===lookup.get(q.item)?.ko))).toBe(true)
+ expect(issued.some(q=>q.item==='base-home'&&q.retry>0)).toBe(true)
+ expect(savedItem(word('home'),current.meta['base-home']).ko).toBe('집으로')
+ expect(initialProfile().prefs.assessed).toBeNull()
+})
+
+it('explains beginner examples with their own usage while keeping the dictionary key',()=>{
+ const at=(en:string,token:string)=>wordLinks({id:'sample',en,ko:'테스트',grade:0,topic:'일상',level:3}).find(l=>l.token===token)
+ for(const [en,token,display,meaning] of [
+  ['My dad is on the train.','on','~에 타고','위에'],
+  ['The clock is on the wall.','on','~에 붙어','위에'],
+  ['Cook the meat for ten minutes.','for','~ 동안','위해'],
+  ['The train leaves at noon.','at','~에','에서'],
+  ['I eat chicken and rice for lunch.','for','~로','위해'],
+  ['The boy in the blue shirt is my friend.','in','~을 입은','안에'],
+  ['Look at the moon.','at','~을 향해','에서']
+ ]){
+  const link=at(en,token)!
+  expect(link.usage?.gloss,en).toBe(display)
+  expect(link.item.ko).toBe(meaning)
+  expect(bookmark(link.item).sense).toBe(meaning)
+ }
+ expect(at('This gift is for you.','for')?.usage).toBeUndefined()
+ expect(at('Is that a horse?','that')?.item.ko).toBe('저것')
+ expect(at('Can you show me that dance?','that')?.item.ko).toBe('그')
+ const drawing=units.get('drill:object-lend:mine-picture|')!
+ expect(wordLinks(drawing).find(l=>l.token==='drawing')).toMatchObject({ambiguous:false,item:{en:'drawing',ko:'그림'}})
+ expect(sentenceReading(word('apple'),word('apple').example!).links.some(l=>l.item.en==='apple')).toBe(false)
+})
+
+for(const [grade,batch] of batches.entries())if(batch.issued)it(batch.name+' runs every released sense through grading, hints, distractors and backup',()=>{
+ const pool=verifiedBank(baseItems,grade)
+ expect(pool.length).toBe(batch.issued)
+ const allowed=new Set(pool.map(i=>i.ko))
+ const problems:string[]=[]
+ const checks:Record<string,number>={}
+ function verifyStored(questions:Question[]){
+  if(!questions.length)return
+  const s=begin('복원 시험',questions)
+  const p=verify(JSON.parse(JSON.stringify(setSession(initialProfile(),s))),lookup)
+  for(const q of p.sessions[s.id].queue){
+   const item=askedItem(lookup.get(q.item)!,q)
+   if(item.grade!==grade||!canStudy(item,'verified')||q.sense&&item.ko!==q.sense)problems.push(q.item+' 복원')
+  }
+ }
+ let saved:Question[]=[]
+ for(const item of pool){
+  const key=unitKey(item)
+  if(item.level===1&&(!item.pos||!item.ipa))problems.push(key+' 품사 또는 발음')
+  if(item.level===1&&item.grade<4&&(!item.example||!item.exampleKo))problems.push(key+' 예문')
+  for(const type of taskTypes){
+   if(!useable(item,type))continue
+   checks[type]=(checks[type]??0)+1
+   const q=question(item,type,baseItems,0,undefined,undefined,'verified')
+   const answers=solutions(item,q)
+   for(const value of answers){
+    if(!value||check(item,q,value,false,baseItems)!=='correct'||check(item,q,value,true,baseItems)!=='correct')problems.push(key+' '+type+' 정답 '+value)
+   }
+   if(check(item,q,'qxz 검증 오답',false,baseItems)==='correct')problems.push(key+' '+type+' 오답')
+   if(type==='choice'||type==='listen'){
+    const valid=q.choices.filter(answer=>allMeanings(item).includes(answer))
+    if(q.choices.length!==4||new Set(q.choices).size!==4||valid.length!==1||valid[0]!==item.ko||!q.choices.every(t=>allowed.has(t)))problems.push(key+' 보기')
+    if(q.choices.some(v=>v!==item.ko&&check(item,q,v)!=='wrong'))problems.push(key+' 보기 채점')
+   }
+   const words=asWords(item.en)
+   if(type==='order'&&(words.length!==q.words.length||[...q.words].sort((a,b)=>a-b).some((v,n)=>v!==n)))problems.push(key+' 배열')
+   if(type==='blank'&&!fitsBlank(words,q))problems.push(key+' 빈칸')
+   const hints=hintsFor(item,q)
+   if(['listen','dictate','speak'].includes(type)&&(hints.example||hints.tip))problems.push(key+' 듣기 단서')
+   if(type==='spelling'&&hints.example&&!hints.example.includes('_____'))problems.push(key+' 예문 가림')
+   saved.push(q)
+   if(saved.length===200){verifyStored(saved);saved=[]}
+  }
+ }
+ verifyStored(saved)
+ expect(problems.slice(0,30)).toEqual([])
+ if(grade===0)expect(Object.keys(checks).sort()).toEqual([...taskTypes].sort())
+ if(report){
+  mkdirSync('.local',{recursive:true})
+  writeFileSync('.local/tasks-'+grade+'.json',JSON.stringify(checks,null,2))
+ }
+},120000)

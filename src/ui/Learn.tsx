@@ -3,6 +3,7 @@ import {ArrowUp,Check,ChevronDown,GraduationCap,Play,SlidersHorizontal, Sparkles
 import {useApp} from '../app'
 import {subtopics} from '../content/subtopics'
 import '../content/forms'
+import {studyConfig} from '../domain/recommendation'
 import {savedItem} from '../domain/senses'
 import {searchText} from '../domain/search'
 import {grades,gradeLabels,levels,taskLabel,taskTypes,type Config,type Task,topics,initialConfig} from '../domain/model'
@@ -18,6 +19,9 @@ export function Learn(){
  const {profile:p,bank,items,progress,changePrefs,start,setOverlay,route,active,go}=useApp()
  const actions=useBarHeight<HTMLDivElement>('--actions-height')
  const c=p.prefs.config
+ const expanded=c.access==='preview'
+ const estimate=p.prefs.assessed??0
+ const effective=useMemo(()=>studyConfig(c,p.prefs.assessed,expanded),[c,p.prefs.assessed,expanded])
  const levelsTitle=useRef<HTMLHeadingElement>(null)
  const settingsTitle=useRef<HTMLHeadingElement>(null)
  const summary=useRef<HTMLDivElement>(null)
@@ -49,11 +53,11 @@ export function Learn(){
  }
  const query=searchText(c.query)
  const results=useMemo(()=>{
-  const all=filterItems(bank,c.queryExact?{...c,queryExact:false}:c)
+  const all=filterItems(bank,effective.queryExact?{...effective,queryExact:false}:effective)
   if(!query)return {pool:all,count:all.length,exact:0}
-  const exact=filterItems(all,{...c,queryExact:true})
+  const exact=filterItems(all,{...effective,queryExact:true})
   return {pool:c.queryExact?exact:all,count:all.length,exact:exact.length}
- },[bank,c,query])
+ },[bank,c,effective,query])
  const pool=results.pool
  const existing=useMemo(()=>{
   if(!query||pool.length)return
@@ -64,8 +68,7 @@ export function Learn(){
   const item=id&&items.get(id)
   if(item&&p.meta[item.id]?.saved)return savedItem(item,p.meta[item.id])
  },[query,pool,added,items,p.meta])
- const estimate=p.prefs.assessed??1
- const preview=useMemo(()=>plan({pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:c.grade??estimate,scope:c}),[pool,progress,p.meta,c,estimate])
+ const preview=useMemo(()=>plan({pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:c.grade??estimate,scope:effective}),[pool,progress,p.meta,c,effective,estimate])
  const count=preview.rows.length
  const group=subtopics.get(c.topic)
  const parent=group?.parent??c.topic
@@ -74,11 +77,11 @@ export function Learn(){
   if(!parent)return []
   const groups=[...subtopics.values()].filter(g=>g.parent===parent)
   if(!groups.length)return []
-  const all=group?filterItems(bank,{...c,topic:parent}):pool
+  const all=group?filterItems(bank,{...effective,topic:parent}):pool
   return [{key:parent,label:parent+' 전체',count:all.length},...groups.map(g=>({
-   key:g.key,label:g.label,count:g===group?pool.length:filterItems(all,{...c,topic:g.key}).length,
+   key:g.key,label:g.label,count:g===group?pool.length:filterItems(all,{...effective,topic:g.key}).length,
   }))]
- },[bank,c,parent,group,pool])
+ },[bank,c,effective,parent,group,pool])
  const example=useMemo(()=>exampleForSet(pool,preview.rows,c.grade??estimate,c.grade==null&&p.prefs.assessed==null&&!c.topic&&!c.query.trim()),[pool,preview.rows,c,estimate,p.prefs.assessed])
  const supported=useMemo(()=>new Set(taskTypes.filter(t=>bank.some(i=>i.level===c.level&&useable(i,t)))),[bank,c.level])
  const incompatible=c.types.filter(t=>!supported.has(t))
@@ -88,7 +91,11 @@ export function Learn(){
   if(types.length)change({types,manualTypes:true})
  }
  const invalidSize=ownSize&&(!Number.isInteger(+sizeValue)||+sizeValue<1||+sizeValue>200)
- const suggestions=useMemo(()=>invalidSize?[]:suggestChanges(bank,c,count),[bank,c,count,invalidSize])
+ const suggestions=useMemo(()=>invalidSize?[]:suggestChanges(bank,effective,count),[bank,effective,count,invalidSize])
+ const extra=useMemo(()=>{
+  if(expanded||invalidSize||count>=(c.size||10))return 0
+  return filterItems(bank,studyConfig(c,p.prefs.assessed,true)).length
+ },[bank,c,p.prefs.assessed,expanded,invalidSize,count])
  const applied=undo&&undo.expected===JSON.stringify(c)?undo:undefined
  const unavailable=c.types.filter(t=>!pool.some(i=>useable(i,t)))
  const byType=c.types.filter(t=>!unavailable.includes(t)).map(type=>({
@@ -101,7 +108,7 @@ export function Learn(){
   target?.scrollIntoView({block:'start'})
  }
  const play=()=>{
-  if(count&&!invalidSize)start(desc+' 학습',preview.rows,c.size?undefined:c)
+  if(count&&!invalidSize)start(desc+' 학습',preview.rows,effective)
  }
  return <div className="columns">
   <div className="stack loose">
@@ -118,7 +125,7 @@ export function Learn(){
     <div className="paper level-sample">
      <label>어휘 수준
       <span className="picker"><select value={c.grade??-1} onChange={e=>change({grade:+e.target.value<0?null:+e.target.value})}>
-       <option value={-1}>자동 추천 · {grades[estimate]} 기준</option>
+       <option value={-1}>{expanded?'전체 수준':'자동 추천'} · {grades[estimate]} {expanded?'우선':'기준'}</option>
        {grades.map((g,i)=><option key={g} value={i}>{g} · {gradeLabels[i]}</option>)}
       </select><ChevronDown size={16} aria-hidden="true"/></span>
      </label>
@@ -127,6 +134,11 @@ export function Learn(){
         :<small>{count?`조건에 맞는 표현 ${pool.length}개는 학습에서 확인해요.`:incompatible.length===c.types.length?'이 단계에 맞는 문제 유형을 선택하세요.':'일치하는 문제가 없어요. 주제나 어휘 수준을 조정해 보세요.'}</small>}
      </div>
     </div>
+     <div className="material-scope" role="group" aria-label="학습 자료 범위">
+      <button type="button" aria-pressed={!expanded} onClick={()=>change({access:'verified'})}>검증 완료만</button>
+      <button type="button" aria-pressed={expanded} onClick={()=>change({access:'preview'})}>검토 중 포함</button>
+     </div>
+     {expanded&&<p className="scope-note">검토 중인 자료와 직접 추가한 자료도 연습해요. 홈 추천에는 검증된 자료만 나와요.</p>}
    </section>
    <section className="paper pad stack">
     <div className="spread"><h2>문제 유형</h2><button className="text-action accent" onClick={()=>change({types:recommendedTypes(c.level),manualTypes:false})}><Sparkles size={15}/> 추천 구성</button></div>
@@ -160,7 +172,7 @@ export function Learn(){
        {c.queryExact&&<Check size={16}/>}정확히 일치{!c.queryExact&&' · '+results.exact+'개'}
       </button>}
       {!pool.length&&existing&&<button type="button" className="text-action accent" onClick={()=>setOverlay({type:'detail',item:existing})}>저장한 표현 보기</button>}
-      {!pool.length&&!existing&&<button type="button" className="text-action accent" aria-haspopup="dialog" onClick={e=>{e.currentTarget.focus({preventScroll:true});setAdding(c.query.trim())}}>단어장에 직접 추가</button>}
+      {!pool.length&&!existing&&!extra&&<button type="button" className="text-action accent" aria-haspopup="dialog" onClick={e=>{e.currentTarget.focus({preventScroll:true});setAdding(c.query.trim())}}>단어장에 직접 추가</button>}
      </div>}
     </div>
     {adding&&<Suspense fallback={<small role="status">입력 화면을 열고 있어요.</small>}>
@@ -187,8 +199,9 @@ export function Learn(){
      <Toggle label="엄격하게 채점" note="대소문자와 구두점까지 확인해요." checked={p.prefs.strict} onChange={strict=>changePrefs({strict})}/>
     </div>}
     <div ref={summary} tabIndex={-1} className="preview stack tight" aria-live="polite">
-      <strong>Lv. {c.level} · {levels[c.level-1]}{c.grade!==null&&' · '+grades[c.grade]}{group&&' · '+group.label}</strong>
-      {invalidSize?<p>1~200 사이의 정수를 입력하세요.</p>:!count?<p>일치하는 문제가 없어요.{incompatible.length===c.types.length?' 문제 유형이나 단계를 조정해 보세요.':suggestions.length===0&&' 주제나 어휘 수준을 조정해 보세요.'}</p>:<>
+      <strong>Lv. {c.level} · {levels[c.level-1]}{effective.grade!==null&&' · '+grades[effective.grade]}{group&&' · '+group.label}</strong>
+      {expanded&&<small className="scope-notice">검토 중인 자료 포함</small>}
+      {invalidSize?<p>1~200 사이의 정수를 입력하세요.</p>:!count?extra?null:<p>일치하는 문제가 없어요.{incompatible.length===c.types.length?' 문제 유형이나 단계를 조정해 보세요.':suggestions.length===0&&' 주제나 어휘 수준을 조정해 보세요.'}</p>:<>
        <p>새 표현 {preview.fresh}개 · 복습 {preview.reviews}개</p>
        {count<c.size&&<small>조건에 맞는 {count}문제만 출제해요.</small>}
        {preview.replaced!==0&&<small>{preview.replaced<0?'복습':'신규'} {Math.abs(preview.replaced)}개를 {preview.replaced<0?'새 표현':'복습'}으로 대체했어요.</small>}
@@ -207,6 +220,10 @@ export function Learn(){
        </details>}
        {unavailable.length>0&&<small>출제 불가 · {unavailable.map(taskLabel).join(', ')}</small>}
       </>}
+      {extra>count&&<div className="preview-option">
+       <small>{count?'':'이 조건에는 검증된 문제가 없어요. '}{c.grade===null?'전체 수준에서 ':''}검토 중인 자료까지 포함하면 {extra.toLocaleString('ko-KR')}개를 연습할 수 있어요.</small>
+       <button type="button" className="text-action accent" onClick={()=>change({access:'preview'})}>범위 넓히기 <ChevronRight size={16}/></button>
+      </div>}
       {applied&&!invalidSize&&<div className="applied-suggestion spread"><small>{applied.label} 적용</small>
        <button className="text-action accent" onClick={()=>change(applied.change)}>되돌리기</button></div>}
       {suggestions.length>0&&<div className="suggestions">

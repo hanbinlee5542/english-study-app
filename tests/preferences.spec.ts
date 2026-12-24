@@ -37,6 +37,7 @@ test('goals, dark mode, validated backup restoration and cross-page storage',asy
 })
 test('L03, L04 — independent grade and topic restrictions',async({page})=>{
  await page.goto('/#learn')
+ await button(page,'검토 중 포함').click()
  await button(page,'세부 설정').click()
  await page.getByLabel('어휘 수준').selectOption('5')
  await button(page,'기술').click()
@@ -128,6 +129,7 @@ test('D04–05 canceled or failed backup never replaces local data and a guest c
 test('L04 — show exact options for an empty set and undo a single filter change at mobile width',async({page})=>{
  await page.setViewportSize({width:320,height:740})
  await page.goto('/#learn/settings')
+ await button(page,'검토 중 포함').click()
  await button(page,'자연').click()
  const search=page.getByLabel('주제 직접 입력')
  const grade=page.getByLabel('어휘 수준')
@@ -158,6 +160,7 @@ test('L04 — show exact options for an empty set and undo a single filter chang
 test('L04, L05 — mobile flow previews the mix and rotates three tasks on one sense offline',async({page,context})=>{
  await page.setViewportSize({width:320,height:685})
  await page.goto('/#learn/settings')
+ await button(page,'검토 중 포함').click()
  await waitForOfflinePack(page)
  const grouping=page.locator('.task-preview')
  const summary=grouping.locator('summary')
@@ -195,6 +198,8 @@ test('L04, L05 — mobile flow previews the mix and rotates three tasks on one s
 test('L03, L04 — select an independent vocabulary band and keep a deliberate task selection on mobile',async({page})=>{
  await page.setViewportSize({width:320,height:740})
  await page.goto('/#learn')
+ await button(page,'검토 중 포함').click()
+ await page.evaluate(()=>window.scrollTo(0,0))
  const grade=page.getByLabel('어휘 수준')
  const level=(n:number)=>page.getByRole('button',{name:new RegExp('^Lv. '+n+' ')})
  await expect(grade).toBeInViewport({ratio:1})
@@ -247,6 +252,8 @@ test('L03, L04 — select an independent vocabulary band and keep a deliberate t
 test('S01, L03, L04 — mobile flow jumps between the selected level, question count and an empty set without altering filters',async({page})=>{
  await page.setViewportSize({width:320,height:680})
  await page.goto('/#learn')
+ await button(page,'검토 중 포함').click()
+ await page.evaluate(()=>window.scrollTo(0,0))
  const level=page.getByRole('heading',{name:'학습 단계'})
  const settings=page.getByRole('heading',{name:'학습 설정'})
  const grade=page.getByLabel('어휘 수준')
@@ -336,6 +343,7 @@ test('mobile flow — jump between settings sections, keep account edits and ret
 test('L03, L04 — mobile flow keeps a selected subtopic, direct search and vocabulary band offline',async({page,context})=>{
  await page.setViewportSize({width:320,height:720})
  await page.goto('/#learn')
+ await button(page,'검토 중 포함').click()
  await waitForOfflinePack(page)
  const branch=page.getByLabel('세부 주제')
  const search=page.getByLabel('주제 직접 입력')
@@ -382,6 +390,7 @@ test('L03, L04 — mobile flow keeps a selected subtopic, direct search and voca
 })
 test('L04 — mobile flow can go up one topic and undo without resetting the other filters',async({page})=>{
  await page.goto('/#learn')
+ await button(page,'검토 중 포함').click()
  const branch=page.getByLabel('세부 주제')
  await button(page,'여행').click()
  await branch.selectOption('여행/호텔과 숙박')
@@ -405,6 +414,7 @@ test('L04 — mobile flow can go up one topic and undo without resetting the oth
 test('L04, L05 — mobile flow narrows a fullwidth query to the reviewed form, then resumes offline',async({page,context})=>{
  await page.setViewportSize({width:320,height:720})
  await page.goto('/#learn')
+ await button(page,'검토 중 포함').click()
  await waitForOfflinePack(page)
  await button(page,'객관식').click()
  await button(page,'한국어 → 영어').click()
@@ -446,6 +456,7 @@ test('L04, L05 — mobile flow narrows a fullwidth query to the reviewed form, t
 test('L04, C03 — mobile flow saves a missing search in place, preserving filters and a private URL',async({page,context})=>{
  await page.setViewportSize({width:320,height:720})
  await page.goto('/#learn')
+ await button(page,'검토 중 포함').click()
  await waitForOfflinePack(page)
  await context.setOffline(true)
  await button(page,'취미').click()
@@ -488,6 +499,7 @@ for(const lesson of [
 ])test('L04, R06 — mobile flow keeps the '+lesson.id+' meaning through an offline mistake, final recall and review',async({page,context})=>{
  await page.setViewportSize({width:320,height:640})
  await page.goto('/#learn')
+ await button(page,'검토 중 포함').click()
  await waitForOfflinePack(page)
  await button(page,lesson.topic).click()
  const branch=page.getByLabel('세부 주제')

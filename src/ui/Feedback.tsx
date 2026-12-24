@@ -6,7 +6,7 @@ import {relatedTo} from '../domain/relations'
 import {homophones,matchingHomophone,pronunciationExample} from '../domain/catalog'
 import {exampleRuns} from '../domain/hints'
 import {inSense} from '../domain/senses'
-import {notation,sentenceReading,tokensOf,wordLinks,type WordLink} from '../content/reading'
+import {notation,sentenceReading,tokensOf,wordLinks,type Usage,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
 import {silence} from '../voice'
@@ -81,7 +81,7 @@ export function ExampleText({item}:{item:Item}){
  )}</span>
 }
 
-type Lookup=(other:Item)=>{'data-lookup':string,onClick:(event:MouseEvent<HTMLButtonElement>)=>void}
+type Lookup=(other:Item,usage?:Usage)=>{'data-lookup':string,onClick:(event:MouseEvent<HTMLButtonElement>)=>void}
 function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup:Lookup,selected:string,select:(token:string)=>void}){
  const panel=useId()
  const choices=useRef<HTMLDivElement>(null)
@@ -104,10 +104,10 @@ function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup
     if(opener instanceof HTMLButtonElement)opener.focus()
     select('')
   }}>
-  {links.map(({item,token,choices:meanings,grammar})=>{
+  {links.map(({item,token,choices:meanings,grammar,usage})=>{
     if(grammar)return <GrammarLink key={'!'+grammar+'|'+token} name={grammar} cue={token}/>
-    if(!meanings)return <button key={item.id+'|'+item.ko} type="button" {...lookup(item)}>
-     <span lang="en">{token.toLowerCase()!==item.en.toLowerCase()?token+' → ':''}{item.en}</span> · {item.ko}
+    if(!meanings)return <button key={item.id+'|'+item.ko} type="button" {...lookup(item,usage)}>
+     <span lang="en">{token.toLowerCase()!==item.en.toLowerCase()?token+' → ':''}{item.en}</span> · {usage?.gloss??item.ko}
     </button>
     const active=token===selected
     return <Fragment key={'?'+token}>
@@ -131,20 +131,20 @@ function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup
 type ReaderView={index:number,open:boolean,token:string}
 export type ReadingPosition={token:string,lookup:string,scroll:number,variant?:ReaderView,sample?:ReaderView}
 type SentenceReader={view:ReaderView,change:(next:ReaderView)=>void,lookup:Lookup}
-export function Explanation({item,panel,onInspect,position,preferred=0}:{item:Item,panel?:ExplanationPanel,preferred?:number,onInspect?:(other:Item,position:ReadingPosition)=>void,position?:ReadingPosition}){
+export function Explanation({item,panel,onInspect,position,preferred=0}:{item:Item,panel?:ExplanationPanel,preferred?:number,onInspect?:(other:Item,position:ReadingPosition,usage?:Usage)=>void,position?:ReadingPosition}){
  const open=panel?.open??true
  const bodyId=useId()
  const [selected,select]=useState(position?.token??'')
  const [variant,setVariant]=useState<ReaderView>(position?.variant??{index:preferred,open:false,token:''})
  const [sample,setSample]=useState<ReaderView>(position?.sample??{index:0,open:false,token:''})
  const {setOverlay,bank}=useApp()
- const opener=(prefix=''):Lookup=>other=>{
+ const opener=(prefix=''):Lookup=>(other,usage)=>{
   const key=prefix+other.id+'|'+other.ko
   return {'data-lookup':key,onClick:event=>{
     silence()
     event.currentTarget.focus({preventScroll:true})
-    if(onInspect)onInspect(other,{variant,sample,token:selected,lookup:key,scroll:event.currentTarget.closest('dialog')?.scrollTop??0})
-    else setOverlay({type:'detail',item:other})
+    if(onInspect)onInspect(other,{variant,sample,token:selected,lookup:key,scroll:event.currentTarget.closest('dialog')?.scrollTop??0},usage)
+    else setOverlay({type:'detail',item:other,usage})
   }}
  }
  const lookup=opener()

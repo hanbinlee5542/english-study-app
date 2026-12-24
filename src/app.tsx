@@ -1,4 +1,5 @@
 import {createContext, useCallback, useContext, useEffect, useMemo, useLayoutEffect, useRef, useState, type ReactNode} from 'react'
+import type {Usage} from './content/reading'
 import type {ReadingPoint} from './ui/listView'
 import {baseItems,createLibrary} from './content/bank'
 import {type Prefs,type Item,type Meta,type Config,type Session,uid} from './domain/model'
@@ -6,6 +7,7 @@ import {creditTime,StudyClock,type TimeTarget} from './domain/activity'
 import {buildProgress} from './domain/progress'
 import {bookmark,isSavedSense} from './domain/senses'
 import {begin,setSession} from './domain/start'
+import {canStudy} from './domain/validation'
 import {question,testQuestion,type StudyPlan} from './domain/plan'
 import {silence} from './voice'
 import {clearPlaylist,makeList,rememberList,type PlayList} from './storage/player'
@@ -25,7 +27,7 @@ export function go(page:Route,id=''){
  if(location.hash!==hash)location.hash=hash
  window.scrollTo(0,0)
 }
-export type Overlay={type:'detail'|'move',item:Item}|{type:'install'|'goal'|'account'|'diagnosis'}|null
+export type Overlay={type:'detail'|'move',item:Item,usage?:Usage}|{type:'install'|'goal'|'account'|'diagnosis'}|null
 function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
  const [route,setRoute]=useState(getRoute)
  const [message,setMessage]=useState('')
@@ -69,11 +71,14 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   setOverlay(null)
   go('study',s.id)
  }
- function start(title:string,rows:StudyPlan['rows'],endless?:Config){
+ function start(title:string,rows:StudyPlan['rows'],criteria?:Config){
   try{
-   const queue=rows.map(({item,type,gap,gapLength})=>question(item,type,bank,0,gap,gapLength))
-   const s=begin(title,queue,endless?'endless':'normal',[],endless?.types,endless?.grade??profile.prefs.assessed??1)
-   if(endless)s.criteria=endless
+   const eligible=rows.filter(({item})=>canStudy(item,criteria?.access))
+   if(!eligible.length){notify('지금 학습할 수 있는 문제가 없어요. 다른 표현을 골라 주세요.');return}
+   const queue=eligible.map(({item,type,gap,gapLength})=>question(item,type,bank,0,gap,gapLength,criteria?.access))
+   const s=begin(title,queue,criteria?.size===0?'endless':'normal',[],criteria?.types,criteria?.grade??profile.prefs.assessed??0)
+   if(criteria)s.criteria=criteria
+   if(eligible.length<rows.length)notify('수정 중인 문제를 제외하고 '+queue.length+'문제를 시작해요.')
    launch(s)
   }catch(e){notify((e as Error).message)}
  }

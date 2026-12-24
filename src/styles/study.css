@@ -69,7 +69,9 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .letter-diff [lang=en]{line-height:1.85}
 .letter-diff .missing,.letter-diff .typo{text-decoration:underline;text-underline-offset:3px}
 .diff .extra{color:var(--danger);background:var(--red-bg)}
-.difficulty{border-top:1px solid var(--line);padding-top:16px;flex-wrap:wrap}
+.difficulty{border-top:1px solid var(--line);padding-top:16px}
+.review-date{display:block;margin-top:8px;line-height:1.55;overflow-wrap:anywhere}
+.review-date span{display:block;color:var(--strong);margin-bottom:2px}
 .difficulty .chips button{padding:7px 13px;min-height:35px}
 .explanation .expand{padding:10px 0}
 .explain-body{margin-top:12px;padding:20px;border-radius:15px;background:var(--soft);font-size:.96rem}

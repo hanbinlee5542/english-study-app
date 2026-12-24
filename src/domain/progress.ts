@@ -53,6 +53,15 @@ export function masteryOf(entries:Attempt[]){
  return reached
 }
 export type Track={item:string,skill:number,card:Card,last:Task, attempts:Attempt[],errors:Attempt[],graduated:boolean}
+// Only suggest a longer interval for consecutive independent answers. Review
+// cards group several task types and senses, but the suggestion is more specific.
+export function suggestEasy(track:Track|undefined,a:Attempt){
+ if(!track||!independent(a)||!first(a)||a.rating!==3||a.updated!==a.time||a.duration<=0||a.duration>=4)return false
+ if(track.attempts.at(-1)?.id!==a.id)return false
+ const previous=track.attempts.at(-2)
+ return !!previous&&previous.session!==a.session&&previous.type===a.type&&previous.sense===a.sense&&
+   previous.rating>=3&&independent(previous)
+}
 export type Progress=ReturnType<typeof buildProgress>
 export function buildProgress(records:Profile['attempts']){
  const all=dedupedAttempts(records)

@@ -3,7 +3,7 @@ import {verify} from '../src/domain/backup'
 import { type Item,emptyMeta,initialProfile,type Profile } from '../src/domain/model'
 import { filterItems,plan,question } from '../src/domain/plan'
 import { alignment,check,normalize,solutions } from '../src/domain/grade'
-import { buildProgress,summarize } from '../src/domain/progress'
+import { buildProgress,summarize,suggestEasy } from '../src/domain/progress'
 import { begin,setSession,submit,next,edit,adjust } from '../src/domain/session'
 
 const bank:Item[]=Array.from({length:24},(_,i)=>({en:'word'+i,ko:'단어'+i,topic:'일상',grade:i%7,level:1,id:'w'+i}))
@@ -32,6 +32,36 @@ it('A02 keeps the denominator after retries and ignores duplicate submissions',(
  expect(info.tracks.size).toBe(10)
  expect(info.tracks.get('w0|1')?.card.reps).toBe(1)
  expect(info.wrong).toHaveLength(2)
+})
+it('R02 suggests Easy only after another set and changes the same review on request',()=>{
+ const first=start(initialProfile(),1),item=bank[0],q=first.p.sessions[first.id].queue[0]
+ const once=submit(edit(first.p,first.id,{draft:item.en,activeSeconds:3}),first.id,q.id,item,false,100)
+ const previous=Object.values(once.attempts)[0]
+ const again=start(next(once,first.id,previous.id,bank),1)
+ const twice=submit(edit(again.p,again.id,{draft:item.en,activeSeconds:1.2}),again.id,again.p.sessions[again.id].queue[0].id,item,false,86400100)
+ const last=twice.attempts[twice.sessions[again.id].submitted!]
+ const getTrack=(p:Profile)=>buildProgress(p.attempts).tracks.get(item.id+'|1')!
+ const regular=getTrack(twice)
+ expect(suggestEasy(getTrack(once),previous)).toBe(false)
+ expect(last.rating).toBe(3)
+ expect(suggestEasy(regular,last)).toBe(true)
+ for(const change of [{duration:0},{duration:4},{hint:true},{retry:1},{assessment:true},{sense:'다른 뜻'},{session:previous.session},{updated:last.time+1}]){
+   expect(suggestEasy(regular,{...last,...change})).toBe(false)
+ }
+ for(const change of [{hint:true},{rating:2 as const},{result:'wrong' as const},{type:'choice' as const},{sense:'다른 뜻'}]){
+   expect(suggestEasy({...regular,attempts:[{...previous,...change},last]},last)).toBe(false)
+ }
+ const changed=adjust(twice,last.id,4)
+ const easy=getTrack(changed)
+ expect(suggestEasy(easy,changed.attempts[last.id])).toBe(false)
+ expect(easy.card.reps).toBe(2)
+ expect(+easy.card.due).toBeGreaterThan(+regular.card.due)
+ const restored=adjust(changed,last.id,3)
+ expect(getTrack(restored).card).toEqual(regular.card)
+ expect(suggestEasy(getTrack(restored),restored.attempts[last.id])).toBe(false)
+ expect(summarize(easy.attempts)).toMatchObject({primary:2,rate:100})
+ const hinted=submit(edit(again.p,again.id,{hints:['첫 글자'],draft:item.en,activeSeconds:1.2}),again.id,again.p.sessions[again.id].queue[0].id,item,false,86400100)
+ expect(getTrack(hinted).attempts.at(-1)?.rating).toBe(2)
 })
 it('A03 separates listening from meaning and graduates after two later sets',()=>{
  let p=initialProfile()

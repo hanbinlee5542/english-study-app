@@ -33,9 +33,8 @@ export function submit(p:Profile,id:string,qid:string,item:Item,reveal=false,now
  }
  const hint=s.hints.length>0||reveal
  const result=reveal?'revealed':check(item,q,value,p.prefs.strict,bank)
- const easy=s.activeSeconds>0&&s.activeSeconds<4&&Object.values(p.attempts).some(a=>a.item===q.item&&a.type===q.type&&independent(a))
  const a:Attempt={id:uid(),item:q.item,...(q.sense?{sense:q.sense}:{}),qid,session:id,type:q.type,duration:s.activeSeconds,assessment:s.mode==='test',retry:q.retry,answer:value,time:now,updated:now,result,hint,
-  rating:result!=='correct'?1:hint?2:easy?4:3}
+  rating:result!=='correct'?1:hint?2:3}
  return setSession({...p,attempts:{...p.attempts,[a.id]:a}},{...s,submitted:a.id,updated:now})
 }
 export function adjust(p:Profile,id:string,rating:Attempt['rating']){

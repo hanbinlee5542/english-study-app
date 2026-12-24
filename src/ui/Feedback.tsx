@@ -1,7 +1,7 @@
 import { Fragment, useId, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react'
 import { CircleCheck, CircleX, BookOpen, ChevronLeft, ChevronRight, ChevronDown, Lightbulb } from 'lucide-react'
 import { useApp } from '../app'
-import { type Item,type Question,type Attempt,labels } from '../domain/model'
+import { type Item,type Question,type Attempt,labels,skillOf } from '../domain/model'
 import {relatedTo} from '../domain/relations'
 import {homophones,matchingHomophone} from '../domain/catalog'
 import {exampleRuns} from '../domain/hints'
@@ -14,6 +14,7 @@ import {pictureData,type Description} from '../content/scenes'
 import {blankPrompt} from '../domain/blank'
 import {type Diff,asWords,check,strictFor,alignment,solutions,descriptionExamples,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
 import {adjust} from '../domain/session'
+import {nextLabel,suggestEasy} from '../domain/progress'
 import { ComparedText, LocalComparison } from './Comparison'
 import { Picture } from './Picture'
 import { grammarFor } from '../content/grammar'
@@ -227,7 +228,9 @@ function OtherDescriptions({item,items}:{item:Item,items:Description[]}){
 }
 
 export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,region:RefObject<HTMLDivElement|null>,id:string}){
- const {profile,update,bank}=useApp()
+ const {profile,update,bank,progress}=useApp()
+ const track=progress.tracks.get(a.item+'|'+skillOf[a.type])
+ const recommend=suggestEasy(track,a)
  const correct=a.result==='correct',personal=a.result==='self',revealed=a.result==='revealed'
  const meaning=['meaning','choice','listen'].includes(q.type)
  const speech=q.type==='repeat'||q.type==='speak'
@@ -294,7 +297,18 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
     <p className="sub">자동 채점을 보류했어요. 내 선택은 복습 일정에만 반영돼요.</p>
     <div className="chips"><button aria-pressed={a.selfOK===false} onClick={()=>change(1)}>다시 연습</button><button aria-pressed={a.selfOK===true} onClick={()=>change(3)}>{ambiguousSpeech?'맞게 말했어요':'뜻이 맞아요'}</button></div>
     {comparison&&!ambiguousSpeech&&!strictOnly&&!typo&&<LocalComparison key={a.id+'|'+target} reference={target} answer={a.answer}/>}
-  </div>:correct&&!a.retry&&<div className="spread difficulty"><small>체감 난이도</small><div className="chips">{([2,3,4] as const).map(r=><button key={r} aria-pressed={a.rating===r} onClick={()=>change(r)}>{labels[r-1]}</button>)}</div></div>}
+  </div>:correct&&!a.retry&&<div className="difficulty">
+    <div className="spread wrap">
+     <small>체감 난이도</small>
+     <div className="chips" role="group" aria-label="체감 난이도">
+      {([2,3,4] as const).map(r=><button key={r} type="button" aria-pressed={a.rating===r} onClick={()=>change(r)}>{labels[r-1]}</button>)}
+     </div>
+    </div>
+    {track&&<small className="review-date" aria-live="polite" aria-atomic="true">
+     {recommend&&<span>빠르게 다시 맞혔어요. ‘쉬움’을 추천해요.</span>}
+     다음 복습 · {nextLabel(track.card.due)}
+    </small>}
+  </div>}
   <Explanation item={item}/>
  </div>
 }

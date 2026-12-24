@@ -161,7 +161,39 @@ export function Explanation({item,expanded=false,onInspect,position}:{item:Item,
  </div>
 }
 
-function OtherDescriptions({items}:{items:Description[]}){
+function CaptionTerms({item,en}:{item:Item,en:string}){
+ const {setOverlay}=useApp()
+ const [selected,select]=useState('')
+ const links=wordLinks({...item,en})
+ const notes=notation(en)
+ const lookup:Lookup=other=>({'data-lookup':other.id+'|'+other.ko,onClick:()=>{
+   silence()
+   setOverlay({type:'detail',item:other})
+ }})
+ return <div className="explain-body caption-terms stack tight">
+   {notes.map(note=><div className="reading-note" key={note.short}><span lang="en">{note.short}</span> → <span lang={/[가-힣]/.test(note.long)?'ko':'en'}>{note.long}</span></div>)}
+   {!!links.length&&<DictionaryLinks links={links} lookup={lookup} selected={selected} select={select}/>}
+ </div>
+}
+
+function CaptionTools({item,en,title}:{item:Item,en:string,title:string}){
+ const [open,setOpen]=useState(false)
+ const panel=useId()
+ return <div className="caption-tools">
+  <div className="spread">
+   <button type="button" className="text-action" aria-expanded={open} aria-controls={panel}
+    aria-label={title+' 단어 '+(open?'접기':'보기')} onClick={()=>setOpen(!open)}>
+    <BookOpen size={16}/>단어 {open?'접기':'보기'}<ChevronDown size={15}/>
+   </button>
+   <Listen key={en} phrase={en} label={title+' 듣기'}/>
+  </div>
+  <div id={panel} hidden={!open}>
+   {open&&<CaptionTerms key={en} item={item} en={en}/>}
+  </div>
+ </div>
+}
+
+function OtherDescriptions({item,items}:{item:Item,items:Description[]}){
  const [position,setPosition]=useState(0)
  const [en,ko]=items[position]
  function step(delta:number){
@@ -177,10 +209,8 @@ function OtherDescriptions({items}:{items:Description[]}){
     <button type="button" className="icon" aria-label="다음 묘사 예시" onClick={()=>step(1)}><ChevronRight size={18}/></button>
    </div>}
   </div>
-  <div className="spread">
-   <div aria-live="polite" aria-atomic="true"><span lang="en">{en}</span><small>{ko}</small></div>
-   <Listen key={en} phrase={en} label="묘사 예시 듣기"/>
-  </div>
+  <div aria-live="polite" aria-atomic="true"><span lang="en">{en}</span><small>{ko}</small></div>
+  <CaptionTools item={item} en={en} title="묘사 예시"/>
  </section>
 }
 
@@ -220,6 +250,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
     <div><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={comparison?.diff} side="from" strict={strict}/></span>
      {correct&&descriptions?.translation&&<small>{descriptions.translation}</small>}
     </div>
+    {correct&&descriptions?.translation&&<CaptionTools item={item} en={a.answer} title="내 답"/>}
   </div>}
   <div className="solution">
    {scene&&<small>묘사 예시</small>}
@@ -239,7 +270,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
       <strong>그림에서 찾을 수 있는 표현</strong>
       <div className="row">{concepts.map(({label,found})=><span key={label} className={'tag'+(found?' matched':'')}>{found&&<CircleCheck size={14}/>}{found||label}</span>)}</div>
       <small>내가 쓴 핵심어 · {matches.join(', ')||'없음'}</small>
-      {!!descriptions?.alternatives.length&&<OtherDescriptions key={a.id} items={descriptions.alternatives}/>}
+      {!!descriptions?.alternatives.length&&<OtherDescriptions key={a.id} item={item} items={descriptions.alternatives}/>}
    </div>}
    {mismatch.length>0&&!personal&&<div className="diff">
     {letter?<SpellingDifference diff={diff}/>:

@@ -73,3 +73,7 @@ rusty|3|일상|형용사|녹슨/녹이 슨|오래된 금속 표면이 갈색으�
 rusty|3|학교/취미|형용사|실력이 녹슨/서툴러진/감이 떨어진/예전 같지 않은|한동안 연습을 하지 못해 예전만큼 잘 안 될 때|My English is a little rusty.|영어를 한동안 안 썼더니 감이 좀 떨어졌어요.
 vanity|3|일상|명사|세면대 수납장/화장대|세면대 아래나 거울 앞에 놓는 가구|We keep spare towels in the bathroom vanity.|욕실 세면대 수납장에 여분의 수건을 보관해요.
 vanity|5|감정|명사|허영심/허영/자만심|겉으로 보이는 모습에 지나치게 신경 쓰는 마음|He bought the watch out of vanity.|그는 허영심에 그 시계를 샀어요.
+beep|2|일상/기술|명사|삐 소리/신호음/전자음|기기에서 짧게 한 번 나는 소리|I heard a beep from the kitchen.|주방에서 삐 소리가 났어요.
+beep|2|일상/기술|동사|삐 소리가 나다/삐 소리를 내다/삐삐 울리다/삑 소리가 나다|전자 기기가 소리로 작동 상태를 알릴 때|The timer will beep when it's ready.|준비되면 타이머에서 삐 소리가 날 거예요.
+draft|3|일상|명사|외풍/틈새바람/샛바람|문이나 창문 틈으로 들어오는 차가운 공기|I can feel a draft by the window.|창가에 외풍이 느껴져요.
+heat|2|일상|명사|난방/난방비|집 안의 온도를 올리거나 그 비용을 낼 때|Does the rent include heat?|월세에 난방비가 포함돼요?

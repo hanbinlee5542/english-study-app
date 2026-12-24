@@ -40,6 +40,8 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 
 환경 변수 `DAYLING_LINKS`를 `1`로 설정하고 `pnpm exec vitest run tests/content.test.ts`를 실행하면 `.local/open-choices.json`에 여러 뜻 중 선택이 필요한 표현과 해당 공용 문장, 문형 및 상황 ID가 기록된다. 새 문맥을 연결할 때는 이 파일에서 용례를 대조하고 두 가지로 읽힐 수 있는 조합은 그대로 둔다. 이미 한 가지로 해석한 연결의 정확도는 별도로 확인한다. `DAYLING_LOOKUP=have,get`으로 같은 검사를 실행하면 `.local/lookup.json`에서 지정한 표제어에 연결한 문형·상황·표기·선택한 뜻·원문을 확인할 수 있다. 여러 뜻을 제시하는 경우 선택한 뜻을 비워 둔다.
 
+숫자와 단위로 명사를 꾸미는 표현은 `src/domain/quantities.ts`에서 확인한다. `ten-minute`와 `10-minute`, `fifth-floor`와 `5th-floor`는 각각 같은 뜻으로 처리한다. 해설에는 숫자가 포함된 원래 표현을 남기고 문법 사전의 **복합 형용사**로 연결한다. 일반 채점에서는 단위와 값이 같은 등록 표현의 표기를 바꿔 쓸 수 있다. 엄격 채점에서는 적힌 표기까지 대조한다. `twenty-second`처럼 뜻이 여러 가지인 표현이나 `11st-floor`처럼 순서가 잘못된 표기는 자동으로 바꾸지 않는다.
+
 `src/content/auxiliaries.ts`는 have, be, do 등이 문장에서 하는 역할에 따라 동사 묶음을 문법 사전에 연결한다. ‘The bus has stopped.’에서 **has stopped**는 현재완료 해설을 열고, **stopped**는 단어 stop을 연다. ‘I have a bike.’에서는 have의 동사 뜻을 표시한다. `DAYLING_GRAMMAR=1`로 실행하면 `.local/auxiliaries.json`에서 각 문법 묶음의 용례를 검토할 수 있다. 이 규칙은 해설에만 사용하며 답안 채점이나 정답률을 바꾸지 않는다.
 
 ### 발음과 품사 확인

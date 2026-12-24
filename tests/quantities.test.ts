@@ -1,6 +1,6 @@
 import {expect,it} from 'vitest'
 import {alignment,check,contrastWords,semanticDifference} from '../src/domain/grade'
-import {standardizedNumbers} from '../src/domain/quantities'
+import {standardizedNumbers,measureModifier} from '../src/domain/quantities'
 import type {Item} from '../src/domain/model'
 import {question} from '../src/domain/plan'
 
@@ -14,6 +14,8 @@ it('F01, P07 matches cardinal expressions without rounding or ignoring the sign'
   ['five thousand six hundred and forty','5,640'],['a thousand and one','1,001'],
   ['one hundred and three thousand two hundred nine','103209'],
   ['minus five','-5'],['negative two point zero five','-2.05'],
+  ['the fifth-floor unit','the 5th-floor unit'],['a twenty-first-floor apartment','a 21st-floor apartment'],
+  ['a two-bedroom house','a 2-bedroom house'],['a twenty-five-minute walk','a 25-minute walk'],
   ['a two-hour trip','a 2-hour trip'],['a twenty-five-year-old','a 25-year-old'],
   ['zero point one zero','0.10'],['twenty-two','22'],["three o'clock",'3:00'],
   ['three thirty p.m.','3:30 PM'],['ten am','10:00 a.m.'],["eleven o'clock at night",'11:00 at night']
@@ -47,6 +49,8 @@ it('F01, F02 avoids definitive feedback based on unlike quantities or reordered 
  for(const [left,right] of [
   ['It takes two hours.','It takes three hours.'],['At 3:00 pm.','At 3:00 am.'],
   ['At 3:15.','At 3:50.'],['It is minus five degrees.','It is five degrees.'],
+  ['The fifth-floor apartment.','The 6th-floor apartment.'],
+  ['A ten-minute walk.','A 15-minute walk.'],
   ['The code is 023.','The code is 23.'],['She paid $1,500.','She paid $1.50.']
  ]){
   expect(semanticDifference(left,right),left).toBe('number')
@@ -61,4 +65,17 @@ it('P07 keeps a multiword quantity intact in partial dictation feedback',()=>{
  expect(contrastWords(source,diff,'from')?.filter(p=>p.highlight)).toEqual([{word:'cards.',highlight:true}])
  const error=alignment('She has thirty two bags.','She has 23 bags.')
  expect(contrastWords('She has thirty two bags.',error,'from')?.filter(p=>p.highlight).map(p=>p.word)).toEqual(['thirty','two'])
+})
+it('F01, F04 interprets common measurement compounds while leaving unsupported or ambiguous hyphens alone',()=>{
+ for(const [input,key,label] of [
+  ['two-bedroom','2-bedroom','침실이 2개인'],['3-room','3-room','방이 3개인'],
+  ['Fifth-floor','5th-floor','5층에 있는'],['twelfth-floor','12th-floor','12층에 있는'],
+  ['twenty-first-floor','21st-floor','21층에 있는'],['113th-floor','113th-floor','113층에 있는'],
+  ['thirty-five-minute','35-minute','35분'],['20-hour','20-hour','20시간'],['twelve-foot','12-foot','12피트'],
+  ['seven-year-old','7-year-old','7살의 · 7년 된']
+ ])expect(measureModifier(input),input).toMatchObject({key,label})
+ for(const value of ['two-bedrooms','twenty-second','two-floor','first-day','20th-hour','13rd-floor','11st-floor','1rd-floor','005-day','-5-year','3-day-long','three-thing','home-made','second-hand']){
+  expect(measureModifier(value),value).toBeUndefined()
+  expect(standardizedNumbers(value),value).toBe(value)
+ }
 })

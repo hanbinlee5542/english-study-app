@@ -17,6 +17,47 @@ function underHundred(words:string[],start:number):Part|undefined{
  if(digit>0&&digit<10)return {value:decade*10+digit,end:start+(last?1:2)}
  if(last===undefined)return {value:decade*10,end:start+1}
 }
+const ordinal='- first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth'.split(' ')
+const decades='- - twentieth thirtieth fortieth fiftieth sixtieth seventieth eightieth ninetieth'.split(' ')
+const suffix=(n:number)=>n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'} as Record<number,string>)[n%10]??'th'
+function ordinalPrefix(word:string){
+ const digits=/^([1-9]\d{0,2})(st|nd|rd|th)$/.exec(word)
+ if(digits)return digits[2]===suffix(+digits[1])?+digits[1]:undefined
+ if(ordinal.indexOf(word)>0)return ordinal.indexOf(word)
+ if(decades.indexOf(word)>1)return decades.indexOf(word)*10
+ const [first,tail,extra]=word.split('-')
+ const decade=tens.indexOf(first),last=ordinal.indexOf(tail)
+ if(extra===undefined&&decade>1&&last>0&&last<10)return decade*10+last
+}
+const measurements=new Map(Object.entries({
+ year:'년',month:'개월',week:'주',day:'일',hour:'시간',minute:'분',mile:'마일',meter:'미터',
+ dollar:'달러',page:'쪽',step:'단계',seat:'석',bedroom:'개',foot:'피트',kilometer:'킬로미터',
+ liter:'리터',pound:'파운드',inch:'인치',block:'블록',room:'개'
+}))
+
+// Limit explanations to reviewed units. In particular, twenty-second can be
+// an ordinal on its own, and a fifth-floor room is not a five-floor building.
+export function measureModifier(input:string){
+ if(!input.includes('-'))return
+ const word=input.toLowerCase()
+ if(word.endsWith('-floor')){
+   const value=ordinalPrefix(word.slice(0,-6))
+   if(value)return {key:value+suffix(value)+'-floor',unit:'floor',label:value+'층에 있는'}
+   return
+ }
+ const age=word.endsWith('-year-old')
+ const stem=age?word.slice(0,-4):word
+ const cut=stem.lastIndexOf('-'),unit=stem.slice(cut+1)
+ const name=measurements.get(unit)
+ if(cut<1||!name)return
+ const prefix=stem.slice(0,cut)
+ const value=/^[1-9]\d{0,5}$/.test(prefix)?+prefix:underHundred([prefix],0)?.value
+ if(!value)return
+ const label=age?value+'살의 · '+value+'년 된':unit==='bedroom'||unit==='room'?
+    (unit==='bedroom'?'침실':'방')+'이 '+value+'개인':value+name
+ return {key:value+'-'+unit+(age?'-old':''),unit,label}
+}
+
 function hundreds(words:string[],start:number):Part|undefined{
  const first=words[start]==='a'&&words[start+1]==='hundred'?1:small.indexOf(words[start])
  if(first<1||first>9||words[start+1]!=='hundred')return underHundred(words,start)
@@ -63,14 +104,7 @@ export function numericUnits(text:string):Unit[]{
   const amount=cardinal(words,index)
   let end=amount?.end??index+1
   let key=amount?String(amount.value):words[index]?.replace(/\b\d{1,3}(?:,\d{3})+\b/g,n=>n.replaceAll(',',''))
-  // Leave -second intact. For example twenty-second can be an ordinal.
-  if(key?.includes('-')&&!minus){
-   const compound=/^([a-z]+(?:-[a-z]+)?)(-(?:year|month|week|day|hour|minute|mile|meter|dollar|page|step|seat|bedroom)\b.*)$/.exec(key)
-   if(compound){
-    const first=underHundred([compound[1]],0)
-    if(first)key=first.value+compound[2]
-   }
-  }
+  if(key?.includes('-')&&!minus)key=measureModifier(key)?.key??key
   if(minus&&!/^\d+(?:\.\d+)?$/.test(key)){
    end=start+1
    key=words[start]
@@ -111,6 +145,10 @@ function comparable(token:string){
 // A different set of units, word order or phrasing needs human review.
 // For example "one hour" and "sixty minutes" are not a numerical error.
 export function quantitiesDiffer(left:string,right:string){
+ // Keep the ordinal marker meaningful while comparing different floor numbers.
+ const floor=(s:string)=>s.replace(/\b(\d+)(?:st|nd|rd|th)-floor\b/g,'$1-ordinal-floor')
+ left=floor(left)
+ right=floor(right)
  const number=/[+-]?\b\d+(?::\d{2}[ap]m|:\d{2}|\.\d+)?\b/g
  const a=left.match(number),b=right.match(number)
  if(!a||!b||a.map(comparable).join(' ')===b.map(comparable).join(' '))return false

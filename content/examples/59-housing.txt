@@ -156,3 +156,4 @@ grout|The grout between the tiles is gray.|타일 사이의 줄눈은 회색이�
 masonry|The brick masonry around the window needs repair.|창문 둘레의 벽돌 구조물을 수리해야 해요.
 roofer|The roofer found a small leak above the kitchen.|지붕 수리공이 주방 위쪽 지붕에서 물이 조금 새는 곳을 찾았어요.
 flammable|The label says the liquid is flammable.|라벨에는 그 액체에 불이 잘 붙는다고 적혀 있어요.
+heating|Does the rent cover heating?|월세에 난방비도 포함되나요?|집을 구할 때는 heating이 난방 요금을 뜻하기도 해요. 냉방은 air conditioning이라고 해요.

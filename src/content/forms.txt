@@ -534,3 +534,5 @@ drafty draftier draftiest
 moldy moldier moldiest
 rusty rustier rustiest
 squeaky squeakier squeakiest
+@noun
+heating

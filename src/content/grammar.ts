@@ -1,4 +1,5 @@
 import type {Item} from '../domain/model'
+import {measureModifier} from '../domain/quantities'
 import wordLinks from './grammar-words.txt?raw'
 
 export type GrammarEntry=[title:string,structure:string,description:string,example:string,translation:string]
@@ -50,6 +51,7 @@ export const grammar:GrammarEntry[]=[
  ['지시 표현','this / that + 단수, these / those + 복수','가까운 대상을 하나 가리킬 때 this, 여럿이면 these를 써요. 먼 대상에는 that, those를 써요. 명사 없이 단독으로 쓸 수도 있어요.','This is my desk. Those are your books.','이건 내 책상이고 저것들은 네 책이야.'],
  ['부정대명사','someone / anyone / nothing + 단수 동사','특정하지 않은 사람이나 사물을 가리켜요. -one, -body, -thing으로 끝나는 부정대명사는 주어일 때 일반적으로 단수로 다뤄요. 꾸며 주는 형용사는 뒤에 둬요.','Is anybody here free this afternoon?','여기 오늘 오후에 시간 되는 사람 있나요?'],
  ['셀 수 없는 명사','some + 명사 / a piece of + 명사','advice, information, furniture처럼 보통 낱개로 세지 않는 명사에는 바로 a를 붙이거나 복수형을 쓰지 않아요. 개수를 셀 때는 알맞은 단위를 더해요.','She gave me two pieces of advice.','그녀가 제게 조언을 두 가지 해 줬어요.'],
+ ['복합 형용사','숫자-단위 + 명사','숫자와 단위를 붙여 뒤의 명사를 꾸밀 때는 하이픈(-)으로 연결하고 단위는 단수로 써요. ten minutes가 a ten-minute walk로 바뀌어요. 층을 나타내는 fifth-floor처럼 순서를 나타내는 말도 쓸 수 있어요.','It’s a ten-minute walk to the station.','역까지 걸어서 10분 거리예요.'],
  ['수량 표현','many / few + 복수 명사, much / little + 셀 수 없는 명사','개수는 many, few로, 양은 much, little로 나타내요. few와 little은 거의 없다는 뜻이고 a few와 a little은 조금 있다는 뜻이에요.','We have a few cups but very little tea.','컵은 몇 개 있지만 차는 거의 없어요.'],
  ['위치를 나타내는 전치사','위치 + 기준이 되는 대상','above는 기준보다 높은 곳, below는 낮은 곳에 써요. 두 물건 사이에는 between A and B를, 여럿에 둘러싸여 있을 때는 among을 쓸 수 있어요.','The clock is above the door.','시계가 문 위쪽에 있어요.'],
  ['이동을 나타내는 전치사','동사 + into / onto / toward + 장소','into는 안으로, onto는 표면 위로 옮겨 가는 움직임을 말해요. toward는 어느 쪽으로 가는지 방향을 알려 줘요.','A cat jumped onto the bench.','고양이 한 마리가 벤치 위로 뛰어올랐어요.'],
@@ -129,6 +131,7 @@ function searchKey(value:string){
 const patterns=new Map<string,string>([
  ['아직 하지 않은 일','have yet to|has yet to|had yet to'],
  ['완료 분사구문','having pp|having p.p.'],
+ ['복합 형용사','하이픈|숫자 단위|복합형용사|수사 명사'],
  ['가정법 도치','had I known|had we known'],
  ['의무와 필요','have to|has to|had to'],
  ['일반동사 의문문','do you|does she|did you|do 의문문|did 의문문'],
@@ -163,7 +166,7 @@ const searchable=grammar.map(row=>({row,key:searchKey(row.join(' '))}))
 export function searchGrammar(query:string){
  const term=searchKey(query)
  if(!term)return grammar
- const pattern=patterns.get(term)
+ const pattern=measureModifier(term)?'복합 형용사':patterns.get(term)
  const topics=new Set(wordTopics.filter(link=>searchKey(link.en)===term).map(link=>link.topic))
  const singleWord=/^[a-z]+$/.test(term)&&topics.size?new RegExp('\\b'+term+'\\b','i'):undefined
  const matches:GrammarEntry[]=[],others:GrammarEntry[]=[]

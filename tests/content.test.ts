@@ -599,6 +599,16 @@ it('F04, C06 understands known objects inside separable phrasal verbs and preser
  expect(maskedExample({...entry,example:'She set the money aside on Friday.'})).toBe('She _____ on Friday.')
 })
 
+it('F04 explains hyphenated measurements and keeps their digits in the original input',()=>{
+ const en='It is a 10-minute walk to my fifth-floor apartment.'
+ expect(notation(en)).toEqual([{short:'10-minute',long:'10분'},{short:'fifth-floor',long:'5층에 있는'}])
+ const row={id:'manual',en,ko:'',level:4,grade:3,topic:'일상'}
+ expect(wordLinks(row).filter(l=>l.grammar).map(l=>[l.token,l.grammar])).toEqual([['10-minute','복합 형용사'],['fifth-floor','복합 형용사']])
+ expect(tokensOf('A “20-minute” call. A (21st-floor) view.')).toEqual(['A','20-minute','call','A','21st-floor','view'])
+ expect(notation('A two-day stay and a two-day trip.')).toHaveLength(1)
+ expect(notation('We have 20 minutes.')).toHaveLength(0)
+ for(const query of ['하이픈','복합 형용사','two-bedroom','twenty-first-floor','15-minute'])expect(searchGrammar(query)[0][0],query).toBe('복합 형용사')
+})
 it('F04 checks each reviewed verb in every exercise built from the same frame',()=>{
  const seen=new Set<string>(),errors:string[]=[]
  let count=0

@@ -29,10 +29,10 @@
     ]
   },
   "selected": {
-    "phrases": 195,
+    "phrases": 196,
     "sentences": 162,
     "byLevel": [
-      195,
+      196,
       57,
       54,
       14,
@@ -44,7 +44,7 @@
       20,
       88,
       150,
-      68,
+      69,
       16,
       8,
       7
@@ -52,23 +52,23 @@
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 371,
+    "sentences": 417,
     "byLevel": [
       0,
-      79,
+      85,
+      71,
       65,
-      53,
-      53,
-      64,
-      57
+      59,
+      72,
+      65
     ],
     "byGrade": [
       61,
-      70,
-      45,
-      50,
-      35,
-      51,
+      74,
+      56,
+      74,
+      40,
+      53,
       59
     ],
     "sources": [
@@ -923,6 +923,65 @@
           "lesson:house-cubes",
           "lesson:house-light"
         ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.3",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:housing-rent",
+          "lesson:housing-open",
+          "lesson:housing-furniture",
+          "lesson:housing-keys",
+          "lesson:housing-window",
+          "lesson:housing-sink",
+          "lesson:housing-tour",
+          "lesson:housing-dogs",
+          "lesson:housing-floor",
+          "lesson:housing-parking",
+          "lesson:housing-heat",
+          "lesson:housing-faucet",
+          "lesson:housing-lease",
+          "lesson:housing-deposit",
+          "lesson:housing-plumber",
+          "lesson:housing-buzz",
+          "lesson:housing-handyman",
+          "lesson:housing-draft",
+          "lesson:housing-bedrooms",
+          "lesson:housing-floor-room",
+          "lesson:housing-walk",
+          "lesson:housing-next",
+          "lesson:housing-cold",
+          "lesson:housing-change",
+          "lesson:housing-earlier",
+          "lesson:housing-roommate",
+          "lesson:housing-agent",
+          "lesson:housing-vent",
+          "lesson:housing-noise",
+          "lesson:housing-washer",
+          "lesson:housing-refund",
+          "lesson:housing-before",
+          "lesson:housing-bills",
+          "lesson:housing-fix",
+          "lesson:housing-lights",
+          "lesson:housing-choice",
+          "lesson:housing-upstairs",
+          "lesson:housing-distance",
+          "lesson:housing-repair-call",
+          "lesson:housing-notice",
+          "lesson:housing-renew",
+          "lesson:housing-warn",
+          "lesson:housing-route",
+          "lesson:housing-ad",
+          "lesson:housing-pocket",
+          "lesson:housing-elevator"
+        ]
       }
     ]
   },
@@ -949,47 +1008,47 @@
     ]
   },
   "unique": {
-    "phrases": 1359,
-    "sentences": 31074,
+    "phrases": 1360,
+    "sentences": 31120,
     "byLevel": [
-      1359,
-      3043,
-      5033,
-      6157,
-      6730,
-      5540,
-      4571
+      1360,
+      3049,
+      5039,
+      6169,
+      6736,
+      5548,
+      4579
     ],
     "byGrade": [
       246,
-      2841,
-      11861,
-      9941,
-      4987,
-      2166,
+      2845,
+      11872,
+      9966,
+      4992,
+      2168,
       391
     ]
   },
   "byTopic": {
     "일상": {
-      "phrases": 162,
-      "sentences": 1759,
+      "phrases": 163,
+      "sentences": 1805,
       "byLevel": [
-        162,
-        306,
-        345,
-        349,
-        296,
-        244,
-        219
+        163,
+        312,
+        351,
+        361,
+        302,
+        252,
+        227
       ],
       "byGrade": [
         85,
-        590,
-        772,
-        264,
-        198,
-        12,
+        594,
+        783,
+        289,
+        203,
+        14,
         0
       ]
     },

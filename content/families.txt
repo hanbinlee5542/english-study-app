@@ -254,3 +254,4 @@ dormitory dorm
 condominium condo
 cockroach roach
 list listing
+heat heating

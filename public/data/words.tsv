@@ -665,7 +665,7 @@
 2	음식/건강	동사	chew	씹다	tʃu		Chew each bite before you swallow.	한입씩 입에 넣은 음식을 씹은 다음 삼키세요.
 2	음식/건강	동사	swallow	삼키다	ˈswɑloʊ		Chew each bite before you swallow.	한입씩 입에 넣은 음식을 씹은 다음 삼키세요.
 2	음식	동사	smoke	훈제하다/훈연하다	smoʊk	[["2","음식","동사","훈제하다/훈연하다","음식 조리법","They smoke the fish over wood chips.","나무 조각을 태운 연기로 생선을 훈제해요.",""],["2","자연","명사","연기","공기 중에 보이는 것","Smoke rose from the chimney.","굴뚝에서 연기가 피어올랐어요.",""],["2","건강/사회","동사","담배를 피우다/흡연하다/담배 피다","금연 공간","You can't smoke inside.","실내에서는 담배를 피우면 안 돼요.",""]]
-2	음식	동사	heat	데우다/가열하다/뜨겁게 하다	hit	[["2","음식","동사","데우다/가열하다/뜨겁게 하다","요리 준비","Heat the oil in a pan.","팬에 기름을 데우세요.",""],["2","자연","명사","더위/열기/열","여름 날씨","We stayed inside to escape the heat.","더위를 피하려고 실내에 있었어요.",""]]
+2	음식	동사	heat	데우다/가열하다/뜨겁게 하다	hit	[["2","음식","동사","데우다/가열하다/뜨겁게 하다","요리 준비","Heat the oil in a pan.","팬에 기름을 데우세요.",""],["2","자연","명사","더위/열기/열","여름 날씨","We stayed inside to escape the heat.","더위를 피하려고 실내에 있었어요.",""],["2","일상","명사","난방/난방비","집 안의 온도를 올리거나 그 비용을 낼 때","Does the rent include heat?","월세에 난방비가 포함돼요?",""]]
 1	음식/자연	동사	feed	먹이를 주다/먹이다/밥을 주다	fid	[["1","음식/자연","동사","먹이를 주다/먹이다/밥을 주다","배고픈 반려동물을 돌볼 때","It's my turn to feed the cat.","제가 고양이 밥을 줄 차례예요.",""],["3","기술","명사","게시물 목록/피드/소식란","소셜 미디어에서 새 소식을 훑어볼 때","That video appeared in my feed.","그 영상이 제 피드에 떴어요.",""]]
 2	음식/직장	동사	pack	포장하다/싸다/꾸리다	pæk	[["2","음식/직장","동사","포장하다/싸다/꾸리다","점심이나 작은 물건을 챙겨 담을 때","I pack my lunch every morning.","저는 매일 아침 점심 도시락을 싸요.",""],["2","여행","동사","짐을 싸다/짐을 꾸리다/챙기다","여행을 위해 가방을 준비할 때","I still need to pack for the trip.","아직 여행 짐을 싸야 해요.",""],["2","쇼핑","명사","묶음/한 팩/팩","여러 개가 한 포장으로 나올 때","We need a pack of batteries.","건전지 한 묶음이 필요해요.",""]]
 2	음식	형용사	spicy	매운	ˈspaɪsi		One red chili made the soup too spicy.	빨간 고추 하나 때문에 국이 너무 매워졌어요.
@@ -4089,7 +4089,7 @@
 3	학교	동사	retell	다시 이야기하다/다시 말하다	ɹiˈtɛl		Please retell the story in your own words.	이야기를 자신의 말로 다시 들려주세요.
 3	학교	동사	rewrite	다시 쓰다/고쳐 쓰다	ɹiˈɹaɪt		I'll rewrite the last paragraph tonight.	오늘 밤에 마지막 문단을 다시 쓸게요.
 3	학교	동사	proofread	교정하다/교열하다/오자를 확인하다	ˈpɹufˌɹid		I'll proofread your report after lunch.	점심 후에 보고서의 오탈자를 확인해 줄게요.	read와 마찬가지로 과거형과 과거분사는 끝부분을 /ɹɛd/로 발음해요.		글의 오탈자
-3	직장	동사	draft	초안을 작성하다/초안을 쓰다	dɹæft	[["3","직장","동사","초안을 작성하다/초안을 쓰다","글의 첫 버전을 만드는 행동","Could you draft a response?","답변 초안을 작성해 주실 수 있나요?",""],["3","직장/학교","명사","초안/원고/초고","수정 전의 글","Please read my first draft.","제 초고를 읽어 주세요.",""]]
+3	직장	동사	draft	초안을 작성하다/초안을 쓰다	dɹæft	[["3","직장","동사","초안을 작성하다/초안을 쓰다","글의 첫 버전을 만드는 행동","Could you draft a response?","답변 초안을 작성해 주실 수 있나요?",""],["3","직장/학교","명사","초안/원고/초고","수정 전의 글","Please read my first draft.","제 초고를 읽어 주세요.",""],["3","일상","명사","외풍/틈새바람/샛바람","문이나 창문 틈으로 들어오는 차가운 공기","I can feel a draft by the window.","창가에 외풍이 느껴져요.",""]]
 3	직장	동사	double-check	재확인하다/다시 확인하다	ˈdʌbəlˌtʃɛk		Could you double-check the date on my booking?	제가 예약한 날짜를 다시 한번 확인해 주실래요?
 3	직장	동사	arise	발생하다/생기다	ɚˈaɪz		Let me know if any problems arise.	문제가 생기면 알려 주세요.	문제가 저절로 생긴다는 뜻이라 문제가 주어로 와요.
 3	사회	동사	rebuild	다시 짓다/재건하다	ɹiˈbɪld		Local volunteers helped rebuild the playground.	지역 자원봉사자들이 놀이터를 다시 짓는 일을 도왔어요.
@@ -7441,7 +7441,7 @@
 3	일상	형용사	moldy	곰팡이가 핀/곰팡이 난	ˈmoʊldi		The bread was already moldy.	빵에 벌써 곰팡이가 피어 있었어요.
 3	일상	형용사	rusty	녹슨/녹이 슨	ˈɹʌsti	[["3","일상","형용사","녹슨/녹이 슨","오래된 금속 표면이 갈색으로 변했을 때","The gate has a rusty hinge.","대문 경첩에 녹이 슬었어요.",""],["3","학교/취미","형용사","실력이 녹슨/서툴러진/감이 떨어진/예전 같지 않은","한동안 연습을 하지 못해 예전만큼 잘 안 될 때","My English is a little rusty.","영어를 한동안 안 썼더니 감이 좀 떨어졌어요.",""]]
 3	일상	형용사	squeaky	삐걱거리는/찍찍거리는	ˈskwiki		That squeaky door woke the baby.	저 문이 삐걱거리는 바람에 아기가 깼어요.
-3	일상	명사	plumbing	배관/수도 설비/배관 공사	ˈplʌmɪŋ		There's a problem with the plumbing upstairs.	위층 배관에 문제가 있어요.	끝의 b는 소리 내지 않아요. 배관을 고치는 사람은 plumber예요.
+3	일상	명사	plumbing	배관/수도 설비/배관 공사	ˈplʌmɪŋ		There's a problem with the plumbing upstairs.	위층 배관에 문제가 있어요.	가운데 mb에서 b는 소리 내지 않아요. 배관을 고치는 사람은 plumber예요.
 3	일상	명사	handyman	집수리 기사/수리공	ˈhændiˌmæn		We hired a handyman to fix the door.	문을 고치려고 수리공을 불렀어요.	여러 가지 집수리 일을 하는 사람을 가리켜요. 복수형은 handymen이에요.
 3	일상	명사	toolbox	공구함/공구 상자	ˈtulˌbɔks		The hammer is in the red toolbox.	망치는 빨간 공구함 안에 있어요.
 3	일상	명사	screw	나사/나사못	skɹu		One screw is missing from the shelf.	선반에 나사 하나가 빠져 있어요.
@@ -7479,3 +7479,5 @@
 4	기술	명사	masonry	벽돌 공사/석조 공사/조적	ˈmeɪsənɹi		The brick masonry around the window needs repair.	창문 둘레의 벽돌 구조물을 수리해야 해요.
 4	직장	명사	roofer	지붕 수리공/지붕 시공 기술자	ˈɹufɚ		The roofer found a small leak above the kitchen.	지붕 수리공이 주방 위쪽 지붕에서 물이 조금 새는 곳을 찾았어요.
 4	일상	형용사	flammable	불이 잘 붙는/인화성의/가연성의	ˈflæməbəl		The label says the liquid is flammable.	라벨에는 그 액체에 불이 잘 붙는다고 적혀 있어요.
+2	일상	명사	heating	난방/난방 시설/난방비	ˈhitɪŋ		Does the rent cover heating?	월세에 난방비도 포함되나요?	집을 구할 때는 heating이 난방 요금을 뜻하기도 해요. 냉방은 air conditioning이라고 해요.
+2	일상/기술	명사	beep	삐 소리/신호음/전자음	bip	[["2","일상/기술","명사","삐 소리/신호음/전자음","기기에서 짧게 한 번 나는 소리","I heard a beep from the kitchen.","주방에서 삐 소리가 났어요.",""],["2","일상/기술","동사","삐 소리가 나다/삐 소리를 내다/삐삐 울리다/삑 소리가 나다","전자 기기가 소리로 작동 상태를 알릴 때","The timer will beep when it's ready.","준비되면 타이머에서 삐 소리가 날 거예요.",""]]

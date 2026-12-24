@@ -179,3 +179,4 @@
 3|일상|circuit breaker|회로 차단기/차단기|The circuit breaker tripped again.|차단기가 또 내려갔어요.|차단기가 자동으로 내려갈 때는 동사 trip을 써요.|circuit breakers
 3|일상|garbage disposal|음식물 쓰레기 분쇄기/음식물 분쇄기/주방용 분쇄기|The garbage disposal is making a strange noise.|음식물 분쇄기에서 이상한 소리가 나요.|미국의 주방에서 싱크대 아래에 설치하는 기계를 이렇게 불러요.|garbage disposals
 3|일상|extension cord|연장선/전기 연장선/연장 코드|Do you have an extension cord I can borrow?|제가 빌릴 수 있는 전기 연장선이 있나요?|미국에서는 콘센트까지 닿도록 잇는 전선을 이렇게 불러요.|extension cords
+3|일상|according to|~에 따르면/따르면/~에 의하면/~에 의거하여|According to the map, we're almost there.|지도를 보니 거의 다 왔네요.|지도나 기사처럼 정보의 출처를 말할 때 뒤에 그 출처를 붙여요.

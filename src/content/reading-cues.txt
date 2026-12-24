@@ -1535,3 +1535,13 @@ have|지니다|@ a key with me
 have|~하게 하다|@ the leak fixed;@ a plumber check;@ someone look at
 take|필요로 하다|what would it @
 take|걸리다|how long will the repairs @
+beep|삐 소리|a/the/each/short/loud @;@ from the kitchen;two/three @
+beep|삐 소리가 나다|keeps/kept/is/was/will/started @;detector/timer/alarm @;@ at night
+draft|외풍|@ by/near/under the window/door;feel a @;a cold @
+heat|난방|rent include/cover @;@ included in the rent;turn on/off the @;the @ is on/off
+heat|데우다|@ the oil/water/milk/soup/pan;@ it up
+heat|더위|escape the @;in the summer @;@ of the sun
+heating|난방|@ included in the rent;rent include/cover @;pay for @;central @;the @ is off
+draft|초안|a/the/first/final/rough @ of;send the @;finish the @;@ to the team
+draft|초안을 작성하다|@ a/the email/response/proposal/report;@ an email
+list|나열하다|@ all the

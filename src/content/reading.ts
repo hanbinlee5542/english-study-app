@@ -1,6 +1,7 @@
 import type {Item} from '../domain/model'
 import {inSense} from '../domain/senses'
 import {contractions} from '../domain/grade'
+import {measureModifier} from '../domain/quantities'
 import {actionFor,adjectiveAt,expressionAt} from './anchors'
 import {auxiliaryAt} from './auxiliaries'
 import {formCandidates,pairedSpelling,findWord} from './forms'
@@ -38,13 +39,24 @@ for(const line of cues.split(/\r?\n/)){
 }
 
 export function tokensOf(text:string){
- return text.trim().split(/\s+/).map(word=>word.replaceAll('’',"'").replace(/^[^a-zA-ZÀ-ÿ]+|[^a-zA-ZÀ-ÿ]+$/g,''))
+ return text.trim().split(/\s+/).map(raw=>{
+   const word=raw.replaceAll('’',"'")
+   if(/^\D{0,2}\d/.test(word)){
+    const number=word.replace(/^[("“']+/,'').replace(/[^a-z]+$/i,'')
+    if(measureModifier(number))return number
+   }
+   return word.replace(/^[^a-zA-ZÀ-ÿ]+|[^a-zA-ZÀ-ÿ]+$/g,'')
+ })
 }
 const fixedNotes=new Map([
  ['Boston','보스턴'],['Chicago','시카고'],['New York','뉴욕'],['Seattle','시애틀'],["o'clock",'시각을 나타내는 ~시']
 ])
 export function notation(text:string){
  const notes=contractions(text)
+ if(text.includes('-'))for(const short of new Set(tokensOf(text))){
+  const match=measureModifier(short)
+  if(match)notes.push({short,long:match.label})
+ }
  for(const [short,long] of fixedNotes){
   if(text.includes(short)&&new RegExp('\\b'+short+'\\b').test(text))notes.push({short,long})
  }
@@ -132,6 +144,12 @@ export function wordLinks(item:Item):WordLink[]{
      continue
     }
    }
+  }
+  const modifier=measureModifier(word)
+  if(modifier){
+   const entry=findWord(modifier.unit)
+   if(entry)result.set('!measure|'+word,{item:entry,token,ambiguous:false,grammar:'복합 형용사'})
+   continue
   }
   if(other.has(token)||other.has(token+' '+raw[index+1])||other.has(raw[index-1]+' '+token))continue
   const pair=pairedSpelling(word,words[index+1])

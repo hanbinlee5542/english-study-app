@@ -1,9 +1,9 @@
 # 집과 생활용품
-entrance main|The main entrance is just past the garden gate.|정원 대문을 지나면 바로 주 출입구가 나와요.
+entrance main|The main entrance is just past the garden gate.|정원 대문을 지나면 바로 주출입구가 나와요.
 roof garage|The garage roof needs repairs.|차고 지붕을 수리해야 해요.
-ceiling|The ceiling is too high for me to reach.|제가 손을 뻗어도 닿지 않을 만큼 천장이 높아요.
-stairs basement|These stairs go down to the basement.|이 계단은 지하실로 내려가요.
-hall corner|At the end of the hall, turn the corner.|복도 끝에서 모퉁이를 도세요.
+ceiling|The ceiling is too high for me to reach.|천장이 너무 높아서 손이 닿지 않아요.|too high for me to reach는 너무 높아서 내 손이 닿지 않는다는 말이에요.
+stairs basement|These stairs go down to the basement.|이 계단을 내려가면 지하실이 나와요.
+hall corner|At the end of the hall, turn the corner.|복도 끝에서 모퉁이를 도세요.|여기서 hall은 복도예요. a concert hall에서는 공연장처럼 넓은 공간을 가리켜요.
 balcony|There's a balcony on the east side of the building.|건물 동쪽에 발코니가 있어요.
 furniture comfortable|The furniture is old but comfortable.|가구가 낡았지만 편안해요.|가구 한 점은 a piece of furniture라고 해요.
 shelf|I found a towel on the shelf.|선반에서 수건 하나를 찾았어요.
@@ -11,7 +11,7 @@ bottom|My keys were at the bottom of my bag.|열쇠가 가방 맨 밑에 있었�
 drawer pull|Pull the drawer open slowly.|서랍을 천천히 당겨 여세요.
 carpet curtain:curtains color|The curtains are the same color as the carpet.|커튼 색이 카펫과 같아요.
 pillow blanket soft|Could I have a soft pillow and a blanket?|부드러운 베개와 담요를 좀 주시겠어요?
-sheet:sheets closet|I put clean sheets in the closet.|깨끗한 침대 시트를 벽장에 넣었어요.
+sheet:sheets closet|I put clean sheets in the closet.|깨끗한 침대 시트를 벽장에 넣었어요.|여기서 sheets는 침대에 까는 천이에요. a sheet of paper는 종이 한 장을 뜻해요.
 basket laundry|The laundry basket is full.|빨래 바구니가 가득 찼어요.
 towel soap|Here's a towel and some soap.|수건과 비누 여기 있어요.
 comb toothbrush|My comb is next to my toothbrush.|제 빗은 칫솔 옆에 있어요.
@@ -23,14 +23,14 @@ oven stove|The bread is in the oven and the soup is on the stove.|빵은 오븐 
 alarm battery|The smoke alarm needs a new battery.|화재경보기의 건전지를 바꿔야 해요.
 charger lend|Could you lend me your charger?|충전기 좀 빌려주실래요?|빌려주는 쪽은 lend, 빌리는 쪽은 borrow를 써요.
 rubbish|The bin is full of rubbish.|쓰레기통에 쓰레기가 가득해요.|미국에서는 일상 쓰레기를 보통 trash나 garbage라고 해요.
-trash throw|Throw the paper in the trash.|종이는 쓰레기통에 버리세요.
+trash throw|Throw the paper in the trash.|종이는 쓰레기통에 버리세요.|throw는 보통 던진다는 뜻이에요. 여기서 throw something in the trash는 무언가를 쓰레기통에 버리라는 말이에요.
 dust|There's dust under the sofa.|소파 밑에 먼지가 있어요.
 chore:chores|We do the chores together.|우리는 집안일을 함께 해요.
 tool:tools hammer|I keep my hammer with the other tools.|망치는 다른 도구들과 함께 보관해요.
-nail hit|Hit the nail with the hammer.|망치로 못을 치세요.
+nail hit|Hit the nail with the hammer.|망치로 못을 치세요.|여기서 nail은 망치로 박는 못이에요. 손이나 발에 대해 말할 때는 손톱이나 발톱을 뜻해요.
 rope careful|Be careful not to trip over the rope.|밧줄에 걸려 넘어지지 않도록 조심하세요.
 string|Tie the box with a piece of string.|끈으로 상자를 묶으세요.
-plastic metal prefer|I prefer metal shelves to plastic ones.|저는 플라스틱 선반보다 금속 선반이 더 좋아요.
+plastic metal prefer|I prefer metal shelves to plastic ones.|저는 플라스틱 선반보다 금속 선반이 더 좋아요.|plastic ones의 ones는 앞에서 말한 shelves를 대신해요.
 size choose|Choose the size that fits your room.|방에 맞는 크기를 선택하세요.
 middle|Leave some space in the middle.|가운데에 공간을 좀 남겨 두세요.
 front knock|Knock on the front door.|현관문을 두드리세요.

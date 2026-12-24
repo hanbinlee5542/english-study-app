@@ -1,6 +1,6 @@
 # 여행, 여가, 일상에서 자주 바뀌는 뜻
-free|2|일상/학교/여행|형용사|비어 있는/사용할 수 있는/빈|다른 사람이 쓰지 않는 자리나 공간|Is this seat free?|이 자리 비어 있나요?
-light|2|여행|명사|신호등/교통 신호|운전 중 교차로 앞에서|Turn right at the next light.|다음 신호등에서 오른쪽으로 도세요.
+free|2|일상/학교/여행|형용사|비어 있는/사용할 수 있는/빈/비어 있다/쓸 수 있는|다른 사람이 쓰지 않는 자리나 공간|Is this seat free?|이 자리 비어 있나요?
+light|2|여행|명사|신호등/교통 신호/교통 신호등|운전 중 교차로 앞에서|Turn right at the next light.|다음 신호등에서 오른쪽으로 도세요.
 play|1|일상/취미|동사|놀다/뛰놀다|아이들이 자유롭게 시간을 보낼 때|The kids play outside in the yard.|아이들은 밖에 나가 마당에서 놀아요.
 play|1|취미|동사|경기하다/운동하다/하다/치다/시합하다|축구나 테니스 같은 스포츠|We play tennis after school.|우리는 방과 후에 테니스를 쳐요.
 play|1|취미|동사|연주하다/치다/켜다/불다|악기로 음악을 들려줄 때|My aunt plays the piano.|이모는 피아노를 치세요.
@@ -11,8 +11,8 @@ play|3|취미|동사|연기하다/역을 맡다/역할을 맡다|영화에서 �
 picture|0|일상/취미|명사|그림|연필이나 물감으로 그린 것|Draw a picture of your family.|가족 그림을 그려 보세요.
 picture|1|취미/여행|명사|사진|카메라로 찍은 것|May I take a picture of the lake?|호수 사진을 한 장 찍어도 될까요?
 picture|4|감정|동사|상상하다/마음속에 그리다/떠올리다|눈앞에 없는 모습을 머릿속에 그릴 때|I can picture the room clearly.|방의 모습이 선명하게 떠올라요.
-gate|2|일상|명사|대문/문/출입문|담장이나 울타리의 출입구|The main entrance is just past the garden gate.|정원 대문을 지나면 바로 주 출입구가 나와요.
-gate|2|여행|명사|탑승구/게이트|공항에서 비행기를 타러 가는 곳|Our gate is near the cafe.|우리 탑승구는 카페 근처예요.
+gate|2|일상|명사|대문/문/출입문|담장이나 울타리의 출입구|The main entrance is just past the garden gate.|정원 대문을 지나면 바로 주출입구가 나와요.
+gate|2|여행|명사|탑승구/게이트/탑승 게이트|공항에서 비행기를 타러 가는 곳|Our gate is near the cafe.|우리 탑승구는 카페 근처예요.
 travel|1|여행|명사|여행|다른 곳에 다녀오는 활동 자체|Travel is a fun way to learn a language.|여행은 언어를 재미있게 배울 수 있는 방법이에요.
 travel|1|여행|동사|여행하다/이동하다/다니다|교통수단을 이용해 다른 지역으로 갈 때|We travel by train every summer.|우리는 여름마다 기차로 여행해요.
 travel|3|학교/자연|동사|전달되다/전해지다/퍼지다/이동하다|소리나 빛이 공간을 지나갈 때|Sound travels through the air.|소리는 공기를 통해 전달돼요.
@@ -28,7 +28,7 @@ time|0|일상|명사|시간/때|바로 지금 무언가를 할 여유|Do you hav
 time|1|일상|명사|번/회/횟수|같은 일이 몇 차례 있었는지 셀 때|I called her three times.|저는 그녀에게 세 번 전화했어요.
 time|1|일상/여행|명사|시각/시간/시|시계의 숫자로 묻는 하루 중 지점|What time is it?|지금 몇 시예요?
 key|0|일상|명사|열쇠/키|잠긴 문을 여는 도구|Is this your key?|이게 네 열쇠야?
-key|2|기술/취미|명사|키/건반/자판|컴퓨터나 피아노에서 손가락으로 누르는 부분|Press any key to start.|아무 키나 눌러서 시작하세요.
+key|2|기술/취미|명사|키/건반/자판의 글쇠/글쇠|컴퓨터나 피아노에서 손가락으로 누르는 부분|Press any key to start.|아무 키나 눌러서 시작하세요.
 key|3|학교/직장|형용사|핵심적인/중요한/핵심의|여러 내용 중 가장 중심이 되는 것|Please write down the key points.|핵심 내용을 적어 주세요.
 key|3|학교/직장|명사|비결/해결의 실마리/열쇠|어떤 성과를 이루게 해 주는 중요한 요소|Practice is the key to success.|연습은 성공의 비결이에요.
 key|4|취미|명사|조/조성|음악에서 중심이 되는 음의 체계|Can you sing in a lower key?|좀 더 낮은 조로 노래할 수 있나요?

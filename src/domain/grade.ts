@@ -3,6 +3,7 @@ import {standardSpelling} from '../content/spelling'
 import {standardizedNumbers,numericUnits,quantitiesDiffer} from './quantities'
 import type { Item, Question, Task, Attempt } from './model'
 
+import {withdrawnAnswer} from './editions'
 import {matchingHomophone} from './catalog'
 import {blankAnswers} from './blank'
 import { asWords, normalize } from './normalize'
@@ -82,6 +83,7 @@ export function check(item:Item,q:Question,value:string,strict=false,bank?:Item[
  if(speech&&bank&&matchingHomophone(item,bank,value,true))return 'self'
  if(q.type==='describe') return 'self'
  if(q.type==='meaning'){
+  if(withdrawnAnswer(item,v=>norm(v)===actual))return 'wrong'
   if(item.senses?.some(s=>s.ko!==item.ko&&[s.ko,...s.meanings].some(v=>norm(v)===norm(value))))return 'wrong'
   return 'self'
  }

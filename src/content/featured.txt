@@ -39,7 +39,7 @@
 2|1|취미|go for a walk|산책하러 가다|산책하다|Let's go for a walk.|산책하러 가요.|go for a 뒤에 짧은 활동을 나타내는 명사를 써요.
 2|2|일상|on my way|가는 중|가는 길에|I'm on my way.|지금 가는 중이에요.|목적지는 to 뒤에 붙이지만 home 앞에는 to를 쓰지 않아요.
 2|2|여행|around the corner|모퉁이를 돌면|바로 근처에|The park is around the corner.|모퉁이를 돌면 공원이 있어요.|시간에 쓰면 얼마 남지 않았다는 뜻도 있어요.
-2|2|쇼핑|try it on|입어 보다|입어보다,신어 보다|Can I try it on?|입어 봐도 될까요?|대명사 it은 try와 on 사이에 둬요.
+2|2|쇼핑|try it on|입어 보다|입어보다,신어 보다,써 보다|Can I try it on?|입어 봐도 될까요?|대명사 it은 try와 on 사이에 둬요.
 2|2|건강|get some rest|좀 쉬다|휴식을 취하다|You should get some rest.|좀 쉬는 게 좋겠어요.|rest는 여기서 셀 수 없는 명사예요.
 2|3|직장|run out of time|시간이 다 되다|시간이 부족해지다|We ran out of time.|시간이 다 됐어요.|run out of 뒤에는 다 쓴 대상을 넣어요.
 2|3|감정|a bit nervous|조금 긴장한|약간 긴장한|I'm a bit nervous.|조금 긴장돼요.|a bit은 형용사의 정도를 낮춰 줘요.

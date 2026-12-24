@@ -174,7 +174,7 @@ base-mouth|입|dwQ0R6qOyH8djrSo
 base-tooth|이|2NmCNAFHPS6NaFN7
 base-hand|손|nYyNKPVYnbN3su6A
 base-foot|발|PrbT11fqyWFIEMfe
-base-leg|다리|XDwAWgViCQifTKOV
+base-leg|다리|hfvV8HmgcWNtZK1C
 base-arm|팔|V7gV1yxzJPBZsnFZ
 base-sick|아픈|0JFe5n81Cl6q0L16
 base-sad|슬픈|jrY51MJ4OtxOg03I
@@ -264,7 +264,7 @@ base-animal|동물|zwDcTM1UWwpbK8uH
 base-cow|소|qADMobqLbC0Z2tZC
 base-pig|돼지|XvpSdavmKhGfyNSB
 base-rabbit|토끼|SbIdFMTyJtY4bFv0
-base-horse|말|NpenSeYglsW9_Hug
+base-horse|말|iHE2JaUdcfHnDPQx
 base-sheep|양|KVHQC8W6UTsO0kHh
 base-bear|곰|sEwHv4OlaNGb1NsO
 base-lion|사자|LS1aWV0MAh5kDiGM
@@ -492,7 +492,7 @@ lesson:first-bears||bydgDT9GBpWB_oA8
 lesson:first-trees||-2PmFjXGocr7KZ4Q
 lesson:first-hear-rain||gYFI5YPOHPs1FoQd
 lesson:first-fish||iRqI6LT2iyeZNanz
-lesson:first-legs||N0EAb6J14mA_F_qn
+lesson:first-legs||v7aw95TrR5DP_zQT
 lesson:first-see||kFa3XyuQFKX7YnTH
 lesson:first-mother||efRp61pSzMeV98wy
 lesson:first-trees-road||XRMo7CIy8xQckEo9

@@ -58,7 +58,7 @@ cover|2|학교/일상|명사|표지/덮개|책의 맨 앞면|Look at the cover o
 cover|3|직장/쇼핑|동사|부담하다/보장하다/지불하다/충당하다|누가 비용을 맡는지 물을 때|Does the warranty cover repairs?|보증으로 수리비가 처리되나요?
 cover|3|직장/학교|동사|다루다/포함하다|수업에서 배우는 내용|We'll cover the last chapter today.|오늘은 마지막 장을 다룰 거예요.
 top|2|일상/여행|명사|맨 위/꼭대기/위/상단|계단을 끝까지 오른 곳|I'll wait at the top of the stairs.|계단 맨 위에서 기다릴게요.
-top|2|쇼핑|명사|상의/윗옷|바지와 맞춰 입는 옷|This top goes well with jeans.|이 상의는 청바지에 잘 어울려요.
+top|2|쇼핑|명사|상의/윗옷/상체에 입는 옷|바지와 맞춰 입는 옷|This top goes well with jeans.|이 상의는 청바지에 잘 어울려요.
 top|3|직장/학교|형용사|최고의/가장 중요한/최상위의|순위가 매우 높을 때|Safety is our top priority.|안전이 우리의 최우선 과제예요.
 suit|1|쇼핑|명사|정장/한 벌/양복|격식 있는 일정을 앞두고|He wore a dark suit to the interview.|그는 면접에 짙은 색 정장을 입고 갔어요.
 suit|2|쇼핑/일상|동사|어울리다/잘 어울리다|색깔이 얼굴과 조화를 이룰 때|Warm colors suit you.|따뜻한 색이 잘 어울려요.
@@ -69,7 +69,7 @@ stock|3|음식|명사|육수/국물|고기나 채소를 우린 물|Add a cup of 
 stock|4|쇼핑|동사|갖춰 놓다/비축하다/구비하다|매장에서 특정 물건을 취급할 때|Do you stock this brand?|이 브랜드 제품을 갖춰 놓고 판매하시나요?
 sale|1|쇼핑|명사|판매/매각|돈을 받고 물건을 넘기는 거래|That painting is not for sale.|저 그림은 판매용이 아니에요.
 sale|1|쇼핑|명사|할인 판매/세일/할인|평소보다 저렴하게 사는 행사|These boots are on sale this week.|이 부츠는 이번 주에 세일해요.
-fair|2|일상/감정/사회|형용사|공정한/공평한/정당한|사람마다 차별을 두지 않을 때|Everyone deserves a fair chance.|누구에게나 공정한 기회가 주어져야 해요.
+fair|2|일상/감정/사회|형용사|공정한/공평한/정당한/공정하다/공평하다|사람마다 차별을 두지 않을 때|Everyone deserves a fair chance.|누구에게나 공정한 기회가 주어져야 해요.
 fair|2|취미/사회|명사|박람회/장터/축제|지역 주민이 모이는 야외 행사|We went to the county fair.|우리는 지역 축제에 다녀왔어요.
 fair|3|쇼핑|형용사|적당한/합리적인/타당한|물건의 값이 알맞을 때|That sounds like a fair price.|그 정도면 합리적인 가격 같아요.
 bill|1|음식/일상|명사|계산서/청구서/고지서|식당에서 식사 후 얼마인지 볼 때|Could we have the bill, please?|계산서 좀 주시겠어요?
@@ -93,7 +93,7 @@ rate|3|직장/사회|명사|비율/률/속도|시간에 따른 증가 정도|Sal
 rate|3|쇼핑/여행|명사|요금/가격/단가|호텔에 하루 묵는 비용|What's the rate for a single room?|1인실 요금은 얼마인가요?
 rate|3|쇼핑/기술|동사|평가하다/평점을 매기다/점수를 주다|서비스 이용 후 별점을 줄 때|How would you rate our service?|저희 서비스를 어떻게 평가하시겠어요?
 hold|1|일상|동사|잡다/들다/쥐다/붙들다|손에서 물건을 놓지 않을 때|Can you hold my bag for a minute?|잠깐 제 가방을 들어 줄 수 있어요?
-hold|2|쇼핑|동사|맡아 두다/보관하다/따로 두다/남겨 두다|손님이 나중에 사러 올 때까지|Could you hold this for me until six?|여섯 시까지 이걸 따로 맡아 주실래요?
+hold|2|쇼핑|동사|맡아 두다/보관하다/따로 두다/남겨 두다/잡아 두다|손님이 나중에 사러 올 때까지|Could you hold this for me until six?|여섯 시까지 이걸 따로 맡아 주실래요?
 hold|3|직장/사회|동사|열다/개최하다/주최하다|모임이나 행사를 준비할 때|We hold a meeting every Friday.|우리는 금요일마다 회의를 열어요.
 hold|3|일상/음식|동사|담을 수 있다/수용하다/들어가다|용기의 크기나 공간의 정원|This bottle can hold two liters.|이 병에는 2리터가 들어가요.
 toilet|1|일상/여행|명사|화장실|볼일을 보러 가는 장소|I need to go to the toilet.|화장실에 가야 해요.

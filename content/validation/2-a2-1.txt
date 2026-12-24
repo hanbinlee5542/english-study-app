@@ -1,0 +1,361 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@2
+base-window|창|0|fmzx5o
+base-ticket|딱지|0|6vrbm7
+base-book|예약하다|0|vgfiv2
+base-appointment|예약|0|14cq0ug
+base-luggage|수하물|0|11wyo7i
+base-receipt|영수증|0|1pig41r
+base-practice|연습|0|6jygxi
+base-practice|연습하다|0|jpabqd
+base-borrow|빌리다|0|1bkbnx2
+base-weather|날씨|0|1l3j7n7
+base-on-my-way|가는 중|0|s9iz3
+base-around-the-corner|모퉁이를 돌면|0|1ss075c
+base-try-it-on|입어 보다|0|1xc2ljt
+base-get-some-rest|좀 쉬다|0|4xcdlj
+base-let-s-go||0|1edocqa
+base-just-looking||0|7qanf
+base-i-m-coming||0|19ekxvy
+base-can-i-sit-here||0|hg5job
+base-how-much-is-this||0|xyqfiy
+base-where-is-the-station||0|1w56hhb
+base-i-have-a-question||0|m0j4d0
+base-i-usually-drink-coffee-before-work||0|1rlxh7i
+base-i-d-like-a-seat-by-the-window||0|17y4k2m
+base-do-you-have-this-in-blue||0|ouuqex
+base-i-m-so-excited-about-the-trip||0|ocsujy
+base-i-try-to-walk-every-day||0|17qtnb
+base-i-skipped-coffee-today-because-i-was-late||0|sak3qv
+base-i-hope-you-feel-better-soon||0|ng821j
+base-call-me-when-you-get-there||0|145u0ww
+base-can-i-return-this-if-it-doesn-t-fit||0|1ompue9
+base-the-sun-is-setting||0|1ssubwk
+base-the-butterfly-is-flying||0|zvsz9a
+base-the-bench-is-next-to-the-tree||0|1br3ubq
+base-a-red-bike-is-by-the-fence||0|1knckdd
+base-a-boat-is-on-the-lake||0|pgu5py
+base-a-sandcastle-is-on-the-beach||0|qc5c7s
+base-pink-flowers-are-in-the-vase||0|156wjc8
+base-a-bridge-crosses-the-river||0|8x0mr3
+base-the-soup-is-boiling||0|1wkrrjx
+base-the-phone-is-charging||0|7bc8ix
+base-a-ladder-is-against-the-wall||0|1y4iwru
+base-there-are-strawberries-in-the-basket||0|16aqx7y
+base-the-leaves-are-falling||0|lwb3c7
+base-the-snowman-is-melting||0|1dhtqe1
+base-the-bell-is-ringing||0|9kdpd7
+base-the-rocket-is-rising||0|1hiqgwh
+base-the-baby-is-laughing||0|nnvi6l
+base-a-turtle-is-swimming||0|qksa0u
+base-a-crab-is-between-two-shells||0|dxg1vl
+base-a-tent-stands-beside-the-river||0|79few
+base-room|공간|0|1kyvzu9
+base-table|표|0|1hlqj7h
+base-key|키|1|ie25py
+base-phone|전화하다|0|jsiyui
+base-name|이름을 짓다|0|wne70y
+base-hot|매운|0|qvjahc
+base-short|부족한|0|brndd0
+base-desk|안내대|0|j326d6
+base-light|가벼운|0|15fuxj8
+base-light|신호등|0|1yq0nog
+base-page|웹페이지|0|1qm0oy
+base-ring|고리|0|171aa2y
+base-parent|학부모|0|1hrji25
+base-country|컨트리 음악|0|1ukw0gp
+base-park|주차하다|0|42p3y4
+base-place|놓다|0|1chk636
+base-end|끝나다|0|ukup7u
+base-start|시작하다|0|tf8b78
+base-may|~일지도 모른다|0|bdyb7v
+base-may|~해도 된다|0|10qjqjw
+base-date|데이트|0|1wyvxsz
+base-have|주문하다|0|1p8oqkh
+base-have|취급하다|0|3h4e6d
+base-have|지니다|0|1lirfyy
+base-have|받다|0|1kbeon9
+base-have|갖추다|0|9t4n91
+base-get|주문하다|0|18kfl4q
+base-get|가져오다|0|1le4yp0
+base-get|~해지다|0|1jlo59u
+base-get|이해하다|0|6s6zyq
+base-get|타다|0|1gpd223
+base-get|데려다주다|0|20428x
+base-take|데리고 가다|0|13xcadz
+base-take|이용하다|0|14oxk36
+base-take|사진을 찍다|0|nk2db8
+base-take|복용하다|0|1cdayyy
+base-take|잡다|0|1peu7qd
+base-take|받다|0|ut7f4q
+base-ask|요청하다|0|jk6jtm
+base-like|원하다|0|17sg3cb
+base-help|도움|0|dwews1
+base-call|통화|0|9cxjls
+base-work|일|0|18os09d
+base-work|작동하다|0|atcu6r
+base-work|효과가 있다|0|qzv6ay
+base-play|재생하다|0|osctv8
+base-play|연극|0|1z2b47
+base-use|사용|0|ze2qu1
+base-close|가까운|0|j0sz4n
+base-close|친한|0|14u0qpu
+base-stop|들르다|0|6h4ryc
+base-finish|마치다|0|lly0vw
+base-walk|걸어서 가는 거리|0|uyqcrf
+base-lie|거짓말하다|0|1gsyx63
+base-lie|거짓말|0|1b4ses8
+base-clean|깨끗한|0|1cn8vzn
+base-pay|급여|0|1v43umi
+base-turn|차례|0|12pn6xr
+base-turn|회전|0|vgszq2
+base-turn|~살이 되다|0|1bbk1f5
+base-stay|숙박|0|1yupq1g
+base-stay|상태를 유지하다|0|1j2iu1y
+base-leave|남기다|0|1ebbrua
+base-show|공연|0|kc9amg
+base-hold|맡아 두다|0|1tlwjt
+base-pick|따다|0|1p90g9u
+base-follow|팔로우하다|0|lociwo
+base-follow|따르다|0|vwg7qp
+base-change|변화|0|h1aumz
+base-change|변하다|0|1vj61ak
+base-change|거스름돈|0|ihd2aa
+base-keep|계속하다|0|pahtbh
+base-keep|약속을 지키다|0|1ko4saf
+base-keep|기록하다|0|1j6m2x4
+base-hard|단단한|0|17p9s4u
+base-hard|열심히|0|14ozyki
+base-free|자유로운|1|1wzd4kt
+base-free|비어 있는|0|vatrge
+base-next|옆에|0|1mi1ps5
+base-right|바로|0|l731mh
+base-left|남은|0|1phe9co
+base-empty|비우다|0|1cnuo0e
+base-cool|서늘한|0|19huua
+base-bright|영리한|0|1a9qm6
+base-high|높이|0|rdc0es
+base-low|낮게|0|3igci
+base-just|바로|0|7h4gog
+base-down|울적한|0|9vmoo2
+base-back|뒤쪽|0|1ktsayv
+base-entrance|입구|0|13rcjmw
+base-exit|출구|0|pi2jzv
+base-gate|대문|0|2vidi0
+base-gate|탑승구|0|18kt545
+base-roof|지붕|0|1pt6e1g
+base-ceiling|천장|0|1tgprnv
+base-stairs|계단|0|hlne06
+base-hall|복도|0|107if3l
+base-corner|모퉁이|0|105qp54
+base-basement|지하실|0|1bmpgn1
+base-garage|차고|0|dioq4c
+base-balcony|발코니|0|1rq0m1q
+base-furniture|가구|0|33ag6j
+base-shelf|선반|0|69lnoa
+base-drawer|서랍|0|16w1voa
+base-carpet|카펫|0|12mma6m
+base-curtain|커튼|0|n5bkcv
+base-pillow|베개|0|1hh90q1
+base-blanket|담요|0|1w39sg9
+base-sheet|시트|0|zhi7b4
+base-closet|벽장|0|x0e79z
+base-basket|바구니|0|1jo56sp
+base-towel|수건|0|ke69qr
+base-soap|비누|0|m9d0zg
+base-brush|솔|0|1lzucbn
+base-brush|붓|0|1x24mcm
+base-brush|솔질하다|0|9v3rzy
+base-comb|빗|0|14k0ewv
+base-toothbrush|칫솔|0|f6vo3j
+base-toothpaste|치약|0|lxk859
+base-dryer|건조기|0|d90dkm
+base-washer|세탁기|0|10kdk58
+base-machine|기계|0|16fkxhb
+base-refrigerator|냉장고|0|15u8ffl
+base-freezer|냉동고|0|k2f4og
+base-oven|오븐|0|1iii6os
+base-stove|조리용 화로|0|13ijncz
+base-sink|싱크대|0|1w2hjta
+base-lock|자물쇠|0|jwm4oz
+base-alarm|경보기|0|112usqm
+base-battery|건전지|0|anxris
+base-charger|충전기|0|1qevlo0
+base-rubbish|쓰레기|0|1tdywh7
+base-trash|쓰레기|0|cx0r7b
+base-waste|낭비|0|is46ns
+base-waste|낭비하다|0|118tf80
+base-dust|먼지|0|5pc9g7
+base-laundry|세탁물|0|1sh7ntm
+base-chore|집안일|0|xw9wmi
+base-repair|수리|0|166yxed
+base-tool|도구|0|f5gzep
+base-hammer|망치|0|c437ai
+base-nail|못|0|eng0zr
+base-rope|밧줄|0|1hbgji9
+base-string|끈|0|1ts1xy0
+base-plastic|플라스틱|0|1b1uk4k
+base-metal|금속|0|p3ce4u
+base-glass|유리|0|l89p1x
+base-glass|유리잔|0|wemui8
+base-shape|모양|0|60kejp
+base-shape|도형|0|4a2wv7
+base-size|크기|0|a750ou
+base-color|색|0|1c1skcf
+base-circle|원|0|1szp5qa
+base-circle|동그라미를 치다|0|166oz55
+base-square|정사각형|0|6joshx
+base-square|광장|0|1tiw60w
+base-line|선|0|d8fgz5
+base-line|한 줄|1|14qbsht
+base-line|노선|0|1wwq4b3
+base-side|옆|0|xn6e1n
+base-side|변|0|1y75jqn
+base-side|곁들임 요리|0|e3fu3y
+base-top|맨 위|0|u5s9uq
+base-top|상의|0|11sz3lx
+base-bottom|바닥|0|10rmj34
+base-middle|가운데|0|ts6c2p
+base-front|앞|0|13e18r9
+base-space|공간|0|1u6tld2
+base-space|우주|0|1pnbuti
+base-area|지역|0|ex9ab4
+base-area|넓이|0|7zdr1s
+base-neighborhood|동네|0|1ozwgfw
+base-owner|주인|0|1r50p5w
+base-visitor|방문객|0|11y9mp7
+base-couple|한 쌍|0|cve197
+base-adult|어른|0|1l2gryr
+base-teenager|십 대 청소년|0|19nfnnl
+base-relative|친척|0|1pelb8w
+base-marriage|결혼|0|urbd0v
+base-wedding|결혼식|0|1f6h5rr
+base-invitation|초대|0|1t099v9
+base-conversation|대화|0|xrq0xp
+base-agree|동의하다|0|81ndle
+base-allow|허락하다|0|lkyquy
+base-appear|나타나다|0|1xvjs62
+base-become|~이 되다|0|1ojfivi
+base-believe|믿다|0|14fhvwl
+base-break|깨뜨리다|0|16asdcx
+base-break|쉬는 시간|0|13qmif0
+base-break|부러뜨리다|0|4etgl
+base-break|고장 내다|0|1fs3u40
+base-break|고장 나다|0|rfqkm5
+base-build|짓다|0|vwljaa
+base-catch|잡다|0|1mqy08c
+base-catch|캐치볼|0|17oo9ib
+base-catch|시간에 맞춰 타다|0|mbx9r1
+base-choose|고르다|0|17yy0o7
+base-collect|모으다|0|19j7xp8
+base-continue|계속하다|0|16ltxsp
+base-decide|결정하다|0|t1ax41
+base-describe|묘사하다|0|7e2jr7
+base-drop|떨어뜨리다|0|146k683
+base-expect|예상하다|0|1ao33v2
+base-fall|넘어지다|0|t94ipw
+base-fill|채우다|0|186dlp4
+base-fix|고치다|0|qi1yh8
+base-happen|일어나다|0|1ellxm3
+base-hide|숨기다|0|bh7ldh
+base-hit|치다|0|1kt3lst
+base-invite|초대하다|0|1mce7ui
+base-join|참여하다|0|xwrofq
+base-join|합류하다|0|8fg0gz
+base-knock|두드리다|0|1sa0noz
+base-lend|빌려주다|0|1cqwdtc
+base-let|~하게 두다|0|56b0cb
+base-mean|의미하다|0|49ylow
+base-mean|못된|0|is3t77
+base-miss|놓치다|0|113vhjc
+base-notice|알아차리다|0|lx14dk
+base-offer|제안하다|0|r7r6w9
+base-offer|제공하다|0|iwscqd
+base-offer|제안|1|iay7im
+base-order|주문하다|0|6f29ul
+base-order|주문|0|19hnzut
+base-order|순서|0|1ele625
+base-pass|지나가다|0|1n2k0co
+base-pass|합격하다|0|1crkwvw
+base-pass|패스|0|19efy50
+base-pass|이용권|0|1hhkwo
+base-plan|계획하다|0|1wy5vnd
+base-plan|계획|0|vosftp
+base-prefer|더 좋아하다|0|1bzxj7k
+base-promise|약속하다|0|6rs8lx
+base-promise|약속|0|q1ij2x
+base-pull|당기다|0|4hxka7
+base-push|밀다|0|niqbsm
+base-reach|도착하다|0|1ugnjvf
+base-receive|받다|0|1cmuwqt
+base-return|돌아오다|0|1a84zad
+base-return|반납하다|0|znbonp
+base-return|반품하다|0|h2w8o
+base-return|돌아오는|0|1j310zt
+base-save|저축하다|0|uyxp68
+base-save|저장하다|0|5uk8c6
+base-save|절약하다|0|1cjuy31
+base-seem|~인 것 같다|0|1flai3o
+base-share|나누다|0|1lh49cr
+base-share|공유하다|0|1hctgh3
+base-shout|소리치다|0|1slv4hj
+base-spend|쓰다|0|tr97at
+base-spend|보내다|0|xm5p2p
+base-throw|던지다|0|1w6f81t
+base-touch|만지다|0|tgdwjf
+base-wish|바라다|0|77bmq7
+base-wish|소원|0|clmwor
+base-wonder|궁금해하다|0|1fpkvpe
+base-worry|걱정하다|0|1sjjboj
+base-worry|걱정|0|1c85dqt
+base-able|할 수 있는|0|1wj8alc
+base-alone|혼자인|0|1o6e1g
+base-amazing|놀라운|0|100jugm
+base-available|이용 가능한|0|1i2pxt9
+base-basic|기본적인|0|rlgak2
+base-basic|기초적인|0|1d9p58v
+base-basic|기초|0|kx0y4r
+base-careful|조심하는|0|z9mes3
+base-certain|확실한|0|xcm5vk
+base-certain|어떤|0|1llrmju
+base-clear|분명한|0|18888ao
+base-clear|맑은|0|h7rt3r
+base-clear|치우다|0|1eugfsg
+base-comfortable|편안한|0|1ftxdk0
+base-common|흔한|0|1u0ay42
+base-complete|완전한|0|15dzyz0
+base-complete|완성하다|0|moucrz
+base-correct|올바른|0|10mfi5n
+base-correct|고치다|0|d9ak7u
+base-crowded|붐비는|0|12zuj15
+base-dangerous|위험한|0|19v1j63
+base-excellent|훌륭한|0|14hklvp
+base-fair|공정한|0|od87c2
+base-fair|박람회|0|46fd6t
+base-far|먼|0|46qasz
+base-favorite|가장 좋아하는|0|1srzypj
+base-heavy|무거운|0|1lcuzr6
+base-helpful|도움이 되는|0|3xnw32
+base-huge|거대한|0|ck8ww
+base-kind|종류|0|nxv5bd
+base-local|현지의|0|tld2ae
+base-lucky|운이 좋은|0|15jh5fm
+base-main|주요한|0|wmmgfp
+base-modern|현대의|0|2rdnri
+base-modern|현대적인|0|1jl3pvj
+base-near|가까운|0|br8yqc
+base-necessary|필요한|0|q11xxd
+base-normal|보통의|0|xe7sbk
+base-possible|가능한|0|11d69i6
+base-quick|빠른|0|8q98jb
+base-safe|안전한|0|1w472wi
+base-safe|금고|0|8upinp
+base-simple|간단한|0|1rzrof1
+base-single|하나의|0|hv4e70
+base-single|일인용의|0|1mpo93g
+base-single|독신인|0|13x39zk
+base-soft|부드러운|0|gw5t0n
+base-strange|이상한|0|hk94zk
+base-useful|유용한|0|9vs4j1
+base-wide|넓은|0|1lzd1zc
+base-wonderful|멋진|0|qtwxgp

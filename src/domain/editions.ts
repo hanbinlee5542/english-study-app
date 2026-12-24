@@ -19,8 +19,19 @@ export function registerEditions(current:Item,previous:Item[]){
 const oldAnswers=new Map<string,string[][]>([
  ['base-dream|꿈',[['희망']]],
  ['base-lot|많음',[['무리']]],
+ ['base-free|자유로운',[['자유인']]],
+ ['base-key|키',[['건반','자판']]],
+ ['base-line|한 줄',[['글 한 줄','대사','행','가사 한 줄']]],
+ ['base-offer|제안',[['제의','특별 판매','제시 가격']]],
  ['phrase:subway-line|지하철 노선',[['지하철 호선','지하철 선로']]]
 ])
+
+// A known mismatch (for example a job offer vs. a sale) should not
+// prompt for self-grading. Earlier sessions still accept that answer.
+export function withdrawnAnswer(item:Item,match:(value:string)=>boolean){
+ const versions=oldAnswers.get(item.id+'|'+item.ko)
+ return !!versions&&versions.slice(0,editionOf(item)).some(answers=>answers.some(match))
+}
 
 export function validEdition({item,edition,sense}:Pick<Question,'item'|'edition'|'sense'>,current?:Item){
  if(edition===undefined)return true

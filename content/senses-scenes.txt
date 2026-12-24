@@ -3,7 +3,7 @@ look|1|일상|동사|바라보다/보다|시선을 한쪽으로 향할 때|Look 
 look|1|감정/일상|동사|~해 보이다/~처럼 보이다/보이다|얼굴이나 겉모습으로 상태를 짐작할 때|You look tired today.|오늘은 피곤해 보여요.
 stop|1|일상|동사|멈추다/그만두다/서다|움직임이나 행동을 중단할 때|Stop at the red light.|빨간불에 멈추세요.
 stop|1|여행|명사|정류장/정거장/버스 정류장|버스나 전철에 타고 내리는 곳|Please get off at the next stop.|다음 정류장에서 내려 주세요.
-space|2|일상|명사|공간/자리/여유 공간|물건이 들어갈 만한 빈 곳|Leave some space in the middle.|가운데에 공간을 좀 남겨 두세요.
+space|2|일상|명사|공간/자리/여유 공간/빈 공간|물건이 들어갈 만한 빈 곳|Leave some space in the middle.|가운데에 공간을 좀 남겨 두세요.
 space|2|자연/기술|명사|우주/우주 공간|지구의 대기권 밖|The astronauts spent six months in space.|우주 비행사들은 우주에서 6개월을 보냈어요.
 steam|3|음식|동사|찌다/쪄서 익히다|냄비에 물을 끓여 그 위에서 음식을 익힐 때|I usually steam broccoli for a few minutes.|저는 보통 브로콜리를 몇 분간 쪄요.
 steam|3|자연/일상|명사|증기/수증기/김|물이 뜨거워져 주전자에서 올라오는 것|Steam rose from my cup of tea.|내 찻잔에서 김이 올라왔어요.
@@ -21,4 +21,4 @@ swing|1|취미|동사|흔들다/휘두르다/그네를 타다/흔들리다|팔�
 swing|3|일상|동사|흔들리다/앞뒤로 움직이다|매달린 물체가 저절로 움직일 때|I watched the lamp swing in the wind.|바람에 전등이 흔들리는 것을 봤어요.
 break|4|자연|동사|부서지다/파도가 부서지다/파도가 깨지다|해변에서 물결 끝이 흰 거품으로 변할 때|We watched the waves break on the beach.|해변에 파도가 부서지는 모습을 지켜봤어요.
 against|3|일상/자연|전치사|~에 부딪쳐/~에 부딪혀/~에 닿아|움직이다가 어떤 표면과 맞닿는 방향|Rain beat against the window.|빗방울이 창문을 때렸어요.
-stop|2|여행/일상|동사|들르다/잠깐 머물다/잠깐 들르다|가던 길에 잠시 방문할 때|Let's stop at the store on the way home.|집에 가는 길에 가게에 들러요.
+stop|2|여행/일상|동사|들르다/잠깐 머물다/잠깐 들르다/잠시 들르다|가던 길에 잠시 방문할 때|Let's stop at the store on the way home.|집에 가는 길에 가게에 들러요.

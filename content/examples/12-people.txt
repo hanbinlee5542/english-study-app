@@ -1,28 +1,28 @@
 couple marriage|The couple celebrated ten years of marriage.|그 부부는 결혼 10주년을 축하했어요.|두 사람이 한 쌍을 이룰 때 써요. a couple of days는 이틀 정도를 뜻해요.
-adult teenager|Each teenager came with an adult.|십 대 청소년들은 각각 어른 한 명과 함께 왔어요.
+adult teenager|Each teenager came with an adult.|청소년들은 저마다 어른 한 명과 함께 왔어요.|teenager는 나이가 영어로 -teen으로 끝나는 13세부터 19세까지를 가리켜요.
 relative:relatives wedding|All my relatives came to the wedding.|제 친척들이 모두 결혼식에 왔어요.
-invitation receive:received|I received an invitation to her birthday party.|저는 그 친구의 생일 파티에 초대를 받았어요.|무엇에 초대했는지는 an invitation to 뒤에 붙여요.
+invitation receive:received|I received an invitation to her birthday party.|저는 그 친구의 생일 파티에 초대받았어요.|무엇에 초대했는지는 an invitation to 뒤에 붙여요.
 conversation continue:continued|We continued our conversation over coffee.|우리는 커피를 마시며 이야기를 이어 갔어요.|가벼운 대화를 시작할 때는 start a conversation이라고 해요.
 agree|I agree with you about the price.|가격에 대해서는 저도 동의해요.|사람의 의견에 동의하면 agree with, 계획을 받아들이면 agree to를 써요.
 huge|A huge ship appeared on the horizon.|수평선에 거대한 배가 나타났어요.
 become:became|We became friends in high school.|우리는 고등학교 때 친구가 됐어요.|become 뒤에 명사나 형용사를 바로 붙여요.|become popular 인기를 얻다
-believe|Do you believe his story?|그 사람 이야기를 믿어요?
+believe|Do you believe his story?|그 사람이 한 말을 믿어요?
 collect:collects|My uncle collects old coins.|삼촌은 옛날 동전을 모으세요.
 decide:decided|We decided to spend the summer here.|우리는 여기서 여름을 보내기로 했어요.|하기로 결정한 행동 앞에 to를 붙여요.
 describe|Can you describe the bag you lost?|잃어버린 가방이 어떻게 생겼는지 설명해 주시겠어요?|설명할 대상을 describe 뒤에 바로 붙여요.
 drop:dropped heavy|I dropped a heavy box on my foot.|무거운 상자를 제 발 위에 떨어뜨렸어요.
-expect|We expect a long line at the entrance.|입구에 긴 줄이 있을 것으로 예상해요.|expect 뒤에 to를 붙여 앞으로 할 일도 표현해요.|expect to arrive 도착할 것으로 예상하다
+expect|We expect a long line at the entrance.|입구에 줄이 길게 늘어설 것 같아요.|expect 뒤에 to를 붙여 앞으로 할 일도 표현해요.|expect to arrive 도착할 것으로 예상하다
 fill|Fill the glass with cold water.|컵에 찬물을 가득 채우세요.|fill 뒤에 채울 용기를, with 뒤에 내용물을 놓아요.
 happen:happened strange|Something strange happened last night.|어젯밤에 이상한 일이 있었어요.|something을 꾸미는 형용사는 그 뒤에 놓아요.
 hide:hid|I hid the key under a flowerpot.|화분 밑에 열쇠를 숨겼어요.|hide의 과거형은 hid, 과거분사는 hidden이에요.
 let|Let the children choose a game.|아이들이 게임을 고르게 해 주세요.|let 뒤에는 사람과 동사원형이 와요.
 helpful|She offered a helpful suggestion.|그녀가 도움이 되는 제안을 했어요.
-push|Please push the door gently.|문을 살짝 밀어 주세요.|당기다는 pull이에요.
-reach:reached|We reached the hotel just before dark.|우리는 해가 지기 직전에 호텔에 도착했어요.|도착할 장소 앞에 전치사를 쓰지 않아요.|arrive at the hotel 호텔에 도착하다
+push|Please push the door gently.|문을 살짝 밀어 주세요.|문을 밀 때는 push, 당길 때는 pull을 써요.
+reach:reached|We reached the hotel just before dark.|우리는 날이 어두워지기 직전에 호텔에 도착했어요.|reach the hotel처럼 도착할 장소 앞에 전치사를 쓰지 않아요. 손이 닿는다는 뜻도 있어요.|arrive at the hotel 호텔에 도착하다
 seem:seems simple|The answer seems simple.|답은 간단해 보여요.|seem 뒤에 형용사를 바로 쓸 수 있어요.
 shout|You don't need to shout.|소리칠 필요 없어요.
 touch dangerous|It's dangerous to touch a hot pan.|뜨거운 팬을 만지면 위험해요.
-wonder available|I wonder if a window seat is available.|창가 자리가 남아 있는지 궁금해요.|I wonder if 뒤에는 평서문 순서로 주어와 동사를 놓아요.
+wonder available|I wonder if a window seat is available.|창가 자리가 남아 있는지 궁금해요.|I wonder if는 ‘~인지 궁금하다’예요. 뒤에는 주어와 동사를 차례로 놓아요.
 able|Will you be able to join us?|함께하실 수 있나요?|be able to를 쓰면 미래의 가능성도 표현할 수 있어요.
 amazing|The view from the top was amazing.|정상에서 본 경치가 정말 놀라웠어요.
 common|That's a common mistake.|그건 흔히 하는 실수예요.

@@ -176,7 +176,7 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
      const choices=entry.senses.map(s=>inSense(entry,s.ko))
      const context=[...words.slice(0,index),entry.en,...words.slice(index+phrase.parts.length)]
      const selected=phrase.separated&&phrase.gloss?choices.find(i=>i.ko===phrase.gloss):byCue(choices,context,index)
-     add(selected??choices[0],spelling,selected?undefined:choices)
+     add(selected??choices[0],spelling,selected?undefined:choices,index)
     }else add(entry,spelling,undefined,index)
    }
    if(phrase.separated)particle=index+phrase.parts.length-1

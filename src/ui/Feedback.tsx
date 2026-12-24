@@ -108,7 +108,7 @@ function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup
     if(grammar)return <GrammarLink key={'!'+grammar+'|'+token} name={grammar} cue={token}/>
     const suffix=usage?'|'+usage.gloss:''
     if(!meanings)return <button key={item.id+'|'+item.ko+suffix} type="button" {...lookup(item,usage)}>
-     {token.toLowerCase()!==item.en.toLowerCase()&&<span className="reading-form" lang="en">{token}</span>}
+     {token.toLowerCase()!==item.en.toLowerCase()&&<span className="reading-form" lang="en">{token}{' '}</span>}
      <span className="reading-gloss"><span lang="en">{token.toLowerCase()!==item.en.toLowerCase()?'→ ':''}{item.en}</span> · {usage?.gloss??item.ko}</span>
     </button>
     const id=token+suffix

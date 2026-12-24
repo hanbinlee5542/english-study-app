@@ -57,6 +57,11 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
    if(accept(verb))return verb
   }else if(!entries.some(item=>item.pos==='형용사'))break
  }
+ // Try a demonstrative on its own after checking a full subject such as “this watch”.
+ if(['this','that','these','those'].includes(words[start])){
+  const verb=afterAdverbs(words,start+1)
+  if(accept(verb))return verb
+ }
 }
 
 function precedingModal(words:string[],index:number){
@@ -76,7 +81,8 @@ const places=new Set('work school class bed camp church court practice jail mark
 // cannot distinguish "go to work" from "plan to work".
 function infinitiveEnd(words:string[],i:number){
  const before=words[i-1]
- if(prepositions.has(before))return
+ const keyPress=before==='key'&&words[i-2]==='any'&&words[i-3]==='press'
+ if(prepositions.has(before)&&!keyPress)return
  const n=afterAdverbs(words,i+1)
  const verb=words[n]
  if(!verb)return
@@ -95,6 +101,8 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
  const form=rest?.at(negative?-2:-1)??w
  const next=words[i+1]
  if(!next)return
+ if(i===0&&form==='there'&&["wasn't","weren't","isn't","aren't"].includes(next))
+  return {name:'존재 표현',lemma:'be',end:i+1,skip:[i+1]}
  if(form==='to'){
   const end=infinitiveEnd(words,i)
   if(end!==undefined)return {name:'부정사',lemma:'to',end}

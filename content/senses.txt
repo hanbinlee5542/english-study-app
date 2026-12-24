@@ -8,7 +8,7 @@ run|1|일상/건강/취미|동사|달리다/뛰다|아침 운동|I run in the pa
 run|3|직장|동사|운영하다/경영하다|가게 관리|They run a small bakery.|그들은 작은 빵집을 운영해요.
 run|3|기술|동사|실행하다/구동하다|컴퓨터 프로그램|Can this computer run the program?|이 컴퓨터로 그 프로그램을 실행할 수 있을까요?
 light|1|일상|명사|빛/불빛/조명|어두운 방|Light came through the window.|창문으로 빛이 들어왔어요.
-light|2|여행/일상|형용사|가벼운|가방 무게|My backpack is light today.|오늘은 배낭이 가벼워요.
+light|2|여행/일상|형용사|가벼운/가볍다|가방 무게|My backpack is light today.|오늘은 배낭이 가벼워요.
 light|3|일상|동사|불을 붙이다/켜다|생일 케이크|Let's light the candles.|초에 불을 붙여요.
 can|0|일상|조동사|할 수 있다/할 줄 알다|능력|I can swim.|저는 수영할 줄 알아요.
 can|2|음식|명사|캔/통조림/깡통|음료 포장|He opened a can of soda.|그가 탄산음료 캔을 땄어요.
@@ -74,14 +74,14 @@ case|2|일상/기술|명사|케이스/보호용 덮개/상자|물건을 보관�
 case|3|사회|명사|사건/소송|법원에서|Who is the judge in this case?|이 사건의 판사는 누구인가요?
 case|3|일상|명사|경우/상황|조건에 따라 정할 때|In that case, I'll wait.|그런 경우라면 기다릴게요.
 miss|1|감정/일상|동사|그리워하다/보고 싶다|가족과 떨어져 지낼 때|I miss my family.|가족이 보고 싶어요.
-miss|2|여행|동사|놓치다/타지 못하다|기차 시간|Hurry or we'll miss the train.|서둘러요. 그러다 기차를 놓치겠어요.
+miss|2|여행|동사|놓치다/타지 못하다|기차 시간|Hurry or we'll miss the train.|서둘러요. 안 그러면 기차를 놓치겠어요.
 kind|1|감정/일상|형용사|친절한/다정한/상냥한/친절하다/다정하다/상냥하다|사람의 성격|Our new neighbor is very kind.|새로 이사 온 이웃은 아주 친절해요.
-kind|2|일상/쇼핑|명사|종류/유형|기호를 물을 때|What kind of music do you like?|어떤 종류의 음악을 좋아해요?
+kind|2|일상/쇼핑|명사|종류/유형/부류|음악 취향을 물을 때|What kind of music do you like?|어떤 종류의 음악을 좋아해요?
 free|1|쇼핑/여행|형용사|무료인/공짜인/무료|박물관 매표소에서|Admission is free today.|오늘은 무료로 입장할 수 있어요.
 free|1|일상/직장|형용사|시간이 있는/한가한/시간이 되는|약속을 잡을 때|Are you free this afternoon?|오늘 오후에 시간 있어요?
-free|2|사회|형용사|자유로운/자유인|자신이 결정할 때|You are free to choose.|자유롭게 선택할 수 있어요.
+free|2|사회|형용사|자유로운/자유롭다/마음대로 할 수 있는|자신의 뜻대로 결정할 수 있을 때|You are free to choose.|자유롭게 선택할 수 있어요.
 hard|1|학교/일상|형용사|어려운/힘든|시험이나 과제|That was a hard question.|어려운 질문이었어요.
-hard|2|일상/자연|형용사|단단한/딱딱한|물건의 표면|The ground is hard and dry.|땅이 단단하고 건조해요.
+hard|2|일상/자연|형용사|단단한/딱딱한/단단하다/딱딱하다|물건의 표면|The ground is hard and dry.|땅이 단단하고 건조해요.
 hard|2|직장/학교|부사|열심히/힘껏|노력을 나타낼 때|They work hard every day.|그들은 매일 열심히 일해요.
 fine|1|감정/일상|형용사|괜찮은/좋은/잘 지내는/괜찮다/잘 지내다|안부 인사|I'm fine, thanks.|잘 지내요. 고마워요.
 fine|3|사회/여행|명사|벌금/과태료|주차 규칙을 어겼을 때|I had to pay a parking fine.|주차 위반 과태료를 내야 했어요.
@@ -100,21 +100,21 @@ open|1|쇼핑/일상|형용사|열린/열려 있는/영업 중인|가게의 상�
 too|1|일상|부사|너무/지나치게|정도를 넘을 때|It's too hot to go outside.|밖에 나가기에는 너무 더워요.
 too|1|일상|부사|역시/또한/도|문장 끝에서 덧붙일 때|My sister is coming too.|언니도 올 거예요.
 end|1|일상|명사|끝/마지막|이야기의 결말|I missed the end of the movie.|영화의 마지막 부분을 놓쳤어요.
-end|2|일상/직장|동사|끝나다/끝내다/종료하다|일정의 마무리|The meeting will end at noon.|회의는 정오에 끝나요.
+end|2|일상/직장|동사|끝나다/끝내다/종료하다/종료되다|일정의 마무리|The meeting will end at noon.|회의는 정오에 끝나요.
 phone|0|일상/기술/사회|명사|전화기/전화/휴대폰|기기|Your phone is ringing.|전화기가 울리고 있어요.
-phone|2|일상|동사|전화하다/전화를 걸다|통화|I'll phone you when I get home.|집에 도착하면 전화할게요.
+phone|2|일상|동사|전화하다/전화를 걸다/전화를 하다/전화 걸다|통화|I'll phone you when I get home.|집에 도착하면 전화할게요.
 lose|1|일상|동사|잃다/잃어버리다|물건|I often lose my keys.|저는 열쇠를 자주 잃어버려요.
 lose|1|취미|동사|지다/패하다|경기 결과|I hate to lose a game.|저는 경기에서 지는 게 싫어요.
 empty|1|일상|형용사|비어 있는/빈/비어 있다|용기의 상태|The box is empty.|상자가 비어 있어요.
-empty|2|일상|동사|비우다|내용물을 꺼낼 때|Please empty your pockets.|주머니에 있는 물건을 다 꺼내 주세요.
+empty|2|일상|동사|비우다/다 꺼내다|내용물을 꺼낼 때|Please empty your pockets.|주머니에 있는 물건을 다 꺼내 주세요.
 exit|2|여행/일상|명사|출구/나가는 곳|건물 안내|Where is the nearest exit?|가장 가까운 출구가 어디예요?
 exit|3|여행/기술|동사|나가다/빠져나가다/종료하다|떠나는 동작|Please exit through the front door.|앞문으로 나가 주세요.
 lock|2|일상|명사|자물쇠/잠금장치|물건의 일부|The lock on this door is broken.|이 문의 잠금장치가 고장 났어요.
 lock|1|일상|동사|잠그다/잠가 두다|외출 전|Don't forget to lock the door.|문 잠그는 것 잊지 마세요.
 save|1|일상/자연|동사|구하다/살리다/구조하다|위험에 처한 생명|They tried to save the injured bird.|그들은 다친 새를 구하려 했어요.
-save|2|쇼핑/일상|동사|저축하다/돈을 모으다|목돈 마련|I'm trying to save for a new bike.|새 자전거를 사려고 돈을 모으고 있어요.
+save|2|쇼핑/일상|동사|저축하다/돈을 모으다/모으다|목돈 마련|I'm trying to save for a new bike.|새 자전거를 사려고 돈을 모으고 있어요.
 save|2|기술/직장|동사|저장하다/저장해 두다|컴퓨터와 파일|Save your work before you log out.|로그아웃하기 전에 작업 내용을 저장하세요.
-save|2|일상/쇼핑|동사|절약하다/아끼다|쓰는 양을 줄일 때|This shortcut will save us time.|이 지름길로 가면 시간을 아낄 수 있어요.
+save|2|일상/쇼핑|동사|절약하다/아끼다/줄이다|쓰는 양을 줄일 때|This shortcut will save us time.|이 지름길로 가면 시간을 아낄 수 있어요.
 tie|1|쇼핑|명사|넥타이|정장 차림|He wore a blue tie.|그는 파란색 넥타이를 맸어요.
 tie|2|일상|동사|묶다/매다|신발 끈|Can you tie your shoes?|신발 끈을 묶을 수 있어요?
 delay|2|여행|명사|지연/연기|기차 운행|There was a short delay.|잠시 지연됐어요.
@@ -147,9 +147,9 @@ address|5|직장|동사|다루다/해결하다/대처하다|회의에서 문제�
 store|1|일상|명사|상점/가게|물건을 사는 곳|The store opens at nine.|그 가게는 9시에 문을 열어요.
 store|3|기술|동사|저장하다/보관하다|기기의 파일 관리|You can store photos on this drive.|이 드라이브에 사진을 저장할 수 있어요.
 park|1|일상/자연|명사|공원|도심에서 산책할 때|Let's meet at the park.|우리 공원에서 만나요.
-park|2|여행|동사|주차하다/차를 세우다|자동차를 세울 때|Can I park here?|여기 주차해도 될까요?
+park|2|여행|동사|주차하다/차를 세우다/차를 주차하다|자동차를 세울 때|Can I park here?|여기 주차해도 될까요?
 start|1|일상|명사|시작/출발/처음|경기 초반|It was raining at the start of the race.|경기가 시작될 무렵에는 비가 왔어요.
-start|2|직장|동사|시작하다/개시하다|회의 일정|Can we start the meeting now?|지금 회의를 시작할까요?
+start|2|직장|동사|시작하다/개시하다/시작되다|회의 일정|Can we start the meeting now?|지금 회의를 시작할까요?
 march|1|일상|명사|3월/삼월|달력의 한 달|My birthday is in March.|제 생일은 3월이에요.
 march|3|사회|명사|행진/시가행진|거리 행사|The march ended at city hall.|행진은 시청에서 끝났어요.||march
 march|3|사회|동사|행진하다/행군하다|줄을 맞춰 걷는 동작|The band will march down Main Street.|악대가 메인 스트리트를 따라 행진할 거예요.||march
@@ -171,16 +171,16 @@ call|2|직장|명사|통화/전화|휴대폰으로 연락할 때|I missed your c
 work|1|일상/직장|동사|일하다/근무하다|직장 생활|I work at a library.|도서관에서 일해요.
 work|2|사회|명사|일/업무/작업|바쁜 하루|We have a lot of work today.|오늘은 일이 많아요.
 finish|1|일상|동사|끝내다/마치다/다 먹다|남은 음식과 식사|I couldn't finish my soup.|수프를 다 먹지 못했어요.
-finish|2|학교|동사|마치다/끝내다/완성하다|과제 제출 전|Please finish the report by Friday.|금요일까지 보고서를 마쳐 주세요.
+finish|2|학교|동사|마치다/끝내다/완성하다/마무리하다|과제 제출 전|Please finish the report by Friday.|금요일까지 보고서를 마무리해 주세요.
 clean|1|일상/자연|동사|청소하다/닦다|집안일|We clean the kitchen after dinner.|저녁을 먹고 부엌을 청소해요.
-clean|2|자연|형용사|깨끗한/깔끔한|옷의 상태|Do you have a clean shirt?|깨끗한 셔츠가 있나요?
+clean|2|일상/자연|형용사|깨끗한/깔끔한/깨끗하다|옷의 상태|Do you have a clean shirt?|깨끗한 셔츠가 있나요?
 leave|1|일상|동사|떠나다/출발하다/나가다|출발 시간|What time should we leave?|우리 몇 시에 출발할까요?
 leave|4|직장|명사|휴가/휴직|직장에서 쉬는 기간|She's on leave this week.|그분은 이번 주 휴가예요.
 show|1|일상|동사|보여주다/보이다|사진 공유|Can I show you my photos?|내 사진 보여 줄까?
 show|2|취미/사회|명사|공연/쇼/방송|무대 위 행사|The show starts at seven.|공연은 7시에 시작해요.
 change|1|일상|동사|바꾸다/변경하다/교체하다|예약 수정|Can I change my seat?|좌석을 바꿀 수 있나요?
 change|2|직장/사회|명사|변화/변경/변동|계획 조정|There's a small change in the schedule.|일정에 작은 변화가 있어요.
-change|2|자연|동사|변하다/바뀌다/변화하다|계절에 따른 자연 현상|Leaves change color in the fall.|가을에 나뭇잎의 색이 변해요.
+change|2|자연|동사|변하다/바뀌다/변화하다/달라지다|계절에 따른 자연 현상|Leaves change color in the fall.|가을에 나뭇잎의 색이 변해요.
 late|1|일상|형용사|늦은/늦다/지각한|시간에 맞지 않는 상황|Sorry I'm late.|늦어서 미안해요.
 late|1|일상|부사|늦게/뒤늦게|도착한 시각|The train arrived late.|기차가 늦게 도착했어요.
 early|1|일상|형용사|이른/때 이른|하루가 시작될 무렵|We took an early flight.|아침 일찍 출발하는 비행기를 탔어요.
@@ -200,7 +200,7 @@ cool|1|일상/자연|형용사|시원한/서늘한/선선한|바람이 주는 �
 cool|2|자연|형용사|서늘한/시원한/선선한|계절과 기온|The evenings are cool in October.|10월에는 저녁에 서늘해요.
 cool|3|자연|동사|식다/식히다/차가워지다|갓 구운 빵의 온도|Let the bread cool before you cut it.|자르기 전에 빵을 식히세요.
 bright|1|일상/자연|형용사|밝은/환한/밝다|빛의 정도|The kitchen is bright in the morning.|부엌은 아침에 밝아요.
-bright|2|학교|형용사|영리한/똑똑한/총명한/명석한|학습 능력을 칭찬할 때|She's a bright student.|그 학생은 영리해요.
+bright|2|학교|형용사|영리한/똑똑한/총명한/명석한/영리하다/똑똑하다|학습 능력을 칭찬할 때|She's a bright student.|그 학생은 영리해요.
 little|1|일상|형용사|작은/조그만/자그마한/작다|물건의 크기|There's a little box on my desk.|제 책상 위에 작은 상자가 있어요.
 little|1|일상|한정사|조금의/거의 없는/얼마 안 되는|얼마 남지 않은 양|There's little milk left.|우유가 거의 안 남았어요.
 never|1|일상|부사|결코 ~않다/절대/절대로/결코/절대 안|하지 않겠다는 다짐|I'll never forget this day.|이날을 절대 잊지 않을게요.
@@ -208,7 +208,7 @@ never|1|일상|부사|결코 안/한 번도 안/한 번도/전혀/결코|지금�
 still|1|일상|부사|여전히/아직도/아직|계속되는 상황|It's still raining.|아직도 비가 와요.
 still|3|자연|형용사|고요한/움직이지 않는/잔잔한/가만히 있는|물결이 없는 모습|The lake was perfectly still.|호수는 아주 고요했어요.
 call|1|일상|동사|부르다/호출하다|사람을 찾을 때|Please call my name when it's my turn.|제 차례에 제 이름을 불러 주세요.
-work|2|기술/일상|동사|작동하다/되다/동작하다|기계의 상태|Does this camera still work?|이 카메라 아직 작동해요?
+work|2|기술/일상|동사|작동하다/되다/동작하다/작동되다/돌아가다|기계의 상태|Does this camera still work?|이 카메라 아직 작동해요?
 leave|2|일상/직장|동사|남기다/두다|전화 연결이 안 될 때|Could you leave a message?|메시지를 남겨 주시겠어요?
 change|2|쇼핑|명사|거스름돈/잔돈/거스름|현금 결제 후|Here's your change.|거스름돈 여기 있습니다.
 last|1|일상|형용사|지난/이전의|과거 어느 때|We met last summer.|우리는 지난여름에 만났어요.
@@ -216,12 +216,12 @@ last|3|일상|동사|지속되다/계속되다/가다|기간을 물을 때|How l
 cool|1|감정/일상|형용사|멋진/멋있는/멋지다|친구의 새 모습을 보고|Your new haircut looks cool.|새 머리 스타일 멋있네요.
 may|1|일상|명사|5월/오월|달력에서|My school opens in May.|우리 학교는 5월에 문을 열어요.
 may|2|일상|조동사|~일지도 모른다/~할 수도 있다/일지도 모른다/할 수도 있다|불확실한 가능성|It may rain later.|이따가 비가 올지도 몰라요.||may
-may|2|학교|조동사|~해도 된다/~해도 좋다/해도 된다/해도 좋다|허락을 받을 때|You may leave early today.|오늘은 일찍 가도 돼요.||may
+may|2|학교|조동사|~해도 된다/~해도 좋다/해도 된다/해도 좋다/해도 괜찮다|허락을 받을 때|You may leave early today.|오늘은 일찍 가도 돼요.||may
 well|1|일상|부사|잘/훌륭하게/능숙하게|솜씨를 말할 때|You play the piano well.|피아노를 잘 치시네요.
 well|1|건강|형용사|건강한/몸이 좋은/아프지 않은/건강하다|몸 상태|I'm not feeling well.|몸 상태가 좋지 않아요.
 well|3|자연|명사|우물|옛 마을의 식수|The village has a deep well.|마을에 깊은 우물이 있어요.
-brush|2|일상|명사|솔/브러시/빗|머리 손질|I need a brush for my hair.|머리를 빗을 빗이 필요해요.
-brush|2|취미|명사|붓/그림붓/브러시|그림 그리기|Wash your brush after painting.|그림을 그린 후에 붓을 씻으세요.
+brush|2|일상|명사|솔/브러시/빗/머리빗|머리 손질|I need a brush for my hair.|머리를 빗을 빗이 필요해요.
+brush|2|취미|명사|붓/그림붓/브러시/미술용 붓|그림 그리기|Wash your brush after painting.|그림을 그린 후에 붓을 씻으세요.
 brush|2|건강|동사|솔질하다/솔로 털다/털다|옷에 묻은 먼지|Brush the dust off your coat.|솔로 코트의 먼지를 털어 내세요.
 sink|2|일상|명사|싱크대/세면대|부엌 설비|Put the dishes in the sink.|그릇은 싱크대에 넣으세요.
 sink|3|자연|동사|가라앉다/침몰하다|물에 넣은 물체|A stone will sink in water.|돌은 물에 가라앉아요.
@@ -230,12 +230,12 @@ waste|2|자연|동사|낭비하다/허비하다|자원 절약|Don't waste water.
 repair|2|일상|명사|수리/보수|고장 난 물건|How much will the repair cost?|수리비가 얼마나 나올까요?
 repair|3|기술|동사|수리하다/고치다/보수하다|고장 난 자전거|Can you repair this bike?|이 자전거를 수리해 주실 수 있나요?
 shape|2|일상/자연|명사|모양/형태/생김새|겉으로 보이는 모습|I like the shape of this vase.|이 꽃병 모양이 마음에 들어요.
-shape|2|학교|명사|도형/모양|수학 수업|Which shape has three sides?|어떤 도형의 변이 세 개인가요?
+shape|2|학교|명사|도형/모양/기하 도형|수학 수업|Which shape has three sides?|변이 세 개인 도형은 무엇인가요?
 circle|2|일상|명사|원/동그라미/원형|기하 시간|Draw a circle on the board.|칠판에 원을 그리세요.
-circle|2|학교|동사|동그라미를 치다/동그라미 치다/원으로 표시하다|문제지에 표시할 때|Circle the correct answer.|맞는 답에 동그라미를 치세요.
+circle|2|학교|동사|동그라미를 치다/동그라미 치다/원으로 표시하다/동그라미로 표시하다|문제지에 표시할 때|Circle the correct answer.|맞는 답에 동그라미를 치세요.
 break|2|일상|동사|깨뜨리다/깨다/깨트리다|깨지기 쉬운 물건|Be careful not to break the glass.|유리잔을 깨뜨리지 않게 조심하세요.
 break|2|학교|명사|쉬는 시간/휴식/휴식 시간/휴게 시간|수업 사이에 쉴 때|Let's take a short break.|잠깐 쉬어요.
-break|2|건강|동사|부러뜨리다/부러지다/꺾다|가지와 나무|Try not to break any branches.|나뭇가지를 부러뜨리지 않도록 해요.
+break|2|자연/건강|동사|부러뜨리다/부러지다/꺾다/부러트리다|가지와 나무|Try not to break any branches.|나뭇가지를 부러뜨리지 않도록 해요.
 break|3|사회|동사|어기다/위반하다/깨다|규칙을 지키지 않을 때|We mustn't break the rules.|규칙을 어기면 안 돼요.
 build|2|일상|동사|짓다/건설하다/세우다|공사 현장|They're going to build a bridge here.|여기에 다리를 지을 거래요.
 build|3|기술|동사|구축하다/만들다/구성하다|정보 시스템|We need to build a database.|데이터베이스를 구축해야 해요.
@@ -246,16 +246,16 @@ catch|2|일상/자연|동사|잡다/붙잡다/받다|공놀이|Can you catch the
 catch|3|건강|동사|걸리다/병에 걸리다/감염되다|몸 상태와 감기|I don't want to catch a cold.|감기에 걸리고 싶지 않아요.
 hope|1|일상/감정|동사|희망하다/바라다/기대하다|친구에게 바라는 일|I hope you can come.|네가 올 수 있으면 좋겠어.
 hope|1|감정|명사|희망/기대|힘든 시기를 보낼 때|Your letter gave me hope.|네 편지가 내게 희망을 줬어.
-join|2|일상/학교/사회|동사|참여하다/가입하다/들어가다|새 회원|I'd like to join the chess club.|체스 동아리에 가입하고 싶어요.
+join|2|일상/학교/사회|동사|참여하다/가입하다/들어가다/참가하다|새 회원|I'd like to join the chess club.|체스 동아리에 가입하고 싶어요.
 join|2|직장|동사|합류하다/함께하다/같이하다/참여하다|일행과의 약속|Can I join you for lunch?|점심 같이 먹어도 될까요?
 notice|2|일상/감정/자연|동사|알아차리다/발견하다/눈치채다/알아보다|평소와 다른 점|Did you notice the new sign?|새 간판 보셨어요?
 notice|3|직장/사회|명사|통지/안내문/공지/공고/알림|게시판|There's a notice on the door.|문에 안내문이 붙어 있어요.
 order|2|일상/직장|동사|주문하다/시키다|음식점|Are you ready to order?|주문하시겠어요?
 order|2|직장|명사|주문/주문한 것/주문 내역|배달 내역|Your order is ready.|주문하신 상품이 준비됐어요.
-pass|2|일상|동사|지나가다/통과하다/지나다/지나치다|길을 안내할 때|You'll pass a bank on your left.|왼편에 은행을 지나게 돼요.
+pass|2|일상|동사|지나가다/통과하다/지나다/지나치다|길을 안내할 때|You'll pass a bank on your left.|왼쪽에 있는 은행을 지나게 돼요.
 pass|2|학교|동사|합격하다/통과하다/붙다|시험 결과|Did you pass the test?|시험에 합격했어요?
-plan|2|일상/직장|동사|계획하다/예정하다/계획을 세우다|앞으로 할 일|We plan to visit my aunt in June.|6월에 이모를 찾아뵐 계획이에요.
-plan|2|직장|명사|계획/방안/안/대책|준비한 일|Do you have a backup plan?|대안이 있나요?
+plan|2|일상/직장|동사|계획하다/예정하다/계획을 세우다/계획을 짜다|앞으로 할 일|We plan to visit my aunt in June.|6월에 이모를 찾아뵐 계획이에요.
+plan|2|직장|명사|계획/방안/안/대책|준비한 일|Do you have a backup plan?|혹시 다른 계획도 있나요?
 promise|2|일상/감정|동사|약속하다/맹세하다|다짐을 전할 때|I promise I'll be on time.|시간을 꼭 지키겠다고 약속할게요.
 promise|2|감정|명사|약속/다짐|서로 정한 일|Please keep your promise.|약속을 지켜 주세요.
 return|2|일상|동사|돌아오다/돌아가다/귀가하다|여행을 마친 뒤|When will you return home?|언제 집에 돌아오세요?
@@ -263,31 +263,31 @@ return|2|학교|동사|반납하다/돌려주다/반환하다|빌린 책|Please 
 share|2|일상/취미/기술/감정/사회|동사|나누다/나눠 먹다/나누어 먹다|여럿이 먹을 때|Let's share a pizza.|피자 한 판을 나눠 먹어요.
 share|3|직장|명사|몫/분담금/부담분|비용 분담|I'll pay my share.|제 몫은 제가 낼게요.
 order|3|직장/사회|동사|명령하다/지시하다|지시를 내릴 때|Only the captain can order us to stop.|우리에게 멈추라고 명령할 수 있는 건 선장뿐이에요.
-order|2|학교/일상|명사|순서/차례|알파벳 배열|Put these words in alphabetical order.|이 단어들을 알파벳순으로 정리하세요.
+order|2|학교/일상|명사|순서/차례/순번|알파벳 배열|Put these words in alphabetical order.|이 단어들을 알파벳순으로 정리하세요.
 order|3|사회|명사|명령/지시|상급자의 말|We received an order to leave.|떠나라는 명령을 받았어요.
 share|2|기술/일상|동사|공유하다/나누다|온라인 문서|Can you share the file with me?|그 파일을 저와 공유해 주실래요?
 share|4|직장|명사|주식/주/지분|회사 소유권|He owns one share in the company.|그는 그 회사 주식을 한 주 갖고 있어요.
 wish|2|일상/감정|동사|바라다/기원하다/빌다|상대방을 축복할 때|I wish you a safe trip.|안전한 여행이 되길 바라요.
-wish|2|감정|명사|소원/바람|생일 케이크 앞에서|Make a wish.|소원을 빌어요.
-worry|2|일상/감정|동사|걱정하다/염려하다|친구를 안심시킬 때|Don't worry about me.|내 걱정은 하지 마세요.
+wish|2|감정|명사|소원/바람/소망/희망|생일 케이크 앞에서|Make a wish.|소원을 빌어요.
+worry|2|일상/감정|동사|걱정하다/염려하다/걱정되다|친구를 안심시킬 때|Don't worry about me.|내 걱정은 하지 마세요.
 worry|2|감정|명사|걱정/근심/염려/걱정거리|마음에 걸리는 일|My biggest worry is the cost.|가장 큰 걱정은 비용이에요.
 alone|1|일상|부사|혼자/홀로/혼자서|다른 사람 없이 하는 행동|I travel alone.|혼자 여행해요.
 alone|2|일상/감정|형용사|혼자인/혼자/홀로 있는/혼자 있는|곁에 있는 사람이 없을 때|Are you alone in the house?|집에 혼자 있어요?
-basic|2|일상/기술|형용사|기본적인/기초적인/필수적인|꼭 필요한 것|Food is a basic need.|음식은 기본적으로 필요한 것이에요.
+basic|2|일상/기술|형용사|기본적인/기초적인/필수적인|꼭 필요한 것|Food is a basic need.|음식은 살아가는 데 꼭 필요해요.
 basic|2|학교|형용사|기초적인/기본적인/기초의/기본의|입문 단계|The class covers basic grammar.|이 수업에서는 기초 문법을 다뤄요.
 certain|2|일상|형용사|확실한/분명한/확실하다|결과가 정해진 경우|One thing is certain.|한 가지는 확실해요.
 certain|2|일상|한정사|어떤/특정한/일부의/몇몇의|일부에만 해당하는 경우|Only certain seats are available.|특정 좌석만 이용할 수 있어요.
 certain|3|감정|형용사|확신하는/확신하다/확실한|자신의 판단을 말할 때|I'm certain I locked the door.|문을 잠갔다고 확신해요.
-complete|2|일상|형용사|완전한/전체의/빠짐없는/온전한|빠진 부분이 없는 상태|Is this the complete list?|이게 전체 목록인가요?
-complete|2|학교|동사|완성하다/작성하다/완료하다/마치다|과제의 마지막 단계|Please complete the form online.|온라인으로 양식을 작성해 주세요.
-correct|2|일상/학교|형용사|올바른/맞는/맞다/정확한|답안 확인|Is my answer correct?|제 답이 맞나요?
+complete|2|일상|형용사|완전한/전체의/빠짐없는/온전한/완전하다|빠진 부분이 없는 상태|Is this the complete list?|이게 전체 목록인가요?
+complete|2|학교|동사|완성하다/작성하다/완료하다/마치다|신청서의 빈칸을 모두 채울 때|Please complete the form online.|온라인으로 양식을 작성해 주세요.
+correct|2|일상/학교|형용사|올바른/맞는/맞다/정확한/정확하다/옳은/바른|답안 확인|Is my answer correct?|제 답이 맞나요?
 correct|2|학교|동사|고치다/바로잡다/수정하다/교정하다|틀린 부분을 발견했을 때|Please correct the spelling.|철자를 고쳐 주세요.
 far|1|일상|부사|멀리/멀게|이동한 거리|We didn't walk far.|우리는 멀리 걷지 않았어요.
-far|2|일상|형용사|먼/멀리 있는/저쪽의|반대편에 있는 위치|The exit is at the far end of the hall.|출구는 복도 저 끝에 있어요.
+far|2|일상|형용사|먼/멀리 있는/저쪽의/멀다/먼 쪽의|반대편에 있는 위치|The exit is at the far end of the hall.|출구는 복도 저 끝에 있어요.
 friendly|1|일상/감정|형용사|친근한/다정한/친절한/살가운/친근하다/다정하다/친절하다|이웃과의 관계|Our new neighbors are friendly.|새 이웃이 다정해요.
 friendly|3|감정|형용사|친절한/상냥한/친근한/다정한|서비스에 대한 인상|The staff was very friendly.|직원들이 아주 친절했어요.
 modern|2|일상/사회|형용사|현대의/현대적인/오늘날의|과거와 다른 생활|Phones are part of modern life.|휴대폰은 현대 생활의 일부예요.
-modern|2|기술|형용사|현대적인/현대의/모던한|건축 양식|The hotel has a modern design.|호텔은 현대적인 디자인을 갖추고 있어요.
+modern|2|기술|형용사|현대적인/현대의/모던한|건축 양식|The hotel has a modern design.|호텔 디자인이 현대적이에요.
 near|1|일상|전치사|근처에/가까이에/근처/가까이|기준 장소|I live near the station.|저는 역 근처에 살아요.
 near|1|일상|부사|가까이/가까이로|거리를 말할 때|Please don't stand too near.|너무 가까이 서지 마세요.
 near|2|일상|형용사|가까운/머지않은|앞으로의 시간|Let's meet again in the near future.|가까운 시일 내에 다시 만나요.

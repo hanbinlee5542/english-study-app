@@ -82,7 +82,7 @@ phrase:ticket-office|매표소|zI7QaqZHK63VLZXa
 phrase:how-far|얼마나 멀리|gvfUxMRGCy60dmpl
 phrase:to-go|포장해서|KhiOVUcqVMJ-VHDZ
 phrase:best-friend|가장 친한 친구|1Sci-h1PQ-V6gbNC
-phrase:would-love-to|정말 ~하고 싶다|VUBxxC7_RRJTdynv
+phrase:would-love-to|정말 ~하고 싶다|uDF-OgQ0Ncp3VqWl
 phrase:study-group|스터디 모임|WLM8-ZMYXV4sglWO
 phrase:cooking-class|요리 수업|6WHMWZcuCKWpasWF
 phrase:after-that|그다음에|Zk2c8HGn5bQGU50H

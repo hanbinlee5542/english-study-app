@@ -65,6 +65,48 @@ it('counts each sense and issued lesson only once, with no stale or orphaned rev
  expect(batches[0].complete).toBe(510)
 })
 
+it('A2 distinguishes room capacity from hotel nights and keeps a standalone demonstrative as the subject',()=>{
+ const read=(en:string)=>sentenceReading(word('apple'),en).links
+ const hotel=read("I'd like to book a room for two nights.")
+ const two=read("I'd like to book a room for two.")
+ expect(hotel.find(l=>l.token==='for')?.usage?.gloss).toBe('~ 동안')
+ expect(hotel.find(l=>l.token==='two')?.usage).toBeUndefined()
+ expect(hotel.find(l=>l.token==='nights')?.usage?.gloss).toBe('박')
+ expect(two.find(l=>l.token==='two')?.usage?.gloss).toBe('두 명')
+ expect(two.find(l=>l.token==='for')?.usage?.gloss).toBe('~을 위한')
+ for(const cue of ['does this cost','Does this watch work','Does this camera still work','Do these work']){
+  const question=cue.startsWith('does')?'How much '+cue+'?':cue+'?'
+  expect(read(question).find(l=>l.grammar==='일반동사 의문문')?.token,question).toBe(cue)
+ }
+ expect(read('Press any key to start.').find(l=>l.token==='to start')?.grammar).toBe('부정사')
+ expect(read('The key to success is practice.').find(l=>l.token==='to success')).toBeUndefined()
+ expect(read('The phone is charging.').find(l=>l.token==='charging')?.usage?.gloss).toBe('충전되다')
+ expect(read('Someone is charging a phone.').find(l=>l.token==='charging')?.usage).toBeUndefined()
+})
+
+it('A2 replays the original choices for revised senses of key, free, line and offer',()=>{
+ for(const [name,sense,past,now] of [
+  ['key','키','자판','글쇠'],['free','자유로운','자유인','자유롭다'],
+  ['line','한 줄','대사','구절'],['offer','제안','특별 판매','입사 제안']
+ ]){
+  const entry=word(name)
+  const current=inSense(entry,sense)
+  const latest=question(current,'spelling',baseItems)
+  expect(latest.edition).toBe(1)
+  const previous=askedItem(entry,{...latest,edition:undefined})
+  expect(previous.meanings).toContain(past)
+  expect(previous.meanings).not.toContain(now)
+  const restored=askedItem(entry,latest)
+  expect(restored.meanings).toContain(now)
+  expect(restored.meanings).not.toContain(past)
+  const meaning=question(current,'meaning',baseItems)
+  expect(check(restored,meaning,past)).toBe('wrong')
+  expect(check(restored,meaning,now)).toBe('correct')
+  expect(check(previous,{...meaning,edition:undefined},past)).toBe('correct')
+  expect(askedItem(entry,question(entry,'spelling',baseItems)).ko).toBe(entry.ko)
+ }
+})
+
 it('invalidates a changed answer, cue, level, IPA or translation independently of other senses',()=>{
  const home=word('home'),other=inSense(home,'집으로')
  const stamp=contentStamp(home)

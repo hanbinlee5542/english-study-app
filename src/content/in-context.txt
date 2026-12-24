@@ -1,5 +1,5 @@
 # 단어|이 문장에서의 쓰임|사용 조건. 사전의 대표 뜻이나 저장하는 뜻은 바꾸지 않는다.
-for|~ 동안|@ one/two/three/four/five/six/seven/eight/nine/ten/fifteen/twenty/thirty/forty/sixty/a/an/#/several seconds/minute/minutes/hour/hours/day/days/week/weeks/month/months/year/years;@ a few seconds/minutes/hours/days/weeks/months/years;@ half an hour
+for|~ 동안|@ one/two/three/four/five/six/seven/eight/nine/ten/fifteen/twenty/thirty/forty/sixty/a/an/#/several seconds/minute/minutes/hour/hours/day/days/night/nights/week/weeks/month/months/year/years;@ a few seconds/minutes/hours/days/nights/weeks/months/years;@ half an hour
 for|~로|@ breakfast/lunch/dinner $
 for|~을 타기 위한|tickets @ the boat
 to|~까지|from one/two/three/four/five/six/seven/eight/nine/ten/eleven/twelve/# @ one/two/three/four/five/six/seven/eight/nine/ten/eleven/twelve/#
@@ -401,8 +401,8 @@ sleep|잠|enough @
 in|~에서|walk @ the park
 pack|싸다|@ my lunch
 try|노력하다|^ i @ to drink/eat/go/get/cook/take/walk/pack/spend
-for|~을 위한|room @ two;table @ four
-two|두 명|room for @
+for|~을 위한|room @ two $/yesterday;table @ four
+two|두 명|room for @ $/yesterday
 four|네 명|table for @
 with|~이 있는|room @ a view
 table|테이블|a @ for four
@@ -481,3 +481,145 @@ dark|어둠|in the @ $
 stir|젓다|@ the sauce
 couple|두 개|a @ of onions
 on|입은 상태로|my warm coat @ $
+leave|맡기다|@ my luggage
+can|~해도 되다|^ @ i borrow your pen;^ @ i sit here $
+be|있다|@ around the corner;@ next to the tree/window/basket/fence/river;@ beside a/the tree/river;@ by the fence/tree/window/river;@ on the lake/water/beach/sand/stove;@ in a/the vase/basket;@ against the wall;@ between two shells;@ under the water
+should|~하는 게 좋다|you @ get some rest
+look|둘러보다|just @=looking $
+come|가다|^ i'm @=coming $
+so|정말|@ excited about
+be|~한 상태이다|i @ late $
+phone|휴대폰|the/a @ is charging/being/plugged;see a @ and a charger;is charging a @ $
+charge|충전되다|phone/smartphone is @=charging
+launch|발사되다|rocket is @=launching
+from|~에서|falling @ the/a tree
+on|~에|sandcastle is @ the beach;sandcastle/crab @ the beach $
+like|어떤|the weather @ outside $
+lot|많이|helps a @ $
+night|박|for two @=nights $
+cross|가로지르다|bridge @ the river
+go|이어지다|bridge @ across the river
+melt|녹이다|sun is @=melting the snowman
+gold|금빛의|a @ bell
+with|~한 채로|@ its eyes closed
+closed|감은|eyes @ $
+shell|조개껍데기|two @=shells
+plug in|전원에 연결된|is @=plugged in $
+on|~이|short @ time
+for|~이 들어갈|room @ one more person
+leave|맡기다|@ your key at the front desk
+from|~에서|my bag @ the car
+can|~해도 되다|^ @ i park here
+can|~할까요|^ @ we start the meeting
+would|~할까요|^ @ oat milk work
+in|~에|work @ this recipe
+this|이|@ chili pepper;@ train get;@ tool has;@ artist online;@ seat free
+by|~까지|report @ friday $
+hour|근무 시간|the @=hours are long
+start|시작되다|show @=starts at seven
+make|하다|keep @=making the same mistake
+online|온라인에서|artist @ $
+be|있다|bag @ right behind
+for|~에 대해|thanks @ your help
+on|~하러|went @ a date
+to|~에게|don't lie @ me
+parent|부모님|my @=parents listen to
+ten|열 살|turn @ in july
+any|아무|press @ key
+that|그것|^ @ was a lie
+four|네|@ legs
+any|조금이라도|is there @ bread left
+be|있다|stop @ just past;entrance @ just past;comb @ next to my toothbrush;freezer @ above the refrigerator
+for|~가|too high @ me to reach
+me|나|too high for @ to reach
+reach|손이 닿다|too high for me to @
+these|이|@ stairs
+go down|내려가다|stairs @ down to the basement
+side|쪽|east @ of the building
+on|~에|balcony @ the east side;lock @ this door
+as|~와|the same color @
+this|이|@ door is broken;@ vase $
+sheet|침대 시트|clean @=sheets in the closet
+freezer|냉동실|the @ is above the refrigerator
+refrigerator|냉장실|freezer is above the @
+throw|버리다|^ @ the paper in the trash
+much|얼마|how @ will the repair cost
+with|~로|nail @ the hammer;box @ a piece of string
+over|~에|trip @ the rope
+to|~보다|prefer metal shelves @
+which|어떤|^ @ shape
+three|세|@ sides
+answer|답|circle the correct @
+for|~용|a brush @ my hair
+in|~에서|met @ the town square;months @ space $
+this|이|^ @ top goes;is @ area safe;of @ rectangle;does @ sign mean
+which|어느|^ @ line goes
+go|어울리다|top @ well with jeans
+be|있다|keys @ at the bottom
+front|앞쪽의|knock on the @ door
+on|~을|knock @ the front door
+couple|부부|the @ celebrated ten years of marriage
+year|년|ten @ of marriage
+with|~에|agree @ you about
+over|~을 마시며|conversation @ coffee
+on|~에|appeared @ the horizon;box @ my foot
+try|노력하다|^ @ not to break
+phone|휴대폰|break my @ $
+can|~해 주시겠어요|^ @ you describe the bag
+can|~해도 되다|^ @ i join you for lunch
+with|~로|glass @ cold water
+for|~에|join you @ lunch
+little|어린|your @ brother
+to|~에게|mean @ your little brother
+or|그렇지 않으면|hurry @ we'll miss
+sign|간판|notice the new @
+these|이|put @ words
+put|배열하다|^ @ these words in alphabetical order
+day|하루짜리|a @ pass
+for|~용|day pass @ the subway
+backup|예비의|a @ plan
+on|~에|be @ time $
+dark|날이 어두워질 때|just before @ $
+by|~까지|book @ monday $
+try|노력하다|i'm @=trying to save
+work|작업 내용|save your @ before
+this|이|@ shortcut will;@ map is useful
+this|이번|for @ trip $
+us|우리의|save @ time
+answer|답|the @ seems simple;is my @ correct
+can|~해 주실래요|^ @ you share the file
+on|~에|spend @ groceries
+much|얼마|how @ did you spend
+trash|쓰레기통|throw the paper in the @
+make|빌다|^ @ a wish $
+if|~인지|i wonder @
+about|~에 대해|worry @ me $
+big|가장 큰|my @=biggest worry
+from|~에서|the view @ the top
+top|정상|view from the @
+with|~부터|start @ the basics
+instruction|안내|your @=instructions were clear
+online|온라인으로|form @ $
+job|일|an excellent @ $
+be|있다|exit @ at the far end
+what|어떤|^ @ kind of music
+phone|휴대폰|^ @=phones are part of modern life
+take|취하다|let's @ a quick break
+have|보내다|we @=had a wonderful time
+for|~하는 데|useful @ finding bike paths
+enough|충분히|wide @ for a wheelchair
+at|~로|running @ its normal speed
+need|필요한 것|a basic @ $
+it|날씨를 나타내는 주어|^ @ may rain later $
+it|뒤의 행동을 대신하는 주어|^ is @ possible to change the date
+to|~에서|is close @ the beach $
+not|~하지 않도록|try @ to break;be careful @ to fall;be careful @ to break;be careful @ to trip
+any|어느 하나라도|not to break @ branches
+time|정해진 시간|i'll be on @ $
+one|한|^ @ thing is certain
+for|~을 사려고|save @ a new bike $
+us|우리와|join @ $
+to|~에|invitation @ her birthday party
+you|당신의 의견|agree with @ about the price
+there|그곳에|get us @ on time
+time|정해진 시간|there on @ $

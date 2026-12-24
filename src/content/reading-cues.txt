@@ -2954,3 +2954,145 @@ lovely|아름다운|what a @ view
 view|전망|the @ is beautiful
 tour|관광|@=tours in english;@=tours available in english
 egg|달걀|do you have @=eggs $
+get|받다|i @=got a parking ticket
+have|있다|i @ a doctor's appointment
+may|~해도 된다|^ @ i have a receipt;^ @ i sit here $
+have|받다|may i @ a receipt
+help|돕다|practice @ a lot
+lot|많음|helps a @
+like|처럼|the weather @ outside $
+park|공원|the @ is around the corner
+should|해야 한다|you @ get some rest
+leave|떠나다|let's @ $
+look|바라보다|just @=looking $
+cost|비용이 들다|how much does this @ $
+before|전에|coffee @ work $
+window|창문|seat by the @
+so|그렇게|i'm @ excited about
+excited|신이 난|so @ about
+hope|희망하다|i @ you feel better
+one|하나|room for @ more person;more than @ use
+more|더 많은|one @ person
+show|보여주다|table @ our monthly sales
+press|누르다|^ @ any key
+key|열쇠|leave your @ at the front desk;the @=keys hang on
+latest|최신의|the @ price
+hang|걸려 있다|keys @ on a metal
+can|할 수 있다|parent @ meet the
+meet|만나다|parent can @ the teacher
+after|후에|teacher @ class $
+parent|부모 중 한 사람|my @=parents listen to
+rain|비가 오다|may @ later
+later|나중에|rain @ $
+before|전에|nervous @ a test
+joke|농담|get the @ $
+sign|표지판|picture of the @ $
+may|~해도 된다|^ @ i ask a favor
+miss|놓치다|i @=missed your call
+have|있다|we @ a lot of work;you @ a clean shirt
+have|갖추다|tool @=has more than
+still|여전히|camera @ work
+would|할 것이다|^ @ oat milk work
+that|그|play @ song
+warm|따뜻한|stay @ in winter
+start|시작하다|the show @ at seven
+until|까지|for me @ six
+fall|가을|apples every @ $
+leaf|잎|^ @=leaves change color
+mistake|실수|making the same @
+promise|약속|keep my @
+ground|땅|the @ is hard and dry
+dry|건조한|ground is hard and @
+seat|좌석|is this @ free
+past|지나서|just @ the bank;just @ the garden gate
+bank|은행|just past the @
+sit|앉다|kids @=sat in the back
+near|가까운|the @=nearest exit
+repair|수리|roof needs @=repairs
+stairs|계단|these @ go down
+turn|방향을 바꾸다|hall @ the corner
+building|건물|east side of the @
+old|오래된|furniture is @
+find|찾다|i @=found a towel
+open|열린|pull the drawer @ slowly
+clean|깨끗한|put @ sheets
+hair|머리카락|brush for my @
+after|후에|brush @ painting
+paint|그림을 그리다|after @=painting $
+off|에서 떨어져|dust @ your coat
+broken|고장 난|door is @
+smoke|연기|the @ alarm
+could|해 주시겠어요|^ @ you lend me your charger
+bin|쓰레기통|the @ is full of rubbish
+time|시간|a waste of @
+water|물|don't waste @ $
+cost|비용이 들다|will the repair @ $
+keep|보관하다|i @ my hammer
+other|다른|the @ tools
+tie|묶다|^ @ the box
+have|갖추다|shape @ three sides
+that|~하는|size @ fits your room
+board|칠판|circle on the @
+correct|올바른|circle the @ answer
+answer|대답|circle the correct @
+across|가로질러|line @ the square
+first|첫 번째의|the @ line of the poem
+have|갖추다|triangle @ three sides
+get|주문하다|i @ a side of rice
+stairs|계단|top of the @
+well|잘|top goes @ with jeans
+key|열쇠|my @=keys were at the bottom;hid the @ under
+leave|남기다|^ @ some space
+spend|보내다|astronauts @ six months
+pet|반려동물|allows @=pets in the apartment
+ship|선박|huge @ appeared
+glass|유리잔|break the @ $;fill the @ with cold water
+branch|나뭇가지|break any @=branches
+old|오래된|^ @ machines sometimes;collects @ coins
+lose|잃다|the bag you @=lost $
+club|동아리|join the chess @
+game|게임|choose a @ $
+sign|표지판|what does this @ mean;notice the new @
+parking|주차|offer free @
+job|일자리|the @ offer
+bank|은행|pass a @ on your left
+test|시험|pass the @ $
+have|있다|you @ a backup plan
+before|전에|just @ dark $
+home|집으로|return @ $
+leave|떠나다|return flight @ on sunday
+bike|자전거|for a new @ $;finding @ paths
+time|시간|save us @ $;had a wonderful @
+answer|대답|the @ seems simple;is my @ correct
+file|파일|share the @ with me
+groceries|식료품|spend on @ $
+hot|뜨거운|a @ pan
+safe|안전한|a @ trip
+trip|여행|a safe @ $;necessary for this @
+about|관하여|worry @ me
+cost|비용|worry is the @ $
+join|합류하다|able to @ us
+view|전망|the @ from the top
+top|맨 위|view from the @
+class|수업|the @ covers basic grammar
+cover|다루다|class @ basic grammar
+one|하나|^ @ thing is certain
+seat|좌석|only certain @ are available;single empty @
+mistake|실수|a common @ $
+list|목록|the complete @
+spelling|철자|correct the @
+get|~해지다|the bus @ crowded
+chance|기회|a fair @
+exit|출구|the @ is at the far end
+end|끝|at the far @ of the hall
+get|얻다|lucky to @ tickets
+ticket|표|lucky to get @=tickets
+phone|전화기|^ @=phones are part
+have|갖추다|hotel @ a modern design
+design|디자인|a modern @
+meet|만나다|let's @ again
+run|달리다|train is @ at its normal speed
+speed|속도|at its normal @ $
+room|방|a safe in the @;a single @ available
+empty|비어 있는|a single @ seat
+find|찾다|useful for @=finding bike paths

@@ -1609,19 +1609,19 @@
 2	직장	명사	task	업무/과업/할 일/임무	tæsk	[["2","직장","명사","업무/과업/할 일/임무","회사에서 맡은 일","My first task is to check the schedule.","제 첫 업무는 일정을 확인하는 거예요.",""],["3","학교","명사","과업/할 일/작업/임무/업무","과제를 나눌 때","Choose one task from the list.","목록에서 할 일 하나를 고르세요.",""]]
 3	학교	명사	lecture	강의	ˈlɛktʃɚ
 3	학교	명사	major	전공/전공 과목	ˈmeɪdʒɚ	[["3","학교","명사","전공/전공 과목","대학교에서 배울 분야","What's your major?","전공이 뭐예요?",""],["3","사회","형용사","주요한/중대한/큰/중요한","중요도의 크기","Traffic is a major problem here.","여기는 교통이 큰 문제예요.",""]]
-3	학교	명사	degree	학위/정도	dɪˈɡɹi
+2	자연/학교	명사	degree	도/온도나 각도의 단위	dɪˈɡɹi	[["2","자연/학교","명사","도/온도나 각도의 단위","기온을 숫자로 나타낼 때","The temperature dropped by ten degrees overnight.","밤사이에 기온이 10도 내려갔어요.",""],["3","학교","명사","학위","대학 과정을 마친 뒤 받을 때","She earned a degree in economics.","그녀는 경제학 학위를 받았어요.",""],["3","일상/사회","명사","정도/수준","확실함이 얼마나 큰지 말할 때","We can predict the result with some degree of certainty.","결과를 어느 정도 확신을 가지고 예측할 수 있어요.",""]]
 3	학교	명사	certificate	증명서/수료증	sɚˈtɪfɪkət
 3	학교	명사	diploma	졸업장	dɪˈploʊmɑ
 3	학교	명사	scholarship	장학금	ˈskɑlɚˌʃɪp
 3	학교	명사	tuition	수업료/등록금	tjuˈɪʃən
 3	학교	명사	application	신청서/지원서/지원/신청	ˌæpləˈkeɪʃən	[["3","학교","명사","신청서/지원서/지원/신청","제출할 서류","Please submit your application by Friday.","금요일까지 신청서를 제출하세요.",""],["3","기술","명사","응용 프로그램/애플리케이션/어플리케이션/앱","컴퓨터 소프트웨어","Close the application and restart your computer.","응용 프로그램을 닫고 컴퓨터를 다시 시작하세요.",""],["4","기술/학교","명사","응용/적용/활용","이론을 실제로 쓸 때","This is a practical application of the theory.","이것은 이론을 실제로 응용한 사례예요.",""]]
-3	학교	명사	admission	입학/입장	ædˈmɪʃən
+3	학교	명사	admission	입학/입학 허가	ædˈmɪʃən	[["3","학교","명사","입학/입학 허가","대학에서 합격 통지를 받는 경우","I applied for admission to a graduate program.","저는 대학원 과정에 입학 지원을 했어요.",""],["3","여행/취미","명사","입장/입장료","박물관이나 행사장에 들어갈 때","Admission is free on the first Sunday of every month.","매월 첫 번째 일요일은 입장료가 무료예요.",""],["5","사회/감정","명사","인정/시인/자백","잘못이 있음을 밝힐 때","The apology wasn't an admission of guilt.","그 사과가 죄를 인정한다는 뜻은 아니었어요.",""]]
 3	학교/직장	명사	qualification	자격/자격 요건	ˌkwɑləfəˈkeɪʃən
 3	학교/직장	명사	requirement	요건/요구 사항	ɹɪˈkwaɪɹmənt
 3	학교	명사	curriculum	교육과정	kɚˈɪkjələm
 3	학교	명사	attendance	출석/참석	əˈtɛndəns
 3	학교	명사	absence	결석/부재	ˈæbsəns
-3	학교	명사	rank	순위/계급	ɹæŋk
+3	학교/취미	명사	rank	순위/등수/석차	ɹæŋk	[["3","학교/취미","명사","순위/등수/석차","여러 점수를 높은 순서로 놓을 때","My class rank went up this semester.","이번 학기에 반 석차가 올랐어요.",""],["4","직장/사회","명사","계급/직급/지위","조직에서 맡은 자리의 높낮이","She reached the rank of captain.","그녀는 대위 계급에 올랐어요.",""],["4","학교/취미","동사","순위를 매기다/순서대로 나열하다/평가하다","후보를 선호하는 순서로 적을 때","Please rank these activities in order of preference.","이 활동들을 선호하는 순서대로 나열해 주세요.",""]]
 3	학교	명사	result	결과/결과물	ɹɪˈzʌlt	[["3","학교","명사","결과/결과물","시험이 끝난 뒤","When will we know the result?","결과는 언제 알 수 있을까요?",""],["3","직장","명사","성과/결과/결실","노력의 보람","The new campaign produced a great result.","새 캠페인은 훌륭한 성과를 냈어요.",""]]
 3	학교	명사	feedback	의견/피드백	ˈfidˌbæk
 3	학교/사회	명사	improvement	향상/개선	ˌɪmˈpɹuvmənt
@@ -1638,7 +1638,7 @@
 2	학교/건강	명사	habit	습관	ˈhæbət		I have a habit of checking my phone before bed.	저는 자기 전에 휴대전화를 확인하는 습관이 있어요.	habit of 뒤에는 습관처럼 하는 행동을 동명사로 말해요.
 3	학교/감정	명사	motivation	동기/의욕	ˌmoʊtəˈveɪʃən
 2	학교/감정	명사	memory	기억/기억력	ˈmɛmɚi	[["2","학교/감정","명사","기억/기억력","생각해 내는 능력","I have a good memory for faces.","저는 사람 얼굴을 잘 기억해요.",""],["2","기술","명사","기억 장치/메모리/기억장치","컴퓨터의 데이터 보관","This laptop needs more memory.","이 노트북에는 메모리가 더 필요해요.",""],["2","감정","명사","추억/기억","어린 시절 이야기","What's your favorite childhood memory?","어린 시절에 가장 좋아하는 추억은 뭐예요?",""]]
-3	학교/기술	명사	intelligence	지능/정보	ˌɪnˈtɛlədʒəns
+3	학교/기술	명사	intelligence	지능/지적 능력	ˌɪnˈtɛlədʒəns	[["3","학교/기술","명사","지능/지적 능력","배우고 판단하는 능력을 논할 때","Can a single test measure intelligence?","시험 하나로 지능을 측정할 수 있을까요?",""],["5","사회","명사","정보/첩보/기밀 정보","정부가 수집한 비공개 소식을 말할 때","The two governments agreed to share intelligence.","두 정부는 정보를 공유하기로 합의했어요.",""]]
 3	학교	명사	method	방법	ˈmɛθəd
 3	학교	명사	technique	기술/기법	tɛkˈnik
 2	학교/기술	명사	system	체계/시스템	ˈsɪstəm		We use a simple system for sorting books.	우리는 간단한 체계로 책을 분류해요.
@@ -1648,12 +1648,12 @@
 3	학교	명사	detail	세부 사항/세부/디테일/세세한 부분	dɪˈteɪl	[["3","학교","명사","세부 사항/세부/디테일/세세한 부분","작은 부분까지 볼 때","Pay attention to every detail.","세세한 부분까지 신경 쓰세요.",""],["3","직장","명사","세부 정보/세부 사항/세부 내용","예약 확인서","There's one detail missing from the booking.","예약 내역에 세부 정보 하나가 빠졌어요.",""]]
 3	학교	명사	description	설명/묘사	dɪˈskɹɪpʃən
 3	학교	명사	definition	정의	ˌdɛfəˈnɪʃən
-3	학교	명사	statement	진술/성명	ˈsteɪtmənt
+3	학교/사회	명사	statement	진술/말/진술서	ˈsteɪtmənt	[["3","학교/사회","명사","진술/말/진술서","본 사람이 직접 들려주는 이야기","The witness gave a statement to the police.","목격자는 경찰에게 진술했어요.",""],["4","사회/직장","명사","성명/성명서/공식 발표","기관을 대표해서 입장을 밝힐 때","The university issued a statement this morning.","대학은 오늘 아침에 성명을 발표했어요.",""],["4","쇼핑/직장","명사","명세서/거래 내역서/거래 내역","통장이나 카드의 사용 기록을 확인할 때","I noticed an unfamiliar charge on my bank statement.","은행 거래 내역서에서 낯선 결제 건을 발견했어요.",""]]
 3	학교	명사	explanation	설명	ˌɛkspləˈneɪʃən
-3	학교/감정/사회	명사	argument	논쟁/주장/말다툼	ˈɑɹɡjəmənt
+3	감정/일상	명사	argument	논쟁/말다툼/다툼/언쟁	ˈɑɹɡjəmənt	[["3","감정/일상","명사","논쟁/말다툼/다툼/언쟁","두 사람이 서로 언성을 높일 때","We had an argument about money.","우리는 돈 문제로 말다툼했어요.",""],["3","학교/사회","명사","주장/논거/논지","근거를 들어 의견을 뒷받침할 때","She made a strong argument for a shorter workweek.","그녀는 근무 일수를 줄이자는 주장을 설득력 있게 펼쳤어요.",""]]
 3	학교/사회	명사	debate	토론/논쟁/토의	dəˈbeɪt	[["3","학교/사회","명사","토론/논쟁/토의","서로 다른 의견을 나누는 자리","The debate lasted an hour.","토론은 한 시간 동안 이어졌어요.",""],["3","학교/사회","동사","토론하다/논쟁하다/논의하다/토의하다","여러 의견을 내며 논의할 때","We'll debate the issue tomorrow.","내일 그 문제를 토론할 거예요.",""]]
 3	학교	명사	conclusion	결론	kənˈkluʒən
-3	학교	명사	introduction	소개/서론	ˌɪntɹəˈdʌkʃən
+3	학교/직장	명사	introduction	소개/인사	ˌɪntɹəˈdʌkʃən	[["3","학교/직장","명사","소개/인사","모임에서 처음 만난 사람들에게 자신을 알릴 때","Let's start with a quick introduction from each person.","먼저 한 사람씩 짧게 자기소개를 해 볼까요?",""],["3","학교","명사","서론/도입부/머리말","글의 첫 부분에서 주제를 밝힐 때","I rewrote the introduction to my essay.","에세이의 서론을 다시 썼어요.",""]]
 3	학교	명사	summary	요약	ˈsʌmɚi
 2	학교/직장/사회	명사	purpose	목적	ˈpɝpəs		What's the purpose of this exercise?	이 연습의 목적이 뭐예요?
 3	학교	명사	argumentation	논증	ˌɑɹɡjəmɛnˈteɪʃən
@@ -1663,7 +1663,7 @@
 3	학교	명사	concept	개념	ˈkɑnsɛpt
 3	학교	명사	context	맥락/문맥	ˈkɑntɛkst
 3	학교	명사	phrase	구절/어구	fɹeɪz
-3	학교	명사	expression	표현/표정	ɪkˈspɹɛʃən
+3	학교/일상	명사	expression	표현/말/어구	ɪkˈspɹɛʃən	[["3","학교/일상","명사","표현/말/어구","외국어로 뜻을 전할 때 쓰는 말투나 문구","Is this a common expression in English?","이건 영어에서 자주 쓰는 표현인가요?",""],["3","감정/일상","명사","표정/얼굴 표정","눈과 입 주변에 감정이 드러날 때","I could tell from his expression that he was worried.","그의 표정을 보니 걱정하고 있다는 걸 알 수 있었어요.",""]]
 3	학교	명사	idiom	관용구/숙어	ˈɪdiəm
 3	학교	명사	verb	동사	vɝb
 3	학교	명사	noun	명사	naʊn
@@ -1671,7 +1671,7 @@
 3	학교	명사	adverb	부사	ˈædvɚb
 3	학교	명사	tense	시제	tɛns	[["3","학교","명사","시제","영어 문법","Put the verb in the past tense.","동사를 과거 시제로 바꾸세요.",""],["4","건강/감정","형용사","긴장한/긴장된/긴장하다","시험 직전의 기분","I felt tense before the exam.","시험을 앞두고 긴장됐어요.",""]]
 3	학교	명사	comma	쉼표	ˈkɑmə
-3	학교	명사	period	마침표/기간	ˈpɪɹiəd
+3	학교	명사	period	마침표/온점	ˈpɪɹiəd	[["3","학교","명사","마침표/온점","평서문 마지막에 찍는 기호","You forgot the period at the end of the sentence.","문장 끝에 마침표를 빠뜨렸어요.",""],["3","일상/직장","명사","기간/시기/시대","일정한 시간의 길이를 말할 때","Sales doubled over a period of three years.","3년 동안 매출이 두 배로 늘었어요.",""],["3","학교","명사","교시/수업 시간","시간표 한 칸을 말할 때","We have math during third period.","3교시에 수학 수업이 있어요.",""],["3","건강","명사","생리/월경","매달 돌아오는 신체 주기를 말할 때","My period started yesterday.","어제 생리가 시작됐어요.",""]]
 3	학교	명사	digit	숫자/자릿수	ˈdɪdʒət
 3	학교	명사	formula	공식/수식	ˈfɔɹmjələ
 3	학교	명사	average	평균	ˈævɚɪdʒ
@@ -1693,7 +1693,7 @@
 3	학교	동사	disagree	의견이 다르다/동의하지 않다/의견이 맞지 않다	dɪsəˈɡɹi	[["3","학교","동사","의견이 다르다/동의하지 않다/의견이 맞지 않다","생각이 일치하지 않을 때","We disagree about the cost.","우리는 비용에 대해 의견이 달라요.",""],["3","감정","동사","동의하지 않다/반대하다/의견이 다르다","반대 견해","I disagree with that statement.","그 말에 동의하지 않아요.",""]]
 2	학교/사회	동사	argue	주장하다/논증하다	ˈɑɹɡju	[["2","학교/사회","동사","주장하다/논증하다","토론에서 근거를 들어 의견을 말할 때","Some people argue that the park should stay open.","공원을 계속 개방해야 한다고 주장하는 사람들이 있어요.",""],["2","감정/일상","동사","다투다/말다툼하다/언쟁하다/싸우다","의견이 달라 언성을 높일 때","We sometimes argue about money.","우리는 가끔 돈 문제로 다퉈요.","","","상대는 with 뒤에, 다툰 이유는 about 뒤에 말해요.","argue with a friend 친구와 다투다"]]
 3	학교	동사	identify	확인하다/식별하다	aɪˈdɛntəˌfaɪ
-3	학교/감정	동사	recognize	알아보다/인정하다	ˈɹɛkəɡˌnaɪz
+3	일상/학교	동사	recognize	알아보다/알아차리다/알아듣다	ˈɹɛkəɡˌnaɪz	[["3","일상/학교","동사","알아보다/알아차리다/알아듣다","목소리를 듣고 누군지 알 때","I'd recognize that voice anywhere.","어디서든 그 목소리를 알아들을 거예요.",""],["4","사회/직장","동사","인정하다/공로를 인정하다","누군가의 기여를 공식적으로 기릴 때","The award recognizes her contribution to education.","이 상은 교육에 기여한 그녀의 공로를 인정하는 상이에요.",""]]
 3	학교	동사	define	정의하다	dɪˈfaɪn
 3	학교	동사	introduce	소개하다	ˌɪntɹəˈdus
 2	학교/기술	동사	connect	연결하다	kəˈnɛkt		A bridge connects the two buildings.	다리가 두 건물을 연결해요.
@@ -1716,7 +1716,7 @@
 3	학교	형용사	accurate	정확한	ˈækjɚət
 3	학교	형용사	exact	정확한	ɪɡˈzækt
 3	학교	형용사	logical	논리적인	ˈlɑdʒɪkəl
-3	학교	형용사	critical	비판적인/중대한	ˈkɹɪtɪkəl
+3	학교/사회	형용사	critical	비판적인/비판적	ˈkɹɪtɪkəl	[["3","학교/사회","형용사","비판적인/비판적","무작정 믿지 않고 따져 볼 때","The teacher encourages critical thinking.","선생님은 비판적 사고를 장려하세요.",""],["4","직장/사회","형용사","중대한/매우 중요한/결정적인","성패를 가르는 중요한 순간","Timing is critical to the success of this project.","이 사업이 성공하려면 시기를 잘 맞추는 것이 결정적이에요.",""],["4","건강","형용사","위독한/위중한/위급한","환자의 상태를 설명할 때","The patient is in critical condition.","환자 상태가 위독해요.",""]]
 3	학교	형용사	effective	효과적인	ɪˈfɛktɪv
 3	학교/감정	형용사	practical	실용적인/실제적인	ˈpɹæktəkəl
 3	학교/기술	형용사	technical	기술적인	ˈtɛknɪkəl
@@ -6596,8 +6596,8 @@
 3	학교	동사	instruct	가르치다/지시하다	ˌɪnˈstɹʌkt
 3	학교	동사	recite	암송하다	ɹəˈsaɪt
 3	학교	형용사	blank	빈/아무것도 쓰지 않은	blæŋk
-3	학교	형용사	due	기한이 된/제출해야 하는	du
-3	학교	형용사	secondary	중등의/이차적인	ˈsɛkənˌdɛɹi
+3	학교/직장	형용사	due	기한이 된/제출해야 하는/마감인	du	[["3","학교/직장","형용사","기한이 된/제출해야 하는/마감인","과제를 내야 할 날짜를 말할 때","The final report is due on Friday.","최종 보고서는 금요일까지 내야 해요.",""],["3","여행/일상","형용사","예정인/도착할 예정인","열차가 역에 들어올 시각을 물을 때","What time is the next train due?","다음 열차는 몇 시에 들어오나요?",""]]
+3	학교	형용사	secondary	중등의/중등교육의	ˈsɛkənˌdɛɹi	[["3","학교","형용사","중등의/중등교육의","초등학교를 마친 이후의 교육","She teaches history at a secondary school.","그녀는 중등학교에서 역사를 가르쳐요.",""],["4","직장/사회","형용사","이차적인/부차적인/덜 중요한","가장 중요한 것보다 우선순위가 낮은 일","Cost was a secondary concern for us.","우리에게 비용은 부차적인 문제였어요.",""]]
 3	학교	형용사	bilingual	두 언어를 사용하는/이중 언어의	baɪˈlɪŋɡwəl
 3	학교	형용사	spoken	구어의	ˈspoʊkən
 3	학교	형용사	educational	교육의	ˌɛdʒəˈkeɪʃənəl

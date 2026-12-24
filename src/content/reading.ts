@@ -57,7 +57,9 @@ export function wordLinks(item:Item):WordLink[]{
  if(item.level===1)return []
  const action=actionFor(item)
  const raw=tokensOf(item.en)
- const words=raw.map(w=>w.toLowerCase())
+ // Numbers can disambiguate a following word without becoming dictionary links.
+ const original=raw.includes('')?item.en.trim().split(/\s+/):[]
+ const words=raw.map((w,index)=>!w&&/^[+-]?\d+(?:[.,]\d+)?[°,.?!]?$/.test(original[index])?'#':w.toLowerCase())
  const other=new Set(notation(item.en).map(note=>note.short))
  const result=new Map<string,WordLink>()
  function add(word:Item,token:string,choices?:Item[]){

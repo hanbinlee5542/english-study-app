@@ -1017,3 +1017,36 @@ plow|밭을 갈다|@ the/our field/land/soil;to @
 mold|곰팡이|@ on the bread/wall/walls;black/green @
 mold|틀|heart-shaped/cake/silicone @;into a/the @
 mold|빚다|@ clay;@ the clay
+expression|표현|common/english/useful/familiar @;@ in english
+expression|표정|@ neutral;facial @;from his/her/my/your @;@ on his/her/your/my face
+argument|논쟁|had/have/having an @;got/get into an @;@ with
+argument|주장|compelling as the @;strong/convincing/main @;@ for/against
+introduction|소개|quick/brief @ from;make the @
+introduction|서론|revise/revised/revising/rewrote/rewrite/rewriting the @;@ to my/the essay;in the @
+degree|학위|a/my/his/her/their @ in;college/university/doctoral/bachelor's/master's @
+degree|정도|some/certain/high/low @ of;to a/some/certain @
+degree|도|ten/twenty/thirty/ninety/# @;@ celsius/fahrenheit
+admission|입학|apply/applied for @;college/university/school @
+admission|입장|@ is/was free;free @;@ fee
+admission|인정|@ of guilt/fault;by his/her/my/their own @
+intelligence|지능|artificial/human/emotional/measure @;@ test
+intelligence|정보|share/gather/military/foreign @;@ agency
+rank|순위|class/world/global @;@ in the class
+rank|계급|@ of captain/major/colonel;military @
+rank|순위를 매기다|@ these/the/your;@ them in
+period|마침표|@ at the end;comma or a @;end with a @
+period|기간|@ of;time/trial/short/long/waiting @;during that/this @
+period|교시|first/second/third/fourth/fifth/sixth @
+period|생리|my/her/your @ started;on my/her/your @
+recognize|알아보다|@ that/his/her/your voice;@ him/her/me
+recognize|인정하다|@ her/his/their contribution/efforts;@ the importance
+critical|비판적인|@ thinking/analysis/reading;@ of
+critical|중대한|@ to/for;@ role/step/decision
+critical|위독한|in @ condition
+due|기한이 된|report/assignment/homework is @;@ tomorrow/today/friday
+due|예정인|train/bus/flight @;@ to arrive/leave
+secondary|중등의|@ school/education
+secondary|이차적인|@ concern/issue/factor/role;@ to
+statement|진술|gave/made a @ to the police;witness @
+statement|성명|issued/released a @;official/public/joint @
+statement|명세서|bank/card/monthly @

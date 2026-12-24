@@ -532,6 +532,10 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
    formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss)
   expect(registered,lemma+' '+gloss).toBe(true)
  }
+ expect(word('She has a degree in art.','degree')).toEqual(['학위'])
+ expect(word('It was 25 degrees in the shade.','degrees')).toEqual(['도'])
+ expect(word('I have math during third period.','period')).toEqual(['교시'])
+ expect(word('They met over a period of six months.','period')).toEqual(['기간'])
  expect(word('A cricket chirped outside.','cricket')).toEqual(['귀뚜라미'])
  expect(word('They play cricket on Saturdays.','cricket')).toEqual(['크리켓'])
  expect(word('The tools are in the garden shed.','shed')).toEqual(['창고'])
@@ -762,6 +766,21 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
  }
  expect([...missing.keys()]).toEqual([])
 },30000)
+it('F04, P01 uses the precise sense in each introduction, facial expression and argument exercise',()=>{
+ for(const [select,lemma,gloss,min] of [
+  [(i:Item)=>i.slot==='study-edit','introduction','서론',37],
+  [(i:Item)=>i.pattern==='mood-acting','expression','표정',60],
+  [(i:Item)=>i.pattern==='debate-evidence','argument','주장',81],
+ ] as const){
+  const samples=baseItems.filter(select)
+  expect(samples.length,lemma).toBeGreaterThanOrEqual(min)
+  for(const sample of samples){
+    const link=wordLinks(sample).find(row=>row.item.en===lemma)
+    expect(link?.ambiguous,sample.id).toBe(false)
+    expect(link?.item.ko,sample.id).toBe(gloss)
+  }
+ }
+})
 it('F01, F04 distinguishes auxiliary verbs, city names and possessives',()=>{
  expect(notation("If I'd known, I'd have called.")).toEqual([{short:"I'd",long:'I had'},{short:"I'd",long:'I would'}])
  expect(notation("It's been a while.")).toEqual([{short:"It's",long:'It has'}])

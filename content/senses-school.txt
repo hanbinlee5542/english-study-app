@@ -33,3 +33,36 @@ apply|3|학교/직장|동사|적용하다/활용하다|배운 방법을 실제 �
 apply|3|건강/일상|동사|바르다/칠하다|피부에 크림을 펴 놓을 때|I apply the cream with a brush.|저는 솔로 크림을 발라요.
 argue|2|학교/사회|동사|주장하다/논증하다|토론에서 근거를 들어 의견을 말할 때|Some people argue that the park should stay open.|공원을 계속 개방해야 한다고 주장하는 사람들이 있어요.
 argue|2|감정/일상|동사|다투다/말다툼하다/언쟁하다/싸우다|의견이 달라 언성을 높일 때|We sometimes argue about money.|우리는 가끔 돈 문제로 다퉈요.
+expression|3|학교/일상|명사|표현/말/어구|외국어로 뜻을 전할 때 쓰는 말투나 문구|Is this a common expression in English?|이건 영어에서 자주 쓰는 표현인가요?
+expression|3|감정/일상|명사|표정/얼굴 표정|눈과 입 주변에 감정이 드러날 때|I could tell from his expression that he was worried.|그의 표정을 보니 걱정하고 있다는 걸 알 수 있었어요.
+argument|3|감정/일상|명사|논쟁/말다툼/다툼/언쟁|두 사람이 서로 언성을 높일 때|We had an argument about money.|우리는 돈 문제로 말다툼했어요.
+argument|3|학교/사회|명사|주장/논거/논지|근거를 들어 의견을 뒷받침할 때|She made a strong argument for a shorter workweek.|그녀는 근무 일수를 줄이자는 주장을 설득력 있게 펼쳤어요.
+introduction|3|학교/직장|명사|소개/인사|모임에서 처음 만난 사람들에게 자신을 알릴 때|Let's start with a quick introduction from each person.|먼저 한 사람씩 짧게 자기소개를 해 볼까요?
+introduction|3|학교|명사|서론/도입부/머리말|글의 첫 부분에서 주제를 밝힐 때|I rewrote the introduction to my essay.|에세이의 서론을 다시 썼어요.
+degree|3|학교|명사|학위|대학 과정을 마친 뒤 받을 때|She earned a degree in economics.|그녀는 경제학 학위를 받았어요.
+degree|3|일상/사회|명사|정도/수준|확실함이 얼마나 큰지 말할 때|We can predict the result with some degree of certainty.|결과를 어느 정도 확신을 가지고 예측할 수 있어요.
+degree|2|자연/학교|명사|도/온도나 각도의 단위|기온을 숫자로 나타낼 때|The temperature dropped by ten degrees overnight.|밤사이에 기온이 10도 내려갔어요.
+admission|3|학교|명사|입학/입학 허가|대학에서 합격 통지를 받는 경우|I applied for admission to a graduate program.|저는 대학원 과정에 입학 지원을 했어요.
+admission|3|여행/취미|명사|입장/입장료|박물관이나 행사장에 들어갈 때|Admission is free on the first Sunday of every month.|매월 첫 번째 일요일은 입장료가 무료예요.
+admission|5|사회/감정|명사|인정/시인/자백|잘못이 있음을 밝힐 때|The apology wasn't an admission of guilt.|그 사과가 죄를 인정한다는 뜻은 아니었어요.
+intelligence|3|학교/기술|명사|지능/지적 능력|배우고 판단하는 능력을 논할 때|Can a single test measure intelligence?|시험 하나로 지능을 측정할 수 있을까요?
+intelligence|5|사회|명사|정보/첩보/기밀 정보|정부가 수집한 비공개 소식을 말할 때|The two governments agreed to share intelligence.|두 정부는 정보를 공유하기로 합의했어요.
+rank|3|학교/취미|명사|순위/등수/석차|여러 점수를 높은 순서로 놓을 때|My class rank went up this semester.|이번 학기에 반 석차가 올랐어요.
+rank|4|직장/사회|명사|계급/직급/지위|조직에서 맡은 자리의 높낮이|She reached the rank of captain.|그녀는 대위 계급에 올랐어요.
+rank|4|학교/취미|동사|순위를 매기다/순서대로 나열하다/평가하다|후보를 선호하는 순서로 적을 때|Please rank these activities in order of preference.|이 활동들을 선호하는 순서대로 나열해 주세요.
+period|3|학교|명사|마침표/온점|평서문 마지막에 찍는 기호|You forgot the period at the end of the sentence.|문장 끝에 마침표를 빠뜨렸어요.
+period|3|일상/직장|명사|기간/시기/시대|일정한 시간의 길이를 말할 때|Sales doubled over a period of three years.|3년 동안 매출이 두 배로 늘었어요.
+period|3|학교|명사|교시/수업 시간|시간표 한 칸을 말할 때|We have math during third period.|3교시에 수학 수업이 있어요.
+period|3|건강|명사|생리/월경|매달 돌아오는 신체 주기를 말할 때|My period started yesterday.|어제 생리가 시작됐어요.
+recognize|3|일상/학교|동사|알아보다/알아차리다/알아듣다|목소리를 듣고 누군지 알 때|I'd recognize that voice anywhere.|어디서든 그 목소리를 알아들을 거예요.
+recognize|4|사회/직장|동사|인정하다/공로를 인정하다|누군가의 기여를 공식적으로 기릴 때|The award recognizes her contribution to education.|이 상은 교육에 기여한 그녀의 공로를 인정하는 상이에요.
+critical|3|학교/사회|형용사|비판적인/비판적|무작정 믿지 않고 따져 볼 때|The teacher encourages critical thinking.|선생님은 비판적 사고를 장려하세요.
+critical|4|직장/사회|형용사|중대한/매우 중요한/결정적인|성패를 가르는 중요한 순간|Timing is critical to the success of this project.|이 사업이 성공하려면 시기를 잘 맞추는 것이 결정적이에요.
+critical|4|건강|형용사|위독한/위중한/위급한|환자의 상태를 설명할 때|The patient is in critical condition.|환자 상태가 위독해요.
+due|3|학교/직장|형용사|기한이 된/제출해야 하는/마감인|과제를 내야 할 날짜를 말할 때|The final report is due on Friday.|최종 보고서는 금요일까지 내야 해요.
+due|3|여행/일상|형용사|예정인/도착할 예정인|열차가 역에 들어올 시각을 물을 때|What time is the next train due?|다음 열차는 몇 시에 들어오나요?
+secondary|3|학교|형용사|중등의/중등교육의|초등학교를 마친 이후의 교육|She teaches history at a secondary school.|그녀는 중등학교에서 역사를 가르쳐요.
+secondary|4|직장/사회|형용사|이차적인/부차적인/덜 중요한|가장 중요한 것보다 우선순위가 낮은 일|Cost was a secondary concern for us.|우리에게 비용은 부차적인 문제였어요.
+statement|3|학교/사회|명사|진술/말/진술서|본 사람이 직접 들려주는 이야기|The witness gave a statement to the police.|목격자는 경찰에게 진술했어요.
+statement|4|사회/직장|명사|성명/성명서/공식 발표|기관을 대표해서 입장을 밝힐 때|The university issued a statement this morning.|대학은 오늘 아침에 성명을 발표했어요.
+statement|4|쇼핑/직장|명사|명세서/거래 내역서/거래 내역|통장이나 카드의 사용 기록을 확인할 때|I noticed an unfamiliar charge on my bank statement.|은행 거래 내역서에서 낯선 결제 건을 발견했어요.

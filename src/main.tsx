@@ -25,6 +25,7 @@ const Study=lazy(()=>import('./ui/Study').then(m=>({default:m.Study})))
 const Results=lazy(()=>import('./ui/Study').then(m=>({default:m.Results})))
 const Review=lazy(()=>import('./ui/Review').then(m=>({default:m.Review})))
 const Words=lazy(()=>import('./ui/Library').then(m=>({default:m.Words})))
+const MoveBookmark=lazy(()=>import('./ui/BookmarkFolder').then(m=>({default:m.MoveBookmark})))
 const Detail=lazy(()=>import('./ui/Library').then(m=>({default:m.Detail})))
 const Cards=lazy(()=>import('./ui/Cards').then(m=>({default:m.Cards})))
 const Stats=lazy(()=>import('./ui/Stats').then(m=>({default:m.Stats})))
@@ -75,6 +76,7 @@ function Overlay(){
  const close=()=>setOverlay(null)
  if(!overlay)return null
  switch(overlay.type){
+ case 'move':return <MoveBookmark item={overlay.item} close={close}/>
  case 'detail':return <Detail item={overlay.item} close={close}/>
  case 'goal':return <Dialog title="하루 학습 목표" close={close}>
   <form className="stack" onSubmit={e=>{e.preventDefault();changePrefs({goal:Number(goal)});close()}}>
@@ -129,7 +131,7 @@ class PageBoundary extends Component<{children:ReactNode},{failed:boolean}>{
 function App(){
  const {route,message,overlay,saveError,profile,go,retrySave,flush,temporary,cloud}=useApp()
  useEffect(()=>{document.title=titles[route.page]+' · Dayling'},[route.page])
- const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards key="cards"/>,player:<Cards key="player"/>}
+ const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words key={route.id}/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards key="cards"/>,player:<Cards key="player"/>}
  const content=pagesMap[route.page]
  return <>
  {cloud.recovery.status==='checking'&&<div className="warning" role="status">로그인 확인이 늦어져 게스트로 열었어요. 지금 공부한 기록은 게스트에 따로 저장돼요.</div>}

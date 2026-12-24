@@ -175,3 +175,15 @@ main:not(:has(dialog)) .word-links button{scroll-margin-bottom:110px}
 @media(max-width:440px){
  .folder-link{padding:9px 10px;gap:8px}
 }
+.saved-folder{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;background:var(--soft);padding:2px 12px;border-radius:12px;min-width:0}
+.saved-location,.bookmark-tags{min-width:0;max-width:100%;gap:6px}
+.saved-location{flex:0 1 auto;justify-content:flex-start}
+.saved-location>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.saved-location,.saved-folder>.text-action,.resume-lesson{min-height:40px}
+.resume-lesson{align-self:flex-start;margin-bottom:-15px}
+.folder-subject{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font-size:1.08rem;font-weight:650}
+.folder-option{display:flex;gap:12px;align-items:center;min-height:46px;text-align:left;border-radius:12px;padding:10px 14px;border:1px solid var(--line)}
+.folder-option>span{min-width:0;flex:1;overflow-wrap:anywhere}
+.folder-option[aria-current=true]{background:var(--soft);color:var(--muted);opacity:1;cursor:default}
+.folder-option.new,.folder-option:hover:enabled{background:var(--tint);border-color:transparent;color:var(--strong)}
+.folder-option:hover:enabled{border-color:var(--accent)}

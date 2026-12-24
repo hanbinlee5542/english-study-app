@@ -10,6 +10,7 @@ import {expressionAt} from '../content/anchors'
 import {bookmark,favoriteChange,inSense,savedItem} from '../domain/senses'
 import {Grammar} from './Grammar'
 import {Folders} from './Folders'
+import {FolderLink} from './BookmarkFolder'
 import {Organize} from './Organize'
 import {tagNames} from '../storage/organize'
 import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
@@ -20,13 +21,21 @@ import { ImportDialog,ExportDialog } from './Import'
 const tabs=['저장한 표현','전체 자료','문법 사전']
 const categories=['모두','단어','짧은 표현','문장']
 export function Words(){
- const {profile:p,bank,items,progress,start,setOverlay,openList}=useApp()
+ const {profile:p,bank,items,progress,start,setOverlay,openList,route,cloud,go}=useApp()
+ const [visit]=useState(()=>{
+  if(route.id!=='folder')return
+  const from=history.state?.bookmark
+  if(from?.owner!==cloud.user.id||typeof from.item!=='string')return
+  const meta=p.meta[from.item]
+  return {folder:meta?.saved&&!meta.deleted?folderName(meta):'',session:typeof from.session==='string'?from.session as string:''}
+ })
+ const resume=visit?.session&&Object.hasOwn(p.sessions,visit.session)?p.sessions[visit.session]:undefined
  const [tab,setTab]=useState(0)
  const [query,setQuery]=useState('')
  const [examples,setExamples]=useState(false)
  const [max,setMax]=useState(25)
  const [filter,setFilter]=useState(false)
- const [folderFilter,setFolder]=useState('')
+ const [folderFilter,setFolder]=useState(visit?.folder??'')
  const [hide,setHide]=useState(false)
  const [tagFilter,setTag]=useState('')
  const [modal,setModal]=useState<'import'|'export'|'share'|'organize'|null>(null)
@@ -79,6 +88,7 @@ export function Words(){
  function clearFilters(){clearAdvanced();setKind(0);setFavorite(false);setExamples(false)}
  function switchTab(i:number,search=''){setTab(i);setQuery(search);setFilter(false);clearFilters()}
  return <div className="stack loose">
+   {resume&&!resume.finished&&<button type="button" className="text-action accent resume-lesson" onClick={()=>go('study',resume.id)}><ArrowLeft size={17}/>학습으로 돌아가기</button>}
    <div className="spread wrap">
     <div className="row">
      <button className="primary" onClick={()=>setModal('import')}><Plus size={18}/>표현 추가</button>
@@ -239,7 +249,10 @@ function WordSheet({item,position,close,inspect,editing,setEditing}:DetailEntry&
     </form>:<>
      <div><p>{item.ko||'뜻을 추가한 뒤 문제로 연습할 수 있어요.'}</p><small>Lv. {item.level} · {m.custom?'직접 추가':grades[item.grade]+' · '+item.topic}</small></div>
      {stored.ko!==item.ko&&<small>저장된 뜻은 ‘{stored.ko}’예요. 북마크를 누르면 지금 보고 있는 뜻으로 바뀌어요.</small>}
-     <div className="spread wrap">{(m.saved||m.tags.length>0)&&<span className="sub">{m.saved?m.folder:''} {m.tags.map(t=>' #'+t)}</span>}
+     <div className="spread wrap">{(m.saved||m.tags.length>0)&&<div className="row bookmark-tags">
+      {m.saved&&(route.page==='study'?<FolderLink item={stored}/>:<span className="sub">{folderName(m)}</span>)}
+      {m.tags.length>0&&<span className="sub">{m.tags.map(t=>' #'+t)}</span>}
+     </div>}
       <button className="text-action accent" onClick={startEditing}><Pencil size={15}/> {m.custom?'뜻 · ':''}폴더 · 메모 편집</button></div>
      {m.memo&&<blockquote>{m.memo}</blockquote>}
      <Explanation item={item} expanded onInspect={inspect} position={position}/>

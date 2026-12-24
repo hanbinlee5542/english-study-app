@@ -24,7 +24,7 @@ export function go(page:Route,id=''){
  if(location.hash!==hash)location.hash=hash
  window.scrollTo(0,0)
 }
-export type Overlay={type:'detail',item:Item}|{type:'install'|'goal'|'account'|'diagnosis'}|null
+export type Overlay={type:'detail'|'move',item:Item}|{type:'install'|'goal'|'account'|'diagnosis'}|null
 function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
  const [route,setRoute]=useState(getRoute)
  const [message,setMessage]=useState('')
@@ -90,13 +90,20 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   if(generation!==epoch.current)return
   update(p=>creditTime(p,timerKey.current,days,target))
  },[update,generation])
+ const onRoute=useCallback(()=>{
+  setRoute(getRoute())
+  setOverlay(null)
+  window.scrollTo(0,0)
+  silence()
+ },[])
+ // Keep private folder names out of URLs. The bookmark identifies its current
+ // folder across a reload, and only the originating profile can follow it.
+ function openFolder(item:Item){
+  const session=route.page==='study'?route.id:undefined
+  history.pushState({bookmark:{owner:account.id,item:item.id,session}},'','#words/folder')
+  onRoute()
+ }
  useEffect(()=>{
-  const onRoute=()=>{
-   setRoute(getRoute())
-   setOverlay(null)
-   window.scrollTo(0,0)
-   silence()
-  }
   const check=()=>setOnline(navigator.onLine)
   const clock=window.setInterval(()=>setTime(Date.now()),15000)
   window.addEventListener('hashchange',onRoute)
@@ -108,7 +115,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
    window.removeEventListener('offline',check)
    clearInterval(clock)
   }
- },[])
+ },[onRoute])
  useEffect(()=>{
    const mq=window.matchMedia('(prefers-color-scheme: dark)')
    const sync=()=>{
@@ -128,7 +135,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
    }
  },[message])
  return {route,profile,update,replace,flush,importRecords,retrySave,changePrefs,changeMeta,toggleSave,items,bank,progress,active,start,diagnose,go,
-  notify,notifyStored,overlay,setOverlay,time,online,openList,playlist,tick,message,saveError,cloud,temporary}
+  notify,notifyStored,overlay,setOverlay,time,online,openList,openFolder,playlist,tick,message,saveError,cloud,temporary}
 }
 type Controller=ReturnType<typeof useController>
 const Context=createContext<Controller|null>(null)

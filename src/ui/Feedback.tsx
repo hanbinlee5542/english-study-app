@@ -17,6 +17,7 @@ import { Picture } from './Picture'
 import { grammarFor } from '../content/grammar'
 import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
+import { SavedFolder } from './BookmarkFolder'
 
 function SpellingDifference({diff}:{diff:Diff[]}){
  const index=diff.findIndex(d=>d.type!=='same')
@@ -192,6 +193,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
    {comparison&&target!==item.en&&<small>내 답과 가장 가까운 등록 예문</small>}
    <div className="spread"><strong lang="en"><ComparedText text={reference} diff={comparison?.diff} side="to" strict={strict}/></strong><div className="row"><Listen phrase={reference}/><Save item={item}/></div></div>
    <p>{item.ko}</p>
+   <SavedFolder item={item}/>
    {q.type==='blank'&&<p className="accent">빈칸 · <span lang="en">{target}</span></p>}
    {q.type==='blank'&&options.length>1&&<p className="sub">다른 정답 · <span lang="en">{options.filter(answer=>answer!==target).join(' / ')}</span></p>}
    {q.type==='spelling'&&target!==item.en&&<p className="sub">{correct?'입력한 표기도 맞아요':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}

@@ -70,6 +70,7 @@ hr{border:none;border-top:1px solid var(--line);width:100%;margin:0}
 .danger{color:var(--danger)}
 .actions>*{flex:1}
 .center{width:min(90%,560px);margin:10vh auto;padding:32px}
+.toast{pointer-events:none}
 .toast,.warning{
  position:fixed;bottom:max(28px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
  max-width:min(92%,600px);width:max-content;padding:13px 22px;background:#29293b;color:white;box-shadow:0 6px 32px #0001;

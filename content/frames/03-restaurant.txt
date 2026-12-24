@@ -1,6 +1,6 @@
 @order
 menu-try|3|1|명령문|Try {en}.|{k} 드셔 보세요.|부담 없이 권할 때 try 뒤에 권하는 대상을 붙여요.
-menu-here|3|1|be동사|Here's {en}.|여기 {k} 있어요.|상대에게 물건을 건넬 때 Here's로 시작해요.
+menu-here|3|1|be동사|Here's {en}.|여기 {k} 있어요.|음식이나 음료 하나를 건넬 때 Here's로 시작해요. Here is를 줄인 말이에요.
 menu-offer|4|1|요청 표현|Would you like {en}?|{k} 드시겠어요?|상대가 원하는지 정중하게 물을 때 Would you like를 써요.
 menu-someone|4|1|의문문|Who ordered {en}?|{k} 주문하신 분이 누구세요?|who 자체가 주어라서 앞에 did를 쓰지 않아요.
 menu-to-go|4|2|명사구|Can I get {en} to go?|{k} 포장해 주실 수 있나요?|미국에서 to go는 가게에서 먹지 않고 가져가겠다는 말이에요.||Could I get {en} to go?;Can I have {en} to go?

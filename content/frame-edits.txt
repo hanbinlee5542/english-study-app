@@ -27,3 +27,22 @@ play-view|art-watercolor|en|with a few people|alongside a few people
 # Take my picture는 보통 사진 촬영을 부탁하는 말이므로 그림을 가리키는 명사를 명확히 한다.
 object-lend|mine-picture|en|my picture|my drawing
 play-despite|art-sculpt art-jewelry art-candle art-film|en|still make time|still find time
+
+@3
+# A1 주문 시 반복어를 피하고 영업 상태와 명령문의 뜻을 분명히 한다.
+order-for-friend|fries|en|an order of|a serving of
+menu-someone|fries|en|an order of|a serving of
+venue-closed|city-museum city-zoo city-post city-library city-pool city-bank city-hall city-cinema city-cafe city-bakery city-restaurant city-bookshop city-market city-mall city-bikes city-shoes city-toys city-stadium|ko|문을 닫았어요.|문을 열지 않았어요.
+task-now|doc-save doc-print doc-copy device-install device-update device-join device-email device-number wire-battery study-question study-words study-spell campus-return campus-print campus-planner campus-team work-room work-arrange work-meal work-tickets work-copies|ko|해요.|하세요.
+task-now|doc-open|ko|열어요.|여세요.
+task-now|doc-create study-list|ko|만들어요.|만드세요.
+task-now|device-volume|ko|낮춰요.|낮추세요.
+task-now|device-language|ko|바꿔요.|바꾸세요.
+task-now|device-alert|ko|맞춰요.|맞추세요.
+task-now|wire-power|ko|꽂아요.|꽂으세요.
+task-now|wire-desk|ko|켜요.|켜세요.
+task-now|study-page|ko|읽어요.|읽으세요.
+task-now|study-vocab|ko|봐요.|보세요.
+task-now|study-page-two|ko|끝내요.|끝내세요.
+task-now|work-link|ko|보내요.|보내세요.
+task-now|work-desk|ko|치워요.|치우세요.

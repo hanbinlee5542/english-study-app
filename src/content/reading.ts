@@ -38,8 +38,17 @@ const fixedNotes=new Map([
 ])
 // Match longer names together, without offering Korea again for South Korea.
 const fixedPattern=new RegExp('\\b(?:'+[...fixedNotes.keys()].join('|')+')\\b','g')
+// These word pairs have one local meaning. Do not invite a learner to
+// save "shake" as a verb or "hall" as a corridor in the food and city cards.
+const compoundNotes=new Map([
+ ['strawberry shake','딸기 셰이크'],['city hall','시청'],['ice cream','아이스크림'],
+ ['green tea','녹차'],['black coffee','블랙커피']
+])
+const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')\\b','gi')
+
 export function notation(text:string){
  const notes=contractions(text)
+ for(const short of new Set(text.match(compoundPattern)))notes.push({short,long:compoundNotes.get(short.toLowerCase())!})
  for(const short of new Set(text.match(/\b[1-9]\d\d0s\b/g)))notes.push({short,long:short.slice(0,4)+'년대'})
  if(text.includes('-'))for(const short of new Set(tokensOf(text))){
   const match=measureModifier(short)
@@ -94,8 +103,27 @@ function usageAt(word:Item,token:string,words:string[],index:number):Usage|undef
  if(pattern&&pattern.gloss!==word.ko)return {token,gloss:pattern.gloss}
 }
 export function wordLinks(item:Item):WordLink[]{
+ return dictionaryLinks(item)
+}
+
+type Action=NonNullable<ReturnType<typeof actionFor>>
+
+// Only an authored example or accepted paraphrase can inherit the exact
+// action. Its offset can change. Never copy the frame's other assignments.
+function repeatedAction(source:Item,en:string){
+ const action=actionFor(source)
+ if(!action||!source.slot||!source.pattern||source.id!=='drill:'+source.pattern+':'+source.slot)return
+ if(source.example!==en&&!source.alt?.includes(en))return
+ const phrase=tokensOf(action.phrase.toLowerCase())
+ const tokens=tokensOf(en.toLowerCase())
+ const matches=tokens.flatMap((word,n)=>word===phrase[0]&&phrase.every((part,k)=>part===tokens[n+k])?[n]:[])
+ if(matches.length!==1)return
+ return {action:{...action,offset:matches[0]},end:matches[0]+phrase.length,slot:source.slot}
+}
+
+function dictionaryLinks(item:Item,repeated?:{action:Action,end:number,slot:string}):WordLink[]{
  if(item.level===1)return []
- const action=actionFor(item)
+ const action=repeated?.action??actionFor(item)
  const {pattern,slot}=item
  const reviewed=pattern&&slot&&item.id==='drill:'+pattern+':'+slot
  const fixed=reviewed?patternRules.get(pattern):undefined
@@ -179,7 +207,9 @@ export function wordLinks(item:Item):WordLink[]{
   if(candidates.length===1){add(candidates[0],token,undefined,index);continue}
   const adjective=adjectiveAt(item,index)===word?inState(item,word,candidates):undefined
   // Never assume a repeated token in the frame means the same thing as the inserted one.
-  const rule=fixed?.get(word)??(inserted?.has(word)&&words.indexOf(word)===words.lastIndexOf(word)?inserted.get(word):undefined)
+  const within=repeated&&index>=repeated.action.offset&&index<repeated.end
+  const assigned=within?slotRules.get(repeated.slot):inserted
+  const rule=fixed?.get(word)??(assigned?.has(word)&&words.indexOf(word)===words.lastIndexOf(word)?assigned.get(word):undefined)
   const sense=rule?candidates.find(i=>i.en===rule.lemma&&i.ko===rule.gloss):undefined
   const selected=adjective??sense??(range?candidates.find(i=>i.ko===range.gloss):byCue(candidates,words,index))
   if(selected){add(selected,token,undefined,index);continue}
@@ -188,10 +218,20 @@ export function wordLinks(item:Item):WordLink[]{
  }
  return [...result.values()]
 }
-// Example sentences and alternative answers can use a completely different
-// construction from the target. Read them without the original drill's slots.
+// These alternatives change only a fixed opening. All remaining words
+// keep the same role and the same ordered food or destination.
+const paraphrases=new Map([
+ ['order-get',['Can I get ','Could I get ']],['order-me',["I'll have ",'I will have ']],
+ ['order-want',["I'd like ",'I would like ']],['order-thanks',['Thanks for ','Thank you for ']],
+ ['way-where',['Where is ',"Where's "]],['way-go',["I'm heading to ","I'm on my way to "]]
+])
+function equivalentPattern(item:Item,en:string){
+ const pair=item.pattern&&paraphrases.get(item.pattern)
+ if(pair&&item.alt?.includes(en)&&item.en.startsWith(pair[0])&&en===pair[1]+item.en.slice(pair[0].length))return item.pattern
+}
+// Other examples and answers can use a completely different construction.
 export function sentenceReading(item:Item,en:string){
- const links=wordLinks({...item,level:3,pattern:undefined,en}).filter(link=>
+ const links=dictionaryLinks({...item,level:3,pattern:equivalentPattern(item,en),en},repeatedAction(item,en)).filter(link=>
   link.grammar||link.item.id!==item.id&&!link.choices?.some(choice=>choice.id===item.id)
  )
  return {links,notes:notation(en)}

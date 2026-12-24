@@ -347,3 +347,30 @@ question|문제|ninth @ was hard
 come|나오다|burger @ on a soft bun
 make|담그다|@ your own kimchi
 cook|삶다|@ the macaroni
+for|~해 줘서|thanks @ bringing;thank you @ bringing
+me|나에게|bringing @
+for|~을 위해|@ my friend $
+for|~ 대신|charger/battery/computer @ me $
+with|~을 넣은|coffee @ milk
+order|1인분|an @ of fries
+steam|찐|@=steamed vegetables
+grill|구운|@=grilled chicken/cheese
+bake|구운|@=baked potato
+make|정리하다|@ the beds
+wash|빨다|@ the towels
+wash|설거지하다|@ the dishes
+let|같이 ~하자|^ @ us wash/mop/clear/clean/take/water/make
+at|~에|i'm @ the *;i'm @ city hall
+be|있다|where @ city hall
+from|~에서|@ here $
+start|켜다|@ the computer
+alarm|알람|set the @
+folder|폴더|create a new @
+answer|답|check the @=answers
+join|가입하다|@ the school club
+battery|배터리|charge the @
+number|번호|phone @
+can|~해 주실래요|^ @ you help me;^ @ you start/charge/plug
+can|~을 주시겠어요|^ @ i get an iced latte/americano;^ @ i get a cup of black/mint/tomato;^ @ i get a glass of iced/apple;^ @ i get some green tea;^ @ i get a hot chocolate;^ @ i get a banana smoothie;^ @ i get a vanilla milkshake;^ @ i get a coffee with milk;^ @ i get a strawberry shake;^ @ i get a grilled cheese/chicken;^ @ i get an egg sandwich;^ @ i get a tuna sandwich;^ @ i get a bowl of fruit/ramen;^ @ i get a cheeseburger;^ @ i get a crispy chicken;^ @ i get a slice of pepperoni/apple;^ @ i get a medium veggie;^ @ i get a large mushroom;^ @ i get a plate of spaghetti;^ @ i get a side of rice/steamed;^ @ i get an order of fries;^ @ i get a baked potato;^ @ i get a chocolate chip;^ @ i get a scoop of vanilla
+could|~을 주시겠어요|^ @ i get an iced latte/americano;^ @ i get a cup of black/mint/tomato;^ @ i get a glass of iced/apple;^ @ i get some green tea;^ @ i get a hot chocolate;^ @ i get a banana smoothie;^ @ i get a vanilla milkshake;^ @ i get a coffee with milk;^ @ i get a strawberry shake;^ @ i get a grilled cheese/chicken;^ @ i get an egg sandwich;^ @ i get a tuna sandwich;^ @ i get a bowl of fruit/ramen;^ @ i get a cheeseburger;^ @ i get a crispy chicken;^ @ i get a slice of pepperoni/apple;^ @ i get a medium veggie;^ @ i get a large mushroom;^ @ i get a plate of spaghetti;^ @ i get a side of rice/steamed;^ @ i get an order of fries;^ @ i get a baked potato;^ @ i get a chocolate chip;^ @ i get a scoop of vanilla
+try|맛보다|^ @ an iced latte/americano;^ @ a cup of black/mint/tomato;^ @ a glass of iced/apple;^ @ some green tea;^ @ a hot chocolate;^ @ a banana smoothie;^ @ a vanilla milkshake;^ @ a coffee with milk;^ @ a strawberry shake;^ @ a grilled cheese/chicken;^ @ an egg sandwich;^ @ a tuna sandwich;^ @ a bowl of fruit/ramen;^ @ a cheeseburger;^ @ a crispy chicken;^ @ a slice of pepperoni/apple;^ @ a medium veggie;^ @ a large mushroom;^ @ a plate of spaghetti;^ @ a side of rice/steamed;^ @ an order of fries;^ @ a baked potato;^ @ a chocolate chip;^ @ a scoop of vanilla

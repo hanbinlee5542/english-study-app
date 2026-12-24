@@ -2854,3 +2854,5 @@ row|좌석 줄|twelfth @ $
 her|그녀의|on @ cupcake
 have|먹다|are we @ for supper
 own|자신의|your @ kimchi
+can|할 수 있다|^ @ we walk to
+plant|식물|water the @

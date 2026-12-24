@@ -305,7 +305,7 @@ base-swing|흔들다|3oanZ3qbuVCIqfSg
 base-slide|미끄러지다|jdfPU_-mO71hqy0S
 base-shoot|쏘다|VJ4jp1emF3YYxteS
 base-spin|빙빙 돌다|_TnHCp_AZJeeUAon
-base-latte|라테|tvQqXYPwBMpVXQil
+base-latte|라테|IX5Bc-JYYEtx-Bua
 base-smoothie|스무디|xvjHxVduI0lW7KxN
 base-veggie|채소|1fMvynHUCHsZiuur
 base-mint|민트|aofKzgglWGZ9Jqh5
@@ -318,7 +318,7 @@ base-cider|사과 음료|lF9MspK5RMFugZC5
 base-bagel|베이글|qhRd2XdT-WQbsEm4
 base-omelet|오믈렛|QddAwtsddNpXvY7m
 base-burrito|부리토|Nec8cNoi4_h4kQ9q
-base-cheeseburger|치즈버거|_Jzw6yBq5OmIPcsE
+base-cheeseburger|치즈버거|d-NZb-c7KsE4WF_2
 base-taco|타코|icoj5sEoF5uXBPlv
 base-spaghetti|스파게티|ScNjhDD4Z9WeaH-Y
 base-curry|카레|MqnkwVFzdQJ34j1L
@@ -330,7 +330,7 @@ base-cheesecake|치즈케이크|uQ1lfhEpTKaIYCiy
 base-muffin|머핀|_CPEISoFomc2JGZW
 base-croissant|크루아상|yZFPAqQorw-kuvwn
 base-scone|스콘|fjiyF3EtAzh31FdJ
-base-iced|얼음을 넣은|ReNqxDPGalXmPTnk
+base-iced|얼음을 넣은|EAHFiZ6fSFEqq-os
 base-cab|택시|B6mOWs9SSb7OFR_T
 base-id|신분증|Ff2_9DUg011Kako9
 base-guidebook|안내서|oeiP3Omk8tL7OPDD

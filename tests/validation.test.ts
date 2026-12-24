@@ -233,6 +233,37 @@ it('explains beginner examples with their own usage while keeping the dictionary
  expect(sentenceReading(word('apple'),word('apple').example!).links.some(l=>l.item.en==='apple')).toBe(false)
 })
 
+it('keeps issued A1 instructions and order wording separate from corrected versions',()=>{
+ const drill=(name:string)=>units.get('drill:'+name+'|')!
+ for(const [name,oldEn,oldKo] of [
+  ['order-for-friend:fries','I ordered an order of fries for my friend.','친구를 위해 감자튀김 하나를 주문했어요.'],
+  ['task-now:doc-open','Open the attachment now.','지금 첨부 파일을 열어요.'],
+  ['venue-closed:city-hall','City hall was closed yesterday.','어제는 시청이 문을 닫았어요.']
+ ]){
+  const item=drill(name)
+  const q=question(item,'write',baseItems,0,undefined,undefined,'verified')
+  expect(q.edition).toBeGreaterThan(0)
+  const previous={...q,edition:undefined}
+  const s=begin('편집 전 문제',[previous])
+  const restored=verify(JSON.parse(JSON.stringify(setSession(initialProfile(),s))),lookup)
+  const issued=askedItem(item,restored.sessions[s.id].queue[0])
+  expect([issued.en,issued.ko]).toEqual([oldEn,oldKo])
+  expect(check(issued,previous,oldEn,true)).toBe('correct')
+  expect(askedItem(item,q)).toMatchObject({en:item.en,ko:item.ko})
+  expect([item.en,item.ko]).not.toEqual([oldEn,oldKo])
+ }
+ const action=drill('task-fail:doc-save')
+ const read=(en:string)=>sentenceReading(action,en).links.filter(l=>l.item.en==='save')
+ expect(read(action.alt![0])[0]).toMatchObject({ambiguous:false,item:{ko:'저장하다'}})
+ expect(read('We should save some money.').some(l=>!l.ambiguous&&l.item.ko==='저장하다')).toBe(false)
+ const meal=drill('order-me:strawberry-shake')
+ const {notes,links}=sentenceReading(meal,meal.alt![0])
+ expect(notes).toContainEqual({short:'strawberry shake',long:'딸기 셰이크'})
+ expect(links.find(l=>l.token==='have')).toMatchObject({ambiguous:false,item:{ko:'주문하다'}})
+ expect(links.some(l=>l.item.ko==='떨다')).toBe(false)
+ expect(sentenceReading(meal,'I will have time.').links.find(l=>l.token==='have')).not.toMatchObject({ambiguous:false,item:{ko:'주문하다'}})
+})
+
 for(const [grade,batch] of batches.entries())if(batch.issued)it(batch.name+' runs every released sense through grading, hints, distractors and backup',()=>{
  const pool=verifiedBank(baseItems,grade)
  expect(pool.length).toBe(batch.issued)

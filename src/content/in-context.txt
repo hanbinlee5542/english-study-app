@@ -2276,3 +2276,118 @@ rental|대여용|@ bike
 would|~할까요|how much @ two nights
 much|얼마|how @ would two nights
 me|저를|could you help @ book/reserve
+me|나에게|text @ as soon as
+these|이|@ shoes are on sale
+three|세 시|checked in at @ $
+need|~해야 하다|we @ to check out
+nine|아홉 시|meet at @ $
+in|~에서|a mistake @ the report;the word @ a dictionary
+by|~까지|form @ friday $
+this|이|scan @ qr code
+with|~으로|qr code @ your phone;log in @ your email
+for|~을 맞아|gift card @ my birthday
+much|얼마|how @ is a car rental
+leave|두고 오다|@=left my lunch in the break room
+lunch|점심 도시락|my @ in the break room
+for|~에 쓸|vocabulary notebook @ new words
+see|만나다|forward to @=seeing you
+for|~을 먹으러|come over @ dinner
+until|~로|trip @ friday
+ten|열 시|alley closes at @
+us|우리에게|attendant brought @
+this|이|does @ room have a double
+two|두|double room for @ nights
+have|열다|@ a follow-up meeting
+me|나에게|she handed @ a slip
+work|활동하다|please @ in pairs
+for|~에 맞춰|reminder @ six
+six|여섯 시|a reminder for @
+around|~와 함께 있을 때|at ease @ you
+with|~을 넣은|cold brew @ milk
+from|~에서|my suit @ the dry
+over|~너머로|sun go down @ the ocean
+ocean|바다|sun go down over the @
+food|식료품|will @ prices
+it|날이|before @ gets dark
+these|이|away @ empty plates
+when|~할 때|know @ you have a moment
+be|있다|where my keys @=are
+perfectly|꼭|fits the bed frame @
+share|함께 쓰다|i @=shared a bunk bed
+upstairs|위층에 있는|apartment @ still for rent
+place|집|into our new @ last week
+for|~을|signed up @ a walking tour
+on|~에|popped up @ my screen
+which|어느|^ @ time slot
+for|~에게|works best @ you
+me|나에게|read @ a fairy tale;calls @ even when
+hold|안다|is @=holding a teddy bear
+four|네 시|sound check at @
+in|~만에|sold out @ minutes
+for|~용|tickets @ opening night
+make|성공시키다|he @=made both free throws
+that|그것|^ @ was a new personal best
+for|~에게|personal best @ me
+on|~ 때|went scuba diving @ vacation
+join|들어가다|i @=joined the track and field team
+six|여섯 시|training session starts at @
+what|어떤|^ @ side dishes
+it|날씨를 나타내는 주어|even though @ was raining;even if @ rains
+put|붙이다|^ @ quotation marks
+around|~의 양쪽에|quotation marks @ the title
+with|~로|my name starts @ a capital
+two|두|the @ lines meet
+at|~으로|lines meet @ a right angle
+could|~을 주시겠어요|^ @ i get the dressing;^ @ we get separate checks;^ @ i get a cold brew
+can|~해도 될까요|^ @ i order ahead
+this|이|pay the bill @ time;does @ life jacket
+can|~을 주시겠어요|^ @ i get whipped cream
+can|~해 줄래요|^ @ you heat up
+in|~에|go bad quickly @ the heat
+for|~에 넣을|ground beef @ the burgers
+for|~을 썰 때|clean cutting board @ the vegetables
+from|~에 먹고|soup left over @ lunch
+for|~에|a set menu @ lunch
+us|우리에게|^ call @ if you think
+four|네 시|woke up at @ because
+for|~의|boarding time @ our flight
+us|우리에게|cabin crew brought @
+fit|들어가다|will this bag @ in
+fly|비행기를 타다|we @=flew economy class
+on|~에서|motion sickness @ buses
+on|~에서|flat tire @ the highway
+on|~의|speed limit @ this road
+on|~에|live @ the same street
+how|얼마나|^ @ big is the fuel tank
+it|가주어|is @ easy to get there by public
+by|~으로|get there @ public transportation
+stop|정차하다|express train @ here
+for|~만큼|local train @ two stops
+two|두|local train for @ stops;there were @ people ahead
+stop|정거장|local train for two @=stops
+need|~해야 하다|do we @ to go through customs;you @ to change trains;we @ to fill up the tank
+can|~해 주시겠어요|^ @ you pull over
+that|저|pull over by @ cafe
+in|~로|a truck @ the rearview mirror
+extra|추가로|pay @ for a checked bag
+for|~에 대해|pay extra @ a checked bag
+number|번호|our gate @ is;note of the room @
+on|~에|is @ the departure board
+for|~을 먹으러|stopped @ lunch
+lock|잠겨 있다|the door is @=locked $
+away|자리를 비운|how long will you be @
+for|~을|rather than wait @ a bus
+me|나|people ahead of @
+line|줄|ahead of me in @
+me|나에게|the store gave @
+never|끝내 ~않다|^ i @ got a confirmation
+one|한|let's focus on @ task
+task|일|let's focus on one @
+call|전화|take care of the @=calls this morning
+wrong|내리려던 곳과 다른|got off at the @ stop
+can|~해 줄래요|^ @ you pick up my sister;^ @ you stop by after work;^ @ you put on some music
+by|~로|pay @ credit card
+one|한|car rental for @ day
+on|~에|trash @ the floor
+at|~에서|met @ school $
+after|~이 끝난 뒤|got together @ school

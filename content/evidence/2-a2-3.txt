@@ -340,7 +340,7 @@ base-chip|감자칩|xGCAgk6vylHocb0I
 base-reset|재설정하다|s5VByw-XzRLL6PTs
 base-tap|가볍게 두드리다|jwzUvFP68MwCAO2N
 base-protect|보호하다|BAeMGcp74MMALR9D
-base-limit|한도|w3k8gyldRggZcJlW
+base-limit|한도|tvbKfbvJNMi9PqL0
 base-register|등록하다|s74UKIVpeFNGKN8p
 base-register|계산대|oT9gPa_HEVhnwoTA
 base-face|향하다|sF99fKErcBq59220

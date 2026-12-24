@@ -178,7 +178,7 @@ base-toward|쪽으로|QMq_xDthTv8AId-A
 base-onto|위로|Oj3GkCWzDgSwOhIv
 base-except|제외하고|0dtJGg7Lof31iAN0
 base-since|이후로|e0KMv2L1KexvhTzO
-base-since|한 이후로|i7hBfxDRqdsOPP48
+base-since|한 이후로|DbNHEGsDxAibdMJo
 base-since|이므로|P50eQnI-Pbryxox-
 base-within|이내에|pEMn95SZwPpLKl04
 base-as|로서|G6MxpIw9wuTYgAYj

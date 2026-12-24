@@ -189,6 +189,28 @@ it('recommends the selected grade and keeps an explicit preview separate from th
   }
  }
 })
+it('checks all 266 A2 expression senses and their example readings including separated verbs',()=>{
+ const phrases=entries.filter(i=>i.grade===2&&i.id.startsWith('phrase:'))
+ expect(phrases).toHaveLength(266)
+ for(const item of phrases){
+  expect([item.example,item.exampleKo,item.tip].every(Boolean),unitKey(item)).toBe(true)
+  const example=sentenceReading(item,item.example!)
+  expect(example.links.filter(v=>v.ambiguous&&!v.usage).map(v=>v.token),item.example).toEqual([])
+  expect(example.links.some(v=>v.item.id===item.id&&!v.grammar),item.example).toBe(false)
+ }
+ const read=(id:string)=>{
+  const item=phrases.find(i=>i.id==='phrase:'+id)!
+  return sentenceReading(item,item.example!)
+ }
+ const expression=read('theme-song')
+ expect(expression.notes).toContainEqual({short:'by heart',long:'외워서'})
+ expect(expression.links.some(v=>v.item.ko==='심장')).toBe(false)
+ expect(read('office-supplies').notes).toContainEqual({short:'running low on',long:'~이 얼마 남지 않다'})
+ expect(read('order-ahead').links.find(v=>v.token==='pick it up')?.item.ko).toBe('찾으러 가다')
+ expect(read('credit-card').links.find(v=>v.token==='by')?.usage?.gloss).toBe('~로')
+ expect(read('in-advance').notes).toContainEqual({short:'let us know',long:'저희에게 알려 주세요'})
+ expect(read('flat-tire').links.find(v=>v.token==='got')?.usage?.gloss).toBe('문제가 생기다')
+})
 it('G33 pairs a booking expression with the same-grade question and preserves a ride and a reserved aisle seat',()=>{
  const drills=entries.filter(i=>i.pattern==='travel-phrase'&&i.grade<=2)
  expect(drills).toHaveLength(48)

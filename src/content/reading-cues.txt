@@ -4416,3 +4416,99 @@ could|해 주시겠어요|^ @ you look at my
 work|직장|bike/bikes/biked/biking to @ from now on
 reserve|예약하다|we @=reserved an aisle seat
 ride|차편|a @ to the airport
+early|일찍|arrived @ as usual
+that|그|^ @ size is;check out @ new bookstore
+rest|쉬다|can @ in the meantime
+stop|멈추다|where the bus @=stops
+right|오른쪽의|my @ shoulder blade
+meet|만나다|supposed to @ at
+mistake|실수|pointed out a @
+file|파일|backed up my @
+scan|스캔하다|^ @ this qr code
+address|주소|your email @ $;write down the @ $
+get|받다|i @=got a gift card
+may|~해도 된다|^ @ i see your baggage claim ticket
+before|전에|set out @ sunrise
+keep|기록하다|i @ a vocabulary notebook
+glasses|안경|looking for your @ $
+help|도움|ask for @ $
+trip|여행|put off the @
+until|까지|trip @ friday
+snow|눈|saw @ for the first time
+before|전에|airplane mode @ the flight
+use|사용하다|i @ dark mode
+work|일하다|please @ in pairs
+take|가져가다|i @=took your umbrella
+time|시각|to check the @ $
+around|주위에|at ease @ you
+get|주문하다|could i @ a cold brew
+pick up|찾으러 가다|@ my suit from
+sun|태양|watched the @ go down
+swelling|부기|the @ has gone down
+home|집으로|walk @ and get some
+empty|비어 있는|these @ plates
+key|열쇠|where my @=keys are
+find|찾다|trouble @=finding the entrance
+share|공유하다|i @=shared a bunk bed
+still|여전히|upstairs @ for rent;we're @ in the lead
+place|장소|our new @ last week
+shade|그늘|move into the @
+could|해 주시겠어요|@ you hand out the worksheets
+hold|잡다|is @=holding a teddy bear
+glass|유리|a @ chandelier
+hang|걸려 있다|chandelier @ above
+have|있다|we @ a sound check
+before|전에|fright @ a show;warm up @ the race
+look|~해 보이다|effects @ real
+race|경주|warm up before the @
+last|마지막의|in the @ inning
+stay|상태를 유지하다|every day to @ in shape
+join|합류하다|i @=joined the track and field team
+first|첫 번째의|the @ training session
+start|시작하다|the first training session @
+get|받다|employee @ a welcome kit
+high|높은|living is @ here
+have|갖추다|the hotel @ an airport shuttle
+rain|비가 오다|even if it @=rains
+around|주위에|quotation marks @ the title
+title|제목|quotation marks around the @
+line|선|two @ meet at a right angle
+get|받다|could i @ the dressing;could we @ separate checks;can i @ whipped cream
+before|전에|grab a bite @ the movie
+pick up|찾으러 가다|order ahead and @ later
+later|나중에|pick it up @
+time|번|pay the bill this @
+top|맨 위|whipped cream on @
+have|있다|do you @ a bottle opener
+can|할 수 있다|milk @ go bad
+heat|더위|go bad quickly in the @
+use|사용하다|^ @ a clean cutting board
+clean|깨끗한|use a @ cutting board
+offer|제공하다|do you @ a set menu
+window|창문|all right if i open the @
+gate|탑승구|shop near our @
+miss|놓치다|what if i @ my connecting flight
+leave|떠나다|travel insurance before @=leaving
+fit|맞다|will this bag @ in;life jacket @ you
+take|이용하다|let's @ the scenic route
+home|집으로|the scenic route @
+adjust|조정하다|i @=adjusted the steering wheel
+stop|멈추다|express train @ here
+take|타다|^ @ the local train
+end|끝나다|bike lane @ at the bridge
+that|그|pull over by @ cafe
+could|해 주시겠어요|^ @ you slow down a little
+rain|비|the @ turned into snow
+snow|눈|rain turned into @
+chair|의자|fixed the @ on my own
+live|살다|we no longer @
+reply|답장하다|^ please @ by the end
+line|줄을 선 사람들|ahead of me in @
+can|~해도 되다|^ @ both teams use
+use|사용하다|both teams @ the room
+room|방|both teams use the @;note of the @ number
+old|오래된|looked through our @ photos
+never|결코 ~않다|^ i @ got a confirmation email
+get|받다|i never @=got a confirmation email
+one|하나|let's focus on @ task
+task|업무|let's focus on one @

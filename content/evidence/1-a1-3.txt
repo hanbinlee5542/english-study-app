@@ -461,7 +461,7 @@ base-inch|인치|sgOyOLX5f_oD-bBW
 base-centimeter|센티미터|t8V3r6XkdLYzUUoF
 base-stuff|물건|nuYEqD_S2JOdkwX7
 base-haircut|이발|UqoWEA5YE0Jh3X9H
-base-bedtime|잘 시간|XoKcnyaTtlDdE9VT
+base-bedtime|잘 시간|DbsNB4cPA-uLLino
 base-lunchtime|점심시간|Oa2_YabOV3tApLxA
 base-plus|더하기 기호|K0wTDeLAPTbTvj_b
 base-plus|더하기|wzutXR9CesIEkhga

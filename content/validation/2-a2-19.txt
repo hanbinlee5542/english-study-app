@@ -1,0 +1,268 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@2
+phrase:take-care-of|돌보다|0|11lsp60
+phrase:take-care-of|맡아서 처리하다|0|1gu2qvf
+phrase:as-soon-as|~하자마자|0|19ee1la
+phrase:get-off|내리다|0|68v3d
+phrase:put-it-off|그 일을 미루다|0|13p4c09
+phrase:drop-me-off|나를 내려 주다|0|lu0jdg
+phrase:would-like-to|~하고 싶다|0|1tlbbsb
+phrase:would-like|원하다|0|4xxf3n
+phrase:would-you-mind|~해 주시겠어요|0|1o4kh4i
+phrase:how-about|~는 어때|0|1nqoahr
+phrase:what-about|~는요|0|w2nvq2
+phrase:in-advance|미리|0|1ht46q6
+phrase:as-usual|평소처럼|0|6u37o2
+phrase:in-stock|재고가 있는|0|17jqf2c
+phrase:out-of-stock|품절된|0|exvpod
+phrase:on-sale|할인 중인|0|gsj0s8
+phrase:try-on|입어 보다|0|y9sur1
+phrase:in-the-meantime|그동안에|0|15hfq5y
+phrase:check-in|체크인하다|0|fkyv7t
+phrase:check-out|체크아웃하다|0|vrlzk2
+phrase:check-out|살펴보다|0|ljymmg
+phrase:find-out|알아내다|0|1yikhi9
+phrase:pick-up|찾으러 가다|0|1rv2c44
+phrase:pick-up|데리러 가다|0|1kbsrxr
+phrase:pick-up|줍다|0|14xmbvz
+phrase:shoulder-blade|날개뼈|0|u3re00
+phrase:figure-out|알아내다|0|17vgp0v
+phrase:be-supposed-to|~하기로 되어 있다|0|11h3q8w
+phrase:point-out|짚어 주다|0|1ihhnjc
+phrase:look-up|찾아보다|0|17bsexw
+phrase:turn-in|제출하다|0|1wwv7di
+phrase:work-out|운동하다|0|e5ljea
+phrase:instead-of|~ 대신에|0|qpbanc
+phrase:get-together|모이다|0|80v3rs
+phrase:back-up|백업하다|0|1ue9uop
+phrase:log-out|로그아웃하다|0|1k5d5bp
+phrase:shut-down|종료하다|0|bro1ni
+phrase:plug-in|꽂다|0|wzj1o3
+phrase:qr-code|큐알 코드|0|1fqpuiq
+phrase:log-in|로그인하다|0|nzb4zz
+phrase:credit-card|신용 카드|0|7dlksl
+phrase:gift-card|상품권|0|12ngnj4
+phrase:baggage-claim-ticket|수하물 확인표|0|1kyjbae
+phrase:car-rental|렌터카 대여|0|jqme11
+phrase:could-i-have|~을 주시겠어요|0|11palrs
+phrase:set-out|출발하다|0|3yzcwa
+phrase:break-room|휴게실|0|gh1vdo
+phrase:vocabulary-notebook|단어장|0|1n8v9pf
+phrase:write-down|적어 두다|0|1bclhy3
+phrase:take-notes|필기하다|0|1i6mnx7
+phrase:look-for|찾다|0|4af3qr
+phrase:ask-for|요청하다|0|b6x4qa
+phrase:look-forward-to|기대하다|0|lhtx44
+phrase:break-down|고장 나다|0|1psn7ps
+phrase:turn-down|낮추다|0|1th77fn
+phrase:come-over|놀러 오다|0|1tzw394
+phrase:come-up|생기다|0|b865hm
+phrase:put-off|미루다|0|q02flo
+phrase:wake-up|깨우다|0|id24ye
+phrase:eat-out|외식하다|0|azesl1
+phrase:in-person|직접 만나서|0|1mjq47v
+phrase:in-front-of|~앞에|0|tk47th
+phrase:on-the-way|가는 길에|0|145xjvz
+phrase:for-the-first-time|처음으로|0|j15jtw
+phrase:bowling-alley|볼링장|0|4702ma
+phrase:ice-rink|아이스링크|0|ay1gl7
+phrase:flight-attendant|승무원|0|ntlvve
+phrase:double-bed|더블 침대|0|l5siqa
+phrase:double-room|2인실|0|1l75lyb
+phrase:registration-desk|접수처|0|1a62hzo
+phrase:kickoff-meeting|첫 회의|0|1m89mr4
+phrase:follow-up-meeting|후속 회의|0|qplh8e
+phrase:airplane-mode|비행기 모드|0|e11bu
+phrase:dark-mode|다크 모드|0|4qryoj
+phrase:a-slip-of-paper|종이 한 조각|0|caug84
+phrase:first-aid-kit|구급상자|0|70qnf2
+phrase:sporting-goods|스포츠용품|0|1nj9jhi
+phrase:a-piece-of-jewelry|장신구 한 점|0|1lhs2pm
+phrase:in-pairs|둘씩|0|s7f0l9
+phrase:by-mistake|실수로|0|1w7frhc
+phrase:give-me-a-hint|힌트를 주다|0|d3ip9w
+phrase:set-a-reminder|알림을 설정하다|0|1vjfooh
+phrase:study-for-a-test|시험을 준비하다|0|mzwam6
+phrase:take-off|이륙하다|0|py41ba
+phrase:take-off|벗다|0|1xn0isb
+phrase:put-on|입다|0|8x263u
+phrase:put-on|틀다|0|14xuvim
+phrase:take-out|꺼내다|0|ci1dnf
+phrase:take-out|내다 버리다|0|10m769q
+phrase:at-ease|마음이 편한|0|141xjq2
+phrase:cold-brew|콜드브루|0|voyowb
+phrase:dry-cleaner-s|세탁소|0|1tnpx25
+phrase:dry-cough|마른기침|0|1yh7979
+phrase:go-down|지다|0|e19w9d
+phrase:go-down|가라앉다|0|1s7zn3k
+phrase:go-down|떨어지다|0|1mr2858
+phrase:boarding-pass|탑승권|0|1jyp50q
+phrase:stop-by|잠깐 들르다|0|pvxskc
+phrase:get-started|시작하다|0|2adjub
+phrase:get-out-of|~에서 나오다|0|2yzs6k
+phrase:get-some-exercise|운동을 좀 하다|0|19runtl
+phrase:take-a-deep-breath|숨을 깊이 들이쉬다|0|18ojn7z
+phrase:take-away|치우다|0|1w1kcse
+phrase:have-a-moment|잠깐 시간이 나다|0|1xg4cim
+phrase:have-a-signal|신호가 잡히다|0|1sg72d6
+phrase:have-any-idea|혹시 알다|0|yipgv2
+phrase:have-trouble|어려움을 겪다|0|1dv32wf
+phrase:air-conditioning|냉방|0|8sqm8
+phrase:bed-frame|침대 틀|0|25j6v
+phrase:bunk-bed|이층 침대|0|1oge5wi
+phrase:power-outage|정전|0|ti1zj5
+phrase:smoke-detector|연기 감지기|0|1m2ndaz
+phrase:for-rent|임대 중|0|174dl0o
+phrase:move-into|~에 이사하다|0|1wwb85r
+phrase:move-into|~로 이동하다|0|onzy28
+phrase:move-out-of|~에서 이사 나가다|0|1qz5c40
+phrase:move-out-of|~에서 벗어나다|0|1uzrgf9
+phrase:walking-tour|도보 여행|0|1m6hwwq
+phrase:hand-out|나눠 주다|0|1c8ujzx
+phrase:pop-up|갑자기 나타나다|0|1h4ze6k
+phrase:wait-in-line|줄 서서 기다리다|0|c4lidl
+phrase:time-slot|시간대|0|ns3khi
+phrase:screen-time|화면을 보는 시간|0|7c7izv
+phrase:fairy-tale|동화|0|sx1ifg
+phrase:teddy-bear|곰 인형|0|s7xjrs
+phrase:flea-market|벼룩시장|0|ecs5hj
+phrase:corn-on-the-cob|통옥수수|0|12rmey4
+phrase:four-leaf-clover|네잎클로버|0|uups7w
+phrase:lower-back|허리|0|10r70qm
+phrase:roller-coaster|롤러코스터|0|1czxilq
+phrase:dining-table|식탁|0|2fotj4
+phrase:water-vapor|수증기|0|uj7mvw
+phrase:plenty-of|많은|0|h857ra
+phrase:sound-check|음향 점검|0|1unti0f
+phrase:box-office|매표소|0|btf0pb
+phrase:sell-out|매진되다|0|1768jst
+phrase:stage-fright|무대 공포증|0|icqqsh
+phrase:opening-night|첫 공연일|0|agylnk
+phrase:theme-song|주제가|0|11e7ppd
+phrase:special-effects|특수 효과|0|1el502n
+phrase:warm-up|몸을 풀다|0|1of1wli
+phrase:cool-down|몸을 식히다|0|sx3y2y
+phrase:home-run|홈런|0|dfm18k
+phrase:free-throw|자유투|0|mwwdnn
+phrase:in-the-lead|앞서서|0|nh3gxo
+phrase:take-the-lead|선두에 나서다|0|1yf1ysp
+phrase:personal-best|개인 최고 기록|0|16ornk6
+phrase:in-shape|몸 상태가 좋은|0|oewpb3
+phrase:scuba-diving|스쿠버 다이빙|0|yc40pv
+phrase:martial-arts|무술|0|1ulpg
+phrase:track-and-field|육상|0|9mor65
+phrase:training-session|훈련|0|15443cw
+phrase:line-up|줄을 서다|0|88qgla
+phrase:club-sandwich|클럽 샌드위치|0|umvajm
+phrase:welcome-kit|환영 선물 세트|0|42avhy
+phrase:office-supplies|사무용품|0|1lj1noj
+phrase:cost-of-living|생활비|0|14wgx5f
+phrase:make-a-living|생계를 꾸리다|0|1kzeujs
+phrase:side-dish|곁들임 요리|0|1w0x09a
+phrase:airport-shuttle|공항 셔틀|0|nzo6x2
+phrase:even-though|비록 ~이지만|0|9hm03y
+phrase:even-if|설령 ~하더라도|0|sk51og
+phrase:even-when|~할 때조차|0|33puub
+phrase:exclamation-point|느낌표|0|1rf0lqr
+phrase:quotation-mark|따옴표|0|q223tl
+phrase:capital-letter|대문자|0|wx7y3f
+phrase:final-exam|기말고사|0|ol33w7
+phrase:school-supplies|학용품|0|t61s6b
+phrase:right-angle|직각|0|1jegviz
+phrase:even-number|짝수|0|nvp6i0
+phrase:odd-number|홀수|0|1m02u5k
+phrase:on-the-side|따로|0|hopbff
+phrase:on-the-house|가게에서 무료로|0|10amkit
+phrase:split-the-bill|각자 나눠 내다|0|brmvwt
+phrase:separate-checks|개별 계산서|0|7k9e88
+phrase:grab-a-bite|간단히 먹다|0|x1chsa
+phrase:help-yourself-to|마음껏 드세요|0|x3n516
+phrase:order-ahead|미리 주문하다|0|jmxley
+phrase:dig-in|먹기 시작하다|0|11q8yrn
+phrase:pay-the-bill|계산하다|0|l3ofaa
+phrase:whipped-cream|휘핑크림|0|fzl5z6
+phrase:bottle-opener|병따개|0|14wryek
+phrase:room-temperature|실온|0|jrkb6d
+phrase:go-bad|상하다|0|zjzt79
+phrase:heat-up|데우다|0|1kt5a1b
+phrase:leave-out|빼다|0|olpp0k
+phrase:ground-beef|다진 소고기|0|1s9v4yf
+phrase:cutting-board|도마|0|18q6m4f
+phrase:by-weight|무게에 따라|0|1ld2oew
+phrase:in-season|제철인|0|imvzqc
+phrase:throw-away|버리다|0|m727tm
+phrase:in-half|반으로|0|1t567p2
+phrase:left-over|남은|0|ycn740
+phrase:set-menu|세트 메뉴|0|2ay4yc
+phrase:run-late|예정보다 늦다|0|132l5kh
+phrase:is-it-all-right-if|해도 괜찮을까요|0|1aodkxo
+phrase:jet-lag|시차 적응 문제|0|66ieg5
+phrase:time-zone|시간대|0|13sa3dp
+phrase:boarding-time|탑승 시간|0|1od2q0t
+phrase:cabin-crew|객실 승무원|0|h1ds91
+phrase:duty-free-shop|면세점|0|16b6hgk
+phrase:connecting-flight|연결편|0|ug6qqj
+phrase:travel-insurance|여행자 보험|0|1klif9k
+phrase:overhead-bin|기내 선반|0|1gq5jx9
+phrase:economy-class|일반석|0|6v7xxm
+phrase:business-class|비즈니스석|0|5jq6i9
+phrase:room-service|룸서비스|0|10sw8z0
+phrase:late-checkout|늦은 퇴실|0|zl3n9f
+phrase:exchange-rate|환율|0|px8p9x
+phrase:lost-and-found|분실물 보관소|0|1q0p778
+phrase:day-trip|당일 여행|0|1sycnhh
+phrase:scenic-route|경치 좋은 길|0|1iojsv0
+phrase:life-jacket|구명조끼|0|1pl1n1h
+phrase:motion-sickness|멀미|0|xy1k30
+phrase:rush-hour|출퇴근 시간|0|1fm3b1y
+phrase:driver-s-license|운전면허증|0|1l53fjp
+phrase:steering-wheel|운전대|0|bvxorr
+phrase:flat-tire|펑크 난 타이어|0|1vwajlr
+phrase:fuel-tank|연료 탱크|0|6n1pxu
+phrase:toll-road|유료 도로|0|kxsbwd
+phrase:parking-ticket|주차 위반 딱지|0|14muvn6
+phrase:public-transportation|대중교통|0|7swi7o
+phrase:express-train|급행열차|0|137or82
+phrase:local-train|완행열차|0|923hsz
+phrase:bike-lane|자전거 전용 차로|0|1v5fxt7
+phrase:speed-limit|제한 속도|0|1e609t8
+phrase:go-through-customs|세관을 통과하다|0|14od3it
+phrase:on-board|탑승한|0|1d94s3a
+phrase:go-ashore|배에서 내리다|0|1h45qkp
+phrase:pull-over|길가에 차를 세우다|0|1s2kizi
+phrase:run-out-of-gas|기름이 떨어지다|0|15swe0l
+phrase:slow-down|속도를 줄이다|0|k8mail
+phrase:speed-up|속도를 높이다|0|6frr7e
+phrase:rearview-mirror|룸미러|0|1lb4eam
+phrase:checked-bag|위탁 수하물|0|ben8b6
+phrase:departure-board|출발 안내판|0|14qvigh
+phrase:change-trains|기차를 갈아타다|0|abczon
+phrase:on-the-way-back|돌아오는 길에|0|n6ncwk
+phrase:fill-up|가득 채우다|0|c0ssu8
+phrase:make-sure|확인하다|0|9ap53t
+phrase:had-better|~하는 게 좋겠다|0|1qo545i
+phrase:so-that|~하도록|0|16t38ie
+phrase:how-long|얼마나 오래|0|1wxkeuv
+phrase:on-the-right-track|올바른 방향으로 가는|0|3gd2zn
+phrase:be-able-to|~할 수 있다|0|3fkrby
+phrase:rather-than|~하기보다는|0|fxt3bp
+phrase:turn-into|~로 변하다|0|xvvejh
+phrase:ever-since|그때부터 줄곧|0|8kpwkt
+phrase:on-my-own|혼자서|0|57f7fz
+phrase:no-longer|더 이상 ~않다|0|ekcrx
+phrase:as-a-group|다 같이|0|4onaag
+phrase:by-the-end-of|~이 끝날 때까지|0|1alewnj
+phrase:at-the-end-of|~의 끝에|0|1l731bi
+phrase:ahead-of|~보다 앞에|0|90131n
+phrase:guided-tour|가이드 투어|0|rdukxi
+phrase:full-refund|전액 환불|0|h9ngt6
+phrase:at-the-same-time|동시에|0|6hd9ee
+phrase:feel-better|상태가 나아지다|0|1srkq8
+phrase:look-through|훑어보다|0|dk1xnc
+phrase:head-out|나서다|0|1w0o7xn
+phrase:make-a-note-of|메모해 두다|0|13423kd
+phrase:confirmation-email|확인 이메일|0|1mjq7cd
+phrase:focus-on|~에 집중하다|0|10dople
+phrase:dull-ache|묵직한 통증|0|58oo99
+phrase:show-around|곳곳을 안내하다|0|1d21dmo
+phrase:find-time|시간을 내다|0|1glqug3

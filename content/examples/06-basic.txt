@@ -5,7 +5,7 @@ thirty forty|The drive takes thirty to forty minutes.|차로 30분에서 40분 �
 fifty sixty|We sold fifty tickets yesterday and sixty today.|어제는 표를 50장, 오늘은 60장 팔았어요.
 seventy eighty|Between seventy and eighty people came.|70명에서 80명 정도가 왔어요.
 ninety thousand|The city has ninety thousand residents.|그 도시의 주민은 9만 명이에요.|hundred와 thousand는 앞에 수가 오면 보통 복수형으로 쓰지 않아요.
-second fourth|We meet on the second and fourth Fridays of the month.|매달 두 번째와 네 번째 금요일에 만나요.
+fourth|We meet on the second and fourth Fridays of the month.|매달 두 번째와 네 번째 금요일에 만나요.
 fifth|My birthday is on the fifth of May.|제 생일은 5월 5일이에요.
 # 누구와 무엇을 가리킬 때
 yours hers|Is this umbrella yours or hers?|이 우산은 네 거야, 그 친구 거야?|소유대명사 yours 뒤에는 명사를 다시 쓰지 않아요.

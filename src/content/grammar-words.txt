@@ -87,3 +87,7 @@ be동사|동사|be
 전치사|표현|according_to
 명사구|표현|walking_tour
 동사구|표현|walk_me_through
+구동사|표현|hand_out hand_down pop_up
+명사구|표현|line_of_work time_slot screen_time fairy_tale teddy_bear flea_market corn_on_the_cob
+동사구|표현|wait_in_line
+전치사|표현|on_the_brink_of

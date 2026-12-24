@@ -3,7 +3,7 @@ import {ArrowLeft,ChevronLeft,ChevronRight,Pause,Play,RotateCcw,Shuffle} from 'l
 import {useApp,useStudyTimer} from '../app'
 import { type Item } from '../domain/model'
 import {shuffle} from '../domain/plan'
-import {inSense,savedItem} from '../domain/senses'
+import {recordedItem,savedItem} from '../domain/senses'
 import {say,silence,voices,SpeechInterrupted} from '../voice'
 import {elapsedByDay} from '../domain/activity'
 import {makeList,rememberList,rememberedList,readPosition,rememberPosition,readCardProgress,rememberCardProgress} from '../storage/player'
@@ -17,7 +17,7 @@ export function Cards(){
    (playlist?.owner===owner&&playlist.view===view?playlist:makeList(owner,view,[])))
  const {ids,senses}=selection
  const list=useMemo(()=>ids.map(id=>items.get(id)).filter((i):i is Item=>!!i)
-   .map(i=>i.senses?inSense(savedItem(i,profile.meta[i.id]),senses?.[i.id]):i),[ids,senses,items,profile.meta])
+   .map(i=>i.senses?recordedItem(savedItem(i,profile.meta[i.id]),senses?.[i.id]):i),[ids,senses,items,profile.meta])
  const [resume]=useState(()=>audio?undefined:readCardProgress(owner,list.map(i=>i.id)))
  const [position,setPosition]=useState(()=>audio?readPosition(owner,list.map(i=>i.id)):resume?.position??0)
  const [flip,setFlip]=useState(resume?.flip??false),[playing,setPlaying]=useState(false)

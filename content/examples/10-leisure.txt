@@ -38,7 +38,7 @@ console|We connected the game console to the TV.|게임기를 TV에 연결했어
 scanner|The scanner is next to the printer.|스캐너가 프린터 옆에 있어요.
 stereo cord|The power cord for the stereo is too short.|스테레오 전원 코드가 너무 짧아요.
 timer|Set a timer for ten minutes.|타이머를 10분으로 맞추세요.
-flash selfie|Let's take a selfie without the flash.|플래시를 끄고 셀카를 찍어요.
+selfie|Let's take a selfie without the flash.|플래시를 끄고 셀카를 찍어요.
 emoji|She sent me a heart emoji.|그녀가 하트 이모지를 보내 줬어요.
 voicemail|I left a voicemail for my teacher.|선생님께 음성 메시지를 남겼어요.
 inbox|Check your inbox for the code.|받은 편지함에서 코드를 확인하세요.

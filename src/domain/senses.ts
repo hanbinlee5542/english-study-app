@@ -1,4 +1,5 @@
 import type {Attempt, Config, Item, Meta, Sense} from './model'
+import {recordedSense} from './legacySenses'
 
 /** Keep one headword ID. A question retains the gloss in use when it was created. */
 export function inSense(item:Item,gloss?:string):Item{
@@ -7,17 +8,31 @@ export function inSense(item:Item,gloss?:string):Item{
  return sense?{...item,alt:undefined,related:undefined,tip:undefined,variants:undefined,...sense}:item
 }
 
-// A bookmark points to one dictionary sense. Older bookmarks used the first.
+// Apply defaults only when reading history. New searches and fresh questions
+// still use the dictionary's current topic and grade ordering.
+export function recordedItem(item:Item,sense?:string){
+ return inSense(item,recordedSense(item.id,sense))
+}
+
+export function remembersSense(item:Item){
+ return !!item.senses?.length||item.level<=2&&!!item.ko&&(item.id.startsWith('base-')||item.id.startsWith('phrase:'))
+}
+
+export function senseSnapshot(item:Item){
+ return remembersSense(item)?{sense:item.ko}:{}
+}
+
 export function savedItem(item:Item,meta?:Meta){
  if(!item.senses?.length||!meta?.saved)return item
- const match=item.senses.find(s=>s.ko===meta.sense)??item.senses[0]
+ const gloss=recordedSense(item.id,meta.sense)
+ const match=item.senses.find(s=>s.ko===gloss)??item.senses[0]
  return inSense(item,match.ko)
 }
 export function isSavedSense(item:Item,meta?:Meta){
  return !!meta?.saved&&savedItem(item,meta).ko===item.ko
 }
 export function bookmark(item:Item){
- return {saved:true,...(item.senses?.length?{sense:item.ko}:{})}
+ return {saved:true,...senseSnapshot(item)}
 }
 export function favoriteChange(item:Item,meta?:Meta){
  return {favorite:!meta?.favorite,...(!meta?.saved&&!meta?.favorite?bookmark(item):{})}
@@ -53,7 +68,7 @@ export function forTopic(item:Item,config:Condition,query:string):Item|undefined
 // let other meanings within the selected topic and grade come up as well.
 export function nextSense(item:Item,choices:Sense[],estimate:number|null|undefined,meta?:Meta,history:Attempt[]=[]){
  if(!choices.length)return item
- const primary=item.senses?.[0].ko
+ const primary=recordedSense(item.id)??item.senses?.[0].ko
  const latest=history.at(-1)
  const prior=latest?.sense??primary
  const preferred=latest?.rating===1?prior:meta?.saved?meta.sense??primary:undefined

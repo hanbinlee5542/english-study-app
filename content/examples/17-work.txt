@@ -29,4 +29,3 @@ weekly|We have a weekly meeting on Mondays.|우리는 매주 월요일에 회의
 regular|We take regular breaks during long meetings.|긴 회의를 할 때는 규칙적으로 쉬는 시간을 가져요.
 advice|Could you give me some advice about the interview?|면접에 관해 조언 좀 해 주시겠어요?|조언 한 가지는 a piece of advice라고 해요.
 relationship|I have a good relationship with my team.|저는 팀원들과 사이가 좋아요.|관계를 맺고 있는 사람 앞에 with를 붙여요.
-official|We're still waiting for an official answer.|아직 공식 답변을 기다리고 있어요.

@@ -83,3 +83,10 @@ pet|동사:쓰다듬다|반려동물에게 다정하게 손을 뻗는 동작|Can
 take|동사:가져가다|물건을 다른 곳으로 옮길 때|Take an umbrella with you.|우산을 가지고 가세요.|말하는 곳에서 다른 곳으로 가져가면 take, 여기로 가져오면 bring을 써요.
 furnish|동사:가구를 비치하다|입주 전에 침대나 책상 등을 들여놓을 때|How much did it cost to furnish the apartment?|아파트에 가구를 들이는 데 얼마 들었어요?|공간을 목적어로 쓰면 그곳에 가구를 갖춰 놓는다는 뜻이에요.
 leak|동사:새다|물이나 공기가 틈을 통해 빠져나올 때|Water is leaking through the tent roof.|텐트 천장에서 물이 새고 있어요.|물이나 공기가 새어 나오는 곳은 through나 from 뒤에 말해요.
+slice|명사:얇은 조각|빵이나 햄을 얇게 썬 한 장|I'd like a thin slice of ham.|얇게 썬 햄 한 장 주세요.|얇게 썬 한 장은 a slice of로 세요.|two slices of bread 빵 두 장
+dip|명사:찍어 먹는 소스|감자칩 등에 곁들이는 걸쭉한 음식|The chips come with a spicy dip.|칩에 매콤한 소스가 함께 나와요.|음식을 직접 찍어 먹는 걸쭉한 소스를 가리켜요.
+trip|명사:여행|다른 지역으로 떠나 일정 기간 다녀오는 일|We took a short trip during our vacation.|휴가 중에 짧은 여행을 다녀왔어요.|날짜를 정해 다녀오는 여행 한 번은 a trip이라고 해요.
+initial|형용사:처음의|일이나 절차가 막 시작된 시기|Our initial plan was to work in pairs.|처음 계획은 두 명씩 짝을 지어 활동하는 것이었어요.|나중에 달라질 수 있는 처음의 계획이나 생각을 말해요.
+witness|명사:목격자|어떤 사건을 직접 본 사람|I was the only witness to the accident.|제가 그 사고의 유일한 목격자였어요.|어떤 사건의 목격자인지는 a witness to 뒤에 붙여요.
+anchor|명사:닻|배가 떠내려가지 않도록 물속에 내리는 쇳덩이|The boat dropped anchor near the island.|배가 섬 근처에 닻을 내렸어요.|닻을 내릴 때는 drop anchor, 올릴 때는 weigh anchor라고 해요.
+curve|명사:곡선|길이나 그래프가 휘어 있는 부분|There's a sharp curve ahead.|앞에 급커브가 있어요.|완만한 곡선은 a gentle curve라고 해요.

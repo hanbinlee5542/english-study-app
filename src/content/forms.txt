@@ -551,3 +551,17 @@ torque
 coarse coarser coarsest
 @verb
 strip strips stripped stripping
+@noun
+grandchild grandchildren
+@degree
+green greener greenest
+soon sooner soonest
+@pronoun
+one ones
+@verb
+pop pops popped popping
+dip dips dipped dipping
+@degree
+narrow narrower narrowest
+@noun
+basic basics

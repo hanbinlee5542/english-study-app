@@ -2,7 +2,7 @@ import { test,expect,type Page } from '@playwright/test'
 import {scenes} from '../src/content/scenes'
 import {unpack} from '../src/storage/parts'
 import { begin,setSession } from '../src/domain/session'
-import { initialProfile,taskTypes,taskLabel,type Item,type Task,type Profile } from '../src/domain/model'
+import { emptyMeta,initialProfile,taskTypes,taskLabel,type Item,type Task,type Profile } from '../src/domain/model'
 import { question } from '../src/domain/plan'
 
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
@@ -40,6 +40,12 @@ async function seed(page:Page,type:Task,item=getItem(type),lead?:Task,gapLength?
     abort(){w.testAborts++}
   }})
  })
+ await restoreGuest(page,profile,s.id)
+ await expect(page.locator('.badges')).toContainText(taskLabel(lead??type))
+ return s.id
+}
+
+async function restoreGuest(page:Page,profile:Profile,id:string,offlineStart=false){
  await page.goto('/')
  await page.locator('.dashboard').waitFor()
  await page.evaluate(async(p)=>{
@@ -53,9 +59,14 @@ async function seed(page:Page,type:Task,item=getItem(type),lead?:Task,gapLength?
    }
   })
  },profile)
- await page.goto('/?fixture=1#study/'+s.id)
- await expect(page.locator('.badges')).toContainText(taskLabel(lead??type))
- return s.id
+ if(offlineStart){
+  // Start the navigation under the installed worker. Switching WebKit offline
+  // mid-request aborts imports that started before it controlled the page.
+  await page.evaluate(()=>navigator.serviceWorker.ready)
+  await page.waitForFunction(()=>navigator.serviceWorker.controller?.state==='activated')
+  await page.context().setOffline(true)
+ }
+ await page.goto('/?fixture=1#study/'+id)
 }
 
 async function guest(page:Page):Promise<Profile>{
@@ -682,6 +693,43 @@ for(const type of ['spelling','write'] as const)test('C03 — bookmark folder fr
  expect(p.meta[item.id]).toMatchObject({saved:true,folder:'기본'})
  expect(Object.keys(p.attempts)).toHaveLength(1)
 })
+test('C06, D01 — legacy meanings survive dictionary updates, offline study, flashcards and an explicit change',async({page})=>{
+ await page.setViewportSize({width:320,height:697})
+ const item:Item={id:'base-dip',en:'dip',ko:'찍어 먹는 소스',level:1,topic:'음식',grade:3}
+ const q=question(item,'meaning',[item])
+ delete q.sense
+ const session=begin('이전 단어장',[q])
+ const profile=setSession(initialProfile(),session)
+ profile.meta[item.id]={...emptyMeta(),updated:session.started,saved:true,memo:'내 예문 확인'}
+ await restoreGuest(page,profile,session.id,true)
+ await expect(page.locator('.context-clue')).toContainText('감자칩')
+ await page.getByLabel('내 답').fill('찍어 먹는 소스')
+ await page.reload()
+ await expect(page.getByLabel('내 답')).toHaveValue('찍어 먹는 소스')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect(page.locator('.solution p').first()).toHaveText(item.ko)
+ await button(page,'다음').click()
+ await expect(page.locator('.score')).toHaveText('100%')
+ await page.goto('/#words')
+ const entry=page.locator('.entry-main')
+ await expect(entry).toContainText(item.ko)
+ await button(page,'카드').click()
+ await page.locator('.flash').click()
+ await expect(page.locator('.flash strong')).toHaveText(item.ko)
+ await button(page,'단어장으로').click()
+ await entry.click()
+ await button(page,'살짝 담그다 뜻 상세 보기').click()
+ await button(page,'이 뜻으로 저장').click()
+ await page.reload()
+ await expect(entry).toContainText('살짝 담그다')
+ const after=await guest(page)
+ expect(after.meta[item.id]).toMatchObject({sense:'살짝 담그다',memo:'내 예문 확인'})
+ expect(Object.values(after.attempts)).toHaveLength(1)
+ expect(Object.values(after.attempts)[0]).toMatchObject({sense:item.ko,result:'correct'})
+ expect(after.sessions[session.id].queue[0].sense).toBeUndefined()
+})
+
 test('F04, C06 — example dictionary shows only after submission, saves another sense and restores the reader offline',async({page,context})=>{
  await page.setViewportSize({width:320,height:696})
  const child:Item={id:'base-child',en:'child',ko:'아이',level:1,grade:0,topic:'일상'}

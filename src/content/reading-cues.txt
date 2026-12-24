@@ -117,7 +117,7 @@ last|마지막으로|we @;i @ saw/met
 last|지난|@ night/week/month/weekend/year/summer
 one|한 사람|no @;@ who
 one|하나|@ of;@ last;@ day
-one|것|the @ online;old/new @
+one|것|the @ online;old/new/plastic/metal/smaller/other/white/black/green @
 another|또 다른|@ team/color/store/branch/day/city/person/way
 another|또 하나의|@ ten/two/three/five/cup/glass
 another|또 하나|@ $
@@ -147,7 +147,7 @@ right|권리|the @ to;human @
 once|일단 하면|^ @ someone/you/i/we/they/he/she;know @ it's;@ we reached
 once|한 번|@ a week/month/year/day;at least @
 report|보고서|traffic/the/a/weekly/this/that @;@ on
-free|무료인|for @;@ admission/tickets/trial/sample/delivery/shipping;admission/entry/delivery/shipping is @
+free|무료인|@ public wi-fi;for @;@ admission/tickets/trial/sample/delivery/shipping;admission/entry/delivery/shipping is @
 free|비어 있는|seat/room/desk/table is @;is this/the @ seat;is this seat @;is the room @
 free|시간이 있는|@ time;you were @;are you @;you're/who's @;@ this weekend
 open|열린|is/still/remain @;@ on sundays
@@ -661,7 +661,7 @@ appeal|매력|wide/universal/main @
 chair|의자|sit/sat on the @;table and two @;wooden/empty/rocking/office/dining @;pull up a @;@ by the window
 chair|의장|the @ discover/discovered/opened/announced/closed/called/adjourned;@ of the committee/board/council
 chair|주재하다|@ the meeting/discussion/session/debate
-seat|좌석|my/your @ is in;@ in row;window/aisle @;take a @
+seat|좌석|on the @ next;the back/front @;a @ by the window;a @ on the airport/train/bus/plane;book/booked/reserve a @;my/your @ is in;@ in row;window/aisle @;take a @
 seat|의석|@ on the council/board/committee;@ in parliament/congress
 delegate|대표|each/every @;two/three/some/several @;@ voted/abstained
 delegate|위임하다|@ routine tasks;@ responsibility/authority/tasks/work;to @ more
@@ -1579,3 +1579,64 @@ contraction|축약형|@ of they/you/it/we/is/do;use/using/avoid @;a @ for
 contraction|수축|muscle/thermal/slight @;@ of the metal/muscle;expansion and @
 point|적립 포인트|reward/rewards/loyalty/bonus @;@ were/are about to expire;@ will expire;use/spend/redeem my/your @;earn @ for/on
 point|도형의 점|@ where the lines;mark/plot the/a @;@ on the graph
+second|두 번째|@ and fourth;@ floor/time/round/day/stop/part/attempt/place/half;the @ one;@ monitor
+mark|자국|a red/black/dark/small @;leave/left a @;@ on my arm/shoulder
+slice|얇은 조각|a thin/thick @ of;a/one/two/three/another @ of;two thin @ of
+hand|손|my @;right/left/both @;wash/washed your/my @;face and @;hold my @;in his/her/your/my @
+film|영화|short/feature/documentary @;a/the @ about;making/watch/saw a @;my favorite @;the @ mixes
+place|장소|the whole @;a @ where;a beautiful/good/nice/great/quiet @;this/that/my @;a @ to;the @ where
+tour|관광|@ guide/group/bus;guided/walking/city/boat/campus/bike/food @;a @ of;on a @
+flash|플래시|the @ $;without/with the @;camera @;a @ of lightning
+pop|대중음악|@ music/song/star;listen to @;@ in the morning;rock and @
+dip|찍어 먹는 소스|a spicy @;a @ for;chips and @;onion @
+trip|여행|our/whale-watching/kayaking/first/school @;about the @;that the @;a short/long/day/business/school @;a @ to;on a @;our/your/my/the @ to
+second|초|a/one/few/two/three/ten/thirty/sixty/# @ $;a few @;just a @;in a @;per @;wait a @
+mark|표시하다|@ the starting/spot/date/boxes/box/point/midpoint;is/are/was/were @ on/with/in;@ its territory;boxes @ male;@ it on
+slice|얇게 썰다|@ the/a/an/some tomatoes/tomato/bread/onion/apple/grilled;finely/thinly @;@ strawberries/mushrooms
+hand|건네다|@ me/him/her/us/them/it;@ the * to
+film|촬영하다|@ his/her/my/our/their reaction;@ the rehearsal/show/concert;@ this scene;we/can/to @
+place|놓다|@ the ring/cup/cups/book/lid/pan/box/plate;@ it on/in/under;please @ your bag
+place|주문하다|@ an/the/your/my/our/this order
+tour|둘러보다|@ a/the/our plant/factory/campus/city/museum/house;we/they @ the
+flash|번쩍이다|light/lights/lightning/thunderbolt @;started/began to @;@ on the screen/dashboard
+pop|터지다|balloon/bubble @;@ a/the balloon/bubble;@ with a bang
+dip|살짝 담그다|@ the/your/each bread/toast/brush/chips/artichoke;@ it in/into
+trip|발이 걸리다|@ over/on;@ and fell
+trip|차단되다|breaker/switch @;@ the breaker
+race|경주|this @ tests;finish/finished the @
+time|시간|screen @;take your @;very little @;by the @ i/we;have enough @;short on @;take/taking/took/takes @ to;take @ $
+place|부과하다|@ a substantial/heavy burden on;@ a burden on
+line|선|draw/drew a @;a straight/dotted/diagonal/horizontal/vertical @;a @ across;the @ segment
+stack|스택|a @ of;the top of the @;from the @
+gain|이득|financial/economic/significant/short-term @;a @ of
+tutor|개인 교사|a math/private/english @;my @ is;hire a @
+official|공식적인|@ answer/statement/website/announcement/record/document/report/language;it's @
+initial|처음의|@ plan/reaction/response/cost/assessment/stage;the @ meeting
+witness|목격자|the @ corroborated;no @ could;a/the/only @ to;eye @;the @ said
+crunch|위기|cash/credit/budget/time @;a financial @
+anchor|닻|drop/dropped/weigh @;the @ sank
+curve|곡선|a sharp/gentle @;the @ ahead;learning @
+narrow|좁은|a @ street/road/path/bridge/corridor/gap;too/very/quite @;@ for a stroller
+line|줄을 선 사람들|stand/standing/stood/wait/waiting/waited in @;the @ for tickets/coffee;end of the @;join the @;a long @ at
+line|한 줄|@ of the song/poem/lyrics/script;remember/learn/rehearse your/my/his @;first/last @ of the poem/song
+line|안을 대다|is/was @ with;@ the pan/tray/box
+stack|쌓다|@ the empty/plates/boxes/hay/cans/books;@ them on/in
+gain|얻다|@ worldwide attention;@ popularity/attention/experience/confidence/access/support/knowledge
+gain|늘다|@ weight;@ two/three/five/# pounds/kilos/kilograms
+tutor|개인 지도를 하다|@ my/her/his/the/a/an students/children/neighbor/student;free @;@ in math
+official|공무원|corrupt/government/city/public/local/health/senior @;the @ said
+initial|머리글자|my/his/her/your @;engrave the @
+witness|목격하다|@ the accident/crash/event;injustice she/he @;we/i/who @ the
+crunch|바삭거리다|@ on the gravel;@ under my/our/his/her feet;leaves/gravel/tires @
+anchor|닻을 내리다|@ the/our boat/ship;we/they @ near/off/in
+curve|휘다|road/path/river @;@ around the lake/bend/hill
+narrow|좁히다|@ the gap;gap has/had @;gap is @;to @ the difference
+shape|모양을 만들다|@ the dough/clay;@ it into;@ like a/an;is/was @ like
+dry|말리다|@ my/your/his/her hands/hair/clothes;@ the dishes/towels/clothes;@ on the clothesline;hang * to @
+seat|앉히다|@ us/me/them;stay/remain/be/was/are @;@ at the table
+race|달려가다|@ across/through/along/down/toward;children/hare @;let's @
+shade|그늘을 드리우다|@ the picnic/path/window/bench/garden;trees/tree/elm @
+free|풀어 주다|@ a/the rabbit/bird/dog/prisoner;@ from the net;helped @
+basic|기초|the @ of;learn the @;with the @ $
+hand down|선고하다|judge/court @;@ a/the sentence/ruling/verdict/short;@ a prison sentence
+hand down|물려주다|@ her/his/my/our * to;@ her sewing machine;@ from generation;@ through the generations

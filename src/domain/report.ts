@@ -1,5 +1,5 @@
 import { dateKey,shift,skillOf,skills,type Profile,type Item,type Attempt,pct } from './model'
-import {inSense} from './senses'
+import {recordedItem} from './senses'
 import { dailyTime,first,type Progress,streak,summarize } from './progress'
 
 export const periods=['오늘','주간','월간','연간','전체']
@@ -22,7 +22,7 @@ function openErrors(progress:Progress,items:Map<string,Item>,from:number,to:numb
   if(!base)continue
   for(const attempt of track.errors){
    if(attempt.time<from||attempt.time>to)continue
-   const item=inSense(base,attempt.sense)
+   const item=recordedItem(base,attempt.sense)
    const key=JSON.stringify([item.id,track.skill,item.ko])
    const previous=grouped.get(key)
    grouped.set(key,{item,skill:track.skill,count:(previous?.count??0)+1,selected:attempt})

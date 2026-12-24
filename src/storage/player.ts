@@ -1,4 +1,6 @@
 import type {Item} from '../domain/model'
+import {remembersSense} from '../domain/senses'
+import {recordedSense} from '../domain/legacySenses'
 type View='player'|'cards'
 export type PlayList={owner:string,view:View,ids:string[],senses?:Record<string,string>}
 type CardProgress={owner:string,item:string,flip:boolean,finished:boolean,review:string[]}
@@ -13,7 +15,7 @@ export function clearPlaylist(){
 
 export function makeList(owner:string,view:View,list:Item[]):PlayList{
  const ids=list.map(i=>i.id)
- const meanings=list.filter(i=>i.senses?.length).map(i=>[i.id,i.ko])
+ const meanings=list.filter(remembersSense).map(i=>[i.id,i.ko])
  return {owner,view,ids,...(meanings.length?{senses:Object.fromEntries(meanings)}:{})}
 }
 
@@ -37,7 +39,7 @@ export function rememberList(list:PlayList,reset=false){
   if(!reset&&prior&&prior.ids.length===ids.length){
    const selected=new Set(ids)
    if(selected.size===ids.length&&new Set(prior.ids).size===ids.length&&
-     prior.ids.every(id=>selected.has(id)&&prior.senses?.[id]===senses?.[id]))return prior
+     prior.ids.every(id=>selected.has(id)&&recordedSense(id,prior.senses?.[id])===recordedSense(id,senses?.[id])))return prior
   }
   sessionStorage.removeItem(progressKey[view])
   sessionStorage.removeItem(listKey[view])

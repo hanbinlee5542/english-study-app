@@ -7,32 +7,32 @@
   "phonetics": "CMUdict + Dayling",
   "spellings": 7613,
   "headwords": 7322,
-  "basic": 4612,
+  "basic": 4615,
   "byGrade": [
     247,
-    878,
-    1665,
+    879,
+    1667,
     1822,
-    1464,
+    1462,
     912,
-    334
+    333
   ],
   "contextual": {
-    "words": 890,
-    "meanings": 2246
+    "words": 912,
+    "meanings": 2303
   },
   "missingPhonetics": 0,
   "examples": {
-    "spellings": 5206,
-    "pairs": 5805,
+    "spellings": 5210,
+    "pairs": 5844,
     "missingByGrade": [
       0,
       0,
       0,
       0,
-      1226,
+      1223,
       848,
-      333
+      332
     ]
   }
 }

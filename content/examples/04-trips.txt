@@ -1,5 +1,5 @@
 # 길을 찾고 여행을 준비할 때
-trip vacation|We took a short trip during our vacation.|휴가 중에 짧은 여행을 다녀왔어요.|날짜를 정해 다녀오는 여행 한 번은 a trip이라고 해요.
+vacation|We took a short trip during our vacation.|휴가 중에 짧은 여행을 다녀왔어요.
 language|Travel is a fun way to learn a language.|여행은 언어를 배우는 즐거운 방법이에요.
 taxi airport|We took a taxi to the airport.|우리는 공항까지 택시를 탔어요.|take a taxi로 택시를 이용한다고 말해요.
 subway station|Which exit is closest to the subway station?|어느 출구가 지하철역에서 가장 가까워요?
@@ -18,7 +18,7 @@ traffic|There's a lot of traffic this morning.|오늘 아침에는 차가 많이
 path climb|Follow the path and climb the steps.|길을 따라가다가 계단을 오르세요.
 north south|The road runs from north to south.|이 도로는 북쪽에서 남쪽으로 이어져요.
 east west|The sun rises in the east and sets in the west.|해는 동쪽에서 떠서 서쪽으로 져요.
-tour explain:explained|Our tour guide explained the map.|관광 안내원이 지도를 설명해 줬어요.
+explain:explained|Our tour guide explained the map.|관광 안내원이 지도를 설명해 줬어요.
 vacancy|Do you have a vacancy for tonight?|오늘 밤 묵을 빈방이 있나요?
 church beside|The church is beside the school.|교회가 학교 옆에 있어요.
 deep wet|The water was deep enough to get my shoes wet.|신발이 젖을 만큼 물이 깊었어요.
@@ -30,7 +30,7 @@ baseball basketball both|I play both baseball and basketball.|저는 야구와 �
 tennis golf|We played tennis on Saturday and golf on Sunday.|토요일에는 테니스를 치고 일요일에는 골프를 쳤어요.
 volleyball fun|We play volleyball for fun.|우리는 재미로 배구를 해요.
 hobby|What do you do for a hobby?|취미로 무엇을 하세요?
-film actor actress|The actor and actress met while making a film.|그 남자 배우와 여배우는 영화를 찍다가 만났어요.
+actor actress|The actor and actress met while making a film.|그 남자 배우와 여배우는 영화를 찍다가 만났어요.
 drum:drums|I heard the sound of drums.|북소리가 들렸어요.
 concert band singer|Our band's singer was late for the concert.|우리 밴드의 가수가 공연에 늦었어요.
 guitar piano|I play the guitar and my older sister plays the piano.|저는 기타를 치고 제 누나는 피아노를 쳐요.

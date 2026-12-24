@@ -1,0 +1,58 @@
+# 예문에서 품사와 의미를 구별하는 표제어
+second|1|일상|수사|두 번째/둘째|차례를 나타내는 말|We meet on the second and fourth Fridays of the month.|매달 두 번째와 네 번째 금요일에 만나요.
+mark|3|건강|명사|자국|물체가 눌리거나 긁혀서 피부에 남은 흔적|The strap left a red mark on my shoulder.|끈에 눌려 어깨에 빨간 자국이 남았어요.
+slice|2|음식|명사|얇은 조각/한 조각|빵이나 햄을 얇게 썬 한 장|I'd like a thin slice of ham.|얇게 썬 햄 한 장 주세요.
+hand|0|건강|명사|손|팔 끝에 있는 몸의 일부|Wash your face and hands.|얼굴과 손을 씻으세요.
+film|1|취미|명사|영화/필름|극장이나 TV에서 감상하는 작품|The actor and actress met while making a film.|그 남자 배우와 여배우는 영화를 찍다가 만났어요.
+place|1|일상/사회|명사|장소/곳|사람이나 물건이 있는 공간|It's a beautiful place to stay.|머물기 좋은 아름다운 곳이에요.
+tour|1|여행|명사|관광/여행|안내를 받으며 명소를 돌아보는 일정|Our tour guide explained the map.|관광 안내원이 지도를 설명해 줬어요.
+flash|1|기술|명사|플래시/섬광|사진을 찍는 순간에 밝게 터지는 빛|Let's take a selfie without the flash.|플래시를 끄고 셀카를 찍어요.
+pop|2|취미|명사|대중음악|듣기 편한 유행 음악의 한 장르|I listen to pop in the morning and jazz at night.|아침에는 팝을 듣고 밤에는 재즈를 들어요.
+dip|3|음식|명사|찍어 먹는 소스|감자칩 등에 곁들이는 걸쭉한 음식|The chips come with a spicy dip.|칩에 매콤한 소스가 함께 나와요.
+trip|1|여행|명사|여행/출장|다른 지역으로 떠나 일정 기간 다녀오는 일|We took a short trip during our vacation.|휴가 중에 짧은 여행을 다녀왔어요.
+second|1|일상|명사|초/잠깐/잠시|시간을 아주 짧게 셀 때|Give me a second.|잠깐만 기다려 주세요.
+mark|2|학교/일상|동사|표시하다/표기하다/표시를 하다/표시해 두다|지도나 목록에 기호를 더해 위치를 알려 줄 때|Please mark the starting point on the map.|지도에 출발 지점을 표시해 주세요.
+slice|2|음식|동사|얇게 썰다/썰다/자르다|과일이나 채소를 칼로 여러 장으로 나누는 동작|Can you slice the tomatoes for me?|토마토 좀 썰어 줄래요?
+hand|2|일상|동사|건네다/건네주다/넘겨주다/전달하다|가까운 상대에게 물건을 직접 줄 때|Could you hand me the towel?|수건 좀 건네주실래요?
+film|2|취미|동사|촬영하다/찍다/영상으로 찍다|카메라로 장면을 기록할 때|Can we film the rehearsal?|리허설을 촬영해도 될까요?
+place|2|일상|동사|놓다/두다/놓아두다|물건을 특정 위치에 옮겨 두는 동작|Place the cups on the tray.|컵을 쟁반에 놓으세요.
+place|3|쇼핑/직장|동사|주문하다/주문을 넣다/발주하다|상품을 사려고 판매자에게 요청할 때|How do I place an order?|어떻게 주문하나요?
+tour|2|여행/학교|동사|둘러보다/견학하다/순회하다/관광하다|여러 장소를 차례로 방문하는 동작|We toured the campus with a student guide.|학생 안내원과 함께 캠퍼스를 둘러봤어요.
+flash|3|기술/자연|동사|번쩍이다/번쩍 빛나다/깜박이다/깜빡이다|갑자기 빛을 내거나 불빛이 켜졌다 꺼질 때|A red light flashed on the screen.|화면에 빨간불이 깜박였어요.
+pop|3|일상|동사|터지다/터뜨리다/펑 터지다|풍선이 갑자기 소리를 내는 상황|I heard a balloon pop.|풍선이 터지는 소리를 들었어요.
+dip|2|음식/일상|동사|살짝 담그다/담그다/찍다/살짝 넣다|음식이나 물건의 끝을 액체에 넣었다 꺼낼 때|Dip the bread in the soup.|빵을 수프에 살짝 찍어 드세요.
+trip|2|일상|동사|발이 걸리다/걸려 넘어지다/헛디디다|걸어가다 바닥의 장애물에 부딪혔을 때|I tripped over a loose cable.|늘어진 케이블에 발이 걸렸어요.
+trip|4|기술|동사|차단되다/전원이 차단되다/차단기가 내려가다/전기를 끊다|전기 회로에 문제가 생겨 보호 장치가 반응하는 상황|The circuit breaker tripped again.|회로 차단기가 또 내려갔어요.
+place|4|사회/직장|동사|부과하다/지우다/주다/가하다|다른 사람에게 부담이나 의무가 생기게 할 때|The rule places a heavy burden on small shops.|그 규정은 소규모 상점에 큰 부담을 줘요.
+line|2|일상|명사|선/줄|자로 종이 위에 반듯하게 긋는 것|Draw a line across the square.|정사각형을 가로지르는 선을 그리세요.
+stack|4|기술|명사|스택/더미|자료 구조나 차곡차곡 겹친 물건|She put a stack of books on the desk.|그녀는 책 한 더미를 책상 위에 놓았어요.
+gain|4|직장|명사|이득|노력하거나 투자한 결과로 얻게 된 몫|The fund reported a small gain.|그 펀드는 소폭의 이익을 기록했어요.
+tutor|4|학교|명사|개인 교사/지도 교사|특정 학생의 학습을 따로 도와주는 사람|My math tutor visits twice a week.|제 수학 과외 선생님은 일주일에 두 번 오세요.
+official|2|직장/사회|형용사|공식적인|기관이 정식으로 발표하거나 인정한 상태|We're still waiting for an official answer.|아직 공식 답변을 기다리고 있어요.
+initial|2|학교|형용사|처음의/초기의|일이나 절차가 막 시작된 시기|Our initial plan was to work in pairs.|처음 계획은 두 명씩 짝을 지어 활동하는 것이었어요.
+witness|3|사회|명사|목격자/증인|어떤 사건을 직접 본 사람|I was the only witness to the accident.|제가 그 사고의 유일한 목격자였어요.
+crunch|6|직장|명사|위기/압박/부족 사태|기한이나 자금이 빠듯해지는 상황|A sudden cash crunch forced the store to close.|갑자기 자금난이 닥쳐 가게가 문을 닫아야 했어요.
+anchor|2|일상|명사|닻|배가 떠내려가지 않도록 물속에 내리는 쇳덩이|The boat dropped anchor near the island.|배가 섬 근처에 닻을 내렸어요.
+curve|2|학교|명사|곡선/커브|길이나 그래프가 휘어 있는 부분|There's a sharp curve ahead.|앞에 급커브가 있어요.
+narrow|2|여행/자연|형용사|좁은|양쪽 끝 사이의 폭이 작을 때|The sidewalk is too narrow for a stroller.|인도가 유모차가 지나가기엔 너무 좁아요.
+line|1|일상|명사|줄을 선 사람들/줄/대기 줄/행렬|차례를 기다리는 사람들을 가리킬 때|Is this the line for tickets?|여기가 표 사는 줄인가요?
+line|2|취미|명사|한 줄/글 한 줄/대사/행/가사 한 줄|시나 노래에서 맨 앞부분을 외우는 상황|I forgot the first line of the poem.|시의 첫 구절을 잊어버렸어요.
+line|4|일상|동사|안을 대다/덧대다/안감을 대다/안에 깔다|옷이나 용기의 안쪽을 다른 소재로 덮을 때|Line the pan with paper.|팬 안에 종이를 깔아 주세요.
+stack|2|일상|동사|쌓다/포개다/쌓아 올리다|물건을 위로 차곡차곡 놓는 동작|Stack the empty plates here.|빈 접시는 여기 포개 주세요.
+gain|3|일상|동사|얻다/얻게 되다/쌓다/얻어 내다|사람들의 관심이나 신뢰를 받게 될 때|The new app gained popularity on campus.|새 앱이 학교에서 인기를 얻었어요.
+gain|3|건강|동사|늘다/찌다/늘리다/증가하다|몸무게가 바뀌는 모습을 말할 때|The puppy gained two pounds last month.|강아지는 지난달에 몸무게가 2파운드 늘었어요.
+tutor|3|학교|동사|개인 지도를 하다/과외를 하다/개별 지도하다/가르치다|학생을 일대일로 도와주는 활동|I tutor my neighbor in math.|이웃에게 수학 과외를 해요.
+official|3|사회|명사|공무원/관리/관계자/담당자|정부나 기관에서 일정한 직책을 맡은 사람|A city official answered our questions.|시청 공무원이 우리 질문에 답했어요.
+initial|2|일상|명사|머리글자/이니셜/첫 글자|성이나 이름의 앞부분만 따서 새길 때|Please write your initials here.|여기에 이니셜을 적어 주세요.
+witness|3|사회|동사|목격하다/직접 보다/보다|눈앞에서 벌어지는 일을 직접 볼 때|Did you witness the accident?|사고를 목격하셨나요?
+crunch|4|일상|동사|바삭거리다/뽀드득 소리가 나다/자갈 밟는 소리가 나다/아삭거리다|작은 돌이나 눈 위를 걸을 때 들리는 소리|Leaves crunched under my feet.|발밑에서 나뭇잎이 바삭거렸어요.
+anchor|3|여행|동사|닻을 내리다/정박하다/배를 정박시키다|배를 한곳에 머물게 하는 동작|We anchored the boat near the beach.|해변 근처에 배를 정박시켰어요.
+curve|3|여행/자연|동사|휘다/굽다/구부리다/구부러지다|길이 둥글게 방향을 바꿀 때|The road curves around the lake.|길이 호수를 따라 휘어져 있어요.
+narrow|3|직장/사회|동사|좁히다/줄이다/좁아지다/줄어들다|두 수치 간의 차이가 작아지는 상황|The gap between the teams has narrowed.|두 팀의 격차가 좁혀졌어요.
+shape|3|일상/취미|동사|모양을 만들다/빚다/모양을 내다/성형하다|반죽이나 점토를 손으로 다듬을 때|Shape the dough into small balls.|반죽을 작은 공 모양으로 빚으세요.
+dry|1|일상|동사|말리다/물기를 닦다/마르다/건조시키다|젖은 물건에서 물기가 사라지게 할 때|Can you dry the dishes?|설거지한 그릇을 닦아 줄래요?
+seat|3|일상/여행|동사|앉히다/자리에 안내하다/착석시키다|식당에서 손님에게 자리를 정해 줄 때|Could you seat us by the window?|창가 자리로 안내해 주실 수 있나요?
+race|2|취미/자연|동사|달려가다/질주하다/쏜살같이 달리다/경주하다|급히 뛰거나 서로 속도를 겨룰 때|The children raced across the park.|아이들이 공원을 가로질러 달렸어요.
+shade|3|자연|동사|그늘을 드리우다/그늘지게 하다/햇빛을 가리다/가리다|나무나 차양이 햇볕을 막아 주는 상황|Tall trees shade the path.|키가 큰 나무들이 길에 그늘을 드리워요.
+free|3|일상/자연|동사|풀어 주다/놓아주다/석방하다/해방하다|갇혀 있던 사람이나 동물이 나오게 할 때|We freed the bird from the net.|그물에 걸린 새를 풀어 줬어요.
+basic|2|학교|명사|기초/기본/기본 지식|어떤 과목을 처음 배울 때 익히는 내용|Let's start with the basics.|기초부터 시작해요.

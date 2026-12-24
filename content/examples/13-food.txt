@@ -11,7 +11,7 @@ jar lid|I can't get the lid off this jar.|이 병의 뚜껑이 안 열려요.|ja
 mug pour|Pour the hot milk into a mug.|뜨거운 우유를 머그잔에 부으세요.
 container|Store the leftovers in a plastic container.|남은 음식은 플라스틱 용기에 보관하세요.
 packet mustard|Is there a packet of mustard in the bag?|봉지 안에 겨자 한 봉지가 있나요?
-slice thin ham|I'd like a thin slice of ham.|얇게 썬 햄 한 장 주세요.|얇게 썬 한 장은 a slice of로 세요.|two slices of bread 빵 두 장
+thin ham|I'd like a thin slice of ham.|얇게 썬 햄 한 장 주세요.
 piece thick|He cut a thick piece of bread.|그는 빵을 두툼하게 한 조각 잘랐어요.
 dozen|We bought a dozen eggs.|우리는 달걀 열두 개를 샀어요.|수를 붙여 말할 때 dozen에 s를 붙이지 않아요.|two dozen eggs 달걀 스물네 개
 liter lemonade|This bottle holds a liter of lemonade.|이 병에는 레모네이드가 1리터 들어가요.

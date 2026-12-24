@@ -1,6 +1,6 @@
 import {dateKey,type Profile,type Attempt,type Item} from './model'
 import {type Track} from './progress'
-import {inSense} from './senses'
+import {recordedItem} from './senses'
 import {askedItem} from './session'
 import {blankPrompt,fitsBlank} from './blank'
 import {asWords,solutions} from './grade'
@@ -9,7 +9,7 @@ import {sourceQuestion} from './replay'
 
 export function correction(p:Profile,item:Item,a:Attempt){
   const q=sourceQuestion(p,a)
-  const original=q?askedItem(item,q):inSense(item,a.sense)
+  const original=q?askedItem(item,q):recordedItem(item,a.sense)
   const words=asWords(original.en)
   const isBlank=q?.type==='blank'&&fitsBlank(words,q)
   const answer=q&&(q.type!=='blank'||isBlank)?solutions(original,q)[0]:undefined
@@ -31,12 +31,12 @@ export function reviewRows(tracks:Track[],p:Profile,items:Map<string,Item>,error
     if(kind&&a.type!==kind||date&&dateKey(a.time)!==date)return false
     if(general)return true
     const original=base.id.startsWith('user-')?sourceQuestion(p,a)?.personal:undefined
-    return [a.answer,a.sense??base.ko,original?.ko,original?.en].some(value=>value&&searchable(value).includes(query))
+    return [a.answer,recordedItem(base,a.sense).ko,original?.ko,original?.en].some(value=>value&&searchable(value).includes(query))
    }
    const log=(errorsOnly?track.errors:track.attempts).filter(matches)
    const selected=log.at(-1)
    if(!selected)return []
-   const item=inSense(base,selected.sense)
+   const item=recordedItem(base,selected.sense)
    return [{track,item,selected,errors:errorsOnly?log:track.errors.filter(matches)}]
  })
 }

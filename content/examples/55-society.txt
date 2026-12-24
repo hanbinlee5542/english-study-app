@@ -34,7 +34,6 @@ violence|This movie contains scenes of violence.|이 영화에는 폭력적인 �
 policeman|A policeman helped us find the station.|남자 경찰관이 역을 찾도록 도와줬어요.|성별을 따로 말할 필요가 없을 때는 police officer를 써요.
 criminal|The detective caught the criminal in the last episode.|탐정은 마지막 회에서 범인을 잡았어요.
 prisoner|The film follows a former prisoner as he starts a new life.|이 영화는 한 수감자가 출소 후 새 삶을 시작하는 과정을 그려요.
-witness|I was the only witness to the accident.|제가 그 사고의 유일한 목격자였어요.|어떤 사건의 목격자인지는 a witness to 뒤에 붙여요.
 punishment|The children thought the punishment was too harsh.|아이들은 벌이 너무 심하다고 생각했어요.
 theft|I reported the theft of my bicycle.|자전거를 도난당해서 신고했어요.
 robbery|Nobody was hurt in the bank robbery.|은행 강도 사건으로 다친 사람은 없었어요.

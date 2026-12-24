@@ -3,7 +3,6 @@ centimeter:centimeters|My son grew three centimeters this summer.|아들이 올�
 millimeter:millimeters|This glass is five millimeters thick.|이 유리의 두께는 5밀리미터예요.|숫자와 단위 뒤에 thick을 붙여 두께를 표현해요.
 cube:cubes|Cut the cheese into small cubes.|치즈를 작은 정육면체 모양으로 썰어 주세요.|각얼음 한 개는 an ice cube라고 해요.
 cone|The paper hat looks like a cone.|종이 모자가 원뿔처럼 생겼어요.|뾰족한 아이스크림 과자도 cone이라고 불러요.
-curve|There's a sharp curve ahead.|앞에 급커브가 있어요.|완만한 곡선은 a gentle curve라고 해요.
 pyramid|We stacked the cans in a pyramid.|우리는 캔을 피라미드 모양으로 쌓았어요.
 calculation:calculations|Could you check my calculations?|제가 계산한 게 맞는지 봐 주실래요?
 triangular|I folded the paper into a triangular shape.|종이를 삼각형 모양으로 접었어요.
@@ -61,7 +60,6 @@ slab|The tabletop is a single slab of marble.|탁자 윗면은 통대리석 판 
 debris|The storm left debris all over the street.|폭풍이 지나간 뒤 길 곳곳에 잔해가 널려 있었어요.|끝의 s는 발음하지 않아요. 보통 셀 수 없는 명사로 써요.
 ramp|Is there a ramp by the main entrance?|정문 옆에 경사로가 있나요?|휠체어용 경사로는 a wheelchair ramp라고 해요.
 canal|We rode our bikes along the canal.|우리는 운하를 따라 자전거를 탔어요.
-anchor|The boat dropped anchor near the island.|배가 섬 근처에 닻을 내렸어요.|닻을 내릴 때는 drop anchor, 올릴 때는 weigh anchor라고 해요.
 barrier|A concrete barrier separates the two lanes.|콘크리트 차단벽이 차선 두 개를 가르고 있어요.|의사소통이 어려운 원인을 가리킬 때는 a language barrier라고도 해요.
 pillar:pillars|Two stone pillars stand at the entrance.|입구에 돌기둥 두 개가 서 있어요.
 overpass|There's a bus stop under the overpass.|고가 도로 아래에 버스 정류장이 있어요.

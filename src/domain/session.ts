@@ -1,5 +1,5 @@
 import { type Profile, type Session, type Attempt, type Item,type Question,uid } from './model'
-import { inSense } from './senses'
+import { recordedItem,senseSnapshot } from './senses'
 import { asWords,check } from './grade'
 import { filterItems,plan,question,shuffle,testQuestion,useable } from './plan'
 import { buildProgress,dedupedAttempts,independent,summarize } from './progress'
@@ -14,7 +14,7 @@ export function edit(p:Profile,id:string,patch:Partial<Session>){
 }
 // The answer key for a personal entry stays stable while a set is in progress.
 export function askedItem(item:Item,q:Question):Item{
- return q.personal&&item.id.startsWith('user-')?{...item,...q.personal}:inSense(item,q.sense)
+ return q.personal&&item.id.startsWith('user-')?{...item,...q.personal}:recordedItem(item,q.sense)
 }
 export const answer=(s:Session,item:Item)=>s.queue[s.cursor].type==='order'?s.order.map(i=>asWords(item.en)[i]).join(' '):s.draft.trim()
 
@@ -33,7 +33,7 @@ export function submit(p:Profile,id:string,qid:string,item:Item,reveal=false,now
  }
  const hint=s.hints.length>0||reveal
  const result=reveal?'revealed':check(item,q,value,p.prefs.strict,bank)
- const a:Attempt={id:uid(),item:q.item,...(q.sense?{sense:q.sense}:{}),qid,session:id,type:q.type,duration:s.activeSeconds,assessment:s.mode==='test',retry:q.retry,answer:value,time:now,updated:now,result,hint,
+ const a:Attempt={id:uid(),item:q.item,...(q.sense?{sense:q.sense}:senseSnapshot(item)),qid,session:id,type:q.type,duration:s.activeSeconds,assessment:s.mode==='test',retry:q.retry,answer:value,time:now,updated:now,result,hint,
   rating:result!=='correct'?1:hint?2:3}
  return setSession({...p,attempts:{...p.attempts,[a.id]:a}},{...s,submitted:a.id,updated:now})
 }
@@ -58,7 +58,7 @@ function extend(s:Session,bank:Item[],p:Profile,now:number){
  if(config)available=filterItems(bank,config)
  else{
    const ids=new Set(s.pool)
-   available=bank.filter(i=>ids.has(i.id)&&s.types.some(t=>useable(i,t))).map(i=>inSense(i,s.poolSenses?.[i.id]))
+   available=bank.filter(i=>ids.has(i.id)&&s.types.some(t=>useable(i,t))).map(i=>recordedItem(i,s.poolSenses?.[i.id]))
  }
  if(!available.length)return []
  const recent=new Set(available.length===1?[]:s.queue.slice(-Math.min(12,available.length-1)).map(q=>q.item))

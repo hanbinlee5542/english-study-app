@@ -2,7 +2,7 @@ import { useMemo } from 'react'
 import { ArrowRight,CalendarDays, Check, ChevronRight, Clock3, Flame, ListChecks, Pencil, Play, Sparkles, BookOpen, Quote, CircleCheck } from 'lucide-react'
 import { useApp } from '../app'
 import { type Task, dateKey, shift,levels,duration,grades,gradeLabels, type Item } from '../domain/model'
-import {inSense} from '../domain/senses'
+import {recordedItem} from '../domain/senses'
 import {reviewQuestion} from '../domain/replay'
 import { plan,suggested,filterItems,useable } from '../domain/plan'
 import { dailyTime,streak } from '../domain/progress'
@@ -55,7 +55,7 @@ export function Home(){
  function review(){
    const rows=due.filter(t=>useable(items.get(t.item)!,t.last)).slice(0,10).map(t=>{
      const selected=t.attempts.at(-1)!
-     return reviewQuestion(p,inSense(items.get(t.item)!,selected.sense),selected)
+     return reviewQuestion(p,recordedItem(items.get(t.item)!,selected.sense),selected)
    })
    if(rows.length)start('오늘의 복습',rows)
    else go('review')

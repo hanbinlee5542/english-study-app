@@ -45,7 +45,7 @@ huge enormous / tiny
 tall / short:키가_작은
 long / short:짧은
 high / low
-wide broad / narrow
+wide broad / narrow:좁은
 thick / thin
 heavy / light:가벼운
 empty:비어_있는 / full

@@ -44,7 +44,7 @@ fuel|This car uses less fuel than our old one.|이 차는 전에 타던 차보�
 highway lane|One lane of the highway is closed.|고속도로 한 차로가 통제됐어요.
 parking|Is there free parking near the hotel?|호텔 근처에 무료로 주차할 곳이 있나요?
 crosswalk|The children waited at the crosswalk.|아이들은 횡단보도 앞에서 기다렸어요.
-sidewalk narrow|The sidewalk is too narrow for a stroller.|인도가 유모차가 지나가기엔 너무 좁아요.
+sidewalk|The sidewalk is too narrow for a stroller.|인도가 유모차가 지나가기엔 너무 좁아요.
 signal|We crossed when the signal turned green.|신호가 초록색으로 바뀌었을 때 길을 건넜어요.
 accident|Traffic was slow because of an accident.|사고로 차가 밀렸어요.
 arrival departure|The screen shows arrival and departure times.|화면에 도착 시각과 출발 시각이 나와요.

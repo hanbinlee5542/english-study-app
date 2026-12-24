@@ -7,7 +7,7 @@ import {grades,gradeLabels,type Session,taskLabel,type Item,taskPrompt,type Ques
 import {blankPrompt} from '../domain/blank'
 import {asWords} from '../domain/grade'
 import {hintsFor,maskedExample} from '../domain/hints'
-import {inSense} from '../domain/senses'
+import {recordedItem} from '../domain/senses'
 import {question} from '../domain/plan'
 import {dictationCue} from '../domain/catalog'
 import {say,silence} from '../voice'
@@ -303,7 +303,7 @@ export function Results(){
  const test=s.mode==='test'
  const missed=stats.unresolved.flatMap(a=>{
    const item=items.get(a.item)
-   return item?[{item:inSense(item,a.sense),type:a.type}]:[]
+   return item?[{item:recordedItem(item,a.sense),type:a.type}]:[]
  })
  return <main className="study-shell">
    <section className="exercise paper results stack">

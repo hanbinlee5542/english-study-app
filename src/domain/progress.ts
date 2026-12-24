@@ -1,5 +1,6 @@
 import { createEmptyCard, fsrs, type Card } from 'ts-fsrs'
 import { type Attempt, type Profile, type Task, dateKey, shift, pct, skillOf } from './model'
+import {recordedSense} from './legacySenses'
 
 const scheduler=fsrs({request_retention:0.9,enable_fuzz:false})
 export const independent=(a:Attempt)=>a.result==='correct'&&!a.hint
@@ -13,7 +14,7 @@ export function dedupedAttempts(records:Record<string,Attempt>){
    return true
  })
 }
-export const reviewKey=(a:Pick<Attempt,'item'|'session'|'type'|'sense'>)=>JSON.stringify([a.session,a.item,skillOf[a.type],a.sense??''])
+export const reviewKey=(a:Pick<Attempt,'item'|'session'|'type'|'sense'>)=>JSON.stringify([a.session,a.item,skillOf[a.type],recordedSense(a.item,a.sense)??''])
 export function summarize(records:Attempt[]){
  const primary=records.filter(first)
  const eligible=primary.filter(a=>a.result!=='self')
@@ -59,7 +60,7 @@ export function suggestEasy(track:Track|undefined,a:Attempt){
  if(!track||!independent(a)||!first(a)||a.rating!==3||a.updated!==a.time||a.duration<=0||a.duration>=4)return false
  if(track.attempts.at(-1)?.id!==a.id)return false
  const previous=track.attempts.at(-2)
- return !!previous&&previous.session!==a.session&&previous.type===a.type&&previous.sense===a.sense&&
+ return !!previous&&previous.session!==a.session&&previous.type===a.type&&recordedSense(previous.item,previous.sense)===recordedSense(a.item,a.sense)&&
    previous.rating>=3&&independent(previous)
 }
 export type Progress=ReturnType<typeof buildProgress>

@@ -37,3 +37,6 @@ take out|데리고 나가다|parents;family;mom;dad;team
 take out||it;them
 get back|되찾다|it;them;money;wallet;phone;bag;keys;deposit;security deposit;passport;ticket;tickets;book;books;bike;car;coat;card;shoes;camera;credit card;key;watch;id
 take away||it;them;old one;empty plates;plates;trash;tray;boxes;dishes;food;chairs;phone;toy
+hand out||it;them;flyers;copies;worksheets;cards;samples;forms;papers;leaflets
+hand down|물려주다|recipe;watch;clothes;stories;story;tradition
+hand down|선고하다|verdict;decision;ruling;sentence

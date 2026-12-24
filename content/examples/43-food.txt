@@ -12,7 +12,6 @@ crust|I like bread with a thick crust.|저는 껍질이 두꺼운 빵이 좋아�
 crumb:crumbs|There are a few crumbs on the table.|식탁 위에 빵 부스러기가 조금 있어요.
 filling|What's in the filling of these dumplings?|이 만두 속에는 뭐가 들어가요?|음식 안을 채운 재료를 통틀어 말해요.
 dressing|Could I have the dressing on the side?|드레싱은 따로 주시겠어요?|on the side는 음식 위에 붓지 말고 따로 달라는 뜻이에요.
-dip|The chips come with a spicy dip.|칩에 매콤한 소스가 함께 나와요.|음식을 직접 찍어 먹는 걸쭉한 소스를 가리켜요.
 pastry|I picked up a pastry on my way to work.|출근길에 페이스트리 하나를 샀어요.
 groceries|Could you help me carry the groceries inside?|장 본 것들 안으로 옮기는 것 좀 도와줄래요?|장에서 산 식료품을 통틀어 groceries라고 해요.|go grocery shopping 장을 보러 가다
 protein fiber|The label lists the amount of protein and fiber per serving.|라벨에는 1회 제공량당 단백질과 섬유질의 양이 적혀 있어요.|per serving은 한 번 먹는 양을 기준으로 한다는 뜻이에요.

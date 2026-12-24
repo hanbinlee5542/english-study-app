@@ -7,8 +7,12 @@ import {baseItems,loadLexicon,loadLessons,spellings} from '../src/content/bank'
 import {emptyMeta,itemSchema,initialConfig,initialProfile,levels,profileSchema,type Item,type Profile} from '../src/domain/model'
 import {filterItems,question,plan} from '../src/domain/plan'
 import {buildProgress} from '../src/domain/progress'
-import {begin,setSession,submit,next,edit} from '../src/domain/session'
-import {inSense} from '../src/domain/senses'
+import {begin,setSession,submit,next,edit,askedItem} from '../src/domain/session'
+import {allMeanings,bookmark,inSense,nextSense,savedItem} from '../src/domain/senses'
+import {legacySenses} from '../src/domain/legacySenses'
+import {reviewRows,correction} from '../src/domain/review'
+import {statsFor} from '../src/domain/report'
+import {makeList} from '../src/storage/player'
 import {relatedTo,similarTerms} from '../src/domain/relations'
 import {splitText} from '../src/storage/sheet'
 import {findWord,extractForms,formCandidates,pairedSpelling} from '../src/content/forms'
@@ -16,7 +20,6 @@ import {wordLinks,sentenceReading,cueEntries,patternRules,tokensOf,notation} fro
 import {actionFor,phraseFor,expressionAt,separableRules} from '../src/content/anchors'
 import {dictationCue,homophones,pickOptions} from '../src/domain/catalog'
 import {searchLibrary} from '../src/domain/library'
-import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
 import {artwork} from '../src/ui/Picture'
 import {blankPrompt,fitsBlank} from '../src/domain/blank'
@@ -120,6 +123,61 @@ it('P01 separates senses across topics, restoration, grading and retries',()=>{
  expect(check(inSense(basic,retry.sense),retry,'강기슭')).toBe('correct')
  expect(check(river,q,'강의 가장자리')).toBe('self')
 })
+it('D01, D05 preserves the original gloss for existing single-sense cards without changing profile data',()=>{
+ const items=new Map(baseItems.map(i=>[i.id,i]))
+ expect(legacySenses.size).toBeGreaterThanOrEqual(50)
+ for(const [id,ko] of legacySenses){
+  const item=items.get(id)!
+  const meta={...emptyMeta(),saved:true}
+  const q=question(item,'meaning',baseItems)
+  delete q.sense
+  expect(item.senses?.some(s=>s.ko===ko),id).toBe(true)
+  expect(savedItem(item,meta).ko,id).toBe(ko)
+  expect(askedItem(item,q).ko,id).toBe(ko)
+  expect(askedItem(item,{...q,sense:item.ko}).ko,id).toBe(item.ko)
+  expect(savedItem(item,{...meta,...bookmark(item)}).ko,id).toBe(item.ko)
+  expect(meta).not.toHaveProperty('sense')
+  expect(q).not.toHaveProperty('sense')
+ }
+ const child=items.get('base-child')!
+ expect(child.senses).toBeUndefined()
+ expect(bookmark(child)).toEqual({saved:true,sense:child.ko})
+ expect(question(child,'spelling',baseItems).sense).toBe(child.ko)
+ expect(makeList('guest','player',[child]).senses?.[child.id]).toBe(child.ko)
+ const personal={...child,id:'user-dip',ko:'개인 뜻'}
+ expect(bookmark(personal)).toEqual({saved:true})
+ expect(question(personal,'meaning',baseItems)).toMatchObject({personal:{en:personal.en,ko:'개인 뜻'}})
+})
+
+it('D01, R06, T03 uses the old sense for mistakes, stats and due review, including filters',()=>{
+ const dip=findWord('dip')!
+ const ko='찍어 먹는 소스'
+ expect(dip.ko).toBe('살짝 담그다')
+ const items=new Map([[dip.id,dip]])
+ const q=question(dip,'meaning',baseItems)
+ delete q.sense
+ const s=begin('이전 세트',[q])
+ const now=Date.now()
+ const p=submit(edit(setSession(initialProfile(),s),s.id,{draft:dip.ko}),s.id,q.id,dip,false,now-3600000)
+ const wrong=Object.values(p.attempts)[0]
+ expect(wrong).toMatchObject({result:'wrong',sense:ko})
+ delete wrong.sense
+ const frozen=JSON.stringify(p)
+ const progress=buildProgress(p.attempts)
+ const filter={query:'소스',date:'',kind:'',level:'',skill:'',star:false}
+ const rows=reviewRows(progress.wrong,p,items,true,filter)
+ expect(rows.map(r=>r.item.ko)).toEqual([ko])
+ expect(correction(p,dip,wrong).answer).toBe(ko)
+ expect(statsFor(p,progress,items,now,4).weak.map(w=>w.item.ko)).toEqual([ko])
+ expect(nextSense(dip,dip.senses!,2,undefined,[wrong]).ko).toBe(ko)
+ const options={pool:[dip],types:['meaning'] as const,size:1,ratio:100,progress,meta:p.meta,now}
+ const due=plan({...options,types:[...options.types],recommended:true})
+ expect(due.rows[0]?.item.ko).toBe(ko)
+ const scoped=plan({...options,types:[...options.types],scope:{grade:2,topic:'',query:''}})
+ expect(scoped.rows[0]?.item.ko).toBe(dip.ko)
+ expect(JSON.stringify(p)).toBe(frozen)
+})
+
 it('C06 keeps related expressions attached to the right sense and excludes synonyms from distractors',()=>{
  const light=findWord('light')!
  const weight=inSense(light,'가벼운')
@@ -196,6 +254,7 @@ it('C04, C06 groups irregular forms, keeps exact headwords and rejects ambiguous
   expect(findWord(singular+'s')).toBeUndefined()
  }
  for(const [base,...forms] of [
+   ['grandchild','grandchildren'],['one','ones'],['soon','sooner','soonest'],['green','greener','greenest'],
    ['radius','radii'],['craftswoman','craftswomen'],['forewoman','forewomen'],['centimeter','centimetres'],['millimeter','millimetres'],
    ['ox','oxen'],['tug','tugged','tugging'],['wag','wagged','wagging'],['pet','petted','petting'],['sneak','sneaked','snuck'],
    ['hoof','hooves','hoofs'],['cactus','cacti','cactuses'],['volcano','volcanoes','volcanos'],['buffalo','buffaloes','buffalos'],
@@ -736,6 +795,18 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  expect(word('Our team won by one point.', 'point')).toEqual(['점'])
  expect(word('The web page takes a long time to load.', 'load')).toEqual(['불러오다'])
  expect(word('Could you help me load the truck?', 'load')).toEqual(['싣다'])
+ expect(word('She placed the ring upon the table.', 'placed')).toEqual(['놓다'])
+ expect(word('Can we place an order?', 'place')).toEqual(['주문하다'])
+ expect(word('The policy places a burden on small stores.', 'places')).toEqual(['부과하다'])
+ expect(word('It takes a few seconds.', 'seconds')).toEqual(['초'])
+ expect(word('Please connect the second monitor.', 'second')).toEqual(['두 번째'])
+ expect(word('The judge handed down a sentence.', 'handed down')).toEqual(['선고하다'])
+ expect(word('She handed the watch down to me.', 'handed the watch down')).toEqual(['물려주다'])
+ expect(word('We waited in line for tickets.', 'waited in line')).toEqual(['줄 서서 기다리다'])
+ expect(word('What line of work are you in?', 'line of work')).toEqual(['직종'])
+ expect(word('I forgot the first line of the song.', 'line')).toEqual(['한 줄'])
+ expect(word('A city official confirmed the news.', 'official')).toEqual(['공무원'])
+ expect(word('Here is the official answer.', 'official')).toEqual(['공식적인'])
  expect(word('We walk to the station.', 'walk')).toEqual(['걷다'])
  expect(word('We went for a walk in the park.', 'went for a walk')).toEqual(['산책하러 가다'])
  expect(word('We took a short walk in the park.', 'walk')).toEqual(['산책'])
@@ -1207,6 +1278,10 @@ it('F01, F04 distinguishes auxiliary verbs, city names and possessives',()=>{
  expect(notation("If I'd known, I'd have called.")).toEqual([{short:"I'd",long:'I had'},{short:"I'd",long:'I would'}])
  expect(notation("It's been a while.")).toEqual([{short:"It's",long:'It has'}])
  expect(notation("The moderator’s notes are ready.")).toEqual([])
+ expect(notation('Seoul is the capital of South Korea.')).toEqual([{short:'Seoul',long:'서울'},{short:'South Korea',long:'대한민국'}])
+ expect(notation('I saw Kim in Korea.')).toEqual([{short:'Kim',long:'김 (성)'},{short:'Korea',long:'한국'}])
+ expect(notation('I cannot go.')).toContainEqual({short:'cannot',long:'~할 수 없다 · can의 부정형'})
+ expect(notation('A New Yorker showed me around.')).toEqual([])
  expect(notation("It'll be cold in New York.")).toContainEqual({short:"It'll",long:'It will'})
  expect(notation("It'll be cold in New York.")).toContainEqual({short:'New York',long:'뉴욕'})
  expect(wordLinks({id:'user-xyz',en:'I live in New York.',ko:'',topic:'일상',grade:1,level:4}).some(row=>row.item.en==='new')).toBe(false)

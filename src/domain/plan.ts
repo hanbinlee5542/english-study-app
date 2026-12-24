@@ -2,7 +2,8 @@ import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } f
 import { type Progress, type Track } from './progress'
 import {diverseFresh} from './selection'
 import {pickOptions,chooseForTest,spellingCue,dictationCue} from './catalog'
-import {forTopic,inSense,matchingSenses,nextSense,type SenseScope} from './senses'
+import {forTopic,inSense,matchingSenses,nextSense,senseSnapshot,type SenseScope} from './senses'
+import {recordedSense} from './legacySenses'
 import {chooseBlank} from './blank'
 import { asWords } from './normalize'
 
@@ -44,7 +45,7 @@ export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:nu
  if(['choice','listen'].includes(type)&&choices.length!==4)throw new Error('보기 네 개를 만들 수 없어요. 다른 유형을 골라 주세요.')
  const cue=type==='spelling'?spellingCue(item,bank):type==='dictate'?dictationCue(item,bank):undefined
  const personal=item.id.startsWith('user-')?{en:item.en,ko:item.ko}:undefined
- return {id:uid(),item:item.id,...(personal?{personal}:{}),...(cue?{cue}:{}),...(item.senses?{sense:item.ko}:{}),type,retry,choices,words,...blank}
+ return {id:uid(),item:item.id,...(personal?{personal}:{}),...(cue?{cue}:{}),...senseSnapshot(item),type,retry,choices,words,...blank}
 }
 export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}
 type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean,scope?:SenseScope,prior?:Question[]}
@@ -85,7 +86,7 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
  for(const entry of progress.due(now)){
    const i=source.get(entry.item)
    if(!i||seen.has(i.id))continue
-   const previous=entry.attempts.at(-1)?.sense??i.senses?.[0]?.ko
+   const previous=recordedSense(i.id,entry.attempts.at(-1)?.sense)??i.senses?.[0]?.ko
    if(previous&&allowed.has(i.id)&&!allowed.get(i.id)!.has(previous))continue
    const possible=recommended&&useable(i,entry.last)?[entry.last]:selection(i).filter(t=>skillOf[t]===entry.skill)
    if(!possible.length)continue

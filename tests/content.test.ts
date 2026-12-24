@@ -171,6 +171,16 @@ it('P11 offers a named illustration, concept prompts and picture-only answers fo
 })
 it('C04, C06 groups irregular forms, keeps exact headwords and rejects ambiguous guesses',()=>{
  expect(extractForms(['went','go','gone','children','opened','opens','churches','dogs','walking','coffee','coffee'].map(x=>[x,''])).map(([w])=>w)).toEqual(['go','child','open',findWord('church')?'church':'churches',findWord('dog')?'dog':'dogs','walk','coffee'])
+ for(const singular of ['moose','sheep','deer']){
+  expect(findWord(singular)?.en).toBe(singular)
+  expect(findWord(singular+'s')).toBeUndefined()
+ }
+ for(const [base,...forms] of [
+   ['hoof','hooves','hoofs'],['cactus','cacti','cactuses'],['volcano','volcanoes','volcanos'],['buffalo','buffaloes','buffalos'],
+ ]){
+  for(const word of forms)expect(findWord(word)?.en,word).toBe(base)
+  expect(extractForms([base,...forms].map(w=>[w,''])).map(([w])=>w)).toEqual([base])
+ }
  expect(findWord('wrote')?.en).toBe('write')
  expect(findWord('bought')?.en).toBe('buy')
  expect(findWord('glasses')?.ko).toBe('안경')

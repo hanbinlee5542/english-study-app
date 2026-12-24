@@ -3248,7 +3248,7 @@
 0	자연	명사	pig	돼지	pɪɡ		We saw a pig and two sheep.	돼지 한 마리와 양 두 마리를 봤어요.
 0	자연	명사	rabbit	토끼	ˈɹæbət		Can your rabbit jump that high?	네 토끼는 그렇게 높이 뛸 수 있어?
 0	자연	명사	horse	말	hɔɹs		A horse has four legs.	말은 다리가 네 개예요.
-0	자연	명사	sheep	양	ʃip		We saw a pig and two sheep.	돼지 한 마리와 양 두 마리를 봤어요.
+0	자연	명사	sheep	양	ʃip		We saw a pig and two sheep.	돼지 한 마리와 양 두 마리를 봤어요.	양 한 마리는 one sheep, 두 마리는 two sheep이에요.
 0	자연	명사	bear	곰/곰 한 마리	bɛɹ	[["0","자연","명사","곰/곰 한 마리","숲에 사는 큰 동물을 말할 때","A bear came out of the woods.","숲에서 곰이 한 마리 나왔어요.",""],["3","감정/일상","동사","견디다/참다/감당하다","소음이 너무 심할 때","I can't bear the noise.","그 소음을 참을 수가 없어요.",""],["4","직장/사회","동사","부담하다/떠맡다/지다","비용이나 책임을 맡을 때","Who will bear the cost of repairs?","수리 비용은 누가 부담하나요?",""],["4","사회/일상","동사","지니다/가지고 있다/띠다","이름이나 표시가 적혀 있을 때","Each box bears the maker's name.","상자마다 제작자의 이름이 적혀 있어요.",""]]
 0	자연	명사	lion	사자	ˈlaɪən		The monkey watched the lion from a tree.	원숭이는 나무 위에서 사자를 지켜봤어요.
 0	자연	명사	tiger	호랑이	ˈtaɪɡɚ		What animal has stripes like a tiger?	어떤 동물에게 호랑이 같은 줄무늬가 있나요?
@@ -3413,168 +3413,168 @@
 2	자연	동사	recycle	재활용하다	ɹiˈsaɪkəl		Can we recycle these paper cups?	이 종이컵들은 재활용할 수 있나요?
 2	자연	동사	pollute	오염시키다	pəˈlut		Waste from the factory could pollute the river.	공장에서 나온 폐기물이 강을 오염시킬 수도 있어요.	어떤 것을 오염시키는지 동사 바로 뒤에 써요.
 2	자연	동사	destroy	파괴하다	dɪˈstɹɔɪ		The fire destroyed the old barn.	불이 나서 오래된 헛간이 완전히 타 버렸어요.	부분적인 손상은 damage, 못 쓰게 될 정도로 망가진 경우는 destroy를 써요.
-3	자연	명사	skyline	지평선/도시의 윤곽	ˈskaɪˌlaɪn
-3	자연	명사	horizon	수평선/지평선	hɚˈaɪzən
-3	자연	명사	dawn	새벽/동틀 무렵	dɔn
-3	자연	명사	dusk	해 질 무렵/황혼	dʌsk
-3	자연	명사	sunbeam	햇살 한 줄기	ˈsʌnˌbim
-3	자연	명사	breeze	산들바람	bɹiz
-3	자연	명사	mist	엷은 안개	mɪst
-3	자연	명사	frost	서리	fɹɔst
-3	자연	명사	hail	우박	heɪl
-3	자연	명사	raindrop	빗방울	ˈɹeɪnˌdɹɑp
-3	자연	명사	rainfall	강우량/강우	ˈɹeɪnˌfɔl
-3	자연	명사	snowfall	강설량/눈이 내림	ˈsnoʊfɑl
-3	자연	명사	thunderstorm	뇌우/천둥 번개를 동반한 폭풍우	ˈθʌndɚˌstɔɹm
-3	자연	명사	hurricane	허리케인	ˈhɝəˌkeɪn
-3	자연	명사	tornado	토네이도/회오리바람	tɔɹˈneɪˌdoʊ
-3	자연	명사	typhoon	태풍	ˌtaɪˈfun
-3	자연	명사	drought	가뭄	dɹaʊt
-3	자연	명사	disaster	재난/재해	dɪˈzæstɚ
-3	자연	명사	volcano	화산	vɑlˈkeɪnoʊ
-3	자연	명사	wildfire	산불/들불	ˈwaɪldˌfaɪɚ
-3	자연	명사	landslide	산사태	ˈlændˌslaɪd
-3	자연	명사	rainforest	열대 우림	ˈɹaɪnˌfɔɹəst
-3	자연	명사	coastline	해안선	ˈkoʊstˌlaɪn
-3	자연	명사	peak	산봉우리/정점	pik
-3	자연	명사	slope	비탈/경사면	sloʊp
-3	자연	명사	mountaintop	산꼭대기	ˈmaʊntənˌtɑp
+3	자연	명사	skyline	지평선/도시의 윤곽/스카이라인/건물의 윤곽	ˈskaɪˌlaɪn		We could see the city skyline from the ferry.	여객선에서 도시의 스카이라인이 보였어요.	건물이나 산 등이 하늘을 배경으로 그리는 선을 가리켜요.
+3	자연	명사	horizon	수평선/지평선	hɚˈaɪzən		A sail appeared on the horizon.	수평선에 돛 하나가 나타났어요.	하늘과 땅이나 바다가 맞닿아 보이는 선은 horizon이에요.
+3	자연	명사	dawn	새벽/동틀 무렵	dɔn		We left at dawn and reached the cabin at dusk.	우리는 동틀 무렵에 출발해 해 질 무렵에 오두막에 도착했어요.	새벽과 해 질 무렵을 말할 때 둘 다 앞에 at을 써요.
+3	자연	명사	dusk	해 질 무렵/황혼	dʌsk		We left at dawn and reached the cabin at dusk.	우리는 동틀 무렵에 출발해 해 질 무렵에 오두막에 도착했어요.
+3	자연	명사	sunbeam	햇살 한 줄기	ˈsʌnˌbim		A single sunbeam fell across my pillow.	햇살 한 줄기가 베개 위로 비쳤어요.
+3	자연	명사	breeze	산들바람	bɹiz		A gentle breeze moved the curtains.	부드러운 산들바람에 커튼이 살짝 움직였어요.
+3	자연	명사	mist	엷은 안개	mɪst		By noon the mist had lifted from the valley.	정오가 되자 골짜기를 덮던 옅은 안개가 걷혔어요.	안개가 걷힌다고 말할 때 lift를 쓸 수 있어요.
+3	자연	명사	frost	서리	fɹɔst		There was frost on the car windows this morning.	오늘 아침 차 창문에 서리가 끼었어요.
+3	자연	명사	hail	우박	heɪl		We heard hail hitting the metal roof.	우박이 양철 지붕을 두드리는 소리가 났어요.
+3	자연	명사	raindrop	빗방울	ˈɹeɪnˌdɹɑp		I felt the first raindrop on my nose.	코끝에 첫 빗방울이 떨어지는 게 느껴졌어요.
+3	자연	명사	rainfall	강우량/강우	ˈɹeɪnˌfɔl		The chart shows the monthly rainfall in our town.	이 도표는 우리 동네의 월별 강우량을 보여 줘요.
+3	자연	명사	snowfall	강설량/눈이 내림	ˈsnoʊfɑl		The first snowfall of the year came early.	올해는 첫눈이 일찍 내렸어요.
+3	자연	명사	thunderstorm	뇌우/천둥 번개를 동반한 폭풍우	ˈθʌndɚˌstɔɹm		A thunderstorm woke me up in the middle of the night.	한밤중에 천둥 번개를 동반한 폭우 때문에 잠이 깼어요.
+3	자연	명사	hurricane	허리케인	ˈhɝəˌkeɪn		The hotel reopened a month after the hurricane.	호텔은 허리케인이 지나간 지 한 달 뒤에 다시 문을 열었어요.
+3	자연	명사	tornado	토네이도/회오리바람	tɔɹˈneɪˌdoʊ		We saw a video of a tornado crossing a field.	토네이도가 들판을 가로지르는 영상을 봤어요.
+3	자연	명사	typhoon	태풍	ˌtaɪˈfun		Our flight was canceled because of the typhoon.	태풍 때문에 비행기가 결항됐어요.
+3	자연	명사	drought	가뭄	dɹaʊt		It was the longest drought my grandfather could remember.	할아버지가 기억하는 한 가장 긴 가뭄이었어요.
+3	자연	명사	disaster	재난/재해	dɪˈzæstɚ		Families worked together to rebuild after the disaster.	재난이 지나간 뒤 여러 가족이 힘을 모아 마을을 다시 일으켰어요.
+3	자연	명사	volcano	화산	vɑlˈkeɪnoʊ		You can see the top of the volcano from here.	여기서 화산 꼭대기가 보여요.
+3	자연	명사	wildfire	산불/들불	ˈwaɪldˌfaɪɚ		Smoke from a nearby wildfire turned the sky orange.	근처에서 난 산불 연기에 하늘이 주황빛으로 물들었어요.
+3	자연	명사	landslide	산사태	ˈlændˌslaɪd		A landslide blocked the road to the village.	산사태로 마을로 가는 길이 막혔어요.
+3	자연	명사	rainforest	열대 우림	ˈɹaɪnˌfɔɹəst		We listened to the sounds of a tropical rainforest.	우리는 열대 우림에서 나는 소리를 들었어요.
+3	자연	명사	coastline	해안선	ˈkoʊstˌlaɪn		The train follows the rocky coastline for miles.	열차는 바위가 많은 해안선을 따라 한참을 달려요.
+3	자연	명사	peak	산봉우리/정점	pik		The highest peak was still covered in snow.	가장 높은 봉우리는 아직도 눈으로 덮여 있었어요.
+3	자연	명사	slope	비탈/경사면	sloʊp		We pushed our bikes up the steep slope.	우리는 가파른 비탈을 따라 자전거를 끌고 올라갔어요.
+3	자연	명사	mountaintop	산꼭대기	ˈmaʊntənˌtɑp		Clouds hid the mountaintop from view.	구름 때문에 산꼭대기가 보이지 않았어요.
 3	자연	명사	range	산맥	ɹeɪndʒ	[["3","자연","명사","산맥","연이어 솟은 산들","The mountain range stretches across two countries.","그 산맥은 두 나라에 걸쳐 뻗어 있어요.",""],["3","직장/쇼핑","명사","범위/폭/다양한 종류","여러 선택지나 가격의 상하한","What price range do you have in mind?","어느 정도 가격대를 생각하세요?",""],["4","사회/쇼핑","동사","범위에 걸치다/다양하다/~에서 ~까지 이르다","두 수치 사이에서 달라질 때","Prices range from ten to fifty dollars.","가격은 10달러에서 50달러까지 다양해요.",""]]
-3	자연	명사	meadow	초원/풀밭	ˈmɛˌdoʊ
-3	자연	명사	bay	만/해안의 만	beɪ
-3	자연	명사	tide	조수/밀물과 썰물	taɪd
-3	자연	명사	depth	깊이	dɛpθ
-3	자연	명사	width	너비/폭	wɪdθ
-3	자연	명사	length	길이	lɛŋkθ
-3	자연	명사	edge	가장자리/끝	ɛdʒ
-3	자연	명사	hole	구멍	hoʊl
-3	자연	명사	waterway	수로/물길	ˈwɔtɚˌweɪ
-3	자연	명사	fence	울타리	fɛns
-3	자연	명사	ranch	목장	ɹæntʃ
-3	자연	명사	pathway	작은 길/통로	ˈpæθˌweɪ
-3	자연	명사	footprint	발자국	ˈfʊtˌpɹɪnt
-3	자연	명사	clay	점토/찰흙	kleɪ
-3	자연	명사	coal	석탄	koʊl
-3	자연	명사	gasoline	휘발유	ˈɡæsəˌlin
-3	자연	명사	iron	철/쇠	ˈaɪɚn
-3	자연	명사	copper	구리	ˈkɑpɚ
-3	자연	명사	diamond	다이아몬드	ˈdaɪmənd
-3	자연	명사	mineral	광물/무기질	ˈmɪnɚəl
-3	자연	명사	carbon	탄소	ˈkɑɹbən
-3	자연	명사	atmosphere	대기/분위기	ˈætməsˌfɪɹ
-3	자연	명사	universe	우주	ˈjunəˌvɝs
-3	자연	명사	galaxy	은하	ˈɡæləksi
-3	자연	명사	orbit	궤도	ˈɔɹbət
-3	자연	명사	satellite	위성/인공위성	ˈsætəˌlaɪt
-3	자연	명사	gravity	중력	ˈɡɹævəti
-3	자연	명사	species	종/생물종	ˈspiʃiz
-3	자연	명사	creature	생물/동물	ˈkɹitʃɚ
-3	자연	명사	mammal	포유류	ˈmæməl
-3	자연	명사	reptile	파충류	ˈɹɛptaɪl
-3	자연	명사	human	인간/사람	ˈhjumən
-3	자연	명사	ape	유인원	eɪp
-3	자연	명사	chimpanzee	침팬지	tʃɪmˈpænzi
-3	자연	명사	leopard	표범	ˈlɛpɚd
-3	자연	명사	cheetah	치타	ˈtʃitə
-3	자연	명사	buffalo	물소/들소	ˈbʌfəˌloʊ
-3	자연	명사	raccoon	라쿤/미국너구리	ɹæˈkun
-3	자연	명사	koala	코알라	koʊˈɑlə
-3	자연	명사	otter	수달	ˈɑtɚ
-3	자연	명사	beaver	비버	ˈbivɚ
-3	자연	명사	moose	무스/말코손바닥사슴	mus
-3	자연	명사	hare	산토끼	hɛɹ
-3	자연	명사	hedgehog	고슴도치	ˈhɛdʒˌhɑɡ
-3	자연	명사	rhino	코뿔소	ˈɹaɪˌnoʊ
-3	자연	명사	alligator	앨리게이터/악어	ˈæləˌɡeɪtɚ
-3	자연	명사	lizard	도마뱀	ˈlɪzɚd
-3	자연	명사	toad	두꺼비	toʊd
-3	자연	명사	eel	뱀장어/장어	il
-3	자연	명사	squid	오징어	skwɪd
-3	자연	명사	lobster	바닷가재	ˈlɑbstɚ
-3	자연	명사	coral	산호	ˈkɔɹəl
-3	자연	명사	starfish	불가사리	ˈstɑɹˌfɪʃ
-3	자연	명사	fin	지느러미	fɪn
-3	자연	명사	beak	부리	bik
-3	자연	명사	claw	발톱/집게발	klɔ
-3	자연	명사	hoof	발굽	huf
-3	자연	명사	honeybee	꿀벌	ˈhʌniˌbi
-3	자연	명사	beetle	딱정벌레	ˈbitəl
-3	자연	명사	dragonfly	잠자리	ˈdɹæɡənˌflaɪ
-3	자연	명사	ladybug	무당벌레	ˈleɪdiˌbʌɡ
-3	자연	명사	caterpillar	애벌레	ˈkætəˌpɪlɚ
-3	자연	명사	web	거미줄	wɛb
-3	자연	명사	herd	무리/떼	hɝd
-3	자연	명사	flock	새 떼/양 떼	flɑk
-3	자연	명사	farmland	농지	ˈfɑɹmˌlænd
-3	자연	명사	crop	농작물/수확량	kɹɑp
+3	자연	명사	meadow	초원/풀밭	ˈmɛˌdoʊ		We crossed a meadow full of yellow flowers.	노란 꽃이 가득한 풀밭을 가로질렀어요.
+3	자연	명사	bay	만/해안의 만	beɪ		Fishing boats were returning to the bay.	어선들이 만으로 돌아오고 있었어요.
+3	자연	명사	tide	조수/밀물과 썰물	taɪd		We walked along the beach at low tide.	썰물 때 해변을 따라 걸었어요.	바닷물 높이가 가장 낮을 때는 low tide, 가장 높을 때는 high tide라고 해요.
+3	자연	명사	depth	깊이	dɛpθ		The pool's depth is marked on the wall.	수영장 벽에 수심이 표시돼 있어요.
+3	자연	명사	width	너비/폭	wɪdθ		Write down the length and width of the table.	탁자의 길이와 너비를 적어 주세요.
+3	자연	명사	length	길이	lɛŋkθ		Write down the length and width of the table.	탁자의 길이와 너비를 적어 주세요.
+3	자연	명사	edge	가장자리/끝	ɛdʒ		We sat at the edge of the lake.	우리는 호숫가에 앉았어요.
+3	자연	명사	hole	구멍	hoʊl		The rabbit disappeared into a hole in the ground.	토끼는 땅에 난 구멍 속으로 사라졌어요.
+3	자연	명사	waterway	수로/물길	ˈwɔtɚˌweɪ		We explored a narrow waterway by canoe.	카누를 타고 좁은 물길을 따라가 봤어요.
+3	자연	명사	fence	울타리	fɛns		My brother painted the wooden fence white.	동생이 나무 울타리에 흰색 페인트를 칠했어요.
+3	자연	명사	ranch	목장	ɹæntʃ		I spent a summer on my aunt's ranch.	어느 해 여름을 이모네 목장에서 보냈어요.	목장이나 농장을 생활의 터전으로 말할 때는 on a ranch, on a farm이라고 해요.
+3	자연	명사	pathway	작은 길/통로	ˈpæθˌweɪ		A stone pathway leads to the pond.	돌로 된 작은 길이 연못까지 이어져요.
+3	자연	명사	footprint	발자국	ˈfʊtˌpɹɪnt		Whose muddy footprints are these?	진흙이 묻은 이 발자국은 누구 거예요?
+3	자연	명사	clay	점토/찰흙	kleɪ		The kids made little bowls out of clay.	아이들이 찰흙으로 작은 그릇을 만들었어요.
+3	자연	명사	coal	석탄	koʊl		The museum has an old engine that ran on coal.	박물관에는 석탄으로 움직이던 옛날 엔진이 있어요.
+3	자연	명사	gasoline	휘발유	ˈɡæsəˌlin		The car ran out of gasoline just outside town.	마을을 막 벗어난 곳에서 차에 휘발유가 떨어졌어요.	미국에서는 일상 대화에서 gasoline을 흔히 gas로 줄여요.	a gas station 주유소
+3	자연	명사	iron	철/쇠	ˈaɪɚn		That gate is made of iron.	저 문은 철로 만들어졌어요.
+3	자연	명사	copper	구리	ˈkɑpɚ		My grandfather used to collect old copper coins.	할아버지는 오래된 구리 동전을 모으시곤 했어요.
+3	자연	명사	diamond	다이아몬드	ˈdaɪmənd		A tiny diamond sparkled in the ring.	반지에 박힌 작은 다이아몬드가 반짝였어요.
+3	자연	명사	mineral	광물/무기질	ˈmɪnɚəl		Can you identify this mineral by its color?	색깔만 보고 이게 무슨 광물인지 알 수 있어요?
+3	자연	명사	carbon	탄소	ˈkɑɹbən		We calculated the carbon footprint of our trip.	우리 여행으로 생긴 탄소 발자국을 계산했어요.	carbon footprint는 어떤 활동과 관련해 배출된 온실가스의 양을 뜻해요.
+3	자연	명사	atmosphere	대기/분위기	ˈætməsˌfɪɹ		In science class we drew the layers of Earth's atmosphere.	과학 시간에 지구의 대기층을 그렸어요.
+3	자연	명사	universe	우주	ˈjunəˌvɝs		My son is full of questions about the universe.	아들은 우주에 관해 궁금한 게 무척 많아요.
+3	자연	명사	galaxy	은하	ˈɡæləksi		The picture shows a distant galaxy shaped like a spiral.	사진에는 소용돌이 모양의 멀리 있는 은하가 보여요.
+3	자연	명사	orbit	궤도	ˈɔɹbət		The rocket carried a satellite into orbit.	로켓이 인공위성을 궤도에 올려 보냈어요.	궤도로 진입하는 것은 into orbit, 이미 궤도를 돌고 있는 것은 in orbit으로 표현해요.
+3	자연	명사	satellite	위성/인공위성	ˈsætəˌlaɪt		The rocket carried a satellite into orbit.	로켓이 인공위성을 궤도에 올려 보냈어요.
+3	자연	명사	gravity	중력	ˈɡɹævəti		We watched a short video about gravity on the moon.	달의 중력에 관한 짧은 영상을 봤어요.
+3	자연	명사	species	종/생물종	ˈspiʃiz		The park is home to several endangered species.	이 공원에는 여러 멸종 위기종이 살아요.	species는 단수와 복수의 형태가 같아요. 한 종은 one species예요.
+3	자연	명사	creature	생물/동물	ˈkɹitʃɚ		Can you name the marine creature in this photo?	이 사진 속 바다 생물의 이름을 말할 수 있나요?
+3	자연	명사	mammal	포유류	ˈmæməl		How can you tell a mammal from a reptile?	포유류와 파충류를 어떻게 구별할 수 있을까요?	tell A from B는 두 대상을 구별한다는 뜻이에요.
+3	자연	명사	reptile	파충류	ˈɹɛptaɪl		How can you tell a mammal from a reptile?	포유류와 파충류를 어떻게 구별할 수 있을까요?
+3	자연	명사	human	인간/사람	ˈhjumən		The robot waved just like a human.	로봇이 꼭 사람처럼 손을 흔들었어요.
+3	자연	명사	ape	유인원	eɪp		My little sister drew an ape with very long arms.	여동생은 팔이 아주 긴 유인원을 그렸어요.
+3	자연	명사	chimpanzee	침팬지	tʃɪmˈpænzi		A young chimpanzee was playing with a stick.	어린 침팬지가 막대기를 가지고 놀고 있었어요.
+3	자연	명사	leopard	표범	ˈlɛpɚd		Can you tell a leopard and a cheetah apart?	표범과 치타를 구별할 수 있나요?
+3	자연	명사	cheetah	치타	ˈtʃitə		Can you tell a leopard and a cheetah apart?	표범과 치타를 구별할 수 있나요?
+3	자연	명사	buffalo	물소/들소	ˈbʌfəˌloʊ		A herd of buffalo crossed the road in front of us.	들소 한 무리가 우리 앞에서 길을 건넜어요.	여러 마리를 가리킬 때 buffalo 그대로 쓰거나 buffaloes나 buffalos로 써요.
+3	자연	명사	raccoon	라쿤/미국너구리	ɹæˈkun		A raccoon knocked over our trash can last night.	어젯밤 라쿤 한 마리가 우리 집 쓰레기통을 넘어뜨렸어요.
+3	자연	명사	koala	코알라	koʊˈɑlə		The koala slept high up in a tree.	코알라는 나무 위 높은 곳에서 잠을 잤어요.
+3	자연	명사	otter	수달	ˈɑtɚ		An otter floated on its back in the water.	수달이 등을 대고 물에 둥둥 떠 있었어요.
+3	자연	명사	beaver	비버	ˈbivɚ		We saw a beaver dragging a branch across the stream.	비버가 나뭇가지를 끌고 개울을 건너는 모습을 봤어요.
+3	자연	명사	moose	무스/말코손바닥사슴	mus		Two moose stood at the edge of the forest.	무스 두 마리가 숲 가장자리에 서 있었어요.	한 마리든 여러 마리든 moose로 써요.
+3	자연	명사	hare	산토끼	hɛɹ		A hare raced across the snowy field.	산토끼 한 마리가 눈 덮인 들판을 달려갔어요.
+3	자연	명사	hedgehog	고슴도치	ˈhɛdʒˌhɑɡ		The hedgehog curled up into a ball.	고슴도치가 몸을 공처럼 동그랗게 말았어요.
+3	자연	명사	rhino	코뿔소	ˈɹaɪˌnoʊ		The guide pointed out a rhino in the distance.	안내원이 멀리 있는 코뿔소를 가리켰어요.	rhinoceros를 줄여서 rhino라고도 해요.
+3	자연	명사	alligator	앨리게이터/악어	ˈæləˌɡeɪtɚ		We spotted an alligator near the riverbank.	우리는 강가에서 악어를 발견했어요.
+3	자연	명사	lizard	도마뱀	ˈlɪzɚd		A green lizard was resting on a warm rock.	초록색 도마뱀이 따뜻한 바위 위에서 쉬고 있었어요.
+3	자연	명사	toad	두꺼비	toʊd		There was a toad under the flowerpot.	화분 밑에 두꺼비 한 마리가 있었어요.
+3	자연	명사	eel	뱀장어/장어	il		I ordered grilled eel with rice.	장어구이와 밥을 주문했어요.
+3	자연	명사	squid	오징어	skwɪd		The squid disappeared in a cloud of ink.	오징어가 먹물 속으로 사라졌어요.
+3	자연	명사	lobster	바닷가재	ˈlɑbstɚ		The lobster raised one large claw.	바닷가재가 큰 집게발 하나를 들어 올렸어요.
+3	자연	명사	coral	산호	ˈkɔɹəl		We could see colorful coral through the glass bottom of the boat.	유리로 된 배 바닥 너머로 알록달록한 산호가 보였어요.
+3	자연	명사	starfish	불가사리	ˈstɑɹˌfɪʃ		My daughter counted five starfish in the shallow water.	딸아이가 얕은 물속에서 불가사리 다섯 마리를 세었어요.	복수형도 starfish로 쓸 수 있어요. starfishes라는 형태도 있어요.
+3	자연	명사	fin	지느러미	fɪn		A gray fin broke the surface of the water.	회색 지느러미가 수면 위로 솟았어요.
+3	자연	명사	beak	부리	bik		The bird held a twig in its beak.	새가 부리에 잔가지를 물고 있었어요.
+3	자연	명사	claw	발톱/집게발	klɔ		The lobster raised one large claw.	바닷가재가 큰 집게발 하나를 들어 올렸어요.
+3	자연	명사	hoof	발굽	huf		The horse lifted one hoof at a time.	말이 발굽을 하나씩 들어 올렸어요.	여러 개일 때 hooves와 hoofs를 모두 쓸 수 있어요.
+3	자연	명사	honeybee	꿀벌	ˈhʌniˌbi		A honeybee landed on my sleeve.	꿀벌 한 마리가 제 소매에 내려앉았어요.
+3	자연	명사	beetle	딱정벌레	ˈbitəl		I found a shiny green beetle in the garden.	정원에서 초록빛이 반짝이는 딱정벌레를 발견했어요.
+3	자연	명사	dragonfly	잠자리	ˈdɹæɡənˌflaɪ		A dragonfly hovered above the pond.	잠자리 한 마리가 연못 위에서 제자리비행을 했어요.
+3	자연	명사	ladybug	무당벌레	ˈleɪdiˌbʌɡ		My niece counted the spots on a ladybug.	조카가 무당벌레의 점을 세었어요.
+3	자연	명사	caterpillar	애벌레	ˈkætəˌpɪlɚ		The caterpillar ate a hole in the leaf.	애벌레가 잎을 갉아 먹어 구멍이 났어요.
+3	자연	명사	web	거미줄	wɛb		Drops of rain hung from the spider's web.	거미줄에 빗방울이 맺혀 있었어요.
+3	자연	명사	herd	무리/떼	hɝd		A herd of buffalo crossed the road in front of us.	들소 한 무리가 우리 앞에서 길을 건넜어요.
+3	자연	명사	flock	새 떼/양 떼	flɑk		A flock of birds flew over the stadium.	새 떼가 경기장 위를 날아갔어요.	새나 양의 무리 앞에는 a flock of를 써요. 소 무리는 a herd of cattle이라고 해요.
+3	자연	명사	farmland	농지	ˈfɑɹmˌlænd		From the train, we could see miles of farmland.	기차에서 끝없이 펼쳐진 농지가 보였어요.
+3	자연	명사	crop	농작물/수확량	kɹɑp		Rice is the main crop in this valley.	이 골짜기의 주요 농작물은 벼예요.
 3	자연	명사	harvest	수확/추수/수확기	ˈhɑɹvəst	[["3","자연","명사","수확/추수/수확기","가을 농사","Farmers are busy during the harvest.","추수철에는 농민들이 바빠요.",""],["3","자연","동사","수확하다/거두다/따다","익은 작물을 거둘 때","We harvest apples in September.","우리는 9월에 사과를 수확해요.",""]]
-3	자연	명사	hay	건초	heɪ
-3	자연	명사	weed	잡초	wid
-3	자연	명사	moss	이끼	mɔs
-3	자연	명사	pine	소나무	paɪn
-3	자연	명사	oak	참나무	oʊk
-3	자연	명사	maple	단풍나무	ˈmeɪpəl
-3	자연	명사	bamboo	대나무	bæmˈbu
-3	자연	명사	cactus	선인장	ˈkæktəs
-3	자연	명사	blossom	꽃/꽃이 핌	ˈblɑsəm
-3	자연	명사	petal	꽃잎	ˈpɛtəl
-3	자연	명사	stem	줄기	stɛm
+3	자연	명사	hay	건초	heɪ		The farmer stacked the hay inside the barn.	농부가 헛간 안에 건초를 쌓았어요.
+3	자연	명사	weed	잡초	wid		I pulled a weed from between the paving stones.	보도블록 사이에 난 잡초를 하나 뽑았어요.
+3	자연	명사	moss	이끼	mɔs		Soft green moss grew on the rocks.	바위에 부드러운 초록 이끼가 자라 있었어요.
+3	자연	명사	pine	소나무	paɪn		I love the smell of pine trees after it rains.	비가 내린 뒤의 소나무 냄새가 좋아요.
+3	자연	명사	oak	참나무	oʊk		We hung a swing from an old oak tree.	오래된 참나무에 그네를 매달았어요.
+3	자연	명사	maple	단풍나무	ˈmeɪpəl		A red maple leaf fell into my lap.	붉은 단풍잎 한 장이 제 무릎 위로 떨어졌어요.
+3	자연	명사	bamboo	대나무	bæmˈbu		My aunt grows bamboo along the fence.	이모는 울타리를 따라 대나무를 기르세요.
+3	자연	명사	cactus	선인장	ˈkæktəs		My windowsill is crowded with little cacti.	우리 집 창턱은 작은 선인장들로 가득해요.	cactus의 복수형은 cacti 또는 cactuses예요.
+3	자연	명사	blossom	꽃/꽃이 핌	ˈblɑsəm		The apple trees are in full blossom.	사과나무에 꽃이 활짝 피었어요.	꽃이 한창 피어 있는 상태를 in full blossom이라고 해요.
+3	자연	명사	petal	꽃잎	ˈpɛtəl		A rose petal landed in my tea.	장미 꽃잎 한 장이 찻잔에 내려앉았어요.
+3	자연	명사	stem	줄기	stɛm		Every flower in the vase had a long stem.	꽃병에 꽂아 둔 꽃은 모두 줄기가 길었어요.
 3	자연	명사	bark	나무껍질/껍질/수피	bɑɹk	[["3","자연","명사","나무껍질/껍질/수피","나무의 겉면","This tree has smooth bark.","이 나무는 껍질이 매끈해요.",""],["3","자연","동사","짖다/짖어대다","개가 내는 소리","Our dogs bark at strangers.","우리 개들은 낯선 사람을 보면 짖어요.",""]]
-3	자연	명사	orchard	과수원	ˈɔɹtʃɚd
-3	자연	명사	lawn	잔디밭	lɔn
-3	자연	명사	greenhouse	온실	ˈɡɹinˌhaʊs
-3	자연	명사	agriculture	농업	ˈæɡɹɪˌkʌltʃɚ
+3	자연	명사	orchard	과수원	ˈɔɹtʃɚd		We picked peaches at a nearby orchard.	우리는 근처 과수원에서 복숭아를 땄어요.
+3	자연	명사	lawn	잔디밭	lɔn		Someone left a red ball on our front lawn.	누군가 우리 집 앞 잔디밭에 빨간 공을 두고 갔어요.
+3	자연	명사	greenhouse	온실	ˈɡɹinˌhaʊs		We grow tomatoes in a small greenhouse.	작은 온실에서 토마토를 키워요.
+3	자연	명사	agriculture	농업	ˈæɡɹɪˌkʌltʃɚ		My cousin studies agriculture at a local college.	사촌은 지역 대학에서 농업을 공부해요.
 3	자연	명사	log	통나무	lɔɡ	[["3","자연","명사","통나무","잘라 낸 나무토막","We sat on a log by the fire.","우리는 불 옆에 있는 통나무에 앉았어요.",""],["3","기술/직장","동사","기록하다/일지에 적다","작업 시간이나 이동 거리","Please log your hours each day.","매일 일한 시간을 기록해 주세요.",""],["3","기술","명사","일지/기록/로그","시스템에 남은 내역","I checked the error log.","오류 기록을 확인했어요.",""]]
-3	자연	명사	rubber	고무	ˈɹʌbɚ
-3	자연	동사	reuse	재사용하다/다시 쓰다	ɹiˈjus
-3	자연	동사	cause	일으키다/초래하다	kɑz
-3	자연	동사	remain	남다	ɹɪˈmeɪn
-3	자연	동사	exist	존재하다	ɪɡˈzɪst
-3	자연	동사	vary	달라지다/다양하다	ˈvɛɹi
-3	자연	동사	float	뜨다/떠다니다	floʊt
-3	자연	동사	crash	충돌하다/부딪치다	kɹæʃ
+3	자연	명사	rubber	고무	ˈɹʌbɚ		The soles of these boots are made of rubber.	이 장화의 바닥은 고무로 되어 있어요.
+3	자연	동사	reuse	재사용하다/다시 쓰다	ɹiˈjus		We reuse glass jars to store spices.	우리는 유리병을 다시 써서 향신료를 보관해요.	같은 물건을 다시 쓰는 것은 reuse, 재료로 바꾸어 활용하는 것은 recycle이에요.
+3	자연	동사	cause	일으키다/초래하다	kɑz		Heavy rain can cause delays on this train line.	비가 많이 오면 이 노선의 열차가 늦어질 수 있어요.
+3	자연	동사	remain	남다	ɹɪˈmeɪn		A few patches of snow remain in the shade.	그늘에는 눈이 군데군데 남아 있어요.
+3	자연	동사	exist	존재하다	ɪɡˈzɪst		Do you think other planets like ours exist?	우리가 사는 곳과 비슷한 행성이 또 있다고 생각해요?
+3	자연	동사	vary	달라지다/다양하다	ˈvɛɹi		Trail conditions vary from season to season.	계절에 따라 등산로 상태가 달라져요.	vary from A to B로 무엇에 따라 달라지는지 나타낼 수 있어요.
+3	자연	동사	float	뜨다/떠다니다	floʊt		We watched the paper boats float down the stream.	우리는 종이배가 개울을 따라 떠내려가는 모습을 지켜봤어요.
+3	자연	동사	crash	충돌하다/부딪치다	kɹæʃ		We could hear waves crash against the rocks.	파도가 바위에 부딪치는 소리가 들렸어요.
 3	자연	동사	shelter	보호하다/막아 주다/지켜 주다	ˈʃɛltɚ	[["3","자연","동사","보호하다/막아 주다/지켜 주다","바람을 막을 때","The walls shelter the garden from the wind.","담이 바람으로부터 정원을 보호해 줘요.",""],["3","사회","명사","피난처/대피소/피할 곳/은신처","폭우가 쏟아질 때","We found shelter under a bridge.","다리 아래에서 비를 피할 곳을 찾았어요.",""]]
-3	자연	동사	observe	관찰하다	əbˈzɝv
+3	자연	동사	observe	관찰하다	əbˈzɝv		We used binoculars to observe the birds from a distance.	쌍안경으로 멀리서 새들을 관찰했어요.
 3	자연/사회	동사	attack	공격하다/공세를 펼치다	əˈtæk	[["3","자연/사회","동사","공격하다/공세를 펼치다","스포츠의 전술","Our team likes to attack from the wings.","우리 팀은 측면에서 공격하는 걸 좋아해요.",""],["3","사회","명사","공격/공세","경기 중 앞쪽 움직임","The team launched a quick attack.","팀이 빠르게 공격을 시작했어요.",""]]
-3	자연	동사	chase	쫓다/뒤쫓다	tʃeɪs
-3	자연	동사	trap	가두다/덫으로 잡다	tɹæp
-3	자연	동사	roar	으르렁거리다/포효하다	ɹɔɹ
-3	자연	동사	sting	쏘다	stɪŋ
-3	자연	동사	lay	알을 낳다	leɪ
-3	자연	동사	hatch	부화하다/알에서 나오다	hætʃ
-3	자연	동사	bloom	꽃이 피다	blum
-3	자연/사회	동사	gather	모으다/모이다	ˈɡæðɚ
-3	자연	형용사	environmental	환경의	ɪnˌvaɪɹənˈmɛntəl
-3	자연/사회	형용사	global	세계적인/지구의	ˈɡloʊbəl
-3	자연	형용사	solar	태양의	ˈsoʊlɚ
-3	자연	형용사	lunar	달의	ˈlunɚ
-3	자연	형용사	polar	극지의	ˈpoʊlɚ
-3	자연	형용사	tropical	열대의	ˈtɹɑpɪkəl
-3	자연	형용사	northern	북쪽의	ˈnɔɹðɚn
-3	자연	형용사	southern	남쪽의	ˈsʌðɚn
-3	자연	형용사	eastern	동쪽의	ˈistɚn
-3	자연	형용사	western	서쪽의	ˈwɛstɚn
-3	자연	형용사	coastal	해안의	ˈkoʊstəl
-3	자연	형용사	steep	가파른	stip
-3	자연	형용사	shallow	얕은	ˈʃæloʊ
-3	자연	형용사	rocky	바위가 많은	ˈɹɑki
-3	자연	형용사	sandy	모래로 된	ˈsændi
-3	자연	형용사	muddy	진흙투성이의	ˈmʌdi
-3	자연	형용사	icy	얼음으로 뒤덮인/얼음처럼 차가운	ˈaɪsi
-3	자연	형용사	humid	습한	ˈhjuməd
-3	자연	형용사	damp	축축한	dæmp
-3	자연	형용사	rough	거친	ɹʌf
-3	자연	형용사	silent	조용한	ˈsaɪlənt
-3	자연	형용사	pure	순수한/깨끗한	pjʊɹ
-3	자연	형용사	rare	희귀한/드문	ɹɛɹ
-3	자연	형용사	living	살아 있는	ˈlɪvɪŋ
-3	자연	형용사	endangered	멸종 위기에 처한	ɛnˈdeɪndʒɚd
-3	자연	형용사	extinct	멸종된	ɪkˈstɪŋkt
-3	자연	형용사	poisonous	독이 있는	ˈpɔɪzənəs
-3	자연/사회	형용사	powerful	강력한	ˈpaʊɚfəl
-3	자연	형용사	enormous	막대한/거대한	ɪˈnɔɹməs
-3	자연	형용사	tiny	아주 작은	ˈtaɪni
-3	자연	형용사	wooden	나무로 된	ˈwʊdən
+3	자연	동사	chase	쫓다/뒤쫓다	tʃeɪs		Our dog loves to chase falling leaves.	우리 개는 떨어지는 나뭇잎을 쫓아다니는 걸 좋아해요.
+3	자연	동사	trap	가두다/덫으로 잡다	tɹæp		The thick curtains trap warm air inside the room.	두꺼운 커튼이 따뜻한 공기를 방 안에 가둬요.
+3	자연	동사	roar	으르렁거리다/포효하다	ɹɔɹ		Everyone went quiet when we heard the lion roar.	사자의 포효 소리가 들리자 모두 조용해졌어요.
+3	자연	동사	sting	쏘다	stɪŋ		A bee stung me on the ankle.	벌이 제 발목을 쏘았어요.	sting의 과거형과 과거분사형은 모두 stung이에요.
+3	자연	동사	lay	알을 낳다	leɪ		Where do these turtles lay their eggs?	이 거북이들은 어디에 알을 낳나요?	lay eggs는 알을 낳는다는 뜻이에요. 과거형은 laid예요.
+3	자연	동사	hatch	부화하다/알에서 나오다	hætʃ		We were lucky enough to see a chick hatch.	운 좋게 병아리가 알에서 나오는 모습을 봤어요.
+3	자연	동사	bloom	꽃이 피다	blum		When do the pink roses usually bloom?	분홍 장미는 보통 언제 꽃이 피나요?
+3	자연/사회	동사	gather	모으다/모이다	ˈɡæðɚ		Let's gather some sticks for the campfire.	모닥불을 피울 나뭇가지를 좀 모으자.
+3	자연	형용사	environmental	환경의	ɪnˌvaɪɹənˈmɛntəl		The class discussed the environmental impact of fast fashion.	수업 시간에 패스트 패션이 환경에 미치는 영향을 토론했어요.
+3	자연/사회	형용사	global	세계적인/지구의	ˈɡloʊbəl		The students compared local and global weather patterns.	학생들은 지역과 전 세계의 날씨 양상을 비교했어요.
+3	자연	형용사	solar	태양의	ˈsoʊlɚ		There are solar panels on the roof of our library.	우리 도서관 지붕에는 태양광 패널이 있어요.
+3	자연	형용사	lunar	달의	ˈlunɚ		We watched a lunar eclipse from our balcony.	발코니에서 월식을 봤어요.	달이 가려지는 월식은 lunar eclipse, 해가 가려지는 일식은 solar eclipse예요.
+3	자연	형용사	polar	극지의	ˈpoʊlɚ		The photographer spent a year in the polar regions.	그 사진작가는 극지방에서 1년을 보냈어요.
+3	자연	형용사	tropical	열대의	ˈtɹɑpɪkəl		We listened to the sounds of a tropical rainforest.	우리는 열대 우림에서 나는 소리를 들었어요.
+3	자연	형용사	northern	북쪽의	ˈnɔɹðɚn		The northern hills are greener than the southern plains.	북쪽 언덕은 남쪽 평야보다 더 푸르러요.
+3	자연	형용사	southern	남쪽의	ˈsʌðɚn		The northern hills are greener than the southern plains.	북쪽 언덕은 남쪽 평야보다 더 푸르러요.
+3	자연	형용사	eastern	동쪽의	ˈistɚn		Our tent was on the eastern shore of the lake.	우리 텐트는 호수 동쪽 기슭에 있었어요.
+3	자연	형용사	western	서쪽의	ˈwɛstɚn		Dark clouds gathered over the western mountains.	서쪽 산 위로 먹구름이 몰려들었어요.
+3	자연	형용사	coastal	해안의	ˈkoʊstəl		I grew up in a small coastal town.	저는 바닷가의 작은 마을에서 자랐어요.
+3	자연	형용사	steep	가파른	stip		We pushed our bikes up the steep slope.	우리는 가파른 비탈을 따라 자전거를 끌고 올라갔어요.
+3	자연	형용사	shallow	얕은	ˈʃæloʊ		My daughter counted five starfish in the shallow water.	딸아이가 얕은 물속에서 불가사리 다섯 마리를 세었어요.
+3	자연	형용사	rocky	바위가 많은	ˈɹɑki		The train follows the rocky coastline for miles.	열차는 바위가 많은 해안선을 따라 한참을 달려요.
+3	자연	형용사	sandy	모래로 된	ˈsændi		The trail ends at a long sandy beach.	이 길을 따라 끝까지 가면 긴 모래사장이 나와요.
+3	자연	형용사	muddy	진흙투성이의	ˈmʌdi		Whose muddy footprints are these?	진흙이 묻은 이 발자국은 누구 거예요?
+3	자연	형용사	icy	얼음으로 뒤덮인/얼음처럼 차가운	ˈaɪsi		The front steps were icy this morning.	오늘 아침 현관 계단이 얼어 있었어요.
+3	자연	형용사	humid	습한	ˈhjuməd		It's too humid for the towels to dry outside.	밖이 너무 습해서 수건이 마르지 않아요.
+3	자연	형용사	damp	축축한	dæmp		My socks are still damp from the rain.	비에 젖은 양말이 아직 축축해요.	공기 중에 습기가 많을 때는 humid, 물건이 살짝 젖은 상태는 damp라고 해요.
+3	자연	형용사	rough	거친	ɹʌf		The sea was too rough for a boat trip.	바다가 너무 거칠어서 배를 타고 나갈 수 없었어요.
+3	자연	형용사	silent	조용한	ˈsaɪlənt		For a moment, the whole forest was silent.	잠시 온 숲이 고요했어요.
+3	자연	형용사	pure	순수한/깨끗한	pjʊɹ		My grandmother gave me a ring made of pure gold.	할머니가 순금으로 만든 반지를 주셨어요.
+3	자연	형용사	rare	희귀한/드문	ɹɛɹ		It's rare to see snow here in April.	이곳에서 4월에 눈을 보기는 드물어요.
+3	자연	형용사	living	살아 있는	ˈlɪvɪŋ		The class made a list of living things in the pond.	우리 반은 연못에 사는 생물 목록을 만들었어요.
+3	자연	형용사	endangered	멸종 위기에 처한	ɛnˈdeɪndʒɚd		The park is home to several endangered species.	이 공원에는 여러 멸종 위기종이 살아요.
+3	자연	형용사	extinct	멸종된	ɪkˈstɪŋkt		When did this animal become extinct?	이 동물은 언제 멸종했나요?	종이 완전히 사라진 상태는 extinct, 사라질 위험에 처한 상태는 endangered라고 해요.
+3	자연	형용사	poisonous	독이 있는	ˈpɔɪzənəs		We learned about poisonous plants in class.	수업 시간에 독이 있는 식물에 대해 배웠어요.
+3	자연/사회	형용사	powerful	강력한	ˈpaʊɚfəl		Powerful waves shook the little boat.	강한 파도에 작은 배가 흔들렸어요.
+3	자연	형용사	enormous	막대한/거대한	ɪˈnɔɹməs		An enormous tree stood in the middle of the field.	들판 한가운데 거대한 나무 한 그루가 서 있었어요.
+3	자연	형용사	tiny	아주 작은	ˈtaɪni		A tiny diamond sparkled in the ring.	반지에 박힌 작은 다이아몬드가 반짝였어요.
+3	자연	형용사	wooden	나무로 된	ˈwʊdən		My brother painted the wooden fence white.	동생이 나무 울타리에 흰색 페인트를 칠했어요.
 1	사회	명사	king	왕/임금	kɪŋ		The king and queen waved from the balcony.	왕과 왕비가 발코니에서 손을 흔들었어요.
 1	사회	명사	queen	여왕/왕비	kwin		The king and queen waved from the balcony.	왕과 왕비가 발코니에서 손을 흔들었어요.
 1	사회	명사	prince	왕자	pɹɪns		The prince and the princess lived in a castle.	왕자와 공주는 성에 살았어요.
@@ -4376,7 +4376,7 @@
 2	여행	형용사	folk	민속의/전통의	foʊk		They taught us a local folk dance.	그분들이 그 지역의 민속춤을 가르쳐 줬어요.	오래전부터 사람들에게 전해진 음악이나 춤 앞에 써요.	a folk song 민요
 2	여행	형용사	Italian	이탈리아의/이탈리아식의	ˌɪˈtæljən		We found a small Italian restaurant.	이탈리아 음식점을 하나 찾았는데 아담했어요.	나라 이름에서 나온 형용사는 첫 글자를 대문자로 써요.
 2	여행	형용사	double	두 사람용의/2인용의/더블의	ˈdʌbəl	[["2","여행","형용사","두 사람용의/2인용의/더블의","호텔에서 침대 크기를 설명할 때","We need a room with a double bed.","더블 침대가 있는 방이 필요해요.",""],["2","음식/일상","형용사","두 배의/두 배인","평소와 비교한 양","Use double the usual amount of water.","물을 평소의 두 배로 쓰세요.",""],["3","일상","형용사","이중의/두 겹의","겹친 층을 설명할 때","The box has a double layer of paper.","상자에는 종이가 두 겹으로 덧대어져 있어요.",""],["3","직장/사회","동사","두 배가 되다/두 배로 늘다/두 배로 늘리다","수치가 크게 늘어난 경우","The number of orders doubled in May.","5월에는 주문량이 두 배로 늘었어요.",""]]
-3	자연	형용사	marine	바다의/해양의	mɚˈin
+3	자연	형용사	marine	바다의/해양의	mɚˈin		Can you name the marine creature in this photo?	이 사진 속 바다 생물의 이름을 말할 수 있나요?
 2	감정	형용사	uneasy	불안한/마음이 편치 않은	əˈnizi		I felt uneasy about the sudden change.	갑작스러운 변화에 마음이 편치 않았어요.	무엇 때문에 불안한지 about 뒤에 말해요.
 2	감정	형용사	helpless	무력한/어찌할 수 없는	ˈhɛlpləs		I felt helpless when my friend started to cry.	친구가 울기 시작하자 어떻게 도와야 할지 몰라 무력감을 느꼈어요.	도와주고 싶지만 할 수 있는 게 없는 기분을 표현해요.
 2	감정	형용사	apologetic	미안해하는/사과하는	əˌpɑləˈdʒɛtɪk		She sounded apologetic on the phone.	통화할 때 그녀는 미안해하는 것 같았어요.	목소리에서 느껴지는 감정을 sound 뒤에 형용사로 이어요.
@@ -4391,10 +4391,10 @@
 2	자연	형용사	breezy	산들바람이 부는	ˈbɹizi		It was a lovely, breezy afternoon.	기분 좋게 산들바람이 부는 오후였어요.	기분 좋게 바람이 부는 날에 쓸 수 있어요.
 2	자연	형용사	frosty	서리가 내린/싸늘한	ˈfɹɔsti		The grass was white on that frosty morning.	서리가 내린 그 아침엔 잔디가 하얬어요.	아침 풍경이나 유리창에 서리가 낀 모습을 표현해요.
 2	자연	형용사	overcast	흐린/구름이 잔뜩 낀	ˈoʊvɚˌkæst		The sky is overcast, but it's still warm.	하늘에 구름이 잔뜩 꼈지만 여전히 따뜻해요.	하늘 대부분이 구름에 가려진 상태를 말해요.
-3	자연	형용사	muggy	후텁지근한/무더운	ˈmʌɡi
-3	자연	형용사	sweltering	푹푹 찌는/몹시 더운	ˈswɛltɚɪŋ
-3	자연	형용사	hazy	안개가 낀/흐릿한/뿌연	ˈheɪzi
-3	자연	형용사	unsettled	변덕스러운/불안정한	ənˈsɛtəld
+3	자연	형용사	muggy	후텁지근한/무더운	ˈmʌɡi		It was a muggy night, so we left the fan on.	후텁지근한 밤이라 선풍기를 켜 뒀어요.	덥고 습해서 불쾌할 때 쓰는 말이에요.
+3	자연	형용사	sweltering	푹푹 찌는/몹시 더운	ˈswɛltɚɪŋ		We stood in line for ice cream in the sweltering heat.	찌는 듯한 더위에 아이스크림을 사려고 줄을 섰어요.
+3	자연	형용사	hazy	안개가 낀/흐릿한/뿌연	ˈheɪzi		The mountains were barely visible in the hazy afternoon light.	오후 햇살에 주변이 뿌옇게 보여 산이 겨우 눈에 들어왔어요.
+3	자연	형용사	unsettled	변덕스러운/불안정한	ənˈsɛtəld		The weather looks unsettled for the rest of the week.	이번 주 남은 기간에는 날씨가 변덕스러울 것 같아요.
 2	건강	명사	workout	운동/운동 시간	ˈwɝˌkaʊt		I listen to music during my workout.	운동하는 동안 음악을 들어요.	운동 한 차례를 뜻하는 명사예요. 운동하다는 work out으로 띄어 써요.
 2	건강	명사	jaw	턱/아래턱	dʒɔ		My jaw hurts when I chew.	씹을 때 턱이 아파요.	입을 벌리거나 씹을 때 움직이는 턱을 말해요.
 2	건강	명사	cramp	경련/쥐	kɹæmp		I got a cramp in my leg.	다리에 쥐가 났어요.	어디에 쥐가 났는지 in 뒤에 말해요.
@@ -5226,7 +5226,7 @@
 2	취미	명사	kayak	카약	ˈkaɪæk		We rented a kayak for an hour.	우리는 한 시간 동안 카약을 빌렸어요.	배를 빌린 시간은 for 뒤에 말해요.	go kayaking 카약을 타러 가다
 2	취미	명사	canoe	카누	kəˈnu		We took a canoe across the lake.	카누를 타고 호수를 건넜어요.	한쪽에서 건너편으로 이동할 때 across를 써요.
 1	취미	동사	jog	가볍게 뛰다/조깅하다	dʒɑɡ		I jog to that bench and back.	저 벤치까지 가볍게 뛰었다가 돌아와요.
-3	자연	형용사	sunlit	햇빛이 비치는/햇살 가득한	ˈsʌnˌlɪt
+3	자연	형용사	sunlit	햇빛이 비치는/햇살 가득한	ˈsʌnˌlɪt		We ate breakfast in a sunlit corner of the kitchen.	햇살이 비치는 주방 한쪽에서 아침을 먹었어요.
 2	일상	동사	surround	둘러싸다/에워싸다	sɚˈaʊnd		Tall trees surround the old house.	키 큰 나무들이 오래된 집을 둘러싸고 있어요.	집을 주어로 쓰면 The house is surrounded by tall trees라고 해요.
 3	여행	동사	roam	돌아다니다/이리저리 걷다	ɹoʊm		We roamed the city for hours without a map.	우리는 지도도 없이 몇 시간 동안 도시 곳곳을 돌아다녔어요.	이곳저곳 자유롭게 돌아다니는 모습을 표현해요.
 4	학교	형용사	learned	학식이 깊은/박식한	ˈlɝnɪd

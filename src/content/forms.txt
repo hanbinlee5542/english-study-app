@@ -206,6 +206,14 @@ stir stirs stirred stirring
 program programs programmed programming
 panic panics panicked panicking
 @noun
+# 단복수 동형인 명사는 기본형만 적어 잘못된 -s 추론을 막는다.
+sheep
+moose
+deer
+hoof hooves hoofs
+buffalo buffaloes buffalos
+cactus cacti cactuses
+volcano volcanoes volcanos
 status statuses
 alumnus alumni
 appendix appendices appendixes

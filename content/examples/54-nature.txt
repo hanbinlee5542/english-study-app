@@ -1,0 +1,145 @@
+skyline|We could see the city skyline from the ferry.|여객선에서 도시의 스카이라인이 보였어요.|건물이나 산 등이 하늘을 배경으로 그리는 선을 가리켜요.
+horizon|A sail appeared on the horizon.|수평선에 돛 하나가 나타났어요.|하늘과 땅이나 바다가 맞닿아 보이는 선은 horizon이에요.
+dawn dusk|We left at dawn and reached the cabin at dusk.|우리는 동틀 무렵에 출발해 해 질 무렵에 오두막에 도착했어요.|새벽과 해 질 무렵을 말할 때 둘 다 앞에 at을 써요.
+sunbeam|A single sunbeam fell across my pillow.|햇살 한 줄기가 베개 위로 비쳤어요.
+breeze|A gentle breeze moved the curtains.|부드러운 산들바람에 커튼이 살짝 움직였어요.
+mist|By noon the mist had lifted from the valley.|정오가 되자 골짜기를 덮던 옅은 안개가 걷혔어요.|안개가 걷힌다고 말할 때 lift를 쓸 수 있어요.
+frost|There was frost on the car windows this morning.|오늘 아침 차 창문에 서리가 끼었어요.
+hail|We heard hail hitting the metal roof.|우박이 양철 지붕을 두드리는 소리가 났어요.
+raindrop|I felt the first raindrop on my nose.|코끝에 첫 빗방울이 떨어지는 게 느껴졌어요.
+rainfall|The chart shows the monthly rainfall in our town.|이 도표는 우리 동네의 월별 강우량을 보여 줘요.
+snowfall|The first snowfall of the year came early.|올해는 첫눈이 일찍 내렸어요.
+thunderstorm|A thunderstorm woke me up in the middle of the night.|한밤중에 천둥 번개를 동반한 폭우 때문에 잠이 깼어요.
+hurricane|The hotel reopened a month after the hurricane.|호텔은 허리케인이 지나간 지 한 달 뒤에 다시 문을 열었어요.
+tornado|We saw a video of a tornado crossing a field.|토네이도가 들판을 가로지르는 영상을 봤어요.
+typhoon|Our flight was canceled because of the typhoon.|태풍 때문에 비행기가 결항됐어요.
+drought|It was the longest drought my grandfather could remember.|할아버지가 기억하는 한 가장 긴 가뭄이었어요.
+disaster|Families worked together to rebuild after the disaster.|재난이 지나간 뒤 여러 가족이 힘을 모아 마을을 다시 일으켰어요.
+volcano|You can see the top of the volcano from here.|여기서 화산 꼭대기가 보여요.
+wildfire|Smoke from a nearby wildfire turned the sky orange.|근처에서 난 산불 연기에 하늘이 주황빛으로 물들었어요.
+landslide|A landslide blocked the road to the village.|산사태로 마을로 가는 길이 막혔어요.
+rainforest tropical|We listened to the sounds of a tropical rainforest.|우리는 열대 우림에서 나는 소리를 들었어요.
+coastline rocky|The train follows the rocky coastline for miles.|열차는 바위가 많은 해안선을 따라 한참을 달려요.
+peak|The highest peak was still covered in snow.|가장 높은 봉우리는 아직도 눈으로 덮여 있었어요.
+slope steep|We pushed our bikes up the steep slope.|우리는 가파른 비탈을 따라 자전거를 끌고 올라갔어요.
+mountaintop|Clouds hid the mountaintop from view.|구름 때문에 산꼭대기가 보이지 않았어요.
+meadow|We crossed a meadow full of yellow flowers.|노란 꽃이 가득한 풀밭을 가로질렀어요.
+bay|Fishing boats were returning to the bay.|어선들이 만으로 돌아오고 있었어요.
+tide|We walked along the beach at low tide.|썰물 때 해변을 따라 걸었어요.|바닷물 높이가 가장 낮을 때는 low tide, 가장 높을 때는 high tide라고 해요.
+depth|The pool's depth is marked on the wall.|수영장 벽에 수심이 표시돼 있어요.
+width length|Write down the length and width of the table.|탁자의 길이와 너비를 적어 주세요.
+edge|We sat at the edge of the lake.|우리는 호숫가에 앉았어요.
+hole|The rabbit disappeared into a hole in the ground.|토끼는 땅에 난 구멍 속으로 사라졌어요.
+waterway|We explored a narrow waterway by canoe.|카누를 타고 좁은 물길을 따라가 봤어요.
+fence wooden|My brother painted the wooden fence white.|동생이 나무 울타리에 흰색 페인트를 칠했어요.
+ranch|I spent a summer on my aunt's ranch.|어느 해 여름을 이모네 목장에서 보냈어요.|목장이나 농장을 생활의 터전으로 말할 때는 on a ranch, on a farm이라고 해요.
+pathway|A stone pathway leads to the pond.|돌로 된 작은 길이 연못까지 이어져요.
+footprint:footprints muddy|Whose muddy footprints are these?|진흙이 묻은 이 발자국은 누구 거예요?
+clay|The kids made little bowls out of clay.|아이들이 찰흙으로 작은 그릇을 만들었어요.
+coal|The museum has an old engine that ran on coal.|박물관에는 석탄으로 움직이던 옛날 엔진이 있어요.
+gasoline|The car ran out of gasoline just outside town.|마을을 막 벗어난 곳에서 차에 휘발유가 떨어졌어요.|미국에서는 일상 대화에서 gasoline을 흔히 gas로 줄여요.|a gas station 주유소
+iron|That gate is made of iron.|저 문은 철로 만들어졌어요.
+copper|My grandfather used to collect old copper coins.|할아버지는 오래된 구리 동전을 모으시곤 했어요.
+diamond tiny|A tiny diamond sparkled in the ring.|반지에 박힌 작은 다이아몬드가 반짝였어요.
+mineral|Can you identify this mineral by its color?|색깔만 보고 이게 무슨 광물인지 알 수 있어요?
+carbon|We calculated the carbon footprint of our trip.|우리 여행으로 생긴 탄소 발자국을 계산했어요.|carbon footprint는 어떤 활동과 관련해 배출된 온실가스의 양을 뜻해요.
+atmosphere|In science class we drew the layers of Earth's atmosphere.|과학 시간에 지구의 대기층을 그렸어요.
+universe|My son is full of questions about the universe.|아들은 우주에 관해 궁금한 게 무척 많아요.
+galaxy|The picture shows a distant galaxy shaped like a spiral.|사진에는 소용돌이 모양의 멀리 있는 은하가 보여요.
+orbit satellite|The rocket carried a satellite into orbit.|로켓이 인공위성을 궤도에 올려 보냈어요.|궤도로 진입하는 것은 into orbit, 이미 궤도를 돌고 있는 것은 in orbit으로 표현해요.
+gravity|We watched a short video about gravity on the moon.|달의 중력에 관한 짧은 영상을 봤어요.
+species endangered|The park is home to several endangered species.|이 공원에는 여러 멸종 위기종이 살아요.|species는 단수와 복수의 형태가 같아요. 한 종은 one species예요.
+creature marine|Can you name the marine creature in this photo?|이 사진 속 바다 생물의 이름을 말할 수 있나요?
+mammal reptile|How can you tell a mammal from a reptile?|포유류와 파충류를 어떻게 구별할 수 있을까요?|tell A from B는 두 대상을 구별한다는 뜻이에요.
+human|The robot waved just like a human.|로봇이 꼭 사람처럼 손을 흔들었어요.
+ape|My little sister drew an ape with very long arms.|여동생은 팔이 아주 긴 유인원을 그렸어요.
+chimpanzee|A young chimpanzee was playing with a stick.|어린 침팬지가 막대기를 가지고 놀고 있었어요.
+leopard cheetah|Can you tell a leopard and a cheetah apart?|표범과 치타를 구별할 수 있나요?
+buffalo herd|A herd of buffalo crossed the road in front of us.|들소 한 무리가 우리 앞에서 길을 건넜어요.|여러 마리를 가리킬 때 buffalo 그대로 쓰거나 buffaloes나 buffalos로 써요.
+raccoon|A raccoon knocked over our trash can last night.|어젯밤 라쿤 한 마리가 우리 집 쓰레기통을 넘어뜨렸어요.
+koala|The koala slept high up in a tree.|코알라는 나무 위 높은 곳에서 잠을 잤어요.
+otter|An otter floated on its back in the water.|수달이 등을 대고 물에 둥둥 떠 있었어요.
+beaver|We saw a beaver dragging a branch across the stream.|비버가 나뭇가지를 끌고 개울을 건너는 모습을 봤어요.
+moose|Two moose stood at the edge of the forest.|무스 두 마리가 숲 가장자리에 서 있었어요.|한 마리든 여러 마리든 moose로 써요.
+hare|A hare raced across the snowy field.|산토끼 한 마리가 눈 덮인 들판을 달려갔어요.
+hedgehog|The hedgehog curled up into a ball.|고슴도치가 몸을 공처럼 동그랗게 말았어요.
+rhino|The guide pointed out a rhino in the distance.|안내원이 멀리 있는 코뿔소를 가리켰어요.|rhinoceros를 줄여서 rhino라고도 해요.
+alligator|We spotted an alligator near the riverbank.|우리는 강가에서 악어를 발견했어요.
+lizard|A green lizard was resting on a warm rock.|초록색 도마뱀이 따뜻한 바위 위에서 쉬고 있었어요.
+toad|There was a toad under the flowerpot.|화분 밑에 두꺼비 한 마리가 있었어요.
+eel|I ordered grilled eel with rice.|장어구이와 밥을 주문했어요.
+squid|The squid disappeared in a cloud of ink.|오징어가 먹물 속으로 사라졌어요.
+lobster claw|The lobster raised one large claw.|바닷가재가 큰 집게발 하나를 들어 올렸어요.
+coral|We could see colorful coral through the glass bottom of the boat.|유리로 된 배 바닥 너머로 알록달록한 산호가 보였어요.
+starfish shallow|My daughter counted five starfish in the shallow water.|딸아이가 얕은 물속에서 불가사리 다섯 마리를 세었어요.|복수형도 starfish로 쓸 수 있어요. starfishes라는 형태도 있어요.
+fin|A gray fin broke the surface of the water.|회색 지느러미가 수면 위로 솟았어요.
+beak|The bird held a twig in its beak.|새가 부리에 잔가지를 물고 있었어요.
+hoof|The horse lifted one hoof at a time.|말이 발굽을 하나씩 들어 올렸어요.|여러 개일 때 hooves와 hoofs를 모두 쓸 수 있어요.
+honeybee|A honeybee landed on my sleeve.|꿀벌 한 마리가 제 소매에 내려앉았어요.
+beetle|I found a shiny green beetle in the garden.|정원에서 초록빛이 반짝이는 딱정벌레를 발견했어요.
+dragonfly|A dragonfly hovered above the pond.|잠자리 한 마리가 연못 위에서 제자리비행을 했어요.
+ladybug|My niece counted the spots on a ladybug.|조카가 무당벌레의 점을 세었어요.
+caterpillar|The caterpillar ate a hole in the leaf.|애벌레가 잎을 갉아 먹어 구멍이 났어요.
+web|Drops of rain hung from the spider's web.|거미줄에 빗방울이 맺혀 있었어요.
+flock|A flock of birds flew over the stadium.|새 떼가 경기장 위를 날아갔어요.|새나 양의 무리 앞에는 a flock of를 써요. 소 무리는 a herd of cattle이라고 해요.
+farmland|From the train, we could see miles of farmland.|기차에서 끝없이 펼쳐진 농지가 보였어요.
+crop|Rice is the main crop in this valley.|이 골짜기의 주요 농작물은 벼예요.
+hay|The farmer stacked the hay inside the barn.|농부가 헛간 안에 건초를 쌓았어요.
+weed|I pulled a weed from between the paving stones.|보도블록 사이에 난 잡초를 하나 뽑았어요.
+moss|Soft green moss grew on the rocks.|바위에 부드러운 초록 이끼가 자라 있었어요.
+pine|I love the smell of pine trees after it rains.|비가 내린 뒤의 소나무 냄새가 좋아요.
+oak|We hung a swing from an old oak tree.|오래된 참나무에 그네를 매달았어요.
+maple|A red maple leaf fell into my lap.|붉은 단풍잎 한 장이 제 무릎 위로 떨어졌어요.
+bamboo|My aunt grows bamboo along the fence.|이모는 울타리를 따라 대나무를 기르세요.
+cactus:cacti|My windowsill is crowded with little cacti.|우리 집 창턱은 작은 선인장들로 가득해요.|cactus의 복수형은 cacti 또는 cactuses예요.
+blossom|The apple trees are in full blossom.|사과나무에 꽃이 활짝 피었어요.|꽃이 한창 피어 있는 상태를 in full blossom이라고 해요.
+petal|A rose petal landed in my tea.|장미 꽃잎 한 장이 찻잔에 내려앉았어요.
+stem|Every flower in the vase had a long stem.|꽃병에 꽂아 둔 꽃은 모두 줄기가 길었어요.
+orchard|We picked peaches at a nearby orchard.|우리는 근처 과수원에서 복숭아를 땄어요.
+lawn|Someone left a red ball on our front lawn.|누군가 우리 집 앞 잔디밭에 빨간 공을 두고 갔어요.
+greenhouse|We grow tomatoes in a small greenhouse.|작은 온실에서 토마토를 키워요.
+agriculture|My cousin studies agriculture at a local college.|사촌은 지역 대학에서 농업을 공부해요.
+rubber|The soles of these boots are made of rubber.|이 장화의 바닥은 고무로 되어 있어요.
+reuse|We reuse glass jars to store spices.|우리는 유리병을 다시 써서 향신료를 보관해요.|같은 물건을 다시 쓰는 것은 reuse, 재료로 바꾸어 활용하는 것은 recycle이에요.
+cause|Heavy rain can cause delays on this train line.|비가 많이 오면 이 노선의 열차가 늦어질 수 있어요.
+remain|A few patches of snow remain in the shade.|그늘에는 눈이 군데군데 남아 있어요.
+exist|Do you think other planets like ours exist?|우리가 사는 곳과 비슷한 행성이 또 있다고 생각해요?
+vary|Trail conditions vary from season to season.|계절에 따라 등산로 상태가 달라져요.|vary from A to B로 무엇에 따라 달라지는지 나타낼 수 있어요.
+float|We watched the paper boats float down the stream.|우리는 종이배가 개울을 따라 떠내려가는 모습을 지켜봤어요.
+crash|We could hear waves crash against the rocks.|파도가 바위에 부딪치는 소리가 들렸어요.
+observe|We used binoculars to observe the birds from a distance.|쌍안경으로 멀리서 새들을 관찰했어요.
+chase|Our dog loves to chase falling leaves.|우리 개는 떨어지는 나뭇잎을 쫓아다니는 걸 좋아해요.
+trap|The thick curtains trap warm air inside the room.|두꺼운 커튼이 따뜻한 공기를 방 안에 가둬요.
+roar|Everyone went quiet when we heard the lion roar.|사자의 포효 소리가 들리자 모두 조용해졌어요.
+sting:stung|A bee stung me on the ankle.|벌이 제 발목을 쏘았어요.|sting의 과거형과 과거분사형은 모두 stung이에요.
+lay|Where do these turtles lay their eggs?|이 거북이들은 어디에 알을 낳나요?|lay eggs는 알을 낳는다는 뜻이에요. 과거형은 laid예요.
+hatch|We were lucky enough to see a chick hatch.|운 좋게 병아리가 알에서 나오는 모습을 봤어요.
+bloom|When do the pink roses usually bloom?|분홍 장미는 보통 언제 꽃이 피나요?
+gather|Let's gather some sticks for the campfire.|모닥불을 피울 나뭇가지를 좀 모으자.
+environmental|The class discussed the environmental impact of fast fashion.|수업 시간에 패스트 패션이 환경에 미치는 영향을 토론했어요.
+global|The students compared local and global weather patterns.|학생들은 지역과 전 세계의 날씨 양상을 비교했어요.
+solar|There are solar panels on the roof of our library.|우리 도서관 지붕에는 태양광 패널이 있어요.
+lunar|We watched a lunar eclipse from our balcony.|발코니에서 월식을 봤어요.|달이 가려지는 월식은 lunar eclipse, 해가 가려지는 일식은 solar eclipse예요.
+polar|The photographer spent a year in the polar regions.|그 사진작가는 극지방에서 1년을 보냈어요.
+northern southern|The northern hills are greener than the southern plains.|북쪽 언덕은 남쪽 평야보다 더 푸르러요.
+eastern|Our tent was on the eastern shore of the lake.|우리 텐트는 호수 동쪽 기슭에 있었어요.
+western|Dark clouds gathered over the western mountains.|서쪽 산 위로 먹구름이 몰려들었어요.
+coastal|I grew up in a small coastal town.|저는 바닷가의 작은 마을에서 자랐어요.
+sandy|The trail ends at a long sandy beach.|이 길을 따라 끝까지 가면 긴 모래사장이 나와요.
+icy|The front steps were icy this morning.|오늘 아침 현관 계단이 얼어 있었어요.
+humid|It's too humid for the towels to dry outside.|밖이 너무 습해서 수건이 마르지 않아요.
+damp|My socks are still damp from the rain.|비에 젖은 양말이 아직 축축해요.|공기 중에 습기가 많을 때는 humid, 물건이 살짝 젖은 상태는 damp라고 해요.
+rough|The sea was too rough for a boat trip.|바다가 너무 거칠어서 배를 타고 나갈 수 없었어요.
+silent|For a moment, the whole forest was silent.|잠시 온 숲이 고요했어요.
+pure|My grandmother gave me a ring made of pure gold.|할머니가 순금으로 만든 반지를 주셨어요.
+rare|It's rare to see snow here in April.|이곳에서 4월에 눈을 보기는 드물어요.
+living|The class made a list of living things in the pond.|우리 반은 연못에 사는 생물 목록을 만들었어요.
+extinct|When did this animal become extinct?|이 동물은 언제 멸종했나요?|종이 완전히 사라진 상태는 extinct, 사라질 위험에 처한 상태는 endangered라고 해요.
+poisonous|We learned about poisonous plants in class.|수업 시간에 독이 있는 식물에 대해 배웠어요.
+powerful|Powerful waves shook the little boat.|강한 파도에 작은 배가 흔들렸어요.
+enormous|An enormous tree stood in the middle of the field.|들판 한가운데 거대한 나무 한 그루가 서 있었어요.
+muggy|It was a muggy night, so we left the fan on.|후텁지근한 밤이라 선풍기를 켜 뒀어요.|덥고 습해서 불쾌할 때 쓰는 말이에요.
+sweltering|We stood in line for ice cream in the sweltering heat.|찌는 듯한 더위에 아이스크림을 사려고 줄을 섰어요.
+hazy|The mountains were barely visible in the hazy afternoon light.|오후 햇살에 주변이 뿌옇게 보여 산이 겨우 눈에 들어왔어요.
+unsettled|The weather looks unsettled for the rest of the week.|이번 주 남은 기간에는 날씨가 변덕스러울 것 같아요.
+sunlit|We ate breakfast in a sunlit corner of the kitchen.|햇살이 비치는 주방 한쪽에서 아침을 먹었어요.

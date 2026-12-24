@@ -105,7 +105,7 @@ zero|The score is two to zero.|점수는 2대 0이에요.
 six eight|I get up at six and leave at eight.|저는 여섯 시에 일어나서 여덟 시에 나가요.
 ten eleven|The store opens at ten, not eleven.|그 가게는 열한 시가 아니라 열 시에 열어요.
 grass cow|The cow is eating grass.|소가 풀을 먹고 있어요.
-pig sheep|We saw a pig and two sheep.|돼지 한 마리와 양 두 마리를 봤어요.
+sheep pig|We saw a pig and two sheep.|돼지 한 마리와 양 두 마리를 봤어요.|양 한 마리는 one sheep, 두 마리는 two sheep이에요.
 animal tiger|What animal has stripes like a tiger?|어떤 동물에게 호랑이 같은 줄무늬가 있나요?
 lion monkey|The monkey watched the lion from a tree.|원숭이는 나무 위에서 사자를 지켜봤어요.
 grandparent:grandparents|My grandparents live nearby.|조부모님은 근처에 사세요.|grandparent는 할아버지나 할머니 한 분을 가리켜요.

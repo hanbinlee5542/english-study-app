@@ -615,3 +615,45 @@ lyric lyrics
 bass:농어 bass
 @degree
 catchy catchier catchiest
+@verb
+sidestep sidesteps sidestepped sidestepping
+@noun
+runner-up runners-up
+sportsman sportsmen
+sportswoman sportswomen
+handball
+rugby
+boxing
+karate
+taekwondo
+judo
+climbing
+sailing
+rowing
+wrestling
+fencing
+diving
+archery
+weightlifting
+racing
+cheerleading
+snorkeling
+sledding
+ping-pong
+lacrosse
+skydiving
+mountaineering
+paragliding
+windsurfing
+curling
+snooker
+parkour
+sportsmanship
+footwork
+swimwear
+sportswear
+agility
+@degree
+keen keener keenest
+@verb
+bat bats batted batting

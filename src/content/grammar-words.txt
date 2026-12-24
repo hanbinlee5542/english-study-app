@@ -98,3 +98,7 @@ be동사|동사|be
 명사구|표현|sound_check box_office stage_fright opening_night standing_ovation theme_song special_effects
 동사구|표현|sell_out
 전치사|표현|on_stage
+명사구|표현|finish_line locker_room home_run free_throw personal_best scuba_diving martial_arts track_and_field training_session
+전치사|표현|in_the_lead in_shape
+동사구|표현|take_the_lead pass_the_baton
+구동사|표현|warm_up cool_down line_up

@@ -25,7 +25,6 @@ man young|A young man opened the door.|젊은 남자가 문을 열었어요.
 woman dog|The woman is walking her dog.|그 여자는 개를 산책시키고 있어요.
 child:children three|Three children are playing outside.|아이 셋이 밖에서 놀고 있어요.|child의 복수형은 children이에요.
 kid:kids|The kids are at home.|아이들은 집에 있어요.|일상 대화에서는 children 대신 kids를 자주 써요.
-name|How do you spell your name?|이름 철자가 어떻게 되세요?
 day nice|Have a nice day!|좋은 하루 보내세요!
 now|Do you have time now?|지금 시간 있어요?
 year new|I started a new job this year.|올해 새 일을 시작했어요.
@@ -37,7 +36,6 @@ month:months twelve|There are twelve months in a year.|일 년은 열두 달이�
 hour|I'll be back in an hour.|한 시간 후에 돌아올게요.|hour의 h는 소리가 나지 않아 앞에 an을 붙여요.
 minute:minutes five|Give me five minutes.|5분만 주세요.
 money some|I saved some money for the trip.|여행을 위해 돈을 조금 모았어요.
-draw|Draw a picture of your family.|가족 그림을 그려 보세요.
 big elephant|An elephant has big ears.|코끼리는 귀가 커요.
 good story|That's a good story.|좋은 이야기네요.
 bad food|The food smells bad.|음식에서 나쁜 냄새가 나요.
@@ -61,7 +59,7 @@ plane sky|Look at that plane in the sky!|하늘에 있는 저 비행기를 봐!
 road map|Find this road on the map.|지도에서 이 도로를 찾아봐요.
 hotel at|I'll meet you at the hotel.|호텔에서 만나요.
 song sing|Let's sing a song together.|함께 노래를 불러요.
-game movie|Shall we play a game or watch a movie?|게임을 할까요, 영화를 볼까요?
+movie|Shall we play a game or watch a movie?|게임을 할까요, 영화를 볼까요?
 cat|My first pet was a cat.|제 첫 반려동물은 고양이였어요.
 bird tree|There's a bird in the tree.|나무에 새가 한 마리 있어요.
 paint flower:flowers|I like to paint flowers.|저는 꽃 그림을 그리는 걸 좋아해요.

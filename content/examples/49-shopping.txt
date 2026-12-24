@@ -36,7 +36,6 @@ availability|Could you check availability at your other stores?|다른 매장에
 selection|The downtown store has a wider selection of shoes.|시내 매장은 신발 종류가 더 다양해요.
 assortment|We ordered an assortment of cookies for the meeting.|회의 때 먹을 쿠키를 여러 종류로 주문했어요.
 variety|This market offers a wide variety of fresh fruit.|이 시장에는 신선한 과일이 아주 다양하게 나와요.
-substitute|Is there a cheaper substitute for this part?|이 부품을 대신할 더 저렴한 제품이 있나요?
 imitation|At first I thought the necklace was an imitation.|처음에는 그 목걸이가 모조품인 줄 알았어요.
 knockoff|How can I tell if this bag is a knockoff?|이 가방이 가짜인지 어떻게 알 수 있나요?|일상 대화에서 유명 제품을 흉내 낸 물건을 가리켜요.
 replica|The gift shop sells a small replica of the statue.|기념품 가게에서 그 조각상을 작게 복제한 모형을 팔아요.
@@ -45,7 +44,6 @@ durability|I bought this backpack for its durability.|튼튼해서 이 배낭을
 lifespan|What's the average lifespan of this battery?|이 배터리의 평균 수명은 얼마나 돼요?
 dispute|I opened a dispute over a charge I didn't recognize.|제가 모르는 결제 건에 이의를 제기했어요.
 overpayment|When will you refund the overpayment?|더 낸 금액은 언제 돌려주시나요?
-penalty|Can I cancel the order without a penalty?|위약금 없이 주문을 취소할 수 있을까요?
 surcharge|Is there a surcharge for same-day delivery?|당일 배송을 받으려면 추가 요금이 있나요?
 pricing|How does the new pricing work?|새 요금 체계는 어떻게 되나요?|가격 하나를 가리키는 price와 달리 가격을 정하는 방식까지 포함할 수 있어요.
 affordability|We chose this model for its affordability.|가격이 부담스럽지 않아서 이 모델을 골랐어요.

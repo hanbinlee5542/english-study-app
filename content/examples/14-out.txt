@@ -41,7 +41,7 @@ vehicle:vehicles|Only small vehicles can enter this street.|작은 차량만 이
 wheel:wheels|This suitcase has four wheels.|이 여행 가방에는 바퀴가 네 개 달려 있어요.
 tire|We got a flat tire on the way home.|집에 가는 길에 타이어가 펑크 났어요.|flat은 여기서 공기가 빠진 상태를 말해요.|change a tire 타이어를 교체하다
 fuel|This car uses less fuel than our old one.|이 차는 전에 타던 차보다 연료를 덜 써요.
-highway lane|One lane of the highway is closed.|고속도로 한 차로가 통제됐어요.
+highway|One lane of the highway is closed.|고속도로 한 차로가 통제됐어요.
 parking|Is there free parking near the hotel?|호텔 근처에 무료로 주차할 곳이 있나요?
 crosswalk|The children waited at the crosswalk.|아이들은 횡단보도 앞에서 기다렸어요.
 sidewalk|The sidewalk is too narrow for a stroller.|인도가 유모차가 지나가기엔 너무 좁아요.

@@ -85,5 +85,4 @@ just|We just arrived.|우리 방금 도착했어요.
 also|She can also play the guitar.|그녀는 기타도 칠 수 있어요.
 away|We live far away from the city.|우리는 도시에서 멀리 떨어진 곳에 살아요.
 maybe|Maybe we can go tomorrow.|어쩌면 내일 갈 수 있을 거예요.
-fan|Could you turn on the fan?|선풍기를 켜 주실래요?
 wood stone|The house is made of wood and stone.|그 집은 나무와 돌로 지었어요.

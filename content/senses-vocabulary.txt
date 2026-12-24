@@ -210,3 +210,55 @@ dance|1|취미|동사|춤추다/춤을 추다|음악에 맞춰 신체를 움직�
 musical|2|취미|명사|뮤지컬/음악극|노래와 대사, 춤을 함께 볼 수 있는 무대 작품|We saw a musical last night.|어젯밤에 뮤지컬을 봤어요.
 shoot|3|취미/직장|동사|촬영하다/찍다/사진을 찍다|카메라로 영상이나 사진을 기록하는 작업|We'll shoot the last scene at night.|우리는 마지막 장면을 밤에 촬영할 거예요.
 shoot|3|자연|명사|새싹/어린 싹/싹/순|땅이나 줄기에서 막 자라 나온 부분|New shoots appeared in the garden.|정원에서 새싹이 돋았어요.
+fan|1|일상/취미|명사|선풍기/송풍기|바람을 일으키는 가전제품|Could you turn on the fan?|선풍기를 켜 주실래요?
+game|0|취미/기술|명사|게임/놀이|카드나 장난감 등으로 정해진 규칙에 따라 즐기는 활동|Shall we play a game or watch a movie?|게임을 할까요, 영화를 볼까요?
+draw|0|취미|동사|그리다|종이에 연필이나 색연필로 모양을 표현하는 동작|Draw a picture of your family.|가족 그림을 그려 보세요.
+name|0|일상/학교/사회|명사|이름|사람이나 장소를 부르는 말|How do you spell your name?|이름 철자가 어떻게 되세요?
+net|5|직장|형용사|공제 후의/순액의|비용이나 세금을 뺀 금액을 설명하는 말|My net pay is lower this month.|이번 달 실수령액은 더 적어요.
+penalty|3|쇼핑|명사|위약금/벌금|계약을 취소하거나 늦게 낼 때 부담하는 돈|Can I cancel the order without a penalty?|위약금 없이 주문을 취소할 수 있을까요?
+final|2|일상/학교/취미|형용사|최종의/마지막의|여러 단계를 거쳐 마지막으로 확정된 상태|I'll send you the final version tomorrow.|내일 최종본을 보내 드릴게요.
+lane|2|여행|명사|차선/차로|자동차가 다니는 도로에서 구분된 길|One lane of the highway is closed.|고속도로 한 차로가 통제됐어요.
+competition|2|취미/직장/사회|명사|대회/경연 대회|참가자들이 실력을 겨루는 행사|Athletes from six countries entered the competition.|여섯 나라의 선수들이 대회에 출전했어요.
+stroke|5|건강|명사|뇌졸중|뇌혈관에 갑자기 문제가 생기는 질환|My grandfather had a stroke last year.|할아버지는 작년에 뇌졸중을 겪으셨어요.
+substitute|3|쇼핑|명사|대체품|원래 제품 대신 쓸 수 있는 물건이나 재료|Is there a cheaper substitute for this part?|이 부품을 대신할 더 저렴한 제품이 있나요?
+tackle|3|취미|동사|태클하다/몸으로 저지하다|운동 경기에서 달려가는 선수를 직접 막는 동작|Two players tackled the runner.|선수 두 명이 공을 들고 뛰는 선수를 태클로 막았어요.
+shuffle|3|취미|동사|발을 끌며 걷다/발을 끌며 움직이다|발바닥을 바닥에서 거의 떼지 않고 움직일 때|The players shuffled from side to side.|선수들은 양옆으로 발을 끌며 움직였어요.
+fan|1|취미|명사|팬/열성 팬/애호가/응원하는 사람|한 팀이나 가수를 좋아하며 꾸준히 지지할 때|I'm a big fan of your team.|저는 당신 팀의 열렬한 팬이에요.
+game|1|취미|명사|경기/시합/게임|두 팀이 승패를 가리는 스포츠 행사|Did you watch the game last night?|어젯밤 경기 봤어요?
+draw|2|취미|명사|무승부/동점/비김|양쪽 점수가 같아서 승자가 없는 결과|The match ended in a draw.|경기가 무승부로 끝났어요.
+draw|3|일상|동사|끌다/끌어모으다/불러일으키다|사람들의 시선이나 관심을 모으는 동작|The show will draw a large crowd.|그 공연에는 관객이 많이 올 거예요.
+name|2|일상|동사|이름을 짓다/이름을 붙이다/이름 짓다|새로 키우는 동물을 어떻게 부를지 정할 때|What should we name our puppy?|우리 강아지 이름을 뭐라고 지을까요?
+name|3|일상/취미|동사|선정하다/지명하다/임명하다/뽑다|어떤 사람을 특정 상이나 역할의 대상자로 정할 때|They named her captain of the team.|그들은 그녀를 팀의 주장으로 뽑았어요.
+net|2|취미|명사|그물/네트/그물망|공을 주고받는 코트 중앙이나 골대에 걸어 두는 것|The ball hit the net.|공이 네트에 맞았어요.
+penalty|2|취미|명사|벌칙/페널티/벌점|경기 규칙을 어겨 받는 불이익|The referee gave us a penalty.|심판이 우리에게 벌칙을 줬어요.
+final|2|취미|명사|결승전/결승|대회 우승자를 가리는 마지막 경기|We made it to the final.|우리는 결승전에 진출했어요.
+lane|3|취미|명사|레인/주로/코스|수영장이나 육상 경기에서 선수 한 명에게 배정된 구역|The swimmer in lane four won.|4번 레인의 수영 선수가 이겼어요.
+lane|2|여행|명사|골목길/좁은 길/골목|집이나 나무가 늘어선 작은 길|A narrow lane leads to the beach.|좁은 길이 해변으로 이어져요.
+competition|2|일상/직장|명사|경쟁/겨루기|같은 목표를 두고 서로 앞서려는 상황|There's a lot of competition for this job.|이 일자리를 얻으려는 경쟁이 치열해요.
+stroke|3|취미|명사|영법/수영 동작/헤엄치는 방법|수영할 때 팔과 다리를 움직이는 방식|Which swimming stroke do you like best?|어떤 영법을 가장 좋아하세요?
+stroke|3|취미|명사|획/붓질/한 획|글씨나 그림에서 한 번 그은 선|She drew the bird with a single stroke.|그녀는 한 획으로 새를 그렸어요.
+substitute|2|취미|명사|교체 선수/후보 선수|경기 중 다른 선수를 대신해 투입되는 사람|He came on as a substitute.|그는 교체 선수로 들어갔어요.
+tackle|3|일상/직장|동사|해결하려고 노력하다/다루다/해결에 나서다/대처하다|어려운 문제나 과제에 적극적으로 접근하는 동작|How should we tackle this problem?|이 문제를 어떻게 풀어 나가야 할까요?
+shuffle|2|취미|동사|섞다/뒤섞다/카드를 섞다|게임을 시작하기 전에 카드 순서를 무작위로 바꿀 때|Can you shuffle the cards?|카드를 섞어 주실래요?
+tie|2|취미|명사|무승부/동점/비김|두 팀이 경기를 같은 점수로 끝낸 결과|The game ended in a tie.|경기는 무승부로 끝났어요.
+tie|3|취미|동사|동점을 만들다/비기다/동점이 되다|한쪽이 득점해 점수가 같아진 상황|We tied the game in the last minute.|우리는 마지막 1분에 동점을 만들었어요.
+pass|1|취미|동사|패스하다/건네다/넘겨주다/전달하다|공이나 배턴을 다른 선수에게 줄 때|Please pass the ball to me.|저한테 공을 넘겨 주세요.
+pass|2|취미|명사|패스/공 넘기기|공을 다른 선수에게 보내는 동작을 가리키는 명사|That was a great pass!|정말 멋진 패스였어요!
+serve|2|취미|동사|서브하다/공을 넣다/서브를 넣다|테니스나 배구에서 공을 쳐서 경기를 시작할 때|It's your turn to serve.|이제 네가 서브할 차례야.
+serve|2|취미|명사|서브/첫 공|테니스 등에서 각 점수의 시작에 치는 공|Your first serve was too long.|첫 서브가 너무 길었어요.
+track|2|취미|명사|트랙/달리기 코스/경주로|육상 경기장에서 선수들이 달리는 길|I ran around the track twice.|트랙을 두 바퀴 달렸어요.
+season|2|취미|명사|시즌/경기 기간/경기 철|해마다 특정 운동 경기가 열리는 기간|The baseball season starts in spring.|야구 시즌은 봄에 시작해요.
+round|2|취미|명사|라운드/한 판/회전|여러 차례로 나누어 치르는 경기의 한 단계|We won the first round.|우리는 첫 라운드에서 이겼어요.
+pitch|3|취미|동사|투구하다/공을 던지다/던지다|야구에서 타자 쪽으로 공을 보낼 때|Can you pitch for us on Sunday?|일요일에 우리 팀 투수를 맡아 줄 수 있어요?
+bat|3|취미|동사|타석에 서다/공을 치다/타격하다|야구나 크리켓에서 공격하는 차례일 때|It's my turn to bat.|제가 타석에 설 차례예요.
+score|3|취미|명사|악보/총보/영화 음악|연주할 음표와 쉼표를 적어 둔 것|The conductor opened the score.|지휘자가 악보를 펼쳤어요.
+pool|3|취미|명사|포켓볼/포켓 당구|구멍이 여섯 개인 당구대에서 공을 넣는 놀이|Let's play pool after dinner.|저녁 먹고 포켓볼을 치자.
+draw|4|학교/사회|동사|도출하다/내리다/이끌어 내다|정보를 바탕으로 어떤 판단에 이르렀을 때|It's too early to draw a conclusion.|결론을 내리기에는 아직 너무 일러요.
+match|3|쇼핑|동사|맞추다/같게 하다/똑같이 맞추다|다른 매장만큼 가격을 낮추어 달라고 요청할 때|Can you match the price I found online?|온라인에서 본 가격에 맞춰 주실 수 있나요?
+pass|2|여행|명사|이용권/정기권/출입증/통행증|교통수단이나 시설을 여러 번 이용하거나 드나들 수 있는 표|I bought a day pass for the subway.|지하철 일일 이용권을 샀어요.
+pass|4|여행/자연|명사|고개/고갯길/산길|산을 넘어 반대편으로 이어지는 길|Snow closed the mountain pass.|눈이 와서 고갯길이 막혔어요.
+round|3|직장/일상|명사|한 차례/한 번/일련의 과정|회의나 면접을 여러 번에 나눠 진행할 때의 한 단계|We have another round of interviews next week.|다음 주에 면접을 한 차례 더 봐요.
+serve|3|직장/일상|동사|역할을 하다/쓰이다/기능하다|무엇의 쓰임이나 기능을 설명할 때|The sofa can serve as a bed.|이 소파는 침대로도 쓸 수 있어요.
+offense|3|일상|명사|모욕/불쾌감/기분 상함|다른 사람의 말로 마음이 상할 수 있는 상황|I didn't mean to cause offense.|기분을 상하게 할 생각은 없었어요.|əˈfɛns
+offense|4|사회|명사|위반/범죄/범법 행위|법이나 규칙을 어기는 행위|Speeding is a traffic offense.|과속은 교통 법규를 위반하는 행위예요.|əˈfɛns
+offense|3|취미|명사|공격/공격진/공격팀|공을 소유하고 득점을 시도하는 쪽|Our offense scored twice in the first half.|우리 팀 공격진은 전반전에 두 번 득점했어요.|ˈɑfɛns

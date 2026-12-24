@@ -26,7 +26,7 @@ tradition|Baking bread together is a family tradition.|함께 빵을 굽는 건 
 custom|It's a local custom to leave shoes by the door.|문 옆에 신발을 벗어 두는 게 이 지역의 관습이에요.|관습은 custom, 입국할 때 거치는 세관은 customs라고 해요.
 winner loser|The winner shook hands with the loser.|승자는 패자와 악수를 했어요.
 training|Our coach canceled training because of the rain.|코치님은 비 때문에 훈련을 취소했어요.
-competition athlete:athletes|Athletes from six countries entered the competition.|여섯 나라의 선수들이 대회에 출전했어요.
+athlete:athletes|Athletes from six countries entered the competition.|여섯 나라의 선수들이 대회에 출전했어요.
 gym fitness|I joined a gym to improve my fitness.|체력을 기르려고 헬스장에 등록했어요.
 stadium|The stadium was full an hour before the game.|경기 시작 한 시간 전에 경기장이 꽉 찼어요.
 fishing|We went fishing with my dad last weekend.|우리는 지난 주말에 아빠와 낚시하러 갔어요.|go fishing은 낚시하러 가다는 뜻이에요.

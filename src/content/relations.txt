@@ -374,3 +374,11 @@ applause ovation
 villain / hero
 classic:전형적인 typical
 graceful elegant
+rival competitor
+pro professional:전문가
+goalkeeper goalie
+draw:무승부 tie:무승부
+boo jeer
+match:경기 game:경기
+backhand / forehand
+repetition rep

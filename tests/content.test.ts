@@ -840,6 +840,22 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  expect(notation('Born in the 1990s.')).toContainEqual({short:'1990s',long:'1990년대'})
  expect(word('I need a 6-digit code.', 'code')).toEqual(['번호'])
  expect(word('I found a four-leaf clover.', 'four-leaf clover')).toEqual(['네잎클로버'])
+ expect(word('The match ended in a draw.', 'draw')).toEqual(['무승부'])
+ expect(word('My sister draws portraits.', 'draws')).toEqual(['그리다'])
+ expect(word('We drew a crowd.', 'drew')).toEqual(['끌다'])
+ expect(word('I love this fan.', 'fan')).toEqual(['선풍기'])
+ expect(word("I'm a soccer fan.", 'fan')).toEqual(['팬'])
+ expect(word('The ball hit the net.', 'net')).toEqual(['그물'])
+ expect(word('They named her captain.', 'named')).toEqual(['선정하다'])
+ expect(word('The striker was offside.', 'striker')).toEqual(['공격수'])
+ expect(word('We made it to the final.', 'final')).toEqual(['결승전'])
+ expect(word('She passed the ball to me.', 'passed')).toEqual(['패스하다'])
+ expect(word('We bought a day pass.', 'pass')).toEqual(['이용권'])
+ expect(word('The mountain pass is closed.', 'pass')).toEqual(['고개'])
+ expect(word('He batted first.', 'batted')).toEqual(['타석에 서다'])
+ expect(word('Our team took the lead.', 'took the lead')).toEqual(['선두에 나서다'])
+ expect(word('We warmed up before the race.', 'warmed up')).toEqual(['몸을 풀다'])
+ expect(word('We had a warm-up.', 'warm-up')).toEqual(['준비 운동'])
  expect(word('We caught a bass in the lake.', 'bass')).toEqual(['농어'])
  expect(word('My sister plays bass.', 'bass')).toEqual(['베이스'])
  expect(word('Turn down the bass.', 'bass')).toEqual(['저음'])
@@ -1313,6 +1329,11 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
 },30000)
 it('F04, P01 uses the contextual sense in each family of recurring exercises',()=>{
  for(const [select,lemma,gloss,min] of [
+  [(i:Item)=>i.pattern==='way-pass','pass','지나가다',77],
+  [(i:Item)=>i.pattern==='day-doc','pass','고개',30],
+  [(i:Item)=>i.pattern==='debate-minority','draw','도출하다',81],
+  [(i:Item)=>i.pattern==='shop-match','match','맞추다',90],
+  [(i:Item)=>i.pattern==='office-condition','round','한 차례',34],
   [(i:Item)=>i.pattern==='order-told','server','식당 직원',83],
   [(i:Item)=>i.slot==='cookie','chip','조각',34],
   [(i:Item)=>i.slot==='doc-edit'||i.slot==='study-listen','recording','녹음',72],
@@ -1517,6 +1538,12 @@ it('P02, C06 accepts only reviewed spelling variants and respects the selected m
  expect(findWord('colours')?.en).toBe('color')
  expect(findWord('organising')?.en).toBe('organize')
  expect(findWord('analysed')?.en).toBe('analyze')
+ expect(findWord('sidestepped')?.en).toBe('sidestep')
+ expect(findWord('runners-up')?.en).toBe('runner-up')
+ expect(findWord('sportswomen')?.en).toBe('sportswoman')
+ expect(findWord('medallists')?.en).toBe('medalist')
+ expect(findWord('warmup')?.en).toBe('warm-up')
+ expect(findWord('skate park')?.en).toBe('skatepark')
  expect(findWord('theatregoers')?.en).toBe('theatergoer')
  expect(findWord('matinée')?.en).toBe('matinee')
  expect(findWord('hip hop')?.en).toBe('hip-hop')

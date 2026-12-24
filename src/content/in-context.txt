@@ -2251,3 +2251,13 @@ big|더 큰|in a @=bigger size
 carry-on|기내 반입용|@ bag
 not|~하지 않다|could @ find my
 be|~하다|i @=was late because
+in|~ 부위에|dull ache @ my
+not|~하지 않다|does @ hurt as much
+back|허리|@ pain
+stretch|스트레칭하다|@ before work
+bed|잠자리에 들기|floss/flossing before @
+for|~에게는|hard/difficult @ me to
+me|저|hard/difficult for @ to
+me|저에게|friend reminded @ to
+in|~에서|walking @ the park
+try|노력하다|^ i @ to cut/limit/floss/bike/plan/put/keep/stretch/turn/avoid/run

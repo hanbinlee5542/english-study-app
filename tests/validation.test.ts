@@ -189,6 +189,44 @@ it('recommends the selected grade and keeps an explicit preview separate from th
   }
  }
 })
+it('G32 treats have got as a symptom expression and keeps the affected body part visible',()=>{
+ const symptoms=entries.filter(i=>i.pattern==='symptom-state'&&i.grade<=2)
+ expect(symptoms).toHaveLength(12)
+ for(const item of symptoms){
+  const alt=sentenceReading(item,item.alt![0]).links
+  expect(alt.filter(l=>l.grammar).map(l=>l.grammar),item.en).toEqual(['증상 말하기'])
+  expect(alt.some(l=>l.item.en==='get'||l.item.en==='get back'||l.ambiguous),item.en).toBe(false)
+ }
+ const back=units.get('drill:symptom-state:symptom-back|')!
+ expect(sentenceReading(back,back.alt![0]).links.find(l=>l.token==='back')?.usage?.gloss).toBe('허리')
+ expect(sentenceReading(back,'I got back from my trip.').links.some(l=>l.item.en==='get back')).toBe(true)
+ expect(sentenceReading(back,"I've got a cold drink.").links.some(l=>l.grammar==='증상 말하기')).toBe(false)
+ const before=entries.filter(i=>i.grade===2&&i.pattern==='symptom-before')
+ expect(before).toHaveLength(12)
+ for(const item of before)expect(sentenceReading(item,item.alt![0]).links.find(l=>l.token==='had')?.item.ko).toBe('증상이 있다')
+ const nose=units.get('drill:symptom-state:symptom-nose|')!
+ expect(nose.ko).toBe('코가 막혀요.')
+ expect(askedItem(nose,{...question(nose,'write',baseItems),edition:undefined}).ko).toBe('코막힘이 있어요.')
+})
+
+it('G32 checks less pain, daily routines and destinations in all symptom and habit frames',()=>{
+ const items=entries.filter(i=>i.grade===2&&/^(body|symptom|habit)-/.test(i.pattern??''))
+ expect(items).toHaveLength(365)
+ for(const item of items){
+  const readings=[wordLinks(item),...[...(item.alt??[]),item.example].flatMap(s=>s?[sentenceReading(item,s).links]:[])]
+  for(const links of readings){
+   expect(links.filter(l=>l.ambiguous).map(l=>l.token),item.id).toEqual([])
+   if(item.slot==='habit-bike')expect(links.find(l=>l.item.en==='work')?.item.ko).toBe('직장')
+   if(item.pattern==='body-less')expect(links.find(l=>l.token==='did')?.usage?.gloss).toContain('hurt')
+   if(item.pattern==='body-ask')expect(links.find(l=>l.token==='Could')?.item.ko).toBe('해 주시겠어요')
+   if(item.pattern==='habit-decide')expect(links.some(l=>l.token==='on'&&l.item.ko==='위에')).toBe(false)
+  }
+ }
+ const sugar=units.get('drill:habit-start:habit-sugar|')!
+ expect(sentenceReading(sugar,sugar.en).notes).toContainEqual({short:'cutting back on',long:'~의 섭취를 줄이다'})
+ const phone=units.get('drill:habit-base:habit-phone|')!
+ expect(sentenceReading(phone,phone.example!).notes).toContainEqual({short:'put my phone away',long:'휴대폰을 치워 두다'})
+})
 it('distinguishes lost property and objects held for a moment across all A2 answers',()=>{
  const items=entries.filter(i=>i.grade===2&&i.pattern?.startsWith('object-'))
  expect(items).toHaveLength(803)

@@ -43,6 +43,7 @@ const fixedPattern=new RegExp('\\b(?:'+[...fixedNotes.keys()].join('|')+')\\b','
 // save "shake" as a verb or "hall" as a corridor in the food and city cards.
 const compoundNotes=new Map([
  ['strawberry shake','딸기 셰이크'],['city hall','시청'],['ice cream','아이스크림'],
+ ['from now on','앞으로 쭉'],['big toe','엄지발가락'],
  ['transit card','교통 카드'],['tote bag','토트백'],
  ['frying pan','프라이팬'],['coffee maker','커피 메이커'],['rice cooker','밥솥'],['yoga mat','요가 매트'],
  ['green tea','녹차'],['black coffee','블랙커피'],
@@ -134,6 +135,10 @@ const contextPairs:[RegExp,string][]=[
  [/\bthese days\b/gi,'요즘'],
  [/\bby hand(?=\.?$)/gi,'손으로 직접'],
  [/\bfor a second\b/gi,'잠깐'],
+ [/\b(?:cut|cuts|cutting) back on(?= sugar\b)/gi,'~의 섭취를 줄이다'],
+ [/\b(?:put|puts|putting) my phone away(?= at night\b)/gi,'휴대폰을 치워 두다'],
+ [/\b(?:take|takes|taking) time(?= to relax\b)/gi,'시간을 내다'],
+ [/\bas much as(?= it did yesterday\b)/gi,'~만큼 많이'],
  [/\bfor later(?=\.?$)/gi,'나중을 위해'],
  [/\bstill(?= or sparkling water\b)/gi,'탄산이 없는'],
  [/\bdental floss\b/gi,'치실'],
@@ -311,6 +316,11 @@ function openingSense(pattern:string|undefined,word:string,index:number,reviewed
 // In a longer forecast, 'it' may refer to the forecast itself.
 const weatherFrames=new Set(['day-yet','day-sky','day-this','day-week','day-weekend','day-usual','day-place','day-often','day-forecast','day-extra'])
 function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boolean){
+ if(pattern==='symptom-report'&&lemma==='with')return '~이 있는 상태로'
+ if(pattern==='body-less'&&lemma==='do')return '앞의 hurt를 대신함'
+ if(pattern==='body-less'&&lemma==='it')return '앞에서 말한 부위'
+ if(pattern==='body-ask'&&lemma==='look')return '살펴보다'
+ if(pattern==='body-ask'&&lemma==='at')return '~을'
  if(pattern==='object-home'&&lemma==='leave')return '두고 오다'
  if(pattern==='object-ask'&&lemma==='hold')return '들고 있다'
  if(pattern==='object-class'&&lemma==='back')return '다시'
@@ -373,7 +383,8 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
  let particle=-1
  const helpers=new Set<number>()
  for(let index=0;index<words.length;index++){
-  if(index===particle)continue
+  // A helper in “I've got back pain” cannot begin the verb “get back”.
+  if(index===particle||helpers.has(index))continue
   const word=words[index]
   if(!word)continue
   const token=display[index]
@@ -395,7 +406,6 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
    continue
   }
   if(action&&index>=action.offset&&index<action.offset+action.skip)continue
-  if(helpers.has(index))continue
   if(index!==action?.offset){
    const role=auxiliaryAt(words,index,expanded.get(token),question)
    if(role){
@@ -453,6 +463,8 @@ const paraphrases=new Map([
  ['chores-us',["Let's ",'Let us ']],['order-get',['Can I get ','Could I get ']],['order-me',["I'll have ",'I will have ']],
  ['shop-take',["I'll take ",'I will take ']],['object-find',["I can't find ",'I cannot find ']],
  ['object-help',['Can you help me find ','Could you help me find ']],
+ ['symptom-before',["I've had ",'I have had ']],
+ ['body-ask',['Could you take a look at ','Could you look at ']],
  ['object-run',["I was late because I couldn't find ",'I was late because I could not find ']],
  ['office-by',['Can you ','Could you ']]
 ])
@@ -461,6 +473,7 @@ function equivalentPattern(item:Item,en:string){
  // Only the time expression or clause order changes in these alternatives.
  if(item.pattern==='object-ask'&&item.alt?.includes(en)&&en===item.en.replace(/ for a second\?$/,' for a moment?'))return item.pattern
  if(item.pattern==='object-call'&&item.alt?.includes(en)&&en===item.en.replace(/^If you find (.+), please call me\.$/,'Please call me if you find $1.'))return item.pattern
+ if(item.pattern==='body-less'&&item.alt?.includes(en)&&en===item.en.replace(" doesn't hurt "," does not hurt "))return item.pattern
  if(item.pattern==='task-done'&&item.alt?.includes(en)&&en.startsWith('Have you ')&&en.endsWith(' yet?'))return item.pattern
  if(item.pattern==='way-near'&&item.example===en&&en.toLowerCase()==="let's meet "+item.en.toLowerCase()+'.')return item.pattern
  if(item.pattern==='order-phrase'&&item.example===en&&en.toLowerCase()===item.en.toLowerCase()+', please.')return item.pattern

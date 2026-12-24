@@ -4412,3 +4412,5 @@ have|취급하다|^ do you @ this * in another color;^ do you @ this * * in anot
 could|해 주시겠어요|^ @ you wrap this
 vacuum|진공|this @ cleaner
 could|할 수 있었다|^ i was late because i @ not find my
+could|해 주시겠어요|^ @ you look at my
+work|직장|bike/bikes/biked/biking to @ from now on

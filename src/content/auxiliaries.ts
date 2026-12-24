@@ -8,6 +8,8 @@ const progressiveExceptions=new Set('amazing annoying boring challenging confusi
 const questionStart=new Set('what when where why how who which often long much many time else usually exactly well'.split(' '))
 const determiners=new Set('the a an my our your his her its their this these that those each both any some one two three'.split(' '))
 const subjectNumbers=new Set('two three four five six seven eight nine ten'.split(' '))
+const symptomObjects=new Set(['a cold','a cough','a fever','a headache','an earache','a toothache','a sore throat',
+ 'a stomachache','a stuffy nose','a runny nose','a stiff neck','back pain'])
 const modalPerfect=new Map([
  ['would','과거에 대한 가정'],['could','과거의 가능성'],['may','과거의 가능성'],['might','과거의 가능성'],
  ['should','과거에 대한 후회'],['must','과거에 대한 추측'],['will','미래완료']
@@ -187,7 +189,7 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
   if(subjects.has(next)&&base(words[n]))return {name:'일반동사 의문문',lemma:'do',end:n}
  }
  if(!['have','has','had','having'].includes(form))return
- if((form==='have'||form==='has')&&next==='got'&&words[i+2]==='a'&&['cold','cough','fever','headache'].includes(words[i+3])&&!words[i+4])
+ if((form==='have'||form==='has')&&next==='got'&&symptomObjects.has(words.slice(i+2).join(' ')))
   return {name:'증상 말하기',lemma:'have',end:i+1,skip:[i+1]}
  if(next==='to'&&base(words[i+2]))return {name:'의무와 필요',lemma:'have',end:i+2,skip:[i+1]}
  if(next==='yet'&&words[i+2]==='to'&&base(words[i+3]))return {name:'아직 하지 않은 일',lemma:'have',end:i+3,skip:[i+2]}

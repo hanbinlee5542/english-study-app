@@ -569,3 +569,60 @@ object-call|mine-sun|ko|제 햇볕 가리개 모자를 찾으면 전화해 주�
 object-run|mine-sun|ko|제 햇볕 가리개 모자를 못 찾아서 늦었어요.|제 햇빛 차단용 모자를 못 찾아서 늦었어요.
 object-return|mine-sun|ko|제 햇볕 가리개 모자를 찾아 주신 분이 맞죠?|제 햇빛 차단용 모자를 찾아 주신 분이 맞죠?
 object-class|mine-case mine-paper mine-ebook mine-notes mine-crayon mine-map mine-badge mine-pass mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc|ko|제 책상 위에 다시 놓아 주세요.|다시 제 책상 위에 놓아 주세요.
+@13
+# Speak about symptoms and the effects of daily habits naturally
+symptom-state|symptom-mouth|ko|목 통증이 있어요.|목이 따끔거려요.
+symptom-state|symptom-nose|ko|코막힘이 있어요.|코가 막혀요.
+symptom-state|symptom-runny|ko|콧물이 있어요.|콧물이 나요.
+symptom-state|symptom-neck|ko|목이 뻣뻣한 증상이 있어요.|목이 뻣뻣해요.
+symptom-before|symptom-headache|ko|전에도 두통이 있었어요.|전에도 머리가 아팠어요.
+symptom-before|symptom-cold|ko|전에도 감기 증상이 있었어요.|전에도 감기에 걸린 적이 있어요.
+symptom-before|symptom-cough|ko|전에도 기침이 있었어요.|전에도 기침이 났어요.
+symptom-before|symptom-fever|ko|전에도 열이 있었어요.|전에도 열이 났어요.
+symptom-before|symptom-ear|ko|전에도 귀 통증이 있었어요.|전에도 귀가 아팠어요.
+symptom-before|symptom-tooth|ko|전에도 치통이 있었어요.|전에도 이가 아팠어요.
+symptom-before|symptom-mouth|ko|전에도 목 통증이 있었어요.|전에도 목이 따끔거렸어요.
+symptom-before|symptom-stomach|ko|전에도 복통이 있었어요.|전에도 배가 아팠어요.
+symptom-before|symptom-nose|ko|전에도 코막힘이 있었어요.|전에도 코가 막혔어요.
+symptom-before|symptom-runny|ko|전에도 콧물이 있었어요.|전에도 콧물이 났어요.
+symptom-before|symptom-neck|ko|전에도 목이 뻣뻣한 증상이 있었어요.|전에도 목이 뻣뻣했어요.
+symptom-before|symptom-back|ko|전에도 요통이 있었어요.|전에도 허리가 아팠어요.
+symptom-report|symptom-headache|ko|오늘 아침에 눈을 뜨니 두통이 있었어요.|오늘 아침에 일어나 보니 머리가 아팠어요.
+symptom-report|symptom-cold|ko|오늘 아침에 눈을 뜨니 감기 증상이 있었어요.|오늘 아침에 일어나 보니 감기 기운이 있었어요.
+symptom-report|symptom-cough|ko|오늘 아침에 눈을 뜨니 기침이 있었어요.|오늘 아침에 일어나 보니 기침이 났어요.
+symptom-report|symptom-fever|ko|오늘 아침에 눈을 뜨니 열이 있었어요.|오늘 아침에 일어나 보니 열이 났어요.
+symptom-report|symptom-ear|ko|오늘 아침에 눈을 뜨니 귀 통증이 있었어요.|오늘 아침에 일어나 보니 귀가 아팠어요.
+symptom-report|symptom-tooth|ko|오늘 아침에 눈을 뜨니 치통이 있었어요.|오늘 아침에 일어나 보니 이가 아팠어요.
+symptom-report|symptom-mouth|ko|오늘 아침에 눈을 뜨니 목 통증이 있었어요.|오늘 아침에 일어나 보니 목이 따끔거렸어요.
+symptom-report|symptom-stomach|ko|오늘 아침에 눈을 뜨니 복통이 있었어요.|오늘 아침에 일어나 보니 배가 아팠어요.
+symptom-report|symptom-nose|ko|오늘 아침에 눈을 뜨니 코막힘이 있었어요.|오늘 아침에 일어나 보니 코가 막혔어요.
+symptom-report|symptom-runny|ko|오늘 아침에 눈을 뜨니 콧물이 있었어요.|오늘 아침에 일어나 보니 콧물이 났어요.
+symptom-report|symptom-neck|ko|오늘 아침에 눈을 뜨니 목이 뻣뻣한 증상이 있었어요.|오늘 아침에 일어나 보니 목이 뻣뻣했어요.
+symptom-report|symptom-back|ko|오늘 아침에 눈을 뜨니 요통이 있었어요.|오늘 아침에 일어나 보니 허리가 아팠어요.
+symptom-time|symptom-headache|ko|어제 처음으로 두통이 있는 걸 알아챘어요.|어제 처음으로 머리가 아프다는 걸 알아챘어요.
+symptom-time|symptom-cough|ko|어제 처음으로 기침이 있는 걸 알아챘어요.|어제 처음으로 기침이 나는 걸 알아챘어요.
+symptom-time|symptom-fever|ko|어제 처음으로 열이 있는 걸 알아챘어요.|어제 처음으로 열이 나는 걸 알아챘어요.
+symptom-time|symptom-ear|ko|어제 처음으로 귀 통증이 있는 걸 알아챘어요.|어제 처음으로 귀가 아프다는 걸 알아챘어요.
+symptom-time|symptom-tooth|ko|어제 처음으로 치통이 있는 걸 알아챘어요.|어제 처음으로 이가 아프다는 걸 알아챘어요.
+symptom-time|symptom-mouth|ko|어제 처음으로 목 통증이 있는 걸 알아챘어요.|어제 처음으로 목이 따끔거린다는 걸 알아챘어요.
+symptom-time|symptom-stomach|ko|어제 처음으로 복통이 있는 걸 알아챘어요.|어제 처음으로 배가 아프다는 걸 알아챘어요.
+symptom-time|symptom-nose|ko|어제 처음으로 코막힘이 있는 걸 알아챘어요.|어제 처음으로 코가 막힌 걸 알아챘어요.
+symptom-time|symptom-runny|ko|어제 처음으로 콧물이 있는 걸 알아챘어요.|어제 처음으로 콧물이 나는 걸 알아챘어요.
+symptom-time|symptom-neck|ko|어제 처음으로 목이 뻣뻣한 증상이 있는 걸 알아챘어요.|어제 처음으로 목이 뻣뻣한 걸 알아챘어요.
+symptom-time|symptom-back|ko|어제 처음으로 요통이 있는 걸 알아챘어요.|어제 처음으로 허리가 아프다는 걸 알아챘어요.
+symptom-work|symptom-headache|ko|오늘은 두통이 있어서 집에 있었어요.|오늘은 머리가 아파서 집에 있었어요.
+symptom-work|symptom-cold|ko|오늘은 감기 증상이 있어서 집에 있었어요.|오늘은 감기에 걸려서 집에 있었어요.
+symptom-work|symptom-cough|ko|오늘은 기침이 있어서 집에 있었어요.|오늘은 기침이 나서 집에 있었어요.
+symptom-work|symptom-fever|ko|오늘은 열이 있어서 집에 있었어요.|오늘은 열이 나서 집에 있었어요.
+symptom-work|symptom-ear|ko|오늘은 귀 통증이 있어서 집에 있었어요.|오늘은 귀가 아파서 집에 있었어요.
+symptom-work|symptom-tooth|ko|오늘은 치통이 있어서 집에 있었어요.|오늘은 이가 아파서 집에 있었어요.
+symptom-work|symptom-mouth|ko|오늘은 목 통증이 있어서 집에 있었어요.|오늘은 목이 따끔거려서 집에 있었어요.
+symptom-work|symptom-stomach|ko|오늘은 복통이 있어서 집에 있었어요.|오늘은 배가 아파서 집에 있었어요.
+symptom-work|symptom-neck|ko|오늘은 목이 뻣뻣한 증상이 있어서 집에 있었어요.|오늘은 목이 뻣뻣해서 집에 있었어요.
+symptom-work|symptom-back|ko|오늘은 요통이 있어서 집에 있었어요.|오늘은 허리가 아파서 집에 있었어요.
+habit-feel|habit-journal habit-lights|ko|몸이 더 가뿐해요.|한결 마음이 편해요.
+habit-feel|habit-screen|ko|몸이 더 가뿐해요.|한결 더 좋아요.
+habit-feel|habit-plan habit-noon habit-phone|ko|몸이 더 가뿐해요.|마음이 한결 편해요.
+habit-feel|habit-out|ko|몸이 더 가뿐해요.|기분이 더 좋아요.
+habit-feel|habit-teeth|ko|몸이 더 가뿐해요.|기분이 더 상쾌해요.
+habit-goal|habit-phone|ko|매일 밤에|매일 밤

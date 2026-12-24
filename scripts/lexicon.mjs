@@ -1,6 +1,14 @@
 import { dictionary } from 'cmu-pronouncing-dictionary'
 import { gzipSync } from 'node:zlib'
 import { readdir,readFile,writeFile,mkdir } from 'node:fs/promises'
+import {readAssignments,readContexts} from '../src/content/readingRules.ts'
+
+// Fail before writing the downloadable packs if contextual links are malformed.
+readContexts(await readFile('src/content/reading-cues.txt','utf8'),true)
+for(const file of ['pattern-cues.txt','slot-cues.txt']){
+ readAssignments(await readFile('src/content/'+file,'utf8'),file)
+}
+
 async function writeChanged(path,text){
  const prior=await readFile(path,'utf8').catch(()=>null)
  if(prior!==text)await writeFile(path,text)

@@ -8,47 +8,13 @@ import {formCandidates,pairedSpelling,findWord} from './forms'
 import cues from './reading-cues.txt?raw'
 import patternCues from './pattern-cues.txt?raw'
 import slotCues from './slot-cues.txt?raw'
+import {readAssignments,readContexts} from './readingRules'
 
-type ReadingCue={lemma:string,gloss:string}
-function readAssignments(source:string){
- const rules=new Map<string,Map<string,ReadingCue>>()
- for(const line of source.split(/\r?\n/)){
-  if(!line.trim()||line.startsWith('#'))continue
-  const [lemma,form,gloss,names]=line.split('|')
-  for(const name of names.split(' ')){
-   const byWord=rules.get(name)??new Map<string,ReadingCue>()
-   if(!lemma||!form||!gloss||!name||byWord.has(form))throw Error('Invalid word sense in '+line)
-   byWord.set(form,{lemma,gloss})
-   rules.set(name,byWord)
-  }
- }
- return rules
-}
 // The sentence frame and its inserted phrase may each clarify a different word.
-export const patternRules=readAssignments(patternCues)
-export const slotRules=readAssignments(slotCues)
-
-type Rule={gloss:string,before:string[][],after:string[][]}
-const rules=new Map<string,Rule[]>()
-export const cueEntries:{lemma:string,gloss:string}[]=[]
-for(const line of cues.split(/\r?\n/)){
- if(!line.trim()||line.startsWith('#'))continue
- const [lemma,gloss,examples]=line.split('|')
- cueEntries.push({lemma,gloss})
- if(!rules.has(lemma))rules.set(lemma,[])
- for(const expression of examples.split(';')){
-   const tokens=expression.trim().split(/ +/).map(token=>token.split('/'))
-   const mark=tokens.findIndex(options=>options[0]==='@')
-   if(mark<0||tokens.length===1)throw Error('Invalid dictionary context '+expression)
-   rules.get(lemma)!.push({gloss,before:tokens.slice(0,mark),after:tokens.slice(mark+1)})
- }
-}
-
-// Prefer an exact context like "where can I check my bag" to a generic
-// "I check". Preserve editorial order for rules of the same length.
-for(const group of rules.values()){
- group.sort((a,b)=>b.before.length+b.after.length-a.before.length-a.after.length)
-}
+export const patternRules=readAssignments(patternCues,'pattern-cues.txt')
+export const slotRules=readAssignments(slotCues,'slot-cues.txt')
+const {rules,cueEntries}=readContexts(cues)
+export {cueEntries}
 
 export function tokensOf(text:string){
  return text.trim().split(/\s+/).map(raw=>{

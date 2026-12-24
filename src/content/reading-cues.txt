@@ -790,7 +790,7 @@ come across|인상을 주다|@ as;how did i @
 come across|우연히 발견하다|@ an old;@ a photograph/photo/book;@ some old
 wake up|잠에서 깨다|@ before/after/at/early/late;usually @ $;@ every morning
 wake up|깨우다|@ the/my/your baby/children/kids/dog;@ my/your brother/sister/mom/dad
-check out|체크아웃하다|after we @;before we @;after @ $;@ of the hotel
+check out|체크아웃하다|after we @;before we @;after @ $
 free|무료인|the @ version;@ trial
 too|역시|me @ $;i do @ $;you @ $
 until|할 때까지|@ the committee released
@@ -1605,7 +1605,7 @@ dip|살짝 담그다|@ the/your/each bread/toast/brush/chips/artichoke;@ it in/i
 trip|발이 걸리다|@ over/on;@ and fell
 trip|차단되다|breaker/switch @;@ the breaker
 race|경주|this @ tests;finish/finished the @
-time|시간|screen @;take your @;very little @;by the @ i/we;have enough @;short on @;take/taking/took/takes @ to;take @ $
+time|시간|screen @;take your @;very little @;have enough @;short on @;take/taking/took/takes @ to;take @ $
 place|부과하다|@ a substantial/heavy burden on;@ a burden on
 line|선|draw/drew a @;a straight/dotted/diagonal/horizontal/vertical @;a @ across;the @ segment
 stack|스택|a @ of;the top of the @;from the @
@@ -1863,7 +1863,7 @@ score|득점하다|@ with a header;striker @;@ a touchdown
 pitcher|투수|@ threw;@ got his/her;the @ a sign
 line|선|inside/outside the @;crossed the @
 lap|한 바퀴|last/final/first/second @;swim/swimming/swims/swam @
-captain|주장|@ of the team;@ held up the trophy
+captain|주장|@ held up the trophy
 set|세트|two/three/four/five @ of;first/last @ of the match
 mixed|복잡한|@ feelings/emotions/reviews/reactions;feel @ about
 living|살아 있는|@ things/creatures/organisms/cells;@ plants/animals
@@ -1925,8 +1925,8 @@ power|거듭제곱|to the second/third/fourth/fifth @;@ of two/ten
 value|값|absolute/numerical/decimal @;@ of the/this expression/variable;@ of negative
 round|반올림하다|@ your/the/each answer/result/number/value to;@ to the nearest
 expression|수식|algebraic/mathematical @;simplify the/this @;value of this/the @
-junior|3학년생|a @ in college/school;a @ in high school;as a @ I;college/school @
-senior|4학년생|a @ in college/school;a @ in high school;as a @ I;college/school @
+junior|3학년생|a @ in college/school;a @ in high school;as a @ i;college/school @
+senior|4학년생|a @ in college/school;a @ in high school;as a @ i;college/school @
 final|기말고사|math/science/history/english/chemistry @;studying/study for my/our @;@ week at school
 voice|태|active/passive @
 active|능동의|@ voice;@ and passive voice
@@ -2180,7 +2180,7 @@ stop|멈추다|doesn't/won't @ at;train/bus @ at
 last|마지막의|@ flight/train/bus/ferry/boat/stop/exit;catch the @
 home|집으로|train/bus/flight/way/ferry @
 one|것|the next @;the @ i remember;the only @
-due|예정인|wasn't/isn't @ for;@ to leave/arrive;train is @
+due|예정인|wasn't/isn't @ for;train is @
 another|또 하나의|for @ hour/day/night/week/minute
 actually|실제로|would @ get;@ ran/went/happened;it @ is/was
 park|주차하다|^ can/may/could i/we @;@ here/there;to @ the car
@@ -2194,7 +2194,7 @@ show|보여주다|@ the rental company;@ them again;@ the driver
 double|두 배가 되다|almost/nearly @ the total/cost/price
 get|~해지다|@ seasick/dizzy
 sit|앉다|we/i @ outside/here/there;@ outside on
-deck|갑판|outside on the @;ship's @;ferry @;on the upper @
+deck|갑판|outside on the @;ferry @;on the upper @
 ticket|표|return/ferry/flight/boarding/rail/plane/same @;keep our/your @;this @ for the
 spend|보내다|@ the night/weekend/day/morning/afternoon;@ half of our;@ a day/week/month/night
 find|찾다|we @ a little/small;@ a cafe/restaurant/hotel;@ the stop/exit
@@ -2210,11 +2210,11 @@ take|이용하다|@ the first/second/third/next/last exit;@ a wrong turn
 fast|빨리|get to * station @;there @ if
 park|공원|through the @
 pass|지나가다|@ the same;@ the park/entrance/hotel/bookstore
-look|~해 보이다|it @ as if;it @ as though
+look|~해 보이다|it @ as if
 past|지나서|straight/right @;walk/walked/drove @
 view|전망|beautiful/great/amazing/sea/ocean/mountain/lovely @;for the @;the @ alone
 tour|관광|offer/arrange/book @;@ in english;@ buses/bus
-admission|입장|@ free;@ to the museum;free @
+admission|입장|@ free;@ to the museum
 ruin|폐허|far are the @;@ from here
 climb|오르다|@ the hill/mountain/stairs/ladder
 guide|안내원|the @ suggested/recommended/told/said

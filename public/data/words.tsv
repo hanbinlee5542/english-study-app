@@ -444,7 +444,7 @@
 2	일상	동사	seem	~인 것 같다	sim		The answer seems simple.	답은 간단해 보여요.	seem 뒤에 형용사를 바로 쓸 수 있어요.
 2	일상/취미/기술/감정/사회	동사	share	나누다/나눠 먹다/나누어 먹다	ʃɛɹ	[["2","일상/취미/기술/감정/사회","동사","나누다/나눠 먹다/나누어 먹다","여럿이 먹을 때","Let's share a pizza.","피자 한 판을 나눠 먹어요.",""],["2","기술/일상","동사","공유하다/나누다","온라인 문서","Can you share the file with me?","그 파일을 저와 공유해 주실래요?",""],["3","직장","명사","몫/분담금/부담분","비용 분담","I'll pay my share.","제 몫은 제가 낼게요.",""],["4","직장","명사","주식/주/지분","회사 소유권","He owns one share in the company.","그는 그 회사 주식을 한 주 갖고 있어요.",""]]
 2	일상/감정	동사	shout	소리치다	ʃaʊt		You don't need to shout.	소리칠 필요 없어요.
-2	일상/취미	동사	spend	쓰다/보내다	spɛnd		We decided to spend the summer here.	우리는 여기서 여름을 보내기로 했어요.
+2	일상/쇼핑	동사	spend	쓰다/지출하다/소비하다/돈을 쓰다	spɛnd	[["2","일상/쇼핑","동사","쓰다/지출하다/소비하다/돈을 쓰다","어디에 얼마를 냈는지 물을 때","How much did you spend on groceries?","식료품 사는 데 얼마 썼어요?",""],["2","일상/취미","동사","보내다/시간을 보내다","주말에 주로 무엇을 하는지 말할 때","We like to spend the weekend at the beach.","우리는 해변에서 주말 보내는 걸 좋아해요.",""]]
 2	일상/자연	동사	throw	던지다	θɹoʊ		Throw the paper in the trash.	종이는 쓰레기통에 버리세요.
 2	일상/건강	동사	touch	만지다/닿다	tʌtʃ		It's dangerous to touch a hot pan.	뜨거운 팬을 만지면 위험해요.
 1	일상/여행	동사	visit	방문하다	ˈvɪzɪt		I usually visit my parents on Sunday afternoon.	저는 보통 일요일 오후에 부모님을 찾아뵈어요.
@@ -2007,7 +2007,7 @@
 3	직장	명사	priority	우선순위	pɹaɪˈɔɹəti
 3	직장/건강/감정	명사	pressure	압력/부담/혈압/압박감	ˈpɹɛʃɚ		When did you last have your blood pressure checked?	마지막으로 혈압을 재 본 게 언제예요?	blood pressure는 혈압이고, under pressure는 부담을 느끼는 상태예요.
 3	직장	명사	process	과정/절차/프로세스	ˈpɹɑˌsɛs	[["3","직장","명사","과정/절차/프로세스","일을 진행하는 단계","The hiring process takes two weeks.","채용 절차는 2주 걸려요.",""],["4","기술","명사","처리 과정/과정/절차/처리/프로세스","작업이 진행되는 순서","The whole process takes a few seconds.","처리 과정 전체에 몇 초가 걸려요.",""],["4","기술","동사","처리하다/진행하다","접수 후 해야 할 일","We need a day to process your order.","주문을 처리하는 데 하루가 필요해요.",""]]
-3	직장	명사	step	단계/걸음	stɛp
+2	일상/건강	명사	step	걸음/발걸음/한 걸음	stɛp	[["2","일상/건강","명사","걸음/발걸음/한 걸음","아이가 처음 혼자 걸을 때","Our baby took her first steps today.","오늘 우리 아기가 처음으로 걸음마를 뗐어요.",""],["2","일상/여행","명사","계단/층계/계단 한 단","현관 앞에서 앉을 자리","I'll wait on the front steps.","현관 앞 계단에서 기다릴게요.",""],["3","직장/학교","명사","단계/절차","순서가 있는 작업에서","What's the next step in the process?","이 절차의 다음 단계는 뭔가요?",""],["3","일상/여행","동사","발을 내딛다/발을 딛다/밟다","버스에 타려고 한 발을 옮길 때","She stepped onto the bus.","그녀는 버스에 올라탔어요.",""]]
 3	직장	명사	effect	효과/영향	ɪˈfɛkt
 3	직장/기술/사회	명사	impact	영향/영향력	ˈɪmpækt	[["3","직장/기술/사회","명사","영향/영향력","가격 변화가 매출에 미치는 효과","The weather had a big impact on sales.","날씨가 매출에 큰 영향을 미쳤어요.","ˈɪmpækt"],["4","학교/기술","명사","충격/충돌","물체가 서로 부딪칠 때","The glass broke on impact.","유리가 부딪치면서 깨졌어요.","ˈɪmpækt"],["4","사회/직장","동사","영향을 미치다/영향을 주다","다른 사람이나 일에 변화를 일으킬 때","How will the delay impact our plans?","지연이 우리 계획에 어떤 영향을 줄까요?","ɪmˈpækt"]]
 3	직장	명사	advantage	이점/장점	ædˈvæntɪdʒ
@@ -2174,7 +2174,7 @@
 5	직장	명사	merger	합병	ˈmɝdʒɚ
 5	직장	명사	competitor	경쟁자/경쟁사	kəmˈpɛtətɚ
 5	직장	명사	initiative	주도권/솔선수범/진취성	ˌɪˈnɪʃətɪv	[["5","직장","명사","주도권/솔선수범/진취성","남의 지시를 기다리지 않고 먼저 움직이는 태도","She took the initiative and called the client.","그녀가 먼저 나서서 고객에게 전화했어요.",""],["5","사회/직장","명사","새로운 계획/계획/사업","정책의 일환으로 새로운 활동을 시작할 때","The city launched a recycling initiative.","시는 재활용 사업을 시작했어요.",""]]
-3	직장/자연	명사	forecast	예측/전망/예보	ˈfɔɹˌkæst
+2	자연/여행	명사	forecast	예보/일기예보/날씨 예보	ˈfɔɹˌkæst	[["2","자연/여행","명사","예보/일기예보/날씨 예보","내일 우산이 필요할지 알아볼 때","The forecast says it'll rain tomorrow.","예보에 따르면 내일 비가 온대요.",""],["3","직장/사회","명사","예측/전망/전망치","다음 분기 매출을 미리 가늠할 때","We've revised our sales forecast.","매출 전망치를 수정했어요.",""]]
 5	직장	명사	projection	추정/전망	pɹəˈdʒɛkʃən
 5	직장	명사	prospect	전망/가망	ˈpɹɑspɛkt
 5	직장	명사	profitability	수익성	ˌpɹɑfɪtəˈbɪlɪti
@@ -4282,7 +4282,7 @@
 2	직장/사회	명사	claim	주장/단언	kleɪm	[["2","직장/사회","명사","주장/단언","근거가 있는지 검토할 내용","What evidence supports that claim?","그 주장을 뒷받침하는 근거가 뭔가요?",""],["3","쇼핑/직장","명사","청구/청구서/청구권","피해 보상을 위한 서류","I filed an insurance claim.","보험금을 청구했어요.",""],["3","사회","동사","주장하다/단언하다","사실임을 내세울 때","They claim the report is accurate.","그들은 그 보고서가 정확하다고 주장해요.",""],["3","여행/쇼핑","동사","찾다/수령하다/되찾다","수하물을 돌려받을 때","Where can I claim my bags?","어디서 짐을 찾을 수 있나요?",""]]
 2	직장/학교	명사	figure	수치/숫자	ˈfɪɡjɚ	[["2","직장/학교","명사","수치/숫자","통계 표를 읽을 때","That figure includes tax.","그 수치에는 세금이 포함돼요.",""],["3","사회","명사","인물/유명 인사","특정 분야에서 큰 역할을 한 사람","She was a key figure in the movement.","그녀는 그 운동의 핵심 인물이었어요.",""],["3","학교","명사","그림/도표/도형","교과서에서 번호를 붙인 자료","Look at the figure below.","아래 그림을 보세요.",""],["3","일상","동사","생각하다/판단하다/짐작하다","미국식 대화에서 나름대로 내린 결론","I figure we have an hour left.","한 시간 정도 남은 것 같아요.",""]]
 3	직장	명사	technician	기술자/기사	tɛkˈnɪʃən
-3	직장	명사	representative	대표/담당자	ˌɹɛpɹəˈzɛntətɪv
+3	직장/사회	명사	representative	대표/대표자/대리인	ˌɹɛpɹəˈzɛntətɪv	[["3","직장/사회","명사","대표/대표자/대리인","단체를 대신해 의견을 전하는 사람","Each team chose a representative.","각 팀에서 대표를 한 명씩 뽑았어요.",""],["3","직장/쇼핑","명사","담당자/직원","제품을 파는 회사에 연락할 때","Could I speak to a sales representative?","영업 담당자와 통화할 수 있을까요?",""],["4","학교/사회","형용사","대표적인/전형적인","표본이 전체의 특성을 잘 보여 주는지 물을 때","Is this sample representative of the whole class?","이 표본은 학급 전체를 잘 대표하나요?",""]]
 3	직장	명사	copywriter	광고 문안 작성자/카피라이터	ˈkɑpiˌɹaɪtɚ
 3	직장	명사	analyst	분석가/분석원	ˈænəlɪst
 3	직장	명사	auditor	회계 감사인/감사인	ˈɔdɪtɚ

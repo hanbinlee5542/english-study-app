@@ -532,6 +532,13 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
    formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss)
   expect(registered,lemma+' '+gloss).toBe(true)
  }
+ expect(word('Take a step back.','step')).toEqual(['걸음'])
+ expect(word('The kids sat on the front steps.','steps')).toEqual(['계단'])
+ expect(word('Please step aside.','step')).toEqual(['발을 내딛다'])
+ expect(word("He's an experienced technician.",'experienced')).toEqual(['경험이 많은'])
+ expect(word('I had experienced a headache before.','experienced')).toEqual(['경험하다'])
+ expect(word('Can you track monthly spending?','spending')).toEqual(['지출'])
+ expect(word('I enjoy spending time with you.','spending')).toEqual(['보내다'])
  expect(word('She has a degree in art.','degree')).toEqual(['학위'])
  expect(word('It was 25 degrees in the shade.','degrees')).toEqual(['도'])
  expect(word('I have math during third period.','period')).toEqual(['교시'])
@@ -766,8 +773,16 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
  }
  expect([...missing.keys()]).toEqual([])
 },30000)
-it('F04, P01 uses the contextual sense throughout school, shopping, emotions and essay exercises',()=>{
+it('F04, P01 uses the contextual sense in each family of recurring exercises',()=>{
  for(const [select,lemma,gloss,min] of [
+  [(i:Item)=>i.slot==='work-forecast','forecast','예측',42],
+  [(i:Item)=>['day-expect','day-change','day-conditions','land-check'].includes(i.pattern??''),'forecast','예보',108],
+  [(i:Item)=>i.slot==='role-sales','representative','담당자',34],
+  [(i:Item)=>i.pattern==='symptom-record','experience','경험하다',19],
+  [(i:Item)=>i.pattern==='habit-change','organize','정리하다',26],
+  [(i:Item)=>i.pattern==='debate-enough','spend','쓰다',81],
+  [(i:Item)=>['people-interview','people-expect','people-shadow','debate-minority','land-holiday','sport-time','play-tradition'].includes(i.pattern??'')||i.slot==='habit-out','spend','보내다',474],
+  [(i:Item)=>['task-clear','help-write','help-easier','class-panic'].includes(i.pattern??''),'step','단계',374],
   [(i:Item)=>i.slot==='study-edit','introduction','서론',37],
   [(i:Item)=>i.pattern==='mood-acting','expression','표정',60],
   [(i:Item)=>i.pattern==='debate-evidence','argument','주장',81],

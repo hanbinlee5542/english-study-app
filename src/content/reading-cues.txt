@@ -1065,3 +1065,21 @@ promote|승진시키다|@ her/him/me/them to;@ to manager
 promote|촉진하다|@ healthy/growth/health/equality
 patron|단골손님|regular/loyal @
 patron|후원자|@ of the arts;@ of art
+spend|쓰다|how much did * @ on;how much * @ on;how much * * @ on;@ money/cash/dollars;@ on research
+spend|보내다|@ time/months/hours/weeks/saturday/sunday;@ more time;@ the weekend/summer/day/afternoon/morning;@ an afternoon;@ so many summers;time * @;years * @
+step|단계|next/final @;write down the @;which @ i;note of the @;@ in the process
+step|걸음|took her/his first @;a @ back/forward;two/three @ closer/forward/back
+step|계단|front/stone/wooden @;on the @ of
+step|발을 내딛다|@ onto;please @ back/forward/aside;don't @ on;@ on my foot
+forecast|예측|sales/growth/earnings/economic @;revise/revising/revised/revises the @
+forecast|예보|weather @;check/checked the @;the @ says;the @ keeps changing;the @ had been wrong all week
+representative|대표|union/class/student/team @;chose/elected a @
+representative|담당자|sales/service/support @
+representative|대표적인|@ of the;@ sample/example
+experience|경험하다|had/have/has @ a/an/dizziness/pain/heartburn;@ back pain;to @ life
+experienced|경험이 많은|an @ designer/teacher/worker/technician/manager;@ staff
+organize|정리하다|@ my day;@ the binders;@ the class notes
+organized|정리를 잘하는|stay/very/well @;an @ person
+spending|지출|monthly/government/public/household @;cut/reduce @ on
+require|요구하다|@ us/him/her/them/you to;@ by law
+required|필수의|@ course/reading/field/fields/documents

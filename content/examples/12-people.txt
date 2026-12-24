@@ -8,7 +8,7 @@ huge|A huge ship appeared on the horizon.|수평선에 거대한 배가 나타�
 become:became|We became friends in high school.|우리는 고등학교 때 친구가 됐어요.|become 뒤에 명사나 형용사를 바로 붙여요.|become popular 인기를 얻다
 believe|Do you believe his story?|그 사람 이야기를 믿어요?
 collect:collects|My uncle collects old coins.|삼촌은 옛날 동전을 모으세요.
-decide:decided spend|We decided to spend the summer here.|우리는 여기서 여름을 보내기로 했어요.|하기로 결정한 행동 앞에 to를 붙여요.
+decide:decided|We decided to spend the summer here.|우리는 여기서 여름을 보내기로 했어요.|하기로 결정한 행동 앞에 to를 붙여요.
 describe|Can you describe the bag you lost?|잃어버린 가방이 어떻게 생겼는지 설명해 주시겠어요?|설명할 대상을 describe 뒤에 바로 붙여요.
 drop:dropped heavy|I dropped a heavy box on my foot.|무거운 상자를 제 발 위에 떨어뜨렸어요.
 expect|We expect a long line at the entrance.|입구에 긴 줄이 있을 것으로 예상해요.|expect 뒤에 to를 붙여 앞으로 할 일도 표현해요.|expect to arrive 도착할 것으로 예상하다

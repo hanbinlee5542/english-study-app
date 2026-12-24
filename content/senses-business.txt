@@ -19,3 +19,14 @@ acquisition|5|직장|명사|인수/취득/매입|다른 기업이나 자산을 �
 payroll|5|직장|명사|급여 명부/급여 대장|급여를 받는 직원들의 이름이 있는 목록|We have twenty people on the payroll.|우리 회사에서 급여를 받는 사람은 스무 명이에요.
 payroll|5|직장|명사|급여 관리/급여 처리|직원에게 줄 임금을 계산하고 지급하는 일|Who handles payroll here?|여기서 급여 업무는 누가 맡나요?
 payroll|5|직장|명사|급여 총액/인건비 총액|직원들에게 지급하는 임금의 합계|Our monthly payroll rose by five percent.|월 급여 총액이 5퍼센트 올랐어요.
+spend|2|일상/쇼핑|동사|쓰다/지출하다/소비하다/돈을 쓰다|어디에 얼마를 냈는지 물을 때|How much did you spend on groceries?|식료품 사는 데 얼마 썼어요?
+spend|2|일상/취미|동사|보내다/시간을 보내다|주말에 주로 무엇을 하는지 말할 때|We like to spend the weekend at the beach.|우리는 해변에서 주말 보내는 걸 좋아해요.
+step|3|직장/학교|명사|단계/절차|순서가 있는 작업에서|What's the next step in the process?|이 절차의 다음 단계는 뭔가요?
+step|2|일상/건강|명사|걸음/발걸음/한 걸음|아이가 처음 혼자 걸을 때|Our baby took her first steps today.|오늘 우리 아기가 처음으로 걸음마를 뗐어요.
+step|2|일상/여행|명사|계단/층계/계단 한 단|현관 앞에서 앉을 자리|I'll wait on the front steps.|현관 앞 계단에서 기다릴게요.
+step|3|일상/여행|동사|발을 내딛다/발을 딛다/밟다|버스에 타려고 한 발을 옮길 때|She stepped onto the bus.|그녀는 버스에 올라탔어요.
+forecast|3|직장/사회|명사|예측/전망/전망치|다음 분기 매출을 미리 가늠할 때|We've revised our sales forecast.|매출 전망치를 수정했어요.
+forecast|2|자연/여행|명사|예보/일기예보/날씨 예보|내일 우산이 필요할지 알아볼 때|The forecast says it'll rain tomorrow.|예보에 따르면 내일 비가 온대요.
+representative|3|직장/사회|명사|대표/대표자/대리인|단체를 대신해 의견을 전하는 사람|Each team chose a representative.|각 팀에서 대표를 한 명씩 뽑았어요.
+representative|3|직장/쇼핑|명사|담당자/직원|제품을 파는 회사에 연락할 때|Could I speak to a sales representative?|영업 담당자와 통화할 수 있을까요?
+representative|4|학교/사회|형용사|대표적인/전형적인|표본이 전체의 특성을 잘 보여 주는지 물을 때|Is this sample representative of the whole class?|이 표본은 학급 전체를 잘 대표하나요?

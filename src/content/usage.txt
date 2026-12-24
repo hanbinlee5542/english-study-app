@@ -41,7 +41,7 @@ perfect|형용사|조건이 모두 맞을 때|It's a perfect day for a picnic.|�
 object|동사|제안에 동의하지 않을 때|Some neighbors object to the plan.|일부 이웃은 그 계획에 반대해요.|반대하는 대상 앞에 to를 붙여요. 동작을 말할 때는 동명사를 써요.|object to paying extra 추가로 내는 것에 반대하다
 permit|동사|규정상 가능하게 할 때|The library does not permit food inside.|도서관 안에서는 음식물을 허용하지 않아요.|동사는 두 번째 음절에, 허가증을 가리키는 명사는 첫 음절에 힘을 줘요.
 grade|명사:학년|학교에서 몇 번째 해인지 말할 때|My brother is in third grade.|제 남동생은 3학년이에요.|미국식 영어에서 학년은 in 뒤에 서수와 grade를 붙여 나타내요.|in sixth grade 6학년에 재학 중인
-quarter|명사:15분|시각을 말할 때|It's a quarter past six.|6시 15분이에요.|past는 정각이 지난 시간을, to는 다음 정각까지 남은 시간을 말해요.|a quarter to six 6시 15분 전
+quarter|명사:15분|시각을 말할 때|It's a quarter past six.|6시 15분이에요.|a quarter는 한 시간의 4분의 1인 15분이에요. past는 정각에서 지난 시간을, to는 다음 정각까지 남은 시간을 나타내요.|a quarter to six 6시가 되기 15분 전인 5시 45분
 apply|동사:신청하다|장학금이나 일자리를 구할 때|I plan to apply for a scholarship.|저는 장학금을 신청할 계획이에요.|얻고 싶은 것 앞에는 for, 지원서를 내는 기관 앞에는 to를 써요.|apply to a university 대학에 지원하다
 apply|동사:적용하다|배운 방법을 실제 문제에 쓸 때|Apply this rule to the next problem.|다음 문제에 이 규칙을 적용하세요.|apply 뒤에 사용할 방법을, to 뒤에 그 방법이 쓰일 대상을 말해요.
 argue|동사:다투다|의견이 달라 언성을 높일 때|We sometimes argue about money.|우리는 가끔 돈 문제로 다퉈요.|상대는 with 뒤에, 다툰 이유는 about 뒤에 말해요.|argue with a friend 친구와 다투다

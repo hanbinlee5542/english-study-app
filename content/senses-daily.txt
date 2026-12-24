@@ -1,6 +1,6 @@
 # 같은 표기지만 사용 장면이 다른 기기와 일상 표현
-account|2|쇼핑/직장|명사|계좌/통장/은행 계좌|은행에 돈을 넣을 때|I opened a savings account.|저축 계좌를 개설했어요.
-account|2|기술|명사|계정/사용자 계정|앱에서 로그인할 때|Create a new account with your email.|이메일로 새 계정을 만드세요.
+account|2|쇼핑/직장|명사|계좌/통장/은행 계좌/예금 계좌|은행에 돈을 넣을 때|I opened a savings account.|저축 계좌를 개설했어요.
+account|2|기술|명사|계정/사용자 계정/이용자 계정|앱에서 로그인할 때|Create a new account with your email.|이메일로 새 계정을 만드세요.
 account|4|사회|명사|설명/보고/기록|목격자가 전하는 사건 경위|She gave a detailed account of the incident.|그녀는 사건 경위를 자세히 설명했어요.
 cloud|1|기술|명사|클라우드/온라인 저장 공간|여러 기기에서 파일을 열 때|I keep my photos in the cloud.|저는 사진을 클라우드에 보관해요.
 cloud|1|자연|명사|구름|하늘에서 해를 가리는 것|A cloud covered the sun.|구름이 해를 가렸어요.
@@ -20,7 +20,7 @@ backup|3|기술|명사|백업/백업 파일/예비 사본|파일을 잃을 때�
 backup|3|직장|명사|지원/지원 인력/보조 인력|일손이 부족할 때|We need backup at the front desk.|안내 데스크에 지원 인력이 필요해요.
 text|1|학교|명사|글/본문/텍스트|책에서 읽는 내용|Read the text on page ten.|10쪽의 본문을 읽으세요.
 text|1|기술/일상|명사|문자 메시지/문자|휴대폰에 도착한 짧은 소식|I got a text from my sister.|언니한테서 문자가 왔어요.
-text|2|기술/일상|동사|문자를 보내다/문자하다/문자 메시지를 보내다|스마트폰으로 도착을 알리는 행동|Text me when you get home.|집에 도착하면 문자해 줘.
+text|2|기술/일상|동사|문자를 보내다/문자하다/문자 메시지를 보내다/문자 보내다|스마트폰으로 도착을 알리는 행동|Text me when you get home.|집에 도착하면 문자해 줘.
 clip|2|기술/취미|명사|짧은 영상/영상 클립/동영상 클립|동영상의 한 부분|We watched a clip from the movie.|영화의 한 장면을 봤어요.
 clip|2|일상/학교|명사|클립/집게|종이를 묶어 두는 물건|I need a clip for these papers.|이 서류들을 묶을 클립이 필요해요.
 clip|3|일상|동사|집게로 고정하다/끼우다/고정하다|옷깃에 마이크를 달 때|Clip the microphone to your shirt.|마이크를 셔츠에 고정하세요.
@@ -33,7 +33,7 @@ drive|1|여행/일상|동사|운전하다/차를 몰다|자동차를 움직일 �
 drive|2|여행|명사|드라이브/자동차 여행/차로 가는 길/자동차로 나들이/자동차로 가는 길|바닷길로 기분 전환을 나갈 때|Let's go for a drive along the coast.|해안 도로로 드라이브하러 가요.
 drive|3|기술|명사|저장 장치/드라이브|컴퓨터 파일을 담는 기기|Save a copy on an external drive.|외장 드라이브에 사본을 저장하세요.
 drive|4|감정/직장|명사|추진력/의욕/열정|스스로 목표를 향해 나아가는 힘|She has the drive to finish this project.|그녀에겐 이 프로젝트를 끝낼 추진력이 있어요.
-link|2|기술|명사|링크/연결 주소|클릭하면 다른 웹페이지로 이동|Tap the link in the email.|이메일에 있는 링크를 누르세요.
+link|2|기술|명사|링크/연결 주소/하이퍼링크/웹 링크|클릭하면 다른 웹페이지로 이동|Tap the link in the email.|이메일에 있는 링크를 누르세요.
 link|3|사회/학교|명사|연관성/관련성/관계|두 현상 사이에 공통점이 있을 때|Is there a link between sleep and memory?|수면과 기억력 사이에 연관성이 있을까요?
 link|3|기술/사회|동사|연결하다/관련짓다/연동하다|별도의 두 서비스를 하나로 쓸 때|Link your account to the app.|계정을 앱에 연결하세요.
 feed|1|음식/자연|동사|먹이를 주다/먹이다/밥을 주다|배고픈 반려동물을 돌볼 때|It's my turn to feed the cat.|제가 고양이 밥을 줄 차례예요.
@@ -44,7 +44,7 @@ view|3|기술|동사|보다/열람하다/조회하다|웹에서 문서를 열 �
 pin|2|일상/쇼핑|명사|핀/고정 핀/옷핀|천을 임시로 고정하는 작은 물건|Hold the fabric in place with a pin.|핀으로 천을 고정하세요.
 pin|2|기술/쇼핑|명사|비밀번호/개인 식별 번호/핀 번호|카드 결제 때 입력하는 숫자|Enter your PIN here.|여기에 비밀번호를 입력하세요.|pɪn|PIN
 pin|3|기술|동사|고정하다/상단에 고정하다|채팅방 위에 공지를 남길 때|Can you pin that message?|그 메시지를 상단에 고정해 줄래요?
-comment|2|기술|명사|댓글/답글|게시물 아래에 남기는 글|I left a comment under her video.|그녀의 영상에 댓글을 남겼어요.
+comment|2|기술|명사|댓글/답글/덧글/코멘트|게시물 아래에 남기는 글|I left a comment under her video.|그녀의 영상에 댓글을 남겼어요.
 comment|3|사회/직장|명사|의견/논평/말/발언|회의에서 생각을 덧붙일 때|Can I make a quick comment?|한마디 해도 될까요?
 comment|3|사회|동사|논평하다/의견을 말하다/언급하다|질문을 받고 입장을 밝힐 때|They declined to comment on the report.|그들은 그 보도에 대한 논평을 거부했어요.
 glass|2|일상|명사|유리|창문을 만드는 투명한 재료|The door is made of glass.|문은 유리로 만들어졌어요.
@@ -82,13 +82,13 @@ ship|1|여행|명사|선박/배|바다를 건널 때|The ship reached the island
 ship|2|쇼핑/직장|동사|발송하다/배송하다/보내다/운송하다|주문한 제품이 출고될 때|We'll ship your order tomorrow.|주문하신 상품은 내일 발송할게요.
 return|2|쇼핑|동사|반품하다/돌려주다/반환하다|산 물건이 맞지 않아 매장에 갈 때|Can I return this jacket?|이 재킷을 반품할 수 있나요?
 return|3|여행|명사|귀환/복귀/돌아옴|집으로 돌아오는 일|We celebrated his return home.|우리는 그가 집에 돌아온 걸 축하했어요.
-register|2|기술/학교|동사|등록하다/신청하다|행사에 참가할 때|You can register for the workshop online.|워크숍은 온라인으로 신청할 수 있어요.
+register|2|기술/학교|동사|등록하다/신청하다|행사에 참가할 때|You can register for the workshop online.|워크숍 참가 신청은 온라인으로 할 수 있어요.
 register|2|쇼핑|명사|계산대/금전 등록기|매장에서 줄을 서서 결제할 때|Please pay at the register.|계산대에서 결제해 주세요.
 credit|2|쇼핑|명사|신용/외상/신용 거래/외상 거래|나중에 결제하는 방식|We bought the sofa on credit.|우리는 소파를 외상으로 샀어요.
 credit|3|학교|명사|학점/이수 학점|대학 졸업 요건을 채울 때|I need one more credit to graduate.|졸업하려면 한 학점이 더 필요해요.
 credit|3|직장|명사|공로/인정|누가 성과를 이뤘는지 밝힐 때|She gave her team all the credit.|그녀는 모든 공을 팀에 돌렸어요.
-type|2|기술/직장|동사|타이핑하다/입력하다/타자를 치다|키보드로 문장을 쓸 때|Type your name here.|여기에 이름을 입력하세요.
-type|2|일상/학교|명사|종류/유형/형태|여러 가지 중 어떤 것인지 물을 때|What type of music do you like?|어떤 종류의 음악을 좋아하세요?
+type|2|기술/직장|동사|타이핑하다/입력하다/타자를 치다/타자를 입력하다/타자 치다|키보드로 문장을 쓸 때|Type your name here.|여기에 이름을 입력하세요.
+type|2|일상/학교|명사|종류/유형/형태/타입|여러 가지 중 어떤 것인지 물을 때|What type of music do you like?|어떤 종류의 음악을 좋아하세요?
 rate|3|직장/사회|명사|비율/률/속도|시간에 따른 증가 정도|Sales are growing at a steady rate.|매출이 일정한 속도로 증가하고 있어요.
 rate|3|쇼핑/여행|명사|요금/가격/단가|호텔에 하루 묵는 비용|What's the rate for a single room?|1인실 요금은 얼마인가요?
 rate|3|쇼핑/기술|동사|평가하다/평점을 매기다/점수를 주다|서비스 이용 후 별점을 줄 때|How would you rate our service?|저희 서비스를 어떻게 평가하시겠어요?

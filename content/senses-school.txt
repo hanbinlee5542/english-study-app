@@ -4,35 +4,35 @@ instrument|4|기술/학교|명사|기구/측정기/계기/도구|실험에서 �
 event|2|취미/사회|명사|행사/이벤트|사람들을 초대한 모임|The outdoor event starts at noon.|야외 행사는 정오에 시작해요.
 event|3|사회/학교|명사|사건/일|역사에 남는 일|The book describes the events of that day.|그 책은 그날 일어난 사건들을 묘사해요.
 event|3|취미|명사|경기 종목/종목|수영 대회에서 출전하는 분야|She competed in three events.|그녀는 세 종목에 출전했어요.
-course|2|학교|명사|강좌/과정/수업/강의|한 학기 동안 수강하는 것|I'm taking a course in photography.|사진 강좌를 듣고 있어요.
+course|2|학교|명사|강좌/과정/수업/강의|한 학기 동안 수강하는 것|I'm taking a course in photography.|사진 촬영 강좌를 듣고 있어요.
 course|3|음식|명사|코스/요리/한 가지 요리|식사 중 순서대로 나오는 음식|Fish was the main course.|주요리는 생선이었어요.
 course|4|여행|명사|항로/진로/경로|배가 나아가는 방향|The ship changed course to avoid the storm.|배는 폭풍을 피하려고 항로를 바꿨어요.
-grade|2|학교|명사|성적/점수|시험 결과|I got a good grade on the test.|시험에서 좋은 점수를 받았어요.
+grade|2|학교|명사|성적/점수/시험 점수/시험 성적|시험 결과|I got a good grade on the test.|시험에서 좋은 점수를 받았어요.
 grade|2|학교|명사|학년|학교에서 몇 번째 해인지 말할 때|My brother is in third grade.|제 남동생은 3학년이에요.
 grade|3|학교|동사|채점하다/성적을 매기다|교사가 시험지를 검토할 때|I have to grade these papers tonight.|오늘 밤 이 시험지들을 채점해야 해요.
-speech|2|학교/사회|명사|연설/발표|청중 앞에서 준비한 내용을 말할 때|I practiced my speech in front of the mirror.|저는 거울 앞에서 연설을 연습했어요.
+speech|2|학교/사회|명사|연설/발표/연설문/스피치|청중 앞에서 준비한 내용을 말할 때|I practiced my speech in front of the mirror.|저는 거울 앞에서 연설을 연습했어요.
 speech|3|학교/기술|명사|말/말하기/음성/말투|듣기 자료에서 사람의 소리를 다룰 때|Fast speech can be hard to follow.|빠른 말은 알아듣기 어려울 수 있어요.
 article|2|학교/사회|명사|기사/글/기고문|신문이나 잡지에서 읽는 내용|I read an article about electric cars.|전기차에 관한 기사를 읽었어요.
 article|3|학교|명사|관사|영어 문법에서 명사 앞의 a나 the|The word “an” is an article.|an은 관사예요.
 article|5|사회|명사|조항/조문/조|법률이나 조약에서 번호가 붙은 부분|Article three explains the rules for voting.|제3조에서는 투표 규칙을 설명해요.
-symbol|2|학교/기술|명사|기호/표시/부호|수학에서 덧셈을 나타내는 표식|A plus sign is the symbol for addition.|더하기 표시는 덧셈 기호예요.
+symbol|2|학교/기술|명사|기호/표시/부호|수학에서 덧셈을 나타내는 표식|A plus sign is the symbol for addition.|더하기 기호는 덧셈을 나타내요.
 symbol|3|사회/취미|명사|상징/상징물|평화를 나타내는 비둘기|The dove is a symbol of peace.|비둘기는 평화의 상징이에요.
-quarter|2|학교|명사|사분의 일/4분의 1|같은 크기 네 부분 중 한 부분|We ate a quarter of the pie.|우리는 파이의 4분의 1을 먹었어요.
+quarter|2|학교|명사|사분의 일/4분의 1/4분의 일/사분의 1|같은 크기 네 부분 중 한 부분|We ate a quarter of the pie.|우리는 파이의 4분의 1을 먹었어요.
 quarter|2|일상|명사|15분/십오 분|시각을 말할 때|It's a quarter past six.|6시 15분이에요.
-quarter|2|쇼핑/여행|명사|25센트 동전/쿼터|1달러를 똑같은 동전 네 개로 바꿨을 때|Four quarters make a dollar.|25센트짜리 동전 네 개는 1달러예요.
+quarter|2|쇼핑/여행|명사|25센트 동전/쿼터/25센트/25센트짜리 동전|1달러를 똑같은 동전 네 개로 바꿨을 때|Four quarters make a dollar.|25센트짜리 동전 네 개는 1달러예요.
 quarter|4|직장|명사|분기|회사의 세 달치 매출을 이야기할 때|Sales rose in the last quarter.|지난 분기에 매출이 올랐어요.
-principal|2|학교|명사|교장/학교장|학교 운영을 책임지는 사람|Our principal welcomed the new students.|교장 선생님이 신입생들을 환영하셨어요.
+principal|2|학교|명사|교장/학교장/교장 선생님|학교 운영을 책임지는 사람|Our principal welcomed the new students.|교장 선생님이 신입생들을 환영하셨어요.
 principal|4|학교/직장|형용사|주된/주요한/가장 중요한|여러 원인 중 가장 큰 것을 꾸밀 때|What was the principal reason for the delay?|지연된 주된 이유가 뭐였나요?
 pupil|2|학교|명사|학생/초등학생|학교에서 배우는 어린이|Each pupil received a notebook.|학생마다 공책을 한 권씩 받았어요.
 pupil|4|건강/학교|명사|동공/눈동자|밝기에 따라 크기가 달라지는 눈의 일부|The pupil gets smaller in bright light.|밝은 곳에서는 동공이 작아져요.
-partner|2|학교/취미|명사|짝/파트너/상대|수업에서 둘씩 활동할 때|Practice the conversation with a partner.|짝과 함께 대화를 연습하세요.
+partner|2|학교/취미|명사|짝/파트너/상대/짝꿍|수업에서 둘씩 활동할 때|Practice the conversation with a partner.|짝과 함께 대화를 연습하세요.
 partner|3|직장|명사|동업자/사업 파트너|함께 사업을 운영하는 사람|I started a bakery with my business partner.|동업자와 함께 빵집을 열었어요.
 partner|3|일상/사회|명사|동반자/연인/배우자|삶을 함께하는 사람|My partner and I live in Seattle.|저는 제 동반자와 시애틀에 살아요.
 apply|2|학교/직장|동사|신청하다/지원하다|장학금이나 일자리를 구할 때|I plan to apply for a scholarship.|저는 장학금을 신청할 계획이에요.
 apply|3|학교/직장|동사|적용하다/활용하다|배운 방법을 실제 문제에 쓸 때|Apply this rule to the next problem.|다음 문제에 이 규칙을 적용하세요.
 apply|3|건강/일상|동사|바르다/칠하다|피부에 크림을 펴 놓을 때|I apply the cream with a brush.|저는 솔로 크림을 발라요.
 argue|2|학교/사회|동사|주장하다/논증하다|토론에서 근거를 들어 의견을 말할 때|Some people argue that the park should stay open.|공원을 계속 개방해야 한다고 주장하는 사람들이 있어요.
-argue|2|감정/일상|동사|다투다/말다툼하다/언쟁하다/싸우다|의견이 달라 언성을 높일 때|We sometimes argue about money.|우리는 가끔 돈 문제로 다퉈요.
+argue|2|감정/일상|동사|다투다/말다툼하다/언쟁하다/싸우다/말싸움하다/논쟁하다|의견이 달라 언성을 높일 때|We sometimes argue about money.|우리는 가끔 돈 문제로 다퉈요.
 expression|3|학교/일상|명사|표현/말/어구|외국어로 뜻을 전할 때 쓰는 말투나 문구|Is this a common expression in English?|이건 영어에서 자주 쓰는 표현인가요?
 expression|3|감정/일상|명사|표정/얼굴 표정|눈과 입 주변에 감정이 드러날 때|I could tell from his expression that he was worried.|그의 표정을 보니 걱정하고 있다는 걸 알 수 있었어요.
 argument|3|감정/일상|명사|논쟁/말다툼/다툼/언쟁|두 사람이 서로 언성을 높일 때|We had an argument about money.|우리는 돈 문제로 말다툼했어요.
@@ -73,10 +73,10 @@ even|1|일상|부사|심지어/조차|뜻밖의 사례를 강조할 때|Even my 
 positive|3|감정|형용사|긍정적인|어떤 변화의 좋은 면을 말할 때|Tell me one positive thing and one negative thing about the move.|이사해서 좋은 점 하나와 나쁜 점 하나를 말해 줘.
 negative|3|감정|형용사|부정적인|어떤 변화의 나쁜 면을 말할 때|Tell me one positive thing and one negative thing about the move.|이사해서 좋은 점 하나와 나쁜 점 하나를 말해 줘.
 volume|1|기술|명사|음량/볼륨/소리 크기|영상이나 음악을 들을 때 조절하는 소리의 크기|Can you turn down the TV volume?|텔레비전 소리를 좀 줄여 줄래요?
-equal|2|학교/사회|형용사|동등한/같은/평등한|모든 사람에게 공평하게 시간을 주는 상황|Everyone gets an equal amount of time.|모두에게 같은 시간이 주어져요.
+equal|2|학교/사회|형용사|동등한/같은/평등한/동일한/동등하다/같다/평등하다|모든 사람에게 공평하게 시간을 주는 상황|Everyone gets an equal amount of time.|모두에게 같은 시간이 주어져요.
 junior|3|직장|형용사|하급의/손아래의/하위 직급의/주니어의|회사에서 경력이나 지위가 상대적으로 낮은 직원의 직함|We pair each junior developer with a mentor.|주니어 개발자마다 멘토를 한 명씩 연결해 줘요.
 passive|3|사회|형용사|수동적인/소극적인|수업에서 스스로 나서지 않는 태도를 말할 때|The teacher asked us to take a less passive role in class.|선생님은 수업 시간에 좀 더 적극적으로 참여하라고 하셨어요.
-voice|2|취미/건강|명사|목소리|듣고 사람을 알아볼 수 있는 소리|I recognized his voice right away.|목소리만 듣고도 바로 그인 줄 알았어요.
+voice|2|취미/건강|명사|목소리/음성|듣고 사람을 알아볼 수 있는 소리|I recognized his voice right away.|목소리만 듣고도 바로 그인 줄 알았어요.
 acute|4|건강|형용사|급성의|질환이 갑자기 시작되어 빠르게 진행할 때|The doctor treated me for an acute infection.|의사 선생님이 급성 감염을 치료해 주셨어요.
 parallel|4|기술|형용사|병렬의/병행하는|컴퓨터가 여러 작업을 동시에 수행하는 방식|Parallel processing can save time.|병렬 처리로 시간을 아낄 수 있어요.
 division|5|사회|명사|분열/분열 상태|의견 차이로 한 집단이 여러 편으로 갈라진 상황|The decision caused deep divisions within the party.|그 결정은 당내에 깊은 분열을 일으켰어요.
@@ -94,7 +94,7 @@ odd|3|감정/일상|형용사|이상한/특이한/기묘한/묘한|평소와 달
 positive|3|학교|형용사|양의/양수의/플러스의|0보다 큰 수를 설명할 때|A positive number is greater than zero.|양수는 0보다 커요.
 negative|3|학교|형용사|음의/음수의/마이너스의|0보다 작은 수를 설명할 때|The temperature dropped to negative five degrees.|기온이 영하 5도까지 떨어졌어요.
 volume|3|학교|명사|부피/용적/체적|입체도형이 공간에서 차지하는 크기를 구할 때|Find the volume of the cube.|정육면체의 부피를 구하세요.
-equal|2|학교|동사|같다/이다/같은 값이 되다|등호 자리에 넣어 계산 결과를 소리 내어 읽을 때|Two plus three equals five.|2 더하기 3은 5예요.
+equal|2|학교|동사|같다/이다/같은 값이 되다/~와 같다|등호 자리에 넣어 계산 결과를 소리 내어 읽을 때|Two plus three equals five.|2 더하기 3은 5예요.
 division|2|학교|명사|나눗셈/나누기|한 수를 다른 수로 나누어 몫을 구하는 연산|We practiced multiplication and division.|우리는 곱셈과 나눗셈을 연습했어요.
 division|3|직장|명사|사업부/부서/부문|회사 안에서 특정 업무를 맡는 큰 조직|She joined the sales division last year.|그녀는 지난해 영업 부서에 합류했어요.
 parallel|3|학교|형용사|평행한/나란한|같은 평면에서 두 직선이 아무리 길어져도 만나지 않을 때|Draw two parallel lines.|평행한 두 직선을 그리세요.

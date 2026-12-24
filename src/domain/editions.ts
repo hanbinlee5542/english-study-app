@@ -26,6 +26,8 @@ const oldAnswers=new Map<string,string[][]>([
  ['base-can|캔',[['통조림','깡통']]],
  ['base-smoke|담배를 피우다',[['흡연하다','담배 피다']]],
  ['base-downtown|시내로',[['도심으로','시내에서']]],
+ ['base-express|급행의',[['고속의','급행','속달의','특급의']]],
+ ['base-code|번호',[['인증 번호','인증 코드','비밀번호','코드']]],
  ['phrase:subway-line|지하철 노선',[['지하철 호선','지하철 선로']]]
 ])
 

@@ -309,7 +309,7 @@ base-exam|시험|0NICAePjFBXPIcet
 base-test|시험|lxfYiyIZpn-pKQRp
 base-question|질문|sVeXGohB068D7n6N
 base-sentence|문장|C6kgfhMEefM0ldJx
-base-text|글|LJ6kQL6hDfEP8gBp
+base-text|글|52B-SuPmt1TMDMyH
 base-text|문자 메시지|a8GinP6DNyR8_Bz5
 base-list|목록|ExqWVmxks8qOur7T
 base-alphabet|알파벳|6VrsnACHEQ-b8zXT

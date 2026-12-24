@@ -1,7 +1,7 @@
 talent|She showed musical talent at an early age.|그녀는 어린 나이에 음악적 재능을 보였어요.
 musician:musicians perform|Local musicians perform here every Friday.|지역 음악가들이 금요일마다 이곳에서 공연해요.
 jazz|I listen to pop in the morning and jazz at night.|아침에는 팝을 듣고 밤에는 재즈를 들어요.
-album fantastic|Their new album sounds fantastic.|이 밴드의 새 앨범은 정말 듣기 좋아요.
+album fantastic|Their new album sounds fantastic.|그들의 새 앨범은 정말 듣기 좋아요.
 photographer creative|The photographer found a creative way to use the light.|사진가는 빛을 창의적으로 활용할 방법을 찾아냈어요.
 poster print|Let's print a poster for the concert.|공연 포스터를 인쇄하자.
 painter|My favorite painter often paints city streets.|제가 가장 좋아하는 화가는 도시의 거리를 자주 그려요.
@@ -13,12 +13,12 @@ hike:hiked|We hiked through the forest to a lake.|우리는 숲을 가로질러 
 imagine|Can you imagine living on the moon?|달에서 사는 모습을 상상할 수 있나요?|어떤 행동을 상상한다고 할 때 imagine 뒤에 동명사를 써요.
 interesting|That sounds like an interesting idea.|흥미로운 생각 같아요.|흥미를 불러일으키는 대상은 interesting, 흥미를 느끼는 사람은 interested로 표현해요.
 exciting|The final few minutes of the game were exciting.|경기 마지막 몇 분이 아주 흥미진진했어요.
-skill|Listening is a skill you can practice every day.|듣기는 매일 연습할 수 있는 기술이에요.
-injury|A knee injury kept him out of the game.|무릎 부상 때문에 그는 경기에 나가지 못했어요.
+skill|Listening is a skill you can practice every day.|듣기 실력은 매일 연습해서 기를 수 있어요.
+injury|A knee injury kept him out of the game.|그는 무릎을 다쳐 경기에 나가지 못했어요.|keep someone out of는 누군가가 참여하거나 들어가지 못하게 한다는 뜻이에요.
 image|Tap the image to make it larger.|이미지를 누르면 더 크게 볼 수 있어요.
 level|This class is just right for my level.|이 수업은 제 수준에 딱 맞아요.
 semester biology|I'm taking biology this semester.|저는 이번 학기에 생물학을 수강하고 있어요.
-fact opinion|Is that a fact or your opinion?|그것은 사실인가요, 본인의 의견인가요?
+fact opinion|Is that a fact or your opinion?|그건 사실인가요, 아니면 개인적인 의견인가요?
 meaning|Can you guess the meaning from the context?|문맥에서 뜻을 짐작할 수 있나요?
 reason absent|Is there a reason you were absent yesterday?|어제 결석한 이유가 있나요?
 education|My grandparents helped pay for my education.|조부모님께서 제 교육비를 보태 주셨어요.
@@ -27,19 +27,19 @@ reading writing|Reading and writing are separate skills.|읽기와 쓰기는 서
 discussion topic|What's the topic of today's discussion?|오늘 토론의 주제는 뭐예요?
 paragraph underline|Underline the last sentence of each paragraph.|각 문단의 마지막 문장에 밑줄을 그으세요.
 grammar vocabulary|The book covers both grammar and vocabulary.|그 책은 문법과 어휘를 모두 다뤄요.
-pronunciation spelling|Check the spelling and pronunciation of each word.|각 단어의 철자와 발음을 확인하세요.|동사는 pronounce이지만 명사는 가운데 o가 빠진 pronunciation이에요.
+pronunciation spelling|Check the spelling and pronunciation of each word.|각 단어의 철자와 발음을 확인하세요.|동사 pronounce의 oun이 명사 pronunciation에서는 un으로 바뀌어요.
 translation|I read the novel in translation.|저는 그 소설을 번역본으로 읽었어요.
 chart|The chart shows how the class voted.|도표를 보면 반 친구들이 어떻게 투표했는지 알 수 있어요.
 graph|Draw a graph of the daily temperatures.|날짜별 기온을 그래프로 그리세요.
 half|Half of the seats were empty.|좌석의 절반이 비어 있었어요.|half of 뒤의 명사가 seats처럼 복수이면 동사도 복수에 맞춰요.
-percent|Eighty percent of the students ride the bus.|학생의 80퍼센트가 버스를 타요.|숫자가 커져도 percent 뒤에 s를 붙이지 않아요.
+percent|Eighty percent of the students ride the bus.|학생의 80퍼센트가 버스를 타요.|숫자 뒤에서 비율을 말할 때 percent에 s를 붙이지 않아요.
 geography|We studied rivers in geography today.|오늘 지리 시간에는 강에 대해 배웠어요.
 chemistry laboratory|Our chemistry class meets in the laboratory.|화학 수업은 실험실에서 진행돼요.|학문을 나타내는 chemistry 앞에는 보통 관사를 쓰지 않아요.
 physics professor|My physics professor showed us how a magnet works.|물리학 교수님이 자석의 원리를 보여 주셨어요.
-headteacher|At my old school in London, we called the principal the headteacher.|제가 다니던 런던 학교에서는 교장 선생님을 headteacher라고 불렀어요.|영국식 headteacher에 해당하는 미국식 표현은 principal이에요.
+headteacher|At my old school in London, we called the principal the headteacher.|전에 제가 다니던 런던의 학교에서는 교장 선생님을 headteacher라고 불렀어요.|영국식 headteacher에 해당하는 미국식 표현은 principal이에요.
 playground|The children are playing on the playground.|아이들이 운동장에서 놀고 있어요.
 hallway locker|My locker is at the end of the hallway.|제 사물함은 복도 끝에 있어요.
-campus|Do you live on campus?|학교 안에서 살고 있나요?|대학 안에서 지내거나 활동하는 경우 on campus라고 해요.|off campus 교외에서
+campus|Do you live on campus?|학교 안에서 살고 있나요?|대학 안에서 지내거나 활동하는 경우 on campus라고 해요.|off campus 학교 밖에서
 beginner:beginners|This class is for beginners.|이 수업은 초보자를 위한 거예요.
 scissors|These scissors are sharp.|이 가위는 날이 잘 들어요.|가위 한 자루를 말할 때도 scissors는 복수로 써요.|a pair of scissors 가위 한 자루
 glue tape|You can use tape instead of glue.|풀 대신 테이프를 써도 돼요.
@@ -51,6 +51,6 @@ false|Is this statement true or false?|이 설명은 참인가요, 거짓인가�
 academic|The academic year begins in the fall.|새 학년은 가을에 시작해요.
 similar|Your idea is similar to mine.|네 생각은 내 생각과 비슷해.|비교하는 대상은 similar 뒤에 to로 연결해요.
 habit|I have a habit of checking my phone before bed.|저는 자기 전에 휴대전화를 확인하는 습관이 있어요.|habit of 뒤에는 습관처럼 하는 행동을 동명사로 말해요.
-system|We use a simple system for sorting books.|우리는 간단한 체계로 책을 분류해요.
+system|We use a simple system for sorting books.|우리는 간단한 분류 체계를 써서 책을 정리해요.
 purpose|What's the purpose of this exercise?|이 연습의 목적이 뭐예요?
 connect:connects|A bridge connects the two buildings.|다리가 두 건물을 연결해요.

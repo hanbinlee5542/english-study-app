@@ -9,7 +9,7 @@ hurt 아프다/다치게 하다;cry 울다;smile 미소 짓다/웃다;feel 느�
 @1 건강 형용사
 healthy 건강한;ill 아픈/병든/아프다/병들다;well 건강한;strong 강한;weak 약한;sleepy 졸린/졸리다
 @2 건강 명사
-brain 뇌/두뇌;chest 가슴;throat 목구멍/목;stomachache 복통/배탈;toothache 치통;earache 귀 통증;shoulder 어깨;elbow 팔꿈치;wrist 손목;thumb 엄지손가락;ankle 발목;waist 허리;bone 뼈;blood 피/혈액;muscle 근육;chin 턱;cheek 볼/뺨;tongue 혀;beard 턱수염;neck 목;weight 체중/무게;height 키/높이;breath 숨/호흡;voice 목소리;tear 눈물;illness 질병/병;flu 독감;patient 환자;pharmacy 약국;clinic 의원/진료소;pill 알약;medicine 약;ambulance 구급차;bandage 붕대;emergency 응급 상황/비상사태;accident 사고;injury 부상/상처;problem 문제;diet 식단/식사;habit 습관;fitness 체력/건강;shower 샤워;nap 낮잠;dream 꿈;cough 기침;temperature 체온/온도;sunglasses 선글라스;soap 비누;mask 마스크/가면
+brain 뇌/두뇌;chest 가슴;throat 목구멍/목;stomachache 복통/배탈;toothache 치통;earache 귀 통증;shoulder 어깨;elbow 팔꿈치;wrist 손목;thumb 엄지손가락;ankle 발목;waist 허리;bone 뼈;blood 피/혈액;muscle 근육;chin 턱;cheek 볼/뺨;tongue 혀;beard 턱수염;neck 목;weight 체중/무게;height 키/높이;breath 숨/호흡;voice 목소리;tear 눈물;illness 질병/병;flu 독감;patient 환자;pharmacy 약국;clinic 의원/진료소;pill 알약;medicine 약;ambulance 구급차;bandage 붕대;emergency 응급 상황/비상사태;accident 사고;injury 부상/상처/다침;problem 문제;diet 식단/식사;habit 습관/버릇;fitness 체력/건강/신체 건강;shower 샤워;nap 낮잠;dream 꿈;cough 기침;temperature 체온/온도;sunglasses 선글라스;soap 비누;mask 마스크/가면
 @2 건강 동사
 breathe 숨 쉬다/호흡하다;cough 기침하다;sneeze 재채기하다;burn 데다/화상을 입다;fall 넘어지다;break 부러뜨리다/부러지다;die 죽다;relax 긴장을 풀다/쉬다;exercise 운동하다;dream 꿈꾸다;touch 만지다;smell 냄새를 맡다;taste 맛보다;lift 들어 올리다;brush 솔질하다;cover 덮다/가리다
 @2 건강 형용사

@@ -6,7 +6,7 @@ artifact|5|학교/사회|명사|유물/인공물|박물관에 전시된 옛 도�
 artifact|6|학교/기술|명사|인위적 오류/측정 과정에서 생긴 현상/허상/착시|자료 처리 방식에서 비롯된 왜곡|The line in the image was an artifact of compression.|이미지에 보이는 줄은 압축 과정에서 생긴 현상이었어요.
 guarantee|4|쇼핑/기술|명사|보장/보증/보증서|제품에 딸린 약속|The printer comes with a two-year guarantee.|프린터에는 2년 보증이 포함돼요.
 guarantee|4|쇼핑/직장/기술|동사|보장하다/보증하다/장담하다|결과를 확실히 약속할 때|Can you guarantee delivery by Friday?|금요일까지 배송을 보장할 수 있나요?
-translate|2|학교|동사|번역하다/옮기다|언어를 바꿀 때|Can you translate this sentence into English?|이 문장을 영어로 번역해 주시겠어요?
+translate|2|학교|동사|번역하다/옮기다/번역을 하다|언어를 바꿀 때|Can you translate this sentence into English?|이 문장을 영어로 번역해 주시겠어요?
 translate|5|기술/직장|동사|이어지다/전환되다/나타나다|변화가 구체적인 결과를 낳을 때|Higher sales do not always translate into higher profits.|판매량이 늘어도 수익이 늘어난다는 보장은 없어요.
 overlook|4|여행|동사|내려다보다/바라보다|숙소 창밖 풍경을 설명할 때|The rooms overlook a small park.|객실에서 작은 공원이 내려다보여요.
 overlook|4|학교/직장/기술|동사|간과하다/놓치다/미처 보지 못하다|중요한 점을 발견하지 못할 때|It's easy to overlook a small error.|작은 오류는 간과하기 쉬워요.
@@ -75,7 +75,7 @@ status|4|사회|명사|지위/신분/위상|사회에서 개인이 차지하는 
 retry|2|기술|명사|재시도/다시 시도|실패한 뒤 한 번 더 해 볼 수 있는 기회|The app allows one retry.|이 앱에서는 한 번 더 시도할 수 있어요.
 retry|2|기술/일상|동사|다시 시도하다/재시도하다|끊긴 연결을 다시 시작할 때|Please retry the download.|다시 다운로드해 주세요.
 server|3|기술|명사|서버/서버 컴퓨터|파일을 보관하고 요청에 응답하는 컴퓨터|The files are on our office server.|파일은 회사 서버에 있어요.
-server|2|음식/직장|명사|식당 직원/종업원/서빙 직원/웨이터/직원|테이블에서 주문을 받는 사람|Our server brought us some extra plates.|식당 직원이 접시를 몇 개 더 가져다줬어요.
+server|2|음식/직장|명사|식당 직원/종업원/서빙 직원/웨이터/직원/서빙하는 사람/웨이트리스|테이블에서 주문을 받는 사람|Our server brought us some extra plates.|식당 직원이 접시를 몇 개 더 가져다줬어요.
 chip|3|기술|명사|칩/반도체 칩/전자 칩|전자 기기에 들어가는 작은 부품|This phone has a faster chip.|이 휴대폰에는 더 빠른 칩이 들어 있어요.
 chip|2|음식/일상|명사|조각/작은 조각/칩|쿠키 안에 든 작은 초콜릿 덩어리|I baked some chocolate chip cookies.|초콜릿 칩 쿠키를 좀 구웠어요.
 chip|2|음식|명사|감자칩/감자 과자/칩 과자|감자를 얇게 썰어 튀긴 간식|Let's share a bag of potato chips.|감자칩 한 봉지 나눠 먹자.
@@ -84,7 +84,7 @@ recording|3|기술/취미|명사|녹화/녹화물/녹화 영상/녹화본|나중
 privacy|3|일상/사회|명사|사생활/프라이버시/사적인 공간|혼자 있을 시간이나 공간이 필요할 때|Could you give us a little privacy?|저희끼리 잠시 이야기할 수 있게 자리를 비켜 주실래요?
 privacy|3|기술/사회|명사|개인 정보 보호/개인정보 보호/사생활 보호/프라이버시 보호|내 정보를 누가 볼 수 있는지 정할 때|Check your privacy settings before you post.|글을 올리기 전에 개인 정보 보호 설정을 확인하세요.
 reset|3|기술|동사|초기화하다/원래 상태로 되돌리다|기기를 처음 상태로 되돌릴 때|I had to reset my tablet to its factory settings.|태블릿을 공장 초기화해야 했어요.|ˌɹiˈsɛt
-reset|2|기술/일상|동사|재설정하다/다시 설정하다/다시 맞추다|잊어버린 암호를 새로 정할 때|How do I reset my password?|비밀번호를 어떻게 재설정하나요?|ˌɹiˈsɛt
+reset|2|기술/일상|동사|재설정하다/다시 설정하다/다시 맞추다/리셋하다/새로 설정하다|잊어버린 암호를 새로 정할 때|How do I reset my password?|비밀번호를 어떻게 재설정하나요?|ˌɹiˈsɛt
 limit|3|기술/건강|동사|제한하다/한도를 정하다|정해 놓은 시간만 화면을 보려 할 때|I try to limit screen time before bed.|자기 전에는 화면을 보는 시간을 줄이려고 해요.
 limit|2|일상/여행|명사|한도/제한/한계|도로에서 허용되는 최고 속도|What's the speed limit on this road?|이 도로의 제한 속도는 얼마인가요?
 bug|3|기술|명사|버그/프로그램 오류/소프트웨어 오류|앱이 예상과 다르게 동작하는 원인|We found a bug in the app.|앱에서 버그를 발견했어요.
@@ -128,7 +128,7 @@ redirect|3|기술|명사|경로 변경/리디렉션/자동 이동|기존 주소�
 redirect|3|기술/직장|동사|다른 곳으로 보내다/돌리다/연결하다/경로를 바꾸다|전화가 올 때 다른 번호로 받으려는 상황|Can we redirect calls to my cell phone?|전화를 제 휴대폰으로 돌릴 수 있을까요?|ˌɹidɪˈɹɛkt
 reset|3|기술|명사|초기화/재설정|기기를 처음 상태로 되돌리는 작업|A factory reset erased my settings.|공장 초기화를 하니 설정이 지워졌어요.|ˈɹisɛt
 tap|3|기술|동사|톡 누르다/가볍게 누르다/탭하다/누르다|앱에서 손가락으로 항목을 선택할 때|Tap the blue button to continue.|계속하려면 파란 버튼을 누르세요.
-tap|2|일상|동사|가볍게 두드리다/톡톡 치다|뒤에서 상대방의 주의를 끌 때|Someone tapped me on the shoulder.|누가 제 어깨를 톡톡 쳤어요.
+tap|2|일상|동사|가볍게 두드리다/톡톡 치다/톡 치다/두드리다/살짝 두드리다|뒤에서 상대방의 주의를 끌 때|Someone tapped me on the shoulder.|누가 제 어깨를 톡톡 쳤어요.
 tap|3|일상/음식|명사|수도꼭지/꼭지|주방에서 물이 나오는 곳|I forgot to turn off the tap.|수도꼭지 잠그는 걸 깜빡했어요.
 queue|3|기술/일상|명사|대기열/순서 대기 목록|프린터에서 문서가 나올 차례를 기다릴 때|Your file is next in the print queue.|인쇄 대기열을 보니 다음은 요청하신 파일 차례예요.
 queue|3|여행/쇼핑|명사|줄/대기 줄|매표소 앞에 사람들이 늘어섰을 때|There was a long queue outside the theater.|극장 밖에 줄이 길게 늘어서 있었어요.

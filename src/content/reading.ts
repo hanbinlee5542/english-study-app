@@ -45,12 +45,24 @@ const compoundNotes=new Map([
  ['green tea','녹차'],['black coffee','블랙커피'],
  ['signed up','신청했다'],['stuck in','~에 갇혀 있는'],['sit down','자리에 앉다'],
  ['switch off','전원을 끄다'],['a bit','조금'],['such as','~와 같은'],
- ['on schedule','예정대로'],['in fashion','유행하는']
+ ['on schedule','예정대로'],['in fashion','유행하는'],
+ ['shook hands','악수했다'],['shake hands','악수하다'],['record player','레코드판을 재생하는 기기'],
+ ['right away','바로, 즉시'],['in time with','~에 박자를 맞춰']
 ])
 const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')\\b','gi')
 
 // Restrict literal-looking pairs to the object or situation that explains them.
 const contextPairs:[RegExp,string][]=[
+ [/\bcut off(?= the power\b)/gi,'끊다'],
+ [/\bcomes in(?= at six\b)/gi,'출근하다'],
+ [/\bout of(?= (?:glass cleaner|paper again)\b)/gi,'~이 다 떨어진'],
+ [/\bfell out of(?= my ear\b)/gi,'~에서 빠졌다'],
+ [/\bfill out(?= this form\b)/gi,'작성하다'],
+ [/\bcame to(?= thirty dollars\b)/gi,'합계가 ~이 되었다'],
+ [/\bmade it to(?= the final\b)/gi,'~에 진출했다'],
+ [/\bcomes with(?= one bed\b)/gi,'~이 갖춰져 있다'],
+ [/\blet me(?= give you a general idea\b)/gi,'제가 ~할게요'],
+ [/\bwhat if(?= we fail again\b)/gi,'~하면 어떻게 하죠'],
  [/\bdrop off(?= the rental car\b)/gi,'반납하다'],
  [/\bput up(?= (?:our|their|a|the) tent\b)/gi,'치다'],
  [/\bset up(?= camp\b)/gi,'마련하다'],
@@ -157,7 +169,15 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
  const original=raw.includes('')?item.en.trim().split(/\s+/):[]
  const words=raw.map((w,index)=>!w&&/^[+-]?\d+(?:[.,]\d+)?[°,.?!]?$/.test(original[index])?'#':w.toLowerCase())
  const notes=notation(item.en)
- const other=new Set(notes.map(note=>note.short))
+ // Suppress misleading literal readings only within this occurrence of
+ // a fixed expression. A note can cover more than two tokens.
+ const explained=new Set<number>()
+ for(const {short} of notes){
+  const terms=short.split(' ')
+  for(let start=0;start<=raw.length-terms.length;start++){
+   if(terms.every((term,n)=>term===raw[start+n]))terms.forEach((_,n)=>explained.add(start+n))
+  }
+ }
  const expanded=new Map(notes.filter(note=>note.short.includes("'")).map(note=>[note.short,note.long]))
  const result=new Map<string,WordLink>()
  function add(word:Item,token:string,choices?:Item[],at?:number){
@@ -213,7 +233,7 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
    if(entry)result.set('!measure|'+word,{item:entry,token,ambiguous:false,grammar:'복합 형용사'})
    continue
   }
-  if(other.has(token)||other.has(token+' '+raw[index+1])||other.has(raw[index-1]+' '+token))continue
+  if(explained.has(index))continue
   const pair=pairedSpelling(word,words[index+1])
   if(pair&&(!action||action.offset!==index&&action.offset!==index+1)){
    add(pair,token+' '+raw[++index])

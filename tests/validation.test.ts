@@ -86,9 +86,11 @@ it('A2 distinguishes room capacity from hotel nights and keeps a standalone demo
 
 it('A2 distinguishes the workplace from the infinitive and explains contextual phrases',()=>{
  const read=(en:string)=>sentenceReading(word('apple'),en)
- const commute=read('He rides a motorcycle to work.').links
- expect(commute.find(l=>l.token==='work')?.item.ko).toBe('직장')
- expect(commute.some(l=>l.grammar==='부정사')).toBe(false)
+ for(const travel of ['He rides a motorcycle to work.','I cycle to work twice a week.']){
+  const commute=read(travel).links
+  expect(commute.find(l=>l.token==='work')?.item.ko,travel).toBe('직장')
+  expect(commute.some(l=>l.grammar==='부정사'),travel).toBe(false)
+ }
  for(const en of ['They plan to work.','He rides a motorcycle to work on a project.']){
   expect(read(en).links.find(l=>l.token==='to work')?.grammar,en).toBe('부정사')
  }
@@ -101,12 +103,34 @@ it('A2 distinguishes the workplace from the infinitive and explains contextual p
  ])expect(read(en).notes,en).toContainEqual({short,long})
 })
 
+it('A2 gives a single explanation of sports phrases and keeps a little before a countable noun separate',()=>{
+ const read=(en:string)=>sentenceReading(word('apple'),en)
+ for(const [en,short,long,blocked] of [
+  ['We made it to the final.','made it to','~에 진출했다','만들다'],
+  ['She beat the drum in time with the music.','in time with','~에 박자를 맞춰','시간'],
+  ['The winner shook hands with the loser.','shook hands','악수했다','떨다'],
+  ['The total came to thirty dollars.','came to','합계가 ~이 되었다','오다'],
+  ['The storm cut off the power.','cut off','끊다','자르다']
+ ]){
+  const {notes,links}=read(en)
+  expect(notes,en).toContainEqual({short,long})
+  expect(links.some(l=>l.item.ko===blocked),en).toBe(false)
+ }
+ expect(read('Our team won by one point.').links.find(l=>l.token==='by')?.usage?.gloss).toBe('~ 차로')
+ expect(read("There's a little bug on your sleeve.").links.find(l=>l.token==='little')).toMatchObject({ambiguous:false,item:{ko:'작은'}})
+ expect(read('Add a little water.').links.find(l=>l.token==='a little')?.item.ko).toBe('조금')
+ expect(read('I left my part-time job to take a full-time position.').links.find(l=>l.token==='left')?.usage?.gloss).toBe('그만두다')
+ expect(read('I left a comment under her video.').links.find(l=>l.token==='left')?.item.ko).toBe('남기다')
+ expect(word('upload').ipa).toBe('ʌpˈloʊd')
+})
+
 it('A2 replays the original choices for revised word senses',()=>{
  for(const [name,sense,past,now] of [
   ['key','키','자판','글쇠'],['free','자유로운','자유인','자유롭다'],
   ['line','한 줄','대사','구절'],['offer','제안','특별 판매','입사 제안'],
   ['can','캔','통조림','한 캔'],['smoke','담배를 피우다','담배 피다','담배 피우다'],
-  ['downtown','시내로','시내에서','도심 쪽으로']
+  ['downtown','시내로','시내에서','도심 쪽으로'],['express','급행의','속달의','급행으로 가는'],
+  ['code','번호','비밀번호','확인 코드']
  ]){
   const entry=word(name)
   const current=inSense(entry,sense)

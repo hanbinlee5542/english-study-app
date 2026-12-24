@@ -8,14 +8,14 @@ software install|Do I need to install any software?|소프트웨어를 따로 �
 hardware|The repair shop sells computer hardware.|그 수리점은 컴퓨터 하드웨어를 팔아요.|컴퓨터를 구성하는 물리적인 부품을 가리켜요.
 data|How much data do you use each month?|매달 데이터를 얼마나 쓰세요?
 user profile|Each user can add a photo to their profile.|사용자마다 프로필에 사진을 올릴 수 있어요.|앞에서 말한 한 사람의 성별을 모를 때 their를 쓸 수 있어요.
-headphones|Can I borrow your headphones?|헤드폰 좀 빌릴 수 있을까요?|헤드폰 한 개는 a pair of headphones라고 해요.
+headphones|Can I borrow your headphones?|헤드폰 좀 빌릴 수 있을까요?|헤드폰 한 개도 headphones라고 해요. 개수를 셀 때는 a pair of headphones라고 해요.
 earphone|The left earphone fell out of my ear.|왼쪽 이어폰이 귀에서 빠졌어요.|양쪽을 함께 말할 때는 earphones를 써요.
 microphone|Your microphone is still on.|아직 마이크가 켜져 있어요.
-cable|This cable is too short to reach the TV.|이 케이블은 너무 짧아서 TV까지 닿지 않아요.
+cable|This cable is too short to reach the TV.|이 케이블은 너무 짧아서 TV까지 닿지 않아요.|too short to reach는 너무 짧아서 닿을 수 없다는 뜻이에요.
 electricity|The lights went out when we lost electricity.|전기가 끊기자 불이 꺼졌어요.
 click download|Click here to download the file.|파일을 내려받으려면 여기를 클릭하세요.
 upload|Can you upload the photos to our website?|사진을 우리 웹사이트에 올려 줄래요?|올릴 파일은 upload 뒤에, 올리는 곳은 to 뒤에 둬요.
-delete|Did you mean to delete that message?|그 메시지를 일부러 삭제한 거예요?
+delete|Did you mean to delete that message?|그 메시지를 지우려고 했던 거예요?|mean to 뒤의 행동을 일부러 하려고 했는지 묻는 말이에요.
 online|I signed up for an online class.|온라인 수업을 신청했어요.
 digital|I'd like a digital copy of the receipt.|영수증을 전자 파일로 받고 싶어요.
 electric|We rented two electric bikes.|우리는 전기 자전거 두 대를 빌렸어요.|전기를 동력으로 쓰는 기계 앞에 자주 붙여요.
@@ -23,4 +23,4 @@ electronic|Please turn off all electronic devices.|모든 전자 기기를 꺼 �
 automatic|The automatic doors opened as I got closer.|가까이 다가가자 자동문이 열렸어요.
 mobile|The mobile library visits our town on Fridays.|금요일마다 이동 도서관이 우리 마을에 와요.
 media|How much time do you spend on social media?|소셜 미디어를 하는 데 시간을 얼마나 쓰세요?
-protect:protects|This case protects my phone from scratches.|이 케이스가 휴대전화에 흠집이 나지 않게 보호해 줘요.|protect 뒤에는 보호할 대상, from 뒤에는 피하려는 위험을 말해요.
+protect:protects|This case protects my phone from scratches.|이 케이스는 휴대전화에 흠집이 나는 걸 막아 줘요.|protect 뒤에는 보호할 대상, from 뒤에는 피하려는 위험을 말해요.

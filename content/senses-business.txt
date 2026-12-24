@@ -2,7 +2,7 @@
 slow|0|일상|형용사|느린/더딘|다른 것에 비해 속도가 낮을 때|This bus is slow.|이 버스는 느려요.
 slow|3|여행/직장|동사|느려지다/늦추다/둔화되다/속도를 줄이다|이동하거나 변화하는 속도가 줄어들 때|Traffic slows near the school.|학교 근처에서는 차들이 속도를 줄여요.
 face|0|건강|명사|얼굴/낯|눈과 코와 입이 있는 곳|Wash your face and hands.|얼굴과 손을 씻으세요.
-face|2|일상/여행|동사|향하다/마주 보다/바라보다|창문이 어느 방향으로 나 있는지 말할 때|Our windows face the park.|우리 집 창문은 공원 쪽으로 나 있어요.
+face|2|일상/여행|동사|향하다/마주 보다/바라보다/마주하다|창문이 어느 방향으로 나 있는지 말할 때|Our windows face the park.|우리 집 창문은 공원 쪽으로 나 있어요.
 face|3|일상/직장|동사|직면하다/마주하다/맞닥뜨리다|어려운 상황이나 문제를 겪을 때|We face a difficult choice.|우리는 어려운 선택을 앞두고 있어요.
 firm|4|직장|명사|회사/업체|전문 서비스를 제공하는 조직|She works for a law firm.|그녀는 법률 회사에서 일해요.
 firm|4|일상|형용사|단단한/딱딱한|쉽게 눌리지 않는 물체의 감촉|I prefer a firm mattress.|저는 단단한 매트리스가 좋아요.
@@ -22,8 +22,8 @@ payroll|5|직장|명사|급여 총액/인건비 총액|직원들에게 지급하
 spend|2|일상/쇼핑|동사|쓰다/지출하다/소비하다/돈을 쓰다|어디에 얼마를 냈는지 물을 때|How much did you spend on groceries?|식료품 사는 데 얼마 썼어요?
 spend|2|일상/취미|동사|보내다/시간을 보내다|주말에 주로 무엇을 하는지 말할 때|We like to spend the weekend at the beach.|우리는 해변에서 주말을 보내는 걸 좋아해요.
 step|3|직장/학교|명사|단계/절차|순서가 있는 작업에서|What's the next step in the process?|이 절차의 다음 단계는 뭔가요?
-step|2|일상/건강|명사|걸음/발걸음/한 걸음|아이가 처음 혼자 걸을 때|Our baby took her first steps today.|오늘 우리 아기가 처음으로 걸음마를 뗐어요.
-step|2|일상/여행|명사|계단/층계/계단 한 단|현관 앞에서 앉을 자리|I'll wait on the front steps.|현관 앞 계단에서 기다릴게요.
+step|2|일상/건강|명사|걸음/발걸음/한 걸음/걸음마|아이가 처음 혼자 걸을 때|Our baby took her first steps today.|오늘 우리 아기가 처음으로 걸음마를 뗐어요.
+step|2|일상/여행|명사|계단/층계/계단 한 단/계단 한 칸|현관 앞에서 앉을 자리|I'll wait on the front steps.|현관 앞 계단에서 기다릴게요.
 step|3|일상/여행|동사|발을 내딛다/발을 딛다/밟다|버스에 타려고 한 발을 옮길 때|She stepped onto the bus.|그녀는 버스에 올라탔어요.
 forecast|3|직장/사회|명사|예측/전망/전망치|다음 분기 매출을 미리 가늠할 때|We've revised our sales forecast.|매출 전망치를 수정했어요.
 forecast|2|자연/여행|명사|예보/일기예보/날씨 예보|내일 우산이 필요할지 알아볼 때|The forecast says it'll rain tomorrow.|예보에 따르면 내일 비가 온대요.

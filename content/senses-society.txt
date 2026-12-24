@@ -23,7 +23,7 @@ power|3|사회|명사|권력/정권/권한|정부를 이끄는 지위|The party 
 campaign|3|직장/사회|명사|캠페인/운동/홍보 활동|환경을 보호하기 위한 공동 활동|Our school launched a recycling campaign.|우리 학교가 재활용 캠페인을 시작했어요.
 campaign|3|사회|명사|선거 운동/선거전|후보자가 유권자를 만날 때|The candidate began her campaign in May.|그 후보는 5월에 선거 운동을 시작했어요.
 campaign|4|사회|동사|운동을 벌이다/캠페인을 벌이다|특정 목표를 위해 대중에게 호소할 때|Residents plan to campaign for safer roads.|주민들은 더 안전한 도로를 위해 운동을 벌일 계획이에요.
-court|2|취미|명사|코트/경기장|테니스나 농구 경기를 하는 곳|The tennis court is wet.|테니스 코트가 젖어 있어요.
+court|2|취미|명사|코트/경기장/테니스장/농구장|테니스나 농구 경기를 하는 곳|The tennis court is wet.|테니스 코트가 젖어 있어요.
 court|3|사회|명사|법원/법정/재판소|판사가 사건을 심리하는 곳|He appeared in court yesterday.|그는 어제 법정에 출석했어요.
 court|4|사회|명사|궁정/왕실|왕과 신하들이 지내던 곳|The poet lived at court for years.|그 시인은 몇 해 동안 궁정에서 살았어요.
 host|3|여행/일상|명사|주인/집주인/주최자/초대한 사람|집에 손님을 초대했을 때|Our host made us feel at home.|집주인이 편히 지낼 수 있도록 배려해 줬어요.
@@ -36,7 +36,7 @@ figure|3|일상|동사|생각하다/판단하다/짐작하다|미국식 대화�
 range|3|자연|명사|산맥|연이어 솟은 산들|The mountain range stretches across two countries.|그 산맥은 두 나라에 걸쳐 뻗어 있어요.
 range|3|직장/쇼핑|명사|범위/폭/다양한 종류|여러 선택지나 가격의 상하한|What price range do you have in mind?|어느 정도 가격대를 생각하세요?
 range|4|사회/쇼핑|동사|범위에 걸치다/다양하다/~에서 ~까지 이르다|두 수치 사이에서 달라질 때|Prices range from ten to fifty dollars.|가격은 10달러에서 50달러까지 다양해요.
-position|2|직장|명사|직책/직위/일자리/자리|구인 공고에서 지원할 대상|Is the position still open?|아직 그 자리를 채용 중인가요?
+position|2|직장|명사|직책/직위/일자리/자리/직무|구인 공고에서 지원할 대상|Is the position still open?|그 자리에 아직 지원할 수 있나요?
 position|2|일상/여행|명사|위치/자리|지도에 표시된 장소|The blue dot shows your position.|파란 점이 현재 위치를 보여 줘요.
 position|3|사회/직장|명사|입장/견해/태도|어떤 사안에 대한 생각|What's your position on the proposal?|그 제안에 대해 어떤 입장이세요?
 position|3|건강|명사|자세/몸의 위치|편하게 앉거나 누울 때|Find a comfortable position.|편안한 자세를 찾아보세요.

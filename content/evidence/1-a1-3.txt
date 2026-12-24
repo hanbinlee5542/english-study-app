@@ -468,7 +468,7 @@ base-plus|더하기|wzutXR9CesIEkhga
 base-minus|빼기 기호|wyUrZFpCtgIqB4pw
 base-minus|빼기|gWezNGvUkpZmY_OS
 base-french|프랑스어|mlSn21bc4W44kqIS
-base-french|프랑스의|fNmiOzuWJDXwyQ_W
+base-french|프랑스의|K8_ufqN_A7dKjSqT
 base-spanish|스페인어|DbL2GXAaLF2N2ncK
 base-spanish|스페인의|igCy8D-E7GpFDipa
 base-ink|잉크|tnSuP3XeDZREpHRj

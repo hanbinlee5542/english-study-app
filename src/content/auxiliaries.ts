@@ -74,7 +74,7 @@ function precedingModal(words:string[],index:number){
 
 const habitualSubjects=new Set('dad mom mother father sister brother parents friends teacher family kids children aunt uncle grandparents grandma grandpa'.split(' '))
 const prepositions=new Set('access according accustomed addition adjacent allergic approach close closer compared contrary dedicated due equivalent exposure forward key listen listening listened next opposed opposition prior related reply respond response similar solution thanks'.split(' '))
-const travelVerbs=new Set('go goes going went gone get gets got getting walk walks walked walking bike bikes biked biking ride rides rode riding drive drives drove driving run runs ran running commute commutes commuted commuting way back heading head heads headed return returned returns returning travel traveled travelled travelling traveling'.split(' '))
+const travelVerbs=new Set('go goes going went gone get gets got getting walk walks walked walking bike bikes biked biking cycle cycles cycled cycling ride rides rode riding drive drives drove driving run runs ran running commute commutes commuted commuting way back heading head heads headed return returned returns returning travel traveled travelled travelling traveling'.split(' '))
 const vehicles=new Set('motorcycle car taxi bicycle bike bus subway train tram scooter ferry'.split(' '))
 const commuting=new Set('take takes took taking ride rides rode riding drive drives drove driving catch catches caught'.split(' '))
 const places=new Set('work school class bed camp church court practice jail market town college office'.split(' '))

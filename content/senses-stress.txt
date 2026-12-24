@@ -1,5 +1,5 @@
 # 미국식 강세 또는 모음이 달라지는 품사와 문맥
-accent|2|학교/사회|명사|억양/말씨/말투|출신 지역에 따라 다르게 들리는 소리|She speaks English with a French accent.|그녀의 영어에서는 프랑스어 억양이 들려요.|ˈæksənt
+accent|2|학교/사회|명사|억양/말씨/말투/악센트|출신 지역에 따라 다르게 들리는 소리|She speaks English with a French accent.|그녀는 프랑스어 억양으로 영어를 말해요.|ˈæksənt
 accent|3|학교|명사|강세|단어에서 힘을 주는 음절|The accent falls on the first syllable.|첫 음절에 강세가 와요.|ˈæksənt
 accent|5|학교|동사|강조하다/강세를 두다|특정 음절을 힘주어 읽을 때|Accent the second syllable of the word.|그 단어의 두 번째 음절을 강조해서 읽으세요.|ˈæksɛnt
 graduate|2|학교|동사|졸업하다|학교를 마치는 시점|I graduate from high school next year.|저는 내년에 고등학교를 졸업해요.|ˈɡɹædʒueɪt

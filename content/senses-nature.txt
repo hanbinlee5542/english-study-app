@@ -92,7 +92,7 @@ stable|3|자연/취미|명사|마구간/말을 기르는 곳|농장에서 말이
 migrate|4|기술/직장|동사|옮기다/이전하다/이관하다|데이터를 다른 시스템으로 보낼 때|We plan to migrate our files to a new server.|파일을 새 서버로 옮길 계획이에요.
 migrate|3|자연|동사|이동하다/이주하다/철따라 이동하다|동물이 계절에 따라 서식지를 바꿀 때|Many birds migrate south in the fall.|많은 새가 가을에 남쪽으로 이동해요.
 pet|0|취미/자연|명사|반려동물/애완동물|집에서 함께 지내는 동물|My first pet was a cat.|제 첫 반려동물은 고양이였어요.
-pet|2|일상/자연|동사|쓰다듬다/어루만지다|강아지에게 다정하게 손을 뻗는 동작|Can I pet your dog?|강아지를 쓰다듬어 봐도 될까요?
+pet|2|일상/자연|동사|쓰다듬다/어루만지다/쓰다듬어 주다|강아지에게 다정하게 손을 뻗는 동작|Can I pet your dog?|강아지를 쓰다듬어 봐도 될까요?
 claw|3|자연|명사|발톱/동물의 발톱|고양이 발끝의 뾰족한 부분|The cat caught its claw in the rug.|고양이 발톱이 깔개에 걸렸어요.
 claw|3|자연|명사|집게발/집게|게가 물건을 잡을 때 쓰는 신체 부위|The lobster raised one large claw.|바닷가재가 큰 집게발 하나를 들어 올렸어요.
 web|3|자연|명사|거미줄|거미가 실을 뽑아 만든 그물|Drops of rain hung from the spider's web.|거미줄에 빗방울이 맺혀 있었어요.

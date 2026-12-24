@@ -7,7 +7,7 @@ love 사랑하다;like 좋아하다;hate 싫어하다/미워하다;want 원하�
 @1 감정 형용사
 afraid 두려워하는/무서워하는/두려운/두렵다/무섭다/무서운;scared 겁먹은/무서워하는/겁이 난/겁나다/무섭다/무서운;sorry 미안한/유감스러운/미안하다/유감스럽다;fine 괜찮은;okay 괜찮은/괜찮다;kind 친절한;nice 친절한/좋은;friendly 다정한/친근한;funny 재미있는/웃긴;glad 기쁜/반가운/기쁘다/반갑다;excited 신이 난/들뜬/신난/신나다/들뜨다/흥분한;bored 지루해하는/심심한/지루하다/심심하다/지루함을 느끼다;boring 지루한/지루하다;great 멋진;busy 바쁜;tired 피곤한;wrong 잘못된;shy 수줍은/부끄러워하는/수줍다/부끄러운/부끄럽다
 @2 감정 명사
-heart 마음;mind 마음/생각;friendship 우정;worry 걱정/근심;fear 두려움/공포;surprise 놀람/뜻밖의 일;joy 기쁨/즐거움;happiness 행복;sadness 슬픔;anger 분노/화;kindness 친절;trouble 문제/곤란;secret 비밀;mistake 실수;thanks 감사;wish 소원/바람;hug 포옹;kiss 입맞춤/키스;care 관심/보살핌;reason 이유;idea 생각/아이디어;opinion 의견;promise 약속;advice 조언;joke 농담;story 이야기;dream 꿈/희망;chance 기회;memory 기억/추억;sound 소리;peace 평화/평온
+heart 마음;mind 마음/생각;friendship 우정;worry 걱정/근심;fear 두려움/공포;surprise 놀람/뜻밖의 일;joy 기쁨/즐거움;happiness 행복;sadness 슬픔;anger 분노/화;kindness 친절;trouble 문제/곤란;secret 비밀;mistake 실수;thanks 감사;wish 소원/바람;hug 포옹;kiss 입맞춤/키스;care 관심/보살핌;reason 이유;idea 생각/아이디어;opinion 의견;promise 약속;advice 조언/충고/도움말;joke 농담;story 이야기;dream 꿈/희망;chance 기회;memory 기억/추억;sound 소리;peace 평화/평온
 @2 감정 동사
 feel 느끼다;think 생각하다;believe 믿다;trust 믿다/신뢰하다;mind 꺼리다/싫어하다;worry 걱정하다;fear 두려워하다;wish 바라다;care 신경 쓰다/돌보다;agree 동의하다;promise 약속하다;surprise 놀라게 하다;hug 껴안다/안다;kiss 입맞추다/키스하다;remember 기억하다;forget 잊다;shout 소리치다;scream 비명을 지르다;thank 감사하다;understand 이해하다;invite 초대하다;prefer 더 좋아하다;relax 긴장을 풀다;complain 불평하다;argue 말다툼하다/주장하다;fight 싸우다;imagine 상상하다;share 나누다
 @2 감정 형용사

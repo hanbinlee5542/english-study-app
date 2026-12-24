@@ -15,7 +15,7 @@ const expressionIndex=new Map<string,Match[]>()
 export const phraseMatches=(word:string)=>expressionIndex.get(word)
 // These common sequences are not fixed expressions before a countable noun
 // ("a little café") or when "right" identifies the correct choice.
-const smallThings=new Set('boy girl baby kid child dog cat bird puppy kitten brother sister cafe café restaurant town village shop store park house cabin hotel room garden boat car box book bag bottle table chair problem gift island'.split(' '))
+const smallThings=new Set('boy girl baby kid child dog cat bird puppy kitten brother sister cafe café restaurant town village shop store park house cabin hotel room garden boat bug car box book bag bottle table chair problem gift island'.split(' '))
 const correctChoices=new Set('line bus train platform flight ferry route road page floor team list website form channel day date'.split(' '))
 const takeoutItems=new Set('coffee tea bagel soda order food drink drinks meal brew cappuccino chocolate espresso honey lemonade milkshake latte americano bowl bread brownie burger burrito cake cheese cheeseburger cheesecake cider cookie cream croissant curry dinner dumplings fries fruit juice milk muffin noodles omelet parfait pie pizza platter potato punch ramen rice rings roll salad sampler sandwich scone shake smoothie soup spaghetti taco tart toast vegetables water wrap'.split(' '))
 function takeout(words:string[],i:number){

@@ -15,17 +15,17 @@ reception|2|여행/직장|명사|안내 데스크/접수처/프런트/접수대/
 reception|3|일상|명사|피로연/환영회|결혼식이 끝난 뒤의 모임|The wedding reception starts at six.|결혼식 피로연은 6시에 시작해요.
 reception|3|기술|명사|수신 상태/수신 감도|휴대전화 신호의 세기|There's no cell reception in the tunnel.|터널 안에서는 휴대전화가 안 터져요.
 goal|2|취미/직장/감정/학교/건강|명사|목표/목적|계획을 세울 때 정하는 것|My goal is to read a book a week.|제 목표는 일주일에 책을 한 권씩 읽는 거예요.
-goal|2|취미|명사|골/득점|축구 경기의 점수|Our team scored the first goal.|우리 팀이 선제골을 넣었어요.
-coach|2|취미|명사|코치/감독|연습과 경기를 지도하는 사람|Our coach canceled training because of the rain.|코치님은 비 때문에 훈련을 취소했어요.
+goal|2|취미|명사|골/득점|축구 경기의 점수|Our team scored the first goal.|우리 팀이 첫 골을 넣었어요.
+coach|2|취미|명사|코치/감독/스포츠 지도자/운동 코치|연습과 경기를 지도하는 사람|Our coach canceled training because of the rain.|코치님은 비 때문에 훈련을 취소했어요.
 coach|3|취미/직장|동사|지도하다/훈련시키다|기술을 가르치고 연습을 도울 때|My aunt used to coach a soccer team.|이모는 예전에 축구팀을 지도했어요.
-member|2|취미/학교/사회|명사|회원/구성원/일원|동아리에 가입한 사람|I'm a member of the chess club.|저는 체스 동아리 회원이에요.
+member|2|취미/학교/사회|명사|회원/구성원/일원/멤버/부원|동아리에 가입한 사람|I'm a member of the chess club.|저는 체스 동아리 회원이에요.
 member|4|사회|명사|의원|의회에서 지역을 대표하는 사람|We wrote to a member of Congress.|우리는 연방 의원에게 편지를 썼어요.
 character|2|취미|명사|등장인물/인물/캐릭터|소설 속 주인공이나 주변 사람|Who is your favorite character in the book?|그 책에서 가장 좋아하는 등장인물은 누구예요?
 character|3|감정/사회|명사|성격/인품/성품|어떤 사람인지 보여 주는 됨됨이|His actions show his true character.|그의 행동을 보면 진짜 성품을 알 수 있어요.
 character|3|기술/학교|명사|문자/글자|입력할 때 한 칸을 차지하는 기호|Each space counts as one character.|공백 하나도 한 글자로 세요.
-act|2|취미|명사|연기/공연|무대에서 보여 주는 재주|Their comedy act made everyone laugh.|그들의 코미디 연기에 모두 웃었어요.
+act|2|취미|명사|연기/공연|무대에서 보여 주는 재주|Their comedy act made everyone laugh.|그들의 코미디 연기를 보고 다들 웃었어요.
 act|3|사회/감정|명사|행동/행위|선의를 보이는 일|It was a small act of kindness.|작은 친절을 베푼 행동이었어요.
-act|2|취미|동사|연기하다/출연하다|연극에서 배역을 맡을 때|I'd like to act in a play.|연극에 출연하고 싶어요.
+act|2|취미|동사|연기하다/출연하다/배역을 맡다/연기를 하다|연극에서 배역을 맡을 때|I'd like to act in a play.|연극에 출연하고 싶어요.
 act|3|일상/사회|동사|행동하다/조치를 취하다|필요한 일에 바로 나설 때|We have to act quickly.|우리는 빨리 조치를 취해야 해요.
 act|4|사회|명사|법률/법/법령|의회가 통과시킨 규정|Congress passed a new act last year.|의회는 작년에 새 법률을 통과시켰어요.
 department|2|직장/학교|명사|부서/부/과|회사 안에서 특정 업무를 맡은 조직|Which department handles returns?|어느 부서에서 반품을 담당하나요?

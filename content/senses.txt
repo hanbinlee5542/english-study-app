@@ -22,14 +22,14 @@ right|1|여행/일상|형용사|오른쪽의/오른쪽|몸의 한쪽을 가리�
 right|3|사회|명사|권리|법과 시민|Everyone has the right to speak.|누구에게나 발언할 권리가 있어요.
 cold|0|일상/음식|형용사|차가운/찬|냉장고에서 꺼낸 음료의 온도|Can I have some cold water?|찬물 좀 마실 수 있을까요?
 cold|1|건강|명사|감기|콧물과 기침|I caught a cold last week.|지난주에 감기에 걸렸어요.
-record|2|취미/기술|동사|녹음하다/녹화하다|오디오와 영상|Can I record this song?|이 노래를 녹음해도 될까요?|ɹɪˈkɔɹd
+record|2|취미/기술|동사|녹음하다/녹화하다/녹음을 하다/녹화를 하다|오디오와 영상|Can I record this song?|이 노래를 녹음해도 될까요?|ɹɪˈkɔɹd
 record|3|직장/학교|동사|기록하다/기재하다|결과를 적을 때|Please record your results here.|여기에 결과를 기록해 주세요.|ɹɪˈkɔɹd
-record|2|학교/취미|명사|기록/최고 기록|경기 결과|She set a new record.|그녀가 새 기록을 세웠어요.|ˈɹɛkɚd
+record|2|학교/취미|명사|기록/최고 기록/신기록|경기 결과|She set a new record.|그녀가 새 기록을 세웠어요.|ˈɹɛkɚd
 subject|1|학교|명사|과목/교과목|학교 시간표|Math is my favorite subject.|수학은 제가 가장 좋아하는 과목이에요.
-subject|2|일상/직장|명사|주제/화제|대화 내용|Can we change the subject?|우리 화제를 바꿀까요?
+subject|2|일상/직장|명사|주제/화제/이야기 주제|대화 내용|Can we change the subject?|우리 화제를 바꿀까요?
 subject|3|학교|명사|주어|문장 구조|What is the subject of this sentence?|이 문장의 주어는 무엇인가요?
 present|1|일상|명사|선물|생일 파티|I got a present from my sister.|여동생에게 선물을 받았어요.|ˈpɹɛzənt
-present|2|학교|형용사|참석한/출석한/있는|출석 확인|Everyone was present today.|오늘은 모두 출석했어요.|ˈpɹɛzənt
+present|2|학교|형용사|참석한/출석한/있는/출석 중인/참석 중인/자리에 있는|출석 확인|Everyone was present today.|오늘은 모두 출석했어요.|ˈpɹɛzənt
 present|3|사회|형용사|현재의/현행의|지금 상황|The present system works well.|현재 체계는 잘 작동해요.|ˈpɹɛzənt
 present|3|학교/직장|동사|발표하다/제시하다|회의 중|I'll present our findings tomorrow.|내일 저희의 조사 결과를 발표할게요.|pɹɪˈzɛnt
 resume|2|직장|명사|이력서|입사 지원|I sent my resume yesterday.|어제 이력서를 보냈어요.|ˈɹɛzəˌmeɪ
@@ -45,14 +45,14 @@ close|2|여행|형용사|가까운/근처의|거리|The hotel is close to the be
 close|2|감정|형용사|친한/가까운/친밀한|친구 사이|We're close friends.|우린 친한 친구예요.|kloʊs
 use|1|일상/기술|동사|사용하다/쓰다/이용하다|도구를 쓸 때|Can I use your pen?|펜을 써도 될까요?|juz
 use|2|학교/기술|명사|사용/용도/이용|도구의 쓰임|This tool has more than one use.|이 도구에는 여러 가지 용도가 있어요.|jus
-interest|2|취미/감정|명사|관심/흥미|좋아하는 활동|I have an interest in photography.|저는 사진에 관심이 있어요.
+interest|2|취미/감정|명사|관심/흥미/관심사|좋아하는 활동|I have an interest in photography.|저는 사진에 관심이 있어요.
 interest|3|직장/쇼핑|명사|이자|대출과 저축|How much interest do you pay each month?|한 달에 이자를 얼마나 내세요?
 wind|1|자연|명사|바람|날씨|The wind is getting stronger.|바람이 점점 세지고 있어요.|wɪnd
 wind|3|일상|동사|감다/돌려 감다|시계나 줄을 다룰 때|Wind the string around the stick.|막대기에 줄을 감아 주세요.|waɪnd
 mouse|1|기술|명사|마우스|컴퓨터 사용|My mouse isn't working.|마우스가 작동하지 않아요.
 mouse|1|자연|명사|생쥐/쥐|동물|A mouse ran under the table.|생쥐 한 마리가 탁자 밑으로 달려갔어요.
 rock|1|자연|명사|바위/돌|산길에서|Let's sit on that rock.|저 바위에 앉아요.
-rock|2|취미|명사|록 음악/록|음악 장르|Do you listen to rock?|록 음악을 들어요?
+rock|2|취미|명사|록 음악/록/록 뮤직|음악 장르|Do you listen to rock?|록 음악을 들어요?
 branch|2|자연|명사|나뭇가지/가지|나무에서|A bird landed on a branch.|새 한 마리가 나뭇가지에 내려앉았어요.
 branch|3|직장|명사|지점/분점|은행이나 가게|Our bank has a branch in Seoul.|우리 은행에는 서울 지점이 있어요.
 fall|1|자연|명사|가을|계절|The leaves turn red in the fall.|가을에는 나뭇잎이 붉게 물들어요.
@@ -128,10 +128,10 @@ ruin|3|사회|명사|폐허/유적|옛 건물|The castle is now a ruin.|그 성�
 ruin|3|일상|동사|망치다/엉망으로 만들다|계획|I don't want to ruin the surprise.|깜짝 선물을 망치고 싶지 않아요.
 separate|3|일상|형용사|분리된/별개의/따로 떨어진|서로 다른 공간|We work in separate rooms.|우리는 각자 다른 방에서 일해요.|ˈsɛpəɹət
 separate|3|일상|동사|분리하다/나누다|빨래 정리|Separate the towels from the clothes.|수건과 옷을 분리하세요.|ˈsɛpəɹeɪt
-beat|2|취미|동사|이기다/물리치다|상대 팀|We beat the other team by two points.|우리는 상대 팀을 2점 차로 이겼어요.
-beat|2|취미|동사|두드리다/치다|악기|She beat the drum in time with the music.|그녀는 음악에 맞춰 북을 쳤어요.
+beat|2|취미|동사|이기다/물리치다/꺾다/패배시키다|상대 팀|We beat the other team by two points.|우리는 상대 팀을 2점 차로 이겼어요.
+beat|2|취미|동사|두드리다/치다/두들기다|악기|She beat the drum in time with the music.|그녀는 음악에 박자를 맞춰 북을 쳤어요.
 fail|2|일상/감정|동사|실패하다/해내지 못하다|계획이나 시도|What if we fail again?|또 실패하면 어떻게 하죠?
-fail|2|학교|동사|낙제하다/떨어지다/불합격하다|시험|I don't want to fail the test.|시험에 떨어지고 싶지 않아요.
+fail|2|학교|동사|낙제하다/떨어지다/불합격하다/시험에 떨어지다|시험|I don't want to fail the test.|시험에 떨어지고 싶지 않아요.
 home|0|일상/사회|명사|집/가정|가족과 사는 곳|Our home is near the park.|우리 집은 공원 근처에 있어요.
 home|1|일상|부사|집으로/집에|퇴근 후의 이동|I usually walk home.|저는 보통 집까지 걸어가요.
 fast|0|일상|형용사|빠른/신속한|속도를 나타내는 말|That's a fast train.|저건 빠른 기차예요.
@@ -459,22 +459,22 @@ report|2|여행|동사|신고하다/알리다/분실 신고를 하다|물건을 
 report|3|사회|동사|보도하다/전하다|방송국 뉴스|The station will report the results tonight.|방송국에서 오늘 밤 결과를 보도할 예정이에요.
 exercise|1|취미/건강|동사|운동하다|일과 중 신체 활동|I exercise before breakfast.|아침 식사 전에 운동해요.
 exercise|1|건강|명사|운동/신체 활동|평소 몸을 움직이는 일|Walking is my favorite form of exercise.|제가 가장 좋아하는 운동은 걷기예요.
-exercise|2|학교|명사|연습 문제/연습/문제|교재에서 풀 때|Do the first exercise on page ten.|10쪽 첫 번째 연습 문제를 푸세요.
+exercise|2|학교|명사|연습 문제/연습/문제/연습용 문제|교재에서 풀 때|Do the first exercise on page ten.|10쪽 첫 번째 연습 문제를 푸세요.
 score|2|취미/학교|명사|점수/득점/스코어|경기 중간 집계|What's the score now?|지금 점수가 어떻게 돼요?
 score|3|취미|동사|득점하다/점을 내다/골을 넣다|골을 넣을 때|Did our team score again?|우리 팀이 또 득점했어요?
 field|1|자연|명사|들판/밭/경작지|농촌의 풍경|We walked through a field of corn.|우리는 옥수수밭 사이를 걸었어요.
 field|2|취미|명사|운동장/경기장/필드|축구 연습 장소|The players ran onto the field.|선수들이 운동장으로 뛰어나갔어요.
 performance|2|취미/직장|명사|공연/연주/공연물|무대 예술|We enjoyed every minute of the performance.|공연 내내 즐거웠어요.
 performance|4|기술|명사|성능|기기 평가|The update improved battery performance.|업데이트로 배터리 성능이 좋아졌어요.
-program|2|취미/기술/사회|명사|프로그램/방송/방송 프로그램|텔레비전 편성|My favorite program is on tonight.|제가 좋아하는 프로그램이 오늘 밤 방송돼요.
+program|2|취미/기술/사회|명사|프로그램/방송/방송 프로그램/TV 프로그램|텔레비전 편성|My favorite program is on tonight.|제가 좋아하는 프로그램이 오늘 밤 방송돼요.
 program|3|기술|동사|프로그래밍하다/프로그램을 짜다/코딩하다|컴퓨터에 명령을 넣을 때|We learned to program a robot.|로봇을 프로그래밍하는 법을 배웠어요.
-collection|2|취미|명사|수집품/모음/소장품/컬렉션|취미로 모은 물건|I added a rare stamp to my collection.|제 수집품에 희귀 우표 한 장을 더했어요.
+collection|2|취미|명사|수집품/모음/소장품/컬렉션/수집물|취미로 모은 물건|I added a rare stamp to my collection.|수집품에 희귀한 우표 한 장을 추가했어요.
 collection|3|사회|명사|모금/성금 모으기|기부 행사|We held a collection for the shelter.|보호소를 위해 모금 행사를 열었어요.
 create|2|취미|동사|창조하다/만들다/창작하다/창출하다|창작 활동|I want to create something original.|독창적인 것을 만들고 싶어요.
 create|3|기술|동사|생성하다/만들다/개설하다|서비스 이용 시작|You need to create an account first.|먼저 계정을 만들어야 해요.
 copy|2|취미/학교|동사|복사하다/복제하다|문서 편집|Copy this line into a new file.|이 줄을 새 파일에 복사하세요.
-copy|2|직장|명사|사본/복사본|제출할 서류|Please bring a copy of your ID.|신분증 사본을 가져오세요.
-active|2|취미/건강/사회|형용사|활동적인/활발한/활동적이다|몸을 자주 움직일 때|My grandfather is still very active.|저희 할아버지는 여전히 무척 활동적이세요.
+copy|2|직장|명사|사본/복사본/복사한 것|제출할 서류|Please bring a copy of your ID.|신분증 사본을 가져오세요.
+active|2|취미/건강/사회|형용사|활동적인/활발한/활동적이다/활발하다|몸을 자주 움직일 때|My grandfather is still very active.|저희 할아버지는 여전히 무척 활동적이세요.
 active|3|감정|형용사|적극적인/활발한/능동적인|토론에 나설 때|She took an active part in the debate.|그녀는 토론에 적극적으로 참여했어요.
 award|3|취미|명사|상/상금/상패|대회 수상|The film won an award.|그 영화는 상을 받았어요.
 award|3|학교|동사|수여하다/주다/지급하다|장학금 전달|The school will award ten scholarships.|학교는 열 명에게 장학금을 줄 예정이에요.
@@ -482,7 +482,7 @@ setting|3|취미|명사|배경/무대/환경|이야기 속 시간과 장소|The 
 setting|3|기술|명사|설정/설정값|기기 환경 바꾸기|Change the language setting to English.|언어 설정을 영어로 바꾸세요.
 field|3|학교/직장|명사|분야/영역/부문|경력과 전공|How long have you worked in this field?|이 분야에서 일한 지 얼마나 되셨어요?
 performance|3|직장|명사|성과/실적/수행 능력|업무 평가|My manager praised my performance.|상사가 제 업무 성과를 칭찬했어요.
-program|2|학교/사회|명사|계획/과정/프로그램|방학 중 학교 수업|I enrolled in a summer program.|여름 교육 과정에 등록했어요.
+program|2|학교/사회|명사|계획/과정/프로그램/교육 과정/교육 프로그램|방학 중 학교 수업|I enrolled in a summer program.|여름방학 수업에 등록했어요.
 collection|3|학교|명사|수집/수거|연구 준비|Data collection took two weeks.|자료 수집에 2주가 걸렸어요.
 copy|2|학교|동사|베끼다/따라 하다|숙제할 때|Don't copy your friend's answer.|친구의 답을 베끼지 마세요.
 attract|3|취미/감정|동사|끌어들이다/불러 모으다/유치하다/끌다|행사의 방문객 수|The festival could attract more visitors this year.|올해는 축제에 방문객을 더 많이 끌어들일 수 있을 거예요.
@@ -494,7 +494,7 @@ illustrate|4|학교|동사|예를 들어 설명하다/예시하다/설명하다|
 illustrate|5|학교|동사|예시하다/보여주다/나타내다/설명하다|자료에 담긴 특성|These figures illustrate the difference.|이 수치들은 그 차이를 보여 줘요.
 participate|3|취미|동사|참가하다/참여하다/나가다|대회 등록|Anyone can participate in the race.|누구나 경주에 참가할 수 있어요.
 participate|3|학교/사회|동사|참여하다/참가하다/동참하다|회의 중 발언|I want to participate in the discussion.|토론에 참여하고 싶어요.
-professional|2|직장|형용사|전문적인/직업적인/전문/전문적|숙련된 기술|This job requires professional training.|이 일에는 전문 교육이 필요해요.
+professional|2|직장|형용사|전문적인/직업적인/전문/전문적/전문적이다|숙련된 기술|This job requires professional training.|이 일에는 전문 교육이 필요해요.
 professional|4|취미|명사|전문가/전문인/프로|숙련된 사람|Let's ask a professional.|전문가에게 물어봐요.
 demonstrate|4|취미|동사|보여 주다/시연하다/시범을 보이다|작동 방식 소개|Let me demonstrate how this camera works.|카메라가 어떻게 작동하는지 보여 드릴게요.
 demonstrate|4|학교|동사|입증하다/증명하다/보여주다|결과를 뒷받침하는 근거|The results demonstrate that the method works.|결과가 이 방법이 효과적이라는 것을 입증해요.
@@ -505,26 +505,26 @@ competitive|4|직장|형용사|경쟁력이 있는/경쟁력 있는/경쟁적인
 sentence|1|학교|명사|문장|글쓰기의 기본 단위|Read the last sentence aloud.|마지막 문장을 소리 내서 읽으세요.
 sentence|3|사회|명사|형벌/선고/형량/형|법원의 판결|The judge handed down a short prison sentence.|판사가 짧은 징역형을 선고했어요.
 group|1|학교/사회|명사|모임/그룹/동아리|친목 활동|I'm in a small reading group.|작은 독서 모임에 참여하고 있어요.
-group|2|직장|명사|집단/그룹/범주/층|연령별 비교|Each age group responded differently.|각 연령 집단의 반응이 달랐어요.
+group|2|직장|명사|집단/그룹/범주/층/무리/부류|연령별 비교|Each age group responded differently.|연령대마다 반응이 달랐어요.
 project|2|학교|명사|과제/프로젝트/과제물|학교에서 맡은 일|Our science project is almost finished.|과학 과제가 거의 끝났어요.
-project|2|직장|명사|사업/프로젝트/계획|지역 개발|The city approved the housing project.|시에서 주택 사업을 승인했어요.
+project|2|직장|명사|사업/프로젝트/계획/개발 사업|지역 개발|The city approved the housing project.|시에서 주택 사업을 승인했어요.
 rule|2|학교/사회|명사|규칙/규정/원칙|교실의 약속|That's an important rule in our class.|그건 우리 학급의 중요한 규칙이에요.
 rule|3|사회|동사|다스리다/통치하다/지배하다|왕과 국가|She was the first queen to rule the country.|그녀는 그 나라를 다스린 최초의 여왕이었어요.
-research|2|학교/기술|명사|연구/조사|학술 활동|His research focuses on birds.|그의 연구는 새에 초점을 맞춰요.
+research|2|학교/기술|명사|연구/조사|학술 활동|His research focuses on birds.|그는 주로 새를 연구해요.
 research|3|학교|동사|연구하다/조사하다/알아보다|발표를 준비할 때|We need to research this topic.|이 주제를 조사해야 해요.
-improve|2|학교/직장|동사|향상시키다/개선하다/늘리다/키우다|외국어 실력|I want to improve my English.|영어 실력을 키우고 싶어요.
-improve|2|학교/직장/기술|동사|개선하다/향상시키다/더 좋게 하다|서비스 품질|How can we improve our service?|서비스를 어떻게 개선할 수 있을까요?
+improve|2|학교/직장|동사|향상시키다/개선하다/늘리다/키우다/더 잘하게 하다/높이다|외국어 실력|I want to improve my English.|영어 실력을 키우고 싶어요.
+improve|2|학교/직장/기술|동사|개선하다/향상시키다/더 좋게 하다/개량하다/높이다|서비스 품질|How can we improve our service?|서비스를 어떻게 개선할 수 있을까요?
 discuss|2|학교/사회|동사|논의하다/토론하다/의논하다/상의하다|회의 안건|Let's discuss the budget tomorrow.|내일 예산을 논의해요.
 discuss|2|직장|동사|상의하다/의논하다/논의하다/이야기하다|결정을 내리기 전|I'll discuss it with my family.|가족과 상의해 볼게요.
 publish|4|학교/직장|동사|발표하다/공표하다/게재하다|연구 결과 공유|When will you publish the results?|결과를 언제 발표할 건가요?
 illustrate|3|취미/직장|동사|삽화를 그리다/그림을 그리다|동화책 제작|My cousin will illustrate the book.|사촌이 그 책의 삽화를 그릴 거예요.
 appreciate|4|취미|동사|감상하다/진가를 알아보다/가치를 알아보다|미술관에서|You need time to appreciate the details.|세부 묘사를 감상하려면 시간이 필요해요.
-improve|2|건강/일상|동사|나아지다/호전되다/향상되다/좋아지다|점차 달라지는 상황|Things will improve soon.|곧 사정이 나아질 거예요.
-advanced|2|학교|형용사|고급의/고급/상급의/수준 높은|수업의 난이도|I'm taking an advanced English class.|저는 고급 영어 수업을 듣고 있어요.
+improve|2|건강/일상|동사|나아지다/호전되다/향상되다/좋아지다/개선되다|점차 달라지는 상황|Things will improve soon.|곧 사정이 나아질 거예요.
+advanced|2|학교|형용사|고급의/고급/상급의/수준 높은/상급/높은 수준의/고급인|수업의 난이도|I'm taking an advanced English class.|저는 고급 영어 수업을 듣고 있어요.
 advanced|3|기술|형용사|첨단의/첨단/진보한/발달한/앞선|신기술과 장비|The lab uses advanced equipment.|그 연구소는 첨단 장비를 사용해요.
-general|2|학교/사회|형용사|일반적인/전반적인/대략적인/개괄적인|구체적인 설명에 앞서|Let me give you a general idea.|대략적인 내용을 알려 드릴게요.
+general|2|학교/사회|형용사|일반적인/전반적인/대략적인/개괄적인/보편적인/일반적이다|구체적인 설명에 앞서|Let me give you a general idea.|대략적인 내용을 알려 드릴게요.
 general|3|사회|명사|장군|군대의 계급|The general spoke to the soldiers.|장군이 병사들에게 이야기했어요.
-task|2|직장|명사|업무/과업/할 일/임무|회사에서 맡은 일|My first task is to check the schedule.|제 첫 업무는 일정을 확인하는 거예요.
+task|2|직장|명사|업무/과업/할 일/임무/일/과제/작업|회사에서 맡은 일|My first task is to check the schedule.|제 첫 업무는 일정을 확인하는 거예요.
 task|3|학교|명사|과업/할 일/작업/임무/업무|과제를 나눌 때|Choose one task from the list.|목록에서 할 일 하나를 고르세요.
 major|3|학교|명사|전공/전공 과목|대학교에서 배울 분야|What's your major?|전공이 뭐예요?
 major|3|사회|형용사|주요한/중대한/큰/중요한|중요도의 크기|Traffic is a major problem here.|여기는 교통이 큰 문제예요.
@@ -567,7 +567,7 @@ relevant|4|직장|형용사|관련된/관련 있는/관련/관계있는|직무�
 reliable|4|학교/기술|형용사|신뢰할 수 있는/믿을 수 있는/믿을 만한/신뢰성 있는|출처의 정확성|Is this a reliable source?|이건 신뢰할 수 있는 출처인가요?
 reliable|4|직장/감정|형용사|믿을 수 있는/믿을 만한/신뢰할 수 있는/신뢰할 만한|동료의 성실성|We need someone reliable.|우리는 믿을 만한 사람이 필요해요.
 application|4|기술/학교|명사|응용/적용/활용|이론을 실제로 쓸 때|This is a practical application of the theory.|이것은 이론을 실제로 응용한 사례예요.
-memory|2|감정|명사|추억/기억|어린 시절 이야기|What's your favorite childhood memory?|어린 시절에 가장 좋아하는 추억은 뭐예요?
+memory|2|감정|명사|추억/기억|어린 시절 이야기|What's your favorite childhood memory?|어릴 적 추억 중에 뭐가 가장 좋아요?
 scale|3|직장|명사|규모/범위|사업의 크기|We underestimated the scale of the project.|우리는 사업 규모를 너무 작게 잡았어요.
 scale|3|일상|명사|저울/체중계|부엌 도구|Put the bowl on the scale.|그릇을 저울 위에 올리세요.
 manage|3|직장|동사|해내다/어떻게든 해내다/성공하다|어려운 일을 끝낸 뒤|How did you manage to finish so quickly?|어떻게 그렇게 빨리 끝낼 수 있었어요?
@@ -580,13 +580,13 @@ expertise|4|직장|명사|전문성/전문 지식/전문 기술|숙련된 기술
 expertise|5|학교|명사|전문 지식/전문성/전문 기술|특정 분야의 실력|We need your expertise in design.|디자인 분야에서 당신의 전문 지식이 필요해요.
 job|1|직장/사회|명사|직업/일/직장|생계 수단|What's your job?|직업이 뭐예요?
 job|2|사회|명사|일자리/직장/직업/일|채용 공고|She found a job near home.|그녀는 집 근처에서 일자리를 찾았어요.
-teamwork|2|직장/사회|명사|팀워크/협동/협력/협업|경기에서 힘을 모을 때|Winning takes teamwork.|이기려면 팀워크가 필요해요.
+teamwork|2|취미/직장/사회|명사|팀워크/협동/협력/협업|경기에서 힘을 모을 때|Winning takes teamwork.|이기려면 팀워크가 필요해요.
 teamwork|3|직장|명사|협업/팀워크/협동/협력|함께 진행하는 업무|Good teamwork saved us time.|원활한 협업 덕분에 시간이 절약됐어요.
-interview|2|직장/사회|명사|면접/인터뷰|채용 절차|I have a job interview tomorrow.|내일 채용 면접이 있어요.
-interview|2|직장|동사|면접하다/면접을 보다/면접을 진행하다|지원자를 만나는 채용 담당자|We'll interview three candidates today.|오늘 지원자 세 명을 면접할 거예요.
+interview|2|직장/사회|명사|면접/인터뷰/채용 면접/취업 면접|채용 절차|I have a job interview tomorrow.|내일 채용 면접이 있어요.
+interview|2|직장|동사|면접하다/면접을 보다/면접을 진행하다/면접을 하다|지원자를 만나는 채용 담당자|We'll interview three candidates today.|오늘 지원자 세 명을 면접할 예정이에요.
 reply|2|직장|명사|답장/대답/회신/답변|이메일을 기다릴 때|I haven't received a reply yet.|아직 답장을 못 받았어요.
-reply|2|직장|동사|답장하다/대답하다/회신하다/답하다|메일을 보낼 때|I'll reply to your email tonight.|오늘 밤에 이메일에 답장할게요.
-update|2|기술|동사|업데이트하다/갱신하다/수정하다/최신화하다|주소가 바뀌었을 때|Please update your contact information.|연락처 정보를 최신으로 바꿔 주세요.|ʌpˈdeɪt
+reply|2|직장|동사|답장하다/대답하다/회신하다/답하다/답변하다|메일을 보낼 때|I'll reply to your email tonight.|오늘 밤에 이메일에 답장할게요.
+update|2|기술|동사|업데이트하다/갱신하다/수정하다/최신화하다/새로 고치다|주소가 바뀌었을 때|Please update your contact information.|연락처 정보를 최신으로 바꿔 주세요.|ʌpˈdeɪt
 update|3|직장|명사|최신 정보/업데이트/최근 소식/진행 상황|최근 업무 보고|Could you give me a quick update?|최근 상황을 간단히 알려 주시겠어요?|ˈʌpˌdeɪt
 concern|3|직장/감정|명사|우려/걱정/근심|앞으로 생길 문제|My main concern is the delay.|가장 우려되는 건 지연이에요.
 concern|4|감정|명사|관심사/관심/중요한 문제/우려|중요하게 여기는 문제|Privacy is a major concern for our users.|개인정보 보호는 이용자들의 주요 관심사예요.
@@ -607,7 +607,7 @@ handle|3|직장|동사|처리하다/다루다/담당하다/맡다|회사 업무|
 handle|3|감정|동사|대처하다/다루다/감당하다/처리하다|예상치 못한 상황|How do you handle pressure?|부담감에 어떻게 대처하세요?
 depend|3|직장|동사|의존하다/의지하다/기대다|필요한 자원|These plants depend on rain.|이 식물들은 비에 의존해요.
 depend|3|감정|동사|의지하다/믿다/기대다/의존하다|다른 사람을 믿을 때|You can depend on me.|저한테 의지해도 돼요.
-own|2|일상|한정사|자신의/자기 자신의/나만의/자기만의|다른 사람과 구분할 때|I need my own desk.|나만의 책상이 필요해요.
+own|2|일상|한정사|자신의/자기 자신의/나만의/자기만의/자기의/본인의|다른 사람과 구분할 때|I need my own desk.|나만의 책상이 필요해요.
 own|3|직장|동사|소유하다/가지고 있다/갖고 있다/갖다|물건이 누구 것인지 물을 때|Do you own a car?|차를 갖고 계세요?
 efficient|3|직장/기술|형용사|효율적인/능률적인/효율이 좋은|자원을 적게 쓰는 방식|This is an efficient way to save space.|이건 공간을 절약하는 효율적인 방법이에요.
 efficient|5|직장|형용사|능률적인/효율적인/효율이 좋은|작업 속도와 결과|Our new system is more efficient.|새 시스템은 더 능률적이에요.
@@ -617,7 +617,7 @@ senior|3|직장|형용사|상급의/고위의/선임의/선임/고참의|회사 
 senior|3|사회|형용사|연장자의/나이가 많은/연세가 많은/노년의|나이가 더 많은 사람|The club welcomes senior members of the community.|이 모임은 지역의 어르신들을 환영해요.
 efficiency|4|직장|명사|효율성/효율/능률|업무에 필요한 시간과 자원|The new process improved efficiency.|새 절차로 효율성이 향상됐어요.
 efficiency|4|기술|명사|효율/효율성/능률|기계의 에너지 소비|We compared the efficiency of two engines.|두 엔진의 효율을 비교했어요.
-interview|2|사회|동사|인터뷰하다/취재하다/이야기를 나누다|신문 기자의 활동|I want to interview the director.|감독님을 인터뷰하고 싶어요.
+interview|2|사회|동사|인터뷰하다/취재하다/이야기를 나누다/인터뷰를 하다/회견하다|신문 기자의 활동|I want to interview the director.|감독님을 인터뷰하고 싶어요.
 operate|3|기술|동사|작동하다/동작하다/가동되다|배터리로 쓰는 기기|Can this device operate without a battery?|이 장치는 배터리가 없어도 작동하나요?
 raise|3|일상|동사|기르다/키우다/양육하다|가족과 자녀|They raise three children.|그들은 자녀 셋을 키워요.
 increase|3|직장|동사|늘리다/높이다/증가시키다|제품 생산 계획|We plan to increase production next year.|내년에 생산량을 늘릴 계획이에요.|ɪnˈkɹis
@@ -632,15 +632,15 @@ generate|4|직장|동사|발생시키다/창출하다/생산하다/만들다/발
 generate|4|기술|동사|생성하다/만들다/작성하다|자동으로 문서 만들기|The app can generate a report.|앱이 보고서를 생성할 수 있어요.
 allocate|4|직장|동사|할당하다/배정하다/배분하다|시간 계획|How much time should I allocate to each task?|각 업무에 시간을 얼마나 할당해야 하나요?
 allocate|5|직장|동사|배분하다/배정하다/분배하다/할당하다|예산 집행|We need to allocate funds fairly.|자금을 공평하게 배분해야 해요.
-monitor|2|기술|명사|모니터/화면|책상 위 보조 장비|I use a second monitor at work.|회사에서 보조 모니터를 사용해요.
+monitor|2|기술|명사|모니터/화면/컴퓨터 화면|책상 위 보조 장비|I use a second monitor at work.|회사에서 보조 모니터를 사용해요.
 monitor|4|건강|동사|관찰하다/추적하다/살피다/모니터링하다|연구자가 동물을 살필 때|We monitor the birds throughout the year.|우리는 일 년 내내 새들을 관찰해요.
 monitor|5|직장|동사|감시하다/점검하다/모니터링하다/관찰하다|시스템 상태 관리|Engineers monitor the network around the clock.|엔지니어들이 24시간 내내 통신망을 감시해요.
 redundancy|6|직장|명사|중복/군더더기/장황함|문장을 다듬을 때|Good editing removes unnecessary redundancy.|좋은 편집은 불필요한 중복을 없애 줘요.
 redundancy|6|기술|명사|중복성/이중화/중복/여분|예비 장치를 두는 이유|The system was designed with redundancy in mind.|이 시스템은 중복성을 고려해서 설계됐어요.
 network|2|기술|명사|네트워크/통신망/연결망|무선 통신|Choose a network from the list.|목록에서 네트워크를 선택하세요.
 network|3|기술|명사|연결망/망/네트워크/노선망|여러 도시를 잇는 노선|The city has a large rail network.|그 도시에는 광범위한 철도망이 있어요.
-post|2|기술|명사|게시물/글/포스트/게시글|소셜 미디어 이용|I read your latest post.|최신 게시물을 읽었어요.
-post|2|기술/사회|동사|게시하다/올리다/공개하다|웹에 소식을 올릴 때|Can I post this photo online?|이 사진을 온라인에 올려도 될까요?
+post|2|기술|명사|게시물/글/포스트/게시글|소셜 미디어 이용|I read your latest post.|가장 최근에 올리신 글을 읽었어요.
+post|2|기술/사회|동사|게시하다/올리다/공개하다/글을 올리다/게재하다|웹에 소식을 올릴 때|Can I post this photo online?|이 사진을 온라인에 올려도 될까요?
 press|2|기술|동사|누르다/밀다|버튼을 조작할 때|Press the green button.|초록색 버튼을 누르세요.
 press|3|사회|명사|언론/신문/언론계/취재진/기자단|기자 회견|The mayor spoke to the press.|시장이 언론에 입장을 밝혔어요.
 operation|3|기술|명사|작동/가동/운전|기계의 상태|The machine is back in operation.|기계가 다시 작동하고 있어요.

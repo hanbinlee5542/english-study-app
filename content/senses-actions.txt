@@ -26,7 +26,7 @@ ring|1|일상/쇼핑|명사|반지|손가락에 끼는 장신구|She wears a sil
 ring|1|일상/학교|동사|울리다/울리게 하다/전화를 걸다|전화나 초인종 소리|Did you hear the phone ring?|전화벨 울리는 소리 들었어요?
 spring|4|일상|동사|튀어 오르다/뛰어오르다/벌떡 일어나다|갑작스러운 움직임|The noise made me spring out of bed.|그 소리에 침대에서 벌떡 일어났어요.
 test|1|학교|명사|시험/검사/테스트|수업에서 치르는 평가|We have a math test tomorrow.|내일 수학 시험이 있어요.
-test|2|기술/직장|동사|시험하다/검사하다/테스트하다/시험해 보다|장비의 작동 확인|Let's test the speakers before the call.|통화 전에 스피커를 테스트해 봐요.
+test|2|기술/직장|동사|시험하다/검사하다/테스트하다/시험해 보다/점검하다/테스트해 보다|장비의 작동 확인|Let's test the speakers before the call.|통화 전에 스피커를 테스트해 봐요.
 plug|2|일상/기술|명사|플러그/전원 플러그|전기 코드 끝부분|The plug doesn't fit this outlet.|이 플러그는 콘센트에 맞지 않아요.
 plug|2|기술|동사|꽂다/연결하다|전기 기기와 콘센트|Plug the charger into the wall.|충전기를 벽에 있는 콘센트에 꽂으세요.
 plug|3|일상|명사|마개|배수구를 막는 물건|I pulled the plug out of the sink.|싱크대 마개를 뺐어요.
@@ -36,11 +36,11 @@ file|1|직장/기술|명사|파일/서류철|자료를 담은 것|Open the file 
 file|3|직장|동사|철하다/정리하다/분류하여 보관하다|사무실에서 서류 보관|Please file the receipts by date.|영수증을 날짜순으로 정리해 주세요.
 file|4|직장/사회|동사|제출하다/접수하다/제기하다|공식적인 신청|You can file a complaint online.|온라인으로 민원을 제기할 수 있어요.
 list|1|학교/쇼핑|명사|목록/리스트/명단|항목을 모은 것|Is my name on the list?|명단에 제 이름이 있나요?
-list|2|학교/직장|동사|나열하다/열거하다/목록을 만들다|항목을 하나씩 적기|List the main problems first.|주요 문제를 먼저 나열하세요.
+list|2|학교/직장|동사|나열하다/열거하다/목록을 만들다/목록으로 만들다|항목을 하나씩 적기|List the main problems first.|주요 문제를 먼저 나열하세요.
 sketch|3|취미|명사|스케치/밑그림|그림의 초안|This is a sketch of our house.|우리 집을 그린 스케치예요.
 sketch|3|취미|동사|스케치하다/대강 그리다/밑그림을 그리다|연필로 빠르게 그리는 동작|I like to sketch buildings.|건물을 스케치하는 걸 좋아해요.
 photograph|2|취미|명사|사진|카메라로 담은 결과물|I found an old photograph of my dad.|아빠의 옛 사진을 찾았어요.
-photograph|2|취미/자연|동사|사진을 찍다/촬영하다|카메라를 사용하는 동작|We photograph wildflowers in April.|우리는 4월에 야생화 사진을 찍어요.
+photograph|2|취미/자연|동사|사진을 찍다/촬영하다/사진을 촬영하다/사진 찍다|카메라를 사용하는 동작|We photograph wildflowers in April.|우리는 4월에 야생화 사진을 찍어요.
 bike|0|여행|명사|자전거|두 바퀴가 달린 탈것|This is my new bike.|이건 제 새 자전거예요.
 bike|2|여행/건강|동사|자전거를 타다/자전거로 가다/자전거 타다|통근 방법|I bike to work twice a week.|일주일에 두 번은 자전거로 출근해요.
 label|2|쇼핑|명사|라벨/표지/상표/이름표/꼬리표|제품에 붙은 정보|Read the label before you buy it.|사기 전에 라벨을 읽어 보세요.
@@ -96,9 +96,9 @@ as|3|일상|접속사|~처럼/대로/~듯이/듯이|방법이나 방식이 같�
 # 같은 표기의 품사와 강세, 업무·이동·인체 문맥
 refund|3|쇼핑|명사|환불/환불금/반환금|반품 후 받는 돈|I'd like a full refund.|전액 환불을 받고 싶어요.|ˈɹifʌnd
 refund|3|쇼핑|동사|환불하다/돌려주다/환불해 주다|판매자가 돈을 돌려주는 행동|We'll refund the shipping fee.|배송비를 환불해 드릴게요.|ɹɪˈfʌnd
-point|2|취미/학교|명사|점/점수/포인트|경기나 시험의 수치|Our team won by one point.|우리 팀이 1점 차로 이겼어요.
-point|2|학교/직장|명사|요점/핵심/논점|이야기의 중심 내용|What's the main point of the article?|그 글의 요점은 뭐예요?
-point|2|여행/일상|동사|가리키다/손가락으로 가리키다|손이나 화살표의 방향|Could you point to the station on this map?|이 지도에서 역을 가리켜 주시겠어요?
+point|2|취미/학교|명사|점/점수/포인트/득점|경기나 시험의 수치|Our team won by one point.|우리 팀이 1점 차로 이겼어요.
+point|2|학교/직장|명사|요점/핵심/논점/핵심 내용|이야기의 중심 내용|What's the main point of the article?|그 기사의 요점은 뭐예요?
+point|2|여행/일상|동사|가리키다/손가락으로 가리키다/손으로 가리키다|손이나 화살표의 방향|Could you point to the station on this map?|이 지도에서 역을 가리켜 주시겠어요?
 head|0|건강|명사|머리|목 위의 신체 부위|My head hurts.|머리가 아파요.
 head|3|직장|명사|본부장/책임자/우두머리/장|조직을 이끄는 사람|She's the head of our department.|그분은 우리 부서의 책임자예요.
 head|2|여행|동사|향하다/가다/향해 가다|목적지로 이동할 때|Let's head to the station.|역으로 가요.
@@ -173,5 +173,5 @@ clear|3|기술/취미|형용사|선명한/또렷한/깨끗한|화면이나 통�
 walk|1|일상/건강/자연|동사|걷다/걸어가다|발로 이동하는 동작|Let's walk down this street.|이 길을 따라 걸어요.
 walk|1|일상/건강|명사|산책/걷기|기분 전환 삼아 걸어 다니는 활동|Let's go for a walk after lunch.|점심 먹고 산책하자.
 walk|2|일상/여행|명사|걸어서 가는 거리/도보 거리/걸어갈 거리/도보로 가는 거리/걸어서 갈 수 있는 거리|목적지까지 걸어가는 데 드는 시간이나 거리|It's a ten-minute walk from here.|여기서 걸어서 10분 거리예요.
-point|2|쇼핑|명사|적립 포인트/포인트/적립금|가게에서 회원 카드에 쌓아 뒀다가 결제에 쓰는 혜택|Can I use my points to pay for this?|이거 살 때 포인트로 결제할 수 있나요?
-point|2|학교|명사|도형의 점/점/지점/위치|종이에 좌표를 표시할 때|Mark the point where the lines meet.|두 직선이 만나는 점을 표시하세요.
+point|2|쇼핑|명사|적립 포인트/포인트/적립금/적립 점수|가게에서 회원 카드에 쌓아 뒀다가 결제에 쓰는 혜택|Can I use my points to pay for this?|이거 살 때 포인트로 결제할 수 있나요?
+point|2|학교|명사|도형의 점/점/지점/위치/좌표상의 점|종이에 좌표를 표시할 때|Mark the point where the lines meet.|두 직선이 만나는 점을 표시하세요.

@@ -1,5 +1,6 @@
 import {expect,it} from 'vitest'
 import {readdirSync,readFileSync,writeFileSync,mkdirSync} from 'node:fs'
+import {issuedEdition} from '../src/domain/editions'
 import {limits} from '../scripts/drafts'
 import {grammarIndex,grammar,grammarFor,searchGrammar,wordTopics} from '../src/content/grammar'
 import {decodeLessons,decodeTextPack} from '../src/content/lessons'
@@ -207,7 +208,7 @@ it('C06 keeps related expressions attached to the right sense and excludes synon
  expect(reserved.related).toMatch(/book a table/)
  expect(reserved.variants).toMatch(/booked/)
  expect(relatedTo(reserved)?.similar[0].en).toBe('reserve')
- expect(inSense(reserved,'책').example).toBe('I read a book on the bus.')
+ expect(inSense(reserved,'책').example).toBe('My book is on the desk.')
  expect(inSense(reserved,'책').variants).toBeUndefined()
  const happy=findWord('happy')!,glad=findWord('glad')!
  expect(similarTerms(happy)?.has(glad.id)).toBe(true)
@@ -804,6 +805,15 @@ it('F04 selects the reviewed meaning only in its own lesson phrase',()=>{
   for(const [word,{lemma,gloss}] of rules){
    const key=item.slot+' '+word
    if(tokens.filter(t=>t===word).length>1)continue
+   // A revised prompt may replace a word from the original slot. In that
+   // case the old link must still work and the replacement must be checked.
+   if(!tokens.includes(word)){
+    const earlier=issuedEdition(item,{})
+    const retained=wordLinks(earlier).some(l=>!l.grammar&&!l.ambiguous&&l.token.toLowerCase()===word&&l.item.en===lemma&&l.item.ko===gloss)
+    const replacement=links.some(l=>!l.grammar&&!l.ambiguous&&l.item.ko===gloss&&!tokensOf(earlier.en).includes(l.token))
+    if(earlier===item||!retained||!replacement)errors.add(key+' / '+item.id+' / missing replacement')
+    continue
+   }
    seen.add(key)
    if(!links.some(l=>!l.grammar&&!l.ambiguous&&l.token.toLowerCase()===word&&l.item.en===lemma&&l.item.ko===gloss))errors.add(key+' '+gloss+' / '+item.pattern)
    count++

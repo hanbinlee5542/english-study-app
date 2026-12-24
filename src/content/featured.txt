@@ -9,10 +9,10 @@
 1|1|일상|quiet|조용한|고요한,조용하다|The house is quiet at night.|밤에는 집이 조용해요.|quite와 철자 순서가 달라요. quiet은 두 음절이에요.|ˈkwaɪət|형용사|keep quiet 조용히 하다
 1|1|음식|hungry|배고픈|배가 고픈,배고프다,배가 고프다|I'm getting hungry.|배가 고파지고 있어요.|배고픈 상태는 be hungry로 나타내요.|ˈhʌŋɡri|형용사|feel hungry 배고픔을 느끼다
 1|1|일상|friend|친구||This is my friend Mia.|이쪽은 제 친구 미아예요.|friend는 한 음절로 발음해요.|frend|명사|a close friend 친한 친구
-1|0|음식|apple|사과||I ate an apple after lunch.|점심을 먹고 사과 하나를 먹었어요.|모음 소리 앞에서 an을 사용해요.|ˈæpəl|명사|apple pie 사과 파이
-1|0|일상|book|책|도서|I read a book on the bus.|버스에서 책을 읽었어요.|book은 동사로 쓰일 때 예약하다는 뜻도 있어요.|bʊk|명사|read a book 책을 읽다||독서
+1|0|음식|apple|사과||I have an apple.|저는 사과가 하나 있어요.|apple은 모음 소리로 시작해요. 사과 한 개는 an apple이라고 해요.|ˈæpəl|명사|apple pie 사과 파이
+1|0|일상|book|책|도서|My book is on the desk.|제 책은 책상 위에 있어요.|book은 여기서 읽는 책이에요. 동사로 쓰이면 ‘예약하다’라는 뜻도 있어요.|bʊk|명사|read a book 책을 읽다||독서
 1|0|취미|music|음악||I listen to music on my way home.|집에 가는 길에 음악을 들어요.|음악을 듣는다고 할 때 listen 다음에 to를 넣어요.|ˈmjuːzɪk|명사|live music 라이브 음악
-1|0|자연|sun|태양|해|The sun rises in the east.|해는 동쪽에서 떠요.|우리가 아는 하나의 태양을 말할 때 the sun이라고 해요.|sʌn|명사|in the sun 햇빛 아래||지구가 공전하는 별
+1|0|자연|sun|태양|해|The sun rises in the east.|해는 동쪽에서 떠요.|하늘의 해를 가리킬 때는 앞에 the를 붙여 the sun이라고 해요.|sʌn|명사|in the sun 햇빛 아래||낮에 하늘에서 빛나는 별
 1|2|건강|appointment|예약|약속,진료 예약|I have a doctor's appointment.|병원 진료 예약이 있어요.|사람과 정한 일정을 뜻해요. 호텔이나 식당 예약은 보통 reservation이라고 해요.|əˈpɔɪntmənt|명사|make an appointment 약속을 잡다
 1|2|여행|luggage|수하물|짐,수화물|Where can I leave my luggage?|짐을 어디에 맡길 수 있나요?|셀 수 없는 명사로 써요. 짐 한 개는 a piece of luggage예요.|ˈlʌɡɪdʒ|명사|carry-on luggage 기내 수하물
 1|2|쇼핑|receipt|영수증||May I have a receipt?|영수증 받을 수 있을까요?|p를 소리 내지 않아요.|rɪˈsiːt|명사|keep the receipt 영수증을 보관하다

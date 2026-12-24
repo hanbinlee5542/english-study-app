@@ -3,7 +3,7 @@
   "source": "Dayling",
   "usage": "이 앱의 공용 연습 자료",
   "review": "원본 선정 및 자동 형식 검사",
-  "release": "2026.12.5",
+  "release": "2026.12.6",
   "units": {
     "situations": 1029,
     "patterns": 498
@@ -325,7 +325,7 @@
       },
       {
         "source": "dayling-original",
-        "version": "2026.12.3",
+        "version": "2026.12.6",
         "review": {
           "duplicate": true,
           "grammar": true,

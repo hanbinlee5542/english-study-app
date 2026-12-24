@@ -1,7 +1,7 @@
 {
   "status": "approved",
   "source": "dayling-original",
-  "version": "2026.12.3",
+  "version": "2026.12.6",
   "review": {
     "duplicate": true,
     "grammar": true,
@@ -40,7 +40,7 @@
       "en": "Look at the moon.",
       "ko": "달을 봐요.",
       "grammar": "명령문",
-      "tip": "함께 달을 바라보자는 뜻으로 Look at을 써요. 하늘에 보이는 달은 the moon이라고 불러요."
+      "tip": "상대에게 무언가를 보라고 할 때 Look at 뒤에 대상을 말해요. 하늘에 보이는 달은 the moon이라고 해요."
     },
     {
       "id": "first-bears",

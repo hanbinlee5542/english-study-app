@@ -22,4 +22,8 @@ play-try|art-watercolor|en alt|with me?|together?
 play-reminder|art-watercolor|en|with them whenever|together whenever
 play-tradition|art-watercolor|en|with my family|as a family
 play-view|art-watercolor|en|with a few people|alongside a few people
+
+@2
+# Take my picture는 보통 사진 촬영을 부탁하는 말이므로 그림을 가리키는 명사를 명확히 한다.
+object-lend|mine-picture|en|my picture|my drawing
 play-despite|art-sculpt art-jewelry art-candle art-film|en|still make time|still find time

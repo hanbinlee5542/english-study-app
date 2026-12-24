@@ -26,12 +26,12 @@ export function readAssignments(source:string,file:string){
  return rules
 }
 
-export function readContexts(source:string,verify=false){
+export function readContexts(source:string,verify=false,file='reading-cues.txt'){
  const rules=new Map<string,Rule[]>()
  const cueEntries:ReadingCue[]=[]
  // Expensive comparisons are only needed while authoring and building the library.
  const seen=verify?new Map<string,string>():null
- for(const {fields,place} of rows(source,3,'reading-cues.txt')){
+ for(const {fields,place} of rows(source,3,file)){
   const [lemma,gloss,examples]=fields
   const group=rules.get(lemma)??[]
   cueEntries.push({lemma,gloss})

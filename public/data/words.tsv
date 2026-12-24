@@ -1,5 +1,5 @@
 0	일상/사회	명사	home	집/가정	hoʊm	[["0","일상/사회","명사","집/가정","가족과 사는 곳","Our home is near the park.","우리 집은 공원 근처에 있어요.",""],["1","일상","부사","집으로/집에","퇴근 후의 이동","I usually walk home.","저는 보통 집까지 걸어가요.",""],["1","일상/건강","부사","집에/집에서/집에 머물러","외출하지 않고 쉬거나 남아 있는 상황","I stayed home and read a book.","집에 있으면서 책을 읽었어요.",""]]
-0	일상	명사	house	주택/집	haʊs		Our house has a red door.	우리 집은 문이 빨간색이에요.
+0	일상	명사	house	주택/집	haʊs		Our house has a red door.	우리 집은 문이 빨간색이에요.	house는 사람이 사는 건물을 가리킬 때 써요.
 0	일상/여행	명사	room	방/객실	ɹum	[["0","일상/여행","명사","방/객실","침대와 가구가 있는 곳","There's a small bed in my room.","제 방에는 작은 침대가 있어요.",""],["2","일상/여행","명사","공간/자리/여유","사람이나 물건을 더 수용할 수 있는지 말할 때","Is there room for one more person?","한 명 더 들어갈 자리가 있나요?",""]]
 0	일상	명사	door	문	dɔɹ		Our house has a red door.	우리 집은 문이 빨간색이에요.
 0	일상	명사	wall	벽	wɔl		The clock is on the wall.	시계가 벽에 걸려 있어요.	시계가 벽에 붙어 있으므로 on the wall이라고 해요.	a brick wall 벽돌담
@@ -11,7 +11,7 @@
 0	일상	명사	box	상자	bɑks		Your shoes are in the box.	네 신발은 상자 안에 있어.
 0	일상	명사	cup	컵/잔	kʌp		Would you like a cup of tea?	차 한 잔 하실래요?	차 한 잔은 a cup of tea, 두 잔은 two cups of tea라고 해요.
 0	일상	명사	bottle	병	ˈbɑtəl		The green bottle is empty.	초록색 병은 비었어요.
-0	일상	명사	key	열쇠/키	ki	[["0","일상","명사","열쇠/키","잠금장치를 여는 도구","Is this the key to your desk?","이게 네 책상 열쇠야?",""],["2","기술/취미","명사","키/건반/자판","컴퓨터나 피아노에서 손가락으로 누르는 부분","Press any key to start.","아무 키나 눌러서 시작하세요.",""],["3","학교/직장","형용사","핵심적인/중요한/핵심의","여러 내용 중 가장 중심이 되는 것","Please write down the key points.","핵심 내용을 적어 주세요.",""],["3","학교/직장","명사","비결/해결의 실마리/열쇠","어떤 성과를 이루게 해 주는 중요한 요소","Practice is the key to success.","연습은 성공의 비결이에요.",""],["4","취미","명사","조/조성","음악에서 중심이 되는 음의 체계","Can you sing in a lower key?","좀 더 낮은 조로 노래할 수 있나요?",""]]
+0	일상	명사	key	열쇠/키	ki	[["0","일상","명사","열쇠/키","잠긴 문을 여는 도구","Is this your key?","이게 네 열쇠야?",""],["2","기술/취미","명사","키/건반/자판","컴퓨터나 피아노에서 손가락으로 누르는 부분","Press any key to start.","아무 키나 눌러서 시작하세요.",""],["3","학교/직장","형용사","핵심적인/중요한/핵심의","여러 내용 중 가장 중심이 되는 것","Please write down the key points.","핵심 내용을 적어 주세요.",""],["3","학교/직장","명사","비결/해결의 실마리/열쇠","어떤 성과를 이루게 해 주는 중요한 요소","Practice is the key to success.","연습은 성공의 비결이에요.",""],["4","취미","명사","조/조성","음악에서 중심이 되는 음의 체계","Can you sing in a lower key?","좀 더 낮은 조로 노래할 수 있나요?",""]]
 0	일상/기술/사회	명사	phone	전화기/전화/휴대폰	foʊn	[["0","일상/기술/사회","명사","전화기/전화/휴대폰","기기","Your phone is ringing.","전화기가 울리고 있어요.",""],["2","일상","동사","전화하다/전화를 걸다","통화","I'll phone you when I get home.","집에 도착하면 전화할게요.",""]]
 0	일상/학교	명사	clock	시계	klɑk		The clock is on the wall.	시계가 벽에 걸려 있어요.
 0	일상	명사	ball	공	bɔl		The ball rolled under the bed.	공이 침대 밑으로 굴러갔어요.
@@ -25,7 +25,7 @@
 0	일상	명사	dad	아빠	dæd		Mom and Dad are here.	엄마랑 아빠가 오셨어.
 0	일상	명사	mother	어머니	ˈmʌðɚ		My mother is a teacher.	저희 어머니는 선생님이에요.
 0	일상	명사	father	아버지	ˈfɑðɚ		My father has a white car.	저희 아버지는 흰색 차가 있어요.
-0	일상/사회	명사	baby	아기	ˈbeɪbi		The baby slept all night.	아기가 밤새 잘 잤어요.
+0	일상/사회	명사	baby	아기	ˈbeɪbi		The baby slept all night.	아기가 밤새 잤어요.
 0	일상	명사	brother	남자 형제/형/오빠/남동생	ˈbɹʌðɚ		My younger brother is very tall.	제 남동생은 키가 아주 커요.	brother만으로는 형인지 남동생인지 구별하지 않아요.	my older brother 손위 남자 형제
 0	일상	명사	sister	여자 형제/언니/누나/여동생	ˈsɪstɚ		She is my older sister.	그녀는 제 언니예요.	누나나 언니는 older sister, 여동생은 younger sister예요.
 0	일상	명사	son	아들	sʌn		He is their only son.	그는 그 집 외아들이에요.
@@ -38,7 +38,7 @@
 0	일상	명사	kid	아이	kɪd		The kids are at home.	아이들은 집에 있어요.	일상 대화에서는 children 대신 kids를 자주 써요.
 0	일상/학교/사회	명사	name	이름	neɪm	[["0","일상/학교/사회","명사","이름","사람이나 장소를 부르는 말","How do you spell your name?","이름 철자가 어떻게 되세요?",""],["2","일상","동사","이름을 짓다/이름을 붙이다/이름 짓다","새로 키우는 동물을 어떻게 부를지 정할 때","What should we name our puppy?","우리 강아지 이름을 뭐라고 지을까요?",""],["3","일상/취미","동사","선정하다/지명하다/임명하다/뽑다","어떤 사람을 특정 상이나 역할의 대상자로 정할 때","They named her captain of the team.","그들은 그녀를 팀의 주장으로 뽑았어요.",""]]
 0	일상/자연	명사	day	날/하루/낮	deɪ		Have a nice day!	좋은 하루 보내세요!
-0	일상/자연	명사	night	밤	naɪt		The baby slept all night.	아기가 밤새 잘 잤어요.
+0	일상/자연	명사	night	밤	naɪt		The baby slept all night.	아기가 밤새 잤어요.
 0	일상	명사	time	시간/때	taɪm	[["0","일상","명사","시간/때","바로 지금 무언가를 할 여유","Do you have time now?","지금 시간 있어요?",""],["1","일상","명사","번/회/횟수","같은 일이 몇 차례 있었는지 셀 때","I called her three times.","저는 그녀에게 세 번 전화했어요.",""],["1","일상/여행","명사","시각/시간/시","시계의 숫자로 묻는 하루 중 지점","What time is it?","지금 몇 시예요?",""]]
 0	일상	명사	year	해/년	jɪɹ		I started a new job this year.	올해 새 일을 시작했어요.
 0	일상	명사/부사	today	오늘	təˈdeɪ		It's sunny today.	오늘은 날씨가 화창해요.
@@ -53,17 +53,17 @@
 0	일상	형용사	big	큰/크다	bɪɡ		An elephant has big ears.	코끼리는 귀가 커요.
 0	일상	형용사	small	작은/작다	smɔl		There's a small bed in my room.	제 방에는 작은 침대가 있어요.
 0	일상/학교/감정	형용사	good	좋은/좋다	ɡʊd		That's a good story.	좋은 이야기네요.
-0	일상/감정	형용사	bad	나쁜/나쁘다	bæd		The food smells bad.	음식에서 나쁜 냄새가 나요.
-0	일상	형용사	red	빨간/빨간색	ɹɛd		Our house has a red door.	우리 집은 문이 빨간색이에요.
-0	일상/자연	형용사	blue	파란/파란색	blu		The boy in the blue shirt is my friend.	파란 셔츠를 입은 소년은 제 친구예요.
-0	일상/자연	형용사	green	초록색의/초록색	ɡɹin		The green bottle is empty.	초록색 병은 비었어요.
-0	일상	형용사	yellow	노란/노란색	ˈjɛloʊ		I like your yellow hat.	네 노란 모자가 마음에 들어.
-0	일상	형용사	black	검은/검은색	blæk		She wore a long black coat.	그녀는 긴 검은색 코트를 입었어요.
-0	일상	형용사	white	흰/흰색	waɪt		My father has a white car.	저희 아버지는 흰색 차가 있어요.
-0	일상	형용사	pink	분홍색의/분홍색	pɪŋk		The girl is wearing a pink dress.	소녀가 분홍색 원피스를 입고 있어요.
-0	일상	형용사	purple	보라색의/보라색	ˈpɝpəl		Can I use the purple crayon?	보라색 크레용을 써도 될까요?
-0	일상	형용사	old	오래된/낡은/오랜	oʊld	[["0","일상","형용사","오래된/낡은/오랜","물건의 연식","This is an old photo of my family.","이건 우리 가족의 오래된 사진이에요.",""],["1","일상/건강","형용사","나이 든/연세가 많은/늙은","사람이나 동물의 나이","Our dog is old, but she still loves to run.","우리 개는 나이가 들었지만 여전히 달리기를 좋아해요.",""]]
-0	일상/사회	형용사	new	새로운/새로운 것	nu		I started a new job this year.	올해 새 일을 시작했어요.
+0	일상/감정	형용사	bad	나쁜/나쁘다	bæd		The food smells bad.	음식에서 안 좋은 냄새가 나요.
+0	일상	형용사	red	빨간/빨간색/빨갛다/붉은	ɹɛd		Our house has a red door.	우리 집은 문이 빨간색이에요.
+0	일상/자연	형용사	blue	파란/파란색/파랗다/푸른	blu		The boy in the blue shirt is my friend.	파란 셔츠를 입은 소년은 제 친구예요.
+0	일상/자연	형용사	green	초록색의/초록색/녹색/초록	ɡɹin		The green bottle is empty.	초록색 병은 비었어요.
+0	일상	형용사	yellow	노란/노란색/노랗다	ˈjɛloʊ		I like your yellow hat.	네 노란 모자가 마음에 들어.
+0	일상	형용사	black	검은/검은색/검다/까만/까맣다	blæk		She wore a long black coat.	그녀는 긴 검은색 코트를 입었어요.
+0	일상	형용사	white	흰/흰색/하얀/하얗다/희다	waɪt		My father has a white car.	저희 아버지는 흰색 차가 있어요.
+0	일상	형용사	pink	분홍색의/분홍색/분홍/핑크	pɪŋk		The girl is wearing a pink dress.	소녀가 분홍색 원피스를 입고 있어요.
+0	일상	형용사	purple	보라색의/보라색/보라	ˈpɝpəl		Can I use the purple crayon?	보라색 크레용을 써도 될까요?
+0	일상	형용사	old	오래된/낡은/오랜	oʊld	[["0","일상","형용사","오래된/낡은/오랜","오래전에 만든 물건","This is an old photo of my family.","이건 우리 가족의 오래된 사진이에요.",""],["1","일상/건강","형용사","나이 든/연세가 많은/늙은","사람이나 동물의 나이","Our dog is old, but she still loves to run.","우리 개는 나이가 들었지만 여전히 달리기를 좋아해요.",""]]
+0	일상/사회	형용사	new	새로운/새/새롭다	nu		I started a new job this year.	올해 새 일을 시작했어요.
 0	일상/음식	형용사	hot	뜨거운/뜨거워진	hɑt	[["0","일상/음식","형용사","뜨거운/뜨거워진","갓 끓인 음식의 온도","Be careful. The soup is hot.","조심하세요. 수프가 뜨거워요.",""],["0","자연","형용사","더운/무더운","한여름 기온을 말할 때","It's too hot to go outside.","밖에 나가기엔 너무 더워요.",""],["2","음식","형용사","매운/얼얼한/매콤한","고추가 들어가 입안이 얼얼할 정도인 맛","This chili pepper is really hot.","이 고추는 정말 매워요.",""]]
 0	일상/음식	형용사	cold	차가운/찬	koʊld	[["0","일상/음식","형용사","차가운/찬","냉장고에서 꺼낸 음료의 온도","Can I have some cold water?","찬물 좀 마실 수 있을까요?",""],["0","자연","형용사","추운/쌀쌀한/찬","밖에 나가기 전에 기온을 말할 때","It's cold outside.","밖이 추워요.",""],["1","건강","명사","감기","콧물과 기침","I caught a cold last week.","지난주에 감기에 걸렸어요.",""]]
 0	일상	형용사	long	긴/길다	lɔŋ		She wore a long black coat.	그녀는 긴 검은색 코트를 입었어요.
@@ -83,7 +83,7 @@
 1	일상/건강	명사	shower	샤워	ˈʃaʊɚ		The bathroom has a shower but no tub.	욕실에 샤워기는 있지만 욕조는 없어요.	샤워를 하다는 take a shower라고 해요.
 1	일상	명사	mirror	거울	ˈmɪɹɚ		There's a large mirror in the bedroom.	침실에 큰 거울이 있어요.
 1	일상	명사	sofa	소파	ˈsoʊfə		The lamp is next to the sofa.	소파 옆에 전등이 있어요.
-0	일상/학교	명사	desk	책상	dɛsk	[["0","일상/학교","명사","책상","공부할 때 공책이나 필기구를 올려 두는 가구","Is this the key to your desk?","이게 네 책상 열쇠야?",""],["2","여행/일상","명사","안내대/접수대/안내 데스크/창구/데스크","호텔에서 열쇠를 받거나 공항에서 표를 바꾸는 곳","You can leave your key at the front desk.","프런트에 열쇠를 맡기시면 돼요.",""]]
+0	일상/학교	명사	desk	책상	dɛsk	[["0","일상/학교","명사","책상","공부할 때 사용하는 가구","My book is on the desk.","제 책은 책상 위에 있어요.",""],["2","여행/일상","명사","안내대/접수대/안내 데스크/창구/데스크","호텔에서 열쇠를 받거나 공항에서 표를 바꾸는 곳","You can leave your key at the front desk.","프런트에 열쇠를 맡기시면 돼요.",""]]
 1	일상	명사	lamp	전등/램프	læmp		The lamp is next to the sofa.	소파 옆에 전등이 있어요.
 1	일상	명사	light	빛/불빛/조명	laɪt	[["1","일상","명사","빛/불빛/조명","어두운 방","Light came through the window.","창문으로 빛이 들어왔어요.",""],["2","여행/일상","형용사","가벼운","가방 무게","My backpack is light today.","오늘은 배낭이 가벼워요.",""],["2","여행","명사","신호등/교통 신호","운전 중 교차로 앞에서","Turn right at the next light.","다음 신호등에서 오른쪽으로 도세요.",""],["3","일상","동사","불을 붙이다/켜다","생일 케이크","Let's light the candles.","초에 불을 붙여요.",""]]
 1	일상/사회	명사	television	텔레비전/TV	ˈtɛləˌvɪʒən		Turn off the radio. The television is loud enough.	라디오는 꺼 줘요. 텔레비전 소리만으로도 충분히 커요.
@@ -95,7 +95,7 @@
 1	일상/취미/학교	명사	paper	종이	ˈpeɪpɚ		Let's make a birthday card with this paper.	이 종이로 생일 카드를 만들어요.
 1	일상	명사	letter	편지/서신	ˈlɛtɚ	[["1","일상","명사","편지/서신","우체국에서","I sent my aunt a letter.","이모에게 편지를 보냈어요.",""],["1","학교","명사","글자/문자/알파벳 글자","영어 알파벳","What is the first letter of your name?","이름의 첫 글자가 뭐예요?",""]]
 1	일상	명사	card	카드	kɑɹd		Let's make a birthday card with this paper.	이 종이로 생일 카드를 만들어요.
-0	일상/학교	명사	page	쪽/페이지	peɪdʒ	[["0","일상/학교","명사","쪽/페이지","책을 펼칠 때","Turn to page ten.","10쪽을 펴세요.",""],["2","기술","명사","웹페이지/페이지/웹문서","인터넷을 이용할 때","Reload the page to see the latest price.","최신 가격을 보려면 페이지를 새로고침하세요.",""]]
+0	일상/학교	명사	page	쪽/페이지	peɪdʒ	[["0","일상/학교","명사","쪽/페이지","책을 펼칠 때","Open your book to page ten.","책 10쪽을 펴세요.",""],["2","기술","명사","웹페이지/페이지/웹문서","인터넷을 이용할 때","Reload the page to see the latest price.","최신 가격을 보려면 페이지를 새로고침하세요.",""]]
 1	일상	명사	toy	장난감	tɔɪ		This toy was a special gift.	이 장난감은 특별한 선물이었어요.
 1	일상/사회	명사	gift	선물	ɡɪft		This toy was a special gift.	이 장난감은 특별한 선물이었어요.
 1	일상	명사	birthday	생일	ˈbɝθˌdeɪ		I'll bring the birthday cake.	생일 케이크는 제가 가져올게요.
@@ -495,7 +495,7 @@
 1	일상/자연	형용사	wet	젖은	wɛt		The water was deep enough to get my shoes wet.	신발이 젖을 만큼 물이 깊었어요.
 2	일상/자연	형용사	wide	넓은	waɪd		The door is wide enough for a wheelchair.	문이 휠체어가 지나갈 만큼 넓어요.
 2	일상/감정	형용사	wonderful	멋진/훌륭한	ˈwʌndɚfəl		We had a wonderful time at the beach.	우리는 해변에서 멋진 시간을 보냈어요.
-0	음식	명사	food	음식/식품	fud		The food smells bad.	음식에서 나쁜 냄새가 나요.
+0	음식	명사	food	음식/식품	fud		The food smells bad.	음식에서 안 좋은 냄새가 나요.
 0	음식/건강/자연	명사	water	물	ˈwɔtɚ	[["0","음식/건강/자연","명사","물","갈증을 느낄 때","I'd like a glass of water.","물 한 잔 주세요.",""],["2","자연","동사","물을 주다/물 주다/물을 뿌리다","화초 관리","Can you water the plants?","화분에 물을 줄래요?",""]]
 0	음식	명사	milk	우유	mɪlk		I drink milk every morning.	저는 매일 아침 우유를 마셔요.
 0	음식	명사	bread	빵	bɹɛd		Do we have bread and cheese?	우리 빵이랑 치즈 있어요?
@@ -1239,7 +1239,7 @@
 0	취미/자연	동사	swim	수영하다/헤엄치다	swɪm		Can a duck swim?	오리는 수영할 수 있나요?
 0	취미	동사	draw	그리다	dɹɔ	[["0","취미","동사","그리다","종이에 연필이나 색연필로 모양을 표현하는 동작","Draw a picture of your family.","가족 그림을 그려 보세요.",""],["2","취미","명사","무승부/동점/비김","양쪽 점수가 같아서 승자가 없는 결과","The match ended in a draw.","경기가 무승부로 끝났어요.",""],["3","일상","동사","끌다/끌어모으다/불러일으키다","사람들의 시선이나 관심을 모으는 동작","The show will draw a large crowd.","그 공연에는 관객이 많이 올 거예요.",""],["4","학교/사회","동사","도출하다/내리다/이끌어 내다","정보를 바탕으로 어떤 판단에 이르렀을 때","It's too early to draw a conclusion.","결론을 내리기에는 아직 너무 일러요.",""]]
 0	취미	동사	paint	그림을 그리다/칠하다	peɪnt		I like to paint flowers.	저는 꽃 그림을 그리는 걸 좋아해요.
-0	취미/자연	동사	jump	뛰어오르다/점프하다	dʒʌmp		Can your rabbit jump that high?	네 토끼는 그렇게 높이 뛸 수 있어?
+0	취미/자연	동사	jump	뛰어오르다/점프하다	dʒʌmp		Can your rabbit jump high?	네 토끼는 높이 뛸 수 있어?
 1	취미	명사	sport	스포츠/운동	spɔɹt		Soccer is my favorite sport.	제가 제일 좋아하는 운동은 축구예요.	미국 영어에서는 축구를 soccer라고 해요.
 1	취미	명사	soccer	축구	ˈsɑkɚ		Soccer is my favorite sport.	제가 제일 좋아하는 운동은 축구예요.
 1	취미	명사	football	미식축구/축구	ˈfʊtˌbɔl		A football team has eleven players on the field.	미식축구는 한 팀에 열한 명씩 경기장에 나와요.
@@ -2437,7 +2437,7 @@
 0	건강	명사	ear	귀	ɪɹ		My ears are cold.	귀가 시려요.
 0	건강	명사	nose	코	noʊz		Close your eyes and touch your nose.	눈을 감고 코를 만져 보세요.
 0	건강	명사	mouth	입	maʊθ		Open your mouth wide.	입을 크게 벌려 보세요.
-0	건강	명사	tooth	이/치아	tuθ		My first tooth fell out today.	오늘 처음으로 이가 빠졌어요.	이가 여러 개일 때는 teeth라고 해요.
+0	건강	명사	tooth	이/치아	tuθ		My tooth hurts.	이가 아파요.	이가 여러 개일 때는 teeth라고 해요.
 0	건강	명사	hand	손	hænd	[["0","건강","명사","손","팔 끝에 있는 몸의 일부","Wash your face and hands.","얼굴과 손을 씻으세요.",""],["2","일상","동사","건네다/건네주다/넘겨주다/전달하다","가까운 상대에게 물건을 직접 줄 때","Could you hand me the towel?","수건 좀 건네주실래요?",""]]
 0	건강	명사	foot	발	fʊt		My left foot hurts.	왼발이 아파요.
 0	건강	명사	leg	다리	lɛɡ		A horse has four legs.	말은 다리가 네 개예요.
@@ -3031,7 +3031,7 @@
 4	감정	형용사	tolerant	관대한/너그러운	ˈtɑlɚənt
 4	감정	형용사	ridiculous	터무니없는/우스꽝스러운	ɹɪˈdɪkjələs
 0	일상	대명사	I	나/저/나는/저는	aɪ		I like tea.	저는 차를 좋아해요.	문장 중간에서도 나를 가리키는 I는 대문자로 써요.		말하는 사람
-0	일상	대명사	you	너/당신/너희/여러분	ju		Who are you waiting for?	누구를 기다리고 있어요?
+0	일상	대명사	you	너/당신/너희/여러분	ju		You are my friend.	너는 내 친구야.	한 사람과 여러 사람에게 모두 you를 쓸 수 있어요.
 0	일상	대명사	he	그/그는	hi		He is their only son.	그는 그 집 외아들이에요.
 0	일상	대명사	she	그녀/그녀는	ʃi		She is my older sister.	그녀는 제 언니예요.
 0	일상	대명사	it	그것/그것은	ɪt		I found it under the desk.	책상 아래에서 그걸 찾았어요.	앞에서 말한 한 가지 사물을 반복하지 않고 가리켜요.		이미 언급한 사물
@@ -3046,18 +3046,18 @@
 0	일상	대명사	that	저것/그것/저/그거/저거	ðæt	[["0","일상","대명사","저것/그것/저/그거/저거","떨어져 있는 한 개","Is that your car?","저게 당신 차예요?","","","멀리 있는 것 하나는 that, 여러 개는 those를 써요.",""],["1","일상","한정사","그/저","명사 앞에서 멀리 있는 대상 지목","Who owns that house?","저 집은 누구 집이에요?",""],["2","일상","접속사","라는 것/라는/다는 것/다는/것을/~라고/~다는 것","문장 속에 내용을 이을 때","I know that you're busy.","네가 바쁘다는 걸 알아.",""],["3","학교","관계대명사","~하는/~인/~한/하는/인/한","앞에 나온 명사의 추가 설명","This is the key that opens the gate.","이게 대문을 여는 열쇠예요.",""]]
 0	일상	대명사	these	이것들/이것들은	ðiz		These are fresh.	이것들은 신선해요.	these는 복수이므로 are와 함께 써요.		가까이 있는 여러 개
 0	일상	대명사	those	저것들/그것들	ðoʊz		Are those your shoes?	저 신발들은 네 거야?	멀리 있거나 앞에서 이야기한 여러 대상을 가리켜요.		멀리 있는 여러 개
-0	일상	대명사	who	누구/누가	hu		Who are you waiting for?	누구를 기다리고 있어요?
+0	일상	대명사	who	누구/누가	hu		Who is that boy?	저 남자아이는 누구예요?
 0	일상	대명사	what	무엇/무슨/뭐	wʌt		What do you need?	무엇이 필요해요?	선택지가 정해지지 않은 질문에서는 what이 자연스러워요.		내용을 물을 때
 0	일상	한정사	my	나의/내/제	maɪ		This is my room.	여기가 제 방이에요.	my 뒤에는 명사를 붙이고, 내 것만 단독으로 말할 때는 mine을 써요.		소유를 나타낼 때
-0	일상	한정사	your	너의/당신의/여러분의	jɔɹ		Is this the key to your desk?	이게 네 책상 열쇠야?
+0	일상	한정사	your	너의/당신의/여러분의	jɔɹ		Is this your key?	이게 네 열쇠야?	네 물건을 말할 때는 your 뒤에 물건 이름을 붙여요.
 0	일상	한정사	his	그의	hɪz		His bike is outside.	그의 자전거는 밖에 있어요.
 0	일상	한정사	our	우리의/우리	ˈaʊɚ		There are four people in our family.	우리 가족은 네 명이에요.
 0	일상	한정사	their	그들의/그것들의	ðɛɹ		Their daughter is six years old.	그들의 딸은 여섯 살이에요.
 0	일상	한정사	its	그것의	ɪts		The dog wagged its tail.	개가 꼬리를 흔들었어요.	소유를 나타내는 its에는 작은따옴표가 없어요. it's는 it is나 it has의 준말이에요.		동물의 소유
 0	일상	한정사	some	약간의/몇몇의	sʌm		I saved some money for the trip.	여행을 위해 돈을 조금 모았어요.
 0	일상	한정사	all	모든/전부/모두/전체의	ɔl	[["0","일상","한정사","모든/전부/모두/전체의","명사 앞에서 범위를 나타낼 때","All students need a pass.","모든 학생이 출입증을 갖고 있어야 해요.",""],["2","일상","대명사","모두/전부/다","여럿을 한꺼번에 가리킬 때","All of us agreed.","우리 모두 동의했어요.",""]]
-0	일상	관사	a	하나의/어떤	ə		I need a pen.	펜 한 자루가 필요해요.	다음 단어가 자음 소리로 시작하면 a를 써요. a university는 첫소리가 /j/예요.		처음 말하는 한 가지
-0	일상	관사	an	하나의/어떤	æn		She ate an apple.	사과를 하나 먹었어요.	모음 소리 앞에는 an을 써요. hour는 h가 묵음이라 an hour예요.		처음 말하는 한 가지
+0	일상	관사	a	하나의/어떤	ə		I need a pen.	펜 한 자루가 필요해요.	펜 한 자루는 a pen이에요. 첫 글자보다 첫소리가 중요해요. university도 ‘유’로 시작해서 a를 써요.		다음 단어가 자음 소리로 시작할 때
+0	일상	관사	an	하나의/어떤	æn		I have an apple.	저는 사과가 하나 있어요.	모음 소리 앞에는 an을 써요. hour는 h가 소리 나지 않아서 an hour예요.		다음 단어가 모음 소리로 시작할 때
 0	일상	관사	the	그/바로 그	ðə		Please shut the door.	문을 닫아 주세요.	어느 문인지 두 사람이 모두 알 때 the를 붙여요.		서로 아는 특정 대상
 0	일상	부사	not	아니다/않다/아닌	nɑt		I'm not tired yet.	아직 피곤하지 않아요.
 0	일상	부사	yes	예/네/응	jɛs		Yes, please.	네, 부탁해요.
@@ -3068,18 +3068,18 @@
 0	일상	부사	how	어떻게/얼마나	haʊ		How did you find us?	우리를 어떻게 찾았어요?	how 뒤에 형용사를 붙여 정도를 물을 수도 있어요.		방법을 물을 때
 0	일상	부사	then	그때/그다음에	ðɛn		I was ten years old then.	저는 그때 열 살이었어요.
 0	일상	부사	so	그렇게/매우/정말/너무/아주	soʊ	[["0","일상","부사","그렇게/매우/정말/너무/아주","정도를 강조할 때","I'm so tired today.","오늘 정말 피곤해요.",""],["1","일상","접속사","그래서/그러므로/그래서 결국/따라서","원인에 이어 결과를 말할 때","It rained, so we stayed inside.","비가 와서 우리는 실내에 있었어요.",""],["2","학교","접속사","~하도록/~하기 위해/할 수 있도록/하도록","행동의 목적을 덧붙일 때","Speak slowly so everyone can follow.","모두가 따라올 수 있도록 천천히 말해 주세요.",""]]
-0	일상	부사	more	더/더욱	mɔɹ	[["0","일상","부사","더/더욱","비교하는 표현","This route is more convenient.","이 길이 더 편해요.",""],["1","일상","한정사","더 많은/더/추가의","추가로 더 필요한 양","We need more chairs.","의자가 더 필요해요.","","","셀 수 있는 명사와 셀 수 없는 명사에 모두 쓸 수 있어요.",""]]
+0	일상	부사	more	더/더욱	mɔɹ	[["0","일상","부사","더/더욱","두 가지 정도를 비교할 때","Please speak more slowly.","좀 더 천천히 말해 주세요.","","","slowly는 ‘천천히’예요. 앞에 more를 붙이면 ‘더 천천히’가 돼요.",""],["1","일상","한정사","더 많은/더/추가의","추가로 더 필요한 양","We need more chairs.","의자가 더 필요해요.","","","셀 수 있는 명사와 셀 수 없는 명사에 모두 쓸 수 있어요.",""]]
 0	일상	접속사	and	그리고/와/과	ənd		Mom and Dad are here.	엄마랑 아빠가 오셨어.
 0	일상	접속사	or	또는/혹은	ɔɹ		Would you like water or juice?	물과 주스 중 어느 걸 드릴까요?
 0	일상	접속사	but	하지만/그러나	bʌt		I have a pencil but no pen.	연필은 있지만 펜은 없어요.
-0	일상	전치사	in	안에/속에/에	ɪn		Your shoes are in the box.	네 신발은 상자 안에 있어.
-0	일상	전치사	on	위에/에	ɑn		The clock is on the wall.	시계가 벽에 걸려 있어요.
-0	일상	전치사	at	에서/에	æt		I'll meet you at the hotel.	호텔에서 만나요.
-0	일상	전치사	to	로/에게/까지	tu		We walk to school every day.	우리는 매일 걸어서 학교에 가요.
+0	일상	전치사	in	안에/속에/에	ɪn		Your shoes are in the box.	네 신발은 상자 안에 있어.	in the box는 상자 안에 있다는 뜻이에요. in May처럼 달 앞에도 in을 써요.		상자와 물건의 위치
+0	일상	전치사	on	위에/에	ɑn		My book is on the desk.	제 책은 책상 위에 있어요.	책상 위는 on the desk, 벽에 붙어 있으면 on the wall이라고 해요.		물건이 어떤 표면에 닿아 있을 때
+0	일상	전치사	at	에서/에	æt		I'll meet you at the hotel.	호텔에서 만나요.	만나는 장소 앞에는 at을 써요. at six처럼 시각 앞에도 쓸 수 있어요.		만나기로 한 장소
+0	일상	전치사	to	로/에게/까지	tu		We walk to school every day.	우리는 매일 걸어서 학교에 가요.	walk to school은 ‘학교에 걸어가다’예요. 집으로 걸어갈 때는 walk home이라고 해요.		어디로 움직이는지 말할 때
 0	일상	전치사	from	부터/에서/로부터	fɹʌm		We're open from nine to five.	저희는 아홉 시부터 다섯 시까지 문을 열어요.	시작과 끝을 함께 말할 때 from A to B를 써요.
-0	일상	전치사	for	위해/동안/을 위해	fɔɹ		This gift is for you.	널 위한 선물이야.
-0	일상	전치사	with	함께/와 함께/을 가지고	wɪð		I live with my grandma.	저는 할머니와 함께 살아요.
-0	일상	전치사	of	의/중의	ʌv		We reached the top of the mountain.	우리는 산의 정상에 도착했어요.
+0	일상	전치사	for	위해/동안/을 위해	fɔɹ		This gift is for you.	널 위한 선물이야.	for you는 ‘너를 위해’라는 뜻이에요. for ten minutes처럼 시간 앞에서는 ‘10분 동안’이 돼요.
+0	일상	전치사	with	함께/와 함께/을 가지고	wɪð		I live with my grandma.	저는 할머니와 함께 살아요.	with 뒤에 사람을 말하면 누구와 함께인지 알 수 있어요.
+0	일상	전치사	of	의/중의	ʌv		I like the color of this bag.	이 가방의 색이 마음에 들어요.	the color of this bag은 ‘이 가방의 색’이에요. 우리말과 순서가 달라요.
 0	일상	전치사	under	아래에/밑에	ˈʌndɚ		The ball rolled under the bed.	공이 침대 밑으로 굴러갔어요.
 0	일상	감탄사	hello	안녕하세요/안녕	həˈloʊ		Hello, sir. Can I help you?	안녕하세요, 손님. 도와드릴까요?	상대에게 정중하게 인사를 건넬 때 써요.
 0	일상	감탄사	hi	안녕	haɪ		Hi, Grandpa!	할아버지, 안녕하세요!
@@ -3242,16 +3242,16 @@
 0	자연	명사	flower	꽃	ˈflaʊɚ		I like to paint flowers.	저는 꽃 그림을 그리는 걸 좋아해요.
 0	자연	명사	grass	풀/잔디	ɡɹæs		The cow is eating grass.	소가 풀을 먹고 있어요.
 0	자연	명사	sea	바다	si		We saw a little boat at sea.	바다에서 작은 배 한 척을 봤어요.
-0	자연	명사	mountain	산	ˈmaʊntən		We reached the top of the mountain.	우리는 산의 정상에 도착했어요.
-0	자연	명사	animal	동물	ˈænəməl		What animal has stripes like a tiger?	어떤 동물에게 호랑이 같은 줄무늬가 있나요?
+0	자연	명사	mountain	산	ˈmaʊntən		I can see a mountain.	산이 하나 보여요.
+0	자연	명사	animal	동물	ˈænəməl		A tiger is a big animal.	호랑이는 큰 동물이에요.
 0	자연	명사	cow	소/암소	kaʊ		The cow is eating grass.	소가 풀을 먹고 있어요.
 0	자연	명사	pig	돼지	pɪɡ		We saw a pig and two sheep.	돼지 한 마리와 양 두 마리를 봤어요.
-0	자연	명사	rabbit	토끼	ˈɹæbət		Can your rabbit jump that high?	네 토끼는 그렇게 높이 뛸 수 있어?
+0	자연	명사	rabbit	토끼	ˈɹæbət		Can your rabbit jump high?	네 토끼는 높이 뛸 수 있어?
 0	자연	명사	horse	말	hɔɹs		A horse has four legs.	말은 다리가 네 개예요.
 0	자연	명사	sheep	양	ʃip		We saw a pig and two sheep.	돼지 한 마리와 양 두 마리를 봤어요.	양 한 마리는 one sheep, 두 마리는 two sheep이에요.
-0	자연	명사	bear	곰/곰 한 마리	bɛɹ	[["0","자연","명사","곰/곰 한 마리","숲에 사는 큰 동물을 말할 때","A bear came out of the woods.","숲에서 곰이 한 마리 나왔어요.",""],["3","감정/일상","동사","견디다/참다/감당하다","소음이 너무 심할 때","I can't bear the noise.","그 소음을 참을 수가 없어요.",""],["4","직장/사회","동사","부담하다/떠맡다/지다","비용이나 책임을 맡을 때","Who will bear the cost of repairs?","수리 비용은 누가 부담하나요?",""],["4","사회/일상","동사","지니다/가지고 있다/띠다","이름이나 표시가 적혀 있을 때","Each box bears the maker's name.","상자마다 제작자의 이름이 적혀 있어요.",""]]
+0	자연	명사	bear	곰/곰 한 마리	bɛɹ	[["0","자연","명사","곰/곰 한 마리","숲에 사는 큰 동물을 말할 때","I see a bear.","곰 한 마리가 보여요.",""],["3","감정/일상","동사","견디다/참다/감당하다","소음이 너무 심할 때","I can't bear the noise.","그 소음을 참을 수가 없어요.",""],["4","직장/사회","동사","부담하다/떠맡다/지다","비용이나 책임을 맡을 때","Who will bear the cost of repairs?","수리 비용은 누가 부담하나요?",""],["4","사회/일상","동사","지니다/가지고 있다/띠다","이름이나 표시가 적혀 있을 때","Each box bears the maker's name.","상자마다 제작자의 이름이 적혀 있어요.",""]]
 0	자연	명사	lion	사자	ˈlaɪən		The monkey watched the lion from a tree.	원숭이는 나무 위에서 사자를 지켜봤어요.
-0	자연	명사	tiger	호랑이	ˈtaɪɡɚ		What animal has stripes like a tiger?	어떤 동물에게 호랑이 같은 줄무늬가 있나요?
+0	자연	명사	tiger	호랑이	ˈtaɪɡɚ		A tiger is a big animal.	호랑이는 큰 동물이에요.
 0	자연	명사	elephant	코끼리	ˈɛləfənt		An elephant has big ears.	코끼리는 귀가 커요.
 0	자연	명사	monkey	원숭이	ˈmʌŋki		The monkey watched the lion from a tree.	원숭이는 나무 위에서 사자를 지켜봤어요.
 0	자연	형용사	sunny	화창한/맑은	ˈsʌni		It's sunny today.	오늘은 날씨가 화창해요.
@@ -3739,7 +3739,7 @@
 0	일상	명사	grandparent	조부모 중 한 사람	ˈɡɹændˌpɛɹənt		My grandparents live nearby.	조부모님은 근처에 사세요.	grandparent는 할아버지나 할머니 한 분을 가리켜요.
 0	일상	명사	mommy	엄마	ˈmɑmi		Mommy, where's Daddy?	엄마, 아빠는 어디 있어?
 0	일상	명사	daddy	아빠	ˈdædi		Mommy, where's Daddy?	엄마, 아빠는 어디 있어?
-0	일상	명사	sir	선생님/남성에 대한 존칭	sɝ		Hello, sir. Can I help you?	안녕하세요, 손님. 도와드릴까요?
+0	일상	명사	sir	선생님/남성에 대한 존칭	sɝ		Hello, sir. Can I help you?	안녕하세요, 손님. 도와드릴까요?	상점에서 남자 손님을 부를 때 쓸 수 있어요. 학교에서 가르치는 선생님은 teacher예요.		성인 남성을 예의 있게 부를 때
 0	일상	명사	lady	숙녀/여성	ˈleɪdi		The lady in the blue coat smiled.	파란 코트를 입은 여자분이 미소를 지었어요.
 0	일상	명사	balloon	풍선	bəˈlun		Wow, look at all those balloons!	와, 저 많은 풍선 좀 봐!
 0	일상	명사	crayon	크레용	ˈkɹeɪˌɑn		Can I use the purple crayon?	보라색 크레용을 써도 될까요?

@@ -6,6 +6,7 @@ import {actionFor,adjectiveAt,expressionAt} from './anchors'
 import {auxiliaryAt} from './auxiliaries'
 import {formCandidates,pairedSpelling,findWord} from './forms'
 import cues from './reading-cues.txt?raw'
+import contexts from './in-context.txt?raw'
 import patternCues from './pattern-cues.txt?raw'
 import slotCues from './slot-cues.txt?raw'
 import {readAssignments,readContexts} from './readingRules'
@@ -14,7 +15,8 @@ import {readAssignments,readContexts} from './readingRules'
 export const patternRules=readAssignments(patternCues,'pattern-cues.txt')
 export const slotRules=readAssignments(slotCues,'slot-cues.txt')
 const {rules,cueEntries}=readContexts(cues)
-export {cueEntries}
+const {rules:usageRules}=readContexts(contexts)
+export {cueEntries,usageRules}
 
 export function tokensOf(text:string){
  return text.trim().split(/\s+/).map(raw=>{
@@ -79,7 +81,17 @@ function inState(item:Item,word:string,candidates:Item[]){
  return relevant.length===1?relevant[0]:relevant.find(i=>i.ko===stateGlosses[word])
 }
 
-export type WordLink={item:Item,token:string,ambiguous:boolean,choices?:Item[],grammar?:string}
+export type Usage={token:string,gloss:string}
+export type WordLink={item:Item,token:string,ambiguous:boolean,choices?:Item[],grammar?:string,usage?:Usage}
+
+// A local translation like “동안” in “for ten minutes” explains this sentence.
+// It must never change a saved dictionary meaning or the item's answer key.
+function usageAt(word:Item,token:string,words:string[],index:number):Usage|undefined{
+ if(word.level!==1)return
+ const pattern=usageRules.get(word.en.toLowerCase())?.find(rule=>
+    fits(rule.before,words,index-rule.before.length)&&fits(rule.after,words,index+1))
+ if(pattern&&pattern.gloss!==word.ko)return {token,gloss:pattern.gloss}
+}
 export function wordLinks(item:Item):WordLink[]{
  if(item.level===1)return []
  const action=actionFor(item)
@@ -96,9 +108,10 @@ export function wordLinks(item:Item):WordLink[]{
  const other=new Set(notes.map(note=>note.short))
  const expanded=new Map(notes.filter(note=>note.short.includes("'")).map(note=>[note.short,note.long]))
  const result=new Map<string,WordLink>()
- function add(word:Item,token:string,choices?:Item[]){
+ function add(word:Item,token:string,choices?:Item[],at?:number){
   const key=choices?'?'+token.toLowerCase():word.id+'|'+word.ko
-  if(!result.has(key))result.set(key,{item:word,token,ambiguous:!!choices,choices})
+  const usage=at!==undefined&&!choices?usageAt(word,token,words,at):undefined
+  if(!result.has(key))result.set(key,{item:word,token,ambiguous:!!choices,choices,usage})
  }
  let particle=-1
  const helpers=new Set<number>()
@@ -157,15 +170,15 @@ export function wordLinks(item:Item):WordLink[]{
   if(action&&index===action.offset){
    const lemma=action.phrase.split(' ')[0]
    const verbs=candidates.filter(i=>i.pos==='동사'&&i.en===lemma&&(!action.sense||i.ko===action.sense))
-   if(verbs.length===1){add(verbs[0],token);continue}
+   if(verbs.length===1){add(verbs[0],token,undefined,index);continue}
   }
-  if(candidates.length===1){add(candidates[0],token);continue}
+  if(candidates.length===1){add(candidates[0],token,undefined,index);continue}
   const adjective=adjectiveAt(item,index)===word?inState(item,word,candidates):undefined
   // Never assume a repeated token in the frame means the same thing as the inserted one.
   const rule=fixed?.get(word)??(inserted?.has(word)&&words.indexOf(word)===words.lastIndexOf(word)?inserted.get(word):undefined)
   const sense=rule?candidates.find(i=>i.en===rule.lemma&&i.ko===rule.gloss):undefined
   const selected=adjective??sense??(range?candidates.find(i=>i.ko===range.gloss):byCue(candidates,words,index))
-  if(selected){add(selected,token);continue}
+  if(selected){add(selected,token,undefined,index);continue}
   // Ambiguous spellings stay explorable without presenting a guessed translation.
   add(candidates[0],token,candidates)
  }

@@ -1,0 +1,50 @@
+# 단어|이 문장에서의 쓰임|사용 조건. 사전의 대표 뜻이나 저장하는 뜻은 바꾸지 않는다.
+for|~ 동안|@ one/two/three/four/five/six/seven/eight/nine/ten/fifteen/twenty/thirty/forty/sixty/a/an/#/several seconds/minute/minutes/hour/hours/day/days/week/weeks/month/months/year/years;@ a few seconds/minutes/hours/days/weeks/months/years;@ half an hour
+for|~로|@ breakfast/lunch/dinner $
+for|~을 타기 위한|tickets @ the boat
+to|~까지|from one/two/three/four/five/six/seven/eight/nine/ten/eleven/twelve/# @ one/two/three/four/five/six/seven/eight/nine/ten/eleven/twelve/#
+to|~대|score is two @ zero
+at|~에|@ one/two/three/four/five/six/seven/eight/nine/ten/eleven/twelve/noon/midnight;@ home $
+at|~을 향해|look/looks/looked/looking @ the/that/all/this/my/your/his/her/us/them/it/me
+on|~에 타고|is/are/was/were/be @ the/a train/bus/plane/subway/tram/ferry
+on|~에 붙어|@ the wall/ceiling
+on|~에 올라타서|get/gets/got/getting @ the red bus
+on|~에|@ monday/tuesday/wednesday/thursday/friday/saturday/sunday
+in|~을 입은|boy/girl/man/woman/lady @ the/a blue/red/white/black/pink coat/shirt/dress/jacket
+in|~에|@ the sky/tree;@ our family;@ a year/week $
+in|~ 뒤에|back @ an hour;back @ five/ten/fifteen/twenty/thirty/# minutes
+from|~에서|watched the lion @ a tree
+of|한 잔 분량의|a/one cup/glass @ tea/water/milk/coffee/juice
+with|~에게|angry @ him/her/me/them/us/you
+over|저쪽에|@ there $
+back|돌아와|be @ in an hour
+open|영업 중인|we're @ from nine
+have|~이 있다|elephant @ big ears;house @ a red door;horse/horses @ four legs
+see|알겠다|^ oh i @ $
+it|날씨를 나타내는 주어|^ @ was/is rainy/sunny $
+no|하나도 없는|but @ pen $
+wide|크게|open your mouth @ $
+nearby|가까이에|live/lives @ $
+this|이|@ t-shirt/shirt/dress/coat/hat/skirt/bag/box/toy/cup/pen/bed/desk/table/chair/year/bus/car/road/word/tree/tea/gift
+these|이|@ bags/flowers
+those|저|@ balloons
+that|저|see/at/is @ plane/bird/boy
+can|~해 주실래요|^ @ you help us;^ @ you open the car window;^ @ you show me that
+can|~을 주시겠어요|^ @ i have/get some water;^ @ i have/get two boat/tickets;^ @ i have a cup of tea;^ @ i have a boiled egg
+can|~할까요|^ @ i help you
+can|~해도 되다|you @ have a cookie
+what|무슨|@ color is
+what|몇|@ time do/are
+how|얼마나|@ much is/does;@ many students/cookies
+one|한|@ student missed
+all|~내내|slept @ night
+old|~살인|years @ $;years @ then
+only|유일한|their @ son
+pass|출입증|students need a @ $
+walk|산책시키다|is @ her dog
+meet|소개할게요|^ @ my friend $
+first|첫|my @ pet/tooth
+be|있다|@ in/on/under the desk/box/tree/water/bed/sky/train/chair/wall/floor/table;@ at the hotel;@ here/outside $;@ near the park;where @ my/our/the;where @ the fish;students @ in your class
+be|있다|@ with its mother/mom
+be|~하다|@ very tall/heavy;@ too hot;@ not tired;@ cold/hot/empty/fresh/wet/tall/slow/sunny/rainy $;@ still wet
+sir|손님|hello @ can i help

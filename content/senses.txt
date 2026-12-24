@@ -88,7 +88,7 @@ fine|3|사회/여행|명사|벌금/과태료|주차 규칙을 어겼을 때|I ha
 spring|1|자연/일상|명사|봄|계절|Flowers bloom in spring.|봄에 꽃이 피어요.
 spring|3|자연|명사|샘/샘물|물이 솟아나는 곳|Water flows from a spring.|샘에서 물이 흘러나와요.
 spring|3|기술|명사|용수철/스프링|기계 부품|The spring in the pen broke.|펜 안의 스프링이 망가졌어요.
-old|0|일상|형용사|오래된/낡은/오랜|물건의 연식|This is an old photo of my family.|이건 우리 가족의 오래된 사진이에요.
+old|0|일상|형용사|오래된/낡은/오랜|오래전에 만든 물건|This is an old photo of my family.|이건 우리 가족의 오래된 사진이에요.
 old|1|일상/건강|형용사|나이 든/연세가 많은/늙은|사람이나 동물의 나이|Our dog is old, but she still loves to run.|우리 개는 나이가 들었지만 여전히 달리기를 좋아해요.
 short|0|일상/여행|형용사|짧은/짧다|시간이나 길이|Let's take a short break.|잠깐 쉬어요.
 short|1|일상|형용사|키가 작은/키가 작다|사람의 키|I was short for my age.|저는 또래에 비해 키가 작았어요.
@@ -138,7 +138,7 @@ fast|0|일상|형용사|빠른/신속한|속도를 나타내는 말|That's a fas
 fast|1|일상|부사|빨리/빠르게/신속하게|뛰는 방식|I can't run that fast.|전 그렇게 빨리 못 달려요.
 watch|1|일상|명사|손목시계/시계|시간을 확인할 때|My watch is five minutes slow.|제 손목시계는 5분 느려요.
 watch|1|취미|동사|보다/시청하다/관람하다|영상 감상|Let's watch a movie tonight.|오늘 저녁에 영화 봐요.
-page|0|일상/학교|명사|쪽/페이지|책을 펼칠 때|Turn to page ten.|10쪽을 펴세요.
+page|0|일상/학교|명사|쪽/페이지|책을 펼칠 때|Open your book to page ten.|책 10쪽을 펴세요.
 page|2|기술|명사|웹페이지/페이지/웹문서|인터넷을 이용할 때|Reload the page to see the latest price.|최신 가격을 보려면 페이지를 새로고침하세요.
 parent|1|일상|명사|부모 중 한 사람/부모/부모님|자녀와의 관계|Being a parent takes patience.|부모가 되는 데는 인내심이 필요해요.
 parent|2|학교|명사|학부모/부모|학교 면담|Each parent can meet the teacher after class.|학부모는 수업 후에 선생님을 만날 수 있어요.
@@ -752,7 +752,7 @@ when|0|일상|부사|언제|시간을 묻는 질문|When does the bus leave?|버
 when|1|일상|접속사|할 때/때/~할 때/~하면/하면|같은 시점의 두 사건|Call me when you arrive.|도착하면 전화해.
 so|0|일상|부사|그렇게/매우/정말/너무/아주|정도를 강조할 때|I'm so tired today.|오늘 정말 피곤해요.
 so|1|일상|접속사|그래서/그러므로/그래서 결국/따라서|원인에 이어 결과를 말할 때|It rained, so we stayed inside.|비가 와서 우리는 실내에 있었어요.
-more|0|일상|부사|더/더욱|비교하는 표현|This route is more convenient.|이 길이 더 편해요.
+more|0|일상|부사|더/더욱|두 가지 정도를 비교할 때|Please speak more slowly.|좀 더 천천히 말해 주세요.
 more|1|일상|한정사|더 많은/더/추가의|명사 앞에 쓰는 수량|We need more chairs.|의자가 더 필요해요.
 one|0|일상|수사|하나/일/1/한/한 개|개수를 셀 때|I need one ticket.|표 한 장이 필요해요.
 one|2|일상|대명사|것/하나/물건|명사의 반복을 피하는 표현|Which one do you want?|어느 것을 원하세요?

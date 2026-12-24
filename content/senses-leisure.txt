@@ -27,7 +27,7 @@ room|2|일상/여행|명사|공간/자리/여유|사람이나 물건을 더 수�
 time|0|일상|명사|시간/때|바로 지금 무언가를 할 여유|Do you have time now?|지금 시간 있어요?
 time|1|일상|명사|번/회/횟수|같은 일이 몇 차례 있었는지 셀 때|I called her three times.|저는 그녀에게 세 번 전화했어요.
 time|1|일상/여행|명사|시각/시간/시|시계의 숫자로 묻는 하루 중 지점|What time is it?|지금 몇 시예요?
-key|0|일상|명사|열쇠/키|잠금장치를 여는 도구|Is this the key to your desk?|이게 네 책상 열쇠야?
+key|0|일상|명사|열쇠/키|잠긴 문을 여는 도구|Is this your key?|이게 네 열쇠야?
 key|2|기술/취미|명사|키/건반/자판|컴퓨터나 피아노에서 손가락으로 누르는 부분|Press any key to start.|아무 키나 눌러서 시작하세요.
 key|3|학교/직장|형용사|핵심적인/중요한/핵심의|여러 내용 중 가장 중심이 되는 것|Please write down the key points.|핵심 내용을 적어 주세요.
 key|3|학교/직장|명사|비결/해결의 실마리/열쇠|어떤 성과를 이루게 해 주는 중요한 요소|Practice is the key to success.|연습은 성공의 비결이에요.

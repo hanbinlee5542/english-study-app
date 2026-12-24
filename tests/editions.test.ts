@@ -102,3 +102,12 @@ it('D03, R03 repeats the old blank within the same set and chooses a new blank a
  expect(reviewQuestion(marked,current,a)).toEqual({item:current,type:'blank'})
  expect(reviewQuestion(marked,prior,a)).toMatchObject({gap:5})
 })
+it('Pre-A1 distinguishes carrying a drawing from asking for a photograph',()=>{
+ const current=item('object-lend:mine-picture')
+ const prior=old(current)
+ expect(current).toMatchObject({en:'Take my drawing.',ko:'제 그림을 가져가세요.',grade:0})
+ expect(prior.en).toBe('Take my picture.')
+ expect(askedItem(current,question(prior,'write',items))).toBe(prior)
+ expect(check(current,question(current,'dictate',items),prior.en)).toBe('wrong')
+ expect(check(prior,question(prior,'dictate',items),prior.en)).toBe('correct')
+})

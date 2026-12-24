@@ -110,6 +110,7 @@ function Overlay(){
  default:return null
  }
 }
+const offlineProblem='저장된 화면을 확인하지 못했어요. 인터넷에 연결한 뒤 다시 열어 주세요.'
 function PageRecovery(){
  const {online,temporary,saveError,go,profile,flush,route}=useApp()
  const [loading,setLoading]=useState(false)
@@ -131,10 +132,10 @@ function PageRecovery(){
  }
  return <section className="center paper stack" role="alert">
   <h2>화면을 열 수 없어요</h2>
-  {!temporary&&<p>{online?'필요한 자료를 다시 받아 화면을 열어 보세요.':
+  {!temporary&&<p className="recovery-notice" data-reserve={offlineProblem}><span>{online?'필요한 자료를 다시 받아 화면을 열어 보세요.':
     local==='checking'?'기기에 저장된 화면을 확인하고 있어요.':
     local==='ready'?'저장된 화면을 다시 열 수 있어요.':
-    '저장된 화면을 확인하지 못했어요. 인터넷에 연결한 뒤 다시 열어 주세요.'}</p>}
+    offlineProblem}</span></p>}
   {temporary&&<p>임시 학습은 창을 닫거나 새로고침하면 사라져요. 기록을 먼저 백업해 주세요.</p>}
   {!temporary&&<button className={canRetry?'primary':'secondary'} disabled={!canRetry||loading} onClick={()=>void retry()}>{loading?'다시 준비 중…':'화면 다시 열기'}</button>}
   {route.page!=='home'&&<button className={canRetry?'secondary':'primary'} onClick={()=>go('home')}>홈으로 돌아가기</button>}

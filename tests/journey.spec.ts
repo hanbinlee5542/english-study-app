@@ -283,11 +283,30 @@ test('D01, A07 — a missing lazy page offline offers a local backup and a safe 
  })
  expect(removed).toBe(true)
  await context.setOffline(true)
+ // Capture the target before the worker's reply. A late second line used to
+ // move the backup button away from a finger that was already pressing down.
+ await page.evaluate(async()=>{
+  await document.fonts.ready
+  const observer=new MutationObserver(()=>{
+   const panel=document.querySelector('[role=alert]')
+   if(!panel?.textContent?.includes('기기에 저장된 화면을 확인하고 있어요'))return
+   const backup=Array.from(panel.querySelectorAll('button')).find(b=>b.textContent==='전체 기록 백업')
+   if(!backup)return
+   backup.dataset.checkingTop=String(backup.getBoundingClientRect().top)
+   observer.disconnect()
+  })
+  observer.observe(document.body,{subtree:true,childList:true,characterData:true})
+ })
  await page.getByRole('link',{name:'학습',exact:true}).click()
- await expect(page.getByRole('alert')).toContainText('화면을 열 수 없어요')
+ const alert=page.getByRole('alert')
+ await expect(alert).toContainText('화면을 열 수 없어요')
+ await expect(alert).toContainText('저장된 화면을 확인하지 못했어요')
  await expect(button(page,'화면 다시 열기')).toBeDisabled()
+ const backup=button(page,'전체 기록 백업')
+ const shift=await backup.evaluate(b=>Math.abs(b.getBoundingClientRect().top-Number(b.getAttribute('data-checking-top'))))
+ expect(shift).toBeLessThan(1)
  const wait=page.waitForEvent('download')
- await button(page,'전체 기록 백업').click()
+ await backup.click()
  const {readFile}=await import('node:fs/promises')
  const profile=JSON.parse(await readFile(await (await wait).path(),'utf8'))
  expect(Object.keys(profile.meta)).toHaveLength(1)

@@ -70,6 +70,10 @@ hr{border:none;border-top:1px solid var(--line);width:100%;margin:0}
 .danger{color:var(--danger)}
 .actions>*{flex:1}
 .center{width:min(90%,560px);margin:10vh auto;padding:32px}
+/* Reserve the wrapped message at the actual font size before an offline check completes. */
+.recovery-notice{display:grid}
+.recovery-notice>span,.recovery-notice::before{grid-area:1/1}
+.recovery-notice::before{content:attr(data-reserve);visibility:hidden}
 .toast{pointer-events:none}
 .toast,.warning{
  position:fixed;bottom:max(28px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);

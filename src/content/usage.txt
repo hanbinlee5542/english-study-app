@@ -68,3 +68,6 @@ play|동사:연주하다|악기로 음악을 들려줄 때|My aunt plays the pia
 translate|동사:번역하다|언어를 바꿀 때|Can you translate this sentence into English?|이 문장을 영어로 번역해 주시겠어요?|번역할 결과 언어 앞에는 into를 써요.|translate from Korean into English 한국어를 영어로 번역하다
 very|부사:매우|정도를 강조할 때|My younger brother is very tall.|제 남동생은 키가 아주 커요.|very 뒤에 형용사나 부사를 붙여 정도를 강조해요.|very carefully 아주 조심스럽게
 attribute|동사:원인을 돌리다|성공에 무엇이 기여했는지 말할 때|I attribute our success to the team.|우리의 성공은 팀 덕분이라고 생각해요.|attribute A to B에서 A는 설명할 결과, B는 그 원인이에요. 동사일 때는 두 번째 음절에 강세가 있어요.|attribute a delay to bad weather 지연을 나쁜 날씨 탓으로 돌리다
+lost|형용사:길을 잃은|낯선 곳에서 방향을 찾지 못할 때|I got lost on the way to the station.|역으로 가는 길에 길을 잃었어요.|get lost는 길을 잃는 순간을, be lost는 길을 잃은 상태를 나타내요.
+content|명사|수업 영상이나 웹사이트에 담긴 정보|You can download the course content here.|여기에서 수업 자료를 내려받을 수 있어요.|내용을 말하는 명사는 첫 음절을 강하게 읽어요. 강세가 뒤로 가면 만족한다는 뜻도 있어요.
+content|형용사|지금 가진 것으로 충분하다고 느낄 때|I'm content with what I have.|지금 가진 것에 만족해요.|둘째 음절에 힘을 줘요. 무엇에 만족하는지는 with 뒤에 붙여요.|be content with ~에 만족하다

@@ -121,3 +121,10 @@
 2|여행|take off|이륙하다/날아오르다/떠오르다|Our plane took off on time.|우리 비행기는 제시간에 이륙했어요.|비행기가 땅에서 떨어져 날기 시작할 때 써요. 명사 이륙은 takeoff로 붙여 써요.|takes off;took off;taken off;taking off
 2|일상|put on|입다/신다/쓰다/착용하다/끼다|Put on your coat before you go outside.|밖에 나가기 전에 코트를 입어요.|옷을 입는 동작에는 put on, 이미 입은 상태에는 wear를 써요.|puts on;putting on
 2|일상|take out|꺼내다/꺼내 놓다/빼내다|I took out my phone to check the time.|시간을 확인하려고 휴대폰을 꺼냈어요.|무언가를 안에서 밖으로 꺼낼 때 써요. 대명사는 take it out처럼 가운데 넣어요.|takes out;took out;taken out;taking out
+2|감정|at ease|마음이 편한/편안한/마음이 놓이는|I feel at ease around you.|너랑 있으면 마음이 편해.|상대방을 편하게 해 준다는 말은 put someone at ease예요.
+3|감정|worn out|기진맥진한/지친/녹초가 된|I'm worn out after the long trip.|긴 여행을 하고 나니 녹초가 됐어요.|물건에 쓰면 닳아서 못 쓰게 됐다는 뜻이에요.
+1|음식|hot chocolate|핫초코/뜨거운 초콜릿 음료/코코아|Two cups of hot chocolate, please.|핫초코 두 잔 주세요.|음료 한 잔을 간단히 주문할 때 a hot chocolate이라고도 해요.
+2|음식|cold brew|콜드브루/찬물로 우린 커피/콜드브루 커피|Could I get a cold brew with milk?|우유를 넣은 콜드브루 한 잔 주시겠어요?|찬물에 오랫동안 우린 커피를 말해요. 뜨거운 커피에 얼음을 넣어도 iced coffee라고 할 수 있어요.
+2|일상|dry cleaner's|세탁소/드라이클리닝 세탁소|I'll pick up my suit from the dry cleaner's.|세탁소에서 정장을 찾아올게요.|가게 이름처럼 쓸 때 the dry cleaner's 뒤에 shop이 생략되어 있어요.
+2|건강|dry cough|마른기침/가래가 없는 기침|I still have a dry cough at night.|밤이면 아직도 마른기침이 나요.|가래가 나오지 않는 기침을 가리켜요.
+2|자연|go down|지다/저물다/수평선 아래로 내려가다|We watched the sun go down over the ocean.|우리는 바다 너머로 해가 지는 모습을 봤어요.|해가 뜬다고 할 때는 come up을 쓸 수 있어요.|goes down;went down;gone down;going down

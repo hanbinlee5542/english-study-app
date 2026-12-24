@@ -18,7 +18,7 @@ whale dolphin|Was that a whale or a dolphin?|저건 고래였어요, 돌고래�
 shark|The shark swam past the boat.|상어가 배 옆을 헤엄쳐 지나갔어요.
 fox wild|I've never seen a wild fox.|야생 여우를 본 적이 없어요.
 deer|Two deer crossed the road.|사슴 두 마리가 길을 건넜어요.|deer는 한 마리든 여러 마리든 모양이 같아요.
-wolf gray|A gray wolf looked back at us.|회색 늑대가 우리를 돌아봤어요.
+wolf|A gray wolf looked back at us.|회색 늑대가 우리를 돌아봤어요.
 bee butterfly|A bee and a butterfly landed on the same flower.|벌과 나비가 같은 꽃에 내려앉았어요.
 insect ant spider|An ant is an insect, but a spider isn't.|개미는 곤충이지만 거미는 아니에요.
 cloudy windy|It was cloudy and windy at the beach.|해변은 흐리고 바람이 불었어요.

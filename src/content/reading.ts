@@ -1,7 +1,7 @@
 import type {Item} from '../domain/model'
 import {inSense} from '../domain/senses'
 import {contractions} from '../domain/grade'
-import {actionFor,expressionAt} from './anchors'
+import {actionFor,adjectiveAt,expressionAt} from './anchors'
 import {formCandidates,pairedSpelling} from './forms'
 import cues from './reading-cues.txt?raw'
 
@@ -50,6 +50,16 @@ function byCue(candidates:Item[],words:string[],index:number){
    if(selected)return selected
   }
  }
+}
+
+// A slot identifies the adjective even when it is also a past participle.
+// Only these reviewed cases have several adjectival senses in the same topic.
+const stateGlosses:Record<string,string>={anxious:'불안한',cool:'서늘한',gray:'흐린'}
+function inState(item:Item,word:string,candidates:Item[]){
+ const adjectives=candidates.filter(i=>i.en===word&&i.pos==='형용사')
+ if(adjectives.length===1)return adjectives[0]
+ const relevant=adjectives.filter(i=>i.topic===item.topic||i.topics?.includes(item.topic))
+ return relevant.length===1?relevant[0]:relevant.find(i=>i.ko===stateGlosses[word])
 }
 
 export type WordLink={item:Item,token:string,ambiguous:boolean,choices?:Item[]}
@@ -104,7 +114,8 @@ export function wordLinks(item:Item):WordLink[]{
    if(verbs.length===1){add(verbs[0],token);continue}
   }
   if(candidates.length===1){add(candidates[0],token);continue}
-  const selected=byCue(candidates,words,index)
+  const adjective=adjectiveAt(item,index)===word?inState(item,word,candidates):undefined
+  const selected=adjective??byCue(candidates,words,index)
   if(selected){add(selected,token);continue}
   // Ambiguous spellings stay explorable without presenting a guessed translation.
   add(candidates[0],token,candidates)

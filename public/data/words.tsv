@@ -64,8 +64,8 @@
 0	일상	형용사	purple	보라색의/보라색	ˈpɝpəl		Can I use the purple crayon?	보라색 크레용을 써도 될까요?
 0	일상	형용사	old	오래된/낡은/오랜	oʊld	[["0","일상","형용사","오래된/낡은/오랜","물건의 연식","This is an old photo of my family.","이건 우리 가족의 오래된 사진이에요.",""],["1","일상/건강","형용사","나이 든/연세가 많은/늙은","사람이나 동물의 나이","Our dog is old, but she still loves to run.","우리 개는 나이가 들었지만 여전히 달리기를 좋아해요.",""]]
 0	일상/사회	형용사	new	새로운/새로운 것	nu		I started a new job this year.	올해 새 일을 시작했어요.
-0	일상/자연	형용사	hot	뜨거운/더운	hɑt		Be careful. The soup is hot.	조심하세요. 수프가 뜨거워요.
-0	일상/자연	형용사	cold	차가운/추운/찬	koʊld	[["0","일상/자연","형용사","차가운/추운/찬","기온과 온도","It's cold outside.","밖이 추워요.",""],["1","건강","명사","감기","콧물과 기침","I caught a cold last week.","지난주에 감기에 걸렸어요.",""]]
+0	일상/음식	형용사	hot	뜨거운/뜨거워진	hɑt	[["0","일상/음식","형용사","뜨거운/뜨거워진","갓 끓인 음식의 온도","Be careful. The soup is hot.","조심하세요. 수프가 뜨거워요.",""],["0","자연","형용사","더운/무더운","한여름 기온을 말할 때","It's too hot to go outside.","밖에 나가기엔 너무 더워요.",""]]
+0	일상/음식	형용사	cold	차가운/찬	koʊld	[["0","일상/음식","형용사","차가운/찬","냉장고에서 꺼낸 음료의 온도","Can I have some cold water?","찬물 좀 마실 수 있을까요?",""],["0","자연","형용사","추운/쌀쌀한/찬","밖에 나가기 전에 기온을 말할 때","It's cold outside.","밖이 추워요.",""],["1","건강","명사","감기","콧물과 기침","I caught a cold last week.","지난주에 감기에 걸렸어요.",""]]
 0	일상	형용사	long	긴/길다	lɔŋ		She wore a long black coat.	그녀는 긴 검은색 코트를 입었어요.
 0	일상/여행	형용사	short	짧은/짧다	ʃɔɹt	[["0","일상/여행","형용사","짧은/짧다","시간이나 길이","Let's take a short break.","잠깐 쉬어요.",""],["1","일상","형용사","키가 작은/키가 작다","사람의 키","I was short for my age.","저는 또래에 비해 키가 작았어요.",""],["2","일상/직장","형용사","부족한/모자란","시간이나 돈이 충분하지 않을 때","We're short on time today.","오늘은 시간이 부족해요.",""]]
 0	일상	형용사	tall	키가 큰/높은	tɔl		My younger brother is very tall.	제 남동생은 키가 아주 커요.
@@ -307,7 +307,7 @@
 1	일상	부사/전치사	inside	안에/안쪽에/안으로	ˌɪnˈsaɪd		Our guests are waiting inside.	손님들이 안에서 기다리고 계세요.
 1	일상	부사/전치사	outside	밖에/바깥에/밖으로	ˌaʊtˈsaɪd		The kids play outside in the yard.	아이들은 밖에 나가 마당에서 놀아요.
 1	일상	부사	up	위로	ʌp		Look up at the stars.	고개를 들어 별을 바라봐요.
-1	일상	부사	down	아래로	daʊn		Please sit down here.	여기 앉아 주세요.
+1	일상	부사	down	아래로/밑으로	daʊn	[["1","일상","부사","아래로/밑으로","고개나 몸을 낮출 때","Please sit down here.","여기 앉아 주세요.",""],["2","감정","형용사","울적한/기운이 없는/우울한","기분이 가라앉았을 때","I've been feeling down lately.","요즘 마음이 울적해요.",""]]
 1	일상/여행	부사	back	뒤로/돌아와서/다시	bæk	[["1","일상/여행","부사","뒤로/돌아와서/다시","이동하는 방향","Take a step back.","한 발 뒤로 물러서세요.",""],["1","건강","명사","등/허리","신체 부위","My back hurts a little.","허리가 조금 아파요.",""],["2","일상","명사","뒤쪽/뒷부분/뒤","위치","The kids sat in the back of the car.","아이들은 차 뒷좌석에 앉았어요.",""],["3","직장/사회","동사","지지하다/지원하다/후원하다","의견에 힘을 보탤 때","Will you back our plan?","저희 계획을 지지하시겠어요?",""]]
 1	일상	부사	almost	거의	ˈɔlˌmoʊst		Are you almost ready?	준비 거의 다 됐어요?
 1	일상	부사	maybe	아마	ˈmeɪbi		Maybe we can go tomorrow.	어쩌면 내일 갈 수 있을 거예요.
@@ -466,7 +466,7 @@
 2	일상	형용사	crowded	붐비는	ˈkɹaʊdəd		The bus gets crowded after school.	학교가 끝나면 버스가 붐벼요.
 2	일상/자연/사회	형용사	dangerous	위험한	ˈdeɪndʒɚəs		It's dangerous to touch a hot pan.	뜨거운 팬을 만지면 위험해요.
 1	일상/자연	형용사	deep	깊은	dip		The water was deep enough to get my shoes wet.	신발이 젖을 만큼 물이 깊었어요.
-1	일상/자연	형용사	dry	마른/건조한	dɹaɪ		Keep your feet dry.	발을 보송보송하게 유지하세요.
+1	일상	형용사	dry	마른/물기 없는/보송보송한	dɹaɪ	[["1","일상","형용사","마른/물기 없는/보송보송한","비 오는 날에도 젖지 않았을 때","Keep your feet dry.","발을 보송보송하게 유지하세요.",""],["1","자연","형용사","건조한/비가 적은","한동안 비가 오지 않아 습도가 낮을 때","The air is dry in winter.","겨울에는 공기가 건조해요.",""]]
 2	일상/학교	형용사	excellent	훌륭한/뛰어난	ˈɛksələnt		You did an excellent job.	정말 훌륭하게 해냈어요.
 2	일상/감정/사회	형용사	fair	공정한/공평한/정당한	fɛɹ	[["2","일상/감정/사회","형용사","공정한/공평한/정당한","사람마다 차별을 두지 않을 때","Everyone deserves a fair chance.","누구에게나 공정한 기회가 주어져야 해요.",""],["2","취미/사회","명사","박람회/장터/축제","지역 주민이 모이는 야외 행사","We went to the county fair.","우리는 지역 축제에 다녀왔어요.",""],["3","쇼핑","형용사","적당한/합리적인/타당한","물건의 값이 알맞을 때","That sounds like a fair price.","그 정도면 합리적인 가격 같아요.",""]]
 1	일상/사회	형용사	famous	유명한	ˈfeɪməs		Which dish is this restaurant famous for?	이 식당은 어떤 요리로 유명해요?
@@ -1093,7 +1093,7 @@
 2	여행	형용사	straight	똑바른/곧은	stɹeɪt		A straight road leads to the sea.	곧게 뻗은 길이 바다까지 이어져요.
 2	여행	형용사	broad	폭넓은/넓은	bɹɔd		The museum offers a broad range of tours.	박물관에서는 다양한 투어를 제공해요.	a broad range of는 폭넓고 다양한 종류를 나타내요.
 2	여행/자연	형용사	narrow	좁은	ˈnɛɹoʊ		The sidewalk is too narrow for a stroller.	인도가 유모차가 지나가기엔 너무 좁아요.
-2	여행	형용사	lost	길을 잃은/잃어버린	lɔst		I got lost on the way to the station.	역으로 가는 길에 길을 잃었어요.	get lost는 길을 잃는 순간을, be lost는 길을 잃은 상태를 나타내요.
+2	여행	형용사	lost	길을 잃은/잃어버린	lɔst	[["2","여행","형용사","길을 잃은/잃어버린","낯선 곳에서 방향을 찾지 못할 때","I got lost on the way to the station.","역으로 가는 길에 길을 잃었어요.","","","get lost는 길을 잃는 순간을, be lost는 길을 잃은 상태를 나타내요.",""],["2","감정","형용사","막막한/어찌할 바를 모르는/갈피를 못 잡는","무엇부터 해야 할지 모를 때","I felt lost on my first day at work.","첫 출근 날 뭘 해야 할지 막막했어요.",""]]
 2	여행/건강	형용사	daily	매일의/일상적인	ˈdeɪli		There are daily flights to the coast.	해안 지역으로 가는 항공편이 매일 있어요.
 3	여행	명사	destination	목적지	ˌdɛstəˈneɪʃən		Is Seattle your final destination?	최종 목적지가 시애틀인가요?	여러 곳을 거쳐 마지막에 도착하는 곳을 final destination이라고 해요.
 3	여행	명사	accommodation	숙소/숙박	əˌkɑməˈdeɪʃən		Are accommodations included in the price?	숙박비가 요금에 포함돼 있나요?	미국에서 여행 중 묵을 숙소를 말할 때는 accommodations처럼 복수형을 자주 써요.
@@ -1285,7 +1285,7 @@
 1	취미/건강	동사	exercise	운동하다	ˈɛksɚˌsaɪz	[["1","취미/건강","동사","운동하다","일과 중 신체 활동","I exercise before breakfast.","아침 식사 전에 운동해요.",""],["1","건강","명사","운동/신체 활동","평소 몸을 움직이는 일","Walking is my favorite form of exercise.","제가 가장 좋아하는 운동은 걷기예요.",""],["2","학교","명사","연습 문제/연습/문제","교재에서 풀 때","Do the first exercise on page ten.","10쪽 첫 번째 연습 문제를 푸세요.",""]]
 2	취미/학교	명사	score	점수/득점/스코어	skɔɹ	[["2","취미/학교","명사","점수/득점/스코어","경기 중간 집계","What's the score now?","지금 점수가 어떻게 돼요?",""],["3","취미","동사","득점하다/점을 내다/골을 넣다","골을 넣을 때","Did our team score again?","우리 팀이 또 득점했어요?",""]]
 2	취미/직장/감정/학교/건강	명사	goal	목표/목적	ɡoʊl	[["2","취미/직장/감정/학교/건강","명사","목표/목적","계획을 세울 때 정하는 것","My goal is to read a book a week.","제 목표는 일주일에 책을 한 권씩 읽는 거예요.",""],["2","취미","명사","골/득점","축구 경기의 점수","Our team scored the first goal.","우리 팀이 선제골을 넣었어요.",""]]
-2	취미/학교	명사	point	점/점수/포인트	pɔɪnt	[["2","취미/학교","명사","점/점수/포인트","경기나 시험의 수치","Our team won by one point.","우리 팀이 1점 차로 이겼어요.",""],["2","학교/직장","명사","요점/핵심/논점","이야기의 중심 내용","What's the main point of the article?","그 글의 요점은 뭐예요?",""],["2","여행/일상","동사","가리키다/손가락으로 가리키다","손이나 화살표의 방향","Could you point to the station on this map?","이 지도에서 역을 가리켜 주시겠어요?",""]]
+2	취미/학교	명사	point	점/점수/포인트	pɔɪnt	[["2","취미/학교","명사","점/점수/포인트","경기나 시험의 수치","Our team won by one point.","우리 팀이 1점 차로 이겼어요.",""],["2","학교/직장","명사","요점/핵심/논점","이야기의 중심 내용","What's the main point of the article?","그 글의 요점은 뭐예요?",""],["2","여행/일상","동사","가리키다/손가락으로 가리키다","손이나 화살표의 방향","Could you point to the station on this map?","이 지도에서 역을 가리켜 주시겠어요?",""],["3","일상/감정","명사","시점/단계/지점","일이 진행되면서 어떤 상황에 이르렀을 때","We reached a point where we had to make a decision.","결정을 내려야 하는 시점에 이르렀어요.",""]]
 2	취미	명사	winner	우승자/승자	ˈwɪnɚ		The winner shook hands with the loser.	승자는 패자와 악수를 했어요.
 2	취미	명사	loser	패자	ˈluzɚ		The winner shook hands with the loser.	승자는 패자와 악수를 했어요.
 2	취미	명사	coach	코치/감독	koʊtʃ	[["2","취미","명사","코치/감독","연습과 경기를 지도하는 사람","Our coach canceled training because of the rain.","코치님은 비 때문에 훈련을 취소했어요.",""],["3","취미/직장","동사","지도하다/훈련시키다","기술을 가르치고 연습을 도울 때","My aunt used to coach a soccer team.","이모는 예전에 축구팀을 지도했어요.",""]]
@@ -2359,7 +2359,7 @@
 4	기술	명사	maintenance	유지 보수	ˈmeɪntənəns
 4	기술	명사	notification	알림	ˌnoʊtəfəˈkeɪʃən
 4	기술	명사	accessibility	접근성	ˌæksɛsəˈbɪlɪti
-4	기술	명사	content	콘텐츠/내용	ˈkɑntɛnt
+3	감정	형용사	content	만족한/흡족한/만족하는	kənˈtɛnt	[["3","감정","형용사","만족한/흡족한/만족하는","지금 가진 것으로 충분하다고 느낄 때","I'm content with what I have.","지금 가진 것에 만족해요.","kənˈtɛnt","","둘째 음절에 힘을 줘요. 무엇에 만족하는지는 with 뒤에 붙여요.","be content with ~에 만족하다"],["4","기술/학교","명사","콘텐츠/내용","수업 영상이나 웹사이트에 담긴 정보","You can download the course content here.","여기에서 수업 자료를 내려받을 수 있어요.","ˈkɑntɛnt","","내용을 말하는 명사는 첫 음절을 강하게 읽어요. 강세가 뒤로 가면 만족한다는 뜻도 있어요.",""]]
 4	기술	명사	resolution	해상도/해결	ˌɹɛzəˈluʃən
 4	기술	명사	bandwidth	대역폭	ˈbændwɪdθ
 4	기술	명사	sensor	감지기/센서	ˈsɛnsɚ
@@ -2891,7 +2891,7 @@
 3	감정	형용사	annoyed	짜증 난	əˈnɔɪd
 3	감정	형용사	embarrassed	당황한/창피한	ɪmˈbɛɹəst
 3	감정	형용사	ashamed	부끄러워하는	əˈʃeɪmd
-3	감정/사회	형용사	guilty	죄책감을 느끼는/유죄인	ˈɡɪlti
+3	감정	형용사	guilty	죄책감을 느끼는/미안한/마음에 걸리는	ˈɡɪlti	[["3","감정","형용사","죄책감을 느끼는/미안한/마음에 걸리는","약속을 지키지 못해 후회할 때","I feel guilty about missing your birthday.","네 생일을 챙기지 못해서 미안해.",""],["3","사회","형용사","유죄인/죄가 있는","재판에서 범죄가 인정될 때","The jury found him guilty.","배심원단이 그에게 유죄 평결을 내렸어요.",""]]
 3	감정/사회	형용사	innocent	무죄인/결백한/죄가 없는/무죄	ˈɪnəsənt	[["3","감정/사회","형용사","무죄인/결백한/죄가 없는/무죄","재판의 결과","The jury found him innocent.","배심원단은 그를 무죄로 판단했어요.",""],["4","감정","형용사","순수한/순진한/천진난만한","아이의 표정","She gave me an innocent smile.","그녀가 제게 순수한 미소를 지었어요.",""]]
 3	감정	형용사	frightened	겁먹은	ˈfɹaɪtənd
 3	감정	형용사	terrified	몹시 무서워하는	ˈtɛɹəˌfaɪd
@@ -3302,7 +3302,7 @@
 1	자연	형용사	windy	바람이 부는	ˈwɪndi		It was cloudy and windy at the beach.	해변은 흐리고 바람이 불었어요.
 1	자연	형용사	snowy	눈이 오는/눈이 쌓인	ˈsnoʊi		I stay indoors on snowy days.	저는 눈이 오는 날에는 실내에 있어요.
 1	자연	형용사	wild	야생의	waɪld		I've never seen a wild fox.	야생 여우를 본 적이 없어요.
-1	자연	형용사	gray	회색의	ɡɹeɪ		A gray wolf looked back at us.	회색 늑대가 우리를 돌아봤어요.
+1	자연/일상	형용사	gray	회색의/회색인/잿빛의	ɡɹeɪ	[["1","자연/일상","형용사","회색의/회색인/잿빛의","동물의 털 색깔","A gray wolf looked back at us.","회색 늑대가 우리를 돌아봤어요.",""],["2","자연","형용사","흐린/잔뜩 흐린/우중충한","하늘이 구름으로 덮인 날","It was a gray morning in London.","런던의 아침 하늘은 흐렸어요.",""]]
 1	자연	형용사	brown	갈색의	bɹaʊn		A brown goat stood by the fence.	갈색 염소가 울타리 옆에 서 있었어요.
 1	자연	동사	grow	자라다/기르다	ɡɹoʊ		Wildflowers grow on the hill.	언덕에 들꽃이 자라요.
 2	자연	명사	nature	자연/자연계	ˈneɪtʃɚ	[["2","자연","명사","자연/자연계","산과 숲에서 보내는 시간","I feel closer to nature when I camp.","캠핑을 하면 자연에 더 가까워진 기분이 들어요.",""],["3","감정/사회","명사","본성/천성/본질","타고난 성향을 말할 때","It's in his nature to help others.","남을 도우려는 건 그의 천성이에요.",""]]
@@ -6998,3 +6998,7 @@
 5	자연	형용사	invasive	침입성의/급속히 퍼지는	ˌɪnˈveɪsɪv		The park has a list of invasive plants on its website.	공원 웹사이트에 침입성 식물 목록이 있어요.
 6	자연	명사	pupa	번데기	ˈpjupə		The picture shows a butterfly emerging from its pupa.	그림에는 나비가 번데기에서 나오는 모습이 담겨 있어요.
 6	자연	명사	afforestation	조림/숲이 없던 땅에 숲을 만드는 일	əˌfɔɹəˈsteɪʃən		The town's afforestation plan calls for a new forest on unused land.	마을의 조림 계획에는 유휴지에 새 숲을 만드는 내용이 들어 있어요.
+3	감정	형용사	fulfilled	성취감을 느끼는/보람을 느끼는/만족감을 느끼는	fʊlˈfɪld		I feel fulfilled when I help new students settle in.	신입생들이 적응하도록 도울 때 보람을 느껴요.
+3	감정	형용사	refreshed	상쾌한/기운을 되찾은/개운한	ɹiˈfɹɛʃt		I felt refreshed after a short walk.	잠깐 산책하고 나니 개운했어요.
+3	감정	형용사	isolated	고립된/소외된/외톨이가 된	ˈaɪsəˌleɪtəd		It's easy to feel isolated when you work from home.	재택근무를 하다 보면 소외감을 느끼기 쉬워요.
+3	감정	형용사	trapped	갇힌/꼼짝 못 하는/옴짝달싹 못 하는	tɹæpt		I felt trapped in a job I didn't enjoy.	즐겁지 않은 일에 발이 묶인 기분이었어요.

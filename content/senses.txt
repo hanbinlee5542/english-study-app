@@ -20,7 +20,7 @@ date|3|음식|명사|대추야자/대추야자 열매|말린 과일|I put a date
 right|1|일상/학교|형용사|올바른/옳은/맞는/정확한|답을 확인할 때|Is this the right answer?|이게 맞는 답인가요?
 right|1|여행/일상|형용사|오른쪽의/오른쪽|길 안내|Stay on the right side of the path.|길 오른쪽으로 다니세요.
 right|3|사회|명사|권리|법과 시민|Everyone has the right to speak.|누구에게나 발언할 권리가 있어요.
-cold|0|일상/자연|형용사|차가운/추운/찬|기온과 온도|It's cold outside.|밖이 추워요.
+cold|0|일상/음식|형용사|차가운/찬|냉장고에서 꺼낸 음료의 온도|Can I have some cold water?|찬물 좀 마실 수 있을까요?
 cold|1|건강|명사|감기|콧물과 기침|I caught a cold last week.|지난주에 감기에 걸렸어요.
 record|2|취미/기술|동사|녹음하다/녹화하다|오디오와 영상|Can I record this song?|이 노래를 녹음해도 될까요?|ɹɪˈkɔɹd
 record|3|직장/학교|동사|기록하다/기재하다|결과를 적을 때|Please record your results here.|여기에 결과를 기록해 주세요.|ɹɪˈkɔɹd

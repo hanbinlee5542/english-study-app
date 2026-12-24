@@ -64,7 +64,7 @@ later|Can we talk later?|나중에 이야기할 수 있을까요?
 think better|I think this plan is better.|제 생각에는 이 계획이 더 좋아요.
 want try|I want to try this game.|이 게임을 해 보고 싶어요.
 stop|Stop at the red light.|빨간불에 멈추세요.
-sit down|Please sit down here.|여기 앉아 주세요.
+sit|Please sit down here.|여기 앉아 주세요.
 stand|You can stand next to me.|제 옆에 서도 돼요.
 sleep often|I often sleep on the train.|저는 기차에서 자주 잠을 자요.
 buy already|Did you already buy the tickets?|벌써 표를 샀어요?
@@ -73,7 +73,7 @@ write|Write your name at the top.|맨 위에 이름을 쓰세요.
 move carry|Help me move this chair and carry the boxes.|이 의자를 옮기고 상자들을 나르는 걸 도와주세요.
 remember always|I always remember her birthday.|저는 언제나 그 친구의 생일을 기억해요.
 forget sometimes|I sometimes forget my keys.|가끔 열쇠를 깜빡하고 놓고 와요.
-keep dry|Keep your feet dry.|발을 보송보송하게 유지하세요.
+keep|Keep your feet dry.|발을 보송보송하게 유지하세요.
 easy difficult|The first question is easy, but the last one is difficult.|첫 문제는 쉽지만 마지막 문제는 어려워요.
 important news|I have some important news.|중요한 소식이 있어요.|news는 끝에 s가 있어도 단수로 다뤄요.
 ready almost|Are you almost ready?|준비 거의 다 됐어요?

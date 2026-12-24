@@ -23,3 +23,19 @@ lack|3|학교/감정|명사|부족/결핍/결여|무언가 필요한 만큼 없�
 lack|4|직장/감정|동사|부족하다/없다/결여되어 있다|일에 필요한 경험을 갖추지 못했을 때|I lack the experience for this role.|저는 이 역할을 맡기에는 경험이 부족해요.
 attachment|4|직장/기술|명사|첨부 파일/첨부물|이메일과 함께 보낸 문서|The attachment contains the full report.|첨부 파일에 보고서 전체가 들어 있어요.
 attachment|4|감정|명사|애착/정/애정|오랜 시간을 함께한 물건에 느끼는 마음|I have a strong attachment to this house.|저는 이 집에 애착이 많아요.
+content|4|기술/학교|명사|콘텐츠/내용|수업 영상이나 웹사이트에 담긴 정보|You can download the course content here.|여기에서 수업 자료를 내려받을 수 있어요.|ˈkɑntɛnt
+content|3|감정|형용사|만족한/흡족한/만족하는|지금 가진 것으로 충분하다고 느낄 때|I'm content with what I have.|지금 가진 것에 만족해요.|kənˈtɛnt
+down|1|일상|부사|아래로/밑으로|고개나 몸을 낮출 때|Please sit down here.|여기 앉아 주세요.
+down|2|감정|형용사|울적한/기운이 없는/우울한|기분이 가라앉았을 때|I've been feeling down lately.|요즘 마음이 울적해요.
+lost|2|여행|형용사|길을 잃은/잃어버린|낯선 곳에서 방향을 찾지 못할 때|I got lost on the way to the station.|역으로 가는 길에 길을 잃었어요.
+lost|2|감정|형용사|막막한/어찌할 바를 모르는/갈피를 못 잡는|무엇부터 해야 할지 모를 때|I felt lost on my first day at work.|첫 출근 날 뭘 해야 할지 막막했어요.
+guilty|3|감정|형용사|죄책감을 느끼는/미안한/마음에 걸리는|약속을 지키지 못해 후회할 때|I feel guilty about missing your birthday.|네 생일을 챙기지 못해서 미안해.
+guilty|3|사회|형용사|유죄인/죄가 있는|재판에서 범죄가 인정될 때|The jury found him guilty.|배심원단이 그에게 유죄 평결을 내렸어요.
+point|3|일상/감정|명사|시점/단계/지점|일이 진행되면서 어떤 상황에 이르렀을 때|We reached a point where we had to make a decision.|결정을 내려야 하는 시점에 이르렀어요.
+cold|0|자연|형용사|추운/쌀쌀한/찬|밖에 나가기 전에 기온을 말할 때|It's cold outside.|밖이 추워요.
+hot|0|일상/음식|형용사|뜨거운/뜨거워진|갓 끓인 음식의 온도|Be careful. The soup is hot.|조심하세요. 수프가 뜨거워요.
+hot|0|자연|형용사|더운/무더운|한여름 기온을 말할 때|It's too hot to go outside.|밖에 나가기엔 너무 더워요.
+dry|1|일상|형용사|마른/물기 없는/보송보송한|비 오는 날에도 젖지 않았을 때|Keep your feet dry.|발을 보송보송하게 유지하세요.
+dry|1|자연|형용사|건조한/비가 적은|한동안 비가 오지 않아 습도가 낮을 때|The air is dry in winter.|겨울에는 공기가 건조해요.
+gray|1|자연/일상|형용사|회색의/회색인/잿빛의|동물의 털 색깔|A gray wolf looked back at us.|회색 늑대가 우리를 돌아봤어요.
+gray|2|자연|형용사|흐린/잔뜩 흐린/우중충한|하늘이 구름으로 덮인 날|It was a gray morning in London.|런던의 아침 하늘은 흐렸어요.

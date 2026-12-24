@@ -1,6 +1,16 @@
+import type {Item} from '../domain/model'
 import splitRules from './separable.txt?raw'
 import {adjacentExpression,phraseMatches,type Match} from './phrases'
 export {actionFor,phraseFor,setAction,indexPhrases,setPhraseForms} from './phrases'
+
+const adjectives=new WeakMap<Item,{offset:number;words:string[]}>()
+export function setAdjectives(item:Item,offset:number,phrase:string){
+ adjectives.set(item,{offset,words:phrase.split(' ')})
+}
+export function adjectiveAt(item:Item,index:number){
+ const slot=adjectives.get(item)
+ return slot?.words[index-slot.offset]
+}
 
 const objects=new Map<string,Map<string,string>>()
 const standalone=new Set('me us you him her them it that this some an the a half ten'.split(' '))

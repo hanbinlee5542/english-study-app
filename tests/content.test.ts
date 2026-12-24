@@ -682,7 +682,16 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  expect(word('The guests want a room with a view.','view')).toEqual(['전망'])
  expect(word('My views on this issue have changed.','views')).toEqual(['견해'])
  expect(word('I bought a vacuum cleaner.','cleaner')).toEqual(['청소기'])
- expect(word("My suit is at the dry cleaner’s.","cleaner's")).toEqual(['세탁소'])
+ expect(word("My suit is at the dry cleaner’s.","dry cleaner's")).toEqual(['세탁소'])
+ expect(word("Can you find a dry cleaner nearby?",'cleaner')).toEqual(['세탁소'])
+ expect(word("There's a cold breeze today.",'cold')).toEqual(['차가운'])
+ expect(word("I have a cold.",'cold')).toEqual(['감기'])
+ expect(word("It was cold outside.",'cold')).toEqual(['추운'])
+ expect(word("It's a glass of cold water.",'cold')).toEqual(['차가운'])
+ expect(word("The swelling has gone down.",'gone down')).toEqual(['가라앉다'])
+ expect(word("Prices went down last week.",'went down')).toEqual(['떨어지다'])
+ expect(word("I'm content with my job.",'content')).toEqual(['만족한'])
+ expect(word("Where can I find the course content?",'content')).toEqual(['콘텐츠'])
  expect(word('I filled out the form.','form')).toEqual(['양식'])
  expect(word('Dance is a form of art.','form')).toEqual(['형태'])
  expect(word('We ran at a loss.','loss')).toEqual(['손실'])
@@ -768,6 +777,34 @@ it('F04, C02 links conjugated actions to an approved phrase and dictionary sense
  expect([...new Set(issues)].slice(0,16)).toEqual([])
  expect(links).toBeGreaterThanOrEqual(11000)
 })
+it('F04, P01 links every mood and weather slot to the adjective or complete expression',()=>{
+ const slots=new Map<string,string>()
+ for(const name of ['08-feelings','09-weather']){
+  for(const line of readFileSync('content/slots/'+name+'.txt','utf8').split(/\r?\n/)){
+   if(!line||line.startsWith('@')||line.startsWith('#'))continue
+   const [slot,,label]=line.split('|')
+   slots.set(slot,label)
+  }
+ }
+ const glosses:Record<string,string>={lost:'막막한',content:'만족한',down:'울적한',tense:'긴장한',guilty:'죄책감을 느끼는',upset:'속상한',insecure:'자신이 없는',anxious:'불안한',cold:'추운',hot:'더운',dry:'건조한',gray:'흐린',cool:'서늘한',gloomy:'어둑한',bright:'밝은',clear:'맑은',mild:'온화한'}
+ const issues=new Set<string>(),seen=new Set<string>()
+ let count=0
+ for(const item of baseItems){
+  const label=slots.get(item.slot??'')
+  if(!label)continue
+  seen.add(label)
+  count++
+  const links=wordLinks(item)
+  for(const word of label.split(' and ')){
+   const link=links.find(l=>l.item.en===word)
+   if(!link||link.ambiguous||(word.includes(' ')?link.item.level!==2:link.item.pos!=='형용사')||
+     (glosses[word]&&glosses[word]!==link.item.ko))issues.add(word+' / '+(link?.ambiguous?'unresolved':link?.item.ko))
+  }
+ }
+ expect([...issues]).toEqual([])
+ expect(seen.size).toBe(slots.size)
+ expect(count).toBeGreaterThanOrEqual(2269)
+})
 it('F04 leaves uncertain word links open instead of inventing a translation',()=>{
  const missing=new Map<string,number>()
  const unresolved=new Map<string,number>(),problems:string[]=[]
@@ -834,6 +871,13 @@ it('F04, P01 uses the contextual sense in each family of recurring exercises',()
   [(i:Item)=>['people-interview','people-expect','people-shadow','debate-minority','land-holiday','sport-time','play-tradition'].includes(i.pattern??'')||i.slot==='habit-out','spend','보내다',474],
   [(i:Item)=>['task-clear','help-write','help-easier','class-panic'].includes(i.pattern??''),'step','단계',374],
   [(i:Item)=>i.slot==='study-edit','introduction','서론',37],
+  [(i:Item)=>i.pattern==='object-lost','lose','잃다',74],
+  [(i:Item)=>i.pattern==='spot-watching','go down','지다',12],
+  [(i:Item)=>i.slot==='cold-brew','cold brew','콜드브루',34],
+  [(i:Item)=>i.slot==='city-cleaners',"dry cleaner's",'세탁소',37],
+  [(i:Item)=>i.slot==='symptom-fatigue','dry cough','마른기침',10],
+  [(i:Item)=>['mood-recent','mood-acting','mood-break'].includes(i.pattern??''),'feel','느끼다',160],
+  [(i:Item)=>i.pattern==='mood-answer','point','시점',60],
   [(i:Item)=>i.pattern==='mood-acting','expression','표정',60],
   [(i:Item)=>i.pattern==='debate-evidence','argument','주장',81],
   [(i:Item)=>i.pattern==='shop-online-stock','clerk','점원',90],

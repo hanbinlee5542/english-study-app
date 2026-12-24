@@ -54,9 +54,10 @@ smooth / rough
 deep / shallow
 tight / loose
 sharp / dull
-wet / dry
+wet / dry:마른
 clean:깨끗한 / dirty
-hot / cold:차가운
+hot:뜨거운 / cold:차가운
+hot:더운 / cold:추운
 warm:따뜻한 / cool:시원한
 bright:밝은 / dark
 sweet / bitter
@@ -99,7 +100,7 @@ inside / outside
 front / back:뒤쪽
 top:맨_위 / bottom
 above / below
-up / down
+up / down:아래로
 before:하기_전에 / after:한_뒤에
 always / never:결코_~않다
 often frequently / rarely seldom
@@ -267,7 +268,7 @@ dirt soil
 foggy misty
 sundown sunset / sunrise
 freezing frigid / scorching
-moist damp / dry
+moist damp / dry:마른
 balmy mild:온화한 / harsh
 cloudless clear:맑은 / cloudy
 gusty blustery

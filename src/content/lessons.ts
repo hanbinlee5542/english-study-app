@@ -1,12 +1,12 @@
 import {gunzipSync} from 'fflate'
 import type {Item} from '../domain/model'
-import {setAction,setPhraseForms} from './anchors'
+import {setAction,setAdjectives,setPhraseForms} from './anchors'
 
 type Frame=[id:string,level:number,grammar:string,tip:string,offset?:number]
 type Row=[frame:number,slot:string,topic:string,grade:number,english:string,translation:string,glosses:string[],alternatives:string[]]
 type Reading=[grade:number,topic:string,gloss:string,context:string,example:string,translation:string,tip:string]
 type Expression=[grade:number,topic:string,en:string,gloss:string,example:string,translation:string,tip:string,forms:string[],senses?:[string,string,Reading[]]]
-type Pack=[{version:number,frames:number,levels:number[],actions?:Record<string,[string,string?]>},Frame[],Row[],Expression[]?,Item[]?]
+type Pack=[{version:number,frames:number,levels:number[],actions?:Record<string,[string,string?]>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
 
 export function decodeLessons(bytes:Uint8Array):Item[]{
  const [info,frames,rows,expressions=[],edited=[]]=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(gunzipSync(bytes))) as Pack
@@ -21,6 +21,8 @@ export function decodeLessons(bytes:Uint8Array):Item[]{
    const skip=ref&&/^\d+$/.test(ref)?Number(ref):0
    setAction(item,{offset,phrase,sense:skip?undefined:ref,skip})
   }
+  const adjective=info.adjectives?.[slot]
+  if(adjective&&offset!==undefined)setAdjectives(item,offset,adjective)
   if(korean.length){
     item.literal=korean.join(' / ')
     item.chunks=parts.map((part,i)=>[part,korean[i]])

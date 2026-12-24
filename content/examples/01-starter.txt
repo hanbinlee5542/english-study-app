@@ -42,7 +42,7 @@ big elephant|An elephant has big ears.|코끼리는 귀가 커요.
 good story|That's a good story.|좋은 이야기네요.
 bad food|The food smells bad.|음식에서 나쁜 냄새가 나요.
 purple crayon|Can I use the purple crayon?|보라색 크레용을 써도 될까요?
-hot soup|Be careful. The soup is hot.|조심하세요. 수프가 뜨거워요.
+soup|Be careful. The soup is hot.|조심하세요. 수프가 뜨거워요.
 bus|This bus is slow.|이 버스는 느려요.
 here|Please sit here.|여기 앉으세요.
 there|Put the box over there.|상자를 저기에 놓으세요.

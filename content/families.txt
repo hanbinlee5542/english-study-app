@@ -241,3 +241,7 @@ sample sampling
 record recording
 farm farming
 inquiry enquiry
+fulfill fulfilled
+refresh refreshed
+isolate isolated
+trap trapped

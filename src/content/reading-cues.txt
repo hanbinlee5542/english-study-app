@@ -1200,3 +1200,37 @@ reverse|되돌리다|@ the decision/changes/order;@ its decision
 reverse|후진하다|@ out of the parking/driveway;@ the car
 reverse|반대의|@ order/direction
 reverse|정반대|the @ happened;quite the @
+content|콘텐츠|course/digital/online/video @;@ of the/this
+content|만족한|feel/feels/felt/seem/seems @;@ with;i'm/he's/she's @
+down|아래로|sit/sat/look/looked/bend/bent/lie/lay @;up and @
+down|울적한|feel/feeling/felt/seems/seemed @ lately/today/again/$
+lost|길을 잃은|get/got/getting @;@ on the way;@ in the woods/city/forest
+lost|막막한|felt/feeling/feel @ without/when/on;@ without you/her/him
+guilty|죄책감을 느끼는|feel/feeling/felt @;@ about/for
+guilty|유죄인|found him/her/them @;plead/pleaded @;@ of
+point|시점|reached/reach that/a @;at that/this @;at some @
+cold|추운|@ outside/today/tomorrow/tonight/yesterday;@ and windy/damp;@ weather/wind/day/winter
+hot|뜨거운|@ water/soup/drink/coffee/tea;the soup is @
+hot|더운|@ outside/today/tomorrow/tonight/yesterday;@ and dry/humid;@ weather/day/summer
+dry|마른|feet/clothes are @;stay/keep @;@ clothes/towel
+dry|건조한|hot and @;@ weather/air/climate/season;air is @
+gray|회색의|@ wolf/hair/coat/hat/suit
+gray|흐린|@ and gloomy;@ day/morning/sky/afternoon
+cold|차가운|@ water/milk/coffee/tea/drink/drinks/soup/breeze
+cold|감기|catch/catching/caught a @;have/has/had a @;a bad @
+matter|중요하다|does it @;what @ to;@ to you/me/us;@ how/if/whether
+point|가리키다|to @ to/at;please/can/could @ to/at;@ to the exact
+feel|느끼다|been @;was/were @;you're/i'm/she's/he's/they're/we're @;are you @
+break|쉬는 시간|take/took/taking/need a @;take/took a short/long/quick @
+smile|미소 짓다|makes/made/make me/you/her/him/us/them @;please @
+doubt|의심하다|to @ my/his/her/your;i/we @ i/he/she/we/they
+time|시간|spend/spent/spending/make/made/find @;perfect/right/best @ to;by the @ the
+time|번|each/every @ i/we/you/it/he/she/they
+go down|지다|sun @
+go down|가라앉다|swelling/fever @;swelling/fever has/had @;swelling/fever has/had already @
+go down|떨어지다|prices/price/rates/rate/costs @;prices/rates/costs have @
+lose|잃다|i/we/he/she/they @ my/our/his/her/their
+hot|뜨거운|@ apple cider;tea/coffee/soup is @;tea/coffee/soup is too @
+cold|차가운|milk/drink/coffee/water is @
+cold|감기|with a @ this;with a @ $
+time|시간|how little @;the @ to;the next @;at the same @

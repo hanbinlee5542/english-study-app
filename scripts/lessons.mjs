@@ -29,6 +29,7 @@ function marked(noun,particle){
 const tags=new Map()
 const slots=new Map()
 const actions=new Map()
+const adjectives=new Map()
 const readings=new Map()
 for(const line of await lines('content/action-links.txt')){
  const [sense,ids]=line.split('|')
@@ -128,6 +129,7 @@ await groups('slots',([topic,kind,groups],[id,grade,en,ko,exception],file)=>{
  assert(!slots.has(id)&&/^[a-z0-9-]+$/.test(id)&&subjects.includes(topic)&&['noun','verb','place','adj','clause'].includes(kind),file+' '+id)
  assert(/^[0-6]$/.test(grade)&&en&&ko&&/[가-힣]/.test(ko),'Invalid slot '+id)
  const forms=kind==='verb'?verbForms(en,ko):kind==='adj'?stateForms(en,ko):{en,k:ko}
+ if(kind==='adj')adjectives.set(id,en)
  if(kind==='verb'){
   const sense=readings.get(id)
   if(sense&&/^\d+$/.test(sense))assert(+sense>=1&&+sense<=en.split(' ').length,'Invalid phrase length '+id)
@@ -168,15 +170,15 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
   const translation=render(ko)
   const chunks=first.split('~')
   const english=chunks.join(' ')
-  if(actions.has(slot)){
-    // Count the words before the conjugated action, independent of its length.
+  if(actions.has(slot)||adjectives.has(slot)){
+    // Count the words before the slot, even when the inserted expression has several words.
     const match=en.match(/\{(en|third|past|pp|ing)\}/)
-    assert(match,'Missing verb '+id)
+    assert(match,'Missing slot '+id)
     const before=en.slice(0,match.index)
     const offset=before.trim()?before.trim().split(/[~\s]+/).filter(Boolean).length:0
     if(frame.length===4)frame.push(offset)
-    assert.equal(frame[4],offset,'Inconsistent verb position '+id)
-    assert.equal(english.split(' ')[offset].toLowerCase().replace(/[.,?!;:]+$/,''),value.forms[match[1]].split(' ')[0].toLowerCase(),'Incorrect verb position '+id+' '+slot)
+    assert.equal(frame[4],offset,'Inconsistent slot position '+id)
+    assert.equal(english.split(' ')[offset].toLowerCase().replace(/[.,?!;:]+$/,''),value.forms[match[1]].split(' ')[0].toLowerCase(),'Incorrect slot position '+id+' '+slot)
   }
   const parts=literal?render(literal).split('~'):[]
   const expected=alt?alt.split(';').map(render).map(format):[]
@@ -208,7 +210,7 @@ assert.equal(coverage.size,slots.size,'Unused entries '+[...slots.keys()].filter
 const frames=[...templates.values()]
 const levels=Array(9).fill(0)
 for(const row of rows)levels[frames[row[0]][1]]++
-const metadata={version:1,origin:'Dayling',slots:slots.size,frames:frames.length,actions:Object.fromEntries(actions),levels,...licenses}
+const metadata={version:1,origin:'Dayling',slots:slots.size,frames:frames.length,actions:Object.fromEntries(actions),adjectives:Object.fromEntries(adjectives),levels,...licenses}
 const generated=rows.map(([n,,topic,grade])=>({level:frames[n][1],topic,grade}))
 const publications=[]
 for(const file of (await readdir('content/reviewed')).filter(name=>name.endsWith('.json')).sort()){

@@ -542,7 +542,7 @@
 1	음식	명사	sugar	설탕	ˈʃʊɡɚ		Do you take sugar or cream in your coffee?	커피에 설탕이나 크림을 넣어 드세요?
 1	음식	명사	pepper	후추/고추	ˈpɛpɚ		Add some salt and pepper.	소금과 후추를 조금 넣으세요.
 1	음식/자연	명사	oil	기름/식용유/석유	ɔɪl		Cook the onions in a little oil.	기름을 조금 두르고 양파를 익히세요.
-1	음식	명사	butter	버터	ˈbʌtɚ		I like butter and jam on my toast.	토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
+1	음식	명사	butter	버터	ˈbʌtɚ	[["1","음식","명사","버터","우유로 만들어 빵에 발라 먹는 식품","I like butter and jam on my toast.","토스트에 버터와 잼을 발라 먹는 걸 좋아해요.",""],["3","음식","동사","버터를 바르다/버터를 발라 주다","빵에 풍미를 더하는 동작","Could you butter the toast for me?","토스트에 버터 좀 발라 줄래요?",""]]
 1	음식	명사	honey	꿀	ˈhʌni		I made tea with honey and lemon.	꿀과 레몬을 넣어 차를 만들었어요.
 1	음식	명사	jam	잼	dʒæm		I like butter and jam on my toast.	토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
 1	음식	명사	cream	크림	kɹim		Do you take sugar or cream in your coffee?	커피에 설탕이나 크림을 넣어 드세요?
@@ -7013,3 +7013,16 @@
 3	자연	동사	erupt	분출하다/분화하다/폭발하다	ɪˈɹʌpt		We visited the island years after the volcano erupted.	화산이 분화한 지 몇 년 뒤에 그 섬을 방문했어요.
 3	자연	동사	crawl	기다/기어가다/기어 다니다	kɹɔl		The baby is learning to crawl.	아기가 기는 법을 배우고 있어요.
 3	음식	명사	yolk	노른자/달걀노른자	joʊk		Separate the yolk from the egg white.	노른자와 흰자를 분리하세요.
+1	자연	명사	bunny	토끼/아기 토끼	ˈbʌni		Look at that little bunny in the grass!	풀밭에 있는 저 작은 토끼 좀 봐!	토끼를 귀엽게 이르는 말이에요. 일반적으로는 rabbit이라고 해요.
+2	자연	명사	duckling	새끼 오리/아기 오리/오리 새끼	ˈdʌklɪŋ		The last duckling hurried after its mother.	맨 뒤에 있던 새끼 오리가 어미를 서둘러 따라갔어요.
+2	자연	명사	eggshell	달걀 껍데기/알 껍데기/달걀 껍질/계란 껍데기	ˈɛɡˌʃɛl		I found a piece of eggshell in the bowl.	그릇 안에서 달걀 껍데기 조각을 발견했어요.
+2	취미	명사	sailboat	돛단배/범선/돛을 단 배	ˈseɪlˌboʊt		We watched a sailboat cross the lake.	돛단배 한 척이 호수를 가로지르는 모습을 봤어요.
+2	일상	명사	bubble	거품/비눗방울/방울	ˈbʌbəl	[["2","일상","명사","거품/비눗방울/방울","안에 공기가 든 얇고 둥근 막","A soap bubble landed on my arm.","비눗방울 하나가 팔에 내려앉았어요.",""],["3","음식/자연","동사","보글보글 끓다/거품이 일다/부글거리다","액체가 뜨거워지며 작은 공기 방울이 올라올 때","Stir the soup when it starts to bubble.","수프가 보글보글 끓기 시작하면 저어 주세요.",""]]
+3	일상	동사	lean	기대다/기울이다/비스듬히 서 있다	lin		He leaned against the wall to tie his shoe.	그는 신발 끈을 묶으려고 벽에 기댔어요.	무언가에 몸을 기댈 때는 lean against 뒤에 그 대상을 써요.
+3	자연/취미	부사	underwater	물속에서/수중에서/물속으로	ˈʌndɚˌwɔtɚ	[["3","자연/취미","부사","물속에서/수중에서/물속으로","수면 아래에서 하는 동작을 설명할 때","I can swim underwater.","물속에서 수영할 수 있어요.",""],["3","취미/자연","형용사","수중의/물속의/수중에서 하는","수면 아래에 있는 대상이나 장비를 꾸밀 때","I borrowed an underwater camera.","수중 카메라를 빌렸어요.",""]]
+3	일상	형용사	leaky	물이 새는/새는/누수가 있는	ˈliki		We finally fixed the leaky roof.	드디어 비가 새는 지붕을 고쳤어요.
+3	일상	명사	rim	가장자리/테두리	ɹɪm		There's a small chip on the rim of my cup.	컵 가장자리가 살짝 이가 나갔어요.	컵이나 그릇처럼 둥근 물건의 가장자리를 말해요.
+4	여행	명사	helipad	헬기 착륙장/헬리콥터 착륙장/헬기장	ˈhɛləpæd		The hospital has a helipad on the roof.	그 병원 옥상에는 헬기 착륙장이 있어요.
+4	여행	명사	carousel	수하물 컨베이어/수하물 운반대/짐 찾는 곳의 회전대	ˈkɛɹəˌsɛl	[["4","여행","명사","수하물 컨베이어/수하물 운반대/짐 찾는 곳의 회전대","공항에서 도착한 가방이 돌아 나오는 곳","My bag was the last one on the carousel.","제 가방이 수하물 컨베이어에서 맨 마지막으로 나왔어요.",""],["4","취미/여행","명사","회전목마","말 모양의 좌석이 빙글빙글 도는 놀이 기구","The kids rode the carousel twice.","아이들은 회전목마를 두 번 탔어요.",""]]
+4	자연	명사	bolt	번개 한 줄기/한 줄기의 번개	boʊlt	[["4","자연","명사","번개 한 줄기/한 줄기의 번개","천둥이 치는 날 하늘에서 번쩍이는 빛","A bolt of lightning lit up the sky.","번개 한 줄기가 하늘을 환히 밝혔어요.",""],["4","일상/기술","명사","볼트/고정 나사","너트와 맞물려 다른 부품을 고정하는 금속 막대","I tightened the loose bolt with a wrench.","렌치로 헐거워진 볼트를 조였어요.",""]]
+5	자연	동사	spew	내뿜다/뿜어내다/분출하다	spju		Thick smoke was spewing from the chimney.	굴뚝에서 짙은 연기가 뿜어져 나오고 있었어요.	연기나 용암 등이 세차게 나오는 모습을 나타내요.

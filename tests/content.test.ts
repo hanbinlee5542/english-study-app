@@ -599,6 +599,19 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
    formCandidates(lemma).some(i=>i.en.toLowerCase()===lemma&&i.ko===gloss)
   expect(registered,lemma+' '+gloss).toBe(true)
  }
+ expect(word('Two ducklings are swimming in the pond.','swimming')).toEqual(['수영하다'])
+ expect(word('I see a tennis racquet.','racquet')).toEqual(['라켓'])
+ expect(word('There are two racquets.','racquets')).toEqual(['라켓'])
+ expect(word('A bolt of lightning hits the tower.','bolt')).toEqual(['번개 한 줄기'])
+ expect(word('Tighten the bolt.','bolt')).toEqual(['볼트'])
+ expect(word('A suitcase is on a baggage carousel.','carousel')).toEqual(['수하물 컨베이어'])
+ expect(word('We rode the carousel.','carousel')).toEqual(['회전목마'])
+ expect(word('A chick is coming out of an egg.','egg')).toEqual(['알'])
+ expect(word('I see two white eggs.','eggs')).toEqual(['달걀'])
+ expect(word('The soup is bubbling.','bubbling')).toEqual(['보글보글 끓다'])
+ expect(word('A turtle swims underwater.','underwater')).toEqual(['물속에서'])
+ expect(word('She has an underwater camera.','underwater')).toEqual(['수중의'])
+ expect(word('The glass is full of water.','glass')).toEqual(['유리잔'])
  expect(word('This is a legal term.','legal')).toEqual(['법률의'])
  expect(word('Is it legal to park here?', 'legal')).toEqual(['합법적인'])
  expect(word('She wore an engagement ring.','engagement')).toEqual(['약혼'])
@@ -1130,7 +1143,14 @@ it('C02 reviews word counts, boundaries and dictionary lookup for every added qu
    expect(item.chunks!.length,item.id).toBeGreaterThanOrEqual(3)
    expect(item.literal,item.id).toBe(item.chunks!.map(([,ko])=>ko).join(' / '))
   }
-  for(const line of [item.en,...(item.alt??[])]){
+ }
+ const audit=process.env.DAYLING_CAPTIONS?new Map<string,string[][]>():null
+ for(const item of baseItems.filter(i=>i.id.startsWith('lesson:')||i.picture)){
+  for(const line of new Set([item.en,...(item.alt??[]),...(pictureData(item.picture)?.examples??[])])){
+   if(audit&&item.picture){
+    const links=wordLinks({...item,en:line})
+    audit.set(line,links.map(l=>[l.token,l.item.en,l.item.ko,...(l.choices?.map(i=>i.ko)??[])]))
+   }
    const tokens=tokensOf(line).map(t=>t.toLowerCase())
    const notes=new Set(notation(line).flatMap(note=>note.short.toLowerCase().split(' ')))
    for(let n=0;n<tokens.length;n++){
@@ -1140,6 +1160,10 @@ it('C02 reviews word counts, boundaries and dictionary lookup for every added qu
     if(term&&!notes.has(term)&&!formCandidates(term).length)missing.set(term,item.id)
    }
   }
+ }
+ if(audit){
+  mkdirSync('.local',{recursive:true})
+  writeFileSync('.local/captions.json',JSON.stringify(Object.fromEntries(audit)))
  }
  expect([...missing]).toEqual([])
 })

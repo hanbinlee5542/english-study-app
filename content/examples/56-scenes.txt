@@ -9,3 +9,12 @@ handlebars|I adjusted the handlebars on my bike.|자전거 핸들의 위치를 �
 erupt:erupted|We visited the island years after the volcano erupted.|화산이 분화한 지 몇 년 뒤에 그 섬을 방문했어요.
 crawl|The baby is learning to crawl.|아기가 기는 법을 배우고 있어요.
 yolk|Separate the yolk from the egg white.|노른자와 흰자를 분리하세요.
+bunny|Look at that little bunny in the grass!|풀밭에 있는 저 작은 토끼 좀 봐!|토끼를 귀엽게 이르는 말이에요. 일반적으로는 rabbit이라고 해요.
+duckling|The last duckling hurried after its mother.|맨 뒤에 있던 새끼 오리가 어미를 서둘러 따라갔어요.
+eggshell|I found a piece of eggshell in the bowl.|그릇 안에서 달걀 껍데기 조각을 발견했어요.
+sailboat|We watched a sailboat cross the lake.|돛단배 한 척이 호수를 가로지르는 모습을 봤어요.
+lean:leaned|He leaned against the wall to tie his shoe.|그는 신발 끈을 묶으려고 벽에 기댔어요.|무언가에 몸을 기댈 때는 lean against 뒤에 그 대상을 써요.
+leaky|We finally fixed the leaky roof.|드디어 비가 새는 지붕을 고쳤어요.
+rim|There's a small chip on the rim of my cup.|컵 가장자리가 살짝 이가 나갔어요.|컵이나 그릇처럼 둥근 물건의 가장자리를 말해요.
+helipad|The hospital has a helipad on the roof.|그 병원 옥상에는 헬기 착륙장이 있어요.
+spew:spewing|Thick smoke was spewing from the chimney.|굴뚝에서 짙은 연기가 뿜어져 나오고 있었어요.|연기나 용암 등이 세차게 나오는 모습을 나타내요.

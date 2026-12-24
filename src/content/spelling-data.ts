@@ -32,6 +32,7 @@ export const wordSpellings:Rule[]=[
 // Interchangeable as individual tokens within an expression, and on the headword.
 export const sentenceSpellings:Rule[]=[
  ['inquiry','enquiry'],
+ ['racket','racquet'],
  ['cafe','café'],
  ['email','e-mail'],
  ['wi-fi','WiFi'],
@@ -88,6 +89,7 @@ export const sentenceSpellings:Rule[]=[
 // Match only the same tense or number. These are not additional headwords.
 export const inflectedSpellings:Rule[]=[
  ['inquiries','enquiries'],
+ ['rackets','racquets'],
  ['cafes','cafés'],
  ['emails','e-mails'],
  ['emailed','e-mailed'],

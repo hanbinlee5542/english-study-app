@@ -1285,3 +1285,66 @@ glass|유리잔|the @ is overflowing
 wave|파도|@ are crashing;@ crash against/on
 cover|덮다|panels @ the roof;solar panels @
 back|등|on its @;on my/his/her @ $
+butter|버터|@ and jam;some @;@ on my/the toast
+butter|버터를 바르다|@ toast/bread;@ the/this toast/bread
+bubble|거품|soap/air @;blow/blew @
+bubble|보글보글 끓다|soup is @;starts/begins/started to @
+underwater|물속에서|swim/swims/swimming/swum/swam/dive/dived/goes @;breathe/see @
+underwater|수중의|@ camera/photos/photography/life/world
+carousel|수하물 컨베이어|baggage/luggage @;bags on the @
+carousel|회전목마|ride/rode/riding the @;@ at the fair
+bolt|번개 한 줄기|@ of lightning;lightning @
+bolt|볼트|loose/rusty @;tighten/tightened/remove the @;nuts and @
+# 그림 속 동작, 물건, 자연 현상
+rain|비|the @ is falling;the @ stopped
+snow|눈|@ is falling;the @ melted
+fall|떨어지다|snow/rain is @;@ leaves
+sun|태양|@ is setting/rising/going/shining/bright;@ is melting
+sun|햇볕|in the @ $;in the @ for
+bright|밝은|sun/moon is @;very @ light
+very|매우|@ windy/sunny/rainy/snowy
+set|지다|sun is @;sun @ in the west
+go down|지다|sun is/was @
+shine|빛나다|moon/stars is/are @;sun/moon @ brightly
+fly|날다|butterfly/bird/plane @ $
+book|책|one/two/three/four/five/six/green/blue/red @;@ on the desk
+swim|수영하다|duck/ducks/duckling/ducklings/fish/turtle is/are @;turtle @ underwater;see a turtle @
+bike|자전거|blue/red/green @;a/the @ and/helmet/by;on a/the @ $
+chair|의자|under/underneath a/the @
+fish|물고기|two/three/four @ $;@ are swimming
+show|보여주다|clock @
+across|가로질러|bridge goes @;crawling @;@ a leaf
+branch|나뭇가지|birds on a @;bird is on a @;birds are on a @;sitting on a @
+train|기차|steam @
+egg|달걀|two/three/four white @;two/three/four @ $;@ on a plate;@ are on a
+egg|알|hatching from an @;@ is hatching;chick is coming out of an @
+pot|냄비|@ of soup;@ is on the stove;boiling in a @;boiling in a red @;soup in the @
+charge|충전하다|smartphone is @;@ a/the phone/smartphone
+against|기대어|ladder @ a/the wall;@ a wall
+window|창문|ladder next to the @;ladder is next to the @;ladder is by the @
+leaf|잎|falling @;@ on the ground
+closed|닫힌|eyes @ $
+shell|껍데기|two/three @ and;two/three @ $;breaking out of its @;holding a @
+orange|주황색의|@ tent/suitcase
+water|물|@ is leaking/dripping/overflowing/spilling/flowing
+tap|수도꼭지|from the @ $;@ is leaking/dripping
+crack|금|@ in the screen;screen has a @;@ in the phone screen
+broken|고장 난|a @ phone;screen is @
+phone|전화기|broken @
+glass|유리잔|@ is full;overflowing from the @;edge of the @;spilling out of the @
+burn|타다|candle is @;@ candle
+scale|저울|parcel on a @;package is on a @
+dock|부두|to the @ $;approaching the @;ship by the @
+dock|접안하다|coming in to @
+port|항구|into @ $;into the @ $
+ticket|표|plane/airline @
+down|아래로|flowing @
+smoke|연기|@ is rising;thick/black/white @
+rise|오르다|smoke is @
+wave|파도|@ are/is breaking/crashing/hitting;large/big @;@ in the ocean
+rock|바위|against the @;waves are hitting the @
+strike|치다|lightning is @
+cover|덮다|roof is @ with/in
+earth|지구|orbiting/orbits/around/above the @;around @ $
+around|주위에|@ earth;@ the planet/earth
+hold|잡다|@ a shell

@@ -15,7 +15,7 @@ chopsticks noodle:noodles|Can you eat noodles with chopsticks?|젓가락으로 �
 salt pepper|Add some salt and pepper.|소금과 후추를 조금 넣으세요.
 sugar cream|Do you take sugar or cream in your coffee?|커피에 설탕이나 크림을 넣어 드세요?
 oil onion:onions|Cook the onions in a little oil.|기름을 조금 두르고 양파를 익히세요.
-butter jam toast|I like butter and jam on my toast.|토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
+jam toast|I like butter and jam on my toast.|토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
 honey lemon|I made tea with honey and lemon.|꿀과 레몬을 넣어 차를 만들었어요.
 chocolate sweet|This chocolate is too sweet for me.|이 초콜릿은 제 입맛에는 너무 달아요.
 vegetable:vegetables fresh|Where can I buy fresh vegetables?|신선한 채소를 어디서 살 수 있어요?

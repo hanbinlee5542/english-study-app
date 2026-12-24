@@ -460,3 +460,7 @@ plug plugs plugged plugging
 @noun
 lens lenses
 antenna antennas
+@verb
+lean leans leaned leant leaning
+@degree
+leaky leakier leakiest

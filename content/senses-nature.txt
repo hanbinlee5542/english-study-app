@@ -68,3 +68,13 @@ earth|2|자연|명사|흙/땅/토양|정원에 씨앗을 심을 때|Cover the se
 orbit|3|자연/기술|명사|궤도/공전 궤도|물체가 행성 주위를 돌며 지나는 길|The rocket carried a satellite into orbit.|로켓이 인공위성을 궤도에 올려 보냈어요.
 orbit|3|자연/기술|동사|궤도를 돌다/공전하다/주위를 돌다|위성이 행성을 중심으로 움직이는 동작|The moon orbits Earth.|달은 지구 주위를 돌아요.
 lie|3|일상/여행|동사|놓여 있다/위치하다/자리하다|물건이나 장소가 있는 위치|The keys lie beside the phone.|열쇠는 전화기 옆에 놓여 있어요.
+butter|1|음식|명사|버터|우유로 만들어 빵에 발라 먹는 식품|I like butter and jam on my toast.|토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
+butter|3|음식|동사|버터를 바르다/버터를 발라 주다|빵에 풍미를 더하는 동작|Could you butter the toast for me?|토스트에 버터 좀 발라 줄래요?
+bubble|2|일상|명사|거품/비눗방울/방울|안에 공기가 든 얇고 둥근 막|A soap bubble landed on my arm.|비눗방울 하나가 팔에 내려앉았어요.
+bubble|3|음식/자연|동사|보글보글 끓다/거품이 일다/부글거리다|액체가 뜨거워지며 작은 공기 방울이 올라올 때|Stir the soup when it starts to bubble.|수프가 보글보글 끓기 시작하면 저어 주세요.
+underwater|3|자연/취미|부사|물속에서/수중에서/물속으로|수면 아래에서 하는 동작을 설명할 때|I can swim underwater.|물속에서 수영할 수 있어요.
+underwater|3|취미/자연|형용사|수중의/물속의/수중에서 하는|수면 아래에 있는 대상이나 장비를 꾸밀 때|I borrowed an underwater camera.|수중 카메라를 빌렸어요.
+carousel|4|여행|명사|수하물 컨베이어/수하물 운반대/짐 찾는 곳의 회전대|공항에서 도착한 가방이 돌아 나오는 곳|My bag was the last one on the carousel.|제 가방이 수하물 컨베이어에서 맨 마지막으로 나왔어요.
+carousel|4|취미/여행|명사|회전목마|말 모양의 좌석이 빙글빙글 도는 놀이 기구|The kids rode the carousel twice.|아이들은 회전목마를 두 번 탔어요.
+bolt|4|자연|명사|번개 한 줄기/한 줄기의 번개|천둥이 치는 날 하늘에서 번쩍이는 빛|A bolt of lightning lit up the sky.|번개 한 줄기가 하늘을 환히 밝혔어요.
+bolt|4|일상/기술|명사|볼트/고정 나사|너트와 맞물려 다른 부품을 고정하는 금속 막대|I tightened the loose bolt with a wrench.|렌치로 헐거워진 볼트를 조였어요.

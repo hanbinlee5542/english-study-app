@@ -10,17 +10,32 @@ const expansions: Record<string,string>={
  "here's":'here is',"let's":'let us',"mustn't":'must not',"needn't":'need not',"mightn't":'might not',
  "should've":'should have',"would've":'would have',"could've":'could have',"might've":'might have',"must've":'must have'
 }
-const pastParticiple=/^(?:just |already |never |ever |recently |really )*(?:been|begun|built|broken|bought|brought|chosen|come|done|drawn|driven|drunk|eaten|felt|forgotten|found|given|gone|got|gotten|grown|had|heard|hung|kept|known|left|lost|made|met|paid|proofread|read|rewritten|ridden|said|seen|sent|sewn|shown|sold|spoken|spent|stuck|sung|swept|taken|thought|thrown|told|tried|understood|unwound|won|worn|written|[a-z-]+ed)\b/
+// Look past adverbs, but keep the actual verb. In “we'd really need”
+// the letters -ed belong to the base verb, not a past participle.
+const adverbs=/^(?:(?:just|already|never|ever|recently|really|originally|previously|finally|once|always|often|barely|nearly|almost|only|still|completely|suddenly|accidentally|probably|also|actually|even|quietly|carefully|not|simply|apparently|certainly|long|yet)\s+)+/
+const pastParticiple=/^(?:been|become|begun|bitten|blown|built|broken|bought|brought|caught|chosen|dealt|done|drawn|driven|drunk|eaten|fallen|felt|flown|forgotten|forgiven|found|given|gone|got|gotten|grown|had|heard|held|hung|kept|known|led|left|lost|made|meant|met|paid|proven|rewritten|ridden|risen|said|seen|sent|sewn|shown|sold|slept|spoken|spent|stood|stuck|sung|swum|swept|taken|taught|thought|thrown|told|torn|tried|understood|unwound|won|woken|worn|written|[a-z-]+ed)\b/
+const baseVerb=/^(?:need|feed|bleed|succeed|speed|proceed|exceed|breed|weed|seed|heed)\b/
+const sameForm=/^(?:set|reset|shut|put|run|cut|let|come|read|proofread|hurt|hit|cost|quit|spread|become)\b/
 function expandedForm(value:string,full:string,pronoun:string,part:string,offset:number){
   const after=value.slice(offset+full.length).trimStart()
   if(part==='d'&&/^(i|you|they|he|she|we|it|that|who)$/.test(pronoun)){
-   const prior=/^better\b|^already (?:set|reset|shut|put|run|cut|let|hung)\b/.test(after)||
+   const verb=after.replace(adverbs,'')
+   const prior=/^better\b/.test(after)||
     /\btime $/.test(value.slice(0,offset))&&/^set aside\b/.test(after)||
-    pastParticiple.test(after)&&!/^(read|proofread|need|feed|bleed|succeed|speed|proceed|exceed|come)\b/.test(after)
+    (sameForm.test(verb)?/^(?:already|never|ever|previously|originally|once)\b/.test(after)||/\bif $/.test(value.slice(0,offset)):
+     pastParticiple.test(verb)&&!baseVerb.test(verb))
    return pronoun+(prior?' had':' would')
   }
-  if(part==='s'&&/^(he|she|it|that|there|who|what)$/.test(pronoun)&&/^(?:(?:just|already|never|ever|recently) |(?:been|got|bought|brought|eaten|forgotten|gotten|had|known|met|said|seen|taken|thought|won|written)\b)/.test(after)&&pastParticiple.test(after)){
-   return pronoun+' has'
+  if(part==='s'&&/^(he|she|it|that|there|who|what)$/.test(pronoun)){
+   const verb=after.replace(adverbs,'')
+   const completed=/^(?:been|got|bought|brought|eaten|forgotten|gotten|had|met|said|seen|taken|thought|won|written)\b/.test(verb)||
+    /^gone (?:to|for|out|home|back|away|up|down)\b/.test(verb)||
+    /^known (?!as\b|for\b|to\b|by\b)/.test(verb)
+   // An object distinguishes “she's finished her book” from “she's finished”.
+   const hasObject=/^[a-z-]+ (?:an?|the|some|another|my|your|his|her|its|our|their|this|that|these|those|it|them|me|you|us)\b/.test(verb)
+   const state=/^(?:tired|excited|bored|interested|worried|married|surprised|scared|supposed|known|made|ready|used|closed)\b/.test(verb)
+   if(completed||(pastParticiple.test(verb)||sameForm.test(verb))&&!baseVerb.test(verb)&&
+      (hasObject||verb!==after&&!state&&!/^[a-z-]+ (?:by|as)\b/.test(verb)))return pronoun+' has'
   }
   return expansions[full]??full
 }

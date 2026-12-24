@@ -763,6 +763,12 @@ it('F01, F04 distinguishes auxiliary verbs, city names and possessives',()=>{
  expect(notation("It'll be cold in New York.")).toContainEqual({short:"It'll",long:'It will'})
  expect(notation("It'll be cold in New York.")).toContainEqual({short:'New York',long:'뉴욕'})
  expect(wordLinks({id:'user-xyz',en:'I live in New York.',ko:'',topic:'일상',grade:1,level:4}).some(row=>row.item.en==='new')).toBe(false)
+ const deadlines=baseItems.filter(i=>i.pattern==='office-deadline')
+ expect(deadlines.length).toBeGreaterThan(0)
+ for(const item of deadlines){
+  const short=item.en.replace('we had originally',"we'd originally")
+  expect(notation(short),item.id).toContainEqual({short:"we'd",long:'we had'})
+ }
  for(const item of baseItems.filter(i=>i.pattern==='task-repeat')){
   expect(notation(item.en).find(v=>v.short==="I'd"),item.id).toHaveProperty('long','I had')
  }

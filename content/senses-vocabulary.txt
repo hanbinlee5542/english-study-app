@@ -130,35 +130,35 @@ french|1|학교|명사|프랑스어/불어/프랑스 말|파리에서 일상적�
 french|1|학교/여행|형용사|프랑스의/프랑스식의/프랑스 사람의/프랑스어의|파리가 수도인 나라와 관련된 것을 꾸밀 때|She speaks English with a French accent.|그녀는 프랑스 억양으로 영어를 해요.
 spanish|1|학교|명사|스페인어/서반아어|마드리드와 멕시코시티에서 쓰는 언어|Does your brother speak Spanish?|형은 스페인어를 할 줄 아나요?
 spanish|1|학교/여행|형용사|스페인의/스페인식의/스페인 사람의/스페인어의|마드리드가 수도인 나라와 관련된 것을 꾸밀 때|We had dinner at a Spanish restaurant.|우리는 스페인 음식점에서 저녁을 먹었어요.
-greek|2|학교|명사|그리스어/희랍어|아테네에서 일상적으로 쓰는 언어|She can read ancient Greek.|그녀는 고대 그리스어를 읽을 수 있어요.
-greek|2|학교/여행|형용사|그리스의/그리스식의/그리스 사람의/그리스어의|아테네가 수도인 나라와 관련된 것을 꾸밀 때|The statue shows a Greek god holding a bow.|그 조각상은 활을 든 그리스 신을 묘사해요.
+greek|2|학교|명사|그리스어/희랍어/그리스 말|고대 아테네의 글을 읽을 때 쓰는 언어|She can read ancient Greek.|그녀는 고대 그리스어를 읽을 수 있어요.
+greek|2|학교/여행|형용사|그리스의/그리스식의/그리스 사람의/그리스어의/그리스식/그리스인의/희랍의|아테네가 수도인 나라와 관련된 것을 꾸밀 때|The statue shows a Greek god holding a bow.|그 조각상은 활을 든 그리스 신을 묘사해요.
 dot|1|학교/기술|명사|점/작은 점|지도에 위치를 나타내는 작은 표시|The blue dot shows your position.|파란 점이 현재 위치를 나타내요.
 dot|4|자연|동사|점점이 들어서다/군데군데 있다/곳곳에 흩어져 있다/여기저기 박혀 있다|넓은 풍경 속에서 작은 것들이 띄엄띄엄 보일 때|Small houses dotted the hillside.|작은 집들이 산비탈에 점점이 들어서 있었어요.
 arrow|1|취미|명사|화살|활시위를 당겼다가 놓아 날려 보내는 물체|I learned how to shoot an arrow.|화살을 쏘는 법을 배웠어요.
 arrow|1|기술/여행|명사|화살표/방향 표시|화면이나 표지판에 방향을 나타내는 기호|Click the arrow to open the menu.|메뉴를 열려면 화살표를 클릭하세요.
-site|2|기술|명사|사이트/웹사이트/누리집|인터넷에서 여러 페이지로 구성된 공간|You can search the site by topic.|사이트에서 주제별로 검색할 수 있어요.
-site|2|여행/직장|명사|현장/부지/장소/터|어떤 작업이 진행되거나 건물이 있었던 곳|Wear a helmet at the construction site.|공사 현장에서는 안전모를 쓰세요.
+site|2|기술|명사|사이트/웹사이트/누리집/인터넷 사이트|인터넷에서 여러 페이지로 구성된 공간|You can search the site by topic.|사이트에서 주제별로 검색할 수 있어요.
+site|2|여행/직장|명사|현장/부지/장소/터/건설 현장/공사 현장|어떤 작업이 진행되거나 건물이 있었던 곳|Wear a helmet at the construction site.|공사 현장에서는 안전모를 쓰세요.
 marble|3|기술|명사|대리석|건물이나 가구에 쓰이는 무늬가 있는 돌|The tabletop is a single slab of marble.|탁자 윗면은 통대리석 판 한 장이에요.
 marble|3|취미|명사|구슬/유리구슬|바닥에 굴리며 노는 작은 유리 공|The children played with glass marbles.|아이들이 유리구슬을 가지고 놀았어요.
 span|3|기술/여행|동사|가로지르다/걸쳐 있다/잇다|다리 등이 한쪽 끝에서 다른 끝까지 뻗어 있을 때|A footbridge spans the gorge.|보행자용 다리가 협곡을 가로질러 놓여 있어요.
 span|3|일상|명사|기간/시간/시간의 길이|어떤 일이 시작해서 끝날 때까지가 얼마나 긴지 나타내는 말|We moved twice in the span of a year.|우리는 1년 사이에 두 번 이사했어요.
-gum|2|음식|명사|껌/풍선껌/추잉검|입에서 계속 씹지만 삼키지 않는 간식|Would you like a piece of gum?|껌 하나 드릴까요?
+gum|2|음식|명사|껌/풍선껌/추잉검/씹는 껌|입에서 계속 씹지만 삼키지 않는 간식|Would you like a piece of gum?|껌 하나 드릴까요?
 gum|3|건강|명사|잇몸/치은|치아를 둘러싸고 있는 부드러운 조직|My gums sometimes bleed when I brush my teeth.|이를 닦을 때 가끔 잇몸에서 피가 나요.
-bow|2|취미|명사|인사/절/허리 숙여 하는 인사|공연이 끝나고 무대에서 관객에게 예를 표할 때|The cast took a bow.|출연진이 허리를 숙여 인사했어요.|baʊ
-bow|2|일상|동사|절하다/고개를 숙이다/인사하다/허리를 굽히다|상대에게 예의를 갖춰 몸을 앞으로 기울이는 동작|The dancers bow to the audience.|무용수들이 관객에게 허리를 숙여 인사해요.|baʊ
+bow|2|취미|명사|인사/절/허리 숙여 하는 인사/목례/허리를 숙이는 인사/절하기|공연이 끝나고 무대에서 관객에게 예를 표할 때|The cast took a bow.|출연진이 허리를 숙여 인사했어요.|baʊ
+bow|2|일상|동사|절하다/고개를 숙이다/인사하다/허리를 굽히다/허리를 숙이다/몸을 굽혀 인사하다/고개 숙여 인사하다|상대에게 예의를 갖춰 몸을 앞으로 기울이는 동작|The dancers bow to the audience.|무용수들이 관객에게 허리를 숙여 인사해요.|baʊ
 bow|3|취미|명사|활|화살을 쏘거나 현악기의 줄을 문질러 소리를 내는 도구|He picked up his bow and arrow.|그는 활과 화살을 집어 들었어요.|boʊ
 bow|3|쇼핑|명사|나비매듭/리본 매듭/리본|선물 상자에 띠를 양쪽으로 둥글게 묶어 만든 장식|She tied the ribbon in a bow.|그녀는 리본을 나비매듭으로 묶었어요.|boʊ
 bow|4|여행|명사|뱃머리/선수|배의 앞쪽 끝부분|We stood at the bow of the ship.|우리는 뱃머리에 서 있었어요.|baʊ
-whistle|2|취미|명사|호루라기/호각|심판이 경기 중 신호를 보낼 때 입으로 부는 도구|The referee blew the whistle to stop the game.|심판이 경기를 멈추려고 호루라기를 불었어요.
+whistle|2|취미|명사|호루라기/호각/휘슬|심판이 경기 중 신호를 보낼 때 입으로 부는 도구|The referee blew the whistle to stop the game.|심판이 경기를 멈추려고 호루라기를 불었어요.
 whistle|2|일상|동사|휘파람을 불다/휘파람 불다|입술을 오므리고 가락에 맞춰 소리를 낼 때|Can you whistle this tune?|이 곡을 휘파람으로 불 수 있어요?
 relay|3|취미|명사|계주/릴레이/이어달리기|한 팀이 차례로 구간을 나누어 뛰는 경기|Our team won bronze in the relay.|우리 팀은 계주에서 동메달을 땄어요.
 relay|4|직장|동사|전달하다/전하다/중계하다|다른 사람에게 소식이나 정보를 보내 줄 때|Could you relay the message to her?|그녀에게 이 메시지를 전해 줄 수 있나요?
 soul|3|감정|명사|영혼/혼/정신|사람의 몸과 구분되는 내면의 존재|Music is good for the soul.|음악은 영혼에 좋아요.
 soul|3|취미|명사|소울/소울 음악/솔 음악|강한 리듬과 감정 표현이 특징인 대중음악 장르|He grew up listening to soul music.|그는 소울 음악을 들으며 자랐어요.
-rap|2|취미|명사|랩/랩 음악|박자에 맞춰 말하듯이 가사를 전하는 음악|My brother listens to rap on the bus.|남동생은 버스에서 랩을 들어요.
+rap|2|취미|명사|랩/랩 음악/랩 뮤직|박자에 맞춰 말하듯이 가사를 전하는 음악|My brother listens to rap on the bus.|남동생은 버스에서 랩을 들어요.
 rap|3|취미|동사|랩을 하다/랩하다|반주에 맞춰 가사를 말하듯 표현하는 동작|She can rap in two languages.|그녀는 두 언어로 랩을 할 수 있어요.
-solo|2|취미|명사|독주/독창/독무/솔로|여럿이 함께하는 공연 중 한 사람이 맡는 부분|My favorite part was the guitar solo.|제가 가장 좋아한 부분은 기타 독주였어요.
-solo|2|취미|형용사|단독의/혼자 하는/솔로의|다른 사람과 함께하지 않는 공연이나 활동을 꾸밀 때|This is her first solo album.|이것은 그녀의 첫 솔로 앨범이에요.
+solo|2|취미|명사|독주/독창/독무/솔로/독주곡/독창곡/개인 공연|여럿이 함께하는 공연 중 한 사람이 맡는 부분|My favorite part was the guitar solo.|제가 가장 좋아한 부분은 기타 독주였어요.
+solo|2|취미|형용사|단독의/혼자 하는/솔로의/단독/개인의/혼자서 하는|다른 사람과 함께하지 않는 공연이나 활동을 꾸밀 때|This is her first solo album.|이것은 그녀의 첫 솔로 앨범이에요.
 solo|3|여행|부사|혼자서/혼자/단독으로|동행 없이 여행하는 방식|Have you ever traveled solo?|혼자 여행해 본 적 있어요?
 bass|3|취미|명사|베이스/베이스 기타/저음 악기|밴드에서 낮은 음역을 담당하는 악기|She plays bass in a jazz band.|그녀는 재즈 밴드에서 베이스를 연주해요.|beɪs
 bass|3|취미|명사|저음/저음부/베이스음|스피커의 음향을 조절할 때 낮게 울리는 소리|Could you turn down the bass?|저음을 좀 줄여 줄래요?|beɪs
@@ -173,25 +173,25 @@ verse|3|취미|명사|절/노래의 절|노래에서 후렴이 나오기 전에 
 verse|4|취미/학교|명사|운문/시/시구|산문과 구별되는 글의 형식|The entire play is written in verse.|그 연극은 전체가 운문으로 쓰였어요.
 gig|3|취미|명사|공연/연주회/무대|밴드가 관객 앞에서 연주하는 일정|Our band has a gig on Saturday.|우리 밴드는 토요일에 공연이 있어요.
 gig|3|직장|명사|단기 일자리/일거리/단기 일/임시 일자리|짧은 기간만 맡아 하는 일|I got a weekend gig at a cafe.|카페에서 주말에 일할 자리를 구했어요.
-booth|2|취미/여행|명사|부스/매표소/가판대/판매대|직원이 안에서 표나 물건을 파는 작은 공간|You can buy tickets at the booth by the gate.|입구 옆 매표소에서 표를 살 수 있어요.
+booth|2|취미/여행|명사|부스/매표소/가판대/판매대/표 파는 곳|직원이 안에서 표나 물건을 파는 작은 공간|You can buy tickets at the booth by the gate.|입구 옆 매표소에서 표를 살 수 있어요.
 booth|3|음식|명사|칸막이 좌석/칸막이 자리/등받이가 높은 붙박이 좌석|식당에서 테이블 양쪽에 긴 의자가 마주 보는 자리|Can we sit in a booth by the window?|창가에 있는 칸막이 자리에 앉아도 될까요?
-hum|2|취미|동사|흥얼거리다/콧노래를 부르다|가사를 부르지 않고 입을 다문 채 곡조를 따라 하는 동작|Can you hum the tune for me?|그 곡조를 한번 흥얼거려 줄래요?
+hum|2|취미|동사|흥얼거리다/콧노래를 부르다/흥얼대다/콧노래를 흥얼거리다|가사를 부르지 않고 입을 다문 채 곡조를 따라 하는 동작|Can you hum the tune for me?|그 곡조를 한번 흥얼거려 줄래요?
 hum|3|일상|명사|윙윙거리는 소리/낮은 진동음/웅웅거리는 소리|냉장고나 기계에서 조용히 계속 나는 소리|I can hear the hum of the fridge.|냉장고가 웅웅거리는 소리가 들려요.
 spotlight|3|취미|명사|집중 조명/스포트라이트|무대의 한 사람에게만 비추는 밝은 빛|A spotlight followed the dancer.|무용수를 따라 조명이 움직였어요.
 spotlight|3|사회|명사|주목/관심/세간의 이목|여러 사람의 시선이 한 사람에게 쏠릴 때|She prefers to stay out of the spotlight.|그녀는 남들의 주목을 피하는 편이에요.
 juggle|3|취미|동사|저글링하다/여러 물건을 번갈아 던지고 받다|공 세 개를 떨어뜨리지 않고 손으로 계속 돌리는 묘기|Can you juggle three balls?|공 세 개로 저글링을 할 수 있어요?
 juggle|4|직장/일상|동사|여러 일을 동시에 해내다/병행하다/동시에 처리하다|여러 가지 책임에 시간을 나눠 쓰는 상황|It's hard to juggle work and school.|일과 학업을 병행하기가 어려워요.
-makeup|2|일상/취미|명사|화장/화장품/분장/메이크업|얼굴을 꾸미거나 배역에 맞게 바꾸는 일|She put on her makeup before the show.|그녀는 공연 전에 화장을 했어요.
+makeup|2|일상/취미|명사|화장/화장품/분장/메이크업/화장하기/메이크업 제품|얼굴을 꾸미거나 배역에 맞게 바꾸는 일|She put on her makeup before the show.|그녀는 공연 전에 화장을 했어요.
 makeup|4|사회|명사|구성/구성 요소/구성 비율|한 집단이 어떤 사람들로 이루어져 있는지 나타낼 때|The makeup of the team has changed.|팀 구성이 달라졌어요.
-animated|2|취미|형용사|애니메이션으로 만든/만화로 만든/애니메이션의|그림이나 모형이 움직이게 만든 영상 작품|My kids love animated movies.|우리 아이들은 애니메이션 영화를 좋아해요.
+animated|2|취미|형용사|애니메이션으로 만든/만화로 만든/애니메이션의/애니메이션으로 제작된/만화 영화의/애니메이션으로 된|그림이나 모형이 움직이게 만든 영상 작품|My kids love animated movies.|우리 아이들은 애니메이션 영화를 좋아해요.
 animated|3|감정/일상|형용사|활기찬/생기 있는/열띤/활발한|대화에 열심히 참여해 표정과 움직임이 풍부할 때|They had an animated discussion about the film.|그들은 그 영화에 대해 열띤 토론을 했어요.
-trailer|2|취미|명사|예고편/영화 예고편|개봉 전에 작품을 짧게 소개하는 영상|Have you seen the trailer for the new movie?|새 영화 예고편 봤어요?
+trailer|2|취미|명사|예고편/영화 예고편/트레일러/영화 광고 영상|개봉 전에 작품을 짧게 소개하는 영상|Have you seen the trailer for the new movie?|새 영화 예고편 봤어요?
 trailer|3|여행|명사|트레일러/견인식 차량/짐칸 차량|자동차에 연결해 뒤에 끌고 다니는 운송 수단|We pulled a small trailer behind the car.|우리는 차 뒤에 작은 트레일러를 달고 끌고 갔어요.
 rating|3|취미/쇼핑|명사|평점/평가 점수/평가|이용자들이 별 개수로 매기는 점수|The hotel has a high rating.|그 호텔은 평점이 높아요.
 rating|3|취미|명사|시청률|방송을 보는 사람이 얼마나 많은지 나타내는 수치|The show's ratings went up last week.|지난주에 그 프로그램의 시청률이 올랐어요.
-shot|2|취미|명사|사진/장면/촬영 장면/한 컷|카메라로 담은 하나의 화면|I got a great shot of the bridge.|다리 사진을 정말 잘 찍었어요.
-shot|2|취미|명사|슛/슈팅/한 번 던지기|농구 경기에서 골대를 향해 공을 보내는 동작|She missed the last shot of the game.|그녀는 경기 마지막 슛을 놓쳤어요.
-shot|2|건강|명사|주사/예방 주사/예방 접종|병원에서 팔에 약물을 맞는 상황|I got a flu shot yesterday.|어제 독감 예방 주사를 맞았어요.
+shot|2|취미|명사|사진/장면/촬영 장면/한 컷/사진 한 장/촬영/한 장면|카메라로 담은 하나의 화면|I got a great shot of the bridge.|다리 사진을 정말 잘 찍었어요.
+shot|2|취미|명사|슛/슈팅/한 번 던지기|농구 경기에서 골대를 향해 공을 보내는 동작|She missed the last shot of the game.|그녀는 경기의 마지막 슛을 성공시키지 못했어요.
+shot|2|건강|명사|주사/예방 주사/예방 접종/주사 한 대/백신 주사|병원에서 팔에 약물을 맞는 상황|I got a flu shot yesterday.|어제 독감 예방 주사를 맞았어요.
 shot|3|일상|명사|시도/한번 해 보기/기회|처음 하는 일에 도전해 보라는 말에서 쓰는 명사|Why not give it a shot?|한번 해 보는 건 어때요?
 classic|3|취미|명사|고전/명작/걸작|오랫동안 가치를 인정받는 작품|That movie is a comedy classic.|그 영화는 코미디의 고전이에요.
 classic|3|일상|형용사|전형적인/대표적인/아주 좋은|어떤 특징을 잘 보여 주는 사례를 설명할 때|This is a classic example of teamwork.|이것은 팀워크를 보여 주는 대표적인 예예요.
@@ -239,7 +239,7 @@ stroke|3|취미|명사|영법/수영 동작/헤엄치는 방법|수영할 때 �
 stroke|3|취미|명사|획/붓질/한 획|글씨나 그림에서 한 번 그은 선|She drew the bird with a single stroke.|그녀는 한 획으로 새를 그렸어요.
 substitute|2|취미|명사|교체 선수/후보 선수/대체 선수/교체 투입 선수/교체 요원|경기 중 다른 선수를 대신해 투입되는 사람|He came on as a substitute.|그는 교체 선수로 들어갔어요.
 tackle|3|일상/직장|동사|해결하려고 노력하다/다루다/해결에 나서다/대처하다|어려운 문제나 과제에 적극적으로 접근하는 동작|How should we tackle this problem?|이 문제를 어떻게 풀어 나가야 할까요?
-shuffle|2|취미|동사|섞다/뒤섞다/카드를 섞다|게임을 시작하기 전에 카드 순서를 무작위로 바꿀 때|Can you shuffle the cards?|카드를 섞어 주실래요?
+shuffle|2|취미|동사|섞다/뒤섞다/카드를 섞다/카드를 뒤섞다/마구 섞다|게임을 시작하기 전에 카드 순서를 무작위로 바꿀 때|Can you shuffle the cards?|카드를 섞어 주실래요?
 tie|2|취미|명사|무승부/동점/비김|두 팀이 경기를 같은 점수로 끝낸 결과|The game ended in a tie.|경기는 무승부로 끝났어요.
 tie|3|취미|동사|동점을 만들다/비기다/동점이 되다|한쪽이 득점해 점수가 같아진 상황|We tied the game in the last minute.|우리는 마지막 1분에 동점을 만들었어요.
 pass|1|취미|동사|패스하다/건네다/넘겨주다/전달하다|공이나 배턴을 다른 선수에게 줄 때|Please pass the ball to me.|저한테 공을 넘겨 주세요.
@@ -265,7 +265,7 @@ offense|3|취미|명사|공격/공격진/공격팀|공을 소유하고 득점을
 mixed|3|감정|형용사|복잡한/복합적인/뒤섞인|서로 다른 감정이 동시에 들 때|I have mixed feelings about leaving home.|집을 떠나려니 기분이 복잡해요.
 living|3|자연|형용사|살아 있는|생물이 현재 생명을 유지하는 상태|The class made a list of living things in the pond.|우리 반은 연못에 사는 생물 목록을 만들었어요.
 title|2|취미|명사|제목/표제/작품명|책이나 영화의 이름|I remember the story but not the title.|줄거리는 기억나는데 제목은 생각이 안 나요.
-sales|2|직장|명사|매출/판매액/판매량|회사가 상품을 팔아 올린 금액이나 수량|Our sales went up in May.|5월에 우리 매출이 올랐어요.
+sales|2|직장|명사|매출/판매액/판매량/매출액/판매 실적/매상/매출량|회사가 상품을 팔아 올린 금액이나 수량|Our sales went up in May.|5월에 우리 매출이 올랐어요.
 side|2|음식|명사|곁들임 요리/사이드 메뉴/반찬/사이드 디시/곁들임 음식/곁들여 먹는 음식|식당에서 주된 음식에 추가로 주문하는 한 접시|Can I get a side of rice?|밥도 함께 주문할 수 있을까요?
 pot|2|음식|명사|주전자/한 주전자/차 주전자|여러 잔 분량의 차나 커피를 담는 그릇|We shared a pot of tea.|우리는 차 한 주전자를 나눠 마셨어요.
 contact|2|기술/일상|명사|연락처/연락처 정보/연락할 사람|휴대폰에 저장하는 사람의 전화번호나 이메일 주소|I'll add you as a contact on my phone.|휴대폰 연락처에 추가할게요.
@@ -275,7 +275,7 @@ transfer|3|여행|명사|이동 서비스/교통편/차량 서비스/공항 이�
 public|3|사회|형용사|대중의/국민의/일반인의/시민의|사회 구성원들이 가진 의견이나 믿음을 설명할 때|The mistake damaged public trust in the bank.|그 실수로 은행에 대한 대중의 신뢰가 떨어졌어요.
 collection|2|일상/사회|명사|수거/거두어 감/회수|집이나 건물 앞에서 쓰레기 등을 가져가는 일|Garbage collection is on Mondays.|쓰레기 수거일은 월요일이에요.
 ring|2|일상|명사|고리/둥근 자국/원형/링|가운데 구멍이 나 있거나 둥근 모양의 물건|The keys hang on a metal ring.|열쇠는 금속 고리에 걸려 있어요.
-sales|2|직장|명사|영업/판매 업무/판매 부서|회사에서 고객에게 상품이나 서비스를 파는 직무|My brother works in sales.|제 남동생은 영업 일을 해요.
+sales|2|직장|명사|영업/판매 업무/판매 부서/영업직/영업 부서/판매직/영업 업무/영업부|회사에서 고객에게 상품이나 서비스를 파는 직무|My brother works in sales.|제 남동생은 영업 일을 해요.
 mixed|2|음식/일상|형용사|여러 가지가 섞인/혼합된/모둠의/다양한 종류의/섞인/혼합한/여러 가지가 혼합된/모둠|종류가 다른 견과류를 한 봉지에 담은 상태|We shared a bag of mixed nuts.|우리는 모둠 견과류 한 봉지를 나눠 먹었어요.
 living|2|일상|명사|생계/생활/생활비/밥벌이/생활 수단/생계 수단|매일 필요한 비용을 일해서 충당하는 상황|What do you do for a living?|무슨 일을 하세요?
 title|3|직장|명사|직함/직책/직위|명함에 적힌 회사 내 역할이나 지위|What's your job title?|직함이 어떻게 되세요?
@@ -290,7 +290,7 @@ peel|3|음식|동사|껍질을 벗기다|사과나 감자의 겉을 제거하는
 roll|3|음식/자연|동사|굴리다/굴려서 만들다|반죽을 손으로 동그랗게 만들 때|Roll the dough into small balls.|반죽을 굴려 작은 공 모양으로 만들어요.
 chill|4|건강|명사|오한|감기에 걸려 몸이 갑자기 으슬으슬할 때|I had a fever and chills last night.|어젯밤에 열이 나고 오한이 들었어요.
 rare|3|자연|형용사|희귀한/드문|4월에는 눈이 좀처럼 안 온다는 말|It's rare to see snow here in April.|이곳에서 4월에 눈을 보기는 드물어요.
-refill|2|음식|명사|리필/한 번 더 채워 주는 양/다시 채우기|다 마신 커피를 한 잔 더 부탁하는 상황|Could I get a refill on my coffee?|커피 좀 더 주시겠어요?
+refill|2|음식|명사|리필/한 번 더 채워 주는 양/다시 채우기/다시 채운 음료/추가 한 잔/다시 채움|다 마신 커피를 한 잔 더 부탁하는 상황|Could I get a refill on my coffee?|커피 좀 더 주시겠어요?
 core|3|음식|명사|과일의 심/심/씨가 든 가운데 부분|사과에서 씨가 들어 있어 도려내는 부분|Cut the core out of the apple.|사과의 심을 도려내세요.
 table|2|학교/직장/기술|명사|표/도표/일람표|행과 열에 숫자나 글자를 정리한 자료|The table shows our monthly sales.|표에 우리 월별 매출이 나와요.
 drink|1|음식|명사|음료/마실 것/음료수/마실 거리|주문한 메뉴에 커피나 주스가 포함되는지 물을 때|Does the meal come with a drink?|식사에 음료가 포함되나요?
@@ -306,11 +306,11 @@ roll|2|자연/일상|동사|구르다/굴러가다/굴러 떨어지다|공이 �
 chill|3|음식|동사|차갑게 식히다/차게 하다/냉장하다/차게 식히다|먹기 전에 음료나 디저트를 냉장고에 넣어 둘 때|Chill the dessert for an hour before serving.|디저트는 내기 전에 한 시간 동안 차갑게 식혀 주세요.
 rare|3|음식|형용사|살짝 익힌/레어로 구운/덜 익힌/레어|스테이크 안쪽이 빨갛게 남도록 주문할 때|I'd like my steak rare, please.|제 스테이크는 레어로 해 주세요.
 hot|2|음식|형용사|매운/얼얼한/매콤한|고추가 들어가 입안이 얼얼할 정도인 맛|This chili pepper is really hot.|이 고추는 정말 매워요.
-refill|2|음식|동사|다시 채우다/리필하다/한 번 더 채우다|비운 잔에 음료를 한 번 더 부어 달라고 할 때|Could you refill my water glass?|제 물잔을 다시 채워 주시겠어요?|ˌɹiˈfɪl
+refill|2|음식|동사|다시 채우다/리필하다/한 번 더 채우다/다시 채워 주다|비운 잔에 음료를 한 번 더 부어 달라고 할 때|Could you refill my water glass?|제 물잔을 다시 채워 주시겠어요?|ˌɹiˈfɪl
 core|3|학교/일상/직장|명사|핵심/중심/핵심부|여러 쟁점 중에서 가장 중요한 부분|Trust is at the core of our work.|신뢰가 우리 업무의 핵심이에요.
 pepper|1|음식|명사|후추/후춧가루/후추 가루|소금과 함께 뿌리는 작은 알갱이의 향신료|Add some salt and pepper.|소금과 후추를 조금 넣으세요.
 pepper|2|음식|명사|고추/고추 열매/피망/파프리카|빨간색이나 초록색의 길쭉하거나 통통한 채소|I sliced a green pepper for the salad.|샐러드에 넣을 초록 피망을 하나 썰었어요.
-shave|2|일상|동사|면도하다/수염을 깎다/털을 깎다|외출 전에 턱이나 볼을 매끈하게 다듬을 때|I shave every morning before work.|저는 출근하기 전에 매일 아침 면도해요.
+shave|2|일상|동사|면도하다/수염을 깎다/털을 깎다/수염을 밀다|외출 전에 턱이나 볼을 매끈하게 다듬을 때|I shave every morning before work.|저는 출근하기 전에 매일 아침 면도해요.
 shave|4|음식|동사|얇게 저미다/얇게 깎다/저미다|치즈나 버섯을 얇은 조각으로 썰 때|Shave a little cheese over the pasta.|파스타 위에 치즈를 조금 얇게 저며 올리세요.
 heat|2|음식|명사|불/화력/불의 세기/열/불 세기|요리할 때 가스레인지의 세기를 조절하는 상황|Reduce the heat and stir the sauce.|불을 줄이고 소스를 저으세요.
 can|4|음식|동사|통조림으로 만들다/통조림에 넣다/통조림으로 보존하다|과일이나 채소를 가공해 금속 용기에 밀봉하는 작업|They can the peaches at a nearby factory.|근처 공장에서 복숭아를 통조림으로 만들어요.
@@ -356,8 +356,8 @@ manual|1|기술|명사|설명서/안내서/매뉴얼/사용 설명서|장치를 
 occupancy|4|사회|명사|입주/점유/거주|이사를 마치고 아파트에 들어가 살기 시작할 때|The apartment will be ready for occupancy in May.|이 아파트는 5월에 입주할 수 있을 거예요.
 single|2|일상|형용사|하나의/단 하나의/한 개의/단 한 개의|자리 한 개도 남아 있지 않은 상황|There wasn't a single empty seat.|빈자리가 하나도 없었어요.
 announcement|3|사회|명사|발표/공지/공표|조직에서 새로운 결정을 공식적으로 공개한 일|The company made an announcement about the new store.|회사가 새 매장에 관해 발표했어요.
-viewpoint|2|여행|명사|전망대/전망 지점/전망이 좋은 곳|높은 곳에서 도시 전체가 내려다보이는 자리|You can see the entire bay from this viewpoint.|이 전망대에서는 만 전체가 보여요.
-attraction|2|여행|명사|명소/관광 명소/볼거리/관광지|여행지에서 구경하러 가는 곳|The castle is the town's main attraction.|성은 이 마을을 대표하는 명소예요.
+viewpoint|2|여행|명사|전망대/전망 지점/전망이 좋은 곳/경치를 볼 수 있는 곳/전망이 좋은 지점|높은 곳에서 도시 전체가 내려다보이는 자리|You can see the entire bay from this viewpoint.|이 전망대에서 만 전체를 한눈에 볼 수 있어요.
+attraction|2|여행|명사|명소/관광 명소/볼거리/관광지/관광 명물|여행지에서 구경하러 가는 곳|The castle is the town's main attraction.|성은 이 마을을 대표하는 명소예요.
 steer|2|여행|동사|조종하다/방향을 틀다/운전하다/방향을 잡다/핸들을 돌리다/방향을 조절하다/조향하다/몰다|차나 배를 원하는 쪽으로 움직일 때|She taught me how to steer the boat.|그녀는 나에게 배를 조종하는 방법을 가르쳐 줬어요.
 upgrade|3|여행/기술|동사|등급을 올리다/업그레이드하다/성능을 높이다/상향하다|일반석을 비즈니스석으로 바꾸려고 할 때|How much would it cost to upgrade my seat?|좌석 등급을 올리려면 비용이 얼마나 들까요?|ʌpˈɡɹeɪd
 standard|2|여행/쇼핑|형용사|일반적인/기본의/표준의/보통의/일반의/표준적인/보통/표준|호텔의 가장 기본적인 등급을 고를 때|A standard room comes with one bed.|일반 객실에는 침대가 하나 있어요.

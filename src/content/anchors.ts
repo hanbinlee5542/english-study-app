@@ -26,6 +26,11 @@ export function expressionAt(words:string[],index:number):Match|undefined{
  const adjacent=adjacentExpression(words,index)
  // In "look up at the stars", up indicates the direction of the gaze.
  if(adjacent?.entry.en==='look up'&&words[index+adjacent.parts.length]==='at')return
+ // In “this photo was taken on my birthday” the day is not the
+ // object of “take on”. Keep the passive and its date separate.
+ if(adjacent?.entry.en==='take on'&&words[index]==='taken'&&
+  ['was','were','is','are','been'].includes(words[index-1])&&
+  words.slice(Math.max(0,index-5),index-1).some(w=>['photo','photos','picture','pictures','shot','shots'].includes(w)))return
  // “Deactivate my account for a month” has a noun and a duration.
  // “These fees account for a third of the bill” has a verb.
  if(adjacent?.entry.en==='account for'&&['my','your','his','her','our','their','an','the','this'].includes(words[index-1]))return

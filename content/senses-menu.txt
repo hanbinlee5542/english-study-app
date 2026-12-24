@@ -1,7 +1,7 @@
 brew|2|음식|명사|우려낸 음료/양조한 음료/내린 커피/커피/브루|카페에서 찬물로 만든 메뉴를 주문할 때|I'd like a large cold brew.|콜드브루 큰 사이즈로 주세요.
 brew|3|음식|동사|우리다/내리다/끓이다/양조하다|커피나 차를 준비할 때|I'll brew some coffee while we wait.|기다리는 동안 제가 커피를 좀 내릴게요.
 punch|2|음식|명사|과일 펀치/펀치/과일 화채 음료/과일 음료/과일 섞은 음료|여러 과즙을 섞어 파티에서 마실 때|Would you like a glass of fruit punch?|과일 펀치 한 잔 드릴까요?
-punch|3|취미|명사|주먹질/주먹으로 치기/펀치|권투 경기에서 선수의 주먹 동작|The boxer blocked the first punch.|권투 선수가 첫 번째 주먹 공격을 막았어요.
+punch|3|취미|명사|주먹질/주먹으로 치기/펀치|권투 경기에서 선수의 주먹 동작|The boxer blocked the first punch.|권투 선수가 첫 펀치를 막아 냈어요.
 punch|3|일상/직장|동사|구멍을 뚫다/뚫다|바인더에 넣을 종이를 준비할 때|Can you punch two holes in this sheet?|이 종이에 구멍 두 개를 뚫어 줄래요?
 punch|3|취미|동사|주먹으로 치다/주먹을 날리다|권투 연습 동작을 묘사할 때|She punched the bag twice.|그녀는 샌드백을 주먹으로 두 번 쳤어요.
 platter|2|음식/쇼핑|명사|큰 접시/넓은 접시/쟁반/대형 접시|많은 양의 음식을 담는 그릇|He carried the sandwiches on a large platter.|그는 큰 접시에 샌드위치를 담아 날랐어요.

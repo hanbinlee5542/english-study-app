@@ -47,16 +47,16 @@ dart 쏜살같이 움직이다/쏜살같이 달려가다/휙 움직이다;rustle
 @1 학교 명사
 plus 더하기/더하기 기호/플러스;minus 빼기/빼기 기호/마이너스;French 프랑스어;Spanish 스페인어;ink 잉크;dot 점/작은 점;arrow 화살/화살표;bookshop 서점
 @2 학교 명사
-syllable 음절;magnet 자석;Greek 그리스어;spaceship 우주선
+syllable 음절/소리마디;magnet 자석/마그넷;Greek 그리스어;spaceship 우주선/우주 비행선
 @3 학교 명사
 braille 점자;paperback 페이퍼백/종이 표지 책/문고본;hardcover 양장본/딱딱한 표지의 책;cue 신호/단서/힌트
 @2 학교 형용사
-alphabetical 알파벳순의/알파벳 순서의;Roman 로마의/고대 로마의
+alphabetical 알파벳순의/알파벳 순서의/알파벳순/알파벳 순서대로/알파벳 순으로 된;Roman 로마의/고대 로마의/로마식의/로마 사람의
 @3 학교 형용사
 color-coded 색으로 구분한/색상별로 표시한/색깔로 분류한
 # 일과 기술
 @2 기술 명사
-site 사이트/웹사이트/누리집;tech 기술/테크/과학 기술
+site 사이트/웹사이트/누리집;tech 기술/테크/과학 기술/기술 분야
 @3 기술 명사
 roller 롤러/회전통;carpentry 목공/목공 일/목공 기술;marble 대리석
 @4 기술 명사
@@ -68,16 +68,16 @@ stainless 녹슬지 않는/얼룩이 지지 않는
 @3 직장 동사
 found 설립하다/창립하다/세우다
 @2 쇼핑 형용사
-same-day 당일의/같은 날의;first-time 처음인/처음 하는/첫
+same-day 당일의/같은 날의/당일/같은 날/당일에 처리되는;first-time 처음인/처음 하는/첫/처음으로 하는/첫 번째의/생애 처음인/처음 해 보는
 @4 사회 명사
 sermon 설교/설교 말씀
 # 식사와 건강
 @2 음식 명사
-popcorn 팝콘;alcohol 술/알코올/주류
+popcorn 팝콘;alcohol 술/알코올/주류/알콜
 @3 음식 명사
 custard 커스터드/커스터드 크림;cob 옥수수 속대/옥수수 대
 @2 음식 동사
-flip 뒤집다/뒤집히다
+flip 뒤집다/뒤집히다/홱 뒤집다/뒤집어 놓다
 @3 음식 동사
 sift 체로 치다/체에 거르다/체에 내리다;dine 식사하다/저녁 식사를 하다
 @2 건강 명사
@@ -86,11 +86,11 @@ gum 껌
 facial 얼굴의/안면의
 # 운동과 예술
 @2 취미 명사
-bow 인사/절/허리 숙여 하는 인사;whistle 호루라기/호각;teammate 팀 동료/같은 팀 선수;boxer 권투 선수/복서;drummer 드럼 연주자/드러머;climber 등반가/등산가
+bow 인사/절/허리 숙여 하는 인사;whistle 호루라기/호각;teammate 팀 동료/같은 팀 선수/팀원/같은 팀 동료/팀메이트;boxer 권투 선수/복서/복싱 선수;drummer 드럼 연주자/드러머/드럼 치는 사람;climber 등반가/등산가/등산객/등반하는 사람/클라이머
 @3 취미 명사
 relay 계주/릴레이;fastball 직구/빠른 공/패스트볼
 @2 취미 형용사
-black-and-white 흑백의/흑백인
+black-and-white 흑백의/흑백인/흑백/검정과 흰색의
 @2 취미 명사
 tune 곡조/가락/선율/곡/멜로디
 @3 일상 전치사

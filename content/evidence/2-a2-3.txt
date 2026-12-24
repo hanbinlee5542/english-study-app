@@ -213,7 +213,7 @@ base-argue|주장하다|vXJdT5HUGHH3coPW
 base-argue|다투다|3W7l8sT0IqAFxXOi
 base-connect|연결하다|RFwyMWlEWq5hjBhv
 base-natural|자연스러운|IJOZM0kVpGn9smle
-base-standard|일반적인|KeWawt0c54iXOLF3
+base-standard|일반적인|InJ4ZsCPDlWgygji
 base-valid|유효한|lvrnysH8AN0u6nhS
 base-job|일자리|pAuIyNMcMukK-lyf
 base-email|이메일을 보내다|LXAbAb0rWbVUNFiN

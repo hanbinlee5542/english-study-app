@@ -302,7 +302,7 @@ base-mango|망고|vaenr6ZLRHvpbi-T
 base-milkshake|밀크셰이크|8yRjMcjp2MuGgoIk
 base-donut|도넛|v-j2LnqPRe3sFhmI
 base-swing|흔들다|3oanZ3qbuVCIqfSg
-base-slide|미끄러지다|jdfPU_-mO71hqy0S
+base-slide|미끄러지다|dqub9aZrAoxSMO5C
 base-shoot|쏘다|VJ4jp1emF3YYxteS
 base-spin|빙빙 돌다|5JXqHfxUBACntRjP
 base-latte|라테|IX5Bc-JYYEtx-Bua
@@ -476,7 +476,7 @@ base-dot|점|4ahCAG95yiC37vU4
 base-arrow|화살|gAtE0EFkfaDg1BHr
 base-arrow|화살표|W2QrK49Od-gpSDUI
 base-bookshop|서점|xtyId482AzpAILHP
-base-dancer|무용수|RVuAZuvFI-QnMPJr
+base-dancer|무용수|YSisaKLVX7eaD9k4
 base-handball|핸드볼|ggXIkV7zS7Kp9J7P
 base-rugby|럭비|PEsKJZx-3ap6UT1q
 base-boxing|권투|YEeqzn6hRVqOa2bn
@@ -485,7 +485,7 @@ base-taekwondo|태권도|WaCCPcsmYVbWYZW5
 base-judo|유도|r_0A2mWvf9SP5Bq_
 base-climbing|등반|_eE3qEC6vA8oSL2O
 base-skier|스키를 타는 사람|HlFN8FvGTLBw0xW7
-base-skater|스케이트를 타는 사람|F2kUcuZUE0uRAFog
+base-skater|스케이트를 타는 사람|B4J3vigysa4V51Li
 base-surfer|서핑하는 사람|-Vu3j2adVtjxX2J7
 base-jogger|조깅하는 사람|q1y-DUalqr6yttoq
 base-golfer|골프 치는 사람|yNICm0XxTQUQOVIT

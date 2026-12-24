@@ -41,7 +41,7 @@ skater|The skater moved across the ice.|스케이트 선수가 빙판 위를 가
 surfer|The surfer waited for a bigger wave.|서퍼는 더 큰 파도를 기다렸어요.
 jogger|A jogger stopped to help me.|조깅하던 사람이 멈춰서 저를 도와주었어요.
 golfer|The golfer lost his ball in the trees.|골프를 치던 남자는 나무 사이에서 공을 잃어버렸어요.
-goalkeeper|Our goalkeeper saved two shots.|우리 골키퍼가 슛 두 개를 막았어요.
+goalkeeper|Our goalkeeper saved two shots.|우리 팀 골키퍼가 슛을 두 번 막아 냈어요.
 goalie|Who's playing goalie today?|오늘은 누가 골키퍼를 맡아요?|goalkeeper를 편하게 부르는 말이에요.
 defender|The defender blocked the shot.|수비수가 슛을 막았어요.
 striker|The striker scored twice in the second half.|공격수는 후반에 두 골을 넣었어요.
@@ -52,7 +52,7 @@ wrestler|The wrestler won a gold medal.|그 레슬링 선수는 금메달을 땄
 gymnast|The gymnast landed on both feet.|체조 선수가 두 발로 착지했어요.
 snowboarder|A snowboarder went down the hill.|스노보드를 탄 사람이 언덕을 내려갔어요.
 skateboarder|The skateboarder wore a helmet.|스케이트보드를 타는 사람은 헬멧을 썼어요.
-cheerleader:cheerleaders|The cheerleaders led the crowd in a song.|응원단원들이 앞장서서 관중의 노래를 이끌었어요.
+cheerleader:cheerleaders|The cheerleaders led the crowd in a song.|응원단원들이 노래를 선창하자 관중이 따라 불렀어요.
 umpire|The umpire called the runner out.|심판은 주자에게 아웃을 선언했어요.|야구나 테니스 경기의 판정을 맡은 사람을 말해요.
 midfielder|The midfielder passed the ball to a striker.|미드필더가 공격수에게 공을 패스했어요.
 kicker|The kicker missed a field goal.|키커가 필드 골을 놓쳤어요.
@@ -78,11 +78,11 @@ sportswoman|The magazine named her sportswoman of the year.|그 잡지는 그녀
 semifinal|Our team reached the semifinal.|우리 팀이 준결승에 올랐어요.
 trophy|The captain held up the trophy.|주장이 우승컵을 들어 올렸어요.
 scoreboard|The scoreboard showed the wrong score.|점수판에 점수가 잘못 표시됐어요.
-ranking|Her world ranking went up this year.|그녀의 세계 순위는 올해 올랐어요.
+ranking|Her world ranking went up this year.|올해 그녀의 세계 순위가 올랐어요.
 halftime|We were two goals ahead at halftime.|전반전이 끝났을 때 우리는 두 골 차로 앞서 있었어요.|경기 중간 휴식 시간을 말할 때 at halftime이라고 해요.
 foul|The referee called a foul.|심판이 반칙을 선언했어요.
 inning|It started to rain in the third inning.|3회에 비가 내리기 시작했어요.
-comeback|Our team made a great comeback in the second half.|우리 팀은 후반전에 멋지게 역전했어요.|make a comeback은 뒤지던 팀이 다시 따라붙거나 역전하는 상황에 써요.
+comeback|Our team made a great comeback in the second half.|우리 팀은 후반전에 멋지게 따라붙었어요.|make a comeback은 뒤지던 팀이 다시 따라붙거나 역전할 때 써요. 꼭 이겼다는 뜻은 아니에요.
 quarterfinal|We won our quarterfinal by one point.|우리는 8강전에서 1점 차로 이겼어요.
 playoff:playoffs|Our team made the playoffs.|우리 팀은 플레이오프에 진출했어요.
 podium|The three winners stood on the podium.|수상자 세 명이 시상대에 섰어요.
@@ -107,7 +107,7 @@ bunt|He moved the runner to third with a bunt.|그는 번트로 주자를 3루�
 scoreless|The first half was scoreless.|전반전에는 양 팀 모두 득점하지 못했어요.
 offside|The striker was offside.|공격수가 오프사이드 위치에 있었어요.
 bounce:bounced|The ball bounced over the fence.|공이 튀어서 울타리를 넘어갔어요.
-dribble:dribbled|She dribbled past two defenders.|그녀는 드리블로 수비수 두 명을 제쳤어요.
+dribble:dribbled|She dribbled past two defenders.|그녀는 공을 몰고 가며 수비수 두 명을 제쳤어요.
 sprint:sprinted|We sprinted to the finish line.|우리는 결승선까지 전력 질주했어요.
 dunk|Can you dunk a basketball?|농구공으로 덩크 슛을 할 수 있어요?
 boo:booed|The crowd booed the referee.|관중이 심판에게 야유를 보냈어요.
@@ -124,7 +124,7 @@ swimwear|Where can I find the swimwear section?|수영복 매장은 어디에 �
 snorkel|I could breathe through the snorkel.|스노클을 통해 숨을 쉴 수 있었어요.
 wetsuit|I rented a wetsuit for the day.|하루 동안 입을 잠수복을 빌렸어요.
 treadmill|I walked on the treadmill for twenty minutes.|러닝머신 위에서 20분 동안 걸었어요.
-dumbbell:dumbbells|These dumbbells are too heavy for me.|이 아령들은 저한테 너무 무거워요.
+dumbbell:dumbbells|These dumbbells are too heavy for me.|이 아령은 저한테 너무 무거워요.
 sportswear|The store sells shoes and sportswear.|그 가게는 신발과 운동복을 팔아요.
 baton|I passed the baton to the next runner.|다음 주자에게 배턴을 건넸어요.|pass the baton은 역할을 다음 사람에게 넘긴다는 비유로도 써요.
 tee|He put the golf ball on the tee.|그는 골프공을 티 위에 올려놓았어요.
@@ -141,7 +141,7 @@ warm-up|Let's start with a short warm-up.|짧은 준비 운동부터 시작합�
 cooldown|We walked for five minutes as a cooldown.|정리 운동으로 5분 동안 걸었어요.|운동을 마치면서 강도를 서서히 낮추는 과정이에요.
 sit-up:sit-ups|I did ten sit-ups this morning.|오늘 아침에 윗몸 일으키기를 열 번 했어요.
 pull-up:pull-ups|How many pull-ups can you do?|턱걸이를 몇 번 할 수 있어요?
-injured|The injured player left the field.|부상당한 선수가 경기장을 떠났어요.
+injured|The injured player left the field.|부상당한 선수가 경기장을 나갔어요.
 lunge:lunges|We did lunges before our run.|우리는 달리기 전에 런지를 했어요.
 repetition:repetitions|Try five repetitions of this exercise.|이 동작을 다섯 번 반복해 보세요.
 rep:reps|I did three sets of ten reps.|10회씩 세 세트를 했어요.|운동 동작을 한 번 하는 걸 repetition, 짧게는 rep이라고 해요.

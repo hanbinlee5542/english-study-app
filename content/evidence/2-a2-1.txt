@@ -272,7 +272,7 @@ base-offer|제공하다|_w1uZdrBjusJyGom
 base-offer|제안|543xdN9eVXvrdP3N
 base-order|주문하다|GX4zJwAcdRAAIDTA
 base-order|주문|eoJlT2PUUMKBVdtU
-base-order|순서|pLl5DC2_A29JkICk
+base-order|순서|BdZ3vJcJIeAl9xzM
 base-pass|지나가다|PICyj9_Q1F_gXtND
 base-pass|합격하다|lHLYTG4_dcZwcTv3
 base-pass|패스|TVqY4RZrmTxw2pcH

@@ -1,0 +1,311 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@2
+base-syllable|음절|0|1liaid8
+base-magnet|자석|0|sl2p1z
+base-greek|그리스어|0|8dbaqh
+base-greek|그리스의|0|15nd5b0
+base-spaceship|우주선|0|16sjkr9
+base-alphabetical|알파벳순의|0|40xf8m
+base-roman|로마의|0|ecvpba
+base-site|사이트|0|i1de0u
+base-site|현장|0|pi86ba
+base-tech|기술|0|13af06v
+base-same-day|당일의|0|twa4un
+base-first-time|처음인|0|urekdy
+base-popcorn|팝콘|0|503unf
+base-alcohol|술|0|1n0ixnm
+base-flip|뒤집다|0|l47wa0
+base-gum|껌|0|1c1u0zx
+base-bow|인사|0|k6xdyp
+base-bow|절하다|0|1in1yzq
+base-whistle|호루라기|0|ujwbcy
+base-whistle|휘파람을 불다|0|hnqyvi
+base-teammate|팀 동료|0|1d0ib9m
+base-boxer|권투 선수|0|18o4yld
+base-drummer|드럼 연주자|0|1b2cy69
+base-climber|등반가|0|3ajzto
+base-black-and-white|흑백의|0|19jimmj
+base-tune|곡조|0|1nr1ebx
+base-blues|블루스|0|1agmdyh
+base-reggae|레게|0|1sg2ppz
+base-rap|랩|0|7ar5mi
+base-hip-hop|힙합|0|1dkljte
+base-duet|이중창|0|lorzca
+base-duo|두 사람으로 이루어진 팀|0|1y9yeo9
+base-solo|독주|0|16mr7ly
+base-solo|단독의|0|l43fxn
+base-performer|공연자|0|aq16v5
+base-rapper|래퍼|0|p5cykq
+base-guitarist|기타 연주자|0|1l0f21d
+base-pianist|피아니스트|0|gccm5
+base-flute|플루트|0|mx5h5g
+base-trumpet|트럼펫|0|1ntnw6f
+base-saxophone|색소폰|0|1yexoja
+base-cello|첼로|0|1h5pei7
+base-harp|하프|0|1awgezl
+base-pedal|페달|0|13s84ma
+base-catchy|귀에 쏙 들어오는|0|106bo4w
+base-talented|재능 있는|0|xxz78j
+base-hum|흥얼거리다|0|1hs490k
+base-ballerina|발레리나|0|wd3984
+base-booth|부스|0|1a08xq0
+base-carnival|축제|0|1cicev1
+base-applause|박수|0|q8f6m4
+base-comedian|코미디언|0|k0dhoe
+base-magic|마술|0|qludab
+base-magician|마술사|0|8ogri
+base-puppet|인형극 인형|0|195417b
+base-circus|서커스|0|1s2ap8g
+base-clown|광대|0|1jgexcu
+base-showtime|공연 시작 시간|0|83ocfc
+base-autograph|사인|0|1yxovbu
+base-fright|놀람|0|1x0v8th
+base-sold-out|매진된|0|zzac2d
+base-graceful|우아한|0|13o0qgw
+base-makeup|화장|0|1at8hc
+base-villain|악당|0|1spvq4o
+base-romance|연애|0|2eme1z
+base-thriller|스릴러|0|6ye0o
+base-sitcom|시트콤|0|12giusj
+base-trailer|예고편|0|1fd8i2x
+base-soundtrack|영화 음악|0|ez1hn4
+base-fame|명성|0|8ex28v
+base-imagination|상상력|0|kfx2lg
+base-legend|전설|0|ax5uel
+base-animated|애니메이션으로 만든|0|hcq13i
+base-shot|사진|0|1pp7xrz
+base-shot|슛|0|1tre5qq
+base-shot|주사|0|10ml79o
+base-firework|불꽃|0|1f02zh5
+base-loudspeaker|확성기|0|u3n9qv
+base-lighting|조명|0|15ezb2r
+base-sailing|요트 타기|0|3bxpwj
+base-rowing|조정|0|1o96gxk
+base-wrestling|레슬링|0|18qcdlr
+base-gymnastics|체조|0|17mc9nf
+base-fencing|펜싱|0|1cxr5j0
+base-diving|다이빙|0|rfttuz
+base-archery|양궁|0|nevgbq
+base-weightlifting|역도|0|ymwlms
+base-racing|경주|0|1iconmx
+base-cheerleading|치어리딩|0|1y9hodb
+base-snorkeling|스노클링|0|1gmoox9
+base-sledding|썰매 타기|0|1exzupx
+base-aerobics|에어로빅|0|13shpct
+base-ping-pong|탁구|0|1yx1xsr
+base-goalkeeper|골키퍼|0|pcz8rh
+base-goalie|골키퍼|0|vfq292
+base-defender|수비수|0|1csphux
+base-striker|공격수|0|1lbv6kn
+base-catcher|포수|0|actuvh
+base-scorer|득점자|0|11ad6q1
+base-pro|프로 선수|0|1bcfsdj
+base-wrestler|레슬링 선수|0|le9t4k
+base-gymnast|체조 선수|0|e5qbci
+base-snowboarder|스노보드를 타는 사람|0|1ymb32a
+base-skateboarder|스케이트보드를 타는 사람|0|lhkysl
+base-cheerleader|응원단원|0|xhpx19
+base-semifinal|준결승|0|dvjoeg
+base-trophy|우승컵|0|15zj9j4
+base-scoreboard|점수판|0|9f2ha5
+base-ranking|순위|0|3itq99
+base-halftime|하프타임|0|18zl9xp
+base-foul|반칙|0|158yz10
+base-inning|이닝|0|15nt5ff
+base-comeback|역전|0|zh04xe
+base-bounce|튀다|0|ebvzxk
+base-dribble|드리블하다|0|8bz51b
+base-sprint|전력 질주하다|0|1uavsb4
+base-hoop|농구 골대의 링|0|15lon7l
+base-puck|아이스하키 퍽|0|8qd9b9
+base-goalpost|골대 기둥|0|1srybfc
+base-trampoline|트램펄린|0|p3bjb
+base-stopwatch|초시계|0|1vnx5uf
+base-skatepark|스케이트보드 공원|0|z6tr3l
+base-swimwear|수영복|0|1vdk45c
+base-snorkel|스노클|0|1xfysbv
+base-wetsuit|잠수복|0|1h7c6bv
+base-treadmill|러닝머신|0|unfx6j
+base-dumbbell|아령|0|rwgj3p
+base-sportswear|운동복|0|1h1f8vq
+base-warm-up|준비 운동|0|17ffj2w
+base-cooldown|정리 운동|0|saveal
+base-sit-up|윗몸 일으키기|0|hr8121
+base-pull-up|턱걸이|0|hu2zwv
+base-injured|다친|0|112bdwe
+base-shuffle|섞다|0|nokyw
+base-supplies|용품|0|1v5j5v3
+base-sales|매출|0|u1oft5
+base-sales|영업|0|wowiy
+base-homeroom|담임 교실|0|1gc9zpr
+base-schoolwork|학업|0|g7bfx9
+base-kindergarten|유치원|0|1xkhi25
+base-gymnasium|실내 체육관|1|17gmzgp
+base-sharpener|연필깎이|0|6k5g3
+base-highlighter|형광펜|0|jdmt5n
+base-handwriting|손글씨|0|10l5i76
+base-chalkboard|칠판|0|1ghiylf
+base-notepad|메모장|0|i5w4t2
+base-elementary|초등학교의|0|1rlblk
+base-oval|타원|0|1yd97mb
+base-odd|홀수의|0|1worwu5
+base-vowel|모음|0|1k0suz8
+base-consonant|자음|0|rr3t70
+base-pronoun|대명사|0|1hl6p04
+base-plural|복수형|0|1rs1t6s
+base-singular|단수형|0|oghypv
+base-dictation|받아쓰기|0|3dqz76
+base-uppercase|대문자의|0|swi23e
+base-lowercase|소문자의|0|18b77wb
+base-thirteenth|열세 번째|0|14fp3qx
+base-fourteenth|열네 번째|0|1jruswo
+base-fifteenth|열다섯 번째|0|yx5b6m
+base-sixteenth|열여섯 번째|0|9kriz4
+base-seventeenth|열일곱 번째|0|8s7eda
+base-eighteenth|열여덟 번째|0|1mf6nfh
+base-nineteenth|열아홉 번째|0|1p8k6jj
+base-twentieth|스무 번째|0|1lmcqll
+base-thirtieth|서른 번째|0|43lnhj
+base-refill|리필|0|1bjum20
+base-refill|다시 채우다|0|rpc1c0
+base-takeout|포장 음식|0|w5cqbf
+base-potluck|각자 음식을 가져오는 모임|0|1ju9ins
+base-combo|세트 메뉴|0|1lu28wj
+base-drive-through|드라이브스루|0|16hycoe
+base-deli|즉석 식품점|0|v9q3cf
+base-steakhouse|스테이크 전문점|0|jtrt20
+base-tumbler|텀블러|0|1av4pcr
+base-mocha|모카|0|kyaz8a
+base-caramel|캐러멜|0|woacgw
+base-caffeine|카페인|0|147xq0i
+base-thirst|갈증|0|t5woji
+base-kale|케일|0|1b4lisz
+base-chickpea|병아리콩|0|kmnb5o
+base-mandarin|귤|0|rutnth
+base-papaya|파파야|0|5tbae7
+base-guava|구아바|0|12nftvg
+base-unripe|덜 익은|0|lzxfr2
+base-overripe|너무 익은|0|tax5sc
+base-homegrown|집에서 기른|0|1if6sqi
+base-cod|대구|0|1xzxkk3
+base-trout|송어|0|1wjnho1
+base-mackerel|고등어|0|cg9f2r
+base-oyster|굴|0|fbvhc0
+base-clam|조개|0|1vqpzpc
+base-kelp|다시마|0|de99hb
+base-undercooked|덜 익힌|0|qkmw90
+base-overcooked|너무 익힌|0|1239jif
+base-coleslaw|코울슬로|0|b223ul
+base-porridge|죽|0|xmxohj
+base-udon|우동|0|1myzi
+base-sashimi|회|0|1a2jlq1
+base-wasabi|고추냉이|0|rwqylf
+base-tempura|튀김|0|npdbh8
+base-nacho|나초|0|1lb23eb
+base-quesadilla|케사디야|0|1ry2hgw
+base-kebab|케밥|0|1ol5oh4
+base-risotto|리소토|0|16wb819
+base-pesto|페스토|0|hbzq21
+base-parmesan|파르메산 치즈|0|16sl73j
+base-mozzarella|모차렐라|0|dd08vf
+base-cheddar|체더치즈|0|1m4hgl2
+base-sorbet|소르베|0|4u1p62
+base-marshmallow|마시멜로|0|1p0iggw
+base-cookbook|요리책|0|ozx64u
+base-opener|따개|0|v8qllx
+base-grinder|분쇄기|0|vvqgii
+base-cork|코르크 마개|0|v3rhlu
+base-low-fat|저지방의|0|bwvnvd
+base-sugar-free|무설탕의|0|jsuipn
+base-nonfat|무지방의|0|1m1c86r
+base-plant-based|식물성의|0|1kes9jz
+base-shave|면도하다|0|1l4m70q
+base-canned|통조림으로 만든|0|1ukgsgo
+base-airfare|항공료|0|az0sdu
+base-e-ticket|전자 항공권|0|man6fq
+base-cancellation|취소|0|cw68fk
+base-identification|신분증|0|1m6k2pp
+base-toiletries|세면도구|0|12mfzxi
+base-cosmetics|화장품|0|49xbw0
+base-converter|변환기|0|1n9g11g
+base-trolley|짐수레|0|1d3zlzg
+base-handrail|난간|0|t6y0z2
+base-aircraft|항공기|0|skk5wm
+base-jet|제트기|0|ww3euy
+base-rebook|다시 예약하다|0|19cll6v
+base-duty-free|면세의|0|2nbv5b
+base-first-class|일등석의|0|u1d085
+base-cashless|현금을 쓰지 않는|0|17b5dag
+base-contactless|비접촉식의|0|dolzdm
+base-prepaid|선불의|0|1aw0cvb
+base-hideaway|한적한 은신처|0|ansxnr
+base-guesthouse|게스트하우스|0|bxmeum
+base-homestay|홈스테이|0|l5z7wm
+base-housekeeping|객실 청소|0|1twozx4
+base-bathrobe|목욕 가운|0|1quthbg
+base-hairdryer|헤어드라이어|0|oaq0ty
+base-minibar|미니바|0|y844wv
+base-doorman|도어맨|0|kj4t38
+base-bellhop|호텔 짐 운반원|0|uvzbm5
+base-deluxe|고급의|0|101civh
+base-nonsmoking|금연의|0|16bhrf8
+base-nightly|1박당의|0|fimokm
+base-timetable|시간표|0|wsyklr
+base-metro|지하철|0|hk3fed
+base-railroad|철도|0|18lwphm
+base-streetcar|노면 전차|0|136f00e
+base-minibus|소형 버스|0|9sgb94
+base-scooter|스쿠터|0|ov4pnd
+base-motorbike|오토바이|0|193g2tc
+base-crossroads|교차로|0|1xxd77w
+base-avenue|대로|0|1lab58j
+base-freeway|고속도로|0|aci13n
+base-expressway|고속도로|0|uisy6m
+base-roundabout|회전 교차로|0|1wnprno
+base-briefcase|서류 가방|0|na9rh9
+base-zone|구역|0|r5ryo9
+base-underground|지하의|0|lazor4
+base-high-speed|고속의|0|x2j4z0
+base-uptown|도시 북쪽으로|0|12mz2jx
+base-northeast|북동쪽|0|8e1euc
+base-northwest|북서쪽|0|upim64
+base-southeast|남동쪽|0|a7g4yj
+base-southwest|남서쪽|0|poxj2l
+base-getaway|짧은 여행|0|1sux5dc
+base-reunion|재회|0|qsb5mw
+base-staycation|집 근처에서 보내는 휴가|0|1tv3qu0
+base-backpacker|배낭여행객|0|16hlex5
+base-viewpoint|전망대|0|6u3j4s
+base-nightlife|밤 문화|0|1okzp4c
+base-attraction|명소|0|1pnnqoj
+base-phrasebook|회화책|0|nxn34h
+base-pickpocket|소매치기|0|jsgskj
+base-belongings|소지품|0|jua0n6
+base-valuables|귀중품|0|1bscfka
+base-relaxation|휴식|0|13raw1a
+base-recreation|여가 활동|0|z51p9j
+base-unplanned|계획에 없던|0|ae7yvt
+base-petrol|휘발유|0|5kvxjr
+base-diesel|경유|0|1hkz215
+base-pump|펌프|0|1h7syel
+base-windshield|자동차 앞유리|0|o7oo0d
+base-airbag|에어백|0|18xrq2v
+base-bumper|범퍼|0|249fmq
+base-headlight|전조등|0|d2607f
+base-minivan|미니밴|0|liwzp5
+base-sedan|세단|0|1o1eudh
+base-breakdown|고장|0|6ersx5
+base-automobile|자동차|0|jbl83o
+base-tow|견인하다|0|1igehcm
+base-yacht|요트|0|1mcpgtj
+base-raft|뗏목|0|74znq6
+base-lifeboat|구명정|0|1x3wvfa
+base-motorboat|모터보트|0|mcl085
+base-speedboat|쾌속정|0|qcxl95
+base-seasick|뱃멀미하는|0|1ntka00
+base-sickness|질병|0|jb41js
+base-connecting|갈아타는|0|17tromj
+base-last-minute|막판의|0|1yzrd43
+base-rear|뒤의|0|d7hy9y
+base-instant|즉각적인|0|1vmvvz4
+base-anymore|더 이상|0|f3gsxe

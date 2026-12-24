@@ -2,7 +2,7 @@ one-way|I'd like a one-way ticket to the city center.|시내까지 가는 편도
 round-trip|How much is a round-trip ticket to the island?|그 섬까지 왕복 표가 얼마인가요?|미국에서 왕복 표는 a round-trip ticket이라고 해요.
 airfare|Does the price include airfare?|이 가격에 항공료도 들어 있나요?
 e-ticket|You can show your e-ticket on your phone.|휴대폰으로 전자 티켓을 보여 주셔도 돼요.
-cancellation|We got a room thanks to a last-minute cancellation.|막판에 취소가 나서 방을 구했어요.|비행기나 기차 운행이 취소될 때도 써요.
+cancellation|We got a room thanks to a last-minute cancellation.|막판에 예약이 하나 취소된 덕분에 방을 구했어요.|비행기나 기차 운행이 취소될 때도 써요.
 identification|Please show some form of identification at the gate.|탑승구에서 신분증을 제시해 주세요.|여권이나 운전면허증처럼 신분을 확인할 수 있는 것을 말해요.
 toiletries|I packed my toiletries in a small bag.|세면도구를 작은 가방에 챙겼어요.|치약이나 샴푸처럼 씻고 몸을 단장할 때 쓰는 물건을 통틀어 말해요.
 cosmetics|You can buy cosmetics at the airport.|공항에서 화장품을 살 수 있어요.
@@ -14,7 +14,7 @@ jet|A small jet flew over the town.|작은 제트기 한 대가 마을 위로 �
 rebook|Can I rebook my flight for tomorrow?|내일 비행기로 예약을 변경할 수 있을까요?
 duty-free|Where is the duty-free shop?|면세점은 어디에 있나요?
 first-class|Does a first-class ticket include a meal?|일등석 표에 식사도 포함되나요?
-cashless|This airport has a cashless parking system.|이 공항은 주차 요금을 현금 없이 결제하는 시스템을 써요.
+cashless|This airport has a cashless parking system.|이 공항에서는 현금 없이 주차 요금을 결제해요.
 contactless|Do you accept contactless payments?|비접촉식 결제도 가능한가요?|카드를 단말기에 가까이 대는 결제는 contactless payment라고 해요.
 prepaid|Can I use a prepaid card here?|여기서 선불 카드를 쓸 수 있나요?
 declaration|Where do I submit my customs declaration?|세관 신고서는 어디에 제출하나요?
@@ -40,8 +40,8 @@ housekeeping|Can you send housekeeping to my room?|제 방에 청소 담당 직�
 bathrobe|She hung her bathrobe on the bathroom door.|그녀는 욕실 문에 목욕 가운을 걸었어요.
 hairdryer|Is there a hairdryer in the bathroom?|욕실에 드라이어가 있나요?
 minibar|Are the drinks in the minibar included?|미니바 음료도 요금에 포함돼 있나요?
-doorman|The doorman called a taxi for us.|현관 안내원이 우리를 위해 택시를 불러 줬어요.
-bellhop|A bellhop took our bags upstairs.|호텔 직원이 가방을 위층으로 옮겨 줬어요.
+doorman|The doorman called a taxi for us.|현관 안내원이 우리에게 택시를 불러 줬어요.
+bellhop|A bellhop took our bags upstairs.|호텔 짐 운반원이 우리 가방을 위층으로 옮겨 줬어요.
 deluxe|What's the difference between a standard room and a deluxe room?|일반 객실과 디럭스 객실이 어떻게 다른가요?
 nonsmoking|Can we have a nonsmoking room?|금연 객실로 주실 수 있을까요?
 nightly|Does the nightly rate include breakfast?|1박 요금에 아침 식사도 포함돼 있나요?|숙소의 1박 가격을 말할 때 nightly rate라고 해요.
@@ -68,7 +68,7 @@ briefcase|I left my briefcase on the train.|기차에 서류 가방을 두고 �
 zone|Your ticket is valid only in this zone.|이 승차권은 이 구역에서만 유효해요.
 underground|An underground passage connects the two stations.|지하 통로가 두 역을 연결해요.
 high-speed|Can I get there by high-speed train?|고속 열차로 거기까지 갈 수 있나요?
-uptown|Is this train going uptown or downtown?|이 열차는 업타운으로 가나요, 다운타운으로 가나요?|도시 안에서 방향을 안내할 때 downtown과 짝을 이뤄 쓰이기도 해요.
+uptown|Is this train going uptown or downtown?|이 열차는 시내 북쪽으로 가나요, 남쪽으로 가나요?|뉴욕 맨해튼의 지하철에서는 북쪽으로 갈 때 uptown, 남쪽으로 갈 때 downtown이라고 해요.
 northeast|The wind is coming from the northeast.|북동쪽에서 바람이 불어와요.
 northwest|The hills are in the northwest of the island.|언덕들은 섬의 북서쪽에 있어요.
 southeast|Our room faces the southeast.|우리 방은 남동쪽을 향하고 있어요.
@@ -99,10 +99,10 @@ nightlife|The city is famous for its nightlife.|이 도시는 활기찬 밤 문�
 phrasebook|I looked up the word for water in my phrasebook.|회화책에서 물을 뜻하는 단어를 찾아봤어요.
 pickpocket|A pickpocket stole my wallet on the train.|기차에서 소매치기에게 지갑을 도둑맞았어요.
 belongings|Please take all your belongings with you.|소지품을 모두 챙겨 가 주세요.|가지고 있는 물건을 통틀어 말할 때 복수형으로 써요.
-valuables|We left our valuables in the hotel safe.|우리는 귀중품을 호텔 금고에 맡겼어요.|가치가 있다는 뜻의 형용사 valuable에 s가 붙으면 귀중품을 가리키는 명사로 쓸 수 있어요.
+valuables|We left our valuables in the hotel safe.|우리는 귀중품을 호텔 금고에 맡겼어요.|valuable은 ‘값진’이라는 뜻이에요. 여권이나 보석 같은 귀중품을 통틀어 valuables라고 해요.
 relaxation|For me, a quiet walk is the best form of relaxation.|저에게는 조용히 산책하는 게 가장 좋은 휴식이에요.
 recreation|What do people here do for recreation?|이곳 사람들은 여가에 뭘 하나요?
-unplanned|We made an unplanned stop at a small beach.|예정에 없던 작은 해변에 잠시 들렀어요.
+unplanned|We made an unplanned stop at a small beach.|계획에 없었지만 작은 해변에 잠시 들렀어요.
 touristy|This street is a bit too touristy for me.|이 거리는 제 취향에는 관광객이 좀 많아요.|관광객을 지나치게 의식한 느낌이 든다는 말로도 써요.
 spontaneous|It was a spontaneous trip with friends.|친구들과 즉흥적으로 떠난 여행이었어요.
 botanical|Is the botanical garden open today?|오늘 식물원 문 여나요?|식물원은 botanical garden이라고 해요.
@@ -147,13 +147,13 @@ vessel|Only one vessel can enter the harbor at a time.|한 번에 선박 한 척
 marina|There's a small cafe beside the marina.|요트 정박지 옆에 작은 카페가 있어요.
 ashore|We went ashore to explore the village.|마을을 둘러보려고 배에서 내려 육지로 올라갔어요.
 sickness|He missed a week of school because of sickness.|그는 몸이 아파서 일주일 동안 학교에 가지 못했어요.
-connecting|We have an hour before our connecting flight.|갈아탈 비행기까지 한 시간 남았어요.|다른 도시로 가기 위해 중간에 갈아타는 항공편을 connecting flight라고 해요.
+connecting|We have an hour before our connecting flight.|갈아탈 비행기가 출발하기까지 한 시간 남았어요.|다른 도시로 가기 위해 중간에 갈아타는 항공편을 connecting flight라고 해요.
 excess|Is there a fee for excess baggage?|초과 수하물에는 요금이 붙나요?
 rearview|She checked the rearview mirror before moving.|그녀가 출발하기 전에 룸미러를 확인했어요.|미국에서 자동차 실내의 룸미러는 rearview mirror라고 해요.
 airliner|An airliner flew over our house.|여객기 한 대가 우리 집 위를 날아갔어요.
 diversion|A diversion added twenty minutes to our trip.|길을 우회하면서 이동 시간이 20분 늘었어요.
 lag|There's a slight lag between the picture and the sound.|화면과 소리 사이에 약간의 시간 차가 있어요.
-last-minute|The hotel offered a last-minute discount.|그 호텔은 예약 마감 직전에 할인을 해 줬어요.|명사를 꾸밀 때 last-minute로 이어 써요. 마지막 순간에 했다는 뜻은 at the last minute라고 해요.
+last-minute|The hotel offered a last-minute discount.|그 호텔은 막판에 할인을 해 줬어요.|명사를 꾸밀 때 last-minute로 이어 써요. 마지막 순간에 했다는 뜻은 at the last minute라고 해요.
 rear|Can you open the rear door?|뒷문을 열어 주시겠어요?
 instant|We got an instant reply.|바로 답장이 왔어요.
 anymore|I don't live there anymore.|이제 거기에 살지 않아요.|미국식 영어에서는 보통 부정문 끝에 anymore를 한 단어로 써요.

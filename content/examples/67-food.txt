@@ -2,7 +2,7 @@ bun|The burger comes on a soft bun.|그 햄버거에는 부드럽고 둥근 빵�
 cupcake|I put a candle on her cupcake.|그 아이의 컵케이크에 초를 하나 꽂았어요.
 supper|What are we having for supper?|우리 저녁으로 뭘 먹어요?|저녁에 먹는 식사를 가리켜요. 미국에서는 dinner도 많이 써요.
 teacup|Your teacup is on the tray.|네 찻잔은 쟁반 위에 있어.
-takeout|Let's get takeout instead of cooking tonight.|오늘 저녁에는 요리하지 말고 음식을 포장해 오자.|미국에서 음식을 포장해 갈 때 쓰는 말이에요. 주문할 때는 to go라고 해도 돼요.
+takeout|Let's get takeout instead of cooking tonight.|오늘 저녁에는 요리하는 대신 음식을 포장해 오자.|미국에서 음식을 포장해 갈 때 쓰는 말이에요. 주문할 때는 to go라고 해도 돼요.
 potluck|I'm bringing a salad to the potluck.|각자 음식을 가져오는 모임에 샐러드를 가져갈 거예요.
 combo|Does the combo include a drink?|세트 메뉴에 음료가 포함돼 있나요?
 drive-through|We got breakfast at the drive-through.|차에 탄 채로 아침 식사를 주문해서 받았어요.|간판에서는 drive-thru로 줄여 쓰기도 해요.
@@ -49,11 +49,11 @@ unripe|This unripe peach is still hard.|이 덜 익은 복숭아는 아직 딱�
 overripe|Use overripe bananas to make banana bread.|너무 익은 바나나로 바나나 빵을 만들어 보세요.
 homegrown|My neighbor gave me some homegrown tomatoes.|이웃이 직접 기른 토마토를 좀 주셨어요.
 cod|We ordered grilled cod with potatoes.|우리는 감자를 곁들인 대구구이를 주문했어요.
-trout|The restaurant serves fresh trout from a local river.|그 식당에서는 근처 강에서 잡은 신선한 송어를 팔아요.
+trout|The restaurant serves fresh trout from a local river.|그 식당에서는 근처 강에서 잡은 신선한 송어를 요리해 내요.
 mackerel|I had grilled mackerel and rice for breakfast.|아침으로 고등어구이와 밥을 먹었어요.
 oyster:oysters|Do you serve oysters here?|여기서 굴도 파나요?
 clam:clams|There are clams in this pasta.|이 파스타에는 조개가 들어 있어요.
-kelp|We use kelp to make soup stock.|우리는 국물을 낼 때 다시마를 써요.
+kelp|We use kelp to make soup stock.|우리는 육수를 낼 때 다시마를 써요.
 catfish|The first fish I caught was a catfish.|제가 처음 잡은 물고기는 메기였어요.
 flounder|They served the flounder with lemon butter.|그들은 가자미에 레몬 버터를 곁들여 냈어요.
 herring|Have you ever tried smoked herring?|훈제 청어를 먹어 본 적이 있나요?
@@ -88,7 +88,7 @@ quesadilla|Can I add mushrooms to my quesadilla?|제 케사디야에 버섯을 �
 kebab|I bought a lamb kebab for lunch.|점심으로 양고기 케밥을 샀어요.
 risotto|The mushroom risotto takes twenty minutes to cook.|버섯 리소토를 만드는 데 20분이 걸려요.
 pesto|Stir the pesto into the warm pasta.|따뜻한 파스타에 페스토를 넣고 섞으세요.
-parmesan|Would you like some grated Parmesan on top?|위에 간 파르메산 치즈를 조금 뿌려 드릴까요?
+parmesan|Would you like some grated Parmesan on top?|파르메산 치즈를 갈아서 위에 조금 뿌려 드릴까요?
 mozzarella|We put fresh mozzarella on the pizza.|우리는 피자에 생모차렐라 치즈를 올렸어요.
 cheddar|Could I have a slice of cheddar on my burger?|제 햄버거에 체더치즈 한 장 넣어 주시겠어요?
 sorbet|They serve lemon sorbet after dinner.|그곳에서는 저녁 식사 후에 레몬 소르베를 내요.

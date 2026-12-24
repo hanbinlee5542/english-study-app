@@ -2,8 +2,8 @@
 @1 취미 명사
 handball 핸드볼;rugby 럭비;boxing 권투/복싱;karate 가라테/공수도/가라데;taekwondo 태권도;judo 유도;climbing 등반/등산/클라이밍
 @2 취미 명사
-sailing 요트 타기/항해/세일링;rowing 조정/노 젓기;wrestling 레슬링/씨름;gymnastics 체조/기계 체조;fencing 펜싱/검술;diving 다이빙/잠수;archery 양궁/활쏘기;weightlifting 역도/웨이트 트레이닝;racing 경주/레이싱/경마;cheerleading 치어리딩/응원 활동
-snorkeling 스노클링;sledding 썰매 타기;aerobics 에어로빅/유산소 운동;ping-pong 탁구
+sailing 요트 타기/항해/세일링/돛단배 타기/항해하기;rowing 조정/노 젓기/노를 젓는 운동/조정 경기;wrestling 레슬링/씨름/레슬링 경기;gymnastics 체조/기계 체조/체조 경기;fencing 펜싱/검술/펜싱 경기;diving 다이빙/잠수/물에 뛰어들기/잠수하기;archery 양궁/활쏘기/궁술;weightlifting 역도/웨이트 트레이닝/무게 들기/중량 들기;racing 경주/레이싱/경마/경주 경기/자동차 경주;cheerleading 치어리딩/응원 활동/응원/응원단 활동
+snorkeling 스노클링/스노클 수영/스노클을 끼고 수영하기;sledding 썰매 타기/눈썰매 타기;aerobics 에어로빅/유산소 운동/에어로빅 운동;ping-pong 탁구/핑퐁/탁구 경기
 @3 취미 명사
 lacrosse 라크로스;billiards 당구;skydiving 스카이다이빙/고공 낙하;triathlon 철인 3종 경기/트라이애슬론/철인 삼종 경기;mountaineering 등산/등반/산악 등반;paragliding 패러글라이딩;windsurfing 윈드서핑;curling 컬링;freestyle 자유형/자유 방식/프리스타일;backstroke 배영
 breaststroke 평영;athletics 운동 경기/스포츠/육상 경기/체육
@@ -15,8 +15,8 @@ wrestle 레슬링을 하다/몸싸움을 하다/씨름하다;skydive 스카이�
 @1 취미 명사
 skier 스키를 타는 사람/스키 선수/스키어;skater 스케이트를 타는 사람/스케이트 선수/스케이터;surfer 서핑하는 사람/서퍼/파도타기 선수;jogger 조깅하는 사람/조깅하는 이;golfer 골프 치는 사람/골프 선수/골퍼
 @2 취미 명사
-goalkeeper 골키퍼/문지기;goalie 골키퍼/문지기;defender 수비수/수비 선수;striker 공격수/스트라이커;catcher 포수;scorer 득점자/득점 선수;pro 프로 선수/프로/전문가;wrestler 레슬링 선수/레슬러;gymnast 체조 선수;snowboarder 스노보드를 타는 사람/스노보더/스노보드 선수
-skateboarder 스케이트보드를 타는 사람/스케이트보더;cheerleader 응원단원/치어리더
+goalkeeper 골키퍼/문지기/골문을 지키는 선수/수문장;goalie 골키퍼/문지기/골문을 지키는 선수/수문장;defender 수비수/수비 선수/디펜더/수비하는 선수;striker 공격수/스트라이커/공격 선수/골잡이;catcher 포수/야구 포수;scorer 득점자/득점 선수/득점을 올린 사람/골을 넣은 선수;pro 프로 선수/프로/전문가/프로 운동선수/프로페셔널;wrestler 레슬링 선수/레슬러/레슬링을 하는 사람;gymnast 체조 선수;snowboarder 스노보드를 타는 사람/스노보더/스노보드 선수/스노보드를 타는 선수/스노보드를 타는 이
+skateboarder 스케이트보드를 타는 사람/스케이트보더/스케이트보드 선수/스케이트보드 타는 사람;cheerleader 응원단원/치어리더/응원대원
 @3 취미 명사
 umpire 심판/야구 심판;midfielder 미드필더/미드필드 선수;kicker 공을 차는 선수/키커;quarterback 쿼터백/미식축구의 공격 지휘자;bowler 볼링 선수/볼링을 치는 사람;hitter 타자/공을 치는 선수;hurdle 장애물/허들/난관;finalist 결승 진출자/최종 후보;medalist 메달 수상자/메달리스트;runner-up 준우승자/준우승 팀/2위
 underdog 약체/약자/이길 가능성이 낮은 팀;challenger 도전자/도전하는 사람;contestant 참가자/대회 참가자;timekeeper 시간 기록원/시간을 재는 사람;squad 선수단/선수 명단/팀;roster 명단/선수 명단;lineup 선발 명단/출전 선수 명단/구성
@@ -26,7 +26,7 @@ rival 경쟁자/라이벌/경쟁 상대;biker 오토바이를 타는 사람/자�
 kayaker 카약을 타는 사람/카약 선수;sportsman 남자 운동선수/운동을 즐기는 남자;sportswoman 여자 운동선수/운동을 즐기는 여자
 # 경기 상황·기록
 @2 취미 명사
-semifinal 준결승/준결승전;trophy 우승컵/트로피/우승 트로피;scoreboard 점수판/전광판;ranking 순위/랭킹;halftime 하프타임/전반과 후반 사이의 휴식 시간;foul 반칙/파울;inning 이닝/야구 경기의 한 회;comeback 역전/재기/복귀
+semifinal 준결승/준결승전/4강전/4강;trophy 우승컵/트로피/우승 트로피;scoreboard 점수판/전광판/스코어보드/득점판;ranking 순위/랭킹/등수/순위표;halftime 하프타임/전반과 후반 사이의 휴식 시간/중간 휴식/전반전 종료 시점/경기 중간 휴식;foul 반칙/파울/규칙 위반;inning 이닝/야구 경기의 한 회/한 회/회/야구의 한 회;comeback 역전/재기/복귀/반격/컴백/추격
 @3 취미 명사
 quarterfinal 8강전/준준결승/준준결승전;playoff 플레이오프/우승 결정전/순위 결정전;podium 시상대/연단;qualifier 예선전/예선 통과자/예선;touchdown 터치다운/미식축구의 득점;header 헤딩/머리로 공을 치기;strikeout 삼진/삼진 아웃;curveball 커브/커브볼/변화구;homer 홈런;knockout 녹아웃/케이오/케이오승
 tiebreaker 동점 결정전/승부 결정전/동점일 때 승패를 가르는 방법;substitution 선수 교체/교체/대체;rivalry 경쟁 관계/라이벌 의식/경쟁;sportsmanship 스포츠맨십/정정당당한 태도;footwork 발놀림/발동작;backhand 백핸드/손등 쪽으로 치는 타법;forehand 포핸드/손바닥 쪽으로 치는 타법;volley 발리/땅에 닿기 전에 공을 치기;ace 서브 에이스/에이스/상대가 받지 못한 서브
@@ -35,22 +35,22 @@ postseason 정규 시즌 이후 경기/포스트시즌;bunt 번트/배트를 대
 @3 취미 형용사
 scoreless 무득점의/득점이 없는/점수가 나지 않은;offside 오프사이드인/오프사이드 위치에 있는
 @2 취미 동사
-bounce 튀다/튀기다;dribble 드리블하다/공을 몰다/공을 튀기며 가다;sprint 전력 질주하다/전속력으로 달리다
+bounce 튀다/튀기다/튕기다/튀어 오르다;dribble 드리블하다/공을 몰다/공을 튀기며 가다/드리블을 하다/공을 몰고 가다;sprint 전력 질주하다/전속력으로 달리다/전력으로 달리다/힘껏 달리다/단거리 전력 질주하다
 @3 취미 동사
 tackle 태클하다/몸으로 저지하다;dunk 덩크 슛을 하다/덩크하다;boo 야유하다/야유를 보내다
 # 경기장과 장비
 @1 취미 명사
 jersey 운동복 상의/유니폼 상의/저지/유니폼;sled 썰매;goggles 고글/물안경/보안경/수경
 @2 취미 명사
-hoop 농구 골대의 링/고리/농구 골대/후프;puck 아이스하키 퍽/퍽;goalpost 골대 기둥/골포스트/골대;trampoline 트램펄린/방방;stopwatch 초시계/스톱워치;skatepark 스케이트보드 공원/스케이트파크;swimwear 수영복/수영용 의류;snorkel 스노클/잠수용 호흡관;wetsuit 잠수복/웨트슈트/보온용 잠수복;treadmill 러닝머신/트레드밀/런닝머신
-dumbbell 아령/덤벨;sportswear 운동복/스포츠 의류
+hoop 농구 골대의 링/고리/농구 골대/후프/농구 링/링/둥근 고리;puck 아이스하키 퍽/퍽/하키 퍽/아이스하키용 고무 원반;goalpost 골대 기둥/골포스트/골대/골 기둥;trampoline 트램펄린/방방/트램폴린/방방이;stopwatch 초시계/스톱워치;skatepark 스케이트보드 공원/스케이트파크/스케이트 공원/스케이트보드장;swimwear 수영복/수영용 의류/수영용 옷/수영 의류;snorkel 스노클/잠수용 호흡관/스노클링 호흡관/스노클 관;wetsuit 잠수복/웨트슈트/보온용 잠수복/웨트수트/잠수용 슈트;treadmill 러닝머신/트레드밀/런닝머신/실내 러닝머신/달리기 운동 기구
+dumbbell 아령/덤벨;sportswear 운동복/스포츠 의류/운동용 의류/스포츠웨어/스포츠 옷
 @3 취미 명사
 baton 배턴/계주용 막대/바통;tee 골프 티/공을 올려놓는 받침대;racetrack 경주로/경기용 트랙;racecourse 경마장/경주 코스;sideline 경기장 옆줄/사이드라인/경기장 가장자리;bleachers 야외 관람석/계단식 관람석/관중석;cleat 운동화 바닥의 징/스파이크/징이 달린 운동화;shuttlecock 셔틀콕/배드민턴 공;paddleboard 패들보드/서서 노를 젓는 보드;barbell 역기/바벨
 wristband 손목 밴드/손목띠
 @2 건강 명사
-warm-up 준비 운동/워밍업/몸풀기;cooldown 정리 운동/마무리 운동/쿨다운;sit-up 윗몸 일으키기/윗몸일으키기;pull-up 턱걸이
+warm-up 준비 운동/워밍업/몸풀기/몸풀기 운동;cooldown 정리 운동/마무리 운동/쿨다운/운동 후 정리 운동/마무리 체조;sit-up 윗몸 일으키기/윗몸일으키기/싯업/윗몸 일으키는 운동;pull-up 턱걸이/풀업/철봉 턱걸이
 @2 건강 형용사
-injured 다친/부상당한/부상을 입은
+injured 다친/부상당한/부상을 입은/부상한/다치다/부상당하다/부상 입은
 @3 건강 명사
 lunge 런지/한쪽 다리를 앞으로 내딛는 동작;repetition 반복/반복 횟수;rep 운동 동작 한 번/반복 횟수/회;agility 민첩성/민첩함;concussion 뇌진탕
 @3 취미 부사

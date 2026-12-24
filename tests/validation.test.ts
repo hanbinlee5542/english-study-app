@@ -571,3 +571,51 @@ it('distinguishes descriptions, classroom terms, names for food and movement in 
   expect(links.every(l=>l.item.grade<=item.grade)).toBe(true)
  }
 })
+it('respects the object of a preposition, a photo date, and a longer passive subject in A2',()=>{
+ const read=(en:string)=>sentenceReading(word('apple'),en)
+ const rap=read('My brother listens to rap on the bus.')
+ expect(rap.links.some(l=>l.grammar==='부정사')).toBe(false)
+ expect(rap.links.find(l=>l.token==='rap')?.item.ko).toBe('랩')
+ expect(read('They want to rap.').links.find(l=>l.token==='to rap')?.grammar).toBe('부정사')
+ const photo=read('This photo was taken on my sixteenth birthday.')
+ expect(photo.links.find(l=>l.token==='was taken')?.grammar).toBe('수동태')
+ expect(photo.links.find(l=>l.token==='taken')?.usage?.gloss).toBe('찍히다')
+ expect(photo.links.find(l=>l.token==='on')?.usage?.gloss).toBe('~에')
+ expect(photo.links.some(l=>l.item.en==='take on')).toBe(false)
+ for(const en of ['We can take on the project.','He has taken on a new job.']){
+  expect(read(en).links.find(l=>l.item.en==='take on')?.item.ko,en).toBe('맡다')
+ }
+ const go=read('He goes to work on a motorbike.')
+ expect(go.links.some(l=>l.grammar==='부정사')).toBe(false)
+ expect(go.links.find(l=>l.token==='work')?.item.ko).toBe('직장')
+ expect(read('He goes to work on a project.').links.find(l=>l.token==='to work')?.grammar).toBe('부정사')
+ expect(read('Are the drinks in the minibar included?').links.find(l=>l.grammar==='수동태')?.token).toBe('Are the drinks in the minibar included')
+ expect(read('Are the drinks in the minibar cold?').links.some(l=>l.grammar==='수동태')).toBe(false)
+ for(const [en,short,long] of [
+  ["I'd like a bowl of udon with some green onions.",'green onions','파, 쪽파'],
+  ['We use kelp to make soup stock.','soup stock','육수'],
+  ['We got a room thanks to a last-minute cancellation.','thanks to','~ 덕분에'],
+  ["We're almost out of petrol.",'out of','~이 다 떨어진']
+ ])expect(read(en).notes,en).toContainEqual({short,long})
+ expect(read('Two aircraft are waiting to take off.').links.find(l=>l.token==='take off')?.item.ko).toBe('이륙하다')
+})
+
+it('checks A2 ordinals and historical gymnasium questions without confusing heteronyms',()=>{
+ const gym=word('gymnasium')
+ const q=question(gym,'meaning',baseItems)
+ expect(q.edition).toBe(1)
+ expect(check(gym,q,'강당')).toBe('wrong')
+ expect(check(gym,q,'학교 체육관')).toBe('correct')
+ const older={...q,edition:undefined}
+ expect(check(askedItem(gym,older),older,'강당')).toBe('correct')
+ for(const [i,n] of ['thirteenth','fourteenth','fifteenth','sixteenth','seventeenth','eighteenth','nineteenth','twentieth','thirtieth'].entries()){
+  const item=word(n)
+  const number=String(n==='thirtieth'?30:i+13)
+  const asked=question(item,'meaning',baseItems)
+  for(const suffix of ['번째','일'])expect(check(item,asked,number+suffix),n+suffix).toBe('correct')
+  expect(check(item,asked,number),n).toBe('wrong')
+  expect(check(item,asked,String(Number(number)+1)+'일'),n).toBe('wrong')
+ }
+ expect(inSense(word('bow'),'인사').ipa).toBe('baʊ')
+ expect(inSense(word('bow'),'활').ipa).toBe('boʊ')
+})

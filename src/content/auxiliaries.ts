@@ -68,6 +68,10 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
    if(ongoing(words[verb])&&passive.has(words[verb+1])&&accept(verb+1)&&
       formCandidates(words[verb]).some(item=>item.pos==='명사'))return verb+1
    if(accept(verb))return verb
+   // A location can be part of a longer subject such as “the drinks
+   // in the minibar”. Only cross a complete noun phrase before a passive.
+   if(['in','on','at'].includes(words[verb])&&determiners.has(words[verb+1])&&
+      passive.has(words[verb+3])&&accept(verb+3)&&formCandidates(words[verb+2]).some(v=>v.pos==='명사'))return verb+3
   }else if(!entries.some(item=>item.pos==='형용사'))break
  }
  // Try a demonstrative on its own after checking a full subject such as “this watch”.
@@ -86,9 +90,9 @@ function precedingModal(words:string[],index:number){
 }
 
 const habitualSubjects=new Set('dad mom mother father sister brother parents friends teacher family kids children aunt uncle grandparents grandma grandpa'.split(' '))
-const prepositions=new Set('access according accustomed addition adjacent allergic approach close closer compared contrary dedicated due equivalent exposure forward key listen listening listened next opposed opposition prior related reply respond response similar solution thanks'.split(' '))
+const prepositions=new Set('access according accustomed addition adjacent allergic approach close closer compared contrary dedicated due equivalent exposure forward key listen listens listening listened next opposed opposition prior related reply respond response similar solution thanks'.split(' '))
 const travelVerbs=new Set('go goes going went gone get gets got getting walk walks walked walking bike bikes biked biking cycle cycles cycled cycling ride rides rode riding drive drives drove driving run runs ran running commute commutes commuted commuting way back heading head heads headed return returned returns returning travel traveled travelled travelling traveling'.split(' '))
-const vehicles=new Set('motorcycle car taxi bicycle bike bus subway train tram scooter ferry'.split(' '))
+const vehicles=new Set('motorcycle motorbike car taxi bicycle bike bus subway train tram scooter ferry'.split(' '))
 const commuting=new Set('take takes took taking ride rides rode riding drive drives drove driving catch catches caught'.split(' '))
 const places=new Set('work school class bed camp church court practice jail market town college office'.split(' '))
 
@@ -102,7 +106,12 @@ function infinitiveEnd(words:string[],i:number){
  const verb=words[n]
  if(!verb)return
  const commute=vehicles.has(before)&&words.slice(Math.max(0,i-4),i-1).some(w=>commuting.has(w))
- if(places.has(verb)&&(travelVerbs.has(before)||commute)&&!['on','with','for','as','through'].includes(words[n+1]))return
+ if(places.has(verb)&&(travelVerbs.has(before)||commute)){
+  // “go to work on a motorbike” gives a means of transport.
+  // “go to work on a project” gives a reason for going.
+  const transport=words[n+1]==='on'&&vehicles.has(words[n+2+Number(determiners.has(words[n+2]))])
+  if(transport||!['on','with','for','as','through'].includes(words[n+1]))return
+ }
  if(before==='start'&&verb==='finish'&&words[i-2]==='from')return
  if((verb==='account'&&words[n+1]==='for')||(verb==='sum'&&words[n+1]==='up'))return n+1
  if(base(verb))return n

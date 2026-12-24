@@ -111,7 +111,7 @@ dock|3|기술|명사|거치대/연결 장치/도킹 스테이션|충전하거나
 dock|3|여행|명사|부두/선착장|배에 오르내리는 곳|We waited for the ferry at the dock.|선착장에서 배를 기다렸어요.
 dock|4|여행|동사|접안하다/부두에 대다/정박하다|배가 항구에 도착할 때|The ship will dock at noon.|배는 정오에 부두에 정박할 거예요.
 startup|3|기술|명사|시작/시동/구동|컴퓨터를 처음 켤 때|The app opens automatically at startup.|컴퓨터를 켜면 앱이 자동으로 열려요.
-startup|3|직장|명사|신생 기업/스타트업/창업 기업|설립한 지 얼마 안 된 회사|He works for a small tech startup.|그는 작은 기술 스타트업에서 일해요.
+startup|3|직장|명사|신생 기업/스타트업/창업 기업|설립한 지 얼마 안 된 회사|He works for a small tech startup.|그는 기술 분야의 작은 신생 기업에서 일해요.
 visibility|3|자연/여행|명사|가시성/시야/가시거리|안개 속에 앞이 얼마나 보이는지 말할 때|Heavy fog reduced visibility on the highway.|짙은 안개로 고속도로에서 앞이 잘 보이지 않았어요.
 visibility|3|기술|명사|공개 범위/노출 범위|내 게시물을 볼 수 있는 사람을 정할 때|Where can I change the visibility of my posts?|게시물 공개 범위를 어디서 바꿀 수 있어요?
 row|3|기술/학교|명사|행/가로줄/줄|표에서 가로로 이어진 칸|Add a new row below the totals.|합계 아래에 새 행을 추가해 주세요.|ɹoʊ

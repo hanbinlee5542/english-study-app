@@ -818,7 +818,7 @@ attack|3|사회|명사|공격/공세|경기 중 앞쪽 움직임|The team launch
 volunteer|2|사회|명사|자원봉사자/봉사자|도움을 주는 사람|A volunteer showed us the way.|자원봉사자가 길을 알려 줬어요.
 volunteer|3|사회|동사|자원하다/봉사하다/자원봉사하다|스스로 나서서 돕는 활동|I volunteer at the library on Saturdays.|토요일마다 도서관에서 자원봉사를 해요.
 welcome|2|사회|형용사|환영받는/환영받다/반가운|누구나 참여할 수 있는 모임|Everyone is welcome here.|이곳에서는 누구나 환영받아요.
-welcome|3|사회|동사|환영하다/반기다/맞이하다|새로 온 사람과 인사|Let's welcome our new teammate.|새 팀원을 환영해요.
+welcome|3|사회|동사|환영하다/반기다/맞이하다|새로 온 사람과 인사|Let's welcome our new teammate.|새 팀원을 환영해 줍시다.
 vote|3|사회|명사|투표/표결|의견을 결정하는 절차|Let's take a vote.|투표로 정해요.
 vote|3|사회|동사|투표하다/표를 던지다|선거 참여|Where can I vote?|어디에서 투표할 수 있나요?
 protest|3|사회|명사|시위/항의/집회|시민들이 모인 현장|The protest ended peacefully.|시위는 평화롭게 끝났어요.|ˈpɹoʊtɛst

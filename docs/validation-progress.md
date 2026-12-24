@@ -8,7 +8,7 @@
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Pre-A1 | 510 / 510 (100.00%) | 264 | 23 | 223 | 0 | 0 | 0 |
 | A1 | 4,002 / 4,002 (100.00%) | 1,079 | 370 | 2,553 | 0 | 0 | 0 |
-| A2 | 2,302 / 14,649 (15.71%) | 2,571 | 828 | 11,250 | 0 | 0 | 12,347 |
+| A2 | 2,611 / 14,649 (17.82%) | 2,571 | 828 | 11,250 | 0 | 0 | 12,038 |
 | B1 | 0 / 13,045 (0.00%) | 3,001 | 246 | 9,798 | 0 | 0 | 13,045 |
 | B2 | 0 / 6,872 (0.00%) | 1,847 | 96 | 4,929 | 0 | 0 | 6,872 |
 | C1 | 0 / 3,191 (0.00%) | 1,009 | 33 | 2,149 | 0 | 0 | 3,191 |
@@ -211,6 +211,14 @@
 - 기술·감정·사회·학교·자연·조리·주거·치수·일상 단어의 출제 뜻과 예문 309쌍을 확인했다. 추가 인정 뜻 1,020개, 대체 표기 7개, 활용 안내 47건을 대조하고 본문·정답·발음 281건, 연결된 단어를 포함해 306건을 고쳤다. [spectator](https://dictionary.cambridge.org/pronunciation/english/spectator), [tortilla](https://dictionary.cambridge.org/pronunciation/english/tortilla), [lasagna](https://dictionary.cambridge.org/pronunciation/english/lasagna) 등 발음 26건을 정리했다.
 - hop과 bouquet의 C1 어휘를 토끼와 장미로 바꾸고 상위 단어의 자체 예문은 유지했다. solid는 의자의 단단함과 물질의 상태로 구별했다. was frightening의 형용사와 목적어가 있는 과거진행형, 종이 걸림과 살구 잼, 전치사가 이끄는 나이와 기간, 집에 이사 온 상황, 교대로 쓰레기를 내놓는 문장을 대조했다. 공통 해설과 예문이 바뀐 A1 명찰·바퀴, A2 육지·평화·햇빛·금붕어·깔개도 다시 확인했다.
 - 누적 출제 대상 2,304건에서 유형별 채점·저장 16,228건을 확인했다. 자동 검사 206건과 빌드, G22의 PC 1건, WebKit·Chromium 모바일 모사 2건이 통과했다. 320px에서 형용사 solid에 고체를 제출해 오답 처리한 뒤 오프라인으로 다시 열어 튼튼한을 정답으로 채점하고 의자·무거운의 풀이를 확인했다. 실기기 음성 및 접근성은 미확인이다.
+
+### 여덟 번째 묶음
+
+[문항과 버전](../content/validation/2-a2-8.txt) · [연결된 해설 확인값](../content/evidence/2-a2-8.txt) · 자료 버전 2026.12.20
+
+- 공연·운동·학교·서수·식사·여행을 중심으로 단어의 출제 뜻과 예문 309쌍을 대조했다. 추가 인정 뜻 1,022개, 대체 표기 22개, 활용 안내 24건, 학습 팁 96건을 확인했다. 본문·정답·발음 변경 260건, 연결된 풀이까지 포함해 299건을 고쳤다. [gymnast](https://dictionary.cambridge.org/pronunciation/english/gymnast), [sixteenth](https://dictionary.cambridge.org/pronunciation/english/sixteenth), [diesel](https://dictionary.cambridge.org/pronunciation/english/diesel) 등 발음 19건을 정리했다.
+- [gymnasium](https://dictionary.cambridge.org/dictionary/english/gymnasium?topic=types-of-school)의 강당은 새 문항의 정답에서 빼고 이전 문항에서만 복원한다. 날짜와 순서를 나타내는 서수 9개는 두 뜻을 인정하고 단순 수량과 다른 날짜는 오답으로 구분한다. 사진을 찍은 날짜와 take on, 음악을 듣는 행동과 부정사, 오토바이로 출근하는 상황과 일하러 가는 이유, 지하 통로와 자동차 정비소, 뉴욕 맨해튼에서의 [uptown](https://dictionary.cambridge.org/us/dictionary/english/uptown)을 확인했다. 공통 해설이 바뀐 A1 3건과 A2 2건을 다시 대조했다.
+- A2 단어 뜻 2,571건을 모두 확인했다. 누적 출제 대상 2,613건에서 유형별 채점·저장 18,391건, 자동 검사 208건과 빌드가 통과했다. G23과 P07·P08에서 PC 3건과 WebKit·Chromium 모바일 모사 6건이 통과했다. 320px 오프라인에서 무대 인사의 bow에 절을 입력해 정답·발음 기호·출연진을 확인했다. 받아쓰기와 듣기에서 활과 인사의 예문 전환, 느린 재생 요청, 정답 숨김과 복원을 검사했다. 기기 음성의 실제 발음은 미확인이다.
 
 ## 검증 기록을 앱에서 읽는 과정
 

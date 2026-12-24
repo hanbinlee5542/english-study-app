@@ -3,13 +3,13 @@ cafeteria|Let's meet outside the cafeteria after lunch.|점심 먹고 급식실 
 lunchbox|I left my lunchbox on the bus.|버스에 도시락통을 두고 내렸어요.
 chalk|May I have a piece of chalk?|분필 한 자루 주실래요?|개수를 셀 때는 a piece of chalk 또는 a stick of chalk라고 해요.
 schoolyard|The children played in the schoolyard.|아이들이 학교 운동장에서 놀았어요.
-homeroom|Our teacher takes attendance during homeroom.|선생님께서 조회 시간에 출석을 부르세요.|학교에 따라 담임 선생님과 만나는 시간이나 교실을 가리켜요.
+homeroom|Our teacher takes attendance during homeroom.|선생님은 조회 시간에 출석을 확인하세요.|학교에 따라 담임 선생님과 만나는 시간이나 교실을 가리켜요.
 schoolwork|I try to finish my schoolwork before dinner.|저녁을 먹기 전에 학교 과제를 끝내려고 해요.
 kindergarten|My son starts kindergarten this fall.|우리 아들은 올가을에 유치원에 들어가요.
 gymnasium|We held the concert in the school gymnasium.|우리는 학교 체육관에서 음악회를 열었어요.|일상에서는 줄여서 gym이라고 많이 해요.
 sharpener|Can I borrow your pencil sharpener?|연필깎이 좀 빌릴 수 있을까요?
 highlighter|Mark the key words with a yellow highlighter.|핵심 단어에 노란색 형광펜으로 표시하세요.
-handwriting|I know my sister's handwriting.|저는 여동생의 글씨체를 알아봐요.
+handwriting|I know my sister's handwriting.|저는 여동생의 글씨를 알아볼 수 있어요.
 chalkboard|Someone drew a cat on the chalkboard.|누군가 칠판에 고양이를 그렸어요.
 notepad|I keep a small notepad in my bag.|가방에 작은 메모장을 넣고 다녀요.
 elementary|My aunt teaches at an elementary school.|이모는 초등학교에서 가르치세요.
@@ -73,7 +73,7 @@ vowel|The word "apple" starts with a vowel.|apple은 모음으로 시작해요.
 consonant|The word "book" ends with a consonant.|book은 자음으로 끝나요.
 pronoun|We can use a pronoun in place of a name.|이름 대신 대명사를 쓸 수 있어요.
 plural|What is the plural of "child"?|child의 복수형은 무엇인가요?|child의 복수형은 children이에요. 모든 명사에 s를 붙이는 건 아니에요.
-singular|"Foot" is singular and "feet" is plural.|foot은 단수형이고 feet는 복수형이에요.
+singular|The singular of "feet" is "foot."|feet의 단수형은 foot이에요.
 dictation|We start each lesson with a short dictation.|매 수업을 짧은 받아쓰기로 시작해요.
 uppercase|Use an uppercase letter at the start of a sentence.|문장을 시작할 때는 대문자를 쓰세요.
 lowercase|Type your username in lowercase letters.|사용자 이름을 소문자로 입력하세요.
@@ -119,8 +119,8 @@ eleventh|It's the eleventh of May.|오늘은 5월 11일이에요.
 twelfth|My seat is in the twelfth row.|제 자리는 열두 번째 줄에 있어요.|twelve의 ve가 f로 바뀌는 철자에 주의하세요.
 thirteenth|We leave on the thirteenth.|우리는 13일에 떠나요.
 fourteenth|The library closes early on the fourteenth.|도서관은 14일에 일찍 문을 닫아요.
-fifteenth|Rent is due on the fifteenth of each month.|매달 15일까지 월세를 내야 해요.
-sixteenth|This photo was taken on my sixteenth birthday.|이 사진은 제 열여섯 번째 생일에 찍었어요.
+fifteenth|Rent is due on the fifteenth of each month.|월세 납부일은 매달 15일이에요.
+sixteenth|This photo was taken on my sixteenth birthday.|이 사진은 제 열여섯 번째 생일에 찍은 거예요.
 seventeenth|Can we move the meeting to the seventeenth?|회의를 17일로 옮길 수 있을까요?
 eighteenth|We arrived on the eighteenth of June.|우리는 6월 18일에 도착했어요.
 nineteenth|The train leaves on July nineteenth.|기차는 7월 19일에 출발해요.

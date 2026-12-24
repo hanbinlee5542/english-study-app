@@ -84,6 +84,13 @@ export function check(item:Item,q:Question,value:string,strict=false,bank?:Item[
  if(q.type==='describe') return 'self'
  if(q.type==='meaning'){
   if(withdrawnAnswer(item,v=>norm(v)===actual))return 'wrong'
+  // For an ordinal, a bare quantity and a different date are clear
+  // mismatches. Leave unlisted Korean paraphrases for self assessment.
+  const number=item.level===1&&/^(\d+)(일|번째|째|위)?$/.exec(actual)
+  if(number){
+   const ordinal=answers.map(norm).find(a=>/^\d+번째$/.test(a))
+   if(ordinal&&(!number[2]||Number(number[1])!==Number(ordinal.slice(0,-2))))return 'wrong'
+  }
   if(item.senses?.some(s=>s.ko!==item.ko&&[s.ko,...s.meanings].some(v=>norm(v)===norm(value))))return 'wrong'
   return 'self'
  }

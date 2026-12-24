@@ -1,4 +1,5 @@
 import {gunzipSync} from 'fflate'
+import {registerEditions} from '../domain/editions'
 import type {Item} from '../domain/model'
 import {setAction,setAdjectives,setPhraseForms} from './anchors'
 
@@ -6,7 +7,8 @@ type Frame=[id:string,level:number,grammar:string,tip:string,offset?:number]
 type Row=[frame:number,slot:string,topic:string,grade:number,english:string,translation:string,glosses:string[],alternatives:string[]]
 type Reading=[grade:number,topic:string,gloss:string,context:string,example:string,translation:string,tip:string]
 type Expression=[grade:number,topic:string,en:string,gloss:string,example:string,translation:string,tip:string,forms:string[],senses?:[string,string,Reading[]]]
-type Pack=[{version:number,frames:number,levels:number[],actions?:Record<string,[string,string?]>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
+type Earlier={en:string,ko:string,literal:string,alt:string}
+type Pack=[{version:number,previous?:Record<string,Earlier[]>,frames:number,levels:number[],actions?:Record<string,[string,string?]>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
 
 // Check the declared size before allocating space, including when a host
 // returns its HTML error page with a success status.
@@ -22,7 +24,7 @@ export function decodeTextPack(bytes:Uint8Array){
 export function decodeLessons(bytes:Uint8Array):Item[]{
  const [info,frames,rows,expressions=[],edited=[]]=JSON.parse(decodeTextPack(bytes)) as Pack
  if(info.version!==1||frames.length!==info.frames||rows.length!==info.levels.reduce((n,x)=>n+x,0))throw Error('문장 자료 버전 오류')
- const items=rows.map(([n,slot,topic,grade,english,ko,korean,alternatives])=>{
+ const makeItem=([n,slot,topic,grade,english,ko,korean,alternatives]:Row):Item=>{
   const [pattern,level,grammar,tip,offset]=frames[n]
   const parts=english.split('~')
   const item:Item={id:'drill:'+pattern+':'+slot,pattern,slot,level,grade,topic,grammar,tip,en:parts.join(' '),ko}
@@ -39,6 +41,18 @@ export function decodeLessons(bytes:Uint8Array):Item[]{
     item.chunks=parts.map((part,i)=>[part,korean[i]])
   }
   if(alternatives.length)item.alt=alternatives
+  return item
+ }
+ const items=rows.map(row=>{
+  const item=makeItem(row)
+  const previous=info.previous?.[item.pattern+':'+item.slot]
+  if(previous?.length){
+   const [n,slot,topic,grade]=row
+   const format=(text:string)=>item.level===2?text:text.charAt(0).toUpperCase()+text.slice(1)
+   registerEditions(item,previous.map(({en,ko,literal,alt})=>
+    makeItem([n,slot,topic,grade,format(en),ko,literal?literal.split('~'):[],alt?alt.split(';').map(format):[]])
+   ))
+  }
   return item
  })
  for(const [grade,topic,en,gloss,example,exampleKo,tip,forms,senses] of expressions){

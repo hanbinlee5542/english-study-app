@@ -93,3 +93,5 @@ relay 계주/릴레이;fastball 직구/빠른 공/패스트볼
 black-and-white 흑백의/흑백인
 @2 취미 명사
 tune 곡조/가락/선율/곡/멜로디
+@3 일상 전치사
+alongside ~와 함께/함께/나란히/같이

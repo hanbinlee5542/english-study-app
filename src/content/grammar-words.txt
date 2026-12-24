@@ -149,3 +149,6 @@ be동사|동사|be
 구동사|표현|rest_on look_through head_out focus_on bring_forward
 명사구|표현|cooking_class public_opinion
 구동사|표현|show_around
+전치사|표현|after_that
+동사구|표현|find_time
+전치사|전치사|alongside

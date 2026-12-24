@@ -81,3 +81,4 @@
 - [upgrade](https://dictionary.cambridge.org/pronunciation/english/upgrade)의 명사와 동사에 서로 다른 강세를 붙였다. [overhead](https://dictionary.cambridge.org/pronunciation/english/overhead)의 발음도 대조했다.
 - 시점을 나타내는 복합 형용사의 강세를 확인했다. [last-minute](https://dictionary.cambridge.org/pronunciation/english/last-minute).
 - 두 표제어의 미국식 발음과 강세를 확인했다. [anymore](https://dictionary.cambridge.org/pronunciation/english/anymore), [reenter](https://dictionary.cambridge.org/us/pronunciation/english/reenter).
+- 미국식 alongside에서 강세가 오는 음절을 확인했다. [alongside](https://dictionary.cambridge.org/pronunciation/english/alongside).

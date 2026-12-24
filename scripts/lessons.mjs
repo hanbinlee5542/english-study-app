@@ -4,6 +4,7 @@ import {gzipSync} from 'node:zlib'
 import {strict as assert} from 'node:assert'
 import {isDeepStrictEqual} from 'node:util'
 import {readSeparable,includesExpression} from '../src/content/separableRules.ts'
+import {readFrameEdits} from './frame-edits.ts'
 import {reviewedBatches} from './review.ts'
 
 const lines=async path=>(await readFile(path,'utf8')).split(/\r?\n/).map(s=>s.trim()).filter(s=>s&&!s.startsWith('#'))
@@ -88,7 +89,7 @@ for(const row of await lines('content/phrase-senses.txt')){
    definition[2].push([+grade,topic,ko,context,example,translation,tip])
  }
 }
-const release='2026.12.4'
+const release='2026.12.5'
 const licenses={source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',release}
 for(const path of ['featured','sentences','long']){
  for(const row of await lines('src/content/'+path+'.txt')){
@@ -149,6 +150,7 @@ const coverage=new Set()
 const rows=[]
 let duplicates=0
 const skipped=new Set()
+const edits=readFrameEdits(await lines('content/frame-edits.txt'))
 const examples=new Map()
 await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt=''],file)=>{
  assert(!templates.has(id)&&/^[a-z0-9-]+$/.test(id)&&/^[2-8]$/.test(level)&&/^[0-6]$/.test(grade),file+' '+id)
@@ -166,10 +168,11 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
   const value=slots.get(slot)
   if(value.exception.has(id)){skipped.add(slot+':'+id);continue}
   const render=source=>fill(source,value.forms)
-  const sentence=render(en)
+  const original={en:render(en),ko:render(ko),literal:render(literal),alt:render(alt)}
+  const copy=edits.apply(id,slot,original)
   const format=text=>+level===2?text:text.charAt(0).toUpperCase()+text.slice(1)
-  const first=format(sentence)
-  const translation=render(ko)
+  const first=format(copy.en)
+  const translation=copy.ko
   const chunks=first.split('~')
   const english=chunks.join(' ')
   if(actions.has(slot)||adjectives.has(slot)){
@@ -182,8 +185,8 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
     assert.equal(frame[4],offset,'Inconsistent slot position '+id)
     assert.equal(english.split(' ')[offset].toLowerCase().replace(/[.,?!;:]+$/,''),value.forms[match[1]].split(' ')[0].toLowerCase(),'Incorrect slot position '+id+' '+slot)
   }
-  const parts=literal?render(literal).split('~'):[]
-  const expected=alt?alt.split(';').map(render).map(format):[]
+  const parts=copy.literal?copy.literal.split('~'):[]
+  const expected=copy.alt?copy.alt.split(';').map(format):[]
   const label=id+' / '+slot
   assert(!/[{}]|  |\s~|~\s/.test(first+translation+parts.join('~')+expected.join(' ')),label+' unresolved template')
   assert(chunks.every(s=>s.length)&&(!parts.length||parts.length===chunks.length&&parts.every(s=>s.length)),label+' missing gloss')
@@ -194,6 +197,7 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
   if(+level>=7)assert(english.split(/\s+/).length>=(+level===7?12:18),label+' short for level')
   assert(expected.every(s=>s&&s!==english&&!/[가-힣{}~]/.test(s)&&(+level===2||/^[A-Z].+[.?!]$/.test(s))),label+' invalid alternative')
   if(reserve.has(key(english))||alternatives.has(key(english))){
+    assert(copy===original,'Edited sentence duplicates another prompt '+id+' '+slot)
     if(process.argv.includes('--omitted'))console.log('Omitted',id,slot,english)
     duplicates++
     continue
@@ -207,12 +211,13 @@ await groups('frames',([groups],[id,level,grade,grammar,en,ko,tip,literal='',alt
  }
  assert(used>0,'Frame has no unique examples '+id)
 })
+edits.check()
 for(const [slot,value] of slots)for(const id of value.exception)assert(skipped.has(slot+':'+id),'Unmatched exclusion '+slot+':'+id)
 assert.equal(coverage.size,slots.size,'Unused entries '+[...slots.keys()].filter(word=>!coverage.has(word)).join(', '))
 const frames=[...templates.values()]
 const levels=Array(9).fill(0)
 for(const row of rows)levels[frames[row[0]][1]]++
-const metadata={version:1,origin:'Dayling',slots:slots.size,frames:frames.length,actions:Object.fromEntries(actions),adjectives:Object.fromEntries(adjectives),levels,...licenses}
+const metadata={version:1,previous:edits.previous,origin:'Dayling',slots:slots.size,frames:frames.length,actions:Object.fromEntries(actions),adjectives:Object.fromEntries(adjectives),levels,...licenses}
 const generated=rows.map(([n,,topic,grade])=>({level:frames[n][1],topic,grade}))
 const publications=[]
 for(const file of (await readdir('content/reviewed')).filter(name=>name.endsWith('.json')).sort()){

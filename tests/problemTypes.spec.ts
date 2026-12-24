@@ -258,3 +258,31 @@ test('U05, P08, V06 — mobile flow cannot score an unheard choice, and can swit
  await expect.poll(async()=>Object.values((await guest(page)).attempts).map(a=>a.type)).toEqual(['choice','choice'])
  expect((await guest(page)).sessions[id].queue[1].backup).toBe('listen')
 })
+for(const revised of [false,true])test('M05, D05 — mobile flow resumes the '+(revised?'revised':'original')+' word order after a lesson edit offline',async({page})=>{
+ await page.setViewportSize({width:320,height:660})
+ const entry:Item={id:'drill:task-next:study-chapter',level:4,grade:2,topic:'학교',
+  en:revised?"I'll read the next chapter after that.":"I'll read the next chapter next.",
+  ko:revised?'그러고 나서 제가 다음 장을 읽을게요.':'다음에는 제가 다음 장을 읽을게요.'}
+ const q=question(entry,'order',[entry])
+ if(revised)q.edition=1
+ const s={...begin('문장 복원',[q]),order:[0,1,2,3]}
+ await restoreGuest(page,setSession(initialProfile(),s),s.id,true)
+ await expect(page.locator('.exercise')).toContainText(entry.ko)
+ const parts=entry.en.split(' ')
+ const chosen=page.locator('.drop-zone button')
+ await expect(chosen).toHaveText(parts.slice(0,4))
+ await expect(page.locator('.word-pool button:not(.undo)')).toHaveText(q.words.map(i=>parts[i]))
+ await page.locator('.word-pool').getByRole('button',{name:'chapter',exact:true}).click()
+ await expect.poll(async()=>(await guest(page)).sessions[s.id].order).toEqual([0,1,2,3,4])
+ await page.reload()
+ await expect(chosen).toHaveText(parts.slice(0,5))
+ for(const part of parts.slice(5))await page.locator('.word-pool').getByRole('button',{name:part,exact:true}).click()
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect(page.locator('.solution')).toContainText(entry.en)
+ await button(page,'다음').click()
+ await expect(page.locator('.score')).toHaveText('100%')
+ const [attempt]=Object.values((await guest(page)).attempts)
+ expect(attempt.answer).toBe(entry.en)
+ expect(attempt.edition).toBe(q.edition)
+})

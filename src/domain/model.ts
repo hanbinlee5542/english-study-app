@@ -63,11 +63,13 @@ export function emptyMeta():Meta{
 }
 export const blankLimit=5
 const questionSchema=z.object({
+ edition:z.optional(intBetween(1,65535)),
  personal:z.optional(z.object({en:filled,ko:filled})),
  id:key,item:key,sense:optionalText,cue:optionalText,type:task,retry:intBetween(0,2),choices:textList,words:z.array(index),gap:index,gapLength:z.optional(intBetween(2,blankLimit)),backup:z.optional(task)
 })
 export type Question=z.infer<typeof questionSchema>
 const attemptSchema=z.object({
+ edition:z.optional(intBetween(1,65535)),
  id:key,session:key,qid:key,item:key,sense:optionalText,type:task,retry:intBetween(0,2),time,updated:time,answer:text,
  result:z.enum(['correct','wrong','self','revealed']),hint:z.boolean(),rating:z.union([z.literal(1),z.literal(2),z.literal(3),z.literal(4)]),
  duration:seconds,assessment:z.boolean(),selfOK:z.optional(z.boolean())

@@ -4,7 +4,7 @@ menu-here|3|1|be동사|Here's {en}.|여기 {k} 있어요.|상대에게 물건을
 menu-offer|4|1|요청 표현|Would you like {en}?|{k} 드시겠어요?|상대가 원하는지 정중하게 물을 때 Would you like를 써요.
 menu-someone|4|1|의문문|Who ordered {en}?|{k} 주문하신 분이 누구세요?|who 자체가 주어라서 앞에 did를 쓰지 않아요.
 menu-to-go|4|2|명사구|Can I get {en} to go?|{k} 포장해 주실 수 있나요?|미국에서 to go는 가게에서 먹지 않고 가져가겠다는 말이에요.||Could I get {en} to go?;Can I have {en} to go?
-menu-price|5|2|의문문|How much is {en} with tax?|세금까지 더하면 {k:이} 얼마예요?|가격을 물을 때 How much로 시작하고 세금 포함은 with tax라고 해요.
+menu-price|5|2|의문문|How much is {en} with tax?|세금까지 더하면 {k:이} 얼마예요?|가격을 물을 때는 How much로 시작해요. 세금을 포함한 금액은 with tax 또는 including tax로 물어볼 수 있어요.
 menu-nothing|5|2|부사|I only asked for {en}.|저는 {k}만 부탁드렸어요.|요청한 대상을 밝힐 때 ask for 뒤에 명사를 붙여요.
 menu-free|5|2|전치사|The coupon is good for {en}.|이 쿠폰으로 {k:을} 받을 수 있어요.|쿠폰이나 표가 어디에 쓰이는지 good for 다음에 말할 수 있어요.
 menu-change|6|2|동명사|Would you mind bringing us {en} before we order anything else?|다른 메뉴를 주문하기 전에 {k:을} 먼저 가져다주시겠어요?|Would you mind 뒤에는 상대가 해 주길 바라는 일을 -ing형으로 붙여요.

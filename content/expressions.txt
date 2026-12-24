@@ -399,3 +399,5 @@
 2|여행|show around|곳곳을 안내하다/구경시켜 주다/안내하다/둘러보게 해 주다|Could you show me around?|여기 좀 구경시켜 주시겠어요?|누구에게 공간을 소개하는지 show와 around 사이에 넣어요. 둘러볼 장소는 around 다음에 덧붙일 수 있어요.|shows around;showed around;showing around;shown around
 1|음식|cooking class|요리 수업/요리 강좌/쿠킹 클래스/요리 교실|I signed up for a cooking class.|요리 수업을 신청했어요.|수업에 참여한다는 뜻으로 take를 앞에 붙여 말할 수 있어요.|cooking classes
 3|사회|public opinion|여론/대중의 의견/사회 여론|Public opinion has changed since the vote.|투표 이후 여론이 바뀌었어요.|사람들 전체의 일반적인 견해를 가리킬 때는 단수 동사를 써요.
+1|일상|after that|그다음에/그 후에/그러고 나서/그 뒤에/그다음|I'll call you after that.|그다음에 전화할게요.|앞서 말한 일이 끝나면 무엇을 할지 설명할 때 써요. 문장 앞에도 놓을 수 있어요.
+2|일상|find time|시간을 내다/짬을 내다/시간을 마련하다|How do you find time to read every day?|매일 책 읽을 시간을 어떻게 내세요?|바쁜 중에 시간을 마련하는 일이에요. 무엇을 하는지는 to 뒤에 동사원형으로 붙여요.|finds time;found time;finding time

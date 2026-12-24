@@ -1,0 +1,25 @@
+# 문형 ID|상황 ID|열(en ko literal alt)|기존 문구|교정 문구
+# 필요한 상황에서만 반복되는 표현을 바꾼다. 같은 문형의 다른 문장은 그대로 유지한다.
+@1
+order-add order-late order-told menu-change|rice-shrimp dumplings fries|en|an order of|a serving of
+menu-price|oat-latte tea-honey coffee-milk bagel-spread hummus|en| with tax?|, including tax?
+task-next|study-chapter|en|chapter next.|chapter after that.
+task-next|study-chapter|ko|다음에는 제가|그러고 나서 제가
+task-before|study-page study-draft|en alt| first.| before anything else.
+digital-phone|device-number|en|on a phone?|on this device?
+digital-phone|device-number|ko|휴대폰에서|이 기기에서
+device-next|wire-desk|en|before we start?|before we begin?
+class-teach|study-notes|en|before class.|before the lesson.
+class-teach|study-notes|ko|수업 전에 수업 필기를|수업 전에 필기한 내용을
+office-favor|work-supplies|en|while I'm out of the office?|while I'm away?
+office-cal|work-desk work-station|en|get back to my desk.|get back to the office.
+office-cal|work-desk work-station|ko|자리로|사무실로
+office-switch|work-meal|en|before lunch.|before noon.
+office-switch|work-meal|ko literal|점심 전에|정오 전에
+office-end|work-meal work-collect work-calendar|en|before the team comes in|before everyone gets in
+office-end|work-meal work-collect work-calendar|ko literal|팀원들이 출근하기 전에|모두 출근하기 전에
+play-try|art-watercolor|en alt|with me?|together?
+play-reminder|art-watercolor|en|with them whenever|together whenever
+play-tradition|art-watercolor|en|with my family|as a family
+play-view|art-watercolor|en|with a few people|alongside a few people
+play-despite|art-sculpt art-jewelry art-candle art-film|en|still make time|still find time

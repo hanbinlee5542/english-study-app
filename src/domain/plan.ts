@@ -1,3 +1,4 @@
+import {editionOf} from './editions'
 import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } from './model'
 import { type Progress, type Track } from './progress'
 import {diverseFresh} from './selection'
@@ -47,7 +48,8 @@ export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:nu
  if(['choice','listen'].includes(type)&&choices.length!==4)throw new Error('보기 네 개를 만들 수 없어요. 다른 유형을 골라 주세요.')
  const cue=type==='spelling'?spellingCue(item,bank):type==='dictate'?dictationCue(item,bank):undefined
  const personal=item.id.startsWith('user-')?{en:item.en,ko:item.ko}:undefined
- return {id:uid(),item:item.id,...(personal?{personal}:{}),...(cue?{cue}:{}),...senseSnapshot(item),type,retry,choices,words,...blank}
+ const edition=editionOf(item)
+ return {id:uid(),item:item.id,...(edition?{edition}:{}),...(personal?{personal}:{}),...(cue?{cue}:{}),...senseSnapshot(item),type,retry,choices,words,...blank}
 }
 export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}
 type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean,scope?:SenseScope,prior?:Question[]}

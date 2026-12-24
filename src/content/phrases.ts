@@ -32,6 +32,8 @@ export function adjacentExpression(words:string[],index:number){
   if(entry.en==='a little'&&smallThings.has(next))return false
   if(entry.en==='on the right'&&correctChoices.has(next))return false
   if(entry.en==='to go'&&!takeout(words,index))return false
+  if(entry.en==='after that'&&next&&!['i','we','you','he','she','it','they',"i'll","we'll","let's"].includes(next))return false
+  if(entry.en==='find time'&&next==='travel')return false
   if(entry.en==='no longer'&&next==='than')return false
   if(entry.en==='on my own'&&['terms','phone','computer','time','birthday','account','page','desk','screen'].includes(next))return false
   if(entry.en==='head out'&&['my','your','his','her','its','their','our'].includes(words[index-1]))return false

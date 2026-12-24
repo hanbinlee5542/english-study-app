@@ -411,3 +411,5 @@ spot|2|건강|명사|부위/지점/곳|통증이 어디에 있는지 가리킬 �
 lead|3|사회/직장/건강|동사|초래하다/~로 이어지다/일으키다/가져오다|어떤 행동이 원인이 되어 결과가 나타날 때|Lack of sleep can lead to mistakes.|잠이 부족하면 실수하기 쉬워요.|lid
 home|1|일상/건강|부사|집에/집에서/집에 머물러|외출하지 않고 쉬거나 남아 있는 상황|I stayed home and read a book.|집에 있으면서 책을 읽었어요.
 work|1|일상/직장|명사|직장/일터/근무지/회사|출근길이나 퇴근길에 오가는 목적지|I usually bike to work.|저는 보통 자전거로 출근해요.
+alongside|3|일상/취미/직장|전치사|~와 함께/함께/같이/나란히|사람들이 한 팀으로 활동하는 상황|I worked alongside my sister at the cafe.|저는 카페에서 언니와 같이 일했어요.
+alongside|3|여행/자연|전치사|~의 옆에/옆에/나란히/바로 옆에/따라서|길이나 물길이 길게 뻗은 위치를 말할 때|The bike path runs alongside the river.|자전거 도로가 강을 따라 나 있어요.

@@ -2407,3 +2407,7 @@ training|훈련|@ manual
 litter|쓰레기|picks/pick/picking/picked up @
 access|접근|@ to fresh food
 work|직장|at @ $;go/goes/went/going/get/got/getting/walk/walking/walked/drive/drove/driving/bike/biking/biked/ride/riding/run/commute/commuting/way/back/return/heading to @;on my/your/our/their way to @;back from @;home from @;at @ today;left for @
+alongside|~와 함께|@ a few people;worked @ my/our/her/his;working @ my/our/other
+alongside|~의 옆에|runs/run/ran @ the river/road/canal/lake/highway;parked @ the
+get|도착하다|before everyone @ in tomorrow
+before|전에|@ anything else;@ the lesson $

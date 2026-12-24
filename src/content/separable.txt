@@ -18,7 +18,7 @@ type up||it;them;notes;report;letter;minutes
 find out||it;truth;answer;reason
 back up||file;files;computer;photos;data;phone;document;documents;folder
 write down||it;them;this;that;idea;ideas;word;words;answer;answers;name;names;address;number;phone number;question;questions;details;date;dates;directions;points;key points
-turn down|낮추다|music;heat;radio;tv;television;sound;temperature;volume;noise;lights
+turn down|낮추다|music;heat;radio;tv;television;sound;temperature;volume;noise;lights;air conditioner;air conditioning
 turn down|거절하다|offer;job offer;proposal;invitation;request;application;job;opportunity;him;her;me;us
 turn down||it;them;this;that
 break down|나누어 설명하다|problem;idea;cost;costs;task;process;question;sentence;numbers;steps
@@ -35,5 +35,5 @@ take out|꺼내다|wallet;phone;keys;book;notebook;pen;pencil;laptop
 take out|내다 버리다|trash;garbage
 take out|데리고 나가다|parents;family;mom;dad;team
 take out||it;them
-get back|되찾다|it;them;money;wallet;phone;bag;keys;deposit;passport;ticket;tickets;book;books;bike;car;coat;card;shoes;camera;credit card;key;watch;id
+get back|되찾다|it;them;money;wallet;phone;bag;keys;deposit;security deposit;passport;ticket;tickets;book;books;bike;car;coat;card;shoes;camera;credit card;key;watch;id
 take away||it;them;old one;empty plates;plates;trash;tray;boxes;dishes;food;chairs;phone;toy

@@ -3,7 +3,7 @@
 0	일상/여행	명사	room	방/객실	ɹum	[["0","일상/여행","명사","방/객실","침대와 가구가 있는 곳","There's a small bed in my room.","제 방에는 작은 침대가 있어요.",""],["2","일상/여행","명사","공간/자리/여유","사람이나 물건을 더 수용할 수 있는지 말할 때","Is there room for one more person?","한 명 더 들어갈 자리가 있나요?",""]]
 0	일상	명사	door	문	dɔɹ		Our house has a red door.	우리 집은 문이 빨간색이에요.
 0	일상	명사	wall	벽	wɔl		The clock is on the wall.	시계가 벽에 걸려 있어요.	시계가 벽에 붙어 있으므로 on the wall이라고 해요.	a brick wall 벽돌담
-0	일상	명사	floor	바닥/층	flɔɹ		My bag is on the floor.	가방이 바닥에 있어요.
+0	일상	명사	floor	바닥/마룻바닥	flɔɹ	[["0","일상","명사","바닥/마룻바닥","방에서 발을 딛는 면","My bag is on the floor.","가방이 바닥에 있어요.",""],["1","일상/여행","명사","층/층수","건물 안에서 엘리베이터로 오르내리는 단위","My office is on the third floor.","제 사무실은 3층에 있어요.",""]]
 0	일상	명사	chair	의자	tʃɛɹ	[["0","일상","명사","의자","앉을 때 쓰는 가구","We need a table and two chairs.","탁자 하나와 의자 두 개가 필요해요.",""],["4","직장/사회","명사","의장/위원장/회장","회의를 진행하는 사람","The chair opened the meeting.","의장이 회의를 시작했어요.",""],["5","직장/사회","동사","주재하다/사회를 보다","토론이나 회의를 이끌 때","Will you chair the discussion?","토론을 진행해 주실래요?",""]]
 0	일상	명사	table	탁자/식탁/테이블	ˈteɪbəl		We need a table and two chairs.	탁자 하나와 의자 두 개가 필요해요.
 0	일상	명사	bed	침대	bɛd		There's a small bed in my room.	제 방에는 작은 침대가 있어요.
@@ -2100,7 +2100,7 @@
 4	직장	명사	revenue	매출/수입	ˈɹɛvəˌnu
 4	직장	명사	turnover	매출액/이직률	ˈtɝˌnoʊvɚ
 4	직장	명사	invoice	송장/청구서	ˈɪnvɔɪs
-4	직장	명사	deposit	예금/보증금	dəˈpɑzɪt
+3	일상	명사	deposit	보증금/임대 보증금	dəˈpɑzɪt	[["3","일상","명사","보증금/임대 보증금","집을 빌리며 집주인에게 맡기는 돈","When will I get my deposit back?","보증금은 언제 돌려받을 수 있나요?",""],["3","여행/쇼핑","명사","예약금/계약금/선금","객실이나 상품을 미리 확보하려고 내는 돈","The hotel asks for a small deposit.","그 호텔은 소액의 예약금을 받아요.",""],["3","일상/직장","동사","입금하다/예금하다/맡기다","현금이나 수표를 계좌에 넣을 때","Can I deposit this check here?","여기서 이 수표를 입금할 수 있나요?",""],["4","직장/일상","명사","예금/입금/예치금","은행 계좌에 넣는 돈","I'd like to make a deposit.","입금하고 싶어요.",""],["5","자연","명사","퇴적물/광상/매장층","흙이나 광물이 한곳에 쌓인 것","They found a deposit of copper.","그들은 구리 광상을 발견했어요.",""]]
 4	직장	명사	asset	자산	ˈæˌsɛt
 4	직장	명사	liability	부채/법적 책임	ˌlaɪəˈbɪlɪti
 4	직장	명사	property	재산/부동산	ˈpɹɑpɚti
@@ -2507,7 +2507,7 @@
 2	건강/자연	동사	cover	덮다/가리다	ˈkʌvɚ	[["2","건강/자연","동사","덮다/가리다","손으로 눈앞이 안 보이게 할 때","Cover your eyes with your hands.","두 손으로 눈을 가려 봐요.",""],["2","학교/일상","명사","표지/덮개","책의 맨 앞면","Look at the cover of this book.","이 책 표지를 봐요.",""],["3","직장/쇼핑","동사","부담하다/보장하다/지불하다/충당하다","누가 비용을 맡는지 물을 때","Does the warranty cover repairs?","보증으로 수리비가 처리되나요?",""],["3","직장/학교","동사","다루다/포함하다","수업에서 배우는 내용","We'll cover the last chapter today.","오늘은 마지막 장을 다룰 거예요.",""]]
 2	건강	형용사	sore	아픈/쓰린	sɔɹ		I woke up with a sore throat.	아침에 일어나 보니 목이 아팠어요.
 2	건강	형용사	pale	창백한/핏기가 없는	peɪl	[["2","건강","형용사","창백한/핏기가 없는","얼굴에 혈색이 없어 보일 때","You look a little pale.","얼굴이 좀 창백해 보여요.",""],["3","일상/쇼핑","형용사","연한/옅은/흐린","색이 아주 약하게 보일 때","We painted the walls pale blue.","우리는 벽을 연한 파란색으로 칠했어요.",""]]
-2	건강	형용사	blind	앞을 볼 수 없는/눈이 먼/시각 장애가 있는	blaɪnd		My neighbor is blind and reads books in braille.	제 이웃은 시각 장애가 있어서 점자로 된 책을 읽어요.
+2	건강	형용사	blind	앞을 볼 수 없는/눈이 먼/시각 장애가 있는	blaɪnd	[["2","건강","형용사","앞을 볼 수 없는/눈이 먼/시각 장애가 있는","시력을 잃었거나 볼 수 없는 상태","My neighbor is blind and reads books in braille.","제 이웃은 시각 장애가 있어서 점자로 된 책을 읽어요.",""],["3","일상","명사","블라인드/창 가리개/가림막","창문에서 빛을 가리는 물건","Pull down the blind to keep the sun out.","햇빛을 막게 블라인드를 내려 주세요.",""]]
 2	건강	형용사	deaf	귀가 안 들리는/청각 장애가 있는	dɛf		My grandfather is deaf in one ear.	할아버지는 한쪽 귀가 들리지 않아요.	어느 쪽 귀인지 in 뒤에 덧붙일 수 있어요.
 2	건강/자연	형용사	alive	살아 있는	əˈlaɪv		Is that plant still alive?	저 식물은 아직 살아 있나요?	살아 있는 상태를 말할 때 보통 be나 stay 뒤에 써요.
 2	건강/자연	형용사	dead	죽은	dɛd		We picked up the dead leaves in the yard.	우리는 마당에서 말라 죽은 잎들을 주웠어요.
@@ -3456,7 +3456,7 @@
 3	자연	명사	clay	점토/찰흙	kleɪ		The kids made little bowls out of clay.	아이들이 찰흙으로 작은 그릇을 만들었어요.
 3	자연	명사	coal	석탄	koʊl		The museum has an old engine that ran on coal.	박물관에는 석탄으로 움직이던 옛날 엔진이 있어요.
 3	자연	명사	gasoline	휘발유	ˈɡæsəˌlin		The car ran out of gasoline just outside town.	마을을 막 벗어난 곳에서 차에 휘발유가 떨어졌어요.	미국에서는 일상 대화에서 gasoline을 흔히 gas로 줄여요.	a gas station 주유소
-3	자연	명사	iron	철/쇠	ˈaɪɚn		That gate is made of iron.	저 문은 철로 만들어졌어요.
+2	일상	명사	iron	다리미	ˈaɪɚn	[["2","일상","명사","다리미","주름을 펼 때 열을 내는 도구","Did I unplug the iron?","내가 다리미 플러그를 뽑았던가?",""],["2","일상","동사","다림질하다/옷을 다리다/다리다","옷에 생긴 주름을 펼 때","Could you iron my shirt?","셔츠 좀 다려 줄래요?",""],["3","자연","명사","철/쇠/철분","자석에 붙는 금속이나 영양소","That gate is made of iron.","저 문은 철로 만들어졌어요.",""]]
 3	자연	명사	copper	구리	ˈkɑpɚ		My grandfather used to collect old copper coins.	할아버지는 오래된 구리 동전을 모으시곤 했어요.
 3	자연	명사	diamond	다이아몬드	ˈdaɪmənd		A tiny diamond sparkled in the ring.	반지에 박힌 작은 다이아몬드가 반짝였어요.
 3	자연	명사	mineral	광물/무기질	ˈmɪnɚəl		Can you identify this mineral by its color?	색깔만 보고 이게 무슨 광물인지 알 수 있어요?
@@ -4253,7 +4253,7 @@
 3	일상	동사	fulfill	이행하다/충족하다	fʊlˈfɪl		She fulfilled her promise to call every Sunday.	그녀는 일요일마다 전화하겠다는 약속을 지켰어요.	약속이나 의무를 이행한다는 뜻이에요.	keep a promise 약속을 지키다
 3	일상	동사	isolate	고립시키다/격리하다	ˈaɪsəˌleɪt		Try not to isolate yourself when you're stressed.	스트레스를 받을 때 혼자만 있으려 하지 마세요.	isolate yourself는 스스로 다른 사람과 거리를 둔다는 뜻이에요.
 3	일상	동사	refresh	기분을 상쾌하게 하다/새로 고치다	ɹɪˈfɹɛʃ		A quick walk outside refreshed me.	잠깐 밖에서 걷고 나니 기분이 상쾌해졌어요.	I felt refreshed처럼 기분이 개운해졌다고 말할 수도 있어요.
-3	일상	동사	furnish	가구를 비치하다/제공하다	ˈfɝnɪʃ		How much did it cost to furnish the apartment?	아파트에 가구를 들이는 데 얼마 들었어요?	공간을 목적어로 쓰면 그곳에 가구를 갖춰 놓는다는 뜻이에요.
+3	일상	동사	furnish	가구를 비치하다/가구를 들이다/가구를 갖추다	ˈfɝnɪʃ	[["3","일상","동사","가구를 비치하다/가구를 들이다/가구를 갖추다","입주 전에 침대나 책상 등을 들여놓을 때","How much did it cost to furnish the apartment?","아파트에 가구를 들이는 데 얼마 들었어요?","","","공간을 목적어로 쓰면 그곳에 가구를 갖춰 놓는다는 뜻이에요.",""],["5","직장","동사","제공하다/제출하다/내주다","요청받은 자료나 증거를 정식으로 건넬 때","Please furnish proof of payment.","결제 증빙 자료를 제출해 주세요.",""]]
 4	일상	형용사	unacceptable	받아들일 수 없는/용납할 수 없는	ˌʌnækˈsɛptəbəl
 1	기술	명사	TV	텔레비전/티브이	ˌtiˈvi		Can you turn down the TV volume?	텔레비전 소리를 좀 줄여 줄래요?
 1	기술	명사	Wi-Fi	와이파이/무선 인터넷	ˈwaɪˌfaɪ		Is there free Wi-Fi here?	여기 무료 와이파이가 있나요?
@@ -6144,7 +6144,7 @@
 5	사회	명사	viability	실행 가능성/생존 가능성	vaɪəˈbɪləti
 5	사회	명사	arbitrator	중재인	ˈɑɹbɪˌtɹeɪtɚ
 5	사회	명사	coordinator	조정 담당자/진행자	koʊˈɔɹdəˌneɪtɚ
-5	사회	명사	lease	임대차 계약	lis
+3	일상/사회	명사	lease	임대차 계약/임대 계약/임대 계약서/임대차 계약서	lis	[["3","일상/사회","명사","임대차 계약/임대 계약/임대 계약서/임대차 계약서","집을 빌릴 때 기간과 조건을 적어 두는 문서","Our lease ends in June.","우리 임대차 계약은 6월에 끝나요.",""],["4","일상/직장","동사","임차하다/빌리다/임대차 계약을 하다","일정 기간 돈을 내고 공간이나 장비를 사용할 때","We lease our office from a local company.","우리는 지역 회사에서 사무실을 빌려 쓰고 있어요.",""]]
 5	사회	형용사	conditional	조건부의/조건이 붙은	kənˈdɪʃənəl
 5	사회	동사	soar	급등하다/치솟다	sɔɹ
 5	사회	동사	defy	거부하다/맞서다	dɪˈfaɪ
@@ -6807,7 +6807,7 @@
 3	여행	명사	ranger	공원 관리원/산림 관리원	ˈɹeɪndʒɚ		A park ranger showed us the trail to the lookout.	공원 관리원이 전망대로 가는 길을 알려 줬어요.	전망이 좋은 지점을 lookout 또는 lookout point라고 해요.
 3	여행	명사	lookout	전망대/망을 보는 곳	ˈlʊˌkaʊt		A park ranger showed us the trail to the lookout.	공원 관리원이 전망대로 가는 길을 알려 줬어요.
 3	자연	동사	overflow	넘치다/범람하다	ˌoʊvɚˈfloʊ		The river overflowed its banks after two days of rain.	이틀간 내린 비로 강물이 둑을 넘어 범람했어요.	강물이 둑을 넘어갈 때 overflow its banks라고 해요.
-3	자연	동사	leak	새다/새어 나오다	lik		Water is leaking through the tent roof.	텐트 천장에서 물이 새고 있어요.	물이나 공기가 새어 나오는 곳은 through나 from 뒤에 말해요.
+3	자연/일상	동사	leak	새다/새어 나오다/새어 나가다	lik	[["3","자연/일상","동사","새다/새어 나오다/새어 나가다","물이나 공기가 틈을 통해 빠져나올 때","Water is leaking through the tent roof.","텐트 천장에서 물이 새고 있어요.","","","물이나 공기가 새어 나오는 곳은 through나 from 뒤에 말해요.",""],["3","일상","명사","누수/새는 곳/누출","배관이나 지붕의 틈에서 물이 흐르는 현상","There's a leak under the sink.","싱크대 아래에 물이 새는 곳이 있어요.",""],["4","기술/사회","명사","유출/정보 유출/누설","외부에 알려진 비공개 정보","The company reported a data leak.","회사는 데이터 유출 사실을 알렸어요.",""],["4","사회/직장","동사","누설하다/유출하다/흘리다","비공개 내용을 다른 사람에게 알릴 때","Who leaked the report to the press?","누가 언론에 보고서를 흘렸나요?",""]]
 3	자연	동사	drown	물에 빠져 죽다/익사하다	dɹaʊn		A lifeguard saved the boy from drowning.	인명 구조원이 물에 빠져 죽을 뻔한 소년을 구했어요.	save someone from 뒤에 위험한 상황을 동명사로 이을 수 있어요.
 3	자연	동사	splash	물을 튀기다/물을 끼얹다	splæʃ		A wave splashed seawater onto my shoes.	파도가 내 신발에 바닷물을 튀겼어요.
 3	자연	동사	thaw	녹다/녹이다	θɔ		The ground begins to thaw in March.	3월이면 얼었던 땅이 녹기 시작해요.	냉동식품을 해동할 때도 써요.
@@ -7312,3 +7312,170 @@
 2	음식	형용사	chewy	쫄깃한/질긴/씹는 맛이 있는	ˈtʃui		I like cookies that are chewy in the middle.	저는 가운데가 쫀득한 쿠키를 좋아해요.	쿠키에는 쫄깃하다는 좋은 뜻으로, 고기에는 질기다는 뜻으로도 써요.
 2	음식	형용사	crisp	아삭한/바삭한/바삭바삭한	kɹɪsp	[["2","음식","형용사","아삭한/바삭한/바삭바삭한","한 입 베어 물면 가볍게 부서지는 식감","This apple is crisp and sweet.","이 사과는 아삭하고 달아요.",""],["3","자연","형용사","상쾌한/시원한/서늘한","공기가 맑고 기분 좋게 쌀쌀할 때","I love the crisp air in October.","10월의 상쾌한 공기가 좋아요.",""],["4","기술","형용사","선명한/또렷한/명료한","화면이나 소리가 뚜렷할 때","The new screen shows a crisp image.","새 화면에서는 영상이 선명하게 보여요.",""]]
 2	음식	형용사	leftover	남은/먹고 남은	ˈlɛfˌtoʊvɚ		Let's use the leftover rice to make fried rice.	남은 밥으로 볶음밥을 만들자.	명사 앞에서 남은 재료를 꾸며요. 남은 음식을 통틀어 말할 때는 leftovers를 써요.
+1	일상	명사	dorm	기숙사/학생 기숙사	dɔɹm		I share a dorm room with a friend.	친구와 기숙사 방을 같이 써요.	dormitory를 짧게 말한 표현이에요. 기숙사 방은 dorm room이라고 해요.
+1	일상/여행	명사	lobby	로비/현관 홀	ˈlɑbi	[["1","일상/여행","명사","로비/현관 홀","호텔 입구에서 사람을 기다리는 장소","I'll meet you in the lobby.","로비에서 만나요.",""],["5","사회","동사","로비하다/영향력을 행사하다/청원 활동을 하다","정책을 바꾸기 위해 결정권자를 설득할 때","Residents plan to lobby for safer streets.","주민들은 더 안전한 거리를 만들도록 관계자들을 설득할 계획이에요.",""]]
+1	일상	명사	fireplace	벽난로	ˈfaɪɚˌpleɪs		We sat by the fireplace and talked.	우리는 벽난로 옆에 앉아 이야기를 나눴어요.
+1	일상	명사	chimney	굴뚝	ˈtʃɪmni		Smoke rose from the chimney.	굴뚝에서 연기가 피어올랐어요.
+1	일상	명사	mattress	매트리스	ˈmætɹəs		This mattress is a little too firm for me.	저한테는 이 매트리스가 조금 딱딱해요.	단단한 매트리스는 firm, 푹신한 매트리스는 soft로 표현해요.
+2	일상	명사	condo	콘도/개인 소유 아파트/분양 아파트	ˈkɑndoʊ		My aunt owns a condo near the beach.	이모는 해변 근처에 아파트 한 채를 가지고 계세요.	condominium을 줄인 말이에요. 미국에서는 건물 안에서 각 가구가 따로 소유하는 집을 주로 가리켜요.
+2	일상	명사	townhouse	연립 주택/타운하우스	ˈtaʊnˌhaʊs		We live in a townhouse with a small yard.	우리는 작은 마당이 있는 연립 주택에 살아요.
+2	일상	명사	loft	다락/다락방/복층 공간	lɔft		We turned the loft into a reading space.	다락을 책 읽는 공간으로 꾸몄어요.
+2	일상	명사	housemate	한집에 사는 사람/하우스메이트/동거인	ˈhaʊsmeɪt		My housemate and I take turns taking out the trash.	같이 사는 친구와 저는 번갈아 가며 쓰레기를 내다 버려요.	방은 따로 쓰더라도 한집에 살면 housemate라고 할 수 있어요.
+2	일상	명사	homeowner	주택 소유자/집주인	ˈhoʊˌmoʊnɚ		The homeowner showed us around the kitchen.	집주인이 우리에게 주방을 구경시켜 줬어요.	homeowner는 집을 소유한 사람이고 landlord는 집을 임대하는 사람이에요.
+2	일상	명사	landlady	여성 집주인/여자 집주인	ˈlændˌleɪdi		Our landlady lives upstairs.	여성 집주인이 위층에 사세요.	여성 집주인을 가리키는 말이에요. 성별을 구분하지 않고 landlord라고도 해요.
+2	일상	명사	skyscraper	고층 빌딩/마천루/초고층 건물	ˈskaɪˌskɹeɪpɚ		The tallest skyscraper in town is near the river.	이 도시에서 가장 높은 빌딩은 강 근처에 있어요.
+2	일상	명사	mansion	대저택/저택	ˈmænʃən		The old mansion is now a museum.	그 오래된 저택은 지금 박물관이에요.
+2	일상	명사	hut	오두막/작은 집	hʌt		They spent the night in a wooden hut.	그들은 나무 오두막에서 하룻밤을 보냈어요.
+2	일상	명사	corridor	복도/통로	ˈkɔɹədɚ		Our room is at the end of the corridor.	저희 방은 복도 끝에 있어요.	미국의 집이나 학교 복도에는 hallway도 많이 써요.
+2	일상	명사	terrace	테라스/야외 공간	ˈtɛɹəs		Let's have breakfast on the terrace.	테라스에서 아침을 먹자.
+2	일상	명사	lounge	휴게실/라운지	laʊndʒ		You can wait in the lounge downstairs.	아래층 휴게실에서 기다리셔도 돼요.
+3	일상	명사	condominium	콘도미니엄/개인 소유 아파트/분양 아파트	ˌkɑndəˈmɪniəm		This condominium has two bedrooms and a balcony.	이 아파트에는 침실 두 개와 발코니가 있어요.	일상에서는 짧게 condo라고도 해요.
+3	일상	명사	duplex	두 가구용 주택/두 세대 주택	ˈduˌplɛks		My grandparents live in one half of a duplex.	조부모님은 두 세대가 사는 주택의 한쪽에 살아요.	미국에서 한 건물에 독립된 두 집이 있는 주택을 가리켜요.
+3	일상	명사	bungalow	단층집/단층 주택	ˈbʌŋɡəˌloʊ		The little bungalow has no stairs.	그 작은 단층집은 계단이 없어요.
+2	학교	명사	unit	단원/과	ˈjunət	[["2","학교","명사","단원/과","교과서에서 한 주제로 묶인 부분","We'll start the next unit on Friday.","금요일에 다음 단원을 시작할 거예요.",""],["3","일상","명사","한 세대/한 가구/주거 공간/한 호","아파트에서 문을 따로 쓰는 독립된 공간","Is the upstairs unit still available?","위층 집은 아직 비어 있나요?",""],["3","학교/기술","명사","단위/측정 단위","길이나 무게 등을 잴 때 기준이 되는 양","A meter is a unit of length.","미터는 길이의 단위예요.",""],["4","직장","명사","부서/팀/조직 단위","회사 안에서 한 가지 업무를 맡은 조직","She leads our research unit.","그녀는 우리 연구 부서를 이끌어요.",""]]
+3	일상	명사	listing	매물 정보/매물/부동산 매물/매물 광고	ˈlɪstɪŋ	[["3","일상","명사","매물 정보/매물/부동산 매물/매물 광고","집을 구할 때 확인하는 사진과 가격 안내","The listing says the apartment has a balcony.","매물 정보에는 아파트에 발코니가 있다고 나와요.",""],["3","직장","명사","채용 공고/구인 광고/구인 공고","회사에서 직원을 뽑는다고 알리는 글","I found your job listing online.","온라인에서 귀사의 채용 공고를 봤어요.",""]]
+3	일상	명사	interior	내부/실내/안	ˌɪnˈtɪɹiɚ		The interior looks brighter with white walls.	벽을 흰색으로 하니 실내가 더 밝아 보여요.
+3	일상	명사	exterior	외부/외관/바깥	ɪkˈstɪɹiɚ		We painted the exterior of the house blue.	집 외부를 파란색으로 칠했어요.
+4	사회	명사	dwelling	주거지/거처/주택	ˈdwɛlɪŋ		The barn was converted into a dwelling.	헛간을 사람이 사는 집으로 개조했어요.	집이나 주거 공간을 격식 있게 표현하는 명사예요.
+4	사회	명사	occupancy	입주/점유/거주	ˈɑkjəpənsi		The apartment will be ready for occupancy in May.	이 아파트는 5월에 입주할 수 있을 거예요.	ready for occupancy는 입주할 준비가 됐다는 뜻이에요.
+3	여행	명사	lodging	숙소/숙박	ˈlɑdʒɪŋ		The price includes meals and lodging.	이 요금에는 식사와 숙박이 포함돼요.
+3	여행	명사	lodge	산장/숙박 시설/롯지	lɑdʒ		We stayed at a ski lodge near the mountain.	우리는 산 근처의 스키 산장에 묵었어요.
+3	일상	동사	sublet	전대하다/다시 세놓다/재임대하다	ˈsʌˌblɛt		I plan to sublet my room for the summer.	여름 동안 제가 빌린 방을 다른 사람에게 다시 세놓을 생각이에요.	빌린 공간을 다른 사람에게 다시 빌려주는 동사예요. 과거형과 과거분사도 sublet이에요.
+3	일상	동사	renovate	개조하다/보수하다/새로 단장하다	ˈɹɛnəˌveɪt		We want to renovate the kitchen next year.	내년에는 주방을 새로 단장하고 싶어요.
+3	일상	동사	remodel	구조를 바꾸다/개조하다/리모델링하다	ɹiˈmɑdəl		How long did it take to remodel the bathroom?	욕실을 고치는 데 얼마나 걸렸어요?	미국식 과거형은 remodeled처럼 l을 하나 써요.
+3	일상	동사	disassemble	분해하다/해체하다	ˌdɪsəˈsɛmbəl		Can we disassemble the desk before we move?	이사 전에 책상을 분해할 수 있을까요?	더 편한 말투로는 take the desk apart라고 해요.
+3	일상	동사	declutter	잡동사니를 치우다/불필요한 물건을 정리하다/정리하다	ˌdiˈklʌtɚ		I spent the weekend trying to declutter my closet.	주말 내내 옷장에 쌓인 잡동사니를 정리했어요.
+2	일상	형용사	cozy	아늑한/포근한/편안한	ˈkoʊzi		The warm lights make this room feel cozy.	따뜻한 조명 덕분에 이 방이 아늑하게 느껴져요.
+2	일상	형용사	spacious	넓은/널찍한	ˈspeɪʃəs		The kitchen is more spacious than I expected.	주방이 생각보다 넓어요.
+2	일상	형용사	roomy	넉넉한/널찍한/넓은	ˈɹumi		The closet is roomy enough for both of us.	옷장이 우리 둘이 쓰기에 충분히 넓어요.	방뿐 아니라 옷이나 차 안처럼 공간에 여유가 있을 때도 써요.
+2	일상	형용사	unfurnished	가구가 없는/가구가 딸리지 않은	ʌnˈfɝnɪʃt		Is the apartment furnished or unfurnished?	이 집은 가구가 딸려 있나요, 비어 있나요?	입주할 때 가구가 제공되지 않는 집을 설명해요.
+2	일상	형용사	spotless	티 없이 깨끗한/아주 깨끗한	ˈspɑtləs		The kitchen was spotless when we moved in.	우리가 이사 왔을 때 주방은 아주 깨끗했어요.
+3	일상	형용사	cluttered	어수선한/잡동사니가 많은/어지러운	ˈklʌtɚd		My desk gets cluttered so quickly.	제 책상은 금세 어질러져요.
+3	일상	형용사	soundproof	방음이 되는/방음 처리된	ˈsaʊndpɹuf		The studio walls are soundproof.	스튜디오 벽은 방음이 돼요.
+3	일상	형용사	drafty	외풍이 드는/틈새바람이 드는	ˈdɹæfti		It gets drafty near the window in winter.	겨울에는 창문 가까이 외풍이 들어요.	문이나 창틈으로 바람이 들어올 때 쓰는 형용사예요.
+3	일상	형용사	airtight	공기가 통하지 않는/밀폐된	ˈɛɹˌtaɪt		Keep the beans in an airtight jar.	원두는 밀폐되는 병에 보관하세요.
+3	일상	형용사	bedside	침대 옆의/머리맡의	ˈbɛdˌsaɪd		I put a small lamp on the bedside table.	침대 옆 탁자에 작은 등을 놓았어요.	bedside table은 미국에서 nightstand라고도 해요.
+2	일상	명사	driveway	진입로/차고 앞길	ˈdɹaɪvˌweɪ		Can I park in your driveway?	집 앞 진입로에 주차해도 될까요?	도로에서 차고나 집으로 이어지는 짧은 차도를 말해요.
+2	일상	명사	walkway	보행로/통로/산책로	ˈwɔˌkweɪ		A covered walkway connects the two buildings.	지붕이 있는 통로가 두 건물을 연결해요.
+2	일상	명사	stairway	계단/계단 통로	ˈstɛɹˌweɪ		The stairway leads to the roof.	그 계단은 옥상으로 이어져요.
+2	일상	명사	railing	난간	ˈɹeɪlɪŋ		Hold on to the railing as you go down.	내려갈 때 난간을 잡으세요.
+2	일상	명사	deck	야외 나무 바닥/데크/야외 테라스	dɛk	[["2","일상","명사","야외 나무 바닥/데크/야외 테라스","집 뒤에 나무판으로 만든 휴식 공간","We had breakfast on the back deck.","우리는 집 뒤 데크에서 아침을 먹었어요.",""],["3","여행","명사","갑판","배에서 바깥 공기를 쐴 수 있는 곳","Passengers watched the sunset from the upper deck.","승객들이 위쪽 갑판에서 해가 지는 모습을 바라봤어요.",""],["3","취미","명사","카드 한 벌/한 벌/카드 한 묶음","여럿이 게임할 때 섞어서 나누는 세트","Bring a deck of cards.","카드 한 벌 가져오세요.",""]]
+2	일상	명사	courtyard	안뜰/마당	ˈkɔɹˌtjɑɹd		There's a small fountain in the courtyard.	안뜰에 작은 분수가 있어요.
+2	일상	명사	cellar	지하 저장실/지하실	ˈsɛlɚ		They store jars of jam in the cellar.	그들은 지하 저장실에 잼을 병에 담아 보관해요.	지하 공간 중 물건을 보관하는 용도를 강조할 때 써요.
+2	일상	명사	entryway	현관/출입구	ˈɛntɹiweɪ		Please leave your shoes in the entryway.	신발은 현관에 벗어 두세요.
+2	일상	명사	doorframe	문틀	ˈdɔɹfɹeɪm		He bumped his head on the doorframe.	그는 문틀에 머리를 부딪쳤어요.
+2	일상	명사	doorknob	둥근 문손잡이/문손잡이	ˈduɹnɑb		I turned the doorknob, but the door wouldn't open.	문손잡이를 돌렸는데 문이 열리지 않았어요.
+2	일상	명사	knob	둥근 손잡이/조절 손잡이/손잡이	nɑb		Turn the knob to the left.	손잡이를 왼쪽으로 돌리세요.
+2	일상	명사	padlock	자물쇠	ˈpædˌlɑk		I put a padlock on the shed door.	창고 문에 자물쇠를 달았어요.
+2	일상	명사	doormat	현관 매트/발매트	ˈdɔɹˌmæt		Please wipe your feet on the doormat.	현관 매트에 신발을 털고 들어오세요.
+2	일상	명사	lantern	랜턴/등불	ˈlæntɚn		We hung a lantern outside the tent.	텐트 바깥에 랜턴을 달았어요.
+2	일상	명사	lampshade	전등갓/램프 갓	ˈlæmpʃeɪd		The new lampshade softens the light.	새 전등갓이 빛을 부드럽게 해 줘요.
+3	일상	명사	veranda	베란다/지붕이 있는 툇마루	vɚˈændə		We sat on the veranda and watched the rain.	우리는 베란다에 앉아 비가 내리는 걸 구경했어요.	집 바깥을 따라 지붕을 씌운 공간을 가리켜요.
+3	일상	명사	foyer	현관 홀/건물 입구/현관	ˈfɔɪɚ		Please wait in the foyer by the front desk.	안내 데스크 옆 현관 홀에서 기다려 주세요.
+3	일상	명사	banister	계단 난간/난간 손잡이	ˈbænɪstɚ		I ran my hand along the smooth banister.	매끈한 계단 난간을 따라 손을 쭉 움직였어요.
+3	일상	명사	awning	차양/차양막	ˈɑnɪŋ		We stood under the store's awning until the rain stopped.	비가 그칠 때까지 가게 차양 아래 서 있었어요.
+3	일상	명사	skylight	천창/지붕 창문	ˈskaɪˌlaɪt		Sunlight comes through the skylight in the morning.	아침에는 천창으로 햇빛이 들어와요.
+3	일상	명사	gutter	빗물받이/빗물 홈통	ˈɡʌtɚ		The gutter is full of leaves.	빗물받이에 나뭇잎이 가득해요.	지붕 가장자리를 따라 빗물을 모으는 홈통이에요.
+3	일상	명사	drainpipe	배수관/빗물관	ˈdɹeɪnpaɪp		I heard water running through the drainpipe.	배수관으로 물이 흘러가는 소리가 들렸어요.
+3	일상	명사	doorstop	문 고정 장치/문 멈춤쇠	ˈdɔɹstɑp		I used a doorstop to keep the door open.	문을 열어 두려고 문 고정 장치를 썼어요.
+3	일상	명사	intercom	인터폰/구내 통화 장치	ˈɪntɚˌkɑm		Call me on the intercom when you arrive.	도착하면 인터폰으로 연락해 주세요.
+3	일상	명사	peephole	들여다보는 구멍/현관문 확인 구멍	ˈpiphoʊl		She looked through the peephole before opening the door.	그녀는 문을 열기 전에 현관문에 난 구멍으로 밖을 확인했어요.
+3	일상	명사	latch	빗장/걸쇠/잠금쇠	lætʃ		Lift the latch to open the gate.	문을 열려면 걸쇠를 들어 올리세요.
+3	일상	명사	hinge	경첩/돌쩌귀	hɪndʒ		The bottom hinge on the door is loose.	문 아래쪽 경첩이 헐거워요.
+3	일상	명사	drape	커튼/두꺼운 커튼	dɹeɪp		One drape is longer than the other.	커튼 한쪽이 다른 쪽보다 길어요.	두 쪽으로 된 커튼은 보통 drapes라는 복수형으로 말해요.
+3	일상	명사	rod	막대/봉	ɹɑd		The curtain rod is a little too short.	커튼 봉이 조금 짧아요.
+3	일상	명사	chandelier	샹들리에	ʃændəˈlɪɹ		A glass chandelier hangs above the dining table.	식탁 위에 유리 샹들리에가 달려 있어요.
+3	일상	명사	ornament	장식품/장식물	ˈɔɹnəmənt		I hung a small ornament on the tree.	나무에 작은 장식품을 달았어요.
+3	일상	명사	planter	화분/화초를 심는 상자	ˈplæntɚ		We're growing herbs in a planter by the window.	우리는 창가 화분에 허브를 키워요.
+3	일상	명사	mower	잔디 깎는 기계/잔디깎이	ˈmoʊɚ		Can I borrow your lawn mower this weekend?	이번 주말에 잔디 깎는 기계 좀 빌려도 될까요?
+3	일상	명사	sprinkler	살수기/스프링클러	ˈspɹɪŋklɚ		The sprinkler turns on at six every morning.	살수기는 매일 아침 6시에 켜져요.
+4	일상	명사	downspout	빗물 선홈통/낙수관	ˈdaʊnspaʊt		Water poured out of the downspout.	빗물 선홈통에서 물이 쏟아져 나왔어요.	지붕에서 지면 쪽으로 빗물을 내려보내는 세로 관이에요.
+4	일상	명사	rafter	지붕 서까래/서까래	ˈɹæftɚ		A bird built a nest on a rafter in the barn.	새 한 마리가 헛간 서까래에 둥지를 틀었어요.
+3	자연/기술	명사	beam	빛줄기/광선/한 줄기 빛	bim	[["3","자연/기술","명사","빛줄기/광선/한 줄기 빛","한 방향으로 뻗어 나가는 빛","A beam of light came through the window.","빛 한 줄기가 창문을 통해 들어왔어요.",""],["4","일상","명사","들보/대들보/보","건물 구조에서 가로로 놓여 무게를 받치는 목재","A wooden beam supports the roof.","나무 들보가 지붕을 받치고 있어요.",""],["4","감정","동사","활짝 웃다/밝게 웃다/환하게 웃다","기쁜 마음이 얼굴에 드러날 때","She beamed with pride.","그녀는 뿌듯한 마음에 활짝 웃었어요.",""]]
+4	일상	명사	conservatory	유리 온실/햇볕이 드는 유리방	kənˈsɝvətɔɹi		We grow lemons in the conservatory.	우리는 유리 온실에서 레몬을 키워요.
+3	여행	명사	pavement	포장 도로/포장된 길/포장된 바닥	ˈpeɪvmənt		The pavement is still wet from the rain.	비가 와서 포장된 길이 아직 젖어 있어요.	미국에서는 포장된 도로나 바닥을, 영국에서는 흔히 인도를 가리켜요.
+2	일상	명사	bookend	책꽂이 받침/책 지지대/북엔드	ˈbʊˌkɛnd		A heavy bookend keeps the books upright.	무게가 나가는 책 받침 덕분에 책들이 똑바로 서 있어요.
+2	일상	명사	pillowcase	베갯잇/베개 커버	ˈpɪloʊkeɪs		Can I get a clean pillowcase?	깨끗한 베갯잇 하나 받을 수 있을까요?
+2	일상	명사	bedding	침구/이부자리	ˈbɛdɪŋ		Does the rental include bedding?	이 숙소에 침구도 제공되나요?	이불과 시트처럼 침대에서 쓰는 물건을 한데 묶어 부르는 말이에요.
+2	일상	명사	comforter	두꺼운 이불/솜이불	ˈkʌmfɚtɚ		I need a thicker comforter for winter.	겨울에 쓸 더 두꺼운 이불이 필요해요.
+2	일상	명사	crib	아기 침대	kɹɪb		The baby is asleep in the crib.	아기가 아기 침대에서 잠들어 있어요.
+2	일상	명사	cot	간이침대/접이식 침대	kɑt		The hotel put a folding cot in our room.	호텔에서 우리 방에 접이식 간이침대를 놓아 줬어요.	미국 영어에서 cot은 보통 간이침대이고 아기 침대는 crib이에요.
+2	일상	명사	quilt	누비이불/퀼트 이불	kwɪlt		My grandmother made this quilt by hand.	이 누비이불은 할머니가 손수 만드셨어요.
+2	일상	명사	washcloth	세수 수건/작은 수건	ˈwɑʃˌklɔθ		There's a clean washcloth by the sink.	세면대 옆에 깨끗한 세수 수건이 있어요.
+2	일상	명사	nightstand	침대 옆 탁자/협탁	ˈnaɪtˌstænd		I left my glasses on the nightstand.	안경을 침대 옆 탁자에 두고 왔어요.
+2	일상	명사	recliner	등받이가 젖혀지는 의자/리클라이너	ɹɪˈklaɪnɚ		My dad likes to read in his recliner.	아빠는 등받이가 젖혀지는 의자에 앉아 책 읽기를 좋아하세요.
+2	일상	명사	bunk	이층 침대의 한 칸/침상/간이 침상	bʌŋk		Do you want the top bunk or the bottom bunk?	이층 침대 위에서 잘래, 아래에서 잘래?
+3	일상	명사	headboard	침대 머리판	ˈhɛdˌbɔɹd		I propped a pillow against the headboard.	침대 머리판에 베개를 기대 놓았어요.
+3	일상	명사	bedspread	침대 덮개/침대보	ˈbɛdˌspɹɛd		The blue bedspread matches the curtains.	파란 침대보가 커튼과 잘 어울려요.
+3	일상	명사	duvet	이불/속이 채워진 이불	duˈveɪ		I washed the duvet cover this morning.	오늘 아침에 이불 커버를 빨았어요.	duvet cover는 두툼한 이불을 넣어 쓰는 커버예요. 끝의 t는 소리 내지 않아요.
+3	일상	명사	futon	요/바닥에 까는 이불/소파 침대	ˈfutɑn		This futon folds out into a bed.	이 소파는 펼치면 침대가 돼요.	미국에서는 펴서 침대로 쓰는 소파를 가리키기도 해요.
+3	일상	명사	ottoman	발 받침 의자/등받이 없는 의자	ˈɑtəmən		She rested her feet on the ottoman.	그녀는 발 받침 의자에 발을 올려놓고 쉬었어요.
+3	일상	명사	vanity	세면대 수납장/화장대	ˈvænəti	[["3","일상","명사","세면대 수납장/화장대","세면대 아래나 거울 앞에 놓는 가구","We keep spare towels in the bathroom vanity.","욕실 세면대 수납장에 여분의 수건을 보관해요.",""],["5","감정","명사","허영심/허영/자만심","겉으로 보이는 모습에 지나치게 신경 쓰는 마음","He bought the watch out of vanity.","그는 허영심에 그 시계를 샀어요.",""]]
+3	일상	명사	fixture	고정 설비/부착물/설비	ˈfɪkstʃɚ		The light fixture above the sink needs repair.	싱크대 위에 달린 조명 기구를 수리해야 해요.	건물에 고정해 두는 설비예요. 조명 장치는 light fixture라고 해요.
+2	일상	명사	tub	욕조/목욕통	tʌb		The bathroom has a tub and a separate shower.	욕실에는 욕조와 샤워 공간이 따로 있어요.	일상 대화에서는 bathtub을 tub으로 줄여요.
+2	일상	명사	showerhead	샤워기 헤드/샤워기	ˈʃaʊɚhɛd		Can someone fix the showerhead in room five?	5호실 샤워기 좀 고쳐 주실 분 계신가요?
+2	일상	명사	dispenser	자동 공급기/디스펜서/용기	dɪˈspɛnsɚ		The soap dispenser is empty.	비누 디스펜서가 비었어요.	버튼을 누르거나 손을 대면 내용물이 나오는 용기나 장치예요.
+2	일상	명사	razor	면도기	ˈɹeɪzɚ		I need a new blade for my razor.	면도기에 쓸 새 면도날이 필요해요.
+2	일상	명사	detergent	세제/세탁 세제	dɪˈtɝdʒənt		We're almost out of laundry detergent.	세탁 세제가 거의 다 떨어졌어요.
+2	일상	명사	bleach	표백제	blitʃ		These towels smell like bleach.	이 수건들에서 표백제 냄새가 나요.
+2	일상	명사	softener	유연제/섬유 유연제	ˈsɔfənɚ		Do you use fabric softener on towels?	수건을 빨 때 섬유 유연제를 쓰세요?
+2	일상	명사	hamper	빨래 바구니/세탁물 바구니	ˈhæmpɚ	[["2","일상","명사","빨래 바구니/세탁물 바구니","더러워진 옷을 모아 두는 곳","Put your socks in the hamper.","양말은 빨래 바구니에 넣어.",""],["4","직장/사회","동사","방해하다/지장을 주다/저해하다","어떤 일을 제때 진행하기 어렵게 만들 때","Heavy snow could hamper deliveries.","폭설로 배송에 지장이 생길 수 있어요.",""]]
+2	일상	명사	clothesline	빨랫줄	ˈkloʊzlaɪn		The sheets are drying on the clothesline.	시트가 빨랫줄에 널려 말라 가고 있어요.
+2	일상	명사	clothespin	빨래집게	ˈkloʊðzpɪn		One clothespin fell into the grass.	빨래집게 하나가 풀밭에 떨어졌어요.
+2	일상	명사	duster	먼지떨이	ˈdʌstɚ		I used a long duster to reach the top shelf.	맨 위 선반까지 닿도록 긴 먼지떨이를 썼어요.
+3	일상	명사	bidet	비데	bɪˈdeɪ		Does this bathroom have a bidet?	이 욕실에는 비데가 있나요?	끝의 t를 소리 내지 않고 두 번째 음절에 힘을 줘요.
+3	일상	명사	plunger	뚫어뻥/압축기	ˈplʌndʒɚ		Is there a plunger in the bathroom?	욕실에 뚫어뻥이 있나요?
+3	일상	명사	dumpster	대형 쓰레기통/공용 쓰레기통	ˈdʌmpstɚ		The dumpster is behind the building.	대형 쓰레기통은 건물 뒤에 있어요.
+3	일상	명사	disposal	처리/폐기	dɪˈspoʊzəl		We asked about the cost of waste disposal.	폐기물 처리 비용을 물어봤어요.
+3	일상	명사	roach	바퀴벌레	ɹoʊtʃ		I saw a roach in the hallway.	복도에서 바퀴벌레를 한 마리 봤어요.	cockroach를 짧게 부르는 말이에요.
+3	일상	명사	termite	흰개미	ˈtɝmaɪt		A termite can chew through wood.	흰개미는 나무를 갉아 뚫을 수 있어요.
+3	일상	명사	mildew	곰팡이/습기 때문에 생기는 곰팡이	ˈmɪlˌdu		There's mildew on the shower curtain.	샤워 커튼에 곰팡이가 피었어요.
+3	일상	명사	rust	녹/쇠에 슨 녹	ɹʌst		I noticed a little rust on the handle.	손잡이에 녹이 조금 슨 걸 발견했어요.	녹이 슬었다고 할 때는 형용사 rusty를 써요.
+4	일상	명사	infestation	해충이 들끓음/만연/해충의 침입	ˌɪnfɛˈsteɪʃən		The tenants reported a mouse infestation.	세입자들은 쥐가 들끓는다고 알렸어요.
+2	일상	동사	scrub	문질러 닦다/박박 닦다	skɹʌb		I had to scrub the pan twice.	프라이팬을 두 번이나 문질러 닦아야 했어요.	솔이나 수세미로 세게 문질러 닦는 동작이에요.
+2	일상	동사	polish	광을 내다/윤을 내다/닦다	ˈpɑlɪʃ		I need to polish my shoes before the interview.	면접 전에 구두를 닦아야 해요.	구두나 가구의 표면이 반짝이도록 문지르는 동작이에요.
+3	일상	동사	clog	막히다/막다	klɑɡ		Hair can clog the shower drain.	머리카락 때문에 샤워실 배수구가 막힐 수 있어요.	막혀 있는 상태는 The drain is clogged.라고 해요.
+3	일상	동사	unclog	막힌 것을 뚫다/뚫다	ˌʌnˈklɑɡ		Could someone unclog the sink?	누가 싱크대 좀 뚫어 주실 수 있나요?
+3	일상	동사	creak	삐걱거리다/삐걱 소리가 나다	kɹik		The stairs creak when I walk on them.	계단을 밟을 때마다 삐걱거려요.
+3	일상	동사	rattle	달그락거리다/덜컹거리다	ˈɹætəl		The windows rattle when the wind blows.	바람이 불면 창문이 덜컹거려요.
+3	일상	형용사	moldy	곰팡이가 핀/곰팡이 난	ˈmoʊldi		The bread was already moldy.	빵에 벌써 곰팡이가 피어 있었어요.
+3	일상	형용사	rusty	녹슨/녹이 슨	ˈɹʌsti	[["3","일상","형용사","녹슨/녹이 슨","오래된 금속 표면이 갈색으로 변했을 때","The gate has a rusty hinge.","대문 경첩에 녹이 슬었어요.",""],["3","학교/취미","형용사","실력이 녹슨/서툴러진/감이 떨어진/예전 같지 않은","한동안 연습을 하지 못해 예전만큼 잘 안 될 때","My English is a little rusty.","영어를 한동안 안 썼더니 감이 좀 떨어졌어요.",""]]
+3	일상	형용사	squeaky	삐걱거리는/찍찍거리는	ˈskwiki		That squeaky door woke the baby.	저 문이 삐걱거리는 바람에 아기가 깼어요.
+3	일상	명사	plumbing	배관/수도 설비/배관 공사	ˈplʌmɪŋ		There's a problem with the plumbing upstairs.	위층 배관에 문제가 있어요.	끝의 b는 소리 내지 않아요. 배관을 고치는 사람은 plumber예요.
+3	일상	명사	handyman	집수리 기사/수리공	ˈhændiˌmæn		We hired a handyman to fix the door.	문을 고치려고 수리공을 불렀어요.	여러 가지 집수리 일을 하는 사람을 가리켜요. 복수형은 handymen이에요.
+3	일상	명사	toolbox	공구함/공구 상자	ˈtulˌbɔks		The hammer is in the red toolbox.	망치는 빨간 공구함 안에 있어요.
+3	일상	명사	screw	나사/나사못	skɹu		One screw is missing from the shelf.	선반에 나사 하나가 빠져 있어요.
+3	일상	명사	screwdriver	드라이버/나사돌리개	ˈskɹuˌdɹaɪvɚ		Can I borrow a small screwdriver?	작은 드라이버 좀 빌릴 수 있을까요?
+3	일상	명사	wrench	렌치/스패너	ɹɛntʃ		I used a wrench to tighten the bolt.	렌치로 볼트를 조였어요.	맨 앞의 w는 소리 내지 않아요.
+3	일상	명사	pliers	펜치/플라이어	ˈplaɪɚz		Pass me that pair of pliers, please.	저 펜치 좀 건네주세요.	두 손잡이가 한 쌍을 이뤄서 a pair of pliers라고 해요.
+3	일상/기술	명사	drill	드릴/전동 드릴/구멍 뚫는 공구	dɹɪl	[["3","일상/기술","명사","드릴/전동 드릴/구멍 뚫는 공구","벽이나 판자에 구멍을 낼 때 쓰는 도구","Can I borrow your drill?","드릴 좀 빌릴 수 있을까요?",""],["3","학교/직장","명사","훈련/반복 연습/연습","비상 상황을 가정해 대처 방법을 익힐 때","We had a fire drill at school.","학교에서 소방 훈련을 했어요.",""],["3","일상/기술","동사","구멍을 뚫다/뚫다/드릴로 뚫다","회전하는 공구로 벽이나 나무를 파낼 때","Drill a hole in the board.","판자에 구멍을 하나 뚫으세요.",""]]
+3	일상	명사	boiler	보일러	ˈbɔɪlɚ		The boiler stopped working last night.	어젯밤에 보일러가 고장 났어요.
+3	일상	명사	radiator	라디에이터/방열기	ˈɹeɪdiˌeɪtɚ		The radiator in my room is cold.	제 방에 있는 라디에이터가 차가워요.
+3	일상	명사	furnace	난방로/난방 장치	ˈfɝnəs		The furnace makes a noise when it starts.	난방 장치가 작동하기 시작할 때 소리가 나요.	미국 주택에서는 공기를 데워 집 안으로 보내는 난방 장치를 가리키기도 해요.
+3	일상	명사	thermostat	온도 조절기	ˈθɝməˌstæt		Who changed the setting on the thermostat?	누가 온도 조절기 설정을 바꿨어요?
+3	일상	명사	vent	통풍구/환기구	vɛnt		Cold air is coming through the vent.	통풍구에서 찬 공기가 나와요.
+3	일상	명사	ventilation	환기/통풍	ˌvɛntəˈleɪʃən		This room needs better ventilation.	이 방은 환기가 더 잘돼야 해요.
+3	일상	명사	breaker	차단기/회로 차단기	ˈbɹeɪkɚ		The electrician checked the breaker in the garage.	전기 기사가 차고에 있는 차단기를 점검했어요.	회로 차단기는 circuit breaker라고도 해요.
+3	일상	명사	fuse	퓨즈/안전 퓨즈	fjuz		The repair shop replaced a blown fuse.	수리점에서 끊어진 퓨즈를 교체했어요.	퓨즈가 끊어졌다고 할 때는 The fuse blew.라고 해요.
+3	일상	명사	dehumidifier	제습기	ˌdihjuˈmɪdəfaɪɚ		We run a dehumidifier in the basement.	우리는 지하실에 제습기를 틀어요.	습기를 빼는 기기는 dehumidifier, 습도를 높이는 기기는 humidifier예요.
+3	일상	명사	insulation	단열재/단열/절연	ˌɪnsəˈleɪʃən		We added insulation to the attic.	다락에 단열재를 더 넣었어요.
+3	일상	명사	tile	타일/기와	taɪl		There's a crack in one of the floor tiles.	바닥 타일 하나에 금이 갔어요.
+3	일상	명사	cement	시멘트	səˈmɛnt		The workers mixed cement with sand and water.	작업자들이 시멘트에 모래와 물을 섞었어요.
+3	일상	명사	concrete	콘크리트	kənˈkɹit		This bench is made of concrete.	이 벤치는 콘크리트로 만들었어요.
+3	일상	명사	hardwood	단단한 목재/경재	ˈhɑɹdˌwʊd		The apartment has hardwood floors.	그 아파트는 원목 마루가 깔려 있어요.	주택 광고에서 hardwood floors는 원목으로 된 바닥을 말해요.
+3	일상	명사	plank	널빤지/판자	plæŋk		We replaced a loose plank on the deck.	데크에서 헐거워진 널빤지 한 장을 교체했어요.
+4	기술	명사	bracket	받침대/고정용 꺾쇠/브래킷	ˈbɹækɪt		The shelf needs another bracket in the middle.	선반 가운데에 받침대가 하나 더 필요해요.
+4	기술	명사	switchboard	배전반/교환대	ˈswɪtʃˌbɔɹd		I called the hotel switchboard and asked for room twelve.	호텔 교환대로 전화해서 12호실을 연결해 달라고 했어요.
+4	기술	명사	sealant	밀봉제/실란트	ˈsilənt		The sealant around the window is peeling off.	창틀 주변의 밀봉제가 벗겨지고 있어요.
+4	기술	명사	caulk	틈새 충전재/코킹제	kɑk		The caulk around the tub has started to crack.	욕조 둘레의 틈새 충전재에 금이 가기 시작했어요.
+4	기술	명사	laminate	합판형 마감재/라미네이트	ˈlæmənət		We chose laminate for the kitchen floor.	주방 바닥재로 라미네이트를 선택했어요.
+4	기술	명사	vinyl	비닐/비닐 소재	ˈvaɪnəl		The kitchen floor is covered in vinyl.	주방 바닥에는 비닐 장판이 깔려 있어요.
+4	기술	명사	linoleum	리놀륨/바닥 장판 재료	lɪˈnoʊliəm		The old linoleum in the hallway is worn out.	복도에 깔린 오래된 리놀륨이 다 닳았어요.
+4	기술	명사	plywood	합판	ˈplaɪˌwʊd		He built the shelves from sheets of plywood.	그는 합판으로 선반을 만들었어요.
+4	기술	명사	parquet	조각 나무 바닥재/쪽매 마루	pɑɹˈkeɪ		I love the pattern on this parquet floor.	이 쪽매 마루의 무늬가 정말 마음에 들어요.
+4	기술	명사	plaster	회반죽/석고 반죽	ˈplæstɚ		Some plaster fell from the ceiling.	천장에서 회반죽이 조금 떨어졌어요.
+4	기술	명사	drywall	석고 보드/석고판	ˈdɹaɪˌwɑl		The movers left a dent in the drywall.	이삿짐을 옮기던 사람들이 석고 보드 벽을 움푹 들어가게 했어요.
+4	기술	명사	grout	타일 줄눈재/줄눈 모르타르	ɡɹaʊt		The grout between the tiles is gray.	타일 사이의 줄눈은 회색이에요.
+4	기술	명사	masonry	벽돌 공사/석조 공사/조적	ˈmeɪsənɹi		The brick masonry around the window needs repair.	창문 둘레의 벽돌 구조물을 수리해야 해요.
+4	직장	명사	roofer	지붕 수리공/지붕 시공 기술자	ˈɹufɚ		The roofer found a small leak above the kitchen.	지붕 수리공이 주방 위쪽 지붕에서 물이 조금 새는 곳을 찾았어요.
+4	일상	형용사	flammable	불이 잘 붙는/인화성의/가연성의	ˈflæməbəl		The label says the liquid is flammable.	라벨에는 그 액체에 불이 잘 붙는다고 적혀 있어요.

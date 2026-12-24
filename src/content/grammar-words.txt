@@ -81,3 +81,6 @@ be동사|동사|be
 구동사|표현|take_on take_away
 동사구|표현|have_time have_a_moment have_a_signal have_any_idea have_no_way_to have_little_choice_but_to
 동명사|표현|have_trouble
+명사구|표현|living_room washing_machine trash_can light_switch air_conditioner air_conditioning bed_frame bunk_bed power_outage smoke_detector security_deposit utility_bill open_house real_estate_agent circuit_breaker garbage_disposal extension_cord
+전치사|표현|for_rent
+구동사|표현|move_into move_out_of

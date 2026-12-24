@@ -30,3 +30,46 @@ tidy|2|일상|동사|정리하다/치우다/정돈하다|방 안 물건을 제�
 tidy|2|일상/직장|형용사|깔끔한/정돈된/말끔한|책상 위가 깨끗한 상태|How do you keep your desk so tidy?|어떻게 책상을 그렇게 깔끔하게 유지해요?
 shut|2|일상|동사|닫다/닫히다|문이나 창문이 더는 열려 있지 않게 할 때|Could you shut the window?|창문 좀 닫아 주시겠어요?
 shut|2|일상|형용사|닫힌/문을 닫은/감은|눈을 감고 있는 상태|Keep your eyes shut for a moment.|잠시 눈을 감고 있어요.
+floor|0|일상|명사|바닥/마룻바닥|방에서 발을 딛는 면|My bag is on the floor.|가방이 바닥에 있어요.
+floor|1|일상/여행|명사|층/층수|건물 안에서 엘리베이터로 오르내리는 단위|My office is on the third floor.|제 사무실은 3층에 있어요.
+blind|2|건강|형용사|앞을 볼 수 없는/눈이 먼/시각 장애가 있는|시력을 잃었거나 볼 수 없는 상태|My neighbor is blind and reads books in braille.|제 이웃은 시각 장애가 있어서 점자로 된 책을 읽어요.
+blind|3|일상|명사|블라인드/창 가리개/가림막|창문에서 빛을 가리는 물건|Pull down the blind to keep the sun out.|햇빛을 막게 블라인드를 내려 주세요.
+iron|3|자연|명사|철/쇠/철분|자석에 붙는 금속이나 영양소|That gate is made of iron.|저 문은 철로 만들어졌어요.
+iron|2|일상|명사|다리미|주름을 펼 때 열을 내는 도구|Did I unplug the iron?|내가 다리미 플러그를 뽑았던가?
+iron|2|일상|동사|다림질하다/옷을 다리다/다리다|옷에 생긴 주름을 펼 때|Could you iron my shirt?|셔츠 좀 다려 줄래요?
+leak|3|자연/일상|동사|새다/새어 나오다/새어 나가다|물이나 공기가 틈을 통해 빠져나올 때|Water is leaking through the tent roof.|텐트 천장에서 물이 새고 있어요.
+leak|3|일상|명사|누수/새는 곳/누출|배관이나 지붕의 틈에서 물이 흐르는 현상|There's a leak under the sink.|싱크대 아래에 물이 새는 곳이 있어요.
+leak|4|기술/사회|명사|유출/정보 유출/누설|외부에 알려진 비공개 정보|The company reported a data leak.|회사는 데이터 유출 사실을 알렸어요.
+leak|4|사회/직장|동사|누설하다/유출하다/흘리다|비공개 내용을 다른 사람에게 알릴 때|Who leaked the report to the press?|누가 언론에 보고서를 흘렸나요?
+furnish|3|일상|동사|가구를 비치하다/가구를 들이다/가구를 갖추다|입주 전에 침대나 책상 등을 들여놓을 때|How much did it cost to furnish the apartment?|아파트에 가구를 들이는 데 얼마 들었어요?
+furnish|5|직장|동사|제공하다/제출하다/내주다|요청받은 자료나 증거를 정식으로 건넬 때|Please furnish proof of payment.|결제 증빙 자료를 제출해 주세요.
+lease|3|일상/사회|명사|임대차 계약/임대 계약/임대 계약서/임대차 계약서|집을 빌릴 때 기간과 조건을 적어 두는 문서|Our lease ends in June.|우리 임대차 계약은 6월에 끝나요.
+lease|4|일상/직장|동사|임차하다/빌리다/임대차 계약을 하다|일정 기간 돈을 내고 공간이나 장비를 사용할 때|We lease our office from a local company.|우리는 지역 회사에서 사무실을 빌려 쓰고 있어요.
+deposit|4|직장/일상|명사|예금/입금/예치금|은행 계좌에 넣는 돈|I'd like to make a deposit.|입금하고 싶어요.
+deposit|3|일상|명사|보증금/임대 보증금|집을 빌리며 집주인에게 맡기는 돈|When will I get my deposit back?|보증금은 언제 돌려받을 수 있나요?
+deposit|3|여행/쇼핑|명사|예약금/계약금/선금|객실이나 상품을 미리 확보하려고 내는 돈|The hotel asks for a small deposit.|그 호텔은 소액의 예약금을 받아요.
+deposit|3|일상/직장|동사|입금하다/예금하다/맡기다|현금이나 수표를 계좌에 넣을 때|Can I deposit this check here?|여기서 이 수표를 입금할 수 있나요?
+deposit|5|자연|명사|퇴적물/광상/매장층|흙이나 광물이 한곳에 쌓인 것|They found a deposit of copper.|그들은 구리 광상을 발견했어요.
+listing|3|일상|명사|매물 정보/매물/부동산 매물/매물 광고|집을 구할 때 확인하는 사진과 가격 안내|The listing says the apartment has a balcony.|매물 정보에는 아파트에 발코니가 있다고 나와요.
+listing|3|직장|명사|채용 공고/구인 광고/구인 공고|회사에서 직원을 뽑는다고 알리는 글|I found your job listing online.|온라인에서 귀사의 채용 공고를 봤어요.
+unit|3|일상|명사|한 세대/한 가구/주거 공간/한 호|아파트에서 문을 따로 쓰는 독립된 공간|Is the upstairs unit still available?|위층 집은 아직 비어 있나요?
+unit|2|학교|명사|단원/과|교과서에서 한 주제로 묶인 부분|We'll start the next unit on Friday.|금요일에 다음 단원을 시작할 거예요.
+unit|3|학교/기술|명사|단위/측정 단위|길이나 무게 등을 잴 때 기준이 되는 양|A meter is a unit of length.|미터는 길이의 단위예요.
+unit|4|직장|명사|부서/팀/조직 단위|회사 안에서 한 가지 업무를 맡은 조직|She leads our research unit.|그녀는 우리 연구 부서를 이끌어요.
+beam|4|일상|명사|들보/대들보/보|건물 구조에서 가로로 놓여 무게를 받치는 목재|A wooden beam supports the roof.|나무 들보가 지붕을 받치고 있어요.
+beam|3|자연/기술|명사|빛줄기/광선/한 줄기 빛|한 방향으로 뻗어 나가는 빛|A beam of light came through the window.|빛 한 줄기가 창문을 통해 들어왔어요.
+beam|4|감정|동사|활짝 웃다/밝게 웃다/환하게 웃다|기쁜 마음이 얼굴에 드러날 때|She beamed with pride.|그녀는 뿌듯한 마음에 활짝 웃었어요.
+lobby|1|일상/여행|명사|로비/현관 홀|호텔 입구에서 사람을 기다리는 장소|I'll meet you in the lobby.|로비에서 만나요.
+lobby|5|사회|동사|로비하다/영향력을 행사하다/청원 활동을 하다|정책을 바꾸기 위해 결정권자를 설득할 때|Residents plan to lobby for safer streets.|주민들은 더 안전한 거리를 만들도록 관계자들을 설득할 계획이에요.
+deck|2|일상|명사|야외 나무 바닥/데크/야외 테라스|집 뒤에 나무판으로 만든 휴식 공간|We had breakfast on the back deck.|우리는 집 뒤 데크에서 아침을 먹었어요.
+deck|3|여행|명사|갑판|배에서 바깥 공기를 쐴 수 있는 곳|Passengers watched the sunset from the upper deck.|승객들이 위쪽 갑판에서 해가 지는 모습을 바라봤어요.
+deck|3|취미|명사|카드 한 벌/한 벌/카드 한 묶음|여럿이 게임할 때 섞어서 나누는 세트|Bring a deck of cards.|카드 한 벌 가져오세요.
+hamper|2|일상|명사|빨래 바구니/세탁물 바구니|더러워진 옷을 모아 두는 곳|Put your socks in the hamper.|양말은 빨래 바구니에 넣어.
+hamper|4|직장/사회|동사|방해하다/지장을 주다/저해하다|어떤 일을 제때 진행하기 어렵게 만들 때|Heavy snow could hamper deliveries.|폭설로 배송에 지장이 생길 수 있어요.
+drill|3|일상/기술|명사|드릴/전동 드릴/구멍 뚫는 공구|벽이나 판자에 구멍을 낼 때 쓰는 도구|Can I borrow your drill?|드릴 좀 빌릴 수 있을까요?
+drill|3|학교/직장|명사|훈련/반복 연습/연습|비상 상황을 가정해 대처 방법을 익힐 때|We had a fire drill at school.|학교에서 소방 훈련을 했어요.
+drill|3|일상/기술|동사|구멍을 뚫다/뚫다/드릴로 뚫다|회전하는 공구로 벽이나 나무를 파낼 때|Drill a hole in the board.|판자에 구멍을 하나 뚫으세요.
+rusty|3|일상|형용사|녹슨/녹이 슨|오래된 금속 표면이 갈색으로 변했을 때|The gate has a rusty hinge.|대문 경첩에 녹이 슬었어요.
+rusty|3|학교/취미|형용사|실력이 녹슨/서툴러진/감이 떨어진/예전 같지 않은|한동안 연습을 하지 못해 예전만큼 잘 안 될 때|My English is a little rusty.|영어를 한동안 안 썼더니 감이 좀 떨어졌어요.
+vanity|3|일상|명사|세면대 수납장/화장대|세면대 아래나 거울 앞에 놓는 가구|We keep spare towels in the bathroom vanity.|욕실 세면대 수납장에 여분의 수건을 보관해요.
+vanity|5|감정|명사|허영심/허영/자만심|겉으로 보이는 모습에 지나치게 신경 쓰는 마음|He bought the watch out of vanity.|그는 허영심에 그 시계를 샀어요.

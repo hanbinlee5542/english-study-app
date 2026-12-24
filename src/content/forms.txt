@@ -511,3 +511,26 @@ creamy creamier creamiest
 @noun
 dice
 lasagna
+@verb
+sublet sublets subletting
+remodel remodels remodeled remodeling remodelled remodelling
+clog clogs clogged clogging
+scrub scrubs scrubbed scrubbing
+unclog unclogs unclogged unclogging
+@noun
+pliers
+handyman handymen
+bedding
+plumbing
+ventilation
+insulation
+plywood
+drywall
+masonry
+@degree
+cozy cozier coziest
+roomy roomier roomiest
+drafty draftier draftiest
+moldy moldier moldiest
+rusty rustier rustiest
+squeaky squeakier squeakiest

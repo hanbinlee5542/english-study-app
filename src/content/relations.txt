@@ -337,3 +337,15 @@ serving portion
 cutlery silverware
 overcook / undercook
 crisp:선명한 clear:선명한
+furnished / unfurnished
+spacious roomy
+interior / exterior
+condo condominium
+dorm dormitory
+cockroach roach
+clog / unclog
+disassemble / assemble:조립하다
+renovate remodel
+spotless clean:깨끗한
+rail:난간 railing
+rent:빌리다 lease:임차하다

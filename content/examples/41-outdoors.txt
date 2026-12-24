@@ -31,7 +31,6 @@ mudslide|A mudslide closed the mountain road for a week.|산에서 진흙이 쏟
 tsunami|The harbor was rebuilt after the tsunami.|쓰나미가 지나간 뒤 항구를 다시 지었어요.
 ranger lookout|A park ranger showed us the trail to the lookout.|공원 관리원이 전망대로 가는 길을 알려 줬어요.|전망이 좋은 지점을 lookout 또는 lookout point라고 해요.
 overflow:overflowed|The river overflowed its banks after two days of rain.|이틀간 내린 비로 강물이 둑을 넘어 범람했어요.|강물이 둑을 넘어갈 때 overflow its banks라고 해요.
-leak:leaking|Water is leaking through the tent roof.|텐트 천장에서 물이 새고 있어요.|물이나 공기가 새어 나오는 곳은 through나 from 뒤에 말해요.
 drown:drowning|A lifeguard saved the boy from drowning.|인명 구조원이 물에 빠져 죽을 뻔한 소년을 구했어요.|save someone from 뒤에 위험한 상황을 동명사로 이을 수 있어요.
 thaw|The ground begins to thaw in March.|3월이면 얼었던 땅이 녹기 시작해요.|냉동식품을 해동할 때도 써요.
 hilly|The route is short but quite hilly.|이 코스는 짧지만 오르내리는 언덕이 꽤 많아요.

@@ -67,4 +67,3 @@ fade:faded|The blue curtains faded in the sun.|파란 커튼이 햇볕에 색이
 fulfill:fulfilled|She fulfilled her promise to call every Sunday.|그녀는 일요일마다 전화하겠다는 약속을 지켰어요.|약속이나 의무를 이행한다는 뜻이에요.|keep a promise 약속을 지키다
 isolate|Try not to isolate yourself when you're stressed.|스트레스를 받을 때 혼자만 있으려 하지 마세요.|isolate yourself는 스스로 다른 사람과 거리를 둔다는 뜻이에요.
 refresh:refreshed|A quick walk outside refreshed me.|잠깐 밖에서 걷고 나니 기분이 상쾌해졌어요.|I felt refreshed처럼 기분이 개운해졌다고 말할 수도 있어요.
-furnish|How much did it cost to furnish the apartment?|아파트에 가구를 들이는 데 얼마 들었어요?|공간을 목적어로 쓰면 그곳에 가구를 갖춰 놓는다는 뜻이에요.

@@ -38,7 +38,6 @@ footprint:footprints muddy|Whose muddy footprints are these?|진흙이 묻은 �
 clay|The kids made little bowls out of clay.|아이들이 찰흙으로 작은 그릇을 만들었어요.
 coal|The museum has an old engine that ran on coal.|박물관에는 석탄으로 움직이던 옛날 엔진이 있어요.
 gasoline|The car ran out of gasoline just outside town.|마을을 막 벗어난 곳에서 차에 휘발유가 떨어졌어요.|미국에서는 일상 대화에서 gasoline을 흔히 gas로 줄여요.|a gas station 주유소
-iron|That gate is made of iron.|저 문은 철로 만들어졌어요.
 copper|My grandfather used to collect old copper coins.|할아버지는 오래된 구리 동전을 모으시곤 했어요.
 diamond tiny|A tiny diamond sparkled in the ring.|반지에 박힌 작은 다이아몬드가 반짝였어요.
 mineral|Can you identify this mineral by its color?|색깔만 보고 이게 무슨 광물인지 알 수 있어요?

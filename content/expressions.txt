@@ -159,3 +159,23 @@
 2|일상|have trouble|어려움을 겪다/애를 먹다/힘들어하다/곤란을 겪다|I had trouble finding the entrance.|입구를 찾느라 애를 먹었어요.|어떤 일이 어려운지 말할 때 뒤에 동명사를 붙여요.|has trouble;had trouble;having trouble
 3|일상|have no way to|~할 방법이 없다/방법이 없다/할 길이 없다|We had no way to contact her.|그녀에게 연락할 방법이 없었어요.|무엇을 할 방법이 없는지 to 뒤에 동사원형으로 이어 말해요.|has no way to;had no way to;having no way to
 4|직장|have little choice but to|~할 수밖에 없다/달리 선택의 여지가 없다/어쩔 수 없이 ~하다/할 수밖에 없다|We had little choice but to cancel the meeting.|회의를 취소할 수밖에 없었어요.|다른 선택지가 거의 없다는 뜻이에요. 결국 할 일은 but to 뒤에 동사원형을 써요.|has little choice but to;had little choice but to;having little choice but to
+1|일상|living room|거실|We play board games in the living room.|우리는 거실에서 보드게임을 해요.|가족이 함께 시간을 보내거나 손님을 맞는 방이에요.|living rooms
+1|일상|washing machine|세탁기|Did you take the clothes out of the washing machine?|세탁기에서 옷 꺼냈어요?|일상에서는 washer라고 줄여 부르기도 해요.|washing machines
+1|일상|trash can|쓰레기통|The trash can is under the sink.|쓰레기통은 싱크대 아래에 있어요.|미국에서 쓰레기통을 가리킬 때 흔히 쓰는 말이에요.|trash cans
+1|일상|light switch|전등 스위치/불을 켜는 스위치/조명 스위치|I can't find the light switch in the dark.|어두워서 전등 스위치를 못 찾겠어요.|앞의 light가 어떤 스위치인지 설명해요.|light switches
+1|일상|air conditioner|에어컨/냉방기|Could you turn the air conditioner down a little?|에어컨을 좀 약하게 해 주시겠어요?|개별 냉방 기기를 가리켜요. 말할 때는 AC라고 줄이기도 해요.|air conditioners
+2|일상|air conditioning|냉방/에어컨/냉방 시설|Is there air conditioning in the bedroom?|침실에 냉방 시설이 있나요?|공간의 냉방 기능이나 설비 전체를 가리킬 때는 셀 수 없는 명사로 써요.
+2|일상|bed frame|침대 틀/침대 프레임|The mattress fits the bed frame perfectly.|매트리스가 침대 틀에 꼭 맞아요.|매트리스를 받쳐 주는 틀이에요.|bed frames
+2|일상|bunk bed|이층 침대/2층 침대|My sister and I shared a bunk bed.|여동생과 저는 이층 침대를 같이 썼어요.|윗자리는 the top bunk, 아랫자리는 the bottom bunk라고 해요.|bunk beds
+2|일상|power outage|정전/전기 공급 중단|The power outage lasted an hour.|정전이 한 시간 동안 이어졌어요.|전기 공급이 끊겼다고 할 때는 The power went out.이라고도 해요.|power outages
+2|일상|smoke detector|연기 감지기/화재 감지기|The smoke detector in the hall is beeping.|복도에서 연기 감지기가 삐 소리를 내요.|smoke가 무엇을 감지하는 장치인지 알려 줘요.|smoke detectors
+2|일상|for rent|임대 중/세놓음/세를 놓는/임대용/임대하는|Is the apartment upstairs still for rent?|위층 아파트 아직 세놓으시나요?|매물 표지판이나 광고에서 빌릴 수 있는 집이나 물건을 가리켜요.
+2|일상|move into|~에 이사하다/이사하다/입주하다/이사 들어가다|We moved into our new place last week.|우리는 지난주에 새집으로 이사했어요.|새로 살게 될 집이나 방을 into 뒤에 붙여요.|moves into;moved into;moving into
+2|일상|move out of|~에서 이사 나가다/이사 나가다/나가다/퇴거하다|When did you move out of the dorm?|언제 기숙사에서 나왔어요?|떠나는 집이나 방을 of 뒤에 붙여요.|moves out of;moved out of;moving out of
+3|일상|security deposit|보증금/임대 보증금/임대차 보증금|How much is the security deposit?|보증금은 얼마예요?|집을 빌릴 때 집주인에게 맡겨 두는 돈을 가리켜요.|security deposits
+3|일상|utility bill|공과금 고지서/공과금/공공요금 고지서/공공요금|Do we split the utility bills evenly?|공과금은 똑같이 나눠 내나요?|전기나 수도처럼 집에서 사용하는 서비스의 요금을 말해요.|utility bills
+3|일상|open house|집 공개 행사/공개 관람/오픈 하우스|We're going to an open house on Saturday.|토요일에 공개하는 매물을 보러 갈 거예요.|주택 매물을 관심 있는 사람들이 둘러볼 수 있게 정해진 시간에 열어 두는 행사예요.|open houses
+3|일상|real estate agent|부동산 중개인/부동산 중개사/공인 중개사|Our real estate agent showed us three homes.|부동산 중개인이 우리에게 집 세 곳을 보여 줬어요.|집이나 땅의 매매와 임대를 중개하는 사람을 뜻해요.|real estate agents
+3|일상|circuit breaker|회로 차단기/차단기|The circuit breaker tripped again.|차단기가 또 내려갔어요.|차단기가 자동으로 내려갈 때는 동사 trip을 써요.|circuit breakers
+3|일상|garbage disposal|음식물 쓰레기 분쇄기/음식물 분쇄기/주방용 분쇄기|The garbage disposal is making a strange noise.|음식물 분쇄기에서 이상한 소리가 나요.|미국의 주방에서 싱크대 아래에 설치하는 기계를 이렇게 불러요.|garbage disposals
+3|일상|extension cord|연장선/전기 연장선/연장 코드|Do you have an extension cord I can borrow?|제가 빌릴 수 있는 전기 연장선이 있나요?|미국에서는 콘센트까지 닿도록 잇는 전선을 이렇게 불러요.|extension cords

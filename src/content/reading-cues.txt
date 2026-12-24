@@ -778,7 +778,7 @@ call|통화|my/your/his/her @;a phone @;give me a @
 call|전화하다|@ me/her/him tonight/after/later;@ her three times;@ in advance
 check|확인하다|@ it before
 # 구동사와 일상 회화
-turn down|낮추다|@ the/your/my music/radio/tv/television/heat/sound/volume/lights/temperature
+turn down|낮추다|@ the/your/my music/radio/tv/television/heat/sound/volume/lights/temperature;@ the air conditioner/conditioning
 turn down|거절하다|@ the/his/her/our/my/an/your offer/proposal/request/job/invitation;@ a job offer
 break down|고장 나다|bus/car/machine/engine/train/van/computer/printer/truck @;@ on the way
 break down|나누어 설명하다|@ the/this/a problem/task/sentence/process/costs;@ * * into steps/parts
@@ -1472,3 +1472,66 @@ serve|제공하다|@ breakfast/lunch/dinner/food/drinks;@ the soup/meal/food/cof
 serve|봉사하다|@ my/our/your/the community/country/neighborhood;@ as a volunteer
 serving|일 인분|one/a/each/single/another @;per @;@ of rice/pasta/soup/chicken/vegetables;two/four @ of
 clear|선명한|@ picture/image/sound/audio/signal;picture/image/sound/audio is/was @;loud and @
+floor|바닥|mop/mops/mopping/mopped/sweep/sweeps/swept/clean/wash/scrub the @;on the @ $;on the @ in/by/near/under/next/at/of/and;wooden/kitchen/bathroom/tile/hardwood @;from/under/beneath/off/across the @;@ is wet/dirty/clean;@ of the room
+floor|층|first/second/third/fourth/fifth/sixth/seventh/eighth/ninth/tenth/ground/top/lower/upper/next/same/which/what/# @;on the @ above/below;one/two/three/four/five @
+blind|앞을 볼 수 없는|is/was/born/went @;@ in one eye;@ and reads;@ people/students
+blind|블라인드|open/close/raise/lower the @;pull down the @;window/venetian @;@ on the window
+iron|철|made of @;cast @;@ ore;rich in @;@ and steel;@ in the blood;@ gate
+iron|다리미|unplug/unplugged the @;a steam @;an @ for my shirt;the @ is hot;turn off the @
+iron|다림질하다|@ my/your/the/this shirt/shirts/dress/pants/suit/clothes;@ clothes;@ a shirt
+leak|새다|water is/was @;@ through the roof/tent;@ from/under/through the pipe/sink/wall;roof/pipe/faucet is @;@ water/oil/gas
+leak|누수|a/the @ under/in/near/by;gas/water/oil @;fix the @
+leak|유출|data/information/security @;@ of private information
+leak|누설하다|@ the report/story/documents/news;@ information;@ to the press
+furnish|가구를 비치하다|@ the/our/my/this apartment/house/room/office;@ a room;@ their new home
+furnish|제공하다|@ proof/evidence/details;@ us/them with;@ the requested information
+lease|임대차 계약|@ ends/expires/runs;sign/renew/break the @;signed a @;the @ says;one-year/year @
+lease|임차하다|@ our/an/the office;@ a car;@ the space from
+deposit|예금|make/made a @;bank/cash/check/direct/savings @;@ into my account;@ at the bank
+deposit|보증금|security @;my/your/the/our @ back;@ on the apartment;return the @
+deposit|예약금|@ was/is nonrefundable;nonrefundable @;@ on the room;@ to reserve/book;hotel asks for a small @
+deposit|입금하다|@ this/a/the/my check;@ money/cash;@ it into my account
+deposit|퇴적물|@ of copper/gold/sand/salt;mineral/gold/copper @
+furnished|가구가 딸린|@ apartment/apartments/house/houses/unit/home/room/rooms/suite/dorm/studio;fully/partly @
+move into|~에 이사하다|@ a/an/the/my/our/their/his/her new place/apartment/house/home/room/dorm/condo;@ the/my/our/their/his/her/a/an apartment/house/condo/dorm/loft/studio;@ a furnished apartment
+move into|~로 이동하다|@ the shade/sun/room/light/line/road/lane;@ a different lane
+move into|~에 진출하다|@ new markets;@ the industry/business/market;@ a new market/field
+move out of|~에서 이사 나가다|@ the/a/an/my/our/their/his/her dorm/house/apartment/condo/studio;@ my/our/their/his/her old apartment/house
+move out of|~에서 벗어나다|@ the way/sun/shade/line/path;@ my/your/his/her way
+listing|매물 정보|apartment/rental/property/house @;@ says the apartment/house;real estate @
+listing|채용 공고|job/employment/vacancy @;@ for a teacher
+unit|한 세대|upstairs/downstairs/rental/apartment @;the @ upstairs/downstairs;@ is for rent
+unit|단원|start the next @;@ of the textbook;review the first @;finish this @
+unit|단위|@ of length/time/measurement/weight/distance;standard/metric @
+unit|부서|research/sales/business/police @
+beam|들보|wooden/steel/support @;@ supports the roof
+beam|빛줄기|@ of light/sunlight;laser/flashlight @
+beam|활짝 웃다|@ with pride/joy;@ at me/us/them
+lobby|로비|in the @;hotel/building @;@ of the hotel
+lobby|로비하다|@ for/against;@ lawmakers/congress
+deck|야외 나무 바닥|back/wooden @;@ behind the house;@ in the backyard
+deck|갑판|upper/lower/main @;@ of the ship/ferry/boat;ship's @
+deck|카드 한 벌|@ of cards;shuffle the @
+hamper|빨래 바구니|laundry @;in/into the @;@ is full of clothes
+hamper|방해하다|@ deliveries/progress/efforts/growth;@ our/their ability
+drill|드릴|borrow your/a/the @;electric/power/cordless @;@ bit
+drill|훈련|fire/safety/evacuation/emergency @;@ at school
+drill|구멍을 뚫다|@ a/the hole;@ holes;@ into the wall
+rusty|녹슨|@ hinge/nail/gate/lock/pipe/chain/bike;gate is @
+rusty|실력이 녹슨|english/french/spanish is @;english/french/spanish is a little @;i'm a bit @;@ at playing
+vanity|세면대 수납장|bathroom @;@ mirror/table;@ in the bathroom
+vanity|허영심|out of @;pride and @;appeal to his/her @
+list|목록|a/the/my/your/our/this/that/contact/vocabulary/shopping/guest/reading/medication/waiting/packing/task @;@ of things/items/names/words
+list|나열하다|please @;@ the main;@ your skills;@ three things
+rent|임대료|the/monthly/weekly/my/our/your/first/last @;pay/paid @;@ includes/is/was;how much is @
+rent|빌리다|@ a/an car/bike/room/house/apartment/condo/locker;@ this apartment;@ it from
+rent|임대하다|@ out;@ the room to
+get|받다|@ the keys;@ a copy of the lease
+get|가져오다|@ some towels;@ me the toolbox
+get|~해지다|@ drafty/cluttered/clogged/rusty/colder/warmer
+have|갖추다|@ two/three bedrooms;@ a balcony/driveway/yard/garage/basement;@ an elevator;@ a fireplace
+have|있다|@ a spare key
+have|지니다|@ a key with me
+have|~하게 하다|@ the leak fixed;@ a plumber check;@ someone look at
+take|필요로 하다|what would it @
+take|걸리다|how long will the repairs @

@@ -1,0 +1,61 @@
+# 집을 찾고 이사하기
+@1 일상 명사
+dorm 기숙사/학생 기숙사;lobby 로비/현관 홀;fireplace 벽난로;chimney 굴뚝;mattress 매트리스
+@2 일상 명사
+condo 콘도/개인 소유 아파트/분양 아파트;townhouse 연립 주택/타운하우스;loft 다락/다락방/복층 공간;housemate 한집에 사는 사람/하우스메이트/동거인;homeowner 주택 소유자/집주인;landlady 여성 집주인/여자 집주인;skyscraper 고층 빌딩/마천루/초고층 건물;mansion 대저택/저택;hut 오두막/작은 집;corridor 복도/통로
+terrace 테라스/야외 공간;lounge 휴게실/라운지
+@3 일상 명사
+condominium 콘도미니엄/개인 소유 아파트/분양 아파트;duplex 두 가구용 주택/두 세대 주택;bungalow 단층집/단층 주택;unit 주거 단위/한 세대/한 가구;listing 매물 정보/매물/등록 정보;interior 내부/실내/안;exterior 외부/외관/바깥
+@4 사회 명사
+dwelling 주거지/거처/주택;occupancy 입주/점유/거주
+@3 여행 명사
+lodging 숙소/숙박;lodge 산장/숙박 시설/롯지
+@3 일상 동사
+sublet 전대하다/다시 세놓다/재임대하다;renovate 개조하다/보수하다/새로 단장하다;remodel 구조를 바꾸다/개조하다/리모델링하다;disassemble 분해하다/해체하다;declutter 잡동사니를 치우다/불필요한 물건을 정리하다/정리하다
+@2 일상 형용사
+cozy 아늑한/포근한/편안한;spacious 넓은/널찍한;roomy 넉넉한/널찍한/넓은;unfurnished 가구가 없는/가구가 딸리지 않은;spotless 티 없이 깨끗한/아주 깨끗한
+@3 일상 형용사
+cluttered 어수선한/잡동사니가 많은/어지러운;soundproof 방음이 되는/방음 처리된;drafty 외풍이 드는/틈새바람이 드는;airtight 공기가 통하지 않는/밀폐된;bedside 침대 옆의/머리맡의
+# 실내와 실외 공간
+@2 일상 명사
+driveway 진입로/차고 앞길;walkway 보행로/통로/산책로;stairway 계단/계단 통로;railing 난간;deck 야외 나무 바닥/데크/야외 테라스;courtyard 안뜰/마당;cellar 지하 저장실/지하실;entryway 현관/출입구;doorframe 문틀;doorknob 둥근 문손잡이/문손잡이
+knob 둥근 손잡이/조절 손잡이/손잡이;padlock 자물쇠;doormat 현관 매트/발매트;lantern 랜턴/등불;lampshade 전등갓/램프 갓
+@3 일상 명사
+veranda 베란다/지붕이 있는 툇마루;foyer 현관 홀/건물 입구/현관;banister 계단 난간/난간 손잡이;awning 차양/차양막;skylight 천창/지붕 창문;gutter 빗물받이/빗물 홈통;drainpipe 배수관/빗물관;doorstop 문 고정 장치/문 멈춤쇠;intercom 인터폰/구내 통화 장치;peephole 들여다보는 구멍/현관문 확인 구멍
+latch 빗장/걸쇠/잠금쇠;hinge 경첩/돌쩌귀;drape 커튼/두꺼운 커튼;rod 막대/봉;chandelier 샹들리에;ornament 장식품/장식물;planter 화분/화초를 심는 상자;mower 잔디 깎는 기계/잔디깎이;sprinkler 살수기/스프링클러
+@4 일상 명사
+downspout 빗물 선홈통/낙수관;rafter 지붕 서까래/서까래;beam 들보/대들보;conservatory 유리 온실/햇볕이 드는 유리방
+@3 여행 명사
+pavement 포장 도로/포장된 길/포장된 바닥
+# 침구와 가구
+@2 일상 명사
+bookend 책꽂이 받침/책 지지대/북엔드;pillowcase 베갯잇/베개 커버;bedding 침구/이부자리;comforter 두꺼운 이불/솜이불;crib 아기 침대;cot 간이침대/접이식 침대;quilt 누비이불/퀼트 이불;washcloth 세수 수건/작은 수건;nightstand 침대 옆 탁자/협탁;recliner 등받이가 젖혀지는 의자/리클라이너
+bunk 이층 침대의 한 칸/침상/간이 침상
+@3 일상 명사
+headboard 침대 머리판;bedspread 침대 덮개/침대보;duvet 이불/속이 채워진 이불;futon 요/바닥에 까는 이불/소파 침대;ottoman 발 받침 의자/등받이 없는 의자;vanity 세면대 수납장/화장대;fixture 고정 설비/부착물/설비
+# 청소와 세탁
+@2 일상 명사
+tub 욕조/목욕통;showerhead 샤워기 헤드/샤워기;dispenser 자동 공급기/디스펜서/용기;razor 면도기;detergent 세제/세탁 세제;bleach 표백제;softener 유연제/섬유 유연제;hamper 빨래 바구니/세탁물 바구니;clothesline 빨랫줄;clothespin 빨래집게
+duster 먼지떨이
+@3 일상 명사
+bidet 비데;plunger 뚫어뻥/압축기;dumpster 대형 쓰레기통/공용 쓰레기통;disposal 처리/폐기;roach 바퀴벌레;termite 흰개미;mildew 곰팡이/습기 때문에 생기는 곰팡이;rust 녹/쇠에 슨 녹
+@4 일상 명사
+infestation 해충이 들끓음/만연/해충의 침입
+@2 일상 동사
+scrub 문질러 닦다/박박 닦다;polish 광을 내다/윤을 내다/닦다
+@3 일상 동사
+clog 막히다/막다;unclog 막힌 것을 뚫다/뚫다;creak 삐걱거리다/삐걱 소리가 나다;rattle 달그락거리다/덜컹거리다
+@3 일상 형용사
+moldy 곰팡이가 핀/곰팡이 난;rusty 녹슨/녹이 슨;squeaky 삐걱거리는/찍찍거리는
+# 난방과 주택 수리
+@3 일상 명사
+plumbing 배관/수도 설비/배관 공사;handyman 집수리 기사/수리공;toolbox 공구함/공구 상자;screw 나사/나사못;screwdriver 드라이버/나사돌리개;wrench 렌치/스패너;pliers 펜치/플라이어;drill 드릴/전동 드릴;boiler 보일러;radiator 라디에이터/방열기
+furnace 난방로/난방 장치;thermostat 온도 조절기;vent 통풍구/환기구;ventilation 환기/통풍;breaker 차단기/회로 차단기;fuse 퓨즈/안전 퓨즈;dehumidifier 제습기;insulation 단열재/단열/절연;tile 타일/기와;cement 시멘트
+concrete 콘크리트;hardwood 단단한 목재/경재;plank 널빤지/판자
+@4 기술 명사
+bracket 받침대/고정용 꺾쇠/브래킷;switchboard 배전반/교환대;sealant 밀봉제/실란트;caulk 틈새 충전재/코킹제;laminate 합판형 마감재/라미네이트;vinyl 비닐/비닐 소재;linoleum 리놀륨/바닥 장판 재료;plywood 합판;parquet 조각 나무 바닥재/쪽매 마루;plaster 회반죽/석고 반죽
+drywall 석고 보드/석고판;grout 타일 줄눈재/줄눈 모르타르;masonry 벽돌 공사/석조 공사/조적
+@4 직장 명사
+roofer 지붕 수리공/지붕 시공 기술자
+@4 일상 형용사
+flammable 불이 잘 붙는/인화성의/가연성의

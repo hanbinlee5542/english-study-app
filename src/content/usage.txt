@@ -81,3 +81,5 @@ domestic|형용사:국내의|한 나라 안에서 이동하는 항공편|Which t
 collar|명사:목걸이|동물의 목에 두르는 띠|Her dog has a blue collar with a name tag.|그녀의 개는 이름표가 달린 파란 목걸이를 하고 있어요.|목에 두르는 띠는 collar, 그 띠에 연결해 손에 쥐는 줄은 leash라고 해요.
 pet|동사:쓰다듬다|반려동물에게 다정하게 손을 뻗는 동작|Can I pet your dog?|강아지를 쓰다듬어 봐도 될까요?|과거형 petted와 진행형에 쓰이는 petting에는 t가 두 번 들어가요.
 take|동사:가져가다|물건을 다른 곳으로 옮길 때|Take an umbrella with you.|우산을 가지고 가세요.|말하는 곳에서 다른 곳으로 가져가면 take, 여기로 가져오면 bring을 써요.
+furnish|동사:가구를 비치하다|입주 전에 침대나 책상 등을 들여놓을 때|How much did it cost to furnish the apartment?|아파트에 가구를 들이는 데 얼마 들었어요?|공간을 목적어로 쓰면 그곳에 가구를 갖춰 놓는다는 뜻이에요.
+leak|동사:새다|물이나 공기가 틈을 통해 빠져나올 때|Water is leaking through the tent roof.|텐트 천장에서 물이 새고 있어요.|물이나 공기가 새어 나오는 곳은 through나 from 뒤에 말해요.

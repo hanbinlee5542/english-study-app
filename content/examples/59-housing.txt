@@ -1,0 +1,158 @@
+dorm|I share a dorm room with a friend.|친구와 기숙사 방을 같이 써요.|dormitory를 짧게 말한 표현이에요. 기숙사 방은 dorm room이라고 해요.
+fireplace|We sat by the fireplace and talked.|우리는 벽난로 옆에 앉아 이야기를 나눴어요.
+chimney|Smoke rose from the chimney.|굴뚝에서 연기가 피어올랐어요.
+mattress|This mattress is a little too firm for me.|저한테는 이 매트리스가 조금 딱딱해요.|단단한 매트리스는 firm, 푹신한 매트리스는 soft로 표현해요.
+condo|My aunt owns a condo near the beach.|이모는 해변 근처에 아파트 한 채를 가지고 계세요.|condominium을 줄인 말이에요. 미국에서는 건물 안에서 각 가구가 따로 소유하는 집을 주로 가리켜요.
+townhouse|We live in a townhouse with a small yard.|우리는 작은 마당이 있는 연립 주택에 살아요.
+loft|We turned the loft into a reading space.|다락을 책 읽는 공간으로 꾸몄어요.
+housemate|My housemate and I take turns taking out the trash.|같이 사는 친구와 저는 번갈아 가며 쓰레기를 내다 버려요.|방은 따로 쓰더라도 한집에 살면 housemate라고 할 수 있어요.
+homeowner|The homeowner showed us around the kitchen.|집주인이 우리에게 주방을 구경시켜 줬어요.|homeowner는 집을 소유한 사람이고 landlord는 집을 임대하는 사람이에요.
+landlady|Our landlady lives upstairs.|여성 집주인이 위층에 사세요.|여성 집주인을 가리키는 말이에요. 성별을 구분하지 않고 landlord라고도 해요.
+skyscraper|The tallest skyscraper in town is near the river.|이 도시에서 가장 높은 빌딩은 강 근처에 있어요.
+mansion|The old mansion is now a museum.|그 오래된 저택은 지금 박물관이에요.
+hut|They spent the night in a wooden hut.|그들은 나무 오두막에서 하룻밤을 보냈어요.
+corridor|Our room is at the end of the corridor.|저희 방은 복도 끝에 있어요.|미국의 집이나 학교 복도에는 hallway도 많이 써요.
+terrace|Let's have breakfast on the terrace.|테라스에서 아침을 먹자.
+lounge|You can wait in the lounge downstairs.|아래층 휴게실에서 기다리셔도 돼요.
+condominium|This condominium has two bedrooms and a balcony.|이 아파트에는 침실 두 개와 발코니가 있어요.|일상에서는 짧게 condo라고도 해요.
+duplex|My grandparents live in one half of a duplex.|조부모님은 두 세대가 사는 주택의 한쪽에 살아요.|미국에서 한 건물에 독립된 두 집이 있는 주택을 가리켜요.
+bungalow|The little bungalow has no stairs.|그 작은 단층집은 계단이 없어요.
+interior|The interior looks brighter with white walls.|벽을 흰색으로 하니 실내가 더 밝아 보여요.
+exterior|We painted the exterior of the house blue.|집 외부를 파란색으로 칠했어요.
+dwelling|The barn was converted into a dwelling.|헛간을 사람이 사는 집으로 개조했어요.|집이나 주거 공간을 격식 있게 표현하는 명사예요.
+occupancy|The apartment will be ready for occupancy in May.|이 아파트는 5월에 입주할 수 있을 거예요.|ready for occupancy는 입주할 준비가 됐다는 뜻이에요.
+lodging|The price includes meals and lodging.|이 요금에는 식사와 숙박이 포함돼요.
+lodge|We stayed at a ski lodge near the mountain.|우리는 산 근처의 스키 산장에 묵었어요.
+sublet|I plan to sublet my room for the summer.|여름 동안 제가 빌린 방을 다른 사람에게 다시 세놓을 생각이에요.|빌린 공간을 다른 사람에게 다시 빌려주는 동사예요. 과거형과 과거분사도 sublet이에요.
+renovate|We want to renovate the kitchen next year.|내년에는 주방을 새로 단장하고 싶어요.
+remodel|How long did it take to remodel the bathroom?|욕실을 고치는 데 얼마나 걸렸어요?|미국식 과거형은 remodeled처럼 l을 하나 써요.
+disassemble|Can we disassemble the desk before we move?|이사 전에 책상을 분해할 수 있을까요?|더 편한 말투로는 take the desk apart라고 해요.
+declutter|I spent the weekend trying to declutter my closet.|주말 내내 옷장에 쌓인 잡동사니를 정리했어요.
+cozy|The warm lights make this room feel cozy.|따뜻한 조명 덕분에 이 방이 아늑하게 느껴져요.
+spacious|The kitchen is more spacious than I expected.|주방이 생각보다 넓어요.
+roomy|The closet is roomy enough for both of us.|옷장이 우리 둘이 쓰기에 충분히 넓어요.|방뿐 아니라 옷이나 차 안처럼 공간에 여유가 있을 때도 써요.
+unfurnished|Is the apartment furnished or unfurnished?|이 집은 가구가 딸려 있나요, 비어 있나요?|입주할 때 가구가 제공되지 않는 집을 설명해요.
+spotless|The kitchen was spotless when we moved in.|우리가 이사 왔을 때 주방은 아주 깨끗했어요.
+cluttered|My desk gets cluttered so quickly.|제 책상은 금세 어질러져요.
+soundproof|The studio walls are soundproof.|스튜디오 벽은 방음이 돼요.
+drafty|It gets drafty near the window in winter.|겨울에는 창문 가까이 외풍이 들어요.|문이나 창틈으로 바람이 들어올 때 쓰는 형용사예요.
+airtight|Keep the beans in an airtight jar.|원두는 밀폐되는 병에 보관하세요.
+bedside|I put a small lamp on the bedside table.|침대 옆 탁자에 작은 등을 놓았어요.|bedside table은 미국에서 nightstand라고도 해요.
+driveway|Can I park in your driveway?|집 앞 진입로에 주차해도 될까요?|도로에서 차고나 집으로 이어지는 짧은 차도를 말해요.
+walkway|A covered walkway connects the two buildings.|지붕이 있는 통로가 두 건물을 연결해요.
+stairway|The stairway leads to the roof.|그 계단은 옥상으로 이어져요.
+railing|Hold on to the railing as you go down.|내려갈 때 난간을 잡으세요.
+courtyard|There's a small fountain in the courtyard.|안뜰에 작은 분수가 있어요.
+cellar|They store jars of jam in the cellar.|그들은 지하 저장실에 잼을 병에 담아 보관해요.|지하 공간 중 물건을 보관하는 용도를 강조할 때 써요.
+entryway|Please leave your shoes in the entryway.|신발은 현관에 벗어 두세요.
+doorframe|He bumped his head on the doorframe.|그는 문틀에 머리를 부딪쳤어요.
+doorknob|I turned the doorknob, but the door wouldn't open.|문손잡이를 돌렸는데 문이 열리지 않았어요.
+knob|Turn the knob to the left.|손잡이를 왼쪽으로 돌리세요.
+padlock|I put a padlock on the shed door.|창고 문에 자물쇠를 달았어요.
+doormat|Please wipe your feet on the doormat.|현관 매트에 신발을 털고 들어오세요.
+lantern|We hung a lantern outside the tent.|텐트 바깥에 랜턴을 달았어요.
+lampshade|The new lampshade softens the light.|새 전등갓이 빛을 부드럽게 해 줘요.
+veranda|We sat on the veranda and watched the rain.|우리는 베란다에 앉아 비가 내리는 걸 구경했어요.|집 바깥을 따라 지붕을 씌운 공간을 가리켜요.
+foyer|Please wait in the foyer by the front desk.|안내 데스크 옆 현관 홀에서 기다려 주세요.
+banister|I ran my hand along the smooth banister.|매끈한 계단 난간을 따라 손을 쭉 움직였어요.
+awning|We stood under the store's awning until the rain stopped.|비가 그칠 때까지 가게 차양 아래 서 있었어요.
+skylight|Sunlight comes through the skylight in the morning.|아침에는 천창으로 햇빛이 들어와요.
+gutter|The gutter is full of leaves.|빗물받이에 나뭇잎이 가득해요.|지붕 가장자리를 따라 빗물을 모으는 홈통이에요.
+drainpipe|I heard water running through the drainpipe.|배수관으로 물이 흘러가는 소리가 들렸어요.
+doorstop|I used a doorstop to keep the door open.|문을 열어 두려고 문 고정 장치를 썼어요.
+intercom|Call me on the intercom when you arrive.|도착하면 인터폰으로 연락해 주세요.
+peephole|She looked through the peephole before opening the door.|그녀는 문을 열기 전에 현관문에 난 구멍으로 밖을 확인했어요.
+latch|Lift the latch to open the gate.|문을 열려면 걸쇠를 들어 올리세요.
+hinge|The bottom hinge on the door is loose.|문 아래쪽 경첩이 헐거워요.
+drape|One drape is longer than the other.|커튼 한쪽이 다른 쪽보다 길어요.|두 쪽으로 된 커튼은 보통 drapes라는 복수형으로 말해요.
+rod|The curtain rod is a little too short.|커튼 봉이 조금 짧아요.
+chandelier|A glass chandelier hangs above the dining table.|식탁 위에 유리 샹들리에가 달려 있어요.
+ornament|I hung a small ornament on the tree.|나무에 작은 장식품을 달았어요.
+planter|We're growing herbs in a planter by the window.|우리는 창가 화분에 허브를 키워요.
+mower|Can I borrow your lawn mower this weekend?|이번 주말에 잔디 깎는 기계 좀 빌려도 될까요?
+sprinkler|The sprinkler turns on at six every morning.|살수기는 매일 아침 6시에 켜져요.
+downspout|Water poured out of the downspout.|빗물 선홈통에서 물이 쏟아져 나왔어요.|지붕에서 지면 쪽으로 빗물을 내려보내는 세로 관이에요.
+rafter|A bird built a nest on a rafter in the barn.|새 한 마리가 헛간 서까래에 둥지를 틀었어요.
+conservatory|We grow lemons in the conservatory.|우리는 유리 온실에서 레몬을 키워요.
+pavement|The pavement is still wet from the rain.|비가 와서 포장된 길이 아직 젖어 있어요.|미국에서는 포장된 도로나 바닥을, 영국에서는 흔히 인도를 가리켜요.
+bookend|A heavy bookend keeps the books upright.|무게가 나가는 책 받침 덕분에 책들이 똑바로 서 있어요.
+pillowcase|Can I get a clean pillowcase?|깨끗한 베갯잇 하나 받을 수 있을까요?
+bedding|Does the rental include bedding?|이 숙소에 침구도 제공되나요?|이불과 시트처럼 침대에서 쓰는 물건을 한데 묶어 부르는 말이에요.
+comforter|I need a thicker comforter for winter.|겨울에 쓸 더 두꺼운 이불이 필요해요.
+crib|The baby is asleep in the crib.|아기가 아기 침대에서 잠들어 있어요.
+cot|The hotel put a folding cot in our room.|호텔에서 우리 방에 접이식 간이침대를 놓아 줬어요.|미국 영어에서 cot은 보통 간이침대이고 아기 침대는 crib이에요.
+quilt|My grandmother made this quilt by hand.|이 누비이불은 할머니가 손수 만드셨어요.
+washcloth|There's a clean washcloth by the sink.|세면대 옆에 깨끗한 세수 수건이 있어요.
+nightstand|I left my glasses on the nightstand.|안경을 침대 옆 탁자에 두고 왔어요.
+recliner|My dad likes to read in his recliner.|아빠는 등받이가 젖혀지는 의자에 앉아 책 읽기를 좋아하세요.
+bunk|Do you want the top bunk or the bottom bunk?|이층 침대 위에서 잘래, 아래에서 잘래?
+headboard|I propped a pillow against the headboard.|침대 머리판에 베개를 기대 놓았어요.
+bedspread|The blue bedspread matches the curtains.|파란 침대보가 커튼과 잘 어울려요.
+duvet|I washed the duvet cover this morning.|오늘 아침에 이불 커버를 빨았어요.|duvet cover는 두툼한 이불을 넣어 쓰는 커버예요. 끝의 t는 소리 내지 않아요.
+futon|This futon folds out into a bed.|이 소파는 펼치면 침대가 돼요.|미국에서는 펴서 침대로 쓰는 소파를 가리키기도 해요.
+ottoman|She rested her feet on the ottoman.|그녀는 발 받침 의자에 발을 올려놓고 쉬었어요.
+fixture|The light fixture above the sink needs repair.|싱크대 위에 달린 조명 기구를 수리해야 해요.|건물에 고정해 두는 설비예요. 조명 장치는 light fixture라고 해요.
+tub|The bathroom has a tub and a separate shower.|욕실에는 욕조와 샤워 공간이 따로 있어요.|일상 대화에서는 bathtub을 tub으로 줄여요.
+showerhead|Can someone fix the showerhead in room five?|5호실 샤워기 좀 고쳐 주실 분 계신가요?
+dispenser|The soap dispenser is empty.|비누 디스펜서가 비었어요.|버튼을 누르거나 손을 대면 내용물이 나오는 용기나 장치예요.
+razor|I need a new blade for my razor.|면도기에 쓸 새 면도날이 필요해요.
+detergent|We're almost out of laundry detergent.|세탁 세제가 거의 다 떨어졌어요.
+bleach|These towels smell like bleach.|이 수건들에서 표백제 냄새가 나요.
+softener|Do you use fabric softener on towels?|수건을 빨 때 섬유 유연제를 쓰세요?
+clothesline|The sheets are drying on the clothesline.|시트가 빨랫줄에 널려 말라 가고 있어요.
+clothespin|One clothespin fell into the grass.|빨래집게 하나가 풀밭에 떨어졌어요.
+duster|I used a long duster to reach the top shelf.|맨 위 선반까지 닿도록 긴 먼지떨이를 썼어요.
+bidet|Does this bathroom have a bidet?|이 욕실에는 비데가 있나요?|끝의 t를 소리 내지 않고 두 번째 음절에 힘을 줘요.
+plunger|Is there a plunger in the bathroom?|욕실에 뚫어뻥이 있나요?
+dumpster|The dumpster is behind the building.|대형 쓰레기통은 건물 뒤에 있어요.
+disposal|We asked about the cost of waste disposal.|폐기물 처리 비용을 물어봤어요.
+roach|I saw a roach in the hallway.|복도에서 바퀴벌레를 한 마리 봤어요.|cockroach를 짧게 부르는 말이에요.
+termite|A termite can chew through wood.|흰개미는 나무를 갉아 뚫을 수 있어요.
+mildew|There's mildew on the shower curtain.|샤워 커튼에 곰팡이가 피었어요.
+rust|I noticed a little rust on the handle.|손잡이에 녹이 조금 슨 걸 발견했어요.|녹이 슬었다고 할 때는 형용사 rusty를 써요.
+infestation|The tenants reported a mouse infestation.|세입자들은 쥐가 들끓는다고 알렸어요.
+scrub|I had to scrub the pan twice.|프라이팬을 두 번이나 문질러 닦아야 했어요.|솔이나 수세미로 세게 문질러 닦는 동작이에요.
+polish|I need to polish my shoes before the interview.|면접 전에 구두를 닦아야 해요.|구두나 가구의 표면이 반짝이도록 문지르는 동작이에요.
+clog|Hair can clog the shower drain.|머리카락 때문에 샤워실 배수구가 막힐 수 있어요.|막혀 있는 상태는 The drain is clogged.라고 해요.
+unclog|Could someone unclog the sink?|누가 싱크대 좀 뚫어 주실 수 있나요?
+creak|The stairs creak when I walk on them.|계단을 밟을 때마다 삐걱거려요.
+rattle|The windows rattle when the wind blows.|바람이 불면 창문이 덜컹거려요.
+moldy|The bread was already moldy.|빵에 벌써 곰팡이가 피어 있었어요.
+squeaky|That squeaky door woke the baby.|저 문이 삐걱거리는 바람에 아기가 깼어요.
+plumbing|There's a problem with the plumbing upstairs.|위층 배관에 문제가 있어요.|가운데 mb에서 b는 소리 내지 않아요. 배관을 고치는 사람은 plumber예요.
+handyman|We hired a handyman to fix the door.|문을 고치려고 수리공을 불렀어요.|여러 가지 집수리 일을 하는 사람을 가리켜요. 복수형은 handymen이에요.
+toolbox|The hammer is in the red toolbox.|망치는 빨간 공구함 안에 있어요.
+screw|One screw is missing from the shelf.|선반에 나사 하나가 빠져 있어요.
+screwdriver|Can I borrow a small screwdriver?|작은 드라이버 좀 빌릴 수 있을까요?
+wrench|I used a wrench to tighten the bolt.|렌치로 볼트를 조였어요.|맨 앞의 w는 소리 내지 않아요.
+pliers|Pass me that pair of pliers, please.|저 펜치 좀 건네주세요.|두 손잡이가 한 쌍을 이뤄서 a pair of pliers라고 해요.
+boiler|The boiler stopped working last night.|어젯밤에 보일러가 고장 났어요.
+radiator|The radiator in my room is cold.|제 방에 있는 라디에이터가 차가워요.
+furnace|The furnace makes a noise when it starts.|난방 장치가 작동하기 시작할 때 소리가 나요.|미국 주택에서는 공기를 데워 집 안으로 보내는 난방 장치를 가리키기도 해요.
+thermostat|Who changed the setting on the thermostat?|누가 온도 조절기 설정을 바꿨어요?
+vent|Cold air is coming through the vent.|통풍구에서 찬 공기가 나와요.
+ventilation|This room needs better ventilation.|이 방은 환기가 더 잘돼야 해요.
+breaker|The electrician checked the breaker in the garage.|전기 기사가 차고에 있는 차단기를 점검했어요.|회로 차단기는 circuit breaker라고도 해요.
+fuse|The repair shop replaced a blown fuse.|수리점에서 끊어진 퓨즈를 교체했어요.|퓨즈가 끊어졌다고 할 때는 The fuse blew.라고 해요.
+dehumidifier|We run a dehumidifier in the basement.|우리는 지하실에 제습기를 틀어요.|습기를 빼는 기기는 dehumidifier, 습도를 높이는 기기는 humidifier예요.
+insulation|We added insulation to the attic.|다락에 단열재를 더 넣었어요.
+tile:tiles|There's a crack in one of the floor tiles.|바닥 타일 하나에 금이 갔어요.
+cement|The workers mixed cement with sand and water.|작업자들이 시멘트에 모래와 물을 섞었어요.
+concrete|This bench is made of concrete.|이 벤치는 콘크리트로 만들었어요.
+hardwood|The apartment has hardwood floors.|그 아파트는 원목 마루가 깔려 있어요.|주택 광고에서 hardwood floors는 원목으로 된 바닥을 말해요.
+plank|We replaced a loose plank on the deck.|데크에서 헐거워진 널빤지 한 장을 교체했어요.
+bracket|The shelf needs another bracket in the middle.|선반 가운데에 받침대가 하나 더 필요해요.
+switchboard|I called the hotel switchboard and asked for room twelve.|호텔 교환대로 전화해서 12호실을 연결해 달라고 했어요.
+sealant|The sealant around the window is peeling off.|창틀 주변의 밀봉제가 벗겨지고 있어요.
+caulk|The caulk around the tub has started to crack.|욕조 둘레의 틈새 충전재에 금이 가기 시작했어요.
+laminate|We chose laminate for the kitchen floor.|주방 바닥재로 라미네이트를 선택했어요.
+vinyl|The kitchen floor is covered in vinyl.|주방 바닥에는 비닐 장판이 깔려 있어요.
+linoleum|The old linoleum in the hallway is worn out.|복도에 깔린 오래된 리놀륨이 다 닳았어요.
+plywood|He built the shelves from sheets of plywood.|그는 합판으로 선반을 만들었어요.
+parquet|I love the pattern on this parquet floor.|이 쪽매 마루의 무늬가 정말 마음에 들어요.
+plaster|Some plaster fell from the ceiling.|천장에서 회반죽이 조금 떨어졌어요.
+drywall|The movers left a dent in the drywall.|이삿짐을 옮기던 사람들이 석고 보드 벽을 움푹 들어가게 했어요.
+grout|The grout between the tiles is gray.|타일 사이의 줄눈은 회색이에요.
+masonry|The brick masonry around the window needs repair.|창문 둘레의 벽돌 구조물을 수리해야 해요.
+roofer|The roofer found a small leak above the kitchen.|지붕 수리공이 주방 위쪽 지붕에서 물이 조금 새는 곳을 찾았어요.
+flammable|The label says the liquid is flammable.|라벨에는 그 액체에 불이 잘 붙는다고 적혀 있어요.

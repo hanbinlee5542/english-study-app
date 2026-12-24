@@ -250,3 +250,7 @@ endanger endangered
 web webbed
 serve serving
 leftover leftovers
+dormitory dorm
+condominium condo
+cockroach roach
+list listing

@@ -2,6 +2,7 @@ import { dictionary } from 'cmu-pronouncing-dictionary'
 import { gzipSync } from 'node:zlib'
 import { readdir,readFile,writeFile,mkdir } from 'node:fs/promises'
 import {readAssignments,readContexts} from '../src/content/readingRules.ts'
+import {release} from './content-version.mjs'
 
 // Fail before writing the downloadable packs if contextual links are malformed.
 for(const file of ['reading-cues.txt','in-context.txt'])readContexts(await readFile('src/content/'+file,'utf8'),true,file)
@@ -216,7 +217,7 @@ for(const row of extraExamples){
  rememberExample(term,en,ko)
 }
 const contextual={words:multi.length+extraTerms,meanings:multi.reduce((n,item)=>n+item.variants.length,0)+extraTerms+extraExamples.length}
-const report={schema:1,version:'2026.12.7',source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',phonetics:'CMUdict + Dayling',spellings:seen.size,headwords,basic,byGrade,contextual,missingPhonetics:missing.length}
+const report={schema:1,version:release,source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',phonetics:'CMUdict + Dayling',spellings:seen.size,headwords,basic,byGrade,contextual,missingPhonetics:missing.length}
 const uncovered=terms.filter(row=>!withExamples.has(row[3].toLowerCase()))
 report.examples={spellings:withExamples.size,pairs:pairs.size,missingByGrade:skills.map((_,g)=>uncovered.filter(row=>+row[0]===g).length)}
 console.log('Bilingual examples:',withExamples.size,'spellings /',pairs.size,'sentence pairs')

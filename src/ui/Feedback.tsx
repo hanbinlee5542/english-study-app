@@ -106,19 +106,21 @@ function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup
   }}>
   {links.map(({item,token,choices:meanings,grammar,usage})=>{
     if(grammar)return <GrammarLink key={'!'+grammar+'|'+token} name={grammar} cue={token}/>
-    if(!meanings)return <button key={item.id+'|'+item.ko} type="button" {...lookup(item,usage)}>
+    const suffix=usage?'|'+usage.gloss:''
+    if(!meanings)return <button key={item.id+'|'+item.ko+suffix} type="button" {...lookup(item,usage)}>
      <span lang="en">{token.toLowerCase()!==item.en.toLowerCase()?token+' → ':''}{item.en}</span> · {usage?.gloss??item.ko}
     </button>
-    const active=token===selected
-    return <Fragment key={'?'+token}>
+    const id=token+suffix
+    const active=id===selected
+    return <Fragment key={'?'+id}>
      <button type="button" aria-expanded={active} aria-controls={active?panel:undefined} onClick={()=>{
        reveal.current=!active
-       select(active?'':token)
+       select(active?'':id)
      }}>
-      <span lang="en">{token}</span> · 뜻 {meanings.length}개<ChevronDown size={14}/>
+      <span lang="en">{token}</span> · {usage?.gloss??('뜻 '+meanings.length+'개')}<ChevronDown size={14}/>
      </button>
      {active&&<div id={panel} ref={choices} className="word-meanings" role="group" aria-label={token+'의 뜻'}>
-       <small>문장에 맞는 뜻을 선택하세요.</small>
+       <small>{usage?'이 문장에서는 ‘'+usage.gloss+'’라는 뜻이에요. 사전에 있는 다른 뜻도 볼 수 있어요.':'문장에 맞는 뜻을 선택하세요.'}</small>
        {meanings.map(i=><button type="button" key={i.id+'|'+i.ko} {...lookup(i)}>
          {i.en.toLowerCase()!==token.toLowerCase()&&<span lang="en">{i.en}</span>}<span>{i.ko}<small>{i.pos} · {i.context||i.topic}</small></span>
        </button>)}
@@ -139,7 +141,7 @@ export function Explanation({item,panel,onInspect,position,preferred=0}:{item:It
  const [sample,setSample]=useState<ReaderView>(position?.sample??{index:0,open:false,token:''})
  const {setOverlay,bank}=useApp()
  const opener=(prefix=''):Lookup=>(other,usage)=>{
-  const key=prefix+other.id+'|'+other.ko
+  const key=prefix+other.id+'|'+other.ko+(usage?'|'+usage.gloss:'')
   return {'data-lookup':key,onClick:event=>{
     silence()
     event.currentTarget.focus({preventScroll:true})

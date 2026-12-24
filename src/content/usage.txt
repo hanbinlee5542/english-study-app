@@ -63,7 +63,7 @@ mad|형용사:화가 난|상대에게 기분이 상한 상태|Are you still mad 
 pickup|명사:수거|주문한 물건을 매장에서 직접 받을 때|Your order is ready for pickup.|주문하신 물건을 찾아가실 수 있어요.|물건을 찾으러 가는 동작은 pick up처럼 두 단어로 써요.|pick up an order 주문한 물건을 찾아가다
 sleeper|명사:자는 사람|어떤 식으로 잠드는지 설명할 때|I'm a light sleeper.|저는 잠귀가 밝아요.|평소 얼마나 깊이 자는지 앞에 형용사를 붙여 말할 수 있어요.|a heavy sleeper 잠귀가 어두운 사람
 suite|명사:스위트룸|거실과 침실이 따로 있는 호텔 객실|We stayed in a family suite.|우리는 가족용 스위트룸에 묵었어요.|달콤하다는 뜻의 sweet와 같은 소리가 나요. 정장을 뜻하는 suit와 발음이 달라요.|a hotel suite 호텔 스위트룸
-travel|명사:여행|다른 곳에 다녀오는 활동 자체|Travel is a fun way to learn a language.|여행은 언어를 배우는 즐거운 방법이에요.|여행이라는 활동 자체를 뜻할 때는 보통 a를 붙이지 않아요.|air travel 항공 여행
+travel|명사:여행|다른 곳에 다녀오는 활동 자체|Travel is a fun way to learn a language.|여행은 언어를 재미있게 배울 수 있는 방법이에요.|여행이라는 활동 자체를 뜻할 때는 보통 a를 붙이지 않아요.|air travel 항공 여행
 play|동사:연주하다|악기로 음악을 들려줄 때|My aunt plays the piano.|이모는 피아노를 치세요.|악기 이름 앞에는 흔히 the를 넣어요. 미국 영어에서는 the를 생략할 때도 있어요.|play the violin 바이올린을 연주하다
 translate|동사:번역하다|언어를 바꿀 때|Can you translate this sentence into English?|이 문장을 영어로 번역해 주시겠어요?|번역할 결과 언어 앞에는 into를 써요.|translate from Korean into English 한국어를 영어로 번역하다
 very|부사:매우|정도를 강조할 때|My younger brother is very tall.|제 남동생은 키가 아주 커요.|very 뒤에 형용사나 부사를 붙여 정도를 강조해요.|very carefully 아주 조심스럽게

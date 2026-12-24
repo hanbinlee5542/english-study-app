@@ -110,8 +110,11 @@ export function wordLinks(item:Item):WordLink[]{
  const expanded=new Map(notes.filter(note=>note.short.includes("'")).map(note=>[note.short,note.long]))
  const result=new Map<string,WordLink>()
  function add(word:Item,token:string,choices?:Item[],at?:number){
-  const key=choices?'?'+token.toLowerCase():word.id+'|'+word.ko
-  const usage=at!==undefined&&!choices?usageAt(word,token,words,at):undefined
+  // Some expressions, such as "take a trip", have a helpful local reading
+  // without a corresponding dictionary entry. Keep every sense selectable.
+  const sameWord=!choices||choices.every(v=>v.id===word.id&&v.en===word.en)
+  const usage=at!==undefined&&sameWord?usageAt(word,token,words,at):undefined
+  const key=(choices?'?'+token.toLowerCase():word.id+'|'+word.ko)+'|'+(usage?.gloss??'')
   if(!result.has(key))result.set(key,{item:word,token,ambiguous:!!choices,choices,usage})
  }
  let particle=-1
@@ -181,7 +184,7 @@ export function wordLinks(item:Item):WordLink[]{
   const selected=adjective??sense??(range?candidates.find(i=>i.ko===range.gloss):byCue(candidates,words,index))
   if(selected){add(selected,token,undefined,index);continue}
   // Ambiguous spellings stay explorable without presenting a guessed translation.
-  add(candidates[0],token,candidates)
+  add(candidates[0],token,candidates,index)
  }
  return [...result.values()]
 }

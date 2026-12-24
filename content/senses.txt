@@ -75,7 +75,7 @@ case|3|사회|명사|사건/소송|법원에서|Who is the judge in this case?|�
 case|3|일상|명사|경우/상황|조건에 따라 정할 때|In that case, I'll wait.|그런 경우라면 기다릴게요.
 miss|1|감정/일상|동사|그리워하다/보고 싶다|가족과 떨어져 지낼 때|I miss my family.|가족이 보고 싶어요.
 miss|2|여행|동사|놓치다/타지 못하다|기차 시간|Hurry or we'll miss the train.|서둘러요. 그러다 기차를 놓치겠어요.
-kind|1|감정/일상|형용사|친절한/다정한/상냥한|사람의 성격|Our new neighbor is very kind.|새로 이사 온 이웃은 아주 친절해요.
+kind|1|감정/일상|형용사|친절한/다정한/상냥한/친절하다/다정하다/상냥하다|사람의 성격|Our new neighbor is very kind.|새로 이사 온 이웃은 아주 친절해요.
 kind|2|일상/쇼핑|명사|종류/유형|기호를 물을 때|What kind of music do you like?|어떤 종류의 음악을 좋아해요?
 free|1|쇼핑/여행|형용사|무료인/공짜인/무료|박물관 매표소에서|Admission is free today.|오늘은 무료로 입장할 수 있어요.
 free|1|일상/직장|형용사|시간이 있는/한가한/시간이 되는|약속을 잡을 때|Are you free this afternoon?|오늘 오후에 시간 있어요?
@@ -83,7 +83,7 @@ free|2|사회|형용사|자유로운/자유인|자신이 결정할 때|You are f
 hard|1|학교/일상|형용사|어려운/힘든|시험이나 과제|That was a hard question.|어려운 질문이었어요.
 hard|2|일상/자연|형용사|단단한/딱딱한|물건의 표면|The ground is hard and dry.|땅이 단단하고 건조해요.
 hard|2|직장/학교|부사|열심히/힘껏|노력을 나타낼 때|They work hard every day.|그들은 매일 열심히 일해요.
-fine|1|감정/일상|형용사|괜찮은/좋은/잘 지내는|안부 인사|I'm fine, thanks.|잘 지내요. 고마워요.
+fine|1|감정/일상|형용사|괜찮은/좋은/잘 지내는/괜찮다/잘 지내다|안부 인사|I'm fine, thanks.|잘 지내요. 고마워요.
 fine|3|사회/여행|명사|벌금/과태료|주차 규칙을 어겼을 때|I had to pay a parking fine.|주차 위반 과태료를 내야 했어요.
 spring|1|자연/일상|명사|봄|계절|Flowers bloom in spring.|봄에 꽃이 피어요.
 spring|3|자연|명사|샘/샘물|물이 솟아나는 곳|Water flows from a spring.|샘에서 물이 흘러나와요.
@@ -105,7 +105,7 @@ phone|0|일상/기술/사회|명사|전화기/전화/휴대폰|기기|Your phone
 phone|2|일상|동사|전화하다/전화를 걸다|통화|I'll phone you when I get home.|집에 도착하면 전화할게요.
 lose|1|일상|동사|잃다/잃어버리다|물건|I often lose my keys.|저는 열쇠를 자주 잃어버려요.
 lose|1|취미|동사|지다/패하다|경기 결과|I hate to lose a game.|저는 경기에서 지는 게 싫어요.
-empty|1|일상|형용사|비어 있는/빈|용기의 상태|The box is empty.|상자가 비어 있어요.
+empty|1|일상|형용사|비어 있는/빈/비어 있다|용기의 상태|The box is empty.|상자가 비어 있어요.
 empty|2|일상|동사|비우다|내용물을 꺼낼 때|Please empty your pockets.|주머니에 있는 물건을 다 꺼내 주세요.
 exit|2|여행/일상|명사|출구/나가는 곳|건물 안내|Where is the nearest exit?|가장 가까운 출구가 어디예요?
 exit|3|여행/기술|동사|나가다/빠져나가다/종료하다|떠나는 동작|Please exit through the front door.|앞문으로 나가 주세요.
@@ -196,12 +196,12 @@ weak|1|일상/건강|형용사|약한/약하다/미약한|연결 상태|The sign
 weak|3|건강|형용사|힘이 없는/기운이 없는/허약한/약한|기운의 정도|I still feel weak.|아직 기운이 없어요.
 warm|1|일상/자연|형용사|따뜻한/따스한/따뜻하다|기온|It's a warm afternoon.|따뜻한 오후예요.
 warm|3|자연|동사|따뜻해지다/데우다/따뜻하게 하다|음식 준비|Let's warm the soup up.|수프를 데워요.
-cool|1|일상/자연|형용사|시원한/서늘한/선선한|바람이 주는 느낌|I love this cool breeze.|이 시원한 산들바람이 좋아요.
+cool|1|일상/자연|형용사|시원한/서늘한/선선한|바람이 주는 느낌|A cool wind is blowing.|시원한 바람이 불고 있어요.
 cool|2|자연|형용사|서늘한/시원한/선선한|계절과 기온|The evenings are cool in October.|10월에는 저녁에 서늘해요.
 cool|3|자연|동사|식다/식히다/차가워지다|갓 구운 빵의 온도|Let the bread cool before you cut it.|자르기 전에 빵을 식히세요.
 bright|1|일상/자연|형용사|밝은/환한/밝다|빛의 정도|The kitchen is bright in the morning.|부엌은 아침에 밝아요.
 bright|2|학교|형용사|영리한/똑똑한/총명한/명석한|학습 능력을 칭찬할 때|She's a bright student.|그 학생은 영리해요.
-little|1|일상|형용사|작은/조그만/자그마한|물건의 크기|There's a little box on my desk.|제 책상 위에 작은 상자가 있어요.
+little|1|일상|형용사|작은/조그만/자그마한/작다|물건의 크기|There's a little box on my desk.|제 책상 위에 작은 상자가 있어요.
 little|1|일상|한정사|조금의/거의 없는/얼마 안 되는|얼마 남지 않은 양|There's little milk left.|우유가 거의 안 남았어요.
 never|1|일상|부사|결코 ~않다/절대/절대로/결코/절대 안|하지 않겠다는 다짐|I'll never forget this day.|이날을 절대 잊지 않을게요.
 never|1|일상|부사|결코 안/한 번도 안/한 번도/전혀/결코|지금까지의 경험|I've never been to Canada.|캐나다에는 한 번도 가 본 적이 없어요.
@@ -284,17 +284,17 @@ correct|2|일상/학교|형용사|올바른/맞는/맞다/정확한|답안 확�
 correct|2|학교|동사|고치다/바로잡다/수정하다/교정하다|틀린 부분을 발견했을 때|Please correct the spelling.|철자를 고쳐 주세요.
 far|1|일상|부사|멀리/멀게|이동한 거리|We didn't walk far.|우리는 멀리 걷지 않았어요.
 far|2|일상|형용사|먼/멀리 있는/저쪽의|반대편에 있는 위치|The exit is at the far end of the hall.|출구는 복도 저 끝에 있어요.
-friendly|1|일상/감정|형용사|친근한/다정한/친절한/살가운|이웃과의 관계|Our new neighbors are friendly.|새 이웃이 다정해요.
+friendly|1|일상/감정|형용사|친근한/다정한/친절한/살가운/친근하다/다정하다/친절하다|이웃과의 관계|Our new neighbors are friendly.|새 이웃이 다정해요.
 friendly|3|감정|형용사|친절한/상냥한/친근한/다정한|서비스에 대한 인상|The staff was very friendly.|직원들이 아주 친절했어요.
 modern|2|일상/사회|형용사|현대의/현대적인/오늘날의|과거와 다른 생활|Phones are part of modern life.|휴대폰은 현대 생활의 일부예요.
 modern|2|기술|형용사|현대적인/현대의/모던한|건축 양식|The hotel has a modern design.|호텔은 현대적인 디자인을 갖추고 있어요.
 near|1|일상|전치사|근처에/가까이에/근처/가까이|기준 장소|I live near the station.|저는 역 근처에 살아요.
-near|1|일상|부사|가까이/가까이로|시간이 다가올 때|As winter drew near, the days grew shorter.|겨울이 가까워질수록 낮이 짧아졌어요.
+near|1|일상|부사|가까이/가까이로|거리를 말할 때|Please don't stand too near.|너무 가까이 서지 마세요.
 near|2|일상|형용사|가까운/머지않은|앞으로의 시간|Let's meet again in the near future.|가까운 시일 내에 다시 만나요.
 water|0|음식/건강/자연|명사|물|갈증을 느낄 때|I'd like a glass of water.|물 한 잔 주세요.
 water|2|자연|동사|물을 주다/물 주다/물을 뿌리다|화초 관리|Can you water the plants?|화분에 물을 줄래요?
 egg|0|음식|명사|달걀/계란|아침 식사|Would you like a boiled egg?|삶은 달걀 하나 드실래요?
-egg|1|자연|명사|알/새알|둥지 속의 생명|The little bird hatched from an egg.|작은 새가 알에서 깨어났어요.
+egg|1|자연|명사|알/새알|둥지 속의 생명|There is an egg in the nest.|둥지에 알이 하나 있어요.
 fish|0|음식/자연|명사|물고기/어류|물속 동물|I saw a tiny fish in the river.|강에서 아주 작은 물고기를 봤어요.
 fish|2|자연|동사|낚시하다/낚시를 하다/물고기를 잡다|강에서 즐기는 취미|We fish here every summer.|우리는 여름마다 여기서 낚시를 해요.
 orange|0|음식|명사|오렌지/오렌지 열매|과일 한 개|I peeled an orange.|오렌지 한 개를 깠어요.
@@ -333,7 +333,7 @@ plain|3|학교|형용사|분명한/명백한/쉬운|쉽게 이해되는 설명|P
 artificial|3|음식|형용사|인공적인/인공의/합성의|제품의 성분|This drink contains no artificial colors.|이 음료에는 인공 색소가 없어요.
 artificial|4|기술|형용사|인공의/인공적인|기술과 지능|We talked about artificial intelligence.|우리는 인공지능에 대해 이야기했어요.
 uniform|1|쇼핑|명사|제복/교복/유니폼|등교할 때 입는 옷|I wear a uniform to school.|저는 교복을 입고 학교에 가요.
-uniform|1|직장|명사|유니폼/경기복/제복|운동 경기|Our team has a new uniform.|우리 팀에 새 유니폼이 생겼어요.
+uniform|1|취미/직장|명사|유니폼/경기복/제복|운동 경기|Our team has a new uniform.|우리 팀에 새 유니폼이 생겼어요.
 cost|1|쇼핑|동사|비용이 들다/값이 나가다/가격이 얼마다/들다|물건값을 물을 때|How much does that bike cost?|저 자전거는 얼마인가요?
 cost|2|직장|명사|비용/가격/경비/원가|택배 주문과 결제|The price includes the cost of delivery.|가격에 배송비가 포함되어 있어요.
 check|1|학교/직장|동사|확인하다/점검하다/살펴보다|출발 전 준비|Check the time before you leave.|출발하기 전에 시간을 확인하세요.
@@ -447,7 +447,7 @@ video|1|취미/기술|명사|영상/비디오/동영상|수업에서 보는 자�
 video|1|기술|명사|동영상/영상/비디오|휴대폰으로 촬영한 파일|Can you send me the video?|그 동영상 보내 줄 수 있어요?
 club|1|취미/학교/사회|명사|동아리/클럽/동호회|학생들의 모임|Our school has a chess club.|우리 학교에는 체스 동아리가 있어요.
 club|3|사회|명사|동호회/클럽/동아리|같은 취미를 가진 사람들|My dad joined a cycling club.|아버지가 자전거 동호회에 가입했어요.
-rest|1|일상|명사|나머지/남은 부분|일부를 쓰고 난 뒤|I'll save the rest for tomorrow.|나머지는 내일을 위해 남겨둘게요.
+rest|1|일상|명사|나머지/남은 부분|일부를 쓰고 난 뒤|I'll eat the rest tomorrow.|나머지는 내일 먹을게요.
 public|3|사회|형용사|공개된/공개적인/공개의|모두 볼 수 있는 글|Her post is public.|그녀의 게시물은 공개되어 있어요.
 officer|3|사회|명사|장교/군 장교|군대에서|He served as an army officer.|그는 육군 장교로 복무했어요.
 transfer|3|직장|명사|송금/이체/계좌 이체|은행 앱 이용|The bank transfer went through.|계좌 이체가 처리됐어요.|ˈtɹænsfɚ

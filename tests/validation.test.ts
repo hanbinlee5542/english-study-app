@@ -169,7 +169,17 @@ it('explains beginner examples with their own usage while keeping the dictionary
   expect(link.item.ko).toBe(meaning)
   expect(bookmark(link.item).sense).toBe(meaning)
  }
+ const directions=sentenceReading(word('sun'),'The sun rises in the east and sets in the west.').links.filter(l=>l.token==='in')
+ expect(directions.map(l=>l.usage?.gloss)).toEqual(['~에서','~으로'])
+ expect(directions.map(l=>bookmark(l.item).sense)).toEqual(['안에','안에'])
  expect(at('This gift is for you.','for')?.usage).toBeUndefined()
+ expect(at('We took a short trip during our vacation.','took')).toMatchObject({ambiguous:true,usage:{gloss:'여행을 가다'}})
+ expect(at('Take a step back.','Take')).toMatchObject({ambiguous:true,usage:{gloss:'걸음을 내딛다'}})
+ expect(at('The ship left the port at noon.','left')?.item.ko).toBe('떠나다')
+ expect(at('She left her keys at home.','left')?.item.ko).toBe('남기다')
+ expect(at('We travel by train every summer.','train')?.item.ko).toBe('기차')
+ expect(at('We train every summer.','train')?.item.ko).toBe('훈련하다')
+ expect(at('Can you eat noodles with chopsticks?','with')?.usage?.gloss).toBe('~로')
  expect(at('Is that a horse?','that')?.item.ko).toBe('저것')
  expect(at('Can you show me that dance?','that')?.item.ko).toBe('그')
  const drawing=units.get('drill:object-lend:mine-picture|')!

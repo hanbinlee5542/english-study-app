@@ -77,9 +77,9 @@ cute|What a cute puppy!|정말 귀여운 강아지네요!
 strong|Are you strong enough to lift the box?|그 상자를 들 만큼 힘이 세요?
 full|The bus is full.|버스가 꽉 찼어요.
 dark soon|It'll be dark soon.|곧 어두워질 거예요.
-wrong|I got the answer wrong.|답을 틀렸어요.
+wrong|My answer was wrong.|제 답이 틀렸어요.
 sure true|Are you sure that's true?|그게 사실이라고 확신해요?
-real|Is this a real diamond?|이게 진짜 다이아몬드예요?
+real|Is that a real bird?|저게 진짜 새예요?
 also|She can also play the guitar.|그녀는 기타도 칠 수 있어요.
 away|We live far away from the city.|우리는 도시에서 멀리 떨어진 곳에 살아요.
 maybe|Maybe we can go tomorrow.|어쩌면 내일 갈 수 있을 거예요.

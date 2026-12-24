@@ -14,7 +14,7 @@ cell|4|사회|명사|감방/독방|교도소 안의 작은 방|The door of the c
 cell|4|기술/직장|명사|셀/칸|스프레드시트에서 값을 넣는 곳|Type the total in the last cell.|맨 마지막 칸에 합계를 입력하세요.
 desktop|1|기술|명사|데스크톱 컴퓨터/데스크톱|노트북과 달리 한곳에 두고 쓰는 기기|I use a desktop at work.|직장에서는 데스크톱 컴퓨터를 써요.
 desktop|2|기술|명사|바탕 화면|컴퓨터의 여러 아이콘이 보일 때|Drag the folder to your desktop.|폴더를 바탕 화면으로 끌어다 놓으세요.
-button|1|쇼핑/일상|명사|단추|셔츠 앞을 여밀 때|My shirt is missing a button.|셔츠에 단추 하나가 떨어졌어요.
+button|1|쇼핑/일상|명사|단추|셔츠 앞을 여밀 때|My shirt has a white button.|제 셔츠에는 흰색 단추가 하나 있어요.
 button|1|기술|명사|버튼/누름 단추|기기를 켤 때|Press the power button.|전원 버튼을 누르세요.
 backup|3|기술|명사|백업/백업 파일/예비 사본|파일을 잃을 때를 대비해|Make a backup before the update.|업데이트 전에 백업해 두세요.
 backup|3|직장|명사|지원/지원 인력/보조 인력|일손이 부족할 때|We need backup at the front desk.|안내 데스크에 지원 인력이 필요해요.
@@ -78,7 +78,7 @@ bill|4|사회|명사|법안/법률안|의회에서 표결할 때|They voted on t
 bill|4|직장|동사|청구하다/비용을 청구하다|고객에게 대금을 요청할 때|We'll bill you at the end of the month.|월말에 대금을 청구할게요.
 pay|1|일상/직장/쇼핑|동사|지불하다/내다/계산하다|물건의 값을 치를 때|Can I pay with my card?|카드로 결제할 수 있나요?
 pay|2|직장|명사|급여/임금/보수/급료|일하는 대가로 받는 돈|The pay is good, but the hours are long.|보수는 좋지만 일하는 시간이 길어요.
-ship|1|여행|명사|선박/배|바다를 건널 때|The ship reached the island at dawn.|배는 새벽에 섬에 도착했어요.
+ship|1|여행|명사|선박/배|바다를 건널 때|The ship reached the island at six.|배는 6시에 섬에 도착했어요.
 ship|2|쇼핑/직장|동사|발송하다/배송하다/보내다/운송하다|주문한 제품이 출고될 때|We'll ship your order tomorrow.|주문하신 상품은 내일 발송할게요.
 return|2|쇼핑|동사|반품하다/돌려주다/반환하다|산 물건이 맞지 않아 매장에 갈 때|Can I return this jacket?|이 재킷을 반품할 수 있나요?
 return|3|여행|명사|귀환/복귀/돌아옴|집으로 돌아오는 일|We celebrated his return home.|우리는 그가 집에 돌아온 걸 축하했어요.

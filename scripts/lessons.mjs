@@ -6,6 +6,7 @@ import {isDeepStrictEqual} from 'node:util'
 import {readSeparable,includesExpression} from '../src/content/separableRules.ts'
 import {readFrameEdits} from './frame-edits.ts'
 import {reviewedBatches} from './review.ts'
+import {release} from './content-version.mjs'
 
 const lines=async path=>(await readFile(path,'utf8')).split(/\r?\n/).map(s=>s.trim()).filter(s=>s&&!s.startsWith('#'))
 const groups=async (name,handle)=>{
@@ -89,7 +90,6 @@ for(const row of await lines('content/phrase-senses.txt')){
    definition[2].push([+grade,topic,ko,context,example,translation,tip])
  }
 }
-const release='2026.12.7'
 const licenses={source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',release}
 for(const path of ['featured','sentences','long']){
  for(const row of await lines('src/content/'+path+'.txt')){

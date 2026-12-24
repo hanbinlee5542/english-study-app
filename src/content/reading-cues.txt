@@ -2568,3 +2568,85 @@ too|너무|@ loud $
 too|역시|a parent @ $
 finish|마치다|^ i @ last $
 very|매우|run @ fast $
+# A1 · 일상, 음식, 여행, 취미와 교실에서 쓰는 표현
+thanks|감사|fine @ $;looking @ $
+lift|들어 올리다|strong enough to @ the box
+wind|바람|a cool @ is blowing
+blow|불다|cool wind is @ $
+look|~해 보이다|haircut @ cool
+look|바라보다|i'm just @ thanks
+too|너무|@ high/low;@ sweet for;stand @ near
+chair|의자|the @ is too low
+time|시간|little @ left
+answer|대답|my @ was wrong
+that|저것|^ is @ a real bird
+hot|더운|too @ to go outside
+feel|느끼다|not @ well
+live|살다|we @ far away;i @ near the station
+far|멀리|live @ away
+ticket|표|the line for @
+plant|식물|these @ will die
+water|물|without @ $;the @ here is
+letter|편지|your @ gave me hope
+injured|다친|the @ bird
+travel|여행하다|i @ alone
+walk|걷다|didn't @ far;^ @ straight to the gate
+very|매우|@ kind/deep $
+rain|비|wet from the @ $
+stand|서다|don't @ too near
+egg|알|an @ in the nest
+have|먹다|@ fish for dinner;@ cereal for breakfast;@ beef and potatoes;@ corn on the cob
+have|가지다|@ six chickens;@ some cash in;team @ a new uniform
+have|있다|soup @ pork;@ a vacancy for;team @ eleven players;school @ a chess club;@ math homework;@ a math test;shirt @ a white button
+have|받다|could we @ the bill please
+pack|포장하다|@ a sandwich for lunch
+plain|담백한|^ @ yogurt
+sink|싱크대|dishes in the @ $
+clear|치우다|waitress @ the plates
+take|곁들여 마시다|@ sugar or cream
+chopsticks|젓가락|noodles with @ $
+well|잘|watermelon @=better $;like @=best $
+serve|제공하다|@ both beer and wine
+that|그|^ @ painting is;does @ bike
+painting|그림|that @ is not;a @ and a pencil
+interview|면접|suit to the @ $
+press|누르다|^ @ the power button
+power|전력|press the @ button
+bike|자전거|that @ cost
+time|시각|check the @ before
+train|기차|by @ every;by @ to/from/in/at/on
+leave|떠나다|the ship @ the port
+exit|출구|which @ is closest
+close|가까운|exit is @ to
+row|좌석 줄|in @ fourteen/fifteen
+get|얻다|bank to @ some cash
+pack|짐을 싸다|don't @ your passport
+step|계단|climb the @ $
+run|이어지다|the road @ from north
+sun|태양|the @ rises
+set|지다|east and @ in the west
+gate|탑승구|walk straight to the @
+ask|묻다|@ a police officer for directions
+field|운동장|players on the @
+play|경기하다|@ both baseball and basketball
+meet|만나다|actor and actress @ while
+short|짧은|a @ video in class
+class|수업|short video in @ $
+drawing|그림|a pencil @ $
+question|질문|answered @ from readers
+race|경주|runner will win the @
+fly|날다|let's @ a kite
+park|공원|kite in the @
+her|그녀의|for @ doll
+form|형태|favorite @ of exercise
+think|생각하다|i @ the newspaper
+article|기사|newspaper @ was
+boring|지루한|article was @ $
+sit|앉다|let's @ on that rock
+that|그|on @ rock
+trip|여행|class took a @ together
+could|해 주시겠어요|@ you repeat it
+last|마지막의|read the @ sentence
+page|쪽|text on @ ten
+get|받다|@ a text from
+use|사용하다|^ @ a ruler

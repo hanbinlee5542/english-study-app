@@ -1,7 +1,7 @@
 base-apple|사과|iJW96LzgS4Prgk3s
 base-book|책|lIHizFvY-eFg28hN
 base-music|음악|D28f7iJeRU5s_6fs
-base-sun|태양|6netuuc26NLkRZ6J
+base-sun|태양|NhZEXQgKXJkUZAjo
 base-it-s-a-banana||AUoB3qi99akMfPIP
 base-the-rabbit-is-white||MdOppItapk70Ll9e
 base-i-see-two-birds||gte7rMSVYiM_5ki4
@@ -51,7 +51,7 @@ base-mother|어머니|OjAvNqZA25mTqW_y
 base-father|아버지|gBrFf8BhkyjYMxVr
 base-baby|아기|xjwOzydm7bdNDGIz
 base-brother|남자 형제|5MK7tkaU03hnOcu-
-base-sister|여자 형제|1eCVdD74yIic5Mm8
+base-sister|여자 형제|g2krQuupumR4wWOC
 base-son|아들|GWAVaXlSfpl4PYJ_
 base-daughter|딸|edLhtDzdktktAgis
 base-boy|소년|rxfxtICetqRMim3o
@@ -88,7 +88,7 @@ base-pink|분홍색의|pzPEtnYIvyYhxUgK
 base-purple|보라색의|lscEXLXHySL7BVzT
 base-old|오래된|G1LDh8unI9ra4Qf2
 base-new|새로운|OeCj41l8lhGa4b9J
-base-hot|뜨거운|ozxixcgiicfZAQMh
+base-hot|뜨거운|Nu4eJ2Msnd2PEXtK
 base-hot|더운|0wgoHmaKZrmI-X2G
 base-cold|차가운|5n3FGEs3ZWz9NW3X
 base-cold|추운|25fvZSh-4hwf7sfb
@@ -121,7 +121,7 @@ base-orange|오렌지|kG8Itm6u7Y3C57IA
 base-grape|포도|ATvjH-tv6tUi3Yz-
 base-juice|주스|pDYsM_fOD6aiHAxD
 base-tea|차|SA8fqL_vGYDm7ruh
-base-soup|수프|XFNXdveykOYZ-Z_d
+base-soup|수프|hQYyTe6vG5qv3YJi
 base-fruit|과일|AQs5VNwDXRdQaEAF
 base-cookie|쿠키|sLetcfcS0lKMCsue
 base-candy|사탕|VF0PM5_6ATOOZbW6
@@ -183,7 +183,7 @@ base-angry|화난|7iGEr6mWV74VJn9I
 base-i|나|8l1bJYFnl9bSA6g-
 base-you|너|mvCpMLu5x9hG_57Z
 base-he|그|JZwY-dQAj_I8tf5T
-base-she|그녀|BwlO-447NLXD8mM7
+base-she|그녀|Las7R9Voi1uACgXL
 base-it|그것|MNKz1No8Lth7pSAY
 base-we|우리|-vntnFWubEAeyjsV
 base-they|그들|RYIAOFx8rYjnDXfW
@@ -282,7 +282,7 @@ base-sir|선생님|_7PMlN10HGo2VGU0
 base-lady|숙녀|H3eDXGtiiLlPhhhO
 base-balloon|풍선|Ik_6WVpIQrnKSYx8
 base-crayon|크레용|OJexQwRkjbXHL8BM
-drill:play-like:fit-walk||M-2oEagGTAO7lUoP
+drill:play-like:fit-walk||-Jyy2FXjMLpfHhdg
 drill:people-like:role-teacher||nWPmMH0zjkDyBAZn
 drill:people-like:role-doctor||VVrSZGNu59FbKtvN
 drill:people-iam:role-teacher||pSoQQjAIDREdGgzJ

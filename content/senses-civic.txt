@@ -29,7 +29,7 @@ order|4|사회|명사|질서/안정|공공장소의 혼란을 수습할 때|The 
 chair|0|일상|명사|의자|앉을 때 쓰는 가구|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해요.
 chair|4|직장/사회|명사|의장/위원장/회장|회의를 진행하는 사람|The chair opened the meeting.|의장이 회의를 시작했어요.
 chair|5|직장/사회|동사|주재하다/사회를 보다|토론이나 회의를 이끌 때|Will you chair the discussion?|토론을 진행해 주실래요?
-seat|1|여행/학교|명사|좌석/자리|공연장이나 기차 안|My seat is in row fourteen and yours is in row fifteen.|제 좌석은 14열이고 당신 좌석은 15열이에요.
+seat|1|여행/학교|명사|좌석/자리|공연장이나 기차 안|My seat is in row fourteen and yours is in row fifteen.|제 자리는 14열이고, 그쪽 자리는 15열이에요.
 seat|4|직장/사회|명사|의석/직책/자리|선거로 채우는 대표직|She won a seat on the council.|그녀는 의회에서 의석 하나를 차지했어요.
 delegate|5|직장|동사|위임하다/맡기다|관리자가 다른 직원에게 권한이나 업무를 줄 때|I delegate routine tasks to my team.|저는 일상적인 업무를 팀에 맡겨요.|ˈdɛləˌɡeɪt
 delegate|5|사회/직장|명사|대표/대표단의 일원/대의원|회의에 참석해 소속 집단의 입장을 전하는 사람|Each delegate has one vote.|대표 한 명당 한 표를 행사할 수 있어요.|ˈdɛləɡət

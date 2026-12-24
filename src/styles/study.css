@@ -86,7 +86,7 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .feedback .explanation>.expand[aria-expanded=true]{
  position:sticky;top:-6px;z-index:1;background:var(--paper);color:var(--strong)
 }
-.feedback.reading{scroll-padding-top:calc(1.6rem + 36px)}
+.exercise>.feedback.reading{scroll-padding-top:calc(1.6rem + 36px)}
 .feedback.reading>.result-label{padding:0}
 .feedback.reading>:not(.explanation,.result-label){display:none}
 .feedback.reading>.explanation>.explain-body{margin-top:4px}
@@ -174,6 +174,7 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
  .exercise>.feedback{min-height:0;overflow:auto;overscroll-behavior-y:contain;margin:-6px -12px;padding:6px 12px;scrollbar-width:thin;scrollbar-color:var(--track) transparent;scroll-padding:10px}
  .exercise>.feedback>*{flex-shrink:0}
  .exercise>.feedback.reading>.explanation{min-height:100%}
+ .exercise>.feedback.reading .word-links button{scroll-margin-bottom:12px}
  .feedback+.study-footer{padding-top:14px;flex-shrink:0}
  .feedback:focus-visible{outline-offset:-3px}
 }

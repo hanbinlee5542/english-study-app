@@ -1,7 +1,7 @@
 @0 여행 명사
 car 자동차/차;bus 버스;train 기차/열차;boat 배/보트;plane 비행기;bike 자전거;road 도로/길;map 지도;hotel 호텔
 @1 여행 명사
-travel 여행;trip 여행/출장;vacation 휴가/방학;airport 공항;station 역/정거장;taxi 택시;subway 지하철;bicycle 자전거;truck 트럭;ship 선박/배;flight 항공편/비행;driver 운전사/운전자;pilot 조종사;passenger 승객;seat 좌석/자리;beach 해변;pool 수영장;island 섬;bridge 다리/교량;port 항구;farm 농장;village 마을;museum 박물관;zoo 동물원;bank 은행/강둑;passport 여권;suitcase 여행 가방;center 중심/센터;traffic 교통/차량 통행;sign 표지판/기호;path 길/오솔길;north 북쪽;south 남쪽;east 동쪽;west 서쪽;guide 안내원/가이드;tour 관광/여행;vacancy 빈방/빈자리
+travel 여행;trip 여행/출장;vacation 휴가/방학;airport 공항;station 역/정거장;taxi 택시;subway 지하철;bicycle 자전거;truck 트럭;ship 선박/배;flight 항공편/비행;driver 운전사/운전자;pilot 조종사/파일럿/비행사;passenger 승객;seat 좌석/자리;beach 해변;pool 수영장;island 섬;bridge 다리/교량;port 항구;farm 농장;village 마을;museum 박물관;zoo 동물원;bank 은행/강둑;passport 여권;suitcase 여행 가방/캐리어;center 중심/센터;traffic 교통/차량 통행;sign 표지판/기호;path 길/오솔길;north 북쪽;south 남쪽;east 동쪽;west 서쪽;guide 안내원/가이드;tour 관광/여행;vacancy 빈방/빈자리
 @1 여행 동사
 drive 운전하다;ride 타다;fly 날다/비행기로 가다;arrive 도착하다;cross 건너다;climb 오르다;visit 방문하다
 @2 여행 명사
@@ -32,7 +32,7 @@ song 노래;dance 춤;game 게임/경기;movie 영화;dog 개/강아지;cat 고�
 @0 취미 동사
 sing 노래하다;swim 수영하다;draw 그리다;paint 그림을 그리다/칠하다;jump 뛰어오르다/점프하다
 @1 취미 명사
-sport 스포츠/운동;soccer 축구;football 미식축구/축구;baseball 야구;basketball 농구/농구공;tennis 테니스;volleyball 배구;golf 골프;race 경주/인종;team 팀;player 선수/연주자;fan 팬;hobby 취미;fun 재미;film 영화/필름;video 영상/비디오;story 이야기;sound 소리;concert 공연/콘서트;band 밴드/악단;guitar 기타;piano 피아노;violin 바이올린;drum 북/드럼;club 동아리/클럽;comic 만화;cartoon 만화/만화 영화;painting 그림/회화;drawing 그림/소묘;artist 예술가/화가;singer 가수;actor 배우;actress 여배우;writer 작가;runner 달리기 선수;reader 독자;pool 수영장;bead 구슬;kite 연;doll 인형;puzzle 퍼즐/수수께끼
+sport 스포츠/운동;soccer 축구;football 미식축구/축구;baseball 야구;basketball 농구/농구공;tennis 테니스;volleyball 배구;golf 골프;race 경주/인종;team 팀;player 선수/연주자;fan 팬;hobby 취미;fun 재미;film 영화/필름;video 영상/비디오;story 이야기;sound 소리;concert 공연/콘서트;band 밴드/악단;guitar 기타;piano 피아노;violin 바이올린;drum 북/드럼;club 동아리/클럽;comic 만화/만화책;cartoon 만화/만화 영화;painting 그림/회화;drawing 그림/소묘;artist 예술가/화가;singer 가수;actor 배우/남자 배우/남배우;actress 여배우/여자 배우;writer 작가;runner 달리기 선수/주자;reader 독자;pool 수영장;bead 구슬;kite 연;doll 인형;puzzle 퍼즐/수수께끼
 @1 취미 동사
 win 이기다/우승하다;enjoy 즐기다;kick 차다;watch 보다;exercise 운동하다
 @2 취미 명사
@@ -41,7 +41,7 @@ newspaper 신문;magazine 잡지;novel 소설;poem 시;poet 시인;diary 일기/
 @2 취미 동사
 compete 경쟁하다/겨루다;beat 이기다/두드리다;skate 스케이트를 타다;cycle 자전거를 타다;hike 도보 여행을 하다/등산하다;relax 긴장을 풀다/쉬다;spend 쓰다;perform 공연하다/수행하다;record 녹음하다/기록하다;create 창조하다/만들다;print 인쇄하다;copy 복사하다/베끼다;imagine 상상하다;express 표현하다;share 나누다
 @2 취미 형용사
-interesting 흥미로운;boring 지루한;exciting 신나는/흥미진진한;funny 웃긴/재미있는;creative 창의적인;fantastic 환상적인/멋진;musical 음악의;active 활동적인;indoor 실내의;outdoor 야외의;popular 인기 있는
+interesting 흥미로운;boring 지루한;exciting 신나는/흥미진진한;funny 웃긴/재미있는/웃기다/재미있다;creative 창의적인;fantastic 환상적인/멋진;musical 음악의;active 활동적인;indoor 실내의;outdoor 야외의;popular 인기 있는
 @3 취미 명사
 membership 회원 자격/회원권;champion 챔피언/우승자;championship 선수권 대회;tournament 토너먼트/대회;league 연맹/리그;referee 심판;opponent 상대/반대자;supporter 지지자/응원하는 사람;contest 대회/경연;prize 상/상품;award 상/상금;medal 메달;victory 승리;defeat 패배;strength 힘/강점;skill 기술/기량;ability 능력;background 배경;practice 연습;strategy 전략;challenge 도전;injury 부상;balance 균형/잔액;ballet 발레;routine 일과/정해진 순서;fitness 체력/건강;marathon 마라톤;surfing 서핑;trail 오솔길/흔적;helmet 헬멧/안전모
 director 감독/이사;producer 제작자/생산자;animation 애니메이션;plot 줄거리/음모;setting 배경/환경;documentary 다큐멘터리;entertainment 오락/연예;studio 작업실/스튜디오;script 대본/문자;fiction 소설/허구;fantasy 공상/판타지;adventure 모험;mystery 수수께끼/미스터리;poetry 시/시문학;literature 문학;chapter 장/챕터;theme 주제/테마;ending 결말;sequel 속편;style 양식;image 이미지/사진;portrait 초상화;exhibition 전시회;sculpture 조각품/조각;sketch 스케치/밑그림;decoration 장식;inspiration 영감;rhythm 리듬;melody 선율/멜로디;opera 오페라;orchestra 오케스트라;choir 합창단;gathering 모임;leisure 여가;event 행사/사건

@@ -133,11 +133,11 @@ base-part|부분|mq1aZcfc-PtK0dOf
 base-end|끝|ea2kExFHFGi5lFMe
 base-start|시작|OpA8EG6OOMumbmzl
 base-sunday|일요일|mbnUIT5kz8k7HElN
-base-monday|월요일|_GgpD-6qzb51GxDu
+base-monday|월요일|NO7I81IaAd8olw3e
 base-tuesday|화요일|pynFVJLHp_noQhL9
 base-wednesday|수요일|EosE6-KXFPCZfN8Y
 base-thursday|목요일|NpSCFC4yQJ7UPZYJ
-base-friday|금요일|uutxEBZVGuoErgu4
+base-friday|금요일|dUaAi5mVzgK0p-6j
 base-saturday|토요일|YSVkYGP_6PwQQ6gh
 base-january|1월|tnMV5C0og1hz6SAF
 base-february|2월|lg6t2WQA2aA9C7SK
@@ -166,7 +166,7 @@ base-have|시간이 있다|PjOyfIMDn9SqAkX1
 base-have|먹다|_yZR6K6OS7MvXes0
 base-have|증상이 있다|I1HdMMR51boBdvBw
 base-do|하다|z54LSpcKZl6dWJqB
-base-go|가다|uEZV2k-8r_Sm-do5
+base-go|가다|UE9tLCq-EkmAGxc7
 base-come|오다|Q3wukRER4IQdkUiR
 base-get|얻다|TzBQnAXCnv6yrWmo
 base-get|받다|zSPYu4LJ7M1B1SvL

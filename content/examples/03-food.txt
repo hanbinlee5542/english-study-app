@@ -27,17 +27,17 @@ pork|Does this soup have pork in it?|이 수프에 돼지고기가 들어가나�
 hamburger soda|I'd like a hamburger and a small soda.|햄버거 하나와 작은 탄산음료 한 잔 주세요.
 pie peach:peaches|We made a pie with fresh peaches.|신선한 복숭아로 파이를 만들었어요.
 pancake:pancakes strawberry:strawberries|I put sliced strawberries on my pancakes.|팬케이크 위에 얇게 썬 딸기를 올렸어요.
-pear sour|This pear is a little sour.|이 배는 약간 시어요.
+pear sour|This pear is a little sour.|이 배는 약간 셔요.
 melon watermelon|Do you like melon or watermelon better?|멜론과 수박 중에 뭐가 더 좋아요?
 ice thirsty feel|I feel thirsty. Can I have some water with ice?|목이 말라요. 얼음을 넣은 물을 좀 주실래요?
 beer wine|They serve both beer and wine.|그곳에선 맥주와 와인 모두 팔아요.
 salty|The soup tastes a little salty.|수프가 조금 짜요.
 price dollar:dollars|The price is ten dollars.|가격은 10달러예요.
-cent:cents coin:coins|These two coins are worth fifty cents.|이 동전 두 개를 합하면 50센트예요.
+cent:cents coin|This coin is worth ten cents.|이 동전은 10센트짜리예요.|worth 뒤에 금액을 붙여 얼마짜리인지 나타내요.
 cash wallet|I have some cash in my wallet.|지갑에 현금이 좀 있어요.
 supermarket sell|Does the supermarket sell flowers?|그 슈퍼마켓에서는 꽃도 파나요?
 mall customer:customers|The mall was full of customers.|쇼핑몰에 손님이 가득했어요.
 jeans|I need a belt for these jeans.|이 청바지에 쓸 허리띠가 필요해요.
-cap backpack|My cap is in my backpack.|내 모자는 배낭 안에 있어.
+cap backpack|My cap is in my backpack.|제 모자는 배낭 안에 있어요.
 glove:gloves scarf|Don't forget your scarf and gloves.|목도리와 장갑을 잊지 마세요.
 cheap expensive|The tickets were cheap, but the food was expensive.|표는 저렴했지만 음식은 비쌌어요.

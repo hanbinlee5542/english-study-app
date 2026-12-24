@@ -3,17 +3,17 @@ food 음식/식품;water 물;milk 우유;bread 빵;egg 달걀/계란;rice 밥/�
 @0 음식 동사
 eat 먹다;drink 마시다;cut 자르다;cook 요리하다
 @1 음식 명사
-breakfast 아침 식사/아침밥;lunch 점심 식사/점심;dinner 저녁 식사/저녁밥;meal 식사/끼니;snack 간식;dish 요리/접시;menu 메뉴/메뉴판;restaurant 식당/레스토랑;cafe 카페/찻집;bakery 빵집;chef 요리사;waiter 남자 종업원/웨이터;waitress 여자 종업원/웨이트리스;bill 계산서/청구서/지폐;plate 접시;bowl 그릇/사발;knife 칼;fork 포크;spoon 숟가락/스푼;chopsticks 젓가락;salt 소금;sugar 설탕;pepper 후추/고추;oil 기름/식용유;butter 버터;honey 꿀;jam 잼;cream 크림;chocolate 초콜릿;yogurt 요구르트/요거트
+breakfast 아침 식사/아침밥;lunch 점심 식사/점심;dinner 저녁 식사/저녁밥;meal 식사/끼니;snack 간식;dish 요리/접시;menu 메뉴/메뉴판;restaurant 식당/레스토랑;cafe 카페/찻집;bakery 빵집;chef 요리사;waiter 남자 종업원/웨이터;waitress 여자 종업원/웨이트리스;bill 계산서/청구서/지폐;plate 접시;bowl 그릇/사발;knife 칼/나이프;fork 포크;spoon 숟가락/스푼;chopsticks 젓가락;salt 소금;sugar 설탕;pepper 후추/고추;oil 기름/식용유;butter 버터;honey 꿀;jam 잼;cream 크림;chocolate 초콜릿;yogurt 요구르트/요거트
 vegetable 채소/야채;tomato 토마토;potato 감자;carrot 당근;onion 양파;mushroom 버섯;corn 옥수수;salad 샐러드;beef 소고기/쇠고기;pork 돼지고기;sandwich 샌드위치;pizza 피자;pasta 파스타;noodle 국수/면;hamburger 햄버거;toast 토스트/건배;cereal 시리얼/곡물;pie 파이;pancake 팬케이크;strawberry 딸기;lemon 레몬;peach 복숭아;pear 배/배 과일;melon 멜론;watermelon 수박;ice 얼음;soda 탄산음료;beer 맥주;wine 와인/포도주
 @1 음식 형용사
-sweet 달콤한/단;sour 신/시큼한;fresh 신선한;delicious 맛있는;thirsty 목마른/목이 마른;salty 짠
+sweet 달콤한/단/달다/달콤하다;sour 신/시큼한/시다/시큼하다;fresh 신선한;delicious 맛있는/맛있다;thirsty 목마른/목이 마른/목이 마르다/목마르다;salty 짠/짜다
 @2 음식 명사
 dessert 후식/디저트;recipe 조리법/레시피;ingredient 재료/식재료;flavor 맛/풍미;taste 맛/취향;smell 냄새;choice 선택/선택지;service 서비스/응대;reservation 예약;tip 팁/조언;counter 계산대/조리대;napkin 냅킨;tray 쟁반;straw 빨대/짚;pot 냄비;pan 프라이팬/팬;kettle 주전자;jar 병/단지;mug 머그잔;can 캔/통조림;lid 뚜껑;container 용기/그릇;packet 작은 봉지;slice 얇은 조각/한 조각;piece 조각/한 개;pair 한 쌍;dozen 열두 개/다스;liter 리터;gram 그램;pound 파운드
 garlic 마늘;ginger 생강;bean 콩;pea 완두콩;cabbage 양배추;lettuce 상추/양상추;cucumber 오이;spinach 시금치;broccoli 브로콜리;pumpkin 호박;chili 고추/칠리;pineapple 파인애플;cherry 체리/버찌;plum 자두;berry 베리/산딸기류;nut 견과/견과류;peanut 땅콩;almond 아몬드;olive 올리브;seed 씨앗/씨;grain 곡물/낟알;seafood 해산물;salmon 연어;tuna 참치;shrimp 새우;crab 게;turkey 칠면조;duck 오리;lamb 양고기/어린 양;sausage 소시지;ham 햄;bacon 베이컨;steak 스테이크;flour 밀가루;vinegar 식초;sauce 소스;mustard 겨자/머스터드;mayonnaise 마요네즈;spice 향신료;lemonade 레모네이드
 @2 음식 동사
 add 더하다/첨가하다;mix 섞다;boil 끓이다/삶다;fry 튀기다/볶다;bake 굽다/오븐에 굽다;grill 그릴에 굽다;pour 붓다/따르다;serve 제공하다/차려 주다;prepare 준비하다;chew 씹다;swallow 삼키다;smoke 훈제하다/담배를 피우다;heat 데우다/가열하다;feed 먹이를 주다/먹이다;pack 포장하다/짐을 싸다
 @2 음식 형용사
-spicy 매운;raw 날것의/익히지 않은;bitter 쓴/씁쓸한;healthy 건강한/건강에 좋은;extra 추가의;thin 얇은/마른;thick 두꺼운/진한;juicy 즙이 많은;popular 인기 있는;personal 개인적인
+spicy 매운;raw 날것의/익히지 않은;bitter 쓴/씁쓸한;healthy 건강한/건강에 좋은/건강하다/몸에 좋은;extra 추가의;thin 얇은/마른;thick 두꺼운/진한;juicy 즙이 많은;popular 인기 있는;personal 개인적인
 @3 음식 명사
 appetizer 전채 요리;portion 한 사람 몫/일인분;buffet 뷔페;beverage 음료;broth 육수/국물;dairy 유제품;leftovers 남은 음식;tofu 두부;herb 허브/약초;dough 반죽;yeast 효모/이스트;crust 빵 껍질;crumb 부스러기;filling 속재료;dressing 드레싱;dip 찍어 먹는 소스;pastry 페이스트리;groceries 식료품;produce 농산물;protein 단백질;fiber 섬유질;vitamin 비타민;calorie 열량/칼로리;appetite 식욕;vegetarian 채식주의자;vegan 완전 채식주의자;blender 믹서기;microwave 전자레인지;spatula 뒤집개;beet 비트;parsley 파슬리;basil 바질;oat 귀리;barley 보리;wheat 밀;avocado 아보카도;raspberry 라즈베리;blueberry 블루베리;walnut 호두;cinnamon 계피;vanilla 바닐라;coconut 코코넛;biscuit 비스킷
 @3 음식 동사
@@ -31,9 +31,9 @@ knead 반죽을 치대다;ferment 발효시키다/발효하다;drizzle 조금씩
 @5 음식 형용사
 perishable 상하기 쉬운;aromatic 향긋한;palatable 입맛에 맞는;succulent 즙이 많고 맛있는;rancid 산패한;delectable 아주 맛있는
 @1 쇼핑 명사
-price 가격;dollar 달러;cent 센트;cash 현금;coin 동전;wallet 지갑;supermarket 슈퍼마켓;mall 쇼핑몰;customer 고객/손님;sale 판매/할인 판매;suit 정장/한 벌;uniform 제복/교복;jeans 청바지;cap 챙이 있는 모자/모자;glove 장갑;scarf 목도리/스카프;belt 허리띠/벨트;button 단추/버튼;tie 넥타이;backpack 배낭/책가방
+price 가격/값;dollar 달러;cent 센트;cash 현금;coin 동전;wallet 지갑;supermarket 슈퍼마켓/슈퍼;mall 쇼핑몰;customer 고객/손님;sale 판매/할인 판매;suit 정장/한 벌;uniform 제복/교복;jeans 청바지;cap 챙이 있는 모자/모자/야구 모자/캡 모자;glove 장갑;scarf 목도리/스카프;belt 허리띠/벨트;button 단추/버튼;tie 넥타이;backpack 배낭/책가방/백팩
 @1 쇼핑 형용사
-cheap 싼/저렴한;expensive 비싼
+cheap 싼/저렴한/싸다/저렴하다;expensive 비싼/비싸다
 @1 쇼핑 동사
 sell 팔다/판매하다;cost 비용이 들다/값이 나가다
 @2 쇼핑 명사

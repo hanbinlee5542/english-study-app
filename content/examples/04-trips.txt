@@ -1,13 +1,13 @@
 # 길을 찾고 여행을 준비할 때
 vacation|We took a short trip during our vacation.|휴가 중에 짧은 여행을 다녀왔어요.
-language|Travel is a fun way to learn a language.|여행은 언어를 배우는 즐거운 방법이에요.
+language|Travel is a fun way to learn a language.|여행은 언어를 재미있게 배울 수 있는 방법이에요.
 taxi airport|We took a taxi to the airport.|우리는 공항까지 택시를 탔어요.|take a taxi로 택시를 이용한다고 말해요.
 subway station|Which exit is closest to the subway station?|어느 출구가 지하철역에서 가장 가까워요?
 bicycle|Can you ride a bicycle?|자전거를 탈 줄 알아요?
 truck driver|My uncle is a truck driver.|우리 삼촌은 트럭 운전사예요.
 flight arrive|What time does your flight arrive?|비행기가 몇 시에 도착하나요?
-pilot passenger:passengers|The pilot welcomed the passengers.|조종사가 승객들에게 환영 인사를 했어요.
-fourteen fifteen|My seat is in row fourteen and yours is in row fifteen.|제 좌석은 14열이고 당신 좌석은 15열이에요.
+pilot passenger:passengers|The pilot said hello to the passengers.|조종사가 승객들에게 인사했어요.
+fourteen fifteen|My seat is in row fourteen and yours is in row fifteen.|제 자리는 14열이고, 그쪽 자리는 15열이에요.
 island beach|There's a quiet beach on the island.|그 섬에는 조용한 해변이 있어요.
 bridge cross village|Cross the bridge to reach the village.|다리를 건너면 마을이 나와요.
 farmer|The farmer showed us around the farm.|농부가 농장을 안내해 줬어요.
@@ -18,24 +18,25 @@ traffic|There's a lot of traffic this morning.|오늘 아침에는 차가 많이
 path climb|Follow the path and climb the steps.|길을 따라가다가 계단을 오르세요.
 north south|The road runs from north to south.|이 도로는 북쪽에서 남쪽으로 이어져요.
 east west|The sun rises in the east and sets in the west.|해는 동쪽에서 떠서 서쪽으로 져요.
-explain:explained|Our tour guide explained the map.|관광 안내원이 지도를 설명해 줬어요.
+explain:explained|Our tour guide explained the map to us.|관광 안내원이 우리에게 지도를 설명해 줬어요.
 vacancy|Do you have a vacancy for tonight?|오늘 밤 묵을 빈방이 있나요?
 church beside|The church is beside the school.|교회가 학교 옆에 있어요.
-deep wet|The water was deep enough to get my shoes wet.|신발이 젖을 만큼 물이 깊었어요.
+deep|The water here is very deep.|여기는 물이 아주 깊어요.
+wet|My shoes are wet from the rain.|비 때문에 신발이 젖었어요.
 die|These plants will die without water.|이 식물들은 물이 없으면 죽을 거예요.|die는 동사이고 dead는 죽은 상태를 나타내는 형용사예요.
 # 여가와 운동
 sport soccer|Soccer is my favorite sport.|제가 제일 좋아하는 운동은 축구예요.|미국 영어에서는 축구를 soccer라고 해요.
-football team|A football team has eleven players on the field.|미식축구는 한 팀에 열한 명씩 경기장에 나와요.
+football team|A football team has eleven players on the field.|미식축구에서는 한 팀에 선수 열한 명씩 경기장에 나와요.|미국에서는 football이 주로 미식축구를, 영국에서는 축구를 가리켜요.
 baseball basketball both|I play both baseball and basketball.|저는 야구와 농구를 둘 다 해요.
 tennis golf|We played tennis on Saturday and golf on Sunday.|토요일에는 테니스를 치고 일요일에는 골프를 쳤어요.
 volleyball fun|We play volleyball for fun.|우리는 재미로 배구를 해요.
 hobby|What do you do for a hobby?|취미로 무엇을 하세요?
-actor actress|The actor and actress met while making a film.|그 남자 배우와 여배우는 영화를 찍다가 만났어요.
+actor actress|The actor and actress met while making a film.|그 남자 배우와 여자 배우는 영화를 찍다가 만났어요.
 drum:drums|I heard the sound of drums.|북소리가 들렸어요.
 concert band singer|Our band's singer was late for the concert.|우리 밴드의 가수가 공연에 늦었어요.
 guitar piano|I play the guitar and my older sister plays the piano.|저는 기타를 치고 제 누나는 피아노를 쳐요.
 violin learn:learning|I'm learning to play the violin.|바이올린 연주를 배우고 있어요.
-comic cartoon funny|We read a funny comic and watched a cartoon.|재미있는 만화책을 읽고 만화 영화를 봤어요.
+comic cartoon funny|Yesterday we read a funny comic and watched a cartoon.|어제 재미있는 만화책을 읽고 만화 영화를 봤어요.
 painting drawing artist|The artist showed us a painting and a pencil drawing.|작가는 회화 한 점과 연필화 한 점을 보여 줬어요.
 writer reader:readers|The writer answered questions from readers.|작가가 독자들의 질문에 답했어요.
 runner win|Which runner will win the race?|어느 선수가 달리기 경주에서 이길까요?

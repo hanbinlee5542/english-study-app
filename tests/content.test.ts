@@ -1487,8 +1487,10 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
     }
    }
    if(link.ambiguous&&(link.choices?.length??0)<2)problems.push(item.id+' missing alternatives')
-   if(seen.has(id)||link.item.level>2||!link.item.ko||link.item.id===item.id)problems.push(item.id+' / '+id)
-   seen.add(id)
+   // One preposition can express direction and time in the same sentence.
+   const reading=id+'|'+(link.usage?.gloss??'')
+   if(seen.has(reading)||link.item.level>2||!link.item.ko||link.item.id===item.id)problems.push(item.id+' / '+reading)
+   seen.add(reading)
    if(!link.ambiguous)continue
    const term=link.token.toLowerCase()
    if(audit){

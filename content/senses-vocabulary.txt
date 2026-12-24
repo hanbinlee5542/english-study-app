@@ -3,9 +3,9 @@ second|1|일상|수사|두 번째/둘째|차례를 나타내는 말|We meet on t
 mark|3|건강|명사|자국|물체가 눌리거나 긁혀서 피부에 남은 흔적|The strap left a red mark on my shoulder.|끈에 눌려 어깨에 빨간 자국이 남았어요.
 slice|2|음식|명사|얇은 조각/한 조각|빵이나 햄을 얇게 썬 한 장|I'd like a thin slice of ham.|얇게 썬 햄 한 장 주세요.
 hand|0|건강|명사|손|팔 끝에 있는 몸의 일부|Wash your face and hands.|얼굴과 손을 씻으세요.
-film|1|취미|명사|영화/필름|극장이나 TV에서 감상하는 작품|The actor and actress met while making a film.|그 남자 배우와 여배우는 영화를 찍다가 만났어요.
+film|1|취미|명사|영화/필름|극장이나 TV에서 감상하는 작품|The actor and actress met while making a film.|그 남자 배우와 여자 배우는 영화를 찍다가 만났어요.
 place|1|일상/사회|명사|장소/곳|사람이나 물건이 있는 공간|It's a beautiful place to stay.|머물기 좋은 아름다운 곳이에요.
-tour|1|여행|명사|관광/여행|안내를 받으며 명소를 돌아보는 일정|Our tour guide explained the map.|관광 안내원이 지도를 설명해 줬어요.
+tour|1|여행|명사|관광/여행|안내를 받으며 명소를 돌아보는 일정|Our tour guide explained the map to us.|관광 안내원이 우리에게 지도를 설명해 줬어요.
 flash|1|기술|명사|플래시/섬광|사진을 찍는 순간에 밝게 터지는 빛|Let's take a selfie without the flash.|플래시를 끄고 셀카를 찍어요.
 pop|2|취미|명사|대중음악|듣기 편한 유행 음악의 한 장르|I listen to pop in the morning and jazz at night.|아침에는 팝을 듣고 밤에는 재즈를 들어요.
 dip|3|음식|명사|찍어 먹는 소스|감자칩 등에 곁들이는 걸쭉한 음식|The chips come with a spicy dip.|칩에 매콤한 소스가 함께 나와요.
@@ -80,8 +80,8 @@ sixties|3|자연|명사|60도대/60~69도/60도에서 69도|미국 일기 예보
 seventies|3|자연|명사|70도대/70~79도/70도에서 79도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The water temperature is in the seventies.|수온은 70도대예요.
 eighties|3|자연|명사|80도대/80~89도/80도에서 89도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Temperatures reached the eighties by noon.|정오가 되자 기온이 80도대에 이르렀어요.
 nineties|3|자연|명사|90도대/90~99도/90도에서 99도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Highs could reach the nineties tomorrow.|내일은 최고 기온이 90도대까지 오를 수 있어요.
-high|1|일상/자연|형용사|높은|바닥에서 물건까지의 거리를 설명할 때|The shelf is too high and the chair is too low.|선반은 너무 높고 의자는 너무 낮아요.
-low|1|일상/자연|형용사|낮은|바닥과 가까운 위치를 설명할 때|The shelf is too high and the chair is too low.|선반은 너무 높고 의자는 너무 낮아요.
+high|1|일상/자연|형용사|높은/높다|바닥에서 물건까지의 거리를 설명할 때|The shelf is too high and the chair is too low.|선반은 너무 높고 의자는 너무 낮아요.
+low|1|일상/자연|형용사|낮은/낮다|바닥과 가까운 위치를 설명할 때|The shelf is too high and the chair is too low.|선반은 너무 높고 의자는 너무 낮아요.
 high|3|자연|명사|최고 기온/최고 온도|날씨 예보에서 하루 중 가장 더울 때의 온도|Today's high will be eighty degrees.|오늘 최고 기온은 화씨 80도일 거예요.
 low|3|자연|명사|최저 기온/최저 온도|날씨 예보에서 하루 중 가장 추울 때의 온도|Tonight's low will be forty degrees.|오늘 밤 최저 기온은 화씨 40도일 거예요.
 high|2|일상/자연|부사|높이/높게|하늘 쪽으로 멀리 올라가는 모습|The bird flew high above the trees.|새가 나무 위로 높이 날았어요.

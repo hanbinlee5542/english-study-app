@@ -1,0 +1,105 @@
+assignment essay|Our first assignment is a short essay about home.|첫 과제는 집에 관한 짧은 에세이예요.|과제를 받거나 내는 경우는 get an assignment와 give an assignment로 구분해요.|turn in an assignment · 과제를 제출하다
+lecture attend|Is it too late to attend the guest lecture?|지금이라도 초청 강의에 들어갈 수 있을까요?|학교에서 수업이나 강연을 듣는 상황이에요.|give a lecture · 강의하다
+certificate|You'll receive a certificate when you finish the course.|과정을 마치면 수료증을 받아요.
+diploma|They mailed my high school diploma to my new address.|고등학교 졸업장을 새 주소로 보내 줬어요.
+scholarship tuition|The scholarship covers half my tuition.|장학금으로 등록금의 절반을 충당해요.|장학금을 받는다고 할 때는 get이나 receive, 경쟁해서 얻은 경우에는 win도 써요.
+qualification|What qualification do I need to teach here?|여기서 가르치려면 어떤 자격이 필요해요?
+requirement|Is there a language requirement for the program?|그 과정에 지원하려면 어학 요건이 있나요?
+curriculum|The school added coding to the curriculum.|학교에서 교육과정에 코딩을 추가했어요.
+attendance|Who takes attendance in this class?|이 수업은 누가 출석을 확인해요?|take attendance는 수업이나 모임에서 누가 왔는지 확인하는 일이에요.
+absence|Please send a note explaining your child's absence.|자녀의 결석 사유를 적어 보내 주세요.
+feedback|Could you give me some feedback on my first draft?|초고를 읽고 의견을 좀 주실 수 있을까요?|보통 셀 수 없는 명사로 써요. 의견 하나는 a piece of feedback이라고 해요.
+improvement|I've noticed a big improvement in your writing.|글쓰기 실력이 많이 늘었네요.
+achievement|Finishing that project was a real achievement for our class.|그 프로젝트를 끝낸 건 우리 반이 거둔 큰 성과였어요.
+success effort|The fair was a success thanks to everyone's hard work and effort.|모두 열심히 힘을 보태 준 덕분에 행사가 성공적이었어요.
+attention|Pay close attention to the last sentence.|마지막 문장을 주의 깊게 보세요.|pay attention to 뒤에는 관심을 기울이는 대상이 와요.
+concentration|Even a quiet conversation can break my concentration.|작은 대화 소리에도 집중이 깨져요.
+behavior|We discussed how children learn by watching adult behavior.|아이들이 어른의 행동을 보며 어떻게 배우는지 이야기했어요.
+attitude|Her attitude toward math changed after that class.|그 수업 이후로 수학을 대하는 그 학생의 태도가 달라졌어요.
+motivation|What was your motivation for learning Korean?|한국어를 배우게 된 동기가 뭐였어요?
+method effective|Which study method is most effective for you?|본인에게 가장 효과적인 공부 방법은 뭐예요?
+technique|Our teacher showed us a new technique for taking notes.|선생님이 새로운 필기 요령을 알려 주셨어요.
+theory experiment|We designed an experiment to test the theory.|우리는 그 이론을 검증할 실험을 설계했어요.
+description accurate|Is this an accurate description of the painting?|이 설명은 그림을 정확하게 묘사하고 있나요?
+definition|Can you give me a simple definition of this term?|이 용어의 뜻을 간단히 정의해 주실래요?
+explanation logical|There must be a logical explanation for this.|여기에는 분명 논리적인 설명이 있을 거예요.
+conclusion evidence|We need more evidence before we draw a conclusion.|결론을 내리기 전에 증거가 더 필요해요.|결론에 이르다는 draw a conclusion이나 reach a conclusion으로 표현해요.
+summary|Write a summary of the article in three sentences.|기사를 세 문장으로 요약해 보세요.
+argumentation|This class focuses on clear argumentation in academic writing.|이 수업은 학술 글쓰기에서 논지를 명확하게 전개하는 법을 다뤄요.
+reference|I kept my old grammar book for reference.|참고하려고 예전 문법책을 보관했어요.|나중에 찾아보려는 목적을 나타낼 때 for reference를 써요.
+source|Please list the source of each quotation.|인용문마다 출처를 적어 주세요.
+concept|I understand the concept, but I need more practice.|개념은 이해했지만 연습이 더 필요해요.
+context phrase|Can you guess what this phrase means from the context?|문맥을 보고 이 구절의 뜻을 짐작할 수 있나요?
+idiom|Is “break the ice” an idiom?|‘break the ice’는 관용구인가요?|낱말 그대로의 뜻만으로는 전체의 의미를 알기 어려운 표현이에요.|break the ice · 어색한 분위기를 풀다
+verb noun|The word “walk” can be a verb or a noun.|walk는 동사로도 명사로도 쓰여요.
+adjective|Which adjective best describes this room?|어떤 형용사가 이 방을 가장 잘 묘사할까요?
+adverb|In “she smiled warmly,” the last word is an adverb.|she smiled warmly에서 마지막 단어는 부사예요.
+comma|Would you put a comma after this word?|이 단어 뒤에 쉼표를 찍는 게 좋을까요?
+digit|The last digit of my student ID is six.|제 학번의 마지막 숫자는 6이에요.|0부터 9까지 한 자리를 나타내는 숫자를 말해요.|a six-digit code · 여섯 자리 코드
+formula calculate|Which formula should I use to calculate the area?|넓이를 구하려면 어떤 공식을 써야 하나요?
+average|The class average was higher than I expected.|반 평균이 예상보다 높았어요.
+fraction|Can you write that percentage as a fraction?|그 백분율을 분수로 나타낼 수 있어요?
+equation|We solved the same equation in two different ways.|같은 방정식을 서로 다른 두 가지 방법으로 풀었어요.
+angle triangle|Find the missing angle in this triangle.|이 삼각형에서 주어지지 않은 각도를 구하세요.
+rectangle|Draw a rectangle around the correct answer.|정답에 직사각형 테두리를 그리세요.
+diagram|This diagram shows how rainwater reaches the lake.|이 도표는 빗물이 호수에 이르는 과정을 보여 줘요.
+achieve|What do you hope to achieve by the end of the course?|과정이 끝날 때까지 어떤 목표를 이루고 싶어요?
+organize|I use different colors to organize my notes.|저는 여러 가지 색으로 필기를 정리해요.
+prove|Can you prove that the two sides are equal?|두 변의 길이가 같다는 걸 증명할 수 있나요?
+concentrate|It's hard to concentrate with the TV on.|텔레비전이 켜져 있으면 집중하기 어려워요.|집중할 대상 앞에는 on을 써요.|concentrate on one task · 한 가지 일에 집중하다
+identify|Can you identify the speaker by her voice alone?|목소리만 듣고도 누가 말하는지 알 수 있나요?
+define|How would you define success?|성공을 어떻게 정의하시겠어요?
+introduce|Could you introduce yourself to the class?|반 친구들에게 자기소개를 해 줄래요?|누구를 누구에게 소개할 때는 introduce A to B라고 해요.
+relate real-world|Try to relate the lesson to a real-world example.|수업 내용을 실생활의 예와 연결해 보세요.
+develop|Reading every day helped me develop my writing skills.|매일 책을 읽은 게 글쓰기 실력을 기르는 데 도움이 됐어요.
+consider|Would you consider taking a night class?|야간 수업을 듣는 것도 생각해 보시겠어요?|어떤 행동을 고려할 때는 consider 뒤에 동명사를 써요.
+respond|How did the students respond to the question?|학생들은 그 질문에 어떻게 답했어요?|respond와 답하는 대상 사이에 to가 들어가요.|respond to a request · 요청에 응답하다
+refer appendix|For more examples, refer to the appendix.|예문이 더 필요하면 부록을 참고하세요.|자료를 찾아보라고 안내할 때는 refer to를 써요.
+mention|Did she mention the new deadline?|그분이 바뀐 마감일에 관해 얘기했나요?|mention은 목적어를 바로 받아요. 뒤에 about을 붙일 필요가 없어요.
+predict|What do you predict will happen next?|다음에 무슨 일이 일어날 것 같아요?
+suggest practical|Can you suggest a practical solution?|실용적인 해결책을 제안해 주시겠어요?
+pronounce|How do you pronounce your last name?|성은 어떻게 발음하나요?|동사는 pronounce, 명사는 pronunciation이에요.
+memorize|I use flashcards to memorize new words.|새 단어를 외울 때 플래시카드를 써요.
+multiply subtract|Multiply six by four, then subtract three.|6에 4를 곱한 다음 3을 빼세요.|multiply A by B는 A에 B를 곱하라는 뜻이에요. subtract A from B는 B에서 A를 빼라는 뜻이에요.
+intelligent|She asked an intelligent question about the data.|그 학생은 자료에 대해 예리한 질문을 했어요.
+formal informal|Is this greeting formal or informal?|이 인사말은 격식을 차린 말인가요, 편하게 하는 말인가요?
+exact wording|I don't remember the exact wording of the question.|질문이 정확히 어떻게 쓰여 있었는지는 기억나지 않아요.
+technical|The manual contains a lot of technical terms.|설명서에 기술 용어가 많이 나와요.
+scientific|The article explains the scientific method in simple terms.|이 글은 과학적 방법을 쉬운 말로 설명해요.
+complex|Let's break this complex problem into smaller parts.|이 복잡한 문제를 더 작은 부분들로 나눠 봐요.
+related|How are these two ideas related?|이 두 생각은 서로 어떤 관련이 있나요?
+independent|You can earn credit for an independent study project.|독립 연구 과제로 학점을 받을 수 있어요.
+successful|Our first online workshop was surprisingly successful.|첫 온라인 워크숍이 예상외로 성공적이었어요.
+confident|I feel more confident speaking in front of a group now.|이제 여러 사람 앞에서 말하는 데 자신감이 좀 더 생겼어요.
+fluent|Is your brother fluent in Spanish?|형은 스페인어를 유창하게 구사해요?|능숙한 언어 앞에는 in을 써요.|be fluent in two languages · 두 언어에 능통하다
+forbid|The rules forbid the use of phones during the exam.|시험 규정상 시험 중에는 휴대전화를 쓸 수 없어요.|사람이 어떤 일을 하지 못하게 할 때는 forbid someone to do something이라고 해요.
+comprehend|It took me a while to comprehend the scale of the problem.|문제의 규모를 파악하기까지 시간이 좀 걸렸어요.
+recall|Can you recall the first line of the poem?|그 시의 첫 구절이 기억나세요?
+retell|Please retell the story in your own words.|이야기를 자신의 말로 다시 들려주세요.
+rewrite|I'll rewrite the last paragraph tonight.|오늘 밤에 마지막 문단을 다시 쓸게요.
+demanding coursework|The coursework is demanding, but I enjoy it.|수업 과제는 까다롭지만 재미있어요.
+conventional|Our teacher takes a less conventional approach to grammar.|우리 선생님은 문법을 조금 색다른 방식으로 가르쳐요.
+precisely|The exam began at precisely nine o'clock.|시험은 정확히 9시에 시작했어요.
+adequately|Do you feel adequately prepared for the exam?|시험 준비를 충분히 했다고 느끼나요?
+considerably|The second test was considerably harder than the first.|두 번째 시험은 첫 번째보다 상당히 어려웠어요.
+finding:findings|The researchers presented their findings at a conference.|연구진은 학회에서 연구 결과를 발표했어요.|연구로 알아낸 여러 내용을 묶어서 말할 때는 복수형을 자주 써요.
+remark|Her opening remark made the whole class laugh.|그분의 첫마디에 반 전체가 웃었어요.
+consideration|After careful consideration, I decided to change my major.|신중히 고민한 끝에 전공을 바꾸기로 했어요.|after careful consideration은 충분히 생각하고 내린 결정을 알릴 때 쓰는 표현이에요.
+extent|To what extent do you agree with the author?|글쓴이의 의견에 어느 정도 동의하시나요?
+suggestion|May I make a suggestion about the reading list?|읽을 책 목록에 대해 제안 하나 해도 될까요?
+section heading|Give each section a short heading.|각 부분에 짧은 제목을 붙이세요.
+lecturer alumnus|Our guest lecturer is an alumnus of this school.|오늘 초청 강사는 이 학교 졸업생이에요.|guest lecturer는 특별히 초청해 강연을 맡기는 사람이에요.
+punctuation correction|I made one small correction to the punctuation.|문장 부호를 한 군데 살짝 고쳤어요.
+geometry|We learned about circles in geometry class.|기하학 시간에 원에 대해 배웠어요.
+recorder|Is it okay if I use a voice recorder during class?|수업 중에 녹음기를 사용해도 될까요?
+examiner|The examiner asked me to describe a picture.|시험관이 저에게 사진 한 장을 묘사해 보라고 했어요.
+testing|The school uses several methods of language testing.|학교에서는 언어 능력을 평가하는 방법을 여러 가지로 써요.
+understanding|The trip gave me a better understanding of local history.|이번 여행 덕분에 지역 역사를 더 잘 이해하게 됐어요.
+enroll|How do I enroll in the evening course?|저녁 강좌는 어떻게 등록하나요?|강좌에 등록한다는 뜻일 때 enroll in을 써요.|enroll in a class · 수업에 등록하다
+misread|I think I misread the instructions.|제가 지시 사항을 잘못 읽은 것 같아요.|과거형도 철자는 같지만 끝부분을 red처럼 발음해요.
+instruct|Two volunteers instruct beginners in basic carpentry.|자원봉사자 두 명이 초보자들에게 목공의 기초를 가르쳐요.
+recite|I can still recite the poem I learned in first grade.|1학년 때 배운 시를 아직도 외워서 말할 수 있어요.
+blank|Please leave the last page blank.|마지막 페이지는 비워 두세요.
+bilingual|I grew up in a bilingual household.|저는 두 언어를 쓰는 가정에서 자랐어요.
+spoken|This phrase is more common in spoken English.|이 표현은 영어 회화에서 더 자주 쓰여요.
+educational|We found an educational video about the solar system.|태양계에 관한 교육용 영상을 찾았어요.

@@ -1,0 +1,3 @@
+# 같은 표제어로 집계하는 영국식과 미국식 표기
+inquiry|The school opened an inquiry into the missing funds.|학교가 사라진 자금에 대한 조사에 착수했어요.|미국에서는 ‘문의’와 ‘조사’에 모두 inquiry를 써요.|make an inquiry 문의하다
+enquiry|Thank you for your enquiry about the course.|강좌에 대해 문의해 주셔서 감사합니다.|주로 영국에서 쓰는 표기예요. 미국식 표기는 inquiry예요.

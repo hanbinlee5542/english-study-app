@@ -2,6 +2,8 @@ type Rule=[string,string,...string[]]
 
 // Keep glosses, ambiguous spellings and spaces specific to a dictionary entry.
 export const wordSpellings:Rule[]=[
+ // Both spellings already have individual saved-card IDs. Accept either in both directions.
+ ['enquiry','inquiry'],
  ['resume:이력서','résumé','resumé'],
  ['website','web site'],
  ['heatwave','heat wave'],
@@ -28,6 +30,7 @@ export const wordSpellings:Rule[]=[
 
 // Interchangeable as individual tokens within an expression, and on the headword.
 export const sentenceSpellings:Rule[]=[
+ ['inquiry','enquiry'],
  ['cafe','café'],
  ['email','e-mail'],
  ['wi-fi','WiFi'],
@@ -75,6 +78,7 @@ export const sentenceSpellings:Rule[]=[
 
 // Match only the same tense or number. These are not additional headwords.
 export const inflectedSpellings:Rule[]=[
+ ['inquiries','enquiries'],
  ['cafes','cafés'],
  ['emails','e-mails'],
  ['emailed','e-mailed'],

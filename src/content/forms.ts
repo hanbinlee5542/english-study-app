@@ -77,6 +77,8 @@ function indexForms(bank:Item[]){
    // point at the verb resume, even though the two share one headword ID.
    for(const variant of sense.alt??[]){
     const key=spellingKey(variant)
+    // Preserve the exact card and its inflections for separately saved variants.
+    if(exact.has(key)&&key!==term)continue
     registerForm(spellings,key,selected)
     if(key.includes(' '))startsPair.add(key.split(' ')[0])
     if(verb)for(const form of regularVerb(key))registerForm(spellings,form,selected)

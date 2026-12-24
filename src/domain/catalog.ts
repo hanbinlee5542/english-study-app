@@ -152,7 +152,8 @@ export function spellingCue(item:Item,bank:Item[]){
  const words=catalog(bank).ambiguities.get(item.level+':'+key(item.ko))
  if(!words||words.size<2)return
  const target=item.en.toLowerCase()
- const others=[...words].filter(w=>w!==target)
+ const others=[...words].filter(w=>w!==target&&!item.alt?.some(form=>form.toLowerCase()===w))
+ if(!others.length)return
  if(item.level===2){
   const lengths=(w:string)=>w.split(/\s+/).map(part=>part.length).join(' · ')
   const same=others.filter(w=>lengths(w)===lengths(target))

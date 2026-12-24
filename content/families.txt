@@ -240,3 +240,4 @@ mislead misleading
 sample sampling
 record recording
 farm farming
+inquiry enquiry

@@ -6,7 +6,7 @@
   "review": "원본 선정 및 자동 형식 검사",
   "phonetics": "CMUdict + Dayling",
   "spellings": 7033,
-  "headwords": 6758,
+  "headwords": 6757,
   "basic": 4191,
   "byGrade": [
     247,
@@ -14,7 +14,7 @@
     1496,
     1588,
     1341,
-    892,
+    891,
     334
   ],
   "contextual": {
@@ -23,15 +23,15 @@
   },
   "missingPhonetics": 0,
   "examples": {
-    "spellings": 3986,
-    "pairs": 4417,
+    "spellings": 3988,
+    "pairs": 4419,
     "missingByGrade": [
       0,
       0,
       0,
       632,
       1231,
-      851,
+      849,
       333
     ]
   }

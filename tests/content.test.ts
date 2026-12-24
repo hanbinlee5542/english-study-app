@@ -965,14 +965,24 @@ it('P02, C06 accepts only reviewed spelling variants and respects the selected m
   for(const form of rule.forms){
    const key=form.toLowerCase()
    expect(key.split(' ').length).toBeLessThanOrEqual(2)
-   expect(seen.has(key)||canonical.has(key),form).toBe(false)
+   expect(seen.has(key),form).toBe(false)
    seen.add(key)
-   expect(findWord(form),form).toMatchObject({id:entry.id,ko:item.ko})
+   const separate=canonical.has(key)
+   if(separate){
+    expect([word,key].sort()).toEqual(['enquiry','inquiry'])
+    expect(spellings.get(key)?.forms).toContain(word)
+    expect(question(item,'dictate',baseItems).cue).toBeUndefined()
+    expect(check(item,question(item,'dictate',baseItems),form)).toBe('correct')
+   }
+   const target=separate?publicWords.find(i=>i.en.toLowerCase()===key)!:item
+   expect(findWord(form),form).toMatchObject({id:target.id,ko:target.ko})
    expect(check(item,question(item,'spelling',baseItems),form,true),form).toBe('correct')
    expect(maskedExample({...item,example:'Learn '+form+' today.'})).toBe('Learn _____ today.')
-   expect(searchLibrary(publicWords,{},form)[0]?.id,form).toBe(entry.id)
+   expect(searchLibrary(publicWords,{},form)[0]?.id,form).toBe(target.id)
   }
  }
+ expect(findWord('enquiries')?.en).toBe('enquiry')
+ expect(findWord('inquiries')?.en).toBe('inquiry')
  expect(formCandidates('travelled').some(i=>i.en==='travel'&&i.pos==='동사')).toBe(true)
  expect(formCandidates('cancelled').some(i=>i.en==='cancel')).toBe(true)
  expect(formCandidates('practised').map(i=>i.ko)).toEqual(['연습하다'])

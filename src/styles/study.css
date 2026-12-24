@@ -64,6 +64,11 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .solution .spread{align-items:flex-start}
 .solution .row{gap:3px;flex-shrink:0}
 .solution .sub{margin-top:5px;font-size:.96rem}
+.amount-comparison{display:flex;flex-wrap:wrap;margin:2px 0 0;gap:8px 16px;padding:12px 14px;background:var(--soft);border-radius:12px}
+.amount-comparison>div{flex:1 0 auto;max-width:100%;min-width:0}
+.amount-comparison dt{color:var(--muted);font-size:.85rem}
+.amount-comparison dd{margin:3px 0 0;font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.amount-comparison>div:last-child dd{color:var(--success)}
 .diff{display:flex;flex-wrap:wrap;gap:6px}
 .diff span{border-radius:3px;padding:2px;font-weight:650}
 .diff .missing,.diff .typo{color:var(--success);background:var(--green-bg)}

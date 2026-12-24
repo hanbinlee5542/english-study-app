@@ -12,6 +12,7 @@ import {variantsOf} from '../content/forms'
 import {silence} from '../voice'
 import {pictureData,type Description} from '../content/scenes'
 import {blankPrompt} from '../domain/blank'
+import {amountLabel} from '../domain/quantities'
 import {type Diff,asWords,check,strictFor,alignment,solutions,matchedAlternative,descriptionExamples,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
 import {adjust} from '../domain/session'
 import {nextLabel,suggestEasy} from '../domain/progress'
@@ -321,6 +322,11 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
  const strictOnly=!correct&&!revealed&&strict&&check(item,q,a.answer)==='correct'
  const mismatch=diff.filter(x=>x.type!=='same')
  const semantic=meaning||correct||revealed?undefined:semanticDifference(a.answer,target)
+ const numberChange=semantic==='number'&&!personal&&!strict&&item.level>=3&&q.type!=='blank'&&mismatch.length===1&&mismatch[0].type==='typo'?mismatch[0]:undefined
+ const typedAmount=numberChange&&amountLabel(numberChange.from)
+ const expectedAmount=numberChange&&amountLabel(numberChange.to)
+ const compareAmounts=typedAmount&&expectedAmount&&typedAmount!==expectedAmount
+ const highlights=numberChange?diff:comparison?.diff
  const typo=personal&&!ambiguousSpeech&&!strictOnly&&!meaning&&q.type!=='describe'&&mismatch.length===1&&mismatch[0].type==='typo'&&
   mismatch[0].to.length>=4&&alignment(mismatch[0].from,mismatch[0].to,true).filter(d=>d.type!=='same').length===1
  const scene=q.type==='describe'?pictureData(item.picture):undefined
@@ -335,7 +341,7 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
   </div>
   {scene&&<Picture name={item.picture}/>}
   {(!correct||scene||alternative>=0)&&!revealed&&<div className="answered"><small>{speech?'인식 결과':'내 답'}</small>
-    <div><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={comparison?.diff} side="from" strict={strict}/></span>
+    <div><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={highlights} side="from" strict={strict}/></span>
      {correct&&descriptions?.translation&&<small>{descriptions.translation}</small>}
     </div>
     {correct&&descriptions?.translation&&<CaptionTools item={item} en={a.answer} title="내 답"/>}
@@ -344,14 +350,17 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
    {scene&&<small>묘사 예시</small>}
    {alternative>=0&&<small>다른 정답 예시</small>}
    {comparison&&target!==item.en&&<small>내 답과 가장 가까운 등록 예문</small>}
-   <div className="spread"><strong lang="en"><ComparedText text={reference} diff={comparison?.diff} side="to" strict={strict}/></strong><div className="row"><Listen phrase={reference}/><Save item={item}/></div></div>
+   <div className="spread"><strong lang="en"><ComparedText text={reference} diff={highlights} side="to" strict={strict}/></strong><div className="row"><Listen phrase={reference}/><Save item={item}/></div></div>
    <p>{item.ko}</p>
+   {compareAmounts?<dl className="amount-comparison" role="group" aria-label="수량 비교">
+     <div><dt>내 답</dt><dd lang="en">{typedAmount}</dd></div>
+     <div><dt>정답</dt><dd lang="en">{expectedAmount}</dd></div>
+   </dl>:semantic&&!personal&&<p className="sub">{semantic==='negative'?'부정 표현에 따라 뜻이 달라져요. 긍정과 부정을 확인해 보세요.':'숫자가 달라요. 수량과 시간을 확인해 보세요.'}</p>}
    <SavedFolder item={item}/>
    {q.type==='blank'&&<p className="accent">빈칸 · <span lang="en">{target}</span></p>}
    {q.type==='blank'&&options.length>1&&<p className="sub">다른 정답 · <span lang="en">{options.filter(answer=>answer!==target).join(' / ')}</span></p>}
    {q.type==='spelling'&&target!==item.en&&<p className="sub">{correct?'입력한 표기도 맞아요':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}
    {heardAs&&<p className="sub">{otherReading?'뜻에 따라 발음이 달라지는 단어예요. 해설에서 두 발음을 비교해 보세요.':speech?'같은 소리의 다른 단어로 인식됐을 수 있어요.':'소리는 같거나 비슷하지만 뜻이 달라요.'} <span lang="en">{heardAs.en}</span> · {heardAs.ko} / <span lang="en">{item.en}</span> · {item.ko}</p>}
-   {semantic&&!personal&&<p className="sub">{semantic==='negative'?'부정 표현에 따라 뜻이 달라져요. 긍정과 부정을 확인해 보세요.':'숫자가 달라요. 수량과 시간을 확인해 보세요.'}</p>}
    {comparison&&target!==item.en&&<p className="sub">기본 예문 · <span lang="en">{item.en}</span></p>}
    {strictOnly&&<p className="sub">일반 채점에서는 맞는 답이에요. 엄격하게 채점할 때는 등록된 답의 표기와 문장 부호까지 맞춰 주세요.</p>}
    {typo&&<p className="sub">입력한 ‘{mismatch[0].from}’과 예문의 ‘{mismatch[0].to}’를 비교해 보세요.</p>}
@@ -361,7 +370,7 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
       <small>내가 쓴 핵심어 · {matches.join(', ')||'없음'}</small>
       {!!descriptions?.alternatives.length&&<SentenceExamples key={a.id} item={item} examples={descriptions.alternatives}/>}
    </div>}
-   {mismatch.length>0&&!personal&&<div className="diff">
+   {mismatch.length>0&&!personal&&!compareAmounts&&<div className="diff">
     {letter?<SpellingDifference diff={diff}/>:
      mismatch.map((d,i)=><span key={i} className={d.type}>{d.type==='missing'?'누락 '+d.to:d.type==='extra'?'추가 '+d.from:d.from+' → '+d.to}</span>)}
    </div>}

@@ -52,6 +52,12 @@
 
 [다른 정답과 읽던 위치 시험](../tests/practice.spec.ts)과 [숫자 표기 비교 시험](../tests/quantities.test.ts)에서 확인한다.
 
+## 큰 수를 듣고 받아쓰기
+
+1. 개인 자료에 `We counted two million three hundred thousand visits by June first.`와 해석을 넣고 받아쓰기로 연습한다.
+2. 일반 채점에서 `We counted 2,500,000 visits by June 1.`을 제출한다. 두 문장에서 수량 부분만 강조되고 내 답 2,500,000과 정답 2,300,000이 나란히 보인다.
+3. 오프라인으로 다시 열고 마무리 복습으로 넘어간다. `We counted 2,300,000 visits by June 1st.`을 입력하면 정답으로 처리하며 최초 정답률은 0%다. 엄격한 채점에서는 원문 표기도 확인한다.
+
 ## 작은 화면에서 그림 답안 살펴보기
 
 1. 폭 320px에서 그림 묘사에 기본 예시와 다른 등록 답을 쓴다. 내 답과 기본 문장의 해석을 확인하고 새로고침한다.

@@ -41,14 +41,41 @@ const ordinal='- first second third fourth fifth sixth seventh eighth ninth tent
 const decades='- - twentieth thirtieth fortieth fiftieth sixtieth seventieth eightieth ninetieth'.split(' ')
 const suffix=(n:number)=>n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'} as Record<number,string>)[n%10]??'th'
 function ordinalPrefix(word:string){
- const digits=/^([1-9]\d{0,2})(st|nd|rd|th)$/.exec(word)
+ const digits=/^([1-9]\d{0,2}|1000)(st|nd|rd|th)$/.exec(word)
  if(digits)return digits[2]===suffix(+digits[1])?+digits[1]:undefined
+ if(word==='hundredth')return 100
+ if(word==='thousandth')return 1000
  if(ordinal.indexOf(word)>0)return ordinal.indexOf(word)
  if(decades.indexOf(word)>1)return decades.indexOf(word)*10
  const [first,tail,extra]=word.split('-')
  const decade=tens.indexOf(first),last=ordinal.indexOf(tail)
  if(extra===undefined&&decade>1&&last>0&&last<10)return decade*10+last
 }
+// Keep standalone "second" (time) and "twenty-second" (duration or order)
+// intact. An explicit date or an ordinal noun can distinguish the reading.
+const monthDays=new Map([
+ ['january',31],['february',29],['march',31],['april',30],['may',31],['june',30],
+ ['july',31],['august',31],['september',30],['october',31],['november',30],['december',31]
+])
+const orderedNouns=new Set('floor grade row birthday anniversary place chapter page seat time visit day week month year lesson question attempt round'.split(' '))
+
+function inOrder(words:string[],index:number){
+ const word=words[index]
+ let end=index+1
+ const month=monthDays.get(words[index-1])
+ const digit=month&&/^[1-9]\d?$/.test(word)
+ let n=digit?Number(word):ordinalPrefix(word)
+ if(!n&&tens.indexOf(word)>1&&words[end]){
+  n=ordinalPrefix(word+'-'+words[end])
+  if(n)end++
+ }
+ if(!n)return
+ const after=words[end]
+ const max=month??(after==='of'?monthDays.get(words[end+1]):monthDays.get(after))
+ if(max?n>max:!orderedNouns.has(after))return
+ return {key:n+suffix(n),end}
+}
+
 const measurements=new Map(Object.entries({
  year:'년',month:'개월',week:'주',day:'일',hour:'시간',minute:'분',mile:'마일',meter:'미터',
  dollar:'달러',page:'쪽',step:'단계',seat:'석',bedroom:'개',foot:'피트',kilometer:'킬로미터',
@@ -86,13 +113,38 @@ function hundreds(words:string[],start:number):Part|undefined{
  if(tail?.value&&words[tail.end]!=='hundred')return {value:first*100+tail.value,end:tail.end}
  return {value:first*100,end}
 }
-function cardinal(words:string[],start:number){
- const main=words[start]==='a'&&words[start+1]==='thousand'?{value:1,end:start+1}:hundreds(words,start)
- if(!main?.value||words[main.end]!=='thousand')return main
- const end=main.end+1
- const tail=hundreds(words,words[end]==='and'?end+1:end)
- if(tail?.value&&words[tail.end]!=='thousand')return {value:main.value*1000+tail.value,end:tail.end}
- return {value:main.value*1000,end}
+// Limit each group to three digits. Even the largest supported amount
+// (999 trillion plus the lower groups) is a safe JavaScript integer.
+const scales=new Map([['thousand',1e3],['million',1e6],['billion',1e9],['trillion',1e12]])
+
+function numberGroup(words:string[],start:number):Part|undefined{
+ const token=words[start]
+ if(!token)return
+ // Only consume an article as a number in "a million", "a billion", etc.
+ // Do not drop leading zeros or join individual digits of an identifier.
+ if(token==='a'&&scales.has(words[start+1]))return {value:1,end:start+1}
+ if(scales.has(words[start+1])&&/^[1-9]\d{0,2}$/.test(token))return {value:+token,end:start+1}
+ return hundreds(words,start)
+}
+function cardinal(words:string[],start:number):Part|undefined{
+ let group=numberGroup(words,start)
+ if(!group?.value)return group
+ let scale=scales.get(words[group.end])
+ if(!scale)return group
+ let value=0,end=start
+ while(scale){
+  value+=group.value*scale
+  end=group.end+1
+  const tail=numberGroup(words,words[end]==='and'?end+1:end)
+  if(!tail?.value)break
+  const nextScale=scales.get(words[tail.end])
+  // Respect boundaries such as "two million and three million".
+  if(nextScale&&nextScale>=scale)break
+  if(!nextScale)return {value:value+tail.value,end:tail.end}
+  group=tail
+  scale=nextScale
+ }
+ return {value,end}
 }
 
 function clockTime(key:string,words:string[],end:number){
@@ -119,11 +171,17 @@ export function numericUnits(text:string):Unit[]{
  const words=text.split(' ').filter(Boolean)
  const units:Unit[]=[]
  for(let start=0;start<words.length;){
+  const order=inOrder(words,start)
+  if(order){
+   units.push({source:words.slice(start,order.end).join(' '),key:order.key})
+   start=order.end
+   continue
+  }
   const minus=words[start]==='minus'||words[start]==='negative'
   const index=minus?start+1:start
   const amount=cardinal(words,index)
   let end=amount?.end??index+1
-  let key=amount?String(amount.value):words[index]?.replace(/\b\d{1,3}(?:,\d{3})+\b/g,n=>n.replaceAll(',',''))
+  let key=amount?String(amount.value):words[index]?.replace(/(?<![.,])\b\d{1,3}(?:,\d{3})+\b(?!,\d)/g,n=>n.replaceAll(',',''))
   if(!minus&&key.endsWith('s'))key=decadeRange(words,index)?.key??key
   if(key?.includes('-')&&!minus)key=measureModifier(key)?.key??key
   if(minus&&!/^\d+(?:\.\d+)?$/.test(key)){
@@ -167,7 +225,7 @@ function comparable(token:string){
 // For example "one hour" and "sixty minutes" are not a numerical error.
 export function quantitiesDiffer(left:string,right:string){
  // Keep the markers. "3rd-floor" and "3-floor", or "30s" and "30" differ.
- const marked=(s:string)=>s.replace(/\b(\d+)(?:st|nd|rd|th)-floor\b/g,'$1-ordinal-floor')
+ const marked=(s:string)=>s.replace(/\b(\d+)(st|nd|rd|th)\b/g,(all,n)=>ordinalPrefix(all)?n+'-ordinal':all)
    .replace(/\b(\d{1,3}0)s\b/g,'$1-range')
  left=marked(left)
  right=marked(right)
@@ -175,4 +233,18 @@ export function quantitiesDiffer(left:string,right:string){
  const a=left.match(number),b=right.match(number)
  if(!a||!b||a.map(comparable).join(' ')===b.map(comparable).join(' '))return false
  return left.replace(number,'#')===right.replace(number,'#')
+}
+
+// Display words and digits on the same scale in feedback. Work on the
+// original digits so both precision and leading zeros survive the comparison.
+export function amountLabel(fragment:string){
+ const units=numericUnits(fragment)
+ if(units.length!==1)return
+ const key=units[0].key
+ const match=/^([+-]?)(\d{1,15})(\.\d+)?$/.exec(key)
+ if(!match)return
+ const [,sign,integer,decimal='']=match
+ if(integer.length>1&&integer[0]==='0')return
+ const grouped=integer.replace(/\B(?=(\d{3})+(?!\d))/g,',')
+ return sign+grouped+decimal
 }

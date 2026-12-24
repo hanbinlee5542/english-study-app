@@ -20,6 +20,7 @@ async function seed(page:Page,type:Task,item=getItem(type),lead?:Task,gapLength?
  if(type==='blank'){q.gap=1;if(gapLength)q.gapLength=gapLength}
  const s=begin('11종 채점',lead?[question(item,lead,bank),q]:[q])
  const profile=setSession(initialProfile(),s)
+ if(item.id.startsWith('user-'))profile.meta[item.id]={...emptyMeta(),updated:Date.now(),saved:true,custom:item}
  await page.addInitScript(()=>{
   const w=window as unknown as {testSpeech:string,testSound:string[],testAborts:number}
   w.testSpeech=''
@@ -1040,4 +1041,47 @@ for(const type of ['repeat','speak'] as const)test('V05, P09, P10 — recognized
  const attempts=Object.values(p.attempts).filter(a=>a.session===id)
  expect(attempts).toHaveLength(1)
  expect(attempts[0]).toMatchObject({result:'self',rating:3,selfOK:true,answer:'see'})
+})
+
+test('P07, F01 — contrast the changed amount and keep a correct date aligned after an offline reload',async({page,context})=>{
+ await page.setViewportSize({width:320,height:710})
+ const amount:Item={
+  id:'user-visits',en:'We counted two million three hundred thousand visits by June first.',
+  ko:'우리는 6월 1일까지 방문 횟수가 230만 회인 것을 확인했어요.',level:6,topic:'내 자료',grade:3,
+ }
+ const id=await seed(page,'dictate',amount)
+ await context.setOffline(true)
+ await expect(page.locator('.exercise')).not.toContainText('two million')
+ const first='We counted 2,500,000 visits by June 1.'
+ await page.getByLabel('내 답').fill(first)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ const mine=page.locator('.answered .changed-word')
+ const solution=page.locator('.solution .changed-word')
+ await expect(mine).toHaveText('2,500,000')
+ await expect(solution).toHaveText(['two','million','three','hundred','thousand'])
+ const values=page.getByRole('group',{name:'수량 비교'})
+ await expect(values.locator('dd')).toHaveText(['2,500,000','2,300,000'])
+ await expect.poll(async()=>Object.values((await guest(page)).attempts).length).toBe(1)
+ await page.reload()
+ await expect(values).toBeVisible()
+ await expect(page.locator('.answered')).toContainText(first)
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320)
+ await values.scrollIntoViewIfNeeded()
+ await page.screenshot({path:test.info().outputPath('amount320.png'),animations:'disabled',scale:'css'})
+ await page.evaluate(()=>{document.documentElement.style.fontSize='200%'})
+ await expect(values).toBeVisible()
+ expect(await values.evaluate(el=>el.scrollWidth-el.clientWidth)).toBeLessThanOrEqual(1)
+ await button(page,'다음').click()
+ await expect(page.locator('.badges')).toContainText('마무리 복습')
+ await page.getByLabel('내 답').fill('We counted 2,300,000 visits by June 1st.')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect(values).toHaveCount(0)
+ await button(page,'다음').click()
+ await expect(page.locator('.score')).toHaveText('0%')
+ await expect.poll(async()=>{
+  const p=await guest(page)
+  return [p.sessions[id].finished>0,Object.values(p.attempts).map(a=>a.result).sort()]
+ }).toEqual([true,['correct','wrong']])
 })

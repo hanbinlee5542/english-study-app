@@ -1,6 +1,6 @@
 :root {
- --bg:#f7f8fc;--paper:#fff;--text:#1c2031;--muted:#666e82;--faint:#81889b;--line:#e8eaf2;
- --tint:#f0edff;--track:#efecfc;--accent:#6b4df4;--strong:#6040df;--soft:#f6f7fb;--warn:#ae4b0e;--success:#0e7354;--danger:#b9314c;
+ --bg:#f7f8fc;--paper:#fff;--text:#1c2031;--muted:#60687e;--faint:#687085;--line:#e8eaf2;
+ --tint:#f0edff;--track:#efecfc;--accent:#6b4df4;--on-accent:#fff;--strong:#6040df;--soft:#f6f7fb;--warn:#ae4b0e;--success:#0e7354;--danger:#b9314c;
  --green-bg:#e7f8f0;--red-bg:#fff0ef;--amber-bg:#fff5de;
  --primary-height:52px;--radius:22px;--shadow:0 3px 6px #27265f03;--rail:224px;
  --english:'Plus Jakarta Sans Variable','Pretendard Variable',Arial,sans-serif;
@@ -11,7 +11,7 @@
 }
 :root[data-theme=dark]{
  color-scheme:dark;--bg:#14151e;--paper:#1e202c;--text:#f6f6ff;--muted:#b3b6ce;--faint:#a9acc3;--line:#313445;
- --tint:#332e54;--track:#393554;--accent:#9e8bff;--strong:#baaaff;--soft:#292c3b;--warn:#ffbd7b;--success:#58dbaa;--danger:#ff96a6;
+ --tint:#332e54;--track:#393554;--accent:#9e8bff;--on-accent:#171528;--strong:#baaaff;--soft:#292c3b;--warn:#ffbd7b;--success:#58dbaa;--danger:#ff96a6;
  --green-bg:#193d38;--red-bg:#492833;--amber-bg:#483b26;
 }
 *{box-sizing:border-box}
@@ -35,7 +35,7 @@ input:not([type=checkbox],[type=radio],[type=range]),select,textarea{
  min-width:0;min-height:46px;box-shadow:0 1px 2px #30315006
 }
 input,select,textarea{accent-color:var(--accent)}
-input::placeholder,textarea::placeholder{color:var(--faint)}
+input::placeholder,textarea::placeholder{color:var(--faint);opacity:1}
 textarea{resize:vertical}
 label{display:block;font-weight:600}
 label>input,label>textarea,label>select{margin-top:6px}
@@ -114,7 +114,7 @@ dialog p{color:var(--muted);line-height:1.65}
 .link-row small,.toggle small{display:block;margin-top:3px}
 .toggle{padding:8px 0;font-weight:600;cursor:pointer}
 .toggle input{margin:0;appearance:none;width:44px;height:26px;background:var(--faint);border-radius:18px;flex-shrink:0;cursor:pointer;padding:3px}
-.toggle input:after{display:block;content:'';height:20px;width:20px;border-radius:100%;background:white;box-shadow:0 2px 3px #0001;transition:transform .18s}
+.toggle input:after{display:block;content:'';height:20px;width:20px;border-radius:100%;background:var(--on-accent);box-shadow:0 2px 3px #0001;transition:transform .18s}
 .toggle input:checked{background:var(--accent)}
 .toggle input:checked:after{transform:translateX(18px)}
 .empty{text-align:center;padding:44px 16px}

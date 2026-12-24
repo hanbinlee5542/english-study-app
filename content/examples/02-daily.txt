@@ -32,7 +32,7 @@ age|We started school at the same age.|우리는 같은 나이에 학교에 들�
 life city busy|Life in the city is busy.|도시에서의 삶은 바빠요.
 world|We all see the world in different ways.|우리는 모두 저마다 다른 방식으로 세상을 봐요.
 town market Saturday|Our town has a market every Saturday.|우리 마을에는 토요일마다 시장이 서요.
-street walk|Let's walk down this street.|이 길을 따라 걸어요.
+street|Let's walk down this street.|이 길을 따라 걸어요.
 place beautiful stay|It's a beautiful place to stay.|머물기 좋은 아름다운 곳이에요.
 thing:things need|I need three things from the store.|가게에서 살 게 세 가지 있어요.
 part best|What was the best part of your day?|오늘 하루 중 어떤 순간이 가장 좋았어요?

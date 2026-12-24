@@ -1,5 +1,5 @@
 import {expect,it} from 'vitest'
-import {alignment,check,contrastWords,semanticDifference} from '../src/domain/grade'
+import {alignment,check,contrastWords,matchedAlternative,semanticDifference} from '../src/domain/grade'
 import {standardizedNumbers,measureModifier} from '../src/domain/quantities'
 import type {Item} from '../src/domain/model'
 import {question} from '../src/domain/plan'
@@ -78,4 +78,14 @@ it('F01, F04 interprets common measurement compounds while leaving unsupported o
   expect(measureModifier(value),value).toBeUndefined()
   expect(standardizedNumbers(value),value).toBe(value)
  }
+})
+
+it('F04 identifies the registered alternative of a correct sentence independently of current grading settings',()=>{
+ const home={...item,en:"It's a ten-minute walk.",alt:['It takes ten minutes to walk there.',"It's a ten-minute walk away."]}
+ expect(matchedAlternative(home,writing,'It is a 10-minute walk.')).toBe(-1)
+ expect(matchedAlternative(home,writing,'It takes 10 minutes to walk there.')).toBe(0)
+ expect(matchedAlternative(home,dictation,'It is a 10-minute walk away.')).toBe(1)
+ expect(matchedAlternative(home,writing,'It takes 20 minutes to walk there.')).toBe(-1)
+ expect(matchedAlternative(home,{...writing,type:'blank'},home.alt[1])).toBe(-1)
+ expect(matchedAlternative({...home,level:1},writing,home.alt[1])).toBe(-1)
 })

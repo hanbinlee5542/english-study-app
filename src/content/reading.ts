@@ -67,6 +67,10 @@ function fits(expected:string[][],words:string[],start:number){
   const position=start+n
   if(position<0)return options.includes('^')
   if(position>=words.length)return options.includes('$')
+  if(options.includes(':duration')){
+    const unit=measureModifier(words[position])?.unit
+    if(unit==='minute'||unit==='hour')return true
+  }
   return options.includes(words[position])||options.includes('*')
  })
 }

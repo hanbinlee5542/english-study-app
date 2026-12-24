@@ -18,6 +18,17 @@ export function solutions(item:Item,q:Question){
 function sentenceKey(text:string){
  return standardizedNumbers(standardSpelling(normalize(text)))
 }
+// Keep the learner's own answer visible when another registered sentence was
+// accepted. A contraction or a numeric spelling of the main answer stays primary.
+export function matchedAlternative(item:Item,q:Question,value:string){
+ if(item.level<3||!item.alt?.length||!['write','dictate','speak','repeat'].includes(q.type))return -1
+ // Called only after a successful attempt. The learner may have changed
+ // strictness since submitting the saved session.
+ const typed=sentenceKey(value)
+ if(!typed||sentenceKey(item.en)===typed)return -1
+ const exact=item.alt.indexOf(value)
+ return exact>=0?exact:item.alt.findIndex(s=>sentenceKey(s)===typed)
+}
 export function descriptionExamples(item:Item,answer:string){
  const model=sentenceKey(item.en),submitted=sentenceKey(answer)
  const others=new Map<string,Description>()

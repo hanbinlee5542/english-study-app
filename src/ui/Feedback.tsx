@@ -12,7 +12,7 @@ import {variantsOf} from '../content/forms'
 import {silence} from '../voice'
 import {pictureData,type Description} from '../content/scenes'
 import {blankPrompt} from '../domain/blank'
-import {type Diff,asWords,check,strictFor,alignment,solutions,descriptionExamples,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
+import {type Diff,asWords,check,strictFor,alignment,solutions,matchedAlternative,descriptionExamples,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
 import {adjust} from '../domain/session'
 import {nextLabel,suggestEasy} from '../domain/progress'
 import { ComparedText, LocalComparison } from './Comparison'
@@ -92,18 +92,23 @@ function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup
  </div></div>
 }
 
-export type ReadingPosition={token:string,lookup:string,scroll:number}
-export function Explanation({item,expanded=false,onInspect,position}:{item:Item,expanded?:boolean,onInspect?:(other:Item,position:ReadingPosition)=>void,position?:ReadingPosition}){
+type VariantView={index:number,open:boolean,token:string}
+export type ReadingPosition={token:string,lookup:string,scroll:number,variant?:VariantView}
+type VariantReader={view:VariantView,change:(next:VariantView)=>void,lookup:Lookup}
+export function Explanation({item,expanded=false,onInspect,position,preferred=0}:{item:Item,expanded?:boolean,preferred?:number,onInspect?:(other:Item,position:ReadingPosition)=>void,position?:ReadingPosition}){
  const [open,setOpen]=useState(expanded)
  const [selected,select]=useState(position?.token??'')
+ const [variant,setVariant]=useState<VariantView>(position?.variant??{index:preferred,open:false,token:''})
  const {setOverlay,bank}=useApp()
- const lookup:Lookup=other=>{
-  const key=other.id+'|'+other.ko
+ const opener=(alternate:boolean):Lookup=>other=>{
+  const key=(alternate?'variant|':'')+other.id+'|'+other.ko
   return {'data-lookup':key,onClick:event=>{
-    if(onInspect)onInspect(other,{token:selected,lookup:key,scroll:event.currentTarget.closest('dialog')?.scrollTop??0})
+    silence()
+    if(onInspect)onInspect(other,{variant,token:selected,lookup:key,scroll:event.currentTarget.closest('dialog')?.scrollTop??0})
     else setOverlay({type:'detail',item:other})
   }}
  }
+ const lookup=opener(false)
  const links=relatedTo(item)
  function relations(title:string,list?:Item[]){
   if(!list?.length)return null
@@ -135,7 +140,9 @@ export function Explanation({item,expanded=false,onInspect,position}:{item:Item,
    </div>}
    {item.example&&<div><strong>예문</strong><div className="row"><ExampleText item={item}/><Listen phrase={item.example}/></div><p className="sub">{item.exampleKo}</p></div>}
    {item.related&&<p><strong>관련 표현</strong>{item.related}</p>}
-   {item.alt?.length?<p><strong>{item.level===1?'함께 인정하는 표기':'이렇게도 말해요'}</strong>{item.alt.join(' · ')}</p>:null}
+   {item.alt?.length?item.level>=3?
+    <SentenceExamples item={item} examples={item.alt.map(en=>[en])} reader={{view:variant,change:setVariant,lookup:opener(true)}}/>:
+    <p><strong>{item.level===1?'함께 인정하는 표기':'이렇게도 말해요'}</strong>{item.alt.join(' · ')}</p>:null}
    {otherSenses.length<3&&otherSenses.map(s=><div key={s.ko} className="other-sense">
       <button type="button" className="text-action accent" aria-label={s.ko+' 뜻 상세 보기'} {...lookup(inSense(item,s.ko))}>{s.pos} · {s.context||s.topic}<ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/></button>
       <p>{[s.ko,...s.meanings].join(' · ')}{s.ipa!==item.ipa?' /'+s.ipa+'/':''}</p>
@@ -174,10 +181,11 @@ export function Explanation({item,expanded=false,onInspect,position}:{item:Item,
  </div>
 }
 
-function CaptionTerms({item,en}:{item:Item,en:string}){
+function CaptionTerms({item,en,reader}:{item:Item,en:string,reader?:VariantReader}){
  const {setOverlay}=useApp()
  const [selected,select]=useState('')
- const links=wordLinks({...item,en})
+ // An alternative can have a different verb, sense or tense from its model.
+ const links=wordLinks({...item,pattern:undefined,en})
  const notes=notation(en)
  const lookup:Lookup=other=>({'data-lookup':other.id+'|'+other.ko,onClick:()=>{
    silence()
@@ -185,45 +193,54 @@ function CaptionTerms({item,en}:{item:Item,en:string}){
  }})
  return <div className="explain-body caption-terms stack tight">
    {notes.map(note=><div className="reading-note" key={note.short}><span lang="en">{note.short}</span> → <span lang={/[가-힣]/.test(note.long)?'ko':'en'}>{note.long}</span></div>)}
-   {!!links.length&&<DictionaryLinks links={links} lookup={lookup} selected={selected} select={select}/>}
+   {!!links.length&&<DictionaryLinks links={links} lookup={reader?.lookup??lookup} selected={reader?.view.token??selected}
+     select={token=>reader?reader.change({...reader.view,token}):select(token)}/>}
+   {!links.length&&!notes.length&&<small>이 문장에서 연결할 수 있는 단어가 없어요.</small>}
  </div>
 }
 
-function CaptionTools({item,en,title}:{item:Item,en:string,title:string}){
- const [open,setOpen]=useState(false)
+function CaptionTools({item,en,title,reader}:{item:Item,en:string,title:string,reader?:VariantReader}){
+ const [show,setShow]=useState(false)
+ const open=reader?.view.open??show
+ const toggle=()=>reader?reader.change({...reader.view,open:!open,token:''}):setShow(!show)
  const panel=useId()
  return <div className="caption-tools">
   <div className="spread">
    <button type="button" className="text-action" aria-expanded={open} aria-controls={panel}
-    aria-label={title+' 단어 '+(open?'접기':'보기')} onClick={()=>setOpen(!open)}>
+    aria-label={title+' 단어 '+(open?'접기':'보기')} onClick={toggle}>
     <BookOpen size={16}/>단어 {open?'접기':'보기'}<ChevronDown size={15}/>
    </button>
    <Listen key={en} phrase={en} label={title+' 듣기'}/>
   </div>
   <div id={panel} hidden={!open}>
-   {open&&<CaptionTerms key={en} item={item} en={en}/>}
+   {open&&<CaptionTerms key={en} item={item} en={en} reader={reader}/>}
   </div>
  </div>
 }
 
-function OtherDescriptions({item,items}:{item:Item,items:Description[]}){
- const [position,setPosition]=useState(0)
- const [en,ko]=items[position]
+function SentenceExamples({item,examples,reader}:{item:Item,examples:([string]|Description)[],reader?:VariantReader}){
+ const [current,setCurrent]=useState(0)
+ const position=Math.min(reader?.view.index??current,examples.length-1)
+ const [en,ko]=examples[position]
+ const title=reader?'다른 표현':'묘사 예시'
+ const heading=reader?'이렇게도 말해요':'다른 묘사 예시'
  function step(delta:number){
   silence()
-  setPosition(p=>(p+delta+items.length)%items.length)
+  const index=(position+delta+examples.length)%examples.length
+  if(reader)reader.change({...reader.view,index,token:''})
+  else setCurrent(index)
  }
- return <section className="scene-examples" aria-label="다른 묘사 예시">
+ return <section className={'scene-examples'+(reader?' variant-examples':'')} aria-label={heading}>
   <div className="spread">
-   <small>다른 묘사 예시</small>
-   {items.length>1&&<div className="row">
-    <button type="button" className="icon" aria-label="이전 묘사 예시" onClick={()=>step(-1)}><ChevronLeft size={18}/></button>
-    <small>{position+1} / {items.length}</small>
-    <button type="button" className="icon" aria-label="다음 묘사 예시" onClick={()=>step(1)}><ChevronRight size={18}/></button>
+   {reader?<strong>{heading}</strong>:<small>{heading}</small>}
+   {examples.length>1&&<div className="row">
+    <button type="button" className="icon" aria-label={reader?'이전 표현 보기':'이전 묘사 예시'} onClick={()=>step(-1)}><ChevronLeft size={18}/></button>
+    <small>{position+1} / {examples.length}</small>
+    <button type="button" className="icon" aria-label={reader?'다음 표현 보기':'다음 묘사 예시'} onClick={()=>step(1)}><ChevronRight size={18}/></button>
    </div>}
   </div>
-  <div aria-live="polite" aria-atomic="true"><span lang="en">{en}</span><small>{ko}</small></div>
-  <CaptionTools item={item} en={en} title="묘사 예시"/>
+  <div aria-live="polite" aria-atomic="true"><span lang="en">{en}</span>{ko&&<small>{ko}</small>}</div>
+  <CaptionTools item={item} en={en} title={title} reader={reader}/>
  </section>
 }
 
@@ -240,6 +257,7 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
  const letter=q.type==='spelling'||q.type==='blank'&&!phrase
  const strict=strictFor(q.type,profile.prefs.strict)
  const options=solutions(item,q)
+ const alternative=correct?matchedAlternative(item,q,a.answer):-1
  const comparison=personal&&(q.type==='write'||q.type==='speak')?closestExample(a.answer,options,strict):undefined
  const spelling=(letter||phrase)&&!revealed&&options.length>1?closestExample(a.answer,options,strict,letter):undefined
  const target=comparison?.example??spelling?.example??options[0]
@@ -261,7 +279,7 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
    {personal?ambiguousSpeech?'인식된 단어를 확인해 보세요':meaning?'뜻을 직접 비교해 보세요':typo?'철자 한 글자가 달라요':'예문과 비교해 보세요':revealed?'정답을 확인했어요':correct?a.hint?'힌트와 함께 맞혔어요!':'정답이에요!':phrase?'표현을 다시 살펴보세요':letter?'철자를 다시 살펴보세요':'한 번 더 연습해 봐요'}
   </div>
   {scene&&<Picture name={item.picture}/>}
-  {(!correct||scene)&&!revealed&&<div className="answered"><small>{speech?'인식 결과':'내 답'}</small>
+  {(!correct||scene||alternative>=0)&&!revealed&&<div className="answered"><small>{speech?'인식 결과':'내 답'}</small>
     <div><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={comparison?.diff} side="from" strict={strict}/></span>
      {correct&&descriptions?.translation&&<small>{descriptions.translation}</small>}
     </div>
@@ -269,6 +287,7 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
   </div>}
   <div className="solution">
    {scene&&<small>묘사 예시</small>}
+   {alternative>=0&&<small>다른 정답 예시</small>}
    {comparison&&target!==item.en&&<small>내 답과 가장 가까운 등록 예문</small>}
    <div className="spread"><strong lang="en"><ComparedText text={reference} diff={comparison?.diff} side="to" strict={strict}/></strong><div className="row"><Listen phrase={reference}/><Save item={item}/></div></div>
    <p>{item.ko}</p>
@@ -285,7 +304,7 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
       <strong>그림에서 찾을 수 있는 표현</strong>
       <div className="row">{concepts.map(({label,found})=><span key={label} className={'tag'+(found?' matched':'')}>{found&&<CircleCheck size={14}/>}{found||label}</span>)}</div>
       <small>내가 쓴 핵심어 · {matches.join(', ')||'없음'}</small>
-      {!!descriptions?.alternatives.length&&<OtherDescriptions key={a.id} item={item} items={descriptions.alternatives}/>}
+      {!!descriptions?.alternatives.length&&<SentenceExamples key={a.id} item={item} examples={descriptions.alternatives}/>}
    </div>}
    {mismatch.length>0&&!personal&&<div className="diff">
     {letter?<SpellingDifference diff={diff}/>:
@@ -309,6 +328,6 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
      다음 복습 · {nextLabel(track.card.due)}
     </small>}
   </div>}
-  <Explanation item={item}/>
+  <Explanation key={a.id} item={item} preferred={Math.max(0,alternative)}/>
  </div>
 }

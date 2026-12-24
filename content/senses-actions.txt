@@ -170,3 +170,6 @@ have|3|감정/직장|동사|품다/지니다/느끼다/가지다|감정이나 �
 have|3|직장|동사|경험이 있다/경력을 갖추다|예전에 비슷한 일을 해 본 적이 있는지 말할 때|Do you have experience in sales?|영업 경험이 있나요?
 have|3|일상/쇼핑|동사|~하게 하다/~시키다/~을 맡기다|다른 사람에게 일을 부탁하거나 처리해 달라고 할 때|I'll have my bike repaired.|자전거 수리를 맡길 거예요.
 clear|3|기술/취미|형용사|선명한/또렷한/깨끗한|화면이나 통화 소리를 쉽게 알아볼 수 있을 때|The picture is clear even in low light.|빛이 약해도 사진이 선명해요.
+walk|1|일상/건강/자연|동사|걷다/걸어가다|발로 이동하는 동작|Let's walk down this street.|이 길을 따라 걸어요.
+walk|1|일상/건강|명사|산책/걷기|기분 전환 삼아 걸어 다니는 활동|Let's go for a walk after lunch.|점심 먹고 산책하자.
+walk|2|일상/여행|명사|걸어서 가는 거리/도보 거리/걸어갈 거리|목적지까지 걸어가는 데 드는 시간이나 거리|It's a ten-minute walk from here.|여기서 걸어서 10분 거리예요.

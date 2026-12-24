@@ -49,3 +49,4 @@
 번역하다|study-translation work-translate
 보내다|habit-out
 재설정하다|device-reset
+걷다|land-forest land-lake habit-park

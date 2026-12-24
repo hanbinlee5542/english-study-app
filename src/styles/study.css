@@ -116,6 +116,11 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .scene-examples>.spread:first-child{gap:2px;flex-wrap:wrap}
 .scene-examples>.spread>.row{gap:0;margin-left:auto;font-variant-numeric:tabular-nums}
 .scene-examples>[aria-live]{margin:4px 0}
+.variant-examples{padding:0 0 8px;border-top:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.variant-examples>.spread strong{margin-bottom:0}
+.variant-examples>.spread .icon{width:36px;height:36px}
+.variant-examples>.caption-tools .caption-terms{background:transparent;padding:4px 0}
+.variant-examples .reading-note{display:block;color:var(--muted);font-size:.91rem}
 .caption-tools>.spread{align-items:center;flex-wrap:nowrap}
 .caption-tools .text-action{gap:5px;color:var(--strong);min-height:38px;font-size:.89rem}
 .caption-tools [aria-expanded=true]>svg:last-child{transform:rotate(180deg)}

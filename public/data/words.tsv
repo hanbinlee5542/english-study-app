@@ -211,7 +211,7 @@
 1	일상	동사	begin	시작하다	bɪˈɡɪn		The meeting begins at noon on Wednesday.	회의는 수요일 정오에 시작해요.
 1	일상	동사	finish	끝내다/마치다/다 먹다	ˈfɪnɪʃ	[["1","일상","동사","끝내다/마치다/다 먹다","남은 음식과 식사","I couldn't finish my soup.","수프를 다 먹지 못했어요.",""],["2","학교","동사","마치다/끝내다/완성하다","과제 제출 전","Please finish the report by Friday.","금요일까지 보고서를 마쳐 주세요.",""]]
 1	일상	동사	wait	기다리다	weɪt		Our guests are waiting inside.	손님들이 안에서 기다리고 계세요.
-1	일상/건강/자연	동사	walk	걷다	wɔk		Let's walk down this street.	이 길을 따라 걸어요.
+1	일상/건강/자연	동사	walk	걷다/걸어가다	wɔk	[["1","일상/건강/자연","동사","걷다/걸어가다","발로 이동하는 동작","Let's walk down this street.","이 길을 따라 걸어요.",""],["1","일상/건강","명사","산책/걷기","기분 전환 삼아 걸어 다니는 활동","Let's go for a walk after lunch.","점심 먹고 산책하자.",""],["2","일상/여행","명사","걸어서 가는 거리/도보 거리/걸어갈 거리","목적지까지 걸어가는 데 드는 시간이나 거리","It's a ten-minute walk from here.","여기서 걸어서 10분 거리예요.",""]]
 1	일상/건강/취미	동사	run	달리다/뛰다	ɹʌn	[["1","일상/건강/취미","동사","달리다/뛰다","아침 운동","I run in the park before breakfast.","아침을 먹기 전에 공원에서 달려요.",""],["3","직장","동사","운영하다/경영하다","가게 관리","They run a small bakery.","그들은 작은 빵집을 운영해요.",""],["3","기술","동사","실행하다/구동하다","컴퓨터 프로그램","Can this computer run the program?","이 컴퓨터로 그 프로그램을 실행할 수 있을까요?",""]]
 1	일상	동사	sit	앉다/앉아 있다	sɪt	[["1","일상","동사","앉다/앉아 있다","사람이 의자에 몸을 기대는 동작","Please sit down here.","여기 앉아 주세요.",""],["4","일상/여행","동사","놓여 있다/자리하다/위치하다","물건이나 건물이 한곳에 있는 상태","Two empty cups sit on the counter.","빈 컵 두 개가 조리대 위에 놓여 있어요.",""]]
 1	일상	동사	stand	서다	stænd		You can stand next to me.	제 옆에 서도 돼요.

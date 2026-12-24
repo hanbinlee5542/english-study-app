@@ -205,7 +205,7 @@ save:구하다 rescue
 spoil:망치다 ruin:망치다
 discuss:논의하다 debate:토론하다
 call:전화하다 phone:전화하다
-walk stroll
+walk:걷다 stroll
 jump leap
 shout yell
 smile:미소_짓다 / frown

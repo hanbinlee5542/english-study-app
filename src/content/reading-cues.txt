@@ -1406,7 +1406,7 @@ get|~하게 하다|@ someone/everyone/him/her/them/me/us to;@ everything ready;@
 get|이해하다|@ the/that joke;don't/didn't @ it;do you @ it;i @ what you mean
 take|가져가다|@ an umbrella;@ my/your/his/her camera everywhere;@ your bag to;@ it with you;@ this to;@ it home
 take|타다|@ a/the bus/train/plane/taxi/cab/ferry/boat/subway/flight/tram;@ the red/last/first/next bus/train/ferry/subway
-take|걸리다|how long does/did/would/will it @;it @ me/us/him/her/them/about/longer/two/three;@ a long time;@ ten/five minutes
+take|걸리다|how long does/did/would/will it @;how long it @;how long it usually/normally @;it @ me/us/him/her/them/about/longer/two/three;@ a long time;@ ten/five minutes
 take|사다|i'll @ this/that/it $;i'll @ the red/blue/green/black one
 take|데리고 가다|@ me/him/her/them/us to;@ our/my/the dog for;@ my/the kids to
 take|이용하다|@ the stairs/road/path/route/elevator/escalator/shortcut/bridge;@ a shortcut
@@ -1426,7 +1426,7 @@ have|주문하다|i'll @ an iced;i'll @ the soup/salad/chicken/fish/steak;i'll @
 have|취급하다|do you @ this in;@ this shirt/t-shirt in;branch might @ it
 have|지니다|@ my/your/his/her/their/our * with me/you/him/her/them/us;@ any cash on
 have|받다|can i @ some water;can i @ two boat tickets;can i @ a copy/receipt/glass
-have|갖추다|@ four/two legs/wheels/arms/eyes;@ a tail;@ a double bed;@ a balcony
+have|갖추다|@ four/two legs/wheels/arms/eyes;@ a tail;@ a red/flat/tiled roof;@ solar panels;@ a cracked screen;@ a double bed;@ a balcony
 have|품다|@ mixed feelings;@ more confidence;@ no doubt;@ doubts about;@ a feeling
 have|경험이 있다|@ experience in/as/with;@ previous experience
 have|~하게 하다|@ my/your/the/this * delivered/repaired/checked/cleaned/installed/fixed;@ my hair cut;@ someone check/call
@@ -1479,7 +1479,7 @@ blind|블라인드|open/close/raise/lower the @;pull down the @;window/venetian 
 iron|철|made of @;cast @;@ ore;rich in @;@ and steel;@ in the blood;@ gate
 iron|다리미|unplug/unplugged the @;a steam @;an @ for my shirt;the @ is hot;turn off the @
 iron|다림질하다|@ my/your/the/this shirt/shirts/dress/pants/suit/clothes;@ clothes;@ a shirt
-leak|새다|water is/was @;@ through the roof/tent;@ from/under/through the pipe/sink/wall;roof/pipe/faucet is @;@ water/oil/gas
+leak|새다|water is/was @;@ through the roof/tent;@ from/under/through the pipe/sink/wall;roof/pipe/faucet/tap is/was @;faucet/tap/roof/pipe @ $;@ water/oil/gas
 leak|누수|a/the @ under/in/near/by;gas/water/oil @;fix the @
 leak|유출|data/information/security @;@ of private information
 leak|누설하다|@ the report/story/documents/news;@ information;@ to the press
@@ -1529,8 +1529,8 @@ rent|임대하다|@ out;@ the room to
 get|받다|@ the keys;@ a copy of the lease
 get|가져오다|@ some towels;@ me the toolbox
 get|~해지다|@ drafty/cluttered/clogged/rusty/colder/warmer
-have|갖추다|@ two/three bedrooms;@ a balcony/driveway/yard/garage/basement;@ an elevator;@ a fireplace
-have|있다|@ a spare key
+have|갖추다|@ two/three bedrooms;@ a balcony/driveway/yard/garage/basement;@ an/no elevator;@ no mattress;@ a fireplace
+have|있다|@ a spare key;@ a crack in it;@ strawberries in it
 have|지니다|@ a key with me
 have|~하게 하다|@ the leak fixed;@ a plumber check;@ someone look at
 take|필요로 하다|what would it @
@@ -1545,3 +1545,6 @@ heating|난방|@ included in the rent;rent include/cover @;pay for @;central @;t
 draft|초안|a/the/first/final/rough @ of;send the @;finish the @;@ to the team
 draft|초안을 작성하다|@ a/the email/response/proposal/report;@ an email
 list|나열하다|@ all the
+walk|걸어서 가는 거리|:duration @;minute's/minutes/hour's/hours @;a short @ from/to;a @ away
+walk|산책|a short/long/quick/morning/evening @;for a @;take/took a @;our/my daily @
+walk|걷다|@ down/up/across/along/through/around/to/home/into/past/toward/over/back/with/for/in/on/from/away;@ my/the/our dog;let's/to/we/i/can/you/they @

@@ -6,6 +6,7 @@ import {levels,dateKey,taskTypes,taskLabel,skills,type Item,type Attempt} from '
 import {nextLabel} from '../domain/progress'
 import {Empty,Listen} from './primitives'
 import {correction,reviewRows} from '../domain/review'
+import {materialState,previewNotice} from '../domain/validation'
 import {reviewQuestion} from '../domain/replay'
 import {useable} from '../domain/plan'
 import {favoriteChange} from '../domain/senses'
@@ -30,9 +31,10 @@ export function Review(){
  const hasFilter=date||level||kind||skill||star
  const rows=reviewRows(groups[tab],profile,items,tab===1||tab===4,{date,kind,level,skill,star,query}).sort((a,b)=>
    sort==='new'?b.selected.time-a.selected.time:sort==='errors'?b.errors.length-a.errors.length:+a.track.card.due-+b.track.card.due)
- const available=rows.filter(r=>useable(r.item,r.selected.type))
+ const available=rows.filter(r=>useable(r.item,r.selected.type)).slice(0,10)
+ const notice=previewNotice(available)
  const clear=()=>change({...defaults,filter})
- const review=(entries:typeof rows)=>start(category[tab],entries.slice(0,10).map(({item,selected})=>reviewQuestion(profile,item,selected)))
+ const review=(entries:typeof rows)=>start(category[tab],entries.map(({item,selected})=>reviewQuestion(profile,item,selected)))
  return <div className="stack loose">
    <section className="review-info" aria-label="복습 목록">
     {[CalendarCheck2,CircleAlert,RotateCcw,Clock3,CheckCircle2].map((Icon,i)=>
@@ -57,17 +59,19 @@ export function Review(){
       <div className="row"><button className="minor" onClick={()=>change({star:!star})} aria-pressed={star}><Star size={17} fill={star?'currentColor':'none'}/>즐겨찾기</button><button className="text-action" onClick={clear}><X size={16}/>초기화</button></div>
      </div>}
     </>}
-    {rows.length>0?<><div className="spread wrap"><p className="sub">{rows.length}개 표현 · 영역별 기록</p>
-    <button className="primary" disabled={!available.length} onClick={()=>review(available)}><Play size={16} fill="currentColor"/>{available.length?Math.min(available.length,10)+'문제 복습하기':'뜻을 추가해 주세요'}</button></div>
+    {rows.length>0?<><div className="spread wrap"><div><p className="sub">{rows.length}개 표현 · 영역별 기록</p>
+     {notice&&<small id="batch-notice" className="scope-notice">{notice}</small>}</div>
+    <button className="primary" aria-describedby={notice?'batch-notice':undefined} disabled={!available.length} onClick={()=>review(available)}><Play size={16} fill="currentColor"/>{available.length?available.length+'문제 복습하기':rows.some(r=>!r.item.ko)?'뜻을 추가해 주세요':'복습할 수 없어요'}</button></div>
     <div className="items">{rows.slice(0,max).map(row=>{
      const {item,track:t,selected,errors}=row
      const favorite=profile.meta[t.item]?.favorite
+     const status=materialState(item)
      return <div className="entry" key={t.item+t.skill} data-list-row={t.item+'|'+t.skill}>
       <div className="spread">
        <button className="entry-main" onClick={event=>{event.currentTarget.focus({preventScroll:true});setOverlay({type:'detail',item})}}><strong lang="en">{item.en}</strong><span>{item.ko}</span>
-        <small>{skills[t.skill]} · Lv. {item.level} · 오답 {errors.length}회</small></button>
+        <small>{skills[t.skill]} · Lv. {item.level} · 오답 {errors.length}회{status==='pending'?' · 검토 중':status==='excluded'?' · 출제 보류':''}</small></button>
        <div className="row entry-tools"><Listen phrase={item.en}/><button className="icon" aria-pressed={!!favorite} aria-label="즐겨찾기" onClick={()=>changeMeta(t.item,favoriteChange(item,profile.meta[t.item]))}><Star size={20} fill={favorite?'#ffbc46':'none'} color={favorite?'#ecaa34':'currentColor'}/></button>
-       <button className="icon" disabled={!useable(item,selected.type)} onClick={()=>review([row])} aria-label="이 문제 복습"><Play size={18}/></button></div>
+       <button className="icon" disabled={!useable(item,selected.type)} onClick={()=>review([row])} aria-label="이 문제 복습" aria-description={status==='pending'?'검토 중인 문제예요.':undefined}><Play size={18}/></button></div>
       </div>
       <div className="row wrap">
        <small className="row"><Clock3 size={15}/>{nextLabel(t.card.due)}</small>

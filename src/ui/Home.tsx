@@ -3,6 +3,7 @@ import { ArrowRight,CalendarDays, Check, ChevronRight, Clock3, Flame, ListChecks
 import { useApp } from '../app'
 import { type Task, dateKey, shift,levels,duration,grades,gradeLabels, type Item } from '../domain/model'
 import {recordedItem} from '../domain/senses'
+import {previewNotice} from '../domain/validation'
 import {reviewQuestion} from '../domain/replay'
 import { plan,suggested,filterItems,useable } from '../domain/plan'
 import { dailyTime,streak } from '../domain/progress'
@@ -57,13 +58,17 @@ export function Home(){
    }
    start(choice.title,set.rows,criteria)
  }
+ const reviews:ReturnType<typeof reviewQuestion>[]=[]
+ for(const track of due){
+   const selected=track.attempts.at(-1)!
+   const item=recordedItem(items.get(track.item)!,selected.sense)
+   if(useable(item,selected.type))reviews.push(reviewQuestion(p,item,selected))
+   if(reviews.length===10)break
+ }
+ const notice=previewNotice(reviews)
  function review(){
-   const rows=due.filter(t=>useable(items.get(t.item)!,t.last)).slice(0,10).map(t=>{
-     const selected=t.attempts.at(-1)!
-     return reviewQuestion(p,recordedItem(items.get(t.item)!,selected.sense),selected)
-   })
-   if(rows.length)start('오늘의 복습',rows)
-   else go('review')
+   if(!reviews.length||notice)go('review')
+   else start('오늘의 복습',reviews)
  }
  return <div className="dashboard">
    <section className="hero">
@@ -93,7 +98,8 @@ export function Home(){
        <div><strong>{Math.floor(elapsed/60)}<em>분</em></strong><small>목표 {goal}분</small></div>
      </button>
      <div className="goal-sub"><span><ListChecks size={19}/>푼 문제</span><strong>{done}문제</strong></div>
-     <button className="goal-sub" onClick={review}><span><CircleCheck size={18}/>복습할 표현</span><strong>{due.length}개 <ChevronRight size={14}/></strong></button>
+     <button className="goal-sub" onClick={review} aria-describedby={notice?'due-notice':undefined}><span><CircleCheck size={18}/>복습할 표현</span><strong>{due.length}개 <ChevronRight size={14}/></strong></button>
+     {notice&&<small id="due-notice">{notice} · 목록에서 선택해요</small>}
    </section>
    <section className="week paper">
     <div className="spread"><h2>이번 주 기록</h2><button className="icon" onClick={()=>go('stats')} aria-label="학습 달력 보기"><CalendarDays size={19}/></button></div>

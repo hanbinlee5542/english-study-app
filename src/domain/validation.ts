@@ -64,3 +64,10 @@ export function canStudy(item:Item,access?:Access){
  if(access==='verified')return materialState(item)==='verified'
  return !!item.en.trim()&&!!item.ko.trim()&&!receipts.get(unitKey(item))?.reason
 }
+
+// These entries are explicitly selected from history. Count only the rows
+// about to start, using their recorded meanings, not the base headwords.
+export function previewNotice(rows:readonly {item:Item}[]){
+ const count=rows.reduce((total,{item})=>total+Number(materialState(item)==='pending'),0)
+ return count?'검토 중인 문제 '+count+'개 포함':''
+}

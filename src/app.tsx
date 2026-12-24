@@ -7,7 +7,7 @@ import {creditTime,StudyClock,type TimeTarget} from './domain/activity'
 import {buildProgress} from './domain/progress'
 import {bookmark,isSavedSense} from './domain/senses'
 import {begin,setSession} from './domain/start'
-import {canStudy} from './domain/validation'
+import {canStudy,materialState} from './domain/validation'
 import {question,testQuestion,type StudyPlan} from './domain/plan'
 import {silence} from './voice'
 import {clearPlaylist,makeList,rememberList,type PlayList} from './storage/player'
@@ -75,7 +75,11 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   try{
    const eligible=rows.filter(({item})=>canStudy(item,criteria?.access))
    if(!eligible.length){notify('지금 학습할 수 있는 문제가 없어요. 다른 표현을 골라 주세요.');return}
-   const queue=eligible.map(({item,type,gap,gapLength})=>question(item,type,bank,0,gap,gapLength,criteria?.access))
+   const queue=eligible.map(({item,type,gap,gapLength})=>{
+    // Even in a mixed review, a verified question has verified options.
+    const access=criteria?.access??(materialState(item)==='verified'?'verified':'preview')
+    return question(item,type,bank,0,gap,gapLength,access)
+   })
    const s=begin(title,queue,criteria?.size===0?'endless':'normal',[],criteria?.types,criteria?.grade??profile.prefs.assessed??0)
    if(criteria)s.criteria=criteria
    if(eligible.length<rows.length)notify('수정 중인 문제를 제외하고 '+queue.length+'문제를 시작해요.')

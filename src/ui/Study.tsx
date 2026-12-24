@@ -9,7 +9,8 @@ import {issuedPersonal} from '../domain/personal'
 import {asWords} from '../domain/grade'
 import {hintsFor,maskedExample} from '../domain/hints'
 import {recordedItem} from '../domain/senses'
-import {question} from '../domain/plan'
+import {question,useable} from '../domain/plan'
+import {previewNotice} from '../domain/validation'
 import {dictationCue,pronunciationExample} from '../domain/catalog'
 import {say,silence,SpeechInterrupted} from '../voice'
 import {Dialog,Empty,Listen} from './primitives'
@@ -364,9 +365,11 @@ export function Results(){
  const stats=summarize(log)
  const test=s.mode==='test'
  const missed=stats.unresolved.flatMap(a=>{
-   const item=items.get(a.item)
-   return item?[{item:recordedItem(item,a.sense),type:a.type}]:[]
+   const base=items.get(a.item)
+   const item=base&&recordedItem(base,a.sense)
+   return item&&useable(item,a.type)?[{item,type:a.type}]:[]
  })
+ const notice=previewNotice(missed)
  return <main className="study-shell">
    <section className="exercise paper results stack">
     <CircleCheck size={52}/>
@@ -375,7 +378,8 @@ export function Results(){
       <p className="sub">첫 시도 정답률</p>
       <strong className="score">{stats.rate===null?'기록 없음':stats.rate+'%'}</strong>
       <div className="score-grid">{[['무힌트 정답',stats.correct+' / '+stats.eligible],['힌트 사용',stats.hinted],['직접 확인',stats.manual],['재도전 성공',stats.fixed],['미해결',stats.unresolved.length]].map(([k,v])=><span key={k}>{k}<strong>{v}</strong></span>)}</div>
-      {missed.length>0&&<button className="secondary" onClick={()=>start('미해결 복습',missed)}>미해결 {missed.length}문제 연습하기</button>}
+      {notice&&<small id="result-notice" className="scope-notice">{notice}</small>}
+      {missed.length>0&&<button className="secondary" aria-describedby={notice?'result-notice':undefined} onClick={()=>start('미해결 복습',missed)}>미해결 {missed.length}문제 연습하기</button>}
     </>}
     <div className="actions"><button className="minor" onClick={()=>go('home')}>홈으로</button><button className="primary" onClick={()=>go('learn')}>다음 학습 <ArrowRight size={17}/></button></div>
    </section>

@@ -5,6 +5,7 @@ import { monthDates,monthSelection,periods,statsFor } from '../domain/report'
 import { grades,dateKey,duration,dateFormat,shift,skills,taskLabel,type Attempt } from '../domain/model'
 import { summarize } from '../domain/progress'
 import {correction} from '../domain/review'
+import {previewNotice} from '../domain/validation'
 import {reviewQuestion,sourceQuestion} from '../domain/replay'
 import { useable } from '../domain/plan'
 import { grammarFor } from '../content/grammar'
@@ -175,6 +176,7 @@ function Focus({weak,period}:{weak:Report['weak'],period:number}){
  const [limit,setLimit]=useListField('weak/'+period,5)
  const grammar=[...new Set(weak.slice(0,limit).map(w=>grammarFor(w.item)).filter((s):s is string=>!!s))]
  const practice=weak.filter(({item,selected})=>useable(item,selected.type)).slice(0,10)
+ const notice=previewNotice(practice)
  const review=()=>start(periods[period]+' 오답 복습',practice.map(({item,selected})=>reviewQuestion(profile,item,selected)))
  return <section className="paper pad stack period-focus">
   <div className="spread wrap"><h2>집중할 표현</h2><button className="text-action accent" onClick={()=>go('review','wrong')}>오답노트 <ArrowRight size={15}/></button></div>
@@ -185,7 +187,8 @@ function Focus({weak,period}:{weak:Report['weak'],period:number}){
     </button>)}</div>
     {limit<weak.length&&<button className="minor" onClick={()=>setLimit(limit+10)}>표현 더 보기 · {weak.length-limit}개 남음</button>}
     {grammar.length>0&&<div className="weak-grammar"><h3>복습할 문법</h3>{grammar.map(g=><GrammarLink key={g} name={g} showName back="통계로 돌아가기"/>)}</div>}
-    {!!practice.length&&<button className="secondary" onClick={review}>오답 {practice.length}문제 복습하기</button>}
+    {notice&&<small id="focus-notice" className="scope-notice">{notice}</small>}
+    {!!practice.length&&<button className="secondary" aria-describedby={notice?'focus-notice':undefined} onClick={review}>오답 {practice.length}문제 복습하기</button>}
   </>:<Empty icon={<CheckCircle2/>} title="이 기간에는 남은 오답이 없어요" note="문제를 풀면 자주 틀린 표현부터 보여드릴게요."/>}
  </section>
 }

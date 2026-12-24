@@ -1,6 +1,6 @@
 import {expect,test,type Page} from '@playwright/test'
 import {readFileSync,readdirSync} from 'node:fs'
-import {button,guest} from './studySetup'
+import {button,guest,seed} from './studySetup'
 import {waitForOfflinePack} from './offline'
 import {readReceipts} from '../src/domain/validation'
 import {grades,type Question} from '../src/domain/model'
@@ -645,5 +645,50 @@ test('G17 — mobile flow reopens a revised A2 code prompt and keeps the six-dig
  await page.getByLabel('내 답').fill('확인 코드')
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await viewport(page)
+})
+
+test('G18 — mobile flow announces pending material before opening due reviews and replays the actual sense',async({page,context})=>{
+ await page.setViewportSize({width:320,height:665})
+ const target={id:'base-brain',en:'brain',ko:'뇌',level:1,grade:2,topic:'건강'}
+ const pending=!approvals.has('base-brain|뇌')
+ const notice='검토 중인 문제 1개 포함'
+ await seed(page,'choice',target)
+ const wrong=page.locator('.choices button').filter({hasNotText:target.ko})
+ await expect(wrong).toHaveCount(3)
+ await wrong.first().click()
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ await context.setOffline(true)
+ await page.goto('/?fixture=1#stats')
+ await expect(button(page,'오답 1문제 복습하기')).toBeVisible()
+ await expect(page.locator('#focus-notice')).toHaveCount(pending?1:0)
+ if(pending)await expect(button(page,'오답 1문제 복습하기')).toHaveAccessibleDescription(notice)
+ await page.clock.setFixedTime(new Date(Date.now()+86400000))
+ await page.goto('/?fixture=1#home')
+ await page.reload()
+ const due=page.getByRole('button',{name:/복습할 표현/})
+ await expect(due).toContainText('1개')
+ if(pending)await expect(due).toHaveAccessibleDescription(/검토 중인 문제 1개 포함/)
+ await due.click()
+ if(pending){
+  await expect(page.locator('.entry-main')).toContainText('검토 중')
+  expect(Object.keys((await guest(page)).sessions)).toHaveLength(1)
+  const start=button(page,'1문제 복습하기')
+  await expect(start).toHaveAccessibleDescription(notice)
+  await start.scrollIntoViewIfNeeded()
+  await viewport(page)
+  await page.screenshot({path:'.local/grade-review-scope-320.png',scale:'css',animations:'disabled'})
+  await start.click()
+ }
+ await expect(page.locator('.choices button')).toHaveCount(4)
+ const q=(await current(page)).queue[0]
+ expect(q).toMatchObject({item:'base-brain',sense:'뇌',type:'choice'})
+ if(!pending)confirmed(q,2)
+ await page.locator('.choices button').nth(q.choices.indexOf(target.ko)).click()
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await page.reload()
+ await expect(page.locator('.solution')).toContainText('뇌')
  await viewport(page)
 })

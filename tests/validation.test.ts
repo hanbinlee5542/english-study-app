@@ -12,7 +12,7 @@ import {filterItems,plan,question,suggested,useable} from '../src/domain/plan'
 import {initialConfig,initialProfile,grades,emptyMeta,taskTypes,type Question} from '../src/domain/model'
 import {askedItem,begin,edit,next,submit,setSession} from '../src/domain/session'
 import {dailyExpression,studyConfig,verifiedBank} from '../src/domain/recommendation'
-import {canStudy,unitKey,contentStamp,materialState,receipts,readReceipts} from '../src/domain/validation'
+import {previewNotice,canStudy,unitKey,contentStamp,materialState,receipts,readReceipts} from '../src/domain/validation'
 import {buildProgress} from '../src/domain/progress'
 import {verify} from '../src/domain/backup'
 
@@ -195,6 +195,8 @@ it('honors seven, zero and incomplete inventories without widening during review
  const pending={...word('chair'),id:'base-uncertain',en:'unscreened'}
  const extra=[pending,{...word('water'),id:'user-mine'},word('coffee')]
  const stock=[...rows,...extra]
+ expect(previewNotice(stock.map(item=>({item})))).toBe('검토 중인 문제 1개 포함')
+ expect(previewNotice(rows.map(item=>({item})))).toBe('')
  const config=studyConfig({...initialConfig,size:0,review:100},null)
  const pool=filterItems(stock,config)
  const classic=studyConfig(initialConfig,null,true)

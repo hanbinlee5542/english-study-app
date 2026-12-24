@@ -5,6 +5,7 @@ import {decadeRange,measureModifier} from '../domain/quantities'
 import {actionFor,adjectiveAt,expressionAt,insertionFor} from './anchors'
 import {auxiliaryAt} from './auxiliaries'
 import {formCandidates,pairedSpelling,findWord} from './forms'
+import {inlineText} from './pack'
 import cues from './reading-cues.txt?raw'
 import contexts from './in-context.txt?raw'
 import patternCues from './pattern-cues.txt?raw'
@@ -14,8 +15,8 @@ import {readAssignments,readContexts} from './readingRules'
 // The sentence frame and its inserted phrase may each clarify a different word.
 export const patternRules=readAssignments(patternCues,'pattern-cues.txt')
 export const slotRules=readAssignments(slotCues,'slot-cues.txt')
-const {rules,cueEntries}=readContexts(cues)
-const {rules:usageRules}=readContexts(contexts)
+const {rules,cueEntries}=readContexts(inlineText(cues))
+const {rules:usageRules}=readContexts(inlineText(contexts))
 export {cueEntries,usageRules}
 
 export function tokensOf(text:string){

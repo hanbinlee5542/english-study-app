@@ -1,27 +1,31 @@
-import {gunzipSync} from 'fflate'
+import {decodeTextPack} from './pack'
+import {readReceipts} from '../domain/validation'
 import {registerEditions} from '../domain/editions'
 import type {Item} from '../domain/model'
 import {setAction,setAdjectives,setInsertion,setPhraseForms} from './anchors'
+
+export {decodeTextPack} from './pack'
+
+type PracticeReviews={tag:string,files:Record<string,string>}
+export function checkedReviews(pack:PracticeReviews|undefined,expected:string){
+ if(!pack||pack.tag!==expected)throw Error('문장 검증 기록 버전 오류')
+ const batch=readReceipts(pack.files)
+ for(const key of batch.keys())if(!/^(?:drill|phrase|lesson):/.test(key))throw Error('문장 검증 기록 오류')
+ return batch
+}
 
 type Frame=[id:string,level:number,grammar:string,tip:string,offset?:number]
 type Row=[frame:number,slot:string,topic:string,grade:number,english:string,translation:string,glosses:string[],alternatives:string[]]
 type Reading=[grade:number,topic:string,gloss:string,context:string,example:string,translation:string,tip:string]
 type Expression=[grade:number,topic:string,en:string,gloss:string,example:string,translation:string,tip:string,forms:string[],senses?:[string,string,Reading[]]]
 type Earlier={en:string,ko:string,literal:string,alt:string}
-type Pack=[{version:number,previous?:Record<string,Earlier[]>,previousLessons?:Record<string,Item[]>,frames:number,levels:number[],actions?:Record<string,[string,string?]>,insertions?:Record<string,string>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
-
-// Check the declared size before allocating space, including when a host
-// returns its HTML error page with a success status.
-export function decodeTextPack(bytes:Uint8Array){
- if(bytes.length<18||bytes[0]!==31||bytes[1]!==139)throw Error('자료 압축 형식 오류')
- const size=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength).getUint32(bytes.length-4,true)
- if(!size||size>32*1024*1024)throw Error('자료 크기 오류')
- const plain=gunzipSync(bytes)
- if(plain.byteLength!==size)throw Error('불완전한 학습 자료')
- return new TextDecoder('utf-8',{fatal:true}).decode(plain)
-}
+type Pack=[{version:number,reviews?:PracticeReviews,previous?:Record<string,Earlier[]>,previousLessons?:Record<string,Item[]>,frames:number,levels:number[],actions?:Record<string,[string,string?]>,insertions?:Record<string,string>,adjectives?:Record<string,string>},Frame[],Row[],Expression[]?,Item[]?]
 
 export function decodeLessons(bytes:Uint8Array):Item[]{
+ return decodeLessonPack(bytes).items
+}
+
+export function decodeLessonPack(bytes:Uint8Array,expected:string|undefined=import.meta.env.DAYLING_PRACTICE_TAG){
  const [info,frames,rows,expressions=[],edited=[]]=JSON.parse(decodeTextPack(bytes)) as Pack
  if(info.version!==1||frames.length!==info.frames||rows.length!==info.levels.reduce((n,x)=>n+x,0))throw Error('문장 자료 버전 오류')
  const makeItem=([n,slot,topic,grade,english,ko,korean,alternatives]:Row):Item=>{
@@ -81,5 +85,6 @@ export function decodeLessons(bytes:Uint8Array):Item[]{
    if(history?.length)registerEditions(item,history)
    items.push(item)
  }
- return items
+ // A late download may still be discarded. Install reviews only with its items.
+ return {items,reviews:expected?checkedReviews(info.reviews,expected):undefined}
 }

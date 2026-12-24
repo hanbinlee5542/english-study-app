@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+import { gunzipSync, gzipSync } from 'node:zlib'
 import { expect, test } from '@playwright/test'
 
 // These cases deliberately run without an existing installation or HTTP cache.
@@ -54,4 +56,24 @@ test('D01 — malformed content returned with HTTP 200 does not corrupt the lear
   await page.getByRole('button', { name: '학습 시작하기' }).click()
   await expect(page.locator('.exercise')).toBeVisible()
   expect(errors).toEqual([])
+})
+
+test('D01 — a mismatched practice review stays unavailable until a matching retry', async ({page}) => {
+  const pack=JSON.parse(gunzipSync(readFileSync('public/data/lessons.bin')).toString('utf8'))
+  pack[0].reviews.tag='previous'
+  await page.route('**/data/lessons.bin',route=>route.fulfill({
+    contentType:'application/octet-stream',body:gzipSync(JSON.stringify(pack)),
+  }),{times:1})
+  await page.goto('/')
+  const warning=page.locator('.warning')
+  await expect(warning).toContainText('문장 연습 자료를 받지 못했어요.')
+  await expect(warning).not.toContainText('확장 어휘')
+  await page.getByRole('button',{name:'학습 시작하기'}).click()
+  await expect(page.locator('.exercise')).toBeVisible()
+  const prompt=await page.locator('.prompt').innerText()
+  const active=page.url()
+  await warning.getByRole('button',{name:'다시 시도'}).click()
+  await expect(warning).toHaveCount(0)
+  expect(page.url()).toBe(active)
+  await expect(page.locator('.prompt')).toHaveText(prompt)
 })

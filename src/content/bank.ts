@@ -10,9 +10,11 @@ import secondary from './featured-senses.txt?raw'
 import phrases from './sentences.txt?raw'
 import long from './long.txt?raw'
 
-import {installReceipts} from '../domain/validation'
+import {installReceipts,receipts,type Receipt} from '../domain/validation'
+import {inlineText} from './pack'
 
-installReceipts(import.meta.glob('../../content/validation/*.txt',{query:'?raw',import:'default',eager:true}))
+const reviews=import.meta.glob<string>('../../content/validation/*.txt',{query:'?raw',import:'default',eager:true})
+installReceipts(Object.fromEntries(Object.entries(reviews).map(([file,data])=>[file,inlineText(data)])))
 export {spellings}
 
 function parse(file:string){
@@ -79,7 +81,8 @@ export function loadLexicon(text:string){
  for(const build of indexes)build(baseItems)
  indexRelations(baseItems,links)
 }
-export function loadLessons(lessons:Item[]){
+export function loadLessons(lessons:Item[],verified?:Map<string,Receipt>){
+ if(verified)for(const [key,row] of verified)receipts.set(key,row)
  for(const item of lessons){
   if(!item.slot)indexStudyTopics(item)
   baseItems.push(item)

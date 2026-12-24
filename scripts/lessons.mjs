@@ -7,6 +7,7 @@ import {readSeparable,includesExpression} from '../src/content/separableRules.ts
 import {readFrameEdits} from './frame-edits.ts'
 import {reviewedEditions} from './review.ts'
 import {release} from './content-version.mjs'
+import {practiceReviews} from './inline-text.ts'
 
 const lines=async path=>(await readFile(path,'utf8')).split(/\r?\n/).map(s=>s.trim()).filter(s=>s&&!s.startsWith('#'))
 const groups=async (name,handle)=>{
@@ -229,6 +230,7 @@ for(const file of (await readdir('content/reviewed')).filter(name=>name.endsWith
 const corrections=JSON.parse(await readFile('content/lesson-edits.json','utf8'))
 const {sources,items:edited,previous:issued}=reviewedEditions(publications,subjects,new Set([...reserve,...alternatives]),key,corrections)
 metadata.previousLessons=issued
+metadata.reviews=practiceReviews()
 const overview=[...curated,...edited,...generated]
 function totals(data){
  const counts=Array(7).fill(0),byGrade=Array(7).fill(0)

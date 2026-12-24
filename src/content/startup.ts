@@ -25,7 +25,7 @@ export async function prepareLessons(signal: AbortSignal) {
     Promise.race([
       Promise.all([asset('lessons.bin'), decoder]).then(([bytes, module]) => {
         if (signal.aborted) throw signal.reason
-        return module.decodeLessons(bytes)
+        return module.decodeLessonPack(bytes)
       }),
       cancelled,
     ]),
@@ -38,7 +38,7 @@ export async function prepareLessons(signal: AbortSignal) {
       missing.push('확장 어휘')
     }
   } else missing.push('확장 어휘')
-  if (lessons.status === 'fulfilled') loadLessons(lessons.value)
+  if (lessons.status === 'fulfilled') loadLessons(lessons.value.items,lessons.value.reviews)
   else missing.push('문장 연습')
   return missing
 }

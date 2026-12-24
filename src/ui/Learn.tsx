@@ -6,6 +6,7 @@ import '../content/forms'
 import {studyConfig} from '../domain/recommendation'
 import {savedItem} from '../domain/senses'
 import {searchText} from '../domain/search'
+import {betaBuild,gradeLimit,introBuild} from '../beta/edition'
 import {grades,gradeLabels,levels,taskLabel,taskTypes,type Config,type Task,topics,initialConfig} from '../domain/model'
 import {exampleForSet} from '../domain/selection'
 import {filterItems,plan,recommendedTypes,typesForLevel,useable} from '../domain/plan'
@@ -19,7 +20,7 @@ export function Learn(){
  const {profile:p,bank,items,progress,changePrefs,start,setOverlay,route,active,go}=useApp()
  const actions=useBarHeight<HTMLDivElement>('--actions-height')
  const c=p.prefs.config
- const expanded=c.access==='preview'
+ const expanded=!betaBuild&&c.access==='preview'
  const estimate=p.prefs.assessed??0
  const effective=useMemo(()=>studyConfig(c,p.prefs.assessed,expanded),[c,p.prefs.assessed,expanded])
  const levelsTitle=useRef<HTMLHeadingElement>(null)
@@ -93,7 +94,7 @@ export function Learn(){
  const invalidSize=ownSize&&(!Number.isInteger(+sizeValue)||+sizeValue<1||+sizeValue>200)
  const suggestions=useMemo(()=>invalidSize?[]:suggestChanges(bank,effective,count),[bank,effective,count,invalidSize])
  const extra=useMemo(()=>{
-  if(expanded||invalidSize||count>=(c.size||10))return 0
+  if(betaBuild||expanded||invalidSize||count>=(c.size||10))return 0
   return filterItems(bank,studyConfig(c,p.prefs.assessed,true)).length
  },[bank,c,p.prefs.assessed,expanded,invalidSize,count])
  const applied=undo&&undo.expected===JSON.stringify(c)?undo:undefined
@@ -126,7 +127,7 @@ export function Learn(){
      <label>어휘 수준
       <span className="picker"><select value={c.grade??-1} onChange={e=>change({grade:+e.target.value<0?null:+e.target.value})}>
        <option value={-1}>{expanded?'전체 수준':'자동 추천'} · {grades[estimate]} {expanded?'우선':'기준'}</option>
-       {grades.map((g,i)=><option key={g} value={i}>{g} · {gradeLabels[i]}</option>)}
+       {grades.map((g,i)=><option key={g} disabled={i>gradeLimit} value={i}>{g} · {i>gradeLimit?'준비 중':gradeLabels[i]}</option>)}
       </select><ChevronDown size={16} aria-hidden="true"/></span>
      </label>
      <div className="example">
@@ -134,10 +135,11 @@ export function Learn(){
         :<small>{count?`조건에 맞는 표현 ${pool.length}개는 학습에서 확인해요.`:incompatible.length===c.types.length?'이 단계에 맞는 문제 유형을 선택하세요.':'일치하는 문제가 없어요. 주제나 어휘 수준을 조정해 보세요.'}</small>}
      </div>
     </div>
-     <div className="material-scope" role="group" aria-label="학습 자료 범위">
+     {introBuild&&<p className="scope-note">B1~C2는 준비 중이에요. 네 단계의 검증이 모두 끝나면 한 번에 열립니다.</p>}
+     {!betaBuild&&<div className="material-scope" role="group" aria-label="학습 자료 범위">
       <button type="button" aria-pressed={!expanded} onClick={()=>change({access:'verified'})}>검증 완료만</button>
       <button type="button" aria-pressed={expanded} onClick={()=>change({access:'preview'})}>검토 중 포함</button>
-     </div>
+     </div>}
      {expanded&&<p className="scope-note">검토 중인 자료와 직접 추가한 자료도 연습해요. 홈 추천에는 검증된 자료만 나와요.</p>}
    </section>
    <section className="paper pad stack">
@@ -220,7 +222,7 @@ export function Learn(){
        </details>}
        {unavailable.length>0&&<small>출제 불가 · {unavailable.map(taskLabel).join(', ')}</small>}
       </>}
-      {extra>count&&<div className="preview-option">
+      {!betaBuild&&extra>count&&<div className="preview-option">
        <small>{count?'':'이 조건에는 검증된 문제가 없어요. '}{c.grade===null?'전체 수준에서 ':''}검토 중인 자료까지 포함하면 {extra.toLocaleString('ko-KR')}개를 연습할 수 있어요.</small>
        <button type="button" className="text-action accent" onClick={()=>change({access:'preview'})}>범위 넓히기 <ChevronRight size={16}/></button>
       </div>}

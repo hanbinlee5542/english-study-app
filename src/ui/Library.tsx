@@ -1,3 +1,4 @@
+import {gradeLimit} from '../beta/edition'
 import { useLayoutEffect,useMemo,useRef,useState } from 'react'
 import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil, Trash2, X } from 'lucide-react'
 import { useApp } from '../app'
@@ -124,7 +125,7 @@ export function Words(){
      </div>
      {!isGrammar&&filter&&<div className="filter-panel" onChange={()=>setMax(25)}>
       <label>주제<select value={topic} onChange={e=>setTopic(e.target.value)}><option value="">전체</option>{topics.map(t=><option key={t}>{t}</option>)}<option>내 자료</option></select></label>
-      <label>어휘 수준<select value={grade??-1} onChange={e=>setGrade(+e.target.value===-1?null:+e.target.value)}><option value="-1">전체</option>{grades.map((g,n)=><option value={n} key={g}>{g}</option>)}</select></label>
+      <label>어휘 수준<select value={grade??-1} onChange={e=>setGrade(+e.target.value===-1?null:+e.target.value)}><option value="-1">전체</option>{grades.map((g,n)=><option value={n} disabled={n>gradeLimit} key={g}>{g}{n>gradeLimit?' · 준비 중':''}</option>)}</select></label>
       {kind===3&&<label>문장 단계<select value={level} onChange={e=>setLevel(+e.target.value)}><option value="0">전체</option>{levels.slice(2).map((label,i)=><option key={label} value={i+3}>Lv. {i+3} · {label}</option>)}</select></label>}
       {folders.length>0&&<label>폴더<select value={folder} onChange={e=>setFolder(e.target.value)}><option value="">전체</option>{folders.map(f=><option key={f}>{f}</option>)}</select></label>}
       {tags.length>0&&<label>태그<select value={tag} onChange={e=>setTag(e.target.value)}><option value="">전체</option>{tags.map(f=><option key={f}>{f}</option>)}</select></label>}

@@ -1,3 +1,4 @@
+import {betaBuild} from '../beta/edition'
 import { useMemo } from 'react'
 import { ArrowRight,CalendarDays, Check, ChevronRight, Clock3, Flame, ListChecks, Pencil, Play, Sparkles, BookOpen, Quote, CircleCheck } from 'lucide-react'
 import { useApp } from '../app'
@@ -52,7 +53,7 @@ export function Home(){
    const criteria={...config,level:choice.level,types:choice.types}
    const set=plan({pool:filterItems(bank,criteria),progress,types:choice.types,grade,meta:p.meta,ratio:config.review,size:10,scope:criteria})
    if(!set.rows.length){
-    notify(grades[grade]+'에서 검증된 '+choice.title+' 문제가 아직 없어요. 다른 단계나 검토 중인 자료를 선택할 수 있어요.')
+    notify(grades[grade]+'에서 검증된 '+choice.title+' 문제가 아직 없어요. '+(betaBuild?'다른 단계나 문제 유형을 골라 주세요.':'다른 단계나 검토 중인 자료를 선택할 수 있어요.'))
     go('learn','settings')
     return
    }

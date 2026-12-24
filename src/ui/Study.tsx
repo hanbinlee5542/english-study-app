@@ -1,3 +1,4 @@
+import {introBuild,ceilingNotice} from '../beta/edition'
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react'
 import { ArrowDown, ArrowUp, ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Pause, CircleCheck, Keyboard, Turtle, BookOpen } from 'lucide-react'
 import {useApp,useStudyTimer} from '../app'
@@ -349,6 +350,7 @@ function AssessmentResult({s,log}:{s:Session,log:ReturnType<typeof recordsFor>})
   <strong className="score">{done?grades[s.estimate]:previous===null?'미완료':grades[previous]+' 유지'}</strong>
   {done&&<p>{gradeLabels[s.estimate]} 어휘 · {log.length}문제 중 {log.filter(independent).length}개 정답</p>}
   {!done&&<p>{s.total}문제 중 {log.length}문제를 풀었어요. {previous===null?'모두 풀어야 어휘 수준을 확인할 수 있어요.':'이전에 완료한 진단 결과를 유지해요.'}</p>}
+  {done&&introBuild&&s.estimate===2&&<p className="sub">{ceilingNotice} 전체 등급이 열리면 다시 진단할 수 있어요.</p>}
   {done&&<p className="sub">단어 이해만 측정한 참고 등급이에요. 듣기와 말하기 실력은 평가하지 않았어요.</p>}
   {current&&(manual===null?<p className="sub">자동 추천에 이 결과를 사용할게요.</p>:<div className="stack tight">
     <small>직접 선택한 어휘 수준은 {grades[manual]}예요. 자동 추천을 켜면 이번 진단 결과를 사용해요.</small>

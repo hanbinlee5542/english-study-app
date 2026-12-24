@@ -1,4 +1,5 @@
-import type { Item, Meta, Sense } from '../domain/model'
+import type { Item, Sense } from '../domain/model'
+import {collectFrom} from '../domain/collection'
 import {indexRelations} from '../domain/relations'
 import links from './relations.txt?raw'
 import featuredForms from './featured-forms.txt?raw'
@@ -105,16 +106,4 @@ function parseTsv(text:string):Item[]{
   return prepareWord({...item,...senses[0],senses})
  })
 }
-export function createLibrary(){
- let personal:Item[]=[]
- let collection=baseItems
- return (meta:Record<string,Meta>)=>{
-   const next:Item[]=[]
-   for(const m of Object.values(meta))if(m.custom&&!m.deleted)next.push(m.custom)
-   if(personal.length!==next.length||next.some((item,n)=>item!==personal[n])){
-    personal=next
-    collection=next.length?[...baseItems,...next]:baseItems
-   }
-   return collection
- }
-}
+export const createLibrary=()=>collectFrom(baseItems)

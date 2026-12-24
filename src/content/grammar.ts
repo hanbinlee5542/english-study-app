@@ -1,8 +1,7 @@
-import type {Item} from '../domain/model'
-import {measureModifier} from '../domain/quantities'
+import {indexGrammar,searchKey,type GrammarEntry} from './grammarIndex'
 import wordLinks from './grammar-words.txt?raw'
+export type {GrammarEntry}
 
-export type GrammarEntry=[title:string,structure:string,description:string,example:string,translation:string]
 export const grammar:GrammarEntry[]=[
  ['문장 구조','주어 + 동사 + 목적어','누가 무엇을 하는지 주어와 동사로 시작해요. 행동의 대상이 있으면 동사 뒤에 놓아요.','I read a book.','저는 책을 읽어요.'],
  ['be동사','주어 + am / are / is + 상태','I에는 am, you와 복수에는 are, he·she·it에는 is를 붙여요. 형용사가 어떤 상태인지 설명해요.',"I'm hungry.",'배가 고파요.'],
@@ -110,8 +109,6 @@ export const grammar:GrammarEntry[]=[
  ['생략','(공통되거나 분명한 말) + 핵심 표현','상황상 뜻이 분명한 말은 가벼운 대화에서 생략하기도 해요. 완전한 문장과 함께 익혀 보세요.','Ready to go?','갈 준비 됐어?']
 ]
 
-export const grammarIndex=new Map(grammar.map(entry=>[entry[0],entry]))
-
 export const wordTopics=wordLinks.split(/\r?\n/).flatMap(row=>{
  if(!row.trim()||row.startsWith('#'))return []
  const [topic,pos,words]=row.split('|')
@@ -121,20 +118,7 @@ export const wordTopics=wordLinks.split(/\r?\n/).flatMap(row=>{
  })
 })
 
-export function grammarFor(item:Item){
- if(item.grammar)return item.grammar
- const pos=item.level===2&&(item.id.startsWith('phrase:')||item.id.startsWith('base-'))?'표현':
-    item.level===1&&item.id.startsWith('base-')?item.pos:undefined
- if(!pos)return
- const en=item.en.toLowerCase()
- return wordTopics.find(link=>link.en===en&&link.pos===pos&&(!link.ko||link.ko===item.ko))?.topic
-}
-
-// Match classroom notation ("too … to") separately from continuous phrases ("so that").
-function searchKey(value:string){
- return value.toLowerCase().replace(/[‘’]/g,"'").replace(/(?:\.{2,}|[~～…])+/g,'…').replace(/\s+/g,'')
-}
-const patterns=new Map<string,string>([
+export const patterns=new Map<string,string>([
  ['아직 하지 않은 일','have yet to|has yet to|had yet to'],
  ['완료 분사구문','having pp|having p.p.'],
  ['복합 형용사','하이픈|숫자 단위|복합형용사|수사 명사'],
@@ -171,18 +155,4 @@ const patterns=new Map<string,string>([
  ['도치','not until|부정어 도치'],
  ['부정사','to 부정사'],
 ].flatMap(([name,aliases])=>aliases.split('|').map(alias=>[searchKey(alias),name] as const)))
-const searchable=grammar.map(row=>({row,key:searchKey(row.join(' '))}))
-export function searchGrammar(query:string){
- const term=searchKey(query)
- if(!term)return grammar
- const pattern=measureModifier(term)?'복합 형용사':patterns.get(term)
- const topics=new Set(wordTopics.filter(link=>searchKey(link.en)===term).map(link=>link.topic))
- const singleWord=/^[a-z]+$/.test(term)&&topics.size?new RegExp('\\b'+term+'\\b','i'):undefined
- const matches:GrammarEntry[]=[],others:GrammarEntry[]=[]
- for(const {row,key} of searchable){
-   if(row[0]===pattern||searchKey(row[0])===term)matches.unshift(row)
-   else if(topics.has(row[0]))matches.push(row)
-   else if(singleWord?singleWord.test(row.join(' ')):key.includes(term))others.push(row)
- }
- return [...matches,...others]
-}
+export const {grammarFor,grammarIndex,searchGrammar}=indexGrammar(grammar,wordTopics,patterns)

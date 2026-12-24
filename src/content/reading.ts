@@ -19,16 +19,8 @@ const {rules,cueEntries}=readContexts(inlineText(cues))
 const {rules:usageRules}=readContexts(inlineText(contexts))
 export {cueEntries,usageRules}
 
-export function tokensOf(text:string){
- return text.trim().split(/\s+/).map(raw=>{
-   const word=raw.replaceAll('’',"'")
-   if(/^\D{0,2}\d/.test(word)){
-    const number=word.replace(/^[("“']+/,'').replace(/[^a-z]+$/i,'')
-    if(measureModifier(number)||/^\d{1,3}0s$/.test(number))return number
-   }
-   return word.replace(/^[^a-zA-ZÀ-ÿ]+|[^a-zA-ZÀ-ÿ]+$/g,'')
- })
-}
+import {tokensOf} from './tokens'
+export {tokensOf}
 const fixedNotes=new Map([
  ['South Korea','대한민국'],['South America','남아메리카'],['North America','북아메리카'],['New York','뉴욕'],
  ['Morse code','모스 부호'],['Korea','한국'],['Seoul','서울'],['Busan','부산'],['Canada','캐나다'],

@@ -6,6 +6,7 @@ const actions=new WeakMap<Item,Action>()
 export function setAction(item:Item,action:Action){actions.set(item,action)}
 const phrases=new Map<string,Item>()
 const phraseForms=new WeakMap<Item,string[]>()
+export const formsForPhrase=(item:Item)=>phraseForms.get(item)
 export function setPhraseForms(item:Item,forms:string[]){
  phraseForms.set(item,forms)
  for(const entry of item.senses??[item])indexStudyForms(entry,forms)

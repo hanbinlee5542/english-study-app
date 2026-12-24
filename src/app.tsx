@@ -1,4 +1,6 @@
 import {createContext, useCallback, useContext, useEffect, useMemo, useLayoutEffect, useRef, useState, type ReactNode} from 'react'
+import {betaBuild} from './beta/edition'
+import {releaseView} from './beta/visibility'
 import type {Usage} from './content/reading'
 import type {ReadingPoint} from './ui/listView'
 import {baseItems,createLibrary} from './content/bank'
@@ -47,8 +49,12 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   go('home')
   notify('다른 창에서 기록을 초기화하거나 복원해 새로 불러왔어요.')
  },[notify])
- const {profile,latest,update,flush,replace,importRecords,retrySave,saveError}=useLocalProfile(account.id,initial,temporary,onReplace)
- const cloud=useSync(account,latest,profile,update,online,flush,importRecords)
+ const {profile:storedProfile,latest,update,flush,replace,importRecords,retrySave,saveError}=useLocalProfile(account.id,initial,temporary,onReplace)
+ const cloud=useSync(account,latest,storedProfile,update,online,flush,importRecords)
+ const collect=useMemo(createLibrary,[])
+ const bank=useMemo(()=>collect(storedProfile.meta),[collect,storedProfile.meta])
+ const items=useMemo(()=>new Map(bank.map(i=>[i.id,i])),[bank])
+ const profile=useMemo(()=>betaBuild?releaseView(storedProfile,items):storedProfile,[storedProfile,items])
  const changePrefs=(patch:Partial<Prefs>)=>update(p=>({...p,prefs:{...p.prefs,...patch,updated:Date.now()}}))
  const changeMeta=(id:string,patch:Partial<Meta>,editing?:Meta)=>update(p=>editMeta(p,id,patch,editing))
  const notifyStored=(message:string)=>{
@@ -61,9 +67,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
    changeMeta(i.id,remove?{saved:false}:bookmark(i))
    notifyStored(remove?'단어장에서 뺐어요.':meta?.saved?'단어장에 표시할 뜻을 바꿨어요.':'단어장에 저장했어요.')
  }
- const collect=useMemo(createLibrary,[])
- const bank=useMemo(()=>collect(profile.meta),[collect,profile.meta])
- const items=useMemo(()=>new Map(bank.map(i=>[i.id,i])),[bank])
+
  const progress=useMemo(()=>buildProgress(profile.attempts),[profile.attempts])
  const active=useMemo(()=>Object.values(profile.sessions).filter(s=>!s.finished).sort((a,b)=>b.updated-a.updated),[profile.sessions])
  const launch=(s:Session)=>{
@@ -144,7 +148,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
     return ()=>clearTimeout(id)
    }
  },[message])
- return {route,view,profile,update,replace,flush,importRecords,retrySave,changePrefs,changeMeta,toggleSave,items,bank,progress,active,start,diagnose,go,
+ return {route,view,profile,storedProfile,update,replace,flush,importRecords,retrySave,changePrefs,changeMeta,toggleSave,items,bank,progress,active,start,diagnose,go,
   notify,notifyStored,overlay,setOverlay,time,online,openList,openFolder,playlist,tick,message,saveError,cloud,temporary}
 }
 type Controller=ReturnType<typeof useController>

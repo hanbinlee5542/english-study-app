@@ -1,3 +1,4 @@
+import {gradeLimit} from '../beta/edition'
 import {issuedEdition} from './editions'
 import { type Profile, type Session, type Attempt, type Item,type Question,uid } from './model'
 import { recordedItem,senseSnapshot } from './senses'
@@ -81,11 +82,11 @@ export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.n
  if(s.mode==='test'){
    const records=recordsFor(p,id)
    const delta=independent(a)?1:-1
-   estimate=Math.max(0,Math.min(6,estimate+delta))
+   estimate=Math.max(0,Math.min(gradeLimit,estimate+delta))
    if(cursor<total) queue.push(testQuestion(bank,estimate,queue.map(t=>t.item)))
    else {
     // Use the second half of the staircase, after initial calibration.
-    const path=records.reduce((prev,r)=>[...prev,Math.min(6,Math.max(0,prev.at(-1)!+(independent(r)?1:-1)))],[1])
+    const path=records.reduce((prev,r)=>[...prev,Math.min(gradeLimit,Math.max(0,prev.at(-1)!+(independent(r)?1:-1)))],[1])
     estimate=Math.round(path.slice(-7).reduce((n,v)=>n+v,0)/7)
     p={...p,prefs:{...p.prefs,updated:now,assessed:estimate,assessedAt:now}}
    }

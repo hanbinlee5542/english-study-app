@@ -8,6 +8,7 @@ import {reminderPermission} from '../storage/reminders'
 import {mergeBackup} from '../storage/merge'
 import {preferredVoice,say,silence,voices} from '../voice'
 import {Dialog,LinkRow,Toggle} from './primitives'
+import {betaBuild} from '../beta/edition'
 import {Connection,ConflictList} from './Cloud'
 import '../styles/settings.css'
 
@@ -116,7 +117,7 @@ function Account(){
  return <section id="account" className="paper pad stack">
   <h2 tabIndex={-1} id="setting-account"><UserRound/>내 정보</h2>
   <form className="stack tight" onSubmit={e=>{e.preventDefault();changePrefs({name:name.trim()})}}>
-   <label>표시 이름<input value={name} maxLength={24} placeholder="게스트" onChange={e=>setName(e.target.value)}/></label>
+   <label>표시 이름<input value={name} maxLength={24} placeholder={betaBuild?'표시 이름':'게스트'} onChange={e=>setName(e.target.value)}/></label>
    {prefs.name!==name.trim()&&<button className="secondary">이름 저장</button>}
   </form>
   {!cloud.account&&<p className="sub">게스트 기록은 이 브라우저의 사이트 데이터를 지우면 사라져요.</p>}
@@ -162,7 +163,7 @@ function OfflineInfo({installed}:{installed:boolean}){
 }
 function DataSettings(){
  const installed=useStandalone()
- const {profile,items,importRecords,temporary,replace:replaceStored,notify,setOverlay,go,cloud}=useApp()
+ const {storedProfile:profile,items,importRecords,temporary,replace:replaceStored,notify,setOverlay,go,cloud}=useApp()
  const [busy,setBusy]=useState(false)
  const [pending,setPending]=useState<Profile|null>(null)
  const [merge,setMerge]=useState(cloud.account)
@@ -216,7 +217,7 @@ function DataSettings(){
    {error&&!pending&&!reset&&<p role="alert" className="danger">{error}</p>}
    {!installed&&<LinkRow icon={<Download size={20}/>} heading="앱 설치 안내" onClick={()=>setOverlay({type:'install'})}/>}
    {!cloud.account&&<LinkRow danger icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>{selection.current++;setReading(false);setPending(null);setError('');setReset(true)}}/>}
-   {cloud.account&&<p className="sub">로그아웃한 뒤 기기에 남아 있는 게스트 기록을 초기화할 수 있어요.</p>}
+   {cloud.account&&!betaBuild&&<p className="sub">로그아웃한 뒤 기기에 남아 있는 게스트 기록을 초기화할 수 있어요.</p>}
    <OfflineInfo installed={installed}/>
    <details className="notices"><summary>학습 자료와 오픈소스 안내</summary>
     <p>어휘 수준은 학습용 추정치예요. 확장 어휘의 미국식 발음은 CMUdict 자료에서 간략하게 변환해 발음과 강세가 문맥에 따라 달라질 수 있어요.</p>

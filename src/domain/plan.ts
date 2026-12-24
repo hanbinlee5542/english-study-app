@@ -4,6 +4,7 @@ import {editionOf} from './editions'
 import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } from './model'
 import { type Progress, type Track } from './progress'
 import {diverseFresh} from './selection'
+import {betaBuild,gradeLimit} from '../beta/edition'
 import {pickOptions,chooseForTest,spellingCue,dictationCue} from './catalog'
 import {forTopic,inSense,matchingSenses,nextSense,senseSnapshot,type SenseScope} from './senses'
 import {recordedSense} from './legacySenses'
@@ -164,9 +165,9 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
 }
 export const suggested=(level:number):Task[]=>level===1?['choice','spelling','choice','meaning']:level===2?['choice','order','blank','spelling']:['choice','blank','order','write']
 export function testQuestion(bank:Item[],grade:number,used:string[]){
- const selected=chooseForTest(bank,grade,new Set(used))
+ const selected=chooseForTest(bank,Math.min(gradeLimit,grade),new Set(used))
  if(!selected)throw new Error('진단에 쓸 단어가 부족해요.')
- return question(selected,'choice',bank)
+ return question(selected,'choice',bank,0,undefined,undefined,betaBuild?'verified':undefined)
 }
 export const recommendedTypes=(level:number)=>[...new Set(suggested(level))]
 

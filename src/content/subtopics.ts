@@ -1,5 +1,5 @@
 import type {Item,Sense} from '../domain/model'
-import source from './subtopics.txt?raw'
+import source from './topicRows'
 
 export type Subtopic={
  key:string

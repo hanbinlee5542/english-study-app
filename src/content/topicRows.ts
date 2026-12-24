@@ -1,3 +1,5 @@
+// Shared by the browser and by lesson selection in Node.
+export default `
 # 학습의 세부 주제. 표제어가 여러 뜻이면 포함할 대표 뜻을 지정한다.
 # 문구는 해당 상황의 공용 연습 문장, 항목은 개별 표현·문장 ID다.
 # 단어에는 지정한 뜻에 한해 상위 주제도 연결한다.
@@ -445,3 +447,4 @@
 문구|work-life regional-gaps job-security equal-pay housing-crisis fair-trade paid-leave cost-of-living education-costs economic-mobility income-inequality food-insecurity
 문구|consumer-protection fiscal-decentralization
 항목|phrase:on-the-brink-of lesson:civic-subsidy lesson:civic-inequity
+`

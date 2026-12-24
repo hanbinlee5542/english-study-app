@@ -19,7 +19,9 @@ export function watchAnswerViewport(field:HTMLTextAreaElement){
   const active=shell.classList.contains('keyboard-open')
   // Pinch zoom, browser chrome and very short landscape screens should
   // keep normal document scrolling. Keep the button still during a tap.
-  if((!editing&&!active)||Math.abs(view.scale-1)>.01||innerHeight-view.height<100||view.height<225){
+  const freeScroll=Math.abs(view.scale-1)>.01||view.height<225
+  shell.classList.toggle('free-scroll',freeScroll)
+  if(freeScroll||(!editing&&!active)||innerHeight-view.height<100){
    if(active)clear()
    return
   }
@@ -38,13 +40,20 @@ export function watchAnswerViewport(field:HTMLTextAreaElement){
  const resize=()=>{align=true;schedule()}
  view.addEventListener('resize',resize)
  view.addEventListener('scroll',schedule)
+ // Learners can scroll up to reread the prompt. Return to their line
+ // only when they resume editing, without pulling back on every scroll.
+ field.addEventListener('input',resize)
  field.addEventListener('focus',resize)
- if(document.activeElement===field)resize()
+ window.addEventListener('pageshow',resize)
+ resize()
  return ()=>{
   cancelAnimationFrame(frame)
   view.removeEventListener('resize',resize)
   view.removeEventListener('scroll',schedule)
+  field.removeEventListener('input',resize)
   field.removeEventListener('focus',resize)
+  window.removeEventListener('pageshow',resize)
+  shell.classList.remove('free-scroll')
   clear()
  }
 }

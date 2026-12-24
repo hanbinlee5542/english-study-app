@@ -21,6 +21,7 @@ import { Picture } from './Picture'
 import { grammarFor } from '../content/grammar'
 import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
+import {useExplanation} from './useExplanation'
 import { SavedFolder } from './BookmarkFolder'
 
 function ReadingComparison({item}:{item:Item}){
@@ -130,8 +131,9 @@ function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup
 type ReaderView={index:number,open:boolean,token:string}
 export type ReadingPosition={token:string,lookup:string,scroll:number,variant?:ReaderView,sample?:ReaderView}
 type SentenceReader={view:ReaderView,change:(next:ReaderView)=>void,lookup:Lookup}
-export function Explanation({item,expanded=false,onInspect,position,preferred=0}:{item:Item,expanded?:boolean,preferred?:number,onInspect?:(other:Item,position:ReadingPosition)=>void,position?:ReadingPosition}){
- const [open,setOpen]=useState(expanded)
+export function Explanation({item,attempt,onInspect,position,preferred=0}:{item:Item,attempt?:string,preferred?:number,onInspect?:(other:Item,position:ReadingPosition)=>void,position?:ReadingPosition}){
+ const {open,toggle,button}=useExplanation(attempt)
+ const bodyId=useId()
  const [selected,select]=useState(position?.token??'')
  const [variant,setVariant]=useState<ReaderView>(position?.variant??{index:preferred,open:false,token:''})
  const [sample,setSample]=useState<ReaderView>(position?.sample??{index:0,open:false,token:''})
@@ -140,6 +142,7 @@ export function Explanation({item,expanded=false,onInspect,position,preferred=0}
   const key=prefix+other.id+'|'+other.ko
   return {'data-lookup':key,onClick:event=>{
     silence()
+    event.currentTarget.focus({preventScroll:true})
     if(onInspect)onInspect(other,{variant,sample,token:selected,lookup:key,scroll:event.currentTarget.closest('dialog')?.scrollTop??0})
     else setOverlay({type:'detail',item:other})
   }}
@@ -162,8 +165,10 @@ export function Explanation({item,expanded=false,onInspect,position,preferred=0}
  const chunked=!!item.chunks
  const otherSenses=item.senses?.filter(s=>s.ko!==item.ko)??[]
  return <div className="explanation">
-  {!expanded&&<button className="spread expand" aria-expanded={open} onClick={()=>setOpen(!open)}><BookOpen size={18}/>자세한 해설<ChevronDown size={18}/></button>}
-  {open&&<div className="explain-body stack">
+  {attempt&&<button ref={button} type="button" className="spread expand" aria-expanded={open} aria-controls={open?bodyId:undefined} onClick={toggle}>
+   <BookOpen size={18}/>{open?'해설 닫기':'자세한 해설'}<ChevronDown size={18}/>
+  </button>}
+  {open&&<div id={bodyId} className="explain-body stack">
    {item.ipa&&(pronunciationExample(item)?<ReadingComparison key={item.id+'|'+item.ko} item={item}/>:<p>{item.pos} · /{item.ipa}/</p>)}
    {(item.tip||grammar)&&<div>
     {item.tip&&<p><strong>{item.grammar||'학습 팁'}</strong>{item.tip}</p>}
@@ -392,6 +397,6 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
      다음 복습 · {nextLabel(track.card.due)}
     </small>}
   </div>}
-  <Explanation key={a.id} item={item} preferred={Math.max(0,alternative)}/>
+  <Explanation key={a.id} attempt={a.id} item={item} preferred={Math.max(0,alternative)}/>
  </div>
 }

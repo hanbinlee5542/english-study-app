@@ -1,4 +1,4 @@
-import { useEffect, useId, useLayoutEffect, useRef, useState, type RefObject } from 'react'
+import { useEffect, useId, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react'
 import { ArrowDown, ArrowUp, ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Pause, CircleCheck, Keyboard, Turtle, BookOpen } from 'lucide-react'
 import {useApp,useStudyTimer} from '../app'
 import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
@@ -10,7 +10,7 @@ import {hintsFor,maskedExample} from '../domain/hints'
 import {recordedItem} from '../domain/senses'
 import {question} from '../domain/plan'
 import {dictationCue,pronunciationExample} from '../domain/catalog'
-import {say,silence} from '../voice'
+import {say,silence,SpeechInterrupted} from '../voice'
 import {Dialog,Empty,Listen} from './primitives'
 import {ExampleText,Feedback} from './Feedback'
 import {Speak} from './Speak'
@@ -20,7 +20,7 @@ import {watchAnswerViewport} from './answerViewport'
 
 function FeedbackScroll({region,id}:{region:RefObject<HTMLDivElement|null>,id:string}){
  const [direction,setDirection]=useState<'down'|'up'|null>(null)
- useLayoutEffect(()=>{
+ useEffect(()=>{
   const box=region.current
   if(!box)return
   const measure=()=>{
@@ -67,7 +67,8 @@ function Missing(){
 function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const {profile:p,update,go,bank,overlay}=useApp()
  const {prefs}=p
- const [audioError,setAudioError]=useState(false)
+ const [audioError,setAudioError]=useState<'interrupted'|'blocked'|null>(null)
+ const composing=useRef(false)
  const [heard,setHeard]=useState(false)
  const [playing,setPlaying]=useState(false)
  const [inExample,setInExample]=useState(false)
@@ -76,6 +77,8 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const [hintPanel,setHintPanel]=useState(false)
  const options=useRef<HTMLDivElement>(null)
  const submitButton=useRef<HTMLButtonElement>(null)
+ const touchPress=useRef(false)
+ const submittedAt=useRef(-Infinity)
  const region=useRef<HTMLDivElement>(null)
  const feedbackId=useId()
  const textarea=useRef<HTMLTextAreaElement>(null)
@@ -112,13 +115,13 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  },[ready,choice,s.draft])
  const play=(speed=1,example=inExample)=>{
   const request=++playback.current
-  setAudioError(false)
+  setAudioError(null)
   setPlaying(true)
   const useExample=example&&sample&&!a
   say(useExample?sample:item.en,prefs,{speed}).then(completed=>{
     if(!useExample&&completed&&playback.current===request)setHeard(true)
-  }).catch(()=>{
-    if(playback.current===request)setAudioError(true)
+  }).catch(error=>{
+    if(playback.current===request)setAudioError(error instanceof SpeechInterrupted?'interrupted':'blocked')
   }).finally(()=>{
     if(playback.current===request)setPlaying(false)
   })
@@ -133,16 +136,26 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   save({queue,draft:'',order:[],activeSeconds:0})
  }
  const confirm=(reveal=false)=>{
+   if(composing.current)return
    if(a) {
     if(!canSubmit)return
     flushTime()
     update(v=>next(v,s.id,a.id,bank))
    }else if(ready||reveal){
+    submittedAt.current=performance.now()
     flushTime()
     update(v=>submit(v,s.id,q.id,item,reveal,Date.now(),bank))
     setHintPanel(false)
    }
    window.scrollTo(0,0)
+ }
+ function pressPrimary(event:MouseEvent<HTMLButtonElement>){
+   // A touch double tap may produce two independent click events. Desktop
+   // double clicks report a click count. Keep deliberate keyboard use instant.
+   const repeated=touchPress.current||event.detail>1
+   touchPress.current=false
+   if(a&&event.detail!==0&&repeated&&performance.now()-submittedAt.current<350)return
+   confirm()
  }
  useEffect(()=>{
   if(!a&&!assessment&&(listening||visible&&prefs.playQuestion))play()
@@ -157,8 +170,12 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  // Register the shortcut before the first frame of each new question.
  useLayoutEffect(()=>{
   const onKey=(e:KeyboardEvent)=>{
-    if(modal||overlay||e.isComposing||e.keyCode===229||e.repeat||document.querySelector('dialog[open]'))return
+    if(modal||overlay||composing.current||e.isComposing||e.keyCode===229||document.querySelector('dialog[open]'))return
     const typing=e.target instanceof HTMLTextAreaElement||e.target instanceof HTMLInputElement
+    if(e.repeat){
+     if(e.key==='Enter'&&!e.shiftKey&&(typing||e.target===submitButton.current))e.preventDefault()
+     return
+    }
     if(e.key==='Escape'){e.preventDefault();silence();setModal('exit');return}
     if(!typing&&!a&&choice&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&/^[1-4]$/.test(e.key)){
       e.preventDefault()
@@ -185,7 +202,9 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
    </header>
    <article className="exercise paper">
     <div className="badges"><span className="tag">{assessment?'어휘 진단':q.retry===1?'다시 연습':q.retry===2?'마무리 복습':'Lv. '+item.level}</span>
-    <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}</div>
+    <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}
+     {reviewing&&<FeedbackScroll region={region} id={feedbackId}/>}
+    </div>
     {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId}/>:<>
      <h1>{q.type==='blank'&&q.gapLength?'빈칸에 들어갈 표현을 쓰세요':sample&&q.type==='dictate'?'들린 단어 하나를 쓰세요':taskPrompt[q.type]}</h1>
      {sample&&<div className="listening-range" role="group" aria-label="듣기 범위">
@@ -203,22 +222,25 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
        {masked&&masked.includes('_____')&&<span lang="en">{masked}</span>}
        {visible&&item.example&&<ExampleText item={item}/>}
       </div>}
-     {audioError&&<p role="status" className="sub">{listening?'음성을 재생하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.':'음성을 재생하지 못했어요. 듣기 버튼을 눌러 다시 시도할 수 있어요.'}</p>}
+     {audioError&&<p role="status" className="sub">{audioError==='interrupted'?'재생이 중단됐어요. 듣기 버튼을 눌러 다시 들어 보세요.':listening?'음성을 재생하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.':'음성을 재생하지 못했어요. 듣기 버튼을 눌러 다시 시도할 수 있어요.'}</p>}
      {choice?<div ref={options} className={'choices'+(item.level>=5?' long':'')}>{q.choices.map((option,i)=><button key={option} aria-pressed={s.draft===option} onClick={()=>choose(i)}><span>{i+1}{s.draft===option&&<Check size={14} aria-hidden/>}</span>{option}</button>)}</div>:
       q.type==='order'?<div className="sorter">
        <div className="drop-zone" aria-label="완성 중인 문장">{s.order.length===0?<span className="sub">아래 단어를 선택해 문장을 완성하세요.</span>:
         s.order.map(i=><button key={i} onClick={()=>save({order:s.order.filter(x=>x!==i)})}>{words[i]}</button>)}</div>
        <div className="word-pool">{q.words.map(i=><button key={i} disabled={s.order.includes(i)} onClick={()=>save({order:[...s.order,i]})}>{words[i]}</button>)}
        <button className="undo" onClick={()=>save({order:[]})} aria-label="다시 배열하기"><Undo2 size={17}/></button></div>
-      </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} enterKeyHint="done" className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={3000} value={s.draft} onChange={e=>draft(e.target.value)} placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
+      </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} enterKeyHint="done" className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={3000} value={s.draft} onChange={e=>draft(e.target.value)}
+       onCompositionStart={()=>{composing.current=true}} onCompositionEnd={()=>{composing.current=false}} onBlur={()=>{composing.current=false}}
+       placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
      {!spoken&&!choice&&q.type!=='meaning'&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(s.draft)&&<small className="sub" role="status">영어로 답하는 문제예요. 키보드의 한/영 또는 지구본 버튼으로 바꿀 수 있어요.</small>}
      {listening&&<button className="text-action" onClick={fallback}><Keyboard size={18}/> 입력 문제로 바꾸기</button>}
      {!assessment&&(!listening||heard)&&<Hints s={s} item={item} q={soundCue?{...q,cue:soundCue}:q} expanded={hintPanel} setExpanded={setHintPanel} reveal={()=>confirm(true)}/>}
     </>}
     <footer className="study-footer">
      <div className="submit-actions">
-      {reviewing&&<FeedbackScroll region={region} id={feedbackId}/>}
-      <button className="primary" ref={submitButton} disabled={!canSubmit} onClick={()=>confirm()}>{a?'다음':'확인'} <ArrowRight size={19}/></button>
+      <button className="primary" ref={submitButton} disabled={!canSubmit}
+       onPointerDown={e=>{touchPress.current=e.pointerType==='touch'||e.pointerType==='pen'}}
+       onClick={pressPrimary}>{a?'다음':'확인'} <ArrowRight size={19}/></button>
      </div>
      {!assessment&&<small className="shortcut"><kbd>Enter</kbd> 키로 {a?'다음 문제':'제출'}</small>}
     </footer>

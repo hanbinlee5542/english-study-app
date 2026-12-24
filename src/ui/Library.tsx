@@ -278,7 +278,7 @@ function WordSheet({item,position,close,inspect,editing,setEditing}:DetailEntry&
      </div>}
       <button className="text-action accent" onClick={startEditing}><Pencil size={15}/> {m.custom?'뜻 · ':''}폴더 · 메모 편집</button></div>
      {m.memo&&<blockquote>{m.memo}</blockquote>}
-     <Explanation item={item} expanded onInspect={inspect} position={position}/>
+     <Explanation item={item} onInspect={inspect} position={position}/>
      <hr/>
      <div className="spread wrap"><strong>학습 기록</strong><small>{log.length}회 · {summary.rate===null?'정답률 기록 없음':summary.rate+'%'} {earliest?'· 다음 복습 '+nextLabel(earliest):''}</small></div>
      {tracks.map(t=>{

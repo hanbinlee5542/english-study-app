@@ -46,8 +46,9 @@ textarea.answer{background:var(--soft);padding:17px;resize:vertical;font-size:1.
 .hint-box .chips{justify-content:center}
 .study-footer{border-top:1px solid var(--line);padding-top:23px;display:flex;flex-direction:column;gap:13px}
 .submit-actions{display:flex;gap:10px}
-.submit-actions .feedback-scroll{max-width:48%;gap:5px;padding-inline:10px}
-.submit-actions .feedback-scroll:hover{color:var(--strong);background:var(--tint)}
+.badges:has(.feedback-scroll){flex-wrap:wrap;gap:4px 8px}
+.badges .feedback-scroll{margin-left:auto;min-height:44px;gap:4px;padding:6px 10px;font-size:.86rem}
+.badges .feedback-scroll:hover{color:var(--strong);background:var(--tint)}
 .study-footer .primary{flex:1;min-width:0;min-height:54px;font-size:1.09rem;padding-inline:12px}
 .shortcut{font-size:.83rem}
 kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--soft);border-radius:6px;padding:2px 5px}
@@ -81,7 +82,11 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .review-date{display:block;margin-top:8px;line-height:1.55;overflow-wrap:anywhere}
 .review-date span{display:block;color:var(--strong);margin-bottom:2px}
 .difficulty .chips button{padding:7px 13px;min-height:35px}
-.explanation .expand{padding:10px 0}
+.explanation .expand{min-height:44px;padding:10px 0}
+.feedback .explanation>.expand[aria-expanded=true]{
+ position:sticky;top:-6px;z-index:1;background:var(--paper);color:var(--strong)
+}
+.feedback:has(.explanation>.expand[aria-expanded=true]){scroll-padding-top:calc(1.6rem + 36px)}
 .explain-body{margin-top:12px;padding:20px;border-radius:15px;background:var(--soft);font-size:.96rem}
 .explain-body strong{display:block;font-weight:680;color:var(--strong);font-size:.89rem;margin-bottom:4px}
 .explain-body .chips button{background:var(--paper)}
@@ -157,6 +162,7 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
  .exercise:has(>.feedback){width:100%;min-height:0;gap:16px;padding-block:22px;overflow:hidden}
  .exercise>.feedback{min-height:0;overflow:auto;overscroll-behavior-y:contain;margin:-6px -12px;padding:6px 12px;scrollbar-width:thin;scrollbar-color:var(--track) transparent;scroll-padding:10px}
  .exercise>.feedback>*{flex-shrink:0}
+ .exercise>.feedback>.explanation:has(>.expand[aria-expanded=true]){min-height:100%}
  .feedback+.study-footer{padding-top:14px;flex-shrink:0}
  .feedback:focus-visible{outline-offset:-3px}
 }
@@ -166,6 +172,26 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
  .feedback .scene{width:min(70%,200px)}
  .feedback .solution .spread:not(.picture-feedback .spread){gap:6px}
  .feedback .solution strong[lang=en]{font-size:1.32rem}
+}
+/* Anchor both actions to the visible bottom of a phone. Content can still
+   scroll and short screens keep the document's ordinary layout. */
+@media(min-height:540px) and (max-width:630px){
+ .study-shell:has(.study-nav){
+   display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;
+   padding-bottom:calc(15px + env(safe-area-inset-bottom))
+ }
+ .study-shell .study-nav{flex-shrink:0}
+ .study-shell .exercise:not(.results){width:100%;margin-bottom:0;padding-block:18px;flex:1 0 auto}
+ .study-shell .exercise:has(>.feedback){flex:1 1 auto}
+ .study-shell .exercise>.text-action{margin:0 auto}
+ .exercise>.study-footer{margin-top:auto}
+ .exercise>.badges{min-height:44px}
+ .exercise:has(>.feedback)>.feedback{flex:1}
+ .study-shell:not(.keyboard-open,.free-scroll) .exercise:has(>.answer)>.study-footer{
+   position:sticky;bottom:calc(15px + env(safe-area-inset-bottom));background:var(--paper);z-index:1;
+   box-shadow:0 -12px 15px -13px var(--paper),0 16px var(--paper)
+ }
+ .study-shell .hint-box button{scroll-margin-bottom:110px}
 }
 @media(min-height:520px){
  .exercise:has(.choices.long button[aria-pressed=true]) .study-footer{
@@ -177,7 +203,7 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .on-device{color:var(--muted);font-size:.925rem;line-height:1.55}
 .on-device b{display:block;color:var(--text);font-size:.86rem;margin-bottom:.2rem}
 .on-device .text-action{min-height:38px}
-.study-shell.keyboard-open{padding-bottom:calc(28px + var(--keyboard-inset))}
+.study-shell.keyboard-open:has(.study-nav){padding-bottom:calc(28px + var(--keyboard-inset))}
 .keyboard-open textarea.answer{max-height:var(--answer-limit);resize:none;scroll-margin-bottom:84px}
 .keyboard-open .study-footer{
  position:sticky;bottom:var(--keyboard-inset);z-index:1;padding-block:9px;

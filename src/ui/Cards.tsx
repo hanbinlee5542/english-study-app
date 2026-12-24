@@ -1,4 +1,4 @@
-import {useEffect,useMemo,useRef,useState} from 'react'
+import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react'
 import {ArrowLeft,ChevronLeft,ChevronRight,Pause,Play,RotateCcw,Shuffle} from 'lucide-react'
 import {useApp,useStudyTimer} from '../app'
 import { type Item } from '../domain/model'
@@ -6,7 +6,7 @@ import {shuffle} from '../domain/plan'
 import {inSense,savedItem} from '../domain/senses'
 import {say,silence,voices,SpeechInterrupted} from '../voice'
 import {elapsedByDay} from '../domain/activity'
-import {makeList,rememberList,rememberedList,readPosition,rememberPosition} from '../storage/player'
+import {makeList,rememberList,rememberedList,readPosition,rememberPosition,readCardProgress,rememberCardProgress} from '../storage/player'
 import {Empty,Listen,Save,Toggle} from './primitives'
 export function Cards(){
  const {route,playlist,items,go,profile,changePrefs,setOverlay,tick,cloud,overlay}=useApp()
@@ -18,16 +18,20 @@ export function Cards(){
  const {ids,senses}=selection
  const list=useMemo(()=>ids.map(id=>items.get(id)).filter((i):i is Item=>!!i)
    .map(i=>i.senses?inSense(savedItem(i,profile.meta[i.id]),senses?.[i.id]):i),[ids,senses,items,profile.meta])
- const [position,setPosition]=useState(()=>audio?readPosition(owner,list.map(i=>i.id)):0)
- const [flip,setFlip]=useState(false),[playing,setPlaying]=useState(false)
- const [finished,setFinished]=useState(false),[ko,setKo]=useState(false)
+ const [resume]=useState(()=>audio?undefined:readCardProgress(owner,list.map(i=>i.id)))
+ const [position,setPosition]=useState(()=>audio?readPosition(owner,list.map(i=>i.id)):resume?.position??0)
+ const [flip,setFlip]=useState(resume?.flip??false),[playing,setPlaying]=useState(false)
+ const [finished,setFinished]=useState(resume?.finished??false),[ko,setKo]=useState(false)
  const [audioNote,setAudioNote]=useState('')
  const textOnly=useRef(false)
  const [marker,setMarker]=useState([0,0])
- const [review,setReview]=useState<string[]>([])
+ const [review,setReview]=useState<string[]>(resume?.review??[])
  const item=list[position]
  const touch=useRef(0)
  useStudyTimer(!audio&&!finished&&!!item&&!overlay)
+ useLayoutEffect(()=>{
+  if(!audio&&item&&owner===selection.owner)rememberCardProgress({owner,item:item.id,flip,finished,review})
+ },[audio,selection,owner,item?.id,flip,finished,review])
  function togglePlayback(){
   if(!playing){
    setAudioNote('')
@@ -97,7 +101,7 @@ export function Cards(){
    const handler=(e:KeyboardEvent)=>{
     if(document.querySelector('dialog[open]')||e.target instanceof HTMLInputElement)return
     if(e.key==='ArrowRight')seek(position+1)
-    if(e.key==='ArrowLeft')seek(position-1)
+    if(e.key==='ArrowLeft')seek(finished?position:position-1)
     if(e.code==='Space'&&!(e.target instanceof HTMLButtonElement)){
       e.preventDefault()
       if(!finished){if(audio)togglePlayback();else setFlip(!flip)}
@@ -118,8 +122,8 @@ export function Cards(){
  if(!item)return <div className="center paper"><Empty icon={<RotateCcw/>} title="학습할 표현이 없어요" note="단어장에서 표현을 선택해 주세요."><button onClick={exit} className="secondary">단어장으로</button></Empty></div>
  return <main className="study-shell">
    <header className="study-nav"><button className="icon" aria-label="단어장으로" onClick={exit}><ArrowLeft/></button><strong>{audio?'연속 듣기':'플래시카드'}</strong><div className="progress-track"><span style={{width:((position+1)/list.length*100)+'%'}}/></div>
-   <small>{position+1} / {list.length}</small></header>
-   <article className="paper exercise">
+   <small aria-live="polite">{position+1} / {list.length}</small></header>
+   <article className="paper exercise card-exercise">
     {finished?<><h1>마지막 표현까지 마쳤어요!</h1>
       {!!review.length&&<button className="secondary" onClick={()=>reset(review)}>다시 볼 표현 {review.length}개 연습</button>}
       <button className="primary" onClick={()=>reset(ids)}>처음부터 다시</button><button className="minor" onClick={exit}>단어장으로</button></>:
@@ -132,13 +136,14 @@ export function Cards(){
       {audio||!flip?<strong lang="en">{item.en.slice(0,marker[0])}<mark>{item.en.slice(marker[0],marker[1])}</mark>{item.en.slice(marker[1])}</strong>:<strong>{item.ko||'뜻 미등록'}</strong>}
       {audio?<p className={ko?'accent':''}>{item.ko}</p>:<small>눌러서 {flip?'영어':'뜻'} 보기</small>}
      </button>
-     <div className="center-row">
+     <div className={audio?'center-row':'deck-controls'}>
       <button className="icon" onClick={()=>seek(position-1)} aria-label="이전 표현" disabled={position===0}><ChevronLeft/></button>
       {audio?<button className="primary" onClick={togglePlayback}>{playing?<><Pause size={19}/>일시 정지</>:<><Play size={19}/>재생</>}</button>:<>
        <button className="minor" onClick={()=>{if(!review.includes(item.id))setReview([...review,item.id]);seek(position+1)}}>다시 볼래요</button>
        <button className="secondary" onClick={()=>{setReview(review.filter(id=>id!==item.id));seek(position+1)}}>알아요</button></>}
       <button className="icon" onClick={()=>seek(position+1)} aria-label="다음 표현"><ChevronRight/></button>
      </div>
+     {!audio&&review.includes(item.id)&&<small role="status">다시 볼 표현이에요. ‘알아요’를 누르면 표시가 사라져요.</small>}
      {audio&&audioNote&&<small role="status">{audioNote}</small>}
      {audio?<Toggle label="영어 → 한국어 → 영어" note="한국어 음성이 없으면 번역을 화면에 표시해요. 화면이 잠기면 기기에 따라 재생이 중단될 수 있어요." checked={profile.prefs.bilingual} onChange={bilingual=>{setAudioNote('');textOnly.current=false;changePrefs({bilingual})}}/>:<button className="text-action" onClick={()=>setOverlay({type:'detail',item})}>상세 보기</button>}
     </>}

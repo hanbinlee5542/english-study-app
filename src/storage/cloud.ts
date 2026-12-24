@@ -4,6 +4,7 @@ import {initialProfile,type Profile} from '../domain/model'
 import {readProfile,guest,markErasure,removeProfile,readStamp,saveStamp} from './db'
 import {receiveChanges} from './downloads'
 import {discardAccountDraft} from './pending'
+import {clearPlaylist} from './player'
 import {changes,emptyStamp,exchange,mergeProfiles,pendingCounter,type SyncResult,type SyncStamp,type TransferProgress} from './merge'
 
 const integration=import.meta.env.MODE==='integration'
@@ -123,12 +124,6 @@ export async function signIn(email:string,token:string){
   localStorage.removeItem(requested)
   goToAccount()
  }catch(error){transitioning=false;throw error}
-}
-function clearPlaylist(){
- try{
-  sessionStorage.removeItem('playlist')
-  sessionStorage.removeItem('last-playing')
- }catch{/* The session transition still has to finish. */}
 }
 function goToAccount(){
  clearPlaylist()

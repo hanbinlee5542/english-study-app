@@ -7,7 +7,7 @@ import {bookmark,isSavedSense} from './domain/senses'
 import {begin,setSession} from './domain/start'
 import {question,testQuestion,type StudyPlan} from './domain/plan'
 import {silence} from './voice'
-import {makeList,rememberList,type PlayList} from './storage/player'
+import {clearPlaylist,makeList,rememberList,type PlayList} from './storage/player'
 import type {LocalSnapshot} from './storage/db'
 import {editMeta} from './storage/merge'
 import {useLocalProfile} from './storage/replica'
@@ -39,7 +39,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   silence()
   setOverlay(null)
   setPlaylist(undefined)
-  try{sessionStorage.removeItem('playlist');sessionStorage.removeItem('last-playing')}catch{/* no session storage */}
+  clearPlaylist()
   if(!external)return
   go('home')
   notify('다른 창에서 기록을 초기화하거나 복원해 새로 불러왔어요.')
@@ -78,9 +78,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
  }
  const diagnose=()=>launch(begin('어휘 실력 진단',[testQuestion(baseItems,1,[])],'test'))
  const openList=(list:Item[],view:'cards'|'player')=>{
-  const selection=makeList(account.id,view,list)
-  setPlaylist(selection)
-  rememberList(selection)
+  setPlaylist(rememberList(makeList(account.id,view,list)))
   setOverlay(null)
   go(view)
  }

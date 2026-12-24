@@ -3,6 +3,7 @@ import {standardSpelling} from '../content/spelling'
 import {standardizedNumbers,numericUnits,quantitiesDiffer} from './quantities'
 import type { Item, Question, Task, Attempt } from './model'
 
+import {matchingHomophone} from './catalog'
 import {blankAnswers} from './blank'
 import { asWords, normalize } from './normalize'
 export { asWords, normalize, tidy, contractions } from './normalize'
@@ -31,9 +32,10 @@ export function semanticDifference(value:string,target:string){
 export function strictFor(type:Task,enabled:boolean){
  return enabled&&!['choice','listen','order','speak','repeat','meaning'].includes(type)
 }
-export function check(item:Item,q:Question,value:string,strict=false):Attempt['result']{
+export function check(item:Item,q:Question,value:string,strict=false,bank?:Item[]):Attempt['result']{
  const answers=solutions(item,q)
  const exact=strictFor(q.type,strict)
+ const speech=q.type==='repeat'||q.type==='speak'
  const expression=!exact&&item.level>1&&['write','repeat','speak','dictate','describe','blank'].includes(q.type)
  const norm=(v:string)=>{
   if(q.type==='meaning'){
@@ -42,12 +44,16 @@ export function check(item:Item,q:Question,value:string,strict=false):Attempt['r
    return item.level<=2?compact.replace(/(?<!\d)[~∼](?!\d)/g,''):compact
   }
   const text=normalize(v,exact)
+  if(speech&&item.level<=2)return standardizedNumbers(standardSpelling(text))
   if(!expression)return text
   const spelling=standardSpelling(text)
   return item.level>=3&&q.type!=='blank'?standardizedNumbers(spelling):spelling
  }
  const actual=norm(value)
  if(actual&&answers.some(a=>norm(a)===actual))return 'correct'
+ // Voice recognition can spell "sea" as "see", or "too" as "2".
+ // Neither the speaker's intended meaning nor a pronunciation score follows from that.
+ if(speech&&bank&&matchingHomophone(item,bank,value,true))return 'self'
  if(q.type==='describe') return 'self'
  if(q.type==='meaning'){
   if(item.senses?.some(s=>s.ko!==item.ko&&[s.ko,...s.meanings].some(v=>norm(v)===norm(value))))return 'wrong'

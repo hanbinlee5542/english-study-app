@@ -260,7 +260,16 @@ it('P07, P08 distinguish words that share a pronunciation across meanings and qu
  const limited=[sea,see,...['book','apple','garden'].map(w=>findWord(w)!)]
  for(let n=0;n<20;n++)expect(question(sea,'listen',limited).choices).not.toContain(see.ko)
  expect(pickOptions(sea,[sea,see,...limited.slice(2,4)],true)).toHaveLength(0)
- expect(check(sea,question(sea,'dictate',baseItems),'see')).toBe('wrong')
+ expect(check(sea,question(sea,'dictate',baseItems),'see',false,baseItems)).toBe('wrong')
+ const two=findWord('two')!,too=findWord('too')!
+ for(const type of ['speak','repeat'] as const){
+  expect(check(sea,question(sea,type,baseItems),'SEE.',false,baseItems)).toBe('self')
+  expect(check(two,question(two,type,baseItems),'2',true,baseItems)).toBe('correct')
+  expect(check(too,question(too,type,baseItems),'2',false,baseItems)).toBe('self')
+  expect(check(two,question(two,type,baseItems),'3',false,baseItems)).toBe('wrong')
+ }
+ expect(check(two,question(two,'spelling',baseItems),'2',false,baseItems)).toBe('wrong')
+ expect(check(sea,question(sea,'repeat',baseItems),'seed',false,baseItems)).toBe('wrong')
 })
 it('P03, P08 match word category, phrase function or a common sentence frame where possible',()=>{
  const coat=findWord('overcoat')!

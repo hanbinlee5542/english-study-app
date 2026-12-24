@@ -102,7 +102,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     update(v=>next(v,s.id,a.id,bank))
    }else if(ready||reveal){
     flushTime()
-    update(v=>submit(v,s.id,q.id,item,reveal))
+    update(v=>submit(v,s.id,q.id,item,reveal,Date.now(),bank))
     setHintPanel(false)
    }
    window.scrollTo(0,0)

@@ -1,5 +1,6 @@
 import type {Item} from './model'
 import {normalize} from './normalize'
+import {standardizedNumbers} from './quantities'
 import {similarTerms} from './relations'
 import {allMeanings,inSense} from './senses'
 
@@ -99,6 +100,13 @@ export function homophones(item:Item,bank:Item[]):Item[]{
  if(!matches)return []
  const forms=new Set([item.en,...(item.alt??[])].map(w=>w.toLowerCase()))
  return matches.filter(i=>i.id!==item.id&&!forms.has(i.en.toLowerCase())&&!i.alt?.some(w=>w.toLowerCase()===item.en.toLowerCase()))
+}
+
+export function matchingHomophone(item:Item,bank:Item[],response:string,spoken=false){
+ if(item.level!==1)return
+ const key=(text:string)=>spoken?standardizedNumbers(normalize(text)):normalize(text)
+ const heard=key(response)
+ return homophones(item,bank).find(other=>[other.en,...(other.alt??[])].some(word=>key(word)===heard))
 }
 
 export function dictationCue(item:Item,bank:Item[]){

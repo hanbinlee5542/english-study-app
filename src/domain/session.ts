@@ -18,7 +18,7 @@ export function askedItem(item:Item,q:Question):Item{
 }
 export const answer=(s:Session,item:Item)=>s.queue[s.cursor].type==='order'?s.order.map(i=>asWords(item.en)[i]).join(' '):s.draft.trim()
 
-export function submit(p:Profile,id:string,qid:string,item:Item,reveal=false,now=Date.now()):Profile{
+export function submit(p:Profile,id:string,qid:string,item:Item,reveal=false,now=Date.now(),bank?:Item[]):Profile{
  const s=p.sessions[id]
  if(!s||s.finished||s.submitted)return p
  const q=s.queue[s.cursor]
@@ -32,7 +32,7 @@ export function submit(p:Profile,id:string,qid:string,item:Item,reveal=false,now
   if(prior)now=Math.max(now,prior.time+1)
  }
  const hint=s.hints.length>0||reveal
- const result=reveal?'revealed':check(item,q,value,p.prefs.strict)
+ const result=reveal?'revealed':check(item,q,value,p.prefs.strict,bank)
  const easy=s.activeSeconds>0&&s.activeSeconds<4&&Object.values(p.attempts).some(a=>a.item===q.item&&a.type===q.type&&independent(a))
  const a:Attempt={id:uid(),item:q.item,...(q.sense?{sense:q.sense}:{}),qid,session:id,type:q.type,duration:s.activeSeconds,assessment:s.mode==='test',retry:q.retry,answer:value,time:now,updated:now,result,hint,
   rating:result!=='correct'?1:hint?2:easy?4:3}

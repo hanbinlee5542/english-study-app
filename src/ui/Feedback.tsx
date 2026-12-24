@@ -3,7 +3,7 @@ import { CircleCheck, CircleX, BookOpen,ChevronDown, Lightbulb } from 'lucide-re
 import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
 import {relatedTo} from '../domain/relations'
-import {homophones} from '../domain/catalog'
+import {homophones,matchingHomophone} from '../domain/catalog'
 import {exampleRuns} from '../domain/hints'
 import {inSense} from '../domain/senses'
 import {notation,tokensOf,wordLinks,type WordLink} from '../content/reading'
@@ -164,7 +164,9 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  const {profile,update,bank}=useApp()
  const correct=a.result==='correct',personal=a.result==='self',revealed=a.result==='revealed'
  const meaning=['meaning','choice','listen'].includes(q.type)
- const heardAs=q.type==='dictate'&&!correct&&!revealed?homophones(item,bank).find(word=>[word.en,...(word.alt??[])].some(w=>normalize(w)===normalize(a.answer))):undefined
+ const speech=q.type==='repeat'||q.type==='speak'
+ const heardAs=(q.type==='dictate'||speech)&&!correct&&!revealed?matchingHomophone(item,bank,a.answer,speech):undefined
+ const ambiguousSpeech=speech&&!!heardAs
  const phrase=q.type==='blank'&&!!q.gapLength
  const letter=q.type==='spelling'||q.type==='blank'&&!phrase
  const strict=strictFor(q.type,profile.prefs.strict)
@@ -177,7 +179,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  const strictOnly=!correct&&!revealed&&strict&&check(item,q,a.answer)==='correct'
  const mismatch=diff.filter(x=>x.type!=='same')
  const semantic=meaning||correct||revealed?undefined:semanticDifference(a.answer,target)
- const typo=personal&&!strictOnly&&!meaning&&q.type!=='describe'&&mismatch.length===1&&mismatch[0].type==='typo'&&
+ const typo=personal&&!ambiguousSpeech&&!strictOnly&&!meaning&&q.type!=='describe'&&mismatch.length===1&&mismatch[0].type==='typo'&&
   mismatch[0].to.length>=4&&alignment(mismatch[0].from,mismatch[0].to,true).filter(d=>d.type!=='same').length===1
  const scene=q.type==='describe'?pictureData(item.picture):undefined
  const example=scene?.examples.find(line=>normalize(a.answer)!==normalize(line)&&normalize(line)!==normalize(item.en))
@@ -187,10 +189,10 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  return <div className="stack feedback" role="region" tabIndex={0} aria-label="채점 결과와 해설">
   <div className={'result-label '+(personal||revealed?'compare':correct?'correct':'incorrect')} role="status">
    {personal||revealed?<Lightbulb/>:correct?<CircleCheck/>:<CircleX/>}
-   {personal?meaning?'뜻을 직접 비교해 보세요':typo?'철자 한 글자가 달라요':'예문과 비교해 보세요':revealed?'정답을 확인했어요':correct?a.hint?'힌트와 함께 맞혔어요!':'정답이에요!':phrase?'표현을 다시 살펴보세요':letter?'철자를 다시 살펴보세요':'한 번 더 연습해 봐요'}
+   {personal?ambiguousSpeech?'인식된 단어를 확인해 보세요':meaning?'뜻을 직접 비교해 보세요':typo?'철자 한 글자가 달라요':'예문과 비교해 보세요':revealed?'정답을 확인했어요':correct?a.hint?'힌트와 함께 맞혔어요!':'정답이에요!':phrase?'표현을 다시 살펴보세요':letter?'철자를 다시 살펴보세요':'한 번 더 연습해 봐요'}
   </div>
   {scene&&<Picture name={item.picture}/>}
-  {(!correct||scene)&&!revealed&&<div className="answered"><small>내 답</small><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={comparison?.diff} side="from" strict={strict}/></span></div>}
+  {(!correct||scene)&&!revealed&&<div className="answered"><small>{speech?'인식 결과':'내 답'}</small><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={comparison?.diff} side="from" strict={strict}/></span></div>}
   <div className="solution">
    {scene&&<small>묘사 예시</small>}
    {comparison&&target!==item.en&&<small>내 답과 가장 가까운 등록 예문</small>}
@@ -200,7 +202,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
    {q.type==='blank'&&<p className="accent">빈칸 · <span lang="en">{target}</span></p>}
    {q.type==='blank'&&options.length>1&&<p className="sub">다른 정답 · <span lang="en">{options.filter(answer=>answer!==target).join(' / ')}</span></p>}
    {q.type==='spelling'&&target!==item.en&&<p className="sub">{correct?'입력한 표기도 맞아요':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}
-   {heardAs&&<p className="sub">소리는 같거나 비슷하지만 뜻이 달라요. <span lang="en">{heardAs.en}</span> · {heardAs.ko} / <span lang="en">{item.en}</span> · {item.ko}</p>}
+   {heardAs&&<p className="sub">{speech?'같은 소리의 다른 단어로 인식됐을 수 있어요.':'소리는 같거나 비슷하지만 뜻이 달라요.'} <span lang="en">{heardAs.en}</span> · {heardAs.ko} / <span lang="en">{item.en}</span> · {item.ko}</p>}
    {semantic&&!personal&&<p className="sub">{semantic==='negative'?'부정 표현에 따라 뜻이 달라져요. 긍정과 부정을 확인해 보세요.':'숫자가 달라요. 수량과 시간을 확인해 보세요.'}</p>}
    {comparison&&target!==item.en&&<p className="sub">기본 예문 · <span lang="en">{item.en}</span></p>}
    {strictOnly&&<p className="sub">일반 채점에서는 맞는 답이에요. 엄격하게 채점할 때는 등록된 답의 표기와 문장 부호까지 맞춰 주세요.</p>}
@@ -219,8 +221,8 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
   </div>
   {personal?<div className="stack tight">
     <p className="sub">자동 채점을 보류했어요. 내 선택은 복습 일정에만 반영돼요.</p>
-    <div className="chips"><button aria-pressed={a.selfOK===false} onClick={()=>change(1)}>다시 연습</button><button aria-pressed={a.selfOK===true} onClick={()=>change(3)}>뜻이 맞아요</button></div>
-    {comparison&&!strictOnly&&!typo&&<LocalComparison key={a.id+'|'+target} reference={target} answer={a.answer}/>}
+    <div className="chips"><button aria-pressed={a.selfOK===false} onClick={()=>change(1)}>다시 연습</button><button aria-pressed={a.selfOK===true} onClick={()=>change(3)}>{ambiguousSpeech?'맞게 말했어요':'뜻이 맞아요'}</button></div>
+    {comparison&&!ambiguousSpeech&&!strictOnly&&!typo&&<LocalComparison key={a.id+'|'+target} reference={target} answer={a.answer}/>}
   </div>:correct&&!a.retry&&<div className="spread difficulty"><small>체감 난이도</small><div className="chips">{([2,3,4] as const).map(r=><button key={r} aria-pressed={a.rating===r} onClick={()=>change(r)}>{labels[r-1]}</button>)}</div></div>}
   <Explanation item={item}/>
  </div>

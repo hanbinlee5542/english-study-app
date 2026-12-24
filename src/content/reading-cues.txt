@@ -281,6 +281,7 @@ survey|설문 조사하다|to @ local
 permit|허가증|parking/work/building @
 permit|허락하다|not @;@ visitors
 progress|진전|make/made/making/show/shows/showed @;good/steady @
+progress|진행되다|should/will/can @;@ quickly/slowly
 object|반대하다|@ to
 decrease|감소|a/the @ in
 perfect|완벽한|a/the @;@ for

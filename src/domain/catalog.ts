@@ -102,16 +102,39 @@ export function homophones(item:Item,bank:Item[]):Item[]{
  return matches.filter(i=>i.id!==item.id&&!forms.has(i.en.toLowerCase())&&!i.alt?.some(w=>w.toLowerCase()===item.en.toLowerCase()))
 }
 
+// The device speaker sees only the spelling when playing a word. A reviewed
+// example gives it context without changing the answer to a whole sentence.
+export function pronunciationExample(item:Item){
+ if(item.level!==1||!item.ipa||!item.example||item.id.startsWith('user-'))return
+ const term=item.en.toLowerCase()
+ if(!item.senses?.some(s=>s.ipa&&s.ipa!==item.ipa&&(s.en??item.en).toLowerCase()===term))return
+ if(item.example.toLowerCase().split(/[^a-zà-ÿ-]+/).includes(term))return item.example
+}
+
+// Keep the dictionary tied to the chosen pronunciation. When device speech
+// is involved, also guard against a different reading of the same spelling.
+function possibleHomophones(item:Item,bank:Item[]){
+ const others=homophones(item,bank)
+ if(!pronunciationExample(item))return others
+ const matches=new Set(others)
+ for(const s of item.senses??[]){
+  if(s.ipa===item.ipa||(s.en??item.en).toLowerCase()!==item.en.toLowerCase())continue
+  for(const match of homophones(inSense(item,s.ko),bank))matches.add(match)
+ }
+ return [...matches]
+}
+
 export function matchingHomophone(item:Item,bank:Item[],response:string,spoken=false){
  if(item.level!==1)return
  const key=(text:string)=>spoken?standardizedNumbers(normalize(text)):normalize(text)
  const heard=key(response)
- return homophones(item,bank).find(other=>[other.en,...(other.alt??[])].some(word=>key(word)===heard))
+ const others=spoken?possibleHomophones(item,bank):homophones(item,bank)
+ return others.find(other=>[other.en,...(other.alt??[])].some(word=>key(word)===heard))
 }
 
 export function dictationCue(item:Item,bank:Item[]){
  // Never place a Latin-script answer in the prompt, even in a mixed gloss.
- if(!homophones(item,bank).length)return
+ if(!pronunciationExample(item)&&!homophones(item,bank).length)return
  return [item.ko,...(item.meanings??[]),item.context,item.topic].find(v=>v&&/[가-힣]/.test(v)&&!/[a-z]/i.test(v))
 }
 
@@ -127,7 +150,7 @@ export function pickOptions(item:Item,bank:Item[],listening=false){
  const choices=[item.ko]
  function normalizeTerm(v:string){return normalize(v)}
  const visited=new Set([item.id,...(similarTerms(item)??[])])
- if(listening)for(const similar of homophones(item,bank))visited.add(similar.id)
+ if(listening)for(const similar of possibleHomophones(item,bank))visited.add(similar.id)
  for(const group of order){
   for(const other of sample(groups.get(group)??[])){
    if(visited.has(other.id))continue

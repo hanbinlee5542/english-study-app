@@ -9,7 +9,7 @@ import {asWords} from '../domain/grade'
 import {hintsFor,maskedExample} from '../domain/hints'
 import {recordedItem} from '../domain/senses'
 import {question} from '../domain/plan'
-import {dictationCue} from '../domain/catalog'
+import {dictationCue,pronunciationExample} from '../domain/catalog'
 import {say,silence} from '../voice'
 import {Dialog,Empty,Listen} from './primitives'
 import {ExampleText,Feedback} from './Feedback'
@@ -70,6 +70,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const [audioError,setAudioError]=useState(false)
  const [heard,setHeard]=useState(false)
  const [playing,setPlaying]=useState(false)
+ const [inExample,setInExample]=useState(false)
  const playback=useRef(0)
  const [modal,setModal]=useState<'exit'|'help'|null>(null)
  const [hintPanel,setHintPanel]=useState(false)
@@ -81,6 +82,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const masked=q.type==='spelling'&&item.context?maskedExample(item):''
  const choice=q.type==='choice'||q.type==='listen'
  const listening=q.type==='dictate'||q.type==='listen'
+ const sample=listening?pronunciationExample(item):undefined
  const spoken=q.type==='speak'||q.type==='repeat'
  const soundCue=q.type==='dictate'&&heard?(q.cue&&!/[a-z]/i.test(q.cue)?q.cue:dictationCue(item,bank)):undefined
  const visible=['choice','meaning','repeat'].includes(q.type)
@@ -108,12 +110,13 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  useLayoutEffect(()=>{
   if(ready&&choice&&!a&&!modal&&!overlay)submitButton.current?.focus({preventScroll:true})
  },[ready,choice,s.draft])
- const play=(speed=1)=>{
+ const play=(speed=1,example=inExample)=>{
   const request=++playback.current
   setAudioError(false)
   setPlaying(true)
-  say(item.en,prefs,{speed}).then(completed=>{
-    if(completed&&playback.current===request)setHeard(true)
+  const useExample=example&&sample&&!a
+  say(useExample?sample:item.en,prefs,{speed}).then(completed=>{
+    if(!useExample&&completed&&playback.current===request)setHeard(true)
   }).catch(()=>{
     if(playback.current===request)setAudioError(true)
   }).finally(()=>{
@@ -184,13 +187,17 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     <div className="badges"><span className="tag">{assessment?'어휘 진단':q.retry===1?'다시 연습':q.retry===2?'마무리 복습':'Lv. '+item.level}</span>
     <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}</div>
     {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId}/>:<>
-     <h1>{q.type==='blank'&&q.gapLength?'빈칸에 들어갈 표현을 쓰세요':taskPrompt[q.type]}</h1>
+     <h1>{q.type==='blank'&&q.gapLength?'빈칸에 들어갈 표현을 쓰세요':sample&&q.type==='dictate'?'들린 단어 하나를 쓰세요':taskPrompt[q.type]}</h1>
+     {sample&&<div className="listening-range" role="group" aria-label="듣기 범위">
+       <button type="button" aria-label="단어로 듣기" aria-pressed={!inExample} onClick={()=>{setInExample(false);play(1,false)}}>단어</button>
+       <button type="button" aria-label="예문으로 듣기" aria-pressed={inExample} disabled={!heard} onClick={()=>{setInExample(true);play(1,true)}}>예문</button>
+     </div>}
      {listening?<div className="audio-prompt center-row"><button className="speak" aria-label={playing?'재생 중지':'다시 듣기'} onClick={()=>playing?silence():play()}>{playing?<Pause/>:<Volume2 size={32}/>}</button><button className="icon slow" onClick={()=>play(.65)} aria-label="느리게 듣기"><Turtle/></button></div>:
       q.type==='describe'?<Picture name={item.picture}/>:<div className="prompt">
        {visible?<div className="center-row"><span lang="en">{item.en}</span>{!assessment&&<Listen phrase={item.en}/>}</div>:q.type==='blank'?<>
        <div lang="en">{blankPrompt(words,q,'______')}</div><p>{item.ko}</p></>:<p>{item.ko}</p>}
       </div>}
-     {soundCue&&<div className="context-clue" role="status"><small>같은 소리 구분 · {soundCue}</small></div>}
+     {soundCue&&<div className="context-clue" role="status"><small>{sample?'받아쓸 단어의 뜻':'같은 소리 구분'} · {soundCue}</small></div>}
      {item.level<=2&&(item.senses||item.context||q.cue)&&q.type!=='dictate'&&<div className="context-clue">
        <small>{[item.pos,item.context||item.topic,q.cue].filter(Boolean).join(' · ')}</small>
        {masked&&masked.includes('_____')&&<span lang="en">{masked}</span>}

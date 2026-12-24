@@ -3,7 +3,7 @@ import { CircleCheck, CircleX, BookOpen, ChevronLeft, ChevronRight, ChevronDown,
 import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels,skillOf } from '../domain/model'
 import {relatedTo} from '../domain/relations'
-import {homophones,matchingHomophone} from '../domain/catalog'
+import {homophones,matchingHomophone,pronunciationExample} from '../domain/catalog'
 import {exampleRuns} from '../domain/hints'
 import {inSense} from '../domain/senses'
 import {notation,sentenceReading,tokensOf,wordLinks,type WordLink} from '../content/reading'
@@ -21,6 +21,40 @@ import { grammarFor } from '../content/grammar'
 import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
 import { SavedFolder } from './BookmarkFolder'
+
+function ReadingComparison({item}:{item:Item}){
+ const [open,setOpen]=useState(false)
+ const panel=useId()
+ const alternatives=[item]
+ const sounds=new Set([item.ipa])
+ for(const sense of item.senses??[]){
+  if(!sense.ipa||sounds.has(sense.ipa))continue
+  const other=inSense(item,sense.ko)
+  if(!pronunciationExample(other))continue
+  sounds.add(sense.ipa)
+  alternatives.push(other)
+ }
+ return <div className="reading-compare">
+  <div className="spread">
+   <p>{item.pos} · /{item.ipa}/</p>
+   <button type="button" className="text-action accent" aria-expanded={open} aria-controls={panel} onClick={()=>setOpen(!open)}>
+    발음 비교<ChevronDown size={15} aria-hidden="true"/>
+   </button>
+  </div>
+  <div id={panel} hidden={!open}>
+   {open&&<div className="reading-pairs" role="group" aria-label="뜻에 따른 발음">
+    {alternatives.map(entry=><div key={entry.ko}>
+     <div className="spread">
+      <strong>{entry.ko} · /{entry.ipa}/</strong>
+      <Listen phrase={entry.example!} label={entry.ko+' 예문 듣기'}/>
+     </div>
+     <ExampleText item={entry}/>
+    </div>)}
+    <small>기기 음성이 뜻에 맞게 읽지 못할 때는 발음 기호를 참고하세요.</small>
+   </div>}
+  </div>
+ </div>
+}
 
 function SpellingDifference({diff}:{diff:Diff[]}){
  const index=diff.findIndex(d=>d.type!=='same')
@@ -129,7 +163,7 @@ export function Explanation({item,expanded=false,onInspect,position,preferred=0}
  return <div className="explanation">
   {!expanded&&<button className="spread expand" aria-expanded={open} onClick={()=>setOpen(!open)}><BookOpen size={18}/>자세한 해설<ChevronDown size={18}/></button>}
   {open&&<div className="explain-body stack">
-   {item.ipa&&<p>{item.pos} · /{item.ipa}/</p>}
+   {item.ipa&&(pronunciationExample(item)?<ReadingComparison key={item.id+'|'+item.ko} item={item}/>:<p>{item.pos} · /{item.ipa}/</p>)}
    {(item.tip||grammar)&&<div>
     {item.tip&&<p><strong>{item.grammar||'학습 팁'}</strong>{item.tip}</p>}
     {grammar&&<GrammarLink name={grammar} showName={!item.grammar}/>}
@@ -272,6 +306,7 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
  const meaning=['meaning','choice','listen'].includes(q.type)
  const speech=q.type==='repeat'||q.type==='speak'
  const heardAs=(q.type==='dictate'||speech)&&!correct&&!revealed?matchingHomophone(item,bank,a.answer,speech):undefined
+ const otherReading=speech&&heardAs&&!homophones(item,bank).some(i=>i.id===heardAs.id)
  const ambiguousSpeech=speech&&!!heardAs
  const phrase=q.type==='blank'&&!!q.gapLength
  const letter=q.type==='spelling'||q.type==='blank'&&!phrase
@@ -315,7 +350,7 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
    {q.type==='blank'&&<p className="accent">빈칸 · <span lang="en">{target}</span></p>}
    {q.type==='blank'&&options.length>1&&<p className="sub">다른 정답 · <span lang="en">{options.filter(answer=>answer!==target).join(' / ')}</span></p>}
    {q.type==='spelling'&&target!==item.en&&<p className="sub">{correct?'입력한 표기도 맞아요':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}
-   {heardAs&&<p className="sub">{speech?'같은 소리의 다른 단어로 인식됐을 수 있어요.':'소리는 같거나 비슷하지만 뜻이 달라요.'} <span lang="en">{heardAs.en}</span> · {heardAs.ko} / <span lang="en">{item.en}</span> · {item.ko}</p>}
+   {heardAs&&<p className="sub">{otherReading?'뜻에 따라 발음이 달라지는 단어예요. 해설에서 두 발음을 비교해 보세요.':speech?'같은 소리의 다른 단어로 인식됐을 수 있어요.':'소리는 같거나 비슷하지만 뜻이 달라요.'} <span lang="en">{heardAs.en}</span> · {heardAs.ko} / <span lang="en">{item.en}</span> · {item.ko}</p>}
    {semantic&&!personal&&<p className="sub">{semantic==='negative'?'부정 표현에 따라 뜻이 달라져요. 긍정과 부정을 확인해 보세요.':'숫자가 달라요. 수량과 시간을 확인해 보세요.'}</p>}
    {comparison&&target!==item.en&&<p className="sub">기본 예문 · <span lang="en">{item.en}</span></p>}
    {strictOnly&&<p className="sub">일반 채점에서는 맞는 답이에요. 엄격하게 채점할 때는 등록된 답의 표기와 문장 부호까지 맞춰 주세요.</p>}

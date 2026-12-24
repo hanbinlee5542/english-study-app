@@ -145,7 +145,7 @@ span|3|일상|명사|기간/시간/시간의 길이|어떤 일이 시작해서 �
 gum|2|음식|명사|껌/풍선껌/추잉검|입에서 계속 씹지만 삼키지 않는 간식|Would you like a piece of gum?|껌 하나 드릴까요?
 gum|3|건강|명사|잇몸/치은|치아를 둘러싸고 있는 부드러운 조직|My gums sometimes bleed when I brush my teeth.|이를 닦을 때 가끔 잇몸에서 피가 나요.
 bow|2|취미|명사|인사/절/허리 숙여 하는 인사|공연이 끝나고 무대에서 관객에게 예를 표할 때|The cast took a bow.|출연진이 허리를 숙여 인사했어요.|baʊ
-bow|2|일상|동사|절하다/고개를 숙이다/인사하다/허리를 굽히다|상대에게 예의를 갖춰 몸을 앞으로 기울이는 동작|They bowed to the audience.|그들은 관객에게 허리를 숙여 인사했어요.|baʊ
+bow|2|일상|동사|절하다/고개를 숙이다/인사하다/허리를 굽히다|상대에게 예의를 갖춰 몸을 앞으로 기울이는 동작|The dancers bow to the audience.|무용수들이 관객에게 허리를 숙여 인사해요.|baʊ
 bow|3|취미|명사|활|화살을 날리려고 양 끝에 줄을 건 도구|He picked up his bow and arrow.|그는 활과 화살을 집어 들었어요.|boʊ
 bow|3|쇼핑|명사|나비매듭/리본 매듭/리본|선물 상자에 띠를 양쪽으로 둥글게 묶어 만든 장식|She tied the ribbon in a bow.|그녀는 리본을 나비매듭으로 묶었어요.|boʊ
 bow|4|여행|명사|뱃머리/선수|배의 앞쪽 끝부분|We stood at the bow of the ship.|우리는 뱃머리에 서 있었어요.|baʊ

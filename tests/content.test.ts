@@ -18,7 +18,7 @@ import {splitText} from '../src/storage/sheet'
 import {findWord,extractForms,formCandidates,pairedSpelling} from '../src/content/forms'
 import {wordLinks,sentenceReading,cueEntries,patternRules,tokensOf,notation} from '../src/content/reading'
 import {actionFor,phraseFor,expressionAt,separableRules} from '../src/content/anchors'
-import {dictationCue,homophones,pickOptions} from '../src/domain/catalog'
+import {dictationCue,homophones,pickOptions,pronunciationExample} from '../src/domain/catalog'
 import {searchLibrary} from '../src/domain/library'
 import {scenes,pictureData} from '../src/content/scenes'
 import {artwork} from '../src/ui/Picture'
@@ -320,6 +320,38 @@ it('P01–03 recognizes dictionary placeholder marks and supplies a clue for amb
  for(const [form,head] of [['zipped','zip'],['overspent','overspend'],['outgrown','outgrow'],['resold','resell'],['outbidding','outbid']]){
   expect(findWord(form)?.en).toBe(head)
  }
+})
+it('P07, P08 preserve a one-word answer when listening to the pronunciation in its sentence',()=>{
+ const words=baseItems.filter(i=>i.level===1&&new Set(i.senses?.map(s=>s.ipa)).size>1)
+ expect(words.length).toBeGreaterThanOrEqual(47)
+ for(const word of words){
+  for(const sense of word.senses!){
+   const item=inSense(word,sense.ko)
+   const q=question(item,'dictate',baseItems)
+   const clip=pronunciationExample(item)
+   expect(clip,item.en+' '+item.ko).toBe(item.example)
+   expect(clip).toBeTruthy()
+   expect(q.cue).toBeTruthy()
+   expect(q.cue).not.toMatch(/[a-z]/i)
+   expect(hintsFor(item,q).meaning).toBe('')
+   expect(hintsFor(item,q).example).toBe('')
+   expect(check(item,q,item.en)).toBe('correct')
+   expect(check(item,q,clip!)).toBe('wrong')
+  }
+ }
+ const bow=findWord('bow')!
+ expect(pronunciationExample(inSense(bow,'활'))).toBe('He picked up his bow and arrow.')
+ expect(pronunciationExample(inSense(bow,'절하다'))).toContain('bow to')
+ expect(pronunciationExample({...bow,id:'user-1'})).toBeUndefined()
+ expect(pronunciationExample({...bow,example:'A rainbow appeared.'})).toBeUndefined()
+ expect(pronunciationExample(findWord('bank')!)).toBeUndefined()
+ const sow=inSense(findWord('sow')!,'암퇘지')
+ const sew=findWord('sew')!
+ const bank=[sow,sew,...['book','apple','garden'].map(w=>findWord(w)!)]
+ expect(homophones(sow,bank).some(v=>v.en==='sew')).toBe(false)
+ for(let n=0;n<10;n++)expect(question(sow,'listen',bank).choices).not.toContain(sew.ko)
+ expect(check(sow,question(sow,'repeat',bank),'sew',false,bank)).toBe('self')
+ expect(check(sow,question(sow,'dictate',bank),'sew',false,bank)).toBe('wrong')
 })
 it('P07, P08 distinguish words that share a pronunciation across meanings and question sets',()=>{
  const sea=findWord('sea')!,see=findWord('see')!

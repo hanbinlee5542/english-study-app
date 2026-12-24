@@ -27,6 +27,6 @@ decrease|3|직장/사회|명사|감소/감소량/하락|지난 기간보다 수�
 conflict|3|감정/사회|명사|갈등/충돌/분쟁|의견 차이로 다툼이 생겼을 때|We talked about ways to resolve the conflict.|우리는 갈등을 해결할 방법을 논의했어요.|ˈkɑnflɪkt
 conflict|4|직장|동사|상충하다/겹치다/충돌하다|두 일정이 같은 시간에 잡혔을 때|The dates conflict with my work schedule.|그 날짜들은 제 근무 일정과 겹쳐요.|kənˈflɪkt
 progress|3|학교/사회|명사|진전/발전/진척|실력이 나아지는 정도|You're making good progress.|실력이 잘 늘고 있어요.|ˈpɹɑɡɹɛs
-progress|4|학교/직장|동사|진행되다/진척되다/나아가다|시간이 지나면서 일이 나아갈 때|We will share updates as the project progresses.|사업이 진행되는 대로 소식을 전하겠습니다.|pɹəˈɡɹɛs
+progress|4|학교/직장|동사|진행되다/진척되다/나아가다|시간이 지나면서 일이 나아갈 때|The project should progress quickly now.|이제 사업이 빠르게 진행될 거예요.|pɹəˈɡɹɛs
 refuse|3|직장/감정|동사|거절하다/거부하다|요청을 받아들이지 않을 때|I had to refuse the offer.|제안을 거절해야 했어요.|ɹɪˈfjuz
 refuse|5|사회/자연|명사|쓰레기/폐기물|시에서 수거하는 버릴 물건들|The city collects household refuse on Fridays.|시에서는 금요일에 생활 쓰레기를 수거해요.|ˈɹɛfjus

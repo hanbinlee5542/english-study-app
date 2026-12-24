@@ -34,7 +34,7 @@ peanut:peanuts|Does this cookie contain peanuts?|이 쿠키에 땅콩이 들어�
 olive:olives|Could you leave the olives off my pizza?|제 피자에는 올리브를 빼 주시겠어요?
 grain wheat|Wheat is a grain used to make bread.|밀은 빵을 만드는 데 쓰는 곡물이에요.
 seafood|There's a seafood market near the harbor.|항구 근처에 수산 시장이 있어요.
-salmon grill|Let's grill some salmon for dinner.|저녁으로 연어를 구워 먹자.|미국식 발음에서 salmon의 l은 소리 내지 않아요.
+salmon|Let's grill some salmon for dinner.|저녁으로 연어를 구워 먹자.|미국식 발음에서 salmon의 l은 소리 내지 않아요.
 tuna mayonnaise|I mixed tuna with a little mayonnaise.|참치에 마요네즈를 조금 섞었어요.
 shrimp crab|Would you prefer shrimp or crab?|새우와 게 중에 어떤 게 더 좋으세요?
 turkey prepare|We helped prepare the turkey for dinner.|우리는 저녁 식사로 먹을 칠면조를 준비하는 걸 도왔어요.

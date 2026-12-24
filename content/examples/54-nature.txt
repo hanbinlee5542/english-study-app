@@ -130,7 +130,6 @@ damp|My socks are still damp from the rain.|비에 젖은 양말이 아직 축�
 rough|The sea was too rough for a boat trip.|바다가 너무 거칠어서 배를 타고 나갈 수 없었어요.
 silent|For a moment, the whole forest was silent.|잠시 온 숲이 고요했어요.
 pure|My grandmother gave me a ring made of pure gold.|할머니가 순금으로 만든 반지를 주셨어요.
-rare|It's rare to see snow here in April.|이곳에서 4월에 눈을 보기는 드물어요.
 extinct|When did this animal become extinct?|이 동물은 언제 멸종했나요?|종이 완전히 사라진 상태는 extinct, 사라질 위험에 처한 상태는 endangered라고 해요.
 poisonous|We learned about poisonous plants in class.|수업 시간에 독이 있는 식물에 대해 배웠어요.
 powerful|Powerful waves shook the little boat.|강한 파도에 작은 배가 흔들렸어요.

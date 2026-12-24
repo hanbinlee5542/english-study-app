@@ -13,6 +13,7 @@ export default `
 문구|play-soccer
 항목|phrase:in-the-lead phrase:take-the-lead phrase:training-session phrase:locker-room
 @취미|야구와 구기 종목
+항목|phrase:table-tennis
 단어|ball glove
 단어|baseball basketball football tennis golf volleyball softball hockey badminton lacrosse rugby handball
 단어|billiards ping-pong cricket=크리켓 squash bat=방망이,타석에_서다 catcher pitcher=투수 pitch=투구,투구하다 coach=코치,지도하다 racket team serve=서브하다,서브
@@ -65,9 +66,17 @@ export default `
 항목|phrase:board-game lesson:club-chess lesson:hobby-board
 
 @음식|카페와 음료
+단어|regular=일반적인
+단어|take=곁들여_마시다 taste=맛,맛이_나다
+항목|lesson:cafe-sweet lesson:cafe-decaf lesson:cafe-cup lesson:cafe-to-go lesson:cafe-iced lesson:cafe-milk lesson:cafe-straw lesson:cafe-wait lesson:cafe-charge lesson:cafe-syrup
+항목|lesson:cafe-table lesson:cafe-name lesson:cafe-sweetness
+단어|refill=리필,다시_채우다 teacup tumbler mocha caramel caffeine thirst tonic quench fizzy
+단어|carbonated nonalcoholic decaffeinated brewery drive-through takeout takeaway sweetener nonfat sugar-free
+단어|low-fat glass=유리잔
+항목|phrase:coffee-to-go phrase:for-here-or-to-go phrase:whipped-cream
 단어|medium
 단어|order=주문하다,주문 cup warm=따뜻한 size small large
-단어|cafe tea americano iced ice latte drink coffee milk mug hot=뜨거운 cold=차가운
+단어|cafe tea americano iced ice latte drink=마시다,음료 coffee milk mug hot=뜨거운 cold=차가운
 단어|juice water=물 soda smoothie straw cappuccino espresso chocolate syrup decaf lemon sugar
 단어|sweet bitter bean roast cream honey vanilla cinnamon pot=주전자 menu tip=팁 mint
 단어|lid
@@ -76,11 +85,22 @@ export default `
 문구|milk-tea fruit-punch hot-cider strawberry-shake
 항목|phrase:hot-chocolate phrase:cold-brew phrase:would-like lesson:food-water lesson:food-cold lesson:food-juice lesson:food-tea lesson:meal-water lesson:meal-tea lesson:meal-juice lesson:meal-ice lesson:meal-bottle
 @음식|식사와 주문
+단어|regular=일반적인 check=계산서
+단어|hold=자리를_잡아_두다 pass=건네다
+항목|phrase:lobster-roll phrase:medium-rare phrase:set-menu
+항목|lesson:order-minutes lesson:order-check lesson:order-reserve lesson:order-sauce lesson:order-split lesson:order-rare lesson:order-except lesson:order-difference lesson:order-late lesson:order-ask
+항목|lesson:order-skip lesson:order-double lesson:order-course
+단어|supper potluck coleslaw porridge macaroni vinaigrette kimchi udon sashimi wasabi
+단어|tempura nacho quesadilla kebab risotto pesto steakhouse deli craving mouthful
+단어|starve eatery bistro combo chowder meatloaf plant-based rare=살짝_익힌 refill=리필,다시_채우다 takeout
+단어|takeaway undercooked overcooked soggy mushy tangy buttery nutty drink=음료 cook=요리사
+항목|phrase:on-the-side phrase:on-the-house phrase:split-the-bill phrase:separate-checks phrase:grab-a-bite phrase:help-yourself-to phrase:order-ahead phrase:dig-in phrase:pay-the-bill phrase:fast-food
+항목|phrase:leave-out phrase:for-here-or-to-go
 단어|order=주문하다,주문 table=탁자 price share=나누다
 단어|menu restaurant meal dinner breakfast lunch bill=계산서 tip=팁 fork spoon plate knife
 단어|chopsticks soup salad bread waiter server=식당_직원 sandwich pizza hamburger burger fries egg=달걀
 단어|fish=생선 chicken=닭고기 rice meat beef pork pasta side=곁들임_요리 potato steak sauce salt
-단어|pepper hungry serve=제공하다 tasty delicious fresh spicy cold=차가운 hot=뜨거운 flavor taste=맛 dish
+단어|pepper=후추,고추 hungry serve=제공하다 tasty delicious fresh spicy cold=차가운 hot=뜨거운,매운 flavor taste=맛,맛이_나다 dish=요리,접시
 단어|course=코스 bowl platter=큰_접시,모둠_요리 snack
 문구|cheese-toast egg-sandwich veggie-wrap tuna-sandwich club-sandwich bagel-spread egg-toast mushroom-omelet breakfast-burrito chicken-salad caesar fruit-bowl
 문구|burger bean-burger chicken-burger pizza-slice pizza-veggie pizza-mushroom hummus fish-taco beef-bowl tofu-bowl mac-cheese spaghetti
@@ -89,14 +109,49 @@ export default `
 항목|phrase:would-like-to phrase:would-like phrase:would-you-like phrase:eat-out phrase:mac-and-cheese phrase:onion-rings phrase:club-sandwich phrase:side-dish phrase:corn-on-the-cob lesson:lobster-order lesson:meal-lunch lesson:meal-breakfast
 항목|lesson:meal-choice lesson:share-order lesson:share-salt lesson:share-dish lesson:food-eggs lesson:food-rice lesson:food-soup
 @음식|빵과 디저트
+단어|bun cupcake frosting caramel pretzel sourdough flatbread sweetener cornstarch sorbet
+단어|icing marshmallow pecan cornbread bran buttery nutty
+항목|phrase:whipped-cream
 단어|cake oven
-단어|bread bakery butter=버터,버터를_바르다 toast bagel cream cookie biscuit chocolate pie jam muffin
+단어|bread bakery butter=버터,버터를_바르다 toast=토스트,빵을_굽다 bagel cream cookie biscuit chocolate pie jam muffin
 단어|croissant tart=타르트 ice vanilla pancake waffle strawberry apple lemon banana sugar honey
-단어|dessert brownie yogurt bake flour cheese sweet roll pudding cinnamon nut slice=얇은_조각,얇게_썰다
+단어|dessert brownie yogurt bake flour cheese sweet roll=롤빵 pudding cinnamon nut slice=얇은_조각,얇게_썰다
 단어|dough batter=묽은_반죽 cheesecake scone pastry syrup
 문구|brownie cheesecake muffin croissant cookie roll pie tart ice-cream dessert-plate carrot-cake lemon-cake
 문구|yogurt scone cheese-toast bagel-spread egg-toast garlic-bread
 항목|lesson:food-bread lesson:life-toast lesson:meal-cookies lesson:share-bread lesson:share-cake
+
+@음식|식재료와 장보기
+단어|bunch=단,송이 can=캔,통조림으로_만들다
+단어|canned peach avocado basil
+항목|phrase:ground-beef phrase:by-weight phrase:in-season
+항목|lesson:market-ripe lesson:market-onions lesson:market-sour lesson:market-sold lesson:market-by-weight lesson:market-ground lesson:market-price lesson:market-carton lesson:market-bunch lesson:market-dozen
+항목|lesson:market-basil lesson:market-half lesson:market-avocados lesson:market-stock lesson:market-label lesson:market-price-tag lesson:market-alternative lesson:market-in-season lesson:market-smell lesson:market-freezer
+항목|lesson:market-heavy lesson:market-pears lesson:market-swap lesson:market-basket
+단어|grocery groceries ingredient market fresh ripe unripe overripe homegrown fruit
+단어|vegetable carrot pear grape tomato mushroom cucumber onion garlic corn
+단어|pepper=후추,고추 lettuce apple potato egg=달걀 cheese salt meat bread chicken=닭고기
+단어|fish=생선 beef pork kale guava papaya pulp flesh trout chickpea
+단어|parmesan mozzarella cheddar anchovy cilantro thyme coriander saffron canola tenderloin
+단어|sirloin salami prawn flounder mackerel sardine mussel oyster scallop clam
+단어|cod herring catfish kelp truffle pecan nectarine cantaloupe mandarin rhubarb
+단어|shallot watercress arugula bran millet buckwheat
+항목|phrase:go-bad
+
+@음식|조리와 주방
+단어|finely clove=마늘_한_쪽 parsley simmer
+항목|phrase:cutting-board phrase:left-over
+항목|lesson:kitchen-soup lesson:kitchen-salt lesson:kitchen-stir lesson:kitchen-plates lesson:kitchen-oven lesson:kitchen-wash lesson:kitchen-heat lesson:kitchen-garlic lesson:kitchen-oil lesson:kitchen-knife
+항목|lesson:kitchen-leave lesson:kitchen-melt lesson:kitchen-taste lesson:kitchen-board lesson:kitchen-bowl lesson:kitchen-dry lesson:kitchen-chill lesson:kitchen-steam lesson:kitchen-waste lesson:kitchen-watched
+항목|lesson:kitchen-timing lesson:kitchen-burnt lesson:kitchen-remember lesson:kitchen-batch
+단어|shave=얇게_저미다 dish=접시 cook=요리하다,익다 kitchen bake toast=빵을_굽다 knife bowl plate pot=냄비 pan
+단어|stir boil=끓이다,끓다,삶다 cut=자르다 slice=얇게_썰다 fridge refrigerator freezer heat=데우다,불 chill=차갑게_식히다 freeze
+단어|melt taste=맛보다,맛이_나다 ingredient recipe raw roast season=양념하다 butter=버터를_바르다 oven stove
+단어|ladle spatula whisk spoon fork chopsticks flour sugar oil salt
+단어|pepper=후추 garlic onion sauce peel=껍질을_벗기다,껍질 grill=그릴에_굽다,그릴 roll=굴리다 glassware cookbook mince
+단어|cornstarch zest carve core=과일의_심 baste refrigerate sizzle tableware grinder goblet
+단어|cork opener undercook overcook overcooked undercooked
+항목|phrase:bottle-opener phrase:room-temperature phrase:go-bad phrase:heat-up phrase:leave-out phrase:bring-the-water-to-a-boil
 
 @여행|공항과 비행
 단어|bag window=창문 aisle
@@ -140,10 +195,11 @@ export default `
 항목|phrase:walking-tour phrase:roller-coaster lesson:trip-view lesson:voyage-camera lesson:voyage-river lesson:tour-guide lesson:tour-walk
 
 @일상|집안일
+항목|phrase:throw-away
 단어|home=집,집으로 house clean=청소하다 floor=바닥 sweep mop=대걸레,물걸레로_닦다 wash laundry vacuum=진공청소기,진공청소기로_청소하다 bathroom bedroom
 단어|trash garbage towel fridge refrigerator chore do fold iron=다림질하다 dirty tidy=정리하다,깔끔한 cloth
-단어|detergent wipe dry=말리다 broom sink=싱크대 table water=물을_주다 dust bed closet shelf organize
-단어|hang=걸다,걸려_있다 bag empty=비우다 recycle recycling bin basket clothes clothesline counter=조리대 cook plate
+단어|detergent wipe dry=말리다 broom sink=싱크대 table=탁자 water=물을_주다 dust bed closet shelf organize
+단어|hang=걸다,걸려_있다 bag empty=비우다 recycle recycling bin basket clothes clothesline counter=조리대 cook=요리하다 plate
 단어|scrub rubbish rug linen soap
 문구|dishes floor table bathroom trash linens flowers bins fold-clothes hang-clothes wash-towels beds
 문구|groceries counter rug hall recycle patio shelves fridge
@@ -221,6 +277,7 @@ export default `
 문구|mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc
 항목|phrase:in-pairs phrase:high-school phrase:look-for lesson:school-box lesson:school-crayon lesson:school-class lesson:campus-partner lesson:campus-hall lesson:campus-notice lesson:campus-return lesson:campus-miss
 @학교|수학과 수치
+단어|table=표
 항목|phrase:right-angle phrase:even-number phrase:odd-number phrase:square-root
 단어|kilogram oval odd=홀수의 protractor remainder arithmetic perimeter hexagon pentagon semicircle
 단어|conversion billion trillion clockwise counterclockwise statistician divisor quotient numerator denominator
@@ -283,6 +340,7 @@ export default `
 문구|work-schedule work-hall work-arrange work-display work-copies work-priority
 항목|phrase:in-advance phrase:point-out phrase:kickoff-meeting phrase:follow-up-meeting phrase:take-questions phrase:time-slot phrase:walk-me-through lesson:work-revisit lesson:work-approval lesson:work-delays
 @직장|문서와 이메일
+단어|table=표
 단어|notice=통지
 단어|email send reply=답장,답장하다 contact=연락하다 document file=파일 attach attachment=첨부_파일 write message copy=사본 print
 단어|signature sign=서명하다 desk address=주소 confirm review=검토하다 report=보고서 summary draft=초안을_작성하다,초안 contract=계약 detail=세부_사항 form=양식
@@ -328,7 +386,7 @@ export default `
 단어|headache cold=감기 fever cough=기침,기침하다 pain symptom sore injury doctor nurse hospital clinic
 단어|medicine patient=환자 pharmacy drug prescription appointment sick earache toothache stomachache bruise dizzy
 단어|tired itch blister allergy rash infection fatigue cramp swelling vomit nausea flu
-단어|runny chill shot=주사 medical treatment operation=수술 emergency=응급_상황,위급_상황 bandage dentist heal recover
+단어|runny chill=오한 shot=주사 medical treatment operation=수술 emergency=응급_상황,위급_상황 bandage dentist heal recover
 문구|symptom-headache symptom-cold symptom-cough symptom-fever symptom-ear symptom-tooth symptom-mouth symptom-stomach symptom-nose symptom-runny symptom-bruises symptom-blister
 문구|symptom-red symptom-neck symptom-cramp symptom-chill symptom-heartburn symptom-back symptom-fatigue symptom-voice symptom-dizzy symptom-ring city-clinic
 항목|phrase:dry-cough lesson:well-fatigue lesson:well-ward lesson:well-pharmacy lesson:well-discomfort lesson:well-rest lesson:well-record
@@ -343,8 +401,10 @@ export default `
 항목|phrase:get-some-exercise phrase:warm-up phrase:cool-down phrase:in-shape phrase:take-a-deep-breath lesson:how-often-run lesson:home-exercise lesson:well-stamina lesson:well-rehab lesson:well-endurance lesson:well-track lesson:health-training
 항목|lesson:health-slow
 @건강|수면과 식습관
+단어|sodium calcium cholesterol supplement plant-based low-fat sugar-free nonfat caffeine craving
+항목|phrase:cut-down-on
 단어|sleep wake bed bedtime nap breakfast meal fruit vegetable water=물 sugar salt
-단어|healthy diet snack drink tea milk coffee lunch dinner tired habit energy=에너지
+단어|healthy diet snack drink=마시다,음료 tea milk coffee lunch dinner tired habit energy=에너지
 단어|late=늦게 early=일찍 rest=쉬다 routine enough insomnia stress relax calorie nutrition protein
 문구|habit-water habit-fruit habit-breakfast habit-early habit-sleep habit-cook habit-slow habit-rest habit-sugar habit-screen habit-wind habit-tea
 문구|habit-late habit-teeth habit-lights
@@ -427,7 +487,7 @@ export default `
 문구|shop-dryer shop-speaker shop-tablet shop-keyboard shop-machine shop-rice shop-air shop-printer
 항목|phrase:in-stock phrase:out-of-stock phrase:on-sale phrase:credit-card
 @쇼핑|가구와 생활용품
-단어|chair=의자 table bed shelf desk pillow blanket sofa mirror drawer bookshelf lamp
+단어|chair=의자 table=탁자 bed shelf desk pillow blanket sofa mirror drawer bookshelf lamp
 단어|clock rug basket box bottle mug cup bowl pan plate pot=냄비 towel
 단어|photo frame=액자 candle vase furniture cabinet bench dresser stool album
 문구|shop-cup shop-mug shop-lunch shop-bottle shop-case shop-plate shop-cushion shop-blanket shop-towel shop-frame shop-mat shop-basket
@@ -435,6 +495,7 @@ export default `
 문구|shop-cabinet shop-stool shop-bench
 항목|phrase:in-stock phrase:out-of-stock phrase:gift-receipt
 @쇼핑|매장과 결제
+단어|deal=가격_조건 regular=일반적인
 단어|shop
 단어|store=상점 buy sell sale=판매,할인_판매 price pay=지불하다 money cash wallet market customer order=주문
 단어|gift cashier credit=신용 card change=거스름돈 receipt return=반품하다 exchange=교환하다 refund=환불,환불하다 stock=재고 discount delivery
@@ -445,6 +506,7 @@ export default `
 항목|phrase:for-free phrase:in-stock phrase:out-of-stock phrase:on-sale phrase:credit-card phrase:gift-card phrase:gift-receipt phrase:flea-market phrase:department-store lesson:shopping-cheaper lesson:shopping-price lesson:shopping-stock
 
 @사회|직업과 역할
+단어|cook=요리사
 단어|job=직업,일자리 teacher doctor nurse farmer artist singer driver baker pilot firefighter dentist
 단어|police writer actor musician mechanic vet librarian reporter scientist photographer carpenter chef
 단어|coach=코치 engineer guide=안내원 builder plumber designer pharmacist translator worker lawyer judge=판사 architect

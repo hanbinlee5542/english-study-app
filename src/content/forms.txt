@@ -685,3 +685,42 @@ thousand thousands
 million millions
 billion billions
 trillion trillions
+@noun
+refill refills
+craving cravings
+chickpea chickpeas
+mandarin mandarins
+shallot shallots
+pecan pecans
+oyster oysters
+clam clams
+sardine sardines
+anchovy anchovies
+scallop scallops
+mussel mussels
+prawn prawns
+nacho nachos
+trout
+cod
+catfish
+mackerel
+kelp
+glassware
+tableware
+dish:접시 dishes
+dish:요리 dishes
+chill chills
+cook cooks
+drink drinks
+roll:롤빵 rolls
+toast:건배 toasts
+table:탁자 tables
+table:표 tables
+@degree
+soggy soggier soggiest
+mushy mushier mushiest
+nutty nuttier nuttiest
+tangy tangier tangiest
+fizzy fizzier fizziest
+@verb
+can cans canned canning

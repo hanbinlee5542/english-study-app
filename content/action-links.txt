@@ -51,3 +51,4 @@
 재설정하다|device-reset
 걷다|land-forest land-lake habit-park
 그리다|study-graph study-sketch art-portrait art-comic
+요리하다|habit-cook

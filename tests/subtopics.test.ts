@@ -95,3 +95,17 @@ it('L04, L05, R01 keeps the selected sense for endless practice after changing p
  const result=plan({pool,types:config.types,size:10,ratio:100,grade:2,meta:p.meta,progress:buildProgress(p.attempts),scope:config})
  expect(result.rows.find(r=>r.item.id===item.id)?.item.ko).toBe('슛')
 })
+it('L04, C01 keeps grocery and kitchen words and sentences available at every length',()=>{
+ const meal=(topic:string,level:number,types:Config['types'])=>filterItems(baseItems,{...initialConfig,topic:'음식/'+topic,level,types})
+ for(const topic of ['식재료와 장보기','조리와 주방','식사와 주문','카페와 음료']){
+  expect(meal(topic,1,['meaning']).length,topic).toBeGreaterThanOrEqual(10)
+  for(let level=2;level<=8;level++)expect(meal(topic,level,[level===2?'meaning':'write']).length,topic+' '+level).toBeGreaterThanOrEqual(2)
+ }
+ const senses=(term:string,topic:string)=>matchingSenses(index.get('base-'+term)!,{grade:null,topic},'').map(s=>s.ko)
+ expect(senses('pass','음식/식사와 주문')).toEqual(['건네다'])
+ expect(senses('pass','취미/축구')).not.toContain('건네다')
+ expect(senses('table','학교/수학과 수치')).toEqual(['표'])
+ expect(senses('table','음식/식사와 주문')).toEqual(['탁자'])
+ expect(senses('chill','음식/조리와 주방')).toEqual(['차갑게 식히다'])
+ expect(senses('chill','건강/증상과 진료')).toEqual(['오한'])
+})

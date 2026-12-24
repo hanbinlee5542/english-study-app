@@ -1,0 +1,931 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.4",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "market-ripe",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "Are these ripe?",
+      "ko": "이것들은 잘 익었나요?",
+      "grammar": "지시 표현",
+      "tip": "가까이 있는 과일 여러 개를 가리키며 물을 때는 Are these로 시작해요.",
+      "alt": [
+        "Are these ripe yet?"
+      ]
+    },
+    {
+      "id": "market-onions",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "We need two onions.",
+      "ko": "양파 두 개가 필요해요.",
+      "grammar": "수량 표현",
+      "tip": "양파를 통째로 셀 때는 two 뒤에 복수형 onions를 써요.",
+      "alt": [
+        "We need a couple of onions."
+      ]
+    },
+    {
+      "id": "market-sour",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "The grapes taste sour.",
+      "ko": "포도가 셔요.",
+      "grammar": "형용사",
+      "tip": "맛을 나타내는 taste 다음에 형용사 sour를 써서 어떤 맛인지 설명해요.",
+      "alt": [
+        "These grapes are sour."
+      ]
+    },
+    {
+      "id": "market-sold",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "Do you sell eggs?",
+      "ko": "달걀도 파시나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "가게에서 물건을 취급하는지 물을 때 Do you sell 뒤에 품목을 붙여요.",
+      "alt": [
+        "Do you have eggs?"
+      ]
+    },
+    {
+      "id": "market-by-weight",
+      "topic": "음식",
+      "level": 4,
+      "grade": 2,
+      "en": "Are these apples sold by weight?",
+      "ko": "이 사과는 무게를 달아 파나요?",
+      "grammar": "수동태",
+      "tip": "사과가 어떻게 판매되는지 물어볼 때 Are와 sold를 써요. by weight는 무게에 따라 값을 매긴다는 뜻이에요.",
+      "alt": [
+        "Do you sell these apples by weight?"
+      ]
+    },
+    {
+      "id": "market-ground",
+      "topic": "음식",
+      "level": 4,
+      "grade": 2,
+      "en": "Where can I find ground beef?",
+      "ko": "다진 소고기는 어디에 있나요?",
+      "grammar": "의문문",
+      "tip": "Where can I find 뒤에 찾는 물건을 넣어요. 고기를 갈았다는 뜻으로 ground를 써요.",
+      "alt": [
+        "Where do you keep the ground beef?",
+        "Where is the ground beef?"
+      ]
+    },
+    {
+      "id": "market-price",
+      "topic": "음식",
+      "level": 4,
+      "grade": 1,
+      "en": "How much are these peaches per pound?",
+      "ko": "이 복숭아는 1파운드에 얼마인가요?",
+      "grammar": "전치사",
+      "tip": "무게 한 단위당 가격을 물을 때 단위 앞에 per를 넣어요.",
+      "alt": [
+        "How much do these peaches cost per pound?",
+        "How much are these peaches a pound?"
+      ]
+    },
+    {
+      "id": "market-carton",
+      "topic": "음식",
+      "level": 4,
+      "grade": 1,
+      "en": "Let's buy a carton of milk.",
+      "ko": "우유 한 팩 사자.",
+      "grammar": "셀 수 없는 명사",
+      "tip": "우유를 담은 용기를 세면 a carton of milk라고 해요. 두 팩은 two cartons of milk예요.",
+      "alt": [
+        "Let's get a carton of milk."
+      ]
+    },
+    {
+      "id": "market-bunch",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "Could I get a bunch of green onions?",
+      "ko": "쪽파 한 단 주시겠어요?",
+      "grammar": "수량 표현",
+      "tip": "가늘고 긴 채소를 한데 묶은 단위는 a bunch of로 표현해요.",
+      "alt": [
+        "Could I have a bunch of green onions?",
+        "Can I get a bunch of green onions?"
+      ]
+    },
+    {
+      "id": "market-dozen",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "I'll take half a dozen of those eggs.",
+      "ko": "저 달걀 중 여섯 개만 살게요.",
+      "grammar": "수량 표현",
+      "tip": "dozen은 열두 개를 뜻해요. half a dozen of those eggs는 저 달걀들 중 여섯 개예요.",
+      "alt": [
+        "I'll take six of those eggs.",
+        "I'd like half a dozen of those eggs."
+      ]
+    },
+    {
+      "id": "market-basil",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "Do you have fresh basil instead of dried basil?",
+      "ko": "말린 바질 말고 생바질 있나요?",
+      "grammar": "대안을 나타내는 표현",
+      "tip": "instead of 뒤에는 이번에 선택하지 않는 재료가 와요. dried는 수분을 제거한 상태예요.",
+      "alt": [
+        "Do you have fresh basil rather than dried basil?"
+      ]
+    },
+    {
+      "id": "market-half",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "Could you cut this melon in half for me?",
+      "ko": "이 멜론을 반으로 잘라 주시겠어요?",
+      "grammar": "정중한 부탁",
+      "tip": "cut 뒤에 대상을 놓고 in half를 붙이면 두 쪽으로 나눠 달라는 뜻이에요.",
+      "alt": [
+        "Could you cut this melon in half?",
+        "Can you cut this melon in half for me?"
+      ]
+    },
+    {
+      "id": "market-avocados",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "Which of these avocados will be ripe by Friday?",
+      "ko": "이 아보카도 중 금요일까지 익을 건 어느 것인가요?",
+      "grammar": "미래 표현",
+      "tip": "어떤 것이 금요일까지 익어 있을지 물을 때 will be ripe by Friday라고 해요.",
+      "alt": [
+        "Which of these avocados will be ripe by this Friday?"
+      ]
+    },
+    {
+      "id": "market-stock",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "Could you check whether you have any more salmon in the back?",
+      "ko": "뒤쪽에 연어가 더 있는지 확인해 주시겠어요?",
+      "grammar": "의문사 없는 간접의문문",
+      "tip": "여분의 재고가 있는지 물을 때 check whether 뒤에 주어와 동사를 차례로 놓아요.",
+      "alt": [
+        "Could you see if there's any more salmon in the back?",
+        "Could you check if you have any more salmon in the back?"
+      ]
+    },
+    {
+      "id": "market-label",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "I always read the label before I buy a new sauce.",
+      "ko": "저는 처음 사는 소스는 늘 라벨을 먼저 읽어 봐요.",
+      "grammar": "시간 부사절",
+      "tip": "before 뒤에 구매하는 일을 넣어 라벨을 확인하는 시점을 알려 줘요.",
+      "alt": [
+        "I always check the label before buying a new sauce."
+      ]
+    },
+    {
+      "id": "market-price-tag",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "The price on the shelf is lower than the price on my receipt.",
+      "ko": "진열대에 적힌 가격이 제 영수증에 찍힌 가격보다 낮아요.",
+      "grammar": "비교급과 최상급",
+      "tip": "가격을 비교할 때는 lower than을 써요. on the shelf와 on my receipt로 두 가격을 구분해요.",
+      "alt": [
+        "The price on the shelf is lower than the one on my receipt.",
+        "The shelf price is lower than the price on my receipt."
+      ]
+    },
+    {
+      "id": "market-alternative",
+      "topic": "음식",
+      "level": 7,
+      "grade": 3,
+      "en": "If you can't find fresh tomatoes, a can of tomatoes will work just as well in this recipe.",
+      "ko": "생토마토가 없으면 이 요리에는 토마토 통조림을 써도 똑같이 잘 돼요.",
+      "grammar": "조건문",
+      "tip": "재료를 구하지 못할 경우를 if로 시작해요. work just as well은 똑같이 잘된다는 뜻이에요.",
+      "alt": [
+        "If you can't find fresh tomatoes, canned tomatoes will work just as well in this recipe."
+      ],
+      "chunks": [
+        [
+          "If you can't find fresh tomatoes,",
+          "생토마토를 구할 수 없다면"
+        ],
+        [
+          "a can of tomatoes",
+          "토마토 통조림 한 캔이"
+        ],
+        [
+          "will work just as well",
+          "똑같이 잘 맞을 것이다"
+        ],
+        [
+          "in this recipe.",
+          "이 조리법에"
+        ]
+      ]
+    },
+    {
+      "id": "market-in-season",
+      "topic": "음식",
+      "level": 7,
+      "grade": 3,
+      "en": "I asked the farmer which vegetables were in season and how long they would stay fresh.",
+      "ko": "농부에게 어떤 채소가 제철이고 얼마나 오래 신선하게 보관할 수 있는지 물어봤어요.",
+      "grammar": "간접의문문",
+      "tip": "asked 뒤에 궁금한 두 가지를 and로 이어요. how long 뒤에서 주어 they가 would보다 먼저 와요.",
+      "alt": [
+        "I asked the farmer which vegetables were in season and how long they would keep."
+      ],
+      "chunks": [
+        [
+          "I asked the farmer",
+          "나는 농부에게 물었다"
+        ],
+        [
+          "which vegetables were in season",
+          "어떤 채소가 제철인지"
+        ],
+        [
+          "and how long",
+          "그리고 얼마나 오래"
+        ],
+        [
+          "they would stay fresh.",
+          "그 채소들이 신선할지"
+        ]
+      ]
+    },
+    {
+      "id": "market-smell",
+      "topic": "음식",
+      "level": 7,
+      "grade": 4,
+      "en": "Although the two melons looked almost identical, only one of them had a sweet smell.",
+      "ko": "멜론 두 개가 거의 똑같아 보였지만 달콤한 향이 나는 건 하나뿐이었어요.",
+      "grammar": "양보절",
+      "tip": "Although로 겉모습이 비슷했다는 점을 먼저 말한 뒤 향의 차이를 알려 줘요.",
+      "alt": [
+        "The two melons looked nearly identical, but only one of them smelled sweet."
+      ],
+      "chunks": [
+        [
+          "Although the two melons looked almost identical,",
+          "두 멜론은 거의 똑같아 보였지만"
+        ],
+        [
+          "only one of them",
+          "그중 단 하나만"
+        ],
+        [
+          "had a sweet smell.",
+          "달콤한 향이 났다"
+        ]
+      ]
+    },
+    {
+      "id": "market-freezer",
+      "topic": "음식",
+      "level": 7,
+      "grade": 4,
+      "en": "I'd rather buy frozen berries than pay twice as much for fresh ones in the middle of winter.",
+      "ko": "한겨울에 생베리를 두 배 가격에 사느니 냉동 베리를 사겠어요.",
+      "grammar": "선호 표현",
+      "tip": "would rather와 than 뒤에 각각 동사원형 buy와 pay를 써서 두 선택을 비교해요.",
+      "alt": [
+        "I would rather buy frozen berries than pay twice as much for fresh berries in the middle of winter."
+      ],
+      "chunks": [
+        [
+          "I'd rather buy frozen berries",
+          "나는 차라리 냉동 베리를 사겠다"
+        ],
+        [
+          "than pay twice as much",
+          "두 배를 내는 것보다"
+        ],
+        [
+          "for fresh ones",
+          "생베리를 사는 데"
+        ],
+        [
+          "in the middle of winter.",
+          "한겨울에"
+        ]
+      ]
+    },
+    {
+      "id": "market-heavy",
+      "topic": "음식",
+      "level": 8,
+      "grade": 4,
+      "en": "By the time I realized how heavy the bags were, I had already turned down the cashier's offer to help me carry them.",
+      "ko": "장바구니들이 얼마나 무거운지 깨달았을 때는 이미 계산원이 들어 주겠다는 제안을 거절한 뒤였어요.",
+      "grammar": "과거완료",
+      "tip": "무게를 알아차리기 전에 거절한 일이 먼저 끝나서 had already turned down을 써요.",
+      "alt": [
+        "By the time I noticed how heavy the bags were, I had already refused the cashier's offer to help me carry them."
+      ],
+      "chunks": [
+        [
+          "By the time I realized",
+          "내가 알게 되었을 무렵에는"
+        ],
+        [
+          "how heavy the bags were,",
+          "가방들이 얼마나 무거운지"
+        ],
+        [
+          "I had already turned down",
+          "나는 이미 거절한 뒤였다"
+        ],
+        [
+          "the cashier's offer",
+          "계산원의 제안을"
+        ],
+        [
+          "to help me carry them.",
+          "운반을 도와주겠다는"
+        ]
+      ]
+    },
+    {
+      "id": "market-pears",
+      "topic": "음식",
+      "level": 8,
+      "grade": 4,
+      "en": "The woman who sold me the pears suggested leaving them on the counter for another day or two before putting them in the fridge.",
+      "ko": "배를 파신 분은 냉장고에 넣기 전에 하루 이틀 더 조리대에 두라고 권했어요.",
+      "grammar": "동명사",
+      "tip": "어떤 행동을 제안할 때 suggest 다음에 leaving처럼 동명사를 써요. another day or two는 하루 이틀 더라는 뜻이에요.",
+      "alt": [
+        "The woman who sold me the pears suggested that I leave them on the counter for another day or two before refrigerating them."
+      ],
+      "chunks": [
+        [
+          "The woman who sold me the pears",
+          "나에게 배를 판 여성은"
+        ],
+        [
+          "suggested leaving them on the counter",
+          "조리대에 두라고 권했다"
+        ],
+        [
+          "for another day or two",
+          "하루 이틀 더"
+        ],
+        [
+          "before putting them in the fridge.",
+          "냉장고에 넣기 전에"
+        ]
+      ]
+    },
+    {
+      "id": "market-swap",
+      "topic": "음식",
+      "level": 8,
+      "grade": 5,
+      "en": "Had I known that the little shop around the corner sold fresh herbs, I wouldn't have driven across town just to buy some basil.",
+      "ko": "모퉁이를 돌면 있는 작은 가게에서 생허브를 파는 줄 알았다면 바질을 사려고 시내를 가로질러 운전하지 않았을 거예요.",
+      "grammar": "가정법 도치",
+      "tip": "Had I known은 If I had known과 같은 뜻이에요. 과거의 선택이 달라졌을 가능성을 나타내요.",
+      "alt": [
+        "If I had known the little shop around the corner sold fresh herbs, I wouldn't have driven across town just to buy basil."
+      ],
+      "chunks": [
+        [
+          "Had I known",
+          "내가 알았더라면"
+        ],
+        [
+          "that the little shop around the corner",
+          "모퉁이를 돌면 있는 작은 가게에서"
+        ],
+        [
+          "sold fresh herbs,",
+          "생허브를 판다는 걸"
+        ],
+        [
+          "I wouldn't have driven across town",
+          "시내를 가로질러 차를 몰지 않았을 것이다"
+        ],
+        [
+          "just to buy some basil.",
+          "바질을 조금 사려고"
+        ]
+      ]
+    },
+    {
+      "id": "market-basket",
+      "topic": "음식",
+      "level": 8,
+      "grade": 5,
+      "en": "It wasn't until I compared the price per kilogram that I realized the smaller bag of rice was actually the better deal.",
+      "ko": "1kg당 가격을 비교해 보고서야 작은 쌀 포대가 오히려 더 이득이라는 걸 알았어요.",
+      "grammar": "시간 부사절",
+      "tip": "It wasn't until 뒤에 계기가 된 일을 넣고 that 뒤에 그제야 알게 된 사실을 이어 말해요.",
+      "alt": [
+        "Only when I compared the price per kilogram did I realize that the smaller bag of rice was actually the better deal."
+      ],
+      "chunks": [
+        [
+          "It wasn't until I compared the price per kilogram",
+          "내가 킬로그램당 가격을 비교하고서야"
+        ],
+        [
+          "that I realized",
+          "나는 깨달았다"
+        ],
+        [
+          "the smaller bag of rice",
+          "작은 쌀 포대가"
+        ],
+        [
+          "was actually the better deal.",
+          "실제로 더 이득이었다는 것을"
+        ]
+      ]
+    },
+    {
+      "id": "kitchen-soup",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "The soup smells good.",
+      "ko": "수프 냄새가 좋아요.",
+      "grammar": "형용사",
+      "tip": "smell 뒤에 good 같은 형용사를 붙이면 어떤 냄새가 나는지 표현할 수 있어요.",
+      "alt": [
+        "This soup smells good.",
+        "The soup smells great."
+      ]
+    },
+    {
+      "id": "kitchen-salt",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "Please pass the salt.",
+      "ko": "소금 좀 건네주세요.",
+      "grammar": "명령문",
+      "tip": "동사 pass로 시작하는 부탁에 please를 더하면 말투가 부드러워져요.",
+      "alt": [
+        "Pass the salt, please.",
+        "Please pass me the salt."
+      ]
+    },
+    {
+      "id": "kitchen-stir",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "Stir the sauce slowly.",
+      "ko": "소스를 천천히 저으세요.",
+      "grammar": "부사",
+      "tip": "소스를 젓는 방법을 알려 주려면 동작 뒤에 slowly를 붙여요.",
+      "alt": [
+        "Slowly stir the sauce."
+      ]
+    },
+    {
+      "id": "kitchen-plates",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "Where are the plates?",
+      "ko": "접시는 어디 있어요?",
+      "grammar": "의문문",
+      "tip": "여러 접시의 위치를 물을 때는 Where are로 시작해요.",
+      "alt": [
+        "Where do you keep the plates?"
+      ]
+    },
+    {
+      "id": "kitchen-oven",
+      "topic": "음식",
+      "level": 4,
+      "grade": 1,
+      "en": "The bread is in the oven.",
+      "ko": "빵이 오븐 안에 있어요.",
+      "grammar": "위치를 나타내는 전치사",
+      "tip": "오븐 안처럼 둘러싸인 공간을 말할 때는 in을 써요.",
+      "alt": [
+        "The bread's in the oven."
+      ]
+    },
+    {
+      "id": "kitchen-wash",
+      "topic": "음식",
+      "level": 4,
+      "grade": 1,
+      "en": "Could you wash these carrots for me?",
+      "ko": "이 당근들 좀 씻어 줄래요?",
+      "grammar": "정중한 부탁",
+      "tip": "Could you 뒤에 동사원형 wash를 써요. for me는 자신을 위해 부탁한다는 뜻을 더해요.",
+      "alt": [
+        "Can you wash these carrots for me?",
+        "Would you wash these carrots for me?"
+      ]
+    },
+    {
+      "id": "kitchen-heat",
+      "topic": "음식",
+      "level": 4,
+      "grade": 2,
+      "en": "Please heat the soup up.",
+      "ko": "수프 좀 데워 주세요.",
+      "grammar": "구동사",
+      "tip": "heat up 사이에 the soup을 넣을 수 있어요. 대명사로 받으면 heat it up이라고 해요.",
+      "alt": [
+        "Please heat up the soup.",
+        "Heat the soup up, please."
+      ]
+    },
+    {
+      "id": "kitchen-garlic",
+      "topic": "음식",
+      "level": 4,
+      "grade": 2,
+      "en": "Mince two cloves of garlic.",
+      "ko": "마늘 두 쪽을 다지세요.",
+      "grammar": "수량 표현",
+      "tip": "마늘 한 쪽은 a clove of garlic, 두 쪽은 two cloves of garlic이에요.",
+      "alt": [
+        "Chop two cloves of garlic very finely."
+      ]
+    },
+    {
+      "id": "kitchen-oil",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "Add a little oil to the pan.",
+      "ko": "팬에 기름을 조금 넣으세요.",
+      "grammar": "셀 수 없는 명사",
+      "tip": "기름처럼 그대로는 세기 어려운 재료가 조금 필요하면 a little을 써요.",
+      "alt": [
+        "Pour a little oil into the pan."
+      ]
+    },
+    {
+      "id": "kitchen-knife",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "Use a sharp knife to slice the tomatoes.",
+      "ko": "잘 드는 칼로 토마토를 얇게 썰어 주세요.",
+      "grammar": "부정사",
+      "tip": "to slice가 칼을 사용하는 목적을 알려 줘요. sharp는 날이 잘 든 상태예요.",
+      "alt": [
+        "Slice the tomatoes with a sharp knife."
+      ]
+    },
+    {
+      "id": "kitchen-leave",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "You can leave the sugar out if you like.",
+      "ko": "원하시면 설탕은 빼셔도 돼요.",
+      "grammar": "구동사",
+      "tip": "leave out은 재료를 넣지 않는다는 뜻이에요. 명사 the sugar는 가운데에도 올 수 있어요.",
+      "alt": [
+        "You can leave out the sugar if you like.",
+        "You can skip the sugar if you want."
+      ]
+    },
+    {
+      "id": "kitchen-melt",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "Wait until the butter has completely melted.",
+      "ko": "버터가 완전히 녹을 때까지 기다리세요.",
+      "grammar": "시간 부사절",
+      "tip": "until 뒤에 has melted를 써서 녹는 일이 끝나는 시점을 강조해요.",
+      "alt": [
+        "Wait until the butter melts completely.",
+        "Wait for the butter to melt completely."
+      ]
+    },
+    {
+      "id": "kitchen-taste",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "Taste the sauce before you add any more salt.",
+      "ko": "소금을 더 넣기 전에 소스 맛을 보세요.",
+      "grammar": "시간 부사절",
+      "tip": "먼저 할 일을 말하고 before 뒤에 나중에 할 일을 붙여요. any more는 추가할 소금의 양을 가리켜요.",
+      "alt": [
+        "Taste the sauce before adding more salt."
+      ]
+    },
+    {
+      "id": "kitchen-board",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "While I wash the lettuce, could you get the cutting board?",
+      "ko": "제가 상추를 씻는 동안 도마를 가져다 주실래요?",
+      "grammar": "시간 부사절",
+      "tip": "두 사람이 동시에 할 일을 말할 때 while 뒤에 한쪽의 일을 먼저 넣어요.",
+      "alt": [
+        "Could you get the cutting board while I wash the lettuce?"
+      ]
+    },
+    {
+      "id": "kitchen-bowl",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "We need a bowl large enough to hold all the dough.",
+      "ko": "반죽이 다 들어갈 만큼 큰 그릇이 필요해요.",
+      "grammar": "정도와 결과",
+      "tip": "large 뒤의 enough가 크기가 충분하다는 뜻을 더해요. to hold 뒤에는 담을 것을 써요.",
+      "alt": [
+        "We need a bowl big enough for all the dough.",
+        "We need a bowl big enough to hold all the dough."
+      ]
+    },
+    {
+      "id": "kitchen-dry",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "If the rice looks dry, add another spoonful of water.",
+      "ko": "밥이 말라 보이면 물을 한 숟갈 더 넣으세요.",
+      "grammar": "조건문",
+      "tip": "if로 조건을 말한 뒤 동사원형 add로 할 일을 알려 줘요. another spoonful은 한 숟갈 더예요.",
+      "alt": [
+        "Add one more spoonful of water if the rice looks dry."
+      ]
+    },
+    {
+      "id": "kitchen-chill",
+      "topic": "음식",
+      "level": 7,
+      "grade": 3,
+      "en": "Once the dough is ready, cover the bowl and chill it for at least an hour.",
+      "ko": "반죽이 준비되면 그릇을 덮고 적어도 한 시간은 냉장하세요.",
+      "grammar": "시간 부사절",
+      "tip": "Once로 다음 단계로 넘어갈 시점을 알려 줘요. at least는 필요한 최소 시간을 나타내요.",
+      "alt": [
+        "When the dough is ready, cover the bowl and refrigerate it for at least an hour."
+      ],
+      "chunks": [
+        [
+          "Once the dough is ready,",
+          "반죽이 준비되면"
+        ],
+        [
+          "cover the bowl",
+          "그릇을 덮으세요"
+        ],
+        [
+          "and chill it",
+          "그리고 차갑게 식히세요"
+        ],
+        [
+          "for at least an hour.",
+          "적어도 한 시간 동안"
+        ]
+      ]
+    },
+    {
+      "id": "kitchen-steam",
+      "topic": "음식",
+      "level": 7,
+      "grade": 3,
+      "en": "I put a lid on the pot so that the vegetables would cook in their own steam.",
+      "ko": "채소에서 나온 수증기로 채소를 익히려고 냄비에 뚜껑을 덮었어요.",
+      "grammar": "목적을 나타내는 so that",
+      "tip": "so that 뒤에 뚜껑을 덮은 목적을 써요. 과거에 의도했던 결과라 would cook을 썼어요.",
+      "alt": [
+        "I covered the pot so the vegetables would cook in their own steam."
+      ],
+      "chunks": [
+        [
+          "I put a lid on the pot",
+          "나는 냄비에 뚜껑을 덮었다"
+        ],
+        [
+          "so that the vegetables",
+          "채소가"
+        ],
+        [
+          "would cook in their own steam.",
+          "자체 수증기로 익도록"
+        ]
+      ]
+    },
+    {
+      "id": "kitchen-waste",
+      "topic": "음식",
+      "level": 7,
+      "grade": 4,
+      "en": "Instead of throwing away the bread that was left over from dinner, I used it to make soup.",
+      "ko": "저녁에 남은 빵을 버리는 대신 수프를 만드는 데 썼어요.",
+      "grammar": "관계절",
+      "tip": "that was left over from dinner가 어떤 빵을 말하는지 알려 줘요. 전치사 of 뒤에는 throwing을 써요.",
+      "alt": [
+        "I used the bread left over from dinner to make soup instead of throwing it away."
+      ],
+      "chunks": [
+        [
+          "Instead of throwing away the bread",
+          "빵을 버리는 대신"
+        ],
+        [
+          "that was left over from dinner,",
+          "저녁 식사에서 남은"
+        ],
+        [
+          "I used it to make soup.",
+          "나는 그것으로 수프를 만들었다"
+        ]
+      ]
+    },
+    {
+      "id": "kitchen-watched",
+      "topic": "음식",
+      "level": 7,
+      "grade": 4,
+      "en": "The longer I watched my grandmother cook, the more I understood why she rarely used a recipe.",
+      "ko": "할머니가 요리하시는 걸 오래 지켜볼수록 조리법을 거의 안 보시는 이유를 더 잘 이해하게 됐어요.",
+      "grammar": "함께 변하는 두 요소",
+      "tip": "The longer와 the more를 짝지으면 시간이 길어질수록 이해도 깊어졌다는 뜻이에요.",
+      "alt": [
+        "The longer I watched my grandmother cook, the better I understood why she seldom used a recipe."
+      ],
+      "chunks": [
+        [
+          "The longer I watched my grandmother cook,",
+          "할머니가 요리하시는 것을 더 오래 지켜볼수록"
+        ],
+        [
+          "the more I understood",
+          "나는 더 이해했다"
+        ],
+        [
+          "why she rarely used a recipe.",
+          "할머니가 왜 조리법을 거의 안 보시는지"
+        ]
+      ]
+    },
+    {
+      "id": "kitchen-timing",
+      "topic": "음식",
+      "level": 8,
+      "grade": 4,
+      "en": "By the time the guests arrive, the bread will have cooled enough for us to slice it without making a mess.",
+      "ko": "손님들이 도착할 때쯤이면 빵이 충분히 식어서 주변을 어지르지 않고 자를 수 있을 거예요.",
+      "grammar": "미래완료",
+      "tip": "미래의 기준 시점까지 빵이 식어 있을 것을 말해요. by the time 뒤에는 현재형 arrive를 써요.",
+      "alt": [
+        "By the time our guests arrive, the bread will have cooled enough for us to cut it without making a mess."
+      ],
+      "chunks": [
+        [
+          "By the time the guests arrive,",
+          "손님들이 도착할 때쯤이면"
+        ],
+        [
+          "the bread will have cooled enough",
+          "빵은 충분히 식어 있을 것이다"
+        ],
+        [
+          "for us to slice it",
+          "우리가 빵을 자를 수 있을 만큼"
+        ],
+        [
+          "without making a mess.",
+          "주변을 어지르지 않고"
+        ]
+      ]
+    },
+    {
+      "id": "kitchen-burnt",
+      "topic": "음식",
+      "level": 8,
+      "grade": 4,
+      "en": "I didn't notice that the heat was still on until I smelled the onions burning at the bottom of the pan.",
+      "ko": "팬 바닥에서 양파가 타는 냄새가 나고서야 불이 아직 켜져 있다는 걸 알았어요.",
+      "grammar": "시간 부사절",
+      "tip": "didn't notice와 until로 언제 알아차렸는지 말해요. smelled the onions burning은 양파가 타는 냄새를 맡았다는 뜻이에요.",
+      "alt": [
+        "It wasn't until I smelled the onions burning at the bottom of the pan that I realized the heat was still on."
+      ],
+      "chunks": [
+        [
+          "I didn't notice",
+          "나는 알아차리지 못했다"
+        ],
+        [
+          "that the heat was still on",
+          "불이 아직 켜져 있다는 걸"
+        ],
+        [
+          "until I smelled the onions burning",
+          "양파 타는 냄새를 맡을 때까지"
+        ],
+        [
+          "at the bottom of the pan.",
+          "팬 바닥에서"
+        ]
+      ]
+    },
+    {
+      "id": "kitchen-remember",
+      "topic": "음식",
+      "level": 8,
+      "grade": 5,
+      "en": "If I had remembered to take the butter out of the fridge earlier, it would be soft enough to spread on the bread now.",
+      "ko": "아까 버터를 냉장고에서 꺼내 두는 걸 잊지 않았다면 지금쯤 빵에 바를 만큼 부드러울 텐데요.",
+      "grammar": "가정법",
+      "tip": "과거에 하지 않은 일이 지금에 미치는 영향을 말해요. if절은 had remembered, 현재 결과는 would be로 표현해요.",
+      "alt": [
+        "If I hadn't forgotten to take the butter out of the fridge earlier, it would be soft enough to spread on the bread by now."
+      ],
+      "chunks": [
+        [
+          "If I had remembered to take the butter out of the fridge earlier,",
+          "내가 버터를 냉장고에서 미리 꺼내는 것을 기억했더라면"
+        ],
+        [
+          "it would be soft enough",
+          "버터가 충분히 부드러울 텐데"
+        ],
+        [
+          "to spread on the bread",
+          "빵에 바를 수 있을 만큼"
+        ],
+        [
+          "now.",
+          "지금"
+        ]
+      ]
+    },
+    {
+      "id": "kitchen-batch",
+      "topic": "음식",
+      "level": 8,
+      "grade": 5,
+      "en": "What surprised me most was how much sweeter the onions tasted after I had cooked them slowly without adding any sugar.",
+      "ko": "설탕을 전혀 넣지 않고 양파를 천천히 익혔는데 훨씬 더 달아져서 가장 놀랐어요.",
+      "grammar": "명사절",
+      "tip": "What surprised me most 전체가 주어예요. how much sweeter는 맛이 얼마나 더 달아졌는지 강조해요.",
+      "alt": [
+        "What surprised me the most was how much sweeter the onions tasted after I cooked them slowly without any added sugar."
+      ],
+      "chunks": [
+        [
+          "What surprised me most",
+          "나를 가장 놀라게 한 것은"
+        ],
+        [
+          "was how much sweeter the onions tasted",
+          "양파 맛이 얼마나 더 달아졌는가였다"
+        ],
+        [
+          "after I had cooked them slowly",
+          "내가 천천히 익힌 후에"
+        ],
+        [
+          "without adding any sugar.",
+          "설탕을 전혀 넣지 않고"
+        ]
+      ]
+    }
+  ]
+}

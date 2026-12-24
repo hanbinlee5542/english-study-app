@@ -110,3 +110,17 @@ be동사|동사|be
 명사구|표현|elementary_school middle_school question_mark exclamation_point quotation_mark capital_letter final_exam school_supplies right_angle even_number odd_number square_root active_voice
 수동태|표현|passive_voice
 분사구문|표현|past_participle present_participle
+명사구|표현|coffee_to_go separate_checks fast_food whipped_cream bottle_opener room_temperature
+요청 표현|표현|for_here_or_to_go help_yourself_to
+전치사|표현|on_the_side on_the_house
+동사구|표현|split_the_bill grab_a_bite order_ahead pay_the_bill go_bad bring_the_water_to_a_boil
+구동사|표현|dig_in heat_up cut_down_on leave_out
+명사구|표현|ground_beef cutting_board
+전치사|표현|by_weight in_season in_half
+구동사|표현|throw_away
+형용사|표현|left_over
+명사구|표현|table_tennis lobster_roll set_menu
+형용사|표현|medium_rare
+동사구|표현|run_late
+구동사|표현|hold_back
+가능성과 허락|표현|is_it_all_right_if

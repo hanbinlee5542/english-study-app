@@ -4,7 +4,7 @@ lunch sandwich|I packed a sandwich for lunch.|점심으로 먹을 샌드위치�
 dinner pasta|We're making pasta for dinner.|저녁으로 파스타를 만들고 있어요.
 meal delicious|Thank you for the delicious meal.|맛있는 식사를 대접해 주셔서 고마워요.
 snack healthy yogurt|Plain yogurt is a healthy snack.|플레인 요구르트는 건강에 좋은 간식이에요.
-dish restaurant famous|Which dish is this restaurant famous for?|이 식당은 어떤 요리로 유명해요?
+restaurant famous|Which dish is this restaurant famous for?|이 식당은 어떤 요리로 유명해요?
 menu waiter|The waiter brought us a menu.|남자 종업원이 메뉴판을 가져다줬어요.|음식 목록은 menu, 각각의 요리는 dish라고 불러요.
 cafe bakery|The cafe is next to a bakery.|카페는 빵집 옆에 있어요.
 chef popular|The chef showed us how to make a popular dish.|요리사가 인기 있는 요리의 조리법을 보여 줬어요.
@@ -12,10 +12,10 @@ waitress plate:plates|The waitress cleared the plates.|여자 종업원이 접�
 bowl spoon|Put the spoon next to the bowl.|그릇 옆에 숟가락을 놓으세요.
 knife fork|I need a knife and a fork.|나이프와 포크가 필요해요.|knife의 k는 발음하지 않아요.
 chopsticks noodle:noodles|Can you eat noodles with chopsticks?|젓가락으로 국수를 먹을 수 있나요?|두 짝을 합쳐 a pair of chopsticks라고 해요.
-salt pepper|Add some salt and pepper.|소금과 후추를 조금 넣으세요.
+salt|Add some salt and pepper.|소금과 후추를 조금 넣으세요.
 sugar cream|Do you take sugar or cream in your coffee?|커피에 설탕이나 크림을 넣어 드세요?
 oil onion:onions|Cook the onions in a little oil.|기름을 조금 두르고 양파를 익히세요.
-jam toast|I like butter and jam on my toast.|토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
+jam|I like butter and jam on my toast.|토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
 honey lemon|I made tea with honey and lemon.|꿀과 레몬을 넣어 차를 만들었어요.
 chocolate sweet|This chocolate is too sweet for me.|이 초콜릿은 제 입맛에는 너무 달아요.
 vegetable:vegetables fresh|Where can I buy fresh vegetables?|신선한 채소를 어디서 살 수 있어요?

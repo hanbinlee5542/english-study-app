@@ -31,7 +31,7 @@ take off||it;them
 put on|입다|coat;coats;jacket;shoes;boots;hat;cap;sweater;shirt;socks;scarf;gloves;glasses;sunglasses;mask
 put on|틀다|music;movie;video;song;album
 put on||it;them;this;that
-take out|꺼내다|wallet;phone;keys;book;notebook;pen;pencil;laptop
+take out|꺼내다|wallet;phone;keys;book;notebook;pen;pencil;laptop;butter;milk;bread;credit card;ticket;tickets;passport;camera
 take out|내다 버리다|trash;garbage
 take out|데리고 나가다|parents;family;mom;dad;team
 take out||it;them
@@ -40,3 +40,7 @@ take away||it;them;old one;empty plates;plates;trash;tray;boxes;dishes;food;chai
 hand out||it;them;flyers;copies;worksheets;cards;samples;forms;papers;leaflets
 hand down|물려주다|recipe;watch;clothes;stories;story;tradition
 hand down|선고하다|verdict;decision;ruling;sentence
+heat up||it;them;soup;milk;water;rice;coffee;tea;sauce;pizza;leftovers;food;lunch;noodles;dinner;meal;pan;oven;pasta
+leave out||it;them;onion;onions;tomato;tomatoes;cilantro;pepper;peppers;garlic;cheese;milk;cream;butter;dressing;sauce;mushrooms;olives;salt;sugar;egg;eggs;meat;chicken;peanuts;nuts;mustard;details;part;word;words;last sentence;name;names
+throw away||it;them;trash;food;leftovers;box;boxes;bag;bags;paper;papers;bottle;bottles;receipt;receipts;ticket;tickets;old one;old ones;bread;milk;can;cans;carton;peel;peels;scraps;wrapper;wrappers;package;packaging
+hold back||me;you;him;her;us;them;people;students;children;progress;growth

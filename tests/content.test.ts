@@ -1800,3 +1800,46 @@ it('L04, L05 finds the intended expression or inflection without changing spelli
  saved.prefs.config={...c,types:[...c.types],queryExact:true}
  expect(profileSchema.parse(saved).prefs.config).toEqual(saved.prefs.config)
 })
+it('L04, F04, C06 distinguishes courses, objects, ingredients and requests when reading new and earlier lessons',()=>{
+ const byText=(en:string)=>wordLinks({id:'user-food',en,ko:'',topic:'일상',level:5,grade:2})
+ for(const [sentence,token,expected] of [
+  ['This is my favorite dish.','dish','요리'],
+  ['Put the dirty dishes in the sink.','dishes','접시'],
+  ['I often cook salmon.','cook','요리하다'],
+  ['My sister is a great cook.','cook','요리사'],
+  ['The potatoes will cook in five minutes.','cook','익다'],
+  ['I drink tea in the morning.','drink','마시다'],
+  ['Does it come with a drink?','drink','음료'],
+  ['Could you refill my water glass?','refill','다시 채우다'],
+  ['Could we get a refill?','refill','리필'],
+  ['Do you like hot sauce?','hot','매운'],
+  ['We need a table for three.','table','탁자'],
+  ['Fill in the table.','table','표'],
+  ['We play table tennis.','table tennis','탁구'],
+  ['The green pepper is fresh.','pepper','고추'],
+  ['Pass the salt and pepper.','pepper','후추'],
+  ['I need a clean cutting board.','cutting board','도마'],
+  ['Please order some ground beef.','ground beef','다진 소고기'],
+  ['We got a lobster roll.','lobster roll','랍스터 롤'],
+  ['I asked for a coffee to go.','coffee to go','포장할 커피'],
+  ['I heated the soup up.','heated the soup up','데우다'],
+  ['Leave the onions out.','leave the onions out','빼다'],
+  ['Take the butter out of the fridge.','take the butter out','꺼내다'],
+  ['Please throw the box away.','throw the box away','버리다'],
+  ['The chef shaved a black truffle.','shaved','얇게 저미다'],
+  ['How do you take your coffee?','take','곁들여 마시다'],
+  ['Taste the soup before dinner.','taste','맛보다'],
+  ['These grapes taste sour.','taste','맛이 나다'],
+  ['Please pass the salt.','pass','건네다'],
+  ['She passed the ball.','passed','패스하다'],
+  ['The steak is medium rare.','medium rare','미디엄 레어로'],
+  ['Is this the regular price?','regular','일반적인'],
+  ['We take regular breaks.','regular','정기적인']
+ ])expect.soft(byText(sentence).filter(l=>l.token.toLowerCase()===token&&!l.ambiguous).map(l=>l.item.ko),sentence).toContain(expected)
+ expect(byText('We have to go now.').some(l=>l.item.ko.includes('포장'))).toBe(false)
+ expect(byText('Look at this table.').some(l=>l.token==='table'&&l.ambiguous)).toBe(true)
+ const refill=findWord('refill')!
+ expect(inSense(refill,'다시 채우다').ipa).not.toEqual(inSense(refill,'리필').ipa)
+ expect(findWord('thyme')?.ipa).toBe(findWord('time')?.ipa)
+ expect(findWord('drive-thru')?.en).toBe('drive-through')
+})

@@ -1,0 +1,130 @@
+bun|The burger comes on a soft bun.|그 햄버거는 부드러운 둥근 빵에 넣어 나와요.
+cupcake|I put a candle on her cupcake.|그 아이의 컵케이크에 초를 하나 꽂았어요.
+supper|What are we having for supper?|우리 저녁으로 뭘 먹어요?|저녁에 먹는 식사를 가리켜요. 미국에서는 dinner도 많이 써요.
+teacup|Your teacup is on the tray.|네 찻잔은 쟁반 위에 있어.
+takeout|Let's get takeout instead of cooking tonight.|오늘 저녁에는 요리하지 말고 음식을 포장해 오자.|미국에서 음식을 포장해 갈 때 쓰는 말이에요. 주문할 때는 to go라고 해도 돼요.
+potluck|I'm bringing a salad to the potluck.|각자 음식을 가져오는 모임에 샐러드를 가져갈 거예요.
+combo|Does the combo include a drink?|세트 메뉴에 음료가 포함돼 있나요?
+drive-through|We got breakfast at the drive-through.|차에 탄 채로 아침 식사를 주문해서 받았어요.|간판에서는 drive-thru로 줄여 쓰기도 해요.
+deli|The deli across the street makes great sandwiches.|길 건너 조리 식품점은 샌드위치를 정말 잘 만들어요.
+steakhouse|The steakhouse is full tonight.|오늘 저녁에는 스테이크 전문점에 빈자리가 없어요.
+tumbler|Can you put the tea in my tumbler?|차를 제 텀블러에 담아 주시겠어요?
+mocha|I'd like an iced mocha without cream.|크림을 뺀 아이스 모카 한 잔 주세요.
+caramel|She poured warm caramel over the apples.|그녀는 사과 위에 따뜻한 캐러멜을 부었어요.
+caffeine|Does this tea contain caffeine?|이 차에 카페인이 들어 있나요?
+thirst|A glass of cold water took away my thirst.|찬물 한 잔을 마시니 갈증이 풀렸어요.
+takeaway|We picked up a takeaway on the way home.|우리는 집에 오는 길에 포장 음식을 찾아왔어요.|포장 음식을 가리키는 영국식 표현이에요. 미국에서는 주로 takeout을 써요.
+bistro|We had lunch at a small bistro near the station.|우리는 역 근처의 작은 식당에서 점심을 먹었어요.
+eatery|This local eatery serves breakfast all day.|이 동네 식당은 하루 종일 아침 메뉴를 팔아요.
+brewery|An old brewery is now an art museum.|예전 맥주 양조장이 지금은 미술관이에요.
+tonic|Would you like some lime in your tonic?|토닉 워터에 라임을 조금 넣어 드릴까요?
+craving|I have a craving for chocolate.|초콜릿이 몹시 당겨요.|a craving for 뒤에 먹고 싶은 음식을 넣어요.
+mouthful|He took a mouthful of soup and smiled.|그는 수프를 한 모금 먹고 미소 지었어요.
+fizzy|I want something cold and fizzy.|시원하고 탄산이 톡 쏘는 게 마시고 싶어요.
+carbonated|Is this water carbonated?|이 물은 탄산수인가요?
+nonalcoholic|They have a separate list of nonalcoholic drinks.|그곳에는 무알코올 음료 목록이 따로 있어요.
+decaffeinated|Can I have decaffeinated coffee instead?|대신 디카페인 커피로 주실 수 있나요?|주문할 때는 짧게 decaf라고도 해요.
+quench|I drank some cold water to quench my thirst.|갈증을 풀려고 찬물을 조금 마셨어요.
+starve|We'll starve if we wait until midnight to eat.|자정까지 기다렸다가 먹으면 배고파 죽겠어.|일상에서는 아주 배고프다는 뜻으로 I'm starving.이라고도 해요.
+kale|I added a handful of kale to the soup.|수프에 케일을 한 줌 넣었어요.
+chickpea:chickpeas|We mixed chickpeas with rice.|우리는 밥에 병아리콩을 섞었어요.
+mandarin:mandarins|These mandarins are easy to peel.|이 귤들은 껍질이 잘 벗겨져요.
+papaya|She cut the papaya in half and removed the seeds.|그녀는 파파야를 반으로 갈라 씨를 뺐어요.
+guava|Would you like to try some guava juice?|구아바 주스 좀 드셔 보실래요?
+nectarine|A nectarine has smooth skin.|천도복숭아는 껍질이 매끈해요.
+cantaloupe|The inside of this cantaloupe is bright orange.|이 멜론의 속은 선명한 주황색이에요.
+pulp|I like orange juice with lots of pulp.|저는 과육이 많이 들어 있는 오렌지 주스가 좋아요.
+flesh|The white flesh of the pear was sweet.|배의 하얀 속살이 달았어요.
+zest|Add some lemon zest to the cake batter.|케이크 반죽에 레몬 겉껍질을 갈아 조금 넣으세요.
+shallot:shallots|Chop the shallots before you heat the oil.|기름을 달구기 전에 샬롯을 잘게 다지세요.
+cilantro|Could you leave out the cilantro?|고수는 빼 주시겠어요?|미국 식당에서 고수 잎을 가리킬 때 자주 쓰는 말이에요.
+coriander|I crushed the coriander seeds with a spoon.|고수 씨를 숟가락으로 으깼어요.|미국에서는 씨앗이나 향신료를, 영국에서는 잎도 가리켜요.
+thyme|The potatoes smell of garlic and thyme.|감자에서 마늘과 타임 향이 나요.|시간을 뜻하는 time과 소리가 같아요.
+watercress|There's fresh watercress in this salad.|이 샐러드에는 신선한 물냉이가 들어 있어요.
+arugula|We put fresh arugula on the pizza.|우리는 피자 위에 신선한 루콜라를 올렸어요.
+saffron|A little saffron gives the rice a golden color.|사프란을 조금 넣으면 밥이 황금빛을 띠어요.
+pecan:pecans|I put a few pecans on my oatmeal.|오트밀 위에 피칸을 몇 알 올렸어요.
+rhubarb|We made a pie with strawberries and rhubarb.|우리는 딸기와 루바브로 파이를 만들었어요.
+unripe|This unripe peach is still hard.|이 덜 익은 복숭아는 아직 딱딱해요.
+overripe|Use overripe bananas to make banana bread.|너무 익은 바나나로 바나나 빵을 만들어 보세요.
+homegrown|My neighbor gave me some homegrown tomatoes.|이웃이 직접 기른 토마토를 좀 주셨어요.
+cod|We ordered grilled cod with potatoes.|우리는 감자를 곁들인 대구구이를 주문했어요.
+trout|The restaurant serves fresh trout from a local river.|그 식당에서는 근처 강에서 잡은 신선한 송어를 팔아요.
+mackerel|I had grilled mackerel and rice for breakfast.|아침으로 고등어구이와 밥을 먹었어요.
+oyster:oysters|Do you serve oysters here?|여기서 굴도 파나요?
+clam:clams|There are clams in this pasta.|이 파스타에는 조개가 들어 있어요.
+kelp|We use kelp to make soup stock.|우리는 국물을 낼 때 다시마를 써요.
+catfish|The first fish I caught was a catfish.|제가 처음 잡은 물고기는 메기였어요.
+flounder|They served the flounder with lemon butter.|그들은 가자미에 레몬 버터를 곁들여 냈어요.
+herring|Have you ever tried smoked herring?|훈제 청어를 먹어 본 적이 있나요?
+sardine:sardines|I opened a can of sardines for lunch.|점심으로 먹으려고 정어리 통조림을 땄어요.
+anchovy:anchovies|Would you like anchovies on your pizza?|피자에 앤초비를 올려 드릴까요?
+scallop:scallops|She cooked the scallops in butter.|그녀는 버터에 가리비 관자를 구웠어요.
+mussel:mussels|The mussels came in a large bowl.|홍합이 큰 그릇에 담겨 나왔어요.
+prawn:prawns|We shared a plate of grilled prawns.|우리는 새우구이 한 접시를 나눠 먹었어요.
+chowder|Would you like a cup or a bowl of clam chowder?|조개 차우더는 컵으로 드릴까요, 그릇으로 드릴까요?
+tenderloin|The pork tenderloin came with apple sauce.|돼지고기 안심 요리에 사과 소스가 곁들여 나왔어요.
+sirloin|I'll have the sirloin steak, please.|저는 등심 스테이크로 주세요.
+salami|He put two slices of salami on the bread.|그는 빵 위에 살라미 두 장을 올렸어요.
+meatloaf|We used the rest of the meatloaf for sandwiches.|남은 미트로프로 샌드위치를 만들었어요.
+undercooked|Excuse me, this chicken is undercooked.|실례지만 이 닭고기가 덜 익었어요.
+overcooked|The pasta was soft and overcooked.|파스타를 너무 오래 익혀서 물렁했어요.
+mushy|The vegetables turned mushy in the soup.|수프에 들어간 채소가 흐물흐물해졌어요.
+soggy|Keep the sauce separate so the fries don't get soggy.|감자튀김이 눅눅해지지 않게 소스는 따로 두세요.
+tangy|The yogurt gives the sauce a tangy flavor.|요거트 덕분에 소스에서 새콤한 맛이 나요.
+buttery|I love the buttery smell of fresh bread.|저는 갓 구운 빵에서 나는 버터 향이 정말 좋아요.
+nutty|The sesame seeds give the rice a nutty flavor.|참깨를 넣으면 밥에서 고소한 맛이 나요.
+kimchi|Do you make your own kimchi?|김치를 직접 담그세요?
+pretzel|I bought a warm pretzel at the station.|역에서 따뜻한 프레첼 하나를 샀어요.
+macaroni|Cook the macaroni for eight minutes.|마카로니를 8분 동안 삶으세요.
+coleslaw|I ordered coleslaw instead of fries.|감자튀김 대신 양배추 샐러드를 주문했어요.
+porridge|She added a spoonful of honey to her porridge.|그녀는 죽에 꿀 한 숟갈을 넣었어요.
+udon|I'd like a bowl of udon with some green onions.|쪽파를 조금 넣은 우동 한 그릇 주세요.
+sashimi|We shared a plate of salmon sashimi.|연어회 한 접시를 나눠 먹었어요.
+wasabi|Could I get some extra wasabi?|고추냉이 조금 더 주실래요?
+tempura|I ordered the vegetable tempura.|채소튀김을 주문했어요.
+nacho:nachos|We ordered nachos with cheese.|치즈를 얹은 나초를 주문했어요.|접시에 담긴 요리를 말할 때는 주로 복수형 nachos를 써요.
+quesadilla|Can I add mushrooms to my quesadilla?|제 케사디야에 버섯을 추가할 수 있나요?
+kebab|I bought a lamb kebab for lunch.|점심으로 양고기 케밥을 샀어요.
+risotto|The mushroom risotto takes twenty minutes to cook.|버섯 리소토를 만드는 데 20분이 걸려요.
+pesto|Stir the pesto into the warm pasta.|따뜻한 파스타에 페스토를 넣고 섞으세요.
+parmesan|Would you like some grated Parmesan on top?|위에 간 파르메산 치즈를 조금 뿌려 드릴까요?
+mozzarella|We put fresh mozzarella on the pizza.|우리는 피자에 생모차렐라 치즈를 올렸어요.
+cheddar|Could I have a slice of cheddar on my burger?|제 햄버거에 체더치즈 한 장 넣어 주시겠어요?
+sorbet|They serve lemon sorbet after dinner.|그곳에서는 저녁 식사 후에 레몬 소르베를 내요.
+marshmallow|He dropped a marshmallow into his hot chocolate.|그는 핫초코에 마시멜로 하나를 넣었어요.
+vinaigrette|Shake the vinaigrette before you pour it.|드레싱을 뿌리기 전에 흔들어 주세요.
+sourdough|I'd like my sandwich on sourdough.|샌드위치 빵은 사워도우로 해 주세요.
+flatbread|We tore off pieces of flatbread to dip in the sauce.|우리는 소스에 찍어 먹으려고 납작한 빵을 조금씩 뜯었어요.
+frosting|Spread the chocolate frosting over the cake.|케이크 위에 초콜릿 크림을 골고루 바르세요.
+icing|She wrote my name in blue icing.|그녀는 파란 아이싱으로 제 이름을 썼어요.
+truffle|The chef shaved a black truffle over the pasta.|요리사가 파스타 위에 검은 송로버섯을 얇게 저며 올렸어요.
+cornbread|They served warm cornbread with the soup.|수프에 따뜻한 옥수수빵을 곁들여 줬어요.
+cookbook|I found this recipe in my grandmother's cookbook.|할머니의 요리책에서 이 조리법을 찾았어요.
+opener|Does anyone have a bottle opener?|병따개 있는 분 계세요?|병따개는 a bottle opener, 캔 따개는 a can opener라고 해요.
+grinder|The coffee grinder is next to the kettle.|커피 분쇄기는 주전자 옆에 있어요.
+cork|I pulled the cork out of the bottle.|병에서 코르크 마개를 뽑았어요.
+glassware|Please wrap the glassware in paper.|유리 식기들을 종이로 싸 주세요.|여러 유리잔을 한데 일컬어요. 한 잔을 말할 때는 a glass를 써요.
+tableware|We rented tableware for the outdoor dinner.|야외 저녁 식사를 위해 식기를 빌렸어요.
+goblet|There was a silver goblet beside each plate.|접시마다 옆에 굽이 달린 은잔이 하나씩 있었어요.
+canola|We use canola oil for frying.|우리는 튀김에 카놀라유를 써요.
+cornstarch|Mix the cornstarch with a little cold water.|옥수수 전분을 소량의 찬물에 풀어 주세요.
+bran|I stir a spoonful of oat bran into my yogurt.|저는 요거트에 귀리 겨를 한 숟갈 넣어 섞어요.
+millet|My dad adds millet to the rice.|아버지는 밥을 지을 때 기장을 넣으세요.
+buckwheat|These noodles are made from buckwheat.|이 국수는 메밀로 만들었어요.
+sweetener|We use honey as a sweetener.|우리는 단맛을 내는 데 꿀을 써요.
+mince|Mince the garlic and add it to the pan.|마늘을 잘게 다져서 팬에 넣으세요.
+carve|Would you carve the turkey while I set the table?|제가 식탁을 차리는 동안 칠면조 고기를 썰어 주실래요?
+refrigerate|Refrigerate the dough for an hour.|반죽을 냉장고에 한 시간 넣어 두세요.
+sizzle|I heard the onions sizzle in the pan.|팬에서 양파가 지글거리는 소리가 들렸어요.
+baste|Use a spoon to baste the chicken with its juices.|숟가락으로 닭에 육즙을 끼얹어 주세요.
+low-fat|Do you have low-fat milk?|저지방 우유가 있나요?
+sugar-free|Is there a sugar-free version of this drink?|이 음료는 무설탕 제품도 있나요?
+nonfat|I'll have a small latte with nonfat milk.|무지방 우유로 작은 라테 한 잔 주세요.
+plant-based|Do you have a plant-based burger?|식물성 재료로 만든 버거가 있나요?
+sodium|How much sodium is in one serving?|1회 제공량에 나트륨이 얼마나 들어 있나요?
+calcium|The label lists the amount of calcium per cup.|라벨에는 한 컵당 칼슘 함량이 나와 있어요.
+cholesterol|We learned how to find cholesterol on a food label.|식품 표시에서 콜레스테롤 항목을 찾는 법을 배웠어요.
+supplement|I'm looking for a vitamin supplement.|비타민 보충제를 찾고 있어요.
+canned|I used canned tomatoes for the soup.|수프에 통조림 토마토를 썼어요.|통조림에 든 참치는 canned tuna라고 해요.
+finely|Chop the parsley finely.|파슬리를 잘게 다지세요.|finely chopped onions는 잘게 다진 양파예요.

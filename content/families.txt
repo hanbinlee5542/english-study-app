@@ -16,7 +16,7 @@ many more most
 little less least
 late later latest
 early earlier earliest
-can could
+can could canned
 will would
 shall should
 may might
@@ -291,3 +291,6 @@ curl curling
 run running
 supply supplies
 sale sales
+crave craving
+undercook undercooked
+overcook overcooked

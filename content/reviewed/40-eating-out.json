@@ -1,0 +1,536 @@
+{
+  "status": "approved",
+  "source": "dayling-original",
+  "version": "2026.12.4",
+  "review": {
+    "duplicate": true,
+    "grammar": true,
+    "translation": true,
+    "answers": true
+  },
+  "items": [
+    {
+      "id": "order-minutes",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "We need another minute.",
+      "ko": "저희 조금만 더 시간을 주세요.",
+      "grammar": "수량 표현",
+      "tip": "메뉴를 아직 못 골랐다면 another minute으로 조금만 더 기다려 달라고 할 수 있어요.",
+      "alt": [
+        "We need one more minute.",
+        "Could we have another minute?"
+      ]
+    },
+    {
+      "id": "order-check",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "Could we get the check?",
+      "ko": "계산서 좀 주시겠어요?",
+      "grammar": "정중한 부탁",
+      "tip": "미국 식당에서 계산서를 부탁할 때 the check라고 해요. the bill도 쓸 수 있어요.",
+      "alt": [
+        "Could we have the bill?",
+        "Can we get the check?",
+        "May we have the check?"
+      ]
+    },
+    {
+      "id": "order-reserve",
+      "topic": "음식",
+      "level": 4,
+      "grade": 2,
+      "en": "I'd like a table for three.",
+      "ko": "세 명이 앉을 자리를 부탁해요.",
+      "grammar": "권유와 희망",
+      "tip": "식당에서 인원수를 알려 줄 때는 a table for 뒤에 숫자를 넣어요.",
+      "alt": [
+        "Could we have a table for three?",
+        "Can we get a table for three?"
+      ]
+    },
+    {
+      "id": "order-sauce",
+      "topic": "음식",
+      "level": 4,
+      "grade": 2,
+      "en": "Could we have the sauce on the side?",
+      "ko": "소스는 따로 주실 수 있나요?",
+      "grammar": "정중한 부탁",
+      "tip": "소스나 드레싱을 음식과 분리해서 받고 싶을 때는 on the side를 붙여요.",
+      "alt": [
+        "Could we get the sauce on the side?",
+        "Can we have the sauce on the side?"
+      ]
+    },
+    {
+      "id": "order-split",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "Could we split the bill three ways?",
+      "ko": "계산을 세 명이 똑같이 나눠서 해도 될까요?",
+      "grammar": "정중한 부탁",
+      "tip": "split the bill 뒤에 three ways를 붙이면 식사비를 세 몫으로 나누자는 뜻이에요.",
+      "alt": [
+        "Could we split the check three ways?",
+        "Can we split the bill three ways?"
+      ]
+    },
+    {
+      "id": "order-rare",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "I'd like my steak medium rare, please.",
+      "ko": "스테이크는 미디엄 레어로 부탁해요.",
+      "grammar": "목적어의 상태 설명",
+      "tip": "원하는 음식 my steak 뒤에 굽기 정도인 medium rare를 붙여요.",
+      "alt": [
+        "I'd like my steak cooked medium rare, please.",
+        "Could I have my steak medium rare?"
+      ]
+    },
+    {
+      "id": "order-except",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "Could you tell me which dishes come without meat?",
+      "ko": "고기가 들어가지 않는 요리가 어떤 건지 알려 주실 수 있나요?",
+      "grammar": "간접의문문",
+      "tip": "which dishes가 뒤따르는 절의 주어예요. 여러 요리를 묻기 때문에 come을 써요.",
+      "alt": [
+        "Could you tell me which dishes are made without meat?",
+        "Can you tell me which dishes don't have meat in them?"
+      ]
+    },
+    {
+      "id": "order-difference",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "I think we ordered the grilled fish, not the fried fish.",
+      "ko": "저희가 주문한 건 생선튀김이 아니라 생선구이였던 것 같아요.",
+      "grammar": "명사절",
+      "tip": "I think 뒤에 기억하는 주문 내용을 말하면 부드럽게 잘못 나온 메뉴를 알릴 수 있어요.",
+      "alt": [
+        "I believe we ordered the grilled fish, not the fried fish.",
+        "I think we ordered grilled fish instead of fried fish."
+      ]
+    },
+    {
+      "id": "order-late",
+      "topic": "음식",
+      "level": 7,
+      "grade": 4,
+      "en": "Would it be possible to hold our table for another ten minutes if we're running late?",
+      "ko": "도착이 늦어지면 저희 자리를 10분만 더 잡아 두실 수 있을까요?",
+      "grammar": "조심스럽게 부탁하기",
+      "tip": "Would it be possible to로 요청을 부드럽게 시작해요. hold our table은 예약한 자리를 비워 둔다는 뜻이에요.",
+      "alt": [
+        "Could you hold our table for an extra ten minutes if we're running late?"
+      ],
+      "chunks": [
+        [
+          "Would it be possible",
+          "가능할까요"
+        ],
+        [
+          "to hold our table",
+          "저희 자리를 잡아 두는 게"
+        ],
+        [
+          "for another ten minutes",
+          "10분 더"
+        ],
+        [
+          "if we're running late?",
+          "저희가 늦는다면"
+        ]
+      ]
+    },
+    {
+      "id": "order-ask",
+      "topic": "음식",
+      "level": 7,
+      "grade": 4,
+      "en": "Before we decide, could you explain the difference between the lunch special and the regular set menu?",
+      "ko": "정하기 전에 점심 특선과 일반 세트 메뉴가 어떻게 다른지 설명해 주실래요?",
+      "grammar": "시간 부사절",
+      "tip": "결정을 내리기 전에 필요한 일을 요청해요. 두 메뉴의 차이는 the difference between A and B로 물어요.",
+      "alt": [
+        "Could you explain how the lunch special differs from the regular set menu before we decide?"
+      ],
+      "chunks": [
+        [
+          "Before we decide,",
+          "우리가 결정하기 전에"
+        ],
+        [
+          "could you explain the difference",
+          "차이를 설명해 주실래요"
+        ],
+        [
+          "between the lunch special",
+          "점심 특선과"
+        ],
+        [
+          "and the regular set menu?",
+          "일반 세트 메뉴 사이의"
+        ]
+      ]
+    },
+    {
+      "id": "order-skip",
+      "topic": "음식",
+      "level": 7,
+      "grade": 4,
+      "en": "I'd appreciate it if you could leave out the onions but keep the rest of the toppings.",
+      "ko": "양파만 빼고 나머지 토핑은 그대로 해 주시면 감사하겠어요.",
+      "grammar": "조심스럽게 부탁하기",
+      "tip": "I'd appreciate it if you could는 요청을 정중하게 말하는 표현이에요. but 뒤에는 그대로 둘 것을 말해요.",
+      "alt": [
+        "I'd appreciate it if you could skip the onions and keep all the other toppings."
+      ],
+      "chunks": [
+        [
+          "I'd appreciate it",
+          "감사하겠습니다"
+        ],
+        [
+          "if you could leave out the onions",
+          "양파를 빼 주시면"
+        ],
+        [
+          "but keep the rest of the toppings.",
+          "하지만 나머지 토핑은 그대로 두고"
+        ]
+      ]
+    },
+    {
+      "id": "order-double",
+      "topic": "음식",
+      "level": 8,
+      "grade": 4,
+      "en": "It looks as though we've been charged twice for the salad, even though we only ordered one to share between us.",
+      "ko": "샐러드는 함께 먹으려고 하나만 시켰는데 두 번 계산된 것 같아요.",
+      "grammar": "완료 수동태",
+      "tip": "we've been charged twice는 같은 금액이 두 번 청구된 상태예요. It looks as though로 조심스럽게 문제를 제기해요.",
+      "alt": [
+        "It looks like we've been charged twice for the salad even though we only ordered one to share."
+      ],
+      "chunks": [
+        [
+          "It looks as though",
+          "그렇게 보입니다"
+        ],
+        [
+          "we've been charged twice for the salad,",
+          "샐러드 값이 두 번 청구된 것처럼"
+        ],
+        [
+          "even though we only ordered one",
+          "하나만 주문했는데도"
+        ],
+        [
+          "to share between us.",
+          "함께 먹으려고"
+        ]
+      ]
+    },
+    {
+      "id": "order-course",
+      "topic": "음식",
+      "level": 8,
+      "grade": 5,
+      "en": "Had we realized how large the portions were, we would have ordered one main course to share instead of getting one each.",
+      "ko": "양이 이렇게 많은 줄 알았다면 각자 하나씩 시키는 대신 메인 요리 하나를 나눠 먹었을 거예요.",
+      "grammar": "가정법 도치",
+      "tip": "Had we realized는 If we had realized를 줄여 도치한 형태예요. 예상과 달라서 아쉬웠던 과거의 선택을 말해요.",
+      "alt": [
+        "If we had known how big the portions were, we would have shared a main course instead of ordering one each."
+      ],
+      "chunks": [
+        [
+          "Had we realized",
+          "우리가 알았더라면"
+        ],
+        [
+          "how large the portions were,",
+          "한 접시의 양이 얼마나 많은지"
+        ],
+        [
+          "we would have ordered one main course to share",
+          "메인 요리 하나를 나눠 먹으려고 주문했을 것이다"
+        ],
+        [
+          "instead of getting one each.",
+          "각자 하나씩 시키는 대신"
+        ]
+      ]
+    },
+    {
+      "id": "cafe-sweet",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "Is this drink sweet?",
+      "ko": "이 음료는 단가요?",
+      "grammar": "be동사",
+      "tip": "음료의 맛을 물을 때는 Is 뒤에 음료를 놓고 달다는 뜻의 sweet를 붙여요.",
+      "alt": [
+        "Is this a sweet drink?"
+      ]
+    },
+    {
+      "id": "cafe-decaf",
+      "topic": "음식",
+      "level": 3,
+      "grade": 1,
+      "en": "Do you have decaf?",
+      "ko": "디카페인 커피도 있나요?",
+      "grammar": "일반동사 의문문",
+      "tip": "카페에서는 카페인을 제거한 커피를 간단히 decaf라고 해요.",
+      "alt": [
+        "Do you serve decaf?",
+        "Do you have decaffeinated coffee?"
+      ]
+    },
+    {
+      "id": "cafe-cup",
+      "topic": "음식",
+      "level": 4,
+      "grade": 1,
+      "en": "Can I use my own cup?",
+      "ko": "제가 가져온 컵을 써도 될까요?",
+      "grammar": "가능성과 허락",
+      "tip": "Can I로 허락을 구해요. my own cup은 내가 가져온 개인 컵을 말해요.",
+      "alt": [
+        "May I use my own cup?",
+        "Could I use my own cup?"
+      ]
+    },
+    {
+      "id": "cafe-to-go",
+      "topic": "음식",
+      "level": 4,
+      "grade": 1,
+      "en": "Can I get this to go?",
+      "ko": "이거 포장해 주시겠어요?",
+      "grammar": "요청 표현",
+      "tip": "주문한 것을 가리키며 this to go라고 하면 포장을 부탁하는 말이에요.",
+      "alt": [
+        "Could I have this to go?",
+        "Could I get this to go?",
+        "Can I have this to go?"
+      ]
+    },
+    {
+      "id": "cafe-iced",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "Could I get that iced instead of hot?",
+      "ko": "그거 뜨거운 것 대신 아이스로 받을 수 있을까요?",
+      "grammar": "대안을 나타내는 표현",
+      "tip": "원하는 상태 iced를 먼저 말하고 instead of 뒤에 바꾸고 싶은 원래 상태를 넣어요.",
+      "alt": [
+        "Could I have that iced instead of hot?",
+        "Can I get that iced rather than hot?"
+      ]
+    },
+    {
+      "id": "cafe-milk",
+      "topic": "음식",
+      "level": 5,
+      "grade": 2,
+      "en": "Is there an extra charge for oat milk?",
+      "ko": "귀리 우유로 바꾸면 추가 요금이 있나요?",
+      "grammar": "존재 표현",
+      "tip": "추가 비용이 있는지 확인하려면 Is there an extra charge for 뒤에 변경할 메뉴나 재료를 붙여요.",
+      "alt": [
+        "Does oat milk cost extra?",
+        "Do you charge extra for oat milk?"
+      ]
+    },
+    {
+      "id": "cafe-straw",
+      "topic": "음식",
+      "level": 6,
+      "grade": 2,
+      "en": "I won't need a straw if the cup has a lid.",
+      "ko": "컵에 뚜껑이 있으면 빨대는 필요 없어요.",
+      "grammar": "조건문",
+      "tip": "미래의 일을 말해도 if 뒤에는 현재형 has를 써요. won't는 will not을 줄인 말이에요.",
+      "alt": [
+        "If the cup has a lid, I won't need a straw.",
+        "I don't need a straw if the cup has a lid."
+      ]
+    },
+    {
+      "id": "cafe-wait",
+      "topic": "음식",
+      "level": 6,
+      "grade": 3,
+      "en": "How long will it take to make two iced lattes?",
+      "ko": "아이스 라테 두 잔을 만드는 데 얼마나 걸릴까요?",
+      "grammar": "의문문",
+      "tip": "걸리는 시간은 How long will it take로 묻고 to 뒤에 할 일을 넣어요.",
+      "alt": [
+        "How long will two iced lattes take?",
+        "How long does it take to make two iced lattes?"
+      ]
+    },
+    {
+      "id": "cafe-charge",
+      "topic": "음식",
+      "level": 7,
+      "grade": 4,
+      "en": "I may have misunderstood, but I thought the price on the menu already included a refill.",
+      "ko": "제가 잘못 이해했을 수도 있는데, 메뉴판에 적힌 가격에 리필 한 번이 이미 포함된 줄 알았어요.",
+      "grammar": "과거의 가능성",
+      "tip": "may have misunderstood로 내가 잘못 이해했을 가능성을 열어 두고 기억하는 가격 조건을 확인해요.",
+      "alt": [
+        "I might have misunderstood, but I thought a refill was already included in the price on the menu."
+      ],
+      "chunks": [
+        [
+          "I may have misunderstood,",
+          "제가 잘못 이해했을 수도 있어요"
+        ],
+        [
+          "but I thought the price on the menu",
+          "하지만 메뉴판 가격에"
+        ],
+        [
+          "already included a refill.",
+          "리필 한 번이 이미 포함됐다고 생각했어요"
+        ]
+      ]
+    },
+    {
+      "id": "cafe-syrup",
+      "topic": "음식",
+      "level": 7,
+      "grade": 4,
+      "en": "Would you mind using half the usual amount of syrup and leaving off the whipped cream?",
+      "ko": "시럽은 평소의 절반만 넣고 휘핑크림은 빼 주시겠어요?",
+      "grammar": "병렬 구조",
+      "tip": "Would you mind 뒤에 두 가지 요청을 동명사 using과 leaving으로 나란히 이어요.",
+      "alt": [
+        "Could you use half the usual amount of syrup and skip the whipped cream?"
+      ],
+      "chunks": [
+        [
+          "Would you mind using",
+          "해 주실 수 있을까요"
+        ],
+        [
+          "half the usual amount of syrup",
+          "평소 넣는 시럽의 절반만 사용하고"
+        ],
+        [
+          "and leaving off the whipped cream?",
+          "휘핑크림은 올리지 않는 것을"
+        ]
+      ]
+    },
+    {
+      "id": "cafe-table",
+      "topic": "음식",
+      "level": 7,
+      "grade": 4,
+      "en": "Is it all right if I leave my bag here while I go up to the counter to order?",
+      "ko": "카운터에 주문하러 다녀오는 동안 여기 가방을 둬도 괜찮을까요?",
+      "grammar": "가능성과 허락",
+      "tip": "Is it all right if로 허락을 구하고 while 뒤에 자리를 비우는 동안 할 일을 붙여요.",
+      "alt": [
+        "Would it be okay if I left my bag here while I went up to the counter to order?"
+      ],
+      "chunks": [
+        [
+          "Is it all right",
+          "괜찮을까요"
+        ],
+        [
+          "if I leave my bag here",
+          "가방을 여기에 둬도"
+        ],
+        [
+          "while I go up to the counter",
+          "카운터에 가는 동안"
+        ],
+        [
+          "to order?",
+          "주문하러"
+        ]
+      ]
+    },
+    {
+      "id": "cafe-name",
+      "topic": "음식",
+      "level": 8,
+      "grade": 4,
+      "en": "I must have missed my name when you called it, because my coffee was already on the counter by the time I got up to ask.",
+      "ko": "제 이름을 부르셨을 때 못 들었나 봐요. 일어나서 물어보러 갔을 땐 커피가 이미 카운터에 나와 있었거든요.",
+      "grammar": "과거에 대한 추측",
+      "tip": "이미 커피가 나와 있다는 단서로 지난 일을 짐작해요. must have missed는 못 들었음이 틀림없다는 뜻이에요.",
+      "alt": [
+        "I must have missed you calling my name because my coffee was already on the counter when I got up to ask."
+      ],
+      "chunks": [
+        [
+          "I must have missed my name",
+          "내 이름을 못 들었나 보다"
+        ],
+        [
+          "when you called it,",
+          "당신이 불렀을 때"
+        ],
+        [
+          "because my coffee was already on the counter",
+          "내 커피가 이미 카운터 위에 있었기 때문이다"
+        ],
+        [
+          "by the time I got up to ask.",
+          "내가 일어나서 물으러 갔을 무렵"
+        ]
+      ]
+    },
+    {
+      "id": "cafe-sweetness",
+      "topic": "음식",
+      "level": 8,
+      "grade": 5,
+      "en": "What I like most about this place is that the staff remember how I take my coffee, even when I haven't been here for months.",
+      "ko": "여기가 가장 좋은 이유는 몇 달 만에 와도 직원들이 제가 커피를 어떻게 마시는지 기억해 준다는 거예요.",
+      "grammar": "명사절",
+      "tip": "What I like most about this place는 문장의 주어예요. how I take my coffee는 우유나 설탕을 어떻게 넣어 마시는지 같은 취향을 말해요.",
+      "alt": [
+        "My favorite thing about this place is that the staff remember how I like my coffee even if I haven't been here in months."
+      ],
+      "chunks": [
+        [
+          "What I like most about this place",
+          "내가 이곳에서 가장 좋아하는 점은"
+        ],
+        [
+          "is that the staff remember",
+          "직원들이 기억해 준다는 것이다"
+        ],
+        [
+          "how I take my coffee,",
+          "내가 커피를 어떻게 마시는지"
+        ],
+        [
+          "even when I haven't been here for months.",
+          "몇 달 동안 오지 않았을 때도"
+        ]
+      ]
+    }
+  ]
+}

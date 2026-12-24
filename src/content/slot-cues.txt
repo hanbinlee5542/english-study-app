@@ -141,3 +141,5 @@ project|project|사업|work-brief
 fan|fan|선풍기|shop-fan
 tie|tie|넥타이|shop-tie
 area|area|넓이|study-area
+table|table|표|study-table
+table|table|탁자|shop-table

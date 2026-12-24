@@ -18,6 +18,8 @@ export const wordSpellings:Rule[]=[
  ['username','user name'],
  ['cellphone','cell phone'],
  ['t-shirt','tee shirt'],
+ ['drive-through','drive-thru'],
+ ['nonalcoholic','non-alcoholic'],
  ['lightbulb','light bulb'],
  ['okay','OK'],
  ['backward','backwards'],

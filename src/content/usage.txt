@@ -98,3 +98,4 @@ aim|동사:목표로 하다|달성하려는 결과를 동사로 설명할 때|Th
 mixed|형용사:복잡한|서로 다른 감정이 동시에 들 때|I have mixed feelings about leaving home.|집을 떠나려니 기분이 복잡해요.|기대와 걱정처럼 서로 다른 감정을 동시에 느낄 때 have mixed feelings about을 써요.
 junior|형용사:하급의|회사에서 경력이나 지위가 상대적으로 낮은 직원의 직함|We pair each junior developer with a mentor.|주니어 개발자마다 멘토를 한 명씩 연결해 줘요.|직급이나 경력을 말할 때 직무 이름 앞에 붙여요.
 odd|형용사:홀수의|2로 나누면 1이 남는 수를 설명할 때|Five is an odd number.|5는 홀수예요.|odd numbers는 1, 3, 5처럼 2로 나누어떨어지지 않는 정수예요.
+refill|명사:리필|다 마신 커피를 한 잔 더 부탁하는 상황|Could I get a refill on my coffee?|커피 좀 더 주시겠어요?|리필 한 잔을 뜻할 때는 a refill이라고 해요.

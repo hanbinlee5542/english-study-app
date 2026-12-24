@@ -72,7 +72,7 @@ safe / dangerous
 useful helpful / useless
 important essential / unimportant
 necessary / unnecessary
-common / rare
+common / rare:희귀한
 usual / unusual
 normal ordinary
 correct:올바른 accurate right:올바른 / incorrect wrong
@@ -242,7 +242,7 @@ fill / empty:비우다
 cover:덮다 / uncover:덮개를_벗기다
 tie:묶다 / untie
 watch:보다 observe
-regular / irregular
+regular:정기적인 / irregular
 full-time / part-time
 colleague coworker
 occupation profession
@@ -394,3 +394,11 @@ prefix / suffix
 synonym / antonym
 addition / subtraction
 multiplication / division:나눗셈
+takeout takeaway
+drink:음료 beverage
+supper dinner
+hot:매운 spicy
+fizzy carbonated
+ripe / unripe
+overcooked / undercooked
+chill:차갑게_식히다 refrigerate / heat:데우다

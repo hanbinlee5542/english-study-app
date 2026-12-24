@@ -5,7 +5,7 @@
 0	일상	명사	wall	벽	wɔl		The clock is on the wall.	시계가 벽에 걸려 있어요.	시계가 벽에 붙어 있으므로 on the wall이라고 해요.	a brick wall 벽돌담
 0	일상	명사	floor	바닥/마룻바닥	flɔɹ	[["0","일상","명사","바닥/마룻바닥","방에서 발을 딛는 면","My bag is on the floor.","가방이 바닥에 있어요.",""],["1","일상/여행","명사","층/층수","건물 안에서 엘리베이터로 오르내리는 단위","My office is on the third floor.","제 사무실은 3층에 있어요.",""]]
 0	일상	명사	chair	의자	tʃɛɹ	[["0","일상","명사","의자","앉을 때 쓰는 가구","We need a table and two chairs.","탁자 하나와 의자 두 개가 필요해요.",""],["4","직장/사회","명사","의장/위원장/회장","회의를 진행하는 사람","The chair opened the meeting.","의장이 회의를 시작했어요.",""],["5","직장/사회","동사","주재하다/사회를 보다","토론이나 회의를 이끌 때","Will you chair the discussion?","토론을 진행해 주실래요?",""]]
-0	일상	명사	table	탁자/식탁/테이블	ˈteɪbəl		We need a table and two chairs.	탁자 하나와 의자 두 개가 필요해요.
+0	일상	명사	table	탁자/식탁/테이블	ˈteɪbəl	[["0","일상","명사","탁자/식탁/테이블","의자 옆에 놓을 가구를 고를 때","We need a table and two chairs.","탁자 하나와 의자 두 개가 필요해요.",""],["2","학교/직장/기술","명사","표/도표/일람표","행과 열에 숫자나 글자를 정리한 자료","The table shows our monthly sales.","표에 우리 월별 매출이 나와요.",""]]
 0	일상	명사	bed	침대	bɛd		There's a small bed in my room.	제 방에는 작은 침대가 있어요.
 0	일상	명사	bag	가방	bæɡ		My bag is on the floor.	가방이 바닥에 있어요.
 0	일상	명사	box	상자	bɑks		Your shoes are in the box.	네 신발은 상자 안에 있어.
@@ -64,7 +64,7 @@
 0	일상	형용사	purple	보라색의/보라색	ˈpɝpəl		Can I use the purple crayon?	보라색 크레용을 써도 될까요?
 0	일상	형용사	old	오래된/낡은/오랜	oʊld	[["0","일상","형용사","오래된/낡은/오랜","물건의 연식","This is an old photo of my family.","이건 우리 가족의 오래된 사진이에요.",""],["1","일상/건강","형용사","나이 든/연세가 많은/늙은","사람이나 동물의 나이","Our dog is old, but she still loves to run.","우리 개는 나이가 들었지만 여전히 달리기를 좋아해요.",""]]
 0	일상/사회	형용사	new	새로운/새로운 것	nu		I started a new job this year.	올해 새 일을 시작했어요.
-0	일상/음식	형용사	hot	뜨거운/뜨거워진	hɑt	[["0","일상/음식","형용사","뜨거운/뜨거워진","갓 끓인 음식의 온도","Be careful. The soup is hot.","조심하세요. 수프가 뜨거워요.",""],["0","자연","형용사","더운/무더운","한여름 기온을 말할 때","It's too hot to go outside.","밖에 나가기엔 너무 더워요.",""]]
+0	일상/음식	형용사	hot	뜨거운/뜨거워진	hɑt	[["0","일상/음식","형용사","뜨거운/뜨거워진","갓 끓인 음식의 온도","Be careful. The soup is hot.","조심하세요. 수프가 뜨거워요.",""],["0","자연","형용사","더운/무더운","한여름 기온을 말할 때","It's too hot to go outside.","밖에 나가기엔 너무 더워요.",""],["2","음식","형용사","매운/얼얼한/매콤한","고추가 들어가 입안이 얼얼할 정도인 맛","This chili pepper is really hot.","이 고추는 정말 매워요.",""]]
 0	일상/음식	형용사	cold	차가운/찬	koʊld	[["0","일상/음식","형용사","차가운/찬","냉장고에서 꺼낸 음료의 온도","Can I have some cold water?","찬물 좀 마실 수 있을까요?",""],["0","자연","형용사","추운/쌀쌀한/찬","밖에 나가기 전에 기온을 말할 때","It's cold outside.","밖이 추워요.",""],["1","건강","명사","감기","콧물과 기침","I caught a cold last week.","지난주에 감기에 걸렸어요.",""]]
 0	일상	형용사	long	긴/길다	lɔŋ		She wore a long black coat.	그녀는 긴 검은색 코트를 입었어요.
 0	일상/여행	형용사	short	짧은/짧다	ʃɔɹt	[["0","일상/여행","형용사","짧은/짧다","시간이나 길이","Let's take a short break.","잠깐 쉬어요.",""],["1","일상","형용사","키가 작은/키가 작다","사람의 키","I was short for my age.","저는 또래에 비해 키가 작았어요.",""],["2","일상/직장","형용사","부족한/모자란","시간이나 돈이 충분하지 않을 때","We're short on time today.","오늘은 시간이 부족해요.",""]]
@@ -177,7 +177,7 @@
 1	일상	동사	come	오다	kʌm		My aunt and uncle will come for dinner.	이모와 이모부가 저녁을 먹으러 오실 거예요.
 1	일상	동사	get	얻다/얻어 내다/구하다	ɡɛt	[["1","일상","동사","얻다/얻어 내다/구하다","원하는 물건이나 기회를 손에 넣을 때","Where can I get a map?","지도는 어디에서 구할 수 있어요?",""],["1","일상/직장","동사","받다/전달받다","상대가 보낸 연락이나 돌려주는 돈","Did you get my message?","제 메시지 받았어요?",""],["1","여행/일상","동사","도착하다/다다르다/가다/이르다","이동한 끝에 목적지에 닿을 때","Call me when you get there.","거기 도착하면 전화해 줘요.",""],["1","쇼핑","동사","사다/구매하다/구입하다","돈을 내고 물건을 고를 때","Where did you get those shoes?","그 신발 어디서 샀어요?",""],["2","음식","동사","주문하다/시키다/달라고 하다","카페에서 음료를 부탁할 때","Can I get an iced latte?","아이스 라테 한 잔 주문할 수 있을까요?",""],["2","일상","동사","가져오다/가지러 가다/데려오다/데리러 가다","다른 곳에 있는 물건이나 사람을 이쪽으로 옮길 때","Could you get my bag from the car?","차에서 제 가방 좀 가져다주시겠어요?",""],["2","감정/일상","동사","~해지다/~하게 되다/~이 되다/되다","기분이나 상태가 바뀔 때","I get nervous before a test.","시험 전에는 긴장돼요.",""],["2","학교/일상","동사","이해하다/알아듣다/알겠다","설명이나 농담의 뜻을 아는지 확인할 때","Sorry, I don't get the joke.","미안해요, 그 농담을 이해하지 못하겠어요.",""],["3","일상/직장","동사","~하게 하다/~시키다/만들다/~하도록 하다","다른 사람이나 사물의 상태를 바꿀 때","Can you get everyone to sit down?","모두 자리에 앉게 해 줄래요?",""]]
 1	일상	동사	give	주다	ɡɪv		Please give me a minute.	잠시만 시간을 주세요.
-1	일상/여행	동사	take	가져가다/가지고 가다/챙겨 가다	teɪk	[["1","일상/여행","동사","가져가다/가지고 가다/챙겨 가다","물건을 다른 곳으로 옮길 때","Take an umbrella with you.","우산을 가지고 가세요.","","","말하는 곳에서 다른 곳으로 가져가면 take, 여기로 가져오면 bring을 써요.",""],["1","여행/일상","동사","타다/이용하다","버스나 기차로 이동할 때","I take the bus to school.","버스를 타고 학교에 가요.",""],["1","일상","동사","걸리다/시간이 걸리다/소요되다","어떤 일을 끝내는 데 드는 시간","How long does it take to get there?","거기까지 가는 데 얼마나 걸려요?",""],["1","쇼핑","동사","사다/구매하다/선택하다","매장에서 살 물건을 정할 때","I'll take the blue one.","파란색으로 살게요.",""],["2","여행/일상","동사","데리고 가다/데려가다/바래다주다","누군가와 함께 다른 곳으로 갈 때","Can you take me to the station?","저를 역까지 데려다주실래요?",""],["2","여행","동사","이용하다/택하다/길을 따라가다","길이나 계단 중에서 경로를 고를 때","Let's take the stairs.","계단으로 가자.",""],["2","취미/여행","동사","사진을 찍다/찍다/촬영하다","카메라로 장면을 남길 때","Did you take a picture of the sign?","표지판 사진을 찍으셨어요?",""],["2","건강","동사","복용하다/약을 먹다/먹다","정해진 양의 약을 삼킬 때","I take my medicine after breakfast.","저는 아침 식사 후에 약을 먹어요.",""],["2","일상","동사","잡다/쥐다/붙들다","손을 내밀어 상대와 맞잡을 때","Take my hand.","제 손을 잡아요.",""],["3","학교/직장","동사","필요로 하다/요구하다/필요하다","일을 해내는 데 드는 노력이나 자원","It takes courage to speak up.","자기 생각을 말하려면 용기가 필요해요.",""],["3","일상","동사","차지하다/자리를 잡다/선점하다","좌석이나 예약 자리가 이미 정해진 상태","Is this seat taken?","여기 자리 있나요?",""],["3","감정","동사","감수하다/무릅쓰다","결과를 장담할 수 없지만 시도할 때","I'm not ready to take that risk.","아직 그런 위험을 감수할 준비가 안 됐어요.",""],["3","일상","동사","시간을 들이다/여유를 갖다/천천히 하다","서두르지 말고 하라고 권할 때","Take your time with the menu.","메뉴는 천천히 보세요.",""]]
+1	일상/여행	동사	take	가져가다/가지고 가다/챙겨 가다	teɪk	[["1","일상/여행","동사","가져가다/가지고 가다/챙겨 가다","물건을 다른 곳으로 옮길 때","Take an umbrella with you.","우산을 가지고 가세요.","","","말하는 곳에서 다른 곳으로 가져가면 take, 여기로 가져오면 bring을 써요.",""],["1","여행/일상","동사","타다/이용하다","버스나 기차로 이동할 때","I take the bus to school.","버스를 타고 학교에 가요.",""],["1","일상","동사","걸리다/시간이 걸리다/소요되다","어떤 일을 끝내는 데 드는 시간","How long does it take to get there?","거기까지 가는 데 얼마나 걸려요?",""],["1","쇼핑","동사","사다/구매하다/선택하다","매장에서 살 물건을 정할 때","I'll take the blue one.","파란색으로 살게요.",""],["2","여행/일상","동사","데리고 가다/데려가다/바래다주다","누군가와 함께 다른 곳으로 갈 때","Can you take me to the station?","저를 역까지 데려다주실래요?",""],["2","여행","동사","이용하다/택하다/길을 따라가다","길이나 계단 중에서 경로를 고를 때","Let's take the stairs.","계단으로 가자.",""],["2","취미/여행","동사","사진을 찍다/찍다/촬영하다","카메라로 장면을 남길 때","Did you take a picture of the sign?","표지판 사진을 찍으셨어요?",""],["2","건강","동사","복용하다/약을 먹다/먹다","정해진 양의 약을 삼킬 때","I take my medicine after breakfast.","저는 아침 식사 후에 약을 먹어요.",""],["2","일상","동사","잡다/쥐다/붙들다","손을 내밀어 상대와 맞잡을 때","Take my hand.","제 손을 잡아요.",""],["3","학교/직장","동사","필요로 하다/요구하다/필요하다","일을 해내는 데 드는 노력이나 자원","It takes courage to speak up.","자기 생각을 말하려면 용기가 필요해요.",""],["3","일상","동사","차지하다/자리를 잡다/선점하다","좌석이나 예약 자리가 이미 정해진 상태","Is this seat taken?","여기 자리 있나요?",""],["3","감정","동사","감수하다/무릅쓰다","결과를 장담할 수 없지만 시도할 때","I'm not ready to take that risk.","아직 그런 위험을 감수할 준비가 안 됐어요.",""],["3","일상","동사","시간을 들이다/여유를 갖다/천천히 하다","서두르지 말고 하라고 권할 때","Take your time with the menu.","메뉴는 천천히 보세요.",""],["3","음식","동사","곁들여 마시다/마시다/넣어 마시다/타서 마시다","커피에 뭘 넣는지 평소 취향을 물을 때","How do you take your coffee?","커피는 어떻게 드세요?",""]]
 1	일상	동사	put	놓다/두다	pʊt		Please put the tablecloth in the kitchen.	식탁보를 부엌에 놓아 주세요.
 1	일상	동사	make	만들다	meɪk		Let's make a birthday card with this paper.	이 종이로 생일 카드를 만들어요.
 1	일상	동사	see	보다	si		I can't see well without my glasses.	안경을 벗으면 잘 안 보여요.
@@ -200,7 +200,7 @@
 1	일상	동사	meet	만나다/만나보다	mit	[["1","일상","동사","만나다/만나보다","약속 장소","Let's meet at the station.","역에서 만나요.",""],["4","직장","동사","충족하다/만족시키다/맞추다","기준과 요건","Does this plan meet our needs?","이 계획은 우리에게 필요한 조건을 충족하나요?",""]]
 1	일상	동사	help	돕다/도와주다	hɛlp	[["1","일상","동사","돕다/도와주다","같이 짐을 들 때","Can you help me with this box?","이 상자 옮기는 것 좀 도와줄래요?",""],["2","사회","명사","도움/지원","누군가에게 감사할 때","Thanks for your help.","도와주셔서 고마워요.",""]]
 1	일상	동사	call	전화하다/전화를 걸다/전화 걸다	kɔl	[["1","일상","동사","전화하다/전화를 걸다/전화 걸다","연락할 때","I'll call you after lunch.","점심 먹고 전화할게요.",""],["1","일상","동사","부르다/호출하다","사람을 찾을 때","Please call my name when it's my turn.","제 차례에 제 이름을 불러 주세요.",""],["2","직장","명사","통화/전화","휴대폰으로 연락할 때","I missed your call.","전화 못 받았어요.",""]]
-1	일상/직장	동사	work	일하다/근무하다	wɝk	[["1","일상/직장","동사","일하다/근무하다","직장 생활","I work at a library.","도서관에서 일해요.",""],["2","사회","명사","일/업무/작업","바쁜 하루","We have a lot of work today.","오늘은 일이 많아요.",""],["2","기술/일상","동사","작동하다/되다/동작하다","기계의 상태","Does this camera still work?","이 카메라 아직 작동해요?",""]]
+1	일상/직장	동사	work	일하다/근무하다	wɝk	[["1","일상/직장","동사","일하다/근무하다","직장 생활","I work at a library.","도서관에서 일해요.",""],["2","사회","명사","일/업무/작업","바쁜 하루","We have a lot of work today.","오늘은 일이 많아요.",""],["2","기술/일상","동사","작동하다/되다/동작하다","기계의 상태","Does this camera still work?","이 카메라 아직 작동해요?",""],["2","일상/음식","동사","효과가 있다/통하다/잘 맞다/효과를 내다/효과가 나다","다른 재료나 방법을 써도 결과가 괜찮은지 따질 때","Would oat milk work in this recipe?","이 조리법에 귀리 우유를 써도 잘 될까요?",""]]
 1	일상/취미	동사	play	놀다/뛰놀다	pleɪ	[["1","일상/취미","동사","놀다/뛰놀다","아이들이 자유롭게 시간을 보낼 때","The kids play outside in the yard.","아이들은 밖에 나가 마당에서 놀아요.",""],["1","취미","동사","경기하다/운동하다/하다/치다/시합하다","축구나 테니스 같은 스포츠","We play tennis after school.","우리는 방과 후에 테니스를 쳐요.",""],["1","취미","동사","연주하다/치다/켜다/불다","악기로 음악을 들려줄 때","My aunt plays the piano.","이모는 피아노를 치세요.","","","악기 이름 앞에는 흔히 the를 넣어요. 미국 영어에서는 the를 생략할 때도 있어요.","play the violin 바이올린을 연주하다"],["1","취미","동사","놀이를 하다/게임을 하다/하다/두다","체스나 카드처럼 규칙이 있는 활동","Can you play chess?","체스를 둘 줄 아세요?",""],["2","기술/취미","동사","재생하다/틀다","기기로 저장된 영상이나 노래를 들려줄 때","Please play that song again.","그 노래를 다시 틀어 주세요.",""],["2","취미/학교","명사","연극/희곡","무대에서 배우들이 이야기를 펼치는 작품","We saw a play last night.","우리는 어젯밤에 연극을 봤어요.",""],["3","취미","동사","연기하다/역을 맡다/역할을 맡다","영화에서 특정 인물이 될 때","She plays a doctor in the movie.","그녀는 영화에서 의사 역을 맡아요.",""]]
 1	일상	동사	try	시도하다/노력하다	tɹaɪ		I want to try this game.	이 게임을 해 보고 싶어요.
 1	일상	동사	find	찾다/발견하다	faɪnd	[["1","일상","동사","찾다/발견하다","어디에 두었는지 모르는 물건","I can't find my other sock.","양말 한 짝을 못 찾겠어요.",""],["3","감정/사회","동사","여기다/느끼다/판단하다/생각하다","사람이나 사물에 대해 평가할 때","I find the story confusing.","저는 그 이야기가 헷갈려요.",""]]
@@ -234,7 +234,7 @@
 1	일상	동사	lose	잃다/잃어버리다	luz	[["1","일상","동사","잃다/잃어버리다","물건","I often lose my keys.","저는 열쇠를 자주 잃어버려요.",""],["1","취미","동사","지다/패하다","경기 결과","I hate to lose a game.","저는 경기에서 지는 게 싫어요.",""]]
 1	일상/직장	동사	carry	나르다/들고 가다	ˈkæɹi		Help me move this chair and carry the boxes.	이 의자를 옮기고 상자들을 나르는 걸 도와주세요.
 1	일상	동사	show	보여주다/보이다	ʃoʊ	[["1","일상","동사","보여주다/보이다","사진 공유","Can I show you my photos?","내 사진 보여 줄까?",""],["2","취미/사회","명사","공연/쇼/방송","무대 위 행사","The show starts at seven.","공연은 7시에 시작해요.",""]]
-1	일상	동사	hold	잡다/들다/쥐다/붙들다	hoʊld	[["1","일상","동사","잡다/들다/쥐다/붙들다","손에서 물건을 놓지 않을 때","Can you hold my bag for a minute?","잠깐 제 가방을 들어 줄 수 있어요?",""],["2","쇼핑","동사","맡아 두다/보관하다/따로 두다/남겨 두다","손님이 나중에 사러 올 때까지","Could you hold this for me until six?","여섯 시까지 이걸 따로 맡아 주실래요?",""],["3","직장/사회","동사","열다/개최하다/주최하다","모임이나 행사를 준비할 때","We hold a meeting every Friday.","우리는 금요일마다 회의를 열어요.",""],["3","일상/음식","동사","담을 수 있다/수용하다/들어가다","용기의 크기나 공간의 정원","This bottle can hold two liters.","이 병에는 2리터가 들어가요.",""]]
+1	일상	동사	hold	잡다/들다/쥐다/붙들다	hoʊld	[["1","일상","동사","잡다/들다/쥐다/붙들다","손에서 물건을 놓지 않을 때","Can you hold my bag for a minute?","잠깐 제 가방을 들어 줄 수 있어요?",""],["2","쇼핑","동사","맡아 두다/보관하다/따로 두다/남겨 두다","손님이 나중에 사러 올 때까지","Could you hold this for me until six?","여섯 시까지 이걸 따로 맡아 주실래요?",""],["3","직장/사회","동사","열다/개최하다/주최하다","모임이나 행사를 준비할 때","We hold a meeting every Friday.","우리는 금요일마다 회의를 열어요.",""],["3","일상/음식","동사","담을 수 있다/수용하다/들어가다","용기의 크기나 공간의 정원","This bottle can hold two liters.","이 병에는 2리터가 들어가요.",""],["3","음식/여행","동사","자리를 잡아 두다/비워 두다/자리를 맡아 두다/확보해 두다","손님이 늦는다고 전화해서 예약을 유지해 달라고 할 때","Could you hold my table until six?","6시까지 제 자리를 잡아 두실래요?",""]]
 1	일상/학교	동사	pick	고르다/선택하다/뽑다	pɪk	[["1","일상/학교","동사","고르다/선택하다/뽑다","여러 후보 중 하나를 정할 때","Pick a number from one to ten.","1부터 10까지 숫자 하나를 골라 보세요.",""],["2","자연","동사","따다/꺾다","나무나 줄기에서 열매나 꽃을 떼어 낼 때","We pick apples every fall.","우리는 가을마다 사과를 따요.",""]]
 1	일상/여행	동사	follow	따라가다/따르다/뒤따르다	ˈfɑloʊ	[["1","일상/여행","동사","따라가다/따르다/뒤따르다","앞서 걷는 사람의 뒤에서","Follow me to the exit.","출구까지 저를 따라오세요.",""],["2","기술","동사","팔로우하다/소식을 받아 보다/구독하다","소셜 미디어에서 새 글을 받을 때","Do you follow this artist online?","온라인에서 이 작가를 팔로우하세요?",""],["2","학교/직장","동사","따르다/지키다/준수하다","절차나 규칙대로 움직일 때","Please follow the instructions.","안내에 따라 주세요.",""]]
 1	일상/학교/감정	동사	remember	기억하다	ɹɪˈmɛmbɚ		I always remember her birthday.	저는 언제나 그 친구의 생일을 기억해요.
@@ -431,7 +431,7 @@
 2	일상/감정/자연	동사	notice	알아차리다/발견하다/눈치채다/알아보다	ˈnoʊtəs	[["2","일상/감정/자연","동사","알아차리다/발견하다/눈치채다/알아보다","평소와 다른 점","Did you notice the new sign?","새 간판 보셨어요?",""],["3","직장/사회","명사","통지/안내문/공지/공고/알림","게시판","There's a notice on the door.","문에 안내문이 붙어 있어요.",""]]
 2	일상/직장/감정	동사	offer	제안하다/제공하다	ˈɔfɚ		She offered a helpful suggestion.	그녀가 도움이 되는 제안을 했어요.
 2	일상/직장	동사	order	주문하다/시키다	ˈɔɹdɚ	[["2","일상/직장","동사","주문하다/시키다","음식점","Are you ready to order?","주문하시겠어요?",""],["2","직장","명사","주문/주문한 것/주문 내역","배달 내역","Your order is ready.","주문하신 상품이 준비됐어요.",""],["2","학교/일상","명사","순서/차례","알파벳 배열","Put these words in alphabetical order.","이 단어들을 알파벳순으로 정리하세요.",""],["3","직장/사회","동사","명령하다/지시하다","지시를 내릴 때","Only the captain can order us to stop.","우리에게 멈추라고 명령할 수 있는 건 선장뿐이에요.",""],["3","사회","명사","명령/지시","상급자의 말","We received an order to leave.","떠나라는 명령을 받았어요.",""],["4","사회","명사","질서/안정","공공장소의 혼란을 수습할 때","The staff restored order in the hall.","직원들이 회관 안의 질서를 회복했어요.",""]]
-1	취미	동사	pass	패스하다/건네다/넘겨주다/전달하다	pæs	[["1","취미","동사","패스하다/건네다/넘겨주다/전달하다","공이나 배턴을 다른 선수에게 줄 때","Please pass the ball to me.","저한테 공을 넘겨 주세요.",""],["2","일상","동사","지나가다/통과하다/지나다/지나치다","길을 안내할 때","You'll pass a bank on your left.","왼편에 은행을 지나게 돼요.",""],["2","학교","동사","합격하다/통과하다/붙다","시험 결과","Did you pass the test?","시험에 합격했어요?",""],["2","취미","명사","패스/공 넘기기","공을 다른 선수에게 보내는 동작을 가리키는 명사","That was a great pass!","정말 멋진 패스였어요!",""],["2","여행","명사","이용권/정기권/출입증/통행증","교통수단이나 시설을 여러 번 이용하거나 드나들 수 있는 표","I bought a day pass for the subway.","지하철 일일 이용권을 샀어요.",""],["4","여행/자연","명사","고개/고갯길/산길","산을 넘어 반대편으로 이어지는 길","Snow closed the mountain pass.","눈이 와서 고갯길이 막혔어요.",""]]
+1	취미	동사	pass	패스하다/건네다/넘겨주다/전달하다	pæs	[["1","취미","동사","패스하다/건네다/넘겨주다/전달하다","공이나 배턴을 다른 선수에게 줄 때","Please pass the ball to me.","저한테 공을 넘겨 주세요.",""],["1","일상/음식","동사","건네다/전해 주다/넘겨주다/전달하다","식탁 너머에 있는 소금이나 물을 부탁할 때","Can you pass me the salt?","소금 좀 건네줄래요?",""],["2","일상","동사","지나가다/통과하다/지나다/지나치다","길을 안내할 때","You'll pass a bank on your left.","왼편에 은행을 지나게 돼요.",""],["2","학교","동사","합격하다/통과하다/붙다","시험 결과","Did you pass the test?","시험에 합격했어요?",""],["2","취미","명사","패스/공 넘기기","공을 다른 선수에게 보내는 동작을 가리키는 명사","That was a great pass!","정말 멋진 패스였어요!",""],["2","여행","명사","이용권/정기권/출입증/통행증","교통수단이나 시설을 여러 번 이용하거나 드나들 수 있는 표","I bought a day pass for the subway.","지하철 일일 이용권을 샀어요.",""],["4","여행/자연","명사","고개/고갯길/산길","산을 넘어 반대편으로 이어지는 길","Snow closed the mountain pass.","눈이 와서 고갯길이 막혔어요.",""]]
 2	일상/직장	동사	plan	계획하다/예정하다/계획을 세우다	plæn	[["2","일상/직장","동사","계획하다/예정하다/계획을 세우다","앞으로 할 일","We plan to visit my aunt in June.","6월에 이모를 찾아뵐 계획이에요.",""],["2","직장","명사","계획/방안/안/대책","준비한 일","Do you have a backup plan?","대안이 있나요?",""]]
 2	일상/취미/감정	동사	prefer	더 좋아하다/선호하다	pɹəˈfɝ		I prefer metal shelves to plastic ones.	저는 플라스틱 선반보다 금속 선반이 더 좋아요.
 2	일상/감정	동사	promise	약속하다/맹세하다	ˈpɹɑməs	[["2","일상/감정","동사","약속하다/맹세하다","다짐을 전할 때","I promise I'll be on time.","시간을 꼭 지키겠다고 약속할게요.",""],["2","감정","명사","약속/다짐","서로 정한 일","Please keep your promise.","약속을 지켜 주세요.",""]]
@@ -515,15 +515,15 @@
 0	음식	명사	cookie	쿠키/과자	ˈkʊki		You can have a cookie or some candy.	쿠키 하나나 사탕을 조금 먹어도 돼.
 0	음식	명사	candy	사탕	ˈkændi		You can have a cookie or some candy.	쿠키 하나나 사탕을 조금 먹어도 돼.
 0	음식	동사	eat	먹다	it		I often eat chicken and rice for lunch.	저는 점심으로 닭고기와 밥을 자주 먹어요.
-0	음식	동사	drink	마시다	dɹɪŋk		I drink milk every morning.	저는 매일 아침 우유를 마셔요.
+0	음식	동사	drink	마시다	dɹɪŋk	[["0","음식","동사","마시다","우유가 든 잔을 입에 가져가는 동작","I drink milk every morning.","저는 매일 아침 우유를 마셔요.",""],["1","음식","명사","음료/마실 것/음료수/마실 거리","주문한 메뉴에 커피나 주스가 포함되는지 물을 때","Does the meal come with a drink?","식사에 음료가 포함되나요?",""]]
 0	음식	동사	cut	자르다/썰다/베다	kʌt	[["0","음식","동사","자르다/썰다/베다","칼로 요리할 때","Cut the apple in half.","사과를 반으로 자르세요.",""],["3","건강","명사","베인 상처/베인 자국/상처","손을 다쳤을 때","There's a small cut on my finger.","손가락에 살짝 베인 상처가 있어요.",""]]
-0	음식	동사	cook	요리하다	kʊk		Cook the meat for ten minutes.	고기를 10분 동안 익히세요.
+0	음식	동사	cook	요리하다	kʊk	[["0","음식","동사","요리하다","고기를 먹을 수 있게 익히는 동작","Cook the meat for ten minutes.","고기를 10분 동안 익히세요.",""],["1","음식/사회","명사","요리사/조리사","음식을 만드는 직업을 소개할 때","My sister works as a cook at a hotel.","제 누나는 호텔에서 요리사로 일해요.",""],["2","음식","동사","익다/익어 가다/조리되다","냄비 안의 재료에 열이 가해져 먹을 수 있게 될 때","The onions will cook in a few minutes.","양파는 몇 분이면 익을 거예요.",""]]
 1	음식	명사	breakfast	아침 식사/아침밥	ˈbɹɛkfəst		We had cereal for breakfast.	아침으로 시리얼을 먹었어요.	아침으로 무엇을 먹었는지 말할 때 for breakfast를 써요.
 1	음식	명사	lunch	점심 식사/점심	lʌntʃ		I packed a sandwich for lunch.	점심으로 먹을 샌드위치를 쌌어요.
 1	음식	명사	dinner	저녁 식사/저녁밥	ˈdɪnɚ		We're making pasta for dinner.	저녁으로 파스타를 만들고 있어요.
 1	음식	명사	meal	식사/끼니	mil		Thank you for the delicious meal.	맛있는 식사를 대접해 주셔서 고마워요.
 1	음식	명사	snack	간식	snæk		Plain yogurt is a healthy snack.	플레인 요구르트는 건강에 좋은 간식이에요.
-1	음식	명사	dish	요리/접시	dɪʃ		Which dish is this restaurant famous for?	이 식당은 어떤 요리로 유명해요?
+1	음식	명사	dish	요리/음식	dɪʃ	[["1","음식","명사","요리/음식","식당에서 어떤 메뉴가 유명한지 물을 때","Which dish is this restaurant famous for?","이 식당은 어떤 요리로 유명해요?",""],["1","음식/일상","명사","접시/그릇/식기","식사 뒤 설거지할 때 싱크대에 넣는 것","Please put the dirty dishes in the sink.","더러운 접시를 싱크대에 넣어 주세요.",""]]
 1	음식/기술	명사	menu	메뉴/메뉴판	ˈmɛnju		The waiter brought us a menu.	남자 종업원이 메뉴판을 가져다줬어요.	음식 목록은 menu, 각각의 요리는 dish라고 불러요.
 1	음식	명사	restaurant	식당/레스토랑	ˈɹɛstɚˌɑnt		Which dish is this restaurant famous for?	이 식당은 어떤 요리로 유명해요?
 1	음식	명사	cafe	카페/찻집	kəˈfeɪ		The cafe is next to a bakery.	카페는 빵집 옆에 있어요.
@@ -540,7 +540,7 @@
 1	음식	명사	chopsticks	젓가락	ˈtʃɑpˌstɪks		Can you eat noodles with chopsticks?	젓가락으로 국수를 먹을 수 있나요?	두 짝을 합쳐 a pair of chopsticks라고 해요.
 1	음식	명사	salt	소금	sɔlt		Add some salt and pepper.	소금과 후추를 조금 넣으세요.
 1	음식	명사	sugar	설탕	ˈʃʊɡɚ		Do you take sugar or cream in your coffee?	커피에 설탕이나 크림을 넣어 드세요?
-1	음식	명사	pepper	후추/고추	ˈpɛpɚ		Add some salt and pepper.	소금과 후추를 조금 넣으세요.
+1	음식	명사	pepper	후추/후춧가루/후추 가루	ˈpɛpɚ	[["1","음식","명사","후추/후춧가루/후추 가루","소금과 함께 뿌리는 작은 알갱이의 향신료","Add some salt and pepper.","소금과 후추를 조금 넣으세요.",""],["2","음식","명사","고추/고추 열매/피망/파프리카","빨간색이나 초록색의 길쭉하거나 통통한 채소","I sliced a green pepper for the salad.","샐러드에 넣을 피망을 하나 썰었어요.",""]]
 1	음식/자연	명사	oil	기름/식용유/석유	ɔɪl		Cook the onions in a little oil.	기름을 조금 두르고 양파를 익히세요.
 1	음식	명사	butter	버터	ˈbʌtɚ	[["1","음식","명사","버터","우유로 만들어 빵에 발라 먹는 식품","I like butter and jam on my toast.","토스트에 버터와 잼을 발라 먹는 걸 좋아해요.",""],["3","음식","동사","버터를 바르다/버터를 발라 주다","빵에 풍미를 더하는 동작","Could you butter the toast for me?","토스트에 버터 좀 발라 줄래요?",""]]
 1	음식	명사	honey	꿀	ˈhʌni		I made tea with honey and lemon.	꿀과 레몬을 넣어 차를 만들었어요.
@@ -563,7 +563,7 @@
 1	음식	명사	pasta	파스타	ˈpɑstə		We're making pasta for dinner.	저녁으로 파스타를 만들고 있어요.
 1	음식	명사	noodle	국수/면	ˈnudəl		Can you eat noodles with chopsticks?	젓가락으로 국수를 먹을 수 있나요?
 1	음식	명사	hamburger	햄버거	ˈhæmbɚɡɚ		I'd like a hamburger and a small soda.	햄버거 하나와 작은 탄산음료 한 잔 주세요.
-1	음식	명사	toast	토스트/건배	toʊst		I like butter and jam on my toast.	토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
+1	음식	명사	toast	토스트/구운 빵	toʊst	[["1","음식","명사","토스트/구운 빵","아침에 잼을 발라 먹는 것","I like butter and jam on my toast.","토스트에 버터와 잼을 발라 먹는 걸 좋아해요.",""],["2","음식","동사","빵을 굽다/노릇하게 굽다/굽다","빵을 바삭하게 익히는 동작","Could you toast my bagel?","제 베이글을 구워 주실 수 있나요?",""],["3","일상/음식","명사","건배/건배사","축하하는 자리에서 잔을 들며 한마디 할 때","Let's make a toast to the happy couple.","행복한 두 사람을 위해 건배합시다.",""]]
 1	음식	명사	cereal	시리얼/곡물	ˈsɪɹiəl		We had cereal for breakfast.	아침으로 시리얼을 먹었어요.
 1	음식	명사	pie	파이	paɪ		We made a pie with fresh peaches.	신선한 복숭아로 파이를 만들었어요.
 1	음식	명사	pancake	팬케이크	ˈpænˌkeɪk		I put sliced strawberries on my pancakes.	팬케이크 위에 얇게 썬 딸기를 올렸어요.
@@ -587,7 +587,7 @@
 2	음식	명사	recipe	조리법/레시피	ˈɹɛsəpi		This recipe calls for only three ingredients.	이 조리법에는 재료가 세 가지만 필요해요.	조리법에서 call for는 어떤 재료가 필요하다는 뜻이에요.
 2	음식	명사	ingredient	재료/식재료	ˌɪnˈɡɹidiənt		This recipe calls for only three ingredients.	이 조리법에는 재료가 세 가지만 필요해요.
 2	음식	명사	flavor	맛/풍미	ˈfleɪvɚ		Garlic adds flavor to the soup.	마늘을 넣으면 수프에 풍미가 더해져요.
-2	음식	명사	taste	맛/풍미	teɪst	[["2","음식","명사","맛/풍미","혀로 느끼는 것","I love the taste of fresh bread.","갓 구운 빵의 맛이 정말 좋아요.",""],["2","건강","동사","맛보다/맛을 보다/시식하다","간을 확인할 때","Taste the soup before you add salt.","소금을 넣기 전에 국물 맛을 보세요.",""],["3","취미/감정","명사","취향/기호/안목","음악 선호","We have the same taste in music.","우리 둘은 음악 취향이 같아요.",""]]
+2	음식	명사	taste	맛/풍미	teɪst	[["2","음식","명사","맛/풍미","혀로 느끼는 것","I love the taste of fresh bread.","갓 구운 빵의 맛이 정말 좋아요.",""],["2","건강","동사","맛보다/맛을 보다/시식하다","간을 확인할 때","Taste the soup before you add salt.","소금을 넣기 전에 국물 맛을 보세요.",""],["2","음식","동사","맛이 나다/맛이 느껴지다","음식을 입에 넣어 보니 시거나 달다고 느낄 때","These grapes taste sweet.","이 포도는 단맛이 나요.",""],["3","취미/감정","명사","취향/기호/안목","음악 선호","We have the same taste in music.","우리 둘은 음악 취향이 같아요.",""]]
 2	음식	명사	smell	냄새/향/향기	smɛl	[["2","음식","명사","냄새/향/향기","갓 구운 쿠키 앞에서","I love the smell of fresh cookies.","갓 구운 쿠키 냄새를 좋아해요.",""],["2","건강","동사","냄새를 맡다/냄새 맡다/향을 맡다","코로 확인할 때","Can you smell the flowers?","꽃향기가 느껴지나요?",""],["2","음식","동사","냄새가 나다/향이 나다","요리를 평가할 때","These rolls smell wonderful.","이 빵들에서 아주 좋은 냄새가 나요.",""]]
 2	음식/감정/사회	명사	choice	선택/선택지/선택권	tʃɔɪs		What's your first choice for dessert?	후식으로 뭘 제일 먹고 싶어요?
 2	음식/직장/기술/사회	명사	service	서비스/응대/봉사	ˈsɝvəs		We left a tip for the excellent service.	서비스가 훌륭해서 팁을 남겼어요.
@@ -602,7 +602,7 @@
 2	음식	명사	kettle	주전자	ˈkɛtəl		Boil some water in the kettle.	주전자에 물을 좀 끓이세요.
 2	음식	명사	jar	병/단지	dʒɑɹ		I can't get the lid off this jar.	이 병의 뚜껑이 안 열려요.	jar는 입구가 넓은 병이에요.	a jar of jam 잼 한 병
 2	음식	명사	mug	머그잔	mʌɡ		Pour the hot milk into a mug.	뜨거운 우유를 머그잔에 부으세요.
-0	일상	조동사	can	할 수 있다/할 줄 알다	kæn	[["0","일상","조동사","할 수 있다/할 줄 알다","능력","I can swim.","저는 수영할 줄 알아요.",""],["1","일상","조동사","~해도 되다/~해도 된다/해도 되다/해도 된다","상대의 허락을 구할 때","Can I sit here?","여기 앉아도 될까요?",""],["2","음식","명사","캔/통조림/깡통","음료 포장","He opened a can of soda.","그가 탄산음료 캔을 땄어요.",""]]
+0	일상	조동사	can	할 수 있다/할 줄 알다	kæn	[["0","일상","조동사","할 수 있다/할 줄 알다","능력","I can swim.","저는 수영할 줄 알아요.",""],["1","일상","조동사","~해도 되다/~해도 된다/해도 되다/해도 된다","상대의 허락을 구할 때","Can I sit here?","여기 앉아도 될까요?",""],["2","음식","명사","캔/통조림/깡통","음료 포장","He opened a can of soda.","그가 탄산음료 캔을 땄어요.",""],["4","음식","동사","통조림으로 만들다/통조림에 넣다/통조림으로 보존하다","과일이나 채소를 가공해 금속 용기에 밀봉하는 작업","They can the peaches at a nearby factory.","근처 공장에서 복숭아를 통조림으로 만들어요.",""]]
 2	음식	명사	lid	뚜껑	lɪd		I can't get the lid off this jar.	이 병의 뚜껑이 안 열려요.
 2	음식	명사	container	용기/그릇	kənˈteɪnɚ		Store the leftovers in a plastic container.	남은 음식은 플라스틱 용기에 보관하세요.
 2	음식	명사	packet	작은 봉지	ˈpækət		Is there a packet of mustard in the bag?	봉지 안에 겨자 한 봉지가 있나요?
@@ -658,14 +658,14 @@
 2	음식	동사	boil	끓이다/가열하다	bɔɪl	[["2","음식","동사","끓이다/가열하다","주전자에 물을 데울 때","Boil some water in the kettle.","주전자에 물을 좀 끓이세요.",""],["2","음식","동사","끓다/끓어오르다","국물에서 기포가 올라올 때","The water is boiling now.","지금 물이 끓고 있어요.",""],["2","음식","동사","삶다/물에 익히다","달걀이나 감자를 뜨거운 물에 익힐 때","Boil the potatoes until they are soft.","감자가 부드러워질 때까지 삶으세요.",""]]
 2	음식	동사	fry	튀기다/볶다	fɹaɪ		Fry the potatoes in a large pan.	큰 팬에 감자를 기름에 익혀 주세요.
 2	음식	동사	bake	굽다/오븐에 굽다	beɪk		I bake bread every Sunday.	저는 일요일마다 빵을 구워요.	오븐의 열로 빵이나 케이크를 구울 때 써요.
-2	음식	동사	grill	그릴에 굽다	ɡɹɪl		Let's grill some salmon for dinner.	저녁으로 연어를 구워 먹자.
+2	음식	동사	grill	그릴에 굽다	ɡɹɪl	[["2","음식","동사","그릴에 굽다","석쇠 위에 연어를 올려서 익힐 때","Let's grill some salmon for dinner.","저녁으로 연어를 구워 먹자.",""],["2","음식","명사","그릴/석쇠/구이판","바비큐를 할 때 고기를 올려놓는 도구","The burgers are on the grill.","햄버거 패티가 그릴 위에 있어요.",""]]
 2	음식/자연	동사	pour	붓다/따르다/쏟아지다	pɔɹ		Pour the hot milk into a mug.	뜨거운 우유를 머그잔에 부으세요.
 2	음식	동사	serve	제공하다/차려 주다/내다/대접하다	sɝv	[["2","음식","동사","제공하다/차려 주다/내다/대접하다","음식을 내올 때","What time do you serve breakfast?","아침 식사는 몇 시에 제공하세요?",""],["2","취미","동사","서브하다/공을 넣다/서브를 넣다","테니스나 배구에서 공을 쳐서 경기를 시작할 때","It's your turn to serve.","이제 네가 서브할 차례야.",""],["2","취미","명사","서브/첫 공","테니스 등에서 각 점수의 시작에 치는 공","Your first serve was too long.","첫 서브가 너무 길었어요.",""],["3","사회","동사","봉사하다/기여하다/섬기다","공동체를 위한 활동","I want to serve my community.","제가 사는 지역 사회를 위해 봉사하고 싶어요.",""],["3","직장/일상","동사","역할을 하다/쓰이다/기능하다","무엇의 쓰임이나 기능을 설명할 때","The sofa can serve as a bed.","이 소파는 침대로도 쓸 수 있어요.",""]]
 2	음식/학교/직장	동사	prepare	준비하다	pɹiˈpɛɹ		We helped prepare the turkey for dinner.	우리는 저녁 식사로 먹을 칠면조를 준비하는 걸 도왔어요.
 2	음식/건강	동사	chew	씹다	tʃu		Chew each bite before you swallow.	한입씩 입에 넣은 음식을 씹은 다음 삼키세요.
 2	음식/건강	동사	swallow	삼키다	ˈswɑloʊ		Chew each bite before you swallow.	한입씩 입에 넣은 음식을 씹은 다음 삼키세요.
 2	음식	동사	smoke	훈제하다/훈연하다	smoʊk	[["2","음식","동사","훈제하다/훈연하다","음식 조리법","They smoke the fish over wood chips.","나무 조각을 태운 연기로 생선을 훈제해요.",""],["2","자연","명사","연기","공기 중에 보이는 것","Smoke rose from the chimney.","굴뚝에서 연기가 피어올랐어요.",""],["2","건강/사회","동사","담배를 피우다/흡연하다/담배 피다","금연 공간","You can't smoke inside.","실내에서는 담배를 피우면 안 돼요.",""]]
-2	음식	동사	heat	데우다/가열하다/뜨겁게 하다	hit	[["2","음식","동사","데우다/가열하다/뜨겁게 하다","요리 준비","Heat the oil in a pan.","팬에 기름을 데우세요.",""],["2","자연","명사","더위/열기/열","여름 날씨","We stayed inside to escape the heat.","더위를 피하려고 실내에 있었어요.",""],["2","일상","명사","난방/난방비","집 안의 온도를 올리거나 그 비용을 낼 때","Does the rent include heat?","월세에 난방비가 포함돼요?",""]]
+2	음식	동사	heat	데우다/가열하다/뜨겁게 하다	hit	[["2","음식","동사","데우다/가열하다/뜨겁게 하다","요리 준비","Heat the oil in a pan.","팬에 기름을 데우세요.",""],["2","자연","명사","더위/열기/열","여름 날씨","We stayed inside to escape the heat.","더위를 피하려고 실내에 있었어요.",""],["2","일상","명사","난방/난방비","집 안의 온도를 올리거나 그 비용을 낼 때","Does the rent include heat?","월세에 난방비가 포함돼요?",""],["2","음식","명사","불/화력/불의 세기/열","요리할 때 가스레인지의 세기를 조절하는 상황","Reduce the heat and stir the sauce.","불을 줄이고 소스를 저으세요.",""]]
 1	음식/자연	동사	feed	먹이를 주다/먹이다/밥을 주다	fid	[["1","음식/자연","동사","먹이를 주다/먹이다/밥을 주다","배고픈 반려동물을 돌볼 때","It's my turn to feed the cat.","제가 고양이 밥을 줄 차례예요.",""],["3","기술","명사","게시물 목록/피드/소식란","소셜 미디어에서 새 소식을 훑어볼 때","That video appeared in my feed.","그 영상이 제 피드에 떴어요.",""]]
 2	음식/직장	동사	pack	포장하다/싸다/꾸리다	pæk	[["2","음식/직장","동사","포장하다/싸다/꾸리다","점심이나 작은 물건을 챙겨 담을 때","I pack my lunch every morning.","저는 매일 아침 점심 도시락을 싸요.",""],["2","여행","동사","짐을 싸다/짐을 꾸리다/챙기다","여행을 위해 가방을 준비할 때","I still need to pack for the trip.","아직 여행 짐을 싸야 해요.",""],["2","쇼핑","명사","묶음/한 팩/팩","여러 개가 한 포장으로 나올 때","We need a pack of batteries.","건전지 한 묶음이 필요해요.",""]]
 2	음식	형용사	spicy	매운	ˈspaɪsi		One red chili made the soup too spicy.	빨간 고추 하나 때문에 국이 너무 매워졌어요.
@@ -722,11 +722,11 @@
 3	음식	명사	coconut	코코넛	ˈkoʊkəˌnʌt		Do you use coconut milk in this curry?	이 카레에 코코넛 밀크가 들어가나요?
 3	음식	명사	biscuit	비스킷	ˈbɪskɪt		I had a warm biscuit with butter and honey.	따뜻한 비스킷에 버터와 꿀을 곁들여 먹었어요.	미국에서 biscuit은 겉이 노릇하고 속이 부드러운 작은 빵을 뜻하기도 해요.
 3	음식	동사	stir	휘젓다/젓다	stɝ		Stir until the butter melts.	버터가 녹을 때까지 저어 주세요.	until 뒤에 어디까지 계속할지를 문장으로 말해요.
-3	음식	동사	peel	껍질을 벗기다	pil		Do I need to peel the apples first?	사과 껍질부터 벗겨야 하나요?
+3	음식	동사	peel	껍질을 벗기다	pil	[["3","음식","동사","껍질을 벗기다","사과나 감자의 겉을 제거하는 동작","Do I need to peel the apples first?","사과 껍질부터 벗겨야 하나요?",""],["3","음식","명사","껍질/과일 껍질","귤을 먹고 남은 겉 부분","I put the orange peel in the compost bin.","오렌지 껍질을 퇴비통에 넣었어요.",""]]
 3	음식	동사	chop	잘게 썰다	tʃɑp		Could you chop the onion into small pieces?	양파를 잘게 썰어 줄래요?	chop 뒤에 재료를, into 뒤에 썰어 낼 모양이나 크기를 말해요.
 1	자연	명사	season	계절/철	ˈsizən	[["1","자연","명사","계절/철","일 년의 구분","Which season do you like best?","어느 계절을 제일 좋아하세요?",""],["2","취미","명사","시즌/경기 기간/경기 철","해마다 특정 운동 경기가 열리는 기간","The baseball season starts in spring.","야구 시즌은 봄에 시작해요.",""],["3","음식","동사","양념하다/간을 하다/간하다","음식에 풍미를 더할 때","Season the vegetables with salt and pepper.","채소에 소금과 후추로 간을 하세요.",""]]
 3	음식/자연	동사	spread	펴 바르다/퍼뜨리다/퍼지다	spɹɛd		Spread a little butter on each slice of bread.	빵 한 쪽마다 버터를 조금씩 발라 주세요.	spread A on B는 A를 B 위에 펴 바른다는 뜻이에요.
-3	음식/자연	동사	roll	굴리다/말다/구르다	ɹoʊl		Roll the dough into small balls.	반죽을 굴려 작은 공 모양으로 만들어요.
+2	음식	명사	roll	롤빵/작고 둥근 빵/둥근 빵	ɹoʊl	[["2","음식","명사","롤빵/작고 둥근 빵/둥근 빵","수프 옆에 곁들여 내는 작은 빵","Would you like a warm roll with your soup?","수프에 따뜻한 롤빵을 곁들여 드릴까요?",""],["2","일상/음식","동사","말다/둘둘 말다/감다","종이나 천을 돌돌 접는 동작","Roll up the mat when you're done.","다 쓰고 나면 매트를 말아 주세요.",""],["2","자연/일상","동사","구르다/굴러가다/굴러 떨어지다","공이 경사진 길을 따라 움직일 때","We watched the ball roll down the hill.","우리는 공이 언덕 아래로 굴러가는 걸 봤어요.",""],["3","음식/자연","동사","굴리다/굴려서 만들다","반죽을 손으로 동그랗게 만들 때","Roll the dough into small balls.","반죽을 굴려 작은 공 모양으로 만들어요.",""]]
 3	음식	동사	roast	굽다/볶다	ɹoʊst		Let's roast the vegetables in the oven.	오븐에 채소를 구워요.	주로 오븐의 뜨거운 공기로 익힐 때 roast를 써요.
 3	음식/자연	동사	melt	녹다/녹이다	mɛlt		Stir until the butter melts.	버터가 녹을 때까지 저어 주세요.
 3	음식/자연	동사	freeze	얼다/얼리다	fɹiz		I freeze ripe bananas so I always have frozen fruit for smoothies.	스무디에 넣을 냉동 과일을 늘 쓸 수 있도록 잘 익은 바나나를 얼려 둬요.	freeze는 얼리다, frozen은 이미 언 상태를 나타내요.
@@ -833,7 +833,7 @@
 2	쇼핑	명사	cashier	계산원	kæˈʃɪɹ		The cashier wrapped the gift for me.	계산원이 선물을 포장해 줬어요.
 1	학교/직장	동사	check	확인하다/점검하다/살펴보다	tʃɛk	[["1","학교/직장","동사","확인하다/점검하다/살펴보다","출발 전 준비","Check the time before you leave.","출발하기 전에 시간을 확인하세요.",""],["2","쇼핑/직장","명사","수표/은행 수표","은행에서 쓰는 지급 수단","Can I pay by check?","수표로 결제할 수 있나요?",""],["2","음식/여행","명사","계산서/청구서","미국 식당에서 식사를 마친 뒤","Could we get the check, please?","계산서 좀 주시겠어요?",""],["2","직장","명사","확인/점검/검사","업무 마무리","Let's do one final check.","마지막으로 한 번 점검해 봐요.",""],["3","건강","동사","검사하다/점검하다/확인하다","기기 정비","A mechanic will check the brakes.","정비사가 브레이크를 검사할 거예요.",""]]
 2	쇼핑	명사	credit	신용/외상	ˈkɹɛdət	[["2","쇼핑","명사","신용/외상","나중에 결제하는 방식","We bought the sofa on credit.","우리는 소파를 외상으로 샀어요.",""],["3","학교","명사","학점/이수 학점","대학 졸업 요건을 채울 때","I need one more credit to graduate.","졸업하려면 한 학점이 더 필요해요.",""],["3","직장","명사","공로/인정","누가 성과를 이뤘는지 밝힐 때","She gave her team all the credit.","그녀는 모든 공을 팀에 돌렸어요.",""]]
-2	쇼핑	명사	deal	거래/합의/계약	dil	[["2","쇼핑","명사","거래/합의/계약","협상을 마쳤을 때","We finally made a deal.","마침내 거래가 성사됐어요.",""],["3","감정","동사","다루다/대처하다/처리하다","문제 해결","How do you deal with stress?","스트레스에 어떻게 대처하세요?",""]]
+2	쇼핑	명사	deal	거래/합의/계약	dil	[["2","쇼핑","명사","거래/합의/계약","협상을 마쳤을 때","We finally made a deal.","마침내 거래가 성사됐어요.",""],["2","쇼핑","명사","가격 조건/구매 조건/가격/조건","같은 물건을 더 싸게 살 수 있는지 비교할 때","The larger box is a better deal.","큰 상자를 사는 게 가격 면에서 더 이득이에요.",""],["3","감정","동사","다루다/대처하다/처리하다","문제 해결","How do you deal with stress?","스트레스에 어떻게 대처하세요?",""]]
 2	쇼핑/직장	명사	delivery	배달/배송	dɪˈlɪvɚi		The delivery driver left a package at my door.	배달 기사님이 문 앞에 소포를 두고 가셨어요.
 2	쇼핑	명사	package	소포/꾸러미	ˈpækədʒ		The delivery driver left a package at my door.	배달 기사님이 문 앞에 소포를 두고 가셨어요.
 2	쇼핑/기술/감정/사회	명사	quality	품질/자질/질	ˈkwɑləti		Compare the quality of the two bags.	두 가방의 품질을 비교해 보세요.
@@ -1972,7 +1972,7 @@
 2	직장	형용사	weekly	매주의	ˈwikli		We have a weekly meeting on Mondays.	우리는 매주 월요일에 회의를 해요.
 2	직장	형용사	monthly	매달의	ˈmʌnθli		What's your average monthly income?	한 달 평균 소득이 얼마인가요?
 2	직장	형용사	annual	연간의	ˈænjuəl		The job offers an annual salary of sixty thousand dollars.	이 일자리의 연봉은 6만 달러예요.
-2	직장	형용사	regular	정기적인/규칙적인	ˈɹɛɡjəlɚ		We take regular breaks during long meetings.	긴 회의를 할 때는 규칙적으로 쉬는 시간을 가져요.
+2	직장	형용사	regular	정기적인/규칙적인	ˈɹɛɡjəlɚ	[["2","직장","형용사","정기적인/규칙적인","일정한 간격을 두고 반복하는 활동","We take regular breaks during long meetings.","긴 회의를 할 때는 규칙적으로 쉬는 시간을 가져요.",""],["2","일상/음식/쇼핑","형용사","일반적인/보통의/평소의/기본의/통상의","할인이나 특별 행사가 적용되지 않는 평소 가격","Is this the regular price?","이게 평소 가격인가요?",""]]
 2	직장	명사	position	직책/직위/일자리/자리	pəˈzɪʃən	[["2","직장","명사","직책/직위/일자리/자리","구인 공고에서 지원할 대상","Is the position still open?","아직 그 자리를 채용 중인가요?",""],["2","일상/여행","명사","위치/자리","지도에 표시된 장소","The blue dot shows your position.","파란 점이 현재 위치를 보여 줘요.",""],["3","사회/직장","명사","입장/견해/태도","어떤 사안에 대한 생각","What's your position on the proposal?","그 제안에 대해 어떤 입장이세요?",""],["3","건강","명사","자세/몸의 위치","편하게 앉거나 누울 때","Find a comfortable position.","편안한 자세를 찾아보세요.",""]]
 3	직장	명사	occupation	직업/직무	ˌɑkjəˈpeɪʃən		What should I write under "occupation" on this form?	이 양식의 직업란에 뭐라고 적으면 될까요?	대화에서는 직업을 물을 때 What do you do?를 자주 써요.
 2	자연	명사	branch	나뭇가지/가지	bɹæntʃ	[["2","자연","명사","나뭇가지/가지","나무에서","A bird landed on a branch.","새 한 마리가 나뭇가지에 내려앉았어요.",""],["3","직장","명사","지점/분점","은행이나 가게","Our bank has a branch in Seoul.","우리 은행에는 서울 지점이 있어요.",""]]
@@ -2646,7 +2646,7 @@
 4	건강	명사	rash	발진	ɹæʃ
 4	건강	명사	swelling	부기/부종	ˈswɛlɪŋ
 4	건강	명사	nausea	메스꺼움/구역질	ˈnɔziə
-4	건강	명사	chill	오한	tʃɪl
+3	음식	동사	chill	차갑게 식히다/차게 하다/냉장하다/차게 식히다	tʃɪl	[["3","음식","동사","차갑게 식히다/차게 하다/냉장하다/차게 식히다","먹기 전에 음료나 디저트를 냉장고에 넣어 둘 때","Chill the dessert for an hour before serving.","디저트는 내기 전에 한 시간 동안 차갑게 식혀 주세요.",""],["4","건강","명사","오한","감기에 걸려 몸이 갑자기 으슬으슬할 때","I had a fever and chills last night.","어젯밤에 열이 나고 오한이 들었어요.",""]]
 4	건강	명사	obesity	비만	oʊˈbisəti
 4	건강	명사	hygiene	위생	ˈhaɪˌdʒin
 4	건강	동사	prescribe	처방하다	pɹəˈskɹaɪb
@@ -3566,7 +3566,7 @@
 3	자연	형용사	rough	거친	ɹʌf		The sea was too rough for a boat trip.	바다가 너무 거칠어서 배를 타고 나갈 수 없었어요.
 3	자연	형용사	silent	조용한	ˈsaɪlənt		For a moment, the whole forest was silent.	잠시 온 숲이 고요했어요.
 3	자연	형용사	pure	순수한/깨끗한	pjʊɹ		My grandmother gave me a ring made of pure gold.	할머니가 순금으로 만든 반지를 주셨어요.
-3	자연	형용사	rare	희귀한/드문	ɹɛɹ		It's rare to see snow here in April.	이곳에서 4월에 눈을 보기는 드물어요.
+3	자연	형용사	rare	희귀한/드문	ɹɛɹ	[["3","자연","형용사","희귀한/드문","4월에는 눈이 좀처럼 안 온다는 말","It's rare to see snow here in April.","이곳에서 4월에 눈을 보기는 드물어요.",""],["3","음식","형용사","살짝 익힌/레어로 구운/덜 익힌/레어","스테이크 안쪽이 빨갛게 남도록 주문할 때","I'd like my steak rare, please.","제 스테이크는 레어로 해 주세요.",""]]
 2	일상	명사	living	생계/생활/생활비/밥벌이	ˈlɪvɪŋ	[["2","일상","명사","생계/생활/생활비/밥벌이","매일 필요한 비용을 일해서 충당하는 상황","What do you do for a living?","무슨 일을 하세요?",""],["3","자연","형용사","살아 있는","생물이 현재 생명을 유지하는 상태","The class made a list of living things in the pond.","우리 반은 연못에 사는 생물 목록을 만들었어요.",""]]
 3	자연	형용사	endangered	멸종 위기에 처한	ɛnˈdeɪndʒɚd		The park is home to several endangered species.	이 공원에는 여러 멸종 위기종이 살아요.
 3	자연	형용사	extinct	멸종된	ɪkˈstɪŋkt		When did this animal become extinct?	이 동물은 언제 멸종했나요?	종이 완전히 사라진 상태는 extinct, 사라질 위험에 처한 상태는 endangered라고 해요.
@@ -7189,7 +7189,7 @@
 4	음식	명사	colander	물 빠지는 바구니/물기를 빼는 체/채반	ˈkɑləndɚ		Drain the pasta in a colander.	파스타를 채반에 밭쳐 물기를 빼세요.
 4	음식	명사	sieve	고운 체/체	sɪv		Sift the flour through a fine sieve.	밀가루를 고운 체에 내리세요.	가운데 ie를 짧은 모음 하나로 읽어요.
 4	음식	명사	ramekin	작은 오븐용 그릇/라메킨	ˈɹæməkɪn		Each guest got a small ramekin of custard.	손님마다 작은 라메킨에 담긴 커스터드를 받았어요.
-1	음식/자연	명사	bunch	송이/다발/묶음	bʌntʃ	[["1","음식/자연","명사","송이/다발/묶음","포도나 꽃처럼 여럿이 붙은 것의 단위","I bought a bunch of grapes.","포도 한 송이를 샀어요.",""],["2","일상","명사","무리/여럿/한 무리/많은 수","여러 사람이나 물건을 편하게 가리킬 때","A bunch of friends came over.","친구 여럿이 집에 놀러 왔어요.",""]]
+1	음식/자연	명사	bunch	송이/다발/묶음	bʌntʃ	[["1","음식/자연","명사","송이/다발/묶음","포도나 꽃처럼 여럿이 붙은 것의 단위","I bought a bunch of grapes.","포도 한 송이를 샀어요.",""],["2","일상","명사","무리/여럿/한 무리/많은 수","여러 사람이나 물건을 편하게 가리킬 때","A bunch of friends came over.","친구 여럿이 집에 놀러 왔어요.",""],["2","음식","명사","단/다발/묶음","파나 시금치를 한데 묶어 파는 단위","I'd like a bunch of spinach.","시금치 한 단 주세요.",""]]
 2	음식	명사	gallon	갤런	ˈɡælən		We bought a gallon of milk.	우유 한 갤런을 샀어요.
 2	음식	명사	ounce	온스	aʊns		The recipe calls for one ounce of butter.	조리법에는 버터 한 온스가 필요하다고 나와요.	무게 단위 ounce는 oz로 줄여요. 용량을 재는 fluid ounce와 구분해요.
 2	음식	명사	milliliter	밀리리터	ˈmɪləˌlitɚ		This little spoon holds one milliliter.	이 작은 숟가락에는 1밀리리터가 들어가요.	미국에서는 milliliter, 영국에서는 millilitre로 써요.
@@ -8135,3 +8135,136 @@
 3	일상	수사	ninetieth	아흔 번째/아흔째/90번째	ˈnaɪntiɪθ		She scored in the ninetieth minute.	그 선수가 경기 90분에 골을 넣었어요.
 3	일상	수사	hundredth	백 번째/백째/100번째	ˈhʌndɹətθ		This is my hundredth English lesson.	이번이 제 백 번째 영어 수업이에요.
 3	일상	수사	thousandth	천 번째/천째/1000번째	ˈθaʊzənθ		The museum welcomed its thousandth visitor today.	박물관은 오늘 천 번째 관람객을 맞이했어요.
+1	음식	명사	bun	둥근 빵/작고 둥근 빵/번/빵	bʌn		The burger comes on a soft bun.	그 햄버거는 부드러운 둥근 빵에 넣어 나와요.
+1	음식	명사	cupcake	컵케이크/컵 케이크	ˈkʌpˌkeɪk		I put a candle on her cupcake.	그 아이의 컵케이크에 초를 하나 꽂았어요.
+1	음식	명사	supper	저녁 식사/저녁/저녁밥	ˈsʌpɚ		What are we having for supper?	우리 저녁으로 뭘 먹어요?	저녁에 먹는 식사를 가리켜요. 미국에서는 dinner도 많이 써요.
+1	음식	명사	teacup	찻잔/차를 마시는 잔	ˈtiˌkʌp		Your teacup is on the tray.	네 찻잔은 쟁반 위에 있어.
+2	음식	명사	refill	리필/한 번 더 채워 주는 양/다시 채우기	ˈɹifɪl	[["2","음식","명사","리필/한 번 더 채워 주는 양/다시 채우기","다 마신 커피를 한 잔 더 부탁하는 상황","Could I get a refill on my coffee?","커피 좀 더 주시겠어요?","","","리필 한 잔을 뜻할 때는 a refill이라고 해요.",""],["2","음식","동사","다시 채우다/리필하다/한 번 더 채우다","비운 잔에 음료를 한 번 더 부어 달라고 할 때","Could you refill my water glass?","제 물잔을 다시 채워 주시겠어요?","ˌɹiˈfɪl"]]
+2	음식	명사	takeout	포장 음식/포장 주문/테이크아웃/포장	ˈteɪkaʊt		Let's get takeout instead of cooking tonight.	오늘 저녁에는 요리하지 말고 음식을 포장해 오자.	미국에서 음식을 포장해 갈 때 쓰는 말이에요. 주문할 때는 to go라고 해도 돼요.
+2	음식	명사	potluck	각자 음식을 가져오는 모임/각자 요리를 가져오는 식사 모임/음식을 하나씩 가져오는 파티/포트럭	ˈpɑtˌlʌk		I'm bringing a salad to the potluck.	각자 음식을 가져오는 모임에 샐러드를 가져갈 거예요.
+2	음식	명사	combo	세트 메뉴/세트/묶음 메뉴/콤보	ˈkɑmˌboʊ		Does the combo include a drink?	세트 메뉴에 음료가 포함돼 있나요?
+2	음식	명사	drive-through	드라이브스루/차에 탄 채 주문하는 곳/차에서 주문하는 매장/드라이브 스루	ˈdɹaɪvθɹu		We got breakfast at the drive-through.	차에 탄 채로 아침 식사를 주문해서 받았어요.	간판에서는 drive-thru로 줄여 쓰기도 해요.
+2	음식	명사	deli	즉석 식품점/조리 식품점/조리 식품 코너/델리	ˈdɛli		The deli across the street makes great sandwiches.	길 건너 조리 식품점은 샌드위치를 정말 잘 만들어요.
+2	음식	명사	steakhouse	스테이크 전문점/스테이크 식당/스테이크 하우스	ˈsteɪkˌhaʊs		The steakhouse is full tonight.	오늘 저녁에는 스테이크 전문점에 빈자리가 없어요.
+2	음식	명사	tumbler	텀블러/손잡이 없는 잔/음료용 컵	ˈtʌmblɚ		Can you put the tea in my tumbler?	차를 제 텀블러에 담아 주시겠어요?
+2	음식	명사	mocha	모카/모카 커피/카페모카/카페 모카	ˈmoʊkə		I'd like an iced mocha without cream.	크림을 뺀 아이스 모카 한 잔 주세요.
+2	음식	명사	caramel	캐러멜/카라멜	ˈkɑɹməl		She poured warm caramel over the apples.	그녀는 사과 위에 따뜻한 캐러멜을 부었어요.
+2	음식	명사	caffeine	카페인	ˈkæfin		Does this tea contain caffeine?	이 차에 카페인이 들어 있나요?
+2	음식	명사	thirst	갈증/목마름	θɝst		A glass of cold water took away my thirst.	찬물 한 잔을 마시니 갈증이 풀렸어요.
+3	음식	명사	takeaway	포장 음식/포장 주문/테이크아웃	ˈteɪkəˌweɪ		We picked up a takeaway on the way home.	우리는 집에 오는 길에 포장 음식을 찾아왔어요.	포장 음식을 가리키는 영국식 표현이에요. 미국에서는 주로 takeout을 써요.
+3	음식	명사	bistro	작은 식당/작은 프랑스식 식당/비스트로	ˈbɪstɹoʊ		We had lunch at a small bistro near the station.	우리는 역 근처의 작은 식당에서 점심을 먹었어요.
+3	음식	명사	eatery	음식점/식당/간이 식당	ˈitɚi		This local eatery serves breakfast all day.	이 동네 식당은 하루 종일 아침 메뉴를 팔아요.
+3	음식	명사	brewery	양조장/맥주 양조장/맥주 공장	ˈbɹuɚi		An old brewery is now an art museum.	예전 맥주 양조장이 지금은 미술관이에요.
+3	음식	명사	tonic	토닉 워터/토닉워터/탄산이 든 쌉쌀한 음료	ˈtɑnɪk		Would you like some lime in your tonic?	토닉 워터에 라임을 조금 넣어 드릴까요?
+3	음식	명사	craving	강한 욕구/무언가가 몹시 당기는 마음/갈망/간절한 바람	ˈkɹeɪvɪŋ		I have a craving for chocolate.	초콜릿이 몹시 당겨요.	a craving for 뒤에 먹고 싶은 음식을 넣어요.
+3	음식	명사	mouthful	한입/한 모금/입에 가득 넣은 양	ˈmaʊθˌfʊl		He took a mouthful of soup and smiled.	그는 수프를 한 모금 먹고 미소 지었어요.
+3	음식	형용사	fizzy	탄산이 있는/거품이 톡톡 이는/톡 쏘는	ˈfɪzi		I want something cold and fizzy.	시원하고 탄산이 톡 쏘는 게 마시고 싶어요.
+3	음식	형용사	carbonated	탄산이 든/탄산이 있는/탄산을 넣은	ˈkɑɹbəˌneɪtɪd		Is this water carbonated?	이 물은 탄산수인가요?
+3	음식	형용사	nonalcoholic	무알코올의/알코올이 없는/무알코올	ˌnɑˌnælkəˈhɑlɪk		They have a separate list of nonalcoholic drinks.	그곳에는 무알코올 음료 목록이 따로 있어요.
+3	음식	형용사	decaffeinated	카페인을 제거한/카페인을 뺀/디카페인의/디카페인	dɪˈkæfəneɪtɪd		Can I have decaffeinated coffee instead?	대신 디카페인 커피로 주실 수 있나요?	주문할 때는 짧게 decaf라고도 해요.
+3	음식	동사	quench	갈증을 풀다/갈증을 해소하다/목을 축이다	kwɛntʃ		I drank some cold water to quench my thirst.	갈증을 풀려고 찬물을 조금 마셨어요.
+3	음식	동사	starve	굶주리다/굶다/몹시 배고프다	stɑɹv		We'll starve if we wait until midnight to eat.	자정까지 기다렸다가 먹으면 배고파 죽겠어.	일상에서는 아주 배고프다는 뜻으로 I'm starving.이라고도 해요.
+2	음식	명사	kale	케일	keɪl		I added a handful of kale to the soup.	수프에 케일을 한 줌 넣었어요.
+2	음식	명사	chickpea	병아리콩/이집트콩	ˈtʃɪkpi		We mixed chickpeas with rice.	우리는 밥에 병아리콩을 섞었어요.
+2	음식	명사	mandarin	귤/감귤/만다린 오렌지	ˈmændɚən		These mandarins are easy to peel.	이 귤들은 껍질이 잘 벗겨져요.
+2	음식	명사	papaya	파파야	pəˈpaɪə		She cut the papaya in half and removed the seeds.	그녀는 파파야를 반으로 갈라 씨를 뺐어요.
+2	음식	명사	guava	구아바	ˈɡwɑvə		Would you like to try some guava juice?	구아바 주스 좀 드셔 보실래요?
+3	음식	명사	nectarine	천도복숭아/천도 복숭아	ˌnɛktəˈɹin		A nectarine has smooth skin.	천도복숭아는 껍질이 매끈해요.
+3	음식	명사	cantaloupe	캔털루프 멜론/캔털루프/속이 주황색인 멜론/멜론	ˈkæntəˌloʊp		The inside of this cantaloupe is bright orange.	이 멜론의 속은 선명한 주황색이에요.
+3	음식	명사	pulp	과육/과일의 부드러운 속살/과일 건더기	pʌlp		I like orange juice with lots of pulp.	저는 과육이 많이 들어 있는 오렌지 주스가 좋아요.
+3	음식	명사	flesh	속살/과육/과일의 살	flɛʃ		The white flesh of the pear was sweet.	배의 하얀 속살이 달았어요.
+3	음식	명사	core	과일의 심/심/씨가 든 가운데 부분	kɔɹ	[["3","음식","명사","과일의 심/심/씨가 든 가운데 부분","사과에서 씨가 들어 있어 도려내는 부분","Cut the core out of the apple.","사과의 심을 도려내세요.",""],["3","학교/일상/직장","명사","핵심/중심/핵심부","여러 쟁점 중에서 가장 중요한 부분","Trust is at the core of our work.","신뢰가 우리 업무의 핵심이에요.",""]]
+3	음식	명사	zest	감귤류의 겉껍질/레몬이나 오렌지의 겉껍질/제스트/과일 겉껍질	zɛst		Add some lemon zest to the cake batter.	케이크 반죽에 레몬 겉껍질을 갈아 조금 넣으세요.
+3	음식	명사	shallot	샬롯/작은 양파의 일종/샬럿	ʃəˈlɑt		Chop the shallots before you heat the oil.	기름을 달구기 전에 샬롯을 잘게 다지세요.
+3	음식	명사	cilantro	고수/고수 잎	səˈlæntɹoʊ		Could you leave out the cilantro?	고수는 빼 주시겠어요?	미국 식당에서 고수 잎을 가리킬 때 자주 쓰는 말이에요.
+3	음식	명사	coriander	고수/고수 씨/코리앤더	ˈkɔɹiændɚ		I crushed the coriander seeds with a spoon.	고수 씨를 숟가락으로 으깼어요.	미국에서는 씨앗이나 향신료를, 영국에서는 잎도 가리켜요.
+3	음식	명사	thyme	타임/백리향/허브의 일종	taɪm		The potatoes smell of garlic and thyme.	감자에서 마늘과 타임 향이 나요.	시간을 뜻하는 time과 소리가 같아요.
+3	음식	명사	watercress	물냉이/워터크레스	ˈwɔtɚˌkɹɛs		There's fresh watercress in this salad.	이 샐러드에는 신선한 물냉이가 들어 있어요.
+3	음식	명사	arugula	루콜라/아루굴라/로켓 샐러드 잎	əˈɹuɡələ		We put fresh arugula on the pizza.	우리는 피자 위에 신선한 루콜라를 올렸어요.
+3	음식	명사	saffron	사프란/샤프란/사프란 향신료	ˈsæfɹən		A little saffron gives the rice a golden color.	사프란을 조금 넣으면 밥이 황금빛을 띠어요.
+3	음식	명사	pecan	피칸/피칸 열매	pɪˈkɑn		I put a few pecans on my oatmeal.	오트밀 위에 피칸을 몇 알 올렸어요.
+4	음식	명사	rhubarb	루바브/식용 대황	ˈɹuˌbɑɹb		We made a pie with strawberries and rhubarb.	우리는 딸기와 루바브로 파이를 만들었어요.
+2	음식	형용사	unripe	덜 익은/아직 익지 않은/설익은	ʌnˈɹaɪp		This unripe peach is still hard.	이 덜 익은 복숭아는 아직 딱딱해요.
+2	음식	형용사	overripe	너무 익은/지나치게 익은/과숙한	ˌoʊvɚˈɹaɪp		Use overripe bananas to make banana bread.	너무 익은 바나나로 바나나 빵을 만들어 보세요.
+2	음식	형용사	homegrown	집에서 기른/집에서 재배한/직접 기른/직접 키운	ˌhoʊmˈɡɹoʊn		My neighbor gave me some homegrown tomatoes.	이웃이 직접 기른 토마토를 좀 주셨어요.
+2	음식	명사	cod	대구/대구 살/대구살	kɑd		We ordered grilled cod with potatoes.	우리는 감자를 곁들인 대구구이를 주문했어요.
+2	음식	명사	trout	송어	tɹaʊt		The restaurant serves fresh trout from a local river.	그 식당에서는 근처 강에서 잡은 신선한 송어를 팔아요.
+2	음식	명사	mackerel	고등어	ˈmækɚəl		I had grilled mackerel and rice for breakfast.	아침으로 고등어구이와 밥을 먹었어요.
+2	음식	명사	oyster	굴/식용 굴	ˈɔɪstɚ		Do you serve oysters here?	여기서 굴도 파나요?
+2	음식	명사	clam	조개/대합/식용 조개	klæm		There are clams in this pasta.	이 파스타에는 조개가 들어 있어요.
+2	음식	명사	kelp	다시마/다시마류/갈조류 해초	kɛlp		We use kelp to make soup stock.	우리는 국물을 낼 때 다시마를 써요.
+3	음식	명사	catfish	메기	ˈkætˌfɪʃ		The first fish I caught was a catfish.	제가 처음 잡은 물고기는 메기였어요.
+3	음식	명사	flounder	가자미/넙치류/넙치	ˈflaʊndɚ		They served the flounder with lemon butter.	그들은 가자미에 레몬 버터를 곁들여 냈어요.
+3	음식	명사	herring	청어	ˈhɛɹɪŋ		Have you ever tried smoked herring?	훈제 청어를 먹어 본 적이 있나요?
+3	음식	명사	sardine	정어리	sɑɹˈdin		I opened a can of sardines for lunch.	점심으로 먹으려고 정어리 통조림을 땄어요.
+3	음식	명사	anchovy	멸치/앤초비/멸치류	ˈæntʃoʊvi		Would you like anchovies on your pizza?	피자에 앤초비를 올려 드릴까요?
+3	음식	명사	scallop	가리비/가리비 관자	ˈskæləp		She cooked the scallops in butter.	그녀는 버터에 가리비 관자를 구웠어요.
+3	음식	명사	mussel	홍합/담치	ˈmʌsəl		The mussels came in a large bowl.	홍합이 큰 그릇에 담겨 나왔어요.
+3	음식	명사	prawn	새우/큰 새우/대하	pɹɔn		We shared a plate of grilled prawns.	우리는 새우구이 한 접시를 나눠 먹었어요.
+3	음식	명사	chowder	차우더/걸쭉한 수프/걸쭉한 해산물 수프	ˈtʃaʊdɚ		Would you like a cup or a bowl of clam chowder?	조개 차우더는 컵으로 드릴까요, 그릇으로 드릴까요?
+3	음식	명사	tenderloin	안심/안심살	ˈtɛndɚˌlɔɪn		The pork tenderloin came with apple sauce.	돼지고기 안심 요리에 사과 소스가 곁들여 나왔어요.
+3	음식	명사	sirloin	등심/소고기 등심/쇠고기 등심	ˈsɝlɔɪn		I'll have the sirloin steak, please.	저는 등심 스테이크로 주세요.
+3	음식	명사	salami	살라미/건조 소시지	səˈlɑmi		He put two slices of salami on the bread.	그는 빵 위에 살라미 두 장을 올렸어요.
+3	음식	명사	meatloaf	미트로프/다진 고기를 뭉쳐 구운 요리/미트 로프	ˈmitloʊf		We used the rest of the meatloaf for sandwiches.	남은 미트로프로 샌드위치를 만들었어요.
+2	음식	형용사	undercooked	덜 익힌/덜 조리된/덜 익은	əndɚˈkʊkt		Excuse me, this chicken is undercooked.	실례지만 이 닭고기가 덜 익었어요.
+2	음식	형용사	overcooked	너무 익힌/지나치게 익힌/너무 오래 익힌	ˌoʊvɚˈkʊkt		The pasta was soft and overcooked.	파스타를 너무 오래 익혀서 물렁했어요.
+3	음식	형용사	mushy	물컹한/곤죽이 된/흐물흐물한	ˈmʌʃi		The vegetables turned mushy in the soup.	수프에 들어간 채소가 흐물흐물해졌어요.
+3	음식	형용사	soggy	눅눅한/물에 젖어 물렁한/축축한	ˈsɑɡi		Keep the sauce separate so the fries don't get soggy.	감자튀김이 눅눅해지지 않게 소스는 따로 두세요.
+3	음식	형용사	tangy	새콤한/톡 쏘는 맛이 나는/톡 쏘는	ˈtæŋi		The yogurt gives the sauce a tangy flavor.	요거트 덕분에 소스에서 새콤한 맛이 나요.
+3	음식	형용사	buttery	버터 맛이 나는/버터가 많이 들어간/버터처럼 부드러운	ˈbʌtɚi		I love the buttery smell of fresh bread.	저는 갓 구운 빵에서 나는 버터 향이 정말 좋아요.
+3	음식	형용사	nutty	견과류 맛이 나는/고소한/견과류 향이 나는	ˈnʌti		The sesame seeds give the rice a nutty flavor.	참깨를 넣으면 밥에서 고소한 맛이 나요.
+1	음식	명사	kimchi	김치	ˈkɪmtʃi		Do you make your own kimchi?	김치를 직접 담그세요?
+1	음식	명사	pretzel	프레첼/프레츨/매듭 모양 빵	ˈpɹɛtzəl		I bought a warm pretzel at the station.	역에서 따뜻한 프레첼 하나를 샀어요.
+1	음식	명사	macaroni	마카로니/마카로니 파스타	ˌmækɚˈoʊni		Cook the macaroni for eight minutes.	마카로니를 8분 동안 삶으세요.
+2	음식	명사	coleslaw	코울슬로/콜슬로/양배추 샐러드	ˈkoʊlˌslɑ		I ordered coleslaw instead of fries.	감자튀김 대신 양배추 샐러드를 주문했어요.
+2	음식	명사	porridge	죽/오트밀 죽/포리지	ˈpɔɹədʒ		She added a spoonful of honey to her porridge.	그녀는 죽에 꿀 한 숟갈을 넣었어요.
+2	음식	명사	udon	우동/우동 국수	ˈudɑn		I'd like a bowl of udon with some green onions.	쪽파를 조금 넣은 우동 한 그릇 주세요.
+2	음식	명사	sashimi	회/생선회/사시미	sæʃˈimi		We shared a plate of salmon sashimi.	연어회 한 접시를 나눠 먹었어요.
+2	음식	명사	wasabi	고추냉이/와사비	wəˈsɑbi		Could I get some extra wasabi?	고추냉이 조금 더 주실래요?
+2	음식	명사	tempura	튀김/일본식 튀김/덴푸라	tɛmˈpʊɹə		I ordered the vegetable tempura.	채소튀김을 주문했어요.
+2	음식	명사	nacho	나초/나초 칩	ˈnɑtʃoʊ		We ordered nachos with cheese.	치즈를 얹은 나초를 주문했어요.	접시에 담긴 요리를 말할 때는 주로 복수형 nachos를 써요.
+2	음식	명사	quesadilla	케사디야/케사디아/치즈를 넣어 구운 토르티야	ˌkeɪsəˈdijə		Can I add mushrooms to my quesadilla?	제 케사디야에 버섯을 추가할 수 있나요?
+2	음식	명사	kebab	케밥/꼬치구이	kəˈbɑb		I bought a lamb kebab for lunch.	점심으로 양고기 케밥을 샀어요.
+2	음식	명사	risotto	리소토/리조또	ɹɪˈzɑtoʊ		The mushroom risotto takes twenty minutes to cook.	버섯 리소토를 만드는 데 20분이 걸려요.
+2	음식	명사	pesto	페스토/바질 소스	ˈpɛstoʊ		Stir the pesto into the warm pasta.	따뜻한 파스타에 페스토를 넣고 섞으세요.
+2	음식	명사	parmesan	파르메산 치즈/파마산 치즈/파르메산/파마산	ˈpɑɹməˌzɑn		Would you like some grated Parmesan on top?	위에 간 파르메산 치즈를 조금 뿌려 드릴까요?
+2	음식	명사	mozzarella	모차렐라/모짜렐라/모차렐라 치즈/모짜렐라 치즈	ˌmɑtsəˈɹɛlə		We put fresh mozzarella on the pizza.	우리는 피자에 생모차렐라 치즈를 올렸어요.
+2	음식	명사	cheddar	체더치즈/체더 치즈/체다치즈/체다 치즈/체더/체다	ˈtʃɛdɚ		Could I have a slice of cheddar on my burger?	제 햄버거에 체더치즈 한 장 넣어 주시겠어요?
+2	음식	명사	sorbet	소르베/셔벗/과즙으로 만든 얼음 디저트	ˌsɔɹˈbeɪ		They serve lemon sorbet after dinner.	그곳에서는 저녁 식사 후에 레몬 소르베를 내요.
+2	음식	명사	marshmallow	마시멜로/마시멜로우	ˈmɑɹʃˌmɛloʊ		He dropped a marshmallow into his hot chocolate.	그는 핫초코에 마시멜로 하나를 넣었어요.
+3	음식	명사	vinaigrette	비네그레트/식초와 기름으로 만든 드레싱/비네그레트 소스	ˌvɪnəˈɡɹɛt		Shake the vinaigrette before you pour it.	드레싱을 뿌리기 전에 흔들어 주세요.
+3	음식	명사	sourdough	사워도우/사워도/천연 발효 빵/천연 발효 반죽	ˈsaʊɹdoʊ		I'd like my sandwich on sourdough.	샌드위치 빵은 사워도우로 해 주세요.
+3	음식	명사	flatbread	납작한 빵/플랫브레드/플랫 브레드	ˈflætbɹɛd		We tore off pieces of flatbread to dip in the sauce.	우리는 소스에 찍어 먹으려고 납작한 빵을 조금씩 뜯었어요.
+3	음식	명사	frosting	케이크에 바르는 크림/장식용 크림/프로스팅/아이싱	ˈfɹɔstɪŋ		Spread the chocolate frosting over the cake.	케이크 위에 초콜릿 크림을 골고루 바르세요.
+3	음식	명사	icing	장식용 설탕 크림/설탕 장식/아이싱/설탕 옷	ˈaɪsɪŋ		She wrote my name in blue icing.	그녀는 파란 아이싱으로 제 이름을 썼어요.
+3	음식	명사	truffle	송로버섯/트러플	ˈtɹʌfəl		The chef shaved a black truffle over the pasta.	요리사가 파스타 위에 검은 송로버섯을 얇게 저며 올렸어요.
+3	음식	명사	cornbread	옥수수빵/옥수수 빵	ˈkɔɹnˌbɹɛd		They served warm cornbread with the soup.	수프에 따뜻한 옥수수빵을 곁들여 줬어요.
+2	음식	명사	cookbook	요리책/요리법 책/조리법 책	ˈkʊkˌbʊk		I found this recipe in my grandmother's cookbook.	할머니의 요리책에서 이 조리법을 찾았어요.
+2	음식	명사	opener	따개/여는 도구/병따개	ˈoʊpənɚ		Does anyone have a bottle opener?	병따개 있는 분 계세요?	병따개는 a bottle opener, 캔 따개는 a can opener라고 해요.
+2	음식	명사	grinder	분쇄기/가는 기구/그라인더	ˈɡɹaɪndɚ		The coffee grinder is next to the kettle.	커피 분쇄기는 주전자 옆에 있어요.
+2	음식	명사	cork	코르크 마개/코르크/병마개	kɔɹk		I pulled the cork out of the bottle.	병에서 코르크 마개를 뽑았어요.
+3	음식	명사	glassware	유리 그릇/유리 식기/유리잔들/유리 제품	ˈɡlæswɛɹ		Please wrap the glassware in paper.	유리 식기들을 종이로 싸 주세요.	여러 유리잔을 한데 일컬어요. 한 잔을 말할 때는 a glass를 써요.
+3	음식	명사	tableware	식기/식기류/식기 세트	ˈteɪbəlˌwɛɹ		We rented tableware for the outdoor dinner.	야외 저녁 식사를 위해 식기를 빌렸어요.
+3	음식	명사	goblet	굽이 있는 잔/받침이 있는 잔/고블릿	ˈɡɑblət		There was a silver goblet beside each plate.	접시마다 옆에 굽이 달린 은잔이 하나씩 있었어요.
+3	음식	명사	canola	카놀라/유채의 일종	kəˈnoʊlə		We use canola oil for frying.	우리는 튀김에 카놀라유를 써요.
+3	음식	명사	cornstarch	옥수수 전분/옥수수 녹말/콘스타치	ˈkɔɹnˌstɑɹtʃ		Mix the cornstarch with a little cold water.	옥수수 전분을 소량의 찬물에 풀어 주세요.
+3	음식	명사	bran	곡물의 겨/밀기울/겨	bɹæn		I stir a spoonful of oat bran into my yogurt.	저는 요거트에 귀리 겨를 한 숟갈 넣어 섞어요.
+3	음식	명사	millet	기장/조/좁쌀	ˈmɪlət		My dad adds millet to the rice.	아버지는 밥을 지을 때 기장을 넣으세요.
+3	음식	명사	buckwheat	메밀	ˈbʌkwit		These noodles are made from buckwheat.	이 국수는 메밀로 만들었어요.
+3	음식	명사	sweetener	감미료/단맛을 내는 재료	ˈswitənɚ		We use honey as a sweetener.	우리는 단맛을 내는 데 꿀을 써요.
+3	음식	동사	mince	잘게 다지다/다지다/잘게 썰다	mɪns		Mince the garlic and add it to the pan.	마늘을 잘게 다져서 팬에 넣으세요.
+3	음식	동사	carve	고기를 썰다/잘라 내다/썰다	kɑɹv		Would you carve the turkey while I set the table?	제가 식탁을 차리는 동안 칠면조 고기를 썰어 주실래요?
+3	음식	동사	refrigerate	냉장 보관하다/냉장하다/냉장고에 넣다	ɹɪˈfɹɪdʒɚˌeɪt		Refrigerate the dough for an hour.	반죽을 냉장고에 한 시간 넣어 두세요.
+3	음식	동사	sizzle	지글거리다/지글지글 소리가 나다	ˈsɪzəl		I heard the onions sizzle in the pan.	팬에서 양파가 지글거리는 소리가 들렸어요.
+4	음식	동사	baste	육즙을 끼얹다/굽는 동안 기름을 바르다/고기에 기름을 끼얹다	beɪst		Use a spoon to baste the chicken with its juices.	숟가락으로 닭에 육즙을 끼얹어 주세요.
+2	음식	형용사	low-fat	저지방의/저지방/지방 함량이 적은	ˌloʊˈfæt		Do you have low-fat milk?	저지방 우유가 있나요?
+2	음식	형용사	sugar-free	무설탕의/무설탕/설탕이 없는/설탕을 넣지 않은	ˌʃʊɡɚˈfɹi		Is there a sugar-free version of this drink?	이 음료는 무설탕 제품도 있나요?
+2	음식	형용사	nonfat	무지방의/무지방/지방이 없는	ˌnɑnˈfæt		I'll have a small latte with nonfat milk.	무지방 우유로 작은 라테 한 잔 주세요.
+2	음식	형용사	plant-based	식물성의/식물성/식물 재료를 주로 쓰는/채식 위주의	ˈplæntˌbeɪst		Do you have a plant-based burger?	식물성 재료로 만든 버거가 있나요?
+3	건강	명사	sodium	나트륨/소듐	ˈsoʊdiəm		How much sodium is in one serving?	1회 제공량에 나트륨이 얼마나 들어 있나요?
+3	건강	명사	calcium	칼슘	ˈkælsiəm		The label lists the amount of calcium per cup.	라벨에는 한 컵당 칼슘 함량이 나와 있어요.
+3	건강	명사	cholesterol	콜레스테롤	kəˈlɛstɚˌɔl		We learned how to find cholesterol on a food label.	식품 표시에서 콜레스테롤 항목을 찾는 법을 배웠어요.
+3	건강	명사	supplement	보충제/영양제/영양 보충제	ˈsʌpləmənt		I'm looking for a vitamin supplement.	비타민 보충제를 찾고 있어요.
+2	일상	동사	shave	면도하다/수염을 깎다/털을 깎다	ʃeɪv	[["2","일상","동사","면도하다/수염을 깎다/털을 깎다","외출 전에 턱이나 볼을 매끈하게 다듬을 때","I shave every morning before work.","저는 출근하기 전에 매일 아침 면도해요.",""],["4","음식","동사","얇게 저미다/얇게 깎다/저미다","치즈나 버섯을 얇은 조각으로 썰 때","Shave a little cheese over the pasta.","파스타 위에 치즈를 조금 얇게 저며 올리세요.",""]]
+2	음식	형용사	canned	통조림으로 만든/통조림으로 된/통조림의/캔에 든/통조림	kænd		I used canned tomatoes for the soup.	수프에 통조림 토마토를 썼어요.	통조림에 든 참치는 canned tuna라고 해요.
+3	음식	부사	finely	곱게/잘게/가늘게	ˈfaɪnli		Chop the parsley finely.	파슬리를 잘게 다지세요.	finely chopped onions는 잘게 다진 양파예요.

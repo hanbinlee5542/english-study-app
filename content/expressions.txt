@@ -260,3 +260,37 @@
 3|학교|passive voice|수동태|The first sentence is in the passive voice.|첫 문장은 수동태예요.|주어가 동작의 대상이 되며 보통 be동사와 과거분사를 써요.
 3|학교|past participle|과거분사|Can you name the past participle of go?|go의 과거분사가 뭔지 말해 볼래요?|go의 과거형은 went이고 과거분사는 gone이에요.|past participles
 3|학교|present participle|현재분사|Find the present participle in the sentence.|문장에서 현재분사를 찾으세요.|동사에 -ing를 붙인 형태로 진행형이나 명사를 꾸미는 데 쓰여요.|present participles
+1|음식|coffee to go|포장할 커피/포장 커피/테이크아웃 커피/가져갈 커피|I'd like a coffee to go, please.|커피 한 잔 포장해 주세요.|미국에서 포장을 요청할 때 주문할 음식이나 음료 뒤에 to go를 붙여요.|coffees to go
+1|음식|for here or to go|매장에서 드시나요 아니면 포장하시나요/매장 식사 또는 포장/여기서 드실 건가요 아니면 가져가실 건가요/매장 또는 포장|Is that for here or to go?|여기서 드시나요, 포장해 가시나요?|매장에서 먹을 때는 For here, please.로, 포장할 때는 To go, please.로 답할 수 있어요.
+2|음식|on the side|따로/별도로/따로 담아서/곁들여서|Could I get the dressing on the side?|드레싱을 따로 주실 수 있나요?|샐러드에 섞지 않고 따로 담아 달라고 부탁할 때 써요.
+2|음식|on the house|가게에서 무료로/서비스로/공짜로/가게가 부담하는|Dessert is on the house today.|오늘 디저트는 서비스예요.|식당이나 카페에서 손님에게 무료로 제공하는 것을 말해요.
+2|음식|split the bill|각자 나눠 내다/계산을 나눠 하다/식비를 나눠 내다/더치페이하다/나눠 내다|Shall we split the bill?|우리 나눠 낼까요?|두 사람이 똑같이 나누면 split the bill in half라고 해요.|splits the bill;splitting the bill
+2|음식|separate checks|개별 계산서/따로 발행한 계산서/따로 계산/각자 계산|Could we get separate checks, please?|각자 계산할 수 있을까요?|미국 식당에서 일행이 먹은 음식에 따라 따로 계산하고 싶을 때 써요.
+2|음식|grab a bite|간단히 먹다/요기하다/간단히 요기하다/간단히 한 끼 먹다|Let's grab a bite before the movie.|영화 보기 전에 간단히 뭐 좀 먹자.|간단한 식사를 함께하자고 편하게 제안할 때 써요.|grabs a bite;grabbed a bite;grabbing a bite
+2|음식|help yourself to|마음껏 드세요/편하게 드세요/직접 가져다 드세요/마음껏 먹다|Help yourself to some fruit.|과일 마음껏 드세요.|상대가 직접 가져가도 되는 음식을 to 뒤에 붙여요.|help yourselves to
+2|음식|order ahead|미리 주문하다/사전에 주문하다|Can I order ahead and pick it up later?|미리 주문하고 나중에 찾아가도 될까요?|가게에 가기 전에 전화나 앱으로 주문할 때 써요.|orders ahead;ordered ahead;ordering ahead
+2|음식|dig in|먹기 시작하다/어서 먹다/마음껏 먹다/맛있게 드세요|The food is ready. Dig in!|음식 다 됐어요. 어서 드세요!|친구나 가족에게 식사를 시작하라고 편하게 권할 때 써요.|digs in;dug in;digging in
+2|음식|pay the bill|계산하다/밥값을 내다/요금을 내다/값을 치르다|I'll pay the bill this time.|이번에는 제가 계산할게요.|식당에서 한 사람이 식사비를 내는 상황에 쓸 수 있어요.|pays the bill;paid the bill;paying the bill
+1|음식|fast food|패스트푸드/패스트 푸드/즉석 음식|We had fast food on the way home.|우리는 집에 오는 길에 패스트푸드를 먹었어요.|주문하면 금방 받아 먹을 수 있는 음식을 말해요.
+2|음식|whipped cream|휘핑크림/휘핑 크림/거품 낸 생크림/생크림|Can I get whipped cream on top?|위에 휘핑크림을 올려 주실 수 있나요?|크림을 휘저어 거품을 낸 상태라서 whipped를 붙여요.
+2|음식|bottle opener|병따개/병 따개|Do you have a bottle opener?|병따개가 있나요?|병의 금속 뚜껑을 따는 도구예요.|bottle openers
+2|음식|room temperature|실온/상온/실내 온도|Let the butter come to room temperature.|버터가 실온이 될 때까지 두세요.|실온에 두라고 할 때는 at room temperature도 자주 써요.
+2|음식|go bad|상하다/썩다/변질되다|Milk can go bad quickly in the heat.|날씨가 더우면 우유가 금방 상할 수 있어요.|먹을 수 있던 음식이 상해 가는 변화를 말해요.|goes bad;went bad;gone bad;going bad
+2|음식|heat up|데우다/뜨겁게 하다/가열하다|Can you heat up the soup?|수프를 데워 줄래요?|대명사를 쓸 때는 heat it up처럼 가운데 넣어요.|heats up;heated up;heating up
+3|건강|cut down on|줄이다/섭취를 줄이다/양을 줄이다/덜 먹다|I'm trying to cut down on sugar.|설탕 섭취를 줄이려고 노력하고 있어요.|양이나 횟수를 줄이려는 대상을 on 뒤에 넣어요.|cuts down on;cutting down on
+2|음식|leave out|빼다/생략하다/제외하다/넣지 않다|Could you leave out the onions?|양파는 빼 주실 수 있나요?|원하지 않는 재료를 빼 달라고 요청할 때 유용해요.|leaves out;left out;leaving out
+3|음식|bring the water to a boil|물을 끓이다/물을 팔팔 끓이다/물이 끓도록 가열하다|Bring the water to a boil before you add the noodles.|물을 끓인 뒤에 면을 넣으세요.|bring과 to a boil 사이에 끓일 액체를 넣어요.|brings the water to a boil;brought the water to a boil;bringing the water to a boil
+2|음식|ground beef|다진 소고기/다진 쇠고기/간 소고기/소고기 다짐육/갈아 놓은 소고기|We need some ground beef for the burgers.|버거를 만들려면 다진 소고기가 좀 필요해요.|고기를 잘게 갈았다는 뜻으로 grind의 과거분사 ground를 써요.
+2|음식|cutting board|도마|Use a clean cutting board for the vegetables.|채소는 깨끗한 도마에서 썰어 주세요.|cutting은 도마의 용도를 나타내요.|cutting boards
+2|음식|by weight|무게에 따라/무게로/중량에 따라/무게 단위로|This shop sells nuts by weight.|이 가게에서는 견과류를 무게로 달아 팔아요.|값을 매기는 기준 앞에 by를 붙여요.
+2|음식|in season|제철인/제철에/제철/한창인|These peaches are in season now.|이 복숭아는 지금이 제철이에요.|과일이나 채소가 한창 나오는 시기를 표현해요.
+2|일상|throw away|버리다/내다 버리다/폐기하다|Please don't throw away the box.|상자를 버리지 말아 주세요.|대명사를 쓸 때는 throw it away처럼 가운데 넣어요.|throws away;threw away;thrown away;throwing away
+2|일상|in half|반으로/절반으로/둘로/반토막으로|Fold the paper in half.|종이를 반으로 접으세요.|cut이나 fold 뒤에서 두 부분이 같아지도록 자르거나 접는다는 뜻을 더해요.
+2|음식|left over|남은/쓰고 남은/먹고 남은|There's some soup left over from lunch.|점심때 먹고 남은 수프가 좀 있어요.|left over from 뒤에 언제 먹고 남았는지 붙여요. 명사 앞에서는 한 단어로 leftover soup이라고도 해요.
+1|취미|table tennis|탁구|We play table tennis after lunch.|우리는 점심을 먹고 탁구를 쳐요.|탁구를 치다는 play table tennis라고 해요. ping-pong도 같은 뜻이에요.
+3|음식|lobster roll|랍스터 롤/바닷가재 샌드위치/랍스터 샌드위치|We shared a lobster roll by the sea.|바닷가에서 랍스터 롤 하나를 나눠 먹었어요.|길게 가른 빵에 바닷가재 살을 채운 음식이에요.|lobster rolls
+3|음식|medium rare|미디엄 레어로/미디엄 레어/속이 붉고 따뜻하게 익은|Could you cook my steak medium rare?|제 스테이크를 미디엄 레어로 구워 주실 수 있나요?|스테이크를 얼마나 익힐지 말할 때 쓰는 표현이에요.
+2|음식|set menu|세트 메뉴/정식/정해진 코스 메뉴|Do you offer a set menu for lunch?|점심에 세트 메뉴도 있나요?|미리 정해진 여러 요리를 한 가격에 제공하는 메뉴를 뜻해요.|set menus
+2|일상|run late|예정보다 늦다/늦어지다/늦다/시간에 늦다|Call us if you think you'll run late.|늦을 것 같으면 전화해 주세요.|약속한 시간보다 늦어지고 있다면 I'm running late.라고 해요.|runs late;ran late;running late
+3|일상|hold back|막다/저지하다/가로막다/붙잡다|A lack of funds can hold back progress.|자금이 부족하면 진전이 더딜 수 있어요.|어떤 일을 못 하게 발목을 잡는다는 뜻으로 쓸 수 있어요.|holds back;held back;holding back
+2|일상|is it all right if|해도 괜찮을까요/해도 될까요/해도 괜찮나요|Is it all right if I open the window?|창문을 열어도 괜찮을까요?|Is it all right if 뒤에 하고 싶은 일을 넣어서 허락을 구해요.

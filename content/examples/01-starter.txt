@@ -2,7 +2,7 @@
 house door red|Our house has a red door.|우리 집은 문이 빨간색이에요.
 wall clock on|The clock is on the wall.|시계가 벽에 걸려 있어요.|시계가 벽에 붙어 있으므로 on the wall이라고 해요.|a brick wall 벽돌담
 bag|My bag is on the floor.|가방이 바닥에 있어요.
-table two|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해요.
+two|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해요.
 bed small|There's a small bed in my room.|제 방에는 작은 침대가 있어요.
 box shoe:shoes in|Your shoes are in the box.|네 신발은 상자 안에 있어.
 bottle green|The green bottle is empty.|초록색 병은 비었어요.
@@ -45,10 +45,10 @@ bus|This bus is slow.|이 버스는 느려요.
 here|Please sit here.|여기 앉으세요.
 there|Put the box over there.|상자를 저기에 놓으세요.
 cup tea|Would you like a cup of tea?|차 한 잔 하실래요?|차 한 잔은 a cup of tea, 두 잔은 two cups of tea라고 해요.
-milk drink|I drink milk every morning.|저는 매일 아침 우유를 마셔요.
+milk|I drink milk every morning.|저는 매일 아침 우유를 마셔요.
 bread cheese|Do we have bread and cheese?|우리 빵이랑 치즈 있어요?
 rice eat|I often eat chicken and rice for lunch.|저는 점심으로 닭고기와 밥을 자주 먹어요.
-meat cook|Cook the meat for ten minutes.|고기를 10분 동안 익히세요.
+meat|Cook the meat for ten minutes.|고기를 10분 동안 익히세요.
 banana fruit|I have a banana every day. It's my favorite fruit.|저는 매일 바나나를 하나 먹어요. 제가 가장 좋아하는 과일이에요.
 grape:grapes|I washed the grapes.|포도를 씻었어요.|포도 한 알은 a grape, 여러 알은 grapes라고 해요.
 juice or|Would you like water or juice?|물과 주스 중 어느 걸 드릴까요?

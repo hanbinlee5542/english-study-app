@@ -3,7 +3,7 @@
   "source": "Dayling",
   "usage": "이 앱의 공용 연습 자료",
   "review": "원본 선정 및 자동 형식 검사",
-  "release": "2026.12.3",
+  "release": "2026.12.4",
   "units": {
     "situations": 1029,
     "patterns": 498
@@ -29,10 +29,10 @@
     ]
   },
   "selected": {
-    "phrases": 276,
+    "phrases": 310,
     "sentences": 162,
     "byLevel": [
-      276,
+      310,
       57,
       54,
       14,
@@ -42,9 +42,9 @@
     ],
     "byGrade": [
       20,
-      99,
-      204,
-      82,
+      103,
+      229,
+      87,
       18,
       8,
       7
@@ -52,23 +52,23 @@
   },
   "reviewed": {
     "phrases": 0,
-    "sentences": 417,
+    "sentences": 491,
     "byLevel": [
       0,
-      85,
+      97,
+      83,
+      77,
       71,
-      65,
-      59,
-      72,
-      65
+      86,
+      77
     ],
     "byGrade": [
       61,
-      74,
+      92,
+      75,
+      89,
       56,
-      74,
-      40,
-      53,
+      59,
       59
     ],
     "sources": [
@@ -982,6 +982,106 @@
           "lesson:housing-pocket",
           "lesson:housing-elevator"
         ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.4",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:market-ripe",
+          "lesson:market-onions",
+          "lesson:market-sour",
+          "lesson:market-sold",
+          "lesson:market-by-weight",
+          "lesson:market-ground",
+          "lesson:market-price",
+          "lesson:market-carton",
+          "lesson:market-bunch",
+          "lesson:market-dozen",
+          "lesson:market-basil",
+          "lesson:market-half",
+          "lesson:market-avocados",
+          "lesson:market-stock",
+          "lesson:market-label",
+          "lesson:market-price-tag",
+          "lesson:market-alternative",
+          "lesson:market-in-season",
+          "lesson:market-smell",
+          "lesson:market-freezer",
+          "lesson:market-heavy",
+          "lesson:market-pears",
+          "lesson:market-swap",
+          "lesson:market-basket",
+          "lesson:kitchen-soup",
+          "lesson:kitchen-salt",
+          "lesson:kitchen-stir",
+          "lesson:kitchen-plates",
+          "lesson:kitchen-oven",
+          "lesson:kitchen-wash",
+          "lesson:kitchen-heat",
+          "lesson:kitchen-garlic",
+          "lesson:kitchen-oil",
+          "lesson:kitchen-knife",
+          "lesson:kitchen-leave",
+          "lesson:kitchen-melt",
+          "lesson:kitchen-taste",
+          "lesson:kitchen-board",
+          "lesson:kitchen-bowl",
+          "lesson:kitchen-dry",
+          "lesson:kitchen-chill",
+          "lesson:kitchen-steam",
+          "lesson:kitchen-waste",
+          "lesson:kitchen-watched",
+          "lesson:kitchen-timing",
+          "lesson:kitchen-burnt",
+          "lesson:kitchen-remember",
+          "lesson:kitchen-batch"
+        ]
+      },
+      {
+        "source": "dayling-original",
+        "version": "2026.12.4",
+        "review": {
+          "duplicate": true,
+          "grammar": true,
+          "translation": true,
+          "answers": true
+        },
+        "status": "approved",
+        "items": [
+          "lesson:order-minutes",
+          "lesson:order-check",
+          "lesson:order-reserve",
+          "lesson:order-sauce",
+          "lesson:order-split",
+          "lesson:order-rare",
+          "lesson:order-except",
+          "lesson:order-difference",
+          "lesson:order-late",
+          "lesson:order-ask",
+          "lesson:order-skip",
+          "lesson:order-double",
+          "lesson:order-course",
+          "lesson:cafe-sweet",
+          "lesson:cafe-decaf",
+          "lesson:cafe-cup",
+          "lesson:cafe-to-go",
+          "lesson:cafe-iced",
+          "lesson:cafe-milk",
+          "lesson:cafe-straw",
+          "lesson:cafe-wait",
+          "lesson:cafe-charge",
+          "lesson:cafe-syrup",
+          "lesson:cafe-table",
+          "lesson:cafe-name",
+          "lesson:cafe-sweetness"
+        ]
       }
     ]
   },
@@ -1008,33 +1108,33 @@
     ]
   },
   "unique": {
-    "phrases": 1440,
-    "sentences": 31120,
+    "phrases": 1474,
+    "sentences": 31194,
     "byLevel": [
-      1440,
-      3049,
-      5039,
-      6169,
-      6736,
-      5548,
-      4579
+      1474,
+      3061,
+      5051,
+      6181,
+      6748,
+      5562,
+      4591
     ],
     "byGrade": [
       246,
-      2856,
-      11926,
-      9979,
-      4994,
-      2168,
+      2878,
+      11970,
+      9999,
+      5010,
+      2174,
       391
     ]
   },
   "byTopic": {
     "일상": {
-      "phrases": 177,
+      "phrases": 182,
       "sentences": 1805,
       "byLevel": [
-        177,
+        182,
         312,
         351,
         361,
@@ -1045,32 +1145,32 @@
       "byGrade": [
         85,
         596,
-        794,
-        290,
+        798,
+        291,
         203,
         14,
         0
       ]
     },
     "음식": {
-      "phrases": 97,
-      "sentences": 2789,
+      "phrases": 124,
+      "sentences": 2863,
       "byLevel": [
-        97,
-        264,
-        593,
-        582,
-        592,
-        425,
-        333
+        124,
+        276,
+        605,
+        594,
+        604,
+        439,
+        345
       ],
       "byGrade": [
         20,
-        384,
-        1418,
-        731,
-        250,
-        83,
+        405,
+        1458,
+        749,
+        266,
+        89,
         0
       ]
     },
@@ -1097,10 +1197,10 @@
       ]
     },
     "취미": {
-      "phrases": 119,
+      "phrases": 120,
       "sentences": 2633,
       "byLevel": [
-        119,
+        120,
         260,
         472,
         517,
@@ -1110,7 +1210,7 @@
       ],
       "byGrade": [
         0,
-        219,
+        220,
         1507,
         646,
         208,
@@ -1207,10 +1307,10 @@
       ]
     },
     "건강": {
-      "phrases": 91,
+      "phrases": 92,
       "sentences": 1801,
       "byLevel": [
-        91,
+        92,
         123,
         294,
         377,
@@ -1222,7 +1322,7 @@
         10,
         151,
         743,
-        660,
+        661,
         271,
         57,
         0

@@ -1936,3 +1936,108 @@ mean|의도하다|i/we/they/she/he @ to;did * @ to;didn't/never @ to;been @ to
 right|바로|@ where/here/there/behind/beside/next/after/before/outside/inside/above/below/across/under
 right|그렇지|coming with us @;tomorrow @ $;today @ $;you know him @ $
 power|전력|the @ went out;restore the @
+table|탁자|a/our/the @ and * chairs;@ and two chairs;set/sets/setting/clear/cleared/clearing the @;round/coffee/dining/bedside/kitchen/picnic/wooden @;@ for two/three/four/one/five/six;book/reserve/get/have a @;on/at/under/by/around/across the @;@ near/by
+drink|마시다|@ milk/juice/tea/coffee/water/soda/more/enough/it/this;to @;can/should/usually/please @;we/i/they/he/she/you @
+cook|요리하다|@ the/this/some/dinner/lunch/breakfast/eggs/rice/pasta/salmon/fish/meat/chicken/it/for/with/together/every;can/let's/to/usually @;i/he/she/we/they @
+dish|요리|which @ is;favorite/popular/spicy/local/traditional/delicious/main/side/vegetarian/pasta/signature @;@ tastes;@ on the menu
+toast|토스트|some/my/your @;slice/piece of @;french/cheese/avocado/buttered/burnt @;@ with butter/jam/eggs;jam/butter on * @
+grill|그릴에 굽다|@ the/some/my/our/it/salmon/chicken/fish/vegetables;to/let's/can @
+peel|껍질을 벗기다|@ the/a/an/this/these/it/them/potatoes;to/please @
+roll|굴리다|@ the dough;@ it into;@ into a ball;@ * into small balls;@ the ball;@ the dice
+chill|오한|fever and @;fever or @;have/has/had/feel/feeling @;get/got the @
+rare|희귀한|it's/very/quite/is/are @ to;it's @;@ species/disease/chance/book/books/event/bird/birds/opportunity;@ cases;@ in
+refill|리필|a/another/one/more/free @;@ on/of
+core|과일의 심|apple/pear @;@ of the apple/pear;@ out of the apple/pear;remove the @
+table|표|@ shows/lists/compares/below/above/contains/gives;in the @ below/above;data/figures in the @;read/study/complete this/the @;row/column of the @
+drink|음료|a/the/another/your/one/free/soft/cold/hot/favorite/iced/nonalcoholic @;@ menu;food and @;some @ for;@ of water
+cook|요리사|a/the/good/great/excellent/restaurant/head/home @;chef or @;@ who
+dish|접시|dirty/clean/empty/broken/glass/baking/serving @;wash/washes/washing/washed/do/did/doing/dry/drying the @;@ in the sink/dishwasher;@ soap;@ towel
+toast|빵을 굽다|@ my/the/this/your/it/bread;@ a bagel/slice;@ for;lightly @
+toast|건배|a @ to/for;make/made/propose/proposed/raise/give a @;wedding @;@ to the bride/couple
+grill|그릴|the/a/my/our/gas/charcoal/outdoor @;@ is hot
+peel|껍질|orange/banana/lemon/lime/apple/potato @;@ of the fruit
+roll|롤빵|warm/bread/dinner/cinnamon/fresh/buttered/wholemeal @;@ with my/your/the soup
+roll|말다|@ up the/your/my/a;@ this/the mat/towel/paper/poster/rug;@ it up
+roll|구르다|ball/wheel/rock/coin/marble/can/apple @ down/along/across/under/into/away/off;@ down the hill
+chill|차갑게 식히다|@ the/this/it/wine/dessert/drinks;@ in the fridge/refrigerator;@ for an hour
+rare|살짝 익힌|steak/beef/burger/meat @;@ steak/beef;medium @;@ or medium;@ please
+hot|매운|@ sauce/peppers/pepper/salsa/chili/chilies/curry;pepper/peppers/chili/salsa is/are really/too @;@ and spicy
+refill|다시 채우다|@ my/your/his/her/the/a/this/our/it;to @
+core|핵심|@ of our work;@ of the problem/issue/matter/argument/debate;at its @;at the @ of our/this;@ of this problem
+pepper|후추|salt and @;black/ground/white/cracked @;@ grinder;@ to taste
+pepper|고추|chili/chile/hot/sweet/bell/red/green/yellow/stuffed/jalapeno @;@ is spicy;@ are spicy
+shave|면도하다|@ every/before/after;@ my/your/his/her legs/face/beard/chin/head;@ with a razor
+shave|얇게 저미다|@ some/a/the/this cheese/parmesan/chocolate/truffle;@ a black/white truffle;@ a little cheese/chocolate;@ parmesan/cheese/truffle/chocolate
+heat|불|reduce/reduced/lower/lowered the @;over/on low/medium/high @;turn the @ down/up;the @ was still on;take it off the @;remove from the @
+counter|조리대|leave/leaving it/them on the @;on the @ for another;on the kitchen @
+turn down|거절하다|@ the cashier's offer;@ * offer to
+can|캔|a/another/one @ of;@ of tomatoes/beans/soup/tuna/soda/paint;empty/metal/tin @
+can|통조림으로 만들다|they/we @ the peaches/tomatoes;@ fruit/tomatoes/peaches at;factories @
+taste|맛이 나다|@ good/great/wonderful/bad/bitter/sour/salty/sweet/tangy/strange/delicious/fresh/awful/terrible/better/worse/sweeter/like;@ too sweet/salty/sour;@ a little salty/sour/sweet;how does * @;how much sweeter the onions @
+pass|건네다|@ the salt/pepper/bread/butter/water/sauce/milk/plate/basket;@ me/him/her/us the salt/pepper/bread/butter/water/sauce/milk/plate;@ me a spoon/napkin/fork/glass/pen
+hold|자리를 잡아 두다|@ our/my/their/your/the table/reservation/room until/for;@ a table/room for
+cook|익다|onions/potatoes/vegetables/beans/eggs/noodles/chicken/meat/rice will/would @ in/for/quickly/slowly;let it/them @ for;as the vegetables/rice/meat @;potatoes/vegetables/beans @ faster
+take|곁들여 마시다|how do/does * @ my/your/his/her/their coffee/tea;how i/you/he/she/they @ my/your/his/her/their coffee/tea;@ my/your/his/her coffee/tea black/with/without
+bunch|단|@ of spinach/cilantro/parsley/kale/celery/carrots/radishes;@ of green/spring onions
+table|탁자|change/changed/changing @;clears the @;booked/reserved/found a @;hold our/my/your @
+table|표|fill/filled/filling in the/this/that @;the @ lists;create/insert/update a @
+charge|청구하다|@ twice for;been @ for;@ extra for;@ me/us for
+hold|잡다|@ my/this * for a second/moment
+hold|담을 수 있다|large/big/small enough to @;@ all the dough;can @ two/three/four/five liters/people
+hold|열다|meeting/event/conference will be @
+dish|요리|which @ come/go;@ come with/without;order/ordered this @
+toast|토스트|it's @ $;@ for breakfast
+drink|음료|this/that @ is/sweet/cold/hot/has/contains/costs;is this @;@ without sugar
+hot|뜨거운|iced instead of @;@ or iced
+order|주문하다|@ a lobster roll;@ one to share;@ one main course;@ the grilled/fried fish
+egg|달걀|sell @;@ by the dozen;of those @;a dozen @;hard-boiled @
+taste|맛보다|@ the sauce/soup/cake/coffee/wine;@ this sauce/soup;would you like to @
+cover|덮다|@ the bowl/pan/pot;@ it with a lid
+steam|증기|their/its own @;@ from the kettle
+pot|냄비|lid on the @;the @ over low/medium
+slice|얇게 썰다|to @ it/them;@ the bread/tomatoes/cheese/meat
+label|라벨|read/check the @;nutrition/food/price @
+counter|계산대|up to the @ to order;coffee was already on the @
+smell|냄새가 나다|@ good/great/fresh/bad/sweet/strange/delicious/sour/awful;@ like coffee/garlic
+smell|냄새|a sweet/fresh/strong @;the @ of
+smell|냄새를 맡다|@ the onions burning;@ smoke;can @
+notice|알아차리다|didn't/did/do @ that;didn't @;@ the difference
+regular|정기적인|@ breaks/meetings/visits/checkups/intervals/updates/payments/exercise;on a @ basis;at @ intervals
+regular|일반적인|@ price/menu/size/fare/hours/rate/coffee;@ set menu;@ or large;back to our @
+deal|가격 조건|a/the better @;a/the great @ on;got a good @ on
+work|효과가 있다|@ in this recipe;will @ just as well;@ for this recipe
+find|찾다|where can i @;can't @ fresh;couldn't @ fresh
+could|해도 될까요|^ @ i get/have/order/see/pay;^ @ we get/have/split/pay/sit/order/see
+could|해 주시겠어요|^ @ you wash/cut/explain/split/bring/make/leave/pass/change;@ you get the cutting board;@ you explain the difference;@ you bring us
+get|주문하다|could/can we @ a table;could i @ a bunch of;@ that iced;@ a/an * latte/coffee/tea
+get|받다|@ the check/bill;@ this to go
+get|가져오다|@ the cutting board
+take|사다|i'll @ half a dozen;i'll @ a dozen
+have|취급하다|do you @ decaf/fresh/canned;@ any more salmon;do you @ eggs
+have|받다|could we @ the sauce/dressing
+cut|자르다|@ this/the melon;@ * in half
+more|더 많은|any @ salmon/salt/sugar/water
+back|뒤쪽|salmon in the @;in the @ of the store
+as|~만큼|just @ well
+well|잘|work just as @;does just as @
+ask|묻다|@ the farmer which;@ * which vegetables;@ how much
+look|~해 보이다|@ almost identical;@ dry;it @ as though
+pay|지불하다|than @ twice;@ twice as much
+one|것|fresh @;smaller @;the @ on my receipt
+before|전에|@ putting/adding/cooking/serving/mixing/eating/refrigerating
+across|가로질러|drive/driven/drove @ town;@ town just
+use|사용하다|@ a sharp knife;@ my own cup;@ the knife
+until|할 때까지|@ the butter/sauce/milk/bread/water
+butter|버터|the @ has;the @ out of;let the @;with @
+dry|마른|rice looks @;looks too @
+another|또 하나의|@ minute/spoonful/cup/glass/serving/plate
+once|일단 하면|@ the dough is;@ the water is
+own|자신의|my/your/their/our @ cup/bag/steam/bottle
+burn|타다|onions/bread/rice @ at/in;the food is @
+earlier|더 일찍|out of the fridge @
+cook|요리하다|i @ them slowly;@ them slowly;@ the vegetables;@ at home
+fish|생선|grilled/fried/raw/baked @;@ and chips
+rest|나머지|the @ of the toppings
+share|나누다|one to @;@ between us;main course to @
+have|갖추다|cup @ a lid
+miss|놓치다|@ my name when

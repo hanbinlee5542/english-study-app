@@ -33,3 +33,7 @@ find|found|찾다|object-by object-return
 find|find|여기다|play-health
 pass|passed|지나가다|way-pass
 right|right|그렇지|object-return
+table|tables|탁자|order-recheck
+charge|charged|청구하다|order-recheck
+hold|hold|잡다|object-ask
+hold|held|열다|debate-location

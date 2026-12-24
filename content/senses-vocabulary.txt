@@ -280,3 +280,47 @@ mixed|2|음식/일상|형용사|여러 가지가 섞인/혼합된/모둠의/다�
 living|2|일상|명사|생계/생활/생활비/밥벌이|매일 필요한 비용을 일해서 충당하는 상황|What do you do for a living?|무슨 일을 하세요?
 title|3|직장|명사|직함/직책/직위|명함에 적힌 회사 내 역할이나 지위|What's your job title?|직함이 어떻게 되세요?
 title|3|취미|명사|우승/챔피언 자리/타이틀/우승 타이틀|대회에서 가장 높은 자리를 차지한 결과|We won the title last year.|우리는 지난해에 우승했어요.
+table|0|일상|명사|탁자/식탁/테이블|의자 옆에 놓을 가구를 고를 때|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해요.
+drink|0|음식|동사|마시다|우유가 든 잔을 입에 가져가는 동작|I drink milk every morning.|저는 매일 아침 우유를 마셔요.
+cook|0|음식|동사|요리하다|고기를 먹을 수 있게 익히는 동작|Cook the meat for ten minutes.|고기를 10분 동안 익히세요.
+dish|1|음식|명사|요리/음식|식당에서 어떤 메뉴가 유명한지 물을 때|Which dish is this restaurant famous for?|이 식당은 어떤 요리로 유명해요?
+toast|1|음식|명사|토스트/구운 빵|아침에 잼을 발라 먹는 것|I like butter and jam on my toast.|토스트에 버터와 잼을 발라 먹는 걸 좋아해요.
+grill|2|음식|동사|그릴에 굽다|석쇠 위에 연어를 올려서 익힐 때|Let's grill some salmon for dinner.|저녁으로 연어를 구워 먹자.
+peel|3|음식|동사|껍질을 벗기다|사과나 감자의 겉을 제거하는 동작|Do I need to peel the apples first?|사과 껍질부터 벗겨야 하나요?
+roll|3|음식/자연|동사|굴리다/굴려서 만들다|반죽을 손으로 동그랗게 만들 때|Roll the dough into small balls.|반죽을 굴려 작은 공 모양으로 만들어요.
+chill|4|건강|명사|오한|감기에 걸려 몸이 갑자기 으슬으슬할 때|I had a fever and chills last night.|어젯밤에 열이 나고 오한이 들었어요.
+rare|3|자연|형용사|희귀한/드문|4월에는 눈이 좀처럼 안 온다는 말|It's rare to see snow here in April.|이곳에서 4월에 눈을 보기는 드물어요.
+refill|2|음식|명사|리필/한 번 더 채워 주는 양/다시 채우기|다 마신 커피를 한 잔 더 부탁하는 상황|Could I get a refill on my coffee?|커피 좀 더 주시겠어요?
+core|3|음식|명사|과일의 심/심/씨가 든 가운데 부분|사과에서 씨가 들어 있어 도려내는 부분|Cut the core out of the apple.|사과의 심을 도려내세요.
+table|2|학교/직장/기술|명사|표/도표/일람표|행과 열에 숫자나 글자를 정리한 자료|The table shows our monthly sales.|표에 우리 월별 매출이 나와요.
+drink|1|음식|명사|음료/마실 것/음료수/마실 거리|주문한 메뉴에 커피나 주스가 포함되는지 물을 때|Does the meal come with a drink?|식사에 음료가 포함되나요?
+cook|1|음식/사회|명사|요리사/조리사|음식을 만드는 직업을 소개할 때|My sister works as a cook at a hotel.|제 누나는 호텔에서 요리사로 일해요.
+dish|1|음식/일상|명사|접시/그릇/식기|식사 뒤 설거지할 때 싱크대에 넣는 것|Please put the dirty dishes in the sink.|더러운 접시를 싱크대에 넣어 주세요.
+toast|2|음식|동사|빵을 굽다/노릇하게 굽다/굽다|빵을 바삭하게 익히는 동작|Could you toast my bagel?|제 베이글을 구워 주실 수 있나요?
+toast|3|일상/음식|명사|건배/건배사|축하하는 자리에서 잔을 들며 한마디 할 때|Let's make a toast to the happy couple.|행복한 두 사람을 위해 건배합시다.
+grill|2|음식|명사|그릴/석쇠/구이판|바비큐를 할 때 고기를 올려놓는 도구|The burgers are on the grill.|햄버거 패티가 그릴 위에 있어요.
+peel|3|음식|명사|껍질/과일 껍질|귤을 먹고 남은 겉 부분|I put the orange peel in the compost bin.|오렌지 껍질을 퇴비통에 넣었어요.
+roll|2|음식|명사|롤빵/작고 둥근 빵/둥근 빵|수프 옆에 곁들여 내는 작은 빵|Would you like a warm roll with your soup?|수프에 따뜻한 롤빵을 곁들여 드릴까요?
+roll|2|일상/음식|동사|말다/둘둘 말다/감다|종이나 천을 돌돌 접는 동작|Roll up the mat when you're done.|다 쓰고 나면 매트를 말아 주세요.
+roll|2|자연/일상|동사|구르다/굴러가다/굴러 떨어지다|공이 경사진 길을 따라 움직일 때|We watched the ball roll down the hill.|우리는 공이 언덕 아래로 굴러가는 걸 봤어요.
+chill|3|음식|동사|차갑게 식히다/차게 하다/냉장하다/차게 식히다|먹기 전에 음료나 디저트를 냉장고에 넣어 둘 때|Chill the dessert for an hour before serving.|디저트는 내기 전에 한 시간 동안 차갑게 식혀 주세요.
+rare|3|음식|형용사|살짝 익힌/레어로 구운/덜 익힌/레어|스테이크 안쪽이 빨갛게 남도록 주문할 때|I'd like my steak rare, please.|제 스테이크는 레어로 해 주세요.
+hot|2|음식|형용사|매운/얼얼한/매콤한|고추가 들어가 입안이 얼얼할 정도인 맛|This chili pepper is really hot.|이 고추는 정말 매워요.
+refill|2|음식|동사|다시 채우다/리필하다/한 번 더 채우다|비운 잔에 음료를 한 번 더 부어 달라고 할 때|Could you refill my water glass?|제 물잔을 다시 채워 주시겠어요?|ˌɹiˈfɪl
+core|3|학교/일상/직장|명사|핵심/중심/핵심부|여러 쟁점 중에서 가장 중요한 부분|Trust is at the core of our work.|신뢰가 우리 업무의 핵심이에요.
+pepper|1|음식|명사|후추/후춧가루/후추 가루|소금과 함께 뿌리는 작은 알갱이의 향신료|Add some salt and pepper.|소금과 후추를 조금 넣으세요.
+pepper|2|음식|명사|고추/고추 열매/피망/파프리카|빨간색이나 초록색의 길쭉하거나 통통한 채소|I sliced a green pepper for the salad.|샐러드에 넣을 피망을 하나 썰었어요.
+shave|2|일상|동사|면도하다/수염을 깎다/털을 깎다|외출 전에 턱이나 볼을 매끈하게 다듬을 때|I shave every morning before work.|저는 출근하기 전에 매일 아침 면도해요.
+shave|4|음식|동사|얇게 저미다/얇게 깎다/저미다|치즈나 버섯을 얇은 조각으로 썰 때|Shave a little cheese over the pasta.|파스타 위에 치즈를 조금 얇게 저며 올리세요.
+heat|2|음식|명사|불/화력/불의 세기/열|요리할 때 가스레인지의 세기를 조절하는 상황|Reduce the heat and stir the sauce.|불을 줄이고 소스를 저으세요.
+can|4|음식|동사|통조림으로 만들다/통조림에 넣다/통조림으로 보존하다|과일이나 채소를 가공해 금속 용기에 밀봉하는 작업|They can the peaches at a nearby factory.|근처 공장에서 복숭아를 통조림으로 만들어요.
+taste|2|음식|동사|맛이 나다/맛이 느껴지다|음식을 입에 넣어 보니 시거나 달다고 느낄 때|These grapes taste sweet.|이 포도는 단맛이 나요.
+pass|1|일상/음식|동사|건네다/전해 주다/넘겨주다/전달하다|식탁 너머에 있는 소금이나 물을 부탁할 때|Can you pass me the salt?|소금 좀 건네줄래요?
+hold|3|음식/여행|동사|자리를 잡아 두다/비워 두다/자리를 맡아 두다/확보해 두다|손님이 늦는다고 전화해서 예약을 유지해 달라고 할 때|Could you hold my table until six?|6시까지 제 자리를 잡아 두실래요?
+cook|2|음식|동사|익다/익어 가다/조리되다|냄비 안의 재료에 열이 가해져 먹을 수 있게 될 때|The onions will cook in a few minutes.|양파는 몇 분이면 익을 거예요.
+take|3|음식|동사|곁들여 마시다/마시다/넣어 마시다/타서 마시다|커피에 뭘 넣는지 평소 취향을 물을 때|How do you take your coffee?|커피는 어떻게 드세요?
+bunch|2|음식|명사|단/다발/묶음|파나 시금치를 한데 묶어 파는 단위|I'd like a bunch of spinach.|시금치 한 단 주세요.
+regular|2|직장|형용사|정기적인/규칙적인|일정한 간격을 두고 반복하는 활동|We take regular breaks during long meetings.|긴 회의를 할 때는 규칙적으로 쉬는 시간을 가져요.
+regular|2|일상/음식/쇼핑|형용사|일반적인/보통의/평소의/기본의/통상의|할인이나 특별 행사가 적용되지 않는 평소 가격|Is this the regular price?|이게 평소 가격인가요?
+deal|2|쇼핑|명사|가격 조건/구매 조건/가격/조건|같은 물건을 더 싸게 살 수 있는지 비교할 때|The larger box is a better deal.|큰 상자를 사는 게 가격 면에서 더 이득이에요.
+work|2|일상/음식|동사|효과가 있다/통하다/잘 맞다/효과를 내다/효과가 나다|다른 재료나 방법을 써도 결과가 괜찮은지 따질 때|Would oat milk work in this recipe?|이 조리법에 귀리 우유를 써도 잘 될까요?

@@ -83,8 +83,8 @@ recording|3|기술/학교|명사|녹음/녹음본/녹음 파일/녹음 내용|�
 recording|3|기술/취미|명사|녹화/녹화물/녹화 영상/녹화본|나중에 볼 수 있게 저장한 화면|She sent me a screen recording of the problem.|그녀가 문제가 생긴 화면을 녹화해서 보내 줬어요.
 privacy|3|일상/사회|명사|사생활/프라이버시/사적인 공간|혼자 있을 시간이나 공간이 필요할 때|Could you give us a little privacy?|저희끼리 잠시 이야기할 수 있게 자리를 비켜 주실래요?
 privacy|3|기술/사회|명사|개인 정보 보호/개인정보 보호/사생활 보호/프라이버시 보호|내 정보를 누가 볼 수 있는지 정할 때|Check your privacy settings before you post.|글을 올리기 전에 개인 정보 보호 설정을 확인하세요.
-reset|3|기술|동사|초기화하다/원래 상태로 되돌리다|기기를 처음 상태로 되돌릴 때|I had to reset my tablet to its factory settings.|태블릿을 공장 초기화해야 했어요.
-reset|2|기술/일상|동사|재설정하다/다시 설정하다/다시 맞추다|잊어버린 암호를 새로 정할 때|How do I reset my password?|비밀번호를 어떻게 재설정하나요?
+reset|3|기술|동사|초기화하다/원래 상태로 되돌리다|기기를 처음 상태로 되돌릴 때|I had to reset my tablet to its factory settings.|태블릿을 공장 초기화해야 했어요.|ˌɹiˈsɛt
+reset|2|기술/일상|동사|재설정하다/다시 설정하다/다시 맞추다|잊어버린 암호를 새로 정할 때|How do I reset my password?|비밀번호를 어떻게 재설정하나요?|ˌɹiˈsɛt
 limit|3|기술/건강|동사|제한하다/한도를 정하다|정해 놓은 시간만 화면을 보려 할 때|I try to limit screen time before bed.|자기 전에는 화면을 보는 시간을 줄이려고 해요.
 limit|2|일상/여행|명사|한도/제한/한계|도로에서 허용되는 최고 속도|What's the speed limit on this road?|이 도로의 제한 속도는 얼마인가요?
 bug|3|기술|명사|버그/프로그램 오류/소프트웨어 오류|앱이 예상과 다르게 동작하는 원인|We found a bug in the app.|앱에서 버그를 발견했어요.
@@ -114,3 +114,16 @@ startup|3|기술|명사|시작/시동/구동|컴퓨터를 처음 켤 때|The app
 startup|3|직장|명사|신생 기업/스타트업/창업 기업|설립한 지 얼마 안 된 회사|He works for a small tech startup.|그는 작은 기술 스타트업에서 일해요.
 visibility|3|자연/여행|명사|가시성/시야/가시거리|안개 속에 앞이 얼마나 보이는지 말할 때|Heavy fog reduced visibility on the highway.|짙은 안개로 고속도로에서 앞이 잘 보이지 않았어요.
 visibility|3|기술|명사|공개 범위/노출 범위|내 게시물을 볼 수 있는 사람을 정할 때|Where can I change the visibility of my posts?|게시물 공개 범위를 어디서 바꿀 수 있어요?
+row|3|기술/학교|명사|행/가로줄/줄|표에서 가로로 이어진 칸|Add a new row below the totals.|합계 아래에 새 행을 추가해 주세요.|ɹoʊ
+row|2|일상/취미/여행|명사|좌석 줄/열/줄/일렬|극장 좌석에서 앞뒤 위치를 말할 때|We sat in the front row.|우리는 맨 앞줄에 앉았어요.|ɹoʊ
+row|3|취미/자연|동사|노를 젓다/배를 젓다|작은 배를 타고 호수를 건널 때|Can you row across the lake?|노를 저어 호수 건너편까지 갈 수 있어요?|ɹoʊ
+row|5|감정/일상|명사|말다툼/언쟁/다툼|두 사람이 큰소리로 싸웠을 때|They had a row over money.|그들은 돈 문제로 말다툼을 했어요.|ɹaʊ
+extract|3|기술/직장|동사|추출하다/뽑아내다/뽑다|파일에서 필요한 정보만 가져올 때|Can you extract the names from this list?|이 목록에서 이름만 뽑아 줄 수 있어요?|ɪkˈstɹækt
+extract|4|학교/취미|명사|발췌문/발췌/일부|책에서 한 대목을 골라 읽을 때|She read an extract from her new novel.|그녀는 새 소설에서 한 대목을 읽었어요.|ˈɛkstɹækt
+extract|3|음식|명사|추출물/농축액/에센스|과자에 향을 더하려고 넣는 재료|Add a teaspoon of vanilla extract.|바닐라 추출물을 한 작은술 넣으세요.|ˈɛkstɹækt
+duplicate|3|기술/직장|동사|복제하다/복사하다/똑같이 만들다|서식은 그대로 두고 파일을 하나 더 만들 때|Duplicate this sheet before you edit it.|이 시트를 수정하기 전에 복사하세요.|ˈdupləˌkeɪt
+duplicate|3|기술/직장|명사|사본/복사본/복제품|원본과 같은 것이 하나 더 있을 때|Could you send me a duplicate of the receipt?|영수증 사본을 보내 주실 수 있나요?|ˈdupləkət
+duplicate|3|기술/일상|형용사|중복된/똑같은/복제된|같은 사진을 두 번 저장했을 때|I deleted the duplicate photos.|중복된 사진을 지웠어요.|ˈdupləkət
+redirect|3|기술|명사|경로 변경/리디렉션/자동 이동|기존 주소에서 새 페이지가 열리도록 할 때|We set up a redirect from the old website.|이전 웹사이트에서 새 사이트로 자동 이동하도록 설정했어요.|ˌɹidɪˈɹɛkt
+redirect|3|기술/직장|동사|다른 곳으로 보내다/돌리다/연결하다/경로를 바꾸다|전화가 올 때 다른 번호로 받으려는 상황|Can we redirect calls to my cell phone?|전화를 제 휴대폰으로 돌릴 수 있을까요?|ˌɹidɪˈɹɛkt
+reset|3|기술|명사|초기화/재설정|기기를 처음 상태로 되돌리는 작업|A factory reset erased my settings.|공장 초기화를 하니 설정이 지워졌어요.|ˈɹisɛt

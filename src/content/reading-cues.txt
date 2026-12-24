@@ -1153,3 +1153,16 @@ startup|시작|at/during/on @;@ time/disk
 startup|신생 기업|tech/software/local @;founded a @
 visibility|가시성|reduced/poor/low @;@ was poor
 visibility|공개 범위|@ of my/your posts;profile @;@ settings
+row|행|a new @ below/above;a @ to the table;@ of cells
+row|좌석 줄|front/back/first/last/second/third @;@ of seats/chairs
+row|노를 젓다|@ across the lake/river;@ the boat
+row|말다툼|had/have a @ over/about/with;a noisy/heated @
+extract|추출하다|@ the names/data/files/text;@ data from
+extract|발췌문|an @ from;read a short @
+extract|추출물|vanilla/almond/lemon @
+duplicate|복제하다|@ this/the sheet/folder/file;to @ a/the
+duplicate|사본|a @ of;a @ for
+duplicate|중복된|@ photos/entries/records
+redirect|경로 변경|a @ from/to
+redirect|다른 곳으로 보내다|@ calls/traffic/users;@ me to
+reset|초기화|factory/password/system @;a full @

@@ -919,6 +919,14 @@ it('C06 uses one primary stress per word and a reading appropriate for the chose
 })
 
 it('C06 distinguishes pronunciation and synonyms by part of speech',()=>{
+ for(const [word,gloss,sound] of [
+  ['duplicate','복제하다','ˈdupləˌkeɪt'],['duplicate','사본','ˈdupləkət'],['duplicate','중복된','ˈdupləkət'],
+  ['extract','추출하다','ɪkˈstɹækt'],['extract','발췌문','ˈɛkstɹækt'],['extract','추출물','ˈɛkstɹækt'],
+  ['row','행','ɹoʊ'],['row','말다툼','ɹaʊ'],['reset','재설정하다','ˌɹiˈsɛt'],['reset','초기화','ˈɹisɛt']
+ ]){
+  const selected=inSense(findWord(word)!,gloss)
+  expect(selected,word+' '+gloss).toMatchObject({ko:gloss,ipa:sound})
+ }
  const permit=findWord('permit')!
  const document=inSense(permit,'허가증')
  expect(relatedTo(permit)?.similar.map(i=>i.en)).toContain('allow')

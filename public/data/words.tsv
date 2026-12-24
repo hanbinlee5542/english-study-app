@@ -2329,7 +2329,7 @@
 3	기술	동사	disconnect	연결을 끊다	dɪskəˈnɛkt
 3	기술	동사	remove	제거하다	ɹiˈmuv
 3	기술	동사	restart	다시 시작하다	ɹiˈstɑɹt
-2	기술/일상	동사	reset	재설정하다/다시 설정하다/다시 맞추다	ɹiˈsɛt	[["2","기술/일상","동사","재설정하다/다시 설정하다/다시 맞추다","잊어버린 암호를 새로 정할 때","How do I reset my password?","비밀번호를 어떻게 재설정하나요?",""],["3","기술","동사","초기화하다/원래 상태로 되돌리다","기기를 처음 상태로 되돌릴 때","I had to reset my tablet to its factory settings.","태블릿을 공장 초기화해야 했어요.",""]]
+2	기술/일상	동사	reset	재설정하다/다시 설정하다/다시 맞추다	ˌɹiˈsɛt	[["2","기술/일상","동사","재설정하다/다시 설정하다/다시 맞추다","잊어버린 암호를 새로 정할 때","How do I reset my password?","비밀번호를 어떻게 재설정하나요?","ˌɹiˈsɛt"],["3","기술","동사","초기화하다/원래 상태로 되돌리다","기기를 처음 상태로 되돌릴 때","I had to reset my tablet to its factory settings.","태블릿을 공장 초기화해야 했어요.","ˌɹiˈsɛt"],["3","기술","명사","초기화/재설정","기기를 처음 상태로 되돌리는 작업","A factory reset erased my settings.","공장 초기화를 하니 설정이 지워졌어요.","ˈɹisɛt"]]
 3	기술	동사	tap	톡 누르다/가볍게 두드리다	tæp
 3	기술	동사	drag	끌다	dɹæɡ
 3	기술	동사	scroll	스크롤하다	skɹoʊl
@@ -4908,7 +4908,7 @@
 3	기술	명사	directory	디렉터리/목록	dɚˈɛktɚi
 3	기술	명사	cache	캐시/임시 저장 공간	kæʃ
 3	기술	명사	queue	대기열/줄	kju
-3	기술	명사	redirect	경로 변경/리디렉션	ˌɹidɚˈɛkt
+3	기술	명사	redirect	경로 변경/리디렉션/자동 이동	ˌɹidɪˈɹɛkt	[["3","기술","명사","경로 변경/리디렉션/자동 이동","기존 주소에서 새 페이지가 열리도록 할 때","We set up a redirect from the old website.","이전 웹사이트에서 새 사이트로 자동 이동하도록 설정했어요.","ˌɹidɪˈɹɛkt"],["3","기술/직장","동사","다른 곳으로 보내다/돌리다/연결하다/경로를 바꾸다","전화가 올 때 다른 번호로 받으려는 상황","Can we redirect calls to my cell phone?","전화를 제 휴대폰으로 돌릴 수 있을까요?","ˌɹidɪˈɹɛkt"]]
 3	기술	명사	timeout	시간 초과	ˈtaɪˌmaʊt
 3	기술	명사	stability	안정성	stəˈbɪlɪti
 3	기술	명사	startup	시작/시동/구동	ˈstɑɹˌtʌp	[["3","기술","명사","시작/시동/구동","컴퓨터를 처음 켤 때","The app opens automatically at startup.","컴퓨터를 켜면 앱이 자동으로 열려요.",""],["3","직장","명사","신생 기업/스타트업/창업 기업","설립한 지 얼마 안 된 회사","He works for a small tech startup.","그는 작은 기술 스타트업에서 일해요.",""]]
@@ -4916,7 +4916,7 @@
 3	기술	명사	downtime	작동 중단 시간	ˈdaʊnˌtaɪm
 3	기술	명사	command	명령/명령어	kəˈmænd
 3	기술	명사	prompt	입력 안내/지시문	pɹɑmpt
-3	기술	명사	row	행/가로줄	ɹoʊ
+2	일상/취미/여행	명사	row	좌석 줄/열/줄/일렬	ɹoʊ	[["2","일상/취미/여행","명사","좌석 줄/열/줄/일렬","극장 좌석에서 앞뒤 위치를 말할 때","We sat in the front row.","우리는 맨 앞줄에 앉았어요.","ɹoʊ"],["3","기술/학교","명사","행/가로줄/줄","표에서 가로로 이어진 칸","Add a new row below the totals.","합계 아래에 새 행을 추가해 주세요.","ɹoʊ"],["3","취미/자연","동사","노를 젓다/배를 젓다","작은 배를 타고 호수를 건널 때","Can you row across the lake?","노를 저어 호수 건너편까지 갈 수 있어요?","ɹoʊ"],["5","감정/일상","명사","말다툼/언쟁/다툼","두 사람이 큰소리로 싸웠을 때","They had a row over money.","그들은 돈 문제로 말다툼을 했어요.","ɹaʊ"]]
 3	기술	명사	dashboard	대시보드/현황판	ˈdæʃˌbɔɹd
 3	기술	명사	dataset	데이터 세트/자료 집합	ˈdeɪtəˌsɛt
 3	기술	명사	statistic	통계 수치	stəˈtɪstɪk
@@ -5004,9 +5004,9 @@
 3	기술	동사	decompress	압축을 풀다	ˌdikəmˈpɹɛs
 3	기술	동사	decode	해독하다/디코딩하다	dɪˈkoʊd
 3	기술	동사	discard	버리다/폐기하다	dɪˈskɑɹd
-3	기술	동사	duplicate	복제하다/복사하다	ˈdupləˌkeɪt
+3	기술/직장	동사	duplicate	복제하다/복사하다/똑같이 만들다	ˈdupləˌkeɪt	[["3","기술/직장","동사","복제하다/복사하다/똑같이 만들다","서식은 그대로 두고 파일을 하나 더 만들 때","Duplicate this sheet before you edit it.","이 시트를 수정하기 전에 복사하세요.","ˈdupləˌkeɪt"],["3","기술/직장","명사","사본/복사본/복제품","원본과 같은 것이 하나 더 있을 때","Could you send me a duplicate of the receipt?","영수증 사본을 보내 주실 수 있나요?","ˈdupləkət"],["3","기술/일상","형용사","중복된/똑같은/복제된","같은 사진을 두 번 저장했을 때","I deleted the duplicate photos.","중복된 사진을 지웠어요.","ˈdupləkət"]]
 3	기술	동사	encode	부호화하다/인코딩하다	ɛnˈkoʊd
-3	기술	동사	extract	추출하다	ɪkˈstɹækt
+3	기술/직장	동사	extract	추출하다/뽑아내다/뽑다	ɪkˈstɹækt	[["3","기술/직장","동사","추출하다/뽑아내다/뽑다","파일에서 필요한 정보만 가져올 때","Can you extract the names from this list?","이 목록에서 이름만 뽑아 줄 수 있어요?","ɪkˈstɹækt"],["3","음식","명사","추출물/농축액/에센스","과자에 향을 더하려고 넣는 재료","Add a teaspoon of vanilla extract.","바닐라 추출물을 한 작은술 넣으세요.","ˈɛkstɹækt"],["4","학교/취미","명사","발췌문/발췌/일부","책에서 한 대목을 골라 읽을 때","She read an extract from her new novel.","그녀는 새 소설에서 한 대목을 읽었어요.","ˈɛkstɹækt"]]
 3	기술	동사	fetch	가져오다/불러오다	fɛtʃ
 3	기술	동사	initialize	초기화하다	ˌɪˈnɪʃəˌlaɪz
 3	기술	동사	merge	합치다/병합하다	mɝdʒ

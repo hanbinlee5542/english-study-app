@@ -16,6 +16,12 @@ async function inspect(repair){
  return {version:VERSION,bytes:BYTES,missing:missing.length,total:localFiles.size}
 }
 self.addEventListener('message',event=>{
+ if(event.data?.type==='dayling.join'){
+   if(event.source?.type==='window'&&event.source.url.startsWith(self.registration.scope)&&localFiles.has(event.data.entry)){
+     event.waitUntil(self.clients.claim())
+   }
+   return
+ }
  const port=event.ports[0]
  if(!port||!['dayling.status','dayling.repair'].includes(event.data))return
  event.waitUntil(inspect(event.data==='dayling.repair').then(value=>port.postMessage(value)).catch(()=>port.postMessage(null)))

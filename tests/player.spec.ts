@@ -1,4 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
+import {waitForOfflinePack} from './offline'
 
 const button=(page:Page,name:string)=>page.getByRole('button',{name,exact:true})
 
@@ -173,7 +174,7 @@ test('C03, V04 — resume flashcards and listening independently after an offlin
  await card.click()
  await expect(card).toContainText('영어 보기')
  const secondBack=await word.innerText()
- await page.evaluate(()=>navigator.serviceWorker.ready)
+ await waitForOfflinePack(page)
  await context.setOffline(true)
  await page.reload()
  await expect(position).toHaveText('2 / 3')

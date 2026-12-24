@@ -1,6 +1,6 @@
 import {useEffect,useState,useSyncExternalStore} from 'react'
 
-type Status='development'|'unsupported'|'preparing'|'ready'|'incomplete'|'failed'
+type Status='development'|'unsupported'|'preparing'|'connecting'|'ready'|'incomplete'|'failed'
 type Report={status:Status,missing?:number,bytes?:number,update?:boolean}
 const available=import.meta.env.PROD&&'serviceWorker' in navigator&&window.isSecureContext
 let report:Report={status:!import.meta.env.PROD?'development':available?'preparing':'unsupported'}
@@ -15,6 +15,8 @@ function publish(value:Report){
 }
 const observed=new WeakSet<ServiceWorkerRegistration>()
 const workers=new WeakSet<ServiceWorker>()
+const joining=new WeakSet<ServiceWorker>()
+const serving=(worker:ServiceWorker|null)=>worker?.state==='activated'||worker?.state==='activating'
 let registration:ServiceWorkerRegistration|undefined
 let request=0
 function inspect(worker:ServiceWorker,repair:boolean){
@@ -24,10 +26,12 @@ function inspect(worker:ServiceWorker,repair:boolean){
    port1.onmessage=({data})=>{
     clearTimeout(timer)
     port1.close()
-    if(!data||!Number.isSafeInteger(data.missing)||data.missing<0||data.missing>data.total){reject(Error('missing'));return}
+    if(!data||!Number.isSafeInteger(data.total)||data.total<1||!Number.isSafeInteger(data.bytes)||data.bytes<1||
+       !Number.isSafeInteger(data.missing)||data.missing<0||data.missing>data.total){reject(Error('missing'));return}
     resolve({status:data.missing?'incomplete':'ready',missing:data.missing,bytes:data.bytes})
    }
-   worker.postMessage(repair?'dayling.repair':'dayling.status',[port2])
+   try{worker.postMessage(repair?'dayling.repair':'dayling.status',[port2])}
+   catch(error){clearTimeout(timer);port1.close();port2.close();reject(error)}
  })
 }
 function observe(reg:ServiceWorkerRegistration){
@@ -57,20 +61,40 @@ export async function refreshOffline(repair=false){
    if(id!==request)return
    observe(registration)
    const active=registration.active
-   if(active?.state!=='activated'){
-     publish({status:registration.installing||active?'preparing':'failed'})
+   if(!active||!serving(active)){
+     publish({status:registration.installing||registration.waiting||active?'preparing':'failed'})
      return
    }
+   // A navigation can race the claim in the first activation. Ask once,
+   // and only let the worker for this build handle the new document.
+   if(!navigator.serviceWorker.controller&&!joining.has(active)){
+     joining.add(active)
+     active.postMessage({type:'dayling.join',entry:import.meta.url})
+   }
    const next=await inspect(active,repair)
-   if(id===request)publish({...next,update:!!registration.waiting})
+   if(id!==request)return
+   // A successful current-controller handshake can arrive before the
+   // document observes "activated", particularly after a WebKit navigation.
+   const controlsTab=active===navigator.serviceWorker.controller&&serving(active)
+   const status=next.status==='ready'&&!controlsTab?'connecting':next.status
+   publish({...next,status,update:!!registration.waiting})
  }catch{
    if(id===request)publish({status:'failed'})
  }
 }
 export function prepareOffline(){
  if(!available)return
+ const manager=navigator.serviceWorker
  const check=()=>void refreshOffline()
- navigator.serviceWorker.addEventListener('controllerchange',check)
+ manager.addEventListener('controllerchange',check)
+ // If this document replaced the one that started installation, the
+ // registration may change state before our register() call resolves.
+ // Observe that transition separately, including the very first visit.
+ void manager.ready.then(reg=>{
+   if(reg.scope!==new URL('./',location.href).href)return
+   observe(reg)
+   if(!manager.controller||reg===registration&&report.status==='preparing')check()
+ })
  if(document.readyState==='complete')check()
  else window.addEventListener('load',check,{once:true})
 }
@@ -93,10 +117,10 @@ export function useOffline(){
 // Check the worker serving this tab, not an update or an earlier report.
 export async function canReloadLocally(){
  const controller=available?navigator.serviceWorker.controller:null
- if(!controller||controller.state!=='activated')return false
+ if(!controller||!serving(controller))return false
  try{
   const result=await inspect(controller,false)
-  return result.status==='ready'&&navigator.serviceWorker.controller===controller
+  return result.status==='ready'&&navigator.serviceWorker.controller===controller&&serving(controller)
  }catch{return false}
 }
 

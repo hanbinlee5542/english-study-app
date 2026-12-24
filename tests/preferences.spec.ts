@@ -1,4 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
+import {waitForOfflinePack} from './offline'
 import {readFile} from 'node:fs/promises'
 import {initialProfile,emptyMeta} from '../src/domain/model'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
@@ -157,7 +158,7 @@ test('L04 — show exact options for an empty set and undo a single filter chang
 test('L04, L05 — mobile flow previews the mix and rotates three tasks on one sense offline',async({page,context})=>{
  await page.setViewportSize({width:320,height:685})
  await page.goto('/#learn/settings')
- await page.evaluate(()=>navigator.serviceWorker.ready)
+ await waitForOfflinePack(page)
  const grouping=page.locator('.task-preview')
  const summary=grouping.locator('summary')
  await expect(summary).toHaveText('유형별 문제 수')

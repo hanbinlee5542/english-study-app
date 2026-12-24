@@ -1,4 +1,5 @@
 import { test,expect,type Page } from '@playwright/test'
+import {waitForOfflinePack} from './offline'
 import {scenes} from '../src/content/scenes'
 import {unpack} from '../src/storage/parts'
 import { begin,setSession } from '../src/domain/session'
@@ -59,13 +60,10 @@ async function restoreGuest(page:Page,profile:Profile,id:string,offlineStart=fal
    }
   })
  },profile)
- if(offlineStart){
-  // Start the navigation under the installed worker. Switching WebKit offline
-  // mid-request aborts imports that started before it controlled the page.
-  await page.evaluate(()=>navigator.serviceWorker.ready)
-  await page.waitForFunction(()=>navigator.serviceWorker.controller?.state==='activated')
-  await page.context().setOffline(true)
- }
+ // Replacing the whole document is how this fixture injects a lesson.
+ // In the app the equivalent transition is a hash change in the same tab.
+ await waitForOfflinePack(page)
+ if(offlineStart)await page.context().setOffline(true)
  await page.goto('/?fixture=1#study/'+id)
 }
 
@@ -294,7 +292,7 @@ test('P11, F04 — illustration answer opens a grammar example and keeps the ver
 })
 test('R02 — suggest Easy, recalculate without a third attempt and preserve the selection offline',async({page,context})=>{
  await seed(page,'spelling')
- await page.evaluate(()=>navigator.serviceWorker.ready)
+ await waitForOfflinePack(page)
  await context.setOffline(true)
  await answer(page,'spelling',true)
  await expect(button(page,'보통')).toHaveAttribute('aria-pressed','true')
@@ -734,7 +732,7 @@ test('F04, C06 — example dictionary shows only after submission, saves another
  await page.setViewportSize({width:320,height:696})
  const child:Item={id:'base-child',en:'child',ko:'아이',level:1,grade:0,topic:'일상'}
  await seed(page,'spelling',child)
- await page.evaluate(()=>navigator.serviceWorker.ready)
+ await waitForOfflinePack(page)
  await context.setOffline(true)
  await expect(button(page,'예문 단어 보기')).toHaveCount(0)
  await page.getByLabel('내 답').fill('child')
@@ -794,7 +792,7 @@ test('F04, C06 — alternate answers retain the submitted text, grammar and read
  const home:Item={id:'lesson:housing-walk',en:"It's a ten-minute walk to the nearest subway station.",ko:'가장 가까운 지하철역까지 걸어서 10분이에요.',level:5,grade:3,topic:'일상'}
  await page.setViewportSize({width:320,height:690})
  await seed(page,'write',home)
- await page.evaluate(()=>navigator.serviceWorker.ready)
+ await waitForOfflinePack(page)
  await context.setOffline(true)
  const answer='The nearest subway station is a 10-minute walk away.'
  const alt=answer.replace('10','ten')
@@ -854,7 +852,7 @@ test('F04, C06 — save the contextual sense of get from a menu and reopen it of
  const latte:Item={id:'drill:order-get:iced-latte',en:'Can I get an iced latte?',ko:'아이스 라테 한 잔 주문할 수 있을까요?',level:4,topic:'음식',grade:1}
  await page.setViewportSize({width:320,height:675})
  const session=await seed(page,'write',latte)
- await page.evaluate(()=>navigator.serviceWorker.ready)
+ await waitForOfflinePack(page)
  await context.setOffline(true)
  await answer(page,'write',true,latte)
  await button(page,'자세한 해설').click()
@@ -894,7 +892,7 @@ test('F04, C06 — save the contextual sense of get from a menu and reopen it of
 
 test('C03, F04 — open the saved word inside a sentence and return to the same feedback offline',async({page,context})=>{
  const session=await seed(page,'write')
- await page.evaluate(()=>navigator.serviceWorker.ready)
+ await waitForOfflinePack(page)
  await context.setOffline(true)
  await answer(page,'write',true)
  await button(page,'단어장에 저장').click()

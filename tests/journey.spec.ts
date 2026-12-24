@@ -1,11 +1,12 @@
 import {test,expect,type Page} from '@playwright/test'
+import {waitForOfflinePack} from './offline'
 import {readFile} from 'node:fs/promises'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
 test('A01, A07 — start immediately, keep a draft offline, finish and return home',async({page})=>{
  const errors:string[]=[]
  page.on('pageerror',e=>errors.push(e.message))
  await page.goto('/')
- await page.evaluate(()=>navigator.serviceWorker.ready)
+ await waitForOfflinePack(page)
  await button(page,'학습 시작하기').click()
  const choices=page.locator('.choices button')
  await expect(choices).toHaveCount(4)
@@ -121,7 +122,7 @@ test('L02 — 14 interactive adaptive questions, direct selection and keeping a 
 })
 test('D01 — reopen an advanced lesson from the offline pack and read its chunk glosses',async({page,context})=>{
  await page.goto('/#learn')
- await page.evaluate(()=>navigator.serviceWorker.ready)
+ await waitForOfflinePack(page)
  await context.setOffline(true)
  await page.reload()
  await expect(page.getByText('오프라인',{exact:true})).toBeVisible()
@@ -143,6 +144,52 @@ test('D01 — reopen an advanced lesson from the offline pack and read its chunk
  await expect(link).toBeFocused()
  await expect(page.locator('.chunk')).toHaveCount(4)
  await expect(page.locator('.chunk').nth(2)).toContainText('아이스 라테 한 잔 값이 두 번 청구되지 않았는지')
+})
+test('D01, A07 — withhold offline readiness until the worker controls the current tab',async({page,context})=>{
+ // Hold the controller change back independently of the real install/activation.
+ await page.addInitScript(()=>{
+   Object.defineProperty(navigator.serviceWorker,'controller',{configurable:true,value:null})
+   ServiceWorker.prototype.postMessage=new Proxy(ServiceWorker.prototype.postMessage,{apply(post,target,args){
+    if(args[0]?.type==='dayling.join')document.documentElement.dataset.join=String(Number(document.documentElement.dataset.join??0)+1)
+    return Reflect.apply(post,target,args)
+   }})
+ })
+ await page.goto('/#settings')
+ const status=page.locator('.offline-info')
+ await expect(status).toContainText('인터넷 연결을 유지해 주세요',{timeout:12000})
+ await expect(status).not.toContainText('오프라인 학습 준비 완료')
+ await expect(page.locator('html')).toHaveAttribute('data-join','1')
+ await page.evaluate(()=>Reflect.deleteProperty(navigator.serviceWorker,'controller'))
+ await waitForOfflinePack(page)
+ await page.evaluate(()=>navigator.serviceWorker.dispatchEvent(new Event('controllerchange')))
+ await expect(status).toContainText('오프라인 학습 준비 완료')
+ await context.setOffline(true)
+ await page.getByRole('link',{name:'단어장',exact:true}).click()
+ await expect(page.getByRole('searchbox',{name:'단어장 검색'})).toBeVisible()
+})
+test('D01, A07 — persist settings before reopening a tab that missed its first controller',async({page,context})=>{
+ await page.addInitScript(()=>{
+   if(!sessionStorage.getItem('first-tab')){
+    sessionStorage.setItem('first-tab','1')
+    Object.defineProperty(navigator.serviceWorker,'controller',{configurable:true,value:null})
+   }
+ })
+ await page.goto('/#settings')
+ const status=page.locator('.offline-info')
+ const retry=button(page,'저장하고 다시 열기')
+ await expect(retry).toBeEnabled({timeout:12000})
+ await context.setOffline(true)
+ await expect(retry).toBeDisabled()
+ await expect(status).toContainText('인터넷 연결을 확인해 주세요')
+ await context.setOffline(false)
+ await button(page,'다크').click()
+ await retry.click()
+ await expect(status).toContainText('오프라인 학습 준비 완료',{timeout:12000})
+ await expect(retry).toHaveCount(0)
+ await expect(page.locator('html')).toHaveAttribute('data-theme','dark')
+ await context.setOffline(true)
+ await page.getByRole('link',{name:'단어장',exact:true}).click()
+ await expect(page.getByRole('searchbox',{name:'단어장 검색'})).toBeVisible()
 })
 test('D01, D06 — verify the installed pack, repair a missing asset and reopen offline',async({page,context})=>{
  await page.goto('/#settings')
@@ -177,7 +224,7 @@ test('D01, A07 — recover a failed route offline only while the active cache is
  await page.setViewportSize({width:320,height:680})
  await page.goto('/#settings')
  await expect(page.locator('.offline-info')).toContainText('오프라인 학습 준비 완료',{timeout:12000})
- await page.waitForFunction(()=>navigator.serviceWorker.controller?.state==='activated')
+ await waitForOfflinePack(page)
  await button(page,'다크').click()
  await page.getByRole('link',{name:'홈',exact:true}).click()
  await button(page,'단어장에 저장').click()
@@ -341,7 +388,7 @@ test('A08 — a linked phrase wraps alongside its audio button at 200% text on a
 
 test('A07 — complete a saved lesson, export, reset and recover the exact result without a connection',async({page,context})=>{
  await page.goto('/#learn')
- await page.evaluate(()=>navigator.serviceWorker.ready)
+ await waitForOfflinePack(page)
  await page.getByRole('button',{name:/Lv\. 3/}).click()
  const section=page.locator('section').filter({has:page.getByRole('heading',{name:'문제 유형'})})
  const write=button(page,'직접 영작')

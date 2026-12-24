@@ -126,11 +126,25 @@ function Account(){
 }
 function OfflineInfo(){
  const data=useOffline()
- const {online}=useApp()
+ const {online,temporary,saveError,flush}=useApp()
+ const [saving,setSaving]=useState(false)
+ const reopen=async(button:HTMLButtonElement)=>{
+   if(saving||temporary||saveError||!online)return
+   setSaving(true)
+   try{
+     await flush()
+     // Leaving this section or a late controller change removes the button.
+     if(button.isConnected&&navigator.onLine)location.reload()
+   }catch{/* The app-wide storage warning keeps backup and retry available. */}
+   finally{setSaving(false)}
+ }
  const messages={
    development:'개발 중인 화면에서는 인터넷 연결이 필요해요. 설치용 버전에서 오프라인 학습을 준비해요.',
    unsupported:'이 브라우저에서는 오프라인 저장을 지원하지 않아요.',
    preparing:'문제와 해설을 기기에 준비하고 있어요.',
+   connecting:temporary?'오프라인 학습을 준비하고 있어요. 임시 학습 기록은 창을 닫으면 사라져요.':
+     online?'자료를 저장했어요. 이 창에서 준비가 끝날 때까지 인터넷 연결을 유지해 주세요. 오래 걸리면 아래 버튼으로 다시 열어 주세요.':
+     '자료를 저장했지만 이 창에는 아직 연결되지 않았어요. 인터넷 연결을 확인해 주세요.',
    ready:'오프라인 학습 준비 완료',
    incomplete:'학습 자료 '+data.missing+'개가 기기에 없어요.',
    failed:'오프라인 준비를 확인하지 못했어요. 연결 상태와 기기 저장 공간을 확인해 주세요.'
@@ -139,6 +153,7 @@ function OfflineInfo(){
  return <div className="offline-info stack tight">
    <strong>오프라인 학습</strong>
    <p role="status">{messages[data.status]}</p>
+   {data.status==='connecting'&&!temporary&&<button className="minor" disabled={saving||!online||saveError} onClick={event=>void reopen(event.currentTarget)}>{saving?'저장 중…':'저장하고 다시 열기'}</button>}
    {data.status==='ready'&&<small>학습 자료 약 {((data.bytes??0)/1024/1024).toFixed(1)}MB · 음성은 기기에 따라 인터넷 연결이 필요해요.</small>}
    {data.update&&<small>새 버전이 준비됐어요. 학습을 저장하고 이 앱의 모든 창을 닫았다가 다시 열면 적용돼요.</small>}
    {retry&&<button className="minor" disabled={!online} onClick={()=>void refreshOffline(true)}>{online?'다시 준비하기':'인터넷에 연결한 뒤 다시 시도하세요'}</button>}

@@ -977,7 +977,7 @@
 1	여행/자연	명사	island	섬	ˈaɪlənd		There's a quiet beach on the island.	그 섬에는 조용한 해변이 있어요.
 1	여행/자연/사회	명사	bridge	다리/교량	bɹɪdʒ		Cross the bridge to reach the village.	다리를 건너면 마을이 나와요.
 1	여행/자연	명사	port	항구/항만	pɔɹt	[["1","여행/자연","명사","항구/항만","배가 들어오는 곳","The ship left the port at noon.","배는 정오에 항구를 떠났어요.",""],["3","기술","명사","연결 단자/포트/단자","컴퓨터에 케이블을 꽂는 곳","Use the USB port on the left.","왼쪽 USB 단자를 쓰세요.",""]]
-1	여행/자연	명사	farm	농장	fɑɹm		The farmer showed us around the farm.	농부가 농장을 안내해 줬어요.
+1	여행/자연	명사	farm	농장	fɑɹm	[["1","여행/자연","명사","농장","농부가 곡식을 재배하는 곳","The farmer showed us around the farm.","농부가 농장을 안내해 줬어요.",""],["3","자연/직장","동사","농사를 짓다/경작하다","땅에서 농작물을 기를 때","My grandparents still farm this land.","조부모님은 아직도 이 땅에서 농사를 지으세요.",""]]
 1	여행/사회	명사	village	마을	ˈvɪlədʒ		Cross the bridge to reach the village.	다리를 건너면 마을이 나와요.
 1	여행/사회	명사	museum	박물관	mjuˈziəm		The history museum is in the center of town.	역사 박물관은 시내 중심에 있어요.
 1	여행/자연	명사	zoo	동물원	zu		We saw many animals at the zoo.	우리는 동물원에서 많은 동물을 봤어요.
@@ -6860,3 +6860,141 @@
 5	자연	형용사	arid	건조한/메마른	ˈæɹəd		The farmers are working together to slow desertification in this arid region.	농민들은 이 건조한 지역에서 사막화를 늦추기 위해 힘을 모으고 있어요.
 5	자연	형용사	swampy	늪이 많은/늪 같은	ˈswɑmpi		A wooden walkway crosses the swampy ground.	늪지 위로 나무로 만든 보행로가 나 있어요.
 5	자연	동사	converge	한데 모이다/한곳으로 모이다	kənˈvɝdʒ		Three hiking trails converge at the foot of the hill.	언덕 아래에서 등산로 세 개가 한곳으로 모여요.	여러 길이나 사람들이 모이는 지점은 at 뒤에 말해요.
+2	일상	명사	backyard	뒷마당/집 뒤뜰	ˈbækˌjɑɹd		We built a treehouse in our backyard.	뒷마당 나무 위에 작은 집을 지었어요.	미국에서 backyard는 집 뒤에 딸린 바깥 공간을 가리켜요.	front yard · 앞마당
+2	일상	명사	flowerpot	화분/화초를 심는 그릇	ˈflaʊɚˌpɑt		There's a little frog under that flowerpot.	저 화분 아래에 작은 개구리가 있어요.
+2	자연	명사	barn	헛간/농장 창고	bɑɹn		The tractor is parked behind the barn.	트랙터는 헛간 뒤에 세워져 있어요.
+2	자연	명사	tractor	트랙터/농업용 트랙터	ˈtɹæktɚ		The tractor is parked behind the barn.	트랙터는 헛간 뒤에 세워져 있어요.
+3	자연	명사	acorn	도토리	ˈeɪkɔɹn		A squirrel buried an acorn in the lawn.	다람쥐 한 마리가 잔디밭에 도토리를 묻었어요.
+3	자연	명사	twig	잔가지/가는 나뭇가지	twɪɡ		I heard a twig snap behind me.	등 뒤에서 잔가지가 뚝 부러지는 소리가 났어요.
+3	자연	명사	bud	꽃봉오리/싹	bʌd		The first bud on my rosebush opened this morning.	오늘 아침에 우리 집 장미 덤불에서 첫 꽃봉오리가 열렸어요.
+3	자연	명사	vine	덩굴/덩굴 식물	vaɪn		A vine climbs the wall by the gate.	대문 옆 벽을 타고 덩굴이 자라요.
+3	자연	명사	thorn	가시/식물의 가시	θɔɹn		A thorn caught on my sleeve.	가시가 소매에 걸렸어요.
+3	자연	명사	daisy	데이지/데이지꽃	ˈdeɪzi		She tucked a daisy behind her ear.	그녀는 귀 뒤에 데이지꽃 한 송이를 꽂았어요.
+3	자연	명사	lavender	라벤더	ˈlævəndɚ		The lavender is especially fragrant this evening.	오늘 저녁은 라벤더 향이 유난히 좋아요.
+3	자연	명사	ivy	담쟁이덩굴/아이비	ˈaɪvi		Ivy covered the front of the old library.	담쟁이덩굴이 오래된 도서관 앞면을 뒤덮었어요.
+3	자연	명사	pollen	꽃가루	ˈpɑlən		My car was covered in yellow pollen.	차에 노란 꽃가루가 수북이 쌓였어요.
+3	자연	명사	hedge	생울타리/산울타리	hɛdʒ		Could you help me trim the hedge?	생울타리 다듬는 것 좀 도와줄래요?
+3	자연	명사	willow	버드나무	ˈwɪˌloʊ		We hung a hammock between two willow trees.	버드나무 두 그루 사이에 해먹을 걸었어요.
+3	자연	명사	chestnut	밤/밤나무	ˈtʃɛˌsnʌt		We shared a bag of roasted chestnuts.	우리는 군밤 한 봉지를 나눠 먹었어요.
+3	자연	명사	pinecone	솔방울	ˈpaɪnˌkoʊn		My son brought a pinecone home from the park.	아들이 공원에서 솔방울을 하나 집에 가져왔어요.	pine cone으로 띄어 쓰기도 해요.
+3	자연	명사	firewood	땔감/장작	ˈfaɪɚˌwʊd		Where do you keep the firewood?	장작은 어디에 보관하세요?	땔감 전체를 가리켜서 한 조각은 a piece of firewood라고 해요.
+3	자연	명사	farming	농업/농사	ˈfɑɹmɪŋ		My uncle switched to organic farming ten years ago.	삼촌은 10년 전에 유기 농업으로 전환했어요.
+3	자연	명사	scarecrow	허수아비	ˈskæɹˌkɹoʊ		We put an old hat on the scarecrow.	허수아비에게 낡은 모자를 씌워 줬어요.
+3	자연	명사	wasp	말벌/말벌류	wɑsp		A wasp landed on the rim of my glass.	말벌 한 마리가 제 유리잔 가장자리에 앉았어요.
+3	자연	명사	grasshopper	메뚜기	ˈɡɹæsˌhɑpɚ		Can you spot the grasshopper on that leaf?	저 잎에 있는 메뚜기가 보여요?
+3	자연	명사	firefly	반딧불이/개똥벌레	ˈfaɪɚˌflaɪ		We stayed outside after dark to watch the fireflies.	어두워진 뒤에도 반딧불이를 보려고 밖에 있었어요.
+3	자연	명사	cockroach	바퀴벌레	ˈkɑˌkɹoʊtʃ		I just saw a cockroach run under the fridge.	방금 바퀴벌레 한 마리가 냉장고 밑으로 쏙 들어가는 걸 봤어요.
+3	취미	명사	houseplant	실내 화초/실내 식물	ˈhaʊsplænt		Which houseplant would you recommend for a small apartment?	작은 아파트에는 어떤 실내 화초를 추천하세요?
+3	취미	명사	shovel	삽	ˈʃʌvəl		I left the shovel and the rake by the fence.	삽과 갈퀴를 울타리 옆에 두었어요.
+3	취미	명사	rake	갈퀴	ɹeɪk		I left the shovel and the rake by the fence.	삽과 갈퀴를 울타리 옆에 두었어요.
+3	취미	명사	hose	호스/고무관	hoʊz		There's a hole in the garden hose.	정원 호스에 구멍이 났어요.
+3	취미	명사	treehouse	나무 위의 집	ˈtɹiˌhaʊs		We built a treehouse in our backyard.	뒷마당 나무 위에 작은 집을 지었어요.
+3	취미	명사	hammock	해먹/그물 침대	ˈhæmək		We hung a hammock between two willow trees.	버드나무 두 그루 사이에 해먹을 걸었어요.
+3	자연	동사	mow	잔디를 깎다/풀을 베다	moʊ		Whose turn is it to mow the lawn?	이번엔 누가 잔디 깎을 차례예요?	mow the lawn을 한 덩어리로 익혀 두세요. 과거형은 mowed예요.
+3	자연	동사	trim	다듬다/가지런히 자르다	tɹɪm		Could you help me trim the hedge?	생울타리 다듬는 것 좀 도와줄래요?
+3	자연	동사	scatter	흩뿌리다/흩어지다	ˈskætɚ		Let's scatter a few seeds along the path.	길을 따라 씨앗을 조금 뿌려 보자.
+3	자연	동사	absorb	흡수하다/빨아들이다	əbˈzɔɹb		The dry soil took a while to absorb the water.	마른 흙이 물을 흡수하는 데 시간이 좀 걸렸어요.
+3	자연	형용사	fragrant	향기로운/향이 좋은	ˈfɹeɪɡɹənt		The lavender is especially fragrant this evening.	오늘 저녁은 라벤더 향이 유난히 좋아요.
+4	자연	명사	seedling	묘목/어린 식물	ˈsidlɪŋ		I used a trowel to move the seedling into a larger pot.	모종삽으로 어린 식물을 더 큰 화분에 옮겨 심었어요.
+4	자연	명사	fern	양치식물/고사리류	fɝn		A fern grew out of a crack in the stone wall.	돌담 틈새에서 고사리 한 포기가 자라고 있었어요.
+4	자연	명사	violet	제비꽃	ˈvaɪəlɪt		We found wild violets along the trail.	산책로를 따라 핀 야생 제비꽃을 발견했어요.
+4	자연	명사	daffodil	수선화	ˈdæfəˌdɪl		The first daffodils came up in March.	3월에 첫 수선화가 올라왔어요.
+4	자연	명사	orchid	난초	ˈɔɹkɪd		My orchid is blooming again!	우리 집 난초가 또 꽃을 피우고 있어요!
+4	자연	명사	poppy	양귀비꽃/양귀비	ˈpɑpi		A red poppy stood out among the tall grasses.	키 큰 풀 사이로 붉은 양귀비꽃 한 송이가 도드라져 보였어요.
+4	자연	명사	clover	클로버/토끼풀	ˈkloʊvɚ		Have you ever found a four-leaf clover?	네잎클로버를 찾아본 적이 있어요?	잎 네 장을 묶어 꾸며 줄 때는 four-leaf처럼 단수형을 써요.
+4	자연	명사	dandelion	민들레	ˈdændəˌlaɪən		She blew the seeds off a dandelion.	그녀는 민들레 씨를 입으로 불어 날렸어요.
+4	자연	명사	carnation	카네이션	kɑɹˈneɪʃən		He wore a white carnation on his jacket.	그는 재킷에 흰 카네이션을 달았어요.
+4	자연	명사	jasmine	재스민/자스민	ˈdʒæzmən		The air was filled with the scent of jasmine.	공기 중에 재스민 향이 가득했어요.
+4	자연	명사	sprout	새싹/어린 싹	spɹaʊt	[["4","자연","명사","새싹/어린 싹","흙을 뚫고 나온 작은 초록빛 줄기","A tiny green sprout appeared in the pot.","화분에 작은 초록색 새싹이 올라왔어요.",""],["4","자연","동사","싹이 트다/싹이 나다","씨앗에서 처음 자라나기 시작할 때","The beans began to sprout after a few days.","며칠이 지나자 콩에서 싹이 트기 시작했어요.",""]]
+4	자연	명사	shrub	관목/키가 작은 나무	ʃɹʌb		The ball rolled under a thorny shrub.	공이 가시가 많은 작은 나무 밑으로 굴러갔어요.
+4	자연	명사	vineyard	포도밭/포도원	ˈvɪnjɚd		We toured a small vineyard near the coast.	해안 근처의 작은 포도밭을 둘러봤어요.
+4	자연	명사	grove	작은 숲/나무가 모여 있는 곳	ɡɹoʊv		We had a picnic in a grove of birch trees.	자작나무 숲에서 소풍을 즐겼어요.
+4	자연	명사	treetop	나무 꼭대기	ˈtɹiˌtɔp		The wind rustled through the treetops.	나무 꼭대기 사이로 바람이 불어 나뭇잎이 바스락거렸어요.
+4	자연	명사	birch	자작나무	bɝtʃ		We had a picnic in a grove of birch trees.	자작나무 숲에서 소풍을 즐겼어요.
+4	자연	명사	cedar	삼나무/시더	ˈsidɚ		The closet smells of cedar.	옷장에서 삼나무 향이 나요.
+4	자연	명사	redwood	레드우드/미국삼나무	ˈɹɛdˌwʊd		I had to tilt my head way back to see the top of the redwood.	레드우드 꼭대기를 보려면 고개를 한참 뒤로 젖혀야 했어요.
+4	자연	명사	evergreen	상록수	ˈɛvɚˌɡɹin		We planted an evergreen outside the kitchen window.	부엌 창문 밖에 상록수 한 그루를 심었어요.
+4	자연	명사	reed	갈대	ɹid		A duck disappeared into the reeds.	오리 한 마리가 갈대 사이로 사라졌어요.
+4	자연/일상	명사	mold	곰팡이	moʊld	[["4","자연/일상","명사","곰팡이","빵이 상해서 푸른 반점이 생겼을 때","Is that mold on the bread?","빵에 묻은 저거 곰팡이야?",""],["4","취미/음식","명사","틀/거푸집/모형 틀","액체를 부어 모양을 잡을 때","Pour the chocolate into a heart-shaped mold.","초콜릿을 하트 모양 틀에 부으세요.",""],["5","취미","동사","빚다/모양을 만들다/성형하다","부드러운 재료를 손으로 주물러 만들 때","The children learned to mold clay into bowls.","아이들이 점토로 그릇 빚는 법을 배웠어요.",""]]
+4	자연	명사	sap	나무 수액/수액	sæp		Sticky sap dripped onto my jacket.	끈적끈적한 수액이 재킷 위로 떨어졌어요.
+4	자연	명사	lumber	제재목/목재	ˈlʌmbɚ		How much lumber will we need to build the deck?	데크를 만들려면 목재가 얼마나 필요할까요?	건축용 판재나 각재를 통틀어 부르는 말이에요.	a lumber yard · 목재 판매장
+4	자연	명사	compost	퇴비	ˈkɑmpoʊst		I filled the wheelbarrow with compost.	외바퀴 손수레에 퇴비를 가득 실었어요.
+4	자연	명사	fertilizer	비료	ˈfɝtəˌlaɪzɚ		We keep the bags of fertilizer in a separate shed.	비료 포대는 별도 창고에 보관해요.
+4	자연	명사	pesticide	농약/병해충 방제제	ˈpɛstəˌsaɪd		The farm grows apples without using pesticides.	그 농장에서는 농약을 쓰지 않고 사과를 재배해요.
+4	자연	명사	ecosystem	생태계	ˈikoʊˌsɪstəm		Our class made a model of a pond ecosystem.	우리 반은 연못 생태계 모형을 만들었어요.
+4	자연	명사	deforestation	산림 파괴/삼림 벌채	dɪˌfɔɹɪˈsteɪʃən		The maps show the extent of deforestation over fifty years.	이 지도들은 50년간 산림이 얼마나 파괴됐는지 보여 줘요.
+4	자연	명사	extinction	멸종/소멸	ɪkˈstɪŋkʃən		The documentary follows a bird species on the brink of extinction.	이 다큐멘터리는 멸종 위기에 처한 한 조류 종을 따라가요.	on the brink of는 어떤 일이 일어나기 직전이라는 뜻이에요.
+4	자연	명사	plantation	대규모 농장/재배 농장	ˌplænˈteɪʃən		We stopped at a tea plantation on the way down the mountain.	산을 내려오다가 차 재배 농장에 들렀어요.
+4	자연	명사	grower	재배 농가/재배자	ˈɡɹoʊɚ		Local fruit growers sell their peaches here.	지역 과일 농가에서 이곳에 복숭아를 내다 팔아요.
+4	자연	명사	plow	쟁기	plaʊ	[["4","자연","명사","쟁기","논밭을 갈 때 쓰는 농기구","A horse pulled the plow across the field.","말 한 마리가 쟁기를 끌고 밭을 가로질렀어요.",""],["4","자연","동사","밭을 갈다/갈다/경작하다","작물을 심기 전에 흙을 뒤집을 때","We plan to plow the field next week.","다음 주에 밭을 갈 계획이에요.",""]]
+4	자연	명사	irrigation	관개/농지에 물을 대는 일	ˌɪɹəˈɡeɪʃən		The old irrigation canal now runs through a park.	옛 관개 수로는 지금 공원을 가로질러 흘러요.
+4	자연	명사	vegetation	초목/식물	ˌvɛdʒəˈteɪʃən		Thick vegetation hid the entrance to the cave.	빽빽한 초목이 동굴 입구를 가리고 있었어요.
+4	자연	명사	greenery	푸른 초목/녹음	ˈɡɹinɚi		The balcony could use a little greenery.	발코니에 푸른 식물이 좀 있으면 좋겠어요.	could use는 그것이 있으면 좋겠다는 뜻으로도 써요.
+4	자연	명사	canopy	숲의 우거진 윗부분/수관층	ˈkænəpi		Sunlight filtered through the forest canopy.	울창한 숲의 나뭇잎 사이로 햇살이 비쳤어요.
+4	자연	명사	hornet	장수말벌류/큰 말벌	ˈhɔɹnɪt		A hornet flew in through the open window.	열린 창문으로 큰 말벌 한 마리가 날아들었어요.
+4	자연	명사	moth	나방	mɔθ		A moth kept circling the porch light.	나방 한 마리가 현관 불빛 주위를 계속 맴돌았어요.
+3	취미	명사	cricket	크리켓	ˈkɹɪkət	[["3","취미","명사","크리켓","배트와 공을 쓰는 단체 경기","My cousins play cricket on Saturdays.","사촌들은 토요일마다 크리켓을 해요.",""],["4","자연","명사","귀뚜라미","풀숲에서 울음소리를 내는 곤충","A cricket chirped outside my window.","창밖에서 귀뚜라미 한 마리가 울었어요.",""]]
+4	자연	명사	hive	벌집/벌통	haɪv		We watched the bees return to their hive.	벌들이 벌집으로 돌아가는 모습을 지켜봤어요.
+4	자연	명사	earthworm	지렁이	ˈɝθˌwɝm		I found an earthworm under a wet leaf.	젖은 나뭇잎 밑에서 지렁이 한 마리를 발견했어요.
+4	자연	명사	pest	해충/해를 끼치는 생물	pɛst		What pests do you see most often in your garden?	정원에서 가장 자주 보이는 해충은 무엇인가요?
+4	자연	명사	tortoise	육지거북	ˈtɔɹtəs		A tortoise slowly crossed the garden path.	육지거북 한 마리가 정원 길을 천천히 가로질렀어요.
+4	자연	명사	emission	배출/배출물	ɪˈmɪʃən		The city set a new target for reducing carbon emissions.	시에서 탄소 배출량 감축 목표를 새로 정했어요.	온실가스처럼 배출되는 물질이나 배출량을 말할 때는 복수형을 자주 써요.
+4	취미	명사	wheelbarrow	외바퀴 손수레/일륜차	ˈwilˌbɛɹoʊ		I filled the wheelbarrow with compost.	외바퀴 손수레에 퇴비를 가득 실었어요.
+4	취미	명사	spade	원예용 삽/삽	speɪd		Should I bring a spade or a hoe?	삽을 가져갈까요, 괭이를 가져갈까요?
+4	취미	명사	ax	도끼	æks		The woodcutter rested his ax against a stump.	나무꾼은 도끼를 나무 그루터기에 기대어 놓았어요.	axe라는 철자도 써요. 복수형은 둘 다 axes예요.
+4	취미	명사	shears	큰가위/전지가위	ʃiɹz		Have you seen my pruning shears?	제 전지가위 보셨어요?	가위처럼 두 날이 맞물린 도구라 복수형으로 써요.	a pair of shears · 큰가위 한 자루
+4	자연	동사	cultivate	재배하다/경작하다	ˈkʌltəˌveɪt		My neighbors cultivate herbs on their roof.	이웃들은 옥상에서 허브를 재배해요.
+4	자연	동사	sow	씨를 뿌리다/씨를 심다/파종하다	soʊ	[["4","자연","동사","씨를 뿌리다/씨를 심다/파종하다","봄철 밭일을 할 때","When do you sow the seeds?","씨는 언제 뿌리세요?","soʊ"],["5","자연","명사","암퇘지","농가에서 새끼와 함께 있는 동물","A sow and her piglets lay in the shade.","암퇘지와 새끼 돼지들이 그늘에 누워 있었어요.","saʊ"]]
+4	자연/취미	동사	prune	가지치기하다/가지를 치다	pɹun	[["4","자연/취미","동사","가지치기하다/가지를 치다","나무의 모양을 다듬을 때","I need to prune the apple tree.","사과나무 가지를 좀 쳐야겠어요.",""],["4","음식","명사","말린 자두/건자두/푸룬","과일을 건조해 만든 간식","I cut a prune into small pieces.","말린 자두 하나를 잘게 썰었어요.",""]]
+4	자연	동사	wilt	시들다/축 늘어지다	wɪlt		The flowers began to wilt in the heat.	더위에 꽃이 시들기 시작했어요.
+4	자연	동사	ripen	익다/익게 하다	ˈɹaɪpən		How long will these pears take to ripen?	이 배들이 익으려면 얼마나 걸릴까요?
+4	자연	동사	conserve	보존하다/절약하다	kənˈsɝv		The new garden was designed to conserve water.	새 정원은 물을 아끼도록 설계했어요.
+4	자연	동사	inhabit	서식하다/살다	ˌɪnˈhæbət		What kinds of birds inhabit these islands?	이 섬들에는 어떤 새들이 살아요?	장소를 나타내는 말을 전치사 없이 바로 뒤에 써요.	inhabit an island · 섬에 서식하다
+4	자연	동사	decay	썩다/부패하다	dɪˈkeɪ		The old fence had started to decay.	낡은 울타리가 썩기 시작했어요.
+4	자연	동사	fertilize	비료를 주다/거름을 주다	ˈfɝtəˌlaɪz		When was the last time you fertilized the lawn?	마지막으로 잔디에 비료를 준 게 언제예요?
+4	자연	동사	graze	풀을 뜯다/방목하다	ɡɹeɪz		We watched the sheep graze on the hillside.	양들이 언덕에서 풀을 뜯는 모습을 지켜봤어요.
+3	일상/자연	명사	shed	창고/헛간/작은 창고	ʃɛd	[["3","일상/자연","명사","창고/헛간/작은 창고","정원 도구를 보관하는 작은 건물","The spare pots are in the garden shed.","여분의 화분은 정원 창고에 있어요.",""],["4","자연","동사","잎을 떨구다/털을 갈다/떨어뜨리다","가을에 나무가 겨울을 준비할 때","These trees shed their leaves in the fall.","이 나무들은 가을에 잎을 떨궈요.",""]]
+4	자연	동사	nurture	키우다/보살피다	ˈnɝtʃɚ		It takes patience to nurture a young tree.	어린 나무를 키우려면 인내심이 필요해요.	재능이나 자신감을 키우는 일에도 써요.	nurture a talent · 재능을 키우다
+4	자연	형용사	agricultural	농업의/농사의	ˌæɡɹəˈkʌltʃɚəl		Much of the town was once agricultural land.	이 마을의 상당 부분은 한때 농지였어요.
+4	자연	형용사	thorny	가시가 많은/가시가 있는	ˈθɔɹni		The ball rolled under a thorny shrub.	공이 가시가 많은 작은 나무 밑으로 굴러갔어요.
+5	자연	명사	chrysanthemum	국화/국화꽃	kɹɪˈsænθəməm		The garden holds a festival every fall to celebrate chrysanthemums.	그 정원에서는 해마다 가을에 국화 축제를 열어요.
+5	자연	명사	hydrangea	수국	haɪˈdɹeɪndʒə		That blue hydrangea was a gift from my cousin.	저 파란 수국은 사촌에게 선물로 받았어요.
+5	자연	명사	iris	붓꽃	ˈaɪɹəs		Purple irises line the edge of the pond.	보라색 붓꽃이 연못 가장자리를 따라 피어 있어요.
+5	자연	명사	magnolia	목련	mæɡˈnoʊljə		The magnolia outside my window is in full bloom.	창밖에 목련이 활짝 피었어요.
+5	자연	명사	peony	모란/작약	ˈpiəni		She chose a pink peony for the center of the bouquet.	그녀는 꽃다발 한가운데 넣을 꽃으로 분홍색 작약 한 송이를 골랐어요.
+5	자연	명사	marigold	메리골드/만수국	ˈmɛɹəˌɡoʊld		We planted a row of orange marigolds by the front steps.	현관 계단 옆에 주황색 메리골드를 한 줄로 심었어요.
+5	자연	명사	elm	느릅나무	ɛlm		An old elm shaded the picnic tables.	오래된 느릅나무 한 그루가 야외 식탁에 그늘을 드리웠어요.
+5	자연	명사	spruce	가문비나무	spɹus		Can you tell a spruce from a fir?	가문비나무와 전나무를 구별할 수 있나요?	tell A from B는 A와 B를 구별하다는 뜻이에요.
+5	자연	명사	eucalyptus	유칼립투스	ˌjukəˈlɪptəs		The scent of eucalyptus filled the room.	유칼립투스 향이 방 안 가득 퍼졌어요.
+5	자연	명사	cypress	사이프러스/측백나무과의 나무	ˈsaɪpɹəs		A single cypress stood beside the gate.	대문 옆에 사이프러스 한 그루가 서 있었어요.
+5	자연	명사	fir	전나무	fɝ		Can you tell a spruce from a fir?	가문비나무와 전나무를 구별할 수 있나요?
+5	자연	명사	teak	티크 나무/티크재	tik		We bought a secondhand table made of teak.	티크재로 만든 중고 식탁을 샀어요.
+5	자연	명사	conifer	침엽수	ˈkɑnəfɚ		The guide showed us how to identify local conifers.	안내원이 이 지역의 침엽수를 구별하는 방법을 알려 줬어요.
+5	자연	명사	fungus	균류/곰팡이류	ˈfʌŋɡəs		We sketched three different fungi on a fallen log.	쓰러진 통나무에 자란 서로 다른 균류 세 종류를 그렸어요.	복수형은 fungi 또는 funguses를 써요.
+5	자연	명사	mulch	뿌리 덮개/토양 덮개	mʌltʃ		We spread a layer of mulch around the trees.	나무 둘레에 흙을 덮는 재료를 한 겹 깔았어요.
+5	자연	명사	peat	이탄	pit		The museum displays tools once used to cut peat.	박물관에는 예전에 이탄을 잘라 내던 도구들이 전시돼 있어요.
+5	자연	명사	insecticide	살충제	ˌɪnˈsɛktəˌsaɪd		Is that spray an insecticide?	저 스프레이는 살충제인가요?
+5	자연	명사	pollination	수분/꽃가루받이	ˌpɑləˈneɪʃən		The class watched a short film about pollination.	우리 반은 꽃가루받이에 관한 짧은 영화를 봤어요.
+5	자연	명사	pollinator	꽃가루 매개자/수분 매개자	ˈpɑləˌneɪtɚ		The sign lists some of the pollinators that visit this garden.	안내판에는 이 정원을 찾는 꽃가루 매개자 몇 종류가 적혀 있어요.
+5	자연	명사	reforestation	재조림/다시 숲을 조성하는 일	ˌɹifɔɹəˈsteɪʃən		Our club joined a reforestation project after the fire.	우리 동아리는 산불이 난 뒤 숲을 복원하는 사업에 참여했어요.
+5	자연	명사	silo	곡물 저장탑/사일로	ˈsaɪloʊ		A tall grain silo was visible from the highway.	고속도로에서 높은 곡물 저장탑이 보였어요.
+5	자연	명사	haystack	건초 더미	ˈheɪˌstæk		Finding the key in that field was like looking for a needle in a haystack.	그 들판에서 열쇠를 찾는 건 건초 더미에서 바늘 찾기나 다름없었어요.	needle in a haystack은 찾기 매우 어려운 것을 비유할 때 써요.
+5	자연	명사	nettle	쐐기풀	ˈnɛtəl		There was a patch of nettles beside the path.	길옆에 쐐기풀이 무더기로 자라고 있었어요.
+5	자연	명사	parasite	기생 생물/기생충	ˈpɛɹəˌsaɪt		The textbook includes a drawing of the parasite.	교과서에는 그 기생 생물을 그린 그림이 실려 있어요.
+5	자연	명사	photosynthesis	광합성	ˌfoʊtoʊˈsɪnθəsɪs		Could you explain photosynthesis in your own words?	광합성을 자기 말로 설명해 볼래요?
+5	자연	명사	larva	유충/애벌레	ˈlɑɹvə		The children drew the larvae they saw in the pond.	아이들은 연못에서 본 유충들을 그렸어요.	한 마리는 a larva이고 여러 마리는 larvae예요.
+5	자연	명사	gecko	도마뱀붙이	ˈɡɛkoʊ		A tiny gecko darted up the wall.	작은 도마뱀붙이 한 마리가 재빨리 벽을 타고 올라갔어요.
+5	자연	명사	iguana	이구아나	aɪɡˈwɑnə		We spotted an iguana resting on a rock.	바위 위에서 쉬고 있는 이구아나를 발견했어요.
+5	자연	명사	amphibian	양서류/양서동물	æmˈfɪbiən		This exhibit is about the amphibians of South America.	이 전시는 남아메리카의 양서류를 주제로 해요.
+5	자연	명사	microbe	미생물	ˈmaɪˌkɹoʊb		I'm reading a book about the microbes that live in soil.	흙 속에 사는 미생물에 관한 책을 읽고 있어요.
+5	취미	명사	trowel	모종삽/작은 삽	tɹaʊəl		I used a trowel to move the seedling into a larger pot.	모종삽으로 어린 식물을 더 큰 화분에 옮겨 심었어요.
+5	취미	명사	hoe	괭이/호미	hoʊ		Should I bring a spade or a hoe?	삽을 가져갈까요, 괭이를 가져갈까요?
+5	자연	동사	pollinate	수분시키다/꽃가루를 옮기다	ˈpɑləˌneɪt		What insects pollinate these flowers?	어떤 곤충들이 이 꽃의 수분을 도와주나요?
+5	자연	동사	irrigate	물을 대다/관개하다	ˈɪɹəˌɡeɪt		The farmers use rainwater to irrigate their fields.	농부들은 빗물로 밭에 물을 대요.
+5	자연	동사	germinate	발아하다/싹이 트다	ˈdʒɝməˌneɪt		We waited for the sunflower seeds to germinate.	해바라기 씨앗에서 싹이 트기를 기다렸어요.
+5	자연	동사	decompose	분해되다/부패하다	ˌdikəmˈpoʊz		How long does it take for a paper bag to decompose?	종이봉투가 분해되는 데 얼마나 걸릴까요?
+5	자연	동사	regenerate	재생하다/되살아나다	ɹiˈdʒɛnɚˌeɪt		We returned to see how the forest was regenerating after the fire.	산불 뒤에 숲이 어떻게 되살아나고 있는지 보러 다시 갔어요.
+5	자연	형용사	deciduous	낙엽성의/잎이 지는	ˌdɪˈsɪdʒuəs		The trail leads through a deciduous forest.	이 산책로는 낙엽수림을 지나가요.
+5	자연	형용사	invasive	침입성의/급속히 퍼지는	ˌɪnˈveɪsɪv		The park has a list of invasive plants on its website.	공원 웹사이트에 침입성 식물 목록이 있어요.
+6	자연	명사	pupa	번데기	ˈpjupə		The picture shows a butterfly emerging from its pupa.	그림에는 나비가 번데기에서 나오는 모습이 담겨 있어요.
+6	자연	명사	afforestation	조림/숲이 없던 땅에 숲을 만드는 일	əˌfɔɹəˈsteɪʃən		The town's afforestation plan calls for a new forest on unused land.	마을의 조림 계획에는 유휴지에 새 숲을 만드는 내용이 들어 있어요.

@@ -1,0 +1,39 @@
+# Gardens, plant life and local habitats
+@2 일상 명사
+backyard 뒷마당/집 뒤뜰;flowerpot 화분/화초를 심는 그릇
+@2 자연 명사
+barn 헛간/농장 창고;tractor 트랙터/농업용 트랙터
+@3 자연 명사
+acorn 도토리;twig 잔가지/가는 나뭇가지;bud 꽃봉오리/싹;vine 덩굴/덩굴 식물;thorn 가시/식물의 가시;daisy 데이지/데이지꽃;lavender 라벤더;ivy 담쟁이덩굴/아이비;pollen 꽃가루;hedge 생울타리/산울타리
+willow 버드나무;chestnut 밤/밤나무;pinecone 솔방울;firewood 땔감/장작;farming 농업/농사;scarecrow 허수아비;wasp 말벌/말벌류;grasshopper 메뚜기;firefly 반딧불이/개똥벌레;cockroach 바퀴벌레
+@3 취미 명사
+houseplant 실내 화초/실내 식물;shovel 삽;rake 갈퀴;hose 호스/고무관;treehouse 나무 위의 집;hammock 해먹/그물 침대
+@3 자연 동사
+mow 잔디를 깎다/풀을 베다;trim 다듬다/가지런히 자르다;scatter 흩뿌리다/흩어지다;absorb 흡수하다/빨아들이다
+@3 자연 형용사
+fragrant 향기로운/향이 좋은
+@4 자연 명사
+seedling 묘목/어린 식물;fern 양치식물/고사리류;violet 제비꽃;daffodil 수선화;orchid 난초;poppy 양귀비꽃/양귀비;clover 클로버/토끼풀;dandelion 민들레;carnation 카네이션;jasmine 재스민/자스민
+sprout 새싹/어린 싹;shrub 관목/키가 작은 나무;vineyard 포도밭/포도원;grove 작은 숲/나무가 모여 있는 곳;treetop 나무 꼭대기;birch 자작나무;cedar 삼나무/시더;redwood 레드우드/미국삼나무;evergreen 상록수;reed 갈대
+mold 곰팡이;sap 나무 수액/수액;lumber 제재목/목재;compost 퇴비;fertilizer 비료;pesticide 농약/병해충 방제제;ecosystem 생태계;deforestation 산림 파괴/삼림 벌채;extinction 멸종/소멸
+plantation 대규모 농장/재배 농장;grower 재배 농가/재배자;plow 쟁기;irrigation 관개/농지에 물을 대는 일;vegetation 초목/식물;greenery 푸른 초목/녹음;canopy 숲의 우거진 윗부분/수관층;hornet 장수말벌류/큰 말벌;moth 나방;cricket 귀뚜라미
+hive 벌집/벌통;earthworm 지렁이;pest 해충/해를 끼치는 생물;tortoise 육지거북;emission 배출/배출물
+@4 취미 명사
+wheelbarrow 외바퀴 손수레/일륜차;spade 원예용 삽/삽;ax 도끼;shears 큰가위/전지가위
+@4 자연 동사
+cultivate 재배하다/경작하다;sow 씨를 뿌리다/씨를 심다;prune 가지치기하다/가지를 치다;wilt 시들다/축 늘어지다;ripen 익다/익게 하다;conserve 보존하다/절약하다;inhabit 서식하다/살다;decay 썩다/부패하다;fertilize 비료를 주다/거름을 주다;graze 풀을 뜯다/방목하다
+shed 잎을 떨구다/털을 갈다/떨어뜨리다;nurture 키우다/보살피다
+@4 자연 형용사
+agricultural 농업의/농사의;thorny 가시가 많은/가시가 있는
+@5 자연 명사
+chrysanthemum 국화/국화꽃;hydrangea 수국;iris 붓꽃;magnolia 목련;peony 모란/작약;marigold 메리골드/만수국;elm 느릅나무;spruce 가문비나무;eucalyptus 유칼립투스;cypress 사이프러스/측백나무과의 나무
+fir 전나무;teak 티크 나무/티크재;conifer 침엽수;fungus 균류/곰팡이류;mulch 뿌리 덮개/토양 덮개;peat 이탄;insecticide 살충제;pollination 수분/꽃가루받이;pollinator 꽃가루 매개자/수분 매개자;reforestation 재조림/다시 숲을 조성하는 일
+silo 곡물 저장탑/사일로;haystack 건초 더미;nettle 쐐기풀;parasite 기생 생물/기생충;photosynthesis 광합성;larva 유충/애벌레;gecko 도마뱀붙이;iguana 이구아나;amphibian 양서류/양서동물;microbe 미생물
+@5 취미 명사
+trowel 모종삽/작은 삽;hoe 괭이/호미
+@5 자연 동사
+pollinate 수분시키다/꽃가루를 옮기다;irrigate 물을 대다/관개하다;germinate 발아하다/싹이 트다;decompose 분해되다/부패하다;regenerate 재생하다/되살아나다
+@5 자연 형용사
+deciduous 낙엽성의/잎이 지는;invasive 침입성의/급속히 퍼지는
+@6 자연 명사
+pupa 번데기;afforestation 조림/숲이 없던 땅에 숲을 만드는 일

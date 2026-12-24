@@ -46,3 +46,20 @@ shine|2|일상|동사|비추다/빛을 비추다|어두운 곳에 손전등을 �
 shine|3|일상|동사|광을 내다/윤을 내다/닦다|구두의 표면을 문질러 반짝이게 할 때|I shined my shoes before the interview.|면접을 보기 전에 구두에 광을 냈어요.
 flow|2|자연|동사|흐르다/흘러가다|강물이 바다로 향할 때|The river flows into the sea.|그 강은 바다로 흘러들어요.
 flow|3|여행/일상|명사|흐름/통행/유동|차량이 도로를 따라 움직이는 모습|The new bridge improved the flow of traffic.|새 다리가 생기면서 교통 흐름이 좋아졌어요.
+farm|1|여행/자연|명사|농장|농부가 곡식을 재배하는 곳|The farmer showed us around the farm.|농부가 농장을 안내해 줬어요.
+farm|3|자연/직장|동사|농사를 짓다/경작하다|땅에서 농작물을 기를 때|My grandparents still farm this land.|조부모님은 아직도 이 땅에서 농사를 지으세요.
+shed|4|자연|동사|잎을 떨구다/털을 갈다/떨어뜨리다|가을에 나무가 겨울을 준비할 때|These trees shed their leaves in the fall.|이 나무들은 가을에 잎을 떨궈요.
+shed|3|일상/자연|명사|창고/헛간/작은 창고|정원 도구를 보관하는 작은 건물|The spare pots are in the garden shed.|여분의 화분은 정원 창고에 있어요.
+sow|4|자연|동사|씨를 뿌리다/씨를 심다/파종하다|봄철 밭일을 할 때|When do you sow the seeds?|씨는 언제 뿌리세요?|soʊ
+sow|5|자연|명사|암퇘지|농가에서 새끼와 함께 있는 동물|A sow and her piglets lay in the shade.|암퇘지와 새끼 돼지들이 그늘에 누워 있었어요.|saʊ
+prune|4|자연/취미|동사|가지치기하다/가지를 치다|나무의 모양을 다듬을 때|I need to prune the apple tree.|사과나무 가지를 좀 쳐야겠어요.
+prune|4|음식|명사|말린 자두/건자두/푸룬|과일을 건조해 만든 간식|I cut a prune into small pieces.|말린 자두 하나를 잘게 썰었어요.
+cricket|4|자연|명사|귀뚜라미|풀숲에서 울음소리를 내는 곤충|A cricket chirped outside my window.|창밖에서 귀뚜라미 한 마리가 울었어요.
+cricket|3|취미|명사|크리켓|배트와 공을 쓰는 단체 경기|My cousins play cricket on Saturdays.|사촌들은 토요일마다 크리켓을 해요.
+sprout|4|자연|명사|새싹/어린 싹|흙을 뚫고 나온 작은 초록빛 줄기|A tiny green sprout appeared in the pot.|화분에 작은 초록색 새싹이 올라왔어요.
+sprout|4|자연|동사|싹이 트다/싹이 나다|씨앗에서 처음 자라나기 시작할 때|The beans began to sprout after a few days.|며칠이 지나자 콩에서 싹이 트기 시작했어요.
+plow|4|자연|명사|쟁기|논밭을 갈 때 쓰는 농기구|A horse pulled the plow across the field.|말 한 마리가 쟁기를 끌고 밭을 가로질렀어요.
+plow|4|자연|동사|밭을 갈다/갈다/경작하다|작물을 심기 전에 흙을 뒤집을 때|We plan to plow the field next week.|다음 주에 밭을 갈 계획이에요.
+mold|4|자연/일상|명사|곰팡이|빵이 상해서 푸른 반점이 생겼을 때|Is that mold on the bread?|빵에 묻은 저거 곰팡이야?
+mold|4|취미/음식|명사|틀/거푸집/모형 틀|액체를 부어 모양을 잡을 때|Pour the chocolate into a heart-shaped mold.|초콜릿을 하트 모양 틀에 부으세요.
+mold|5|취미|동사|빚다/모양을 만들다/성형하다|부드러운 재료를 손으로 주물러 만들 때|The children learned to mold clay into bowls.|아이들이 점토로 그릇 빚는 법을 배웠어요.

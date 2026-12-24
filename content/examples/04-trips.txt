@@ -10,7 +10,7 @@ pilot passenger:passengers|The pilot welcomed the passengers.|조종사가 승�
 fourteen fifteen|My seat is in row fourteen and yours is in row fifteen.|제 좌석은 14열이고 당신 좌석은 15열이에요.
 island beach|There's a quiet beach on the island.|그 섬에는 조용한 해변이 있어요.
 bridge cross village|Cross the bridge to reach the village.|다리를 건너면 마을이 나와요.
-farm farmer|The farmer showed us around the farm.|농부가 농장을 안내해 줬어요.
+farmer|The farmer showed us around the farm.|농부가 농장을 안내해 줬어요.
 museum center history|The history museum is in the center of town.|역사 박물관은 시내 중심에 있어요.
 zoo|We saw many animals at the zoo.|우리는 동물원에서 많은 동물을 봤어요.
 passport suitcase|Don't pack your passport in your suitcase.|여권은 여행 가방에 넣지 마세요.

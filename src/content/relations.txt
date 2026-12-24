@@ -281,3 +281,10 @@ fertile / barren
 highland / lowland
 freshwater / saltwater
 freeze / thaw
+shrub bush
+lumber timber
+shovel spade
+flowerpot pot:화분
+decay decompose
+deforestation / reforestation
+shed:창고 barn

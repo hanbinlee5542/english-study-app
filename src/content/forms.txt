@@ -428,3 +428,18 @@ misty mistier mistiest
 hilly hillier hilliest
 gusty gustier gustiest
 harsh harsher harshest
+@verb
+mow mows mowed mown mowing
+sow sows sowed sown sowing
+shed sheds shedding
+trim trims trimmed trimming
+@noun
+iris irises
+cypress cypresses
+fungus fungi funguses
+larva larvae
+pupa pupae pupas
+trowel trowels
+silo silos
+@degree
+thorny thornier thorniest

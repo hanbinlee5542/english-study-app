@@ -1,0 +1,119 @@
+backyard treehouse|We built a treehouse in our backyard.|뒷마당 나무 위에 작은 집을 지었어요.|미국에서 backyard는 집 뒤에 딸린 바깥 공간을 가리켜요.|front yard · 앞마당
+flowerpot|There's a little frog under that flowerpot.|저 화분 아래에 작은 개구리가 있어요.
+barn tractor|The tractor is parked behind the barn.|트랙터는 헛간 뒤에 세워져 있어요.
+acorn|A squirrel buried an acorn in the lawn.|다람쥐 한 마리가 잔디밭에 도토리를 묻었어요.
+twig|I heard a twig snap behind me.|등 뒤에서 잔가지가 뚝 부러지는 소리가 났어요.
+bud|The first bud on my rosebush opened this morning.|오늘 아침에 우리 집 장미 덤불에서 첫 꽃봉오리가 열렸어요.
+vine|A vine climbs the wall by the gate.|대문 옆 벽을 타고 덩굴이 자라요.
+thorn|A thorn caught on my sleeve.|가시가 소매에 걸렸어요.
+daisy|She tucked a daisy behind her ear.|그녀는 귀 뒤에 데이지꽃 한 송이를 꽂았어요.
+lavender fragrant|The lavender is especially fragrant this evening.|오늘 저녁은 라벤더 향이 유난히 좋아요.
+ivy|Ivy covered the front of the old library.|담쟁이덩굴이 오래된 도서관 앞면을 뒤덮었어요.
+pollen|My car was covered in yellow pollen.|차에 노란 꽃가루가 수북이 쌓였어요.
+hedge trim|Could you help me trim the hedge?|생울타리 다듬는 것 좀 도와줄래요?
+willow hammock|We hung a hammock between two willow trees.|버드나무 두 그루 사이에 해먹을 걸었어요.
+chestnut:chestnuts|We shared a bag of roasted chestnuts.|우리는 군밤 한 봉지를 나눠 먹었어요.
+pinecone|My son brought a pinecone home from the park.|아들이 공원에서 솔방울을 하나 집에 가져왔어요.|pine cone으로 띄어 쓰기도 해요.
+firewood|Where do you keep the firewood?|장작은 어디에 보관하세요?|땔감 전체를 가리켜서 한 조각은 a piece of firewood라고 해요.
+farming|My uncle switched to organic farming ten years ago.|삼촌은 10년 전에 유기 농업으로 전환했어요.
+scarecrow|We put an old hat on the scarecrow.|허수아비에게 낡은 모자를 씌워 줬어요.
+wasp|A wasp landed on the rim of my glass.|말벌 한 마리가 제 유리잔 가장자리에 앉았어요.
+grasshopper|Can you spot the grasshopper on that leaf?|저 잎에 있는 메뚜기가 보여요?
+firefly:fireflies|We stayed outside after dark to watch the fireflies.|어두워진 뒤에도 반딧불이를 보려고 밖에 있었어요.
+cockroach|I just saw a cockroach run under the fridge.|방금 바퀴벌레 한 마리가 냉장고 밑으로 쏙 들어가는 걸 봤어요.
+houseplant|Which houseplant would you recommend for a small apartment?|작은 아파트에는 어떤 실내 화초를 추천하세요?
+shovel rake|I left the shovel and the rake by the fence.|삽과 갈퀴를 울타리 옆에 두었어요.
+hose|There's a hole in the garden hose.|정원 호스에 구멍이 났어요.
+mow|Whose turn is it to mow the lawn?|이번엔 누가 잔디 깎을 차례예요?|mow the lawn을 한 덩어리로 익혀 두세요. 과거형은 mowed예요.
+scatter|Let's scatter a few seeds along the path.|길을 따라 씨앗을 조금 뿌려 보자.
+absorb|The dry soil took a while to absorb the water.|마른 흙이 물을 흡수하는 데 시간이 좀 걸렸어요.
+seedling trowel|I used a trowel to move the seedling into a larger pot.|모종삽으로 어린 식물을 더 큰 화분에 옮겨 심었어요.
+fern|A fern grew out of a crack in the stone wall.|돌담 틈새에서 고사리 한 포기가 자라고 있었어요.
+violet:violets|We found wild violets along the trail.|산책로를 따라 핀 야생 제비꽃을 발견했어요.
+daffodil:daffodils|The first daffodils came up in March.|3월에 첫 수선화가 올라왔어요.
+orchid|My orchid is blooming again!|우리 집 난초가 또 꽃을 피우고 있어요!
+poppy|A red poppy stood out among the tall grasses.|키 큰 풀 사이로 붉은 양귀비꽃 한 송이가 도드라져 보였어요.
+clover|Have you ever found a four-leaf clover?|네잎클로버를 찾아본 적이 있어요?|잎 네 장을 묶어 꾸며 줄 때는 four-leaf처럼 단수형을 써요.
+dandelion|She blew the seeds off a dandelion.|그녀는 민들레 씨를 입으로 불어 날렸어요.
+carnation|He wore a white carnation on his jacket.|그는 재킷에 흰 카네이션을 달았어요.
+jasmine|The air was filled with the scent of jasmine.|공기 중에 재스민 향이 가득했어요.
+shrub thorny|The ball rolled under a thorny shrub.|공이 가시가 많은 작은 나무 밑으로 굴러갔어요.
+vineyard|We toured a small vineyard near the coast.|해안 근처의 작은 포도밭을 둘러봤어요.
+grove birch|We had a picnic in a grove of birch trees.|자작나무 숲에서 소풍을 즐겼어요.
+treetop:treetops|The wind rustled through the treetops.|나무 꼭대기 사이로 바람이 불어 나뭇잎이 바스락거렸어요.
+cedar|The closet smells of cedar.|옷장에서 삼나무 향이 나요.
+redwood|I had to tilt my head way back to see the top of the redwood.|레드우드 꼭대기를 보려면 고개를 한참 뒤로 젖혀야 했어요.
+evergreen|We planted an evergreen outside the kitchen window.|부엌 창문 밖에 상록수 한 그루를 심었어요.
+reed:reeds|A duck disappeared into the reeds.|오리 한 마리가 갈대 사이로 사라졌어요.
+sap|Sticky sap dripped onto my jacket.|끈적끈적한 수액이 재킷 위로 떨어졌어요.
+lumber|How much lumber will we need to build the deck?|데크를 만들려면 목재가 얼마나 필요할까요?|건축용 판재나 각재를 통틀어 부르는 말이에요.|a lumber yard · 목재 판매장
+compost wheelbarrow|I filled the wheelbarrow with compost.|외바퀴 손수레에 퇴비를 가득 실었어요.
+fertilizer|We keep the bags of fertilizer in a separate shed.|비료 포대는 별도 창고에 보관해요.
+pesticide:pesticides|The farm grows apples without using pesticides.|그 농장에서는 농약을 쓰지 않고 사과를 재배해요.
+ecosystem|Our class made a model of a pond ecosystem.|우리 반은 연못 생태계 모형을 만들었어요.
+deforestation|The maps show the extent of deforestation over fifty years.|이 지도들은 50년간 산림이 얼마나 파괴됐는지 보여 줘요.
+extinction|The documentary follows a bird species on the brink of extinction.|이 다큐멘터리는 멸종 위기에 처한 한 조류 종을 따라가요.|on the brink of는 어떤 일이 일어나기 직전이라는 뜻이에요.
+plantation|We stopped at a tea plantation on the way down the mountain.|산을 내려오다가 차 재배 농장에 들렀어요.
+grower:growers|Local fruit growers sell their peaches here.|지역 과일 농가에서 이곳에 복숭아를 내다 팔아요.
+irrigation|The old irrigation canal now runs through a park.|옛 관개 수로는 지금 공원을 가로질러 흘러요.
+vegetation|Thick vegetation hid the entrance to the cave.|빽빽한 초목이 동굴 입구를 가리고 있었어요.
+greenery|The balcony could use a little greenery.|발코니에 푸른 식물이 좀 있으면 좋겠어요.|could use는 그것이 있으면 좋겠다는 뜻으로도 써요.
+canopy|Sunlight filtered through the forest canopy.|울창한 숲의 나뭇잎 사이로 햇살이 비쳤어요.
+hornet|A hornet flew in through the open window.|열린 창문으로 큰 말벌 한 마리가 날아들었어요.
+moth|A moth kept circling the porch light.|나방 한 마리가 현관 불빛 주위를 계속 맴돌았어요.
+hive|We watched the bees return to their hive.|벌들이 벌집으로 돌아가는 모습을 지켜봤어요.
+earthworm|I found an earthworm under a wet leaf.|젖은 나뭇잎 밑에서 지렁이 한 마리를 발견했어요.
+pest:pests|What pests do you see most often in your garden?|정원에서 가장 자주 보이는 해충은 무엇인가요?
+tortoise|A tortoise slowly crossed the garden path.|육지거북 한 마리가 정원 길을 천천히 가로질렀어요.
+emission:emissions|The city set a new target for reducing carbon emissions.|시에서 탄소 배출량 감축 목표를 새로 정했어요.|온실가스처럼 배출되는 물질이나 배출량을 말할 때는 복수형을 자주 써요.
+spade hoe|Should I bring a spade or a hoe?|삽을 가져갈까요, 괭이를 가져갈까요?
+ax|The woodcutter rested his ax against a stump.|나무꾼은 도끼를 나무 그루터기에 기대어 놓았어요.|axe라는 철자도 써요. 복수형은 둘 다 axes예요.
+shears|Have you seen my pruning shears?|제 전지가위 보셨어요?|가위처럼 두 날이 맞물린 도구라 복수형으로 써요.|a pair of shears · 큰가위 한 자루
+cultivate|My neighbors cultivate herbs on their roof.|이웃들은 옥상에서 허브를 재배해요.
+wilt|The flowers began to wilt in the heat.|더위에 꽃이 시들기 시작했어요.
+ripen|How long will these pears take to ripen?|이 배들이 익으려면 얼마나 걸릴까요?
+conserve|The new garden was designed to conserve water.|새 정원은 물을 아끼도록 설계했어요.
+inhabit|What kinds of birds inhabit these islands?|이 섬들에는 어떤 새들이 살아요?|장소를 나타내는 말을 전치사 없이 바로 뒤에 써요.|inhabit an island · 섬에 서식하다
+decay|The old fence had started to decay.|낡은 울타리가 썩기 시작했어요.
+fertilize:fertilized|When was the last time you fertilized the lawn?|마지막으로 잔디에 비료를 준 게 언제예요?
+graze|We watched the sheep graze on the hillside.|양들이 언덕에서 풀을 뜯는 모습을 지켜봤어요.
+nurture|It takes patience to nurture a young tree.|어린 나무를 키우려면 인내심이 필요해요.|재능이나 자신감을 키우는 일에도 써요.|nurture a talent · 재능을 키우다
+agricultural|Much of the town was once agricultural land.|이 마을의 상당 부분은 한때 농지였어요.
+chrysanthemum:chrysanthemums|The garden holds a festival every fall to celebrate chrysanthemums.|그 정원에서는 해마다 가을에 국화 축제를 열어요.
+hydrangea|That blue hydrangea was a gift from my cousin.|저 파란 수국은 사촌에게 선물로 받았어요.
+iris:irises|Purple irises line the edge of the pond.|보라색 붓꽃이 연못 가장자리를 따라 피어 있어요.
+magnolia|The magnolia outside my window is in full bloom.|창밖에 목련이 활짝 피었어요.
+peony|She chose a pink peony for the center of the bouquet.|그녀는 꽃다발 한가운데 넣을 꽃으로 분홍색 작약 한 송이를 골랐어요.
+marigold:marigolds|We planted a row of orange marigolds by the front steps.|현관 계단 옆에 주황색 메리골드를 한 줄로 심었어요.
+elm|An old elm shaded the picnic tables.|오래된 느릅나무 한 그루가 야외 식탁에 그늘을 드리웠어요.
+spruce fir|Can you tell a spruce from a fir?|가문비나무와 전나무를 구별할 수 있나요?|tell A from B는 A와 B를 구별하다는 뜻이에요.
+eucalyptus|The scent of eucalyptus filled the room.|유칼립투스 향이 방 안 가득 퍼졌어요.
+cypress|A single cypress stood beside the gate.|대문 옆에 사이프러스 한 그루가 서 있었어요.
+teak|We bought a secondhand table made of teak.|티크재로 만든 중고 식탁을 샀어요.
+conifer:conifers|The guide showed us how to identify local conifers.|안내원이 이 지역의 침엽수를 구별하는 방법을 알려 줬어요.
+fungus:fungi|We sketched three different fungi on a fallen log.|쓰러진 통나무에 자란 서로 다른 균류 세 종류를 그렸어요.|복수형은 fungi 또는 funguses를 써요.
+mulch|We spread a layer of mulch around the trees.|나무 둘레에 흙을 덮는 재료를 한 겹 깔았어요.
+peat|The museum displays tools once used to cut peat.|박물관에는 예전에 이탄을 잘라 내던 도구들이 전시돼 있어요.
+insecticide|Is that spray an insecticide?|저 스프레이는 살충제인가요?
+pollination|The class watched a short film about pollination.|우리 반은 꽃가루받이에 관한 짧은 영화를 봤어요.
+pollinator:pollinators|The sign lists some of the pollinators that visit this garden.|안내판에는 이 정원을 찾는 꽃가루 매개자 몇 종류가 적혀 있어요.
+reforestation|Our club joined a reforestation project after the fire.|우리 동아리는 산불이 난 뒤 숲을 복원하는 사업에 참여했어요.
+silo|A tall grain silo was visible from the highway.|고속도로에서 높은 곡물 저장탑이 보였어요.
+haystack|Finding the key in that field was like looking for a needle in a haystack.|그 들판에서 열쇠를 찾는 건 건초 더미에서 바늘 찾기나 다름없었어요.|needle in a haystack은 찾기 매우 어려운 것을 비유할 때 써요.
+nettle:nettles|There was a patch of nettles beside the path.|길옆에 쐐기풀이 무더기로 자라고 있었어요.
+parasite|The textbook includes a drawing of the parasite.|교과서에는 그 기생 생물을 그린 그림이 실려 있어요.
+photosynthesis|Could you explain photosynthesis in your own words?|광합성을 자기 말로 설명해 볼래요?
+larva:larvae|The children drew the larvae they saw in the pond.|아이들은 연못에서 본 유충들을 그렸어요.|한 마리는 a larva이고 여러 마리는 larvae예요.
+gecko|A tiny gecko darted up the wall.|작은 도마뱀붙이 한 마리가 재빨리 벽을 타고 올라갔어요.
+iguana|We spotted an iguana resting on a rock.|바위 위에서 쉬고 있는 이구아나를 발견했어요.
+amphibian:amphibians|This exhibit is about the amphibians of South America.|이 전시는 남아메리카의 양서류를 주제로 해요.
+microbe:microbes|I'm reading a book about the microbes that live in soil.|흙 속에 사는 미생물에 관한 책을 읽고 있어요.
+pollinate|What insects pollinate these flowers?|어떤 곤충들이 이 꽃의 수분을 도와주나요?
+irrigate|The farmers use rainwater to irrigate their fields.|농부들은 빗물로 밭에 물을 대요.
+germinate|We waited for the sunflower seeds to germinate.|해바라기 씨앗에서 싹이 트기를 기다렸어요.
+decompose|How long does it take for a paper bag to decompose?|종이봉투가 분해되는 데 얼마나 걸릴까요?
+regenerate:regenerating|We returned to see how the forest was regenerating after the fire.|산불 뒤에 숲이 어떻게 되살아나고 있는지 보러 다시 갔어요.
+deciduous|The trail leads through a deciduous forest.|이 산책로는 낙엽수림을 지나가요.
+invasive|The park has a list of invasive plants on its website.|공원 웹사이트에 침입성 식물 목록이 있어요.
+pupa|The picture shows a butterfly emerging from its pupa.|그림에는 나비가 번데기에서 나오는 모습이 담겨 있어요.
+afforestation|The town's afforestation plan calls for a new forest on unused land.|마을의 조림 계획에는 유휴지에 새 숲을 만드는 내용이 들어 있어요.

@@ -21,13 +21,13 @@ seal|3|일상/직장|동사|밀봉하다/봉하다/밀폐하다|봉투나 포장
 seal|4|직장/사회|명사|인장/도장/직인|문서에 찍힌 공식 표식|The letter bears the city's official seal.|편지에는 시의 직인이 찍혀 있어요.
 globe|2|학교/자연|명사|지구본|교실에 있는 둥근 세계 지도|Can you find Korea on this globe?|이 지구본에서 한국을 찾을 수 있나요?
 globe|3|사회/여행|명사|지구/세계/전 세계|여러 나라를 한꺼번에 가리킬 때|People from across the globe joined the event.|세계 각지에서 사람들이 그 행사에 참여했어요.
-flat|2|자연/일상|형용사|평평한/평탄한/편평한|경사나 요철이 거의 없을 때|We found a flat spot for our tent.|텐트를 칠 평평한 곳을 찾았어요.
-flat|2|여행|형용사|바람이 빠진/펑크 난|타이어에 공기가 없을 때|My bike has a flat tire.|제 자전거 타이어에 바람이 빠졌어요.
+flat|2|자연/일상|형용사|평평한/평탄한/편평한/평평하다/평탄하다|경사나 요철이 거의 없을 때|We found a flat spot for our tent.|텐트를 칠 평평한 곳을 찾았어요.
+flat|2|여행|형용사|바람이 빠진/펑크 난/바람 빠진/공기가 빠진|타이어에 공기가 없을 때|My bike has a flat tire.|제 자전거 타이어에 바람이 빠져 있어요.
 flat|3|여행/일상|명사|아파트/공동 주택|영국에서 한 가구가 사는 주거 공간|She rents a small flat in London.|그녀는 런던에서 작은 아파트를 빌려 살아요.
 rise|2|자연/사회|동사|오르다/올라가다/증가하다/상승하다|기온이나 가격이 높아질 때|Prices usually rise in summer.|여름에는 대체로 물가가 올라요.
 rise|2|자연|동사|뜨다/떠오르다|수평선 위로 해가 보이기 시작할 때|We watched the sun rise over the ocean.|우리는 바다 위로 해가 떠오르는 걸 지켜봤어요.
 rise|3|사회/직장|명사|증가/상승/인상|비용이 높아진 정도나 현상|There was a sharp rise in rent.|임대료가 급격히 올랐어요.
-litter|2|자연/일상|명사|쓰레기/버려진 쓰레기/길에 버린 쓰레기|공원 바닥에 흩어진 빈 병과 종이|We picked up litter along the trail.|우리는 산책로를 따라가며 쓰레기를 주웠어요.
+litter|2|자연/일상|명사|쓰레기/버려진 쓰레기/길에 버린 쓰레기/길에 버려진 쓰레기|공원 바닥에 흩어진 빈 병과 종이|We picked up litter along the trail.|우리는 산책로를 따라가며 쓰레기를 주웠어요.
 litter|3|자연/사회|동사|쓰레기를 버리다/쓰레기를 함부로 버리다/무단 투기하다|길에서 빈 캔을 아무 데나 두고 갈 때|Please don't litter in the park.|공원에 쓰레기를 함부로 버리지 마세요.
 litter|4|자연|명사|한배의 새끼/한배에서 태어난 새끼들|같은 어미가 한 번에 낳은 동물들|Our cat had a litter of four kittens.|우리 고양이가 새끼 네 마리를 한꺼번에 낳았어요.
 wing|2|자연/여행|명사|날개|새가 날 때 양쪽으로 펼치는 부분|The swan spread its wings.|백조가 날개를 펼쳤어요.
@@ -38,10 +38,10 @@ shell|2|자연|명사|껍데기/조개껍데기/껍질/조개 껍질|바닷가 �
 shell|3|자연|명사|등딱지/등껍질/껍데기|거북이의 몸을 보호하는 부분|The turtle pulled its head into its shell.|거북이가 등딱지 안으로 머리를 쏙 집어넣었어요.
 flood|2|자연|명사|홍수/물난리|강이 넘쳐 마을이 물에 잠긴 재해|The flood damaged several houses.|홍수로 집 여러 채가 피해를 입었어요.
 flood|3|자연/일상|동사|침수시키다/물에 잠기게 하다/물을 넘치게 하다|폭우로 집 안에 물이 가득 찰 때|Heavy rain flooded our basement.|폭우로 우리 집 지하실이 물에 잠겼어요.
-blow|2|자연/일상|동사|불다/바람이 불다|공기가 세게 움직일 때|The wind was blowing hard.|바람이 세게 불고 있었어요.
+blow|2|자연/일상|동사|불다/바람이 불다/바람이 불어오다|공기가 세게 움직일 때|The wind was blowing hard.|바람이 세게 불고 있었어요.
 blow|3|일상/건강|동사|코를 풀다/풀다|휴지로 콧물을 닦을 때|I need a tissue to blow my nose.|코를 풀려면 휴지가 필요해요.
 blow|4|감정/직장|명사|타격/충격|계획에 큰 차질이 생겼을 때|Losing that client was a real blow to the team.|그 고객을 잃은 건 팀에 큰 타격이었어요.
-shine|2|자연|동사|빛나다/비치다|해가 구름 사이로 보일 때|The sun shines through the clouds.|구름 사이로 햇빛이 비쳐요.
+shine|2|자연|동사|빛나다/비치다/빛이 나다|해가 구름 사이로 보일 때|The sun shines through the clouds.|구름 사이로 햇빛이 비쳐요.
 shine|2|일상|동사|비추다/빛을 비추다|어두운 곳에 손전등을 향할 때|Can you shine the light over here?|여기 좀 비춰 줄 수 있어요?
 shine|3|일상|동사|광을 내다/윤을 내다/닦다|구두의 표면을 문질러 반짝이게 할 때|I shined my shoes before the interview.|면접을 보기 전에 구두에 광을 냈어요.
 flow|2|자연|동사|흐르다/흘러가다|강물이 바다로 향할 때|The river flows into the sea.|그 강은 바다로 흘러들어요.

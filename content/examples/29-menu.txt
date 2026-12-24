@@ -1,14 +1,14 @@
 loaf:loaves|I bought two loaves of bread.|빵 두 덩이를 샀어요.|통째로 구운 빵은 a loaf of bread, 얇게 자른 빵 한 장은 a slice of bread라고 해요.
 decaf|Could I get a decaf, please?|디카페인 커피 한 잔 주시겠어요?|decaffeinated coffee를 줄여 주문할 때 써요.|Make it decaf, please. 디카페인으로 해 주세요.
-pepperoni|Let's share a pepperoni pizza.|페퍼로니 피자 한 판 시켜서 나눠 먹자.|피자에 올리는 매콤한 소시지를 가리켜요.
+pepperoni|Let's share a pepperoni pizza.|페퍼로니 피자 한 판을 나눠 먹자.|피자에 올리는 매콤한 소시지를 가리켜요.
 hummus pita|We had warm pita bread with hummus.|우리는 따뜻한 피타 빵에 후무스를 곁들여 먹었어요.|병아리콩을 으깨서 만든 음식으로 빵이나 채소를 찍어 먹기도 해요.
 sampler|Let's order the dessert sampler and try a little of everything.|디저트 맛보기 세트를 주문해서 종류별로 조금씩 먹어 보자.
 parfait|I'd like a yogurt parfait with fresh fruit.|생과일이 올라간 요구르트 파르페로 주세요.|맨 끝 t는 발음하지 않아요.
-cranberry:cranberries|I added dried cranberries to my salad.|샐러드에 말린 크랜베리를 넣었어요.|복수형은 끝의 y를 ies로 바꿔요.
+cranberry:cranberries|I added dried cranberries to my salad.|제 샐러드에 말린 크랜베리를 넣었어요.|복수형은 끝의 y를 ies로 바꿔요.
 mac|Does the kids' menu include mac and cheese?|어린이 메뉴에 마카로니 앤 치즈가 있나요?|macaroni를 짧게 쓴 말이에요. 치즈 소스와 함께 먹는 요리 이름에 자주 나와요.
 herbal|Do you have any herbal tea?|허브차가 있나요?|미국식 발음에서는 첫 h를 보통 소리 내지 않아요.
 frothy|She poured the frothy milk into my coffee.|그녀는 거품이 풍성한 우유를 제 커피에 부었어요.
-carry-on|Is this bag small enough to be a carry-on?|이 가방은 기내에 들고 탈 수 있을 만큼 작은가요?|가방을 직접 들고 탑승할 때 써요. 항공사에 맡기는 짐은 checked baggage예요.|a carry-on bag 기내용 가방
+carry-on|Is this bag small enough to be a carry-on?|이 가방은 기내에 들고 탈 수 있을 만큼 작은가요?|비행기에 직접 들고 타는 짐을 말해요. 항공사에 맡기는 짐은 checked baggage예요.|a carry-on bag 기내용 가방
 waterfront|Our hotel is right on the waterfront.|우리 호텔은 바로 물가에 있어요.|도시에서 바다나 호수, 강과 맞닿아 있는 지역이에요.
 pier|Let's meet at the end of the pier.|부두 끝에서 만나요.|육지에서 물 위로 길게 뻗은 구조물을 말해요.
 footbridge|We crossed the river on a wooden footbridge.|우리는 나무로 만든 보행자용 다리로 강을 건넜어요.|차량 대신 사람이 걸어서 건너는 다리예요.

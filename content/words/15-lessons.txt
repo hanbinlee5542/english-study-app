@@ -2,15 +2,15 @@
 @1 음식 명사
 latte 라테/라떼;smoothie 스무디;veggie 채소/야채;mint 민트/박하;cappuccino 카푸치노;espresso 에스프레소;americano 아메리카노;chai 차이/향신료를 넣은 차/차이 티/짜이;matcha 말차;cider 사과 음료/사과즙/사과주/사과주스;bagel 베이글;omelet 오믈렛;burrito 부리토/부리또/브리토;cheeseburger 치즈버거;taco 타코;spaghetti 스파게티;curry 카레/커리;ramen 라면/라멘;sushi 초밥/스시;dumpling 만두;brownie 브라우니;cheesecake 치즈케이크/치즈케익;muffin 머핀;croissant 크루아상/크로와상;scone 스콘
 @2 음식 명사
-decaf 디카페인 커피/디카페인;brew 양조한 음료/우려낸 음료;punch 과일 화채 음료/펀치;pepperoni 페퍼로니;hummus 후무스/병아리콩 퓌레;pita 피타 빵/피타;platter 큰 접시/모둠 요리;tart 타르트;scoop 한 스쿱/한 숟갈;sampler 모둠 시식 세트/맛보기 세트;parfait 파르페;cranberry 크랜베리;mac 마카로니
+decaf 디카페인 커피/디카페인/카페인을 제거한 커피/카페인을 뺀 커피;brew 양조한 음료/우려낸 음료;punch 과일 화채 음료/펀치;pepperoni 페퍼로니;hummus 후무스/병아리콩 퓌레/후머스/병아리콩을 으깨 만든 음식;pita 피타 빵/피타;platter 큰 접시/모둠 요리;tart 타르트;scoop 한 스쿱/한 숟갈;sampler 모둠 시식 세트/맛보기 세트/샘플러/시식 세트/맛보기 모둠;parfait 파르페;cranberry 크랜베리;mac 마카로니
 @1 음식 형용사
 iced 얼음을 넣은/차갑게 한/아이스
 @2 음식 형용사
-herbal 허브의/약초의;frothy 거품이 이는/거품이 있는;sparkling 탄산이 든/거품이 이는
+herbal 허브의/약초의/허브로 만든/약초로 만든/허브가 들어간;frothy 거품이 이는/거품이 있는/거품이 많은/거품이 풍성한/거품이 난;sparkling 탄산이 든/거품이 이는
 @1 여행 명사
 cab 택시;ID 신분증/신분 확인증/신분 확인 서류;guidebook 안내서/여행 안내서/가이드북;cottage 시골집/작은 별장/작은 집/별장;villa 별장/휴양 주택;picnic 소풍/피크닉;campsite 야영지/캠핑장/캠프장;agent 대리인/직원/중개인
 @2 여행 명사
-pickup 픽업/마중/수거;confirmation 확인/확정/확인서;carry-on 기내 반입 수하물/기내 수하물;rail 철도/철로;sleeper 침대칸/침대 열차;spot 장소/자리/지점;slot 시간대/예약 시간;waterfront 물가/해안가;pier 부두/잔교;suite 스위트룸/특실;footbridge 보행자용 다리/육교;riverside 강변/강가;memorial 기념비/기념관;whale-watching 고래 관찰/고래 관광
+pickup 픽업/마중/수거;confirmation 확인/확정/확인서;carry-on 기내 반입 수하물/기내 수하물/기내 반입 가방/기내용 가방/휴대 수하물/기내 반입 짐;rail 철도/철로;sleeper 침대칸/침대 열차;spot 장소/자리/지점;slot 시간대/예약 시간;waterfront 물가/해안가;pier 부두/잔교;suite 스위트룸/특실;footbridge 보행자용 다리/육교;riverside 강변/강가;memorial 기념비/기념관;whale-watching 고래 관찰/고래 관광
 @3 여행 명사
 extension 연장/연장 기간;kitchenette 간이 주방/작은 부엌;arch 아치/아치형 구조물
 @2 여행 형용사

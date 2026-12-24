@@ -54,7 +54,7 @@ goose|명사:거위|농장에서 키우는 큰 물새|A white goose walked acros
 calf|명사:종아리|무릎과 발목 사이의 뒤쪽|My left calf hurts when I run.|뛸 때 왼쪽 종아리가 아파요.|l을 소리 내지 않아요. 두 종아리를 함께 말할 때는 calves라고 해요.
 cinema|명사:영화관|런던에서 새로 나온 작품을 보러 간 곳|We went to the cinema in London.|우리는 런던에서 영화관에 갔어요.|미국에서 영화 보러 가자는 말로는 go to the movies를 많이 써요.|a movie theater 영화관
 law|명사:법학|대학교에서 배우는 전공 분야|My sister studies law in Boston.|제 여동생은 보스턴에서 법학을 공부해요.|학문 이름으로 쓸 때는 보통 앞에 관사를 붙이지 않아요.|law school 법학 전문 대학원
-rather|부사:차라리|두 가지 중 하나를 더 선호할 때|I'd rather walk than take a taxi.|택시를 타느니 차라리 걷겠어요.|would rather 뒤에는 to 없이 동사원형을 붙여요. 다른 선택지는 than으로 이어요.|I'd rather stay home. 차라리 집에 있을래요.
+rather|부사:차라리|두 가지 중 하나를 더 선호할 때|I'd rather walk than take a taxi.|택시를 타느니 차라리 걷겠어요.|would rather 뒤에는 to 없이 동사원형을 붙여요. 다른 선택지는 than 뒤에 써요.|I'd rather stay home. 차라리 집에 있을래요.
 ever|부사:한 번이라도|살면서 겪어 본 경험이 있는지 물을 때|Have you ever been to New York?|뉴욕에 한 번이라도 가 본 적 있어요?|지금까지의 경험을 묻는 Have you ever 뒤에는 과거분사가 와요.|Have you ever tried it? 해 본 적 있어요?
 altogether|부사:모두 합쳐|구입한 물건의 총액을 물을 때|How much is that altogether?|그거 모두 합쳐 얼마예요?|금액이나 수량을 합칠 때 한 단어로 써요. ‘다 같이’는 두 단어 all together예요.|ten dollars altogether 모두 합쳐 10달러
 stick|동사:지키다|처음 세운 계획을 계속 따를 때|Let's stick to the plan.|우리 계획대로 하자.|계획이나 약속을 계속 따르겠다는 뜻으로 stick to 뒤에 명사를 이어요.|stick to a schedule 일정을 지키다

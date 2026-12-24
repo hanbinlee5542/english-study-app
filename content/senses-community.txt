@@ -1,10 +1,10 @@
 society|2|사회|명사|사회|사람들이 관계를 맺고 함께 살아가는 전체|Technology is changing our society.|기술이 우리 사회를 바꾸고 있어요.
 society|3|학교/취미|명사|학회/협회/동아리/단체|관심 분야가 같은 사람들이 만든 모임|I joined the history society at school.|학교에서 역사 동아리에 가입했어요.
-celebration|2|일상/사회|명사|기념행사/축하 행사/잔치|도시가 세워진 날을 맞아 열린 큰 모임|We went to the city's anniversary celebration.|우리는 시 창립 기념행사에 갔어요.
+celebration|2|일상/사회|명사|기념행사/축하 행사/잔치/기념식/축하연|도시가 세워진 날을 맞아 열린 큰 모임|We went to the city's anniversary celebration.|우리는 도시 설립 기념행사에 갔어요.
 celebration|3|일상/감정|명사|축하/기념|기쁜 소식을 함께 즐기는 일|This calls for a celebration!|이건 축하할 일이네요!
 cinema|2|사회/취미|명사|영화관/극장|런던에서 새로 나온 작품을 보러 간 곳|We went to the cinema in London.|우리는 런던에서 영화관에 갔어요.
 cinema|3|취미/사회|명사|영화/영화 예술|한 나라의 영상 작품이나 예술 분야|She's studying Korean cinema.|그녀는 한국 영화를 공부하고 있어요.
-association|2|사회/직장|명사|협회/단체/조합|공통의 목적을 가진 사람들이 만든 조직|Our neighborhood association meets every month.|우리 동네 주민회는 매달 모여요.
+association|2|사회/직장|명사|협회/단체/조합/연합회|공통의 목적을 가진 사람들이 만든 조직|Our neighborhood association meets every month.|우리 동네 주민회는 매달 모여요.
 association|4|사회/학교|명사|연관성/관련성/관계|두 현상 사이에 연결 고리가 있을 때|The study found an association between sleep and mood.|연구에서 수면과 기분 사이의 연관성을 발견했어요.
 association|4|감정/일상|명사|연상/연상 작용|어떤 향을 맡고 기억이 떠오를 때|I have happy associations with that smell.|그 냄새를 맡으면 행복한 기억들이 떠올라요.
 nation|2|사회/여행|명사|국가/나라|각국 선수들이 참가하는 국제 행사|Athletes from many nations took part in the games.|여러 나라의 선수들이 대회에 참가했어요.
@@ -13,8 +13,8 @@ nation|4|사회|명사|민족/민족 공동체|역사와 정체성을 공유하�
 law|2|사회|명사|법/법률/법령|의회에서 제정한 규칙|The city passed a new law last year.|그 도시는 작년에 새 법을 통과시켰어요.
 law|3|학교/직장|명사|법학|대학교에서 배우는 전공 분야|My sister studies law in Boston.|제 여동생은 보스턴에서 법학을 공부해요.
 law|3|학교/자연|명사|법칙/자연 법칙|과학 시간에 배운 자연의 원리|We learned about the laws of motion.|우리는 운동 법칙을 배웠어요.
-national|2|사회/여행|형용사|국가의/나라의/국립의|한 나라를 대표하는 상징|What's your national flower?|여러분 나라의 국화는 무엇인가요?
-national|2|사회/직장|형용사|전국적인/전국의|여러 지역에서 동시에 열린 대회|Our team won a national contest.|우리 팀이 전국 대회에서 우승했어요.
+national|2|사회/여행|형용사|국가의/나라의/국립의|한 나라를 대표하는 상징|What's your national flower?|여러분의 나라를 상징하는 꽃은 무엇인가요?
+national|2|사회/직장|형용사|전국적인/전국의/전국 규모의|여러 지역에서 동시에 열린 대회|Our team won a national contest.|우리 팀이 전국 대회에서 우승했어요.
 national|4|사회/여행|명사|국민/국적자|외국에서 여권을 확인할 때|My neighbor is a French national.|제 이웃은 프랑스 국적자예요.
 plaza|2|사회/여행|명사|광장|시내에 사람들이 모이는 넓고 열린 공간|Let's meet in the main plaza.|중앙 광장에서 만나요.
 plaza|2|쇼핑|명사|쇼핑 단지/상가/쇼핑센터|가게가 여러 곳 모인 건물이나 구역|There's a bakery in the shopping plaza.|쇼핑 단지 안에 빵집이 있어요.

@@ -494,6 +494,45 @@ test('G13 — mobile flow restores a corrected A1 coffee order and reads its ali
  await viewport(page)
  expect((await current(page)).queue[0]).toEqual(entry)
 })
+async function startMeaning(page:Page,grade:number,topic:string,item:string,sense:string){
+ await page.setViewportSize({width:320,height:680})
+ await page.goto('/#learn')
+ await waitForOfflinePack(page)
+ await page.getByLabel('어휘 수준').selectOption(String(grade))
+ await page.getByLabel('주제 직접 입력').fill(topic)
+ await button(page,'객관식').click()
+ await button(page,'한국어 → 영어').click()
+ await button(page,'1문제 시작하기').click()
+ const q=(await current(page)).queue[0]
+ confirmed(q,grade)
+ expect(q).toMatchObject({item,type:'meaning',sense})
+ return q
+}
+
+test('G20 — mobile flow saves the frame sense and plays its example with the coat of paint note offline',async({page,context})=>{
+ const speech=await recordSpeech(page)
+ const q=await startMeaning(page,2,'창문을 둘러싸는','base-frame','틀')
+ await context.setOffline(true)
+ await page.getByLabel('내 답').fill('창틀')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await button(page,'단어장에 저장').click()
+ await expect.poll(async()=> (await guest(page)).meta[q.item]?.sense).toBe('틀')
+ await button(page,'자세한 해설').click()
+ await button(page,'예문 듣기').click()
+ await expect.poll(speech).toContainEqual({text:'The window frame needs a new coat of paint.',lang:'en-US',rate:1})
+ await button(page,'예문 단어 보기').click()
+ const group=page.locator('.example-section')
+ await expect(group.locator('.reading-note')).toContainText('coat of paint → 한 겹의 페인트칠')
+ await expect(group).not.toContainText('외투')
+ await group.scrollIntoViewIfNeeded()
+ await viewport(page)
+ await page.screenshot({path:'.local/grade-window-320.png',animations:'disabled',scale:'css'})
+ await page.reload()
+ await expect(page.locator('.solution')).toContainText('틀')
+ expect((await current(page)).queue[0]).toEqual(q)
+ expect((await guest(page)).meta[q.item]?.sense).toBe('틀')
+})
 
 test('G14 — mobile flow separates booking a room for two nights from the Pre-A1 noun book',async({page,context})=>{
  await page.setViewportSize({width:320,height:680})

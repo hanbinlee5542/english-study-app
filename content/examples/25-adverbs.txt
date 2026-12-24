@@ -1,17 +1,17 @@
 abroad|My cousin wants to study abroad next year.|사촌이 내년에 외국에서 공부하고 싶어 해요.|abroad 자체에 방향이나 장소의 뜻이 들어 있어서 go abroad처럼 바로 붙여요.|live abroad 해외에 살다
-everywhere|I've looked everywhere for my keys.|열쇠를 찾으려고 온 곳을 다 뒤졌어요.|문장 끝에도 자주 써요.|I see it everywhere. 어디서나 보여요.
+everywhere|I've looked everywhere for my keys.|열쇠를 찾으려고 온갖 곳을 다 뒤졌어요.|문장 끝에도 자주 써요.|I see it everywhere. 어디서나 보여요.
 somewhere|Let's go somewhere quiet.|우리 조용한 데로 가자.|somewhere를 꾸미는 형용사는 뒤에 와요.|somewhere warm 따뜻한 곳
 nowhere|There was nowhere to sit on the bus.|버스에 앉을 자리가 전혀 없었어요.|nowhere만으로 부정의 뜻이 나요.|nowhere to go 갈 곳이 없는
 downstairs|I'll wait for you downstairs.|아래층에서 기다릴게요.|장소와 방향 모두 나타내서 go downstairs라고 해요.
 upstairs|I left my phone upstairs.|위층에 휴대폰을 두고 왔어요.|위층으로 이동할 때도 써요.|come upstairs 위층으로 올라오다
 indoors|We stayed indoors all afternoon.|오후 내내 실내에 있었어요.|부사로는 끝에 s가 붙어요. 명사 앞에 쓰는 형용사는 indoor예요.|an indoor pool 실내 수영장
-outdoors|I'd rather eat outdoors today.|오늘은 야외에서 먹고 싶어요.|밖에서 하는 활동을 꾸밀 때는 outdoor를 써요.|outdoor activities 야외 활동
+outdoors|I'd rather eat outdoors today.|오늘은 야외에서 먹는 게 더 좋겠어요.|밖에서 하는 활동을 꾸밀 때는 outdoor를 써요.|outdoor activities 야외 활동
 backward|Take one step backward.|한 걸음 뒤로 물러서세요.|미국에서는 방향을 말할 때 backward와 backwards를 둘 다 써요.
 apart|The two shops are a block apart.|두 가게는 한 블록 떨어져 있어요.|거리나 시간의 간격을 apart 앞에 둬요.|ten minutes apart 10분 간격으로
 instead|We missed the train, so we took a bus instead.|기차를 놓쳐서 대신 버스를 탔어요.|무엇을 대신하는지 말할 때는 instead of를 쓰고 뒤에 명사나 동명사를 붙여요.|instead of driving 운전하는 대신
 else|Is there anything else I can do for you?|그 밖에 더 도와드릴 게 있을까요?|anything이나 someone 같은 말 뒤에 붙여 다른 대상을 나타내요.|who else 또 누가
 probably|I'll probably be a little late.|아마 조금 늦을 것 같아요.|will 같은 조동사 뒤에 자주 와요.|probably not 아마 아닐 거예요
-especially|I love fresh fruit, especially peaches.|저는 신선한 과일을 좋아해요. 특히 복숭아요.|여럿 중에서 하나를 강조할 때 써요.
+especially|I love fresh fruit, especially peaches.|저는 신선한 과일을 좋아하는데, 특히 복숭아를 좋아해요.|여럿 중에서 하나를 강조할 때 써요.
 regularly|Do you exercise regularly?|규칙적으로 운동하세요?|일정한 간격으로 반복하는 습관을 나타내요.
 mostly|I mostly work from home.|저는 주로 집에서 일해요.|대부분의 경우가 그렇다고 말할 때 써요.
 generally|The buses here are generally on time.|이곳 버스는 대체로 제시간에 와요.|전반적인 경향을 소개할 때 문장 첫머리에도 써요.|generally speaking 일반적으로 말하면
@@ -19,9 +19,9 @@ recently|Have you seen Mia recently?|최근에 미아를 본 적 있어요?|최�
 immediately|He answered my message immediately.|그는 제 메시지에 바로 답했어요.|기다리는 시간 없이 바로 이어지는 동작이에요.|right away 곧바로
 hardly|I can hardly hear you.|말소리가 거의 안 들려요.|hardly 안에 이미 부정의 의미가 있어요. ‘열심히’라는 뜻의 hard와 구별해요.|hardly ever 거의 한 번도 안
 suddenly|The lights suddenly went out.|불이 갑자기 꺼졌어요.
-completely|I completely forgot about the appointment.|약속을 완전히 잊고 있었어요.|동사를 강조할 때 그 앞에 자주 와요.|completely different 완전히 다른
+completely|I completely forgot about the appointment.|예약한 걸 깜빡 잊었어요.|동사를 강조할 때 그 앞에 자주 와요.|completely different 완전히 다른
 nearly|It took nearly an hour.|한 시간 가까이 걸렸어요.|시간이나 수량에 조금 못 미친다는 뜻으로 써요.|nearly ready 거의 준비된
-differently|We see things differently.|우리는 생각이 달라요.|무언가를 하는 방식이 서로 다를 때 써요.
+differently|We see things differently.|우리는 사물을 보는 시각이 달라요.|무언가를 하는 방식이 서로 다를 때 써요.
 correctly|Did I pronounce your name correctly?|제가 이름을 제대로 발음했나요?|옳은 방법으로 했는지를 나타내요.
 quietly|Please close the door quietly.|문을 조용히 닫아 주세요.
 loudly|They laughed so loudly that I woke up.|그들이 너무 크게 웃어서 잠이 깼어요.|소리가 크다는 뜻의 loud에서 온 부사예요.

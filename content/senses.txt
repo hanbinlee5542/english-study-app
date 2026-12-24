@@ -70,7 +70,7 @@ race|3|사회|명사|인종|사회와 다양성|We had a discussion about race a
 state|2|여행/사회|명사|주/행정 구역|미국 지도|Which state do you live in?|어느 주에 살아요?
 state|3|일상/건강|명사|상태/상황|보존이나 건강|The old books are in a poor state.|오래된 책들의 상태가 나빠요.
 state|4|직장/학교|동사|명시하다/진술하다/말하다|사유를 밝힐 때|Please state your reason clearly.|이유를 명확히 밝혀 주세요.
-case|2|일상/기술|명사|케이스/보호용 덮개/상자|물건을 보관할 때|I need a case for my phone.|휴대폰 케이스가 필요해요.
+case|2|일상/기술|명사|케이스/보호용 덮개/상자/보호 케이스/보호용 케이스|물건을 보관할 때|I need a case for my phone.|휴대폰 케이스가 필요해요.
 case|3|사회|명사|사건/소송|법원에서|Who is the judge in this case?|이 사건의 판사는 누구인가요?
 case|3|일상|명사|경우/상황|조건에 따라 정할 때|In that case, I'll wait.|그런 경우라면 기다릴게요.
 miss|1|감정/일상|동사|그리워하다/보고 싶다|가족과 떨어져 지낼 때|I miss my family.|가족이 보고 싶어요.
@@ -806,7 +806,7 @@ plant|2|자연|동사|심다/재배하다|정원 가꾸기|Let's plant some flow
 wave|2|자연|명사|파도/물결|바닷가|A wave knocked me over.|파도에 맞아 넘어졌어요.
 wave|3|자연|동사|흔들다/손을 흔들다/손을 흔들어 인사하다|작별 인사|Wave to Grandma!|할머니께 손을 흔들어 봐!
 damage|2|자연|명사|손상/피해/파손/손해|폭풍이 지난 뒤|The storm caused serious damage.|폭풍이 심각한 피해를 남겼어요.
-damage|2|자연|동사|손상시키다/망가뜨리다/해치다/파손하다|물에 젖은 전자 기기|Water can damage the camera.|물이 카메라를 손상시킬 수 있어요.
+damage|2|자연|동사|손상시키다/망가뜨리다/해치다/파손하다/손상하다/훼손하다/피해를 주다|물에 젖은 전자 기기|Water can damage the camera.|물이 카메라를 손상시킬 수 있어요.
 harvest|3|자연|명사|수확/추수/수확기|가을 농사|Farmers are busy during the harvest.|추수철에는 농민들이 바빠요.
 harvest|3|자연|동사|수확하다/거두다/따다|익은 작물을 거둘 때|We harvest apples in September.|우리는 9월에 사과를 수확해요.
 bark|3|자연|명사|나무껍질/껍질/수피|나무의 겉면|This tree has smooth bark.|이 나무는 껍질이 매끈해요.
@@ -817,7 +817,7 @@ attack|3|자연/사회|동사|공격하다/공세를 펼치다|스포츠의 전�
 attack|3|사회|명사|공격/공세|경기 중 앞쪽 움직임|The team launched a quick attack.|팀이 빠르게 공격을 시작했어요.
 volunteer|2|사회|명사|자원봉사자/봉사자|도움을 주는 사람|A volunteer showed us the way.|자원봉사자가 길을 알려 줬어요.
 volunteer|3|사회|동사|자원하다/봉사하다/자원봉사하다|스스로 나서서 돕는 활동|I volunteer at the library on Saturdays.|토요일마다 도서관에서 자원봉사를 해요.
-welcome|2|사회|형용사|환영받는/환영하는/환영받다/환영받는 사람|누구나 참여할 수 있는 모임|Everyone is welcome here.|이곳에서는 누구나 환영받아요.
+welcome|2|사회|형용사|환영받는/환영받다/반가운|누구나 참여할 수 있는 모임|Everyone is welcome here.|이곳에서는 누구나 환영받아요.
 welcome|3|사회|동사|환영하다/반기다/맞이하다|새로 온 사람과 인사|Let's welcome our new teammate.|새 팀원을 환영해요.
 vote|3|사회|명사|투표/표결|의견을 결정하는 절차|Let's take a vote.|투표로 정해요.
 vote|3|사회|동사|투표하다/표를 던지다|선거 참여|Where can I vote?|어디에서 투표할 수 있나요?

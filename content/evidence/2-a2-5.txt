@@ -1,0 +1,307 @@
+base-globe|지구본|-0X-YmO0Vcg8KG0e
+base-pollution|오염|QZDxGcKw5f_qZWIv
+base-litter|쓰레기|QAzkE-Evy5RJV66W
+base-recycling|재활용|njBhzXmseza8asw-
+base-bin|쓰레기통|Sokuh32zRMST8HI5
+base-bin|수납함|haOS5Eezjhx-fcHx
+base-garbage|쓰레기|F5S-oGyL841xKyEz
+base-noise|소음|8PCXJpt80kGh1RKh
+base-danger|위험|LthyHNvJXGtFn_pf
+base-damage|손상|r7ErLSYtorSUVaa0
+base-damage|손상시키다|NnWM_6WMq1j9iSys
+base-earthquake|지진|fzm0Qs1xiGwxgRH_
+base-flood|홍수|yxRk_EtYIg1Y9Wg-
+base-firefighter|소방관|TxKrBHCiJoUHw6hU
+base-chilly|쌀쌀한|AyFayq9ftynik16D
+base-freezing|몹시 추운|Pg6KLwDjRfaKuMjk
+base-foggy|안개가 낀|OhIJBYIebIBSMKpb
+base-stormy|폭풍우가 치는|WM9h-FluPq0h0kXH
+base-flat|평평한|Zd9vj8ZJZyrW2c5Z
+base-flat|바람이 빠진|5it522kcKzdWFEtg
+base-noisy|시끄러운|IWT0eb7LDR6jO_0Y
+base-shine|빛나다|97x-dVXwCIqbumwN
+base-shine|비추다|VAXuNnPR1b0xDdJd
+base-blow|불다|bFElw5YbY2ZtdNYi
+base-dig|파다|_iS69fsGNSZGKONT
+base-hunt|사냥하다|WlFEWr8khnAt9-1t
+base-kill|죽이다|DZiQCeSMchEoHArL
+base-rise|오르다|e9SbaQygCrRfgXA8
+base-rise|뜨다|BZfZkTNFKr23u1x_
+base-set|지다|wvMLij61a3JKiRY2
+base-set|맞추다|UFXyZ_nad58h_WKo
+base-set|정하다|0MRTJEE5vnX0xJD7
+base-flow|흐르다|M5poaHX5y7MNv75t
+base-recycle|재활용하다|YnoqLuGgP_wzPHC9
+base-pollute|오염시키다|rTzBZJgdKHjTO0th
+base-destroy|파괴하다|0Aa2OG3KHuHqpWu7
+base-iron|다리미|sXHaMSo1IWAjbLop
+base-iron|다림질하다|ScWmPng22-jCLkkB
+base-web|웹|rdt8y__OzOqZD8bX
+base-living|생계|EEy1kQCrGX89CnsO
+base-society|사회|Fp_6uFZZ7e9L16Gs
+base-community|지역 사회|BwQVXDDPEJWOCaw4
+base-celebration|기념행사|7vs4cCZYA6H3jkuo
+base-parade|퍼레이드|LRMCrdaNYBr3BDNd
+base-cinema|영화관|cCV1D7Xlvq3iypDM
+base-association|협회|QMlJpG_5PpT2LEYc
+base-crowd|군중|ia4ucI46r8TU2ooX
+base-volunteer|자원봉사자|jweuuF_EjlWzkGho
+base-childhood|어린 시절|6YpzPt8sp9_7gDcw
+base-century|세기|Kn4CSL2_PtyI248T
+base-difference|차이|cmnoQDlSxIP_XZwj
+base-state|주|Y1SYAE2h3zI2TvK1
+base-nation|국가|iPFEBTwwl5B2wDXq
+base-government|정부|3HFuYSH7DBUNuccQ
+base-law|법|usxKirmRG5SsiE2K
+base-war|전쟁|VRYBfrCH0zVEfxPX
+base-army|군대|GXgwfkMUP94PxUff
+base-soldier|군인|Z_czyNLrKM8YN2K3
+base-crime|범죄|poF5WFmOa181DISF
+base-thief|도둑|zCNfPgwtNHR37e01
+base-prison|교도소|NOYY_ud74G_ybZSc
+base-population|인구|HjZlI6jhgCTMYwlO
+base-reporter|기자|ZGRdBWQ77hfwIfNI
+base-ad|광고|IwqMs1n_-CfF1a-E
+base-national|국가의|4Un6Dm3_56VTwodD
+base-national|전국적인|WgZMT9wHxfA7kwRr
+base-ordinary|평범한|quIJLIdI5pxwj0xg
+base-impossible|불가능한|OPemg_m_8tGy-IJM
+base-homeless|집이 없는|EVt-VeBBMf-yQ7zW
+base-welcome|환영받는|Pyg-bmqAJRHcmNZD
+base-captain|주장|yTS3EZXGjLqLPvem
+base-case|케이스|rYKNYXunjbDK6UGx
+base-announcement|안내 방송|0hkJKKhpwHHr00PZ
+base-lot|부지|QQ5l5LANYSbMOXTi
+base-mop|물걸레로 닦다|seTVXOLPoFNlcPsb
+base-abroad|해외에서|3Pfc6VV7HyPUqD9F
+base-everywhere|모든 곳에|kYmS3WWKahJrOhlO
+base-somewhere|어딘가에|gUiZeAkiFYnBO3h1
+base-anywhere|어디든|o4eOXXWfHyBQ30y0
+base-anywhere|어딘가에|KU7KyS-wxCWmsV5_
+base-anywhere|아무 데도|unmS-OVwmW3wNM8v
+base-nowhere|아무 데도|-ym8DNgssFZif4Kw
+base-downstairs|아래층으로|MOVvOmSTx-e-aYN9
+base-upstairs|위층으로|mK5U-KiNYVpgvkgW
+base-indoors|실내에서|OzmzqM68lTDHb3Jp
+base-outdoors|야외에서|EU1lQ3g1wDGv6YUE
+base-ahead|앞으로|r7uWpWuViI4eVRvr
+base-ahead|미리|CjjtdmXfmvvdUv3d
+base-forward|앞으로|o1qIRaQe5O5QcTKs
+base-backward|뒤로|LW34vAo4ps5fTD3O
+base-apart|떨어져|g82Hznr_o1nJ43jd
+base-instead|대신에|7MUg2z0a7nJrQyNq
+base-else|그 밖에|FTtFliHZoV6HRMqd
+base-anyway|어쨌든|kE6vrmcJQw7XV5_E
+base-anyway|그래도|lAJBooNHhQGYD89m
+base-actually|사실은|hL3vmoGX7zWUOjAh
+base-actually|실제로|h6j6G_7iBtIDjQpx
+base-certainly|확실히|Zf4a4j8O7q06edrZ
+base-certainly|물론|47W414V4_vx7t97i
+base-probably|아마도|xZvUkdQZkTJF4vPU
+base-possibly|어쩌면|ZbSV-DCkr4Dsye6j
+base-exactly|정확히|qZLwaEtI0RS99wBD
+base-exactly|바로|5tv29jqZNVZFE469
+base-especially|특히|Kb33QGq-Ocx9-vwk
+base-normally|보통|MdACK6Vic1cSHDBM
+base-regularly|규칙적으로|-VQcjZroDC2oRDRP
+base-mostly|주로|90IVCFLntJWArdiu
+base-generally|일반적으로|_IlRZEkHzM_AL1no
+base-recently|최근에|5U6Te1eSRGOeexJp
+base-immediately|즉시|VIOFT5ippM6SnBY6
+base-ever|언젠가|aKYwdEvEispMJTus
+base-ever|한 번이라도|ajkB84EkGbGyeRRj
+base-hardly|거의 안|QMr0fGq2agl8_Ulh
+base-suddenly|갑자기|G-sBaVcn1NyBBxKV
+base-completely|완전히|o_BHXQpxTa9gLHTn
+base-nearly|거의|CWO8YvlWDrZnjRDt
+base-rather|다소|7rxgQXYpa941oyeR
+base-rather|차라리|-LqVW-gI6W3h9R-w
+base-directly|곧장|yH07BHowz-ROCSMn
+base-directly|직접|Y_eu4Jkx_twTBWpX
+base-differently|다르게|reZ5Xhje_nqDnB84
+base-correctly|정확하게|JkBSQioo2tz6uR9e
+base-clearly|분명하게|N1e37YLv7WI-vIcu
+base-simply|간단히|EJDPm4msQ4iAqMRj
+base-simply|단지|6B8YAptk6GSRGQ-i
+base-quietly|조용히|P7qWSbBIZw4JHb6L
+base-loudly|큰 소리로|daA_yn4J2aP_WSvY
+base-happily|행복하게|JGVdY5kJfht7ulec
+base-sadly|슬프게|K5fL4bXehODBpOEn
+base-sadly|안타깝게도|UCgvIj0Hkayh1JcF
+base-luckily|다행히|OSUJ7EEZzDuR-NNu
+base-unfortunately|불행하게도|WvpweKQ0UDudjiyt
+base-frequently|자주|2Lc65d_IfP6K2cn1
+base-rarely|드물게|tXJE8TzGHLWlH2hv
+base-altogether|모두 합쳐|MgamflkOA5haIk_i
+base-bathe|목욕하다|Vc5w-jhjrcE5LHI4
+base-clap|박수 치다|Ye1LOY_vmoMjXlNe
+base-contain|포함하다|NDEtxEbybeSz0QTN
+base-hurry|서두르다|OEh5Q-8YAHwErUNN
+base-frame|틀|2Gt9pNqUgte2UCZC
+base-frame|액자|In309_WEd_9s1ySZ
+base-hook|걸이|SROKbGhONXILVwpV
+base-hook|갈고리|LEufiqDOz1G5xKHH
+base-cushion|쿠션|bfKIp3nw0rYVYcT1
+base-mat|깔개|y-l5WmRsJCBrHNk3
+base-cloth|천|qQrHkoOgYcftCRhU
+base-rag|걸레|SlZd0sns7HFiugMu
+base-sponge|스펀지|EpB0uxlPlLiJG8WU
+base-bucket|양동이|tS1TqnnLyMu8HgI6
+base-ladder|사다리|NsShqousMeJ8elE3
+base-needle|바늘|wHZRP7Jw1kb9uHTg
+base-thread|실|MnKzDp-_prtQfI0K
+base-pin|핀|sOwFxlRa34nka1l0
+base-pin|비밀번호|evNuLXZwlcrdLnD6
+base-hanger|옷걸이|dkBW6P2uL029BqZd
+base-wardrobe|옷장|QP1TCLxEMa1-Qo0n
+base-doorway|출입구|aoVVwBwJAiPZphyl
+base-staircase|계단|oKL9KzDSGw2a4o2z
+base-porch|현관|zhrlxeXsBhf_h6RA
+base-patio|야외 테라스|0sCfXBr7YILuJofw
+base-brick|벽돌|INyGOfi4QF0Q0Jah
+base-pipe|관|RzSXIQ6QoJI3STbh
+base-plug|플러그|4XKljWI24Fu_2d2C
+base-plug|꽂다|TzyBLzgiu0KIsOcN
+base-switch|스위치|41U3w6v15qiLosJT
+base-switch|바꾸다|6vGfKOC2cXHWklUQ
+base-lightbulb|전구|3n0OAGdvY71N_em9
+base-bulb|전구|bCpBEQqB2LgeWOkc
+base-socket|콘센트|cihojev-Ceu4-ZU2
+base-wire|전선|OFpnBEDWe-SFlaku
+base-wire|철사|_eKSTHeQBTSsnDAP
+base-candle|양초|EhKbbSsZ7P8_Z69p
+base-flashlight|손전등|Bf8m1ZkwXlespoVl
+base-heater|난방기|lfZNPnoAatnpmU_2
+base-envelope|봉투|mAy503TH2F4woKRM
+base-stamp|우표|QuReXUbmlofZTAj9
+base-stamp|도장|JkRPajHn8t9H1vUc
+base-mail|우편|S4HRuhivGD40kGog
+base-mail|부치다|hH9PLGTW6qf7Ys7O
+base-mailbox|우편함|hVvgNPuyibdNk7h_
+base-parcel|소포|SwfSvf4lLUFXnLmS
+base-journal|일지|VcyqLWYLtVdQh4A3
+base-mess|엉망|oz0vJ3yYc_fbijnT
+base-vacuum|진공|UefjhXI9x8FZSJev
+base-vacuum|진공청소기|BimblnN8K8sR-FEI
+base-vacuum|진공청소기로 청소하다|KyY9N5Htz_0ML3d2
+base-dishwasher|식기세척기|9EfH_pm0i1L_debL
+base-toaster|토스터|eIm_pSV6faSm7v16
+base-teaspoon|찻숟가락|WfjXNl7tn126uA6h
+base-tablespoon|큰술|Kv0D9tAZxymlM9LU
+base-vase|꽃병|SoiAHKMTJ152G75Y
+base-pocket|주머니|CdpkDR1nN9sG8Uxn
+base-underwear|속옷|Jv4Fcy11F5n2yqRG
+base-pajamas|잠옷|e-b0nMuNymjFrLUh
+base-swimsuit|수영복|f99IkG78lfeUMdqY
+base-eyeglasses|안경|WVVME_bTn6Tpw2kZ
+base-handbag|핸드백|pbDf4fvJSUyObfIv
+base-fold|접다|ej-9ywF1d0VPP0WN
+base-hang|걸다|y6wlNBaUU0S-0xO_
+base-hang|걸려 있다|a7-mmD-km36tW6Fl
+base-unlock|열쇠로 열다|x7GGh2eaZVXVPy4Z
+base-untie|풀다|LkL8sG8PMYLcMO57
+base-sew|바느질하다|T62C2n8n0OmwGKJY
+base-knit|뜨개질하다|u9rWi8_zcw9XSOze
+base-wipe|닦다|cjg0KdxjIchEgNpu
+base-sweep|쓸다|pE_PO7F9QtbBQuK1
+base-sort|분류하다|BgP_oxavPVmG2KCT
+base-sort|종류|FF22cT-wqZjcCIfC
+base-tidy|정리하다|f07bvFc_9Goa4erw
+base-tidy|깔끔한|rFtXA26LYGCSt5yf
+base-spill|쏟다|BLIA4L761q4RGomx
+base-shut|닫다|e68vJa6uAbdcOVAD
+base-shut|닫힌|o-RE_quluwBgGI7w
+base-greet|인사하다|iVF6J6KWZPpqs_QP
+base-joyful|기쁨에 찬|0WyfdGAlaIOqcYqw
+base-gloomy|우울한|0qwFE3yGvbcX0LNr
+base-gloomy|어둑한|3F1JzhGspLImKzQg
+base-thrilled|아주 신이 난|ppJNOxhBDV-f7Oxa
+base-insecure|자신이 없는|P_b2a-WO0xF8QKe_
+base-courageous|용기 있는|GVwdWhrqhhrCJI3G
+base-impolite|예의 없는|W8eJYF6aBYf4ulXb
+base-caring|자상한|_yhl_6SZrl3d356p
+base-truthful|정직한|eZY_S-fsVOZ-azfg
+base-dishonest|정직하지 않은|VsjZJfKP9mAgBX_d
+base-wise|현명한|7IRRmjUl-TGUyvlJ
+base-foolish|어리석은|fQ-jufYRZr0ScKyT
+base-hardworking|부지런한|OmEINH1bdGM1kUBp
+base-mad|화가 난|PcXyHDar5_Xdb09q
+base-astonished|깜짝 놀란|5AwRzwmWudKNaEX0
+base-puzzled|어리둥절한|EDrOAb_Scbu-GVo7
+base-costly|비용이 많이 드는|SrLkFLBAC16RfXVj
+base-inexpensive|저렴한|toAk1HEH70v8sDoF
+base-fake|가짜의|H20LpKSp1qSthx8V
+base-unimportant|중요하지 않은|WnxUUGRCeSnT1zIK
+base-incorrect|틀린|SP4yk8vr6w39EBy8
+base-alike|비슷한|iytMPuBIiBiZMeXU
+base-unclear|분명하지 않은|PtRXJQlagPeVzFg3
+base-closed|닫힌|4fxqhiAzef0a58o2
+base-seldom|좀처럼 ~않는|d1p_rLwA1ikp6aWJ
+base-occasionally|가끔|pN7o6UGmGBefTLwv
+base-truly|정말로|VbFScWcA8FiaY0jd
+base-eventually|결국|WZ_M0ZQWM6FNVjBs
+base-rapidly|빠르게|NIZx2bntDxQAZ9aU
+base-particularly|특히|KHo8YmxDlAsBrYlD
+base-shrink|줄어들다|LIzYOoINKFFswyou
+base-lower|낮추다|F3Xat6JAK1nZY5W2
+base-pause|잠깐 멈추다|9TmdBhSRauhKgvu1
+base-pause|잠깐의 멈춤|tq2Db-e3dqAX90kG
+base-dislike|싫어하다|xkhrBcBBdFF0RH5v
+base-attempt|시도하다|aOC_1bZRzwsksLR1
+base-attempt|시도|8DoIxM9W78xYUlnP
+base-spoil|망치다|bH0cK3syAZV4N9-K
+base-spoil|상하다|w9iMKZG_hfsk4FRr
+base-stroll|산책하다|M-4zwCeY4-qVV1S-
+base-leap|뛰어오르다|R-kydMU25nMM3pkj
+base-yell|소리치다|THfjVFdj3eWPt6_u
+base-rush|서두르다|Hm5IU-NmjZHlnksP
+base-rush|서두름|OY01wQBf7ziAbxdY
+base-toss|가볍게 던지다|mHj699H-HPMoE0zF
+base-uncover|덮개를 벗기다|LLufvgHOOQ21WKuP
+base-stick|붙이다|7H_A4kViVAZcjPya
+base-stick|막대기|P3z5hZ7r3QT24Fox
+base-creep|살금살금 움직이다|v2rnrYYQk3-zHdfO
+base-grind|갈다|8_7FBPBuZyQDQ-ji
+base-kneel|무릎을 꿇다|zqKKFn52rrimdPZ5
+base-stink|악취가 나다|eb1r9ykUACKXBzIA
+base-misunderstand|오해하다|NoXlfauafg_G5OPO
+base-rename|이름을 바꾸다|2Miy9XnnUOS5TJKB
+base-paste|붙여 넣다|ERz8AeJ4KjfKwwvT
+base-paste|반죽|GVw3NWIBHyxxLCdR
+base-mute|음소거하다|WMPOQ6vaWIwzzBeq
+base-mute|음소거|wp576lUhVDooi30Y
+base-bookmark|책갈피에 추가하다|_Ih0e7FrbRIfjKZY
+base-bookmark|책갈피|S7Mx4evGts0HshIw
+base-sync|동기화하다|JUFHbJiFLkQB2KKm
+base-floss|치실을 사용하다|TAsmDOjWZju4a1H3
+base-floss|치실|0BvUGfXL5yFClGsY
+base-meditate|명상하다|YTNVcGqVkgQOVx2o
+base-loaf|빵 한 덩이|PQWfpxrtlNVDjM38
+base-decaf|디카페인 커피|26n3W_We1OlmRnqp
+base-brew|우려낸 음료|_ley-iLO5Eqaa3Vk
+base-punch|과일 펀치|kichj3CvClxq0l5p
+base-pepperoni|페퍼로니|nroI_RJ5iKeX9U_T
+base-hummus|후무스|nC0u4naNT1P-68K5
+base-pita|피타 빵|1MWZLLKdiZG027UM
+base-platter|큰 접시|W9mDFWlcL9tYHU55
+base-platter|모둠 요리|_pTRjCf0pIC75wdy
+base-tart|타르트|rS7o_gyePL8toKKD
+base-scoop|한 스쿱|J5RN4GSzNXqTcvty
+base-scoop|뜨다|8oLwp2vog3yVNa3U
+base-sampler|모둠 시식 세트|TW81Zk28xsMyCFK-
+base-parfait|파르페|LoSUozqUFM6bajYS
+base-cranberry|크랜베리|9Ihk8QC1xfJbw3Xa
+base-mac|마카로니|4IvJ9QoebSvxcHpj
+base-herbal|허브의|ijBmDflJMg3JWspk
+base-frothy|거품이 이는|z8wUjosdM_idri4j
+base-sparkling|탄산이 든|TyDxzCCRZn33hQgC
+base-pickup|픽업|PE7oQjbl44G6CtTV
+base-pickup|수거|gY7Y6tCY_823p_ho
+base-confirmation|확인|PPkN6kn_2QdttXOx
+base-confirmation|확인서|Fh8R9LOG8_OIVPT8
+base-carry-on|기내 반입 수하물|V-T4UA6-notuGsYs
+base-rail|철도|9j-8xyouAU0h2D6q
+base-rail|난간|N5M-tI_0VM2XCQTl
+base-sleeper|침대칸|X-JbkPqJ5HvnUj-q
+base-spot|장소|ePhUH8ZYyz1P3YZ5
+base-spot|얼룩|6MeEVfpP8WHpCPib

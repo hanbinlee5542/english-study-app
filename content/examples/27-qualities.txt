@@ -1,14 +1,14 @@
-joyful|It was a joyful day for our family.|우리 가족에게는 기쁨이 가득한 하루였어요.|기쁨을 뜻하는 joy에 -ful이 붙었어요.
+joyful|It was a joyful day for our family.|우리 가족에게 기쁨이 가득한 하루였어요.|기쁨을 뜻하는 joy에 -ful이 붙었어요.
 thrilled|I'm thrilled to be here.|여기 오게 돼서 정말 기뻐요.|매우 반갑거나 신나는 일을 말할 때 뒤에 to와 동사를 이을 수 있어요.|thrilled to meet you 만나서 정말 기쁜
-courageous|It was courageous of you to speak up.|의견을 낸 건 정말 용기 있는 일이었어요.|of 뒤에는 용기 있게 행동한 사람을 써요.
+courageous|It was courageous of you to speak up.|의견을 낸 건 정말 용기 있는 행동이었어요.|of 뒤에는 용기 있게 행동한 사람을 써요.
 impolite|Is it impolite to ask about age?|나이를 물어보는 건 실례인가요?|polite 앞에 im-을 붙여 반대 뜻을 만들어요.|an impolite question 무례한 질문
-caring|We were lucky to have such a caring teacher.|그렇게 자상한 선생님을 만나서 우리는 운이 좋았어요.
+caring|We were lucky to have such a caring teacher.|우리는 그렇게 자상한 선생님을 만나서 운이 좋았어요.
 truthful|Please give me a truthful answer.|솔직하게 대답해 주세요.|truth에 -ful을 붙인 말로 사람과 말 모두에 쓸 수 있어요.
 dishonest|It was dishonest of me to hide the truth.|제가 사실을 숨긴 건 정직하지 못한 행동이었어요.|honest와 마찬가지로 h는 소리 내지 않아요.
 wise|Saving some money now would be wise.|지금 돈을 좀 모아 두는 게 현명하겠어요.|경험에 비춰 좋은 판단이라고 생각할 때 써요.|a wise choice 현명한 선택
 foolish|It was foolish of me to ignore your advice.|내가 어리석게도 네 조언을 무시했어.
 hardworking|She's one of our most hardworking students.|그 학생은 우리 학생들 중에서도 손꼽히게 부지런해요.|동작으로 바꿔 말하면 work hard예요.|She works hard. 그 학생은 열심히 공부해요.
-astonished|We were astonished by the size of the ship.|배가 너무 커서 우리는 깜짝 놀랐어요.|놀라게 한 대상 앞에 by나 at을 쓸 수 있어요.
+astonished|We were astonished by the size of the ship.|우리는 배의 크기를 보고 깜짝 놀랐어요.|놀라게 한 대상 앞에 by나 at을 쓸 수 있어요.
 puzzled|He looked puzzled when I mentioned the letter.|편지 이야기를 꺼내자 그는 어리둥절한 표정을 지었어요.|이해되지 않아서 혼란스러운 상태를 나타내요.
 costly|Replacing the whole floor would be costly.|바닥 전체를 교체하려면 돈이 많이 들 거예요.|돈뿐만 아니라 큰 손해를 초래할 때도 써요.|a costly mistake 대가가 큰 실수
 inexpensive|We found an inexpensive hotel near the station.|역 근처에 있는 저렴한 호텔을 찾았어요.|가격이 낮다는 점을 중립적으로 표현할 때 유용해요.
@@ -21,5 +21,5 @@ seldom|We seldom see each other these days.|요즘 우리는 좀처럼 만나지
 occasionally|We occasionally have lunch together.|우리는 가끔 같이 점심을 먹어요.|가끔 일어나는 일을 말할 때 문장 첫머리에도 놓을 수 있어요.
 truly|I'm truly sorry for being late.|늦어서 진심으로 죄송해요.|true에서 끝의 e가 빠져 truly가 돼요.
 eventually|After several tries, the car eventually started.|몇 번 시도한 끝에 마침내 자동차 시동이 걸렸어요.|시간이 흐르거나 여러 단계를 거친 뒤의 결과를 나타내요.
-rapidly|The town is growing rapidly.|그 도시는 빠르게 성장하고 있어요.|변화나 증가 속도가 빠르다는 뜻으로 자주 써요.
+rapidly|The town is growing rapidly.|그 마을은 빠르게 커지고 있어요.|변화나 증가 속도가 빠르다는 뜻으로 자주 써요.
 particularly|I particularly enjoyed the last song.|저는 특히 마지막 노래가 좋았어요.|여러 가지 중 특정한 하나를 강조해요.

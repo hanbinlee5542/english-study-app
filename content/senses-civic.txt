@@ -73,7 +73,7 @@ authority|3|사회/직장|명사|권한/권위|일을 승인할 수 있는 힘|W
 authority|3|사회|명사|당국/관계 당국/당국자|공공 업무를 맡아 관리하는 기관|The local authority closed the bridge for repairs.|지방 당국은 보수를 위해 다리를 폐쇄했어요.
 captain|3|사회|명사|대위/육군 대위|육군에서 중위보다 높은 계급|My uncle was a captain in the army.|삼촌은 육군 대위였어요.
 captain|3|여행/직장|명사|선장/배의 선장|배의 운항을 책임지는 사람|The captain welcomed the passengers aboard the ship.|선장이 배에 오르는 승객들을 환영했어요.
-captain|2|취미/학교|명사|주장/팀의 주장|선수들을 대표해 앞장서는 사람|Our team captain scored the winning goal.|우리 팀 주장이 결승골을 넣었어요.
+captain|2|취미/학교|명사|주장/팀의 주장/팀 주장|선수들을 대표해 앞장서는 사람|Our team captain scored the winning goal.|우리 팀 주장이 결승골을 넣었어요.
 captain|3|여행/직장|명사|기장/비행기 기장|여객기를 책임지는 조종사|The captain announced our flight time.|기장이 비행시간을 안내했어요.
 guard|3|직장/사회|명사|경비원/경비/보안 요원|건물 출입을 관리하는 사람|The security guard helped me find the right entrance.|경비원이 제가 맞는 입구를 찾도록 도와줬어요.
 guard|3|사회/일상|동사|지키다/경비하다/보호하다|누가 들어오지 않도록 입구를 살피는 행동|Two officers guard the entrance.|경찰관 두 명이 입구를 지켜요.

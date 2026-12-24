@@ -5,7 +5,7 @@ base-my-keys-are-on-the-table||Y9kDW1lu75FQF-mt
 base-i-stayed-home-because-it-rained||t6OBZiH_wQ-EnJNd
 base-i-m-hungry-but-dinner-isn-t-ready||XCz4_fmwLKL2xjVW
 base-i-sing-when-i-m-happy||eWYHBliu9pYR3JS8
-base-i-get-up-at-seven-eat-breakfast-with-my-family-and-walk-to-school-with-my-brother||HTBxSSSDB5uROvYa
+base-i-get-up-at-seven-eat-breakfast-with-my-family-and-walk-to-school-with-my-brother||5moTUZOBuGoA2czP
 base-we-have-some-bread-and-milk-but-we-need-to-buy-eggs-for-breakfast-tomorrow||hvacu6x8AWS3lIYz
 base-when-i-get-home-from-school-i-put-my-bag-in-my-room-and-help-my-dad-make-dinner-before-we-all-sit-down-to-eat||r1b_C2nunY3t9tQx
 phrase:would-you-like|~하시겠어요|NG_PynwMlIWdnWG6
@@ -29,7 +29,7 @@ phrase:turn-on|켜다|eJ_kfUX3cYMLnHWo
 phrase:turn-off|끄다|4OjQUCCc86Lh-U2L
 phrase:post-office|우체국|CR6K5NYEaHMG5n4N
 phrase:each-other|서로|L9pp_zt644aXjflf
-phrase:get-up|일어나다|FEQrY7fTSZ032evG
+phrase:get-up|일어나다|sAIx-PXLmYajXrrf
 phrase:wake-up|잠에서 깨다|EthbwpNl2g3G_4Pp
 phrase:hot-chocolate|핫초코|4awj_6ZfitO0EgmX
 phrase:there-is|~이 있다|OF2qcUnR8m1SRt1P

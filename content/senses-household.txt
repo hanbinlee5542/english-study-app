@@ -1,42 +1,42 @@
-frame|2|일상|명사|틀/골조/테두리|창문을 둘러싸는 단단한 부분|The window frame needs a new coat of paint.|창틀에 페인트를 새로 칠해야 해요.
-frame|2|일상/취미|명사|액자/사진틀|사진을 벽에 걸기 위해 준비한 물건|I put our wedding photo in a frame.|우리 결혼사진을 액자에 넣었어요.
+frame|2|일상|명사|틀/골조/테두리/창틀/프레임|창문을 둘러싸는 단단한 부분|The window frame needs a new coat of paint.|창틀에 페인트를 새로 칠해야 해요.
+frame|2|일상/취미|명사|액자/사진틀/사진 액자|사진을 벽에 걸기 위해 준비한 물건|I put our wedding photo in a frame.|우리 결혼사진을 액자에 넣었어요.
 frame|3|기술/취미|명사|프레임/영상의 한 장면|동영상 화면을 구성하는 한 장|We watched the video frame by frame.|우리는 영상을 한 프레임씩 봤어요.
 frame|4|직장/학교|동사|표현하다/구성하다/틀을 잡다|질문을 어떤 식으로 할지 정할 때|How should I frame the question?|질문을 어떻게 표현하는 게 좋을까요?
-hook|2|일상|명사|걸이/고리|옷을 벽에 걸어 둘 때 쓰는 물건|Hang your coat on the hook by the door.|문 옆 걸이에 외투를 걸어 두세요.
-hook|2|취미|명사|갈고리/낚싯바늘|물고기를 잡는 도구의 끝부분|The fish got off the hook.|물고기가 낚싯바늘에서 빠져나갔어요.
+hook|2|일상|명사|걸이/고리/옷걸이 고리|옷을 벽에 걸어 둘 때 쓰는 물건|Hang your coat on the hook by the door.|문 옆 걸이에 외투를 걸어 두세요.
+hook|2|취미|명사|갈고리/낚싯바늘/낚시 바늘|물고기를 잡는 도구의 끝부분|The fish got off the hook.|물고기가 낚싯바늘에서 빠져나갔어요.
 hook|3|일상|동사|걸다/걸어 잠그다/고리로 걸다|가방끈을 의자에 걸쳐 둘 때|She hooked her bag over the back of the chair.|그녀는 가방을 의자 등받이에 걸었어요.
-thread|2|일상|명사|실/바느질용 실|천을 꿰맬 때 바늘과 함께 쓰는 물건|Do you have a needle and some black thread?|바늘과 검은 실 좀 있나요?
+thread|2|일상|명사|실/바느질용 실/바느질 실|천을 꿰맬 때 바늘과 함께 쓰는 물건|Do you have a needle and some black thread?|바늘과 검은 실 좀 있나요?
 thread|3|기술/직장|명사|글타래/대화 묶음/스레드|온라인에서 여러 답글이 이어지는 자리|I posted my reply in the wrong thread.|다른 글타래에 답글을 달았어요.
 thread|3|일상|동사|실을 꿰다/꿰다|바늘귀에 가느다란 줄을 넣을 때|Can you thread this needle for me?|이 바늘에 실 좀 꿰어 줄래요?
-wardrobe|2|일상|명사|옷장/장롱|방에서 셔츠를 걸어 두는 가구|Your shirts are in the wardrobe.|네 셔츠는 옷장 안에 있어.
+wardrobe|2|일상|명사|옷장/장롱/의류장|방에서 셔츠를 걸어 두는 가구|Your shirts are in the wardrobe.|네 셔츠는 옷장 안에 있어.
 wardrobe|3|쇼핑|명사|옷가지/보유한 옷/가지고 있는 옷/의상|한 사람이 가지고 있는 의류 전체|Black shirts make up most of my wardrobe.|제가 가진 옷은 대부분 검은색 셔츠예요.
 bulb|2|일상|명사|전구|램프에 끼워 빛을 내는 부품|The bulb in the hallway burned out.|복도 전구가 나갔어요.
 bulb|3|자연/취미|명사|구근/알뿌리|튤립을 기르려고 흙 속에 심는 것|We planted tulip bulbs last fall.|우리는 지난가을에 튤립 구근을 심었어요.
-socket|2|일상/기술|명사|콘센트/전원 소켓/소켓|충전기 플러그를 꽂는 곳|Is there a socket near the desk?|책상 근처에 콘센트가 있나요?
+socket|2|일상/기술|명사|콘센트/전원 소켓/소켓/전기 콘센트/전기 소켓|충전기 플러그를 꽂는 곳|Is there a socket near the desk?|책상 근처에 콘센트가 있나요?
 socket|3|일상/기술|명사|소켓/끼우는 자리|전구를 돌려 넣는 부분|The bulb doesn't fit this socket.|전구가 이 소켓에 맞지 않아요.
 socket|4|건강|명사|눈구멍/관절의 오목한 부분/뼈의 오목한 부분|몸에서 눈이나 관절이 들어가는 자리|We studied the bones around the eye socket.|우리는 눈구멍 주위의 뼈를 공부했어요.
-wire|2|일상/기술|명사|전선/전깃줄|전기가 흐르는 가느다란 줄|A wire runs from the lamp to the wall.|램프에서 벽까지 전선이 이어져 있어요.
-wire|2|일상/취미|명사|철사/금속선|가늘고 구부릴 수 있는 금속 재료|He made a small tree out of wire.|그는 철사로 작은 나무를 만들었어요.
+wire|2|일상/기술|명사|전선/전깃줄/전기선|전기가 흐르는 가느다란 줄|A wire runs from the lamp to the wall.|램프에서 벽까지 전선이 이어져 있어요.
+wire|2|일상/취미|명사|철사/금속선/가는 철사|가늘고 구부릴 수 있는 금속 재료|He made a small tree out of wire.|그는 철사로 작은 나무를 만들었어요.
 wire|3|직장/여행|동사|송금하다/돈을 부치다|은행을 통해 멀리 돈을 보낼 때|My bank can wire the money today.|제가 거래하는 은행에서 오늘 돈을 송금할 수 있어요.
-stamp|2|일상|명사|우표|편지 봉투 모서리에 붙이는 것|I need a stamp for this letter.|이 편지에 붙일 우표가 필요해요.
-stamp|2|여행/직장|명사|도장/직인/인장|여권에 찍힌 입국 표시|There's a new stamp in my passport.|제 여권에 새 도장이 찍혔어요.
+stamp|2|일상|명사|우표/우표 한 장|편지 봉투 모서리에 붙이는 것|I need a stamp for this letter.|이 편지에 붙일 우표가 필요해요.
+stamp|2|여행/직장|명사|도장/직인/인장/스탬프/입국 도장|여권에 찍힌 입국 표시|There's a new stamp in my passport.|제 여권에 새 도장이 찍혔어요.
 stamp|3|직장/여행|동사|도장을 찍다/찍다|공식 문서에 표시를 남길 때|Please stamp both copies of the form.|서류 두 부에 모두 도장을 찍어 주세요.
 stamp|3|일상|동사|발을 구르다/구르다|추위를 떨치려고 바닥에 발을 내리칠 때|We stamped our feet to keep warm.|우리는 몸을 따뜻하게 하려고 발을 굴렀어요.
-journal|2|일상/학교|명사|일지/일기/기록장|매일 생각이나 경험을 적는 노트|I write in my journal before bed.|저는 잠들기 전에 일기를 써요.
+journal|2|일상/학교|명사|일지/일기/기록장/일기장|매일 생각이나 경험을 적는 노트|I write in my journal before bed.|저는 잠들기 전에 일기를 써요.
 journal|3|학교/직장|명사|학술지/전문지/저널|연구 결과를 싣는 정기 간행물|Her article appeared in a medical journal.|그녀의 글이 의학 학술지에 실렸어요.
 sort|2|일상/직장|동사|분류하다/나누다/정리하다/정렬하다|비슷한 것끼리 따로 모을 때|Please sort the clothes by color.|옷을 색깔별로 나눠 주세요.
-sort|2|일상/취미|명사|종류/유형|어떤 음악을 좋아하는지 물을 때|What sort of music do you like?|어떤 종류의 음악을 좋아하세요?
+sort|2|일상/취미|명사|종류/유형/부류/종|어떤 음악을 좋아하는지 물을 때|What sort of music do you like?|어떤 종류의 음악을 좋아하세요?
 tidy|2|일상|동사|정리하다/치우다/정돈하다|방 안 물건을 제자리에 둘 때|I need to tidy my room.|방을 정리해야 해요.
-tidy|2|일상/직장|형용사|깔끔한/정돈된/말끔한|책상 위가 깨끗한 상태|How do you keep your desk so tidy?|어떻게 책상을 그렇게 깔끔하게 유지해요?
-shut|2|일상|동사|닫다/닫히다|문이나 창문이 더는 열려 있지 않게 할 때|Could you shut the window?|창문 좀 닫아 주시겠어요?
-shut|2|일상|형용사|닫힌/문을 닫은/감은|눈을 감고 있는 상태|Keep your eyes shut for a moment.|잠시 눈을 감고 있어요.
+tidy|2|일상/직장|형용사|깔끔한/정돈된/말끔한/단정한/정리가 잘된/깔끔하다/깨끗한|책상 위 물건이 모두 제자리에 있을 때|How do you keep your desk so tidy?|어떻게 책상을 그렇게 깔끔하게 유지해요?
+shut|2|일상|동사|닫다/닫히다/문을 닫다|문이나 창문이 더는 열려 있지 않게 할 때|Could you shut the window?|창문 좀 닫아 주시겠어요?
+shut|2|일상|형용사|닫힌/문을 닫은/감은/닫혀 있는/감고 있는/꼭 닫힌|눈을 잠시 뜨지 말라고 할 때|Keep your eyes shut for a moment.|잠시 눈을 감고 있어요.
 floor|0|일상|명사|바닥/마룻바닥|방에서 발을 딛는 면|My bag is on the floor.|가방이 바닥에 있어요.
 floor|1|일상/여행|명사|층/층수|건물 안에서 엘리베이터로 오르내리는 단위|My office is on the third floor.|제 사무실은 3층에 있어요.
 blind|2|건강|형용사|앞을 볼 수 없는/눈이 먼/시각 장애가 있는/보지 못하는/시각 장애가 있다|시력을 잃었거나 볼 수 없는 상태|My neighbor is blind and reads books in braille.|제 이웃은 시각 장애가 있고 점자로 책을 읽어요.
 blind|3|일상|명사|블라인드/창 가리개/가림막|창문에서 빛을 가리는 물건|Pull down the blind to keep the sun out.|햇빛을 막게 블라인드를 내려 주세요.
 iron|3|자연|명사|철/쇠/철분|자석에 붙는 금속이나 영양소|That gate is made of iron.|저 문은 철로 만들어졌어요.
 iron|2|일상|명사|다리미|주름을 펼 때 열을 내는 도구|Did I unplug the iron?|내가 다리미 플러그를 뽑았던가?
-iron|2|일상|동사|다림질하다/옷을 다리다/다리다|옷에 생긴 주름을 펼 때|Could you iron my shirt?|셔츠 좀 다려 줄래요?
+iron|2|일상|동사|다림질하다/옷을 다리다/다리다/다림질을 하다|옷에 생긴 주름을 펼 때|Could you iron my shirt?|셔츠 좀 다려 줄래요?
 leak|3|자연/일상|동사|새다/새어 나오다/새어 나가다|물이나 공기가 틈을 통해 빠져나올 때|Water is leaking through the tent roof.|텐트 천장에서 물이 새고 있어요.
 leak|3|일상|명사|누수/새는 곳/누출|배관이나 지붕의 틈에서 물이 흐르는 현상|There's a leak under the sink.|싱크대 아래에 물이 새는 곳이 있어요.
 leak|4|기술/사회|명사|유출/정보 유출/누설|외부에 알려진 비공개 정보|The company reported a data leak.|회사는 데이터 유출 사실을 알렸어요.

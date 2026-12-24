@@ -277,7 +277,7 @@ collection|2|일상/사회|명사|수거/거두어 감/회수|집이나 건물 �
 ring|2|일상|명사|고리/둥근 자국/원형/링|가운데 구멍이 나 있거나 둥근 모양의 물건|The keys hang on a metal ring.|열쇠는 금속 고리에 걸려 있어요.
 sales|2|직장|명사|영업/판매 업무/판매 부서|회사에서 고객에게 상품이나 서비스를 파는 직무|My brother works in sales.|제 남동생은 영업 일을 해요.
 mixed|2|음식/일상|형용사|여러 가지가 섞인/혼합된/모둠의/다양한 종류의|여러 종류의 과일이나 채소를 한데 담은 상태|We shared a bag of mixed nuts.|우리는 모둠 견과류 한 봉지를 나눠 먹었어요.
-living|2|일상|명사|생계/생활/생활비/밥벌이|매일 필요한 비용을 일해서 충당하는 상황|What do you do for a living?|무슨 일을 하세요?
+living|2|일상|명사|생계/생활/생활비/밥벌이/생활 수단/생계 수단|매일 필요한 비용을 일해서 충당하는 상황|What do you do for a living?|무슨 일을 하세요?
 title|3|직장|명사|직함/직책/직위|명함에 적힌 회사 내 역할이나 지위|What's your job title?|직함이 어떻게 되세요?
 title|3|취미|명사|우승/챔피언 자리/타이틀/우승 타이틀|대회에서 가장 높은 자리를 차지한 결과|We won the title last year.|우리는 지난해에 우승했어요.
 table|0|일상|명사|탁자/식탁/테이블|의자 옆에 놓을 가구를 고를 때|We need a table and two chairs.|탁자 하나와 의자 두 개가 필요해요.
@@ -349,7 +349,7 @@ steer|5|직장|동사|이끌다|논의가 다른 방향으로 흐르도록 유�
 upgrade|4|여행/기술|명사|등급 향상/등급 변경/업그레이드/성능 개선|호텔에서 더 좋은 방으로 변경받는 일|We got a free upgrade to a suite.|우리는 추가 요금 없이 스위트룸으로 방을 바꿨어요.
 standard|4|학교/직장|명사|표준/기준|품질이나 실력을 평가할 때 참고하는 수준|The school sets a high standard for writing.|학교는 글쓰기에 높은 기준을 정해요.
 valid|4|학교|형용사|타당한/일리 있는/정당한|상대방의 주장에 충분한 근거가 있을 때|That's a valid point.|일리 있는 말씀이에요.
-bin|2|자연|명사|쓰레기통|빈 병을 분리 배출할 때 쓰는 통|Put the empty bottles in the recycling bin.|빈 병은 재활용 수거함에 넣어 주세요.
+bin|2|자연|명사|쓰레기통/쓰레기 수거함|빈 병을 분리 배출할 때 쓰는 통|Put the empty bottles in the recycling bin.|빈 병은 재활용 수거함에 넣어 주세요.
 overhead|4|쇼핑|명사|간접비/관리비|회사 운영에 공통으로 드는 월세나 전기료|Rent makes up most of our overhead.|임대료가 우리 간접비의 대부분을 차지해요.
 lot|1|일상|명사|많음/많은 양/다량/많은 수|다른 사람과 닮은 점이 많을 때|My roommate and I have a lot in common.|룸메이트와 저는 공통점이 많아요.
 manual|1|기술|명사|설명서/안내서/매뉴얼/사용 설명서|장치를 연결하는 방법을 찾아보는 책자|The manual shows which adapter to use.|설명서에 어떤 어댑터를 써야 하는지 나와 있어요.
@@ -362,15 +362,15 @@ steer|2|여행|동사|조종하다/방향을 틀다/운전하다/방향을 잡�
 upgrade|3|여행/기술|동사|등급을 올리다/업그레이드하다/성능을 높이다/상향하다|일반석을 비즈니스석으로 바꾸려고 할 때|How much would it cost to upgrade my seat?|좌석 등급을 올리려면 비용이 얼마나 들까요?|ʌpˈɡɹeɪd
 standard|2|여행/쇼핑|형용사|일반적인/기본의/표준의/보통의/일반의/표준적인/보통/표준|호텔의 가장 기본적인 등급을 고를 때|A standard room comes with one bed.|일반 객실에는 침대가 하나 있어요.
 valid|2|여행/쇼핑|형용사|유효한/쓸 수 있는/사용 가능한/유효하다/사용할 수 있는|기한이 남은 승차권인지 물을 때|Is this ticket still valid?|이 표는 아직 유효해요?
-bin|2|여행/일상|명사|수납함/보관함/짐칸/큰 통/수납칸|기내 좌석 위에 가방을 넣어 두는 공간|Put your backpack in the overhead bin.|배낭은 머리 위 짐칸에 넣어 주세요.
+bin|2|여행/일상|명사|수납함/보관함/짐칸/큰 통/수납칸/기내 수납함|기내 좌석 위에 가방을 넣어 두는 공간|Put your backpack in the overhead bin.|배낭은 머리 위 짐칸에 넣어 주세요.
 overhead|2|여행/일상|형용사|머리 위의/위쪽에 있는/천장에 달린|기내에서 올려다보이는 공간을 말할 때|Please close the overhead bins.|머리 위 짐칸을 닫아 주세요.
 overhead|3|여행/자연|부사|머리 위로/머리 위에/공중에|비행기가 바로 위를 지나갈 때|A plane flew overhead.|비행기 한 대가 머리 위로 날아갔어요.
-lot|2|여행/사회|명사|부지/터/땅/주차장|주차하거나 건물을 짓기 위해 확보한 구역|There's an empty lot behind the store.|가게 뒤에 빈터가 있어요.
+lot|2|여행/사회|명사|부지/터/땅/주차장/빈터|주차하거나 건물을 짓기 위해 확보한 구역|There's an empty lot behind the store.|가게 뒤에 빈터가 있어요.
 manual|3|여행/기술|형용사|수동의/손으로 하는/수동/수작업의|자동차의 기어를 직접 바꾸는 방식|Do you have a car with a manual transmission?|수동 변속기 차량이 있나요?
 occupancy|4|여행/직장|명사|투숙 인원/객실 이용률/투숙률/수용 인원|객실 한 개를 몇 명이 함께 쓸 수 있는지 확인할 때|The maximum occupancy is three guests per room.|객실당 최대 투숙 인원은 세 명이에요.
 single|2|여행|형용사|일인용의/1인용의/한 사람용의/싱글/일인용/1인용/한 사람용|혼자 묵을 방이나 침대를 고를 때|Is a single room available tonight?|오늘 밤 일인실이 남아 있나요?
 single|2|일상/사회|형용사|독신인/미혼인/애인이 없는/솔로인/미혼의/독신의/미혼/독신|결혼했는지 또는 사귀는 사람이 있는지 말할 때|Both of my brothers are single.|제 형들은 둘 다 미혼이에요.
-announcement|2|여행/일상|명사|안내 방송/방송/안내|탑승구가 바뀐다는 소리를 스피커로 들을 때|Did you hear the announcement about our gate?|우리 탑승구에 관한 안내 방송 들었어요?
+announcement|2|여행/일상|명사|안내 방송/방송/안내/공지/공지 방송/안내 말씀|탑승구가 바뀐다는 소리를 스피커로 들을 때|Did you hear the announcement about our gate?|우리 탑승구에 관한 안내 방송 들었어요?
 viewpoint|3|학교/사회|명사|관점/견해/시각/입장|다른 사람이 사안을 어떻게 보는지 이야기할 때|I understand your viewpoint now.|이제 당신의 관점을 이해해요.
 attraction|3|감정/사회|명사|매력/끌림/호감/이끌림|어떤 사람에게 자연스럽게 마음이 쏠릴 때|She felt an instant attraction to him.|그녀는 그에게 첫눈에 끌렸어요.
 scratch|3|건강|동사|긁다|가려운 곳을 손톱으로 문지르는 동작|Could you scratch that itch on my back?|등이 가려운데 좀 긁어 주실래요?

@@ -1,29 +1,29 @@
 brew|2|음식|명사|우려낸 음료/양조한 음료/내린 커피/커피/브루|카페에서 찬물로 만든 메뉴를 주문할 때|I'd like a large cold brew.|콜드브루 큰 사이즈로 주세요.
 brew|3|음식|동사|우리다/내리다/끓이다/양조하다|커피나 차를 준비할 때|I'll brew some coffee while we wait.|기다리는 동안 제가 커피를 좀 내릴게요.
-punch|2|음식|명사|과일 펀치/펀치/과일 화채 음료|여러 과즙을 섞어 파티에서 마실 때|Would you like a glass of fruit punch?|과일 펀치 한 잔 드릴까요?
+punch|2|음식|명사|과일 펀치/펀치/과일 화채 음료/과일 음료/과일 섞은 음료|여러 과즙을 섞어 파티에서 마실 때|Would you like a glass of fruit punch?|과일 펀치 한 잔 드릴까요?
 punch|3|취미|명사|주먹질/주먹으로 치기/펀치|권투 경기에서 선수의 주먹 동작|The boxer blocked the first punch.|권투 선수가 첫 번째 주먹 공격을 막았어요.
 punch|3|일상/직장|동사|구멍을 뚫다/뚫다|바인더에 넣을 종이를 준비할 때|Can you punch two holes in this sheet?|이 종이에 구멍 두 개를 뚫어 줄래요?
 punch|3|취미|동사|주먹으로 치다/주먹을 날리다|권투 연습 동작을 묘사할 때|She punched the bag twice.|그녀는 샌드백을 주먹으로 두 번 쳤어요.
-platter|2|음식/쇼핑|명사|큰 접시/넓은 접시/쟁반|많은 양의 음식을 담는 그릇|He carried the sandwiches on a large platter.|그는 큰 접시에 샌드위치를 담아 날랐어요.
-platter|2|음식|명사|모둠 요리/모둠/한 접시|여러 음식을 함께 담은 메뉴를 시킬 때|We shared a seafood platter.|우리는 해산물 모둠 요리를 나눠 먹었어요.
+platter|2|음식/쇼핑|명사|큰 접시/넓은 접시/쟁반/대형 접시|많은 양의 음식을 담는 그릇|He carried the sandwiches on a large platter.|그는 큰 접시에 샌드위치를 담아 날랐어요.
+platter|2|음식|명사|모둠 요리/모둠/한 접시/모둠 음식/모둠 접시|여러 음식을 함께 담은 메뉴를 시킬 때|We shared a seafood platter.|우리는 해산물 모둠 요리를 나눠 먹었어요.
 tart|2|음식|명사|타르트/타트|바삭한 반죽 위에 과일을 올린 디저트|We split a fruit tart.|우리는 과일 타르트를 나눠 먹었어요.
 tart|3|음식|형용사|새콤한/시큼한/신|과일에서 톡 쏘는 맛이 날 때|These apples are a little tart.|이 사과는 좀 새콤해요.
-scoop|2|음식|명사|한 스쿱/한 숟갈/한 덩이/한 숟가락|아이스크림을 둥글게 떠서 세는 단위|Can I have a scoop of vanilla ice cream?|바닐라 아이스크림 한 스쿱 주세요.
-scoop|2|음식/일상|동사|뜨다/퍼내다/긁어내다|숟가락으로 음식을 옮겨 담을 때|Scoop the rice into two bowls.|밥을 그릇 두 개에 나눠 담으세요.
+scoop|2|음식|명사|한 스쿱/한 숟갈/한 덩이/한 숟가락/한 번 뜬 양/스쿱|아이스크림을 둥글게 떠서 세는 단위|Can I have a scoop of vanilla ice cream?|바닐라 아이스크림 한 스쿱 주세요.
+scoop|2|음식/일상|동사|뜨다/퍼내다/긁어내다/퍼 담다/퍼서 담다/푸다/떠내다|숟가락으로 음식을 옮겨 담을 때|Scoop the rice into two bowls.|밥을 그릇 두 개에 나눠 담으세요.
 scoop|4|사회/직장|명사|특종/단독 보도|기자가 다른 매체보다 먼저 전한 소식|The young reporter got her first scoop.|젊은 기자가 첫 특종을 잡았어요.
-sparkling|2|음식|형용사|탄산이 든/거품이 이는/탄산이 있는|음료에 작은 기포가 올라올 때|Would you like still or sparkling water?|일반 물로 드릴까요, 탄산수로 드릴까요?
+sparkling|2|음식|형용사|탄산이 든/거품이 이는/탄산이 있는/탄산의/탄산이 들어 있는/탄산이 함유된|음료에 작은 기포가 올라올 때|Would you like still or sparkling water?|일반 물로 드릴까요, 탄산수로 드릴까요?
 sparkling|3|자연/일상|형용사|반짝이는/빛나는|햇빛이 물에 반사되는 모습|We could see the sparkling sea from the train.|기차에서 반짝이는 바다가 보였어요.
-pickup|2|여행|명사|픽업/마중/데리러 가기|공항으로 손님을 맞으러 갈 때|Does the hotel offer airport pickup?|호텔에서 공항 픽업 서비스를 제공하나요?
-pickup|2|여행/쇼핑|명사|수거/수령/찾아가기/픽업|주문한 물건을 매장에서 직접 받을 때|Your order is ready for pickup.|주문하신 물건을 찾아가실 수 있어요.
+pickup|2|여행|명사|픽업/마중/데리러 가기/마중 나가기/데리러 오는 일/픽업 서비스|공항으로 손님을 맞으러 갈 때|Does the hotel offer airport pickup?|호텔에서 공항 픽업 서비스를 제공하나요?
+pickup|2|여행/쇼핑|명사|수거/수령/찾아가기/픽업/물건 수령/찾아가는 것/직접 수령|주문한 물건을 매장에서 직접 받을 때|Your order is ready for pickup.|주문하신 물건을 찾아가실 수 있어요.
 pickup|3|여행/일상|명사|픽업트럭/소형 트럭|뒤쪽에 개방된 짐칸이 있는 차량|We loaded the chairs into a pickup.|의자들을 픽업트럭에 실었어요.
-confirmation|2|여행/직장|명사|확인/확정|일정이 결정되었다는 연락을 기다릴 때|We're waiting for confirmation of the date.|날짜가 확정됐다는 연락을 기다리고 있어요.
-confirmation|2|여행/쇼핑|명사|확인서/예약 확인서/확인 메일|호텔 프런트에서 보여 줄 예약 증빙|Show your booking confirmation at the front desk.|프런트에서 예약 확인서를 보여 주세요.
-rail|2|여행|명사|철도/철로/기차|열차로 이동하는 방법을 말할 때|We traveled across Canada by rail.|우리는 기차로 캐나다를 횡단했어요.
-rail|2|일상/여행|명사|난간/손잡이|계단에서 손으로 잡는 부분|He held the rail as he walked down the stairs.|그는 난간을 잡고 계단을 내려갔어요.
-sleeper|2|여행|명사|침대칸/침대 열차/침대차|밤에 누워서 이동하는 기차|We booked a sleeper for the trip north.|북쪽으로 가는 여행길에 침대칸을 예약했어요.
+confirmation|2|여행/직장|명사|확인/확정/확인 연락/예약 확정|일정이 결정되었다는 연락을 기다릴 때|We're waiting for confirmation of the date.|날짜가 확정됐다는 연락을 기다리고 있어요.
+confirmation|2|여행/쇼핑|명사|확인서/예약 확인서/확인 메일/확인 문서/예약 확인 메일|호텔 프런트에서 보여 줄 예약 증빙|Show your booking confirmation at the front desk.|프런트에서 예약 확인서를 보여 주세요.
+rail|2|여행|명사|철도/철로/기차/열차/철도 교통|역에서 출발해 선로를 따라가는 교통수단|We traveled across Canada by rail.|우리는 기차로 캐나다를 횡단했어요.
+rail|2|일상/여행|명사|난간/손잡이/난간 손잡이|계단에서 손으로 잡는 부분|He held the rail as he walked down the stairs.|그는 난간을 잡고 계단을 내려갔어요.
+sleeper|2|여행|명사|침대칸/침대 열차/침대차/침대 객차/침대칸 열차|밤에 누워서 이동하는 기차|We booked a sleeper for the trip north.|북쪽으로 가는 여행길에 침대칸을 예약했어요.
 sleeper|3|건강/일상|명사|자는 사람/잠을 자는 사람|어떤 식으로 잠드는지 설명할 때|I'm a light sleeper.|저는 잠귀가 밝아요.
 spot|2|여행/일상|명사|장소/자리/지점/곳|소풍을 하기 좋은 위치|This is a great spot for a picnic.|여기는 소풍하기 참 좋은 곳이에요.
-spot|2|일상|명사|얼룩/반점/점|옷 위에 묻은 자국|There's a dark spot on your shirt.|셔츠에 검은 얼룩이 있어요.
+spot|2|일상|명사|얼룩/반점/점/자국/얼룩점|셔츠에 무언가 튀어 색이 달라졌을 때|There's a dark spot on your shirt.|셔츠에 짙은 얼룩이 있어요.
 spot|3|여행/일상|동사|발견하다/알아보다/찾아내다|많은 사람 사이에서 친구를 찾을 때|Can you spot me in this photo?|이 사진에서 저를 찾아낼 수 있나요?
 slot|2|여행/직장|명사|시간대/예약 시간/시간|예약 가능한 때를 고를 때|Is the morning slot still open?|오전 시간대에 아직 자리가 있나요?
 slot|3|일상/기술|명사|투입구/홈/좁은 구멍/슬롯|기계에 카드를 끼우는 가느다란 부분|Please insert your card into the slot.|카드를 투입구에 넣어 주세요.

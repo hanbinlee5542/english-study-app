@@ -41,8 +41,8 @@ feed|3|기술|명사|게시물 목록/피드/소식란|소셜 미디어에서 �
 view|2|여행/자연|명사|전망/경치/풍경/조망|높은 곳에서 멀리 내다볼 때|The room has a view of the river.|방에서 강이 보여요.
 view|3|일상/사회|명사|견해/관점/의견/입장|논의 중 자신의 생각을 밝힐 때|In my view, we need more time.|제 생각에는 시간이 더 필요해요.
 view|3|기술|동사|보다/열람하다/조회하다|웹에서 문서를 열 때|You can view your receipt online.|온라인으로 영수증을 볼 수 있어요.
-pin|2|일상/쇼핑|명사|핀/고정 핀/옷핀|천을 임시로 고정하는 작은 물건|Hold the fabric in place with a pin.|핀으로 천을 고정하세요.
-pin|2|기술/쇼핑|명사|비밀번호/개인 식별 번호/핀 번호|카드 결제 때 입력하는 숫자|Enter your PIN here.|여기에 비밀번호를 입력하세요.|pɪn|PIN
+pin|2|일상/쇼핑|명사|핀/고정 핀/옷핀/시침핀|천을 임시로 고정하는 작은 물건|Hold the fabric in place with a pin.|핀으로 천을 고정하세요.
+pin|2|기술/쇼핑|명사|비밀번호/개인 식별 번호/핀 번호/개인 비밀번호/카드 비밀번호/개인 인증 번호|카드 결제 때 입력하는 숫자|Enter your PIN here.|여기에 비밀번호를 입력하세요.|pɪn|PIN
 pin|3|기술|동사|고정하다/상단에 고정하다|채팅방 위에 공지를 남길 때|Can you pin that message?|그 메시지를 상단에 고정해 줄래요?
 comment|2|기술|명사|댓글/답글/덧글/코멘트|게시물 아래에 남기는 글|I left a comment under her video.|그녀의 영상에 댓글을 남겼어요.
 comment|3|사회/직장|명사|의견/논평/말/발언|회의에서 생각을 덧붙일 때|Can I make a quick comment?|한마디 해도 될까요?

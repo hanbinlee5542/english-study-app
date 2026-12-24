@@ -280,7 +280,7 @@ base-pass|이용권|ljQjXVaCHp3QJz5v
 base-plan|계획하다|fvXKJPcczx7Al8jo
 base-plan|계획|oQ7BDOQvYaly6QlQ
 base-prefer|더 좋아하다|rTR6PENLO4uU_YpN
-base-promise|약속하다|CXIf7QHTinuut3IC
+base-promise|약속하다|Z5YI1SaxCuiYsfSb
 base-promise|약속|pVb-gCcw3LNd1mQj
 base-pull|당기다|BEaQHBwpDTYUQbos
 base-push|밀다|iZcntzrmvZlzrlwK

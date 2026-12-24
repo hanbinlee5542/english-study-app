@@ -31,6 +31,7 @@ export function adjacentExpression(words:string[],index:number){
   const next=words[index+parts.length]
   if(entry.en==='a little'&&smallThings.has(next))return false
   if(entry.en==='on the right'&&correctChoices.has(next))return false
+  if(entry.en==='get off'&&words[index-1]==='fish'&&next==='the'&&words[index+3]==='hook')return false
   if(entry.en==='to go'&&!takeout(words,index))return false
   if(entry.en==='after that'&&next&&!['i','we','you','he','she','it','they',"i'll","we'll","let's"].includes(next))return false
   if(entry.en==='find time'&&next==='travel')return false

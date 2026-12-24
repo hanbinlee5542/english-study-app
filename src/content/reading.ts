@@ -52,7 +52,33 @@ const compoundNotes=new Map([
 const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')\\b','gi')
 
 // Restrict literal-looking pairs to the object or situation that explains them.
+// When a capture group is present only that part receives the note.
 const contextPairs:[RegExp,string][]=[
+ [/\b(?:took|take|takes|taking) part in\b/gi,'~에 참여하다'],
+ [/\bbecause of(?= the stormy weather\b)/gi,'~ 때문에'],
+ [/\bover here(?=\?$)/gi,'이쪽에'],
+ [/\bon time(?=\.?$)/gi,'제시간에'],
+ [/\blights suddenly (went out)\b/gi,'꺼졌다'],
+ [/\bin the wash(?=\.?$)/gi,'세탁할 때'],
+ [/\bthese days\b/gi,'요즘'],
+ [/\bby hand(?=\.?$)/gi,'손으로 직접'],
+ [/\bfor a second\b/gi,'잠깐'],
+ [/\bfor later(?=\.?$)/gi,'나중을 위해'],
+ [/\bstill(?= or sparkling water\b)/gi,'탄산이 없는'],
+ [/\bdental floss\b/gi,'치실'],
+ [/\bin place(?= with a pin\b)/gi,'제자리에'],
+ [/\bbulb in the hallway (burned out)\b/gi,'수명이 다해 꺼졌다'],
+ [/\bout of(?= wire\b)/gi,'~로'],
+ [/\bblew out(?= all the candles\b)/gi,'불어 껐다'],
+ [/\bcandles (at once)\b/gi,'한꺼번에'],
+ [/\bturn the heater down\b/gi,'난방 온도를 낮추다'],
+ [/\bcoat of paint\b/gi,'한 겹의 페인트칠'],
+ [/\bgot off(?= the hook\b)/gi,'빠져나왔다'],
+ [/\bfor a living\b/gi,'생계를 위해'],
+ [/\bno need(?= to hurry\b)/gi,'~할 필요가 없음'],
+ [/\bstarted out(?= as an ordinary\b)/gi,'시작되었다'],
+ [/\bsaid goodbye\b/gi,'작별 인사를 했다'],
+ [/\bmy name is (June)\b/gi,'준 (이름)'],
  [/\blighter(?= (?:shade of blue|color)\b)/gi,'더 밝은 (light의 비교급)'],
  [/\bknocked down(?= two trees\b)/gi,'쓰러뜨렸다'],
  [/\bknocked me over\b/gi,'나를 넘어뜨렸다'],
@@ -80,7 +106,7 @@ const contextPairs:[RegExp,string][]=[
 ]
 export function notation(text:string){
  const notes=contractions(text)
- for(const [pattern,long] of contextPairs)for(const [short] of text.matchAll(pattern))notes.push({short,long})
+ for(const [pattern,long] of contextPairs)for(const [match,part] of text.matchAll(pattern))notes.push({short:part??match,long})
  for(const short of new Set(text.match(compoundPattern)))notes.push({short,long:compoundNotes.get(short.toLowerCase())!})
  for(const short of new Set(text.match(/\b[1-9]\d\d0s\b/g)))notes.push({short,long:short.slice(0,4)+'년대'})
  if(text.includes('-'))for(const short of new Set(tokensOf(text))){
@@ -175,8 +201,11 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
  const raw=tokensOf(item.en)
  const question=item.en.trimEnd().endsWith('?')
  // Numbers can disambiguate a following word without becoming dictionary links.
- const original=raw.includes('')?item.en.trim().split(/\s+/):[]
+ const possessive=/s['’]\s/i.test(item.en)
+ const original=raw.includes('')||possessive?item.en.trim().split(/\s+/):[]
  const words=raw.map((w,index)=>!w&&/^[+-]?\d+(?:[.,]\d+)?[°,.?!]?$/.test(original[index])?'#':w.toLowerCase())
+ // Retain a plural possessive in the visible cue without changing dictionary lookup.
+ const display=possessive?raw.map((w,n)=>/s['’]$/i.test(original[n])?w+"'":w):raw
  const notes=notation(item.en)
  // Suppress misleading literal readings only within this occurrence of
  // a fixed expression. A note can cover more than two tokens.
@@ -203,7 +232,7 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
   if(index===particle)continue
   const word=words[index]
   if(!word)continue
-  const token=raw[index]
+  const token=display[index]
   const phrase=expressionAt(words,index)
   const overlapsVerb=phrase&&action&&!action.skip&&index<=action.offset&&index+phrase.parts.length>action.offset
   if(phrase&&!overlapsVerb){
@@ -228,7 +257,7 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
    if(role){
     const entry=findWord(role.lemma)
     if(entry){
-     const cue=raw.slice(role.start??index,role.end+1).join(' ')
+     const cue=display.slice(role.start??index,role.end+1).join(' ')
      const key='!'+role.name+'|'+cue.toLowerCase()
      result.set(key,{item:entry,token:cue,ambiguous:false,grammar:role.name})
      if(role.skip)for(const helper of role.skip)helpers.add(helper)

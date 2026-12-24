@@ -487,3 +487,32 @@ it('keeps A2 question verbs, superlatives and natural combinations together in e
  const old={...q,edition:undefined}
  expect(check(askedItem(cough,old),old,'마른기침')).toBe('correct')
 })
+it('keeps local meanings in an A2 example and shows plural possessives as written',()=>{
+ const read=(en:string)=>sentenceReading(word('apple'),en)
+ for(const [en,token,gloss,misreading] of [
+  ['Actually, my name is June.','June','준 (이름)','6월'],
+  ['The lights suddenly went out.','went out','꺼졌다','밖으로'],
+  ['The window frame needs a new coat of paint.','coat of paint','한 겹의 페인트칠','외투'],
+  ['The fish got off the hook.','got off','빠져나왔다','내리다'],
+  ['Would you like still or sparkling water?','still','탄산이 없는','여전히']
+ ]){
+  const {links,notes}=read(en)
+  expect(notes,en).toContainEqual({short:token,long:gloss})
+  expect(links.some(l=>l.item.ko===misreading),en).toBe(false)
+ }
+ expect(read('We meet in June.').links.find(l=>l.token==='June')?.item.ko).toBe('6월')
+ expect(read('Please put on your coat.').links.find(l=>l.token==='coat')?.item.ko).toBe('외투')
+ expect(read('We went out.').notes.some(n=>n.long==='꺼졌다')).toBe(false)
+ expect(read('I got off the bus.').links.find(l=>l.token==='got off')?.item.ko).toBe('내리다')
+ for(const mark of ["'",'’']){
+  const {links}=read('Does the kids'+mark+' menu include mac and cheese?')
+  expect(links.find(l=>l.grammar)?.token).toBe("Does the kids' menu include")
+  expect(links.find(l=>l.token==="kids'")).toMatchObject({item:{en:'kid'},usage:{gloss:'어린이용'}})
+ }
+ const welcome=inSense(word('welcome'),'환영받는')
+ const current=question(welcome,'meaning',baseItems)
+ const issued={...current,edition:undefined}
+ expect(check(welcome,current,'환영하는')).toBe('wrong')
+ expect(check(askedItem(welcome,issued),issued,'환영하는')).toBe('correct')
+ expect(check(welcome,current,'환영받다')).toBe('correct')
+})

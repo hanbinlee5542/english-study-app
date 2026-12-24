@@ -189,6 +189,38 @@ it('recommends the selected grade and keeps an explicit preview separate from th
   }
  }
 })
+it('G35 keeps three fully reviewed grades and separates a noun phrase from a question with two clauses',()=>{
+ for(const b of batches.slice(0,3)){
+  expect(b.complete,b.name).toBe(b.total)
+  expect([b.pending,b.changed,b.excluded,b.aliasOpen],b.name).toEqual([0,0,0,0])
+ }
+ const bus=units.get('lesson:voyage-bus|')!
+ for(const en of [bus.en,...bus.alt!]){
+  const links=sentenceReading(bus,en).links
+  expect(links.some(l=>l.token==='bus stop')).toBe(false)
+  expect(links.find(l=>l.token==='stop')?.usage?.gloss).toBe('서다')
+  expect(links.find(l=>l.token==='downtown')?.usage?.gloss).toBe('시내에서')
+  if(en.includes('do I'))expect(links.filter(l=>l.grammar==='일반동사 의문문')).toHaveLength(2)
+ }
+ expect(sentenceReading(bus,'Is the bus stop near the museum?').links.some(l=>l.item.en==='bus stop')).toBe(true)
+ const party=entries.find(i=>i.en.startsWith('I was a little nervous before the party,'))!
+ expect(wordLinks(party).some(l=>l.item.en==='there is')).toBe(false)
+ expect(wordLinks(party).find(l=>l.token==='there')?.usage?.gloss).toBe('그 자리에 있던')
+ expect(sentenceReading(party,'There was a party.').links.some(l=>l.item.en==='there is')).toBe(true)
+ const meal=units.get('lesson:stay-rate|')!
+ const bag=units.get('lesson:gate-fee|')!
+ for(const i of [meal,bag])expect(sentenceReading(i,i.alt![0]).links[0].grammar).toBe('수동태')
+ const park=units.get('lesson:housing-parking|')!
+ const parking=sentenceReading(park,park.alt![0]).links
+ expect(parking.some(l=>l.grammar==='현재진행형')).toBe(false)
+ expect(parking.some(l=>l.item.ko==='주차')).toBe(true)
+ expect(sentenceReading(park,'Is she parking the car?').links[0].grammar).toBe('현재진행형')
+ const melt=units.get('lesson:kitchen-melt|')!
+ expect(wordLinks(melt).find(l=>l.token==='has completely melted')?.grammar).toBe('현재완료')
+ const rail=units.get('lesson:rail-airport|')!
+ expect(askedItem(rail,{...question(rail,'write',baseItems),edition:undefined}).ko).toBe('공항으로 가려면 어느 노선을 타야 하나요?')
+ expect(rail.ko).toBe('어느 노선이 공항으로 가나요?')
+})
 it('checks all 266 A2 expression senses and their example readings including separated verbs',()=>{
  const phrases=entries.filter(i=>i.grade===2&&i.id.startsWith('phrase:'))
  expect(phrases).toHaveLength(266)

@@ -4512,3 +4512,120 @@ never|결코 ~않다|^ i @ got a confirmation email
 get|받다|i never @=got a confirmation email
 one|하나|let's focus on @ task
 task|업무|let's focus on one @
+early|일찍|we got to the station @
+before|하기 전에|snack @ the train arrived
+last|지난|pictures of flowers @ spring
+spring|봄|of flowers last @
+before|전에|nervous @ the party
+party|파티|nervous before the @
+that|~하는|gave me a book @ she read
+that|라는 것|liked it so much @ i finished
+finish|끝내다|i @=finished it in one day
+stop|멈추다|does this bus @ at the museum
+downtown|시내로|change buses @
+should|해야 한다|or @ i change buses
+change|바꾸다|i @ buses downtown
+sign|표지판|of the street @ so
+could|할 수 있었다|so that i @ find my hotel
+after|후에|few hours @ checking out
+leave|떠나다|our flight @=leaves at nine
+so|그래서|at nine @ let's go/head;in my room @ could you;board game @ my friend
+head|향하다|let's @ straight to the gate
+one|하나|only @ bed;room only has @ $
+have|갖추다|room only @=has one
+port|항구|the @ ten minutes too late
+ask|묻다|i @=asked a woman how
+name|이름|hotel's @ and address
+address|주소|hotel's name and @;name and @ of the hotel
+ticket|표|bring our @=tickets
+have|있다|don't @ any hot water
+past|지나서|your left just @ the post office
+next|다음의|at the @ traffic light
+window|창문|sit by the @
+plan|계획하다|we @ to visit the castle
+practice|연습하다|still @ every day;we @ at school
+could|해 주시겠어요|@ you teach me how to play chess
+pool|수영장|using the small @
+first|첫 번째의|my @ pottery class
+park|공원|when the @ is quiet
+never|결코 ~않다|i @ hear them/my
+window|창문|when my @=windows are closed
+ticket|표|we bought @ for the concert
+rule|규칙|know the @ of the new board game
+play|놀이를 하다|how to @ before we started
+camping|캠핑|we like/enjoy @ near/by the lake
+face|얼굴|i draw a @
+first|먼저|draw the eyes @
+use|사용하다|then @ a soft pencil
+running|달리기|joined a @ club
+club|동호회|joined a running @
+exercise|운동하다|new people and @ after work
+book|책|read the same @
+last|마지막의|on the @ sunday of the month;in the @ minute of the game
+discuss|논의하다|and @ it over coffee
+bike|자전거|my @ is old;my old @ because
+old|오래된|my bike is @;my @ bike because
+build|짓다|@ this model airplane
+finish|마치다|i @=finished it just in time;@=finished the race for the first;@=finishing the race for the first
+little|작은|for my @ brother's birthday
+spend|쓰다|i @=spent three days building
+before|전에|nervous @ tests
+test|시험|nervous before @=tests
+race|경주|finishing the @ for the first
+have|있다|now i @ a few close friends;now i @ some good friends
+worried|걱정하는|was @ about you
+about|관하여|worried @ you;so excited @ tomorrow's school trip
+answer|대답하다|didn't @ any of my
+surprised|놀란|were you @ when your team
+when|할 때|surprised @ your team;surprise you @ your team
+surprise|놀라게 하다|did it @ you when
+goal|골|scored two @=goals
+get|~해지다|i @=got mad when you
+first|첫 번째의|our/the @ trip together;the @ trip we took
+smile|미소 짓다|i always @ when
+excited|신이 난|i'm so @ about
+that|라는 것|trip tomorrow @ i can't sleep;school trip @ i can't sleep
+furnished|가구가 딸린|is it @;does it come @
+window|창문|the @ won't close/shut
+shut|닫다|the window won't @
+pet|반려동물|are @=pets allowed;allow @=pets $;keep @=pets in the building
+building|건물|in/behind the @ $;does the @ allow pets
+parking|주차|is there @ behind;is @ available behind;there a @ space
+cover|이용 범위에 포함하다|the rent @ heating
+leak|새다|in the bathroom is @=leaking
+could|해 주시겠어요|^ @ someone check/look;^ @ someone take a look at the heater
+can|할 수 있다|^ @ someone take a look at the heater
+before|전에|into the apartment @ the weekend
+could|해도 될까요|^ @ i move into the apartment
+keep|보관하다|where do you @ the ground beef
+get|주문하다|can i @ a bunch of green onions
+take|사다|i'll @ six of those eggs
+very|매우|cloves of garlic @ finely
+butter|버터|the @ melts completely;for the @ to melt
+have|받다|could we @ a table for three;can we @ the sauce on the side
+get|받다|we @ the sauce on the side
+check|계산서|split the @ three ways
+cook|요리하다|my steak @=cooked medium rare
+that|저것|i get/have @ iced
+hot|뜨거운|iced rather than @
+cost|비용이 들다|oat milk @ extra
+area|지역|baggage claim @
+one|하나|@ checked bag
+have|있다|do you @ a safe;this rental car @ a mileage limit
+safe|금고|do you have a @
+check out|체크아웃하다|@ late on sunday
+late|늦게|check out @ on sunday
+could|해 주시겠어요|^ @ you have housekeeping
+have|~하게 하다|could you @ housekeeping come
+transfer|환승하다|where do we need to @
+should|해야 한다|where @ we change trains
+line|노선|^ which @ takes me to the airport;^ which @ should i take to the airport
+take|타다|which line should i @ to the airport
+get|도착하다|when we @ to the next stop
+very|매우|get seasick @ easily
+board|탑승하다|we @ the boat now
+may|~해도 된다|^ @ we board the boat
+sit|앉다|could we @ out on the deck
+deck|갑판|sit out on the @
+ruin|폐허|from here to the @=ruins
+alone|혼자|the view @ makes

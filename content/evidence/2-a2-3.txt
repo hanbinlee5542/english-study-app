@@ -35,7 +35,7 @@ base-snowboard|스노보드|nMI5RPkU__AybOoR
 base-yoga|요가|cBsfjTxCZdjnHb1w
 base-swimmer|수영하는 사람|iYgqIK7wN75G_0dC
 base-cycling|자전거 타기|ioh9gu9htRDkANs8
-base-chess|체스|BoqZCxVnXaXCYnvm
+base-chess|체스|wz_P1ACEsp6dI9xh
 base-magazine|잡지|G3AhTxgGoE7uTm_T
 base-novel|소설|D09t8ketkFJcZxwg
 base-poem|시|OmJ0XI3rehnnwQjO
@@ -91,7 +91,7 @@ base-copy|사본|B4bJX4jeAk-1OpiX
 base-copy|베끼다|EN_-nnfqWsRXVFjH
 base-imagine|상상하다|zZgclwUUNByNu1Gt
 base-express|표현하다|Q8vplonrH56U8TY2
-base-express|급행의|uV9h-BtmksAnUflm
+base-express|급행의|v_lo3-4VSrEe28sZ
 base-interesting|흥미로운|1pwCcfEhtzSTkPAp
 base-exciting|신나는|hxPeRYkzvBg-XMXp
 base-creative|창의적인|3NVIg8WXdtikXuns

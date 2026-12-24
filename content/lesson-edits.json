@@ -90,5 +90,267 @@
       "grammar": "감탄문",
       "tip": "경치를 보고 감탄할 때 What a beautiful view!라고 해요. view는 여기서 눈앞에 펼쳐진 전망이에요."
     }
+  ],
+  [
+    {
+      "id": "voyage-bus",
+      "tip": "이 문장에서 bus는 주어이고 stop은 ‘서다’라는 동사예요. or 뒤에서 주어가 I로 바뀌므로 do I로 다시 물어요."
+    },
+    {
+      "id": "voyage-camera",
+      "tip": "so I could는 ‘내가 …할 수 있도록’이라는 목적을 나타내요. so that I could라고 해도 돼요."
+    },
+    {
+      "id": "voyage-gate",
+      "tip": "시간표에 따라 정해진 출발은 현재형 leaves로 말해요. go straight to the gate는 다른 곳에 들르지 않고 바로 탑승구로 가자는 뜻이에요."
+    },
+    {
+      "id": "voyage-platform",
+      "chunks": [
+        [
+          "When we got to the station,",
+          "우리가 역에 도착했을 때"
+        ],
+        [
+          "the train was already waiting",
+          "열차는 이미 서서 기다리고 있었다"
+        ],
+        [
+          "at platform four.",
+          "4번 승강장에서"
+        ]
+      ]
+    },
+    {
+      "id": "tour-ferry",
+      "tip": "ten minutes too late는 ‘10분 늦게’예요. 얼마나 늦었는지는 too late 앞에 붙여요."
+    },
+    {
+      "id": "tour-desk",
+      "ko": "택시 기사님께 보여 드릴 수 있도록 호텔 이름과 주소를 적어 주시겠어요?"
+    },
+    {
+      "id": "tour-guide",
+      "ko": "안내원은 우리에게 표를 가져오고 세 시에 정문에서 만나라고 했어요.",
+      "tip": "told us to meet은 ‘우리에게 만나라고 했다’예요. and to bring으로 표를 가져오라는 두 번째 안내를 연결했어요."
+    },
+    {
+      "id": "tour-bath",
+      "ko": "제 방에 온수가 안 나와요. 제가 오늘 오후에 나가기 전에 사람을 보내서 확인해 주시겠어요?"
+    },
+    {
+      "id": "tour-walk",
+      "ko": "다음 신호등에서 오른쪽으로 돌면 우체국을 조금 지나 왼편에 기차역이 보일 거예요."
+    },
+    {
+      "id": "tour-morning",
+      "chunks": [
+        [
+          "We plan to visit the castle in the morning,",
+          "우리는 오전에 성을 방문할 계획이다"
+        ],
+        [
+          "have lunch by the river",
+          "강가에서 점심을 먹고"
+        ],
+        [
+          "and take a boat",
+          "배를 타고"
+        ],
+        [
+          "back to the town center.",
+          "다시 시내 중심가로"
+        ]
+      ]
+    },
+    {
+      "id": "club-racket",
+      "tip": "매주 수요일은 on 없이 every Wednesday라고 해요. 반복하는 일이라서 현재형 play를 썼어요."
+    },
+    {
+      "id": "club-water",
+      "ko": "평소에는 야외에서 수영하지만 오늘은 스포츠 센터 안의 작은 수영장을 이용하고 있어요.",
+      "chunks": [
+        [
+          "We usually swim outside,",
+          "우리는 대개 밖에서 수영한다"
+        ],
+        [
+          "but today we're using the small pool",
+          "하지만 오늘은 작은 수영장을 쓰고 있다"
+        ],
+        [
+          "inside the sports center.",
+          "스포츠 센터 안에 있는"
+        ]
+      ]
+    },
+    {
+      "id": "club-camera",
+      "ko": "공원이 조용한 아침에는 새를 사진으로 찍기가 더 쉬워요."
+    },
+    {
+      "id": "club-tickets",
+      "tip": "them은 앞에서 말한 공연 표들을 가리켜요. bought와 printed는 표를 사고 출력한 순서대로 썼어요."
+    },
+    {
+      "id": "hobby-band",
+      "ko": "금요일 저녁마다 음악실이 비어 있고 피아노도 쓸 수 있어서 학교에서 연습해요."
+    },
+    {
+      "id": "hobby-class",
+      "tip": "joined a running club은 ‘달리기 동호회에 가입했다’예요. 가입한 이유는 because 뒤의 meet과 get으로 설명했어요."
+    },
+    {
+      "id": "hobby-books",
+      "tip": "over coffee는 ‘커피를 마시면서’라는 뜻이에요. 매달 반복하는 일이므로 read를 현재형 /rid/로 읽어요."
+    },
+    {
+      "id": "hobby-repair",
+      "ko": "제 자전거는 낡았지만 어릴 때 할아버지가 고치는 걸 도와주셔서 좋아해요."
+    },
+    {
+      "id": "hobby-stage",
+      "ko": "금요일 저녁에 우리랑 학교 공연에 가서 공연이 끝난 뒤 가수들도 만나 볼래요?",
+      "chunks": [
+        [
+          "Would you like to come with us",
+          "우리와 함께 오실래요"
+        ],
+        [
+          "to the school concert",
+          "학교 공연에"
+        ],
+        [
+          "on Friday evening",
+          "금요일 저녁에"
+        ],
+        [
+          "and meet the singers after the show?",
+          "그리고 공연이 끝난 뒤 가수들도 만나실래요"
+        ]
+      ]
+    },
+    {
+      "id": "feel-ready",
+      "tip": "get nervous는 ‘긴장하게 되다’예요. 먼저 숨을 깊이 들이쉬고(take a deep breath) 이어서 수를 세요(count)."
+    },
+    {
+      "id": "feel-message",
+      "ko": "어제 제 전화를 한 통도 안 받아서 걱정했어요.",
+      "tip": "didn't answer any of my calls는 ‘내 전화를 한 통도 받지 않았다’라는 뜻이에요. 전화를 받는다는 말에도 answer를 써요."
+    },
+    {
+      "id": "feel-game",
+      "ko": "경기 종료 직전 1분 동안 응원하는 팀이 두 번이나 득점해서 놀랐어요?",
+      "tip": "과거의 기분은 Were you surprised로 물어요. in the last minute는 경기 종료 직전 1분 동안을 뜻해요."
+    },
+    {
+      "id": "feel-song",
+      "ko": "이 노래를 들으면 함께 떠난 첫 여행이 생각나서 늘 미소가 나요.",
+      "tip": "makes me smile은 ‘나를 미소 짓게 한다’예요. it은 노래를 가리키고, reminds me of 뒤에 생각나는 일을 말해요."
+    },
+    {
+      "id": "feel-show",
+      "ko": "내일 학교에서 떠나는 여행이 너무 기대돼서 오늘 밤 잠이 안 와요."
+    },
+    {
+      "id": "housing-open",
+      "tip": "집을 알아볼 때 available은 ‘빌릴 수 있는’이라는 뜻이에요. still을 넣으면 아직도 가능한지 물어요."
+    },
+    {
+      "id": "housing-window",
+      "tip": "사물에 won't를 쓰면 해 보아도 잘되지 않는다는 뜻을 나타낼 수 있어요. 여기서 close는 ‘닫히다’예요."
+    },
+    {
+      "id": "housing-faucet",
+      "tip": "지금 물이 새는 중이므로 is leaking을 써요. 물을 주어로 쓰면 from 뒤에 새는 곳을 붙여요."
+    },
+    {
+      "id": "housing-handyman",
+      "tip": "Could someone으로 부탁을 시작하고, take a look at 뒤에 살펴봐 줄 물건을 붙여요."
+    },
+    {
+      "id": "housing-noise",
+      "tip": "let me know는 ‘제게 알려 주세요’예요. 소음이 거슬리는 경우를 if로 나타내고 현재형 bothers를 써요."
+    },
+    {
+      "id": "housing-lights",
+      "ko": "정전이 됐을 때 휴대폰 손전등을 이용해 현관문을 찾았어요."
+    },
+    {
+      "id": "kitchen-garlic",
+      "tip": "마늘 한 쪽은 a clove of garlic, 두 쪽은 two cloves of garlic이에요. mince는 아주 잘게 다진다는 뜻이에요."
+    },
+    {
+      "id": "kitchen-melt",
+      "tip": "until 뒤에 has completely melted를 써서 ‘완전히 녹을 때까지’라고 해요. completely는 has와 과거분사 melted 사이에 놓여요."
+    },
+    {
+      "id": "order-split",
+      "ko": "세 명이 똑같이 나눠 내도 될까요?",
+      "tip": "split the bill 뒤의 three ways는 ‘세 몫으로’라는 뜻이에요. 미국에서는 식당 계산서를 check라고도 해요."
+    },
+    {
+      "id": "cafe-iced",
+      "ko": "그 음료, 뜨거운 것 대신 아이스로 받을 수 있을까요?",
+      "tip": "음료를 주문할 때 iced는 ‘얼음을 넣은’이라는 뜻이에요. instead of hot을 덧붙여 뜨거운 음료 대신 차가운 음료를 부탁해요."
+    },
+    {
+      "id": "gate-bags",
+      "tip": "수하물 찾는 곳은 baggage claim이에요. 여기서 collect my bags는 부친 짐을 찾는다는 뜻이에요."
+    },
+    {
+      "id": "gate-fee",
+      "tip": "checked bag은 항공사에 맡겨 부치는 짐이에요. Does the airfare include로 항공료에 무엇이 포함되는지 물어요."
+    },
+    {
+      "id": "stay-safe",
+      "tip": "금고가 있는지 물을 때는 a safe라고 해요. 형용사 safe는 ‘안전한’이라는 뜻이에요."
+    },
+    {
+      "id": "stay-clean",
+      "tip": "housekeeping은 여기서 객실 청소를 담당하는 직원을 뜻해요. send 뒤에는 사람을, to 뒤에는 목적지를 붙여요."
+    },
+    {
+      "id": "rail-transfer",
+      "ko": "어디서 열차를 갈아타야 하나요?",
+      "tip": "다른 열차로 갈아탈 때 change trains처럼 복수형 trains를 써요. transfer도 ‘환승하다’라는 뜻이에요."
+    },
+    {
+      "id": "rail-airport",
+      "ko": "어느 노선이 공항으로 가나요?",
+      "tip": "Which line이 주어이므로 단수 동사 goes를 바로 붙여요. 내가 탈 노선을 묻고 싶다면 Which line should I take로 시작해요."
+    },
+    {
+      "id": "road-fuel",
+      "tip": "차량이 쓰는 연료를 물을 때 take 뒤에 연료 이름을 붙여요. run on diesel도 ‘경유를 쓰다’라는 뜻이에요."
+    },
+    {
+      "id": "port-sick",
+      "ko": "저는 뱃멀미를 쉽게 해요."
+    },
+    {
+      "id": "port-seats",
+      "ko": "바깥 갑판에 앉아도 되나요?"
+    },
+    {
+      "id": "route-walk",
+      "tip": "How long would it take로 걸릴 시간을 물어요. to walk there는 ‘거기까지 걸어가다’예요."
+    },
+    {
+      "id": "route-museum",
+      "ko": "박물관은 강 이쪽에 있나요, 아니면 반대편에 있나요?",
+      "tip": "this side는 이쪽, the other side는 반대편을 가리켜요. or로 두 위치를 연결해 물어요."
+    },
+    {
+      "id": "tour-ruins",
+      "tip": "거리는 how far로 물어요. ruins는 여기서 옛 건물의 흔적인 ‘유적’을 뜻해요. 복수형이라 are를 써요."
+    },
+    {
+      "id": "tour-hill",
+      "ko": "전망 하나만으로도 그 언덕에 오를 만해요.",
+      "tip": "worth 뒤에 동명사 climbing을 붙여 ‘오를 만하다’라고 해요. just for the view는 경치만 보러 가도 그만한 가치가 있다는 뜻이에요."
+    }
   ]
 ]

@@ -59,6 +59,23 @@ const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')
 // Restrict literal-looking pairs to the object or situation that explains them.
 // When a capture group is present only that part receives the note.
 const contextPairs:[RegExp,string][]=[
+ [/\bat all(?= when my windows are closed\b)/gi,'전혀'],
+ [/\bbring our tickets (with us)(?=\.?$)/gi,'함께 챙겨서'],
+ [/\bat first(?=[, ]+(?:but now|i felt lonely)\b)/gi,'처음에는'],
+ [/\btaking(?= a short walk by the river\b)/gi,'~을 하다'],
+ [/\btook(?= together\.?$)/gi,'다녀왔다'],
+ [/\bcome with(?= furniture\b)/gi,'~이 딸려 있다'],
+ [/\bkeep(?= pets in the building\b)/gi,'기르다'],
+ [/\bwould it be possible(?= to (?:move into the apartment|check out late)\b)/gi,'~하는 게 가능할까요'],
+ [/\blet me know(?= if the noise\b)|\bif the noise bothers you, please (let me know)/gi,'제게 알려 주세요'],
+ [/\bthe power (went out)\b/gi,'나갔다'],
+ [/\bfront door(?= when the power\b)|\bflashlight(?: on my phone)? to find the (front door)(?=\.?$)/gi,'현관문'],
+ [/\bsugar(?: out)? (if you like)(?=\.?$)/gi,'원한다면'],
+ [/\bthree ways(?=\?$)/gi,'세 몫으로'],
+ [/\blet me know(?= when we get to the next stop\b)/gi,'제게 알려 주세요'],
+ [/\bthis car (run on)(?= diesel\b)/gi,'~을 연료로 쓰다'],
+ [/\bprinted them out(?= at the library\b)/gi,'그 표들을 출력했다'],
+ [/\bget in(?= for free on sundays\b)/gi,'입장하다'],
  [/\blet us know(?= in advance\b)/gi,'저희에게 알려 주세요'],
  [/\blet me know(?= when you have a moment\b)/gi,'알려 주세요'],
  [/\bworks best(?= for you\b)/gi,'가장 잘 맞다'],

@@ -1,7 +1,7 @@
 import {formCandidates} from './forms'
 
 const subjects=new Set('i we you he she they it anyone someone everyone anybody somebody everybody nobody anything something everything nothing'.split(' '))
-const modifiers=new Set('not never always already both also recently still probably certainly nearly almost finally suddenly ever just really previously once often even originally only actually'.split(' '))
+const modifiers=new Set('not never always already both also recently completely still probably certainly nearly almost finally suddenly ever just really previously once often even originally only actually'.split(' '))
 const participles=new Set('been become begun bent bitten blown bought broken brought built caught chosen come cost cut dealt done drawn driven eaten fallen fed felt found flown forgotten forgiven frozen given gone got gotten grown had heard held hidden hit hung kept known left lent let lost made meant met paid proofread put read ridden risen run said seen sent set reset rewritten shown shrunk shut slept sold spent stood stolen stuck sung swept swum taken taught thought thrown told torn understood woken won worn written'.split(' '))
 const passive=new Set('allowed approved asked assigned brought canceled cancelled changed charged chosen collected completed covered damaged delayed delivered designed discovered divided filled finished found given held included installed invited launched made moved offered opened organized paid picked postponed prepared provided published released repaired replaced requested required returned saved scheduled selected sent served shared shown signed sold stored stolen taken tested told trained updated used washed weighed written'.split(' '))
 const progressiveExceptions=new Set('amazing annoying boring challenging confusing disappointing embarrassing encouraging exciting exhausting fascinating freezing frightening frustrating interesting missing moving outstanding relaxing rewarding shocking surprising tiring willing'.split(' '))
@@ -68,6 +68,9 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
  let first=start+Number(determiners.has(words[start]))
  // "How do the two stories differ?" has a number inside its subject.
  if(first>start&&subjectNumbers.has(words[first]))first++
+ // The subject can include a participial modifier or a serving size.
+ if(words[first]==='checked'&&['bag','bags'].includes(words[first+1])&&words[first+2]==='included'&&accept(first+2))return first+2
+ if(words[first]==='breakfast'&&words[first+1]==='for'&&subjectNumbers.has(words[first+2])&&words[first+3]==='included'&&accept(first+3))return first+3
  if(productAt(words,first)){
   const verb=afterAdverbs(words,first+2)
   return accept(verb)?verb:undefined
@@ -180,7 +183,7 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
    (words[1]==='helped'||['enjoy','enjoys','love','loves','like','likes','miss','misses'].includes(words[2]))
   if(ongoing(verb)&&(preference||
      ['hobby','hobbies','pastime'].includes(words[i-1])))return {name:'동명사',lemma:'be',end:n}
-  if(question&&inverted===undefined&&productAt(words,n))return
+  if(question&&inverted===undefined&&(productAt(words,n)||verb==='parking'&&words[n+1]==='available'))return
   if(ongoing(verb)||inMotion(words,n,(inverted??i)-1))return {name:past?'과거진행형':'현재진행형',lemma:'be',end:n}
  }
  if(['do','does','did'].includes(form)){
@@ -191,7 +194,7 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
    if(base(words[n]))return {name:i===0||words[i-1]==='please'?'명령문':'일반동사 부정문',lemma:'do',end:n}
    return
   }
-  if(i>0&&!questionStart.has(words[i-1]))return
+  if(i>0&&!questionStart.has(words[i-1])&&!(question&&words[i-1]==='or'))return
   const n=afterAdverbs(words,i+2)
   if(subjects.has(next)&&base(words[n]))return {name:'일반동사 의문문',lemma:'do',end:n}
  }

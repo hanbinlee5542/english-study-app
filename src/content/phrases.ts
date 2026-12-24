@@ -29,6 +29,10 @@ export function adjacentExpression(words:string[],index:number){
   if(!parts.every((word,n)=>word===words[index+n]))return false
   if(index===0&&parts.length===words.length)return true
   const next=words[index+parts.length]
+  // In "Does this bus stop ...?", stop is the verb. In "the bus
+  // stop near school" it belongs to the noun phrase.
+  if(entry.en==='bus stop'&&['does','did','will','can'].includes(words[index-2])&&['this','that','the','our','my'].includes(words[index-1])&&['at','here','there'].includes(next))return false
+  if(entry.en==='there is'&&['everyone','everybody','anyone','someone'].includes(words[index-1]))return false
   if(entry.en==='a little'&&smallThings.has(next))return false
   if(entry.en==='on the right'&&correctChoices.has(next))return false
   if(entry.en==='get off'&&words[index-1]==='fish'&&next==='the'&&words[index+3]==='hook')return false

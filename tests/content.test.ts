@@ -458,8 +458,7 @@ it('F04, C06 reads word and phrase examples independently and never links back t
     stats.terms++
     if(link.item.id===item.id||link.choices?.some(i=>i.id===item.id))throw Error('Self reference in '+sense.example)
    }
-   if(!report)continue
-   report.set(item.en+'|'+item.ko+'|'+sense.example,links.map(l=>[l.token,l.item.en,l.grammar??l.item.ko,...(l.choices?.map(i=>i.ko)??[])]))
+   report?.set(item.en+'|'+item.ko+'|'+sense.example,links.map(l=>[l.token,l.item.en,l.grammar??l.item.ko,...(l.choices?.map(i=>i.ko)??[])]))
    const tokens=tokensOf(sense.example).map(t=>t.toLowerCase())
    const explained=new Set([...notes.flatMap(n=>n.short.toLowerCase().split(' ')),...item.en.toLowerCase().split(' ')])
    for(let n=0;n<tokens.length;n++){
@@ -473,10 +472,12 @@ it('F04, C06 reads word and phrase examples independently and never links back t
   }
  }
  expect(stats.linked).toBeGreaterThan(5000)
+ expect(stats.linked).toBe(stats.examples)
  if(report){
   mkdirSync('.local',{recursive:true})
   writeFileSync('.local/examples.json',JSON.stringify({stats,entries:Object.fromEntries(report),missing:Object.fromEntries(missing)}))
  }
+ expect([...missing].map(([word,lines])=>[word,lines[0]])).toEqual([])
 })
 it('F03 allows a spelling example without giving away the word or an inflected form',()=>{
  const child=findWord('child')!
@@ -640,6 +641,13 @@ it('C04, C06 limits inflected forms to the right sense and part of speech',()=>{
  expect(findWord('booked')?.ko).toBe('예약하다')
  expect(findWord('wound')).toMatchObject({ko:'상처',ipa:'wund'})
  expect(formCandidates('wound').map(i=>i.ko)).toEqual(['상처','감다'])
+ expect(formCandidates('gums').map(i=>i.ko)).toEqual(['잇몸'])
+ expect(formCandidates('gears').map(i=>i.ko)).toEqual(['기어'])
+ expect(formCandidates('marbles').map(i=>i.ko)).toEqual(['구슬'])
+ expect(inSense(findWord('gum')!,'껌').variants).toBeUndefined()
+ expect(inSense(findWord('gum')!,'잇몸').variants).toBe('gums')
+ expect(inSense(findWord('bow')!,'활').ipa).toBe('boʊ')
+ expect(inSense(findWord('bow')!,'인사').ipa).toBe('baʊ')
  expect(inSense(findWord('wind')!,'감다').variants).toContain('wound')
  expect(findWord('sprang')?.ko).toBe('튀어 오르다')
  expect(findWord('spring')?.variants).toBeUndefined()
@@ -798,6 +806,17 @@ it('F04 opens the correct lemma in recurring contexts without guessing an unreso
  expect(notation('Born in the 1990s.')).toContainEqual({short:'1990s',long:'1990년대'})
  expect(word('I need a 6-digit code.', 'code')).toEqual(['번호'])
  expect(word('I found a four-leaf clover.', 'four-leaf clover')).toEqual(['네잎클로버'])
+ expect(word('The cast took a bow.', 'bow')).toEqual(['인사'])
+ expect(word('She tied the ribbon in a bow.', 'bow')).toEqual(['나비매듭'])
+ expect(word('He is holding a bow.', 'bow')).toEqual(['활'])
+ expect(word('We saw the bow of the ship.', 'bow')).toEqual(['뱃머리'])
+ expect(word('I found a shiny beetle.', 'found')).toEqual(['찾다'])
+ expect(word('The students want to found a club.', 'found')).toEqual(['설립하다'])
+ expect(word('They founded a club.', 'founded')).toEqual(['설립하다'])
+ expect(word('I found it useful.', 'found')).toEqual(['여기다'])
+ expect(word('Her gums hurt.', 'gums')).toEqual(['잇몸'])
+ expect(word('He works at a construction site.', 'site')).toEqual(['현장'])
+ expect(word('We had lunch at the dining table.', 'dining table')).toEqual(['식탁'])
  expect(word('It is a twenty-minute walk to the station.', 'walk')).toEqual(['걸어서 가는 거리'])
  expect(word('It is a 15-minute walk.', 'walk')).toEqual(['걸어서 가는 거리'])
  expect(word('They pointed out that my points were about to expire.', 'points')).toEqual(['적립 포인트'])

@@ -197,3 +197,10 @@
 2|자연|four-leaf clover|네잎클로버/네 잎 클로버|Have you ever found a four-leaf clover?|네잎클로버를 찾아본 적이 있어요?|잎이 네 장인 클로버를 말해요. four-leaf에서 leaf는 단수로 써요.|four-leaf clovers
 2|건강|lower back|허리/등 아래쪽/허리 부분|My lower back hurts.|허리가 아파요.|등의 아래쪽을 가리켜요. 허리 통증은 lower back pain이라고 해요.
 1|학교|high school|고등학교|We went to the same high school.|우리는 같은 고등학교에 다녔어요.|미국에서 고등학교에 다닌다고 말할 때는 in high school이라고 해요.|high schools
+2|여행|roller coaster|롤러코스터/롤러 코스터|I rode the tallest roller coaster in the park.|공원에서 가장 높은 롤러코스터를 탔어요.|경사가 급한 레일 위를 빠르게 오르내리는 놀이 기구예요.|roller coasters
+2|일상|dining table|식탁|A glass chandelier hangs above the dining table.|식탁 위에 유리 샹들리에가 달려 있어요.|식사할 때 둘러앉는 탁자예요. 식사를 하는 공간은 dining room이라고 해요.|dining tables
+3|기술|stainless steel|스테인리스강/스테인리스/스테인레스강|The sink is made of stainless steel.|싱크대는 스테인리스강으로 만들었어요.|녹이 잘 슬지 않는 강철을 말해요. 재질을 말할 때 made of 뒤에 붙여요.
+3|일상|paving stone|포장용 돌/포석/보도블록/포장석|I pulled a weed from between the paving stones.|보도블록 사이에 난 잡초를 하나 뽑았어요.|통로나 마당에 놓는 납작한 돌이나 블록이에요.|paving stones
+3|취미|live action|실사/실사 촬영|The film mixes live action with animation.|이 영화는 실사와 애니메이션을 섞었어요.|실제 인물이나 사물을 카메라로 촬영한 부분이에요.
+2|자연|water vapor|수증기/물의 증기|Water vapor is a gas.|수증기는 기체예요.|물이 기체가 된 상태를 가리켜요.
+2|일상|plenty of|많은/충분한/넉넉한/아주 많은|This room gets plenty of sunlight in the morning.|이 방은 아침에 햇빛이 잘 들어요.|필요한 만큼 또는 그보다 더 많이 있다는 뜻이에요.

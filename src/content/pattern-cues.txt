@@ -28,3 +28,6 @@ have|have|증상이 있다|symptom-state
 have|had|증상이 있다|symptom-before symptom-nurse symptom-seen symptom-concern symptom-work
 have|have|경험이 있다|people-cv
 have|have|~하게 하다|shop-replace
+find|find|찾다|way-map way-close object-find object-help object-call object-run
+find|found|찾다|object-by object-return
+find|find|여기다|play-health

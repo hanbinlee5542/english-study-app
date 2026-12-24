@@ -86,3 +86,70 @@ high|3|자연|명사|최고 기온/최고 온도|날씨 예보에서 하루 중 
 low|3|자연|명사|최저 기온/최저 온도|날씨 예보에서 하루 중 가장 추울 때의 온도|Tonight's low will be forty degrees.|오늘 밤 최저 기온은 화씨 40도일 거예요.
 high|2|일상/자연|부사|높이/높게|하늘 쪽으로 멀리 올라가는 모습|The bird flew high above the trees.|새가 나무 위로 높이 날았어요.
 low|2|일상/자연|부사|낮게/낮은 곳에|새가 지면과 가까운 곳을 나는 모습|The bird flew low over the water.|새가 수면 위로 낮게 날았어요.
+aboard|2|여행|부사|탑승하여/타고/배 안에/기내에/차 안에|교통수단에 올라 승객이 된 상황|The cabin crew welcomed us aboard.|승무원들이 우리를 기내에서 반갑게 맞아 줬어요.
+aboard|3|여행|전치사|~에 타고/~에 탑승하여/~을 타고/~에 승선하여|이동할 때 이용하는 교통수단을 바로 뒤에 붙이는 말|There were fifty passengers aboard the ship.|배에는 승객 쉰 명이 타고 있었어요.
+brake|2|여행|명사|브레이크/제동 장치|자동차를 멈추기 위해 점검하는 부품|A mechanic will check the brakes.|정비사가 브레이크를 점검할 거예요.
+brake|3|여행|동사|브레이크를 밟다/제동을 걸다/브레이크를 걸다|자동차를 몰다가 속도를 줄이는 동작|I had to brake suddenly.|갑자기 브레이크를 밟아야 했어요.
+gear|2|여행|명사|기어/변속 장치|운전하면서 속도에 맞춰 바꾸는 것|Press the clutch before you change gears.|기어를 바꾸기 전에 클러치를 밟으세요.
+gear|3|취미/여행|명사|장비/용품/도구|야외 활동에 필요한 물건을 통틀어 부르는 말|Where do you keep your camping gear?|캠핑 장비는 어디에 보관해요?
+via|3|여행|전치사|~을 경유하여/~을 거쳐/~를 경유해/~을 경유해|목적지까지 가는 도중에 들르는 곳을 나타낼 때|We flew to Rome via London.|우리는 런던을 거쳐 로마로 갔어요.
+via|3|기술/직장|전치사|~을 통해/~를 통해/~으로/~로/~을 이용해|연결하거나 전달하는 방법을 소개할 때|I connected my headphones via Bluetooth.|블루투스로 헤드폰을 연결했어요.
+fairly|2|일상|부사|꽤/상당히/제법/비교적|정도가 어느 정도인지 형용사 앞에서 설명할 때|The test was fairly easy.|시험은 꽤 쉬웠어요.
+fairly|3|직장/사회|부사|공정하게/공평하게/정당하게|사람을 차별하지 않고 대하거나 몫을 나누는 방식|We need to allocate funds fairly.|우리는 자금을 공정하게 배분해야 해요.
+aim|2|일상/사회|동사|목표로 하다/~하려고 하다/~하는 것을 목표로 하다|달성하려는 결과를 동사로 설명할 때|The program aims to promote healthy eating.|이 프로그램은 건강한 식습관을 장려하는 데 목표를 두고 있어요.
+aim|2|직장/학교|명사|목표/목적/의도|계획을 세울 때 정하는 도달점|Our main aim is to save time.|우리의 주요 목표는 시간을 절약하는 거예요.
+aim|3|취미|동사|겨누다/조준하다/겨냥하다|화살을 쏘려는 방향에 맞추는 동작|Aim the arrow at the target.|과녁을 향해 화살을 겨누세요.
+stuff|1|일상|명사|물건/것들/짐/물건들|여러 소지품을 한꺼번에 가리키는 편한 표현|Where should I put my stuff?|제 짐을 어디에 두면 될까요?
+stuff|3|일상/자연|동사|잔뜩 채우다/쑤셔 넣다/채워 넣다/가득 채우다|좁은 곳에 무언가를 많이 밀어 넣는 동작|The chipmunk stuffed its cheeks with seeds.|다람쥐가 볼에 씨앗을 잔뜩 채워 넣었어요.
+lap|2|일상|명사|무릎/무릎 위/넓적다리 위|앉은 사람이 고양이를 올려놓을 수 있는 신체 부위|The cat jumped onto my lap.|고양이가 제 무릎 위로 뛰어올랐어요.
+lap|2|취미|명사|한 바퀴/바퀴/한 바퀴 돌기|경기장을 도는 거리를 세는 단위|We ran two laps around the track.|우리는 운동장을 두 바퀴 돌았어요.
+hood|2|쇼핑/일상|명사|후드/옷에 달린 모자/모자|비가 올 때 겉옷에 붙은 부분을 머리에 쓰는 상황|This jacket has a hood.|이 재킷에는 후드가 달려 있어요.
+hood|3|여행|명사|보닛/자동차 보닛/후드/엔진 덮개|차량 앞에서 엔진을 확인할 때 여는 부분|The mechanic opened the hood.|정비사가 보닛을 열었어요.
+action|2|일상|명사|행동/행위/행실|어떤 사람이 실제로 하는 일|His actions show his true character.|그의 행동을 보면 진짜 성격을 알 수 있어요.
+action|2|사회/직장|명사|조치/대응/대책|문제를 해결하기 위해 취하는 수단|We need to take action now.|지금 바로 조치를 취해야 해요.
+tank|2|자연|명사|수조/어항|관상용 물고기를 기르는 곳|There are two goldfish in the tank.|어항에 금붕어 두 마리가 있어요.
+tank|2|여행/기술|명사|탱크/저장 탱크/저장통/연료통|액체나 기체를 넣어 보관하는 용기|The gas tank is almost empty.|연료통이 거의 비었어요.
+tank|3|사회|명사|전차/탱크|무한궤도로 움직이는 무장 차량|The museum has an old army tank.|박물관에는 오래된 군용 전차가 있어요.
+reflection|3|자연/일상|명사|비친 모습/반사된 모습/반사/반사된 상|거울이나 물 위에서 자기 얼굴을 볼 때|The dog growled at its reflection in the mirror.|개가 거울에 비친 자기 모습을 보고 으르렁거렸어요.
+reflection|4|감정/학교|명사|성찰/숙고/곰곰이 생각함/반성|결정을 앞두고 깊이 되돌아보는 일|After some reflection, I changed my mind.|곰곰이 생각해 보고 마음을 바꿨어요.
+spray|3|일상|명사|분무제/스프레이/분사제|병에 담아 뿌려 쓰는 제품|Is that spray an insecticide?|저 스프레이는 살충제인가요?
+spray|2|일상/자연|동사|뿌리다/분사하다/분무하다|액체를 작은 방울로 흩어지게 하는 동작|Spray a little water on the leaves.|잎에 물을 조금 뿌려 주세요.
+snap|3|일상/자연|동사|뚝 부러지다/똑 부러지다/부러뜨리다/부러지다/끊어지다|나뭇가지나 줄이 둘로 갈라질 때|I heard a twig snap behind me.|뒤에서 나뭇가지가 뚝 부러지는 소리가 났어요.
+snap|3|취미|동사|재빨리 찍다/사진을 찍다/찍다|카메라로 한 장면을 빠르게 남길 때|I snapped a photo of the sunset.|일몰 사진을 얼른 한 장 찍었어요.
+paddle|2|취미/자연|동사|물을 젓다/노를 젓다/헤엄치다/물장구를 치다|물 위에서 발이나 도구로 앞으로 나아갈 때|The duck paddled with its webbed feet.|오리가 물갈퀴가 달린 발로 물을 저었어요.
+paddle|3|취미|명사|노/패들|두 손에 쥐고 카누를 움직이는 도구|He dropped his paddle in the water.|그는 물에 노를 떨어뜨렸어요.
+streak|3|자연|동사|쏜살같이 지나가다/번개처럼 스쳐 가다/쏜살같이 가다/빠르게 지나가다|아주 빠른 속도로 시야를 가로지르는 움직임|I saw a bright meteor streak across the sky.|밝은 유성 하나가 하늘을 가로질러 쏜살같이 지나가는 걸 봤어요.
+streak|3|자연/일상|명사|줄무늬/줄/가닥|다른 색이 가늘고 길게 난 자국|She has a streak of gray in her hair.|그녀의 머리 한쪽에 흰머리가 한 줄 나 있어요.
+streak|3|취미|명사|연속 기록/연속/연달아 일어나는 일|여러 경기의 결과가 같은 흐름을 이어 갈 때|Our winning streak ended on Friday.|우리의 연승 기록은 금요일에 끝났어요.
+plus|1|학교|명사|더하기 기호/플러스 기호/더하기/플러스|덧셈에서 두 수 사이에 쓰는 부호|Write a plus sign between the numbers.|두 수 사이에 더하기 기호를 쓰세요.
+plus|1|학교|전치사|더하기/~을 더한/플러스|두 수의 합을 말로 읽을 때|Two plus three is five.|2 더하기 3은 5예요.
+minus|1|학교|명사|빼기 기호/마이너스 기호/빼기/마이너스|뺄셈에서 두 수 사이에 쓰는 부호|You forgot the minus sign.|빼기 기호를 빠뜨렸어요.
+minus|1|학교|전치사|빼기/~을 뺀/마이너스|어떤 수에서 다른 수를 덜어 낼 때|Five minus two is three.|5 빼기 2는 3이에요.
+minus|2|자연|형용사|영하의/영하/마이너스의|기온이 0도 아래인 경우|It was minus five degrees this morning.|오늘 아침 기온은 영하 5도였어요.
+french|1|학교|명사|프랑스어/불어|파리에서 일상적으로 사용하는 언어|Do you speak French?|프랑스어를 하세요?
+french|1|학교/여행|형용사|프랑스의/프랑스식의/프랑스 사람의/프랑스어의|파리가 수도인 나라와 관련된 것을 꾸밀 때|She speaks English with a French accent.|그녀는 프랑스 억양으로 영어를 해요.
+spanish|1|학교|명사|스페인어/서반아어|마드리드와 멕시코시티에서 쓰는 언어|Is your brother fluent in Spanish?|형이 스페인어를 유창하게 하나요?
+spanish|1|학교/여행|형용사|스페인의/스페인식의/스페인 사람의/스페인어의|마드리드가 수도인 나라와 관련된 것을 꾸밀 때|We had dinner at a Spanish restaurant.|우리는 스페인 음식점에서 저녁을 먹었어요.
+greek|2|학교|명사|그리스어/희랍어|아테네에서 일상적으로 쓰는 언어|She can read ancient Greek.|그녀는 고대 그리스어를 읽을 수 있어요.
+greek|2|학교/여행|형용사|그리스의/그리스식의/그리스 사람의/그리스어의|아테네가 수도인 나라와 관련된 것을 꾸밀 때|The statue shows a Greek god holding a bow.|그 조각상은 활을 든 그리스 신을 묘사해요.
+dot|1|학교/기술|명사|점/작은 점|지도에 위치를 나타내는 작은 표시|The blue dot shows your position.|파란 점이 현재 위치를 나타내요.
+dot|4|자연|동사|점점이 들어서다/군데군데 있다/곳곳에 흩어져 있다/여기저기 박혀 있다|넓은 풍경 속에서 작은 것들이 띄엄띄엄 보일 때|Small houses dotted the hillside.|작은 집들이 산비탈에 점점이 들어서 있었어요.
+arrow|1|취미|명사|화살|활시위를 당겼다가 놓아 날려 보내는 물체|I learned how to shoot an arrow.|화살 쏘는 법을 배웠어요.
+arrow|1|기술/여행|명사|화살표/방향 표시|화면이나 표지판에 방향을 나타내는 기호|Click the arrow to collapse the menu.|메뉴를 접으려면 화살표를 클릭하세요.
+site|2|기술|명사|사이트/웹사이트/누리집|인터넷에서 여러 페이지로 구성된 공간|You can search the site by topic.|사이트에서 주제별로 검색할 수 있어요.
+site|2|여행/직장|명사|현장/부지/장소/터|어떤 작업이 진행되거나 건물이 있었던 곳|Wear a helmet at the construction site.|공사 현장에서는 안전모를 쓰세요.
+marble|3|기술|명사|대리석|건물이나 가구에 쓰이는 무늬가 있는 돌|The tabletop is a single slab of marble.|탁자 윗면은 통대리석 판 한 장이에요.
+marble|3|취미|명사|구슬/유리구슬|바닥에 굴리며 노는 작은 유리 공|The children played with glass marbles.|아이들이 유리구슬을 가지고 놀았어요.
+span|3|기술/여행|동사|가로지르다/걸쳐 있다/잇다|다리 등이 한쪽 끝에서 다른 끝까지 뻗어 있을 때|A footbridge spans the gorge.|보행자용 다리가 협곡을 가로질러 놓여 있어요.
+span|3|일상|명사|기간/시간/시간의 길이|어떤 일이 시작해서 끝날 때까지가 얼마나 긴지 나타내는 말|We moved twice in the span of a year.|우리는 1년 사이에 두 번 이사했어요.
+gum|2|음식|명사|껌/풍선껌/추잉검|입에서 계속 씹지만 삼키지 않는 간식|Would you like a piece of gum?|껌 하나 드릴까요?
+gum|3|건강|명사|잇몸/치은|치아를 둘러싸고 있는 부드러운 조직|My gums sometimes bleed when I brush my teeth.|이를 닦을 때 가끔 잇몸에서 피가 나요.
+bow|2|취미|명사|인사/절/허리 숙여 하는 인사|공연이 끝나고 무대에서 관객에게 예를 표할 때|The cast took a bow.|출연진이 허리를 숙여 인사했어요.|baʊ
+bow|2|일상|동사|절하다/고개를 숙이다/인사하다/허리를 굽히다|상대에게 예의를 갖춰 몸을 앞으로 기울이는 동작|They bowed to the audience.|그들은 관객에게 허리를 숙여 인사했어요.|baʊ
+bow|3|취미|명사|활|화살을 날리려고 양 끝에 줄을 건 도구|He picked up his bow and arrow.|그는 활과 화살을 집어 들었어요.|boʊ
+bow|3|쇼핑|명사|나비매듭/리본 매듭/리본|선물 상자에 띠를 양쪽으로 둥글게 묶어 만든 장식|She tied the ribbon in a bow.|그녀는 리본을 나비매듭으로 묶었어요.|boʊ
+bow|4|여행|명사|뱃머리/선수|배의 앞쪽 끝부분|We stood at the bow of the ship.|우리는 뱃머리에 서 있었어요.|baʊ
+whistle|2|취미|명사|호루라기/호각|심판이 경기 중 신호를 보낼 때 입으로 부는 도구|The referee blew the whistle to stop the game.|심판이 경기를 멈추려고 호루라기를 불었어요.
+whistle|2|일상|동사|휘파람을 불다/휘파람 불다|입술을 오므리고 가락에 맞춰 소리를 낼 때|Can you whistle this tune?|이 곡을 휘파람으로 불 수 있어요?
+relay|3|취미|명사|계주/릴레이/이어달리기|한 팀이 차례로 구간을 나누어 뛰는 경기|Our team won bronze in the relay.|우리 팀은 계주에서 동메달을 땄어요.
+relay|4|직장|동사|전달하다/전하다/중계하다|다른 사람에게 소식이나 정보를 보내 줄 때|Could you relay the message to her?|그녀에게 이 메시지를 전해 줄 수 있나요?

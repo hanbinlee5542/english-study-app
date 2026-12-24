@@ -565,3 +565,34 @@ dip dips dipped dipping
 narrow narrower narrowest
 @noun
 basic basics
+@verb
+dot dots dotted dotting
+prop props propped propping
+span spans spanned spanning
+@degree
+shiny shinier shiniest
+@noun
+binoculars
+braille
+french
+spanish
+greek
+cardboard
+timing
+rainwater
+roadwork
+carpentry
+popcorn
+plenty
+marble:대리석
+marble:구슬 marbles
+gear:장비
+gear:기어 gears
+gum:껌
+gum:잇몸 gums
+stuff
+bedtime
+lunchtime
+tech
+plus pluses
+minus minuses

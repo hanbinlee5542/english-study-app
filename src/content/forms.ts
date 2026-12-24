@@ -64,7 +64,7 @@ function indexForms(bank:Item[]){
    const verb=parts.includes('동사')
    const degree=parts.some(pos=>['형용사','부사','한정사'].includes(pos))
    const forms=verb?irregular.get('verb '+term+':'+sense.ko)??irregular.get('verb '+term)??regularVerb(term)
-     :noun?irregular.get('noun '+term):degree?irregular.get('degree '+term+':'+sense.ko)??irregular.get('degree '+term):
+     :noun?irregular.get('noun '+term+':'+sense.ko)??irregular.get('noun '+term):degree?irregular.get('degree '+term+':'+sense.ko)??irregular.get('degree '+term):
       parts.includes('대명사')?irregular.get('pronoun '+term):undefined
    sense.variants=forms?.length?forms.join(' · '):undefined
    if(item.ko===sense.ko)item.variants=sense.variants

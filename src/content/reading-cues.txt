@@ -1649,3 +1649,76 @@ low|낮게|flew/fly/flying/hang/hung @;@ over
 high|높은|@ throughput
 low|낮은|@ latency
 high|높이|as @ as you can jump
+aboard|탑승하여|@ $;all @
+aboard|~에 타고|@ the/a/our/this/that ship/plane/bus/train/boat/flight
+brake|브레이크|the/my/your/our/front/rear/emergency @;@ pedal
+brake|브레이크를 밟다|to @;@ hard/suddenly/sharply;he/she/i/driver @
+gear|기어|change/changed/changing/switch/shift/first/second/third/reverse @;into @
+gear|장비|camping/hiking/climbing/fishing/sports/safety/rain/protective @
+via|~을 경유하여|@ london/rome/seoul/boston/chicago
+via|~을 통해|@ bluetooth/email/mail/text/phone/video
+fairly|꽤|@ easy/difficult/cheap/simple/common/large/good/quickly/soon
+fairly|공정하게|funds/money/work/everyone/people/employees/pay/treated @;@ and equally
+aim|목표로 하다|@ to;@ at reducing/improving
+aim|목표|main/primary/our/the/my/your/his/her @;@ of the
+aim|겨누다|@ the/your arrow/camera;@ at the target
+stuff|물건|my/your/her/his/our/their/some/this/all @;all this @
+stuff|잔뜩 채우다|@ its cheeks;@ the/your/my bag/pillow/envelope;@ it into
+lap|무릎|on/onto/into/in my/his/her/your/their @;off my/his/her @
+lap|한 바퀴|one/two/three/four/last/final/another/# @;@ around
+hood|후드|jacket has a @;without a @;pulled up my/his/her @
+hood|보닛|open/opened/raised/under the @;@ of the car
+action|행동|his/her/your/their/my/our @;@ speak louder
+action|조치|take/took/taken/taking/immediate/legal/further @
+tank|수조|fish/separate @;goldfish/fish in the @;@ for freshwater
+tank|탱크|gas/fuel/water/storage/oxygen @;fill/filled the @
+tank|전차|army/military/battle @
+reflection|비친 모습|my/his/her/your/its @ in/on;@ in the mirror/water;@ of light
+reflection|성찰|after some/careful/much @;time for @;upon/on further @
+spray|분무제|that/this/hair/bug/insect @;@ bottle
+spray|뿌리다|@ a little water;@ the leaves/plants;@ water on/over;to @
+snap|뚝 부러지다|twig/branch/rope/stick/handle @;@ in half
+snap|재빨리 찍다|@ a/the/another/one photo/picture;@ photos/pictures
+paddle|물을 젓다|duck/ducks/we/they/i @;@ the canoe;@ across the lake
+paddle|노|his/her/my/the/a/your @;@ in the water
+streak|쏜살같이 지나가다|meteor @;@ across/past/through
+streak|줄무늬|a @ of;a white/red/black @;@ of light
+streak|연속 기록|winning/losing @;on a @
+plus|더하기 기호|@ sign;the @ button
+plus|더하기|one/two/three/four/five/six/seven/eight/nine/ten/# @
+minus|빼기 기호|@ sign;the @ button
+minus|빼기|one/two/three/four/five/six/seven/eight/nine/ten/# @
+minus|영하의|@ * degrees;is/was/it's @ #
+french|프랑스어|speak/speaks/learn/study/in @;@ is my/your/her/his
+french|프랑스의|@ accent/national/food/art/movie/film/bread/wine/music
+spanish|스페인어|speak/speaks/learn/study/in @;@ is my/your/her/his
+spanish|스페인의|@ restaurant/food/art/movie/film/bread/wine/music/accent
+greek|그리스어|speak/speaks/learn/study/read/in @;ancient @ $
+greek|그리스의|@ god/gods/food/art/temple/yogurt/salad/myth
+dot|점|blue/green/red/black/white/small/a/the @;@ on the map
+dot|점점이 들어서다|houses/trees/flowers/boats @;@ the hillside/landscape
+arrow|화살|shoot/shot an/the @;bow and @;aim the @
+arrow|화살표|click/tap/follow the @;left/right/up/down/blue/red @;@ key
+site|사이트|search/browse/bookmark the/this @;web/news/shopping @
+site|현장|construction/building/historic/archaeological @;@ of the accident/battle;on @
+marble|대리석|slab/piece of @;made of @;@ floor/steps/statue;white/black @
+marble|구슬|glass/blue/red @;played with @;bag of @
+span|가로지르다|bridge/footbridge @;@ the river/gorge
+span|기간|the/a/short/brief/attention/life @;@ of a/one/two
+gum|껌|chew/chewing/bubble/mint @;piece of @
+gum|잇몸|my/your/healthy/sore @;@ bleed/hurt/disease
+bow|인사|take/took/taking a @;gave a @
+bow|절하다|@ to the audience;he/she/we/they @;@ deeply/politely;@ his/her/my/your head
+bow|활|@ and arrow/arrows;holding a @;draw/drew his/her/the @
+bow|나비매듭|in/into a @;pink/red/silk @;@ on the gift/box
+bow|뱃머리|@ of the ship/boat;at the @
+whistle|호루라기|the/a/his/her @;@ blew
+whistle|휘파람을 불다|can/could you @;@ a/this/the tune;he/she/i @
+relay|계주|in the @;@ race/team
+relay|전달하다|@ the/my/your/this message/news/information;@ it to
+find|여기다|@ it much easier/harder;@ it compelling/easier/harder/useful/important;@ playing basketball
+find|찾다|@ it anywhere/right/there;@ the train/front;@ my/your/their/her/his/the key;@ online;@ anyone/what;@ a quiet beach
+find|찾다|@ a/the rare/clay/shiny/four-leaf;@ a/the problem with;@ this jacket;@ a/the mistake;@ the answer
+found|설립하다|to @ a/the/an;we/they @ a new company;will/would/could @ a/the/an
+high|최고 기온|@ could reach;expect @ in
+low|최저 기온|@ will be in

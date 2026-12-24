@@ -354,3 +354,17 @@ rent:빌리다 lease:임차하다
 lightweight light:가벼운
 horizontal / vertical
 rigid / flexible
+aloud / silently
+beneath under
+perfectly completely entirely
+lately recently
+familiar / unfamiliar
+gear:장비 equipment
+bookshop bookstore
+technology tech
+site:사이트 website
+found establish
+aim:목표 goal:목표 purpose
+plus:더하기_기호 / minus:빼기_기호
+plus:더하기 / minus:빼기
+paperback / hardcover

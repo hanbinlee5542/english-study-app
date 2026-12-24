@@ -1,0 +1,45 @@
+import {z} from 'zod'
+import {checkCounts,checkPlan,releasePlan} from './beta-policy.ts'
+import {releaseShape,type Release} from '../src/beta/release.ts'
+
+export const suites=['validation','unit','build','beta','pc','mobile','cloud'] as const
+export const phones=['iphone-browser','iphone-installed','android-browser','android-installed'] as const
+export const realChecks=['check-https','beta-https','external-mail','invited-study','two-device-sync','operator','free-tier'] as const
+const sha=z.string().regex(/^[\da-f]{64}$/)
+const proof=z.object({candidate:sha,at:z.iso.datetime(),passed:z.literal(true),hash:sha})
+const automated=proof.extend({tests:z.number().int().positive()})
+const device=proof.extend({
+ model:z.string().trim().min(2),os:z.string().trim().min(2),browser:z.enum(['Safari','Chrome']),installed:z.boolean(),
+ signIn:z.literal(true),study:z.literal(true),listening:z.literal(true),deniedMic:z.literal(true),
+ resume:z.literal(true),offline:z.literal(true)
+})
+const observations=z.object({automatic:z.record(z.string(),z.unknown()),devices:z.record(z.string(),z.unknown()),real:z.record(z.string(),z.unknown())})
+export type Candidate={localid:string,preview:boolean,release:Release,audit:{grades:unknown}}
+
+// The command-line operator checks the proof files before this final decision.
+// A mock browser, a build or a content percentage alone cannot open a site.
+export function evaluate(candidate:Candidate,evidence:unknown,plan:unknown,live:unknown){
+ const reasons=checkPlan(plan,live)
+ const requested=releasePlan.safeParse(plan)
+ if(candidate.preview!==false||!sha.safeParse(candidate.localid).success||!releaseShape(candidate.release)||
+  !requested.success||requested.data.scope!==candidate.release.scope)reasons.push('배포 후보 또는 범위 불일치')
+ const {rows,issues}=checkCounts(candidate.audit.grades,requested.success?requested.data.scope:'intro')
+ reasons.push(...issues)
+ const result=observations.safeParse(evidence)
+ const input=result.success?result.data:{automatic:{},devices:{},real:{}}
+ function valid(value:{candidate:string,at:string}|undefined){
+  return value?.candidate===candidate.localid&&Date.parse(value.at)<=Date.now()
+ }
+ const automatic:string[]=[],external:string[]=[],hardware:string[]=[]
+ for(const name of suites)if(!valid(automated.safeParse(input.automatic[name]).data))automatic.push(name)
+ for(const name of realChecks)if(!valid(proof.safeParse(input.real[name]).data))external.push(name)
+ for(const name of phones){
+  const result=device.safeParse(input.devices[name]).data
+  if(!result||!valid(result)||result.installed!==name.endsWith('installed')||
+    result.browser!==(name.startsWith('iphone')?'Safari':'Chrome'))hardware.push(name)
+ }
+ if(automatic.length)reasons.push('회귀 시험 대기 '+automatic.join(', '))
+ if(external.length)reasons.push('실제 서비스 확인 대기 '+external.join(', '))
+ if(hardware.length)reasons.push('실기기 확인 대기 '+hardware.join(', '))
+ return {ready:reasons.length===0,reasons,rows,automatic,external,hardware}
+}

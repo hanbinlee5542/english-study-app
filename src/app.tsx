@@ -1,5 +1,6 @@
 import {createContext, useCallback, useContext, useEffect, useMemo, useLayoutEffect, useRef, useState, type ReactNode} from 'react'
 import {betaBuild} from './beta/edition'
+import {runtime} from './beta/runtime'
 import {releaseView} from './beta/visibility'
 import type {Usage} from './content/reading'
 import type {ReadingPoint} from './ui/listView'
@@ -55,6 +56,13 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
  const bank=useMemo(()=>collect(storedProfile.meta),[collect,storedProfile.meta])
  const items=useMemo(()=>new Map(bank.map(i=>[i.id,i])),[bank])
  const profile=useMemo(()=>betaBuild?releaseView(storedProfile,items):storedProfile,[storedProfile,items])
+ useLayoutEffect(()=>{
+  if(!betaBuild)return
+  const access=runtime()
+  access.flush=flush
+  window.addEventListener('dayling-pause',silence)
+  return ()=>{access.flush=undefined;window.removeEventListener('dayling-pause',silence)}
+ },[flush])
  const changePrefs=(patch:Partial<Prefs>)=>update(p=>({...p,prefs:{...p.prefs,...patch,updated:Date.now()}}))
  const changeMeta=(id:string,patch:Partial<Meta>,editing?:Meta)=>update(p=>editMeta(p,id,patch,editing))
  const notifyStored=(message:string)=>{
@@ -187,10 +195,12 @@ export function useStudyTimer(enabled:boolean,session?:string,question?:string){
   const pulse=()=>clock.advance(performance.now())
   const signal=()=>clock.interact(performance.now())
   const suspend=()=>clock.setRunning(false,performance.now())
-  const resume=()=>clock.setRunning(!document.hidden,performance.now())
+  const resume=()=>clock.setRunning(!document.hidden&&(!betaBuild||!document.getElementById('root')?.inert),performance.now())
   const interval=window.setInterval(pulse,1000)
   const events=['pointerdown','keydown','touchstart','scroll','input']
   for(const event of events)window.addEventListener(event,signal,{passive:true})
+  window.addEventListener('dayling-pause',suspend)
+  window.addEventListener('dayling-resume',resume)
   window.addEventListener('blur',suspend)
   window.addEventListener('focus',resume)
   window.addEventListener('pagehide',suspend)
@@ -200,7 +210,9 @@ export function useStudyTimer(enabled:boolean,session?:string,question?:string){
     clearInterval(interval)
     current.current=null
     for(const event of events)window.removeEventListener(event,signal)
-    window.removeEventListener('blur',suspend)
+    window.removeEventListener('dayling-pause',suspend)
+   window.removeEventListener('dayling-resume',resume)
+   window.removeEventListener('blur',suspend)
     window.removeEventListener('focus',resume)
     window.removeEventListener('pagehide',suspend)
     window.removeEventListener('pageshow',resume)

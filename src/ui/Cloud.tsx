@@ -2,6 +2,7 @@ import {useEffect,useRef,useState} from 'react'
 import { Cloud,RefreshCcw,LogIn, LogOut } from 'lucide-react'
 import { useApp,useStoredHere } from '../app'
 import {requestCode,signIn,loginWarning} from '../storage/cloud'
+import {betaBuild} from '../beta/edition'
 import {pendingErasures,removeProfile} from '../storage/db'
 import {discardAccountDraft} from '../storage/pending'
 import {resolveConflict} from '../storage/merge'
@@ -104,8 +105,8 @@ export function Connection(){
     {prompt==='login'?<><p>{sent?'이메일의 로그인 링크를 이 브라우저에서 열어 주세요. 숫자 코드가 왔다면 아래에 입력하세요.':'이메일로 가입하거나 로그인할 수 있어요. 계정에 연결한 학습 기록은 동기화 서버에 저장돼요.'}</p>
       <label>이메일<input type="email" value={email} onChange={e=>setEmail(e.target.value)} disabled={sent||pending} autoComplete="email" required/></label>
       {sent&&<label>인증 코드<input inputMode="numeric" autoComplete="one-time-code" value={code} disabled={pending} onChange={e=>setCode(e.target.value)} pattern="[0-9]{6,12}" maxLength={12} required/></label>}</>:
-      prompt==='delete'?<><p>이 계정의 서버 기록과 현재 브라우저에 저장된 계정 자료가 삭제돼요. 게스트 기록은 남아요. 다른 기기의 로컬 사본은 별도로 지워야 해요. 삭제 후 복원할 수 없어요.</p><label>이메일을 입력해 확인하세요<input type="email" disabled={pending} value={email} onChange={e=>setEmail(e.target.value)} required/></label></>:
-      <p>기존 게스트 화면으로 돌아가요. {cloud.pending>0?'아직 전송하지 못한 기록은 이 기기에서 다시 로그인하면 동기화할 수 있어요.':''}</p>}
+      prompt==='delete'?<><p>이 계정의 서버 기록과 현재 브라우저에 저장된 계정 자료가 삭제돼요. {!betaBuild&&'게스트 기록은 남아요. '}다른 기기의 로컬 사본은 별도로 지워야 해요. 삭제 후 복원할 수 없어요.</p><label>이메일을 입력해 확인하세요<input type="email" disabled={pending} value={email} onChange={e=>setEmail(e.target.value)} required/></label></>:
+      <p>{betaBuild?'이 기기에서 로그아웃해요. ':'기존 게스트 화면으로 돌아가요. '}{cloud.pending>0?'아직 전송하지 못한 기록은 이 기기에서 다시 로그인하면 동기화할 수 있어요.':''}</p>}
     {prompt==='delete'&&!online&&<small role="status">인터넷에 연결하면 계정을 삭제할 수 있어요.</small>}
     {error&&<span className="danger" role="alert">{error}</span>}
     <button type="submit" className="primary" disabled={disabled}>{pending?'처리 중…':prompt==='login'?sent?'로그인':'로그인 메일 받기':prompt==='delete'?'계정과 학습 기록 영구 삭제':'로그아웃'}</button>

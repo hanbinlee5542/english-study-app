@@ -66,12 +66,14 @@ export function Speak({answer,record,fallback,paused}:{answer:string,record:(val
  },[paused])
  useEffect(()=>{
   const hide=()=>{if(document.hidden)interrupt()}
+  window.addEventListener('dayling-pause',interrupt)
   window.addEventListener('pagehide',interrupt)
   window.addEventListener('offline',interrupt)
   document.addEventListener('visibilitychange',hide)
   return ()=>{
    abort()
    document.removeEventListener('visibilitychange',hide)
+   window.removeEventListener('dayling-pause',interrupt)
    window.removeEventListener('pagehide',interrupt)
    window.removeEventListener('offline',interrupt)
   }

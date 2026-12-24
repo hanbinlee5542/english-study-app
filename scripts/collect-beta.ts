@@ -157,6 +157,7 @@ export function collect(scope:Scope){
  }
  for(const i of eligible)addReading(i)
  const byId=new Map(baseItems.map(i=>[i.id,i]))
+ const phraseIds=new Set(items.filter(i=>i.level===2).map(i=>i.en))
  for(const [n,item] of items.entries()){
   const original=byId.get(item.id)!
   const scene=legacyScene(item.id)
@@ -173,7 +174,7 @@ export function collect(scope:Scope){
   }
   if(previous.length)material.prior.push([n,previous])
   const action=actionFor(original)
-  if(action)material.actions.push([n,action])
+  if(action)material.actions.push([n,{offset:action.offset,skip:action.skip,phrase:phraseIds.has(action.phrase)?action.phrase:''}])
   const forms=formsForPhrase(original)
   if(forms)material.phraseForms.push([n,forms])
  }

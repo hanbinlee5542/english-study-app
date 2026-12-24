@@ -1,0 +1,26 @@
+import type {SupabaseClient} from '@supabase/supabase-js'
+import type {Release,Channel} from './release'
+
+export type DeviceStatus={
+ ready:boolean,bytes:number,until:number,update:boolean,connected:boolean,
+ admin:boolean,version:Release,channel:Channel,issue?:string
+}
+export type AccessRuntime={
+ account:{id:string,email:string}
+ client:SupabaseClient
+ status:()=>DeviceStatus
+ subscribe:(listener:()=>void)=>()=>void
+ check:()=>Promise<void>
+ logout:()=>Promise<void>
+ administrator:()=>void
+ flush?():Promise<void>
+}
+
+declare global{
+ var daylingAccess:AccessRuntime|undefined
+}
+export function runtime(){
+ const value=globalThis.daylingAccess
+ if(!value)throw Error('접근 권한을 다시 확인해 주세요.')
+ return value
+}

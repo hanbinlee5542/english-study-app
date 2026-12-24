@@ -175,6 +175,8 @@ class PageBoundary extends Component<{children:ReactNode},{failed:boolean}>{
 function App(){
  const {route,view,message,overlay,saveError,storedProfile:profile,go,retrySave,flush,temporary,cloud}=useApp()
  useEffect(()=>{document.title=titles[route.page]+' · Dayling'},[route.page])
+ if(betaBuild&&!cloud.error&&!Object.keys(profile.sessions).length&&navigator.onLine&&globalThis.daylingAccess?.status().connected&&
+   (!cloud.initialized||(!cloud.at&&cloud.busy)))return <div className="center" role="status">계정의 학습 기록을 확인하고 있어요.</div>
  const pagesMap:Record<Route,ReactNode>={home:<Home/>,learn:<Learn/>,review:<Review/>,words:<Words key={route.id}/>,stats:<Stats/>,settings:<SettingsPage/>,study:<Study/>,result:<Results/>,cards:<Cards key="cards"/>,player:<Cards key="player"/>}
  const content=pagesMap[route.page]
  return <>
@@ -237,6 +239,7 @@ async function startApp() {
     const user=await currentUser()
     const initial=await readLocal(user.id)
     if(initial.erased&&user.id!==localAccount.id){
+      if(betaBuild)throw Error('이 계정은 삭제되었어요.')
       forgetErasedAccount(user.id)
       return {user:localAccount,initial:await readLocal(localAccount.id)}
     }
@@ -257,6 +260,10 @@ async function startApp() {
     const {user,initial}=data.value
     root.render(<Provider initial={initial} user={user}><App/></Provider>)
   } else {
+    if(betaBuild){
+     root.render(<section className="center paper stack"><h2>계정 기록을 열 수 없어요</h2><p>기기의 저장 공간과 계정 상태를 확인한 뒤 다시 시도해 주세요.</p><button className="primary" onClick={()=>location.reload()}>다시 시도</button><button className="secondary" onClick={()=>void globalThis.daylingAccess?.logout()}>로그아웃</button></section>)
+     return
+    }
     root.render(<section className="center paper stack"><h2>기기 저장소를 열 수 없어요</h2><p>브라우저의 저장소 설정을 확인하거나 일반 창으로 다시 열어 주세요. 임시 학습은 새로고침하면 기록이 사라져요.</p><button className="primary" onClick={()=>location.reload()}>다시 시도</button><button className="secondary" onClick={()=>root.render(<Provider temporary initial={{...emptyHead,profile:initialProfile()}}><App/></Provider>)}>임시로 학습하기</button></section>)
   }
   prepareOffline()

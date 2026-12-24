@@ -1,6 +1,6 @@
 import type {Item,Profile,Question,Session} from '../domain/model'
 import {recordedSense} from '../domain/legacySenses'
-import {issuedEdition} from '../domain/editions'
+import {issuedEdition,validEdition} from '../domain/editions'
 import {inSense} from '../domain/senses'
 import {gradeLimit} from './edition'
 
@@ -33,7 +33,7 @@ function optionValues(items:Map<string,Item>){
 
 export function issuedHere(q:Question,items:Map<string,Item>){
  const item=items.get(q.item)
- if(!item||!visibleMeaning(item,q.sense))return false
+ if(!item||!visibleMeaning(item,q.sense)||!validEdition(q,item))return false
  const original=inSense(issuedEdition(item,q),q.sense)
  return !q.choices.length||q.choices.every(value=>value===original.ko||value===q.personal?.ko||optionValues(items).has(value))
 }

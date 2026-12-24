@@ -1,3 +1,5 @@
+import {betaBuild} from '../beta/edition'
+import {runtime} from '../beta/runtime'
 import type {SupabaseClient} from '@supabase/supabase-js'
 import {useCallback,useEffect,useMemo,useRef,useState,type RefObject} from 'react'
 import {initialProfile,type Profile} from '../domain/model'
@@ -40,6 +42,7 @@ async function redeemLink(code:string){
  }
 }
 async function client(){
+ if(betaBuild)return runtime().client
  if(!enabled)throw new Error('이 설치본은 기기 저장 모드예요.')
  if(!instance){
    const {createClient}=await import('@supabase/supabase-js')
@@ -69,6 +72,7 @@ export function watchStartupAccount(change:()=>void){
  return ()=>window.removeEventListener('storage',listener)
 }
 export async function currentUser():Promise<Account>{
+ if(betaBuild)return runtime().account
  if(!enabled)return localAccount
  const url=new URL(location.href)
  const code=url.searchParams.get('code')
@@ -108,6 +112,7 @@ export async function currentUser():Promise<Account>{
  return localAccount
 }
 export async function requestCode(email:string){
+ if(betaBuild)throw Error('로그인 화면에서 인증해 주세요.')
  const api=await client()
  const emailRedirectTo=location.origin+location.pathname
  const {error}=await api.auth.signInWithOtp({email,options:{shouldCreateUser:true,emailRedirectTo}})
@@ -116,6 +121,7 @@ export async function requestCode(email:string){
  localStorage.setItem(requested,String(Date.now()))
 }
 export async function signIn(email:string,token:string){
+ if(betaBuild)throw Error('로그인 화면에서 인증해 주세요.')
  const api=await client()
  transitioning=true
  try{
@@ -141,6 +147,7 @@ export function forgetErasedAccount(id:string){
  }catch{/* The local deletion record also prevents reopening this account. */}
 }
 async function logout(id:string,erase=false){
+ if(betaBuild&&!erase)return runtime().logout()
  const api=await client()
  if(erase){
    const {error}=await api.rpc('dayling_delete_account',{expected_owner:id}).abortSignal(AbortSignal.timeout(20000))
@@ -149,6 +156,13 @@ async function logout(id:string,erase=false){
    // Once acknowledged, no subsequent error may issue a second deletion
    // or fall back to the signed-in view. Persist the retry before sign-out.
    const marked=await markErasure(id).then(()=>true,()=>false)
+   if(betaBuild){
+    runtime().flush=undefined
+    clearPlaylist()
+    discardAccountDraft(id)
+    await removeProfile(id,'confirmed').catch(()=>{})
+    return runtime().logout()
+   }
    await bounded(api.auth.signOut({scope:'local'}),6000).catch(()=>undefined)
    forgetErasedAccount(id)
    try{
@@ -274,7 +288,7 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
  const lock=useRef(false)
  const alive=useRef(true)
  const sync=useCallback(async()=>{
-   if(transitioning||!account||lock.current||!stampRef.current||!navigator.onLine)return
+   if((betaBuild&&!runtime().status().connected)||transitioning||!account||lock.current||!stampRef.current||!navigator.onLine)return
    lock.current=true
    setBusy(true)
    try{
@@ -292,7 +306,7 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
      }
      const result=await exchange(snapshot,stampRef.current,(revision,changes)=>
       receiveChanges(revision,changes,async(after_key,patch)=>{
-       if(!alive.current||transitioning||!navigator.onLine)throw Error('동기화를 멈췄어요.')
+       if(!alive.current||transitioning||!navigator.onLine||(betaBuild&&!runtime().status().connected))throw Error('동기화를 멈췄어요.')
        const args={expected:revision,patch,expected_owner:user.id}
        const legacy=()=>api.rpc('dayling_exchange',args).abortSignal(AbortSignal.timeout(20000))
        let response=legacyExchange?await legacy():
@@ -317,7 +331,7 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
   const onStorage=(event:StorageEvent)=>{
    // Supabase normally announces sign-out over BroadcastChannel. The browser
    // storage event still works on devices without that API.
-   if(!transitioning&&(event.key===authKey||event.key===null)&&!event.newValue)goToAccount()
+   if(!betaBuild&&!transitioning&&(event.key===authKey||event.key===null)&&!event.newValue)goToAccount()
   }
   window.addEventListener('storage',onStorage)
   let cancel=()=>{}
@@ -326,11 +340,11 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
    if(!alive.current)return
    const {data}=api.auth.onAuthStateChange((event,session)=>{
     if(transitioning)return
-    if(event==='SIGNED_OUT'||(event==='SIGNED_IN'||event==='INITIAL_SESSION')&&session?.user.id!==user.id)goToAccount()
+    if(!betaBuild&&(event==='SIGNED_OUT'||(event==='SIGNED_IN'||event==='INITIAL_SESSION')&&session?.user.id!==user.id))goToAccount()
    })
    cancel=()=>data.subscription.unsubscribe()
    const saved=await readStamp(user.id)
-   if(!saved){
+   if(!betaBuild&&!saved){
     const candidate=await readProfile(guest)
     if(Object.keys(changes(initialProfile(),candidate)).length>0){
      setCandidate(candidate)
@@ -383,10 +397,11 @@ export function useSync(user:Account,latest:RefObject<Profile>,profile:Profile,u
   const check=()=>{if(!document.hidden)void sync()}
   window.addEventListener('online',check)
   window.addEventListener('focus',check)
+  window.addEventListener('dayling-connected',check)
   const interval=setInterval(check,90000)
   check()
-  return ()=>{clearInterval(interval);window.removeEventListener('online',check);window.removeEventListener('focus',check)}
+  return ()=>{clearInterval(interval);window.removeEventListener('online',check);window.removeEventListener('focus',check);window.removeEventListener('dayling-connected',check)}
  },[account,online,sync])
- return {account,user,recovery,enabled,error,busy,transfer,received,at:stamp?.at||0,pending,sync:retrySync,mergeCandidate,mergeError,decideMerge,
+ return {account,user,recovery,enabled,error,busy,transfer,received,initialized:!!stamp,at:stamp?.at||0,pending,sync:retrySync,mergeCandidate,mergeError,decideMerge,
    logout:(erase=false)=>logout(user.id,erase)}
 }

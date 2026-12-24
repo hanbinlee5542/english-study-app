@@ -1,4 +1,5 @@
-import {introBuild,ceilingNotice} from '../beta/edition'
+import {CopyDetails} from '../beta/Details'
+import {betaBuild,introBuild,ceilingNotice} from '../beta/edition'
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react'
 import { ArrowDown, ArrowUp, ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Pause, CircleCheck, Keyboard, Turtle, BookOpen } from 'lucide-react'
 import {useApp,useStudyTimer} from '../app'
@@ -181,7 +182,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  // Register the shortcut before the first frame of each new question.
  useLayoutEffect(()=>{
   const onKey=(e:KeyboardEvent)=>{
-    if(modal||overlay||composing.current||e.isComposing||e.keyCode===229||document.querySelector('dialog[open]'))return
+    if(betaBuild&&document.getElementById('root')?.inert||modal||overlay||composing.current||e.isComposing||e.keyCode===229||document.querySelector('dialog[open]'))return
     const typing=e.target instanceof HTMLTextAreaElement||e.target instanceof HTMLInputElement
     if(e.repeat){
      if(e.key==='Enter'&&!e.shiftKey&&(typing||e.target===submitButton.current))e.preventDefault()
@@ -280,6 +281,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     <p>{temporary?'이 창에서만 이어갈 수 있어요. 창을 닫거나 새로고침하면 기록이 사라져요.':saveError?'이 기기에 저장하지 못했어요. 저장 공간을 확보한 뒤 다시 시도해 주세요.':'현재 문제와 작성 중인 답까지 저장해 두고 홈에서 이어갈 수 있어요.'}</p>
     <button className="primary" disabled={leaving} onClick={()=>setModal(null)}><Play size={16}/> 계속 학습하기</button>
     <button className="secondary" disabled={leaving} onClick={event=>void saveAndExit(event.currentTarget)}>{leaving?'저장 중…':temporary?'이 창에서 이어가기':'저장하고 나가기'}</button>
+    {betaBuild&&<CopyDetails item={item} type={q.type}/>}
     <button className="text-action" disabled={leaving} onClick={end}>{assessment?'진단 종료하기':'여기까지 학습하고 결과 보기'}</button>
    </div></Dialog>}
    {modal==='help'&&<Dialog title="키보드 단축키" close={()=>setModal(null)}><div className="stack">{[['답 확인 · 다음','Enter'],['보기 선택','1 – 4'],['음성 다시 듣기','Alt + P'],['힌트 열기','Alt + H'],['학습 나가기','Esc']].map(([a,b])=><div key={b} className="spread">{a}<kbd>{b}</kbd></div>)}<p className="sub">진단 중에는 힌트와 음성을 사용할 수 없어요.</p></div></Dialog>}

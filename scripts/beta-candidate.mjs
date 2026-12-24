@@ -1,0 +1,62 @@
+import {execFileSync} from 'node:child_process'
+import {readFileSync,readdirSync,existsSync,mkdirSync,writeFileSync} from 'node:fs'
+import {relative,resolve} from 'node:path'
+import {createHash} from 'node:crypto'
+import {checkCounts} from './beta-policy.ts'
+import {releaseShape} from '../src/beta/release.ts'
+import {suites,phones,realChecks,evaluate} from './beta-eligibility.ts'
+
+export const hash=x=>createHash('sha256').update(x).digest('hex')
+export const read=file=>readFileSync(file,'utf8')
+const json=file=>JSON.parse(read(file))
+const git=(...args)=>execFileSync('git',args,{encoding:'utf8',windowsHide:true}).trim()
+const sourcePaths=['src','scripts','public','content','tests','supabase','package.json','pnpm-lock.yaml','*.config.ts','tsconfig.json','index.html']
+export function candidate(){
+ const {localid,path}=json('.local/candidate.json')
+ if(!/^[0-9a-f]{64}$/.test(localid)||path!=='.local/editions/'+localid)throw Error('잘못된 후보 경로')
+ const source=json(path+'/manifest.json')
+ const {preview,release,digests,workerHashes,environment,audit,files}=source
+ if(preview!==false||!releaseShape(release)||source.localid!==localid||
+  hash(JSON.stringify({preview,release,digests,workerHashes,environment,audit,files}))!==localid)throw Error('빌드 판정값 오류')
+ if(git('status','--porcelain','--untracked-files=all','--',...sourcePaths)||
+  git('diff','--name-only',release.commit,'HEAD','--',...sourcePaths))throw Error('후보와 현재 소스가 달라요.')
+ const inventory=readdirSync(path+'/assets',{recursive:true,withFileTypes:true})
+ for(const entry of inventory)if(!entry.isFile()&&!entry.isDirectory())throw Error('잘못된 배포 파일')
+ const actual=inventory.filter(e=>e.isFile()).map(e=>relative(resolve(path+'/assets'),resolve(e.parentPath,e.name)).replaceAll('\\','/')).sort()
+ if(actual.join('\n')!==Object.keys(digests).sort().join('\n')||digests['restricted/'+release.id+'.zip']!==release.id)
+  throw Error('파일 누락 또는 변경')
+ for(const [key,stamp] of Object.entries(digests))if(hash(readFileSync(path+'/assets/'+key))!==stamp)throw Error('배포 파일 불일치 '+key)
+ for(const [key,stamp] of Object.entries(workerHashes))if(hash(readFileSync(key))!==stamp)throw Error('접근 규칙 불일치 '+key)
+ const current=checkCounts(json('.local/validation.json'),release.scope)
+ if(current.issues.length||JSON.stringify(audit.grades)!==JSON.stringify(current.rows))throw Error('재검증 결과 불일치')
+ for(const site of ['beta','check']){
+  const config=json(path+'/'+site+'.jsonc')
+  if(hash(JSON.stringify({API:config.vars.API,PUBLISHABLE:config.vars.PUBLISHABLE}))!==environment||config.name!==site||config.vars.CHANNEL!==site||config.vars.ORIGIN!=='https://'+site+'.dayling-study.workers.dev'||
+    config.vars.RELEASES.length!==1||JSON.stringify(config.vars.RELEASES[0])!==JSON.stringify(release)||
+    config.main!=='../../../scripts/beta-worker.ts'||config.assets.directory!=='./assets'||config.assets.run_worker_first!==true||
+    config.assets.html_handling!=='none'||config.assets.not_found_handling!=='none'||config.preview_urls!==false||
+    config.workers_dev!==true||!config.vars.PUBLISHABLE.startsWith('sb_publishable_')||!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(config.vars.API))
+    throw Error('배포 환경 설정 불일치')
+ }
+ const folder=path+'/results'
+ mkdirSync(folder,{recursive:true})
+ return {source,folder,path,localid,release}
+}
+export function writeResult(c,name,tests,log){
+ if(!suites.includes(name)||!Number.isSafeInteger(tests)||tests<1)throw Error('시험 결과 없음')
+ const proof={candidate:c.localid,at:new Date().toISOString(),passed:true,tests,hash:hash(readFileSync(log))}
+ writeFileSync(c.folder+'/'+name+'.json',JSON.stringify(proof,null,2))
+}
+export function decision(c){
+ const {folder,source}=c
+ const tracked=(keys,ext)=>Object.fromEntries(keys.flatMap(name=>{
+  const file=folder+'/'+name+'.json',evidence=folder+'/'+name+ext
+  if(!existsSync(file)||!existsSync(evidence))return []
+  const record=json(file),bytes=readFileSync(evidence)
+  return bytes.length&&record.hash===hash(bytes)?[[name,record]]:[]
+ }))
+ const plan=existsSync(folder+'/plan.json')?json(folder+'/plan.json'):{kind:'first',scope:'intro'}
+ const live=existsSync(folder+'/live.json')?json(folder+'/live.json'):null
+ const evidence={automatic:tracked(suites,'.log'),devices:tracked(phones,'.txt'),real:tracked(realChecks,'.txt')}
+ return evaluate(source,evidence,plan,live)
+}

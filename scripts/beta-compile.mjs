@@ -9,10 +9,10 @@ const defaults={configFile:false,publicDir:false,logLevel:'warn'}
 const ssr={...defaults,server:{middlewareMode:true,hmr:false,watch:null},appType:'custom',optimizeDeps:{noDiscovery:true}}
 const redirects=new Map([
  ['src/content/bank','bank'],['src/content/startup','bank'],['src/content/reading','reading'],
- ['src/content/grammar','grammar'],['src/content/scenes','scenes']
+ ['src/storage/offline','offline'],['src/content/grammar','grammar'],['src/content/scenes','scenes']
 ])
 
-function isolated(replacements){
+export function isolated(replacements){
  return {
   name:'beta-material',enforce:'pre',
   resolveId(source,importer){
@@ -76,8 +76,11 @@ export async function restoreStudy(data){
  }
 }
 export async function compile(entry,stem,scope,plugins=[],extra={}){
+ // The earlier SSR inspection starts Vite in development mode. Reset the
+ // JSX transform together with the React runtime for both release bundles.
+ process.env.NODE_ENV='production'
  const result=await build({
-  ...defaults,mode:'production',base:'./',plugins,define:{'import.meta.env.DAYLING_SCOPE':JSON.stringify(scope),
+  ...defaults,mode:'production',oxc:{jsx:{development:false}},base:'./',plugins,define:{'import.meta.env.DAYLING_SCOPE':JSON.stringify(scope),
    'process.env.NODE_ENV':JSON.stringify('production'),...extra},
   build:{target:'es2022',write:false,minify:true,sourcemap:false,cssCodeSplit:false,
    lib:{entry,formats:['es'],fileName:()=>stem+'.js',cssFileName:stem},
@@ -88,7 +91,7 @@ export async function compile(entry,stem,scope,plugins=[],extra={}){
   if(![stem+'.js',stem+'.css'].includes(part.fileName)||parts[part.fileName])throw Error('포함할 수 없는 파일 '+part.fileName)
   if(part.type==='chunk'&&(part.imports.length||part.dynamicImports.length))throw Error('외부 모듈 확인 필요')
   const source=part.type==='chunk'?part.code:part.source
-  if(typeof source!=='string'||!source.trim())throw Error('빈 파일')
+  if(typeof source!=='string'||!source.trim()||source.includes('.jsxDEV('))throw Error('빈 파일')
   if(part.fileName.endsWith('.css')&&/url\(["']?(?!data:)[a-z./]/i.test(source.replaceAll('url("data:','url(data:')))throw Error('외부 스타일 파일이 필요해요.')
   parts[part.fileName]=strToU8(source)
  }

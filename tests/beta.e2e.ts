@@ -1,0 +1,535 @@
+import {test,expect,type Page} from '@playwright/test'
+import {readFileSync} from 'node:fs'
+import {randomUUID} from 'node:crypto'
+import {initialProfile,emptyMeta} from '../src/domain/model'
+import {begin} from '../src/domain/start'
+import type {Release} from '../src/beta/release'
+
+const pointer=process.env.DAYLING_CANDIDATE?'.local/candidate.json':'.local/rehearsal.json'
+const {release,path}=JSON.parse(readFileSync(pointer,'utf8')) as {release:Release,path:string}
+const switchPath=()=>'.local/switch-fixture/'+path.split('/').at(-1)
+const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
+const person={id:randomUUID(),email:'participant@example.invalid',app_metadata:{provider:'email'},user_metadata:{},aud:'authenticated'}
+const b64=(value:object)=>Buffer.from(JSON.stringify(value)).toString('base64url')
+function token(user:string,sid:string){
+ return [b64({alg:'test',typ:'JWT'}),b64({session_id:sid,sub:user,exp:Math.floor(Date.now()/1000)+3600}),b64({local:true})].join('.')
+}
+type State={allowed:boolean,admin:boolean,opened:boolean,limit:boolean,offline:boolean,packs:number,syncs:number,requests:number,revision:number,documents:Record<string,unknown>,corrupt:boolean,upgrade?:Release}
+const state=():State=>({allowed:true,admin:false,opened:true,limit:false,offline:false,packs:0,syncs:0,requests:0,revision:0,documents:{},corrupt:false})
+const contextError=(page:Page)=>page.on('pageerror',error=>console.error('Page error',error.message.slice(0,180)))
+// WebKit may let its service worker handle a fetch before Playwright's
+// route interceptor. Intercept the two transports in the test document
+// instead, leaving the real installation, offline cache and app code intact.
+type Reply={status?:number,body?:string,contentType?:string,path?:string,json?:unknown,headers?:Record<string,string>}
+type Wire={request:()=>{url:()=>string,headers:()=>Record<string,string>,postDataJSON:()=>Record<string,string>},
+ fulfill:(res:Reply)=>Promise<void>,abort:()=>Promise<void>}
+async function transport(page:Page,name:'entry'|'database',serve:(route:Wire)=>Promise<void>){
+ if(page.context().browser()?.browserType().name()!=='webkit'){
+  await page.route(name==='entry'?'**/api/**':/^https:\/\//,route=>serve(route))
+  return
+ }
+ await page.exposeFunction('__wire'+name,async(url:string,headers:Record<string,string>,body:string)=>{
+  let result:Reply|undefined
+  await serve({
+   request:()=>({url:()=>url,headers:()=>headers,postDataJSON:()=>JSON.parse(body)}),
+   fulfill:async res=>{result=res},
+   abort:async()=>{result=undefined}
+  })
+  if(result?.path)return {bytes:readFileSync(result.path).toString('base64')}
+  return result
+ })
+}
+async function webkitTransport(page:Page){
+ if(page.context().browser()?.browserType().name()!=='webkit')return
+ await page.addInitScript(()=>{
+  type Mock=(url:string,headers:Record<string,string>,body:string)=>Promise<(Reply&{bytes?:string})|undefined>
+  const bindings=window as unknown as {__wireentry:Mock,__wiredatabase:Mock}
+  const builtin=window.fetch.bind(window)
+  window.fetch=async(input,init)=>{
+   const req=new Request(input,init)
+   const url=new URL(req.url)
+   const mock=url.protocol==='https:'?bindings.__wiredatabase:url.pathname.startsWith('/api/')?bindings.__wireentry:undefined
+   if(!mock)return builtin(req)
+   const response=await mock(req.url,Object.fromEntries(req.headers),await req.text())
+   if(!response)throw TypeError('test link offline')
+   const body=response.bytes?Uint8Array.from(atob(response.bytes),c=>c.charCodeAt(0)):response.body??JSON.stringify(response.json)
+   return new Response(body,{status:response.status??200,headers:{'Content-Type':response.contentType??'application/json'}})
+  }
+ })
+}
+async function install(page:Page,s=state(),account=person){
+ contextError(page)
+ const sid=randomUUID()
+ const session={access_token:token(account.id,sid),refresh_token:'fake-refresh',expires_in:3600,expires_at:Math.floor(Date.now()/1000)+3600,token_type:'bearer',user:account}
+ const members:{address:string,version:number,status:string,registered:string,invited:string,revoked?:string}[]=[]
+ await transport(page,'entry',async route=>{
+  if(s.offline)return route.abort()
+  const url=new URL(route.request().url())
+  const ok=(json:unknown,status=200)=>route.fulfill({json,status,headers:{'Cache-Control':'no-store'}})
+  if(url.pathname==='/api/code'){
+   const body=route.request().postDataJSON()
+   s.requests++
+   if(s.limit)return ok({},429)
+   if(body.action==='request')return ok({challenge:randomUUID()},202)
+   if(body.email!==account.email||body.token!=='123456'||!s.allowed)return ok({},400)
+   return ok({session})
+  }
+  if(!s.allowed||!route.request().headers().authorization)return ok({allowed:false},403)
+  if(url.pathname==='/api/access')return ok({allowed:true,release:s.opened?s.upgrade??release:null,admin:s.admin,channel:'beta',user:account.id,session:sid,now:Date.now()})
+  if(s.opened&&url.pathname==='/api/pack/'+(s.upgrade??release).id){
+   s.packs++
+   if(s.corrupt)return route.fulfill({body:'partial'})
+   return route.fulfill({path:s.upgrade?switchPath()+'/test.zip':path+'/assets/restricted/'+release.id+'.zip',contentType:'application/octet-stream'})
+  }
+  return ok({},404)
+ })
+ // No real account or network request ever participates in this suite.
+ await transport(page,'database',async route=>{
+  if(s.offline)return route.abort()
+  const url=new URL(route.request().url())
+  const reply=(json:unknown,status=200)=>route.fulfill({json,status,headers:{'access-control-allow-origin':'*'}})
+  if(url.pathname.endsWith('/user'))return reply(account)
+  if(url.pathname.endsWith('/token'))return reply(session)
+  if(url.pathname.endsWith('/logout'))return reply({})
+  if(url.pathname.endsWith('/dayling_invites')&&s.admin&&s.allowed){
+   const {op,inbox}=route.request().postDataJSON()
+   const member=members.find(m=>m.address===inbox)
+   if(op==='enroll'){
+    if(member)return reply({error:'duplicate'})
+    const registered=new Date().toISOString()
+    members.push({address:inbox,status:s.opened?'waiting':'closed',version:1,registered,invited:registered})
+   }else if(op==='revoke'&&member){member.status='revoked';member.version++;member.revoked=new Date().toISOString()}
+   else if(op==='restore'&&member){member.status=s.opened?'waiting':'closed';member.version++;member.revoked=undefined}
+   return reply({release:s.opened?release:null,checked:new Date().toISOString(),members,events:[],offlineHours:168,maxFriends:10,mailLimit:120,reserved:0,failed:0,report:{grades:[{name:'A2',total:5,complete:5,changed:0}],blocks:s.opened?[]:['기기 확인']}})
+  }
+  if(/\/dayling_exchange(?:_page)?$/.test(url.pathname)){
+   s.syncs++
+   if(!s.allowed||s.limit)return reply({},s.limit?429:403)
+   const {expected,expected_owner,patch}=route.request().postDataJSON()
+   expect(expected_owner).toBe(account.id)
+   if(Number(expected)!==s.revision)return reply({revision:s.revision,accepted:false,documents:s.documents,next_key:null})
+   if(Object.keys(patch).length){Object.assign(s.documents,patch);s.revision++}
+   return reply({revision:s.revision,accepted:true,documents:{}})
+  }
+  return route.abort()
+ })
+ await webkitTransport(page)
+ return s
+}
+async function requestCode(page:Page,email=person.email){
+ await page.goto('/')
+ await page.getByLabel('이메일',{exact:true}).fill(email)
+ await button(page,'인증번호 받기').click()
+}
+async function code(page:Page,value='123456'){
+ await page.getByLabel('인증번호',{exact:true}).fill(value)
+ await button(page,'인증하고 시작하기').click()
+}
+async function enter(page:Page,email=person.email){
+ await requestCode(page,email)
+ await code(page)
+ await expect(button(page,'설정')).toBeVisible()
+}
+test('T03 T04 guest installation, generic email, wrong code, limit and closed entry',async({page},info)=>{
+ const s=await install(page)
+ await page.goto('/#manage')
+ await expect(page.getByRole('heading',{level:1})).toContainText('초대받은')
+ await expect(page.getByText('오늘의 추천')).toHaveCount(0)
+ await expect(page.getByText('초대 관리')).toHaveCount(0)
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+ await page.screenshot({path:'.local/entry-'+info.project.name+'.png',fullPage:true})
+ await page.getByLabel('이메일',{exact:true}).fill('unknown@example.invalid')
+ await button(page,'인증번호 받기').click()
+ await expect(page.getByText(/등록된 주소라면/)).toBeVisible()
+ await code(page,'456789')
+ await expect(page.getByRole('alert')).toContainText('만료')
+ await button(page,'주소 변경').click()
+ s.limit=true
+ await button(page,'인증번호 받기').click()
+ await expect(page.getByRole('alert')).toContainText('한도')
+ expect(s.packs).toBe(0)
+ expect(s.syncs).toBe(0)
+})
+test('T02 prelaunch operator enrolls, searches, revokes and explicitly restores without a study grant',async({page},info)=>{
+ const s=await install(page)
+ s.admin=true
+ s.opened=false
+ await requestCode(page)
+ await code(page)
+ await expect(page.getByRole('heading',{name:'베타 관리'})).toBeVisible()
+ const inbox=page.getByLabel('초대할 이메일')
+ await inbox.fill('Friend@Example.invalid')
+ await button(page,'등록').click()
+ await expect(page.getByText('friend@example.invalid')).toBeVisible()
+ await expect(button(page,'초대 안내 복사')).toBeDisabled()
+ await inbox.fill('friend@example.invalid')
+ await button(page,'등록').click()
+ await expect(page.getByRole('status')).toContainText('이미 등록')
+ await page.getByLabel('초대 이메일 검색').fill('none')
+ await expect(page.getByText('friend@example.invalid')).toHaveCount(0)
+ await page.getByLabel('초대 이메일 검색').clear()
+ await button(page,'초대 회수').click()
+ await expect(page.getByText(/최대 168시간/)).toBeVisible()
+ await button(page,'회수 확정').click()
+ await button(page,'재초대').click()
+ await expect(button(page,'초대 회수')).toBeEnabled()
+ await page.screenshot({path:'.local/admin-'+info.project.name+'.png',fullPage:true})
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+ expect(s.packs).toBe(0)
+ expect(s.syncs).toBe(0)
+})
+test('T05 verified introduction, locked selectors, private cache and no preview or admin controls',async({page},info)=>{
+ const s=await install(page)
+ await enter(page)
+ await expect(page.getByText('입문 단어 익히기')).toBeVisible()
+ await expect(page.getByText(/Pre-A1 · 검증된/)).toBeVisible()
+ expect(s.packs).toBe(1)
+ await page.screenshot({path:'.local/study-'+info.project.name+'.png',fullPage:true})
+ await page.getByRole('link',{name:'학습',exact:true}).click()
+ const select=page.locator('select').filter({has:page.locator('option[value="6"]')}).first()
+ for(let n=0;n<7;n++){
+  const option=select.locator('option[value="'+n+'"]')
+  if(n>2){await expect(option).toBeDisabled();await expect(option).toContainText('준비 중')}
+  else await expect(option).toBeEnabled()
+ }
+ await expect(page.getByText(/검토 중 포함/)).toHaveCount(0)
+ await button(page,'설정').click()
+ await expect(page.getByText('초대 관리')).toHaveCount(0)
+ await expect(page.getByText('이메일로 로그인',{exact:true})).toHaveCount(0)
+ await expect(page.getByText('오프라인 이용 기한',{exact:false})).toBeVisible()
+})
+
+async function offline(page:Page,s:State,value=true){
+ s.offline=value
+ await page.context().setOffline(value)
+ await expect.poll(()=>page.evaluate(()=>navigator.onLine)).toBe(!value)
+}
+async function packageTime(page:Page){
+ return page.evaluate(async()=>{
+  const db=await new Promise<IDBDatabase>((resolve,reject)=>{
+   const req=indexedDB.open('dayling-packages')
+   req.onsuccess=()=>resolve(req.result)
+   req.onerror=reject
+  })
+  const req=db.transaction('version').objectStore('version').get('running')
+  return new Promise<number>((resolve,reject)=>{
+   req.onsuccess=()=>{db.close();resolve(req.result?.lease?.localStart??0)}
+   req.onerror=reject
+  })
+ })
+}
+async function ready(page:Page){
+ await expect.poll(()=>page.evaluate(()=>globalThis.daylingAccess?.status().ready)).toBe(true)
+}
+test('T04 T08 installed entry reopens offline for 167h59 but blocks at 168h and leaves local input',async({page})=>{
+ const s=await install(page)
+ await enter(page)
+ await ready(page)
+ await offline(page,s)
+ await button(page,'학습 시작하기').click()
+ const choice=page.locator('.choices button').first()
+ await choice.click()
+ await expect(choice).toHaveAttribute('aria-pressed','true')
+ const value=await choice.textContent()
+ await page.evaluate(()=>globalThis.daylingAccess?.flush?.())
+ const since=await packageTime(page)
+ expect(since).toBeGreaterThan(0)
+ await page.addInitScript(t=>{Date.now=()=>t},since+168*3600000-60000)
+ await page.reload()
+ await expect(choice).toHaveAttribute('aria-pressed','true')
+ expect(await choice.textContent()).toBe(value)
+ expect(await packageTime(page)).toBe(since)
+ expect(s.packs).toBe(1)
+ await page.evaluate(t=>{Date.now=()=>t;window.dispatchEvent(new Event('offline'))},since+168*3600000)
+ await expect(page.getByText(/인터넷에 연결해 이용 권한/)).toBeVisible()
+ await expect(choice).toBeHidden()
+ expect(await packageTime(page)).toBe(since)
+})
+test('T08 reconnect checks permission before uploading offline work, locks on refusal',async({page})=>{
+ const s=await install(page)
+ await enter(page)
+ await ready(page)
+ await offline(page,s)
+ await button(page,'학습 시작하기').click()
+ await page.locator('.choices button').first().click()
+ await button(page,'확인').click()
+ await expect(button(page,'다음')).toBeVisible()
+ await page.evaluate(()=>globalThis.daylingAccess?.flush?.())
+ const syncs=s.syncs
+ s.allowed=false
+ await offline(page,s,false)
+ await expect(page.getByRole('alert')).toContainText('이용 권한이 없어요')
+ await expect(page.locator('#root')).toBeHidden()
+ await expect.poll(()=>packageTime(page)).toBe(0)
+ expect(s.syncs).toBe(syncs)
+ expect(s.packs).toBe(1)
+ const parts=await page.evaluate(async()=>new Promise<string>(resolve=>{
+  const open=indexedDB.open('dayling')
+  open.onsuccess=()=>{
+   const req=open.result.transaction('profiles').objectStore('profiles').getAll()
+   req.onsuccess=()=>{open.result.close();resolve(JSON.stringify(req.result))}
+  }
+ }))
+ expect(parts).toContain('"kind":"attempts"')
+})
+test('T04 T10 partial download is never installed, retry verifies the file, logout hides the package',async({page})=>{
+ const s=await install(page)
+ s.corrupt=true
+ await requestCode(page)
+ await code(page)
+ await expect(page.getByRole('alert')).toContainText('파일')
+ expect(await packageTime(page)).toBe(0)
+ s.corrupt=false
+ await button(page,'다시 확인').click()
+ await button(page,'설정').click()
+ await button(page,'로그아웃').click()
+ await page.getByRole('dialog').getByRole('button',{name:'로그아웃'}).click()
+ await expect(page.getByText('초대받은 이메일로 시작해요')).toBeVisible()
+ expect(await packageTime(page)).toBe(0)
+ await page.reload()
+ await expect(button(page,'인증번호 받기')).toBeVisible()
+ expect(s.packs).toBe(2)
+})
+test('T12 copied details contain no sign-in, profile or answer data',async({page})=>{
+ await page.addInitScript(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async(text:string)=>sessionStorage.setItem('test-clip',text)}}))
+ await install(page)
+ await enter(page)
+ await button(page,'학습 시작하기').click()
+ await page.locator('.choices button').first().click()
+ await button(page,'학습 나가기').click()
+ await button(page,'오류 정보 복사').click()
+ const copy=await page.evaluate(()=>sessionStorage.getItem('test-clip'))
+ expect(copy).toMatch(/^Dayling [\w.-]+ · 자료 [\w.-]+\n등급 Pre-A1\n유형 객관식\n문항 base-[a-z0-9-]+$/)
+ await button(page,'저장하고 나가기').click()
+ await button(page,'설정').click()
+ await button(page,'오류 정보 복사').click()
+ expect(await page.evaluate(()=>sessionStorage.getItem('test-clip'))).toBe(copy)
+})
+test('T12 service failure retains unsent changes, the same account retries',async({page})=>{
+ const s=await install(page)
+ await enter(page)
+ await button(page,'설정').click()
+ s.limit=true
+ await page.getByLabel('표시 이름').fill('저장 확인')
+ await button(page,'이름 저장').click()
+ await button(page,'지금 동기화').click()
+ await expect(page.getByText(/동기화 보류/).first()).toBeVisible({timeout:24000})
+ expect(JSON.stringify(s.documents)).not.toContain('저장 확인')
+ s.limit=false
+ await button(page,'지금 동기화').click()
+ await expect.poll(()=>JSON.stringify(s.documents)).toContain('저장 확인')
+})
+
+test('T05 A2 diagnostic ceiling and no questions from further grades',async({page})=>{
+ const s=await install(page)
+ await enter(page)
+ await button(page,'실력 진단').click()
+ await expect(page.getByRole('dialog')).toContainText('베타에서 확인할 수 있는 최고 수준은 A2예요')
+ await page.getByRole('button',{name:/진단 시작하기/}).click()
+ const seen=new Set<string>()
+ for(let i=0;i<14;i++){
+  await expect(page.locator('.study-nav strong')).toHaveText((i+1)+' / 14')
+  await expect(page.locator('.choices button')).toHaveCount(4)
+  const question=await page.evaluate(async()=>{
+   await globalThis.daylingAccess!.flush?.()
+   const open=indexedDB.open('dayling')
+   return await new Promise<{item:string,sense:string}>((resolve,reject)=>{
+    open.onerror=reject
+    open.onsuccess=()=>{
+     const read=open.result.transaction('profiles').objectStore('profiles').getAll()
+     read.onsuccess=()=>{
+      open.result.close()
+      const data=Object.assign({},...read.result.filter(row=>row.kind==='session'||row.kind==='questions').map(row=>row.data))
+      resolve(data.queue[data.cursor])
+     }
+    }
+   })
+  })
+  expect(seen.has(question.item)).toBe(false)
+  seen.add(question.item)
+  await page.locator('.choices button').filter({hasText:new RegExp('^\\s*\\d\\s*'+question.sense.replace(/[.*+?^$()|[\]\\]/g,'\\$&')+'\\s*$')}).click()
+  await button(page,'확인').click()
+ }
+ await expect(page.locator('.score')).toHaveText('A2')
+ await expect(page.getByText(/베타에서 확인할 수 있는 최고 수준은 A2예요/)).toBeVisible()
+ expect(s.requests).toBe(2)
+})
+test('T07 two isolated browsers submit offline then reconnect in reverse order and preserve notes and first score',async({page,browser})=>{
+ test.setTimeout(100000)
+ const other=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true})
+ const s=state()
+ const settled=async(p:Page)=>{
+  await expect(p.locator('#account')).toContainText('미전송 0건')
+  await expect(p.locator('#account')).toContainText('최종 완료')
+  await expect(button(p,'지금 동기화')).toBeEnabled()
+ }
+ const sync=async(p:Page)=>{
+  const n=s.syncs
+  await button(p,'지금 동기화').click()
+  await expect.poll(()=>s.syncs).toBeGreaterThan(n)
+  await settled(p)
+ }
+ const home=(p:Page)=>p.getByRole('link',{name:'홈',exact:true}).click()
+ const leave=async(p:Page)=>{
+  await button(p,'학습 나가기').click()
+  await button(p,'저장하고 나가기').click()
+  await expect(button(p,'이어서 학습하기')).toBeVisible()
+ }
+ try{
+  await install(page,s)
+  await enter(page)
+  await button(page,'단어장에 저장').click()
+  await button(page,'학습 시작하기').click()
+  await leave(page)
+  await button(page,'설정').click()
+  await sync(page)
+  await install(other,s)
+  await enter(other)
+  await expect(button(other,'이어서 학습하기')).toBeVisible()
+  await home(page)
+  for(const p of [page,other]){
+   await button(p,'이어서 학습하기').click()
+   await expect(p.locator('.choices button')).toHaveCount(4)
+  }
+  expect(await page.locator('.choices button').allTextContents()).toEqual(await other.locator('.choices button').allTextContents())
+  for(const [index,p] of [page,other].entries()){
+   await offline(p,s)
+   await p.locator('.choices button').nth(index).click()
+   await button(p,'확인').click()
+   await expect(p.locator('.result-label')).toBeVisible()
+   await leave(p)
+   if(index){
+    await p.getByRole('link',{name:'단어장'}).click()
+    await p.locator('.entry-main').first().click()
+    await p.getByRole('button',{name:/폴더 · 메모 편집/}).click()
+    await p.getByLabel('개인 메모').fill('오프라인에서 적은 메모')
+    await p.getByRole('dialog').getByRole('button',{name:'단어장에 저장',exact:true}).last().click()
+   }
+   await button(p,'설정').click()
+   await expect(p.locator('#account')).toContainText(/미전송 [1-9]\d*건/)
+  }
+  for(const p of [other,page]){
+   await offline(p,s,false)
+   await settled(p)
+  }
+  for(const p of [other,page,other])await sync(p)
+  const entries=(prefix:string)=>Object.entries(s.documents).filter(([key])=>key.startsWith(prefix+'/')).map(([,v])=>v)
+  const attempts=entries('attempts') as {id:string,qid:string,time:number,answer:string}[]
+  expect(attempts).toHaveLength(2)
+  expect(attempts[0].qid).toEqual(attempts[1].qid)
+  expect(attempts[0].answer).not.toEqual(attempts[1].answer)
+  const first=attempts.sort((a,b)=>a.time-b.time)[0]
+  expect(entries('sessions')).toMatchObject([{submitted:first.id}])
+  expect(entries('meta')).toMatchObject([{memo:'오프라인에서 적은 메모'}])
+  for(const p of [page,other]){
+   await home(p)
+   await expect(p.getByText('1문제',{exact:true})).toBeVisible()
+   await p.getByRole('link',{name:'단어장'}).click()
+   await p.locator('.entry-main').first().click()
+   await expect(p.getByText('오프라인에서 적은 메모')).toBeVisible()
+  }
+ }finally{await other.close()}
+})
+
+test('T10 stages all four selectors together, survives a failed update and rolls back without losing a draft',async({page})=>{
+ test.setTimeout(90000)
+ const s=await install(page)
+ await enter(page)
+ await ready(page)
+ await button(page,'학습 시작하기').click()
+ const marked=page.locator('.choices button').nth(2)
+ await marked.click()
+ const answer=await marked.textContent()
+ const original=page.url()
+ await page.evaluate(()=>globalThis.daylingAccess?.flush?.())
+ s.upgrade=JSON.parse(readFileSync(switchPath()+'/test.json','utf8'))
+ s.corrupt=true
+ await page.evaluate(()=>globalThis.daylingAccess!.check())
+ await expect(marked).toHaveAttribute('aria-pressed','true')
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status().issue)).toContain('이전 버전')
+ s.corrupt=false
+ await page.evaluate(()=>globalThis.daylingAccess!.check())
+ expect(page.url()).toBe(original)
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status())).toMatchObject({version:{scope:'intro'},update:true})
+ await expect(marked).toHaveAttribute('aria-pressed','true')
+ await page.reload()
+ await expect(marked).toHaveAttribute('aria-pressed','true')
+ expect(await marked.textContent()).toBe(answer)
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version.scope)).toBe('all')
+ await button(page,'학습 나가기').click()
+ await button(page,'저장하고 나가기').click()
+ await page.getByRole('link',{name:'학습',exact:true}).click()
+ const select=page.locator('select').filter({has:page.locator('option[value="6"]')}).first()
+ for(let n=3;n<7;n++)await expect(select.locator('option[value="'+n+'"]')).toBeEnabled()
+ await page.getByRole('link',{name:'홈',exact:true}).click()
+ await button(page,'이어서 학습하기').click()
+ await page.locator('.choices button').last().click()
+ await page.evaluate(()=>globalThis.daylingAccess!.flush?.())
+ s.upgrade=undefined
+ await page.evaluate(()=>globalThis.daylingAccess!.check())
+ await page.reload()
+ await expect(page.locator('.choices button').last()).toHaveAttribute('aria-pressed','true')
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version.scope)).toBe('intro')
+})
+
+test('T04 T05 restores mixed backups without exposing reserved meanings, URL sets, choices or counts',async({page})=>{
+ const s=await install(page)
+ await enter(page)
+ const backup=initialProfile()
+ backup.prefs.config={...backup.prefs.config,grade:6,access:'preview'}
+ backup.prefs.assessed=5
+ const hidden='시험용 비공개 뜻'
+ const current='base-apple'
+ backup.meta[current]={...emptyMeta(),saved:true,sense:hidden,memo:'나중에 다시 볼 메모',updated:Date.now()}
+ const mixed=begin('시험용 비공개 세트',[{item:current,id:'mixed',sense:hidden,type:'meaning',retry:0,gap:0,words:[],choices:[]}])
+ const old=begin('시험용 비공개 보기',[{item:current,id:'reserved',type:'choice',retry:0,gap:0,words:[],choices:['사과',hidden,'아래','위']}])
+ backup.sessions={[mixed.id]:mixed,[old.id]:old}
+ await button(page,'설정').click()
+ await page.getByLabel('백업 파일').setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(backup))})
+ await page.getByText('백업의 설정도 가져오기').click()
+ await button(page,'계정에 합치기').click()
+ await expect(button(page,'학습 시작하기')).toBeVisible()
+ await expect(page.getByText('이어서 학습하기')).toHaveCount(0)
+ for(const id of [mixed.id,old.id]){
+  await page.evaluate(id=>{location.hash='study/'+id},id)
+  await expect(page.getByText('학습 기록을 찾지 못했어요')).toBeVisible()
+  await expect(page.getByText(hidden)).toHaveCount(0)
+ }
+ await button(page,'홈으로').click()
+ await page.getByRole('link',{name:'단어장'}).click()
+ await expect(page.locator('.saved-total')).toHaveText('저장한 표현 0개')
+ await expect(page.getByText('첫 표현을 저장해 보세요')).toBeVisible()
+ await page.getByText('전체 자료',{exact:true}).first().click()
+ await page.getByLabel('단어장 검색').fill('apple')
+ await expect(page.locator('.entry-main').first()).toBeVisible()
+ await expect(page.getByText(hidden)).toHaveCount(0)
+ await page.getByLabel('단어장 검색').fill(hidden)
+ await expect(page.locator('.entry-main')).toHaveCount(0)
+ await button(page,'설정').click()
+ await button(page,'지금 동기화').click()
+ await expect.poll(()=>JSON.stringify(s.documents)).toContain('나중에 다시 볼 메모')
+ await expect.poll(()=>JSON.stringify(s.documents)).toContain('시험용 비공개 보기')
+})
+test('T04 T08 refuses a backward offline clock and does not expose a signed-out profile to a different user',async({page})=>{
+ const s=await install(page)
+ await enter(page)
+ await ready(page)
+ const since=await packageTime(page)
+ await button(page,'학습 시작하기').click()
+ await expect(page.locator('.choices button')).toHaveCount(4)
+ await page.evaluate(()=>globalThis.daylingAccess!.flush?.())
+ await offline(page,s)
+ await page.evaluate(t=>{Date.now=()=>t;window.dispatchEvent(new Event('offline'))},since-60000)
+ await expect(page.getByRole('alert')).toContainText('인터넷에 연결해 이용 권한')
+ await button(page,'로그아웃하고 다시 인증').click()
+ await expect(button(page,'인증번호 받기')).toBeVisible()
+ await offline(page,s,false)
+ const other=await page.context().newPage()
+ const second={...person,id:randomUUID(),email:'second@example.invalid'}
+ await install(other,state(),second)
+ await enter(other,second.email)
+ await expect(button(other,'학습 시작하기')).toBeVisible()
+ await expect(button(other,'이어서 학습하기')).toHaveCount(0)
+ await expect(other.getByText(person.email,{exact:true})).toHaveCount(0)
+ await other.close()
+})

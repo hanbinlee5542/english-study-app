@@ -8,6 +8,7 @@ import {reminderPermission} from '../storage/reminders'
 import {mergeBackup} from '../storage/merge'
 import {preferredVoice,say,silence,voices} from '../voice'
 import {Dialog,LinkRow,Toggle} from './primitives'
+import {DeviceDetails} from '../beta/Details'
 import {betaBuild} from '../beta/edition'
 import {Connection,ConflictList} from './Cloud'
 import '../styles/settings.css'
@@ -112,17 +113,19 @@ function Sound(){
 }
 function Account(){
  const {profile:{prefs},changePrefs,cloud}=useApp()
- const [name,setName]=useState(prefs.name)
- useEffect(()=>setName(prefs.name),[prefs.name])
+ // A slow first sync must not overwrite a name already being typed.
+ const [draftName,setName]=useState<string>()
+ const name=draftName??prefs.name
  return <section id="account" className="paper pad stack">
   <h2 tabIndex={-1} id="setting-account"><UserRound/>내 정보</h2>
-  <form className="stack tight" onSubmit={e=>{e.preventDefault();changePrefs({name:name.trim()})}}>
+  <form className="stack tight" onSubmit={e=>{e.preventDefault();changePrefs({name:name.trim()});setName(undefined)}}>
    <label>표시 이름<input value={name} maxLength={24} placeholder={betaBuild?'표시 이름':'게스트'} onChange={e=>setName(e.target.value)}/></label>
    {prefs.name!==name.trim()&&<button className="secondary">이름 저장</button>}
   </form>
   {!cloud.account&&<p className="sub">게스트 기록은 이 브라우저의 사이트 데이터를 지우면 사라져요.</p>}
   <ConflictList/>
   <Connection/>
+  {betaBuild&&<DeviceDetails/>}
  </section>
 }
 function OfflineInfo({installed}:{installed:boolean}){

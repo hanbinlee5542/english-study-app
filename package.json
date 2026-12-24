@@ -16,6 +16,11 @@
     "e2e": "playwright test",
     "test:mobile": "playwright test --config=playwright.mobile.config.ts",
     "test:cloud": "node scripts/lexicon.mjs && node scripts/lessons.mjs && playwright test --config=playwright.cloud.config.ts",
+    "beta:build": "pnpm run validation && node scripts/build-beta.mjs",
+    "beta:verify": "node scripts/beta-regression.mjs",
+    "beta:status": "node scripts/beta-status.mjs",
+    "beta:sites": "node scripts/check-beta-sites.mjs",
+    "test:beta": "playwright test --config=playwright.beta.config.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

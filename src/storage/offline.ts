@@ -1,4 +1,4 @@
-import {useEffect,useSyncExternalStore} from 'react'
+import {useEffect,useState,useSyncExternalStore} from 'react'
 
 type Status='development'|'unsupported'|'preparing'|'ready'|'incomplete'|'failed'
 type Report={status:Status,missing?:number,bytes?:number,update?:boolean}
@@ -87,4 +87,48 @@ export function useOffline(){
    }
  },[])
  return data
+}
+
+// A route import can fail while the first installation takes control.
+// Check the worker serving this tab, not an update or an earlier report.
+export async function canReloadLocally(){
+ const controller=available?navigator.serviceWorker.controller:null
+ if(!controller||controller.state!=='activated')return false
+ try{
+  const result=await inspect(controller,false)
+  return result.status==='ready'&&navigator.serviceWorker.controller===controller
+ }catch{return false}
+}
+
+type RecoveryStatus='checking'|'ready'|'unavailable'
+export function useRecoveryStatus(enabled:boolean){
+ const [status,setStatus]=useState<RecoveryStatus>('checking')
+ useEffect(()=>{
+  if(!enabled||!available)return
+  let generation=0
+  const manager=navigator.serviceWorker
+  let current:ServiceWorker|null=null
+  const check=()=>{
+   if(current!==manager.controller){
+    current?.removeEventListener('statechange',check)
+    current=manager.controller
+    current?.addEventListener('statechange',check)
+   }
+   const id=++generation
+   setStatus('checking')
+   void canReloadLocally().then(ready=>{
+    if(generation===id)setStatus(ready?'ready':'unavailable')
+   })
+  }
+  check()
+  manager.addEventListener('controllerchange',check)
+  window.addEventListener('focus',check)
+  return ()=>{
+   generation++
+   current?.removeEventListener('statechange',check)
+   manager.removeEventListener('controllerchange',check)
+   window.removeEventListener('focus',check)
+  }
+ },[enabled])
+ return [available?status:'unavailable',()=>setStatus('unavailable')] as const
 }

@@ -173,7 +173,56 @@ test('D01, D06 — verify the installed pack, repair a missing asset and reopen 
  await page.getByRole('button',{name:/Lv. 8/}).click()
  await expect(page.locator('.launchbar button')).toBeEnabled()
 })
-test('D01 — a missing lazy page offline offers a local backup and a safe route home',async({page,context})=>{
+test('D01, A07 — recover a failed route offline only while the active cache is complete',async({page,context})=>{
+ await page.setViewportSize({width:320,height:680})
+ await page.goto('/#settings')
+ await expect(page.locator('.offline-info')).toContainText('오프라인 학습 준비 완료',{timeout:12000})
+ await page.waitForFunction(()=>navigator.serviceWorker.controller?.state==='activated')
+ await button(page,'다크').click()
+ await page.getByRole('link',{name:'홈',exact:true}).click()
+ await button(page,'단어장에 저장').click()
+ await expect(page.getByText('단어장에 저장했어요.')).toBeVisible()
+ // Set aside one page in this isolated browser context. Putting it back
+ // imitates another open tab completing the same installation.
+ const stored=await page.evaluate(async()=>{
+  const name=(await caches.keys()).find(k=>k.startsWith('dayling:'))!
+  const pack=await caches.open(name)
+  const target=(await pack.keys()).find(k=>k.url.includes('/assets/Learn-')&&k.url.endsWith('.js'))!
+  const copy=(await pack.match(target))!
+  await (await caches.open('test-held-page')).put(target,copy)
+  if(!await pack.delete(target))throw Error('Could not isolate test page')
+  return {name,url:target.url}
+ })
+ await context.setOffline(true)
+ await page.getByRole('link',{name:'학습',exact:true}).click()
+ const warning=page.getByRole('alert')
+ const retry=button(page,'화면 다시 열기')
+ await expect(warning).toContainText('인터넷에 연결한 뒤')
+ await expect(retry).toBeDisabled()
+ const restore=()=>page.evaluate(async({name,url})=>{
+  const pageCopy=await (await caches.open('test-held-page')).match(url)
+  await (await caches.open(name)).put(url,pageCopy!)
+  window.dispatchEvent(new Event('focus'))
+ },stored)
+ await restore()
+ await expect(warning).toContainText('저장된 화면을 다시 열 수 있어요.')
+ await expect(retry).toBeEnabled()
+ await page.screenshot({path:'.local/recovery320.png',scale:'css',animations:'disabled'})
+ // A file may disappear again before the user presses the button.
+ await page.evaluate(async({name,url})=>(await caches.open(name)).delete(url),stored)
+ await retry.click()
+ await expect(warning).toContainText('인터넷에 연결한 뒤')
+ await expect(retry).toBeDisabled()
+ await restore()
+ await expect(retry).toBeEnabled()
+ await retry.click()
+ await expect(page.locator('.launchbar button')).toBeEnabled()
+ expect(await page.evaluate(()=>navigator.onLine)).toBe(false)
+ await expect(page.locator('html')).toHaveAttribute('data-theme','dark')
+ await page.getByRole('link',{name:'단어장',exact:true}).click()
+ await expect(page.locator('.entry-main')).toHaveCount(1)
+})
+test('D01, A07 — a missing lazy page offline offers a local backup and a safe route home',async({page,context})=>{
  await page.goto('/#settings')
  await expect(page.locator('.offline-info')).toContainText('오프라인 학습 준비 완료',{timeout:12000})
  await page.getByRole('link',{name:'홈',exact:true}).click()

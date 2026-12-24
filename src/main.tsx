@@ -14,7 +14,7 @@ import { initialProfile, fullDate, grades } from './domain/model'
 import { Home } from './ui/Home'
 import { Dialog,LinkRow } from './ui/primitives'
 import {Reminders} from './ui/Reminders'
-import {prepareOffline,refreshOffline} from './storage/offline'
+import {canReloadLocally,prepareOffline,refreshOffline,useRecoveryStatus} from './storage/offline'
 import './styles/pages.css'
 import './styles/library.css'
 import './styles/study.css'
@@ -113,21 +113,31 @@ function Overlay(){
 function PageRecovery(){
  const {online,temporary,saveError,go,profile,flush,route}=useApp()
  const [loading,setLoading]=useState(false)
+ const [local,unavailable]=useRecoveryStatus(!online&&!temporary)
+ const canRetry=(online||local==='ready')&&!saveError&&!temporary
  const retry=async()=>{
-  if(loading||temporary||saveError)return
+  if(loading||!canRetry)return
   setLoading(true)
   try{
    await flush()
-   await refreshOffline(true)
+   if(navigator.onLine)await refreshOffline(true)
+   else if(!await canReloadLocally()){
+    unavailable()
+    setLoading(false)
+    return
+   }
    location.reload()
   }catch{setLoading(false)}
  }
  return <section className="center paper stack" role="alert">
   <h2>화면을 열 수 없어요</h2>
-  <p>{!online?'일부 화면이 기기에 없을 수 있어요. 인터넷에 연결한 뒤 다시 열어 주세요.':'필요한 자료를 다시 받아 화면을 열어 보세요.'}</p>
+  {!temporary&&<p>{online?'필요한 자료를 다시 받아 화면을 열어 보세요.':
+    local==='checking'?'기기에 저장된 화면을 확인하고 있어요.':
+    local==='ready'?'저장된 화면을 다시 열 수 있어요.':
+    '저장된 화면을 확인하지 못했어요. 인터넷에 연결한 뒤 다시 열어 주세요.'}</p>}
   {temporary&&<p>임시 학습은 창을 닫거나 새로고침하면 사라져요. 기록을 먼저 백업해 주세요.</p>}
-  {route.page!=='home'&&<button className="primary" onClick={()=>go('home')}>홈으로 돌아가기</button>}
-  {!temporary&&<button className="secondary" disabled={!online||saveError||loading} onClick={()=>void retry()}>{loading?'다시 준비 중…':'화면 다시 열기'}</button>}
+  {!temporary&&<button className={canRetry?'primary':'secondary'} disabled={!canRetry||loading} onClick={()=>void retry()}>{loading?'다시 준비 중…':'화면 다시 열기'}</button>}
+  {route.page!=='home'&&<button className={canRetry?'secondary':'primary'} onClick={()=>go('home')}>홈으로 돌아가기</button>}
   <button className="minor" onClick={()=>downloadFile(JSON.stringify(profile),'Dayling-recovery.json')}>전체 기록 백업</button>
  </section>
 }

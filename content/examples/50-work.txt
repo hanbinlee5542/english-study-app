@@ -11,7 +11,6 @@ intern|I started here as a summer intern.|저는 이곳에서 여름 인턴으�
 responsibility|It's my responsibility to lock up at night.|밤에 문단속하는 건 제 담당이에요.|맡은 일을 to와 동사로 이어 말할 수 있어요.|take responsibility for ~에 책임을 지다
 workload|Can we split the workload more evenly?|업무량을 좀 더 고르게 나눌 수 있을까요?
 overtime|Do you get paid extra for working overtime?|초과 근무를 하면 수당을 따로 받으세요?|work overtime은 정해진 시간보다 더 일한다는 뜻이에요.|overtime pay 초과 근무 수당
-junior|We pair each junior developer with a mentor.|주니어 개발자마다 멘토를 한 명씩 연결해 줘요.|직급이나 경력을 말할 때 직무 이름 앞에 붙여요.
 experienced technician|An experienced technician can fix this in an hour.|경험이 많은 기술자라면 한 시간 안에 이걸 고칠 수 있어요.|경험이 풍부한 분야는 experienced in 뒤에 붙여요.
 recruiter|The recruiter called to ask when I could start.|채용 담당자가 언제부터 일할 수 있는지 전화로 물어봤어요.
 trainee|As a trainee, I spent a week in each department.|연수생 때는 부서마다 일주일씩 근무했어요.

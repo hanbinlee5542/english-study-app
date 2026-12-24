@@ -175,7 +175,6 @@ diverse|The project brought together a diverse group of artists.|이 프로젝�
 unequal|The report highlights unequal access to education.|그 보고서는 교육 기회의 불평등을 짚어 내요.
 unemployed|He was unemployed for three months before finding this job.|그는 이 일을 구하기 전까지 석 달 동안 직장이 없었어요.
 retired|My neighbor is a retired science teacher.|우리 이웃은 은퇴한 과학 선생님이에요.
-passive|The teacher asked us to take a less passive role in class.|선생님은 수업 시간에 좀 더 적극적으로 참여하라고 하셨어요.
 voluntary compulsory|The morning session is compulsory, but the afternoon tour is voluntary.|오전 수업은 필수지만 오후 견학은 자유롭게 참여할 수 있어요.|참여 여부를 직접 고를 수 있으면 voluntary, 꼭 참여해야 하면 compulsory라고 해요.
 charitable|The concert raised money for several charitable organizations.|그 공연을 통해 여러 자선 단체에 보낼 돈을 모았어요.
 unwilling|The landlord was unwilling to lower the rent.|집주인은 월세를 낮춰 줄 생각이 없었어요.|하고 싶지 않은 행동을 unwilling to 뒤에 동사원형으로 붙여요.

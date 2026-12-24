@@ -140,3 +140,4 @@ plant|plants|식물|flowers
 project|project|사업|work-brief
 fan|fan|선풍기|shop-fan
 tie|tie|넥타이|shop-tie
+area|area|넓이|study-area

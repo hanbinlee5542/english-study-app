@@ -83,7 +83,6 @@ selfish|Was it selfish of me to take the last slice?|마지막 한 조각을 제
 careless|A careless mistake cost us the game.|부주의한 실수 한 번으로 경기에서 졌어요.
 strict|Our coach is strict about being on time.|우리 코치는 시간 약속에 엄격해요.|규칙이나 일에는 strict about, 사람에게 엄격할 때는 strict with를 써요.
 unfair|It's unfair to blame the whole team for my mistake.|제 실수로 팀 전체를 탓하는 건 불공평해요.
-positive negative|Tell me one positive thing and one negative thing about the move.|이사해서 좋은 점 하나와 나쁜 점 하나를 말해 줘.
 sensitive|My eyes are sensitive to bright light.|제 눈은 밝은 빛에 민감해요.
 energetic|I feel more energetic after a swim.|수영하고 나면 활력이 더 생겨요.
 attractive|The flexible hours make this job attractive.|근무 시간이 유연해서 이 일이 매력적이에요.

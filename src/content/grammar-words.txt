@@ -104,3 +104,9 @@ be동사|동사|be
 구동사|표현|warm_up cool_down line_up
 명사구|표현|department_store remote_control picture_frame board_game onion_rings club_sandwich welcome_kit office_supplies cost_of_living side_dish airport_shuttle
 동사구|표현|make_a_living
+양보절|표현|even_though
+조건문|표현|even_if
+시간 부사절|표현|even_when
+명사구|표현|elementary_school middle_school question_mark exclamation_point quotation_mark capital_letter final_exam school_supplies right_angle even_number odd_number square_root active_voice
+수동태|표현|passive_voice
+분사구문|표현|past_participle present_participle

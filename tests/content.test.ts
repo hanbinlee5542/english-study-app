@@ -126,7 +126,7 @@ it('P01 separates senses across topics, restoration, grading and retries',()=>{
 it('D01, D05 preserves the original gloss for existing single-sense cards without changing profile data',()=>{
  const items=new Map(baseItems.map(i=>[i.id,i]))
  expect(legacySenses.size).toBeGreaterThanOrEqual(58)
- for(const [word,old] of Object.entries({net:'공제 후의',stroke:'뇌졸중',pass:'지나가다',contact:'연락'})){
+ for(const [word,old] of Object.entries({parallel:'병렬의',division:'분열',recess:'휴회',net:'공제 후의',stroke:'뇌졸중',pass:'지나가다',contact:'연락'})){
   expect(legacySenses.get('base-'+word)).toBe(old)
  }
  for(const [id,ko] of legacySenses){
@@ -1721,4 +1721,39 @@ it('P04 chooses contiguous spans, respects inflections and preserves old single-
  const last=question(final,'blank',baseItems)
  expect(blankPrompt(asWords(final.en),last)).toBe('When did you _____?')
  expect(solutions(final,last)).toEqual(['check in'])
+})
+
+it('L04, C06 uses math, classroom or everyday senses and explains grouped expressions',()=>{
+ const links=(en:string)=>wordLinks({id:'user-example',level:4,grade:2,topic:'일상',en,ko:''})
+ const selected=(en:string,token:string)=>links(en).filter(l=>l.token.toLowerCase()===token&&!l.ambiguous).map(l=>l.item.ko)
+ for(const [sentence,token,meaning] of [
+  ['Is this area safe at night?','area','지역'],
+  ['Find the area of this rectangle.','area','넓이'],
+  ['Draw a square.','square','정사각형'],
+  ['The room is ten square meters.','square','제곱의'],
+  ['We met in the town square.','square','광장'],
+  ['Find the volume of the cube.','volume','부피'],
+  ['Turn down the volume.','volume','음량'],
+  ['What does this sign mean?','mean','의미하다'],
+  ['I meant to call you yesterday.','meant','의도하다'],
+  ['Find the mean of four and six.','mean','평균'],
+  ['We practiced multiplication and division.','division','나눗셈'],
+  ['We played outside during recess.','recess','쉬는 시간'],
+  ['Draw two parallel lines.','parallel','평행한'],
+  ['Parallel processing can save time.','parallel','병렬의'],
+  ['Two plus three equals five.','equals','같다'],
+  ['I found it right where I left it.','right','바로'],
+  ['It was fun even though it rained.','even though','비록 ~이지만'],
+  ["I'll go even if it rains.",'even if','설령 ~하더라도'],
+  ['Even numbers include zero.','even numbers','짝수'],
+  ['They are in middle school.','middle school','중학교'],
+  ['Please add a question mark.','question mark','물음표'],
+  ['Use the passive voice.','passive voice','수동태'],
+ ])expect.soft(selected(sentence,token),sentence).toContain(meaning)
+ for(const [form,lemma] of [['parentheses','parenthesis'],['jotted','jot'],['freshmen','freshman'],['misspelt','misspell'],['zeros','zero'],['millions','million']]){
+  expect(findWord(form)?.en,form).toBe(lemma)
+ }
+ const area=baseItems.filter(i=>i.slot==='study-area')
+ expect(area.length).toBeGreaterThan(20)
+ for(const lesson of area)expect(wordLinks(lesson).some(link=>!link.ambiguous&&link.item.ko==='넓이'),lesson.en).toBe(true)
 })

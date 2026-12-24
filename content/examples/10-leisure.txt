@@ -9,7 +9,7 @@ sketchbook paintbrush|I packed a sketchbook and a paintbrush.|스케치북과 �
 aside|Please step aside for a moment.|잠시 옆으로 비켜 주세요.
 suppose|I suppose you're right.|네 말이 맞는 것 같아.|단정하지 않고 조심스럽게 의견을 말할 때 I suppose를 써요.
 rely|You can rely on me.|저를 믿고 의지해도 돼요.|의지하는 대상은 rely on 뒤에 놓아요.
-tv volume|Can you turn down the TV volume?|텔레비전 소리를 좀 줄여 줄래요?
+tv|Can you turn down the TV volume?|텔레비전 소리를 좀 줄여 줄래요?
 wi-fi|Is there free Wi-Fi here?|여기 무료 와이파이가 있나요?
 manual adapter|The manual shows which adapter to use.|설명서에 어떤 어댑터를 써야 하는지 나와 있어요.
 librarian|The librarian helped me find a book.|사서가 책을 찾는 걸 도와줬어요.

@@ -715,7 +715,7 @@ firm|단호한|@ no/answer/decision;stand/stood @
 term|학기|new/school/fall/spring @;@ starts/ends
 term|용어|technical/medical/legal @;what does the @
 term|임기|second/first @ in office;mayor won a second @
-term|조건|renegotiate/negotiate/accept the/these @;agreed to the new @;@ of the contract;payment @
+term|조건|@ were unacceptable;renegotiate/negotiate/accept the/these @;agreed to the new @;@ of the contract;payment @
 party|파티|birthday/dinner/surprise/welcome @;coming to the @;go to a @
 party|당사자|both @ agreed/accepted/signed;each @ signed;either @ may/can;third @;@ to the agreement
 party|정당|political/opposition/ruling @;@ won/lost the election
@@ -1883,3 +1883,56 @@ mixed|여러 가지가 섞인|@ berries/berry/nuts/vegetables/fruit/salad/greens
 living|생계|a @ $;for a @;cost of @;standard of @;earn/make/making a @
 title|직함|job/official @;@ at the company
 title|우승|win/won/defend/defended/lost the @;national/world/league @
+area|지역|our/local/nearby/residential/rural/urban/coastal/downtown/surrounding @;@ near/around;in the @;@ is safe;is this/that/the @ safe/quiet/dangerous
+square|정사각형|draw/drew a/the @;across/inside the @;@ has four;@ and a triangle
+mean|의미하다|@ little when;does/do * @;what do/does * @;what did * @;sign/word/words/phrase @;@ that;what * @;this/that/it @
+even|심지어|without @;@ during/after/before;@ on my/your/our;@ my/his/her/our/their/your/the/a/an;not @;@ though/if/when;@ more/better/worse;can/could @;@ know/notice/remember/consider/think/try
+positive|긍정적인|@ thing/attitude/impact/effect/outlook/change/feedback/experience/response/impression;stay/be @
+negative|부정적인|@ thing/attitude/impact/effect/outlook/feedback/experience/response/impression
+volume|음량|tv/music/speaker/phone @;turn/turned/turning up/down the @;adjust/check/lower/raise the @;turn the @ up/down
+equal|동등한|@ amount/amounts/time/pay/rights/opportunity/access/length/parts/share/chance;@ to
+junior|하급의|@ developer/staff/engineer/employee/employees/analyst/designer/manager/partner
+passive|수동적인|@ role/attitude/approach/listener;too/less/very @
+voice|목소리|his/her/my/your/their/hoarse @;@ sounds/sounded;raise/raised/lost * @;low/loud/soft/calm @;@ message/messages
+acute|급성의|@ infection/illness/condition/inflammation
+parallel|병렬의|@ processing/computing/processes;tasks in @
+division|분열|deep/political/social @;@ between/among/within
+recess|휴회|call/called a @;court/congress in @;judge called a @
+odd|홀수의|@ number/numbers/integer/integers/digit/digits;@ or even
+area|넓이|@ of the/this/a/each rectangle/triangle/square/circle/room/figure/polygon;@ of a/the/this * triangle;calculate/calculated/calculating/find/finding/measure/measured/measuring the @;surface @;@ is * square
+square|광장|town/city/main/public/market/central @;in the @ near
+square|제곱의|@ foot/feet/inch/inches/mile/miles/kilometer/kilometers/meter/meters/centimeters/yards
+square|제곱|@ of two/three/four/five/six/seven/eight/nine/ten;@ of a number;@ root
+side|변|three/four/five/six/eight/equal/parallel @;@ of a/the/this rectangle/triangle/square/polygon/trapezoid;length of each @
+mean|평균|the @ of;calculate/find the @;@ value/score/age;arithmetic @
+mean|못된|be/being/was/are/is/were @ to;being so @;a @ thing to
+even|짝수의|@ number/numbers/integer/integers/digit/digits;odd or @
+odd|이상한|@ noise/sound/smell/feeling/thing/behavior;seems/seemed/sounds/sounded/looks/looked @;something @
+positive|양의|@ number/numbers/value/values/integer/integers
+negative|음의|@ number/numbers/value/values/integer/integers/one/two/three/four/five/six/seven/eight/nine/ten
+volume|부피|@ of the/this/a cube/box/cylinder/sphere/tank/container;calculate/find the @;@ in cubic
+equal|같다|plus/minus/times * @;divided by * @;@ zero/one/two/three/four/five/six/seven/eight/nine/ten
+division|나눗셈|multiplication and @;long @;@ problem/problems;practice/practiced @
+division|사업부|sales/marketing/research/finance/software @;head of the @
+parallel|평행한|@ lines/sides/roads/streets;@ to the road/river
+recess|쉬는 시간|during/at/after/before @;@ on the playground
+acute|예각의|@ angle/angles/triangle
+right|직각의|@ angle/angles/triangle/triangles
+root|근|@ of the/this/a/an equation/polynomial;equation has two @
+root|거듭제곱근|square/cube @
+term|항|@ of the/this/a polynomial;@ has a coefficient;coefficient of the first/second @;combine like @
+power|거듭제곱|to the second/third/fourth/fifth @;@ of two/ten
+value|값|absolute/numerical/decimal @;@ of the/this expression/variable;@ of negative
+round|반올림하다|@ your/the/each answer/result/number/value to;@ to the nearest
+expression|수식|algebraic/mathematical @;simplify the/this @;value of this/the @
+junior|3학년생|a @ in college/school;a @ in high school;as a @ I;college/school @
+senior|4학년생|a @ in college/school;a @ in high school;as a @ I;college/school @
+final|기말고사|math/science/history/english/chemistry @;studying/study for my/our @;@ week at school
+voice|태|active/passive @
+active|능동의|@ voice;@ and passive voice
+passive|수동의|@ voice;@ construction in english
+mark|문장 부호|question/exclamation/quotation @
+mean|의도하다|i/we/they/she/he @ to;did * @ to;didn't/never @ to;been @ to
+right|바로|@ where/here/there/behind/beside/next/after/before/outside/inside/above/below/across/under
+right|그렇지|coming with us @;tomorrow @ $;today @ $;you know him @ $
+power|전력|the @ went out;restore the @

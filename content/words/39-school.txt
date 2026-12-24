@@ -1,0 +1,60 @@
+# 교실과 학교생활
+@1 학교 명사
+schoolbag 책가방/학생 가방;cafeteria 구내식당/학생 식당/급식실/식당/카페테리아;lunchbox 도시락통/도시락/도시락 용기;chalk 분필;schoolyard 학교 운동장/교정/운동장
+@2 학교 명사
+homeroom 담임 교실/조회 시간/조회/담임 시간;schoolwork 학업/학교 공부/학습 과제/학교 과제;kindergarten 유치원/유치원 과정;gymnasium 실내 체육관/체육관/강당;sharpener 연필깎이/깎이/연필 깎는 기구;highlighter 형광펜;handwriting 손글씨/필체/글씨체/글씨;chalkboard 칠판/분필 칠판;notepad 메모장/메모지/필기장
+@2 학교 형용사
+elementary 초등학교의/초등의/기초적인/기본적인
+@3 학교 명사
+classwork 수업 중 과제/수업 활동/수업 시간에 하는 공부;counselor 상담사/상담 선생님/상담 교사/상담원;freshman 신입생/일학년생/1학년생/1학년;sophomore 2학년생/2학년/이학년생/이학년;yearbook 졸업 앨범/졸업 기념 앨범/학년 앨범/연감;nursery 보육실/탁아소/아기방/어린이집;preschooler 미취학 아동/취학 전 아동/유아;kindergartner 유치원생/유치원 아이;staple 스테이플러 심/호치키스 심/철침;tutorial 단계별 설명/사용법 안내/따라 하기 강좌/튜토리얼/개별 지도;placement 배정/배치/반 배정
+@3 학교 형용사
+tardy 지각한/늦은;oral 구두의/말로 하는/구술의
+@3 학교 동사
+homeschool 집에서 가르치다/가정에서 교육하다/홈스쿨링하다
+@4 학교 명사
+dean 학장/대학장;tardiness 지각/늦음;fieldwork 현장 조사/현장 연구/현장 실습;penmanship 글씨 쓰는 솜씨/글씨 솜씨/글씨체/필체/습자;transcript 성적 증명서/성적표
+@4 학교 형용사
+extracurricular 정규 수업 외의/과외의/교과 외의/방과 후의
+@5 학교 명사
+truancy 무단결석/수업을 빼먹는 일
+# 수와 도형
+@1 학교 명사
+kilogram 킬로그램/킬로
+@2 학교 명사
+oval 타원/타원형/달걀 모양
+@2 학교 형용사
+odd 홀수의/홀수인/홀수
+@3 학교 명사
+protractor 각도기;remainder 나머지/나눗셈의 나머지;arithmetic 산수/산술/셈;perimeter 둘레/둘레의 길이/둘레 길이;hexagon 육각형/6각형;pentagon 오각형/5각형;semicircle 반원/반원형;conversion 환산/단위 변환/변환
+@3 학교 수사
+billion 십억/10억;trillion 일조/1조/조
+@3 학교 부사
+clockwise 시계 방향으로/시곗바늘 방향으로;counterclockwise 시계 반대 방향으로/반시계 방향으로
+@4 학교 명사
+statistician 통계학자/통계 전문가;divisor 나누는 수/제수/약수;quotient 몫/나눗셈의 몫;numerator 분자/분수의 분자;denominator 분모/분수의 분모;theorem 정리/수학 정리;coefficient 계수/곱해진 수;exponent 지수/거듭제곱의 지수;polygon 다각형;trapezoid 사다리꼴;symmetry 대칭/대칭성;approximation 근삿값/근사치/어림값/근사
+@4 학교 형용사
+absolute 절대적인/절대의/절댓값을 나타내는;ordinal 순서를 나타내는/서수의/순서의;cardinal 개수를 나타내는/기수의/수량을 나타내는;quadratic 이차의/이차식의/2차의;obtuse 둔각의/둔각인;symmetrical 대칭인/대칭적인/좌우 대칭인
+@5 학교 명사
+logarithm 로그/대수;polynomial 다항식;tangent 접선
+# 영어의 소리, 표기와 문법
+@2 학교 명사
+vowel 모음/모음 글자;consonant 자음/자음 글자;pronoun 대명사;plural 복수형/복수;singular 단수형/단수;dictation 받아쓰기/받아쓰기 연습
+@2 학교 형용사
+uppercase 대문자의/대문자로 된/대문자;lowercase 소문자의/소문자로 된/소문자
+@3 학교 명사
+rhyme 운/각운/운이 맞는 말;apostrophe 아포스트로피/생략 부호/어포스트로피;semicolon 세미콜론/쌍반점;hyphen 하이픈/붙임표/연결 부호;slash 빗금/슬래시/사선;prefix 접두사/접두어;suffix 접미사/접미어;synonym 동의어/유의어/비슷한 말/뜻이 같은 말;antonym 반의어/반대말/반대어;comparative 비교급/비교급 형태;superlative 최상급/최상급 형태;infinitive 부정사/동사 원형;nonfiction 논픽션/비소설/사실에 기반한 글;preposition 전치사;colon 콜론/쌍점;abbreviation 약어/줄임말/약자/축약어;conjunction 접속사;exclamation 감탄/감탄사/외침
+@3 학교 형용사
+intermediate 중급의/중간 수준의/중급/중간의;possessive 소유를 나타내는/소유격의/소유의
+@3 학교 동사
+mispronounce 발음을 틀리다/잘못 발음하다/발음을 잘못하다;misspell 철자를 틀리다/철자를 잘못 쓰다/잘못 쓰다;jot 간단히 적다/적어 두다/메모하다/적다
+@4 학교 명사
+ellipsis 줄임표/말줄임표/생략;parenthesis 괄호/소괄호/둥근괄호;metaphor 은유/은유법/비유;thesaurus 유의어 사전/동의어 사전/시소러스;homophone 동음이의어/발음이 같은 단어/동음어;participle 분사;bibliography 참고 문헌/참고 문헌 목록/서지 목록;narrative 이야기/서술/서사/이야기체의 글
+@4 학교 형용사
+reflexive 재귀의/재귀적인/재귀형의
+# 수량과 순서
+@1 일상 수사
+million 백만/100만/1000000;sixth 여섯 번째/여섯째/6번째;seventh 일곱 번째/일곱째/7번째;eighth 여덟 번째/여덟째/8번째;ninth 아홉 번째/아홉째/9번째;tenth 열 번째/열째/10번째;eleventh 열한 번째/열한째/11번째;twelfth 열두 번째/열두째/12번째
+@2 일상 수사
+thirteenth 열세 번째/열셋째/13번째;fourteenth 열네 번째/열넷째/14번째;fifteenth 열다섯 번째/열다섯째/15번째;sixteenth 열여섯 번째/열여섯째/16번째;seventeenth 열일곱 번째/열일곱째/17번째;eighteenth 열여덟 번째/열여덟째/18번째;nineteenth 열아홉 번째/열아홉째/19번째;twentieth 스무 번째/스무째/20번째;thirtieth 서른 번째/서른째/30번째
+@3 일상 수사
+fortieth 마흔 번째/마흔째/40번째;fiftieth 쉰 번째/쉰째/50번째;sixtieth 예순 번째/예순째/60번째;seventieth 일흔 번째/일흔째/70번째;eightieth 여든 번째/여든째/80번째;ninetieth 아흔 번째/아흔째/90번째;hundredth 백 번째/백째/100번째;thousandth 천 번째/천째/1000번째

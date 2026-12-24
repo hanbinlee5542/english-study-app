@@ -1,6 +1,5 @@
 talent|She showed musical talent at an early age.|그녀는 어린 나이에 음악적 재능을 보였어요.
 musician:musicians perform|Local musicians perform here every Friday.|지역 음악가들이 금요일마다 이곳에서 공연해요.
-voice|I recognized his voice right away.|목소리만 듣고도 바로 그인 줄 알았어요.
 jazz|I listen to pop in the morning and jazz at night.|아침에는 팝을 듣고 밤에는 재즈를 들어요.
 album fantastic|Their new album sounds fantastic.|이 밴드의 새 앨범은 정말 듣기 좋아요.
 photographer creative|The photographer found a creative way to use the light.|사진가는 빛을 창의적으로 활용할 방법을 찾아냈어요.
@@ -52,7 +51,6 @@ divide|Divide the class into three groups.|반 학생들을 세 모둠으로 나
 include|Please include your name on the first page.|첫 페이지에 이름을 적어 주세요.
 false|Is this statement true or false?|이 설명은 참인가요, 거짓인가요?
 academic|The academic year begins in the fall.|새 학년은 가을에 시작해요.
-equal|Everyone gets an equal amount of time.|모두에게 같은 시간이 주어져요.
 similar|Your idea is similar to mine.|네 생각은 내 생각과 비슷해.|비교하는 대상은 similar 뒤에 to로 연결해요.
 habit|I have a habit of checking my phone before bed.|저는 자기 전에 휴대전화를 확인하는 습관이 있어요.|habit of 뒤에는 습관처럼 하는 행동을 동명사로 말해요.
 system|We use a simple system for sorting books.|우리는 간단한 체계로 책을 분류해요.

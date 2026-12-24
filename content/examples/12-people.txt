@@ -16,7 +16,6 @@ fill|Fill the glass with cold water.|컵에 찬물을 가득 채우세요.|fill 
 happen:happened strange|Something strange happened last night.|어젯밤에 이상한 일이 있었어요.|something을 꾸미는 형용사는 그 뒤에 놓아요.
 hide:hid|I hid the key under a flowerpot.|화분 밑에 열쇠를 숨겼어요.|hide의 과거형은 hid, 과거분사는 hidden이에요.
 let|Let the children choose a game.|아이들이 게임을 고르게 해 주세요.|let 뒤에는 사람과 동사원형이 와요.
-mean|What does this sign mean?|이 표지판은 무슨 뜻인가요?
 offer:offered helpful|She offered a helpful suggestion.|그녀가 도움이 되는 제안을 했어요.
 push|Please push the door gently.|문을 살짝 밀어 주세요.|당기다는 pull이에요.
 reach:reached|We reached the hotel just before dark.|우리는 해가 지기 직전에 호텔에 도착했어요.|도착할 장소 앞에 전치사를 쓰지 않아요.|arrive at the hotel 호텔에 도착하다

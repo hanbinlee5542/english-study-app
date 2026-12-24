@@ -65,7 +65,7 @@ function indexForms(bank:Item[]){
    const degree=parts.some(pos=>['형용사','부사','한정사'].includes(pos))
    const forms=verb?irregular.get('verb '+term+':'+sense.ko)??irregular.get('verb '+term)??regularVerb(term)
      :noun?irregular.get('noun '+term+':'+sense.ko)??irregular.get('noun '+term):degree?irregular.get('degree '+term+':'+sense.ko)??irregular.get('degree '+term):
-      parts.includes('대명사')?irregular.get('pronoun '+term):undefined
+      parts.includes('대명사')?irregular.get('pronoun '+term):parts.includes('수사')?irregular.get('number '+term):undefined
    sense.variants=forms?.length?forms.join(' · '):undefined
    if(item.ko===sense.ko)item.variants=sense.variants
    // Regular plurals help dictionary lookup. Uncountable nouns have no plural label.

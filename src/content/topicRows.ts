@@ -127,6 +127,7 @@ export default `
 항목|phrase:bus-stop phrase:on-foot phrase:car-rental phrase:drop-me-off phrase:next-to phrase:across-from phrase:on-the-right phrase:get-off phrase:in-front-of phrase:on-the-way phrase:get-out-of lesson:trip-bus
 항목|lesson:trip-stop lesson:trip-cab lesson:trip-red-bus lesson:trip-train lesson:trip-map lesson:voyage-bus lesson:voyage-platform lesson:tour-ferry
 @여행|관광과 명소
+단어|square=광장 area=지역
 단어|architecture=건축
 단어|river lake city market=시장 building photo history
 단어|tour=관광,둘러보다 guide=안내원,안내서,안내하다 tourist travel=여행,여행하다 visit sightseeing museum palace castle temple village aquarium=수족관
@@ -177,6 +178,13 @@ export default `
 항목|lesson:neighbor-parking
 
 @학교|영어와 글쓰기
+항목|phrase:question-mark phrase:exclamation-point phrase:quotation-mark phrase:capital-letter phrase:active-voice phrase:passive-voice phrase:past-participle phrase:present-participle
+단어|vowel consonant pronoun plural singular dictation uppercase lowercase rhyme apostrophe
+단어|semicolon hyphen slash prefix suffix synonym antonym comparative superlative infinitive
+단어|nonfiction preposition colon abbreviation conjunction exclamation intermediate possessive mispronounce misspell
+단어|jot ellipsis parenthesis metaphor thesaurus homophone participle bibliography narrative reflexive
+단어|punctuation syllable pronounce definition accent=억양,강세 contraction=축약형 dictionary object=목적어 voice=태 active=능동의
+단어|passive=수동의 mark=문장_부호
 단어|english word sentence=문장 letter=글자 alphabet grammar vocabulary language pronunciation spelling meaning spell
 단어|phrase subject=주어 verb noun adjective adverb tense=시제 question=질문 answer=대답 write read learn
 단어|paragraph essay story text=글 chapter title=제목 page=쪽 listen speak example summarize summary
@@ -187,6 +195,8 @@ export default `
 문구|study-translation study-listen study-spell
 항목|phrase:look-up phrase:vocabulary-notebook phrase:write-down phrase:take-notes phrase:give-me-a-hint lesson:school-page lesson:school-write lesson:school-spell lesson:campus-notes
 @학교|시험과 과제
+항목|phrase:final-exam
+단어|schoolwork classwork oral placement tutorial final=기말고사 bibliography transcript
 단어|correct=올바른,고치다
 단어|test=시험 exam quiz project=과제 assignment homework deadline prepare practice=연습,연습하다 grade=성적 fail=낙제하다 pass=합격하다
 단어|study review=복습하다 answer=대답 question=질문 problem solve score=점수 mistake=실수 feedback explain check=확인하다 report=보고서
@@ -196,6 +206,12 @@ export default `
 문구|study-evidence campus-planner
 항목|phrase:be-supposed-to phrase:turn-in phrase:give-me-a-hint phrase:study-for-a-test lesson:campus-revise lesson:campus-study lesson:campus-question
 @학교|학교생활
+항목|phrase:elementary-school phrase:middle-school phrase:school-supplies
+단어|schoolbag cafeteria lunchbox chalk schoolyard homeroom schoolwork kindergarten gymnasium sharpener
+단어|highlighter handwriting chalkboard notepad elementary counselor freshman sophomore yearbook nursery
+단어|preschooler kindergartner staple classwork tutorial placement tardy oral homeschool dean
+단어|tardiness fieldwork penmanship transcript extracurricular truancy attendance late=늦은 recess=쉬는_시간 junior=3학년생
+단어|senior=4학년생 pupil=학생
 단어|teacher student school class=수업,학급 lesson classroom desk library book=책 pencil pen crayon
 단어|marker eraser notebook bag board=칠판 backpack ruler=자 uniform=제복 principal=교장 hallway education campus
 단어|lecture college university professor tuition scholarship semester playground exam textbook grade=학년 friend
@@ -205,14 +221,30 @@ export default `
 문구|mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc
 항목|phrase:in-pairs phrase:high-school phrase:look-for lesson:school-box lesson:school-crayon lesson:school-class lesson:campus-partner lesson:campus-hall lesson:campus-notice lesson:campus-return lesson:campus-miss
 @학교|수학과 수치
-단어|height=높이 equal=동등한
+항목|phrase:right-angle phrase:even-number phrase:odd-number phrase:square-root
+단어|kilogram oval odd=홀수의 protractor remainder arithmetic perimeter hexagon pentagon semicircle
+단어|conversion billion trillion clockwise counterclockwise statistician divisor quotient numerator denominator
+단어|theorem coefficient exponent polygon trapezoid symmetry approximation absolute ordinal cardinal
+단어|quadratic obtuse symmetrical logarithm polynomial tangent million sixth seventh eighth
+단어|ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth
+단어|nineteenth twentieth thirtieth fortieth fiftieth sixtieth seventieth eightieth ninetieth hundredth
+단어|thousandth area=넓이 side=변 mean=평균 even=짝수의 positive=양의 negative=음의 volume=부피 division=나눗셈 parallel=평행한
+단어|acute=예각의 right=직각의 root=거듭제곱근,근 term=항 power=거듭제곱 value=값 round=반올림하다 expression=수식 addition subtraction
+단어|multiplication line=선 point=도형의_점 sign=기호 symbol=기호 rectangle radius diameter circumference geometry
+단어|algebra cube cylinder sphere cone ratio proportion degree=도 unit=단위 variable
+단어|one=하나 two three four five six seven eight nine ten
+단어|eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty
+단어|thirty forty fifty sixty seventy eighty ninety hundred thousand first=첫_번째
+단어|second=두_번째 third fourth fifth
+단어|height=높이 equal=동등한,같다
 단어|math mathematics number plus=더하기 minus=빼기 add subtract divide multiply sum fraction formula
-단어|equation digit angle percent percentage circle=원 square triangle graph distance width chart
-단어|shape=모양 count zero solve calculate average total decimal calculator ruler=자 length
+단어|equation digit angle percent percentage circle=원 square=정사각형,제곱의,제곱 triangle graph distance width chart
+단어|shape=모양,도형 count zero solve calculate average total decimal calculator ruler=자 length
 문구|study-equation study-table study-graph study-distance study-area mine-ruler mine-calc study-puzzle
 항목|phrase:give-me-a-hint
 
 @기술|컴퓨터와 주변기기
+단어|volume=음량 parallel=병렬의
 단어|port=연결_단자 display=표시하다 wi-fi
 단어|computer monitor=모니터 keyboard mouse=마우스 laptop tablet=태블릿 phone=전화기 cellphone screen desktop=데스크톱_컴퓨터,바탕_화면 button=버튼 printer
 단어|camera battery wire=전선 plug=플러그,꽂다 energy=에너지 router charger cable hardware microphone speaker=스피커 storage=저장_공간
@@ -260,6 +292,7 @@ export default `
 문구|work-file work-manual work-pr work-names work-copies work-label work-bind work-invoice work-forms
 항목|phrase:in-writing phrase:type-up phrase:office-supplies lesson:work-control lesson:work-contract lesson:work-notice lesson:work-pending
 @직장|취업과 직무
+단어|junior=하급의 senior=상급의 division=사업부
 단어|apply=신청하다
 단어|office work=일하다,일 job=직업,일자리 career profession manager boss staff employee employer colleague coworker
 단어|interview=면접 experience=경험 resume=이력서 skill training salary pay=급여 hire=고용하다 employ candidate internship position=직책
@@ -290,6 +323,7 @@ export default `
 문구|body-lower body-blade body-rib
 항목|phrase:lower-back phrase:shoulder-blade phrase:rib-cage lesson:open-mouth lesson:well-pulse lesson:well-posture
 @건강|증상과 진료
+단어|acute=급성의
 단어|ache=쑤시는_통증,쑤시다
 단어|headache cold=감기 fever cough=기침,기침하다 pain symptom sore injury doctor nurse hospital clinic
 단어|medicine patient=환자 pharmacy drug prescription appointment sick earache toothache stomachache bruise dizzy
@@ -354,7 +388,7 @@ export default `
 
 @감정|기쁨과 자신감
 단어|happy glad pleased cheerful calm proud excited grateful content=만족한 relaxed confident hopeful
-단어|comfortable positive joyful satisfied optimistic thrilled delighted joy gratitude peace pride smile=미소
+단어|comfortable positive=긍정적인 joyful satisfied optimistic thrilled delighted joy gratitude peace pride smile=미소
 단어|laugh=웃음,웃다 hope=희망 happiness enjoy love=사랑 satisfaction relieved lucky excitement confidence eager delight
 단어|appreciate=고마워하다 welcome=환영하다 brave courage
 문구|feel-happy feel-glad feel-pleased feel-proud feel-excited feel-hopeful feel-confident feel-cheerful feel-calm feel-relaxed feel-comfortable feel-content

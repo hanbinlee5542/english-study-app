@@ -241,3 +241,22 @@
 2|일상|make a living|생계를 꾸리다/생계를 유지하다/먹고살다/생활비를 벌다|She makes a living as a writer.|그녀는 작가로 일하며 생계를 꾸려요.|수입을 얻는 일을 뒤에 as와 함께 말할 수 있어요.|makes a living;made a living;making a living
 2|음식|side dish|곁들임 요리/반찬/사이드 메뉴|What side dishes come with the meal?|이 식사에 어떤 반찬이 같이 나오나요?|주요리와 함께 먹는 음식을 말해요.|side dishes
 2|여행|airport shuttle|공항 셔틀/공항 셔틀버스/공항 순환 버스|Does the hotel have an airport shuttle?|호텔에 공항 셔틀이 있나요?|공항과 호텔 등을 정해진 구간에 따라 오가는 차량이에요.|airport shuttles
+2|일상|even though|비록 ~이지만/~인데도/~했는데도/~임에도 불구하고|I went for a walk even though it was raining.|비가 오는데도 산책을 나갔어요.|사실인 상황을 먼저 인정하면서 그와 어긋나는 결과를 말할 때 써요.
+2|일상|even if|설령 ~하더라도/~하더라도/비록 ~일지라도/~이어도|I'll go even if it rains.|비가 오더라도 갈 거예요.|실제로 비가 올지는 몰라도 그 경우까지 포함해 말해요.
+2|일상|even when|~할 때조차/~할 때도/~하는 때에도|She calls me even when she's busy.|그녀는 바쁠 때도 제게 전화해요.|어떤 때에도 그렇다는 점을 강조해요.
+1|학교|elementary school|초등학교|We lived near an elementary school.|우리는 초등학교 근처에 살았어요.|미국에서 초등학교에 다닐 때를 in elementary school이라고 해요.|elementary schools
+1|학교|middle school|중학교|We met in middle school.|우리는 중학교 때 만났어요.|건물 앞에서 만났다고 할 때는 in front of the middle school이라고 해요.|middle schools
+1|학교|question mark|물음표/의문 부호|Put a question mark after the last word.|마지막 단어 뒤에 물음표를 붙이세요.|직접 질문하는 문장 끝에 붙여요.|question marks
+2|학교|exclamation point|느낌표/감탄 부호|You don't need an exclamation point here.|여기에는 느낌표가 필요 없어요.|미국 영어에서 느낌표를 부르는 말이에요.|exclamation points
+2|학교|quotation mark|따옴표/인용 부호|Put quotation marks around the title.|제목 양쪽에 따옴표를 붙이세요.|보통 쌍으로 쓰기 때문에 복수형 quotation marks도 익혀 두세요.|quotation marks
+2|학교|capital letter|대문자/영어 대문자|My name starts with a capital letter.|제 이름은 대문자로 시작해요.|문장과 이름의 첫 글자에 쓰는 큰 글자예요.|capital letters
+2|학교|final exam|기말고사/기말 시험|When is your final exam?|기말고사가 언제예요?|복수형은 final exams이고 줄여서 finals라고도 해요.|final exams
+2|학교|school supplies|학용품/학교 준비물|We bought school supplies yesterday.|어제 학용품을 샀어요.|공책이나 연필처럼 학교에서 쓰는 물건을 통틀어 말해요.
+2|학교|right angle|직각/90도 각|The two lines meet at a right angle.|두 직선은 직각으로 만나요.|right는 여기서 90도를 뜻해요.|right angles
+2|학교|even number|짝수|Is zero an even number?|0은 짝수인가요?|2로 나누어떨어지는 정수예요. 0도 짝수예요.|even numbers
+2|학교|odd number|홀수|Five and nine are odd numbers.|5와 9는 홀수예요.|짝수는 even number라고 해요.|odd numbers
+3|학교|square root|제곱근/루트|What is the square root of sixteen?|16의 제곱근 중 음이 아닌 값은 얼마인가요?|제곱해서 16이 되는 두 수 중 the square root of sixteen은 보통 양수인 4를 가리켜요.|square roots
+3|학교|active voice|능동태|Try writing this sentence in the active voice.|이 문장을 능동태로 써 보세요.|주어가 직접 동작을 하는 형태예요.
+3|학교|passive voice|수동태|The first sentence is in the passive voice.|첫 문장은 수동태예요.|주어가 동작의 대상이 되며 보통 be동사와 과거분사를 써요.
+3|학교|past participle|과거분사|Can you name the past participle of go?|go의 과거분사가 뭔지 말해 볼래요?|go의 과거형은 went이고 과거분사는 gone이에요.|past participles
+3|학교|present participle|현재분사|Find the present participle in the sentence.|문장에서 현재분사를 찾으세요.|동사에 -ing를 붙인 형태로 진행형이나 명사를 꾸미는 데 쓰여요.|present participles

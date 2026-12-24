@@ -23,7 +23,7 @@ curious:호기심이_많은 / indifferent
 hardworking diligent / lazy
 independent / dependent
 optimistic hopeful / pessimistic
-positive / negative
+positive:긍정적인 / negative:부정적인
 grateful thankful / ungrateful
 angry mad:화가_난 furious
 afraid scared frightened
@@ -303,7 +303,7 @@ formal / informal
 attendance / absence
 advantage / disadvantage
 temporary / permanent
-junior / senior:상급의
+junior:하급의 / senior:상급의
 lunchroom canteen
 experienced skilled
 additional extra
@@ -382,3 +382,15 @@ boo jeer
 match:경기 game:경기
 backhand / forehand
 repetition rep
+positive:양의 / negative:음의
+odd:홀수의 / even:짝수의
+mean:평균 average
+active:능동의 / passive:수동의
+acute:예각의 / obtuse
+singular / plural
+uppercase / lowercase
+clockwise / counterclockwise
+prefix / suffix
+synonym / antonym
+addition / subtraction
+multiplication / division:나눗셈

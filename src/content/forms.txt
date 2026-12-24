@@ -661,3 +661,27 @@ bat bats batted batting
 running
 sales
 supplies
+@noun
+freshman freshmen
+parenthesis parentheses
+ellipsis ellipses
+thesaurus thesauruses thesauri
+handwriting
+penmanship
+schoolwork
+classwork
+fieldwork
+arithmetic
+nonfiction
+truancy
+tardiness
+@verb
+jot jots jotted jotting
+misspell misspells misspelled misspelt misspelling
+@number
+zero zeros zeroes
+hundred hundreds
+thousand thousands
+million millions
+billion billions
+trillion trillions

@@ -8,6 +8,9 @@ export function readFrameEdits(source:string[]){
  const previous:Record<string,TextFields[]>={}
  let edition=0
  for(const row of source){
+  // An editor trimming the last field could join two words. Keep the
+  // surrounding space outside the replacement on both sides.
+  if(row!==row.trim())throw Error('Unexpected edge whitespace in frame edit '+row)
   if(row.startsWith('@')){
    const next=Number(row.slice(1))
    if(!Number.isInteger(next)||next!==edition+1)throw Error('Invalid edit group '+row)

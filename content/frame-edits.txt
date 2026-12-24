@@ -180,3 +180,53 @@ menu-while|chicken-soup|ko|닭고기 국수 수프|치킨 누들 수프
 @6
 # 영업이 끝난 시점과 어제 영업하지 않았다는 상태를 구별한다.
 venue-closed|city-arts city-aquarium city-science city-castle city-palace city-tower city-temple city-village city-info city-lighthouse city-community city-flowers city-cleaners city-outlet city-farmers city-grocery city-sports city-dept city-electronics city-furniture city-hardware city-opera city-concert city-theater city-arena city-rink city-bowling city-climb city-studio city-ceramics city-clinic city-pharmacy city-health city-sports-center city-yoga|ko|문을 닫았어요.|문을 열지 않았어요.
+@7
+# 기기 조작과 수업 및 업무에서 명령·주체·완료 여부와 결제 내역을 구별한다.
+task-phrase|work-pay|ko|입금 내역|결제 내역
+task-now|doc-attach doc-scan doc-backup doc-sort doc-share doc-record doc-edit device-screen device-app device-calendar device-settings device-brightness device-mark device-wifi device-tablet device-share device-mic device-audio device-log device-reset device-qr device-list device-info wire-cable wire-print wire-router wire-monitor wire-laptop wire-bluetooth wire-home study-verb study-verb-list study-summary study-main study-notes study-title study-draft study-translation study-distance study-project study-slides study-rehearse campus-enroll campus-tuition campus-book campus-tour campus-forms campus-consent campus-register work-agenda work-notes work-presentation work-handout work-slot work-report work-summary work-announcement work-translate work-reply work-banner work-file work-travel work-pricing work-costs work-pay work-claim work-forms work-orders work-sheet work-names work-issues work-goal work-calendar work-deadline work-schedule work-request work-display work-hall work-sample work-supplies work-signs work-equipment work-prep|ko|해요.|하세요.
+task-now|doc-upload|ko|올려요.|올리세요.
+task-now|doc-download|ko|내려받아요.|내려받으세요.
+task-now|doc-delete|ko|지워요.|지우세요.
+task-now|doc-rename device-desktop device-text|ko|바꿔요.|바꾸세요.
+task-now|doc-transfer|ko|옮겨요.|옮기세요.
+task-now|doc-paste|ko|넣어요.|넣으세요.
+task-now|device-notices|ko|꺼요.|끄세요.
+task-now|device-program|ko|닫아요.|닫으세요.
+task-now|device-video|ko|켜요.|켜세요.
+task-now|study-story study-chapter|ko|읽어요.|읽으세요.
+task-now|study-cards study-model|ko|만들어요.|만드세요.
+task-now|study-poem|ko|외워요.|외우세요.
+task-now|study-end work-paragraph|ko|써요.|쓰세요.
+task-now|study-error|ko|고쳐요.|고치세요.
+task-now|study-puzzle study-quiz|ko|풀어요.|푸세요.
+task-now|study-table|ko|채워요.|채우세요.
+task-now|study-graph study-sketch|ko|그려요.|그리세요.
+task-now|study-listen|ko|들어요.|들으세요.
+task-now|study-list-plan|ko|세워요.|세우세요.
+task-now|campus-card|ko|찾아요.|찾으세요.
+task-now|campus-rent|ko|빌려요.|빌리세요.
+task-now|campus-activity|ko|골라요.|고르세요.
+task-now|campus-visit work-kickoff|ko|잡아요.|잡으세요.
+task-now|work-invite|ko|보내요.|보내세요.
+task-now|work-pay|ko|입금 내역|결제 내역
+task-now|work-collect|ko|모아요.|모으세요.
+task-now|work-parcel|ko|부쳐요.|부치세요.
+task-now|work-label|ko|붙여요.|붙이세요.
+task-we|work-pay|ko|입금 내역|결제 내역
+task-already|work-pay|ko|입금 내역|결제 내역
+task-next|work-pay|ko|입금 내역|결제 내역
+task-done|doc-save doc-open doc-attach doc-print doc-upload doc-download doc-scan doc-delete doc-create doc-rename doc-transfer doc-backup doc-sort doc-share doc-copy doc-paste doc-record doc-edit device-screen device-install device-update device-app device-calendar device-settings device-desktop device-volume device-brightness device-notices device-text device-language device-alert device-mark device-program device-wifi device-tablet device-share device-mic device-audio device-video device-join device-log device-reset device-email device-number device-qr device-list device-info wire-power wire-cable wire-battery wire-print wire-desk wire-router wire-monitor wire-laptop wire-bluetooth wire-home study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-end study-error study-draft study-translation study-puzzle study-table study-page-two study-quiz study-graph study-distance study-model study-sketch study-project study-slides study-rehearse study-listen study-spell study-list-plan campus-return campus-enroll campus-tuition campus-card campus-print campus-book campus-planner campus-tour campus-rent campus-forms campus-consent campus-team campus-register campus-activity campus-visit work-agenda work-kickoff work-room work-invite work-notes work-presentation work-handout work-link work-slot work-report work-paragraph work-summary work-announcement work-translate work-reply work-banner work-file work-travel work-pricing work-costs work-pay work-claim work-forms work-orders work-sheet work-names work-collect work-issues work-goal work-calendar work-deadline work-schedule work-request work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-equipment work-prep work-copies|ko|벌써|이제
+task-done|work-pay|ko|입금 내역|결제 내역
+task-fail|work-pay|ko|입금 내역|결제 내역
+task-before|work-pay|ko|입금 내역|결제 내역
+task-manager|doc-save doc-open doc-attach doc-print doc-upload doc-download doc-scan doc-delete doc-create doc-rename doc-transfer doc-backup doc-sort doc-share doc-copy doc-paste doc-record doc-edit device-screen device-install device-update device-app device-calendar device-settings device-desktop device-volume device-brightness device-notices device-text device-language device-alert device-mark device-program device-wifi device-tablet device-share device-mic device-audio device-video device-join device-log device-reset device-email device-number device-qr device-list device-info wire-power wire-cable wire-battery wire-print wire-desk wire-router wire-monitor wire-laptop wire-bluetooth wire-home study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-end study-error study-draft study-translation study-puzzle study-table study-page-two study-quiz study-graph study-distance study-model study-sketch study-project study-slides study-rehearse study-listen study-spell study-list-plan campus-return campus-enroll campus-tuition campus-card campus-print campus-book campus-planner campus-tour campus-rent campus-forms campus-consent campus-team campus-register campus-activity campus-visit work-agenda work-kickoff work-room work-invite work-notes work-presentation work-handout work-link work-slot work-report work-paragraph work-summary work-announcement work-translate work-reply work-banner work-file work-travel work-pricing work-costs work-pay work-claim work-forms work-orders work-sheet work-names work-collect work-issues work-goal work-calendar work-deadline work-schedule work-request work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-equipment work-prep work-copies|ko|그분이 제게|그녀가 제게
+task-manager|work-pay|ko|입금 내역|결제 내역
+task-volunteer|work-pay|ko|입금 내역|결제 내역
+task-need|work-pay|ko|입금 내역|결제 내역
+task-chance|work-pay|ko|입금 내역|결제 내역
+task-point|work-pay|ko|입금 내역|결제 내역
+office-who|work-pay|ko|입금 내역|결제 내역
+office-by|work-pay|ko|입금 내역|결제 내역
+office-volunteer|work-pay|ko|입금 내역|결제 내역
+office-anyone|work-agenda work-kickoff work-room work-invite work-notes work-presentation work-handout work-link work-slot work-report work-paragraph work-summary work-announcement work-translate work-reply work-banner work-file work-travel work-pricing work-costs work-pay work-claim work-forms work-orders work-sheet work-names work-collect work-issues work-goal work-calendar work-deadline work-schedule work-request work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-equipment work-prep work-copies|ko|혹시 벌써|혹시
+office-anyone|work-pay|ko|입금 내역|결제 내역

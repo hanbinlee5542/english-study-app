@@ -172,6 +172,22 @@ const contextPairs:[RegExp,string][]=[
  [/\bset up(?= camp\b)/gi,'마련하다'],
  [/\bcalls for(?= (?:only three ingredients|one ounce of butter)\b)/gi,'필요로 하다'],
  [/\broll up(?= the mat\b)/gi,'돌돌 말다'],
+ [/\b(?:prepare|prepares|prepared|preparing) the (slides)\b/gi,'발표용 슬라이드'],
+ [/\b(?:fill|fills|filling|filled) in(?= the table\b)/gi,'빈칸을 채우다'],
+ [/\b(?:fill|fills|filling|filled) out(?= the application\b)/gi,'작성하다'],
+ [/\b(?:set|sets|setting) up(?= the printer\b)/gi,'설정하다'],
+ [/\b(?:set|sets|setting) up(?= the chairs\b)/gi,'배치하다'],
+ [/\b(?:put|puts|putting) up(?= the signs\b)/gi,'설치하다'],
+ [/\b(?:send|sends|sending|sent) out(?= the agenda\b)/gi,'보내다, 배포하다'],
+ [/\b(?:take|takes|taking|taken|took)(?= a screenshot\b)/gi,'캡처하다'],
+ [/\b(?:take|takes|taking|taken|took)(?= the practice quiz\b)/gi,'퀴즈를 풀다'],
+ [/\b(?:sign|signs|signing|signed) up for(?= the class\b)/gi,'~을 신청하다'],
+ [/\bpermission slip\b/gi,'동의서'],
+ [/\bby noon\b/gi,'정오까지'],
+ [/\bif that helps\b/gi,'도움이 된다면'],
+ [/\bcan you [^?.!]+ (?:cable|printer|charger|battery|computer|router|monitor|laptop|mouse|keyboard) (for me)(?=\?$)/gi,'저 대신'],
+ [/\bbefore anything else(?=\.?$)/gi,'다른 일보다 먼저'],
+ [/\b(?:thanks|thank you) for(?= helping me\b)/gi,'~해 줘서 고마워요'],
 ]
 export function notation(text:string){
  const notes=contractions(text)
@@ -249,11 +265,14 @@ function repeatedPart(source:Item,en:string):Repeated|undefined{
  if(!inserted)return
  const phrase=tokensOf(inserted.toLowerCase())
  const tokens=tokensOf(en.toLowerCase())
+ // A registered paraphrase may switch between a participle and a past
+ // or base form. Keep the object reading only when the verb also matches.
+ const taskForm=action&&source.alt?.includes(en)&&(source.pattern==='task-already'||source.pattern==='task-done')
  const matches=tokens.flatMap((word,n)=>{
   if(!phrase.slice(1).every((part,k)=>part===tokens[n+k+1]))return []
   if(word===phrase[0])return [n]
-  const gerund=action&&source.pattern==='play-like'&&word.endsWith('ing')&&formCandidates(word).some(i=>i.pos==='동사'&&i.en===phrase[0])
-  return gerund?[n]:[]
+  const gerund=action&&source.pattern==='play-like'&&word.endsWith('ing')
+  return (taskForm||gerund)&&formCandidates(word).some(i=>i.pos==='동사'&&i.en===phrase[0])?[n]:[]
  })
  if(matches.length!==1)return
  const start=matches[0]
@@ -264,14 +283,18 @@ function repeatedPart(source:Item,en:string):Repeated|undefined{
 // These overrides only apply to the opening of a reviewed question or
 // one of its registered answers. They never change a free example.
 function openingSense(pattern:string|undefined,word:string,index:number,reviewed:boolean){
- if(!reviewed||index!==2)return
+ if(!reviewed)return
+ if(pattern==='office-by'&&index===0&&word==='could')return {lemma:'could',gloss:'해 주시겠어요'}
+ if(index!==2)return
  if((pattern==='order-instead'&&word==='get')||(pattern==='menu-to-go'&&word==='have'))
   return {lemma:word,gloss:'주문하다'}
 }
 function openingUsage(pattern:string,lemma:string){
+ if(pattern==='device-next'&&lemma==='should')return '~하는 게 좋을까요'
  if(pattern==='menu-try'&&lemma==='try')return '맛보다'
  if(['order-get','menu-to-go','order-instead'].includes(pattern)&&['can','could'].includes(lemma))return '~을 주시겠어요'
  if(pattern==='chores-us'&&lemma==='let')return '같이 ~하자'
+ if((pattern==='office-by'||pattern==='device-please'||pattern==='help-learn')&&lemma==='can')return '~해 주실 수 있나요'
 }
 
 function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
@@ -306,7 +329,8 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
   // without a corresponding dictionary entry. Keep every sense selectable.
   const sameWord=!choices||choices.every(v=>v.id===word.id&&v.en===word.en)
   const orderPlease=reviewed&&(pattern==='order-please'||pattern==='order-phrase')&&word.en==='please'
-  const context=orderPlease?'~ 주세요':reviewed&&at===0?openingUsage(pattern,word.en):undefined
+  const doneQuestion=reviewed&&(pattern==='office-anyone'||pattern==='task-done')&&word.en==='yet'&&question
+  const context=orderPlease?'~ 주세요':doneQuestion?'이제, 지금쯤':reviewed&&at===0?openingUsage(pattern,word.en):undefined
   const usage=context?{token,gloss:context}:at!==undefined&&sameWord?usageAt(word,token,words,at):undefined
   const key=(choices?'?'+token.toLowerCase():word.id+'|'+word.ko)+'|'+(usage?.gloss??'')
   if(!result.has(key))result.set(key,{item:word,token,ambiguous:!!choices,choices,usage})
@@ -393,10 +417,12 @@ const paraphrases=new Map([
  ['order-instead',['Could I have ','Could I get ']],['menu-to-go',['Can I get ','Could I get ','Can I have ']],
  ['chores-us',["Let's ",'Let us ']],['order-get',['Can I get ','Could I get ']],['order-me',["I'll have ",'I will have ']],
  ['shop-take',["I'll take ",'I will take ']],['object-find',["I can't find ",'I cannot find ']],
- ['object-help',['Can you help me find ','Could you help me find ']]
+ ['object-help',['Can you help me find ','Could you help me find ']],
+ ['office-by',['Can you ','Could you ']]
 ])
 function equivalentPattern(item:Item,en:string){
  const pair=item.pattern&&paraphrases.get(item.pattern)
+ if(item.pattern==='task-done'&&item.alt?.includes(en)&&en.startsWith('Have you ')&&en.endsWith(' yet?'))return item.pattern
  if(item.pattern==='way-near'&&item.example===en&&en.toLowerCase()==="let's meet "+item.en.toLowerCase()+'.')return item.pattern
  if(item.pattern==='order-phrase'&&item.example===en&&en.toLowerCase()===item.en.toLowerCase()+', please.')return item.pattern
  if(!pair||!item.alt?.includes(en)||!item.en.startsWith(pair[0]))return

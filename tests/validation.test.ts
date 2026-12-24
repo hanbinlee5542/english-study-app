@@ -724,3 +724,51 @@ it('accepts reviewed regional spellings in A2 directions without rewriting unrel
  const gallery=units.get('drill:way-near:city-sports-center|')!
  expect(check(gallery,question(gallery,'spelling',baseItems),'near the fitness centre')).toBe('correct')
 })
+it('matches verbs and objects in all 304 A2 completion questions and their approved answers',()=>{
+ const done=entries.filter(i=>i.grade===2&&['task-already','task-done'].includes(i.pattern??''))
+ expect(done).toHaveLength(304)
+ for(const item of done){
+  const alternate=item.alt![0]
+  const first=wordLinks(item),other=sentenceReading(item,alternate).links
+  const meaning=(links:typeof first)=>links.filter(l=>!l.grammar&&l.item.en!=='I').map(l=>[l.item.id,l.item.ko,l.usage?.gloss])
+  expect(other.filter(l=>l.ambiguous).map(l=>l.token),item.id).toEqual([])
+  expect(meaning(other),item.id).toEqual(meaning(first))
+  const q=question(item,'write',baseItems)
+  expect(check(item,q,alternate),item.id).toBe('correct')
+  if(item.pattern==='task-done'){
+   expect(item.ko,item.en).toMatch(/^이제 \S/)
+   expect(other.find(l=>l.token==='yet')?.usage?.gloss).toBe('이제, 지금쯤')
+   expect(first.find(l=>l.grammar)?.grammar).toBe('일반동사 의문문')
+   expect(other.find(l=>l.grammar)?.grammar).toBe('현재완료')
+  }
+ }
+ for(const i of entries.filter(i=>i.pattern==='office-anyone'&&i.grade===2))expect(i.ko,i.en).toMatch(/^혹시 \S/)
+ const save=units.get('drill:task-already:doc-save|')!
+ expect(sentenceReading(save,'I already saved some money.').links.some(l=>!l.ambiguous&&l.item.ko==='저장하다')).toBe(false)
+ expect(check(save,question(save,'write',baseItems),'I already deleted the file.')).toBe('self')
+ expect(check(save,question(save,'dictate',baseItems),'I already deleted the file.')).toBe('wrong')
+ expect(sentenceReading(save,'Can you hum the tune for me?').notes.some(n=>n.long==='저 대신')).toBe(false)
+})
+it('preserves earlier A2 instructions and explains the action in the classroom and office',()=>{
+ const drill=(name:string)=>units.get('drill:'+name+'|')!
+ const issued=drill('task-now:study-puzzle')
+ expect(issued.ko).toBe('지금 수학 문제를 푸세요.')
+ expect(askedItem(issued,{...question(issued,'write',baseItems),edition:undefined}).ko).toBe('지금 수학 문제를 풀어요.')
+ const slides=drill('task-done:study-slides')
+ const other=sentenceReading(slides,slides.alt![0])
+ expect(other.notes).toContainEqual({short:'slides',long:'발표용 슬라이드'})
+ expect(other.links.some(l=>l.item.en==='slide')).toBe(false)
+ expect(sentenceReading(slides,'The car slides on the ice.').notes.some(n=>n.long.includes('발표'))).toBe(false)
+ const by=drill('office-by:work-notes')
+ expect(wordLinks(by).find(l=>l.item.en==='type up')?.item.ko).toBe('문서로 정리하다')
+ expect(wordLinks(by).some(l=>l.item.en==='up')).toBe(false)
+ const request=sentenceReading(by,by.alt![0])
+ expect(request.links.find(l=>l.token==='Could')?.item.ko).toBe('해 주시겠어요')
+ expect(request.notes).toContainEqual({short:'by noon',long:'정오까지'})
+ expect(wordLinks(drill('task-now:doc-sort')).find(l=>l.token==='by')?.usage?.gloss).toBe('~순으로')
+ const quiz=drill('task-already:study-quiz')
+ expect(sentenceReading(quiz,quiz.alt![0]).notes).toContainEqual({short:'took',long:'퀴즈를 풀다'})
+ expect(wordLinks(drill('task-need:device-wifi')).find(l=>l.token==='need')?.usage?.gloss).toBe('~해야 하다')
+ expect(drill('task-volunteer:doc-copy').grammar).toBe('도움 제안')
+ expect(drill('help-learn:device-qr').grammar).toBe('의문사와 to부정사')
+})

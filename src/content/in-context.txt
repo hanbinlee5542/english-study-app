@@ -2123,3 +2123,55 @@ visit|가 보다|worth @=visiting
 to|~에|when you get @ the;how to get @ the;way to get @ the;let's get @ the;get @ city hall
 to|~까지|we walk @ the;we walk @ city hall
 farmer|농부들|the @=farmers market
+# 기기 조작, 학업과 업무
+by|~순으로|the photos @ date
+sort|정렬하다|@ the photos by date
+study|공부|a @ room/plan
+need|~해야 하다|i still @ to;do i @ to bring
+still|아직|i @ need to
+me|제게|she asked @ to;show @ how to;give @ a minute while
+me|제가|do you want @ to;would you like @ to
+would you like|원하시나요|^ @ me to
+of|~에서|log/logs/logged/logging out @ the account
+to|~에|connect/connected/connecting @ wi-fi
+to|~에게|reply/replies/replied/replying @ the client
+to|~을|listen/listens/listened/listening @ the recording
+for|~에|register/registered/registering @ the exam
+sample|견본|pack/packed/packing the @=samples
+model|모형|a @ bridge
+for|~의|a title @ the essay
+mistake|오류|the spelling @=mistakes
+pending|처리 대기 중인|the @ orders
+from|~에게서|feedback @ the team
+folder|폴더|created/creating a new @
+battery|배터리|charged/charging the @
+answer|답|checked/checking the @=answers
+invitation|초대장|send/sent/sending the @=invitations
+shortcut|더 빠른 방법|is there a @ to
+on|~에서|@ a phone $;@ this device $
+this|이|on @ device $
+with|~와의|a meeting @ the teacher
+meeting|면담|a @ with the teacher
+anyone|누군가|^ has @
+anything|무언가|need to bring @ to
+note|기록|the meeting @=notes
+presentation|발표 자료|update/updated/updating the @
+announcement|공지 사항|post/posted/posting the @
+calendar|일정표|the team @
+target|목표|monthly @=targets
+idea|내용|the main @
+identify|파악하다|@ the main idea
+project|과제|a @ topic
+main|중심이 되는|the @ idea
+payment|결제 내역|confirm/confirmed/confirming the @
+expense|경비|the @ report
+agenda|회의 안건|out the @
+tour|견학|a campus @
+campus|캠퍼스|a @ tour
+weekly|주간|the @ report
+monthly|월간|the @ targets
+test|테스트하다|@ the wireless mouse;@ the speakers/projector
+add|추가하다|@ a new contact
+update|수정하다|@ the profile/presentation/spreadsheet/schedule
+file|정리해 보관하다|@ the documents
+for|~을 위한|lunch @ the team

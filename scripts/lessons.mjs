@@ -9,7 +9,7 @@ import {reviewedEditions} from './review.ts'
 import {release} from './content-version.mjs'
 import {practiceReviews} from './inline-text.ts'
 
-const lines=async path=>(await readFile(path,'utf8')).split(/\r?\n/).map(s=>s.trim()).filter(s=>s&&!s.startsWith('#'))
+const lines=async path=>(await readFile(path,'utf8')).split(/\r?\n/).filter(s=>s.trim()&&!s.startsWith('#'))
 const groups=async (name,handle)=>{
  for(const file of (await readdir('content/'+name)).filter(v=>v.endsWith('.txt')).sort()){
   let header

@@ -58,7 +58,7 @@ base-noticeable|눈에 띄는|UbT0W6Zg4g78iuY9
 base-dusty|먼지투성이인|_gQyYNsVe7QVojOa
 base-pdf|피디에프|AyeJ5iwm5KYgFk1v
 base-qr|큐알|QWX16aH3doa2T2NJ
-base-screenshot|화면 캡처|VZJMkO-g1BnSUQMv
+base-screenshot|화면 캡처|zl574nJ54hgSS2U6
 base-wallpaper|배경 화면|03Rfk1FQdF0TBftB
 base-brightness|밝기|79ppAgYgNzklh8K6
 base-mode|모드|RAGsI3NW9LnAE8Is

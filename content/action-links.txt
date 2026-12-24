@@ -37,7 +37,7 @@
 정리하다|art-flowers
 탐험하다|land-trace
 달리다|habit-run
-2|trash hang-clothes groceries doc-backup device-volume device-notices device-video device-log wire-power wire-print wire-laptop study-vocab study-table campus-card campus-forms campus-consent work-agenda work-arrange work-signs work-station fit-workout land-clean habit-routine habit-lights habit-walk
+2|trash hang-clothes groceries doc-backup device-volume device-notices device-video device-log wire-power wire-print wire-laptop study-vocab study-table campus-card campus-forms campus-consent work-agenda work-arrange work-signs work-notes work-station fit-workout land-clean habit-routine habit-lights habit-walk
 3|campus-enroll habit-sugar habit-early
 1|beds device-screen study-quiz fit-class fit-zumba art-camera game-house habit-stairs habit-rest habit-calm habit-fresh habit-sleep habit-phone
 포장하다|work-sample habit-noon

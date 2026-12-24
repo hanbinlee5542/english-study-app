@@ -30,6 +30,7 @@ it('C02 keeps the previous wording for each edit group and rejects stale correct
  expect(edits.previous['task:text']).toEqual([original,{...original,en:'I will read this later.',ko:'나중에 이걸 읽을게요.'}])
  expect(()=>edits.check()).not.toThrow()
  for(const input of [
+  ['@1','x|y|ko|벌써 |이제 '],['@1',' x|y|en|one|two'],
   ['@2'],['x|y|en|one|two'],['@1','x|y|id|one|two'],['@1','x|y|en|one|two','x|y|en|one|three']
  ])expect(()=>readFrameEdits(input)).toThrow()
  expect(()=>readFrameEdits(['@1','x|y|en|gone|text']).apply('x','y',original)).toThrow(/x:y/)

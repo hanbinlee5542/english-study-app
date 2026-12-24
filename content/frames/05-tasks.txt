@@ -2,17 +2,17 @@
 task-phrase|2|1|동사구|{en}|{k}|첫 단어는 행동을 나타내요. 무엇을 어떻게 하는지 나머지 표현과 묶어서 읽어요.
 task-now|3|1|명령문|{en} now.|지금 {어}요.|상대에게 지금 하라고 지시할 때는 동사원형으로 시작하고 끝에 now를 붙여요.
 task-we|3|1|제안|Let's {en}.|같이 {어}요.|Let’s 뒤에는 to 없이 동사원형을 써요.
-task-already|4|2|현재완료|I've already {pp}.|이미 {었}어요.|have와 과거분사 사이에 already를 넣어 예상보다 일찍 끝난 일을 말해요.||I already {past}.
+task-already|4|2|현재완료|I've already {pp}.|이미 {었}어요.|이미 한 일은 have와 과거분사 사이에 already를 넣어 말해요. 미국식 회화에서는 I already 뒤에 과거형을 써도 돼요.||I already {past}.
 task-next|4|1|미래 표현|I'll {en} next.|다음에는 제가 {을}게요.|다음 순서에 할 일을 I'll 뒤에 적어요.
-task-done|4|2|의문문|Did you {en} yet?|벌써 {었}어요?|미국식 회화에서는 과거형 질문의 끝에 yet을 붙여 일이 끝났는지 물을 수 있어요.||Have you {pp} yet?
+task-done|4|2|일반동사 의문문|Did you {en} yet?|벌써 {었}어요?|질문 끝의 yet은 지금쯤 일을 마쳤는지 묻는 말이에요. Have you와 과거분사를 쓸 수 있고, 미국식 회화에서는 Did you와 동사원형도 자주 써요.||Have you {pp} yet?
 task-fail|4|1|조동사|I couldn't {en}.|{을} 수 없었어요.|‘~할 수 없었어요’는 couldn't 뒤에 동사원형을 붙여요. I was unable to로 시작해도 같은 뜻이에요.||I was unable to {en}.
 task-before|5|2|부정사|Don't forget to {en} first.|먼저 {는} 걸 잊지 마세요.|잊지 말아야 할 앞으로의 일은 forget 뒤에 to와 동사원형으로 표현해요.||Remember to {en} first.
 task-manager|5|2|과거 시제|She asked me to {en}.|그분이 제게 {어} 달라고 했어요.|ask 다음에 부탁을 받은 사람과 to부정사를 이어 써요.
-task-volunteer|5|2|제안|Do you want me to {en}?|제가 {을}까요?|상대가 원하는 일을 내가 해 줄지 물을 때 Do you want me to를 써요.||Would you like me to {en}?
+task-volunteer|5|2|도움 제안|Do you want me to {en}?|제가 {을}까요?|Do you want me to 뒤에 내가 해 줄 일을 동사원형으로 붙여요. Would you like me to로 더 정중하게 물을 수도 있어요.||Would you like me to {en}?
 task-need|5|2|부사|I still need to {en}.|아직 {어}야 해요.|still은 해야 할 일이 남아 있다는 느낌을 줘요.
 task-must|5|3|수동태|Are we supposed to {en} today?|오늘 우리가 {는} 게 맞나요?|be supposed to로 예정이나 지시 사항이 맞는지 확인해요.
 task-forgot|6|3|명사절|I can't remember whether I {past} or not.|{었}는지 아닌지 기억이 안 나요.|whether와 or not은 두 가능성을 놓고 말할 때 함께 써요.||I don't remember if I {past}.
-task-chance|6|2|부정사|I didn't get a chance to {en} yesterday.|어제는 {을} 기회가 없었어요.|get a chance to는 무언가를 할 기회나 짬이 생기다는 뜻이에요.
+task-chance|6|2|부정사|I didn't get a chance to {en} yesterday.|어제는 {을} 기회가 없었어요.|get a chance to는 ‘~할 기회가 생기다’라는 뜻이에요. 그럴 짬이 없었다는 말은 didn’t get a chance to로 표현해요.
 task-point|6|2|시간 부사절|I was about to {en} when you called.|전화하셨을 때 막 {려고} 하던 참이었어요.|was about to로 행동이 시작되기 직전이었음을 나타내요.
 task-mind|6|3|동명사|Would you mind {ing} before you leave?|가기 전에 {어} 주시겠어요?|Would you mind 뒤에는 to부정사 대신 동명사를 써요.||Could you {en} before you leave?
 task-check|6|3|조건문|If you haven't {pp} yet, please do it now.|아직 {v}지 않았다면 지금 해 주세요.|if절의 현재완료는 지금까지 끝냈는지 확인해요. do it은 앞에서 말한 일을 받아요.
@@ -22,26 +22,26 @@ task-decide|7|3|병렬 구조|We need to decide~whether to {en} now~or wait unti
 task-note|8|4|가정법|If you hadn't reminded me~that I needed to {en},~I would have left for the day~without even realizing I had forgotten something.|{어}야 한다고 알려 주지 않았더라면 뭔가 잊었다는 사실조차 모르고 하루를 마치고 나섰을 거예요.|without 뒤에 동사를 붙일 땐 -ing를 써요. even은 알아차리지도 못했다는 점을 강조해요.|네가 내게 상기시켜 주지 않았다면~내가 {어}야 한다고~나는 그날 일과를 마치고 나섰을 것이다~뭔가 잊었다는 사실조차 모른 채
 task-repeat|8|4|양보절|Even though I was almost certain~that I'd already {pp},~I went back to double-check~rather than risk having to start all over again.|이미 {었}다고 거의 확신했지만 처음부터 다시 해야 할 수도 있어서 돌아가 재차 확인했어요.|already와 과거분사 앞의 I'd는 I had예요. risk 뒤에는 동명사를 붙여요.|나는 거의 확신했지만~이미 {었}다고~다시 확인하러 돌아갔다~처음부터 다시 해야 할 위험을 감수하는 대신
 @assist
-help-ask|4|1|요청 표현|Could you help me {en}?|{는} 걸 도와주시겠어요?|help 뒤에 사람과 동사원형을 차례로 붙여요.||Can you help me {en}?;Could you help me to {en}?
-help-how|4|1|의문문|How do I {en}?|어떻게 {어}요?|직접 해 볼 방법을 물을 때는 How do I로 시작해요.
+help-ask|4|1|정중한 부탁|Could you help me {en}?|{는} 걸 도와주시겠어요?|help me 뒤에 도움이 필요한 일을 동사원형으로 붙여요. help me to처럼 to를 넣어도 돼요.||Can you help me {en}?;Could you help me to {en}?
+help-how|4|1|일반동사 의문문|How do I {en}?|어떻게 {어}요?|직접 해 볼 방법을 물을 때는 How do I로 시작해요.
 help-help|5|2|동명사|Thanks for helping me {en}.|{는} 걸 도와줘서 고마워요.|감사할 이유를 말할 때 for 다음에 helping을 쓰고 그 뒤에는 me와 동사원형을 이어 줘요.||Thank you for helping me {en}.
 help-stuck|5|3|부정사|I'm trying to {en} on my own.|혼자서 {려고} 해 보고 있어요.|try to는 어떤 일을 해내려고 노력하는 과정에 초점을 둬요.
-help-learn|6|2|간접의문문|Can you show me how to {en} again?|{는} 방법을 다시 보여 주실래요?|show me how to 다음에 배우고 싶은 행동을 동사원형으로 붙여요.||Could you show me how to {en} again?
+help-learn|6|2|의문사와 to부정사|Can you show me how to {en} again?|{는} 방법을 다시 보여 주실래요?|show me how to 다음에 배우고 싶은 행동을 동사원형으로 붙여요.||Could you show me how to {en} again?
 help-wait|6|2|시간 부사절|Give me a minute while I {en}.|제가 {는} 동안 잠시만 기다려 주세요.|Give me a minute은 꼭 1분이 아니라 잠시 시간을 달라는 표현이에요.
 help-first|7|3|현재완료|I've never {pp} before,~so I'd appreciate it~if you could walk me through the process.|{은} 적이 없어서 과정을 차근차근 설명해 주시면 감사하겠어요.|walk someone through는 한 단계씩 설명해 준다는 뜻이에요.|나는 전에는 {은} 적이 없다~그래서 감사하겠다~과정을 차근차근 설명해 주신다면
 help-write|7|3|시간 부사절|I'll write down the steps~so I won't have to ask you again~the next time I need to {en}.|다음에 {어}야 할 때 다시 여쭤보지 않아도 되도록 순서를 적어 둘게요.|the next time 뒤에 주어와 동사를 붙이면 다음에 그 일을 할 때라는 뜻이에요.|단계를 적어 둘게요~다시 물어볼 필요가 없도록~다음에 {어}야 할 때
 help-easier|8|4|비교급과 최상급|Once someone showed me~which steps I could safely skip,~it turned out to be much easier to {en}~than the instructions made it sound.|누가 생략해도 되는 단계를 알려 주고 나니 {는} 게 설명서를 보고 생각했던 것보다 훨씬 쉬웠어요.|it turned out to be는 직접 해 보니 예상과 달랐다는 느낌을 전해요. much는 비교급을 강조해요.|누군가 알려 주고 나니~어떤 단계를 무리 없이 건너뛰어도 되는지~{는} 게 훨씬 쉽다는 걸 알았다~설명서에서 느껴진 것보다
 @digital
 digital-step|5|2|부정사|Is there a shortcut to {en}?|{을} 수 있는 더 빠른 방법이 있나요?|shortcut은 지름길 외에 컴퓨터에서 동작을 빨리 실행하는 방법도 뜻해요.
-digital-phone|6|2|간접의문문|Do you know how to {en} on a phone?|휴대폰에서 {는} 방법 아세요?|기기를 사용해 작업할 때는 on a phone처럼 on을 쓰는 경우가 많아요.
+digital-phone|6|2|의문사와 to부정사|Do you know how to {en} on a phone?|휴대폰에서 {는} 방법 아세요?|how to 뒤에 동사원형을 써서 ‘~하는 방법’을 나타내요. 휴대폰이나 다른 기기에서 하는 작업에는 on을 써요.
 digital-window|6|3|시간 부사절|Nothing happens when I try to {en}.|{려고} 하면 아무 반응이 없어요.|nothing이 주어일 때 동사는 단수형 happens를 써요.
 digital-button|7|3|간접의문문|I can't figure out~which button I'm supposed to press~to {en}.|{려고} 하는데 어떤 버튼을 눌러야 하는지 모르겠어요.|figure out은 생각해서 알아낸다는 말이에요. which button 다음에는 주어 I가 와요.|나는 알아낼 수가 없다~어떤 버튼을 눌러야 하는지~{려고}
 digital-error|7|3|현재완료|I've tried to {en} three times,~but I keep getting~the same error message.|{려고} 세 번이나 시도했는데 똑같은 오류 메시지가 계속 떠요.|keep 뒤의 -ing가 같은 일이 반복된다는 뜻을 전해요.|{려고} 세 번 시도했다~그런데 계속 받는다~같은 오류 메시지를
 digital-layout|8|4|관계절|The guide I found online~explains how to {en},~but the options it tells me to choose~don't appear anywhere on my screen.|인터넷에서 찾은 안내문에 {는} 방법이 나오는데 선택하라는 항목이 제 화면에는 아무리 봐도 없어요.|the options와 don't appear 사이에 it tells me to choose를 넣어 어떤 항목인지 설명해요.|인터넷에서 찾은 안내문은~{는} 법을 설명한다~하지만 안내문에서 고르라는 항목들이~내 화면 어디에도 나타나지 않는다
 digital-caused|8|5|도치|Only after I restarted the device~was I able to {en},~even though the technician had assured me~that a restart wouldn't be necessary.|기술 담당자가 재시작할 필요가 없다고 장담했는데도 기기를 다시 켜고 나서야 {을} 수 있었어요.|only after가 이끄는 시간 표현을 문장 맨 앞에 두어 주절이 was I able to 순서가 됐어요.|기기를 재시작하고 나서야~나는 {을} 수 있었다~담당자가 내게 장담했는데도~재시작은 필요 없을 거라고
 @hardware
-device-please|4|1|요청 표현|Can you {en} for me?|저 대신 {어} 주실래요?|can you로 부탁하고 for me를 덧붙이면 나를 위해 해 달라는 뜻이에요.
-device-next|5|2|조동사|Should I {en} before we start?|시작하기 전에 {는} 게 좋을까요?|Should I로 내가 어떤 일을 하는 게 좋을지 조언을 구해요.
+device-please|4|1|조동사|Can you {en} for me?|저 대신 {어} 주실래요?|Can you 뒤에 부탁할 일을 동사원형으로 말해요. for me를 덧붙이면 ‘저 대신’이라는 뜻을 더할 수 있어요.
+device-next|5|2|조언과 예상|Should I {en} before we start?|시작하기 전에 {는} 게 좋을까요?|Should I로 내가 어떤 일을 하는 게 좋을지 조언을 구해요.
 device-ready|6|2|시간 부사절|I can {en} while you get everything ready.|네가 준비하는 동안 내가 {을} 수 있어.|get과 목적어 뒤에 ready를 붙여서 준비된 상태로 만든다고 표현해요.
 device-office|7|3|이유 부사절|I came in early this morning~because I wanted to {en}~before everyone else arrived.|다른 사람들이 오기 전에 {려고} 오늘 아침에 일찍 왔어요.|먼저 일찍 온 사실을 말하고 because로 이유를 이어 가요.|나는 오늘 아침 일찍 왔다~{v}고 싶었기 때문이다~다른 사람들이 모두 도착하기 전에
 device-training|8|4|양보절|Although I'd seen my coworker {en}~more times than I could count,~I wasn't entirely sure~I could do it myself without help.|동료가 {는} 걸 셀 수 없이 많이 봤지만 혼자 힘으로 할 수 있을지는 확신이 없었어요.|see 뒤에 사람과 동사원형을 붙이면 그 사람이 하는 동작을 처음부터 끝까지 봤다는 의미로 쓸 수 있어요.|동료가 {는} 걸 본 적이 있지만~셀 수 없을 정도로 여러 번~나는 완전히 확신하지 못했다~도움 없이 직접 할 수 있을지

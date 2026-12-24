@@ -20,7 +20,7 @@ import {allMeanings} from '../src/domain/senses'
 import {scenes,pictureData} from '../src/content/scenes'
 import {artwork} from '../src/ui/Picture'
 import {blankPrompt,fitsBlank} from '../src/domain/blank'
-import {asWords,solutions,check,imageConcepts,normalize,closestExample} from '../src/domain/grade'
+import {asWords,solutions,check,descriptionExamples,imageConcepts,normalize,closestExample} from '../src/domain/grade'
 import {exampleRuns,hintsFor,maskedExample} from '../src/domain/hints'
 
 loadLexicon(readFileSync('public/data/words.tsv','utf8'))
@@ -158,6 +158,15 @@ it('P11 offers a named illustration, concept prompts and picture-only answers fo
   const current=pictureData(item.picture)!
   expect(current.label).toMatch(/[가-힣]/)
   expect(new Set(current.examples).size).toBeGreaterThanOrEqual(3)
+  expect(current.descriptions.map(([en])=>en)).toEqual(current.examples)
+  expect(new Set(current.examples).size).toBe(current.descriptions.length)
+  for(const [en,ko] of current.descriptions){
+   expect(en,item.id).toMatch(/[.!?]$/)
+   expect(ko,en).toMatch(/[가-힣][.!?]$/)
+   const feedback=descriptionExamples(item,en)
+   expect(feedback.alternatives.some(([text])=>text===en||text===item.en),en).toBe(false)
+   if(feedback.translation)expect(feedback.translation).toBe(ko)
+  }
   const examples=[item.en,...(item.alt??[]),...current.examples]
   for(const [n,group] of current.concepts.entries()){
    expect(examples.some(line=>imageConcepts(item,line)[n].found),item.en+' / '+group[0]).toBe(true)
@@ -168,6 +177,11 @@ it('P11 offers a named illustration, concept prompts and picture-only answers fo
  }
  const coffee=items.find(i=>i.picture==='coffee')!
  expect(check(coffee,question(coffee,'write',baseItems),"There's a cup of coffee.")).toBe('self')
+ expect(descriptionExamples(coffee,'there is a cup of coffee')).toEqual({
+  translation:'커피가 한 잔 있어요.',alternatives:[["It's a cup of coffee.","커피 한 잔이에요."],['I see a cup of coffee.','커피 한 잔이 보여요.']]
+ })
+ expect(descriptionExamples(coffee,coffee.en).translation).toBeUndefined()
+ expect(descriptionExamples(coffee,'This is my coffee.').translation).toBeUndefined()
 })
 it('C04, C06 groups irregular forms, keeps exact headwords and rejects ambiguous guesses',()=>{
  expect(extractForms(['went','go','gone','children','opened','opens','churches','dogs','walking','coffee','coffee'].map(x=>[x,''])).map(([w])=>w)).toEqual(['go','child','open',findWord('church')?'church':'churches',findWord('dog')?'dog':'dogs','walk','coffee'])

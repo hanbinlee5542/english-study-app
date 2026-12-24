@@ -1,5 +1,5 @@
 import { Fragment, useId, useLayoutEffect, useRef, useState, type MouseEvent } from 'react'
-import { CircleCheck, CircleX, BookOpen,ChevronDown, Lightbulb } from 'lucide-react'
+import { CircleCheck, CircleX, BookOpen, ChevronLeft, ChevronRight, ChevronDown, Lightbulb } from 'lucide-react'
 import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
 import {relatedTo} from '../domain/relations'
@@ -9,9 +9,10 @@ import {inSense} from '../domain/senses'
 import {notation,tokensOf,wordLinks,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
-import {pictureData} from '../content/scenes'
+import {silence} from '../voice'
+import {pictureData,type Description} from '../content/scenes'
 import {blankPrompt} from '../domain/blank'
-import {type Diff,asWords,check,strictFor,alignment,solutions,normalize,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
+import {type Diff,asWords,check,strictFor,alignment,solutions,descriptionExamples,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
 import {adjust} from '../domain/session'
 import { ComparedText, LocalComparison } from './Comparison'
 import { Picture } from './Picture'
@@ -160,6 +161,29 @@ export function Explanation({item,expanded=false,onInspect,position}:{item:Item,
  </div>
 }
 
+function OtherDescriptions({items}:{items:Description[]}){
+ const [position,setPosition]=useState(0)
+ const [en,ko]=items[position]
+ function step(delta:number){
+  silence()
+  setPosition(p=>(p+delta+items.length)%items.length)
+ }
+ return <section className="scene-examples" aria-label="다른 묘사 예시">
+  <div className="spread">
+   <small>다른 묘사 예시</small>
+   {items.length>1&&<div className="row">
+    <button type="button" className="icon" aria-label="이전 묘사 예시" onClick={()=>step(-1)}><ChevronLeft size={18}/></button>
+    <small>{position+1} / {items.length}</small>
+    <button type="button" className="icon" aria-label="다음 묘사 예시" onClick={()=>step(1)}><ChevronRight size={18}/></button>
+   </div>}
+  </div>
+  <div className="spread">
+   <div aria-live="polite" aria-atomic="true"><span lang="en">{en}</span><small>{ko}</small></div>
+   <Listen key={en} phrase={en} label="묘사 예시 듣기"/>
+  </div>
+ </section>
+}
+
 export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  const {profile,update,bank}=useApp()
  const correct=a.result==='correct',personal=a.result==='self',revealed=a.result==='revealed'
@@ -182,7 +206,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  const typo=personal&&!ambiguousSpeech&&!strictOnly&&!meaning&&q.type!=='describe'&&mismatch.length===1&&mismatch[0].type==='typo'&&
   mismatch[0].to.length>=4&&alignment(mismatch[0].from,mismatch[0].to,true).filter(d=>d.type!=='same').length===1
  const scene=q.type==='describe'?pictureData(item.picture):undefined
- const example=scene?.examples.find(line=>normalize(a.answer)!==normalize(line)&&normalize(line)!==normalize(item.en))
+ const descriptions=scene?descriptionExamples(item,a.answer):undefined
  const concepts=q.type==='describe'?imageConcepts(item,a.answer):[]
  const matches=[...new Set(concepts.flatMap(c=>c.found?[c.found]:[]))]
  const change=(rating:Attempt['rating'])=>update(p=>adjust(p,a.id,rating))
@@ -192,7 +216,11 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
    {personal?ambiguousSpeech?'인식된 단어를 확인해 보세요':meaning?'뜻을 직접 비교해 보세요':typo?'철자 한 글자가 달라요':'예문과 비교해 보세요':revealed?'정답을 확인했어요':correct?a.hint?'힌트와 함께 맞혔어요!':'정답이에요!':phrase?'표현을 다시 살펴보세요':letter?'철자를 다시 살펴보세요':'한 번 더 연습해 봐요'}
   </div>
   {scene&&<Picture name={item.picture}/>}
-  {(!correct||scene)&&!revealed&&<div className="answered"><small>{speech?'인식 결과':'내 답'}</small><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={comparison?.diff} side="from" strict={strict}/></span></div>}
+  {(!correct||scene)&&!revealed&&<div className="answered"><small>{speech?'인식 결과':'내 답'}</small>
+    <div><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={comparison?.diff} side="from" strict={strict}/></span>
+     {correct&&descriptions?.translation&&<small>{descriptions.translation}</small>}
+    </div>
+  </div>}
   <div className="solution">
    {scene&&<small>묘사 예시</small>}
    {comparison&&target!==item.en&&<small>내 답과 가장 가까운 등록 예문</small>}
@@ -211,7 +239,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
       <strong>그림에서 찾을 수 있는 표현</strong>
       <div className="row">{concepts.map(({label,found})=><span key={label} className={'tag'+(found?' matched':'')}>{found&&<CircleCheck size={14}/>}{found||label}</span>)}</div>
       <small>내가 쓴 핵심어 · {matches.join(', ')||'없음'}</small>
-      {example&&<div><small>다른 묘사 예시</small><div className="spread"><span lang="en">{example}</span><Listen phrase={example}/></div></div>}
+      {!!descriptions?.alternatives.length&&<OtherDescriptions key={a.id} items={descriptions.alternatives}/>}
    </div>}
    {mismatch.length>0&&!personal&&<div className="diff">
     {letter?<SpellingDifference diff={diff}/>:

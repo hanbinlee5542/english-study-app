@@ -1,4 +1,4 @@
-import {pictureData} from '../content/scenes'
+import {pictureData,type Description} from '../content/scenes'
 import {standardSpelling} from '../content/spelling'
 import {standardizedNumbers,numericUnits,quantitiesDiffer} from './quantities'
 import type { Item, Question, Task, Attempt } from './model'
@@ -15,6 +15,22 @@ export function solutions(item:Item,q:Question){
  if(q.type==='describe')return [...new Set([item.en,...(item.alt??[]),...(pictureData(item.picture)?.examples??[])])]
  return [item.en,...(item.alt??[])]
 }
+function sentenceKey(text:string){
+ return standardizedNumbers(standardSpelling(normalize(text)))
+}
+export function descriptionExamples(item:Item,answer:string){
+ const model=sentenceKey(item.en),submitted=sentenceKey(answer)
+ const others=new Map<string,Description>()
+ let translation:string|undefined
+ for(const entry of pictureData(item.picture)?.descriptions??[]){
+  const key=sentenceKey(entry[0])
+  if(key===model)continue
+  if(key===submitted){
+   if(!translation||normalize(answer)===normalize(entry[0]))translation=entry[1]
+  }else if(!others.has(key))others.set(key,entry)
+ }
+ return {translation,alternatives:[...others.values()]}
+}
 export function imageConcepts(item:Item,answer:string){
  const concepts=pictureData(item.picture)?.concepts??item.keywords?.map(word=>[word])??[]
  const tokens=' '+standardSpelling(normalize(answer)).replace(/[^a-z0-9é:'-]+/g,' ').trim()+' '
@@ -23,7 +39,7 @@ export function imageConcepts(item:Item,answer:string){
 export const isOpen=(type:Task)=>['describe','write','speak','meaning'].includes(type)
 
 export function semanticDifference(value:string,target:string){
- const a=standardizedNumbers(standardSpelling(normalize(value))),b=standardizedNumbers(standardSpelling(normalize(target)))
+ const a=sentenceKey(value),b=sentenceKey(target)
  const negative=/\b(no|not|never|cannot|nothing|nobody|none|neither|nowhere|without)\b/
  const positive=(s:string)=>s.replace(/\b(?:do|does|did) not\b/g,'').replace(/\bcannot\b/g,'can').replace(/\b(?:never|not|no)\b/g,'').replace(/\s+/g,' ').trim()
  if(negative.test(a)!==negative.test(b)&&positive(a)===positive(b))return 'negative'
@@ -43,11 +59,10 @@ export function check(item:Item,q:Question,value:string,strict=false,bank?:Item[
    // ~ marks a placeholder in dictionary entries such as "~인 것 같다".
    return item.level<=2?compact.replace(/(?<!\d)[~∼](?!\d)/g,''):compact
   }
+  if(expression&&item.level>=3&&q.type!=='blank')return sentenceKey(v)
   const text=normalize(v,exact)
   if(speech&&item.level<=2)return standardizedNumbers(standardSpelling(text))
-  if(!expression)return text
-  const spelling=standardSpelling(text)
-  return item.level>=3&&q.type!=='blank'?standardizedNumbers(spelling):spelling
+  return expression?standardSpelling(text):text
  }
  const actual=norm(value)
  if(actual&&answers.some(a=>norm(a)===actual))return 'correct'

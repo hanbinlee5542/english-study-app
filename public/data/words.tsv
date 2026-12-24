@@ -1780,7 +1780,7 @@
 4	학교/기술	동사	analyze	분석하다	ˈænəˌlaɪz
 4	학교	동사	assess	평가하다	əˈsɛs
 4	학교/직장	동사	evaluate	평가하다	ɪˈvæljuˌeɪt
-3	학교/건강	동사	examine	조사하다/검사하다/진찰하다	ɪɡˈzæmɪn
+3	학교/건강	동사	examine	조사하다/검사하다/진찰하다	ɪɡˈzæmɪn		The doctor will examine your knee first.	의사 선생님이 먼저 무릎을 진찰할 거예요.
 4	학교	동사	investigate	조사하다	ˌɪnˈvɛstəˌɡeɪt
 4	학교	동사	assume	가정하다/추정하다	əˈsum
 4	학교	동사	estimate	추정하다/어림잡다/예상하다/추산하다	ˈɛstəˌmeɪt	[["4","학교","동사","추정하다/어림잡다/예상하다/추산하다","수량을 가늠할 때","Can you estimate the number of guests?","손님 수를 어림잡을 수 있나요?","ˈɛstəˌmeɪt"],["5","직장","명사","견적/견적서/추산/추정","수리 전에 받는 문서","Could I get a written estimate?","서면 견적을 받을 수 있을까요?","ˈɛstəmət"]]
@@ -2005,7 +2005,7 @@
 3	직장/사회/기술	명사	issue	쟁점/문제/사안	ˈɪʃu	[["3","직장/사회/기술","명사","쟁점/문제/사안","토론하거나 해결할 내용","We still have one issue to discuss.","아직 의논할 문제가 하나 있어요.",""],["4","취미/사회","명사","호/발행호/발간호","정기적으로 나오는 잡지 한 권","Did you read the latest issue of the magazine?","그 잡지 최신호 읽어 봤어요?",""],["4","여행/직장/사회","동사","발급하다/발행하다/발표하다","여행 서류를 내줄 때","Can you issue a new ticket?","표를 새로 발급해 주실 수 있나요?",""]]
 3	직장/감정	명사	concern	우려/걱정/근심	kənˈsɝn	[["3","직장/감정","명사","우려/걱정/근심","앞으로 생길 문제","My main concern is the delay.","가장 우려되는 건 지연이에요.",""],["4","감정","명사","관심사/관심/중요한 문제/우려","중요하게 여기는 문제","Privacy is a major concern for our users.","개인정보 보호는 이용자들의 주요 관심사예요.",""]]
 3	직장	명사	priority	우선순위	pɹaɪˈɔɹəti
-3	직장/건강/감정	명사	pressure	압력/부담/혈압/압박감	ˈpɹɛʃɚ
+3	직장/건강/감정	명사	pressure	압력/부담/혈압/압박감	ˈpɹɛʃɚ		When did you last have your blood pressure checked?	마지막으로 혈압을 재 본 게 언제예요?	blood pressure는 혈압이고, under pressure는 부담을 느끼는 상태예요.
 3	직장	명사	process	과정/절차/프로세스	ˈpɹɑˌsɛs	[["3","직장","명사","과정/절차/프로세스","일을 진행하는 단계","The hiring process takes two weeks.","채용 절차는 2주 걸려요.",""],["4","기술","명사","처리 과정/과정/절차/처리/프로세스","작업이 진행되는 순서","The whole process takes a few seconds.","처리 과정 전체에 몇 초가 걸려요.",""],["4","기술","동사","처리하다/진행하다","접수 후 해야 할 일","We need a day to process your order.","주문을 처리하는 데 하루가 필요해요.",""]]
 3	직장	명사	step	단계/걸음	stɛp
 3	직장	명사	effect	효과/영향	ɪˈfɛkt
@@ -2335,7 +2335,7 @@
 3	기술	동사	scroll	스크롤하다	skɹoʊl
 3	학교	동사	scan	훑어보다/빠르게 살피다	skæn	[["3","학교","동사","훑어보다/빠르게 살피다","글에서 정보를 빨리 찾을 때","Scan the list for your name.","목록을 훑어보고 이름을 찾으세요.",""],["3","기술","동사","스캔하다/읽어 들이다","휴대폰 카메라나 복합기","Use your camera to scan the code.","카메라로 코드를 스캔하세요.",""]]
 2	기술/자연/사회	동사	protect	보호하다	pɹəˈtɛkt		This case protects my phone from scratches.	이 케이스가 휴대전화에 흠집이 나지 않게 보호해 줘요.	protect 뒤에는 보호할 대상, from 뒤에는 피하려는 위험을 말해요.
-3	기술/건강	동사	prevent	예방하다/막다	pɹɪˈvɛnt
+3	기술/건강	동사	prevent	예방하다/막다	pɹɪˈvɛnt		Can we prevent the door from closing so quickly?	문이 너무 빨리 닫히지 않게 할 수 있을까요?	prevent A from -ing는 A가 어떤 일을 하지 못하게 막는다는 뜻이에요.
 3	기술/학교	동사	enable	가능하게 하다/할 수 있게 하다	ɛˈneɪbəl	[["3","기술/학교","동사","가능하게 하다/할 수 있게 하다","새로운 능력이나 기회","These tools enable us to work remotely.","이 도구들 덕분에 우리는 원격으로 일할 수 있어요.",""],["3","기술","동사","활성화하다/켜다/사용하도록 설정하다","설정에서 기능을 선택할 때","You can enable dark mode here.","여기서 다크 모드를 켤 수 있어요.",""]]
 3	기술	동사	disable	비활성화하다	dɪˈseɪbəl
 3	기술	동사	invent	발명하다	ˌɪnˈvɛnt
@@ -2380,7 +2380,7 @@
 4	기술	형용사	interactive	상호작용하는	ˌɪntɚˈæktɪv
 4	기술	형용사	innovative	혁신적인	ˈɪnəˌveɪtɪv
 4	기술	형용사	electrical	전기와 관련된	ɪˈlɛktɹɪkəl
-3	기술/건강	형용사	physical	물리적인/신체의	ˈfɪzɪkəl
+3	기술/건강	형용사	physical	물리적인/신체의	ˈfɪzɪkəl		The coach asked about my physical and mental health.	코치님이 몸과 마음은 건강한지 물어보셨어요.
 4	기술	형용사	mechanical	기계의/기계적인	məˈkænɪkəl
 4	기술	형용사	stable	안정적인	ˈsteɪbəl
 5	기술	명사	prototype	시제품/원형	ˈpɹoʊtəˌtaɪp
@@ -2513,94 +2513,94 @@
 2	건강/자연	형용사	dead	죽은	dɛd		We picked up the dead leaves in the yard.	우리는 마당에서 말라 죽은 잎들을 주웠어요.
 2	건강	형용사	unhealthy	건강에 해로운	ənˈhɛlθi		I'm trying to change my unhealthy habits.	건강에 해로운 습관을 고치려고 해요.
 2	건강	형용사	upset	속이 불편한/배탈이 난/속이 안 좋은	əpˈsɛt	[["2","건강","형용사","속이 불편한/배탈이 난/속이 안 좋은","식사 후 배의 상태","My stomach feels upset.","속이 불편해요.",""],["2","감정","형용사","속상한/화가 난/속이 상한/기분이 상한","계획이 취소됐을 때","She was upset about the canceled trip.","그녀는 여행이 취소돼서 속상했어요.",""],["3","감정","동사","속상하게 하다/화나게 하다/기분을 상하게 하다","상대방의 감정에 미친 영향","I didn't mean to upset you.","너를 속상하게 하려던 건 아니야.",""]]
-3	건강	명사	lung	폐/허파	lʌŋ
-3	건강	명사	liver	간	ˈlɪvɚ
-3	건강	명사	forehead	이마	ˈfɔɹhɛd
-3	건강	명사	eyebrow	눈썹	ˈaɪˌbɹaʊ
-3	건강	명사	eyelid	눈꺼풀	ˈaɪˌlɪd
-3	건강	명사	eyelash	속눈썹	ˈaɪˌlæʃ
-3	건강	명사	mustache	콧수염	ˈmʌˌstæʃ
-3	건강	명사	heel	발꿈치/뒤꿈치	hil
-3	건강	명사	shin	정강이	ʃɪn
-3	건강	명사	hip	엉덩이/엉덩관절	hɪp
-3	건강	명사	thigh	허벅지	θaɪ
-3	건강	명사	rib	갈비뼈	ɹɪb
-3	건강	명사	spine	척추/등뼈	spaɪn
-3	건강	명사	joint	관절	dʒɔɪnt
-3	건강	명사	palm	손바닥	pɑm
-3	건강	명사	fist	주먹	fɪst
-3	건강	명사	fingernail	손톱	ˈfɪŋɡɚˌneɪl
-3	건강	명사	heartbeat	심장 박동	ˈhɑɹtˌbit
-3	건강	명사	breathing	호흡	ˈbɹiðɪŋ
-3	건강/자연	명사	oxygen	산소	ˈɑksədʒən
+3	건강	명사	lung	폐/허파	lʌŋ		I can find the left lung on this chart, but where's the liver?	이 그림에서 왼쪽 폐는 찾겠는데 간은 어디에 있죠?
+3	건강	명사	liver	간	ˈlɪvɚ		I can find the left lung on this chart, but where's the liver?	이 그림에서 왼쪽 폐는 찾겠는데 간은 어디에 있죠?
+3	건강	명사	forehead	이마	ˈfɔɹhɛd		He has a small star on his forehead just above his left eyebrow.	그는 이마의 왼쪽 눈썹 바로 위에 작은 별 무늬가 있어요.
+3	건강	명사	eyebrow	눈썹	ˈaɪˌbɹaʊ		He has a small star on his forehead just above his left eyebrow.	그는 이마의 왼쪽 눈썹 바로 위에 작은 별 무늬가 있어요.
+3	건강	명사	eyelid	눈꺼풀	ˈaɪˌlɪd		I felt my left eyelid twitch every time I tried to blink.	눈을 깜박이려고 할 때마다 왼쪽 눈꺼풀이 파르르 떨리는 게 느껴졌어요.
+3	건강	명사	eyelash	속눈썹	ˈaɪˌlæʃ		There's an eyelash on your cheek.	뺨에 속눈썹이 하나 붙어 있어요.
+3	건강	명사	mustache	콧수염	ˈmʌˌstæʃ		I almost didn't recognize you without your mustache.	콧수염을 깎으니 거의 못 알아볼 뻔했어요.
+3	건강	명사	heel	발꿈치/뒤꿈치	hil		These shoes rub against my heel.	이 신발은 뒤꿈치가 쓸려요.
+3	건강	명사	shin	정강이	ʃɪn		How did you get that bruise on your shin?	정강이에 어쩌다 그렇게 멍이 들었어요?
+3	건강	명사	hip	엉덩이/엉덩관절	hɪp		The pocket runs from my hip to the middle of my thigh.	주머니가 엉덩이에서 허벅지 중간까지 내려와요.
+3	건강	명사	thigh	허벅지	θaɪ		The pocket runs from my hip to the middle of my thigh.	주머니가 엉덩이에서 허벅지 중간까지 내려와요.
+3	건강	명사	rib	갈비뼈	ɹɪb		I broke a rib in a bike accident last spring.	지난봄에 자전거 사고로 갈비뼈 하나가 부러졌어요.
+3	건강	명사	spine	척추/등뼈	spaɪn		The teacher showed us a model of the human spine.	선생님이 사람의 척추 모형을 보여 주셨어요.
+3	건강	명사	joint	관절	dʒɔɪnt		Is it painful to move that joint?	그 관절을 움직이면 아프세요?
+3	건강	명사	palm	손바닥	pɑm		The kitten fit in the palm of my hand.	새끼 고양이는 제 손바닥 안에 쏙 들어갔어요.	손바닥이라고 말할 때는 the palm of my hand처럼 소유를 나타내기도 해요.
+3	건강	명사	fist	주먹	fɪst		Make a fist and then slowly open your hand.	주먹을 쥐었다가 천천히 손을 펴 보세요.
+3	건강	명사	fingernail	손톱	ˈfɪŋɡɚˌneɪl		I broke a fingernail trying to open the can.	캔을 열려다 손톱이 하나 부러졌어요.
+3	건강	명사	heartbeat	심장 박동	ˈhɑɹtˌbit		I could hear my own heartbeat in the silence.	주위가 고요해서 제 심장 박동 소리까지 들렸어요.
+3	건강	명사	breathing	호흡	ˈbɹiðɪŋ		From his steady breathing, I could tell he was asleep.	숨소리가 고른 걸 보니 그가 잠들었다는 걸 알 수 있었어요.	명사 breathing은 숨을 쉬는 동작이에요. 한 번 들이쉬거나 내쉬는 숨은 a breath라고 해요.
+3	건강/자연	명사	oxygen	산소	ˈɑksədʒən		The screen shows my blood oxygen level.	화면에 제 혈중 산소 수치가 나와요.
 2	건강/사회	명사	birth	출생/탄생	bɝθ		Please enter your date of birth.	생년월일을 입력해 주세요.	서류에 생년월일을 쓸 때 date of birth를 자주 봐요.
 2	건강/사회	명사	death	죽음/사망	dɛθ		The book came out after the author's death.	그 책은 작가가 세상을 떠난 뒤에 출간됐어요.
-3	건강	명사	disease	질병	dɪˈziz
-3	건강	명사	symptom	증상	ˈsɪmptəm
-3	건강	명사	virus	바이러스	ˈvaɪɹəs
-3	건강	명사	infection	감염	ˌɪnˈfɛkʃən
-3	건강	명사	allergy	알레르기	ˈælɚdʒi
-3	건강	명사	asthma	천식	ˈæzmə
-3	건강	명사	diabetes	당뇨병	ˌdaɪəˈbitiz
-3	건강	명사	cancer	암	ˈkænsɚ
-3	건강	명사	backache	요통	ˈbæˌkeɪk
-3	건강	명사	sight	시력/광경	saɪt
+3	건강	명사	disease	질병	dɪˈziz		The museum has an exhibit on the history of heart disease research.	박물관에 심장병 연구의 역사를 다룬 전시가 있어요.
+3	건강	명사	symptom	증상	ˈsɪmptəm		What was the first symptom you noticed?	처음 알아차린 증상은 뭐였어요?
+3	건강	명사	virus	바이러스	ˈvaɪɹəs		The article explains how the virus got its name.	그 글에는 그 바이러스의 이름이 어떻게 붙었는지 나와요.
+3	건강	명사	infection	감염	ˌɪnˈfɛkʃən		I missed the concert because of an ear infection.	귀에 염증이 생겨서 공연을 보러 가지 못했어요.
+3	건강	명사	allergy	알레르기	ˈælɚdʒi		I told the waiter about my peanut allergy.	직원에게 땅콩 알레르기가 있다고 말했어요.
+3	건강	명사	asthma	천식	ˈæzmə		The school nurse knows I have asthma.	보건 선생님은 제가 천식이 있다는 걸 알고 계세요.
+3	건강	명사	diabetes	당뇨병	ˌdaɪəˈbitiz		My aunt runs a support group for people with diabetes.	이모는 당뇨병이 있는 사람들을 위한 자조 모임을 운영해요.
+3	건강	명사	cancer	암	ˈkænsɚ		We raised money for cancer research.	암 연구를 위한 기금을 모았어요.
+3	건강	명사	backache	요통	ˈbæˌkeɪk		I woke up with a backache this morning.	오늘 아침에 일어났더니 허리가 아팠어요.
+3	건강	명사	sight	시력/광경	saɪt		My grandfather lost his sight in one eye.	할아버지는 한쪽 눈의 시력을 잃으셨어요.
 3	건강	명사	hearing	청력/청각	ˈhiɹɪŋ	[["3","건강","명사","청력/청각","소리를 감지하는 감각","We had our hearing checked.","우리는 청력 검사를 받았어요.",""],["4","사회","명사","공청회/의견 청취회","주민들에게 정책에 대한 의견을 묻는 자리","The city held a public hearing on housing.","시는 주택 문제를 주제로 공청회를 열었어요.",""],["4","사회","명사","청문회","의회에서 증인 등의 발언을 듣는 자리","The Senate hearing lasted all day.","상원 청문회는 하루 종일 이어졌어요.",""],["5","사회","명사","심리/법정 심리","법원이 당사자의 주장을 듣고 증거를 살피는 절차","The judge scheduled a hearing for Friday.","판사는 금요일에 심리를 열기로 했어요.",""]]
-3	건강	명사	vision	시력/시야	ˈvɪʒən
-3	건강/감정	명사	sense	감각/느낌	sɛns
+3	건강	명사	vision	시력/시야	ˈvɪʒən		I felt dizzy, and my vision was blurry.	어지럽고 눈앞이 흐릿했어요.
+3	건강/감정	명사	sense	감각/느낌	sɛns		Does your dog have a good sense of smell?	키우는 개는 후각이 좋은가요?	sense of 뒤에 무엇을 느끼는 감각인지 붙여요.	sense of taste · 미각
 3	건강	명사	ache	쑤시는 통증/통증/아픔	eɪk	[["3","건강","명사","쑤시는 통증/통증/아픔","묵직한 느낌","I felt a dull ache in my back.","등이 묵직하게 아팠어요.",""],["4","건강","동사","쑤시다/아프다/욱신거리다","오래 서 있었을 때","My feet ache after a long shift.","오래 일하고 나면 발이 쑤셔요.",""]]
 3	건강	명사	wound	상처/부상	wund		The wound on my knee is healing.	무릎에 난 상처가 아물고 있어요.	‘상처’는 /wund/, wind가 ‘감다’일 때의 과거형 wound는 /waʊnd/로 발음해요.		피부가 다쳤을 때
-3	건강	명사	bruise	멍	bɹuz
-3	건강	명사	mark	자국	mɑɹk
-3	건강	명사	scar	흉터	skɑɹ
-3	건강	명사	itch	가려움	ɪtʃ
-3	건강/감정	명사	stress	스트레스	stɹɛs
-3	건강	명사	fat	지방	fæt
-3	건강	명사	recovery	회복	ɹɪˈkʌvɹi
-3	건강	명사	treatment	치료	ˈtɹitmənt
+3	건강	명사	bruise	멍	bɹuz		How did you get that bruise on your shin?	정강이에 어쩌다 그렇게 멍이 들었어요?
+3	건강	명사	mark	자국	mɑɹk		The strap left a red mark on my shoulder.	끈에 눌려 어깨에 빨간 자국이 남았어요.
+3	건강	명사	scar	흉터	skɑɹ		I still have a scar from that fall.	그때 넘어져서 생긴 흉터가 아직 남아 있어요.
+3	건강	명사	itch	가려움	ɪtʃ		Could you scratch that itch on my back?	등이 가려운데 좀 긁어 주실래요?
+3	건강/감정	명사	stress	스트레스	stɹɛs		Planning our meals ahead of time helps lessen the stress of a busy week.	식단을 미리 짜 두면 바쁜 한 주의 스트레스를 덜 수 있어요.
+3	건강	명사	fat	지방	fæt		How much fat is in a serving of this yogurt?	이 요구르트 1회 제공량에는 지방이 얼마나 들어 있나요?
+3	건강	명사	recovery	회복	ɹɪˈkʌvɹi		How's your recovery going after the surgery?	수술 후 회복은 잘되고 있어요?	recovery는 회복이라는 명사이고 recover는 회복하다는 동사예요.
+3	건강	명사	treatment	치료	ˈtɹitmənt		She travels to the city twice a month for treatment.	그분은 치료를 받으러 한 달에 두 번 도시로 가요.
 2	건강/감정	명사	care	돌봄/보살핌/관리	kɛɹ	[["2","건강/감정","명사","돌봄/보살핌/관리","아픈 동물의 회복","The puppy needs special care.","강아지에게 특별한 돌봄이 필요해요.",""],["2","감정/사회","동사","신경 쓰다/관심을 갖다/중요하게 생각하다/마음에 두다","중요하게 생각할 때","I care about your opinion.","나는 네 의견을 중요하게 생각해.",""],["2","일상/건강","동사","돌보다/보살피다/간호하다","가족과 함께 지낼 때","I care for my father at home.","저는 집에서 아버지를 돌봐요.",""]]
-3	건강	명사	surgery	수술/외과	ˈsɝdʒɚi
-3	건강	명사	surgeon	외과 의사	ˈsɝdʒən
-3	건강	명사	specialist	전문의/전문가	ˈspɛʃələst
-3	건강	명사	prescription	처방전/처방	pɹəˈskɹɪpʃən
-3	건강	명사	drug	약/약물	dɹʌɡ
-3	건강	명사	painkiller	진통제	ˈpeɪnˌkɪlɚ
-3	건강	명사	vaccine	백신	ˌvækˈsin
-3	건강	명사	injection	주사	ˌɪnˈdʒɛkʃən
-3	건강	명사	checkup	건강 검진/검진	ˈtʃɛˌkʌp
-3	건강	명사	thermometer	체온계/온도계	θɚˈmɑmətɚ
-3	건강	명사	wheelchair	휠체어	ˈwilˌtʃɛɹ
+3	건강	명사	surgery	수술/외과	ˈsɝdʒɚi		How's your recovery going after the surgery?	수술 후 회복은 잘되고 있어요?
+3	건강	명사	surgeon	외과 의사	ˈsɝdʒən		The surgeon drew a diagram for us.	외과 의사 선생님이 우리에게 그림을 그려 설명해 주셨어요.
+3	건강	명사	specialist	전문의/전문가	ˈspɛʃələst		Do I need a referral to see a specialist?	전문의 진료를 받으려면 의뢰서가 필요한가요?
+3	건강	명사	prescription	처방전/처방/처방약	pɹəˈskɹɪpʃən		Can I pick up my prescription after work?	퇴근하고 처방약을 찾으러 와도 될까요?	처방전 자체와 그 처방에 따라 조제한 약을 모두 가리킬 수 있어요.	fill a prescription · 처방에 따라 약을 조제하다
+3	건강	명사	drug	약/약물	dɹʌɡ		I can't remember the name of the drug.	그 약 이름이 기억나지 않아요.
+3	건강	명사	painkiller	진통제	ˈpeɪnˌkɪlɚ		The nurse asked when I last took a painkiller.	간호사 선생님이 마지막으로 진통제를 먹은 게 언제냐고 물어보셨어요.
+3	건강	명사	vaccine	백신	ˌvækˈsin		Is the flu vaccine available here?	여기서 독감 백신을 맞을 수 있나요?
+3	건강	명사	injection	주사	ˌɪnˈdʒɛkʃən		I looked away during the injection.	주사를 맞는 동안 고개를 돌렸어요.
+3	건강	명사	checkup	건강 검진/검진	ˈtʃɛˌkʌp		I'd like to schedule my annual checkup.	정기 건강 검진을 예약하고 싶어요.	명사 checkup은 붙여 써요. 상태를 확인하다는 동사 표현은 check up on으로 띄어 써요.
+3	건강	명사	thermometer	체온계/온도계	θɚˈmɑmətɚ		Did you pack the thermometer?	체온계 챙겼어요?
+3	건강	명사	wheelchair	휠체어	ˈwilˌtʃɛɹ		Is there enough room here for a wheelchair?	여기 휠체어가 들어갈 공간이 충분한가요?
 2	건강/자연	명사	daylight	햇빛/일광	ˈdeɪˌlaɪt		There's still enough daylight for a walk.	아직 날이 밝아서 산책할 수 있어요.
-3	건강	명사	sunburn	햇볕으로 입은 화상/일광 화상	ˈsʌnˌbɝn
-3	건강	명사	sunscreen	자외선 차단제/선크림	ˈsʌnskɹin
-3	건강	동사	heal	낫다/치유하다	hil
-3	건강	동사	recover	회복하다	ɹɪˈkʌvɚ
-3	건강	동사	treat	치료하다/대하다	tɹit
-3	건강/자연	동사	shake	떨다/흔들다/흔들리다	ʃeɪk
-3	건강	동사	bleed	피가 나다/출혈하다	blid
-3	건강	동사	suffer	고통받다/앓다	ˈsʌfɚ
-3	건강	동사	injure	다치게 하다	ˈɪndʒɚ
-3	건강	동사	bend	굽히다/구부리다	bɛnd
-3	건강	동사	twist	삐다/비틀다	twɪst
-3	건강	동사	sweat	땀을 흘리다	swɛt
-3	건강	동사	yawn	하품하다	jɔn
-3	건강	동사	rub	문지르다	ɹʌb
+3	건강	명사	sunburn	햇볕으로 입은 화상/일광 화상	ˈsʌnˌbɝn		I came home from the beach with a terrible sunburn.	해변에 다녀왔더니 살이 심하게 탔어요.
+3	건강	명사	sunscreen	자외선 차단제/선크림	ˈsʌnskɹin		I keep a small tube of sunscreen in my bag.	가방에 작은 튜브형 선크림을 넣어 다녀요.
+3	건강	동사	heal	낫다/치유하다	hil		How long did it take for the cut to heal?	베인 상처가 낫기까지 얼마나 걸렸어요?
+3	건강	동사	recover	회복하다	ɹɪˈkʌvɚ		I took a week off to recover from the flu.	독감에서 회복하려고 일주일 쉬었어요.	recover from 뒤에 어떤 병이나 어려움을 겪었는지 붙여요.
+3	건강	동사	treat	치료하다/대하다	tɹit		Does this clinic treat children as well?	이 병원에서는 아이들도 진료하나요?
+3	건강/자연	동사	shake	떨다/흔들다/흔들리다	ʃeɪk		My hands always shake before a performance.	공연 전에는 항상 손이 떨려요.
+3	건강	동사	bleed	피가 나다/출혈하다	blid		My gums sometimes bleed when I brush my teeth.	이를 닦을 때 가끔 잇몸에서 피가 나요.
+3	건강	동사	suffer	고통받다/앓다	ˈsʌfɚ		I used to suffer from frequent headaches.	예전에는 두통이 잦아서 고생했어요.
+3	건강	동사	injure	다치게 하다	ˈɪndʒɚ		Did you injure your shoulder in the fall?	넘어질 때 어깨를 다쳤어요?
+3	건강	동사	bend	굽히다/구부리다	bɛnd		I can't bend my right knee all the way.	오른쪽 무릎을 끝까지 굽힐 수가 없어요.
+3	건강	동사	twist	삐다/비틀다	twɪst		Be careful not to twist your ankle on those rocks.	저 바위 위에서 발목을 삐지 않게 조심하세요.
+3	건강	동사	sweat	땀을 흘리다	swɛt		Do you sweat a lot when you run?	달릴 때 땀이 많이 나세요?
+3	건강	동사	yawn	하품하다	jɔn		I tried not to yawn during the meeting.	회의 중에 하품을 참으려고 애썼어요.
+3	건강	동사	rub	문지르다	ɹʌb		These shoes rub against my heel.	이 신발은 뒤꿈치가 쓸려요.
 2	건강/자연	동사	bite	물다	baɪt		Does your dog bite?	키우시는 개가 사람을 무나요?
-3	건강	동사	scratch	긁다	skɹætʃ
-3	건강	동사	blink	눈을 깜박이다	blɪŋk
-3	건강	형용사	dizzy	어지러운	ˈdɪzi
-3	건강	형용사	unconscious	의식을 잃은/의식이 없는	ˌʌnˈkɑnʃəs
-3	건강	형용사	conscious	의식이 있는	ˈkɑnʃəs
-3	건강	형용사	medical	의학의/의료의	ˈmɛdəkəl
-3	건강	형용사	mental	정신적인	ˈmɛntəl
+3	건강	동사	scratch	긁다	skɹætʃ		Could you scratch that itch on my back?	등이 가려운데 좀 긁어 주실래요?
+3	건강	동사	blink	눈을 깜박이다	blɪŋk		I felt my left eyelid twitch every time I tried to blink.	눈을 깜박이려고 할 때마다 왼쪽 눈꺼풀이 파르르 떨리는 게 느껴졌어요.
+3	건강	형용사	dizzy	어지러운	ˈdɪzi		I felt dizzy, and my vision was blurry.	어지럽고 눈앞이 흐릿했어요.
+3	건강	형용사	unconscious	의식을 잃은/의식이 없는	ˌʌnˈkɑnʃəs		The swimmer was unconscious when we arrived.	우리가 도착했을 때 수영하던 사람은 의식을 잃은 상태였어요.
+3	건강	형용사	conscious	의식이 있는	ˈkɑnʃəs		I was conscious throughout the procedure.	시술을 받는 내내 의식이 있었어요.
+3	건강	형용사	medical	의학의/의료의	ˈmɛdəkəl		Can I get a copy of my medical records?	진료 기록 사본을 받을 수 있을까요?
+3	건강	형용사	mental	정신적인	ˈmɛntəl		The coach asked about my physical and mental health.	코치님이 몸과 마음은 건강한지 물어보셨어요.
 2	감정	형용사	serious	진지한/진심인/진심/진지하다	ˈsɪɹiəs	[["2","감정","형용사","진지한/진심인/진심/진지하다","장난인지 묻는 말","Are you serious?","진심이야?",""],["3","건강","형용사","심각한/중대한/심각하다","문제의 정도","It's a serious problem.","심각한 문제예요.",""]]
-3	건강	형용사	pregnant	임신한	ˈpɹɛɡnənt
-3	건강	형용사	allergic	알레르기가 있는	əˈlɝdʒɪk
-3	건강	형용사	disabled	장애가 있는	dɪˈseɪbəld
-3	건강	형용사	painful	아픈/고통스러운	ˈpeɪnfəl
-3	건강/자연	형용사	harmful	해로운	ˈhɑɹmfəl
+3	건강	형용사	pregnant	임신한	ˈpɹɛɡnənt		My wife was six months pregnant when we moved.	이사할 당시 아내는 임신 6개월이었어요.
+3	건강	형용사	allergic	알레르기가 있는	əˈlɝdʒɪk		Are you allergic to any medications?	알레르기가 있는 약이 있나요?	be allergic to 뒤에 알레르기 반응을 일으키는 대상을 붙여요.
+3	건강	형용사	disabled	장애가 있는	dɪˈseɪbəld		The exhibition features work by disabled artists.	이번 전시는 장애가 있는 예술가들의 작품을 소개해요.
+3	건강	형용사	painful	아픈/고통스러운	ˈpeɪnfəl		Is it painful to move that joint?	그 관절을 움직이면 아프세요?
+3	건강/자연	형용사	harmful	해로운	ˈhɑɹmfəl		The debate was about the harmful effects of noise.	소음이 미치는 해로운 영향을 주제로 토론했어요.
 3	건강	형용사	awake	깨어 있는/잠들지 않은	əˈweɪk	[["3","건강","형용사","깨어 있는/잠들지 않은","수면 상태","Are you still awake?","아직 깨어 있어요?",""],["4","일상","동사","잠에서 깨다/잠이 깨다/일어나다","아침에 눈을 뜨는 동작","I often awake before dawn.","저는 종종 동트기 전에 잠에서 깨요.",""]]
-3	건강	형용사	asleep	잠든	əˈslip
+3	건강	형용사	asleep	잠든	əˈslip		From his steady breathing, I could tell he was asleep.	숨소리가 고른 걸 보니 그가 잠들었다는 걸 알 수 있었어요.
 4	건강	명사	kidney	신장/콩팥	ˈkɪdni
 4	건강	명사	vein	정맥	veɪn
 4	건강	명사	artery	동맥	ˈɑɹtɚi
@@ -2654,14 +2654,14 @@
 4	건강	동사	infect	감염시키다	ˌɪnˈfɛkt
 4	건강	동사	relieve	완화하다/덜어 주다	ɹɪˈliv
 4	건강	동사	ease	완화하다	iz
-3	건강/자연/사회	동사	rescue	구조하다	ˈɹɛskju
+3	건강/자연/사회	동사	rescue	구조하다	ˈɹɛskju		Two neighbors helped rescue the family from the flood.	이웃 두 명이 홍수에 고립된 가족을 구조하는 데 힘을 보탰어요.
 4	건강	동사	choke	숨이 막히다/질식하다	tʃoʊk
 4	건강	동사	faint	기절하다/실신하다	feɪnt
 4	건강	동사	vomit	토하다/구토하다	ˈvɑmət
 4	건강	동사	swell	붓다/부풀다	swɛl
 4	건강	동사	inhale	들이마시다	ˌɪnˈheɪl
 4	건강	동사	exhale	내쉬다	ɛksˈheɪl
-3	건강/사회	동사	donate	기부하다/기증하다	ˈdoʊˌneɪt
+3	건강/사회	동사	donate	기부하다/기증하다	ˈdoʊˌneɪt		Our team plans to donate the prize money to a local hospital.	우리 팀은 상금을 지역 병원에 기부할 계획이에요.	donate A to B는 A를 B에 기부한다는 뜻이에요.
 4	건강	동사	strengthen	강화하다	ˈstɹɛŋθən
 4	건강	동사	weaken	약해지다/약화시키다	ˈwikən
 4	건강	동사	release	방출하다	ɹiˈlis
@@ -4066,8 +4066,8 @@
 4	사회	동사	consent	동의하다/승낙하다	kənˈsɛnt
 4	사회	동사	conceal	숨기다/감추다	kənˈsil
 4	자연	동사	repel	밀어내다/물리치다	ɹɪˈpɛl
-3	건강	동사	worsen	악화되다/악화시키다/나빠지다	ˈwɝsən
-3	건강	동사	lessen	줄이다/줄어들다	ˈlɛsən
+3	건강	동사	worsen	악화되다/악화시키다/나빠지다	ˈwɝsən		Did the pain worsen overnight?	밤사이에 통증이 더 심해졌나요?
+3	건강	동사	lessen	줄이다/줄어들다	ˈlɛsən		Planning our meals ahead of time helps lessen the stress of a busy week.	식단을 미리 짜 두면 바쁜 한 주의 스트레스를 덜 수 있어요.
 1	취미	동사	swing	흔들다/그네를 타다	swɪŋ		Swing your arms as you walk.	걸으면서 팔을 흔들어 보세요.
 1	취미	동사	slide	미끄러지다/미끄러져 가다	slaɪd		Watch the penguins slide across the ice.	펭귄들이 얼음 위를 미끄러져 가는 모습을 보세요.
 1	취미	동사	shoot	쏘다/슛을 쏘다	ʃut		I learned how to shoot an arrow.	화살을 쏘는 법을 배웠어요.
@@ -4103,7 +4103,7 @@
 3	기술	동사	restore	복원하다/복구하다	ɹɪˈstɔɹ
 2	건강	동사	floss	치실을 사용하다/치실로 이를 닦다/치실을 쓰다	flɑs	[["2","건강","동사","치실을 사용하다/치실로 이를 닦다/치실을 쓰다","실로 치아 사이를 닦을 때","I usually floss before bed.","저는 보통 자기 전에 치실을 사용해요.",""],["2","건강/쇼핑","명사","치실","치아 사이를 청소할 때 쓰는 가는 실","Where do you keep the dental floss?","치실을 어디에 두세요?",""]]
 2	건강	동사	meditate	명상하다	ˈmɛdəˌteɪt		I meditate for ten minutes every morning.	저는 매일 아침 10분 동안 명상해요.	얼마 동안 하는지는 for 뒤에 말해요.
-3	건강	동사	unwind	긴장을 풀다/느긋하게 쉬다	ənˈwaɪnd
+3	건강	동사	unwind	긴장을 풀다/느긋하게 쉬다	ənˈwaɪnd		How do you unwind after a long day?	긴 하루를 보내고 나서 어떻게 긴장을 푸세요?
 2	음식	명사	loaf	빵 한 덩이/한 덩어리	loʊf		I bought two loaves of bread.	빵 두 덩이를 샀어요.	통째로 구운 빵은 a loaf of bread, 얇게 자른 빵 한 장은 a slice of bread라고 해요.
 3	사회	명사	crisis	위기/위기 상황	ˈkɹaɪsəs
 3	사회	명사	basis	기초/근거/기반	ˈbeɪsəs

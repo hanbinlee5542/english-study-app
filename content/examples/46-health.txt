@@ -1,0 +1,74 @@
+forehead eyebrow|He has a small star on his forehead just above his left eyebrow.|그는 이마의 왼쪽 눈썹 바로 위에 작은 별 무늬가 있어요.
+eyelid blink|I felt my left eyelid twitch every time I tried to blink.|눈을 깜박이려고 할 때마다 왼쪽 눈꺼풀이 파르르 떨리는 게 느껴졌어요.
+eyelash|There's an eyelash on your cheek.|뺨에 속눈썹이 하나 붙어 있어요.
+mustache|I almost didn't recognize you without your mustache.|콧수염을 깎으니 거의 못 알아볼 뻔했어요.
+heel rub|These shoes rub against my heel.|이 신발은 뒤꿈치가 쓸려요.
+shin bruise|How did you get that bruise on your shin?|정강이에 어쩌다 그렇게 멍이 들었어요?
+hip thigh|The pocket runs from my hip to the middle of my thigh.|주머니가 엉덩이에서 허벅지 중간까지 내려와요.
+rib|I broke a rib in a bike accident last spring.|지난봄에 자전거 사고로 갈비뼈 하나가 부러졌어요.
+spine|The teacher showed us a model of the human spine.|선생님이 사람의 척추 모형을 보여 주셨어요.
+joint painful|Is it painful to move that joint?|그 관절을 움직이면 아프세요?
+palm|The kitten fit in the palm of my hand.|새끼 고양이는 제 손바닥 안에 쏙 들어갔어요.|손바닥이라고 말할 때는 the palm of my hand처럼 소유를 나타내기도 해요.
+fist|Make a fist and then slowly open your hand.|주먹을 쥐었다가 천천히 손을 펴 보세요.
+fingernail|I broke a fingernail trying to open the can.|캔을 열려다 손톱이 하나 부러졌어요.
+heartbeat|I could hear my own heartbeat in the silence.|주위가 고요해서 제 심장 박동 소리까지 들렸어요.
+breathing asleep|From his steady breathing, I could tell he was asleep.|숨소리가 고른 걸 보니 그가 잠들었다는 걸 알 수 있었어요.|명사 breathing은 숨을 쉬는 동작이에요. 한 번 들이쉬거나 내쉬는 숨은 a breath라고 해요.
+lung liver|I can find the left lung on this chart, but where's the liver?|이 그림에서 왼쪽 폐는 찾겠는데 간은 어디에 있죠?
+oxygen|The screen shows my blood oxygen level.|화면에 제 혈중 산소 수치가 나와요.
+sight|My grandfather lost his sight in one eye.|할아버지는 한쪽 눈의 시력을 잃으셨어요.
+vision dizzy|I felt dizzy, and my vision was blurry.|어지럽고 눈앞이 흐릿했어요.
+sense|Does your dog have a good sense of smell?|키우는 개는 후각이 좋은가요?|sense of 뒤에 무엇을 느끼는 감각인지 붙여요.|sense of taste · 미각
+mark|The strap left a red mark on my shoulder.|끈에 눌려 어깨에 빨간 자국이 남았어요.
+scar|I still have a scar from that fall.|그때 넘어져서 생긴 흉터가 아직 남아 있어요.
+itch scratch|Could you scratch that itch on my back?|등이 가려운데 좀 긁어 주실래요?
+bend|I can't bend my right knee all the way.|오른쪽 무릎을 끝까지 굽힐 수가 없어요.
+shake|My hands always shake before a performance.|공연 전에는 항상 손이 떨려요.
+bleed|My gums sometimes bleed when I brush my teeth.|이를 닦을 때 가끔 잇몸에서 피가 나요.
+sweat|Do you sweat a lot when you run?|달릴 때 땀이 많이 나세요?
+yawn|I tried not to yawn during the meeting.|회의 중에 하품을 참으려고 애썼어요.
+twist|Be careful not to twist your ankle on those rocks.|저 바위 위에서 발목을 삐지 않게 조심하세요.
+examine|The doctor will examine your knee first.|의사 선생님이 먼저 무릎을 진찰할 거예요.
+pressure|When did you last have your blood pressure checked?|마지막으로 혈압을 재 본 게 언제예요?|blood pressure는 혈압이고, under pressure는 부담을 느끼는 상태예요.
+prevent|Can we prevent the door from closing so quickly?|문이 너무 빨리 닫히지 않게 할 수 있을까요?|prevent A from -ing는 A가 어떤 일을 하지 못하게 막는다는 뜻이에요.
+physical mental|The coach asked about my physical and mental health.|코치님이 몸과 마음은 건강한지 물어보셨어요.
+disease|The museum has an exhibit on the history of heart disease research.|박물관에 심장병 연구의 역사를 다룬 전시가 있어요.
+symptom|What was the first symptom you noticed?|처음 알아차린 증상은 뭐였어요?
+virus|The article explains how the virus got its name.|그 글에는 그 바이러스의 이름이 어떻게 붙었는지 나와요.
+infection|I missed the concert because of an ear infection.|귀에 염증이 생겨서 공연을 보러 가지 못했어요.
+allergy|I told the waiter about my peanut allergy.|직원에게 땅콩 알레르기가 있다고 말했어요.
+asthma|The school nurse knows I have asthma.|보건 선생님은 제가 천식이 있다는 걸 알고 계세요.
+diabetes|My aunt runs a support group for people with diabetes.|이모는 당뇨병이 있는 사람들을 위한 자조 모임을 운영해요.
+cancer|We raised money for cancer research.|암 연구를 위한 기금을 모았어요.
+backache|I woke up with a backache this morning.|오늘 아침에 일어났더니 허리가 아팠어요.
+stress lessen|Planning our meals ahead of time helps lessen the stress of a busy week.|식단을 미리 짜 두면 바쁜 한 주의 스트레스를 덜 수 있어요.
+fat|How much fat is in a serving of this yogurt?|이 요구르트 1회 제공량에는 지방이 얼마나 들어 있나요?
+recovery surgery|How's your recovery going after the surgery?|수술 후 회복은 잘되고 있어요?|recovery는 회복이라는 명사이고 recover는 회복하다는 동사예요.
+treatment|She travels to the city twice a month for treatment.|그분은 치료를 받으러 한 달에 두 번 도시로 가요.
+surgeon|The surgeon drew a diagram for us.|외과 의사 선생님이 우리에게 그림을 그려 설명해 주셨어요.
+specialist|Do I need a referral to see a specialist?|전문의 진료를 받으려면 의뢰서가 필요한가요?
+prescription|Can I pick up my prescription after work?|퇴근하고 처방약을 찾으러 와도 될까요?|처방전 자체와 그 처방에 따라 조제한 약을 모두 가리킬 수 있어요.|fill a prescription · 처방에 따라 약을 조제하다
+drug|I can't remember the name of the drug.|그 약 이름이 기억나지 않아요.
+painkiller|The nurse asked when I last took a painkiller.|간호사 선생님이 마지막으로 진통제를 먹은 게 언제냐고 물어보셨어요.
+vaccine|Is the flu vaccine available here?|여기서 독감 백신을 맞을 수 있나요?
+injection|I looked away during the injection.|주사를 맞는 동안 고개를 돌렸어요.
+checkup|I'd like to schedule my annual checkup.|정기 건강 검진을 예약하고 싶어요.|명사 checkup은 붙여 써요. 상태를 확인하다는 동사 표현은 check up on으로 띄어 써요.
+thermometer|Did you pack the thermometer?|체온계 챙겼어요?
+wheelchair|Is there enough room here for a wheelchair?|여기 휠체어가 들어갈 공간이 충분한가요?
+sunscreen|I keep a small tube of sunscreen in my bag.|가방에 작은 튜브형 선크림을 넣어 다녀요.
+sunburn|I came home from the beach with a terrible sunburn.|해변에 다녀왔더니 살이 심하게 탔어요.
+heal|How long did it take for the cut to heal?|베인 상처가 낫기까지 얼마나 걸렸어요?
+recover|I took a week off to recover from the flu.|독감에서 회복하려고 일주일 쉬었어요.|recover from 뒤에 어떤 병이나 어려움을 겪었는지 붙여요.
+treat|Does this clinic treat children as well?|이 병원에서는 아이들도 진료하나요?
+suffer|I used to suffer from frequent headaches.|예전에는 두통이 잦아서 고생했어요.
+injure|Did you injure your shoulder in the fall?|넘어질 때 어깨를 다쳤어요?
+unconscious|The swimmer was unconscious when we arrived.|우리가 도착했을 때 수영하던 사람은 의식을 잃은 상태였어요.
+conscious|I was conscious throughout the procedure.|시술을 받는 내내 의식이 있었어요.
+medical|Can I get a copy of my medical records?|진료 기록 사본을 받을 수 있을까요?
+pregnant|My wife was six months pregnant when we moved.|이사할 당시 아내는 임신 6개월이었어요.
+allergic|Are you allergic to any medications?|알레르기가 있는 약이 있나요?|be allergic to 뒤에 알레르기 반응을 일으키는 대상을 붙여요.
+disabled|The exhibition features work by disabled artists.|이번 전시는 장애가 있는 예술가들의 작품을 소개해요.
+harmful|The debate was about the harmful effects of noise.|소음이 미치는 해로운 영향을 주제로 토론했어요.
+rescue|Two neighbors helped rescue the family from the flood.|이웃 두 명이 홍수에 고립된 가족을 구조하는 데 힘을 보탰어요.
+donate|Our team plans to donate the prize money to a local hospital.|우리 팀은 상금을 지역 병원에 기부할 계획이에요.|donate A to B는 A를 B에 기부한다는 뜻이에요.
+worsen|Did the pain worsen overnight?|밤사이에 통증이 더 심해졌나요?
+unwind|How do you unwind after a long day?|긴 하루를 보내고 나서 어떻게 긴장을 푸세요?

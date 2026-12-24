@@ -23,13 +23,13 @@
   },
   "missingPhonetics": 0,
   "examples": {
-    "spellings": 3301,
-    "pairs": 3726,
+    "spellings": 3388,
+    "pairs": 3800,
     "missingByGrade": [
       0,
       0,
       0,
-      1179,
+      1092,
       1231,
       851,
       333

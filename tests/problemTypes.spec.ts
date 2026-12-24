@@ -1,0 +1,168 @@
+import {test,expect,type Locator} from '@playwright/test'
+import {waitForOfflinePack} from './offline'
+import {button,guest,restoreGuest,seed,sentence} from './studySetup'
+import {begin,setSession} from '../src/domain/session'
+import {emptyMeta,initialProfile,taskTypes,type Item} from '../src/domain/model'
+import {question} from '../src/domain/plan'
+
+const hintNames:Record<string,string>={
+ '첫 글자':'글자','다음 글자':'글자','글자 수':'길이','단어 공개':'단어','발음 듣기':'음성',
+ '일부 뜻':'뜻','예문':'예문','문법':'문법','학습 팁':'팁',
+}
+
+for(const type of taskTypes)test('U09, F03 — mobile flow checks available hints and the full reveal for '+type,async({page,hasTouch})=>{
+ await page.setViewportSize({width:390,height:780})
+ const id=await seed(page,type)
+ const tap=async(control:Locator)=>{
+  if(hasTouch)await control.tap()
+  else await control.click()
+ }
+ const box=page.locator('.hint-box')
+ await tap(button(page,'힌트 보기'))
+ const buttons=box.locator('.chips button')
+ const actions=await buttons.allTextContents()
+ expect(actions).toContain('정답 보기')
+ if(type==='repeat'){
+  expect(actions).toContain('일부 뜻')
+  expect(actions).not.toContain('첫 글자')
+ }else{
+  expect(actions).toEqual(expect.arrayContaining(['첫 글자','글자 수']))
+ }
+ expect(actions.includes('발음 듣기')).toBe(['spelling','blank','write'].includes(type))
+ if(['order','write','dictate','speak','describe'].includes(type))expect(actions).toContain('단어 공개')
+ if(['speak','dictate','listen'].includes(type))expect(actions).not.toContain('예문')
+ const used:string[]=[]
+ for(const label of actions){
+  if(label==='정답 보기')continue
+  const target=box.getByRole('button',{name:label,exact:true})
+  const key=hintNames[label]
+  expect(key,label).toBeTruthy()
+  await tap(target)
+  used.push(key)
+  await expect.poll(async()=>(await guest(page)).sessions[id].hints).toEqual(used)
+  if(label==='첫 글자'){
+   const next=box.getByRole('button',{name:'다음 글자'})
+   if(await next.isEnabled()){
+    await tap(next)
+    used.push('글자')
+    await expect.poll(async()=>(await guest(page)).sessions[id].hints).toEqual(used)
+   }
+  }
+ }
+ await expect(box).toContainText('사용함')
+ expect(Object.keys((await guest(page)).attempts)).toHaveLength(0)
+ await page.reload()
+ await tap(box.getByRole('button',{name:/힌트 보기.*사용함/}))
+ expect((await guest(page)).sessions[id].hints).toEqual(used)
+ await tap(button(page,'정답 보기'))
+ await expect(page.locator('.result-label')).toBeVisible()
+ await expect.poll(async()=>Object.values((await guest(page)).attempts)).toMatchObject([{type,hint:true,result:'revealed'}])
+ await expect(button(page,'다음')).toBeEnabled()
+ await page.reload()
+ await expect(button(page,'다음')).toBeVisible()
+ expect(Object.keys((await guest(page)).attempts)).toHaveLength(1)
+})
+
+test('P03, M06, U09 — mobile flow can read and select the last long answer at 200% text',async({page})=>{
+ await page.setViewportSize({width:320,height:680})
+ const options=[
+  '기차가 역을 떠나기 전에 모든 승객이 자기 좌석에 가방을 놓고 내렸어요.',
+  '길이 미끄러웠지만 버스는 원래 계획했던 시간보다 한 시간 일찍 도착했어요.',
+  '비가 그친 뒤에도 강물은 계속 불어나서 우리는 도서관에서 기다렸어요.',
+  '오늘 아침에 눈이 많이 내려서 역으로 가는 첫 버스가 예상보다 늦게 왔어요.',
+ ]
+ const item:Item={id:'user-long-choice',level:6,grade:3,topic:'여행',ko:options[3],en:'Heavy snow delayed the first bus to the station this morning.'}
+ const q=question(item,'choice',options.map((ko,i)=>({...item,id:'case-'+i,ko,en:'An alternate sentence '+i+'.'})))
+ q.choices=options
+ const session=begin('긴 보기',[q])
+ const profile=setSession(initialProfile(),session)
+ profile.meta[item.id]={...emptyMeta(),custom:item,updated:Date.now()}
+ await restoreGuest(page,profile,session.id)
+ const choices=page.locator('.choices button')
+ await expect(choices).toHaveCount(4)
+ await page.evaluate(()=>{document.documentElement.style.fontSize='200%'})
+ const last=choices.last()
+ await last.evaluate(el=>el.scrollIntoView({block:'center'}))
+ await expect(button(page,'확인')).toBeDisabled()
+ const bottom=await last.evaluate(el=>el.getBoundingClientRect().bottom)
+ const footer=await page.locator('.study-footer').evaluate(el=>el.getBoundingClientRect().top)
+ expect(bottom).toBeLessThanOrEqual(footer+1)
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(321)
+ expect(await choices.evaluateAll(nodes=>nodes.every(el=>el.scrollWidth<=el.clientWidth+1&&el.clientHeight>=44))).toBe(true)
+ await last.click({position:{x:8,y:18}})
+ await expect(last).toHaveAttribute('aria-pressed','true')
+ await expect(choices.locator('svg')).toHaveCount(1)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect(button(page,'다음')).toBeInViewport()
+})
+
+test('P05, M05, U04 — mobile flow treats repeated words separately on resume and when undoing one tap',async({page,context})=>{
+ await page.setViewportSize({width:320,height:660})
+ const item:Item={...sentence,id:'user-order',picture:undefined,en:'I know that you know me.',ko:'네가 나를 안다는 걸 알아.'}
+ const id=await seed(page,'order',item)
+ const bank=page.locator('.word-pool')
+ const chosen=page.locator('.drop-zone')
+ const words=(label:string)=>bank.getByRole('button',{name:label,exact:true})
+ const twins=words('know')
+ await expect(twins).toHaveCount(2)
+ await words('I').click()
+ await twins.nth(1).click()
+ await words('that').click()
+ await words('you').click()
+ await twins.first().click()
+ await expect(chosen.getByRole('button')).toHaveText(['I','know','that','you','know'])
+ await expect(bank.locator('button:disabled')).toHaveCount(5)
+ await chosen.getByRole('button',{name:'know'}).first().click()
+ await expect(twins.first()).toBeDisabled()
+ await expect(twins.nth(1)).toBeEnabled()
+ await expect(button(page,'확인')).toBeDisabled()
+ await expect.poll(async()=>(await guest(page)).sessions[id].order.length).toBe(4)
+ const before=(await guest(page)).sessions[id].order
+ await waitForOfflinePack(page)
+ await context.setOffline(true)
+ await page.reload()
+ await expect(chosen.getByRole('button')).toHaveText(['I','that','you','know'])
+ expect((await guest(page)).sessions[id].order).toEqual(before)
+ await expect(twins.first()).toBeDisabled()
+ await expect(twins.nth(1)).toBeEnabled()
+ await button(page,'다시 배열하기').click()
+ await expect(chosen.getByRole('button')).toHaveCount(0)
+ for(const part of ['I','know','that','you','know','me.']){
+  await words(part).and(bank.locator('button:enabled')).first().click()
+ }
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect.poll(async()=>Object.keys((await guest(page)).attempts).length).toBe(1)
+})
+
+test('P11, U09 — mobile flow never grades an unavailable picture and can save the draft or switch to text',async({page,context})=>{
+ await page.setViewportSize({width:320,height:700})
+ const item:Item={...sentence,id:'user-old-picture',picture:'removed-scene'}
+ const session=begin('이전 그림 연습',[question(item,'describe',[])])
+ session.draft='I like'
+ const profile=setSession(initialProfile(),session)
+ profile.meta[item.id]={...emptyMeta(),custom:item,updated:Date.now()}
+ await restoreGuest(page,profile,session.id)
+ await expect(page.getByRole('heading',{name:/그림을 찾지 못했어요/})).toBeVisible()
+ await expect(button(page,'확인')).toHaveCount(0)
+ await expect(button(page,'힌트 보기')).toHaveCount(0)
+ await expect(page.getByText('I like',{exact:true})).toBeVisible()
+ await page.keyboard.press('Enter')
+ await page.keyboard.press('Alt+h')
+ expect(Object.keys((await guest(page)).attempts)).toHaveLength(0)
+ await button(page,'채점 없이 나가기').click()
+ await expect(button(page,'이어서 학습하기')).toBeVisible()
+ await waitForOfflinePack(page)
+ await context.setOffline(true)
+ await page.reload()
+ await button(page,'이어서 학습하기').click()
+ await button(page,'입력 문제로 바꾸기').click()
+ await expect(page.locator('.badges')).toContainText('대체 문제')
+ const field=page.getByLabel('내 답')
+ await expect(field).toHaveValue('I like')
+ await field.fill(item.en)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect.poll(async()=>Object.values((await guest(page)).attempts)).toMatchObject([{type:'write',result:'correct'}])
+})

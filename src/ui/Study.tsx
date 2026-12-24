@@ -14,7 +14,7 @@ import {say,silence,SpeechInterrupted} from '../voice'
 import {Dialog,Empty,Listen} from './primitives'
 import {ExampleText,Feedback} from './Feedback'
 import {Speak} from './Speak'
-import {legacyScene} from '../content/scenes'
+import {legacyScene,pictureData} from '../content/scenes'
 import {Picture} from './Picture'
 import {useExplanation,useStudyBack} from './useExplanation'
 import {watchAnswerViewport} from './answerViewport'
@@ -58,7 +58,7 @@ export function Study(){
  if(s.finished)return <Results/>
  const q=s.queue[s.cursor],item=items.get(q.item)
  if(!item)return <div className="center paper stack"><p>저장된 학습 자료를 찾지 못했어요.</p><button className="primary" onClick={()=>go('home')}>홈으로</button></div>
- const active=q.type==='describe'&&!item.picture?{...item,picture:legacyScene(item.id)}:item
+ const active=q.type==='describe'&&!pictureData(item.picture)?{...item,picture:legacyScene(item.id)}:item
  return <Exercise key={q.id+q.type} item={askedItem(active,q)} s={s} q={q}/>
 }
 function Missing(){
@@ -95,6 +95,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const visible=['choice','meaning','repeat'].includes(q.type)
  const assessment=s.mode==='test'
  const a=s.submitted?p.attempts[s.submitted]:undefined
+ const missingPicture=q.type==='describe'&&!a&&!pictureData(item.picture)
  const reviewing=!!a&&!assessment
  const panel=useExplanation(reviewing?a.id:undefined)
  const paused=()=>panel.open?panel.toggle():askToExit()
@@ -102,7 +103,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   if(!reviewing&&textarea.current)return watchAnswerViewport(textarea.current)
  },[reviewing])
  const words=asWords(item.en)
- const ready=(!listening||heard)&&(q.type==='order'?s.order.length===words.length:!!s.draft.trim())
+ const ready=!missingPicture&&(!listening||heard)&&(q.type==='order'?s.order.length===words.length:!!s.draft.trim())
  const canSubmit=a?(a.result!=='self'||a.selfOK!==undefined):ready
  const idx=s.queue.slice(0,s.cursor).filter(v=>!v.retry).length
  const count=idx+(q.retry?0:1)
@@ -132,17 +133,17 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     if(playback.current===request)setPlaying(false)
   })
  }
- const flushTime=useStudyTimer(!modal&&!overlay,s.id,a?undefined:q.id)
+ const flushTime=useStudyTimer(!modal&&!overlay&&!missingPicture,s.id,a?undefined:q.id)
  const fallback=()=>{
   flushTime()
   silence()
   const type=q.type==='listen'?'choice':item.level<3?'spelling':'write'
   const replacement=question(item,type,bank,q.retry)
   const queue=s.queue.map(x=>x.id===q.id?{...replacement,backup:q.type}:x)
-  save({queue,draft:'',order:[],activeSeconds:0})
+  save({queue,draft:missingPicture?s.draft:'',order:[],activeSeconds:0})
  }
  const confirm=(reveal=false)=>{
-   if(composing.current)return
+   if(composing.current||missingPicture)return
    if(a) {
     if(!canSubmit)return
     flushTime()
@@ -224,7 +225,12 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}
      {reviewing&&<FeedbackScroll region={region} id={feedbackId}/>}
     </div>
-    {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId} panel={panel}/>:<>
+    {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId} panel={panel}/>:missingPicture?<div className="stack">
+     <h1>이 문제의 그림을 찾지 못했어요</h1>
+     <p className="sub">그림 문제는 채점하지 않아요. 같은 표현을 글로 연습하거나 여기서 나갈 수 있어요.</p>
+     {s.draft&&<div><small>작성 중인 답</small><p lang="en">{s.draft}</p></div>}
+     <button className="secondary" disabled={leaving} onClick={event=>void saveAndExit(event.currentTarget)}>{leaving?'저장 중…':'채점 없이 나가기'}</button>
+    </div>:<>
      <h1>{q.type==='blank'&&q.gapLength?'빈칸에 들어갈 표현을 쓰세요':sample&&q.type==='dictate'?'들린 단어 하나를 쓰세요':taskPrompt[q.type]}</h1>
      {sample&&<div className="listening-range" role="group" aria-label="듣기 범위">
        <button type="button" aria-label="단어로 듣기" aria-pressed={!inExample} onClick={()=>{setInExample(false);play(1,false)}}>단어</button>
@@ -257,11 +263,12 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     </>}
     <footer className="study-footer">
      <div className="submit-actions">
+      {missingPicture?<button className="primary" disabled={leaving} onClick={fallback}><Keyboard size={18}/> 입력 문제로 바꾸기</button>:
       <button className="primary" ref={submitButton} disabled={!canSubmit}
        onPointerDown={e=>{touchPress.current=e.pointerType==='touch'||e.pointerType==='pen'}}
-       onClick={pressPrimary}>{a?'다음':'확인'} <ArrowRight size={19}/></button>
+       onClick={pressPrimary}>{a?'다음':'확인'} <ArrowRight size={19}/></button>}
      </div>
-     {!assessment&&<small className="shortcut"><kbd>Enter</kbd> 키로 {a?'다음 문제':'제출'}</small>}
+     {!assessment&&!missingPicture&&<small className="shortcut"><kbd>Enter</kbd> 키로 {a?'다음 문제':'제출'}</small>}
     </footer>
    </article>
    {s.mode==='endless'&&<button onClick={end} className="text-action">학습 끝내고 결과 보기</button>}

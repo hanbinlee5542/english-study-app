@@ -1,7 +1,7 @@
 import {it,expect} from 'vitest'
 import {verify} from '../src/domain/backup'
 import { type Item,emptyMeta,initialProfile,type Profile } from '../src/domain/model'
-import { filterItems,plan,question,suggested } from '../src/domain/plan'
+import { filterItems,plan,question,suggested,useable } from '../src/domain/plan'
 import { alignment,check,normalize,solutions } from '../src/domain/grade'
 import { buildProgress,summarize,suggestEasy } from '../src/domain/progress'
 import { begin,setSession,submit,next,edit,adjust } from '../src/domain/session'
@@ -205,6 +205,13 @@ it('R03 a spelling retry cannot resolve a separate listening mistake on the same
  const stats=summarize(buildProgress(p.attempts).all)
  expect(stats.unresolved.map(a=>a.type)).toEqual(['dictate'])
  expect(stats).toMatchObject({fixed:1,primary:2,correct:0})
+})
+it('P11 excludes illustrations that are no longer in the catalogue from new lessons',()=>{
+ const item={...bank[0],level:3,picture:'removed-scene'}
+ expect(useable(item,'describe')).toBe(false)
+ expect(useable({...item,picture:'coffee'},'describe')).toBe(true)
+ expect(useable({...item,picture:'constructor'},'describe')).toBe(false)
+ expect(useable(item,'write')).toBe(true)
 })
 it('L04, L05 preserves scarce picture slots and reports exact substitutions',()=>{
  const items=bank.map((i,n)=>({...i,en:i.en+' works.',picture:n===23?'sun':undefined,level:3}))

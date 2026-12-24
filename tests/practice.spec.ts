@@ -54,10 +54,18 @@ for(const type of taskTypes)test('A09 '+type+' first submission, correction and 
  await button(page,'다음').click()
  await expect(page.locator('.score')).toHaveText(deferred?'기록 없음':'0%')
  await expect(page.locator('.score-grid')).toContainText('재도전 성공1')
+ await expect.poll(async()=>(await guest(page)).sessions[id]?.finished).toBeGreaterThan(0)
  const profile=await guest(page)
  const attempts=Object.values(profile.attempts).sort((a,b)=>a.time-b.time)
  expect(attempts.map(a=>[a.type,a.result,a.retry])).toEqual([[type,deferred?'self':'wrong',0],[type,'correct',2]])
- expect(profile.sessions[id].finished).toBeTruthy()
+ // A score is rendered before an asynchronous storage write can finish.
+ // Confirm durable completion independently of the state shown on screen.
+ const finished=profile.sessions[id].finished
+ await page.reload()
+ await expect(page.locator('.score')).toHaveText(deferred?'기록 없음':'0%')
+ const restored=await guest(page)
+ expect(restored.sessions[id].finished).toEqual(finished)
+ expect(Object.keys(restored.attempts).sort()).toEqual(Object.keys(profile.attempts).sort())
 })
 test('V05, V06 — abort microphone on pause and keep transferred hints out of independent accuracy',async({page})=>{
  const id=await seed(page,'speak')
@@ -274,7 +282,8 @@ test('A03 — review listening only, graduate after two independent sets and reo
   const list=page.locator('.entry-main')
   await expect(list).toHaveCount(1)
   await expect(list).toContainText('듣기')
-  await page.getByText('내 오답 보기').click()
+  if(round===0)await page.getByText('내 오답 보기').click()
+  await expect(page.getByText('내 오답 접기',{exact:true})).toBeVisible()
   await expect(page.locator('.error-record')).toContainText('정답 · 커피')
   await expect(page.locator('.error-record')).toContainText('내 답 ·')
   await button(page,'이 문제 복습').click()

@@ -87,7 +87,7 @@ function Mistakes({item,errors}:{item:Item,errors:Attempt[]}){
  const [open,setOpen]=useListField(key,false)
  const [max,setMax]=useListField(key+'/limit',5)
  return <details className="errors" open={open} onToggle={e=>setOpen(e.currentTarget.open)}>
-   <summary>내 오답 보기</summary>
+   <summary>{open?'내 오답 접기':'내 오답 보기'}</summary>
    {open&&errors.slice(-max).reverse().map(a=>{
     const {original,answer,sentence}=correction(profile,item,a)
     return <section className="error-record" key={a.id}>

@@ -7,6 +7,7 @@ import {recordedSense} from './legacySenses'
 import {chooseBlank} from './blank'
 import { asWords } from './normalize'
 import {searchText} from './search'
+import {hasPicture} from '../content/pictureNames'
 
 export function shuffle<T>(input:T[]){
  const out=input.slice()
@@ -21,7 +22,7 @@ export const useable=(item:Item,type:Task)=>{
  switch(type){
    case 'order':return asWords(item.en).length>=2
    case 'write':return item.level>=3
-   case 'describe':return !!item.picture
+   case 'describe':return hasPicture(item.picture)
    case 'spelling':return item.level<=2
    case 'blank':return item.level>=2&&asWords(item.en).length>=2
    default:return true
@@ -120,9 +121,9 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
  const chosen=new Set(selected.map(i=>i.id))
  // Hold picture prompts for their own turns. Extra pictures can only replace
  // a flexible slot of the same kind (new or review), never a scheduled review.
- const extra=hasPictures?shuffle([...source.values()].filter(i=>i.picture&&!chosen.has(i.id)&&!dueTypes.has(i.id)))
+ const extra=hasPictures?shuffle([...source.values()].filter(i=>hasPicture(i.picture)&&!chosen.has(i.id)&&!dueTypes.has(i.id)))
     .sort((a,b)=>rank(a)-rank(b)):[]
- if(hasPictures)free.sort((a,b)=>Number(!!a.picture)-Number(!!b.picture))
+ if(hasPictures)free.sort((a,b)=>Number(hasPicture(a.picture))-Number(hasPicture(b.picture)))
  const studied=(i:Item)=>progress.history.has(i.id)
  const rows=selected.map(item=>{
    const fixed=dueTypes.get(item.id)

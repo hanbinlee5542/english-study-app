@@ -1,0 +1,106 @@
+# 지인 전용 베타 배포와 복구
+
+[배포 현황](beta-status.md) · [인수 기준](../04_지인전용_베타배포_요구사항정의서.md) · [자료 검증](validation-progress.md)
+
+이 문서는 개발자가 배포를 이어서 할 때 사용한다. 운영자는 PC의 `.local/베타_운영자_체크리스트.html`에서 진행한 항목만 표시하면 된다. 준비표는 서버 설정을 바꾸지 않는다. 사용자 지시로 A2 이후 정밀 검증과 나머지 개발을 일시 정지했다. 베타가 열린 뒤에도 재개 지시를 기다린다.
+
+## 1. 환경과 권한
+
+| 환경 | 입장 | 학습과 저장 |
+|---|---|---|
+| 개발용 localhost | 개발판의 게스트 또는 개발 계정 | 개발판 원본은 이 환경에만 둔다. 주소가 달라 기기 저장소도 분리된다. |
+| [기기 시험](https://check.dayling-study.workers.dev/) | 서버에 지정한 외부 시험 계정 한 개 | `trial`과 일치하는 자료만 받는다. 지인 권한이나 명단 조회 권한은 부여하지 않는다. |
+| [지인용](https://beta.dayling-study.workers.dev/) | 현재 초대를 가진 이메일과 운영자 | `live`가 비어 있으면 지인 입장을 거절한다. 운영자는 개방 전에도 관리만 할 수 있다. |
+| [초대 관리](https://beta.dayling-study.workers.dev/#manage) | 지정한 운영자 | 지인을 등록·검색·회수·재초대한다. 다른 사람의 학습 기록은 열지 않는다. |
+
+두 주소의 로그인 화면은 공개된다. Cloudflare의 [Worker 우선 실행](https://developers.cloudflare.com/workers/static-assets/routing/worker-script/)을 켜고 [버전별 미리보기](https://developers.cloudflare.com/workers/configuration/previews/)를 끈다. Worker가 주소·허용 경로를 검사한다. 자료를 요청할 때마다 Supabase가 사용자·세션·초대·계정 종류·공개 상태를 다시 확인한다. 학습 파일의 식별자와 앱·자료 버전·등급·커밋이 모두 일치해야 한다. 서버가 거절하면 동기화도 중지한다.
+
+공개 자산 14개 중 서비스 워커 자체를 제외한 13개만 인증 전 캐시에 넣는다. 학습 파일은 허가가 확인된 후 기기·세션·버전에 연결한다. 정상 응답, 다운로드 및 파일 검증, 기기 저장이 끝나야 오프라인 이용을 안내한다. 로그인 화면의 오프라인 재실행과 인증 뒤 오프라인 학습을 구분한다.
+
+### 메일 연결
+
+1. 운영자가 [Brevo 발신자](https://app.brevo.com/senders/list)에서 본인 소유 주소의 [인증 상태](https://help.brevo.com/hc/en-us/articles/208836149-Create-a-new-sender-From-name-and-From-email)를 확인한다. 계정 가입과 휴대폰 인증만으로 메일 수신 성공을 기록하지 않는다.
+2. [Supabase의 함수 비밀값](https://supabase.com/docs/guides/functions/secrets)에 `BREVO_SENDER_EMAIL`과 `BREVO_API_KEY`를 저장한다. 발신 이메일과 [전용 API 키](https://help.brevo.com/hc/en-us/articles/40159485019794-Create-and-manage-your-API-keys)를 각각 사용한다. [권한](https://help.brevo.com/hc/en-us/articles/40158285046930-About-API-key-permissions)은 Restricted에서 Transactional email만 All로 둔다. 클라이언트, Git, 대화, 스크린샷, 점검 로그에 키나 코드를 넣지 않는다.
+3. `node scripts/check-beta-connection.mjs`로 메일을 보내지 않고 연결을 확인한다. `503 secrets incomplete`이면 설정 두 항목과 프로젝트 대상을 확인한다. `configured`는 함수와 권한 검사 준비를 뜻한다. 등록된 발신자의 실제 발송 가능 여부는 다음 단계에서 확인한다.
+4. 사용자가 지정한 Gmail로 시험판에서 한 번만 요청한다. 받은 코드 입력은 요청한 창에서 사용자가 직접 한다. 성공 여부·도착 시간·스팸함 여부와 서버의 처리 결과만 남긴다. 사용자가 자리를 비운 동안에는 발송하지 않는다. 에러가 나면 발송 단계, 공급자 상태 코드, 실패 횟수만 확인한다. 무료 계정의 발신 제한과 스팸함도 확인한다. 60초 이내 중복 요청이나 일괄 발송으로 확인하지 않는다.
+
+## 2. 같은 후보로 시험하기
+
+이미 만든 후보가 있으면 `pnpm run beta:status`부터 실행한다. 기존 결과는 `.local/candidate.json`이 가리키는 `.local/editions/<후보 식별자>/results`에 있다. 현재 Git HEAD가 문서 작성으로 바뀌어도 배포 대상 소스와 파일이 같으면 그 후보를 유지한다. 실제 코드·설정·자료를 변경했을 때만 새 후보를 만든다.
+
+```powershell
+pnpm run beta:build
+pnpm run beta:verify
+pnpm run beta:status
+```
+
+- `beta:build`는 검증 집계와 현재 소스를 대조한다. 정상 판정된 뜻과 예문, 문장, 필요한 과거 이력만 복원해 검사하고 전용 파일을 만든다. 모의 후보나 개발 빌드 `dist/`는 게시하지 않는다.
+- `beta:verify`는 자료 재검사, 단위·통합 시험, 개발판 빌드, 로컬 Cloudflare 실행 시험, 베타 브라우저 시험, 기존 PC·모바일 모사·모의 동기화 시험을 실행한다. 나눠 실행할 때는 `validation unit build gateway beta pc mobile cloud` 중 시험 이름을 인수로 준다. 가상 API와 임시 DB로 시험한 결과를 실제 수신·실기기 증거로 쓰지 않는다.
+- [로컬 Worker 시험](../scripts/check-beta-runtime.mjs)은 두 환경에서 실제 라우팅, 권한 거절 후 재확인, 허가 시 파일 해시, 메일 응답 형식과 리디렉션 거절을 검사한다. 권한 서버와 메일 서버는 127.0.0.1로 대체한다.
+- 후보 폴더의 자산이나 시험 로그가 변경되면 기록을 재사용하지 않는다. 시험이 진행 중일 때도 완료 수를 임의로 채우지 않는다. 필수 항목이 남아 있을 때 상태 명령의 비정상 종료는 의도한 개방 보류 동작이다.
+
+### 닫힌 상태로 주소 준비
+
+무료 주소와 계정, 현재 배포된 Worker 버전, 서버의 `trial`과 `live`를 먼저 확인한다. 아래 게시 명령은 **최초 개방 전**에만 이 순서로 사용한다. 같은 버전이 이미 올라가 있으면 주소 확인부터 실행한다. 다른 운영 버전이 있으면 먼저 유지할 자료와 복구 대상을 정한다.
+
+```powershell
+$edition = (Get-Content -Raw -Encoding utf8 .local/candidate.json | ConvertFrom-Json).path
+pnpm exec wrangler deploy --dry-run --config "$edition/check.jsonc"
+pnpm exec wrangler deploy --dry-run --config "$edition/beta.jsonc"
+pnpm exec wrangler deploy --config "$edition/check.jsonc"
+pnpm run beta:sites check
+pnpm exec wrangler deploy --config "$edition/beta.jsonc"
+pnpm run beta:sites beta
+node scripts/check-beta-browsers.mjs
+```
+
+[설정](https://developers.cloudflare.com/api/workers/legacy/scripts/script-and-version-settings/methods/get/)에서 채널, 허용 주소, 서버 대상, 공개 클라이언트 설정, 판본 목록, 자산 바인딩을 대조한다. 공개 파일 전체의 해시와 보안 헤더, 자료 직링크 7개와 로그인 전 API 2개의 차단을 주소별로 확인한다. 설정 원문은 로그에 보관하지 않는다. Worker의 하위 요청은 `redirect: 'manual'`로 처리하고 리디렉션 응답을 거절한다. 이 실행 환경에서 지원하지 않는 리디렉션 값은 권한 서버에 도달하기 전에 실패할 수 있다.
+
+## 3. 시험 계정과 실제 증거
+
+[첫 배포 명령](../scripts/beta-first-statement.mjs)은 SQL만 출력한다. 대상은 기존 영어 앱 Supabase 프로젝트 하나다. 후보와 DB 상태가 바뀌지 않았음을 확인하고 출력된 한 문장을 그 프로젝트에 적용한다. 성공하면 이벤트 한 행이 반환된다. 0행이면 상태가 달라졌으므로 현재 판본·명단·메일 한도·증거부터 다시 검사한다.
+
+| 단계 | 명령 | 결과 |
+|---|---|---|
+| 격리 시험 | `node scripts/beta-first-statement.mjs trial` | 자동 시험과 두 실제 HTTPS 검사가 모두 통과했을 때만 지정한 시험 계정용 `trial`과 운영자 보고서를 준비한다. 지인용 `live`는 비워 둔다. |
+| 판정 | `pnpm run beta:status` | 빠진 자동 검사·실제 서비스·실기기 확인을 나눠 출력한다. 미확인은 보류다. |
+| 첫 개방 | `node scripts/beta-first-statement.mjs publish` | 모든 항목이 통과했을 때만 발행문을 출력한다. 적용 시에도 시험판 일치, 실제 운영자 인증, 시험판 학습 기록 존재, 초대 및 발신 한도를 검사한다. |
+
+대상 후보에서 확인한 관찰 결과만 등록한다. 영수증에 이름·주소·인증번호·답안·메모·세션 값을 남기지 않는다. 실제 인수 시험 결과는 담당자가 확인한 범위에서만 기록하고, 미완료·재시험 대기는 해당 증거를 무효화한다. 체크박스나 자동 집계로 실제 통과 기록을 만들지 않는다.
+
+| 증거명 | 기록 전 확인할 내용 |
+|---|---|
+| `check-https`, `beta-https` | `pnpm run beta:sites`가 두 실제 주소를 재점검하고 생성한다. |
+| `external-mail` | 지정한 외부 메일 수신, 요청한 창의 1회 인증 성공, 실수신 시간과 받은편지함 분류 |
+| `invited-study` | 지정 계정이 시험판에서 학습을 시작하고 문제를 푼 뒤 재실행해 진도와 저장·전송을 확인한다. 정상 계정의 초대 관리 접근 차단도 확인한다. |
+| `two-device-sync` | 같은 계정의 PC·휴대폰으로 각각 오프라인에서 풀이 후 역순 연결, 재동기화, 미전송 0건과 최초 성적·오답·진도·메모의 누락 및 중복 여부 |
+| `operator` | 운영자 로그인, 실제 등록한 대상의 상태, 명단 관리와 권한 거절 확인. 중복·회수·재초대는 승인된 시험 대상에서만 추가로 확인한다. |
+| `free-tier` | 계정의 무료 사용 상태, 발송 가능 상태, 메일·요청·저장·전송량의 잔여 한도 확인 |
+| `iphone-browser`, `iphone-installed` | 실제 iPhone Safari와 홈 화면 설치판 각각의 기기·OS 및 아래 여섯 동작 |
+| `android-browser`, `android-installed` | 실제 Android Chrome과 홈 화면 설치판 각각의 기기·OS 및 아래 여섯 동작 |
+
+실기기에서는 로그인, 대표 학습, 듣기, 마이크 권한 거부 후 대체 학습, 화면 잠금 후 복귀, 기기 저장 완료 후 오프라인 재실행을 확인한다. 사용자가 지원할 수 없는 기기는 미확인으로 남긴다. 두 기기 시험은 동일한 시험 계정을 쓰고 로컬 개발 기록을 자동 이관하지 않는다.
+
+[판정 코드](../scripts/beta-eligibility.ts)는 결과 폴더의 같은 이름을 가진 원본과 JSON을 짝지어 검사한다. 자동 시험은 `.log`, 나머지는 `.txt`이다. JSON 필드는 `candidate`(후보 식별자), `at`(확인 시각 UTC), `passed`, `hash`(원본 바이트의 SHA-256)다. 자동 시험에는 `tests`를 추가한다. 실기기는 `model`, `os`, `browser`, `installed`, `signIn`, `study`, `listening`, `deniedMic`, `resume`, `offline`을 함께 기록한다. `installed`는 실제 실행 방식에 따라 달라진다. 다른 후보에서 확인한 기록은 복사하지 않는다.
+
+## 4. 실제 개방과 복구
+
+1. 사용자에게 받은 실제 참여자만 등록한다. 운영자가 직접 관리 화면에 입력한다. 지인에게 임의로 메일이나 카카오톡을 보내지 않는다.
+2. 재개 시 프로젝트의 활성 상태와 주소·메일·유료 전환 여부를 다시 확인한다. 기기와 서버 증거가 모두 확보되면 같은 후보에 대해 첫 개방을 진행한다. 추가 개방 승인을 요청하지 않는다. 자동 예약은 만들지 않는다.
+3. 적용 직후 실주소에서 초대 계정의 로그인, 대표 학습, 재실행과 양방향 저장, 비회원과 회수 계정의 자료 차단을 점검한다. 통과한 경우에만 적용 시각과 판본을 적고 운영자에게 공유 가능 상태를 알린다.
+4. 권한, 기록, 실행, 보안 이상이 있으면 `node scripts/beta-first-statement.mjs access`, `save`, `startup`, `security` 중 해당 사유 하나를 사용한다. 적용 시 현재 판본이 정확히 일치할 때만 지인용 학습을 닫고 이벤트를 기록한다. 재개방 전 차단 사유를 해결하고 해당 후보를 다시 검사한다. 첫 배포에는 되돌릴 정상판이 없으므로 미개방 상태로 복귀한다.
+5. 후속 업데이트에서 이전 정상판 복원이 필요하면 당시의 Worker, 자산 및 허용 판본 세트를 확인하고 서버가 가리키는 판본을 일치시킨다. 사용자 DB를 과거 백업으로 덮어쓰지 않는다. 보안 결함이 있는 버전으로 복귀하지 않는다. 업데이트 실패 시에는 직전 정상 파일과 풀이를 유지한다. 이미 받은 파일은 원격 삭제할 수 없으며 오프라인 학습은 마지막 권한 확인부터 168시간 미만만 허용된다.
+
+중간 배포는 보안·기록 유실·학습 장애·명백한 오답에 한정한다. 긴급 수정은 운영 중인 커밋과 동일한 등급 범위에서 시작한다. 원인·영향·대상·수정 전후 결과와 새 판본을 남긴다. 이후 일반 개발과 상위 검증은 사용자 재개 지시가 필요하다. B1~C2는 네 등급이 모두 검증된 뒤 일곱 등급을 다시 판정해 같은 주소로 함께 배포한다. 첫 배포 전용 명령은 후속 판본에 사용하지 않는다.
+
+## 5. 무료 운용 점검
+
+| 서비스 | 확인할 기준 | 이 앱의 초기 설정 |
+|---|---|---|
+| [Cloudflare Workers](https://developers.cloudflare.com/workers/platform/limits/) | 무료 요청 하루 100,000건, 정적 파일 하나당 최대 25 MiB | 두 주소에서 요청을 합산한다. 권한 확인을 거치는 파일 요청도 포함해 보수적으로 계산한다. |
+| [Supabase](https://supabase.com/docs/guides/platform/billing-on-supabase) | 무료 DB 500 MB/프로젝트, 외부 전송 월 5 GB, 함수 월 500,000회 | 학습 파일은 Cloudflare에서 내려받는다. 인증·권한·기록 전송은 별도로 센다. |
+| [Brevo](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan) | 무료 계정 하루 300건, 다른 용도와 한도 공유 | 앱에서는 최근 24시간 120건, 한 주소당 1시간 6건·60초 간격으로 제한한다. 실패한 발송 예약도 포함한다. |
+
+한도는 바뀔 수 있으므로 확장 전 공급사에서 다시 확인한다. 인원은 10명 이내로 시작한다. 무료 한도가 부족하면 `report.quotaBlocked`를 표시해 신규 초대와 개방을 보류하고 미전송 기록은 기기에 남긴다. 별도 결제, 도메인 구매나 유료 전환을 하지 않는다.
+
+오래 중단했다면 [Supabase 무료 프로젝트의 비활성 중지 조건](https://supabase.com/pricing)과 [Brevo의 키 만료·비활성 조건](https://help.brevo.com/hc/en-us/articles/40159485019794-Create-and-manage-your-API-keys)을 먼저 확인한다. 프로젝트가 중지된 경우 동일 프로젝트를 정상화한 후 재검사한다. 계정이나 키를 불필요하게 다시 만들지 않는다.

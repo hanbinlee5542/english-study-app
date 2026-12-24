@@ -1,4 +1,5 @@
 import {useLayoutEffect,useRef,useState} from 'react'
+import {silence} from '../voice'
 
 // Only the attempt's opaque id and scroll offsets belong in history. Do not
 // expose a sentence, answer or private vocabulary there or in the address.
@@ -42,18 +43,12 @@ export function useStudyBack(onExit:()=>void){
  },[onExit])
 }
 
-// Called by the visible close control as well as keyboard navigation.
-export function returnToFeedback(){
- const panel=document.querySelector<HTMLButtonElement>('.feedback .explanation>.expand[aria-expanded=true]')
- if(!panel)return false
- panel.click()
- return true
-}
+export type ExplanationPanel=ReturnType<typeof useExplanation>
 
 export function useExplanation(attempt?:string){
  const button=useRef<HTMLButtonElement>(null)
  const origin=useRef(entry(attempt))
- const [open,setOpen]=useState(()=>!attempt||!!origin.current)
+ const [open,setOpen]=useState(()=>!!origin.current)
 
  function toggle(){
   const area=button.current?.closest<HTMLElement>('.feedback')
@@ -102,14 +97,12 @@ export function useExplanation(attempt?:string){
   const control=button.current
   const area=control?.closest<HTMLElement>('.feedback')
   if(!area||!control||!origin.current)return
+  silence()
   control.focus({preventScroll:true})
   if(open){
-   const top=control.parentElement!.getBoundingClientRect().top
-   if(area.scrollHeight>area.clientHeight){
-    area.scrollTop+=top-area.getBoundingClientRect().top-6
-   }else if(area.getBoundingClientRect().bottom>innerHeight){
-    window.scrollBy(0,top-10)
-   }
+   area.scrollTop=0
+   if(getComputedStyle(area).overflowY==='visible'&&area.getBoundingClientRect().bottom>innerHeight)
+    window.scrollBy(0,control.getBoundingClientRect().top-10)
   }else{
    area.scrollTop=origin.current.top
    window.scrollTo(0,origin.current.page)

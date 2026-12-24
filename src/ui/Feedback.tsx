@@ -21,7 +21,7 @@ import { Picture } from './Picture'
 import { grammarFor } from '../content/grammar'
 import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
-import {useExplanation} from './useExplanation'
+import type {ExplanationPanel} from './useExplanation'
 import { SavedFolder } from './BookmarkFolder'
 
 function ReadingComparison({item}:{item:Item}){
@@ -131,8 +131,8 @@ function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup
 type ReaderView={index:number,open:boolean,token:string}
 export type ReadingPosition={token:string,lookup:string,scroll:number,variant?:ReaderView,sample?:ReaderView}
 type SentenceReader={view:ReaderView,change:(next:ReaderView)=>void,lookup:Lookup}
-export function Explanation({item,attempt,onInspect,position,preferred=0}:{item:Item,attempt?:string,preferred?:number,onInspect?:(other:Item,position:ReadingPosition)=>void,position?:ReadingPosition}){
- const {open,toggle,button}=useExplanation(attempt)
+export function Explanation({item,panel,onInspect,position,preferred=0}:{item:Item,panel?:ExplanationPanel,preferred?:number,onInspect?:(other:Item,position:ReadingPosition)=>void,position?:ReadingPosition}){
+ const open=panel?.open??true
  const bodyId=useId()
  const [selected,select]=useState(position?.token??'')
  const [variant,setVariant]=useState<ReaderView>(position?.variant??{index:preferred,open:false,token:''})
@@ -164,11 +164,25 @@ export function Explanation({item,attempt,onInspect,position,preferred=0}:{item:
  const grammar=open?grammarFor(item):undefined
  const chunked=!!item.chunks
  const otherSenses=item.senses?.filter(s=>s.ko!==item.ko)??[]
+ const chunks=chunked&&<div><strong>끊어 듣기</strong>{item.chunks?.map(([en,ko],i)=><div className="spread chunk" key={i}><span>{en}<small>{ko}</small></span><Listen phrase={en}/></div>)}</div>
+ const terms=<>
+   {found.length>0&&<DictionaryLinks links={found} lookup={lookup} selected={selected} select={select}/>}
+   {words.length>1&&<div><strong>단어별로 듣기</strong><div className="row word-listen">{[...new Set(words)].map(w=><span key={w}>{w}<Listen phrase={w} label={w+' 발음 듣기'}/></span>)}</div></div>}
+ </>
  return <div className="explanation">
-  {attempt&&<button ref={button} type="button" className="spread expand" aria-expanded={open} aria-controls={open?bodyId:undefined} onClick={toggle}>
+  {panel&&<button ref={panel.button} type="button" className="spread expand" aria-expanded={open} aria-controls={open?bodyId:undefined} onClick={panel.toggle}>
    <BookOpen size={18}/>{open?'해설 닫기':'자세한 해설'}<ChevronDown size={18}/>
   </button>}
-  {open&&<div id={bodyId} className="explain-body stack">
+  {open&&<div id={bodyId} className="explain-body stack" role={panel?'region':undefined} aria-label={panel?'상세 해설':undefined}>
+   {panel&&<>
+    <div className="reading-expression">
+     <div className="spread wrap"><strong lang="en">{item.en}</strong><div className="row"><Listen phrase={item.en} label="표현 다시 듣기"/><Save item={item}/></div></div>
+     <p>{item.ko}</p>
+     <SavedFolder item={item}/>
+    </div>
+    {chunks}
+    {terms}
+   </>}
    {item.ipa&&(pronunciationExample(item)?<ReadingComparison key={item.id+'|'+item.ko} item={item}/>:<p>{item.pos} · /{item.ipa}/</p>)}
    {(item.tip||grammar)&&<div>
     {item.tip&&<p><strong>{item.grammar||'학습 팁'}</strong>{item.tip}</p>}
@@ -206,7 +220,7 @@ export function Explanation({item,attempt,onInspect,position,preferred=0}:{item:
      </button>
     })}</div>
    </div>}
-   {chunked&&<div><strong>끊어 듣기</strong>{item.chunks?.map(([en,ko],i)=><div className="spread chunk" key={i}><span>{en}<small>{ko}</small></span><Listen phrase={en}/></div>)}</div>}
+   {!panel&&chunks}
    {item.literal&&<p><strong>직역</strong>{item.literal}</p>}
    {!!notes.length&&<div><strong>표현 풀어 읽기</strong>{notes.map(({short,long})=>{
     const translated=/[가-힣]/.test(long)
@@ -215,8 +229,7 @@ export function Explanation({item,attempt,onInspect,position,preferred=0}:{item:
      <Listen phrase={translated?short:long}/>
     </div>
    })}</div>}
-   {found.length>0&&<DictionaryLinks links={found} lookup={lookup} selected={selected} select={select}/>}
-   {words.length>1&&<div><strong>단어별로 듣기</strong><div className="row word-listen">{[...new Set(words)].map(w=><span key={w}>{w}<Listen phrase={w} label={w+' 발음 듣기'}/></span>)}</div></div>}
+   {!panel&&terms}
    {!item.tip&&!grammar&&!item.example&&!item.related&&!links&&!chunked&&words.length===1&&<p>이 표현을 저장하고 나만의 예문과 메모를 추가해 보세요.</p>}
   </div>}
  </div>
@@ -304,7 +317,7 @@ function SentenceExamples({item,examples,reader}:{item:Item,examples:([string]|D
  </section>
 }
 
-export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,region:RefObject<HTMLDivElement|null>,id:string}){
+export function Feedback({item,q,a,region,id,panel}:{panel:ExplanationPanel,item:Item,q:Question,a:Attempt,region:RefObject<HTMLDivElement|null>,id:string}){
  const {profile,update,bank,progress}=useApp()
  const track=progress.tracks.get(a.item+'|'+skillOf[a.type])
  const recommend=suggestEasy(track,a)
@@ -339,8 +352,8 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
  const concepts=q.type==='describe'?imageConcepts(item,a.answer):[]
  const matches=[...new Set(concepts.flatMap(c=>c.found?[c.found]:[]))]
  const change=(rating:Attempt['rating'])=>update(p=>adjust(p,a.id,rating))
- return <div ref={region} id={id} className="stack feedback" role="region" tabIndex={0} aria-label="채점 결과와 해설">
-  <div className={'result-label '+(personal||revealed?'compare':correct?'correct':'incorrect')} role="status">
+ return <div ref={region} id={id} className={'stack feedback'+(panel.open?' reading':'')} role="region" tabIndex={0} aria-label="채점 결과와 해설">
+  <div className={'result-label '+(panel.open?'visually-hidden ':'')+(personal||revealed?'compare':correct?'correct':'incorrect')} role="status">
    {personal||revealed?<Lightbulb/>:correct?<CircleCheck/>:<CircleX/>}
    {personal?ambiguousSpeech?'인식된 단어를 확인해 보세요':meaning?'뜻을 직접 비교해 보세요':typo?'철자 한 글자가 달라요':'예문과 비교해 보세요':revealed?'정답을 확인했어요':correct?a.hint?'힌트와 함께 맞혔어요!':'정답이에요!':phrase?'표현을 다시 살펴보세요':letter?'철자를 다시 살펴보세요':'한 번 더 연습해 봐요'}
   </div>
@@ -361,7 +374,7 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
      <div><dt>내 답</dt><dd lang="en">{typedAmount}</dd></div>
      <div><dt>정답</dt><dd lang="en">{expectedAmount}</dd></div>
    </dl>:semantic&&!personal&&<p className="sub">{semantic==='negative'?'부정 표현에 따라 뜻이 달라져요. 긍정과 부정을 확인해 보세요.':'숫자가 달라요. 수량과 시간을 확인해 보세요.'}</p>}
-   <SavedFolder item={item}/>
+   {!panel.open&&<SavedFolder item={item}/>}
    {q.type==='blank'&&<p className="accent">빈칸 · <span lang="en">{target}</span></p>}
    {q.type==='blank'&&options.length>1&&<p className="sub">다른 정답 · <span lang="en">{options.filter(answer=>answer!==target).join(' / ')}</span></p>}
    {q.type==='spelling'&&target!==item.en&&<p className="sub">{correct?'입력한 표기도 맞아요':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}
@@ -397,6 +410,6 @@ export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,re
      다음 복습 · {nextLabel(track.card.due)}
     </small>}
   </div>}
-  <Explanation key={a.id} attempt={a.id} item={item} preferred={Math.max(0,alternative)}/>
+  <Explanation key={a.id} panel={panel} item={item} preferred={Math.max(0,alternative)}/>
  </div>
 }

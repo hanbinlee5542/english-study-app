@@ -16,7 +16,7 @@ import {ExampleText,Feedback} from './Feedback'
 import {Speak} from './Speak'
 import {legacyScene} from '../content/scenes'
 import {Picture} from './Picture'
-import {returnToFeedback,useStudyBack} from './useExplanation'
+import {useExplanation,useStudyBack} from './useExplanation'
 import {watchAnswerViewport} from './answerViewport'
 
 function FeedbackScroll({region,id}:{region:RefObject<HTMLDivElement|null>,id:string}){
@@ -78,7 +78,6 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const [hintPanel,setHintPanel]=useState(false)
  const askToExit=useCallback(()=>{silence();setModal('exit')},[])
  useStudyBack(askToExit)
- const paused=()=>{if(!returnToFeedback())askToExit()}
  const options=useRef<HTMLDivElement>(null)
  const submitButton=useRef<HTMLButtonElement>(null)
  const touchPress=useRef(false)
@@ -96,6 +95,8 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const assessment=s.mode==='test'
  const a=s.submitted?p.attempts[s.submitted]:undefined
  const reviewing=!!a&&!assessment
+ const panel=useExplanation(reviewing?a.id:undefined)
+ const paused=()=>panel.open?panel.toggle():askToExit()
  useEffect(()=>{
   if(!reviewing&&textarea.current)return watchAnswerViewport(textarea.current)
  },[reviewing])
@@ -163,8 +164,8 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  }
  useEffect(()=>{
   if(!a&&!assessment&&(listening||visible&&prefs.playQuestion))play()
-  if(a&&!assessment&&prefs.playAnswer)play()
-  if(a||choice)submitButton.current?.focus({preventScroll:true})
+  if(a&&!assessment&&prefs.playAnswer&&!panel.open)play()
+  if((a||choice)&&!panel.open)submitButton.current?.focus({preventScroll:true})
   if(!a&&!choice&&matchMedia('(pointer:fine)').matches)textarea.current?.focus()
   return ()=>silence()
  },[a?.id])
@@ -198,7 +199,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const end=()=>{flushTime();update(v=>finish(v,s.id));setModal(null);go('result',s.id)}
  return <main className="study-shell">
    <header className="study-nav">
-    <button className="icon" onClick={event=>{event.currentTarget.focus({preventScroll:true});paused()}} aria-label="학습 나가기"><X/></button>
+    <button className="icon" onClick={event=>{event.currentTarget.focus({preventScroll:true});paused()}} aria-label={panel.open?'문제로 돌아가기':'학습 나가기'}><X/></button>
     <div className="progress-track" role="progressbar" aria-label="학습 진행도" aria-valuenow={Math.round((idx+Number(!!a&&!q.retry))/s.total*100)}><span style={{width:((idx+Number(!!a&&!q.retry))/s.total*100)+'%'}}/></div>
     <strong>{count}{s.mode!=='endless'&&<small> / {s.total}</small>}</strong>
     <button className="icon" onClick={()=>{silence();setModal('help')}} aria-label="단축키 도움말"><HelpCircle size={21}/></button>
@@ -210,7 +211,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}
      {reviewing&&<FeedbackScroll region={region} id={feedbackId}/>}
     </div>
-    {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId}/>:<>
+    {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId} panel={panel}/>:<>
      <h1>{q.type==='blank'&&q.gapLength?'빈칸에 들어갈 표현을 쓰세요':sample&&q.type==='dictate'?'들린 단어 하나를 쓰세요':taskPrompt[q.type]}</h1>
      {sample&&<div className="listening-range" role="group" aria-label="듣기 범위">
        <button type="button" aria-label="단어로 듣기" aria-pressed={!inExample} onClick={()=>{setInExample(false);play(1,false)}}>단어</button>

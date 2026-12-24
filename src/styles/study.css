@@ -86,7 +86,19 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
 .feedback .explanation>.expand[aria-expanded=true]{
  position:sticky;top:-6px;z-index:1;background:var(--paper);color:var(--strong)
 }
-.feedback:has(.explanation>.expand[aria-expanded=true]){scroll-padding-top:calc(1.6rem + 36px)}
+.feedback.reading{scroll-padding-top:calc(1.6rem + 36px)}
+.feedback.reading>.result-label{padding:0}
+.feedback.reading>:not(.explanation,.result-label){display:none}
+.feedback.reading>.explanation>.explain-body{margin-top:4px}
+.feedback.reading .reading-expression{border-bottom:1px solid var(--line);padding-bottom:14px}
+.feedback.reading .reading-expression strong{color:var(--text);font-size:1.2rem;line-height:1.5;margin-bottom:0}
+.reading-expression>.spread{gap:4px 12px}
+.reading-expression .row{gap:4px;margin-left:auto}
+.reading-expression p{margin-top:5px}
+@keyframes show-explanation{from{opacity:.6;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ .feedback.reading>.explanation>.explain-body{animation:show-explanation .2s ease-out}
+}
 .explain-body{margin-top:12px;padding:20px;border-radius:15px;background:var(--soft);font-size:.96rem}
 .explain-body strong{display:block;font-weight:680;color:var(--strong);font-size:.89rem;margin-bottom:4px}
 .explain-body .chips button{background:var(--paper)}
@@ -161,7 +173,7 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
  .exercise:has(>.feedback){width:100%;min-height:0;gap:16px;padding-block:22px;overflow:hidden}
  .exercise>.feedback{min-height:0;overflow:auto;overscroll-behavior-y:contain;margin:-6px -12px;padding:6px 12px;scrollbar-width:thin;scrollbar-color:var(--track) transparent;scroll-padding:10px}
  .exercise>.feedback>*{flex-shrink:0}
- .exercise>.feedback>.explanation:has(>.expand[aria-expanded=true]){min-height:100%}
+ .exercise>.feedback.reading>.explanation{min-height:100%}
  .feedback+.study-footer{padding-top:14px;flex-shrink:0}
  .feedback:focus-visible{outline-offset:-3px}
 }
@@ -180,6 +192,7 @@ kbd{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--s
    padding-bottom:calc(15px + env(safe-area-inset-bottom))
  }
  .study-shell .study-nav{flex-shrink:0}
+ .feedback.reading .reading-expression strong{font-size:1.25rem}
  .study-shell .exercise:not(.results){width:100%;margin-bottom:0;padding-block:18px;flex:1 0 auto}
  .study-shell .exercise:has(>.feedback){flex:1 1 auto}
  .study-shell .exercise>.text-action{margin:0 auto}

@@ -170,16 +170,26 @@ function DataSettings(){
  const [reset,setReset]=useState(false)
  const [error,setError]=useState('')
  const file=useRef<HTMLInputElement>(null)
+ const selection=useRef(0)
+ const [reading,setReading]=useState(false)
+ const [sourceName,setSourceName]=useState('')
  async function load(source:File){
+   if(reset||busy)return
+   const id=++selection.current
+   setSourceName(source.name)
+   setReading(true)
    setError('')
    setPending(null)
    setMerge(cloud.account)
    setSettings(false)
    try{
     if(source.size>100*1024*1024)throw new Error('size')
-    const content=verify(JSON.parse(await source.text()),items)
-    setPending(content)
-   }catch{setError('올바른 Dayling 백업이 아니거나 지원하지 않는 버전이에요. 현재 기록은 유지했어요.')}
+    const text=await source.text()
+    if(id!==selection.current)return
+    setPending(verify(JSON.parse(text),items))
+   }catch{
+    if(id===selection.current)setError('올바른 Dayling 백업이 아니거나 지원하지 않는 버전이에요. 현재 기록은 유지했어요.')
+   }finally{if(id===selection.current)setReading(false)}
  }
  const backup=()=>downloadFile(JSON.stringify(profile),'Dayling-backup-'+dateKey()+'.json')
  async function replace(value:Profile){
@@ -202,9 +212,10 @@ function DataSettings(){
    <LinkRow icon={<Download size={20}/>} heading="전체 기록 백업" note="개인 메모와 학습 진도를 포함한 JSON 파일" onClick={backup}/>
    <input type="file" aria-label="백업 파일" ref={file} accept=".json" hidden onChange={e=>{const selected=e.target.files?.[0];if(selected)void load(selected);e.target.value=''}}/>
    <LinkRow icon={<Upload size={20}/>} heading="백업 불러오기" onClick={()=>file.current?.click()}/>
+   {reading&&<p role="status" className="sub"><bdi>{sourceName}</bdi> 파일을 확인하고 있어요.</p>}
    {error&&!pending&&!reset&&<p role="alert" className="danger">{error}</p>}
    {!installed&&<LinkRow icon={<Download size={20}/>} heading="앱 설치 안내" onClick={()=>setOverlay({type:'install'})}/>}
-   {!cloud.account&&<LinkRow danger icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>{setError('');setReset(true)}}/>}
+   {!cloud.account&&<LinkRow danger icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>{selection.current++;setReading(false);setPending(null);setError('');setReset(true)}}/>}
    {cloud.account&&<p className="sub">로그아웃한 뒤 기기에 남아 있는 게스트 기록을 초기화할 수 있어요.</p>}
    <OfflineInfo installed={installed}/>
    <details className="notices"><summary>학습 자료와 오픈소스 안내</summary>
@@ -215,6 +226,7 @@ function DataSettings(){
    </details>
    {(pending||reset)&&<Dialog busy={busy} title={reset?'기기 기록을 지울까요?':cloud.account?'백업을 계정에 합칠까요?':'백업을 복원할까요?'} close={()=>{if(!busy){setPending(null);setReset(false)}}}>
     <div className="stack">
+     {pending&&<p className="sub">선택한 파일 · <bdi>{sourceName}</bdi></p>}
      {pending&&<strong>풀이 기록 {Object.keys(pending.attempts).length}개 · 저장한 표현 {Object.values(pending.meta).filter(m=>m.saved).length}개</strong>}
      {pending&&!cloud.account&&<Toggle label="현재 학습 기록과 합치기" checked={merge} onChange={setMerge}/>}
      {pending&&merge?<><p>지금까지 푼 문제는 유지하고 같은 풀이 기록은 한 번만 반영해요. 다른 내용의 메모는 사본으로 보관해요.</p>

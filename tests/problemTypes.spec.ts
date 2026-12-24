@@ -166,3 +166,95 @@ test('P11, U09 — mobile flow never grades an unavailable picture and can save 
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
  await expect.poll(async()=>Object.values((await guest(page)).attempts)).toMatchObject([{type:'write',result:'correct'}])
 })
+for(const type of ['repeat','speak'] as const)test('U05, P09, P10, V06 — mobile flow can retry after permission denial, capture errors and an interruption in '+type,async({page})=>{
+ await page.setViewportSize({width:390,height:760})
+ await seed(page,type)
+ await page.evaluate(()=>{
+  type Fake={
+   onerror?:(event:{error:string})=>void
+   onresult?:(event:{results:{transcript:string}[][]})=>void
+   onend?:()=>void
+   start():void
+  }
+  const w=window as unknown as {SpeechRecognition:{prototype:Fake},late?:()=>void}
+  let count=0
+  w.SpeechRecognition.prototype.start=function(){
+   count++
+   document.body.dataset.starts=String(count)
+   if(count===1)throw new DOMException('Permission denied','NotAllowedError')
+   const code=['','not-allowed','no-speech','audio-capture','network','service-not-allowed'][count-1]
+   if(code){this.onerror?.({error:code});return}
+   if(count===7){
+    const callback=this.onresult
+    w.late=()=>callback?.({results:[[{transcript:'This recording was cancelled.'}]]})
+    return
+   }
+   if(count===8)return
+   this.onresult?.({results:[[{transcript:'I like coffee.'}]]})
+   this.onend?.()
+  }
+ })
+ const exercise=page.locator('.exercise')
+ const mic=button(page,'말하기 시작')
+ const prompt=page.locator('.speech p')
+ const check=button(page,'확인')
+ const messages=['마이크 접근이 꺼져','마이크 접근이 꺼져','말소리를 듣지 못했어요','마이크를 사용할 수 없어요','음성 인식 서비스에 연결하지 못했어요','영어 음성 인식을 사용할 수 없어요']
+ for(const [index,message] of messages.entries()){
+  await mic.click()
+  if(index===0)await button(page,'동의하고 말하기').click()
+  await expect(prompt).toContainText(message)
+  await expect(check).toBeDisabled()
+  await expect(mic).toBeEnabled()
+  if(type==='speak')await expect(exercise).not.toContainText(sentence.en)
+  expect(Object.keys((await guest(page)).attempts)).toHaveLength(0)
+ }
+ await mic.click()
+ await expect(button(page,'말하기 중지')).toBeVisible()
+ await page.evaluate(()=>{
+  window.dispatchEvent(new Event('pagehide'))
+  window.dispatchEvent(new Event('pageshow'))
+  ;(window as unknown as {late:()=>void}).late()
+ })
+ await expect(prompt).toContainText('음성 인식을 중단했어요')
+ await expect(page.locator('body')).toHaveAttribute('data-starts','7')
+ await expect(check).toBeDisabled()
+ await mic.click()
+ await expect(prompt).toContainText('듣고 있어요')
+ await button(page,'말하기 중지').click()
+ await expect(prompt).toContainText('말소리를 듣지 못했어요')
+ await mic.click()
+ await expect(prompt).toHaveText(sentence.en)
+ await expect(exercise).not.toContainText('This recording was cancelled.')
+ await check.click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect.poll(async()=>Object.values((await guest(page)).attempts)).toMatchObject([{type,result:'correct',answer:sentence.en}])
+})
+
+test('U05, P08, V06 — mobile flow cannot score an unheard choice, and can switch after playback fails',async({page})=>{
+ const id=await seed(page,'listen',sentence,'choice')
+ const answer=page.locator('.choices button').filter({hasText:sentence.ko})
+ await answer.click()
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await page.evaluate(()=>{
+  window.speechSynthesis.speak=u=>u.onerror?.({} as SpeechSynthesisErrorEvent)
+ })
+ await button(page,'다음').click()
+ await expect(page.getByText(/음성을 재생하지 못했어요/)).toBeVisible()
+ await expect(page.locator('.exercise')).not.toContainText(sentence.en)
+ await answer.click()
+ await expect(button(page,'확인')).toBeDisabled()
+ await button(page,'느리게 듣기').click()
+ await expect(page.getByText(/음성을 재생하지 못했어요/)).toBeVisible()
+ await expect(button(page,'힌트 보기')).toHaveCount(0)
+ expect(Object.keys((await guest(page)).attempts)).toHaveLength(1)
+ await button(page,'입력 문제로 바꾸기').click()
+ await expect(page.locator('.badges')).toContainText('대체 문제')
+ await expect(button(page,'확인')).toBeDisabled()
+ await expect(page.locator('.exercise')).toContainText(sentence.en)
+ await answer.click()
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect.poll(async()=>Object.values((await guest(page)).attempts).map(a=>a.type)).toEqual(['choice','choice'])
+ expect((await guest(page)).sessions[id].queue[1].backup).toBe('listen')
+})

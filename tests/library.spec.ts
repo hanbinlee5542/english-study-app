@@ -875,3 +875,53 @@ test('S08, U10 — mobile flow cancels a file share and still accepts a valid ba
  await page.locator('.entry-main').first().click()
  await expect(page.getByText('비공개 기록',{exact:true})).toBeVisible()
 })
+test('S08, U10 — mobile flow confirms the last chosen backup even if an earlier file finishes reading later',async({page})=>{
+ await page.setViewportSize({width:320,height:690})
+ await page.addInitScript(()=>{
+  const read=File.prototype.text
+  File.prototype.text=async function(){
+   const value=await read.call(this)
+   if(this.name.startsWith('slow')){
+    await new Promise<void>(resolve=>{
+     document.body.dataset.reading=this.name
+     window.addEventListener('release-file',()=>resolve(),{once:true})
+    })
+    delete document.body.dataset.reading
+   }
+   return value
+  }
+ })
+ await page.goto('/#settings/data')
+ const input=page.getByLabel('백업 파일')
+ const choose=async(name:string,label:string)=>{
+  const profile=initialProfile()
+  profile.prefs.name=label
+  await input.setInputFiles({name,mimeType:'application/json',buffer:Buffer.from(JSON.stringify(profile))})
+ }
+ const release=async()=>{
+  await page.evaluate(()=>window.dispatchEvent(new Event('release-file')))
+  await expect(page.locator('body')).not.toHaveAttribute('data-reading',/slow/)
+ }
+ const restore=page.getByRole('dialog',{name:'백업을 복원할까요?'})
+ await choose('slow-1.json','이전 파일')
+ await expect(page.locator('body')).toHaveAttribute('data-reading','slow-1.json')
+ await choose('last-2.json','마지막 파일')
+ await expect(restore).toBeVisible()
+ await release()
+ await expect(restore).toContainText('last-2.json')
+ await expect(restore).not.toContainText('slow-1.json')
+ await restore.getByRole('button',{name:'복원하기'}).click()
+ await expect(page.getByRole('heading',{name:'오늘의 학습'})).toBeVisible()
+ expect((await guest(page)).prefs.name).toBe('마지막 파일')
+ await button(page,'설정').click()
+ await choose('slow-3.json','초기화 중 선택 취소')
+ await expect(page.locator('body')).toHaveAttribute('data-reading','slow-3.json')
+ await button(page,'기기 기록 초기화').click()
+ const reset=page.getByRole('dialog',{name:'기기 기록을 지울까요?'})
+ await expect(reset).toBeVisible()
+ await release()
+ await expect(reset).not.toContainText('풀이 기록')
+ await reset.getByRole('button',{name:'취소'}).click()
+ await expect(page.getByRole('dialog')).toHaveCount(0)
+ expect((await guest(page)).prefs.name).toBe('마지막 파일')
+})

@@ -18,9 +18,9 @@
 
 설정 화면은 활성 서비스 워커에 목록 확인을 요청하고 저장된 경로와 비교한다. [등록된 워커의 준비](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerContainer/ready) 후에도 [현재 탭을 담당하는 워커](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerContainer/controller)가 아직 없을 수 있다. 이때는 인터넷 연결을 유지하라고 안내한다. 현재 탭에 연결된 워커가 저장 목록을 직접 확인하고 빠진 자료가 없다고 응답해야 준비 완료로 표시한다. 첫 설치 도중 다른 화면으로 이동해서 연결을 놓치면, 이 창의 스크립트가 해당 버전에 포함된 경우에 한해 [클라이언트 연결](https://developer.mozilla.org/en-US/docs/Web/API/Clients/claim)을 한 번 더 요청한다.
 
-새 서비스 워커가 [활성화를 기다리는 상태](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerRegistration/waiting)면 다음 실행 안내를 표시한다. 이전 버전 파일 정리는 새 버전 활성화 시 해당 앱의 캐시에서만 진행한다.
+새 서비스 워커가 [활성화를 기다리는 상태](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerRegistration/waiting)이고 현재 화면과 다른 버전이면 다음 실행 안내를 표시한다. 빠르게 다시 열었을 때 이전 워커가 남아 있으면 [같은 앱을 연 다른 창](https://developer.mozilla.org/en-US/docs/Web/API/Clients/matchAll)과 새 자료 목록을 확인한다. 기존 창이 없고 자료가 전부 준비된 경우에만 새 첫 화면과 그 버전의 파일을 함께 읽는다. 풀이 중인 창을 새로고침하지 않는다. 새 워커가 활성화된 뒤 해당 앱의 이전 캐시를 정리한다.
 
-`pnpm run e2e tests/journey.spec.ts`는 별도의 Chrome 테스트 프로필에서 설치와 오프라인 재개, 누락 자료 감지와 복구를 확인한다. 휴대폰의 브라우저별 저장 공간 회수와 잠금 동작은 실제 기기에서도 확인해야 한다.
+`pnpm run e2e tests/journey.spec.ts tests/update.spec.ts`는 별도의 Chrome 테스트 프로필에서 설치와 오프라인 재개, 누락 자료 감지와 복구를 확인한다. 휴대폰의 브라우저별 저장 공간 회수와 잠금 동작은 실제 기기에서도 확인해야 한다.
 
 ## 새로고침 직전의 입력
 

@@ -19,6 +19,31 @@ function release(r:Recognition,stop=false){
  if(stop)try{r.abort()}catch{/* The browser may already have stopped this recording. */}
 }
 
+function recognitionError(code:string){
+ switch(code){
+  case 'not-allowed':
+  case 'NotAllowedError':
+  case 'SecurityError':
+   return '마이크 접근이 꺼져 있어요. 기기 권한을 확인하거나 입력 문제로 바꿔 주세요.'
+  case 'service-not-allowed':
+  case 'language-not-supported':
+   return '이 환경에서는 영어 음성 인식을 사용할 수 없어요. 입력 문제로 바꿀 수 있어요.'
+  case 'audio-capture':
+  case 'NotFoundError':
+  case 'NotReadableError':
+   return '마이크를 사용할 수 없어요. 연결 상태와 다른 앱의 마이크 사용을 확인해 주세요.'
+  case 'network':
+   return '음성 인식 서비스에 연결하지 못했어요. 연결을 확인하고 다시 시도해 주세요.'
+  case 'no-speech':
+   return '말소리를 듣지 못했어요. 다시 시도해 주세요.'
+  case 'aborted':
+  case 'AbortError':
+   return '음성 인식을 중단했어요. 다시 말하거나 입력 문제로 바꿀 수 있어요.'
+  default:
+   return '소리를 인식하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.'
+ }
+}
+
 export function Speak({answer,record,fallback,paused}:{answer:string,record:(value:string)=>void,fallback:()=>void,paused:boolean}){
  const ref=useRef<Recognition|null>(null)
  const [error,setError]=useState(!Recognizer?'이 브라우저에서는 음성 인식을 지원하지 않아요.':'')
@@ -34,7 +59,7 @@ export function Speak({answer,record,fallback,paused}:{answer:string,record:(val
   if(!ref.current)return
   abort()
   setListening(false)
-  setError('음성 인식을 중단했어요. 다시 말하거나 입력 문제로 바꿀 수 있어요.')
+  setError(recognitionError('aborted'))
  }
  useEffect(()=>{
   if(paused)interrupt()
@@ -80,7 +105,7 @@ export function Speak({answer,record,fallback,paused}:{answer:string,record:(val
      clearTimeout(timeout.current)
      ref.current=null
      release(r,true)
-     setError(e.error==='not-allowed'?'마이크 접근이 꺼져 있어요. 기기 권한을 확인하거나 입력 문제로 바꿔 주세요.':'소리를 인식하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.')
+     setError(recognitionError(e.error))
      setListening(false)
     }
     r.onend=()=>{
@@ -89,14 +114,18 @@ export function Speak({answer,record,fallback,paused}:{answer:string,record:(val
      release(r)
      clearTimeout(timeout.current)
      setListening(false)
-     if(!captured)setError('말소리를 듣지 못했어요. 다시 시도해 주세요.')
+     if(!captured)setError(recognitionError('no-speech'))
     }
     record('')
     setError('')
     setListening(true)
     timeout.current=window.setTimeout(interrupt,60000)
     r.start()
-  }catch{abort();setListening(false);setError('마이크를 시작하지 못했어요.')}
+  }catch(error){
+   abort()
+   setListening(false)
+   setError(error instanceof DOMException?recognitionError(error.name):'마이크를 시작하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.')
+  }
  }
  return <div className="stack speech">
    {Recognizer&&<button className={'speak'+(listening?' listening':'')} onClick={listen} aria-label={listening?'말하기 중지':'말하기 시작'}>{listening?<Square fill="currentColor"/>:<Mic size={30}/>}</button>}

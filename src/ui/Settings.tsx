@@ -1,4 +1,4 @@
-import { useEffect, useRef,useState } from 'react'
+import { useEffect, useLayoutEffect, useRef,useState } from 'react'
 import { Bell,Check, ChevronRight,Database, Download, GraduationCap, Headphones, Laptop, Moon, Palette, Sun, Timer, Trash2, Upload, UserRound, Volume2 } from 'lucide-react'
 import { useApp } from '../app'
 import {dateKey, initialProfile,grades,type Profile} from '../domain/model'
@@ -14,7 +14,7 @@ import '../styles/settings.css'
 function Appearance(){
  const {profile:{prefs},changePrefs}=useApp()
  return <section className="paper pad stack">
-  <h2><Palette/>화면</h2>
+  <h2 tabIndex={-1} id="setting-screen"><Palette/>화면</h2>
   <div className="theme-picker">{([['light','라이트',Sun],['dark','다크',Moon],['system','기기 설정',Laptop]] as const).map(([v,label,Icon])=>
    <button key={v} aria-pressed={prefs.theme===v} onClick={()=>changePrefs({theme:v})}><Icon size={21}/>{label}</button>)}</div>
  </section>
@@ -55,7 +55,7 @@ function Schedule(){
   permission==='default'&&prefs.reminder?'이 기기에서도 알림을 받으려면 권한이 필요해요.':
   '앱이 열려 있을 때만 기기 알림을 보내요.'
  return <section className="paper pad stack">
-  <h2><Timer/>학습</h2>
+  <h2 tabIndex={-1} id="setting-study"><Timer/>학습</h2>
   <button className="spread pref-row" onClick={()=>setOverlay({type:'goal'})}>하루 학습 목표 <span>{prefs.goal}분<ChevronRight size={16}/></span></button>
   <button className="spread pref-row" onClick={()=>setOverlay({type:'diagnosis'})}>어휘 실력 진단 <span>{prefs.assessed!==null?grades[prefs.assessed]:'진단 전'}<GraduationCap size={19}/></span></button>
   <Toggle label="엄격하게 채점" checked={prefs.strict} note="입력 문제에서 대소문자와 구두점까지 확인해요." onChange={strict=>changePrefs({strict})}/>
@@ -86,7 +86,7 @@ function Sound(){
    return ()=>window.speechSynthesis?.removeEventListener('voiceschanged',update)
  },[])
  return <section className="paper pad stack">
-   <h2><Headphones/>음성</h2>
+   <h2 tabIndex={-1} id="setting-sound"><Headphones/>음성</h2>
    {list.length>1?<label>미국식 영어 음성<select value={option} onChange={e=>{
      silence()
      setError('')
@@ -114,7 +114,7 @@ function Account(){
  const [name,setName]=useState(prefs.name)
  useEffect(()=>setName(prefs.name),[prefs.name])
  return <section id="account" className="paper pad stack">
-  <h2><UserRound/>내 정보</h2>
+  <h2 tabIndex={-1} id="setting-account"><UserRound/>내 정보</h2>
   <form className="stack tight" onSubmit={e=>{e.preventDefault();changePrefs({name:name.trim()})}}>
    <label>표시 이름<input value={name} maxLength={24} placeholder="게스트" onChange={e=>setName(e.target.value)}/></label>
    {prefs.name!==name.trim()&&<button className="secondary">이름 저장</button>}
@@ -181,13 +181,13 @@ function DataSettings(){
    go('home')
  }
  return <section className="paper pad">
-   <h2><Database/>기기와 데이터</h2>
+   <h2 tabIndex={-1} id="setting-data"><Database/>기기와 데이터</h2>
    <LinkRow icon={<Download size={20}/>} heading="전체 기록 백업" note="개인 메모와 학습 진도를 포함한 JSON 파일" onClick={backup}/>
    <input type="file" aria-label="백업 파일" ref={file} accept=".json" hidden onChange={e=>{const selected=e.target.files?.[0];if(selected)void load(selected);e.target.value=''}}/>
    <LinkRow icon={<Upload size={20}/>} heading="백업 불러오기" onClick={()=>file.current?.click()}/>
    {error&&!pending&&!reset&&<p role="alert" className="danger">{error}</p>}
    <LinkRow icon={<Download size={20}/>} heading="앱 설치 안내" onClick={()=>setOverlay({type:'install'})}/>
-   {!cloud.account&&<LinkRow icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>{setError('');setReset(true)}}/>}
+   {!cloud.account&&<LinkRow danger icon={<Trash2 size={20}/>} heading="기기 기록 초기화" onClick={()=>{setError('');setReset(true)}}/>}
    {cloud.account&&<p className="sub">로그아웃한 뒤 기기에 남아 있는 게스트 기록을 초기화할 수 있어요.</p>}
    <OfflineInfo/>
    <details className="notices"><summary>학습 자료와 오픈소스 안내</summary>
@@ -211,9 +211,72 @@ function DataSettings(){
    </Dialog>}
  </section>
 }
+const links=[
+ ['account','계정','계정과 동기화'],
+ ['study','학습','학습 목표와 알림'],
+ ['screen','화면','화면 테마'],
+ ['sound','음성','음성 설정'],
+ ['data','백업','백업과 기기 데이터']
+] as const
+
+function jumpTo(id:string){
+ if(!links.some(([name])=>name===id)||document.querySelector('dialog[open]'))return
+ const title=document.getElementById('setting-'+id)
+ title?.focus({preventScroll:true})
+ title?.closest('section')?.scrollIntoView({block:'start'})
+}
+
+function SettingsIndex(){
+ const {route}=useApp()
+ const menu=useRef<HTMLDivElement>(null)
+ const [current,setCurrent]=useState<string>('account')
+ useLayoutEffect(()=>{
+  const index=menu.current!
+  const sections=links.map(([key])=>[key,document.getElementById('setting-'+key)!.closest('section')!] as const)
+  let frame=0
+  function highlight(){
+   frame=0
+   if(!index.offsetHeight)return
+   const nearEnd=window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-2
+   const top=index.getBoundingClientRect().bottom+24
+   const active=nearEnd?sections.at(-1):sections.findLast(([,section])=>section.getBoundingClientRect().top<=top)
+   setCurrent(active?.[0]??'account')
+  }
+  function queue(){if(!frame)frame=requestAnimationFrame(highlight)}
+  const observer=new ResizeObserver(()=>{
+   const sticky=getComputedStyle(index).position==='sticky'
+   index.parentElement!.style.setProperty('--settings-top',(sticky?index.offsetHeight+10:10)+'px')
+   queue()
+  })
+  observer.observe(index)
+  for(const [,section] of sections)observer.observe(section)
+  window.addEventListener('scroll',queue,{passive:true})
+  window.addEventListener('resize',queue)
+  return ()=>{
+   observer.disconnect()
+   cancelAnimationFrame(frame)
+   window.removeEventListener('scroll',queue)
+   window.removeEventListener('resize',queue)
+  }
+ },[])
+ useLayoutEffect(()=>{
+  if(!route.id)return
+  const frame=requestAnimationFrame(()=>jumpTo(route.id))
+  return ()=>cancelAnimationFrame(frame)
+ },[route.id])
+ return <div className="settings-index" role="navigation" aria-label="설정 바로가기" ref={menu}>
+  {links.map(([id,text,label])=><a key={id} aria-label={label} href={'#settings/'+id}
+    aria-current={current===id?'location':undefined}
+    onClick={e=>{if(route.id===id&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();jumpTo(id)}}}>{text}</a>)}
+ </div>
+}
+
 export function SettingsPage(){
- return <div className="settings-layout">
-  <div className="stack"><Account/><Schedule/><Appearance/></div>
-  <div className="stack"><Sound/><DataSettings/></div>
+ return <div className="settings-content">
+  <SettingsIndex/>
+  <div className="settings-layout">
+   <div className="stack"><Account/><Schedule/><Appearance/></div>
+   <div className="stack"><Sound/><DataSettings/></div>
+  </div>
  </div>
 }

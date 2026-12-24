@@ -39,8 +39,8 @@ export function Save({item}:{item:Item}){
  const label=saved?'단어장에서 빼기':meta?.saved?'이 뜻으로 저장':'단어장에 저장'
  return <button type="button" className={'icon save'+(saved?' saved':'')} title={label} aria-label={label} aria-pressed={saved} onClick={()=>toggleSave(item)}><Bookmark size={21} fill={saved?'currentColor':'none'}/></button>
 }
-export function LinkRow({icon,heading,note,onClick}:{icon:ReactNode,heading:string,note?:string,onClick:()=>void}){
- return <button className="link-row" onClick={onClick}>{icon}<span><strong>{heading}</strong>{note&&<small>{note}</small>}</span><ChevronRight size={18}/></button>
+export function LinkRow({icon,heading,note,onClick,danger=false}:{icon:ReactNode,heading:string,note?:string,onClick:()=>void,danger?:boolean}){
+ return <button className={'link-row'+(danger?' danger':'')} onClick={onClick}>{icon}<span><strong>{heading}</strong>{note&&<small>{note}</small>}</span><ChevronRight size={18}/></button>
 }
 export function Empty({icon,title,note,children}:{icon:ReactNode,title:string,note:string,children?:ReactNode}){
  return <div className="empty"><span>{icon}</span><h3>{title}</h3><p>{note}</p>{children}</div>

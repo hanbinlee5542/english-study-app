@@ -1,15 +1,20 @@
-import {useEffect,useMemo,useRef,useState} from 'react'
+import {lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react'
 import {ArrowUp,Check,ChevronDown,GraduationCap,Play,SlidersHorizontal, Sparkles, ChevronRight,Infinity as InfinityIcon} from 'lucide-react'
 import {useApp} from '../app'
 import {subtopics} from '../content/subtopics'
+import '../content/forms'
+import {savedItem} from '../domain/senses'
+import {searchText} from '../domain/search'
 import {grades,gradeLabels,levels,taskLabel,taskTypes,type Config,type Task,topics,initialConfig} from '../domain/model'
 import {exampleForSet} from '../domain/selection'
 import {filterItems,plan,recommendedTypes,typesForLevel,useable} from '../domain/plan'
 import {suggestChanges,type Suggestion} from '../domain/suggestions'
 import { Toggle } from './primitives'
 import {useBarHeight} from './barHeight'
+const ImportDialog=lazy(()=>import('./Import').then(m=>({default:m.ImportDialog})))
+
 export function Learn(){
- const {profile:p,bank,progress,changePrefs,start,setOverlay,route,active,go}=useApp()
+ const {profile:p,bank,items,progress,changePrefs,start,setOverlay,route,active,go}=useApp()
  const actions=useBarHeight<HTMLDivElement>('--actions-height')
  const c=p.prefs.config
  const levelsTitle=useRef<HTMLHeadingElement>(null)
@@ -27,16 +32,36 @@ export function Learn(){
  const [ownSize,setOwnSize]=useState(![5,10,20,0].includes(c.size))
  const [sizeValue,setSize]=useState(String(c.size||10))
  const [undo,setUndo]=useState<{change:Partial<Config>,expected:string,label:string}>()
+ const [adding,setAdding]=useState('')
+ const [added,setAdded]=useState<{id:string,query:string}>()
+ const resultSummary=useRef<HTMLElement>(null)
  const change=(fields:Partial<Config>)=>{
   setUndo(undefined)
   changePrefs({config:{...c,...fields}})
  }
  function apply(suggestion:Suggestion){
    const config={...c,...suggestion.change}
+   if(!config.query.trim())delete config.queryExact
    setUndo({change:c,expected:JSON.stringify(config),label:suggestion.label})
    changePrefs({config})
  }
- const pool=useMemo(()=>filterItems(bank,c),[bank,c])
+ const query=searchText(c.query)
+ const results=useMemo(()=>{
+  const all=filterItems(bank,c.queryExact?{...c,queryExact:false}:c)
+  if(!query)return {pool:all,count:all.length,exact:0}
+  const exact=filterItems(all,{...c,queryExact:true})
+  return {pool:c.queryExact?exact:all,count:all.length,exact:exact.length}
+ },[bank,c,query])
+ const pool=results.pool
+ const existing=useMemo(()=>{
+  if(!query||pool.length)return
+  const id=added?.query===query?added.id:Object.keys(p.meta).find(id=>{
+   const item=items.get(id)
+   return p.meta[id].saved&&item&&searchText(item.en)===query
+  })
+  const item=id&&items.get(id)
+  if(item&&p.meta[item.id]?.saved)return savedItem(item,p.meta[item.id])
+ },[query,pool,added,items,p.meta])
  const estimate=p.prefs.assessed??1
  const preview=useMemo(()=>plan({pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:c.grade??estimate,scope:c}),[pool,progress,p.meta,c,estimate])
  const count=preview.rows.length
@@ -121,7 +146,27 @@ export function Learn(){
       {choices.map(({key,label,count})=><option key={key} value={key} disabled={!count&&key!==parent&&key!==c.topic}>{label} · {count}개</option>)}
      </select><ChevronDown size={16} aria-hidden="true"/></span>
     </label>}
-    <input value={c.query} type="search" onChange={e=>change({query:e.target.value})} aria-label="주제 직접 입력" placeholder="주제나 단어로 검색해 보세요" maxLength={80}/>
+    <div className="stack tight">
+     <input value={c.query} type="search" onChange={e=>{
+      const query=e.target.value
+      setAdded(undefined)
+      change(query.trim()?{query}:{query,queryExact:false})
+     }} aria-label="주제 직접 입력" placeholder="주제나 단어로 검색해 보세요" maxLength={80}/>
+     {!!query&&<div className="study-matches">
+      <small ref={resultSummary} tabIndex={-1} aria-live="polite">검색 결과 {pool.length.toLocaleString('ko-KR')}개</small>
+      {(c.queryExact||results.exact>0&&results.exact<results.count)&&<button type="button" className="text-action" aria-pressed={!!c.queryExact} onClick={()=>change({queryExact:!c.queryExact})}>
+       {c.queryExact&&<Check size={16}/>}정확히 일치{!c.queryExact&&' · '+results.exact+'개'}
+      </button>}
+      {!pool.length&&existing&&<button type="button" className="text-action accent" onClick={()=>setOverlay({type:'detail',item:existing})}>저장한 표현 보기</button>}
+      {!pool.length&&!existing&&<button type="button" className="text-action accent" aria-haspopup="dialog" onClick={e=>{e.currentTarget.focus({preventScroll:true});setAdding(c.query.trim())}}>단어장에 직접 추가</button>}
+     </div>}
+    </div>
+    {adding&&<Suspense fallback={<small role="status">입력 화면을 열고 있어요.</small>}>
+     <ImportDialog initialQuery={adding} close={()=>setAdding('')} onAdded={ids=>{
+      if(ids.length===1)setAdded({id:ids[0],query:searchText(adding)})
+      requestAnimationFrame(()=>resultSummary.current?.focus({preventScroll:true}))
+     }}/>
+    </Suspense>}
    </section>
   </div>
   <aside className="stack panel-side">

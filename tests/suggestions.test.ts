@@ -60,3 +60,12 @@ it('L03 preview stays within the pool, outside the queued answers and away from 
  expect(exampleForSet([target,variant,personal,near,far],[{item:target}],5)).toBe(far)
  expect(exampleForSet([target,variant,personal,near,far],[{item:target}],2)).toBe(near)
 })
+it('L04 can broaden only the match while keeping the query, grade and topic',()=>{
+ const config={...c,queryExact:true}
+ const pool=items(3)
+ expect(filterItems(pool,config)).toHaveLength(0)
+ const [suggestion]=suggestChanges(pool,config,0)
+ expect(suggestion).toEqual({label:'예문까지 검색',change:{queryExact:false},count:3})
+ expect(filterItems(pool,{...config,...suggestion.change})).toEqual(pool)
+ expect(config.query).toBe('bag')
+})

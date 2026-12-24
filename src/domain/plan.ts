@@ -6,6 +6,7 @@ import {forTopic,inSense,matchingSenses,nextSense,senseSnapshot,type SenseScope}
 import {recordedSense} from './legacySenses'
 import {chooseBlank} from './blank'
 import { asWords } from './normalize'
+import {searchText} from './search'
 
 export function shuffle<T>(input:T[]){
  const out=input.slice()
@@ -27,7 +28,7 @@ export const useable=(item:Item,type:Task)=>{
  }
 }
 export function filterItems(items:Item[],config:Config){
- const search=config.query.trim().toLowerCase()
+ const search=searchText(config.query)
  const pool:Item[]=[]
  for(const item of items){
   if(item.level!==config.level)continue
@@ -70,7 +71,7 @@ function rotation(types:Task[],prior:Question[],scheduled:Task[]){
 export function plan({pool,types,size,ratio,progress,meta,grade,recommended=false,now=Date.now(),scope,prior=[]}:Options):StudyPlan{
  const source=new Map<string,Item>()
  const allowed=new Map<string,Set<string>>()
- const query=scope?.query.trim().toLowerCase()??''
+ const query=searchText(scope?.query??'')
  for(const i of pool){
    if(!scope||!i.senses?.length){source.set(i.id,i);continue}
    const choices=matchingSenses(i,scope,query)

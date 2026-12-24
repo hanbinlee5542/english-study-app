@@ -28,7 +28,7 @@ const level=intBetween(1,8)
 const grade=intBetween(0,6)
 const task=z.enum(taskTypes)
 const configSchema=z.object({
- level,grade:z.nullable(grade),types:z.array(task).check(z.minLength(1)),manualTypes:z.optional(z.boolean()),topic:text,query:text,
+ level,grade:z.nullable(grade),types:z.array(task).check(z.minLength(1)),manualTypes:z.optional(z.boolean()),topic:text,query:text,queryExact:z.optional(z.boolean()),
  size:intBetween(0,200),review:intBetween(-1,100)
 })
 export type Config=z.infer<typeof configSchema>

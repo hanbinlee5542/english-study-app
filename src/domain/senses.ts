@@ -1,6 +1,7 @@
 import type {Attempt, Config, Item, Meta, Sense} from './model'
 import {recordedSense} from './legacySenses'
 import {inSubtopic,subtopics} from '../content/subtopics'
+import {exactStudyMatch,matchesStudyText} from './search'
 
 /** Keep one headword ID. A question retains the gloss in use when it was created. */
 export function inSense(item:Item,gloss?:string):Item{
@@ -43,8 +44,8 @@ export function allMeanings(item:Item){
  return item.senses?.flatMap(s=>[s.ko,...s.meanings])??[item.ko,...(item.meanings??[])]
 }
 
-export type SenseScope=Pick<Config,'topic'|'grade'|'query'>
-type Condition=Pick<Config,'topic'|'grade'>
+export type SenseScope=Pick<Config,'topic'|'grade'|'query'|'queryExact'>
+type Condition=Pick<Config,'topic'|'grade'|'queryExact'>
 function matches(s:Item|Sense,item:Item,config:Condition,query:string){
  if(config.grade!==null&&s.grade!==config.grade)return false
  if(config.topic){
@@ -53,13 +54,13 @@ function matches(s:Item|Sense,item:Item,config:Condition,query:string){
   if(s.topic!==parent&&!s.topics?.includes(parent))return false
   if(group&&!inSubtopic(group,item,s))return false
  }
- return !query||[s.en??item.en,...(s.alt??[]),s.ko,s.context,s.topic,s.example,s.exampleKo,...(s.meanings??[]),...(s.topics??[])].some(t=>t?.toLowerCase().includes(query))
+ return matchesStudyText(item,s,query,config.queryExact)
 }
 export function matchingSenses(item:Item,config:Condition,query:string){
  const choices=item.senses?.filter(s=>matches(s,item,config,query))??[]
- if(query&&choices.length>1){
-  // An exact Korean gloss takes priority over incidental matches in examples.
-  const exact=choices.filter(s=>[s.ko,...s.meanings].some(gloss=>gloss.toLowerCase()===query))
+ if(query&&choices.length>1&&!config.queryExact){
+  // The exact gloss or verb form outranks incidental matches in examples.
+  const exact=choices.filter(s=>exactStudyMatch(item,s,query))
   if(exact.length)return exact
  }
  return choices

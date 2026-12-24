@@ -86,14 +86,15 @@ function entryKey(item:Item){
  return key
 }
 
-export function ImportDialog({close}:{close:()=>void}){
+export function ImportDialog({close,initialQuery='',onAdded}:Close&{initialQuery?:string,onAdded?:(ids:string[])=>void}){
  const {profile:p,bank,update,notifyStored}=useApp()
+ const koreanQuery=/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(initialQuery)
  const [method,setMethod]=useState<'single'|'lines'|'sentences'|'words'|'file'>('single')
- const [input,setInput]=useState('')
+ const [input,setInput]=useState(koreanQuery?'':initialQuery)
  const [sentences,setSentences]=useState<string>()
  const boundaries=method==='sentences'&&sentences!==undefined
  const divided=boundaries?sentences.split(/\r?\n/).map(v=>v.trim()).filter(Boolean):[]
- const [korean,setKorean]=useState('')
+ const [korean,setKorean]=useState(koreanQuery?initialQuery:'')
  const [example,setExample]=useState('')
  const [folder,setFolder]=useState('기본')
  const [reading,setReading]=useState(false)
@@ -179,6 +180,7 @@ export function ImportDialog({close}:{close:()=>void}){
      ...(custom?{custom:{id,en:en.trim(),ko:ko.trim(),example:example.trim(),topic:'내 자료',grade:base?.grade??1,level:levelOf(en)}}:{})}
   }
   update(prev=>({...prev,meta:{...prev.meta,...entries}}))
+  onAdded?.(Object.keys(entries))
   close()
   notifyStored(ready.length+'개를 단어장에 추가했어요.')
  }

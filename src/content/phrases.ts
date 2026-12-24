@@ -1,11 +1,15 @@
 import type {Item} from '../domain/model'
+import {indexStudyForms} from '../domain/search'
 
 type Action={offset:number,phrase:string,sense?:string,skip:number}
 const actions=new WeakMap<Item,Action>()
 export function setAction(item:Item,action:Action){actions.set(item,action)}
 const phrases=new Map<string,Item>()
 const phraseForms=new WeakMap<Item,string[]>()
-export function setPhraseForms(item:Item,forms:string[]){phraseForms.set(item,forms)}
+export function setPhraseForms(item:Item,forms:string[]){
+ phraseForms.set(item,forms)
+ for(const entry of item.senses??[item])indexStudyForms(entry,forms)
+}
 export type Match={entry:Item,parts:string[],separated?:boolean,gloss?:string}
 const expressionIndex=new Map<string,Match[]>()
 export const phraseMatches=(word:string)=>expressionIndex.get(word)

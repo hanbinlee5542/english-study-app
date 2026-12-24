@@ -6,6 +6,7 @@ import { nextLabel,summarize } from '../domain/progress'
 import {shuffle} from '../domain/plan'
 import {folderCounts,folderName,masteryState,libraryMatches,matchedExcerpt,matchingLabel} from '../domain/library'
 import {formCandidates} from '../content/forms'
+import {searchText} from '../domain/search'
 import {expressionAt} from '../content/anchors'
 import {bookmark,favoriteChange,inSense,savedItem} from '../domain/senses'
 import {Grammar} from './Grammar'
@@ -66,7 +67,7 @@ export function Words(){
    (!kind||(kind===3?i.level>=3:i.level===kind))&&(!level||i.level===level)&&(!favorite||m?.favorite)
  }),[source,p.meta,progress.states,folder,tag,hide,kind,level,favorite,isGrammar])
  const forms=useMemo(()=>{
-  const words=query.trim().normalize('NFKC').toLowerCase().replaceAll('’',"'").split(/\s+/)
+  const words=searchText(query).split(' ')
   if(!words[0])return []
   const spellings=formCandidates(words.join(' '))
   if(words.length===1||spellings.length)return spellings

@@ -1,8 +1,7 @@
 import type {Item,Meta,Sense} from './model'
 import {inSense} from './senses'
+import {searchText as lower,compactGloss as compact} from './search'
 
-const lower=(value:string)=>value.normalize('NFKC').toLowerCase().replace(/[‘’]/g,"'").replace(/\s+/g,' ').trim()
-const compact=(s:string)=>s.replace(/[\s~∼]/g,'')
 type Entry=Item|Sense
 type SearchFields={en:string,ko:string,aliases:string[],short:string,alternates:string[],metadata:string,extra:string}
 const terms=new WeakMap<Entry,SearchFields>()

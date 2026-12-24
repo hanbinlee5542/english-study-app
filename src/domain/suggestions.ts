@@ -4,7 +4,7 @@ import { filterItems, useable } from './plan'
 
 export type Suggestion = {
   label: string
-  change: {grade:number} | {level:number} | {topic:string} | {query:''}
+  change: {grade:number} | {level:number} | {topic:string} | {query:''} | {queryExact:false}
   count: number
 }
 
@@ -34,6 +34,7 @@ export function suggestChanges(bank:Item[], config:Config, available:number):Sug
     return best
   }
   const add=(suggestion?:Suggestion)=>{if(suggestion)out.push(suggestion)}
+  if(query.trim()&&config.queryExact)add(candidate('예문까지 검색',{queryExact:false}))
   if(grade!==null)add(near(grade,0,grades.length-1,g=>candidate('어휘 '+grades[g],{grade:g})))
   const group=subtopics.get(topic)
   if(group)add(candidate(group.parent+' 전체',{topic:group.parent}))

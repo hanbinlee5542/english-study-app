@@ -1771,3 +1771,32 @@ it('L04, C06 uses math, classroom or everyday senses and explains grouped expres
  expect(area.length).toBeGreaterThan(20)
  for(const lesson of area)expect(wordLinks(lesson).some(link=>!link.ambiguous&&link.item.ko==='넓이'),lesson.en).toBe(true)
 })
+it('L04, L05 finds the intended expression or inflection without changing spelling answers',()=>{
+ const exact=(query:string,level=1)=>filterItems(baseItems,{...initialConfig,level,query,queryExact:true,types:['meaning']})
+ for(const [query,en,ko,level] of [
+  [' ＢＯＯＫＥＤ  ','book','예약하다',1],['children','child','아이',1],
+  ['강 기슭','bank','강둑',1],['우체 국','post office','우체국',2],
+  ['took    care of','take care of','돌보다',2]
+ ] as const){
+  const pool=exact(query,level)
+  expect(pool.some(i=>i.en===en&&i.ko===ko),query+' '+pool.map(i=>i.en)).toBe(true)
+ }
+ const book=exact('booked').find(i=>i.en==='book')!
+ expect(check(book,question(book,'spelling',baseItems),'booked')).toBe('wrong')
+ const config={...initialConfig,grade:book.grade,topic:book.topic,query:'BOOKED',queryExact:true}
+ const result=plan({pool:filterItems(baseItems,config),types:['meaning'],size:10,ratio:0,grade:book.grade,scope:config,progress:buildProgress({}),meta:{}})
+ expect(result.rows.some(r=>r.item.id===book.id&&r.item.ko==='예약하다')).toBe(true)
+ expect(filterItems([book],{...config,topic:'자연'})).toEqual([])
+ expect(filterItems([book],{...config,grade:6})).toEqual([])
+ const rows:Item[]=[
+  {id:'user-phrase',level:4,en:"I'd like a coffee.",ko:'커피를 주세요.',topic:'내 자료',grade:1},
+  {id:'user-example',level:4,en:'My usual order.',ko:'늘 하는 주문이에요.',example:"I’d like a coffee.",topic:'내 자료',grade:1},
+ ]
+ const c={...initialConfig,level:4,query:'Ｉ’ｄ　like    a coffee.',types:['write'] as const}
+ const found=(queryExact:boolean)=>filterItems(rows,{...c,queryExact,types:[...c.types]}).map(i=>i.id)
+ expect(found(false)).toEqual(['user-phrase','user-example'])
+ expect(found(true)).toEqual(['user-phrase'])
+ const saved=initialProfile()
+ saved.prefs.config={...c,types:[...c.types],queryExact:true}
+ expect(profileSchema.parse(saved).prefs.config).toEqual(saved.prefs.config)
+})

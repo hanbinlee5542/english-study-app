@@ -1,5 +1,6 @@
 import type {Item} from '../domain/model'
 import {inSense} from '../domain/senses'
+import {indexStudyForms} from '../domain/search'
 import {registerIndex} from './bank'
 import source from './forms.txt?raw'
 import lessonVerbs from '../../content/verb-en.txt?raw'
@@ -70,6 +71,7 @@ function indexForms(bank:Item[]){
    if(item.ko===sense.ko)item.variants=sense.variants
    // Regular plurals help dictionary lookup. Uncountable nouns have no plural label.
    const candidates=forms??(noun&&(!term.endsWith('s')||/(?:ss|us)$/.test(term))?[plural(term)]:[])
+   indexStudyForms(sense,candidates)
    if(!candidates.length&&!sense.alt?.length)continue
    const selected=inSense(item,sense.ko)
    for(const form of candidates)registerForm(derived,form,selected)

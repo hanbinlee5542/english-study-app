@@ -24,6 +24,12 @@
 3. `node scripts/check-beta-connection.mjs`로 메일을 보내지 않고 연결을 확인한다. `503 secrets incomplete`이면 설정 두 항목과 프로젝트 대상을 확인한다. `configured`는 함수와 권한 검사 준비를 뜻한다. 등록된 발신자의 실제 발송 가능 여부는 다음 단계에서 확인한다.
 4. 사용자가 지정한 Gmail로 시험판에서 한 번만 요청한다. 받은 코드 입력은 요청한 창에서 사용자가 직접 한다. 성공 여부·도착 시간·스팸함 여부와 서버의 처리 결과만 남긴다. 사용자가 자리를 비운 동안에는 발송하지 않는다. 에러가 나면 발송 단계, 공급자 상태 코드, 실패 횟수만 확인한다. 무료 계정의 발신 제한과 스팸함도 확인한다. 60초 이내 중복 요청이나 일괄 발송으로 확인하지 않는다.
 
+### 발송 접수 뒤 메일이 오지 않을 때
+
+- 앱의 요청 응답은 초대 여부를 숨긴다. 서버의 `ready`는 메일 API가 요청을 접수했다는 의미다. [Brevo 발송 기록](https://app.brevo.com/transactional/email/logs)에서 요청 시각과 제목이 같은 행의 [처리 이력](https://help.brevo.com/hc/en-us/articles/360021533839-Manage-your-transactional-logs-and-email-previews)을 확인한다. 미리보기에는 인증번호가 표시될 수 있다. 기록에는 오류 분류와 시각만 남긴다.
+- `Sent` 이후 `Error`가 발생하고 발신자가 유효하지 않다고 표시되면 해당 API 키를 만든 계정에서 `BREVO_SENDER_EMAIL`과 정확히 같은 이메일이 `Verified`인지 확인한다. 운영자 계정, 발신자 인증, 시험 메일 수신은 별도 절차다. 발신자가 빠진 경우 [발신자 추가](https://help.brevo.com/hc/en-us/articles/208836149-Create-a-new-sender-From-name-and-From-email)에서 해당 주소를 인증한다. 기존 키와 사용 중인 다른 발신자는 유지한다.
+- 해결 후에는 시험판에서 새 번호를 한 번만 요청한다. 발송 기록의 재전송 버튼은 사용하지 않는다. 새 요청을 받으면 이전 요청은 무효가 된다. [Gmail 전체 검색](https://support.google.com/mail/answer/7190?hl=ko)에서 `in:anywhere subject:Dayling`으로 스팸함까지 확인한다. 메일로 도착한 최신 코드만 요청한 창에 입력한다.
+
 ## 2. 같은 후보로 시험하기
 
 이미 만든 후보가 있으면 `pnpm run beta:status`부터 실행한다. 기존 결과는 `.local/candidate.json`이 가리키는 `.local/editions/<후보 식별자>/results`에 있다. 현재 Git HEAD가 문서 작성으로 바뀌어도 배포 대상 소스와 파일이 같으면 그 후보를 유지한다. 실제 코드·설정·자료를 변경했을 때만 새 후보를 만든다.

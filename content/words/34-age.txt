@@ -1,0 +1,5 @@
+# 나이와 시대를 나타내는 수
+@2 일상 명사
+twenties 20대/이십 대;thirties 30대/삼십 대;forties 40대/사십 대;fifties 50대/오십 대;sixties 60대/육십 대;seventies 70대/칠십 대;eighties 80대/팔십 대;nineties 90대/구십 대
+@3 사회 명사
+decade 10년/십 년/10년간

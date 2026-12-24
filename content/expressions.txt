@@ -194,3 +194,6 @@
 2|쇼핑|flea market|벼룩시장/중고품 시장/플리 마켓|I found this jacket at a flea market.|벼룩시장에서 이 재킷을 찾았어요.|주로 중고 물건을 사고파는 시장이에요.|flea markets
 4|사회|on the brink of|~하기 직전인/~의 직전에/~의 위기에 처한/막 ~하려는|The company was on the brink of bankruptcy.|회사는 파산 직전이었어요.|곧 큰 변화가 일어날 상황을 나타내요. 뒤에는 명사나 동명사를 써요.
 2|음식|corn on the cob|통옥수수/통째로 익힌 옥수수/옥수수구이|Would you like some corn on the cob?|통옥수수 좀 드실래요?|알갱이를 떼지 않고 통째로 조리한 옥수수예요. 삶거나 구울 수 있어요.
+2|자연|four-leaf clover|네잎클로버/네 잎 클로버|Have you ever found a four-leaf clover?|네잎클로버를 찾아본 적이 있어요?|잎이 네 장인 클로버를 말해요. four-leaf에서 leaf는 단수로 써요.|four-leaf clovers
+2|건강|lower back|허리/등 아래쪽/허리 부분|My lower back hurts.|허리가 아파요.|등의 아래쪽을 가리켜요. 허리 통증은 lower back pain이라고 해요.
+1|학교|high school|고등학교|We went to the same high school.|우리는 같은 고등학교에 다녔어요.|미국에서 고등학교에 다닌다고 말할 때는 in high school이라고 해요.|high schools

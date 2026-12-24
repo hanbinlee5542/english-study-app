@@ -2,8 +2,28 @@
 // phone numbers), signs and decimal places instead of rounding user input.
 const small='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ')
 const tens='- - twenty thirty forty fifty sixty seventy eighty ninety'.split(' ')
+const ranges='- - twenties thirties forties fifties sixties seventies eighties nineties'.split(' ')
 type Part={value:number,end:number}
 export type Unit={source:string,key:string}
+
+// "Her 30s" and "the '30s" refer to ranges. Do not expand a bare "30s"
+// (a timer, for example) or supply a century that the speaker didn't specify.
+export function decadeRange(words:string[],index:number){
+ const raw=words[index]
+ if(!raw?.endsWith('s'))return
+ const mid=raw.startsWith('mid-')
+ const term=mid?raw.slice(4):raw
+ const marker=words[index-1]
+ const owner=!mid&&/^(?:early|late|low|high)$/.test(marker)?words[index-2]:marker
+ if(!/^(?:my|your|his|her|our|their|the)$/.test(owner))return
+ const digits=/^([2-9])0s$/.exec(owner==='the'?term.replace(/^'/,''):term)
+ const n=digits?Number(digits[1]):ranges.indexOf(term)
+ if(n<2)return
+ const weather=owner==='the'&&words.slice(Math.max(0,index-7),index).some(w=>/^(?:temperatures?|degrees?|highs?|lows?|weather)$/.test(w))
+ if(!weather&&(marker==='low'||marker==='high'))return
+ const gloss=n*10+(weather?'도대':owner==='the'?'년대':'대')
+ return {key:(mid?'mid-':'')+n+'0s',lemma:ranges[n],gloss}
+}
 
 function underHundred(words:string[],start:number):Part|undefined{
  const word=words[start]
@@ -32,7 +52,7 @@ function ordinalPrefix(word:string){
 const measurements=new Map(Object.entries({
  year:'년',month:'개월',week:'주',day:'일',hour:'시간',minute:'분',mile:'마일',meter:'미터',
  dollar:'달러',page:'쪽',step:'단계',seat:'석',bedroom:'개',foot:'피트',kilometer:'킬로미터',
- liter:'리터',pound:'파운드',inch:'인치',block:'블록',room:'개'
+ liter:'리터',pound:'파운드',inch:'인치',block:'블록',room:'개',digit:'자리'
 }))
 
 // Limit explanations to reviewed units. In particular, twenty-second can be
@@ -104,6 +124,7 @@ export function numericUnits(text:string):Unit[]{
   const amount=cardinal(words,index)
   let end=amount?.end??index+1
   let key=amount?String(amount.value):words[index]?.replace(/\b\d{1,3}(?:,\d{3})+\b/g,n=>n.replaceAll(',',''))
+  if(!minus&&key.endsWith('s'))key=decadeRange(words,index)?.key??key
   if(key?.includes('-')&&!minus)key=measureModifier(key)?.key??key
   if(minus&&!/^\d+(?:\.\d+)?$/.test(key)){
    end=start+1
@@ -145,10 +166,11 @@ function comparable(token:string){
 // A different set of units, word order or phrasing needs human review.
 // For example "one hour" and "sixty minutes" are not a numerical error.
 export function quantitiesDiffer(left:string,right:string){
- // Keep the ordinal marker meaningful while comparing different floor numbers.
- const floor=(s:string)=>s.replace(/\b(\d+)(?:st|nd|rd|th)-floor\b/g,'$1-ordinal-floor')
- left=floor(left)
- right=floor(right)
+ // Keep the markers. "3rd-floor" and "3-floor", or "30s" and "30" differ.
+ const marked=(s:string)=>s.replace(/\b(\d+)(?:st|nd|rd|th)-floor\b/g,'$1-ordinal-floor')
+   .replace(/\b(\d{1,3}0)s\b/g,'$1-range')
+ left=marked(left)
+ right=marked(right)
  const number=/[+-]?\b\d+(?::\d{2}[ap]m|:\d{2}|\.\d+)?\b/g
  const a=left.match(number),b=right.match(number)
  if(!a||!b||a.map(comparable).join(' ')===b.map(comparable).join(' '))return false

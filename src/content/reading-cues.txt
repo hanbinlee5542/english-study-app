@@ -329,7 +329,7 @@ speaker|화자|native/english/french/korean/spanish @;@ of english/spanish/korea
 energy|에너지|solar/wind/renewable/clean @;@ consumption
 energy|활력|full of @;no @ left
 code|코드|source @;mistake/bug/error in the @;write/writing/wrote @
-code|번호|six-digit/four-digit/verification/security @
+code|번호|:digits/verification/security @
 code|부호|morse @
 code|코딩하다|how to @;learn/learned to @
 code|규정|dress @;@ of conduct
@@ -1640,3 +1640,12 @@ free|풀어 주다|@ a/the rabbit/bird/dog/prisoner;@ from the net;helped @
 basic|기초|the @ of;learn the @;with the @ $
 hand down|선고하다|judge/court @;@ a/the sentence/ruling/verdict/short;@ a prison sentence
 hand down|물려주다|@ her/his/my/our * to;@ her sewing machine;@ from generation;@ through the generations
+high|높은|too/very/so/quite/as @;a @ wall/price/fence/shelf/level;@ school/temperature/speed/quality/blood/ceiling;@ than;how @;is/was/are/were @ $
+low|낮은|too/very/so/quite/as @;a @ wall/fence/shelf/level;@ temperature/speed/quality/blood/ceiling;how @;is/was/are/were @ $
+high|최고 기온|today's/tomorrow's/yesterday's @;a @ of #;@ will be #;@ in the
+low|최저 기온|tonight's/today's/tomorrow's/yesterday's @;a @ of #;@ will be #;@ in the
+high|높이|flew/fly/flying/jump/jumped/soar/soared/rose/rise @;@ above/into
+low|낮게|flew/fly/flying/hang/hung @;@ over
+high|높은|@ throughput
+low|낮은|@ latency
+high|높이|as @ as you can jump

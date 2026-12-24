@@ -256,3 +256,11 @@ cockroach roach
 list listing
 heat heating
 point pointed
+twenty twenties
+thirty thirties
+forty forties
+fifty fifties
+sixty sixties
+seventy seventies
+eighty eighties
+ninety nineties

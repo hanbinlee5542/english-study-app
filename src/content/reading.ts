@@ -1,7 +1,7 @@
 import type {Item} from '../domain/model'
 import {inSense} from '../domain/senses'
 import {contractions} from '../domain/grade'
-import {measureModifier} from '../domain/quantities'
+import {decadeRange,measureModifier} from '../domain/quantities'
 import {actionFor,adjectiveAt,expressionAt} from './anchors'
 import {auxiliaryAt} from './auxiliaries'
 import {formCandidates,pairedSpelling,findWord} from './forms'
@@ -43,7 +43,7 @@ export function tokensOf(text:string){
    const word=raw.replaceAll('’',"'")
    if(/^\D{0,2}\d/.test(word)){
     const number=word.replace(/^[("“']+/,'').replace(/[^a-z]+$/i,'')
-    if(measureModifier(number))return number
+    if(measureModifier(number)||/^\d{1,3}0s$/.test(number))return number
    }
    return word.replace(/^[^a-zA-ZÀ-ÿ]+|[^a-zA-ZÀ-ÿ]+$/g,'')
  })
@@ -60,6 +60,7 @@ const fixedNotes=new Map([
 const fixedPattern=new RegExp('\\b(?:'+[...fixedNotes.keys()].join('|')+')\\b','g')
 export function notation(text:string){
  const notes=contractions(text)
+ for(const short of new Set(text.match(/\b[1-9]\d\d0s\b/g)))notes.push({short,long:short.slice(0,4)+'년대'})
  if(text.includes('-'))for(const short of new Set(tokensOf(text))){
   const match=measureModifier(short)
   if(match)notes.push({short,long:match.label})
@@ -76,6 +77,7 @@ function fits(expected:string[][],words:string[],start:number){
     const unit=measureModifier(words[position])?.unit
     if(unit==='minute'||unit==='hour')return true
   }
+  if(options.includes(':digits')&&measureModifier(words[position])?.unit==='digit')return true
   return options.includes(words[position])||options.includes('*')
  })
 }
@@ -166,7 +168,8 @@ export function wordLinks(item:Item):WordLink[]{
    add(pair,token+' '+raw[++index])
    continue
   }
-  const candidates=formCandidates(word)
+  const range=decadeRange(words,index)
+  const candidates=formCandidates(range?.lemma??word)
   if(!candidates.length)continue
   if(action&&index===action.offset){
    const lemma=action.phrase.split(' ')[0]
@@ -177,7 +180,7 @@ export function wordLinks(item:Item):WordLink[]{
   const adjective=adjectiveAt(item,index)===word?inState(item,word,candidates):undefined
   const rule=fixed?.get(word)
   const sense=rule?candidates.find(i=>i.en===rule.lemma&&i.ko===rule.gloss):undefined
-  const selected=adjective??sense??byCue(candidates,words,index)
+  const selected=adjective??sense??(range?candidates.find(i=>i.ko===range.gloss):byCue(candidates,words,index))
   if(selected){add(selected,token);continue}
   // Ambiguous spellings stay explorable without presenting a guessed translation.
   add(candidates[0],token,candidates)

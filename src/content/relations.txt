@@ -44,7 +44,9 @@ big large / small little:작은
 huge enormous / tiny
 tall / short:키가_작은
 long / short:짧은
-high / low
+high:높은 / low:낮은
+high:최고_기온 / low:최저_기온
+high:높이 / low:낮게
 wide broad / narrow:좁은
 thick / thin
 heavy / light:가벼운

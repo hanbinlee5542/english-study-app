@@ -56,3 +56,33 @@ race|2|취미/자연|동사|달려가다/질주하다/쏜살같이 달리다/경
 shade|3|자연|동사|그늘을 드리우다/그늘지게 하다/햇빛을 가리다/가리다|나무나 차양이 햇볕을 막아 주는 상황|Tall trees shade the path.|키가 큰 나무들이 길에 그늘을 드리워요.
 free|3|일상/자연|동사|풀어 주다/놓아주다/석방하다/해방하다|갇혀 있던 사람이나 동물이 나오게 할 때|We freed the bird from the net.|그물에 걸린 새를 풀어 줬어요.
 basic|2|학교|명사|기초/기본/기본 지식|어떤 과목을 처음 배울 때 익히는 내용|Let's start with the basics.|기초부터 시작해요.
+twenties|2|일상|명사|20대/이십 대|사람의 나이를 열 살 단위로 말할 때|My sister is in her early twenties.|제 여동생은 20대 초반이에요.
+twenties|3|사회|명사|20년대/이십 년대|한 세기 안에서 어느 시기인지 말할 때|They built this theater in the twenties.|이 극장은 20년대에 지었어요.
+thirties|2|일상|명사|30대/삼십 대|사람의 나이를 열 살 단위로 말할 때|He learned to swim in his thirties.|그는 30대에 수영을 배웠어요.
+thirties|3|사회|명사|30년대/삼십 년대|한 세기 안에서 어느 시기인지 말할 때|The movie is set in the thirties.|이 영화는 30년대가 배경이에요.
+forties|2|일상|명사|40대/사십 대|사람의 나이를 열 살 단위로 말할 때|She went back to school in her forties.|그녀는 40대에 다시 학교에 다니기 시작했어요.
+forties|3|사회|명사|40년대/사십 년대|한 세기 안에서 어느 시기인지 말할 때|My grandparents met in the late forties.|조부모님은 40년대 후반에 처음 만났어요.
+fifties|2|일상|명사|50대/오십 대|사람의 나이를 열 살 단위로 말할 때|My aunt started a business in her fifties.|이모는 50대에 사업을 시작하셨어요.
+fifties|3|사회|명사|50년대/오십 년대|한 세기 안에서 어느 시기인지 말할 때|This radio is from the fifties.|이 라디오는 50년대에 나온 거예요.
+sixties|2|일상|명사|60대/육십 대|사람의 나이를 열 살 단위로 말할 때|My parents are both in their sixties.|부모님은 두 분 다 60대세요.
+sixties|3|사회|명사|60년대/육십 년대|한 세기 안에서 어느 시기인지 말할 때|My dad collects records from the sixties.|아빠는 60년대 음반을 모으세요.
+seventies|2|일상|명사|70대/칠십 대|사람의 나이를 열 살 단위로 말할 때|She still runs races in her seventies.|그녀는 70대인 지금도 달리기 대회에 나가요.
+seventies|3|사회|명사|70년대/칠십 년대|한 세기 안에서 어느 시기인지 말할 때|They opened their first store in the early seventies.|그들은 70년대 초반에 첫 가게를 열었어요.
+eighties|2|일상|명사|80대/팔십 대|사람의 나이를 열 살 단위로 말할 때|My neighbor is in his late eighties.|이웃 할아버지는 80대 후반이세요.
+eighties|3|사회|명사|80년대/팔십 년대|한 세기 안에서 어느 시기인지 말할 때|I love music from the eighties.|저는 80년대 음악을 좋아해요.
+nineties|2|일상|명사|90대/구십 대|사람의 나이를 열 살 단위로 말할 때|My grandmother lived well into her nineties.|할머니는 아흔을 훌쩍 넘겨 사셨어요.
+nineties|3|사회|명사|90년대/구십 년대|한 세기 안에서 어느 시기인지 말할 때|I grew up in the nineties.|저는 90년대에 자랐어요.
+twenties|3|자연|명사|20도대/20~29도/20도에서 29도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The temperature dropped into the twenties overnight.|밤사이 기온이 20도대로 떨어졌어요.
+thirties|3|자연|명사|30도대/30~39도/30도에서 39도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Temperatures will stay in the thirties today.|오늘은 기온이 30도대에 머물 거예요.
+forties|3|자연|명사|40도대/40~49도/40도에서 49도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Lows will be in the forties tonight.|오늘 밤 최저 기온은 40도대일 거예요.
+fifties|3|자연|명사|50도대/50~59도/50도에서 59도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The temperature fell into the fifties after dark.|해가 지고 나서 기온이 50도대로 내려갔어요.
+sixties|3|자연|명사|60도대/60~69도/60도에서 69도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|We expect highs in the sixties this week.|이번 주에는 최고 기온이 60도대일 것으로 예상해요.
+seventies|3|자연|명사|70도대/70~79도/70도에서 79도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The water temperature is in the seventies.|수온은 70도대예요.
+eighties|3|자연|명사|80도대/80~89도/80도에서 89도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Temperatures reached the eighties by noon.|정오가 되자 기온이 80도대에 이르렀어요.
+nineties|3|자연|명사|90도대/90~99도/90도에서 99도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Highs could reach the nineties tomorrow.|내일은 최고 기온이 90도대까지 오를 수 있어요.
+high|1|일상/자연|형용사|높은|바닥에서 물건까지의 거리를 설명할 때|The shelf is too high and the chair is too low.|선반은 너무 높고 의자는 너무 낮아요.
+low|1|일상/자연|형용사|낮은|바닥과 가까운 위치를 설명할 때|The shelf is too high and the chair is too low.|선반은 너무 높고 의자는 너무 낮아요.
+high|3|자연|명사|최고 기온/최고 온도|날씨 예보에서 하루 중 가장 더울 때의 온도|Today's high will be eighty degrees.|오늘 최고 기온은 화씨 80도일 거예요.
+low|3|자연|명사|최저 기온/최저 온도|날씨 예보에서 하루 중 가장 추울 때의 온도|Tonight's low will be forty degrees.|오늘 밤 최저 기온은 화씨 40도일 거예요.
+high|2|일상/자연|부사|높이/높게|하늘 쪽으로 멀리 올라가는 모습|The bird flew high above the trees.|새가 나무 위로 높이 날았어요.
+low|2|일상/자연|부사|낮게/낮은 곳에|새가 지면과 가까운 곳을 나는 모습|The bird flew low over the water.|새가 수면 위로 낮게 날았어요.

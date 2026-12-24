@@ -17,6 +17,9 @@ it('F01, P07 matches cardinal expressions without rounding or ignoring the sign'
   ['the fifth-floor unit','the 5th-floor unit'],['a twenty-first-floor apartment','a 21st-floor apartment'],
   ['a two-bedroom house','a 2-bedroom house'],['a twenty-five-minute walk','a 25-minute walk'],
   ['a two-hour trip','a 2-hour trip'],['a twenty-five-year-old','a 25-year-old'],
+  ['a six-digit code','a 6-digit code'],['in her thirties','in her 30s'],
+  ['in their early twenties','in their early 20s'],['in his mid-fifties','in his mid-50s'],
+  ['in the late nineties',"in the late '90s"],['highs in the eighties','highs in the 80s'],
   ['zero point one zero','0.10'],['twenty-two','22'],["three o'clock",'3:00'],
   ['three thirty p.m.','3:30 PM'],['ten am','10:00 a.m.'],["eleven o'clock at night",'11:00 at night']
  ]){
@@ -28,6 +31,8 @@ it('F01, P07 matches cardinal expressions without rounding or ignoring the sign'
   ['a deal','a deal'],['one and two','1 and 2'],['one one zero','1 1 0'],
   ['three thousand and five thousand','3000 and 5000'],['minus','minus'],
   ['negative results','negative results'],['one hundred and one hundred','100 and 100'],
+  ['a 20s timer','a 20s timer'],['a twenties timer','a twenties timer'],['the 1990s','the 1990s'],
+  ['her 35s','her 35s'],['her thirties','her 30s'],['the 1930s','the 1930s'],
   ['five minutes','5 minutes'],['not one','not 1'],['a million','a million'],
   ['003','003'],['the twenty-second','the twenty-second'],['1,2','1,2']
  ])expect(standardizedNumbers(source),source).toBe(expected)
@@ -51,6 +56,9 @@ it('F01, F02 avoids definitive feedback based on unlike quantities or reordered 
   ['At 3:15.','At 3:50.'],['It is minus five degrees.','It is five degrees.'],
   ['The fifth-floor apartment.','The 6th-floor apartment.'],
   ['A ten-minute walk.','A 15-minute walk.'],
+  ['She is in her twenties.','She is in her 30s.'],
+  ['We met in the 1980s.','We met in the 1990s.'],
+  ['I need a six-digit code.','I need a 4-digit code.'],
   ['The code is 023.','The code is 23.'],['She paid $1,500.','She paid $1.50.']
  ]){
   expect(semanticDifference(left,right),left).toBe('number')
@@ -72,7 +80,7 @@ it('F01, F04 interprets common measurement compounds while leaving unsupported o
   ['Fifth-floor','5th-floor','5층에 있는'],['twelfth-floor','12th-floor','12층에 있는'],
   ['twenty-first-floor','21st-floor','21층에 있는'],['113th-floor','113th-floor','113층에 있는'],
   ['thirty-five-minute','35-minute','35분'],['20-hour','20-hour','20시간'],['twelve-foot','12-foot','12피트'],
-  ['seven-year-old','7-year-old','7살의 · 7년 된']
+  ['seven-year-old','7-year-old','7살의 · 7년 된'],['six-digit','6-digit','6자리']
  ])expect(measureModifier(input),input).toMatchObject({key,label})
  for(const value of ['two-bedrooms','twenty-second','two-floor','first-day','20th-hour','13rd-floor','11st-floor','1rd-floor','005-day','-5-year','3-day-long','three-thing','home-made','second-hand']){
   expect(measureModifier(value),value).toBeUndefined()

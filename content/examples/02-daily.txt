@@ -78,7 +78,6 @@ cute|What a cute puppy!|정말 귀여운 강아지네요!
 strong|Are you strong enough to lift the box?|그 상자를 들 만큼 힘이 세요?
 full|The bus is full.|버스가 꽉 찼어요.
 dark soon|It'll be dark soon.|곧 어두워질 거예요.
-high low|The shelf is too high and the chair is too low.|선반은 너무 높고 의자는 너무 낮아요.
 wrong|I got the answer wrong.|답을 틀렸어요.
 sure true|Are you sure that's true?|그게 사실이라고 확신해요?
 real|Is this a real diamond?|이게 진짜 다이아몬드예요?

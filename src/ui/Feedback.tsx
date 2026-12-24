@@ -1,4 +1,4 @@
-import { Fragment, useId, useLayoutEffect, useRef, useState, type MouseEvent } from 'react'
+import { Fragment, useId, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react'
 import { CircleCheck, CircleX, BookOpen, ChevronLeft, ChevronRight, ChevronDown, Lightbulb } from 'lucide-react'
 import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels } from '../domain/model'
@@ -214,7 +214,7 @@ function OtherDescriptions({item,items}:{item:Item,items:Description[]}){
  </section>
 }
 
-export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
+export function Feedback({item,q,a,region,id}:{item:Item,q:Question,a:Attempt,region:RefObject<HTMLDivElement|null>,id:string}){
  const {profile,update,bank}=useApp()
  const correct=a.result==='correct',personal=a.result==='self',revealed=a.result==='revealed'
  const meaning=['meaning','choice','listen'].includes(q.type)
@@ -240,7 +240,7 @@ export function Feedback({item,q,a}:{item:Item,q:Question,a:Attempt}){
  const concepts=q.type==='describe'?imageConcepts(item,a.answer):[]
  const matches=[...new Set(concepts.flatMap(c=>c.found?[c.found]:[]))]
  const change=(rating:Attempt['rating'])=>update(p=>adjust(p,a.id,rating))
- return <div className="stack feedback" role="region" tabIndex={0} aria-label="채점 결과와 해설">
+ return <div ref={region} id={id} className="stack feedback" role="region" tabIndex={0} aria-label="채점 결과와 해설">
   <div className={'result-label '+(personal||revealed?'compare':correct?'correct':'incorrect')} role="status">
    {personal||revealed?<Lightbulb/>:correct?<CircleCheck/>:<CircleX/>}
    {personal?ambiguousSpeech?'인식된 단어를 확인해 보세요':meaning?'뜻을 직접 비교해 보세요':typo?'철자 한 글자가 달라요':'예문과 비교해 보세요':revealed?'정답을 확인했어요':correct?a.hint?'힌트와 함께 맞혔어요!':'정답이에요!':phrase?'표현을 다시 살펴보세요':letter?'철자를 다시 살펴보세요':'한 번 더 연습해 봐요'}

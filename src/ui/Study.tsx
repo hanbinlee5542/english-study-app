@@ -1,5 +1,5 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Pause, CircleCheck, Keyboard, Turtle, BookOpen } from 'lucide-react'
+import { useEffect, useId, useLayoutEffect, useRef, useState, type RefObject } from 'react'
+import { ArrowDown, ArrowUp, ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Pause, CircleCheck, Keyboard, Turtle, BookOpen } from 'lucide-react'
 import {useApp,useStudyTimer} from '../app'
 import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
 import {summarize,independent} from '../domain/progress'
@@ -17,6 +17,38 @@ import {Speak} from './Speak'
 import {legacyScene} from '../content/scenes'
 import {Picture} from './Picture'
 import {watchAnswerViewport} from './answerViewport'
+
+function FeedbackScroll({region,id}:{region:RefObject<HTMLDivElement|null>,id:string}){
+ const [direction,setDirection]=useState<'down'|'up'|null>(null)
+ useLayoutEffect(()=>{
+  const box=region.current
+  if(!box)return
+  const measure=()=>{
+   const end=box.scrollHeight-box.clientHeight
+   setDirection(end<3?null:end-box.scrollTop<3?'up':'down')
+  }
+  measure()
+  // The region can stay the same size when a word list or explanation opens inside it.
+  const resize=new ResizeObserver(measure)
+  resize.observe(box)
+  for(const child of box.children)resize.observe(child)
+  box.addEventListener('scroll',measure,{passive:true})
+  return ()=>{resize.disconnect();box.removeEventListener('scroll',measure)}
+ },[region])
+ if(!direction)return null
+ const more=direction==='down'
+ function move(){
+  const box=region.current
+  if(!box)return
+  const overlap=Math.min(52,box.clientHeight*.2)
+  box.scrollTo({top:more?box.scrollTop+box.clientHeight-overlap:0,
+   behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+ }
+ return <button type="button" className="minor feedback-scroll" aria-controls={id} onClick={move}
+   aria-label={more?'채점 결과 더 보기':'채점 결과 맨 위로'}>
+   {more?<ArrowDown size={17}/>:<ArrowUp size={17}/>}<span>{more?'더 보기':'맨 위로'}</span>
+ </button>
+}
 
 export function Study(){
  const {profile,route,items,go}=useApp()
@@ -43,6 +75,8 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const [hintPanel,setHintPanel]=useState(false)
  const options=useRef<HTMLDivElement>(null)
  const submitButton=useRef<HTMLButtonElement>(null)
+ const region=useRef<HTMLDivElement>(null)
+ const feedbackId=useId()
  const textarea=useRef<HTMLTextAreaElement>(null)
  const masked=q.type==='spelling'&&item.context?maskedExample(item):''
  const choice=q.type==='choice'||q.type==='listen'
@@ -149,7 +183,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
    <article className="exercise paper">
     <div className="badges"><span className="tag">{assessment?'어휘 진단':q.retry===1?'다시 연습':q.retry===2?'마무리 복습':'Lv. '+item.level}</span>
     <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}</div>
-    {reviewing?<Feedback q={q} item={item} a={a!}/>:<>
+    {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId}/>:<>
      <h1>{q.type==='blank'&&q.gapLength?'빈칸에 들어갈 표현을 쓰세요':taskPrompt[q.type]}</h1>
      {listening?<div className="audio-prompt center-row"><button className="speak" aria-label={playing?'재생 중지':'다시 듣기'} onClick={()=>playing?silence():play()}>{playing?<Pause/>:<Volume2 size={32}/>}</button><button className="icon slow" onClick={()=>play(.65)} aria-label="느리게 듣기"><Turtle/></button></div>:
       q.type==='describe'?<Picture name={item.picture}/>:<div className="prompt">
@@ -175,7 +209,10 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
      {!assessment&&(!listening||heard)&&<Hints s={s} item={item} q={soundCue?{...q,cue:soundCue}:q} expanded={hintPanel} setExpanded={setHintPanel} reveal={()=>confirm(true)}/>}
     </>}
     <footer className="study-footer">
-     <button className="primary" ref={submitButton} disabled={!canSubmit} onClick={()=>confirm()}>{a?'다음':'확인'} <ArrowRight size={19}/></button>
+     <div className="submit-actions">
+      {reviewing&&<FeedbackScroll region={region} id={feedbackId}/>}
+      <button className="primary" ref={submitButton} disabled={!canSubmit} onClick={()=>confirm()}>{a?'다음':'확인'} <ArrowRight size={19}/></button>
+     </div>
      {!assessment&&<small className="shortcut"><kbd>Enter</kbd> 키로 {a?'다음 문제':'제출'}</small>}
     </footer>
    </article>

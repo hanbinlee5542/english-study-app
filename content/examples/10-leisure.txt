@@ -6,17 +6,17 @@ calculator worksheet|Can we use a calculator for this worksheet?|이 학습지�
 workbook|Open your workbook to page twelve.|문제집 12쪽을 펴세요.
 flashcard:flashcards|I use flashcards to study new words.|새 단어를 외울 때 낱말 카드를 써요.
 sketchbook paintbrush|I packed a sketchbook and a paintbrush.|스케치북과 그림붓을 챙겼어요.
-aside|Please step aside for a moment.|잠시 옆으로 비켜 주세요.
+aside|Please step aside for a moment.|잠시 옆으로 비켜 주세요.|step aside는 한 걸음 옆으로 비켜 달라는 말이에요.
 suppose|I suppose you're right.|네 말이 맞는 것 같아.|단정하지 않고 조심스럽게 의견을 말할 때 I suppose를 써요.
 rely|You can rely on me.|저를 믿고 의지해도 돼요.|의지하는 대상은 rely on 뒤에 놓아요.
 tv|Can you turn down the TV volume?|텔레비전 소리를 좀 줄여 줄래요?
 wi-fi|Is there free Wi-Fi here?|여기 무료 와이파이가 있나요?
 adapter|The manual shows which adapter to use.|설명서에 어떤 어댑터를 써야 하는지 나와 있어요.
 librarian|The librarian helped me find a book.|사서가 책을 찾는 걸 도와줬어요.
-scientist|My aunt is a scientist who studies the ocean.|우리 이모는 바다를 연구하는 과학자예요.
+scientist|My aunt is a scientist. She studies the ocean.|우리 이모는 과학자예요. 바다를 연구하세요.
 hairdresser|My hairdresser works near the station.|제 머리를 해 주는 미용사는 역 근처에서 일해요.
-diver|The diver took photos underwater.|잠수부가 물속에서 사진을 찍었어요.
-hockey|They play hockey on the frozen lake.|그들은 얼어붙은 호수에서 하키를 해요.
+diver|The diver took photos underwater.|잠수부가 물속에서 사진을 찍었어요.|underwater는 ‘물속에서’라는 뜻이에요.
+hockey|They play hockey after school.|그들은 방과 후에 하키를 해요.
 badminton racket|May I borrow your badminton racket?|배드민턴 라켓 좀 빌려도 돼요?
 softball|My daughter plays softball after school.|제 딸은 방과 후에 소프트볼을 해요.
 bowling|Let's go bowling this Friday.|이번 금요일에 볼링 치러 가요.
@@ -29,9 +29,9 @@ karaoke|We went to a karaoke room after dinner.|저녁을 먹고 노래방에 �
 seashell|I found a pink seashell on the beach.|해변에서 분홍색 조개껍데기를 발견했어요.
 bench jog|I jog to that bench and back.|저 벤치까지 가볍게 뛰었다가 돌아와요.
 cellphone|I left my cellphone at home.|휴대 전화를 집에 두고 왔어요.
-telephone handset|She picked up the telephone handset.|그녀는 전화기 수화기를 들었어요.
+telephone handset|She held the telephone handset.|그녀는 전화기 수화기를 들고 있었어요.
 webcam headset|I tested my webcam and headset before the call.|통화 전에 웹캠과 헤드셋을 점검했어요.
-earbud|I lost one earbud on the train.|기차에서 이어버드 한 쪽을 잃어버렸어요.
+earbud|I lost one earbud on the train.|기차에서 이어버드 한쪽을 잃어버렸어요.
 smartwatch|My smartwatch counts my steps.|스마트워치가 제 걸음 수를 세요.
 console|We connected the game console to the TV.|게임기를 TV에 연결했어요.
 scanner|The scanner is next to the printer.|스캐너가 프린터 옆에 있어요.
@@ -40,7 +40,7 @@ timer|Set a timer for ten minutes.|타이머를 10분으로 맞추세요.
 selfie|Let's take a selfie without the flash.|플래시를 끄고 셀카를 찍어요.
 emoji|She sent me a heart emoji.|그녀가 하트 이모지를 보내 줬어요.
 voicemail|I left a voicemail for my teacher.|선생님께 음성 메시지를 남겼어요.
-inbox|Check your inbox for the code.|받은 편지함에서 코드를 확인하세요.
+inbox|Check your inbox for the code.|받은 편지함에서 인증 코드를 확인하세요.
 ringtone|I changed my ringtone yesterday.|어제 전화 벨소리를 바꿨어요.
 replay|Can you replay the last part?|마지막 부분을 다시 재생해 줄래요?
 dial|Dial zero for the front desk.|안내 데스크에 연결하려면 0번을 누르세요.

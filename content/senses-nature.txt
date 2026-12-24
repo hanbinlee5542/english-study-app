@@ -97,7 +97,7 @@ claw|3|자연|명사|발톱/동물의 발톱|고양이 발끝의 뾰족한 부�
 claw|3|자연|명사|집게발/집게|게가 물건을 잡을 때 쓰는 신체 부위|The lobster raised one large claw.|바닷가재가 큰 집게발 하나를 들어 올렸어요.
 web|3|자연|명사|거미줄|거미가 실을 뽑아 만든 그물|Drops of rain hung from the spider's web.|거미줄에 빗방울이 맺혀 있었어요.
 web|2|기술|명사|웹/인터넷/월드 와이드 웹|브라우저로 페이지를 찾아보는 환경|I found the recipe on the web.|웹에서 그 조리법을 찾았어요.
-collar|1|쇼핑/일상|명사|옷깃/칼라/깃|셔츠나 코트에서 목을 감싸는 부분|He turned up the collar of his overcoat.|그는 외투 깃을 세웠어요.
+collar|1|쇼핑/일상|명사|옷깃/칼라/깃|셔츠나 코트에서 목을 감싸는 부분|The collar of my overcoat is black.|제 외투는 옷깃이 검은색이에요.
 collar|2|일상/자연|명사|목걸이/개 목걸이/동물 목걸이/목줄|반려동물의 목에 두르는 띠|Her dog has a blue collar with a name tag.|그녀의 개는 이름표가 달린 파란 목걸이를 하고 있어요.
 domestic|3|여행/사회|형용사|국내의/국내선의/국내|한 나라의 안과 밖을 구분할 때|Which terminal handles domestic flights?|국내선은 어느 터미널에서 타나요?
 domestic|4|일상/사회|형용사|가정의/가정 내의/집안의|집에서 가족이 생활하는 일과 관련될 때|We share the domestic chores.|우리는 집안일을 나눠서 해요.

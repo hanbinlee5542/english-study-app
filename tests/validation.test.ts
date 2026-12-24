@@ -153,6 +153,38 @@ it('honors seven, zero and incomplete inventories without widening during review
  expect(initialProfile().prefs.assessed).toBeNull()
 })
 
+it('keeps the sleeping sense of dream separate from hope while restoring older answer keys',()=>{
+ const dream=word('dream')
+ const current=question(inSense(dream,'꿈'),'meaning',baseItems)
+ const goal=question(inSense(dream,'희망'),'meaning',baseItems)
+ expect(current.edition).toBe(1)
+ expect(goal.edition).toBeUndefined()
+ expect(check(askedItem(dream,goal),goal,'꿈')).toBe('correct')
+ expect(check(askedItem(dream,goal),goal,'희망')).toBe('correct')
+ for(const q of [current,{...current,edition:undefined},{...current,edition:undefined,sense:undefined}]){
+  const s=begin('꿈의 뜻',[q])
+  const state=edit(setSession(initialProfile(),s),s.id,{draft:'희망'})
+  const restored=verify(JSON.parse(JSON.stringify(state)),lookup)
+  const item=askedItem(dream,q)
+  expect(check(item,q,'꿈')).toBe('correct')
+  const profile=submit(restored,s.id,q.id,item,false,Date.now(),baseItems)
+  const [attempt]=Object.values(profile.attempts)
+  expect(attempt.result).toBe(q.edition?'wrong':'correct')
+  expect(attempt.edition).toBe(q.edition)
+  expect(verify(profile,lookup).sessions[s.id].submitted).toBe(attempt.id)
+  expect(askedItem(dream,{...q,edition:attempt.edition,sense:attempt.sense}).meanings).toEqual(item.meanings)
+  if(q.edition){
+   const retry=next(profile,s.id,attempt.id,baseItems).sessions[s.id].queue[1]
+   expect(retry).toMatchObject({sense:'꿈',edition:1,retry:2})
+   expect(check(askedItem(dream,retry),retry,'희망')).toBe('wrong')
+  }
+ }
+ for(const changed of [{...current,edition:2},{...goal,edition:1},{...current,item:'user-dream'}]){
+  const state=setSession(initialProfile(),begin('허용하지 않는 버전',[changed]))
+  expect(()=>verify(state,lookup)).toThrow()
+ }
+})
+
 it('explains beginner examples with their own usage while keeping the dictionary key',()=>{
  const at=(en:string,token:string)=>wordLinks({id:'sample',en,ko:'테스트',grade:0,topic:'일상',level:3}).find(l=>l.token===token)
  for(const [en,token,display,meaning] of [
@@ -177,6 +209,20 @@ it('explains beginner examples with their own usage while keeping the dictionary
  expect(at('Take a step back.','Take')).toMatchObject({ambiguous:true,usage:{gloss:'걸음을 내딛다'}})
  expect(at('The ship left the port at noon.','left')?.item.ko).toBe('떠나다')
  expect(at('She left her keys at home.','left')?.item.ko).toBe('남기다')
+ expect(at('I left the rice in the rice cooker.','left')?.item.ko).toBe('남기다')
+ expect(at('I left a voicemail for my teacher.','left')?.item.ko).toBe('남기다')
+ expect(at('Was that a whale or a dolphin?','that')?.item.ko).toBe('저것')
+ expect(at('I bit my lower lip.','bit')?.item.en).toBe('bite')
+ expect(at('The barista drew a heart on my cappuccino.','heart')?.usage?.gloss).toBe('하트 모양')
+ const restroom=sentenceReading(word('restroom'),word('restroom').example!)
+ expect(restroom.notes).toContainEqual({short:'Excuse me',long:'실례합니다'})
+ expect(restroom.links.some(l=>l.item.ko==='변명')).toBe(false)
+ expect(word('t-shirt').ipa).toBe('ˈtiˌʃɝt')
+ const lot=inSense(word('lot'),'많음')
+ const amount=question(lot,'meaning',baseItems)
+ expect(amount.edition).toBe(1)
+ expect(askedItem(lot,{...amount,edition:undefined}).meanings).toEqual(['무리'])
+ expect(check(lot,amount,'무리')).not.toBe('correct')
  expect(at('We travel by train every summer.','train')?.item.ko).toBe('기차')
  expect(at('We train every summer.','train')?.item.ko).toBe('훈련하다')
  expect(at('Can you eat noodles with chopsticks?','with')?.usage?.gloss).toBe('~로')

@@ -15,13 +15,13 @@ spell slowly|Could you spell your name slowly?|이름 철자를 천천히 말씀
 guess|Can you guess the answer?|답을 짐작할 수 있나요?
 smart quickly|Our dog is smart and learns quickly.|우리 개는 똑똑해서 금방 배워요.
 office third|My office is on the third floor.|제 사무실은 3층에 있어요.
-business|My aunt runs a small business.|이모는 작은 사업을 하세요.
+business|My aunt runs a small business.|이모는 작은 사업체를 운영하세요.|run은 가게나 회사를 운영한다는 뜻으로도 써요.
 company factory worker:workers hundred|The company has a hundred factory workers.|그 회사에는 공장 근로자가 100명 있어요.
 meeting|I'll send you an email after the meeting.|회의가 끝나면 이메일을 보낼게요.
 manager salesperson|The salesperson asked the manager for help.|판매원이 관리자에게 도움을 청했어요.
 boss workplace|My boss showed me around my new workplace.|상사가 새 직장을 안내해 줬어요.
 doctor nurse hospital|My dad is a nurse and my mom is a doctor at the same hospital.|아빠는 간호사이고 엄마는 같은 병원에서 의사로 일하세요.
-police someone|Someone called the police.|누군가 경찰을 불렀어요.|경찰 전체를 부를 땐 the police, 한 명은 a police officer라고 해요.
+police someone|Someone called the police.|누군가 경찰에 신고했어요.|경찰을 통틀어 말할 때는 the police, 경찰관 한 명은 a police officer라고 해요.
 dentist twice|I see the dentist twice a year.|저는 일 년에 두 번 치과 진료를 받아요.
 leader each|Each group needs a leader.|각 모둠에는 리더가 필요해요.
 laptop screen|My laptop screen is dark.|제 노트북 화면이 어두워요.
@@ -32,9 +32,9 @@ app|The app helps me remember new words.|그 앱은 새 단어를 기억하는 �
 neck shoulder:shoulders|Slowly move your neck and shoulders.|목과 어깨를 천천히 움직이세요.
 finger:fingers toe:toes|My fingers and toes are cold.|손가락과 발가락이 시려요.
 knee hurt:hurts|My left knee hurts when I walk.|걸으면 왼쪽 무릎이 아파요.|아픈 부위를 주어로 두고 hurts를 붙일 수 있어요.
-stomach|I can hear my stomach growling.|배에서 꼬르륵 소리가 나는 게 들려요.
+stomach|My stomach hurts.|배가 아파요.
 health heart|They talked about heart health.|그들은 심장 건강에 관해 이야기했어요.
-lip|I bit my lower lip.|아랫입술을 깨물었어요.
+lip|I bit my lower lip.|아랫입술을 깨물었어요.|bit는 ‘물다’라는 뜻의 bite의 과거형이에요. lower lip은 아랫입술이에요.
 medicine fever|He took some medicine for his fever.|그는 열이 나서 약을 먹었어요.|약을 먹는다고 말할 때는 take medicine이라고 해요.
 headache|I have a headache.|머리가 아파요.
 pain|Do you feel any pain in your back?|허리에 통증이 있나요?
@@ -45,9 +45,9 @@ feeling:feelings|It's hard to talk about my feelings.|제 감정을 말하기가
 luck|Good luck on your exam!|시험 잘 봐요!
 hate|I hate waiting in line.|저는 줄 서서 기다리는 걸 정말 싫어해요.
 afraid|Are you afraid of spiders?|거미가 무서워요?|afraid of 뒤에 두려워하는 대상을 붙여요.
-scared|I was scared when the lights went out.|불이 꺼졌을 때 무서웠어요.
+scared|I was scared when the lights went out.|불이 꺼졌을 때 무서웠어요.|불이 꺼졌을 때는 the lights went out이라고 해요.
 sorry okay|I'm sorry. Are you okay?|미안해요. 괜찮아요?
 glad|I'm glad you're here.|와 주셔서 기뻐요.
 excited|We're excited about the trip.|우리는 여행을 앞두고 신이 났어요.
-bored easily|I get bored easily.|저는 쉽게 지루해져요.|내가 지루함을 느끼면 bored, 무언가가 지루함을 주면 boring이에요.
+bored easily|I get bored easily.|저는 쉽게 지루해져요.|내가 지루하면 bored, 나를 지루하게 하는 것은 boring이라고 해요.
 shy quite|I was quite shy as a child.|저는 어릴 때 수줍음이 꽤 많았어요.

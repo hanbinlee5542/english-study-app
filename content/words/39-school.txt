@@ -19,7 +19,7 @@ extracurricular 정규 수업 외의/과외의/교과 외의/방과 후의
 truancy 무단결석/수업을 빼먹는 일
 # 수와 도형
 @1 학교 명사
-kilogram 킬로그램/킬로
+kilogram 킬로그램/킬로/kg
 @2 학교 명사
 oval 타원/타원형/달걀 모양
 @2 학교 형용사
@@ -53,7 +53,7 @@ ellipsis 줄임표/말줄임표/생략;parenthesis 괄호/소괄호/둥근괄호
 reflexive 재귀의/재귀적인/재귀형의
 # 수량과 순서
 @1 일상 수사
-million 백만/100만/1000000;sixth 여섯 번째/여섯째/6번째;seventh 일곱 번째/일곱째/7번째;eighth 여덟 번째/여덟째/8번째;ninth 아홉 번째/아홉째/9번째;tenth 열 번째/열째/10번째;eleventh 열한 번째/열한째/11번째;twelfth 열두 번째/열두째/12번째
+million 백만/100만/1000000;sixth 여섯 번째/여섯째/6번째;seventh 일곱 번째/일곱째/7번째;eighth 여덟 번째/여덟째/8번째;ninth 아홉 번째/아홉째/9번째;tenth 열 번째/열째/10번째/10위;eleventh 열한 번째/열한째/11번째;twelfth 열두 번째/열두째/12번째
 @2 일상 수사
 thirteenth 열세 번째/열셋째/13번째;fourteenth 열네 번째/열넷째/14번째;fifteenth 열다섯 번째/열다섯째/15번째;sixteenth 열여섯 번째/열여섯째/16번째;seventeenth 열일곱 번째/열일곱째/17번째;eighteenth 열여덟 번째/열여덟째/18번째;nineteenth 열아홉 번째/열아홉째/19번째;twentieth 스무 번째/스무째/20번째;thirtieth 서른 번째/서른째/30번째
 @3 일상 수사

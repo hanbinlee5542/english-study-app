@@ -1,7 +1,7 @@
 @1 직장 명사
 job 직업/일;office 사무실;business 사업/업무;company 회사;computer 컴퓨터;meeting 회의/모임;email 이메일;worker 노동자/근로자;manager 관리자/매니저;boss 상사/사장;doctor 의사;nurse 간호사;police 경찰;farmer 농부;driver 운전사;shop 가게;salesperson 판매원;factory 공장;workplace 직장/일터;uniform 유니폼
 @2 직장 명사
-career 직업 경력/경력;profession 직업/전문직;engineer 엔지니어/기술자;dentist 치과 의사;lawyer 변호사;architect 건축가;secretary 비서;mechanic 정비사;builder 건축업자;cleaner 청소부/세제;assistant 조수/보조원;staff 직원/직원들;employee 직원/고용인;employer 고용주;leader 지도자/책임자;colleague 동료/직장 동료;teamwork 팀워크/협동;interview 면접/인터뷰;resume 이력서;salary 급여/월급;wage 임금;income 소득/수입;training 교육/훈련;skill 능력/기술;experience 경력/경험;form 양식/형태;file 파일/서류철;document 문서;paperwork 서류 작업;signature 서명;report 보고서;copy 사본;organization 조직/단체;address 주소;call 통화;reply 답장/대답;discussion 논의;meeting 회의;plan 계획;purpose 목적;future 미래;group 집단;task 업무;problem 문제;solution 해결책/해법;change 변화;project 사업;team 팀;company 회사;office 사무실;product 제품;customer 고객;order 주문;trade 무역/거래;industry 산업;cost 비용;money 돈;profit 이익/수익;loss 손실/분실;businessman 사업가;banker 은행원/금융인
+career 직업 경력/경력;profession 직업/전문직;engineer 엔지니어/기술자;dentist 치과 의사;lawyer 변호사;architect 건축가;secretary 비서;mechanic 정비사;builder 건축업자;cleaner 청소부/세제;assistant 조수/보조원;staff 직원/직원들;employee 직원/고용인;employer 고용주;leader 지도자/책임자/리더;colleague 동료/직장 동료;teamwork 팀워크/협동;interview 면접/인터뷰;resume 이력서;salary 급여/월급;wage 임금;income 소득/수입;training 교육/훈련;skill 능력/기술;experience 경력/경험;form 양식/형태;file 파일/서류철;document 문서;paperwork 서류 작업;signature 서명;report 보고서;copy 사본;organization 조직/단체;address 주소;call 통화;reply 답장/대답;discussion 논의;meeting 회의;plan 계획;purpose 목적;future 미래;group 집단;task 업무;problem 문제;solution 해결책/해법;change 변화;project 사업;team 팀;company 회사;office 사무실;product 제품;customer 고객;order 주문;trade 무역/거래;industry 산업;cost 비용;money 돈;profit 이익/수익;loss 손실/분실;businessman 사업가;banker 은행원/금융인
 @2 직장 동사
 apply 지원하다;interview 면접하다/인터뷰하다;accept 받아들이다/수락하다;sign 서명하다;start 시작하다;earn 벌다;pay 지불하다;plan 계획하다;work 일하다;sell 팔다;produce 생산하다;send 보내다;reply 답장하다/대답하다;receive 받다;print 인쇄하다;discuss 상의하다;explain 설명하다;offer 제안하다;check 확인하다;save 저축하다;decide 결정하다;join 합류하다;agree 동의하다;arrange 준비하다;carry 나르다;improve 개선하다
 @2 직장 형용사
@@ -31,7 +31,7 @@ arbitration 중재;liquidation 청산;insolvency 지급 불능;remuneration 보�
 @6 직장 동사
 relinquish 포기하다/내주다;stipulate 명시하다/규정하다;renegotiate 재협상하다;ratify 비준하다;expedite 신속히 처리하다;outsource 외부에 위탁하다;liquidate 청산하다;subsidize 보조금을 주다;undermine 약화시키다;surpass 능가하다
 @1 기술 명사
-screen 화면/스크린;computer 컴퓨터;phone 전화기;laptop 노트북 컴퓨터/노트북;mouse 마우스/쥐;camera 카메라;Internet 인터넷;website 웹사이트;password 비밀번호;app 앱/응용 프로그램;video 동영상;file 파일;photo 사진;message 메시지;game 게임;email 이메일
+screen 화면/스크린;computer 컴퓨터;phone 전화기;laptop 노트북 컴퓨터/노트북;mouse 마우스/쥐;camera 카메라;Internet 인터넷;website 웹사이트/사이트;password 비밀번호/암호;app 앱/응용 프로그램/어플/애플리케이션/어플리케이션;video 동영상;file 파일;photo 사진;message 메시지;game 게임;email 이메일
 @2 기술 명사
 keyboard 키보드;printer 프린터;monitor 모니터;smartphone 스마트폰;tablet 태블릿/정제;machine 기계;robot 로봇;technology 기술;device 기기/장치;tool 도구;system 체계;network 네트워크/통신망;software 소프트웨어;hardware 하드웨어;data 데이터/자료;code 코드/부호;button 버튼;page 웹페이지;account 계정;link 링크/연결;user 사용자;profile 프로필;post 게시물/우편;comment 댓글/의견;address 주소;image 이미지;speaker 스피커/발표자;headphones 헤드폰;earphone 이어폰;microphone 마이크;charger 충전기;cable 케이블/전선;electricity 전기;power 전력/힘;energy 에너지;engine 동력 장치;signal 신호;memory 기억 장치
 @2 기술 동사

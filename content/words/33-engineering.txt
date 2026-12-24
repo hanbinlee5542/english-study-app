@@ -1,6 +1,6 @@
 # 치수와 모양
 @1 학교 명사
-inch 인치;centimeter 센티미터
+inch 인치;centimeter 센티미터/센티/cm
 @2 학교 명사
 millimeter 밀리미터;cube 정육면체;cone 원뿔;curve 곡선/커브;pyramid 피라미드/각뿔;calculation 계산/산출
 @2 학교 형용사

@@ -30,12 +30,12 @@ shiny|I found a shiny green beetle in the garden.|정원에서 초록빛이 반�
 heart-shaped|Pour the chocolate into a heart-shaped mold.|초콜릿을 하트 모양 틀에 부으세요.|모양을 나타내는 명사 뒤에 -shaped를 붙여요.
 haircut|Your new haircut looks cool.|새 머리 스타일 멋있네요.|머리를 잘랐다거나 머리 모양이 바뀌었다는 뜻으로 모두 써요.|get a haircut · 머리를 자르다
 bedtime|My dad used to read me a fairy tale at bedtime.|아빠는 제가 잠들기 전에 동화를 읽어 주곤 하셨어요.|평소 잠자리에 드는 시각을 말해요.|a bedtime story · 잠자리에서 들려주는 이야기
-lunchtime|Things get hectic around lunchtime.|점심시간쯤이면 정신없이 바빠져요.|around lunchtime은 정각을 정하지 않고 점심 무렵을 말해요.
+lunchtime|The cafe gets busy around lunchtime.|카페는 점심시간쯤이면 붐벼요.|around lunchtime은 정각을 정하지 않고 점심 무렵을 말해요.
 cardboard|I made a robot costume out of cardboard.|두꺼운 종이로 로봇 의상을 만들었어요.|상자에 주로 쓰는 두꺼운 종이를 말해요.|a cardboard box · 종이 상자
 layer|The box has a double layer of paper.|상자에는 종이가 두 겹으로 덧대어져 있어요.|물건이 겹쳐 있을 때 한 겹을 a layer of로 나타낼 수 있어요.|a thin layer of ice · 얇은 얼음층
 knot|Can you help me untie this knot?|이 매듭 푸는 것 좀 도와줄래요?|첫 글자 k는 소리가 나지 않아요.|tie a knot · 매듭을 묶다
 plenty|This room gets plenty of sunlight in the morning.|이 방은 아침에 햇빛이 잘 들어요.|plenty of 뒤에는 셀 수 있는 명사의 복수형과 셀 수 없는 명사가 모두 올 수 있어요.|plenty of time · 충분한 시간
-badge:badges|We must wear badges at work.|회사에서는 명찰을 꼭 달아야 해요.|이름이나 소속을 보여 주려고 옷에 달거나 목에 걸어요.|an ID badge · 신분증
+badge:badges|We must wear name badges at work.|회사에서는 명찰을 꼭 달아야 해요.|이름이나 소속을 보여 주려고 옷에 달거나 목에 걸어요.|an ID badge · 신분증
 certainty|We can predict the result with some degree of certainty.|결과를 어느 정도 확신을 가지고 예측할 수 있어요.|얼마나 확신하는지 말할 때 with certainty를 써요.
 timing|Timing is critical to the success of this project.|이 사업이 성공하려면 시기를 잘 맞추는 것이 결정적이에요.|어떤 일을 하는 시점이 적절한지를 말할 때 써요.|perfect timing · 딱 좋은 타이밍
 windowsill|My windowsill is crowded with little cacti.|우리 집 창턱은 작은 선인장들로 가득해요.|창문 바로 아래에 길게 튀어나온 부분을 말해요.
@@ -59,7 +59,7 @@ dart:darted|A tiny gecko darted up the wall.|작은 도마뱀붙이 한 마리�
 rustle:rustled|The wind rustled through the treetops.|나무 꼭대기 사이로 바람이 불어 나뭇잎이 바스락거렸어요.|나뭇잎이나 종이가 서로 스치며 내는 가벼운 소리예요.
 sway:swayed|Tall grass swayed in the wind across the prairie.|대초원 곳곳에서 키 큰 풀이 바람에 일렁였어요.|한쪽에서 반대쪽으로 천천히 흔들리는 모습에 써요.|sway from side to side · 좌우로 흔들리다
 ink|This pen is out of ink.|이 펜은 잉크가 다 떨어졌어요.|글을 쓰는 잉크와 오징어가 내뿜는 먹물을 모두 가리켜요.
-bookshop|Her ambition is to open a bookshop by the sea.|그녀의 포부는 바닷가에 서점을 여는 거예요.|미국에서는 bookstore도 흔히 써요.
+bookshop|She works at a bookshop by the sea.|그녀는 바닷가 서점에서 일해요.|미국에서는 bookstore도 흔히 써요.
 syllable|The accent falls on the first syllable.|첫 음절에 강세가 와요.|소리 내어 읽을 때 모음 소리를 중심으로 나뉘는 단위예요.|a two-syllable word · 두 음절 단어
 magnet|My physics professor showed us how a magnet works.|물리학 교수님이 자석의 원리를 보여 주셨어요.|철 같은 물질을 끌어당기는 물체예요.|a fridge magnet · 냉장고 자석
 spaceship|Let's pretend we're on a spaceship.|우리가 우주선에 타고 있는 척하자.|우주를 여행할 수 있는 탈것이에요.

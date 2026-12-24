@@ -1,6 +1,6 @@
 # 운동 종목과 활동
 @1 취미 명사
-handball 핸드볼;rugby 럭비;boxing 권투/복싱;karate 가라테/공수도;taekwondo 태권도;judo 유도;climbing 등반/등산/클라이밍
+handball 핸드볼;rugby 럭비;boxing 권투/복싱;karate 가라테/공수도/가라데;taekwondo 태권도;judo 유도;climbing 등반/등산/클라이밍
 @2 취미 명사
 sailing 요트 타기/항해/세일링;rowing 조정/노 젓기;wrestling 레슬링/씨름;gymnastics 체조/기계 체조;fencing 펜싱/검술;diving 다이빙/잠수;archery 양궁/활쏘기;weightlifting 역도/웨이트 트레이닝;racing 경주/레이싱/경마;cheerleading 치어리딩/응원 활동
 snorkeling 스노클링;sledding 썰매 타기;aerobics 에어로빅/유산소 운동;ping-pong 탁구
@@ -40,7 +40,7 @@ bounce 튀다/튀기다;dribble 드리블하다/공을 몰다/공을 튀기며 �
 tackle 태클하다/몸으로 저지하다;dunk 덩크 슛을 하다/덩크하다;boo 야유하다/야유를 보내다
 # 경기장과 장비
 @1 취미 명사
-jersey 운동복 상의/유니폼 상의/저지/유니폼;sled 썰매;goggles 고글/물안경/보안경
+jersey 운동복 상의/유니폼 상의/저지/유니폼;sled 썰매;goggles 고글/물안경/보안경/수경
 @2 취미 명사
 hoop 농구 골대의 링/고리/농구 골대/후프;puck 아이스하키 퍽/퍽;goalpost 골대 기둥/골포스트/골대;trampoline 트램펄린/방방;stopwatch 초시계/스톱워치;skatepark 스케이트보드 공원/스케이트파크;swimwear 수영복/수영용 의류;snorkel 스노클/잠수용 호흡관;wetsuit 잠수복/웨트슈트/보온용 잠수복;treadmill 러닝머신/트레드밀/런닝머신
 dumbbell 아령/덤벨;sportswear 운동복/스포츠 의류

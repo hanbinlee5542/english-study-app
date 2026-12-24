@@ -165,6 +165,41 @@ for(const [name,n] of [['단어 암기',1],['듣기',1],['말하기',3],['영작
   await viewport(page)
  })
 }
+test('G09 — mobile flow restores the corrected dream answer key after reloading offline',async({page,context})=>{
+ await page.setViewportSize({width:320,height:640})
+ await page.goto('/#learn')
+ await waitForOfflinePack(page)
+ await page.getByLabel('어휘 수준').selectOption('1')
+ await page.getByLabel('주제 직접 입력').fill('잠자는 동안')
+ await button(page,'객관식').click()
+ await button(page,'한국어 → 영어').click()
+ await button(page,'1문제 시작하기').click()
+ const entry=(await current(page)).queue[0]
+ confirmed(entry,1)
+ expect(entry).toMatchObject({item:'base-dream',type:'meaning',sense:'꿈',edition:1})
+ await expect(page.locator('.exercise')).toContainText('잠자는 동안')
+ await context.setOffline(true)
+ await page.getByLabel('내 답').fill('희망')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ await expect(page.locator('.solution')).toContainText('꿈')
+ await button(page,'다음').click()
+ await page.reload()
+ // Reload immediately. The app restores any pending local edit before
+ // showing the question and then commits it back to IndexedDB.
+ await expect(page.locator('.badges')).toContainText('마무리 복습')
+ await expect(page.locator('.exercise')).toContainText('잠자는 동안')
+ const id=page.url().split('#study/')[1]
+ await expect.poll(async()=> (await guest(page)).sessions[id]?.queue[1]).toMatchObject({sense:'꿈',edition:1,retry:2})
+ await page.getByLabel('내 답').fill('꿈')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await button(page,'자세한 해설').click()
+ await expect(page.locator('.example-text').first()).toHaveText('I had a strange dream last night.')
+ await viewport(page)
+ await page.screenshot({path:'.local/grade-dream-320.png',animations:'disabled',scale:'css'})
+})
+
 test('G08 — mobile flow explains take a trip without saving a guessed sense of take',async({page,context})=>{
  await page.setViewportSize({width:320,height:628})
  await page.goto('/#learn')

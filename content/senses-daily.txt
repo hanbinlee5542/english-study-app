@@ -3,7 +3,7 @@ account|2|쇼핑/직장|명사|계좌/통장/은행 계좌|은행에 돈을 넣�
 account|2|기술|명사|계정/사용자 계정|앱에서 로그인할 때|Create a new account with your email.|이메일로 새 계정을 만드세요.
 account|4|사회|명사|설명/보고/기록|목격자가 전하는 사건 경위|She gave a detailed account of the incident.|그녀는 사건 경위를 자세히 설명했어요.
 cloud|1|기술|명사|클라우드/온라인 저장 공간|여러 기기에서 파일을 열 때|I keep my photos in the cloud.|저는 사진을 클라우드에 보관해요.
-cloud|1|자연|명사|구름|하늘에서 해를 가리는 것|A cloud covered the sun.|구름 한 점이 해를 가렸어요.
+cloud|1|자연|명사|구름|하늘에서 해를 가리는 것|A cloud covered the sun.|구름이 해를 가렸어요.
 outlet|3|쇼핑|명사|할인 매장/아울렛/판매점|옷을 저렴하게 살 때|We stopped at a shoe outlet.|신발 할인 매장에 들렀어요.
 outlet|3|기술/일상|명사|콘센트/전원 소켓|벽에 플러그를 꽂는 곳|Is there an outlet near the desk?|책상 근처에 콘센트가 있나요?
 outlet|4|감정|명사|분출구/해소 수단|쌓인 스트레스를 풀 때|Music is a great outlet for my stress.|음악은 제게 좋은 스트레스 해소 수단이에요.
@@ -12,7 +12,7 @@ port|3|기술|명사|연결 단자/포트/단자|컴퓨터에 케이블을 꽂�
 cell|4|건강/자연|명사|세포|생물의 가장 기본적인 단위|The cell divides into two.|세포가 둘로 나뉘어요.
 cell|4|사회|명사|감방/독방|교도소 안의 작은 방|The door of the cell was locked.|감방 문은 잠겨 있었어요.
 cell|4|기술/직장|명사|셀/칸|스프레드시트에서 값을 넣는 곳|Type the total in the last cell.|맨 마지막 칸에 합계를 입력하세요.
-desktop|1|기술|명사|데스크톱 컴퓨터/데스크톱|노트북과 달리 한곳에 두고 쓰는 기기|I use a desktop at work.|직장에서는 데스크톱 컴퓨터를 써요.
+desktop|1|기술|명사|데스크톱 컴퓨터/데스크톱/데스크탑/데스크탑 컴퓨터|노트북과 달리 한곳에 두고 쓰는 기기|I use a desktop at work.|직장에서는 데스크톱 컴퓨터를 써요.
 desktop|2|기술|명사|바탕 화면|컴퓨터의 여러 아이콘이 보일 때|Drag the folder to your desktop.|폴더를 바탕 화면으로 끌어다 놓으세요.
 button|1|쇼핑/일상|명사|단추|셔츠 앞을 여밀 때|My shirt has a white button.|제 셔츠에는 흰색 단추가 하나 있어요.
 button|1|기술|명사|버튼/누름 단추|기기를 켤 때|Press the power button.|전원 버튼을 누르세요.

@@ -49,7 +49,7 @@ clove|3|음식|명사|마늘 한 쪽/한 쪽/쪽|통마늘을 작게 나눈 한 
 clove|4|음식|명사|정향/정향나무 꽃봉오리|향을 내기 위해 쓰는 말린 꽃봉오리|Add a clove to the hot cider.|따뜻한 사과 음료에 정향 하나를 넣으세요.
 pit|3|음식|명사|과일 씨/단단한 씨/씨|복숭아나 아보카도 가운데의 단단한 부분|Remove the pit from the peach.|복숭아에서 씨를 빼세요.
 pit|3|자연|명사|구덩이/구멍/움푹 팬 곳|땅을 깊게 판 자리|We dug a pit in the sand.|우리는 모래에 구덩이를 팠어요.
-bunch|1|음식/자연|명사|송이/다발/묶음|포도나 꽃처럼 여럿이 붙은 것의 단위|I bought a bunch of grapes.|포도 한 송이를 샀어요.
+bunch|1|음식/자연|명사|송이/다발/묶음/한 송이/한 다발|포도나 꽃처럼 여럿이 붙은 것의 단위|I bought a bunch of grapes.|포도 한 송이를 샀어요.
 bunch|2|일상|명사|무리/여럿/한 무리/많은 수|여러 사람이나 물건을 편하게 가리킬 때|A bunch of friends came over.|친구 여럿이 집에 놀러 왔어요.
 kernel|4|음식/자연|명사|알맹이/낟알/알|옥수수에 하나씩 붙어 있는 부분|A kernel of corn fell off the cob.|옥수수 한 알이 이삭에서 떨어졌어요.
 kernel|5|기술|명사|커널/운영 체제의 핵심 부분|컴퓨터의 메모리와 장치를 관리하는 부분|The update includes a new kernel.|이번 업데이트에는 새 커널이 포함돼요.

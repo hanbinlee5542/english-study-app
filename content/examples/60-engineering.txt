@@ -1,4 +1,4 @@
-inch|The shelf is an inch too wide.|선반이 딱 1인치 더 넓어서 안 들어가요.|an inch too wide는 필요한 너비보다 1인치 더 넓다는 말이에요.
+inch|The shelf is an inch too wide.|선반이 필요한 폭보다 1인치 더 넓어요.|an inch too wide는 필요한 너비보다 1인치 더 넓다는 말이에요.
 centimeter:centimeters|My son grew three centimeters this summer.|아들이 올여름에 3센티미터 컸어요.|미국식 철자는 centimeter, 영국식은 centimetre예요.
 millimeter:millimeters|This glass is five millimeters thick.|이 유리의 두께는 5밀리미터예요.|숫자와 단위 뒤에 thick을 붙여 두께를 표현해요.
 cube:cubes|Cut the cheese into small cubes.|치즈를 작은 정육면체 모양으로 썰어 주세요.|각얼음 한 개는 an ice cube라고 해요.

@@ -1,12 +1,12 @@
 @0 일상 명사
 grandma 할머니;grandpa 할아버지;grandparent 조부모 중 한 사람;mommy 엄마;daddy 아빠;sir 선생님/남성에 대한 존칭;lady 숙녀/여성;balloon 풍선;crayon 크레용
 @1 일상 명사
-grandson 손자;granddaughter 손녀;grandchild 손주;nephew 남자 조카;niece 여자 조카;teen 십 대;twin 쌍둥이;boyfriend 남자 친구;girlfriend 여자 친구;gentleman 신사;male 남성/수컷;female 여성/암컷;roommate 룸메이트/방을 함께 쓰는 사람;lot 많음/무리;bit 조금/약간;moment 잠깐/순간;midday 정오;beginning 시작
-stair 계단 한 단;attic 다락방;toilet 화장실/변기;bathtub 욕조;bath 목욕;shampoo 샴푸;couch 소파;rug 깔개/작은 카펫;armchair 팔걸이의자;stool 등받이 없는 의자;bookcase 책장;bookshelf 책꽂이;cupboard 찬장;cabinet 수납장/캐비닛;fridge 냉장고;broom 빗자루;mop 대걸레;purse 핸드백/지갑;bell 종/벨;doorbell 초인종
+grandson 손자;granddaughter 손녀;grandchild 손주/손자녀;nephew 남자 조카;niece 여자 조카;teen 십 대/10대/십 대 청소년/청소년;twin 쌍둥이;boyfriend 남자 친구/남친;girlfriend 여자 친구/여친;gentleman 신사;male 남성/수컷/남자;female 여성/암컷/여자;roommate 룸메이트/방을 함께 쓰는 사람;lot 많음/무리;bit 조금/약간;moment 잠깐/순간/잠시;midday 정오/낮 12시/한낮;beginning 시작/처음/시작 부분
+stair 계단 한 단/계단 한 칸;attic 다락방/다락;toilet 화장실/변기;bathtub 욕조;bath 목욕;shampoo 샴푸;couch 소파;rug 깔개/작은 카펫/러그;armchair 팔걸이의자/팔걸이가 있는 의자/안락의자;stool 등받이 없는 의자/스툴/등받이 없는 걸상;bookcase 책장;bookshelf 책꽂이/책장/책 선반;cupboard 찬장;cabinet 수납장/캐비닛/보관함;fridge 냉장고;broom 빗자루;mop 대걸레;purse 핸드백/지갑;bell 종/벨;doorbell 초인종
 @1 쇼핑 명사
-clothing 의류/옷;trousers 바지;shorts 반바지;T-shirt 티셔츠;sneaker 운동화;slipper 실내화/슬리퍼;sandal 샌들
+clothing 의류/옷/의복;trousers 바지;shorts 반바지;T-shirt 티셔츠;sneaker 운동화/스니커즈/스니커;slipper 실내화/슬리퍼;sandal 샌들
 @1 음식 명사
-breadstick 막대 빵;burger 햄버거;fries 감자튀김;kiwi 키위;mango 망고;milkshake 밀크셰이크;donut 도넛
+breadstick 막대 빵/브레드스틱/막대 모양 빵;burger 햄버거/버거;fries 감자튀김/프렌치프라이/프렌치프라이즈;kiwi 키위;mango 망고;milkshake 밀크셰이크/밀크쉐이크;donut 도넛/도너츠
 @2 일상 부사
 abroad 해외에서/해외로;everywhere 모든 곳에/어디에나;somewhere 어딘가에;anywhere 어디든/어딘가에;nowhere 아무 데도/어디에도;downstairs 아래층으로/아래층에서;upstairs 위층으로/위층에서;indoors 실내에서/실내로;outdoors 야외에서/야외로;ahead 앞으로/앞에;forward 앞으로;backward 뒤로/거꾸로;apart 떨어져/따로;instead 대신에;else 그 밖에/다른;anyway 어쨌든;actually 사실은/실제로;certainly 확실히/물론;probably 아마도/십중팔구;possibly 어쩌면/혹시;exactly 정확히/바로;especially 특히;normally 보통/정상적으로;regularly 규칙적으로/정기적으로;mostly 주로/대부분;generally 일반적으로;recently 최근에;immediately 즉시/바로;ever 언젠가/한 번이라도;hardly 거의 안/거의 못;suddenly 갑자기;completely 완전히;nearly 거의;rather 다소/꽤;directly 곧장/직접;differently 다르게;correctly 정확하게/올바르게;clearly 분명하게/또렷하게;simply 간단히/단지;quietly 조용히;loudly 큰 소리로;happily 행복하게/기쁘게;sadly 슬프게/안타깝게도;luckily 다행히;unfortunately 불행하게도/안타깝게도;frequently 자주;rarely 드물게/좀처럼 안;altogether 모두 합쳐/전적으로
 @2 일상 동사

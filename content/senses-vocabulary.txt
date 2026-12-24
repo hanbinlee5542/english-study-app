@@ -1,5 +1,5 @@
 # 예문에서 품사와 의미를 구별하는 표제어
-second|1|일상|수사|두 번째/둘째|차례를 나타내는 말|We meet on the second and fourth Fridays of the month.|매달 두 번째와 네 번째 금요일에 만나요.
+second|1|일상|수사|두 번째/둘째/2번째|차례를 나타내는 말|We meet on the second and fourth Fridays of the month.|매달 두 번째와 네 번째 금요일에 만나요.
 mark|3|건강|명사|자국|물체가 눌리거나 긁혀서 피부에 남은 흔적|The strap left a red mark on my shoulder.|끈에 눌려 어깨에 빨간 자국이 남았어요.
 slice|2|음식|명사|얇은 조각/한 조각|빵이나 햄을 얇게 썬 한 장|I'd like a thin slice of ham.|얇게 썬 햄 한 장 주세요.
 hand|0|건강|명사|손|팔 끝에 있는 몸의 일부|Wash your face and hands.|얼굴과 손을 씻으세요.
@@ -126,16 +126,16 @@ plus|1|학교|전치사|더하기/~을 더한/플러스|두 수의 합을 말로
 minus|1|학교|명사|빼기 기호/마이너스 기호/빼기/마이너스|뺄셈에서 두 수 사이에 쓰는 부호|You forgot the minus sign.|빼기 기호를 빠뜨렸어요.
 minus|1|학교|전치사|빼기/~을 뺀/마이너스|어떤 수에서 다른 수를 덜어 낼 때|Five minus two is three.|5 빼기 2는 3이에요.
 minus|2|자연|형용사|영하의/영하/마이너스의|기온이 0도 아래인 경우|It was minus five degrees this morning.|오늘 아침 기온은 영하 5도였어요.
-french|1|학교|명사|프랑스어/불어|파리에서 일상적으로 사용하는 언어|Do you speak French?|프랑스어를 하세요?
+french|1|학교|명사|프랑스어/불어/프랑스 말|파리에서 일상적으로 사용하는 언어|Do you speak French?|프랑스어를 하세요?
 french|1|학교/여행|형용사|프랑스의/프랑스식의/프랑스 사람의/프랑스어의|파리가 수도인 나라와 관련된 것을 꾸밀 때|She speaks English with a French accent.|그녀는 프랑스 억양으로 영어를 해요.
-spanish|1|학교|명사|스페인어/서반아어|마드리드와 멕시코시티에서 쓰는 언어|Is your brother fluent in Spanish?|형이 스페인어를 유창하게 하나요?
+spanish|1|학교|명사|스페인어/서반아어|마드리드와 멕시코시티에서 쓰는 언어|Does your brother speak Spanish?|형은 스페인어를 할 줄 아나요?
 spanish|1|학교/여행|형용사|스페인의/스페인식의/스페인 사람의/스페인어의|마드리드가 수도인 나라와 관련된 것을 꾸밀 때|We had dinner at a Spanish restaurant.|우리는 스페인 음식점에서 저녁을 먹었어요.
 greek|2|학교|명사|그리스어/희랍어|아테네에서 일상적으로 쓰는 언어|She can read ancient Greek.|그녀는 고대 그리스어를 읽을 수 있어요.
 greek|2|학교/여행|형용사|그리스의/그리스식의/그리스 사람의/그리스어의|아테네가 수도인 나라와 관련된 것을 꾸밀 때|The statue shows a Greek god holding a bow.|그 조각상은 활을 든 그리스 신을 묘사해요.
 dot|1|학교/기술|명사|점/작은 점|지도에 위치를 나타내는 작은 표시|The blue dot shows your position.|파란 점이 현재 위치를 나타내요.
 dot|4|자연|동사|점점이 들어서다/군데군데 있다/곳곳에 흩어져 있다/여기저기 박혀 있다|넓은 풍경 속에서 작은 것들이 띄엄띄엄 보일 때|Small houses dotted the hillside.|작은 집들이 산비탈에 점점이 들어서 있었어요.
-arrow|1|취미|명사|화살|활시위를 당겼다가 놓아 날려 보내는 물체|I learned how to shoot an arrow.|화살 쏘는 법을 배웠어요.
-arrow|1|기술/여행|명사|화살표/방향 표시|화면이나 표지판에 방향을 나타내는 기호|Click the arrow to collapse the menu.|메뉴를 접으려면 화살표를 클릭하세요.
+arrow|1|취미|명사|화살|활시위를 당겼다가 놓아 날려 보내는 물체|I learned how to shoot an arrow.|화살을 쏘는 법을 배웠어요.
+arrow|1|기술/여행|명사|화살표/방향 표시|화면이나 표지판에 방향을 나타내는 기호|Click the arrow to open the menu.|메뉴를 열려면 화살표를 클릭하세요.
 site|2|기술|명사|사이트/웹사이트/누리집|인터넷에서 여러 페이지로 구성된 공간|You can search the site by topic.|사이트에서 주제별로 검색할 수 있어요.
 site|2|여행/직장|명사|현장/부지/장소/터|어떤 작업이 진행되거나 건물이 있었던 곳|Wear a helmet at the construction site.|공사 현장에서는 안전모를 쓰세요.
 marble|3|기술|명사|대리석|건물이나 가구에 쓰이는 무늬가 있는 돌|The tabletop is a single slab of marble.|탁자 윗면은 통대리석 판 한 장이에요.
@@ -205,7 +205,7 @@ adaptation|3|취미|명사|각색/각색 작품/각색한 작품|원작 소설�
 adaptation|4|자연/일상|명사|적응/적응 과정|새로운 환경에 맞춰 변화하는 과정|Thick fur is an adaptation to the cold.|두꺼운 털은 추위에 적응한 결과예요.
 dance|0|취미|명사|춤|음악에 맞춰 몸을 움직이는 동작을 가리키는 명사|Can you show me that dance?|그 춤을 보여 줄 수 있어요?
 musical|2|취미|형용사|음악의|연주나 노래와 관련 있는 것을 설명할 때|She showed musical talent at an early age.|그녀는 어린 나이에 음악적 재능을 보였어요.
-shoot|1|취미|동사|쏘다/슛을 쏘다|과녁에 화살을 날리거나 골대로 공을 보낼 때|I learned how to shoot an arrow.|화살을 쏘는 법을 배웠어요.
+shoot|1|취미|동사|쏘다/슛을 쏘다/슛하다|과녁에 화살을 날리거나 골대로 공을 보낼 때|I learned how to shoot an arrow.|화살을 쏘는 법을 배웠어요.
 dance|1|취미|동사|춤추다/춤을 추다|음악에 맞춰 신체를 움직이는 동작|Do you want to dance with me?|저랑 같이 춤출래요?
 musical|2|취미|명사|뮤지컬/음악극|노래와 대사, 춤을 함께 볼 수 있는 무대 작품|We saw a musical last night.|어젯밤에 뮤지컬을 봤어요.
 shoot|3|취미/직장|동사|촬영하다/찍다/사진을 찍다|카메라로 영상이나 사진을 기록하는 작업|We'll shoot the last scene at night.|우리는 마지막 장면을 밤에 촬영할 거예요.
@@ -351,8 +351,8 @@ standard|4|학교/직장|명사|표준/기준|품질이나 실력을 평가할 �
 valid|4|학교|형용사|타당한/일리 있는/정당한|상대방의 주장에 충분한 근거가 있을 때|That's a valid point.|일리 있는 말씀이에요.
 bin|2|자연|명사|쓰레기통|빈 병을 분리 배출할 때 쓰는 통|Put the empty bottles in the recycling bin.|빈 병은 재활용 수거함에 넣어 주세요.
 overhead|4|쇼핑|명사|간접비/관리비|회사 운영에 공통으로 드는 월세나 전기료|Rent makes up most of our overhead.|임대료가 우리 간접비의 대부분을 차지해요.
-lot|1|일상|명사|많음/무리|공통점이 아주 많다고 말할 때|My roommate and I have a lot in common.|저와 룸메이트는 공통점이 많아요.
-manual|1|기술|명사|설명서/안내서/매뉴얼|장치를 연결하는 방법을 찾아보는 책자|The manual shows which adapter to use.|설명서에 어떤 어댑터를 써야 하는지 나와 있어요.
+lot|1|일상|명사|많음/많은 양/다량/많은 수|다른 사람과 닮은 점이 많을 때|My roommate and I have a lot in common.|룸메이트와 저는 공통점이 많아요.
+manual|1|기술|명사|설명서/안내서/매뉴얼/사용 설명서|장치를 연결하는 방법을 찾아보는 책자|The manual shows which adapter to use.|설명서에 어떤 어댑터를 써야 하는지 나와 있어요.
 occupancy|4|사회|명사|입주/점유/거주|이사를 마치고 아파트에 들어가 살기 시작할 때|The apartment will be ready for occupancy in May.|이 아파트는 5월에 입주할 수 있을 거예요.
 single|2|일상|형용사|하나의/단 하나의/한 개의|자리 한 개도 남아 있지 않은 상황|There wasn't a single empty seat.|빈자리가 하나도 없었어요.
 announcement|3|사회|명사|발표/공지/공표|조직에서 새로운 결정을 공식적으로 공개한 일|The company made an announcement about the new store.|회사가 새 매장에 관해 발표했어요.

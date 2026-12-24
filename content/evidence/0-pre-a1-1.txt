@@ -60,7 +60,7 @@ base-man|남자|F8GvzwgXD0GjGcv1
 base-woman|여자|-qj1XMFDWh-6HNKD
 base-child|아이|c6a9JSFTZ6fU6s7i
 base-kid|아이|O3-7HysbFrqOzoRf
-base-name|이름|80aaNT-ilOljNErN
+base-name|이름|hhogJ9I1rvXepXVs
 base-day|날|URXKVtrar2-WsTdp
 base-night|밤|ZUkMH-SXJE0u-psk
 base-time|시간|nDWm21jDvtVTCcC7

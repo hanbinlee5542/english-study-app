@@ -113,3 +113,7 @@ more|부사|두 가지 정도를 비교할 때|Please speak more slowly.|좀 더
 free|형용사:무료인|박물관 매표소에서|Admission is free today.|오늘은 무료로 입장할 수 있어요.|admission은 ‘입장’을 뜻해요. 입장료를 내지 않아도 될 때 Admission is free라고 해요.
 left|형용사:왼쪽의|몸의 한쪽을 가리킬 때|Raise your left hand.|왼손을 드세요.|left hand는 왼손이에요. raise your hand는 ‘손을 들다’라는 뜻이에요.
 right|형용사:오른쪽의|몸의 한쪽을 가리킬 때|Raise your right hand.|오른손을 드세요.|right hand는 오른손이에요. raise your hand는 ‘손을 들다’라는 뜻이에요.
+would|조동사:할 것이다|현실과 다른 상황을 가정할 때|If I had time, I would stay longer.|시간이 있다면 더 오래 머물 텐데요.|지금은 시간이 없지만 ‘만약 있다면’ 하고 상상하는 상황이에요. would 뒤에는 stay처럼 동사의 기본형을 써요.
+earlier|부사:더 일찍|평소 시각과 비교할 때|I woke up earlier than usual.|평소보다 일찍 잠에서 깼어요.|than usual은 ‘평소보다’라는 뜻이에요. early의 끝 글자 y가 i로 바뀌고 er이 붙어요.
+lot|명사:많음|다른 사람과 닮은 점이 많을 때|My roommate and I have a lot in common.|룸메이트와 저는 공통점이 많아요.|a lot은 많은 양을 나타내요. have a lot in common은 ‘공통점이 많다’라는 뜻이에요.
+spring|명사:봄|계절|Flowers bloom in spring.|봄에 꽃이 피어요.|bloom은 꽃이 핀다는 뜻이에요. 계절 앞에 in을 붙여 언제인지 말해요.

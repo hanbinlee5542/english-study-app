@@ -188,3 +188,162 @@ bed|잠자리에 들기|before @ $
 sound|소리|the @ of drums
 be|~하세요|^ @=be careful
 for|~하러|go/goes/went/going @ a walk
+in|~에 있는|a university @ seoul
+reading|독서|@ group
+for|~하기 위한|idea @ solving
+this|이|@ problem;@ website;@ app
+answer|정답|guess the @ $
+from|~에게서|present @ my sister
+for|~을|the manager @ help
+see|진료를 받다|@ the dentist
+group|모둠|each @ needs a leader
+for|~의|password @ this website
+in|~에|@ the cloud
+cover|가리다|cloud @ the sun
+cold|시린|toes are @ $
+feel|~하게 느껴지다|skin @ dry
+bite|깨물다|i @=bit my lower lip
+low|아래쪽의|my @=lower lip
+take|약을 먹다|@ some medicine
+for|~ 때문에|medicine @ his fever
+back|허리|pain in your @ $
+for|~을 보고|smile @ the camera
+with|~을 지으며|greeted me @ a smile
+be|~하다|@ ill $;@ dark $;@ smart
+have|꿈을 꾸다|@ a strange dream
+make|~하게 하다|story always @ me laugh
+love|좋아하다|i @ her laugh
+on|~에서|good luck @ your exam
+of|~을|afraid @ spiders
+be|~하다|@ you afraid;@ scared;@ you okay;@ quite shy
+light|조명|the @ went out
+go|꺼지다|the lights @ out
+out|꺼진|lights went @ $
+as|~일 때|@ a child
+about|~을 앞두고|excited @ the trip
+old|나이가 더 많은|my @ brother
+this|이|@ city;@ umbrella
+in|~에|@ this city;@ row fourteen/fifteen
+drive|차로 가는 길|the @ takes thirty
+to|~에서|thirty @ forty minutes
+on|~에|@ the second and fourth;@ the fifth of may
+be|있다|@ anyone home;@ at the door;@ between the dictionary
+at|~ 앞에|@ the door
+get|먹으러 가다|@ something to eat
+at|~에|@ every station
+how|얼마나|@ much milk
+how|몇|@ many tickets
+this|이렇게|@ early
+wear|달다|@ name badges
+would|~할 텐데|@ stay longer
+long|더 오래|stay @=longer
+back|돌아와서|come @ before noon
+about|~에 관해|talked @ the game
+out|밖으로|ran @ of the house
+badge|명찰|name @ $
+have|소풍을 즐기다|@ a picnic
+little|나이가 어린|my @ brother
+that|그것|knows @ $
+spell|철자를 말하다|you @ your name
+of|~에서|out @ the house
+be|~하다|@ open until nine
+it|날씨를 나타내는 주어|^ @ might rain;^ @ may snow
+strong|더 강한|getting @=stronger
+fresh|상쾌한|air is @ in
+in|~에|@ the countryside;@ autumn;@ spring;@ the grass;@ a castle
+on|~에|@ the hill;@ the same flower;@ snowy days
+this|이|@ plant
+all|내내|@ summer $
+good|잘하는|@ at swimming
+at|~을|good @ swimming
+land|내려앉다|butterfly @ on the same flower
+look|돌아보다|wolf @ back at
+at|~을|looked back @ us
+queen|왕비|the king and @ sat
+flag|국기|president stood next to the @ $
+one|한 명의|@ grandson;@ granddaughter
+old|나이가 더 많은|year @ than
+for|~을 위한|club @ teens
+tell|구별하다|@ me and my twin apart
+apart|서로 구별하여|my twin @ $
+box|칸|@ marked male
+common|공통된|a lot in @ $
+in|공통으로|a lot @ common
+to|~와|talk @ you for a moment
+for|~ 동안|@ a moment $
+at|~에|@ midday $
+need|~해야 하다|i @ to go to the toilet
+shower|샤워기|bathtub is next to the @ $
+take|목욕하다|@ a bath
+out|다 떨어진|we're @ of shampoo
+of|~이|we're out @ shampoo
+in|~에|@ an armchair;@ my purse;@ the house
+this|이|@ bookcase;@ smoothie;@ curry
+back|다시|cups @ in the cupboard
+wear|신다|@ slippers
+come|풀리다|sneakers @ loose
+loose|풀린|sneakers came @ $
+pair|한 켤레|a @ of sandals
+for|~을 위한|sandals @ the trip
+have|들어 있다|smoothie @ kiwi
+fast|더 빨리|spin @=faster as
+heart|하트 모양|a @ on my cappuccino
+get|먹다|let's @ sushi
+share|나눠 먹다|we @ a brownie
+take|주문하다|i'll @ a muffin
+come|함께 나오다|scone @ with cream
+can|~해 줄 수 있다|^ @ you call a cab;^ @ you turn down the tv;^ @ you turn on the air;^ @ you toast my bagel
+for|~을 위해|cab @ me
+shower|샤워 시설|a @ at the campsite
+at|~에|@ the campsite $
+agent|여행사 직원|a travel @ booked
+this|이|@ worksheet;@ tote;@ guitar
+on|~에게|rely @ me
+which|어떤|@ adapter to use
+study|연구하다|she @ the ocean
+ocean|바다|studies the @ $
+with|~로|bracelet @ glass beads
+for|~할 때|tote @ grocery shopping;bra @ running
+enough|~할 만큼|cold @ for
+on|~에서|@ the beach $;earbud @ the train
+in|~에|@ the dresser;@ the rice cooker;@ the till;@ the storefront window
+handset|수화기|telephone @ $
+on|~의|shoelace @ my sneakers
+for|~의|cord @ the stereo
+power|전원|@ cord for
+for|~으로|timer @ ten minutes
+heart|하트|a @ emoji
+for|~에게|voicemail @ my teacher
+code|인증 코드|inbox for the @ $
+can|~해 줄 수 있다|^ @ you replay the last part
+for|~을 찾으려고|inbox @ the code
+for|~에 연결하려면|zero @ the front desk
+that|그날|@ was the worst day
+in|~ 중에서|@ your family
+for|~로|pudding @ dessert;having @ supper
+have|바비큐 파티를 하다|@ a barbecue
+in|~에서|@ the backyard;@ the lobby;@ the schoolyard;@ the trees
+this|이번|@ sunday;@ summer
+share|같이 쓰다|@ a dorm room
+from|~에서|rose @ the chimney
+this|이|@ mattress
+for|~에게는|firm @ me
+at|~에|@ bedtime;@ an indoor gym
+out|다 떨어진|is @ of ink
+of|~가|is out @ ink
+show|나타내다|blue dot @ your position
+on|~마다|@ fridays $
+hard|힘든|boxing lesson was @ $
+big|더 큰|@=bigger wave
+for|~을|waited @ a bigger wave
+get|들어가다|@ in the pool
+note|쪽지|the @ in my schoolbag
+on|~에|lunchbox @ the bus
+have|받다|may i @ a piece of chalk
+piece|한 자루|a @ of chalk
+in|~에|@ the twelfth row
+for|~을 맞아|bike @ my eighth
+question|문제|ninth @ was hard
+come|나오다|burger @ on a soft bun
+make|담그다|@ your own kimchi
+cook|삶다|@ the macaroni

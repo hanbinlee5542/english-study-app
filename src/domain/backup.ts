@@ -1,4 +1,4 @@
-import {issuedEdition} from './editions'
+import {issuedEdition,validEdition} from './editions'
 import {profileSchema,type Profile,type Question,type Meta,type Item} from './model'
 import {fitsBlank} from './blank'
 import {asWords,normalize} from './normalize'
@@ -16,7 +16,7 @@ function checkIndexes(values:number[],limit:number){
 }
 
 function validateQuestion(q:Question,entry?:Item){
- if(q.edition!==undefined)requireValid(q.item.startsWith('drill:'),'공용 문장 버전')
+ requireValid(validEdition(q),'공용 문제 버전')
  const pick=q.type==='choice'||q.type==='listen'
  const words=q.type==='order'
  const options=new Set(q.choices.map(s=>normalize(s).replaceAll(' ','')))
@@ -78,7 +78,7 @@ export function verify(data:unknown,catalog?:ReadonlyMap<string,Item>):Profile{
   const s=p.sessions[a.session]
   requireValid(id===a.id&&s&&a.assessment===(s.mode==='test'),'풀이 이력')
   entry(a.item)
-   if(a.edition!==undefined)requireValid(a.item.startsWith('drill:'),'공용 문장 이력')
+   requireValid(validEdition(a),'공용 문제 이력')
   const ref=questions.get(a.qid)
   // When two offline devices take different branches, the retained queue may
   // omit a question. Its independent attempt is still a valid part of history.

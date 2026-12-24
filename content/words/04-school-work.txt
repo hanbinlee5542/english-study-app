@@ -1,11 +1,11 @@
 @0 학교 명사
 school 학교;student 학생;teacher 선생님/교사;class 수업/학급;pen 펜;pencil 연필;eraser 지우개;word 단어/말;story 이야기;page 쪽/페이지;name 이름;desk 책상;friend 친구
 @1 학교 명사
-classroom 교실;notebook 공책/노트;dictionary 사전;homework 숙제;exam 시험;test 시험/검사;question 질문/문제;answer 대답/정답;sentence 문장;text 글/본문;list 목록;letter 글자/편지;alphabet 알파벳;board 칠판/게시판;marker 마커펜/표시 도구/마커;ruler 자/통치자;bookstore 서점;library 도서관;college 대학;university 대학교;teacher 교사;English 영어;Korean 한국어;math 수학;science 과학;history 역사;club 동아리;classmate 반 친구;group 모임/그룹;example 예/예시;problem 문제;idea 생각/아이디어;classroom 교실;language 언어;lesson 수업
+classroom 교실;notebook 공책/노트;dictionary 사전;homework 숙제;exam 시험;test 시험/검사;question 질문/문제;answer 대답/정답;sentence 문장;text 글/본문;list 목록;letter 글자/편지;alphabet 알파벳;board 칠판/게시판;marker 마커펜/표시 도구/마커;ruler 자/통치자;bookstore 서점;library 도서관;college 대학/대학교;university 대학교/대학;teacher 교사;English 영어;Korean 한국어;math 수학;science 과학;history 역사;club 동아리;classmate 반 친구/같은 반 친구;group 모임/그룹;example 예/예시;problem 문제;idea 생각/아이디어;classroom 교실;language 언어;lesson 수업
 @1 학교 동사
-learn 배우다;study 공부하다/연구하다;teach 가르치다;read 읽다;write 쓰다;listen 듣다;understand 이해하다;repeat 반복하다;count 세다/계산하다;spell 철자를 쓰다/철자를 말하다;ask 질문하다;check 확인하다/점검하다;explain 설명하다;guess 추측하다
+learn 배우다;study 공부하다/연구하다;teach 가르치다;read 읽다;write 쓰다;listen 듣다;understand 이해하다;repeat 반복하다;count 세다/계산하다;spell 철자를 쓰다/철자를 말하다;ask 질문하다;check 확인하다/점검하다;explain 설명하다;guess 추측하다/짐작하다/맞혀 보다
 @1 학교 형용사
-smart 똑똑한;easy 쉬운;hard 어려운;wrong 틀린;right 맞는;good 좋은;important 중요한
+smart 똑똑한/똑똑하다/영리하다/영리한;easy 쉬운;hard 어려운;wrong 틀린;right 맞는;good 좋은;important 중요한
 @2 학교 명사
 subject 과목/주제/주어;course 강좌/과정;grade 성적/학년;level 수준/단계;term 학기/용어;semester 학기;break 쉬는 시간;project 과제/프로젝트;report 보고서;note 필기/메모;rule 규칙;mistake 실수/잘못;point 요점/점수;practice 연습;score 점수;fact 사실;opinion 의견;meaning 의미/뜻;reason 이유;piece 조각;exercise 연습 문제;education 교육;training 훈련;research 연구;information 정보;knowledge 지식;reading 읽기/독서;writing 쓰기/글쓰기;discussion 토론/논의;speech 연설/말;message 메시지;topic 주제;article 기사/관사;paragraph 문단;grammar 문법;vocabulary 어휘;pronunciation 발음;accent 억양/강세;spelling 철자;translation 번역;symbol 기호/상징;sign 기호;chart 도표;graph 그래프;number 수/번호;shape 도형;size 크기;pair 쌍;total 합계;half 절반;quarter 사분의 일/4분의 1;percent 퍼센트/백분율;dictionary 사전;page 페이지
 science 과학;geography 지리/지리학;biology 생물학;chemistry 화학;physics 물리학;art 미술;design 디자인;math 수학;professor 교수;principal 교장;headteacher 교장;playground 운동장/놀이터;hallway 복도;locker 사물함;laboratory 실험실;campus 교정/대학 구내;pupil 학생/동공;beginner 초보자;partner 짝/동료;team 팀;member 구성원;parent 학부모;seat 자리;desk 책상;scissors 가위;glue 풀/접착제;tape 테이프;paper 종이;folder 파일철/폴더;page 페이지;map 지도;clock 시계

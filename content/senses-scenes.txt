@@ -17,7 +17,7 @@ sit|1|일상|동사|앉다/앉아 있다|의자나 바닥에 자리를 잡을 �
 sit|4|일상/여행|동사|놓여 있다/자리하다/위치하다|물건이나 건물이 한곳에 있는 상태|Two empty cups sit on the counter.|빈 컵 두 개가 조리대 위에 놓여 있어요.
 hang|2|일상|동사|걸다/매달다|옷이나 그림을 벽에 붙이는 동작|I usually hang my coat by the door.|주로 문 옆에 외투를 걸어 둬요.
 hang|2|일상|동사|걸려 있다/매달려 있다/걸리다|한쪽 끝이 고정되어 아래로 늘어진 상태|Two lanterns hang from the ceiling.|천장에 등 두 개가 매달려 있어요.
-swing|1|취미|동사|흔들다/휘두르다/그네를 타다|팔을 움직이거나 놀이터에서 놀 때|Swing your arms as you walk.|걸으면서 팔을 흔들어 보세요.
+swing|1|취미|동사|흔들다/휘두르다/그네를 타다/흔들리다|팔을 움직이거나 놀이터에서 놀 때|Swing your arms as you walk.|걸으면서 팔을 흔들어 보세요.
 swing|3|일상|동사|흔들리다/앞뒤로 움직이다|매달린 물체가 저절로 움직일 때|I watched the lamp swing in the wind.|바람에 전등이 흔들리는 것을 봤어요.
 break|4|자연|동사|부서지다/파도가 부서지다/파도가 깨지다|해변에서 물결 끝이 흰 거품으로 변할 때|We watched the waves break on the beach.|해변에 파도가 부서지는 모습을 지켜봤어요.
 against|3|일상/자연|전치사|~에 부딪쳐/~에 부딪혀/~에 닿아|움직이다가 어떤 표면과 맞닿는 방향|Rain beat against the window.|빗방울이 창문을 때렸어요.

@@ -1,6 +1,6 @@
 # 매장, 결제, 배송 및 상품 안내
 @1 쇼핑 명사
-storefront 가게 앞면/매장 정면;checkout 계산대/결제;till 금전 등록기;shopkeeper 가게 주인;superstore 대형 매장;drugstore 약국/잡화점;boutique 옷 가게/부티크;outfit 옷차림/한 벌의 옷
+storefront 가게 앞면/매장 정면/가게 앞/상점 정면;checkout 계산대/결제;till 금전 등록기/금전출납기;shopkeeper 가게 주인;superstore 대형 매장/대형 마트/대형 상점;drugstore 약국/잡화점;boutique 옷 가게/부티크/의상실;outfit 옷차림/한 벌의 옷/복장/옷 한 벌
 @2 쇼핑 명사
 storekeeper 가게 주인;discounter 할인점;showroom 전시장/전시 판매장;stall 노점/가판대;kiosk 매점/무인 단말기;mannequin 마네킹;fitting 가봉/옷 맞추기;catalog 카탈로그/상품 목록;brochure 안내 책자
 flyer 전단지;leaflet 전단/안내지;circular 광고 전단;billboard 광고판;signage 안내 표지/간판;freebie 무료 증정품/사은품;giveaway 경품/무료 배포 행사;bundle 묶음 상품/묶음;rebate 환급금/리베이트;subtotal 소계
@@ -25,7 +25,7 @@ engrave 새기다/각인하다;shorten 짧게 하다/줄이다;lengthen 늘이�
 outsell 더 많이 팔다;reorder 다시 주문하다/재주문하다
 # 옷, 액세서리, 소재와 수선
 @1 쇼핑 명사
-sweatshirt 맨투맨 셔츠/운동용 긴팔 셔츠;overcoat 외투/오버코트;shoelace 신발 끈;bra 브래지어;collar 옷깃/칼라;stripe 줄무늬;denim 데님/청바지 원단
+sweatshirt 맨투맨 셔츠/운동용 긴팔 셔츠/맨투맨/스웨트셔츠;overcoat 외투/오버코트/코트;shoelace 신발 끈/운동화 끈;bra 브래지어/브라;collar 옷깃/칼라;stripe 줄무늬;denim 데님/청바지 원단
 @2 쇼핑 명사
 sleeve 소매;cuff 소맷부리;seam 솔기/봉제선;hem 옷단/단;waistband 허리 밴드/허리띠;lining 안감;lace 레이스/장식용 끈;ribbon 리본;handkerchief 손수건;cape 망토
 tuxedo 턱시도;gown 긴 드레스/가운;robe 가운/예복;cloak 망토;overalls 멜빵바지/작업복;leggings 레깅스;tights 타이츠;stocking 스타킹;mitten 벙어리장갑/손모아장갑;poncho 판초/남미식 망토
@@ -37,7 +37,7 @@ stitch 바늘땀/한 땀;wrinkle 주름;crease 접힌 자국/주름;pleat 주름
 fleece 플리스/양털;canvas 캔버스천/두꺼운 면직물;cashmere 캐시미어;plaid 격자무늬/체크무늬;satin 새틴/공단;elastic 고무줄/탄성 소재;fringe 술 장식;yarn 뜨개실/실;silhouette 윤곽/실루엣;brooch 브로치/장식 핀
 clasp 걸쇠/잠금쇠;trademark 등록 상표/상표
 @1 쇼핑 형용사
-striped 줄무늬가 있는;spotted 반점이 있는/물방울무늬의;polka-dot 물방울무늬의
+striped 줄무늬가 있는/줄무늬의/줄무늬;spotted 반점이 있는/물방울무늬의/점박이/점이 있는;polka-dot 물방울무늬의/물방울무늬/땡땡이무늬의
 @2 쇼핑 형용사
 trendy 유행하는/최신 유행의;casual 편안한/격식을 차리지 않은;fancy 화려한/고급의;worn 닳은/해진;torn 찢어진;wrinkled 구겨진/주름진;oversized 크게 나온/큰 치수의;baggy 헐렁한/통이 넓은;sleeveless 민소매의/소매 없는;waterproof 방수의/물이 스며들지 않는
 washable 세탁할 수 있는;disposable 일회용의/쓰고 버리는;reusable 재사용할 수 있는;refillable 다시 채울 수 있는;adjustable 조절 가능한;compact 소형의/아담한;bulky 부피가 큰;worthless 가치 없는/쓸모없는;luxurious 호화로운/고급스러운;secondhand 중고의/남이 쓰던

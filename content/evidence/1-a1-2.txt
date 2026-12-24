@@ -210,7 +210,7 @@ base-flight|항공편|GPURXXemrimgmsbW
 base-driver|운전사|iuokmILQLsdEEYdP
 base-pilot|조종사|UMEqQAdZrPOKU4RN
 base-passenger|승객|zB10_V0YPa7rotG2
-base-seat|좌석|jhte_QFWnwFVRdGS
+base-seat|좌석|nzTVfeSHXImZgsFc
 base-beach|해변|YS4xfCBoCxmNabhG
 base-pool|수영장|YYAjI6LlhVx0vNT1
 base-island|섬|zdb0uoMdfBFS6jKg
@@ -302,8 +302,8 @@ base-boring|지루한|m8TcYO4KvcNJc-5s
 base-funny|웃긴|JceUKFyXbaglpHCv
 base-class|학급|3iL47FaeMubyfKao
 base-classroom|교실|y3LW1HJtGkGrh5y7
-base-notebook|공책|TxlVJKP5vmStgWev
-base-dictionary|사전|MZg6lE8U5GhoQxIr
+base-notebook|공책|3WH7lmdztN5RCvVP
+base-dictionary|사전|7ZZPoVPdyHe0G2Ed
 base-homework|숙제|4MW-cqsULwyV-911
 base-exam|시험|0NICAePjFBXPIcet
 base-test|시험|lxfYiyIZpn-pKQRp

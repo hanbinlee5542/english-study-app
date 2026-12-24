@@ -1,6 +1,6 @@
 # 일상 및 심화 문장에 등장하는 주요 어휘
 @1 음식 명사
-latte 라테/라떼;smoothie 스무디;veggie 채소/야채;mint 민트/박하;cappuccino 카푸치노;espresso 에스프레소;americano 아메리카노;chai 차이/향신료를 넣은 차;matcha 말차;cider 사과 음료/사과즙;bagel 베이글;omelet 오믈렛;burrito 부리토;cheeseburger 치즈버거;taco 타코;spaghetti 스파게티;curry 카레;ramen 라면/라멘;sushi 초밥/스시;dumpling 만두;brownie 브라우니;cheesecake 치즈케이크;muffin 머핀;croissant 크루아상;scone 스콘
+latte 라테/라떼;smoothie 스무디;veggie 채소/야채;mint 민트/박하;cappuccino 카푸치노;espresso 에스프레소;americano 아메리카노;chai 차이/향신료를 넣은 차/차이 티/짜이;matcha 말차;cider 사과 음료/사과즙/사과주/사과주스;bagel 베이글;omelet 오믈렛;burrito 부리토/부리또/브리토;cheeseburger 치즈버거;taco 타코;spaghetti 스파게티;curry 카레/커리;ramen 라면/라멘;sushi 초밥/스시;dumpling 만두;brownie 브라우니;cheesecake 치즈케이크/치즈케익;muffin 머핀;croissant 크루아상/크로와상;scone 스콘
 @2 음식 명사
 decaf 디카페인 커피/디카페인;brew 양조한 음료/우려낸 음료;punch 과일 화채 음료/펀치;pepperoni 페퍼로니;hummus 후무스/병아리콩 퓌레;pita 피타 빵/피타;platter 큰 접시/모둠 요리;tart 타르트;scoop 한 스쿱/한 숟갈;sampler 모둠 시식 세트/맛보기 세트;parfait 파르페;cranberry 크랜베리;mac 마카로니
 @1 음식 형용사
@@ -8,7 +8,7 @@ iced 얼음을 넣은/차갑게 한/아이스
 @2 음식 형용사
 herbal 허브의/약초의;frothy 거품이 이는/거품이 있는;sparkling 탄산이 든/거품이 이는
 @1 여행 명사
-cab 택시;ID 신분증/신분 확인증;guidebook 안내서/여행 안내서;cottage 시골집/작은 별장;villa 별장/휴양 주택;picnic 소풍/피크닉;campsite 야영지/캠핑장;agent 대리인/직원/중개인
+cab 택시;ID 신분증/신분 확인증/신분 확인 서류;guidebook 안내서/여행 안내서/가이드북;cottage 시골집/작은 별장/작은 집/별장;villa 별장/휴양 주택;picnic 소풍/피크닉;campsite 야영지/캠핑장/캠프장;agent 대리인/직원/중개인
 @2 여행 명사
 pickup 픽업/마중/수거;confirmation 확인/확정/확인서;carry-on 기내 반입 수하물/기내 수하물;rail 철도/철로;sleeper 침대칸/침대 열차;spot 장소/자리/지점;slot 시간대/예약 시간;waterfront 물가/해안가;pier 부두/잔교;suite 스위트룸/특실;footbridge 보행자용 다리/육교;riverside 강변/강가;memorial 기념비/기념관;whale-watching 고래 관찰/고래 관광
 @3 여행 명사
@@ -20,7 +20,7 @@ wheelchair-accessible 휠체어로 접근할 수 있는/휠체어 이용이 가�
 @2 여행 부사
 safely 안전하게/무사히;separately 따로/각각
 @1 학교 명사
-textbook 교과서/교재;quiz 쪽지 시험/퀴즈/짧은 시험;calculator 계산기;worksheet 학습지/활동지;workbook 문제집/연습장;flashcard 낱말 카드/암기 카드/플래시카드;sketchbook 스케치북;paintbrush 그림붓/붓
+textbook 교과서/교재;quiz 쪽지 시험/퀴즈/짧은 시험;calculator 계산기;worksheet 학습지/활동지;workbook 문제집/연습장/워크북/연습 문제집;flashcard 낱말 카드/암기 카드/플래시카드;sketchbook 스케치북;paintbrush 그림붓/붓
 @2 학교 명사
 thought 생각/사고;handout 유인물/배포 자료;hint 힌트/단서;passage 지문/구절;session 수업 시간/모임/세션;timeline 연표/시간 순서표;sum 합계/총액/합;outline 개요/윤곽;elective 선택 과목;planner 일정표/수첩;stationery 문구류/문방구
 @2 학교 형용사
@@ -44,7 +44,7 @@ gradually 점차/서서히;entirely 완전히/전적으로;otherwise 그렇지 �
 @3 일상 부사
 genuinely 진심으로/진정으로
 @1 일상 동사
-suppose 생각하다/추측하다;rely 의존하다/의지하다
+suppose 생각하다/추측하다/짐작하다/가정하다;rely 의존하다/의지하다/기대다/믿다
 @2 일상 명사
 advance 전진/진보/발전;meantime 그동안/그 사이;reminder 알림/생각나게 하는 것;slip 쪽지/작은 종잇조각;hairbrush 머리빗/헤어브러시;sandcastle 모래성
 @2 일상 형용사
@@ -54,7 +54,7 @@ devote 바치다/쏟다;expire 만료되다/기한이 끝나다;persist 계속�
 @4 일상 형용사
 unacceptable 받아들일 수 없는/용납할 수 없는
 @1 기술 명사
-TV 텔레비전/티브이;Wi-Fi 와이파이/무선 인터넷;volume 음량/볼륨;manual 설명서/안내서/매뉴얼;adapter 어댑터/변환 장치
+TV 텔레비전/티브이/티비;Wi-Fi 와이파이/무선 인터넷;volume 음량/볼륨;manual 설명서/안내서/매뉴얼;adapter 어댑터/변환 장치
 @2 기술 명사
 PDF 피디에프/휴대용 문서 형식/PDF 파일;QR 큐알/빠른 응답;screenshot 화면 캡처/스크린샷;wallpaper 배경 화면/바탕 화면;brightness 밝기;mode 모드/방식;font 글꼴/폰트;layout 배치/레이아웃;clipboard 클립보드/임시 저장 영역;router 공유기/라우터;projector 프로젝터/영사기;spreadsheet 스프레드시트/표 계산 문서
 @2 직장 명사
@@ -62,7 +62,7 @@ binder 바인더/서류철;kit 도구 세트/키트/용품 세트;registration �
 @3 직장 명사
 technician 기술자/기사;representative 대표/담당자;copywriter 광고 문안 작성자/카피라이터;analyst 분석가/분석원;auditor 회계 감사인/감사인;inspector 검사관/조사관;cartographer 지도 제작자;curator 전시 기획자/학예사/큐레이터;conservator 보존 전문가/보존 처리사;biologist 생물학자;archaeologist 고고학자;meteorologist 기상학자;filmmaker 영화 제작자/영화인
 @1 직장 명사
-baker 제빵사/빵집 주인;librarian 사서/도서관 사서;scientist 과학자;barista 바리스타;carpenter 목수;florist 꽃집 주인/플로리스트;hairdresser 미용사;diver 잠수부/다이버
+baker 제빵사/빵집 주인/빵을 만드는 사람;librarian 사서/도서관 사서;scientist 과학자;barista 바리스타;carpenter 목수;florist 꽃집 주인/플로리스트;hairdresser 미용사/헤어 디자이너;diver 잠수부/다이버
 @2 직장 명사
 veterinarian 수의사;plumber 배관공;electrician 전기 기사/전기 기술자;interpreter 통역사/통역자;attendant 안내원/승무원;construction 건설/공사
 @3 직장 형용사
@@ -70,7 +70,7 @@ experienced 경험이 많은/경험이 풍부한/숙련된;hectic 정신없이 �
 @4 직장 동사
 incur 비용을 부담하게 되다/초래하다/발생시키다
 @1 쇼핑 명사
-hoodie 후드 티/후드티;cardigan 카디건;vest 조끼;blouse 블라우스;parka 파카/두꺼운 외투;apron 앞치마;bracelet 팔찌;tote 토트백/손가방;grocery 식료품;shopping 쇼핑/장보기
+hoodie 후드 티/후드티/후드티셔츠/후드 달린 티셔츠;cardigan 카디건/가디건;vest 조끼;blouse 블라우스;parka 파카/두꺼운 외투;apron 앞치마;bracelet 팔찌;tote 토트백/손가방;grocery 식료품;shopping 쇼핑/장보기
 @2 쇼핑 명사
 blazer 블레이저/재킷;turtleneck 목폴라/터틀넥;windbreaker 바람막이/방풍 재킷;electronics 전자 제품/전자 기기
 @2 쇼핑 동사
@@ -78,11 +78,11 @@ gift-wrap 선물용으로 포장하다/선물 포장하다
 @2 쇼핑 형용사
 sporting 스포츠용의/스포츠와 관련된
 @1 취미 명사
-hockey 하키;badminton 배드민턴;softball 소프트볼;bowling 볼링;skiing 스키 타기/스키;snowboarding 스노보드 타기/스노보드;skateboarding 스케이트보드 타기;jogging 조깅;gardening 정원 가꾸기/원예;photography 사진 촬영/사진술;racket 라켓/테니스 채;frisbee 원반/프리스비;karaoke 노래방/가라오케;seashell 조개껍데기/조개껍질;wildflower 야생화/들꽃
+hockey 하키;badminton 배드민턴;softball 소프트볼;bowling 볼링;skiing 스키 타기/스키;snowboarding 스노보드 타기/스노보드;skateboarding 스케이트보드 타기/스케이트보드;jogging 조깅;gardening 정원 가꾸기/원예/정원 손질;photography 사진 촬영/사진술/사진 찍기;racket 라켓/테니스 채/테니스 라켓/배드민턴 채;frisbee 원반/프리스비;karaoke 노래방/가라오케;seashell 조개껍데기/조개껍질;wildflower 야생화/들꽃
 @2 취미 명사
 pickleball 피클볼;squash 스쿼시;pottery 도자기/도예;kayaking 카약 타기;canoeing 카누 타기;horseback 말 등/말의 등;watercolor 수채화/수채 물감;origami 종이접기;Pilates 필라테스;jewelry 보석류/장신구;push-up 팔굽혀펴기/팔 굽혀 펴기;squat 스쿼트/쪼그려 앉기;darts 다트 놀이/다트;birdwatching 조류 관찰/탐조;stargazing 별 관찰/천체 관측;riddle 수수께끼/퍼즐;trivia 잡학/퀴즈 상식;rink 스케이트장/링크;alley 골목/골목길;arena 경기장/공연장
 @1 일상 명사
-bench 벤치/긴 의자;dresser 서랍장/화장대;maker 만드는 사람/제조기/제조사;cooker 조리 기구/취사기;purifier 정화기/청정기
+bench 벤치/긴 의자;dresser 서랍장/화장대;maker 만드는 사람/제조기/제조사;cooker 조리 기구/취사기/조리기/취사 도구;purifier 정화기/청정기
 @2 여행 명사
 aquarium 수족관/어항;planetarium 천체 투영관/천문관;lighthouse 등대;bronze 청동/동메달
 @2 여행 형용사

@@ -27,7 +27,7 @@ unfamiliar 낯선/익숙하지 않은/잘 모르는;unused 사용하지 않는/�
 @2 일상 형용사
 shiny 빛나는/반짝이는/윤이 나는;heart-shaped 하트 모양의/심장 모양의
 @1 일상 명사
-haircut 이발/머리 모양/머리 자르기;bedtime 잘 시간/잠잘 시간/취침 시간;lunchtime 점심시간/점심때
+haircut 이발/머리 모양/머리 자르기/헤어스타일/머리 스타일;bedtime 잘 시간/잠잘 시간/취침 시간;lunchtime 점심시간/점심때
 @2 일상 명사
 lap 무릎/무릎 위;hood 후드/모자;cardboard 두꺼운 종이/판지;layer 층/겹/한 겹;knot 매듭;action 행동/행위/조치;plenty 많음/충분한 양/풍부함;badge 배지/명찰/신분증
 @3 일상 명사

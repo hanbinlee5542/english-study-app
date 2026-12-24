@@ -1,6 +1,6 @@
 # 주방 기구와 식탁
 @1 음식 명사
-jug 물병/손잡이가 달린 큰 병;teapot 찻주전자;tablecloth 식탁보
+jug 물병/손잡이가 달린 큰 병/큰 물병/물통;teapot 찻주전자/차 주전자;tablecloth 식탁보
 @2 음식 명사
 saucepan 편수 냄비/손잡이가 긴 냄비/냄비;ladle 국자;mixer 전동 거품기/반죽기/믹서;grater 강판;peeler 껍질 벗기는 도구/감자칼/필러;tongs 집게/음식 집게;saucer 찻잔 받침/잔 받침;pitcher 물주전자/손잡이가 달린 물병/피처;dishcloth 행주;pantry 식료품 저장실/식료품 수납장/찬방
 @3 음식 명사
@@ -26,7 +26,7 @@ gulp 꿀꺽 삼키다/벌컥 마시다;munch 아작아작 씹다/우적우적 �
 broil 윗불로 굽다/직화로 굽다;braise 국물을 조금 넣고 푹 익히다/뭉근히 졸이다/푹 익히다;poach 끓기 직전의 물에 익히다/수란을 만들다;sear 센 불에 겉을 굽다/겉면을 굽다;tenderize 연하게 만들다/고기를 부드럽게 하다
 # 양념과 재료
 @1 음식 명사
-ketchup 케첩/토마토케첩;jelly 젤리/과일 젤리잼
+ketchup 케첩/토마토케첩/케찹;jelly 젤리/과일 젤리잼/과일잼/젤리잼
 @2 음식 명사
 topping 토핑/위에 얹는 재료;gravy 고기 소스/그레이비/그레이비소스;pickle 피클/오이 피클/절임 채소;soy 콩/대두;sesame 참깨/깨;powder 가루/분말;raisin 건포도;cocoa 코코아/코코아 가루;eggplant 가지;celery 셀러리
 radish 무/래디시/작은 무;lime 라임;grapefruit 자몽;blackberry 블랙베리/검은딸기;apricot 살구;fig 무화과;tangerine 귤/감귤
@@ -39,7 +39,7 @@ peppercorn 통후추 한 알/통후추;dill 딜/딜 허브;nutmeg 육두구/넛�
 veal 송아지 고기;brisket 소의 양지머리/양지머리/양지;yam 얌/마의 일종;okra 오크라;turnip 순무;artichoke 아티초크;quinoa 퀴노아
 # 메뉴 고르기와 식감
 @1 음식 명사
-waffle 와플;pudding 푸딩;barbecue 바비큐/바베큐/야외 구이;brunch 브런치/아침 겸 점심
+waffle 와플;pudding 푸딩;barbecue 바비큐/바베큐/야외 구이;brunch 브런치/아침 겸 점심/아점
 @2 음식 명사
 diner 간이식당/미국식 간이식당;starter 전채 요리/전채/식전 요리;stew 스튜/뭉근히 끓인 요리;lasagna 라자냐;baguette 바게트/바게트 빵;tortilla 토르티야/또띠아;salsa 살사 소스/살사;granola 그래놀라;oatmeal 오트밀/귀리죽;cocktail 칵테일
 @3 음식 명사

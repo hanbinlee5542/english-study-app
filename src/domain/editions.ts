@@ -1,4 +1,5 @@
 import type {Item,Question} from './model'
+import {recordedSense} from './legacySenses'
 
 // Keep old wording out of search and scheduling. Only issued questions can
 // open it. Backups from before the first edit have no edition number.
@@ -12,10 +13,37 @@ export function registerEditions(current:Item,previous:Item[]){
  }
 }
 
+// Index the old answer sets by the tested sense, not the whole headword.
+// Add a row only when an accepted answer is withdrawn. Extra synonyms
+// remain compatible with previously issued questions.
+const oldAnswers=new Map<string,string[][]>([
+ ['base-dream|꿈',[['희망']]],
+ ['base-lot|많음',[['무리']]]
+])
+
+export function validEdition({item,edition,sense}:Pick<Question,'item'|'edition'|'sense'>){
+ if(edition===undefined||item.startsWith('drill:'))return true
+ return !!sense&&edition<=(oldAnswers.get(item+'|'+sense)?.length??0)
+}
+
 export function editionOf(item:Item){
+ if(item.level<=2){
+  const keys=oldAnswers.get(item.id+'|'+item.ko)
+  if(keys){
+   const index=keys.findIndex(key=>key.length===(item.meanings?.length??0)&&key.every((v,n)=>v===item.meanings?.[n]))
+   return index<0?keys.length:index
+  }
+ }
  return editions.get(item)?.index??0
 }
 
-export function issuedEdition(item:Item,q:Pick<Question,'edition'>):Item{
- return editions.get(item)?.versions[q.edition??0]??item
+export function issuedEdition(item:Item,q:Pick<Question,'edition'|'sense'>):Item{
+ const index=q.edition??0
+ if(item.level<=2){
+  const ko=recordedSense(item.id,q.sense)??item.senses?.[0]?.ko??item.ko
+  const meanings=oldAnswers.get(item.id+'|'+ko)?.[index]
+  if(meanings)return {...item,...(item.ko===ko?{meanings}:{}),
+   senses:item.senses?.map(s=>s.ko===ko?{...s,meanings}:s)}
+ }
+ return editions.get(item)?.versions[index]??item
 }

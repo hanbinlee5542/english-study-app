@@ -4,32 +4,32 @@ eighteen nineteen|We need eighteen chairs, but we have nineteen.|의자는 열�
 thirty forty|The drive takes thirty to forty minutes.|차로 30분에서 40분 걸려요.
 fifty sixty|We sold fifty tickets yesterday and sixty today.|어제는 표를 50장, 오늘은 60장 팔았어요.
 seventy eighty|Between seventy and eighty people came.|70명에서 80명 정도가 왔어요.
-ninety thousand|The city has ninety thousand residents.|그 도시의 주민은 9만 명이에요.|hundred와 thousand는 앞에 수가 오면 보통 복수형으로 쓰지 않아요.
+ninety thousand|Ninety thousand people live in this city.|이 도시에는 9만 명이 살아요.|hundred와 thousand는 앞에 수가 오면 보통 복수형으로 쓰지 않아요.
 fourth|We meet on the second and fourth Fridays of the month.|매달 두 번째와 네 번째 금요일에 만나요.
 fifth|My birthday is on the fifth of May.|제 생일은 5월 5일이에요.
 # 누구와 무엇을 가리킬 때
 yours hers|Is this umbrella yours or hers?|이 우산은 네 거야, 그 친구 거야?|소유대명사 yours 뒤에는 명사를 다시 쓰지 않아요.
 ours theirs|These bags are ours. Are those theirs?|이 가방들은 우리 거예요. 저건 그 사람들 거예요?
-whose|Whose jacket is this?|이건 누구 재킷이에요?|whose는 누구의 것인지 물어요. who's는 who is나 who has를 줄인 말이에요.
+whose|Whose is this?|이건 누구 거예요?|Whose jacket is this?처럼 물건 이름을 넣어 물어볼 수도 있어요. who's는 who is나 who has의 줄임말이에요.
 everyone|Is everyone ready?|다들 준비됐어요?|여러 사람을 가리켜도 단수 동사 is를 써요.
 everybody|Everybody knows her name.|모두 그녀의 이름을 알아요.
 everything|Everything looks good.|모두 좋아 보여요.
 anything|You can ask me anything.|무엇이든 물어봐도 돼요.
 somebody|Somebody is at the door.|문 앞에 누가 왔어요.
-something|Let's get something to eat.|뭐 좀 먹을 걸 사요.
+something|Let's get something to eat.|뭐 좀 먹으러 가요.
 nobody yet|Nobody has arrived yet.|아직 아무도 안 왔어요.
 nothing|There's nothing in the box.|상자에 아무것도 없어요.
-every|The bus stops at every station.|버스는 모든 정류장에 정차해요.
+every|The train stops at every station.|기차는 모든 역에 서요.
 any|Choose any color you like.|마음에 드는 색을 아무거나 골라요.
 will|I will call you tonight.|오늘 밤에 전화할게요.
-if|If I had time, I would stay longer.|시간이 있다면 더 오래 머물 텐데요.
-while|I read while I waited.|기다리는 동안 책을 읽었어요.|while 뒤에 누가 무엇을 하는지 붙이고 during 뒤에는 명사를 붙여요.
+if|Call me if you need help.|도움이 필요하면 전화하세요.
+while|I read while I waited.|기다리는 동안 책을 읽었어요.|while 뒤에는 I waited처럼 주어와 동사가 와요. 여기서 read는 과거형이라 /rɛd/로 읽어요.
 over river|The plane flew over the river.|비행기가 강 위를 날아갔어요.
 by lake|We sat by the lake.|우리는 호수 옆에 앉았어요.
 into out|She ran out of the house and into the yard.|그녀는 집 밖으로 뛰어나와 마당으로 갔어요.
 through|We drove through a tunnel.|우리는 차를 타고 터널을 통과했어요.
 along|Let's walk along the river.|강을 따라 걸어요.
-afterward picnic|We had a picnic and went swimming afterward.|우리는 소풍을 즐기고 그 뒤에 수영하러 갔어요.
+afterward picnic|We had a picnic and went swimming afterward.|우리는 소풍을 즐긴 뒤에 수영하러 갔어요.
 finally|We finally found the campsite.|우리는 마침내 야영지를 찾았어요.
 perhaps|Perhaps we can meet tomorrow.|어쩌면 내일 만날 수 있을지도 몰라요.
 badly|I slept badly last night.|어젯밤에 잠을 제대로 못 잤어요.

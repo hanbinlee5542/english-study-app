@@ -663,7 +663,7 @@ patient|2|건강|명사|환자|진료받는 사람|The doctor called the next pa
 patient|3|감정|형용사|참을성 있는/인내심이 있는/인내하는/느긋한|기다리는 태도|Please be patient with me.|조금만 참아 주세요.
 emergency|2|건강/사회|명사|응급 상황/비상사태/긴급 상황/비상 상황/위급 상황|도움이 급히 필요할 때|Is this an emergency?|지금 응급 상황인가요?
 emergency|3|건강|명사|위급 상황/긴급 상황/비상사태/응급 상황/비상 상황|예기치 않은 위기|The meeting ended early because of an emergency.|위급 상황이 생겨 회의가 일찍 끝났어요.
-dream|1|건강/감정|명사|꿈/희망|잠자는 동안|I had a strange dream last night.|어젯밤에 이상한 꿈을 꿨어요.
+dream|1|건강/감정|명사|꿈|잠자는 동안|I had a strange dream last night.|어젯밤에 이상한 꿈을 꿨어요.
 dream|2|건강|동사|꿈꾸다/꿈을 꾸다/바라다|오랫동안 바라는 일|I dream of traveling around the world.|저는 세계 여행을 꿈꿔요.
 cough|2|건강|명사|기침/마른기침|몸 상태 설명|I have a dry cough.|마른기침이 나요.
 cough|2|건강|동사|기침하다/기침을 하다/기침이 나다|목이 불편할 때|I cough more at night.|밤에 기침을 더 많이 해요.
@@ -686,7 +686,7 @@ cure|4|건강|명사|치료법/치유/치료제|소설 속 병을 낫게 하는 
 cure|4|건강|동사|치료하다/낫게 하다/고치다/완치하다|동화 속 마법|In the fairy tale, a song can cure the prince.|동화에서는 노래 한 곡으로 왕자의 병을 고칠 수 있어요.
 minor|3|사회|형용사|사소한/작은/중요하지 않은/경미한|규모가 크지 않은 변경|It's a minor change.|사소한 변경이에요.
 minor|4|건강|형용사|경미한/가벼운/작은/대수롭지 않은|부상의 정도|He had a minor injury.|그는 가벼운 부상을 입었어요.
-laugh|1|감정|명사|웃음/웃음소리|즐거울 때 나는 소리|I recognized her laugh.|나는 그녀의 웃음소리를 알아챘어요.
+laugh|1|감정|명사|웃음/웃음소리|즐거울 때 나는 소리|I love her laugh.|저는 그녀의 웃음소리가 좋아요.
 laugh|1|감정|동사|웃다/웃음을 터뜨리다|재미있는 이야기를 듣고|That story always makes me laugh.|그 이야기를 들으면 늘 웃게 돼요.
 mind|2|감정|명사|마음/생각/머릿속|고민을 물어볼 때|What's on your mind?|무슨 생각을 하고 있어요?
 mind|2|감정|동사|꺼리다/싫어하다/언짢아하다/불편해하다/신경 쓰다|정중하게 허락을 구할 때|Do you mind if I sit here?|제가 여기 앉아도 괜찮을까요?
@@ -758,12 +758,12 @@ one|0|일상|수사|하나/일/1/한/한 개|개수를 셀 때|I need one ticket
 one|2|일상|대명사|것/하나/물건|명사의 반복을 피하는 표현|Which one do you want?|어느 것을 원하세요?
 mine|1|일상|대명사|나의 것/내 것/제 것/내 거/제 거|물건의 주인|The blue one is mine.|파란 게 제 거예요.
 mine|3|자연|명사|광산/탄광|석탄을 캐는 곳|My uncle worked in a coal mine.|삼촌은 탄광에서 일했어요.
-anyone|1|일상|대명사|누구든지/누군가/누구/어떤 사람|질문 속 불특정 인물|Is anyone home?|집에 누구 있어요?
+anyone|1|일상|대명사|누구든지/누군가/누구/어떤 사람/누구나|질문 속 불특정 인물|Is anyone home?|집에 누구 있어요?
 anyone|2|일상|대명사|아무나/누구나/누구든지|참가 제한이 없을 때|Anyone can join the class.|누구나 이 수업에 참여할 수 있어요.
 another|1|일상|한정사|또 하나의/다른 하나의/하나 더/또 한/한 번 더|추가로 주문할 때|Could I have another glass of water?|물 한 잔 더 주시겠어요?
 another|2|일상|대명사|또 하나/다른 하나/다른 것/하나 더|명사를 반복하지 않을 때|This pen is dry. Can I try another?|이 펜은 안 나와요. 다른 걸 써 봐도 될까요?
 another|2|일상|한정사|또 다른/다른/다른 하나의|대안을 제시할 때|Let's find another way.|다른 방법을 찾아봐요.
-before|1|일상|접속사|하기 전에/전에/~하기 전에|뒤에 주어와 동사가 올 때|Wash your hands before you eat.|식사하기 전에 손을 씻으세요.
+before|1|일상|접속사|하기 전에/전에/~하기 전에/기 전에|뒤에 주어와 동사가 올 때|Wash your hands before you eat.|식사하기 전에 손을 씻으세요.
 before|1|일상|전치사/부사|전에/이전에/~전에|기준 시점 앞|Come back before noon.|정오 전에 돌아오세요.
 after|1|일상|접속사|한 뒤에/한 후에/후에/뒤에/~한 뒤에|두 행동의 순서|Let's talk after we finish work.|일을 마친 뒤에 이야기해요.
 after|1|일상|전치사|후에/뒤에/이후에/후|시간을 나타내는 명사 앞|I'll see you after class.|수업 후에 봐요.
@@ -776,12 +776,12 @@ one|2|일상|대명사|한 사람/사람/한 명|누군가를 가리키며|She's
 judge|4|사회|동사|재판하다/심리하다|법원에서 사건을 맡을 때|Who will judge the case?|그 사건은 누가 재판할까요?
 around|1|일상|전치사|주위에/둘레에/주변에/둘러서|테이블을 둘러싼 위치|We sat around the table.|우리는 탁자 주위에 둘러앉았어요.
 around|1|일상|부사|이리저리/여기저기/주위를/주변을|특정 방향 없이 이동|We walked around for an hour.|우리는 한 시간 동안 이리저리 걸었어요.
-until|1|일상|전치사|까지/~까지|시간을 나타내는 명사 앞|The store is open until nine.|가게는 9시까지 열어요.
+until|1|일상|전치사|까지/~까지|시간을 나타내는 명사 앞|The store is open until nine.|가게는 9시까지 문을 열어요.
 until|2|일상|접속사|할 때까지/때까지/~할 때까지/까지|뒤에 주어와 동사가 오는 경우|Wait here until I come back.|제가 돌아올 때까지 여기서 기다리세요.
 once|1|일상|부사|한 번/한 차례/한번|경험 횟수|I've been there once.|거기 한 번 가 봤어요.
 once|2|일상|접속사|일단 하면/일단/~하면/하자마자/하면|조건이 충족된 다음|Once you start, it gets easier.|일단 시작하면 점점 쉬워져요.
-off|1|일상|부사|떨어져/멀리|거리와 위치|The village is a mile off.|마을은 1마일 떨어져 있어요.
-off|1|일상|부사|꺼져/꺼진/꺼져 있는/꺼진 상태로|전원 상태|The TV is off.|텔레비전이 꺼져 있어요.
+off|1|일상|부사|떨어져/멀리/떨어져서/떨어져 있는|거리와 위치|The village is a mile off.|마을은 1마일 떨어져 있어요.
+off|1|일상|부사|꺼져/꺼진/꺼져 있는/꺼진 상태로/꺼져 있다|전원 상태|The TV is off.|텔레비전이 꺼져 있어요.
 off|2|일상|전치사|에서 떨어져/에서/위에서/로부터|탁자 위에 있던 컵|The cup fell off the table.|컵이 탁자에서 떨어졌어요.
 either|2|일상|대명사|둘 중 하나/어느 쪽이든/둘 중 어느 것이든|두 가지 중 선택|Either is fine with me.|저는 어느 쪽이든 괜찮아요.
 either|2|일상|한정사|둘 중 하나의/어느 쪽이든/어느 쪽의/둘 중 어느|명사 앞에서 선택을 허용할 때|You can use either door.|둘 중 어느 문을 사용해도 돼요.
@@ -798,7 +798,7 @@ as|2|일상|접속사|하면서/~하면서/할 때/하는 동안|동시에 일�
 rain|0|자연|명사|비/빗물|날씨를 나타내는 명사|The rain stopped at noon.|정오에 비가 그쳤어요.
 rain|1|자연|동사|비가 오다/비가 내리다/비 오다|날씨를 나타내는 동작|It might rain tonight.|오늘 밤 비가 올지도 몰라요.
 snow|0|자연|명사|눈|하얗게 덮인 풍경|The kids played in the snow.|아이들이 눈 속에서 놀았어요.
-snow|1|자연|동사|눈이 오다/눈이 내리다/눈 오다|겨울철 예보|It may snow tomorrow.|내일 눈이 올 수도 있어요.
+snow|1|자연|동사|눈이 오다/눈이 내리다/눈 오다/눈 내리다|겨울철 예보|It may snow tomorrow.|내일 눈이 올 수도 있어요.
 forest|1|자연|명사|숲/산림/삼림|나무가 울창한 곳|We followed a path through the forest.|우리는 숲속 오솔길을 따라갔어요.
 forest|2|자연|명사|산림/숲/삼림|환경 보전|The project protects a large area of forest.|이 사업은 넓은 산림을 보호해요.
 plant|1|자연|명사|식물|화분 속 생물|This plant has large leaves.|이 식물은 잎이 커요.

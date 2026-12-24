@@ -1,4 +1,4 @@
-bun|The burger comes on a soft bun.|그 햄버거는 부드러운 둥근 빵에 넣어 나와요.
+bun|The burger comes on a soft bun.|그 햄버거에는 부드럽고 둥근 빵을 써요.
 cupcake|I put a candle on her cupcake.|그 아이의 컵케이크에 초를 하나 꽂았어요.
 supper|What are we having for supper?|우리 저녁으로 뭘 먹어요?|저녁에 먹는 식사를 가리켜요. 미국에서는 dinner도 많이 써요.
 teacup|Your teacup is on the tray.|네 찻잔은 쟁반 위에 있어.

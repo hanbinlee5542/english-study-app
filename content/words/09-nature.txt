@@ -3,12 +3,12 @@ sun 해/태양;moon 달;star 별;sky 하늘;rain 비;snow 눈;water 물;tree 나
 @0 자연 형용사
 sunny 화창한/맑은;rainy 비가 오는;hot 더운/뜨거운;cold 추운
 @1 자연 명사
-weather 날씨;wind 바람;cloud 구름;air 공기;earth 지구/흙;world 세계;ground 땅/지면;river 강;lake 호수;ocean 대양/바다;beach 해변;island 섬;hill 언덕;forest 숲;wood 나무/목재;garden 정원;park 공원;field 들판/밭;farm 농장;farmer 농부;countryside 시골/전원;country 시골/나라;leaf 잎/나뭇잎;plant 식물;sand 모래;rock 바위;stone 돌;fire 불/화재;ice 얼음;light 빛;rainbow 무지개;season 계절;spring 봄;summer 여름;fall 가을;autumn 가을;winter 겨울;day 낮/하루;night 밤;morning 아침;evening 저녁
-pet 반려동물/애완동물;puppy 강아지;kitten 새끼 고양이/아기 고양이;mouse 생쥐;chicken 닭;goat 염소;frog 개구리;turtle 거북이/거북;snake 뱀;zebra 얼룩말;giraffe 기린;penguin 펭귄;panda 판다;kangaroo 캥거루;whale 고래;dolphin 돌고래;shark 상어;fox 여우;deer 사슴;wolf 늑대;bee 벌/꿀벌;butterfly 나비;ant 개미;spider 거미;fly 파리;insect 곤충;tail 꼬리;egg 알;zoo 동물원
+weather 날씨;wind 바람;cloud 구름;air 공기;earth 지구/흙;world 세계;ground 땅/지면/땅바닥;river 강;lake 호수;ocean 대양/바다;beach 해변;island 섬;hill 언덕;forest 숲;wood 나무/목재;garden 정원;park 공원;field 들판/밭;farm 농장;farmer 농부;countryside 시골/전원;country 시골/나라;leaf 잎/나뭇잎;plant 식물;sand 모래;rock 바위;stone 돌;fire 불/화재;ice 얼음;light 빛;rainbow 무지개;season 계절;spring 봄;summer 여름;fall 가을;autumn 가을;winter 겨울;day 낮/하루;night 밤;morning 아침;evening 저녁
+pet 반려동물/애완동물;puppy 강아지;kitten 새끼 고양이/아기 고양이;mouse 생쥐;chicken 닭;goat 염소;frog 개구리;turtle 거북이/거북;snake 뱀;zebra 얼룩말;giraffe 기린;penguin 펭귄;panda 판다/팬더;kangaroo 캥거루;whale 고래;dolphin 돌고래;shark 상어;fox 여우;deer 사슴;wolf 늑대;bee 벌/꿀벌;butterfly 나비;ant 개미;spider 거미;fly 파리;insect 곤충;tail 꼬리;egg 알;zoo 동물원
 @1 자연 형용사
-cloudy 흐린/구름이 낀;windy 바람이 부는;snowy 눈이 오는/눈이 쌓인;warm 따뜻한;cool 시원한;dry 마른/건조한;wet 젖은/젖다/젖어 있는;bright 밝은;dark 어두운;deep 깊은/깊다;wild 야생의;beautiful 아름다운;green 초록색의;blue 파란;gray 회색의;orange 주황색의;brown 갈색의
+cloudy 흐린/구름이 낀/흐리다/구름이 많은;windy 바람이 부는/바람이 불다/바람 부는;snowy 눈이 오는/눈이 쌓인/눈이 내리는/눈이 오다;warm 따뜻한;cool 시원한;dry 마른/건조한;wet 젖은/젖다/젖어 있는;bright 밝은;dark 어두운;deep 깊은/깊다;wild 야생의/야생/야생인;beautiful 아름다운;green 초록색의;blue 파란;gray 회색의;orange 주황색의;brown 갈색의/갈색/갈색인
 @1 자연 동사
-rain 비가 오다/비가 내리다;snow 눈이 오다/눈이 내리다;grow 자라다/기르다;live 살다;die 죽다;fly 날다;swim 수영하다/헤엄치다;climb 오르다;walk 걷다;run 달리다;jump 뛰어오르다/점프하다;fall 떨어지다;feed 먹이를 주다
+rain 비가 오다/비가 내리다;snow 눈이 오다/눈이 내리다;grow 자라다/기르다/키우다/성장하다;live 살다;die 죽다;fly 날다;swim 수영하다/헤엄치다;climb 오르다;walk 걷다;run 달리다;jump 뛰어오르다/점프하다;fall 떨어지다;feed 먹이를 주다
 @2 자연 명사
 nature 자연/본성;environment 환경;temperature 기온/온도;climate 기후;sunshine 햇빛/햇살;sunlight 햇빛/일광;heat 더위/열;sunrise 일출/해돋이;sunset 일몰/해넘이;moonlight 달빛;shadow 그림자;shade 그늘/색조;daylight 일광/햇빛;storm 폭풍/폭풍우;thunder 천둥;lightning 번개;fog 안개;cloud 구름;raincoat 비옷/우비;umbrella 우산;snowman 눈사람;snowball 눈덩이;desert 사막;jungle 정글/밀림;valley 계곡/골짜기;waterfall 폭포;pond 연못;stream 시내/개울;pool 웅덩이;coast 해안/연안;shore 물가/해안;wave 파도/물결;cliff 절벽;cave 동굴;path 길/오솔길;trail 오솔길/등산로;bridge 다리;view 전망/경치;land 땅/육지;area 지역;surface 표면;soil 흙/토양;mud 진흙;dust 먼지;smoke 연기;gas 기체/가스;oil 기름/석유;forest 산림;woodland 삼림 지대;tree 나무;branch 나뭇가지/가지;root 뿌리;trunk 나무줄기;seed 씨앗/씨;bush 덤불/관목;rose 장미;lily 백합;tulip 튤립;sunflower 해바라기;pot 화분;fruit 과일/열매;vegetable 채소;rice 쌀/벼;wheat 밀;corn 옥수수
 @2 자연 명사

@@ -69,10 +69,10 @@ statement|4|쇼핑/직장|명사|명세서/거래 내역서/거래 내역|통장
 area|2|일상/자연/사회|명사|지역/구역/일대|한 도시 안에서 주변 환경이나 안전을 이야기할 때|Is this area safe at night?|이 지역은 밤에 안전한가요?
 square|2|일상/학교|명사|정사각형|네 변의 길이가 같고 네 각이 모두 직각인 도형|Draw a line across the square.|정사각형을 가로지르는 선을 그리세요.
 mean|2|일상/학교|동사|의미하다/뜻하다|말이나 기호가 무엇을 나타내는지 묻는 상황|What does this sign mean?|이 표지판은 무슨 뜻인가요?
-even|1|일상|부사|심지어|뜻밖의 사례를 강조할 때|Even my little brother knows that.|내 어린 남동생조차 그걸 알아요.
+even|1|일상|부사|심지어/조차|뜻밖의 사례를 강조할 때|Even my little brother knows that.|제 남동생조차 그건 알아요.
 positive|3|감정|형용사|긍정적인|어떤 변화의 좋은 면을 말할 때|Tell me one positive thing and one negative thing about the move.|이사해서 좋은 점 하나와 나쁜 점 하나를 말해 줘.
 negative|3|감정|형용사|부정적인|어떤 변화의 나쁜 면을 말할 때|Tell me one positive thing and one negative thing about the move.|이사해서 좋은 점 하나와 나쁜 점 하나를 말해 줘.
-volume|1|기술|명사|음량/볼륨|영상이나 음악을 들을 때 조절하는 소리의 크기|Can you turn down the TV volume?|텔레비전 소리를 좀 줄여 줄래요?
+volume|1|기술|명사|음량/볼륨/소리 크기|영상이나 음악을 들을 때 조절하는 소리의 크기|Can you turn down the TV volume?|텔레비전 소리를 좀 줄여 줄래요?
 equal|2|학교/사회|형용사|동등한/같은/평등한|모든 사람에게 공평하게 시간을 주는 상황|Everyone gets an equal amount of time.|모두에게 같은 시간이 주어져요.
 junior|3|직장|형용사|하급의/손아래의/하위 직급의/주니어의|회사에서 경력이나 지위가 상대적으로 낮은 직원의 직함|We pair each junior developer with a mentor.|주니어 개발자마다 멘토를 한 명씩 연결해 줘요.
 passive|3|사회|형용사|수동적인/소극적인|수업에서 스스로 나서지 않는 태도를 말할 때|The teacher asked us to take a less passive role in class.|선생님은 수업 시간에 좀 더 적극적으로 참여하라고 하셨어요.

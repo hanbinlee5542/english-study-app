@@ -1,7 +1,7 @@
 import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } from './model'
 import { type Progress, type Track } from './progress'
 import {diverseFresh} from './selection'
-import {pickOptions,chooseForTest,spellingCue,dictationCue,sample} from './catalog'
+import {pickOptions,chooseForTest,spellingCue,dictationCue} from './catalog'
 import {forTopic,inSense,matchingSenses,nextSense,type SenseScope} from './senses'
 import {chooseBlank} from './blank'
 import { asWords } from './normalize'
@@ -47,9 +47,26 @@ export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:nu
  return {id:uid(),item:item.id,...(personal?{personal}:{}),...(cue?{cue}:{}),...(item.senses?{sense:item.ko}:{}),type,retry,choices,words,...blank}
 }
 export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}
-type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean,scope?:SenseScope}
+type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean,scope?:SenseScope,prior?:Question[]}
 
-export function plan({pool,types,size,ratio,progress,meta,grade,recommended=false,now=Date.now(),scope}:Options):StudyPlan{
+// Each occurrence gets a turn, including the second choice slot in a beginner
+// recommendation. Reviews use their scheduled task and consume its turn.
+function rotation(types:Task[],prior:Question[],scheduled:Task[]){
+ const turns=types.map((type,index)=>({type,next:index}))
+ const take=(allowed:(type:Task)=>boolean)=>{
+   let first:typeof turns[number]|undefined
+   for(const entry of turns){
+     if((!first||entry.next<first.next)&&allowed(entry.type))first=entry
+   }
+   if(first)first.next+=turns.length
+   return first?.type
+ }
+ for(const q of prior)if(!q.retry)take(t=>t===(q.backup??q.type))
+ for(const type of scheduled)take(t=>t===type)
+ return take
+}
+
+export function plan({pool,types,size,ratio,progress,meta,grade,recommended=false,now=Date.now(),scope,prior=[]}:Options):StudyPlan{
  const source=new Map<string,Item>()
  const allowed=new Map<string,Set<string>>()
  const query=scope?.query.trim().toLowerCase()??''
@@ -94,25 +111,35 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
  const nr=Math.min(review.length,Math.max(expected,target-fresh.length))
  const nf=Math.min(fresh.length,target-nr)
  const selected=shuffle([...review.slice(0,nr),...fresh.slice(0,nf)])
- // Reserve one compatible slot when a scarce picture prompt is explicitly requested.
- if(types.includes('describe')&&selected.length>=new Set(types).size){
-   let picture=selected.find(i=>i.picture&&!dueTypes.has(i.id))
-   if(!picture){
-    const candidates=pool.filter(i=>i.picture&&!dueTypes.has(i.id)&&useable(i,'describe'))
-    for(const replacement of sample(candidates)){
-     const slot=selected.findIndex(i=>!dueTypes.has(i.id)&&progress.history.has(i.id)===progress.history.has(replacement.id))
-     if(slot<0)continue
-     selected[slot]=replacement
-     picture=replacement
-     break
-    }
-   }
-   if(picture)dueTypes.set(picture.id,'describe')
- }
- let cycle=0
+ const scheduled=selected.flatMap(i=>dueTypes.has(i.id)?[dueTypes.get(i.id)!]:[])
+ const take=rotation(types,prior,scheduled)
+ const free=selected.filter(i=>!dueTypes.has(i.id))
+ const hasPictures=types.includes('describe')
+ const chosen=new Set(selected.map(i=>i.id))
+ // Hold picture prompts for their own turns. Extra pictures can only replace
+ // a flexible slot of the same kind (new or review), never a scheduled review.
+ const extra=hasPictures?shuffle([...source.values()].filter(i=>i.picture&&!chosen.has(i.id)&&!dueTypes.has(i.id)))
+    .sort((a,b)=>rank(a)-rank(b)):[]
+ if(hasPictures)free.sort((a,b)=>Number(!!a.picture)-Number(!!b.picture))
+ const studied=(i:Item)=>progress.history.has(i.id)
  const rows=selected.map(item=>{
-   const possible=selection(item)
-   return {item,type:dueTypes.get(item.id)??possible[cycle++%possible.length]}
+   const fixed=dueTypes.get(item.id)
+   if(fixed)return {item,type:fixed}
+   let substitute=-1
+   const type=take(t=>{
+     if(free.some(i=>useable(i,t)))return true
+     if(t!=='describe')return false
+     substitute=extra.findIndex(p=>free.some(i=>studied(i)===studied(p)))
+     return substitute>=0
+   })
+   if(!type)throw new Error('이 조건으로 출제할 수 있는 유형이 없어요.')
+   if(type==='describe'&&substitute>=0){
+     const [picture]=extra.splice(substitute,1)
+     free.splice(free.findLastIndex(i=>studied(i)===studied(picture)),1)
+     return {item:picture,type}
+   }
+   const index=free.findIndex(i=>useable(i,type))
+   return {item:free.splice(index,1)[0],type}
  })
  const replaced=nr>expected?nr-expected:Math.min(0,target-expected-nf)
  return {rows,fresh:nf,reviews:nr,scheduled:Math.min(nr,due.length),replaced,adjusted:nr!==expected||rows.length!==target}

@@ -27,6 +27,16 @@
 .example [lang=en]{font-size:.965rem;letter-spacing:0}
 .preview{font-size:.94rem;padding:17px 18px;border-radius:14px;background:var(--soft);color:var(--muted)}
 .preview strong{font-size:1.04rem;color:var(--text)}
+.task-preview{border-top:1px solid var(--line);padding-top:5px}
+.task-preview summary,.task-preview dl>div{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.task-preview summary{color:var(--strong);font-weight:620;font-size:.9rem;cursor:pointer;min-height:36px;list-style:none}
+.task-preview summary::-webkit-details-marker{display:none}
+.task-preview summary small{display:block;color:var(--muted);font-weight:500}
+.task-preview[open] summary svg{transform:rotate(180deg)}
+.task-preview dl{margin:6px 0 0;font-size:.89rem;line-height:1.5}
+.task-preview dl>div+div{margin-top:6px}
+.task-preview dd{font-variant-numeric:tabular-nums;font-weight:620;color:var(--text);margin:0;white-space:nowrap}
+.task-preview>small{display:block;margin-top:8px}
 .expand{width:100%;font-weight:620;justify-content:flex-start}
 .expand svg:first-child{color:var(--accent)}
 .expand svg:last-child{margin-left:auto;transition:transform .2s}

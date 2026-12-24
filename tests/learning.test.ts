@@ -1,7 +1,7 @@
 import {it,expect} from 'vitest'
 import {verify} from '../src/domain/backup'
 import { type Item,emptyMeta,initialProfile,type Profile } from '../src/domain/model'
-import { filterItems,plan,question } from '../src/domain/plan'
+import { filterItems,plan,question,suggested } from '../src/domain/plan'
 import { alignment,check,normalize,solutions } from '../src/domain/grade'
 import { buildProgress,summarize,suggestEasy } from '../src/domain/progress'
 import { begin,setSession,submit,next,edit,adjust } from '../src/domain/session'
@@ -215,6 +215,49 @@ it('L04, L05 preserves scarce picture slots and reports exact substitutions',()=
  expect(result.rows.filter(r=>r.type==='describe').map(r=>r.item.id)).toEqual(['w23'])
  expect(result.rows.filter(r=>r.type==='choice')).toHaveLength(9)
  expect(plan({...options,pool:items.slice(0,3)})).toMatchObject({fresh:3,reviews:0,replaced:0})
+})
+it('L04, L05 repeats the weighted beginner sequence and balances picture prompts without displacing reviews',()=>{
+ const options={pool:bank,progress:buildProgress({}),meta:{},types:suggested(1),size:8,ratio:-1}
+ expect(plan(options).rows.map(r=>r.type)).toEqual([...suggested(1),...suggested(1)])
+ const pool=bank.map((item,i)=>({...item,en:item.en+' works.',level:3,picture:i%2?'sun':undefined}))
+ const types=['choice' as const,'describe' as const,'order' as const]
+ const allPictures=pool.filter(i=>i.picture)
+ for(const size of [3,6,9])for(const source of [allPictures,pool]){
+   const result=plan({...options,pool:source,types,size})
+   expect(result.rows.map(r=>r.type)).toEqual(Array.from({length:size},(_,i)=>types[i%3]))
+   expect(result.rows.every(r=>r.type!=='describe'||r.item.picture)).toBe(true)
+   expect(new Set(result.rows.map(r=>r.item.id)).size).toBe(size)
+ }
+ const queue=pool.slice(0,4).map(i=>question(i,'write',pool))
+ const session=begin('due',queue)
+ let profile=setSession(initialProfile(),session)
+ for(const q of queue){
+   profile=submit(edit(profile,session.id,{draft:'wrong'}),session.id,q.id,pool.find(i=>i.id===q.item)!,true,100)
+   profile=next(profile,session.id,profile.sessions[session.id].submitted!,pool)
+ }
+ const progress=buildProgress(profile.attempts)
+ const result=plan({...options,pool,types:['write','describe'],size:10,progress,ratio:40})
+ expect(result).toMatchObject({fresh:6,reviews:4,scheduled:4,replaced:0})
+ expect(result.rows.filter(r=>progress.history.has(r.item.id)).map(r=>r.type)).toEqual(Array(4).fill('write'))
+ expect(result.rows.filter(r=>r.type==='describe')).toHaveLength(5)
+ expect(new Set(result.rows.map(r=>r.item.id)).size).toBe(10)
+})
+it('L05 rotates task types across unlimited refills for a single expression, ignoring retries and voice fallbacks',()=>{
+ const item=bank[0],types=['choice' as const,'spelling' as const,'meaning' as const]
+ const s=begin('solo',[question(item,'choice',bank)],'endless',[item.id],types,0)
+ let p=setSession(initialProfile(),s)
+ for(let n=0;n<9;n++){
+  const q=p.sessions[s.id].queue[n]
+  expect(q.type).toBe(types[n%3])
+  const draft=q.type==='spelling'?item.en:item.ko
+  p=submit(edit(p,s.id,{draft}),s.id,q.id,item,false,500+n)
+  p=next(p,s.id,p.sessions[s.id].submitted!,bank,500+n)
+ }
+ expect(p.sessions[s.id].total).toBe(10)
+ const fallback={...question(item,'choice',bank),backup:'listen' as const}
+ const prior=[fallback,{...fallback,retry:1}]
+ const rows=plan({pool:[item],types:['listen','spelling','choice'],size:1,prior,progress:buildProgress({}),meta:{},ratio:0}).rows
+ expect(rows[0].type).toBe('spelling')
 })
 it('R05 keeps words marked known below fresh words but allows due reviews',()=>{
  const {id,p}=start()

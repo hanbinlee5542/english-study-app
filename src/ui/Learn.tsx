@@ -50,6 +50,10 @@ export function Learn(){
  const suggestions=useMemo(()=>invalidSize?[]:suggestChanges(bank,c,count),[bank,c,count,invalidSize])
  const applied=undo&&undo.expected===JSON.stringify(c)?undo:undefined
  const unavailable=c.types.filter(t=>!pool.some(i=>useable(i,t)))
+ const byType=c.types.filter(t=>!unavailable.includes(t)).map(type=>({
+   type,count:preview.rows.filter(row=>row.type===type).length
+ }))
+ const included=byType.filter(t=>t.count>0).length
  const jump=()=>{
   const target=atSettings?levelsTitle.current:!count&&!invalidSize?summary.current:settingsTitle.current
   target?.focus({preventScroll:true})
@@ -122,6 +126,18 @@ export function Learn(){
        {count<c.size&&<small>조건에 맞는 {count}문제만 출제해요.</small>}
        {preview.replaced!==0&&<small>{preview.replaced<0?'복습':'신규'} {Math.abs(preview.replaced)}개를 {preview.replaced<0?'새 표현':'복습'}으로 대체했어요.</small>}
        {!c.size&&<small>조건에 맞는 {pool.length}개 표현을 반복 연습해요.</small>}
+       {byType.length>1&&<details className="task-preview">
+        <summary>
+         <span>{c.size?'유형별 문제 수':'처음 '+count+'문제 구성'}
+          {included<byType.length&&<small>{byType.length}종 중 {included}종 출제</small>}
+         </span>
+         <ChevronDown size={16} aria-hidden="true"/>
+        </summary>
+        <dl>{byType.map(({type,count:n})=><div key={type}>
+         <dt>{taskLabel(type)}</dt><dd>{n}개</dd>
+        </div>)}</dl>
+        {included<byType.length&&<small>{c.size?'문제 수와 복습 일정에 따라 일부 유형이 빠질 수 있어요.':'이후에도 선택한 유형을 번갈아 연습해요.'}</small>}
+       </details>}
        {unavailable.length>0&&<small>출제 불가 · {unavailable.map(taskLabel).join(', ')}</small>}
       </>}
       {applied&&!invalidSize&&<div className="applied-suggestion spread"><small>{applied.label} 적용</small>

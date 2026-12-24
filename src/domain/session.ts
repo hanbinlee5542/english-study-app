@@ -65,7 +65,7 @@ function extend(s:Session,bank:Item[],p:Profile,now:number){
  const notRecent=available.filter(i=>!recent.has(i.id))
  const pool=notRecent.length?notRecent:available
  const result=plan({pool,types:s.types,size:Math.min(pool.length,10),ratio:config?.review??-1,
-     meta:p.meta,grade:s.estimate,progress:buildProgress(p.attempts),now,scope:config})
+     meta:p.meta,grade:s.estimate,progress:buildProgress(p.attempts),now,scope:config,prior:s.queue})
  return result.rows.map(({item,type})=>question(item,type,bank))
 }
 export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.now()):Profile{

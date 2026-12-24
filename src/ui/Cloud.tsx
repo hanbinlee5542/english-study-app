@@ -128,7 +128,7 @@ export function ConflictList(){
      if(!version)return null
      return <button key={String(mine)} className="minor stack tight" onClick={()=>update(p=>resolveConflict(p,c,mine))}>
        <strong>{mine?'보관한 수정본':'현재 표시 중인 사본'}</strong>
-       <small>{version.saved?version.folder:'저장 해제'}{version.tags.length?' · '+version.tags.join(', '):''}</small>
+       <small>{version.deleted?'개인 자료 삭제':version.saved?version.folder:'저장 해제'}{version.tags.length?' · '+version.tags.join(', '):''}</small>
        {version.custom?.ko&&<span>{version.custom.ko}</span>}
        {version.custom?.example&&<span>{version.custom.example}</span>}
        {version.memo&&<span>{version.memo}</span>}

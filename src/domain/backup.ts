@@ -7,7 +7,7 @@ function requireValid(valid:unknown,field:string):asserts valid{
 }
 function validateMeta(id:string,m:Meta){
  if(m.custom)requireValid(id.startsWith('user-')&&m.custom.id===id&&m.custom.en.trim(),'개인 자료')
- else requireValid(!id.startsWith('user-'),'개인 자료')
+ else if(id.startsWith('user-'))requireValid(m.deleted===true&&!m.saved&&!m.favorite&&!m.tags.length&&!m.memo,'개인 자료')
 }
 
 function checkIndexes(values:number[],limit:number){
@@ -40,9 +40,9 @@ export function verify(data:unknown,catalog?:ReadonlyMap<string,Item>):Profile{
  const questions=new Map<string,{owner:string,question:Question}>()
  const entry=(id:string)=>{
    if(id.startsWith('user-')){
-    const custom=p.meta[id]?.custom
-    requireValid(custom,'개인 표현')
-    return custom
+    const meta=p.meta[id]
+    requireValid(meta?.custom||meta?.deleted,'개인 표현')
+    return meta.custom
    }
    return catalog?.get(id)
  }

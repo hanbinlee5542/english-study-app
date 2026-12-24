@@ -144,6 +144,9 @@ function combineMeta(id:string,m:Meta,r:Meta|undefined,ancestor:Meta|undefined,c
 }
 export function editMeta(p:Profile,id:string,patch:Partial<Meta>,editing?:Meta,now=Date.now()):Profile{
  const current=p.meta[id]
+ // A stale detail sheet must not turn a deletion marker into a bookmark.
+ // An in-progress edit with an explicit ancestor is saved as a conflict.
+ if(current?.deleted&&(!editing||editing.deleted))return p
  const revision={...(editing??current??emptyMeta()),...patch,updated:now}
  const conflicts={...p.conflicts}
  const next=editing?combineMeta(id,revision,current,editing,conflicts):revision

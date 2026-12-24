@@ -1,5 +1,5 @@
 import { useLayoutEffect,useMemo,useRef,useState } from 'react'
-import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil, X } from 'lucide-react'
+import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Plus, Play, Search, Share2, Star, Pencil, Trash2, X } from 'lucide-react'
 import { useApp } from '../app'
 import {useListField,useListScroll} from './listView'
 import { emptyMeta, grades,levels,topics,mastery,skills,taskLabel, type Meta,type Item,type Task } from '../domain/model'
@@ -15,6 +15,8 @@ import {Folders} from './Folders'
 import {FolderLink} from './BookmarkFolder'
 import {Organize} from './Organize'
 import {tagNames} from '../storage/organize'
+import {same} from '../storage/merge'
+import {removePersonal} from '../domain/personal'
 import { Dialog,Empty,Listen,Save,Toggle } from './primitives'
 import { Explanation,type ReadingPosition } from './Feedback'
 import { ImportDialog,ExportDialog } from './Import'
@@ -259,13 +261,18 @@ function WordSheet({item,position,close,inspect,editing,setEditing}:DetailEntry&
    close()
  }
  const focus=(type:Task)=>{close();start('집중 학습',[{item,type}])}
+ if(m.deleted&&!editing)return <div className="stack">
+  <p role="status">이미 삭제된 개인 자료예요.</p>
+  <button className="secondary" onClick={close}>목록으로</button>
+ </div>
  return <div className="stack" ref={body}>
     <div className="spread wrap">
      <h2 lang="en">{item.en}</h2>
      <div className="row entry-tools"><Listen phrase={item.en}/><button type="button" aria-label="즐겨찾기" aria-pressed={m.favorite} className="icon" onClick={()=>changeMeta(item.id,favoriteChange(item,m))}><Star size={20} fill={m.favorite?'#ffbc46':'none'} color={m.favorite?'#ecaa34':'currentColor'}/></button><Save item={item}/></div>
     </div>
     {editing?<form className="stack" onSubmit={e=>{e.preventDefault();save()}}>
-     {m.custom&&<><label>뜻 또는 해석<input value={ko} maxLength={3000} onChange={e=>setKo(e.target.value)}/></label><label>예문<input value={example} maxLength={3000} onChange={e=>setExample(e.target.value)}/></label></>}
+     {m.deleted&&<p role="status" className="sub">다른 창에서 삭제된 표현이에요. 저장하면 편집한 내용은 설정에서 사본으로 확인할 수 있어요.</p>}
+     {editing.custom&&<><label>뜻 또는 해석<input value={ko} maxLength={3000} onChange={e=>setKo(e.target.value)}/></label><label>예문<input value={example} maxLength={3000} onChange={e=>setExample(e.target.value)}/></label></>}
      <label>폴더<input list="folders" maxLength={80} value={folder} onChange={e=>setFolder(e.target.value)}/></label>
      <datalist id="folders">{folders.map(f=><option key={f}>{f}</option>)}</datalist>
      <label>태그<input value={tags} maxLength={500} onChange={e=>setTags(e.target.value)} placeholder="쉼표로 구분하세요"/></label>
@@ -292,6 +299,65 @@ function WordSheet({item,position,close,inspect,editing,setEditing}:DetailEntry&
      </select></label>
      <Toggle label="이미 아는 표현" note="복습 기한은 유지하고 추천 빈도만 줄여요." checked={m.known} onChange={known=>changeMeta(item.id,{known})}/>
      {route.page!=='study'&&<button className="primary" disabled={!item.ko.trim()} onClick={()=>focus(item.level<3?'spelling':'write')}>집중 학습</button>}
+     {route.page==='words'&&m.custom&&<RemovePersonal target={m} close={close}/>}
     </>}
    </div>
+}
+
+function RemovePersonal({target,close}:{target:Meta,close:()=>void}){
+ const {profile,importRecords,temporary,cloud,notify,go}=useApp()
+ const [pending,setPending]=useState<Meta|null>(null)
+ const [busy,setBusy]=useState(false)
+ const [failed,setFailed]=useState(false)
+ const [stale,setStale]=useState(false)
+ if(!target.custom||target.deleted)return null
+ const id=target.custom.id
+ const conflict=Object.values(profile.conflicts).some(c=>c.item===id)
+ const changed=stale||!same(pending,target)
+ function review(){
+  setPending(target)
+  setStale(false)
+  setFailed(false)
+ }
+ async function confirm(){
+  if(busy||!pending||changed||conflict)return
+  setBusy(true)
+  setFailed(false)
+  let removed=false
+  try{
+   await importRecords(p=>{
+    if(!same(p.meta[id],pending)||Object.values(p.conflicts).some(c=>c.item===id))return p
+    const next=removePersonal(p,id)
+    removed=next!==p
+    return next
+   })
+   if(!removed){setStale(true);return}
+   close()
+   notify(temporary?'이 창에서 개인 자료를 삭제했어요.':'개인 자료를 삭제했어요.')
+  }catch{setFailed(true)}
+  finally{setBusy(false)}
+ }
+ return <div className="remove-personal stack tight">
+  <button type="button" className="text-action danger" onClick={event=>{event.currentTarget.focus({preventScroll:true});review()}}><Trash2 size={16}/>개인 자료 삭제</button>
+  {target.saved&&<small>북마크만 해제하면 전체 자료에서 다시 찾을 수 있어요.</small>}
+  {pending?.custom&&<Dialog title="개인 자료를 삭제할까요?" busy={busy} close={()=>setPending(null)}>
+   <div className="stack">
+    <div className="info-box">
+     <strong lang="en">{pending.custom.en}</strong>
+     {pending.custom.ko&&<p>{pending.custom.ko}</p>}
+     {pending.saved&&<small>폴더 · {folderName(pending)}</small>}
+    </div>
+    <p>이 표현과 뜻, 예문, 개인 메모, 태그를 삭제해요. 이미 만든 학습 세트의 문제와 답안, 성적은 남아요.</p>
+    {cloud.account&&<p className="sub">연결되면 같은 계정을 쓰는 다른 기기에도 적용돼요.</p>}
+    {conflict?<p role="alert">다른 기기에서 편집한 사본이 있어요. 설정에서 남길 사본을 먼저 선택해 주세요.</p>:
+     changed?<p role="alert">표현이 바뀌었어요. 최신 내용을 확인한 뒤 다시 시도해 주세요.</p>:
+     failed?<p role="alert">삭제하지 못했어요. 기존 자료를 유지했어요. 저장 공간을 확인하고 다시 시도해 주세요.</p>:null}
+    <div className="actions">
+     <button className="minor" disabled={busy} onClick={()=>setPending(null)}>취소</button>
+     {conflict?<button className="secondary" onClick={()=>{close();go('settings','account')}}>사본 확인</button>:
+      <button className="primary destructive" disabled={busy||changed} onClick={()=>void confirm()}>{busy?'삭제 중…':'삭제하기'}</button>}
+    </div>
+   </div>
+  </Dialog>}
+ </div>
 }

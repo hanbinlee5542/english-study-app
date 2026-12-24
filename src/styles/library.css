@@ -211,3 +211,7 @@ main:not(:has(dialog)) .word-links button{scroll-margin-bottom:110px}
 .folder-option[aria-current=true]{background:var(--soft);color:var(--muted);opacity:1;cursor:default}
 .folder-option.new,.folder-option:hover:enabled{background:var(--tint);border-color:transparent;color:var(--strong)}
 .folder-option:hover:enabled{border-color:var(--accent)}
+.remove-personal{border-top:1px solid var(--line);padding-top:12px;align-items:flex-start}
+.remove-personal .info-box [lang=en]{display:block;white-space:pre-wrap}
+.remove-personal .destructive{background:#b9314c;color:white;box-shadow:none}
+.remove-personal .destructive:hover:not(:disabled){background:#a92a43;box-shadow:none}

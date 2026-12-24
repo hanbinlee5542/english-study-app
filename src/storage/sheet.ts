@@ -1,7 +1,8 @@
 import {splitPassage} from '../domain/passage'
 import { strToU8, unzipSync, zipSync } from 'fflate'
 import type { Item,Meta } from '../domain/model'
-import {asWords,normalize} from '../domain/grade'
+import {normalize} from '../domain/grade'
+export {levelOf} from '../domain/personal'
 
 export type Row={en:string;ko:string;example:string;folder:string;tags:string}
 export const fields:Record<keyof Row,string>={en:'영어',ko:'뜻',example:'예문',folder:'폴더',tags:'태그'}
@@ -224,10 +225,6 @@ export async function parseSheet(file:File){
  return rows
 }
 export const normalizeTerm=(en:string)=>normalize(en)
-export function levelOf(en:string){
- const n=asWords(en).length
- return n===1?1:n<=3&&!/[.?!]$/.test(en)?2:n<=3?3:n<=6?4:n<=9?5:n<=13?6:n<=19?7:8
-}
 export function splitText(text:string,method:'lines'|'words'|'sentences',join?:(left:string,right:string)=>unknown):string[][]{
  if(method==='words'){
   const source=text.normalize('NFC').toLowerCase()

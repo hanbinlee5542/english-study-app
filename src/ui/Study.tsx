@@ -5,6 +5,7 @@ import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
 import {summarize,independent} from '../domain/progress'
 import {grades,gradeLabels,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
 import {blankPrompt} from '../domain/blank'
+import {issuedPersonal} from '../domain/personal'
 import {asWords} from '../domain/grade'
 import {hintsFor,maskedExample} from '../domain/hints'
 import {recordedItem} from '../domain/senses'
@@ -56,7 +57,7 @@ export function Study(){
  const s=Object.hasOwn(profile.sessions,route.id)?profile.sessions[route.id]:undefined
  if(!s)return <Missing/>
  if(s.finished)return <Results/>
- const q=s.queue[s.cursor],item=items.get(q.item)
+ const q=s.queue[s.cursor],item=items.get(q.item)??issuedPersonal(q,profile.meta[q.item])
  if(!item)return <div className="center paper stack"><p>저장된 학습 자료를 찾지 못했어요.</p><button className="primary" onClick={()=>go('home')}>홈으로</button></div>
  const active=q.type==='describe'&&!pictureData(item.picture)?{...item,picture:legacyScene(item.id)}:item
  return <Exercise key={q.id+q.type} item={askedItem(active,q)} s={s} q={q}/>

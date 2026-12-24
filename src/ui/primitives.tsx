@@ -35,6 +35,7 @@ export function Listen({phrase,speed=1,label='발음 듣기',className='sound ic
 export function Save({item}:{item:Item}){
  const {profile,toggleSave}=useApp()
  const meta=profile.meta[item.id]
+ if(meta?.deleted)return null
  const saved=isSavedSense(item,meta)
  const label=saved?'단어장에서 빼기':meta?.saved?'이 뜻으로 저장':'단어장에 저장'
  return <button type="button" className={'icon save'+(saved?' saved':'')} title={label} aria-label={label} aria-pressed={saved} onClick={()=>toggleSave(item)}><Bookmark size={21} fill={saved?'currentColor':'none'}/></button>

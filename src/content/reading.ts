@@ -44,13 +44,22 @@ const compoundNotes=new Map([
  ['strawberry shake','딸기 셰이크'],['city hall','시청'],['ice cream','아이스크림'],
  ['green tea','녹차'],['black coffee','블랙커피'],
  ['signed up','신청했다'],['stuck in','~에 갇혀 있는'],['sit down','자리에 앉다'],
- ['switch off','전원을 끄다'],['a bit','조금']
+ ['switch off','전원을 끄다'],['a bit','조금'],['such as','~와 같은'],
+ ['on schedule','예정대로'],['in fashion','유행하는']
 ])
 const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')\\b','gi')
 
+// Restrict literal-looking pairs to the object or situation that explains them.
+const contextPairs:[RegExp,string][]=[
+ [/\bdrop off(?= the rental car\b)/gi,'반납하다'],
+ [/\bput up(?= (?:our|their|a|the) tent\b)/gi,'치다'],
+ [/\bset up(?= camp\b)/gi,'마련하다'],
+ [/\bcalls for(?= only three ingredients\b)/gi,'필요로 하다'],
+ [/\broll up(?= the mat\b)/gi,'돌돌 말다'],
+]
 export function notation(text:string){
  const notes=contractions(text)
- for(const [short] of text.matchAll(/\bdrop off(?= the rental car\b)/gi))notes.push({short,long:'반납하다'})
+ for(const [pattern,long] of contextPairs)for(const [short] of text.matchAll(pattern))notes.push({short,long})
  for(const short of new Set(text.match(compoundPattern)))notes.push({short,long:compoundNotes.get(short.toLowerCase())!})
  for(const short of new Set(text.match(/\b[1-9]\d\d0s\b/g)))notes.push({short,long:short.slice(0,4)+'년대'})
  if(text.includes('-'))for(const short of new Set(tokensOf(text))){

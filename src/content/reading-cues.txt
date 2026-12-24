@@ -3096,3 +3096,147 @@ speed|속도|at its normal @ $
 room|방|a safe in the @;a single @ available
 empty|비어 있는|a single @ seat
 find|찾다|useful for @=finding bike paths
+could|해 주시겠어요|^ @ you toast my bagel
+first|첫 번째의|your @ choice for dessert
+love|사랑하다|i @ the taste/smell of fresh
+roll|롤빵|these @=rolls smell wonderful
+leave|남기다|we @=left a tip
+have|있다|i @ a reservation for two
+name|이름|remembering @=names $
+pay|지불하다|please @ at the counter
+after|후에|kitchen counter @ cooking
+cook|요리하다|kitchen counter after @=cooking $
+get|받다|i @ an extra straw
+plant|식물|this @ needs a bigger pot
+share|나누다|we @=shared a pot of tea
+off|에서 떨어져|the lid @ this jar;the olives @ my pizza
+hot|뜨거운|pour the @ milk
+store|저장하다|^ @ the leftovers
+cut|자르다|he @ a thick piece;^ @ the cabbage in half
+get|받다|each pair @ one card
+one|하나|gets @ card;^ @ red chili
+hold|담을 수 있다|bottle @ a liter
+have|먹다|we @=had rice and black beans;we @=had chicken with steamed
+have|있다|sandwich @ lettuce and cucumber
+chicken|닭고기|had @ with steamed broccoli
+too|너무|the soup @ spicy
+pick|따다|we @=picked wild berries
+mix|섞다|i @=mixed tuna
+would|하시겠어요|^ @ you prefer shrimp
+follow|따라가다|lamb @ its mother
+strip|가늘고 긴 조각|two @=strips of bacon
+cook|요리하다|your steak @=cooked $
+serve|제공하다|we @ the salad with oil
+keep|보관하다|i @ my spices
+first|첫 번째의|your @ serve was
+too|너무|serve was @ long
+fish|생선|smoke the @ over wood chips
+trip|여행|need to pack for the @
+taste|맛이 나다|coffee @ a little bitter
+may|~해도 된다|^ @ i ask you a personal question
+ask|묻다|may i @ you a personal question
+question|질문|ask you a personal @ $
+start|시작하다|baseball season @ in spring
+spring|봄|season starts in @
+warm|따뜻한|a @ roll;^ @ colors suit
+down|아래로|ball roll @ the hill
+use|사용하다|i @ several products
+several|몇몇의|i use @ products
+can|~해도 되다|shoppers @ leave their carts
+one|하나|do @ final check
+final|최종의|one @ check
+better|더 좋은|a @=better deal
+latest|최신의|this the @ model
+match|어울리다|these earrings @ your necklace
+short|짧은|^ @ jackets are back
+chair|의자|this @ has a simple design
+have|갖추다|chair @ a simple design
+shipping|배송|^ @ costs depend
+cost|비용|shipping @=costs depend
+depend|달려 있다|shipping costs @ on the weight
+handle|처리하다|department @ returns
+well|잘|shoes fit me @ $
+area|지역|deliver to this @ $
+around|주위에|loose @ the legs
+have|지니다|he @ a lovely smile
+smile|미소|a lovely @ $
+sale|할인 판매|advertisement for the @ online
+guide|안내원|with a student @ $
+get|얻다|can i @ a ride to the station
+short|짧은|a @ train ride;was a @ delay
+home|집으로|journey @ $
+most|대부분의|^ @ tourists go
+start|시작하다|^ @ your name with
+pool|수영장|the @ is twenty meters long
+follow|따르다|bus @ the same route
+train|기차|our @ departs from platform
+leave|떠나다|the train @ from track
+find|찾다|we @=found a bear track
+bear|곰|found a @ track in
+snow|눈|track in the @ $
+run|달리다|i @=ran around the track
+around|주위에|ran @ the track twice
+work|직장|rides a motorcycle to @ $
+rent|빌리다|we @=rented a van
+can|~해도 되다|small vehicles @ enter
+enter|들어가다|vehicles can @ this street
+start|시작하다|the engine won't @ $
+have|갖추다|the boat @ a small electric engine
+stop|멈추다|we @=stopped to get gas
+get|사다|we stopped to @ gas
+use|사용하다|this car @ less fuel
+less|더 적은|car uses @ fuel
+old|오래된|fuel than our @ one
+curve|곡선|reduce your speed on @=curves
+one|하나|^ @ lane of the highway
+narrow|좁은|a @ lane leads
+too|너무|sidewalk is @ narrow
+show|보여주다|the screen @ arrival
+time|시각|arrival and departure @=times
+get|얻다|you can @ more information
+get|받다|can @ a city map
+more|더 많은|can get @ information
+share|공유하다|i @=shared a room with
+room|방|shared a @ with three people
+could|해도 될까요|^ @ we schedule a meeting
+take|타다|^ @ the lift to the top
+top|맨 위|take the lift to the @
+one|하나|library is @ block away
+call|통화|block @=calls from this number
+meeting|회의|had a private @ at
+have|있다|art gallery @ a new exhibition;room @ a view
+tour|관광|the @ takes us past;range of @=tours
+take|데리고 가다|tour @ us past several historical
+past|지나서|takes us @ several historical
+several|몇몇의|past @ historical monuments
+trip|여행|checklist for the @;my first train @
+room|방|the @ has a view
+first|첫 번째의|my @ train trip;won the @ round
+learn|배우다|i @=learned about the local culture
+group|모임|only foreigner in the @
+form|양식|the @ asks for my nationality
+pick up|찾으러 가다|we @ our baggage before
+before|전에|our baggage @ going through customs
+transfer|환승|bus fare include a @
+could|할 수 있었다|we @ see land
+bulletin|공지|check the @ board
+after|후에|bulletin board @ class
+just|방금|our flight @ appeared
+appear|나타나다|flight just @ on the departure board
+missing|빠진|our @ bags
+could|해 주시겠어요|^ @ you direct me
+near|가까운|the @=nearest bank
+bank|은행|the nearest @ $
+exchange|환전하다|can @ foreign currency
+terminal|터미널|at the international @
+sit|앉다|we @=sat at a round table
+earth|지구|moon goes round the @
+offer|제공하다|museum @ a broad range
+range|범위|a broad @ of tours
+get|~해지다|i @=got lost on the way to
+rent|빌리다|they @ a cabin in the woods
+end|끝나다|trail @ at the top
+cold|추운|desert gets @ at night
+leave|남기다|@ shoes by the door
+rail|철도|^ @ transport is common
+lost|길을 잃은|report a @ passport

@@ -1,0 +1,331 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@2
+base-water|물을 주다|0|1xnrg5s
+base-fish|낚시하다|0|zdbegq
+base-cook|익다|0|1bicwi7
+base-bill|지폐|0|1ef3rf1
+base-pepper|고추|0|5izoy7
+base-toast|빵을 굽다|0|5vnlo
+base-dessert|후식|0|8kbfj7
+base-recipe|조리법|0|fkogj3
+base-ingredient|재료|0|ju0qaz
+base-flavor|맛|0|61ber7
+base-taste|맛|0|3ujupw
+base-taste|맛보다|0|cogi3e
+base-taste|맛이 나다|0|fj3kti
+base-smell|냄새|0|1g1oy2z
+base-smell|냄새를 맡다|0|52wtvn
+base-smell|냄새가 나다|0|1bgg30p
+base-choice|선택|0|1g4e0pc
+base-service|서비스|0|rhn1ry
+base-reservation|예약|0|1pwcw1c
+base-tip|팁|0|zjnt86
+base-tip|조언|0|agrrof
+base-counter|계산대|0|1bg1s90
+base-counter|조리대|0|vxqjh5
+base-napkin|냅킨|0|1sefeu1
+base-tray|쟁반|0|hmhgr8
+base-straw|빨대|0|hbkd6y
+base-pot|냄비|0|pk87ho
+base-pot|화분|0|1yiuy3
+base-pot|주전자|0|1e2q819
+base-pan|프라이팬|0|16kabyf
+base-kettle|주전자|0|xl21x5
+base-jar|병|0|1enexy0
+base-mug|머그잔|0|11o4x8z
+base-can|캔|1|n84m5k
+base-lid|뚜껑|0|5ygcr4
+base-container|용기|0|in50ge
+base-packet|작은 봉지|0|1h9vvh1
+base-slice|얇은 조각|0|55x18y
+base-slice|얇게 썰다|0|10r1rt4
+base-piece|조각|0|1ai1ice
+base-pair|한 쌍|0|103h2a3
+base-pair|쌍|0|1x0x59f
+base-dozen|열두 개|0|1v0sg2c
+base-liter|리터|0|19jxac0
+base-gram|그램|0|4kt80p
+base-pound|파운드|0|1aujtzo
+base-garlic|마늘|0|154tld2
+base-ginger|생강|0|108g5nj
+base-bean|콩|0|vb0507
+base-pea|완두콩|0|16msv3p
+base-cabbage|양배추|0|gnvwx9
+base-lettuce|상추|0|6j72f4
+base-cucumber|오이|0|hmkwzn
+base-spinach|시금치|0|1cbsqfz
+base-broccoli|브로콜리|0|1l7mf0h
+base-pumpkin|호박|0|h7nowa
+base-chili|고추|0|1m35jlb
+base-pineapple|파인애플|0|169bq5z
+base-cherry|체리|0|f6isf6
+base-plum|자두|0|1iqebj
+base-berry|베리|0|sfip5v
+base-nut|견과|0|126r5zv
+base-peanut|땅콩|0|u86664
+base-almond|아몬드|0|17ohza4
+base-olive|올리브|0|4kd0f0
+base-seed|씨앗|0|18nj8gu
+base-grain|곡물|0|1a12nhu
+base-seafood|해산물|0|rirwst
+base-salmon|연어|0|xa5ibd
+base-tuna|참치|0|11rrzqp
+base-shrimp|새우|0|14cl3ta
+base-crab|게|0|1cf02bx
+base-turkey|칠면조|0|kaac7w
+base-lamb|양고기|0|q4vp3g
+base-lamb|새끼 양|0|xjcw3v
+base-sausage|소시지|0|qa6urb
+base-ham|햄|0|kb182o
+base-bacon|베이컨|0|olib6x
+base-steak|스테이크|0|16noqsx
+base-flour|밀가루|0|1kl2w0l
+base-vinegar|식초|0|15c1qs0
+base-sauce|소스|0|1fe5f0i
+base-mustard|겨자|0|17nq9cn
+base-mayonnaise|마요네즈|0|151d9wo
+base-spice|향신료|0|1gjsqzh
+base-lemonade|레모네이드|0|1kluty2
+base-add|더하다|0|buynkm
+base-mix|섞다|0|1fm9jqh
+base-boil|끓이다|0|zp4009
+base-boil|끓다|0|3jnx9n
+base-boil|삶다|0|1tnfrw5
+base-fry|튀기다|0|qcqasr
+base-bake|굽다|0|rbv669
+base-grill|그릴에 굽다|0|d26ame
+base-grill|그릴|0|1sh0ean
+base-pour|붓다|0|1gzf518
+base-serve|제공하다|0|1evhsyh
+base-serve|서브하다|0|jju84p
+base-serve|서브|0|e2u6tk
+base-prepare|준비하다|0|12awyb0
+base-chew|씹다|0|lngodj
+base-swallow|삼키다|0|7t4gkg
+base-smoke|훈제하다|0|1wk7a8
+base-smoke|연기|0|hq63xq
+base-smoke|담배를 피우다|1|11qorjy
+base-heat|데우다|0|1qfmeon
+base-heat|더위|0|12tj77w
+base-heat|난방|0|w5xdob
+base-heat|불|0|1q6m30c
+base-pack|포장하다|0|16dq8uf
+base-pack|짐을 싸다|0|1tp7tuv
+base-pack|묶음|0|1cfw9be
+base-spicy|매운|0|1bzsg1o
+base-raw|날것의|0|19zlrpu
+base-bitter|쓴|0|lvpyfh
+base-extra|추가의|0|mxz0xm
+base-thin|얇은|0|13unmcy
+base-thick|두꺼운|0|k266gc
+base-juicy|즙이 많은|0|nud76v
+base-personal|개인적인|0|8i4e0a
+base-dip|살짝 담그다|0|czu621
+base-produce|생산하다|0|wcug9d
+base-wheat|밀|0|1l7kt0
+base-season|시즌|0|ah5970
+base-roll|롤빵|0|14zdyrv
+base-roll|말다|0|16445fr
+base-roll|구르다|0|19mnb79
+base-suit|어울리다|0|1k3x4xb
+base-tie|묶다|0|zsjbc0
+base-tie|무승부|0|117bbmw
+base-cost|비용|0|1y3bvl0
+base-discount|할인|0|15v6sc3
+base-brand|상표|0|ke458f
+base-product|제품|0|1bfxr0a
+base-cart|카트|0|n72d4u
+base-zipper|지퍼|0|1t0w15s
+base-sunglasses|선글라스|0|xwxlbt
+base-cotton|면|0|1bft324
+base-leather|가죽|0|1qxxo9
+base-gold|금|0|1eb3zqw
+base-silver|은|0|yb32xj
+base-cashier|계산원|0|u0b25z
+base-check|수표|0|1xzyfeg
+base-check|계산서|0|1450ezn
+base-check|확인|0|mrgbds
+base-check|짐을 부치다|0|1r3mzl1
+base-credit|신용|0|97u395
+base-deal|거래|0|1fz3ain
+base-deal|가격 조건|0|njikz4
+base-delivery|배달|0|1xv36xm
+base-package|소포|0|x32fxl
+base-quality|품질|0|pgirtc
+base-model|모델|0|1jio1en
+base-necklace|목걸이|0|la3k2t
+base-earring|귀걸이|0|18xo5c3
+base-perfume|향수|0|1anf90y
+base-fashion|패션|0|1xokfjo
+base-style|스타일|0|1mcoetg
+base-pattern|무늬|0|mexgfr
+base-design|디자인|0|15qx45j
+base-shopper|쇼핑객|0|13qc1he
+base-label|라벨|0|1og1y88
+base-label|라벨을 붙이다|0|vm25rm
+base-weight|무게|0|1c6ik9x
+base-amount|양|0|5vrla1
+base-item|물품|0|1lfswr3
+base-department|부서|0|ezudvy
+base-department|매장|0|nm6332
+base-exchange|교환하다|0|xey29w
+base-exchange|환전하다|0|frqe7y
+base-fit|맞다|0|1e353tl
+base-fit|건강한|0|1io2uo4
+base-compare|비교하다|0|18uiebu
+base-wrap|포장하다|0|1ka3zig
+base-deliver|배달하다|0|1f1b7kc
+base-select|선택하다|0|1f0cvku
+base-rent|빌리다|0|1nl6j49
+base-rent|임대료|0|1b88fa9
+base-tight|꽉 끼는|0|1fy9w4s
+base-loose|헐렁한|0|j67lf0
+base-medium|중간의|0|1skffcv
+base-lovely|사랑스러운|0|16wcp7w
+base-lovely|아름다운|0|1bwybe1
+base-tax|세금|0|tbh2bk
+base-advertisement|광고|0|16kdpsa
+base-review|복습하다|0|1lj98zh
+base-complain|불평하다|0|pmr6g
+base-match|경기|0|bsa4jz
+base-match|일치하다|0|se1b6n
+base-bike|자전거를 타다|0|i6g0qj
+base-trip|발이 걸리다|0|14c99k9
+base-ship|발송하다|0|1c0z312
+base-pool|웅덩이|0|aus1gy
+base-sign|서명하다|0|kpvpqu
+base-sign|기호|0|1nihj2w
+base-guide|안내서|0|f0yda8
+base-tour|둘러보다|0|1e6y06p
+base-drive|드라이브|0|8hkhnc
+base-ride|차편|0|1t0hn9q
+base-ride|타고 가는 길|0|5ua3fc
+base-fly|파리|0|hxmojs
+base-journey|여행|0|1bwh9a1
+base-traveler|여행자|0|1x20kdp
+base-tourist|관광객|0|jwln5a
+base-sightseeing|관광|0|1rldug6
+base-location|위치|0|ff0s9m
+base-capital|대문자의|0|19kxgdb
+base-direction|방향|0|1b6shmc
+base-distance|거리|0|1v1ie85
+base-kilometer|킬로미터|0|17vz53a
+base-mile|마일|0|16oq1oh
+base-meter|미터|0|flno4v
+base-route|노선|0|4zmuui
+base-railway|철도|0|xlr8v5
+base-platform|승강장|0|hm0qaf
+base-track|선로|0|1jwdfht
+base-track|자취|0|1t7c171
+base-track|트랙|0|1nq3p70
+base-ferry|페리|0|1415lpa
+base-motorcycle|오토바이|0|1j6etlh
+base-van|승합차|0|1np4gkl
+base-helicopter|헬리콥터|0|1dj642m
+base-airplane|비행기|0|sd2afp
+base-vehicle|차량|0|1c742x9
+base-engine|엔진|0|1upa7a1
+base-engine|동력 장치|0|1k2jh4p
+base-wheel|바퀴|0|a6iu32
+base-tire|타이어|0|oir43x
+base-gas|휘발유|0|1lg4gk5
+base-fuel|연료|0|4aou46
+base-speed|속도|0|d4qbr4
+base-highway|고속도로|0|fgz5xh
+base-lane|차선|0|vkz3ws
+base-lane|골목길|0|1ybzpmx
+base-parking|주차|0|ljzvna
+base-crosswalk|횡단보도|0|moag3p
+base-sidewalk|인도|0|qcqsbv
+base-tunnel|터널|0|1wtfd2w
+base-signal|신호|0|16dbejd
+base-accident|사고|0|1gmwo43
+base-arrival|도착|0|ni0vny
+base-departure|출발|0|i8fs0g
+base-delay|지연|0|1yj3q3b
+base-information|정보|0|10mipmt
+base-reception|안내 데스크|0|wcx0rb
+base-hostel|호스텔|0|4h6q7j
+base-tent|텐트|0|1wtso6a
+base-camp|캠프|0|1yhvzse
+base-camp|야영하다|0|80boo6
+base-schedule|일정|0|1regggw
+base-schedule|일정을 잡다|0|k54kgb
+base-lift|승강기|0|ku4v96
+base-lift|들어 올리다|0|75o71p
+base-lift|태워 주기|0|245gt4
+base-elevator|엘리베이터|0|djwsej
+base-escalator|에스컬레이터|0|3ljns4
+base-downtown|도심|0|1vfrj0b
+base-downtown|시내로|1|hji6wl
+base-block|구획|0|zmzggo
+base-block|막다|0|ao3n6c
+base-temple|사원|0|1wo5g2u
+base-castle|성|0|wn937t
+base-palace|궁전|0|jmcqxp
+base-tower|탑|0|dix8xd
+base-art|미술|0|17ytchs
+base-gallery|미술관|0|30ig7i
+base-festival|축제|0|1p01pyt
+base-theater|극장|0|1dr1fl1
+base-monument|기념물|0|qa3s0m
+base-checklist|점검표|0|1rfzwxd
+base-view|전망|0|l5kkan
+base-experience|경험|0|ntpbyd
+base-culture|문화|0|1u4o5mq
+base-foreigner|외국인|0|bg0iig
+base-nationality|국적|0|17amqqr
+base-visa|비자|0|nbvzfe
+base-baggage|수하물|0|4qmg32
+base-customs|세관|0|4510t1
+base-fare|교통 요금|0|1ugeyl6
+base-land|착륙하다|0|skdn5
+base-land|땅|0|1tyxzx6
+base-enter|들어가다|0|1hgiyv8
+base-enter|입력하다|0|n5yads
+base-board|탑승하다|0|1p837zl
+base-board|게시판|0|1ab62qe
+base-board|판|0|o9ei7g
+base-board|안내판|0|1mu9zix
+base-depart|출발하다|0|1xky0pr
+base-explore|탐험하다|0|12wel9b
+base-discover|발견하다|0|7a4j04
+base-sail|항해하다|0|fwh4b7
+base-search|찾다|0|1ebljl8
+base-search|검색하다|0|zn2ejy
+base-unpack|짐을 풀다|0|uryinb
+base-direct|안내하다|0|15ey9ja
+base-direct|직행의|0|7ghokh
+base-lead|이끌다|0|1ht81qh
+base-lead|이어지다|0|16h4iuy
+base-foreign|외국의|0|vdhpln
+base-international|국제적인|0|sdznmv
+base-public|공공의|0|t53j5a
+base-public|대중|0|1lskaoj
+base-private|사적인|0|18pttpl
+base-central|중심의|0|1beotwe
+base-nearby|가까운|0|1o2k9zb
+base-round|둥근|0|w4qoba
+base-round|주위를 돌아|0|196aump
+base-round|라운드|0|rgdxl4
+base-straight|똑바른|0|1euvqgx
+base-broad|폭넓은|0|ry3yk0
+base-narrow|좁은|0|1r34746
+base-lost|길을 잃은|0|1hveu3e
+base-lost|막막한|0|1n64zfr
+base-daily|매일의|0|asvuzb
+base-cabin|오두막|0|1aruoix
+base-coast|해안|0|1a9oj2k
+base-region|지역|0|xr5vxk
+base-valley|계곡|0|8g1s3b
+base-cliff|절벽|0|11xa830
+base-desert|사막|0|193fpqo
+base-tradition|전통|0|dppipr
+base-custom|관습|0|1n57o6m
+base-arrange|준비하다|0|1t2l83j
+base-arrange|정리하다|0|j9b38w
+base-transport|교통|0|134vayd
+base-report|보고서|0|jb5x3l
+base-report|신고하다|0|b9qnze
+base-traditional|전통적인|0|1bsxnnd
+base-historical|역사와 관련된|0|1f6ini

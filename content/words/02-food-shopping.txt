@@ -8,12 +8,14 @@ vegetable 채소/야채;tomato 토마토;potato 감자;carrot 당근;onion 양�
 @1 음식 형용사
 sweet 달콤한/단/달다/달콤하다;sour 신/시큼한/시다/시큼하다;fresh 신선한;delicious 맛있는/맛있다;thirsty 목마른/목이 마른/목이 마르다/목마르다;salty 짠/짜다
 @2 음식 명사
-dessert 후식/디저트;recipe 조리법/레시피;ingredient 재료/식재료;flavor 맛/풍미;taste 맛/취향;smell 냄새;choice 선택/선택지;service 서비스/응대;reservation 예약;tip 팁/조언;counter 계산대/조리대;napkin 냅킨;tray 쟁반;straw 빨대/짚;pot 냄비;pan 프라이팬/팬;kettle 주전자;jar 병/단지;mug 머그잔;can 캔/통조림;lid 뚜껑;container 용기/그릇;packet 작은 봉지;slice 얇은 조각/한 조각;piece 조각/한 개;pair 한 쌍;dozen 열두 개/다스;liter 리터;gram 그램;pound 파운드
-garlic 마늘;ginger 생강;bean 콩;pea 완두콩;cabbage 양배추;lettuce 상추/양상추;cucumber 오이;spinach 시금치;broccoli 브로콜리;pumpkin 호박;chili 고추/칠리;pineapple 파인애플;cherry 체리/버찌;plum 자두;berry 베리/산딸기류;nut 견과/견과류;peanut 땅콩;almond 아몬드;olive 올리브;seed 씨앗/씨;grain 곡물/낟알;seafood 해산물;salmon 연어;tuna 참치;shrimp 새우;crab 게;turkey 칠면조;duck 오리;lamb 양고기/어린 양;sausage 소시지;ham 햄;bacon 베이컨;steak 스테이크;flour 밀가루;vinegar 식초;sauce 소스;mustard 겨자/머스터드;mayonnaise 마요네즈;spice 향신료;lemonade 레모네이드
+dessert 후식/디저트;recipe 조리법/레시피/요리법;ingredient 재료/식재료/성분;flavor 맛/풍미;taste 맛/취향;smell 냄새;choice 선택/선택지;service 서비스/응대;reservation 예약;tip 팁/조언;counter 계산대/조리대;napkin 냅킨;tray 쟁반/트레이;straw 빨대/짚;pot 냄비;pan 프라이팬/팬;kettle 주전자/물주전자;jar 병/단지/유리병/항아리;mug 머그잔/머그/머그컵;can 캔/통조림;lid 뚜껑;container 용기/그릇/통/보관 용기;packet 작은 봉지/작은 꾸러미/소포장/한 봉지/봉지;slice 얇은 조각/한 조각;piece 조각/한 개/한 조각/일부분;pair 한 쌍;dozen 열두 개/다스/한 다스/12개/열둘;liter 리터;gram 그램;pound 파운드
+garlic 마늘;ginger 생강;bean 콩;pea 완두콩/완두;cabbage 양배추;lettuce 상추/양상추;cucumber 오이;spinach 시금치;broccoli 브로콜리;pumpkin 호박;chili 고추/칠리/칠리 고추;pineapple 파인애플;cherry 체리/버찌;plum 자두;berry 베리/산딸기류/베리류/열매;nut 견과/견과류;peanut 땅콩;almond 아몬드;olive 올리브;seed 씨앗/씨;grain 곡물/낟알/곡식/알갱이;seafood 해산물/수산물;salmon 연어;tuna 참치/다랑어;shrimp 새우;crab 게;turkey 칠면조/칠면조 고기;duck 오리;lamb 양고기/어린 양;sausage 소시지;ham 햄;bacon 베이컨;steak 스테이크;flour 밀가루;vinegar 식초;sauce 소스;mustard 겨자/머스터드;mayonnaise 마요네즈;spice 향신료;lemonade 레모네이드
 @2 음식 동사
-add 더하다/첨가하다;mix 섞다;boil 끓이다/삶다;fry 튀기다/볶다;bake 굽다/오븐에 굽다;grill 그릴에 굽다;pour 붓다/따르다;serve 제공하다/차려 주다;prepare 준비하다;chew 씹다;swallow 삼키다;smoke 훈제하다/담배를 피우다;heat 데우다/가열하다;feed 먹이를 주다/먹이다;pack 포장하다/짐을 싸다
+add 더하다/첨가하다/추가하다/넣다;mix 섞다/혼합하다/섞어 주다;boil 끓이다/삶다;fry 튀기다/볶다/기름에 익히다/기름에 튀기다/부치다;bake 굽다/오븐에 굽다;grill 그릴에 굽다;pour 붓다/따르다;serve 제공하다/차려 주다;prepare 준비하다/마련하다;chew 씹다;swallow 삼키다/넘기다;smoke 훈제하다/담배를 피우다;heat 데우다/가열하다;feed 먹이를 주다/먹이다;pack 포장하다/짐을 싸다
 @2 음식 형용사
-spicy 매운;raw 날것의/익히지 않은;bitter 쓴/씁쓸한;healthy 건강한/건강에 좋은/건강하다/몸에 좋은;extra 추가의;thin 얇은/마른;thick 두꺼운/진한;juicy 즙이 많은;popular 인기 있는;personal 개인적인
+spicy 매운/맵다/매콤한;raw 날것의/익히지 않은/생것의/가공하지 않은;bitter 쓴/씁쓸한/쓰다/쌉쌀한;healthy 건강한/건강에 좋은/건강하다/몸에 좋은;extra 추가의/여분의/추가적인/더/추가;thin 얇은/마른;thick 두꺼운/진한;juicy 즙이 많은/과즙이 많은/수분이 많은/즙이 많다;popular 인기 있는
+@2 일상 형용사
+personal 개인적인/사적인/개인의
 @3 음식 명사
 appetizer 전채 요리;portion 한 사람 몫/일인분;buffet 뷔페;beverage 음료;broth 육수/국물;dairy 유제품;leftovers 남은 음식;tofu 두부;herb 허브/약초;dough 반죽;yeast 효모/이스트;crust 빵 껍질;crumb 부스러기;filling 속재료;dressing 드레싱;dip 찍어 먹는 소스;pastry 페이스트리;groceries 식료품;produce 농산물;protein 단백질;fiber 섬유질;vitamin 비타민;calorie 열량/칼로리;appetite 식욕;vegetarian 채식주의자;vegan 완전 채식주의자;blender 믹서기;microwave 전자레인지;spatula 뒤집개;beet 비트;parsley 파슬리;basil 바질;oat 귀리;barley 보리;wheat 밀;avocado 아보카도;raspberry 라즈베리;blueberry 블루베리;walnut 호두;cinnamon 계피;vanilla 바닐라;coconut 코코넛;biscuit 비스킷
 @3 음식 동사
@@ -37,15 +39,15 @@ cheap 싼/저렴한/싸다/저렴하다;expensive 비싼/비싸다
 @1 쇼핑 동사
 sell 팔다/판매하다;cost 비용이 들다/값이 나가다
 @2 쇼핑 명사
-discount 할인;brand 상표/브랜드;product 제품/상품;cart 카트/수레;zipper 지퍼;sunglasses 선글라스;cotton 면/목화;leather 가죽;gold 금;silver 은;cashier 계산원;check 수표/확인;credit 신용/외상;deal 거래/합의;delivery 배달/배송;package 소포/꾸러미;quality 품질/자질;model 모델/모형;necklace 목걸이;earring 귀걸이;perfume 향수;fashion 패션/유행;style 스타일/방식;pattern 무늬/양식;design 디자인/설계;shopper 쇼핑객;label 라벨/표지;weight 무게/체중;amount 양/금액;item 물품/항목;department 부서/매장
+discount 할인/할인 혜택;brand 상표/브랜드;product 제품/상품;cart 카트/수레/쇼핑 카트/장바구니;zipper 지퍼;sunglasses 선글라스;cotton 면/목화/면직물/면직;leather 가죽;gold 금;silver 은;cashier 계산원/계산대 직원;check 수표/확인;credit 신용/외상;deal 거래/합의;delivery 배달/배송/배달 서비스/배송 서비스;package 소포/꾸러미/택배/포장;quality 품질/자질;model 모델/모형/기종;necklace 목걸이;earring 귀걸이;perfume 향수;fashion 패션/유행;style 스타일/방식;pattern 무늬/양식;design 디자인/설계;shopper 쇼핑객/쇼핑하는 사람/구매자/손님;label 라벨/표지;weight 무게/체중;amount 양/금액/액수/분량;item 물품/항목/제품/물건/품목/상품;department 부서/매장
 @2 쇼핑 동사
-exchange 교환하다/환전하다;fit 맞다/잘 맞다;compare 비교하다;wrap 포장하다/싸다;deliver 배달하다/전달하다;select 선택하다;rent 빌리다/임대하다
+exchange 교환하다/환전하다;fit 맞다/잘 맞다;compare 비교하다;wrap 포장하다/싸다/감싸다;deliver 배달하다/전달하다/배송하다/배달해 주다;select 선택하다/고르다;rent 빌리다/임대하다
 @2 쇼핑 형용사
-tight 꽉 끼는/빡빡한;loose 헐렁한/느슨한;medium 중간의;lovely 사랑스러운
+tight 꽉 끼는/빡빡한/타이트한/꼭 끼는/끼는/꽉 맞는;loose 헐렁한/느슨한/헐거운/헐렁하다/느슨하다;medium 중간의/중간 크기의/중간/보통 크기의/미디엄;lovely 사랑스러운
 @3 쇼핑 명사
 refund 환불;payment 지불/지급;purchase 구매/구입;budget 예산;charge 요금/청구;fee 수수료/요금;tax 세금;value 가치;advertisement 광고;advertising 광고 활동;display 진열/전시;material 재료/소재;silk 비단/실크;wool 양모;fabric 직물/천;tag 꼬리표/태그;barcode 바코드;coupon 할인권/쿠폰;stock 재고/주식;outlet 할인 매장/콘센트;aisle 통로;cashback 현금 환급;option 선택권/선택지;review 후기/검토;quantity 수량;trend 추세/유행;goods 상품/물품;chain 체인점/사슬;clerk 점원/사무원
 @3 쇼핑 동사
-afford 살 여유가 있다/감당하다;replace 교체하다/대체하다;reduce 줄이다/감소시키다;advertise 광고하다;promote 홍보하다/승진시키다;complain 불평하다/항의하다;match 어울리다/일치하다;reserve 예약하다/남겨 두다
+afford 살 여유가 있다/감당하다;replace 교체하다/대체하다;reduce 줄이다/감소시키다;advertise 광고하다;promote 홍보하다/승진시키다;complain 불평하다/항의하다/불만을 말하다/불만을 제기하다;match 어울리다/일치하다;reserve 예약하다/남겨 두다
 @3 쇼핑 형용사
 worth ~의 가치가 있는;reasonable 합리적인/적당한;fashionable 유행하는;original 원래의/독창적인;affordable 가격이 적당한/살 만한;stylish 세련된
 @4 쇼핑 명사

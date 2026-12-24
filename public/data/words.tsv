@@ -496,12 +496,12 @@
 2	일상/자연	형용사	wide	넓은/넓다/폭이 넓은	waɪd		The door is wide enough for a wheelchair.	문이 휠체어가 지나갈 만큼 넓어요.
 2	일상/감정	형용사	wonderful	멋진/훌륭한/멋지다/훌륭하다/아주 좋은/근사한	ˈwʌndɚfəl		We had a wonderful time at the beach.	우리는 해변에서 멋진 시간을 보냈어요.
 0	음식	명사	food	음식/식품	fud		The food smells bad.	음식에서 안 좋은 냄새가 나요.
-0	음식/건강/자연	명사	water	물	ˈwɔtɚ	[["0","음식/건강/자연","명사","물","갈증을 느낄 때","I'd like a glass of water.","물 한 잔 주세요.",""],["2","자연","동사","물을 주다/물 주다/물을 뿌리다","화초 관리","Can you water the plants?","화분에 물을 줄래요?",""]]
+0	음식/건강/자연	명사	water	물	ˈwɔtɚ	[["0","음식/건강/자연","명사","물","갈증을 느낄 때","I'd like a glass of water.","물 한 잔 주세요.",""],["2","자연","동사","물을 주다/물 주다/물을 뿌리다","화초 관리","Can you water the plants?","식물에 물을 좀 줄래요?",""]]
 0	음식	명사	milk	우유	mɪlk		I drink milk every morning.	저는 매일 아침 우유를 마셔요.
 0	음식	명사	bread	빵	bɹɛd		Do we have bread and cheese?	우리 빵이랑 치즈 있어요?
 0	음식	명사	egg	달걀/계란	ɛɡ	[["0","음식","명사","달걀/계란","아침 식사","Would you like a boiled egg?","삶은 달걀 하나 드실래요?",""],["1","자연","명사","알/새알","둥지 속의 생명","There is an egg in the nest.","둥지에 알이 하나 있어요.",""]]
 0	음식/자연	명사	rice	밥/쌀/벼	ɹaɪs		I often eat chicken and rice for lunch.	저는 점심으로 닭고기와 밥을 자주 먹어요.
-0	음식/자연	명사	fish	물고기/어류	fɪʃ	[["0","음식/자연","명사","물고기/어류","물속 동물","I saw a tiny fish in the river.","강에서 아주 작은 물고기를 봤어요.",""],["1","음식","명사","생선/물고기","식사 메뉴","We're having fish for dinner.","오늘 저녁은 생선 요리예요.",""],["2","자연","동사","낚시하다/낚시를 하다/물고기를 잡다","강에서 즐기는 취미","We fish here every summer.","우리는 여름마다 여기서 낚시를 해요.",""]]
+0	음식/자연	명사	fish	물고기/어류	fɪʃ	[["0","음식/자연","명사","물고기/어류","물속 동물","I saw a tiny fish in the river.","강에서 아주 작은 물고기를 봤어요.",""],["1","음식","명사","생선/물고기","식사 메뉴","We're having fish for dinner.","오늘 저녁은 생선 요리예요.",""],["2","자연","동사","낚시하다/낚시를 하다/물고기를 잡다/고기를 잡다","강에서 즐기는 취미","We fish here every summer.","우리는 여름마다 여기서 낚시를 해요.",""]]
 0	음식	명사	meat	고기	mit		Cook the meat for ten minutes.	고기를 10분 동안 익히세요.
 0	음식	명사	chicken	닭고기/닭고기 요리	ˈtʃɪkən	[["0","음식","명사","닭고기/닭고기 요리","점심으로 구워 먹는 음식","I often eat chicken and rice for lunch.","저는 점심으로 닭고기와 밥을 자주 먹어요.",""],["1","자연","명사","닭","농장에서 기르는 새","We have six chickens on our farm.","저희 농장에는 닭이 여섯 마리 있어요.",""]]
 0	음식	명사	cheese	치즈	tʃiz		Do we have bread and cheese?	우리 빵이랑 치즈 있어요?
@@ -540,7 +540,7 @@
 1	음식	명사	chopsticks	젓가락	ˈtʃɑpˌstɪks		Can you eat noodles with chopsticks?	젓가락으로 국수를 먹을 수 있나요?	두 짝을 합쳐 a pair of chopsticks라고 해요.
 1	음식	명사	salt	소금	sɔlt		Add some salt and pepper.	소금과 후추를 조금 넣으세요.
 1	음식	명사	sugar	설탕	ˈʃʊɡɚ		Do you take sugar or cream in your coffee?	커피에 설탕이나 크림을 넣어 드세요?
-1	음식	명사	pepper	후추/후춧가루/후추 가루	ˈpɛpɚ	[["1","음식","명사","후추/후춧가루/후추 가루","소금과 함께 뿌리는 작은 알갱이의 향신료","Add some salt and pepper.","소금과 후추를 조금 넣으세요.",""],["2","음식","명사","고추/고추 열매/피망/파프리카","빨간색이나 초록색의 길쭉하거나 통통한 채소","I sliced a green pepper for the salad.","샐러드에 넣을 피망을 하나 썰었어요.",""]]
+1	음식	명사	pepper	후추/후춧가루/후추 가루	ˈpɛpɚ	[["1","음식","명사","후추/후춧가루/후추 가루","소금과 함께 뿌리는 작은 알갱이의 향신료","Add some salt and pepper.","소금과 후추를 조금 넣으세요.",""],["2","음식","명사","고추/고추 열매/피망/파프리카","빨간색이나 초록색의 길쭉하거나 통통한 채소","I sliced a green pepper for the salad.","샐러드에 넣을 초록 피망을 하나 썰었어요.",""]]
 1	음식/자연	명사	oil	기름/식용유/석유	ɔɪl		Cook the onions in a little oil.	기름을 조금 두르고 양파를 익히세요.
 1	음식	명사	butter	버터	ˈbʌtɚ	[["1","음식","명사","버터","우유로 만들어 빵에 발라 먹는 식품","I like butter and jam on my toast.","토스트에 버터와 잼을 발라 먹는 걸 좋아해요.",""],["3","음식","동사","버터를 바르다/버터를 발라 주다","빵에 풍미를 더하는 동작","Could you butter the toast for me?","토스트에 버터 좀 발라 줄래요?",""]]
 1	음식	명사	honey	꿀	ˈhʌni		I made tea with honey and lemon.	꿀과 레몬을 넣어 차를 만들었어요.
@@ -584,62 +584,62 @@
 1	음식	형용사	thirsty	목마른/목이 마른/목이 마르다/목마르다	ˈθɝsti		I feel thirsty. Can I have some water with ice?	목이 말라요. 얼음을 넣은 물을 좀 주실래요?
 1	음식	형용사	salty	짠/짜다	ˈsɔlti		The soup tastes a little salty.	수프가 조금 짜요.
 2	음식	명사	dessert	후식/디저트	dɪˈzɝt		What's your first choice for dessert?	후식으로 뭘 제일 먹고 싶어요?	dessert는 후식이고 desert는 사막이에요. 철자와 강세가 달라요.
-2	음식	명사	recipe	조리법/레시피	ˈɹɛsəpi		This recipe calls for only three ingredients.	이 조리법에는 재료가 세 가지만 필요해요.	조리법에서 call for는 어떤 재료가 필요하다는 뜻이에요.
-2	음식	명사	ingredient	재료/식재료	ˌɪnˈɡɹidiənt		This recipe calls for only three ingredients.	이 조리법에는 재료가 세 가지만 필요해요.
+2	음식	명사	recipe	조리법/레시피/요리법	ˈɹɛsəpi		This recipe calls for only three ingredients.	이 조리법에는 재료가 세 가지만 필요해요.	조리법에서 call for는 어떤 재료가 필요하다는 뜻이에요.
+2	음식	명사	ingredient	재료/식재료/성분	ˌɪnˈɡɹidiənt		This recipe calls for only three ingredients.	이 조리법에는 재료가 세 가지만 필요해요.
 2	음식	명사	flavor	맛/풍미	ˈfleɪvɚ		Garlic adds flavor to the soup.	마늘을 넣으면 수프에 풍미가 더해져요.
-2	음식	명사	taste	맛/풍미	teɪst	[["2","음식","명사","맛/풍미","혀로 느끼는 것","I love the taste of fresh bread.","갓 구운 빵의 맛이 정말 좋아요.",""],["2","건강","동사","맛보다/맛을 보다/시식하다","간을 확인할 때","Taste the soup before you add salt.","소금을 넣기 전에 국물 맛을 보세요.",""],["2","음식","동사","맛이 나다/맛이 느껴지다","음식을 입에 넣어 보니 시거나 달다고 느낄 때","These grapes taste sweet.","이 포도는 단맛이 나요.",""],["3","취미/감정","명사","취향/기호/안목","음악 선호","We have the same taste in music.","우리 둘은 음악 취향이 같아요.",""]]
-2	음식	명사	smell	냄새/향/향기	smɛl	[["2","음식","명사","냄새/향/향기","갓 구운 쿠키 앞에서","I love the smell of fresh cookies.","갓 구운 쿠키 냄새를 좋아해요.",""],["2","건강","동사","냄새를 맡다/냄새 맡다/향을 맡다","코로 확인할 때","Can you smell the flowers?","꽃향기가 느껴지나요?",""],["2","음식","동사","냄새가 나다/향이 나다","요리를 평가할 때","These rolls smell wonderful.","이 빵들에서 아주 좋은 냄새가 나요.",""]]
+2	음식	명사	taste	맛/풍미	teɪst	[["2","음식","명사","맛/풍미","혀로 느끼는 것","I love the taste of fresh bread.","갓 구운 빵의 맛이 정말 좋아요.",""],["2","음식/건강","동사","맛보다/맛을 보다/시식하다/맛을 확인하다","간을 확인할 때","Taste the soup before you add salt.","소금을 넣기 전에 국물 맛을 보세요.",""],["2","음식","동사","맛이 나다/맛이 느껴지다","음식을 입에 넣어 보니 시거나 달다고 느낄 때","These grapes taste sweet.","이 포도는 단맛이 나요.",""],["3","취미/감정","명사","취향/기호/안목","음악 선호","We have the same taste in music.","우리 둘은 음악 취향이 같아요.",""]]
+2	음식	명사	smell	냄새/향/향기	smɛl	[["2","음식","명사","냄새/향/향기","갓 구운 쿠키 앞에서","I love the smell of fresh cookies.","갓 구운 쿠키 냄새를 좋아해요.",""],["2","건강","동사","냄새를 맡다/냄새 맡다/향을 맡다/향기 맡다","코로 확인할 때","Can you smell the flowers?","꽃향기가 느껴지나요?",""],["2","음식","동사","냄새가 나다/향이 나다/냄새나다","요리를 평가할 때","These rolls smell wonderful.","이 롤빵에서 맛있는 냄새가 나요.",""]]
 2	음식/감정/사회	명사	choice	선택/선택지/선택권	tʃɔɪs		What's your first choice for dessert?	후식으로 뭘 제일 먹고 싶어요?
 2	음식/직장/기술/사회	명사	service	서비스/응대/봉사	ˈsɝvəs		We left a tip for the excellent service.	서비스가 훌륭해서 팁을 남겼어요.
-2	음식/여행	명사	reservation	예약	ˌɹɛzɚˈveɪʃən		I have a reservation for two under Kim.	김이라는 이름으로 두 명 예약했어요.	예약한 이름은 under 뒤에 말해요.	make a reservation 예약하다
-2	음식/여행	명사	tip	팁/봉사료	tɪp	[["2","음식/여행","명사","팁/봉사료","식당 직원에게 따로 남긴 돈","We left a tip for the excellent service.","서비스가 훌륭해서 팁을 남겼어요.",""],["2","학교/직장","명사","조언/요령/도움말","공부할 때 도움이 되는 방법","Here's a tip for remembering names.","이름을 기억하는 요령 한 가지를 알려 드릴게요.",""],["3","일상","명사","끝/끝부분","연필에서 뾰족한 부분","The tip of my pencil broke.","연필 끝이 부러졌어요.",""]]
-2	음식/쇼핑	명사	counter	계산대/카운터	ˈkaʊntɚ	[["2","음식/쇼핑","명사","계산대/카운터","주문하고 돈을 내는 곳","Please pay at the counter.","계산대에서 결제해 주세요.",""],["2","일상/음식","명사","조리대/주방 작업대","부엌에서 채소를 써는 곳","Wipe the kitchen counter after cooking.","요리를 마친 뒤 주방 조리대를 닦으세요.",""],["5","직장/사회","동사","반박하다/대응하다","상대의 주장을 논리로 되받을 때","She used the survey results to counter his argument.","그녀는 설문 결과로 그의 주장을 반박했어요.",""]]
+2	음식/여행	명사	reservation	예약	ˌɹɛzɚˈveɪʃən		I have a reservation for two under Kim.	김 씨 이름으로 두 자리 예약했어요.	여기서 for two는 두 명, under Kim은 김 씨 이름으로 예약했다는 뜻이에요.	make a reservation 예약하다
+2	음식/여행	명사	tip	팁/봉사료	tɪp	[["2","음식/여행","명사","팁/봉사료","식당 직원에게 따로 남긴 돈","We left a tip for the excellent service.","서비스가 훌륭해서 팁을 남겼어요.",""],["2","학교/직장","명사","조언/요령/도움말/비결/팁","공부할 때 도움이 되는 방법","Here's a tip for remembering names.","이름을 기억하는 요령 한 가지를 알려 드릴게요.",""],["3","일상","명사","끝/끝부분","연필에서 뾰족한 부분","The tip of my pencil broke.","연필 끝이 부러졌어요.",""]]
+2	음식/쇼핑	명사	counter	계산대/카운터	ˈkaʊntɚ	[["2","음식/쇼핑","명사","계산대/카운터","주문하고 돈을 내는 곳","Please pay at the counter.","계산대에서 결제해 주세요.",""],["2","일상/음식","명사","조리대/주방 작업대/주방 조리대/작업대","부엌에서 채소를 써는 곳","Wipe the kitchen counter after cooking.","요리를 마친 뒤 주방 조리대를 닦으세요.",""],["5","직장/사회","동사","반박하다/대응하다","상대의 주장을 논리로 되받을 때","She used the survey results to counter his argument.","그녀는 설문 결과로 그의 주장을 반박했어요.",""]]
 2	음식	명사	napkin	냅킨	ˈnæpkɪn		I put a napkin on each tray.	쟁반마다 냅킨을 하나씩 놓았어요.
-2	음식	명사	tray	쟁반	tɹeɪ		I put a napkin on each tray.	쟁반마다 냅킨을 하나씩 놓았어요.
-2	음식/자연	명사	straw	빨대/짚	stɹɔ		Could I get an extra straw?	빨대 하나 더 주시겠어요?
+2	음식	명사	tray	쟁반/트레이	tɹeɪ		I put a napkin on each tray.	쟁반마다 냅킨을 하나씩 놓았어요.
+2	음식/자연	명사	straw	빨대/짚	stɹɔ		Could I get an extra straw?	빨대 하나 더 주시겠어요?	여기서 straw는 음료를 마시는 빨대예요. 마른 곡식 줄기인 짚을 뜻하기도 해요.
 2	음식	명사	pot	냄비	pɑt	[["2","음식","명사","냄비","주방 기구","Bring a pot of water to a boil.","냄비에 물을 담아 끓이세요.",""],["2","자연","명사","화분","식물을 심을 때","This plant needs a bigger pot.","이 식물에는 더 큰 화분이 필요해요.",""],["2","음식","명사","주전자/한 주전자/차 주전자","여러 잔 분량의 차나 커피를 담는 그릇","We shared a pot of tea.","우리는 차 한 주전자를 나눠 마셨어요.",""]]
-2	음식	명사	pan	프라이팬/팬	pæn		Fry the potatoes in a large pan.	큰 팬에 감자를 기름에 익혀 주세요.	pan은 주로 손잡이가 달린 낮은 팬을 가리켜요.
-2	음식	명사	kettle	주전자	ˈkɛtəl		Boil some water in the kettle.	주전자에 물을 좀 끓이세요.
-2	음식	명사	jar	병/단지	dʒɑɹ		I can't get the lid off this jar.	이 병의 뚜껑이 안 열려요.	jar는 입구가 넓은 병이에요.	a jar of jam 잼 한 병
-2	음식	명사	mug	머그잔	mʌɡ		Pour the hot milk into a mug.	뜨거운 우유를 머그잔에 부으세요.
-0	일상	조동사	can	할 수 있다/할 줄 알다	kæn	[["0","일상","조동사","할 수 있다/할 줄 알다","능력","I can swim.","저는 수영할 줄 알아요.",""],["1","일상","조동사","~해도 되다/~해도 된다/해도 되다/해도 된다","상대의 허락을 구할 때","Can I sit here?","여기 앉아도 될까요?",""],["2","음식","명사","캔/통조림/깡통","음료 포장","He opened a can of soda.","그가 탄산음료 캔을 땄어요.",""],["4","음식","동사","통조림으로 만들다/통조림에 넣다/통조림으로 보존하다","과일이나 채소를 가공해 금속 용기에 밀봉하는 작업","They can the peaches at a nearby factory.","근처 공장에서 복숭아를 통조림으로 만들어요.",""]]
+2	음식	명사	pan	프라이팬/팬	pæn		Fry the potatoes in a large pan.	큰 팬에 기름을 두르고 감자를 익혀 주세요.	pan은 주로 손잡이가 달린 낮은 팬을 가리켜요.
+2	음식	명사	kettle	주전자/물주전자	ˈkɛtəl		Boil some water in the kettle.	주전자에 물을 좀 끓이세요.
+2	음식	명사	jar	병/단지/유리병/항아리	dʒɑɹ		I can't get the lid off this jar.	이 병의 뚜껑이 안 열려요.	jar는 입구가 넓은 병이에요.	a jar of jam 잼 한 병
+2	음식	명사	mug	머그잔/머그/머그컵	mʌɡ		Pour the hot milk into a mug.	뜨거운 우유를 머그잔에 부으세요.
+0	일상	조동사	can	할 수 있다/할 줄 알다	kæn	[["0","일상","조동사","할 수 있다/할 줄 알다","능력","I can swim.","저는 수영할 줄 알아요.",""],["1","일상","조동사","~해도 되다/~해도 된다/해도 되다/해도 된다","상대의 허락을 구할 때","Can I sit here?","여기 앉아도 될까요?",""],["2","음식","명사","캔/깡통/한 캔","음료 포장","He opened a can of soda.","그가 탄산음료 캔을 땄어요.",""],["4","음식","동사","통조림으로 만들다/통조림에 넣다/통조림으로 보존하다","과일이나 채소를 가공해 금속 용기에 밀봉하는 작업","They can the peaches at a nearby factory.","근처 공장에서 복숭아를 통조림으로 만들어요.",""]]
 2	음식	명사	lid	뚜껑	lɪd		I can't get the lid off this jar.	이 병의 뚜껑이 안 열려요.
-2	음식	명사	container	용기/그릇	kənˈteɪnɚ		Store the leftovers in a plastic container.	남은 음식은 플라스틱 용기에 보관하세요.
-2	음식	명사	packet	작은 봉지	ˈpækət		Is there a packet of mustard in the bag?	봉지 안에 겨자 한 봉지가 있나요?
-2	음식	명사	slice	얇은 조각/한 조각	slaɪs	[["2","음식","명사","얇은 조각/한 조각","빵이나 햄을 얇게 썬 한 장","I'd like a thin slice of ham.","얇게 썬 햄 한 장 주세요.","","","얇게 썬 한 장은 a slice of로 세요.","two slices of bread 빵 두 장"],["2","음식","동사","얇게 썰다/썰다/자르다","과일이나 채소를 칼로 여러 장으로 나누는 동작","Can you slice the tomatoes for me?","토마토 좀 썰어 줄래요?",""]]
-2	음식/학교	명사	piece	조각/한 개	pis		He cut a thick piece of bread.	그는 빵을 두툼하게 한 조각 잘랐어요.
-2	음식	명사	pair	한 쌍/한 켤레/켤레/쌍	pɛɹ	[["2","음식","명사","한 쌍/한 켤레/켤레/쌍","양쪽이 있는 물건","I bought a pair of socks.","양말을 한 켤레 샀어요.",""],["2","학교","명사","쌍/짝/한 쌍/두 사람/두 명씩 짝지은 조","둘이서 하는 활동","Each pair gets one card.","각 조에 카드가 한 장씩 돌아가요.",""],["3","기술","동사","페어링하다/연결하다/짝짓다","무선 기기를 함께 쓸 때","Can I pair these headphones with my phone?","이 헤드폰을 휴대폰에 연결할 수 있나요?",""]]
-2	음식	명사	dozen	열두 개/다스	ˈdʌzən		We bought a dozen eggs.	우리는 달걀 열두 개를 샀어요.	수를 붙여 말할 때 dozen에 s를 붙이지 않아요.	two dozen eggs 달걀 스물네 개
+2	음식	명사	container	용기/그릇/통/보관 용기	kənˈteɪnɚ		Store the leftovers in a plastic container.	남은 음식은 플라스틱 용기에 보관하세요.
+2	음식	명사	packet	작은 봉지/작은 꾸러미/소포장/한 봉지/봉지	ˈpækət		Is there a packet of mustard in the bag?	봉투 안에 머스터드 한 봉지가 들어 있나요?
+2	음식	명사	slice	얇은 조각/한 조각/얇게 썬 조각/한 장	slaɪs	[["2","음식","명사","얇은 조각/한 조각/얇게 썬 조각/한 장","빵이나 햄을 얇게 썬 한 장","I'd like a thin slice of ham.","얇게 썬 햄 한 장 주세요.","","","얇게 썬 한 장은 a slice of로 세요.","two slices of bread 빵 두 장"],["2","음식","동사","얇게 썰다/썰다/자르다/얇게 자르다","과일이나 채소를 칼로 여러 장으로 나누는 동작","Can you slice the tomatoes for me?","토마토 좀 썰어 줄래요?",""]]
+2	음식/학교	명사	piece	조각/한 개/한 조각/일부분	pis		He cut a thick piece of bread.	그는 빵을 두툼하게 한 조각 잘랐어요.
+2	쇼핑/일상	명사	pair	한 쌍/한 켤레/켤레/쌍	pɛɹ	[["2","쇼핑/일상","명사","한 쌍/한 켤레/켤레/쌍","양쪽이 있는 물건","I bought a pair of socks.","양말을 한 켤레 샀어요.",""],["2","학교","명사","쌍/짝/한 쌍/두 사람/두 명씩 짝지은 조/두 명/한 조","둘이서 하는 활동","Each pair gets one card.","각 조에 카드가 한 장씩 돌아가요.",""],["3","기술","동사","페어링하다/연결하다/짝짓다","무선 기기를 함께 쓸 때","Can I pair these headphones with my phone?","이 헤드폰을 휴대폰에 연결할 수 있나요?",""]]
+2	음식	명사	dozen	열두 개/다스/한 다스/12개/열둘	ˈdʌzən		We bought a dozen eggs.	우리는 달걀 열두 개를 샀어요.	수를 붙여 말할 때 dozen에 s를 붙이지 않아요.	two dozen eggs 달걀 스물네 개
 2	음식	명사	liter	리터	ˈlitɚ		This bottle holds a liter of lemonade.	이 병에는 레모네이드가 1리터 들어가요.
 2	음식	명사	gram	그램	ɡɹæm		We need two hundred grams of flour.	밀가루 200그램이 필요해요.
 2	음식	명사	pound	파운드	paʊnd		I'd like a pound of cherries.	체리 1파운드 주세요.	미국 가게에서 식품의 무게를 잴 때 자주 쓰는 단위예요.
 2	음식	명사	garlic	마늘	ˈɡɑɹlɪk		Garlic adds flavor to the soup.	마늘을 넣으면 수프에 풍미가 더해져요.
 2	음식	명사	ginger	생강	ˈdʒɪndʒɚ		I put fresh ginger in my tea.	차에 신선한 생강을 넣었어요.
 2	음식/자연	명사	bean	콩	bin		We had rice and black beans for dinner.	저녁으로 밥과 검은콩을 먹었어요.
-2	음식/자연	명사	pea	완두콩	pi		Mix the peas with the rice.	완두콩을 밥과 섞으세요.
+2	음식/자연	명사	pea	완두콩/완두	pi		Mix the peas with the rice.	완두콩을 밥과 섞으세요.
 2	음식	명사	cabbage	양배추	ˈkæbədʒ		Cut the cabbage in half.	양배추를 반으로 자르세요.
 2	음식	명사	lettuce	상추/양상추	ˈlɛtəs		My sandwich has lettuce and cucumber in it.	제 샌드위치에는 상추와 오이가 들어 있어요.
 2	음식	명사	cucumber	오이	ˈkjukəmbɚ		My sandwich has lettuce and cucumber in it.	제 샌드위치에는 상추와 오이가 들어 있어요.
 2	음식	명사	spinach	시금치	ˈspɪnətʃ		I like raw spinach in salads.	저는 샐러드에 생시금치가 들어간 게 좋아요.
 2	음식	명사	broccoli	브로콜리	ˈbɹɑkəli		We had chicken with steamed broccoli.	찐 브로콜리를 곁들여 닭고기를 먹었어요.
 2	음식	명사	pumpkin	호박	ˈpʌmpkɪn		Save the seeds from the pumpkin.	호박에서 나온 씨를 따로 두세요.
-2	음식	명사	chili	고추/칠리	ˈtʃɪli		One red chili made the soup too spicy.	빨간 고추 하나 때문에 국이 너무 매워졌어요.
+2	음식	명사	chili	고추/칠리/칠리 고추	ˈtʃɪli		One red chili made the soup too spicy.	빨간 고추 하나 때문에 국이 너무 매워졌어요.
 2	음식	명사	pineapple	파인애플	ˈpaɪˌnæpəl		This pineapple is sweet and juicy.	이 파인애플은 달고 과즙이 많아요.
 2	음식	명사	cherry	체리/버찌	ˈtʃɛɹi		I'd like a pound of cherries.	체리 1파운드 주세요.
 2	음식	명사	plum	자두	plʌm		The plums are ready to eat.	자두가 먹기 좋게 익었어요.
-2	음식	명사	berry	베리/산딸기류	ˈbɛɹi		We picked wild berries along the trail.	우리는 산길을 따라가며 산딸기 같은 열매를 땄어요.
+2	음식	명사	berry	베리/산딸기류/베리류/열매	ˈbɛɹi		We picked wild berries along the trail.	우리는 산길을 따라가며 산딸기 같은 열매를 땄어요.
 2	음식	명사	nut	견과/견과류	nʌt		Do you like nuts such as almonds?	아몬드 같은 견과류를 좋아하세요?
 2	음식	명사	peanut	땅콩	ˈpinət		Does this cookie contain peanuts?	이 쿠키에 땅콩이 들어가나요?
 2	음식	명사	almond	아몬드	ˈɑmənd		Do you like nuts such as almonds?	아몬드 같은 견과류를 좋아하세요?
 2	음식	명사	olive	올리브	ˈɑləv		Could you leave the olives off my pizza?	제 피자에는 올리브를 빼 주시겠어요?
 2	음식/자연	명사	seed	씨앗/씨	sid		Save the seeds from the pumpkin.	호박에서 나온 씨를 따로 두세요.
-2	음식	명사	grain	곡물/낟알	ɡɹeɪn		Wheat is a grain used to make bread.	밀은 빵을 만드는 데 쓰는 곡물이에요.
-2	음식	명사	seafood	해산물	ˈsiˌfud		There's a seafood market near the harbor.	항구 근처에 수산 시장이 있어요.
+2	음식	명사	grain	곡물/낟알/곡식/알갱이	ɡɹeɪn		Wheat is a grain used to make bread.	밀은 빵을 만드는 데 쓰는 곡물이에요.
+2	음식	명사	seafood	해산물/수산물	ˈsiˌfud		There's a seafood market near the harbor.	항구 근처에 수산 시장이 있어요.
 2	음식	명사	salmon	연어	ˈsæmən		Let's grill some salmon for dinner.	저녁으로 연어를 구워 먹자.	미국식 발음에서 salmon의 l은 소리 내지 않아요.
-2	음식	명사	tuna	참치	ˈtunə		I mixed tuna with a little mayonnaise.	참치에 마요네즈를 조금 섞었어요.
+2	음식	명사	tuna	참치/다랑어	ˈtunə		I mixed tuna with a little mayonnaise.	참치에 마요네즈를 조금 섞었어요.
 2	음식	명사	shrimp	새우	ʃɹɪmp		Would you prefer shrimp or crab?	새우와 게 중에 어떤 게 더 좋으세요?
 2	음식/자연	명사	crab	게	kɹæb		Would you prefer shrimp or crab?	새우와 게 중에 어떤 게 더 좋으세요?
-2	음식/자연	명사	turkey	칠면조	ˈtɝki		We helped prepare the turkey for dinner.	우리는 저녁 식사로 먹을 칠면조를 준비하는 걸 도왔어요.
+2	음식/자연	명사	turkey	칠면조/칠면조 고기	ˈtɝki		We helped prepare the turkey for dinner.	우리는 저녁 식사로 먹을 칠면조를 준비하는 걸 도왔어요.
 0	음식/자연	명사	duck	오리	dʌk		Can a duck swim?	오리는 수영할 수 있나요?
 2	음식	명사	lamb	양고기/어린 양고기	læm	[["2","음식","명사","양고기/어린 양고기","식당 메뉴","We ordered roast lamb.","우리는 양고기 구이를 주문했어요.",""],["2","자연","명사","새끼 양/어린 양","목장의 어린 동물","The lamb followed its mother.","새끼 양이 어미를 따라갔어요.",""]]
 2	음식	명사	sausage	소시지	ˈsɔsədʒ		He cooked three sausages for breakfast.	그는 아침으로 소시지 세 개를 익혔어요.
@@ -649,35 +649,35 @@
 2	음식	명사	flour	밀가루	ˈflaʊɚ		We need two hundred grams of flour.	밀가루 200그램이 필요해요.
 2	음식	명사	vinegar	식초	ˈvɪnəɡɚ		We serve the salad with oil and vinegar.	저희는 샐러드에 기름과 식초를 곁들여 내요.
 2	음식	명사	sauce	소스	sɔs		Could I have the sauce on the side?	소스를 따로 주시겠어요?	on the side는 소스 등을 음식에 붓지 말고 따로 담아 달라는 뜻이에요.
-2	음식	명사	mustard	겨자/머스터드	ˈmʌstɚd		Is there a packet of mustard in the bag?	봉지 안에 겨자 한 봉지가 있나요?
+2	음식	명사	mustard	겨자/머스터드	ˈmʌstɚd		Is there a packet of mustard in the bag?	봉투 안에 머스터드 한 봉지가 들어 있나요?
 2	음식	명사	mayonnaise	마요네즈	ˈmeɪəˌneɪz		I mixed tuna with a little mayonnaise.	참치에 마요네즈를 조금 섞었어요.
 2	음식	명사	spice	향신료	spaɪs		I keep my spices next to the stove.	향신료는 가스레인지 옆에 둬요.
 2	음식	명사	lemonade	레모네이드	ˌlɛməˈneɪd		This bottle holds a liter of lemonade.	이 병에는 레모네이드가 1리터 들어가요.
-2	음식/학교	동사	add	더하다/첨가하다	æd		Garlic adds flavor to the soup.	마늘을 넣으면 수프에 풍미가 더해져요.
-2	음식	동사	mix	섞다	mɪks		Mix the peas with the rice.	완두콩을 밥과 섞으세요.
-2	음식	동사	boil	끓이다/가열하다	bɔɪl	[["2","음식","동사","끓이다/가열하다","주전자에 물을 데울 때","Boil some water in the kettle.","주전자에 물을 좀 끓이세요.",""],["2","음식","동사","끓다/끓어오르다","국물에서 기포가 올라올 때","The water is boiling now.","지금 물이 끓고 있어요.",""],["2","음식","동사","삶다/물에 익히다","달걀이나 감자를 뜨거운 물에 익힐 때","Boil the potatoes until they are soft.","감자가 부드러워질 때까지 삶으세요.",""]]
-2	음식	동사	fry	튀기다/볶다	fɹaɪ		Fry the potatoes in a large pan.	큰 팬에 감자를 기름에 익혀 주세요.
+2	음식/학교	동사	add	더하다/첨가하다/추가하다/넣다	æd		Garlic adds flavor to the soup.	마늘을 넣으면 수프에 풍미가 더해져요.
+2	음식	동사	mix	섞다/혼합하다/섞어 주다	mɪks		Mix the peas with the rice.	완두콩을 밥과 섞으세요.
+2	음식	동사	boil	끓이다/가열하다	bɔɪl	[["2","음식","동사","끓이다/가열하다","주전자의 물이 보글보글해질 때까지 열을 가할 때","Boil some water in the kettle.","주전자에 물을 좀 끓이세요.",""],["2","음식","동사","끓다/끓어오르다","냄비 속의 물에서 기포가 올라올 때","The water is boiling now.","지금 물이 끓고 있어요.",""],["2","음식","동사","삶다/물에 익히다","달걀이나 감자를 뜨거운 물에 익힐 때","Boil the potatoes until they are soft.","감자가 부드러워질 때까지 삶으세요.",""]]
+2	음식	동사	fry	튀기다/볶다/기름에 익히다/기름에 튀기다/부치다	fɹaɪ		Fry the potatoes in a large pan.	큰 팬에 기름을 두르고 감자를 익혀 주세요.
 2	음식	동사	bake	굽다/오븐에 굽다	beɪk		I bake bread every Sunday.	저는 일요일마다 빵을 구워요.	오븐의 열로 빵이나 케이크를 구울 때 써요.
-2	음식	동사	grill	그릴에 굽다	ɡɹɪl	[["2","음식","동사","그릴에 굽다","석쇠 위에 연어를 올려서 익힐 때","Let's grill some salmon for dinner.","저녁으로 연어를 구워 먹자.",""],["2","음식","명사","그릴/석쇠/구이판","바비큐를 할 때 고기를 올려놓는 도구","The burgers are on the grill.","햄버거 패티가 그릴 위에 있어요.",""]]
+2	음식	동사	grill	그릴에 굽다/석쇠에 굽다/굽다/불에 굽다	ɡɹɪl	[["2","음식","동사","그릴에 굽다/석쇠에 굽다/굽다/불에 굽다","석쇠 위에 연어를 올려서 익힐 때","Let's grill some salmon for dinner.","저녁으로 연어를 구워 먹자.",""],["2","음식","명사","그릴/석쇠/구이판","바비큐를 할 때 고기를 올려놓는 도구","The burgers are on the grill.","햄버거 패티가 그릴 위에 있어요.",""]]
 2	음식/자연	동사	pour	붓다/따르다/쏟아지다	pɔɹ		Pour the hot milk into a mug.	뜨거운 우유를 머그잔에 부으세요.
-2	음식	동사	serve	제공하다/차려 주다/내다/대접하다	sɝv	[["2","음식","동사","제공하다/차려 주다/내다/대접하다","음식을 내올 때","What time do you serve breakfast?","아침 식사는 몇 시에 제공하세요?",""],["2","취미","동사","서브하다/공을 넣다/서브를 넣다","테니스나 배구에서 공을 쳐서 경기를 시작할 때","It's your turn to serve.","이제 네가 서브할 차례야.",""],["2","취미","명사","서브/첫 공","테니스 등에서 각 점수의 시작에 치는 공","Your first serve was too long.","첫 서브가 너무 길었어요.",""],["3","사회","동사","봉사하다/기여하다/섬기다","공동체를 위한 활동","I want to serve my community.","제가 사는 지역 사회를 위해 봉사하고 싶어요.",""],["3","직장/일상","동사","역할을 하다/쓰이다/기능하다","무엇의 쓰임이나 기능을 설명할 때","The sofa can serve as a bed.","이 소파는 침대로도 쓸 수 있어요.",""]]
-2	음식/학교/직장	동사	prepare	준비하다	pɹiˈpɛɹ		We helped prepare the turkey for dinner.	우리는 저녁 식사로 먹을 칠면조를 준비하는 걸 도왔어요.
-2	음식/건강	동사	chew	씹다	tʃu		Chew each bite before you swallow.	한입씩 입에 넣은 음식을 씹은 다음 삼키세요.
-2	음식/건강	동사	swallow	삼키다	ˈswɑloʊ		Chew each bite before you swallow.	한입씩 입에 넣은 음식을 씹은 다음 삼키세요.
-2	음식	동사	smoke	훈제하다/훈연하다	smoʊk	[["2","음식","동사","훈제하다/훈연하다","음식 조리법","They smoke the fish over wood chips.","나무 조각을 태운 연기로 생선을 훈제해요.",""],["2","자연","명사","연기","공기 중에 보이는 것","Smoke rose from the chimney.","굴뚝에서 연기가 피어올랐어요.",""],["2","건강/사회","동사","담배를 피우다/흡연하다/담배 피다","금연 공간","You can't smoke inside.","실내에서는 담배를 피우면 안 돼요.",""]]
-2	음식	동사	heat	데우다/가열하다/뜨겁게 하다	hit	[["2","음식","동사","데우다/가열하다/뜨겁게 하다","요리 준비","Heat the oil in a pan.","팬에 기름을 데우세요.",""],["2","자연","명사","더위/열기/열","여름 날씨","We stayed inside to escape the heat.","더위를 피하려고 실내에 있었어요.",""],["2","일상","명사","난방/난방비","집 안의 온도를 올리거나 그 비용을 낼 때","Does the rent include heat?","월세에 난방비가 포함돼요?",""],["2","음식","명사","불/화력/불의 세기/열","요리할 때 가스레인지의 세기를 조절하는 상황","Reduce the heat and stir the sauce.","불을 줄이고 소스를 저으세요.",""]]
+2	음식	동사	serve	제공하다/차려 주다/내다/대접하다/내놓다/음식을 내다	sɝv	[["2","음식","동사","제공하다/차려 주다/내다/대접하다/내놓다/음식을 내다","음식을 내올 때","What time do you serve breakfast?","아침 식사는 몇 시에 제공하세요?",""],["2","취미","동사","서브하다/공을 넣다/서브를 넣다/서브를 하다","테니스나 배구에서 공을 쳐서 경기를 시작할 때","It's your turn to serve.","이제 네가 서브할 차례야.",""],["2","취미","명사","서브/첫 공","테니스 등에서 각 점수의 시작에 치는 공","Your first serve was too long.","첫 서브가 너무 멀리 갔어요.",""],["3","사회","동사","봉사하다/기여하다/섬기다","공동체를 위한 활동","I want to serve my community.","제가 사는 지역 사회를 위해 봉사하고 싶어요.",""],["3","직장/일상","동사","역할을 하다/쓰이다/기능하다","무엇의 쓰임이나 기능을 설명할 때","The sofa can serve as a bed.","이 소파는 침대로도 쓸 수 있어요.",""]]
+2	음식/학교/직장	동사	prepare	준비하다/마련하다	pɹiˈpɛɹ		We helped prepare the turkey for dinner.	우리는 저녁 식사로 먹을 칠면조를 준비하는 걸 도왔어요.
+2	음식/건강	동사	chew	씹다	tʃu		Chew each bite before you swallow.	한입 먹을 때마다 씹은 다음 삼키세요.
+2	음식/건강	동사	swallow	삼키다/넘기다	ˈswɑloʊ		Chew each bite before you swallow.	한입 먹을 때마다 씹은 다음 삼키세요.
+2	음식	동사	smoke	훈제하다/훈연하다	smoʊk	[["2","음식","동사","훈제하다/훈연하다","음식 조리법","They smoke the fish over wood chips.","나무 조각을 태운 연기로 생선을 훈제해요.",""],["2","자연","명사","연기","공기 중에 보이는 것","Smoke rose from the chimney.","굴뚝에서 연기가 피어올랐어요.",""],["2","건강/사회","동사","담배를 피우다/흡연하다/담배 피우다","금연 공간","You can't smoke inside.","실내에서는 담배를 피우면 안 돼요.",""]]
+2	음식	동사	heat	데우다/가열하다/뜨겁게 하다/달구다	hit	[["2","음식","동사","데우다/가열하다/뜨겁게 하다/달구다","요리 준비","Heat the oil in a pan.","팬에 기름을 두르고 데우세요.",""],["2","자연","명사","더위/열기/열","여름 날씨","We stayed inside to escape the heat.","더위를 피하려고 실내에 있었어요.",""],["2","일상","명사","난방/난방비","집 안의 온도를 올리거나 그 비용을 낼 때","Does the rent include heat?","월세에 난방비가 포함돼요?",""],["2","음식","명사","불/화력/불의 세기/열/불 세기","요리할 때 가스레인지의 세기를 조절하는 상황","Reduce the heat and stir the sauce.","불을 줄이고 소스를 저으세요.",""]]
 1	음식/자연	동사	feed	먹이를 주다/먹이다/밥을 주다	fid	[["1","음식/자연","동사","먹이를 주다/먹이다/밥을 주다","배고픈 반려동물을 돌볼 때","It's my turn to feed the cat.","제가 고양이 밥을 줄 차례예요.",""],["3","기술","명사","게시물 목록/피드/소식란","소셜 미디어에서 새 소식을 훑어볼 때","That video appeared in my feed.","그 영상이 제 피드에 떴어요.",""]]
-2	음식/직장	동사	pack	포장하다/싸다/꾸리다	pæk	[["2","음식/직장","동사","포장하다/싸다/꾸리다","점심이나 작은 물건을 챙겨 담을 때","I pack my lunch every morning.","저는 매일 아침 점심 도시락을 싸요.",""],["2","여행","동사","짐을 싸다/짐을 꾸리다/챙기다","여행을 위해 가방을 준비할 때","I still need to pack for the trip.","아직 여행 짐을 싸야 해요.",""],["2","쇼핑","명사","묶음/한 팩/팩","여러 개가 한 포장으로 나올 때","We need a pack of batteries.","건전지 한 묶음이 필요해요.",""]]
-2	음식	형용사	spicy	매운	ˈspaɪsi		One red chili made the soup too spicy.	빨간 고추 하나 때문에 국이 너무 매워졌어요.
-2	음식	형용사	raw	날것의/익히지 않은	ɹɑ		I like raw spinach in salads.	저는 샐러드에 생시금치가 들어간 게 좋아요.
-2	음식	형용사	bitter	쓴/씁쓸한	ˈbɪtɚ		The coffee tastes a little bitter.	커피 맛이 조금 써요.
+2	음식/직장	동사	pack	포장하다/싸다/꾸리다/도시락을 싸다	pæk	[["2","음식/직장","동사","포장하다/싸다/꾸리다/도시락을 싸다","점심이나 작은 물건을 챙겨 담을 때","I pack my lunch every morning.","저는 매일 아침 점심 도시락을 싸요.",""],["2","여행","동사","짐을 싸다/짐을 꾸리다/챙기다/짐싸다/짐을 챙기다","여행을 위해 가방을 준비할 때","I still need to pack for the trip.","아직 여행 짐을 싸야 해요.",""],["2","쇼핑","명사","묶음/한 팩/팩/한 묶음/꾸러미","여러 개가 한 포장으로 나올 때","We need a pack of batteries.","건전지 한 묶음이 필요해요.",""]]
+2	음식	형용사	spicy	매운/맵다/매콤한	ˈspaɪsi		One red chili made the soup too spicy.	빨간 고추 하나 때문에 국이 너무 매워졌어요.
+2	음식	형용사	raw	날것의/익히지 않은/생것의/가공하지 않은	ɹɑ		I like raw spinach in salads.	저는 샐러드에 생시금치가 들어간 게 좋아요.
+2	음식	형용사	bitter	쓴/씁쓸한/쓰다/쌉쌀한	ˈbɪtɚ		The coffee tastes a little bitter.	커피 맛이 조금 써요.	taste 뒤에 형용사를 붙여 어떤 맛이 나는지 말해요.
 1	음식/건강	형용사	healthy	건강한/건강에 좋은/건강하다/몸에 좋은	ˈhɛlθi		Plain yogurt is a healthy snack.	플레인 요구르트는 건강에 좋은 간식이에요.
-2	음식	형용사	extra	추가의	ˈɛkstɹə		Could I get an extra straw?	빨대 하나 더 주시겠어요?
+2	음식	형용사	extra	추가의/여분의/추가적인/더/추가	ˈɛkstɹə		Could I get an extra straw?	빨대 하나 더 주시겠어요?
 2	음식/자연	형용사	thin	얇은/마른/가느다란	θɪn		I'd like a thin slice of ham.	얇게 썬 햄 한 장 주세요.
 2	음식/자연	형용사	thick	두꺼운/진한/빽빽한	θɪk		He cut a thick piece of bread.	그는 빵을 두툼하게 한 조각 잘랐어요.
-2	음식	형용사	juicy	즙이 많은	ˈdʒusi		This pineapple is sweet and juicy.	이 파인애플은 달고 과즙이 많아요.
+2	음식	형용사	juicy	즙이 많은/과즙이 많은/수분이 많은/즙이 많다	ˈdʒusi		This pineapple is sweet and juicy.	이 파인애플은 달고 과즙이 많아요.
 1	음식/취미/사회	형용사	popular	인기 있는/인기가 있다/인기 있다	ˈpɑpjəlɚ		The chef showed us how to make a popular dish.	요리사가 인기 있는 요리의 조리법을 보여 줬어요.
-2	음식/감정	형용사	personal	개인적인	ˈpɝsɪnəl		May I ask you a personal question?	개인적인 질문 하나 해도 될까요?
+2	일상/감정	형용사	personal	개인적인/사적인/개인의	ˈpɝsɪnəl		May I ask you a personal question?	개인적인 질문 하나 해도 될까요?
 3	음식	명사	appetizer	전채 요리	ˈæpəˌtaɪzɚ		Would you like to share an appetizer?	전채 요리 하나를 같이 먹을까요?	미국 식당에서 본 요리 전에 먹는 가벼운 음식을 뜻해요.	start with an appetizer 전채 요리로 시작하다
 3	음식	명사	portion	한 사람 몫/일인분	ˈpɔɹʃən		Is this portion big enough for two?	이거 두 사람이 먹기에 양이 충분할까요?	한 번에 담아 주는 음식의 양을 말해요.
 3	음식	명사	buffet	뷔페	bəˈfeɪ		Does the room rate include the breakfast buffet?	객실 요금에 아침 뷔페가 포함돼 있나요?	음식을 골라 먹는 뷔페를 말할 때는 끝의 t를 소리 내지 않아요.
@@ -696,7 +696,7 @@
 2	음식/일상	동사	dip	살짝 담그다/담그다/찍다/살짝 넣다	dɪp	[["2","음식/일상","동사","살짝 담그다/담그다/찍다/살짝 넣다","음식이나 물건의 끝을 액체에 넣었다 꺼낼 때","Dip the bread in the soup.","빵을 수프에 살짝 찍어 드세요.",""],["3","음식","명사","찍어 먹는 소스","감자칩 등에 곁들이는 걸쭉한 음식","The chips come with a spicy dip.","칩에 매콤한 소스가 함께 나와요.","","","음식을 직접 찍어 먹는 걸쭉한 소스를 가리켜요.",""]]
 3	음식	명사	pastry	페이스트리	ˈpeɪstɹi		I picked up a pastry on my way to work.	출근길에 페이스트리 하나를 샀어요.
 3	음식	명사	groceries	식료품	ˈɡɹoʊsɚiz		Could you help me carry the groceries inside?	장 본 것들 안으로 옮기는 것 좀 도와줄래요?	장에서 산 식료품을 통틀어 groceries라고 해요.	go grocery shopping 장을 보러 가다
-2	직장/자연	동사	produce	생산하다/만들다/제조하다	pɹəˈdus	[["2","직장/자연","동사","생산하다/만들다/제조하다","공장의 제품","These machines produce paper.","이 기계들은 종이를 생산해요.","pɹəˈdus"],["3","음식","명사","농산물/청과물/신선 농산물","시장 신선 식품 코너","The market sells local produce.","그 시장에서는 지역 농산물을 팔아요.","ˈpɹoʊdus"]]
+2	직장/자연	동사	produce	생산하다/만들다/제조하다/생산해 내다	pɹəˈdus	[["2","직장/자연","동사","생산하다/만들다/제조하다/생산해 내다","공장의 제품","These machines produce paper.","이 기계로 종이를 만들어요.","pɹəˈdus"],["3","음식","명사","농산물/청과물/신선 농산물","시장 신선 식품 코너","The market sells local produce.","그 시장에서는 지역 농산물을 팔아요.","ˈpɹoʊdus"]]
 3	음식	명사	protein	단백질	ˈpɹoʊˌtin		The label lists the amount of protein and fiber per serving.	라벨에는 1회 제공량당 단백질과 섬유질의 양이 적혀 있어요.	per serving은 한 번 먹는 양을 기준으로 한다는 뜻이에요.
 3	음식	명사	fiber	섬유질	ˈfaɪbɚ		The label lists the amount of protein and fiber per serving.	라벨에는 1회 제공량당 단백질과 섬유질의 양이 적혀 있어요.
 3	음식	명사	vitamin	비타민	ˈvaɪtəmən		Which vitamins are in this juice?	이 주스에는 어떤 비타민이 들어 있나요?
@@ -724,9 +724,9 @@
 3	음식	동사	stir	휘젓다/젓다	stɝ		Stir until the butter melts.	버터가 녹을 때까지 저어 주세요.	until 뒤에 어디까지 계속할지를 문장으로 말해요.
 3	음식	동사	peel	껍질을 벗기다	pil	[["3","음식","동사","껍질을 벗기다","사과나 감자의 겉을 제거하는 동작","Do I need to peel the apples first?","사과 껍질부터 벗겨야 하나요?",""],["3","음식","명사","껍질/과일 껍질","귤을 먹고 남은 겉 부분","I put the orange peel in the compost bin.","오렌지 껍질을 퇴비통에 넣었어요.",""]]
 3	음식	동사	chop	잘게 썰다	tʃɑp		Could you chop the onion into small pieces?	양파를 잘게 썰어 줄래요?	chop 뒤에 재료를, into 뒤에 썰어 낼 모양이나 크기를 말해요.
-1	자연	명사	season	계절/철	ˈsizən	[["1","자연","명사","계절/철","일 년의 구분","Which season do you like best?","어느 계절을 제일 좋아하세요?",""],["2","취미","명사","시즌/경기 기간/경기 철","해마다 특정 운동 경기가 열리는 기간","The baseball season starts in spring.","야구 시즌은 봄에 시작해요.",""],["3","음식","동사","양념하다/간을 하다/간하다","음식에 풍미를 더할 때","Season the vegetables with salt and pepper.","채소에 소금과 후추로 간을 하세요.",""]]
+1	자연	명사	season	계절/철	ˈsizən	[["1","자연","명사","계절/철","일 년의 구분","Which season do you like best?","어느 계절을 제일 좋아하세요?",""],["2","취미","명사","시즌/경기 기간/경기 철/경기 시즌","해마다 특정 운동 경기가 열리는 기간","The baseball season starts in spring.","야구 시즌은 봄에 시작해요.",""],["3","음식","동사","양념하다/간을 하다/간하다","음식에 풍미를 더할 때","Season the vegetables with salt and pepper.","채소에 소금과 후추로 간을 하세요.",""]]
 3	음식/자연	동사	spread	펴 바르다/퍼뜨리다/퍼지다	spɹɛd		Spread a little butter on each slice of bread.	빵 한 쪽마다 버터를 조금씩 발라 주세요.	spread A on B는 A를 B 위에 펴 바른다는 뜻이에요.
-2	음식	명사	roll	롤빵/작고 둥근 빵/둥근 빵	ɹoʊl	[["2","음식","명사","롤빵/작고 둥근 빵/둥근 빵","수프 옆에 곁들여 내는 작은 빵","Would you like a warm roll with your soup?","수프에 따뜻한 롤빵을 곁들여 드릴까요?",""],["2","일상/음식","동사","말다/둘둘 말다/감다","종이나 천을 돌돌 접는 동작","Roll up the mat when you're done.","다 쓰고 나면 매트를 말아 주세요.",""],["2","자연/일상","동사","구르다/굴러가다/굴러 떨어지다","공이 경사진 길을 따라 움직일 때","We watched the ball roll down the hill.","우리는 공이 언덕 아래로 굴러가는 걸 봤어요.",""],["3","음식/자연","동사","굴리다/굴려서 만들다","반죽을 손으로 동그랗게 만들 때","Roll the dough into small balls.","반죽을 굴려 작은 공 모양으로 만들어요.",""]]
+2	음식	명사	roll	롤빵/작고 둥근 빵/둥근 빵	ɹoʊl	[["2","음식","명사","롤빵/작고 둥근 빵/둥근 빵","수프 옆에 곁들여 내는 작은 빵","Would you like a warm roll with your soup?","수프에 따뜻한 롤빵을 곁들여 드릴까요?",""],["2","일상/음식","동사","말다/둘둘 말다/감다/돌돌 말다","종이나 천을 둥근 모양으로 정리할 때","Roll up the mat when you're done.","다 쓰고 나면 매트를 말아 주세요.",""],["2","자연/일상","동사","구르다/굴러가다/굴러 떨어지다","공이 경사진 길을 따라 움직일 때","We watched the ball roll down the hill.","우리는 공이 언덕 아래로 굴러가는 걸 봤어요.",""],["3","음식/자연","동사","굴리다/굴려서 만들다","반죽을 손으로 동그랗게 만들 때","Roll the dough into small balls.","반죽을 굴려 작은 공 모양으로 만들어요.",""]]
 3	음식	동사	roast	굽다/볶다	ɹoʊst		Let's roast the vegetables in the oven.	오븐에 채소를 구워요.	주로 오븐의 뜨거운 공기로 익힐 때 roast를 써요.
 3	음식/자연	동사	melt	녹다/녹이다	mɛlt		Stir until the butter melts.	버터가 녹을 때까지 저어 주세요.
 3	음식/자연	동사	freeze	얼다/얼리다	fɹiz		I freeze ripe bananas so I always have frozen fruit for smoothies.	스무디에 넣을 냉동 과일을 늘 쓸 수 있도록 잘 익은 바나나를 얼려 둬요.	freeze는 얼리다, frozen은 이미 언 상태를 나타내요.
@@ -820,48 +820,48 @@
 1	쇼핑	형용사	expensive	비싼/비싸다	ɪkˈspɛnsɪv		The tickets were cheap, but the food was expensive.	표는 저렴했지만 음식은 비쌌어요.
 1	쇼핑/직장	동사	sell	팔다/판매하다	sɛl		Does the supermarket sell flowers?	그 슈퍼마켓에서는 꽃도 파나요?
 1	쇼핑	동사	cost	비용이 들다/값이 나가다/가격이 얼마다/들다	kɑst	[["1","쇼핑","동사","비용이 들다/값이 나가다/가격이 얼마다/들다","물건값을 물을 때","How much does that bike cost?","저 자전거는 얼마인가요?",""],["2","직장","명사","비용/가격/경비/원가","택배 주문과 결제","The price includes the cost of delivery.","가격에 배송비가 포함되어 있어요.",""],["4","일상/직장/사회","동사","잃게 하다/대가를 치르게 하다/잃게 만들다","실수나 선택 때문에 기회나 자리를 놓쳤을 때","One mistake can cost you the game.","한 번의 실수로 경기에서 질 수도 있어요.",""]]
-2	쇼핑/직장	명사	discount	할인	ˈdɪskaʊnt		Do you offer a discount on these items?	이 물건들도 할인해 주시나요?	무엇을 할인하는지 말할 때 on을 써요.	a student discount 학생 할인
+2	쇼핑/직장	명사	discount	할인/할인 혜택	ˈdɪskaʊnt		Do you offer a discount on these items?	이 상품들은 할인되나요?	무엇을 할인하는지 말할 때 on을 써요.	a student discount 학생 할인
 2	쇼핑/직장	명사	brand	상표/브랜드	bɹænd		I use several products from this brand.	저는 이 브랜드의 제품을 여러 가지 사용해요.
 2	쇼핑/직장	명사	product	제품/상품	ˈpɹɑdəkt		I use several products from this brand.	저는 이 브랜드의 제품을 여러 가지 사용해요.
-2	쇼핑	명사	cart	카트/수레	kɑɹt		Shoppers can leave their carts by the door.	쇼핑객은 카트를 문 옆에 두고 가면 돼요.
-2	쇼핑	명사	zipper	지퍼	ˈzɪpɚ		The zipper on my leather bag is stuck.	가죽 가방 지퍼가 끼어서 안 움직여요.
+2	쇼핑	명사	cart	카트/수레/쇼핑 카트/장바구니	kɑɹt		Shoppers can leave their carts by the door.	쇼핑객은 카트를 문 옆에 두고 가면 돼요.
+2	쇼핑	명사	zipper	지퍼	ˈzɪpɚ		The zipper on my leather bag is stuck.	가죽 가방 지퍼가 끼어서 움직이지 않아요.	is stuck은 무언가가 걸려서 잘 움직이지 않는 상태를 말해요.
 2	쇼핑/건강	명사	sunglasses	선글라스	ˈsʌnˌɡlæsɪz		Where are my sunglasses?	제 선글라스가 어디 있죠?	양쪽 렌즈가 한 쌍이라 복수 동사를 써요.	a pair of sunglasses 선글라스 한 개
-2	쇼핑/자연	명사	cotton	면/목화	ˈkɑtən		I like the pattern on this cotton shirt.	이 면 셔츠의 무늬가 마음에 들어요.
-2	쇼핑/자연	명사	leather	가죽	ˈlɛðɚ		The zipper on my leather bag is stuck.	가죽 가방 지퍼가 끼어서 안 움직여요.
+2	쇼핑/자연	명사	cotton	면/목화/면직물/면직	ˈkɑtən		I like the pattern on this cotton shirt.	이 면 셔츠의 무늬가 마음에 들어요.
+2	쇼핑/자연	명사	leather	가죽	ˈlɛðɚ		The zipper on my leather bag is stuck.	가죽 가방 지퍼가 끼어서 움직이지 않아요.
 2	쇼핑/자연	명사	gold	금	ɡoʊld		Is this necklace made of gold or silver?	이 목걸이는 금으로 만들었나요, 은으로 만들었나요?
 2	쇼핑/자연	명사	silver	은	ˈsɪlvɚ		Is this necklace made of gold or silver?	이 목걸이는 금으로 만들었나요, 은으로 만들었나요?
-2	쇼핑	명사	cashier	계산원	kæˈʃɪɹ		The cashier wrapped the gift for me.	계산원이 선물을 포장해 줬어요.
-1	학교/직장	동사	check	확인하다/점검하다/살펴보다	tʃɛk	[["1","학교/직장","동사","확인하다/점검하다/살펴보다","출발 전 준비","Check the time before you leave.","출발하기 전에 시간을 확인하세요.",""],["2","쇼핑/직장","명사","수표/은행 수표","은행에서 쓰는 지급 수단","Can I pay by check?","수표로 결제할 수 있나요?",""],["2","음식/여행","명사","계산서/청구서","미국 식당에서 식사를 마친 뒤","Could we get the check, please?","계산서 좀 주시겠어요?",""],["2","직장","명사","확인/점검/검사","업무 마무리","Let's do one final check.","마지막으로 한 번 점검해 봐요.",""],["2","여행","동사","짐을 부치다/수하물로 맡기다/부치다/위탁하다","공항에서 가방을 화물칸에 실어 달라고 할 때","Where can I check my bag?","어디서 짐을 부치면 되나요?",""],["3","건강","동사","검사하다/점검하다/확인하다","기기 정비","A mechanic will check the brakes.","정비사가 브레이크를 검사할 거예요.",""]]
-2	쇼핑	명사	credit	신용/외상	ˈkɹɛdət	[["2","쇼핑","명사","신용/외상","나중에 결제하는 방식","We bought the sofa on credit.","우리는 소파를 외상으로 샀어요.",""],["3","학교","명사","학점/이수 학점","대학 졸업 요건을 채울 때","I need one more credit to graduate.","졸업하려면 한 학점이 더 필요해요.",""],["3","직장","명사","공로/인정","누가 성과를 이뤘는지 밝힐 때","She gave her team all the credit.","그녀는 모든 공을 팀에 돌렸어요.",""]]
-2	쇼핑	명사	deal	거래/합의/계약	dil	[["2","쇼핑","명사","거래/합의/계약","협상을 마쳤을 때","We finally made a deal.","마침내 거래가 성사됐어요.",""],["2","쇼핑","명사","가격 조건/구매 조건/가격/조건","같은 물건을 더 싸게 살 수 있는지 비교할 때","The larger box is a better deal.","큰 상자를 사는 게 가격 면에서 더 이득이에요.",""],["3","감정","동사","다루다/대처하다/처리하다","문제 해결","How do you deal with stress?","스트레스에 어떻게 대처하세요?",""]]
-2	쇼핑/직장	명사	delivery	배달/배송	dɪˈlɪvɚi		The delivery driver left a package at my door.	배달 기사님이 문 앞에 소포를 두고 가셨어요.
-2	쇼핑	명사	package	소포/꾸러미	ˈpækədʒ		The delivery driver left a package at my door.	배달 기사님이 문 앞에 소포를 두고 가셨어요.
+2	쇼핑	명사	cashier	계산원/계산대 직원	kæˈʃɪɹ		The cashier wrapped the gift for me.	계산원이 선물을 포장해 줬어요.
+1	학교/직장	동사	check	확인하다/점검하다/살펴보다	tʃɛk	[["1","학교/직장","동사","확인하다/점검하다/살펴보다","출발 전 준비","Check the time before you leave.","출발하기 전에 시간을 확인하세요.",""],["2","쇼핑/직장","명사","수표/은행 수표","은행에서 쓰는 지급 수단","Can I pay by check?","수표로 결제할 수 있나요?",""],["2","음식/여행","명사","계산서/청구서","미국 식당에서 식사를 마친 뒤","Could we get the check, please?","계산서 좀 주시겠어요?",""],["2","직장","명사","확인/점검/검사","업무 마무리","Let's do one final check.","마지막으로 한 번 점검해 봐요.",""],["2","여행","동사","짐을 부치다/수하물로 맡기다/부치다/위탁하다/가방을 부치다/수하물을 부치다/짐을 맡기다","공항에서 가방을 화물칸에 실어 달라고 할 때","Where can I check my bag?","어디서 짐을 부치면 되나요?",""],["3","건강","동사","검사하다/점검하다/확인하다","기기 정비","A mechanic will check the brakes.","정비사가 브레이크를 검사할 거예요.",""]]
+2	쇼핑	명사	credit	신용/외상/신용 거래/외상 거래	ˈkɹɛdət	[["2","쇼핑","명사","신용/외상/신용 거래/외상 거래","나중에 결제하는 방식","We bought the sofa on credit.","우리는 소파를 외상으로 샀어요.",""],["3","학교","명사","학점/이수 학점","대학 졸업 요건을 채울 때","I need one more credit to graduate.","졸업하려면 한 학점이 더 필요해요.",""],["3","직장","명사","공로/인정","누가 성과를 이뤘는지 밝힐 때","She gave her team all the credit.","그녀는 모든 공을 팀에 돌렸어요.",""]]
+2	쇼핑	명사	deal	거래/합의/계약	dil	[["2","쇼핑","명사","거래/합의/계약","협상을 마쳤을 때","We finally made a deal.","마침내 거래가 성사됐어요.",""],["2","쇼핑","명사","가격 조건/구매 조건/가격/조건/거래 조건/가성비","같은 물건을 더 싸게 살 수 있는지 비교할 때","The larger box is a better deal.","더 큰 상자를 사는 게 가격 면에서 이득이에요.",""],["3","감정","동사","다루다/대처하다/처리하다","문제 해결","How do you deal with stress?","스트레스에 어떻게 대처하세요?",""]]
+2	쇼핑/직장	명사	delivery	배달/배송/배달 서비스/배송 서비스	dɪˈlɪvɚi		The delivery driver left a package at my door.	배달 기사님이 문 앞에 소포를 두고 가셨어요.
+2	쇼핑	명사	package	소포/꾸러미/택배/포장	ˈpækədʒ		The delivery driver left a package at my door.	배달 기사님이 문 앞에 소포를 두고 가셨어요.
 2	쇼핑/기술/감정/사회	명사	quality	품질/자질/질	ˈkwɑləti		Compare the quality of the two bags.	두 가방의 품질을 비교해 보세요.
-2	쇼핑/취미	명사	model	모델/모형	ˈmɑdəl		Is this the latest model?	이게 가장 최신 모델인가요?
+2	쇼핑/취미	명사	model	모델/모형/기종	ˈmɑdəl		Is this the latest model?	이게 최신 모델인가요?
 2	쇼핑	명사	necklace	목걸이	ˈnɛkləs		Is this necklace made of gold or silver?	이 목걸이는 금으로 만들었나요, 은으로 만들었나요?
 2	쇼핑	명사	earring	귀걸이	ˈɪɹɪŋ		These earrings match your necklace.	이 귀걸이가 목걸이랑 잘 어울려요.
 2	쇼핑	명사	perfume	향수	pɚˈfjum		I'd like to try this perfume.	이 향수를 한번 뿌려 보고 싶어요.
 2	쇼핑	명사	fashion	패션/유행	ˈfæʃən		Short jackets are back in fashion.	짧은 재킷이 다시 유행이에요.	in fashion은 유행 중이라는 뜻이에요.	go out of fashion 유행이 지나가다
-2	쇼핑	명사	style	스타일/옷차림/멋	staɪl	[["2","쇼핑","명사","스타일/옷차림/멋","개인의 패션","I like your style.","네 스타일이 마음에 들어.",""],["3","취미","명사","양식/스타일/방식","건축물의 특징","This house was built in a traditional style.","이 집은 전통 양식으로 지어졌어요.",""]]
+2	쇼핑	명사	style	스타일/옷차림/멋/옷 입는 방식	staɪl	[["2","쇼핑","명사","스타일/옷차림/멋/옷 입는 방식","개인의 패션","I like your style.","네 스타일이 마음에 들어.",""],["3","취미","명사","양식/스타일/방식","건축물의 특징","This house was built in a traditional style.","이 집은 전통 양식으로 지어졌어요.",""]]
 2	쇼핑/학교	명사	pattern	무늬/양식/패턴	ˈpætɚn		I like the pattern on this cotton shirt.	이 면 셔츠의 무늬가 마음에 들어요.
 2	쇼핑/취미/학교/기술	명사	design	디자인/설계/모양	dɪˈzaɪn	[["2","쇼핑/취미/학교/기술","명사","디자인/설계/모양","제품의 외관","This chair has a simple design.","이 의자는 디자인이 단순해요.",""],["3","기술","동사","설계하다/디자인하다/고안하다","건축가의 일","Who will design the new library?","새 도서관은 누가 설계할까요?",""]]
-2	쇼핑	명사	shopper	쇼핑객	ˈʃɑpɚ		Shoppers can leave their carts by the door.	쇼핑객은 카트를 문 옆에 두고 가면 돼요.
-2	쇼핑	명사	label	라벨/표지/상표	ˈleɪbəl	[["2","쇼핑","명사","라벨/표지/상표","제품에 붙은 정보","Read the label before you buy it.","사기 전에 라벨을 읽어 보세요.",""],["2","쇼핑/직장","동사","라벨을 붙이다/표시하다/이름표를 붙이다","포장한 상자를 구분하는 동작","Label each box with a number.","각 상자에 번호표를 붙이세요.",""]]
-2	쇼핑/건강	명사	weight	무게/체중	weɪt		Shipping costs depend on the weight of the box.	배송비는 상자의 무게에 따라 달라져요.
-2	쇼핑	명사	amount	양/금액	əˈmaʊnt		The total amount includes tax.	총액에는 세금이 포함돼요.	금액이나 양은 amount, 셀 수 있는 물건의 수는 number로 나타내요.
-2	쇼핑	명사	item	물품/항목	ˈaɪtəm		Do you offer a discount on these items?	이 물건들도 할인해 주시나요?
-2	직장/학교	명사	department	부서/부/과	dɪˈpɑɹtmənt	[["2","직장/학교","명사","부서/부/과","회사 안에서 특정 업무를 맡은 조직","Which department handles returns?","어느 부서에서 반품을 담당하나요?",""],["2","쇼핑","명사","매장/판매 코너/매대","백화점 안에서 신발을 파는 곳","The shoe department is on the second floor.","신발 매장은 2층에 있어요.",""]]
-2	쇼핑	동사	exchange	교환하다/바꾸다	ɪksˈtʃeɪndʒ	[["2","쇼핑","동사","교환하다/바꾸다","다른 크기와 바꿀 때","Can I exchange this for a smaller size?","이거 더 작은 사이즈로 교환할 수 있나요?",""],["2","여행","동사","환전하다/돈을 바꾸다/교환하다","해외여행 준비","Where can I exchange dollars for euros?","어디서 달러를 유로로 환전할 수 있나요?",""],["3","직장","명사","환전/교환","외국 돈과 환율","Where is the currency exchange?","환전소가 어디에 있나요?",""]]
-2	쇼핑	동사	fit	맞다/잘 맞다/크기가 맞다	fɪt	[["2","쇼핑","동사","맞다/잘 맞다/크기가 맞다","옷의 크기","These shoes fit me well.","이 신발은 제 발에 잘 맞아요.",""],["2","건강","형용사","건강한/몸 상태가 좋은/건강하다/튼튼한","몸 상태와 운동","She swims to stay fit.","그녀는 건강을 유지하려고 수영해요.",""]]
+2	쇼핑	명사	shopper	쇼핑객/쇼핑하는 사람/구매자/손님	ˈʃɑpɚ		Shoppers can leave their carts by the door.	쇼핑객은 카트를 문 옆에 두고 가면 돼요.
+2	쇼핑	명사	label	라벨/표지/상표/이름표/꼬리표	ˈleɪbəl	[["2","쇼핑","명사","라벨/표지/상표/이름표/꼬리표","제품에 붙은 정보","Read the label before you buy it.","사기 전에 라벨을 읽어 보세요.",""],["2","쇼핑/직장","동사","라벨을 붙이다/표시하다/이름표를 붙이다/라벨 붙이다/라벨을 달다","포장한 상자를 구분하는 동작","Label each box with a number.","각 상자에 번호표를 붙이세요.",""]]
+2	쇼핑/건강	명사	weight	무게/체중	weɪt		Shipping costs depend on the weight of the box.	배송비는 상자의 무게에 따라 달라져요.	shipping costs는 배송비예요. depend on은 무엇에 따라 달라진다는 뜻이에요.
+2	쇼핑	명사	amount	양/금액/액수/분량	əˈmaʊnt		The total amount includes tax.	총액에는 세금이 포함돼요.	금액이나 양은 amount, 셀 수 있는 물건의 수는 number로 나타내요.
+2	쇼핑	명사	item	물품/항목/제품/물건/품목/상품	ˈaɪtəm		Do you offer a discount on these items?	이 상품들은 할인되나요?
+2	직장/학교	명사	department	부서/부/과	dɪˈpɑɹtmənt	[["2","직장/학교","명사","부서/부/과","회사 안에서 특정 업무를 맡은 조직","Which department handles returns?","어느 부서에서 반품을 담당하나요?",""],["2","쇼핑","명사","매장/판매 코너/매대/판매장/코너","백화점 안에서 신발을 파는 곳","The shoe department is on the second floor.","신발 매장은 2층에 있어요.",""]]
+2	쇼핑	동사	exchange	교환하다/바꾸다/교환을 하다	ɪksˈtʃeɪndʒ	[["2","쇼핑","동사","교환하다/바꾸다/교환을 하다","다른 크기와 바꿀 때","Can I exchange this for a smaller size?","이거 더 작은 사이즈로 교환할 수 있나요?",""],["2","여행","동사","환전하다/돈을 바꾸다/교환하다/화폐를 바꾸다","해외여행 준비","Where can I exchange dollars for euros?","어디서 달러를 유로로 환전할 수 있나요?",""],["3","직장","명사","환전/교환","외국 돈과 환율","Where is the currency exchange?","환전소가 어디에 있나요?",""]]
+2	쇼핑	동사	fit	맞다/잘 맞다/크기가 맞다/사이즈가 맞다	fɪt	[["2","쇼핑","동사","맞다/잘 맞다/크기가 맞다/사이즈가 맞다","옷의 크기","These shoes fit me well.","이 신발은 제 발에 잘 맞아요.",""],["2","건강","형용사","건강한/몸 상태가 좋은/건강하다/튼튼한/몸 상태가 좋다","몸 상태와 운동","She swims to stay fit.","그녀는 건강을 유지하려고 수영해요.",""]]
 2	쇼핑/학교	동사	compare	비교하다	kəmˈpɛɹ		Compare the quality of the two bags.	두 가방의 품질을 비교해 보세요.
-2	쇼핑	동사	wrap	포장하다/싸다	ɹæp		The cashier wrapped the gift for me.	계산원이 선물을 포장해 줬어요.
-2	쇼핑/직장	동사	deliver	배달하다/전달하다	dɪˈlɪvɚ		Do you deliver to this area?	이 지역에도 배달하시나요?
-2	쇼핑/기술	동사	select	선택하다	səˈlɛkt		Select a color before adding the shirt to your cart.	셔츠를 장바구니에 담기 전에 색상을 선택하세요.
-2	쇼핑	동사	rent	빌리다/대여하다/임차하다	ɹɛnt	[["2","쇼핑","동사","빌리다/대여하다/임차하다","여행지에서 차량 이용","Can we rent a car here?","여기서 차를 빌릴 수 있나요?",""],["2","직장/사회","명사","임대료/집세/월세/임차료","매달 내는 주거비","The rent is due tomorrow.","내일이 집세 내는 날이에요.",""],["3","일상","동사","임대하다/빌려주다/세놓다","남는 방을 세 놓을 때","They rent out a spare room.","그들은 남는 방을 세놓아요.",""]]
-2	쇼핑	형용사	tight	꽉 끼는/빡빡한	taɪt		The jeans are tight at the waist but loose around the legs.	이 청바지는 허리는 꽉 끼는데 다리 부분은 헐렁해요.
-2	쇼핑	형용사	loose	헐렁한/느슨한	lus		The jeans are tight at the waist but loose around the legs.	이 청바지는 허리는 꽉 끼는데 다리 부분은 헐렁해요.
-2	쇼핑	형용사	medium	중간의	ˈmidiəm		Do you have this in a medium size?	이 제품 중간 크기도 있나요?
-2	쇼핑/감정	형용사	lovely	사랑스러운/예쁜/아름다운	ˈlʌvli	[["2","쇼핑/감정","형용사","사랑스러운/예쁜/아름다운","미소를 칭찬할 때","He has a lovely smile.","그는 미소가 사랑스러워요.",""],["2","자연","형용사","아름다운/멋진/예쁜/사랑스러운","자연 풍경","What a lovely view!","정말 아름다운 풍경이네요!",""]]
+2	쇼핑	동사	wrap	포장하다/싸다/감싸다	ɹæp		The cashier wrapped the gift for me.	계산원이 선물을 포장해 줬어요.
+2	쇼핑/직장	동사	deliver	배달하다/전달하다/배송하다/배달해 주다	dɪˈlɪvɚ		Do you deliver to this area?	이 지역에도 배달하시나요?
+2	쇼핑/기술	동사	select	선택하다/고르다	səˈlɛkt		Select a color before adding the shirt to your cart.	셔츠를 장바구니에 담기 전에 색상을 선택하세요.
+2	여행/쇼핑	동사	rent	빌리다/대여하다/임차하다/빌려 쓰다	ɹɛnt	[["2","여행/쇼핑","동사","빌리다/대여하다/임차하다/빌려 쓰다","여행지에서 차량 이용","Can we rent a car here?","여기서 차를 빌릴 수 있나요?",""],["2","일상/직장/사회","명사","임대료/집세/월세/임차료","매달 내는 주거비","The rent is due tomorrow.","내일이 집세 내는 날이에요.",""],["3","일상","동사","임대하다/빌려주다/세놓다","남는 방을 세 놓을 때","They rent out a spare room.","그들은 남는 방을 세놓아요.",""]]
+2	쇼핑	형용사	tight	꽉 끼는/빡빡한/타이트한/꼭 끼는/끼는/꽉 맞는	taɪt		The jeans are tight at the waist but loose around the legs.	이 청바지는 허리가 꽉 끼지만 바지통은 넉넉해요.
+2	쇼핑	형용사	loose	헐렁한/느슨한/헐거운/헐렁하다/느슨하다	lus		The jeans are tight at the waist but loose around the legs.	이 청바지는 허리가 꽉 끼지만 바지통은 넉넉해요.
+2	쇼핑	형용사	medium	중간의/중간 크기의/중간/보통 크기의/미디엄	ˈmidiəm		Do you have this in a medium size?	이 제품 중간 크기도 있나요?
+2	쇼핑/감정	형용사	lovely	사랑스러운/예쁜/아름다운/사랑스럽다/예쁘다	ˈlʌvli	[["2","쇼핑/감정","형용사","사랑스러운/예쁜/아름다운/사랑스럽다/예쁘다","미소를 칭찬할 때","He has a lovely smile.","그는 미소가 사랑스러워요.",""],["2","자연","형용사","아름다운/멋진/예쁜/사랑스러운/아름답다/멋지다","자연 풍경","What a lovely view!","정말 아름다운 풍경이네요!",""]]
 3	쇼핑	명사	refund	환불/환불금/반환금	ˈɹifʌnd	[["3","쇼핑","명사","환불/환불금/반환금","반품 후 받는 돈","I'd like a full refund.","전액 환불을 받고 싶어요.","ˈɹifʌnd"],["3","쇼핑","동사","환불하다/돌려주다/환불해 주다","판매자가 돈을 돌려주는 행동","We'll refund the shipping fee.","배송비를 환불해 드릴게요.","ɹɪˈfʌnd"]]
 3	쇼핑/직장	명사	payment	지불/지급/납부	ˈpeɪmənt		Did my payment go through?	결제가 정상적으로 됐나요?	결제나 요청이 정상 처리됐는지 물을 때 go through를 써요.	make a payment · 대금을 지불하다
 3	쇼핑	명사	purchase	구매/구입/매입	ˈpɝtʃəs	[["3","쇼핑","명사","구매/구입/매입","영수증의 내역","Keep the receipt as proof of purchase.","구매 증빙으로 영수증을 보관하세요.",""],["4","직장","동사","구매하다/구입하다/사다/매입하다","온라인 예매","You can purchase tickets online.","온라인으로 표를 구매할 수 있어요.",""]]
@@ -885,7 +885,7 @@
 3	쇼핑	명사	aisle	통로	aɪl		Which aisle is the cereal in?	시리얼은 몇 번 통로에 있나요?	마트에서는 진열대 사이의 통로를 뜻해요. 비행기에서는 aisle seat가 통로 쪽 좌석이에요.
 3	쇼핑	명사	cashback	현금 환급	ˈkæʃˌbæk		Do I get cashback on online orders too?	온라인 주문도 현금으로 일부 돌려받나요?
 3	쇼핑/직장	명사	option	선택권/선택지/대안/선택 사항	ˈɑpʃən	[["3","쇼핑/직장","명사","선택권/선택지/대안/선택 사항","가능한 여러 가지 방법","We still have one more option.","아직 선택지가 하나 더 있어요.",""],["3","기술","명사","옵션/선택 사항/선택지","제품의 추가 기능","A larger battery is an option.","더 큰 배터리는 선택할 수 있는 옵션이에요.",""],["4","기술","명사","선택 항목/선택지/옵션/항목","설정 화면","Select the first option on the menu.","메뉴에서 첫 번째 항목을 선택하세요.",""]]
-2	학교	동사	review	복습하다/다시 공부하다	ˌɹiˈvju	[["2","학교","동사","복습하다/다시 공부하다","시험을 준비할 때","Let's review yesterday's lesson.","어제 배운 내용을 복습해요.",""],["3","쇼핑","명사","후기/리뷰/사용 후기/평가","상품 사용 경험","I wrote a review of the headphones.","헤드폰 사용 후기를 썼어요.",""],["3","직장","동사","검토하다/살펴보다/확인하다","계약서에 서명하기 전","Could you review the agreement?","합의서를 검토해 주시겠어요?",""],["3","직장","명사","검토/검토 과정/심사","처리 중인 서류","Your application is under review.","신청서를 검토하고 있어요.",""]]
+2	학교	동사	review	복습하다/다시 공부하다/다시 살펴보다	ˌɹiˈvju	[["2","학교","동사","복습하다/다시 공부하다/다시 살펴보다","시험을 준비할 때","Let's review yesterday's lesson.","어제 배운 내용을 복습해요.",""],["3","쇼핑","명사","후기/리뷰/사용 후기/평가","상품 사용 경험","I wrote a review of the headphones.","헤드폰 사용 후기를 썼어요.",""],["3","직장","동사","검토하다/살펴보다/확인하다","계약서에 서명하기 전","Could you review the agreement?","합의서를 검토해 주시겠어요?",""],["3","직장","명사","검토/검토 과정/심사","처리 중인 서류","Your application is under review.","신청서를 검토하고 있어요.",""]]
 3	쇼핑	명사	quantity	수량	ˈkwɑntəti		How do I change the quantity in my cart?	장바구니에 담은 상품의 수량을 어떻게 바꾸나요?
 3	쇼핑	명사	trend	추세/유행	tɹɛnd		Wide pants are a popular trend this year.	올해는 통이 넓은 바지가 유행이에요.
 3	쇼핑	명사	goods	상품/물품	ɡʊdz		The store sells handmade leather goods.	그 가게에서는 수제 가죽 제품을 팔아요.	상품을 뜻할 때는 goods처럼 복수형으로 써요.
@@ -896,8 +896,8 @@
 3	쇼핑/직장/자연	동사	reduce	줄이다/감소시키다	ɹəˈdus		We're trying to reduce our electricity consumption.	우리는 전기 사용량을 줄이려고 해요.
 3	쇼핑/사회	동사	advertise	광고하다	ˈædvɚˌtaɪz		Where should we advertise the sale?	이번 할인 행사를 어디에 광고하면 좋을까요?
 3	쇼핑/직장	동사	promote	홍보하다/판촉하다/광고하다	pɹəˈmoʊt	[["3","쇼핑/직장","동사","홍보하다/판촉하다/광고하다","새 상품을 널리 알릴 때","We made a short video to promote the event.","행사를 홍보하려고 짧은 영상을 만들었어요.",""],["3","직장","동사","승진시키다/진급시키다","더 높은 직책을 맡길 때","They decided to promote her to manager.","그녀를 관리자로 승진시키기로 했어요.",""],["4","건강/사회","동사","촉진하다/장려하다/증진하다","바람직한 변화나 발전을 도울 때","The program aims to promote healthy eating.","이 프로그램은 건강한 식습관을 장려하는 게 목표예요.",""]]
-2	쇼핑/감정	동사	complain	불평하다/항의하다	kəmˈpleɪn		She complained about the long wait.	그녀는 너무 오래 기다렸다고 불평했어요.	문제는 about 뒤에, 불만을 전할 상대는 to 뒤에 말해요.
-2	취미	명사	match	경기/시합/대결	mætʃ	[["2","취미","명사","경기/시합/대결","스포츠 관람","Did you watch the tennis match?","테니스 경기 봤어요?",""],["2","기술","동사","일치하다/같다/맞다","입력값 비교","The two numbers don't match.","두 숫자가 일치하지 않아요.",""],["3","쇼핑","동사","어울리다/잘 맞다/조화를 이루다","색깔을 맞출 때","Does this tie match my shirt?","이 넥타이가 제 셔츠와 어울리나요?",""],["3","쇼핑","동사","맞추다/같게 하다/똑같이 맞추다","다른 매장만큼 가격을 낮추어 달라고 요청할 때","Can you match the price I found online?","온라인에서 본 가격에 맞춰 주실 수 있나요?",""]]
+2	쇼핑/감정	동사	complain	불평하다/항의하다/불만을 말하다/불만을 제기하다	kəmˈpleɪn		She complained about the long wait.	그녀는 너무 오래 기다렸다고 불평했어요.	문제는 about 뒤에, 불만을 전할 상대는 to 뒤에 말해요.
+2	취미	명사	match	경기/시합/대결	mætʃ	[["2","취미","명사","경기/시합/대결","스포츠 관람","Did you watch the tennis match?","테니스 경기 봤어요?",""],["2","기술","동사","일치하다/같다/맞다/일치되다/서로 맞다","입력값 비교","The two numbers don't match.","두 숫자가 일치하지 않아요.",""],["3","쇼핑","동사","어울리다/잘 맞다/조화를 이루다","색깔을 맞출 때","Does this tie match my shirt?","이 넥타이가 제 셔츠와 어울리나요?",""],["3","쇼핑","동사","맞추다/같게 하다/똑같이 맞추다","다른 매장만큼 가격을 낮추어 달라고 요청할 때","Can you match the price I found online?","온라인에서 본 가격에 맞춰 주실 수 있나요?",""]]
 3	쇼핑/여행	동사	reserve	예약하다/남겨 두다	ɹɪˈzɝv		Could I reserve a table by the window?	창가 자리로 예약할 수 있을까요?	자리나 방을 미리 잡아 둘 때 reserve를 써요.	I'd like to make a reservation. 예약하고 싶어요.
 3	쇼핑	형용사	worth	~의 가치가 있는	wɝθ		Are these boots worth the price?	이 부츠는 가격만큼 값어치가 있나요?	worth 뒤에는 금액이나 명사, -ing 형태가 와요.	worth trying · 시도해 볼 만한
 3	쇼핑/직장/감정	형용사	reasonable	합리적인/적당한	ˈɹizənəbəl		That seems like a reasonable price for a used bike.	중고 자전거 가격으로는 적당한 것 같아요.
@@ -953,12 +953,12 @@
 0	여행	명사	train	기차/열차	tɹeɪn	[["0","여행","명사","기차/열차","철도 여행","The train leaves at noon.","기차는 정오에 출발해요.",""],["3","취미","동사","훈련하다/연습하다","경기를 준비할 때","We train twice a week.","우리는 일주일에 두 번 훈련해요.",""],["3","학교","동사","훈련시키다/교육하다/가르치다","새 직원 교육","You'll train our new staff.","새 직원들을 교육하게 될 거예요.",""]]
 0	여행	명사	boat	배/보트	boʊt		We saw a little boat at sea.	바다에서 작은 배 한 척을 봤어요.
 0	여행	명사	plane	비행기	pleɪn		Look at that plane in the sky!	하늘에 있는 저 비행기를 봐!
-0	여행	명사	bike	자전거	baɪk	[["0","여행","명사","자전거","두 바퀴가 달린 탈것","This is my new bike.","이건 제 새 자전거예요.",""],["2","여행/건강","동사","자전거를 타다/자전거로 가다","통근 방법","I bike to work twice a week.","일주일에 두 번은 자전거로 출근해요.",""]]
+0	여행	명사	bike	자전거	baɪk	[["0","여행","명사","자전거","두 바퀴가 달린 탈것","This is my new bike.","이건 제 새 자전거예요.",""],["2","여행/건강","동사","자전거를 타다/자전거로 가다/자전거 타다","통근 방법","I bike to work twice a week.","일주일에 두 번은 자전거로 출근해요.",""]]
 0	여행/사회	명사	road	도로/길	ɹoʊd		Find this road on the map.	지도에서 이 도로를 찾아봐요.
 0	여행/학교/자연	명사	map	지도	mæp		Find this road on the map.	지도에서 이 도로를 찾아봐요.
 0	여행	명사	hotel	호텔	hoʊˈtɛl		I'll meet you at the hotel.	호텔에서 만나요.
 1	여행	명사	travel	여행	ˈtɹævəl	[["1","여행","명사","여행","다른 곳에 다녀오는 활동 자체","Travel is a fun way to learn a language.","여행은 언어를 재미있게 배울 수 있는 방법이에요.","","","여행이라는 활동 자체를 뜻할 때는 보통 a를 붙이지 않아요.","air travel 항공 여행"],["1","여행","동사","여행하다/이동하다/다니다","교통수단을 이용해 다른 지역으로 갈 때","We travel by train every summer.","우리는 여름마다 기차로 여행해요.",""],["3","학교/자연","동사","전달되다/전해지다/퍼지다/이동하다","소리나 빛이 공간을 지나갈 때","Sound travels through the air.","소리는 공기를 통해 전달돼요.",""]]
-1	여행	명사	trip	여행/출장	tɹɪp	[["1","여행","명사","여행/출장","다른 지역으로 떠나 일정 기간 다녀오는 일","We took a short trip during our vacation.","휴가 중에 짧은 여행을 다녀왔어요.","","","날짜를 정해 다녀오는 여행 한 번은 a trip이라고 해요.",""],["2","일상","동사","발이 걸리다/걸려 넘어지다/헛디디다","걸어가다 바닥의 장애물에 부딪혔을 때","I tripped over a loose cable.","늘어진 케이블에 발이 걸렸어요.",""],["4","기술","동사","차단되다/전원이 차단되다/차단기가 내려가다/전기를 끊다","전기 회로에 문제가 생겨 보호 장치가 반응하는 상황","The circuit breaker tripped again.","회로 차단기가 또 내려갔어요.",""]]
+1	여행	명사	trip	여행/출장	tɹɪp	[["1","여행","명사","여행/출장","다른 지역으로 떠나 일정 기간 다녀오는 일","We took a short trip during our vacation.","휴가 중에 짧은 여행을 다녀왔어요.","","","날짜를 정해 다녀오는 여행 한 번은 a trip이라고 해요.",""],["2","일상","동사","발이 걸리다/걸려 넘어지다/헛디디다/발이 걸려 넘어지다","걸어가다 바닥의 장애물에 부딪혔을 때","I tripped over a loose cable.","느슨하게 늘어진 케이블에 발이 걸렸어요.",""],["4","기술","동사","차단되다/전원이 차단되다/차단기가 내려가다/전기를 끊다","전기 회로에 문제가 생겨 보호 장치가 반응하는 상황","The circuit breaker tripped again.","회로 차단기가 또 내려갔어요.",""]]
 1	여행/직장	명사	vacation	휴가/방학	veɪˈkeɪʃən		We took a short trip during our vacation.	휴가 중에 짧은 여행을 다녀왔어요.
 1	여행	명사	airport	공항	ˈɛɹˌpɔɹt		We took a taxi to the airport.	우리는 공항까지 택시를 탔어요.
 1	여행/사회	명사	station	역/정거장/서	ˈsteɪʃən		Which exit is closest to the subway station?	어느 출구가 지하철역에서 가장 가까워요?
@@ -973,7 +973,7 @@
 1	여행	명사	passenger	승객	ˈpæsəndʒɚ		The pilot said hello to the passengers.	조종사가 승객들에게 인사했어요.
 1	여행/학교	명사	seat	좌석/자리	sit	[["1","여행/학교","명사","좌석/자리","공연장이나 기차 안","My seat is in row fourteen and yours is in row fifteen.","제 자리는 14열이고, 그쪽 자리는 15열이에요.",""],["3","일상/여행","동사","앉히다/자리에 안내하다/착석시키다","식당에서 손님에게 자리를 정해 줄 때","Could you seat us by the window?","창가 자리로 안내해 주실 수 있나요?",""],["4","직장/사회","명사","의석/직책/자리","선거로 채우는 대표직","She won a seat on the council.","그녀는 의회에서 의석 하나를 차지했어요.",""]]
 1	여행/자연	명사	beach	해변	bitʃ		There's a quiet beach on the island.	그 섬에는 조용한 해변이 있어요.
-1	여행/취미	명사	pool	수영장	pul	[["1","여행/취미","명사","수영장","물놀이 시설","The pool closes at six.","수영장은 6시에 문을 닫아요.",""],["2","자연","명사","웅덩이/고인 물/물웅덩이","물이 샌 흔적","There was a pool of water under the sink.","싱크대 아래에 물이 웅덩이처럼 고여 있었어요.",""],["3","취미","명사","포켓볼/포켓 당구","구멍이 여섯 개인 당구대에서 공을 넣는 놀이","Let's play pool after dinner.","저녁 먹고 포켓볼을 치자.",""]]
+1	여행/취미	명사	pool	수영장	pul	[["1","여행/취미","명사","수영장","물놀이 시설","The pool closes at six.","수영장은 6시에 문을 닫아요.",""],["2","자연","명사","웅덩이/고인 물/물웅덩이","물이 샌 흔적","There was a pool of water under the sink.","싱크대 아래에 물이 흥건히 고여 있었어요.",""],["3","취미","명사","포켓볼/포켓 당구","구멍이 여섯 개인 당구대에서 공을 넣는 놀이","Let's play pool after dinner.","저녁 먹고 포켓볼을 치자.",""]]
 1	여행/자연	명사	island	섬	ˈaɪlənd		There's a quiet beach on the island.	그 섬에는 조용한 해변이 있어요.
 1	여행/자연/사회	명사	bridge	다리/교량	bɹɪdʒ		Cross the bridge to reach the village.	다리를 건너면 마을이 나와요.
 1	여행/자연	명사	port	항구/항만	pɔɹt	[["1","여행/자연","명사","항구/항만","배가 들어오는 곳","The ship left the port at noon.","배는 정오에 항구를 떠났어요.",""],["3","기술","명사","연결 단자/포트/단자","컴퓨터에 케이블을 꽂는 곳","Use the USB port on the left.","왼쪽 USB 단자를 쓰세요.",""]]
@@ -986,115 +986,115 @@
 1	여행	명사	suitcase	여행 가방/캐리어	ˈsutˌkeɪs		Don't pack your passport in your suitcase.	여권은 여행 가방에 넣지 마세요.
 1	여행/사회	명사	center	중심/센터/중심지	ˈsɛntɚ		The history museum is in the center of town.	역사 박물관은 시내 중심에 있어요.
 1	여행/사회	명사	traffic	교통/차량 통행/차량	ˈtɹæfɪk		There's a lot of traffic this morning.	오늘 아침에는 차가 많이 밀려요.	차가 많이 다니는 상황은 heavy traffic이나 a lot of traffic이라고 해요.
-1	여행/학교	명사	sign	표지판/표지/도로 표지판	saɪn	[["1","여행/학교","명사","표지판/표지/도로 표지판","도로 안내","Turn left at the stop sign.","정지 표지판에서 왼쪽으로 도세요.",""],["2","직장","동사","서명하다/사인하다","서류 작성","Please sign your name here.","여기에 서명해 주세요.",""],["2","학교","명사","기호/부호","산수에서 쓰는 표시","Write a plus sign between the numbers.","두 수 사이에 더하기 기호를 쓰세요.",""],["3","사회","명사","표지/징후/신호/조짐","변화의 단서","The first flowers are a sign of spring.","처음 핀 꽃은 봄이 왔다는 신호예요.",""]]
+1	여행/학교	명사	sign	표지판/표지/도로 표지판	saɪn	[["1","여행/학교","명사","표지판/표지/도로 표지판","도로 안내","Turn left at the stop sign.","정지 표지판에서 왼쪽으로 도세요.",""],["2","직장","동사","서명하다/사인하다/서명을 하다","서류 작성","Please sign your name here.","여기에 서명해 주세요.",""],["2","학교","명사","기호/부호/표시","두 수를 더하는 식을 적을 때","Write a plus sign between the numbers.","두 수 사이에 더하기 기호를 쓰세요.",""],["3","사회","명사","표지/징후/신호/조짐","변화의 단서","The first flowers are a sign of spring.","처음 핀 꽃은 봄이 왔다는 신호예요.",""]]
 1	여행/자연	명사	path	길/오솔길	pæθ		Follow the path and climb the steps.	길을 따라가다가 계단을 오르세요.
 1	여행/자연	명사	north	북쪽	nɔɹθ		The road runs from north to south.	이 도로는 북쪽에서 남쪽으로 이어져요.
 1	여행/자연	명사	south	남쪽	saʊθ		The road runs from north to south.	이 도로는 북쪽에서 남쪽으로 이어져요.
 1	여행/자연	명사	east	동쪽	ist		The sun rises in the east and sets in the west.	해는 동쪽에서 떠서 서쪽으로 져요.
 1	여행/자연	명사	west	서쪽	wɛst		The sun rises in the east and sets in the west.	해는 동쪽에서 떠서 서쪽으로 져요.
-1	여행	명사	guide	안내원/가이드/안내인	ɡaɪd	[["1","여행","명사","안내원/가이드/안내인","관광객에게 명소를 소개하는 사람","Our tour guide explained the map to us.","관광 안내원이 우리에게 지도를 설명해 줬어요.",""],["2","학교/여행","명사","안내서/지침서/가이드북","필요한 정보를 정리한 책자","This guide includes a map of the city.","이 안내서에는 도시 지도가 실려 있어요.",""],["3","여행/학교","동사","안내하다/이끌다/지도하다","어떤 장소로 사람들을 데려갈 때","She guides visitors through the museum.","그녀는 방문객들에게 박물관을 안내해요.",""]]
-1	여행	명사	tour	관광/여행	tʊɹ	[["1","여행","명사","관광/여행","안내를 받으며 명소를 돌아보는 일정","Our tour guide explained the map to us.","관광 안내원이 우리에게 지도를 설명해 줬어요.",""],["2","여행/학교","동사","둘러보다/견학하다/순회하다/관광하다","여러 장소를 차례로 방문하는 동작","We toured the campus with a student guide.","학생 안내원과 함께 캠퍼스를 둘러봤어요.",""]]
+1	여행	명사	guide	안내원/가이드/안내인	ɡaɪd	[["1","여행","명사","안내원/가이드/안내인","관광객에게 명소를 소개하는 사람","Our tour guide explained the map to us.","관광 안내원이 우리에게 지도를 설명해 줬어요.",""],["2","학교/여행","명사","안내서/지침서/가이드북/가이드/안내 책자/길잡이","필요한 정보를 정리한 책자","This guide includes a map of the city.","이 안내서에는 도시 지도가 실려 있어요.",""],["3","여행/학교","동사","안내하다/이끌다/지도하다","어떤 장소로 사람들을 데려갈 때","She guides visitors through the museum.","그녀는 방문객들에게 박물관을 안내해요.",""]]
+1	여행	명사	tour	관광/여행	tʊɹ	[["1","여행","명사","관광/여행","안내를 받으며 명소를 돌아보는 일정","Our tour guide explained the map to us.","관광 안내원이 우리에게 지도를 설명해 줬어요.",""],["2","여행/학교","동사","둘러보다/견학하다/순회하다/관광하다/돌아보다/구경하다","여러 장소를 차례로 방문하는 동작","We toured the campus with a student guide.","학생 안내원과 함께 캠퍼스를 둘러봤어요.",""]]
 1	여행	명사	vacancy	빈방/빈자리	ˈveɪkənsi		Do you have a vacancy for tonight?	오늘 밤 묵을 빈방이 있나요?
-1	여행/일상	동사	drive	운전하다/차를 몰다	dɹaɪv	[["1","여행/일상","동사","운전하다/차를 몰다","자동차를 움직일 때","Can you drive us to the station?","역까지 차로 데려다줄 수 있어요?",""],["2","여행","명사","드라이브/자동차 여행/차로 가는 길","바닷길로 기분 전환을 나갈 때","Let's go for a drive along the coast.","해안 도로로 드라이브하러 가요.",""],["3","기술","명사","저장 장치/드라이브","컴퓨터 파일을 담는 기기","Save a copy on an external drive.","외장 드라이브에 사본을 저장하세요.",""],["4","감정/직장","명사","추진력/의욕/열정","스스로 목표를 향해 나아가는 힘","She has the drive to finish this project.","그녀에겐 이 프로젝트를 끝낼 추진력이 있어요.",""]]
-1	여행	동사	ride	타다	ɹaɪd	[["1","여행","동사","타다","자전거나 말 위에 올라 이동하는 동작","Can you ride a bicycle?","자전거를 탈 줄 알아요?","","","자전거나 말처럼 위에 올라타는 대상에는 ride를 써요.",""],["2","여행","명사","차편/차로 태워 주기/차를 얻어 타기/태워 주기","역까지 데려다줄 사람을 찾을 때","Can I get a ride to the station?","역까지 태워다 주실 수 있나요?",""],["2","여행/취미","명사","타고 가는 길/타기/탑승/탈것을 타고 가기/타고 가는 시간","기차나 버스로 이동한 시간을 말할 때","It's a short train ride from here.","여기서 기차로 금방 가요.",""]]
+1	여행/일상	동사	drive	운전하다/차를 몰다	dɹaɪv	[["1","여행/일상","동사","운전하다/차를 몰다","자동차를 움직일 때","Can you drive us to the station?","역까지 차로 데려다줄 수 있어요?",""],["2","여행","명사","드라이브/자동차 여행/차로 가는 길/자동차로 나들이/자동차로 가는 길","바닷길로 기분 전환을 나갈 때","Let's go for a drive along the coast.","해안 도로로 드라이브하러 가요.",""],["3","기술","명사","저장 장치/드라이브","컴퓨터 파일을 담는 기기","Save a copy on an external drive.","외장 드라이브에 사본을 저장하세요.",""],["4","감정/직장","명사","추진력/의욕/열정","스스로 목표를 향해 나아가는 힘","She has the drive to finish this project.","그녀에겐 이 프로젝트를 끝낼 추진력이 있어요.",""]]
+1	여행	동사	ride	타다	ɹaɪd	[["1","여행","동사","타다","자전거나 말 위에 올라 이동하는 동작","Can you ride a bicycle?","자전거를 탈 줄 알아요?","","","자전거나 말처럼 위에 올라타는 대상에는 ride를 써요.",""],["2","여행","명사","차편/차로 태워 주기/차를 얻어 타기/태워 주기/차로 데려다주기/얻어 타기","역까지 데려다줄 사람을 찾을 때","Can I get a ride to the station?","역까지 태워다 주실 수 있나요?",""],["2","여행/취미","명사","타고 가는 길/타기/탑승/탈것을 타고 가기/타고 가는 시간/타고 가기/이동 시간","기차나 버스로 이동한 시간을 말할 때","It's a short train ride from here.","여기서 기차로 금방 가요.",""]]
 1	여행/자연	동사	fly	날다/비행기로 가다	flaɪ	[["1","여행/자연","동사","날다/비행기로 가다","하늘에서","Birds fly over the lake.","새들이 호수 위로 날아요.",""],["2","자연","명사","파리","작은 곤충","There's a fly on the wall.","벽에 파리 한 마리가 있어요.",""]]
 1	여행	동사	arrive	도착하다	ɚˈaɪv		What time does your flight arrive?	비행기가 몇 시에 도착하나요?
 1	여행	동사	cross	건너다	kɹɔs		Cross the bridge to reach the village.	다리를 건너면 마을이 나와요.
 1	여행/자연	동사	climb	오르다/등반하다	klaɪm		Follow the path and climb the steps.	길을 따라가다가 계단을 오르세요.
 2	여행	명사	journey	여행/여정	ˈdʒɝni		How was your journey home?	집까지 오는 길은 어땠어요?	한 곳에서 다른 곳까지 가는 과정에 초점을 둬요.
-2	여행	명사	traveler	여행자	ˈtɹævəlɚ		Many travelers carry a small backpack.	많은 여행자가 작은 배낭을 메고 다녀요.
-2	여행	명사	tourist	관광객	ˈtʊɹəst		Most tourists go sightseeing in the morning.	관광객 대부분은 아침에 관광을 나가요.
-2	여행	명사	sightseeing	관광	ˈsaɪtˌsiɪŋ		Most tourists go sightseeing in the morning.	관광객 대부분은 아침에 관광을 나가요.
-2	여행	명사	location	위치/장소	loʊˈkeɪʃən		Please send me your exact location.	지금 계신 정확한 위치를 보내 주세요.
+2	여행	명사	traveler	여행자/여행객	ˈtɹævəlɚ		Many travelers carry a small backpack.	많은 여행자가 작은 배낭을 메고 다녀요.
+2	여행	명사	tourist	관광객/관광하는 사람	ˈtʊɹəst		Most tourists go sightseeing in the morning.	관광객 대부분은 아침에 관광을 나가요.
+2	여행	명사	sightseeing	관광/관광하기/구경	ˈsaɪtˌsiɪŋ		Most tourists go sightseeing in the morning.	관광객 대부분은 아침에 관광을 나가요.
+2	여행	명사	location	위치/장소/지점	loʊˈkeɪʃən		Please send me your exact location.	지금 계신 정확한 위치를 보내 주세요.
 1	여행/자연/사회	명사	capital	수도	ˈkæpətəl	[["1","여행/자연/사회","명사","수도","나라의 중심 도시","Seoul is the capital of South Korea.","서울은 대한민국의 수도예요.",""],["2","학교","형용사","대문자의/대문자로 된","알파벳 표기","Start your name with a capital letter.","이름의 첫 글자는 대문자로 쓰세요.",""],["4","직장","명사","자본/자금/자본금","사업을 시작할 때","We need capital to start the business.","사업을 시작하려면 자본이 필요해요.",""]]
-2	여행/자연	명사	direction	방향/지시	dɚˈɛkʃən		Which direction is the station in?	역은 어느 방향인가요?
-2	여행/자연	명사	distance	거리	ˈdɪstəns		The distance between the two towns is ten kilometers.	두 마을 사이의 거리는 10킬로미터예요.
+2	여행/자연	명사	direction	방향/지시/안내/길 안내	dɚˈɛkʃən		Which direction is the station in?	역은 어느 방향인가요?
+2	여행/자연	명사	distance	거리/간격	ˈdɪstəns		The distance between the two towns is ten kilometers.	두 마을 사이의 거리는 10킬로미터예요.
 2	여행	명사	kilometer	킬로미터	kəˈlɑmətɚ		The distance between the two towns is ten kilometers.	두 마을 사이의 거리는 10킬로미터예요.
 2	여행	명사	mile	마일	maɪl		We walked three miles along the river.	우리는 강을 따라 3마일을 걸었어요.
 2	여행	명사	meter	미터/측정기	ˈmitɚ		The pool is twenty meters long.	수영장 길이는 20미터예요.	길이는 수치와 단위를 먼저 말하고 뒤에 long을 붙여요.
-2	여행/자연	명사	route	노선/경로/길	ɹut		Does this bus follow the same route on weekends?	이 버스는 주말에도 같은 노선으로 다니나요?
-2	여행	명사	railway	철도	ˈɹeɪlˌweɪ		The railway runs through a long tunnel.	철도가 긴 터널을 지나가요.
-2	여행/기술	명사	platform	승강장/플랫폼	ˈplætˌfɔɹm		Our train departs from platform six.	우리 열차는 6번 승강장에서 출발해요.
+2	여행/자연	명사	route	노선/경로/길	ɹut		Does this bus follow the same route on weekends?	이 버스는 주말에도 같은 노선으로 다니나요?	follow a route는 정해진 길이나 노선을 따라간다는 뜻이에요.
+2	여행	명사	railway	철도/철길/철로	ˈɹeɪlˌweɪ		The railway runs through a long tunnel.	철도가 긴 터널을 지나가요.
+2	여행/기술	명사	platform	승강장/플랫폼/기차 승강장	ˈplætˌfɔɹm		Our train departs from platform six.	우리가 탈 열차는 6번 승강장에서 출발해요.
 2	여행	명사	track	선로/철로	tɹæk	[["2","여행","명사","선로/철로","철도역에서","The train leaves from track six.","기차는 6번 선로에서 출발해요.",""],["2","자연","명사","자취/발자국/흔적","눈 위에 동물이 남긴 것","We found a bear track in the snow.","눈밭에서 곰 발자국을 발견했어요.",""],["2","취미","명사","트랙/달리기 코스/경주로","육상 경기장에서 선수들이 달리는 길","I ran around the track twice.","트랙을 두 바퀴 달렸어요.",""],["3","쇼핑/기술","동사","추적하다/조회하다/위치를 확인하다","택배가 어디 있는지 알아볼 때","You can track the shipment online.","인터넷으로 배송 현황을 조회할 수 있어요.",""],["3","건강/직장","동사","기록하다/꾸준히 살피다/관리하다","운동량과 변화","I track my workouts on my phone.","휴대폰에 운동 기록을 남겨요.",""]]
-2	여행	명사	ferry	페리/연락선	ˈfɛɹi		The ferry sails to the island twice a day.	페리는 하루에 두 번 섬으로 운항해요.
-2	여행	명사	motorcycle	오토바이	ˈmoʊtɚˌsaɪkəl		He rides a motorcycle to work.	그는 오토바이를 타고 출근해요.
-2	여행	명사	van	승합차	væn		We rented a van for the whole family.	온 가족이 탈 승합차를 빌렸어요.
-2	여행	명사	helicopter	헬리콥터	ˈhɛlɪˌkɑptɚ		A helicopter flew over the beach.	헬리콥터가 해변 위를 날아갔어요.
-2	여행	명사	airplane	비행기	ˈɛɹˌpleɪn		I saw the mountains from the airplane.	비행기에서 산들이 보였어요.
-2	여행/기술	명사	vehicle	차량/탈것	ˈvihɪkəl		Only small vehicles can enter this street.	작은 차량만 이 거리에 들어갈 수 있어요.
-2	여행	명사	engine	엔진/기관/발동기	ˈɛndʒən	[["2","여행","명사","엔진/기관/발동기","자동차 점검","The engine won't start.","엔진에 시동이 안 걸려요.",""],["2","기술","명사","동력 장치/엔진/기관","기계를 움직이는 부분","The boat has a small electric engine.","그 배에는 작은 전기 동력 장치가 있어요.",""]]
-2	여행	명사	wheel	바퀴	wil		This suitcase has four wheels.	이 여행 가방에는 바퀴가 네 개 달려 있어요.
+2	여행	명사	ferry	페리/연락선/여객선/페리선	ˈfɛɹi		The ferry sails to the island twice a day.	페리는 하루에 두 번 섬으로 운항해요.
+2	여행	명사	motorcycle	오토바이/모터사이클	ˈmoʊtɚˌsaɪkəl		He rides a motorcycle to work.	그는 오토바이를 타고 출근해요.	여기서 work는 직장이에요. to work는 어디로 가는지를 나타내요.
+2	여행	명사	van	승합차/밴	væn		We rented a van for the whole family.	온 가족이 탈 승합차를 빌렸어요.
+2	여행	명사	helicopter	헬리콥터/헬기	ˈhɛlɪˌkɑptɚ		A helicopter flew over the beach.	헬리콥터가 해변 위를 날아갔어요.
+2	여행	명사	airplane	비행기	ˈɛɹˌpleɪn		I saw the mountains from the airplane.	비행기에서 산들이 보였어요.	여기서 from은 산을 바라본 위치를 나타내요.
+2	여행/기술	명사	vehicle	차량/탈것/교통수단/운송 수단	ˈvihɪkəl		Only small vehicles can enter this street.	작은 차량만 이 거리에 들어갈 수 있어요.
+2	여행	명사	engine	엔진/기관/발동기	ˈɛndʒən	[["2","여행","명사","엔진/기관/발동기","자동차 점검","The engine won't start.","엔진에 시동이 안 걸려요.",""],["2","기술","명사","동력 장치/엔진/기관","기계를 움직이는 부분","The boat has a small electric engine.","그 배에는 작은 전기 모터가 달려 있어요.",""]]
+2	여행	명사	wheel	바퀴/수레바퀴	wil		This suitcase has four wheels.	이 여행 가방에는 바퀴가 네 개 달려 있어요.
 2	여행	명사	tire	타이어	ˈtaɪɚ		We got a flat tire on the way home.	집에 가는 길에 타이어가 펑크 났어요.	flat은 여기서 공기가 빠진 상태를 말해요.	change a tire 타이어를 교체하다
 2	여행	명사	gas	휘발유/가솔린	ɡæs	[["2","여행","명사","휘발유/가솔린","자동차에 넣는 연료","We stopped to get gas.","우리는 주유하려고 잠깐 멈췄어요.","","","미국에서는 gasoline을 흔히 gas라고 줄여 말해요.","a gas station 주유소"],["3","자연/학교","명사","기체/가스","고체와 액체 외의 물질 상태","Water vapor is a gas.","수증기는 기체예요.",""],["3","일상","명사","도시가스/연료용 가스","집에서 요리할 때 쓰는 연료","We use gas for cooking.","우리는 요리할 때 가스를 써요.",""]]
 2	여행/자연	명사	fuel	연료	ˈfjuəl		This car uses less fuel than our old one.	이 차는 전에 타던 차보다 연료를 덜 써요.
 2	여행/기술	명사	speed	속도/빠르기	spid	[["2","여행/기술","명사","속도/빠르기","거리와 시간의 관계","Reduce your speed on curves.","굽은 길에서는 속도를 줄이세요.",""],["3","여행","동사","과속하다/빨리 달리다","운전 규칙","Don't speed near the school.","학교 근처에서는 과속하지 마세요.",""]]
-2	여행	명사	highway	고속도로	ˈhaɪˌweɪ		One lane of the highway is closed.	고속도로 한 차로가 통제됐어요.
-2	여행	명사	lane	차선/차로	leɪn	[["2","여행","명사","차선/차로","자동차가 다니는 도로에서 구분된 길","One lane of the highway is closed.","고속도로 한 차로가 통제됐어요.",""],["2","여행","명사","골목길/좁은 길/골목","집이나 나무가 늘어선 작은 길","A narrow lane leads to the beach.","좁은 길이 해변으로 이어져요.",""],["3","취미","명사","레인/주로/코스","수영장이나 육상 경기에서 선수 한 명에게 배정된 구역","The swimmer in lane four won.","4번 레인의 수영 선수가 이겼어요.",""]]
-2	여행	명사	parking	주차	ˈpɑɹkɪŋ		Is there free parking near the hotel?	호텔 근처에 무료로 주차할 곳이 있나요?
+2	여행	명사	highway	고속도로	ˈhaɪˌweɪ		One lane of the highway is closed.	고속도로에서 한 차로가 폐쇄됐어요.
+2	여행	명사	lane	차선/차로	leɪn	[["2","여행","명사","차선/차로","자동차가 다니는 도로에서 구분된 길","One lane of the highway is closed.","고속도로에서 한 차로가 폐쇄됐어요.",""],["2","여행","명사","골목길/좁은 길/골목","집이나 나무가 늘어선 작은 길","A narrow lane leads to the beach.","좁은 길이 해변으로 이어져요.",""],["3","취미","명사","레인/주로/코스","수영장이나 육상 경기에서 선수 한 명에게 배정된 구역","The swimmer in lane four won.","4번 레인의 수영 선수가 이겼어요.",""]]
+2	여행	명사	parking	주차/주차하기	ˈpɑɹkɪŋ		Is there free parking near the hotel?	호텔 근처에 무료로 주차할 곳이 있나요?
 2	여행	명사	crosswalk	횡단보도	ˈkɹɑˌswɑk		The children waited at the crosswalk.	아이들은 횡단보도 앞에서 기다렸어요.
-2	여행	명사	sidewalk	인도/보도	ˈsaɪdˌwɔk		The sidewalk is too narrow for a stroller.	인도가 유모차가 지나가기엔 너무 좁아요.
+2	여행	명사	sidewalk	인도/보도/보행로/보행자 도로	ˈsaɪdˌwɔk		The sidewalk is too narrow for a stroller.	유모차가 지나가기엔 인도가 너무 좁아요.
 2	여행	명사	tunnel	터널	ˈtʌnəl		The railway runs through a long tunnel.	철도가 긴 터널을 지나가요.
 2	여행/기술	명사	signal	신호	ˈsɪɡnəl		We crossed when the signal turned green.	신호가 초록색으로 바뀌었을 때 길을 건넜어요.
-2	여행/건강	명사	accident	사고	ˈæksədənt		Traffic was slow because of an accident.	사고로 차가 밀렸어요.
+2	여행/건강	명사	accident	사고/교통사고	ˈæksədənt		Traffic was slow because of an accident.	사고로 차가 밀렸어요.
 2	여행	명사	arrival	도착	ɚˈaɪvəl		The screen shows arrival and departure times.	화면에 도착 시각과 출발 시각이 나와요.
 2	여행	명사	departure	출발	dɪˈpɑɹtʃɚ		The screen shows arrival and departure times.	화면에 도착 시각과 출발 시각이 나와요.
-2	여행	명사	delay	지연/연기	dɪˈleɪ	[["2","여행","명사","지연/연기","기차 운행","There was a short delay.","잠시 지연됐어요.",""],["3","직장/여행","동사","미루다/지연시키다/연기하다","출발 시간","We had to delay our departure.","우리는 출발을 미뤄야 했어요.",""]]
+2	여행	명사	delay	지연/연기/늦어짐	dɪˈleɪ	[["2","여행","명사","지연/연기/늦어짐","기차 운행","There was a short delay.","잠시 지연됐어요.",""],["3","직장/여행","동사","미루다/지연시키다/연기하다","출발 시간","We had to delay our departure.","우리는 출발을 미뤄야 했어요.",""]]
 2	여행/학교/기술/사회	명사	information	정보	ˌɪnfɚˈmeɪʃən		You can get more information at reception.	안내 데스크에서 자세한 정보를 얻을 수 있어요.	information은 셀 수 없어서 여러 정보를 말할 때도 s를 붙이지 않아요.	a piece of information 정보 한 가지
-2	여행/직장	명사	reception	안내 데스크/접수처/프런트	ɹɪˈsɛpʃən	[["2","여행/직장","명사","안내 데스크/접수처/프런트","호텔에서 열쇠를 받는 곳","You can get a city map at reception.","안내 데스크에서 시내 지도를 받을 수 있어요.","","","미국 호텔에서는 the front desk라는 표현도 자주 써요.","at the front desk 프런트에서"],["3","일상","명사","피로연/환영회","결혼식이 끝난 뒤의 모임","The wedding reception starts at six.","결혼식 피로연은 6시에 시작해요.",""],["3","기술","명사","수신 상태/수신 감도","휴대전화 신호의 세기","There's no cell reception in the tunnel.","터널 안에서는 휴대전화가 안 터져요.",""]]
+2	여행/직장	명사	reception	안내 데스크/접수처/프런트/접수대/안내대/프런트 데스크	ɹɪˈsɛpʃən	[["2","여행/직장","명사","안내 데스크/접수처/프런트/접수대/안내대/프런트 데스크","호텔에서 열쇠를 받는 곳","You can get a city map at reception.","안내 데스크에서 시내 지도를 받을 수 있어요.","","","미국 호텔에서는 the front desk라는 표현도 자주 써요.","at the front desk 프런트에서"],["3","일상","명사","피로연/환영회","결혼식이 끝난 뒤의 모임","The wedding reception starts at six.","결혼식 피로연은 6시에 시작해요.",""],["3","기술","명사","수신 상태/수신 감도","휴대전화 신호의 세기","There's no cell reception in the tunnel.","터널 안에서는 휴대전화가 안 터져요.",""]]
 2	여행	명사	hostel	호스텔/저렴한 숙소	ˈhɑstəl		I shared a room with three people at the hostel.	호스텔에서 세 명과 방을 함께 썼어요.
-2	여행	명사	tent	텐트	tɛnt		We put up our tent near the lake.	우리는 호숫가에 텐트를 쳤어요.	텐트를 치는 동작은 put up이나 pitch로 표현해요.
-2	여행	명사	camp	캠프/야영지/야영	kæmp	[["2","여행","명사","캠프/야영지/야영","야외에서 묵는 곳","We set up camp by the river.","우리는 강가에 야영지를 마련했어요.",""],["2","자연","동사","야영하다/캠핑하다/캠프를 하다","야외 활동","We camp near the lake every June.","우리는 6월마다 호수 근처에서 캠핑해요.",""]]
-2	여행/직장	명사	schedule	일정/시간표/스케줄	ˈskɛdʒʊl	[["2","여행/직장","명사","일정/시간표/스케줄","시간을 정리한 표","Is the train on schedule?","기차가 예정대로 운행되나요?",""],["2","학교/직장","동사","일정을 잡다/예정하다/일정을 정하다","회의 날짜를 잡는 행동","Could we schedule a meeting for Friday?","금요일로 회의 일정을 잡을 수 있을까요?",""]]
-2	여행	명사	lift	승강기/리프트	lɪft	[["2","여행","명사","승강기/리프트","스키장에서 정상으로 이동","Take the lift to the top.","리프트를 타고 정상으로 올라가세요.",""],["2","건강","동사","들어 올리다/들다/올리다","무거운 상자 옮기기","Can you lift this box?","이 상자를 들어 올릴 수 있나요?",""],["2","여행","명사","태워 주기/차로 데려다주기","도착지까지 차로 이동","Could you give me a lift to the station?","역까지 태워 주시겠어요?",""]]
+2	여행	명사	tent	텐트/천막	tɛnt		We put up our tent near the lake.	우리는 호숫가에 텐트를 쳤어요.	텐트를 치는 동작은 put up이나 pitch로 표현해요.
+2	여행	명사	camp	캠프/야영지/야영/캠핑장	kæmp	[["2","여행","명사","캠프/야영지/야영/캠핑장","야외에서 묵는 곳","We set up camp by the river.","우리는 강가에 야영지를 마련했어요.",""],["2","자연","동사","야영하다/캠핑하다/캠프를 하다/야영을 하다/캠핑을 하다","야외 활동","We camp near the lake every June.","우리는 6월마다 호수 근처에서 캠핑해요.",""]]
+2	여행/직장	명사	schedule	일정/시간표/스케줄/일정표	ˈskɛdʒʊl	[["2","여행/직장","명사","일정/시간표/스케줄/일정표","시간을 정리한 표","Is the train on schedule?","기차가 예정대로 운행되나요?",""],["2","학교/직장","동사","일정을 잡다/예정하다/일정을 정하다/일정을 짜다/계획하다","회의 날짜를 잡는 행동","Could we schedule a meeting for Friday?","금요일로 회의 일정을 잡을 수 있을까요?",""]]
+2	여행	명사	lift	승강기/리프트/스키 리프트	lɪft	[["2","여행","명사","승강기/리프트/스키 리프트","스키장에서 정상으로 이동","Take the lift to the top.","리프트를 타고 정상으로 올라가세요.",""],["2","건강","동사","들어 올리다/들다/올리다/치켜들다","무거운 상자 옮기기","Can you lift this box?","이 상자를 들어 올릴 수 있나요?",""],["2","여행","명사","태워 주기/차로 데려다주기/태워다 주기/차편/차로 태워 주기","도착지까지 차로 이동","Could you give me a lift to the station?","역까지 태워 주시겠어요?",""]]
 2	여행	명사	elevator	엘리베이터/승강기	ˈɛləˌveɪtɚ		Let's take the elevator to the fifth floor.	엘리베이터를 타고 5층으로 가요.
 2	여행	명사	escalator	에스컬레이터	ˈɛskəˌleɪtɚ		The escalator only goes up.	이 에스컬레이터는 올라가기만 해요.
-2	여행/사회	명사	downtown	도심/시내	ˌdaʊnˈtaʊn	[["2","여행/사회","명사","도심/시내","상점과 사무실이 모인 구역","Downtown is quiet on Sundays.","일요일에는 도심이 한산해요.",""],["2","여행","부사","시내로/도심으로/시내에서","버스를 타고 이동하는 방향","We took a bus downtown.","우리는 버스를 타고 시내로 갔어요.","","","시내로 간다고 할 때 downtown 앞에 to를 쓰지 않아요.","go downtown 시내로 가다"],["3","여행/사회","형용사","도심의/시내의","중심가에 위치한 건물을 꾸밀 때","We stayed at a downtown hotel.","우리는 시내 호텔에 묵었어요.",""]]
-2	여행/사회	명사	block	구획/블록/구역	blɑk	[["2","여행/사회","명사","구획/블록/구역","도시에서 거리를 셀 때","The library is one block away.","도서관은 한 블록 거리에 있어요.",""],["2","기술/일상","동사","막다/차단하다/가로막다","전화나 접근을 제한하는 행동","Can I block calls from this number?","이 번호에서 오는 전화를 차단할 수 있나요?",""]]
+2	여행/사회	명사	downtown	도심/시내/도심지/시내 중심가	ˌdaʊnˈtaʊn	[["2","여행/사회","명사","도심/시내/도심지/시내 중심가","상점과 사무실이 모인 구역","Downtown is quiet on Sundays.","일요일에는 도심이 한산해요.",""],["2","여행","부사","시내로/도심으로/도심 쪽으로","버스를 타고 이동하는 방향","We took a bus downtown.","우리는 버스를 타고 시내로 갔어요.","","","시내로 간다고 할 때 downtown 앞에 to를 쓰지 않아요.","go downtown 시내로 가다"],["3","여행/사회","형용사","도심의/시내의","중심가에 위치한 건물을 꾸밀 때","We stayed at a downtown hotel.","우리는 시내 호텔에 묵었어요.",""]]
+2	여행/사회	명사	block	구획/블록/구역/한 구역/거리 구획	blɑk	[["2","여행/사회","명사","구획/블록/구역/한 구역/거리 구획","도시에서 거리를 셀 때","The library is one block away.","도서관은 한 블록 거리에 있어요.",""],["2","기술/일상","동사","막다/차단하다/가로막다","전화나 접근을 제한하는 행동","Can I block calls from this number?","이 번호에서 오는 전화를 차단할 수 있나요?",""]]
 1	여행/사회	명사	church	교회/성당	tʃɝtʃ		The church is beside the school.	교회가 학교 옆에 있어요.
-2	여행/사회	명사	temple	사원/절	ˈtɛmpəl		We visited a nearby temple at sunrise.	해 뜰 무렵 근처 사원에 들렀어요.
+2	여행/사회	명사	temple	사원/절/사찰/신전	ˈtɛmpəl		We visited a nearby temple at sunrise.	해 뜰 무렵 근처 사원에 들렀어요.
 2	여행/사회	명사	castle	성/성곽	ˈkæsəl		You can see the sea from the castle tower.	성탑에서 바다가 보여요.
-2	여행/사회	명사	palace	궁전	ˈpæləs		They had a private meeting at the palace.	그들은 궁전에서 비공개로 회의를 했어요.
+2	여행/사회	명사	palace	궁전/궁궐/궁	ˈpæləs		They had a private meeting at the palace.	그들은 궁전에서 비공개로 회의를 했어요.	여기서 private은 회의 내용을 외부에 공개하지 않는다는 뜻이에요.
 2	여행	명사	tower	탑/타워	ˈtaʊɚ		You can see the sea from the castle tower.	성탑에서 바다가 보여요.
 2	여행/학교/사회	명사	art	미술/예술	ɑɹt		The art gallery has a new exhibition.	미술관에서 새 전시회가 열리고 있어요.	시각 예술은 주로 art, 여러 예술 분야는 the arts로 나타내요.
-2	여행/사회	명사	gallery	미술관/화랑	ˈɡælɚi		The art gallery has a new exhibition.	미술관에서 새 전시회가 열리고 있어요.
-2	여행/사회	명사	festival	축제	ˈfɛstəvəl		The festival features traditional dances.	축제에서는 전통 춤을 선보여요.
-2	여행/사회	명사	theater	극장/연극	ˈθiətɚ		Meet me in front of the movie theater.	영화관 앞에서 만나요.	미국에서는 영화관을 movie theater라고 불러요.
-2	여행/사회	명사	monument	기념물/기념비	ˈmɑnjumənt		The tour takes us past several historical monuments.	투어 중에 역사적인 기념물을 여러 곳 지나가요.
-2	여행	명사	checklist	점검표	ˈtʃɛˌklɪst		I made a checklist for the trip.	여행 준비물을 확인할 목록을 만들었어요.
-2	여행/자연	명사	view	전망/경치/풍경	vju	[["2","여행/자연","명사","전망/경치/풍경","높은 곳에서 멀리 내다볼 때","The room has a view of the river.","방에서 강이 보여요.",""],["3","일상/사회","명사","견해/관점/의견/입장","논의 중 자신의 생각을 밝힐 때","In my view, we need more time.","제 생각에는 시간이 더 필요해요.",""],["3","기술","동사","보다/열람하다/조회하다","웹에서 문서를 열 때","You can view your receipt online.","온라인으로 영수증을 볼 수 있어요.",""]]
+2	여행/사회	명사	gallery	미술관/화랑/갤러리	ˈɡælɚi		The art gallery has a new exhibition.	미술관에서 새 전시회가 열리고 있어요.
+2	여행/사회	명사	festival	축제/페스티벌	ˈfɛstəvəl		The festival features traditional dances.	축제에서는 전통 춤을 선보여요.
+2	여행/사회	명사	theater	극장/연극/영화관	ˈθiətɚ		Meet me in front of the movie theater.	영화관 앞에서 만나요.	미국에서는 영화관을 movie theater라고 해요. theater는 무대에서 하는 연극을 뜻하기도 해요.
+2	여행/사회	명사	monument	기념물/기념비	ˈmɑnjumənt		The tour takes us past several historical monuments.	이 관광 코스는 역사적인 기념물 여러 곳을 지나가요.	take someone past는 누군가를 데리고 어떤 곳을 지나간다는 말이에요.
+2	여행	명사	checklist	점검표/체크리스트/확인 목록/확인표	ˈtʃɛˌklɪst		I made a checklist for the trip.	여행 준비물을 확인할 목록을 만들었어요.
+2	여행/자연	명사	view	전망/경치/풍경/조망	vju	[["2","여행/자연","명사","전망/경치/풍경/조망","높은 곳에서 멀리 내다볼 때","The room has a view of the river.","방에서 강이 보여요.",""],["3","일상/사회","명사","견해/관점/의견/입장","논의 중 자신의 생각을 밝힐 때","In my view, we need more time.","제 생각에는 시간이 더 필요해요.",""],["3","기술","동사","보다/열람하다/조회하다","웹에서 문서를 열 때","You can view your receipt online.","온라인으로 영수증을 볼 수 있어요.",""]]
 2	여행/학교/감정	명사	experience	경험/체험	ɪkˈspɪɹiəns	[["2","여행/학교/감정","명사","경험/체험","직접 해 본 일","My first train trip was a great experience.","제 첫 기차 여행은 멋진 경험이었어요.",""],["3","직장","명사","경력/실무 경험","지원하는 직무에서 일한 기간","She has five years of experience in sales.","그녀는 영업 경력이 5년이에요.",""],["3","여행/감정","동사","경험하다/겪다/체험하다","다른 문화를 직접 접할 때","I wanted to experience life on an island.","저는 섬 생활을 경험해 보고 싶었어요.",""]]
 2	여행/사회	명사	culture	문화	ˈkʌltʃɚ		I learned about the local culture through food.	음식을 통해 그 지역 문화를 배웠어요.
 1	여행/학교/사회	명사	language	언어	ˈlæŋɡwədʒ		Travel is a fun way to learn a language.	여행은 언어를 재미있게 배울 수 있는 방법이에요.
 2	여행/사회	명사	foreigner	외국인	ˈfɔɹənɚ		I was the only foreigner in the group.	그 모임에서 외국인은 저뿐이었어요.
 2	여행	명사	nationality	국적	ˌnæʃəˈnæləti		The form asks for my nationality.	양식에 국적을 쓰는 칸이 있어요.
 2	여행/사회	명사	visa	비자/입국 사증/사증	ˈvizə		How long is your visa valid for?	비자 유효 기간이 얼마나 되나요?
-2	여행	명사	baggage	수하물/짐	ˈbæɡədʒ		We picked up our baggage before going through customs.	우리는 세관을 통과하기 전에 짐을 찾았어요.	baggage는 셀 수 없는 명사예요. 짐 두 개는 two pieces of baggage라고 해요.
+2	여행	명사	baggage	수하물/짐/여행 가방/여행 짐	ˈbæɡədʒ		We picked up our baggage before going through customs.	우리는 세관을 통과하기 전에 짐을 찾았어요.	baggage는 셀 수 없는 명사예요. 짐 두 개는 two pieces of baggage라고 해요.
 2	여행	명사	customs	세관	ˈkʌstəmz		We picked up our baggage before going through customs.	우리는 세관을 통과하기 전에 짐을 찾았어요.
-2	여행	명사	fare	교통 요금	fɛɹ		Does the bus fare include a transfer?	버스 요금에 환승도 포함되나요?	버스나 기차, 택시 등을 타는 데 드는 요금이에요.	a one-way fare 편도 요금
+2	여행	명사	fare	교통 요금/요금/운임/차비/교통비/승차 요금	fɛɹ		Does the bus fare include a transfer?	버스 요금에 환승도 포함되나요?	버스나 기차, 택시 등을 타는 데 드는 요금이에요.	a one-way fare 편도 요금
 2	여행	동사	land	착륙하다/내리다	lænd	[["2","여행","동사","착륙하다/내리다","항공편 도착","Our plane will land soon.","우리가 탄 비행기가 곧 착륙해요.",""],["2","자연","명사","땅/육지/육상/대지","항해 도중 보이는 것","We could see land in the distance.","멀리 육지가 보였어요.",""]]
-2	여행/일상	동사	enter	들어가다/입장하다	ˈɛntɚ	[["2","여행/일상","동사","들어가다/입장하다","건물이나 방","You can enter through this door.","이 문으로 들어가시면 돼요.",""],["2","기술","동사","입력하다/기입하다","화면에 정보를 적을 때","Enter your phone number here.","여기에 전화번호를 입력하세요.",""]]
-1	학교	명사	board	칠판/화이트보드	bɔɹd	[["1","학교","명사","칠판/화이트보드","교실 앞면","Write your name on the board.","칠판에 이름을 쓰세요.",""],["2","여행","동사","탑승하다/타다/승선하다","공항 안내 방송","We can board the plane now.","이제 비행기에 탑승할 수 있어요.",""],["2","학교","명사","게시판/공지판","종이 공지문이 있는 곳","Check the bulletin board after class.","수업이 끝나면 게시판을 확인하세요.",""],["2","일상/음식","명사","판/판자/널빤지/나무판","나무를 넓고 납작하게 자른 조각","I need a wooden board for the shelf.","선반을 만들 나무판이 필요해요.",""],["2","여행","명사","안내판/전광판/운항 안내판","공항에서 출발 시각을 한눈에 보여 주는 화면","Our flight just appeared on the departure board.","출발 안내판에 우리 항공편이 방금 떴어요.",""],["4","직장","명사","이사회/위원회","회사 의사 결정","The board approved the plan.","이사회가 계획을 승인했어요.",""]]
-2	여행	동사	depart	출발하다	dɪˈpɑɹt		Our train departs from platform six.	우리 열차는 6번 승강장에서 출발해요.
-2	여행/자연	동사	explore	탐험하다/둘러보다/탐사하다/구경하다	ɪkˈsplɔɹ	[["2","여행/자연","동사","탐험하다/둘러보다/탐사하다/구경하다","낯선 지역 방문","Let's explore the old town on foot.","걸어서 구시가지를 둘러봐요.",""],["3","학교","동사","탐구하다/검토하다/모색하다/살펴보다","아이디어 연구","We need to explore other possibilities.","다른 가능성을 더 살펴봐야 해요.",""]]
-2	여행/자연	동사	discover	발견하다	dɪˈskʌvɚ		We discovered a quiet beach near our hotel.	호텔 근처에서 한적한 해변을 발견했어요.
-2	여행	동사	sail	항해하다	seɪl		The ferry sails to the island twice a day.	페리는 하루에 두 번 섬으로 운항해요.
-2	여행/자연	동사	search	찾다/수색하다	sɝtʃ	[["2","여행/자연","동사","찾다/수색하다","잃어버린 물건을 두고 주변을 살필 때","We searched for our missing bags.","잃어버린 가방들을 찾으려고 여기저기 살펴봤어요.","","","찾는 대상은 search for 뒤에 놓고, 뒤지는 장소는 search 바로 뒤에 놓아요.","search my bag 내 가방을 뒤지다"],["2","기술/학교","동사","검색하다/조회하다","인터넷에 이름을 입력할 때","You can search the site by topic.","그 사이트에서 주제별로 검색할 수 있어요.",""],["3","기술/사회","명사","검색/수색/탐색","필요한 정보를 찾아보는 과정","The search took less than a minute.","검색에 1분도 안 걸렸어요.",""]]
-2	여행	동사	unpack	짐을 풀다	ənˈpæk		Let's unpack before we go out.	밖에 나가기 전에 짐부터 풀자.
-2	여행	동사	direct	안내하다/길을 알려 주다	dɚˈɛkt	[["2","여행","동사","안내하다/길을 알려 주다","길을 물어보는 상황","Could you direct me to the nearest bank?","가장 가까운 은행으로 가는 길을 알려 주시겠어요?","","","direct 뒤에 사람을, to 뒤에 목적지를 넣어요.",""],["2","여행","형용사","직행의/직항의/곧장 가는","비행기를 갈아탈 필요가 없을 때","Is there a direct flight to Seattle?","시애틀로 가는 직항편이 있나요?",""],["3","직장","동사","지시하다/지휘하다","팀에 할 일을 정해 줄 때","She directs a team of designers.","그녀는 디자이너 팀을 지휘해요.",""],["3","취미","동사","연출하다/감독하다","영화를 만들 때","He wants to direct a film.","그는 영화를 연출하고 싶어 해요.",""]]
-2	여행/직장	동사	lead	이끌다/안내하다/인도하다	lid	[["2","여행/직장","동사","이끌다/안내하다/인도하다","길을 안내할 때","Can you lead the way?","앞장서서 안내해 주실 수 있나요?","lid"],["2","여행/일상","동사","이어지다/~로 통하다/연결되다/통하다","도로의 반대쪽 끝이 어디인지 설명할 때","Does this road lead to the station?","이 길로 가면 역이 나오나요?","lid"],["3","사회/직장/건강","동사","초래하다/~로 이어지다/일으키다/가져오다","어떤 행동이 원인이 되어 결과가 나타날 때","Lack of sleep can lead to mistakes.","잠이 부족하면 실수하기 쉬워요.","lid"],["4","기술/자연","명사","납","무거운 금속","Lead is a heavy metal.","납은 무거운 금속이에요.","lɛd"]]
+2	여행/일상	동사	enter	들어가다/입장하다/들어오다	ˈɛntɚ	[["2","여행/일상","동사","들어가다/입장하다/들어오다","건물이나 방","You can enter through this door.","이 문으로 들어가시면 돼요.",""],["2","기술","동사","입력하다/기입하다/써넣다","화면에 정보를 적을 때","Enter your phone number here.","여기에 전화번호를 입력하세요.",""]]
+1	학교	명사	board	칠판/화이트보드	bɔɹd	[["1","학교","명사","칠판/화이트보드","교실 앞면","Write your name on the board.","칠판에 이름을 쓰세요.",""],["2","여행","동사","탑승하다/타다/승선하다","공항 안내 방송","We can board the plane now.","이제 비행기에 탑승할 수 있어요.",""],["2","학교","명사","게시판/공지판/알림판","종이 공지문이 있는 곳","Check the bulletin board after class.","수업이 끝나면 게시판을 확인하세요.",""],["2","일상/음식","명사","판/판자/널빤지/나무판","나무를 넓고 납작하게 자른 조각","I need a wooden board for the shelf.","선반을 만들 나무판이 필요해요.",""],["2","여행","명사","안내판/전광판/운항 안내판/출발 안내판","공항에서 출발 시각을 한눈에 보여 주는 화면","Our flight just appeared on the departure board.","출발 안내판에 우리 항공편이 방금 떴어요.",""],["4","직장","명사","이사회/위원회","회사 의사 결정","The board approved the plan.","이사회가 계획을 승인했어요.",""]]
+2	여행	동사	depart	출발하다/떠나다	dɪˈpɑɹt		Our train departs from platform six.	우리가 탈 열차는 6번 승강장에서 출발해요.
+2	여행/자연	동사	explore	탐험하다/둘러보다/탐사하다/구경하다/탐방하다	ɪkˈsplɔɹ	[["2","여행/자연","동사","탐험하다/둘러보다/탐사하다/구경하다/탐방하다","낯선 지역 방문","Let's explore the old town on foot.","걸어서 구시가지를 둘러봐요.",""],["3","학교","동사","탐구하다/검토하다/모색하다/살펴보다","아이디어 연구","We need to explore other possibilities.","다른 가능성을 더 살펴봐야 해요.",""]]
+2	여행/자연	동사	discover	발견하다/찾아내다	dɪˈskʌvɚ		We discovered a quiet beach near our hotel.	호텔 근처에서 한적한 해변을 발견했어요.
+2	여행	동사	sail	항해하다/운항하다/배를 타고 가다	seɪl		The ferry sails to the island twice a day.	페리는 하루에 두 번 섬으로 운항해요.
+2	여행/자연	동사	search	찾다/수색하다/뒤지다/찾아보다	sɝtʃ	[["2","여행/자연","동사","찾다/수색하다/뒤지다/찾아보다","잃어버린 물건을 두고 주변을 살필 때","We searched for our missing bags.","잃어버린 가방들을 찾으려고 여기저기 살펴봤어요.","","","찾는 대상은 search for 뒤에 놓고, 뒤지는 장소는 search 바로 뒤에 놓아요.","search my bag 내 가방을 뒤지다"],["2","기술/학교","동사","검색하다/조회하다/찾아보다","인터넷에 이름을 입력할 때","You can search the site by topic.","그 사이트에서 주제별로 검색할 수 있어요.",""],["3","기술/사회","명사","검색/수색/탐색","필요한 정보를 찾아보는 과정","The search took less than a minute.","검색에 1분도 안 걸렸어요.",""]]
+2	여행	동사	unpack	짐을 풀다/짐을 꺼내다/포장을 풀다	ənˈpæk		Let's unpack before we go out.	밖에 나가기 전에 짐부터 풀자.
+2	여행	동사	direct	안내하다/길을 알려 주다/길을 안내하다/길을 가르쳐 주다	dɚˈɛkt	[["2","여행","동사","안내하다/길을 알려 주다/길을 안내하다/길을 가르쳐 주다","길을 물어보는 상황","Could you direct me to the nearest bank?","가장 가까운 은행으로 가는 길을 알려 주시겠어요?","","","direct 뒤에 사람을, to 뒤에 목적지를 넣어요.",""],["2","여행","형용사","직행의/직항의/곧장 가는/직항/직행/바로 가는","비행기를 갈아탈 필요가 없을 때","Is there a direct flight to Seattle?","시애틀로 가는 직항편이 있나요?",""],["3","직장","동사","지시하다/지휘하다","팀에 할 일을 정해 줄 때","She directs a team of designers.","그녀는 디자이너 팀을 지휘해요.",""],["3","취미","동사","연출하다/감독하다","영화를 만들 때","He wants to direct a film.","그는 영화를 연출하고 싶어 해요.",""]]
+2	여행/직장	동사	lead	이끌다/안내하다/인도하다/앞장서다	lid	[["2","여행/직장","동사","이끌다/안내하다/인도하다/앞장서다","길을 안내할 때","Can you lead the way?","앞장서서 안내해 주실 수 있나요?","lid"],["2","여행/일상","동사","이어지다/~로 통하다/연결되다/통하다/~로 이어지다","도로의 반대쪽 끝이 어디인지 설명할 때","Does this road lead to the station?","이 길로 가면 역이 나오나요?","lid"],["3","사회/직장/건강","동사","초래하다/~로 이어지다/일으키다/가져오다","어떤 행동이 원인이 되어 결과가 나타날 때","Lack of sleep can lead to mistakes.","잠이 부족하면 실수하기 쉬워요.","lid"],["4","기술/자연","명사","납","무거운 금속","Lead is a heavy metal.","납은 무거운 금속이에요.","lɛd"]]
 1	여행/건강	동사	rest	쉬다/휴식하다	ɹɛst	[["1","여행/건강","동사","쉬다/휴식하다","활동 후 잠깐 멈출 때","Let's rest for ten minutes.","10분간 쉬어요.",""],["1","건강","명사","휴식/쉼","피곤할 때 필요한 것","You look like you need a rest.","좀 쉬어야 할 것 같아 보여요.",""],["1","일상","명사","나머지/남은 부분","일부를 쓰고 난 뒤","I'll eat the rest tomorrow.","나머지는 내일 먹을게요.",""]]
-2	여행/사회	형용사	foreign	외국의/외래의	ˈfɔɹən		You can exchange foreign currency at the international terminal.	국제선 터미널에서 외화를 환전할 수 있어요.
-2	여행/사회	형용사	international	국제적인	ˌɪntɚˈnæʃənəl		You can exchange foreign currency at the international terminal.	국제선 터미널에서 외화를 환전할 수 있어요.
-2	여행/사회	형용사	public	공공의/공립의/공공/공적인	ˈpʌblɪk	[["2","여행/사회","형용사","공공의/공립의/공공/공적인","누구나 이용하는 장소","Is there a public library nearby?","근처에 공공 도서관이 있나요?",""],["2","사회","명사","대중/일반인/시민/일반 대중","일반 관람과 입장","The garden is open to the public.","이 정원은 일반인에게 개방돼 있어요.",""],["3","사회","형용사","공적인/공공의/공적","개인과 사회의 구분","He keeps his public and private lives separate.","그는 공적인 생활과 사생활을 구분해요.",""],["3","사회","형용사","공개된/공개적인/공개의","모두 볼 수 있는 글","Her post is public.","그녀의 게시물은 공개되어 있어요.",""],["3","사회","형용사","대중의/국민의/일반인의/시민의","사회 구성원들이 가진 의견이나 믿음을 설명할 때","The mistake damaged public trust in the bank.","그 실수로 은행에 대한 대중의 신뢰가 떨어졌어요.",""]]
-2	여행/사회	형용사	private	사적인/개인의/개인적인	ˈpɹaɪvət		They had a private meeting at the palace.	그들은 궁전에서 비공개로 회의를 했어요.
-2	여행/자연	형용사	central	중심의/중앙의	ˈsɛntɹəl		Our hotel is in a central location.	우리가 묵는 호텔은 중심가에 있어요.
-2	여행	형용사	nearby	가까운/근처의	ˌnɪɹˈbaɪ		We visited a nearby temple at sunrise.	해 뜰 무렵 근처 사원에 들렀어요.
-2	여행/자연	형용사	round	둥근/동그란/원형의	ɹaʊnd	[["2","여행/자연","형용사","둥근/동그란/원형의","탁자의 모양","We sat at a round table.","우리는 둥근 탁자에 앉았어요.",""],["2","일상","전치사","주위를 돌아/둘레를 돌아/주위로/주위를","한 바퀴 도는 경로","The moon goes round the earth.","달은 지구 주위를 돌아요.",""],["2","취미","명사","라운드/한 판/회전","여러 차례로 나누어 치르는 경기의 한 단계","We won the first round.","우리는 첫 라운드에서 이겼어요.",""],["3","학교","동사","반올림하다/어림하다","지정한 자릿수로 수를 바꿀 때","Round your answer to the nearest whole number.","답을 반올림해 가장 가까운 정수로 나타내세요.",""],["3","직장/일상","명사","한 차례/한 번/일련의 과정","회의나 면접을 여러 번에 나눠 진행할 때의 한 단계","We have another round of interviews next week.","다음 주에 면접을 한 차례 더 봐요.",""]]
-1	여행	부사	straight	곧장/똑바로/바로/직진하여	stɹeɪt	[["1","여행","부사","곧장/똑바로/바로/직진하여","도중에 방향을 바꾸지 않고 이동할 때","Walk straight to the gate.","탑승구까지 곧장 걸어가세요.",""],["2","여행","형용사","똑바른/곧은","길이나 선이 휘지 않은 모양","A straight road leads to the sea.","곧게 뻗은 길이 바다까지 이어져요.",""]]
-2	여행	형용사	broad	폭넓은/넓은	bɹɔd		The museum offers a broad range of tours.	박물관에서는 다양한 투어를 제공해요.	a broad range of는 폭넓고 다양한 종류를 나타내요.
-2	여행/자연	형용사	narrow	좁은	ˈnɛɹoʊ	[["2","여행/자연","형용사","좁은","양쪽 끝 사이의 폭이 작을 때","The sidewalk is too narrow for a stroller.","인도가 유모차가 지나가기엔 너무 좁아요.",""],["3","직장/사회","동사","좁히다/줄이다/좁아지다/줄어들다","두 수치 간의 차이가 작아지는 상황","The gap between the teams has narrowed.","두 팀의 격차가 좁혀졌어요.",""]]
-2	여행	형용사	lost	길을 잃은/잃어버린	lɔst	[["2","여행","형용사","길을 잃은/잃어버린","낯선 곳에서 방향을 찾지 못할 때","I got lost on the way to the station.","역으로 가는 길에 길을 잃었어요.","","","get lost는 길을 잃는 순간을, be lost는 길을 잃은 상태를 나타내요.",""],["2","감정","형용사","막막한/어찌할 바를 모르는/갈피를 못 잡는","무엇부터 해야 할지 모를 때","I felt lost on my first day at work.","첫 출근 날 뭘 해야 할지 막막했어요.",""]]
-2	여행/건강	형용사	daily	매일의/일상적인	ˈdeɪli		There are daily flights to the coast.	해안 지역으로 가는 항공편이 매일 있어요.
+2	여행/사회	형용사	foreign	외국의/외래의/외국	ˈfɔɹən		You can exchange foreign currency at the international terminal.	국제선 터미널에서 외화를 환전할 수 있어요.	foreign currency는 외국 돈이에요. exchange는 여기서 한 나라의 돈을 다른 나라의 돈으로 바꾼다는 뜻이에요.
+2	여행/사회	형용사	international	국제적인/국제의/국제	ˌɪntɚˈnæʃənəl		You can exchange foreign currency at the international terminal.	국제선 터미널에서 외화를 환전할 수 있어요.
+2	여행/사회	형용사	public	공공의/공립의/공공/공적인	ˈpʌblɪk	[["2","여행/사회","형용사","공공의/공립의/공공/공적인","누구나 이용하는 장소","Is there a public library nearby?","근처에 공공 도서관이 있나요?",""],["2","사회","명사","대중/일반인/시민/일반 대중","일반 관람과 입장","The garden is open to the public.","이 정원은 누구나 들어갈 수 있어요.",""],["3","사회","형용사","공적인/공공의/공적","개인과 사회의 구분","He keeps his public and private lives separate.","그는 공적인 생활과 사생활을 구분해요.",""],["3","사회","형용사","공개된/공개적인/공개의","모두 볼 수 있는 글","Her post is public.","그녀의 게시물은 공개되어 있어요.",""],["3","사회","형용사","대중의/국민의/일반인의/시민의","사회 구성원들이 가진 의견이나 믿음을 설명할 때","The mistake damaged public trust in the bank.","그 실수로 은행에 대한 대중의 신뢰가 떨어졌어요.",""]]
+2	여행/사회	형용사	private	사적인/개인의/개인적인/비공개의/비공개인	ˈpɹaɪvət		They had a private meeting at the palace.	그들은 궁전에서 비공개로 회의를 했어요.
+2	여행/자연	형용사	central	중심의/중앙의/가운데의/중심부의	ˈsɛntɹəl		Our hotel is in a central location.	우리가 묵는 호텔은 중심가에 있어요.
+2	여행	형용사	nearby	가까운/근처의/인근의/근처에 있는	ˌnɪɹˈbaɪ		We visited a nearby temple at sunrise.	해 뜰 무렵 근처 사원에 들렀어요.
+2	여행/자연	형용사	round	둥근/동그란/원형의/둥글다/동그랗다	ɹaʊnd	[["2","여행/자연","형용사","둥근/동그란/원형의/둥글다/동그랗다","탁자의 모양","We sat at a round table.","우리는 둥근 탁자에 앉았어요.",""],["2","일상","전치사","주위를 돌아/둘레를 돌아/주위로/주위를/주변을 돌아","한 바퀴 도는 경로","The moon goes round the earth.","달은 지구 주위를 돌아요.",""],["2","취미","명사","라운드/한 판/회전/한 경기/한 차례","여러 차례로 나누어 치르는 경기의 한 단계","We won the first round.","우리는 첫 라운드에서 이겼어요.",""],["3","학교","동사","반올림하다/어림하다","지정한 자릿수로 수를 바꿀 때","Round your answer to the nearest whole number.","답을 반올림해 가장 가까운 정수로 나타내세요.",""],["3","직장/일상","명사","한 차례/한 번/일련의 과정","회의나 면접을 여러 번에 나눠 진행할 때의 한 단계","We have another round of interviews next week.","다음 주에 면접을 한 차례 더 봐요.",""]]
+1	여행	부사	straight	곧장/똑바로/바로/직진하여	stɹeɪt	[["1","여행","부사","곧장/똑바로/바로/직진하여","도중에 방향을 바꾸지 않고 이동할 때","Walk straight to the gate.","탑승구까지 곧장 걸어가세요.",""],["2","여행","형용사","똑바른/곧은/직선의/곧게 뻗은","길이나 선이 휘지 않은 모양","A straight road leads to the sea.","곧게 뻗은 길이 바다까지 이어져요.",""]]
+2	여행	형용사	broad	폭넓은/넓은/광범위한/폭넓다/넓다	bɹɔd		The museum offers a broad range of tours.	박물관에서는 다양한 투어를 제공해요.	a broad range of는 폭넓고 다양한 종류를 나타내요.
+2	여행/자연	형용사	narrow	좁은/좁다	ˈnɛɹoʊ	[["2","여행/자연","형용사","좁은/좁다","양쪽 끝 사이의 폭이 작을 때","The sidewalk is too narrow for a stroller.","유모차가 지나가기엔 인도가 너무 좁아요.",""],["3","직장/사회","동사","좁히다/줄이다/좁아지다/줄어들다","두 수치 간의 차이가 작아지는 상황","The gap between the teams has narrowed.","두 팀의 격차가 좁혀졌어요.",""]]
+2	여행	형용사	lost	길을 잃은/잃어버린/길 잃은	lɔst	[["2","여행","형용사","길을 잃은/잃어버린/길 잃은","낯선 곳에서 방향을 찾지 못할 때","I got lost on the way to the station.","역으로 가는 길에 길을 잃었어요.","","","get lost는 길을 잃는 순간을, be lost는 길을 잃은 상태를 나타내요.",""],["2","감정","형용사","막막한/어찌할 바를 모르는/갈피를 못 잡는/혼란스러운/막막하다","무엇부터 해야 할지 모를 때","I felt lost on my first day at work.","첫 출근 날 뭘 해야 할지 막막했어요.",""]]
+2	여행/건강	형용사	daily	매일의/일상적인/매일 있는/매일 운행하는	ˈdeɪli		There are daily flights to the coast.	해안 지역으로 가는 항공편이 매일 있어요.
 3	여행	명사	destination	목적지	ˌdɛstəˈneɪʃən		Is Seattle your final destination?	최종 목적지가 시애틀인가요?	여러 곳을 거쳐 마지막에 도착하는 곳을 final destination이라고 해요.
 3	여행	명사	accommodation	숙소/숙박	əˌkɑməˈdeɪʃən		Are accommodations included in the price?	숙박비가 요금에 포함돼 있나요?	미국에서 여행 중 묵을 숙소를 말할 때는 accommodations처럼 복수형을 자주 써요.
 3	여행	명사	transportation	교통수단/운송	ˌtɹænspɚˈteɪʃən		What's the best way to get there by public transportation?	대중교통으로 거기 가려면 어떻게 가는 게 제일 좋을까요?
@@ -1104,7 +1104,7 @@
 1	사회	명사	officer	경찰관/경관/경찰	ˈɔfəsɚ	[["1","사회","명사","경찰관/경관/경찰","거리의 치안","I asked a police officer for directions.","경찰관에게 길을 물어봤어요.",""],["3","여행","명사","공무원/직원/담당관/공직자","관공서의 담당자","A customs officer checked my bag.","세관 직원이 제 가방을 확인했어요.",""],["3","사회","명사","장교/군 장교","군대에서","He served as an army officer.","그는 육군 장교로 복무했어요.",""]]
 3	여행	명사	crew	승무원/선원	kɹu		The cabin crew welcomed us aboard.	객실 승무원들이 우리를 반갑게 맞아 줬어요.	cabin crew는 기내에서 승객을 돕는 승무원들을 뜻해요.
 3	여행	명사	runway	활주로	ˈɹʌnˌweɪ		We waited on the runway for ten minutes before takeoff.	이륙 전 활주로에서 10분을 기다렸어요.	명사 takeoff는 붙여 쓰고 동사 take off는 띄어 써요.
-2	여행/자연	명사	cabin	오두막/통나무집/산장/작은 별장	ˈkæbən	[["2","여행/자연","명사","오두막/통나무집/산장/작은 별장","숲이나 산속에서 휴가를 보낼 때 묵는 작은 집","They rented a cabin in the woods.","그들은 숲속에 오두막 한 채를 빌렸어요.",""],["3","여행","명사","객실/기내/선실","비행기 안에서 승무원이 승객을 맞는 공간","The cabin crew welcomed us aboard.","객실 승무원들이 우리를 반갑게 맞아 줬어요.",""]]
+2	여행/자연	명사	cabin	오두막/통나무집/산장/작은 별장	ˈkæbən	[["2","여행/자연","명사","오두막/통나무집/산장/작은 별장","숲이나 산속에서 휴가를 보낼 때 묵는 작은 집","They rented a cabin in the woods.","그들은 숲속에서 오두막 한 채를 빌렸어요.",""],["3","여행","명사","객실/기내/선실","비행기 안에서 승무원이 승객을 맞는 공간","The cabin crew welcomed us aboard.","객실 승무원들이 우리를 반갑게 맞아 줬어요.",""]]
 3	여행	명사	landing	착륙	ˈlændɪŋ		That was a smooth landing.	착륙이 부드러웠네요.	반대로 충격이 컸다면 a rough landing이라고 할 수 있어요.
 3	여행	명사	takeoff	이륙	ˈteɪˌkɔf		We waited on the runway for ten minutes before takeoff.	이륙 전 활주로에서 10분을 기다렸어요.
 3	여행	명사	stopover	도중 체류	ˈstɑˌpoʊvɚ		We have a two-day stopover in Singapore.	우리는 싱가포르에 이틀간 들렀다가 가요.	two-day처럼 기간으로 명사를 꾸밀 때 day에 s를 붙이지 않아요.
@@ -1119,11 +1119,11 @@
 3	여행/사회	명사	district	구역/지역/지구	ˈdɪstɹɪkt		Our hotel is in the theater district.	우리가 묵는 호텔은 극장가에 있어요.	특정 시설이나 가게가 모인 구역을 말할 때 써요.	the shopping district 쇼핑가
 3	여행/자연	명사	border	국경/경계	ˈbɔɹdɚ		We crossed the border by bus.	버스를 타고 국경을 넘었어요.	국경이나 경계를 넘는다는 뜻으로 cross the border를 써요.
 3	여행/자연	명사	harbor	항구/항만	ˈhɑɹbɚ		Fishing boats were coming into the harbor.	어선들이 항구로 들어오고 있었어요.
-2	여행/자연	명사	coast	해안/연안	koʊst		There are daily flights to the coast.	해안 지역으로 가는 항공편이 매일 있어요.
+2	여행/자연	명사	coast	해안/연안/바닷가	koʊst		There are daily flights to the coast.	해안 지역으로 가는 항공편이 매일 있어요.
 3	여행/자연	명사	continent	대륙	ˈkɑntənənt		Which continents have you visited?	어느 대륙에 가 봤어요?
-2	여행/자연/사회	명사	region	지역/지방	ˈɹidʒən		This region is famous for its green valleys.	이 지역은 푸른 계곡으로 유명해요.
-2	여행/자연	명사	valley	계곡/골짜기	ˈvæli		This region is famous for its green valleys.	이 지역은 푸른 계곡으로 유명해요.
-2	여행/자연	명사	cliff	절벽	klɪf		The trail ends at the top of a cliff.	오솔길은 절벽 위에서 끝나요.
+2	여행/자연/사회	명사	region	지역/지방/구역/권역	ˈɹidʒən		This region is famous for its green valleys.	이 지역은 푸른 계곡으로 유명해요.
+2	여행/자연	명사	valley	계곡/골짜기/골	ˈvæli		This region is famous for its green valleys.	이 지역은 푸른 계곡으로 유명해요.
+2	여행/자연	명사	cliff	절벽/낭떠러지	klɪf		The trail ends at the top of a cliff.	오솔길은 절벽 위에서 끝나요.
 2	여행/자연	명사	desert	사막	ˈdɛzɚt		The desert gets cold at night.	사막은 밤이 되면 추워져요.
 3	여행	명사	landmark	명소/랜드마크	ˈlændˌmɑɹk		The clock tower is a local landmark.	시계탑은 이 지역을 대표하는 명소예요.	길을 찾는 기준이 되는 눈에 띄는 건물이나 장소를 가리킬 수 있어요.
 3	여행/자연	명사	scenery	경치/풍경	ˈsinɚi		We slowed down to enjoy the scenery.	우리는 경치를 감상하려고 속도를 줄였어요.	scenery는 경치를 통틀어 말하는 셀 수 없는 명사예요.
@@ -1139,28 +1139,28 @@
 3	여행/일상	명사	host	주인/집주인/주최자/초대한 사람	hoʊst	[["3","여행/일상","명사","주인/집주인/주최자/초대한 사람","집에 손님을 초대했을 때","Our host made us feel at home.","집주인이 편히 지낼 수 있도록 배려해 줬어요.",""],["3","사회/취미","명사","진행자/사회자","방송에서 출연자에게 질문하는 사람","The host introduced the guests.","진행자가 초대 손님을 소개했어요.",""],["3","사회/취미","동사","주최하다/개최하다/열다","행사를 맡아서 진행할 때","Our city will host the festival.","우리 도시에서 축제를 개최할 거예요.",""]]
 3	여행	명사	acquaintance	아는 사람/지인	əˈkweɪntəns		I ran into an old acquaintance at the station.	역에서 예전에 알던 사람을 우연히 만났어요.	친한 친구까지는 아니지만 알고 지내는 사람을 뜻해요.
 2	여행/사회	명사	tradition	전통	tɹəˈdɪʃən		Baking bread together is a family tradition.	함께 빵을 굽는 건 우리 가족의 전통이에요.
-2	여행/사회	명사	custom	관습/풍습	ˈkʌstəm		It's a local custom to leave shoes by the door.	문 옆에 신발을 벗어 두는 게 이 지역의 관습이에요.	관습은 custom, 입국할 때 거치는 세관은 customs라고 해요.
+2	여행/사회	명사	custom	관습/풍습/관례/풍속	ˈkʌstəm		It's a local custom to leave shoes by the door.	문 옆에 신발을 벗어 두는 게 이 지역의 관습이에요.	관습은 custom, 입국할 때 거치는 세관은 customs라고 해요.
 3	여행/직장/기술	명사	equipment	장비/설비	ɪˈkwɪpmənt		Can we rent camping equipment here?	여기서 캠핑 장비를 빌릴 수 있나요?	equipment는 장비를 통틀어 가리켜요. 하나를 셀 때는 a piece of equipment라고 해요.
 3	여행	명사	headquarters	본부	ˈhɛdˌkwɔɹtɚz		The company moved its headquarters to Denver.	그 회사는 본사를 덴버로 옮겼어요.	한 곳의 본부를 가리킬 때도 끝에 s를 붙여요.
 3	여행/자연	명사	fountain	분수	ˈfaʊntən		Let's meet by the fountain in front of the cathedral.	대성당 앞 분수 옆에서 만나요.	by는 바로 옆이라는 위치를 나타낼 수 있어요.
 3	여행	명사	cathedral	대성당	kəˈθidɹəl		Let's meet by the fountain in front of the cathedral.	대성당 앞 분수 옆에서 만나요.
 3	여행/사회	명사	statue	조각상/동상	ˈstæˌtʃu		Who is the statue of?	저 동상은 누구를 본떠 만든 거예요?	누구의 동상인지 말할 때 a statue of 뒤에 인물의 이름을 붙여요.
 3	여행/학교/직장	동사	confirm	확인하다/확정하다	kənˈfɝm		I'd like to confirm my reservation for tonight.	오늘 밤 예약을 확인하고 싶어요.	confirm은 정해진 시간이나 예약이 맞는지 확인할 때 써요.
-2	여행/직장	동사	arrange	준비하다/잡다/마련하다/주선하다	ɚˈeɪndʒ	[["2","여행/직장","동사","준비하다/잡다/마련하다/주선하다","행사를 앞두고","Can you arrange a meeting for Friday?","금요일에 회의를 잡아 줄래요?",""],["2","일상","동사","정리하다/배열하다/배치하다","책장에 책을 놓을 때","I arrange my books by color.","책을 색깔별로 정리해요.",""],["4","직장","동사","마련하다/주선하다/준비하다","방문객을 맞이할 때","We can arrange transportation for guests.","손님들을 위해 교통편을 마련할 수 있어요.",""]]
+2	여행/직장	동사	arrange	준비하다/잡다/마련하다/주선하다/계획하다	ɚˈeɪndʒ	[["2","여행/직장","동사","준비하다/잡다/마련하다/주선하다/계획하다","행사를 앞두고","Can you arrange a meeting for Friday?","금요일에 회의를 잡아 줄래요?",""],["2","일상","동사","정리하다/배열하다/배치하다/늘어놓다","책장에 책을 놓을 때","I arrange my books by color.","책을 색깔별로 정리해요.",""],["4","직장","동사","마련하다/주선하다/준비하다","방문객을 맞이할 때","We can arrange transportation for guests.","손님들을 위해 교통편을 마련할 수 있어요.",""]]
 3	여행	동사	locate	위치를 찾다	ˈloʊˌkeɪt		Could you help me locate my gate?	탑승구가 어디 있는지 찾는 걸 도와주실 수 있나요?	위치를 찾는다는 뜻이에요. 회화에서는 find도 자연스러워요.
-2	사회	명사	transport	교통/운송/수송	ˈtɹænspɔɹt	[["2","사회","명사","교통/운송/수송","물류 수단","Rail transport is common in this region.","이 지역에서는 철도 운송이 일반적이에요.","ˈtɹænspɔɹt"],["3","여행","동사","운송하다/수송하다/나르다","화물 이동","We transport fresh fruit by truck.","트럭으로 신선한 과일을 운송해요.","tɹænˈspɔɹt"]]
+2	사회	명사	transport	교통/운송/수송/교통수단/운반	ˈtɹænspɔɹt	[["2","사회","명사","교통/운송/수송/교통수단/운반","물류 수단","Rail transport is common in this region.","이 지역에서는 철도 운송이 일반적이에요.","ˈtɹænspɔɹt"],["3","여행","동사","운송하다/수송하다/나르다","화물 이동","We transport fresh fruit by truck.","트럭으로 신선한 과일을 운송해요.","tɹænˈspɔɹt"]]
 3	여행	동사	approach	접근하다/다가가다/가까이 가다	əˈpɹoʊtʃ	[["3","여행","동사","접근하다/다가가다/가까이 가다","도착 직전","Please stay seated as we approach the station.","역에 다가가는 동안 앉아 계세요.",""],["3","학교/직장","명사","접근법/접근 방식/방법/방식","문제를 새롭게 풀 때","Let's try a different approach.","다른 접근법을 써 봐요.",""],["4","학교","명사","접근 방식/접근법/방법/방식","초보자 수업을 준비할 때","This approach works well for beginners.","이 접근 방식은 초보자에게 효과적이에요.",""]]
 3	여행	동사	commute	통근하다	kəˈmjut		I live in a suburb and commute to the city by train.	저는 교외에 살고 기차를 타고 도심으로 출근해요.
 3	여행/건강/자연/사회	동사	survive	살아남다/생존하다	sɚˈvaɪv		The old bridge survived the flood.	오래된 다리가 홍수에도 무너지지 않고 버텼어요.	사람뿐 아니라 건물이나 물건이 큰 일을 견뎌 냈을 때도 써요.
 3	여행/자연	동사	escape	탈출하다/벗어나다	ɪˈskeɪp		The dog escaped from the yard.	개가 마당을 빠져나갔어요.	벗어난 장소는 from 뒤에 말해요.
 3	여행/자연	동사	disappear	사라지다	ˌdɪsəˈpɪɹ		The boat disappeared into the fog.	배가 안개 속으로 사라졌어요.
-2	학교/직장	명사	report	보고서	ɹiˈpɔɹt	[["2","학교/직장","명사","보고서","업무 문서","I'll send the report this afternoon.","오늘 오후에 보고서를 보낼게요.",""],["2","여행","동사","신고하다/알리다","물건을 잃어버렸을 때","Where can I report a lost passport?","여권 분실 신고는 어디에서 할 수 있나요?",""],["3","여행/사회","동사","보고하다/알리다/전하다","직장 내 전달","Please report any changes to your manager.","변동 사항은 관리자에게 보고하세요.",""],["3","사회","동사","보도하다/전하다","방송국 뉴스","The station will report the results tonight.","방송국에서 오늘 밤 결과를 보도할 예정이에요.",""]]
+2	학교/직장	명사	report	보고서	ɹiˈpɔɹt	[["2","학교/직장","명사","보고서","업무 문서","I'll send the report this afternoon.","오늘 오후에 보고서를 보낼게요.",""],["2","여행","동사","신고하다/알리다/분실 신고를 하다","물건을 잃어버렸을 때","Where can I report a lost passport?","여권 분실 신고는 어디에서 할 수 있나요?",""],["3","여행/사회","동사","보고하다/알리다/전하다","직장 내 전달","Please report any changes to your manager.","변동 사항은 관리자에게 보고하세요.",""],["3","사회","동사","보도하다/전하다","방송국 뉴스","The station will report the results tonight.","방송국에서 오늘 밤 결과를 보도할 예정이에요.",""]]
 3	여행	동사	request	요청하다/신청하다/요구하다	ɹɪˈkwɛst	[["3","여행","동사","요청하다/신청하다/요구하다","공식적인 부탁","You can request a copy by email.","이메일로 사본을 요청할 수 있어요.",""],["4","직장","명사","요청/신청/요구","접수한 사안","We received your request yesterday.","요청을 어제 접수했어요.",""]]
 3	여행	동사	extend	연장하다/확장하다	ɪkˈstɛnd		Could we extend our stay by one night?	하룻밤 더 묵을 수 있을까요?	늘릴 기간은 by, 새로 정한 마지막 날은 until 뒤에 말해요.
 3	여행	동사	wander	돌아다니다/헤매다	ˈwɑndɚ		We wandered through the narrow streets after dinner.	저녁을 먹고 좁은 골목길을 이리저리 걸었어요.	정해진 목적지 없이 돌아다닐 때 써요.
 3	여행/사회	형용사	domestic	국내의/국내선의/국내	dəˈmɛstɪk	[["3","여행/사회","형용사","국내의/국내선의/국내","한 나라 안에서 이동하는 항공편","Which terminal handles domestic flights?","국내선은 어느 터미널에서 타나요?","","","국내선은 domestic flights, 국제선은 international flights라고 해요.",""],["4","일상/사회","형용사","가정의/가정 내의/집안의","집에서 가족이 생활하는 일과 관련될 때","We share the domestic chores.","우리는 집안일을 나눠서 해요.",""],["4","자연","형용사","가축으로 기르는/사람이 기르는/길들여진","야생 동물과 구분하는 말","A dog is a domestic animal.","개는 사람이 기르는 동물이에요.",""]]
-2	여행/사회	형용사	traditional	전통적인	tɹəˈdɪʃənəl		The festival features traditional dances.	축제에서는 전통 춤을 선보여요.
-2	여행/사회	형용사	historical	역사와 관련된/역사적인	hɪˈstɔɹɪkəl		The tour takes us past several historical monuments.	투어 중에 역사적인 기념물을 여러 곳 지나가요.
+2	여행/사회	형용사	traditional	전통적인/전통의	tɹəˈdɪʃənəl		The festival features traditional dances.	축제에서는 전통 춤을 선보여요.
+2	여행/사회	형용사	historical	역사와 관련된/역사적인/역사의/역사에 관한	hɪˈstɔɹɪkəl		The tour takes us past several historical monuments.	이 관광 코스는 역사적인 기념물 여러 곳을 지나가요.
 3	여행/사회	형용사	ancient	고대의/아주 오래된	ˈeɪntʃənt		We visited the ruins of an ancient city.	우리는 고대 도시의 유적을 방문했어요.
 3	여행	형용사	suitable	적합한	ˈsutəbəl		Is this trail suitable for beginners?	이 산책로는 초보자가 걷기에도 적당한가요?	be suitable for 뒤에 알맞은 대상이나 목적을 이어요.
 3	여행/자연	형용사	unusual	특이한	ənˈjuˌʒuəl		Is it unusual to see snow here in April?	여기는 4월에 눈이 오는 게 드문가요?
@@ -7591,7 +7591,7 @@
 2	여행	부사	overnight	하룻밤 동안/밤새/하룻밤 사이에	ˌoʊvɚˈnaɪt		The temperature dropped by ten degrees overnight.	밤사이에 기온이 10도 내려갔어요.	밤새 일어난 변화나 하룻밤 머무는 상황에 써요.	stay overnight · 하룻밤 묵다
 2	여행	부사	downhill	내리막으로/비탈 아래로	ˌdaʊnˈhɪl		The wheels spin faster as we ride downhill.	우리가 내리막길을 달리면 바퀴가 더 빨리 돌아요.	언덕이나 비탈을 따라 아래로 움직일 때 써요.	go downhill · 내리막길을 가다
 2	여행	명사	brake	브레이크/제동 장치	bɹeɪk	[["2","여행","명사","브레이크/제동 장치","자동차를 멈추기 위해 점검하는 부품","A mechanic will check the brakes.","정비사가 브레이크를 점검할 거예요.",""],["3","여행","동사","브레이크를 밟다/제동을 걸다/브레이크를 걸다","자동차를 몰다가 속도를 줄이는 동작","I had to brake suddenly.","갑자기 브레이크를 밟아야 했어요.",""]]
-2	여행	명사	stroller	유모차	ˈstɹoʊlɚ		The sidewalk is too narrow for a stroller.	인도가 유모차가 지나가기엔 너무 좁아요.	아이를 태우고 밀고 다니는 차를 말해요.	push a stroller · 유모차를 밀다
+2	여행	명사	stroller	유모차	ˈstɹoʊlɚ		The sidewalk is too narrow for a stroller.	유모차가 지나가기엔 인도가 너무 좁아요.	아이를 태우고 밀고 다니는 차를 말해요.	push a stroller · 유모차를 밀다
 2	여행	명사	euro	유로	ˈjʊɹoʊ		Where can I exchange dollars for euros?	어디서 달러를 유로로 환전할 수 있나요?	금액 앞에 기호를 쓰면 €10, 말로 읽으면 ten euros예요.
 2	여행	명사	sailor	선원/뱃사람	ˈseɪlɚ		They built a memorial to the sailors.	사람들은 선원들을 기리는 기념비를 세웠어요.	배에서 일하는 한 사람을 가리켜요.	a crew of six sailors · 선원 여섯 명으로 이뤄진 승무원단
 3	여행	명사	roadwork	도로 공사	ˈɹoʊdˌwɝk		The roadwork held up traffic.	도로 공사 때문에 차가 밀렸어요.	미국에서는 도로 공사 구간을 알리는 표지판에서 road work로도 볼 수 있어요.

@@ -84,10 +84,29 @@ it('A2 distinguishes room capacity from hotel nights and keeps a standalone demo
  expect(read('Someone is charging a phone.').find(l=>l.token==='charging')?.usage).toBeUndefined()
 })
 
-it('A2 replays the original choices for revised senses of key, free, line and offer',()=>{
+it('A2 distinguishes the workplace from the infinitive and explains contextual phrases',()=>{
+ const read=(en:string)=>sentenceReading(word('apple'),en)
+ const commute=read('He rides a motorcycle to work.').links
+ expect(commute.find(l=>l.token==='work')?.item.ko).toBe('직장')
+ expect(commute.some(l=>l.grammar==='부정사')).toBe(false)
+ for(const en of ['They plan to work.','He rides a motorcycle to work on a project.']){
+  expect(read(en).links.find(l=>l.token==='to work')?.grammar,en).toBe('부정사')
+ }
+ expect(read('We left a tip for the excellent service.').links.find(l=>l.token==='left')?.item.ko).toBe('남기다')
+ expect(read('I have a reservation for two under Kim.').links.find(l=>l.token==='under')?.usage?.gloss).toBe('~의 이름으로')
+ for(const [en,short,long] of [
+  ['We set up camp by the river.','set up','마련하다'],
+  ['Please roll up the mat.','roll up','돌돌 말다'],
+  ['This recipe calls for only three ingredients.','calls for','필요로 하다']
+ ])expect(read(en).notes,en).toContainEqual({short,long})
+})
+
+it('A2 replays the original choices for revised word senses',()=>{
  for(const [name,sense,past,now] of [
   ['key','키','자판','글쇠'],['free','자유로운','자유인','자유롭다'],
-  ['line','한 줄','대사','구절'],['offer','제안','특별 판매','입사 제안']
+  ['line','한 줄','대사','구절'],['offer','제안','특별 판매','입사 제안'],
+  ['can','캔','통조림','한 캔'],['smoke','담배를 피우다','담배 피다','담배 피우다'],
+  ['downtown','시내로','시내에서','도심 쪽으로']
  ]){
   const entry=word(name)
   const current=inSense(entry,sense)

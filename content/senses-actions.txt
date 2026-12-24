@@ -42,21 +42,21 @@ sketch|3|취미|동사|스케치하다/대강 그리다/밑그림을 그리다|�
 photograph|2|취미|명사|사진|카메라로 담은 결과물|I found an old photograph of my dad.|아빠의 옛 사진을 찾았어요.
 photograph|2|취미/자연|동사|사진을 찍다/촬영하다|카메라를 사용하는 동작|We photograph wildflowers in April.|우리는 4월에 야생화 사진을 찍어요.
 bike|0|여행|명사|자전거|두 바퀴가 달린 탈것|This is my new bike.|이건 제 새 자전거예요.
-bike|2|여행/건강|동사|자전거를 타다/자전거로 가다|통근 방법|I bike to work twice a week.|일주일에 두 번은 자전거로 출근해요.
-label|2|쇼핑|명사|라벨/표지/상표|제품에 붙은 정보|Read the label before you buy it.|사기 전에 라벨을 읽어 보세요.
-label|2|쇼핑/직장|동사|라벨을 붙이다/표시하다/이름표를 붙이다|포장한 상자를 구분하는 동작|Label each box with a number.|각 상자에 번호표를 붙이세요.
+bike|2|여행/건강|동사|자전거를 타다/자전거로 가다/자전거 타다|통근 방법|I bike to work twice a week.|일주일에 두 번은 자전거로 출근해요.
+label|2|쇼핑|명사|라벨/표지/상표/이름표/꼬리표|제품에 붙은 정보|Read the label before you buy it.|사기 전에 라벨을 읽어 보세요.
+label|2|쇼핑/직장|동사|라벨을 붙이다/표시하다/이름표를 붙이다/라벨 붙이다/라벨을 달다|포장한 상자를 구분하는 동작|Label each box with a number.|각 상자에 번호표를 붙이세요.
 log|3|자연|명사|통나무|잘라 낸 나무토막|We sat on a log by the fire.|우리는 불 옆에 있는 통나무에 앉았어요.
 log|3|기술/직장|동사|기록하다/일지에 적다|작업 시간이나 이동 거리|Please log your hours each day.|매일 일한 시간을 기록해 주세요.
 log|3|기술|명사|일지/기록/로그|시스템에 남은 내역|I checked the error log.|오류 기록을 확인했어요.
-schedule|2|여행/직장|명사|일정/시간표/스케줄|시간을 정리한 표|Is the train on schedule?|기차가 예정대로 운행되나요?
-schedule|2|학교/직장|동사|일정을 잡다/예정하다/일정을 정하다|회의 날짜를 잡는 행동|Could we schedule a meeting for Friday?|금요일로 회의 일정을 잡을 수 있을까요?
+schedule|2|여행/직장|명사|일정/시간표/스케줄/일정표|시간을 정리한 표|Is the train on schedule?|기차가 예정대로 운행되나요?
+schedule|2|학교/직장|동사|일정을 잡다/예정하다/일정을 정하다/일정을 짜다/계획하다|회의 날짜를 잡는 행동|Could we schedule a meeting for Friday?|금요일로 회의 일정을 잡을 수 있을까요?
 import|4|직장|명사|수입/수입품|다른 나라에서 사 온 물건|Coffee is a major import here.|이곳에서 커피는 주요 수입품이에요.|ˈɪmpɔɹt
 import|4|직장|동사|수입하다|해외에서 상품을 들여오는 행동|They import tea from India.|그들은 인도에서 차를 수입해요.|ɪmˈpɔɹt
 import|4|기술|동사|가져오다/불러오다|앱에 외부 자료를 추가할 때|You can import your contact list.|연락처 목록을 가져올 수 있어요.|ɪmˈpɔɹt
 export|4|직장|명사|수출/수출품|외국에 파는 물건|Rice is a major export of this region.|쌀은 이 지역의 주요 수출품이에요.|ˈɛkspɔɹt
 export|4|직장|동사|수출하다|해외로 상품을 파는 행동|We export cars to Canada.|우리는 캐나다에 자동차를 수출해요.|ɪkˈspɔɹt
 export|4|기술|동사|내보내다/파일로 저장하다|다른 프로그램에서 쓸 자료|Export the report as a PDF.|보고서를 PDF 파일로 내보내세요.|ɪkˈspɔɹt
-block|2|여행/사회|명사|구획/블록/구역|도시에서 거리를 셀 때|The library is one block away.|도서관은 한 블록 거리에 있어요.
+block|2|여행/사회|명사|구획/블록/구역/한 구역/거리 구획|도시에서 거리를 셀 때|The library is one block away.|도서관은 한 블록 거리에 있어요.
 block|2|기술/일상|동사|막다/차단하다/가로막다|전화나 접근을 제한하는 행동|Can I block calls from this number?|이 번호에서 오는 전화를 차단할 수 있나요?
 format|3|기술|명사|형식/서식/포맷|파일 종류|What file format do you need?|어떤 파일 형식이 필요한가요?
 format|3|기술|동사|서식을 지정하다/형식을 정하다/포맷하다|텍스트 꾸미기|Here's how to format a table.|표의 서식을 지정하는 방법은 이래요.
@@ -66,8 +66,8 @@ track|3|쇼핑/기술|동사|추적하다/조회하다/위치를 확인하다|�
 track|3|건강/직장|동사|기록하다/꾸준히 살피다/관리하다|운동량과 변화|I track my workouts on my phone.|휴대폰에 운동 기록을 남겨요.
 switch|2|일상|명사|스위치/전원 버튼|불을 켜는 장치|Where's the light switch?|전등 스위치가 어디 있어요?
 switch|2|기술/여행|동사|바꾸다/전환하다/갈아타다|두 가지 중 다른 것을 선택할 때|Can I switch languages here?|여기서 언어를 바꿀 수 있나요?
-enter|2|여행/일상|동사|들어가다/입장하다|건물이나 방|You can enter through this door.|이 문으로 들어가시면 돼요.
-enter|2|기술|동사|입력하다/기입하다|화면에 정보를 적을 때|Enter your phone number here.|여기에 전화번호를 입력하세요.
+enter|2|여행/일상|동사|들어가다/입장하다/들어오다|건물이나 방|You can enter through this door.|이 문으로 들어가시면 돼요.
+enter|2|기술|동사|입력하다/기입하다/써넣다|화면에 정보를 적을 때|Enter your phone number here.|여기에 전화번호를 입력하세요.
 scan|3|학교|동사|훑어보다/빠르게 살피다|글에서 정보를 빨리 찾을 때|Scan the list for your name.|목록을 훑어보고 이름을 찾으세요.
 scan|3|기술|동사|스캔하다/읽어 들이다|휴대폰 카메라나 복합기|Use your camera to scan the code.|카메라로 코드를 스캔하세요.
 enable|3|기술/학교|동사|가능하게 하다/할 수 있게 하다|새로운 능력이나 기회|These tools enable us to work remotely.|이 도구들 덕분에 우리는 원격으로 일할 수 있어요.

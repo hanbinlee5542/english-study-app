@@ -30,7 +30,7 @@ follow|1|일상/여행|동사|따라가다/따르다/뒤따르다|앞서 걷는 
 follow|2|기술|동사|팔로우하다/소식을 받아 보다/구독하다|소셜 미디어에서 새 글을 받을 때|Do you follow this artist online?|온라인에서 이 작가를 팔로우하세요?
 follow|2|학교/직장|동사|따르다/지키다/준수하다|절차나 규칙대로 움직일 때|Please follow the instructions.|안내에 따라 주세요.
 drive|1|여행/일상|동사|운전하다/차를 몰다|자동차를 움직일 때|Can you drive us to the station?|역까지 차로 데려다줄 수 있어요?
-drive|2|여행|명사|드라이브/자동차 여행/차로 가는 길|바닷길로 기분 전환을 나갈 때|Let's go for a drive along the coast.|해안 도로로 드라이브하러 가요.
+drive|2|여행|명사|드라이브/자동차 여행/차로 가는 길/자동차로 나들이/자동차로 가는 길|바닷길로 기분 전환을 나갈 때|Let's go for a drive along the coast.|해안 도로로 드라이브하러 가요.
 drive|3|기술|명사|저장 장치/드라이브|컴퓨터 파일을 담는 기기|Save a copy on an external drive.|외장 드라이브에 사본을 저장하세요.
 drive|4|감정/직장|명사|추진력/의욕/열정|스스로 목표를 향해 나아가는 힘|She has the drive to finish this project.|그녀에겐 이 프로젝트를 끝낼 추진력이 있어요.
 link|2|기술|명사|링크/연결 주소|클릭하면 다른 웹페이지로 이동|Tap the link in the email.|이메일에 있는 링크를 누르세요.
@@ -38,7 +38,7 @@ link|3|사회/학교|명사|연관성/관련성/관계|두 현상 사이에 공�
 link|3|기술/사회|동사|연결하다/관련짓다/연동하다|별도의 두 서비스를 하나로 쓸 때|Link your account to the app.|계정을 앱에 연결하세요.
 feed|1|음식/자연|동사|먹이를 주다/먹이다/밥을 주다|배고픈 반려동물을 돌볼 때|It's my turn to feed the cat.|제가 고양이 밥을 줄 차례예요.
 feed|3|기술|명사|게시물 목록/피드/소식란|소셜 미디어에서 새 소식을 훑어볼 때|That video appeared in my feed.|그 영상이 제 피드에 떴어요.
-view|2|여행/자연|명사|전망/경치/풍경|높은 곳에서 멀리 내다볼 때|The room has a view of the river.|방에서 강이 보여요.
+view|2|여행/자연|명사|전망/경치/풍경/조망|높은 곳에서 멀리 내다볼 때|The room has a view of the river.|방에서 강이 보여요.
 view|3|일상/사회|명사|견해/관점/의견/입장|논의 중 자신의 생각을 밝힐 때|In my view, we need more time.|제 생각에는 시간이 더 필요해요.
 view|3|기술|동사|보다/열람하다/조회하다|웹에서 문서를 열 때|You can view your receipt online.|온라인으로 영수증을 볼 수 있어요.
 pin|2|일상/쇼핑|명사|핀/고정 핀/옷핀|천을 임시로 고정하는 작은 물건|Hold the fabric in place with a pin.|핀으로 천을 고정하세요.
@@ -50,9 +50,9 @@ comment|3|사회|동사|논평하다/의견을 말하다/언급하다|질문을 
 glass|2|일상|명사|유리|창문을 만드는 투명한 재료|The door is made of glass.|문은 유리로 만들어졌어요.
 glass|2|음식/일상|명사|유리잔/잔/컵|물을 담아 마시는 그릇|Could I have a glass of water?|물 한 잔 주시겠어요?
 # 물건, 거래 및 일상 업무
-pack|2|음식/직장|동사|포장하다/싸다/꾸리다|점심이나 작은 물건을 챙겨 담을 때|I pack my lunch every morning.|저는 매일 아침 점심 도시락을 싸요.
-pack|2|여행|동사|짐을 싸다/짐을 꾸리다/챙기다|여행을 위해 가방을 준비할 때|I still need to pack for the trip.|아직 여행 짐을 싸야 해요.
-pack|2|쇼핑|명사|묶음/한 팩/팩|여러 개가 한 포장으로 나올 때|We need a pack of batteries.|건전지 한 묶음이 필요해요.
+pack|2|음식/직장|동사|포장하다/싸다/꾸리다/도시락을 싸다|점심이나 작은 물건을 챙겨 담을 때|I pack my lunch every morning.|저는 매일 아침 점심 도시락을 싸요.
+pack|2|여행|동사|짐을 싸다/짐을 꾸리다/챙기다/짐싸다/짐을 챙기다|여행을 위해 가방을 준비할 때|I still need to pack for the trip.|아직 여행 짐을 싸야 해요.
+pack|2|쇼핑|명사|묶음/한 팩/팩/한 묶음/꾸러미|여러 개가 한 포장으로 나올 때|We need a pack of batteries.|건전지 한 묶음이 필요해요.
 cover|2|건강/자연|동사|덮다/가리다|손으로 눈앞이 안 보이게 할 때|Cover your eyes with your hands.|두 손으로 눈을 가려 봐요.
 cover|2|학교/일상|명사|표지/덮개|책의 맨 앞면|Look at the cover of this book.|이 책 표지를 봐요.
 cover|3|직장/쇼핑|동사|부담하다/보장하다/지불하다/충당하다|누가 비용을 맡는지 물을 때|Does the warranty cover repairs?|보증으로 수리비가 처리되나요?
@@ -84,7 +84,7 @@ return|2|쇼핑|동사|반품하다/돌려주다/반환하다|산 물건이 맞�
 return|3|여행|명사|귀환/복귀/돌아옴|집으로 돌아오는 일|We celebrated his return home.|우리는 그가 집에 돌아온 걸 축하했어요.
 register|2|기술/학교|동사|등록하다/신청하다|행사에 참가할 때|You can register for the workshop online.|워크숍은 온라인으로 신청할 수 있어요.
 register|2|쇼핑|명사|계산대/금전 등록기|매장에서 줄을 서서 결제할 때|Please pay at the register.|계산대에서 결제해 주세요.
-credit|2|쇼핑|명사|신용/외상|나중에 결제하는 방식|We bought the sofa on credit.|우리는 소파를 외상으로 샀어요.
+credit|2|쇼핑|명사|신용/외상/신용 거래/외상 거래|나중에 결제하는 방식|We bought the sofa on credit.|우리는 소파를 외상으로 샀어요.
 credit|3|학교|명사|학점/이수 학점|대학 졸업 요건을 채울 때|I need one more credit to graduate.|졸업하려면 한 학점이 더 필요해요.
 credit|3|직장|명사|공로/인정|누가 성과를 이뤘는지 밝힐 때|She gave her team all the credit.|그녀는 모든 공을 팀에 돌렸어요.
 type|2|기술/직장|동사|타이핑하다/입력하다/타자를 치다|키보드로 문장을 쓸 때|Type your name here.|여기에 이름을 입력하세요.

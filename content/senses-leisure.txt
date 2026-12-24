@@ -17,7 +17,7 @@ travel|1|여행|명사|여행|다른 곳에 다녀오는 활동 자체|Travel is
 travel|1|여행|동사|여행하다/이동하다/다니다|교통수단을 이용해 다른 지역으로 갈 때|We travel by train every summer.|우리는 여름마다 기차로 여행해요.
 travel|3|학교/자연|동사|전달되다/전해지다/퍼지다/이동하다|소리나 빛이 공간을 지나갈 때|Sound travels through the air.|소리는 공기를 통해 전달돼요.
 guide|1|여행|명사|안내원/가이드/안내인|관광객에게 명소를 소개하는 사람|Our tour guide explained the map to us.|관광 안내원이 우리에게 지도를 설명해 줬어요.
-guide|2|학교/여행|명사|안내서/지침서/가이드북|필요한 정보를 정리한 책자|This guide includes a map of the city.|이 안내서에는 도시 지도가 실려 있어요.
+guide|2|학교/여행|명사|안내서/지침서/가이드북/가이드/안내 책자/길잡이|필요한 정보를 정리한 책자|This guide includes a map of the city.|이 안내서에는 도시 지도가 실려 있어요.
 guide|3|여행/학교|동사|안내하다/이끌다/지도하다|어떤 장소로 사람들을 데려갈 때|She guides visitors through the museum.|그녀는 방문객들에게 박물관을 안내해요.
 player|1|취미|명사|선수/경기자|축구처럼 팀으로 하는 스포츠|A football team has eleven players on the field.|미식축구에서는 한 팀에 선수 열한 명씩 경기장에 나와요.
 player|2|취미|명사|연주자|악기를 다루는 사람|Our band needs a guitar player.|우리 밴드에는 기타 연주자가 필요해요.

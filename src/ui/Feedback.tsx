@@ -6,6 +6,7 @@ import {relatedTo} from '../domain/relations'
 import {homophones,matchingHomophone,pronunciationExample} from '../domain/catalog'
 import {exampleRuns} from '../domain/hints'
 import {inSense} from '../domain/senses'
+import {canStudy,materialState} from '../domain/validation'
 import {notation,sentenceReading,tokensOf,wordLinks,type Usage,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
@@ -32,16 +33,16 @@ function ReadingComparison({item}:{item:Item}){
  for(const sense of item.senses??[]){
   if(!sense.ipa||sounds.has(sense.ipa))continue
   const other=inSense(item,sense.ko)
-  if(!pronunciationExample(other))continue
+  if(!canStudy(other)||!pronunciationExample(other))continue
   sounds.add(sense.ipa)
   alternatives.push(other)
  }
  return <div className="reading-compare">
   <div className="spread">
    <p>{item.pos} · /{item.ipa}/</p>
-   <button type="button" className="text-action accent" aria-expanded={open} aria-controls={panel} onClick={()=>setOpen(!open)}>
+   {alternatives.length>1&&<button type="button" className="text-action accent" aria-expanded={open} aria-controls={panel} onClick={()=>setOpen(!open)}>
     발음 비교<ChevronDown size={15} aria-hidden="true"/>
-   </button>
+   </button>}
   </div>
   <div id={panel} hidden={!open}>
    {open&&<div className="reading-pairs" role="group" aria-label="뜻에 따른 발음">
@@ -50,6 +51,7 @@ function ReadingComparison({item}:{item:Item}){
       <strong>{entry.ko} · /{entry.ipa}/</strong>
       <Listen phrase={entry.example!} label={entry.ko+' 예문 듣기'}/>
      </div>
+     {materialState(entry)==='pending'&&<small>검토 중</small>}
      <ExampleText item={entry}/>
     </div>)}
     <small>기기 음성이 뜻에 맞게 읽지 못할 때는 발음 기호를 참고하세요.</small>
@@ -166,7 +168,7 @@ export function Explanation({item,panel,onInspect,position,preferred=0}:{item:It
  const variants=variantsOf(item)
  const grammar=open?grammarFor(item):undefined
  const chunked=!!item.chunks
- const otherSenses=item.senses?.filter(s=>s.ko!==item.ko)??[]
+ const otherSenses=item.senses?.filter(s=>s.ko!==item.ko&&canStudy(inSense(item,s.ko)))??[]
  const chunks=chunked&&<div><strong>끊어 듣기</strong>{item.chunks?.map(([en,ko],i)=><div className="spread chunk" key={i}><span>{en}<small>{ko}</small></span><Listen phrase={en}/></div>)}</div>
  const terms=<>
    {found.length>0&&<DictionaryLinks links={found} lookup={lookup} selected={selected} select={select}/>}
@@ -203,6 +205,7 @@ export function Explanation({item,panel,onInspect,position,preferred=0}:{item:It
     <p><strong>{item.level===1?'함께 인정하는 표기':'이렇게도 말해요'}</strong>{item.alt.join(' · ')}</p>:null}
    {otherSenses.length<3&&otherSenses.map(s=><div key={s.ko} className="other-sense">
       <button type="button" className="text-action accent" aria-label={s.ko+' 뜻 상세 보기'} {...lookup(inSense(item,s.ko))}>{s.pos} · {s.context||s.topic}<ChevronDown size={15} style={{transform:'rotate(-90deg)'}}/></button>
+      {materialState(inSense(item,s.ko))==='pending'&&<small>검토 중</small>}
       <p>{[s.ko,...s.meanings].join(' · ')}{s.ipa!==item.ipa?' /'+s.ipa+'/':''}</p>
       {s.example&&<><div className="row"><ExampleText item={inSense(item,s.ko)}/><Listen phrase={s.example}/></div><p className="sub">{s.exampleKo}</p></>}
     </div>)}
@@ -219,7 +222,7 @@ export function Explanation({item,panel,onInspect,position,preferred=0}:{item:It
      const description=s.pos+' · '+(s.context||s.topic)
      return <button type="button" key={s.ko} aria-label={s.ko+' 뜻 상세 보기'} aria-description={description}
        title={description} {...lookup(inSense(item,s.ko))}>
-      {s.ko}<ChevronRight size={14} aria-hidden="true"/>
+      {s.ko}{materialState(inSense(item,s.ko))==='pending'&&<small>검토 중</small>}<ChevronRight size={14} aria-hidden="true"/>
      </button>
     })}</div>
    </div>}

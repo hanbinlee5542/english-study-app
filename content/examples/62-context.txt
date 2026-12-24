@@ -1,6 +1,6 @@
 overnight|The temperature dropped by ten degrees overnight.|밤사이에 기온이 10도 내려갔어요.|밤새 일어난 변화나 하룻밤 머무는 상황에 써요.|stay overnight · 하룻밤 묵다
 downhill|The wheels spin faster as we ride downhill.|우리가 내리막길을 달리면 바퀴가 더 빨리 돌아요.|언덕이나 비탈을 따라 아래로 움직일 때 써요.|go downhill · 내리막길을 가다
-stroller|The sidewalk is too narrow for a stroller.|인도가 유모차가 지나가기엔 너무 좁아요.|아이를 태우고 밀고 다니는 차를 말해요.|push a stroller · 유모차를 밀다
+stroller|The sidewalk is too narrow for a stroller.|유모차가 지나가기엔 인도가 너무 좁아요.|아이를 태우고 밀고 다니는 차를 말해요.|push a stroller · 유모차를 밀다
 euro:euros|Where can I exchange dollars for euros?|어디서 달러를 유로로 환전할 수 있나요?|금액 앞에 기호를 쓰면 €10, 말로 읽으면 ten euros예요.
 sailor:sailors|They built a memorial to the sailors.|사람들은 선원들을 기리는 기념비를 세웠어요.|배에서 일하는 한 사람을 가리켜요.|a crew of six sailors · 선원 여섯 명으로 이뤄진 승무원단
 roadwork|The roadwork held up traffic.|도로 공사 때문에 차가 밀렸어요.|미국에서는 도로 공사 구간을 알리는 표지판에서 road work로도 볼 수 있어요.

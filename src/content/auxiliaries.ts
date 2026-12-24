@@ -75,6 +75,8 @@ function precedingModal(words:string[],index:number){
 const habitualSubjects=new Set('dad mom mother father sister brother parents friends teacher family kids children aunt uncle grandparents grandma grandpa'.split(' '))
 const prepositions=new Set('access according accustomed addition adjacent allergic approach close closer compared contrary dedicated due equivalent exposure forward key listen listening listened next opposed opposition prior related reply respond response similar solution thanks'.split(' '))
 const travelVerbs=new Set('go goes going went gone get gets got getting walk walks walked walking bike bikes biked biking ride rides rode riding drive drives drove driving run runs ran running commute commutes commuted commuting way back heading head heads headed return returned returns returning travel traveled travelled travelling traveling'.split(' '))
+const vehicles=new Set('motorcycle car taxi bicycle bike bus subway train tram scooter ferry'.split(' '))
+const commuting=new Set('take takes took taking ride rides rode riding drive drives drove driving catch catches caught'.split(' '))
 const places=new Set('work school class bed camp church court practice jail market town college office'.split(' '))
 
 // "to" can introduce an action or a destination. A dictionary verb alone
@@ -86,7 +88,8 @@ function infinitiveEnd(words:string[],i:number){
  const n=afterAdverbs(words,i+1)
  const verb=words[n]
  if(!verb)return
- if(places.has(verb)&&travelVerbs.has(before)&&!['on','with','for','as','through'].includes(words[n+1]))return
+ const commute=vehicles.has(before)&&words.slice(Math.max(0,i-4),i-1).some(w=>commuting.has(w))
+ if(places.has(verb)&&(travelVerbs.has(before)||commute)&&!['on','with','for','as','through'].includes(words[n+1]))return
  if(before==='start'&&verb==='finish'&&words[i-2]==='from')return
  if((verb==='account'&&words[n+1]==='for')||(verb==='sum'&&words[n+1]==='up'))return n+1
  if(base(verb))return n

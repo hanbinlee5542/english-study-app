@@ -32,8 +32,8 @@ suite|3|기술/직장|명사|프로그램 모음/제품군/소프트웨어 패�
 suite|4|취미|명사|모음곡|여러 곡으로 이루어진 음악 작품|The orchestra played a suite from the ballet.|오케스트라가 발레 모음곡을 연주했어요.
 nonstop|2|여행|형용사|직항의/중간에 서지 않는/직행의/무정차의|중간에 다른 공항을 들르지 않는 항공편|Is there a nonstop flight to Seattle?|시애틀로 가는 직항편이 있나요?
 nonstop|2|여행/일상|부사|쉬지 않고/계속해서/멈추지 않고|한 번도 끊기지 않고 이야기가 이어질 때|We talked nonstop for two hours.|우리는 두 시간 동안 쉬지 않고 이야기했어요.
-boil|2|음식|동사|끓이다/가열하다|주전자에 물을 데울 때|Boil some water in the kettle.|주전자에 물을 좀 끓이세요.
-boil|2|음식|동사|끓다/끓어오르다|국물에서 기포가 올라올 때|The water is boiling now.|지금 물이 끓고 있어요.
+boil|2|음식|동사|끓이다/가열하다|주전자의 물이 보글보글해질 때까지 열을 가할 때|Boil some water in the kettle.|주전자에 물을 좀 끓이세요.
+boil|2|음식|동사|끓다/끓어오르다|냄비 속의 물에서 기포가 올라올 때|The water is boiling now.|지금 물이 끓고 있어요.
 boil|2|음식|동사|삶다/물에 익히다|달걀이나 감자를 뜨거운 물에 익힐 때|Boil the potatoes until they are soft.|감자가 부드러워질 때까지 삶으세요.
 pitcher|2|음식|명사|물주전자/손잡이가 달린 물병/피처|여럿이 나눠 마시도록 음료를 담는 용기|Could we get a pitcher of water?|물 한 주전자 주시겠어요?
 pitcher|2|취미|명사|투수/야구 투수|야구에서 타자를 향해 공을 던지는 선수|Our pitcher threw a fastball.|우리 팀 투수가 빠른 공을 던졌어요.

@@ -1,10 +1,10 @@
 temple nearby|We visited a nearby temple at sunrise.|해 뜰 무렵 근처 사원에 들렀어요.
 castle tower|You can see the sea from the castle tower.|성탑에서 바다가 보여요.
-palace private|They had a private meeting at the palace.|그들은 궁전에서 비공개로 회의를 했어요.
+palace private|They had a private meeting at the palace.|그들은 궁전에서 비공개로 회의를 했어요.|여기서 private은 회의 내용을 외부에 공개하지 않는다는 뜻이에요.
 art gallery exhibition|The art gallery has a new exhibition.|미술관에서 새 전시회가 열리고 있어요.|시각 예술은 주로 art, 여러 예술 분야는 the arts로 나타내요.
 festival traditional|The festival features traditional dances.|축제에서는 전통 춤을 선보여요.
-theater|Meet me in front of the movie theater.|영화관 앞에서 만나요.|미국에서는 영화관을 movie theater라고 불러요.
-monument:monuments historical|The tour takes us past several historical monuments.|투어 중에 역사적인 기념물을 여러 곳 지나가요.
+theater|Meet me in front of the movie theater.|영화관 앞에서 만나요.|미국에서는 영화관을 movie theater라고 해요. theater는 무대에서 하는 연극을 뜻하기도 해요.
+monument:monuments historical|The tour takes us past several historical monuments.|이 관광 코스는 역사적인 기념물 여러 곳을 지나가요.|take someone past는 누군가를 데리고 어떤 곳을 지나간다는 말이에요.
 checklist|I made a checklist for the trip.|여행 준비물을 확인할 목록을 만들었어요.
 culture|I learned about the local culture through food.|음식을 통해 그 지역 문화를 배웠어요.
 foreigner|I was the only foreigner in the group.|그 모임에서 외국인은 저뿐이었어요.
@@ -14,7 +14,7 @@ baggage customs|We picked up our baggage before going through customs.|우리는
 fare|Does the bus fare include a transfer?|버스 요금에 환승도 포함되나요?|버스나 기차, 택시 등을 타는 데 드는 요금이에요.|a one-way fare 편도 요금
 discover:discovered|We discovered a quiet beach near our hotel.|호텔 근처에서 한적한 해변을 발견했어요.
 unpack|Let's unpack before we go out.|밖에 나가기 전에 짐부터 풀자.
-foreign international|You can exchange foreign currency at the international terminal.|국제선 터미널에서 외화를 환전할 수 있어요.
+foreign international|You can exchange foreign currency at the international terminal.|국제선 터미널에서 외화를 환전할 수 있어요.|foreign currency는 외국 돈이에요. exchange는 여기서 한 나라의 돈을 다른 나라의 돈으로 바꾼다는 뜻이에요.
 central|Our hotel is in a central location.|우리가 묵는 호텔은 중심가에 있어요.
 broad|The museum offers a broad range of tours.|박물관에서는 다양한 투어를 제공해요.|a broad range of는 폭넓고 다양한 종류를 나타내요.
 daily coast|There are daily flights to the coast.|해안 지역으로 가는 항공편이 매일 있어요.

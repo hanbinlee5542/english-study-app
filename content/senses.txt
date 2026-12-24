@@ -11,7 +11,7 @@ light|1|일상|명사|빛/불빛/조명|어두운 방|Light came through the win
 light|2|여행/일상|형용사|가벼운/가볍다|가방 무게|My backpack is light today.|오늘은 배낭이 가벼워요.
 light|3|일상|동사|불을 붙이다/켜다|생일 케이크|Let's light the candles.|초에 불을 붙여요.
 can|0|일상|조동사|할 수 있다/할 줄 알다|능력|I can swim.|저는 수영할 줄 알아요.
-can|2|음식|명사|캔/통조림/깡통|음료 포장|He opened a can of soda.|그가 탄산음료 캔을 땄어요.
+can|2|음식|명사|캔/깡통/한 캔|음료 포장|He opened a can of soda.|그가 탄산음료 캔을 땄어요.
 letter|1|일상|명사|편지/서신|우체국에서|I sent my aunt a letter.|이모에게 편지를 보냈어요.
 letter|1|학교|명사|글자/문자/알파벳 글자|영어 알파벳|What is the first letter of your name?|이름의 첫 글자가 뭐예요?
 date|1|일상/직장|명사|날짜/일자|달력에서|What's the date today?|오늘이 며칠이죠?
@@ -34,7 +34,7 @@ present|3|사회|형용사|현재의/현행의|지금 상황|The present system 
 present|3|학교/직장|동사|발표하다/제시하다|회의 중|I'll present our findings tomorrow.|내일 저희의 조사 결과를 발표할게요.|pɹɪˈzɛnt
 resume|2|직장|명사|이력서|입사 지원|I sent my resume yesterday.|어제 이력서를 보냈어요.|ˈɹɛzəˌmeɪ
 resume|4|직장/학교|동사|재개하다/다시 시작하다|휴식이 끝난 뒤|We'll resume the meeting after lunch.|점심 식사 후에 회의를 재개할게요.|ɹɪˈzum
-lead|2|여행/직장|동사|이끌다/안내하다/인도하다|길을 안내할 때|Can you lead the way?|앞장서서 안내해 주실 수 있나요?|lid
+lead|2|여행/직장|동사|이끌다/안내하다/인도하다/앞장서다|길을 안내할 때|Can you lead the way?|앞장서서 안내해 주실 수 있나요?|lid
 lead|4|기술/자연|명사|납|무거운 금속|Lead is a heavy metal.|납은 무거운 금속이에요.|lɛd
 tear|2|건강/감정|명사|눈물|눈가에서|A tear rolled down her cheek.|눈물 한 방울이 그녀의 볼을 타고 흘렀어요.|tɪɹ
 tear|3|일상|동사|찢다/찢어지다|종이를 다룰 때|Don't tear the paper.|종이를 찢지 마세요.|tɛɹ
@@ -117,7 +117,7 @@ save|2|기술/직장|동사|저장하다/저장해 두다|컴퓨터와 파일|Sa
 save|2|일상/쇼핑|동사|절약하다/아끼다/줄이다|쓰는 양을 줄일 때|This shortcut will save us time.|이 지름길로 가면 시간을 아낄 수 있어요.
 tie|1|쇼핑|명사|넥타이|정장 차림|He wore a blue tie.|그는 파란색 넥타이를 맸어요.
 tie|2|일상|동사|묶다/매다|신발 끈|Can you tie your shoes?|신발 끈을 묶을 수 있어요?
-delay|2|여행|명사|지연/연기|기차 운행|There was a short delay.|잠시 지연됐어요.
+delay|2|여행|명사|지연/연기/늦어짐|기차 운행|There was a short delay.|잠시 지연됐어요.
 delay|3|직장/여행|동사|미루다/지연시키다/연기하다|출발 시간|We had to delay our departure.|우리는 출발을 미뤄야 했어요.
 contract|3|직장|명사|계약/계약서|서명|I haven't signed the contract yet.|아직 계약서에 서명하지 않았어요.|ˈkɑntrækt
 contract|4|자연|동사|수축하다/줄어들다|온도에 따른 부피 변화|Most metals contract as they cool.|대부분의 금속은 식으면서 수축해요.|kənˈtrækt
@@ -292,32 +292,32 @@ near|1|일상|전치사|근처에/가까이에/근처/가까이|기준 장소|I 
 near|1|일상|부사|가까이/가까이로|거리를 말할 때|Please don't stand too near.|너무 가까이 서지 마세요.
 near|2|일상|형용사|가까운/머지않은|앞으로의 시간|Let's meet again in the near future.|가까운 시일 내에 다시 만나요.
 water|0|음식/건강/자연|명사|물|갈증을 느낄 때|I'd like a glass of water.|물 한 잔 주세요.
-water|2|자연|동사|물을 주다/물 주다/물을 뿌리다|화초 관리|Can you water the plants?|화분에 물을 줄래요?
+water|2|자연|동사|물을 주다/물 주다/물을 뿌리다|화초 관리|Can you water the plants?|식물에 물을 좀 줄래요?
 egg|0|음식|명사|달걀/계란|아침 식사|Would you like a boiled egg?|삶은 달걀 하나 드실래요?
 egg|1|자연|명사|알/새알|둥지 속의 생명|There is an egg in the nest.|둥지에 알이 하나 있어요.
 fish|0|음식/자연|명사|물고기/어류|물속 동물|I saw a tiny fish in the river.|강에서 아주 작은 물고기를 봤어요.
-fish|2|자연|동사|낚시하다/낚시를 하다/물고기를 잡다|강에서 즐기는 취미|We fish here every summer.|우리는 여름마다 여기서 낚시를 해요.
+fish|2|자연|동사|낚시하다/낚시를 하다/물고기를 잡다/고기를 잡다|강에서 즐기는 취미|We fish here every summer.|우리는 여름마다 여기서 낚시를 해요.
 orange|0|음식|명사|오렌지/오렌지 열매|과일 한 개|I peeled an orange.|오렌지 한 개를 깠어요.
 orange|1|자연|형용사|주황색의/주황색/오렌지색의/오렌지색|색을 묘사할 때|He wore an orange jacket.|그는 주황색 재킷을 입었어요.
 cut|0|음식|동사|자르다/썰다/베다|칼로 요리할 때|Cut the apple in half.|사과를 반으로 자르세요.
 cut|3|건강|명사|베인 상처/베인 자국/상처|손을 다쳤을 때|There's a small cut on my finger.|손가락에 살짝 베인 상처가 있어요.
 taste|2|음식|명사|맛/풍미|혀로 느끼는 것|I love the taste of fresh bread.|갓 구운 빵의 맛이 정말 좋아요.
-taste|2|건강|동사|맛보다/맛을 보다/시식하다|간을 확인할 때|Taste the soup before you add salt.|소금을 넣기 전에 국물 맛을 보세요.
+taste|2|음식/건강|동사|맛보다/맛을 보다/시식하다/맛을 확인하다|간을 확인할 때|Taste the soup before you add salt.|소금을 넣기 전에 국물 맛을 보세요.
 smell|2|음식|명사|냄새/향/향기|갓 구운 쿠키 앞에서|I love the smell of fresh cookies.|갓 구운 쿠키 냄새를 좋아해요.
-smell|2|건강|동사|냄새를 맡다/냄새 맡다/향을 맡다|코로 확인할 때|Can you smell the flowers?|꽃향기가 느껴지나요?
+smell|2|건강|동사|냄새를 맡다/냄새 맡다/향을 맡다/향기 맡다|코로 확인할 때|Can you smell the flowers?|꽃향기가 느껴지나요?
 pot|2|음식|명사|냄비|주방 기구|Bring a pot of water to a boil.|냄비에 물을 담아 끓이세요.
 pot|2|자연|명사|화분|식물을 심을 때|This plant needs a bigger pot.|이 식물에는 더 큰 화분이 필요해요.
-pair|2|음식|명사|한 쌍/한 켤레/켤레/쌍|양쪽이 있는 물건|I bought a pair of socks.|양말을 한 켤레 샀어요.
-pair|2|학교|명사|쌍/짝/한 쌍/두 사람/두 명씩 짝지은 조|둘이서 하는 활동|Each pair gets one card.|각 조에 카드가 한 장씩 돌아가요.
+pair|2|쇼핑/일상|명사|한 쌍/한 켤레/켤레/쌍|양쪽이 있는 물건|I bought a pair of socks.|양말을 한 켤레 샀어요.
+pair|2|학교|명사|쌍/짝/한 쌍/두 사람/두 명씩 짝지은 조/두 명/한 조|둘이서 하는 활동|Each pair gets one card.|각 조에 카드가 한 장씩 돌아가요.
 lamb|2|음식|명사|양고기/어린 양고기|식당 메뉴|We ordered roast lamb.|우리는 양고기 구이를 주문했어요.
 lamb|2|자연|명사|새끼 양/어린 양|목장의 어린 동물|The lamb followed its mother.|새끼 양이 어미를 따라갔어요.
-serve|2|음식|동사|제공하다/차려 주다/내다/대접하다|음식을 내올 때|What time do you serve breakfast?|아침 식사는 몇 시에 제공하세요?
+serve|2|음식|동사|제공하다/차려 주다/내다/대접하다/내놓다/음식을 내다|음식을 내올 때|What time do you serve breakfast?|아침 식사는 몇 시에 제공하세요?
 serve|3|사회|동사|봉사하다/기여하다/섬기다|공동체를 위한 활동|I want to serve my community.|제가 사는 지역 사회를 위해 봉사하고 싶어요.
 smoke|2|음식|동사|훈제하다/훈연하다|음식 조리법|They smoke the fish over wood chips.|나무 조각을 태운 연기로 생선을 훈제해요.
 smoke|2|자연|명사|연기|공기 중에 보이는 것|Smoke rose from the chimney.|굴뚝에서 연기가 피어올랐어요.
-heat|2|음식|동사|데우다/가열하다/뜨겁게 하다|요리 준비|Heat the oil in a pan.|팬에 기름을 데우세요.
+heat|2|음식|동사|데우다/가열하다/뜨겁게 하다/달구다|요리 준비|Heat the oil in a pan.|팬에 기름을 두르고 데우세요.
 heat|2|자연|명사|더위/열기/열|여름 날씨|We stayed inside to escape the heat.|더위를 피하려고 실내에 있었어요.
-produce|2|직장/자연|동사|생산하다/만들다/제조하다|공장의 제품|These machines produce paper.|이 기계들은 종이를 생산해요.|pɹəˈdus
+produce|2|직장/자연|동사|생산하다/만들다/제조하다/생산해 내다|공장의 제품|These machines produce paper.|이 기계로 종이를 만들어요.|pɹəˈdus
 produce|3|음식|명사|농산물/청과물/신선 농산물|시장 신선 식품 코너|The market sells local produce.|그 시장에서는 지역 농산물을 팔아요.|ˈpɹoʊdus
 season|1|자연|명사|계절/철|일 년의 구분|Which season do you like best?|어느 계절을 제일 좋아하세요?
 season|3|음식|동사|양념하다/간을 하다/간하다|음식에 풍미를 더할 때|Season the vegetables with salt and pepper.|채소에 소금과 후추로 간을 하세요.
@@ -326,8 +326,8 @@ plain|3|자연|명사|평야/평지|지리와 지형|A river runs across the pla
 fish|1|음식|명사|생선/물고기|식사 메뉴|We're having fish for dinner.|오늘 저녁은 생선 요리예요.
 orange|1|일상|명사|주황색/오렌지색/주황|색깔 고르기|My favorite color is orange.|제가 제일 좋아하는 색은 주황색이에요.
 taste|3|취미/감정|명사|취향/기호/안목|음악 선호|We have the same taste in music.|우리 둘은 음악 취향이 같아요.
-smell|2|음식|동사|냄새가 나다/향이 나다|요리를 평가할 때|These rolls smell wonderful.|이 빵들에서 아주 좋은 냄새가 나요.
-smoke|2|건강/사회|동사|담배를 피우다/흡연하다/담배 피다|금연 공간|You can't smoke inside.|실내에서는 담배를 피우면 안 돼요.
+smell|2|음식|동사|냄새가 나다/향이 나다/냄새나다|요리를 평가할 때|These rolls smell wonderful.|이 롤빵에서 맛있는 냄새가 나요.
+smoke|2|건강/사회|동사|담배를 피우다/흡연하다/담배 피우다|금연 공간|You can't smoke inside.|실내에서는 담배를 피우면 안 돼요.
 plain|3|일상|형용사|평범한/수수한/소박한|화려하지 않은 옷|She wore a plain black dress.|그녀는 수수한 검은색 원피스를 입었어요.
 plain|3|학교|형용사|분명한/명백한/쉬운|쉽게 이해되는 설명|Please explain it in plain English.|쉬운 영어로 설명해 주세요.
 artificial|3|음식|형용사|인공적인/인공의/합성의|제품의 성분|This drink contains no artificial colors.|이 음료에는 인공 색소가 없어요.
@@ -341,18 +341,18 @@ check|2|쇼핑/직장|명사|수표/은행 수표|은행에서 쓰는 지급 수
 check|3|건강|동사|검사하다/점검하다/확인하다|기기 정비|A mechanic will check the brakes.|정비사가 브레이크를 검사할 거예요.
 deal|2|쇼핑|명사|거래/합의/계약|협상을 마쳤을 때|We finally made a deal.|마침내 거래가 성사됐어요.
 deal|3|감정|동사|다루다/대처하다/처리하다|문제 해결|How do you deal with stress?|스트레스에 어떻게 대처하세요?
-style|2|쇼핑|명사|스타일/옷차림/멋|개인의 패션|I like your style.|네 스타일이 마음에 들어.
+style|2|쇼핑|명사|스타일/옷차림/멋/옷 입는 방식|개인의 패션|I like your style.|네 스타일이 마음에 들어.
 style|3|취미|명사|양식/스타일/방식|건축물의 특징|This house was built in a traditional style.|이 집은 전통 양식으로 지어졌어요.
 design|2|쇼핑/취미/학교/기술|명사|디자인/설계/모양|제품의 외관|This chair has a simple design.|이 의자는 디자인이 단순해요.
 design|3|기술|동사|설계하다/디자인하다/고안하다|건축가의 일|Who will design the new library?|새 도서관은 누가 설계할까요?
-exchange|2|쇼핑|동사|교환하다/바꾸다|다른 크기와 바꿀 때|Can I exchange this for a smaller size?|이거 더 작은 사이즈로 교환할 수 있나요?
+exchange|2|쇼핑|동사|교환하다/바꾸다/교환을 하다|다른 크기와 바꿀 때|Can I exchange this for a smaller size?|이거 더 작은 사이즈로 교환할 수 있나요?
 exchange|3|직장|명사|환전/교환|외국 돈과 환율|Where is the currency exchange?|환전소가 어디에 있나요?
-fit|2|쇼핑|동사|맞다/잘 맞다/크기가 맞다|옷의 크기|These shoes fit me well.|이 신발은 제 발에 잘 맞아요.
-fit|2|건강|형용사|건강한/몸 상태가 좋은/건강하다/튼튼한|몸 상태와 운동|She swims to stay fit.|그녀는 건강을 유지하려고 수영해요.
-rent|2|쇼핑|동사|빌리다/대여하다/임차하다|여행지에서 차량 이용|Can we rent a car here?|여기서 차를 빌릴 수 있나요?
-rent|2|직장/사회|명사|임대료/집세/월세/임차료|매달 내는 주거비|The rent is due tomorrow.|내일이 집세 내는 날이에요.
-lovely|2|쇼핑/감정|형용사|사랑스러운/예쁜/아름다운|미소를 칭찬할 때|He has a lovely smile.|그는 미소가 사랑스러워요.
-lovely|2|자연|형용사|아름다운/멋진/예쁜/사랑스러운|자연 풍경|What a lovely view!|정말 아름다운 풍경이네요!
+fit|2|쇼핑|동사|맞다/잘 맞다/크기가 맞다/사이즈가 맞다|옷의 크기|These shoes fit me well.|이 신발은 제 발에 잘 맞아요.
+fit|2|건강|형용사|건강한/몸 상태가 좋은/건강하다/튼튼한/몸 상태가 좋다|몸 상태와 운동|She swims to stay fit.|그녀는 건강을 유지하려고 수영해요.
+rent|2|여행/쇼핑|동사|빌리다/대여하다/임차하다/빌려 쓰다|여행지에서 차량 이용|Can we rent a car here?|여기서 차를 빌릴 수 있나요?
+rent|2|일상/직장/사회|명사|임대료/집세/월세/임차료|매달 내는 주거비|The rent is due tomorrow.|내일이 집세 내는 날이에요.
+lovely|2|쇼핑/감정|형용사|사랑스러운/예쁜/아름다운/사랑스럽다/예쁘다|미소를 칭찬할 때|He has a lovely smile.|그는 미소가 사랑스러워요.
+lovely|2|자연|형용사|아름다운/멋진/예쁜/사랑스러운/아름답다/멋지다|자연 풍경|What a lovely view!|정말 아름다운 풍경이네요!
 purchase|3|쇼핑|명사|구매/구입/매입|영수증의 내역|Keep the receipt as proof of purchase.|구매 증빙으로 영수증을 보관하세요.
 purchase|4|직장|동사|구매하다/구입하다/사다/매입하다|온라인 예매|You can purchase tickets online.|온라인으로 표를 구매할 수 있어요.
 charge|3|쇼핑|명사|요금/청구액/비용/수수료|호텔 조식 결제|Is there an extra charge for breakfast?|아침 식사에 추가 요금이 있나요?
@@ -370,7 +370,7 @@ wool|3|자연|명사|양털/양모|동물의 털|The farmer shears wool from the
 option|3|쇼핑/직장|명사|선택권/선택지/대안/선택 사항|가능한 여러 가지 방법|We still have one more option.|아직 선택지가 하나 더 있어요.
 option|3|기술|명사|옵션/선택 사항/선택지|제품의 추가 기능|A larger battery is an option.|더 큰 배터리는 선택할 수 있는 옵션이에요.
 option|4|기술|명사|선택 항목/선택지/옵션/항목|설정 화면|Select the first option on the menu.|메뉴에서 첫 번째 항목을 선택하세요.
-review|2|학교|동사|복습하다/다시 공부하다|시험을 준비할 때|Let's review yesterday's lesson.|어제 배운 내용을 복습해요.
+review|2|학교|동사|복습하다/다시 공부하다/다시 살펴보다|시험을 준비할 때|Let's review yesterday's lesson.|어제 배운 내용을 복습해요.
 review|3|쇼핑|명사|후기/리뷰/사용 후기/평가|상품 사용 경험|I wrote a review of the headphones.|헤드폰 사용 후기를 썼어요.
 match|2|취미|명사|경기/시합/대결|스포츠 관람|Did you watch the tennis match?|테니스 경기 봤어요?
 match|3|쇼핑|동사|어울리다/잘 맞다/조화를 이루다|색깔을 맞출 때|Does this tie match my shirt?|이 넥타이가 제 셔츠와 어울리나요?
@@ -378,12 +378,12 @@ supply|3|자연|동사|공급하다/제공하다/대다|물품을 제공할 때|
 supply|4|쇼핑/직장|명사|공급/공급량|수요와의 관계|Demand has grown faster than supply.|수요가 공급보다 더 빠르게 늘었어요.
 check|2|음식/여행|명사|계산서/청구서|미국 식당에서 식사를 마친 뒤|Could we get the check, please?|계산서 좀 주시겠어요?
 check|2|직장|명사|확인/점검/검사|업무 마무리|Let's do one final check.|마지막으로 한 번 점검해 봐요.
-exchange|2|여행|동사|환전하다/돈을 바꾸다/교환하다|해외여행 준비|Where can I exchange dollars for euros?|어디서 달러를 유로로 환전할 수 있나요?
+exchange|2|여행|동사|환전하다/돈을 바꾸다/교환하다/화폐를 바꾸다|해외여행 준비|Where can I exchange dollars for euros?|어디서 달러를 유로로 환전할 수 있나요?
 rent|3|일상|동사|임대하다/빌려주다/세놓다|남는 방을 세 놓을 때|They rent out a spare room.|그들은 남는 방을 세놓아요.
 charge|3|기술|동사|충전하다/충전시키다/충전되다|배터리 잔량이 적을 때|I need to charge my phone.|휴대폰을 충전해야 해요.
 review|3|직장|동사|검토하다/살펴보다/확인하다|계약서에 서명하기 전|Could you review the agreement?|합의서를 검토해 주시겠어요?
 review|3|직장|명사|검토/검토 과정/심사|처리 중인 서류|Your application is under review.|신청서를 검토하고 있어요.
-match|2|기술|동사|일치하다/같다/맞다|입력값 비교|The two numbers don't match.|두 숫자가 일치하지 않아요.
+match|2|기술|동사|일치하다/같다/맞다/일치되다/서로 맞다|입력값 비교|The two numbers don't match.|두 숫자가 일치하지 않아요.
 distribute|4|쇼핑|동사|유통하다/공급하다/분배하다|물류 회사의 일|They distribute books across the country.|그 회사는 전국에 책을 유통해요.
 distribute|4|직장|동사|배포하다/배부하다/나눠주다/분배하다|수업 자료 전달|Please distribute the worksheets to the class.|학생들에게 학습지를 나눠 주세요.
 withdraw|4|쇼핑|동사|인출하다/출금하다/찾다|자동 입출금기|I'd like to withdraw fifty dollars.|50달러를 인출하고 싶어요.
@@ -394,34 +394,34 @@ train|0|여행|명사|기차/열차|철도 여행|The train leaves at noon.|기�
 train|3|취미|동사|훈련하다/연습하다|경기를 준비할 때|We train twice a week.|우리는 일주일에 두 번 훈련해요.
 train|3|학교|동사|훈련시키다/교육하다/가르치다|새 직원 교육|You'll train our new staff.|새 직원들을 교육하게 될 거예요.
 pool|1|여행/취미|명사|수영장|물놀이 시설|The pool closes at six.|수영장은 6시에 문을 닫아요.
-pool|2|자연|명사|웅덩이/고인 물/물웅덩이|물이 샌 흔적|There was a pool of water under the sink.|싱크대 아래에 물이 웅덩이처럼 고여 있었어요.
+pool|2|자연|명사|웅덩이/고인 물/물웅덩이|물이 샌 흔적|There was a pool of water under the sink.|싱크대 아래에 물이 흥건히 고여 있었어요.
 sign|1|여행/학교|명사|표지판/표지/도로 표지판|도로 안내|Turn left at the stop sign.|정지 표지판에서 왼쪽으로 도세요.
-sign|2|직장|동사|서명하다/사인하다|서류 작성|Please sign your name here.|여기에 서명해 주세요.
+sign|2|직장|동사|서명하다/사인하다/서명을 하다|서류 작성|Please sign your name here.|여기에 서명해 주세요.
 sign|3|사회|명사|표지/징후/신호/조짐|변화의 단서|The first flowers are a sign of spring.|처음 핀 꽃은 봄이 왔다는 신호예요.
 engine|2|여행|명사|엔진/기관/발동기|자동차 점검|The engine won't start.|엔진에 시동이 안 걸려요.
-engine|2|기술|명사|동력 장치/엔진/기관|기계를 움직이는 부분|The boat has a small electric engine.|그 배에는 작은 전기 동력 장치가 있어요.
-camp|2|여행|명사|캠프/야영지/야영|야외에서 묵는 곳|We set up camp by the river.|우리는 강가에 야영지를 마련했어요.
-camp|2|자연|동사|야영하다/캠핑하다/캠프를 하다|야외 활동|We camp near the lake every June.|우리는 6월마다 호수 근처에서 캠핑해요.
-lift|2|여행|명사|승강기/리프트|스키장에서 정상으로 이동|Take the lift to the top.|리프트를 타고 정상으로 올라가세요.
-lift|2|건강|동사|들어 올리다/들다/올리다|무거운 상자 옮기기|Can you lift this box?|이 상자를 들어 올릴 수 있나요?
+engine|2|기술|명사|동력 장치/엔진/기관|기계를 움직이는 부분|The boat has a small electric engine.|그 배에는 작은 전기 모터가 달려 있어요.
+camp|2|여행|명사|캠프/야영지/야영/캠핑장|야외에서 묵는 곳|We set up camp by the river.|우리는 강가에 야영지를 마련했어요.
+camp|2|자연|동사|야영하다/캠핑하다/캠프를 하다/야영을 하다/캠핑을 하다|야외 활동|We camp near the lake every June.|우리는 6월마다 호수 근처에서 캠핑해요.
+lift|2|여행|명사|승강기/리프트/스키 리프트|스키장에서 정상으로 이동|Take the lift to the top.|리프트를 타고 정상으로 올라가세요.
+lift|2|건강|동사|들어 올리다/들다/올리다/치켜들다|무거운 상자 옮기기|Can you lift this box?|이 상자를 들어 올릴 수 있나요?
 land|2|여행|동사|착륙하다/내리다|항공편 도착|Our plane will land soon.|우리가 탄 비행기가 곧 착륙해요.
 land|2|자연|명사|땅/육지/육상/대지|항해 도중 보이는 것|We could see land in the distance.|멀리 육지가 보였어요.
 board|1|학교|명사|칠판/화이트보드|교실 앞면|Write your name on the board.|칠판에 이름을 쓰세요.
 board|2|여행|동사|탑승하다/타다/승선하다|공항 안내 방송|We can board the plane now.|이제 비행기에 탑승할 수 있어요.
 board|4|직장|명사|이사회/위원회|회사 의사 결정|The board approved the plan.|이사회가 계획을 승인했어요.
 withdraw|4|직장|동사|철회하다/취소하다/거두다|지원서를 제출한 뒤|I'd like to withdraw my application.|신청을 철회하고 싶어요.
-sign|2|학교|명사|기호/부호|산수에서 쓰는 표시|Write a plus sign between the numbers.|두 수 사이에 더하기 기호를 쓰세요.
-lift|2|여행|명사|태워 주기/차로 데려다주기|도착지까지 차로 이동|Could you give me a lift to the station?|역까지 태워 주시겠어요?
-board|2|학교|명사|게시판/공지판|종이 공지문이 있는 곳|Check the bulletin board after class.|수업이 끝나면 게시판을 확인하세요.
-explore|2|여행/자연|동사|탐험하다/둘러보다/탐사하다/구경하다|낯선 지역 방문|Let's explore the old town on foot.|걸어서 구시가지를 둘러봐요.
+sign|2|학교|명사|기호/부호/표시|두 수를 더하는 식을 적을 때|Write a plus sign between the numbers.|두 수 사이에 더하기 기호를 쓰세요.
+lift|2|여행|명사|태워 주기/차로 데려다주기/태워다 주기/차편/차로 태워 주기|도착지까지 차로 이동|Could you give me a lift to the station?|역까지 태워 주시겠어요?
+board|2|학교|명사|게시판/공지판/알림판|종이 공지문이 있는 곳|Check the bulletin board after class.|수업이 끝나면 게시판을 확인하세요.
+explore|2|여행/자연|동사|탐험하다/둘러보다/탐사하다/구경하다/탐방하다|낯선 지역 방문|Let's explore the old town on foot.|걸어서 구시가지를 둘러봐요.
 explore|3|학교|동사|탐구하다/검토하다/모색하다/살펴보다|아이디어 연구|We need to explore other possibilities.|다른 가능성을 더 살펴봐야 해요.
 rest|1|여행/건강|동사|쉬다/휴식하다|활동 후 잠깐 멈출 때|Let's rest for ten minutes.|10분간 쉬어요.
 rest|1|건강|명사|휴식/쉼|피곤할 때 필요한 것|You look like you need a rest.|좀 쉬어야 할 것 같아 보여요.
 public|2|여행/사회|형용사|공공의/공립의/공공/공적인|누구나 이용하는 장소|Is there a public library nearby?|근처에 공공 도서관이 있나요?
-public|2|사회|명사|대중/일반인/시민/일반 대중|일반 관람과 입장|The garden is open to the public.|이 정원은 일반인에게 개방돼 있어요.
+public|2|사회|명사|대중/일반인/시민/일반 대중|일반 관람과 입장|The garden is open to the public.|이 정원은 누구나 들어갈 수 있어요.
 public|3|사회|형용사|공적인/공공의/공적|개인과 사회의 구분|He keeps his public and private lives separate.|그는 공적인 생활과 사생활을 구분해요.
-round|2|여행/자연|형용사|둥근/동그란/원형의|탁자의 모양|We sat at a round table.|우리는 둥근 탁자에 앉았어요.
-round|2|일상|전치사|주위를 돌아/둘레를 돌아/주위로/주위를|한 바퀴 도는 경로|The moon goes round the earth.|달은 지구 주위를 돌아요.
+round|2|여행/자연|형용사|둥근/동그란/원형의/둥글다/동그랗다|탁자의 모양|We sat at a round table.|우리는 둥근 탁자에 앉았어요.
+round|2|일상|전치사|주위를 돌아/둘레를 돌아/주위로/주위를/주변을 돌아|한 바퀴 도는 경로|The moon goes round the earth.|달은 지구 주위를 돌아요.
 terminal|3|여행|명사|터미널/여객 터미널|공항 건물|Which terminal do we need?|어느 터미널로 가야 하나요?
 terminal|5|건강|형용사|말기의/말기인/말기|소설 속 인물의 병|The novel is about a man with a terminal illness.|그 소설은 말기 질환을 앓는 남자의 이야기예요.
 officer|1|사회|명사|경찰관/경관/경찰|거리의 치안|I asked a police officer for directions.|경찰관에게 길을 물어봤어요.
@@ -430,9 +430,9 @@ transfer|3|여행/직장|명사|환승/갈아타기|두 노선을 이용할 때|
 transfer|4|기술|동사|전송하다/옮기다/이동하다/보내다|기기 사이의 파일 이동|Can I transfer the photos to my phone?|사진을 휴대폰으로 전송할 수 있나요?|tɹænsˈfɝ
 connection|3|여행/직장/기술|명사|연결/연결편/환승편/연계편|항공 일정을 맞출 때|We almost missed our connection in Chicago.|시카고에서 갈아탈 비행기를 놓칠 뻔했어요.
 connection|4|기술|명사|접속/연결/인터넷 연결|인터넷 상태|I lost my internet connection.|인터넷 연결이 끊겼어요.
-arrange|2|여행/직장|동사|준비하다/잡다/마련하다/주선하다|행사를 앞두고|Can you arrange a meeting for Friday?|금요일에 회의를 잡아 줄래요?
+arrange|2|여행/직장|동사|준비하다/잡다/마련하다/주선하다/계획하다|행사를 앞두고|Can you arrange a meeting for Friday?|금요일에 회의를 잡아 줄래요?
 arrange|4|직장|동사|마련하다/주선하다/준비하다|방문객을 맞이할 때|We can arrange transportation for guests.|손님들을 위해 교통편을 마련할 수 있어요.
-transport|2|사회|명사|교통/운송/수송|물류 수단|Rail transport is common in this region.|이 지역에서는 철도 운송이 일반적이에요.|ˈtɹænspɔɹt
+transport|2|사회|명사|교통/운송/수송/교통수단/운반|물류 수단|Rail transport is common in this region.|이 지역에서는 철도 운송이 일반적이에요.|ˈtɹænspɔɹt
 transport|3|여행|동사|운송하다/수송하다/나르다|화물 이동|We transport fresh fruit by truck.|트럭으로 신선한 과일을 운송해요.|tɹænˈspɔɹt
 approach|3|여행|동사|접근하다/다가가다/가까이 가다|도착 직전|Please stay seated as we approach the station.|역에 다가가는 동안 앉아 계세요.
 approach|3|학교/직장|명사|접근법/접근 방식/방법/방식|문제를 새롭게 풀 때|Let's try a different approach.|다른 접근법을 써 봐요.
@@ -454,8 +454,8 @@ transfer|3|직장|명사|송금/이체/계좌 이체|은행 앱 이용|The bank 
 transfer|3|여행|동사|환승하다/갈아타다|두 노선을 이용할 때|You can transfer to the red line here.|여기서 빨간 노선으로 갈아탈 수 있어요.|tɹænsˈfɝ
 transfer|4|직장|명사|이동/전근/전보|다른 지점에서 일할 때|My transfer to the Chicago office was approved.|시카고 사무소로의 전근이 승인됐어요.|ˈtɹænsfɚ
 connection|3|사회|명사|관계/관련/관련성/연관/연결|두 사건 사이|Is there a connection between the two events?|두 사건 사이에 관련이 있나요?
-arrange|2|일상|동사|정리하다/배열하다/배치하다|책장에 책을 놓을 때|I arrange my books by color.|책을 색깔별로 정리해요.
-report|2|여행|동사|신고하다/알리다|물건을 잃어버렸을 때|Where can I report a lost passport?|여권 분실 신고는 어디에서 할 수 있나요?
+arrange|2|일상|동사|정리하다/배열하다/배치하다/늘어놓다|책장에 책을 놓을 때|I arrange my books by color.|책을 색깔별로 정리해요.
+report|2|여행|동사|신고하다/알리다/분실 신고를 하다|물건을 잃어버렸을 때|Where can I report a lost passport?|여권 분실 신고는 어디에서 할 수 있나요?
 report|3|사회|동사|보도하다/전하다|방송국 뉴스|The station will report the results tonight.|방송국에서 오늘 밤 결과를 보도할 예정이에요.
 exercise|1|취미/건강|동사|운동하다|일과 중 신체 활동|I exercise before breakfast.|아침 식사 전에 운동해요.
 exercise|1|건강|명사|운동/신체 활동|평소 몸을 움직이는 일|Walking is my favorite form of exercise.|제가 가장 좋아하는 운동은 걷기예요.

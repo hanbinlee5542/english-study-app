@@ -1,23 +1,23 @@
 personal|May I ask you a personal question?|개인적인 질문 하나 해도 될까요?
-discount item:items|Do you offer a discount on these items?|이 물건들도 할인해 주시나요?|무엇을 할인하는지 말할 때 on을 써요.|a student discount 학생 할인
+discount item:items|Do you offer a discount on these items?|이 상품들은 할인되나요?|무엇을 할인하는지 말할 때 on을 써요.|a student discount 학생 할인
 brand product:products|I use several products from this brand.|저는 이 브랜드의 제품을 여러 가지 사용해요.
 cart:carts shopper:shoppers|Shoppers can leave their carts by the door.|쇼핑객은 카트를 문 옆에 두고 가면 돼요.
-zipper leather|The zipper on my leather bag is stuck.|가죽 가방 지퍼가 끼어서 안 움직여요.
+zipper leather|The zipper on my leather bag is stuck.|가죽 가방 지퍼가 끼어서 움직이지 않아요.|is stuck은 무언가가 걸려서 잘 움직이지 않는 상태를 말해요.
 sunglasses|Where are my sunglasses?|제 선글라스가 어디 있죠?|양쪽 렌즈가 한 쌍이라 복수 동사를 써요.|a pair of sunglasses 선글라스 한 개
 cotton pattern|I like the pattern on this cotton shirt.|이 면 셔츠의 무늬가 마음에 들어요.
 gold silver necklace|Is this necklace made of gold or silver?|이 목걸이는 금으로 만들었나요, 은으로 만들었나요?
 cashier wrap:wrapped|The cashier wrapped the gift for me.|계산원이 선물을 포장해 줬어요.
 delivery package|The delivery driver left a package at my door.|배달 기사님이 문 앞에 소포를 두고 가셨어요.
 quality compare|Compare the quality of the two bags.|두 가방의 품질을 비교해 보세요.
-model|Is this the latest model?|이게 가장 최신 모델인가요?
+model|Is this the latest model?|이게 최신 모델인가요?
 earring:earrings|These earrings match your necklace.|이 귀걸이가 목걸이랑 잘 어울려요.
 perfume|I'd like to try this perfume.|이 향수를 한번 뿌려 보고 싶어요.
 fashion|Short jackets are back in fashion.|짧은 재킷이 다시 유행이에요.|in fashion은 유행 중이라는 뜻이에요.|go out of fashion 유행이 지나가다
-weight|Shipping costs depend on the weight of the box.|배송비는 상자의 무게에 따라 달라져요.
+weight|Shipping costs depend on the weight of the box.|배송비는 상자의 무게에 따라 달라져요.|shipping costs는 배송비예요. depend on은 무엇에 따라 달라진다는 뜻이에요.
 amount tax|The total amount includes tax.|총액에는 세금이 포함돼요.|금액이나 양은 amount, 셀 수 있는 물건의 수는 number로 나타내요.
 deliver|Do you deliver to this area?|이 지역에도 배달하시나요?
 select|Select a color before adding the shirt to your cart.|셔츠를 장바구니에 담기 전에 색상을 선택하세요.
-tight loose|The jeans are tight at the waist but loose around the legs.|이 청바지는 허리는 꽉 끼는데 다리 부분은 헐렁해요.
+tight loose|The jeans are tight at the waist but loose around the legs.|이 청바지는 허리가 꽉 끼지만 바지통은 넉넉해요.
 medium|Do you have this in a medium size?|이 제품 중간 크기도 있나요?
 advertisement|I saw an advertisement for the sale online.|온라인에서 할인 행사 광고를 봤어요.|대화에서는 짧게 ad라고도 해요.
 complain:complained|She complained about the long wait.|그녀는 너무 오래 기다렸다고 불평했어요.|문제는 about 뒤에, 불만을 전할 상대는 to 뒤에 말해요.
@@ -29,22 +29,22 @@ direction|Which direction is the station in?|역은 어느 방향인가요?
 distance kilometer:kilometers|The distance between the two towns is ten kilometers.|두 마을 사이의 거리는 10킬로미터예요.
 mile:miles|We walked three miles along the river.|우리는 강을 따라 3마일을 걸었어요.
 meter:meters|The pool is twenty meters long.|수영장 길이는 20미터예요.|길이는 수치와 단위를 먼저 말하고 뒤에 long을 붙여요.
-route|Does this bus follow the same route on weekends?|이 버스는 주말에도 같은 노선으로 다니나요?
+route|Does this bus follow the same route on weekends?|이 버스는 주말에도 같은 노선으로 다니나요?|follow a route는 정해진 길이나 노선을 따라간다는 뜻이에요.
 railway tunnel|The railway runs through a long tunnel.|철도가 긴 터널을 지나가요.
-platform depart:departs|Our train departs from platform six.|우리 열차는 6번 승강장에서 출발해요.
+platform depart:departs|Our train departs from platform six.|우리가 탈 열차는 6번 승강장에서 출발해요.
 ferry sail:sails|The ferry sails to the island twice a day.|페리는 하루에 두 번 섬으로 운항해요.
-motorcycle|He rides a motorcycle to work.|그는 오토바이를 타고 출근해요.
+motorcycle|He rides a motorcycle to work.|그는 오토바이를 타고 출근해요.|여기서 work는 직장이에요. to work는 어디로 가는지를 나타내요.
 van|We rented a van for the whole family.|온 가족이 탈 승합차를 빌렸어요.
 helicopter|A helicopter flew over the beach.|헬리콥터가 해변 위를 날아갔어요.
-airplane|I saw the mountains from the airplane.|비행기에서 산들이 보였어요.
+airplane|I saw the mountains from the airplane.|비행기에서 산들이 보였어요.|여기서 from은 산을 바라본 위치를 나타내요.
 vehicle:vehicles|Only small vehicles can enter this street.|작은 차량만 이 거리에 들어갈 수 있어요.
 wheel:wheels|This suitcase has four wheels.|이 여행 가방에는 바퀴가 네 개 달려 있어요.
 tire|We got a flat tire on the way home.|집에 가는 길에 타이어가 펑크 났어요.|flat은 여기서 공기가 빠진 상태를 말해요.|change a tire 타이어를 교체하다
 fuel|This car uses less fuel than our old one.|이 차는 전에 타던 차보다 연료를 덜 써요.
-highway|One lane of the highway is closed.|고속도로 한 차로가 통제됐어요.
+highway|One lane of the highway is closed.|고속도로에서 한 차로가 폐쇄됐어요.
 parking|Is there free parking near the hotel?|호텔 근처에 무료로 주차할 곳이 있나요?
 crosswalk|The children waited at the crosswalk.|아이들은 횡단보도 앞에서 기다렸어요.
-sidewalk|The sidewalk is too narrow for a stroller.|인도가 유모차가 지나가기엔 너무 좁아요.
+sidewalk|The sidewalk is too narrow for a stroller.|유모차가 지나가기엔 인도가 너무 좁아요.
 signal|We crossed when the signal turned green.|신호가 초록색으로 바뀌었을 때 길을 건넜어요.
 accident|Traffic was slow because of an accident.|사고로 차가 밀렸어요.
 arrival departure|The screen shows arrival and departure times.|화면에 도착 시각과 출발 시각이 나와요.

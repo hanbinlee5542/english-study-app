@@ -380,7 +380,7 @@ base-bowling|볼링|3VU44z2SjGB4gLtO
 base-skiing|스키 타기|3xvc_Gv6TNGwXu8h
 base-snowboarding|스노보드 타기|Ts5_bgV0h5dgjzDs
 base-skateboarding|스케이트보드 타기|hYW4ZeU0LkkfJiKK
-base-jogging|조깅|DClKS2LZ8Jy8gkT6
+base-jogging|조깅|HvcAWztH5-nmP_UG
 base-gardening|정원 가꾸기|vu2Hhq4ukz0RZWqA
 base-photography|사진 촬영|KrQ8ci6LETP0NLef
 base-racket|라켓|wCYuoYHH2BX_yKR8

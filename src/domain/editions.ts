@@ -23,6 +23,9 @@ const oldAnswers=new Map<string,string[][]>([
  ['base-key|키',[['건반','자판']]],
  ['base-line|한 줄',[['글 한 줄','대사','행','가사 한 줄']]],
  ['base-offer|제안',[['제의','특별 판매','제시 가격']]],
+ ['base-can|캔',[['통조림','깡통']]],
+ ['base-smoke|담배를 피우다',[['흡연하다','담배 피다']]],
+ ['base-downtown|시내로',[['도심으로','시내에서']]],
  ['phrase:subway-line|지하철 노선',[['지하철 호선','지하철 선로']]]
 ])
 

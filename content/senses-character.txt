@@ -27,8 +27,8 @@ content|4|기술/학교|명사|콘텐츠/내용|수업 영상이나 웹사이트
 content|3|감정|형용사|만족한/흡족한/만족하는|지금 가진 것으로 충분하다고 느낄 때|I'm content with what I have.|지금 가진 것에 만족해요.|kənˈtɛnt
 down|1|일상|부사|아래로/밑으로|고개나 몸을 낮출 때|Please sit down here.|여기 앉아 주세요.
 down|2|감정|형용사|울적한/기운이 없는/우울한/울적하다/우울하다|기분이 가라앉았을 때|I've been feeling down lately.|요즘 마음이 울적해요.
-lost|2|여행|형용사|길을 잃은/잃어버린|낯선 곳에서 방향을 찾지 못할 때|I got lost on the way to the station.|역으로 가는 길에 길을 잃었어요.
-lost|2|감정|형용사|막막한/어찌할 바를 모르는/갈피를 못 잡는|무엇부터 해야 할지 모를 때|I felt lost on my first day at work.|첫 출근 날 뭘 해야 할지 막막했어요.
+lost|2|여행|형용사|길을 잃은/잃어버린/길 잃은|낯선 곳에서 방향을 찾지 못할 때|I got lost on the way to the station.|역으로 가는 길에 길을 잃었어요.
+lost|2|감정|형용사|막막한/어찌할 바를 모르는/갈피를 못 잡는/혼란스러운/막막하다|무엇부터 해야 할지 모를 때|I felt lost on my first day at work.|첫 출근 날 뭘 해야 할지 막막했어요.
 guilty|3|감정|형용사|죄책감을 느끼는/미안한/마음에 걸리는|약속을 지키지 못해 후회할 때|I feel guilty about missing your birthday.|네 생일을 챙기지 못해서 미안해.
 guilty|3|사회|형용사|유죄인/죄가 있는|재판에서 범죄가 인정될 때|The jury found him guilty.|배심원단이 그에게 유죄 평결을 내렸어요.
 point|3|일상/감정|명사|시점/단계/지점|일이 진행되면서 어떤 상황에 이르렀을 때|We reached a point where we had to make a decision.|결정을 내려야 하는 시점에 이르렀어요.

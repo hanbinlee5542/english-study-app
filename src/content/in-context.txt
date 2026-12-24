@@ -2175,3 +2175,14 @@ add|추가하다|@ a new contact
 update|수정하다|@ the profile/presentation/spreadsheet/schedule
 file|정리해 보관하다|@ the documents
 for|~을 위한|lunch @ the team
+# 감정과 날씨
+pack|챙기다|i @=packed an extra sweater
+because|~라서|an extra sweater @ it
+can|~해도 되다|we @ take a break
+gloomy|우중충한|gray and @
+feel|~한 기분이 들다|what made you @;you still @;^ i @=felt * when i heard;why you @=felt
+tense|신경이 곤두선|^ so @;feel/feeling/felt/seem @;^ i'm @ $;^ are you @ $;^ i was @ yesterday
+frustrated|답답한|^ so @;feel/feeling/felt/seem @;^ i'm @ $;^ are you @ $;^ i was @ yesterday;thought you were @
+embarrassed|창피한|^ so @;feel/feeling/felt/seem @;^ i'm @ $;^ are you @ $;^ i was @ yesterday;thought you were @
+in|~에|sit @ the shade
+feel|~한 기분이 들다|^ i @=feel pleased/proud/hopeful/confident/cheerful/calm/relaxed/satisfied/grateful/anxious/upset/confused/lost/embarrassed/uncomfortable/frustrated/disappointed/awkward/tense/jealous $

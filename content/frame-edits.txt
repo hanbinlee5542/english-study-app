@@ -230,3 +230,118 @@ office-by|work-pay|ko|입금 내역|결제 내역
 office-volunteer|work-pay|ko|입금 내역|결제 내역
 office-anyone|work-agenda work-kickoff work-room work-invite work-notes work-presentation work-handout work-link work-slot work-report work-paragraph work-summary work-announcement work-translate work-reply work-banner work-file work-travel work-pricing work-costs work-pay work-claim work-forms work-orders work-sheet work-names work-collect work-issues work-goal work-calendar work-deadline work-schedule work-request work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-equipment work-prep work-copies|ko|혹시 벌써|혹시
 office-anyone|work-pay|ko|입금 내역|결제 내역
+@8
+# 감정을 느끼는 주체가 드러나도록 하고 악천후 묘사를 다듬는다.
+mood-feel|feel-pleased|ko|흐뭇한 기분이에요.|흐뭇해요.
+mood-feel|feel-proud|ko|뿌듯한 기분이에요.|뿌듯해요.
+mood-feel|feel-hopeful|ko|희망찬 기분이에요.|희망이 생겨요.
+mood-feel|feel-confident|ko|자신 있는 기분이에요.|자신이 있어요.
+mood-feel|feel-cheerful|ko|유쾌한 기분이에요.|기분이 유쾌해요.
+mood-feel|feel-calm|ko|차분한 기분이에요.|마음이 차분해요.
+mood-feel|feel-relaxed|ko|마음이 편안한 기분이에요.|마음이 편안해요.
+mood-feel|feel-satisfied|ko|만족한 기분이에요.|만족스러워요.
+mood-feel|feel-grateful|ko|감사한 기분이에요.|고마운 마음이 들어요.
+mood-feel|feel-anxious|ko|불안한 기분이에요.|불안해요.
+mood-feel|feel-upset|ko|속상한 기분이에요.|속이 상해요.
+mood-feel|feel-confused|ko|혼란스러운 기분이에요.|혼란스러워요.
+mood-feel|feel-lost|ko|막막한 기분이에요.|막막해요.
+mood-feel|feel-embarrassed|ko|창피한 기분이에요.|창피해요.
+mood-feel|feel-uncomfortable|ko|불편한 기분이에요.|불편해요.
+mood-feel|feel-frustrated|ko|답답한 기분이에요.|답답해요.
+mood-feel|feel-disappointed|ko|실망스러운 기분이에요.|실망했어요.
+mood-feel|feel-awkward|ko|어색한 기분이에요.|어색해요.
+mood-feel|feel-tense|ko|신경이 곤두선 기분이에요.|긴장돼요.
+mood-feel|feel-jealous|ko|질투가 난 기분이에요.|질투가 나요.
+mood-friend|feel-happy|ko|오늘 행복한 것 같네요.|오늘 행복해 보여요.
+mood-friend|feel-glad|ko|오늘 기쁜 것 같네요.|오늘 기뻐 보여요.
+mood-friend|feel-pleased|ko|오늘 흐뭇한 것 같네요.|오늘 흐뭇해 보여요.
+mood-friend|feel-proud|ko|오늘 뿌듯한 것 같네요.|오늘 뿌듯해 보여요.
+mood-friend|feel-excited|ko|오늘 설렌 것 같네요.|오늘 설레는 것 같네요.
+mood-friend|feel-hopeful|ko|오늘 희망찬 것 같네요.|오늘 희망에 차 보여요.
+mood-friend|feel-confident|ko|오늘 자신 있는 것 같네요.|오늘 자신감이 있어 보여요.
+mood-friend|feel-cheerful|ko|오늘 유쾌한 것 같네요.|오늘 유쾌해 보여요.
+mood-friend|feel-calm|ko|오늘 차분한 것 같네요.|오늘 차분해 보여요.
+mood-friend|feel-relaxed|ko|오늘 마음이 편안한 것 같네요.|오늘 마음이 편안해 보여요.
+mood-friend|feel-comfortable|ko|오늘 편한 것 같네요.|오늘 편해 보여요.
+mood-friend|feel-satisfied|ko|오늘 만족한 것 같네요.|오늘 만족스러워 보여요.
+mood-friend|feel-grateful|ko|오늘 감사한 것 같네요.|오늘 고마워하는 것 같네요.
+mood-friend|feel-sad|ko|오늘 슬픈 것 같네요.|오늘 슬퍼 보여요.
+mood-friend|feel-tired|ko|오늘 피곤한 것 같네요.|오늘 피곤해 보여요.
+mood-friend|feel-worried|ko|오늘 걱정스러운 것 같네요.|오늘 걱정이 많아 보여요.
+mood-friend|feel-nervous|ko|오늘 긴장된 것 같네요.|오늘 긴장한 것 같네요.
+mood-friend|feel-anxious|ko|오늘 불안한 것 같네요.|오늘 불안해 보여요.
+mood-friend|feel-upset|ko|오늘 속상한 것 같네요.|오늘 속상해 보여요.
+mood-friend|feel-angry|ko|오늘 화난 것 같네요.|오늘 화가 나 보여요.
+mood-friend|feel-alone|ko|오늘 외로운 것 같네요.|오늘 외로워 보여요.
+mood-friend|feel-confused|ko|오늘 혼란스러운 것 같네요.|오늘 혼란스러워 보여요.
+mood-friend|feel-lost|ko|오늘 막막한 것 같네요.|오늘 막막해 보여요.
+mood-friend|feel-embarrassed|ko|오늘 창피한 것 같네요.|오늘 창피해하는 것 같네요.
+mood-friend|feel-scared|ko|오늘 무서운 것 같네요.|오늘 겁이 난 것 같네요.
+mood-friend|feel-uncomfortable|ko|오늘 불편한 것 같네요.|오늘 불편해 보여요.
+mood-friend|feel-bored|ko|오늘 지루한 것 같네요.|오늘 지루해 보여요.
+mood-friend|feel-frustrated|ko|오늘 답답한 것 같네요.|오늘 답답해 보여요.
+mood-friend|feel-disappointed|ko|오늘 실망스러운 것 같네요.|오늘 실망한 것 같네요.
+mood-friend|feel-awkward|ko|오늘 어색한 것 같네요.|오늘 어색해 보여요.
+mood-state|feel-hopeful|ko|무척 희망찬|희망에 가득 찬
+mood-state|feel-confident|ko|무척 자신 있는|자신감이 넘치는
+mood-state|feel-relaxed|ko|무척 마음이 편안한|마음이 무척 편안한
+mood-state|feel-grateful|ko|무척 감사한|무척 고마워하는
+mood-state|feel-disappointed|ko|무척 실망스러운|무척 실망한
+mood-state|feel-tense|ko|무척 신경이 곤두선|신경이 잔뜩 곤두선
+mood-state|feel-jealous|ko|무척 질투가 난|무척 질투가 나는
+mood-i|feel-hopeful|ko|저는 희망차요.|저는 희망을 갖고 있어요.
+mood-i|feel-grateful|ko|저는 감사해요.|저는 감사한 마음이에요.
+mood-i|feel-disappointed|ko|저는 실망스러워요.|저는 실망했어요.
+mood-are|feel-hopeful|ko|희망차요?|희망을 갖고 있어요?
+mood-are|feel-grateful|ko|감사해요?|고마운 마음이 들어요?
+mood-are|feel-disappointed|ko|실망스러워요?|실망했어요?
+mood-yesterday|feel-hopeful|ko|어제는 희망찼어요.|어제는 희망이 있었어요.
+mood-yesterday|feel-disappointed|ko|어제는 실망스러웠어요.|어제는 실망했어요.
+mood-still|feel-hopeful|ko|아직도 희망차요?|아직도 희망을 갖고 있어요?
+mood-still|feel-grateful|ko|아직도 감사해요?|지금도 고마운 마음이 들어요?
+mood-still|feel-worried|ko|아직도 걱정스러워요?|아직도 걱정돼요?
+mood-still|feel-disappointed|ko|아직도 실망스러워요?|아직도 실망한 기분이에요?
+mood-understand|feel-hopeful|ko|왜 희망찼는지 알아요.|왜 희망을 가졌는지 알아요.
+mood-understand|feel-worried|ko|왜 걱정스러웠는지 알아요.|왜 걱정했는지 알아요.
+mood-understand|feel-scared|ko|왜 무서웠는지 알아요.|왜 겁이 났는지 알아요.
+mood-understand|feel-disappointed|ko|왜 실망스러웠는지 알아요.|왜 실망했는지 알아요.
+mood-makes|feel-hopeful|ko|무슨 일 때문에 희망찼어요?|무엇 때문에 희망이 생겼어요?
+mood-makes|feel-confident|ko|무슨 일 때문에 자신이 있었어요?|무엇 때문에 자신감이 생겼어요?
+mood-makes|feel-worried|ko|무슨 일 때문에 걱정스러웠어요?|무슨 일로 걱정이 됐어요?
+mood-makes|feel-scared|ko|무슨 일 때문에 무서웠어요?|무엇 때문에 겁이 났어요?
+mood-makes|feel-disappointed|ko|무슨 일 때문에 실망스러웠어요?|무슨 일 때문에 실망했어요?
+mood-guess|feel-excited|ko|네가 설렌 줄 알았어.|네가 설레는 줄 알았어.
+mood-guess|feel-hopeful|ko|네가 희망찬 줄 알았어.|네가 희망을 갖고 있는 줄 알았어.
+mood-guess|feel-grateful|ko|네가 감사한 줄 알았어.|네가 고마워하는 줄 알았어.
+mood-guess|feel-worried|ko|네가 걱정스러운 줄 알았어.|네가 걱정하는 줄 알았어.
+mood-guess|feel-embarrassed|ko|네가 창피한 줄 알았어.|네가 창피해하는 줄 알았어.
+mood-guess|feel-scared|ko|네가 무서운 줄 알았어.|네가 겁을 먹은 줄 알았어.
+mood-guess|feel-bored|ko|네가 지루한 줄 알았어.|네가 지루해하는 줄 알았어.
+mood-guess|feel-disappointed|ko|네가 실망스러운 줄 알았어.|네가 실망한 줄 알았어.
+mood-guess|feel-tense|ko|네가 신경이 곤두선 줄 알았어.|네가 잔뜩 긴장한 줄 알았어.
+mood-guess|feel-jealous|ko|네가 질투가 난 줄 알았어.|네가 질투하는 줄 알았어.
+mood-reaction|feel-hopeful|ko|그 소식을 들었을 때 희망찼어요.|그 소식을 들었을 때 희망이 생겼어요.
+mood-reaction|feel-confident|ko|그 소식을 들었을 때 자신이 있었어요.|그 소식을 들었을 때 자신감이 생겼어요.
+mood-reaction|feel-worried|ko|그 소식을 들었을 때 걱정스러웠어요.|그 소식을 들었을 때 걱정이 됐어요.
+mood-reaction|feel-scared|ko|그 소식을 들었을 때 무서웠어요.|그 소식을 들었을 때 겁이 났어요.
+mood-reaction|feel-disappointed|ko|그 소식을 들었을 때 실망스러웠어요.|그 소식을 들었을 때 실망했어요.
+mood-break|feel-scared|ko|무서우면 잠깐 쉬어도 돼요.|겁이 나면 잠깐 쉬어도 돼요.
+mood-break|feel-bored|ko|지루하면 잠깐 쉬어도 돼요.|지루하면 우리 잠깐 쉬어도 돼요.
+mood-break|feel-disappointed|ko|실망스러우면 잠깐 쉬어도 돼요.|실망했다면 잠깐 쉬어도 돼요.
+mood-good|feel-excited|ko|네가 그렇게 설렌 모습을 보니 나도 미소가 나와.|네가 그렇게 설레는 모습을 보니 나도 미소가 나와.
+mood-good|feel-confident|ko|네가 그렇게 자신 있는 모습을 보니 나도 미소가 나와.|네가 그렇게 자신감 넘치는 모습을 보니 나도 미소가 나와.
+mood-good|feel-satisfied|ko|네가 그렇게 만족한 모습을 보니 나도 미소가 나와.|네가 그렇게 만족해하는 모습을 보니 나도 미소가 나와.
+mood-good|feel-grateful|ko|네가 그렇게 감사한 모습을 보니 나도 미소가 나와.|네가 그렇게 고마워하는 모습을 보니 나도 미소가 나와.
+day-like|weather-storm|ko|폭풍이 부는|폭풍우가 치는
+day-out|weather-storm|ko|폭풍이 불어요|폭풍우가 쳐요
+day-yet|weather-storm|ko|폭풍이 불어요|폭풍우가 쳐요
+day-sky|weather-storm|ko|폭풍이 부는|폭풍우가 치는
+day-this|weather-storm|ko|폭풍이 불었|폭풍우가 쳤
+day-week|weather-storm|ko|폭풍이 불|폭풍우가 칠
+day-weekend|weather-storm|ko|폭풍이 불|폭풍우가 칠
+day-usual|weather-storm|ko|폭풍이 불어요|폭풍우가 쳐요
+day-repeat|weather-storm|ko|폭풍이 불었|폭풍우가 쳤
+day-place|weather-storm|ko|폭풍이 불었|폭풍우가 쳤
+day-often|weather-storm|ko|폭풍이 불어요|폭풍우가 쳐요
+day-report|weather-storm|ko|폭풍이 불|폭풍우가 칠
+day-forecast|weather-storm|ko|폭풍이 불|폭풍우가 칠

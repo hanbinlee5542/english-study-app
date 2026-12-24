@@ -4,14 +4,14 @@ day-out|3|1|be동사|It's {en} outside.|밖은 {요}.|영어로 날씨를 말할
 day-yet|3|1|의문문|Is it {en} there?|거기는 {요}?|상대가 있는 곳의 날씨를 물을 때 there를 문장 끝에 붙여요.
 day-sky|3|1|형용사|It looks {en}.|{은} 것 같아요.|주어 it은 날씨를 가리켜요. looks 뒤에 형용사를 붙이면 눈으로 보이는 날씨를 말할 수 있어요.
 day-this|4|1|과거 시제|It was {en} this morning.|오늘 아침엔 {었}어요.|이미 지나간 아침의 날씨는 It was로 시작해요.
-day-week|4|2|조동사|It might be {en} tomorrow.|내일은 {을}지도 몰라요.|might 뒤에는 is나 was 대신 동사원형 be를 써요.
+day-week|4|2|가능성과 허락|It might be {en} tomorrow.|내일은 {을}지도 몰라요.|예상하는 날씨를 말할 때 might be 뒤에 형용사를 붙여요. might는 ‘~일지도 모른다’는 뜻이에요.
 day-weekend|4|1|미래 표현|Will it be {en} this weekend?|이번 주말은 {을}까요?|앞으로의 날씨를 물을 때는 Will it be로 시작할 수 있어요.
 day-usual|5|2|현재 시제|Is it usually {en} in April?|4월에는 보통 {요}?|달 이름 앞에는 in을 쓰고 빈도를 나타내는 usually는 be동사 뒤에 놓아요.
 day-repeat|5|2|현재완료|It's been {en} all week.|이번 주 내내 {었}어요.|It's been은 It has been을 줄인 말로 이번 주 들어 이어진 날씨를 표현해요.
 day-place|5|2|전치사|It was {en} by the lake yesterday.|어제 호숫가는 {었}어요.|by the lake는 호수 바로 옆이나 호숫가를 뜻해요.
 day-often|5|2|의문문|How often is it {en} around here?|이 근처는 얼마나 자주 {요}?|빈도를 물어볼 때는 how often을 한 덩어리로 말해요.
-day-report|6|2|간접화법|They say it'll be {en} for the next few days.|앞으로 며칠간은 {을} 거래요.|누가 그랬는지 특정하지 않고 전해 들은 소식을 말할 때 They say로 시작할 수 있어요.
-day-forecast|6|2|명사절|I didn't expect it to be {en} today.|오늘은 {을} 줄 몰랐어요.|expect it to be 뒤에 예상한 상태를 말해요.
+day-report|6|2|간접화법|They say it'll be {en} for the next few days.|앞으로 며칠간은 {을} 거래요.|They say는 들은 소식을 전하는 말이에요. for the next few days는 ‘앞으로 며칠 동안’이에요.
+day-forecast|6|2|부정사|I didn't expect it to be {en} today.|오늘은 {을} 줄 몰랐어요.|expect 뒤에 it to be와 날씨를 나타내는 말을 이어요. didn't expect로 시작하면 그런 날씨일 줄 몰랐다는 뜻이에요.
 day-race|6|3|조건문|What should we do if it's {en} on Saturday?|토요일에 {면} 우리 어떻게 할까요?|미래에 일어날 수 있는 조건을 말할 때 if 다음에는 현재형을 써요.
 day-surprise|6|3|시간 부사절|It was still {en} when we left the campsite.|캠핑장에서 출발할 때도 여전히 {었}어요.|still을 써서 이전과 같은 날씨가 계속됐다는 점을 알려 줘요.
 day-beach|6|3|양보절|We went for a walk even though it was {en}.|{었}는데도 산책하러 나갔어요.|even though로 예상과 다른 결과가 나타난 배경을 설명해요.

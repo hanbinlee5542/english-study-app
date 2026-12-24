@@ -187,6 +187,10 @@ const contextPairs:[RegExp,string][]=[
  [/\bif that helps\b/gi,'도움이 된다면'],
  [/\bcan you [^?.!]+ (?:cable|printer|charger|battery|computer|router|monitor|laptop|mouse|keyboard) (for me)(?=\?$)/gi,'저 대신'],
  [/\bbefore anything else(?=\.?$)/gi,'다른 일보다 먼저'],
+ [/\bfor the next few days\b/gi,'앞으로 며칠 동안'],
+ [/\bthey say(?= it'll be\b)/gi,'~라고 해요'],
+ [/\baround here(?=\?$)/gi,'이 근처에'],
+ [/\ball week\b/gi,'일주일 내내'],
  [/\b(?:thanks|thank you) for(?= helping me\b)/gi,'~해 줘서 고마워요'],
 ]
 export function notation(text:string){
@@ -289,7 +293,18 @@ function openingSense(pattern:string|undefined,word:string,index:number,reviewed
  if((pattern==='order-instead'&&word==='get')||(pattern==='menu-to-go'&&word==='have'))
   return {lemma:word,gloss:'주문하다'}
 }
-function openingUsage(pattern:string,lemma:string){
+// Keep pronouns, intensifiers and verbs tied to their role in each frame.
+// In a longer forecast, 'it' may refer to the forecast itself.
+const weatherFrames=new Set(['day-yet','day-sky','day-this','day-week','day-weekend','day-usual','day-place','day-often','day-forecast','day-extra'])
+function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boolean){
+ if((pattern==='task-done'||pattern==='office-anyone')&&lemma==='yet'&&question)return '이제, 지금쯤'
+ if((pattern==='order-please'||pattern==='order-phrase')&&lemma==='please')return '~ 주세요'
+ if(lemma==='it'&&weatherFrames.has(pattern))return pattern==='day-forecast'?'날씨를 나타내는 말':'날씨를 나타내는 주어'
+ if(lemma==='be'&&(weatherFrames.has(pattern)||['day-report','mood-are','mood-guess','mood-yesterday'].includes(pattern)))return '~하다'
+ if(lemma==='make'&&(pattern==='mood-good'||pattern==='mood-makes'))return '~하게 하다'
+ if(lemma==='it'&&pattern==='mood-good')return '뒤의 행동을 대신하는 주어'
+ if(lemma==='so'&&pattern==='mood-state')return '무척'
+ if(at!==0)return
  if(pattern==='device-next'&&lemma==='should')return '~하는 게 좋을까요'
  if(pattern==='menu-try'&&lemma==='try')return '맛보다'
  if(['order-get','menu-to-go','order-instead'].includes(pattern)&&['can','could'].includes(lemma))return '~을 주시겠어요'
@@ -328,9 +343,7 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
   // Some expressions, such as "take a trip", have a helpful local reading
   // without a corresponding dictionary entry. Keep every sense selectable.
   const sameWord=!choices||choices.every(v=>v.id===word.id&&v.en===word.en)
-  const orderPlease=reviewed&&(pattern==='order-please'||pattern==='order-phrase')&&word.en==='please'
-  const doneQuestion=reviewed&&(pattern==='office-anyone'||pattern==='task-done')&&word.en==='yet'&&question
-  const context=orderPlease?'~ 주세요':doneQuestion?'이제, 지금쯤':reviewed&&at===0?openingUsage(pattern,word.en):undefined
+  const context=reviewed?frameUsage(pattern,word.en,at,question):undefined
   const usage=context?{token,gloss:context}:at!==undefined&&sameWord?usageAt(word,token,words,at):undefined
   const key=(choices?'?'+token.toLowerCase():word.id+'|'+word.ko)+'|'+(usage?.gloss??'')
   if(!result.has(key))result.set(key,{item:word,token,ambiguous:!!choices,choices,usage})

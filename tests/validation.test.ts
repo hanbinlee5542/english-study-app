@@ -772,3 +772,35 @@ it('preserves earlier A2 instructions and explains the action in the classroom a
  expect(drill('task-volunteer:doc-copy').grammar).toBe('도움 제안')
  expect(drill('help-learn:device-qr').grammar).toBe('의문사와 to부정사')
 })
+it('keeps the person experiencing an emotion distinct from what caused it',()=>{
+ const drill=(key:string)=>units.get('drill:'+key+'|')!
+ for(const [slot,ko] of [
+  ['feel-disappointed','네가 실망한 줄 알았어.'],['feel-bored','네가 지루해하는 줄 알았어.'],
+  ['feel-scared','네가 겁을 먹은 줄 알았어.'],['feel-worried','네가 걱정하는 줄 알았어.']
+ ])expect(drill('mood-guess:'+slot).ko).toBe(ko)
+ const item=drill('mood-guess:feel-disappointed')
+ expect(askedItem(item,{...question(item,'write',baseItems),edition:undefined}).ko).toBe('네가 실망스러운 줄 알았어.')
+ const made=drill('mood-makes:feel-hopeful')
+ expect(made.grammar).toBe('사역동사 make')
+ expect(wordLinks(made).find(l=>l.token==='made')?.usage?.gloss).toBe('~하게 하다')
+ expect(wordLinks(drill('mood-good:feel-happy')).find(l=>l.token==='It')?.usage?.gloss).toBe('뒤의 행동을 대신하는 주어')
+ expect(wordLinks(drill('mood-state:feel-lost')).find(l=>l.token==='lost')?.item.ko).toBe('막막한')
+})
+it('explains the next few days as a duration and still lets the learner save shade',()=>{
+ const days=entries.filter(i=>i.pattern==='day-report'&&i.grade===2)
+ expect(days).toHaveLength(22)
+ for(const i of days){
+  expect(sentenceReading(i,i.en).notes).toContainEqual({short:'for the next few days',long:'앞으로 며칠 동안'})
+  expect(wordLinks(i).some(l=>l.item.en==='few'||l.item.en==='for')).toBe(false)
+ }
+ const drill=(key:string)=>units.get('drill:'+key+'|')!
+ const original=drill('day-week:weather-dry')
+ expect(wordLinks(original).find(l=>l.item.en==='it')?.usage?.gloss).toBe('날씨를 나타내는 주어')
+ const forecast=drill('day-forecast:weather-dry')
+ expect(forecast.grammar).toBe('부정사')
+ expect(wordLinks(forecast).find(l=>l.item.en==='it')?.usage?.gloss).toBe('날씨를 나타내는 말')
+ const links=wordLinks(drill('day-shade:weather-hot'))
+ expect(links.find(l=>l.token==='in')?.usage?.gloss).toBe('~에')
+ expect(links.find(l=>l.token==='shade')?.item.ko).toBe('그늘')
+ expect(drill('day-repeat:weather-storm').ko).toBe('이번 주 내내 폭풍우가 쳤어요.')
+})

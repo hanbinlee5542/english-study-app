@@ -214,7 +214,7 @@ base-sunrise|일출|_rl4ONtqZZUEtXbZ
 base-sunset|일몰|XSoGbsRmgDuLp5tq
 base-moonlight|달빛|zKAxVc15V2FHe48-
 base-shadow|그림자|GERN5XUTunSYI0jd
-base-shade|그늘|rN0-ZvKXk36D23H4
+base-shade|그늘|YjVgp4QSgvFLGXdC
 base-shade|색조|ElUXmZBPWPckk48I
 base-storm|폭풍|8z7eKTj70gDhOK-B
 base-thunder|천둥|4KqTxaf80jYvWWj8

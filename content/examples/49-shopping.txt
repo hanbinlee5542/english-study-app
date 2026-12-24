@@ -1,0 +1,132 @@
+payment|Did my payment go through?|결제가 정상적으로 됐나요?|결제나 요청이 정상 처리됐는지 물을 때 go through를 써요.|make a payment · 대금을 지불하다
+budget afford|We can't afford a new couch on this budget.|이 예산으로는 새 소파를 살 여유가 없어요.|정해진 범위 안이라는 뜻으로 within budget을 써요.|over budget · 예산을 넘은
+fee waive|Could you waive the delivery fee?|배송료를 면제해 주실 수 있나요?
+silk fabric|Is this fabric pure silk?|이 원단은 순수 실크인가요?
+barcode|The scanner won't read this barcode.|스캐너가 이 바코드를 읽지 못해요.
+coupon|Can I use this coupon with the student discount?|이 쿠폰을 학생 할인과 함께 쓸 수 있어요?
+aisle|Which aisle is the cereal in?|시리얼은 몇 번 통로에 있나요?|마트에서는 진열대 사이의 통로를 뜻해요. 비행기에서는 aisle seat가 통로 쪽 좌석이에요.
+cashback|Do I get cashback on online orders too?|온라인 주문도 현금으로 일부 돌려받나요?
+quantity|How do I change the quantity in my cart?|장바구니에 담은 상품의 수량을 어떻게 바꾸나요?
+trend|Wide pants are a popular trend this year.|올해는 통이 넓은 바지가 유행이에요.
+goods|The store sells handmade leather goods.|그 가게에서는 수제 가죽 제품을 팔아요.|상품을 뜻할 때는 goods처럼 복수형으로 써요.
+replace faulty|Will you replace the faulty charger for free?|불량 충전기를 무료로 교체해 주실 수 있나요?|replace A with B는 A를 빼고 B로 바꾼다는 뜻이에요.
+reduce consumption|We're trying to reduce our electricity consumption.|우리는 전기 사용량을 줄이려고 해요.
+advertise|Where should we advertise the sale?|이번 할인 행사를 어디에 광고하면 좋을까요?
+worth|Are these boots worth the price?|이 부츠는 가격만큼 값어치가 있나요?|worth 뒤에는 금액이나 명사, -ing 형태가 와요.|worth trying · 시도해 볼 만한
+reasonable|That seems like a reasonable price for a used bike.|중고 자전거 가격으로는 적당한 것 같아요.
+fashionable|Are those glasses still fashionable?|저 안경은 아직도 유행인가요?
+affordable stylish|I'm looking for something stylish but affordable.|세련되면서도 가격이 부담스럽지 않은 걸 찾고 있어요.
+markdown|There's a further markdown on winter coats today.|오늘은 겨울 코트 가격을 한 번 더 내렸어요.|가격을 내리는 동사 표현은 mark down처럼 띄어 써요.
+markup|The markup on these accessories is surprisingly high.|이 액세서리들은 원가에 붙인 금액이 의외로 커요.
+resale|These sample products are not for resale.|이 견본품은 재판매할 수 없어요.
+reseller|Is this store an authorized reseller?|이 매장은 공식 판매 대리점인가요?
+wholesaler middleman|We buy directly from a wholesaler to cut out the middleman.|중간 유통 단계를 줄이려고 도매업자에게서 직접 사요.|도매업자는 다른 가게 등에 물건을 대량으로 팔아요.|retailer · 소매업자
+importer exporter|The importer asked the exporter for a list of ingredients.|수입업자가 수출업자에게 원재료 목록을 요청했어요.
+broker|The broker put us in touch with a local supplier.|중개인이 지역 공급업체를 소개해 줬어요.
+bidder|The painting went to the highest bidder.|그림은 가장 높은 가격을 부른 사람에게 낙찰됐어요.|the highest bidder는 경매에서 최고가를 부른 입찰자예요.
+buyer seller|The buyer and the seller agreed on a price.|구매자와 판매자가 가격에 합의했어요.
+clientele|The bakery has built up a loyal clientele.|그 빵집은 꾸준히 찾아오는 단골 고객층을 확보했어요.
+franchise|My uncle runs a pizza franchise.|삼촌은 피자 가맹점을 운영해요.
+competitiveness|Faster delivery could improve our competitiveness.|배송을 앞당기면 우리 경쟁력이 높아질 수 있어요.
+popularity|The drink gained popularity after it appeared on a TV show.|그 음료는 방송에 나온 뒤 인기를 얻었어요.
+reputation|The store has a reputation for excellent service.|그 매장은 서비스가 좋기로 이름나 있어요.|have a reputation for 뒤에 어떤 평을 듣는지 이어 말해요.
+retention|The company tracks customer retention every month.|회사는 매달 기존 고객이 얼마나 계속 이용하는지 확인해요.
+shortfall|How will we cover the shortfall in our budget?|예산 부족분을 어떻게 메우죠?|금액이나 수량이 모자라는 경우 cover the shortfall은 부족분을 메운다는 뜻이에요.
+availability|Could you check availability at your other stores?|다른 매장에 재고가 있는지 확인해 주실래요?
+selection|The downtown store has a wider selection of shoes.|시내 매장은 신발 종류가 더 다양해요.
+assortment|We ordered an assortment of cookies for the meeting.|회의 때 먹을 쿠키를 여러 종류로 주문했어요.
+variety|This market offers a wide variety of fresh fruit.|이 시장에는 신선한 과일이 아주 다양하게 나와요.
+substitute|Is there a cheaper substitute for this part?|이 부품을 대신할 더 저렴한 제품이 있나요?
+imitation|At first I thought the necklace was an imitation.|처음에는 그 목걸이가 모조품인 줄 알았어요.
+knockoff|How can I tell if this bag is a knockoff?|이 가방이 가짜인지 어떻게 알 수 있나요?|일상 대화에서 유명 제품을 흉내 낸 물건을 가리켜요.
+replica|The gift shop sells a small replica of the statue.|기념품 가게에서 그 조각상을 작게 복제한 모형을 팔아요.
+authenticity|The seller provided a certificate of authenticity.|판매자가 정품 인증서를 제공했어요.
+durability|I bought this backpack for its durability.|튼튼해서 이 배낭을 샀어요.|얼마나 잘 견디는지를 나타내는 명사예요. 형용사는 durable이에요.
+lifespan|What's the average lifespan of this battery?|이 배터리의 평균 수명은 얼마나 돼요?
+dispute|I opened a dispute over a charge I didn't recognize.|제가 모르는 결제 건에 이의를 제기했어요.
+overpayment|When will you refund the overpayment?|더 낸 금액은 언제 돌려주시나요?
+penalty|Can I cancel the order without a penalty?|위약금 없이 주문을 취소할 수 있을까요?
+surcharge|Is there a surcharge for same-day delivery?|당일 배송을 받으려면 추가 요금이 있나요?
+pricing|How does the new pricing work?|새 요금 체계는 어떻게 되나요?|가격 하나를 가리키는 price와 달리 가격을 정하는 방식까지 포함할 수 있어요.
+affordability|We chose this model for its affordability.|가격이 부담스럽지 않아서 이 모델을 골랐어요.
+downside|The only downside is the long wait for delivery.|한 가지 아쉬운 점은 배송을 오래 기다려야 한다는 거예요.
+perk|Free gift wrapping is a nice perk of membership.|무료 선물 포장은 꽤 좋은 회원 혜택이에요.
+courier doorstep|The courier left the box on my doorstep.|배송 기사님이 상자를 집 앞에 두고 가셨어요.
+dispatch|You'll receive an email upon dispatch.|상품이 발송되면 이메일을 받으실 거예요.|발송 안내에서 upon dispatch는 발송하는 즉시라는 뜻이에요.
+postage|Does the price include return postage?|가격에 반송 우편 요금도 포함되어 있나요?
+shipping handling|How much do you charge for shipping and handling?|배송비와 취급 수수료가 얼마인가요?|shipping and handling은 상품 포장과 발송에 드는 비용을 함께 가리킬 때 써요.
+tracking|Could you send me the tracking number again?|운송장 번호를 다시 보내 주실래요?|배송 조회 번호를 물을 때 쓰는 말이에요.|track a package · 배송을 조회하다
+sender recipient|Write the names of both the sender and the recipient.|보내는 사람과 받는 사람 이름을 모두 적어 주세요.
+tariff|The new tariff raised the cost of imported steel.|새 관세 때문에 수입 철강 가격이 올랐어요.
+freight|Most of the freight arrives by rail.|화물 대부분은 철도로 도착해요.
+preorder|Can I place a preorder for the new edition?|새 판을 예약 주문할 수 있을까요?|place an order와 같은 방식으로 place a preorder를 써요.
+backorder|My desk is still on backorder.|제가 주문한 책상은 아직 재입고를 기다리고 있어요.|on backorder는 주문은 받았지만 재고가 없어 입고를 기다리는 상태예요.
+stockpile|We keep a small stockpile of boxes for busy weekends.|주말에 바쁠 때를 대비해 상자를 조금 비축해 둬요.
+overstock|The warehouse sale helped us clear out our overstock.|창고 할인 행사로 남는 재고를 정리할 수 있었어요.
+inspection|The shipment is waiting for inspection at the port.|화물이 항구에서 검사를 기다리고 있어요.
+haggle|Do people usually haggle over prices at this market?|이 시장에서는 보통 가격을 흥정하나요?|haggle over 뒤에는 흥정하는 대상이 와요.|haggle with a seller · 판매자와 흥정하다
+splurge|I decided to splurge on a good pair of running shoes.|큰맘 먹고 좋은 러닝화 한 켤레를 사기로 했어요.
+overspend|It's easy to overspend during a big sale.|대규모 할인 행사 때는 예산을 넘겨 쓰기 쉬워요.
+underpay:underpaid|I just realized I underpaid you by five dollars.|방금 보니 제가 5달러를 덜 드렸네요.
+overpay:overpaid|I think I overpaid for this jacket.|이 재킷을 너무 비싸게 산 것 같아요.|overpay for 뒤에 값을 많이 치른 물건을 붙여요.
+renew|Will my subscription renew automatically?|구독이 자동으로 갱신되나요?
+replenish|We need to replenish our stock before the weekend.|주말이 오기 전에 재고를 채워야 해요.
+customize|Can I customize the size and color?|크기와 색상을 원하는 대로 바꿀 수 있나요?
+personalize|Would you like to personalize the card with a message?|카드에 직접 고른 문구를 넣으시겠어요?
+engrave|Could you engrave my initials on the back?|뒷면에 제 이니셜을 새겨 주실 수 있나요?
+shorten tailor|The tailor offered to shorten the sleeves.|재단사가 소매를 줄여 주겠다고 했어요.
+lengthen|Is there enough fabric to lengthen this skirt?|이 치마 길이를 늘릴 만큼 여분의 천이 있나요?
+loosen|Could you loosen the strap a little?|끈을 조금 느슨하게 해 줄래요?
+tighten|Pull this end to tighten the belt.|이쪽 끝을 당기면 벨트가 조여져요.
+widen|Can you widen the opening of this bag?|이 가방 입구를 더 넓혀 주실 수 있나요?
+outgrow:outgrew|My son outgrew these shoes in three months.|아들이 석 달 만에 자라서 이 신발이 작아졌어요.|옷이나 신발을 목적어로 쓰면 몸이 자라서 더 이상 맞지 않는다는 뜻이에요.
+resell|I plan to resell my textbooks at the end of the semester.|학기 말에 교재를 되팔 계획이에요.
+outbid|Someone outbid me at the last second.|마지막 순간에 누가 저보다 더 높은 값을 불렀어요.
+undercut|Online sellers can sometimes undercut local stores.|온라인 판매자가 동네 가게보다 더 싸게 팔 수 있는 경우도 있어요.
+outsell:outsold|The paperback outsold the hardcover last month.|지난달에는 종이 표지 책이 양장본보다 더 많이 팔렸어요.
+reorder|Can I reorder the same items with one click?|클릭 한 번으로 같은 상품을 다시 주문할 수 있나요?
+garment|Check the label before washing the garment.|옷을 세탁하기 전에 라벨을 확인하세요.|garment는 옷 한 벌을 셀 수 있게 나타내는 말이에요. 주로 상품 설명이나 세탁 안내에 나와요.
+apparel footwear|The second floor is for sports apparel and footwear.|2층은 운동복과 운동화 매장이에요.|apparel은 의복을 통틀어 말하며 주로 매장이나 업계에서 써요.
+attire|What kind of attire is appropriate for the ceremony?|행사에는 어떤 복장이 적절한가요?|어떤 자리에 맞춰 차려입는 옷을 말할 때 자주 써요.|formal attire · 정장 차림
+accessory|A scarf is my favorite winter accessory.|겨울 액세서리 중에서는 목도리를 가장 좋아해요.
+seamstress alteration:alterations|The seamstress can make a few alterations by Friday.|재봉사가 금요일까지 몇 군데 수선해 줄 수 있대요.
+patch|I sewed a patch over the hole in my jeans.|청바지에 구멍이 난 자리에 천을 덧대어 꿰맸어요.
+embroidery delicate|I love the delicate embroidery on the collar.|옷깃에 놓인 섬세한 자수가 정말 마음에 들어요.
+stitch|One stitch has come loose near the pocket.|주머니 근처에서 바느질이 한 땀 풀렸어요.
+wrinkle:wrinkles|How do I get the wrinkles out of this shirt?|이 셔츠의 주름은 어떻게 펴죠?
+crease|There's a sharp crease where I folded the skirt.|치마를 접었던 자리에 선명한 접힌 자국이 있어요.|구겨져 생긴 잔주름은 wrinkle, 접거나 눌러서 선이 생긴 자국은 crease라고 해요.
+pleat:pleats|This skirt has two pleats in the front.|이 치마 앞쪽에는 주름 장식이 두 개 있어요.
+textile|The old textile factory is now an art gallery.|예전의 직물 공장이 지금은 미술관이 됐어요.
+velvet|The ring came in a blue velvet box.|반지가 파란 벨벳 상자에 담겨 왔어요.
+linen breathable|I like linen shirts because they're light and breathable.|리넨 셔츠는 가볍고 통풍이 잘돼서 좋아요.
+nylon polyester|Is the lining nylon or polyester?|안감은 나일론인가요, 폴리에스터인가요?
+suede|Do these boots come in brown suede?|이 부츠는 갈색 스웨이드로도 나오나요?
+fleece|This jacket has a soft fleece lining.|이 재킷 안감은 부드러운 플리스예요.
+canvas durable|I need a durable canvas bag for my tools.|공구를 넣을 튼튼한 캔버스 가방이 필요해요.
+cashmere|I bought my mother a cashmere sweater.|어머니께 캐시미어 스웨터를 사 드렸어요.
+plaid|Do you have this scarf in a different plaid?|이 스카프에 다른 체크무늬도 있나요?
+satin|The dress has a wide satin ribbon at the waist.|원피스 허리에 폭이 넓은 새틴 리본이 달려 있어요.
+elastic|The elastic in these shorts is worn out.|이 반바지의 고무줄이 늘어났어요.
+fringe|The shawl has a long fringe along one edge.|숄 한쪽 가장자리에 긴 술 장식이 달려 있어요.
+yarn|How much yarn do I need to knit a hat?|모자 하나를 뜨려면 뜨개실이 얼마나 필요해요?
+silhouette|The wide belt changes the silhouette of the dress.|폭이 넓은 벨트를 매면 원피스의 실루엣이 달라져요.
+brooch clasp|The clasp on this brooch is broken.|이 브로치의 잠금쇠가 망가졌어요.|brooch는 끝에 ch 소리가 나고 앞부분은 go의 모음으로 발음해요.
+trademark|The company's trademark appears on the inside label.|안쪽 라벨에 회사 상표가 표시돼 있어요.
+chic|That short jacket looks very chic on you.|짧은 재킷을 입으니 아주 세련돼 보여요.
+elegant timeless|The watch has a timeless, elegant design.|유행을 타지 않는 우아한 디자인의 시계예요.
+vintage|We found a vintage leather bag at the flea market.|벼룩시장에서 오래된 멋이 있는 가죽 가방을 찾았어요.
+flattering|That shade of blue is really flattering on you.|그 파란색이 정말 잘 어울려요.|옷이나 색이 사람을 돋보이게 한다는 뜻으로 쓸 수 있어요.
+snug|The fit is a little snug around the shoulders.|어깨 부분이 살짝 끼네요.
+stretchy|Is the waistband stretchy enough to be comfortable?|허리 부분이 편하게 입을 만큼 잘 늘어나나요?
+flimsy|The handle feels too flimsy for such a heavy bag.|이렇게 무거운 가방에 달린 손잡이치고는 너무 약해 보여요.
+fragile sturdy|Could you put these fragile items in a sturdy box?|이 깨지기 쉬운 물건들을 튼튼한 상자에 담아 주실래요?
+transparent opaque|Would you prefer a transparent lid or an opaque one?|투명한 뚜껑이 좋으세요, 아니면 불투명한 뚜껑이 좋으세요?
+unisex|Is this a unisex design?|이 디자인은 남녀 공용인가요?
+synthetic|The filling is made of synthetic fibers.|충전재는 합성 섬유로 만들었어요.
+biodegradable|Do you sell biodegradable trash bags?|생분해되는 쓰레기봉투를 파나요?
+recyclable|Which parts of the packaging are recyclable?|포장재 중 어떤 부분을 재활용할 수 있나요?
+nonrefundable|I didn't realize the deposit was nonrefundable.|예약금을 돌려받을 수 없다는 걸 몰랐어요.
+economical|Is it more economical to buy the larger size?|큰 사이즈로 사는 게 더 경제적인가요?
+sensible|A smaller suitcase seems like a sensible choice.|작은 여행 가방을 고르는 게 합리적일 것 같아요.
+excessive|That seems like an excessive amount of packaging for one pen.|펜 한 자루에 포장이 너무 과한 것 같아요.
+optional|Is the extended warranty optional?|보증 기간 연장은 선택 사항인가요?

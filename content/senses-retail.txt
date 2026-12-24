@@ -40,3 +40,18 @@ fancy|2|쇼핑/음식|형용사|화려한/고급의/고급스러운/멋진|특�
 fancy|3|일상/음식|동사|~하고 싶다/원하다/당기다|영국에서 간식이나 음료를 권할 때|Do you fancy a cup of tea?|차 한 잔 할래요?
 compact|2|쇼핑/여행|형용사|소형의/아담한/작은|가방 안에 쉽게 들어가는 크기|I need a compact camera for my trip.|여행에 쓸 소형 카메라가 필요해요.
 compact|4|자연/기술|동사|다지다/압축하다/꾹 누르다|흙을 누르고 단단하게 만들 때|The workers used a roller to compact the soil.|작업자들이 롤러로 흙을 다졌어요.|kəmˈpækt
+clerk|3|쇼핑|명사|점원/판매원|매장에서 손님에게 물건을 찾아 줄 때|The clerk helped me find the right size.|점원이 알맞은 사이즈를 찾아줬어요.
+clerk|3|직장/여행|명사|사무원/직원/담당 직원|시설의 접수 창구에서 일하는 사람|The desk clerk gave us a map of the hotel.|프런트 직원이 호텔 안내도를 줬어요.
+original|3|쇼핑/일상|형용사|원래의/최초의/본래의|바뀌기 전의 것을 가리킬 때|Do you still have the original receipt?|처음에 받은 영수증을 아직 가지고 계세요?
+original|3|취미/학교|형용사|독창적인/참신한|다른 작품과 달리 새로운 아이디어가 돋보일 때|What an original idea for a play!|연극 소재로 정말 참신한 생각이네요!
+original|4|학교/직장|명사|원본/원작|복사본과 대조할 때|Please keep the original and send a copy.|원본은 보관하고 사본을 보내 주세요.
+tag|3|쇼핑|명사|꼬리표/가격표/태그|옷에 금액이 적힌 작은 종이가 달려 있을 때|The price on the tag is different.|가격표에 적힌 금액이 달라요.
+tag|3|일상/직장|명사|이름표/명찰/표찰|행사장에서 사람을 알아보려고 달 때|I forgot to put on my name tag.|깜빡하고 이름표를 안 달았어요.
+tag|4|기술|동사|태그하다/태그를 달다/표시하다|인터넷 사진에 함께 찍은 사람의 계정을 연결할 때|Can you tag me in that picture?|저 사진에 저를 태그해 주실래요?
+chain|3|쇼핑/음식|명사|체인점/체인/연쇄점|같은 상호로 여러 곳에서 영업할 때|This bakery is part of a national chain.|이 빵집은 전국 체인점 중 하나예요.
+chain|3|일상/취미|명사|사슬/쇠사슬/체인|자전거의 페달과 뒷바퀴를 잇는 부품|The chain came off my bike again.|자전거 체인이 또 빠졌어요.
+promote|3|쇼핑/직장|동사|홍보하다/판촉하다/광고하다|새 상품을 널리 알릴 때|We made a short video to promote the event.|행사를 홍보하려고 짧은 영상을 만들었어요.
+promote|3|직장|동사|승진시키다/진급시키다|더 높은 직책을 맡길 때|They decided to promote her to manager.|그녀를 관리자로 승진시키기로 했어요.
+promote|4|건강/사회|동사|촉진하다/장려하다/증진하다|바람직한 변화나 발전을 도울 때|The program aims to promote healthy eating.|이 프로그램은 건강한 식습관을 장려하는 게 목표예요.
+patron|3|쇼핑/음식|명사|단골손님/고객/손님|가게를 꾸준히 이용하는 사람|He's been a regular patron of this cafe for years.|그분은 여러 해 동안 이 카페의 단골손님이었어요.
+patron|4|취미/사회|명사|후원자/지원자|예술 활동을 경제적으로 돕는 사람|She became a patron of the arts.|그녀는 예술 후원자가 됐어요.

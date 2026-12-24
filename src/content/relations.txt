@@ -288,3 +288,13 @@ flowerpot pot:화분
 decay decompose
 deforestation / reforestation
 shed:창고 barn
+buyer / seller
+importer / exporter
+shorten / lengthen
+loosen / tighten
+underpay / overpay
+transparent / opaque
+sturdy durable / flimsy
+chic stylish
+formal / informal
+attendance / absence

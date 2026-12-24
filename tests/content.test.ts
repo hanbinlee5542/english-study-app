@@ -766,11 +766,15 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
  }
  expect([...missing.keys()]).toEqual([])
 },30000)
-it('F04, P01 uses the precise sense in each introduction, facial expression and argument exercise',()=>{
+it('F04, P01 uses the contextual sense throughout school, shopping, emotions and essay exercises',()=>{
  for(const [select,lemma,gloss,min] of [
   [(i:Item)=>i.slot==='study-edit','introduction','서론',37],
   [(i:Item)=>i.pattern==='mood-acting','expression','표정',60],
   [(i:Item)=>i.pattern==='debate-evidence','argument','주장',81],
+  [(i:Item)=>i.pattern==='shop-online-stock','clerk','점원',90],
+  [(i:Item)=>i.pattern==='shop-card','original','원래의',90],
+  [(i:Item)=>i.pattern==='shop-error','tag','꼬리표',90],
+  [(i:Item)=>i.slot==='mine-badge'||i.slot==='mine-handle','tag','이름표',58],
  ] as const){
   const samples=baseItems.filter(select)
   expect(samples.length,lemma).toBeGreaterThanOrEqual(min)
@@ -910,6 +914,7 @@ it('P02, C06 accepts only reviewed spelling variants and respects the selected m
  expect(findWord('sown')?.en).toBe('sow')
  expect(findWord('tree houses')?.en).toBe('treehouse')
  expect(findWord('trimmed')?.en).toBe('trim')
+ expect(findWord('tagging')?.ko).toBe('태그하다')
  expect(findWord('fungi')?.en).toBe('fungus')
  expect(findWord('larvae')?.en).toBe('larva')
  expect(findWord('colours')?.en).toBe('color')

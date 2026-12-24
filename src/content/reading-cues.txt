@@ -1050,3 +1050,18 @@ secondary|이차적인|@ concern/issue/factor/role;@ to
 statement|진술|gave/made a @ to the police;witness @
 statement|성명|issued/released a @;official/public/joint @
 statement|명세서|bank/card/monthly @
+clerk|점원|store/sales @;the @ told/helped
+clerk|사무원|desk/office/bank/court @
+original|원래의|@ receipt/price/form/plan/packaging
+original|독창적인|@ idea/ideas/song/story/design
+original|원본|keep/lost/have the @;the @ and a
+tag|꼬리표|price on the @;price @;remove the @
+tag|이름표|name/luggage/baggage @
+tag|태그하다|@ me/you/us/them/him/her in
+chain|체인점|national/restaurant/retail/hotel @;@ of stores/restaurants
+chain|사슬|bike/bicycle @;@ came off
+promote|홍보하다|@ the/our event/product/sale/book;@ new products
+promote|승진시키다|@ her/him/me/them to;@ to manager
+promote|촉진하다|@ healthy/growth/health/equality
+patron|단골손님|regular/loyal @
+patron|후원자|@ of the arts;@ of art

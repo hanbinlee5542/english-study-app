@@ -443,3 +443,5 @@ trowel trowels
 silo silos
 @degree
 thorny thornier thorniest
+@verb
+input inputs inputted inputting

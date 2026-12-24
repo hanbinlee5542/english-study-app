@@ -1132,3 +1132,24 @@ shared|공유되는|a/the/our @ folder/document/account
 hidden|숨겨진|@ files/fees/costs
 missing|빠진|@ information/data/word/words/files
 protected|보호된|@ file/folder/area
+feature|특징|best/main @ of this house/building;distinctive @
+feature|기능|search/chat/translation @;app @
+feature|출연시키다|podcast/show @ a;@ interviews with
+feature|이목구비|facial @
+input|입력|user/keyboard/voice @;@ field/device
+input|의견|your/their @ on;thanks for your @
+input|투입|@ costs/prices
+input|입력하다|please @ your/the;to @ data
+output|출력|program/audio/video @;the @ appears;@ device
+output|생산량|factory/industrial/annual @;doubled its @
+icon|아이콘|camera/app/settings/menu/search @;tap the @
+icon|상징|fashion/pop/cultural/style @;an @ of
+storage|저장 공간|out of @;cloud/phone/file @;@ on my phone
+storage|보관|for @;in @;@ box/room/unit
+dock|거치대|charging/laptop @
+dock|부두|at the @;ferry/boat @
+dock|접안하다|ship will @;ferry/ship @ at
+startup|시작|at/during/on @;@ time/disk
+startup|신생 기업|tech/software/local @;founded a @
+visibility|가시성|reduced/poor/low @;@ was poor
+visibility|공개 범위|@ of my/your posts;profile @;@ settings

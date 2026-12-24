@@ -165,28 +165,42 @@ export function Detail({item,close}:{item:Item,close:()=>void}){
    setPath(found<0?[...path.slice(0,-1),{item:active.item,position},{item:target}]:path.slice(0,found+1))
  }
  const back=()=>setPath(stack=>stack.length>1?stack.slice(0,-1):stack)
- return <WordSheet key={active.item.id+'|'+active.item.ko} {...active} close={close} earlier={path.at(-2)?.item} inspect={inspect} back={back}/>
+ const earlier=path.at(-2)?.item
+ const [editing,setEditing]=useState<Meta|null>(null)
+ return <Dialog title={editing?'표현 편집':'표현 상세'} close={close} wide pinned
+  navigation={earlier&&!editing&&<button type="button" className="text-action accent back-word" onClick={back}><ArrowLeft size={17}/><span>이전 표현 · {earlier.en} ({earlier.ko})</span></button>}>
+   <WordSheet key={active.item.id+'|'+active.item.ko} {...active} close={close} inspect={inspect} editing={editing} setEditing={setEditing}/>
+ </Dialog>
 }
 
-function WordSheet({item,position,close,earlier,back,inspect}:DetailEntry&{close:()=>void,earlier?:Item,back:()=>void,inspect:(other:Item,position:ReadingPosition)=>void}){
+function WordSheet({item,position,close,inspect,editing,setEditing}:DetailEntry&{
+ close:()=>void,inspect:(other:Item,position:ReadingPosition)=>void,editing:Meta|null,setEditing:(meta:Meta|null)=>void
+}){
  const body=useRef<HTMLDivElement>(null)
  useLayoutEffect(()=>{
    const sheet=body.current
    const dialog=sheet?.closest('dialog')
-   if(!position||!sheet||!dialog)return
+   if(!sheet||!dialog?.open)return
+   // Keep the same modal while following a word, so native focus and backdrop
+   // transitions do not scroll the reader or expose the page behind the dialog.
+   if(!position){
+    dialog.scrollTop=0
+    dialog.querySelector<HTMLButtonElement>('header button')?.focus({preventScroll:true})
+    return
+   }
    const opener=Array.from(sheet.querySelectorAll<HTMLButtonElement>('button[data-lookup]')).find(b=>b.dataset.lookup===position.lookup)
-   dialog.scrollTop=position.scroll
    opener?.focus({preventScroll:true})
+   dialog.scrollTop=position.scroll
    if(opener){
     const {top,bottom}=opener.getBoundingClientRect(),bounds=dialog.getBoundingClientRect()
     const start=dialog.querySelector('header')?.getBoundingClientRect().bottom??bounds.top
-    if(top<start||bottom>bounds.bottom)opener.scrollIntoView({block:'nearest'})
+    if(top<start-1)dialog.scrollTop+=Math.floor(top-start)-5
+    else if(bottom>bounds.bottom+1)dialog.scrollTop+=Math.ceil(bottom-bounds.bottom)+5
    }
  },[position])
  const {profile:p,progress,changeMeta,start,route}=useApp()
  const m=p.meta[item.id]??emptyMeta()
  const stored=savedItem(item,m)
- const [editing,setEditing]=useState<Meta|null>(null)
  const [memo,setMemo]=useState(m.memo),[folder,setFolder]=useState(m.folder),[tags,setTags]=useState(m.tags.join(', '))
  const [ko,setKo]=useState(item.ko),[example,setExample]=useState(item.example??'')
  const tracks=progress.byItem.get(item.id)??[]
@@ -210,9 +224,7 @@ function WordSheet({item,position,close,earlier,back,inspect}:DetailEntry&{close
    close()
  }
  const focus=(type:Task)=>{close();start('집중 학습',[{item,type}])}
- return <Dialog title={editing?'표현 편집':'표현 상세'} close={close} wide pinned
-  navigation={earlier&&!editing&&<button type="button" className="text-action accent back-word" onClick={back}><ArrowLeft size={17}/><span>이전 표현 · {earlier.en} ({earlier.ko})</span></button>}>
-   <div className="stack" ref={body}>
+ return <div className="stack" ref={body}>
     <div className="spread wrap">
      <h2 lang="en">{item.en}</h2>
      <div className="row entry-tools"><Listen phrase={item.en}/><button type="button" aria-label="즐겨찾기" aria-pressed={m.favorite} className="icon" onClick={()=>changeMeta(item.id,favoriteChange(item,m))}><Star size={20} fill={m.favorite?'#ffbc46':'none'} color={m.favorite?'#ecaa34':'currentColor'}/></button><Save item={item}/></div>
@@ -244,5 +256,4 @@ function WordSheet({item,position,close,earlier,back,inspect}:DetailEntry&{close
      {route.page!=='study'&&<button className="primary" disabled={!item.ko.trim()} onClick={()=>focus(item.level<3?'spelling':'write')}>집중 학습</button>}
     </>}
    </div>
- </Dialog>
 }

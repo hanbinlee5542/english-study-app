@@ -2,7 +2,8 @@ import type {Item} from '../domain/model'
 import {inSense} from '../domain/senses'
 import {contractions} from '../domain/grade'
 import {actionFor,adjectiveAt,expressionAt} from './anchors'
-import {formCandidates,pairedSpelling} from './forms'
+import {auxiliaryAt} from './auxiliaries'
+import {formCandidates,pairedSpelling,findWord} from './forms'
 import cues from './reading-cues.txt?raw'
 
 type Rule={gloss:string,before:string[][],after:string[][]}
@@ -62,7 +63,7 @@ function inState(item:Item,word:string,candidates:Item[]){
  return relevant.length===1?relevant[0]:relevant.find(i=>i.ko===stateGlosses[word])
 }
 
-export type WordLink={item:Item,token:string,ambiguous:boolean,choices?:Item[]}
+export type WordLink={item:Item,token:string,ambiguous:boolean,choices?:Item[],grammar?:string}
 export function wordLinks(item:Item):WordLink[]{
  if(item.level===1)return []
  const action=actionFor(item)
@@ -70,13 +71,15 @@ export function wordLinks(item:Item):WordLink[]{
  // Numbers can disambiguate a following word without becoming dictionary links.
  const original=raw.includes('')?item.en.trim().split(/\s+/):[]
  const words=raw.map((w,index)=>!w&&/^[+-]?\d+(?:[.,]\d+)?[°,.?!]?$/.test(original[index])?'#':w.toLowerCase())
- const other=new Set(notation(item.en).map(note=>note.short))
+ const notes=notation(item.en)
+ const other=new Set(notes.map(note=>note.short))
+ const expanded=new Map(notes.filter(note=>note.short.includes("'")).map(note=>[note.short,note.long]))
  const result=new Map<string,WordLink>()
  function add(word:Item,token:string,choices?:Item[]){
   const key=choices?'?'+token.toLowerCase():word.id+'|'+word.ko
   if(!result.has(key))result.set(key,{item:word,token,ambiguous:!!choices,choices})
  }
- let particle=-1
+ let particle=-1,helper=-1
  for(let index=0;index<words.length;index++){
   if(index===particle)continue
   const word=words[index]
@@ -100,6 +103,20 @@ export function wordLinks(item:Item):WordLink[]{
    continue
   }
   if(action&&index>=action.offset&&index<action.offset+action.skip)continue
+  if(index===helper)continue
+  if(index!==action?.offset){
+   const role=auxiliaryAt(words,index,expanded.get(token))
+   if(role){
+    const entry=findWord(role.lemma)
+    if(entry){
+     const cue=raw.slice(role.start??index,role.end+1).join(' ')
+     const key='!'+role.name+'|'+cue.toLowerCase()
+     result.set(key,{item:entry,token:cue,ambiguous:false,grammar:role.name})
+     helper=role.skip??-1
+     continue
+    }
+   }
+  }
   if(other.has(token)||other.has(token+' '+raw[index+1])||other.has(raw[index-1]+' '+token))continue
   const pair=pairedSpelling(word,words[index+1])
   if(pair&&(!action||action.offset!==index&&action.offset!==index+1)){

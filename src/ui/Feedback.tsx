@@ -59,7 +59,7 @@ function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup
    group.querySelector('button')?.scrollIntoView({block:'nearest'})
   }
  },[selected])
- return <div><strong>{links.some(link=>link.item.level===2)?'문장 속 단어와 표현':'문장 속 단어'}</strong><div className="chips word-links" onKeyDown={event=>{
+ return <div><strong>{links.some(link=>link.grammar)?'문장 속 단어와 문법':links.some(link=>link.item.level===2)?'문장 속 단어와 표현':'문장 속 단어'}</strong><div className="chips word-links" onKeyDown={event=>{
     if(event.key!=='Escape'||!selected)return
     event.preventDefault()
     event.stopPropagation()
@@ -67,7 +67,8 @@ function DictionaryLinks({links,lookup,selected,select}:{links:WordLink[],lookup
     if(opener instanceof HTMLButtonElement)opener.focus()
     select('')
   }}>
-  {links.map(({item,token,choices:meanings})=>{
+  {links.map(({item,token,choices:meanings,grammar})=>{
+    if(grammar)return <GrammarLink key={'!'+grammar+'|'+token} name={grammar} cue={token}/>
     if(!meanings)return <button key={item.id+'|'+item.ko} type="button" {...lookup(item)}>
      <span lang="en">{token.toLowerCase()!==item.en.toLowerCase()?token+' → ':''}{item.en}</span> · {item.ko}
     </button>

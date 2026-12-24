@@ -7,7 +7,7 @@ export const grammar:GrammarEntry[]=[
  ['be동사','주어 + am / are / is + 상태','I에는 am, you와 복수에는 are, he·she·it에는 is를 붙여요. 형용사가 어떤 상태인지 설명해요.',"I'm hungry.",'배가 고파요.'],
  ['현재 시제','주어 + 동사원형 / 동사-s','습관과 일반적인 사실에 써요. he·she·it처럼 3인칭 단수 주어 뒤에서는 보통 -s를 붙여요.','She takes the bus every day.','그녀는 매일 버스를 타요.'],
  ['현재진행형','am / are / is + 동사-ing','지금 일어나고 있거나 현재 진행 중인 일을 말해요.','They are making dinner.','그들은 저녁을 준비하고 있어요.'],
- ['현재완료','have / has + 과거분사','과거의 일이 지금과 연결될 때 써요. 완료된 정확한 과거 시점을 말할 때는 보통 과거형을 사용해요.',"I've lost my keys.",'열쇠를 잃어버려서 지금 없어요.'],
+ ['현재완료','have / has + 과거분사','과거의 경험이나 지금까지 이어지는 일, 지금도 남아 있는 결과를 말해요. yesterday처럼 지난 시점을 밝힐 때는 보통 과거형을 써요.',"I've lost my keys.",'열쇠를 잃어버려서 지금 없어요.'],
  ['현재완료진행','have / has been + 동사-ing','과거부터 이어진 활동 자체나 지속 기간을 강조해요.',"I've been waiting for an hour.",'한 시간째 기다리고 있어요.'],
  ['과거완료','had + 과거분사','과거의 한 시점을 기준으로 그보다 먼저 일어난 일을 표현해요.','The bus had already left when I arrived.','제가 도착했을 때 버스는 이미 떠났어요.'],
  ['조동사','can / could / should + 동사원형','주어와 관계없이 조동사 다음에는 동사원형을 써요. could로 정중한 부탁을 할 수 있어요.','Could you call me later?','나중에 전화해 주시겠어요?'],
@@ -87,6 +87,18 @@ export const grammar:GrammarEntry[]=[
  ['only로 시작하는 도치','Only after + 주어 + 동사, 조동사 + 주어 + 동사','어떤 일이 있고 나서야 다음 일이 일어났다고 강조해요. after로 시작하는 부분은 평소 어순을 유지하고 주절에서만 조동사를 주어 앞으로 옮겨요.','Only after I got home did I notice the mistake.','집에 와서야 실수를 알아차렸어요.'],
  ['둘 중 하나 또는 둘 다 아님','either + 단수 명사 / neither + 단수 명사','either는 두 가지 중 어느 하나, neither는 두 가지 모두 해당되지 않을 때 써요. 둘을 가리키는 말이 이미 있다면 either of them이나 neither of them으로도 표현할 수 있어요.','Either day is fine, but neither time works for me.','날짜는 어느 쪽이든 괜찮지만 시간은 둘 다 안 돼요.'],
  ['두 가지를 잇는 접속사','either A or B / neither A nor B','둘 중 선택할 때는 either와 or를, 둘 다 부정할 때는 neither와 nor를 짝지어 써요. A와 B에는 역할이 같은 말을 나란히 놓아요.',"The shop sells neither tea nor coffee.",'그 가게에서는 차도 커피도 팔지 않아요.'],
+ ["과거완료진행","had been + 동사-ing","과거의 한 시점까지 어떤 활동이 계속되고 있었음을 나타내요. 얼마나 오래 이어졌는지 함께 말할 수 있어요.","I had been walking for an hour when it started to rain.","비가 내리기 시작했을 때 저는 한 시간째 걷고 있었어요."],
+ ["완료 수동태","have / has / had been + 과거분사","주어가 겪은 일이 기준 시점까지 일어났음을 나타내요. have와 has는 현재, had는 과거를 기준으로 해요.","The meeting has been canceled.","회의가 취소됐어요."],
+ ["진행 수동태","am / are / is / was / were + being + 과거분사","주어가 어떤 동작의 대상이고 그 일이 진행 중일 때 써요. being을 과거분사 앞에 넣어요.","The package is being weighed.","지금 소포의 무게를 재고 있어요."],
+ ["의무와 필요","have to / has to / had to + 동사원형","상황 때문에 무언가를 해야 한다고 말할 때 써요. do not have to는 할 필요가 없다는 뜻이에요.","I have to leave early today.","오늘은 일찍 떠나야 해요."],
+ ["일반동사 의문문","Do / Does / Did + 주어 + 동사원형?","질문하는 역할은 do가 맡아요. 현재는 주어에 따라 do나 does, 과거는 did를 쓰고 뒤의 동사는 원형으로 두세요.","Did you lock the door?","문 잠갔어요?"],
+ ["일반동사 부정문","주어 + do / does / did + not + 동사원형","행동을 하지 않는다고 말할 때 not을 붙여요. 말할 때는 don’t, doesn’t, didn’t로 줄여 쓰기도 해요.","She doesn't drink coffee.","그녀는 커피를 마시지 않아요."],
+ ["과거에 대한 가정","would have + 과거분사","과거에 조건이 달랐으면 어떤 결과가 생겼을지 말해요. 앞의 조건을 이미 알고 있다면 결과만 말할 수도 있어요.","I would have waited if I had known.","알았더라면 기다렸을 텐데요."],
+ ["과거의 가능성","could / may / might have + 과거분사","이미 일어난 일에 대해 가능성을 말해요. could have는 할 수 있었지만 실제로는 하지 않은 일에도 써요.","We could have taken the bus.","우리는 버스를 탈 수도 있었어요."],
+ ["미래완료","will have + 과거분사","미래의 어느 시점까지 일이 끝나 있을 것으로 예상할 때 써요.","I will have finished the report by noon.","정오까지는 보고서를 끝냈을 거예요."],
+ ['아직 하지 않은 일','have / has yet to + 동사원형','지금까지 일어나지 않았거나 앞으로 해야 할 일을 나타내요. not을 따로 붙이지 않아요.','We have yet to hear back from the hotel.','아직 호텔에서 답이 오지 않았어요.'],
+ ['완료 분사구문','Having + 과거분사, 주어 + 동사','주절의 일보다 먼저 끝난 행동을 문장 앞에 놓아요. 두 행동을 하는 사람이 같아야 해요.','Having finished my homework, I went for a walk.','숙제를 마치고 산책을 나갔어요.'],
+ ['가정법 도치','Had + 주어 + 과거분사, 주어 + would / could / might have + 과거분사','과거를 다르게 가정할 때 if를 빼고 had를 주어 앞으로 보낼 수 있어요. Had I known은 If I had known과 같은 뜻이에요.','Had I known about the delay, I would have called.','지연된다는 걸 알았더라면 전화를 했을 텐데요.'],
  ['생략','(공통되거나 분명한 말) + 핵심 표현','상황상 뜻이 분명한 말은 가벼운 대화에서 생략하기도 해요. 완전한 문장과 함께 익혀 보세요.','Ready to go?','갈 준비 됐어?']
 ]
 
@@ -115,6 +127,18 @@ function searchKey(value:string){
  return value.toLowerCase().replace(/[‘’]/g,"'").replace(/(?:\.{2,}|[~～…])+/g,'…').replace(/\s+/g,'')
 }
 const patterns=new Map<string,string>([
+ ['아직 하지 않은 일','have yet to|has yet to|had yet to'],
+ ['완료 분사구문','having pp|having p.p.'],
+ ['가정법 도치','had I known|had we known'],
+ ['의무와 필요','have to|has to|had to'],
+ ['일반동사 의문문','do you|does she|did you|do 의문문|did 의문문'],
+ ['일반동사 부정문',"don't|doesn't|didn't|do not|does not|did not|do 부정문"],
+ ['과거완료진행','had been ing|had been doing|과거완료진행형'],
+ ['진행 수동태','be being pp|is being pp|was being pp'],
+ ['완료 수동태','have been pp|has been pp|had been pp|현재완료 수동태|과거완료 수동태'],
+ ['과거에 대한 가정','would have|would have pp'],
+ ['과거의 가능성','could have|might have|may have'],
+ ['미래완료','will have|will have pp'],
  ['이미 지난 일에 대한 아쉬움','I wish|I wish I had|wish had|wish 과거완료'],
  ['과거에 대한 후회','should have|should have pp|should have p.p.'],
  ['사역동사 make','make|make me|makes me|made me|make 목적어 동사원형'],

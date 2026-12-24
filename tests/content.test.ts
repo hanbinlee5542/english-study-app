@@ -599,6 +599,49 @@ it('F04, C06 understands known objects inside separable phrasal verbs and preser
  expect(maskedExample({...entry,example:'She set the money aside on Friday.'})).toBe('She _____ on Friday.')
 })
 
+it('F04 links auxiliary constructions to the grammar of this sentence and keeps the main verb',()=>{
+ const inspect=(en:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'})
+ for(const [line,token,grammar,verb] of [
+  ['The bus has stopped.','has stopped','현재완료','stop'],
+  ["I've already sent it.","I've already sent",'현재완료','send'],
+  ['A chick has just hatched.','has just hatched','현재완료','hatch'],
+  ['They had already left.','had already left','과거완료','leave'],
+  ['A bird is flying.','is flying','현재진행형','fly'],
+  ["I'm waiting for a friend.","I'm waiting",'현재진행형','wait'],
+  ['We were listening.','were listening','과거진행형','listen'],
+  ['I have been waiting.','have been waiting','현재완료진행','wait'],
+  ['The box is being weighed.','is being weighed','진행 수동태','weigh'],
+  ['The meeting has been canceled.','has been canceled','완료 수동태','cancel'],
+  ['They had been walking for an hour.','had been walking','과거완료진행','walk'],
+  ['How long have you been feeling sick?','have you been feeling','현재완료진행','feel'],
+  ['I hate having to leave.','having to leave','의무와 필요','leave'],
+  ['We have yet to finish.','have yet to finish','아직 하지 않은 일','finish'],
+  ['Having tried it, I changed my mind.','Having tried','완료 분사구문','try'],
+  ['I have to leave.','have to leave','의무와 필요','leave'],
+  ['We would probably have left.','would probably have left','과거에 대한 가정','leave'],
+  ['They might never have met.','might never have met','과거의 가능성','meet'],
+  ["I could've waited.","could've waited",'과거의 가능성','wait'],
+  ['She will have finished by noon.','will have finished','미래완료','finish'],
+  ['Did you wash the dishes?','Did you wash','일반동사 의문문','wash'],
+  ["I didn't lock it.","didn't lock",'일반동사 부정문','lock'],
+  ["Don't forget your bag.","Don't forget",'명령문','forget'],
+  ['What I enjoy most about being a teacher is meeting people.','is meeting','동명사','meet'],
+  ['What I enjoy most is meeting people.','is meeting','동명사','meet'],
+  ['Have you ever seen a whale?','Have you ever seen','경험을 묻는 현재완료','see'],
+ ]){
+  const links=inspect(line)
+  expect(links.filter(l=>l.grammar).map(l=>[l.token,l.grammar]),line).toEqual([[token,grammar]])
+  expect(links.some(l=>!l.grammar&&(l.item.en===verb||l.choices?.some(i=>i.en===verb))),line).toBe(true)
+ }
+ for(const line of ['I have a dog.','They have fried chicken.','They have mixed feelings.','Do your homework.','This movie is exciting.','She is happy.','The screen is cracked.','I had enough money.']){
+  expect(inspect(line).some(l=>!!l.grammar),line).toBe(false)
+ }
+ const condition=inspect('Had we known, we could have left sooner.')
+ expect(condition.filter(l=>l.grammar).map(l=>[l.token,l.grammar])).toEqual([['Had we known','가정법 도치'],['could have left','과거의 가능성']])
+ const doTwice=inspect('What do you do?')
+ expect(doTwice.map(l=>l.grammar??l.item.en)).toContain('일반동사 의문문')
+ expect(doTwice.some(l=>l.item.en==='do'&&!l.grammar)).toBe(true)
+})
 it('F04 opens the correct lemma in recurring contexts without guessing an unresolved sense',()=>{
  const word=(en:string,raw:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'}).filter(w=>w.token===raw&&!w.ambiguous).map(w=>w.item.ko)
  for(const {lemma,gloss} of cueEntries){
@@ -894,6 +937,9 @@ it('F04, P01 links every mood and weather slot to the adjective or complete expr
 it('F04 leaves uncertain word links open instead of inventing a translation',()=>{
  const missing=new Map<string,number>()
  const unresolved=new Map<string,number>(),problems:string[]=[]
+ const selected=new Set(process.env.DAYLING_LOOKUP?.toLowerCase().split(',').map(term=>term.trim()).filter(Boolean))
+ const context=selected.size?new Map<string,string[][]>():null
+ const grammarUse=process.env.DAYLING_GRAMMAR?new Map<string,string[]>():null
  const audit=process.env.DAYLING_LINKS==='1' ? new Map<string,string[][]>() : null
  let total=0,open=0
  for(const item of baseItems){
@@ -910,7 +956,23 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
   }
   for(const link of wordLinks(item)){
    total++
-   const id=link.ambiguous?'?'+link.token.toLowerCase():link.item.id+'|'+link.item.ko
+   const id=link.grammar?'!'+link.grammar+'|'+link.token:link.ambiguous?'?'+link.token.toLowerCase():link.item.id+'|'+link.item.ko
+   if(link.grammar){
+    if(!grammarIndex.has(link.grammar))problems.push(item.id+' missing grammar '+link.grammar)
+    if(grammarUse){
+     const group=grammarUse.get(id)??[]
+     group.push(item.en)
+     grammarUse.set(id,group)
+    }
+   }
+   if(context&&!link.grammar){
+    const keys=new Set((link.choices??[link.item]).map(i=>i.en.toLowerCase()))
+    for(const key of keys)if(selected.has(key)){
+     const rows=context.get(key)??[]
+     rows.push([item.pattern??'',item.slot??'',link.token,link.ambiguous?'':link.item.ko,item.en])
+     context.set(key,rows)
+    }
+   }
    if(link.ambiguous&&(link.choices?.length??0)<2)problems.push(item.id+' missing alternatives')
    if(seen.has(id)||link.item.level>2||!link.item.ko||link.item.id===item.id)problems.push(item.id+' / '+id)
    seen.add(id)
@@ -931,6 +993,14 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
   console.log('Word links',total-open,'resolved /',open,'open')
   console.log('Missing '+missing.size+' '+[...missing].sort((a,b)=>b[1]-a[1]).map(([word,n])=>word+'='+n).join(' '))
   console.log([...unresolved].sort((a,b)=>b[1]-a[1]).slice(0,95).map(([word,n])=>word+' '+n).join(' · '))
+ }
+ if(context){
+  mkdirSync('.local',{recursive:true})
+  writeFileSync('.local/lookup.json',JSON.stringify(Object.fromEntries(context)))
+ }
+ if(grammarUse){
+  mkdirSync('.local',{recursive:true})
+  writeFileSync('.local/auxiliaries.json',JSON.stringify(Object.fromEntries(grammarUse)))
  }
  if(audit){
   mkdirSync('.local',{recursive:true})
@@ -1184,7 +1254,7 @@ it('C02 reviews word counts, boundaries and dictionary lookup for every added qu
   for(const line of new Set([item.en,...(item.alt??[]),...(pictureData(item.picture)?.examples??[])])){
    if(audit&&item.picture){
     const links=wordLinks({...item,en:line})
-    audit.set(line,links.map(l=>[l.token,l.item.en,l.item.ko,...(l.choices?.map(i=>i.ko)??[])]))
+    audit.set(line,links.map(l=>[l.token,l.item.en,l.grammar??l.item.ko,...(l.choices?.map(i=>i.ko)??[])]))
    }
    const tokens=tokensOf(line).map(t=>t.toLowerCase())
    const notes=new Set(notation(line).flatMap(note=>note.short.toLowerCase().split(' ')))

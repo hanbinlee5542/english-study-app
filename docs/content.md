@@ -36,7 +36,9 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 
 `src/content/separable.txt`에는 동사와 부사 사이에 넣을 수 있는 목적어를 적는다. 첫 항목은 `content/expressions.txt`의 기본 표현이다. 뜻을 지정하면 해당 목적어일 때 그 뜻을 우선 표시하고, 여러 뜻으로 읽힐 때는 비워 둔다. 붙어 있는 고정 표현을 먼저 찾고 분리형은 등록된 동사 활용과 목적어가 모두 맞을 때만 인식한다. 문장 해설에서는 목적어도 따로 조회할 수 있다. 예문 힌트에서는 분리된 표현을 포함한 구 전체를 가린다.
 
-환경 변수 `DAYLING_LINKS`를 `1`로 설정하고 `pnpm exec vitest run tests/content.test.ts`를 실행하면 `.local/open-choices.json`에 여러 뜻 중 선택이 필요한 표현과 해당 공용 문장, 문형 및 상황 ID가 기록된다. 새 문맥을 연결할 때는 이 파일에서 용례를 대조하고 두 가지로 읽힐 수 있는 조합은 그대로 둔다. 이미 한 가지로 해석한 연결의 정확도는 별도로 확인한다.
+환경 변수 `DAYLING_LINKS`를 `1`로 설정하고 `pnpm exec vitest run tests/content.test.ts`를 실행하면 `.local/open-choices.json`에 여러 뜻 중 선택이 필요한 표현과 해당 공용 문장, 문형 및 상황 ID가 기록된다. 새 문맥을 연결할 때는 이 파일에서 용례를 대조하고 두 가지로 읽힐 수 있는 조합은 그대로 둔다. 이미 한 가지로 해석한 연결의 정확도는 별도로 확인한다. `DAYLING_LOOKUP=have,get`으로 같은 검사를 실행하면 `.local/lookup.json`에서 지정한 표제어에 연결한 문형·상황·표기·선택한 뜻·원문을 확인할 수 있다. 여러 뜻을 제시하는 경우 선택한 뜻을 비워 둔다.
+
+`src/content/auxiliaries.ts`는 have, be, do 등이 문장에서 하는 역할에 따라 동사 묶음을 문법 사전에 연결한다. ‘The bus has stopped.’에서 **has stopped**는 현재완료 해설을 열고, **stopped**는 단어 stop을 연다. ‘I have a bike.’에서는 have의 동사 뜻을 표시한다. `DAYLING_GRAMMAR=1`로 실행하면 `.local/auxiliaries.json`에서 각 문법 묶음의 용례를 검토할 수 있다. 이 규칙은 해설에만 사용하며 답안 채점이나 정답률을 바꾸지 않는다.
 
 ### 발음과 품사 확인
 

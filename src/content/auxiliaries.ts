@@ -1,0 +1,111 @@
+import {formCandidates} from './forms'
+
+const subjects=new Set('i we you he she they it anyone someone everyone'.split(' '))
+const modifiers=new Set('not never always already both also recently still probably certainly nearly almost finally suddenly ever just really previously once often even originally only actually'.split(' '))
+const participles=new Set('been become begun bent bitten blown bought broken brought built caught chosen come cost cut dealt done drawn driven eaten fallen fed felt found flown forgotten forgiven frozen given gone got gotten grown had heard gotten held hidden hit hung kept known left lent let lost made meant met paid put read ridden risen run said seen sent set reset rewritten shown shrunk shut slept sold spent stood stolen stuck sung swept swum taken taught thought thrown told torn understood woken won worn written'.split(' '))
+const passive=new Set('allowed approved asked assigned brought canceled cancelled changed charged chosen collected completed covered delayed delivered designed discovered divided filled finished found given held included installed invited launched made moved offered opened organized paid picked postponed prepared provided published released repaired replaced requested required returned saved scheduled selected sent served shared shown signed sold stored stolen taken tested told trained updated used washed weighed written'.split(' '))
+const progressiveExceptions=new Set('amazing annoying boring challenging confusing disappointing embarrassing encouraging exciting exhausting fascinating freezing frustrating interesting missing moving outstanding relaxing rewarding shocking surprising tiring willing'.split(' '))
+const questionStart=new Set('what when where why how who which often long much many time else usually exactly well'.split(' '))
+const modalPerfect=new Map([
+ ['would','과거에 대한 가정'],['could','과거의 가능성'],['may','과거의 가능성'],['might','과거의 가능성'],
+ ['should','과거에 대한 후회'],['must','과거에 대한 추측'],['will','미래완료']
+])
+
+function base(word:string){
+ return !!word&&formCandidates(word).some(i=>i.pos==='동사'&&i.en===word)
+}
+function ongoing(word:string){
+ return !!word&&word.endsWith('ing')&&!progressiveExceptions.has(word)&&formCandidates(word).some(i=>i.pos==='동사'&&i.en!==word)
+}
+function completed(words:string[],index:number){
+ const word=words[index]
+ if(!word)return false
+ if(participles.has(word))return true
+ if(!word.endsWith('ed'))return false
+ const entries=formCandidates(word)
+ if(!entries.some(i=>i.pos==='동사'&&i.en!==word))return false
+ // Keep "have mixed feelings" and "have fried chicken" out of perfect forms.
+ if(words[index+1]&&!(word==='experienced'&&['pain','nausea','dizziness','heartburn','fatigue'].includes(words[index+1]))&&formCandidates(words[index+1]).some(i=>i.pos==='명사')&&
+    (entries.some(i=>i.pos==='형용사')||['fried','boiled','grilled','baked','roasted','mixed','scrambled','steamed'].includes(word)))return false
+ return true
+}
+function afterAdverbs(words:string[],start:number){
+ let n=start
+ while(n<start+3&&modifiers.has(words[n]))n++
+ return n
+}
+
+function precedingModal(words:string[],index:number){
+ let start=index-1
+ while(start>0&&index-start<=3&&modifiers.has(words[start]))start--
+ const word=words[start]??''
+ const modal=word.endsWith("'ll")?'will':word.endsWith("'d")?'would':word==="won't"?'will':word.replace(/n't$/,'')
+ return {modal,start}
+}
+
+export type Auxiliary={name:string,lemma:string,end:number,start?:number,skip?:number}
+// Mark only the supporting verb. The main verb, subject and adverbs remain searchable.
+export function auxiliaryAt(words:string[],i:number,expansion?:string):Auxiliary|undefined{
+ const w=words[i]
+ const rest=expansion?.toLowerCase().split(' ')
+ const negative=rest?.at(-1)==='not'
+ const form=rest?.at(negative?-2:-1)??w
+ const next=words[i+1]
+ if(!next)return
+ if(['am','is','are','was','were','be'].includes(form)){
+  const past=form==='was'||form==='were'
+  const n=afterAdverbs(words,i+1)
+  const verb=words[n]
+  if(verb==='being'&&passive.has(words[n+1]))return {name:'진행 수동태',lemma:'be',end:n+1,skip:n}
+  if(passive.has(verb)&&!(verb==='used'&&words[n+1]==='to'))return {name:'수동태',lemma:'be',end:n}
+  if(form==='be')return
+  if(verb==='going'&&words[n+1]==='to'&&base(words[n+2]))return {name:past?'과거의 계획':'미래 표현',lemma:'be',end:n+1}
+  if(verb==='being'&&words[n+1]==='able'&&words[n+2]==='to')return {name:'동명사',lemma:'be',end:n+2}
+  const preference=words[0]==='what'&&words[3]==='most'&&
+   ['enjoy','enjoys','love','loves','like','likes','miss','misses'].includes(words[2])
+  if(ongoing(verb)&&(preference||
+     ['hobby','hobbies','pastime'].includes(words[i-1])))return {name:'동명사',lemma:'be',end:n}
+  if(ongoing(verb)||verb==='moving'&&(['along','toward','towards','to','across','through'].includes(words[n+1])||['train','bus','car','truck'].includes(words[i-1])))return {name:past?'과거진행형':'현재진행형',lemma:'be',end:n}
+ }
+ if(['do','does','did'].includes(form)){
+  if(negative||next==='not'){
+   const n=afterAdverbs(words,i+1)
+   if(base(words[n]))return {name:i===0||words[i-1]==='please'?'명령문':'일반동사 부정문',lemma:'do',end:n}
+   return
+  }
+  if(i>0&&!questionStart.has(words[i-1]))return
+  const n=afterAdverbs(words,i+2)
+  if(subjects.has(next)&&base(words[n]))return {name:'일반동사 의문문',lemma:'do',end:n}
+  if(next==='the'||next==='city'){
+   let last=words.length-1
+   if(['today','tomorrow','yesterday','now'].includes(words[last]))last--
+   if(last>i+2&&last-i<=6&&base(words[last]))return {name:'일반동사 의문문',lemma:'do',end:last}
+  }
+ }
+ if(!['have','has','had','having'].includes(form))return
+ if(next==='to'&&base(words[i+2]))return {name:'의무와 필요',lemma:'have',end:i+2}
+ if(next==='yet'&&words[i+2]==='to'&&base(words[i+3]))return {name:'아직 하지 않은 일',lemma:'have',end:i+3}
+ if(form==='having')return i===0&&completed(words,i+1)?{name:'완료 분사구문',lemma:'have',end:i+1}:undefined
+ const conditional=i===0&&form==='had'&&words.some(w=>['would','could','might'].includes(w))&&!words.includes('if')
+ if(conditional&&next==='the'&&formCandidates(words[i+2]??'').some(item=>item.pos==='명사')){
+  const part=afterAdverbs(words,i+3)
+  if(completed(words,part))return {name:'가정법 도치',lemma:'have',end:part}
+ }
+ const inverted=subjects.has(next)&&(!i||questionStart.has(words[i-1])||['never','rarely'].includes(words[i-1]))
+ const n=afterAdverbs(words,i+(inverted?2:1))
+ if(!completed(words,n))return
+ if(conditional&&inverted)return {name:'가정법 도치',lemma:'have',end:n}
+ const prior=precedingModal(words,i)
+ const contracted=rest&&modalPerfect.has(rest[0])?rest[0]:undefined
+ const modal=form==='have'?modalPerfect.get(contracted??prior.modal):undefined
+ if(modal)return {name:modal,lemma:'have',start:contracted?i:prior.start,end:n,skip:words[n]==='been'?n:undefined}
+ if(form==='have'&&prior.modal==='to')return
+ const past=form==='had'
+ if(words[n]==='been'){
+  const main=afterAdverbs(words,n+1)
+  if(ongoing(words[main]))return {name:past?'과거완료진행':'현재완료진행',lemma:'have',end:main,skip:n}
+  if(passive.has(words[main]))return {name:'완료 수동태',lemma:'have',end:main,skip:n}
+ }
+ const name=past?'과거완료':inverted&&next==='you'&&words[i+2]==='ever'?'경험을 묻는 현재완료':'현재완료'
+ return {name,lemma:'have',end:n,skip:words[n]==='been'?n:undefined}
+}

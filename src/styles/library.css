@@ -130,6 +130,11 @@ mark{color:var(--strong);background:var(--tint)}
 .grammar-note p,.grammar-note strong{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
 .explain-body .other-sense .text-action{max-width:100%;text-align:left}
 .grammar-note > strong{font-size:1rem;line-height:1.55}
+.explain-body .word-links .grammar-cue{color:var(--strong)}
+.grammar-context{border-bottom:1px solid var(--line);padding-bottom:12px}
+.grammar-context .spread{margin-top:4px;flex-wrap:nowrap}
+.grammar-context strong[lang=en]{font-size:1.16rem;min-width:0;color:var(--text);margin:0}
+.grammar-context small{display:block}
 .grammar-note p{line-height:1.65}
 .text-action.back-word{justify-content:flex-start;text-align:left;min-width:0;min-height:40px;flex:1 1 auto;gap:6px}
 .back-word span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}

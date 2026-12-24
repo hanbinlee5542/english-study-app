@@ -1430,3 +1430,45 @@ have|갖추다|@ four/two legs/wheels/arms/eyes;@ a tail;@ a double bed;@ a balc
 have|품다|@ mixed feelings;@ more confidence;@ no doubt;@ doubts about;@ a feeling
 have|경험이 있다|@ experience in/as/with;@ previous experience
 have|~하게 하다|@ my/your/the/this * delivered/repaired/checked/cleaned/installed/fixed;@ my hair cut;@ someone check/call
+pitcher|물주전자|@ of water/lemonade/juice/iced/beer;fill the @;pour from the @
+pitcher|투수|@ threw/throws;starting/baseball @;@ on the mound
+batter|묽은 반죽|pancake/cake/waffle @;pour/stir/mix the @;@ into the pan;dip it in @
+batter|타자|@ hit/hits/swung;next/baseball @;@ at the plate
+drumstick|닭다리|chicken/turkey/fried/roasted @;@ and some rice
+drumstick|북채|drummer dropped a @;pair of @;wooden @;@ on stage
+diner|간이식당|at/in a/the @;roadside/local @;@ for breakfast/lunch;@ on the corner
+diner|식사하는 손님|each/every @;other @ at;@ got/asked/ordered
+tin|깡통|in a @;cookie/tea @;@ of cookies/biscuits/tea;@ with a lid
+tin|주석|copper and @;made of @;@ is a metal
+clove|마늘 한 쪽|@ of garlic;garlic @
+clove|정향|ground/whole @;@ to the hot cider;cinnamon and @
+pit|과일 씨|peach/avocado/cherry/olive @;the @ from the peach/avocado/cherry;remove the @ before
+pit|구덩이|dig/dug a @;deep @;@ in the ground/sand;fell into a @
+bunch|송이|@ of grapes/bananas/flowers/roses/keys;@ of fresh flowers
+bunch|무리|@ of friends/people/kids/things/questions/ideas/books;@ of my friends
+kernel|알맹이|@ of corn;corn/popcorn @
+kernel|커널|linux/system @;new @ $;@ update/version;operating system @
+kernel|핵심|@ of truth/wisdom;@ of an idea
+dice|깍둑썰기하다|@ the onion/onions/tomato/tomatoes/potatoes;@ a carrot;@ vegetables
+dice|주사위|roll/rolled/rolling the @;pair of @;two @
+poach|끓기 직전의 물에 익히다|@ an egg;@ the eggs/fish/salmon;@ eggs
+poach|밀렵하다|@ deer/elephants/rhinos/wildlife;@ in the reserve
+starter|전채 요리|as a @;for a @;@ before the main course
+starter|선발 선수|@ on the team/basketball/baseball/soccer;@ for the team
+mixer|전동 거품기|hand/stand/electric/kitchen @;@ to beat
+mixer|친목 모임|student/networking/social/welcome @;@ for new students
+steamer|찜기|dumplings in the @;bamboo/vegetable @;@ basket
+steamer|증기선|paddle/old/river @;@ crossed the lake
+coaster|컵 받침|glass/cup/mug on a @;cork @;@ under the glass
+coaster|롤러코스터|roller @
+crisp|아삭한|@ apple/apples/lettuce/bacon;apple is @;@ and sweet;until @
+crisp|상쾌한|@ air/weather/morning;@ fall/autumn air;air was @
+crisp|선명한|@ image/images/picture/pictures/sound/audio/edges;@ and clear
+relish|다진 피클 소스|pickle/sweet @;@ on your/my/the hot;some @ on
+relish|즐기다|@ the chance/opportunity/challenge/thought/idea;@ every minute
+whip|거품을 내다|@ the cream/eggs/egg;@ some cream;@ until
+whip|채찍|old/leather @;@ hung on;crack of a @
+serve|제공하다|@ breakfast/lunch/dinner/food/drinks;@ the soup/meal/food/coffee;@ us the food;@ with rice;@ two/four people
+serve|봉사하다|@ my/our/your/the community/country/neighborhood;@ as a volunteer
+serving|일 인분|one/a/each/single/another @;per @;@ of rice/pasta/soup/chicken/vegetables;two/four @ of
+clear|선명한|@ picture/image/sound/audio/signal;picture/image/sound/audio is/was @;loud and @

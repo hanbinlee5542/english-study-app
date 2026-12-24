@@ -248,3 +248,5 @@ trap trapped
 crack cracked
 endanger endangered
 web webbed
+serve serving
+leftover leftovers

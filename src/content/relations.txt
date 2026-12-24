@@ -332,3 +332,8 @@ get:가져오다 bring fetch
 take:타다 ride
 take:필요로_하다 need
 get:주문하다 order:주문하다
+starter:전채_요리 appetizer
+serving portion
+cutlery silverware
+overcook / undercook
+crisp:선명한 clear:선명한

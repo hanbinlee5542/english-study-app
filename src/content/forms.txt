@@ -488,3 +488,26 @@ fluffy fluffier fluffiest
 furry furrier furriest
 @verb
 pet pets petted petting
+@verb
+sip sips sipped sipping
+shred shreds shredded shredding
+whip whips whipped whipping
+@noun
+tongs
+poultry
+silverware
+cutlery
+asparagus
+gnocchi
+ravioli
+tortellini
+soy
+lactose
+gluten
+@degree
+crisp crisper crispest
+chewy chewier chewiest
+creamy creamier creamiest
+@noun
+dice
+lasagna

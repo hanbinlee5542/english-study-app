@@ -77,7 +77,7 @@ singular|The singular of "feet" is "foot."|feet의 단수형은 foot이에요.
 dictation|We start each lesson with a short dictation.|매 수업을 짧은 받아쓰기로 시작해요.
 uppercase|Use an uppercase letter at the start of a sentence.|문장을 시작할 때는 대문자를 쓰세요.
 lowercase|Type your username in lowercase letters.|사용자 이름을 소문자로 입력하세요.
-rhyme|Can you think of a rhyme for "light"?|light와 끝소리의 운이 맞는 단어가 떠오르나요?|끝의 소리가 비슷한 light와 night 같은 단어를 떠올려 보세요.
+rhyme|Can you think of a rhyme for "light"?|light와 운이 맞는 단어가 떠오르나요?|끝의 소리가 비슷한 light와 night 같은 단어를 떠올려 보세요.
 apostrophe|The apostrophe in "don’t" replaces a letter.|don't의 아포스트로피는 생략된 글자 하나를 대신해요.
 semicolon|I used a semicolon to join the two sentences.|두 문장을 연결하려고 세미콜론을 썼어요.
 hyphen|Does your last name have a hyphen?|성에 하이픈이 들어가나요?

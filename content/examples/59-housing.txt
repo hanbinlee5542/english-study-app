@@ -87,7 +87,7 @@ recliner|My dad likes to read in his recliner.|아빠는 등받이가 젖혀지�
 bunk|Do you want the top bunk or the bottom bunk?|이층 침대 위 칸에서 자고 싶어요, 아래 칸에서 자고 싶어요?
 headboard|I propped a pillow against the headboard.|침대 머리판에 베개를 기대 놓았어요.
 bedspread|The blue bedspread matches the curtains.|파란 침대보가 커튼과 잘 어울려요.
-duvet|I washed the duvet cover this morning.|오늘 아침에 이불 커버를 빨았어요.|duvet cover는 두툼한 이불을 넣어 쓰는 커버예요. 끝의 t는 소리 내지 않아요.
+duvet|I washed the duvet cover this morning.|오늘 아침에 이불 커버를 빨았어요.|duvet cover는 이불을 넣어 쓰는 커버예요. duvet 끝의 t는 소리 내지 않아요.
 futon|This futon folds out into a bed.|이 소파는 펼치면 침대가 돼요.|미국에서는 펴서 침대로 쓰는 소파를 가리키기도 해요.
 ottoman|She rested her feet on the ottoman.|그녀는 발 받침 의자에 발을 올려놓고 쉬었어요.
 fixture|The light fixture above the sink needs repair.|싱크대 위에 달린 조명 기구를 수리해야 해요.|건물에 고정해 두는 설비예요. 조명 장치는 light fixture라고 해요.

@@ -323,7 +323,7 @@ base-custom|관습|wkKKZjn3hWTfbhNp
 base-arrange|준비하다|6Pzl5zTbmrMbcnOe
 base-arrange|정리하다|5SParoypGW3_YIJQ
 base-transport|교통|JE6IqxXMzdRMPSE5
-base-report|보고서|h1w2KdBIGk7mUpYj
-base-report|신고하다|6Hbxe73qGkh0p_bs
+base-report|보고서|0MA3RmHrB6iqPObi
+base-report|신고하다|_cbnveV0QcW9xtUO
 base-traditional|전통적인|otOEr4zhBVMo95HG
 base-historical|역사와 관련된|11_WNncpiYOc-fEk

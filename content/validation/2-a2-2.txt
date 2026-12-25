@@ -325,7 +325,7 @@ base-custom|관습|0|1n57o6m
 base-arrange|준비하다|0|1t2l83j
 base-arrange|정리하다|0|j9b38w
 base-transport|교통|0|134vayd
-base-report|보고서|0|jb5x3l
-base-report|신고하다|0|b9qnze
+base-report|보고서|0|nr3weo
+base-report|신고하다|0|a0eflj
 base-traditional|전통적인|0|1bsxnnd
 base-historical|역사와 관련된|0|1f6ini

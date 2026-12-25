@@ -1,0 +1,331 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-hold|자리를 잡아 두다|0|vocgrw
+base-right|직각의|0|1dg3r3q
+base-fine|벌금|0|8vv6ly
+base-cool|식다|0|18yqhiz
+base-sink|가라앉다|0|xu3dvv
+base-side|편|0|10b5dt8
+base-share|몫|0|tkncz8
+base-friendly|친절한|0|s32w6i
+base-tip|끝|0|108vwe
+base-buffet|뷔페|0|1d7le94
+base-pastry|페이스트리|0|8xj48u
+base-beet|비트|0|12ttt5d
+base-stir|휘젓다|0|1sc16br
+base-melt|녹다|0|ahtkua
+base-measure|측정하다|0|1v8bkkd
+base-squeeze|짜다|0|1v3vq94
+base-organic|유기농의|0|wq9yvn
+base-belt|운반 벨트|0|1a6hdt2
+base-style|양식|0|1igof63
+base-rent|임대하다|0|bb67vu
+base-value|가치|0|47d3go
+base-stock|주식|0|4ktv5h
+base-stock|육수|0|o7gire
+base-outlet|할인 매장|0|13mo2dq
+base-outlet|콘센트|0|dhl0ox
+base-clerk|사무원|0|lnr7bq
+base-original|독창적인|0|1p497rb
+base-reception|피로연|0|1uzyiln
+base-direct|연출하다|0|1bpzr1j
+base-transportation|교통수단|0|17wtobc
+base-transfer|환승|0|awfx0q
+base-suburb|교외|0|3cij5
+base-cruise|유람선 여행|0|mowb60
+base-fountain|분수|0|g1ipy4
+base-cathedral|대성당|0|yts09j
+base-locate|위치를 찾다|0|1qe30lj
+base-commute|통근하다|0|1j87fjx
+base-survive|살아남다|0|1apx3al
+base-report|보고하다|0|1f2kvca
+base-report|보도하다|0|1ez3yas
+base-unusual|특이한|0|92czch
+base-court|법원|0|1bpm85v
+base-title|직함|0|1hl0zgi
+base-program|프로그래밍하다|0|5qhcq6
+base-record|기록하다|0|134dmv2
+base-membership|회원 자격|0|1dbjav1
+base-league|연맹|0|nbo1vg
+base-award|상|0|183m6sk
+base-background|배경|0|5ky3d2
+base-producer|제작자|0|1vc3p2j
+base-documentary|다큐멘터리|0|fo5riz
+base-fiction|소설|0|129lvnk
+base-sculpture|조각품|0|t11e62
+base-leisure|여가|0|18bt449
+base-entertain|즐겁게 하다|0|iwqc1e
+base-admire|감탄하다|0|1uk82jb
+base-edit|편집하다|0|neyndw
+base-participate|참가하다|0|3zh68l
+base-course|코스|0|16t0x6y
+base-note|유의하다|0|1nbb4qx
+base-partner|동반자|0|1bwfuai
+base-degree|정도|0|105nryk
+base-scholarship|장학금|0|9bhkjt
+base-tuition|수업료|0|ksg8r4
+base-requirement|요건|0|1tnnaly
+base-absence|결석|0|12hvv9m
+base-object|물체|0|phsfl5
+base-detail|세부 사항|0|1go8fzc
+base-adjective|형용사|0|19bqesi
+base-period|기간|0|19z9ip5
+base-manage|관리하다|0|lqmwm6
+base-file|철하다|0|1farx3s
+base-recommendation|추천|0|syplu3
+base-concern|우려|0|1jqyneb
+base-growth|성장|0|15zx8fb
+base-fund|기금|0|1719z9p
+base-finance|재정|0|qpuft6
+base-rate|비율|0|1x343xk
+base-benefit|혜택|0|1pr8qwc
+base-economy|경제|0|1m6m89
+base-hire|신입 사원|0|ek2621
+base-inform|알리다|0|13zfa4k
+base-announce|발표하다|0|13ir1rn
+base-decrease|감소|0|iai9i0
+base-encourage|격려하다|0|1xcgnql
+base-involve|포함하다|0|1ddtd4k
+base-official|공무원|0|e90la3
+base-urgent|긴급한|0|t7a20s
+base-temporary|일시적인|0|o3zda7
+base-forecast|예측|0|50d8o8
+base-code|부호|0|1kvs22i
+base-operation|작동|0|1nj19ay
+base-feature|특징|0|1f1rixt
+base-bug|버그|0|1cqsf9d
+base-format|형식|0|hxoudl
+base-format|서식을 지정하다|0|se974v
+base-output|출력|0|1w9vzxu
+base-input|입력|0|28eoaf
+base-server|서버|0|fi96uo
+base-disk|디스크|0|12tbpm8
+base-drag|끌다|0|1jzbbhc
+base-stable|마구간|0|1ck439e
+base-skin|가죽|0|1qcw17t
+base-emergency|위급 상황|0|1a2le8k
+base-cover|이용 범위에 포함하다|0|o9l6ej
+base-heel|발꿈치|0|18ippke
+base-hip|엉덩이|0|1p2d3mu
+base-thigh|허벅지|0|wrlch6
+base-fingernail|손톱|0|89b2qe
+base-oxygen|산소|0|1yolggz
+base-ache|쑤시는 통증|0|urbck5
+base-prescription|처방전|0|qyulhp
+base-injection|주사|0|9jq4jz
+base-wheelchair|휠체어|0|1eewj6o
+base-heal|낫다|0|1kckux5
+base-rub|문지르다|0|kpa2bi
+base-rescue|구조하다|0|et744k
+base-minor|사소한|0|1k1956y
+base-regret|후회|0|1xxyfr3
+base-congratulate|축하하다|0|1cf9gr0
+base-tease|놀리다|0|fiyao0
+base-react|반응하다|0|q9e636
+base-delighted|매우 기쁜|0|1g0ah0l
+base-attractive|매력적인|0|nb9j2p
+base-victim|피해자|0|1azm6n
+base-though|그렇지만|0|t6nlfx
+base-spring|용수철|0|ojod0w
+base-root|근원|0|1kka0gq
+base-horn|호른|0|1y7k19m
+base-frost|서리|0|yoajf7
+base-rainfall|강우량|0|1h6z7hx
+base-coastline|해안선|0|1vfhj0t
+base-width|너비|0|6l3vy0
+base-length|길이|0|2mfvc1
+base-copper|구리|0|1trzlp
+base-universe|우주|0|1srdrg
+base-starfish|불가사리|0|dngdfi
+base-beak|부리|0|28o1bz
+base-maple|단풍나무|0|s7ews0
+base-reuse|재사용하다|0|bncii0
+base-remain|남다|0|btg1g6
+base-shelter|피난처|0|1jsh3to
+base-chase|쫓다|0|1icy8a0
+base-lay|알을 낳다|0|v57idw
+base-shallow|얕은|0|1cce5zj
+base-rocky|바위가 많은|0|dcwggd
+base-rare|희귀한|0|ocspb0
+base-society|학회|0|12qg16v
+base-state|상태|0|1fw588x
+base-identity|신원|0|bedep6
+base-province|지방|0|16qxeom
+base-politics|정치|0|19iipvv
+base-mayor|시장|0|1702dzf
+base-minister|목사|0|psr0jh
+base-council|의회|0|yhf7ng
+base-vote|표|0|1dw3gzn
+base-enemy|적|0|15ja86d
+base-captain|기장|0|k1leqo
+base-charity|자선 단체|0|nq4ix9
+base-prayer|기도|0|k45m08
+base-viewer|시청자|0|1alf6tq
+base-importance|중요성|0|1bpc8dh
+base-elect|선출하다|0|1pexokq
+base-permit|허가증|0|1kqe9dm
+base-divorce|이혼하다|0|se86on
+base-legal|법률의|0|g18obv
+base-forward|공격수|0|1fcj3gc
+base-frame|프레임|0|efnzgk
+base-silence|침묵|0|1fi68a3
+base-cyclist|자전거를 타는 사람|0|y2odkt
+base-motorist|운전자|0|1t6atow
+base-uncertain|불확실한|0|l0hvjz
+base-unable|할 수 없는|0|1n7szq8
+base-separate|분리된|0|sa4qcj
+base-colorful|다채로운|0|1bha3sr
+base-mad|푹 빠진|0|12ctu8k
+base-stingy|인색한|0|1fbacre
+base-cooperative|협조적인|0|m8wypk
+base-shoot|새싹|0|184h6o4
+base-cling|달라붙다|0|wuoxl0
+base-bind|묶다|0|ognfs
+base-draft|외풍|0|dm1f8l
+base-suite|프로그램 모음|0|rp8uy8
+base-slip|슬쩍 넣다|0|lxziqp
+base-hazy|안개가 낀|0|10d90nh
+base-unsettled|변덕스러운|0|1if9s9x
+base-giveaway|무료 배포 행사|0|qu43jb
+base-crack|깨다|0|g4kzgq
+base-clientele|고객층|0|ztst5o
+base-franchise|가맹점|0|jlqoe9
+base-popularity|인기|0|m3330l
+base-shortfall|부족분|0|1wl54tk
+base-variety|다양성|0|4o3zz1
+base-pricing|가격 책정|0|ekxkee
+base-crystal|결정|0|1u3kb1w
+base-textile|직물|0|tu6k5f
+base-linen|아마포|0|8i7m4u
+base-vintage|오래된 멋이 있는|0|ja1pbh
+base-breathable|통기성이 좋은|0|p4l7t2
+base-flash|번쩍이다|0|m5cim2
+base-bar|카운터|0|14iw4dp
+base-thumbnail|엄지손톱|0|1dprb04
+base-filter|걸러 내다|0|1rpm55r
+base-messenger|전달자|0|1bwbmh9
+base-glitch|일시적인 오류|0|1svvzxb
+base-plugin|플러그인|0|1388ku8
+base-prompt|입력 안내|0|1lfdirz
+base-dataset|데이터 세트|0|ydeapq
+base-assemble|조립하다|0|4crnw7
+base-collapse|무너지다|0|2mq8u3
+base-compile|컴파일하다|0|1u922ev
+base-discard|버리다|0|1fw2xaj
+base-encode|부호화하다|0|qotrxq
+base-reverse|후진하다|0|1r08n1h
+base-shared|공유되는|0|17aionk
+base-depress|우울하게 하다|0|1cm56j0
+base-sponsor|후원하다|0|1apd3e4
+base-asylum|망명|0|1oodm3t
+base-ancestry|혈통|0|117f5f4
+base-ethnicity|민족적 배경|0|kcxon0
+base-welfare|복지|0|o9xrsd
+base-evacuation|대피|0|1xt8mip
+base-fundraiser|모금 행사|0|1c7ca66
+base-disapprove|찬성하지 않다|0|1o3ypce
+base-deeply|깊이|0|jayj5f
+base-silently|조용히|0|1rlg73z
+base-unsafe|안전하지 않은|0|12e0eq8
+base-welder|용접공|0|4lf8vl
+base-lunchroom|구내식당|0|c5uj8j
+base-canteen|구내식당|0|1ab6vcl
+base-hourly|시간당의|0|802ab6
+base-skilled|숙련된|0|a0ul10
+base-payday|급여일|0|1kzllto
+base-spending|지출|0|1yawf9m
+base-entry|입장|0|1y351q5
+base-heading|제목|0|1g6jbij
+base-hailstone|우박 알갱이|0|i8z518
+base-hailstorm|우박이 쏟아지는 폭풍|0|mb3p86
+base-astronomer|천문학자|0|13shaj3
+base-astronomy|천문학|0|rjou54
+base-humidifier|가습기|0|imm1vt
+base-cloudless|구름 한 점 없는|0|1q7ccpc
+base-shoreline|물가의 경계선|0|u8ky7q
+base-reef|암초|0|ohcaxn
+base-hilly|언덕이 많은|0|96cl1c
+base-vine|덩굴|0|tfbphp
+base-pollen|꽃가루|0|1a19gi
+base-scarecrow|허수아비|0|bxv5ex
+base-wasp|말벌|0|jehuta
+base-cockroach|바퀴벌레|0|f1se9g
+base-cricket|크리켓|0|1xnpmev
+base-trapped|갇힌|0|17r2wr4
+base-flame|불꽃|0|wy5yjl
+base-cracked|금이 간|0|iips11
+base-bubble|보글보글 끓다|0|12izne3
+base-obedient|말을 잘 듣는|0|1kcmp4u
+base-coop|닭장|0|18hqerl
+base-snout|주둥이|0|in11ik
+base-reindeer|순록|0|15r04xe
+base-fierce|사나운|0|181b73s
+base-skillet|프라이팬|0|gv6vw0
+base-coaster|컵 받침|0|1ygdpb3
+base-wedge|쐐기 모양 조각|0|1gy30xq
+base-poultry|가금류|0|12c4l9x
+base-casserole|오븐에 구운 요리|0|19mf4bg
+base-crisp|상쾌한|0|1bh7wgc
+base-disassemble|분해하다|0|6vb2p
+base-drafty|외풍이 드는|0|arftf3
+base-planter|화분|0|lmxl4j
+base-headboard|침대 머리판|0|2oc3kg
+base-duvet|이불|0|1d8m5r0
+base-rattle|달그락거리다|0|drz3yv
+base-radiator|라디에이터|0|5l6xod
+base-furnace|난방로|0|719t8n
+base-vent|통풍구|0|atf0fs
+base-dehumidifier|제습기|0|17ll2n7
+base-curve|휘다|0|gcwlej
+base-gap|차이|0|1ngidq6
+base-moat|해자|0|1bhhn5m
+base-mason|석공|0|dv0qki
+base-blacksmith|대장장이|0|355q39
+base-twenties|20년대|0|tr4mr1
+base-thirties|30년대|0|3og9g9
+base-eighties|80년대|0|11rkdab
+base-prop|받쳐 놓다|0|1vsteec
+base-certainty|확실성|0|v34can
+base-tabletop|탁자 윗면|0|deqoci
+base-rosebush|장미 덤불|0|1eeclui
+base-stump|나무 그루터기|0|4frgqh
+base-marble|대리석|0|d2oeu0
+base-marble|구슬|0|5zxtou
+base-bow|활|0|rjeqbe
+base-cellist|첼로 연주자|0|1oz49zw
+base-pitch|제안|0|1196j7m
+base-symphony|교향곡|0|7r6rtz
+base-spotlight|집중 조명|0|1uu3nsz
+base-matinee|낮 공연|0|6do00w
+base-adaptation|각색|0|10m935q
+base-screenwriter|영화 각본가|0|129yoge
+base-mountaineering|등산|0|2j7cg
+base-breaststroke|평영|0|mgldvf
+base-skydive|스카이다이빙을 하다|0|1i1qhpg
+base-timekeeper|시간 기록원|0|lfz2vs
+base-sportsmanship|스포츠맨십|0|1ct3fk7
+base-racetrack|경주로|0|1xg8ord
+base-cleat|운동화 바닥의 징|0|1ic6wlp
+base-wristband|손목 밴드|0|ixro0d
+base-setback|차질|0|1g0upvr
+base-conversion|환산|0|18ma4om
+base-rhyme|운|0|10z9men
+base-apostrophe|아포스트로피|0|1j9rin3
+base-slash|빗금|0|1r8vngy
+base-antonym|반의어|0|1m78qg
+base-intermediate|중급의|0|1wict78
+base-takeaway|포장 음식|0|1ccuk9v
+base-brewery|양조장|0|1emaf18
+base-fizzy|탄산이 있는|0|5bf9el
+base-carbonated|탄산이 든|0|1tcs3on
+base-core|과일의 심|0|1fhydh1
+base-scallop|가리비|0|1d3zbg9
+base-mushy|물컹한|0|1rblumf
+base-inconvenience|불편|0|hm7ws9
+base-adjoining|인접한|0|1uu4y48
+base-westbound|서쪽으로 가는|0|15mu51y
+base-outbound|출발하는|0|m94fxu
+base-inbound|도착하는|0|gzagc0
+base-carpool|카풀|0|16l519s
+base-signpost|이정표|0|16trl44
+base-speedometer|속도계|0|1n5mhgh

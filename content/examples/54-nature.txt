@@ -14,7 +14,7 @@ hurricane|The hotel reopened a month after the hurricane.|호텔은 허리케인
 tornado|We saw a video of a tornado crossing a field.|토네이도가 들판을 가로지르는 영상을 봤어요.
 typhoon|Our flight was canceled because of the typhoon.|태풍 때문에 비행기가 결항됐어요.
 drought|It was the longest drought my grandfather could remember.|할아버지가 기억하는 한 가장 긴 가뭄이었어요.
-disaster|Families worked together to rebuild after the disaster.|재난이 지나간 뒤 여러 가족이 힘을 모아 마을을 다시 일으켰어요.
+disaster|Families worked together to rebuild after the disaster.|재난이 지나간 뒤 여러 가족이 힘을 모아 복구 작업을 했어요.
 volcano|You can see the top of the volcano from here.|여기서 화산 꼭대기가 보여요.
 wildfire|Smoke from a nearby wildfire turned the sky orange.|근처에서 난 산불 연기에 하늘이 주황빛으로 물들었어요.
 landslide|A landslide blocked the road to the village.|산사태가 나서 마을로 가는 길이 막혔어요.

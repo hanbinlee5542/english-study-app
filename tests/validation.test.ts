@@ -1449,3 +1449,20 @@ it('checks single ambiguous word readings in 311 B1 contexts',()=>{
   if(i.en==='leftovers')expect(ls.find(l=>l.token==='have')?.item.ko).toBe('먹다')
  }
 })
+it('checks B1 senses for family, travel, work and sports without duplicating aliases',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-16')
+ expect(rows).toHaveLength(329)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='reuse')expect(i.ipa).toBe('ˌɹiˈjuz')
+  if(i.en==='pastry'){
+   expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'picked up',long:'샀다'})
+   expect(ls.some(l=>l.token==='picked up')).toBe(false)
+  }
+  if(i.en==='prescription')expect(ls.find(l=>l.token==='pick up')?.item.ko).toBe('찾으러 가다')
+  if(i.en==='bow')expect(ls.find(l=>l.token==='picked up')?.usage?.gloss).toBe('집어 들다')
+  if(i.en==='report'&&i.ko==='보도하다')expect(ls.find(l=>l.token==='station')?.usage?.gloss).toBe('방송국')
+ }
+})

@@ -116,7 +116,7 @@ base-could|할 수 있었을 텐데|8p0w3NQWbidMhLs-
 base-skyline|지평선|2muxu_6oyDjmGeoP
 base-raindrop|빗방울|KtedJ9cdmn1WSlpF
 base-drought|가뭄|1lRsuYKMCy1YW90M
-base-disaster|재난|d-ecDSzOT8D4IQQc
+base-disaster|재난|nYqrA2PxwhXYz2YC
 base-slope|비탈|CFtTKI83yIv8RoZ1
 base-edge|가장자리|nMNkeOtVUymcCmA8
 base-hoof|발굽|31593RIAxTm8la-S

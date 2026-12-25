@@ -118,7 +118,7 @@ base-could|할 수 있었을 텐데|0|wcnobp
 base-skyline|지평선|0|d2uce5
 base-raindrop|빗방울|0|4vvqk
 base-drought|가뭄|0|cpzeui
-base-disaster|재난|0|9e5uhq
+base-disaster|재난|0|1ciff0r
 base-slope|비탈|0|1fsi7kc
 base-edge|가장자리|0|2qg7nn
 base-hoof|발굽|0|ohode6

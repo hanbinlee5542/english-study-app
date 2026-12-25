@@ -1080,3 +1080,38 @@ it('retains shopping senses in all A2 alternatives and reads try on as a unit',(
   }
  }
 })
+it('keeps the action, the object and the type of clause in B1 work and study questions',()=>{
+ const tasks=entries.filter(i=>i.grade===3&&i.pattern?.startsWith('task-'))
+ expect(tasks).toHaveLength(1964)
+ const failures:string[]=[]
+ for(const i of tasks){
+  const links=wordLinks(i)
+  const others=[i.example,...i.alt??[]].flatMap(en=>en?[sentenceReading(i,en).links]:[])
+  if([links,...others].some(ls=>ls.some(l=>l.ambiguous)))failures.push(i.id+' 다의어')
+  if(i.pattern==='task-forgot'){
+   if(others[0].find(l=>l.token==='if')?.usage?.gloss!=='~했는지')failures.push(i.id+' if')
+   const reading=(ls:typeof links)=>ls.filter(l=>!l.grammar&&!/^(I|remember|whether|if|or|not)$/.test(l.token)).map(l=>[l.token,l.item.ko,l.usage?.gloss])
+   if(JSON.stringify(reading(links))!==JSON.stringify(reading(others[0])))failures.push(i.id+' 대체 답안')
+  }
+  if(i.pattern==='task-mind'&&others[0].find(l=>l.token==='Could')?.item.ko!=='해 주시겠어요')failures.push(i.id+' Could')
+  if(i.pattern==='task-clear'&&(i.grammar!=='시간 부사절'||!links.some(l=>l.grammar==='현재완료')||links.some(l=>l.token==='on'&&l.item.ko==='위에')))failures.push(i.id+' 시간절')
+  if(i.pattern==='task-must'&&links.some(l=>l.item.en==='suppose'))failures.push(i.id+' supposed')
+ }
+ expect(failures.slice(0,12)).toEqual([])
+ const task=(id:string)=>units.get('drill:task-'+id+'|')!
+ expect(wordLinks(task('mind:device-alert')).find(v=>v.token==='alarm')?.usage?.gloss).toBe('알람')
+ for(const [id,short,long] of [['mind:work-minutes','meeting minutes','회의록'],['mind:work-sales','price quote','견적서'],['clear:work-sales','move on to','~로 넘어가다']]){
+  const i=task(id)
+  expect(sentenceReading(i,i.en).notes).toContainEqual({short,long})
+ }
+ const payment=task('early:work-pay')
+ expect(payment.ko).toContain('결제 내역')
+ expect(payment.literal).toContain('결제 내역')
+ const old=askedItem(payment,{...question(payment,'write',baseItems),edition:undefined})
+ expect(old.ko).toContain('입금 내역')
+ expect(old.literal).toContain('입금 내역')
+ for(const [id,ipa] of [['check:study-page','/rɛd/'],['already:work-edit','/ˈpruːfrɛd/']]){
+  expect(wordLinks(task(id)).some(v=>v.usage?.gloss.includes(ipa))).toBe(true)
+ }
+ expect(wordLinks(task('must:study-page')).find(v=>v.token==='read')?.usage).toBeUndefined()
+})

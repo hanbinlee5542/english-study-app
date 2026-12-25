@@ -364,7 +364,7 @@ at|~에|i'm @ the *;i'm @ city hall
 be|있다|where @ city hall
 from|~에서|@ here $
 start|켜다|@ the computer
-alarm|알람|set the @
+alarm|알람|set/setting the @
 folder|폴더|create a new @
 answer|답|check the @=answers
 join|가입하다|@ the school club
@@ -2568,3 +2568,18 @@ go|타다|we @ on board now
 fare|항공료|does the @ include one checked bag
 read|읽다 · /rid/|friend and i @ the same book
 for|~을 보려고|just @ the view
+if|~했는지|don't remember @ i
+folder|폴더|compress/compressing/compressed the @
+as|~ 형식으로|the report @ a pdf
+rough|대략적인|a @ outline
+brief|개요서|the project @
+project|프로젝트|the @ brief
+release|발표 자료|the press @
+invoice|청구서|send/sent/sending the @
+for|~을|apply/applied/applying @ the scholarship
+to|~에|respond/responding/responded @ the complaint
+in|~에서|evidence @ the text
+create|만들다|@ a timeline
+remain|남은|the @=remaining stock
+read|읽다 · /rɛd/|whether i @ the first/next;remember if i @ the first/next;haven't @ the first/next;had already @ the first/next;as soon as you've @ the first/next
+proofread|교정하다 · /ˈpruːfrɛd/|whether i @ the draft;remember if i @ the draft;haven't @ the draft;had already @ the draft;as soon as you've @ the draft;i've already @ the draft;i already @ the draft;have you @ the draft

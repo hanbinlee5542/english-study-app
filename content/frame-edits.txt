@@ -703,3 +703,21 @@ stay-two|book-beach|ko|해변 근처의 작은 별장에서 이틀 밤 묵으면
 stay-two|book-family|ko|여섯 명이 지낼 집에서 이틀 밤 묵으면 얼마인가요?|여섯 명이 지낼 집에서 이틀 밤 묵으면 얼마쯤 들까요?
 stay-two|book-apartment|ko|가구가 갖춰진 아파트에서 이틀 밤 묵으면 얼마인가요?|가구가 갖춰진 아파트에서 이틀 밤 묵으면 얼마쯤 들까요?
 stay-two|book-villa|ko|수영장이 있는 별장에서 이틀 밤 묵으면 얼마인가요?|수영장이 있는 별장에서 이틀 밤 묵으면 얼마쯤 들까요?
+@15
+task-now|doc-compress doc-restore device-privacy study-edit study-compare study-sources study-quote study-area study-research study-feedback campus-apply work-minutes work-edit work-contract work-draft work-confirm work-sales work-promo work-manual work-customers work-pr work-budget work-actual work-calc work-trends work-survey work-shipment work-priority work-supplier work-totals work-bind work-station|ko|해요.|하세요.
+task-now|doc-export|ko|내보내요.|내보내세요.
+task-now|doc-import|ko|가져와요.|가져오세요.
+task-now|device-contrast|ko|켜요.|켜세요.
+task-now|device-layout|ko|바꿔요.|바꾸세요.
+task-now|device-clipboard|ko|비워요.|비우세요.
+task-now|study-outline work-brief|ko|써요.|쓰세요.
+task-now|study-evidence|ko|찾아요.|찾으세요.
+task-now|study-equation|ko|풀어요.|푸세요.
+task-now|study-timeline|ko|만들어요.|만드세요.
+task-now|work-posting|ko|올려요.|올리세요.
+task-now|work-invoice|ko|보내요.|보내세요.
+task-now|work-inventory|ko|세요.|세세요.
+task-done|doc-compress doc-restore doc-export doc-import device-contrast device-layout device-privacy device-clipboard study-edit study-outline study-evidence study-compare study-sources study-quote study-equation study-area study-timeline study-research study-feedback campus-apply work-minutes work-brief work-edit work-contract work-draft work-confirm work-sales work-promo work-manual work-customers work-pr work-posting work-budget work-actual work-invoice work-inventory work-calc work-trends work-survey work-shipment work-priority work-supplier work-totals work-bind work-station|ko|벌써|이제
+task-manager|doc-compress doc-restore doc-export doc-import device-contrast device-layout device-privacy device-clipboard study-edit study-outline study-evidence study-compare study-sources study-quote study-equation study-area study-timeline study-research study-feedback campus-apply work-minutes work-brief work-edit work-contract work-draft work-confirm work-sales work-promo work-manual work-customers work-pr work-posting work-budget work-actual work-invoice work-inventory work-calc work-trends work-survey work-shipment work-priority work-supplier work-totals work-bind work-station|ko|그분이 제게|그녀가 제게
+task-must task-forgot task-mind task-check task-early task-clear task-decide|work-pay|ko|입금 내역|결제 내역
+task-early task-clear task-decide|work-pay|literal|입금 내역|결제 내역

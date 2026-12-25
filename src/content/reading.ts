@@ -210,6 +210,12 @@ const contextPairs:[RegExp,string][]=[
  [/\b(?:fill|fills|filling|filled) out(?= the application\b)/gi,'작성하다'],
  [/\b(?:set|sets|setting) up(?= the printer\b)/gi,'설정하다'],
  [/\b(?:set|sets|setting) up(?= the chairs\b)/gi,'배치하다'],
+ [/\b(?:set|sets|setting) up(?= the registration desk\b)/gi,'설치하다'],
+ [/\bare we (supposed to)\b/gi,'~하기로 되어 있는'],
+ [/\b(let me know)(?= as soon as\b)/gi,'제게 알려 주다'],
+ [/\bmove on to(?= the next step\b)/gi,'~로 넘어가다'],
+ [/\bmeeting minutes\b/gi,'회의록'],
+ [/\bprice quote\b/gi,'견적서'],
  [/\b(?:put|puts|putting) up(?= the signs\b)/gi,'설치하다'],
  [/\b(?:send|sends|sending|sent) out(?= the agenda\b)/gi,'보내다, 배포하다'],
  [/\b(?:take|takes|taking|taken|took)(?= a screenshot\b)/gi,'캡처하다'],
@@ -317,7 +323,7 @@ function repeatedPart(source:Item,en:string):Repeated|undefined{
  const tokens=tokensOf(en.toLowerCase())
  // A registered paraphrase may switch between a participle and a past
  // or base form. Keep the object reading only when the verb also matches.
- const changedVerb=action&&source.alt?.includes(en)&&['task-already','task-done','play-once'].includes(source.pattern)
+ const changedVerb=action&&source.alt?.includes(en)&&['task-already','task-done','task-forgot','play-once'].includes(source.pattern)
  const matches=tokens.flatMap((word,n)=>{
   if(!phrase.slice(1).every((part,k)=>part===tokens[n+k+1]))return []
   if(word===phrase[0])return [n]
@@ -334,7 +340,7 @@ function repeatedPart(source:Item,en:string):Repeated|undefined{
 // one of its registered answers. They never change a free example.
 function openingSense(pattern:string|undefined,word:string,index:number,reviewed:boolean){
  if(!reviewed)return
- if(pattern==='office-by'&&index===0&&word==='could')return {lemma:'could',gloss:'해 주시겠어요'}
+ if((pattern==='office-by'||pattern==='task-mind')&&index===0&&word==='could')return {lemma:'could',gloss:'해 주시겠어요'}
  if(index!==2)return
  if((pattern==='order-instead'&&word==='get')||(pattern==='menu-to-go'&&word==='have'))
   return {lemma:word,gloss:'주문하다'}
@@ -359,6 +365,10 @@ function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boo
  if(pattern==='object-return'&&lemma==='right')return '맞죠?'
  if(['object-class','object-call'].includes(pattern)&&lemma==='please')return '~해 주세요'
  if(pattern==='object-call'&&lemma==='me')return '저에게'
+ if(pattern==='task-decide'&&lemma==='need')return '~해야 하다'
+ if(pattern==='task-early'&&lemma==='no')return '~이 없는'
+ if(pattern==='task-early'&&lemma==='need')return '필요'
+ if(pattern==='task-check'&&lemma==='please')return '~해 주세요'
  if((pattern==='task-done'||pattern==='office-anyone')&&lemma==='yet'&&question)return '이제, 지금쯤'
  if((pattern==='order-please'||pattern==='order-phrase')&&lemma==='please')return '~ 주세요'
  if(lemma==='it'&&weatherFrames.has(pattern))return pattern==='day-forecast'?'날씨를 나타내는 말':'날씨를 나타내는 주어'
@@ -506,6 +516,7 @@ function equivalentPattern(item:Item,en:string){
  if(item.pattern==='object-call'&&item.alt?.includes(en)&&en===item.en.replace(/^If you find (.+), please call me\.$/,'Please call me if you find $1.'))return item.pattern
  if(item.pattern==='body-less'&&item.alt?.includes(en)&&en===item.en.replace(" doesn't hurt "," does not hurt "))return item.pattern
  if(item.pattern==='task-done'&&item.alt?.includes(en)&&en.startsWith('Have you ')&&en.endsWith(' yet?'))return item.pattern
+ if(item.pattern==='task-mind'&&item.alt?.includes(en)&&en.startsWith('Could you ')&&en.endsWith(' before you leave?'))return item.pattern
  if(item.pattern==='travel-phrase'&&item.example===en&&en==='Can I '+item.en+'?')return item.pattern
  if(item.pattern==='way-near'&&item.example===en&&en.toLowerCase()==="let's meet "+item.en.toLowerCase()+'.')return item.pattern
  if(item.pattern==='order-phrase'&&item.example===en&&en.toLowerCase()===item.en.toLowerCase()+', please.')return item.pattern

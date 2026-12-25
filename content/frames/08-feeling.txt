@@ -12,12 +12,12 @@ mood-guess|5|2|과거 시제|I thought you were {en}.|네가 {은} 줄 알았어
 mood-never|5|3|현재완료|I've never felt this {en}.|이렇게까지 {은} 적은 없어요.|여기서 this는 이 정도로라는 뜻으로 감정의 정도를 강조해요.||I have never felt this {en} before.
 @feeling
 mood-reaction|6|2|시간 부사절|I felt {en} when I heard the news.|그 소식을 들었을 때 {었}어요.|feel의 과거형은 felt이고 hear의 과거형은 heard예요.
-mood-tell|6|3|명사절|I could tell you were {en} by your voice.|목소리만 들어도 네가 {은} 걸 알 수 있었어.|could tell은 말할 수 있었다보다 알아차릴 수 있었다는 뜻으로 자주 써요.
+mood-tell|6|3|명사절|I could tell you were {en} by your voice.|목소리만 들어도 네가 {은} 걸 알 수 있었어.|여기서 could tell은 ‘알아차릴 수 있었다’라는 뜻이에요. by your voice는 그걸 어떻게 알았는지 알려 줘요.
 mood-normal|6|3|의문문|Is it normal to feel this {en} after an interview?|면접이 끝나고 이렇게 {을} 수도 있는 건가요?|It is normal to를 질문하는 형태로 바꿔 어떤 반응이 자연스러운지 물어요.
 mood-recent|6|3|현재완료진행|How long have you been feeling {en}?|언제부터 {은} 기분이 들었어요?|how long과 현재완료진행을 함께 써서 지금까지 이어진 기간을 물어요.
 mood-truth|6|3|부정사|To be honest, I didn't expect to feel {en}.|솔직히 {을} 줄은 몰랐어요.|to be honest는 본심을 털어놓기 전에 자주 쓰는 표현이에요.
 mood-talk|7|3|간접의문문|I couldn't put into words~how {en} I felt~when I saw everyone waiting for me.|다들 저를 기다리는 모습을 봤을 때 얼마나 {었}는지 말로 다 표현할 수 없었어요.|put into words는 생각이나 감정을 말로 옮긴다는 뜻이에요.|나는 말로 표현할 수 없었다~내가 얼마나 {었}는지~모두가 나를 기다리는 걸 봤을 때
-mood-admit|7|3|시간 부사절|It wasn't until we talked about it~that I realized~how {en} you'd been all week.|그 일에 대해 이야기하고 나서야 네가 한 주 내내 얼마나 {었}는지 알았어.|It wasn't until A that B로 A하고 나서야 비로소 B했다는 뜻을 나타내요.|그 이야기를 나눈 뒤에야~나는 깨달았다~네가 한 주 내내 얼마나 {었}는지
+mood-admit|7|3|시점 강조|It wasn't until we talked about it~that I realized~how {en} you'd been all week.|그 일에 대해 이야기하고 나서야 네가 한 주 내내 얼마나 {었}는지 알았어.|It wasn't until A that B로 A하고 나서야 비로소 B했다는 뜻을 나타내요.|그 이야기를 나눈 뒤에야~나는 깨달았다~네가 한 주 내내 얼마나 {었}는지
 mood-respect|7|4|명사절|What matters to me~is that you can tell me when you're {en}~without worrying about my reaction.|내게 중요한 건 네가 {을} 때 내 반응을 걱정하지 않고 내게 말할 수 있다는 거야.|What matters to me는 내게 중요한 것이라는 명사절이에요. without 뒤에는 동명사가 이어져요.|내게 중요한 것은~네가 {을} 때 내게 말할 수 있다는 것이다~내 반응을 걱정하지 않고
 mood-vivid|7|3|관계절|I still remember~how {en} I was~the first time I spoke in front of a crowd.|여러 사람 앞에서 처음 말했을 때 얼마나 {었}는지 아직도 기억나요.|the first time 뒤에 주어와 동사를 바로 붙여 처음 경험한 때를 말해요.|나는 아직도 기억한다~내가 얼마나 {었}는지~사람들 앞에서 처음으로 말했을 때
 mood-acting|8|4|양보절|Although I tried to keep my expression neutral,~my sister could tell from the way I spoke~that I was feeling {en}~about what had just happened.|애써 표정을 드러내지 않으려 했지만 여동생은 말투만 듣고도 방금 있었던 일로 제가 {은} 걸 알아챘어요.|the way I spoke는 내가 말하는 방식을 뜻해요. had just happened는 그보다 바로 앞서 일어난 일을 나타내요.|표정을 드러내지 않으려 했지만~여동생은 내가 말하는 방식으로 알 수 있었다~내가 {은} 기분이라는 걸~방금 일어난 일에 관해서
@@ -25,7 +25,7 @@ mood-letter|8|4|가정법|If someone had told me a year ago~that I'd feel this {
 mood-answer|8|5|명사절|What surprised me about our conversation~wasn't that we both felt {en},~but that we had reached that point~for entirely different reasons.|대화하면서 놀란 건 우리 둘 다 {었}다는 사실보다 각자 전혀 다른 이유로 그런 감정을 느꼈다는 점이에요.|wasn't that A, but that B처럼 두 절을 대응시켜 정말 의외였던 점을 밝힐 수 있어요.|우리 대화에서 나를 놀라게 한 점은~둘 다 {었}다는 것이 아니라~그런 감정에 이르게 됐다는 것이었다~완전히 다른 이유로
 @uneasy
 mood-break|6|2|조건문|If you're feeling {en}, we can take a break.|{면} 잠깐 쉬어도 돼요.|If you’re feeling 뒤에 지금 느끼는 기분을 말해요. we can take a break는 ‘우리 잠깐 쉬어도 돼요’라는 뜻이에요.
-mood-listen|7|3|조건문|If you ever feel {en} again,~just give me a call~and I'll make time to listen.|혹시 또 {면} 그냥 전화해. 시간 내서 네 얘기를 들어 줄게.|if you ever는 혹시라도라는 느낌을 줘요. make time for는 시간을 일부러 내는 거예요.|혹시 다시 {면}~그냥 내게 전화해~시간을 내서 들어 줄게
+mood-listen|7|3|조건문|If you ever feel {en} again,~just give me a call~and I'll make time to listen.|혹시 또 {면} 그냥 전화해. 시간 내서 네 얘기를 들어 줄게.|if you ever는 혹시라도라는 느낌을 줘요. make time to listen은 이야기를 들으려고 일부러 시간을 낸다는 뜻이에요.|혹시 다시 {면}~그냥 내게 전화해~시간을 내서 들어 줄게
 mood-reassure|8|4|양보절|Even if you feel {en} right now,~please remember~that you don't have to make a decision~until you've had time to think it through.|지금 당장은 {어}도 충분히 생각해 볼 때까지 결정하지 않아도 된다는 걸 기억해 줘요.|don't have to는 하지 않아도 된다는 뜻이에요. 금지를 나타내는 must not과 구별해요.|지금은 {어}도~기억해 주세요~결정할 필요가 없다는 것을~충분히 생각해 볼 시간이 생길 때까지
 @pleasant
 mood-good|6|2|사역동사 make|It makes me smile to see you so {en}.|네가 그렇게 {은} 모습을 보니 나도 미소가 나와.|It은 뒤에 나오는 to see 이하를 가리켜요. makes me smile은 ‘나를 미소 짓게 한다’는 뜻이에요.

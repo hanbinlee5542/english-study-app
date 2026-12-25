@@ -84,6 +84,8 @@ export const grammar:GrammarEntry[]=[
  ['사역동사 make','make + 목적어 + 동사원형','누군가 무엇을 하게 만들 때 써요. 행동을 하는 사람을 make 뒤에 놓고 그다음 동사 앞에는 to를 붙이지 않아요.','Her stories always make me laugh.','그 애가 들려주는 이야기는 언제나 나를 웃게 해요.'],
  ['한계를 나타내는 표현','too + 형용사 또는 부사 + (for + 사람) + to + 동사원형','정도가 지나쳐서 어떤 일을 하기 어렵다고 말해요. 누가 그 일을 하기 어려운지 밝힐 때는 to 앞에 for me처럼 덧붙여요.','The box is too heavy for me to lift.','상자가 너무 무거워서 제가 들 수 없어요.'],
  ['과거의 계획','was / were going to + 동사원형','과거에 어떤 일을 할 계획이었다고 말해요. 뒤에 but으로 말을 이으면 계획이 어떻게 달라졌는지 설명할 수 있어요.','I was going to walk home, but it started to rain.','걸어서 집에 가려고 했는데 비가 내리기 시작했어요.'],
+ ['과거 시점의 예상','was / were going to + 동사원형','그때 예상했던 일을 말해요. 날씨를 나타내는 it과 함께 쓰면 당시 어떤 날씨가 될 것 같았는지 알려 줘요.','Since it was going to be hot, we set out early.','더울 것 같아서 일찍 출발했어요.'],
+ ['시점 강조',"It wasn't until A that B",'A가 일어나고 나서야 비로소 B가 일어났다는 뜻이에요. that 뒤에는 주어와 동사를 차례로 써요.',"It wasn't until we talked about it that I realized how happy you'd been all week.",'그 이야기를 나누고 나서야 네가 한 주 내내 얼마나 행복했는지 알았어.'],
  ['목적어의 상태 설명','find / make / keep + 목적어 + 형용사','형용사가 목적어의 상태를 설명해요. find는 그 상태라고 여기거나 느낄 때, make는 그렇게 만들 때, keep은 그 상태를 유지할 때 써요.','I found the final question difficult.','마지막 문제가 어렵게 느껴졌어요.'],
  ['가목적어 it','find + it + 형용사 + to + 동사원형','어떤 일을 하기 쉽거나 어렵다고 느낄 때 먼저 it을 목적어 자리에 놓아요. 그 일이 무엇인지는 형용사 뒤의 to부정사로 설명해요.','I find it hard to say no.','저는 거절하기가 어려워요.'],
  ['조심스럽게 부탁하기',"I’d appreciate it if you + 과거형 / could + 동사원형",'앞으로 해 주었으면 하는 일을 부드럽게 부탁할 때 써요. if 뒤에서 과거형을 쓰면 부탁을 조심스럽게 전할 수 있어요.',"I’d appreciate it if you kept this between us.",'이 얘기는 우리 둘만 알고 있으면 좋겠어요.'],

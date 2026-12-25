@@ -2,7 +2,7 @@ import type {Item} from '../domain/model'
 import {inSense} from '../domain/senses'
 import {contractions} from '../domain/grade'
 import {decadeRange,measureModifier} from '../domain/quantities'
-import {actionFor,adjectiveAt,expressionAt,insertionFor} from './anchors'
+import {actionFor,adjectiveAt,expressionAt,insertionFor,setAdjectives} from './anchors'
 import {auxiliaryAt} from './auxiliaries'
 import {formCandidates,pairedSpelling,findWord} from './forms'
 import {inlineText} from './pack'
@@ -225,6 +225,13 @@ const contextPairs:[RegExp,string][]=[
  [/\bgo around the block(?=\.$)/gi,'한 블록 돌아가다'],
  [/\bfor the rest of the way(?=\?$)/gi,'남은 길을 가는 동안'],
  [/\beverything else(?= on hers\b)/gi,'나머지 전부'],
+ [/\bput into words(?= how\b)/gi,'말로 표현하다'],
+ [/\bgive me a call(?= and I'll make time\b)/gi,'내게 전화하다'],
+ [/\bmake time(?= to listen\b)/gi,'시간을 내다'],
+ [/\bto be honest(?=, I didn't expect to feel\b)/gi,'솔직히 말하면'],
+ [/\bthe first time(?= I spoke in front of a crowd\b)/gi,'처음 ~했을 때'],
+ [/\bthe last time(?= we visited this island\b)/gi,'지난번에 ~했을 때'],
+ [/\bon the day(?= we arrived\b)/gi,'~한 날에'],
  [/\bmove on to(?= the next step\b)/gi,'~로 넘어가다'],
  [/\bmeeting minutes\b/gi,'회의록'],
  [/\bprice quote\b/gi,'견적서'],
@@ -359,7 +366,7 @@ function openingSense(pattern:string|undefined,word:string,index:number,reviewed
 }
 // Keep pronouns, intensifiers and verbs tied to their role in each frame.
 // In a longer forecast, 'it' may refer to the forecast itself.
-const weatherFrames=new Set(['day-yet','day-sky','day-this','day-week','day-weekend','day-usual','day-place','day-often','day-forecast','day-extra'])
+const weatherFrames=new Set(['day-yet','day-sky','day-this','day-week','day-weekend','day-usual','day-place','day-often','day-forecast','day-extra','day-surprise','day-beach','day-remember','day-pictures','day-start'])
 const usageByFrame=new Map<string,Map<string,string>>([
  ['task-decide',new Map([['need','~해야 하다']])],
  ['task-early',new Map([['no','~이 없는'],['need','필요']])],
@@ -390,10 +397,24 @@ const usageByFrame=new Map<string,Map<string,string>>([
  ['visit-trade',new Map([['explore','둘러보다'],['on my own','우리끼리']])],
  ['store-hold',new Map([['hold','따로 빼 두다']])],
  ['store-sell',new Map([['what','~하는 것']])],
+ ['mood-never',new Map([['this','이렇게까지']])],
+ ['mood-normal',new Map([['normal','자연스러운'],['this','이렇게'],['it','뒤의 to부정사를 대신하는 주어']])],
+ ['mood-tell',new Map([['tell','알아차리다'],['by','~을 듣고'],['be','~하다']])],
+ ['mood-talk',new Map([['how','얼마나'],['for','~을']])],
+ ['mood-admit',new Map([['how','얼마나'],['until','~하고 나서야'],['that','강조한 시점과 뒤의 사건을 이어 주는 말']])],
+ ['mood-vivid',new Map([['how','얼마나'],['be','~하다']])],
+ ['mood-memory',new Map([['how','얼마나'],['in','~에'],['journal','일기장']])],
+ ['mood-listen',new Map([['ever','혹시라도'],['just','그냥']])],
+ ['day-race',new Map([['should','~하는 게 좋을까요']])],
+ ['day-remember',new Map([['this','이']])],
+ ['day-pictures',new Map([['how','얼마나']])],
+ ['day-start',new Map([['take a break','오래 쉬다'],['be','~하다']])],
+ ['day-wrap',new Map([['me','나에게'],['for','~을 기념해']])],
 ])
 function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boolean){
  const gloss=usageByFrame.get(pattern)?.get(lemma)
  if(gloss)return gloss
+ if(pattern==='mood-admit'&&lemma==='it'&&at===0)return '시점을 강조하는 문장의 주어'
  if(pattern==='travel-online'&&lemma==='online')return '온라인으로'
  if(pattern==='travel-availability'&&lemma==='available')return '예약 가능한'
  if(pattern==='travel-advance'&&lemma==='should')return '~하는 게 좋을까요'
@@ -493,8 +514,9 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
     const entry=findWord(role.lemma)
     if(entry){
      const cue=display.slice(role.start??index,role.end+1).join(' ')
-     const key='!'+role.name+'|'+cue.toLowerCase()
-     result.set(key,{item:entry,token:cue,ambiguous:false,grammar:role.name})
+     const name=reviewed&&pattern==='day-start'&&role.name==='과거의 계획'?'과거 시점의 예상':role.name
+     const key='!'+name+'|'+cue.toLowerCase()
+     result.set(key,{item:entry,token:cue,ambiguous:false,grammar:name})
      if(role.skip)for(const helper of role.skip)helpers.add(helper)
      continue
     }
@@ -567,7 +589,15 @@ function equivalentPattern(item:Item,en:string){
 }
 // Other examples and answers can use a completely different construction.
 export function sentenceReading(item:Item,en:string){
- const links=dictionaryLinks({...item,level:3,pattern:equivalentPattern(item,en),en},repeatedPart(item,en)).filter(link=>
+ const example:Item={...item,level:3,pattern:equivalentPattern(item,en),en}
+ // Keep the adjective when the registered answer expands I've to I have.
+ // An unrelated example may use the same word as a noun.
+ if(item.pattern==='mood-never'&&item.alt?.includes(en)&&adjectiveAt(item,4)&&
+    en===item.en.replace(/^I've /,'I have ').replace(/\.$/,' before.')){
+  example.pattern=item.pattern
+  setAdjectives(example,5,item.en.slice("I've never felt this ".length,-1))
+ }
+ const links=dictionaryLinks(example,repeatedPart(item,en)).filter(link=>
   link.grammar||link.item.id!==item.id&&!link.choices?.some(choice=>choice.id===item.id)
  )
  return {links,notes:notation(en)}

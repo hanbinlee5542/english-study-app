@@ -1174,3 +1174,37 @@ it('uses one serving per order, retains the original answer and reads shared che
   if(i.pattern==='store-hold')expect(i.ko).toContain('따로 빼')
  }
 })
+it('retains all 51 emotion readings when expanding contractions, including tense and down',()=>{
+ const emotions=entries.filter(i=>i.pattern==='mood-never'&&i.grade===3)
+ expect(emotions).toHaveLength(51)
+ for(const i of emotions){
+  const links=wordLinks(i)
+  const full=sentenceReading(i,i.alt![0]).links
+  const word=i.en.slice("I've never felt this ".length,-1)
+  const target=links.find(l=>l.token===word)
+  expect(target?.ambiguous,word).toBe(false)
+  expect(full.find(l=>l.token===word),word).toMatchObject({ambiguous:false,item:{id:target!.item.id,ko:target!.item.ko}})
+  for(const l of [links,full])expect(l.find(v=>v.token==='this')?.usage?.gloss).toBe('이렇게까지')
+ }
+ const tense=units.get('drill:mood-never:feel-tense|')!
+ expect(sentenceReading(tense,tense.alt![0]).links.find(l=>l.token==='tense')?.item.ko).toBe('긴장한')
+ expect(sentenceReading(tense,'The past tense is useful.').links.find(l=>l.token==='tense')?.item.ko).toBe('시제')
+})
+it('explains an earlier forecast separately from plans, and keeps former Korean prompts recoverable',()=>{
+ const items=entries.filter(i=>i.grade===3&&/^(mood|day)-/.test(i.pattern??''))
+ expect(items).toHaveLength(942)
+ for(const i of items){
+  expect(i.ko).not.toContain('놓여에요')
+  if(i.pattern==='day-start'){
+   const links=wordLinks(i)
+   expect(links.find(l=>l.token==='was going to')?.grammar).toBe('과거 시점의 예상')
+   expect(links.find(l=>l.token==='took a long break')?.usage?.gloss).toBe('오래 쉬다')
+  }
+  if(i.pattern==='mood-listen')expect(i.tip).toContain('make time to listen')
+ }
+ const ease=units.get('drill:mood-i:feel-at-ease|')!
+ expect(ease.ko).toBe('저는 마음이 편해요.')
+ const issued={...question(ease,'write',baseItems),edition:undefined}
+ expect(askedItem(ease,issued).ko).toBe('저는 마음이 놓여에요.')
+ expect(sentenceReading(ease,'I was going to walk home.').links.find(l=>l.token==='was going to')?.grammar).toBe('과거의 계획')
+})

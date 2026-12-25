@@ -1339,3 +1339,17 @@ test('G38 — mobile flow puts a side dish on one of two separate checks',async(
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
  await expect(body.getByText(target,{exact:true})).toBeVisible()
 })
+test('G39 — mobile flow keeps tense as an emotion in the full form',async({page})=>{
+ const answer='I have never felt this tense before.'
+ await startTyped(page,3,5,"I've never felt this tense.",'drill:mood-never:feel-tense')
+ await page.getByLabel('내 답').fill(answer)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await button(page,'자세한 해설').click()
+ await button(page,'다른 표현 단어 보기').click()
+ const other=page.locator('.variant-examples')
+ await expect(other).toContainText('tense · 긴장한')
+ await expect(other).toContainText('this · 이렇게까지')
+ await expect(other).not.toContainText('tense · 시제')
+ await viewport(page)
+})

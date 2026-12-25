@@ -806,3 +806,155 @@ order-remember|rice-shrimp dumplings fries|en|an order of|a serving of
 order-receipt|rice-shrimp dumplings fries|en|an order of|a serving of
 menu-run-out|rice-shrimp dumplings fries|en|an order of|a serving of
 menu-not-ours|rice-shrimp dumplings fries|en|an order of|a serving of
+@18
+mood-state|feel-at-ease|ko|놓인|편한
+mood-i|feel-at-ease|ko|놓여에요|편해요
+mood-are|feel-at-ease|ko|놓여에요|편해요
+mood-friend|feel-at-ease|ko|놓인|편한
+mood-yesterday|feel-at-ease|ko|놓였|편했
+mood-still|feel-at-ease|ko|놓여에요|편해요
+mood-understand|feel-at-ease|ko|놓였|편했
+mood-makes|feel-at-ease|ko|놓였|편했
+mood-guess|feel-at-ease|ko|놓인|편한
+mood-never|feel-at-ease|ko|놓인|편한
+mood-reaction|feel-at-ease|ko|놓였|편했
+mood-tell|feel-at-ease|ko|놓인|편한
+mood-truth|feel-at-ease|ko|놓일|편할
+mood-talk|feel-at-ease|ko literal|놓였|편했
+mood-admit|feel-at-ease|ko literal|놓였|편했
+mood-vivid|feel-at-ease|ko literal|놓였|편했
+mood-memory|feel-at-ease|ko literal|놓였|편했
+mood-state|feel-guilty|ko|무척 죄책감이 든|죄책감을 무척 많이 느끼는
+mood-state|feel-restless|ko|안절부절못한|안절부절못하는
+mood-i|feel-worn|ko|지쳐요.|완전히 지쳤어요.
+mood-i|feel-overwhelmed|ko|벅차요.|감당하기 벅차요.
+mood-i|feel-discouraged|ko|낙담해요.|낙담했어요.
+mood-feel|feel-optimistic|ko|기분이에요.|생각이 들어요.
+mood-feel|feel-at-ease|ko|놓인 기분이에요.|편해요.
+mood-feel|feel-worn|ko|지친 기분이에요.|기진맥진한 기분이에요.
+mood-feel|feel-overwhelmed|ko|벅찬 기분이에요.|감당하기 벅찬 기분이에요.
+mood-feel|feel-uncertain|ko|없는 기분이에요.|서지 않아요.
+mood-feel|feel-irritated|ko|난 기분이에요.|나요.
+mood-feel|feel-discouraged|ko|낙담한 기분이에요.|의기소침해진 기분이에요.
+mood-feel|feel-guilty|ko|든 기분이에요.|느껴져요.
+mood-feel|feel-insecure|ko|자신이 없는 기분이에요.|왠지 자신이 없어요.
+mood-feel|feel-restless|ko|안절부절못한 기분이에요.|마음이 불안해서 가만히 있기가 힘들어요.
+mood-are|feel-worn|ko|지쳐요?|많이 지쳤어요?
+mood-are|feel-discouraged|ko|낙담해요?|낙담하셨어요?
+mood-friend|feel-restless|ko|안절부절못한 것 같네요.|좀 안절부절못하는 것 같네요.
+mood-still|feel-worn|ko|지쳐요?|많이 지쳐 있어요?
+mood-still|feel-discouraged|ko|낙담해요?|의기소침한 기분이 드세요?
+mood-guess|feel-restless|ko|안절부절못한 줄 알았어.|안절부절못하는 줄 알았어.
+mood-never|feel-hopeful|ko|희망찬 적은 없어요.|희망을 느낀 적은 없어요.
+mood-never|feel-confident|ko|자신 있는 적은 없어요.|자신감이 넘친 적은 없어요.
+mood-never|feel-uncertain|ko|없는 적은 없어요.|서지 않은 적은 없어요.
+mood-never|feel-insecure|ko|자신이 없는 적은 없어요.|자신감이 떨어진 적은 없어요.
+mood-tell|feel-restless|ko|안절부절못한 걸 알 수 있었어.|안절부절못하고 있다는 걸 알 수 있었어.
+mood-normal|feel-happy|ko|면접이 끝나고 이렇게 행복할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 행복해요?
+mood-normal|feel-glad|ko|면접이 끝나고 이렇게 기쁠 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 기뻐요?
+mood-normal|feel-pleased|ko|면접이 끝나고 이렇게 흐뭇할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 흐뭇해요?
+mood-normal|feel-proud|ko|면접이 끝나고 이렇게 뿌듯할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 뿌듯해요?
+mood-normal|feel-excited|ko|면접이 끝나고 이렇게 설렐 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 설레요?
+mood-normal|feel-hopeful|ko|면접이 끝나고 이렇게 희망찰 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 희망이 생기나요?
+mood-normal|feel-confident|ko|면접이 끝나고 이렇게 자신이 있을 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 자신감이 생기나요?
+mood-normal|feel-cheerful|ko|면접이 끝나고 이렇게 유쾌할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 기분이 좋아지나요?
+mood-normal|feel-calm|ko|면접이 끝나고 이렇게 차분할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 마음이 차분해지나요?
+mood-normal|feel-relaxed|ko|면접이 끝나고 이렇게 마음이 편안할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 마음이 편안해지나요?
+mood-normal|feel-comfortable|ko|면접이 끝나고 이렇게 편할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 편해지나요?
+mood-normal|feel-content|ko|면접이 끝나고 이렇게 만족스러울 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 만족스러워요?
+mood-normal|feel-satisfied|ko|면접이 끝나고 이렇게 만족할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 만족감을 느끼나요?
+mood-normal|feel-grateful|ko|면접이 끝나고 이렇게 감사할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 고마운 마음이 드나요?
+mood-normal|feel-thrilled|ko|면접이 끝나고 이렇게 감격스러울 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 감격스러워요?
+mood-normal|feel-optimistic|ko|면접이 끝나고 이렇게 낙관적일 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 낙관적인 생각이 드나요?
+mood-normal|feel-refreshed|ko|면접이 끝나고 이렇게 상쾌할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 상쾌해요?
+mood-normal|feel-at-ease|ko|면접이 끝나고 이렇게 마음이 놓일 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 마음이 편해지나요?
+mood-normal|feel-joyful|ko|면접이 끝나고 이렇게 즐거울 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 즐거워요?
+mood-normal|feel-sad|ko|면접이 끝나고 이렇게 슬플 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 슬퍼요?
+mood-normal|feel-tired|ko|면접이 끝나고 이렇게 피곤할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 피곤해요?
+mood-normal|feel-worried|ko|면접이 끝나고 이렇게 걱정스러울 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 걱정이 되나요?
+mood-normal|feel-nervous|ko|면접이 끝나고 이렇게 긴장될 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 긴장이 되나요?
+mood-normal|feel-anxious|ko|면접이 끝나고 이렇게 불안할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 불안해요?
+mood-normal|feel-upset|ko|면접이 끝나고 이렇게 속상할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 속상해요?
+mood-normal|feel-angry|ko|면접이 끝나고 이렇게 화날 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 화가 나나요?
+mood-normal|feel-alone|ko|면접이 끝나고 이렇게 외로울 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 외로워요?
+mood-normal|feel-confused|ko|면접이 끝나고 이렇게 혼란스러울 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 혼란스러워요?
+mood-normal|feel-lost|ko|면접이 끝나고 이렇게 막막할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 막막해요?
+mood-normal|feel-embarrassed|ko|면접이 끝나고 이렇게 창피할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 창피해요?
+mood-normal|feel-scared|ko|면접이 끝나고 이렇게 무서울 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 무서워요?
+mood-normal|feel-uncomfortable|ko|면접이 끝나고 이렇게 불편할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 불편해요?
+mood-normal|feel-bored|ko|면접이 끝나고 이렇게 지루할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 지루해요?
+mood-normal|feel-worn|ko|면접이 끝나고 이렇게 지칠 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 지치나요?
+mood-normal|feel-frustrated|ko|면접이 끝나고 이렇게 답답할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 답답해요?
+mood-normal|feel-disappointed|ko|면접이 끝나고 이렇게 실망스러울 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 실망하게 되나요?
+mood-normal|feel-awkward|ko|면접이 끝나고 이렇게 어색할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 어색해요?
+mood-normal|feel-uneasy|ko|면접이 끝나고 이렇게 마음이 불편할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 마음이 불편해요?
+mood-normal|feel-overwhelmed|ko|면접이 끝나고 이렇게 벅찰 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 벅차게 느껴지나요?
+mood-normal|feel-uncertain|ko|면접이 끝나고 이렇게 확신이 없을 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 확신이 안 서나요?
+mood-normal|feel-irritated|ko|면접이 끝나고 이렇게 짜증이 날 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 짜증이 나나요?
+mood-normal|feel-tense|ko|면접이 끝나고 이렇게 신경이 곤두설 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 신경이 곤두서나요?
+mood-normal|feel-discouraged|ko|면접이 끝나고 이렇게 낙담할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 낙담하게 되나요?
+mood-normal|feel-blue|ko|면접이 끝나고 이렇게 울적할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 울적해요?
+mood-normal|feel-ashamed|ko|면접이 끝나고 이렇게 부끄러울 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 부끄러워요?
+mood-normal|feel-guilty|ko|면접이 끝나고 이렇게 죄책감이 들 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 죄책감이 드나요?
+mood-normal|feel-impatient|ko|면접이 끝나고 이렇게 조급할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 마음이 조급해지나요?
+mood-normal|feel-jealous|ko|면접이 끝나고 이렇게 질투가 날 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 질투가 나나요?
+mood-normal|feel-insecure|ko|면접이 끝나고 이렇게 자신이 없을 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 자신이 없어지나요?
+mood-normal|feel-helpless|ko|면접이 끝나고 이렇게 무력할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 무력감이 드나요?
+mood-normal|feel-restless|ko|면접이 끝나고 이렇게 안절부절못할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 안절부절못하나요?
+mood-recent|feel-happy|ko|언제부터 행복한 기분이 들었어요?|이렇게 행복한 기분이 든 지 얼마나 됐어요?
+mood-recent|feel-glad|ko|언제부터 기쁜 기분이 들었어요?|이렇게 기쁜 마음이 든 지 얼마나 됐어요?
+mood-recent|feel-pleased|ko|언제부터 흐뭇한 기분이 들었어요?|이렇게 흐뭇한 마음이 든 지 얼마나 됐어요?
+mood-recent|feel-proud|ko|언제부터 뿌듯한 기분이 들었어요?|이렇게 뿌듯한 기분이 든 지 얼마나 됐어요?
+mood-recent|feel-excited|ko|언제부터 설렌 기분이 들었어요?|이렇게 설레기 시작한 지 얼마나 됐어요?
+mood-recent|feel-hopeful|ko|언제부터 희망찬 기분이 들었어요?|이렇게 희망이 생긴 지 얼마나 됐어요?
+mood-recent|feel-confident|ko|언제부터 자신 있는 기분이 들었어요?|이렇게 자신감이 생긴 지 얼마나 됐어요?
+mood-recent|feel-cheerful|ko|언제부터 유쾌한 기분이 들었어요?|이렇게 기분이 좋아진 지 얼마나 됐어요?
+mood-recent|feel-calm|ko|언제부터 차분한 기분이 들었어요?|이렇게 마음이 차분해진 지 얼마나 됐어요?
+mood-recent|feel-relaxed|ko|언제부터 마음이 편안한 기분이 들었어요?|이렇게 마음이 편안해진 지 얼마나 됐어요?
+mood-recent|feel-comfortable|ko|언제부터 편한 기분이 들었어요?|이렇게 편하게 느껴진 지 얼마나 됐어요?
+mood-recent|feel-content|ko|언제부터 만족스러운 기분이 들었어요?|이렇게 만족감을 느낀 지 얼마나 됐어요?
+mood-recent|feel-satisfied|ko|언제부터 만족한 기분이 들었어요?|이렇게 만족스러운 기분이 든 지 얼마나 됐어요?
+mood-recent|feel-grateful|ko|언제부터 감사한 기분이 들었어요?|이렇게 고마운 마음이 든 지 얼마나 됐어요?
+mood-recent|feel-thrilled|ko|언제부터 감격스러운 기분이 들었어요?|이렇게 벅찬 감동을 느낀 지 얼마나 됐어요?
+mood-recent|feel-optimistic|ko|언제부터 낙관적인 기분이 들었어요?|이렇게 낙관적으로 생각하게 된 지 얼마나 됐어요?
+mood-recent|feel-refreshed|ko|언제부터 상쾌한 기분이 들었어요?|이렇게 상쾌한 기분이 든 지 얼마나 됐어요?
+mood-recent|feel-at-ease|ko|언제부터 마음이 놓인 기분이 들었어요?|이렇게 마음이 편해진 지 얼마나 됐어요?
+mood-recent|feel-joyful|ko|언제부터 즐거운 기분이 들었어요?|이렇게 즐거운 기분이 든 지 얼마나 됐어요?
+mood-recent|feel-sad|ko|언제부터 슬픈 기분이 들었어요?|이렇게 슬퍼진 지 얼마나 됐어요?
+mood-recent|feel-tired|ko|언제부터 피곤한 기분이 들었어요?|이렇게 피곤한 지 얼마나 됐어요?
+mood-recent|feel-worried|ko|언제부터 걱정스러운 기분이 들었어요?|이렇게 걱정되기 시작한 지 얼마나 됐어요?
+mood-recent|feel-nervous|ko|언제부터 긴장된 기분이 들었어요?|이렇게 긴장되기 시작한 지 얼마나 됐어요?
+mood-recent|feel-anxious|ko|언제부터 불안한 기분이 들었어요?|이렇게 불안해진 지 얼마나 됐어요?
+mood-recent|feel-upset|ko|언제부터 속상한 기분이 들었어요?|이렇게 속상한 마음이 든 지 얼마나 됐어요?
+mood-recent|feel-angry|ko|언제부터 화난 기분이 들었어요?|이렇게 화가 난 지 얼마나 됐어요?
+mood-recent|feel-alone|ko|언제부터 외로운 기분이 들었어요?|이렇게 외로움을 느낀 지 얼마나 됐어요?
+mood-recent|feel-confused|ko|언제부터 혼란스러운 기분이 들었어요?|이렇게 혼란스러워진 지 얼마나 됐어요?
+mood-recent|feel-lost|ko|언제부터 막막한 기분이 들었어요?|이렇게 막막한 기분이 든 지 얼마나 됐어요?
+mood-recent|feel-embarrassed|ko|언제부터 창피한 기분이 들었어요?|이렇게 창피한 마음이 든 지 얼마나 됐어요?
+mood-recent|feel-scared|ko|언제부터 무서운 기분이 들었어요?|이렇게 무서운 마음이 든 지 얼마나 됐어요?
+mood-recent|feel-uncomfortable|ko|언제부터 불편한 기분이 들었어요?|이렇게 불편함을 느낀 지 얼마나 됐어요?
+mood-recent|feel-bored|ko|언제부터 지루한 기분이 들었어요?|이렇게 지루하게 느껴진 지 얼마나 됐어요?
+mood-recent|feel-worn|ko|언제부터 지친 기분이 들었어요?|이렇게 지친 지 얼마나 됐어요?
+mood-recent|feel-frustrated|ko|언제부터 답답한 기분이 들었어요?|이렇게 답답함을 느낀 지 얼마나 됐어요?
+mood-recent|feel-disappointed|ko|언제부터 실망스러운 기분이 들었어요?|이렇게 실망감을 느낀 지 얼마나 됐어요?
+mood-recent|feel-awkward|ko|언제부터 어색한 기분이 들었어요?|이렇게 어색함을 느낀 지 얼마나 됐어요?
+mood-recent|feel-uneasy|ko|언제부터 마음이 불편한 기분이 들었어요?|이렇게 마음이 불편해진 지 얼마나 됐어요?
+mood-recent|feel-overwhelmed|ko|언제부터 벅찬 기분이 들었어요?|이렇게 벅차게 느껴진 지 얼마나 됐어요?
+mood-recent|feel-uncertain|ko|언제부터 확신이 없는 기분이 들었어요?|이렇게 확신이 서지 않은 지 얼마나 됐어요?
+mood-recent|feel-irritated|ko|언제부터 짜증이 난 기분이 들었어요?|이렇게 짜증이 나기 시작한 지 얼마나 됐어요?
+mood-recent|feel-tense|ko|언제부터 신경이 곤두선 기분이 들었어요?|이렇게 신경이 곤두선 지 얼마나 됐어요?
+mood-recent|feel-discouraged|ko|언제부터 낙담한 기분이 들었어요?|이렇게 의기소침해진 지 얼마나 됐어요?
+mood-recent|feel-blue|ko|언제부터 울적한 기분이 들었어요?|이렇게 울적해진 지 얼마나 됐어요?
+mood-recent|feel-ashamed|ko|언제부터 부끄러운 기분이 들었어요?|이렇게 부끄러운 마음이 든 지 얼마나 됐어요?
+mood-recent|feel-guilty|ko|언제부터 죄책감이 든 기분이 들었어요?|이렇게 죄책감이 든 지 얼마나 됐어요?
+mood-recent|feel-impatient|ko|언제부터 조급한 기분이 들었어요?|이렇게 마음이 조급해진 지 얼마나 됐어요?
+mood-recent|feel-jealous|ko|언제부터 질투가 난 기분이 들었어요?|이렇게 질투심이 든 지 얼마나 됐어요?
+mood-recent|feel-insecure|ko|언제부터 자신이 없는 기분이 들었어요?|이렇게 자신감이 떨어진 지 얼마나 됐어요?
+mood-recent|feel-helpless|ko|언제부터 무력한 기분이 들었어요?|이렇게 무력감을 느낀 지 얼마나 됐어요?
+mood-recent|feel-restless|ko|언제부터 안절부절못한 기분이 들었어요?|이렇게 안절부절못하기 시작한 지 얼마나 됐어요?
+mood-good|feel-content|ko|만족스러운 모습을 보니 나도 미소가 나와.|만족해하는 모습을 보니 나도 미소가 나와.
+mood-good|feel-thrilled|ko|감격스러운 모습을 보니 나도 미소가 나와.|감격하는 모습을 보니 나도 미소가 나와.
+mood-good|feel-refreshed|ko|상쾌한 모습을 보니 나도 미소가 나와.|개운해 보이니 나도 미소가 나와.
+mood-good|feel-at-ease|ko|마음이 놓인 모습을 보니 나도 미소가 나와.|편안해 보이니 나도 미소가 나와.
+mood-good|feel-joyful|ko|즐거운 모습을 보니 나도 미소가 나와.|즐거워하는 모습을 보니 나도 미소가 나와.
+day-start|weather-hot weather-warm weather-sunny weather-humid weather-muggy weather-bright weather-dry|ko literal|거라서|것 같아서

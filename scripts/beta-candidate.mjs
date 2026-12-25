@@ -4,13 +4,22 @@ import {relative,resolve} from 'node:path'
 import {createHash} from 'node:crypto'
 import {checkCounts} from './beta-policy.ts'
 import {releaseShape} from '../src/beta/release.ts'
-import {suites,phones,realChecks,evaluate} from './beta-eligibility.ts'
+import {suites,phones,realChecks,onlineChecks,evaluate} from './beta-eligibility.ts'
 
 export const hash=x=>createHash('sha256').update(x).digest('hex')
 export const read=file=>readFileSync(file,'utf8')
 const json=file=>JSON.parse(read(file))
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',windowsHide:true}).trim()
 const sourcePaths=['src','scripts','public','content','tests','supabase','package.json','pnpm-lock.yaml','*.config.ts','tsconfig.json','index.html']
+// These files only assess a finished build. A committed change to this exact
+// set requires a new unit run. App, content, worker and build inputs stay pinned.
+const reviewFiles=['scripts/beta-eligibility.ts','scripts/beta-first.ts','scripts/beta-candidate.mjs','tests/betaEligibility.test.ts']
+function reviewRevision(commit){
+ const changes=git('diff','--no-renames','--name-only',commit,'HEAD','--',...sourcePaths)
+ if(!changes)return
+ if(changes.split('\n').some(file=>!reviewFiles.includes(file)))throw Error('후보와 현재 소스가 달라요.')
+ return hash(git('ls-tree','-r','HEAD','--',...reviewFiles))
+}
 export function candidate(){
  const {localid,path}=json('.local/candidate.json')
  if(!/^[0-9a-f]{64}$/.test(localid)||path!=='.local/editions/'+localid)throw Error('잘못된 후보 경로')
@@ -18,8 +27,8 @@ export function candidate(){
  const {preview,release,digests,workerHashes,environment,audit,files}=source
  if(preview!==false||!releaseShape(release)||source.localid!==localid||
   hash(JSON.stringify({preview,release,digests,workerHashes,environment,audit,files}))!==localid)throw Error('빌드 판정값 오류')
- if(git('status','--porcelain','--untracked-files=all','--',...sourcePaths)||
-  git('diff','--name-only',release.commit,'HEAD','--',...sourcePaths))throw Error('후보와 현재 소스가 달라요.')
+ if(git('status','--porcelain','--untracked-files=all','--',...sourcePaths))throw Error('후보와 현재 소스가 달라요.')
+ const review=reviewRevision(release.commit)
  const inventory=readdirSync(path+'/assets',{recursive:true,withFileTypes:true})
  for(const entry of inventory)if(!entry.isFile()&&!entry.isDirectory())throw Error('잘못된 배포 파일')
  const actual=inventory.filter(e=>e.isFile()).map(e=>relative(resolve(path+'/assets'),resolve(e.parentPath,e.name)).replaceAll('\\','/')).sort()
@@ -40,11 +49,12 @@ export function candidate(){
  }
  const folder=path+'/results'
  mkdirSync(folder,{recursive:true})
- return {source,folder,path,localid,release}
+ return {source,folder,path,localid,release,review}
 }
 export function writeResult(c,name,tests,log){
  if(!suites.includes(name)||!Number.isSafeInteger(tests)||tests<1)throw Error('시험 결과 없음')
  const proof={candidate:c.localid,at:new Date().toISOString(),passed:true,tests,hash:hash(readFileSync(log))}
+ if(name==='unit'&&c.review)proof.review=c.review
  writeFileSync(c.folder+'/'+name+'.json',JSON.stringify(proof,null,2))
 }
 export function receipts(c){
@@ -53,11 +63,12 @@ export function receipts(c){
   const file=folder+'/'+name+'.json',evidence=folder+'/'+name+ext
   if(!existsSync(file)||!existsSync(evidence))return []
   const record=json(file),bytes=readFileSync(evidence)
+  if(name==='unit'&&record.review!==c.review)return []
   return bytes.length&&record.hash===hash(bytes)?[[name,record]]:[]
  }))
  const plan=existsSync(folder+'/plan.json')?json(folder+'/plan.json'):{kind:'first',scope:'intro'}
  const live=existsSync(folder+'/live.json')?json(folder+'/live.json'):null
- const evidence={automatic:tracked(suites,'.log'),devices:tracked(phones,'.txt'),real:tracked(realChecks,'.txt')}
+ const evidence={automatic:tracked(suites,'.log'),devices:tracked(phones,'.txt'),real:tracked([...realChecks,...onlineChecks],'.txt')}
  return {evidence,plan,live}
 }
 export function decision(c){

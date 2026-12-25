@@ -1407,3 +1407,6 @@ test('G44 — mobile flow shows who receives a standing ovation and requests the
 checkReviewedWriting('G45 — mobile flow keeps the object of an introduction in a long sentence',
  'base-i-was-worried-that-i-wouldn-t-know-anyone-at-the-event-but-a-woman-i-met-at-the-door-introduced-me-to-her-friends',8,
  "I was worried that I wouldn't know anyone at the event, but a woman I met at the door introduced me to her friends.",['저를 자기 친구들에게 소개해 줬어요.','introduced → introduce · 소개하다','her · 그녀의'])
+checkReviewedWriting('G46 — mobile flow checks signing a lease and the condition of the windows',
+ 'lesson:housing-before',7,'Before we sign the lease, could we check whether the windows open and close properly?',
+ ['sign · 서명하다','open · 열리다','close · 닫히다'])

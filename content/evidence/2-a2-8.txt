@@ -288,7 +288,7 @@ base-diesel|경유|oivwAo8tGY0uD4CD
 base-pump|펌프|zkg_vf4VMqfgRAgW
 base-windshield|자동차 앞유리|zvBdYHpdqEJ0tGqk
 base-airbag|에어백|i-LfZltaNo8EpHaB
-base-bumper|범퍼|PlLiSVDoYUQisxUt
+base-bumper|범퍼|-RCE-R0ptMKsdiPC
 base-headlight|전조등|KcMGaLaYaPzLzTmo
 base-minivan|미니밴|14eHPG1xKg7662v2
 base-sedan|세단|4l8aZHiOa3Wt2Bn_

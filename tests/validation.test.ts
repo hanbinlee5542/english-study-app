@@ -1364,3 +1364,24 @@ it('checks B1 everyday sentences, illustrated descriptions, alternatives and pri
  expect(()=>restored(2)).toThrow()
  expect(sentenceReading(intro,'I was seeing a friend that evening.').links.find(l=>l.token==='was seeing')?.grammar).toBe('과거진행형')
 })
+it('checks housing, meals and travel across B1 prompts and all accepted alternatives',()=>{
+ const rows=entries.filter(i=>i.grade===3&&receipts.get(unitKey(i))?.batch==='3-b1-11')
+ expect(rows).toHaveLength(64)
+ expect(rows.flatMap(i=>i.alt??[])).toHaveLength(96)
+ for(const i of rows){
+  for(const ls of [wordLinks(i),...(i.alt??[]).map(en=>sentenceReading(i,en).links)]){
+   expect(ls.filter(l=>l.ambiguous).map(l=>l.token),i.id).toEqual([])
+   const gloss=(token:string)=>ls.find(l=>l.token===token)?.usage?.gloss
+   if(i.id==='lesson:housing-before'){
+    expect([gloss('open'),gloss('close')]).toEqual(['열리다','닫히다'])
+    if(ls.some(l=>l.token==='if'))expect(gloss('if')).toBe('~인지')
+   }
+   if(i.id==='lesson:housing-upstairs'&&ls.some(l=>l.token==='if'))expect(gloss('if')).toBe('~인지')
+   if(i.id==='lesson:housing-roommate')expect(gloss('share')??gloss('split')).toBe('나누어 내다')
+   if(i.id==='lesson:tour-weekend')expect(gloss('that')).toBe('그 결과')
+  }
+ }
+ const flat=lookup.get('lesson:housing-floor-room')!
+ expect(flat.ko).toContain('빌릴 수 있나요')
+ expect(askedItem(flat,{...question(flat,'write',baseItems),edition:undefined}).ko).toContain('세놓으시나요')
+})

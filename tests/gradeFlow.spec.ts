@@ -1410,3 +1410,23 @@ checkReviewedWriting('G45 — mobile flow keeps the object of an introduction in
 checkReviewedWriting('G46 — mobile flow checks signing a lease and the condition of the windows',
  'lesson:housing-before',7,'Before we sign the lease, could we check whether the windows open and close properly?',
  ['sign · 서명하다','open · 열리다','close · 닫히다'])
+function checkReviewedWord(title:string,grade:number,topic:string,id:string,sense:string,answer:string,example:string,detail:string){
+ test(title,async({page,context})=>{
+  const speech=await recordSpeech(page)
+  const q=await startMeaning(page,grade,topic,id,sense)
+  await page.getByLabel('내 답').fill(answer)
+  await button(page,'확인').click()
+  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+  await button(page,'자세한 해설').click()
+  await button(page,'예문 듣기').click()
+  await expect.poll(speech).toContainEqual({text:example,lang:'en-US',rate:1})
+  await button(page,'예문 단어 보기').click()
+  await expect(page.locator('main')).toContainText(detail)
+  await viewport(page)
+  await context.setOffline(true)
+  await page.reload()
+  await expect(page.locator('.solution')).toContainText(sense)
+  expect((await current(page)).queue[0]).toEqual(q)
+ })
+}
+checkReviewedWord('G47 — mobile flow shows the American vowel of rainforest and restores the noun',3,"rainforest","base-rainforest","열대 우림","열대 우림","We listened to the sounds of a tropical rainforest.","ˈɹeɪnˌfɔɹəst")

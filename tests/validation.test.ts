@@ -1385,3 +1385,18 @@ it('checks housing, meals and travel across B1 prompts and all accepted alternat
  expect(flat.ko).toContain('빌릴 수 있나요')
  expect(askedItem(flat,{...question(flat,'write',baseItems),edition:undefined}).ko).toContain('세놓으시나요')
 })
+it('checks B1 nouns and US pronunciation across nature, food, sports and work',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-12')
+ expect(rows).toHaveLength(315)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='rainforest')expect(i.ipa).toBe('ˈɹeɪnˌfɔɹəst')
+  if(i.en==='vegan')expect(i.ipa).toBe('ˈviɡən')
+  if(i.en==='refugee')expect(i.ipa).toBe('ˌɹɛfjʊˈdʒi')
+  if(i.en==='warehouse')expect(ls.find(l=>l.token==='left')?.item.ko).toBe('떠나다')
+  if(i.en==='equation')expect(ls.find(l=>l.token==='ways')?.usage?.gloss).toBe('방법')
+  if(i.en==='opera')expect(ls.find(l=>l.token==='in person')?.usage?.gloss).toBe('직접')
+ }
+})

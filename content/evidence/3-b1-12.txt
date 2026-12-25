@@ -1,0 +1,315 @@
+base-yeast|효모|sqbEfrzZeQ_oipx0
+base-crumb|부스러기|1slzctf7gV77bPNn
+base-vitamin|비타민|ATjSf4aQkQYt89PZ
+base-vegan|완전 채식주의자|GceJt9v2tvvhcDo8
+base-parsley|파슬리|wK8OjWG5ceeZsmRg
+base-basil|바질|IfTjVJg-m_qftRqb
+base-blueberry|블루베리|BEzjwMPfkL_93EDx
+base-walnut|호두|d9hy1i-y3x2jdhbB
+base-cinnamon|계피|qN_sFP57cbjmGmUD
+base-vanilla|바닐라|YSiecfgkej5Ut5if
+base-silk|비단|nGBubuLA4_su_1H2
+base-fabric|직물|NSiMdFfCVNTO0fFc
+base-barcode|바코드|gnqv0cOv5rYAPTPj
+base-coupon|할인권|65K0kFvwvkioaBeY
+base-quantity|수량|t3ezvYi6m5EUGuUJ
+base-continent|대륙|wVjL1oKx67uQgDIX
+base-postcard|엽서|MuA-YsKAP8NQrLdT
+base-rental|임대|JygxLmJytoOKexkF
+base-referee|심판|Hihhu50_-2du8QIG
+base-supporter|지지자|9QIHTKYfDOqqBFs2
+base-medal|메달|feeq1McX1j95jbqA
+base-routine|일과|JogRRWlklmGvN6A9
+base-animation|애니메이션|GUTvergoU6yIVvJQ
+base-entertainment|오락|vyhQ3XQog2C26lvs
+base-theme|주제|CpRFzSelTTqoRJwB
+base-decoration|장식|S7rZpln2qpmG-qMC
+base-rhythm|리듬|Z7ro2DopGxfTpcK3
+base-melody|선율|nD3a_O0yCS3aitLj
+base-opera|오페라|AhcXfFTTTU8uyHDR
+base-orchestra|오케스트라|ElWoFuKSzUiAZC1I
+base-choir|합창단|_XGfwEHTdyoPSEpJ
+base-opportunity|기회|-ucrBGltG5HzNjJq
+base-ceremony|의식|MaT-wJBmt2fRdCqS
+base-costume|의상|0TktBhlEPntkZBtq
+base-qualification|자격|DWIq6JO3etlv0Xga
+base-motivation|동기|CxJTkPtPLwqe4ISh
+base-technique|기술|fCiOfDvNjc7hRHi0
+base-source|출처|R_T6ornp01qeX0Fn
+base-context|맥락|Oi-9IdcTqxLE8ion
+base-phrase|구절|3LcHBOR7uW7MN-wI
+base-adverb|부사|ovEKd7f_Ym_lCz9g
+base-equation|방정식|PE8jMw5A_EplV2Ke
+base-diagram|도표|G26Dsr_H5VKTGIKd
+base-intern|인턴|lBnACkYwu46i7Nad
+base-proposal|제안|FbrFXAhcOMZWfUQU
+base-production|생산|atmzqRjFcsgHg0JU
+base-expense|비용|qiaAOaVxQzsKfqic
+base-investment|투자|zwL89LLId0i_ouiJ
+base-warehouse|창고|0HXizknfQ99pLVa1
+base-cooperation|협력|ESOBmj9SIQQUWsSP
+base-eyelid|눈꺼풀|E-RzgKH3xYs1-WhL
+base-eyelash|속눈썹|-2KWyv9ZcLDqV-oW
+base-spine|척추|BCYWOpi6CLhjaLJl
+base-allergy|알레르기|HfuY-uQOJIfJKmgf
+base-asthma|천식|c_ZQq6X2-71QfS5I
+base-backache|요통|JgGSnjP9fnIEVuiS
+base-vision|시력|zlZDKVybqDgRP6oe
+base-fat|지방|L4_bi9tkBtUxD34B
+base-surgery|수술|8oocb7f-o9aWveo0
+base-specialist|전문의|9Jhwy4i2pkXAgR4d
+base-drug|약|qlxMC3-1y8VOePr9
+base-vaccine|백신|Gwt_6o2au_g-c80t
+base-sunburn|햇볕으로 입은 화상|-HMuXeiTBca-zDmL
+base-breeze|산들바람|ZFHQl__PZ99JPR9p
+base-hail|우박|lwnx5Drqn_vmYSPR
+base-thunderstorm|뇌우|L56SdzcfzGgfZGfw
+base-hurricane|허리케인|dOzOwzEXVzEDi99U
+base-typhoon|태풍|CioloNMjwjVOJmA9
+base-volcano|화산|QEgh_nrnETqR0JUk
+base-landslide|산사태|pH8jkE0kmvGZLzc2
+base-rainforest|열대 우림|7ou0eJXN96wnCQEy
+base-meadow|초원|mEySPIUv56UPVtwH
+base-fence|울타리|lkgmiDBInOzbOXAG
+base-footprint|발자국|YYh4yrTdNVdrGMIu
+base-diamond|다이아몬드|6oFmigLLJBCkEH6Z
+base-mineral|광물|mIjm2eF2xg-uvAqX
+base-satellite|위성|j0hVBIAIY4Cb1LHN
+base-reptile|파충류|pJnG6Y8zgpYh5py3
+base-leopard|표범|NpM8kQuiUrZ3xnc_
+base-cheetah|치타|KkAtSkCxuR1pPGh2
+base-raccoon|라쿤|fIR_1wMk8dqttgcZ
+base-otter|수달|ZxejYIDZe7XLjFVQ
+base-hedgehog|고슴도치|VTz5Q0dOEoQRy8M0
+base-toad|두꺼비|PhFrmDw9o4o4rZ6u
+base-eel|뱀장어|YmXZIB7rM28sOQj0
+base-honeybee|꿀벌|uxHEZuxPyZZGbpwV
+base-beetle|딱정벌레|BUMheQ9cXEEADywV
+base-dragonfly|잠자리|hozrXuxuLTIvy500
+base-caterpillar|애벌레|hkS7qjYzs2tLD7G7
+base-herd|무리|5b1H2Vnm19d-TOmY
+base-crop|농작물|KN56Exe0L9tVH-hB
+base-hay|건초|2_hZ9dwD9e1uZB6g
+base-weed|잡초|quf4ja05LlI4BYd8
+base-bamboo|대나무|AhvnYzxjwCQ3Tgrx
+base-petal|꽃잎|ZOSEm64EH9lF1BMN
+base-greenhouse|온실|9lrHJDsIeHc0ZN8Z
+base-agriculture|농업|4Ydv_sv1Qun_xK69
+base-resident|주민|dnL85tFAUbXhWLVL
+base-county|군|OuotY4e6UH_gHVTd
+base-republic|공화국|Pus3SFCeixd7SzCP
+base-governor|주지사|J0pGywbKPuwWx3yc
+base-senator|상원 의원|1BfHvXpXaQyNo4Im
+base-battle|전투|woOfBfdrunZYvosJ
+base-violence|폭력|m2C3oRs__0isJT7s
+base-religion|종교|wTOXTJoraukGMe9i
+base-god|신|1wkU2IJITQJBMARm
+base-mosque|이슬람 사원|LUdqBGivBoOsRJSN
+base-monk|수도사|wA4gBiwMmcDaoL9T
+base-anniversary|기념일|rDQGhhvyJXGZaLY7
+base-dialect|사투리|bXToKVEXUnFN7v3H
+base-refugee|난민|6vntC5-I-GSSi0PG
+base-headline|표제|6lfgZoHNWfahOTS2
+base-stranger|낯선 사람|72F6yxGoA6WV8bOi
+base-activity|활동|0FAMQE_Q5F6SWVWm
+base-arch|아치|pqQwoU1v2sWv_02K
+base-extent|정도|WeG3wOCnZogrH_q6
+base-cartographer|지도 제작자|vxHF3we_C5QNWARP
+base-curator|전시 기획자|r9s-HOAqVBfMTSqD
+base-biologist|생물학자|7zLuheDmsLFlkJP5
+base-insecurity|불안감|BbBTF9Cw1eRG9iqg
+base-inequality|불평등|5Gdqol8tEd9YlNq8
+base-heritage|유산|1BexVnzJEvy85J4E
+base-diversity|다양성|qd33RiWxIZuv7E-S
+base-resale|재판매|WLG45aoN0ye7NILv
+base-broker|중개인|1nt__RfBJdo5paPP
+base-buyer|구매자|nUE9llJ-cBJPq4v_
+base-seller|판매자|vqm6guoksev7YYC4
+base-consumption|소비|i24q0zAQeZ8SaGEr
+base-assortment|구색|E4hokCzYXxYZnAvE
+base-replica|복제품|n8jxMRq0S2uSdSjs
+base-authenticity|진품 여부|KB62qo1gnIgB2GAg
+base-lifespan|수명|RuNO1343BDpmgp5B
+base-surcharge|추가 요금|37IO7TGukPkJATh7
+base-affordability|가격 적정성|2m6D_YOlk2kk8VWO
+base-downside|단점|_qaWyyURM8XRoVXD
+base-courier|배송 기사|uTaJbHs_QXcueIU4
+base-sender|발송인|KTdsHHyY7gmDJBQ1
+base-recipient|수령인|hf7_BGyI_vebmjIQ
+base-doorstep|문 앞|V4g3VyFMjx0FOXnF
+base-freight|화물|EDcTjqrPZnFwx3SI
+base-footwear|신발류|6F76HKYJ8Z0LQZj0
+base-accessory|액세서리|hpVXAPHYUaHDt60K
+base-tailor|재단사|0JNzJLha20RBn9um
+base-patch|덧댄 천|9HSy3gq7yIJ1PEQy
+base-suede|스웨이드|d9D334x6deA2ZZal
+base-canvas|캔버스천|onU_vmOY4OzeAooX
+base-cashmere|캐시미어|1_nGua3Bp6WoKqsl
+base-elastic|고무줄|hUu-XcjTN5gmyx57
+base-yarn|뜨개실|sCEJ4GtSox3fbdAP
+base-microchip|마이크로칩|eNpmdyZImp8vG3Oy
+base-cartridge|카트리지|kB1bBpaG1Jxoax9J
+base-drone|드론|KwIlu9tNerQKpY8D
+base-pixel|화소|nm4jr-L4fKgP6bPb
+base-tripod|삼각대|Vz_AnelhBjR3sx66
+base-malfunction|오작동|KVipT5RkIm0sapGR
+base-provider|서비스 제공자|jQziizF_1XI7PNFS
+base-renewal|갱신|-XLVPilwwNdD2T9Z
+base-emigration|해외 이주|kZqc3c5wB_kRlLwB
+base-majority|다수|z8jNxu-mUjgxLymq
+base-youngster|어린이|HGqJDhw7m2W8S6By
+base-ancestor|조상|_ZGe7a4NXclNjESZ
+base-ritual|의식|XX3xAJljPX8N5aEI
+base-injustice|부당함|08nPqgETYLmqb3DB
+base-inclusion|포용|Xl8Ax9vR0gqF_ZOy
+base-unity|단결|RTacNuR773TtnEgi
+base-homelessness|노숙 문제|fm-1CLPnVd9IglrA
+base-famine|기근|ClgyPRIY3oAzG72W
+base-harm|피해|3l6RwMUhQUEjMCno
+base-locksmith|자물쇠 수리공|nhRpn9sukE2TV66k
+base-workday|근무일|AzYRnJ5DzBM5-XEF
+base-timesheet|근무 시간 기록표|Bw0VvFUKKDvgq9sN
+base-daycare|어린이집|dhJfy3q2nWeResVn
+base-checkbook|수표책|KB04ywUPQz4CmZxR
+base-deduction|공제|IxyFeb0Eu3MkBwOW
+base-alumnus|남자 졸업생|uqm-pzdDuKehpMhO
+base-coursework|수업 과제|pRa8_Z8xNNqu_8JR
+base-wording|표현 방식|TdTRh8OYPbXiu3h4
+base-snowdrift|바람에 쌓인 눈더미|n_DRVdJnmlpkRqTq
+base-springtime|봄철|GikZUzokf-zEu7K7
+base-gust|돌풍|eDLGZ5Lo42x2o-8-
+base-smog|스모그|RaDigQpBsT-wMYwh
+base-floodwater|홍수로 넘친 물|QG3FrN0X_Ko2FVvP
+base-starlight|별빛|-vMrC451EXbR7FUT
+base-comet|혜성|PlgrxrUCNZVmC0pn
+base-canyon|협곡|IUFpWtk64IP1ee9f
+base-swamp|늪|hBYyWVXhH5wW6AV9
+base-tsunami|쓰나미|Cr8HEZAeMg9vibvi
+base-acorn|도토리|MIOBHawdSpjSR2tn
+base-twig|잔가지|IpCV7nZ0Gm3A3Xj_
+base-lavender|라벤더|snQwjD9ONLskRUkn
+base-hedge|생울타리|0lJaozNKInK68uSX
+base-chestnut|밤|PweKpWD1EeAiHQwT
+base-farming|농업|lcGCZ3z25AVL61fC
+base-shovel|삽|OsoC_kjYm0T_SFHd
+base-rake|갈퀴|g0DqzHxayhYcjnrw
+base-hose|호스|OhQTjPrt6E9R2jJY
+base-treehouse|나무 위의 집|tGACsa0OlJwyIEj4
+base-breeder|사육자|tLUcqMIWuTeaPv95
+base-mare|암말|6NtH9XsTrttNtBGF
+base-saddle|안장|Kh3Ceb7EwZq-CrtG
+base-mane|갈기|jEZmC3N1iH3uXAOR
+base-antler|사슴뿔|2AI2L2GBH7ecxGOx
+base-mule|노새|izGn0zkNgnv1fNf_
+base-skunk|스컹크|Phl6KnnAbOOIu31t
+base-chipmunk|다람쥐|pitCpSnJkBNDmS2Y
+base-coyote|코요테|-A0n2mr94CSZVLx1
+base-boar|멧돼지|FF-1QmqcX-GSGzUF
+base-fryer|튀김기|QXAAb1oloVekz7MW
+base-strainer|거름망|5Vs5DYaSrL8wTypj
+base-countertop|조리대 상판|FVgVZQLXDxIFHEwF
+base-placemat|식탁 매트|OkwIryCSblUf6LTU
+base-corkscrew|코르크 마개 따개|7VmqofQ4vH7bckFU
+base-lump|작은 덩어리|406zLHg9SuqREbO9
+base-oregano|오레가노|qLN_3o8y8EixWQST
+base-stuffing|속 재료|EWxxjUf348-3A8N5
+base-cutlet|고기 커틀릿|8XfP6cve_abmecEP
+base-breast|가슴살|LtNt6qM9b_CDw4tv
+base-hazelnut|헤이즐넛|mUIM7op1_SeCjk6i
+base-pistachio|피스타치오|oHP-W1N0i_pzwWdd
+base-pomegranate|석류|iHdFiBLPlRhdrg-R
+base-persimmon|감|_1KfuKHWlc9nuFHc
+base-ravioli|라비올리|Sq6a8muGw3eoBy4k
+base-guacamole|과카몰리|Eb3OH6HNG0NM1tVb
+base-exterior|외부|e0WxLqnicNQ18KxC
+base-lodging|숙소|KFJK2m_MMPZwUhRm
+base-lodge|산장|OfSWBh9-mL_6XZa2
+base-foyer|현관 홀|QyMgPEWUTO5Uxldj
+base-skylight|천창|lSstiVJgeNWWUC2a
+base-intercom|인터폰|e59AavHc-M5XXjuK
+base-hinge|경첩|sk4jrgQn9Z-RapNH
+base-chandelier|샹들리에|bC1-M_W5iPpTUvDh
+base-mower|잔디 깎는 기계|yBk7fWsJ5R6AylJg
+base-sprinkler|살수기|X18-JWsaVPUALFht
+base-plunger|뚫어뻥|YdihJj6K_0fcXJgy
+base-dumpster|대형 쓰레기통|yb0dgtfBe2JAE1uH
+base-mildew|곰팡이|rOrE621XDfrkdVVe
+base-toolbox|공구함|CjT9DxlzLiXO-ym7
+base-screwdriver|드라이버|Vxy9c6ugyDNxfvyw
+base-insulation|단열재|54pXNhadEai1AsBy
+base-concrete|콘크리트|cSnSUqaHk8apNWZU
+base-midpoint|중간점|is894KkbBSXhBuI0
+base-groove|홈|QYvp4k5E5uUocVzZ
+base-zinc|아연|wv7DN0wK_paxQ8MT
+base-pillar|기둥|AUf8Zb668w_sNMzT
+base-overpass|고가 도로|sd4h5_VEbd9lP5ER
+base-trench|도랑|mjAFCeysXIWv2tsx
+base-woodworker|목공|yfT1WoHFEJdaparI
+base-scaffold|작업 발판|tBnvv2xVwo_93xby
+base-paragliding|패러글라이딩|jN1icxyZcd-jnhIf
+base-windsurfing|윈드서핑|iy_1noi26ONHjPOj
+base-freestyle|자유형|YvRRhMbDEinvPG3O
+base-backstroke|배영|OE7opBns7iD43mYs
+base-midfielder|미드필더|nEqXou97D5GrBfNY
+base-quarterback|쿼터백|GpxkFn7Wj8LlOjGO
+base-finalist|결승 진출자|JghbgYLEPQeIU9i1
+base-medalist|메달 수상자|NG_Mn8Fa-QGBPN9i
+base-underdog|약체|aFoeuuGX_uVpEQnp
+base-challenger|도전자|4_rEfH1LQsBMSuPF
+base-roster|명단|qYz8GZRUgyHwlIyi
+base-biker|오토바이를 타는 사람|DZIOrWibJsCqRjg7
+base-quarterfinal|8강전|bWC3lU_MWTXj6--W
+base-playoff|플레이오프|o_4IBYhY16iJDNWK
+base-podium|시상대|yJOBzEnYoS2KUgKk
+base-touchdown|터치다운|CfFJi1e9VbVdYXjb
+base-header|헤딩|0bXSdMf5xoW8cJ_Z
+base-knockout|녹아웃|j5wbjEyEG1eHrGym
+base-tiebreaker|동점 결정전|Iqm1hrYe7mY8XyLL
+base-footwork|발놀림|BqfACkzMDQBmr-Rz
+base-backhand|백핸드|-fyEOz12eg4XJubN
+base-tee|골프 티|GcBT7CZRD1VyYf0x
+base-racecourse|경마장|zLgO6Dg5qoeFvIB_
+base-shuttlecock|셔틀콕|7E9d78BZzO5zoy82
+base-somersault|공중제비|_Fo2WZ1SmlcRVpCa
+base-sophomore|2학년생|4jFISrp37vzD4MoM
+base-synonym|동의어|qKtrsSN--XcV4aBp
+base-superlative|최상급|pIjy_0ZZDtuuzri1
+base-abbreviation|약어|Jjitb3lV9I-QEVvY
+base-bistro|작은 식당|-NVXm8Lw2c8l8ikO
+base-eatery|음식점|g2V1zNK3tuis5VX5
+base-tonic|토닉 워터|8XWzmGcYUTeRYSjy
+base-flesh|속살|ER8jsgT6tVrqgH8R
+base-zest|감귤류의 겉껍질|RsozqliNTosReKlI
+base-shallot|샬롯|LyfZA-UbCXX2-7Q5
+base-watercress|물냉이|gi17yuhj--kQJ9bQ
+base-arugula|루콜라|zfp_27vOHrLGRjne
+base-saffron|사프란|tern6hT6ZZcQ3Qa9
+base-pecan|피칸|9Bc-YmADtrpcDOZo
+base-sardine|정어리|SMkft203sfUEqeTZ
+base-anchovy|멸치|CDeuQhemsazCfyKI
+base-mussel|홍합|obamvUx2HI858fS9
+base-chowder|차우더|2GdcIu5Ul5hVBTn1
+base-tenderloin|안심|uOniRnx-a_w1pzOj
+base-salami|살라미|ykKRuTlVRW6MQLj2
+base-vinaigrette|비네그레트|eZtm71nMpAMCFF4t
+base-sourdough|사워도우|D4gRoxoV9I46pR1Z
+base-frosting|케이크에 바르는 크림|GC3WlyeJTntlxZKS
+base-icing|장식용 설탕 크림|UP9ll5tYBwAp7DGF
+base-truffle|송로버섯|JDMH-efx7EBKK47S
+base-goblet|굽이 있는 잔|GWpz1XfD8mzuK2Lg
+base-cornstarch|옥수수 전분|XU-xfg6RDqOhZWFR
+base-bran|곡물의 겨|SBWFooUBoZBYkfsu
+base-millet|기장|Zf4dyaUo1MGPuuCE
+base-buckwheat|메밀|ft3S0UMPOkgbc17i
+base-supplement|보충제|3nfdQ91fD6dr2gIz
+base-stairwell|계단실|kdnbZNfno8E8-wBn
+base-roadside|길가|W6hzh4GvtiTdz-VD
+base-rideshare|차량 공유 서비스|N5wxyt47TUtgPEOE
+base-interchange|분기점|K8Ew6zG_faLr1s8U
+base-boardwalk|나무 산책로|sqmD_a2y8y2l1raG
+base-tailgate|차의 뒷문|kMPicSCQoHNM89t1
+base-tollbooth|통행료 징수소|3tgfHjuART9MICMw
+base-convertible|지붕이 열리는 차|k925JmWZ1CHaddLn
+base-marina|요트 정박지|6OuH8Diw8c1226Rn
+base-airliner|대형 여객기|pp3OUgikDTXDu9ag
+base-diversion|우회|4q6lMNWqdmf_JinJ

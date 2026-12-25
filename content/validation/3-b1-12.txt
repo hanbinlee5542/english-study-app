@@ -1,0 +1,317 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-yeast|효모|0|1mmxm2e
+base-crumb|부스러기|0|1s3r74n
+base-vitamin|비타민|0|rhh12d
+base-vegan|완전 채식주의자|0|1ep8fyf
+base-parsley|파슬리|0|uklmgg
+base-basil|바질|0|1a6s66s
+base-blueberry|블루베리|0|1q01730
+base-walnut|호두|0|w4cut9
+base-cinnamon|계피|0|gofgr3
+base-vanilla|바닐라|0|1enrdad
+base-silk|비단|0|1k15qzw
+base-fabric|직물|0|1w0hfbf
+base-barcode|바코드|0|1nlhtd0
+base-coupon|할인권|0|zyoafh
+base-quantity|수량|0|lgtic9
+base-continent|대륙|0|bd1oyx
+base-postcard|엽서|0|to6ryv
+base-rental|임대|0|othf6c
+base-referee|심판|0|1mtmlbn
+base-supporter|지지자|0|japxul
+base-medal|메달|0|1l23wc9
+base-routine|일과|0|apl9ra
+base-animation|애니메이션|0|lpxs6l
+base-entertainment|오락|0|10c9v7m
+base-theme|주제|0|13dbjtp
+base-decoration|장식|0|13nyw6x
+base-rhythm|리듬|0|1svghsd
+base-melody|선율|0|1bxqioa
+base-opera|오페라|0|16xptt2
+base-orchestra|오케스트라|0|1ehqob1
+base-choir|합창단|0|1of49mq
+base-opportunity|기회|0|d9vo8
+base-ceremony|의식|0|8ua0nf
+base-costume|의상|0|xxuumr
+base-qualification|자격|0|1ulv6eb
+base-motivation|동기|0|hkwv5i
+base-technique|기술|0|1wsxmve
+base-source|출처|0|18zsigh
+base-context|맥락|0|1kmmzdq
+base-phrase|구절|0|k47pye
+base-adverb|부사|0|tl6qxx
+base-equation|방정식|0|qv5emj
+base-diagram|도표|0|13vp7z6
+base-intern|인턴|0|1iyk25g
+base-proposal|제안|0|1ho4vfn
+base-production|생산|0|q9mzbp
+base-expense|비용|0|qjhzcg
+base-investment|투자|0|lw0t7s
+base-warehouse|창고|0|hftuve
+base-cooperation|협력|0|15qouoi
+base-eyelid|눈꺼풀|0|ydj9ad
+base-eyelash|속눈썹|0|1mncgw5
+base-spine|척추|0|1uho6yi
+base-allergy|알레르기|0|1wdb6r
+base-asthma|천식|0|6gq4a
+base-backache|요통|0|1w7vokh
+base-vision|시력|0|6aemys
+base-fat|지방|0|eyvymw
+base-surgery|수술|0|co0sbq
+base-specialist|전문의|0|1xyfaev
+base-drug|약|0|1bxtepp
+base-vaccine|백신|0|yv34wa
+base-sunburn|햇볕으로 입은 화상|0|10v13bb
+base-breeze|산들바람|0|ulz4e
+base-hail|우박|0|iqxa7a
+base-thunderstorm|뇌우|0|18iqh0t
+base-hurricane|허리케인|0|qcn7p0
+base-typhoon|태풍|0|yfsyt
+base-volcano|화산|0|656a9k
+base-landslide|산사태|0|1wo8t7b
+base-rainforest|열대 우림|0|1qv96g2
+base-meadow|초원|0|kya2z2
+base-fence|울타리|0|i6ibj1
+base-footprint|발자국|0|134f0kz
+base-diamond|다이아몬드|0|x7py0d
+base-mineral|광물|0|13n3s46
+base-satellite|위성|0|gevydy
+base-reptile|파충류|0|fhazi8
+base-leopard|표범|0|uflhjr
+base-cheetah|치타|0|l0fvlx
+base-raccoon|라쿤|0|1k0c1mo
+base-otter|수달|0|z98kip
+base-hedgehog|고슴도치|0|s24sfi
+base-toad|두꺼비|0|1vxg4jf
+base-eel|뱀장어|0|a7ggtv
+base-honeybee|꿀벌|0|1mig56m
+base-beetle|딱정벌레|0|131eoho
+base-dragonfly|잠자리|0|1mauyn
+base-caterpillar|애벌레|0|14osirs
+base-herd|무리|0|16uxicy
+base-crop|농작물|0|vvviry
+base-hay|건초|0|kgbo7i
+base-weed|잡초|0|1loiusb
+base-bamboo|대나무|0|1o2htt3
+base-petal|꽃잎|0|sbhyer
+base-greenhouse|온실|0|1r1agbb
+base-agriculture|농업|0|6pppja
+base-resident|주민|0|14g277x
+base-county|군|0|1617m9c
+base-republic|공화국|0|39fjv4
+base-governor|주지사|0|dsa10o
+base-senator|상원 의원|0|bgibtt
+base-battle|전투|0|40d1gu
+base-violence|폭력|0|o61rjj
+base-religion|종교|0|4jqqxx
+base-god|신|0|mdjrsz
+base-mosque|이슬람 사원|0|1b6cpwg
+base-monk|수도사|0|3rnqx3
+base-anniversary|기념일|0|1pszol6
+base-dialect|사투리|0|lhuy1s
+base-refugee|난민|0|2ae7le
+base-headline|표제|0|1sgl36h
+base-stranger|낯선 사람|0|r3jmdv
+base-activity|활동|0|wk5awl
+base-arch|아치|0|1mx1te9
+base-extent|정도|0|iocqu3
+base-cartographer|지도 제작자|0|gmcs91
+base-curator|전시 기획자|0|12z0p22
+base-biologist|생물학자|0|m8qzeb
+base-insecurity|불안감|0|s473ut
+base-inequality|불평등|0|1spbhs4
+base-heritage|유산|0|yrdexk
+base-diversity|다양성|0|4flqfg
+base-resale|재판매|0|6w9h4d
+base-broker|중개인|0|o5pk84
+base-buyer|구매자|0|9vfxat
+base-seller|판매자|0|v8rz68
+base-consumption|소비|0|1h1mncn
+base-assortment|구색|0|1nd79ao
+base-replica|복제품|0|1vlz24e
+base-authenticity|진품 여부|0|evbs3j
+base-lifespan|수명|0|i4qu03
+base-surcharge|추가 요금|0|13r3jvn
+base-affordability|가격 적정성|0|1t920s5
+base-downside|단점|0|8i8m7d
+base-courier|배송 기사|0|nr734e
+base-sender|발송인|0|1v6osg6
+base-recipient|수령인|0|2jhe8e
+base-doorstep|문 앞|0|1bmo8gw
+base-freight|화물|0|1n2hhr9
+base-footwear|신발류|0|1gkqbv2
+base-accessory|액세서리|0|wfyyyl
+base-tailor|재단사|0|1pszjd2
+base-patch|덧댄 천|0|rv0hd4
+base-suede|스웨이드|0|12ktc81
+base-canvas|캔버스천|0|18t5zjm
+base-cashmere|캐시미어|0|2lvlfq
+base-elastic|고무줄|0|1e58j96
+base-yarn|뜨개실|0|15l6uxe
+base-microchip|마이크로칩|0|8jm5fp
+base-cartridge|카트리지|0|1ty6aod
+base-drone|드론|0|1hxr4pl
+base-pixel|화소|0|1dwbccl
+base-tripod|삼각대|0|1vcgz07
+base-malfunction|오작동|0|ygb4a4
+base-provider|서비스 제공자|0|zz56he
+base-renewal|갱신|0|fv2x01
+base-emigration|해외 이주|0|3xq3mv
+base-majority|다수|0|1rf7fhd
+base-youngster|어린이|0|xxnqcs
+base-ancestor|조상|0|am5odp
+base-ritual|의식|0|196a0qn
+base-injustice|부당함|0|2fe0h
+base-inclusion|포용|0|dm2z53
+base-unity|단결|0|lvrbu0
+base-homelessness|노숙 문제|0|ut5fum
+base-famine|기근|0|16in0pb
+base-harm|피해|0|1vatflb
+base-locksmith|자물쇠 수리공|0|1h5wt0g
+base-workday|근무일|0|1edc69f
+base-timesheet|근무 시간 기록표|0|wj3utp
+base-daycare|어린이집|0|1hb32hl
+base-checkbook|수표책|0|1jwabgn
+base-deduction|공제|0|1bo01it
+base-alumnus|남자 졸업생|0|1xc8oag
+base-coursework|수업 과제|0|44zw5d
+base-wording|표현 방식|0|h4jl8z
+base-snowdrift|바람에 쌓인 눈더미|0|1apiy6n
+base-springtime|봄철|0|eyayw0
+base-gust|돌풍|0|8fgd1q
+base-smog|스모그|0|1y71w8v
+base-floodwater|홍수로 넘친 물|0|1q8f8rs
+base-starlight|별빛|0|1yxrztv
+base-comet|혜성|0|1txwfr3
+base-canyon|협곡|0|1c2woaz
+base-swamp|늪|0|1hjeojy
+base-tsunami|쓰나미|0|16anfs7
+base-acorn|도토리|0|1ecqxzq
+base-twig|잔가지|0|11l66kq
+base-lavender|라벤더|0|90flbw
+base-hedge|생울타리|0|7mejin
+base-chestnut|밤|0|1658ag5
+base-farming|농업|0|vz3z8o
+base-shovel|삽|0|l9x9yk
+base-rake|갈퀴|0|htmrze
+base-hose|호스|0|ovf5pa
+base-treehouse|나무 위의 집|0|10uylh0
+base-breeder|사육자|0|y6wlp0
+base-mare|암말|0|1146nkg
+base-saddle|안장|0|1lwx1mr
+base-mane|갈기|0|1ifg5vq
+base-antler|사슴뿔|0|1vysfiv
+base-mule|노새|0|12c1csy
+base-skunk|스컹크|0|ykdrdl
+base-chipmunk|다람쥐|0|1e2hqo1
+base-coyote|코요테|0|w375eh
+base-boar|멧돼지|0|14z8e24
+base-fryer|튀김기|0|13a7af7
+base-strainer|거름망|0|113d9j6
+base-countertop|조리대 상판|0|i4oe6x
+base-placemat|식탁 매트|0|1oojfn9
+base-corkscrew|코르크 마개 따개|0|18j71cp
+base-lump|작은 덩어리|0|wc4j4y
+base-oregano|오레가노|0|1ntnyn
+base-stuffing|속 재료|0|89vu2l
+base-cutlet|고기 커틀릿|0|sa8mbh
+base-breast|가슴살|0|l3gn27
+base-hazelnut|헤이즐넛|0|z492j9
+base-pistachio|피스타치오|0|inkb2b
+base-pomegranate|석류|0|1jucc8p
+base-persimmon|감|0|10taf3p
+base-ravioli|라비올리|0|19d8ziu
+base-guacamole|과카몰리|0|k9yvhn
+base-exterior|외부|0|19o146r
+base-lodging|숙소|0|1trkg9e
+base-lodge|산장|0|s6ih8v
+base-foyer|현관 홀|0|1uisp0t
+base-skylight|천창|0|wvlk0s
+base-intercom|인터폰|0|y255hk
+base-hinge|경첩|0|10xkt64
+base-chandelier|샹들리에|0|1n0j8r
+base-mower|잔디 깎는 기계|0|18h6re4
+base-sprinkler|살수기|0|1o7h4oh
+base-plunger|뚫어뻥|0|biljrp
+base-dumpster|대형 쓰레기통|0|58rp8v
+base-mildew|곰팡이|0|nezf1x
+base-toolbox|공구함|0|1ershbf
+base-screwdriver|드라이버|0|32b85r
+base-insulation|단열재|0|1kqlxsc
+base-concrete|콘크리트|0|o8a2t6
+base-midpoint|중간점|0|11nb2hn
+base-groove|홈|0|1iyr26u
+base-zinc|아연|0|19vnodh
+base-pillar|기둥|0|1fol75p
+base-overpass|고가 도로|0|qelvts
+base-trench|도랑|0|965jrk
+base-woodworker|목공|0|1cesb4i
+base-scaffold|작업 발판|0|1wqzyoi
+base-paragliding|패러글라이딩|0|36y7hp
+base-windsurfing|윈드서핑|0|gtougw
+base-freestyle|자유형|0|bv9qih
+base-backstroke|배영|0|l3tq8q
+base-midfielder|미드필더|0|r6xct
+base-quarterback|쿼터백|0|puormi
+base-finalist|결승 진출자|0|1895655
+base-medalist|메달 수상자|0|xgz87g
+base-underdog|약체|0|122kqc4
+base-challenger|도전자|0|znphc5
+base-roster|명단|0|5ys8vl
+base-biker|오토바이를 타는 사람|0|hki051
+base-quarterfinal|8강전|0|1d6l3a3
+base-playoff|플레이오프|0|bestmi
+base-podium|시상대|0|jl65ge
+base-touchdown|터치다운|0|187nzrs
+base-header|헤딩|0|1oc11k6
+base-knockout|녹아웃|0|k1v20b
+base-tiebreaker|동점 결정전|0|dcboxu
+base-footwork|발놀림|0|1r5mkvg
+base-backhand|백핸드|0|17ipn
+base-tee|골프 티|0|14gzo0g
+base-racecourse|경마장|0|pw02kp
+base-shuttlecock|셔틀콕|0|r9wuf4
+base-somersault|공중제비|0|75a5cy
+base-sophomore|2학년생|0|sa94bp
+base-synonym|동의어|0|1fe08j0
+base-superlative|최상급|0|1bukmnv
+base-abbreviation|약어|0|pp065f
+base-bistro|작은 식당|0|frau0k
+base-eatery|음식점|0|g21868
+base-tonic|토닉 워터|0|kkz2wm
+base-flesh|속살|0|1wsqrbk
+base-zest|감귤류의 겉껍질|0|1ynxlsc
+base-shallot|샬롯|0|1u26ack
+base-watercress|물냉이|0|xvbww8
+base-arugula|루콜라|0|14b80wn
+base-saffron|사프란|0|1pti5e5
+base-pecan|피칸|0|1uh6tl5
+base-sardine|정어리|0|1ygxz0g
+base-anchovy|멸치|0|19n1j5f
+base-mussel|홍합|0|ro1iox
+base-chowder|차우더|0|1wzmvs2
+base-tenderloin|안심|0|1cga76e
+base-salami|살라미|0|14o7k0y
+base-vinaigrette|비네그레트|0|1l3olgt
+base-sourdough|사워도우|0|190q04q
+base-frosting|케이크에 바르는 크림|0|6otwug
+base-icing|장식용 설탕 크림|0|18u90id
+base-truffle|송로버섯|0|s9hhyf
+base-goblet|굽이 있는 잔|0|12b0fia
+base-cornstarch|옥수수 전분|0|1trbh7r
+base-bran|곡물의 겨|0|ygcyq2
+base-millet|기장|0|111b8tc
+base-buckwheat|메밀|0|bnkcw4
+base-supplement|보충제|0|1je1ay2
+base-stairwell|계단실|0|14hlwbo
+base-roadside|길가|0|ztnqht
+base-rideshare|차량 공유 서비스|0|1q68t2d
+base-interchange|분기점|0|dv67x7
+base-boardwalk|나무 산책로|0|1fxd7ef
+base-tailgate|차의 뒷문|0|1nh8kqi
+base-tollbooth|통행료 징수소|0|1r409of
+base-convertible|지붕이 열리는 차|0|1wgnyru
+base-marina|요트 정박지|0|1j3m72w
+base-airliner|대형 여객기|0|1pwvy9g
+base-diversion|우회|0|1jgrjrk

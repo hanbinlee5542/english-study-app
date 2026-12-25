@@ -703,13 +703,13 @@
 3	음식	명사	calorie	열량/칼로리	ˈkælɚi		The menu shows how many calories are in each dish.	메뉴에 음식마다 열량이 표시돼 있어요.
 3	음식	명사	appetite	식욕	ˈæpəˌtaɪt		That long walk gave me quite an appetite.	한참 걸었더니 입맛이 확 도네요.	work up an appetite도 몸을 움직여 배가 고파졌다는 표현이에요.
 3	음식	명사	vegetarian	채식주의자	ˌvɛdʒəˈtɛˌɹiən		I'm a vegetarian, and my sister is a vegan.	저는 채식주의자이고 여동생은 완전 채식주의자예요.	사람을 말할 때는 두 단어 모두 앞에 a를 붙일 수 있어요.
-3	음식	명사	vegan	완전 채식주의자	ˈvɛɡən		I'm a vegetarian, and my sister is a vegan.	저는 채식주의자이고 여동생은 완전 채식주의자예요.
+3	음식	명사	vegan	완전 채식주의자	ˈviɡən		I'm a vegetarian, and my sister is a vegan.	저는 채식주의자이고 여동생은 완전 채식주의자예요.
 3	음식	명사	blender	믹서기	ˈblɛndɚ		Use a blender to make the soup smooth.	수프가 부드러워지도록 믹서기로 갈아 주세요.	make 뒤에 대상을 말하고 그 결과를 형용사로 붙여요.
 3	음식	명사	microwave	전자레인지	ˈmaɪkɹəˌweɪv		Can I heat this up in the microwave?	이거 전자레인지에 데워도 될까요?	heat it up은 음식을 데운다는 말이에요.
 3	음식	명사	spatula	뒤집개	ˈspætʃələ		She flipped the pancake with a spatula.	그녀가 뒤집개로 팬케이크를 뒤집었어요.	도구를 말할 때는 with를 써요.
 3	음식	명사	beet	비트	bit		The beets turned my hands red.	비트 때문에 손이 빨갛게 물들었어요.
 3	음식	명사	parsley	파슬리	ˈpɑɹsli		Is this parsley or basil?	이거 파슬리예요, 바질이에요?
-3	음식	명사	basil	바질	ˈbæzəl		Is this parsley or basil?	이거 파슬리예요, 바질이에요?
+3	음식	명사	basil	바질	ˈbeɪzəl		Is this parsley or basil?	이거 파슬리예요, 바질이에요?
 3	음식	명사	oat	귀리	oʊt		We keep oats and barley in separate jars.	귀리와 보리는 각각 다른 병에 보관해요.	식재료인 귀리는 보통 oats라고 해요.
 3	음식	명사	barley	보리	ˈbɑɹli		We keep oats and barley in separate jars.	귀리와 보리는 각각 다른 병에 보관해요.
 2	음식/자연	명사	wheat	밀	wit		Wheat is a grain used to make bread.	밀은 빵을 만드는 데 쓰는 곡물이에요.
@@ -2543,7 +2543,7 @@
 3	건강	명사	asthma	천식	ˈæzmə		The school nurse knows I have asthma.	보건 선생님은 제가 천식이 있다는 걸 알고 계세요.
 3	건강	명사	diabetes	당뇨병	ˌdaɪəˈbitiz		My aunt runs a support group for people with diabetes.	이모는 당뇨병이 있는 사람들을 위한 자조 모임을 운영해요.
 3	건강	명사	cancer	암	ˈkænsɚ		We raised money for cancer research.	암 연구를 위한 기금을 모았어요.
-3	건강	명사	backache	요통	ˈbæˌkeɪk		I woke up with a backache this morning.	오늘 아침에 일어났더니 허리가 아팠어요.
+3	건강	명사	backache	요통	ˈbækeɪk		I woke up with a backache this morning.	오늘 아침에 일어났더니 허리가 아팠어요.
 3	건강	명사	sight	시력/광경	saɪt		My grandfather lost his sight in one eye.	할아버지는 한쪽 눈의 시력을 잃으셨어요.
 3	건강	명사	hearing	청력/청각	ˈhiɹɪŋ	[["3","건강","명사","청력/청각","소리를 감지하는 감각","We had our hearing checked.","우리는 청력 검사를 받았어요.",""],["4","사회","명사","공청회/의견 청취회","주민들에게 정책에 대한 의견을 묻는 자리","The city held a public hearing on housing.","시는 주택 문제를 주제로 공청회를 열었어요.",""],["4","사회","명사","청문회","의회에서 증인 등의 발언을 듣는 자리","The Senate hearing lasted all day.","상원 청문회는 하루 종일 이어졌어요.",""],["5","사회","명사","심리/법정 심리","법원이 당사자의 주장을 듣고 증거를 살피는 절차","The judge scheduled a hearing for Friday.","판사는 금요일에 심리를 열기로 했어요.",""]]
 3	건강	명사	vision	시력/시야	ˈvɪʒən		I felt dizzy, and my vision was blurry.	어지럽고 눈앞이 흐릿했어요.
@@ -3433,14 +3433,14 @@
 3	자연	명사	disaster	재난/재해	dɪˈzæstɚ		Families worked together to rebuild after the disaster.	재난이 지나간 뒤 여러 가족이 힘을 모아 마을을 다시 일으켰어요.
 3	자연	명사	volcano	화산	vɑlˈkeɪnoʊ		You can see the top of the volcano from here.	여기서 화산 꼭대기가 보여요.
 3	자연	명사	wildfire	산불/들불	ˈwaɪldˌfaɪɚ		Smoke from a nearby wildfire turned the sky orange.	근처에서 난 산불 연기에 하늘이 주황빛으로 물들었어요.
-3	자연	명사	landslide	산사태	ˈlændˌslaɪd		A landslide blocked the road to the village.	산사태로 마을로 가는 길이 막혔어요.
-3	자연	명사	rainforest	열대 우림	ˈɹaɪnˌfɔɹəst		We listened to the sounds of a tropical rainforest.	우리는 열대 우림에서 나는 소리를 들었어요.
+3	자연	명사	landslide	산사태	ˈlændˌslaɪd		A landslide blocked the road to the village.	산사태가 나서 마을로 가는 길이 막혔어요.
+3	자연	명사	rainforest	열대 우림	ˈɹeɪnˌfɔɹəst		We listened to the sounds of a tropical rainforest.	우리는 열대 우림에서 나는 소리를 들었어요.
 3	자연	명사	coastline	해안선	ˈkoʊstˌlaɪn		The train follows the rocky coastline for miles.	열차는 바위가 많은 해안선을 따라 한참을 달려요.
 3	자연	명사	peak	산봉우리/정점	pik		The highest peak was still covered in snow.	가장 높은 봉우리는 아직도 눈으로 덮여 있었어요.
 3	자연	명사	slope	비탈/경사면	sloʊp		We pushed our bikes up the steep slope.	우리는 가파른 비탈을 따라 자전거를 끌고 올라갔어요.
 3	자연	명사	mountaintop	산꼭대기	ˈmaʊntənˌtɑp		Clouds hid the mountaintop from view.	구름 때문에 산꼭대기가 보이지 않았어요.
 3	자연	명사	range	산맥	ɹeɪndʒ	[["3","자연","명사","산맥","연이어 솟은 산들","The mountain range stretches across two countries.","그 산맥은 두 나라에 걸쳐 뻗어 있어요.",""],["3","직장/쇼핑","명사","범위/폭/다양한 종류","여러 선택지나 가격의 상하한","What price range do you have in mind?","어느 정도 가격대를 생각하세요?",""],["4","사회/쇼핑","동사","범위에 걸치다/다양하다/~에서 ~까지 이르다","두 수치 사이에서 달라질 때","Prices range from ten to fifty dollars.","가격은 10달러에서 50달러까지 다양해요.",""]]
-3	자연	명사	meadow	초원/풀밭	ˈmɛˌdoʊ		We crossed a meadow full of yellow flowers.	노란 꽃이 가득한 풀밭을 가로질렀어요.
+3	자연	명사	meadow	초원/풀밭	ˈmɛdoʊ		We crossed a meadow full of yellow flowers.	노란 꽃이 가득한 풀밭을 가로질렀어요.
 3	자연	명사	bay	만/해안의 만	beɪ		Fishing boats were returning to the bay.	어선들이 만으로 돌아오고 있었어요.
 3	자연	명사	tide	조수/밀물과 썰물	taɪd		We walked along the beach at low tide.	썰물 때 해변을 따라 걸었어요.	바닷물 높이가 가장 낮을 때는 low tide, 가장 높을 때는 high tide라고 해요.
 3	자연	명사	depth	깊이	dɛpθ		The pool's depth is marked on the wall.	수영장 벽에 수심이 표시돼 있어요.
@@ -3694,7 +3694,7 @@
 3	사회	명사	dialect	사투리/방언	ˈdaɪəˌlɛkt		My aunt speaks the local dialect at home.	이모는 집에서 그 지방 사투리를 쓰세요.
 3	사회	명사	translator	번역가	tɹænˈsleɪtɚ		The translator found a clever way to explain the joke.	번역가가 그 농담을 재치 있게 풀어낼 방법을 찾았어요.	글을 옮기는 사람은 translator, 말이나 수어를 통역하는 사람은 interpreter예요.
 3	사회	명사	immigrant	이민자	ˈɪməɡɹənt		The library offers language classes for new immigrants.	도서관에서는 새로 온 이민자를 위해 언어 수업을 열어요.
-3	사회	명사	refugee	난민	ˈɹɛfjudʒi		Our town welcomed a family of refugees.	우리 마을은 난민 가족을 맞이했어요.
+3	사회	명사	refugee	난민	ˌɹɛfjʊˈdʒi		Our town welcomed a family of refugees.	우리 마을은 난민 가족을 맞이했어요.
 3	사회	명사	journalist	기자/언론인	ˈdʒɝnələst		A local journalist interviewed the shop owner.	지역 기자가 가게 주인을 인터뷰했어요.
 3	사회	명사	headline	표제/기사 제목	ˈhɛdˌlaɪn		The headline caught my eye on the way to work.	출근길에 기사 제목이 눈에 띄었어요.
 3	사회	명사	broadcast	방송/중계/중계방송	ˈbɹɔdˌkæst	[["3","사회","명사","방송/중계/중계방송","실시간으로 경기를 볼 때","We watched a live broadcast of the game.","경기 생중계를 봤어요.",""],["3","사회","동사","방송하다/방영하다/송출하다/내보내다","TV나 라디오로 내보낼 때","They broadcast the news every hour.","그들은 매시간 뉴스를 방송해요.",""]]
@@ -4530,7 +4530,7 @@
 3	쇼핑	명사	affordability	가격 적정성/지불 가능성	əˌfɔɹdəˈbɪləti		We chose this model for its affordability.	가격이 부담스럽지 않아서 이 모델을 골랐어요.
 3	쇼핑	명사	downside	단점/불리한 면	ˈdaʊnˌsaɪd		The only downside is the long wait for delivery.	한 가지 아쉬운 점은 배송을 오래 기다려야 한다는 거예요.
 3	쇼핑	명사	perk	특전/추가 혜택	pɝk		Free gift wrapping is a nice perk of membership.	무료 선물 포장은 꽤 좋은 회원 혜택이에요.
-3	쇼핑	명사	courier	배송 기사/택배 회사	ˈkɝiɚ		The courier left the box on my doorstep.	배송 기사님이 상자를 집 앞에 두고 가셨어요.
+3	쇼핑	명사	courier	배송 기사/택배 회사	ˈkʊɹiɚ		The courier left the box on my doorstep.	배송 기사님이 상자를 집 앞에 두고 가셨어요.
 3	쇼핑	명사	dispatch	발송/출고	dɪˈspætʃ		You'll receive an email upon dispatch.	상품이 발송되면 이메일을 받으실 거예요.	발송 안내에서 upon dispatch는 발송하는 즉시라는 뜻이에요.
 3	쇼핑	명사	postage	우편 요금	ˈpoʊstədʒ		Does the price include return postage?	가격에 반송 우편 요금도 포함되어 있나요?
 3	쇼핑	명사	shipping	배송/배송비	ˈʃɪpɪŋ		How much do you charge for shipping and handling?	배송비와 취급 수수료가 얼마인가요?	shipping and handling은 상품 포장과 발송에 드는 비용을 함께 가리킬 때 써요.
@@ -4644,7 +4644,7 @@
 3	쇼핑	명사	garment	의류/옷 한 벌	ˈɡɑɹmənt		Check the label before washing the garment.	옷을 세탁하기 전에 라벨을 확인하세요.	garment는 옷 한 벌을 셀 수 있게 나타내는 말이에요. 주로 상품 설명이나 세탁 안내에 나와요.
 3	쇼핑	명사	apparel	의복/의류	əˈpæɹəl		The second floor is for sports apparel and footwear.	2층은 운동복과 운동화 매장이에요.	apparel은 의복을 통틀어 말하며 주로 매장이나 업계에서 써요.
 3	쇼핑	명사	attire	복장/옷차림	əˈtaɪɚ		What kind of attire is appropriate for the ceremony?	행사에는 어떤 복장이 적절한가요?	어떤 자리에 맞춰 차려입는 옷을 말할 때 자주 써요.	formal attire · 정장 차림
-3	쇼핑	명사	footwear	신발류	ˈfʊˌtwɛɹ		The second floor is for sports apparel and footwear.	2층은 운동복과 운동화 매장이에요.
+3	쇼핑	명사	footwear	신발류	ˈfʊtwɛɹ		The second floor is for sports apparel and footwear.	2층은 운동복과 운동화 매장이에요.
 3	쇼핑	명사	accessory	액세서리/부속품	ækˈsɛsɚi		A scarf is my favorite winter accessory.	겨울 액세서리 중에서는 목도리를 가장 좋아해요.
 3	쇼핑	명사	tailor	재단사/양복점 주인	ˈteɪlɚ		The tailor offered to shorten the sleeves.	재단사가 소매를 줄여 주겠다고 했어요.
 3	쇼핑	명사	seamstress	재봉사	ˈsimstɹɪs		The seamstress can make a few alterations by Friday.	재봉사가 금요일까지 몇 군데 수선해 줄 수 있대요.
@@ -6875,7 +6875,7 @@
 3	자연	명사	pollen	꽃가루	ˈpɑlən		My car was covered in yellow pollen.	차에 노란 꽃가루가 수북이 쌓였어요.
 3	자연	명사	hedge	생울타리/산울타리	hɛdʒ		Could you help me trim the hedge?	생울타리 다듬는 것 좀 도와줄래요?
 3	자연	명사	willow	버드나무	ˈwɪˌloʊ		We hung a hammock between two willow trees.	버드나무 두 그루 사이에 해먹을 걸었어요.
-3	자연	명사	chestnut	밤/밤나무	ˈtʃɛˌsnʌt		We shared a bag of roasted chestnuts.	우리는 군밤 한 봉지를 나눠 먹었어요.
+3	자연	명사	chestnut	밤/밤나무	ˈtʃɛsnʌt		We shared a bag of roasted chestnuts.	우리는 군밤 한 봉지를 나눠 먹었어요.
 3	자연	명사	pinecone	솔방울	ˈpaɪnˌkoʊn		My son brought a pinecone home from the park.	아들이 공원에서 솔방울을 하나 집에 가져왔어요.	pine cone으로 띄어 쓰기도 해요.
 3	자연	명사	firewood	땔감/장작	ˈfaɪɚˌwʊd		Where do you keep the firewood?	장작은 어디에 보관하세요?	땔감 전체를 가리켜서 한 조각은 a piece of firewood라고 해요.
 3	자연	명사	farming	농업/농사	ˈfɑɹmɪŋ		My uncle switched to organic farming ten years ago.	삼촌은 10년 전에 유기 농업으로 전환했어요.
@@ -7461,7 +7461,7 @@
 3	일상	명사	insulation	단열재/단열/절연	ˌɪnsəˈleɪʃən		We added insulation to the attic.	다락에 단열재를 더 넣었어요.
 3	일상	명사	tile	타일/기와	taɪl		There's a crack in one of the floor tiles.	바닥 타일 하나에 금이 갔어요.
 3	일상	명사	cement	시멘트	səˈmɛnt		The workers mixed cement with sand and water.	작업자들이 시멘트에 모래와 물을 섞었어요.
-3	일상	명사	concrete	콘크리트	kənˈkɹit		This bench is made of concrete.	이 벤치는 콘크리트로 만들었어요.
+3	일상	명사	concrete	콘크리트	ˈkɑnkɹit		This bench is made of concrete.	이 벤치는 콘크리트로 만들었어요.
 3	일상	명사	hardwood	단단한 목재/경재	ˈhɑɹdˌwʊd		The apartment has hardwood floors.	그 아파트는 원목 마루가 깔려 있어요.	주택 광고에서 hardwood floors는 원목으로 된 바닥을 말해요.
 3	일상	명사	plank	널빤지/판자	plæŋk		We replaced a loose plank on the deck.	데크에서 헐거워진 널빤지 한 장을 교체했어요.
 4	기술	명사	bracket	받침대/고정용 꺾쇠/브래킷	ˈbɹækɪt		The shelf needs another bracket in the middle.	선반 가운데에 받침대가 하나 더 필요해요.
@@ -8417,7 +8417,7 @@
 2	여행	명사	speedboat	쾌속정/고속정/스피드보트/고속 모터보트/고속 보트/쾌속선	ˈspidˌboʊt		It takes ten minutes by speedboat.	쾌속정으로 10분 걸려요.
 2	여행	형용사	seasick	뱃멀미하는/뱃멀미가 나는/뱃멀미를 하는/뱃멀미가 난/배멀미하는/뱃멀미가 난 상태인/뱃멀미하다	ˈsiˌsɪk		I get seasick on small boats.	저는 작은 배를 타면 뱃멀미를 해요.
 3	여행	명사	vessel	선박/배/대형 선박	ˈvɛsəl		Only one vessel can enter the harbor at a time.	한 번에 선박 한 척만 항구에 들어갈 수 있어요.	배를 가리키는 격식 있는 말로 안내 방송이나 공지에서 볼 수 있어요.
-3	여행	명사	marina	요트 정박지/마리나/소형 선박 정박지	mɚˈinə		There's a small cafe beside the marina.	요트 정박지 옆에 작은 카페가 있어요.
+3	여행	명사	marina	요트 정박지/마리나/소형 선박 정박지	məˈɹinə		There's a small cafe beside the marina.	요트 정박지 옆에 작은 카페가 있어요.
 3	여행	부사	ashore	해안으로/육지로/물가로/뭍으로	əˈʃɔɹ		We went ashore to explore the village.	마을을 둘러보려고 배에서 내려 육지로 올라갔어요.
 2	건강	명사	sickness	질병/병/아픔/메스꺼움/몸이 아픈 상태/속이 메스꺼움	ˈsɪknəs		He missed a week of school because of sickness.	그는 몸이 아파서 일주일 동안 학교에 가지 못했어요.
 2	여행	형용사	connecting	갈아타는/연결되는/이어지는/연결된/환승하는/갈아탈/연결하는	kəˈnɛktɪŋ		We have an hour before our connecting flight.	갈아탈 비행기가 출발하기까지 한 시간 남았어요.	다른 도시로 가기 위해 중간에 갈아타는 항공편을 connecting flight라고 해요.

@@ -4799,3 +4799,4 @@ scratch|긁힌 자국|bumper has a @ that
 leave|떠나다|^ @ the roundabout at
 closed|닫힌|even when the window is @
 have|있다|whether/if you @ any more salmon
+leave|떠나다|order just @ our warehouse

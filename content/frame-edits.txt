@@ -800,3 +800,9 @@ office-by|work-supplier|ko|비교할 수 있어요?|비교해 주실 수 있나�
 office-by|work-totals|ko|재확인할 수 있어요?|재확인해 주실 수 있나요?
 office-by|work-bind|ko|정리할 수 있어요?|정리해 주실 수 있나요?
 office-by|work-station|ko|설치할 수 있어요?|설치해 주실 수 있나요?
+@17
+store-hold|city-bookshop city-market city-mall city-outlet city-farmers city-grocery city-sports city-bikes city-dept city-electronics city-furniture city-hardware city-shoes city-toys|ko|이걸 내일까지 맡아 줄까요?|이걸 내일까지 따로 빼 놔 줄까요?
+order-remember|rice-shrimp dumplings fries|en|an order of|a serving of
+order-receipt|rice-shrimp dumplings fries|en|an order of|a serving of
+menu-run-out|rice-shrimp dumplings fries|en|an order of|a serving of
+menu-not-ours|rice-shrimp dumplings fries|en|an order of|a serving of

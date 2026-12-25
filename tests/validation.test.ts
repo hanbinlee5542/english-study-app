@@ -1145,3 +1145,32 @@ it('applies the mobile phone cue to the device, not the phone number being enter
  expect(wordLinks(number).find(l=>l.token==='phone')?.usage).toBeUndefined()
  expect(number.en).toContain('phone number on this device')
 })
+it('uses one serving per order, retains the original answer and reads shared checks as bills',()=>{
+ const items=entries.filter(i=>i.grade===3&&/^(order|menu|way|venue|visit|store|spot)-/.test(i.pattern??''))
+ expect(items).toHaveLength(1316)
+ const corrected=items.filter(i=>i.en.includes('a serving of')&&i.pattern!=='order-told')
+ expect(corrected).toHaveLength(12)
+ for(const item of corrected){
+  const q=question(item,'write',baseItems)
+  const old={...q,edition:undefined}
+  const original=askedItem(item,old)
+  expect(original.en).toMatch(/order(?:ed|ing) an order of/)
+  expect(check(original,old,original.en,true)).toBe('correct')
+  expect(check(item,q,original.en,true)).not.toBe('correct')
+  expect(wordLinks(item).find(l=>l.token==='serving')?.item.ko).toBe('일 인분')
+ }
+ for(const i of items){
+  const links=wordLinks(i)
+  for(const row of [links,...[i.example,...i.alt??[]].flatMap(en=>en?[sentenceReading(i,en).links]:[])]){
+   expect(row.filter(l=>l.ambiguous).map(l=>l.token),i.id).toEqual([])
+  }
+  if(i.pattern==='menu-split'){
+   expect(links.find(l=>l.token==='hers')?.usage?.gloss).toBe('그분의 계산서')
+   expect(links.find(l=>l.token==='check')?.item.ko).toBe('계산서')
+  }
+  if(i.pattern==='visit-trade')expect(links.find(l=>l.token==='on our own')?.usage?.gloss).toBe('우리끼리')
+  if(i.pattern==='way-directions-note')expect(links.find(l=>l.token==='directions')?.usage?.gloss).toBe('길 안내')
+  if(i.pattern==='way-directions')expect(sentenceReading(i,i.en).notes).toContainEqual({short:'walked up to',long:'~에게 다가왔다'})
+  if(i.pattern==='store-hold')expect(i.ko).toContain('따로 빼')
+ }
+})

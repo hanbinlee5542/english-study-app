@@ -220,6 +220,11 @@ const contextPairs:[RegExp,string][]=[
  [/\bthe next time(?= I need to\b)/gi,'다음에 ~할 때'],
  [/\bcame in(?= early this morning\b)/gi,'출근했다'],
  [/\beveryone else(?= arrived\b)/gi,'다른 사람들 모두'],
+ [/\bwalked up to(?= me and offered to help\b)/gi,'~에게 다가왔다'],
+ [/\bclosed for repairs(?=, so you'll need\b)/gi,'보수 공사로 통행이 금지된'],
+ [/\bgo around the block(?=\.$)/gi,'한 블록 돌아가다'],
+ [/\bfor the rest of the way(?=\?$)/gi,'남은 길을 가는 동안'],
+ [/\beverything else(?= on hers\b)/gi,'나머지 전부'],
  [/\bmove on to(?= the next step\b)/gi,'~로 넘어가다'],
  [/\bmeeting minutes\b/gi,'회의록'],
  [/\bprice quote\b/gi,'견적서'],
@@ -355,7 +360,40 @@ function openingSense(pattern:string|undefined,word:string,index:number,reviewed
 // Keep pronouns, intensifiers and verbs tied to their role in each frame.
 // In a longer forecast, 'it' may refer to the forecast itself.
 const weatherFrames=new Set(['day-yet','day-sky','day-this','day-week','day-weekend','day-usual','day-place','day-often','day-forecast','day-extra'])
+const usageByFrame=new Map<string,Map<string,string>>([
+ ['task-decide',new Map([['need','~해야 하다']])],
+ ['task-early',new Map([['no','~이 없는'],['need','필요']])],
+ ['task-check',new Map([['please','~해 주세요']])],
+ ['class-assign',new Map([['by','~까지'],['so','그래서']])],
+ ['class-teach',new Map([['tell','~하라고 지시하다'],['us','우리에게']])],
+ ['class-rubric',new Map([['it','뒤의 how절을 대신하는 주어']])],
+ ['office-person',new Map([['it','뒤의 to부정사를 대신하는 주어']])],
+ ['device-office',new Map([['this','오늘']])],
+ ['office-switch',new Map([['this','오늘']])],
+ ['digital-button',new Map([['which','어떤']])],
+ ['campus-step',new Map([['me','제게'],['need','~해야 하다']])],
+ ['help-write',new Map([['need','~해야 하다']])],
+ ['order-remember',new Map([['come','주문한 메뉴가 나오다']])],
+ ['order-told',new Map([['could','~할 수 있다고'],['close','영업을 마치다']])],
+ ['order-receipt',new Map([['this','이'],['on','~에']])],
+ ['menu-not-ours',new Map([['on','~에'],['who','앞의 두 사람을 설명하는 말']])],
+ ['menu-split',new Map([['on','~에'],['put','계산에 넣다'],['hers','그분의 계산서']])],
+ ['menu-run-out',new Map([['me','저']])],
+ ['menu-accident',new Map([['us','저희에게']])],
+ ['menu-time',new Map([['me','제게'],['it','걸리는 시간을 말할 때 쓰는 주어']])],
+ ['way-rain',new Map([['it','날씨를 나타내는 주어']])],
+ ['way-stop',new Map([['another','추가로']])],
+ ['way-directions',new Map([['me','저에게']])],
+ ['way-confused',new Map([['need','~해야 하다']])],
+ ['way-directions-note',new Map([['direction','길 안내']])],
+ ['venue-door',new Map([['light','조명'],['lock','잠긴'],['at','~에']])],
+ ['visit-trade',new Map([['explore','둘러보다'],['on my own','우리끼리']])],
+ ['store-hold',new Map([['hold','따로 빼 두다']])],
+ ['store-sell',new Map([['what','~하는 것']])],
+])
 function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boolean){
+ const gloss=usageByFrame.get(pattern)?.get(lemma)
+ if(gloss)return gloss
  if(pattern==='travel-online'&&lemma==='online')return '온라인으로'
  if(pattern==='travel-availability'&&lemma==='available')return '예약 가능한'
  if(pattern==='travel-advance'&&lemma==='should')return '~하는 게 좋을까요'
@@ -372,20 +410,6 @@ function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boo
  if(pattern==='object-return'&&lemma==='right')return '맞죠?'
  if(['object-class','object-call'].includes(pattern)&&lemma==='please')return '~해 주세요'
  if(pattern==='object-call'&&lemma==='me')return '저에게'
- if(pattern==='task-decide'&&lemma==='need')return '~해야 하다'
- if(pattern==='task-early'&&lemma==='no')return '~이 없는'
- if(pattern==='task-early'&&lemma==='need')return '필요'
- if(pattern==='task-check'&&lemma==='please')return '~해 주세요'
- if(pattern==='class-assign'&&lemma==='by')return '~까지'
- if(pattern==='class-assign'&&lemma==='so')return '그래서'
- if(pattern==='class-teach'&&lemma==='tell')return '~하라고 지시하다'
- if(pattern==='class-teach'&&lemma==='us')return '우리에게'
- if(pattern==='class-rubric'&&lemma==='it')return '뒤의 how절을 대신하는 주어'
- if(pattern==='office-person'&&lemma==='it')return '뒤의 to부정사를 대신하는 주어'
- if((pattern==='device-office'||pattern==='office-switch')&&lemma==='this')return '오늘'
- if(pattern==='digital-button'&&lemma==='which')return '어떤'
- if(pattern==='campus-step'&&lemma==='me')return '제게'
- if((pattern==='campus-step'||pattern==='help-write')&&lemma==='need')return '~해야 하다'
  if((pattern==='task-done'||pattern==='office-anyone')&&lemma==='yet'&&question)return '이제, 지금쯤'
  if((pattern==='order-please'||pattern==='order-phrase')&&lemma==='please')return '~ 주세요'
  if(lemma==='it'&&weatherFrames.has(pattern))return pattern==='day-forecast'?'날씨를 나타내는 말':'날씨를 나타내는 주어'

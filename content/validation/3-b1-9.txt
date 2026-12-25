@@ -1,0 +1,75 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-run-out-of-time|시간이 다 되다|0|1i2xo7
+base-a-bit-nervous|조금 긴장한|0|ap9aab
+base-every-now-and-then|가끔씩|0|70md03
+phrase:be-about-to|막 ~하려고 하다|0|1bpjr2u
+phrase:get-back|되찾다|0|4hfl04
+phrase:rib-cage|흉곽|0|1vsu8n3
+phrase:gift-receipt|선물용 영수증|0|1vpcnpy
+phrase:cover-for|대신 일하다|0|1oq5qjs
+phrase:hold-up|유지되다|0|xqhcsc
+phrase:hold-up|지연시키다|0|gnjvxt
+phrase:type-up|문서로 정리하다|0|1e5t5n2
+phrase:solar-power|태양광 발전|0|17v57tp
+phrase:come-across|우연히 발견하다|0|kbyg48
+phrase:set-aside|따로 떼어 놓다|0|1e5k26l
+phrase:set-aside|잠시 제쳐 두다|0|1xov752
+phrase:would-rather|차라리 ~하겠다|0|nzz84s
+phrase:in-writing|서면으로|0|3dhy0b
+phrase:break-down|나누어 설명하다|0|1c8hm1y
+phrase:turn-down|거절하다|0|15pg3fi
+phrase:come-up|언급되다|0|1r50sog
+phrase:come-up|표시되다|0|xivzjo
+phrase:in-case-of|~에 대비해|0|prgrih
+phrase:just-in-time|때맞춰|0|11qnffk
+phrase:take-off|쉬다|0|1k268qg
+phrase:put-on|공연하다|0|i6soms
+phrase:take-out|데리고 나가다|0|8vyqpk
+phrase:take-out|대출을 받다|0|1nj9xyb
+phrase:worn-out|기진맥진한|0|xozach
+phrase:conveyor-belt|컨베이어 벨트|0|bamtl9
+phrase:solar-panel|태양광 패널|0|1mwet1f
+phrase:back-and-forth|앞뒤로|0|16y2s3o
+phrase:pull-up-to|~에 다가가 서다|0|1dbk3sf
+phrase:get-used-to|~에 익숙해지다|0|17tq3dt
+phrase:take-it-seriously|진지하게 받아들이다|0|19firvl
+phrase:take-questions|질문을 받다|0|qawndc
+phrase:take-the-time-to|시간을 내어 ~하다|0|bsgk97
+phrase:take-on|맡다|0|579ta5
+phrase:have-no-way-to|~할 방법이 없다|0|ke0d67
+phrase:security-deposit|보증금|0|lc9j8k
+phrase:utility-bill|공과금 고지서|0|ma9b7n
+phrase:open-house|집 공개 행사|0|1h0mqw3
+phrase:real-estate-agent|부동산 중개인|0|nlvhan
+phrase:circuit-breaker|회로 차단기|0|1rtuv42
+phrase:garbage-disposal|음식물 쓰레기 분쇄기|0|7cqgla
+phrase:extension-cord|연장선|0|ax1sly
+phrase:according-to|~에 따르면|0|1pj4mxn
+phrase:walk-me-through|나에게 차근차근 설명하다|0|imjig
+phrase:hand-down|물려주다|0|jq7htf
+phrase:line-of-work|직종|0|12ywrnj
+phrase:stainless-steel|스테인리스강|0|ca48x2
+phrase:paving-stone|포장용 돌|0|10u3j93
+phrase:live-action|실사|0|nuvdsc
+phrase:standing-ovation|기립 박수|0|v8c7ik
+phrase:on-stage|무대에서|0|7i20tx
+phrase:pass-the-baton|배턴을 넘기다|0|xxjfe3
+phrase:square-root|제곱근|0|snxmry
+phrase:active-voice|능동태|0|e3wedz
+phrase:passive-voice|수동태|0|139l5yo
+phrase:past-participle|과거분사|0|ejhwn8
+phrase:present-participle|현재분사|0|10jqaiy
+phrase:cut-down-on|줄이다|0|i7n39d
+phrase:bring-the-water-to-a-boil|물을 끓이다|0|mnyrta
+phrase:lobster-roll|랍스터 롤|0|3u90ir
+phrase:medium-rare|미디엄 레어로|0|vc2kpv
+phrase:hold-back|막다|0|1347q3q
+phrase:excess-baggage|초과 수하물|0|1apzvni
+phrase:die-down|잦아들다|0|1jcp99b
+phrase:by-the-time|~할 때쯤에는|0|15tqmgk
+phrase:as-if|마치 ~인 것처럼|0|1t23uul
+phrase:sum-up|요약하다|0|1iluv0w
+phrase:turn-out|~로 밝혀지다|0|1rhyj2t
+phrase:bring-forward|앞당기다|0|u8fi53
+phrase:public-opinion|여론|0|iyv6hb

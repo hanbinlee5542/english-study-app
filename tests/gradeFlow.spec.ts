@@ -1384,3 +1384,23 @@ checkReviewedWriting('G42 — mobile flow distinguishes an actual product from h
 checkReviewedWriting('G43 — mobile flow explains a frozen booking page',
  'drill:travel-problem:book-room',7,'Every time I try to book a room for two, the page freezes just before I can confirm the reservation.',
  ['freezes → freeze · 화면이 멈추다','confirm · 확정하다','two · 두 명'])
+test('G44 — mobile flow shows who receives a standing ovation and requests the spoken example',async({page,context})=>{
+ const speech=await recordSpeech(page)
+ const target='standing ovation'
+ const q=await startTyped(page,3,2,target,'phrase:standing-ovation')
+ await page.getByLabel('내 답').fill(target)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await button(page,'자세한 해설').click()
+ await button(page,'예문 듣기').click()
+ await expect.poll(speech).toContainEqual({text:'The audience gave her a standing ovation.',lang:'en-US',rate:1})
+ await button(page,'예문 단어 보기').click()
+ const group=page.locator('.example-section')
+ await expect(group).toContainText('관객들이 그녀에게 기립 박수를 보냈어요.')
+ await expect(group).toContainText('her · 그녀에게')
+ await viewport(page)
+ await context.setOffline(true)
+ await page.reload()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ expect((await current(page)).queue[0]).toEqual(q)
+})

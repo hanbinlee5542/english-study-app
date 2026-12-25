@@ -2600,3 +2600,31 @@ two|두 명|room for @ since/through/today;room for @ the page;room for @ as far
 for|~을 위한|room @ two since/through/today;room @ two the page;room @ two as far
 lunch|점심 도시락|packing my @
 on|~에|bruise @ my arm;blister @ my foot;rash @ my hand
+can|~해 줄 수 있나요|^ @ you cover for me;^ @ you walk me through
+me|저|cover for @ on friday
+note|메모|type up these @
+these|이|type up @ notes
+please|~해 주세요|^ @ type up;^ @ send your request;but @ take it seriously
+for|~을|wait/waiting @ the bus $
+into|~로|break down the problem @ three steps
+three|세|problem into @ steps;showed us @ homes
+high|더 높은|a @=higher price came up
+for|~ 시간에 맞춰|just in time @ dinner
+for|~을 먹으러|take out the whole team @ dinner
+on|~을 타고|came out @ the conveyor belt
+for|~해 주셔서|thank you @ taking the time
+any|조금도|take on @ more work
+much|얼마|how @ is the security deposit;how @ do you charge for excess baggage
+split|나누어 내다|we @ the utility bills
+us|우리에게|agent showed @ three homes
+make|내다|garbage disposal is @ a strange noise
+me|제게|her sewing machine to @
+what|어떤|^ @ line of work
+in|~에|line of work are you @
+pull|뽑다|i @ a weed
+from|~에서|a weed @ between
+in|~로|sentence @ the active voice;sentence is @ the passive voice
+add|넣다|you @ the noodles
+fund|자금|lack of @ can hold
+for|~에 대해|charge @ excess baggage
+on|~에|we lived @ the same street

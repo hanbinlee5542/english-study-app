@@ -1,0 +1,73 @@
+base-run-out-of-time|시간이 다 되다|DnLfqpd1930JkYEV
+base-a-bit-nervous|조금 긴장한|xGr5gSynPJr-wFaA
+base-every-now-and-then|가끔씩|C1DvL88R-TX7bnP8
+phrase:be-about-to|막 ~하려고 하다|jGvJoUdAGcaMUE2J
+phrase:get-back|되찾다|iFWxg_4L9empG1ab
+phrase:rib-cage|흉곽|au1CsjKU9gATHeKa
+phrase:gift-receipt|선물용 영수증|N0E3MeQKjYDwgdPC
+phrase:cover-for|대신 일하다|jrnZsPdQ5zB3r1am
+phrase:hold-up|유지되다|Se22Z56GmVV9r7Jp
+phrase:hold-up|지연시키다|Wo6Fpo4MugAThTTt
+phrase:type-up|문서로 정리하다|Zcu-bzx9s_y-YIu0
+phrase:solar-power|태양광 발전|SnUcIy7rPqjJsv-1
+phrase:come-across|우연히 발견하다|sgJKibIkgA5xlMCs
+phrase:set-aside|따로 떼어 놓다|sY8Z2bhO6oKisYU0
+phrase:set-aside|잠시 제쳐 두다|NftyPEqyLLP6iNjX
+phrase:would-rather|차라리 ~하겠다|MBhviQEKgwVo-7N8
+phrase:in-writing|서면으로|C5m6ZeTpKHl0SO3q
+phrase:break-down|나누어 설명하다|8EiAXqn6-0FYyTq5
+phrase:turn-down|거절하다|9re7C7HUSNM2Mmg-
+phrase:come-up|언급되다|msFE2FSdIzrLlGux
+phrase:come-up|표시되다|UQaMNkVijr31oPPU
+phrase:in-case-of|~에 대비해|k368BZk8PN9iYK0r
+phrase:just-in-time|때맞춰|QX-P8zxkPzD5BWzw
+phrase:take-off|쉬다|p6_u_GHZ8FzunSoB
+phrase:put-on|공연하다|tlD_kIGw-bMlthJh
+phrase:take-out|데리고 나가다|rbxYGEPI0pcJFuu2
+phrase:take-out|대출을 받다|bPc4C1cIF7_A2jia
+phrase:worn-out|기진맥진한|cz8Ph6waJrJBx0jy
+phrase:conveyor-belt|컨베이어 벨트|_fwbLJ3mB5hDVtak
+phrase:solar-panel|태양광 패널|qKhZ5yzvM4oAinXa
+phrase:back-and-forth|앞뒤로|SbsFSJssmdXfQEqS
+phrase:pull-up-to|~에 다가가 서다|C9oyQbX1N0eKeSIk
+phrase:get-used-to|~에 익숙해지다|0sHmrxHUb1Xn2bfU
+phrase:take-it-seriously|진지하게 받아들이다|F9MPU-2sARafFQHY
+phrase:take-questions|질문을 받다|NGZn4j1Ggahq9MB7
+phrase:take-the-time-to|시간을 내어 ~하다|MiobstFVuASNzcrS
+phrase:take-on|맡다|KNYqGtNBsqBW_V3A
+phrase:have-no-way-to|~할 방법이 없다|4TPF698FRcAQG6gi
+phrase:security-deposit|보증금|onGeyVSRvdxT1neV
+phrase:utility-bill|공과금 고지서|F2auRTUmUNxGOq28
+phrase:open-house|집 공개 행사|japSqMG3l89Aq-iT
+phrase:real-estate-agent|부동산 중개인|4HK_2xiFbcdTW5yN
+phrase:circuit-breaker|회로 차단기|P8p7dY3ZJzB3bcSj
+phrase:garbage-disposal|음식물 쓰레기 분쇄기|q3-b-DqkF-JeAm7p
+phrase:extension-cord|연장선|fvvpYTw99BGWscr4
+phrase:according-to|~에 따르면|LiJ4P0pfynFOJIf0
+phrase:walk-me-through|나에게 차근차근 설명하다|P6ZhEqoFYspgGuGe
+phrase:hand-down|물려주다|UD4BN5ZhMKBuug1a
+phrase:line-of-work|직종|d4pv7JS18KVYeCJq
+phrase:stainless-steel|스테인리스강|29YDAekt35ODwwbf
+phrase:paving-stone|포장용 돌|W-7mlhu3Rdmhb-r1
+phrase:live-action|실사|MQrkzaSlhpKiqdd1
+phrase:standing-ovation|기립 박수|_Z-_NP8_6orDa4oy
+phrase:on-stage|무대에서|VAkz8Cr4xDLpVyT9
+phrase:pass-the-baton|배턴을 넘기다|HXFTcfURAoONB5FW
+phrase:square-root|제곱근|nwxkDnktBt1xWl1h
+phrase:active-voice|능동태|UAzGl4w8hlb0hNO4
+phrase:passive-voice|수동태|09zxO051oqkSA_Qy
+phrase:past-participle|과거분사|diwp_2wkICt64hqn
+phrase:present-participle|현재분사|N9mK2yYSYNO23ev5
+phrase:cut-down-on|줄이다|Dzew-qXqusJT8fc-
+phrase:bring-the-water-to-a-boil|물을 끓이다|LEc4rwgZq5Ub_vyN
+phrase:lobster-roll|랍스터 롤|bx7z___JKBJRoAu_
+phrase:medium-rare|미디엄 레어로|VHkGffRx2B4DZ4uH
+phrase:hold-back|막다|L2DjHPCKQ8amPeEB
+phrase:excess-baggage|초과 수하물|ag817rrD4MaVyF_-
+phrase:die-down|잦아들다|pOh6VHh4qCEmRNvi
+phrase:by-the-time|~할 때쯤에는|DL6fgDKIxKT0gUBl
+phrase:as-if|마치 ~인 것처럼|cdSxlRVV2P-Uswr6
+phrase:sum-up|요약하다|yYh2SC-JLzT7bv3Y
+phrase:turn-out|~로 밝혀지다|7Ig5a4vwzSfyd-hr
+phrase:bring-forward|앞당기다|A0CDYHvkIcXCbWeA
+phrase:public-opinion|여론|mHyfT6Ny18w1i0JH

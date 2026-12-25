@@ -1320,3 +1320,20 @@ it('checks B1 body, symptoms, routines, and reservations with full and contracte
  expect(bruise.ko).toBe('팔에 멍이 들었어요.')
  expect(sentenceReading(bruise,"I've got a new armchair.").links.some(l=>l.grammar==='증상 말하기')).toBe(false)
 })
+it('checks every standalone B1 expression in its own sense and spoken example',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===2&&!i.pattern)
+ expect(rows).toHaveLength(73)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.tip,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const meaning=(token:string)=>ls.find(l=>l.token===token)?.item.ko
+  if(i.en==='put on')expect([i.ko,meaning('class'),meaning('play')]).toEqual(['공연하다','학급','연극'])
+  if(i.en==='hand down')expect(meaning('her')).toBe('그녀의')
+  if(i.en==='standing ovation')expect(meaning('her')).toBe('그녀에게')
+  if(i.en==='active voice')expect(meaning('writing')).toBe('쓰다')
+  if(i.en==='excess baggage')expect(meaning('charge')).toBe('청구하다')
+  if(i.en==='medium rare')expect([meaning('Could'),meaning('cook')]).toEqual(['해 주시겠어요','요리하다'])
+ }
+ expect(rows.filter(i=>i.en==='take out').map(i=>i.ko).sort()).toEqual(['대출을 받다','데리고 나가다'].sort())
+})

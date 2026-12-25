@@ -232,6 +232,11 @@ const contextPairs:[RegExp,string][]=[
  [/\bthe first time(?= I spoke in front of a crowd\b)/gi,'처음 ~했을 때'],
  [/\bthe last time(?= we visited this island\b)/gi,'지난번에 ~했을 때'],
  [/\bon the day(?= we arrived\b)/gi,'~한 날에'],
+ [/\bthe next time(?= we [^,]+, let's invite the neighbors\b)/gi,'다음에 ~할 때'],
+ [/\bmoved in(?= across the street\b)/gi,'이사 왔다'],
+ [/\bmoved in (across the street)(?=\.$)/gi,'길 건너편에'],
+ [/\blooking at our phones(?=\.$)/gi,'휴대폰을 보는 것'],
+ [/\bone last time(?=\.$)/gi,'마지막으로 한 번 더'],
  [/\bmove on to(?= the next step\b)/gi,'~로 넘어가다'],
  [/\bmeeting minutes\b/gi,'회의록'],
  [/\bprice quote\b/gi,'견적서'],
@@ -410,6 +415,15 @@ const usageByFrame=new Map<string,Map<string,string>>([
  ['day-pictures',new Map([['how','얼마나']])],
  ['day-start',new Map([['take a break','오래 쉬다'],['be','~하다']])],
  ['day-wrap',new Map([['me','나에게'],['for','~을 기념해']])],
+ ['play-years',new Map([['while','얼마간의 시간'],['since','~한 지']])],
+ ['play-together',new Map([['who','앞의 이웃들을 설명하는 말']])],
+ ['play-regular',new Map([['it','뒤의 to부정사를 대신하는 목적어'],['much','훨씬'],['long','고된']])],
+ ['play-reminder',new Map([['them','그들과'],['about','~하던 때를 떠올리면']])],
+ ['play-tradition',new Map([['what','~하는 점'],['us','우리에게'],['it','앞에서 말한 활동']])],
+ ['sport-learn',new Map([['mean','~할 생각이다'],['on','~에'],['anyone','누군가']])],
+ ['partner-place',new Map([['where','앞의 장소를 설명하는 말'],['week','몇 주']])],
+ ['craft-supply',new Map([['would','~할까요']])],
+ ['craft-class',new Map([['who','앞의 사람을 설명하는 말'],['idea','아이디어'],['me','저에게'],['for','~에 관한']])],
 ])
 function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boolean){
  const gloss=usageByFrame.get(pattern)?.get(lemma)

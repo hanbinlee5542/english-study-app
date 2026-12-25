@@ -1353,3 +1353,25 @@ test('G39 — mobile flow keeps tense as an emotion in the full form',async({pag
  await expect(other).not.toContainText('tense · 시제')
  await viewport(page)
 })
+function checkReviewedWriting(title:string,id:string,lv:number,target:string,details:string[],grade=3){
+ test(title,async({page,context})=>{
+  const q=await startTyped(page,grade,lv,target,id)
+  await page.getByLabel('내 답').fill(target)
+  await button(page,'확인').click()
+  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+  await button(page,'자세한 해설').click()
+  const body=page.locator('.explain-body').first()
+  for(const text of details)await expect(body).toContainText(text)
+  await viewport(page)
+  await context.setOffline(true)
+  await page.reload()
+  expect((await current(page)).queue[0]).toEqual(q)
+  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+  await expect(body.getByText(target,{exact:true})).toBeVisible()
+  await viewport(page)
+ })
+}
+checkReviewedWriting('G40 — mobile flow distinguishes moving in from crossing the street',
+ 'drill:play-together:play-ball',7,
+ "The next time we play basketball, let's invite the neighbors who just moved in across the street.",
+ ['이사 왔다','길 건너편에','다음에 ~할 때'])

@@ -1208,3 +1208,33 @@ it('explains an earlier forecast separately from plans, and keeps former Korean 
  expect(askedItem(ease,issued).ko).toBe('저는 마음이 놓여에요.')
  expect(sentenceReading(ease,'I was going to walk home.').links.find(l=>l.token==='was going to')?.grammar).toBe('과거의 계획')
 })
+it('checks B1 hobbies including each previous watercolor prompt after a second correction',()=>{
+ const items=entries.filter(i=>i.grade===3&&/^(play|sport|partner|craft|land)-/.test(i.pattern??''))
+ expect(items).toHaveLength(816)
+ for(const i of items){
+  const links=wordLinks(i)
+  expect(links.filter(v=>v.ambiguous).map(v=>v.token),i.id).toEqual([])
+  if(i.pattern==='play-together'){
+   const notes=sentenceReading(i,i.en).notes
+   expect(notes).toContainEqual({short:'moved in',long:'이사 왔다'})
+   expect(notes).toContainEqual({short:'across the street',long:'길 건너편에'})
+  }
+  if(i.pattern==='play-years')expect(links.find(l=>l.token==='while')?.usage?.gloss).toBe('얼마간의 시간')
+  if(i.pattern==='play-regular')expect(links.find(l=>l.token==='much')?.usage?.gloss).toBe('훨씬')
+  if(i.pattern==='partner-place')expect(links.find(l=>l.token==='weeks')?.usage?.gloss).toBe('몇 주')
+ }
+ const water=units.get('drill:play-reminder:art-watercolor|')!
+ const now=question(water,'write',baseItems)
+ expect(now.edition).toBe(2)
+ const [first,second,latest]=[undefined,1,2].map(edition=>{
+  const session=begin('수채화 판본 복원',[{...now,edition}])
+  const restored=verify(JSON.parse(JSON.stringify(setSession(initialProfile(),session))),lookup)
+  return askedItem(water,restored.sessions[session.id].queue[0])
+ })
+ expect(first.en).toContain('with watercolors with them')
+ expect(second.en).toContain('with watercolors together')
+ expect(second.ko).toBe(first.ko)
+ expect(latest.en).toBe(second.en)
+ expect(latest.ko).toContain('특히 그리워요')
+ expect(sentenceReading(water,'I walked across the street.').notes.some(n=>n.long==='길 건너편에')).toBe(false)
+})

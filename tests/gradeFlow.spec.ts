@@ -1433,3 +1433,4 @@ checkReviewedWord('G47 — mobile flow shows the American vowel of rainforest an
 checkReviewedWord('G48 — mobile flow keeps the meaning of light in the sleeper example',3,"잠이 깊은지 얕은지","base-sleeper","자는 사람","잠을 자는 사람","I'm a light sleeper.","잠이 얕은")
 checkReviewedWord('G49 — mobile flow finds the verb bug through its doubled consonant form',3,"bugging","base-bug","귀찮게 하다","성가시게 하다","Sorry to bug you again.","bugged")
 checkReviewedWord('G49b — mobile flow shows how a friend was treated in the ashamed example',3,"ashamed","base-ashamed","부끄러워하는","부끄러워하는","I'm ashamed of the way I treated my friend.","대하다")
+checkReviewedWord('G50 — mobile flow keeps working on as practice when describing a forehand',3,"forehand","base-forehand","포핸드","포핸드","I'm working on my forehand.","연습하고 있다")

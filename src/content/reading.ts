@@ -51,6 +51,21 @@ const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')
 // Restrict literal-looking pairs to the object or situation that explains them.
 // When a capture group is present only that part receives the note.
 const contextPairs:[RegExp,string][]=[
+ [/\bget through(?= security\b)/gi,'통과하다'],
+ [/\bget the wrinkles out of(?= this shirt\b)/gi,'~의 주름을 펴다'],
+ [/\bget some water(?= during the intermission\b)/gi,'물을 좀 마시다'],
+ [/\bmy (plan)(?= include international roaming\b)/gi,'요금제'],
+ [/\btakes(?= great pride in\b)/gi,'느끼다'],
+ [/\btake(?= a vote\b)/gi,'실시하다'],
+ [/\btook(?= a harmonica out of\b)/gi,'꺼냈다'],
+ [/\btook(?= a mouthful of soup\b)/gi,'먹었다'],
+ [/\blast name(?=\?$)/gi,'성'],
+ [/\bgulp (down)(?= a glass of water\b)/gi,'gulp down의 일부 · 벌컥 마시다'],
+ [/\bjot (down)(?= the main points\b)/gi,'jot down의 일부 · 적어 두다'],
+ [/\bworking on(?= my forehand\b)/gi,'연습하고 있다'],
+ [/\bimportant (to her)(?=\.?$)/gi,'그녀에게'],
+ [/\brank (went up)(?= this semester\b)/gi,'올랐다'],
+ [/\bmain street(?=\.?$)/gi,'메인 스트리트'],
  [/\binjure your shoulder (in the fall)(?=\?$)/gi,'넘어질 때'],
  [/\bthis (remote)(?= is useless without batteries\b)/gi,'리모컨'],
  [/\bcalm (under pressure)(?=\.?$)/gi,'압박을 받는 상황에서'],

@@ -1,0 +1,311 @@
+base-name|선정하다|3nkEYjzOygUDqmsM
+base-march|행진하다|DtOph6_E6PJYnZ_M
+base-have|~하게 하다|ZP5K4k7e599QMO28
+base-hold|담을 수 있다|rqdifIN1Mx9vc0wn
+base-right|권리|h887qEQODfl5DD4t
+base-well|우물|JWIXXVqI2BeY9gRK
+base-back|지지하다|qj-VfOAXLhK2gxv2
+base-repair|수리하다|scRHHuQbS3HSSdOI
+base-butter|버터를 바르다|R2_4jWLEU54n61yF
+base-taste|취향|EUSTbw1J1DAPXOJD
+base-serve|역할을 하다|v_dxwcfh0AOLyoty
+base-leftovers|남은 음식|-O6CglSDXFO4MkPT
+base-blender|믹서기|ltFbVsrOvb6DTHHP
+base-coconut|코코넛|zkzkJRFMyzrsHNvA
+base-chop|잘게 썰다|17XW_-O66s29jN_0
+base-weigh|무게를 재다|vpcf-CwZw3YtoNXJ
+base-smooth|매끄러운|SYn1NP_G5gPczaFs
+base-suit|적합하다|ewDB8AHBkLaI446U
+base-credit|공로|tstndqx5A46EA1Bd
+base-purchase|구매|RsNFZbh4654ogKUH
+base-fee|수수료|4N46H-XiBYbsEKl7
+base-advertising|광고|xPOZDzItO2RNYA_k
+base-stock|재고|PBv6y2wLHAgHxtYh
+base-review|검토하다|SXC36PU78KUxuujm
+base-clerk|점원|xGTT9V9H2V87GzqX
+base-promote|승진시키다|BznAJIrhcox-Gm9-
+base-original|원래의|a5p5aulc40WI5yhg
+base-port|연결 단자|uSx0qXTrlKkvSpVn
+base-bank|강둑|6i7NiBJr74NSDmC4
+base-search|검색|xpIGYGrKhrDF6jHU
+base-security|보안|j5mv8q_2hmco0X06
+base-runway|활주로|M5vFGlavkTyAweKH
+base-takeoff|이륙|BO43u-OcnZlWnOdW
+base-stopover|도중 체류|vsDUtUyNguil1Hi1
+base-approach|접근하다|w42qs856pDOUIJuL
+base-distant|먼|TL19v-wveXyIaBrl
+base-collection|수집|x9xfpVe5F7i3Tm9K
+base-helmet|헬멧|M3FDMLSVNWPZ7B-s
+base-director|감독|zODC2xNwuUPnY-TH
+base-studio|작업실|1vnaB1wpj_DoU9H4
+base-script|대본|xLgKH5iX4ixP1qXM
+base-poetry|시|1aA5I7Fo9dp8UKr_
+base-literature|문학|t2tZvfJ1iuJtrEsN
+base-portrait|초상화|KuhiwsFNS6gOQb1d
+base-inspiration|영감|KQjTTSNbo3EXvVz4
+base-stretch|늘리다|X_PONIK1P2UR7eCa
+base-advanced|첨단의|RUIp18O1Rz0wmKQ2
+base-task|과업|1_7Vva6YGav9zf_d
+base-admission|입장|8OfCZwgMFVMziFr3
+base-attendance|출석|LrJ--8iVA8in6ryn
+base-rank|순위|RsVMnv11G9bl3eUS
+base-object|목적어|x2bn5qVsWlXXPnD6
+base-argument|논쟁|uei66OYGuskeQvk1
+base-conclusion|결론|HKyaKFoZSEPurH1M
+base-evidence|증거|JP52ipVXdE20jCvB
+base-period|교시|VV0QN4Tzg5NYYJ9L
+base-digit|숫자|VO9xJchoFon0zmqH
+base-average|평균|9ehNn5w9mQe-jcuC
+base-fraction|분수|QWfdYYmOh9BXDt_z
+base-define|정의하다|oYrV6q0JqXK9MQnn
+base-introduce|소개하다|EtjATw4-PuLijWOs
+base-refer|언급하다|EsyWyrQdbAGG0shL
+base-pronounce|발음하다|xWbqpj8-g4m2yDuP
+base-successful|성공적인|aiAjBiavL63HW91d
+base-position|자세|yRyjmqqGpa3ju-ro
+base-accountant|회계사|_zPzZZzXYZ0POzDv
+base-shift|바뀌다|yfkKd2aQB6EfGl-k
+base-workload|업무량|51-VTri82RwI8KKa
+base-conference|회의|21Lp5E1qW1Jp82us
+base-presentation|발표|ZJ66yl3c5TFYvmQS
+base-process|과정|snl8FkHpIEa9R9js
+base-rate|평가하다|svoWVCAJ2ScgJazT
+base-remind|상기시키다|mjSbiknLs78Tw689
+base-operate|작동하다|X3S70GeF0LHvAGKc
+base-increase|늘리다|6bQiOKfqq-21Id0B
+base-depend|달려 있다|acf4p_m4l9yYUvZr
+base-retire|은퇴하다|zJRiXgdd4khk59iS
+base-commercial|상업적인|CaUo5isqQhGXXvvj
+base-power|힘|H_GO2WMJTzV7wO-f
+base-operation|수술|rgcHP7e9IWUdprNM
+base-access|접근|vWzKw5pMIXA8PsXe
+base-content|만족한|x1ipinZPaf5nXSJr
+base-skin|껍질|U6ZBR2NokagRGyaZ
+base-cover|다루다|o0ZYdYRgCYkBtqe3
+base-lung|폐|iNcNoFKHyBnAd_8-
+base-liver|간|5vrPcDkGWPxvIZ7I
+base-joint|관절|Bf9QMLmz-gqpYF5d
+base-breathing|호흡|nNTW16K2FbkQQq-X
+base-symptom|증상|bd1yHXsT-SBrVwbv
+base-sunscreen|자외선 차단제|5BSFvArJa2qiAkZT
+base-painful|아픈|_Cmdb0PO5T5f_XoJ
+base-donate|기부하다|RdVnD5YJ8m0jr9O4
+base-pride|자부심|Ww5LsRbZwUs5O7wp
+base-pleasure|즐거움|gyf-oRkt3HiFqbe2
+base-comfort|위로|RTEsn2xHGpIMZkFP
+base-respect|존경|hMfbOKQlcY9Lsq_K
+base-faith|믿음|11MjaClHRF9TnTgc
+base-faith|신앙|ZBbcLKNJPURL8D8h
+base-fault|잘못|xEFEXhs7u1eax1nz
+base-impression|인상|UIfT66NboglpxcaI
+base-situation|상황|uv671OHCjwwoOsd8
+base-satisfaction|만족|GYt80mqqyR6Yf8sM
+base-ambition|포부|ikhMjLc1D8ZN6Yvf
+base-frighten|겁주다|I2ovA-KoHP5asSOy
+base-stressed|스트레스를 받는|cUCJE12ZdVutfwdY
+base-disappointed|실망한|U-yPjYag_N37Xgx8
+base-shocked|충격받은|T9-wtzoxn6BExwL9
+base-eager|열망하는|frslo7LbRTvKAs_s
+base-relaxed|편안한|nvvh8APhx7pZYCHC
+base-positive|긍정적인|T5sKpUmL3-lTGBbd
+base-negative|부정적인|iQcm4WADTBarWAAN
+base-energetic|활기찬|QSxzVOVKCjJrqTe3
+base-offense|공격|NjlCJutnJkFUa2Em
+base-mine|광산|JzwZcAZzNQaLAHaV
+base-could|할 수 있었을 텐데|8p0w3NQWbidMhLs-
+base-skyline|지평선|2muxu_6oyDjmGeoP
+base-raindrop|빗방울|KtedJ9cdmn1WSlpF
+base-drought|가뭄|1lRsuYKMCy1YW90M
+base-disaster|재난|d-ecDSzOT8D4IQQc
+base-slope|비탈|CFtTKI83yIv8RoZ1
+base-edge|가장자리|nMNkeOtVUymcCmA8
+base-hoof|발굽|31593RIAxTm8la-S
+base-farmland|농지|mk2Zn26kZClYubrq
+base-stem|줄기|E0DOtSjfK40uU20J
+base-bark|나무껍질|tDK8vsBek7aODaV5
+base-log|통나무|uzsAM1kODPplzg1S
+base-crash|충돌하다|GcKiBNIS1-MaLtad
+base-steep|가파른|dskRWnZExs93Qy1j
+base-living|살아 있는|s7wDN763p1E4kjat
+base-individual|개인|mSNf15R-LqJ97WSy
+base-politician|정치인|HTPg4VFCz-bMviop
+base-vote|투표|JOotRjgf9dOAs9bM
+base-justice|정의|t8vkQMYCiCuMbeuf
+base-protest|항의하다|696fVkWWywx0bf5H
+base-policeman|남자 경찰관|9mquCjtdHYs0pu4f
+base-case|경우|u6UgVTgpoLBJWH3K
+base-manufacturing|제조업|QCVNQeFLoX1VnhIA
+base-rumor|소문|6qrkrN3oNxuvY-6b
+base-steal|훔치다|OKglWqxHOsfugy8w
+base-honor|기리다|bgZ4Ol-eVf4qHhwv
+base-overseas|해외의|fGpPwwz7WHM5cCUv
+base-normally|정상적으로|K97d2mdoctzTjp4C
+base-pin|고정하다|6yAJwUStkiSBt2pw
+base-bulb|구근|QUMNZq-oRf_dDtuj
+base-wire|송금하다|cBUPiVwoVFN2zSTf
+base-birthplace|출생지|gcmcstnqrgyrNCC6
+base-hometown|고향|jKpRVPl0AQWh2fLa
+base-ugly|못생긴|PUso238CCaldK-xD
+base-ideal|이상적인|U7drbOPptYLjOEF_
+base-assertive|자기주장이 분명한|bcTGYzft413h_zRS
+base-rush|혼잡|6bA4v3QxGMi-XPWI
+base-construct|건설하다|k2IGWBiu5_K_UEuB
+base-shoot|촬영하다|7D_BapmIm9_yfZA-
+base-stick|지키다|kLJMfdnJWSYMzqEb
+base-rewrite|다시 쓰다|5gpzMHeyRKckcbQI
+base-draft|초안을 작성하다|i6ZyFW6jGibcM7F9
+base-sparkling|반짝이는|xuaHu12KBFyhd81o
+base-volume|부피|7PAMw1TK77gROYYQ
+base-technician|기술자|lijXHAc2mmW0R8lo
+base-representative|담당자|INm2BFFpiq0pglGY
+base-experienced|경험이 많은|AvevZO2rJU7A8ZDp
+base-hectic|정신없이 바쁜|ZNAevzzQyYXcMAQ-
+base-skeptical|회의적인|Dq05tMIY-F2R_c5n
+base-mild|가벼운|6eS4jiqjyGp2dJd_
+base-reputation|평판|C5FPOCdsfO0x97sL
+base-stockpile|비축품|iHupfniDsSwBk5A1
+base-waive|면제하다|t-KQYFD5vf1OBYyr
+base-loosen|느슨하게 하다|kqPK7eTyCz5fSeBn
+base-resell|되팔다|Xnpy8RsZeFOPLRwA
+base-undercut|더 싼 값에 팔다|jpKIedJfIMczr3Wg
+base-reorder|다시 주문하다|iNAStJ8faU5wP4rd
+base-garment|의류|eZ2ELNhR7zcfo2By
+base-seamstress|재봉사|HudvrUG3cnMn49Xv
+base-alteration|수선|RiAyMxorNcJA0nqI
+base-stitch|바늘땀|VboXnkrxFNrJQdGK
+base-wrinkle|주름|BTAzHLIwux4GKnUU
+base-pleat|주름 장식|9BmOu1FcDP7FBAC8
+base-plaid|격자무늬|1VPD6r5wjpD9IM_Q
+base-satin|새틴|MueQTynnCZE1KORp
+base-flattering|잘 어울리는|hR4hScYCsb7KTs6b
+base-economical|경제적인|_Ou3HzMWQRNYxwgh
+base-megabyte|메가바이트|T-tJZWup376uQAgk
+base-roaming|로밍|WA-S9ifyHBpeLS0R
+base-directory|목록|x4RwFtLoaDz3NQal
+base-row|노를 젓다|eTY9eANWK4Be-NBq
+base-statistic|통계 수치|vi1f8fUSrAkP4oXm
+base-percentage|백분율|abcK5KQZ8z-14mNi
+base-initialize|초기화하다|oicjtbjERqtzKVjm
+base-internal|내부의|mEvazt421WGjGhzM
+base-visual|시각적인|KH1lqGQStHFBOeak
+base-overwhelm|압도하다|Z3QDQzuCilv2J3Kq
+base-distress|괴롭게 하다|9M_OY33Hskbq3SL3
+base-citizenship|시민권|NOxsd_Cz39aIEeDg
+base-inhabitant|거주민|TRpMGIJw4g8Eaild
+base-infant|영아|AHL8m9Q1OyMYZaYp
+base-privilege|특권|NiOreVTSvTf97wok
+base-aid|원조|kUZKy1InsOsg9xSu
+base-assembly|조회|i5Dgfst_IqQ2H2Qr
+base-gently|부드럽게|9XEJIgIjShePmrS5
+base-acceptable|받아들일 수 있는|IX_Z928aauJ5j_aW
+base-stressful|스트레스가 많은|bo_YOqg-4aaYvfEI
+base-crossing|횡단|f6ntUOt1t-RzU3Og
+base-setup|설치|Mv3pH2jh8Mo6xe0f
+base-memo|메모|b9j9REA5QcAPiapz
+base-manufacture|제조하다|5KPwnfUi_3bYVerr
+base-organized|정리를 잘하는|BlJ-Py9hO9YTkBfY
+base-workweek|주당 근무 시간|OKGlWHuQnV54PVHP
+base-businesswoman|여성 기업인|-nKAxMQz0h8sIXwd
+base-workbench|작업대|0_QNkvig3Sx9OFKa
+base-appendix|부록|hsXVhmAj8E1vkeOm
+base-punctuation|문장 부호|mLp7ncXFVucrU0po
+base-correction|교정|P7J0HMrLpDMf-Q_q
+base-spoken|구어의|GkjO8HN_2Y6aXLmu
+base-voltage|전압|XMVobPcP3t5MI7Cl
+base-circuit|회로|6J6fdB5X1b1ND_yi
+base-recording|녹음|IXUEXo4cbXiFmaRz
+base-harsh|혹독한|1607CO8x8-f4qxuR
+base-brook|시냇물|OQXs9IqzyBLoc00f
+base-summit|산꼭대기|dUm3jR_XZE0yQIfq
+base-lava|용암|-XZrXtvdZaP-0mOY
+base-eruption|분출|QLdVJL_Bnpz4s4XV
+base-gulf|만|gmbNxDB_BBTskjdQ
+base-bud|꽃봉오리|SYoclFUnNNX5E1Dp
+base-daisy|데이지|IAxz9Nl6S9OC9B4E
+base-firewood|땔감|RyLLI19s3EJZMHLg
+base-houseplant|실내 화초|NT33eIPRUsHRrxeJ
+base-huddle|옹기종기 모이다|-o9g1KDdq7Wai-_k
+base-tusk|엄니|qn3P1bSTjYFnE8Uz
+base-cutlery|나이프와 포크류|N4yrCqCa4CPdg0vi
+base-quart|쿼트|xK8O_rPnN6JCQcOt
+base-clove|마늘 한 쪽|yib1ZRgRZ6w16XzJ
+base-gulp|꿀꺽 삼키다|Pq77dOQzkW6uOB3S
+base-leek|리크|_qaufoZMwZKO4_5d
+base-asparagus|아스파라거스|mnp5hf6OkZ6mEs0G
+base-diner|식사하는 손님|4RjoY1LTpo8APGBF
+base-duplex|두 가구용 주택|rGpRCUk1bPtO0W3B
+base-sublet|전대하다|2gPvCT25N_WjjHba
+base-airtight|공기가 통하지 않는|EF7k6e27E6OTfFxB
+base-peephole|들여다보는 구멍|0tYMaCb5FI8Q3-H1
+base-ottoman|발 받침 의자|rkMmW79xXMzr9Muo
+base-vanity|세면대 수납장|0SF8JCeWdTnfHGpU
+base-bidet|비데|d6yUbWUHZkEbHoLx
+base-termite|흰개미|wHqJCy_wURX_glXo
+base-squeaky|삐걱거리는|NrDB4dHVQjubAhGt
+base-drill|훈련|Mt7WQL6XmNiwMMmI
+base-boiler|보일러|2u8uWmfgBqwE0Qg7
+base-hardwood|단단한 목재|HFcgCwcGOkH4MI6J
+base-notch|작은 홈|3PgL6WDvFRUnxi36
+base-liquid|액체 상태의|SNEomeE-1E3pRauJ
+base-pointed|끝이 뾰족한|rAaUEbmxJZx5mXxJ
+base-blueprint|설계도|4MNFh-v6LDRDqDSV
+base-chute|낙하 통로|1XDyRtrKo0cJYIIK
+base-nineties|90도대|DnONF8wmDOoceoqP
+base-evenly|고르게|D4StMY_92FbUplE4
+base-tuck|끼워 넣다|KWPoHuYZ0cesDH3g
+base-spray|분무제|cK124YEMDMgHSm14
+base-sway|흔들리다|nGEJR6rBApRh2uSk
+base-cue|신호|0o5cKEl6Zx8Ru5D3
+base-color-coded|색으로 구분한|EafUlnsB510tVPDw
+base-custard|커스터드|FbxBkb-HvuHYKg-i
+base-ensemble|앙상블|bKFreBSFlGrpyvf-
+base-harmonica|하모니카|NMrSe85fR59489N6
+base-chord|화음|6vMWOdtaVIbu3jBe
+base-pitch|투구|0-Yt7EIjuFAkR_BZ
+base-verse|절|vbw6jO7RZR9ncduj
+base-gig|공연|a7LXzqJrJwJfw3st
+base-gig|단기 일자리|xYfEgqr3GrEcEzyg
+base-debut|데뷔|fpQLoHcohp5zpueO
+base-intermission|중간 휴식|0xYIbtoLRCFw-HqE
+base-gracefully|우아하게|xQsgtzQTP8q1ilAJ
+base-classic|고전|2U9Z9rMIZ217hlFd
+base-playwright|극작가|O26sEPrBJvdUwMSC
+base-sparkler|손에 들고 쓰는 불꽃놀이 막대|ERCZ0xVJFg6_NgER
+base-runner-up|준우승자|DpCb-4Aij4TrLrHE
+base-strikeout|삼진|IA8vg3j5Mf7dcis4
+base-homer|홈런|LunnpK7OV6ecQ0dr
+base-rivalry|경쟁 관계|fcB9Sj-iRngYJtDF
+base-forehand|포핸드|q61t2ayQmqIuBWVr
+base-scoreless|무득점의|ACAul784qMx4IgZN
+base-uphill|오르막으로|4Xqwq5dp1P8orAcP
+base-counselor|상담사|taXMxDts0-EXeAdr
+base-nursery|보육실|UKBOS9RVpdf7zPjq
+base-kindergartner|유치원생|0x31-8FzTAPlFsM-
+base-tardy|지각한|XUSQ2phfSdb8yNrV
+base-oral|구두의|9XBOstt0-dYTnDjt
+base-homeschool|집에서 가르치다|plyvt3WTptB1RSa3
+base-perimeter|둘레|ZTmA0v2-NrHkQE1N
+base-hexagon|육각형|Kff69-b9K5xPZXp9
+base-colon|콜론|xrVALcOmagVY0ylH
+base-conjunction|접속사|esdkBvP2BSGL4HqU
+base-jot|간단히 적다|3AuBWShUJx6aYjnU
+base-seventieth|일흔 번째|Z0YR3LCj53dI2pwk
+base-craving|강한 욕구|a1PAh7l5kYMDyCh1
+base-mouthful|한입|rcL4lUVoLowUDYH5
+base-decaffeinated|카페인을 제거한|gXfUILI4j6y8o2ju
+base-sirloin|등심|d1LDlTVNh3v5djUk
+base-canola|카놀라|tyHyejXw4bwLwagp
+base-sweetener|감미료|piMO5D2_whA-GI37
+base-sodium|나트륨|dfUZBzS2liot1N7H
+base-unclaimed|주인이 찾아가지 않은|kiOBftmVo00qEBBi
+base-onboard|기내의|uUV1elr0BOin3pUM
+base-eastbound|동쪽으로 가는|ihueGXUrutSSuvvJ
+base-boulevard|넓은 대로|BzkS5NJfng6kV07W
+base-underpass|지하도|hTzB1wlRCftJsUg_
+base-trek|도보 여행|M4cm6Zgt5-aI34GG
+base-keepsake|기념품|fze1ijcQT2faFQRH
+base-puncture|타이어 구멍|pfsR98Rui3tRMg-n
+base-odometer|주행 거리계|hpy1ynxcygiWZCmb
+base-roadblock|도로 봉쇄|qkUgKJ0Gq7LHdCFN
+base-decelerate|감속하다|GZkFmp6nhS8bme7B
+base-rearview|뒤를 보는|ZBllCFwo4Bt0Klha

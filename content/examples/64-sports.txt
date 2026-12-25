@@ -95,7 +95,7 @@ homer|She hit a homer in the first inning.|그녀는 1회에 홈런을 쳤어요
 knockout|The boxer won by a knockout.|그 권투 선수는 녹아웃으로 이겼어요.
 tiebreaker|We needed a tiebreaker to decide the winner.|승자를 가리기 위해 동점 결정전이 필요했어요.
 substitution|The coach made a substitution at halftime.|코치가 하프타임에 선수를 교체했어요.
-rivalry|The two schools have a long rivalry.|두 학교는 오랫동안 경쟁 관계였어요.
+rivalry|The two schools have a long rivalry.|두 학교는 오랜 라이벌이에요.
 sportsmanship|Helping a rival up shows good sportsmanship.|넘어진 상대를 일으켜 주는 건 훌륭한 스포츠맨십이에요.
 footwork|Good footwork is important in tennis.|테니스에서는 발놀림이 중요해요.
 backhand|She hit a powerful backhand.|그녀는 강한 백핸드를 쳤어요.

@@ -9,7 +9,7 @@
 | Pre-A1 | 510 / 510 (100.00%) | 264 | 23 | 223 | 0 | 0 | 0 |
 | A1 | 4,002 / 4,002 (100.00%) | 1,079 | 370 | 2,553 | 0 | 0 | 0 |
 | A2 | 14,649 / 14,649 (100.00%) | 2,571 | 828 | 11,250 | 0 | 0 | 0 |
-| B1 | 11,199 / 13,045 (85.85%) | 3,001 | 246 | 9,798 | 0 | 0 | 1,846 |
+| B1 | 11,510 / 13,045 (88.23%) | 3,001 | 246 | 9,798 | 0 | 0 | 1,535 |
 | B2 | 0 / 6,872 (0.00%) | 1,847 | 96 | 4,929 | 0 | 0 | 6,872 |
 | C1 | 0 / 3,191 (0.00%) | 1,009 | 33 | 2,149 | 0 | 0 | 3,191 |
 | C2 | 0 / 734 (0.00%) | 343 | 15 | 376 | 0 | 0 | 734 |
@@ -431,6 +431,14 @@
 - 동사 299건과 형용사·부사·조동사·수사 등 189건을 검토했다. bugged와 bugging을 바로잡고 [Cambridge의 replace](https://dictionary.cambridge.org/pronunciation/english/replace), [overpay](https://dictionary.cambridge.org/dictionary/english/overpay), [ancient](https://dictionary.cambridge.org/us/pronunciation/english/ancient) 등을 바탕으로 발음 표기를 정리했다.
 - 냉동 과일을 보관한다는 문장에서 완료시제 오인을 고쳤다. 부상, 친구를 대하는 방식, 경기, 이사, 의문문 조동사의 설명도 수정했다. 같은 예문을 공유하는 근무일 1건을 다시 확인했다.
 - B1 누적 98,501개 유형 조합, 자동 시험 271건 및 빌드 통과. G49와 G49b는 활용형 검색과 동의어 채점, 해설과 예문 재생 요청, 새로고침 후 답 복원까지 PC Chrome과 Chrome·WebKit 모바일 모사에서 6건 통과했다.
+
+### 15차 · 예문 속 동사·조동사·대명사와 구문 · 2026.12.25.15
+
+[문항과 교정판](../content/validation/3-b1-15.txt) · [해설과 연결 근거](../content/evidence/3-b1-15.txt)
+
+- 문맥에 따라 뜻을 골라야 하는 예문이 있는 단어 311건을 검토했다. have의 식사·주문·증상·소유, could의 부탁·가능성·과거 능력, 두 번 등장한 her를 구분했다. 통계 수치 예문과 A2 보석 예문을 비교하고 눈길을 끄는 표현에 대한 중복 설명을 제거했다.
+- [Cambridge의 undercut](https://dictionary.cambridge.org/pronunciation/english/undercut)과 [sublet](https://dictionary.cambridge.org/pronunciation/english/sublet)의 동사 강세 등을 반영하고 화씨 기온, 꽃봉오리와 경사로 예문의 번역을 다듬었다.
+- B1 누적 100,678개 유형 조합과 자동 시험 272건, 빌드가 통과했다. G50은 포핸드 연습 해설, 채점, 예문 재생 요청 및 복원을 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 확인했다.
 
 ## 검증 기록을 앱에서 읽는 과정
 

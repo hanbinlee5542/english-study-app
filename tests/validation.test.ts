@@ -1433,3 +1433,19 @@ it('checks B1 verb forms, particles, modifiers, and similar words in their examp
   if(i.en==='ashamed')expect(ls.find(l=>l.token==='treated')?.usage?.gloss).toBe('대하다')
  }
 })
+it('checks single ambiguous word readings in 311 B1 contexts',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-15')
+ expect(rows).toHaveLength(311)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='faith'&&i.ko==='신앙'){
+   expect(ls.find(l=>l.token==='Her')?.item.ko).toBe('그녀의')
+   expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'to her',long:'그녀에게'})
+  }
+  if(i.en==='roaming')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'plan',long:'요금제'})
+  if(i.en==='nineties')expect(ls.find(l=>l.token==='could')?.item.ko).toBe('할 수도 있다')
+  if(i.en==='leftovers')expect(ls.find(l=>l.token==='have')?.item.ko).toBe('먹다')
+ }
+})

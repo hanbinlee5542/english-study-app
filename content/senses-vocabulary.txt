@@ -79,7 +79,7 @@ fifties|3|자연|명사|50도대/50~59도/50도에서 59도|미국 일기 예보
 sixties|3|자연|명사|60도대/60~69도/60도에서 69도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|We expect highs in the sixties this week.|이번 주에는 최고 기온이 화씨 60도대일 것으로 예상해요.
 seventies|3|자연|명사|70도대/70~79도/70도에서 79도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The water temperature is in the seventies.|수온은 화씨 70도대예요.
 eighties|3|자연|명사|80도대/80~89도/80도에서 89도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Temperatures reached the eighties by noon.|정오가 되자 기온이 80도대에 이르렀어요.
-nineties|3|자연|명사|90도대/90~99도/90도에서 99도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Highs could reach the nineties tomorrow.|내일은 최고 기온이 90도대까지 오를 수 있어요.
+nineties|3|자연|명사|90도대/90~99도/90도에서 99도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Highs could reach the nineties tomorrow.|내일은 최고 기온이 화씨 90도대까지 오를 수 있어요.
 high|1|일상/자연|형용사|높은/높다|바닥에서 물건까지의 거리를 설명할 때|The shelf is too high and the chair is too low.|선반은 너무 높고 의자는 너무 낮아요.
 low|1|일상/자연|형용사|낮은/낮다|바닥과 가까운 위치를 설명할 때|The shelf is too high and the chair is too low.|선반은 너무 높고 의자는 너무 낮아요.
 high|3|자연|명사|최고 기온/최고 온도|날씨 예보에서 하루 중 가장 더울 때의 온도|Today's high will be eighty degrees.|오늘 최고 기온은 화씨 80도일 거예요.

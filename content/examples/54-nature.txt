@@ -21,7 +21,7 @@ landslide|A landslide blocked the road to the village.|산사태가 나서 마�
 rainforest tropical|We listened to the sounds of a tropical rainforest.|우리는 열대 우림에서 나는 소리를 들었어요.
 coastline rocky|The train follows the rocky coastline for miles.|열차는 바위가 많은 해안선을 따라 한참을 달려요.
 peak|The highest peak was still covered in snow.|가장 높은 봉우리는 아직도 눈으로 덮여 있었어요.
-slope steep|We pushed our bikes up the steep slope.|우리는 가파른 비탈을 따라 자전거를 끌고 올라갔어요.
+slope steep|We pushed our bikes up the steep slope.|우리는 가파른 비탈을 따라 자전거를 밀고 올라갔어요.
 mountaintop|Clouds hid the mountaintop from view.|구름 때문에 산꼭대기가 보이지 않았어요.
 meadow|We crossed a meadow full of yellow flowers.|노란 꽃이 가득한 풀밭을 가로질렀어요.
 bay|Fishing boats were returning to the bay.|어선들이 만으로 돌아오고 있었어요.

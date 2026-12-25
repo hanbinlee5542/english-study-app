@@ -23,7 +23,7 @@ theory experiment|We designed an experiment to test the theory.|우리는 그 �
 description accurate|Is this an accurate description of the painting?|이 설명은 그림을 정확하게 묘사하고 있나요?
 definition|Can you give me a simple definition of this term?|이 용어의 뜻을 간단히 정의해 주실래요?
 explanation logical|There must be a logical explanation for this.|여기에는 분명 논리적인 설명이 있을 거예요.
-conclusion evidence|We need more evidence before we draw a conclusion.|결론을 내리기 전에 증거가 더 필요해요.|결론에 이르다는 draw a conclusion이나 reach a conclusion으로 표현해요.
+conclusion evidence|We need more evidence before we draw a conclusion.|결론을 내리기 전에 증거가 더 필요해요.|‘결론을 내리다’는 draw a conclusion, ‘결론에 이르다’는 reach a conclusion으로 표현해요.
 summary|Write a summary of the article in three sentences.|기사를 세 문장으로 요약해 보세요.
 argumentation|This class focuses on clear argumentation in academic writing.|이 수업은 학술 글쓰기에서 논지를 명확하게 전개하는 법을 다뤄요.
 reference|I kept my old grammar book for reference.|참고하려고 예전 문법책을 보관했어요.|나중에 찾아보려는 목적을 나타낼 때 for reference를 써요.

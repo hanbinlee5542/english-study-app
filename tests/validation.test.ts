@@ -1291,3 +1291,32 @@ it('checks B1 shop and lost property prompts including particles on either side 
  expect(askedItem(key,{...question(key,'write',baseItems),edition:undefined}).ko).toContain('온 곳을 뒤진')
  expect(sentenceReading(key,'Please come with me.').notes.some(n=>n.long==='내가 지니고')).toBe(false)
 })
+it('checks B1 body, symptoms, routines, and reservations with full and contracted alternatives',()=>{
+ const rows=entries.filter(i=>i.grade===3&&/^(body|symptom|habit|travel|stay)-/.test(i.pattern??''))
+ expect(rows).toHaveLength(1001)
+ for(const i of rows){
+  const main=wordLinks(i)
+  const alternatives=[...i.alt??[],...i.example?[i.example]:[]].map(en=>sentenceReading(i,en).links)
+  for(const ls of [main,...alternatives]){
+   expect(ls.filter(l=>l.ambiguous).map(l=>l.token),i.id).toEqual([])
+   if(i.slot==='habit-bike'){
+    expect(ls.find(l=>l.token==='work')?.item.ko).toBe('직장')
+    expect(ls.some(l=>l.token==='to work'&&l.grammar)).toBe(false)
+   }
+   if(i.pattern==='habit-week')expect(ls.find(l=>l.token==='trying')?.usage?.gloss).toBe('~하려고 노력하다')
+  }
+  if(i.pattern==='symptom-state'){
+   expect(alternatives[0].filter(l=>l.grammar).map(l=>l.grammar)).toEqual(['증상 말하기'])
+   expect(alternatives[0].some(l=>l.token==='got')).toBe(false)
+  }
+  if(i.pattern==='travel-problem'){
+   expect(main.find(l=>l.token==='freezes')?.usage?.gloss).toBe('화면이 멈추다')
+   expect(main.find(l=>l.token==='confirm')?.usage?.gloss).toBe('확정하다')
+  }
+  if(i.slot==='book-transfer')expect(i.ko).toContain('전용 차량을 이용한 공항 이동 서비스')
+ }
+ const bruise=lookup.get('drill:symptom-state:symptom-bruises')!
+ expect(askedItem(bruise,{...question(bruise,'write',baseItems),edition:undefined}).ko).toBe('팔에 든 멍이 있어요.')
+ expect(bruise.ko).toBe('팔에 멍이 들었어요.')
+ expect(sentenceReading(bruise,"I've got a new armchair.").links.some(l=>l.grammar==='증상 말하기')).toBe(false)
+})

@@ -1036,3 +1036,101 @@ shop-stock|shop-tee shop-shirt shop-dress shop-coat shop-hat shop-skirt shop-swe
 shop-buy|shop-tee shop-shirt shop-dress shop-coat shop-hat shop-skirt shop-sweater shop-suit shop-jacket shop-hoodie shop-uniform shop-cardigan shop-vest shop-raincoat shop-cap shop-blouse shop-parka shop-blazer shop-swimsuit shop-apron shop-turtleneck shop-windbreaker shop-belt shop-ring shop-watch shop-necklace shop-bracelet shop-scarf shop-tie shop-helmet shop-bag shop-box shop-toy shop-cup shop-pen shop-umbrella shop-backpack shop-wallet shop-purse shop-suitcase shop-mug shop-lunch shop-bottle shop-notebook shop-case shop-plate shop-cushion shop-blanket shop-towel shop-frame shop-ball shop-doll shop-mat shop-basket shop-candle shop-vase shop-pan shop-mirror shop-album shop-cover shop-fan shop-tv shop-camera shop-radio shop-laptop shop-phone shop-oven shop-blender shop-toaster shop-fridge shop-washer shop-cleaner shop-dryer shop-speaker shop-tablet shop-keyboard shop-machine shop-rice shop-air shop-printer shop-bed shop-desk shop-table shop-chair shop-sofa shop-shelf shop-dresser shop-cabinet shop-stool shop-bench|literal|거의 살 뻔했다|살 뻔했다
 object-found|mine-key mine-book mine-bag mine-ball mine-pen mine-pencil mine-cup mine-hat mine-coat mine-toy mine-doll mine-phone mine-card mine-robot mine-picture mine-box mine-diary mine-towel mine-mug mine-watch mine-jacket mine-dry mine-bottle mine-camera mine-wallet mine-scarf mine-ring mine-belt mine-sock mine-library mine-id mine-gym mine-remote mine-brush mine-charger mine-comb mine-folder mine-cal mine-purse mine-medicine mine-case mine-paper mine-ebook mine-notes mine-crayon mine-map mine-badge mine-pass mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc mine-passport mine-ticket mine-backpack mine-luggage mine-boarding mine-guidebook mine-hotel mine-pillow mine-sun mine-transit mine-adapter mine-power mine-handle mine-license mine-pack mine-stub mine-tote mine-booking|ko literal|온 곳을 뒤진|여기저기 샅샅이 뒤진
 object-talk|mine-case mine-paper mine-ebook mine-notes mine-crayon mine-map mine-badge mine-pass mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc|ko literal|제가 교실에 제|제가 교실에
+@22
+symptom-concern|symptom-bruises|literal|나는 팔에 든 멍이 있다고 말했다|나는 팔에 멍이 들었다고 말했다
+symptom-concern|symptom-blister|literal|나는 발에 생긴 물집이 있다고 말했다|나는 발에 물집이 생겼다고 말했다
+symptom-concern|symptom-red|literal|나는 손에 난 발진이 있다고 말했다|나는 손에 발진이 났다고 말했다
+symptom-concern|symptom-neck|literal|나는 목이 뻣뻣한 증상이 있다고 말했다|나는 목이 뻣뻣하다고 말했다
+symptom-concern|symptom-voice|literal|나는 목이 쉰 증상이 있다고 말했다|나는 목이 쉬었다고 말했다
+symptom-journal|symptom-headache|literal|처음 두통을 알아챘을 때의|두통을 처음 느꼈을 때의
+symptom-journal|symptom-cough|literal|처음 기침을 알아챘을 때의|기침이 나기 시작한 걸 처음 알아챘을 때의
+symptom-journal|symptom-fever|literal|처음 열을 알아챘을 때의|열이 난다는 걸 처음 알아챘을 때의
+symptom-journal|symptom-ear|literal|처음 귀 통증을 알아챘을 때의|귀 통증을 처음 느꼈을 때의
+symptom-journal|symptom-tooth|literal|처음 치통을 알아챘을 때의|치통을 처음 느꼈을 때의
+symptom-journal|symptom-mouth|literal|처음 목 통증을 알아챘을 때의|목 통증을 처음 느꼈을 때의
+symptom-journal|symptom-stomach|literal|처음 복통을 알아챘을 때의|복통을 처음 느꼈을 때의
+symptom-journal|symptom-nose|literal|처음 코막힘을 알아챘을 때의|코가 막힌 걸 처음 알아챘을 때의
+symptom-journal|symptom-runny|literal|처음 콧물을 알아챘을 때의|콧물이 나는 걸 처음 알아챘을 때의
+symptom-journal|symptom-bruises|literal|처음 팔에 든 멍을 알아챘을 때의|팔에 멍이 든 걸 처음 발견했을 때의
+symptom-journal|symptom-blister|literal|처음 발에 생긴 물집을 알아챘을 때의|발에 물집이 생긴 걸 처음 발견했을 때의
+symptom-journal|symptom-red|literal|처음 손에 난 발진을 알아챘을 때의|손에 발진이 난 걸 처음 발견했을 때의
+symptom-journal|symptom-neck|literal|처음 목이 뻣뻣한 증상을 알아챘을 때의|목이 뻣뻣하다고 처음 느꼈을 때의
+symptom-journal|symptom-cramp|literal|처음 다리 경련을 알아챘을 때의|다리에 경련이 오는 걸 처음 느꼈을 때의
+symptom-journal|symptom-chill|literal|처음 가벼운 오한을 알아챘을 때의|가벼운 오한을 처음 느꼈을 때의
+symptom-journal|symptom-heartburn|literal|처음 속 쓰림을 알아챘을 때의|속 쓰림을 처음 느꼈을 때의
+symptom-journal|symptom-back|literal|처음 요통을 알아챘을 때의|요통을 처음 느꼈을 때의
+symptom-journal|symptom-fatigue|literal|처음 마른기침을 알아챘을 때의|마른기침이 나는 걸 처음 알아챘을 때의
+symptom-journal|symptom-voice|literal|처음 목이 쉰 증상을 알아챘을 때의|목이 쉰 걸 처음 알아챘을 때의
+symptom-journal|symptom-dizzy|literal|처음 어지럼증을 알아챘을 때의|어지럼증을 처음 느꼈을 때의
+travel-phrase|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-need|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-can|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-ask|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-reserve|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-availability|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-support|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-online|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-advance|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-success|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-forgot|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-how|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-late|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-try|book-transfer|ko|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-resend|book-transfer|ko literal|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-change|book-transfer|ko literal|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-concierge|book-transfer|ko literal|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+travel-problem|book-transfer|ko literal|공항 전용 차량 서비스|전용 차량을 이용한 공항 이동 서비스
+body-check|body-head body-back body-leg body-arm body-hand body-finger body-foot body-ear body-throat body-stomach body-shoulder body-neck body-knee body-elbow body-ankle body-heel body-thumb body-wrist body-calf body-jaw body-toe body-hip body-shin body-thigh body-lower body-rib|ko|중에서 가장 아픈 곳을 정확히 짚어 달라고 했어요.|어디가 가장 아픈지 정확히 짚어 달라고 했어요.
+symptom-state|symptom-bruises|ko|든 멍이 있어요.|멍이 들었어요.
+symptom-state|symptom-blister|ko|생긴 물집이 있어요.|물집이 생겼어요.
+symptom-state|symptom-red|ko|난 발진이 있어요.|발진이 났어요.
+symptom-state|symptom-voice|ko|쉰 증상이 있어요.|쉬었어요.
+symptom-before|symptom-bruises|ko|든 멍이 있었어요.|멍이 든 적이 있어요.
+symptom-before|symptom-blister|ko|생긴 물집이 있었어요.|물집이 생긴 적이 있어요.
+symptom-before|symptom-red|ko|난 발진이 있었어요.|발진이 난 적이 있어요.
+symptom-before|symptom-voice|ko|증상이 있었어요.|적이 있어요.
+symptom-report|symptom-bruises|ko|든 멍이 있었어요.|멍이 들어 있었어요.
+symptom-report|symptom-red|ko|난 발진이 있었어요.|발진이 나 있었어요.
+symptom-report|symptom-voice|ko|쉰 증상이 있었어요.|쉬어 있었어요.
+symptom-time|symptom-bruises|ko|든 멍이 있는 걸 알아챘어요.|멍이 든 걸 알아챘어요.
+symptom-time|symptom-blister|ko|생긴 물집이 있는 걸 알아챘어요.|물집이 생긴 걸 알아챘어요.
+symptom-time|symptom-red|ko|난 발진이 있는 걸 알아챘어요.|발진이 난 걸 알아챘어요.
+symptom-time|symptom-voice|ko|증상이 있는 걸 알아챘어요.|걸 알아챘어요.
+symptom-work|symptom-voice|ko|쉰 증상이 있어서 집에 있었어요.|쉬어서 집에 있었어요.
+symptom-nurse|symptom-bruises|ko|든 멍이 있었는지 물었어요.|멍이 든 적이 있는지 물었어요.
+symptom-nurse|symptom-blister|ko|생긴 물집이 있었는지 물었어요.|물집이 생긴 적이 있는지 물었어요.
+symptom-nurse|symptom-red|ko|난 발진이 있었는지 물었어요.|발진이 난 적이 있는지 물었어요.
+symptom-nurse|symptom-neck|ko|뻣뻣한 증상이 있었는지 물었어요.|뻣뻣해진 적이 있는지 물었어요.
+symptom-nurse|symptom-voice|ko|증상이 있었는지 물었어요.|적이 있는지 물었어요.
+symptom-seen|symptom-cough symptom-fever symptom-runny symptom-fatigue|ko|생겼어요.|났어요.
+symptom-seen|symptom-cramp|ko|다리 경련이 생겼어요.|다리에 쥐가 났어요.
+symptom-seen|symptom-bruises|ko|든 멍이 생겼어요.|멍이 들었어요.
+symptom-seen|symptom-blister|ko|생긴 물집이 생겼어요.|물집이 생겼어요.
+symptom-seen|symptom-red|ko|난 발진이 생겼어요.|발진이 났어요.
+symptom-seen|symptom-neck|ko|뻣뻣한 증상이 생겼어요.|뻣뻣해졌어요.
+symptom-seen|symptom-voice|ko|쉰 증상이 생겼어요.|쉬었어요.
+symptom-concern|symptom-bruises|ko|든 멍이 있다고 말했어요.|멍이 들었다고 말했어요.
+symptom-concern|symptom-blister|ko|생긴 물집이 있다고 말했어요.|물집이 생겼다고 말했어요.
+symptom-concern|symptom-red|ko|난 발진이 있다고 말했어요.|발진이 났다고 말했어요.
+symptom-concern|symptom-neck|ko|뻣뻣한 증상이 있다고 말했어요.|뻣뻣하다고 말했어요.
+symptom-concern|symptom-voice|ko|쉰 증상이 있다고 말했어요.|쉬었다고 말했어요.
+symptom-journal|symptom-headache|ko|처음 두통을 알아챈 날짜를 적어 뒀어요.|두통을 처음 느낀 날짜를 적어 뒀어요.
+symptom-journal|symptom-cough|ko|처음 기침을 알아챈 날짜를 적어 뒀어요.|기침이 나기 시작한 걸 처음 알아챈 날짜를 적어 뒀어요.
+symptom-journal|symptom-fever|ko|처음 열을 알아챈 날짜를 적어 뒀어요.|열이 난다는 걸 처음 알아챈 날짜를 적어 뒀어요.
+symptom-journal|symptom-ear|ko|처음 귀 통증을 알아챈 날짜를 적어 뒀어요.|귀 통증을 처음 느낀 날짜를 적어 뒀어요.
+symptom-journal|symptom-tooth|ko|처음 치통을 알아챈 날짜를 적어 뒀어요.|치통을 처음 느낀 날짜를 적어 뒀어요.
+symptom-journal|symptom-mouth|ko|처음 목 통증을 알아챈 날짜를 적어 뒀어요.|목 통증을 처음 느낀 날짜를 적어 뒀어요.
+symptom-journal|symptom-stomach|ko|처음 복통을 알아챈 날짜를 적어 뒀어요.|복통을 처음 느낀 날짜를 적어 뒀어요.
+symptom-journal|symptom-nose|ko|처음 코막힘을 알아챈 날짜를 적어 뒀어요.|코가 막힌 걸 처음 알아챈 날짜를 적어 뒀어요.
+symptom-journal|symptom-runny|ko|처음 콧물을 알아챈 날짜를 적어 뒀어요.|콧물이 나는 걸 처음 알아챈 날짜를 적어 뒀어요.
+symptom-journal|symptom-bruises|ko|처음 팔에 든 멍을 알아챈 날짜를 적어 뒀어요.|팔에 멍이 든 걸 처음 발견한 날짜를 적어 뒀어요.
+symptom-journal|symptom-blister|ko|처음 발에 생긴 물집을 알아챈 날짜를 적어 뒀어요.|발에 물집이 생긴 걸 처음 발견한 날짜를 적어 뒀어요.
+symptom-journal|symptom-red|ko|처음 손에 난 발진을 알아챈 날짜를 적어 뒀어요.|손에 발진이 난 걸 처음 발견한 날짜를 적어 뒀어요.
+symptom-journal|symptom-neck|ko|처음 목이 뻣뻣한 증상을 알아챈 날짜를 적어 뒀어요.|목이 뻣뻣하다고 처음 느낀 날짜를 적어 뒀어요.
+symptom-journal|symptom-cramp|ko|처음 다리 경련을 알아챈 날짜를 적어 뒀어요.|다리에 경련이 오는 걸 처음 느낀 날짜를 적어 뒀어요.
+symptom-journal|symptom-chill|ko|처음 가벼운 오한을 알아챈 날짜를 적어 뒀어요.|가벼운 오한을 처음 느낀 날짜를 적어 뒀어요.
+symptom-journal|symptom-heartburn|ko|처음 속 쓰림을 알아챈 날짜를 적어 뒀어요.|속 쓰림을 처음 느낀 날짜를 적어 뒀어요.
+symptom-journal|symptom-back|ko|처음 요통을 알아챈 날짜를 적어 뒀어요.|요통을 처음 느낀 날짜를 적어 뒀어요.
+symptom-journal|symptom-fatigue|ko|처음 마른기침을 알아챈 날짜를 적어 뒀어요.|마른기침이 나는 걸 처음 알아챈 날짜를 적어 뒀어요.
+symptom-journal|symptom-voice|ko|처음 목이 쉰 증상을 알아챈 날짜를 적어 뒀어요.|목이 쉰 걸 처음 알아챈 날짜를 적어 뒀어요.
+symptom-journal|symptom-dizzy|ko|처음 어지럼증을 알아챈 날짜를 적어 뒀어요.|어지럼증을 처음 느낀 날짜를 적어 뒀어요.

@@ -1381,3 +1381,6 @@ checkReviewedWriting('G41 — mobile flow reviews the topic of a meeting about e
 checkReviewedWriting('G42 — mobile flow distinguishes an actual product from how it looks on the website',
  'drill:shop-website:shop-fan',7,'This fan looks a little different in person from the way it looked in the photos on your website.',
  ['in person · 실제로 보면','way · 모습','fan · 선풍기'])
+checkReviewedWriting('G43 — mobile flow explains a frozen booking page',
+ 'drill:travel-problem:book-room',7,'Every time I try to book a room for two, the page freezes just before I can confirm the reservation.',
+ ['freezes → freeze · 화면이 멈추다','confirm · 확정하다','two · 두 명'])

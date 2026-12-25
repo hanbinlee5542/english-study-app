@@ -1,0 +1,80 @@
+base-apprehensive|불안해하는|O5bZgjKm3wUe3yfv
+base-paradigm|사고의 틀|VLOGTf8xOJax03FA
+base-scrutinize|면밀히 살피다|r32KnC1qC8DUu4vm
+base-extrapolate|추정하다|sCFPvs4tiTk4KjeQ
+base-interdisciplinary|학제적인|Iihvj5dADu64kdeS
+base-hypothetical|가상의|E_CVTRz2O9MgUdrv
+base-liquidation|청산|9YDlN_7bnxctr-Cd
+base-redundancy|중복|eNrFqjTLhlqll43a
+base-subsistence|생계|cGoAZi8NOBffSwSg
+base-entitlement|권리|oTRa-0yzPYFLyiCr
+base-ratify|비준하다|D91hUg9fZo3FhzJ0
+base-liquidate|청산하다|2u3Qnwg8Crpch1Ow
+base-abstraction|추상화|QWw7GLWaE7rLmiYJ
+base-obsolescence|노후화|XJUyVSgdC6QvCiGD
+base-throughput|처리량|NdKSB0fk8J8uewFi
+base-resilient|회복력이 있는|oXK8OG6RcwLVYttx
+base-affliction|고통|hKLBgCyme9DWCj-V
+base-succumb|굴복하다|dLOEtZg6LyZiKXYt
+base-benign|양성의|k3su0HC3A42zX3YP
+base-congenital|선천적인|Q1JJ2tcz0gblBnwJ
+base-exasperated|몹시 짜증이 난|wPC_rk1JJdFUCFzj
+base-despondent|낙담한|bG7rHdsV9IvGdg6-
+base-inadvertent|뜻하지 않은|7X3RtSvBms8Jxx8X
+base-oblivious|알아차리지 못하는|3tju7sXx1P1Xijb5
+base-grudging|마지못한|98HWMt6Leqjfyq5e
+base-visceral|본능적인|Df_WtccXPHLZrB5W
+base-affidavit|선서 진술서|9-o47D83_GjaFmxC
+base-petitioner|청원인|Liuk8yh5XhigHX-F
+base-malpractice|직무상 과실|GM2KFBl7x0mN7ak8
+base-retribution|응보|TKCoYxMqgPMfXwjQ
+base-infringement|침해|NI2Njla7CuMnt43a
+base-judicious|분별 있는|hY-ZVEXSgyDTCBAd
+base-exemplary|모범적인|vgtWu5UIHYmUSu9B
+base-disenfranchisement|참정권 박탈|Vxt6mMBIn_3TNbz4
+base-gerrymandering|자의적인 선거구 획정|5aiWTwtT_vKwaPrw
+base-assent|동의|MazpAeBZiVcgJj9e
+base-entrenchment|고착화|L4Ln7wxr0XMhVxgC
+base-nepotism|친족 등용|jU731d8Tj9fhDchE
+base-partisanship|당파성|NayQuYvPSwyfidzq
+base-emancipation|해방|ZZiATwCST65OWQ7S
+base-repatriation|본국 송환|IlWlaG1E3WMjZrid
+base-disinformation|허위 정보|HUZhYZkLdpQmUbZD
+base-misinformation|잘못된 정보|dKmsPtxeb6gUy37h
+base-decentralize|분권화하다|H2Z5eD6Qq6TAo6KO
+base-enfranchise|선거권을 부여하다|vwzCvqygs4FdXYdh
+base-coerce|강요하다|ZoXcmptF-_uwWkph
+base-perpetuate|지속시키다|HrIv0PgSTFzKK2cX
+base-avert|막다|GBAsgwsNb25fUmwQ
+base-reinstate|복귀시키다|lT0rRFiDom9u6JoX
+base-nonpartisan|비당파적인|K9lowgFhFleW3yI2
+base-unilateral|일방적인|ZWup_vxNAzZR5t-Z
+base-contentious|논쟁을 일으키는|Ea1jpHKTgtpJ1k_U
+base-inflammatory|선동적인|csKhLwzy826vplT4
+base-reciprocity|상호주의|DnuFwW027MDFTZu3
+base-disenchantment|환멸|yBkD16NNQ6j__OLf
+base-annexation|합병|k-BhG0iw3QNFjoq-
+base-resilience|회복력|2rngDujG-Ciy4wXj
+base-deprivation|결핍|OgIn_cFGmPWa_R5l
+base-redraw|다시 그리다|T_Ftt7qOqTpaTgd9
+base-intensify|심해지다|5_SHzFwTt3N97Eyw
+base-institutionalized|제도화된|7aoI87bVVj35pmhu
+base-heterogeneous|이질적인|bT7rLdhgctW4Ahbl
+base-homogeneous|동질적인|Maq6k8S2cNp4YSzp
+base-pervasive|만연한|dLIsWX85Hba1ebwv
+base-coincide|동시에 일어나다|mPF0fVfAIM4S7yXe
+base-irrefutable|반박할 수 없는|5BNBjS2F_G2XE8vd
+base-contingent|조건에 달린|a9yqtMCrnIqG20kx
+base-undue|지나친|ZdRmmwdjwVjGqXOS
+base-oligopoly|과점|J8cCVTxKOupmH7N3
+base-insider|내부자|KjLFeGl81Wz5lbbV
+base-rigor|엄격함|Bgt4WdmJxwtg6uvo
+base-embezzlement|횡령|KqP6n2Rg1khcfnXF
+base-monetization|수익화|hsckILuNrrqVIPYb
+base-flourish|번창하다|ZX7siT1HeUPX_uC0
+base-overhaul|전면 개편하다|71yzxXQWmRWUMuA0
+base-insolvent|지급 능력이 없는|NhIM2tUGQH1JcxBr
+base-interdependence|상호 의존|SMPplYK93lWdOpCk
+base-conflate|혼동하다|T1c2bPqxtdzNeZSw
+base-underpin|뒷받침하다|KUb5WRbAeG5suk7D
+base-drift|점진적인 변화|kPkamRY1n97CAuJQ

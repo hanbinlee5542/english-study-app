@@ -55,7 +55,7 @@ skateboarder|The skateboarder wore a helmet.|스케이트보드를 타는 사람
 cheerleader:cheerleaders|The cheerleaders led the crowd in a song.|응원단원들이 노래를 선창하자 관중이 따라 불렀어요.
 umpire|The umpire called the runner out.|심판은 주자에게 아웃을 선언했어요.|야구나 테니스 경기의 판정을 맡은 사람을 말해요.
 midfielder|The midfielder passed the ball to a striker.|미드필더가 공격수에게 공을 패스했어요.
-kicker|The kicker missed a field goal.|키커가 필드 골을 놓쳤어요.
+kicker|The kicker missed a field goal.|키커가 필드 골에 실패했어요.
 quarterback|The quarterback threw a long pass.|쿼터백이 긴 패스를 던졌어요.
 bowler|The bowler knocked down every pin.|볼링 선수가 핀을 모두 쓰러뜨렸어요.
 hitter|Our best hitter came up to bat.|우리 팀에서 가장 잘 치는 타자가 타석에 들어섰어요.
@@ -67,7 +67,7 @@ underdog|Everyone cheered for the underdog.|모두가 약체 팀을 응원했어
 challenger|The champion shook hands with the challenger.|챔피언이 도전자와 악수했어요.
 contestant|Each contestant gets one minute.|참가자에게는 각자 1분이 주어져요.
 timekeeper|The timekeeper stopped the clock.|시간 기록원이 시계를 멈췄어요.
-squad|He made the national squad.|그는 국가 대표팀에 뽑혔어요.|make the squad는 선수로 선발되다는 뜻이에요.
+squad|He made the national squad.|그는 국가대표팀에 뽑혔어요.|make the squad는 ‘선수로 선발되다’라는 뜻이에요.
 roster|My name is on the team roster.|팀 명단에 제 이름이 있어요.
 lineup|The coach announced the starting lineup.|코치가 선발 명단을 발표했어요.|이 명사는 한 단어로 써요. 동사 line up은 ‘줄을 서다’라는 뜻이에요.
 rival|My closest rival is also my best friend.|제 가장 강력한 경쟁자는 제일 친한 친구이기도 해요.
@@ -101,7 +101,7 @@ footwork|Good footwork is important in tennis.|테니스에서는 발놀림이 �
 backhand|She hit a powerful backhand.|그녀는 강한 백핸드를 쳤어요.
 forehand|I'm working on my forehand.|포핸드를 연습하고 있어요.
 volley|He won the point with a volley at the net.|그는 네트 앞에서 발리로 득점했어요.
-ace|She served an ace to win the match.|그녀는 서브 에이스로 경기를 끝내고 승리했어요.
+ace|She served an ace to win the match.|그녀는 서브 에이스로 경기에서 이겼어요.
 postseason|The team missed the postseason last year.|그 팀은 작년에 포스트시즌 진출에 실패했어요.
 bunt|He moved the runner to third with a bunt.|그는 번트로 주자를 3루까지 보냈어요.
 scoreless|The first half was scoreless.|전반전에는 양 팀 모두 득점하지 못했어요.

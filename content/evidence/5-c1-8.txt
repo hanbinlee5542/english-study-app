@@ -1,0 +1,229 @@
+base-meticulous|꼼꼼한|En5VYlYpoN_3kdQi
+base-counter|반박하다|wrJ89P5By8wAfM-y
+base-gobble|게걸스럽게 먹다|AoWSm4urAFBE0lLz
+base-rancid|산패한|a-l9_xwe0En85jLn
+base-merchandise|판매 상품|bvPdfTPZxi4vT6bC
+base-clearance|정리 판매|zM_5g8Uwkab6gJFy
+base-commodity|상품|BKitZAWflmEQlcR_
+base-counterfeit|위조된|tPY97-suoobNfflz
+base-consulate|영사관|tIQFEnNAhFPaI0sn
+base-embark|승선하다|By68csKxgM1EIeqi
+base-disembark|하선하다|YsU5vevwy3lkvUcP
+base-relocate|이전하다|rfAwbyMX8XHtuQI5
+base-translate|이어지다|-j_st2Syn_05fr7V
+base-inference|추론|ZnCF9RpXXAaXtHDq
+base-premise|전제|7ANJOLN_ypz4Syhd
+base-relevance|관련성|f2SsQJ7uC7PtzdoE
+base-dissertation|학위 논문|IoJQXMDm9tuoi0cY
+base-specialization|전문화|SygCTWRGEmbGw5Oj
+base-articulate|분명하게 표현하다|1iyFcrWZ6XMyNEHV
+base-retain|유지하다|ckTVdwFARuEgelOR
+base-encompass|포함하다|ktP08_UHbI4LDkvx
+base-quantify|수량화하다|_WmksDsh-OUcYwN1
+base-empirical|경험에 근거한|8xYe6r-CiW_AczIH
+base-explicit|명시적인|noWrTP41GgKSYlF9
+base-implicit|암묵적인|PO6RNbMuxz-_zXGa
+base-tentative|잠정적인|-WzzrbZA6cwFbfLc
+base-rigorous|엄격한|BtCCz36WUeZuRWRn
+base-applicable|적용 가능한|qhdn5O0CrvyQwpOi
+base-substantial|상당한|GwtW4EPQIG_N5Ypr
+base-initiative|주도권|GcV6n7nTU7b-Me4P
+base-initiative|새로운 계획|manmARAWp0XugX-8
+base-projection|추정|V6n7zmD4sRzGcmIK
+base-expenditure|지출|NDrgB1CYMU1Gjtej
+base-ownership|소유권|wwBvoEXgPKAC3Yef
+base-personnel|인사|LzI8h2JTEqOuBrcn
+base-optimize|최적화하다|giR6-zwqLc4twYYb
+base-boost|촉진하다|LAj3JTNoHwnTTGl1
+base-monitor|감시하다|c9kfGYq3KfkyR8GU
+base-mutual|상호 간의|3Cs1KaPoOP_SfkJn
+base-architecture|구조|iB_IwZzThy84UVQK
+base-compatibility|호환성|89xLJ8Bpwm3tqsu6
+base-optimization|최적화|TET53mAJ_7QpB-aG
+base-specification|명세|9we_L2Fys9fO2Hb8
+base-documentation|문서화|hq3UeTzOGdrY2XIp
+base-concurrency|동시성|-HMHTwvAocr39fKC
+base-synchronization|동기화|7Tavwy6zdKPU4PZ_
+base-precision|정밀도|wAnXM3PMi-W2Enni
+base-incorporate|포함시키다|kJbretlUWFu_Yjxa
+base-compress|압축하다|KpssgOuNqx7Ezoei
+base-sophisticated|정교한|41yCMo9pWRbfwWoY
+base-simultaneous|동시에 일어나는|ZMF6wd5rWzq9A-5W
+base-robust|견고한|ATlMZZQ0yseVeqrl
+base-abdomen|복부|iCiAVpHVIq33AQ2b
+base-hormone|호르몬|VCNtzxCyfGEs7EgG
+base-inflammation|염증|A3YQ0xA9z_DFaT3O
+base-deficiency|결핍|nEYe9HfVVvp6v0Dy
+base-dehydration|탈수|m8DS_QA9fe-sjg0E
+base-rehabilitation|재활|JLwdXmhb2ACisuDF
+base-mortality|사망률|6Y47JGkjHFgWz53H
+base-well-being|안녕|SDizyvpJHdP9obk9
+base-undergo|겪다|qlLzmCeUjtO8YtuX
+base-rehabilitate|재활시키다|pcd2Otj7OKR96HEe
+base-impair|손상시키다|Rlf9WqxMRUxdiafj
+base-clinical|임상의|b2VojGn7UeD9_o59
+base-psychological|심리적인|Kat3dwkYdm-L8Fft
+base-nutritional|영양의|fvzgEmuzlLgcVYAv
+base-preventive|예방의|Qc3Z-O7RYS5qUTCr
+base-perfect|완성하다|oCvRBE9-pP6s3PD6
+base-payload|전송 데이터|hEOyHmALqtxCt-Mp
+base-topology|연결 구조|e8JAtNaepvq673KC
+base-virtualization|가상화|sUBnKzey5hl2cprF
+base-confidentiality|기밀성|LwsFrbj0-t_4ZCAI
+base-portability|이식성|8uSe-9I2aGQeeOkT
+base-flexibility|유연성|cOea8GXQq31qDvJ0
+base-aggregation|집계|7ULv-SuK9AqwSifH
+base-mitigation|완화|hphTVore2LaaqaB_
+base-detection|감지|FfRfXqfz_9nrDd_A
+base-annotate|주석을 달다|h9ys_6uqZWNtJ0HA
+base-approximate|근사치를 내다|sOrT1cKgnwXDmtoo
+base-concatenate|이어 붙이다|nO0eeT50VsZ3Fjvt
+base-fine-tune|미세 조정하다|UzuYe06SBCsGsiUx
+base-generalize|일반화하다|CjuwcLiqZIhO7dUs
+base-interoperate|상호 운용되다|WVlRsDKOylGDtJ1J
+base-invalidate|무효화하다|AZjDEaiHpt4JvV8a
+base-normalize|정규화하다|I4N1xi2O3h_rAnhK
+base-parameterize|매개변수로 나타내다|Z3OHPUsjhn6M7dl6
+base-refactor|코드 구조를 개선하다|OLr_5EGVpvhA2dx8
+base-repurpose|용도를 바꾸다|afroeaM3p1cjKOHf
+base-serialize|직렬화하다|29B1BGpYaW3LGnRb
+base-truncate|잘라 내다|SrjvIBciVUhrBioW
+base-utilize|활용하다|l7UZPs8eyrI9NjSy
+base-analogous|유사한|Tz6tLlSzD-ekI6g_
+base-auxiliary|보조의|woRnxwckdfqlOo3X
+base-corresponding|상응하는|DY7weH5DFRLN-gv9
+base-cost-effective|비용 대비 효과적인|avz_Vv0jU3_TnpTl
+base-dedicated|전용의|4lGkPpkXc4vkXrHV
+base-demographic|인구 통계의|F1fmOi09ROLDiwvr
+base-discrete|별개의|kYBPWnXuphOVrnHL
+base-dual|이중의|n-ccY-juw5pF6gMq
+base-finite|한정된|9r-4Un-GeaFyoSi0
+base-intrinsic|본질적인|xV4VDUwVeSyxYiLs
+base-iterative|반복적인|lUbz3fWGE3HBalgm
+base-modular|모듈식의|P33smXWEgydB3LmB
+base-randomized|무작위로 정한|K1m2BKKQtVQBAXKW
+base-recursive|재귀적인|PmTDmmpil5aMpkbo
+base-tangible|실질적인|pbaimdqWYb79AhO-
+base-irritation|짜증|lKIx88ykfq_cv4Iq
+base-outrage|격분|AlsonfiDI2Kj4VII
+base-intimacy|친밀감|k6Bxe4L9CPf_fkdy
+base-dismay|당혹감|IEAZi5hmUrVMVXii
+base-self-doubt|자기 의심|KQuWJ2JBM-TdpbM1
+base-disheartened|낙담한|J53ZuBBCcBR8VCX7
+base-astonishing|놀라운|nPZgrq1XpLg4tMzH
+base-alarming|불안하게 하는|TRoGVeGY7XXBMzgM
+base-selfless|사심 없는|CtU03ssmznOC9qhT
+base-reassuring|안심이 되는|S2doXJmUXWowpHwh
+base-calming|마음을 진정시키는|gIWK_xmXG2XEPsfl
+base-witty|재치 있는|-oDLgPSdTF4RyLoc
+base-elated|의기양양한|vZGcSryUrXTKf_1W
+base-enrage|몹시 화나게 하다|DA0Sw6V-lsNycE2C
+base-dishearten|낙담시키다|KDnnlarZ1io8thP-
+base-soothe|달래다|Xi1vB12nkl8aPhhf
+base-tactful|요령 있는|NIBuQzJSAkSfPa9D
+base-counsel|법률 고문|g5rHQq8siJo37cPO
+base-amendment|개정안|FyLVXJsswvIlBaOO
+base-provision|조항|ayWryRXp0d4-IKOt
+base-testament|유언장|664KpEq9FwMwynQm
+base-lawmaker|입법자|3HtCfPFHEtenWIsC
+base-advocate|옹호하다|-lXd-7OkBeLqZGiv
+base-disobedience|불복종|rWLP-cDS-5UJdpuZ
+base-repeal|폐지|SCTbQzBuWl9DderU
+base-uphold|판결을 유지하다|DEFLH2GP8h264zAR
+base-extradite|범죄인을 인도하다|rJbM_p-OMbMRVOpB
+base-initiate|시작하다|jSSWOsddQwFO28Id
+base-plead|변론하다|sIEEdGq8ipi-o5Qy
+base-unconstitutional|위헌인|joHO77bt_8XurY5M
+base-unjust|부당한|IMEZh1-l1RiXG0Jv
+base-compensatory|보상의|3SqvcVVfXrgyOZhA
+base-punitive|징벌적인|n1BtfqkAwMcvw-A7
+base-negligent|부주의한|05ZHY_d8miEE3HCu
+base-permissible|허용되는|tB1xrW_Egks6QCm_
+base-administrative|행정상의|uFlBnqpKMp9ZezTw
+base-constituent|지역구 주민|_TPTScAp6MkwakXW
+base-incumbent|현직자|UH32iREAjqYJcAtp
+base-dissent|반대 의견|oib9QEGuCiU_OH6W
+base-upheaval|격변|UqA7Abo4NYjmsMry
+base-veto|거부권을 행사하다|a5t7cUi2bZJ8c5RF
+base-segregate|분리하다|fZVj0hCmfn5fRTLm
+base-empower|권한을 부여하다|4-3D5Wpgr87ntJDP
+base-prevail|우세하다|W5Zk8tY1WnvIPM3Q
+base-dissolve|해산하다|h_ksf0O2w_pIqj3h
+base-reclaim|되찾다|bdvLAsFYTf1A1gPo
+base-bipartisan|초당적인|9KXpJPIPSjKiMfuZ
+base-radical|급진적인|D0z9T-Boq2hwiqKP
+base-underprivileged|혜택을 받지 못한|a4-9WCvynPQpjKHe
+base-disadvantaged|불리한 처지의|Qi3mzSuX9tGG30nz
+base-sweeping|전면적인|g-EwYd1gqYt7nyXF
+base-pivotal|핵심적인|z8-bBEp6TP_RwLD3
+base-precedence|우선권|gpfLniTgf4T7mUx7
+base-inquiry|조사|_YgyQhI5sxkxJiVe
+base-reliance|의존|4qp6nPr4dGEegnej
+base-escalation|확대|GWEqQVM7H3y7Gk3T
+base-sustainability|지속 가능성|WOm-nnhzornwWlPx
+base-fiscal|재정의|R_d0aRtb4o949DXQ
+base-restrictive|제한적인|AH9m_g2_AjXmW9ii
+base-loophole|허점|B81WDYeAh3Jib-fn
+base-registrar|등록 담당자|KCi1vFjYx8m_nuUp
+base-viability|실행 가능성|9K6myhjXhehLx449
+base-abstain|기권하다|44SFUOKuN8enRf-Z
+base-regardless|상관없이|xwzHp6bdu85eZwO0
+base-formerly|이전에|WuwMoD21y2EoMiga
+base-persistently|끈질기게|S6WZXaVAxbCZTIkJ
+base-clash|충돌하다|pG0cOt_zsge7weAZ
+base-openness|개방성|hOW6S3ifWRvsPjKU
+base-shortcoming|결점|-PTac64E450T3gne
+base-subdivision|구획|XsvbUGxtyNCLMJ8b
+base-sentencing|양형|Y59SYX3c9bRDqiXx
+base-severance|퇴직 보상금|T8hLo446b-JBRfAO
+base-termination|계약 종료|R8S-QJvvHF-FqKrM
+base-clause|조항|r-4OcZddfFTWciIV
+base-alignment|조율|Ecgmg4q03Zz_AgMe
+base-takeover|기업 인수|BAGvBpN3IjN6dEpi
+base-buyout|지분 매수|jAYIiN38znMfVd05
+base-momentum|추진력|UhY4HtLySVNsVE8-
+base-monopoly|독점|xYFd2_nXQH7suKxs
+base-collateral|담보|sotTjPi9dpj-mWiU
+base-financing|자금 조달|u9NQyUi8c9kPtnSl
+base-outsourcing|외부 위탁|JbJ-P4j1bGk7WGZX
+base-trustee|수탁자|KqKVqCMwt5kUYCii
+base-downsizing|감원|Tt07KFqDrhcWB2io
+base-grievance|고충|VWhrXj4_dxBB458W
+base-practitioner|실무자|QNzB1m1LjuyT9TRD
+base-consolidation|통합|wHvptD40LftUZ1LS
+base-reallocate|재배분하다|vhQN0iYLYiHL3nJs
+base-rebound|반등하다|fX_bW7Gl3BAnI7dx
+base-commence|시작하다|QQCHK-mcSKd8uyTd
+base-diversify|다각화하다|JGFUPMxnSF4sQ6H6
+base-opt|선택하다|sawuXZxja4AL_ddO
+base-diminish|감소하다|g5RbIiYCPsHyKuvk
+base-prosper|번영하다|vqTNejYFbvPq4yqt
+base-capitalize|자본화하다|_SPTPqfwe3CMBsFB
+base-net|공제 후의|jZiMcp6KjqSFoKAB
+base-unprofitable|수익이 나지 않는|NiXI4sxnqv8w8wOJ
+base-viable|실행 가능한|OluOKZJ4bNXrIYbI
+base-favorable|유리한|nNBcuElur1S0teL6
+base-unauthorized|허가받지 않은|WfRN0mU9itybkeze
+base-computation|계산|om0RocglmblbnOAa
+base-induce|유발하다|JFXgWUTLCG9X2cN3
+base-skew|왜곡하다|lcaXKiHd73uS-uFl
+base-meteorology|기상학|pm7DEAb238RjdG-U
+base-cosmos|우주|M4gPLeo0uwaDa0XA
+base-condense|응결하다|_X0l5Qj5dKlOVm2G
+base-crevice|바위 틈|Mqt1n_ON0uET_tKR
+base-floodplain|범람원|yHn_oR0WTrfE8ZGF
+base-desertification|사막화|5zLDLPTqrc2yiQGX
+base-arid|건조한|jDmVcx0H2-PMi4e1
+base-chrysanthemum|국화|k6XHEmZOp3OPdmQF
+base-marigold|메리골드|3gVqU6F8Dd3WGLQa
+base-cypress|사이프러스|WGeNMlaMrOL77_Vq
+base-fungus|균류|-_HQx6L7E92Hz7MF
+base-irrigate|물을 대다|3MOB8jEgqI0qZEv1
+base-regenerate|재생하다|5sjss2cMxUsNv4JM
+base-deciduous|낙엽성의|BS3G2NkE3ob8bOP0
+base-mink|밍크|GZ9QWGmKfzKflARU
+base-jackal|자칼|DNB3C8gPOqnoSnY-
+base-bridle|굴레|76rA2ncVIGhBepwb
+base-prowl|먹이를 찾아 어슬렁거리다|cHzi6Oky3XWMHjy2
+base-truancy|무단결석|p2fCmRIiwAal91rP
+base-tangent|접선|66gQHRfYOg-Y-uSO

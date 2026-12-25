@@ -23,13 +23,13 @@ export function Dialog({title,children,close,busy=false,wide=false,pinned=false,
   </div>
  </dialog>
 }
-export function Listen({phrase,speed=1,label='발음 듣기',className='sound icon'}:{phrase:string,speed?:number,label?:string,className?:string}){
+export function Listen({phrase,ipa,speed=1,label='발음 듣기',className='sound icon'}:{phrase:string,ipa?:string,speed?:number,label?:string,className?:string}){
  const {profile,notify}=useApp()
  const [playing,setPlaying]=useState(false)
  return <button type="button" className={className} aria-label={playing?'재생 중지':label} title={playing?'재생 중지':label} onClick={()=>{
    if(playing){silence();setPlaying(false);return}
    setPlaying(true)
-   say(phrase,profile.prefs,{speed}).catch(()=>notify('이 기기에서 음성을 재생할 수 없어요.')).finally(()=>setPlaying(false))
+   say(phrase,profile.prefs,{speed,ipa}).catch(()=>notify('이 기기에서 음성을 재생할 수 없어요.')).finally(()=>setPlaying(false))
  }}>{playing?<Pause size={19}/>:<Volume2 size={20}/>}</button>
 }
 export function Save({item}:{item:Item}){

@@ -98,7 +98,10 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
    launch(s)
   }catch(e){notify((e as Error).message)}
  }
- const diagnose=()=>launch(begin('어휘 실력 진단',[testQuestion(baseItems,1,[])],'test'))
+ const diagnose=()=>{
+  try{launch(begin('어휘 실력 진단',[testQuestion(baseItems,1,[])],'test'))}
+  catch(e){setOverlay(null);notify((e as Error).message)}
+ }
  const openList=(list:Item[],view:'cards'|'player')=>{
   setPlaylist(rememberList(makeList(account.id,view,list)))
   setOverlay(null)

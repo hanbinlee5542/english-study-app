@@ -1,9 +1,15 @@
 import {expect,it} from 'vitest'
-import {checkCounts,checkPlan,gradeNames,gradesFor,type GradeRow} from '../scripts/beta-policy.ts'
+import {checkAssetLimit,checkCounts,checkPlan,gradeNames,gradesFor,type GradeRow} from '../scripts/beta-policy.ts'
 
 const grade=(name:GradeRow['name']):GradeRow=>({name,total:50000,word:10000,phrase:4000,sentence:36000,
  complete:50000,pending:0,changed:0,excluded:0,aliases:2,aliasOpen:0,issued:50002})
 const good=gradeNames.map(grade)
+it('counts rollback assets and checks the free tier size boundary for every file',()=>{
+ const limit=25*1024*1024
+ expect(()=>checkAssetLimit(20000,limit)).not.toThrow()
+ for(const [count,size] of [[20001,1],[0,1],[1,limit+1],[1,NaN],[1,-1]])
+  expect(()=>checkAssetLimit(count,size)).toThrow()
+})
 it('T01 checks counts, every duplicate and exactly the requested scope regardless of rounding',()=>{
  expect(checkCounts(good,'intro').rows.map(r=>r.name)).toEqual(['Pre-A1','A1','A2'])
  expect(checkCounts(good,'all').rows).toHaveLength(7)

@@ -1,0 +1,231 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@5
+base-meticulous|꼼꼼한|0|143k9v1
+base-counter|반박하다|0|d8qu5b
+base-gobble|게걸스럽게 먹다|0|1ia41xf
+base-rancid|산패한|0|w4omcv
+base-merchandise|판매 상품|0|13liifu
+base-clearance|정리 판매|0|os0wvk
+base-commodity|상품|0|1h3gm4h
+base-counterfeit|위조된|0|1bcsy5b
+base-consulate|영사관|0|1mnxkb8
+base-embark|승선하다|0|9ftk27
+base-disembark|하선하다|0|1iq1gkg
+base-relocate|이전하다|0|wuknm2
+base-translate|이어지다|0|123be9t
+base-inference|추론|0|1ch4e12
+base-premise|전제|0|cps5s0
+base-relevance|관련성|0|180ikcg
+base-dissertation|학위 논문|0|1dhi6p3
+base-specialization|전문화|0|6lwdfr
+base-articulate|분명하게 표현하다|0|gjpg7y
+base-retain|유지하다|0|air6xp
+base-encompass|포함하다|0|jzxvg0
+base-quantify|수량화하다|0|1xj8stb
+base-empirical|경험에 근거한|0|yyxh8f
+base-explicit|명시적인|0|b1j4nw
+base-implicit|암묵적인|0|1dk3ahy
+base-tentative|잠정적인|0|dwwwd8
+base-rigorous|엄격한|0|1wyjhkw
+base-applicable|적용 가능한|0|1d8icxl
+base-substantial|상당한|0|c9bxsj
+base-initiative|주도권|0|tfrfjg
+base-initiative|새로운 계획|0|mknbek
+base-projection|추정|0|1k7ubt1
+base-expenditure|지출|0|lwsx80
+base-ownership|소유권|0|ino2i2
+base-personnel|인사|0|4tbx90
+base-optimize|최적화하다|0|plcz7q
+base-boost|촉진하다|0|t7k9fz
+base-monitor|감시하다|0|1ioz1p8
+base-mutual|상호 간의|0|e35u99
+base-architecture|구조|0|1khcu8p
+base-compatibility|호환성|0|15o0y0y
+base-optimization|최적화|0|79x482
+base-specification|명세|0|tciuis
+base-documentation|문서화|0|1g6dxsh
+base-concurrency|동시성|0|dudoqf
+base-synchronization|동기화|0|1khnh9i
+base-precision|정밀도|0|rwta5q
+base-incorporate|포함시키다|0|3hclxt
+base-compress|압축하다|0|1tm1ulv
+base-sophisticated|정교한|0|1fwje1b
+base-simultaneous|동시에 일어나는|0|lll8zp
+base-robust|견고한|0|1nkgq3c
+base-abdomen|복부|0|dt470d
+base-hormone|호르몬|0|1qz1z0u
+base-inflammation|염증|0|x8vlkm
+base-deficiency|결핍|0|1h2tim
+base-dehydration|탈수|0|19vwxdw
+base-rehabilitation|재활|0|ejgrii
+base-mortality|사망률|0|1v5y8hj
+base-well-being|안녕|0|8b39cr
+base-undergo|겪다|0|qkg3se
+base-rehabilitate|재활시키다|0|nir3zf
+base-impair|손상시키다|0|1ggilx
+base-clinical|임상의|0|2r7noe
+base-psychological|심리적인|0|1xitf8g
+base-nutritional|영양의|0|10kf7yc
+base-preventive|예방의|0|1mv8b4b
+base-perfect|완성하다|0|xjassv
+base-payload|전송 데이터|0|1r571xa
+base-topology|연결 구조|0|28crrv
+base-virtualization|가상화|0|1ujylxa
+base-confidentiality|기밀성|0|n3cs1a
+base-portability|이식성|0|1gvihty
+base-flexibility|유연성|0|1j8rg32
+base-aggregation|집계|0|1osdgrv
+base-mitigation|완화|0|ry3qq4
+base-detection|감지|0|1upzwz3
+base-annotate|주석을 달다|0|1pnbb7k
+base-approximate|근사치를 내다|0|lt3bd2
+base-concatenate|이어 붙이다|0|1sngxvc
+base-fine-tune|미세 조정하다|0|xyltm3
+base-generalize|일반화하다|0|n77m7r
+base-interoperate|상호 운용되다|0|1q32x7i
+base-invalidate|무효화하다|0|hbklki
+base-normalize|정규화하다|0|pezuzk
+base-parameterize|매개변수로 나타내다|0|1o6rjfo
+base-refactor|코드 구조를 개선하다|0|1cwfglx
+base-repurpose|용도를 바꾸다|0|1aaujv2
+base-serialize|직렬화하다|0|1cvyiah
+base-truncate|잘라 내다|0|9faoau
+base-utilize|활용하다|0|xhq9ek
+base-analogous|유사한|0|7baarb
+base-auxiliary|보조의|0|d13xyt
+base-corresponding|상응하는|0|1iqra2k
+base-cost-effective|비용 대비 효과적인|0|o6l6k8
+base-dedicated|전용의|0|1b7wfy6
+base-demographic|인구 통계의|0|1dtgkk6
+base-discrete|별개의|0|ot4cg4
+base-dual|이중의|0|gcwfhh
+base-finite|한정된|0|h2qv8p
+base-intrinsic|본질적인|0|1hnecrq
+base-iterative|반복적인|0|pdcsxg
+base-modular|모듈식의|0|hj2yml
+base-randomized|무작위로 정한|0|1lqwqfb
+base-recursive|재귀적인|0|17wfy4w
+base-tangible|실질적인|0|91xlcl
+base-irritation|짜증|0|ocgmbm
+base-outrage|격분|0|tq0wei
+base-intimacy|친밀감|0|2k5tt5
+base-dismay|당혹감|0|14nz3k
+base-self-doubt|자기 의심|0|1yi90hj
+base-disheartened|낙담한|0|8z3436
+base-astonishing|놀라운|0|199nr79
+base-alarming|불안하게 하는|0|3p6ohb
+base-selfless|사심 없는|0|1i4q5g7
+base-reassuring|안심이 되는|0|1c6e6ls
+base-calming|마음을 진정시키는|0|41irei
+base-witty|재치 있는|0|1k14p7x
+base-elated|의기양양한|0|11rporl
+base-enrage|몹시 화나게 하다|0|lnesu0
+base-dishearten|낙담시키다|0|oyvav
+base-soothe|달래다|0|2qf4jz
+base-tactful|요령 있는|0|1ybaics
+base-counsel|법률 고문|0|gvo0z
+base-amendment|개정안|0|1lnengg
+base-provision|조항|0|18hqeyb
+base-testament|유언장|0|18nx6fx
+base-lawmaker|입법자|0|dzysu8
+base-advocate|옹호하다|0|18t4dum
+base-disobedience|불복종|0|19bie2r
+base-repeal|폐지|0|1nyri1u
+base-uphold|판결을 유지하다|0|1492x8t
+base-extradite|범죄인을 인도하다|0|s1jdly
+base-initiate|시작하다|0|jxzpb
+base-plead|변론하다|0|17k18rv
+base-unconstitutional|위헌인|0|130ityw
+base-unjust|부당한|0|uek3qx
+base-compensatory|보상의|0|19wuix4
+base-punitive|징벌적인|0|jthcec
+base-negligent|부주의한|0|1pux9i6
+base-permissible|허용되는|0|f3iyk0
+base-administrative|행정상의|0|1ckcueu
+base-constituent|지역구 주민|0|s425w5
+base-incumbent|현직자|0|1m0xdv1
+base-dissent|반대 의견|0|12yggvj
+base-upheaval|격변|0|qk7fa0
+base-veto|거부권을 행사하다|0|1w0s4ne
+base-segregate|분리하다|0|1vm83hu
+base-empower|권한을 부여하다|0|j3cifl
+base-prevail|우세하다|0|163594p
+base-dissolve|해산하다|0|84oxad
+base-reclaim|되찾다|0|1ksegof
+base-bipartisan|초당적인|0|1smtckc
+base-radical|급진적인|0|9lzosr
+base-underprivileged|혜택을 받지 못한|0|e18nle
+base-disadvantaged|불리한 처지의|0|zo82fl
+base-sweeping|전면적인|0|nihkq
+base-pivotal|핵심적인|0|4qyt5l
+base-precedence|우선권|0|ocrp0c
+base-inquiry|조사|0|ty310i
+base-reliance|의존|0|12t6ukx
+base-escalation|확대|0|1u2axt0
+base-sustainability|지속 가능성|0|1ehprw
+base-fiscal|재정의|0|nihpv1
+base-restrictive|제한적인|0|1jq3nue
+base-loophole|허점|0|19k05lt
+base-registrar|등록 담당자|0|zjeyyo
+base-viability|실행 가능성|0|15hkzq6
+base-abstain|기권하다|0|1tfp6ka
+base-regardless|상관없이|0|u9pkhb
+base-formerly|이전에|0|mhv50f
+base-persistently|끈질기게|0|1od2ky
+base-clash|충돌하다|0|xtwovp
+base-openness|개방성|0|1m1h34k
+base-shortcoming|결점|0|f1tyq3
+base-subdivision|구획|0|wkjpmm
+base-sentencing|양형|0|1v30m9s
+base-severance|퇴직 보상금|0|1aoxp6v
+base-termination|계약 종료|0|1gfdb6c
+base-clause|조항|0|kkwy5f
+base-alignment|조율|0|yyrn80
+base-takeover|기업 인수|0|rrre3k
+base-buyout|지분 매수|0|1uqlwns
+base-momentum|추진력|0|pgkrbv
+base-monopoly|독점|0|166i0ta
+base-collateral|담보|0|sokb0b
+base-financing|자금 조달|0|10qf490
+base-outsourcing|외부 위탁|0|1o3y8qp
+base-trustee|수탁자|0|54c3sq
+base-downsizing|감원|0|8zxcse
+base-grievance|고충|0|g3so7b
+base-practitioner|실무자|0|xmaq1c
+base-consolidation|통합|0|18ucw2x
+base-reallocate|재배분하다|0|fgv21l
+base-rebound|반등하다|0|gi7dco
+base-commence|시작하다|0|2alv7g
+base-diversify|다각화하다|0|chxfju
+base-opt|선택하다|0|1cpacjx
+base-diminish|감소하다|0|tblosk
+base-prosper|번영하다|0|kxb7h6
+base-capitalize|자본화하다|0|pvjr47
+base-net|공제 후의|0|1f5p55b
+base-unprofitable|수익이 나지 않는|0|1no8vy
+base-viable|실행 가능한|0|1virmt0
+base-favorable|유리한|0|6zi7jx
+base-unauthorized|허가받지 않은|0|gykpkw
+base-computation|계산|0|ncc50w
+base-induce|유발하다|0|4amp6v
+base-skew|왜곡하다|0|1oka307
+base-meteorology|기상학|0|e3jq9y
+base-cosmos|우주|0|yq34ru
+base-condense|응결하다|0|olb4bd
+base-crevice|바위 틈|0|1me8nw
+base-floodplain|범람원|0|13aeogy
+base-desertification|사막화|0|hfzd5v
+base-arid|건조한|0|1lzryzq
+base-chrysanthemum|국화|0|itv954
+base-marigold|메리골드|0|h01ri
+base-cypress|사이프러스|0|1jbh5mw
+base-fungus|균류|0|txt8pl
+base-irrigate|물을 대다|0|1by1f
+base-regenerate|재생하다|0|ybw2cr
+base-deciduous|낙엽성의|0|194exnh
+base-mink|밍크|0|14rbaox
+base-jackal|자칼|0|1fx9vwo
+base-bridle|굴레|0|90eost
+base-prowl|먹이를 찾아 어슬렁거리다|0|17u41gn
+base-truancy|무단결석|0|1p7f0wy
+base-tangent|접선|0|1l7729p

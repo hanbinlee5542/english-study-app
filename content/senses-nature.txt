@@ -94,7 +94,7 @@ migrate|3|자연|동사|이동하다/이주하다/철따라 이동하다|동물�
 pet|0|취미/자연|명사|반려동물/애완동물|집에서 함께 지내는 동물|My first pet was a cat.|제 첫 반려동물은 고양이였어요.
 pet|2|일상/자연|동사|쓰다듬다/어루만지다/쓰다듬어 주다|강아지에게 다정하게 손을 뻗는 동작|Can I pet your dog?|강아지를 쓰다듬어 봐도 될까요?
 claw|3|자연|명사|발톱/동물의 발톱|고양이 발끝의 뾰족한 부분|The cat caught its claw in the rug.|고양이 발톱이 깔개에 걸렸어요.
-claw|3|자연|명사|집게발/집게|게가 물건을 잡을 때 쓰는 신체 부위|The lobster raised one large claw.|바닷가재가 큰 집게발 하나를 들어 올렸어요.
+claw|3|자연|명사|집게발/집게|게나 바닷가재가 먹이를 잡을 때 쓰는 부위|The lobster raised one large claw.|바닷가재가 큰 집게발 하나를 들어 올렸어요.
 web|3|자연|명사|거미줄|거미가 실을 뽑아 만든 그물|Drops of rain hung from the spider's web.|거미줄에 빗방울이 맺혀 있었어요.
 web|2|기술|명사|웹/인터넷/월드 와이드 웹|브라우저로 페이지를 찾아보는 환경|I found the recipe on the web.|웹에서 그 조리법을 찾았어요.
 collar|1|쇼핑/일상|명사|옷깃/칼라/깃|셔츠나 코트에서 목을 감싸는 부분|The collar of my overcoat is black.|제 외투는 옷깃이 검은색이에요.

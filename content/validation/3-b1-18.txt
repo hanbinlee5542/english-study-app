@@ -1,0 +1,70 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-material|자료|0|1y6ruci
+base-chain|체인점|0|15lsltt
+base-match|어울리다|0|bsk9am
+base-reception|수신 상태|0|1og83wt
+base-officer|공무원|0|ix812z
+base-officer|장교|0|kabey2
+base-transfer|송금|0|tlg0ky
+base-connection|관계|0|12q1anp
+base-harbor|항구|0|1jwlzap
+base-request|요청하다|0|1078k1q
+base-wander|돌아다니다|0|1t59kj9
+base-contest|대회|0|6snp4m
+base-prize|상|0|etlzf4
+base-ability|능력|0|auellt
+base-publish|게시하다|0|g228up
+base-subject|주어|0|klqs5b
+base-term|용어|0|18hiiny
+base-present|현재의|0|1rnqvq1
+base-diploma|졸업장|0|dsyfh2
+base-improvement|향상|0|o5onec
+base-behavior|행동|0|1w1f2j9
+base-theory|이론|0|jpxyw1
+base-experiment|실험|0|908yei
+base-statement|진술|0|17w2krb
+base-idiom|관용구|0|kyj0s2
+base-tense|시제|0|j8mb54
+base-period|마침표|0|1tb2wqd
+base-formal|격식을 갖춘|0|zxsm10
+base-informal|격식 없는|0|1300aie
+base-complex|복잡한|0|1xy71g5
+base-head|본부장|0|ykuj6f
+base-designer|디자이너|0|1qpxbnr
+base-client|고객|0|1c8zxb4
+base-contact|연락|0|11r72yj
+base-current|현재의|0|12lekwv
+base-junior|하급의|0|kskx0k
+base-power|권력|0|1r0lk75
+base-database|데이터베이스|0|xpml81
+base-tap|톡 누르다|0|whsads
+base-secure|안전한|0|1vyaa2b
+base-fist|주먹|0|1p7nzxa
+base-infection|감염|0|1wz1dco
+base-mark|자국|0|qgjhcd
+base-lawn|잔디밭|0|227b9y
+base-democracy|민주주의|0|r7k85j
+base-navy|해군|0|1daxi0j
+base-robbery|강도 사건|0|1b7kgtp
+base-robber|강도|0|b1qt50
+base-stamp|도장을 찍다|0|1i1bmk
+base-relation|관계|0|fkah7w
+base-adulthood|성인기|0|1gdvk70
+base-ungrateful|감사할 줄 모르는|0|1y96guq
+base-devote|바치다|0|icmzon
+base-panel|조작판|0|kyo6so
+base-visibility|공개 범위|0|1yx0non
+base-prompt|지시문|0|3sf6lr
+base-protected|보호된|0|htzaoy
+base-bore|지루한 사람|0|oyswak
+base-trainee|연수생|0|cb0okt
+base-unreliable|믿을 수 없는|0|1dnwr7m
+base-riverbank|강둑|0|15go3rb
+base-boulder|큰 바위|0|yjxtj4
+base-lean|기대다|0|dpovtp
+base-swarm|무리|0|11q0agr
+base-kicker|공을 차는 선수|0|1jnvwyq
+base-squad|선수단|0|1o71vc
+base-counterclockwise|시계 반대 방향으로|0|184o0ho
+base-declaration|신고|0|1l68aks

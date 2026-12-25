@@ -99,8 +99,13 @@ export async function compile(entry,stem,scope,plugins=[],extra={}){
  return parts
 }
 
-export async function studyArchive(scope,identity){
+export async function studyArchive(scope,identity,prepareAudio){
  const data=await collectStudy(scope)
+ const audio=prepareAudio?await prepareAudio(data.material):undefined
+ if(audio){
+  data.material.audio=audio.info
+  data.audit.materialHash=hash(JSON.stringify(data.material))
+ }
  await restoreStudy(data)
  const parts=await compile('src/main.tsx','study',scope,[isolated(data.replacements)])
  parts['material.json']=strToU8(JSON.stringify(data.material))
@@ -108,5 +113,5 @@ export async function studyArchive(scope,identity){
  const files=Object.fromEntries(Object.entries(parts).map(([name,bytes])=>[name,{size:bytes.length,hash:hash(bytes)}]))
  const archive=zipSync(parts,{level:8,mtime:new Date(2024,0,1)})
  if(archive.length>=24*1024*1024)throw Error('저장 한도 확인 필요')
- return {archive,files,audit:data.audit}
+ return {archive,files,audit:data.audit,audio}
 }

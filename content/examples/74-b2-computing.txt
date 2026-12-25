@@ -1,0 +1,89 @@
+instance|The program creates a new instance of the class.|프로그램은 해당 클래스의 새 인스턴스를 만들어요.|클래스를 바탕으로 실제로 만들어진 객체 하나를 가리켜요.
+module metadata|This module reads the metadata of each image.|이 모듈은 이미지마다 메타데이터를 읽어 와요.
+compiler runtime|The compiler caught an error that might have appeared at runtime.|컴파일러가 실행 중에 나타날 수 있었던 오류를 발견했어요.
+debugger|I paused the program in the debugger.|디버거에서 프로그램 실행을 일시 정지했어요.
+debug|Can you help me debug this part of the program?|프로그램의 이 부분에서 오류를 찾아 고치는 걸 도와줄 수 있나요?
+query index|Adding an index made the database query faster.|색인을 추가하니 데이터베이스 질의가 빨라졌어요.
+schema|The database schema defines the tables and their relationships.|데이터베이스 스키마는 테이블과 그 관계를 정의해요.
+cluster node|One node in the cluster went offline.|클러스터를 구성하는 노드 하나의 연결이 끊겼어요.|여러 컴퓨터를 묶어 함께 작동하도록 한 집합도 cluster라고 불러요.
+segment interval:intervals|We measured travel times for each segment at regular intervals.|일정한 간격으로 구간별 이동 시간을 측정했어요.
+buffer|The buffer holds data until the printer is ready.|버퍼는 프린터가 준비될 때까지 데이터를 잠시 보관해요.|처리 속도 차이를 흡수하는 임시 저장 공간이에요.
+sequence execution|The diagram shows the sequence of steps during execution.|도표에 실행 단계의 순서가 나와 있어요.
+pipeline validation|Data validation is the first step in our pipeline.|우리 처리 과정의 첫 단계는 데이터 유효성 검사예요.
+default|English is the default for new accounts.|신규 계정의 기본 설정은 영어예요.
+deployment rollback|A failed deployment led to a rollback.|배포에 실패해서 이전 상태로 복구했어요.
+migration roadmap|The roadmap sets out a plan for the data migration.|단계별 계획표에 데이터 이전 계획이 나와 있어요.
+regression|The test caught a regression in the search feature.|테스트를 통해 검색 기능에 예전에 고친 문제가 다시 나타난 걸 알아냈어요.
+accelerate|The new equipment should accelerate the process.|새 장비로 처리 속도가 빨라질 거예요.
+append|Please append a short summary to the file.|파일 끝에 짧은 요약을 덧붙여 주세요.
+calibrate|We use a standard weight to calibrate the scale.|표준 분동을 이용해 저울을 보정해요.
+compute|This formula lets us compute the average speed.|이 공식을 이용하면 평균 속도를 계산할 수 있어요.
+differentiate|How does the app differentiate between the two voices?|앱은 두 목소리를 어떻게 구별하나요?
+digitize reconstruct|We hope to digitize the old photographs and reconstruct the missing parts.|옛 사진을 디지털화하고 빠진 부분을 복원하려고 해요.
+embed|Can I embed a video in the page?|페이지에 동영상을 삽입할 수 있나요?
+emulate|The software can emulate an old game console.|이 소프트웨어는 옛 게임기의 동작을 모방할 수 있어요.
+enhance outperform|We need to enhance performance to outperform the previous model.|이전 모델을 능가하려면 성능을 높여야 해요.
+iterate|The program will iterate over the rows in the table.|프로그램이 표의 행을 하나씩 돌며 같은 작업을 반복해요.
+localize|We hired translators to localize the app for the Korean market.|한국 시장에 맞게 앱을 현지화하려고 번역가를 고용했어요.
+overload|Too many requests at once can overload the server.|요청이 한꺼번에 너무 많이 들어오면 서버에 과부하가 걸릴 수 있어요.
+reconcile|We need to reconcile the differences between the two reports.|두 보고서 사이의 차이를 조정해야 해요.
+refine continuous|Continuous feedback helps us refine the design.|지속적인 피드백 덕분에 디자인을 개선할 수 있어요.
+reinforce|We used steel bars to reinforce the frame.|틀을 보강하려고 강철 막대를 썼어요.
+replicate|This tool can replicate a database on another server.|이 도구는 데이터베이스를 다른 서버에 복제할 수 있어요.
+reproduce abnormal|We couldn't reproduce the abnormal behavior in the lab.|실험실에서는 비정상적인 작동을 재현할 수 없었어요.
+restrict|We restrict access to the archive to registered users.|자료실 이용은 등록된 사용자로 제한해요.
+revert|Can I revert to the previous version?|이전 버전으로 돌아갈 수 있나요?
+standardize|We decided to standardize the format of our reports.|보고서 형식을 표준화하기로 했어요.
+suspend|We had to suspend the service during repairs.|수리하는 동안 서비스를 중단해야 했어요.
+trace|Can you trace the error back to its source?|오류가 어디에서 시작됐는지 추적할 수 있나요?
+trigger immediate|A sudden drop in temperature can trigger an immediate response.|기온이 갑자기 떨어지면 즉각적인 반응이 나타날 수 있어요.
+visualize numerical|A chart helps us visualize numerical data.|도표를 쓰면 수치 자료를 시각화하기 쉬워요.
+adaptive|The adaptive system adjusts the lesson to each student's needs.|적응형 시스템은 각 학생의 필요에 맞춰 수업을 조정해요.
+asynchronous|An asynchronous course lets students study at different times.|비동기식 수업에서는 학생들이 서로 다른 시간에 공부할 수 있어요.
+binary|What does the number ten look like in binary notation?|십이라는 수를 이진법으로 나타내면 어떻게 되나요?
+biometric|The phone offers several biometric login options.|이 휴대폰은 여러 가지 생체 인식 로그인 방식을 제공해요.
+comparable|The results of the two tests are comparable.|두 시험의 결과는 서로 비교할 만해요.
+cutting-edge high-resolution|The lab uses a cutting-edge camera to capture high-resolution images.|연구실에서는 최첨단 카메라로 고해상도 이미지를 촬영해요.
+dynamic miniature|A miniature stage brings the story to life with dynamic lighting.|작은 모형 무대의 역동적인 조명 덕분에 이야기가 생생해져요.
+embedded|An embedded sensor measures the temperature.|내장된 감지기가 온도를 측정해요.
+encrypted|I received an encrypted message.|암호화된 메시지를 받았어요.
+experimental frequent|The experimental version requires frequent updates.|실험용 버전은 자주 업데이트해야 해요.
+generic|The app displayed a generic error message.|앱에 일반적인 오류 메시지가 떴어요.
+graphical|The program has a graphical user interface.|이 프로그램에는 그래픽 사용자 인터페이스가 있어요.
+high-definition|Can this screen display high-definition video?|이 화면으로 고화질 동영상을 볼 수 있나요?
+identical|The two devices look identical.|두 기기는 똑같아 보여요.
+incompatible|These cables are incompatible with my laptop.|이 케이블들은 제 노트북과 호환되지 않아요.
+indirect|We found indirect evidence of a problem.|문제가 있다는 간접적인 증거를 찾았어요.
+infinite|The program got stuck in an infinite loop.|프로그램이 무한 반복에 빠졌어요.
+integrated multimedia|The classroom has an integrated multimedia system.|교실에 통합 멀티미디어 시스템이 갖춰져 있어요.
+magnetic|The door has a magnetic lock.|문에는 자석식 잠금장치가 달려 있어요.
+multilingual|We offer multilingual support by phone.|저희는 전화로 여러 언어를 지원해요.
+open-source|Our team uses open-source software.|우리 팀은 오픈 소스 소프트웨어를 사용해요.
+optical programmable|This programmable camera has an optical zoom lens.|프로그램으로 제어할 수 있는 이 카메라에는 광학 줌 렌즈가 달려 있어요.
+optimal|What are the optimal settings for recording speech?|말소리를 녹음할 때 가장 좋은 설정은 무엇인가요?
+partial|We recovered a partial copy of the file.|파일의 일부를 복구했어요.
+periodic unstable|Periodic checks revealed that the connection was unstable.|주기적으로 점검해 보니 연결이 불안정했어요.
+predictable|The results followed a predictable pattern.|결과는 예측할 수 있는 양상을 보였어요.
+primary read-only|The primary data file is read-only.|기본 데이터 파일은 읽기 전용이에요.
+resistant|The screen is resistant to scratches.|이 화면에는 흠집이 잘 나지 않아요.
+sequential|Each ticket has a sequential number.|표마다 순서대로 번호가 붙어 있어요.
+static visually|A static image can still be visually striking.|정지 이미지도 시각적으로 강렬한 인상을 줄 수 있어요.
+statistical|The report includes a statistical analysis of bus delays.|보고서에는 버스 지연에 관한 통계 분석이 실려 있어요.
+statistically|Was the difference statistically significant?|그 차이는 통계적으로 유의미했나요?
+underlying|We still need to find the underlying cause of the delay.|지연의 근본 원인은 아직 찾아야 해요.
+unlimited|The plan includes unlimited storage.|이 요금제에는 무제한 저장 공간이 포함돼요.
+unwanted automatically|The app automatically filters out unwanted messages.|앱이 원치 않는 메시지를 자동으로 걸러 내요.
+vertical|A vertical line separates the two columns.|세로선 하나가 두 열을 나눠요.
+digitally|The artist drew the entire scene digitally.|작가가 장면 전체를 디지털 방식으로 그렸어요.
+electronically|We submitted the forms electronically.|우리는 서류를 전자 방식으로 제출했어요.
+manually individually|You can adjust the lights individually by turning each dial manually.|다이얼을 하나씩 손으로 돌려 조명을 개별적으로 조절할 수 있어요.
+accurately efficiently|The scanner reads labels accurately and efficiently.|이 스캐너는 라벨을 정확하고 효율적으로 읽어요.
+effectively independently|The students learned how to work independently and communicate effectively.|학생들은 독립적으로 일하고 효과적으로 소통하는 방법을 배웠어요.
+initially instantly|Initially, the screen would go dark almost instantly.|처음에는 화면이 거의 바로 꺼지곤 했어요.
+internally externally|We tested the product internally before sharing it externally.|우리는 제품을 외부에 공개하기 전에 내부에서 시험했어요.
+permanently temporarily|The exhibit closed temporarily in May and permanently in June.|전시는 5월에 잠시 문을 닫았다가 6월에 완전히 종료됐어요.
+randomly|The computer selects a name randomly.|컴퓨터가 이름 하나를 무작위로 선택해요.
+remotely securely|Our staff can work remotely and share documents securely.|우리 직원들은 원격으로 일하고 문서를 안전하게 공유할 수 있어요.
+simultaneously|Both cameras started recording simultaneously.|두 카메라가 동시에 녹화를 시작했어요.
+technically|The plan is technically possible but expensive.|그 계획은 기술적으로 가능하지만 비용이 많이 들어요.
+learned|He was a learned man who spoke six languages.|그는 6개 국어를 구사하는 학식이 깊은 사람이었어요.|‘학식이 깊은’이라는 형용사는 두 음절로 읽어요. learn의 과거형과 발음이 달라요.

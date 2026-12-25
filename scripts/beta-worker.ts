@@ -1,4 +1,5 @@
 import {permissionShape,releaseShape,sameRelease,type Channel,type Release} from '../src/beta/release'
+import {packTrack,tracksPerFile} from '../src/media/pack'
 
 type Environment={
  ASSETS:{fetch(request:Request):Promise<Response>}
@@ -87,7 +88,8 @@ async function serve(req:Request,env:Environment){
   if(res.status!==200)return deny(404)
   return req.method==='HEAD'?new Response(null,{headers:res.headers}):res
  }
- if(file!=='api/access'&&!/^api\/pack\/[0-9a-f]{64}$/.test(file))return deny(404)
+ const audio=/^api\/audio\/([0-9a-f]{64})\/(0|[1-9][0-9]{0,5})$/.exec(file)
+ if(!audio&&file!=='api/access'&&!/^api\/pack\/[0-9a-f]{64}$/.test(file))return deny(404)
  const auth=req.headers.get('Authorization')
  if(!auth||auth.length>8192||!/^Bearer [A-Za-z0-9_.-]+$/.test(auth))return deny(401)
  const response=await post(env,'/rest/v1/rpc/dayling_access',{target:env.CHANNEL},auth)
@@ -97,8 +99,16 @@ async function serve(req:Request,env:Environment){
  if(!permissionShape(data,env.CHANNEL))return deny(503)
  if(file==='api/access')return json(data)
  const release=data.release
- if(!release||file!=='api/pack/'+release.id)return deny(403)
+ if(!release||(audio?audio[1]!==release.id:file!=='api/pack/'+release.id))return deny(403)
  if(!env.RELEASES.some(r=>releaseShape(r)&&sameRelease(r,release)))return deny(503)
+ if(audio){
+  const index=Number(audio[2])
+  const group=await asset(env,'restricted/'+release.id+'/'+Math.floor(index/tracksPerFile)+'.bin')
+  if(group.status!==200)return deny(404)
+  const clip=packTrack(await group.arrayBuffer(),index%tracksPerFile)
+  if(!clip)return deny(404)
+  return new Response(req.method==='HEAD'?null:clip,{headers:{'Content-Type':'audio/mpeg','Content-Length':String(clip.byteLength)}})
+ }
  const pack=await asset(env,'restricted/'+release.id+'.zip')
  if(pack.status!==200)return deny(503)
  return new Response(req.method==='HEAD'?null:pack.body,{headers:{'Content-Type':'application/octet-stream'}})

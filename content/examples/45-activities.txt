@@ -1,5 +1,5 @@
 membership|Does the gym offer a monthly membership?|이 헬스장에는 한 달 회원권도 있나요?|membership은 단체에 속할 자격이나 그 자격을 주는 회원권을 가리켜요.|renew a membership · 회원 자격을 갱신하다
-champion tournament|The defending champion lost in the first round of the tournament.|지난 대회 우승자가 이번 토너먼트 첫 경기에서 졌어요.|defending champion은 지난번 우승을 지키러 나온 선수나 팀이에요.
+champion tournament|The defending champion lost in the first round of the tournament.|지난 대회 우승자가 이번 대회 1회전에서 졌어요.|defending champion은 지난 대회에서 우승해 이번에도 우승에 도전하는 선수나 팀이에요.
 championship|Our town is hosting the national swimming championship this year.|올해 전국 수영 선수권 대회는 우리 동네에서 열려요.
 league|Six local clubs formed a soccer league.|지역 구단 여섯 곳이 축구 연맹을 만들었어요.
 referee|The referee blew the whistle to stop the game.|심판이 호루라기를 불어 경기를 중단시켰어요.
@@ -30,7 +30,7 @@ fiction|My sister writes short fiction for a magazine.|언니는 잡지에 실�
 fantasy|As a child, I had a fantasy about living on the moon.|어릴 때 저는 달에서 사는 상상을 하곤 했어요.
 mystery|The identity of the artist is still a mystery.|이 작품을 만든 사람이 누구인지는 아직도 수수께끼예요.
 poetry literature|We read a lot of poetry in our literature class.|문학 시간에 시를 많이 읽었어요.|poetry는 시라는 갈래를 가리켜요. 시 한 편은 a poem이라고 해요.
-chapter|Let's read one more chapter before bed.|자기 전에 한 장만 더 읽자.|책의 큰 단락을 뜻해요. 한 쪽은 a page예요.
+chapter|Let's read one more chapter before bed.|자기 전에 한 장만 더 읽자.|책의 큰 단락을 뜻해요. 책의 한 페이지는 a page예요.
 theme|Friendship is a central theme of the novel.|우정은 이 소설의 주요 주제 중 하나예요.
 ending sequel|The ending leaves room for a sequel.|결말을 보면 속편이 나올 여지가 있어요.
 sculpture admire|We stopped to admire a sculpture made of ice.|우리는 얼음으로 만든 조각품을 감상하려고 걸음을 멈췄어요.

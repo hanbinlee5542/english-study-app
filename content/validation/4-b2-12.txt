@@ -1,0 +1,239 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@4
+base-picture|상상하다|0|13dh83l
+base-sit|놓여 있다|0|a9rpm7
+base-pass|고개|0|1s7h9c6
+base-nutrition|영양|0|kb4f2d
+base-utensil|조리 도구|0|cbeam5
+base-rinse|헹구다|0|zvowcs
+base-digest|소화하다|0|1rvlex1
+base-tag|태그하다|0|amun7s
+base-original|원본|0|bsfiim
+base-bid|입찰|0|1frtd59
+base-auction|경매|0|8b9btq
+base-approach|접근 방식|0|1arpi4w
+base-toll|통행료|0|2iym2t
+base-commuter|통근자|0|5czrzb
+base-amenity|편의 시설|0|u52820
+base-overlook|내려다보다|0|3ilyyw
+base-adjust|적응하다|0|1oqz28q
+base-adjust|조정하다|0|5fh831
+base-reschedule|일정을 변경하다|0|1dfdvwt
+base-performance|성능|0|1hibqke
+base-instrument|기구|0|onjjtw
+base-amateur|아마추어|0|doj4rn
+base-enthusiasm|열정|0|e3e2ui
+base-endurance|지구력|0|m13dm1
+base-stamina|체력|0|1m219q5
+base-subtitle|자막|0|18eu146
+base-compose|작곡하다|0|3nt4pr
+base-appreciate|감상하다|0|1iloafb
+base-exhibit|전시하다|0|1edk8fq
+base-artistic|예술적인|0|m72nk9
+base-impressive|인상적인|0|1w4m2kk
+base-class|계층|0|1lzg66
+base-question|질문하다|0|1dn57by
+base-term|항|0|1501aap
+base-rule|판결하다|0|qnbyfz
+base-quarter|분기|0|10ber6a
+base-pupil|동공|0|pcbo7z
+base-progress|진행되다|0|hqboz7
+base-failure|장애|0|p5p3i5
+base-recognize|인정하다|0|1i9saj1
+base-assessment|평가|0|rgfcby
+base-criterion|기준|0|69b972
+base-objective|목표|0|2rvckv
+base-interpretation|해석|0|1ykysh1
+base-assumption|가정|0|6kxx8
+base-faculty|교수진|0|1rvyegh
+base-workshop|실습 강좌|0|1avofm5
+base-institution|기관|0|12q38p2
+base-thesis|학위 논문|0|1vijz3f
+base-survey|조사|0|1s8c5bv
+base-comparison|비교|0|1dll2aw
+base-statistics|통계학|0|1vx8py5
+base-probability|확률|0|1g0a7v1
+base-literacy|문해력|0|1nkklvs
+base-comprehension|이해|0|ang3ny
+base-fluency|유창함|0|4jrqpq
+base-revision|수정|0|bckm0z
+base-analyze|분석하다|0|hjphq9
+base-interpret|해석하다|0|128r0jj
+base-clarify|명확히 하다|0|1hg50x2
+base-emphasize|강조하다|0|1wjfog4
+base-reflect|반영하다|0|1mhqlgl
+base-convey|전달하다|0|v8y9l
+base-relevant|관련된|0|13qu4wi
+base-precise|정밀한|0|1t1mz4d
+base-appropriate|적절한|0|1dqdh3j
+base-essential|필수적인|0|1kge7e9
+base-specific|구체적인|0|1jywqv
+base-trade|기능직|0|3krjpj
+base-concern|관심사|0|brjr3l
+base-impact|충격|0|204tcy
+base-impact|영향을 미치다|0|1x9lxu8
+base-interest|이해관계|0|fodpny
+base-control|통제권|0|5nrrbd
+base-increase|증가|0|1fx41r4
+base-employment|고용|0|m3povf
+base-unemployment|실업|0|1gx8a8n
+base-recruitment|채용|0|pz5a1n
+base-resignation|사직|0|1pss0zs
+base-internship|인턴 근무|0|1tame7k
+base-leadership|지도력|0|1kosmvz
+base-productivity|생산성|0|1yp1jzl
+base-efficiency|효율성|0|15irzzv
+base-collaboration|협업|0|4vph8f
+base-partnership|동업 관계|0|1vcfvka
+base-approval|승인|0|17a9aki
+base-permission|허가|0|lvelfn
+base-expectation|기대|0|ies4n2
+base-contribution|기여|0|yovz24
+base-implementation|실행|0|1pyhahc
+base-revenue|매출|0|udfhvo
+base-commission|수수료|0|1yscf2c
+base-mortgage|주택 담보 대출|0|114uyjl
+base-debit|계좌 인출|0|j4fiui
+base-firm|회사|0|1ntz76a
+base-firm|단호한|0|1nsudez
+base-economics|경제학|0|1wra4m
+base-marketing|마케팅|0|1599s97
+base-resign|사직하다|0|4ahqon
+base-assist|돕다|0|1e2fbp9
+base-maintain|유지하다|0|ufx24r
+base-expand|확장하다|0|nsgik5
+base-obtain|얻다|0|1iapm6l
+base-allocate|할당하다|0|tct8xf
+base-ensure|보장하다|0|1491juv
+base-qualified|자격이 있는|0|1iyr6hg
+base-sufficient|충분한|0|nr5ai
+base-confidential|기밀의|0|1pcyyq1
+base-valuable|가치 있는|0|1slp9ve
+base-potential|잠재적인|0|i6i0qc
+base-overall|전반적인|0|ugezxg
+base-input|투입|0|4px0xt
+base-notification|알림|0|16wpqk5
+base-transmission|전송|0|x78i7
+base-automate|자동화하다|0|165m7gj
+base-subscribe|구독하다|0|1mmx2ho
+base-interact|상호작용하다|0|1y2998u
+base-interactive|상호작용하는|0|uo4hr4
+base-innovative|혁신적인|0|1atrsnd
+base-diagnose|진단하다|0|7ambqv
+base-discomfort|불편함|0|t6z41j
+base-posture|자세|0|1wcerkn
+base-exhaustion|탈진|0|19hl8vf
+base-fatigue|피로|0|14jgmel
+base-disorder|장애|0|c5o1zh
+base-depression|우울증|0|ra528t
+base-anxiety|불안|0|1e3blxt
+base-relief|구호|0|1nfqaxh
+base-bacterium|세균|0|iljwes
+base-poison|독|0|1v9p8v8
+base-inject|주사하다|0|1jstz13
+base-infect|감염시키다|0|gh7zfp
+base-fatal|치명적인|0|6xe5dx
+base-elderly|연세가 든|0|1ryj7bb
+base-insufficient|부족한|0|1ygvuw6
+base-beneficial|유익한|0|678mju
+base-frustration|좌절감|0|mjpqxb
+base-gratitude|감사|0|t9ggtp
+base-sympathy|동정|0|1ce28u
+base-loyalty|충성심|0|gdx106
+base-generosity|관대함|0|10m6hbm
+base-curiosity|호기심|0|krj5cv
+base-determination|결심|0|zclnhs
+base-optimism|낙관주의|0|exzyp2
+base-pessimism|비관주의|0|d97mbx
+base-intention|의도|0|1vpb5s3
+base-awareness|인식|0|igdnjr
+base-frustrate|좌절시키다|0|in0h2
+base-accuse|비난하다|0|1pziwsm
+base-threaten|위협하다|0|xhph30
+base-overcome|극복하다|0|10id3zc
+base-hesitate|망설이다|0|v470u0
+base-admit|인정하다|0|n3xnah
+base-confess|고백하다|0|1tlvtxj
+base-deny|부인하다|0|1mhzh85
+base-assure|확언하다|0|14gqqu
+base-motivate|동기를 부여하다|0|6qsvfa
+base-appeal|매력|0|aduriw
+base-sigh|한숨 쉬다|0|k5oj7e
+base-frustrated|좌절한|0|1suyihh
+base-furious|몹시 화난|0|1q247yn
+base-satisfied|만족한|0|yalws6
+base-enthusiastic|열정적인|0|1xuhwx6
+base-modest|겸손한|0|abw7up
+base-awkward|어색한|0|1pibdsx
+base-confusing|혼란을 주는|0|z8grmt
+base-against|대조하여|0|fxag09
+base-blow|타격|0|kekugu
+base-trial|시험|0|1sutflv
+base-blunt|직설적인|0|14kpaa1
+base-inconsiderate|배려가 없는|0|1ufxke5
+base-humility|겸손|0|fjbnod
+base-integrity|진실성|0|c1dg4r
+base-invaluable|매우 귀중한|0|6x78p2
+base-incur|비용을 부담하게 되다|0|1xseg41
+base-preparedness|대비 태세|0|luehtn
+base-biodiversity|생물 다양성|0|1fltaek
+base-intervene|개입하다|0|obeugd
+base-spark|촉발하다|0|rzjxte
+base-testimonial|사용 후기|0|6vp3cl
+base-waiver|권리 포기|0|wkmhju
+base-redemption|교환|0|15beg4u
+base-appraiser|감정인|0|1uu0miu
+base-inflation|물가 상승|0|ff2ovs
+base-fluctuation|변동|0|15jy4py
+base-valuation|가치 평가|0|itjse8
+base-allocation|할당|0|okfia5
+base-deficit|적자|0|1nmk1oc
+base-fulfillment|주문 이행|0|1y5epad
+base-traceability|이력 추적 가능성|0|iag6o5
+base-versatile|다용도의|0|10iba7x
+base-lavish|호화로운|0|1usptkk
+base-refined|세련된|0|1x68avv
+base-conspicuous|눈에 띄는|0|clr3x0
+base-bespoke|주문 제작한|0|8xijsh
+base-ethical|윤리적인|0|4q0x8g
+base-unsolicited|요청하지 않은|0|9d0tiz
+base-appraise|가치를 매기다|0|1b90kf3
+base-authenticate|진품임을 확인하다|0|ns4i9x
+base-procure|조달하다|0|yf9c9a
+base-indicator|지표|0|1q9uqcn
+base-maintainer|유지 관리 담당자|0|1k8m2eh
+base-operator|조작원|0|17xezhs
+base-boolean|불리언|0|1ffwja9
+base-segment|구간|0|j11895
+base-buffer|완충 장치|0|7fr44n
+base-sequence|순서|0|18g1du2
+base-interval|간격|0|16h0c22
+base-execution|실행|0|76pehe
+base-deployment|배포|0|1siizid
+base-rollback|이전 상태로 복구|0|1awapel
+base-artifact|결과물|0|9vltpt
+base-accelerate|가속하다|0|tl6tr3
+base-append|덧붙이다|0|1u6o7wm
+base-embed|삽입하다|0|1c7po10
+base-reinforce|강화하다|0|1qo3gut
+base-restrict|제한하다|0|tisamd
+base-standardize|표준화하다|0|1l5bgy1
+base-trigger|촉발하다|0|1wtsbd5
+base-asynchronous|비동기식의|0|1980zfv
+base-comparable|비교할 만한|0|maagv6
+base-embedded|내장된|0|x1q213
+base-graphical|그래픽의|0|1wgkyd4
+base-immediate|즉각적인|0|1czh2j7
+base-infinite|무한한|0|99yk7h
+base-integrated|통합된|0|15btn3k
+base-magnetic|자성의|0|mecetk
+base-multimedia|멀티미디어의|0|v9153
+base-partial|부분적인|0|1ij1yl2
+base-predictable|예측할 수 있는|0|zu2dt9
+base-sequential|순차적인|0|144rwc6
+base-static|정적인|0|1a0770q
+base-underlying|근본적인|0|1gxo4rk
+base-unlimited|무제한의|0|1x6hsxy
+base-manually|수동으로|0|k478ay
+base-individually|개별적으로|0|egbnuj
+base-visually|시각적으로|0|1ud9oy1

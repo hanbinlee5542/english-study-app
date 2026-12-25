@@ -86,11 +86,12 @@ function catalog(bank:Item[]){
  return out
 }
 
-export function chooseForTest(bank:Item[],grade:number,used:Set<string>){
+export function chooseForTest(bank:Item[],grade:number,used:Set<string>,limit=6){
  const {groups}=catalog(bank)
  for(let d=0;d<=6;d++){
   for(const g of d?[grade-d,grade+d]:[grade]){
-   for(const item of sample(groups.get('T'+g)??[]))if(!used.has(item.id))return item
+   if(g<0||g>limit)continue
+   for(const item of sample(groups.get('T'+g)??[]))if(!used.has(item.id)&&canStudy(item,'verified'))return item
   }
  }
 }

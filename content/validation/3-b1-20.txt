@@ -1,0 +1,162 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-have|경험이 있다|0|o7rl2j
+base-take|감수하다|0|1juhcsb
+base-take|사용하다|0|j2i0lm
+base-run|실행하다|0|w9nehn
+base-order|명령하다|0|i4nnqq
+base-clear|선명한|0|1m5c8n6
+base-feed|게시물 목록|0|xs8p98
+base-tofu|두부|0|5xpefg
+base-protein|단백질|0|wt5nim
+base-fiber|섬유질|0|1d7bxhp
+base-calorie|열량|0|8v76bl
+base-appetite|식욕|0|jrde3y
+base-oat|귀리|0|jbahai
+base-barley|보리|0|xthvcg
+base-biscuit|비스킷|0|1t3xl75
+base-spread|펴 바르다|0|1rygzxa
+base-plain|평야|0|f0vptg
+base-tie|동점을 만들다|0|ju2zx0
+base-credit|학점|0|4zdzcz
+base-advertising|광고 활동|0|10mxbxg
+base-cashback|현금 환급|0|1ed6198
+base-option|선택권|0|s9rlyl
+base-chain|사슬|0|he6s8h
+base-advertise|광고하다|0|xpxlxi
+base-promote|홍보하다|0|31kccq
+base-reserve|예약하다|0|1o2e9z2
+base-reasonable|합리적인|0|1id19eg
+base-fashionable|유행하는|0|10k0rvk
+base-seat|앉히다|0|ytrm7o
+base-farm|농사를 짓다|0|oozwdl
+base-sign|표지|0|1xcqr5e
+base-drive|저장 장치|0|1q4424f
+base-gas|도시가스|0|9qwh1c
+base-experience|경력|0|1oqdsjo
+base-lead|초래하다|0|101lu7k
+base-public|공적인|0|1gck61z
+base-public|공개된|0|c8yz8s
+base-public|대중의|0|17sogcv
+base-round|반올림하다|0|mlc3co
+base-round|한 차례|0|1i3ldir
+base-shuttle|셔틀|0|1lbnvuv
+base-resort|휴양지|0|szwczo
+base-spa|온천|0|geoc5j
+base-insurance|보험|0|1j9f3y9
+base-acquaintance|아는 사람|0|srujbm
+base-equipment|장비|0|mb2qy2
+base-extend|연장하다|0|qmubk2
+base-domestic|국내의|0|wkyts1
+base-actual|실제의|0|1qq4eo0
+base-uncomfortable|불편한|0|1titm9
+base-landscape|풍경|0|wa0cfe
+base-upgrade|등급을 올리다|0|5h7e6c
+base-settle|정착하다|0|1syu3bs
+base-race|인종|0|1n9exvf
+base-club|동호회|0|17wd2to
+base-character|문자|0|1fsy6j8
+base-collection|모금|0|1c1npu3
+base-active|적극적인|0|ksknme
+base-champion|챔피언|0|wirm20
+base-championship|선수권 대회|0|18jmdx4
+base-tournament|토너먼트|0|nz64mb
+base-opponent|상대|0|2axlnk
+base-victory|승리|0|szrx76
+base-defeat|패배|0|1kp2ax6
+base-strength|힘|0|14wey5j
+base-strategy|전략|0|j62xvt
+base-challenge|도전|0|o2ykz4
+base-balance|균형|0|107pwzu
+base-ballet|발레|0|wq0w4m
+base-marathon|마라톤|0|1ww2q7w
+base-plot|줄거리|0|188vx33
+base-fantasy|공상|0|1ta219c
+base-chapter|장|0|1aibxc2
+base-ending|결말|0|11dznp5
+base-sequel|속편|0|2px61j
+base-gathering|모임|0|1jc0xug
+base-attract|끌어들이다|0|15f9wdj
+base-decorate|장식하다|0|8t5nar
+base-publish|출판하다|0|1r6wc7c
+base-illustrate|설명하다|0|8g3wib
+base-sentence|형벌|0|phnr3d
+base-rule|다스리다|0|1gctwk4
+base-speech|말|0|sz5k3p
+base-assignment|과제|0|xnhyp5
+base-essay|에세이|0|1hrjkov
+base-certificate|증명서|0|837loe
+base-admission|입학|0|1et21k4
+base-achievement|성취|0|1bh9tex
+base-success|성공|0|1818hp
+base-effort|노력|0|17rop1j
+base-attention|주의|0|zeja1v
+base-concentration|집중|0|t9h4l0
+base-attitude|태도|0|1v4zio4
+base-intelligence|지능|0|sgf950
+base-detail|세부 정보|0|e4s8en
+base-summary|요약|0|1ff2iop
+base-argumentation|논증|0|zx6v1h
+base-reference|참고 자료|0|gfx8q8
+base-concept|개념|0|1su2wyj
+base-expression|표정|0|1gaz2cz
+base-verb|동사|0|1623hut
+base-noun|명사|0|i2t9m1
+base-comma|쉼표|0|1ghfwio
+base-formula|공식|0|l46ron
+base-angle|각도|0|1e235cj
+base-triangle|삼각형|0|crpk5g
+base-rectangle|직사각형|0|df7ibu
+base-scale|척도|0|dqzys6
+base-scale|비늘|0|62n845
+base-apply|적용하다|0|1el0qg0
+base-achieve|성취하다|0|y5f8wy
+base-manage|해내다|0|e9t9gp
+base-organize|정리하다|0|14p6jp4
+base-prove|증명하다|0|11p0kkg
+base-disagree|동의하지 않다|0|bxva59
+base-identify|확인하다|0|r96vk
+base-recognize|알아보다|0|qpb653
+base-develop|발전시키다|0|1qthfrr
+base-consider|고려하다|0|1rczu4q
+base-calculate|계산하다|0|1g6biud
+base-intelligent|지적인|0|1c5nfso
+base-scientific|과학적인|0|ezt6vi
+base-curious|호기심 많은|0|7llh8f
+base-independent|독립적인|0|uhprmz
+base-confident|자신 있는|0|sdf5qh
+base-teamwork|협업|0|1ym19kb
+base-loss|패배|0|1reg8km
+base-loss|상실|0|11hsspw
+base-branch|지점|0|1ha2nr
+base-consultant|상담가|0|fkaxo3
+base-editor|편집자|0|75dxjd
+base-candidate|후보자|0|7iojqi
+base-applicant|지원자|0|xk07rg
+base-duty|의무|0|iawsvp
+base-overtime|초과 근무|0|isacb6
+base-arrangement|합의|0|1eotff3
+base-arrangement|배열|0|192gz2l
+base-agenda|의제|0|dw26u8
+base-decision|결정|0|1afaptd
+base-issue|쟁점|0|15p9nto
+base-priority|우선순위|0|1atj38b
+base-pressure|압력|0|1fqh2ve
+base-effect|효과|0|wxqg6z
+base-impact|영향|0|1igltm8
+base-advantage|이점|0|12ng0k6
+base-management|경영|0|1586eqf
+base-communication|의사소통|0|1sxmeva
+base-wealth|부|0|12yu79u
+base-benefit|도움이 되다|0|412tyn
+base-raise|올리다|0|85b2mm
+base-decrease|감소하다|0|1fzh39a
+base-depend|의존하다|0|1ajuz2w
+base-invest|투자하다|0|hf7am7
+base-quit|그만두다|0|zxbcbx
+base-recent|최근의|0|1yu9btn
+base-senior|연장자의|0|1jeh72b
+base-permanent|영구적인|0|3j1aex
+base-permission|권한|0|bd0zbf
+base-campaign|캠페인|0|46n5w3
+base-campaign|선거 운동|0|eqyz2c

@@ -81,6 +81,7 @@ set sets setting
 meet meets met meeting
 run runs ran running
 pay pays paid paying
+repay repays repaid repaying
 sit sits sat sitting
 speak speaks spoke spoken speaking
 lie:눕다 lies lay lain lying

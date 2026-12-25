@@ -218,7 +218,7 @@ base-joyful|기쁨에 찬|0|r84by7
 base-gloomy|우울한|0|12xwvyx
 base-gloomy|어둑한|0|nelih6
 base-thrilled|아주 신이 난|0|ir88sd
-base-insecure|자신이 없는|0|onsfam
+base-insecure|자신이 없는|0|ecvc71
 base-courageous|용기 있는|0|19ro73p
 base-impolite|예의 없는|0|1im0r6a
 base-caring|자상한|0|1awjf7h
@@ -297,8 +297,8 @@ base-mac|마카로니|0|ccehg
 base-herbal|허브의|0|1pflalh
 base-frothy|거품이 이는|0|4d5x45
 base-sparkling|탄산이 든|0|1gxyw5p
-base-pickup|픽업|0|fokjgr
-base-pickup|수거|0|1jtymeg
+base-pickup|픽업|0|1k47mh
+base-pickup|수거|0|vqrdl2
 base-confirmation|확인|0|1ugkuzz
 base-confirmation|확인서|0|1ytf38t
 base-carry-on|기내 반입 수하물|0|1uacs3l

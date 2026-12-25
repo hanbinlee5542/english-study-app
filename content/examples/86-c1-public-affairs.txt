@@ -1,0 +1,120 @@
+displace:displaced|The floods displaced hundreds of families.|홍수로 수백 가구가 살던 곳을 떠나야 했어요.
+interfere|Please don't interfere in their affairs.|그들의 일에 간섭하지 마세요.
+empower:empowers|The rule empowers staff to approve refunds.|이 규정은 직원에게 환불을 승인할 권한을 줘요.
+mobilize:mobilized|The city mobilized volunteers after the storm.|폭풍이 지나간 뒤 시는 자원봉사자들을 동원했어요.
+restrain|A guard tried to restrain the man.|경비원이 그 남자를 제지하려고 했어요.
+preside|Who will preside over the meeting?|누가 회의를 주재할 건가요?
+impeach|The assembly voted to impeach the president.|의회가 대통령 탄핵안을 가결했어요.
+prevail:prevailed|The more cautious view prevailed.|더 신중한 의견이 우세했어요.
+denounce:denounced|Residents denounced the violence.|주민들은 폭력을 규탄했어요.
+dissolve|The members agreed to dissolve the association.|회원들은 협회를 해산하기로 합의했어요.
+reclaim|She fought to reclaim her land.|그녀는 땅을 되찾기 위해 싸웠어요.
+partisan|The debate became increasingly partisan.|토론은 점점 당파적으로 변했어요.
+bipartisan|The bill received bipartisan support.|그 법안은 초당적인 지지를 받았어요.
+unanimous|The decision was unanimous.|만장일치로 결정됐어요.
+secular|The school offers a secular education.|그 학교에서는 특정 종교에 얽매이지 않는 교육을 해요.
+sovereign|The island became a sovereign state.|그 섬은 주권 국가가 됐어요.
+radical|The group called for radical reform.|그 단체는 급진적인 개혁을 요구했어요.
+authoritarian|The novel depicts an authoritarian regime.|그 소설은 권위주의 정권을 그려요.
+systemic|The report identified systemic problems in education.|보고서는 교육 제도 전반의 문제를 짚었어요.
+equitable|We want a more equitable distribution of resources.|우리는 자원이 더 공평하게 분배되기를 원해요.
+privileged|He grew up in a privileged family.|그는 특권을 누리는 집안에서 자랐어요.
+underprivileged|The charity supports underprivileged children.|그 자선 단체는 혜택을 받지 못하는 아이들을 지원해요.
+disadvantaged|The fund helps students from disadvantaged backgrounds.|이 기금은 어려운 환경의 학생들을 도와요.
+dominant|The company became the dominant force in the industry.|그 회사는 업계를 지배하는 세력이 됐어요.
+sweeping|The proposal calls for sweeping changes.|그 제안은 전면적인 변화를 요구해요.
+symbolic|The gesture was largely symbolic.|그 행동은 대체로 상징적인 의미였어요.
+pivotal|She played a pivotal role in the negotiations.|그녀는 협상에서 핵심적인 역할을 했어요.
+oppressive|People protested against the oppressive regime.|사람들은 억압적인 정권에 항의했어요.
+ideological|They set aside their ideological differences.|그들은 이념 차이를 잠시 접어 뒀어요.
+parliamentary|The issue led to a parliamentary debate.|그 사안은 의회 토론으로 이어졌어요.
+filibuster|The filibuster delayed the vote.|의사진행 방해로 표결이 지연됐어요.
+austerity|The government announced a policy of austerity.|정부는 긴축 정책을 발표했어요.
+precedence|Safety takes precedence over speed.|속도보다 안전이 우선이에요.
+ethics|The course covers professional ethics.|이 강의에서는 직업윤리를 다뤄요.
+humanitarian|People remember her as a humanitarian.|사람들은 그녀를 인도주의자로 기억해요.
+reliance|We reduced our reliance on imported fuel.|수입 연료에 대한 의존도를 낮췄어요.
+burden|Rent became a financial burden.|임대료가 경제적 부담이 됐어요.
+intimidation|The witnesses reported acts of intimidation.|목격자들은 협박 행위를 신고했어요.
+escalation|Both sides wanted to avoid further escalation.|양측 모두 사태가 더 커지는 걸 피하고 싶었어요.
+facilitator|The facilitator invited everyone to share an idea.|진행자는 모두에게 아이디어를 하나씩 말해 달라고 했어요.
+liberation|The city celebrated the anniversary of its liberation.|그 도시는 해방 기념일을 축하했어요.
+sustainability|The debate focused on the sustainability of the program.|토론은 프로그램의 지속 가능성에 초점을 맞췄어요.
+complicity|He denied any complicity in the crime.|그는 범행에 공모한 사실이 없다고 했어요.
+adherence|The job requires strict adherence to safety rules.|이 일을 하려면 안전 수칙을 철저히 준수해야 해요.
+incident|Did you witness the incident?|그 사건을 목격하셨나요?
+suppression|The book describes the suppression of dissent.|책은 반대 의견에 대한 억압을 묘사해요.
+interruption|She spoke for an hour without interruption.|그녀는 한 시간 동안 중단 없이 말했어요.
+inconsistency|I noticed an inconsistency in the report.|보고서에서 앞뒤가 맞지 않는 부분을 발견했어요.
+inefficiency|The delay exposed the inefficiency of the system.|지연으로 시스템의 비효율이 드러났어요.
+faction|A small faction opposed the plan.|작은 파벌 하나가 그 계획에 반대했어요.
+affiliation|Please state your name and affiliation.|이름과 소속을 말씀해 주세요.
+regulatory|The deal needs regulatory approval.|이 거래에는 규제 기관의 승인이 필요해요.
+fiscal|The minister outlined the new fiscal policy.|장관은 새 재정 정책의 개요를 설명했어요.
+proper|Do you have the proper equipment?|적절한 장비를 갖추고 있나요?
+restrictive|The new rules are less restrictive.|새 규칙은 제약이 더 적어요.
+informed|We need the facts to make an informed decision.|충분한 정보를 바탕으로 결정하려면 사실을 알아야 해요.
+vocal|She was a vocal critic of the policy.|그녀는 그 정책을 비판하는 데 목소리를 높였어요.
+impending|They warned us of an impending storm.|그들은 폭풍이 임박했다고 경고했어요.
+adjacent|The library is adjacent to the park.|도서관은 공원에 인접해 있어요.
+politically|The issue is politically sensitive.|그 문제는 정치적으로 민감해요.
+legally|Is the agreement legally binding?|그 합의는 법적 구속력이 있나요?
+collectively|The workers decided to act collectively.|노동자들은 단체로 행동하기로 했어요.
+unanimously|The board voted unanimously to approve the plan.|이사회가 만장일치로 계획을 승인했어요.
+overwhelmingly|The response was overwhelmingly positive.|긍정적인 반응이 압도적으로 많았어요.
+allegedly|The official allegedly accepted gifts.|그 공무원은 선물을 받은 혐의가 있어요.|allegedly는 아직 입증되지 않은 주장임을 나타내요.
+disproportionately|The cuts affected small schools disproportionately.|감축의 여파가 소규모 학교에 유독 크게 미쳤어요.
+indirectly|The change affected us indirectly.|그 변화는 우리에게 간접적으로 영향을 줬어요.
+systematically|We reviewed the evidence systematically.|우리는 증거를 체계적으로 검토했어요.
+policing|Residents discussed local policing.|주민들은 지역 치안 활동을 논의했어요.
+proceedings|The legal proceedings lasted a year.|소송 절차가 1년 동안 이어졌어요.
+loophole|The new law closed a loophole.|새 법이 허점을 막았어요.
+registrar|I asked the registrar for a copy of my records.|등록 담당자에게 제 기록 사본을 요청했어요.
+caretaker|The caretaker unlocked the building.|관리인이 건물 문을 열었어요.
+viability|We questioned the financial viability of the plan.|그 계획이 재정적으로 실행 가능한지 의문을 제기했어요.
+arbitrator|Both sides accepted the arbitrator's decision.|양측 모두 중재인의 결정을 받아들였어요.
+coordinator|The coordinator arranged the meeting.|조정 담당자가 회의를 마련했어요.
+conditional|We received a conditional offer.|우리는 조건부 제안을 받았어요.
+soar:soared|Food prices soared last winter.|지난겨울 식료품 가격이 급등했어요.
+defy:defied|They defied the order to leave.|그들은 떠나라는 명령을 거부했어요.
+characterize|Long winters characterize the region.|긴 겨울이 그 지역의 특징이에요.
+abstain|Two members decided to abstain from the vote.|위원 두 명이 표결에서 기권하기로 했어요.
+plummet:plummeted|Sales plummeted in January.|1월에 매출이 급락했어요.
+narrowly|Our team narrowly won the match.|우리 팀은 간발의 차로 경기에서 이겼어요.
+largely|The plan remains largely unchanged.|계획은 대체로 그대로예요.
+ultimately|The choice is ultimately yours.|결국 선택은 여러분의 몫이에요.
+inevitably|Mistakes will inevitably occur.|실수는 불가피하게 생길 거예요.
+explicitly|The contract explicitly states the terms.|계약서에 조건이 명시되어 있어요.
+critically|The course teaches students to think critically.|이 강의는 학생들에게 비판적으로 생각하는 법을 가르쳐요.
+solely|The decision was based solely on cost.|오로지 비용만을 기준으로 결정했어요.
+specifically|What specifically concerns you?|구체적으로 어떤 점이 걱정되나요?
+subsequently|She studied law and subsequently became a judge.|그녀는 법을 공부했고 그 뒤에 판사가 됐어요.
+reportedly|The company is reportedly considering a merger.|전해지는 바로는 회사가 합병을 검토 중이래요.
+regardless|Everyone is welcome regardless of experience.|경험에 상관없이 누구나 환영해요.
+controversially|The committee controversially rejected the proposal.|위원회가 제안을 거절해 논란이 일었어요.
+apparently|Apparently, the store is closed today.|보아하니 오늘은 가게가 문을 닫은 것 같아요.
+formerly|This building was formerly a bank.|이 건물은 예전에 은행이었어요.
+increasingly|Housing is becoming increasingly expensive.|주거 비용이 갈수록 비싸지고 있어요.
+potentially|We identified a potentially serious problem.|심각해질 수도 있는 문제를 발견했어요.
+consistently|She consistently meets her deadlines.|그녀는 한결같이 기한을 지켜요.
+persistently|He persistently asked for a clear answer.|그는 끈질기게 명확한 답을 요구했어요.
+fundamentally|The two proposals are fundamentally different.|두 제안은 근본적으로 달라요.
+standstill|Traffic came to a standstill.|차량 통행이 완전히 멈췄어요.
+recount|The candidate requested a recount.|후보는 재검표를 요청했어요.
+threshold|The income threshold has changed.|소득 기준선이 달라졌어요.
+rationale|What is the rationale behind the decision?|그 결정의 근거가 뭔가요?
+halt:halted|Heavy rain halted construction.|폭우로 공사가 멈췄어요.
+revive|The new market may revive the neighborhood.|새 시장이 동네에 활기를 되살려 줄지도 몰라요.
+compel:compelled|The court compelled him to testify.|법원은 그에게 증언을 명령했어요.
+clash:clashed|The two groups clashed over funding.|두 단체는 자금 지원 문제로 충돌했어요.
+presume|I presume the meeting is still on.|회의가 예정대로 열릴 거라고 생각해요.
+attest|Several witnesses can attest to what happened.|여러 목격자가 무슨 일이 있었는지 증언할 수 있어요.
+legality|They questioned the legality of the search.|그들은 수색의 적법성에 의문을 제기했어요.
+openness|I appreciate her openness to criticism.|그녀가 비판을 열린 마음으로 받아들이는 점이 좋아요.
+instability|Political instability delayed the project.|정치적 불안정으로 사업이 지연됐어요.
+clarification|We asked for clarification of the new rules.|새 규칙에 대해 명확한 설명을 요청했어요.
+shortcoming|The main shortcoming of the plan is its cost.|그 계획의 가장 큰 단점은 비용이에요.
+mistrust|The secrecy created mistrust.|비밀주의가 불신을 낳았어요.
+reversal|The reversal of the decision surprised us.|결정이 번복돼서 우리는 놀랐어요.
+suspicion|His sudden departure aroused suspicion.|그가 갑자기 떠나자 의심이 일었어요.
+subdivision|Each subdivision of the district has a name.|그 지역의 구획마다 이름이 있어요.

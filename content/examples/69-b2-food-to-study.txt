@@ -1,0 +1,126 @@
+cuisine|The chef blends Korean and French cuisine.|그 요리사는 한국식과 프랑스식 요리법을 결합해요.
+texture fermentation|Fermentation changes the texture of the cabbage.|발효되면 양배추의 식감이 달라져요.
+nutrition digest|We learned about nutrition and how our bodies digest food.|영양과 우리 몸이 음식을 소화하는 과정에 대해 배웠어요.
+nutrient consume|The chart shows how much of each nutrient we consume in a day.|이 표는 우리가 하루에 각 영양소를 얼마나 섭취하는지 보여 줘요.
+aroma preservative:preservatives|The aroma comes from real fruit, and we add no preservatives.|향은 진짜 과일에서 나고 방부제는 넣지 않아요.
+carbohydrate|Rice is the main source of carbohydrate in this meal.|이 식사의 주된 탄수화물 공급원은 쌀이에요.
+allergen shellfish|The menu lists shellfish as a possible allergen.|메뉴에는 조개류와 갑각류가 알레르기를 일으킬 수 있다고 적혀 있어요.
+flavoring syrup|Does this syrup contain artificial flavoring?|이 시럽에 인공 향료가 들어 있나요?
+utensil:utensils rinse|Rinse the cooking utensils under running water.|조리 도구를 흐르는 물에 헹구세요.
+specialty cauliflower|Roasted cauliflower is the chef's specialty.|구운 콜리플라워가 이곳 주방장의 특선 요리예요.
+garnish sprinkle|Sprinkle a few chopped nuts on top as a garnish.|고명으로 잘게 다진 견과류를 위에 조금 뿌리세요.
+seasoning bland|The sauce tasted bland, so I added more seasoning.|소스가 싱거워서 조미료를 더 넣었어요.
+condiment|Mustard is my favorite condiment for hot dogs.|핫도그에 곁들이는 양념 중에는 겨자를 가장 좋아해요.
+zucchini grate drain|Grate the zucchini and let it drain in a sieve.|주키니 호박을 강판에 갈아 체에 밭쳐 물기를 빼세요.
+simmer tender|Let the meat simmer until it's tender.|고기가 부드러워질 때까지 약한 불로 끓이세요.
+marinate whisk|Whisk the oil and lemon juice together, then marinate the fish in the mixture.|기름과 레몬즙을 거품기로 섞은 뒤 그 양념에 생선을 재우세요.
+defrost|I forgot to defrost the soup for dinner.|저녁에 먹을 수프를 해동하는 걸 깜빡했어요.
+savory greasy|The filling is savory without being greasy.|속은 기름지지 않으면서 감칠맛이 나요.
+edible nutritious|The leaves are both edible and nutritious.|이 잎은 먹을 수 있고 영양도 풍부해요.
+stale|We turned the stale bread into crumbs.|오래돼 딱딱해진 빵으로 빵가루를 만들었어요.
+warranty defect:defects|Does the warranty cover defects in the screen?|화면에 생긴 결함도 보증받을 수 있나요?
+merchant transaction|The merchant gave me a receipt for each transaction.|상인은 거래할 때마다 영수증을 줬어요.
+retailer inventory|The retailer updates the inventory every evening.|그 소매업자는 저녁마다 재고 목록을 갱신해요.
+consumer:consumers shortage|A shortage of batteries has driven up prices for consumers.|배터리가 부족해지면서 소비자가 부담하는 가격이 올랐어요.
+promotion subscription|I got a free trial subscription during a summer promotion.|여름 판촉 행사 때 무료 체험 구독권을 받았어요.
+installment|My final installment on the loan is due in May.|대출금의 마지막 할부금을 5월에 내야 해요.
+luxury|When I was a student, eating out was a luxury.|학생 시절에 외식은 사치였어요.
+packaging logo|The new logo appears on all our packaging.|새 로고는 모든 포장재에 들어가요.
+currency|Can I pay in the local currency?|현지 통화로 결제할 수 있나요?
+demand|Demand for electric bikes rose sharply in May.|5월에는 전기 자전거 수요가 급증했어요.
+complaint overcharge:overcharged|I made a complaint after the store overcharged me.|가게에서 요금을 너무 많이 청구해 불만을 제기했어요.
+bid auction|She placed the highest bid at the auction.|그녀는 경매에서 가장 높은 금액으로 입찰했어요.
+bargain vendor|The vendor wanted ten dollars for the lamp, which seemed like a bargain.|판매자가 그 램프 값으로 10달러를 불렀는데 그 정도면 싸게 사는 셈이었어요.
+browse|I like to browse the shelves before choosing a book.|저는 책을 고르기 전에 서가를 둘러보는 걸 좋아해요.
+redeem|Can I redeem these points for a train ticket?|이 포인트를 기차표로 바꿀 수 있나요?
+cancel layover|We had to cancel our plans for a city tour during the layover.|경유지에서 비행기를 기다리는 동안 시내를 구경하려던 계획을 취소해야 했어요.
+itinerary excursion|The itinerary includes a short excursion to a nearby island.|여행 일정에는 인근 섬으로 잠깐 다녀오는 코스가 있어요.
+transit|Transit passengers should follow the blue signs.|환승객은 파란색 표지판을 따라가세요.
+immigration|It took us an hour to get through immigration.|입국 심사를 마치는 데 한 시간이 걸렸어요.
+expedition navigation|The expedition team learned the basics of navigation at sea.|탐험대는 바다에서 항해하는 데 필요한 기초를 배웠어요.
+voyage|The voyage across the Atlantic lasted three weeks.|대서양을 건너는 항해는 3주간 이어졌어요.
+toll commuter:commuters|Most commuters pay the bridge toll twice a day.|대부분의 통근자는 하루에 두 번 다리 통행료를 내요.
+pedestrian curb|The pedestrian stepped off the curb to cross the road.|보행자는 길을 건너려고 인도 가장자리의 연석에서 내려섰어요.
+congestion collision|A collision near the tunnel caused severe traffic congestion.|터널 근처에서 충돌 사고가 나서 길이 심하게 막혔어요.
+detour shortcut|We thought the detour was a shortcut until we saw the map.|지도를 보기 전까지는 우회로가 지름길인 줄 알았어요.
+checkpoint postpone|We had to postpone the trip because the border checkpoint was closed.|국경 검문소가 문을 닫아서 여행을 미뤄야 했어요.
+compartment|There's a separate compartment for laptops in this bag.|이 가방에는 노트북을 넣는 칸이 따로 있어요.
+carrier|The carrier delivered our luggage to the wrong hotel.|운송 업체가 우리 짐을 다른 호텔에 배달했어요.
+facility:facilities accessible|Are the sports facilities accessible to wheelchair users?|휠체어 이용자도 체육 시설에 접근할 수 있나요?
+amenity|The hotel's most popular amenity is its rooftop pool.|호텔에서 가장 인기 있는 편의 시설은 옥상 수영장이에요.
+voucher receptionist|The receptionist gave us a voucher for breakfast.|접수 직원이 우리에게 아침 식사 이용권을 줬어요.
+hospitality|Thank you for your warm hospitality during our stay.|머무는 동안 따뜻하게 환대해 주셔서 감사해요.
+navigate scenic|We used a map to navigate the scenic route along the coast.|지도를 보며 바닷가를 따라 경치 좋은 길을 찾아갔어요.
+accompany|A guide will accompany you on the hike.|산행에는 안내원이 동행할 거예요.
+proceed|Please proceed to the next gate.|다음 탑승구로 계속 가 주세요.
+encounter|Did you encounter any problems at the border?|국경을 통과할 때 문제가 있었나요?
+reschedule|Could we reschedule the tour for next Friday?|관광 일정을 다음 주 금요일로 바꿀 수 있을까요?
+declare|Do I need to declare these gifts at customs?|세관에 이 선물들을 신고해야 하나요?
+prohibit|The park rules prohibit camping near the lake.|공원 규정에 따라 호수 근처에서는 야영이 금지돼요.
+amateur enthusiasm|The amateur players showed real enthusiasm for the game.|아마추어 선수들은 경기에 남다른 열정을 보였어요.
+endurance|Running a marathon takes endurance.|마라톤을 완주하려면 지구력이 필요해요.
+stamina|I've been swimming twice a week to build up my stamina.|체력을 기르려고 매주 두 번씩 수영을 하고 있어요.
+rehearsal composer conductor|The composer spoke to the conductor after the final rehearsal.|작곡가는 마지막 리허설이 끝난 뒤 지휘자와 이야기했어요.
+chorus|A chorus of young voices filled the hall.|아이들의 합창이 홀에 울려 퍼졌어요.
+harmony|The two singers performed in perfect harmony.|두 가수는 완벽한 조화를 이루며 노래했어요.
+genre critic|The film critic rarely writes about this genre.|그 영화 평론가는 이 장르에 관한 글을 거의 쓰지 않아요.
+celebrity biography|She wrote a biography of a local celebrity.|그녀는 지역 유명 인사의 전기를 썼어요.
+masterpiece|Many musicians consider this symphony a masterpiece.|많은 음악가들이 이 교향곡을 걸작으로 여겨요.
+edition|The new edition includes a chapter on jazz.|새 판에는 재즈를 다룬 장이 있어요.
+autobiography narrator|In an autobiography the narrator tells the story of their own life.|자서전에서는 서술자가 자신의 인생 이야기를 들려줘요.
+subtitle:subtitles|The film has English subtitles.|그 영화에는 영어 자막이 있어요.
+venue audition:auditions|The venue for the auditions has changed.|오디션 장소가 바뀌었어요.
+creativity imaginative|The children's imaginative stories showed real creativity.|아이들의 상상력 넘치는 이야기에는 진정한 창의력이 드러났어요.
+compose artistic|It takes artistic skill to compose music for a film.|영화 음악을 작곡하려면 예술적 감각과 기량이 필요해요.
+rehearse classical|We rehearse a classical piece every Friday.|우리는 금요일마다 클래식 곡을 한 곡씩 연습해요.
+inspire:inspired portray|His quiet courage inspired me to portray him in a play.|그의 묵묵한 용기에 감명을 받아 연극에서 그를 연기하기로 했어요.
+depict:depicts dramatic|The painting depicts a dramatic rescue at sea.|이 그림은 바다에서 벌어진 극적인 구조 장면을 그렸어요.
+capture memorable|The photographer managed to capture the most memorable moment of the race.|사진가는 경주에서 가장 기억에 남는 순간을 포착했어요.
+imitate entertaining|It's entertaining to watch him imitate his teachers.|그가 선생님들 흉내를 내는 걸 보면 재미있어요.
+exhibit impressive|The gallery will exhibit an impressive collection of photographs.|그 미술관은 인상적인 사진 작품들을 전시할 예정이에요.
+remarkable athletic|It's remarkable how athletic both sisters are.|두 자매 모두 운동을 정말 잘해서 눈길을 끌어요.
+incredible|The magician made the entire stage disappear. It was incredible!|마술사가 무대 전체를 사라지게 했어요. 믿기 힘들었어요!
+analysis outcome|Our analysis points to a different outcome.|분석해 보니 다른 결과가 나올 것으로 보여요.
+assessment criterion|Accuracy is one criterion we use in the assessment.|정확성은 우리가 평가에 사용하는 기준 중 하나예요.|기준 하나는 criterion, 여러 개는 criteria라고 해요.
+objective workshop|The main objective of the workshop is to improve your writing.|이번 실습 강좌의 주된 목표는 글쓰기 실력을 키우는 거예요.
+insight scholar|The scholar's letters offer insight into her early work.|그 학자가 쓴 편지들을 보면 초기 연구를 깊이 이해할 수 있어요.
+interpretation assumption|Your interpretation rests on a single assumption.|당신의 해석은 한 가지 가정을 바탕으로 해요.
+hypothesis observation:observations|Our observations support the hypothesis.|우리가 관찰한 내용은 그 가설을 뒷받침해요.
+discipline seminar|The seminar focused on discipline in the classroom.|세미나는 교실에서의 훈육을 집중적으로 다뤘어요.
+faculty institution|The institution invited its faculty to review the new policy.|그 기관은 교수진에게 새 방침을 검토해 달라고 요청했어요.
+instructor enrollment|The instructor limited enrollment to twenty students.|강사는 수강 등록 인원을 스무 명으로 제한했어요.
+thesis comparison|Her thesis includes a comparison of two writing systems.|그녀의 학위 논문에는 두 문자 체계를 비교한 내용이 있어요.
+questionnaire sample researcher|The researcher sent a questionnaire to a random sample of voters.|연구자는 무작위로 표본을 뽑아 해당 유권자들에게 설문지를 보냈어요.
+contrast|There's a sharp contrast between the two maps.|두 지도가 뚜렷한 대조를 이뤄요.
+exception principle|Can you think of an exception to this general principle?|이 일반 원칙에 해당하지 않는 예외가 떠오르나요?
+mathematics philosophy|She studied mathematics and philosophy in college.|그녀는 대학에서 수학과 철학을 공부했어요.
+psychology linguistics|The course combines psychology and linguistics.|이 수업은 심리학과 언어학을 접목해요.
+statistics probability|Our first class in statistics covered probability.|첫 통계학 수업에서는 확률을 다뤘어요.
+variable|In this study, age is the only variable.|이 연구에서 유일한 변수는 나이예요.
+dimension|Depth adds a third dimension to a flat image.|평면 이미지에 깊이가 더해지면 3차원이 돼요.
+proportion|What proportion of the students live on campus?|학생 중 캠퍼스에서 생활하는 비율은 얼마나 되나요?
+ratio|The ratio of students to teachers is twelve to one.|학생과 교사의 비율은 12 대 1이에요.|두 수의 관계는 the ratio of A to B로 나타내요.
+accuracy assess|How do you assess the accuracy of a translation?|번역의 정확성을 어떻게 평가하나요?
+literacy|The library runs a literacy program for adults.|도서관은 성인 문해력 향상 프로그램을 운영해요.
+comprehension fluency|Reading aloud can help with both fluency and comprehension.|소리 내어 읽으면 유창하게 읽고 내용을 이해하는 데 도움이 될 수 있어요.
+revision appropriate|The editor suggested a revision to make the title more appropriate.|편집자는 제목을 더 적절하게 다듬자고 제안했어요.
+quotation citation|Each quotation needs a citation so readers can find the source.|독자가 출처를 찾을 수 있도록 직접 인용한 구절마다 출처를 밝혀야 해요.|원문에서 그대로 가져온 말이나 글은 quotation, 그 출처를 밝히는 인용 표기는 citation이에요.
+analyze interpret|We'll analyze the data first and then interpret the results.|먼저 자료를 분석한 다음 결과를 해석할 거예요.
+evaluate consistent|We need a consistent way to evaluate the essays.|글을 평가하는 일관된 방법이 필요해요.
+investigate fundamental|The team will investigate the fundamental causes of the problem.|연구팀은 문제의 근본적인 원인을 조사할 거예요.
+assume theoretical|For this theoretical model, let's assume that prices never change.|이 이론 모형에서는 가격이 전혀 바뀌지 않는다고 가정해 봅시다.
+indicate significant|These figures indicate a significant change in reading habits.|이 수치들은 독서 습관에 중요한 변화가 있음을 나타내요.
+specify particular|Did the teacher specify a particular format for the report?|선생님이 보고서 형식을 따로 정해서 알려 주셨나요?
+clarify specific|Could you clarify that point with a specific example?|구체적인 예를 들어 그 부분을 명확히 설명해 주시겠어요?
+emphasize essential|The authors emphasize that practice is essential.|저자들은 연습이 필수적이라고 강조해요.
+distinguish|Can you distinguish a fact from an opinion?|사실과 의견을 구별할 수 있나요?
+determine|Your final project will determine half of your grade.|기말 과제에 성적의 절반이 달려 있어요.
+revise submit|Please revise your draft before you submit it.|초안을 제출하기 전에 수정해 주세요.
+reflect|The survey results reflect the views of local residents.|설문 조사 결과는 지역 주민의 의견을 반영해요.
+summarize comprehensive|Can you summarize this comprehensive report in one page?|이 포괄적인 보고서를 한 쪽으로 요약해 주시겠어요?
+justify|A tight deadline doesn't justify copying someone else's work.|마감이 촉박해도 다른 사람의 작업물을 베끼는 일이 정당화되지는 않아요.
+conclude|What led you to conclude that the experiment had failed?|무엇을 근거로 실험이 실패했다고 결론지었나요?
+reject|The committee voted to reject the proposal.|위원회는 투표로 제안을 거부하기로 했어요.
+qualify|How do I qualify for this scholarship?|이 장학금을 받으려면 어떤 자격을 갖춰야 하나요?
+criticize highlight|Rather than criticize the team, she chose to highlight their strengths.|그녀는 팀을 비판하는 대신 강점을 부각하기로 했어요.
+convey precise|The chart uses precise measurements to convey the scale of the project.|이 도표는 정밀한 측정값으로 사업 규모를 전달해요.

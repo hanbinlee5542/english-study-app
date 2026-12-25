@@ -1,0 +1,241 @@
+base-nod|고개를 끄덕이다|NL5roUbBq0AAdFM5
+base-exhausted|기진맥진한|rXxwYTZMahKmLhu_
+base-overwhelmed|압도된|ywYqQHsOITaswVTf
+base-optimistic|낙관적인|fC_n3epuhwNkYrJY
+base-pessimistic|비관적인|YJDIcUaiJctZp6-R
+base-ambitious|야심 찬|-ChjobCcco0jHd8Z
+base-determined|결심이 굳은|Uaw_-cr7Pg1R9e_5
+base-humble|겸손한|OeGI2-AkCEcFELSj
+base-genuine|진실한|2l4_OyCIH2b3G5qa
+base-sincere|진심 어린|L7gl8LIzWaCo7Ne4
+base-considerate|배려하는|dWIxJA4xWxENjran
+base-charming|매력적인|UgC2DBwwGrfjplXJ
+base-outgoing|사교적인|Z3dAuE1Y4ZwfcRIO
+base-arrogant|오만한|FW5dML7BCpDlYf0z
+base-cruel|잔인한|-J1vuIdwumuZElt8
+base-emotional|감정적인|nH5u9qdbGfJx7lVL
+base-romantic|낭만적인|8-YWAbbMeSbiIn7z
+base-as|비록 이지만|NUsgiob6uKEnkARy
+base-bear|부담하다|LgJE2dIARWOFb0fk
+base-bear|지니다|EXAvCjMbIuuNyiP6
+base-root|근|zaly0cR2o5t4HjWs
+base-litter|한배의 새끼|HrMjXzK2IXkXMa9T
+base-association|연관성|0LfMLc_2BQESzyQD
+base-state|명시하다|r5H_aau8AQ5lNGxu
+base-risk|위험을 감수하다|Gjs3Hv9ESwd1zBKM
+base-suspect|의심하다|gyVBbCIjyUFyvFMk
+base-priest|제사장|dGki9eGyVwucldEm
+base-frame|표현하다|OjBtnIx-sej_z20_
+base-socket|눈구멍|2HbWpVHz5QzQ4Zgz
+base-bossy|남에게 이래라저래라 하는|gEUbEvqxuOvxhuun
+base-moody|기분 변화가 심한|AtlfteQVe8Rxf7c5
+base-perseverance|끈기|8WBU5MzODurTEoK6
+base-assertiveness|자기주장이 분명한 태도|k_HJz_OHYRAabXdz
+base-consent|동의하다|dhNP-vqRgO_s301G
+base-repel|밀어내다|R30n8pxwKfui9chr
+base-withstand|견디다|-NjpnrIJ0dYMNDvN
+base-axis|축|6_fSlBCsojlmprN1
+base-unacceptable|받아들일 수 없는|b3YlhWL-GbJ5Jytf
+base-column|기둥|YlcRXI4TnJvr_2Ze
+base-walkability|보행 편의성|Ne_JYJoJveSXe-rY
+base-forestry|임업|fbbwMXOkKeqAyz0S
+base-token|증표|rpa8WiPG5RZBB8BB
+base-erosion|침식|qxWLv2YtS53T7JNI
+base-habitat|서식지|BLrvrr5gsfuGCAfY
+base-intergenerational|세대 간의|uEPtLZWgLjd8NM0n
+base-debatable|논란의 여지가 있는|HAHB0ttfzCdQ-kIO
+base-understated|절제된|37oKPyISHglSM4Qe
+base-endorse|공개적으로 지지하다|nBTSDfHdAnuuk6nm
+base-duly|적절히|5_3y-4gOmywaiiFS
+base-stall|지연시키다|arIDS4ZvjKi6P0-W
+base-fitting|알맞은|xq0QV9vAqHfMX21t
+base-merchandising|상품 기획|eKqi_4sl8IuwG3mV
+base-endorsement|홍보 모델 활동|Y1CCotUUPZ4rzMY0
+base-exemption|면제|5itSJrZLUG8WJoFp
+base-counteroffer|역제안|kvoOplThZC8w308r
+base-concession|양보|aIQsSSkXUspuD49Q
+base-depreciation|가치 하락|JWg5SnNBBQsnEmqf
+base-scarcity|희소성|5IJtHOhAKHcgVkQF
+base-overhead|간접비|gWZn_VPAkr711Tx0
+base-restitution|배상|0KkP7eNGJ2pQD6Yk
+base-misrepresentation|허위 진술|5lvvGdFzKxIKipis
+base-exorbitant|터무니없이 비싼|d5DNleUKm44v7jLx
+base-prohibitive|너무 비싸서 엄두가 안 나는|62Q89BFe41Ty61eu
+base-deceptive|속이는|0JIrqm-J1G0xiwXU
+base-monopolize|독점하다|_Amg4gNFkltb0hb8
+base-inflate|부풀리다|GozjkfeP8-SwBB6u
+base-dispose|처리하다|AP72iDONg5idyN7W
+base-bar|금지하다|Ek4vVKjhg7gA43eP
+base-domain|영역|cADIgt1KtXyQgYum
+base-command|구사력|lG5kGHiPjr38kd0L
+base-administrator|관리자|NDeO0Mj7jZp2thZv
+base-syntax|구문|lCtd6uBzzioF0cQf
+base-constant|상수|wn9WX1kxrhL_nqTA
+base-integer|정수|wm61sMldoD2jXFil
+base-decimal|소수|zbLfkhkjQ2ov3tHr
+base-attribute|속성|wjoWoxoIj1wbKyHH
+base-debugger|디버거|cZKe0cUe4mkNtve1
+base-query|질의|brL6oT7rDDn5UTr4
+base-schema|구조 정의|J-Mz9N4YuU5_VqCp
+base-index|색인|BKeGnF22D-n-6SDH
+base-cluster|군집|XoXsHU-bHeyWOiNl
+base-node|노드|mw86Wi_PiSYY4Onp
+base-pipeline|처리 단계|BS1Oo0poP2QdLzIZ
+base-default|기본 설정|4gDgwf_-o7yxoW51
+base-validation|유효성 검사|_FSe-A_IlWXs2lgg
+base-migration|이전|uWHf4W5OHWO4oWB4
+base-roadmap|단계별 계획|52-bE3U3USwaVC5K
+base-collapse|붕괴|VRqddxkkOiNZCG27
+base-corrupt|부패한|AbSL7puBkNVaBxQF
+base-extract|발췌문|CqaW4gVNS2lwaiaL
+base-compute|계산하다|HxaqWPKLQ925eSTn
+base-debug|오류를 찾아 고치다|8rbIazX0bcnRMauf
+base-differentiate|구별하다|U7vIA47xrLVGIdEU
+base-enhance|향상시키다|6t8P83GkPfNZOeIg
+base-outperform|능가하다|Ez5kjepcXttooUxY
+base-reconcile|조정하다|l8J1F7QHunnYbIn9
+base-refine|개선하다|niVYeuL539YjXWOt
+base-suspend|중단하다|ADVLs_DB4IwLyths
+base-trace|추적하다|vAqsp8RirqTH7I5d
+base-adaptive|적응형의|iHZrPs_SddfuHc1b
+base-continuous|연속적인|k3EdgI4lStPBzoKP
+base-cutting-edge|최첨단의|eQbhlxagREA2Xza8
+base-dynamic|역동적인|jgC2hFZYbWEwZ871
+base-experimental|실험적인|mUnSsUqpLezhi82i
+base-frequent|빈번한|bJksG89nSa7wUDC1
+base-high-resolution|고해상도의|LNBLqTU83llOTlqF
+base-identical|동일한|3V0YPCDMEDMc5FFf
+base-indirect|간접적인|NTTkHTj4SxNdLt8Y
+base-miniature|아주 작은|ycKWKkX-vOKQj0lI
+base-open-source|오픈 소스의|RPwghIvYLE-9jn_m
+base-optical|광학의|zTLblRAdIjBNfRgC
+base-primary|주요한|QFT-9kuPJ2QfanE6
+base-programmable|프로그래밍이 가능한|rqtBfKxZNy4szdhO
+base-read-only|읽기 전용의|rZX3gaFR5JK97yuq
+base-statistical|통계의|mgH4INn3erPWlYBP
+base-unwanted|원치 않는|1ZHdfOO-PB8K3p3L
+base-vertical|수직의|qs6cSJTA1WWnYKk5
+base-automatically|자동으로|mY0Ceo6TjJ60scjZ
+base-digitally|디지털 방식으로|qevuvGqgp8yIa1Nt
+base-electronically|전자적으로|MvTKbqaRRdHqXvVy
+base-accurately|정확하게|mpEJVnI4ts-o545K
+base-efficiently|효율적으로|VZsyZZYmgH_vNFJ8
+base-effectively|효과적으로|hp91TCPPgtGo_0MP
+base-independently|독립적으로|O_WxM4xfZf8vrzQ3
+base-initially|처음에|9t52Jxj3CkEhEWuN
+base-instantly|즉시|qUqYtqAPMVuco4h-
+base-randomly|무작위로|hGqnuB6VJqW43Yba
+base-simultaneously|동시에|fYdHYxxMCa77t-Ao
+base-technically|기술적으로|5zawV8_6eaAmYmHX
+base-bore|구멍을 뚫다|XfUDJstYiz7RwXYx
+base-poll|의견을 묻다|0x9USu3JWWnXK6YX
+base-adopt|채택하다|07L9iuLkw4y-a-5B
+base-mayoralty|시장직|ZWKZ9OA9WSOF4kH_
+base-councilor|지방 의회 의원|QiSlL_ZsQcZpPhti
+base-presidency|대통령직|nay8BsScm1usIakl
+base-diplomacy|외교|QMBzKEyMaDWl02vB
+base-treaty|조약|XMbW0j75wKYaylM6
+base-alliance|동맹|PcbUYc-xo594SGKr
+base-chamber|의회|wMSOAAO1ZiNR6X_k
+base-assembly|조립|j0VCnG32aFdB2xaH
+base-agency|기관|nq-8AkmcKGhGzt6u
+base-administration|행정부|-zDD3qZCl9eQp-YN
+base-bureau|부서|uI6P00Px6T3crVaU
+base-bureaucracy|관료제|qwz_mQ_g8YZmmOqW
+base-monarchy|군주제|sEXSIVXz1mzQSXme
+base-dictatorship|독재 정권|7rVirZGQPL-SSXwj
+base-socialism|사회주의|H-hNa8dPg6pHpqNZ
+base-capitalism|자본주의|lIJwFPHRxK_Bonle
+base-autonomy|자치권|_yl7qWJaR5Pv4nF1
+base-boundary|경계|N_cdzwQs6OWOl8h5
+base-mainland|본토|_VIyU-vwJY0E106a
+base-colony|식민지|7630Z8wYezkwZIF8
+base-revolt|반란|kkGUDKZEZr0DWAxD
+base-rebellion|반란|c2v0MPJIpDD-xtiS
+base-uprising|봉기|lputpIrpHbRrkePL
+base-riot|폭동|vK_bmcwbZTXs0AYH
+base-embargo|금수 조치|EBs-wZ3Dts6U1Vl1
+base-troop|부대|eD8RtAriFT2Iq4Je
+base-casualty|사상자|FeuuLkOnP0cZ8-st
+base-truce|휴전|khHQPjrICa4UOTcL
+base-ceasefire|휴전|2iryZj0n62PYsCCs
+base-reconciliation|화해|vOwwLAMarv-5BR-z
+base-reconstruction|재건|loPdXQc1Qq8zf28w
+base-reunification|재통일|ncUmn_3ct_17vHCh
+base-intensity|강도|S4l4FfaAweHchTUg
+base-reluctance|꺼림|Tk6M9PBjaS1n5fRS
+base-temper|성미|w1ocn89ahYHR2SJb
+base-shyness|수줍음|LHRLAMd_Y8xQTI9s
+base-annoyance|짜증|S5ORXm-_GJhvFTqg
+base-impatience|조급함|lgUD5rJndk7wjecE
+base-homesick|향수병에 걸린|K9tPt6LleiprbQ7U
+base-affectionate|다정한|lfsEHpQJvLZO5p4l
+base-overwhelming|압도적인|JnVeznpBEkJtyxSF
+base-satisfying|만족스러운|dDchflcCTy58M6x0
+base-heartwarming|마음이 따뜻해지는|G70ZwEc0ldvnTu3i
+base-hesitant|망설이는|xY6kbY8pWBhLlf7d
+base-lack|부족하다|ntM1IurpOiNTFfFI
+base-displease|불쾌하게 하다|zkDy-f6_hVw7xZES
+base-confront|직면하다|ZzYiEIcfaP32MmEO
+base-abandon|버리다|MkSnEQCrOhLRWAHB
+base-intensely|강렬하게|V1Cs_LsswrlISEt0
+base-frankly|솔직히 말해서|a_gAP8CWvwiyXLYR
+base-absolutely|전적으로|MJE7YPT7nSg4b1AF
+base-terribly|몹시|YxvtpwLLZlfkiORI
+base-highly|대단히|VKFHmFp8EIOMrlCy
+base-personally|개인적으로|rWTXr-LTstqu5xLY
+base-regrettably|유감스럽게도|TpV6NafHfF13qwWw
+base-oddly|이상하게도|3ugbMH_Oja1HA3Ij
+base-strongly|강하게|pY6drIyTbmY5qkyj
+base-deliberately|일부러|v32xlloR0iGB7N2F
+base-slightly|약간|cWMNKvEAY_1K-Oo1
+base-somewhat|다소|02DO9V19Qvoh9iw-
+base-gladly|기꺼이|RuKQKu9tAho8hFzU
+base-respectfully|정중하게|OuNrQGcUy2f0XUB0
+base-confidently|자신 있게|hUXFhG0zA180_fEj
+base-unwillingly|마지못해|zMukEzYLlfR3nLLM
+base-similarly|비슷하게|WJ952lk0OQv9Slcn
+base-legislation|법률|BXqGLMJUKzeBE1fj
+base-demonstration|시위|RdxRYbP2bXhET7m9
+base-protester|시위 참가자|Z4J-qdm9sHApNZ2g
+base-activist|활동가|1eIdpUN1b7CwlFBd
+base-activism|사회 운동|JJDQDE4a0KSG36ra
+base-spokesperson|대변인|a-YWQkRl-bHdobNi
+base-involvement|관여|5828yTIGRlu3wfAN
+base-prosecutor|검사|OzotcPLpYDcV4z4j
+base-defendant|피고인|eei9QL2i0B6ubDMd
+base-jury|배심원단|el6HIBBNNxrMQMtn
+base-juror|배심원|uy7-kgyOAbPEgZHc
+base-testimony|증언|9-wpmQfQPix5HDZs
+base-verdict|평결|nT9vPKouSFDhoKk1
+base-custody|구금|_lZZ5Rz2yNJeIChj
+base-probation|보호 관찰|eIjyKO9qrcDcYWOC
+base-warrant|영장|zlvXifAjmyaPz15v
+base-fraud|사기|_9RWLGWreXu2YJLH
+base-misconduct|위법 행위|ycBfjIRy6u-8GCgn
+base-wrongdoing|부정행위|kk_Wt864v6gJI-kQ
+base-violation|위반|5n3Pn40UEDDFjcE3
+base-corruption|부패|kixzCHB9fV0s7_kV
+base-investigation|조사|due10X7v6UJiwHLU
+base-objection|이의|Waw2hJ15VMxYD8Nr
+base-harassment|괴롭힘|EYhIRTiSV_qTdOR9
+base-hostage|인질|dHtjbqJLjRYJSUWS
+base-kidnapping|납치|m8yvyYWyzyzdf4-Z
+base-bribery|뇌물 수수|XuddJzOtonjU5qF-
+base-smuggling|밀수|3Jct4yaWo0GuTJGI
+base-investigator|수사관|aZ9gj1m_8hG1bpgq
+base-gang|범죄 조직|AyHu-nG4mWp2rmk1
+base-inmate|수감자|fhLR2c-BrzrVi8_3
+base-prosecution|기소|eVtYI7eQeZRpdwhI
+base-survivor|생존자|-3fvCNceC4F7hIcK
+base-testify|증언하다|ZyYR_DAVCFDN3wDR
+base-prosecute|기소하다|VKl8N6tsX0OL5vQL
+base-bribe|뇌물을 주다|fuqmlwPuVA7Zbmjp
+base-harass|괴롭히다|SgReRKDVFnnMVEN2
+base-judicial|사법의|dg42-gG3mOfL0Xl4
+base-constitutional|헌법의|yq0g0vKvDPvD6hVO
+base-anonymous|익명의|sGUzWo1_-U_fHh44
+base-controversial|논란이 많은|TVzgUA9Gt5tLEX8-
+base-census|인구 조사|hUGy9I3VcKtdHcDw
+base-allegiance|충성|iQeM3593UvSLIsjY
+base-zoning|용도 지역 지정|VL8DCxRsmj7eDZT0

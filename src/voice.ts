@@ -1,17 +1,68 @@
 import type {Prefs} from './domain/model'
-
-export class SpeechInterrupted extends Error {
- constructor(){super('음성 재생이 중단됐어요.')}
-}
+import {releaseBuffer,startBuffer} from './media/buffer'
+import {appleMobile,findClip,playClip,SpeechInterrupted,usesMedia} from './media/clips'
+export {SpeechInterrupted}
 
 let stopCurrent:(()=>void)|undefined
 let playback=0
-export function silence(){
+let releasePlayback:(()=>void)|undefined
+let playlist:symbol|undefined
+
+// Ask the browser to route spoken lessons like media. This never changes
+// device volume. Browsers without Audio Session still use their normal TTS.
+function speechOutput(){
+ try{
+  const session=(window.navigator as Navigator & {audioSession?:{type:string}})?.audioSession
+  if(!session)return
+  const previous=session.type
+  if(previous!=='auto'&&previous!=='ambient')return
+  session.type='playback'
+  return ()=>{
+   try{
+    if(session.type==='playback')session.type=previous
+   }catch{/* The frame may no longer have access to the session. */}
+  }
+ }catch{/* The browser can expose a read-only or restricted session. */}
+}
+function restoreOutput(){
+ playlist=undefined
+ releaseBuffer()
+ const release=releasePlayback
+ releasePlayback=undefined
+ release?.()
+}
+function stopTrack(){
  playback++
- stopCurrent?.()
+ const stop=stopCurrent
+ stopCurrent=undefined
+ stop?.()
  window.speechSynthesis?.cancel()
 }
+export function silence(){
+ try{stopTrack()}finally{restoreOutput()}
+}
+
+// A single tap starts the entire playlist. Reopening Web Audio at each
+// language change can require another user gesture on iOS. This handle
+// expires on pause, recorder startup, navigation or account changes.
+export function startPlaylist(prefs:Prefs){
+ if(!usesMedia(prefs.voice)||!appleMobile())return
+ silence()
+ playlist=Symbol()
+ releasePlayback=speechOutput()
+ if(prefs.audioRate===1)startBuffer()
+ return playlist
+}
+export function skipTrack(handle?:symbol){
+ if(!handle)silence()
+ else if(handle===playlist)stopTrack()
+}
+export function endPlaylist(handle?:symbol){
+ if(handle&&handle===playlist)silence()
+}
 type SpeechOptions={
+ playlist?:symbol
+ ipa?:string
  speed?:number
  ko?:boolean
  once?:boolean
@@ -52,16 +103,94 @@ export function speechParts(text:string,chunks?:string[]){
  }
  return pieces
 }
+// A saved long sentence can have exact, human-reviewed phrase boundaries.
+// Play the matching files in their original order so the highlight is based
+// on what is playing, even when the device provides no word timing.
+async function playCourseLine(text:string,index:number,opts:SpeechOptions,prefs:Prefs,signal:AbortSignal){
+ const repeats=opts.once?1:prefs.repeats
+ const common={signal,rate:prefs.audioRate*(opts.speed??1),elapsed:opts.elapsed}
+ const parts=opts.chunks
+ if(!opts.ko&&opts.boundary&&parts&&parts.length>1&&parts.join(' ')===text&&window.navigator.onLine!==false){
+  const tracks=parts.map(part=>findClip(part))
+  if(tracks.every((id):id is number=>id!==undefined)){
+   let heard=false
+   for(let r=0;r<repeats;r++){
+    let start=0
+    for(const [n,id] of tracks.entries()){
+     const length=parts[n].length
+     const offset=start
+     const done=await playClip(id,{...common,repeats:1,length,boundary:()=>opts.boundary?.(offset,length)})
+     if(signal.aborted||done===false)return false
+     // Do not start the whole sentence again after the listener has
+     // already heard part of it. A manual retry starts at the beginning.
+     if(!done){
+      if(heard)throw new SpeechInterrupted()
+      return
+     }
+     heard=true
+     start+=length+1
+    }
+   }
+   return true
+  }
+ }
+ return playClip(index,{...common,repeats,length:text.length,boundary:opts.boundary})
+}
 export async function say(text:string,prefs:Prefs,opts:SpeechOptions={}){
+ if(opts.playlist&&opts.playlist!==playlist)return false
+ skipTrack(opts.playlist)
+ if(!text.trim())throw new Error('음성을 지원하지 않는 환경이에요.')
+ window.dispatchEvent?.(new Event('dayling-playback'))
+ // A pending microphone cue can be cancelled synchronously by a listener.
+ // Its cleanup belongs to the previous track, not the one about to start.
+ const token=playback
+ if(!opts.playlist)releasePlayback=speechOutput()
+ try{
+  if(usesMedia(prefs.voice)){
+   const index=findClip(text,opts.ko,opts.ipa)
+   if(index!==undefined){
+    const controller=new AbortController()
+    stopCurrent=()=>controller.abort()
+    try{
+     const done=await playCourseLine(text,index,opts,prefs,controller.signal)
+     if(token!==playback)return false
+     if(done!==undefined)return done
+    }finally{
+     if(token===playback)stopCurrent=undefined
+    }
+   }
+  }
+  const synth=window.speechSynthesis
+  if(!synth||!window.SpeechSynthesisUtterance)throw new Error('음성을 지원하지 않는 환경이에요.')
+  const available=voices(opts.ko)
+  const offline=typeof navigator!=='undefined'&&navigator.onLine===false
+  const voice=preferredVoice(available,opts.ko?'':prefs.voice,!offline)
+  if(!voice&&synth.getVoices().length)throw new Error('해당 언어 음성이 없어요.')
+  const pieces=speechParts(text,opts.chunks)
+  return await readPieces(token,synth,pieces,prefs,opts,voice)
+ }finally{
+  // Cancelling a previous utterance may settle it during the next one.
+  if(token===playback&&!opts.playlist)restoreOutput()
+ }
+}
+// A user-selected recovery path for WebKit sessions that stop recognizing
+// a second answer. Speak only this fixed cue, not the exercise or its answer.
+// The recognizer must start after the utterance has ended and output is released.
+export async function recognitionCue(){
+ const synth=window.speechSynthesis
+ if(!synth||!window.SpeechSynthesisUtterance)return false
  silence()
  const token=playback
- const synth=window.speechSynthesis
- if(!synth||!window.SpeechSynthesisUtterance||!text.trim())throw new Error('음성을 지원하지 않는 환경이에요.')
- const available=voices(opts.ko)
- const offline=typeof navigator!=='undefined'&&navigator.onLine===false
- const voice=preferredVoice(available,opts.ko?'':prefs.voice,!offline)
- if(!voice&&synth.getVoices().length)throw new Error('해당 언어 음성이 없어요.')
- const pieces=speechParts(text,opts.chunks)
+ const local=preferredVoice(voices(),'',false)
+ releasePlayback=speechOutput()
+ try{
+  return await readPieces(token,synth,[{start:0,text:'Ready.'}],{audioRate:1,repeats:1},{},local)
+ }finally{
+  if(token===playback)restoreOutput()
+ }
+}
+
+async function readPieces(token:number,synth:SpeechSynthesis,pieces:ReturnType<typeof speechParts>,prefs:Pick<Prefs,'audioRate'|'repeats'>,opts:SpeechOptions,voice?:SpeechSynthesisVoice){
  for(let i=0;i<(opts.once?1:prefs.repeats);i++){
   for(const piece of pieces){
    if(token!==playback)return false

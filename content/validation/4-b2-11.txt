@@ -1,0 +1,236 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@4
+base-candidacy|입후보|0|1egvz4e
+base-liberal|자유주의자|0|13yk2kj
+base-conservative|보수주의자|0|10z2jz9
+base-transition|전환|0|f9jt9u
+base-appoint|임명하다|0|1x3bama
+base-occupy|차지하다|0|jwqbsf
+base-electoral|선거의|0|11rbji1
+base-vacant|비어 있는|0|oszpwf
+base-influential|영향력 있는|0|uax3a
+base-overrule|기각하다|0|evztu4
+base-sharply|급격히|0|zhqb4k
+base-partly|부분적으로|0|87qc8i
+base-steadily|꾸준히|0|z14v4t
+base-menace|위협|0|109z23v
+base-withdrawal|철회|0|hboy62
+base-setup|구성|0|iurxia
+base-dispatcher|배차 담당자|0|1ly6326
+base-contractor|계약업자|0|4ts4m3
+base-subcontractor|하청업체|0|z3d5i3
+base-chemist|화학자|0|1xh54pt
+base-apprentice|견습생|0|eiubiv
+base-artisan|장인|0|6wzebt
+base-fisherman|어부|0|115x8f4
+base-rancher|목장주|0|1m4vuel
+base-bricklayer|벽돌공|0|1y5k00a
+base-undertaker|장의사|0|17mcedc
+base-illustrator|삽화가|0|cnhwzo
+base-laborer|육체노동자|0|jcn2tx
+base-foreman|현장 반장|0|am2kkq
+base-porter|짐 운반원|0|xbzc3v
+base-nutritionist|영양사|0|1redaf0
+base-nanny|아이 돌보미|0|1pwdicp
+base-lifeguard|인명 구조원|0|gd3sy3
+base-interviewer|면접관|0|jy156c
+base-interviewee|면접 대상자|0|4iw0kg
+base-mentor|조언자|0|w7to25
+base-guidance|지도|0|1m2quh2
+base-childcare|보육|0|a9rc2c
+base-preparation|준비|0|qpmr37
+base-acknowledgment|수신 확인|0|208l03
+base-advertiser|광고주|0|y90uf5
+base-reopen|다시 열다|0|1x7gfw8
+base-accomplish|완수하다|0|7knj5b
+base-commit|전념하다|0|1bh6cy8
+base-organizational|조직의|0|1q7mjzw
+base-upcoming|다가오는|0|15qifwk
+base-limited|제한된|0|sns7cn
+base-indispensable|없어서는 안 될|0|m23wwg
+base-steady|꾸준한|0|1w7h6f6
+base-rapid|급속한|0|1640r4m
+base-constantly|끊임없이|0|164i6ms
+base-promptly|신속히|0|edycrl
+base-briefly|짧게|0|1xxi4q8
+base-debtor|채무자|0|10ixg4y
+base-creditor|채권자|0|1dzd9wp
+base-policyholder|보험 계약자|0|1jk931m
+base-layoff|정리 해고|0|qak6ma
+base-stake|지분|0|1cxcgk0
+base-stockholder|주주|0|1honf11
+base-headcount|인원수|0|10kkl2h
+base-timekeeping|근무 시간 관리|0|1qxjzxu
+base-standby|대기 상태|0|y6pr9l
+base-leasing|임대|0|uy0heb
+base-marketplace|시장|0|f51w2w
+base-bankruptcy|파산|0|vm4wpc
+base-downturn|경기 침체|0|zpqqbb
+base-recession|경기 침체|0|1tt4j5q
+base-estate|부동산|0|2wpxai
+base-proprietor|소유주|0|1i84b00
+base-marketer|마케팅 담당자|0|1auxf7w
+base-copyright|저작권|0|3re6p2
+base-tourism|관광 산업|0|1m3caxu
+base-opening|개점|0|16fjmce
+base-coverage|보장 범위|0|2he7i8
+base-regain|되찾다|0|x0o6pj
+base-accumulate|축적하다|0|1lz2iq2
+base-insure|보험에 들다|0|1ky4zxb
+base-monetary|통화의|0|vyjyiy
+base-discounted|할인된|0|18y0vfe
+base-promotional|판촉용의|0|7fsmyp
+base-reduced|줄어든|0|psiuu2
+base-crunch|바삭거리다|0|1u9w85a
+base-composition|작문|0|1bdk7ra
+base-classification|분류|0|qaqx7b
+base-adviser|지도 교사|0|xxq01e
+base-sampling|표본 추출|0|dj9qfg
+base-complexity|복잡성|0|6v7rj0
+base-flaw|결함|0|knq2oe
+base-consequence|결과|0|18aiy6w
+base-simplicity|단순함|0|1pm5ayc
+base-friction|마찰|0|mev1p9
+base-logic|논리|0|1dyllgj
+base-telescope|망원경|0|c1t7ye
+base-detector|감지기|0|131ohzr
+base-apparent|겉으로 보이는|0|19yvdeh
+base-uneven|고르지 않은|0|1nmcpq6
+base-abrupt|갑작스러운|0|v5rl0z
+base-illusion|착각|0|upu4lk
+base-cyclone|사이클론|0|4iag09
+base-monsoon|계절풍|0|1w7jsm
+base-constellation|별자리|0|1lcaauh
+base-asteroid|소행성|0|61cyvy
+base-crater|분화구|0|zhxtyh
+base-arctic|북극의|0|tvn8w1
+base-subtropical|아열대의|0|5slkvo
+base-weatherproof|비바람을 견디는|0|kbnenw
+base-leak|유출|0|1bmtaw0
+base-leak|누설하다|0|1716322
+base-lagoon|석호|0|1kejjdl
+base-strait|해협|0|2fracq
+base-plateau|고원|0|xmdzh6
+base-grassland|초원|0|5yphrd
+base-ore|광석|0|abzva2
+base-limestone|석회암|0|jfh8yl
+base-fossil|화석|0|smarpk
+base-pasture|목초지|0|ywvbfz
+base-ripple|잔물결|0|zzafqg
+base-rugged|바위투성이의|0|oxawkw
+base-alpine|고산 지대의|0|1q8u1sm
+base-lush|초목이 무성한|0|sis2fv
+base-seedling|묘목|0|mymgb2
+base-fern|양치식물|0|pf6nk
+base-violet|제비꽃|0|1fehw1n
+base-cedar|삼나무|0|12szjet
+base-evergreen|상록수|0|154tta4
+base-mold|곰팡이|0|l89zhz
+base-ecosystem|생태계|0|r33e3m
+base-deforestation|산림 파괴|0|6i7cqv
+base-extinction|멸종|0|eey9ae
+base-greenery|푸른 초목|0|10ezo0i
+base-canopy|숲의 우거진 윗부분|0|d5g4a1
+base-cricket|귀뚜라미|0|7pgers
+base-earthworm|지렁이|0|1yx7nf5
+base-pest|해충|0|1pqxgyt
+base-emission|배출|0|1thsc1v
+base-prune|말린 자두|0|w37435
+base-wilt|시들다|0|165w8or
+base-ripen|익다|0|1dsi38
+base-conserve|보존하다|0|1o44d0f
+base-decay|썩다|0|i53q82
+base-shed|잎을 떨구다|0|1uwg4wa
+base-helipad|헬기 착륙장|0|1y9q0t8
+base-carousel|수하물 컨베이어|0|10ituyi
+base-tame|길들이다|0|13hz1tc
+base-breed|번식하다|0|13k4y4b
+base-obedience|복종|0|1c4dj2t
+base-whimper|낑낑대다|0|45kgxr
+base-squeal|꽥 소리를 지르다|0|14nypq1
+base-pant|헐떡이다|0|7rpsmu
+base-sniffle|코를 훌쩍이다|0|1dhb362
+base-rodent|설치류|0|uvfqb7
+base-primate|영장류|0|l3d7k1
+base-sanctuary|보호 구역|0|164ctqq
+base-ox|황소|0|148d640
+base-colt|어린 수말|0|1xm46cc
+base-weasel|족제비|0|ndepac
+base-ferret|페럿|0|10wc507
+base-bison|들소|0|1y5o8te
+base-hyena|하이에나|0|1m2ca0g
+base-baboon|개코원숭이|0|vhqusd
+base-lemur|여우원숭이|0|w3lthn
+base-sloth|나무늘보|0|10k8jo3
+base-alpaca|알파카|0|1hozyy1
+base-veterinary|수의학의|0|w9ilmm
+base-steamer|증기선|0|wecgtq
+base-griddle|넓고 평평한 철판|0|bfuled
+base-clove|정향|0|1d0mzm
+base-broil|윗불로 굽다|0|1f2hvtq
+base-braise|국물을 조금 넣고 푹 익히다|0|11ancjc
+base-poach|끓기 직전의 물에 익히다|0|xbutz2
+base-sear|센 불에 겉을 굽다|0|n0wfio
+base-tenderize|연하게 만들다|0|rd7xez
+base-peppercorn|통후추 한 알|0|1byp1ng
+base-dill|딜|0|12qwfwy
+base-nutmeg|육두구|0|1if21o9
+base-cumin|쿠민|0|5rur9o
+base-paprika|파프리카 가루|0|2iyrca
+base-chive|차이브|0|irmaje
+base-relish|다진 피클 소스|0|1enwl5z
+base-puree|퓌레|0|wvuj0t
+base-lard|돼지기름|0|kqyt0e
+base-brisket|소의 양지머리|0|67m60f
+base-turnip|순무|0|hgav6u
+base-artichoke|아티초크|0|1ax1bzp
+base-quinoa|퀴노아|0|1arg9fi
+base-gnocchi|뇨키|0|172y13n
+base-crisp|선명한|0|1rin5wa
+base-occupancy|입주|0|t0cacc
+base-occupancy|투숙 인원|0|pr2sgk
+base-downspout|빗물 선홈통|0|ejn995
+base-rafter|지붕 서까래|0|br8unt
+base-beam|들보|0|1u0o2he
+base-bracket|받침대|0|e2nxw2
+base-switchboard|배전반|0|1combet
+base-vinyl|비닐|0|15615qo
+base-linoleum|리놀륨|0|ris68g
+base-plywood|합판|0|14xuecg
+base-plaster|회반죽|0|175stit
+base-drywall|석고 보드|0|1080rto
+base-grout|타일 줄눈재|0|zgabh2
+base-flammable|불이 잘 붙는|0|2aismm
+base-cylindrical|원통형의|0|1q98p80
+base-acceleration|가속|0|dqzqee
+base-base|기지|0|196f731
+base-machinist|기계공|0|2kwf6j
+base-forewoman|여성 작업반장|0|142yhr8
+base-girder|대들보|0|lbqo9j
+base-truss|트러스|0|1aqwm54
+base-brace|버팀대|0|ozbvxr
+base-bass|농어|0|ap5p7m
+base-verse|운문|0|ng89r
+base-accompanist|반주자|0|1kz3c5v
+base-instrumental|중요한 역할을 하는|0|1bf3v6r
+base-choreography|안무|0|a8kx7q
+base-theatergoer|연극 관객|0|lncbws
+base-juggle|여러 일을 동시에 해내다|0|h4ad8m
+base-marquee|극장 입구의 간판|0|13l8srk
+base-jeer|야유하다|0|1mna1dz
+base-snooker|스누커|0|wl2boq
+base-sportswoman|여자 운동선수|0|1u9cwu6
+base-postseason|정규 시즌 이후 경기|0|1p1oj57
+base-statistician|통계학자|0|yk6585
+base-numerator|분자|0|1e11hkh
+base-denominator|분모|0|q1th0f
+base-coefficient|계수|0|12y1fb9
+base-exponent|지수|0|1cgnfk4
+base-trapezoid|사다리꼴|0|acdtgh
+base-symmetry|대칭|0|13ssyf2
+base-cardinal|개수를 나타내는|0|1hsgauu
+base-quadratic|이차의|0|mtfea0
+base-symmetrical|대칭인|0|hriaxl
+base-parenthesis|괄호|0|4xsdi8
+base-homophone|동음이의어|0|b94vpp
+base-bibliography|참고 문헌|0|lsuhvz

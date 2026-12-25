@@ -1,5 +1,9 @@
 import {test,expect,type Page} from '@playwright/test'
-import {readFileSync} from 'node:fs'
+import {existsSync,readFileSync} from 'node:fs'
+import {unzipSync} from 'fflate'
+import {packTrack,tracksPerFile} from '../src/media/pack'
+import {courseLines,mediaKey} from '../src/media/lines'
+import type {StudyMaterial} from '../src/beta/material'
 import {randomUUID} from 'node:crypto'
 import {initialProfile,emptyMeta} from '../src/domain/model'
 import {begin} from '../src/domain/start'
@@ -7,6 +11,9 @@ import type {Release} from '../src/beta/release'
 
 const pointer=process.env.DAYLING_CANDIDATE?'.local/candidate.json':'.local/rehearsal.json'
 const {release,path}=JSON.parse(readFileSync(pointer,'utf8')) as {release:Release,path:string}
+const intro=release.scope==='intro'
+const {priorTrial}=JSON.parse(readFileSync(path+'/manifest.json','utf8')) as {priorTrial?:{release:Release}}
+const audioPack=(index:number,id=release.id)=>path+'/assets/restricted/'+id+'/'+Math.floor(index/tracksPerFile)+'.bin'
 const switchPath=()=>'.local/switch-fixture/'+path.split('/').at(-1)
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
 const person={id:randomUUID(),email:'participant@example.invalid',app_metadata:{provider:'email'},user_metadata:{},aud:'authenticated'}
@@ -14,13 +21,13 @@ const b64=(value:object)=>Buffer.from(JSON.stringify(value)).toString('base64url
 function token(user:string,sid:string){
  return [b64({alg:'test',typ:'JWT'}),b64({session_id:sid,sub:user,exp:Math.floor(Date.now()/1000)+3600}),b64({local:true})].join('.')
 }
-type State={allowed:boolean,admin:boolean,opened:boolean,limit:boolean,offline:boolean,packs:number,syncs:number,requests:number,revision:number,documents:Record<string,unknown>,corrupt:boolean,upgrade?:Release}
+type State={allowed:boolean,admin:boolean,opened:boolean,paused?:boolean,limit:boolean,offline:boolean,packs:number,syncs:number,requests:number,revision:number,documents:Record<string,unknown>,corrupt:boolean,upgrade?:Release,clips?:number,track?:number,staleClips?:number}
 const state=():State=>({allowed:true,admin:false,opened:true,limit:false,offline:false,packs:0,syncs:0,requests:0,revision:0,documents:{},corrupt:false})
 const contextError=(page:Page)=>page.on('pageerror',error=>console.error('Page error',error.message.slice(0,180)))
 // WebKit may let its service worker handle a fetch before Playwright's
 // route interceptor. Intercept the two transports in the test document
 // instead, leaving the real installation, offline cache and app code intact.
-type Reply={status?:number,body?:string,contentType?:string,path?:string,json?:unknown,headers?:Record<string,string>}
+type Reply={status?:number,body?:string|Buffer,contentType?:string,path?:string,json?:unknown,headers?:Record<string,string>}
 type Wire={request:()=>{url:()=>string,headers:()=>Record<string,string>,postDataJSON:()=>Record<string,string>},
  fulfill:(res:Reply)=>Promise<void>,abort:()=>Promise<void>}
 async function transport(page:Page,name:'entry'|'database',serve:(route:Wire)=>Promise<void>){
@@ -35,14 +42,15 @@ async function transport(page:Page,name:'entry'|'database',serve:(route:Wire)=>P
    fulfill:async res=>{result=res},
    abort:async()=>{result=undefined}
   })
-  if(result?.path)return {bytes:readFileSync(result.path).toString('base64')}
+  if(Buffer.isBuffer(result?.body))return {bytes:result.body.toString('base64'),contentType:result.contentType}
+  if(result?.path)return {bytes:readFileSync(result.path).toString('base64'),contentType:result.contentType}
   return result
  })
 }
 async function webkitTransport(page:Page){
  if(page.context().browser()?.browserType().name()!=='webkit')return
  await page.addInitScript(()=>{
-  type Mock=(url:string,headers:Record<string,string>,body:string)=>Promise<(Reply&{bytes?:string})|undefined>
+  type Mock=(url:string,headers:Record<string,string>,body:string)=>Promise<(Omit<Reply,'body'>&{body?:string,bytes?:string})|undefined>
   const bindings=window as unknown as {__wireentry:Mock,__wiredatabase:Mock}
   const builtin=window.fetch.bind(window)
   window.fetch=async(input,init)=>{
@@ -76,10 +84,29 @@ async function install(page:Page,s=state(),account=person){
   }
   if(!s.allowed||!route.request().headers().authorization)return ok({allowed:false},403)
   if(url.pathname==='/api/access')return ok({allowed:true,release:s.opened?s.upgrade??release:null,admin:s.admin,channel:'beta',user:account.id,session:sid,now:Date.now()})
+  const selected=s.upgrade??release
+  const prefix='/api/audio/'+selected.id+'/'
+  if(url.pathname.startsWith('/api/audio/')&&!url.pathname.startsWith(prefix)){
+   s.staleClips=(s.staleClips??0)+1
+   return ok({},403)
+  }
+  if(s.opened&&url.pathname.startsWith(prefix)){
+   const ordinal=url.pathname.slice(prefix.length)
+   if(!/^(0|[1-9]\d{0,5})$/.test(ordinal))return ok({},404)
+   const index=Number(ordinal)
+   const file=audioPack(index,selected.id)
+   if(!existsSync(file))return ok({},404)
+   const clip=packTrack(Uint8Array.from(readFileSync(file)).buffer,index%tracksPerFile)
+   if(!clip)return ok({},404)
+   s.clips=(s.clips??0)+1
+   s.track=index
+   return route.fulfill({body:Buffer.from(clip),contentType:'audio/mpeg'})
+  }
   if(s.opened&&url.pathname==='/api/pack/'+(s.upgrade??release).id){
    s.packs++
    if(s.corrupt)return route.fulfill({body:'partial'})
-   return route.fulfill({path:s.upgrade?switchPath()+'/test.zip':path+'/assets/restricted/'+release.id+'.zip',contentType:'application/octet-stream'})
+   const packed=selected.id===release.id||selected.id===priorTrial?.release.id
+   return route.fulfill({path:packed?path+'/assets/restricted/'+selected.id+'.zip':switchPath()+'/test.zip',contentType:'application/octet-stream'})
   }
   return ok({},404)
  })
@@ -100,7 +127,11 @@ async function install(page:Page,s=state(),account=person){
     members.push({address:inbox,status:s.opened?'waiting':'closed',version:1,registered,invited:registered})
    }else if(op==='revoke'&&member){member.status='revoked';member.version++;member.revoked=new Date().toISOString()}
    else if(op==='restore'&&member){member.status=s.opened?'waiting':'closed';member.version++;member.revoked=undefined}
-   return reply({release:s.opened?release:null,checked:new Date().toISOString(),members,events:[],offlineHours:168,maxFriends:10,mailLimit:120,reserved:0,failed:0,report:{grades:[{name:'A2',total:5,complete:5,changed:0}],blocks:s.opened?[]:['기기 확인']}})
+   return reply({release:s.opened?release:null,checked:new Date().toISOString(),members,events:[],offlineHours:168,maxFriends:10,mailLimit:120,reserved:0,failed:0,
+    report:{grades:[{name:'A2',total:5,complete:5,changed:0}],blocks:s.opened?[]:['기기 확인'],
+     paused:s.paused?{security:false}:undefined,
+     upcoming:s.opened||s.paused?{title:'학습 장애 긴급 수정',candidate:'next-test',
+      grades:[{name:'A2',total:6,complete:5,changed:1}],blocks:['설치판 확인']}:undefined}})
   }
   if(/\/dayling_exchange(?:_page)?$/.test(url.pathname)){
    s.syncs++
@@ -128,8 +159,145 @@ async function code(page:Page,value='123456'){
 async function enter(page:Page,email=person.email){
  await requestCode(page,email)
  await code(page)
- await expect(button(page,'설정')).toBeVisible()
+ // First sign-in downloads, validates and persists the entire edition before
+ // the settings button can appear. Keep ordinary interactions on the short wait.
+ await expect(button(page,'설정')).toBeVisible({timeout:25000})
 }
+test('V01 T04 media preview decodes MP3 or reports the Windows WebKit media limitation',async({page},info)=>{
+ const s=await install(page)
+ await page.addInitScript(()=>{
+  Object.defineProperty(window,'speechSynthesis',{value:undefined,configurable:true})
+  const play=HTMLMediaElement.prototype.play
+  const seen=new WeakSet<HTMLMediaElement>()
+  HTMLMediaElement.prototype.play=function(){
+   if(!seen.has(this)){
+    seen.add(this)
+    this.addEventListener('ended',()=>{
+     if(this.currentTime<0.1)return
+     const log=document.body.dataset
+     log.mediaEnds=String(Number(log.mediaEnds??0)+1)
+     log.spokenSeconds=String(this.currentTime)
+     log.spokenRate=String(this.playbackRate)
+    })
+   }
+   return play.call(this)
+  }
+ })
+ await enter(page)
+ expect(s.clips??0).toBe(0)
+ await button(page,'설정').click()
+ const voice=page.getByRole('combobox',{name:'미국식 영어 음성'})
+ if(info.project.name==='safari-engine')await expect(voice).toHaveValue('dayling:course-media')
+ else await voice.selectOption('dayling:course-media')
+ await expect(page.getByText(/AI로 합성한 음성/)).toBeVisible()
+ const listen=button(page,'미리 듣기')
+ await listen.click()
+ if(process.platform==='win32'&&info.project.name==='safari-engine'&&await page.evaluate(()=>typeof AudioContext==='undefined')){
+  // WinCairo cannot play object URLs. No native engine was supplied here,
+  // so it must report failure and permit another explicit attempt.
+  await expect(page.getByRole('alert')).toContainText('음성을 재생할 수 없어요')
+  await expect(listen).toBeEnabled()
+  expect(s.clips).toBe(1)
+  await expect(page.locator('body')).not.toHaveAttribute('data-media-ends','1')
+  return
+ }
+ await expect(page.locator('body')).toHaveAttribute('data-media-ends','1')
+ expect(Number(await page.locator('body').getAttribute('data-spoken-seconds'))).toBeGreaterThan(.7)
+ await page.getByRole('slider',{name:/재생 속도/}).press('ArrowLeft')
+ await listen.click()
+ await expect(page.locator('body')).toHaveAttribute('data-media-ends','2')
+ expect(Number(await page.locator('body').getAttribute('data-spoken-rate'))).toBeCloseTo(.9)
+ expect(s.clips).toBe(1)
+ await expect(page.getByRole('alert')).toHaveCount(0)
+})
+test('V01 T04 a playback context decodes the course clip, measures real output and releases the speaker',async({page,browserName})=>{
+ const s=await install(page)
+ await page.addInitScript(()=>{
+  Object.defineProperty(navigator,'userAgent',{value:'iPhone',configurable:true})
+  Object.defineProperty(window,'speechSynthesis',{value:undefined,configurable:true})
+  const context={type:'auto'}
+  Object.defineProperty(navigator,'audioSession',{value:context,configurable:true})
+  const body=()=>document.body.dataset
+  const log=(seconds:number,energy:number)=>{
+   body().decoded=String(seconds)
+   body().energy=String(energy)
+   body().mediaRole=context.type
+  }
+  if(typeof AudioContext==='undefined'){
+   // The Windows WebKit port lacks Web Audio. Exercise event ordering and
+   // the PCM fallback boundary only. Chromium below decodes real bytes.
+   class Context extends EventTarget{
+    currentTime=0
+    state='running'
+    destination={}
+    async decodeAudioData(data:ArrayBuffer){
+     if(new Uint8Array(data)[0]!==255)throw Error('Missing MP3')
+     log(1,0)
+     return {duration:1}
+    }
+    createBufferSource(){
+     const source={connect(){},disconnect(){},stop(){},onended:(()=>{}) as null|(()=>void),
+      start:()=>setTimeout(()=>{this.currentTime=1;source.onended?.()},40)}
+     return source
+    }
+    async close(){this.state='closed';body().closed='yes'}
+   }
+   Object.defineProperty(window,'AudioContext',{value:Context})
+  }else{
+   const decode=AudioContext.prototype.decodeAudioData
+   const close=AudioContext.prototype.close
+   AudioContext.prototype.decodeAudioData=async function(bytes:ArrayBuffer){
+    const data=await decode.call(this,bytes)
+    log(data.duration,data.getChannelData(0).reduce((peak,x)=>Math.max(peak,Math.abs(x)),0))
+    return data
+   }
+   AudioContext.prototype.close=function(){body().closed='yes';return close.call(this)}
+  }
+ })
+ await enter(page)
+ await button(page,'설정').click()
+ await button(page,'미리 듣기').click()
+ await expect(page.locator('body')).toHaveAttribute('data-media-role','playback')
+ await expect(page.locator('body')).toHaveAttribute('data-closed','yes')
+ expect(s.clips).toBe(1)
+ const state=await page.evaluate(()=>({
+  measured:Number(document.body.dataset.decoded),peak:Number(document.body.dataset.energy),
+  type:(navigator as Navigator&{audioSession:{type:string}}).audioSession.type
+ }))
+ expect(state.measured).toBeGreaterThan(.7)
+ if(browserName==='chromium')expect(state.peak).toBeGreaterThan(.1)
+ expect(state.type).toBe('auto')
+ expect(s.track).toBe(0)
+ await expect(page.getByRole('alert')).toHaveCount(0)
+ // A lightweight local rehearsal contains one group. Every full build,
+ // including the actual candidate, must play the home sentence as well.
+ if(!process.env.DAYLING_CANDIDATE&&!existsSync(audioPack(tracksPerFile)))return
+ const zip=unzipSync(readFileSync(path+'/assets/restricted/'+release.id+'.zip'),{filter:f=>f.name==='material.json'})
+ const material=JSON.parse(new TextDecoder().decode(zip['material.json'])) as StudyMaterial
+ const lines=courseLines(material,material.audio?.uses)
+ expect(material.audio?.count).toBe(lines.size)
+ await page.getByRole('link',{name:'홈',exact:true}).click()
+ const row=page.locator('.expression .english-line')
+ const sentence=await row.locator('[lang="en"]').innerText()
+ const index=lines.get(mediaKey(sentence))
+ expect(index).toBeGreaterThan(0)
+ for(let n=0;n<2;n++){
+  await page.evaluate(()=>{for(const key of ['decoded','closed','energy','mediaRole'])delete document.body.dataset[key]})
+  await row.getByRole('button',{name:'발음 듣기'}).click()
+  await expect(page.locator('body')).toHaveAttribute('data-media-role','playback')
+  await expect(page.locator('body')).toHaveAttribute('data-closed','yes')
+  expect(s.track).toBe(index)
+  expect(s.clips).toBe(2)
+  const observed=await page.evaluate(()=>({
+   seconds:Number(document.body.dataset.decoded),peak:Number(document.body.dataset.energy),
+   type:(navigator as Navigator&{audioSession:{type:string}}).audioSession.type
+  }))
+  expect(observed.seconds).toBeGreaterThan(.4)
+  if(browserName==='chromium')expect(observed.peak).toBeGreaterThan(.08)
+  expect(observed.type).toBe('auto')
+ }
+ await expect(page.getByRole('alert')).toHaveCount(0)
+})
 test('T03 T04 guest installation, generic email, wrong code, limit and closed entry',async({page},info)=>{
  const s=await install(page)
  await page.goto('/#manage')
@@ -178,7 +346,40 @@ test('T02 prelaunch operator enrolls, searches, revokes and explicitly restores 
  expect(s.packs).toBe(0)
  expect(s.syncs).toBe(0)
 })
-test('T05 verified introduction, locked selectors, private cache and no preview or admin controls',async({page},info)=>{
+test('T02 T10 operator sees the live and staged versions separately without changing the invitation',async({page},info)=>{
+ const s=await install(page)
+ s.admin=true
+ await enter(page)
+ await button(page,'설정').click()
+ await button(page,'초대 관리').click()
+ const live=page.locator('section').filter({has:page.getByRole('heading',{name:'배포 현황'})})
+ const pending=page.getByRole('region',{name:'다음 배포'})
+ await expect(live).toContainText(release.app)
+ await expect(live).toContainText('5 / 5 · 100.00%')
+ await expect(live).not.toContainText('설치판 확인')
+ await expect(pending).toContainText('학습 장애 긴급 수정 · next-test')
+ await expect(pending).toContainText('5 / 6 · 83.33%')
+ await expect(pending).toContainText('설치판 확인')
+ await page.getByLabel('초대할 이메일').fill('person@example.invalid')
+ await button(page,'등록').click()
+ await expect(button(page,'초대 안내 복사')).toBeEnabled()
+ await page.evaluate(()=>{Object.defineProperty(navigator,'clipboard',{value:undefined})})
+ await button(page,'초대 안내 복사').click()
+ const message=await page.getByLabel('지인에게 공유할 안내').inputValue()
+ expect(message).toContain(intro?'A2까지':'C2까지')
+ expect(message).not.toMatch(/@|next-test/)
+ await page.screenshot({path:'.local/transition-'+info.project.name+'.png',fullPage:true})
+ s.paused=true
+ s.opened=false
+ await button(page,'새로고침').click()
+ await expect(live).toContainText('일시 중지')
+ await expect(pending).toContainText('수정본을 시험하고 있어요')
+ await expect(pending).not.toContainText('계속 학습할 수 있어요')
+ await expect(page.getByLabel('지인에게 공유할 안내')).toHaveCount(0)
+ await expect(page.getByText('학습 화면 열기')).toHaveCount(0)
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+})
+test('T05 verified grade range and selectors, private cache and no preview or admin controls',async({page},info)=>{
  const s=await install(page)
  await enter(page)
  await expect(page.getByText('입문 단어 익히기')).toBeVisible()
@@ -189,7 +390,7 @@ test('T05 verified introduction, locked selectors, private cache and no preview 
  const select=page.locator('select').filter({has:page.locator('option[value="6"]')}).first()
  for(let n=0;n<7;n++){
   const option=select.locator('option[value="'+n+'"]')
-  if(n>2){await expect(option).toBeDisabled();await expect(option).toContainText('준비 중')}
+  if(intro&&n>2){await expect(option).toBeDisabled();await expect(option).toContainText('준비 중')}
   else await expect(option).toBeEnabled()
  }
  await expect(page.getByText(/검토 중 포함/)).toHaveCount(0)
@@ -320,11 +521,11 @@ test('T12 service failure retains unsent changes, the same account retries',asyn
  await expect.poll(()=>JSON.stringify(s.documents)).toContain('저장 확인')
 })
 
-test('T05 A2 diagnostic ceiling and no questions from further grades',async({page})=>{
+test('T05 diagnostic respects the current release ceiling and avoids repeats',async({page})=>{
  const s=await install(page)
  await enter(page)
  await button(page,'실력 진단').click()
- await expect(page.getByRole('dialog')).toContainText('베타에서 확인할 수 있는 최고 수준은 A2예요')
+ await expect(page.getByRole('dialog')).toContainText(intro?'베타에서 확인할 수 있는 최고 수준은 A2예요':'검증된 어휘만 포함해요.')
  await page.getByRole('button',{name:/진단 시작하기/}).click()
  const seen=new Set<string>()
  for(let i=0;i<14;i++){
@@ -350,8 +551,10 @@ test('T05 A2 diagnostic ceiling and no questions from further grades',async({pag
   await page.locator('.choices button').filter({hasText:new RegExp('^\\s*\\d\\s*'+question.sense.replace(/[.*+?^$()|[\]\\]/g,'\\$&')+'\\s*$')}).click()
   await button(page,'확인').click()
  }
- await expect(page.locator('.score')).toHaveText('A2')
- await expect(page.getByText(/베타에서 확인할 수 있는 최고 수준은 A2예요/)).toBeVisible()
+ await expect(page.locator('.score')).toHaveText(intro?'A2':'C2')
+ const ceiling=page.getByText(/베타에서 확인할 수 있는 최고 수준은 A2예요/)
+ if(intro)await expect(ceiling).toBeVisible()
+ else await expect(ceiling).toHaveCount(0)
  expect(s.requests).toBe(2)
 })
 test('T07 two isolated browsers submit offline then reconnect in reverse order and preserve notes and first score',async({page,browser})=>{
@@ -442,25 +645,43 @@ test('T10 stages all four selectors together, survives a failed update and rolls
  const answer=await marked.textContent()
  const original=page.url()
  await page.evaluate(()=>globalThis.daylingAccess?.flush?.())
- s.upgrade=JSON.parse(readFileSync(switchPath()+'/test.json','utf8'))
+ const prior=JSON.parse(readFileSync(switchPath()+'/test.json','utf8')) as Release
+ s.upgrade=prior
  s.corrupt=true
  await page.evaluate(()=>globalThis.daylingAccess!.check())
  await expect(marked).toHaveAttribute('aria-pressed','true')
  expect(await page.evaluate(()=>globalThis.daylingAccess!.status().issue)).toContain('이전 버전')
+ const listenDuringSwitch=async()=>{
+  const received=await page.evaluate(async()=>{
+   const api=globalThis.daylingAccess!
+   return (await api.audio!(0,new AbortController().signal))?.size??0
+  })
+  expect(received).toBe(0)
+  expect(s.staleClips??0).toBe(0)
+  await expect(marked).toHaveAttribute('aria-pressed','true')
+ }
+ await listenDuringSwitch()
  s.corrupt=false
  await page.evaluate(()=>globalThis.daylingAccess!.check())
  expect(page.url()).toBe(original)
- expect(await page.evaluate(()=>globalThis.daylingAccess!.status())).toMatchObject({version:{scope:'intro'},update:true})
- await expect(marked).toHaveAttribute('aria-pressed','true')
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status())).toMatchObject({version:{scope:release.scope},update:true})
+ await listenDuringSwitch()
  await page.reload()
  await expect(marked).toHaveAttribute('aria-pressed','true')
  expect(await marked.textContent()).toBe(answer)
- expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version.scope)).toBe('all')
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(prior)
+ if(existsSync(audioPack(0,prior.id))){
+  const bytes=await page.evaluate(async()=>(
+   await globalThis.daylingAccess!.audio!(0,new AbortController().signal))?.size)
+  const bucket=Uint8Array.from(readFileSync(audioPack(0,prior.id))).buffer
+  expect(bytes).toBe(packTrack(bucket,0)!.byteLength)
+  expect(s.staleClips??0).toBe(0)
+ }
  await button(page,'학습 나가기').click()
  await button(page,'저장하고 나가기').click()
  await page.getByRole('link',{name:'학습',exact:true}).click()
  const select=page.locator('select').filter({has:page.locator('option[value="6"]')}).first()
- for(let n=3;n<7;n++)await expect(select.locator('option[value="'+n+'"]')).toBeEnabled()
+ for(let n=3;n<7;n++)await expect(select.locator('option[value="'+n+'"]')).toBeEnabled({enabled:prior.scope==='all'})
  await page.getByRole('link',{name:'홈',exact:true}).click()
  await button(page,'이어서 학습하기').click()
  await page.locator('.choices button').last().click()
@@ -469,9 +690,114 @@ test('T10 stages all four selectors together, survives a failed update and rolls
  await page.evaluate(()=>globalThis.daylingAccess!.check())
  await page.reload()
  await expect(page.locator('.choices button').last()).toHaveAttribute('aria-pressed','true')
- expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version.scope)).toBe('intro')
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(release)
+ expect(s.staleClips??0).toBe(0)
 })
 
+if(priorTrial)test('T10 a staged introductory trial retains a real earlier package, sign-in, score and draft',async({page})=>{
+ test.setTimeout(90000)
+ const s=await install(page)
+ s.upgrade=priorTrial.release
+ await enter(page)
+ await ready(page)
+ const requests=s.requests
+ expect(requests).toBe(2)
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(priorTrial.release)
+ await button(page,'학습 시작하기').click()
+ await page.locator('.choices button').first().click()
+ await button(page,'확인').click()
+ await button(page,'다음').click()
+ const attempts=()=>Object.entries(s.documents).filter(([key])=>key.startsWith('attempts/'))
+ await expect.poll(()=>attempts().length,{timeout:18000}).toBe(1)
+ const first=structuredClone(attempts())
+ const picked=page.getByRole('textbox',{name:'내 답'})
+ const label='unfinished answer'
+ await picked.fill(label)
+ const url=page.url()
+ await page.evaluate(()=>globalThis.daylingAccess!.flush?.())
+ s.upgrade=undefined
+ s.corrupt=true
+ await page.evaluate(()=>globalThis.daylingAccess!.check())
+ await expect(picked).toHaveValue(label)
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status().issue)).toContain('이전 버전')
+ s.corrupt=false
+ await page.evaluate(()=>globalThis.daylingAccess!.check())
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status())).toMatchObject({version:priorTrial.release,update:true})
+ await page.reload()
+ await expect(picked).toHaveValue(label,{timeout:25000})
+ expect(page.url()).toBe(url)
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(release)
+ expect(await page.evaluate(async()=>(await globalThis.daylingAccess!.audio!(0,new AbortController().signal))?.size)).toBeGreaterThan(0)
+ expect(s.staleClips??0).toBe(0)
+ expect(s.requests).toBe(requests)
+ await button(page,'확인').click()
+ await expect.poll(()=>attempts().length,{timeout:18000}).toBe(2)
+ expect(attempts()).toContainEqual(first[0])
+})
+
+if(!intro)test('T10 retains a graded C2 answer through a rollback, a new sync and reopening all grades',async({page})=>{
+ test.setTimeout(100000)
+ const s=await install(page)
+ await enter(page)
+ await ready(page)
+ await page.getByRole('link',{name:'학습',exact:true}).click()
+ await page.getByLabel('어휘 수준').selectOption('6')
+ await page.getByRole('link',{name:'홈',exact:true}).click()
+ await expect(page.locator('.hero')).toContainText('직접 선택한 C2')
+ await button(page,'학습 시작하기').click()
+ const first=page.locator('.choices button').first()
+ await first.click()
+ const lesson=new URL(page.url()).hash
+ await button(page,'확인').click()
+ const label=page.locator('.result-label')
+ await expect(label).toBeVisible()
+ const result=await label.innerText()
+ await button(page,'학습 나가기').click()
+ await button(page,'저장하고 나가기').click()
+ await button(page,'설정').click()
+ const sync=async()=>{
+  await expect(button(page,'지금 동기화')).toBeEnabled()
+  const n=s.syncs
+  await button(page,'지금 동기화').click()
+  await expect.poll(()=>s.syncs).toBeGreaterThan(n)
+  await expect(page.locator('#account')).toContainText('미전송 0건')
+ }
+ await sync()
+ const attempts=()=>Object.entries(s.documents).filter(([key])=>key.startsWith('attempts/'))
+ const previous=structuredClone(attempts())
+ expect(previous).toHaveLength(1)
+ const swap=async(edition?:Release)=>{
+  s.upgrade=edition
+  await page.evaluate(()=>globalThis.daylingAccess!.check())
+  expect(await page.evaluate(()=>globalThis.daylingAccess!.status().update)).toBe(true)
+  await page.reload()
+  await ready(page)
+  expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(edition??release)
+  await page.evaluate(hash=>{location.hash=hash},lesson)
+ }
+ const prior=JSON.parse(readFileSync(switchPath()+'/test.json','utf8')) as Release
+ await swap(prior)
+ if(prior.scope==='intro'){
+  await expect(page.getByText('학습 기록을 찾지 못했어요')).toBeVisible()
+  await expect(label).toHaveCount(0)
+  await button(page,'홈으로').click()
+  await expect(page.getByText('이어서 학습하기')).toHaveCount(0)
+  await expect(page.locator('.hero')).not.toContainText('직접 선택한 C2')
+ }else{
+  await expect(label).toHaveText(result)
+  await button(page,'학습 나가기').click()
+  await button(page,'저장하고 나가기').click()
+ }
+ await button(page,'설정').click()
+ await page.getByLabel('표시 이름').fill('이전 버전에서 저장')
+ await button(page,'이름 저장').click()
+ await sync()
+ await expect.poll(()=>JSON.stringify(s.documents)).toContain('이전 버전에서 저장')
+ expect(attempts()).toEqual(previous)
+ await swap()
+ await expect(label).toHaveText(result)
+ expect(attempts()).toEqual(previous)
+})
 test('T04 T05 restores mixed backups without exposing reserved meanings, URL sets, choices or counts',async({page})=>{
  const s=await install(page)
  await enter(page)

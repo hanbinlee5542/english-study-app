@@ -1,0 +1,64 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@5
+base-parameter|매개변수|0|1tx9ms1
+base-implication|함의|0|17wn8u1
+base-competence|역량|0|2r4d38
+base-executive|행정의|0|cj68nk
+base-distribution|유통|0|te3mve
+base-obligation|의무|0|mcyhqk
+base-milestone|주요 단계|0|1ynw28n
+base-benchmark|기준점|0|qcna4a
+base-delegate|대표|0|8elpkl
+base-comply|따르다|0|1q33rvy
+base-terminate|종료하다|0|5lawxv
+base-proactive|주도적인|0|9r0h6h
+base-retrieve|불러오다|0|12e35nt
+base-execute|실행하다|0|19qjazt
+base-eliminate|제거하다|0|x4puvj
+base-disrupt|중단시키다|0|r6a94l
+base-anesthesia|마취|0|wa6nlb
+base-partition|분할 영역|0|hh79mk
+base-encoding|인코딩|0|grpfwl
+base-decoding|디코딩|0|tp10gr
+base-workaround|임시 해결책|0|2loejy
+base-augment|늘리다|0|oshoty
+base-parse|구문을 분석하다|0|1ovfslp
+base-operational|운영상의|0|oen4g6
+base-unprecedented|전례 없는|0|1gznuqa
+base-sanction|승인|0|1kez6yf
+base-sanction|제재하다|0|1h9gd89
+base-sentimental|감상적인|0|118z0xz
+base-self-confident|자신감 있는|0|j8jv2r
+base-regretful|후회하는|0|1lvr7m8
+base-wary|조심하는|0|hx1x9p
+base-provoke|자극하다|0|hqtpv4
+base-vivid|생생한|0|1i5ku68
+base-jurisdiction|관할권|0|1a59075
+base-executor|유언 집행인|0|1etp5zi
+base-acquit|무죄를 선고하다|0|y9ee95
+base-procedural|절차상의|0|onhhsb
+base-cohesion|결속력|0|11m304h
+base-discriminate|차별하다|0|fpkvw2
+base-parliamentary|의회의|0|4f5do4
+base-ethics|윤리|0|z8aeul
+base-intimidation|협박|0|zv47qh
+base-explicitly|명시적으로|0|sefk8e
+base-attest|증언하다|0|11hk52v
+base-aspiration|포부|0|oy2zdx
+base-restructure|구조를 개편하다|0|1xq7xft
+base-unforeseen|예상하지 못한|0|axxsrw
+base-degrade|저하되다|0|1bfdn6y
+base-barometer|기압계|0|bdj9er
+base-blustery|바람이 거세게 부는|0|88beg0
+base-torrential|억수같이 쏟아지는|0|4iaqtb
+base-tundra|툰드라|0|sdwu4d
+base-peat|이탄|0|1tzzaqg
+base-pollination|수분|0|ecrvv
+base-pollinator|꽃가루 매개자|0|1598x48
+base-reforestation|재조림|0|1gsbpip
+base-haystack|건초 더미|0|1hgs0zl
+base-microbe|미생물|0|rztsfn
+base-invasive|침입성의|0|1r0kzq4
+base-muzzle|동물의 주둥이|0|1tgg49
+base-gibbon|긴팔원숭이|0|1cd7v91
+base-feline|고양이의|0|coe4yi

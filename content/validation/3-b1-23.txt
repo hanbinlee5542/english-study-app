@@ -1,0 +1,128 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-inactive|비활성 상태인|0|1ipo8vk
+base-missing|빠진|0|driol2
+base-random|무작위의|0|3syszu
+base-real-time|실시간의|0|1vtzxi0
+base-parallel|평행한|0|kkmtg8
+base-thrill|짜릿함|0|1g74m2x
+base-organizer|정리함|0|htoqbz
+base-household|가구|0|1uugjob
+base-outsider|외부인|0|vy2ffq
+base-toddler|걸음마를 배우는 아이|0|1daxhc4
+base-retiree|은퇴자|0|17up4y1
+base-pensioner|연금 수령자|0|pmpbb8
+base-guardian|보호자|0|6nh7o0
+base-orphan|고아|0|1f91kf4
+base-descendant|후손|0|15y1rgo
+base-gender|성별|0|2r6u3m
+base-worship|예배|0|1o8jyff
+base-prejudice|편견|0|53snyq
+base-stereotype|고정관념|0|q5l2ow
+base-bias|편향|0|1ra2jyh
+base-discrimination|차별|0|1vyru0e
+base-racism|인종 차별|0|15on2en
+base-liberty|자유|0|7ft5yx
+base-solidarity|연대|0|iz8fu7
+base-sewage|하수|0|1ebwg7v
+base-landfill|쓰레기 매립지|0|tvjx71
+base-dump|쓰레기장|0|13o7cn6
+base-renovation|개보수|0|p0ula
+base-publicity|홍보|0|16xpqrx
+base-nonprofit|비영리 단체|0|dku0wn
+base-allowance|수당|0|12pql0r
+base-outreach|지역 사회 지원 활동|0|1b312fk
+base-adopt|입양하다|0|1wcjwq4
+base-evacuate|대피하다|0|1og3vjk
+base-ethnic|민족의|0|k8hmtj
+base-diverse|다양한|0|1wl02ym
+base-unemployed|실업 상태인|0|ms0140
+base-passive|수동적인|0|12di23e
+base-passive|수동의|0|1tqipc6
+base-charitable|자선의|0|16dexov
+base-angrily|화를 내며|0|1hb4e4f
+base-proudly|자랑스럽게|0|10x4rpd
+base-closely|주의 깊게|0|pof6xl
+base-openly|솔직하게|0|1l0wf6d
+base-lack|부족|0|j96ejq
+base-suggestion|제안|0|1lj5uk1
+base-tone|어조|0|189rjpm
+base-tone|음색|0|wey0by
+base-mixed|복잡한|0|uhh59
+base-cheery|명랑한|0|1fsd80o
+base-unsure|확신이 없는|0|1wkrjoz
+base-union|노조|0|sxwv7h
+base-courtroom|법정|0|1qw0z4u
+base-taxpayer|납세자|0|69ycbo
+base-division|사업부|0|oknz99
+base-founder|설립자|0|bretb6
+base-trainer|교육 담당자|0|103lkam
+base-recruiter|채용 담당자|0|hs7wcl
+base-storeroom|창고|0|14kggbk
+base-booking|예약|0|1pzlbue
+base-freelancer|자유 계약자|0|8u7inp
+base-paycheck|급여|0|15vokfe
+base-handbook|안내서|0|181ldqp
+base-workstation|개인 작업대|0|i2us2b
+base-bookkeeper|장부 담당자|0|1tjwxtd
+base-entry|항목|0|9pn1wp
+base-lifestyle|생활 방식|0|13tv26p
+base-section|부분|0|t4vp3r
+base-geometry|기하학|0|tb3c4y
+base-recorder|녹음기|0|suxec
+base-testing|검사|0|1iyishz
+base-understanding|이해|0|sqggka
+base-instruct|가르치다|0|19xg49l
+base-recite|암송하다|0|zv9gqj
+base-blank|빈|0|1d1zhsa
+base-educational|교육의|0|154shol
+base-camcorder|캠코더|0|17jhx6u
+base-downpour|폭우|0|h5xog6
+base-twilight|황혼|0|10uvscx
+base-sundown|해 질 녘|0|1smsndf
+base-humidity|습도|0|112fcnm
+base-moisture|수분|0|1xh7jth
+base-sandstorm|모래 폭풍|0|1mpm5sr
+base-compass|나침반|0|1itkdko
+base-pole|극|0|1ygkz2z
+base-moist|촉촉한|0|riy8p4
+base-riverbed|강바닥|0|1705vcy
+base-dam|댐|0|b3szf1
+base-glacier|빙하|0|18q9o2t
+base-iceberg|빙산|0|w89cl9
+base-wilderness|야생의 땅|0|isw5oe
+base-seabird|바닷새|0|zv6nhk
+base-overflow|넘치다|0|ug1cm6
+base-thaw|녹다|0|1txwe6z
+base-freshwater|민물의|0|11uiwbl
+base-saltwater|바닷물의|0|8mb83a
+base-ivy|담쟁이덩굴|0|1xlnwf0
+base-pinecone|솔방울|0|zrtxq6
+base-grasshopper|메뚜기|0|d6okjc
+base-absorb|흡수하다|0|1xtzddj
+base-conveyor|컨베이어|0|3vbna2
+base-handlebars|자전거 핸들|0|14s4j3k
+base-yolk|노른자|0|1ibt3h2
+base-companionship|동료애|0|8ogyql
+base-dash|내달리다|0|1vqpjo6
+base-foal|망아지|0|2lyo1b
+base-livestock|가축|0|9urraf
+base-den|동물의 굴|0|15vrbaa
+base-squeak|찍찍거리다|0|11n5y1y
+base-funnel|깔때기|0|76frml
+base-chunk|덩어리|0|1ggo71u
+base-scrape|긁어내다|0|6xk4oh
+base-rosemary|로즈메리|0|kcshlv
+base-scallion|실파|0|s7il4w
+base-margarine|마가린|0|1intlqk
+base-meatball|미트볼|0|12ceqb2
+base-drumstick|닭다리|0|1hjradq
+base-cashew|캐슈너트|0|1lbwrxb
+base-bungalow|단층집|0|munseq
+base-listing|채용 공고|0|171s8ij
+base-interior|내부|0|1wi5c8r
+base-veranda|베란다|0|1n034z7
+base-awning|차양|0|1u8akfp
+base-drainpipe|배수관|0|1eof98t
+base-latch|빗장|0|4mxb1y
+base-drape|커튼|0|i9hmef

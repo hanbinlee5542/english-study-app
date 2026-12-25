@@ -18,7 +18,7 @@ base-chop|잘게 썰다|0|5i9lng
 base-weigh|무게를 재다|0|14t6bwb
 base-smooth|매끄러운|0|eu8988
 base-suit|적합하다|0|11yhlef
-base-credit|공로|0|183a6yu
+base-credit|공로|0|1k73vyb
 base-purchase|구매|0|1i7pnrm
 base-fee|수수료|0|6fj4sn
 base-advertising|광고|0|1n2iy8a
@@ -26,7 +26,7 @@ base-stock|재고|0|u9w24s
 base-review|검토하다|0|l3sakb
 base-clerk|점원|0|vb1f6q
 base-promote|승진시키다|0|116g4cy
-base-original|원래의|0|b1mqai
+base-original|원래의|0|1ieqzrw
 base-port|연결 단자|0|qcxjle
 base-bank|강둑|0|18qjjmu
 base-search|검색|0|m7b4n2
@@ -48,7 +48,7 @@ base-inspiration|영감|0|t5mxo4
 base-stretch|늘리다|0|4l1btv
 base-advanced|첨단의|0|pvgfav
 base-task|과업|0|m87qsu
-base-admission|입장|0|1r9rqwl
+base-admission|입장|0|1w54m00
 base-attendance|출석|0|146x7ky
 base-rank|순위|0|1gqapra
 base-object|목적어|0|1cohypz
@@ -183,7 +183,7 @@ base-flattering|잘 어울리는|0|kimnd4
 base-economical|경제적인|0|d23eun
 base-megabyte|메가바이트|0|1lteqh7
 base-roaming|로밍|0|195e5r7
-base-directory|목록|0|1q86p1h
+base-directory|목록|0|1fwv3s4
 base-row|노를 젓다|0|da2l91
 base-statistic|통계 수치|0|1pwzlum
 base-percentage|백분율|0|1m179xw
@@ -202,7 +202,7 @@ base-gently|부드럽게|0|17xvwv3
 base-acceptable|받아들일 수 있는|0|1qyr49k
 base-stressful|스트레스가 많은|0|10gzpif
 base-crossing|횡단|0|1e15uus
-base-setup|설치|0|2cn63c
+base-setup|설치|0|10af4hk
 base-memo|메모|0|36ic3a
 base-manufacture|제조하다|0|1m34bvx
 base-organized|정리를 잘하는|0|okacw0

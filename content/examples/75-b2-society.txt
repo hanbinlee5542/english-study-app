@@ -1,0 +1,47 @@
+municipality|Each municipality sets its own schedule for waste collection.|각 지방 자치 단체는 쓰레기 수거 일정을 자체적으로 정해요.
+mayoralty councilor|The councilor is running for the mayoralty.|그 지방 의회 의원은 시장 선거에 출마했어요.
+commissioner|The commissioner voted against the proposal.|그 위원은 제안에 반대표를 던졌어요.
+presidency|Three candidates are competing for the presidency.|세 후보가 대통령직을 놓고 경쟁하고 있어요.
+senate congressman|The congressman hopes to win a seat in the Senate.|그 하원 의원은 상원 진출을 희망해요.
+legislature|The state legislature passed the budget.|주의회가 예산안을 통과시켰어요.
+legislator constituency|The legislator met with voters in her constituency.|그 의원은 자신의 선거구에서 유권자들을 만났어요.
+ambassador diplomat|The diplomat was appointed ambassador to Canada.|그 외교관은 캐나다 주재 대사로 임명됐어요.
+diplomacy treaty|Months of diplomacy led to a peace treaty.|몇 달간의 외교 노력 끝에 평화 조약이 체결됐어요.
+alliance|The two countries formed an alliance.|두 나라는 동맹을 맺었어요.
+coalition opposition|The ruling coalition faced strong opposition to the plan.|연립 정부는 그 계획을 두고 거센 반대에 부딪혔어요.
+nomination|She accepted her party's nomination for president.|그녀는 소속 정당의 대통령 후보 지명을 수락했어요.
+nominee|Each nominee will speak for five minutes.|지명된 후보들은 각각 5분씩 발언할 거예요.
+electorate referendum|Most of the electorate voted in the referendum.|유권자의 대다수가 국민 투표에 참여했어요.
+turnout|Voter turnout was higher than expected.|투표율이 예상보다 높았어요.
+mandate|The council has a clear mandate to improve public transport.|의회는 대중교통을 개선할 명확한 권한을 부여받았어요.
+chamber|The upper chamber rejected the bill.|상원이 법안을 부결했어요.|두 원으로 이루어진 의회에서 upper chamber는 상원을 뜻해요.
+agency administration|The new administration created an agency to protect consumers.|새 행정부는 소비자 보호 기관을 신설했어요.
+bureau|She works in the city's housing bureau.|그녀는 시청 주택 담당 부서에서 일해요.
+bureaucracy|The author describes the growth of the state bureaucracy.|저자는 국가 관료제가 확대된 과정을 설명해요.
+constitution|Parliament voted to amend the constitution.|의회는 투표로 헌법을 개정하기로 했어요.
+monarchy dictatorship|The book traces the shift from monarchy to dictatorship.|그 책은 군주제에서 독재 체제로 바뀐 과정을 다뤄요.
+regime ideology|The regime used schools to spread its ideology.|그 정권은 이념을 퍼뜨리는 데 학교를 이용했어요.
+socialism capitalism|We compared different forms of socialism and capitalism.|우리는 사회주의와 자본주의의 다양한 형태를 비교했어요.
+nationalism|The course explores the rise of nationalism in Europe.|이 수업은 유럽에서 민족주의가 부상한 과정을 다뤄요.
+sovereignty|The agreement recognizes the island nation's sovereignty.|그 협정은 섬나라의 주권을 인정해요.
+autonomy|The region gained greater autonomy over local affairs.|그 지역은 지역 사안에 관해 더 많은 자치권을 얻었어요.
+boundary|The river marks the boundary between the two regions.|이 강이 두 지역의 경계를 이뤄요.
+frontier|Small trading posts appeared along the northern frontier.|북쪽 국경 지대에 작은 교역소들이 생겼어요.
+mainland colony|Ships carried goods from the island colony to the mainland.|배들은 섬에 있는 식민지에서 본토로 물자를 실어 날랐어요.
+dynasty|The dynasty lasted nearly three centuries.|그 왕조는 거의 3세기 동안 이어졌어요.
+monarch reign|The monarch's reign began during a period of peace.|그 군주의 통치는 평화로운 시기에 시작됐어요.
+revolution|The revolution brought an end to royal rule.|혁명으로 왕의 통치가 끝났어요.
+revolt|The new tax led to an armed revolt.|새 세금이 무장 반란으로 이어졌어요.
+rebellion|News of the rebellion reached the capital.|반란 소식이 수도에 전해졌어요.
+uprising|The museum has an exhibit about the workers' uprising.|박물관에는 노동자 봉기에 관한 전시가 있어요.
+riot|Many shops closed after the riot.|폭동이 일어난 뒤 많은 상점이 문을 닫았어요.
+embargo|The government lifted the trade embargo.|정부가 무역 금수 조치를 해제했어요.
+intervention|The debate focused on foreign intervention in the conflict.|토론은 분쟁에 대한 외국의 개입에 초점을 맞췄어요.
+invasion civilian:civilians|Thousands of civilians fled the city during the invasion.|침공이 벌어지자 민간인 수천 명이 도시를 떠나 피란길에 올랐어요.
+troop:troops|The troops returned home in winter.|부대는 겨울에 고국으로 돌아왔어요.
+veteran|My grandfather was a war veteran.|할아버지는 참전 군인이셨어요.
+casualty:casualties|The report listed the number of casualties on both sides.|보고서에는 양측의 사상자 수가 기록돼 있었어요.
+truce|The two sides agreed to a temporary truce.|양측은 일시 휴전에 합의했어요.
+ceasefire|The ceasefire took effect at midnight.|휴전이 자정부터 발효됐어요.
+reconciliation reunification|They saw reconciliation as a first step toward reunification.|그들은 화해를 재통일의 첫걸음으로 여겼어요.
+reconstruction|The reconstruction of the city took decades.|도시 재건에는 수십 년이 걸렸어요.

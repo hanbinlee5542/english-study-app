@@ -74,7 +74,7 @@ test('G02 — mobile flow caps seven verified entries and never expands an offli
  await page.setViewportSize({width:320,height:670})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
- await expect(button(page,'검증 완료만')).toHaveAttribute('aria-pressed','true')
+ await expect(page.getByRole('group',{name:'학습 자료 범위'})).toHaveCount(0)
  await expect(page.getByLabel('어휘 수준').locator('option:checked')).toContainText('Pre-A1')
  await expect(page.getByText('출제 가능 261개',{exact:true})).toBeVisible()
  await page.screenshot({path:'.local/grade-picker-320.png',scale:'css',animations:'disabled'})
@@ -111,7 +111,7 @@ test('G02 — mobile flow caps seven verified entries and never expands an offli
  await viewport(page)
 })
 
-test('G03 — mobile flow keeps an empty grade separate from a deliberate preview and restores it after refresh',async({page,context})=>{
+test('G03 — mobile flow widens to verified grades separately from preview and respects an explicit grade after refresh',async({page,context})=>{
  await page.setViewportSize({width:320,height:660})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
@@ -122,14 +122,19 @@ test('G03 — mobile flow keeps an empty grade separate from a deliberate previe
  await expect(button(page,'범위 넓히기')).toBeVisible()
  await page.screenshot({path:'.local/grade-zero-320.png',scale:'css',animations:'disabled'})
  await button(page,'범위 넓히기').click()
- await expect(button(page,'검토 중 포함')).toHaveAttribute('aria-pressed','true')
+ await expect(page.getByRole('group',{name:'학습 자료 범위'})).toHaveCount(0)
  await expect(button(page,'10문제 시작하기')).toBeEnabled()
- await expect(page.locator('.preview')).toContainText('검토 중인 자료 포함')
+ await expect(page.getByLabel('어휘 수준')).toHaveValue('-2')
+ await expect(page.locator('.preview')).toContainText('전체 수준')
+ await expect(page.locator('.preview')).not.toContainText('검토 중')
+ await page.reload()
+ await expect(page.getByLabel('어휘 수준')).toHaveValue('-2')
+ await expect(button(page,'10문제 시작하기')).toBeEnabled()
  await page.getByLabel('어휘 수준').selectOption('2')
  await context.setOffline(true)
  await page.reload()
  await expect(page.getByLabel('어휘 수준')).toHaveValue('2')
- await expect(button(page,'검토 중 포함')).toHaveAttribute('aria-pressed','true')
+ await expect(page.getByRole('group',{name:'학습 자료 범위'})).toHaveCount(0)
  await page.getByRole('link',{name:'홈',exact:true}).click()
  await expect(page.locator('.hero')).toContainText('직접 선택한 A2')
  await expect(page.locator('.hero')).toContainText('Lv. 8')
@@ -137,7 +142,8 @@ test('G03 — mobile flow keeps an empty grade separate from a deliberate previe
  await button(page,'10문제 시작하기').click()
  await expect(page.locator('.choices button')).toHaveCount(4)
  const s=await current(page)
- expect(s.criteria).toMatchObject({grade:2,access:'preview',level:8})
+ expect(s.criteria).toMatchObject({grade:2,access:'verified',level:8})
+ for(const q of s.queue)confirmed(q,2)
  await viewport(page)
 })
 
@@ -243,7 +249,7 @@ test('G07 — mobile flow keeps the A1 sense of home through a wrong answer, ret
  await page.goto('/#learn')
  await waitForOfflinePack(page)
  await page.getByLabel('어휘 수준').selectOption('1')
- await expect(button(page,'검증 완료만')).toHaveAttribute('aria-pressed','true')
+ await expect(page.getByRole('group',{name:'학습 자료 범위'})).toHaveCount(0)
  await page.getByLabel('주제 직접 입력').fill('집으로')
  await button(page,'객관식').click()
  await button(page,'한국어 → 영어').click()
@@ -669,12 +675,13 @@ test('G21 — mobile flow keeps the invoice sense of figure and its example offl
  await expect(page.locator('.solution')).toContainText('수치')
  expect((await current(page)).queue[0]).toEqual(q)
 })
-async function startMeaning(page:Page,grade:number,topic:string,item:string,sense:string){
+async function startMeaning(page:Page,grade:number,topic:string,item:string,sense:string,exact=false){
  await page.setViewportSize({width:320,height:680})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
  await page.getByLabel('어휘 수준').selectOption(String(grade))
  await page.getByLabel('주제 직접 입력').fill(topic)
+ if(exact)await page.getByRole('button',{name:/^정확히 일치 · 1개/}).click()
  await button(page,'객관식').click()
  await button(page,'한국어 → 영어').click()
  await button(page,'1문제 시작하기').click()
@@ -944,7 +951,9 @@ async function startTyped(page:Page,grade:number,lv:number,target:string,id:stri
  await waitForOfflinePack(page)
  await level(page,lv).click()
  await page.getByLabel('어휘 수준').selectOption(String(grade))
- await page.getByLabel('주제 직접 입력').fill(target)
+ const search=page.getByLabel('주제 직접 입력')
+ await search.fill(target)
+ await expect(search).toHaveValue(target)
  for(const name of ['객관식','빈칸 채우기','단어 배열'])await button(page,name).click()
  await button(page,'1문제 시작하기').click()
  const q=(await current(page)).queue[0]
@@ -1410,10 +1419,10 @@ checkReviewedWriting('G45 — mobile flow keeps the object of an introduction in
 checkReviewedWriting('G46 — mobile flow checks signing a lease and the condition of the windows',
  'lesson:housing-before',7,'Before we sign the lease, could we check whether the windows open and close properly?',
  ['sign · 서명하다','open · 열리다','close · 닫히다'])
-function checkReviewedWord(title:string,grade:number,topic:string,id:string,sense:string,answer:string,example:string,detail:string){
+function checkReviewedWord(title:string,grade:number,topic:string,id:string,sense:string,answer:string,example:string,detail:string,exact=false){
  test(title,async({page,context})=>{
   const speech=await recordSpeech(page)
-  const q=await startMeaning(page,grade,topic,id,sense)
+  const q=await startMeaning(page,grade,topic,id,sense,exact)
   await page.getByLabel('내 답').fill(answer)
   await button(page,'확인').click()
   await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1429,10 +1438,57 @@ function checkReviewedWord(title:string,grade:number,topic:string,id:string,sens
   expect((await current(page)).queue[0]).toEqual(q)
  })
 }
-checkReviewedWord('G47 — mobile flow shows the American vowel of rainforest and restores the noun',3,"rainforest","base-rainforest","열대 우림","열대 우림","We listened to the sounds of a tropical rainforest.","ˈɹeɪnˌfɔɹəst")
+checkReviewedWord('G47 — mobile flow shows the American vowel of rainforest and restores the noun',3,"rainforest","base-rainforest","열대 우림","열대 우림","We listened to the sounds of a tropical rainforest.","ˈɹeɪnˌfɔɹəst",true)
 checkReviewedWord('G48 — mobile flow keeps the meaning of light in the sleeper example',3,"잠이 깊은지 얕은지","base-sleeper","자는 사람","잠을 자는 사람","I'm a light sleeper.","잠이 얕은")
 checkReviewedWord('G49 — mobile flow finds the verb bug through its doubled consonant form',3,"bugging","base-bug","귀찮게 하다","성가시게 하다","Sorry to bug you again.","bugged")
 checkReviewedWord('G49b — mobile flow shows how a friend was treated in the ashamed example',3,"ashamed","base-ashamed","부끄러워하는","부끄러워하는","I'm ashamed of the way I treated my friend.","대하다")
 checkReviewedWord('G50 — mobile flow keeps working on as practice when describing a forehand',3,"forehand","base-forehand","포핸드","포핸드","I'm working on my forehand.","연습하고 있다")
 checkReviewedWord('G51 — mobile flow checks a purchase on the way to work',3,"pastry","base-pastry","페이스트리","페이스트리","I picked up a pastry on my way to work.","샀다")
 checkReviewedWord('G52 — mobile flow distinguishes running out of gasoline from running',3,"gasoline","base-gasoline","휘발유","휘발유","The car ran out of gasoline just outside town.","다 떨어졌다")
+checkReviewedWord('G53 — mobile flow reads well into adulthood as a duration',3,"adulthood","base-adulthood","성인기","성인기","Their friendship lasted well into adulthood.","되고도 한참")
+checkReviewedWord('G54 — mobile flow distinguishes coming up with a slogan from coming up',3,"copywriter","base-copywriter","광고 문안 작성자","카피라이터","The copywriter came up with a new slogan.","생각해 냈다")
+checkReviewedWord('G55 — mobile flow restores the idiomatic encounter with an old acquaintance',3,"acquaintance","base-acquaintance","아는 사람","지인","I ran into an old acquaintance at the station.","우연히 만났다")
+checkReviewedWord('G56 — mobile flow explains saving a seat in a thoughtful gesture',3,"thoughtful","base-thoughtful","사려 깊은","사려 깊은","It was thoughtful of you to save me a seat.","맡아 두다")
+checkReviewedWord('G57 — mobile flow explains a fan left on during a muggy night',3,"muggy","base-muggy","후텁지근한","무더운","It was a muggy night, so we left the fan on.","켜 두었다")
+checkReviewedWord('G58 — mobile flow explains being caught in a downpour',3,"downpour","base-downpour","폭우","억수 같은 비","We got caught in a downpour on the way to the bus stop.","뜻밖에 ~을 만났다")
+checkReviewedWord('G59 — mobile flow explains the baseball expression that brings a hitter to the plate',3,"hitter","base-hitter","타자","공을 치는 선수","Our best hitter came up to bat.","타석에 들어섰다")
+checkReviewedWriting('G60 — mobile flow explains a payment that never went through',
+ "drill:menu-order-missing:fries",8,"Although the app shows that I paid for a serving of fries, the person at the counter says the order never went through on their end.",["went through","상대방 쪽에서","감자튀김"],4)
+checkReviewedWriting('G61 — mobile flow separates a missing reference from the risk of missing something',
+ "drill:task-repeat:study-quote",8,"Even though I was almost certain that I'd already added the missing citations, I went back to double-check rather than risk missing something important.",["missing · 빠진","missing → miss · 놓치다","과거완료"],4)
+checkReviewedWriting('G62 — mobile flow explains the new infinitive for trying a restaurant',
+ "drill:play-rethink:game-try",8,"If a close friend hadn't persuaded me to try new restaurants at least once, I might never have discovered how much I enjoy it.",["설득","try · 가 보다","to부정사"],4)
+checkReviewedWriting('G63 — mobile flow explains a panel answering questions about the digital divide',
+ "drill:debate-panel:digital-access",7,"We've been collecting questions about the digital divide since Monday so the panel can address them on Friday.",["정보 격차","address · 답변하다","현재완료진행"],4)
+checkReviewedWriting('G64 — mobile flow reviews a past decrease in pain and its English explanation',
+ "drill:body-delayed:body-throat",8,"By the time I got to the clinic, the sharp pain in my throat had faded to a dull ache, and I had trouble describing how it had felt earlier.",["목 안쪽","잦아들다","과거완료"],4)
+checkReviewedWriting('G65 — mobile flow explains recording a pulse after each run',
+ "lesson:well-track",5,"I keep a record of my pulse after each run.",["맥박","기록하다","달리기"],4)
+checkReviewedWord('G66 — mobile flow shows the meaning of notation in a binary number question',4,"이진법의","base-binary","이진법의","이진법의","What does the number ten look like in binary notation?","표기법")
+checkReviewedWord('G67 — mobile flow restores repay found by its irregular past form',4,"repaid","base-repay","상환하다","갚다","He pledged to repay the money in full.","전액")
+checkReviewedWord('G68 — mobile flow shows the stressed verb for missing an error',4,"간과하다","base-overlook","간과하다","놓치다","It's easy to overlook a small error.","ˌoʊvɚˈlʊk")
+checkReviewedWord('G69 — mobile flow understands a litter and restores the accepted synonym',4,"한배의 새끼","base-litter","한배의 새끼","한배에서 태어난 새끼들","Our cat had a litter of four kittens.","새끼 고양이 네 마리를 한배에 낳았다")
+checkReviewedWord('G70 — mobile flow picks the winding path instead of moving air on a coast',4,"바위투성이의","base-rugged","바위투성이의","험준한","The path winds along a rugged coastline.","구불구불 이어지다")
+checkReviewedWord('G71 — mobile flow reads first class in statistics as the first lesson',4,"통계학","base-statistics","통계학","통계","Our first class in statistics covered probability.","첫 수업",true)
+checkReviewedWord('G72 — mobile flow shows the stressed second syllable when passing on a message',4,"다른 사람에게 소식이나 정보를","base-relay","전달하다","전하다","Could you relay the message to her?","ɹɪˈleɪ")
+checkReviewedWord('G73 — mobile flow checks the verb for mistreating pets',4,"owners abuse them","base-abuse","학대하다","학대하다","The shelter helps pets whose owners abuse them.","əˈbjuz")
+checkReviewedWriting('G74 — mobile flow uses the singular they at the end of a meeting',
+ "drill:office-action:work-budget",8,"Not until the meeting was nearly over did anyone think to ask who was actually going to update the budget and how much time they would need.",["그 일을 맡을 사람","끝난","~할 때가 돼서야"],5)
+checkReviewedWriting('G75 — mobile flow explains a price match and restores the typed answer',
+ "drill:shop-match:shop-tee",8,"Would you be willing to match the price if I showed you that a nearby store was selling this T-shirt for considerably less than the amount listed here?",["훨씬 더 싼 값에","amount · 금액","listed → list · 표시하다"],5)
+checkReviewedWriting('G76 — mobile flow uses learned as a past tense in an interview',
+ "drill:people-interview:role-doctor",8,"What struck me about the interview with a doctor was how little time we spent discussing qualifications and how much we learned instead about the decisions the job requires every day.",["인상 깊게 다가오다","배웠다 · /lɝnd/"],5)
+checkReviewedWriting('G77 — mobile flow uses reassuring as an adjective',
+ "lesson:emotion-trust",4,"Your calm voice was reassuring.",["안심이 되는"],5)
+checkReviewedWord('G78 — mobile flow accepts the sense for coordinating local deliveries and restores it',5,"coordinate","base-coordinate","조정하다","조율하다","We coordinate deliveries with local stores.","koʊˈɔɹdəˌneɪt")
+checkReviewedWord('G79 — mobile flow shows the verb pronunciation for elaborate in a request',5,"elaborate","base-elaborate","상세히 설명하다","자세히 설명하다","Could you elaborate on your proposal?","ɪˈlæbəˌɹeɪt")
+checkReviewedWord('G80 — mobile flow keeps the American vowel of iguana and the verb spotted',5,"iguana","base-iguana","이구아나","이구아나","We spotted an iguana resting on a rock.","ɪˈɡwɑnə")
+checkReviewedWord('G81 — mobile flow recognizes interoperability and keeps its example',5,"interoperate","base-interoperate","상호 운용되다","연동되다","The devices must interoperate with older systems.","ˌɪntɚˈɑpəˌɹeɪt")
+checkReviewedWord('G82 — mobile flow teaches acquit with charges in a courtroom',5,"acquit","base-acquit","무죄를 선고하다","무죄를 선고하다","The jury acquitted her of all charges.","혐의",true)
+checkReviewedWriting('G83 — mobile flow keeps the long hypothetical after a deadline changes',
+ "drill:office-accountability:work-agenda",8,"Were the deadline to be brought forward again, we would have little choice but to send out the agenda on the basis of the information currently available, incomplete though it may be.",["If the deadline were to"],6)
+checkReviewedWriting('G84 — mobile flow explains the chair and the residents left off the list',
+ "lesson:civic-speaker",8,"Only after the meeting was adjourned did the chair discover that three residents who had signed up to speak had been left off the list.",["did가 주어 앞으로"],6)
+checkReviewedWord('G85 — mobile flow finds underpin by its correct past form',6,"underpinned","base-underpin","뒷받침하다","뒷받침하다","Three assumptions underpin the model.","ˌʌndɚˈpɪn")
+checkReviewedWord('G86 — mobile flow recognizes a motion to adjourn a meeting',6,"adjourn","base-adjourn","휴회하다","연기하다","I move that we adjourn until tomorrow.","정식으로 제안하다")
+checkReviewedWord('G87 — mobile flow finds the correct past form of annul on the last C2 set',6,"annulled","base-annul","무효로 하다","무효로 하다","The court agreed to annul the election results.","əˈnʌl")

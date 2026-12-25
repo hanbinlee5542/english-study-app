@@ -3,6 +3,13 @@
 import {z} from 'zod'
 
 export const gradeNames=['Pre-A1','A1','A2','B1','B2','C1','C2'] as const
+// Both the serving and rollback versions share the static asset quota.
+export function checkAssetLimit(fileCount:number,bytes:number){
+ if(!Number.isSafeInteger(fileCount)||fileCount<1||fileCount>20_000)
+  throw Error('무료 배포 파일 수 한도를 확인해 주세요.')
+ if(!Number.isSafeInteger(bytes)||bytes<0||bytes>25*1024*1024)
+  throw Error('무료 배포 파일 하나의 크기는 25 MiB 이하여야 해요.')
+}
 const count=z.number().int().nonnegative().max(Number.MAX_SAFE_INTEGER)
 export const gradeRow=z.object({
  name:z.enum(gradeNames),total:count,word:count,phrase:count,sentence:count,

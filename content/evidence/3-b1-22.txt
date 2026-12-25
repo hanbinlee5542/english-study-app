@@ -1,0 +1,202 @@
+base-exist|존재하다|HKmeyEd3ZGpFi5UV
+base-float|뜨다|uieQb_KDDDgyuu9_
+base-attack|공격하다|6Aq37mlXptOvgbiT
+base-trap|가두다|pdkLvtVqrsi7UeQZ
+base-environmental|환경의|1FoYbn5y6St3ykBM
+base-humid|습한|THeIH_LfW4UuCddC
+base-rough|거친|VaNQ2lx63peB2EOj
+base-endangered|멸종 위기에 처한|hUK0C4Sqh8R__d9W
+base-poisonous|독이 있는|oJD8Gh_ej02F9VZQ
+base-powerful|강력한|fHCyCRj4aHhaIJXg
+base-law|법칙|PUaAvv8dy0BrU8g3
+base-generation|세대|41cXcCLmWZ-DlKuT
+base-humanity|인류|mHCfxeR3RA-3Tc2J
+base-territory|영토|gu3SD5eXCZpFNJZ1
+base-kingdom|왕국|Jg5gWjH-QunsdLTZ
+base-empire|제국|1PcyMg512boTX37Q
+base-election|선거|77vBjzs0I2txErNh
+base-minister|장관|8ncai4TWASW7WvwL
+base-congress|의회|pbUgErrKQlj2SHuO
+base-committee|위원회|Az8TORYzWHaiWe0o
+base-authority|권한|GYjcT84778oTBhzN
+base-authority|당국|YrKh4LfIIOyoIEq2
+base-equality|평등|B8_z0ohy5zc9jeNa
+base-fairness|공정성|jV5hDkdqz0HdWqe4
+base-independence|독립|QzVklZH0l8bKg3wf
+base-defense|방어|eTrhXe2625ZkzZu0
+base-guard|경비원|F8vbQGbzOBb0VnPj
+base-criminal|범죄자|pbqEPdAPQkwxcUyh
+base-prisoner|죄수|5M-DJQGrOUqPo1xH
+base-punishment|벌|6xrYdM3pL5zc-HtU
+base-proof|증명|fk8UH9oh36cwjiZG
+base-poverty|가난|baXHYznsTV0ZzOVY
+base-hunger|배고픔|_i3PCEwLTfaL9q55
+base-healthcare|의료|XyKvEZSnTsLX0jnX
+base-landlord|집주인|pNrPC9SjHGH2n_oP
+base-tenant|세입자|4YVFWhYRNDpc2QYn
+base-fundraising|모금 활동|MIaHquhixMbfSFaV
+base-funeral|장례식|gTO9BwJy7YCblJ1j
+base-translator|번역가|GrXbeLxJmCIuQOCh
+base-immigrant|이민자|l3yC2VrMLnAwQ6Vg
+base-broadcast|방송|Ta0joE00Ye6Wz-UZ
+base-oppose|반대하다|GgQcLoX9b9MFugSt
+base-defend|방어하다|C7c8fjGn9cRr11fd
+base-rob|털다|j_hqz0AL0KQ8xeOJ
+base-punish|처벌하다|VNM3YxWxSIbFXCjn
+base-ban|금지하다|1zjH6Vi2BFA-pJIs
+base-unite|하나로 만들다|pagx3lqOds2VNgIy
+base-political|정치의|37An9IevmL9g8LKm
+base-democratic|민주적인|NPyUHgI79NzIavcw
+base-illegal|불법적인|JR4fE45gHb1o0Bq5
+base-religious|종교의|AUem4f6sHeM3shVU
+base-violent|폭력적인|nO_UIiTMnZxvQyjZ
+base-worldwide|전 세계의|FGC-rr2-6gL9JZK1
+base-various|다양한|ABlu69nNyHXYsxFW
+base-forward|전달하다|GZuHrtpd7G2j_opO
+base-possibly|혹시|G6G3Hlf3II69KAGx
+base-ever|지금까지|DN0J61FBaevaFrWC
+base-hook|걸다|aPXiCPDSUQQ3Nq6f
+base-socket|소켓|uSeRPoF2M2MBrQXU
+base-stamp|발을 구르다|A_DDXtoAnXkcbMOE
+base-journal|학술지|rlrLQdfYCXmlVAuj
+base-possibility|가능성|iDkhNS9136M803jj
+base-favor|부탁|p43wWCaQ2gWbS_Jc
+base-weakness|약점|wKjUOsYilg1-5_Vt
+base-trick|속임수|-nm5pe35iCv9zyhi
+base-saying|속담|lBQKNy4wv6gFGCyi
+base-disagreement|의견 차이|qUg5y8uk6Lkfx3u1
+base-newcomer|새로 온 사람|uqCmClptpCFMD6Wi
+base-lively|활기찬|ydscF077gLB-ia-z
+base-handsome|잘생긴|3kD5jd_PgrxtwHLN
+base-slim|날씬한|D3h7J7nFFlJAj1hB
+base-curly|곱슬곱슬한|pWJSJbKpQ4dT_Ujt
+base-blond|금발의|vukBUqegoer3PbrI
+base-unlikely|가능성이 낮은|-p2FcIVzSEPqALBA
+base-unavailable|이용할 수 없는|0M4RfqlUlF-GqsXc
+base-aware|알고 있는|_bfktNp8vU8YJBpd
+base-usual|평소의|_EA-VSzrrVGZPVfl
+base-unique|독특한|yCKqBVkvF1n5zbhx
+base-messy|지저분한|Z-EqNrMhP2etFxGe
+base-neat|깔끔한|P5hdyCAs8dbztqm5
+base-golden|금빛의|tUDicdWxjncTYcCT
+base-insecure|불안정한|2mTJB1yKJxpdD0XZ
+base-self-assured|자신감 있는|6o-hLGjXqZDXt4GU
+base-cowardly|비겁한|y0qiD8SJi7oUg_yu
+base-cautious|신중한|3MRXykpuCgr1aQI4
+base-irresponsible|무책임한|iVIPOAKKw7Xm-wlJ
+base-indifferent|무관심한|70Xltn-UY1Hk__bR
+base-diligent|부지런한|qR92jr0_50_0sTf_
+base-dependent|의존하는|Vm9tIKGevSkDJKrm
+base-distressed|괴로워하는|bVdCrDpiYFoG12dr
+base-attentive|세심한|TxXzlGLakpThF3Rx
+base-capricious|변덕스러운|zPeoCWw1mM4nq1Pp
+base-spoil|응석받이로 키우다|PiDha6ctfK5lwetr
+base-discourage|의욕을 꺾다|xzYu65efBVrn0nim
+base-inquire|문의하다|XEOiiPb-R6GbV48n
+base-alter|바꾸다|H8vLhMtqkh1MM2Kt
+base-seek|찾다|Qzu85cm7fxzNaJS5
+base-detach|떼어 내다|rYT0K0Zb0QjiexBL
+base-forbid|금지하다|1hFTCcO6BonC4Z41
+base-lessen|줄이다|DwX7WKgZvfihoU8_
+base-bet|내기를 걸다|Ymzbi48D0ZMsf39F
+base-double-check|재확인하다|2iJd0kjXjmRAX6eG
+base-crisis|위기|pLUlGOviv7K_0WBn
+base-pickup|픽업트럭|f9Dd9WgobUG48vvK
+base-kitchenette|간이 주방|jj3854QdrDhj26HF
+base-conventional|전통적인|FAv036YWuIZnIXOB
+base-considerably|상당히|S_hjHlZoBbj36f2m
+base-remark|발언|WCK9mOa2Jb4l_iHc
+base-consideration|고려|nHzdPO5LDCfwoTZr
+base-fulfill|이행하다|-TiOks41-9t4jyNs
+base-figure|생각하다|L-q2KY3bX7P1N2YA
+base-analyst|분석가|Nvoab84Sqb9p359K
+base-inspector|검사관|UEdkWt_hxU0iLbdz
+base-conservator|보존 전문가|LJo-8b4TkLkgidKJ
+base-meteorologist|기상학자|EeLy0dA8sLW_-ziN
+base-filmmaker|영화 제작자|egJuegsgSGo4tcP7
+base-work-life|일과 삶의|UGLCVAQ7JAO7QMBm
+base-double|두 배가 되다|b2z4lJht_2VFAD9X
+base-flustered|당황한|q2r-E4f6ImeCTbE7
+base-bewildered|어리둥절한|5oPFg6zaca29k3gq
+base-respectful|공손한|CtiLjoX9ntuc1UZB
+base-appreciation|감사|c-tkVvK6JUVOO46S
+base-isolation|고립|K3l9W2YQmRH6uHv1
+base-muggy|후텁지근한|Q_egiWD6huqngFKc
+base-stuffy|답답한|od7uSoeQhUeinyxW
+base-youth|젊은 시절|XtuR_E8U195HV8jv
+base-column|열|uy4aHlwo3EX-eFNv
+base-funding|자금 지원|NrNkBK4-NEGVbSDC
+base-mobility|이동성|6FVKBrBaveGoBY6x
+base-engagement|참여|qzrUEnaP8eOeZlp3
+base-preservation|보존|qR5W4eDkWqLuy-q0
+base-conservation|보전|sujkSDbRW54p700A
+base-restoration|복원|mk_A1noiBQui1CAu
+base-inclusive|포용적인|s_4I584HaSfbjM6h
+base-circular|원형의|vp8HeI4H0HdrXxg5
+base-reward|보상하다|-3WmwcRkIgtN8Ibz
+base-wholesaler|도매업자|-NhKYb8XyE5k1m1E
+base-middleman|중간상|i6iHMttJvKnED8zn
+base-bidder|입찰자|0bO5wkvsvIr3zMrd
+base-competitiveness|경쟁력|J1jSnXUHLsSU6YiY
+base-availability|재고 여부|JPLMLHJCSjyLz7vV
+base-selection|선택의 폭|pw8eGjqyF7EzbSq7
+base-imitation|모조품|ub7NvJcMN4zo4IxJ
+base-dispute|분쟁|9Q0_HpmUVmZR9QvR
+base-perk|특전|j47no0V4HbU2q6pL
+base-tariff|관세|flbXfasQ425ZN2-h
+base-overstock|과잉 재고|U-ajSOaIvV8xBdP0
+base-splurge|돈을 펑펑 쓰다|XXjuBjweKWAs84Zr
+base-replenish|보충하다|CaTJ6tAh4-vHvBxP
+base-engrave|새기다|JExpaXS0HezEpvzP
+base-tighten|조이다|demzEkKWIF9CkP1Y
+base-outbid|더 높은 값을 부르다|vHQ7OdJy96EoUbR9
+base-sole|발바닥|NOe_0U1TAzwJ5vkw
+base-embroidery|자수|V9T_nx8VW8L2Cow6
+base-fleece|플리스|hfNGJpOGbXmFOFnE
+base-fringe|술 장식|Sd1j03YWq1iYWQVL
+base-trademark|등록 상표|sdu90-xpAxuNd_Rm
+base-chic|세련된|MwBN3bsWON4FFuDW
+base-elegant|우아한|VdfABEvHmQN54HnA
+base-timeless|유행을 타지 않는|0QDGZ1CkDK8TVFtc
+base-snug|꼭 맞는|Tvelv9DFQ-w3RMY7
+base-flimsy|엉성한|eYPWt1tyUbx7dCGc
+base-delicate|섬세한|RJAKpToWNTB2R5lS
+base-transparent|투명한|AZBhpluioY7QXp2i
+base-opaque|불투명한|eDVIgYSBw824k1-r
+base-excessive|과도한|CIEc824ePnJwQso4
+base-gadget|소형 기기|bjzc67Shj2AIPdEZ
+base-appliance|가전제품|uwWBxNQXK-MlxApc
+base-receiver|수신기|3nd1-EblOrn3W018
+base-transmitter|송신기|12NQEo5VZRQFX2Dz
+base-antenna|안테나|OdRxQnOKGuh_ymRr
+base-connector|연결 단자|sunhI3AkNndPdoWr
+base-dock|거치대|QbeBzRF4l-qR0gd6
+base-controller|제어 장치|DdJ9JE6qch0Jg3jb
+base-shutter|셔터|Gu4y_AGqmTI-N5Yh
+base-gigabyte|기가바이트|QrbVvfcWHpwdnTXC
+base-byte|바이트|i_lAH_Ncsx7E_Ihe
+base-kilobyte|킬로바이트|g33s4UD8JJT_P5BZ
+base-terabyte|테라바이트|gahqArBmXgRmtrUK
+base-customization|맞춤 설정|WRRNiOLiIrqbWaHc
+base-toggle|전환하다|_B98zkJKMF6GS7ID
+base-preview|미리 보다|tjcpUqAHQZ4T9LPl
+base-add-on|추가 기능|8DuG-iPWgN_HQJoh
+base-directory|디렉터리|WbHnaNdd0yZpJe3b
+base-cache|캐시|PcBwnNrRtZVFHCsK
+base-queue|대기열|q2jCc3zh8mvKQdQc
+base-redirect|경로 변경|f095vmB1rgtWDO6B
+base-stability|안정성|VUmEYu7Fh9Op59Di
+base-shutdown|종료|Ui2KuLz3bdxW2mtR
+base-downtime|작동 중단 시간|671lz95WMHGG2V7e
+base-command|명령|ESvy8sHYiIzhg2NN
+base-dashboard|대시보드|5Ox6TOZIUOoLfXGi
+base-dashboard|자동차 계기판|SaehyklhrFyPCkJe
+base-metric|측정 기준|F66JRMhCrEuToGkQ
+base-workflow|작업 흐름|uJ4fVSMVGRqnzI_h
+base-corrupt|손상시키다|CPBS-jCZTfy0yKYM
+base-decompress|압축을 풀다|_OAw3_ssKj6rWtk0
+base-merge|합치다|Z2hHV4xGea6ArFAk
+base-overwrite|덮어쓰다|oPaFINPKsBfOLwmj
+base-transform|변환하다|KmOSftZ278rMWBGZ
+base-external|외부의|xiV5oheywJFrKiaV
+base-hidden|숨겨진|EoqFsWuttum_CK81

@@ -1,0 +1,260 @@
+base-reluctant|내키지 않는|yKlJKudNo7L9fPV6
+base-perspective|관점|dw8D31f1Yxw6kVdL
+base-chair|의장|tZgUaXaLt8P_FDT2
+base-party|당사자|DDUpsuUwF9q9DxKz
+base-talk|회담|sa8P0Ar3d148Lmhl
+base-leave|휴가|EKXVDkhXf1qOEYwa
+base-line|안을 대다|jsGkUjBH2gRN7z3h
+base-order|질서|uw65LpkeYvHIaK4B
+base-bill|법안|00_0PYD4AKeEMfId
+base-bill|청구하다|YTtCIkO5UigDoxAL
+base-can|통조림으로 만들다|XRSdo-e3VweYQLMJ
+base-artificial|인공의|vQp8JsGeE1JoweCt
+base-texture|식감|rk8Hjl5RE_AkIu6Q
+base-aroma|향기|xZSA1vUOlrl5T_ZV
+base-carbohydrate|탄수화물|vlKChzeHRiAg69Sf
+base-preservative|방부제|eL_sEWfIFkT39DUx
+base-fermentation|발효|6vFgTzDIKzvufQh7
+base-specialty|특선 요리|na9sZlyESv3S2VU1
+base-cauliflower|콜리플라워|l0bMuIWUeGqx2jbm
+base-zucchini|주키니 호박|BMi5Bi4-VOmWtJN_
+base-grate|강판에 갈다|5mYA4nYVOfUlfvZR
+base-drain|물기를 빼다|wMfL4DC_ZseYCmSU
+base-defrost|해동하다|AGEC2DdGJ0e8VlXv
+base-charge|기소하다|6ThxmmqDM631xw1p
+base-charge|혐의|k0W14ZVZdlYS0V7O
+base-value|소중히 여기다|t7ylROjjpXbI52ss
+base-stock|갖춰 놓다|JISTh61f0MjBA_p0
+base-outlet|분출구|UxYnHln71n2-cyaP
+base-promote|촉진하다|w3gBSW_ywM-YQ33j
+base-guarantee|보장|12H-6T45d2zJqC_8
+base-guarantee|보장하다|mDKzbXjTiDcZTF6m
+base-merchant|상인|d7WzGqoAoHoTorae
+base-consumer|소비자|8naIWD4JLgIzLknu
+base-transaction|거래|-PUAZPgPpKHcMQcn
+base-luxury|사치|lujNB78oycCSftbl
+base-currency|통화|PhGSv8ydoSeLVuom
+base-complaint|불만|FkuS_XJeyEhnKWag
+base-shortage|부족|q5oCEYIs8XT044xI
+base-overcharge|과다 청구하다|dcTdCnvo67D_eyeS
+base-withdraw|인출하다|cJDK3_krEr24-JIl
+base-trip|차단되다|jy6N4-0entaA6Oqu
+base-seat|의석|FK4MJuCxiNdW_PoZ
+base-capital|자본|W13DQjnms5hd4CjZ
+base-lead|납|KwsZXpEqdNMzwmsT
+base-transfer|전송하다|lZglkNZk-Q8Ao_q4
+base-transfer|이동|0i0MUnp4yzZQZ_2R
+base-connection|접속|j0cNxeTYiguEMiFI
+base-arrange|마련하다|fNNAt1WjDI87WkWG
+base-request|요청|uXLF6fxx30Y0dzAV
+base-domestic|가축으로 기르는|pdJ3Tlr4SLMbGAqL
+base-congestion|혼잡|6Js0GRYVvPgYdnWi
+base-collision|충돌|jYd3MD_xE4WCYc8O
+base-carrier|운송 업체|-C7fxat8HFwjzTX_
+base-facility|시설|l3BPO2GY-ToJBJHz
+base-voucher|이용권|A38SVjAuR78N9ooj
+base-receptionist|접수 담당자|aRKmlMT8PClCA7dx
+base-navigate|길을 찾다|JMryGIt-_dO1iVlD
+base-encounter|마주치다|3DboWaJWU8biUahe
+base-scenic|경치가 좋은|gg3PRX_G7NAH0wdb
+base-accessible|접근 가능한|7_dMplWOyZQRP-r6
+base-sound|건전한|ES1S7awKzVUeAXfC
+base-member|의원|NSzGk6CAUX-2RWn-
+base-court|궁정|t8_RqmuEY79Cj8eE
+base-attract|마음을 끌다|_VmHDwTuaezlWSZB
+base-lyric|노랫말|tjNs5PYcq473jl0C
+base-celebrity|유명인|Mo_Z3GTpn8CuaOaU
+base-masterpiece|걸작|K3sKAMrRYY94nhkc
+base-edition|판|teztnO5vGJ8AYLW9
+base-biography|전기|TAeuz8ySkL4on2KW
+base-venue|개최 장소|OWmNNK5ZmumkEtOI
+base-audition|오디션|KOv1D-RSinJvzQmt
+base-creativity|창의력|y65ucmBQvs21LjR4
+base-rehearse|연습하다|1CiBvNGe4B8wtJ38
+base-demonstrate|보여 주다|AZr6I0uwG1qRb9OC
+base-appreciate|감사하다|hkXYb_N9-KfA4qWc
+base-appreciate|고마워하다|gDNyLf3qH2mW_ppH
+base-classical|고전적인|cKBOXDUK3KewSMFX
+base-remarkable|주목할 만한|dxu4FgDZL15JR_pp
+base-athletic|운동을 잘하는|fj8oGsodHn-xwQNM
+base-imaginative|상상력이 풍부한|lPKpEcsQV7BqqSGw
+base-incredible|믿기 힘든|1Qzd9y0gp3Y4yJ6W
+base-term|조건|GLwzSrKkF2XbQaOC
+base-application|응용|NRmuTevK2psd1FpF
+base-rank|순위를 매기다|1PTEhAQiZ-A720Z1
+base-statement|성명|F5ryL0lvCHuwGcS3
+base-statement|명세서|evU986s1iAxgUUPl
+base-expression|수식|-IXourr8lUdQmZcs
+base-critical|중대한|UXGcs22NNdPP6nu8
+base-discipline|훈육|PvpUwpU5FV0VQgoE
+base-seminar|세미나|cDuQNaCrKzvKWCg7
+base-tutor|개인 교사|eBRoBqYKStwh_CM3
+base-questionnaire|설문지|xgAx-y_6j9Musa6q
+base-sample|표본|CiIAIPj_viWTN-25
+base-contrast|대조|kQt15UWaS9OVvV-I
+base-abstract|초록|95AmLTKkvCN-VQhI
+base-abstract|추상적인|bV7EXz4u-MQD5Ij7
+base-researcher|연구자|FUfHlRuueLpUr3uw
+base-mathematics|수학|tfq5ymDnSChgb9XG
+base-philosophy|철학|jWxcSLik8zY2ePlQ
+base-variable|변수|ciMyXvdcJGwdmEST
+base-accuracy|정확성|rz5UrH4Z5IEAJ-VM
+base-assess|평가하다|tyauG2cbTb5p6X2R
+base-evaluate|평가하다|l0OI4_Yzf4g1MnpF
+base-investigate|조사하다|pKl2ozurkXQUlXmL
+base-estimate|추정하다|9XLoNLHWLnwACXaF
+base-distinguish|구별하다|l3MWooNxNCbiaAOi
+base-reject|거부하다|wsGAk3OqIEzJdFoC
+base-qualify|자격을 얻다|vb4feaPZG77FvwqJ
+base-criticize|비판하다|WeW6HuzRMgZxBQsT
+base-highlight|강조하다|uXAMkgI3lv-TPHxi
+base-relevant|관련 있는|pIOcYWyol-dLrGm-
+base-consistent|일관된|w3PAz3y4qHHDzWO3
+base-reliable|신뢰할 수 있는|LKwiKYLoSkVNnZ1T
+base-reliable|믿을 수 있는|edRBa8GcpaU6rGWX
+base-fundamental|근본적인|EO35KyGnWOS9sFFm
+base-alternative|대안의|3Hmv-HEEQ8yDQzRu
+base-alternative|대안|5iEcTlNdrUzt8F9U
+base-obvious|명백한|AaMbotR7aynDUdBL
+base-intellectual|지적인|_6wFCir9NEMnAA8C
+base-integrate|통합하다|rGTHRh2K-rGH22jo
+base-resume|재개하다|RXCwXqI1Wtms1xxH
+base-file|제출하다|SoHBc0kd2QyUe-y_
+base-duty|관세|Fp0Aux9nvXrXLLzI
+base-process|처리하다|cC8OOGF2JDMEh7Ql
+base-account|설명|-afBdEMCVpkKg4Gh
+base-negotiation|협상|yxrGm-vm5Tsggt5O
+base-policy|보험 증권|QHoqNHvQOgnudYdV
+base-invoice|송장|zBIK-FHR11THEftk
+base-deposit|예금|3zbuJO53YnrGUsTN
+base-bonus|상여금|8vdtP0zSsClQu91A
+base-savings|저축|PfP5k_efvCKxcyA_
+base-decline|감소하다|z4jNjlm_JXEANe1z
+base-reduction|감소|9uI77-thcloFswC1
+base-supplier|공급 업체|tr697_no32wQJGF5
+base-manufacturer|제조업체|S4JDr2drCOWV7WAc
+base-distributor|유통업체|TiY_uXGO-ri6fFrR
+base-export|수출하다|bJ5Gi4h3l9lsgaEO
+base-export|내보내다|7XR085HDNZFpZoxk
+base-import|수입하다|Bh15TItC5y9YuRhA
+base-import|가져오다|LvtB7ph2QqXRBv3Q
+base-corporation|주식회사|Sdl_QXZtuAOx9e4b
+base-firm|단단한|VOziOroZj489cDXi
+base-represent|대표하다|JngedqC21IIC5mnK
+base-cooperate|협력하다|Ytl59e4hKjVEGNfr
+base-propose|제안하다|idlPqFb-gm5SrqWB
+base-resolve|해결하다|81rjRkQI-XOBPFFG
+base-conduct|지휘하다|HzbtCd5Vjm7hXlbQ
+base-corporate|기업의|ydn1nhpBnmLUdjHV
+base-strategic|전략적인|rIuaclKrUln0V_sM
+base-monitor|관찰하다|F-9v-VtGYIfS-9Q8
+base-power|거듭제곱|Eby16lAjKi0EgJ1K
+base-icon|상징|QatA8fNpEK1izbTN
+base-simulation|모의실험|s-sgkzQyA_wOY3XN
+base-configuration|구성|TOgxn2d0tf68ayZ0
+base-installation|설치|LVB0M1evvUfD1hVU
+base-maintenance|유지 보수|nLrV2Yi63jyRMscm
+base-processor|처리 장치|w4Tyo-_rXJVMXAin
+base-configure|설정하다|d-HXrYZuuhSf0jzY
+base-compatible|호환되는|k59h5JbO9cNUfOlm
+base-diagnosis|진단|at4xJd23F9mlvDG7
+base-hearing|청문회|2lVlDGHOdgJRwaup
+base-kidney|신장|Sg3oL-fFbAXkczdW
+base-skull|두개골|BZWXZfisg_GqCGRR
+base-nerve|신경|yi4k3pin3qET3FZ-
+base-tissue|조직|Cf4ANdyEZsGxFsMD
+base-cell|세포|agEq3vQYxohBM_xf
+base-cell|감방|txGrPigILjOxdIRe
+base-organ|장기|SZW1PRY5EeZwgW8k
+base-pulse|맥박|djYWfU9aI1_VQ4qZ
+base-skeleton|골격|TKYGYKz2M2zOBZ9B
+base-movement|움직임|TSjmIFXH7EQO8ENx
+base-therapist|치료사|hVDTs-IpdE0ttZCF
+base-physician|의사|FASR3xalYZRWI2iU
+base-antibiotic|항생제|E9M6JCIb91kuN7_a
+base-chill|오한|LTl61IjZ9_XJK4Hx
+base-prescribe|처방하다|F89tOfj_DNB9IG9O
+base-relieve|완화하다|M_3HZnOsYeuz5P8u
+base-ease|완화하다|EnnfZCPuFi0zqSYu
+base-choke|숨이 막히다|ikt5EKo5CdIAR0ql
+base-faint|기절하다|4zbt5_vup0iMQpHV
+base-vomit|토하다|CyfQR7rJMHe_BzCK
+base-swell|붓다|U-28nmTp7-Vt5bXf
+base-chronic|만성적인|PIIW2Lh5xCsIru0r
+base-acute|급성의|Fowm4UM1m03CiLXd
+base-immune|면역이 있는|jCF_thj1o_o_9nWE
+base-overweight|과체중인|-ySueICgtTJMbfmM
+base-stiff|뻣뻣한|fu4yrYf2SmagRINq
+base-numb|감각이 없는|qDQif-WWHqe85Tc4
+base-comfort|위로하다|jssZMdnNZ5jEKzST
+base-compliment|칭찬|bqrXDA9_MQTwlAbS
+base-panic|당황하다|bu5clsGF8LM_nxVg
+base-jealousy|질투|uXDYXzOMhGDvMNOA
+base-envy|부러워하다|neLSbg15XjOjDlXw
+base-self-esteem|자존감|hHfsFX5He9bECRDz
+base-judgment|판단|cyHWahpUvcKxUzZ9
+base-preference|선호|h9D7JVMPxIJ_e_HB
+base-criticism|비판|H8_09Vrhe2S3w9ul
+base-insult|모욕하다|eg7Doa-ioOVmTe_q
+base-offense|위반|QX9AYd2VuW0SA0Z4
+base-satisfy|만족시키다|xYd0fkgy-gRjKGTG
+base-disturb|방해하다|46lNn7yRyZUzII9a
+base-betray|배신하다|fh3mFiE5N7JWTnlD
+base-intimidate|겁을 주다|BhwwUjmLLwAU75xV
+base-persuade|설득하다|1ruM21b6BAW9UkzN
+base-amuse|즐겁게 하다|qfUBr2ZMAps7tTZs
+base-fascinate|매료하다|eko9lzmx2jcIFJaM
+base-appeal|항소|WYoCq5XJRHwd8qkP
+base-stare|응시하다|VpGH1J88Zs3DZOLb
+base-grin|활짝 웃다|WeWK3AOIu6oC0tCl
+base-frown|얼굴을 찌푸리다|GrnwIN2WtlZsF77b
+base-supportive|힘이 되어 주는|10dmmQQfcHq8AXvZ
+base-aggressive|공격적인|TJxN5yhSlDQCbLUq
+base-stubborn|고집 센|__rJloSx3HiE2Isu
+base-decisive|결단력 있는|j5ENCenuMEYOVdzs
+base-spring|튀어 오르다|XqJAexcxQotq-yPd
+base-range|범위에 걸치다|MtNKTcVJgvPtoKBy
+base-nation|민족|Yyt_pYbKW7V2WUS1
+base-national|국민|zBBmp9_6KYyqGm81
+base-individual|개별적인|DogRxCKi3T5Vq_Nj
+base-groom|털을 손질하다|bAxCGH2p5OULFDU1
+base-restless|안절부절못하는|ZHke1_35uZkuoETm
+base-sympathetic|동정적인|RQnUc8kfNn-NeTZh
+base-empathetic|공감 능력이 있는|z3UJOBT-cQ_aLMAE
+base-observant|관찰력이 좋은|AyC-3aWG4tdjHwUV
+base-outspoken|거침없이 말하는|fbSzRa7A6RBkGE2N
+base-impulsive|충동적인|hrxmjQ-yqw-WK-2g
+base-dignity|존엄성|qtzcoIkOXDYAZIkX
+base-suite|모음곡|6w4zrO4piLQyTupt
+base-representative|대표적인|B9Zh8MEMdyeDCepC
+base-stormwater|빗물|A91LsAlBESRe9RZQ
+base-stall|시동이 꺼지다|svx37PcOlZL4L7OR
+base-patron|후원자|KUkVEVv_C12TKR9r
+base-premium|할증금|wkureuTU7QrVRuEK
+base-consignment|위탁 판매|7mTzMvei7bve8LN1
+base-clutch|클러치|EttR2yXw7Y5Y8gl4
+base-compact|다지다|VRhU6-ee_yYG-Mt-
+base-tailored|맞춤형의|Pj56aLXNVUBk1L2R
+base-immaculate|흠잡을 데 없이 깔끔한|m3mDsDOHmlIM0NW8
+base-pristine|새것처럼 깨끗한|Z5QlSYhrz-IMCPtb
+base-interchangeable|서로 바꿔 쓸 수 있는|p1NmLaPc9eWeVzk8
+base-seasonal|계절에 따른|eDipJjyD_LV1V4ln
+base-depreciate|가치가 떨어지다|A4HTfpt53KVDpHPU
+base-undervalue|과소평가하다|3_1rOHJ-D3pc51PM
+base-dock|접안하다|REktJishxJ3lAk2-
+base-command|지휘하다|TJnmi39ztjcwpahG
+base-prompt|촉발하다|6mi2qAQrrHJvRgpf
+base-loop|반복문|58Xzpa8VzwWdsboi
+base-array|배열|32jlcEUXaEeYN0lc
+base-module|모듈|1-m5PKLs3k9DpdPn
+base-metadata|메타데이터|O6JM3jQB16xHw4Dm
+base-stack|스택|hTdDD7kXzeuGWf7n
+base-collapse|쓰러지다|1uuW8uE_8MGdWhAn
+base-reverse|정반대|UZBt0hTOLXgXKrGF
+base-localize|현지화하다|bujSGTjMuB3Zh4i3
+base-reproduce|재현하다|t1dC0C0Juh7Kf_5Q
+base-revert|되돌아가다|hcjdvb5JPzTyqVwb
+base-visualize|시각화하다|brggQ0qTgi_vfg9F
+base-abnormal|비정상적인|U7gFb6ffLC7zqGpe
+base-binary|이진법의|-SjBV9WpwLJYzTrJ
+base-numerical|수치의|60RdStLsPuAA8Pf-

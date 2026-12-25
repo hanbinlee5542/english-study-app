@@ -1,0 +1,262 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@4
+base-reluctant|내키지 않는|0|1353qza
+base-perspective|관점|0|zygjmi
+base-chair|의장|0|1xt7wqu
+base-party|당사자|0|1fp4q20
+base-talk|회담|0|1y1r0d
+base-leave|휴가|0|1p8y1mc
+base-line|안을 대다|0|1ygtz6v
+base-order|질서|0|v4sfe2
+base-bill|법안|0|ioe41e
+base-bill|청구하다|0|10utu5e
+base-can|통조림으로 만들다|0|1eemjc4
+base-artificial|인공의|0|17sy9tb
+base-texture|식감|0|7jk0c
+base-aroma|향기|0|8a0gx2
+base-carbohydrate|탄수화물|0|1lap5k
+base-preservative|방부제|0|1vr2n0w
+base-fermentation|발효|0|x6nnp9
+base-specialty|특선 요리|0|h186sx
+base-cauliflower|콜리플라워|0|y7ohk7
+base-zucchini|주키니 호박|0|t40orz
+base-grate|강판에 갈다|0|wowdzg
+base-drain|물기를 빼다|0|q4bax
+base-defrost|해동하다|0|8fdqx1
+base-charge|기소하다|0|mgiifl
+base-charge|혐의|0|1d4wvhm
+base-value|소중히 여기다|0|17nyj96
+base-stock|갖춰 놓다|0|10ga1a6
+base-outlet|분출구|0|hms22o
+base-promote|촉진하다|0|414j0h
+base-guarantee|보장|0|5k2e76
+base-guarantee|보장하다|0|115drxq
+base-merchant|상인|0|7i0nls
+base-consumer|소비자|0|17xzt5v
+base-transaction|거래|0|196x1j
+base-luxury|사치|0|hopogf
+base-currency|통화|0|1bnzlo1
+base-complaint|불만|0|fzljsw
+base-shortage|부족|0|1gx5jx0
+base-overcharge|과다 청구하다|0|1214k3k
+base-withdraw|인출하다|0|1k9m92r
+base-trip|차단되다|0|afxwyq
+base-seat|의석|0|9l17ns
+base-capital|자본|0|edvvw1
+base-lead|납|0|1esn9vy
+base-transfer|전송하다|0|xt450m
+base-transfer|이동|0|321tqb
+base-connection|접속|0|1kfjaow
+base-arrange|마련하다|0|jh35rz
+base-request|요청|0|p720qb
+base-domestic|가축으로 기르는|0|el5riq
+base-congestion|혼잡|0|gp7kh1
+base-collision|충돌|0|xs0lq6
+base-carrier|운송 업체|0|1bxhzdh
+base-facility|시설|0|jb72j1
+base-voucher|이용권|0|yazjwh
+base-receptionist|접수 담당자|0|111kxsd
+base-navigate|길을 찾다|0|cotevp
+base-encounter|마주치다|0|19q5sfa
+base-scenic|경치가 좋은|0|a8gret
+base-accessible|접근 가능한|0|160zg2m
+base-sound|건전한|0|a3ucri
+base-member|의원|0|clxsap
+base-court|궁정|0|c7i3z7
+base-attract|마음을 끌다|0|9lcuy
+base-lyric|노랫말|0|h8iht2
+base-celebrity|유명인|0|g7y1uq
+base-masterpiece|걸작|0|1lh7jg2
+base-edition|판|0|1lt08bd
+base-biography|전기|0|y59028
+base-venue|개최 장소|0|8ubwjf
+base-audition|오디션|0|1t5ig5x
+base-creativity|창의력|0|9nvm6i
+base-rehearse|연습하다|0|oxl53k
+base-demonstrate|보여 주다|0|hsf1pk
+base-appreciate|감사하다|0|hvgghc
+base-appreciate|고마워하다|0|1dg6b8f
+base-classical|고전적인|0|1ghqb6a
+base-remarkable|주목할 만한|0|1f3wjsd
+base-athletic|운동을 잘하는|0|1ayxdwd
+base-imaginative|상상력이 풍부한|0|tpisgs
+base-incredible|믿기 힘든|0|1ngrxz6
+base-term|조건|0|1oqofah
+base-application|응용|0|y85atr
+base-rank|순위를 매기다|0|1s6rmvi
+base-statement|성명|0|1oa6edy
+base-statement|명세서|0|af5gpx
+base-expression|수식|0|1ik1b2o
+base-critical|중대한|0|1m29js9
+base-discipline|훈육|0|1g5xfxr
+base-seminar|세미나|0|1swaa6w
+base-tutor|개인 교사|0|180j2s6
+base-questionnaire|설문지|0|12ygulm
+base-sample|표본|0|7cq4qv
+base-contrast|대조|0|rfpub1
+base-abstract|초록|0|opake2
+base-abstract|추상적인|0|8rlhi2
+base-researcher|연구자|0|zx2n4k
+base-mathematics|수학|0|k62j3r
+base-philosophy|철학|0|26qx5p
+base-variable|변수|0|1of9j8
+base-accuracy|정확성|0|d58jrp
+base-assess|평가하다|0|1xqgtpp
+base-evaluate|평가하다|0|1qcdncq
+base-investigate|조사하다|0|nisrgv
+base-estimate|추정하다|0|3kmvk8
+base-distinguish|구별하다|0|6y11dd
+base-reject|거부하다|0|zbpfdk
+base-qualify|자격을 얻다|0|pbxxkb
+base-criticize|비판하다|0|imka57
+base-highlight|강조하다|0|1ugbjdl
+base-relevant|관련 있는|0|nsseli
+base-consistent|일관된|0|1cx0qgt
+base-reliable|신뢰할 수 있는|0|q1b26h
+base-reliable|믿을 수 있는|0|y3vdpp
+base-fundamental|근본적인|0|h0nhfa
+base-alternative|대안의|0|nf7qg2
+base-alternative|대안|0|1uxab06
+base-obvious|명백한|0|8hzbyx
+base-intellectual|지적인|0|1g4etp9
+base-integrate|통합하다|0|1rccdmi
+base-resume|재개하다|0|160za6g
+base-file|제출하다|0|5gh12d
+base-duty|관세|0|16keeo2
+base-process|처리하다|0|1tohfro
+base-account|설명|0|1rggxqz
+base-negotiation|협상|0|qq6lo1
+base-policy|보험 증권|0|f3nyis
+base-invoice|송장|0|1gj17d0
+base-deposit|예금|0|golucg
+base-bonus|상여금|0|4swgf6
+base-savings|저축|0|1th2t1m
+base-decline|감소하다|0|15ny5wr
+base-reduction|감소|0|13putus
+base-supplier|공급 업체|0|wsx7d2
+base-manufacturer|제조업체|0|10o73nc
+base-distributor|유통업체|0|1x9qphj
+base-export|수출하다|0|1fg21ve
+base-export|내보내다|0|ki58g9
+base-import|수입하다|0|1aoh94j
+base-import|가져오다|0|teuf19
+base-corporation|주식회사|0|ttxipl
+base-firm|단단한|0|1hb02db
+base-represent|대표하다|0|1924973
+base-cooperate|협력하다|0|84o2ex
+base-propose|제안하다|0|qyer0h
+base-resolve|해결하다|0|1bbts6z
+base-conduct|지휘하다|0|ckgb57
+base-corporate|기업의|0|mvgqk7
+base-strategic|전략적인|0|u7p2xn
+base-monitor|관찰하다|0|8kapfx
+base-power|거듭제곱|0|ab15cu
+base-icon|상징|0|qca9a
+base-simulation|모의실험|0|1li424l
+base-configuration|구성|0|1baz8en
+base-installation|설치|0|1n1obnv
+base-maintenance|유지 보수|0|1nhhhod
+base-processor|처리 장치|0|1s3bpuo
+base-configure|설정하다|0|h247dx
+base-compatible|호환되는|0|wiz82c
+base-diagnosis|진단|0|11k1fob
+base-hearing|청문회|0|ircgbq
+base-kidney|신장|0|f94lw7
+base-skull|두개골|0|1ybaa5f
+base-nerve|신경|0|1y3qd2g
+base-tissue|조직|0|15xuae4
+base-cell|세포|0|2pi29i
+base-cell|감방|0|1us3muw
+base-organ|장기|0|tx78ug
+base-pulse|맥박|0|imcaoq
+base-skeleton|골격|0|g3yvbx
+base-movement|움직임|0|e1teff
+base-therapist|치료사|0|1jmunp4
+base-physician|의사|0|1qr5vzw
+base-antibiotic|항생제|0|1dmwowg
+base-chill|오한|0|1202vdk
+base-prescribe|처방하다|0|syec2d
+base-relieve|완화하다|0|19cixa8
+base-ease|완화하다|0|xzzsfr
+base-choke|숨이 막히다|0|13tosui
+base-faint|기절하다|0|mk8g2v
+base-vomit|토하다|0|1wkebu8
+base-swell|붓다|0|6a27t4
+base-chronic|만성적인|0|xycguf
+base-acute|급성의|0|1hb4zge
+base-immune|면역이 있는|0|imiumq
+base-overweight|과체중인|0|16vqppc
+base-stiff|뻣뻣한|0|fvcxe8
+base-numb|감각이 없는|0|of4p8v
+base-comfort|위로하다|0|1tkepok
+base-compliment|칭찬|0|1tx53g
+base-panic|당황하다|0|14tidpn
+base-jealousy|질투|0|1oopdm0
+base-envy|부러워하다|0|u3a1bd
+base-self-esteem|자존감|0|10olghh
+base-judgment|판단|0|17ksefb
+base-preference|선호|0|1opbc9b
+base-criticism|비판|0|40998k
+base-insult|모욕하다|0|1lgykb
+base-offense|위반|0|kjgfbm
+base-satisfy|만족시키다|0|mfl098
+base-disturb|방해하다|0|mxe56h
+base-betray|배신하다|0|ukhgjk
+base-intimidate|겁을 주다|0|137vwx4
+base-persuade|설득하다|0|nhaxub
+base-amuse|즐겁게 하다|0|1gi6epy
+base-fascinate|매료하다|0|1tgn192
+base-appeal|항소|0|1alf9hv
+base-stare|응시하다|0|12kwj9x
+base-grin|활짝 웃다|0|1jzim95
+base-frown|얼굴을 찌푸리다|0|k44kpt
+base-supportive|힘이 되어 주는|0|1wl9r5d
+base-aggressive|공격적인|0|h4ocjy
+base-stubborn|고집 센|0|1a8qvgm
+base-decisive|결단력 있는|0|mh6us5
+base-spring|튀어 오르다|0|12oi556
+base-range|범위에 걸치다|0|1quxwuy
+base-nation|민족|0|1e7vddl
+base-national|국민|0|1h6ak
+base-individual|개별적인|0|1uu66ax
+base-groom|털을 손질하다|0|ywv5fi
+base-restless|안절부절못하는|0|1160r2d
+base-sympathetic|동정적인|0|slg0rp
+base-empathetic|공감 능력이 있는|0|1l5enwv
+base-observant|관찰력이 좋은|0|1rk46l9
+base-outspoken|거침없이 말하는|0|s0hisd
+base-impulsive|충동적인|0|xqg5qt
+base-dignity|존엄성|0|l9aof9
+base-suite|모음곡|0|1pbjpjb
+base-representative|대표적인|0|1n4bf1c
+base-stormwater|빗물|0|10m339z
+base-stall|시동이 꺼지다|0|1u8v4ei
+base-patron|후원자|0|1ezfje5
+base-premium|할증금|0|5wvv4f
+base-consignment|위탁 판매|0|14zizro
+base-clutch|클러치|0|1bmphtc
+base-compact|다지다|0|2ov4nj
+base-tailored|맞춤형의|0|9247n5
+base-immaculate|흠잡을 데 없이 깔끔한|0|13m2atl
+base-pristine|새것처럼 깨끗한|0|73hejb
+base-interchangeable|서로 바꿔 쓸 수 있는|0|pqayip
+base-seasonal|계절에 따른|0|vbo8h0
+base-depreciate|가치가 떨어지다|0|1y7ften
+base-undervalue|과소평가하다|0|1kefpm7
+base-dock|접안하다|0|ktu9d
+base-command|지휘하다|0|p2tts
+base-prompt|촉발하다|0|1e0y5k4
+base-loop|반복문|0|18ixzdt
+base-array|배열|0|1klk1b6
+base-module|모듈|0|106d2b4
+base-metadata|메타데이터|0|1h33427
+base-stack|스택|0|73fxi0
+base-collapse|쓰러지다|0|1iqw6sq
+base-reverse|정반대|0|14chyp7
+base-localize|현지화하다|0|cjqsvt
+base-reproduce|재현하다|0|1drjd2d
+base-revert|되돌아가다|0|1sgq6ky
+base-visualize|시각화하다|0|5twuxq
+base-abnormal|비정상적인|0|wr2rc1
+base-binary|이진법의|0|18sq8aq
+base-numerical|수치의|0|1owouga

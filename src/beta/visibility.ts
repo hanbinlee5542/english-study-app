@@ -44,8 +44,8 @@ export function issuedHere(q:Question,items:Map<string,Item>){
 export function releaseView(p:Profile,items:Map<string,Item>,limit=gradeLimit):Profile{
  const {config,assessed}=p.prefs
  const cleanGrade=(g:number|null)=>g!==null&&g>limit?null:g
- const prefs=config.access==='preview'||cleanGrade(config.grade)!==config.grade||cleanGrade(assessed)!==assessed
-  ?{...p.prefs,assessed:cleanGrade(assessed),config:{...config,access:'verified' as const,grade:cleanGrade(config.grade)}}:p.prefs
+ const prefs=config.allGrades||config.access==='preview'||cleanGrade(config.grade)!==config.grade||cleanGrade(assessed)!==assessed
+  ?{...p.prefs,assessed:cleanGrade(assessed),config:{...config,...(config.allGrades?{allGrades:false}:{}),access:'verified' as const,grade:cleanGrade(config.grade)}}:p.prefs
  const sessions=filter(p.sessions,(s:Session)=>
   (s.mode!=='test'||s.estimate<=limit)&&
   (s.criteria?.grade==null||s.criteria.grade<=limit)&&

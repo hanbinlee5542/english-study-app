@@ -1,0 +1,299 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@5
+base-ambiguous|모호한|0|1e6zx8x
+base-chair|주재하다|0|wx1tkg
+base-knead|반죽을 치대다|0|haolwq
+base-ferment|발효시키다|0|16cx7ew
+base-drizzle|조금씩 뿌리다|0|g7qfn7
+base-devour|허겁지겁 먹다|0|1yf5iea
+base-savor|음미하다|0|1y5r5uu
+base-aromatic|향긋한|0|108qxrf
+base-succulent|즙이 많고 맛있는|0|1cgt8zn
+base-reimbursement|비용 상환|0|1c8tgzy
+base-surplus|잉여|0|muli7n
+base-defective|결함이 있는|0|y3wp7d
+base-complimentary|무료로 제공되는|0|1r9bkva
+base-overpriced|지나치게 비싼|0|1cjamnm
+base-wholesale|도매의|0|105lx5b
+base-archipelago|군도|0|1l9pgnm
+base-archaeology|고고학|0|l2lp7d
+base-deviate|벗어나다|0|1l4okvh
+base-reimburse|비용을 상환하다|0|16mh0rr
+base-admission|인정|0|1yz0fde
+base-ambiguity|모호성|0|achq8i
+base-correlation|상관관계|0|1r3e6u6
+base-causation|인과관계|0|hc00v1
+base-distortion|왜곡|0|cr8frf
+base-discrepancy|불일치|0|o5oms8
+base-phenomenon|현상|0|1tajpgt
+base-acquisition|습득|0|1c2o33j
+base-acquisition|인수|0|9kh03s
+base-imply|암시하다|0|1fngolk
+base-validate|검증하다|0|19qtjll
+base-verify|확인하다|0|1ub6q9c
+base-classify|분류하다|0|1b5on1e
+base-cite|인용하다|0|1x5olrq
+base-acquire|습득하다|0|fsjeog
+base-plausible|그럴듯한|0|jck3vn
+base-qualitative|질적인|0|uf5w1h
+base-quantitative|양적인|0|1em8wxb
+base-equivalent|동등한|0|7a00xv
+base-redundant|불필요한|0|s1zr4a
+base-refuse|쓰레기|0|14owubp
+base-procedure|시술|0|r158bq
+base-allocate|배분하다|0|i81wsr
+base-dividend|배당금|0|1s98l3
+base-compliance|준수|0|1l3mux4
+base-regulation|규정|0|1byotcu
+base-guideline|지침|0|sheqjb
+base-delegation|대표단|0|u18trr
+base-accountability|책무|0|kxq7sl
+base-contingency|만일의 사태|0|1qbvl9k
+base-authorize|승인하다|0|7hucif
+base-coordinate|조정하다|0|i7fv3c
+base-anticipate|예상하다|0|1q20lgl
+base-profitable|수익성이 있는|0|x0fvhf
+base-prospective|장래의|0|h96l46
+base-consecutive|연속적인|0|v509wu
+base-mechanism|작동 원리|0|1qmi3bs
+base-scalability|확장성|0|po1lhw
+base-synchronize|동기화하다|0|1ifdac2
+base-render|화면에 그리다|0|q37v7r
+base-autonomous|자율적인|0|1w0f3co
+base-seamless|매끄러운|0|1v29y4c
+base-anatomy|해부학|0|1t2pz4j
+base-cartilage|연골|0|1byjaq4
+base-marrow|골수|0|1781icd
+base-metabolism|신진대사|0|1n30rui
+base-gene|유전자|0|1omai3c
+base-trauma|외상|0|iw49p6
+base-complication|합병증|0|19swonr
+base-malnutrition|영양실조|0|1op3aj6
+base-tumor|종양|0|1wv6vjg
+base-transplant|이식|0|1de47v2
+base-sanitation|공중위생|0|1iqk9g1
+base-quarantine|격리|0|1jcb1k2
+base-longevity|장수|0|6hhj1m
+base-paramedic|응급 구조사|0|xbjg0
+base-pediatrician|소아과 의사|0|1o72lq8
+base-administer|투여하다|0|17q1lqk
+base-vaccinate|예방 접종을 하다|0|14gz1zi
+base-deteriorate|악화되다|0|1vsnu37
+base-contaminate|오염시키다|0|2459rs
+base-stimulate|자극하다|0|16ceyqn
+base-contagious|전염되는|0|14m2mri
+base-hereditary|유전되는|0|1w1ra6z
+base-vulnerable|취약한|0|1hm8lto
+base-furnish|제공하다|0|ucrnly
+base-attribute|원인을 돌리다|0|9x9t2t
+base-sandbox|격리된 실행 환경|0|1uuu24l
+base-encapsulation|캡슐화|0|14fwhrl
+base-usability|사용 편의성|0|j2k33d
+base-bottleneck|병목|0|1dbyqa
+base-governance|관리 체계|0|kx7tda
+base-override|무효화하다|0|16avnzi
+base-designate|지정하다|0|csyrow
+base-reconfigure|재설정하다|0|1m1cyqt
+base-underestimate|과소평가하다|0|h2o68s
+base-configurable|설정을 바꿀 수 있는|0|vegbd3
+base-data-driven|데이터에 근거한|0|718fto
+base-decentralized|분산된|0|10o5kv1
+base-interdependent|상호 의존적인|0|3fmpra
+base-interoperable|상호 운용이 가능한|0|11yn9qi
+base-linear|선형의|0|qd89tb
+base-multidimensional|다차원의|0|5bveqh
+base-nonlinear|비선형의|0|cvu6cq
+base-peripheral|주변의|0|1grc4ho
+base-persistent|지속적인|0|1dcz965
+base-proportional|비례하는|0|1vh1wzo
+base-volatile|변동이 심한|0|1hczo3w
+base-indifference|무관심|0|4xcpmz
+base-animosity|적의|0|14pbv4x
+base-resentment|분개|0|1b5wman
+base-bitterness|쓰라림|0|1cuho6q
+base-remorse|깊은 후회|0|1lkoh8f
+base-despair|절망|0|4lgs5y
+base-reassurance|안심시키는 말|0|1klywe1
+base-hesitation|망설임|0|khujbl
+base-uncertainty|불확실성|0|1qsfmv5
+base-misery|불행|0|13uvo4y
+base-indignation|분개|0|1ssjh08
+base-temptation|유혹|0|1cy4wkz
+base-awe|경외감|0|14idoex
+base-emptiness|공허함|0|6a5alz
+base-contentment|만족감|0|1ozrtxc
+base-nostalgic|향수를 느끼는|0|1wtgeha
+base-compassionate|인정 많은|0|15zumjj
+base-insensitive|무신경한|0|1nu9oah
+base-indignant|분개한|0|18mguxd
+base-devastated|큰 충격을 받은|0|17cgnt1
+base-disillusioned|환멸을 느낀|0|1l67cal
+base-enraged|격분한|0|1joi1zy
+base-striking|눈에 띄는|0|185j8s2
+base-self-centered|자기중심적인|0|1sekjla
+base-outraged|격분한|0|1czjuqe
+base-unreasonable|불합리한|0|gsrbfx
+base-uneventful|별일 없는|0|1xoca9z
+base-devastate|큰 충격을 주다|0|vqclgk
+base-disillusion|환멸을 느끼게 하다|0|5hlu4q
+base-bewilder|어리둥절하게 하다|0|1i46hrn
+base-empathize|공감하다|0|1yydoes
+base-overestimate|과대평가하다|0|s14pgr
+base-disregard|무시하다|0|e3h5m7
+base-misjudge|잘못 판단하다|0|1dljjz3
+base-deceive|속이다|0|cgz45j
+base-applaud|박수를 보내다|0|1y8x76a
+base-crave|간절히 원하다|0|1dmds3
+base-impose|강요하다|0|18gvfio
+base-disguise|감추다|0|tv33lq
+base-exaggerate|과장하다|0|1jk3den
+base-exhaust|기진맥진하게 하다|0|urmtwo
+base-dismayed|당혹스러운|0|1nsycqx
+base-bittersweet|기쁘면서도 슬픈|0|1ip2lfc
+base-overdue|기한이 지난|0|1pq6wpq
+base-inclined|마음이 기우는|0|ztg58b
+base-withdrawn|내성적인|0|qku0ei
+base-receptive|잘 받아들이는|0|1gyr353
+base-convict|유죄 판결을 받은 사람|0|1xjdutz
+base-litigation|소송|0|1dtwj24
+base-statute|성문법|0|koaka2
+base-decree|법령|0|4m44uv
+base-motion|동의안|0|1akwh16
+base-directive|지시|0|rcsifd
+base-nuisance|성가신 일|0|z4m7po
+base-pardon|사면|0|18ocz9e
+base-allegation|혐의|0|11p5ciz
+base-conviction|유죄 판결|0|x8dest
+base-conviction|확신|0|1kshdzx
+base-indictment|기소|0|13a2mce
+base-defamation|명예 훼손|0|9ovsgk
+base-negligence|과실|0|1eyr3mr
+base-inheritance|상속|0|b19zvn
+base-mediation|중재|0|c5pfmu
+base-advocate|옹호자|0|yf1gk8
+base-interference|간섭|0|bp0h00
+base-amnesty|사면|0|3d9ovs
+base-obstruction|방해|0|3pnwd5
+base-abduction|유괴|0|1fdwj46
+base-indict|기소하다|0|3wm26x
+base-seize|압수하다|0|apl95d
+base-confiscate|몰수하다|0|ya1dy
+base-abolish|폐지하다|0|111amgc
+base-regulate|규제하다|0|l6koem
+base-withhold|보류하다|0|1lj2xpd
+base-mediate|중재하다|0|prltm
+base-obstruct|방해하다|0|gw557l
+base-statutory|법률로 정한|0|hmax3c
+base-arbitrary|자의적인|0|zslg72
+base-alleged|혐의를 받는|0|7av3ng
+base-ratification|비준|0|1u8odo9
+base-veto|거부권|0|qkihy1
+base-disparity|격차|0|18p94wp
+base-redistribution|재분배|0|1111j8w
+base-prosperity|번영|0|m7g1jl
+base-segregation|분리|0|1lbt0wl
+base-oppression|억압|0|wxlza2
+base-defiance|반항|0|uzvc25
+base-suffrage|참정권|0|j84fo5
+base-dictator|독재자|0|1qtmc74
+base-controversy|논쟁|0|5fu8of
+base-redistribute|재분배하다|0|1mb0qp9
+base-interfere|간섭하다|0|84wukx
+base-preside|주재하다|0|1yie1yr
+base-denounce|규탄하다|0|rqkez2
+base-unanimous|만장일치의|0|9mh0gs
+base-authoritarian|권위주의적인|0|plivuu
+base-systemic|제도 전반에 걸친|0|vcx7vs
+base-privileged|특권을 가진|0|z588rq
+base-liberation|해방|0|1qhluq4
+base-complicity|공모|0|16ufd8e
+base-adherence|준수|0|yvh569
+base-suppression|억압|0|1ud7s03
+base-interruption|중단|0|vyb58r
+base-inconsistency|불일치|0|10wuj9u
+base-informed|충분한 정보를 갖춘|0|vdix0z
+base-impending|임박한|0|15oe486
+base-arbitrator|중재인|0|ms0wn
+base-characterize|특징을 이루다|0|1j0bosm
+base-narrowly|간발의 차로|0|t2bkz
+base-ultimately|궁극적으로|0|kpa2zy
+base-reportedly|전하는 바에 따르면|0|1x4qxq6
+base-controversially|논란을 일으키며|0|yd9czg
+base-apparently|보아하니|0|3uz8od
+base-increasingly|점점 더|0|qd6ped
+base-fundamentally|근본적으로|0|1h2jzw3
+base-standstill|정지|0|1wfr7dv
+base-recount|재검표|0|1mqli8i
+base-threshold|기준점|0|xj2kqx
+base-rationale|근거|0|q3ykrb
+base-presume|추정하다|0|b8oaqs
+base-clarification|해명|0|1ryz1d8
+base-suspicion|의심|0|2x6grj
+base-residence|거주지|0|1p50hgo
+base-venture|모험적 사업|0|szv7wv
+base-entrepreneurship|기업가 정신|0|wtduup
+base-repayment|상환|0|ffzu1s
+base-prepayment|선납금|0|1pq1r8n
+base-bond|채권|0|pf9qoe
+base-conglomerate|복합 기업|0|11r113e
+base-suspension|정직|0|1yfigl0
+base-incompetence|무능|0|1hetp6g
+base-morale|사기|0|ixtsl6
+base-hazard|위험 요소|0|1cpovy4
+base-sustain|유지하다|0|1pbjjol
+base-fluctuate|오르내리다|0|xjojet
+base-accrue|쌓이다|0|8ecj7c
+base-refinance|대출을 갈아타다|0|1ceph9h
+base-thrive|번창하다|0|139oilj
+base-innovate|혁신하다|0|1q91a0n
+base-steer|이끌다|0|9ayous
+base-gross|공제 전의|0|48oyp1
+base-accountable|책임이 있는|0|6d1xqw
+base-integral|핵심적인|0|1an6n9v
+base-respective|각각의|0|1urzrj9
+base-short-term|단기적인|0|r43c2h
+base-negotiable|협상 가능한|0|18zmw7
+base-compliant|규정을 준수하는|0|1olv6xy
+base-rational|합리적인|0|5lfu36
+base-deliberate|의도적인|0|1yuua
+base-adept|능숙한|0|2qzhn6
+base-adoption|도입|0|1nkdlnf
+base-anonymity|익명성|0|1ym1qyj
+base-standardization|표준화|0|t6ksdd
+base-intrusion|침입|0|1vdrve5
+base-traceable|추적 가능한|0|1us2w40
+base-incidental|부수적인|0|enfd2n
+base-unpredictable|예측할 수 없는|0|1bgfpgn
+base-partially|부분적으로|0|1qx2vaq
+base-solstice|동지나 하지|0|whkh53
+base-frigid|몹시 추운|0|ov5daf
+base-balmy|온화하고 상쾌한|0|1nfsyte
+base-thunderous|우레 같은|0|yannt7
+base-estuary|강어귀|0|39ea57
+base-headland|곶|0|1bbz7k9
+base-ravine|깊은 골짜기|0|1mvti13
+base-peony|모란|0|7onhdv
+base-spruce|가문비나무|0|1978v0m
+base-fir|전나무|0|soarz6
+base-conifer|침엽수|0|1p2xw5w
+base-insecticide|살충제|0|1nqvzdj
+base-silo|곡물 저장탑|0|1l8tum
+base-nettle|쐐기풀|0|1iu9kmc
+base-gecko|도마뱀붙이|0|1g7xc6a
+base-amphibian|양서류|0|d70dw8
+base-trowel|모종삽|0|wuf92g
+base-hoe|괭이|0|14yqrj0
+base-pollinate|수분시키다|0|1tvc8hr
+base-germinate|발아하다|0|aqghoo
+base-decompose|분해되다|0|1j3quie
+base-spew|내뿜다|0|1oucpvy
+base-omnivore|잡식 동물|0|1p49kb5
+base-marsupial|유대류|0|1t2awnl
+base-opossum|주머니쥐|0|ekzfn4
+base-stirrup|등자|0|1vwdu2m
+base-stampede|떼 지어 내달림|0|16early
+base-snare|올가미|0|11rnahg
+base-canine|개의|0|5df8hq
+base-forage|먹이를 찾아다니다|0|99sj7i
+base-kernel|핵심|0|1p4q53g
+base-polynomial|다항식|0|1lp437d

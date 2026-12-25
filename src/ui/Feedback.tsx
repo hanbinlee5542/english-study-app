@@ -3,6 +3,7 @@ import { CircleCheck, CircleX, BookOpen, ChevronLeft, ChevronRight, ChevronDown,
 import { useApp } from '../app'
 import { type Item,type Question,type Attempt,labels,skillOf } from '../domain/model'
 import {relatedTo} from '../domain/relations'
+import {usageReading} from '../media/lines'
 import {homophones,matchingHomophone,pronunciationExample} from '../domain/catalog'
 import {exampleRuns} from '../domain/hints'
 import {inSense} from '../domain/senses'
@@ -163,6 +164,10 @@ export function Explanation({item,panel,onInspect,position,preferred=0}:{item:It
  }
  const words=tokensOf(item.en).filter(Boolean)
  const found=open?wordLinks(item):[]
+ function readingFor(token:string){
+  const link=found.find(l=>!l.ambiguous&&l.token===token)
+  return usageReading(link?.usage?.gloss)??(link?.item.en===token.toLowerCase()?link.item.ipa:undefined)
+ }
  const phrase=phraseFor(item)
  // Move a shared note beside the sentence being read. Closing the
  // example or changing alternatives restores the main explanation.
@@ -178,7 +183,7 @@ export function Explanation({item,panel,onInspect,position,preferred=0}:{item:It
  const chunks=chunked&&<div><strong>끊어 듣기</strong>{item.chunks?.map(([en,ko],i)=><div className="spread chunk" key={i}><span>{en}<small>{ko}</small></span><Listen phrase={en}/></div>)}</div>
  const terms=<>
    {found.length>0&&<DictionaryLinks links={found} lookup={lookup} selected={selected} select={select}/>}
-   {words.length>1&&<div><strong>단어별로 듣기</strong><div className="row word-listen">{[...new Set(words)].map(w=><span key={w}>{w}<Listen phrase={w} label={w+' 발음 듣기'}/></span>)}</div></div>}
+   {words.length>1&&<div><strong>단어별로 듣기</strong><div className="row word-listen">{[...new Set(words)].map(w=><span key={w}>{w}<Listen phrase={w} ipa={readingFor(w)} label={w+' 발음 듣기'}/></span>)}</div></div>}
  </>
  return <div className="explanation">
   {panel&&<button ref={panel.button} type="button" className="spread expand" aria-expanded={open} aria-controls={open?bodyId:undefined} onClick={panel.toggle}>
@@ -187,7 +192,7 @@ export function Explanation({item,panel,onInspect,position,preferred=0}:{item:It
   {open&&<div id={bodyId} className="explain-body stack" role={panel?'region':undefined} aria-label={panel?'상세 해설':undefined}>
    {panel&&<>
     <div className="reading-expression">
-     <div className="spread wrap"><strong lang="en">{item.en}</strong><div className="row"><Listen phrase={item.en} label="표현 다시 듣기"/><Save item={item}/></div></div>
+     <div className="spread wrap"><strong lang="en">{item.en}</strong><div className="row"><Listen phrase={item.en} ipa={item.ipa} label="표현 다시 듣기"/><Save item={item}/></div></div>
      <p>{item.ko}</p>
      <SavedFolder item={item}/>
     </div>
@@ -386,7 +391,7 @@ export function Feedback({item,q,a,region,id,panel}:{panel:ExplanationPanel,item
    {scene&&<small>묘사 예시</small>}
    {alternative>=0&&<small>다른 정답 예시</small>}
    {comparison&&target!==item.en&&<small>내 답과 가장 가까운 등록 예문</small>}
-   <div className="spread"><strong lang="en"><ComparedText text={reference} diff={highlights} side="to" strict={strict}/></strong><div className="row"><Listen phrase={reference}/><Save item={item}/></div></div>
+   <div className="spread"><strong lang="en"><ComparedText text={reference} diff={highlights} side="to" strict={strict}/></strong><div className="row"><Listen phrase={reference} ipa={reference===item.en?item.ipa:undefined}/><Save item={item}/></div></div>
    <p>{item.ko}</p>
    {compareAmounts?<dl className="amount-comparison" role="group" aria-label="수량 비교">
      <div><dt>내 답</dt><dd lang="en">{typedAmount}</dd></div>

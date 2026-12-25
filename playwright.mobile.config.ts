@@ -17,9 +17,6 @@ export default defineConfig({
    {name:'webkit-phone',use:{...devices['iPhone 15'],browserName:'webkit'}},
    {name:'chrome-phone',use:{...devices['Pixel 7'],browserName:'chromium',channel:'chrome'}},
  ],
- webServer:{
-  command:'pnpm exec vite preview --host 127.0.0.1 --port 4174 --strictPort',
-  url,reuseExistingServer:false,timeout:20000
- },
+ globalSetup:'./scripts/test-dev-server.mjs',
  reporter:'list'
 })

@@ -296,7 +296,7 @@ base-tablet|정제|0|41pifg
 base-robot|로봇|0|mgucls
 base-technology|기술|0|15dxtzf
 base-device|기기|0|1vyubr
-base-network|네트워크|0|1gx4qka
+base-network|네트워크|0|1o1jywa
 base-software|소프트웨어|0|1miudpp
 base-hardware|하드웨어|0|rc8xt4
 base-data|데이터|0|1cfg7zg

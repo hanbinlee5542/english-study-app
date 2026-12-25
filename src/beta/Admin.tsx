@@ -7,14 +7,24 @@ const states={closed:'개방 대기',waiting:'첫 로그인 대기',active:'이�
 const errors={invalid:'이메일을 확인해 주세요.',duplicate:'이미 등록한 주소예요. 회수한 주소는 목록에서 재초대해 주세요.',stale:'상태가 바뀌었어요. 새로고침 후 다시 확인해 주세요.',capacity:'등록 한도에 도달했어요.',limited:'무료 한도를 확인할 때까지 새 초대를 중지해요.'}
 const events={enroll:'등록',restore:'재초대',revoke:'회수',erase:'탈퇴',trial:'시험판',publish:'배포',rollback:'되돌리기',pause:'일시 중지',capacity:'인원 변경'}
 type Member={address:string,registered:string,invited:string,revoked?:string,status:keyof typeof states,version:number}
+type ReadinessReport={grades?:{name:string,total:number,complete:number,changed:number}[],blocks?:string[],candidate?:string}
 type Report={
  release:Release|null,checked:string,maxFriends:number,offlineHours:number,mailLimit:number,reserved:number,failed:number
  members:Member[]
- report:{grades?:{name:string,total:number,complete:number,changed:number}[],blocks?:string[],candidate?:string,quotaBlocked?:boolean}
+ report:ReadinessReport&{quotaBlocked?:boolean,paused?:{security:boolean},upcoming?:ReadinessReport&{title:string}}
  events:{date:string,address?:string,actor:'operator'|'self'|'system',action:keyof typeof events,detail?:string}[]
 }
 const date=(s:string)=>new Date(s).toLocaleString('ko-KR',{dateStyle:'short',timeStyle:'short',hour12:false})
 const actor={operator:'운영자',self:'본인',system:'시스템'}
+
+function Readiness({report}:{report?:ReadinessReport}){
+ return <>
+ {report?.grades?.length?<table><thead><tr><th>등급</th><th>검증 완료 / 전체</th><th>재검사</th></tr></thead>
+  <tbody>{report.grades.map(g=><tr key={g.name}><td>{g.name}</td><td>{g.complete.toLocaleString()} / {g.total.toLocaleString()} · {g.total?(100*g.complete/g.total).toFixed(2)+'%':'미집계'}</td><td>{g.changed}</td></tr>)}</tbody>
+ </table>:<p>검증 집계 대기 중</p>}
+ {report?.blocks?.length?<div className="entry-warn"><b>개방 전 확인할 일</b><ul>{report.blocks.map(item=><li key={item}>{item}</li>)}</ul></div>:null}
+ </>
+}
 
 export function Admin(){
  const [data,setData]=useState<Report>()
@@ -57,8 +67,8 @@ export function Admin(){
  const disabled=busy||!!report?.quotaBlocked||!!data&&data.reserved>=data.mailLimit
  const invite=async()=>{
   if(!release)return
-  const message='하루 영어 베타에 초대했어요. '+location.origin+'/ 에서 초대받은 이메일로 인증하면 '+
-   (release.scope==='intro'?'입문부터 A2까지 공부할 수 있어요. B1~C2는 검증이 모두 끝나면 함께 열려요.':'입문부터 C2까지 공부할 수 있어요.')+
+  const message='Dayling 영어 학습 베타에 초대했어요. '+location.origin+'/ 에서 초대받은 이메일로 인증하면 '+
+   (release.scope==='intro'?'입문부터 A2까지 공부할 수 있어요. B1~C2는 다음 업데이트에서 함께 열려요.':'입문부터 C2까지 공부할 수 있어요.')+
    ' 문제가 있으면 앱 버전과 문항 번호를 카톡으로 알려 주세요.'
   try{await navigator.clipboard.writeText(message);setNote('안내를 복사했어요. 등록한 분에게 직접 공유해 주세요.')}
   catch{setManual(message)}
@@ -68,15 +78,18 @@ export function Admin(){
   {!data&&<div role="status" className="entry-notice">{busy?'서버에서 확인 중이에요.':note}</div>}
   {data&&<>
    <section className="entry-card">
-    <div className="entry-line"><h2>배포 현황</h2><span className="entry-badge">{release?'운영 중':'개방 대기'}</span></div>
-    <p>{release?release.app+' · 자료 '+release.content+' · '+(release.scope==='intro'?'Pre-A1 ~ A2':'Pre-A1 ~ C2'):'개방 전에는 등록된 지인도 학습할 수 없어요.'}</p>
+    <div className="entry-line"><h2>배포 현황</h2><span className="entry-badge">{release?'운영 중':report?.paused?'일시 중지':'개방 대기'}</span></div>
+    <p>{release?release.app+' · 자료 '+release.content+' · '+(release.scope==='intro'?'Pre-A1 ~ A2':'Pre-A1 ~ C2'):report?.paused?'점검을 마칠 때까지 지인용 학습을 중지했어요. 기존 기록은 유지돼요.':'개방 전에는 등록된 지인도 학습할 수 없어요.'}</p>
     <small>{report?.candidate&&'후보 '+report.candidate+' · '}마지막 점검 {date(data.checked)}</small>
-    {report?.grades?.length?<table><thead><tr><th>등급</th><th>검증 완료 / 전체</th><th>재검사</th></tr></thead>
-     <tbody>{report.grades.map(g=><tr key={g.name}><td>{g.name}</td><td>{g.complete.toLocaleString()} / {g.total.toLocaleString()} · {g.total?(100*g.complete/g.total).toFixed(2)+'%':'미집계'}</td><td>{g.changed}</td></tr>)}</tbody>
-    </table>:<p>검증 집계 대기 중</p>}
-    {report?.blocks?.length?<div className="entry-warn"><b>개방 전 확인할 일</b><ul>{report.blocks.map(item=><li key={item}>{item}</li>)}</ul></div>:null}
+    <Readiness report={report}/>
     {release&&<a className="entry-link" href="/" onClick={e=>{e.preventDefault();history.replaceState(null,'','/');location.reload()}}>학습 화면 열기<ArrowRight size={16}/></a>}
    </section>
+   {report?.upcoming&&<section className="entry-card" aria-label="다음 배포">
+    <div className="entry-line"><h2>다음 배포</h2><span className="entry-badge">시험 중</span></div>
+    <p>{report.upcoming.title} · {report.upcoming.candidate}</p>
+    <small>{release?'지인은 현재 운영 중인 버전으로 계속 학습할 수 있어요.':'지인용 학습을 닫은 상태에서 수정본을 시험하고 있어요.'}</small>
+    <Readiness report={report.upcoming}/>
+   </section>}
    <section className="entry-card">
     <div className="entry-line"><h2>초대 관리</h2><span className="entry-badge">등록 {assigned.length} / {data.maxFriends} · 이용 중 {assigned.filter(m=>m.status==='active').length}</span></div>
     <p>최근 24시간 메일 요청 {data.reserved} / {data.mailLimit}건 · 실패 {data.failed}건</p>

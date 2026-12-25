@@ -1,6 +1,17 @@
 import {expect,it} from 'vitest'
 import {readSeparable,includesExpression} from '../src/content/separableRules'
-import {readAssignments,readContexts} from '../src/content/readingRules'
+import {readAssignments,readContexts,readPhraseNotes} from '../src/content/readingRules'
+
+it('F04, C02 keeps a local explanation on the marked occurrence, including quoted words',()=>{
+ const index=readPhraseNotes('I can open the [can].|통조림 통\nThe word “[walk]” has two meanings.|걷다 · 산책')
+ expect(index.get('I can open the can.')).toEqual([{short:'can',long:'통조림 통',start:4,end:5}])
+ expect(index.get('The word “walk” has two meanings.')?.[0].start).toBe(2)
+ expect(index.has('I can open the gate.')).toBe(false)
+ for(const row of ['I [ran in]to Lee.|우연히 만났다','I [ran] [into] Lee.|만났다','I [] into Lee.|달렸다',
+  'I [ran into] Lee.|만났다\nI ran [into] Lee.|안으로']){
+  expect(()=>readPhraseNotes(row)).toThrow(/phrase-notes\.txt/)
+ }
+})
 
 it('F04, C02 reports invalid contexts at the source before a content release',()=>{
  for(const invalid of [

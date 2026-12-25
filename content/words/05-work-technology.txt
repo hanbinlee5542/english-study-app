@@ -23,7 +23,7 @@ corporate 기업의;competitive 경쟁력이 있는;productive 생산적인;effi
 @5 직장 명사
 stakeholder 이해관계자;subsidiary 자회사;merger 합병;acquisition 인수;competitor 경쟁자/경쟁사;initiative 주도권/새로운 계획;forecast 예측/전망;projection 추정/전망;prospect 전망/가망;estimate 견적/추정;profitability 수익성;expenditure 지출;dividend 배당금;equity 자기자본/공정성;ownership 소유권;firm 회사;distribution 유통/분배;commission 위임/수수료;compliance 준수;regulation 규정/규제;guideline 지침;obligation 의무;restriction 제한;authorization 승인/권한 부여;incentive 장려책;negotiation 교섭;workforce 노동력/전체 직원;personnel 인사/직원;payroll 급여 명부;hierarchy 계층 구조;coordination 조정/협력;delegation 대표단/위임;logistics 물류;procurement 조달;consistency 일관성;accountability 책무/설명 책임;milestone 주요 단계/이정표;benchmark 기준점;constraint 제약;contingency 만일의 사태;priority 우선순위;feasibility 실현 가능성
 @5 직장 동사
-authorize 승인하다/권한을 부여하다;delegate 위임하다;coordinate 조정하다;negotiate 협상하다;evaluate 평가하다;anticipate 예상하다;undertake 맡다/착수하다;comply 따르다/준수하다;address 다루다/해결하다;notify 통지하다;consolidate 통합하다/강화하다;facilitate 촉진하다;maximize 극대화하다;minimize 최소화하다;optimize 최적화하다;boost 촉진하다/증대시키다;allocate 배분하다;proceed 진행하다;oversee 감독하다;streamline 간소화하다;terminate 종료하다/해지하다;monitor 감시하다/점검하다;compromise 타협하다/위태롭게 하다
+authorize 승인하다/권한을 부여하다;delegate 위임하다;coordinate 조정하다/조율하다;negotiate 협상하다;evaluate 평가하다;anticipate 예상하다;undertake 맡다/착수하다;comply 따르다/준수하다;address 다루다/해결하다;notify 통지하다;consolidate 통합하다/강화하다;facilitate 촉진하다;maximize 극대화하다;minimize 최소화하다;optimize 최적화하다;boost 촉진하다/증대시키다;allocate 배분하다;proceed 진행하다;oversee 감독하다;streamline 간소화하다;terminate 종료하다/해지하다;monitor 감시하다/점검하다;compromise 타협하다/위태롭게 하다
 @5 직장 형용사
 mandatory 의무적인;feasible 실현 가능한;profitable 수익성이 있는;substantial 상당한;pending 미결의/보류 중인;eligible 자격이 있는;proactive 주도적인;mutual 상호 간의;prospective 장래의/예상되는;efficient 능률적인;consecutive 연속적인
 @6 직장 명사

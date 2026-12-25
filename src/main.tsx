@@ -125,7 +125,7 @@ function Overlay(){
    <p className="sub">설치 메뉴가 보이지 않는 환경에서도 웹으로 학습할 수 있어요.</p>
   </div></Dialog>
  case 'diagnosis':return <Dialog title="어휘 실력 확인" close={close}>
-  <p>단어 14문제를 풀면서 답에 따라 다음 문제의 난이도가 달라져요. {introBuild?ceilingNotice:betaBuild?'검증된 어휘만 포함해요.':'여러 등급의 검토 중인 어휘도 포함해요.'} 모두 풀면 어휘 수준을 추정해 드려요.</p>
+  <p>단어 14문제를 풀면서 답에 따라 다음 문제의 난이도가 달라져요. {introBuild?ceilingNotice:'검증된 어휘만 포함해요.'} 모두 풀면 어휘 수준을 추정해 드려요.</p>
   <p className="sub">{manual!==null?'직접 선택한 '+grades[manual]+' 수준은 진단 후에도 유지돼요.':profile.prefs.assessed!==null?'다시 진단하는 동안에는 기존 '+grades[profile.prefs.assessed]+' 결과가 유지돼요.':'진단을 건너뛰고 바로 학습해도 돼요.'}</p>
   {assessment?<LinkRow icon={<GraduationCap/>} heading="진단 이어서 하기" note={assessment.total+'문제 중 '+assessment.cursor+'문제 완료'} onClick={()=>go('study',assessment.id)}/>:
    <LinkRow icon={<GraduationCap/>} heading="진단 시작하기" note="약 3분 · 어휘 영역 참고 등급" onClick={diagnose}/>}

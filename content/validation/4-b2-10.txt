@@ -1,0 +1,243 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@4
+base-nod|고개를 끄덕이다|0|17mr5ad
+base-exhausted|기진맥진한|0|13t7s52
+base-overwhelmed|압도된|0|3wyybv
+base-optimistic|낙관적인|0|lucdec
+base-pessimistic|비관적인|0|5fg5p8
+base-ambitious|야심 찬|0|k4g85y
+base-determined|결심이 굳은|0|132oj1n
+base-humble|겸손한|0|djdlr7
+base-genuine|진실한|0|1l78jdo
+base-sincere|진심 어린|0|11xm9c0
+base-considerate|배려하는|0|106s8dz
+base-charming|매력적인|0|1mzjet5
+base-outgoing|사교적인|0|qxlg5p
+base-arrogant|오만한|0|10v6zif
+base-cruel|잔인한|0|1o7axge
+base-emotional|감정적인|0|ufmuob
+base-romantic|낭만적인|0|mfmbbj
+base-as|비록 이지만|0|a6gp1e
+base-bear|부담하다|0|qj4m1p
+base-bear|지니다|0|8y6ucf
+base-root|근|0|wqnmyk
+base-litter|한배의 새끼|0|5si96m
+base-association|연관성|0|1yrazcs
+base-state|명시하다|0|ol6r82
+base-risk|위험을 감수하다|0|14gacy8
+base-suspect|의심하다|0|1otn62j
+base-priest|제사장|0|aqq2o6
+base-frame|표현하다|0|cfmgrs
+base-socket|눈구멍|0|5xqsn1
+base-bossy|남에게 이래라저래라 하는|0|jlnz95
+base-moody|기분 변화가 심한|0|112tvnc
+base-perseverance|끈기|0|9fmp6b
+base-assertiveness|자기주장이 분명한 태도|0|e0jxht
+base-consent|동의하다|0|qowbra
+base-repel|밀어내다|0|391b50
+base-withstand|견디다|0|1lvth0e
+base-axis|축|0|110e8fy
+base-unacceptable|받아들일 수 없는|0|txncw
+base-column|기둥|0|18vsh87
+base-walkability|보행 편의성|0|2tilj7
+base-forestry|임업|0|178wcrt
+base-token|증표|0|1rxa8n8
+base-erosion|침식|0|splz2f
+base-habitat|서식지|0|l5q9ds
+base-intergenerational|세대 간의|0|1mjmkho
+base-debatable|논란의 여지가 있는|0|1f2c2hc
+base-understated|절제된|0|yqx2i6
+base-endorse|공개적으로 지지하다|0|qi7y8r
+base-duly|적절히|0|14fz6h4
+base-stall|지연시키다|0|ts7qjq
+base-fitting|알맞은|0|hil1q0
+base-merchandising|상품 기획|0|q2zkhi
+base-endorsement|홍보 모델 활동|0|a0lu9w
+base-exemption|면제|0|63ldq
+base-counteroffer|역제안|0|1xijlwf
+base-concession|양보|0|15lzqih
+base-depreciation|가치 하락|0|4tm90w
+base-scarcity|희소성|0|1vlcbd4
+base-overhead|간접비|0|1xn3t54
+base-restitution|배상|0|1sl4g4k
+base-misrepresentation|허위 진술|0|1xnynl2
+base-exorbitant|터무니없이 비싼|0|lff8qw
+base-prohibitive|너무 비싸서 엄두가 안 나는|0|rce21s
+base-deceptive|속이는|0|a9pv37
+base-monopolize|독점하다|0|1whsd69
+base-inflate|부풀리다|0|r7gx76
+base-dispose|처리하다|0|1pah7x6
+base-bar|금지하다|0|kixn88
+base-domain|영역|0|143kcgl
+base-command|구사력|0|tqcm60
+base-administrator|관리자|0|151viab
+base-syntax|구문|0|17ki999
+base-constant|상수|0|1tjeupc
+base-integer|정수|0|9gpqyk
+base-decimal|소수|0|1eouct2
+base-attribute|속성|0|18e5m0r
+base-debugger|디버거|0|lotrs0
+base-query|질의|0|7i3pl0
+base-schema|구조 정의|0|rirq3d
+base-index|색인|0|1vrnb9q
+base-cluster|군집|0|es3sw8
+base-node|노드|0|gr8cgw
+base-pipeline|처리 단계|0|1cdor9h
+base-default|기본 설정|0|10zo6hk
+base-validation|유효성 검사|0|wacar7
+base-migration|이전|0|18hz8et
+base-roadmap|단계별 계획|0|m6tohw
+base-collapse|붕괴|0|1om6jjn
+base-corrupt|부패한|0|umg082
+base-extract|발췌문|0|10gosvl
+base-compute|계산하다|0|1xcrx4y
+base-debug|오류를 찾아 고치다|0|15sukda
+base-differentiate|구별하다|0|18gk8f2
+base-enhance|향상시키다|0|1aoz3wj
+base-outperform|능가하다|0|khd1bm
+base-reconcile|조정하다|0|1ialt5g
+base-refine|개선하다|0|1hi2s0i
+base-suspend|중단하다|0|1v9v40
+base-trace|추적하다|0|1us4drj
+base-adaptive|적응형의|0|djwbgi
+base-continuous|연속적인|0|4wdurv
+base-cutting-edge|최첨단의|0|13xahax
+base-dynamic|역동적인|0|1tfugv1
+base-experimental|실험적인|0|1kokb9j
+base-frequent|빈번한|0|1piqfge
+base-high-resolution|고해상도의|0|8psol2
+base-identical|동일한|0|1jzttn9
+base-indirect|간접적인|0|4po4xl
+base-miniature|아주 작은|0|whnwoz
+base-open-source|오픈 소스의|0|vvafhp
+base-optical|광학의|0|1yh8svm
+base-primary|주요한|0|f80jc8
+base-programmable|프로그래밍이 가능한|0|1kazelf
+base-read-only|읽기 전용의|0|5xqrss
+base-statistical|통계의|0|1py37cj
+base-unwanted|원치 않는|0|3eyndq
+base-vertical|수직의|0|1rk7xt1
+base-automatically|자동으로|0|g7hsx7
+base-digitally|디지털 방식으로|0|1w1315g
+base-electronically|전자적으로|0|1s8ivip
+base-accurately|정확하게|0|lmotim
+base-efficiently|효율적으로|0|15fcxq5
+base-effectively|효과적으로|0|1nhr7qe
+base-independently|독립적으로|0|1d946cu
+base-initially|처음에|0|f3bsus
+base-instantly|즉시|0|1wyso2b
+base-randomly|무작위로|0|g4ystu
+base-simultaneously|동시에|0|fjfpo2
+base-technically|기술적으로|0|1cquikb
+base-bore|구멍을 뚫다|0|1o6ixfi
+base-poll|의견을 묻다|0|12dex01
+base-adopt|채택하다|0|qjp3qu
+base-mayoralty|시장직|0|1ymvomr
+base-councilor|지방 의회 의원|0|r576rw
+base-presidency|대통령직|0|v6374c
+base-diplomacy|외교|0|bv2y35
+base-treaty|조약|0|sammmm
+base-alliance|동맹|0|ksx77w
+base-chamber|의회|0|hw5ok0
+base-assembly|조립|0|6rrioi
+base-agency|기관|0|1a9ihrj
+base-administration|행정부|0|guxjy9
+base-bureau|부서|0|nk8qof
+base-bureaucracy|관료제|0|197dhd5
+base-monarchy|군주제|0|tpkiz
+base-dictatorship|독재 정권|0|zn0icp
+base-socialism|사회주의|0|16stbah
+base-capitalism|자본주의|0|cejpsr
+base-autonomy|자치권|0|1sfimxv
+base-boundary|경계|0|kqi5iv
+base-mainland|본토|0|1d22mse
+base-colony|식민지|0|erz98f
+base-revolt|반란|0|6j4sx
+base-rebellion|반란|0|1ejd9vq
+base-uprising|봉기|0|dghpxw
+base-riot|폭동|0|ydamb3
+base-embargo|금수 조치|0|skzl7n
+base-troop|부대|0|yeuyuu
+base-casualty|사상자|0|1uc1v7a
+base-truce|휴전|0|1klhpct
+base-ceasefire|휴전|0|13zm8ys
+base-reconciliation|화해|0|1hc4zih
+base-reconstruction|재건|0|lq7phq
+base-reunification|재통일|0|3dhfqs
+base-intensity|강도|0|iozjzd
+base-reluctance|꺼림|0|1fi81oh
+base-temper|성미|0|35mw09
+base-shyness|수줍음|0|144rlxk
+base-annoyance|짜증|0|1od60m7
+base-impatience|조급함|0|hqk0rb
+base-homesick|향수병에 걸린|0|1ppys3k
+base-affectionate|다정한|0|1xmobl0
+base-overwhelming|압도적인|0|xk8ot1
+base-satisfying|만족스러운|0|15wuc8
+base-heartwarming|마음이 따뜻해지는|0|gwlyof
+base-hesitant|망설이는|0|1l7tp1v
+base-lack|부족하다|0|1oe8omb
+base-displease|불쾌하게 하다|0|k3dapn
+base-confront|직면하다|0|16jd7tw
+base-abandon|버리다|0|1sn04mk
+base-intensely|강렬하게|0|1pypygw
+base-frankly|솔직히 말해서|0|r8xkl1
+base-absolutely|전적으로|0|7ldr5
+base-terribly|몹시|0|wau4ik
+base-highly|대단히|0|60c4du
+base-personally|개인적으로|0|1kg00wy
+base-regrettably|유감스럽게도|0|ev71f4
+base-oddly|이상하게도|0|12hbo8c
+base-strongly|강하게|0|1wczwlt
+base-deliberately|일부러|0|kjneiz
+base-slightly|약간|0|12cgseo
+base-somewhat|다소|0|zv2zbe
+base-gladly|기꺼이|0|1jnzhl4
+base-respectfully|정중하게|0|1a7puap
+base-confidently|자신 있게|0|1xethdo
+base-unwillingly|마지못해|0|l9ng2j
+base-similarly|비슷하게|0|1x9ldwv
+base-legislation|법률|0|1wqi92s
+base-demonstration|시위|0|1ldgpr5
+base-protester|시위 참가자|0|tpwsar
+base-activist|활동가|0|17x9sm5
+base-activism|사회 운동|0|28fbj5
+base-spokesperson|대변인|0|hus66c
+base-involvement|관여|0|1qblkln
+base-prosecutor|검사|0|11xx8nb
+base-defendant|피고인|0|mzfkw9
+base-jury|배심원단|0|p7mavi
+base-juror|배심원|0|1hnx2e7
+base-testimony|증언|0|1iqjrcj
+base-verdict|평결|0|19q95i3
+base-custody|구금|0|1pavbby
+base-probation|보호 관찰|0|1hfc85c
+base-warrant|영장|0|zjxo30
+base-fraud|사기|0|1nqfz2y
+base-misconduct|위법 행위|0|11th1wk
+base-wrongdoing|부정행위|0|1ywg0th
+base-violation|위반|0|1yklhg9
+base-corruption|부패|0|v3cfir
+base-investigation|조사|0|zc4i17
+base-objection|이의|0|znyprn
+base-harassment|괴롭힘|0|1rsdm8v
+base-hostage|인질|0|18kwm77
+base-kidnapping|납치|0|1wp70wy
+base-bribery|뇌물 수수|0|j3blw4
+base-smuggling|밀수|0|18brjju
+base-investigator|수사관|0|1bdt2c2
+base-gang|범죄 조직|0|1ns48tt
+base-inmate|수감자|0|mzg9i4
+base-prosecution|기소|0|1d3122u
+base-survivor|생존자|0|1mlac3x
+base-testify|증언하다|0|1mlyonp
+base-prosecute|기소하다|0|1tm2iw1
+base-bribe|뇌물을 주다|0|1dbvkcr
+base-harass|괴롭히다|0|csjh4w
+base-judicial|사법의|0|1xj52uo
+base-constitutional|헌법의|0|18ehia
+base-anonymous|익명의|0|y4irq7
+base-controversial|논란이 많은|0|aitfft
+base-census|인구 조사|0|12ftngi
+base-allegiance|충성|0|11nqsmn
+base-zoning|용도 지역 지정|0|97ia00

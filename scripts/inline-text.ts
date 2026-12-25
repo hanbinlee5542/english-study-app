@@ -43,7 +43,7 @@ export function packInlineText():Plugin{
    if(query!=='raw')return
    const normal=path.replaceAll('\\','/')
    const review=/\/content\/validation\/[^/]+\.txt$/.test(normal)
-   if(!review&&!/\/src\/content\/(?:reading-cues|in-context)\.txt$/.test(normal))return
+   if(!review&&!/\/src\/content\/(?:reading-cues|in-context|phrase-notes)\.txt$/.test(normal))return
    this.addWatchFile(path)
    const text=readFileSync(path,'utf8')
    const data=review?reviewRows(text,false):text

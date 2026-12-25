@@ -2,11 +2,11 @@
 
 [배포 현황](beta-status.md) · [인수 기준](../04_지인전용_베타배포_요구사항정의서.md) · [자료 검증](validation-progress.md)
 
-이 문서는 개발자가 배포를 이어서 할 때 사용한다. 운영자는 PC의 `.local/베타_운영자_체크리스트.html`에서 진행한 항목만 표시하면 된다. 준비표는 서버 설정을 바꾸지 않는다. 2026-12-25부터 B1~C2 검증은 개발판에서만 진행한다.
+이 문서는 개발자가 배포를 이어서 할 때 사용한다. 운영자는 PC의 `.local/베타_운영자_체크리스트.html`에서 진행한 항목만 표시하면 된다. 준비표는 서버 설정을 바꾸지 않는다. B1~C2 검증을 마쳤으며, 지인용 첫 판본은 Pre-A1~A2로 유지한다.
 
 ### 기존 초급 후보 보관
 
-이 PC에서는 저장소 루트에서 `Set-Location -LiteralPath .local/beta-intro`로 이동한 뒤 `node scripts/beta-status.mjs`로 시작한다. 커밋 `a75382f`의 별도 Git 작업 트리와 현재 후보의 로컬 증빙을 사용한다. 후보 번호 `0.1.0-beta.907e2d41`, 자료 `2026.12.24.8`, 남은 iPhone 두 항목을 확인했다. 이후 실기기 확인과 관련된 증빙은 이 작업 트리에서 이어 쓴다. 개발판의 집계나 새 빌드를 기존 후보에 덮어쓰지 않는다. 로컬 증빙은 공개 저장소에 포함되지 않는다.
+활성 후보는 저장소 루트의 `.local/candidate.json`으로 확인한다. 이전 시험판을 조사할 때만 `Set-Location -LiteralPath .local/beta-intro`로 이동해 `node scripts/beta-status.mjs`를 실행한다. 커밋 `a75382f`의 별도 Git 작업 트리에서 당시의 로컬 증빙을 확인할 수 있다. 후보 번호 `0.1.0-beta.907e2d41`, 자료 `2026.12.24.8`, iPhone Safari의 온라인 확인과 설치판의 인식 중단을 기록했다. 설치판의 마이크 거부 후 대체 채점만 미확인이다. 교체 후에는 저장소 루트로 돌아가 새 후보의 `results`에서 증빙을 새로 기록한다. 개발판의 집계나 새 빌드를 기존 후보에 덮어쓰지 않는다. 로컬 증빙은 공개 저장소에 포함되지 않는다.
 
 ## 1. 환경과 권한
 
@@ -40,12 +40,15 @@
 
 판정 도구만 변경했다면 `scripts/beta-candidate.mjs`의 `reviewFiles` 네 파일 안에서 커밋된 변경인지 확인한다. 이때 앱 빌드는 그대로 두고 `pnpm run beta:verify unit`으로 판정 도구 변경분이 반영된 전체 단위·통합 시험을 다시 실행한다. 변경된 판정 도구와 일치하는 `review` 값이 없으면 이전 시험 기록은 인정하지 않는다. 앱, 배포 파일, 콘텐츠, Worker, 정책이나 빌드 입력이 바뀐 경우에는 이 절차로 기존 후보에 대한 검사를 대체할 수 없다.
 
+새 빌드는 [미디어 음성 준비](audio.md#미디어-음성-준비)를 먼저 실행한다. 이미 고정한 후보에는 음성을 따로 덧붙이지 않는다. 초대 권한과 현재 판본을 요청마다 확인하며, 한 번에 해당 문구의 MP3만 내려보낸다. 음성 묶음의 직접 접근과 권한 회수 후 재생 요청도 배포 검사에 포함한다.
+
 ```powershell
 pnpm run beta:build
 pnpm run beta:verify
 pnpm run beta:status
 ```
 
+- 이미 시험 중인 첫 초급 후보를 바꿀 때는 기존 후보 폴더와 `.local/candidate.json`의 64자리 `localid`를 보존하고 위 빌드 명령에 `--replace-trial --from <기존_시험_후보_ID>`를 붙인다. 설정에는 기존 초급 자료와 새 자료만 함께 둔다. 두 주소에 새 파일을 설치하고 검사하는 동안에도 서버가 지정한 기존 시험판으로 학습할 수 있다. 아래 교체 명령은 해당 초급 후보가 포함된 경우에만 동작한다. 운영을 시작한 뒤에는 사용할 수 없다.
 - `beta:build`는 검증 집계와 현재 소스를 대조한다. 정상 판정된 뜻과 예문, 문장, 필요한 과거 이력만 복원해 검사하고 전용 파일을 만든다. 모의 후보나 개발 빌드 `dist/`는 게시하지 않는다.
 - `beta:verify`는 자료 재검사, 단위·통합 시험, 개발판 빌드, 로컬 Cloudflare 실행 시험, 베타 브라우저 시험, 기존 PC·모바일 모사·모의 동기화 시험을 실행한다. 나눠 실행할 때는 `validation unit build gateway beta pc mobile cloud` 중 시험 이름을 인수로 준다. 가상 API와 임시 DB로 시험한 결과를 실제 수신·실기기 증거로 쓰지 않는다.
 - [로컬 Worker 시험](../scripts/check-beta-runtime.mjs)은 두 환경에서 실제 라우팅, 권한 거절 후 재확인, 허가 시 파일 해시, 메일 응답 형식과 리디렉션 거절을 검사한다. 권한 서버와 메일 서버는 127.0.0.1로 대체한다.
@@ -66,7 +69,7 @@ pnpm run beta:sites beta
 node scripts/check-beta-browsers.mjs
 ```
 
-[설정](https://developers.cloudflare.com/api/workers/legacy/scripts/script-and-version-settings/methods/get/)에서 채널, 허용 주소, 서버 대상, 공개 클라이언트 설정, 판본 목록, 자산 바인딩을 대조한다. 공개 파일 전체의 해시와 보안 헤더, 자료 직링크 7개와 로그인 전 API 2개의 차단을 주소별로 확인한다. 설정 원문은 로그에 보관하지 않는다. Worker의 하위 요청은 `redirect: 'manual'`로 처리하고 리디렉션 응답을 거절한다. 이 실행 환경에서 지원하지 않는 리디렉션 값은 권한 서버에 도달하기 전에 실패할 수 있다.
+[설정](https://developers.cloudflare.com/api/workers/legacy/scripts/script-and-version-settings/methods/get/)에서 채널, 허용 주소, 서버 대상, 공개 클라이언트 설정, 판본 목록, 자산 바인딩을 대조한다. 공개 파일 전체의 해시와 보안 헤더를 확인한다. 로그인 전 거절할 경로는 공통 7개와 판본별 4개다. 한 판본은 11개, 직전 판본을 함께 제공할 때는 15개다. 설정 원문은 로그에 보관하지 않는다. Worker의 하위 요청은 `redirect: 'manual'`로 처리하고 리디렉션 응답을 거절한다. 이 실행 환경에서 지원하지 않는 리디렉션 값은 권한 서버에 도달하기 전에 실패할 수 있다.
 
 ## 3. 시험 계정과 실제 증거
 
@@ -75,10 +78,11 @@ node scripts/check-beta-browsers.mjs
 | 단계 | 명령 | 결과 |
 |---|---|---|
 | 격리 시험 | `node scripts/beta-first-statement.mjs trial` | 자동 시험과 두 실제 HTTPS 검사가 모두 통과했을 때만 지정한 시험 계정용 `trial`과 운영자 보고서를 준비한다. 지인용 `live`는 비워 둔다. |
+| 시험판 교체 | `node scripts/beta-first-statement.mjs replace-trial <기존_후보_ID>` | 지인 개방 전에만 사용한다. 기존 시험판의 정확한 식별자와 자료, 새 후보의 자동 시험·실제 주소 결과가 모두 일치할 때 시험 계정만 전환한다. |
 | 판정 | `pnpm run beta:status` | 빠진 자동 검사·실제 서비스·실기기 확인을 나눠 출력한다. 미확인은 보류다. |
 | 첫 개방 | `node scripts/beta-first-statement.mjs publish` | 모든 항목이 통과했을 때만 발행문을 출력한다. 적용 시에도 시험판 일치, 실제 운영자 인증, 시험판 학습 기록 존재, 초대 및 발신 한도를 검사한다. |
 
-대상 후보에서 확인한 관찰 결과만 등록한다. 영수증에 이름·주소·인증번호·답안·메모·세션 값을 남기지 않는다. 실제 인수 시험 결과는 담당자가 확인한 범위에서만 기록하고, 미완료·재시험 대기는 해당 증거를 무효화한다. 체크박스나 자동 집계로 실제 통과 기록을 만들지 않는다.
+시험판 설정 시 지정된 시험 계정에 저장된 풀이 수를 기록한다. 같은 후보의 현황을 갱신해도 기준값은 유지된다. 첫 발행과 후속 업데이트 모두 시험판 전환 후 새로 저장된 풀이가 있어야 한다. 과거 기록만으로 개방할 수 없다. 대상 후보에서 확인한 관찰 결과만 등록한다. 영수증에 이름·주소·인증번호·답안·메모·세션 값을 남기지 않는다. 실제 인수 시험 결과는 담당자가 확인한 범위에서만 기록하고, 미완료·재시험 대기는 해당 증거를 무효화한다. 체크박스나 자동 집계로 실제 통과 기록을 만들지 않는다.
 
 | 증거명 | 기록 전 확인할 내용 |
 |---|---|
@@ -117,13 +121,22 @@ node scripts/check-beta-browsers.mjs
 4. 권한, 기록, 실행, 보안 이상이 있으면 `node scripts/beta-first-statement.mjs access`, `save`, `startup`, `security` 중 해당 사유 하나를 사용한다. 적용 시 현재 판본이 정확히 일치할 때만 지인용 학습을 닫고 이벤트를 기록한다. 재개방 전 차단 사유를 해결하고 해당 후보를 다시 검사한다. 첫 배포에는 되돌릴 정상판이 없으므로 미개방 상태로 복귀한다.
 5. 후속 업데이트에서 이전 정상판 복원이 필요하면 당시의 Worker, 자산 및 허용 판본 세트를 확인하고 서버가 가리키는 판본을 일치시킨다. 사용자 DB를 과거 백업으로 덮어쓰지 않는다. 보안 결함이 있는 버전으로 복귀하지 않는다. 업데이트 실패 시에는 직전 정상 파일과 풀이를 유지한다. 이미 받은 파일은 원격 삭제할 수 없으며 오프라인 학습은 마지막 권한 확인부터 168시간 미만만 허용된다.
 
-중간 배포는 보안·기록 유실·학습 장애·명백한 오답에 한정한다. 긴급 수정은 운영 중인 커밋과 동일한 등급 범위에서 시작한다. 원인·영향·대상·수정 전후 결과와 새 판본을 남긴다. 일반 개발은 별도 재개 지시를 기다린다. B1~C2는 네 등급이 모두 검증된 뒤 일곱 등급을 다시 판정해 같은 주소로 함께 배포한다. 첫 배포 전용 명령은 후속 판본에 사용하지 않는다.
+### 후속 배포와 긴급 수정
+
+1. 운영 중인 후보의 64자리 `localid`와 폴더를 보관한다. `release.id`는 학습 파일의 확인값이라 후보 번호와 다르다. 일곱 등급의 검증·음성 준비를 끝내면 `pnpm run beta:build --all --from <운영_후보_ID>`로 새 후보를 만든다. 이전 판본과 새 판본의 ZIP·음성 파일을 대조하고 두 판본만 같은 주소로 제공한다. 최초 배포 명령으로 상위 등급을 열 수 없다.
+2. 중간 배포는 보안·기록 유실·학습 장애·명백한 오답에 한정한다. 운영 커밋을 기준으로 고친 뒤 `.local/hotfix.json`에 `kind`를 `hotfix`로, `scope`를 운영 중인 `intro` 또는 `all`로 넣는다. `reason`은 `security`, `lost-progress`, `blocked-study`, `incorrect-answer` 중 하나다. `baseCommit`에 기존 40자리 커밋, `detail`에 원인과 영향, `changeReport`에 수정 전후 결과를 남긴다. `pnpm run beta:build --hotfix --from <운영_후보_ID>`를 쓴다. 이미 일곱 등급을 서비스하는 경우에만 `--all`도 붙인다.
+3. `pnpm run beta:verify`와 `pnpm run beta:status`를 실행한다. 새 후보의 `previous`에 포함된 운영 범위와 계획을 기준으로 판정한다. 결과 폴더의 별도 계획 파일로 바꾸지 않는다. 두 주소의 새 Worker가 직전과 새 판본을 모두 허용하는지 배포 전 확인한다. 새 파일은 닫힌 상태로 두고 기존 운영 판본을 유지한 채 위의 두 주소 점검을 반복한다.
+4. `node scripts/beta-transition-statement.mjs trial`로 시험판만 전환한다. 다음 명령들도 SQL을 출력한다. 적용 시 기존 판본과 식별자, 한도, 시험 계정이 일치해야 한다. 운영자 화면의 ‘다음 배포’에서 남은 시험을 확인한다. 후속 배포에는 첫 베타의 실기기 보류를 적용하지 않는다.
+5. 이상이 있으면 `cancel-trial`로 시험 전환을 취소한다. 통과한 후보는 `publish`를 적용하고 두 주소의 접근·저장·동기화를 확인한다. 운영 중인 버전이 예상과 다르거나 새 풀이가 없으면 전환하지 않는다. 문제가 생겨 안전한 직전 판본으로 돌아갈 때만 `rollback`을 사용한다. 현재 파일·초대·풀이와 새 버전에서 생성된 기록을 삭제하지 않는다.
+6. 안전한 복귀가 어려우면 `pause`, 보안 문제라면 `pause-security`를 적용한다. 첫 배포는 위의 첫 배포 전용 중지 사유를 쓴다. 시험·지인 학습을 모두 닫고 중지한 판본을 보존한다. 이 판본을 출발점으로 같은 등급의 긴급 수정만 시험할 수 있다. 보안으로 중지했다면 보안 수정만 가능하다. 새로 시험하고 발행한 뒤에도 중지한 버전으로 되돌릴 수 없다.
+
+파일을 실제로 게시하지 않고 연습할 때는 `node scripts/build-beta.mjs --rehearse --full-audio` 후 `.local/rehearsal.json`의 `localid`를 사용해 `--all --from <연습_후보_ID>`를 추가한 명령을 실행한다. `node scripts/check-beta-runtime.mjs --rehearse`와 `pnpm exec playwright test --config=playwright.beta.config.ts`로 점검한다. 연습용 번호와 실제 후보 번호는 서로 바꿔 쓸 수 없다.
 
 ## 5. 무료 운용 점검
 
 | 서비스 | 확인할 기준 | 이 앱의 초기 설정 |
 |---|---|---|
-| [Cloudflare Workers](https://developers.cloudflare.com/workers/platform/limits/) | 무료 요청 하루 100,000건, 정적 파일 하나당 최대 25 MiB | 두 주소에서 요청을 합산한다. 권한 확인을 거치는 파일 요청도 포함해 보수적으로 계산한다. |
+| [Cloudflare Workers](https://developers.cloudflare.com/workers/platform/limits/) | 무료 요청 하루 100,000건, Worker별 정적 파일 20,000개, 하나당 최대 25 MiB | 두 주소에서 요청을 합산한다. [인증을 먼저 거치는 정적 파일 요청](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)도 포함한다. 배포판과 복구판 파일 수와 크기를 빌드·검사 시 확인한다. |
 | [Supabase](https://supabase.com/docs/guides/platform/billing-on-supabase) | 무료 DB 500 MB/프로젝트, 외부 전송 월 5 GB, 함수 월 500,000회 | 학습 파일은 Cloudflare에서 내려받는다. 인증·권한·기록 전송은 별도로 센다. |
 | [Brevo](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan) | 무료 계정 하루 300건, 다른 용도와 한도 공유 | 앱에서는 최근 24시간 120건, 한 주소당 1시간 6건·60초 간격으로 제한한다. 실패한 발송 예약도 포함한다. |
 

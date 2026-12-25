@@ -1,0 +1,69 @@
+dispatcher|The dispatcher sent a taxi to the wrong address.|배차 담당자가 다른 주소로 택시를 보냈어요.
+contractor subcontractor|The contractor hired a local subcontractor to install the windows.|시공업자는 창문을 설치하려고 지역 하청업체를 고용했어요.
+consultancy economist|She works as an economist at a small consultancy.|그녀는 작은 컨설팅 회사에서 경제학자로 일해요.
+strategist|The strategist outlined a plan to attract more customers.|전략가는 더 많은 고객을 유치할 계획을 개략적으로 설명했어요.
+chemist|The chemist tested the new material in the lab.|화학자는 실험실에서 새 물질을 시험했어요.
+surveyor|A surveyor measured the land before construction began.|공사가 시작되기 전에 측량사가 땅을 측량했어요.
+superintendent|The building superintendent arranged for the repairs.|건물 관리 책임자가 수리를 주선했어요.
+observer|An independent observer attended the meeting.|독립적인 관찰자가 회의에 참석했어요.
+accountancy|He began his career in accountancy.|그는 회계 업무로 사회생활을 시작했어요.
+apprentice artisan|The artisan taught her apprentice to shape the clay.|그 장인은 견습생에게 점토로 모양을 만드는 법을 가르쳤어요.
+craftsman|A skilled craftsman restored the old desk.|숙련된 장인이 오래된 책상을 복원했어요.
+beekeeper|A local beekeeper sells honey at the market.|지역 양봉업자가 시장에서 꿀을 팔아요.
+brewer|The brewer showed us how beer is made.|양조업자가 맥주가 만들어지는 과정을 보여 줬어요.
+gardener|The gardener planted roses along the fence.|정원사가 울타리를 따라 장미를 심었어요.
+fisherman|The fisherman took us out on his boat.|어부는 자기 배에 우리를 태워 바다로 나갔어요.
+miner|My grandfather worked as a coal miner.|할아버지는 탄광에서 광부로 일하셨어요.
+rancher|The rancher checked on the cattle at dawn.|목장주는 새벽에 소들을 살펴봤어요.
+bricklayer|The bricklayer finished the wall before noon.|벽돌공은 정오 전에 벽을 다 쌓았어요.
+housekeeper|The family hired a housekeeper to help with cleaning.|그 가족은 청소를 도와줄 가사 관리인을 고용했어요.
+undertaker|The undertaker helped the family arrange the funeral.|장의사는 가족이 장례식을 준비하도록 도왔어요.
+choreographer|The choreographer changed the final dance sequence.|안무가는 마지막 춤 동작의 구성을 바꿨어요.
+illustrator|The illustrator drew a map for the children's book.|삽화가는 동화책에 들어갈 지도를 그렸어요.
+proofreader|The proofreader spotted a mistake in the title.|교정자가 제목에서 오류를 발견했어요.
+columnist novelist|The novelist also works as a newspaper columnist.|그 소설가는 신문 칼럼니스트로도 일해요.
+biographer archivist|The archivist helped the biographer find the letters.|기록 관리사는 전기 작가가 편지를 찾도록 도왔어요.
+laborer:laborers foreman|The foreman gave the laborers their tasks for the day.|현장 반장은 인부들에게 그날 할 일을 나눠 줬어요.
+porter|A porter carried our bags to the room.|짐 운반원이 우리 가방을 방까지 옮겨 줬어요.
+butcher|The butcher opened his shop at seven.|정육점 주인은 7시에 가게 문을 열었어요.
+nutritionist|A nutritionist helped us plan the school menu.|영양사가 학교 급식 식단을 짜는 일을 도와줬어요.
+janitor|The janitor unlocked the classroom.|건물 관리인이 교실 문을 열어 줬어요.
+bartender|The bartender poured me a glass of water.|바텐더가 물 한 잔을 따라 줬어요.
+nanny|The nanny picked up the twins after school.|아이 돌보미가 방과 후에 쌍둥이를 데리러 갔어요.
+lifeguard|The lifeguard kept an eye on the swimmers.|인명 구조원은 수영하는 사람들을 주의 깊게 지켜봤어요.
+bodyguard|A bodyguard walked beside the singer.|가수 옆에 경호원이 함께 걸어갔어요.
+optician|The optician adjusted the frames of my glasses.|안경사가 제 안경테를 조절해 줬어요.
+vocation|She found her true vocation in teaching.|그녀는 가르치는 일이 자신의 천직임을 깨달았어요.
+interviewer interviewee|The interviewer gave the interviewee time to think.|면접관은 면접 대상자에게 생각할 시간을 줬어요.
+apprenticeship|He completed a three-year apprenticeship as an electrician.|그는 전기 기술자가 되기 위한 3년간의 도제 훈련을 마쳤어요.
+referral|I got the job through a referral from a former colleague.|옛 동료의 추천으로 일자리를 얻었어요.
+supervision machinery|Trainees operate the machinery under close supervision.|훈련생들은 철저한 감독 아래 기계를 조작해요.
+mentor guidance|My mentor gave me guidance when I changed careers.|제가 직업을 바꿀 때 멘토가 방향을 잡아 줬어요.
+certification|This position requires professional certification.|이 직책을 맡으려면 전문 자격 인증이 필요해요.
+punctuality|Punctuality is especially important on our team.|우리 팀에서는 시간 엄수를 특히 중요하게 여겨요.
+childcare|The company offers childcare for employees.|회사는 직원들에게 보육 서비스를 제공해요.
+sponsorship|Local businesses provided sponsorship for the festival.|지역 업체들이 축제를 후원했어요.
+preparation upcoming|We're meeting in preparation for the upcoming conference.|다가오는 학술 대회를 준비하려고 모이는 중이에요.
+acknowledgment|I received an acknowledgment of my application by email.|이메일로 지원서 접수 확인을 받았어요.
+expansion factor|What was the main factor behind the company's expansion?|회사가 확장된 가장 큰 요인은 무엇이었나요?
+advertiser|The magazine lost its largest advertiser.|그 잡지는 가장 큰 광고주를 잃었어요.
+commerce|The port became a major center of commerce.|그 항구는 주요 상업 중심지가 됐어요.
+minimum maximum|Enter the minimum and maximum for each column.|각 열의 최솟값과 최댓값을 입력하세요.
+simplify|A shorter form would simplify the process.|양식을 줄이면 절차가 간단해질 거예요.
+rearrange|Can we rearrange the desks to make more space?|공간을 더 확보하도록 책상을 다시 배치해도 될까요?
+reopen|We plan to reopen the store in June.|6월에 가게 문을 다시 열 계획이에요.
+await|We await your decision.|결정을 기다리겠습니다.|await 바로 뒤에 기다리는 대상을 써요. wait를 쓸 때는 wait for your decision이 돼요.
+accomplish limited|What can we accomplish with such limited resources?|이렇게 한정된 자원으로 무엇을 해낼 수 있을까요?
+commit|I'm ready to commit myself to the project.|저는 그 프로젝트에 전념할 준비가 됐어요.
+specialize|We specialize in repairing antique clocks.|저희는 골동품 시계 수리를 전문으로 해요.
+cease|The factory will cease production in August.|공장은 8월에 생산을 중단할 거예요.
+organizational|The chart shows the company's organizational structure.|도표는 회사의 조직 구조를 보여 줘요.
+managerial unqualified|Without managerial experience, I felt unqualified for the position.|관리 경험이 없어서 그 자리에 필요한 자격을 갖추지 못했다고 느꼈어요.
+latter|We could move or expand, and the board prefers the latter option.|이전하거나 확장할 수 있는데 이사회는 후자를 선호해요.
+subsequent|The initial meeting was short, but subsequent meetings lasted hours.|첫 회의는 짧았지만 그 후의 회의들은 몇 시간씩 이어졌어요.
+interim|She served as interim director for three months.|그녀는 석 달 동안 임시 이사로 일했어요.
+punctual|Our driver is always punctual.|우리 운전기사는 늘 시간을 잘 지켜요.
+unpaid worthwhile|The internship was unpaid but worthwhile.|인턴 근무는 무급이었지만 해 볼 만한 가치가 있었어요.
+ongoing adequate|Is there adequate funding for the ongoing research?|진행 중인 연구에 쓸 자금이 충분한가요?
+achievable|Let's set an achievable goal for this month.|이번 달에는 달성할 수 있는 목표를 세워 봅시다.
+indispensable|Her local knowledge was indispensable to the team.|그 지역에 대한 그녀의 지식은 팀에 없어서는 안 될 자산이었어요.

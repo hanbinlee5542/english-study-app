@@ -1134,3 +1134,417 @@ symptom-journal|symptom-back|ko|처음 요통을 알아챈 날짜를 적어 뒀�
 symptom-journal|symptom-fatigue|ko|처음 마른기침을 알아챈 날짜를 적어 뒀어요.|마른기침이 나는 걸 처음 알아챈 날짜를 적어 뒀어요.
 symptom-journal|symptom-voice|ko|처음 목이 쉰 증상을 알아챈 날짜를 적어 뒀어요.|목이 쉰 걸 처음 알아챈 날짜를 적어 뒀어요.
 symptom-journal|symptom-dizzy|ko|처음 어지럼증을 알아챈 날짜를 적어 뒀어요.|어지럼증을 처음 느낀 날짜를 적어 뒀어요.
+@23
+way-notice|city-trains city-terminal city-ferry city-pier city-metro city-cable city-airport city-taxi city-shuttle city-rental city-museum city-arts city-aquarium city-science city-planet city-zoo city-castle city-palace city-tower city-temple city-village city-birthplace city-info city-lighthouse city-beach city-harbor city-square city-clock city-fountain city-arch city-hill city-bridge city-riverside city-statue city-monument city-gate city-post city-library city-pool city-community city-bank city-hall city-cinema city-flowers city-cafe city-bakery city-cleaners city-restaurant city-bookshop city-market city-mall city-outlet city-farmers city-grocery city-sports city-bikes city-dept city-electronics city-furniture city-hardware city-shoes city-toys city-opera city-concert city-theater city-arena city-stadium city-rink city-bowling city-climb city-studio city-ceramics city-clinic city-pharmacy city-health city-sports-center city-yoga|ko|반대 방향으로 걷고 있다는 걸|길을 잘못 들었다는 걸
+menu-order-missing|rice-shrimp dumplings fries|en|an order of|a serving of
+@24
+task-note|work-pay|ko literal|입금 내역|결제 내역
+task-repeat|work-pay|ko literal|입금 내역|결제 내역
+office-end|work-pay|ko literal|입금 내역|결제 내역
+office-got|work-pay|ko literal|입금 내역|결제 내역
+office-shift|work-pay|ko literal|입금 내역|결제 내역
+office-deadline|work-pay|ko literal|입금 내역|결제 내역
+task-done|work-amend work-metric work-audit work-forecast work-risks work-results|ko|벌써|이제
+office-anyone|work-amend work-metric work-audit work-forecast work-risks work-results|ko|혹시 벌써|혹시
+office-by|work-metric|ko|정할 수 있어요?|정해 주실 수 있나요?
+office-by|work-amend work-forecast work-audit work-risks work-results|ko|할 수 있어요?|해 주실 수 있나요?
+task-note|doc-save doc-open doc-attach doc-print doc-upload doc-download doc-scan doc-delete doc-compress doc-create doc-rename doc-transfer doc-backup doc-restore doc-sort doc-share doc-export doc-import doc-copy doc-paste doc-record doc-edit device-screen device-install device-update device-app device-calendar device-settings device-desktop device-volume device-brightness device-notices device-contrast device-text device-language device-layout device-alert device-privacy device-mark device-program device-clipboard device-wifi device-tablet device-share device-mic device-audio device-video device-join device-log device-reset device-email device-number device-qr device-list device-info wire-power wire-cable wire-battery wire-print wire-desk wire-router wire-monitor wire-laptop wire-bluetooth wire-home study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-edit study-outline study-end study-error study-evidence study-compare study-sources study-quote study-draft study-translation study-puzzle study-equation study-table study-page-two study-quiz study-graph study-distance study-area study-timeline study-model study-sketch study-project study-research study-slides study-rehearse study-listen study-spell study-feedback study-list-plan campus-return campus-enroll campus-tuition campus-card campus-print campus-book campus-planner campus-tour campus-rent campus-apply campus-forms campus-consent campus-team campus-register campus-activity campus-visit work-agenda work-kickoff work-room work-invite work-notes work-minutes work-presentation work-handout work-link work-slot work-brief work-report work-paragraph work-summary work-edit work-announcement work-contract work-amend work-translate work-draft work-reply work-confirm work-sales work-promo work-banner work-file work-manual work-customers work-pr work-posting work-travel work-pricing work-costs work-budget work-actual work-invoice work-pay work-claim work-forms work-orders work-inventory work-calc work-sheet work-names work-trends work-survey work-collect work-metric work-shipment work-audit work-forecast work-issues work-priority work-goal work-risks work-results work-calendar work-deadline work-schedule work-request work-supplier work-totals work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-bind work-equipment work-prep work-copies work-station|ko|하루를 마치고 나섰을 거예요.|일과를 마치고 돌아갔을 거예요.
+task-repeat|doc-save doc-open doc-attach doc-print doc-upload doc-download doc-scan doc-delete doc-compress doc-create doc-rename doc-transfer doc-backup doc-restore doc-sort doc-share doc-export doc-import doc-copy doc-paste doc-record doc-edit device-screen device-install device-update device-app device-calendar device-settings device-desktop device-volume device-brightness device-notices device-contrast device-text device-language device-layout device-alert device-privacy device-mark device-program device-clipboard device-wifi device-tablet device-share device-mic device-audio device-video device-join device-log device-reset device-email device-number device-qr device-list device-info wire-power wire-cable wire-battery wire-print wire-desk wire-router wire-monitor wire-laptop wire-bluetooth wire-home study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-edit study-outline study-end study-error study-evidence study-compare study-sources study-quote study-draft study-translation study-puzzle study-equation study-table study-page-two study-quiz study-graph study-distance study-area study-timeline study-model study-sketch study-project study-research study-slides study-rehearse study-listen study-spell study-feedback study-list-plan campus-return campus-enroll campus-tuition campus-card campus-print campus-book campus-planner campus-tour campus-rent campus-apply campus-forms campus-consent campus-team campus-register campus-activity campus-visit work-agenda work-kickoff work-room work-invite work-notes work-minutes work-presentation work-handout work-link work-slot work-brief work-report work-paragraph work-summary work-edit work-announcement work-contract work-amend work-translate work-draft work-reply work-confirm work-sales work-promo work-banner work-file work-manual work-customers work-pr work-posting work-travel work-pricing work-costs work-budget work-actual work-invoice work-pay work-claim work-forms work-orders work-inventory work-calc work-sheet work-names work-trends work-survey work-collect work-metric work-shipment work-audit work-forecast work-issues work-priority work-goal work-risks work-results work-calendar work-deadline work-schedule work-request work-supplier work-totals work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-bind work-equipment work-prep work-copies work-station|en|rather than risk having to start all over again.|rather than risk missing something important.
+task-repeat|doc-save doc-open doc-attach doc-print doc-upload doc-download doc-scan doc-delete doc-compress doc-create doc-rename doc-transfer doc-backup doc-restore doc-sort doc-share doc-export doc-import doc-copy doc-paste doc-record doc-edit device-screen device-install device-update device-app device-calendar device-settings device-desktop device-volume device-brightness device-notices device-contrast device-text device-language device-layout device-alert device-privacy device-mark device-program device-clipboard device-wifi device-tablet device-share device-mic device-audio device-video device-join device-log device-reset device-email device-number device-qr device-list device-info wire-power wire-cable wire-battery wire-print wire-desk wire-router wire-monitor wire-laptop wire-bluetooth wire-home study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-edit study-outline study-end study-error study-evidence study-compare study-sources study-quote study-draft study-translation study-puzzle study-equation study-table study-page-two study-quiz study-graph study-distance study-area study-timeline study-model study-sketch study-project study-research study-slides study-rehearse study-listen study-spell study-feedback study-list-plan campus-return campus-enroll campus-tuition campus-card campus-print campus-book campus-planner campus-tour campus-rent campus-apply campus-forms campus-consent campus-team campus-register campus-activity campus-visit work-agenda work-kickoff work-room work-invite work-notes work-minutes work-presentation work-handout work-link work-slot work-brief work-report work-paragraph work-summary work-edit work-announcement work-contract work-amend work-translate work-draft work-reply work-confirm work-sales work-promo work-banner work-file work-manual work-customers work-pr work-posting work-travel work-pricing work-costs work-budget work-actual work-invoice work-pay work-claim work-forms work-orders work-inventory work-calc work-sheet work-names work-trends work-survey work-collect work-metric work-shipment work-audit work-forecast work-issues work-priority work-goal work-risks work-results work-calendar work-deadline work-schedule work-request work-supplier work-totals work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-bind work-equipment work-prep work-copies work-station|ko|처음부터 다시 해야 할 수도 있어서 돌아가 재차 확인했어요.|중요한 걸 놓칠까 봐 돌아가 다시 확인했어요.
+task-repeat|doc-save doc-open doc-attach doc-print doc-upload doc-download doc-scan doc-delete doc-compress doc-create doc-rename doc-transfer doc-backup doc-restore doc-sort doc-share doc-export doc-import doc-copy doc-paste doc-record doc-edit device-screen device-install device-update device-app device-calendar device-settings device-desktop device-volume device-brightness device-notices device-contrast device-text device-language device-layout device-alert device-privacy device-mark device-program device-clipboard device-wifi device-tablet device-share device-mic device-audio device-video device-join device-log device-reset device-email device-number device-qr device-list device-info wire-power wire-cable wire-battery wire-print wire-desk wire-router wire-monitor wire-laptop wire-bluetooth wire-home study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-edit study-outline study-end study-error study-evidence study-compare study-sources study-quote study-draft study-translation study-puzzle study-equation study-table study-page-two study-quiz study-graph study-distance study-area study-timeline study-model study-sketch study-project study-research study-slides study-rehearse study-listen study-spell study-feedback study-list-plan campus-return campus-enroll campus-tuition campus-card campus-print campus-book campus-planner campus-tour campus-rent campus-apply campus-forms campus-consent campus-team campus-register campus-activity campus-visit work-agenda work-kickoff work-room work-invite work-notes work-minutes work-presentation work-handout work-link work-slot work-brief work-report work-paragraph work-summary work-edit work-announcement work-contract work-amend work-translate work-draft work-reply work-confirm work-sales work-promo work-banner work-file work-manual work-customers work-pr work-posting work-travel work-pricing work-costs work-budget work-actual work-invoice work-pay work-claim work-forms work-orders work-inventory work-calc work-sheet work-names work-trends work-survey work-collect work-metric work-shipment work-audit work-forecast work-issues work-priority work-goal work-risks work-results work-calendar work-deadline work-schedule work-request work-supplier work-totals work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-bind work-equipment work-prep work-copies work-station|literal|처음부터 다시 해야 할 위험을 감수하는 대신|중요한 걸 놓칠 위험을 감수하는 대신
+task-repeat|work-totals|en|went back to double-check|went back for another look
+office-got|work-agenda work-kickoff work-room work-invite work-notes work-minutes work-presentation work-handout work-link work-slot work-brief work-report work-paragraph work-summary work-edit work-announcement work-contract work-amend work-translate work-draft work-reply work-confirm work-sales work-promo work-banner work-file work-manual work-customers work-pr work-posting work-travel work-pricing work-costs work-budget work-actual work-invoice work-pay work-claim work-forms work-orders work-inventory work-calc work-sheet work-names work-trends work-survey work-collect work-metric work-shipment work-audit work-forecast work-issues work-priority work-goal work-risks work-results work-calendar work-deadline work-schedule work-request work-supplier work-totals work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-bind work-equipment work-prep work-copies work-station|ko|고객에게 전화가 와서|고객에게서 전화가 와서
+campus-delay|campus-return|en|the student services office|the main campus library
+campus-delay|campus-return|ko literal|학생지원실이|교내 중앙도서관이
+@25
+mood-acting|feel-happy|literal|행복한 기분이라는 걸|행복한 걸
+mood-acting|feel-glad|literal|기쁜 기분이라는 걸|기쁜 걸
+mood-acting|feel-pleased|literal|흐뭇한 기분이라는 걸|흐뭇한 걸
+mood-acting|feel-proud|literal|뿌듯한 기분이라는 걸|뿌듯한 걸
+mood-acting|feel-excited|literal|설렌 기분이라는 걸|설렌 걸
+mood-acting|feel-hopeful|literal|희망찬 기분이라는 걸|희망찬 걸
+mood-acting|feel-confident|literal|자신 있는 기분이라는 걸|자신 있는 걸
+mood-acting|feel-cheerful|literal|유쾌한 기분이라는 걸|유쾌한 걸
+mood-acting|feel-calm|literal|차분한 기분이라는 걸|차분한 걸
+mood-acting|feel-relaxed|literal|마음이 편안한 기분이라는 걸|마음이 편안한 걸
+mood-acting|feel-comfortable|literal|편한 기분이라는 걸|편한 걸
+mood-acting|feel-content|literal|만족스러운 기분이라는 걸|만족스러운 걸
+mood-acting|feel-satisfied|literal|만족한 기분이라는 걸|만족한 걸
+mood-acting|feel-grateful|literal|감사한 기분이라는 걸|감사한 걸
+mood-acting|feel-thrilled|literal|감격스러운 기분이라는 걸|감격스러운 걸
+mood-acting|feel-optimistic|literal|낙관적인 기분이라는 걸|낙관적인 걸
+mood-acting|feel-fulfilled|literal|보람찬 기분이라는 걸|보람찬 걸
+mood-acting|feel-refreshed|literal|상쾌한 기분이라는 걸|상쾌한 걸
+mood-acting|feel-at-ease|literal|마음이 놓인 기분이라는 걸|마음이 놓인 걸
+mood-acting|feel-joyful|literal|즐거운 기분이라는 걸|즐거운 걸
+mood-acting|feel-sad|literal|슬픈 기분이라는 걸|슬픈 걸
+mood-acting|feel-tired|literal|피곤한 기분이라는 걸|피곤한 걸
+mood-acting|feel-worried|literal|걱정스러운 기분이라는 걸|걱정스러운 걸
+mood-acting|feel-nervous|literal|긴장된 기분이라는 걸|긴장된 걸
+mood-acting|feel-anxious|literal|불안한 기분이라는 걸|불안한 걸
+mood-acting|feel-upset|literal|속상한 기분이라는 걸|속상한 걸
+mood-acting|feel-angry|literal|화난 기분이라는 걸|화난 걸
+mood-acting|feel-alone|literal|외로운 기분이라는 걸|외로운 걸
+mood-acting|feel-confused|literal|혼란스러운 기분이라는 걸|혼란스러운 걸
+mood-acting|feel-lost|literal|막막한 기분이라는 걸|막막한 걸
+mood-acting|feel-embarrassed|literal|창피한 기분이라는 걸|창피한 걸
+mood-acting|feel-sorry|literal|미안한 기분이라는 걸|미안한 걸
+mood-acting|feel-scared|literal|무서운 기분이라는 걸|무서운 걸
+mood-acting|feel-uncomfortable|literal|불편한 기분이라는 걸|불편한 걸
+mood-acting|feel-bored|literal|지루한 기분이라는 걸|지루한 걸
+mood-acting|feel-worn|literal|지친 기분이라는 걸|지친 걸
+mood-acting|feel-frustrated|literal|답답한 기분이라는 걸|답답한 걸
+mood-acting|feel-disappointed|literal|실망스러운 기분이라는 걸|실망스러운 걸
+mood-acting|feel-awkward|literal|어색한 기분이라는 걸|어색한 걸
+mood-acting|feel-uneasy|literal|마음이 불편한 기분이라는 걸|마음이 불편한 걸
+mood-acting|feel-overwhelmed|literal|벅찬 기분이라는 걸|벅찬 걸
+mood-acting|feel-uncertain|literal|확신이 없는 기분이라는 걸|확신이 없는 걸
+mood-acting|feel-irritated|literal|짜증이 난 기분이라는 걸|짜증이 난 걸
+mood-acting|feel-tense|literal|신경이 곤두선 기분이라는 걸|신경이 곤두선 걸
+mood-acting|feel-discouraged|literal|낙담한 기분이라는 걸|낙담한 걸
+mood-acting|feel-blue|literal|울적한 기분이라는 걸|울적한 걸
+mood-acting|feel-ashamed|literal|부끄러운 기분이라는 걸|부끄러운 걸
+mood-acting|feel-guilty|literal|죄책감이 든 기분이라는 걸|죄책감이 든 걸
+mood-acting|feel-impatient|literal|조급한 기분이라는 걸|조급한 걸
+mood-acting|feel-jealous|literal|질투가 난 기분이라는 걸|질투가 난 걸
+mood-acting|feel-insecure|literal|자신이 없는 기분이라는 걸|자신이 없는 걸
+mood-acting|feel-isolated|literal|고립감을 느낀 기분이라는 걸|고립감을 느낀 걸
+mood-acting|feel-cornered|literal|갇힌 기분이 든 기분이라는 걸|갇힌 기분이 든 걸
+mood-acting|feel-helpless|literal|무력한 기분이라는 걸|무력한 걸
+mood-acting|feel-skeptical|literal|회의적인 기분이라는 걸|회의적인 걸
+mood-acting|feel-flustered|literal|당황한 기분이라는 걸|당황한 걸
+mood-acting|feel-restless|literal|안절부절못한 기분이라는 걸|안절부절못한 걸
+mood-acting|feel-vulnerable|literal|마음이 약해진 기분이라는 걸|마음이 약해진 걸
+mood-acting|feel-bewildered|literal|어리둥절한 기분이라는 걸|어리둥절한 걸
+mood-state|feel-isolated|ko|무척 고립감을 느낀|몹시 고립된
+mood-state|feel-cornered|ko|무척 갇힌 기분이 든|꼼짝없이 갇힌 듯한
+mood-state|feel-vulnerable|ko|무척 마음이 약해진|무척 상처받기 쉬운
+mood-i|feel-vulnerable|ko|마음이 약해져요.|지금 마음이 무척 여려져 있어요.
+mood-are|feel-vulnerable|ko|마음이 약해져요?|쉽게 상처받을 것 같아요?
+mood-still|feel-vulnerable|ko|마음이 약해져요?|쉽게 상처받을 것 같아요?
+mood-friend|feel-vulnerable|ko|마음이 약해진 것 같네요.|마음이 여려 보이네요.
+mood-talk|feel-skeptical|en|when I saw everyone waiting for me.|when I first heard their proposal.
+mood-talk|feel-skeptical|ko|다들 저를 기다리는 모습을 봤을 때|그들의 제안을 처음 들었을 때
+mood-talk|feel-skeptical|literal|모두가 나를 기다리는 걸 봤을 때|그들의 제안을 처음 들었을 때
+mood-vivid|feel-skeptical|en|the first time I spoke in front of a crowd.|the first time I heard that claim.
+mood-vivid|feel-skeptical|ko|여러 사람 앞에서 처음 말했을 때|그 주장을 처음 들었을 때
+mood-vivid|feel-skeptical|literal|사람들 앞에서 처음으로 말했을 때|그 주장을 처음 들었을 때
+mood-good|feel-fulfilled|ko|그렇게 보람찬 모습을 보니|그렇게 보람을 느끼는 모습을 보니
+mood-acting|feel-happy feel-glad feel-pleased feel-proud feel-excited feel-hopeful feel-confident feel-cheerful feel-calm feel-relaxed feel-comfortable feel-content feel-satisfied feel-grateful feel-thrilled feel-optimistic feel-fulfilled feel-refreshed feel-at-ease feel-joyful feel-sad feel-tired feel-worried feel-nervous feel-anxious feel-upset feel-angry feel-alone feel-confused feel-lost feel-embarrassed feel-sorry feel-scared feel-uncomfortable feel-bored feel-worn feel-frustrated feel-disappointed feel-awkward feel-uneasy feel-overwhelmed feel-uncertain feel-irritated feel-tense feel-discouraged feel-blue feel-ashamed feel-guilty feel-impatient feel-jealous feel-insecure feel-isolated feel-cornered feel-helpless feel-skeptical feel-flustered feel-restless feel-vulnerable feel-bewildered|en|about what had just happened.|after what had just happened.
+mood-acting|feel-happy feel-glad feel-pleased feel-proud feel-excited feel-hopeful feel-confident feel-cheerful feel-calm feel-relaxed feel-comfortable feel-content feel-satisfied feel-grateful feel-thrilled feel-optimistic feel-fulfilled feel-refreshed feel-at-ease feel-joyful feel-sad feel-tired feel-worried feel-nervous feel-anxious feel-upset feel-angry feel-alone feel-confused feel-lost feel-embarrassed feel-sorry feel-scared feel-uncomfortable feel-bored feel-worn feel-frustrated feel-disappointed feel-awkward feel-uneasy feel-overwhelmed feel-uncertain feel-irritated feel-tense feel-discouraged feel-blue feel-ashamed feel-guilty feel-impatient feel-jealous feel-insecure feel-isolated feel-cornered feel-helpless feel-skeptical feel-flustered feel-restless feel-vulnerable feel-bewildered|ko|애써 표정을 드러내지 않으려 했지만 여동생은 말투만 듣고도 방금 있었던 일로 제가|애써 표정을 감추려 했지만 여동생은 말투만 듣고도 방금 그 일을 겪고 제가
+mood-acting|feel-happy feel-glad feel-pleased feel-proud feel-excited feel-hopeful feel-confident feel-cheerful feel-calm feel-relaxed feel-comfortable feel-content feel-satisfied feel-grateful feel-thrilled feel-optimistic feel-fulfilled feel-refreshed feel-at-ease feel-joyful feel-sad feel-tired feel-worried feel-nervous feel-anxious feel-upset feel-angry feel-alone feel-confused feel-lost feel-embarrassed feel-sorry feel-scared feel-uncomfortable feel-bored feel-worn feel-frustrated feel-disappointed feel-awkward feel-uneasy feel-overwhelmed feel-uncertain feel-irritated feel-tense feel-discouraged feel-blue feel-ashamed feel-guilty feel-impatient feel-jealous feel-insecure feel-isolated feel-cornered feel-helpless feel-skeptical feel-flustered feel-restless feel-vulnerable feel-bewildered|literal|표정을 드러내지 않으려 했지만|표정을 감추려 했지만
+mood-acting|feel-happy feel-glad feel-pleased feel-proud feel-excited feel-hopeful feel-confident feel-cheerful feel-calm feel-relaxed feel-comfortable feel-content feel-satisfied feel-grateful feel-thrilled feel-optimistic feel-fulfilled feel-refreshed feel-at-ease feel-joyful feel-sad feel-tired feel-worried feel-nervous feel-anxious feel-upset feel-angry feel-alone feel-confused feel-lost feel-embarrassed feel-sorry feel-scared feel-uncomfortable feel-bored feel-worn feel-frustrated feel-disappointed feel-awkward feel-uneasy feel-overwhelmed feel-uncertain feel-irritated feel-tense feel-discouraged feel-blue feel-ashamed feel-guilty feel-impatient feel-jealous feel-insecure feel-isolated feel-cornered feel-helpless feel-skeptical feel-flustered feel-restless feel-vulnerable feel-bewildered|literal|방금 일어난 일에 관해서|방금 그 일이 있고 나서
+mood-acting|feel-cornered|literal|갇힌 기분이 든|갇힌 듯한
+mood-acting|feel-excited|ko literal|설렌|설레는
+mood-acting|feel-isolated|ko literal|고립감을 느낀|고립감을 느끼는
+mood-acting|feel-at-ease|ko literal|마음이 놓인|마음이 편한
+day-pictures|weather-unsettled|ko literal|얼마나 날씨가|날씨가 얼마나
+day-conditions|weather-hot weather-warm weather-sunny weather-humid weather-muggy weather-bright weather-sweltering weather-dry weather-cold weather-cool weather-freezing weather-chilly weather-snowy weather-cold-wind weather-frost weather-drizzly weather-clear weather-mild weather-breeze weather-cloudy weather-fog weather-wind weather-storm weather-rain weather-dust weather-haze weather-gloom weather-clear-cool weather-unsettled weather-overcast|ko|여행 기간 대부분|여행하는 동안 대체로
+play-rethink|game-try|ko literal|가 봐 보라고|가 보라고
+play-rethink|game-watch land-sunset|ko literal|봐 보라고|보라고
+play-rethink|game-exhibit land-trace|ko literal|둘러봐 보라고|둘러보라고
+play-rethink|land-clouds|ko literal|바라봐 보라고|바라보라고
+play-rethink|play-ball play-soccer play-tennis play-golf play-base play-hockey play-table play-volley play-pickle play-badminton play-catch play-soft play-throw play-beach play-squash play-pool out-bowling out-gym out-skates out-climb out-bike out-snow out-ski out-board out-horse out-trail out-water out-canoe out-surf out-sail fit-walk fit-run fit-jog fit-swim fit-yoga fit-lift fit-skip fit-pilates fit-stretch fit-workout fit-push fit-squat fit-class fit-zumba fit-meditate game-chess game-board game-cards game-video game-darts game-clue game-go game-karaoke game-quiz game-watch game-try game-concert game-house game-exhibit game-riddle art-paint art-watercolor art-portrait art-comic art-sketch art-sculpt art-flowers art-jewelry art-knit art-sewing art-candle art-model art-fold art-camera art-film art-cut art-poem art-story art-song art-guitar art-piano art-drums art-violin art-practice art-lamp land-hike land-camp land-fish land-forest land-trees land-garden land-herbs land-tomato land-flowers land-birds land-sunset land-stars land-photo land-butterfly land-trace land-shells land-draw land-clean land-clouds land-lake|ko|영영 몰랐을지도 몰라요.|끝내 알지 못했을 수도 있어요.
+mood-break|feel-sorry feel-skeptical|en|we can take a break.|we can take a break and talk it over.
+mood-break|feel-sorry feel-skeptical|ko|잠깐 쉬어도 돼요.|잠깐 쉬면서 같이 얘기해 봐요.
+mood-acting|feel-restless|ko literal|안절부절못한|안절부절못하는
+mood-acting|feel-bored|ko literal|지루한|지루해하는
+mood-feel|feel-fulfilled|ko|보람찬 기분이에요.|보람이 느껴져요.
+mood-recent|feel-fulfilled|ko|언제부터 보람찬 기분이 들었어요?|그렇게 보람을 느낀 지 얼마나 됐어요?
+mood-normal|feel-fulfilled|ko|면접이 끝나고 이렇게 보람찰 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 보람을 느끼나요?
+mood-feel|feel-sorry|ko|미안한 기분이에요.|마음에 걸리고 미안해요.
+mood-recent|feel-sorry|ko|언제부터 미안한 기분이 들었어요?|그렇게 미안한 마음이 든 지 얼마나 됐어요?
+mood-normal|feel-sorry|ko|면접이 끝나고 이렇게 미안할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 미안한 마음이 드나요?
+mood-feel|feel-isolated|ko|고립감을 느낀 기분이에요.|고립감이 들어요.
+mood-recent|feel-isolated|ko|언제부터 고립감을 느낀 기분이 들었어요?|그렇게 고립감을 느낀 지 얼마나 됐어요?
+mood-normal|feel-isolated|ko|면접이 끝나고 이렇게 고립감을 느낄 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 고립감이 드나요?
+mood-feel|feel-cornered|ko|갇힌 기분이 든 기분이에요.|갇힌 기분이 들어요.
+mood-recent|feel-cornered|ko|언제부터 갇힌 기분이 든 기분이 들었어요?|그렇게 갇힌 기분이 든 지 얼마나 됐어요?
+mood-normal|feel-cornered|ko|면접이 끝나고 이렇게 갇힌 기분이 들 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 갇힌 기분이 드나요?
+mood-feel|feel-skeptical|ko|회의적인 기분이에요.|좀 회의적이에요.
+mood-recent|feel-skeptical|ko|언제부터 회의적인 기분이 들었어요?|그렇게 회의감이 든 지 얼마나 됐어요?
+mood-normal|feel-skeptical|ko|면접이 끝나고 이렇게 회의적일 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 회의감이 드나요?
+mood-feel|feel-flustered|ko|당황한 기분이에요.|당황스러워요.
+mood-recent|feel-flustered|ko|언제부터 당황한 기분이 들었어요?|그렇게 당황한 상태가 된 지 얼마나 됐어요?
+mood-normal|feel-flustered|ko|면접이 끝나고 이렇게 당황할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 당황스럽나요?
+mood-feel|feel-vulnerable|ko|마음이 약해진 기분이에요.|쉽게 상처받을 것 같아요.
+mood-recent|feel-vulnerable|ko|언제부터 마음이 약해진 기분이 들었어요?|그렇게 마음이 여려진 지 얼마나 됐어요?
+mood-normal|feel-vulnerable|ko|면접이 끝나고 이렇게 마음이 약해질 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 마음이 약해지나요?
+mood-feel|feel-bewildered|ko|어리둥절한 기분이에요.|어리둥절해요.
+mood-recent|feel-bewildered|ko|언제부터 어리둥절한 기분이 들었어요?|그렇게 어리둥절해진 지 얼마나 됐어요?
+mood-normal|feel-bewildered|ko|면접이 끝나고 이렇게 어리둥절할 수도 있는 건가요?|면접을 보고 나면 원래 이렇게 어리둥절한가요?
+mood-letter|feel-happy|ko|행복한 기분이 들 거라고|행복할 거라고
+mood-letter|feel-happy|literal|행복한 기분일 거라고|행복할 거라고
+mood-letter|feel-glad|ko|기쁜 기분이 들 거라고|기쁠 거라고
+mood-letter|feel-glad|literal|기쁜 기분일 거라고|기쁠 거라고
+mood-letter|feel-pleased|ko|흐뭇한 기분이 들 거라고|흐뭇할 거라고
+mood-letter|feel-pleased|literal|흐뭇한 기분일 거라고|흐뭇할 거라고
+mood-letter|feel-proud|ko|뿌듯한 기분이 들 거라고|뿌듯할 거라고
+mood-letter|feel-proud|literal|뿌듯한 기분일 거라고|뿌듯할 거라고
+mood-letter|feel-excited|ko|설렌 기분이 들 거라고|설렐 거라고
+mood-letter|feel-excited|literal|설렌 기분일 거라고|설렐 거라고
+mood-letter|feel-hopeful|ko|희망찬 기분이 들 거라고|희망찰 거라고
+mood-letter|feel-hopeful|literal|희망찬 기분일 거라고|희망찰 거라고
+mood-letter|feel-confident|ko|자신 있는 기분이 들 거라고|자신감이 생길 거라고
+mood-letter|feel-confident|literal|자신 있는 기분일 거라고|자신감이 생길 거라고
+mood-letter|feel-cheerful|ko|유쾌한 기분이 들 거라고|유쾌할 거라고
+mood-letter|feel-cheerful|literal|유쾌한 기분일 거라고|유쾌할 거라고
+mood-letter|feel-calm|ko|차분한 기분이 들 거라고|차분할 거라고
+mood-letter|feel-calm|literal|차분한 기분일 거라고|차분할 거라고
+mood-letter|feel-relaxed|ko|마음이 편안한 기분이 들 거라고|마음이 편안할 거라고
+mood-letter|feel-relaxed|literal|마음이 편안한 기분일 거라고|마음이 편안할 거라고
+mood-letter|feel-comfortable|ko|편한 기분이 들 거라고|편할 거라고
+mood-letter|feel-comfortable|literal|편한 기분일 거라고|편할 거라고
+mood-letter|feel-content|ko|만족스러운 기분이 들 거라고|만족스러울 거라고
+mood-letter|feel-content|literal|만족스러운 기분일 거라고|만족스러울 거라고
+mood-letter|feel-satisfied|ko|만족한 기분이 들 거라고|만족할 거라고
+mood-letter|feel-satisfied|literal|만족한 기분일 거라고|만족할 거라고
+mood-letter|feel-grateful|ko|감사한 기분이 들 거라고|감사할 거라고
+mood-letter|feel-grateful|literal|감사한 기분일 거라고|감사할 거라고
+mood-letter|feel-thrilled|ko|감격스러운 기분이 들 거라고|감격스러울 거라고
+mood-letter|feel-thrilled|literal|감격스러운 기분일 거라고|감격스러울 거라고
+mood-letter|feel-optimistic|ko|낙관적인 기분이 들 거라고|낙관적일 거라고
+mood-letter|feel-optimistic|literal|낙관적인 기분일 거라고|낙관적일 거라고
+mood-letter|feel-fulfilled|ko|보람찬 기분이 들 거라고|보람을 느낄 거라고
+mood-letter|feel-fulfilled|literal|보람찬 기분일 거라고|보람을 느낄 거라고
+mood-letter|feel-refreshed|ko|상쾌한 기분이 들 거라고|상쾌할 거라고
+mood-letter|feel-refreshed|literal|상쾌한 기분일 거라고|상쾌할 거라고
+mood-letter|feel-at-ease|ko|마음이 놓인 기분이 들 거라고|마음이 편할 거라고
+mood-letter|feel-at-ease|literal|마음이 놓인 기분일 거라고|마음이 편할 거라고
+mood-letter|feel-joyful|ko|즐거운 기분이 들 거라고|즐거울 거라고
+mood-letter|feel-joyful|literal|즐거운 기분일 거라고|즐거울 거라고
+mood-letter|feel-sad|ko|슬픈 기분이 들 거라고|슬플 거라고
+mood-letter|feel-sad|literal|슬픈 기분일 거라고|슬플 거라고
+mood-letter|feel-tired|ko|피곤한 기분이 들 거라고|피곤할 거라고
+mood-letter|feel-tired|literal|피곤한 기분일 거라고|피곤할 거라고
+mood-letter|feel-worried|ko|걱정스러운 기분이 들 거라고|걱정스러울 거라고
+mood-letter|feel-worried|literal|걱정스러운 기분일 거라고|걱정스러울 거라고
+mood-letter|feel-nervous|ko|긴장된 기분이 들 거라고|긴장될 거라고
+mood-letter|feel-nervous|literal|긴장된 기분일 거라고|긴장될 거라고
+mood-letter|feel-anxious|ko|불안한 기분이 들 거라고|불안할 거라고
+mood-letter|feel-anxious|literal|불안한 기분일 거라고|불안할 거라고
+mood-letter|feel-upset|ko|속상한 기분이 들 거라고|속상할 거라고
+mood-letter|feel-upset|literal|속상한 기분일 거라고|속상할 거라고
+mood-letter|feel-angry|ko|화난 기분이 들 거라고|화날 거라고
+mood-letter|feel-angry|literal|화난 기분일 거라고|화날 거라고
+mood-letter|feel-alone|ko|외로운 기분이 들 거라고|외로울 거라고
+mood-letter|feel-alone|literal|외로운 기분일 거라고|외로울 거라고
+mood-letter|feel-confused|ko|혼란스러운 기분이 들 거라고|혼란스러울 거라고
+mood-letter|feel-confused|literal|혼란스러운 기분일 거라고|혼란스러울 거라고
+mood-letter|feel-lost|ko|막막한 기분이 들 거라고|막막할 거라고
+mood-letter|feel-lost|literal|막막한 기분일 거라고|막막할 거라고
+mood-letter|feel-embarrassed|ko|창피한 기분이 들 거라고|창피할 거라고
+mood-letter|feel-embarrassed|literal|창피한 기분일 거라고|창피할 거라고
+mood-letter|feel-sorry|ko|미안한 기분이 들 거라고|미안할 거라고
+mood-letter|feel-sorry|literal|미안한 기분일 거라고|미안할 거라고
+mood-letter|feel-scared|ko|무서운 기분이 들 거라고|무서울 거라고
+mood-letter|feel-scared|literal|무서운 기분일 거라고|무서울 거라고
+mood-letter|feel-uncomfortable|ko|불편한 기분이 들 거라고|불편할 거라고
+mood-letter|feel-uncomfortable|literal|불편한 기분일 거라고|불편할 거라고
+mood-letter|feel-bored|ko|지루한 기분이 들 거라고|지루할 거라고
+mood-letter|feel-bored|literal|지루한 기분일 거라고|지루할 거라고
+mood-letter|feel-worn|ko|지친 기분이 들 거라고|지칠 거라고
+mood-letter|feel-worn|literal|지친 기분일 거라고|지칠 거라고
+mood-letter|feel-frustrated|ko|답답한 기분이 들 거라고|답답할 거라고
+mood-letter|feel-frustrated|literal|답답한 기분일 거라고|답답할 거라고
+mood-letter|feel-disappointed|ko|실망스러운 기분이 들 거라고|실망스러울 거라고
+mood-letter|feel-disappointed|literal|실망스러운 기분일 거라고|실망스러울 거라고
+mood-letter|feel-awkward|ko|어색한 기분이 들 거라고|어색할 거라고
+mood-letter|feel-awkward|literal|어색한 기분일 거라고|어색할 거라고
+mood-letter|feel-uneasy|ko|마음이 불편한 기분이 들 거라고|마음이 불편할 거라고
+mood-letter|feel-uneasy|literal|마음이 불편한 기분일 거라고|마음이 불편할 거라고
+mood-letter|feel-overwhelmed|ko|벅찬 기분이 들 거라고|벅찰 거라고
+mood-letter|feel-overwhelmed|literal|벅찬 기분일 거라고|벅찰 거라고
+mood-letter|feel-uncertain|ko|확신이 없는 기분이 들 거라고|확신이 없을 거라고
+mood-letter|feel-uncertain|literal|확신이 없는 기분일 거라고|확신이 없을 거라고
+mood-letter|feel-irritated|ko|짜증이 난 기분이 들 거라고|짜증이 날 거라고
+mood-letter|feel-irritated|literal|짜증이 난 기분일 거라고|짜증이 날 거라고
+mood-letter|feel-tense|ko|신경이 곤두선 기분이 들 거라고|신경이 곤두설 거라고
+mood-letter|feel-tense|literal|신경이 곤두선 기분일 거라고|신경이 곤두설 거라고
+mood-letter|feel-discouraged|ko|낙담한 기분이 들 거라고|낙담할 거라고
+mood-letter|feel-discouraged|literal|낙담한 기분일 거라고|낙담할 거라고
+mood-letter|feel-blue|ko|울적한 기분이 들 거라고|울적할 거라고
+mood-letter|feel-blue|literal|울적한 기분일 거라고|울적할 거라고
+mood-letter|feel-ashamed|ko|부끄러운 기분이 들 거라고|부끄러울 거라고
+mood-letter|feel-ashamed|literal|부끄러운 기분일 거라고|부끄러울 거라고
+mood-letter|feel-guilty|ko|죄책감이 든 기분이 들 거라고|죄책감이 들 거라고
+mood-letter|feel-guilty|literal|죄책감이 든 기분일 거라고|죄책감이 들 거라고
+mood-letter|feel-impatient|ko|조급한 기분이 들 거라고|조급할 거라고
+mood-letter|feel-impatient|literal|조급한 기분일 거라고|조급할 거라고
+mood-letter|feel-jealous|ko|질투가 난 기분이 들 거라고|질투가 날 거라고
+mood-letter|feel-jealous|literal|질투가 난 기분일 거라고|질투가 날 거라고
+mood-letter|feel-insecure|ko|자신이 없는 기분이 들 거라고|자신이 없을 거라고
+mood-letter|feel-insecure|literal|자신이 없는 기분일 거라고|자신이 없을 거라고
+mood-letter|feel-isolated|ko|고립감을 느낀 기분이 들 거라고|고립감을 느낄 거라고
+mood-letter|feel-isolated|literal|고립감을 느낀 기분일 거라고|고립감을 느낄 거라고
+mood-letter|feel-cornered|ko|갇힌 기분이 든 기분이 들 거라고|갇힌 듯한 기분이 들 거라고
+mood-letter|feel-cornered|literal|갇힌 기분이 든 기분일 거라고|갇힌 듯한 기분이 들 거라고
+mood-letter|feel-helpless|ko|무력한 기분이 들 거라고|무력할 거라고
+mood-letter|feel-helpless|literal|무력한 기분일 거라고|무력할 거라고
+mood-letter|feel-skeptical|ko|회의적인 기분이 들 거라고|회의적일 거라고
+mood-letter|feel-skeptical|literal|회의적인 기분일 거라고|회의적일 거라고
+mood-letter|feel-flustered|ko|당황한 기분이 들 거라고|당황할 거라고
+mood-letter|feel-flustered|literal|당황한 기분일 거라고|당황할 거라고
+mood-letter|feel-restless|ko|안절부절못한 기분이 들 거라고|안절부절못할 거라고
+mood-letter|feel-restless|literal|안절부절못한 기분일 거라고|안절부절못할 거라고
+mood-letter|feel-vulnerable|ko|마음이 약해진 기분이 들 거라고|쉽게 상처받을 거라고
+mood-letter|feel-vulnerable|literal|마음이 약해진 기분일 거라고|쉽게 상처받을 거라고
+mood-letter|feel-bewildered|ko|어리둥절한 기분이 들 거라고|어리둥절할 거라고
+mood-letter|feel-bewildered|literal|어리둥절한 기분일 거라고|어리둥절할 거라고
+play-rethink|out-bowling out-gym out-skates out-climb out-bike out-snow out-ski out-board out-horse out-trail out-water out-canoe out-surf out-sail fit-walk fit-run fit-jog fit-swim game-try game-concert land-hike land-camp land-fish land-birds land-stars|en|If a friend hadn't persuaded me|If a close friend hadn't persuaded me
+play-rethink|out-bowling out-gym out-skates out-climb out-bike out-snow out-ski out-board out-horse out-trail out-water out-canoe out-surf out-sail fit-walk fit-run fit-jog fit-swim game-try game-concert land-hike land-camp land-fish land-birds land-stars|ko|친구가 한 번|친한 친구가 한 번
+play-rethink|out-bowling out-gym out-skates out-climb out-bike out-snow out-ski out-board out-horse out-trail out-water out-canoe out-surf out-sail fit-walk fit-run fit-jog fit-swim game-try game-concert land-hike land-camp land-fish land-birds land-stars|literal|친구가 나를|친한 친구가 나를
+play-rethink|out-bowling|en|to give going bowling a try,|to go bowling at least once,
+play-rethink|out-gym|en|to give going to the gym a try,|to go to the gym at least once,
+play-rethink|out-skates|en|to give going ice skating a try,|to go ice skating at least once,
+play-rethink|out-climb|en|to give going rock climbing a try,|to go rock climbing at least once,
+play-rethink|out-bike|en|to give going for a bike ride a try,|to go for a bike ride at least once,
+play-rethink|out-snow|en|to give going snowboarding a try,|to go snowboarding at least once,
+play-rethink|out-ski|en|to give going skiing a try,|to go skiing at least once,
+play-rethink|out-board|en|to give going skateboarding a try,|to go skateboarding at least once,
+play-rethink|out-horse|en|to give going horseback riding a try,|to go horseback riding at least once,
+play-rethink|out-trail|en|to give going trail running a try,|to go trail running at least once,
+play-rethink|out-water|en|to give going kayaking a try,|to go kayaking at least once,
+play-rethink|out-canoe|en|to give going canoeing a try,|to go canoeing at least once,
+play-rethink|out-surf|en|to give going surfing a try,|to go surfing at least once,
+play-rethink|out-sail|en|to give going sailing a try,|to go sailing at least once,
+play-rethink|fit-walk|en|to give going for a walk a try,|to go for a walk at least once,
+play-rethink|fit-run|en|to give going for a run a try,|to go for a run at least once,
+play-rethink|fit-jog|en|to give going jogging a try,|to go jogging at least once,
+play-rethink|fit-swim|en|to give going swimming a try,|to go swimming at least once,
+play-rethink|game-try|en|to give trying new restaurants a try,|to try new restaurants at least once,
+play-rethink|game-concert|en|to give going to concerts a try,|to go to concerts at least once,
+play-rethink|land-hike|en|to give going hiking a try,|to go hiking at least once,
+play-rethink|land-camp|en|to give going camping a try,|to go camping at least once,
+play-rethink|land-fish|en|to give going fishing a try,|to go fishing at least once,
+play-rethink|land-birds|en|to give going birdwatching a try,|to go birdwatching at least once,
+play-rethink|land-stars|en|to give going stargazing a try,|to go stargazing at least once,
+@26
+debate-source|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-history|clean-water|ko literal|깨끗한 물을 이용할 권리가|깨끗한 물을 쓸 수 있는 환경이
+debate-open|clean-water|ko|깨끗한 물을 이용할 권리 관련|깨끗한 물을 쓸 수 있는 환경에 관한
+debate-perspectives|clean-water|ko|깨끗한 물을 이용할 권리 관련|깨끗한 물을 쓸 수 있는 환경에 관한
+debate-open|clean-water|literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-perspectives|clean-water|literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-present|clean-water|literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-present|clean-water|ko|깨끗한 물을 이용할 권리를|깨끗한 물을 쓸 수 있는 환경을
+debate-panel|clean-water|ko literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-address|clean-water|ko literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-campaign|clean-water|ko literal|깨끗한 물을 이용할 권리 이야기|깨끗한 물을 쓸 수 있는 환경에 관한 이야기
+debate-speech|regional-rail food-access sports-facilities disaster-readiness bus-access historic-sites inclusive-classrooms media-literacy public-health housing-crisis data-privacy fair-trade elder-isolation language-access cultural-heritage diversity consumer-protection press-freedom income-inequality long-term-care digital-access urban-forest water-conservation outdoor-light neighborhood-noise wind-development|ko|그분의 연설은|그녀의 연설은
+debate-enough|regional-rail food-access sports-facilities disaster-readiness bus-access historic-sites inclusive-classrooms media-literacy public-health housing-crisis data-privacy fair-trade elder-isolation language-access cultural-heritage diversity consumer-protection press-freedom income-inequality long-term-care digital-access urban-forest water-conservation outdoor-light neighborhood-noise wind-development|ko| 연구에 얼마를|에 관한 연구에 얼마를
+people-surprise|role-doc role-archaeologist role-biologist role-meteorologist role-inspector role-urban role-curator role-auditor role-researcher|ko|그분이 제게|그녀가 제게 자신이
+people-shadow|role-doc role-archaeologist role-biologist role-meteorologist role-inspector role-urban role-curator role-auditor role-researcher|ko|학교 과제 때문에|학교 과제를 위해
+people-shadow|role-doc role-archaeologist role-biologist role-meteorologist role-inspector role-urban role-curator role-auditor role-researcher|ko|오후 시간을 보내며 그 일이 세월이 흐르는 동안|오후를 함께 보내며 그 일이 지난 몇 년간
+people-shadow|role-doc role-archaeologist role-biologist role-meteorologist role-inspector role-urban role-curator role-auditor role-researcher|literal|한나절을 보냈다|오후를 보냈다
+people-key|role-teacher role-doctor role-nurse role-farmer role-cook role-artist role-singer role-driver role-baker role-pilot role-firefighter role-dentist role-police role-writer role-actor role-musician role-mechanic role-vet role-librarian role-reporter role-scientist role-photographer role-barista role-carpenter role-mail role-guide role-chef role-coach role-builder role-engineer role-architect role-plumber role-designer role-electrician role-pharmacist role-florist role-translator role-interpreter role-paramedic role-worker role-therapist role-lawyer role-attendant role-salon role-diver role-doc role-archaeologist role-biologist role-meteorologist role-inspector role-urban role-curator role-conductor role-sales role-accountant role-developer role-editor role-product role-copywriter role-producer role-assistant role-receptionist role-analyst role-auditor role-stage role-sound role-consultant role-researcher|ko|제 질문에 일일이 시간을 내서 답해 준|시간을 내서 제 질문에 일일이 답해 준
+people-values|role-teacher role-doctor role-nurse role-farmer role-cook role-artist role-singer role-driver role-baker role-pilot role-firefighter role-dentist role-police role-writer role-actor role-musician role-mechanic role-vet role-librarian role-reporter role-scientist role-photographer role-barista role-carpenter role-mail role-guide role-chef role-coach role-builder role-engineer role-architect role-plumber role-designer role-electrician role-pharmacist role-florist role-translator role-interpreter role-paramedic role-worker role-therapist role-lawyer role-attendant role-salon role-diver role-doc role-archaeologist role-biologist role-meteorologist role-inspector role-urban role-curator role-conductor role-sales role-accountant role-developer role-editor role-product role-copywriter role-producer role-assistant role-receptionist role-analyst role-auditor role-stage role-sound role-consultant role-researcher|ko|만나지 못했을 사람들을|만나지 못했을지도 모르는 사람들을
+people-values|role-teacher role-doctor role-nurse role-farmer role-cook role-artist role-singer role-driver role-baker role-pilot role-firefighter role-dentist role-police role-writer role-actor role-musician role-mechanic role-vet role-librarian role-reporter role-scientist role-photographer role-barista role-carpenter role-mail role-guide role-chef role-coach role-builder role-engineer role-architect role-plumber role-designer role-electrician role-pharmacist role-florist role-translator role-interpreter role-paramedic role-worker role-therapist role-lawyer role-attendant role-salon role-diver role-doc role-archaeologist role-biologist role-meteorologist role-inspector role-urban role-curator role-conductor role-sales role-accountant role-developer role-editor role-product role-copywriter role-producer role-assistant role-receptionist role-analyst role-auditor role-stage role-sound role-consultant role-researcher|literal|살며 가장 즐기는 것은|일하며 가장 즐거운 점은
+debate-address|bus-service road-safety clean-water city-planning school-lunches waste-collection public-art library-funding childcare elder-care town-housing public-space street-lighting regional-rail school-safety park-upkeep arts-funding food-access youth-jobs after-school-care city-wifi sports-facilities disaster-readiness bus-access historic-sites urban-forest river-quality air-quality water-conservation community-garden outdoor-light neighborhood-noise wind-development solar-development wildlife-protection tree-planting local-recycling|literal|질문을 제출해야 하는 대신에|질문을 제출할 필요 없이
+debate-address|bus-service road-safety clean-water city-planning school-lunches waste-collection public-art library-funding childcare elder-care town-housing public-space street-lighting regional-rail school-safety park-upkeep arts-funding food-access youth-jobs after-school-care city-wifi sports-facilities disaster-readiness bus-access historic-sites urban-forest river-quality air-quality water-conservation community-garden outdoor-light neighborhood-noise wind-development solar-development wildlife-protection tree-planting local-recycling|literal|며칠 앞서서|며칠 전에
+people-ask|role-doc|ko|다큐멘터리 감독 한 분을 소개해|저를 다큐멘터리 감독 한 분께 소개해
+people-ask|role-archaeologist|ko|고고학자 한 분을 소개해|저를 고고학자 한 분께 소개해
+people-ask|role-biologist|ko|해양 생물학자 한 분을 소개해|저를 해양 생물학자 한 분께 소개해
+people-ask|role-meteorologist|ko|기상학자 한 분을 소개해|저를 기상학자 한 분께 소개해
+people-ask|role-inspector|ko|건축물 검사관 한 분을 소개해|저를 건축물 검사관 한 분께 소개해
+people-ask|role-urban|ko|도시 계획가 한 분을 소개해|저를 도시 계획가 한 분께 소개해
+people-ask|role-curator|ko|박물관 학예사 한 분을 소개해|저를 박물관 학예사 한 분께 소개해
+people-ask|role-auditor|ko|회계 감사인 한 분을 소개해|저를 회계 감사인 한 분께 소개해
+people-ask|role-researcher|ko|시장 조사원 한 분을 소개해|저를 시장 조사원 한 분께 소개해
+@27
+shop-replace|shop-tv shop-oven shop-fridge shop-washer|ko|기사님들이 쓰던 제품을|배송 기사님들이 제가 쓰던 제품도
+shop-replace|shop-tv shop-oven shop-fridge shop-washer|literal|배송팀이 쓰던 물건을|배송팀이 내가 쓰던 물건을
+shop-error|shop-tee shop-shirt shop-dress shop-coat shop-hat shop-skirt shop-sweater shop-suit shop-jacket shop-hoodie shop-uniform shop-cardigan shop-vest shop-raincoat shop-cap shop-blouse shop-parka shop-blazer shop-swimsuit shop-apron shop-turtleneck shop-windbreaker shop-belt shop-ring shop-watch shop-necklace shop-bracelet shop-scarf shop-tie shop-helmet shop-bag shop-box shop-toy shop-cup shop-pen shop-umbrella shop-backpack shop-wallet shop-purse shop-suitcase shop-mug shop-lunch shop-bottle shop-notebook shop-case shop-plate shop-cushion shop-blanket shop-towel shop-frame shop-ball shop-doll shop-mat shop-basket shop-candle shop-vase shop-pan shop-mirror shop-album shop-cover shop-fan shop-tv shop-camera shop-radio shop-laptop shop-phone shop-oven shop-blender shop-toaster shop-fridge shop-washer shop-cleaner shop-dryer shop-speaker shop-tablet shop-keyboard shop-machine shop-rice shop-air shop-printer shop-bed shop-desk shop-table shop-chair shop-sofa shop-shelf shop-dresser shop-cabinet shop-stool shop-bench|ko|금액보다 비싸서 직원에게|금액보다 높아서 계산원에게
+object-worry|mine-key mine-book mine-bag mine-ball mine-pen mine-pencil mine-cup mine-hat mine-coat mine-toy mine-doll mine-phone mine-card mine-robot mine-picture mine-box mine-diary mine-towel mine-mug mine-watch mine-jacket mine-dry mine-bottle mine-camera mine-wallet mine-scarf mine-ring mine-belt mine-sock mine-library mine-id mine-gym mine-remote mine-brush mine-charger mine-comb mine-folder mine-cal mine-purse mine-medicine mine-case mine-paper mine-ebook mine-notes mine-crayon mine-map mine-badge mine-pass mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc mine-passport mine-ticket mine-backpack mine-luggage mine-boarding mine-guidebook mine-hotel mine-pillow mine-sun mine-transit mine-adapter mine-power mine-handle mine-license mine-pack mine-stub mine-tote mine-booking|ko|알려 주지 않았다면|알려 주지 않았다면 아마 저도 모르게
+object-worry|mine-key mine-book mine-bag mine-ball mine-pen mine-pencil mine-cup mine-hat mine-coat mine-toy mine-doll mine-phone mine-card mine-robot mine-picture mine-box mine-diary mine-towel mine-mug mine-watch mine-jacket mine-dry mine-bottle mine-camera mine-wallet mine-scarf mine-ring mine-belt mine-sock mine-library mine-id mine-gym mine-remote mine-brush mine-charger mine-comb mine-folder mine-cal mine-purse mine-medicine mine-case mine-paper mine-ebook mine-notes mine-crayon mine-map mine-badge mine-pass mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc mine-passport mine-ticket mine-backpack mine-luggage mine-boarding mine-guidebook mine-hotel mine-pillow mine-sun mine-transit mine-adapter mine-power mine-handle mine-license mine-pack mine-stub mine-tote mine-booking|ko|두고 내린 줄도 몰랐을 거예요.|두고 내렸을 거예요.
+object-found-desk|mine-key mine-book mine-bag mine-ball mine-pen mine-pencil mine-cup mine-hat mine-coat mine-toy mine-doll mine-phone mine-card mine-robot mine-picture mine-box mine-diary mine-towel mine-mug mine-watch mine-jacket mine-dry mine-bottle mine-camera mine-wallet mine-scarf mine-ring mine-belt mine-library mine-id mine-gym mine-remote mine-brush mine-charger mine-comb mine-folder mine-cal mine-purse mine-medicine mine-case mine-paper mine-ebook mine-notes mine-crayon mine-map mine-badge mine-pass mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc mine-passport mine-ticket mine-backpack mine-luggage mine-boarding mine-guidebook mine-hotel mine-pillow mine-sun mine-transit mine-adapter mine-power mine-handle mine-license mine-pack mine-stub mine-tote mine-booking|ko|안내 데스크 직원은 제가 제|안내 데스크 직원 말로는 제
+object-found-desk|mine-key mine-book mine-bag mine-ball mine-pen mine-pencil mine-cup mine-hat mine-coat mine-toy mine-doll mine-phone mine-card mine-robot mine-picture mine-box mine-diary mine-towel mine-mug mine-watch mine-jacket mine-dry mine-bottle mine-camera mine-wallet mine-scarf mine-ring mine-belt mine-library mine-id mine-gym mine-remote mine-brush mine-charger mine-comb mine-folder mine-cal mine-purse mine-medicine mine-case mine-paper mine-ebook mine-notes mine-crayon mine-map mine-badge mine-pass mine-lunch mine-eraser mine-ruler mine-sketch mine-workbook mine-brush-two mine-marker mine-calc mine-passport mine-ticket mine-backpack mine-luggage mine-boarding mine-guidebook mine-hotel mine-pillow mine-sun mine-transit mine-adapter mine-power mine-handle mine-license mine-pack mine-stub mine-tote mine-booking|ko|맡기고 갔다고 했어요.|맡기고 갔대요.
+body-delayed|body-throat|ko literal|목 안쪽 쪽|목 안쪽
+body-visit|body-throat|ko literal|목 안쪽 쪽|목 안쪽
+symptom-state|symptom-ring|ko|귀에서 울리는 소리가 있어요.|귀에서 소리가 울려요.
+symptom-before|symptom-ring|ko|귀에서 울리는 소리가 있었어요.|귀에서 소리가 울렸어요.
+symptom-report|symptom-ring|ko|귀에서 울리는 소리가 있었어요.|귀에서 소리가 울렸어요.
+symptom-time|symptom-ring|ko|귀에서 울리는 소리가 있는 걸 알아챘어요.|귀에서 소리가 울리는 걸 느꼈어요.
+symptom-nurse|symptom-ring|ko|귀에서 울리는 소리가 있었는지|귀에서 소리가 울린 적이 있는지
+symptom-seen|symptom-ring|ko|귀에서 울리는 소리가 생겼어요.|귀에서 소리가 울려요.
+symptom-concern|symptom-ring|ko literal|귀에서 울리는 소리가 있다고|귀에서 소리가 울린다고
+symptom-journal|symptom-ring|ko|처음 귀에서 울리는 소리를 알아챈|귀에서 소리가 울린다고 처음 느낀
+symptom-journal|symptom-ring|literal|처음 귀에서 울리는 소리를 알아챘을 때의|귀에서 소리가 울리는 걸 처음 느꼈을 때의
+symptom-record|symptom-ring|ko|귀에서 울리는 소리가 있었다고|귀에서 소리가 울린 적이 있다고
+symptom-record|symptom-ring|literal|귀에서 울리는 소리를 여러 번 겪었다고|귀에서 여러 번 소리가 울렸다고
+symptom-record|symptom-red|ko|손에 난 발진이 있었다고|손에 발진이 났다고
+symptom-record|symptom-runny|ko|콧물이 있었다고|콧물이 났다고
+habit-plan|habit-water habit-fruit habit-breakfast habit-early habit-sleep habit-cook habit-rest habit-bike habit-fresh habit-sugar habit-journal habit-screen habit-plan habit-wind habit-tea habit-park habit-noon habit-out habit-phone habit-stretch habit-routine habit-late habit-run habit-teeth habit-cardio habit-calm|ko|기 시작하려고 일정이 여유로워질 때까지 기다렸다면 아마 지금도 변화를 시작할 완벽한 때를 찾고 있었을 거예요.|기 전에 일정이 한가해질 때까지 기다렸다면, 아마 지금도 변화를 시작하기에 딱 좋은 때를 찾고 있을 거예요.
+habit-question|habit-water habit-fruit habit-breakfast habit-early habit-sleep habit-cook habit-slow habit-stairs habit-rest habit-bike habit-fresh habit-sugar habit-journal habit-screen habit-plan habit-wind habit-tea habit-park habit-noon habit-out habit-phone habit-stretch habit-routine habit-late habit-run habit-teeth habit-lights habit-cardio habit-calm habit-walk|ko|저를 응원하는 친구가 있다는 점이었어요.|저를 응원해 주는 친구가 있었다는 거예요.
+travel-split|book-room book-single book-double book-twin book-view book-river book-balcony book-suite book-quiet book-floor book-top book-access book-kitchen book-bath book-lake book-beach book-family book-apartment book-pets book-hostel book-site book-villa book-airport book-taxi book-shuttle book-bus book-train book-ferry book-flight book-nonstop book-car book-van book-bike book-transfer book-sleeper book-walk book-harbor book-boat book-castle book-city book-evening book-food book-mountain book-market book-bike-trip book-whale book-photo book-surfer book-ski book-paddling book-baking book-lunch book-show book-event book-bathhouse|ko|예약한 줄 알았고 언니는 제가 한 줄 알아서 둘 다 아직 예약해야 한다는 걸 몰랐어요.|예약한 줄 알았고 언니는 제가 예약한 줄 알아서, 둘 다 아직 예약을 안 했다는 걸 몰랐어요.
+travel-book-early|book-room book-single book-double book-twin book-view book-river book-balcony book-suite book-quiet book-floor book-top book-access book-kitchen book-bath book-pets|en|the last available spot|the last available room
+travel-book-early|book-room book-single book-double book-twin book-view book-river book-balcony book-suite book-quiet book-floor book-top book-access book-kitchen book-bath book-pets|ko|마지막 남은 자리까지 이미 예약이 끝났어요.|마지막 남은 객실까지 이미 예약됐어요.
+travel-book-early|book-room book-single book-double book-twin book-view book-river book-balcony book-suite book-quiet book-floor book-top book-access book-kitchen book-bath book-pets|literal|마지막 남은 자리가 이미 차 있었다|마지막 남은 객실이 이미 예약돼 있었다
+travel-book-early|book-bus book-train book-ferry book-flight book-nonstop book-show book-aisle book-window book-shuttle|en|the last available spot|the last available seat
+travel-book-early|book-bus book-train book-ferry book-flight book-nonstop book-show book-aisle book-window book-shuttle|ko|마지막 남은 자리까지 이미 예약이 끝났어요.|마지막 남은 좌석까지 이미 예약됐어요.
+travel-book-early|book-bus book-train book-ferry book-flight book-nonstop book-show book-aisle book-window book-shuttle|literal|마지막 남은 자리가 이미 차 있었다|마지막 남은 좌석이 이미 예약돼 있었다
+travel-book-early|book-car book-taxi book-van book-transfer book-airport|en|the last available spot|the last available vehicle
+travel-book-early|book-car book-taxi book-van book-transfer book-airport|ko|마지막 남은 자리까지 이미 예약이 끝났어요.|마지막 남은 차량까지 이미 예약됐어요.
+travel-book-early|book-car book-taxi book-van book-transfer book-airport|literal|마지막 남은 자리가 이미 차 있었다|마지막 남은 차량이 이미 예약돼 있었다
+travel-book-early|book-bike|en|the last available spot|the last available bike
+travel-book-early|book-bike|ko|마지막 남은 자리까지 이미 예약이 끝났어요.|마지막 남은 자전거까지 이미 예약됐어요.
+travel-book-early|book-bike|literal|마지막 남은 자리가 이미 차 있었다|마지막 남은 자전거가 이미 예약돼 있었다
+travel-book-early|book-sleeper|en|the last available spot|the last available compartment
+travel-book-early|book-sleeper|ko|마지막 남은 자리까지 이미 예약이 끝났어요.|마지막 남은 침대칸까지 이미 예약됐어요.
+travel-book-early|book-sleeper|literal|마지막 남은 자리가 이미 차 있었다|마지막 남은 침대칸이 이미 예약돼 있었다
+travel-book-early|book-hostel|en|the last available spot|the last available bed
+travel-book-early|book-hostel|ko|마지막 남은 자리까지 이미 예약이 끝났어요.|마지막 남은 침대까지 이미 예약됐어요.
+travel-book-early|book-hostel|literal|마지막 남은 자리가 이미 차 있었다|마지막 남은 침대가 이미 예약돼 있었다
+travel-book-early|book-lunch|en|the last available spot|the last available table
+travel-book-early|book-lunch|ko|마지막 남은 자리까지 이미 예약이 끝났어요.|마지막 남은 테이블까지 이미 예약됐어요.
+travel-book-early|book-lunch|literal|마지막 남은 자리가 이미 차 있었다|마지막 남은 테이블이 이미 예약돼 있었다
+travel-book-early|book-ski book-bathhouse book-surfer book-event|en|the last available spot|the last available time slot
+travel-book-early|book-ski book-bathhouse book-surfer book-event|ko|마지막 남은 자리까지 이미 예약이 끝났어요.|마지막 남은 시간대까지 이미 예약됐어요.
+travel-book-early|book-ski book-bathhouse book-surfer book-event|literal|마지막 남은 자리가 이미 차 있었다|마지막 남은 시간대가 이미 예약돼 있었다
+@28
+reading-criteria|study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-edit study-outline study-end study-error study-evidence study-compare study-sources study-quote study-draft study-translation|en|without looking at anyone else's work,|without relying on anyone else's help,
+reading-criteria|study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-edit study-outline study-end study-error study-evidence study-compare study-sources study-quote study-draft study-translation|ko|다 같이 글을 토론하더라도 남의 결과물을 보지 않고|다 같이 글에 대해 토론하더라도 남의 도움에 기대지 않고
+reading-criteria|study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-edit study-outline study-end study-error study-evidence study-compare study-sources study-quote study-draft study-translation|literal|다른 사람의 결과물을 보지 않고|다른 사람의 도움에 의존하지 않고
+reading-criteria|study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-edit study-outline study-end study-error study-evidence study-compare study-sources study-quote study-draft study-translation|literal|설령 다 같이 글을 토론하더라도|설령 다 같이 글에 대해 토론하더라도
+office-confusion|work-agenda work-kickoff work-room work-invite work-notes work-minutes work-presentation work-handout work-link work-slot work-brief work-report work-paragraph work-summary work-edit work-announcement work-contract work-amend work-translate work-draft work-reply work-confirm work-sales work-promo work-banner work-file work-manual work-customers work-pr work-posting work-travel work-pricing work-costs work-budget work-actual work-invoice work-pay work-claim work-forms work-orders work-inventory work-calc work-sheet work-names work-trends work-survey work-collect work-metric work-shipment work-audit work-forecast work-issues work-priority work-goal work-risks work-results work-calendar work-deadline work-schedule work-request work-supplier work-totals work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-bind work-equipment work-prep work-copies work-station|ko|팀원 모두가 다른 누군가 벌써 처리했을 거라고 생각했기 때문이에요.|팀원들이 저마다 다른 사람이 이미 처리했으리라 여겼기 때문이에요.
+office-action|work-agenda work-kickoff work-room work-invite work-notes work-minutes work-presentation work-handout work-link work-slot work-brief work-report work-paragraph work-summary work-edit work-announcement work-contract work-amend work-translate work-draft work-reply work-confirm work-sales work-promo work-banner work-file work-manual work-customers work-pr work-posting work-travel work-pricing work-costs work-budget work-actual work-invoice work-pay work-claim work-forms work-orders work-inventory work-calc work-sheet work-names work-trends work-survey work-collect work-metric work-shipment work-audit work-forecast work-issues work-priority work-goal work-risks work-results work-calendar work-deadline work-schedule work-request work-supplier work-totals work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-bind work-equipment work-prep work-copies work-station|ko|회의가 거의 끝날 때가 돼서야 누군가 실제로 누가|회의가 거의 끝나서야 누가 실제로
+office-action|work-agenda work-kickoff work-room work-invite work-notes work-minutes work-presentation work-handout work-link work-slot work-brief work-report work-paragraph work-summary work-edit work-announcement work-contract work-amend work-translate work-draft work-reply work-confirm work-sales work-promo work-banner work-file work-manual work-customers work-pr work-posting work-travel work-pricing work-costs work-budget work-actual work-invoice work-pay work-claim work-forms work-orders work-inventory work-calc work-sheet work-names work-trends work-survey work-collect work-metric work-shipment work-audit work-forecast work-issues work-priority work-goal work-risks work-results work-calendar work-deadline work-schedule work-request work-supplier work-totals work-arrange work-desk work-display work-hall work-meal work-parcel work-sample work-supplies work-signs work-tickets work-label work-bind work-equipment work-prep work-copies work-station|ko|건지, 시간이 얼마나 필요한지 물을 생각을 했어요.|건지, 그 사람에게 시간이 얼마나 필요할지 물어볼 생각을 한 사람이 나왔어요.
+class-focus|study-page study-story study-chapter study-question study-words study-list study-cards study-poem study-verb study-vocab study-verb-list study-summary study-main study-notes study-title study-edit study-outline study-end study-error study-evidence study-compare study-sources study-quote study-draft study-translation study-puzzle study-equation study-table study-page-two study-quiz study-graph study-distance study-area study-timeline study-model study-sketch study-project study-research study-slides study-rehearse study-listen study-spell study-feedback study-list-plan|literal|스터디 모임이 시작하기 전에|스터디 모임이 시작되기 전에
+@29
+mood-feel|feel-apprehensive|ko|불안한 마음이 든 기분이에요.|불안한 마음이 들어요.
+mood-recent|feel-apprehensive|ko|언제부터 불안한 마음이 든 기분이 들었어요?|언제부터 계속 불안한 마음이 들었어요?
+mood-guess|feel-apprehensive|ko|네가 불안한 마음이 든 줄 알았어.|네가 불안해하는 줄 알았어.
+mood-tell|feel-apprehensive|ko|네가 불안한 마음이 든 걸|네가 불안해하는 걸
+mood-acting|feel-apprehensive|literal|불안한 마음이 든 기분이라는 걸|불안해하고 있었다는 걸
+mood-letter|feel-apprehensive|ko|이렇게 불안한 마음이 든 기분이 들 거라고|이렇게 불안할 거라고
+mood-letter|feel-apprehensive|literal|이렇게 불안한 마음이 든 기분일 거라고|이렇게 불안할 거라고
+mood-answer|feel-happy feel-glad feel-pleased feel-proud feel-excited feel-hopeful feel-confident feel-cheerful feel-calm feel-relaxed feel-comfortable feel-content feel-satisfied feel-grateful feel-thrilled feel-optimistic feel-fulfilled feel-refreshed feel-at-ease feel-joyful feel-sad feel-tired feel-worried feel-nervous feel-anxious feel-upset feel-angry feel-alone feel-confused feel-lost feel-embarrassed feel-sorry feel-scared feel-uncomfortable feel-bored feel-worn feel-frustrated feel-disappointed feel-awkward feel-uneasy feel-overwhelmed feel-uncertain feel-irritated feel-tense feel-discouraged feel-blue feel-ashamed feel-guilty feel-impatient feel-jealous feel-insecure feel-isolated feel-cornered feel-helpless feel-skeptical feel-flustered feel-restless feel-vulnerable feel-bewildered feel-apprehensive|ko|사실보다 각자 전혀 다른 이유로 그런 감정을 느꼈다는 점이에요.|사실이 아니라, 그렇게 느낀 이유가 서로 전혀 달랐다는 점이에요.
+mood-answer|feel-vulnerable|ko literal|마음이 약해졌다는|마음이 쉽게 다칠 것 같았다는
+mood-answer|feel-overwhelmed|ko literal|벅찼다는|감당하기 벅찼다는
+mood-future|feel-happy feel-glad feel-pleased feel-proud feel-excited feel-hopeful feel-confident feel-cheerful feel-calm feel-relaxed feel-comfortable feel-content feel-satisfied feel-grateful feel-thrilled feel-optimistic feel-fulfilled feel-refreshed feel-at-ease feel-joyful|ko|처음 용기를 내 보기로 했을 때|처음 그 기회를 잡기로 했을 때
+play-view|play-ball play-soccer play-tennis play-golf play-base play-hockey play-table play-volley play-pickle play-badminton play-catch play-soft play-beach play-squash play-pool out-bowling out-gym out-skates out-climb out-bike out-board out-horse out-trail out-water out-canoe out-surf out-sail fit-walk fit-run fit-jog fit-swim fit-yoga fit-lift fit-skip fit-pilates fit-stretch fit-class fit-zumba game-chess game-board game-cards game-video game-darts game-clue game-go game-karaoke game-quiz game-watch game-try game-concert game-house game-exhibit game-riddle art-paint art-watercolor art-portrait art-comic art-sketch art-sculpt art-flowers art-jewelry art-knit art-sewing art-candle art-model art-fold art-camera art-film art-cut art-poem art-story art-song art-guitar art-piano art-drums art-violin art-practice art-lamp land-hike land-camp land-fish land-forest land-garden land-birds land-stars land-photo land-butterfly land-trace land-shells land-draw land-clean land-lake|literal|차츰 매주의 관례가 됐다|차츰 매주 하는 일이 됐다
+craft-experience|art-practice|en|I've mastered the art of practicing singing|I've become an expert after practicing singing for just a year
+craft-experience|art-practice|ko|노래를 연습하는 데 완전히 통달했다고|노래를 연습한 지 겨우 1년 만에 전문가가 됐다고
+craft-experience|art-practice|literal|내가 노래를 연습하는 기술에 통달했다고|내가 1년만 노래를 연습하고 전문가가 됐다고
+day-doc|weather-overcast|ko literal|얼마나 구름이 잔뜩 꼈는지|구름이 얼마나 짙게 꼈는지
+@30
+debate-only|clean-water|ko literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-voice|clean-water|ko literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-rewrite|clean-water|ko literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-evidence|clean-water|ko literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-minority|clean-water|ko literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+people-ask|role-cartographer|ko|지도 제작자 한 분을 소개해|저를 지도 제작자 한 분께 소개해
+people-ask|role-conservator|ko|미술품 보존 전문가 한 분을 소개해|저를 미술품 보존 전문가 한 분께 소개해
+people-shadow|role-cartographer role-conservator|literal|한나절을 보냈다|오후를 함께 보냈다
+people-shadow|role-cartographer role-conservator|ko|그 일이 세월이 흐르는 동안|그 일이 그동안
+debate-voice|bus-service road-safety clean-water city-planning school-lunches waste-collection public-art library-funding childcare elder-care town-housing public-space street-lighting regional-rail school-safety park-upkeep arts-funding food-access walkability youth-jobs after-school-care city-wifi sports-facilities disaster-readiness bus-access historic-sites inclusive-classrooms work-life regional-gaps media-literacy job-security equal-pay public-health housing-crisis data-privacy fair-trade paid-leave cost-of-living education-costs elder-isolation language-access cultural-heritage diversity online-safety volunteer-work consumer-protection economic-mobility press-freedom civic-engagement income-inequality public-confidence public-accountability regulatory-oversight electoral-reform judicial-independence long-term-care food-insecurity digital-access urban-forest river-quality stormwater air-quality coastal-erosion habitat-restoration water-conservation biodiversity community-garden outdoor-light neighborhood-noise wind-development solar-development wildlife-protection tree-planting local-recycling|literal|왜 내가 자신의 마지막 발언을 뺐는지|왜 내가 그분의 마지막 발언을 뺐는지
+debate-voice|bus-service road-safety clean-water city-planning school-lunches waste-collection public-art library-funding childcare elder-care town-housing public-space street-lighting regional-rail school-safety park-upkeep arts-funding food-access walkability youth-jobs after-school-care city-wifi sports-facilities disaster-readiness bus-access historic-sites inclusive-classrooms work-life regional-gaps media-literacy job-security equal-pay public-health housing-crisis data-privacy fair-trade paid-leave cost-of-living education-costs elder-isolation language-access cultural-heritage diversity online-safety volunteer-work consumer-protection economic-mobility press-freedom civic-engagement income-inequality public-confidence public-accountability regulatory-oversight electoral-reform judicial-independence long-term-care food-insecurity digital-access urban-forest river-quality stormwater air-quality coastal-erosion habitat-restoration water-conservation biodiversity community-garden outdoor-light neighborhood-noise wind-development solar-development wildlife-protection tree-planting local-recycling|ko|한 분이 마지막 발언을 왜 뺐는지|한 분이 본인의 마지막 발언을 왜 뺐는지
+debate-minority|bus-service road-safety clean-water city-planning school-lunches waste-collection public-art library-funding childcare elder-care town-housing public-space street-lighting regional-rail school-safety park-upkeep arts-funding food-access walkability youth-jobs after-school-care city-wifi sports-facilities disaster-readiness bus-access historic-sites inclusive-classrooms work-life regional-gaps media-literacy job-security equal-pay public-health housing-crisis data-privacy fair-trade paid-leave cost-of-living education-costs elder-isolation language-access cultural-heritage diversity online-safety volunteer-work consumer-protection economic-mobility press-freedom civic-engagement income-inequality public-confidence public-accountability regulatory-oversight electoral-reform judicial-independence long-term-care food-insecurity digital-access urban-forest river-quality stormwater air-quality coastal-erosion habitat-restoration water-conservation biodiversity community-garden outdoor-light neighborhood-noise wind-development solar-development wildlife-protection tree-planting local-recycling|ko|경험이 빠진 결론을 내리기가 내키지 않았어요.|경험을 고려하지 않은 채 결론을 내리길 꺼렸어요.
+@31
+debate-voice|intergenerational court-discretion fiscal-decentralization housing-segregation voter-access urban-change district-lines|literal|왜 내가 자신의 마지막 발언을 뺐는지|왜 내가 그분의 마지막 발언을 뺐는지
+debate-voice|intergenerational court-discretion fiscal-decentralization housing-segregation voter-access urban-change district-lines|ko|한 분이 마지막 발언을 왜 뺐는지|한 분이 본인의 마지막 발언을 왜 뺐는지
+debate-minority|intergenerational court-discretion fiscal-decentralization housing-segregation voter-access urban-change district-lines|ko|경험이 빠진 결론을 내리기가 내키지 않았어요.|경험을 고려하지 않은 채 결론을 내리길 꺼렸어요.
+debate-matters|housing-segregation voter-access urban-change district-lines|ko|은 중요해요.|은 중요한 문제예요.
+debate-neutral|clean-water|ko|깨끗한 물을 이용할 권리 관련|깨끗한 물을 쓸 수 있는 환경에 관한
+debate-neutral|clean-water|literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+office-accountability|work-agenda work-presentation work-handout work-brief work-report work-paragraph work-summary work-edit work-contract work-amend work-draft work-sales work-promo work-banner work-manual work-pr work-pricing work-costs work-budget work-actual work-calc work-sheet work-trends work-survey work-metric work-forecast work-issues work-priority work-goal work-risks work-results work-schedule work-supplier work-totals|ko|정보가 불완전하더라도 지금 확보한 내용을 바탕으로|지금 확보한 정보가 불완전해도 그 내용을 바탕으로

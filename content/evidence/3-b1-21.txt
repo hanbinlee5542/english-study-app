@@ -1,0 +1,130 @@
+base-network|연결망|QwvcHtuzQuqLmAlP
+base-function|함수|PrnTkGGcLHhymWN1
+base-feature|이목구비|lcU5IfmnJ_DPOg-y
+base-privacy|개인 정보 보호|BAzDn32LARd8AYkJ
+base-safety|안전|qpzxkPL9gBktqn6s
+base-input|의견|SkYAsSEq3zlwSYuR
+base-storage|보관|xmliizgZTDKGhE1_
+base-backup|백업|nMrVGHk2GyOYYNW0
+base-audio|음향|lSioNItIv_TxYtab
+base-channel|해협|kFgs3YgC1O2OBkK1
+base-chip|칩|NMQ8NkGWAhAOpxGa
+base-invention|발명|QdkN9yl8OrQ-EKPN
+base-reset|초기화하다|XZh5tZGspd5mE0vr
+base-scroll|스크롤하다|XxRPLxkh7_7uh6qq
+base-scan|스캔하다|1Tov_kEeEeiV-USq
+base-invent|발명하다|U2663LSsmcWQlqSw
+base-virtual|가상의|hgkIAQTBJLBM8Nbh
+base-secure|확보하다|dKordS7iqQho_Xxg
+base-physical|물리적인|VUfgsFtJeIcLrinW
+base-blind|블라인드|A5IEfYzILLGgTkyN
+base-forehead|이마|N0MFsaK4rgA2cPRB
+base-eyebrow|눈썹|xju0UKWzZy9UWOo7
+base-shin|정강이|2qfke360x5ce96l1
+base-rib|갈비뼈|wdHw2tmq4Bhxy9eY
+base-heartbeat|심장 박동|xpLfzzRMfCyUk1Qv
+base-disease|질병|j1e6OdRm3zg-AeGA
+base-virus|바이러스|TXAXBFUbzR8h6inp
+base-diabetes|당뇨병|sxxzNM6VbEfxCgf8
+base-cancer|암|W3HVX5uUZ8V3m4JC
+base-sight|시력|h95owE9XeS1Mb8a3
+base-hearing|청력|Za98bdx1128XOAxZ
+base-sense|감각|odD42TXcsJUxj8se
+base-bruise|멍|wkjGg8H2y5P5uMR-
+base-scar|흉터|6FwA75N8yTg-IyvE
+base-itch|가려움|MpWBtiio_eHNkiSl
+base-stress|스트레스|sChG2ryAHfV4YEzU
+base-painkiller|진통제|tKcqYCz9Os9rtXyR
+base-treat|치료하다|I_0I76phTyEMf5bq
+base-shake|떨다|P00FBRaGHEALoj63
+base-sweat|땀을 흘리다|R9n93OSeUOQumaAW
+base-scratch|긁다|97VWu7Cf2VbUJKfQ
+base-conscious|의식이 있는|IulKYq4n7S3z-uVN
+base-mental|정신적인|TG2kTIaMZ0JN9mBl
+base-disabled|장애가 있는|ozTXM9iufzJAadT0
+base-asleep|잠든|ws2-dm3foMgK8T8Y
+base-stroke|획|7nkUBhQyGA4DMgCY
+base-trust|신뢰|SdOgIOgs-NmWm9-_
+base-pleasant|쾌적한|aIgafGEA-sd4gvx2
+base-emotion|감정|7Dhkoabl5LfGhtiH
+base-personality|성격|Fi909_wO4hu73oyf
+base-courage|용기|RxF-MKXpXG71nK6-
+base-comfort|편안함|0Npdgo3mqG9w_joZ
+base-honesty|정직|oPQ1AiYoreBEb99E
+base-truth|진실|9v-U6QIUcrhuZAnA
+base-blame|책임|I8GFajDp09g2YCPC
+base-regret|후회하다|HB4ijJIq0udMnfIH
+base-shame|수치심|nKCelSKLjYjDOLf4
+base-guilt|죄책감|xF2bphUbFTznAt0M
+base-excitement|흥분|v9JU9eq3MSzy8Tl_
+base-laughter|웃음|DVZkmhVojlVDW6kP
+base-belief|믿음|RMRyV2Oc06ouyfMF
+base-desire|욕구|dXIy1Toyh8w0WO8d
+base-apologize|사과하다|hMuwvtFIUpWEblJs
+base-realize|깨닫다|jhJn4MBXi_xE_oZQ
+base-ignore|무시하다|NG8LnfWYcfugQHRw
+base-praise|칭찬하다|B-z6RztwXM-8nxXo
+base-compliment|칭찬하다|53lhIiH955I2Pc-X
+base-deserve|받을 만하다|taqHCud_Damo4rcu
+base-impress|깊은 인상을 주다|vXd9k7vuNZ9pTMmN
+base-amaze|놀라게 하다|vBUhuC7XSiiX1V80
+base-warn|경고하다|3CKA8Ql8DTawDJN6
+base-struggle|고군분투하다|PnuLMaBbcDPM7VrW
+base-impatient|참을성 없는|eKQBsmUeLlHpBZ2I
+base-confused|혼란스러운|d6TRcyFh_G30aLjz
+base-embarrassed|당황한|pLpKAMIvZ8lPVv7K
+base-guilty|죄책감을 느끼는|pyRn6Mff3y6aGT4w
+base-embarrassing|당황스러운|_FAReZIIfqT-Yqdv
+base-grateful|감사하는|nNj2NieQkvSw0gjn
+base-thankful|감사하는|75jEN-uDuplzNQZN
+base-jealous|질투하는|Ex36JmR5q9vFAcKl
+base-willing|기꺼이 하는|-In6RsFVBbuGyVLs
+base-relaxing|편안하게 해 주는|ku8yDfI5WMSnFjRs
+base-generous|너그러운|m1CF4yrLnsU3wf68
+base-gentle|온화한|Y4AaFTdj3MTBJhcd
+base-thoughtful|사려 깊은|D_SG3m1cOAuvf3Y9
+base-selfish|이기적인|BVX_91jJyG1hyOfj
+base-careless|부주의한|dXlorFUKQ6d-RpT2
+base-strict|엄격한|q-7C2Fv-l4TH2C4r
+base-unfair|불공평한|5srP5cUXhDsPv7HM
+base-negative|음의|3yPt9hYGArhF1CxQ
+base-social|사회의|rv1LWGs4v7_y1Rf3
+base-awful|끔찍한|sJNoP3szkI0pCkVx
+base-unpleasant|불쾌한|6fFr61OV1st_O0AK
+base-peaceful|평화로운|6Efh8FAItsSXDdlW
+base-hopeful|희망에 찬|cgtT8P2HaaIM8Je4
+base-that|~하는|lRm8MXqKvx073o3Z
+base-could|~할 수 있는지|TMnZfJ6UrPOBbPTh
+base-against|~에 부딪쳐|GPC9KqvwGtWikqya
+base-throughout|도처에|rALUJyuPSp10RTwF
+base-wind|감다|u9om03YP9xEIZ7d1
+base-spring|샘|DfsOo_RK1gquJlFF
+base-globe|지구|A-_fphaTaH7EcnIZ
+base-shine|광을 내다|7Y5jh42CuYFuh6Wb
+base-sunbeam|햇살 한 줄기|ZCZHqXCV6gM0Pgg3
+base-snowfall|강설량|eVwZDiapcQz3S2oJ
+base-tornado|토네이도|zl0md-il35rOmWLG
+base-wildfire|산불|wAorcHPKTb5ljmSj
+base-peak|산봉우리|W0VyAgC0WbgoskVW
+base-mountaintop|산꼭대기|jqglX4HAgosStqm6
+base-range|산맥|zwQkCtFwW1TLykt4
+base-range|범위|zawXTIhxHrPu9fjE
+base-bay|만|EQQB3CrQpddt8eCZ
+base-waterway|수로|HsJXY_NiKmT3U7_c
+base-coal|석탄|oH5w7df2NkXiixj4
+base-iron|철|dbjT16WSRR8rxZfh
+base-atmosphere|대기|MH48zkt5lkB2ai7s
+base-galaxy|은하|yPtfxKxY-CTolQ0n
+base-gravity|중력|BpO539S0vt7eB6Qb
+base-species|종|NDY0mOxzuL9yETHW
+base-ape|유인원|ANjcr3B1UmoL8w80
+base-beaver|비버|klDB1TIOUswfxsUZ
+base-hare|산토끼|EI7YO7nWFKNb023c
+base-lizard|도마뱀|cNXTEq2hxMcOpStx
+base-lobster|바닷가재|npLGADUCZOsYt0uN
+base-coral|산호|Z3LR_QqVDPpDYg16
+base-fin|지느러미|C2qb-t5jnqdnVydg
+base-claw|집게발|i2saDdcDGi_f3sm0
+base-pine|소나무|iWF11GIet1p-VVRq
+base-oak|참나무|Hf7BleOwpp8Q4T42
+base-cause|일으키다|v5Eh7NRCmdW1yQrh

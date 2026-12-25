@@ -160,7 +160,7 @@ export function Words(){
         {excerpt&&<small className="match-excerpt">{excerpt}</small>}
         <small>{m?.saved?folderName(m):item.topic} · {mastery[state(item.id)]}{status==='pending'?' · 검토 중':status==='excluded'&&!m?.custom?' · 출제 보류':''} {m?.tags.map(t=>' #'+t)}</small>
        </button>
-       <div className="row entry-tools"><Listen phrase={item.en}/><Save item={item}/></div>
+       <div className="row entry-tools"><Listen phrase={item.en} ipa={item.ipa}/><Save item={item}/></div>
       </div>
      })}</div>
      {list.length>max&&<button className="minor" onClick={()=>setMax(max+25)}>더 보기</button>}</>:
@@ -273,7 +273,7 @@ function WordSheet({item,usage,position,close,inspect,editing,setEditing}:Detail
  return <div className="stack" ref={body}>
     <div className="spread wrap">
      <h2 lang="en">{item.en}</h2>
-     <div className="row entry-tools"><Listen phrase={item.en}/><button type="button" aria-label="즐겨찾기" aria-pressed={m.favorite} className="icon" onClick={()=>changeMeta(item.id,favoriteChange(item,m))}><Star size={20} fill={m.favorite?'#ffbc46':'none'} color={m.favorite?'#ecaa34':'currentColor'}/></button><Save item={item}/></div>
+     <div className="row entry-tools"><Listen phrase={item.en} ipa={item.ipa}/><button type="button" aria-label="즐겨찾기" aria-pressed={m.favorite} className="icon" onClick={()=>changeMeta(item.id,favoriteChange(item,m))}><Star size={20} fill={m.favorite?'#ffbc46':'none'} color={m.favorite?'#ecaa34':'currentColor'}/></button><Save item={item}/></div>
     </div>
     {editing?<form className="stack" onSubmit={e=>{e.preventDefault();save()}}>
      {m.deleted&&<p role="status" className="sub">다른 창에서 삭제된 표현이에요. 저장하면 편집한 내용은 설정에서 사본으로 확인할 수 있어요.</p>}

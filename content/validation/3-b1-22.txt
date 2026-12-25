@@ -1,0 +1,204 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-exist|존재하다|0|nfe0au
+base-float|뜨다|0|1kbas05
+base-attack|공격하다|0|1f2kh7a
+base-trap|가두다|0|1sc0dpj
+base-environmental|환경의|0|1joa28y
+base-humid|습한|0|1cyhnam
+base-rough|거친|0|9josqk
+base-endangered|멸종 위기에 처한|0|15oxlfg
+base-poisonous|독이 있는|0|1lbjyw0
+base-powerful|강력한|0|l2iuto
+base-law|법칙|0|15uvz22
+base-generation|세대|0|1amdh5f
+base-humanity|인류|0|12cq9wp
+base-territory|영토|0|160ntuc
+base-kingdom|왕국|0|125an6k
+base-empire|제국|0|bkg0et
+base-election|선거|0|pq6bq8
+base-minister|장관|0|9oy7gk
+base-congress|의회|0|12x7jz0
+base-committee|위원회|0|fwxdyi
+base-authority|권한|0|cwr41g
+base-authority|당국|0|120zt6p
+base-equality|평등|0|xpe4s2
+base-fairness|공정성|0|s2qhmx
+base-independence|독립|0|1lw0fgg
+base-defense|방어|0|m04a6z
+base-guard|경비원|0|ycvsi0
+base-criminal|범죄자|0|r064ur
+base-prisoner|죄수|0|7oj6mr
+base-punishment|벌|0|b9ubyz
+base-proof|증명|0|jr36de
+base-poverty|가난|0|1e3a2fp
+base-hunger|배고픔|0|mloqx5
+base-healthcare|의료|0|cwg1gm
+base-landlord|집주인|0|18ovbza
+base-tenant|세입자|0|1tq7e3n
+base-fundraising|모금 활동|0|1mwgpmj
+base-funeral|장례식|0|1b3ic60
+base-translator|번역가|0|1bo4o0d
+base-immigrant|이민자|0|egdpab
+base-broadcast|방송|0|181e0ow
+base-oppose|반대하다|0|8jid5d
+base-defend|방어하다|0|j756v3
+base-rob|털다|0|7m3zpx
+base-punish|처벌하다|0|1ma8j4a
+base-ban|금지하다|0|1xp91te
+base-unite|하나로 만들다|0|1xdjnlk
+base-political|정치의|0|pqxmn5
+base-democratic|민주적인|0|5bheze
+base-illegal|불법적인|0|1t4400q
+base-religious|종교의|0|w814y2
+base-violent|폭력적인|0|1imv2hc
+base-worldwide|전 세계의|0|1bxfbuy
+base-various|다양한|0|jw7e3i
+base-forward|전달하다|0|a782c6
+base-possibly|혹시|0|1upyx3q
+base-ever|지금까지|0|17ds1tw
+base-hook|걸다|0|vslr1q
+base-socket|소켓|0|13de4u2
+base-stamp|발을 구르다|0|1ilmlx8
+base-journal|학술지|0|52z57i
+base-possibility|가능성|0|13kmkoc
+base-favor|부탁|0|sfr34v
+base-weakness|약점|0|cc6toc
+base-trick|속임수|0|47q0qq
+base-saying|속담|0|kgkucm
+base-disagreement|의견 차이|0|l55jrw
+base-newcomer|새로 온 사람|0|1hqkh7d
+base-lively|활기찬|0|1ygnbac
+base-handsome|잘생긴|0|uftu63
+base-slim|날씬한|0|odx5a1
+base-curly|곱슬곱슬한|0|r055dl
+base-blond|금발의|0|iloc5i
+base-unlikely|가능성이 낮은|0|185q7k4
+base-unavailable|이용할 수 없는|0|38ghv3
+base-aware|알고 있는|0|8nktzd
+base-usual|평소의|0|f4zss2
+base-unique|독특한|0|gek8qo
+base-messy|지저분한|0|2ek6gg
+base-neat|깔끔한|0|a3kxqh
+base-golden|금빛의|0|1f5b1lr
+base-insecure|불안정한|0|vk3gqb
+base-self-assured|자신감 있는|0|1hcxywh
+base-cowardly|비겁한|0|zfli6f
+base-cautious|신중한|0|32zu0r
+base-irresponsible|무책임한|0|11vwqmk
+base-indifferent|무관심한|0|gms081
+base-diligent|부지런한|0|c52usm
+base-dependent|의존하는|0|ow2486
+base-distressed|괴로워하는|0|1thsp03
+base-attentive|세심한|0|bgnv9n
+base-capricious|변덕스러운|0|12f4kw9
+base-spoil|응석받이로 키우다|0|1r63no1
+base-discourage|의욕을 꺾다|0|22qwli
+base-inquire|문의하다|0|ygs37q
+base-alter|바꾸다|0|1pxssb7
+base-seek|찾다|0|1qja7o6
+base-detach|떼어 내다|0|2aizyx
+base-forbid|금지하다|0|106lxvc
+base-lessen|줄이다|0|1d4jdmd
+base-bet|내기를 걸다|0|1bnky6w
+base-double-check|재확인하다|0|1v90yoc
+base-crisis|위기|0|3qp9ky
+base-pickup|픽업트럭|0|9n883
+base-kitchenette|간이 주방|0|ocnia3
+base-conventional|전통적인|0|r5i69n
+base-considerably|상당히|0|1pw5yke
+base-remark|발언|0|14cqhm1
+base-consideration|고려|0|1lesiif
+base-fulfill|이행하다|0|wurreq
+base-figure|생각하다|0|17w02pq
+base-analyst|분석가|0|2d6jr8
+base-inspector|검사관|0|gjqu7e
+base-conservator|보존 전문가|0|4zcero
+base-meteorologist|기상학자|0|rjhv72
+base-filmmaker|영화 제작자|0|157nslf
+base-work-life|일과 삶의|0|1uta6uk
+base-double|두 배가 되다|0|sm0dd8
+base-flustered|당황한|0|1m34m4d
+base-bewildered|어리둥절한|0|sd65tq
+base-respectful|공손한|0|1r2uqx3
+base-appreciation|감사|0|4s4ay7
+base-isolation|고립|0|a8dt2q
+base-muggy|후텁지근한|0|j0adow
+base-stuffy|답답한|0|11p1gfs
+base-youth|젊은 시절|0|1nvv58n
+base-column|열|0|1espc9p
+base-funding|자금 지원|0|1c2j4et
+base-mobility|이동성|0|17x7hbu
+base-engagement|참여|0|1r9nfky
+base-preservation|보존|0|1nk8ptu
+base-conservation|보전|0|2utb8v
+base-restoration|복원|0|nm3by6
+base-inclusive|포용적인|0|b1k4ox
+base-circular|원형의|0|18km4vb
+base-reward|보상하다|0|tew8kw
+base-wholesaler|도매업자|0|1mipvzk
+base-middleman|중간상|0|d0h1v1
+base-bidder|입찰자|0|9kiljd
+base-competitiveness|경쟁력|0|1n4ve3x
+base-availability|재고 여부|0|1klojr8
+base-selection|선택의 폭|0|1du4jlt
+base-imitation|모조품|0|16fk9gv
+base-dispute|분쟁|0|2eku6o
+base-perk|특전|0|1a3u7ha
+base-tariff|관세|0|16t288x
+base-overstock|과잉 재고|0|u9f7ly
+base-splurge|돈을 펑펑 쓰다|0|1aeaj2g
+base-replenish|보충하다|0|1l4f7cp
+base-engrave|새기다|0|3hht8g
+base-tighten|조이다|0|15lvucv
+base-outbid|더 높은 값을 부르다|0|138ba3u
+base-sole|발바닥|0|1gcn7rd
+base-embroidery|자수|0|1j7dt8v
+base-fleece|플리스|0|dvg61o
+base-fringe|술 장식|0|1um4m2l
+base-trademark|등록 상표|0|nrd82h
+base-chic|세련된|0|1u7z6u0
+base-elegant|우아한|0|rdae2e
+base-timeless|유행을 타지 않는|0|1efpv2w
+base-snug|꼭 맞는|0|10xc15q
+base-flimsy|엉성한|0|z62qp
+base-delicate|섬세한|0|1euaiel
+base-transparent|투명한|0|1thmj4z
+base-opaque|불투명한|0|1ufhuaw
+base-excessive|과도한|0|e3xnjj
+base-gadget|소형 기기|0|1xftlro
+base-appliance|가전제품|0|kqo4d7
+base-receiver|수신기|0|9uzd6r
+base-transmitter|송신기|0|d2gtrk
+base-antenna|안테나|0|1sj3t7k
+base-connector|연결 단자|0|4budmt
+base-dock|거치대|0|lo5ky2
+base-controller|제어 장치|0|uk222w
+base-shutter|셔터|0|1par9zv
+base-gigabyte|기가바이트|0|80ysdk
+base-byte|바이트|0|1wajodd
+base-kilobyte|킬로바이트|0|1kf1r7q
+base-terabyte|테라바이트|0|18nf8zn
+base-customization|맞춤 설정|0|t6g05o
+base-toggle|전환하다|0|ao9agy
+base-preview|미리 보다|0|9zn66w
+base-add-on|추가 기능|0|nrejk0
+base-directory|디렉터리|0|y8tx8j
+base-cache|캐시|0|v7wwoo
+base-queue|대기열|0|45ngi5
+base-redirect|경로 변경|0|1ey4kio
+base-stability|안정성|0|1fd8c8x
+base-shutdown|종료|0|1i5p3sx
+base-downtime|작동 중단 시간|0|uwjpcv
+base-command|명령|0|5lhphi
+base-dashboard|대시보드|0|1golmvv
+base-dashboard|자동차 계기판|0|18ioof5
+base-metric|측정 기준|0|tg1o8
+base-workflow|작업 흐름|0|1mjn8uf
+base-corrupt|손상시키다|0|wockzp
+base-decompress|압축을 풀다|0|s291vw
+base-merge|합치다|0|1jshtb6
+base-overwrite|덮어쓰다|0|gmbexl
+base-transform|변환하다|0|1j0xudt
+base-external|외부의|0|53xv6s
+base-hidden|숨겨진|0|9nh4qj

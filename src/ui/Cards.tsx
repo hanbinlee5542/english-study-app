@@ -6,7 +6,8 @@ import {shuffle} from '../domain/plan'
 import {betaBuild} from '../beta/edition'
 import {visibleMeaning} from '../beta/visibility'
 import {recordedItem,savedItem} from '../domain/senses'
-import {say,silence,voices,SpeechInterrupted} from '../voice'
+import {say,silence,voices,SpeechInterrupted,startPlaylist,skipTrack,endPlaylist} from '../voice'
+import {usesMedia} from '../media/clips'
 import {elapsedByDay} from '../domain/activity'
 import {makeList,rememberList,rememberedList,readPosition,rememberPosition,readCardProgress,rememberCardProgress} from '../storage/player'
 import {Empty,Listen,Save,Toggle} from './primitives'
@@ -26,6 +27,7 @@ export function Cards(){
  const [finished,setFinished]=useState(resume?.finished??false),[ko,setKo]=useState(false)
  const [audioNote,setAudioNote]=useState('')
  const textOnly=useRef(false)
+ const playingList=useRef<symbol|undefined>(undefined)
  const [marker,setMarker]=useState([0,0])
  const [review,setReview]=useState<string[]>(resume?.review??[])
  const item=list[position]
@@ -36,6 +38,7 @@ export function Cards(){
  },[audio,selection,owner,item?.id,flip,finished,review])
  function togglePlayback(){
   if(!playing){
+   playingList.current=startPlaylist(profile.prefs)
    setAudioNote('')
    textOnly.current=false
   }
@@ -43,15 +46,22 @@ export function Cards(){
  }
  function seek(i:number){
   if(i<0||i===position&&!finished)return
-  silence()
+  skipTrack(playing?playingList.current:undefined)
   setFlip(false)
   if(audio)rememberPosition(owner,list[i]?.id)
   if(!playing)setAudioNote('')
   if(i>=list.length){setPlaying(false);setFinished(true)}
   else{setFinished(false);setPosition(Math.max(0,i))}
  }
+ const active=audio&&playing&&!!item
+ useEffect(()=>{
+  if(!active)return
+  const handle=playingList.current
+  return ()=>endPlaylist(handle)
+ },[active,owner])
  useEffect(()=>{
    if(!playing||!audio||!item)return
+   const handle=playingList.current
    let live=true
    rememberPosition(owner,item.id)
    const elapsed=(ms:number)=>tick(elapsedByDay(ms))
@@ -65,16 +75,16 @@ export function Cards(){
    window.addEventListener('pagehide',interrupted)
    const run=async()=>{
     const prefs=profile.prefs
-    const english=()=>say(item.en,prefs,{elapsed,chunks:item.chunks?.map(([part])=>part),boundary:(start,length)=>{if(live)setMarker([start,start+length])}})
+    const english=()=>say(item.en,prefs,{playlist:handle,ipa:item.ipa,elapsed,chunks:item.chunks?.map(([part])=>part),boundary:(start,length)=>{if(live)setMarker([start,start+length])}})
     setKo(false)
     if(!await english()||!live){interrupted();return}
     setMarker([0,0])
     if(prefs.bilingual&&item.ko){
       setKo(true)
       const showTranslation=()=>delay(Math.min(15000,Math.max(1400,item.ko.length*120)))
-      if(!textOnly.current&&voices(true).some(v=>navigator.onLine!==false||v.localService)){
+      if(!textOnly.current&&(usesMedia(prefs.voice)||voices(true).some(v=>navigator.onLine!==false||v.localService))){
        try{
-        if(!await say(item.ko,prefs,{ko:true,once:true,elapsed})||!live){interrupted();return}
+        if(!await say(item.ko,prefs,{playlist:handle,ko:true,once:true,elapsed})||!live){interrupted();return}
        }catch(error){
         if(!live)return
         if(error instanceof SpeechInterrupted){interrupted();return}
@@ -97,7 +107,7 @@ export function Cards(){
     setPlaying(false)
     setAudioNote('영어 음성을 재생하지 못했어요. 기기의 미국식 영어 음성을 확인하고 다시 시도해 주세요.')
    })
-   return ()=>{live=false;clearTimeout(timer);window.removeEventListener('pagehide',interrupted);silence();setMarker([0,0]);setKo(false)}
+   return ()=>{live=false;clearTimeout(timer);window.removeEventListener('pagehide',interrupted);skipTrack(handle);setMarker([0,0]);setKo(false)}
  },[audio,playing,position,item?.id,item?.en,item?.ko,profile.prefs.bilingual,owner,tick])
  useEffect(()=>{
    const handler=(e:KeyboardEvent)=>{
@@ -132,7 +142,7 @@ export function Cards(){
     <>
      <div className="spread">
        <button className="text-action" disabled={playing} onClick={()=>reset(shuffle(ids))}><Shuffle size={17}/> 섞기</button>
-       <div className="row">{!playing&&<Listen phrase={item.en}/>}<Save item={item}/></div>
+       <div className="row">{!playing&&<Listen phrase={item.en} ipa={item.ipa}/>}<Save item={item}/></div>
      </div>
      <button className="flash" disabled={audio&&playing} onClick={()=>audio?setOverlay({type:'detail',item}):setFlip(!flip)} onTouchStart={e=>touch.current=e.touches[0].clientX} onTouchEnd={e=>{const diff=e.changedTouches[0].clientX-touch.current;if(Math.abs(diff)>60)seek(position+(diff>0?-1:1))}}>
       {audio||!flip?<strong lang="en">{item.en.slice(0,marker[0])}<mark>{item.en.slice(marker[0],marker[1])}</mark>{item.en.slice(marker[1])}</strong>:<strong>{item.ko||'뜻 미등록'}</strong>}

@@ -11,5 +11,5 @@ export default defineConfig({
   {name:'phone',use:{...devices['Pixel 7'],browserName:'chromium',channel:'chrome'}},
   {name:'safari-engine',use:{...devices['iPhone 15'],browserName:'webkit'}}
  ],
- webServer:{command:'node scripts/test-beta-shell.mjs',url,reuseExistingServer:false,timeout:65000},reporter:'list'
+ globalSetup:'./scripts/test-beta-shell.mjs',reporter:'list'
 })

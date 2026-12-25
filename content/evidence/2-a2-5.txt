@@ -216,7 +216,7 @@ base-joyful|기쁨에 찬|0WyfdGAlaIOqcYqw
 base-gloomy|우울한|0qwFE3yGvbcX0LNr
 base-gloomy|어둑한|3F1JzhGspLImKzQg
 base-thrilled|아주 신이 난|ppJNOxhBDV-f7Oxa
-base-insecure|자신이 없는|P_b2a-WO0xF8QKe_
+base-insecure|자신이 없는|uAIwjqrljoBTJhs7
 base-courageous|용기 있는|GVwdWhrqhhrCJI3G
 base-impolite|예의 없는|W8eJYF6aBYf4ulXb
 base-caring|자상한|_yhl_6SZrl3d356p
@@ -295,8 +295,8 @@ base-mac|마카로니|4IvJ9QoebSvxcHpj
 base-herbal|허브의|ijBmDflJMg3JWspk
 base-frothy|거품이 이는|z8wUjosdM_idri4j
 base-sparkling|탄산이 든|TyDxzCCRZn33hQgC
-base-pickup|픽업|PE7oQjbl44G6CtTV
-base-pickup|수거|gY7Y6tCY_823p_ho
+base-pickup|픽업|p1rgkmirBx2LBkAj
+base-pickup|수거|kL6Imy55mAZbSwiz
 base-confirmation|확인|PPkN6kn_2QdttXOx
 base-confirmation|확인서|Fh8R9LOG8_OIVPT8
 base-carry-on|기내 반입 수하물|V-T4UA6-notuGsYs

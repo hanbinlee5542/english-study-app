@@ -1,13 +1,37 @@
 import type {Config,Item} from './model'
 import {inSense} from './senses'
-import {canStudy} from './validation'
+import {canStudy,materialState} from './validation'
 
 export const targetGrade=(config:Config,assessed:number|null)=>config.grade??assessed??0
 
-// "Automatic" is an actual boundary for recommendations. Only a deliberate
-// preview in the lesson builder can search across grades without one selected.
-export function studyConfig(config:Config,assessed:number|null,preview=false):Config{
- return {...config,access:preview?'preview':'verified',grade:preview?config.grade:targetGrade(config,assessed)}
+// A lesson can widen the grade range independently of access to pending
+// material. Legacy preview settings searched every grade if none was selected.
+export function acrossGrades(c:Config){
+ return c.grade===null&&(c.allGrades??c.access==='preview')
+}
+
+// Home, quick lessons and the daily expression always use the target grade.
+// Only the lesson builder explicitly asks for a broader range.
+export function studyConfig(config:Config,assessed:number|null,preview=false,all=preview&&config.allGrades!==false):Config{
+ return {...config,access:preview?'preview':'verified',grade:all?config.grade:targetGrade(config,assessed)}
+}
+
+// A saved headword may have a different review status for each sense. A known
+// exclusion must not enable preview, even if it is the only extra entry.
+export function optionalMaterial(bank:Item[],level:number,grade:number|null){
+ let pending=false,personal=false
+ for(const item of bank){
+  if(item.level!==level)continue
+  for(const sense of item.senses??[item]){
+   if(grade!==null&&sense.grade!==grade)continue
+   const status=materialState(inSense(item,sense.ko))
+   if(status==='pending')pending=true
+   if(status==='personal')personal=true
+   if(pending&&personal)break
+  }
+  if(pending&&personal)break
+ }
+ return {pending,personal}
 }
 
 const indexes=new WeakMap<Item[],Map<number,{length:number,tail?:Item,items:Item[]}>>()

@@ -13,6 +13,8 @@ export type AccessRuntime={
  check:()=>Promise<void>
  logout:()=>Promise<void>
  administrator:()=>void
+ audio?:(index:number,signal:AbortSignal)=>Promise<Blob|undefined>
+ canListen?:()=>boolean
  flush?():Promise<void>
 }
 

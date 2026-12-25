@@ -144,7 +144,7 @@ base-check|수표|0kdtX9DuYStl-BNq
 base-check|계산서|xJuL2-uS_Us06KCi
 base-check|확인|99QTwLvlI-1zu242
 base-check|짐을 부치다|l0h-5imnflk3-0RJ
-base-credit|신용|gs8ZIxoU_cGitCpN
+base-credit|신용|q9eMWKDmoj0-kxoj
 base-deal|거래|8Gp1n2AyXamoNyI-
 base-deal|가격 조건|mh-Ze8KZ2kvFYvZS
 base-delivery|배달|Ir0CFU6U2yqvdOQB

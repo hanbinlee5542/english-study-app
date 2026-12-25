@@ -1,0 +1,188 @@
+base-internally|내부에서|uJenYG-dZDf05V2j
+base-externally|외부에서|lxWZc26dbE9c5zrM
+base-permanently|영구적으로|US7AnvznDyjJXOTn
+base-temporarily|일시적으로|bEVxa5jNnmfoUh0X
+base-grant|허가하다|aZOWzeyWmvCSZjCV
+base-senate|상원|e5i-e5egAVvpb49W
+base-congressman|하원 의원|yXsYUQXUbWhPGeXe
+base-legislature|입법부|-CS6rQ19EmVYzIgR
+base-legislator|입법자|VkD6xpOZMwaNu6dU
+base-nomination|지명|Bpcw-9GVoEdoKAhy
+base-constituency|선거구|CbLV-ayAnt1f9cuC
+base-assembly|의회|cSgCogrdHEYHluJL
+base-sovereignty|주권|prOSYeqEycL-f3hg
+base-revolution|혁명|bTPBylOv_V395wi1
+base-intervention|개입|pO6Wj302xEnnEy1j
+base-wellness|건강|3PVNG3LrpoXarbdM
+base-delight|기쁨|X8VL-ZNGDwD7goNG
+base-hatred|증오|bjyDYdJONGuo3RJz
+base-aggression|공격성|H6eqBjLX-9zss5Bt
+base-hostility|적대감|JLyg6Jqeh92qNhrq
+base-willingness|기꺼이 하려는 마음|O6f2h65Lvmem7DSB
+base-calmness|침착함|ATUNVjWL9EBJAMAm
+base-fondness|애정|07ngcbTDUre-e-OS
+base-upsetting|속상하게 하는|je57wAi1toaP6xgA
+base-envious|부러워하는|XP5iE8Ux6BW6vdu-
+base-heartbroken|가슴이 찢어질 듯한|lhwOIkoqHHcwoKrL
+base-unsettle|불안하게 하다|ufGJNtwZ7A8Uf_sp
+base-grieve|슬퍼하다|qdlHWVIHRI3uvsH4
+base-visibly|눈에 띄게|0-maGSrlhrJqpED8
+base-extremely|극도로|cql8YcriTc5n2ukV
+base-desperately|절박하게|715VbzYKP-CYlb53
+base-roughly|대략|QqBMssFLPDejYs-J
+base-uncomfortably|불편하게|JPfzYWT4FPAStwIl
+base-bitterly|몹시|BQhcWuJCasAMqibr
+base-intense|강렬한|VwOhC13kECD5W3xW
+base-representation|대표성|VKYuixhjTWN-TYEU
+base-taxation|과세|Oq3SNCl51RZ4UNDy
+base-chairperson|의장|7EBtx09ctmLVmkAN
+base-enforcement|집행|4yHBfgrdrVt-ZUOL
+base-regulator|규제 기관|7PBVPrKu0r0FefCI
+base-dialogue|대화|o4Amw0Z0kOSrZnr5
+base-participation|참여|LiWU2iMpi8r2Q-pR
+base-boardroom|이사회 회의실|NBiyLlVLZJ0WI3nF
+base-deputy|부대표|dMP8E7yL-YfK3oXC
+base-lawsuit|소송|x5m_ZfZf3mGgRWbJ
+base-bail|보석금|nX2aRJWBpSRg3h9K
+base-assault|폭행|24fityisdb51OGrI
+base-detective|형사|Viu2lYckA3L5rr8p
+base-burglary|주거 침입 절도|UgUjfEAkiMfIadmm
+base-smuggle|밀수하다|eHfzbj-Noa28lHVg
+base-federal|연방의|h95Ybrzp2tWIMjvy
+base-nationwide|전국적인|n6fDoJWCSX87gFgy
+base-proposed|제안된|gxcJ0SBi38dpph_1
+base-punishable|처벌할 수 있는|yFl0KPGJ66Ss0Gug
+base-complicated|복잡한|MyYxg2ZTDgMQ5fdS
+base-campaigner|운동가|1H7FG47GNvb0QAcH
+base-exclusion|배제|oj8v1-hbyfCHzIGx
+base-republican|공화주의자|2L5VczXzfUFRS6Mj
+base-labor|노동|YKqNYoxw1kn9_ANN
+base-nominate|지명하다|opwoLTIJsLiu-BPp
+base-commemorate|기념하다|zIpd2U7hmCxtyTco
+base-structural|구조적인|mVzF0lqz5xeGQm-y
+base-collective|집단의|zgVP5fx_sfoK1Wps
+base-universal|보편적인|AEmfYZjhJm4AE-Xc
+base-indigenous|토착의|89dubeamNakpLgzR
+base-commonwealth|연방|7WSnAb7wFA6YUiDw
+base-overcrowding|과밀|m547w1f8r3e_ea3s
+base-certify|증명하다|19gVkhfzWJ3ZNGeD
+base-margin|차이|mNJPWSqUIqWqBVuQ
+base-ruling|판결|oP6nYrChiCP25k1H
+base-substantially|상당히|aif1-1aYB3QQZ7He
+base-officially|공식적으로|dbeN41__zfJdcxN2
+base-acceptance|수용|MQQ0IENsK_csrGj_
+base-resistance|저항|g1i6DMzakFbdYSUy
+base-settler|정착민|3sF_D-wnz9jeouv1
+base-surveyor|측량사|HYA-UAWM71CGVsQO
+base-superintendent|관리 책임자|qkgCSXcRngZt_2Om
+base-craftsman|숙련공|HAh0HYp90wIKrLrh
+base-choreographer|안무가|oyDlizhnJEG25SwV
+base-biographer|전기 작가|Aqt6slU1NuUYdhmC
+base-archivist|기록 관리사|nx2eCoZOELmyc_iT
+base-vocation|천직|rifumVpFww3s5MFo
+base-referral|추천|I_9jVcFARdqhKL3E
+base-supervision|감독|sqIPY4NxuutAUgJH
+base-certification|자격 인증|-Gv0Dqjervevreqs
+base-machinery|기계류|4QFzd4ZsoPO_90-3
+base-gain|이득|kTpbGH_LmCTuSXhG
+base-commerce|상업|hB2dAs_zXJIssNM0
+base-minimum|최솟값|qtadIawhX3t6nxNt
+base-maximum|최댓값|1cx5_Dnti_S621zS
+base-rearrange|재배치하다|o01DQbopJCfzv2zs
+base-managerial|경영의|j0NV6DVlHbpokihS
+base-subsequent|그다음의|ywjSnDREMugGMIFb
+base-interim|임시의|hU9ZgDN105NkIt0K
+base-unqualified|자격이 없는|aPxKmif6Gpku4swj
+base-ongoing|진행 중인|qTadFow-YXqLKjQX
+base-adequate|충분한|NMLut6WTfm3lebMN
+base-achievable|달성할 수 있는|ORkxH_szHuS5210m
+base-realistic|현실적인|KGCT46fIij4QZOcB
+base-crucial|중대한|BOM3s4yGVevlJNnR
+base-confidentially|비밀리에|_-bOWACv3yWI7ABB
+base-payoff|성과|i2M8Rf5VNYk9LS4n
+base-overwork|과로|aFCU_djQcnPczAkI
+base-networking|인맥 형성|l62iZkAIhAxoVKuY
+base-mentoring|멘토링|97f7gvoNwfeT_-LW
+base-upturn|경기 회복|pLS4qk1EdpFoslqS
+base-renter|세입자|ahcFg301iqiJ4JBp
+base-deduct|공제하다|5wB35LgzmqWxyz1L
+base-secondary|이차적인|Gw8eiDKsPy-sbojA
+base-combination|조합|7C2cibAlLzGAQdIo
+base-preschool|유치원|xiYM3CXfC07XV3gl
+base-measurement|측정|-aA8uXYrZyALSURU
+base-addition|덧셈|ey3HUVF1yVjzeIUP
+base-subtraction|뺄셈|S_G28D9OYxcGNIDH
+base-algebra|대수학|f9hJDUgNcH1EFyLK
+base-calculus|미적분학|3qC2O6jxJ5YdZCzn
+base-ecology|생태학|ZtnLhoVjp7MvlBmv
+base-humanities|인문학|Q3PMXYwbpTlVXeJU
+base-linguist|언어학자|x9X6pJbJxycwSeXW
+base-categorize|분류하다|tpzcVYttNSgJw8HV
+base-overview|개요|mzqvufRdJrwv_pgO
+base-expose|드러내다|gQRDXRNJoxA6Zn6_
+base-distort|왜곡하다|NzRRRDVUvU49bgrm
+base-misleading|오해를 불러일으키는|DLIyunopEF_qNE2N
+base-irrelevant|관련 없는|PmdUyqTVmhRtvGNv
+base-dense|빽빽한|zKVrBwWWob1L58h-
+base-limitation|한계|J1YM1D7xEc5_bRv0
+base-frostbite|동상|lYoIQiKrPXdVO3k3
+base-slush|질척이는 눈|iXPtKL7vdSl7UtC-
+base-evaporation|증발|pMZvdx1btDUnLjPy
+base-wintry|겨울 같은|3sFiwR0bXM6LJxts
+base-volcanic|화산의|hHhzqSDX63NTLFyn
+base-evaporate|증발하다|4b-cys2I-sfyBPPW
+base-ridge|산등성이|8ryflYR6JK8eCyQf
+base-wetland|습지|S_zdDlvOYrjBHMVS
+base-marsh|습지|Q3n71269YFYtxjK2
+base-reservoir|저수지|PL2XhRVusyP-_XK6
+base-timber|목재|d2hXky6-8TPdEJGn
+base-panoramic|탁 트인|QDMi58imI0V6s4zh
+base-dandelion|민들레|M_61hvPXcIc_vElI
+base-sprout|새싹|d-XHjqptZptZQhQm
+base-lumber|제재목|eQSBJ2ywWwy4Qski
+base-plantation|대규모 농장|HncDiUNzBDxUa2zf
+base-plow|쟁기|V2w7w0BdzVq3IrEd
+base-plow|밭을 갈다|lg_QvXZdcahFnA_2
+base-hornet|장수말벌류|h3GmdmqjJ7vPh_iW
+base-moth|나방|gOGa748usrV3eyCR
+base-agricultural|농업의|lRZKzIjWKgxkWrZS
+base-enclosure|울타리를 친 구역|xYqVBHMhZSu4wyBm
+base-prey|먹잇감|em_p3ClaEqfdhthl
+base-camouflage|위장|zaI0Wa8yIsfivLME
+base-ram|숫양|RfhWVzety4P5wpWc
+base-stallion|종마|NEjfgQGOJithyT86
+base-lynx|스라소니|8rzFSf62aFPd88NG
+base-gazelle|가젤|04WOJnv0ILEgtMDV
+base-jaguar|재규어|RXWhE2eu0LUzHvxp
+base-cougar|퓨마|mthVYclcy0J9-V_f
+base-hibernate|겨울잠을 자다|sGwX1y6h_6hP6Lu9
+base-endanger|위험에 빠뜨리다|M-j-M1iG_dc_9SkE
+base-kernel|알맹이|LlfDNgaoiYAMrV7k
+base-whip|채찍|60Jkl6jtD7MZZC0t
+base-unit|부서|hNrArkRh996XcpiN
+base-hamper|방해하다|kev_Kv8xnlNt9W78
+base-infestation|해충이 들끓음|Lk4gf-_-JJSvhe4e
+base-caulk|틈새 충전재|ZoKXM3Cyv7I9Z0F5
+base-parquet|조각 나무 바닥재|QHetkKSux2ej5HXl
+base-roofer|지붕 수리공|pJpdXW4w-BqhbHE8
+base-strip|벗겨 내다|Scmet-sgimIFSpby
+base-pivot|회전축|KjqHlVfot6z5unXt
+base-velocity|속도|USQOlPPVTv8L1jxt
+base-wavelength|파장|pEFwD3QhjqqikJC4
+base-fireproof|내화성의|6ihH0sjuf9B6B-C5
+base-debris|잔해|qNZm0moNHxSBlzb1
+base-reflection|성찰|Xcdyn2Wowuy-8Gyg
+base-relay|전달하다|oCkUdNNeK5UoWoId
+base-improvisation|즉흥 연주|lvAxodEtJ8DE8MgF
+base-adaptation|적응|6EFHs0kdINQbdxDo
+base-castaway|조난자|wzOUF_PSwArvJCUa
+base-dub|별명을 붙이다|ItO5V9Z9wOnWGYlG
+base-medley|혼영|QT3xSCx6SU-bZbQu
+base-tardiness|지각|ZERw21PGw_4b0Mf6
+base-transcript|성적 증명서|1AemwhZ2shRNXCP8
+base-ordinal|순서를 나타내는|gJz96Ta0ktqn1c_c
+base-ellipsis|줄임표|AjtXQi3LYqGwK1jI
+base-metaphor|은유|1GMU1c0a3uFLlFqW
+base-thesaurus|유의어 사전|jOdAEkRbkw46JkHc
+base-narrative|이야기|1m65oHrmTFlp0wQR
+base-baste|육즙을 끼얹다|AD7_O5r8idCBAqfb

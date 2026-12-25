@@ -3,6 +3,8 @@ import worker from '../scripts/beta-worker'
 import {feedbackText} from '../src/beta/feedback'
 import type {Item} from '../src/domain/model'
 import type {Release} from '../src/beta/release'
+import {headerBytes,packTrack,tracksPerFile} from '../src/media/pack'
+import {readFileSync} from 'node:fs'
 
 const release:Release={id:'1'.repeat(64),scope:'intro',app:'0.1.0',content:'2026.1',commit:'2'.repeat(40)}
 const origin='https://check.offline.invalid'
@@ -14,6 +16,42 @@ const data={allowed:true,admin:false,user:crypto.randomUUID(),session:crypto.ran
 afterEach(()=>vi.unstubAllGlobals())
 const pack='/api/pack/'+release.id
 const headers={Authorization:'Bearer fake-session'}
+it('T04 V01 keeps each MP3 in the invited release and stops serving it after revocation',async()=>{
+ const env=workerEnv()
+ const api=vi.fn(async()=>Response.json(data))
+ vi.stubGlobal('fetch',api)
+ const clip=readFileSync('src/media/preview.mp3')
+ const raw=new ArrayBuffer(headerBytes+clip.length)
+ new Uint8Array(raw,headerBytes).set(clip)
+ const view=new DataView(raw)
+ for(let i=0;i<=tracksPerFile;i++)view.setUint32(4*i,i===0?headerBytes:raw.byteLength)
+ env.ASSETS.fetch.mockImplementation(async req=>{
+  expect(new URL(req.url).pathname).toBe('/restricted/'+release.id+'/1.bin')
+  return new Response(raw)
+ })
+ const hit=(path:string,method='GET',auth=true)=>worker.fetch(new Request(origin+path,{method,headers:auth?headers:undefined}),env)
+ const folder='/api/audio/'+release.id+'/'
+ const file=folder+tracksPerFile
+ for(const path of ['/restricted/'+release.id+'/1.bin',folder+'00',folder+'-1',file+'?q=1',folder+'9999999']){
+  expect((await hit(path)).status).toBe(404)
+ }
+ expect((await hit(file,'GET',false)).status).toBe(401)
+ expect(api).not.toHaveBeenCalled()
+ expect((await hit('/api/audio/'+'2'.repeat(64)+'/32')).status).toBe(403)
+ expect(env.ASSETS.fetch).not.toHaveBeenCalled()
+ const audio=await hit(file)
+ expect(audio.headers.get('Content-Type')).toBe('audio/mpeg')
+ expect(audio.headers.get('Cache-Control')).toContain('no-store')
+ expect(Buffer.from(await audio.arrayBuffer()).equals(clip)).toBe(true)
+ expect(await (await hit(file,'HEAD')).text()).toBe('')
+ expect((await hit(folder+(tracksPerFile+1))).status).toBe(404)
+ api.mockImplementationOnce(async()=>Response.json({allowed:false}))
+ expect((await hit(file)).status).toBe(403)
+ expect(env.ASSETS.fetch).toHaveBeenCalledTimes(3)
+ view.setUint32(4,headerBytes-1)
+ expect(packTrack(raw,0)).toBeUndefined()
+ expect(packTrack(raw.slice(0,12),0)).toBeUndefined()
+})
 it('T04 denies every entry point except the explicit public shell before authorization',async()=>{
  const env=workerEnv()
  const api=vi.fn()

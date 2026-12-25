@@ -4,6 +4,7 @@ import {grant,offlineAccess} from './lease'
 import {permissionShape,sameRelease,type Channel,type Permission,type Release} from './release'
 import type {AccessRuntime,DeviceStatus} from './runtime'
 import type {StudyMaterial} from './material'
+import {maxTrackBytes} from '../media/pack'
 
 type View='login'|'checking'|'locked'|'admin'|'open'
 type Gate={view:View,message:string,reauth?:boolean}
@@ -23,6 +24,9 @@ let gate:Gate={view:'checking',message:'이용 권한을 확인하고 있어요.
 let status:DeviceStatus|undefined
 let owner:Identity|undefined
 let active:LocalVersion|undefined
+// During an update the on-screen lesson can have a different catalog
+// from the server. Never send an old position against the new catalog.
+let onlineRelease:Release|null=null
 let opening:Promise<void>|undefined
 let wakeAgain=false
 let exiting=false
@@ -152,9 +156,39 @@ async function download(who:Identity,release:Release,token:string){
  if(response.status===401||response.status===403)throw new Refused()
  if(!response.ok)throw Error('incomplete')
  const bytes=await response.arrayBuffer()
+ current(who)
+ if(!booted)show('checking','받은 학습 자료를 확인하고 있어요.')
  const data=await validateFiles(bytes,release)
  current(who)
  return {data,bytes}
+}
+
+// Use the same channel, release and session as the protected exercise pack.
+// Only a numeric position crosses the network. A changed account, revoked
+// invitation or release switch must not finish a previously requested clip.
+async function audio(who:Identity,release:Release,index:number,signal:AbortSignal){
+ const usable=()=>!signal.aborted&&canTransfer()&&!!active&&sameRelease(release,active.release)&&
+  !!onlineRelease&&sameRelease(release,onlineRelease)
+ if(!Number.isSafeInteger(index)||index<0||index>=1000000||!usable())return
+ const {data}=await client.auth.getSession()
+ const token=data.session?.access_token
+ current(who)
+ if(!token||!usable())return
+ const response=await fetch('/api/audio/'+release.id+'/'+index,{
+  headers:{Authorization:'Bearer '+token},cache:'no-store',redirect:'error',signal
+ })
+ current(who)
+ if(!usable())return
+ if(response.status===401||response.status===403){
+  show('checking','이용 권한을 확인하고 있어요.')
+  void check()
+  return
+ }
+ if(!response.ok||response.headers.get('Content-Type')?.split(';')[0]!=='audio/mpeg'||
+   Number(response.headers.get('Content-Length'))>maxTrackBytes)return
+ const clip=await response.blob()
+ current(who)
+ if(usable()&&clip.size>0&&clip.size<=maxTrackBytes)return clip
 }
 
 async function cacheInfo(){
@@ -225,11 +259,14 @@ async function start(who:Identity,entry:LocalVersion,connected:boolean,admin:boo
  await observe(active,Date.now())
  current(who)
  const wasOnline=status?.connected
+ if(data)show('checking','학습 화면을 열고 있어요.')
  status={connected,ready:prepared,admin,channel,version:entry.release,bytes:entry.bytes,until:result.until,issue,update:updateReady}
  if(data){
   const email=localIdentity()?.email
   if(!email)throw new Refused()
   const runtime:AccessRuntime={account:{id:who.user,email},client,subscribe,check,logout,
+   audio:(index,signal)=>audio(who,entry.release,index,signal),
+   canListen:()=>gate.view==='open'&&!exiting&&!signedOut&&matches(who)&&!!active&&sameRelease(entry.release,active.release)&&!expired(),
    status:()=>status!,administrator:()=>{if(status?.admin){location.hash='manage';location.reload()}}}
   globalThis.daylingAccess=runtime
   globalThis.daylingMaterial=data.material
@@ -278,6 +315,7 @@ async function resolveAccess(){
  }
  const {record,token,start:started}=verified
  const {release,admin}=record
+ onlineRelease=release
  if(!release||location.hash==='#manage'&&admin){
   if(untilTimer!==undefined)window.clearTimeout(untilTimer)
   if(!release){
@@ -302,12 +340,13 @@ async function resolveAccess(){
    try{data=await readVersion(cached)}catch{/* Repair only with a fresh, fully verified copy. */}
   }
   if(!data&&(!cached||!booted||changed)){
-   if(!booted)show('checking','학습 자료를 기기에 저장하고 있어요.')
+   if(!booted)show('checking','학습 자료를 내려받고 있어요.')
    const fetched=await download(who,release,token)
    data=fetched.data
    fresh=fetched.bytes
   }
   current(who)
+  if(fresh&&!booted)show('checking','학습 자료를 기기에 저장하고 있어요.')
   installed=await saveVersion({release,lease,bytes:fresh?.byteLength??cached!.bytes},stage,fresh)
  }catch(error){
   if(error instanceof Refused)throw error

@@ -1,0 +1,268 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@4
+base-negotiate|협상하다|0|1gavid2
+base-key|조|0|1ejvrhp
+base-place|부과하다|0|162nlj3
+base-meet|충족하다|0|mo2zwm
+base-very|바로 그|0|79uhuu
+base-break|부서지다|0|1j77ft1
+base-share|주식|0|1kcq5u5
+base-cuisine|요리 방식|0|1ducyy6
+base-nutrient|영양소|0|1f066qe
+base-allergen|알레르기 유발 물질|0|1k1a4ng
+base-flavoring|향료|0|1ux2h59
+base-garnish|고명|0|x5oluk
+base-condiment|양념|0|vftaf
+base-syrup|시럽|0|1qpx2km
+base-shellfish|조개류|0|1m4zvja
+base-simmer|약한 불로 끓이다|0|ik5gpu
+base-marinate|양념에 재우다|0|12jd1lq
+base-sprinkle|뿌리다|0|819uy9
+base-whisk|거품기로 젓다|0|1732rp
+base-consume|섭취하다|0|56gimv
+base-savory|감칠맛이 나는|0|cb38jn
+base-tender|부드러운|0|19s0ngh
+base-greasy|기름진|0|10hy1yg
+base-edible|먹을 수 있는|0|iwtyls
+base-nutritious|영양가 있는|0|gp4uwx
+base-stale|신선하지 않은|0|1110ldz
+base-purchase|구매하다|0|19wc0mf
+base-option|선택 항목|0|1cc868i
+base-warranty|보증|0|pqsjtt
+base-retailer|소매업자|0|qahdnr
+base-inventory|재고 목록|0|ml164i
+base-promotion|판촉|0|hjyp42
+base-subscription|구독|0|1oqv6sk
+base-packaging|포장재|0|5nkenb
+base-logo|로고|0|1vm7722
+base-supply|공급|0|rus8yx
+base-defect|결함|0|3ztthe
+base-bargain|싸게 산 물건|0|sx1tkb
+base-vendor|판매자|0|6azchp
+base-browse|둘러보다|0|5udchy
+base-redeem|교환하다|0|9lutj1
+base-distribute|배포하다|0|1w1jwz9
+base-withdraw|빼내다|0|132wufu
+base-withdraw|철회하다|0|1mw65s4
+base-cancel|취소하다|0|1pe323j
+base-board|이사회|0|1f7z3qc
+base-domestic|가정의|0|zbsq3n
+base-itinerary|여행 일정|0|1rp44uy
+base-layover|경유 대기 시간|0|1bnp0p7
+base-immigration|출입국 심사|0|r49ith
+base-excursion|짧은 여행|0|3a5quv
+base-expedition|탐험|0|3harfm
+base-voyage|항해|0|1pltugv
+base-navigation|항해|0|zt45rf
+base-pedestrian|보행자|0|66sg0u
+base-detour|우회로|0|vkdaec
+base-shortcut|지름길|0|1ucf6c7
+base-curb|연석|0|1tnt8ko
+base-checkpoint|검문소|0|amwps8
+base-compartment|칸|0|t0fzdl
+base-upgrade|등급 향상|0|1a3qaan
+base-hospitality|환대|0|16oax2c
+base-accompany|동행하다|0|2t7y1h
+base-proceed|계속 나아가다|0|1i0obvp
+base-overlook|간과하다|0|n8hgj4
+base-postpone|미루다|0|xdkqkz
+base-declare|신고하다|0|13bblwj
+base-draw|도출하다|0|1avttdu
+base-act|법률|0|1pxk6m6
+base-voice|태|0|9qyeqg
+base-publish|발표하다|0|axhmdd
+base-illustrate|예를 들어 설명하다|0|fculdy
+base-professional|전문가|0|11sa705
+base-rehearsal|리허설|0|1krymjv
+base-composer|작곡가|0|146yo0x
+base-conductor|지휘자|0|yahupl
+base-chorus|합창|0|duu73a
+base-harmony|조화|0|1hxui7f
+base-genre|장르|0|ku9w8m
+base-critic|평론가|0|18i7h51
+base-autobiography|자서전|0|114xcna
+base-narrator|서술자|0|7wukl2
+base-cast|출연진|0|gxxryd
+base-cast|배역을 맡기다|0|90e1qd
+base-cast|던지다|0|4tl14h
+base-inspire|영감을 주다|0|p0826t
+base-portray|묘사하다|0|1alti60
+base-depict|그리다|0|10o4lmr
+base-imitate|모방하다|0|ry3s82
+base-dramatic|극적인|0|xpj7nu
+base-competitive|경쟁적인|0|j3vt68
+base-competitive|경쟁력이 있는|0|1bv3ie3
+base-entertaining|재미있는|0|my5w9i
+base-sentence|형을 선고하다|0|144xt45
+base-ruler|통치자|0|1fzubfk
+base-course|항로|0|mw9cjk
+base-term|임기|0|57pwxo
+base-principal|주된|0|1mn6cjf
+base-rank|계급|0|9s1u0n
+base-object|반대하다|0|1wq8a5j
+base-tense|긴장한|0|1lr4v3v
+base-manage|운영하다|0|19074z0
+base-critical|위독한|0|1f9h5wf
+base-analysis|분석|0|191lfpp
+base-hypothesis|가설|0|e7fdzb
+base-observation|관찰|0|1qkodxz
+base-outcome|결과|0|cw6xvs
+base-instructor|강사|0|7m1lta
+base-enrollment|등록|0|1cq2ckf
+base-survey|설문 조사하다|0|4cgv79
+base-exception|예외|0|1clg29h
+base-principle|원칙|0|cyfwv8
+base-psychology|심리학|0|ej5nqf
+base-linguistics|언어학|0|cjz69
+base-dimension|차원|0|15fnyhq
+base-proportion|비율|0|1pxekmh
+base-ratio|비율|0|bqrtj1
+base-specify|명시하다|0|1uy0law
+base-revise|수정하다|0|1o1rjid
+base-justify|정당화하다|0|1t13kzw
+base-submit|제출하다|0|pc7x8b
+base-valid|타당한|0|xvfuem
+base-particular|특정한|0|xhf0er
+base-expertise|전문성|0|kjq2d1
+base-issue|호|0|1169s4l
+base-issue|발급하다|0|avyhat
+base-process|처리 과정|0|10h387d
+base-fund|자금을 대다|0|1tvq4tl
+base-finance|자금을 조달하다|0|984dv3
+base-retirement|은퇴|0|oif3pi
+base-efficiency|효율|0|195bnbj
+base-procedure|절차|0|1s91yap
+base-response|응답|0|ynuyfq
+base-attachment|첨부 파일|0|1iq8ybd
+base-attachment|애착|0|1jlxkmc
+base-instruction|지시|0|cfj8wl
+base-commitment|약속|0|dgncl1
+base-target|목표|0|sc6sn4
+base-turnover|매출액|0|bgcidm
+base-asset|자산|0|12mvlcp
+base-liability|부채|0|12zzybd
+base-property|재산|0|4xkrl3
+base-compensation|보상|0|1w92azg
+base-pension|연금|0|1gd7osb
+base-decline|감소|0|1ouv00g
+base-export|수출|0|ewcujg
+base-import|수입|0|1ipcp85
+base-enterprise|기업|0|gz1t3
+base-executive|경영진|0|1hzu2bt
+base-shareholder|주주|0|aen4e5
+base-investor|투자자|0|1hssl05
+base-entrepreneur|기업가|0|cuborl
+base-sector|부문|0|12emxdd
+base-retail|소매|0|1dwp0dd
+base-campaign|운동을 벌이다|0|gf0xnn
+base-recruit|모집하다|0|1brtm41
+base-supervise|감독하다|0|1vdbskb
+base-assign|배정하다|0|d8v6c0
+base-attach|첨부하다|0|186ajfs
+base-consult|상담하다|0|1rql19r
+base-generate|발생시키다|0|18azste
+base-generate|생성하다|0|1qkkpu4
+base-establish|설립하다|0|7ixe13
+base-launch|출시하다|0|1r7xv4e
+base-launch|발사하다|0|vf5pq4
+base-compensate|보상하다|0|1jeg7v5
+base-adapt|적응하다|0|13iw7d7
+base-conduct|수행하다|0|1qhd9n3
+base-conduct|행동|0|9gq7w9
+base-flexible|유연한|0|111aj3v
+base-capable|유능한|0|bq1ebx
+base-previous|이전의|0|phbjug
+base-code|규정|0|1d16sfw
+base-function|기능하다|0|d50cos
+base-access|접근하다|0|1ef0opy
+base-interface|인터페이스|0|1lufcmi
+base-interaction|상호작용|0|1762uhv
+base-innovation|혁신|0|gjujqn
+base-automation|자동화|0|cwwmqg
+base-capacity|용량|0|1d10ffe
+base-component|구성 요소|0|1421o96
+base-structure|구조|0|11hl00q
+base-algorithm|알고리즘|0|15gwl5p
+base-content|콘텐츠|0|s6xelq
+base-resolution|해상도|0|1m7tv
+base-bandwidth|대역폭|0|ktfz1v
+base-sensor|감지기|0|5xgxyn
+base-framework|체계|0|qrno09
+base-modify|수정하다|0|j6emx6
+base-detect|감지하다|0|1codznm
+base-convert|변환하다|0|881h9e
+base-transmit|전송하다|0|1otd6b1
+base-communicate|소통하다|0|1yluhcf
+base-electrical|전기와 관련된|0|uv7uw9
+base-mechanical|기계의|0|vwwri6
+base-stable|안정적인|0|10zpsbr
+base-hearing|공청회|0|jk879m
+base-ache|쑤시다|0|cin7u3
+base-awake|잠에서 깨다|0|1yt3tiq
+base-vein|정맥|0|gh04l9
+base-artery|동맥|0|1bbu40x
+base-circulation|순환|0|np2hgu
+base-digestion|소화|0|1g807jn
+base-strain|긴장|0|1m74d0d
+base-disability|장애|0|88p1us
+base-addiction|중독|0|mvy6jp
+base-condition|건강 상태|0|1rek2ve
+base-therapy|치료|0|1do98rc
+base-pharmacist|약사|0|1plyapv
+base-ward|병동|0|skql5u
+base-dose|복용량|0|nvprpg
+base-cure|치료법|0|j437ia
+base-cure|치료하다|0|1rrpnam
+base-prevention|예방|0|ij8wrg
+base-medication|약물|0|1owbwfb
+base-germ|세균|0|qo9lb2
+base-epidemic|유행병|0|1mf7qqm
+base-fracture|골절|0|1u83zpo
+base-sprain|삠|0|1f3oc3q
+base-rash|발진|0|80p6k2
+base-swelling|부기|0|1nhnldh
+base-nausea|메스꺼움|0|1dnh7uc
+base-hygiene|위생|0|svqhu1
+base-inhale|들이마시다|0|1flbacl
+base-exhale|내쉬다|0|11qz4x4
+base-release|방출하다|0|1gqxh8f
+base-acute|예각의|0|8ektai
+base-severe|심한|0|13qbcip
+base-minor|경미한|0|1idvq3t
+base-infectious|전염성의|0|1t7vadw
+base-genetic|유전적인|0|ge8jb2
+base-toxic|유독한|0|vnlled
+base-desire|원하다|0|6b3k0f
+base-anxious|초조한|0|z0gwuf
+base-innocent|순수한|0|lauf4z
+base-tension|긴장|0|2fgsjb
+base-panic|공황|0|1yzup4s
+base-horror|공포|0|1rkro4x
+base-rage|격분|0|1ydi2oi
+base-disgust|혐오감|0|g2k8gq
+base-embarrassment|당혹감|0|iovs4g
+base-envy|부러움|0|im55jb
+base-affection|애정|0|1vjh5oh
+base-admiration|존경|0|1voszuc
+base-empathy|공감|0|y42f20
+base-compassion|연민|0|xv10c8
+base-conflict|상충하다|0|1jgs6fn
+base-insult|모욕|0|i63h74
+base-bother|귀찮게 하다|0|quo5hw
+base-offend|기분을 상하게 하다|0|o9g3yr
+base-judge|재판하다|0|1goocmu
+base-resist|저항하다|0|7guzz0
+base-regard|여기다|0|xsy9i7
+base-tolerate|참다|0|1hic2pe
+base-cope|대처하다|0|8jqz62
+base-endure|견디다|0|1sdjixz
+base-convince|확신시키다|0|hnee7m
+base-reassure|안심시키다|0|1vb28t6
+base-appeal|마음을 끌다|0|u5gljc
+base-appeal|호소하다|0|14d3qvk
+base-appeal|항소하다|0|e1ep5g
+base-burst|터지다|0|m7karn
+base-weep|울다|0|1bmse0a
+base-whisper|속삭이다|0|1d025ps
+base-desperate|절박한|0|nbdv30
+base-miserable|비참한|0|8jzym

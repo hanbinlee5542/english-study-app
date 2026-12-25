@@ -1,0 +1,62 @@
+base-parameter|매개변수|mLL3K743RNnhRrVu
+base-implication|함의|vLhEAhN4kXiEBf8W
+base-competence|역량|SoJIpYVSq3t_nmXm
+base-executive|행정의|h9rrY24hjXM4E2lx
+base-distribution|유통|mOrEBbGEaq63jEKR
+base-obligation|의무|UpedJUQK0dGteVdU
+base-milestone|주요 단계|FvkpxU3gQeWcbV7D
+base-benchmark|기준점|N4tgPnu4XLjP47U8
+base-delegate|대표|l8a9_7SLd7nQPaEW
+base-comply|따르다|2NT1ntnktcBmphci
+base-terminate|종료하다|oBspLcVayxmQSUgX
+base-proactive|주도적인|7yJokVdLtZYfvQ6g
+base-retrieve|불러오다|bb5lEhXIJ94RMyJh
+base-execute|실행하다|AAcR97vwRHJbQviK
+base-eliminate|제거하다|vykPtbokQm1-lCQC
+base-disrupt|중단시키다|Xwl8Yed3Ky-BhtMO
+base-anesthesia|마취|KSs_vDVgJsilI10h
+base-partition|분할 영역|NEI8n0pOoERZLuGD
+base-encoding|인코딩|zCYc8ni6_63Vf13s
+base-decoding|디코딩|BRkNSgxTZYngRVOu
+base-workaround|임시 해결책|CIp3dPYACBHRW0aq
+base-augment|늘리다|3cFOqxNiuF7ZXWdX
+base-parse|구문을 분석하다|s6jENTpPFn4_NONq
+base-operational|운영상의|A0W35BPRx-6OIDYb
+base-unprecedented|전례 없는|6jBJH5VBvu3F--g3
+base-sanction|승인|4PwFb2pUNxE0CcVG
+base-sanction|제재하다|gDNz8XRn5T9sNFCi
+base-sentimental|감상적인|QgXc1eFX5OmNb39Z
+base-self-confident|자신감 있는|bZt1Ozny4HFm4trb
+base-regretful|후회하는|DwOlM-vmDrBF-hPP
+base-wary|조심하는|vmbNQCgiA_BFj4fO
+base-provoke|자극하다|TK3T0MahH8mnr7WB
+base-vivid|생생한|v284gBUgSZRAfy6g
+base-jurisdiction|관할권|ubZrfNuR4d4eXUOp
+base-executor|유언 집행인|uMHgkUQne0BtJZa7
+base-acquit|무죄를 선고하다|hiZSBoW7l9PfjXWL
+base-procedural|절차상의|hqF3wWepuSNhfVG6
+base-cohesion|결속력|nDxmtTQN4tRzU_Ek
+base-discriminate|차별하다|DyATc-rE1z0gkq2u
+base-parliamentary|의회의|A7HdN7fySLAxwOf-
+base-ethics|윤리|SFEUB48XJRcJNCy8
+base-intimidation|협박|Z7jaUWBLnrvpd3fa
+base-explicitly|명시적으로|4zYfPIto5FJ4V__G
+base-attest|증언하다|PsrfkEGsNxVtBZIq
+base-aspiration|포부|6lezCHNQjQ5Qgwf2
+base-restructure|구조를 개편하다|FHiykw3wIUm62Krk
+base-unforeseen|예상하지 못한|gAOcLxrp2Ee_IOHo
+base-degrade|저하되다|V1Cjv3djsV-N_5F-
+base-barometer|기압계|bIaxUFJDm342jKWH
+base-blustery|바람이 거세게 부는|AoR7Xel18TE9ej8j
+base-torrential|억수같이 쏟아지는|yBpvOY85ksKe_w1C
+base-tundra|툰드라|2GmzxEainVK0mLQn
+base-peat|이탄|y0h0C0AskioAtHqa
+base-pollination|수분|ZO2lqwOm-07ig5t1
+base-pollinator|꽃가루 매개자|DQkP9znStzqBUzgH
+base-reforestation|재조림|TRKk8I9W0BGhvSWu
+base-haystack|건초 더미|2XcekR1toWiQyq7S
+base-microbe|미생물|wsoAJojeY-HbLbDQ
+base-invasive|침입성의|wbEubQb5xQY4rdcz
+base-muzzle|동물의 주둥이|CVECDh3fGts1YvIT
+base-gibbon|긴팔원숭이|qUcOaf3EUTH6Txul
+base-feline|고양이의|BAaUnzzmNDYyEhf6

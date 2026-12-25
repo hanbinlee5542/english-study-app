@@ -4,7 +4,7 @@ import {editionOf} from './editions'
 import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } from './model'
 import { type Progress, type Track } from './progress'
 import {diverseFresh} from './selection'
-import {betaBuild,gradeLimit} from '../beta/edition'
+import {gradeLimit} from '../beta/edition'
 import {pickOptions,chooseForTest,spellingCue,dictationCue} from './catalog'
 import {forTopic,inSense,matchingSenses,nextSense,senseSnapshot,type SenseScope} from './senses'
 import {recordedSense} from './legacySenses'
@@ -42,6 +42,11 @@ export function filterItems(items:Item[],config:Config){
  }
  return pool
 }
+function prompt(item:Item,type:Task,retry:number){
+ const personal=item.id.startsWith('user-')?{en:item.en,ko:item.ko}:undefined
+ const edition=editionOf(item)
+ return {id:uid(),item:item.id,...(edition?{edition}:{}),...(personal?{personal}:{}),...senseSnapshot(item),type,retry}
+}
 export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:number,gapLength?:number,access?:Access):Question{
  if(!canStudy(item,access))throw Error('지금은 이 표현으로 새 문제를 만들 수 없어요.')
  const parts=asWords(item.en)
@@ -51,9 +56,7 @@ export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:nu
  const choices=['choice','listen'].includes(type)?pickOptions(item,access==='verified'?verifiedBank(bank,item.grade):bank,type==='listen'):[]
  if(['choice','listen'].includes(type)&&choices.length!==4)throw new Error('보기 네 개를 만들 수 없어요. 다른 유형을 골라 주세요.')
  const cue=type==='spelling'?spellingCue(item,bank):type==='dictate'?dictationCue(item,bank):undefined
- const personal=item.id.startsWith('user-')?{en:item.en,ko:item.ko}:undefined
- const edition=editionOf(item)
- return {id:uid(),item:item.id,...(edition?{edition}:{}),...(personal?{personal}:{}),...(cue?{cue}:{}),...senseSnapshot(item),type,retry,choices,words,...blank}
+ return {...prompt(item,type,retry),...(cue?{cue}:{}),choices,words,...blank}
 }
 export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}
 type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean,scope?:SenseScope,prior?:Question[]}
@@ -164,10 +167,24 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
  return {rows,fresh:nf,reviews:nr,scheduled:Math.min(nr,due.length),replaced,adjusted:nr!==expected||rows.length!==target}
 }
 export const suggested=(level:number):Task[]=>level===1?['choice','spelling','choice','meaning']:level===2?['choice','order','blank','spelling']:['choice','blank','order','write']
-export function testQuestion(bank:Item[],grade:number,used:string[]){
- const selected=chooseForTest(bank,Math.min(gradeLimit,grade),new Set(used))
+export function testQuestion(bank:Item[],grade:number,used:string[]):Question{
+ const selected=chooseForTest(bank,Math.min(gradeLimit,grade),new Set(used),gradeLimit)
  if(!selected)throw new Error('진단에 쓸 단어가 부족해요.')
- return question(selected,'choice',bank,0,undefined,undefined,betaBuild?'verified':undefined)
+ let choices=pickOptions(selected,verifiedBank(bank,selected.grade))
+ // The small offline starter has only three primary words for some grades.
+ // In the adaptive test only, keep the target and widen distractors to the
+ // nearest available verified grades. Never cross the edition's ceiling.
+ if(!choices.length){
+  const options=verifiedBank(bank,selected.grade).filter(i=>i.level===1)
+  for(let distance=1;distance<=gradeLimit&&!choices.length;distance++){
+   for(const other of [selected.grade-distance,selected.grade+distance]){
+    if(other>=0&&other<=gradeLimit)options.push(...verifiedBank(bank,other).filter(i=>i.level===1))
+   }
+   choices=pickOptions(selected,options)
+  }
+ }
+ if(choices.length!==4)throw Error('진단에 쓸 보기가 부족해요. 학습 자료를 다시 받아 주세요.')
+ return {...prompt(selected,'choice',0),choices,words:[],gap:0}
 }
 export const recommendedTypes=(level:number)=>[...new Set(suggested(level))]
 

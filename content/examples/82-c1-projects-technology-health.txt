@@ -1,0 +1,116 @@
+workforce|The region has a skilled workforce.|이 지역에는 숙련된 노동력이 있어요.
+personnel|She handles personnel matters.|그녀는 인사 업무를 맡아요.
+hierarchy|The diagram shows the company hierarchy.|도표에 회사의 계층 구조가 나와 있어요.
+coordination|Close coordination between teams is essential.|팀 간의 긴밀한 업무 조정이 필수예요.
+delegation|The delegation arrived from Canada yesterday.|대표단은 어제 캐나다에서 도착했어요.
+logistics procurement|He manages procurement and logistics.|그는 조달과 물류를 관리해요.
+consistency|The editor checked the text for consistency.|편집자가 글에 일관성이 있는지 확인했어요.
+accountability|Residents demanded greater accountability from the mayor.|주민들은 시장에게 더 큰 책임을 요구했어요.|자신의 결정이나 행동을 설명하고 결과에 책임을 지는 것을 말해요.
+milestone|Opening our first store was a major milestone.|첫 매장을 연 건 중요한 이정표였어요.
+benchmark|We use last year's sales as a benchmark.|우리는 지난해 매출을 기준점으로 삼아요.
+contingency|We cannot prepare for every contingency.|일어날 수 있는 모든 상황에 대비할 수는 없어요.
+feasibility|The team assessed the feasibility of the project.|팀에서 사업의 실현 가능성을 평가했어요.
+authorize|Who can authorize this payment?|이 대금 지급을 누가 승인할 수 있나요?
+coordinate|We coordinate deliveries with local stores.|우리는 지역 매장들과 배송 일정을 조율해요.
+anticipate|We anticipate a rise in demand.|수요가 늘어날 것으로 예상해요.
+undertake|He agreed to undertake the task.|그가 그 일을 맡기로 했어요.
+comply|All visitors must comply with the rules.|모든 방문객은 규칙을 따라야 해요.
+notify|Please notify us of any changes.|변경 사항이 있으면 알려 주세요.
+consolidate|We plan to consolidate the two teams.|두 팀을 통합할 계획이에요.
+maximize minimize|We aim to maximize profit and minimize waste.|수익을 극대화하고 낭비를 최소화하는 게 목표예요.
+optimize|We changed the layout to optimize the use of space.|공간 활용을 최적화하기 위해 배치를 바꿨어요.
+boost|The campaign helped boost sales.|이 캠페인이 판매 촉진에 도움이 됐어요.
+oversee|She will oversee the construction work.|그녀가 공사를 감독할 거예요.
+streamline|We need to streamline the hiring process.|채용 절차를 간소화해야 해요.
+terminate|Either side may terminate the contract.|어느 쪽이든 계약을 종료할 수 있어요.
+compromise|Both sides were willing to compromise.|양측 모두 타협할 뜻이 있었어요.
+mandatory|Is the training mandatory for new staff?|신입 직원은 교육을 의무적으로 받아야 하나요?
+feasible|Is the plan financially feasible?|그 계획은 재정적으로 실현 가능한가요?
+profitable consecutive|The business has been profitable for six consecutive years.|그 사업은 6년 연속 수익을 내고 있어요.
+pending|My application is still pending.|제 신청은 아직 처리되지 않았어요.
+eligible|Who is eligible for a refund?|누가 환불을 받을 자격이 있나요?
+proactive|She took a proactive approach to training.|그녀는 교육에 주도적으로 임했어요.
+mutual|Trust requires mutual respect.|신뢰를 쌓으려면 서로 존중해야 해요.
+prospective|The agent showed the house to prospective buyers.|중개인이 예비 구매자들에게 집을 보여 줬어요.
+prototype|We built a prototype of the device.|우리는 그 기기의 시제품을 만들었어요.
+compatibility|Check compatibility with your phone before buying.|구매하기 전에 휴대폰과 호환되는지 확인하세요.
+integration|The integration of the two systems took a month.|두 시스템을 통합하는 데 한 달이 걸렸어요.
+optimization|Image optimization reduced the page size.|이미지 최적화로 페이지 용량이 줄었어요.
+specification:specifications|Read the technical specifications before ordering.|주문 전에 기술 명세를 읽어 보세요.
+repository|The source code is in a public repository.|소스 코드는 공개 저장소에 있어요.
+dependency|The update removed an unnecessary dependency.|업데이트로 불필요한 의존성 하나를 없앴어요.
+documentation|Clear documentation helps new developers.|명확한 문서화는 새로 합류한 개발자들에게 도움이 돼요.
+concurrency|The course covers concurrency in software.|강의에서 소프트웨어의 동시성을 다뤄요.|여러 작업이 같은 기간에 진행될 수 있다는 뜻이에요.
+latency|We measured the network latency.|네트워크 지연 시간을 측정했어요.
+authentication|Access requires authentication.|접근하려면 인증이 필요해요.
+encryption|The app uses encryption to protect messages.|이 앱은 암호화로 메시지를 보호해요.
+synchronization|File synchronization is complete.|파일 동기화가 완료됐어요.
+mechanism|Can you explain the mechanism behind this effect?|이 효과가 나타나는 원리를 설명해 주시겠어요?
+precision|The instrument measures distance with great precision.|이 기기는 거리를 매우 정밀하게 측정해요.
+scalability|The team tested the system's scalability.|팀에서 시스템의 확장성을 시험했어요.
+synchronize|You can synchronize your calendars.|캘린더를 동기화할 수 있어요.
+retrieve|The app could not retrieve my saved notes.|앱에서 저장해 둔 메모를 불러오지 못했어요.
+deploy|We will deploy the update tonight.|오늘 밤에 업데이트를 배포할 거예요.
+incorporate|We plan to incorporate your suggestions into the design.|여러분의 제안을 디자인에 반영할 계획이에요.
+execute|The computer can execute several tasks at once.|컴퓨터는 여러 작업을 한꺼번에 실행할 수 있어요.
+simulate|We simulate traffic to test the new road layout.|새 도로 배치를 시험하려고 차량 흐름을 모의실험해요.
+eliminate|This step helps eliminate errors.|이 단계는 오류를 없애는 데 도움이 돼요.
+disrupt|Heavy snow could disrupt train services.|폭설로 열차 운행이 중단될 수 있어요.
+compress|Compress the files before sending them.|파일을 보내기 전에 압축하세요.
+render|How long does it take to render the scene?|그 장면을 화면에 그리는 데 얼마나 걸리나요?
+intuitive|The controls are simple and intuitive.|조작법이 간단하고 직관적이에요.
+sophisticated|The museum uses a sophisticated lighting system.|박물관은 정교한 조명 시스템을 사용해요.
+autonomous|An autonomous robot delivers the meals.|자율 주행 로봇이 식사를 배달해요.
+simultaneous|The app supports simultaneous calls.|이 앱에서는 여러 통화를 동시에 할 수 있어요.
+seamless|The transition between scenes was seamless.|장면 전환이 매끄러웠어요.
+robust|We need a robust design for outdoor use.|야외에서 쓰려면 견고한 설계가 필요해요.
+anatomy|She teaches human anatomy.|그녀는 인체 해부학을 가르쳐요.
+abdomen|He pointed to his lower abdomen.|그는 아랫배를 가리켰어요.
+pelvis|The diagram shows the bones of the pelvis.|그림은 골반을 이루는 뼈들을 보여 줘요.
+cartilage|The doctor examined the cartilage in my knee.|의사가 제 무릎 연골을 살펴봤어요.
+ligament|She tore a ligament in her ankle.|그녀는 발목 인대가 찢어졌어요.
+tendon|He injured a tendon in his wrist.|그는 손목 힘줄을 다쳤어요.
+marrow|She signed up to donate bone marrow.|그녀는 골수 기증을 신청했어요.
+metabolism|The lecture focused on metabolism.|강의에서는 신진대사를 중점적으로 다뤘어요.
+hormone:hormones|The report lists several hormones.|보고서에 여러 호르몬이 나열돼 있어요.
+genetics|I took a course in genetics.|저는 유전학 강의를 들었어요.
+gene|The textbook explains what a gene is.|교과서에 유전자가 무엇인지 설명되어 있어요.
+antibody:antibodies|The article explains what antibodies do.|기사에 항체가 하는 일이 설명되어 있어요.
+immunity|The students asked questions about immunity.|학생들이 면역에 관해 질문했어요.
+inflammation|The scan showed signs of inflammation.|검사 영상에서 염증의 징후가 보였어요.
+trauma|The hospital treats patients with severe trauma.|그 병원에서는 중증 외상 환자를 치료해요.
+complication:complications|The surgeon explained the possible complications.|외과 의사가 생길 수 있는 합병증을 설명했어요.
+deficiency|The test revealed an iron deficiency.|검사 결과 철분 결핍이 드러났어요.
+insomnia|I spoke to my doctor about insomnia.|의사에게 불면증을 상담했어요.
+dehydration|The nurse checked for signs of dehydration.|간호사는 탈수 징후가 있는지 확인했어요.
+malnutrition|The report focuses on childhood malnutrition.|이 보고서는 아동 영양실조를 중점적으로 다뤄요.
+tumor|The surgeon removed the tumor.|외과 의사가 종양을 제거했어요.
+dementia caregiver:caregivers|The center supports caregivers of people with dementia.|센터에서는 치매 환자의 간병인을 지원해요.
+arthritis|My grandfather has arthritis in both hands.|할아버지는 양손에 관절염이 있으세요.
+vaccination|Please bring your vaccination record.|예방 접종 기록을 가져오세요.
+screening|The clinic offers free health screening.|그 의원은 무료 건강 검진을 제공해요.
+transplant|He is waiting for a kidney transplant.|그는 신장 이식을 기다리고 있어요.
+rehabilitation|Her rehabilitation took six months.|그녀는 재활에 여섯 달이 걸렸어요.
+anesthesia|The operation took place under general anesthesia.|수술은 전신 마취 상태에서 진행됐어요.
+sanitation|The city invested in public sanitation.|시는 공중위생 개선에 투자했어요.
+outbreak|The school reported an outbreak of flu.|학교에서 독감이 집단으로 발생했다고 보고했어요.
+quarantine|The animals spent a week in quarantine.|그 동물들은 일주일 동안 격리되었어요.
+mortality|The chart shows changes in infant mortality.|이 도표는 영아 사망률의 변화를 보여 줘요.
+longevity|The region is known for the longevity of its residents.|그 지역은 주민들이 장수하는 것으로 유명해요.
+vitality|Her dancing was full of vitality.|그녀의 춤에는 활력이 넘쳤어요.
+well-being|The school cares about each child's well-being.|학교는 아이 한 명 한 명의 안녕을 중요하게 생각해요.
+midwife|The midwife answered our questions.|조산사가 우리 질문에 답해 줬어요.
+paramedic|A paramedic arrived within minutes.|몇 분 만에 응급 구조사가 도착했어요.
+pediatrician|We made an appointment with a pediatrician.|소아과 의사에게 진료를 예약했어요.
+administer|The nurse will administer the medication.|간호사가 약을 투여할 거예요.
+vaccinate|The vet will vaccinate our dog tomorrow.|내일 수의사가 우리 개에게 예방 접종을 해 줄 거예요.
+undergo|She had to undergo several tests.|그녀는 여러 검사를 받아야 했어요.
+rehabilitate|The center helps rehabilitate injured athletes.|그 센터는 다친 선수들의 재활을 도와요.
+alleviate|They introduced measures to alleviate poverty.|그들은 빈곤을 완화하기 위한 대책을 도입했어요.
+impair|A scratched lens can impair visibility.|렌즈에 흠집이 나면 시야가 흐려질 수 있어요.
+deteriorate|Weather conditions began to deteriorate.|기상 상황이 나빠지기 시작했어요.
+contaminate:contaminating|The factory was fined for contaminating the river.|그 공장은 강을 오염시켜 벌금을 물었어요.
+stimulate|The questions are designed to stimulate discussion.|토론을 활발하게 하려고 만든 질문들이에요.
+clinical|She has ten years of clinical experience.|그녀는 임상 경험이 10년이에요.
+cardiovascular|The talk focused on cardiovascular health.|강연에서는 심혈관 건강을 중점적으로 다뤘어요.
+respiratory|The diagram shows the respiratory system.|그림에 호흡기 계통이 나와 있어요.

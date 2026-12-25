@@ -463,14 +463,12 @@ it('C02, F04, C06 verifies bilingual examples against the learner dictionary and
   if(entries.every(s=>s.example&&s.exampleKo))spellings++
   else missingByGrade[word.grade]++
   for(const sense of entries){
-   if(sense.grade<=3&&(!sense.example?.trim()||!sense.exampleKo?.trim()))throw Error('Missing beginner example '+word.en+' / '+sense.ko)
-   if(!sense.example&&!sense.exampleKo)continue
-   if(!sense.example||!sense.exampleKo)throw Error('Incomplete bilingual example '+word.en)
+   if(!sense.example?.trim()||!sense.exampleKo?.trim())throw Error('Missing bilingual example '+word.en+' / '+sense.ko)
    pairs.add(sense.example.toLowerCase().trim()+'\t'+sense.exampleKo.trim())
   }
  }
  expect(report).toEqual({spellings,pairs:pairs.size,missingByGrade})
- expect(missingByGrade.slice(0,4)).toEqual([0,0,0,0])
+ expect(missingByGrade).toEqual([0,0,0,0,0,0,0])
  expect(findWord('toilet')?.related).toContain("Where's the restroom?")
  expect(inSense(findWord('toilet')!,'변기').related).toBeFalsy()
  for(const file of readdirSync('content/examples').filter(f=>f.endsWith('.txt'))){
@@ -528,7 +526,7 @@ it('F04, C06 reads word and phrase examples independently and never links back t
   writeFileSync('.local/examples.json',JSON.stringify({stats,entries:Object.fromEntries(report),missing:Object.fromEntries(missing)}))
  }
  expect([...missing].map(([word,lines])=>[word,lines[0]])).toEqual([])
-})
+},30000)
 it('F03 allows a spelling example without giving away the word or an inflected form',()=>{
  const child=findWord('child')!
  expect(hintsFor(child,question(child,'spelling',baseItems)).example).toBe('Three _____ are playing outside.')
@@ -792,7 +790,9 @@ it('F04 checks each reviewed verb in every exercise built from the same frame',(
  expect([...patternRules.keys()].filter(key=>!seen.has(key))).toEqual([])
  expect(errors.slice(0,12)).toEqual([])
  expect(count).toBeGreaterThanOrEqual(3000)
-})
+},30000)
+// Both F04 sweeps walk the full lesson set, including retained editions.
+// Keep their budget separate from the default timeout for one lookup.
 it('F04 selects the reviewed meaning only in its own lesson phrase',()=>{
  const seen=new Set<string>(),errors=new Set<string>()
  let count=0
@@ -827,7 +827,7 @@ it('F04 selects the reviewed meaning only in its own lesson phrase',()=>{
  expect(reading(fan)).toEqual(['선풍기'])
  expect(reading({...fan,en:'This fan is here.',id:'user-example'})).toEqual(['?'])
  expect(reading({...fan,en:'This fan is for that fan.'})).toEqual(['?'])
-})
+},30000)
 it('F04 links auxiliary constructions to the grammar of this sentence and keeps the main verb',()=>{
  const inspect=(en:string)=>wordLinks({id:'user-example',en,ko:'',level:4,grade:1,topic:'일상'})
  for(const [line,token,grammar,verb] of [
@@ -914,14 +914,19 @@ it('F04 distinguishes actions, destinations, takeout and past habits without hid
   expect(links.some(l=>!l.grammar&&l.item.en===verb),line).toBe(true)
   expect(links.some(l=>l.item.en==='to'&&!l.grammar),line).toBe(false)
  }
- for(const line of ['I bike to work.','I go to school.','We drove to the airport.','Access to fresh food matters.','I listen to music.','We read it from start to finish.']){
+ for(const line of ['I bike to work.','I go to school.','We drove to the airport.','Access to affordable housing matters.','I listen to music.','We read it from start to finish.']){
   const links=inspect(line)
   expect(links.some(l=>!l.grammar&&l.item.en==='to'),line).toBe(true)
   expect(links.some(l=>l.grammar==='부정사'),line).toBe(false)
  }
  // The fixed reading of “Access to” covers the preposition. Keep checking
  // that “clean” after it is an adjective and no infinitive appears.
- expect(grammar('Access to clean water matters.')).toEqual([])
+ for(const topic of ['clean water','fresh food','sports facilities','public transportation','language services']){
+  const line='Access to '+topic+' matters.'
+  expect(grammar(line),line).toEqual([])
+  expect(notation(line),line).toContainEqual({short:'Access to',long:'~을 이용할 수 있는 여건'})
+  expect(inspect(line).some(l=>l.item.en==='to'),line).toBe(false)
+ }
  expect(inspect('Access to clean water matters.').find(l=>l.token==='clean')?.item.pos).toBe('형용사')
  expect(grammar('Are we allowed to park here?')).toEqual([['Are we allowed','수동태'],['to park','부정사']])
  expect(grammar('I used to drive.')).toEqual([['used to drive','예전의 습관과 상태']])
@@ -1422,7 +1427,7 @@ it('F04, C02 links conjugated actions to an approved phrase and dictionary sense
  }
  expect([...new Set(issues)].slice(0,16)).toEqual([])
  expect(links).toBeGreaterThanOrEqual(11000)
-})
+},60000)
 it('F04, P01 links every mood and weather slot to the adjective or complete expression',()=>{
  const slots=new Map<string,string>()
  for(const name of ['08-feelings','09-weather']){
@@ -1526,8 +1531,16 @@ it('F04 leaves uncertain word links open instead of inventing a translation',()=
   writeFileSync('.local/open-choices.json',JSON.stringify(Object.fromEntries(audit)))
  }
  expect([...missing.keys()]).toEqual([])
-},30000)
+},60000)
 it('F04, P01 uses the contextual sense in each family of recurring exercises',()=>{
+ const payments=baseItems.filter(i=>i.pattern==='shop-card')
+ expect(payments).toHaveLength(90)
+ for(const item of payments){
+  expect(notation(item.en)).toContainEqual({short:'original form of payment',long:'원래 결제 수단'})
+  expect(wordLinks(item).some(l=>l.item.en==='original')).toBe(false)
+ }
+ const receipt=wordLinks({...payments[0],id:'user-receipt',pattern:undefined,en:'Do you still have the original receipt?'})
+ expect(receipt.find(l=>l.item.en==='original')).toMatchObject({ambiguous:false,item:{ko:'원래의'}})
  for(const [select,lemma,gloss,min] of [
   [(i:Item)=>i.pattern==='way-pass','pass','지나가다',77],
   [(i:Item)=>i.pattern==='day-doc','pass','고개',30],
@@ -1561,7 +1574,6 @@ it('F04, P01 uses the contextual sense in each family of recurring exercises',()
   [(i:Item)=>i.pattern==='mood-acting','expression','표정',60],
   [(i:Item)=>i.pattern==='debate-evidence','argument','주장',81],
   [(i:Item)=>i.pattern==='shop-online-stock','clerk','점원',90],
-  [(i:Item)=>i.pattern==='shop-card','original','원래의',90],
   [(i:Item)=>i.pattern==='shop-error','tag','꼬리표',90],
   [(i:Item)=>i.slot==='mine-badge'||i.slot==='mine-handle','tag','이름표',58],
  ] as const){

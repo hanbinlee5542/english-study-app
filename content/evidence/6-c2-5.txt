@@ -1,0 +1,150 @@
+base-pragmatic|실용적인|iPZqRXAF9CPYcMtX
+base-anomaly|이례적인 현상|PqehViAnoVit1KQH
+base-fallacy|오류|DyNs-83S5Bb-UUKU
+base-paradox|역설|eiefvZGantMwC0db
+base-dichotomy|이분법|lrVXVY1blCnHUHUS
+base-discourse|담론|54jAvFTVbNK_ivk2
+base-paraphrase|바꾸어 쓴 표현|IKWToGbrijjpNMYb
+base-substantiate|입증하다|13jkatPnVrEAAlx1
+base-corroborate|뒷받침하다|WPgmjcuh0QVr5cOD
+base-refute|반박하다|15ApSgkwZRNIDTHN
+base-elucidate|명료하게 설명하다|VwvCXqRvwMl_Nd5V
+base-delineate|윤곽을 그리다|9gZj9BbwbyfmGKVb
+base-contextualize|맥락 속에서 설명하다|OQoqRfqEUioriSKD
+base-unequivocal|명백한|PmI8eW5mqx2PFToh
+base-convoluted|복잡하게 얽힌|PZivZg3nRw5_mDpv
+base-inconclusive|결론이 나지 않은|kZHYG2USnWcfXvio
+base-pedagogical|교육학적인|4hc2fZs3ie50EUZM
+base-counterintuitive|직관에 어긋나는|s-t85OG8SrAJg0Dn
+base-insolvency|지급 불능|HITY5xNfsqTZEvxt
+base-attrition|자연 감소|fHHfGP_VDTBidvot
+base-discretion|재량|yYphodZR5coxaLXF
+base-discretion|신중함|kVBTeZDIhcl3fvJV
+base-prerogative|특권|f5u3e-9CpkWn01Am
+base-counterpart|상대방|trjkTsUYLrRw7wfR
+base-stipulate|명시하다|-ymyhtYZE94wwXF_
+base-expedite|신속히 처리하다|aLRLismr9n71NjSL
+base-outsource|외부에 위탁하다|0CzFdvGppvRXYOcQ
+base-undermine|약화시키다|j2nlk6P_ihDqs1qp
+base-surpass|능가하다|5A5nzngwpudsSnfY
+base-interoperability|상호 운용성|gSEGFyXB-ykMqDZC
+base-disruption|중단|unFv-N5YzOXqzCp7
+base-granularity|세분성|nn2d4_NBW2SVMHv-
+base-proprietary|독점적인|2Yo-XqI0yy6eeJeZ
+base-intermittent|간헐적인|tV7v6OMfnN84I8N6
+base-obsolete|구식의|ysC6Pknx2eh37iSM
+base-prognosis|예후|33DOZEaG6PNppVJK
+base-pathogen|병원체|LJy1RSgcLUEa3Onm
+base-remission|증상 완화|KQu1XYhV-i84q5Y3
+base-ailment|질환|RC3_hl-1m2--VwWT
+base-convalescence|회복기|uJILHb5IwIVGwiRQ
+base-relapse|재발|dVie4hg5PPCXX1bF
+base-exacerbate|악화시키다|L2iUZz9zULfBOH5-
+base-dormant|휴면 상태의|SNy7MEuHOM0CSWq2
+base-unfazed|동요하지 않는|SzJ8KbRcDMJoIZrl
+base-inconsolable|위로할 수 없을 만큼 슬픈|mBMWRWnwZkeFVEGo
+base-nonchalant|태연한|agK6ngMh7lJ2NlRD
+base-poignant|가슴을 저미는|bEAVajQFR0BMHnum
+base-wistful|아쉬워하는|51kTtevpss_Rq9aW
+base-contrite|뉘우치는|u0VqV3fuTE3-nX_A
+base-aloof|냉담한|SPxi02fQ874nsX7w
+base-culpability|과실 책임|uR8vqqXSQjaZIP8F
+base-constitutionality|합헌성|vwGiJOTNAkYalCAE
+base-recourse|의지할 수단|TMJwipEPQN1qxsei
+base-arbitrariness|자의성|u3h0LrHN4x1a13B3
+base-admissibility|증거 능력|_mpdTcCay2giooJq
+base-hearsay|전해 들은 말|CzRjX8XeTR22v-XO
+base-perjury|위증|L2_HvM57abGMGCPC
+base-codification|성문화|OnRTMhl2bQMVXDkC
+base-exonerate|무죄임을 밝히다|eTf-oMmyfTA9l5Sv
+base-vindicate|정당성을 입증하다|k9QY4jCZnnioFLpQ
+base-codify|법으로 명문화하다|JYd2N6c05Xu5-7fJ
+base-annul|무효로 하다|ESBMEhLNCAXJ7Tru
+base-infringe|침해하다|gDB7FCcIGkMyC4v1
+base-contravene|위반하다|gnt-rB2g6W4HBplr
+base-admissible|증거로 인정되는|aYk1jTMi-sliXMoO
+base-inadmissible|증거로 인정되지 않는|eYc8tm03u5nZr3ZS
+base-vested|기득권이 있는|rlul97DurQrYohHq
+base-remedial|구제를 위한|6ochDskpq_U6gPlr
+base-retroactive|소급 적용되는|DlE8LDmfd3JmxQP1
+base-legislative|입법의|er5Vd394P3x3YZOW
+base-gentrification|젠트리피케이션|s4Yd-JpCpiV8mtUJ
+base-unanimity|만장일치|Nq7ryVPTxDUqXsl2
+base-quorum|의사 정족수|I8oSZtdIH4dIRBRM
+base-disillusionment|환멸|emQLzgJlBZtq6bSc
+base-patriotism|애국심|oSCJXOcBQ5cgrGu6
+base-grassroots|풀뿌리 대중|bMbB6ohcAAC9HmEt
+base-impeachment|탄핵|vNFu9fNvBtXuLXj6
+base-intolerance|불관용|Ldxi8GEgimo-vzan
+base-legitimacy|정당성|Emn_x-kuOveizlsk
+base-disarmament|군축|XXCkZ4sh0AT8bMlN
+base-amplification|증폭|bODV6Ry1wiDYGs-Z
+base-resettlement|재정착|KCzYiMhC6nAGAiYm
+base-disclosure|공개|l6E3w4UQkTtJgEl4
+base-marginalize|소외시키다|VIBprjSb9rxXTjiA
+base-arbitrate|중재하다|XO02oYPwxymuVq0u
+base-preclude|불가능하게 하다|1qnSYJtYXo3Rv8gC
+base-stigmatize|낙인을 찍다|W3sAcx0B1bxK123N
+base-encroach|침범하다|rrLCHO6l39ZfX2Xo
+base-curtail|축소하다|z1JrBhQFeAz5FYIB
+base-deter|억제하다|3vJQm3VhrUfLa10z
+base-entrench|확고히 하다|erJbIRAT7aTkYz0T
+base-safeguard|보호하다|elGc49ug5Lqz2x_X
+base-convene|소집하다|e8z_M1y6-fHW9ii8
+base-devolve|권한을 이양하다|9NNRku1MkwLJDjFX
+base-dismantle|해체하다|ijrKozPxb9gjLOpH
+base-egalitarian|평등주의의|zLxQhqzwhu4hsUgL
+base-bilateral|양측의|S5PtoNU-7yg5ZfMs
+base-multilateral|다자간의|IPLBRYhy76ElnKnk
+base-exclusionary|배제하는|fRuK-8joIjA--8TR
+base-disproportionate|불균형한|pzJbY5vMZB_Fni5o
+base-authoritative|권위 있는|F3NVum6K3DhXq3nC
+base-discriminatory|차별적인|1Kse_XwC2IAMbQ7i
+base-incitement|선동|uPYATTWpmK9doXOR
+base-presumption|추정|Oyh7s1Q6K2ILiBUl
+base-purview|권한 범위|eZyvrKT1qwbQwiev
+base-proportionality|비례성|YZU3kDO0HTK98Kzh
+base-enforceability|집행 가능성|JMmH_UjiYy5Nq8-0
+base-complacency|안주|SAOA-nShkcPcpc0e
+base-impede|방해하다|COirJwl9SFwgyx94
+base-preempt|선수를 치다|__c6cVx_8nSybl_A
+base-stifle|억누르다|NMgRtWkTcogvMwgi
+base-subvert|전복하다|JK1wPzeDBnAbofKu
+base-outweigh|능가하다|yOPHG9GmUCsjTW9f
+base-consequential|중대한|VqwlcoESra3VmsTk
+base-onerous|부담이 큰|rvfFAoJe8HovZRtE
+base-abstention|기권|WoPIuZVUTXJLzSF1
+base-foreclosure|담보권 실행|EoDziBSlxcrLC08_
+base-backlog|밀린 일|_DzlA6kB3xs_7evB
+base-rebuttal|반박|OlrZpUk1Uhevnrv0
+base-justification|정당화|87J3FN-hO8Lz0-SB
+base-repudiation|거부|rUojJZcUDsyFczUf
+base-assertion|주장|Q17VInicSd4msQHm
+base-irreversible|돌이킬 수 없는|_nsiQgisrY42Tz3b
+base-unfounded|근거 없는|emapgUcQnT1FyOAj
+base-arbitrage|차익 거래|X_DxzDqe-O44s1QW
+base-amortization|분할 상환|evZT7Mlb1ZrLaA25
+base-stewardship|관리 책임|OT2ZUUQKM33xM-ht
+base-macroeconomics|거시 경제학|RGvOSRnNzYhh-1pB
+base-microeconomics|미시 경제학|8_qGq4fHur1u9O4V
+base-irregularity|부정 행위|QF6Wfy7I_3_qc4RU
+base-misappropriation|부정 사용|astmmMziHA2s-uJZ
+base-speculation|투기|njx_yfp8WDIy6cmG
+base-stalemate|교착 상태|aDKxSWzygmY0SVBN
+base-overstate|과장하다|XdGRHDMzoj8xOXJx
+base-understate|축소해서 말하다|CWAZMg10AD96Rw1_
+base-circumvent|우회하다|oYCd1yr85BfU5htY
+base-reap|거두다|o04ovVEBCfu7wjmk
+base-retrench|지출을 줄이다|2K8nT2fAH-PxLrnj
+base-stringent|엄격한|K-SwFRYIUZu--4Wt
+base-meritocratic|능력주의의|A1GZd9iV-6519ep2
+base-untenable|유지하기 어려운|ByXzsMN2zF6O-JCI
+base-imperative|반드시 필요한|wO8WdVcYdZtyY2s_
+base-imminent|임박한|Xa_5iXtyJc--U_VQ
+base-fidelity|충실도|FGHYrmWTenONEy80
+base-imperceptible|알아차리기 어려운|xpUfR0S0aiPK5Qre
+base-downstream|후속 단계의|t0j-iNggvEWrWdhD
+base-intrusive|침해적인|uaojjGgmxGj7k2O_
+base-spurious|허위의|JglS-DMgYTjdzHf9
+base-pupa|번데기|Sz4dUm8dxBbvQZEo
+base-afforestation|조림|K76G4ER0LgBmxJln

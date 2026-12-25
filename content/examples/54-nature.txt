@@ -25,7 +25,7 @@ slope steep|We pushed our bikes up the steep slope.|우리는 가파른 비탈�
 mountaintop|Clouds hid the mountaintop from view.|구름 때문에 산꼭대기가 보이지 않았어요.
 meadow|We crossed a meadow full of yellow flowers.|노란 꽃이 가득한 풀밭을 가로질렀어요.
 bay|Fishing boats were returning to the bay.|어선들이 만으로 돌아오고 있었어요.
-tide|We walked along the beach at low tide.|썰물 때 해변을 따라 걸었어요.|바닷물 높이가 가장 낮을 때는 low tide, 가장 높을 때는 high tide라고 해요.
+tide|We walked along the beach at low tide.|간조 때 해변을 따라 걸었어요.|바닷물 높이가 가장 낮을 때는 low tide, 가장 높을 때는 high tide라고 해요.
 depth|The pool's depth is marked on the wall.|수영장 벽에 수심이 표시돼 있어요.
 width length|Write down the length and width of the table.|탁자의 길이와 너비를 적어 주세요.
 edge|We sat at the edge of the lake.|우리는 호숫가에 앉았어요.
@@ -44,7 +44,7 @@ mineral|Can you identify this mineral by its color?|색깔만 보고 이게 무�
 carbon|We calculated the carbon footprint of our trip.|우리 여행으로 생긴 탄소 발자국을 계산했어요.|carbon footprint는 어떤 활동과 관련해 배출된 온실가스의 양을 뜻해요.
 atmosphere|In science class we drew the layers of Earth's atmosphere.|과학 시간에 지구의 대기층을 그렸어요.
 universe|My son is full of questions about the universe.|아들은 우주에 관해 궁금한 게 무척 많아요.
-galaxy|The picture shows a distant galaxy shaped like a spiral.|사진에는 소용돌이 모양의 멀리 있는 은하가 보여요.
+galaxy|The picture shows a distant galaxy shaped like a spiral.|사진에는 멀리 떨어진 나선 모양의 은하가 보여요.
 satellite|The rocket carried a satellite into orbit.|로켓이 인공위성을 궤도에 올려 보냈어요.
 gravity|We watched a short video about gravity on the moon.|달의 중력에 관한 짧은 영상을 봤어요.
 species endangered|The park is home to several endangered species.|이 공원에는 여러 멸종 위기종이 살아요.|species는 단수와 복수의 형태가 같아요. 한 종은 one species예요.
@@ -97,7 +97,7 @@ orchard|We picked peaches at a nearby orchard.|우리는 근처 과수원에서 
 lawn|Someone left a red ball on our front lawn.|누군가 우리 집 앞 잔디밭에 빨간 공을 두고 갔어요.
 greenhouse|We grow tomatoes in a small greenhouse.|작은 온실에서 토마토를 키워요.
 agriculture|My cousin studies agriculture at a local college.|사촌은 지역 대학에서 농업을 공부해요.
-rubber|The soles of these boots are made of rubber.|이 장화의 바닥은 고무로 되어 있어요.
+rubber|The soles of these boots are made of rubber.|이 장화의 밑창은 고무로 되어 있어요.
 reuse|We reuse glass jars to store spices.|우리는 유리병을 다시 써서 향신료를 보관해요.|같은 물건을 다시 쓰는 것은 reuse, 재료로 바꾸어 활용하는 것은 recycle이에요.
 cause|Heavy rain can cause delays on this train line.|비가 많이 오면 이 노선의 열차가 늦어질 수 있어요.
 remain|A few patches of snow remain in the shade.|그늘에는 눈이 군데군데 남아 있어요.

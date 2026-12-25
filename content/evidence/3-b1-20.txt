@@ -1,0 +1,160 @@
+base-have|경험이 있다|l4A-FdCqVo92SyUU
+base-take|감수하다|fmMp8Dr5pdhBIjqZ
+base-take|사용하다|St7REgM2mf3eZmsi
+base-run|실행하다|K25i75QhSHYRFoUk
+base-order|명령하다|XXNMGNJWuDd-ouRM
+base-clear|선명한|d82BMZVdke5Ed3VK
+base-feed|게시물 목록|06R8oTRSUPKhpmM6
+base-tofu|두부|xKB4vbbDjv4Rc7h8
+base-protein|단백질|LaBucSLnboT6Me-8
+base-fiber|섬유질|f9L9E7_Xcf4MwONi
+base-calorie|열량|FOumlqOFLCGExVC_
+base-appetite|식욕|39aYUuaHfNsIHP9m
+base-oat|귀리|kgpAlXFNvoVblVXm
+base-barley|보리|vfiRT1ehTiWqYk5b
+base-biscuit|비스킷|pufXt761zfPGyF0n
+base-spread|펴 바르다|eminPJrP5wjHVn-4
+base-plain|평야|_Nd8xhKbgKUYSw5a
+base-tie|동점을 만들다|nUpEbLNzAo7spc-w
+base-credit|학점|P0N_gWbK6OthGyN_
+base-advertising|광고 활동|HaQw3YS0FvhKK5ra
+base-cashback|현금 환급|SaJoXkDrWTOPpUw1
+base-option|선택권|k2_1LgwaRi1PVpF8
+base-chain|사슬|6kZoj9_S0vStnSkv
+base-advertise|광고하다|CqPbHIsWQdH_tmh1
+base-promote|홍보하다|DKI9_S2cXqcHekJA
+base-reserve|예약하다|tPpdIZCUPxXtTnSt
+base-reasonable|합리적인|EBs_tTNyo_02heU9
+base-fashionable|유행하는|F_9qrBbeJLkqYYQs
+base-seat|앉히다|eSMDrqzk8s-D0xIk
+base-farm|농사를 짓다|bvUhFG9KgKGNToNM
+base-sign|표지|yeAvhqTAiXyBo9yN
+base-drive|저장 장치|J6TWdDUKz4-yGgoO
+base-gas|도시가스|XKUcj5JEJIhtL-BX
+base-experience|경력|rlg-m3uPxDhbWFfl
+base-lead|초래하다|JskU2sLhIcY8b01Q
+base-public|공적인|f6wpo8IEvUoPrtbX
+base-public|공개된|oqxWD47K9WxFGEgO
+base-public|대중의|qq8tTD7nztK7Ailk
+base-round|반올림하다|OM6vN67uFoAORZoM
+base-round|한 차례|rWMvN3sjOtLUJjIB
+base-shuttle|셔틀|YTDyWKoiBPNsYWn9
+base-resort|휴양지|0nrO4NUqI51Qdxr1
+base-spa|온천|eAE-FcWyOgs38wOo
+base-insurance|보험|fL3eCwvXD4dpgu30
+base-acquaintance|아는 사람|iS-z2ekmOm2zMAVJ
+base-equipment|장비|jwR6VwlBvCbzyrgu
+base-extend|연장하다|VB1rhy2p5yPndfRw
+base-domestic|국내의|nHUwAeJmyxqgeZ5A
+base-actual|실제의|Kxj8c3AbYHlfPFhS
+base-uncomfortable|불편한|sjrB3_TwgYOtgqCB
+base-landscape|풍경|nOljIrsqA_FM1ukd
+base-upgrade|등급을 올리다|jJNadkoXKW2ZVFJz
+base-settle|정착하다|26TMz-GNgz6HInia
+base-race|인종|p7K_Oa5WdqeXTgZF
+base-club|동호회|qDwTjxhgO1NzVTEn
+base-character|문자|3beEtS724qG2iSL2
+base-collection|모금|7VpTxRoikj1ZXlaM
+base-active|적극적인|cnkfzJfGrKdNAG30
+base-champion|챔피언|KPojlf8463rG0nps
+base-championship|선수권 대회|9GgobYeiTOrupybi
+base-tournament|토너먼트|0f1eXm-rxnc46EfE
+base-opponent|상대|A_8pwSEwfNzQPJR_
+base-victory|승리|8SdXSDaKGoOWVqSF
+base-defeat|패배|b8AMheFLQD739Gnd
+base-strength|힘|ord461kSv2ZINMJP
+base-strategy|전략|c4zEpoIFXKCuTTOJ
+base-challenge|도전|fEGH5fSgepWqLZb6
+base-balance|균형|U5UGnpI60XcTCcIl
+base-ballet|발레|l7mrANFT0qM6dGf-
+base-marathon|마라톤|AM4-eZpo6uDVjPzY
+base-plot|줄거리|3DMeTszxCE5jM8R4
+base-fantasy|공상|HlWAlLSLt4mRtLfD
+base-chapter|장|3d0c-RD2mMakrtoF
+base-ending|결말|ZvBHkRZmHGjfUcpG
+base-sequel|속편|gPMr8SFWx3ytlhn8
+base-gathering|모임|d_slCGA9dfxsA-h1
+base-attract|끌어들이다|PfKui54AcoZuveSH
+base-decorate|장식하다|s-tRxyECOnOv6VLe
+base-publish|출판하다|QYMs5eHOXp8xBC-t
+base-illustrate|설명하다|aQyHkzgjZU7-lnBQ
+base-sentence|형벌|A74JmGdbrf4ryu9M
+base-rule|다스리다|ORT-H5vGb--jb7fh
+base-speech|말|Ba5YrVHNW9KIGYW1
+base-assignment|과제|WiJrI4Ov846KzKON
+base-essay|에세이|le3WI9OdCuZFeyae
+base-certificate|증명서|58BPzDnRa5BZEH3C
+base-admission|입학|dfpPp8tmEQgWblwp
+base-achievement|성취|U8JLsDeBm5fzBevS
+base-success|성공|1DJH9upnU_eoxq8n
+base-effort|노력|5MuWMwhMKSKLMlkP
+base-attention|주의|Y2kOTeFmFIQvXAlX
+base-concentration|집중|wKKHxc4U6g23jz_0
+base-attitude|태도|Mftk3OogMsLNONbG
+base-intelligence|지능|3MCbw4tmc1T5uFH2
+base-detail|세부 정보|ohwpjcep1bFvrYJS
+base-summary|요약|O6JlW4GQk-WZmQDu
+base-argumentation|논증|TNhqkvsFI7gDWekY
+base-reference|참고 자료|4Oj-Ucq8L5trNPSx
+base-concept|개념|MXcO8pnyuv4lKB6c
+base-expression|표정|Luqhb5etnzgl8WxE
+base-verb|동사|8Abpn80jEXDKRQFR
+base-noun|명사|-CmWF-wR4yufy26p
+base-comma|쉼표|Q84sfWO1BZesnyx0
+base-formula|공식|lrH7v96zZuKN4xna
+base-angle|각도|Gbq8ULjl-ZrHplsl
+base-triangle|삼각형|sLGgG_4nIpYVGagB
+base-rectangle|직사각형|bcGX24KLsoStiswE
+base-scale|척도|CTJ0V5zzrwxIHcSq
+base-scale|비늘|bACVCnQ0vdckFVl_
+base-apply|적용하다|gAZw0eYuSyHkCqrK
+base-achieve|성취하다|p-wZ2J2QSx2AT_v3
+base-manage|해내다|eeFDy0AMPVLIB8tA
+base-organize|정리하다|STtiQuvexR6_BoBf
+base-prove|증명하다|Hbk7m62MgZP2BBaC
+base-disagree|동의하지 않다|92StOxT3_ZFZasQY
+base-identify|확인하다|mkLC6KFgREFz4VhJ
+base-recognize|알아보다|pSi3p50eS9hSiebQ
+base-develop|발전시키다|EfA8kpqf4D9_15J2
+base-consider|고려하다|ourl2uuBNGKYKv0V
+base-calculate|계산하다|NTSspMLlxX76JC2e
+base-intelligent|지적인|ys7P0sqYqqEfccFO
+base-scientific|과학적인|Wg9lWdVtQBBDW-Pi
+base-curious|호기심 많은|PQrxfRx321nIJd99
+base-independent|독립적인|EFLjuVy31cLGNESw
+base-confident|자신 있는|R7OerQhVYbqE0XZA
+base-teamwork|협업|TiWE8t1wS1Y9edfh
+base-loss|패배|rB_dOcV4VLySCXkA
+base-loss|상실|iun3wwpsATZoiRXR
+base-branch|지점|4444pASGxDckoA4k
+base-consultant|상담가|8qkHTEq-4hGss2Ve
+base-editor|편집자|z3RVrXx1oBwD-8CB
+base-candidate|후보자|lcyFIkFP3QVI12Ur
+base-applicant|지원자|e_xV_Kia25qfzv32
+base-duty|의무|YtLIVI5AeCffCTQs
+base-overtime|초과 근무|5NyNfmd2238oTS-L
+base-arrangement|합의|OsoWA9Y81-Qv0tUW
+base-arrangement|배열|WCTqlvNrQ0Vdo44S
+base-agenda|의제|0HvoXTiZol5yjZZE
+base-decision|결정|iOTfDFCsV01XH7Wt
+base-issue|쟁점|pMH4CSD-RBMfQjfs
+base-priority|우선순위|40ZliJKSeUWthFi0
+base-pressure|압력|u90kAnLNLVdrCfUN
+base-effect|효과|XZVWGPFT-0hmeeNu
+base-impact|영향|qVT7C-tPQ5oJQ8yQ
+base-advantage|이점|LTZ7-wrPkU0sxNJ2
+base-management|경영|GBsW9xRWBukaNJ86
+base-communication|의사소통|9yrdfZ4xr5Gvu9fT
+base-wealth|부|72aVua1a_6FvyFHx
+base-benefit|도움이 되다|W0RnKzECSj72HY_q
+base-raise|올리다|aY6G-ARb6kH8k_4p
+base-decrease|감소하다|Z_uVim3AfoyxhMob
+base-depend|의존하다|JRLf7Qj_vJKv_dTi
+base-invest|투자하다|OnAbG3mwO_nLWq7D
+base-quit|그만두다|D2WSD5DSPhS0Rbu2
+base-recent|최근의|B2NM_iZWoI4yaq0C
+base-senior|연장자의|i5y9BETsADbBu9zu
+base-permanent|영구적인|lANGwbZhd7kZ_Yjo
+base-permission|권한|oiMOHt4iIalye7FW
+base-campaign|캠페인|GhswxLBmMgsqblLp
+base-campaign|선거 운동|uBp10GMtNWfg-VdR

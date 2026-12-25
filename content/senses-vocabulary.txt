@@ -75,7 +75,7 @@ nineties|3|사회|명사|90년대/구십 년대|한 세기 안에서 어느 시�
 twenties|3|자연|명사|20도대/20~29도/20도에서 29도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The temperature dropped into the twenties overnight.|밤사이 기온이 화씨 20도대로 떨어졌어요.
 thirties|3|자연|명사|30도대/30~39도/30도에서 39도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Temperatures will stay in the thirties today.|오늘은 기온이 화씨 30도대에 머물 거예요.
 forties|3|자연|명사|40도대/40~49도/40도에서 49도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Lows will be in the forties tonight.|오늘 밤 최저 기온은 화씨 40도대일 거예요.
-fifties|3|자연|명사|50도대/50~59도/50도에서 59도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The temperature fell into the fifties after dark.|해가 지고 나서 기온이 50도대로 내려갔어요.
+fifties|3|자연|명사|50도대/50~59도/50도에서 59도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The temperature fell into the fifties after dark.|해가 지고 나서 기온이 화씨 50도대로 내려갔어요.
 sixties|3|자연|명사|60도대/60~69도/60도에서 69도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|We expect highs in the sixties this week.|이번 주에는 최고 기온이 화씨 60도대일 것으로 예상해요.
 seventies|3|자연|명사|70도대/70~79도/70도에서 79도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The water temperature is in the seventies.|수온은 화씨 70도대예요.
 eighties|3|자연|명사|80도대/80~89도/80도에서 89도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Temperatures reached the eighties by noon.|정오 무렵에는 이미 기온이 화씨 80도대에 이르렀어요.
@@ -152,7 +152,7 @@ bow|4|여행|명사|뱃머리/선수|배의 앞쪽 끝부분|We stood at the bow
 whistle|2|취미|명사|호루라기/호각/휘슬|심판이 경기 중 신호를 보낼 때 입으로 부는 도구|The referee blew the whistle to stop the game.|심판이 경기를 멈추려고 호루라기를 불었어요.
 whistle|2|일상|동사|휘파람을 불다/휘파람 불다|입술을 오므리고 가락에 맞춰 소리를 낼 때|Can you whistle this tune?|이 곡을 휘파람으로 불 수 있어요?
 relay|3|취미|명사|계주/릴레이/이어달리기|한 팀이 차례로 구간을 나누어 뛰는 경기|Our team won bronze in the relay.|우리 팀은 계주에서 동메달을 땄어요.
-relay|4|직장|동사|전달하다/전하다/중계하다|다른 사람에게 소식이나 정보를 보내 줄 때|Could you relay the message to her?|그녀에게 이 메시지를 전해 줄 수 있나요?
+relay|4|직장|동사|전달하다/전하다/중계하다|다른 사람에게 소식이나 정보를 보내 줄 때|Could you relay the message to her?|그녀에게 이 메시지를 전해 줄 수 있나요?|ɹɪˈleɪ
 soul|3|감정|명사|영혼/혼/정신|사람의 몸과 구분되는 내면의 존재|Music is good for the soul.|음악은 영혼에 좋아요.
 soul|3|취미|명사|소울/소울 음악/솔 음악|강한 리듬과 감정 표현이 특징인 대중음악 장르|He grew up listening to soul music.|그는 소울 음악을 들으며 자랐어요.
 rap|2|취미|명사|랩/랩 음악/랩 뮤직|박자에 맞춰 말하듯이 가사를 전하는 음악|My brother listens to rap on the bus.|남동생은 버스에서 랩을 들어요.

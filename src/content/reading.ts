@@ -8,9 +8,11 @@ import {formCandidates,pairedSpelling,findWord} from './forms'
 import {inlineText} from './pack'
 import cues from './reading-cues.txt?raw'
 import contexts from './in-context.txt?raw'
+import phraseNotes from './phrase-notes.txt?raw'
 import patternCues from './pattern-cues.txt?raw'
 import slotCues from './slot-cues.txt?raw'
-import {readAssignments,readContexts} from './readingRules'
+import {readAssignments,readContexts,readPhraseNotes} from './readingRules'
+const notesBySentence=readPhraseNotes(inlineText(phraseNotes))
 
 // The sentence frame and its inserted phrase may each clarify a different word.
 export const patternRules=readAssignments(patternCues,'pattern-cues.txt')
@@ -51,6 +53,104 @@ const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')
 // Restrict literal-looking pairs to the object or situation that explains them.
 // When a capture group is present only that part receives the note.
 const contextPairs:[RegExp,string][]=[
+ [/\b(electoral reform)\b/gi,'선거 제도 개혁'],
+ [/\b(food insecurity)\b/gi,'필요한 먹거리를 안정적으로 구하기 어려운 상태'],
+ [/\b(stormwater management)\b/gi,'빗물 관리'],
+ [/\b(economic mobility)\b/gi,'경제적 계층 이동'],
+ [/\bpublic trust (in government)\b/gi,'정부에 대한'],
+ [/\b(Only after) we compared the two surveys\b/gi,'~하고 나서야'],
+ [/\bhad shifted (in just five years)\b(?=\.$)/gi,'불과 5년 사이에'],
+ [/\b(familiar with) the debate over\b/gi,'~을 잘 아는'],
+ [/\b(less space) to the background\b/gi,'더 적은 지면'],
+ [/\b(spoke up) at meetings\b/gi,'의견을 밝혔다'],
+ [/\b(makes its way into) textbooks\b/gi,'교과서에 실리다'],
+ [/\b(in a crisis)(?=\.$)/gi,'위기 상황에서'],
+ [/\bthe job requires (every day)(?=\.$)/gi,'매일'],
+ [/\bpracticing singing (for just a year)\b/gi,'겨우 1년 동안'],
+ [/\bdecided to (take that chance)(?=\.$)/gi,'그 기회를 잡다'],
+ [/\bthe (other side) of the pass\b/gi,'건너편'],
+ [/\b(Only when) my schedule became\b/gi,'~하고 나서야'],
+ [/\b(how little time) I['’]d set aside\b/gi,'시간을 얼마나 적게'],
+ [/\b(jumping rope) and how little time\b/gi,'줄넘기하는 것'],
+ [/\b(taking) pictures and how little time\b/gi,'사진 찍는 것'],
+ [/\b(working in the garden) and how little time\b/gi,'정원을 가꾸는 것'],
+ [/\b(take) pictures with a few people from work\b/gi,'사진을 찍다'],
+ [/\b(work in the garden) with a few people from work\b/gi,'정원을 가꾸다'],
+ [/\b(a few people from work) gradually\b/gi,'직장 동료 몇 명'],
+ [/\bmastered (the art of) (?=\w+ing\b)/gi,'~하는 기술'],
+ [/\b(taking) pictures, I['’]m finally comfortable\b/gi,'사진 찍는 것'],
+ [/\b(for considerably less) than the amount listed\b/gi,'훨씬 더 싼 값에'],
+ [/\b(go to bed) early many times\b/gi,'잠자리에 들다'],
+ [/\b(get enough sleep) many times\b/gi,'잠을 충분히 자다'],
+ [/\b(take) short breaks many times\b/gi,'짧게 쉬다'],
+ [/\b(get some fresh air) many times\b/gi,'바깥 공기를 쐬다'],
+ [/\bwhich would (incur an additional charge)(?=\.$)/gi,'추가 요금이 붙다'],
+ [/would it be possible (?:to )?(send this back)\b/gi,'이걸 돌려보내다'],
+ [/\b(traffic report) before leaving the hotel\b/gi,'교통 상황 안내'],
+ [/\b(half an hour) to our trip\b/gi,'30분'],
+ [/\b(Only after) I restarted the device\b/gi,'~하고 나서야'],
+ [/\b(a restart) wouldn['’]t be necessary\b/gi,'재시작'],
+ [/\b(relying on) my memory\b/gi,'~에 의존하는 것'],
+ [/\b(Much as) I wanted to\b/gi,'아무리 ~하고 싶었어도'],
+ [/\b(relying on) anyone else['’]s help\b/gi,'~에 의존하는 것'],
+ [/\b(anyone else['’]s) help\b/gi,'다른 누군가의'],
+ [/\bThe reason (no one) had thought to\b/gi,'아무도 ~하지 않다'],
+ [/\b(Provided that) I can get someone to cover for me\b/gi,'~라는 조건으로'],
+ [/\b(Not until) the meeting was nearly over\b/gi,'~할 때가 돼서야'],
+ [/\bwhich version of the plan to (work from)\b/gi,'~을 기준으로 작업하다'],
+ [/\b(away on leave) this week\b/gi,'휴가로 자리를 비운'],
+ [/\b(go over) the process with me\b/gi,'차근차근 검토하다'],
+ [/\bcollects (records) from the sixties\b/gi,'음반'],
+ [/\bjoke about our first (meeting)/gi,'만남'],
+ [/\breaction to the (surprise party)/gi,'깜짝 파티'],
+ [/\bruin the (surprise)\b/gi,'깜짝 이벤트'],
+ [/\bumpire (called) the runner out\b/gi,'판정을 내렸다'],
+ [/\bnew (lead) vocalist\b/gi,'주된 · /lid/'],
+ [/\bname(?= the marine creature\b)/gi,'이름을 말하다'],
+ [/\ba cloud of ink\b/gi,'구름처럼 퍼진 먹물'],
+ [/\bspots(?= on a ladybug\b)/gi,'점무늬'],
+ [/\bopening(?= of the bridge was a historic\b)/gi,'개통'],
+ [/\bopening(?= of this bag\b)/gi,'입구'],
+ [/\bunfamiliar (charge) on my bank statement\b/gi,'결제 건'],
+ [/\bbackup(?= generator kicked in\b)/gi,'비상용'],
+ [/\bforgot my (lines)\b/gi,'대사'],
+ [/\bgenerator (kicked in) when\b/gi,'작동하기 시작했다'],
+ [/\bqueue up(?= for tickets\b)/gi,'줄을 서다'],
+ [/\bcalled the (runner) out\b/gi,'주자'],
+ [/\bcalled the runner (out)\b/gi,'아웃'],
+ [/\bcrispy (on the outside)\b/gi,'겉은'],
+ [/\bsoft (on the inside)\b/gi,'속은'],
+ [/\bunexpected (stop) in a small town\b/gi,'잠시 들름'],
+ [/\bfalls on(?= the first syllable\b)/gi,'~에 놓이다'],
+ [/\block up(?= at night\b)/gi,'문단속하다'],
+ [/\bpay off(?= my debt\b)/gi,'다 갚다'],
+ [/\bwent over(?= our financial goals\b)/gi,'검토했다'],
+ [/\blooks at(?= the economic impact\b)/gi,'살펴보다'],
+ [/\brunning out of(?= storage\b)/gi,'~이 거의 다 떨어지다'],
+ [/\bright knee (all the way)\b/gi,'끝까지'],
+ [/\bdry(?= sense of humor\b)/gi,'무표정하게 농담하는'],
+ [/\bpassed(?= his passion for jazz on to me\b)/gi,'물려주었다 · pass on'],
+ [/\bjazz (on to) me\b/gi,'~에게 · pass … on to'],
+ [/\bfrom season to season\b/gi,'계절에 따라'],
+ [/\blaunched(?= a quick attack\b)/gi,'시작했다'],
+ [/\bcultural (exchange) with a school\b/gi,'교류'],
+ [/\bcame up with(?= a new slogan\b)/gi,'생각해 냈다'],
+ [/\bfurther(?= markdown on winter coats\b)/gi,'추가적인'],
+ [/\breturn(?= postage\b)/gi,'반송'],
+ [/\bpublic speaking(?=\?)/gi,'대중 앞에서 말하기'],
+ [/\bfine(?= sieve\b)/gi,'촘촘한'],
+ [/\bclosest(?= rival\b)/gi,'가장 막강한'],
+ [/\btap(?= your card at the turnstile\b)/gi,'대다'],
+ [/\bcell(?= reception in the tunnel\b)/gi,'휴대전화'],
+ [/\bserved(?= as an army officer\b| in the navy for six years\b)/gi,'복무했다'],
+ [/\bbank transfer (went through)/gi,'처리됐다'],
+ [/\bpairs(?= students of similar ability\b)/gi,'짝을 지어 주다'],
+ [/\bpair(?= each junior developer with a mentor\b)/gi,'짝을 지어 주다'],
+ [/\bwell into(?= adulthood\b)/gi,'~이 되고도 한참'],
+ [/\bbreak the ice(?=’|”|")/gi,'어색한 분위기를 풀다'],
+ [/\bbreak(?= this complex problem into\b)/gi,'나누다'],
+ [/\bkicker missed a (field goal)/gi,'필드 골'],
+ [/\bfishing boats(?= were coming into the harbor\b)/gi,'어선들'],
  [/\bran into(?= a former colleague\b)/gi,'우연히 만났다'],
  [/\bran out of(?= gasoline just outside town\b)/gi,'~이 다 떨어졌다'],
  [/\bran(?= my hand along the smooth banister\b)/gi,'움직였다'],
@@ -229,7 +329,7 @@ const contextPairs:[RegExp,string][]=[
  [/\bin the wash(?=\.?$)/gi,'세탁할 때'],
  [/\bthese days\b/gi,'요즘'],
  [/\bby hand(?=\.?$)/gi,'손으로 직접'],
- [/\bfor a second\b/gi,'잠깐'],
+ [/\bfor a second\b(?! (?:interview|bag)\b)/gi,'잠깐'],
  [/\b(?:cut|cuts|cutting) back on(?= sugar\b)/gi,'~의 섭취를 줄이다'],
  [/\b(?:put|puts|putting) my phone away(?= at night\b)/gi,'휴대폰을 치워 두다'],
  [/\b(?:take|takes|taking) time(?= to relax\b)/gi,'시간을 내다'],
@@ -399,8 +499,61 @@ const contextPairs:[RegExp,string][]=[
  [/\banyone else(?= who['’]d like to\b)/gi,'다른 누군가'],
  [/\b(?:have|having|had|has)(?= a picnic\b)/gi,'소풍을 즐기다'],
  [/\b(?:thanks|thank you) for(?= helping me\b)/gi,'~해 줘서 고마워요'],
+ [/\bchanged tables(?= earlier\b)/gi,'자리를 옮겼다'],
+ [/\bthe order never (went through)(?= on their end\b)/gi,'처리됐다'],
+ [/\bon their end(?=\.$)/gi,'상대방 쪽에서'],
+ [/\blet me know(?= whether there's a way\b)/gi,'제게 알려 주다'],
+ [/\bbusy streets(?=\.$)/gi,'차가 많이 다니는 도로'],
+ [/\bcall ahead(?= to make sure its hours\b)/gi,'미리 전화하다'],
+ [/\bleft for work(?= this morning\b)/gi,'출근했다'],
+ [/\bhung up(?= the laundry before I left for work\b)/gi,'널다'],
+ [/\bput away(?= the groceries before I left for work\b)/gi,'제자리에 정리하다'],
+ [/\bmade the beds(?= before I left for work\b)/gi,'침구를 정돈했다'],
+ [/\bleft for the day(?= without even realizing\b)/gi,'그날 일과를 마치고 돌아갔다'],
+ [/\binstructions (made it sound)(?=\.$)/gi,'그렇게 들리게 했다'],
+ [/\bmore times than I could count\b/gi,'셀 수 없이 여러 번'],
+ [/\blet me know(?= by the end of the day\b)/gi,'제게 알려 주다'],
+ [/\bbefore the team (comes in)(?= tomorrow\b)/gi,'출근하다'],
+ [/\bbefore everyone (gets in)(?= tomorrow\b)/gi,'출근하다'],
+ [/\bshort on time(?=, I would have offered\b)/gi,'시간이 부족한'],
+ [/\bwent back (for another look)(?= rather than risk\b)/gi,'다시 살펴보려고'],
+ [/\bthe (student services office)(?= will be closed\b)/gi,'학생지원실'],
+ [/\bthe way I spoke(?= that I was feeling\b)/gi,'내 말투'],
+ [/\bwhat had just happened(?=\.$)/gi,'방금 일어난 일'],
+ [/\bmoved out(?=, I probably wouldn't have\b)/gi,'집을 나와 독립했다'],
+ [/\bthink it through(?=\.$)/gi,'충분히 생각하다'],
+ [/\btalk it over(?=\.$)/gi,'함께 의논하다'],
+ [/\bon the other side of the mountain\b/gi,'산 너머에'],
+ [/\bstill (make time)(?= to\b)/gi,'시간을 내다'],
+ [/\ba try(?=, I might never have discovered\b)/gi,'한 번의 시도'],
+ [/\bAs much as(?= I'd love to\b)/gi,'~하고 싶기는 하지만'],
+ [/\bgrowing up(?=, I doubt\b)/gi,'자라면서'],
+ [/\baccess to(?= (?:fresh food|sports facilities|public transportation|language services)\b)/gi,'~을 이용할 수 있는 여건'],
+ [/\bdigital divide\b/gi,'정보 격차'],
+ [/\burban planner\b/gi,'도시 계획가'],
+ [/\bfollow-up story(?= about\b)/gi,'후속 기사'],
+ [/\bgoing into(?= that line of work\b)/gi,'~ 분야에 뛰어드는 것'],
+ [/\bit wasn't until(?= I started working that I realized\b)/gi,'~하고 나서야 비로소'],
+ [/\bwhat it meant(?= to be an? .+ because my father was one\b)/gi,'무엇을 의미하는지'],
+ [/\bgo on sale(?= today, I would have waited\b)/gi,'할인 판매를 시작하다'],
+ [/\bfull price(?= when I first saw it\b)/gi,'정가'],
+ [/\ba few more days(?= instead of paying\b)/gi,'며칠 더'],
+ [/\boriginal form of payment\b/gi,'원래 결제 수단'],
+ [/\bdelivery crew(?= take my old one away\b)/gi,'배송 기사들'],
+ [/\bnot until(?= the bus had pulled away\b)/gi,'~하고 나서야'],
+ [/\bthe bus had (pulled away)(?= did I realize\b)/gi,'출발하다'],
+ [/\bgoes away(?= by the time I get to work\b)/gi,'가라앉다'],
+ [/\bwhich is why(?= I made this appointment\b)/gi,'바로 그런 이유로'],
+ [/\bmade this appointment\b/gi,'이번 진료를 예약했다'],
+ [/\bevery single day(?=, I decided to start with\b)/gi,'하루도 빠짐없이'],
+ [/\bcalled back(?= to book\b)/gi,'다시 전화했다'],
+ [/\bpayment details(?=, could you tell me\b)/gi,'결제 정보'],
+ [/\bin full(?= today\?$)/gi,'전액을'],
+ [/\bthat same week(?=\?$)/gi,'바로 그 주에'],
+ [/\bhow much(?= this .+ actually cost\b)/gi,'얼마인지'],
+ [/\broom (for two)(?=, the last available room\b)/gi,'두 사람이 묵을'],
 ]
-export function notation(text:string){
+function commonNotes(text:string){
  const notes=contractions(text)
  for(const [pattern,long] of contextPairs)for(const [match,part] of text.matchAll(pattern))notes.push({short:part??match,long})
  for(const short of new Set(text.match(compoundPattern)))notes.push({short,long:compoundNotes.get(short.toLowerCase())!})
@@ -410,6 +563,11 @@ export function notation(text:string){
   if(match)notes.push({short,long:match.label})
  }
  for(const short of new Set(text.match(fixedPattern)))notes.push({short,long:fixedNotes.get(short)!})
+ return notes
+}
+export function notation(text:string){
+ const notes=commonNotes(text)
+ for(const {short,long} of notesBySentence.get(text)??[])notes.push({short,long})
  return notes
 }
 function fits(expected:string[][],words:string[],start:number){
@@ -506,6 +664,35 @@ function openingSense(pattern:string|undefined,word:string,index:number,reviewed
 // In a longer forecast, 'it' may refer to the forecast itself.
 const weatherFrames=new Set(['day-yet','day-sky','day-this','day-week','day-weekend','day-usual','day-place','day-often','day-forecast','day-extra','day-surprise','day-beach','day-remember','day-pictures','day-start'])
 const usageByFrame=new Map<string,Map<string,string>>([
+ ['office-accountability',new Map([['incomplete','불완전한'],['it','지금 확보한 정보'],['though','~이긴 해도'],['available','확보한'],['would','~할 것이다 · 가정의 결과']])],
+ ['debate-neutral',new Map([['on','~에 관한'],['those','그'],['where','어떤 점에서'],['differ','의견이 다르다'],['forestry','산림 관리'],['conservation','절약'],['engagement','참여'],['youth','청년']])],
+ ['debate-only',new Map([['on','~에 대한'],['much','많이'],['do','도치에 쓰인 조동사']])],
+ ['debate-voice',new Map([['whose','앞에 나온 사람들의'],['on','~에 관한'],['in','~에서'],['me','내게'],['final','마지막']])],
+ ['debate-rewrite',new Map([['over','~에 대한'],['devote','할애하다'],['to','~에'],['background','배경 설명']])],
+ ['debate-evidence',new Map([['it','앞의 주장'],['that','앞의 가정을 설명하는 말'],['test','검증하다'],['real-world','실제의']])],
+ ['debate-minority',new Map([['those','~하는 사람들'],['who','앞의 사람들을 설명하는 말'],['fail','~하지 못하다']])],
+ ['people-interview',new Map([['what','~하는 것'],['strike','인상 깊게 다가오다'],['how','얼마나'],['little','적은'],['much','많이'],['spend','시간을 쓰다'],['qualification','자격 요건']])],
+ ['people-expect',new Map([['appreciation','가치에 대한 이해'],['for','~에 대한'],['prove','~임이 드러나다']])],
+ ['people-learning',new Map([['much','많이']])],
+ ['mood-answer',new Map([['what','~한 것'],['reach','이르다'],['point','상태'],['for','~ 때문에'],['uncertain','확신이 없는'],['vulnerable','상처받기 쉬운']])],
+ ['mood-future',new Map([['how','얼마나'],['first','처음으로'],['try','노력하다'],['of','~을']])],
+ ['day-doc',new Map([['what','~하는 것'],['it','날씨를 나타내는 주어'],['how','얼마나'],['once','~하자마자'],['hazy','연무가 낀']])],
+ ['play-routine',new Map([['how','얼마나'],['much','많이']])],
+ ['play-view',new Map([['what','~한 것'],['excuse','구실'],['bring','한데 모으다'],['from','~ 소속의']])],
+ ['craft-experience',new Map([['while','비록 ~이지만'],['comfortable','익숙한'],['enough','충분히'],['show','시범을 보이다']])],
+ ['shop-match',new Map([['amount','금액'],['list','표시하다'],['you','상대방']])],
+ ['habit-change',new Map([['about','~에 관한 것'],['less','~라기보다는'],['organize','일과를 짜다'],['day','하루']])],
+ ['travel-desk',new Map([['who','앞의 직원을 설명하는 말'],['agent','예약 담당자'],['which','어떤'],['could','~할 수 있다'],['would','~할지']])],
+ ['menu-fix',new Map([['what','~한 것'],['it','뒤의 to부정사를 대신하는 주어'],['would','~할 수 있을까요']])],
+ ['way-detour',new Map([['trip','가는 길'],['add','더 걸리게 하다']])],
+ ['digital-caused',new Map([['me','나에게'],['be','~할 수 있었다 · was I able to']])],
+ ['class-focus',new Map([['meet','모이다']])],
+ ['reading-criteria',new Map([['what','~하는 것'],['should','~해야 한다']])],
+ ['office-confusion',new Map([['assume','당연히 ~라고 여기다'],['it','앞에 나온 업무'],['us','우리']])],
+ ['office-promise',new Map([['should','아마 ~할 수 있을 것이다'],['extension','기한 연장']])],
+ ['office-action',new Map([['over','끝난'],['anyone','누군가'],['they','그 일을 맡을 사람'],['would','~할지']])],
+ ['office-condition',new Map([['which','어느']])],
+ ['office-divide',new Map([['who','앞의 동료를 설명하는 말'],['from','~ 소속의'],['this','이번'],['with','~와 함께']])],
  ['task-decide',new Map([['need','~해야 하다']])],
  ['task-early',new Map([['no','~이 없는'],['need','필요']])],
  ['task-check',new Map([['please','~해 주세요']])],
@@ -587,6 +774,8 @@ const usageByFrame=new Map<string,Map<string,string>>([
  ['object-assist',new Map([['them','그 사람에게']])],
  ['object-disappeared',new Map([['security','보안 검색대'],['go','지나다']])],
  ['object-talk',new Map([['leave','두고 가다']])],
+ ['object-found-desk',new Map([['turn in','분실물을 맡기다']])],
+ ['shop-replace',new Map([['take away','수거하다'],['one','제품'],['arrange','신청하다']])],
  ['body-night',new Map([['this','오늘'],['bad','더 심한'],['worse','더 심한'],['it','앞에서 말한 통증']])],
  ['body-check',new Map([['where','앞의 부위를 설명하는 말'],['me','내게'],['to','~을']])],
  ['body-describe',new Map([['it','앞에서 말한 통증']])],
@@ -653,7 +842,8 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
  const words=raw.map((w,index)=>!w&&/^[+-]?\d+(?:[.,]\d+)?[°,.?!]?$/.test(original[index])?'#':w.toLowerCase())
  // Retain a plural possessive in the visible cue without changing dictionary lookup.
  const display=possessive?raw.map((w,n)=>/s['’]$/i.test(original[n])?w+"'":w):raw
- const notes=notation(item.en)
+ const notes=commonNotes(item.en)
+ const scoped=notesBySentence.get(item.en)
  // Suppress misleading literal readings only within this occurrence of
  // a fixed expression. A note can cover more than two tokens.
  const explained=new Set<number>()
@@ -678,13 +868,13 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
  const helpers=new Set<number>()
  for(let index=0;index<words.length;index++){
   // A helper in “I've got back pain” cannot begin the verb “get back”.
-  if(index===particle||helpers.has(index))continue
+  if(index===particle||helpers.has(index)||scoped?.some(n=>index>=n.start&&index<n.end))continue
   const word=words[index]
   if(!word)continue
   const token=display[index]
   const phrase=expressionAt(words,index)
   const overlapsVerb=phrase&&action&&!action.skip&&index<=action.offset&&index+phrase.parts.length>action.offset
-  if(phrase&&!overlapsVerb){
+  if(phrase&&!overlapsVerb&&!scoped?.some(n=>n.start>index&&n.start<index+phrase.parts.length)){
    if(phrase.entry.id!==item.id){
     const entry=phrase.entry
     const spelling=raw.slice(index,index+phrase.parts.length).join(' ')

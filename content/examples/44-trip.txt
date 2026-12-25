@@ -24,7 +24,7 @@ souvenir postcard|I bought a postcard as a souvenir.|기념으로 엽서 한 장
 resort spa|The resort has a spa with natural hot springs.|그 휴양지에는 천연 온천을 이용할 수 있는 스파가 있어요.
 adventure|Getting there was an adventure in itself.|그곳으로 가는 일 자체가 하나의 모험이었어요.|in itself는 그 자체로도라는 뜻이에요.
 cruise|My parents are going on a cruise next month.|부모님은 다음 달에 유람선 여행을 가세요.
-insurance|Does the travel insurance cover lost luggage?|여행자 보험에 수하물 분실도 보장되나요?|보험이 어떤 경우를 보장하는지 물을 때 cover를 써요.
+insurance|Does the travel insurance cover lost luggage?|여행자 보험으로 수하물 분실도 보장받을 수 있나요?|보험이 어떤 경우를 보장하는지 물을 때 cover를 써요.
 license rental|The rental company asked to see my driver's license.|렌터카 업체에서 제 운전면허증을 보여 달라고 했어요.|미국에서 운전면허증은 driver's license라고 해요.
 acquaintance|I ran into an old acquaintance at the station.|역에서 예전에 알던 사람을 우연히 만났어요.|친한 친구까지는 아니지만 알고 지내는 사람을 뜻해요.
 equipment|Can we rent camping equipment here?|여기서 캠핑 장비를 빌릴 수 있나요?|equipment는 장비를 통틀어 가리켜요. 하나를 셀 때는 a piece of equipment라고 해요.

@@ -1,0 +1,161 @@
+base-measure|조치|D1cCHjRkUGxZmxsW
+base-seasoning|조미료|fEDXotVf-UWb9Anj
+base-bland|싱거운|NEfdQXqYK67f2Rv4
+base-cost|잃게 하다|10oZzq1rdflZ6A-L
+base-installment|할부금|0yeaXQZyMbWxvjJW
+base-demand|수요|vjYi3cEz86Wb0Sqq
+base-distribute|유통하다|8__tDCCvHzRABBTN
+base-drive|추진력|Ur2a-oCt1KXQDvgo
+base-transit|환승|ZwtyioSnLBooUpji
+base-prohibit|금지하다|zfA_kV3r9Jxfne7d
+base-demonstrate|입증하다|H4i-Xh2TPJbqfn-G
+base-capture|포착하다|lS5vxXls_0vS5r_m
+base-memorable|기억에 남는|vDm_D-RbKALqOucg
+base-standard|표준|KVShdkuHM2FkilgG
+base-insight|통찰|-zKZDkVZIWeskIN3
+base-scholar|학자|d2aIOgtKw8TAc7Sf
+base-quotation|인용|tMSCVHl-mMsZuMfF
+base-citation|인용|PGmpQBNgBRWyF8PQ
+base-assume|가정하다|LH6DOyDb8tlMEhZ4
+base-indicate|나타내다|LVjR5y9rM5DYDZ-D
+base-determine|결정하다|2QRP-wOsNyXW54Ti
+base-summarize|요약하다|PTB7QiP9DgYJe0Z4
+base-conclude|결론짓다|pwDtgXYYxfUyhfYf
+base-significant|중요한|f0DgLJ54tb5csXF5
+base-comprehensive|포괄적인|NDGxxOvJ2VgqnYoC
+base-theoretical|이론적인|NOZX0QbmgFlIuBSL
+base-contract|수축하다|ompxGZR2H9DW3QYm
+base-executive|경영진의|4EHzdjfcahk2_AcF
+base-collaborate|협업하다|U8c2Zy8PDnDWlP1G
+base-approve|승인하다|NTNu6pkNYtPkulip
+base-contribute|기여하다|xyN2qBRA9woHAHVS
+base-implement|실행하다|ZBTDevxwcerEb7eh
+base-prioritize|우선순위를 정하다|yJcfaTi0LMzAjPz_
+base-productive|생산적인|wR1QqUiUkIXAsuMU
+base-accessibility|접근성|TzkuB7_BWNiMGzXc
+base-cell|셀|lS7X95eLQYmqUH5H
+base-remedy|치료법|uUH4C_QRJ3yYp6wG
+base-obesity|비만|DIXKDR9IuAT5ZmIj
+base-strengthen|강화하다|s-nhe-i5MOJwhlzL
+base-weaken|약해지다|jO0u7XsITMyOknOF
+base-loneliness|외로움|14mAzqee1dmQv0w-
+base-tendency|경향|BMHqMOSzjGI-EUs8
+base-committed|헌신적인|SnuysZpMhwzdHqaw
+base-loyal|충성스러운|qeWTgBvoQ5FgzFSQ
+base-suspicious|의심스러운|67vLwJGRerMKOAPP
+base-passionate|열정적인|Ea_O6mNWV5iBGR_s
+base-tolerant|관대한|Ibqgyaui_nC6ftjP
+base-ridiculous|터무니없는|xRJMUfsbQ9f_o7mP
+base-seal|인장|Se1gmwPi4_o0L9c2
+base-association|연상|bG8J-28EEPbdeBkf
+base-resentful|분개한|_GGmsCgJZpvrKpDO
+base-talkative|말이 많은|nC_t4xfOkSb1fySh
+base-reserved|내성적인|0t0TDTi8T0v8ntD8
+base-possess|소유하다|Dbqg5APkNrK4fdDa
+base-conceal|숨기다|gflUUPWuYBc1AaQi
+base-scoop|특종|SVujz8Cbg2fU4rdf
+base-compelling|설득력 있는|U7JsKOrusJBP8Qoy
+base-subtle|미묘한|rTI8nb3xnVTFyRYR
+base-retrospect|회고|IlMGC80BP_RxgRLa
+base-dismiss|일축하다|mHlxBE3GknkCWemQ
+base-leverage|협상력|t4-BVUfrUQJMu4AB
+base-noncompliance|미준수|3FrExIZEnNhJzZ6n
+base-status|지위|TWFmKg3zRyjebQH9
+base-programming|프로그래밍|qaO5pzR2nMBynYwk
+base-coding|코딩|7ejMr8wjP1-hvG15
+base-instance|인스턴스|kM-pgcfgue2xS3Ac
+base-compiler|컴파일러|MwzcwojadMG2O9ce
+base-runtime|실행 시간|69NsIbzLLYsfjmPM
+base-regression|이전 문제의 재발|igUuK7o1zBIvhIIE
+base-calibrate|보정하다|PqGPAvWZ45XRdg1e
+base-digitize|디지털화하다|tvwJmA2WMdb0ixUK
+base-emulate|모방하다|BtCnIkk5tDXHKLZO
+base-iterate|반복하다|Q5WfbaqQEg4ozLNE
+base-migrate|옮기다|0X082kOidmFiXMd6
+base-overload|과부하를 주다|5uhobsPiFyme4MNW
+base-reconstruct|복원하다|4PQ_FU2tAWJjnL7-
+base-replicate|복제하다|tXK1Xr9dtbFHn3tV
+base-biometric|생체 인식의|799BZXtJJV1HI0H3
+base-high-definition|고화질의|rn7Jgrrt4MCqnATm
+base-multilingual|여러 언어를 사용하는|irHXI7LT3jViICIb
+base-optimal|최적의|VBB3pB7bm7u4lnrM
+base-parallel|병렬의|HTClS1tQBtQikZBn
+base-periodic|주기적인|E7S15ZH_SiPM3TLV
+base-unstable|불안정한|akj1p6STmOBFTo40
+base-remotely|원격으로|88xQQTnKyBiVbvsO
+base-securely|안전하게|ggYgASFwEphlOpAG
+base-municipality|지방 자치 단체|-Wy8McHBGEodLf-6
+base-coalition|연립 정부|Y_XtRypr6KhjW2WV
+base-opposition|반대|ALkvfo7LVJO1WkX1
+base-mandate|권한|7mGRp_tAo22q_W8U
+base-nationalism|민족주의|T73LyOT8ZeYwN4JV
+base-frontier|국경 지대|LwAnoM1wy2TqqRRv
+base-sanction|제재|Aqb6lu2Y5tipEHSU
+base-hydration|수분 공급|WVoOZIceJLw3Awt2
+base-drowsiness|졸림|Tx4wOboHZrZSH8be
+base-alertness|기민함|6AscjMebCnN2UimY
+base-longing|그리움|4ROBU29hj_oivTrN
+base-discouraged|낙담한|TV54S3EV6Jyiwjsv
+base-impressed|감명받은|jm2Iryz44fkDYvHN
+base-inspiring|영감을 주는|4ZxqN0ZHrEtVCHFd
+base-hopefully|바라건대|G5lEeyifCAXRpNI5
+base-attorney|변호사|Txn0k7A6R6iYkEUQ
+base-plaintiff|원고|v9k8U8DhwcLMGVj4
+base-violate|위반하다|5vfGTGDlpZEDJHE7
+base-abuse|학대하다|ms4DzZlyqf7mlI1_
+base-lawful|합법적인|S24l2Hp4b7rksZmu
+base-unlawful|불법적인|Fd04VF1vwg3Zuadx
+base-binding|구속력이 있는|fOtHGcLyN6wjO8CO
+base-polling|투표|CN3oTxU2TIMBP2L4
+base-precinct|선거구|jYn4-3FHBDeEYC6R
+base-separation|분리|cjwGePOg8-0c3dTc
+base-democrat|민주주의자|l87zyvEkPCNXKOq4
+base-homeland|조국|r-BgvnrQ0Z9Mi8pC
+base-eligibility|자격|dwRCffngZKVaMNGo
+base-refusal|거절|AvrelAiax-RCiGLw
+base-demolition|철거|NOumuIVAMKzltrRZ
+base-preserve|보존하다|3qT7s1qi7THb9k_d
+base-publicize|알리다|rfJlYWuiLIqwibND
+base-rally|집회|H_23F6H8Xn9o_tsQ
+base-recess|휴회|L4Hfeo4LaPNey-bQ
+base-significantly|상당히|1SU5OEcgb_hf2E_4
+base-notably|특히|cZRsSPt7dK8xfOSP
+base-strategist|전략가|QL_bQP3q6K6Eesig
+base-proofreader|교정자|hzcrR5IqPshSAYdS
+base-optician|안경사|JWnsyafQ15ldTItV
+base-simplify|단순화하다|lSAaNi2yIl6jMyXD
+base-latter|후자의|vedXnvv302XeY4BW
+base-considerable|상당한|13GvKFuHKhEKP3ie
+base-outstanding|뛰어난|ffBqUtxKIxZ9QwLi
+base-annually|매년|kV4KYGChzFDM8H9w
+base-quarterly|분기마다|kLb4f2hWhxTYhrOd
+base-proportionally|비례하여|SzuN1ISkuloogxFt
+base-category|범주|5X8-eILLXbVHnr7N
+base-evaluation|평가|7AB3D_LvLdYzns9N
+base-taxable|과세 대상인|5NwNV3mBO3lEfEH0
+base-circulate|돌리다|6KOADpUhTE5OSW-G
+base-legacy|유산|S9bVzKBD1ICSb1QU
+base-multiplayer|여러 명이 함께 하는|AVnSa9F-vhgYZOde
+base-necessarily|반드시|98ZfnaPUV0AWo32f
+base-sleet|얼음 알갱이로 내리는 비|vmTbGOtttGWwynX6
+base-gale|강풍|q83tJnpubRcFVQVC
+base-whirlwind|회오리바람|S4I6XKkZgRl-t3KJ
+base-heatwave|폭염|EhrWxs0RURX-wji8
+base-sunspot|흑점|JtEMRikUYz9fGWSP
+base-blazing|타오르는|ZfuLa5AlhIaBM13f
+base-tidal|조수의|vCtLk66iNMYQYC4r
+base-seabed|해저|V8ow7b60Axfd41Da
+base-delta|삼각주|I7_hBtH_z1YqMJvL
+base-sandbank|모래톱|RnMPmEs-HsurJh2m
+base-fertile|비옥한|xxuq6R5J0DftoblU
+base-barren|척박한|8tVbPV_tSh_ujOCm
+base-daffodil|수선화|Nt-iEcc-kTMChhNd
+base-fertilizer|비료|Yqy-kLsfLB5BDnjh
+base-irrigation|관개|etOXMULpK-H5-0jk
+base-gosling|새끼 거위|RiCM6ISpxnCUp52_
+base-porcupine|호저|j9qnbapc3Md03hoN
+base-antelope|영양|IqZ15koE7oyrKIzq
+base-sealant|밀봉제|OnK907_I5hdRQym-
+base-masonry|벽돌 공사|roAUSgqZ2u06YADn
+base-quill|가시|gaEMUN3bOR4gFhNJ
+base-penmanship|글씨 쓰는 솜씨|5V7dbMJIyXu4gBqg

@@ -1,6 +1,8 @@
 # 등급별 검증 현황
 
-2026.12.25 · [검증 순서와 인수 기준](grade-validation.md) · [학습 자료 관리](content.md)
+2026.12.26 · [검증 순서와 인수 기준](grade-validation.md) · [학습 자료 관리](content.md)
+
+**자료판 2026.12.26.305**에서 7개 등급의 중복을 뺀 42,999건을 확인했다. 별칭 16건의 독립 예문 검토도 마쳤다. 재검사 대기, 미확인과 미해결 제외는 각각 0건이다. 이 수치에는 기기별 음성 품질과 [실제 베타 개방 조건](beta-status.md)이 포함되지 않는다.
 
 학습 문제에 연결되는 영어와 한국어의 의미를 검토하고 해당 버전의 출제·채점·저장 시험을 통과한 건을 센다. 자동 형식 검사만 통과한 건은 미확인에 남긴다. 완료율은 검증 완료 건수를 전체 대상으로 나눈 값에 100을 곱하고 소수 둘째 자리까지 표시한다.
 
@@ -9,18 +11,24 @@
 | Pre-A1 | 510 / 510 (100.00%) | 264 | 23 | 223 | 0 | 0 | 0 |
 | A1 | 4,002 / 4,002 (100.00%) | 1,079 | 370 | 2,553 | 0 | 0 | 0 |
 | A2 | 14,649 / 14,649 (100.00%) | 2,571 | 828 | 11,250 | 0 | 0 | 0 |
-| B1 | 11,968 / 13,045 (91.74%) | 3,001 | 246 | 9,798 | 0 | 0 | 1,077 |
-| B2 | 0 / 6,872 (0.00%) | 1,847 | 96 | 4,929 | 0 | 0 | 6,872 |
-| C1 | 0 / 3,191 (0.00%) | 1,009 | 33 | 2,149 | 0 | 0 | 3,191 |
-| C2 | 0 / 734 (0.00%) | 343 | 15 | 376 | 0 | 0 | 734 |
+| B1 | 13,045 / 13,045 (100.00%) | 3,001 | 246 | 9,798 | 0 | 0 | 0 |
+| B2 | 6,869 / 6,869 (100.00%) | 1,844 | 96 | 4,929 | 0 | 0 | 0 |
+| C1 | 3,190 / 3,190 (100.00%) | 1,008 | 33 | 2,149 | 0 | 0 | 0 |
+| C2 | 734 / 734 (100.00%) | 343 | 15 | 376 | 0 | 0 | 0 |
 
 단어 뜻·표현·문장 열은 대상 건수다. 재검사, 제외, 미확인과 완료를 합하면 등급의 전체 대상이 된다. 미집계는 기록을 읽지 못한 상태다. 아직 검증하지 않은 등급도 분모를 집계한 경우에는 완료 수 0건으로 표시한다.
 
-- 단어는 같은 철자라도 출제되는 뜻마다 한 건이다. 기본형 기준 8,132개를 별도 출제되는 활용형과 뜻까지 나눠 중복을 빼면 10,114건이다. 사전의 활용형 안내, 발음 차이, 동의어나 예문만 추가된 경우에는 건수를 늘리지 않는다.
-- 짧은 표현은 독립적인 뜻 하나, 문형 연습은 문형과 상황 조합 하나, 그 밖의 문장은 문항 ID 하나를 센다. 해설, 허용 답안, 그림에 대한 다른 묘사와 이전 교정판은 해당 문항에 포함한다. 표현 1,611건과 문장 31,278건을 합해 총 43,003건이다. 표현과 문장 원본 32,859개 중 일부 표현은 출제 뜻이 여러 개라 30건이 더해진다.
-- 최초 집계 43,015건에서 12건을 중복으로 판정했다. 철자와 품사, 허용 뜻 전체가 같으면 가장 낮은 등급에서 한 번 센다. A1의 ask·video, A2의 cool·forest, B1의 club·teamwork·emergency, B2의 approach·efficiency, C1의 efficient·expertise·negotiation이 해당한다. 같은 답이라도 각 예문은 원래 등급에서 따로 확인하고 저장 이력과 식별자를 유지한다. 별도 확인량은 로컬 집계의 `aliases`, 남은 수는 `aliasOpen`으로 추적한다.
+- 단어는 같은 철자라도 출제되는 뜻마다 한 건이다. 기본형 기준 8,132개를 별도 출제되는 활용형과 뜻까지 나눠 중복을 빼면 10,110건이다. 사전의 활용형 안내, 발음 차이, 동의어나 예문만 추가된 경우에는 건수를 늘리지 않는다.
+- 짧은 표현은 독립적인 뜻 하나, 문형 연습은 문형과 상황 조합 하나, 그 밖의 문장은 문항 ID 하나를 센다. 해설, 허용 답안, 그림에 대한 다른 묘사와 이전 교정판은 해당 문항에 포함한다. 표현 1,611건과 문장 31,278건을 합해 총 42,999건이다. 표현과 문장 원본 32,859개 중 일부 표현은 출제 뜻이 여러 개라 30건이 더해진다.
+- 최초 집계 43,015건에서 16건을 중복으로 판정했다. 철자와 품사, 허용 뜻 전체가 같으면 가장 낮은 등급에서 한 번 센다. A1의 ask·video, A2의 cool·forest, B1의 club·teamwork·emergency, B2의 approach·efficiency·appreciate·relevant·reliable, C1의 efficient·expertise·negotiation·constraint가 해당한다. 같은 답이라도 각 예문은 원래 등급에서 따로 확인하고 저장 이력과 식별자를 유지한다. 별도 확인량은 로컬 집계의 `aliases`, 남은 수는 `aliasOpen`으로 추적한다.
 - 같은 문항을 여러 번 시험해도 한 번만 센다. 교정한 뒤 확인값이 달라졌거나 공통 해설이 바뀐 항목은 재검사가 끝날 때까지 완료 수에서 뺀다.
 - 내용 검토는 AI가 수행했다. 기기 음성의 발음 품질과 실기기 사용성은 별도로 확인해야 한다. 브라우저 시험은 각 등급의 대표 경로에서 수행한다.
+
+## 일곱 등급 검토 후 재확인
+
+자료판 `2026.12.26.305`의 전 등급 자동 검사는 103건을 통과했다. 이 시험을 포함해 단위·통합 시험 359건을 통과했고, 타입 검사와 개발판 빌드, 오프라인용 파일 61개 준비를 마쳤다. PC 브라우저 274건, Chrome·WebKit 모바일 모사 468건, 모의 동기화 22건을 각각 통과했다. 초급판의 학습 대상은 19,161건이며 별칭 4건을 함께 유지한다. 전 등급에서는 별칭까지 43,015개 항목을 배포 파일과 대조한다. 아래 등급별 기록의 수치는 해당 시점의 시험 결과다.
+
+[영어·한국어 음성 검사](audio.md#자료판-20261226305의-음성-확인)에서는 초급판의 49,303개 연결과 전 등급판의 117,071개 연결을 확인했다. 문장 하나에 발음, 번역, 구절별 소리 등이 여럿 연결될 수 있다. 음성 수와 기기별 재생 횟수는 학습 자료 검증 건수에서 제외한다.
 
 ## Pre-A1
 
@@ -455,6 +463,298 @@
 - 130개 뜻을 검토했다. ran into와 ran out of를 구분하고, 컵의 이가 나간 부분과 감자칩, 심사 위원과 판사를 예문에 맞게 연결했다. 온도 범위 세 곳에는 화씨를 명시하고 line up 해설의 인용 표현을 바로잡았다.
 - [Cambridge의 require](https://dictionary.cambridge.org/pronunciation/english/require)와 [retention](https://dictionary.cambridge.org/pronunciation/english/retention)의 미국식 발음을 대조해 첫 음절을 고쳤다.
 - B1 누적 103,891개 유형 조합, 전체 자동 시험 274건, 타입 검사, 빌드와 오프라인 캐시 생성을 통과했다. G52는 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 휘발유가 다 떨어졌다는 구동사의 해설, 음성 요청, 채점과 기록 복원을 확인했다.
+
+### 18차 · 휴대전화 수신과 군 복무·성인기 표현 · 2026.12.25.18
+
+[문항과 교정판](../content/validation/3-b1-18.txt) · [해설과 연결 근거](../content/evidence/3-b1-18.txt)
+
+- 68개 뜻을 확인했다. cell reception과 스프레드시트 셀, 군 복무와 서비스 제공, 성인기까지도 한참 이어졌다는 표현을 구별했다. 스포츠 해설의 인용 표현과 필드 골 실패 문장을 고쳤다.
+- [Cambridge의 diploma](https://dictionary.cambridge.org/pronunciation/english/diploma), [ability](https://dictionary.cambridge.org/pronunciation/english/ability), [relation](https://dictionary.cambridge.org/pronunciation/english/relation)을 대조해 약한 음절과 강세를 교정했다.
+- B1 누적 104,367개 유형 조합, 전체 자동 시험 275건, 타입 검사, 빌드와 오프라인 캐시 생성을 통과했다. G53은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 성인기 예문의 채점, 해설, 음성 요청과 재실행 후 복원을 확인했다.
+
+### 19차 · 상황별 다의어와 구동사·음절 강세 · 2026.12.25.19
+
+[문항과 교정판](../content/validation/3-b1-19.txt) · [해설과 연결 근거](../content/evidence/3-b1-19.txt)
+
+- 275개 뜻을 검토했다. 진료 기록과 음반, 다리 개통과 가방 입구를 구분했다. came up with에서 더 짧은 구동사가 잘못 연결되는 문제와 from season to season을 부정사로 읽는 문제를 수정했다. 강세가 첫 음절에 놓인다는 A2 syllable 예문도 다시 확인했다.
+- 이륙·관광지·신발 밑창·간조 등의 번역을 다듬고 [Cambridge의 chimpanzee](https://dictionary.cambridge.org/pronunciation/english/chimpanzee), [overpayment](https://dictionary.cambridge.org/pronunciation/english/overpayment), [drainage](https://dictionary.cambridge.org/pronunciation/english/drainage) 등을 대조해 미국식 강세와 발음을 교정했다.
+- B1 누적 106,292개 유형 조합, 전체 자동 시험 276건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G54는 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 카피라이터의 대체 정답과 구동사, 예문 음성 요청, 기록 복원을 확인했다.
+
+### 20차 · 재면접과 온천·경력·공적 표현 · 2026.12.25.20
+
+[문항과 교정판](../content/validation/3-b1-20.txt) · [해설과 연결 근거](../content/evidence/3-b1-20.txt)
+
+- 160개 뜻을 확인했다. 동호회와 협업은 같은 뜻의 기존 별칭이라 고유 문항은 158개 늘었다. B1에 남은 미확인 별칭은 없다. second interview는 2차 면접으로, hot springs는 온천으로 풀이한다. 동일 철자의 일부 위치에만 적용되는 해설을 문장과 해당 단어의 위치로 지정하고 중복·범위 오류를 검사한다.
+- [Cambridge의 credit](https://dictionary.cambridge.org/pronunciation/english/credit)과 [admission](https://dictionary.cambridge.org/pronunciation/english/admission) 등을 대조하고 A2 신용과 B1 공로·입장도 재검사했다. 날씨와 매출 예문의 단서에서 가격을 언급하던 오류를 고쳤다.
+- B1 누적 107,412개 유형 조합, 전체 자동 시험 278건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G55는 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 지인이라는 대체 정답, 우연히 만난 상황의 해설, 예문 음성 요청과 재실행 후 기록을 확인했다.
+
+### 21차 · 감정·건강·자연과 기술 용어 · 2026.12.25.21
+
+[문항과 교정판](../content/validation/3-b1-21.txt) · [해설과 연결 근거](../content/evidence/3-b1-21.txt)
+
+- 130개 뜻을 확인했다. 한 문장에 목적격과 소유격으로 두 번 쓰인 her를 구분했고, save me a seat는 자리를 맡아 두는 상황으로 풀이했다. steady breathing을 ‘고른 호흡’으로 고치고 두 문항을 함께 확인했다.
+- [Cambridge의 network](https://dictionary.cambridge.org/pronunciation/english/network), [backup](https://dictionary.cambridge.org/pronunciation/english/backup), [hearing](https://dictionary.cambridge.org/pronunciation/english/hearing) 등을 대조하고 같은 표기를 사용한 A2 네트워크와 B1 지원의 발음도 재검사했다.
+- B1 누적 108,322개 유형 조합, 전체 자동 시험 279건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G56은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 사려 깊은 행동 예문의 채점, 해설과 음성 요청, 재실행 후 복원을 확인했다.
+
+### 22차 · 사회·거래·기술 어휘와 같은 철자의 다른 뜻 · 2026.12.25.22
+
+[문항과 교정판](../content/validation/3-b1-22.txt) · [해설과 연결 근거](../content/evidence/3-b1-22.txt)
+
+- 202개 뜻의 예문·번역·채점 후보와 학습 해설을 다시 읽었다. 홈팀의 lead와 입찰 대상이 낙찰되는 went to, 파일이 용량을 차지하는 takes up 등에서 해당 표현의 설명이 먼저 보이도록 했다. 면접·책상 정리·게임·스포츠 번역도 다듬었다.
+- [Cambridge의 outbid](https://dictionary.cambridge.org/pronunciation/english/outbid)와 [terabyte](https://dictionary.cambridge.org/pronunciation/english/terabyte) 등을 참고해 미국식 강세와 음소를 교정했다. 앞서 확인한 A2의 insecure·pickup 3개 뜻과 B1의 engagement·directory 2개 뜻도 다시 확인했다.
+- B1 누적 109,736개 유형 조합, 전체 자동 시험 280건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G57 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 muggy의 대체 정답, left the fan on의 풀이와 재시작 후 기록을 확인했다.
+
+### 23차 · 일상·고용·환경 어휘와 동작을 나타내는 구 · 2026.12.25.23
+
+[문항과 교정판](../content/validation/3-b1-23.txt) · [해설과 연결 근거](../content/evidence/3-b1-23.txt)
+
+- 126개 뜻에서 예문·허용 답안·문맥별 해설을 대조했다. 처리 시설을 가리키는 plant, 재택근무, 환불 처리와 갑작스러운 폭우를 만나는 표현을 연결했다. thrill의 단서와 publicity의 번역도 예문에 맞췄다.
+- [Cambridge의 outreach](https://dictionary.cambridge.org/pronunciation/english/outreach)와 [saltwater](https://dictionary.cambridge.org/pronunciation/english/saltwater) 등을 참고해 음절 경계와 강세를 교정했다.
+- B1 누적 110,618개 유형 조합, 전체 자동 시험 281건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G58 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 downpour의 대체 정답, got caught in의 뜻, 예문 읽기 요청과 오프라인 재실행을 확인했다.
+
+### 24차 · 도구·공연·운동·교통과 B1 마감 · 2026.12.25.24
+
+[문항과 교정판](../content/validation/3-b1-24.txt) · [해설과 연결 근거](../content/evidence/3-b1-24.txt)
+
+- 마지막 118개 뜻에서 예문, 대체 정답, 활용형, 한국어 풀이와 강세를 확인했다. 독주자의 take a bow와 바이올린 연주자의 bow, 운동 경기와 공연, 화씨 기온과 연도를 구분했다. [Cambridge의 accelerator](https://dictionary.cambridge.org/pronunciation/english/accelerator)와 [pentagon](https://dictionary.cambridge.org/pronunciation/english/pentagon) 등 발음 표기도 대조했다.
+- 고유 대상 13,045건, 별도 예문을 가진 중복 3건까지 13,048건을 검사했다. 미확인·재검사·제외·미확인 별칭은 모두 0건이다. 다시 미확인으로 바뀌면 자동 시험이 실패하도록 했다. 기기 음성 자체의 품질과 개별 실기기 환경은 이 집계에서 다루지 않는다.
+- B1 누적 111,444개 유형 조합, 전체 자동 시험 282건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G59 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 hitter의 대체 정답, came up to bat의 해설, 예문 읽기 요청과 오프라인 복원을 확인했다.
+
+## B2
+
+### 1차 · 주문·집안일·길 안내와 방문 · 2026.12.25.101
+
+[문항과 교정판](../content/validation/4-b2-1.txt) · [해설과 연결 근거](../content/evidence/4-b2-1.txt)
+
+- 9개 문형과 주문 83종, 집안일 20종, 장소 77종을 조합한 긴 문장 569개를 검토했다. 77건의 wrong direction을 ‘길을 잘못 들다’로 수정하고 결제 관련 주문 단위가 중복되는 3건을 고쳤다. 기존 80건의 출제 문구를 보존했다.
+- 이중 청구를 수동태로, had been walking을 과거완료진행으로 연결했다. changed tables, went through, on their end, hours의 문맥이 맞는지 확인했다. 예전 tables 단독 풀이와 겹치던 부분은 숙어 하나만 남는지 검사했다.
+- B2 누적 5,121개 유형 조합, 전체 자동 시험 284건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G60 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 감자튀김 결제에 관한 영작과 구절별 해설, 오프라인 재실행을 확인했다.
+
+### 2차 · 직장·학교·디지털 기기와 일정 · 2026.12.25.102
+
+[문항과 교정판](../content/validation/4-b2-2.txt) · [해설과 연결 근거](../content/evidence/4-b2-2.txt)
+
+- 1,121개 문항에서 동작 203종과 각 문형의 본문·구절·대체 답안을 대조했다. 목요일까지라는 by Thursday, 계좌 잔액, 과거분사 read의 발음과 ‘빠진’ 및 ‘놓치다’가 나란히 등장하는 missing을 구분했다. 결제 내역과 입금 내역을 통일하고 단순한 일에도 처음부터 다시 해야 한다던 맥락을 교정했다.
+- 정중한 업무 부탁에 주문 표현을 소개하는 문법 카드가 연결된 점도 바로잡았다. 같은 두 문형을 쓴 B1 144건은 원문·정답·다른 풀이가 그대로인지 대조한 후 새 문법 설명으로 다시 확인했다.
+- B2 누적 15,210개 유형 조합, 전체 자동 시험 285건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G61 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 missing 두 곳의 서로 다른 뜻과 동사원형 표시, 영작 채점과 오프라인 재실행을 확인했다.
+
+### 3차 · 감정·날씨·운동과 여가 · 2026.12.25.103
+
+[문항과 교정판](../content/validation/4-b2-3.txt) · [해설과 연결 근거](../content/evidence/4-b2-3.txt)
+
+- 781건을 검토했다. 59개 감정 표현을 평서·가정·회상과 면접 후 질문 등에서 비교하고 한국어의 겹치는 서술어를 정리했다. 기간과 시점, 집을 나와 독립하는 상황, 표정과 말투로 기분을 알아차리는 뜻도 구별했다.
+- 294건의 교정 전 출제판을 유지했다. 이 중 25건은 give going … a try 등의 중첩을 풀어 persuade와 부정사로 표현했다. 새 문장과 예전 문장에 각각 알맞은 해설이 열리는지 자동 검사한다.
+- B2 누적 22,239개 유형 조합, 전체 자동 시험 286건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G62 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 새 식당에 가 보라는 문장의 영작 채점과 try의 문맥별 뜻, 부정사 해설, 오프라인 재실행을 확인했다.
+
+### 4차 · 공공 문제 토론과 직업 · 2026.12.25.104
+
+[문항과 교정판](../content/validation/4-b2-4.txt) · [해설과 연결 근거](../content/evidence/4-b2-4.txt)
+
+- 주제 60개와 직업 68개로 만든 1,477건을 대조했다. digital divide는 정보 격차, urban planner는 도시 계획가로 풀이했다. 토론자가 받는 질문과 주어 역할을 하는 what절, 앞서 말한 직업을 가리키는 one, 접속사와 전치사도 확인했다.
+- 소개받는 방향, 수자원 이용 여건, 직업 선택의 가정과 오후 시간 등 259건의 한국어 교정 전후를 구분했다. 기사 추천을 정중히 부탁하는 문형은 같은 문형의 B1 34건도 함께 대조했다. 다른 내용과 연결이 그대로인지 확인한 뒤 설명을 갱신했다. access to를 묶어 읽는 다섯 종류는 독립된 부정사로 보이지 않는지도 확인했다.
+- B2 누적 35,532개 유형 조합, 전체 자동 시험 287건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G63 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 토론자가 정보 격차에 관한 질문에 답한다는 문장의 영작 채점, 문맥 및 시제 해설, 오프라인 재실행을 확인했다.
+
+### 5차 · 쇼핑·분실물·증상·습관·여행 예약 · 2026.12.25.105
+
+[문항과 교정판](../content/validation/4-b2-5.txt) · [해설과 연결 근거](../content/evidence/4-b2-5.txt)
+
+- 988건을 검토했다. 배송 기사와 사용자가 쓰던 제품의 관계, 분실물 접수, ‘목 안쪽 쪽’의 겹말과 증상이 나타나는 표현, 가정과 예약 대상별 영어 명칭을 수정했다. 402건의 기존 출제판은 보존했다.
+- was trying과 was having이 같은 문장에서 과거진행과 동명사를 나타내는 경우, 증상의 have got, 할인가와 원래의 결제 수단, 예약에 쓰인 수동태를 구분했다. 원래 받은 영수증의 original이 ‘원본’으로 연결되던 경우도 교정했다.
+- B2 누적 44,424개 유형 조합, 전체 자동 시험 292건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G64 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 통증 변화에 관한 장문 영작과 과거완료, faded의 문맥상 뜻, 오프라인 재실행을 확인했다.
+
+### 6차 · 독립 표현과 문장 · 건강, 주거, 주문, 여행 · 2026.12.25.106
+
+[문항과 교정판](../content/validation/4-b2-6.txt) · [해설과 연결 근거](../content/evidence/4-b2-6.txt)
+
+- 표현 18건과 문장 71건을 검토했다. make sense의 한국어와 대체 표현, 맥박을 기록하는 문장, 집을 보러 갈 때의 표현을 다듬었다. 번역이나 문항이 바뀐 8건은 기존 문제의 문구와 채점 규칙을 다시 불러온다.
+- 주문에서 may have misunderstood를 과거의 가능성으로, called it을 이름을 부르는 뜻으로 풀이한다. 달리기, 특선 메뉴, 예약한 자리와 시간 표현의 연결을 확인했다. 자동 시험은 음원 제작 중 시간 제한에 걸린 검사를 개별로 다시 실행한 결과를 합산했다.
+- B2 누적 45,225개 유형 조합, 전체 자동 시험 301건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G65 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 달리기 후 맥박 기록 문장의 입력 채점, 해설, 저장과 오프라인 재실행을 확인했다.
+
+### 7차 · 판단·학업·건강·직장 어휘와 뜻이 겹치는 답안 · 2026.12.25.107
+
+[문항과 교정판](../content/validation/4-b2-7.txt) · [해설과 연결 근거](../content/evidence/4-b2-7.txt)
+
+- 260개 뜻과 각 예문을 확인했다. appreciate, reliable, relevant의 같은 뜻에 빠졌던 허용 답안을 양쪽에 맞췄다. 대표 뜻과 저장 키, 별도 예문은 유지하고 중복 통계는 세 건 줄였다. 이 중 이번 묶음의 별칭은 두 건이며 고유 대상 258건을 추가했다.
+- 수학의 식, 교향곡, 항소와 불만 접수 같은 문맥을 구분했다. ‘기절할 것 같았다’는 과거 시점의 예상으로, 이진법을 묻는 문장은 숫자를 포함한 주어 뒤까지 한 의문문으로 읽는다. 가격을 끌어올리는 표현과 used camera의 중고 의미도 확인했다.
+- [overcharge](https://dictionary.cambridge.org/pronunciation/english/overcharge), [tissue](https://dictionary.cambridge.org/pronunciation/english/tissue), [pristine](https://dictionary.cambridge.org/pronunciation/english/pristine) 등 미국식 발음의 강세와 모음을 대조했다. 음성 합성물과 실기기 출력의 확인은 별도로 진행한다.
+- B2 누적 47,045개 유형 조합, 전체 자동 시험 306건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G66 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 이진법의 뜻 채점과 예문 듣기 요청, 표기법 풀이, 연결을 끊고 다시 열었을 때의 결과 유지를 확인했다.
+
+### 8차 · 정부·법률·경제·자연과 수학 용어 · 2026.12.25.108
+
+[문항과 교정판](../content/validation/4-b2-8.txt) · [해설과 연결 근거](../content/evidence/4-b2-8.txt)
+
+- 뜻 262건을 확인했다. [repay](https://dictionary.cambridge.org/pronunciation/english/repay)의 과거형과 과거분사를 repaid로 바로잡고 [learned](https://dictionary.cambridge.org/pronunciation/english/learned)의 형용사 발음, [carousel](https://dictionary.cambridge.org/pronunciation/english/carousel)의 강세를 확인했다.
+- 아르마딜로가 마당에서 땅을 파는 예문이 식사를 시작하는 관용구로 연결되지 않게 했다. 유죄 판결과 가석방, 선거와 입법, 상환과 보조금, 지형과 생물, 악기·스포츠·수학 용어를 문맥별로 대조했다. B1 stump에도 나오는 도끼를 기대어 놓는 예문은 양쪽을 다시 읽고 B1의 해설 근거도 갱신했다.
+- 첫 회귀 시험에서 이 공유 예문 때문에 B1 변경을 알린 시험 세 건을 포함해 검증 시험 묶음 79건을 재실행했다. 음성 생성과 동시 실행 중 시간 제한을 넘긴 브라우저 시험은 한 번에 하나씩 다시 실행했다.
+- B2 누적 48,879개 유형 조합, 전체 자동 시험 307건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G67 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 repaid로 검색해 repay의 다른 허용 답안을 채점하고 전액 상환 예문의 오디오 요청과 풀이, 오프라인 복원을 확인했다.
+
+### 9차 · 강세에 따라 달라지는 발음과 문장 속 뜻 · 2026.12.25.109
+
+[문항과 교정판](../content/validation/4-b2-9.txt) · [해설과 연결 근거](../content/evidence/4-b2-9.txt)
+
+- 별칭 efficiency를 포함해 266건을 대조하고 고유 대상 265건을 더했다. learned가 과거 동사일 때의 발음과 radio waves의 뜻을 연결하고, 보어로 쓰인 entertaining을 진행형으로 표시하던 문제를 고쳤다.
+- [overlook](https://dictionary.cambridge.org/pronunciation/english/overlook), [inventory](https://dictionary.cambridge.org/pronunciation/english/inventory) 등의 미국식 발음과 강세를 확인했다.
+- The cast took a bow.에서 숙어 풀이가 bow의 개별 뜻을 가린 문제를 발견했다. took에서 전체 표현을 풀이하고 bow를 따로 눌러 인사를 확인할 수 있게 했다. A2 인사와 B2 출연진의 연결을 다시 확인했다.
+- B2 누적 50,741개 유형 조합, 전체 자동 시험 308건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G68 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 간과하다의 다른 허용 답안인 놓치다를 채점하고 강세 표시와 예문 음성 요청, 오프라인 복원을 확인했다.
+
+### 10차 · 동물의 새끼를 세는 단위와 수동태·과거형 구별 · 2026.12.25.110
+
+[문항과 교정판](../content/validation/4-b2-10.txt) · [해설과 연결 근거](../content/evidence/4-b2-10.txt)
+
+- 다의어와 전문 어휘 등 241건을 대조했다. litter가 쓰레기·한배에서 태어난 새끼들을 가리킬 때의 차이와 수동태 앞의 부사 highly를 확인했다. 보어인 overwhelming을 동작으로 해설하던 부분을 고쳤다.
+- 현재형과 철자가 같은 과거형 read에 /rɛd/를 연결하고, 양보의 접속사 as는 기존 진도 식별자를 유지한 채 물결표를 넣은 답도 받는다. 힌트에 정답이 드러나지 않는지 확인했다.
+- 동시 실행 중 손상된 백업을 차단하는 D05 한 건이 5초를 넘겼다. 제한을 유지한 채 백업 시험 파일을 따로 재실행해 5건 모두 통과했다.
+- B2 누적 52,428개 유형 조합, 전체 자동 시험 309건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G69 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 litter의 다른 뜻을 검색해 대체 정답을 채점하고 새끼 네 마리를 한배에 낳았다는 해설과 음성 요청, 오프라인 복원을 확인했다.
+
+### 11차 · 지형과 자연 현상, 식재료, 수학 용어 · 2026.12.25.111
+
+[문항과 교정판](../content/validation/4-b2-11.txt) · [해설과 연결 근거](../content/evidence/4-b2-11.txt)
+
+- 234건을 대조했다. 해안선을 따라 구불구불 이어지는 길의 winds와 바람을 구별했다. 숲이 사라지고 탁 트인 초원이 나타나는 예문은 gave way to를 묶고 open을 형용사로 설명한다.
+- 명사 [setup](https://dictionary.cambridge.org/pronunciation/english/setup)의 강세를 고친 뒤 B1의 행사 준비와 프린터 설치, B2의 장비 구성을 각각 재검증했다. B1 두 건의 확인값을 갱신한 뒤 검증 시험 파일 82건을 다시 통과했다.
+- [quadratic](https://dictionary.cambridge.org/pronunciation/english/quadratic)의 강세 모음과 [cumin](https://dictionary.cambridge.org/pronunciation/english/cumin)의 미국식 소리를 확인하고 발음기호를 고쳤다. 이차방정식 예문의 learned는 배우다의 과거형으로 확인했다.
+- B2 누적 54,066개 유형 조합, 전체 자동 시험 310건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G70 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 험준한을 대체 정답으로 채점하고 winds가 이어지는 길을 설명하는 발음과 뜻, 듣기 요청과 오프라인 복원을 확인했다.
+
+### 12차 · 첫 수업과 일등석을 구별하는 문맥 풀이 · 2026.12.26.112
+
+[문항과 교정판](../content/validation/4-b2-12.txt) · [해설과 연결 근거](../content/evidence/4-b2-12.txt)
+
+- 별칭 두 건을 포함한 237건을 대조하고 고유 대상 235건을 더했다. 첫 통계 수업의 first class와 비행기 표의 first-class를 구별했다. 한 문장에서 두 번 쓰인 her를 목적격과 소유격으로 각각 연결했다.
+- 명사 [original](https://dictionary.cambridge.org/pronunciation/english/original)의 발음 표기를 고친 뒤 B1의 원래의·독창적인 예문 두 건을 다시 검증했다. 감탄문 What an도 따로 풀이한다. [procure](https://dictionary.cambridge.org/pronunciation/english/procure)의 강세 앞 모음을 바로잡았다.
+- 통계학 검색어가 세 문제를 찾는 동작을 확인하고 단일 문제를 여는 시험에 정확히 일치 조건을 추가했다.
+- B2 누적 55,725개 유형 조합, 전체 자동 시험 311건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G71 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 첫 통계 수업의 어휘 해설, 예문 듣기 요청과 오프라인 풀이 복원을 확인했다.
+
+### 13차 · 명사와 동사에 따라 달라지는 강세와 수강·법안 통과 문맥 · 2026.12.26.113
+
+[문항과 교정판](../content/validation/4-b2-13.txt) · [해설과 연결 근거](../content/evidence/4-b2-13.txt)
+
+- 단어와 뜻 188건을 검증했다. [relay](https://dictionary.cambridge.org/pronunciation/english/relay)는 소식을 전달하는 동사에서 뒤 음절에 강세가 오도록 구분했다. [nominate](https://dictionary.cambridge.org/pronunciation/english/nominate)의 끝소리도 교정했다.
+- 수학 과목을 듣는 take, 의회가 법안을 통과시키는 pass를 해당 문맥에 맞게 연결했다. upturn, networking, legislature, hornet의 허용 답안을 점검했다.
+- B2 누적 57,041개 유형 조합, 전체 자동 시험 316건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G72 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 소식을 전하는 동사의 발음 기호, 예문 재생 요청과 풀이 복원을 확인했다.
+
+### 14차 · 동사 abuse와 overload의 발음과 완료 시제 · 2026.12.26.114
+
+[문항과 교정판](../content/validation/4-b2-14.txt) · [해설과 연결 근거](../content/evidence/4-b2-14.txt)
+
+- 마지막 161건에서 [abuse](https://dictionary.cambridge.org/pronunciation/english/abuse)의 동사 끝소리 /z/와 [overload](https://dictionary.cambridge.org/pronunciation/english/overload)의 동사 강세를 교정했다. whose가 가리키는 반려동물과 주인의 관계를 설명한다.
+- has significantly reduced를 현재완료로 연결하고 reduced hours처럼 명사를 꾸미는 때와 구분한다. 계약과 수축을 나타내는 contract, masonry, quotation, citation의 발음 표기와 허용 답안을 점검했다.
+- B2 단어 1,844건, 숙어 96건, 문장 4,929건을 모두 대조했다. 미확인, 변경, 보류, 미확인 별칭은 각각 0건이다.
+- B2 누적 58,168개 유형 조합, 전체 자동 시험 317건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G73 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 학대하다의 동사 발음 기호와 예문 듣기 요청, 채점 결과 유지를 확인했다.
+
+## C1
+
+### 1차 · 도치, 간접 요청과 회의에서 한 사람을 가리키는 they · 2026.12.26.201
+
+[문항과 교정판](../content/validation/5-c1-1.txt) · [해설과 연결 근거](../content/evidence/5-c1-1.txt)
+
+- 식당과 교통, 기기, 수업, 업무 문장 639건을 검증했다. what, Much as, Provided that, Not until, 문장 끝의 단수 they 등을 문맥으로 풀이했다. 독해 과제와 회의 상황 등 225건에서 문구나 번역을 다듬고 이전 문항을 보존했다.
+- 첫 화면 시험에서 80글자를 넘는 영어 문장을 검색하면 뒷부분이 잘려 다른 문제까지 섞였다. 프로필이 허용하는 3,000자까지 입력하도록 바꾼 뒤 G74에서 문장 전체가 유지되는지 확인했다.
+- C1 누적 5,751개 유형 조합, 전체 자동 시험 319건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G74 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 심화 장문 전체로 한 문제를 찾아 영작, 해설 확인 후 저장한 답이 복원되는 것을 확인했다.
+
+### 2차 · 감정과 취미, 쇼핑 문맥 · 2026.12.26.202
+
+[문항과 교정판](../content/validation/5-c1-2.txt) · [해설과 연결 근거](../content/evidence/5-c1-2.txt)
+
+- 525건을 검토했다. 불안한 기분을 중복해서 말한 번역을 다듬고 노래 연습, how little time, While과 쇼핑할 때 금액을 뜻하는 amount의 해설을 보완했다. 수정한 180건은 이전 화면과 답을 복원한다.
+- 사진 찍기와 짧게 쉬기의 해설을 보완한 후 pictures, short, breaks의 뜻 연결을 다시 대조했다. 이 묶음만으로는 짧은 표현의 객관식 보기가 부족해 아래 3차와 합쳐 판정했다. G75에서 가격 맞추기 영작과 저장·복원을 확인했다.
+
+### 3차 · 직업과 사회 이슈의 고급 문장 · 2026.12.26.203
+
+[문항과 교정판](../content/validation/5-c1-3.txt) · [해설과 연결 근거](../content/evidence/5-c1-3.txt)
+
+- 943건을 검증하고 155건의 한국어 풀이를 조정했다. 저를 누구에게 소개해 달라는 요청, 물을 쓸 수 있는 환경, 공공 공간과 신문의 지면을 구분했다. learned는 동사 과거형의 발음을 표시한다.
+- 같은 how much 구문을 사용하는 B2 직업 문장 68건을 다시 대조했다. C1 2차와 3차는 함께 검사했다. 네 가지 보기는 같은 등급의 검증된 표현만 쓴다.
+- C1 누적 18,963개 유형 조합, 전체 자동 시험 321건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G76 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 인터뷰 영작의 배웠다와 인상 깊었다의 해설, 저장한 정답의 복원을 확인했다.
+
+### 4차 · 개별 표현과 문장 · 2026.12.26.204
+
+[문항과 교정판](../content/validation/5-c1-4.txt) · [해설과 연결 근거](../content/evidence/5-c1-4.txt)
+
+- 표현 2건과 문장 73건의 원문, 번역, 해설, 다른 정답과 끊어 읽기를 대조했다. 가방이 하나 더 있다는 뜻의 for a second bag에서 잠깐이라는 해설을 없앴다. further delays의 추가 지연과 remains open의 유효한 제안을 구별했다.
+- was reassuring은 형용사로, was deeply disappointed by는 수동태로 표시한다. 부정 축약형을 쓴 가정법 도치, 알지 못하는 사람을 가리키는 complete strangers, 장소를 설명하는 downtown의 풀이도 점검했다.
+- C1 누적 19,638개 유형 조합, 전체 자동 시험 322건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G77 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 안심이 되는 목소리의 영작, 형용사 해설과 정답 복원을 확인했다.
+
+### 5차 · 연구·업무·감정·자연 어휘 · 2026.12.26.205
+
+[문항과 교정판](../content/validation/5-c1-5.txt) · [해설과 연결 근거](../content/evidence/5-c1-5.txt)
+
+- 기존 C1 단어 중 영어 예문과 한국어가 없던 844개에만 812쌍을 연결했다. 이번에 의미·출제·예문을 함께 판정한 297건에서 언어의 습득과 기업 인수, 유죄 판결과 확신, 토론을 주재하는 chair 등을 대조했다. 나머지는 후속 묶음에서 판정한다.
+- [coordinate](https://dictionary.cambridge.org/pronunciation/english/coordinate)는 동사 끝소리로 수정하고 배송을 조율하다는 답도 인정한다. 명사 [transplant](https://dictionary.cambridge.org/pronunciation/english/transplant)와 [recount](https://dictionary.cambridge.org/pronunciation/english/recount)는 첫 음절에 강세를 둔다. 예문 전체 검사에서 빠진 25개 말에 대해 acquitted의 자음 중복 활용과 나머지 24개 말의 본문별 해설을 보완한 후 이번 묶음 13건의 해설을 다시 확인했다.
+- C1 누적 21,717개 유형 조합, 전체 자동 시험 323건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G78 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 조율하다의 채점, 표시 발음, 배송 예문의 재생 요청과 오프라인 재실행 후 복원을 확인했다.
+
+### 6차 · 학업·업무·의료의 문맥과 중복 확인 · 2026.12.26.206
+
+[문항과 교정판](../content/validation/5-c1-6.txt) · [해설과 연결 근거](../content/evidence/5-c1-6.txt)
+
+- 원문 220건을 검토했다. expertise, efficient, negotiation은 앞 등급의 대표 뜻과 대조했다. constraint 두 뜻 모두 제약과 제한 조건을 가리켜 허용 답을 일치시켰다. 예문과 기존 문항 키는 보존했다. C1 집계는 3,191건에서 3,190건으로, 이번에 더한 고유 항목은 216건으로 정리했다.
+- 참여할 동기가 있는지 물을 때 have to를 의무로, promising이 전망이 좋다는 뜻일 때 진행형으로 잘못 보이던 부분을 수정했다. [elaborate](https://dictionary.cambridge.org/pronunciation/english/elaborate)의 동사 발음과 수업에서 쓰는 ‘자세히 설명하다’, ‘상세히 설명하다’를 확인했다. [simulate](https://dictionary.cambridge.org/pronunciation/english/simulate)와 명사 [expatriate](https://dictionary.cambridge.org/pronunciation/english/expatriate)도 품사에 맞춰 보완했다.
+- C1 누적 23,257개 유형 조합, 전체 자동 시험 324건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G79 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 elaborate의 채점, 발음 표기, 예문의 재생 요청과 복원을 확인했다.
+
+### 7차 · 행정·사회·자연 용어 · 2026.12.26.207
+
+[문항과 교정판](../content/validation/5-c1-7.txt) · [해설과 연결 근거](../content/evidence/5-c1-7.txt)
+
+- 204건에서 판사가 사건을 심리하고 신청을 기각하는 표현과 직원이 의무를 이행하는 문장을 대조했다. 기한을 지키는 meet, 판정이나 결정을 뒤집는 [overturn](https://dictionary.cambridge.org/pronunciation/english/overturn), 제안에 대한 반발을 나타내는 backlash를 확인했다.
+- 학식이 깊다는 형용사와 배웠다는 동사를 구분했다. [iguana](https://dictionary.cambridge.org/pronunciation/english/iguana)와 [platypus](https://dictionary.cambridge.org/pronunciation/english/platypus)의 첫소리와 끝음절을 다듬고, 꽃이 연못을 따라 늘어선 line과 동물을 발견한 spotted를 확인했다.
+- C1 누적 24,685개 유형 조합, 전체 자동 시험 325건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G80 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 이구아나의 뜻과 발음 표기, 예문 재생 요청과 답 복원을 확인했다.
+
+### 8차 · 과학·행정·기술 용어와 문맥별 뜻 · 2026.12.26.208
+
+[문항과 교정판](../content/validation/5-c1-8.txt) · [해설과 연결 근거](../content/evidence/5-c1-8.txt)
+
+- 229건에서 around the clock을 24시간 내내, takes place를 이루어진다고 묶었다. 검사에서 확인하는 signs는 징후, 프로그래밍에서 strings는 문자열, 수학의 point는 점, 손해배상 예문의 두 damages는 배상금으로 설명한다.
+- [interoperate](https://dictionary.cambridge.org/pronunciation/english/interoperate), [empirical](https://dictionary.cambridge.org/pronunciation/english/empirical), [severance](https://dictionary.cambridge.org/pronunciation/english/severance), [inquiry](https://dictionary.cambridge.org/pronunciation/english/inquiry)의 미국식 모음·강세와 해석을 확인했다. 감탄을 유발하는 형용사 astonishing을 진행형으로 풀이하는 문제도 고쳤다.
+- C1 누적 26,288개 유형 조합, 전체 자동 시험 326건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G81 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 연동되다의 정답 인정, 발음 표기, 예문 듣기 요청과 새로고침 후 복원을 확인했다.
+
+### 9차 · 계약·재판·자연 관찰과 전 범위 재시험 · 2026.12.26.209
+
+[문항과 교정판](../content/validation/5-c1-9.txt) · [해설과 연결 근거](../content/evidence/5-c1-9.txt)
+
+- 마지막 62건에서 협박 행위를 신고한 목격자가 직접 피해를 보았다고 해석하던 번역을 수정했다. 연구의 함의를 우리말로 풀어 썼다. 유언장, 무죄 평결, [acquit](https://dictionary.cambridge.org/dictionary/english/acquit)의 과거형과 진행형, 전신 마취, 차별 금지와 경기 취소를 문맥에 맞게 표시한다.
+- 명사 sanction의 승인과 동사의 제재를 구별하고 [distribution](https://dictionary.cambridge.org/pronunciation/english/distribution), [parameter](https://dictionary.cambridge.org/pronunciation/english/parameter)의 강세와 모음을 다듬었다. C1의 단어 뜻 1,008건과 표현 33건, 문장 2,149건 및 별칭 4건을 확인했다. Pre-A1부터 C1까지 고유 42,265건에 미확인, 재검사, 미해결 제외, 미확인 별칭이 남지 않았다.
+- C1 누적 26,722개 유형 조합, 전체 자동 시험 327건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G82 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 무죄를 선고하다의 입력, 혐의의 뜻과 예문 재생 요청, 오프라인 답 복원을 확인했다.
+
+## C2
+
+### 1차 · 마감일 가정과 공공 쟁점에 관한 토론 · 2026.12.26.301
+
+[문항과 교정판](../content/validation/6-c2-1.txt) · [해설과 연결 근거](../content/evidence/6-c2-1.txt)
+
+- 32개 문형의 공통 문장과 상황별 영어·한국어 조합 325건을 대조했다. 마감일 가정 34건의 Were 도치와 양보 표현, 견해를 나타내는 views on과 두 견해가 갈리는 지점, 화자를 가리키는 her를 구별했다.
+- 깨끗한 물을 쓸 수 있는 여건과 권리를 구분했다. 선거권 박탈 등 네 쟁점은 행위 자체가 바람직하다는 뜻으로 오해하지 않도록 ‘중요한 문제’로 옮겼다. 번역이나 직독직해를 바꾼 53건은 이전 문제를 복원할 수 있게 31차 교정에 남겼다.
+- C2 누적 2,925개 유형 조합, 전체 자동 시험 329건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G83 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 가정법 장문의 전체 입력, 도치 설명과 오프라인 복원을 확인했다.
+
+### 2차 · 독립 표현과 시민·직장·기술 문장 · 2026.12.26.302
+
+[문항과 교정판](../content/validation/6-c2-2.txt) · [해설과 연결 근거](../content/evidence/6-c2-2.txt)
+
+- 66건의 원문과 별도 허용 답안, 예문을 대조했다. public scrutiny를 많은 사람이 내용을 꼼꼼히 살펴봤다고 풀어 쓰고 예전 번역을 보존했다. 청문회 휴회, 동의가 강압으로 얻어진 상황, 개정안 제출, 유죄 판결 파기에 쓰인 수동 표현과 시점을 구별했다.
+- 증인의 진술을 뒷받침하는 backed up, 선거권 박탈을 줄이는 curb, 반대 내용을 잇는 yet, 신뢰의 대상으로 쓰인 in을 문맥별로 연결했다. 기술 주제에서는 정밀도와 정확도, 처리량과 지연 시간, 아직 결론이 나지 않은 문제를 구별했다.
+- C2 누적 3,519개 유형 조합, 전체 자동 시험 330건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G84 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 의장이 회의가 끝난 뒤 누락을 발견하는 문장의 도치 설명과 저장된 풀이 복원을 확인했다.
+
+### 3차 · 연구·업무·공공 분야의 발음과 문맥 · 2026.12.26.303
+
+[문항과 교정판](../content/validation/6-c2-3.txt) · [해설과 연결 근거](../content/evidence/6-c2-3.txt)
+
+- C2 343개 뜻 중 예문이 없던 332개에 예문 327쌍을 보완했다. 5쌍은 서로 관련된 두 단어의 차이를 한 문장으로 보여 준다. 표제어나 출제 문항을 늘리지 않았다. 전체 표기 8,466개와 영어·한국어 예문 8,886쌍을 검사했다. 각 뜻의 의미 검토는 아래 세 차례에 나눠 센다.
+- 첫 80건에서 이사와 이동, 정보의 확산과 바르기, 모집단과 인구, 센서 측정값과 독서를 구분했다. [underpin](https://dictionary.cambridge.org/dictionary/english/underpin)의 과거·진행형과 [overhaul](https://dictionary.cambridge.org/pronunciation/english/overhaul)의 동사 강세, [gerrymandering](https://dictionary.cambridge.org/pronunciation/english/gerrymandering)의 미국식 강세를 확인했다.
+- C2 누적 4,079개 유형 조합, 전체 자동 시험 331건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G85 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 underpinned 검색, 뒷받침하다 채점과 해설·재생 요청·답 복원을 확인했다.
+
+### 4차 · 회의·부동산·고용과 기술 분야 · 2026.12.26.304
+
+[문항과 교정판](../content/validation/6-c2-4.txt) · [해설과 연결 근거](../content/evidence/6-c2-4.txt)
+
+- 113건에서 회의에서 정식으로 제안하는 move와 규칙을 어기는 break를 확인했다. 소송의 증인, 가게의 자금난, 숙박에 부과하는 금액, 도입을 가로막는 장벽을 문맥에 맞게 표시한다.
+- [impasse](https://dictionary.cambridge.org/pronunciation/english/impasse)의 첫 음절 강세와 [remuneration](https://dictionary.cambridge.org/pronunciation/english/remuneration), [repudiate](https://dictionary.cambridge.org/pronunciation/english/repudiate)의 모음·강세를 확인했다. barriers to change의 change는 명사로 설명한다.
+- C2 누적 4,870개 유형 조합, 전체 자동 시험 332건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G86 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 휴회하다의 대체 정답, 정식으로 제안하다의 뜻과 예문 재생 요청, 답 복원을 확인했다.
+
+### 5차 · 법률·금융·교육과 사회 · 2026.12.26.305
+
+[문항과 교정판](../content/validation/6-c2-5.txt) · [해설과 연결 근거](../content/evidence/6-c2-5.txt)
+
+- 150건에서 법정의 transcript는 녹취록, 승진 제도에서 promotion은 승진, 작업 단계의 stage는 단계로 표시한다. train services와 high reading은 열차 운행과 높은 측정값으로 묶었다. 7개 등급의 미확인, 변경, 미해결 제외, 확인 대기 별칭이 하나라도 있으면 회귀 시험이 실패한다.
+- [annul](https://dictionary.cambridge.org/dictionary/english/annul)은 둘째 음절에 강세를 두고 annulled와 annulling에서 l을 겹쳐 쓴다. [backlog](https://dictionary.cambridge.org/pronunciation/english/backlog)의 /k/ 누락과 [understate](https://dictionary.cambridge.org/pronunciation/english/understate), [undermine](https://dictionary.cambridge.org/pronunciation/english/undermine)의 강세를 바로잡았다.
+- C2 누적 5,920개 유형 조합, 전체 자동 시험 333건, 타입 검사, 빌드와 오프라인 캐시 생성이 통과했다. G87 시험은 PC Chrome과 Chrome·WebKit 모바일 모사 3건에서 annulled 검색, 본뜻의 채점, 발음 표시와 예문 재생 요청, 답 복원을 확인했다.
 
 ## 검증 기록을 앱에서 읽는 과정
 

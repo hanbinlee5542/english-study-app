@@ -1,18 +1,22 @@
 import { useEffect,useRef,useState } from 'react'
 import { Keyboard,Mic,Square } from 'lucide-react'
-import { silence } from '../voice'
+import { recognitionCue,silence } from '../voice'
+import {appleMobile} from '../media/clips'
 import {Dialog} from './primitives'
+import {useApp} from '../app'
 
 type Recognition={
  lang:string;interimResults:boolean;continuous:boolean;start:()=>void;abort:()=>void;stop:()=>void
+ onstart?:(()=>void)|null
  onresult:((e:{results:{transcript:string}[][]})=>void)|null
  onerror:((e:{error:string})=>void)|null
  onend:(()=>void)|null
 }
 const w=window as typeof window & {SpeechRecognition?:new()=>Recognition,webkitSpeechRecognition?:new()=>Recognition}
 const Recognizer=w.SpeechRecognition||w.webkitSpeechRecognition
-let consent=false
+let consentFor:string|undefined
 function release(r:Recognition,stop=false){
+ r.onstart=null
  r.onresult=null
  r.onend=null
  r.onerror=null
@@ -44,21 +48,35 @@ function recognitionError(code:string){
  }
 }
 
-export function Speak({answer,record,fallback,paused}:{answer:string,record:(value:string)=>void,fallback:()=>void,paused:boolean}){
+export function Speak({answer,record,fallback,paused,onCapture}:{answer:string,record:(value:string)=>void,fallback:()=>void,paused:boolean,onCapture:(active:boolean)=>void}){
+ const owner=useApp().cloud.user.id
  const ref=useRef<Recognition|null>(null)
  const [error,setError]=useState(!Recognizer?'이 브라우저에서는 음성 인식을 지원하지 않아요.':'')
  const [listening,setListening]=useState(false)
+ const [opening,setOpening]=useState(false)
  const [ask,setAsk]=useState(false)
  const timeout=useRef<number|undefined>(undefined)
+ const ending=useRef(false)
+ const cue=useRef<symbol|undefined>(undefined)
+ const [canRetryWithCue,setCanRetryWithCue]=useState(false)
+ const [prompting,setPrompting]=useState(false)
+ const cueSupported=!!Recognizer&&appleMobile()&&!!window.speechSynthesis&&!!window.SpeechSynthesisUtterance
+ function capture(active:boolean){
+  ending.current=false
+  setListening(active)
+  if(!active){setOpening(false);setPrompting(false)}
+  onCapture(active)
+ }
  function abort(){
   clearTimeout(timeout.current)
+  if(cue.current){cue.current=undefined;silence()}
   const r=ref.current
   if(r){ref.current=null;release(r,true)}
  }
  function interrupt(){
-  if(!ref.current)return
+  if(!ref.current&&!cue.current)return
   abort()
-  setListening(false)
+  capture(false)
   setError(recognitionError('aborted'))
  }
  useEffect(()=>{
@@ -67,6 +85,7 @@ export function Speak({answer,record,fallback,paused}:{answer:string,record:(val
  useEffect(()=>{
   const hide=()=>{if(document.hidden)interrupt()}
   window.addEventListener('dayling-pause',interrupt)
+  window.addEventListener('dayling-playback',interrupt)
   window.addEventListener('pagehide',interrupt)
   window.addEventListener('offline',interrupt)
   document.addEventListener('visibilitychange',hide)
@@ -74,22 +93,55 @@ export function Speak({answer,record,fallback,paused}:{answer:string,record:(val
    abort()
    document.removeEventListener('visibilitychange',hide)
    window.removeEventListener('dayling-pause',interrupt)
+   window.removeEventListener('dayling-playback',interrupt)
    window.removeEventListener('pagehide',interrupt)
    window.removeEventListener('offline',interrupt)
   }
  },[])
  function replace(){
   abort()
+  capture(false)
   setAsk(false)
   fallback()
  }
- function listen(){
+ async function retryWithCue(){
+  if(!cueSupported||consentFor!==owner||!canRetryWithCue||ref.current||cue.current||paused||document.hidden)return
+  if(!navigator.onLine){listen();return}
+  const token=Symbol()
+  cue.current=token
+  setError('')
+  capture(true)
+  setPrompting(true)
+  const done=await recognitionCue().catch(()=>false)
+  // Input fallback, leaving the page or another player can cancel this
+  // request. A delayed end event must never reopen a microphone.
+  if(cue.current!==token)return
+  cue.current=undefined
+  setPrompting(false)
+  if(!done||document.hidden||!navigator.onLine){
+   capture(false)
+   setError('준비 안내가 중단됐어요. 마이크를 눌러 바로 말하거나 입력 문제로 바꿔 주세요.')
+   return
+  }
+  listen(true)
+ }
+ function listen(afterCue=false){
   if(!Recognizer||paused)return
+  if(cue.current){interrupt();return}
   if(!navigator.onLine){setError('오프라인에서는 음성 인식이 제한돼요. 입력 문제로 바꾸거나 연결 후 다시 시도해 주세요.');return}
-  if(!consent){setAsk(true);return}
-  if(listening){try{ref.current?.stop()}catch{interrupt()}return}
+  if(consentFor!==owner){setAsk(true);return}
+  if(ref.current){
+   if(ending.current)return
+   // Some engines never send an end event. Don't leave a retry blocked.
+   ending.current=true
+   clearTimeout(timeout.current)
+   timeout.current=window.setTimeout(interrupt,2500)
+   try{ref.current.stop()}catch{interrupt()}
+   return
+  }
   abort()
-  silence()
+  if(!afterCue)silence()
+  setCanRetryWithCue(false)
   try{
     const r=new Recognizer()
     ref.current=r
@@ -97,46 +149,79 @@ export function Speak({answer,record,fallback,paused}:{answer:string,record:(val
     r.continuous=false
     r.interimResults=false
     let captured=false
+    let started=!('onstart' in r)
+    function startedListening(){
+     if(ref.current!==r||captured||ending.current)return
+     started=true
+     setOpening(false)
+     clearTimeout(timeout.current)
+     timeout.current=window.setTimeout(interrupt,60000)
+    }
+    r.onstart=startedListening
     r.onresult=e=>{
      const value=e.results[0]?.[0]?.transcript
-     if(value&&ref.current===r){captured=true;record(value.slice(0,1000));setError('')}
+     if(!value?.trim()||ref.current!==r||captured)return
+     captured=true
+     setCanRetryWithCue(true)
+     setOpening(false)
+     record(value.trim().slice(0,1000))
+     setError('')
+     // The result is final in single-shot mode. Give Safari time to end
+     // capture, but free the mic if the terminal event never arrives.
+     clearTimeout(timeout.current)
+     timeout.current=window.setTimeout(()=>{
+      if(ref.current!==r)return
+      abort()
+      capture(false)
+     },1200)
     }
     r.onerror=e=>{
      if(ref.current!==r)return
-     captured=true
      clearTimeout(timeout.current)
      ref.current=null
-     release(r,true)
-     setError(recognitionError(e.error))
-     setListening(false)
+     release(r)
+     if(!captured)setCanRetryWithCue(e.error==='aborted'||e.error==='no-speech')
+     if(!captured)setError(!started&&e.error==='aborted'?
+      '말하기를 시작하기 전에 인식이 중단됐어요. 마이크를 다시 누르거나 입력 문제로 바꿔 주세요.':recognitionError(e.error))
+     capture(false)
     }
     r.onend=()=>{
      if(ref.current!==r)return
      ref.current=null
      release(r)
      clearTimeout(timeout.current)
-     setListening(false)
-     if(!captured)setError(recognitionError('no-speech'))
+     capture(false)
+     if(!captured){setCanRetryWithCue(true);setError(recognitionError('no-speech'))}
     }
-    record('')
+    // A second attempt can fail. Keep the last transcript until we have a new one.
     setError('')
-    setListening(true)
-    timeout.current=window.setTimeout(interrupt,60000)
+    capture(true)
+    setOpening(!started)
+    if(started)startedListening()
+    else timeout.current=window.setTimeout(()=>{
+     if(ref.current!==r||started||captured)return
+     abort()
+     capture(false)
+     setCanRetryWithCue(true)
+     setError('마이크가 응답하지 않아요. 다시 시도하거나 입력 문제로 바꿔 주세요.')
+    },15000)
     r.start()
   }catch(error){
    abort()
-   setListening(false)
+   capture(false)
    setError(error instanceof DOMException?recognitionError(error.name):'마이크를 시작하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.')
   }
  }
  return <div className="stack speech">
-   {Recognizer&&<button className={'speak'+(listening?' listening':'')} onClick={listen} aria-label={listening?'말하기 중지':'말하기 시작'}>{listening?<Square fill="currentColor"/>:<Mic size={30}/>}</button>}
-   <p aria-live="polite">{error||answer||(listening?'듣고 있어요…':'마이크를 누르고 말해 보세요.')}</p>
+   {Recognizer&&<button className={'speak'+(listening?' listening':'')} onClick={()=>listen()} aria-label={listening?'말하기 중지':'말하기 시작'}>{listening?<Square fill="currentColor"/>:<Mic size={30}/>}</button>}
+   <p aria-live="polite">{prompting?'‘Ready’ 안내가 끝나면 말해 주세요.':opening?'마이크를 준비하고 있어요…':listening?'듣고 있어요…':error||answer||'마이크를 누르고 말해 보세요.'}</p>
+   {error&&answer&&!listening&&<div className="sub">이전 답을 유지했어요. <span lang="en">{answer}</span></div>}
+   {cueSupported&&canRetryWithCue&&!listening&&<button className="minor" onClick={retryWithCue}>‘Ready’ 안내 후 다시 말하기</button>}
    <button className="text-action" onClick={replace}><Keyboard size={18}/> 입력 문제로 바꾸기</button>
    {ask&&<Dialog title="음성 인식 사용" close={()=>setAsk(false)}>
      <div className="stack"><p>발화 내용을 확인하려면 마이크 접근이 필요해요. 브라우저에 따라 음성이 인식 서비스로 전송될 수 있어요.</p>
      <p>앱에는 인식된 글자만 학습 기록으로 남고 녹음 파일은 저장하지 않아요.</p>
-     <button className="primary" onClick={()=>{consent=true;setAsk(false);listen()}}>동의하고 말하기</button>
+     <button className="primary" onClick={()=>{consentFor=owner;setAsk(false);listen()}}>동의하고 말하기</button>
      <button className="minor" onClick={replace}>입력 문제로 바꾸기</button></div>
    </Dialog>}
  </div>

@@ -10,7 +10,7 @@ debate-interested|4|2|전치사|Are you interested in {en}?|{k}에 관심 있으
 debate-speech|4|2|과거 시제|Her speech focused on {en}.|그분의 연설은 {k}에 초점을 맞췄어요.|focused on은 ‘~에 초점을 맞췄다’라는 뜻이에요. on 다음에 연설에서 가장 중요하게 다룬 주제가 나와요.
 debate-survey|5|2|부정사|We want to hear your thoughts on {en}.|{k}에 대한 여러분의 생각을 듣고 싶어요.|want to 뒤에 동사원형을 써요. your thoughts on은 어떤 주제에 대한 상대의 의견이에요.||We'd like to hear your thoughts on {en}.
 debate-last|5|2|과거 시제|We talked about {en} over lunch yesterday.|어제 점심을 먹으면서 {k} 이야기를 했어요.|over lunch는 점심을 먹는 동안이라는 뜻이에요.
-debate-recommend|5|3|요청 표현|Could you recommend an article about {en}?|{k}에 관한 기사를 하나 추천해 주시겠어요?|Could you 다음에 recommend를 써서 정중하게 부탁해요.||Could you recommend an article on {en}?
+debate-recommend|5|3|정중한 부탁|Could you recommend an article about {en}?|{k}에 관한 기사를 하나 추천해 주시겠어요?|Could you 다음에 recommend를 써서 정중하게 부탁해요.||Could you recommend an article on {en}?
 debate-raise|5|3|구동사|Who brought up {en} at the meeting?|회의에서 누가 {k} 이야기를 꺼냈어요?|bring up은 화제를 꺼낸다는 뜻이에요. who가 주어라서 did를 넣지 않아요.
 debate-missing|5|3|수동태|{en} wasn't mentioned in the article.|기사에 {k} 이야기는 나오지 않았어요.|누가 언급했는지보다 기사에 실리지 않았다는 점에 초점을 맞춘 수동태예요.||{en} was not mentioned in the article.
 debate-enough|6|3|간접의문문|Do you know how much they spent on research into {en}?|그들이 {k} 연구에 얼마를 썼는지 아세요?|Do you know 뒤의 질문은 how much 다음에 주어 they가 오고 그 뒤에 동사 spent가 와요.

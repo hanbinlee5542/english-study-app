@@ -24,7 +24,7 @@ base-stock|육수|hVcZdrRhwNoLA-Ty
 base-outlet|할인 매장|KN-KLfs7Oe4TgiXC
 base-outlet|콘센트|iFZKzmFDccXfcTr4
 base-clerk|사무원|E6YvWfBi4C6MP-R1
-base-original|독창적인|1qBe3c385XjCbnWG
+base-original|독창적인|HWgIucS30knDnoAv
 base-reception|피로연|cyOB9rfO40xW0xve
 base-direct|연출하다|_6rAw_Oam4YYxfeA
 base-transportation|교통수단|GesZjqeK5hXjRegq
@@ -286,7 +286,7 @@ base-prop|받쳐 놓다|x1kTxwBS6pGnRvQh
 base-certainty|확실성|tyNEOt1NVcl-jTmb
 base-tabletop|탁자 윗면|FE4VwmA57ykYKnZU
 base-rosebush|장미 덤불|Iei-N8KPf0V1G2ZM
-base-stump|나무 그루터기|7KCZoYQ2xGAj6AAw
+base-stump|나무 그루터기|vK28jgAgN8dbEtGa
 base-marble|대리석|Gv8v45Bcl88Op7YQ
 base-marble|구슬|cQP83omeQjGjUGP9
 base-bow|활|UwXM1TNn0vJiM8NU

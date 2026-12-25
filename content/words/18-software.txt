@@ -26,7 +26,7 @@ iterate 반복하다/반복 실행하다;localize 현지화하다/위치를 알�
 reproduce 재현하다;restrict 제한하다;revert 되돌아가다/이전 상태로 복귀하다;standardize 표준화하다;suspend 중단하다;trace 추적하다;trigger 촉발하다/일으키다;visualize 시각화하다/그려 보다
 @5 기술 동사
 aggregate 모으다/집계하다;align 정렬하다/맞추다;annotate 주석을 달다;approximate 근사치를 내다/가까워지다;attain 달성하다;augment 늘리다/보강하다;concatenate 이어 붙이다/연결하다;constrain 제한하다/제약하다;designate 지정하다;disclose 공개하다
-enforce 적용을 강제하다;enumerate 열거하다/목록을 만들다;fine-tune 미세 조정하다/세밀하게 다듬다;generalize 일반화하다;intercept 가로채다/중간에 받다;interoperate 상호 운용되다/연동되다;invalidate 무효화하다;invoke 호출하다/불러내다;mitigate 완화하다;normalize 정규화하다/정상화하다
+enforce 적용을 강제하다/집행하다/시행하다;enumerate 열거하다/목록을 만들다;fine-tune 미세 조정하다/세밀하게 다듬다;generalize 일반화하다;intercept 가로채다/중간에 받다;interoperate 상호 운용되다/연동되다;invalidate 무효화하다;invoke 호출하다/불러내다;mitigate 완화하다;normalize 정규화하다/정상화하다
 orchestrate 조율하다/총괄하다;parameterize 매개변수로 나타내다;parse 구문을 분석하다/분석하다;reconfigure 재설정하다/구성을 바꾸다;refactor 코드 구조를 개선하다/리팩터링하다;reinitialize 다시 초기화하다;repurpose 용도를 바꾸다/다른 용도로 활용하다;reroute 경로를 바꾸다/우회시키다;serialize 직렬화하다/순차적으로 나열하다;stabilize 안정시키다
 subdivide 세분하다/다시 나누다;truncate 잘라 내다/길이를 줄이다;underestimate 과소평가하다;utilize 활용하다/이용하다
 @3 기술 형용사

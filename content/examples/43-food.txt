@@ -33,7 +33,7 @@ coconut|Do you use coconut milk in this curry?|이 카레에 코코넛 밀크가
 biscuit|I had a warm biscuit with butter and honey.|따뜻한 비스킷에 버터와 꿀을 곁들여 먹었어요.|미국에서 biscuit은 겉이 노릇하고 속이 부드러운 작은 빵을 뜻하기도 해요.
 stir melt:melts|Stir until the butter melts.|버터가 녹을 때까지 저어 주세요.|until 뒤에 어디까지 계속할지를 문장으로 말해요.
 chop|Could you chop the onion into small pieces?|양파를 잘게 썰어 줄래요?|chop 뒤에 재료를, into 뒤에 썰어 낼 모양이나 크기를 말해요.
-spread|Spread a little butter on each slice of bread.|빵 한 쪽마다 버터를 조금씩 발라 주세요.|spread A on B는 A를 B 위에 펴 바른다는 뜻이에요.
+spread|Spread a little butter on each slice of bread.|빵 한 조각마다 버터를 조금씩 발라 주세요.|spread A on B는 A를 B 위에 펴 바른다는 뜻이에요.
 roast|Let's roast the vegetables in the oven.|오븐에 채소를 구워요.|주로 오븐의 뜨거운 공기로 익힐 때 roast를 써요.
 freeze frozen|I freeze ripe bananas so I always have frozen fruit for smoothies.|스무디에 넣을 냉동 과일을 늘 쓸 수 있도록 잘 익은 바나나를 얼려 둬요.|freeze는 얼리다, frozen은 이미 언 상태를 나타내요.
 weigh|Could you weigh these apples for me?|이 사과들 무게 좀 재 주시겠어요?|How much does it weigh?는 무게가 얼마나 나가는지 묻는 말이에요.

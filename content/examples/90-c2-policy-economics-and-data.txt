@@ -1,0 +1,90 @@
+deference|He lowered his voice out of deference to the speaker.|그는 연사를 존중하는 뜻에서 목소리를 낮췄어요.
+contention|Her main contention is that the sample was too small.|그녀의 핵심 주장은 표본이 너무 작았다는 거예요.
+resilience|The community showed remarkable resilience after the floods.|그 지역 사회는 홍수 이후 놀라운 회복력을 보였어요.
+deprivation|The lecture focused on the effects of sleep deprivation.|강의는 수면 부족의 영향에 초점을 맞췄어요.
+moratorium|The city announced a six-month moratorium on new permits.|시는 6개월 동안 신규 허가를 중단한다고 발표했어요.
+impede|Poor communication can impede progress.|의사소통이 원활하지 않으면 진행에 차질이 생길 수 있어요.
+supersede|The new guidelines will supersede the old ones.|새 지침이 기존 지침을 대체할 거예요.
+redraw|The committee agreed to redraw the district boundaries.|위원회는 선거구 경계를 다시 정하기로 합의했어요.
+preempt|She released the figures early to preempt criticism.|그녀는 비판이 나오기 전에 선수를 치려고 수치를 일찍 공개했어요.
+stifle|Rigid rules can stifle creativity.|경직된 규칙은 창의성을 억누를 수 있어요.
+subvert|The novel explores an attempt to subvert the existing order.|소설은 기존 질서를 뒤엎으려는 시도를 다뤄요.
+intensify|The storm began to intensify overnight.|밤사이 폭풍이 거세지기 시작했어요.
+outweigh|Do the benefits outweigh the costs?|이점이 비용보다 큰가요?
+institutionalized|The report describes a pattern of institutionalized discrimination.|보고서는 제도화된 차별의 양상을 설명해요.
+heterogeneous homogeneous|The population is heterogeneous, but the sample is relatively homogeneous.|모집단은 다양한 특성을 지니지만 표본은 비교적 동질적이에요.
+pervasive|There was a pervasive sense of unease.|불안감이 곳곳에 퍼져 있었어요.
+consequential|It was the most consequential decision of her career.|그것은 그녀의 경력에서 가장 중대한 결정이었어요.
+onerous|Small firms found the reporting requirements onerous.|소규모 업체들은 보고 요건을 부담스럽게 여겼어요.
+abstention|The motion passed with one abstention.|한 명이 기권한 가운데 동의안이 통과됐어요.
+foreclosure|The family faced foreclosure on their home.|그 가족은 주택에 대한 담보권이 실행될 위기에 처했어요.
+backlog|We worked late to clear the backlog.|우리는 밀린 일을 처리하느라 늦게까지 일했어요.
+erode|Waves gradually erode the cliffs.|파도가 절벽을 서서히 침식해요.
+coincide|The festival will coincide with the start of the holidays.|축제는 연휴가 시작되는 시기와 겹칠 거예요.
+escalate|The dispute could escalate into a strike.|분쟁이 파업으로 번질 수 있어요.
+adjourn|I move that we adjourn until tomorrow.|내일까지 휴회할 것을 제안합니다.
+denunciation|The speech ended with a denunciation of corruption.|연설은 부패를 공개적으로 비난하며 끝났어요.
+compulsion|They participated without compulsion.|그들은 강요 없이 자발적으로 참여했어요.
+rebuttal|She published a detailed rebuttal of his claims.|그녀는 그의 주장을 조목조목 반박하는 글을 발표했어요.
+justification|He offered no justification for the delay.|그는 지연을 정당화할 어떠한 근거도 제시하지 않았어요.
+repudiation|The vote was a clear repudiation of the proposal.|그 표결은 제안을 거부한다는 뜻을 분명히 보여 줬어요.
+contradiction|There is a contradiction between the two statements.|두 진술 사이에 모순이 있어요.
+assertion|What evidence supports that assertion?|그 주장을 뒷받침하는 증거는 무엇인가요?
+irrefutable|The evidence seemed irrefutable.|증거는 반박할 여지가 없어 보였어요.
+irreversible|The damage to the painting was irreversible.|그림이 입은 손상은 되돌릴 수 없었어요.
+contingent|The offer is contingent on final approval.|그 제안은 최종 승인을 받아야 효력이 생겨요.|be contingent on 다음에는 결과를 좌우하는 조건이 와요.
+undue|The deadline put undue pressure on the team.|그 기한은 팀에 지나친 부담을 줬어요.
+unfounded|Her fears proved unfounded.|그녀의 걱정은 근거가 없었던 것으로 드러났어요.
+complicit|The inquiry examined whether senior officials were complicit in the cover-up.|조사에서는 고위 공무원들이 은폐에 가담했는지 살폈어요.
+arbitrage|The course covers arbitrage in currency markets.|그 강의는 외환 시장의 차익 거래를 다뤄요.
+oligopoly|A handful of suppliers formed an oligopoly.|소수의 공급업체가 과점 체제를 형성했어요.
+acumen|She is known for her business acumen.|그녀는 사업 수완이 뛰어나기로 유명해요.
+amortization|We reviewed the amortization schedule for the loan.|우리는 대출금 분할 상환 일정을 검토했어요.
+turnaround|The company reported a sharp turnaround in profits.|회사는 수익이 크게 회복됐다고 발표했어요.
+stewardship|The board is responsible for the stewardship of public funds.|이사회는 공적 자금을 관리할 책임이 있어요.
+repercussion:repercussions|The decision had unexpected repercussions.|그 결정은 예상치 못한 여파를 낳았어요.|영향이나 여파를 뜻할 때 주로 복수형 repercussions를 써요.
+insider|An industry insider confirmed the news.|업계 내부자가 그 소식이 사실이라고 확인했어요.
+rigor|The study was praised for its methodological rigor.|그 연구는 엄밀한 방법론으로 호평받았어요.
+divestiture|The deal involved the divestiture of two subsidiaries.|그 거래에는 자회사 두 곳의 매각이 포함됐어요.
+macroeconomics microeconomics|She studied microeconomics before taking a course in macroeconomics.|그녀는 거시 경제학 강의를 듣기 전에 미시 경제학을 공부했어요.
+irregularity|The audit uncovered a serious accounting irregularity.|감사에서 심각한 회계 부정이 드러났어요.
+embezzlement|The accountant denied the charge of embezzlement.|회계사는 횡령 혐의를 부인했어요.
+misappropriation|The investigation revealed the misappropriation of public funds.|조사 결과 공적 자금이 부당하게 사용된 사실이 드러났어요.
+speculation|The report links rising prices to property speculation.|보고서는 가격 상승을 부동산 투기와 연관 지어요.
+stalemate|A last-minute offer broke the stalemate.|막판 제안으로 교착 상태가 풀렸어요.
+monetization|The company delayed the monetization of its app.|회사는 앱을 수익화하는 시기를 늦췄어요.
+overstate|We should be careful not to overstate the benefits.|우리는 이점을 과장하지 않도록 주의해야 해요.
+understate|These figures may understate the true cost.|이 수치들은 실제 비용을 축소해 보여 줄 수 있어요.
+divest|The group decided to divest its overseas assets.|그 그룹은 해외 자산을 처분하기로 했어요.
+flourish|Small businesses began to flourish in the area.|그 지역에서 소규모 업체들이 번창하기 시작했어요.
+circumvent|The committee rejected the attempt to circumvent the rules.|위원회는 규정을 우회하려는 시도를 받아들이지 않았어요.
+disburse|The agency will disburse the funds in June.|그 기관은 6월에 자금을 지급할 예정이에요.
+reap|Local businesses will reap the benefits of the new rail line.|지역 업체들이 새 철도 노선의 혜택을 누릴 거예요.
+foreclose|The bank threatened to foreclose on the property.|은행은 해당 부동산에 대해 담보권을 행사하겠다고 경고했어요.
+overhaul|We need to overhaul the entire payment system.|우리는 결제 시스템 전체를 개편해야 해요.
+downsize|The company plans to downsize its regional offices.|회사는 지역 사무소의 규모를 줄일 계획이에요.
+retrench|Falling revenues forced the department to retrench.|수입이 줄어서 그 부서는 지출을 줄여야 했어요.
+stringent|The factory must meet stringent quality standards.|공장은 엄격한 품질 기준을 충족해야 해요.
+insolvent|The company became insolvent within a year.|그 회사는 1년 만에 지급 능력을 잃었어요.
+negligible|The difference in cost was negligible.|비용 차이는 무시해도 될 정도였어요.
+precarious|The theater was in a precarious financial position.|그 극장은 재정적으로 불안정한 상황이었어요.
+meritocratic|The firm claims to have a meritocratic promotion system.|그 회사는 능력에 따라 승진하는 제도를 운영한다고 주장해요.
+untenable|The mounting costs made the plan untenable.|비용이 계속 늘어나 계획을 유지하기 어려워졌어요.
+imperative|It is imperative that we act now.|우리는 반드시 지금 행동해야 해요.
+fledgling|The grant helped a fledgling business expand.|지원금 덕분에 신생 기업이 사업을 확장할 수 있었어요.
+imminent|An announcement appears imminent.|발표가 임박한 듯해요.
+protracted|Both sides hoped to avoid a protracted dispute.|양측 모두 분쟁이 길어지는 걸 피하고 싶어 했어요.
+sporadic|We received only sporadic updates.|우리는 어쩌다 한 번씩만 새 소식을 들었어요.
+fidelity|The recording captured her voice with remarkable fidelity.|녹음에는 그녀의 목소리가 놀라울 정도로 충실하게 담겼어요.
+opacity|Users criticized the opacity of the selection process.|이용자들은 선정 절차의 불투명성을 비판했어요.
+interdependence|The crisis exposed the interdependence of the two industries.|그 위기로 두 산업이 서로 의존한다는 사실이 드러났어요.
+provenance|The museum documented the provenance of each painting.|박물관은 그림마다 그 출처와 소장 이력을 기록했어요.
+conflate|It is easy to conflate popularity with quality.|인기와 품질을 혼동하기 쉬워요.
+underpin|Three assumptions underpin the model.|세 가지 가정이 그 모형의 토대를 이뤄요.
+imperceptible|The change in pitch was almost imperceptible.|음높이의 변화는 거의 알아차릴 수 없었어요.
+irrecoverable|Some of the original data was irrecoverable.|원본 데이터 중 일부는 복구할 수 없었어요.
+downstream|An error at this stage can affect downstream processes.|이 단계에서 생긴 오류는 후속 단계의 처리 과정에 영향을 줄 수 있어요.
+intrusive|Many users found the constant alerts intrusive.|많은 이용자가 끊임없이 뜨는 알림이 일상을 방해한다고 느꼈어요.
+spurious|A small sample can produce a spurious correlation.|표본이 작으면 실제로는 없는 상관관계가 나타날 수 있어요.
+latent|The survey revealed latent demand for evening classes.|설문 조사를 통해 야간 강좌에 대한 잠재 수요가 드러났어요.
+drift|We noticed a gradual drift in the sensor readings.|센서 측정값이 서서히 달라지는 것을 알아차렸어요.

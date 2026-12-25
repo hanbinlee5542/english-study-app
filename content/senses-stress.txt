@@ -8,7 +8,7 @@ perfect|3|일상|형용사|완벽한/더할 나위 없는|조건이 모두 맞�
 perfect|5|학교/취미|동사|완성하다/완벽하게 다듬다/숙달하다|기술을 계속 연습할 때|She spent years trying to perfect her technique.|그녀는 기술을 완벽하게 다듬으려고 여러 해 동안 노력했어요.|pɚˈfɛkt
 survey|4|학교/사회|명사|조사/설문/설문 조사|여러 사람의 의견을 묻는 양식|Please complete this short survey.|간단한 설문에 응답해 주세요.|ˈsɝveɪ
 survey|4|학교/사회|동사|설문 조사하다/조사하다/의견을 묻다|주민들에게 같은 질문을 할 때|We plan to survey local residents.|우리는 지역 주민을 대상으로 설문 조사할 계획이에요.|ˈsɝveɪ
-impact|3|직장/기술/사회|명사|영향/영향력|가격 변화가 매출에 미치는 효과|The weather had a big impact on sales.|날씨가 매출에 큰 영향을 미쳤어요.|ˈɪmpækt
+impact|3|직장/기술/사회|명사|영향/영향력|날씨가 매출에 미치는 효과|The weather had a big impact on sales.|날씨가 매출에 큰 영향을 미쳤어요.|ˈɪmpækt
 impact|4|학교/기술|명사|충격/충돌|물체가 서로 부딪칠 때|The glass broke on impact.|유리가 부딪치면서 깨졌어요.|ˈɪmpækt
 impact|4|사회/직장|동사|영향을 미치다/영향을 주다|다른 사람이나 일에 변화를 일으킬 때|How will the delay impact our plans?|지연이 우리 계획에 어떤 영향을 줄까요?|ɪmˈpækt
 conduct|4|직장/학교|동사|수행하다/실시하다/진행하다|체계적으로 실험이나 연구를 할 때|They conduct a survey every spring.|그들은 매년 봄에 설문 조사를 실시해요.|kənˈdʌkt

@@ -1,5 +1,5 @@
 import {afterEach,it,expect,vi} from 'vitest'
-import {say,silence,speechParts} from '../src/voice'
+import {say,silence,speechParts,recognitionCue} from '../src/voice'
 import {initialProfile} from '../src/domain/model'
 
 const {prefs}=initialProfile()
@@ -137,5 +137,88 @@ it('V04 does not stop a working engine on visibility changes and accepts a queue
  active[0].onend!(pulse(0,0))
  expect(await result).toBe(true)
  expect(elapsed).toHaveBeenCalledExactlyOnceWith(1300)
+ expect(vi.getTimerCount()).toBe(0)
+})
+function mediaSession(initial='auto'){
+ const history:string[]=[]
+ let current=initial
+ const audioSession={get type(){return current},set type(type:string){history.push(type);current=type}}
+ Object.assign(window,{navigator:{audioSession}})
+ return {audioSession,history}
+}
+it('V01 uses one media session for all spoken chunks and restores the device policy',async()=>{
+ const active=setup()
+ const {audioSession,history}=mediaSession()
+ const task=say('Try it. Go on.',{...prefs,repeats:2},{chunks:['Try it.','Go on.']})
+ for(let i=0;i<4;i++){
+  expect(audioSession.type).toBe('playback')
+  active[i].onstart!(pulse(0,0))
+  active[i].onend!(pulse(0,0))
+  await Promise.resolve()
+ }
+ expect(await task).toBe(true)
+ expect(history).toEqual(['playback','auto'])
+})
+it('V01 releases playback synchronously for the mic and ignores stale cleanup',async()=>{
+ const active=setup()
+ const {audioSession}=mediaSession('ambient')
+ const first=say('Try again.',prefs)
+ silence()
+ expect(audioSession.type).toBe('ambient')
+ const second=say('Take your time.',prefs)
+ expect(await first).toBe(false)
+ expect(audioSession.type).toBe('playback')
+ active[1].onerror!({error:'synthesis-failed'} as SpeechSynthesisErrorEvent)
+ await expect(second).rejects.toThrow('재생')
+ expect(audioSession.type).toBe('ambient')
+})
+it('V01 avoids taking over a mic session or restoring over a later change',async()=>{
+ const active=setup()
+ const {audioSession,history}=mediaSession('play-and-record')
+ const task=say('One.',prefs)
+ silence()
+ expect(await task).toBe(false)
+ expect(history).toEqual([])
+ audioSession.type='auto'
+ const next=say('Two.',prefs)
+ audioSession.type='play-and-record'
+ active[1].onstart!(pulse(0,0))
+ active[1].onend!(pulse(0,0))
+ expect(await next).toBe(true)
+ expect(audioSession.type).toBe('play-and-record')
+})
+it('V01 continues using native speech if Audio Session is blocked',async()=>{
+ const active=setup()
+ Object.assign(window,{navigator:{get audioSession(){throw new DOMException('Denied','SecurityError')}}})
+ const task=say('One.',prefs)
+ active[0].onstart!(pulse(0,0))
+ active[0].onend!(pulse(0,0))
+ expect(await task).toBe(true)
+})
+it('V06 a new listening gesture cancels a pending Ready cue without dropping the requested lesson',async()=>{
+ const active=setup()
+ const {audioSession}=mediaSession()
+ const cue=recognitionCue()
+ expect(active[0].text).toBe('Ready.')
+ active[0].onstart!(pulse(0,0))
+ Object.assign(window,{dispatchEvent:()=>{silence();return true}})
+ const next=say('Please try again.',prefs)
+ active[0].onend!(pulse(0,0))
+ expect(await cue).toBe(false)
+ expect(audioSession.type).toBe('playback')
+ expect(active[1].text).toBe('Please try again.')
+ active[1].onstart!(pulse(0,0))
+ active[1].onend!(pulse(0,0))
+ expect(await next).toBe(true)
+ expect(audioSession.type).toBe('auto')
+})
+it('V06 a missing Ready cue never reports permission to start a microphone',async()=>{
+ const active=setup()
+ const {audioSession}=mediaSession()
+ const cue=expect(recognitionCue()).rejects.toThrow('재생')
+ await vi.advanceTimersByTimeAsync(6800)
+ await cue
+ active[0].onend!(pulse(0,0))
+ expect(audioSession.type).toBe('auto')
  expect(vi.getTimerCount()).toBe(0)
 })

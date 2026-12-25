@@ -1,0 +1,206 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@5
+base-evoke|불러일으키다|0|f6wecm
+base-perplexed|난처한|0|ecr3v1
+base-rewarding|보람 있는|0|1ey3j0l
+base-touching|감동적인|0|bboqxt
+base-stunned|깜짝 놀란|0|1vh66dt
+base-ordinance|조례|0|1l8mzpx
+base-magistrate|치안 판사|0|5anl6y
+base-solicitor|사무 변호사|0|19wyl87
+base-barrister|법정 변호사|0|1txr96b
+base-motion|신청|0|alt967
+base-misdemeanor|경범죄|0|ex6ty1
+base-felony|중범죄|0|4ib9mh
+base-precedent|선례|0|ke0xwr
+base-acquittal|무죄 판결|0|1lyomyo
+base-breach|위반|0|1l9vbkf
+base-advocacy|권익 옹호|0|1dr2zaq
+base-deliberation|숙의|0|1j7z0z8
+base-oversight|감독|0|1b5ph8a
+base-oversight|실수|0|1tx6r3d
+base-injunction|법원의 금지 명령|0|1sfunk1
+base-impartiality|공정성|0|1ffnre
+base-transparency|투명성|0|72ws0y
+base-prohibition|금지|0|iasc0
+base-detention|구금|0|1di1x0o
+base-surveillance|감시|0|uu4wdy
+base-lobbyist|로비스트|0|1hfo65
+base-allege|혐의를 주장하다|0|11l52tx
+base-overturn|뒤집다|0|1osf771
+base-uphold|지지하다|0|21gec0
+base-deport|추방하다|0|6o81yi
+base-amend|수정하다|0|1qeb9jx
+base-enact|제정하다|0|126omi5
+base-legislate|법을 제정하다|0|1wqw89l
+base-condemn|규탄하다|0|9qp3g
+base-defer|미루다|0|1hxncvf
+base-impartial|공정한|0|upg6oj
+base-legitimate|정당한|0|58w1dw
+base-questionable|의문스러운|0|y0utuj
+base-liable|법적 책임이 있는|0|1mgkkki
+base-fraudulent|사기성의|0|1nqr6ew
+base-diplomatic|외교의|0|1olc3za
+base-pollster|여론 조사원|0|cccfcy
+base-runoff|결선 투표|0|1m875y7
+base-backlash|반발|0|160ge4g
+base-deadlock|교착 상태|0|104k7pr
+base-polarization|양극화|0|kpzzdr
+base-division|분열|0|fbe4qo
+base-unrest|불안|0|1cy58bm
+base-exodus|대규모 이탈|0|1n3y2ts
+base-displacement|강제 이주|0|2dkjir
+base-eviction|강제 퇴거|0|1ao64sq
+base-redevelopment|재개발|0|1si4fyq
+base-hardship|고난|0|8shk0k
+base-inequity|불공정|0|kjz0kp
+base-sexism|성차별주의|0|128eh5s
+base-dominance|우위|0|givemy
+base-credibility|신뢰성|0|d2345r
+base-neutrality|중립|0|vx1ik3
+base-repression|탄압|0|12r0odw
+base-imprisonment|수감|0|nphted
+base-autocracy|독재 정치|0|weivnf
+base-displace|살던 곳에서 내몰다|0|15c1qy6
+base-mobilize|동원하다|0|8xatpv
+base-restrain|제지하다|0|17vl5a3
+base-impeach|탄핵하다|0|1ld5ha6
+base-partisan|당파적인|0|qf920h
+base-secular|세속적인|0|158sss1
+base-sovereign|주권을 가진|0|1ou94xv
+base-equitable|공평한|0|spknbp
+base-dominant|지배적인|0|1sslm13
+base-symbolic|상징적인|0|2a1064
+base-oppressive|억압적인|0|3ov2jb
+base-ideological|이념적인|0|p73otv
+base-filibuster|의사진행 방해|0|i4m241
+base-austerity|긴축 정책|0|1rwrpv7
+base-humanitarian|인도주의자|0|1u6k0ol
+base-burden|부담|0|ht8qgc
+base-facilitator|진행자|0|1yy49yh
+base-incident|사건|0|swv2i9
+base-inefficiency|비효율|0|1lsajfi
+base-faction|파벌|0|ka2wji
+base-affiliation|소속|0|dsw7ip
+base-regulatory|규제의|0|ibrdjz
+base-proper|적절한|0|1jdwd6r
+base-vocal|목소리를 높이는|0|urbt0f
+base-adjacent|인접한|0|19ept5y
+base-politically|정치적으로|0|13zp9n7
+base-legally|법적으로|0|1hzb9n1
+base-collectively|집단으로|0|1xxkaok
+base-unanimously|만장일치로|0|oc8fze
+base-overwhelmingly|압도적으로|0|18qttlf
+base-allegedly|알려진 바에 따르면|0|d4cyai
+base-disproportionately|불균형하게|0|12ihb9y
+base-indirectly|간접적으로|0|1ygjv3b
+base-systematically|체계적으로|0|1x79lkh
+base-policing|치안 유지 활동|0|1wpi4jz
+base-proceedings|소송 절차|0|iz84iu
+base-caretaker|관리인|0|1jptii8
+base-coordinator|조정 담당자|0|1dsu5hf
+base-conditional|조건부의|0|2ojf2
+base-soar|급등하다|0|bmy8ww
+base-defy|거부하다|0|zk1rzp
+base-plummet|급락하다|0|4lbes5
+base-largely|대체로|0|1e8r1iz
+base-inevitably|불가피하게|0|1pjt8gh
+base-critically|비판적으로|0|1v3f5pt
+base-solely|오로지|0|13syw4d
+base-specifically|구체적으로|0|1wszwbj
+base-subsequently|그 후에|0|6x1i84
+base-potentially|잠재적으로|0|zieb6k
+base-consistently|일관되게|0|hmqovz
+base-halt|멈추게 하다|0|10m96j3
+base-revive|되살리다|0|1ai143o
+base-compel|강요하다|0|9ybw2k
+base-legality|적법성|0|1v0jnyt
+base-instability|불안정|0|1wr5571
+base-mistrust|불신|0|5y5e79
+base-reversal|번복|0|1939mud
+base-contender|경쟁자|0|15z6qxx
+base-rejection|거절|0|1hg2w79
+base-misunderstanding|오해|0|rf15p8
+base-addendum|추가 조항|0|bgmhgd
+base-royalty|저작권 사용료|0|tx8ysr
+base-liquidity|유동성|0|1p087rn
+base-brokerage|중개업|0|gszes6
+base-deflation|물가 하락|0|1bpwacx
+base-volatility|변동성|0|fu6gyt
+base-stagnation|침체|0|11wrqq0
+base-slowdown|둔화|0|iymkmv
+base-downfall|몰락|0|11l7fnn
+base-competency|역량|0|vxe7nl
+base-franchisee|가맹점주|0|15yfjny
+base-synergy|상승 효과|0|17ba5lk
+base-liaison|연락 담당자|0|r2xj4y
+base-favoritism|편애|0|2d19s0
+base-historian|역사학자|0|6bpeba
+base-workmanship|솜씨|0|10by9kf
+base-beneficiary|수혜자|0|q4n1ew
+base-outlay|지출액|0|r02swz
+base-abundance|풍부함|0|1qcvfcz
+base-treasury|재무부|0|543ceq
+base-multinational|다국적 기업|0|1ymirxp
+base-accrual|발생액|0|svdsdd
+base-yield|산출하다|0|1espspa
+base-offset|상쇄하다|0|1yhnoi
+base-foresee|예견하다|0|pe8inp
+base-accommodate|수용하다|0|1o4pmx
+base-exempt|면제하다|0|g6uzcf
+base-exploit|활용하다|0|4lr9ez
+base-understaffed|인력이 부족한|0|7tulb0
+base-lucrative|수익성이 높은|0|1lpt68a
+base-provisional|잠정적인|0|oqvgav
+base-foreseeable|예측할 수 있는|0|f8mbdq
+base-contractual|계약상의|0|18kohtm
+base-inconsistent|일관성 없는|0|12x13be
+base-sustainable|지속 가능한|0|j8xlea
+base-measurable|측정 가능한|0|x0ebq8
+base-existing|기존의|0|d6o3uw
+base-prosperous|번영하는|0|1isvjt2
+base-prudent|신중한|0|1wro0eg
+base-degradation|성능 저하|0|14zpf5o
+base-novelty|새로움|0|mt7smw
+base-vibration|진동|0|1s79dzf
+base-computing|컴퓨터 연산|0|19nqftm
+base-variance|분산|0|1qj92lc
+base-obscure|가리다|0|vtlf82
+base-correlate|상관관계가 있다|0|ysxwva
+base-brittle|잘 부러지는|0|rhu40v
+base-meaningful|의미 있는|0|mqtzp8
+base-inherently|본질적으로|0|1228lcx
+base-cumulative|누적되는|0|h662oe
+base-precipitation|강수|0|1bh3pyt
+base-equinox|춘분이나 추분|0|rk5z0t
+base-autumnal|가을의|0|is54xd
+base-watershed|유역|0|7awn2w
+base-flatland|평지|0|tofwgs
+base-steppe|스텝 초원|0|uwbz2i
+base-magma|마그마|0|k1fchs
+base-swampy|늪이 많은|0|sjj0gk
+base-converge|한데 모이다|0|1md9pbg
+base-mold|빚다|0|b8qvqh
+base-sow|암퇘지|0|1wx5gs2
+base-hydrangea|수국|0|112yw90
+base-iris|붓꽃|0|1bbt3eg
+base-magnolia|목련|0|ms7fy0
+base-elm|느릅나무|0|1l639f3
+base-eucalyptus|유칼립투스|0|18bkk48
+base-teak|티크 나무|0|nvvoiv
+base-mulch|뿌리 덮개|0|11d8x1n
+base-parasite|기생 생물|0|12b4x6n
+base-photosynthesis|광합성|0|gbktk1
+base-larva|유충|0|ol1iyf
+base-iguana|이구아나|0|38axde
+base-platypus|오리너구리|0|o168zl
+base-wallaby|왈라비|0|f5s0yu
+base-bobcat|붉은스라소니|0|s3camg
+base-yak|야크|0|xift8i
+base-kernel|커널|0|shepub
+base-relish|즐기다|0|13suqzj
+base-lobby|로비하다|0|f88a0v
+base-vanity|허영심|0|t99235
+base-torque|회전력|0|1inlf6u
+base-smelter|제련소|0|c2273w
+base-logarithm|로그|0|dvylhc

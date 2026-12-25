@@ -1,0 +1,91 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@4
+base-on-short-notice|갑작스러운 통보로|0|1q4q3lh
+base-that-makes-sense||1|41i6qe
+base-i-find-it-compelling||0|1nh5ty4
+base-i-completely-forgot-about-our-appointment||0|6aq6hf
+base-i-declined-because-the-terms-were-unacceptable||0|1x4p748
+base-could-you-let-me-know-whether-you-re-available-for-a-quick-call-before-i-send-the-final-report||0|1ismu0b
+base-if-i-d-known-that-the-meeting-would-be-moved-to-friday-i-would-have-arranged-my-schedule-so-i-could-attend-in-person||0|1ood7mm
+base-the-little-restaurant-that-my-neighbor-recommended-was-so-popular-that-we-had-to-wait-nearly-an-hour-even-though-we-arrived-before-noon||0|gmb2oc
+base-what-surprised-me-most-about-changing-my-morning-routine-was-how-much-easier-it-became-to-concentrate-on-my-work-throughout-the-day||0|m3h4l1
+phrase:account-for|설명하다|0|192fu0e
+phrase:account-for|차지하다|0|j1qel3
+phrase:take-office|취임하다|0|yq6kgp
+phrase:come-across|인상을 주다|0|1qalp9s
+phrase:fall-short-of|~에 미치지 못하다|0|140rybj
+phrase:turn-a-profit|이익을 내다|0|rlqivy
+phrase:comply-with|~을 준수하다|0|qw912d
+phrase:break-down|결렬되다|0|n8ogm4
+phrase:take-off|급성장하다|0|89zb3w
+phrase:break-out-of|~을 깨고 나오다|0|y9a7lp
+phrase:have-little-choice-but-to|~할 수밖에 없다|0|3mfazs
+phrase:move-into|~에 진출하다|0|1v4dppx
+phrase:hand-down|선고하다|0|g54pj0
+phrase:on-the-brink-of|~하기 직전인|0|1pmk22o
+phrase:rest-on|~에 근거하다|0|d5nbo2
+phrase:go-so-far-as-to|심지어 ~하기까지 하다|0|sl4wof
+phrase:on-the-basis-of|~을 근거로|0|8bq4bd
+lesson:well-fatigue||0|19u0dvj
+lesson:well-stamina||0|1mfd1cg
+lesson:well-pulse||0|1e6zcmg
+lesson:well-ward||0|71awpz
+lesson:well-posture||0|1vzp0ay
+lesson:well-pharmacy||0|dht8rr
+lesson:well-discomfort||0|4uhc40
+lesson:well-anxiety||1|8geofr
+lesson:well-rest||0|ay6b0r
+lesson:well-rehab||0|14pwh9k
+lesson:well-habit||1|tkby66
+lesson:well-strain||0|1mjb8ru
+lesson:well-record||0|1275sgl
+lesson:well-class||0|1n3cw9f
+lesson:well-endurance||0|1lx79g0
+lesson:well-track||1|16czt3k
+lesson:well-week||1|mneh7w
+lesson:well-notes||0|revnz6
+lesson:well-hour||0|1qun5an
+lesson:well-feeling||1|1dcv6ja
+lesson:well-recall||0|ozkr3g
+lesson:well-energy||0|lr76hk
+lesson:well-cancel||0|zllq2s
+lesson:well-chat||1|194hj05
+lesson:well-window||0|1padqdk
+lesson:kind-notice||0|1qkpv9k
+lesson:kind-schedule||0|1k9zzay
+lesson:kind-keep||0|14ctp3m
+lesson:kind-rude||0|13r5lbh
+lesson:kind-key||0|12n74qd
+lesson:kind-hesitate||0|1jg14mp
+lesson:kind-assume||0|1fvitcl
+lesson:kind-warning||0|vndjvo
+lesson:kind-late||0|132r4dk
+lesson:kind-step||0|1na7ctq
+lesson:housing-notice||1|5nno7x
+lesson:housing-renew||0|8fwhnq
+lesson:housing-warn||0|xm47k
+lesson:housing-route||0|642z7x
+lesson:housing-ad||0|1suy6eq
+lesson:market-smell||0|xxiz07
+lesson:market-freezer||0|14pnizu
+lesson:market-heavy||0|hnhkmz
+lesson:market-pears||0|15fe02o
+lesson:kitchen-waste||0|16b6jjm
+lesson:kitchen-watched||0|ls1tnv
+lesson:kitchen-timing||0|y1ia9u
+lesson:kitchen-burnt||0|1r6mmnp
+lesson:order-late||0|ftl4sf
+lesson:order-ask||0|1sawosk
+lesson:order-skip||0|ybztop
+lesson:order-double||0|10r9a48
+lesson:cafe-charge||0|6yjcup
+lesson:cafe-syrup||0|1nj6al6
+lesson:cafe-table||0|1rxfr4x
+lesson:cafe-name||0|1jhnf4m
+lesson:gate-clear||0|zjc8tt
+lesson:stay-change||0|fei6nr
+lesson:rail-connection||0|1q58efp
+lesson:road-deduction||0|xta0a3
+lesson:port-return||0|14w899a
+lesson:route-confusing||0|178hq5f
+lesson:tour-best||0|1352byf

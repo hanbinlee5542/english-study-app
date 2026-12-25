@@ -105,7 +105,7 @@
       "en": "Consent means little when it is obtained through coercion.",
       "ko": "강압으로 받아 낸 동의는 의미가 거의 없어요.",
       "grammar": "시간 부사절",
-      "tip": "when 뒤에서 의미가 없어지는 상황을 설명해요. is obtained는 주어인 it이 동의 자체를 가리키므로 수동태로 써요.",
+      "tip": "when 뒤에서 동의에 의미가 거의 없는 경우를 설명해요. it은 동의를 가리켜요. 동의를 받아 낸 사람보다 동의를 얻은 방식에 초점을 맞춰 is obtained라는 수동태를 써요.",
       "alt": [
         "Consent obtained through coercion means very little."
       ]
@@ -118,7 +118,7 @@
       "en": "Several lawmakers abstained because the amendment had been introduced without notice.",
       "ko": "사전 예고 없이 개정안이 제출돼서 의원 여러 명이 기권했어요.",
       "grammar": "과거완료",
-      "tip": "기권하기에 앞서 개정안이 제출됐어요. 더 먼저 일어난 수동의 사건을 had been introduced로 말해요.",
+      "tip": "의원들이 기권하기 전에 개정안이 제출됐어요. 먼저 일어난 일을 과거완료로 나타내고, 제출된 개정안을 주어로 삼아 had been introduced라는 수동태를 써요.",
       "alt": [
         "Several legislators abstained because the amendment had been introduced without notice."
       ]

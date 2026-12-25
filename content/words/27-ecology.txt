@@ -16,7 +16,7 @@ fragrant 향기로운/향이 좋은
 seedling 묘목/어린 식물;fern 양치식물/고사리류;violet 제비꽃;daffodil 수선화;orchid 난초;poppy 양귀비꽃/양귀비;clover 클로버/토끼풀;dandelion 민들레;carnation 카네이션;jasmine 재스민/자스민
 sprout 새싹/어린 싹;shrub 관목/키가 작은 나무;vineyard 포도밭/포도원;grove 작은 숲/나무가 모여 있는 곳;treetop 나무 꼭대기;birch 자작나무;cedar 삼나무/시더;redwood 레드우드/미국삼나무;evergreen 상록수;reed 갈대
 mold 곰팡이;sap 나무 수액/수액;lumber 제재목/목재;compost 퇴비;fertilizer 비료;pesticide 농약/병해충 방제제;ecosystem 생태계;deforestation 산림 파괴/삼림 벌채;extinction 멸종/소멸
-plantation 대규모 농장/재배 농장;grower 재배 농가/재배자;plow 쟁기;irrigation 관개/농지에 물을 대는 일;vegetation 초목/식물;greenery 푸른 초목/녹음;canopy 숲의 우거진 윗부분/수관층;hornet 장수말벌류/큰 말벌;moth 나방;cricket 귀뚜라미
+plantation 대규모 농장/재배 농장;grower 재배 농가/재배자;plow 쟁기;irrigation 관개/농지에 물을 대는 일;vegetation 초목/식물;greenery 푸른 초목/녹음;canopy 숲의 우거진 윗부분/수관층;hornet 장수말벌류/큰 말벌/말벌;moth 나방;cricket 귀뚜라미
 hive 벌집/벌통;earthworm 지렁이;pest 해충/해를 끼치는 생물;tortoise 육지거북;emission 배출/배출물
 @4 취미 명사
 wheelbarrow 외바퀴 손수레/일륜차;spade 원예용 삽/삽;ax 도끼;shears 큰가위/전지가위

@@ -22,6 +22,14 @@ it('restricts vocabulary grade at each meaning, including an upper headword with
  expect(word.senses).toHaveLength(2)
  expect(selectItems([word,sentence],6)).toEqual([word,sentence])
 })
+it('keeps the development grade range in storage while ignoring it inside the invitation build',()=>{
+ const p=initialProfile()
+ p.prefs.config={...p.prefs.config,allGrades:true,access:'verified'}
+ const restored=verify(p,bank)
+ expect(releaseView(restored,bank,2).prefs.config.allGrades).toBe(false)
+ expect(releaseView(restored,bank,6).prefs.config.allGrades).toBe(false)
+ expect(restored.prefs.config.allGrades).toBe(true)
+})
 it('preserves mixed backups without displaying withheld bookmarks, reviews, old links or assessment values',()=>{
  const p=initialProfile()
  const session=begin('보관한 세트',[q])

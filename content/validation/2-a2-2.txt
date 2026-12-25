@@ -146,7 +146,7 @@ base-check|수표|0|1xzyfeg
 base-check|계산서|0|1450ezn
 base-check|확인|0|mrgbds
 base-check|짐을 부치다|0|1r3mzl1
-base-credit|신용|0|97u395
+base-credit|신용|0|1ee621i
 base-deal|거래|0|1fz3ain
 base-deal|가격 조건|0|njikz4
 base-delivery|배달|0|1xv36xm

@@ -54,7 +54,7 @@ furnace 난방로/난방 장치;thermostat 온도 조절기;vent 통풍구/환�
 concrete 콘크리트;hardwood 단단한 목재/경재;plank 널빤지/판자
 @4 기술 명사
 bracket 받침대/고정용 꺾쇠/브래킷;switchboard 배전반/교환대;sealant 밀봉제/실란트;caulk 틈새 충전재/코킹제;laminate 합판형 마감재/라미네이트;vinyl 비닐/비닐 소재;linoleum 리놀륨/바닥 장판 재료;plywood 합판;parquet 조각 나무 바닥재/쪽매 마루;plaster 회반죽/석고 반죽
-drywall 석고 보드/석고판;grout 타일 줄눈재/줄눈 모르타르;masonry 벽돌 공사/석조 공사/조적
+drywall 석고 보드/석고판;grout 타일 줄눈재/줄눈 모르타르;masonry 벽돌 공사/석조 공사/조적/벽돌 구조물/석조 구조물
 @4 직장 명사
 roofer 지붕 수리공/지붕 시공 기술자
 @4 일상 형용사

@@ -1,0 +1,264 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@4
+base-encrypted|암호화된|0|7r1y98
+base-generic|일반적인|0|5pt0we
+base-incompatible|호환되지 않는|0|pq5npu
+base-resistant|잘 견디는|0|btesuq
+base-statistically|통계적으로|0|1riekqu
+base-learned|학식이 깊은|0|118qtqn
+base-petition|청원하다|0|6i1tll
+base-aid|돕다|0|71z0rt
+base-fundraiser|모금 활동가|0|88xb3y
+base-commissioner|위원|0|mfpxll
+base-ambassador|대사|0|vxj1dk
+base-diplomat|외교관|0|91liky
+base-nominee|지명자|0|1fsfqmv
+base-electorate|유권자 전체|0|o3q5nx
+base-referendum|국민 투표|0|b67eko
+base-turnout|투표율|0|128yybb
+base-constitution|헌법|0|1khm927
+base-regime|정권|0|64rog7
+base-ideology|이념|0|1h7h266
+base-dynasty|왕조|0|19ypy2i
+base-monarch|군주|0|66pfu2
+base-reign|통치 기간|0|1t3tbmk
+base-invasion|침공|0|1e1bzot
+base-veteran|참전 군인|0|esny4l
+base-civilian|민간인|0|42r8zq
+base-perspiration|땀|0|1v3rwrv
+base-stiffness|뻣뻣함|0|uvsv9c
+base-consultation|상담|0|ufmqkp
+base-unease|불안감|0|1098m7
+base-confusion|혼란|0|dcbfcg
+base-grief|슬픔|0|4iip0k
+base-disbelief|믿기지 않음|0|1vaeadu
+base-sorrow|슬픔|0|1akunyk
+base-irritated|짜증이 난|0|nc9ctz
+base-offended|기분이 상한|0|mvxfvg
+base-inadequate|부족한|0|pwar9y
+base-perceive|인식하다|0|nzf2r9
+base-disrespect|무시하다|0|2gtvmz
+base-sympathize|공감하다|0|7lfk15
+base-emotionally|감정적으로|0|1p3rmnc
+base-physically|신체적으로|0|1w8543z
+base-mentally|정신적으로|0|3qgigj
+base-positively|긍정적으로|0|1j5rtts
+base-negatively|부정적으로|0|aofbs
+base-unexpectedly|뜻밖에|0|1u38tf0
+base-remarkably|놀라울 정도로|0|kz1zb5
+base-barely|간신히|0|12m88fy
+base-unfairly|부당하게|0|16njvvv
+base-subsidy|보조금|0|1k44uyj
+base-settlement|합의|0|15d1c32
+base-parole|가석방|0|1lbewhr
+base-murder|살인|0|1q7vqv9
+base-convict|유죄를 선고하다|0|175w236
+base-detain|구금하다|0|ynqedh
+base-kidnap|납치하다|0|9qemuu
+base-civil|시민의|0|1i9euku
+base-provincial|지방의|0|1xfha6m
+base-motion|움직임|0|t0c00l
+base-donor|기부자|0|wig121
+base-closure|폐쇄|0|140h73y
+base-livelihood|생계|0|3jb4ut
+base-relocation|이전|0|w3b0zg
+base-evict|퇴거시키다|0|uayk6q
+base-flee|달아나다|0|1r76hc
+base-competing|경쟁하는|0|1wffigy
+base-absentee|결석자|0|1a7aapa
+base-slogan|구호|0|8ehtzp
+base-outlook|전망|0|gd551k
+base-legalize|합법화하다|0|rjynxf
+base-repay|상환하다|0|qkpf2v
+base-pledge|약속하다|0|j0w3pd
+base-mass|대규모 집단|0|1cnyuo3
+base-innocence|결백|0|j0x7fw
+base-spike|급증|0|xnoqwh
+base-lease|임차하다|0|imgyr2
+base-dramatically|극적으로|0|16xp9np
+base-primarily|주로|0|z7j19d
+base-relatively|비교적|0|7z7ycx
+base-widely|널리|0|1asnxn2
+base-confession|자백|0|8gepbe
+base-absenteeism|잦은 결석|0|4bi7ol
+base-longtime|오랜|0|156apon
+base-consultancy|컨설팅 회사|0|1nwx4gw
+base-economist|경제학자|0|1pstk1m
+base-observer|관찰자|0|14zfnvt
+base-accountancy|회계 업무|0|p37sao
+base-beekeeper|양봉업자|0|bajf7c
+base-brewer|양조업자|0|u7g76c
+base-gardener|정원사|0|ril0z4
+base-miner|광부|0|4kiv43
+base-housekeeper|가사 관리인|0|zejcll
+base-columnist|칼럼니스트|0|14nsjl0
+base-novelist|소설가|0|1hmieqf
+base-butcher|정육점 주인|0|1jp48q4
+base-janitor|건물 관리인|0|1nebg7p
+base-bartender|바텐더|0|10z6om0
+base-bodyguard|경호원|0|dh51fv
+base-apprenticeship|도제 훈련|0|14657zz
+base-punctuality|시간 엄수|0|w0tgfn
+base-sponsorship|후원|0|fh8f4o
+base-expansion|확장|0|ng8bgz
+base-factor|요인|0|xj5lbb
+base-await|기다리다|0|ko2a8e
+base-specialize|전문으로 하다|0|1s9fpk6
+base-cease|중단하다|0|r6ens0
+base-punctual|시간을 잘 지키는|0|f3lh5y
+base-unpaid|무급의|0|7jmd4q
+base-worthwhile|가치가 있는|0|lehvwa
+base-previously|이전에|0|uppp7o
+base-approximately|대략|0|snw26k
+base-typically|일반적으로|0|z1gx9e
+base-repeatedly|반복해서|0|iklkgk
+base-properly|제대로|0|2e1hw3
+base-equally|동등하게|0|dhi42y
+base-entry|출품작|0|4z1u1g
+base-lender|대출 기관|0|14lize2
+base-borrower|대출받는 사람|0|y0fo6y
+base-shipper|화주|0|m4m764
+base-negotiator|협상가|0|1dx6l9i
+base-urgency|긴급성|0|1nmnwpk
+base-emerge|나타나다|0|1z0ubzb
+base-discontinue|중단하다|0|1uiugdu
+base-bankrupt|파산한|0|16vrcmf
+base-jobless|무직인|0|alt3kp
+base-wasteful|낭비가 심한|0|1n3l4xw
+base-renewable|재생 가능한|0|11phwx2
+base-publication|출판물|0|1456bi6
+base-encyclopedia|백과사전|0|iz993
+base-multiplication|곱셈|0|18o7oak
+base-illustration|삽화|0|19yunxi
+base-engineering|공학|0|167shke
+base-microscope|현미경|0|9k33yr
+base-dependence|의존|0|9nohfl
+base-thundercloud|뇌운|0|173rm8j
+base-thunderbolt|벼락|0|jptdcy
+base-meteor|유성|0|g1tc54
+base-meteorite|운석|0|1yytyc5
+base-equator|적도|0|8ois1m
+base-hemisphere|반구|0|1q0zkvy
+base-avalanche|눈사태|0|1x6swy1
+base-basin|분지|0|fu7jsu
+base-inlet|작은 만|0|1g97xev
+base-gorge|협곡|0|1oefjj2
+base-highland|고지대|0|1feecm2
+base-lowland|저지대|0|ne4dj4
+base-prairie|대초원|0|1piwycp
+base-foothill|산기슭의 작은 언덕|0|17b6p01
+base-orchid|난초|0|1vih57x
+base-poppy|양귀비꽃|0|iubsr1
+base-clover|클로버|0|1dwzn74
+base-carnation|카네이션|0|102zujo
+base-jasmine|재스민|0|mvyyim
+base-sprout|싹이 트다|0|6vyrr
+base-shrub|관목|0|p3id8h
+base-vineyard|포도밭|0|1duoeym
+base-grove|작은 숲|0|1qev227
+base-treetop|나무 꼭대기|0|jpr8wu
+base-birch|자작나무|0|1tivb69
+base-redwood|레드우드|0|1vu0n0o
+base-reed|갈대|0|1opidkp
+base-mold|틀|0|d01tso
+base-sap|나무 수액|0|17m7dsf
+base-compost|퇴비|0|p3ygs8
+base-pesticide|농약|0|d873dw
+base-grower|재배 농가|0|1gtw9th
+base-vegetation|초목|0|1v9bzlv
+base-hive|벌집|0|1ke3mfj
+base-tortoise|육지거북|0|10qwjal
+base-wheelbarrow|외바퀴 손수레|0|aeolpu
+base-spade|원예용 삽|0|zoyg4u
+base-ax|도끼|0|1bh37zj
+base-shears|큰가위|0|193z3gl
+base-cultivate|재배하다|0|vumabm
+base-sow|씨를 뿌리다|0|1kfhcwi
+base-prune|가지치기하다|0|r1xdbp
+base-inhabit|서식하다|0|vc26xg
+base-fertilize|비료를 주다|0|silp33
+base-graze|풀을 뜯다|0|14bjj2
+base-nurture|키우다|0|1qr26r3
+base-thorny|가시가 많은|0|18h38lh
+base-carousel|회전목마|0|1gyqbrm
+base-bolt|번개 한 줄기|0|1ef52cw
+base-bolt|볼트|0|peyofa
+base-breed|사육하다|0|1fqiwl8
+base-muzzle|입마개|0|1c63fcz
+base-yelp|깽깽거리다|0|1hvbxav
+base-wriggle|꿈틀거리다|0|1dztl9t
+base-twitch|씰룩거리다|0|lutjq0
+base-carnivore|육식 동물|0|1rg88qx
+base-herbivore|초식 동물|0|g5v7dm
+base-predator|포식자|0|futwe
+base-badger|오소리|0|z5auoe
+base-elk|엘크|0|13x6l5q
+base-orangutan|오랑우탄|0|zk8sfq
+base-llama|라마|0|1411vg4
+base-armadillo|아르마딜로|0|yrjews
+base-nocturnal|야행성의|0|1nv84il
+base-venomous|독이 있는|0|mrtsny
+base-webbed|물갈퀴가 있는|0|nv2v85
+base-gnaw|갉아먹다|0|18ybsai
+base-stalk|몰래 뒤쫓다|0|nxjoql
+base-domesticate|가축화하다|0|128xzmc
+base-mixer|친목 모임|0|94zzla
+base-broiler|오븐의 윗불 구이 장치|0|1mf5jal
+base-colander|물 빠지는 바구니|0|ftte6d
+base-sieve|고운 체|0|21nzhq
+base-ramekin|작은 오븐용 그릇|0|1ue1vhp
+base-sprig|작은 가지|0|18sdwzx
+base-poach|밀렵하다|0|102neqi
+base-turmeric|강황|0|1c4r57d
+base-veal|송아지 고기|0|1ha0xd0
+base-yam|얌|0|1qfmcn7
+base-okra|오크라|0|t5g0rc
+base-tortellini|토르텔리니|0|1m7hu1g
+base-dwelling|주거지|0|1poak3b
+base-beam|활짝 웃다|0|n2kaq
+base-conservatory|유리 온실|0|wzp011
+base-laminate|합판형 마감재|0|1xjiin4
+base-perpendicular|수직인|0|11f5xi1
+base-spherical|구형의|0|jgcd20
+base-frequency|주파수|0|awawm
+base-contraction|수축|0|ikmmlm
+base-intact|온전한|0|1gowhoq
+base-heatproof|내열성의|0|1kxlfah
+base-stationary|움직이지 않는|0|p33gh6
+base-resin|수지|0|cs5av4
+base-asphalt|아스팔트|0|1eqbtcs
+base-mortar|모르타르|0|10zbmlv
+base-slab|두꺼운 판|0|e7dx6y
+base-craftswoman|여성 장인|0|ze6tdo
+base-refinery|정제소|0|ab3vq
+base-foundry|주조 공장|0|zwcpu1
+base-dot|점점이 들어서다|0|lnceyq
+base-resistor|저항기|0|wx5b9s
+base-sermon|설교|0|dp6am8
+base-bow|뱃머리|0|1lo53t0
+base-percussionist|타악기 연주자|0|8izgqa
+base-bassoon|바순|0|1vipooq
+base-spectacle|장관|0|m0nndq
+base-makeup|구성|0|1ydyxeb
+base-legend|범례|0|1s96ypk
+base-essayist|수필가|0|pw60e2
+base-cameo|카메오 출연|0|1tjffba
+base-pyrotechnics|불꽃놀이 기술|0|eiwxkv
+base-parkour|파쿠르|0|sxm6iv
+base-kayaker|카약을 타는 사람|0|1565j8p
+base-sportsman|남자 운동선수|0|101mefc
+base-bunt|번트|0|yq0m89
+base-dean|학장|0|ylday7
+base-fieldwork|현장 조사|0|1bpbdpw
+base-extracurricular|정규 수업 외의|0|v50qz9
+base-divisor|나누는 수|0|1hj336z
+base-quotient|몫|0|1cwqr95
+base-theorem|정리|0|1jz8ib9
+base-polygon|다각형|0|29kiy2
+base-approximation|근삿값|0|1chbf7q
+base-absolute|절대적인|0|17vd251
+base-obtuse|둔각의|0|fpwgde
+base-participle|분사|0|1gzy8i2
+base-reflexive|재귀의|0|nkxwxu
+base-rhubarb|루바브|0|1qs1y2a
+base-shave|얇게 저미다|0|19114zn

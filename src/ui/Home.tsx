@@ -1,4 +1,3 @@
-import {betaBuild} from '../beta/edition'
 import { useMemo } from 'react'
 import { ArrowRight,CalendarDays, Check, ChevronRight, Clock3, Flame, ListChecks, Pencil, Play, Sparkles, BookOpen, Quote, CircleCheck } from 'lucide-react'
 import { useApp } from '../app'
@@ -53,7 +52,7 @@ export function Home(){
    const criteria={...config,level:choice.level,types:choice.types}
    const set=plan({pool:filterItems(bank,criteria),progress,types:choice.types,grade,meta:p.meta,ratio:config.review,size:10,scope:criteria})
    if(!set.rows.length){
-    notify(grades[grade]+'에서 검증된 '+choice.title+' 문제가 아직 없어요. '+(betaBuild?'다른 단계나 문제 유형을 골라 주세요.':'다른 단계나 검토 중인 자료를 선택할 수 있어요.'))
+    notify(grades[grade]+'에서 검증된 '+choice.title+' 문제가 아직 없어요. 다른 단계나 문제 유형을 골라 주세요.')
     go('learn','settings')
     return
    }
@@ -90,7 +89,7 @@ export function Home(){
     <div className="quick-grid">{quick.map((q,i)=><button className="tile paper" key={q.title} onClick={()=>choose(i)}>
       <QuickArt index={i}/><span>{q.title}</span></button>)}</div>
    </section>
-   {phrase?<Expression item={phrase}/>:<section className="expression paper stack"><h2>오늘의 표현</h2><p>{grades[grade]} 자료를 검토 중이에요.</p><button className="text-action accent" onClick={()=>go('learn')}>학습 자료 선택하기 <ChevronRight size={16}/></button></section>}
+   {phrase?<Expression item={phrase}/>:<section className="expression paper stack"><h2>오늘의 표현</h2><p>{grades[grade]}에서 보여 드릴 표현이 아직 없어요.</p><button className="text-action accent" onClick={()=>go('learn')}>학습 자료 선택하기 <ChevronRight size={16}/></button></section>}
    <section className="goal paper">
      <div className="spread"><h2>오늘의 목표</h2><button className="icon pencil" title="목표 시간 변경" aria-label="목표 시간 변경" onClick={()=>setOverlay({type:'goal'})}><Pencil size={17}/></button></div>
      <button className="dial" onClick={()=>setOverlay({type:'goal'})} aria-label={'학습 시간 '+duration(elapsed)+' / '+goal+'분, 목표 수정'}>
@@ -117,7 +116,7 @@ function Expression({item}:{item:Item}){
  const {setOverlay}=useApp()
  return <section className="expression paper">
    <div className="spread"><h2><Quote size={19} fill="currentColor" strokeWidth={2.5}/>오늘의 표현</h2><Save item={item}/></div>
-   <div className="english-line"><button onClick={()=>setOverlay({type:'detail',item})} lang="en">{item.en}</button><Listen phrase={item.en}/></div>
+   <div className="english-line"><button onClick={()=>setOverlay({type:'detail',item})} lang="en">{item.en}</button><Listen phrase={item.en} ipa={item.ipa}/></div>
    <p>{item.ko}</p>
  </section>
 }

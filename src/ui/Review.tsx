@@ -70,7 +70,7 @@ export function Review(){
       <div className="spread">
        <button className="entry-main" onClick={event=>{event.currentTarget.focus({preventScroll:true});setOverlay({type:'detail',item})}}><strong lang="en">{item.en}</strong><span>{item.ko}</span>
         <small>{skills[t.skill]} · Lv. {item.level} · 오답 {errors.length}회{status==='pending'?' · 검토 중':status==='excluded'?' · 출제 보류':''}</small></button>
-       <div className="row entry-tools"><Listen phrase={item.en}/><button className="icon" aria-pressed={!!favorite} aria-label="즐겨찾기" onClick={()=>changeMeta(t.item,favoriteChange(item,profile.meta[t.item]))}><Star size={20} fill={favorite?'#ffbc46':'none'} color={favorite?'#ecaa34':'currentColor'}/></button>
+       <div className="row entry-tools"><Listen phrase={item.en} ipa={item.ipa}/><button className="icon" aria-pressed={!!favorite} aria-label="즐겨찾기" onClick={()=>changeMeta(t.item,favoriteChange(item,profile.meta[t.item]))}><Star size={20} fill={favorite?'#ffbc46':'none'} color={favorite?'#ecaa34':'currentColor'}/></button>
        <button className="icon" disabled={!useable(item,selected.type)} onClick={()=>review([row])} aria-label="이 문제 복습" aria-description={status==='pending'?'검토 중인 문제예요.':undefined}><Play size={18}/></button></div>
       </div>
       <div className="row wrap">

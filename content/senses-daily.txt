@@ -124,4 +124,4 @@ bore|2|감정|동사|지루하게 하다/따분하게 하다/지겹게 하다/�
 bore|3|감정|명사|지루한 사람/따분한 사람/재미없는 사람|함께 있으면 하품이 나는 상대|He can be a real bore at parties.|그 사람은 파티에서 정말 따분할 때가 있어요.
 bore|4|기술/일상|동사|구멍을 뚫다/뚫다|드릴로 나무판을 가공할 때|Use this drill to bore a hole in the wood.|이 드릴로 나무에 구멍을 뚫으세요.
 thrill|2|감정|동사|설레게 하다/열광시키다/흥분시키다/짜릿하게 하다/흥분하게 하다|관객에게 짜릿한 즐거움을 줄 때|The final goal thrilled the crowd.|마지막 골에 관중이 열광했어요.
-thrill|3|감정/취미|명사|짜릿함/전율/설렘/스릴|처음 파도를 탈 때의 기분|I'll never forget the thrill of my first ride.|처음 탔을 때의 짜릿함을 절대 잊지 못할 거예요.
+thrill|3|감정/취미|명사|짜릿함/전율/설렘/스릴|놀이 기구를 처음 탔을 때의 기분|I'll never forget the thrill of my first ride.|처음 탔을 때의 짜릿함을 절대 잊지 못할 거예요.

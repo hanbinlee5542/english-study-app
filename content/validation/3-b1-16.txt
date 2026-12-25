@@ -26,7 +26,7 @@ base-stock|육수|0|o7gire
 base-outlet|할인 매장|0|13mo2dq
 base-outlet|콘센트|0|dhl0ox
 base-clerk|사무원|0|lnr7bq
-base-original|독창적인|0|1p497rb
+base-original|독창적인|0|96lkvx
 base-reception|피로연|0|1uzyiln
 base-direct|연출하다|0|1bpzr1j
 base-transportation|교통수단|0|17wtobc

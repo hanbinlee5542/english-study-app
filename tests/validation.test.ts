@@ -3,16 +3,16 @@ import {expect,it} from 'vitest'
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 import {baseItems,loadLessons,loadLexicon} from '../src/content/bank'
 import {decodeLessons,decodeTextPack} from '../src/content/lessons'
-import {wordLinks,sentenceReading} from '../src/content/reading'
+import {wordLinks,sentenceReading,notation} from '../src/content/reading'
 import {formCandidates} from '../src/content/forms'
 import {allMeanings,bookmark,inSense,savedItem} from '../src/domain/senses'
 import {asWords,check,solutions} from '../src/domain/grade'
 import {fitsBlank} from '../src/domain/blank'
 import {hintsFor} from '../src/domain/hints'
-import {filterItems,plan,question,suggested,useable} from '../src/domain/plan'
+import {filterItems,plan,question,suggested,testQuestion,useable} from '../src/domain/plan'
 import {initialConfig,initialProfile,grades,emptyMeta,taskTypes,type Question} from '../src/domain/model'
 import {askedItem,begin,edit,next,submit,setSession} from '../src/domain/session'
-import {dailyExpression,studyConfig,verifiedBank} from '../src/domain/recommendation'
+import {acrossGrades,dailyExpression,optionalMaterial,studyConfig,verifiedBank} from '../src/domain/recommendation'
 import {previewNotice,canStudy,unitKey,contentStamp,materialState,receipts,readReceipts} from '../src/domain/validation'
 import {buildProgress} from '../src/domain/progress'
 import {verify} from '../src/domain/backup'
@@ -46,9 +46,13 @@ const batches=grades.map((name,g)=>{
 it('counts each sense and issued lesson only once, with no stale or orphaned review records',()=>{
  expect(entries.length).toBe(units.size)
  expect(batches.map(v=>v.total+v.aliases)).toEqual([510,4004,14651,13048,6874,3194,734])
- expect(batches.map(v=>v.total)).toEqual([510,4002,14649,13045,6872,3191,734])
+ expect(batches.map(v=>v.total)).toEqual([510,4002,14649,13045,6869,3190,734])
+ expect(aliases.get('base-constraint|제약 조건')).toBe('base-constraint|제약')
  expect(aliases.get('base-ask|질문하다')).toBe('base-ask|묻다')
  expect(aliases.get('base-video|동영상')).toBe('base-video|영상')
+ expect(aliases.get('base-appreciate|고마워하다')).toBe('base-appreciate|감사하다')
+ expect(aliases.get('base-reliable|믿을 수 있는')).toBe('base-reliable|신뢰할 수 있는')
+ expect(aliases.get('base-relevant|관련된')).toBe('base-relevant|관련 있는')
  expect(aliases.has('base-home|집으로')).toBe(false)
  expect(aliases.has('base-home|집에')).toBe(false)
  const errors=[...issues]
@@ -190,8 +194,9 @@ it('recommends the selected grade and keeps an explicit preview separate from th
   }
  }
 })
-it('G35 keeps three fully reviewed grades and separates a noun phrase from a question with two clauses',()=>{
- for(const b of batches.slice(0,3)){
+it('keeps all seven fully reviewed grades and separates a noun phrase from a question with two clauses',()=>{
+ expect(batches).toHaveLength(7)
+ for(const b of batches){
   expect(b.complete,b.name).toBe(b.total)
   expect([b.pending,b.changed,b.excluded,b.aliasOpen],b.name).toEqual([0,0,0,0])
  }
@@ -337,6 +342,53 @@ it('distinguishes lost property and objects held for a moment across all A2 answ
  const ask=units.get('drill:object-ask:mine-sun|')!
  expect(ask.ko).toBe('제 햇빛 차단용 모자를 잠깐 들고 있어 주실래요?')
  expect(askedItem(ask,{...question(ask,'write',baseItems),edition:undefined}).ko).toBe('제 햇볕 가리개 모자를 잠깐 들어 주실래요?')
+})
+
+it('can widen the lesson across verified grades without opting into pending or personal material',()=>{
+ const home=word('home')
+ const second=home.senses!.find(s=>s.ko==='집으로')!
+ const mixed={...home,senses:home.senses!.map(s=>s!==second?s:{...s,tip:'수정 후 확인 중'})}
+ const own={...word('car'),id:'user-extra'}
+ const blocked={...word('dog'),id:'base-no-meaning',ko:'',senses:undefined}
+ const stock=[mixed,own,word('coffee'),blocked]
+ const c={...initialConfig,allGrades:true,access:'verified' as const}
+ expect(acrossGrades(c)).toBe(true)
+ expect(acrossGrades({...initialConfig,access:'preview'})).toBe(true)
+ expect(acrossGrades({...c,allGrades:false,access:'preview'})).toBe(false)
+ expect(acrossGrades({...c,grade:1})).toBe(false)
+ expect(studyConfig(c,2)).toMatchObject({grade:2,access:'verified'})
+ expect(optionalMaterial(stock,1,0)).toEqual({pending:false,personal:true})
+ expect(optionalMaterial(stock,1,1)).toEqual({pending:true,personal:false})
+ expect(optionalMaterial(stock,1,null)).toEqual({pending:true,personal:true})
+ expect(optionalMaterial(stock,8,null)).toEqual({pending:false,personal:false})
+ const wide=studyConfig(c,null,false,acrossGrades(c))
+ expect(wide).toMatchObject({grade:null,access:'verified'})
+ expect(filterItems(stock,wide).map(x=>x.en)).toEqual(['home','coffee'])
+ expect(filterItems(stock,{...wide,query:'집으로'})).toHaveLength(0)
+ expect(filterItems(stock,{...wide,query:'집으로',access:'preview'}).map(i=>i.ko)).toEqual(['집으로'])
+ const direct=studyConfig({...c,grade:1},null,false,true)
+ expect(direct.grade).toBe(1)
+ expect(filterItems(stock,direct).some(x=>x.ko==='집으로')).toBe(false)
+})
+
+it('uses approved answers and distractors for diagnosis even in the bundled offline fallback',()=>{
+ const unavailable={...word('car'),id:'base-pending-diagnostic',ko:'임시 뜻',senses:undefined}
+ const stock=[...bundled,unavailable]
+ const used:string[]=[]
+ for(let n=0;n<14;n++){
+  const q=testQuestion(stock,n%7,used)
+  const item=askedItem(stock.find(i=>i.id===q.item)!,q)
+  expect(materialState(item)).toBe('verified')
+  expect(used).not.toContain(q.item)
+  expect(q.choices).toHaveLength(4)
+  expect(item.grade).toBe(n%7)
+  expect(new Set(q.choices).size).toBe(4)
+  expect(q.choices.every(v=>grades.some((_,g)=>verifiedBank(stock,g).some(i=>i.level===1&&i.ko===v)))).toBe(true)
+  if(verifiedBank(stock,item.grade).filter(i=>i.level===1).length<4)expect(()=>question(item,'choice',stock,0,undefined,undefined,'verified')).toThrow(/보기 네 개/)
+  used.push(q.item)
+ }
+ expect(()=>testQuestion([unavailable],0,[])).toThrow(/진단에 쓸 단어/)
+ expect(()=>testQuestion([word('car'),unavailable],0,[])).toThrow(/진단에 쓸 보기/)
 })
 
 it('honors seven, zero and incomplete inventories without widening during reviews or endless practice',()=>{
@@ -579,7 +631,14 @@ for(const [grade,batch] of batches.entries())if(batch.issued)it(batch.name+' run
  for(const item of pool){
   const key=unitKey(item)
   if(item.level===1&&(!item.pos||!item.ipa))problems.push(key+' 품사 또는 발음')
-  if(item.level===1&&item.grade<4&&(!item.example||!item.exampleKo))problems.push(key+' 예문')
+  if(item.level===1&&(!item.example||!item.exampleKo))problems.push(key+' 예문')
+  if(grade>=4){
+   const texts=[item.example,...item.level>1?item.alt??[]:[]]
+   const readings=[...item.level>1?[wordLinks(item)]:[],...texts.flatMap(s=>s?[sentenceReading(item,s).links]:[])]
+   for(const links of readings){
+    for(const link of links)if(link.ambiguous)problems.push(key+' 다의어 '+link.token)
+   }
+  }
   for(const type of taskTypes){
    if(!useable(item,type))continue
    checks[type]=(checks[type]??0)+1
@@ -1477,5 +1536,655 @@ it('validates B1 uses of run, catch and temperatures',()=>{
   if(i.en==='former')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'ran into',long:'우연히 만났다'})
   if(i.en==='gasoline')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'ran out of',long:'~이 다 떨어졌다'})
   if(i.en==='multiple')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'sign in',long:'로그인하다'})
+ }
+})
+it('distinguishes B1 service, mobile reception and idiomatic actions',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-18')
+ expect(rows).toHaveLength(68)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='reception')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'cell',long:'휴대전화'})
+  if(i.en==='adulthood')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'well into',long:'~이 되고도 한참'})
+  if(i.en==='idiom')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'break the ice',long:'어색한 분위기를 풀다'})
+  if(i.en==='kicker')expect(ls.find(l=>l.token==='missed')?.usage?.gloss).toBe('실패하다')
+  if(i.en==='diploma')expect(i.ipa).toBe('dɪˈploʊmə')
+ }
+})
+it('uses the complete phrase and correct senses for B1 collocations',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-19')
+ expect(rows).toHaveLength(275)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const notes=sentenceReading(i,i.example!).notes
+  if(i.en==='copywriter'){
+   expect(notes).toContainEqual({short:'came up with',long:'생각해 냈다'})
+   expect(ls.some(l=>l.token==='came up')).toBe(false)
+  }
+  if(i.en==='vary'){
+   expect(notes).toContainEqual({short:'from season to season',long:'계절에 따라'})
+   expect(ls.some(l=>l.grammar==='부정사')).toBe(false)
+  }
+  if(i.en==='tag')expect(ls.find(l=>l.token==='put on')?.usage?.gloss).toBe('달다')
+  if(i.en==='chimpanzee')expect(i.ipa).toBe('ˌtʃɪmpænˈzi')
+  if(i.en==='historic')expect(notes).toContainEqual({short:'opening',long:'개통'})
+  if(i.en==='widen')expect(notes).toContainEqual({short:'opening',long:'입구'})
+ }
+})
+it('keeps the second interview, repeated pronouns and so-that result clauses separate',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-20')
+ expect(rows).toHaveLength(160)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const notes=sentenceReading(i,i.example!).notes
+  if(i.en==='candidate'){
+   expect(notes).toContainEqual({short:'second',long:'두 번째'})
+   expect(notes.some(t=>t.long==='잠깐')).toBe(false)
+  }
+  if(i.en==='loss'&&i.ko==='상실'){
+   expect(notes).toContainEqual({short:'for her',long:'그녀에게는'})
+   expect(ls.filter(l=>l.token==='her').map(l=>l.item.ko)).toEqual(['그녀의'])
+  }
+  if(i.en==='pressure')expect(ls.find(l=>l.grammar==='일반동사 의문문')?.token).toBe('did you last have')
+  if(i.en==='noun'||i.en==='verb')expect(ls.some(l=>l.token==='walk')).toBe(false)
+  if(i.en==='resort')expect(notes).toContainEqual({short:'hot springs',long:'온천'})
+  if(i.en==='uncomfortable')expect(notes.some(t=>t.short==='that'&&t.long.includes('so … that'))).toBe(true)
+ }
+})
+it('separates B1 literal and idiomatic meanings in health, feelings and nature',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-21')
+ expect(rows).toHaveLength(130)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const notes=sentenceReading(i,i.example!).notes
+  if(i.en==='compliment')expect(ls.filter(l=>l.token==='her').map(l=>l.item.ko)).toEqual(['그녀를','그녀의'])
+  if(i.en==='thoughtful')expect(notes).toContainEqual({short:'save',long:'맡아 두다'})
+  if(i.en==='hopeful')expect(notes).toContainEqual({short:'clear up',long:'개다'})
+  if(i.en==='network')expect(i.ipa).toBe('ˈnɛtˌwɝk')
+  if(i.en==='backup')expect(i.ipa).toBe('ˈbækˌʌp')
+ }
+})
+it('explains business and technology idioms in B1',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-22')
+ expect(rows).toHaveLength(202)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const notes=sentenceReading(i,i.example!).notes
+  if(i.en==='muggy')expect(notes).toContainEqual({short:'left the fan on',long:'선풍기를 켜 두었다'})
+  if(i.en==='kingdom')expect(notes.some(t=>t.short==='takes place')).toBe(true)
+  if(i.en==='insecure')expect(i.ipa).toBe('ˌɪnsəˈkjʊɹ')
+  if(i.en==='kilobyte')expect(notes).toContainEqual({short:'takes up',long:'차지하다'})
+ }
+})
+it('keeps social, work and weather vocabulary in context in B1',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-23')
+ expect(rows).toHaveLength(126)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const notes=sentenceReading(i,i.example!).notes
+  if(i.en==='downpour')expect(notes).toContainEqual({short:'got caught in',long:'뜻밖에 ~을 만났다'})
+  if(i.en==='sewage')expect(notes).toContainEqual({short:'plant',long:'처리 시설'})
+  if(i.en==='courtroom')expect(notes).toContainEqual({short:'fell silent',long:'조용해졌다'})
+  if(i.en==='saltwater')expect(i.ipa).toBe('ˈsɑltˌwɔtɚ')
+ }
+})
+it('checks the remaining B1 sports, equipment and travel examples',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-24')
+ expect(rows).toHaveLength(118)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const notes=sentenceReading(i,i.example!).notes
+  if(i.en==='hitter')expect(notes).toContainEqual({short:'came up to bat',long:'타석에 들어섰다'})
+  if(i.en==='soloist')expect(notes).toContainEqual({short:'take a bow',long:'공연 후 인사하다'})
+  if(i.en==='violinist')expect(ls.find(l=>l.token==='bow')?.item.ko).toBe('활')
+  if(i.en==='accelerator')expect(notes).toContainEqual({short:'took her foot off',long:'발을 뗐다'})
+ }
+})
+it('keeps B2 bills, payment status and direction distinct in each long prompt',()=>{
+ const rows=entries.filter(i=>i.grade===4&&/^drill:(order|chores|menu|way|venue|visit)-/.test(i.id))
+ expect(rows).toHaveLength(569)
+ for(const i of rows){
+  const {links,notes}=sentenceReading(i,i.en)
+  if(i.pattern==='order-recheck'){
+   expect(i.grammar).toBe('수동태')
+   expect(notes).toContainEqual({short:'changed tables',long:'자리를 옮겼다'})
+   expect(links.some(l=>l.token==='tables')).toBe(false)
+  }
+  if(i.pattern==='menu-order-missing'){
+   expect(notes).toContainEqual({short:'went through',long:'처리됐다'})
+   expect(links.some(l=>l.token==='went'||l.token==='through')).toBe(false)
+  }
+  if(i.pattern==='way-notice'){
+   expect(i.grammar).toBe('과거완료진행')
+   expect(i.ko).toContain('길을 잘못')
+   expect(askedItem(i,{...question(i,'write',baseItems),edition:undefined}).ko).toContain('반대 방향')
+  }
+  if(i.pattern==='venue-holiday')expect(links.find(l=>l.token==='hours')?.usage?.gloss).toBe('운영 시간')
+ }
+})
+it('keeps account balances, deadlines and both senses of missing in B2',()=>{
+ const rows=entries.filter(i=>i.grade===4&&/^drill:(task|help|digital|device|class|reading|campus|office)-/.test(i.id))
+ expect(rows).toHaveLength(1121)
+ const audit=rows.filter(i=>i.slot==='work-audit')
+ for(const item of audit){
+  const all=[wordLinks(item),...[item.example,...item.alt??[]].flatMap(t=>t?[sentenceReading(item,t).links]:[])]
+  for(const ls of all)expect(ls.find(l=>l.token==='balances')?.usage?.gloss,item.id).toBe('잔액')
+ }
+ for(const i of rows){
+  if(i.pattern==='office-deadline')expect(wordLinks(i).find(l=>l.token==='by')?.usage?.gloss).toBe('~까지')
+  if(i.pattern==='task-repeat'){
+   const links=wordLinks(i)
+   expect(links.some(l=>l.token==='risk'&&l.item.ko==='위험을 감수하다')).toBe(true)
+   expect(links.filter(l=>l.token==='missing').map(l=>l.item.ko)).toEqual(i.slot==='study-quote'?['빠진','놓치다']:['놓치다'])
+   if(i.slot==='study-page')expect(links.find(l=>l.token==='read')?.usage?.gloss).toContain('/rɛd/')
+  }
+  if(i.slot==='work-pay')expect([i.ko,i.literal].join(' ')).not.toContain('입금 내역')
+ }
+ const polite=entries.filter(i=>i.pattern==='office-favor'||i.pattern==='office-free')
+ expect(polite).toHaveLength(156)
+ expect(polite.every(i=>i.grammar==='정중한 부탁')).toBe(true)
+})
+it('keeps mood readings and the previous gerund prompt when a B2 activity changes',()=>{
+ const rows=entries.filter(i=>i.grade===4&&/^drill:(mood|day|play|sport|land)-/.test(i.id))
+ expect(rows).toHaveLength(781)
+ const corrected=rows.filter(i=>i.pattern==='play-rethink'&&i.tip?.includes('persuade'))
+ expect(corrected).toHaveLength(25)
+ for(const i of corrected){
+  expect(i.en).not.toMatch(/give (?:going|trying) /)
+  const old=askedItem(i,{...question(i,'write',baseItems),edition:undefined})
+  expect(old.en).toMatch(/give (?:going|trying) /)
+  expect(old.tip).toContain('give something a try')
+ }
+ for(const i of rows){
+  expect([i.ko,i.literal].join(' ')).not.toMatch(/기분이 든 기분|봐 보라고|느낀 기분/)
+  if(i.pattern==='mood-letter')expect(sentenceReading(i,i.en).notes.some(n=>n.short==='moved out')).toBe(true)
+  if(i.pattern==='day-change')expect(wordLinks(i).find(l=>l.token==='tell')?.usage?.gloss).toBe('알아차리다')
+ }
+})
+it('separates a planner from a diary and a digital divide from a verb in B2',()=>{
+ const rows=entries.filter(i=>i.grade===4&&/^drill:(debate|people)-/.test(i.id))
+ expect(rows).toHaveLength(1477)
+ for(const i of rows){
+  const {links,notes}=sentenceReading(i,i.en)
+  if(i.pattern==='debate-recommend')expect(i.grammar).toBe('정중한 부탁')
+  if(i.slot==='role-urban')expect(notes.some(t=>t.short==='urban planner')).toBe(true)
+  if(i.slot==='digital-access')expect(notes.some(t=>t.short==='digital divide')).toBe(true)
+  if(i.slot==='clean-water')expect(i.ko).toContain('쓸 수 있는 환경')
+  if(i.pattern==='people-ask'){
+   expect(i.ko).toMatch(/^저를 .+ 한 분께 소개해/)
+   expect(askedItem(i,{...question(i,'write',baseItems),edition:undefined}).ko).toContain('한 분을 소개해')
+  }
+  if(i.pattern==='debate-panel')expect(links.find(l=>l.token==='them')?.usage?.gloss).toBe('그 질문들에')
+  if(i.pattern==='people-learning')expect(links.find(l=>l.token==='one')?.usage?.gloss).toContain('직업')
+ }
+})
+it('distinguishes progress from a gerund and preserves the contexts of lost items, symptoms and bookings',()=>{
+ const rows=entries.filter(i=>i.grade===4&&/^drill:(shop|object|body|symptom|habit|travel|stay)-/.test(i.id))
+ expect(rows).toHaveLength(988)
+ for(const i of rows){
+  const ls=wordLinks(i)
+  if(i.pattern==='habit-question')expect(ls.filter(l=>l.token==='was trying'||l.token==='was having').map(l=>l.grammar)).toEqual(['과거진행형','동명사'])
+  if(i.pattern==='object-found-desk')expect(ls.find(l=>l.token==='turned in')?.usage?.gloss).toBe('분실물을 맡기다')
+  if(i.pattern==='object-seat'||i.pattern==='object-worry')expect(ls.find(l=>l.token==='left')?.usage?.gloss).toBe('두고 오다')
+  if(i.pattern==='symptom-state'){
+   const alt=sentenceReading(i,i.alt![0]).links
+   expect(alt.find(l=>l.token==="I've got")?.grammar).toBe('증상 말하기')
+   expect(alt.some(l=>l.token==='got')).toBe(false)
+  }
+  if(i.pattern==='travel-book-early'&&!i.en.includes('available spot')){
+   expect(askedItem(i,{...question(i,'write',baseItems),edition:undefined}).en).toContain('available spot')
+   expect(ls.some(l=>l.token==='taken'&&l.usage?.gloss==='예약하다')).toBe(true)
+  }
+  expect([i.ko,i.literal].join(' ')).not.toContain('안쪽 쪽')
+ }
+})
+it('retains issued B2 prompts and explains prices, assumptions and changes to a reservation',()=>{
+ const rows=entries.filter(i=>i.grade===4&&i.level>=2&&!i.pattern)
+ expect(rows).toHaveLength(89)
+ for(const i of rows){
+  if(i.id==='base-that-makes-sense'){
+   expect(i.ko).toBe('그 말에는 일리가 있어요.')
+   expect(askedItem(i,{...question(i,'write',baseItems),edition:undefined}).ko).toBe('그 말이 일리가 있어요.')
+   expect(sentenceReading(i,i.en).notes.some(n=>n.long==='일리가 있다')).toBe(true)
+  }
+  if(i.id==='lesson:cafe-charge'){
+   for(const s of [i.en,...i.alt!]){
+    const links=sentenceReading(i,s).links
+    expect(links.find(l=>l.token.endsWith('have misunderstood'))?.grammar).toBe('과거의 가능성')
+    expect(links.some(l=>l.token==='have')).toBe(false)
+   }
+  }
+  if(i.id==='lesson:order-late')expect(sentenceReading(i,i.en).notes.some(n=>n.long==='예약한 자리를 비워 두다')).toBe(true)
+  if(i.id==='lesson:well-track')expect(wordLinks(i).find(l=>l.token==='run')?.item.ko).toBe('달리기')
+ }
+})
+it('B2 keeps prediction, US verb stress and rising price notes in word examples',()=>{
+ const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-7')
+ expect(rows).toHaveLength(260)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='consumer')expect(sentenceReading(i,i.example!).notes.some(t=>t.short==='driven up'&&t.long==='끌어올렸다')).toBe(true)
+  if(i.en==='overcharge')expect(i.ipa).toBe('ˌoʊvɚˈtʃɑɹdʒ')
+  if(i.en==='faint'||i.en==='vomit')expect(ls.find(t=>t.token==='was going to')?.grammar).toBe('과거 시점의 예상')
+  if(i.en==='binary')expect(ls.find(t=>t.token.startsWith('does '))?.grammar).toBe('일반동사 의문문')
+ }
+})
+it('B2 checks irregular repayment, digging in a yard and an educated adjective',()=>{
+ const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-8')
+ expect(rows).toHaveLength(262)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='repay'){
+   expect(i.variants).toBe('repays · repaid · repaying')
+   expect(formCandidates('repaid').some(x=>x.id===i.id)).toBe(true)
+   expect(formCandidates('repayed').some(x=>x.id===i.id)).toBe(false)
+  }
+  if(i.en==='learned')expect(i.ipa).toBe('ˈlɝnɪd')
+  if(i.en==='armadillo'){
+   expect(ls.some(t=>t.item.en==='dig in')).toBe(false)
+   expect(sentenceReading(i,i.example!).notes.some(t=>t.short==='digging'&&t.long==='땅을 파고 있는')).toBe(true)
+  }
+ }
+})
+it('B2 distinguishes learned as a verb, radio waves and an adjective after it is',()=>{
+ const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-9')
+ expect(rows).toHaveLength(266)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='expedition')expect(ls.find(t=>t.token==='learned')?.usage?.gloss).toBe('배웠다 · /lɝnd/')
+  if(i.en==='entertaining'||i.en==='imitate')expect(ls.some(t=>t.grammar==='현재진행형')).toBe(false)
+  if(i.en==='transmit')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'radio waves',long:'전파'})
+  if(i.en==='overlook')expect(i.ipa).toBe('ˌoʊvɚˈlʊk')
+ }
+})
+it('B2 links a litter of kittens, the past tense of read and a passive with highly',()=>{
+ const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-10')
+ expect(rows).toHaveLength(241)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='litter')expect(sentenceReading(i,i.example!).notes.some(t=>t.long==='새끼 고양이 네 마리를 한배에 낳았다')).toBe(true)
+  if(i.en==='extract')expect(ls.find(t=>t.token==='read')?.usage?.gloss).toBe('읽었다 · /rɛd/')
+  if(i.en==='highly')expect(ls.some(t=>t.token==='is highly respected'&&t.grammar==='수동태')).toBe(true)
+  if(i.en==='overwhelming')expect(ls.some(t=>t.grammar==='과거진행형')).toBe(false)
+  if(i.en==='effectively')expect(ls.find(t=>t.token==='learned')?.usage?.gloss).toBe('배웠다 · /lɝnd/')
+ }
+})
+it('B2 resolves winds along a coast, open grassland and quadratic equations',()=>{
+ const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-11')
+ expect(rows).toHaveLength(234)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='rugged')expect(ls.find(t=>t.token==='winds')?.usage?.gloss).toBe('구불구불 이어지다 · /waɪndz/')
+  if(i.en==='grassland'){
+   expect(ls.some(t=>t.token==='to open')).toBe(false)
+   expect(ls.find(t=>t.token==='open')?.usage?.gloss).toBe('탁 트인')
+  }
+  if(i.en==='quadratic'){
+   expect(i.ipa).toBe('kwɑˈdɹætɪk')
+   expect(ls.find(t=>t.token==='learned')?.usage?.gloss).toBe('배웠다 · /lɝnd/')
+  }
+ }
+})
+it('B2 reads first class as a lesson while preserving first-class travel and both senses of her',()=>{
+ const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-12')
+ expect(rows).toHaveLength(237)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='probability'||i.en==='statistics'){
+   expect(ls.some(t=>t.item.id==='base-first-class')).toBe(false)
+   expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'first class',long:'첫 수업'})
+   expect(entries.find(t=>t.id==='base-first-class')?.ko).toBe('일등석의')
+  }
+  if(i.en==='integrity')expect(ls.filter(t=>t.token==='her').map(t=>t.item.ko)).toEqual(['그녀를','그녀의'])
+  if(i.en==='procure')expect(i.ipa).toBe('pɹəˈkjʊɹ')
+ }
+})
+it('B2 separates relay from a race, and distinguishes training, public policy and nomination',()=>{
+ const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-13')
+ expect(rows).toHaveLength(188)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='relay'){
+   expect(i.ipa).toBe('ɹɪˈleɪ')
+   expect(entries.find(t=>t.id===i.id&&t.ko==='계주')?.ipa).toBe('ˈɹiˌleɪ')
+  }
+  if(i.en==='nominate')expect(i.ipa).toBe('ˈnɑməˌneɪt')
+  if(i.en==='algebra'||i.en==='calculus')expect(ls.find(t=>t.token==='taking')?.usage?.gloss).toBe('수강하다')
+  if(i.en==='legislature'||i.en==='assembly')expect(ls.find(t=>t.token==='passed')?.usage?.gloss).toBe('통과시키다')
+ }
+})
+it('B2 explains pet abuse, overload and a reduction in travel time',()=>{
+ const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-14')
+ expect(rows).toHaveLength(161)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='abuse'){
+   expect(i.ipa).toBe('əˈbjuz')
+   expect(ls.find(t=>t.token==='whose')?.usage?.gloss).toContain('반려동물')
+  }
+  if(i.en==='overload')expect(i.ipa).toBe('ˌoʊvɚˈloʊd')
+  if(i.en==='significantly')expect(ls.some(t=>t.token==='has significantly reduced'&&t.grammar==='현재완료')).toBe(true)
+ }
+})
+it('C1 preserves old prompts and marks inversion, permission and pronouns',()=>{
+ const rows=entries.filter(i=>i.grade===5&&/^drill:(menu|way|digital|class|reading|office)-/.test(i.id))
+ expect(rows).toHaveLength(639)
+ for(const i of rows){
+  const links=wordLinks(i),notes=notation(i.en)
+  expect(links.some(l=>l.ambiguous),i.id).toBe(false)
+  const gloss=(word:string)=>links.find(l=>l.token===word)?.usage?.gloss
+  const phrases=notes.map(n=>n.short)
+  if(i.pattern==='office-action'){
+   expect(gloss('over')).toBe('끝난')
+   expect(gloss('they')).toBe('그 일을 맡을 사람')
+   expect(phrases).toContain('Not until')
+  }
+  if(i.pattern==='office-promise')expect(phrases).toContain('Provided that')
+  if(i.pattern==='digital-caused')expect(phrases).toContain('Only after')
+  if(i.pattern==='menu-fix')expect(gloss('what')).toBe('~한 것')
+  if(i.pattern==='way-detour')expect(links.find(l=>l.token==='Had we checked')?.grammar).toBe('가정법 도치')
+  if(i.pattern==='reading-criteria'){
+   expect(gloss('What')).toBe('~하는 것')
+   expect(links.find(l=>l.token==='help')?.item.ko).toBe('도움')
+   expect(i.en).toContain("without relying on anyone else's help")
+   expect(askedItem(i,{...question(i,'write',baseItems),edition:undefined}).en).toContain("without looking at anyone else's work")
+  }
+ }
+})
+it('C1 keeps activity clauses, conditional pronouns, weather and currency contextual',()=>{
+ const rows=entries.filter(i=>i.grade===5&&/^drill:(mood|day|play|craft|shop|habit|travel)-/.test(i.id))
+ expect(rows).toHaveLength(525)
+ for(const i of rows){
+  const links=wordLinks(i),phrases=notation(i.en).map(n=>n.short)
+  expect(links.some(l=>l.ambiguous),i.id).toBe(false)
+  const usage=(s:string)=>links.find(l=>l.token===s)?.usage?.gloss
+  expect([i.ko,i.literal].join(' ')).not.toContain('마음이 든 기분')
+  if(i.pattern==='day-doc')expect(usage('it')).toBe('날씨를 나타내는 주어')
+  if(i.pattern==='play-routine')expect(phrases).toContain('how little time')
+  if(i.pattern==='play-view')expect(usage('excuse')).toBe('구실')
+  if(i.pattern==='craft-experience'){
+   expect(usage('While')).toBe('비록 ~이지만')
+   if(i.slot!=='art-practice')expect(phrases).toContain('the art of')
+   if(i.slot==='art-practice'){
+    expect(i.en).toContain('practicing singing for just a year')
+    expect(askedItem(i,{...question(i,'write',baseItems),edition:undefined}).en).toContain('the art of practicing singing')
+   }
+  }
+  if(i.pattern==='shop-match'){
+   expect(usage('amount')).toBe('금액')
+   expect(phrases).toContain('for considerably less')
+  }
+ }
+})
+it('C1 recognizes relative whose, the space for background and an interview about qualifications',()=>{
+ const rows=entries.filter(i=>i.grade===5&&/^drill:(debate|people)-/.test(i.id))
+ expect(rows).toHaveLength(943)
+ for(const i of rows){
+  const links=wordLinks(i),phrases=notation(i.en).map(n=>n.short)
+  expect(links.some(l=>l.ambiguous),i.id).toBe(false)
+  const usage=(s:string)=>links.find(l=>l.token===s)?.usage?.gloss
+  if(i.pattern==='people-ask')expect(i.ko).toMatch(/^저를 .* 한 분께 소개해/)
+  if(i.pattern==='people-interview'){
+   expect(usage('struck')).toBe('인상 깊게 다가오다')
+   expect(usage('learned')).toBe('배웠다 · /lɝnd/')
+  }
+  if(i.pattern==='people-expect')expect(phrases).toContain('makes its way into')
+  if(i.slot==='clean-water')expect(i.ko).toContain('쓸 수 있는 환경')
+  if(i.pattern==='debate-voice')expect(usage('whose')).toBe('앞에 나온 사람들의')
+  if(i.pattern==='debate-minority')expect(phrases).toContain('spoke up')
+  if(i.pattern==='debate-rewrite'){
+   expect(phrases).toContain('less space')
+   if(i.slot==='public-space')expect(links.find(l=>l.token==='space')?.item.ko).toBe('공간')
+  }
+ }
+})
+it('C1 keeps passive verbs, feelings, and extra baggage separate from time',()=>{
+ const rows=entries.filter(i=>i.grade===5&&!i.pattern&&i.level>1)
+ expect(rows).toHaveLength(75)
+ for(const i of rows){
+  const links=wordLinks(i)
+  expect(links.some(l=>l.ambiguous),i.id).toBe(false)
+  for(const en of i.alt??[])expect(sentenceReading(i,en).links.some(l=>l.ambiguous),en).toBe(false)
+  if(i.id==='lesson:emotion-trust'){
+   expect(links.some(l=>l.grammar==='과거진행형')).toBe(false)
+   expect(links.find(l=>l.token==='reassuring')?.item.ko).toBe('안심이 되는')
+  }
+  if(i.id==='lesson:gate-regret'){
+   for(const en of [i.en,...i.alt??[]]){
+    expect(notation(en).map(n=>n.long)).not.toContain('잠깐')
+    expect(sentenceReading(i,en).links.find(l=>l.token==='second')?.item.ko).toBe('두 번째')
+   }
+  }
+  if(i.id==='lesson:market-swap')expect(links.find(l=>l.token==='Had I known')?.grammar).toBe('가정법 도치')
+  if(i.id==='lesson:work-delays')expect(links.find(l=>l.token==='further')?.usage?.gloss).toBe('추가적인')
+  if(i.id==='lesson:work-pending')expect(links.find(l=>l.token==='open')?.usage?.gloss).toBe('유효한')
+ }
+})
+it('C1 ties the verb coordinate and nominal transplant and recount to distinct pronunciations',()=>{
+ const rows=entries.filter(i=>i.grade===5&&i.level===1&&receipts.get(unitKey(i))?.batch==='5-c1-5')
+ expect(rows).toHaveLength(297)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='coordinate'){
+   expect(i.ipa).toBe('koʊˈɔɹdəˌneɪt')
+   expect(i.meanings).toContain('조율하다')
+  }
+  if(i.en==='transplant')expect(i.ipa).toBe('ˈtɹænˌsplænt')
+  if(i.en==='recount')expect(i.ipa).toBe('ˈɹiˌkaʊnt')
+  if(i.en==='segregation')expect(ls.find(l=>l.token==='documents')?.usage?.gloss).toBe('기록하다')
+  if(i.en==='fir')expect(ls.find(l=>l.token==='tell')?.usage?.gloss).toBe('구별하다')
+  if(i.en==='despair')expect(notation(i.example!).map(n=>n.short)).toContain('gave up')
+  if(i.en==='admission')expect(ls.find(l=>l.token==='guilt')?.usage?.gloss).toBe('잘못')
+ }
+})
+it('C1 distinguishes an incentive from an obligation, promising as an adjective and the verb elaborate',()=>{
+ const rows=entries.filter(i=>i.grade===5&&i.level===1&&receipts.get(unitKey(i))?.batch==='5-c1-6')
+ expect(rows).toHaveLength(220)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='incentive'&&i.ko==='장려책'){
+   expect(ls.some(l=>l.grammar==='의무와 필요')).toBe(false)
+   expect(ls.find(l=>l.token==='to participate')?.grammar).toBe('부정사')
+   expect(ls.find(l=>l.token==='have')?.item.ko).toBe('있다')
+  }
+  if(i.en==='preliminary'||i.en==='conclusive'){
+   expect(ls.some(l=>l.grammar==='현재진행형')).toBe(false)
+   expect(ls.find(l=>l.token==='promising')?.usage?.gloss).toBe('전망이 좋은')
+  }
+  if(i.en==='elaborate')expect(i.ipa).toBe('ɪˈlæbəˌɹeɪt')
+  if(i.en==='devotion')expect(ls.filter(l=>l.token==='her').map(l=>l.item.ko)).toEqual(['그녀의'])
+  if(i.en==='enforce')expect(i.meanings).toContain('집행하다')
+  if(i.en==='negotiation')expect(ls.find(l=>l.token==='followed')?.usage?.gloss).toBe('~의 뒤에 오다')
+ }
+})
+it('C1 separates legal hearings, contractual obligations and learned from physical senses',()=>{
+ const rows=entries.filter(i=>i.grade===5&&i.level===1&&receipts.get(unitKey(i))?.batch==='5-c1-7')
+ expect(rows).toHaveLength(204)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const usage=(s:string)=>ls.find(l=>l.token===s)?.usage?.gloss
+  if(i.en==='magistrate')expect(usage('heard')).toBe('심리하다')
+  if(i.en==='motion')expect(usage('denied')).toBe('기각하다')
+  if(i.en==='contractual')expect(usage('met')).toBe('이행하다')
+  if(i.en==='exploit'||i.en==='mold')expect(usage('learned')).toBe('배웠다 · /lɝnd/')
+  if(i.en==='iguana'){
+   expect(i.ipa).toBe('ɪˈɡwɑnə')
+   expect(ls.find(l=>l.token==='spotted')?.item.ko).toBe('발견하다')
+  }
+  if(i.en==='iris')expect(notation(i.example!).map(t=>t.long)).toContain('~을 따라 늘어서 있다')
+ }
+})
+it('C1 distinguishes legal damages, computer strings and around-the-clock operations',()=>{
+ const rows=entries.filter(i=>i.grade===5&&i.level===1&&receipts.get(unitKey(i))?.batch==='5-c1-8')
+ expect(rows).toHaveLength(229)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const usage=(s:string)=>ls.find(l=>l.token===s)?.usage?.gloss
+  if(i.en==='interoperate'){
+   expect(i.ipa).toBe('ˌɪntɚˈɑpəˌɹeɪt')
+   expect(usage('systems')).toBe('시스템')
+  }
+  if(i.en==='compensatory'||i.en==='punitive')expect(usage('damages')).toBe('손해 배상금')
+  if(i.en==='tangent')expect(usage('point')).toBe('점')
+  if(i.en==='concatenate')expect(usage('strings')).toBe('문자열')
+  if(i.example!.includes('around the clock'))expect(notation(i.example!).map(t=>t.long)).toContain('24시간 내내')
+ }
+})
+it('C1 teaches the two uses of sanction and the spelling of acquitted',()=>{
+ const rows=entries.filter(i=>i.grade===5&&i.level===1&&receipts.get(unitKey(i))?.batch==='5-c1-9')
+ expect(rows).toHaveLength(62)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const usage=(s:string)=>ls.find(l=>l.token===s)?.usage?.gloss
+  if(i.en==='acquit'){
+   expect(i.variants).toBe('acquits · acquitted · acquitting')
+   expect(ls.find(l=>l.token==='charges')?.item.ko).toBe('혐의')
+  }
+  if(i.en==='executor')expect(notation(i.example!).map(t=>t.long)).toContain('그녀의 유언장')
+  if(i.en==='intimidation')expect(i.exampleKo).toBe('목격자들은 협박 행위를 신고했어요.')
+  if(i.en==='anesthesia')expect(usage('general')).toBe('전신의')
+  if(i.en==='sanction')expect(i.pos==='명사'?i.ko==='승인':i.pos==='동사'&&i.ko==='제재하다').toBe(true)
+  if(i.en==='discriminate')expect(notation(i.example!).map(t=>t.long)).toContain('~해서는 안 된다')
+ }
+})
+it('C2 connects the hypothetical deadline and the opinions of panel speakers',()=>{
+ const rows=entries.filter(i=>i.grade===6&&/^drill:(office|debate)-/.test(i.id))
+ expect(rows).toHaveLength(325)
+ for(const i of rows){
+  const links=wordLinks(i),usage=(token:string)=>links.find(l=>l.token===token)?.usage?.gloss
+  expect(links.some(l=>l.ambiguous),i.id).toBe(false)
+  if(i.pattern==='office-accountability'){
+   expect(usage('Were')).toContain('가정법 도치')
+   expect(usage('it')).toBe('지금 확보한 정보')
+   expect(i.tip).toContain('If the deadline were to')
+  }
+  if(i.pattern==='debate-neutral'){
+   expect(usage('on')).toBe('~에 관한')
+   expect(usage('differed')).toBe('의견이 다르다')
+   expect(usage('those')).toBe('그')
+  }
+  if(i.pattern==='debate-voice')expect(i.ko).toContain('본인의 마지막 발언')
+  if(i.pattern==='debate-minority')expect(i.ko).toContain('경험을 고려하지 않은 채')
+ }
+})
+it('C2 reads passive, comparative and negative clauses in independent items and accepted answers',()=>{
+ const rows=entries.filter(i=>i.grade===6&&!i.pattern&&i.level>1)
+ expect(rows).toHaveLength(66)
+ for(const i of rows){
+  const links=wordLinks(i),usage=(token:string)=>links.find(l=>l.token===token)?.usage?.gloss
+  expect(links.filter(l=>l.ambiguous),i.id).toEqual([])
+  for(const form of [...i.alt??[],...i.example?[i.example]:[]])
+   expect(sentenceReading(i,form).links.filter(l=>l.ambiguous),form).toEqual([])
+  if(i.id==='lesson:civic-focus')expect(usage('curb')).toBe('줄이다')
+  if(i.id==='lesson:civic-consent')expect(links.find(l=>l.token==='is obtained')?.grammar).toBe('수동태')
+  if(i.id==='lesson:choices-duration')expect(usage('yet')).toBe('그렇지만')
+  if(i.id==='lesson:civic-facts')expect(notation(i.alt![0]).map(t=>t.long)).toContain('뒷받침했다')
+  if(i.id==='lesson:civic-appeal')expect(notation(i.en).map(t=>t.long)).toContain('~되었어야 했다')
+  if(i.en.startsWith('Not until the committee'))expect(usage('appreciate')).toBe('이해하다')
+ }
+})
+it('C2 retrieves the doubled n in underpin and explains spreading false information',()=>{
+ const rows=entries.filter(i=>i.grade===6&&i.level===1&&receipts.get(unitKey(i))?.batch==='6-c2-3')
+ expect(rows).toHaveLength(80)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const usage=(s:string)=>ls.find(l=>l.token===s)?.usage?.gloss
+  if(i.en==='underpin'){
+   expect(i.ipa).toBe('ˌʌndɚˈpɪn')
+   expect(i.variants).toBe('underpins · underpinned · underpinning')
+   for(const v of ['underpinned','underpinning'])expect(formCandidates(v).map(r=>r.id)).toContain(i.id)
+   for(const v of ['underpined','underpining'])expect(formCandidates(v).map(r=>r.id)).not.toContain(i.id)
+  }
+  if(i.en==='apprehensive')expect(usage('move')).toBe('이사')
+  if(i.en==='overhaul')expect(i.ipa).toBe('ˌoʊvɚˈhɑl')
+  if(i.en==='disinformation')expect(usage('spread')).toBe('확산')
+  if(i.en==='drift')expect(usage('readings')).toBe('측정값')
+ }
+})
+it('C2 resolves a formal motion, barriers to change, and a case for pluralism',()=>{
+ const rows=entries.filter(i=>i.grade===6&&i.level===1&&receipts.get(unitKey(i))?.batch==='6-c2-4')
+ expect(rows).toHaveLength(113)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const usage=(s:string)=>ls.find(l=>l.token===s)?.usage?.gloss
+  if(i.en==='adjourn')expect(usage('move')).toBe('정식으로 제안하다')
+  if(i.en==='impunity'){
+   expect(usage('should')).toBe('~해야 한다')
+   expect(ls.find(l=>l.token==='break')?.item.ko).toBe('어기다')
+  }
+  if(i.en==='institutional'){
+   expect(notation(i.example!).map(t=>t.long)).toContain('변화를 가로막는 장벽')
+   expect(ls.some(l=>l.token==='to change'&&l.grammar)).toBe(false)
+  }
+  if(i.en==='pluralism')expect(notation(i.example!).map(t=>t.long)).toContain('~을 지지하는 근거를 제시한다')
+  if(i.en==='levy')expect(ls.find(l=>l.token==='stays')?.item.ko).toBe('숙박')
+ }
+})
+it('C2 distinguishes train services, court transcripts and career promotions and handles annulled',()=>{
+ const rows=entries.filter(i=>i.grade===6&&i.level===1&&receipts.get(unitKey(i))?.batch==='6-c2-5')
+ expect(rows).toHaveLength(150)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  const usage=(s:string)=>ls.find(l=>l.token===s)?.usage?.gloss
+  if(i.en==='annul'){
+   expect(i.ipa).toBe('əˈnʌl')
+   expect(i.variants).toBe('annuls · annulled · annulling')
+   for(const v of ['annulled','annulling'])expect(formCandidates(v).map(r=>r.id)).toContain(i.id)
+   for(const v of ['annuled','annuling'])expect(formCandidates(v).map(r=>r.id)).not.toContain(i.id)
+  }
+  if(i.en==='disruption'){
+   expect(notation(i.example!).map(t=>t.long)).toContain('열차 운행')
+   expect(ls.some(l=>l.token==='to train'&&l.grammar)).toBe(false)
+   expect(usage('to')).toBe('~에')
+  }
+  if(i.en==='outweigh')expect(usage('benefits')).toBe('이점')
+  if(['admissible','inadmissible'].includes(i.en))expect(usage('transcript')).toBe('녹취록')
+  if(i.en==='meritocratic')expect(usage('promotion')).toBe('승진')
+  if(i.en==='paradox')expect(ls.find(l=>l.token==='satisfied')?.item.ko).toBe('만족한')
  }
 })

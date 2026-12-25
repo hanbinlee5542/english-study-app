@@ -11,6 +11,8 @@ coverage/
 *.log
 .local/
 *.tsbuildinfo
+__pycache__/
+*.py[cod]
 .DS_Store
 /public/data/lessons.bin
 /public/data/words.bin

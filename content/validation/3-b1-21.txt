@@ -1,0 +1,132 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-network|연결망|0|1x905nb
+base-function|함수|0|1abssm8
+base-feature|이목구비|0|1xsib16
+base-privacy|개인 정보 보호|0|iezw5a
+base-safety|안전|0|1x5w0bn
+base-input|의견|0|1897ltj
+base-storage|보관|0|qkmvn1
+base-backup|백업|0|k6j0p8
+base-audio|음향|0|1pzkzdt
+base-channel|해협|0|1dw8rwj
+base-chip|칩|0|14olpbj
+base-invention|발명|0|2oq8cp
+base-reset|초기화하다|0|1x0z9fv
+base-scroll|스크롤하다|0|1lki3dd
+base-scan|스캔하다|0|okh8n
+base-invent|발명하다|0|fp5y5f
+base-virtual|가상의|0|1k07pr3
+base-secure|확보하다|0|1iwu5fx
+base-physical|물리적인|0|1an1di5
+base-blind|블라인드|0|hdx835
+base-forehead|이마|0|pi1yyj
+base-eyebrow|눈썹|0|1t0c9jd
+base-shin|정강이|0|12lc15k
+base-rib|갈비뼈|0|1wlaoyq
+base-heartbeat|심장 박동|0|86ghfy
+base-disease|질병|0|d6u2mp
+base-virus|바이러스|0|1bnbt7c
+base-diabetes|당뇨병|0|1nyl9k3
+base-cancer|암|0|1u3j3be
+base-sight|시력|0|1hbolbf
+base-hearing|청력|0|1g5kniz
+base-sense|감각|0|8bmng3
+base-bruise|멍|0|w16wug
+base-scar|흉터|0|bpqb99
+base-itch|가려움|0|95d0t2
+base-stress|스트레스|0|kqo3ki
+base-painkiller|진통제|0|oncoof
+base-treat|치료하다|0|qx342k
+base-shake|떨다|0|113wu5b
+base-sweat|땀을 흘리다|0|1pgv986
+base-scratch|긁다|0|i6f5zz
+base-conscious|의식이 있는|0|1k0ocv8
+base-mental|정신적인|0|sc49ow
+base-disabled|장애가 있는|0|1vouers
+base-asleep|잠든|0|32qe59
+base-stroke|획|0|uwws0m
+base-trust|신뢰|0|tb7idi
+base-pleasant|쾌적한|0|1k7xi3r
+base-emotion|감정|0|1tsozol
+base-personality|성격|0|oaci9r
+base-courage|용기|0|1s00ige
+base-comfort|편안함|0|xvxbh3
+base-honesty|정직|0|1sqsyar
+base-truth|진실|0|mj8kco
+base-blame|책임|0|52v50g
+base-regret|후회하다|0|nhe896
+base-shame|수치심|0|8wk5vq
+base-guilt|죄책감|0|tczjx
+base-excitement|흥분|0|13zjcu
+base-laughter|웃음|0|1mch0rp
+base-belief|믿음|0|dg866z
+base-desire|욕구|0|1tabpg0
+base-apologize|사과하다|0|17zz96i
+base-realize|깨닫다|0|1ncamiv
+base-ignore|무시하다|0|15s2gfz
+base-praise|칭찬하다|0|ksqkir
+base-compliment|칭찬하다|0|9tcpve
+base-deserve|받을 만하다|0|8c4y0b
+base-impress|깊은 인상을 주다|0|fgx1t5
+base-amaze|놀라게 하다|0|165pnmo
+base-warn|경고하다|0|1u7isnv
+base-struggle|고군분투하다|0|b4j5t9
+base-impatient|참을성 없는|0|1ceiufi
+base-confused|혼란스러운|0|4fa3na
+base-embarrassed|당황한|0|1bp2zc2
+base-guilty|죄책감을 느끼는|0|natutp
+base-embarrassing|당황스러운|0|1y3yf0t
+base-grateful|감사하는|0|l8wgtn
+base-thankful|감사하는|0|10w629b
+base-jealous|질투하는|0|f18y60
+base-willing|기꺼이 하는|0|1jx6azv
+base-relaxing|편안하게 해 주는|0|114xi3g
+base-generous|너그러운|0|18ja481
+base-gentle|온화한|0|1f9d4m4
+base-thoughtful|사려 깊은|0|1reca2k
+base-selfish|이기적인|0|1mhnziq
+base-careless|부주의한|0|hnr8j0
+base-strict|엄격한|0|quocr4
+base-unfair|불공평한|0|1lmaxrv
+base-negative|음의|0|1llw4wj
+base-social|사회의|0|15epal5
+base-awful|끔찍한|0|vbclhy
+base-unpleasant|불쾌한|0|sidzbt
+base-peaceful|평화로운|0|4w0koq
+base-hopeful|희망에 찬|0|103w7ex
+base-that|~하는|0|1msstlj
+base-could|~할 수 있는지|0|rkwo9h
+base-against|~에 부딪쳐|0|19c1hae
+base-throughout|도처에|0|1rex3yy
+base-wind|감다|0|1ou8h63
+base-spring|샘|0|dzutss
+base-globe|지구|0|1go70x8
+base-shine|광을 내다|0|4dn9za
+base-sunbeam|햇살 한 줄기|0|1n3gpzw
+base-snowfall|강설량|0|1z0te18
+base-tornado|토네이도|0|d7o3bi
+base-wildfire|산불|0|dldxwg
+base-peak|산봉우리|0|16ur2pi
+base-mountaintop|산꼭대기|0|i7s2eh
+base-range|산맥|0|1pgm0va
+base-range|범위|0|1ek07tb
+base-bay|만|0|19yufvr
+base-waterway|수로|0|16pmh00
+base-coal|석탄|0|lpdbsu
+base-iron|철|0|lv16i5
+base-atmosphere|대기|0|bqfvnr
+base-galaxy|은하|0|4od14z
+base-gravity|중력|0|mfvvl9
+base-species|종|0|16pn6t9
+base-ape|유인원|0|19rlym1
+base-beaver|비버|0|2v8bo2
+base-hare|산토끼|0|10ra3ws
+base-lizard|도마뱀|0|i17byq
+base-lobster|바닷가재|0|l39v2r
+base-coral|산호|0|1c6fxo2
+base-fin|지느러미|0|1i4toez
+base-claw|집게발|0|wq7ce7
+base-pine|소나무|0|ty2l65
+base-oak|참나무|0|ffreqs
+base-cause|일으키다|0|1dkpfmt

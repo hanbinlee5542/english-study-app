@@ -1,0 +1,222 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@5
+base-inevitable|불가피한|0|19upj0
+base-address|다루다|0|1p9ztuz
+base-perishable|상하기 쉬운|0|10zry8g
+base-palatable|입맛에 맞는|0|twe91s
+base-delectable|아주 맛있는|0|l9f27z
+base-incentive|유인책|0|a2esoq
+base-incentive|장려책|0|hror7s
+base-appraisal|감정|0|c6czt4
+base-exclusive|독점적인|0|cxi209
+base-refundable|환불 가능한|0|1m2bkmj
+base-terminal|말기의|0|dvm6ir
+base-turbulence|난기류|0|1ninadg
+base-altitude|고도|0|3uur1o
+base-latitude|위도|0|1978gr5
+base-longitude|경도|0|1anror1
+base-expatriate|국외 거주자|0|1vx019p
+base-embassy|대사관|0|7lc3sa
+base-peninsula|반도|0|1ks7d48
+base-infrastructure|기반 시설|0|12gelzw
+base-illustrate|예시하다|0|v0di7t
+base-article|조항|0|1rca9j5
+base-accent|강조하다|0|1pb37ez
+base-intelligence|정보|0|1inl9dg
+base-estimate|견적|0|1fjusek
+base-methodology|방법론|0|8qevj4
+base-coherence|일관성|0|1q1nr0v
+base-consensus|합의|0|lpmptb
+base-distinction|구별|0|b5ncd6
+base-constraint|제약|0|1bdlhe9
+base-constraint|제약 조건|0|lfwtrw
+base-validity|타당성|0|20kh4t
+base-reliability|신뢰성|0|rg85aq
+base-expertise|전문 지식|0|i7fkvt
+base-proficiency|숙련도|0|1uzh7uq
+base-plagiarism|표절|0|tkpgwa
+base-syllabus|강의 계획서|0|8gmqh3
+base-undergraduate|학부생|0|12f5683
+base-postgraduate|대학원생|0|mjg6uv
+base-enquiry|문의|0|n3s5mm
+base-infer|추론하다|0|1oonnym
+base-deduce|추론하다|0|1g2yd9d
+base-derive|얻다|0|11jt0ev
+base-elaborate|상세히 설명하다|0|89dcam
+base-formulate|정립하다|0|1etgy3h
+base-contradict|모순되다|0|1tyaudy
+base-acknowledge|인정하다|0|nw92pd
+base-facilitate|촉진하다|0|yxqg87
+base-exceed|초과하다|0|1fxxt18
+base-critique|비평하다|0|1k3750p
+base-coherent|일관성 있는|0|8v9b16
+base-inherent|내재된|0|6dygyc
+base-systematic|체계적인|0|xf895x
+base-preliminary|예비의|0|12rrsgl
+base-conclusive|결정적인|0|12unnup
+base-efficient|능률적인|0|8tegfe
+base-negotiation|교섭|0|vhm38b
+base-deposit|퇴적물|0|hr5lf2
+base-conduct|전도하다|0|1ss3qct
+base-stakeholder|이해관계자|0|140mwa4
+base-subsidiary|자회사|0|j0yu73
+base-merger|합병|0|ailaw2
+base-competitor|경쟁자|0|4rmelp
+base-prospect|전망|0|dp7k87
+base-profitability|수익성|0|16huv3q
+base-equity|자기자본|0|1ae237i
+base-equity|형평성|0|1heysb9
+base-restriction|제한|0|1ea55id
+base-authorization|승인|0|sfm640
+base-workforce|노동력|0|1fkendu
+base-payroll|급여 명부|0|30eut1
+base-payroll|급여 관리|0|fxwu7v
+base-payroll|급여 총액|0|1a11gzr
+base-hierarchy|계층 구조|0|lbye8m
+base-coordination|조정|0|gvu683
+base-logistics|물류|0|qr1h0j
+base-procurement|조달|0|1giy621
+base-consistency|일관성|0|4ogljn
+base-feasibility|실현 가능성|0|1xoi4z6
+base-delegate|위임하다|0|1knw8i6
+base-undertake|맡다|0|fdgsp0
+base-notify|통지하다|0|e5qxf2
+base-consolidate|통합하다|0|784c53
+base-maximize|극대화하다|0|2mafz1
+base-minimize|최소화하다|0|1rd61va
+base-oversee|감독하다|0|ejqmxb
+base-streamline|간소화하다|0|a4er81
+base-compromise|타협하다|0|rcd7pj
+base-mandatory|의무적인|0|13e1gmc
+base-feasible|실현 가능한|0|b7par8
+base-pending|미결의|0|19tft9p
+base-eligible|자격이 있는|0|dm6rnp
+base-prototype|시제품|0|104oe6w
+base-integration|통합|0|mse59
+base-repository|저장소|0|yy8grb
+base-dependency|의존성|0|zj50bp
+base-latency|지연 시간|0|1udfxad
+base-authentication|인증|0|1qqrov9
+base-encryption|암호화|0|vuow7u
+base-deploy|배포하다|0|oskb9f
+base-simulate|모의실험하다|0|zn3foj
+base-intuitive|직관적인|0|1tm8eed
+base-hearing|심리|0|c3s290
+base-pelvis|골반|0|dktju7
+base-ligament|인대|0|19rdkni
+base-tendon|힘줄|0|1adbt4
+base-genetics|유전학|0|181llgo
+base-antibody|항체|0|1enmd85
+base-immunity|면역|0|gg14en
+base-insomnia|불면증|0|xq7u76
+base-stroke|뇌졸중|0|19gm0lp
+base-dementia|치매|0|tuz3pl
+base-arthritis|관절염|0|17fncsr
+base-vaccination|예방 접종|0|1xmr97u
+base-screening|검진|0|nh19e9
+base-outbreak|발병|0|vtgyqe
+base-vitality|활력|0|e9bzei
+base-caregiver|간병인|0|1rhfqlr
+base-midwife|조산사|0|1po45je
+base-alleviate|완화하다|0|1h61pnr
+base-cardiovascular|심혈관의|0|a47vux
+base-respiratory|호흡기의|0|1mcuasq
+base-neurological|신경계의|0|1ecnnkj
+base-surgical|수술의|0|p8i5t6
+base-dental|치과의|0|18bnbdy
+base-intensive|집중적인|0|squ7rc
+base-scrutiny|면밀한 조사|0|57ssqc
+base-row|말다툼|0|1t124fb
+base-artifact|유물|0|maf7kh
+base-protocol|통신 규약|0|10s967n
+base-endpoint|접속 지점|0|11ix1j0
+base-gateway|관문|0|e5d3u2
+base-proxy|대리 서버|0|jxkdst
+base-extensibility|확장 가능성|0|10fmfl2
+base-modularity|모듈성|0|ynh6fr
+base-overlap|중복|0|j4v2wm
+base-trade-off|상충 관계|0|1whvn5z
+base-compression|압축|0|91wiwm
+base-decompression|압축 풀기|0|jrab77
+base-compilation|컴파일|0|vmyfto
+base-diagnostics|진단 절차|0|gvx4le
+base-fallback|대체 수단|0|1y7bjol
+base-vulnerability|취약성|0|jmf1j8
+base-remediation|개선|0|1a1em6b
+base-audit|감사|0|mgwppq
+base-aggregate|모으다|0|1u5sgf4
+base-align|정렬하다|0|sefycf
+base-attain|달성하다|0|1ocoyf4
+base-constrain|제한하다|0|gi43aj
+base-disclose|공개하다|0|h91j6w
+base-enforce|적용을 강제하다|0|1284a85
+base-enumerate|열거하다|0|7rysnm
+base-intercept|가로채다|0|e5epyq
+base-invoke|호출하다|0|mfcs3z
+base-mitigate|완화하다|0|1nr9nyt
+base-orchestrate|조율하다|0|us9f3o
+base-reinitialize|다시 초기화하다|0|44au6m
+base-reroute|경로를 바꾸다|0|1gak8yr
+base-stabilize|안정시키다|0|12m0as4
+base-subdivide|세분하다|0|639jvr
+base-computational|계산의|0|11voa3k
+base-concurrent|동시에 일어나는|0|v0cbkl
+base-constrained|제한된|0|1g4s0b0
+base-distributed|분산된|0|flmguf
+base-exponential|기하급수적인|0|8jst1q
+base-hierarchical|계층적인|0|lszg9v
+base-hybrid|혼합형의|0|slbies
+base-nominal|명목상의|0|az73ft
+base-precautionary|예방을 위한|0|p4jlog
+base-probable|가능성이 높은|0|1ktdjn6
+base-selective|선택적인|0|yk8v83
+base-spatial|공간의|0|j2roxf
+base-synchronous|동기식의|0|rxvtxn
+base-sanction|승인하다|0|1xwxpjv
+base-ambivalence|양가감정|0|ftwvsd
+base-apprehension|불안감|0|1mr8sct
+base-anticipation|기대감|0|1hbqiuh
+base-humiliation|굴욕|0|wx31a0
+base-devotion|헌신|0|1p4785p
+base-obsession|집착|0|h5xbwv
+base-adoration|흠모|0|ombd39
+base-aversion|혐오감|0|qbne7o
+base-solitude|고독|0|6a2weh
+base-alienation|소외감|0|1gmziw0
+base-nostalgia|향수|0|ekzlqk
+base-sentiment|정서|0|wv40oa
+base-melancholy|우울감|0|1tjpswr
+base-dissatisfaction|불만|0|1czzylj
+base-skepticism|회의적인 태도|0|1ga8dnb
+base-desperation|절박함|0|msmyzj
+base-disapproval|못마땅함|0|173wrxd
+base-affinity|친밀감|0|gv6f9l
+base-apathy|무관심|0|1ecttl5
+base-dread|두려움|0|ddwqd4
+base-uneasiness|불안감|0|bk8t1h
+base-belonging|소속감|0|1q9s6qa
+base-yearning|갈망|0|hglj01
+base-ambivalent|상반된 감정을 가진|0|1al1mw1
+base-irritable|짜증을 잘 내는|0|1g4rux4
+base-defensive|방어적인|0|vjr7yh
+base-defiant|반항적인|0|1oazlls
+base-dismissive|대수롭지 않게 여기는|0|en7z1z
+base-haunted|불안한 기억에 시달리는|0|cwi039
+base-overjoyed|매우 기쁜|0|1tt5i1k
+base-humiliated|굴욕감을 느끼는|0|fdfmyr
+base-endearing|사랑스러운|0|15dtx69
+base-intimidating|주눅 들게 하는|0|3gvpjb
+base-self-conscious|남의 시선을 의식하는|0|1y9fdzt
+base-self-critical|자기 비판적인|0|19m61ax
+base-indecisive|결정을 잘 못하는|0|svb62w
+base-frank|솔직한|0|u848t1
+base-exhilarating|신나는|0|gocxpu
+base-humiliate|창피를 주다|0|16odse5
+base-resent|분개하다|0|e3ipp2
+base-suppress|억누르다|0|9tt93z
+base-contemplate|곰곰이 생각하다|0|10dpdnc
+base-reconsider|재고하다|0|1skdo2g
+base-cherish|소중히 여기다|0|aszr4v
+base-misinterpret|잘못 해석하다|0|myzwo6
+base-mislead|오해하게 하다|0|1ek0aij
+base-manipulate|조종하다|0|1r4ljxk

@@ -16,6 +16,7 @@ export async function prepareLessons(signal: AbortSignal) {
     if (signal.aborted) reject(signal.reason)
     else signal.addEventListener('abort', () => reject(signal.reason), { once: true })
   })
+  if(import.meta.env.DEV&&import.meta.env.DAYLING_LOCAL_AUDIO)void import('../media/dev').then(m=>m.loadDevMedia()).catch(()=>{})
   const decoder = import('./lessons')
   const [words, lessons] = await Promise.allSettled([
     Promise.race([

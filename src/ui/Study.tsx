@@ -3,6 +3,7 @@ import {betaBuild,introBuild,ceilingNotice} from '../beta/edition'
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react'
 import { ArrowDown, ArrowUp, ArrowRight, HelpCircle, Lightbulb, Play, Volume2, X, Undo2, Check, Pause, CircleCheck, Keyboard, Turtle, BookOpen } from 'lucide-react'
 import {useApp,useStudyTimer} from '../app'
+import {elapsedByDay} from '../domain/activity'
 import {edit,askedItem,submit,next,recordsFor,finish} from '../domain/session'
 import {summarize,independent} from '../domain/progress'
 import {uid,grades,gradeLabels,type Session,taskLabel,type Item,taskPrompt,type Question} from '../domain/model'
@@ -70,11 +71,12 @@ function Missing(){
  return <div className="center paper"><Empty icon={<BookOpen/>} title="학습 기록을 찾지 못했어요" note="이 기기에서 새로운 학습을 시작해 보세요."><button className="primary" onClick={()=>go('home')}>홈으로</button></Empty></div>
 }
 function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
- const {profile:p,update,go,bank,overlay,saveError,flush,retrySave,temporary}=useApp()
+ const {profile:p,update,go,bank,overlay,saveError,flush,retrySave,temporary,tick}=useApp()
  const {prefs}=p
  const [audioError,setAudioError]=useState<'interrupted'|'blocked'|null>(null)
  const composing=useRef(false)
  const [heard,setHeard]=useState(false)
+ const [capturing,setCapturing]=useState(false)
  const [playing,setPlaying]=useState(false)
  const [inExample,setInExample]=useState(false)
  const playback=useRef(0)
@@ -107,7 +109,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   if(!reviewing&&textarea.current)return watchAnswerViewport(textarea.current)
  },[reviewing])
  const words=asWords(item.en)
- const ready=!missingPicture&&(!listening||heard)&&(q.type==='order'?s.order.length===words.length:!!s.draft.trim())
+ const ready=!capturing&&!missingPicture&&(!listening||heard)&&(q.type==='order'?s.order.length===words.length:!!s.draft.trim())
  const canSubmit=a?(a.result!=='self'||a.selfOK!==undefined):ready
  const idx=s.queue.slice(0,s.cursor).filter(v=>!v.retry).length
  const count=idx+(q.retry?0:1)
@@ -124,12 +126,19 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  useLayoutEffect(()=>{
   if(ready&&choice&&!a&&!modal&&!overlay)submitButton.current?.focus({preventScroll:true})
  },[ready,choice,s.draft])
+ // Until the first listen is complete the answer is locked. Credit only
+ // actual audio, including a partial play, not a fetch or blocked autoplay.
+ // Later replays already overlap the ordinary exercise clock.
+ const awaitingAudio=listening&&!a&&!heard
  const play=(speed=1,example=inExample)=>{
   const request=++playback.current
   setAudioError(null)
   setPlaying(true)
   const useExample=example&&sample&&!a
-  say(useExample?sample:item.en,prefs,{speed}).then(completed=>{
+  say(useExample?sample:item.en,prefs,{
+    speed,ipa:useExample?undefined:item.ipa,
+    elapsed:awaitingAudio?ms=>tick(elapsedByDay(ms),{session:s.id,question:q.id}):undefined
+  }).then(completed=>{
     if(!useExample&&completed&&playback.current===request)setHeard(true)
   }).catch(error=>{
     if(playback.current===request)setAudioError(error instanceof SpeechInterrupted?'interrupted':'blocked')
@@ -137,7 +146,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     if(playback.current===request)setPlaying(false)
   })
  }
- const flushTime=useStudyTimer(!modal&&!overlay&&!missingPicture,s.id,a?undefined:q.id)
+ const flushTime=useStudyTimer(!modal&&!overlay&&!missingPicture&&!awaitingAudio,s.id,a?undefined:q.id)
  const fallback=()=>{
   flushTime()
   silence()
@@ -145,7 +154,9 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   // An audio failure must not redraw a different set of answer choices.
   const replacement:Question=q.type==='listen'?{...q,id:uid(),type}:question(item,type,bank,q.retry)
   const queue=s.queue.map(x=>x.id===q.id?{...replacement,backup:q.type}:x)
-  save({queue,draft:missingPicture?s.draft:'',order:[],activeSeconds:0})
+  // A final transcript is the learner's own answer. Keep it editable on
+  // fallback without revealing the prompt or charging a failed attempt.
+  save({queue,draft:missingPicture||spoken?s.draft:'',order:[],activeSeconds:0})
  }
  const confirm=(reveal=false)=>{
    if(composing.current||missingPicture)return
@@ -243,7 +254,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
      </div>}
      {listening?<div className="audio-prompt center-row"><button className="speak" aria-label={playing?'재생 중지':'다시 듣기'} onClick={()=>playing?silence():play()}>{playing?<Pause/>:<Volume2 size={32}/>}</button><button className="icon slow" onClick={()=>play(.65)} aria-label="느리게 듣기"><Turtle/></button></div>:
       q.type==='describe'?<Picture name={item.picture}/>:<div className="prompt">
-       {visible?<div className="center-row"><span lang="en">{item.en}</span>{!assessment&&<Listen phrase={item.en}/>}</div>:q.type==='blank'?<>
+       {visible?<div className="center-row"><span lang="en">{item.en}</span>{!assessment&&<Listen phrase={item.en} ipa={item.ipa}/>}</div>:q.type==='blank'?<>
        <div lang="en">{blankPrompt(words,q,'______')}</div><p>{item.ko}</p></>:<p>{item.ko}</p>}
       </div>}
      {soundCue&&<div className="context-clue" role="status"><small>{sample?'받아쓸 단어의 뜻':'같은 소리 구분'} · {soundCue}</small></div>}
@@ -259,7 +270,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
         s.order.map(i=><button key={i} onClick={()=>save({order:s.order.filter(x=>x!==i)})}>{words[i]}</button>)}</div>
        <div className="word-pool">{q.words.map(i=><button key={i} disabled={s.order.includes(i)} onClick={()=>save({order:[...s.order,i]})}>{words[i]}</button>)}
        <button className="undo" onClick={()=>save({order:[]})} aria-label="다시 배열하기"><Undo2 size={17}/></button></div>
-      </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback}/>:<textarea rows={item.level>5?4:2} ref={textarea} enterKeyHint="done" className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={3000} value={s.draft} onChange={e=>draft(e.target.value)}
+      </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback} onCapture={setCapturing}/>:<textarea rows={item.level>5?4:2} ref={textarea} enterKeyHint="done" className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={3000} value={s.draft} onChange={e=>draft(e.target.value)}
        onCompositionStart={()=>{composing.current=true}} onCompositionEnd={()=>{composing.current=false}} onBlur={()=>{composing.current=false}}
        placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
      {!spoken&&!choice&&q.type!=='meaning'&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(s.draft)&&<small className="sub" role="status">영어로 답하는 문제예요. 키보드의 한/영 또는 지구본 버튼으로 바꿀 수 있어요.</small>}
@@ -309,7 +320,7 @@ function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Que
    if(!counted){counted=true;useHint('음성')}
   }
   // Some engines skip the start callback and only report elapsed time on end.
-  void say(item.en,p.prefs,{boundary:heard}).then(completed=>{
+  void say(item.en,p.prefs,{ipa:item.ipa,boundary:heard}).then(completed=>{
    if(completed)heard()
    setAudio('idle')
   }).catch(()=>setAudio(counted?'interrupted':'blocked'))
@@ -345,7 +356,7 @@ function AssessmentResult({s,log}:{s:Session,log:ReturnType<typeof recordsFor>})
  const manual=prefs.config.grade
  const current=done&&previous===s.estimate&&prefs.assessedAt===s.finished
  function recommend(){
-   changePrefs({config:{...prefs.config,grade:null,access:'verified'}})
+   changePrefs({config:{...prefs.config,grade:null,allGrades:false,access:'verified'}})
    go('learn')
  }
  return <>

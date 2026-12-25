@@ -19,7 +19,7 @@ function register(raw:string,defaultGroup:string){
 register(lessonVerbs,'verb')
 register(source,'verb')
 
-const double=new Set('admit ban beg chat chop clap commit compel control crop cut dig drag drop equip fit flip forget format grab grin hop hug incur infer jog knit let map nod occur omit permit plan prefer quit refer regret repel rub run scan set shop shut sit skip slam slip snap spin split spot step stop stun submit swim tag tap tip transfer transmit trap trip rob win wrap'.split(' '))
+const double=new Set('acquit admit annul ban beg chat chop clap commit compel control crop cut dig drag drop equip fit flip forget format grab grin hop hug incur infer jog knit let map nod occur omit permit plan prefer quit refer regret repel rub run scan set shop shut sit skip slam slip snap spin split spot step stop stun submit swim tag tap tip transfer transmit trap trip rob underpin win wrap'.split(' '))
 
 function regularVerb(word:string){
  const ies=/[^aeiou]y$/.test(word)

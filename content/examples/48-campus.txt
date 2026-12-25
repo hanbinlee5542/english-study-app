@@ -11,7 +11,7 @@ absence|Please send a note explaining your child's absence.|자녀의 결석 사
 feedback|Could you give me some feedback on my first draft?|초고를 읽고 의견을 좀 주실 수 있을까요?|보통 셀 수 없는 명사로 써요. 의견 하나는 a piece of feedback이라고 해요.
 improvement|I've noticed a big improvement in your writing.|글쓰기 실력이 많이 늘었네요.
 achievement|Finishing that project was a real achievement for our class.|그 프로젝트를 끝낸 건 우리 반이 거둔 큰 성과였어요.
-success effort|The fair was a success thanks to everyone's hard work and effort.|모두 열심히 힘을 보태 준 덕분에 행사가 성공적이었어요.
+success effort|The fair was a success thanks to everyone's hard work and effort.|모두가 애써 준 덕분에 박람회가 성공적으로 끝났어요.
 attention|Pay close attention to the last sentence.|마지막 문장을 주의 깊게 보세요.|pay attention to 뒤에는 관심을 기울이는 대상이 와요.
 concentration|Even a quiet conversation can break my concentration.|작은 대화 소리에도 집중이 깨져요.
 behavior|We discussed how children learn by watching adult behavior.|아이들이 어른의 행동을 보며 어떻게 배우는지 이야기했어요.
@@ -34,7 +34,7 @@ idiom|Is “break the ice” an idiom?|‘break the ice’는 관용구인가요
 verb noun|The word “walk” can be a verb or a noun.|walk는 동사로도 명사로도 쓰여요.
 adjective|Which adjective best describes this room?|어떤 형용사가 이 방을 가장 잘 묘사할까요?
 adverb|In “she smiled warmly,” the last word is an adverb.|she smiled warmly에서 마지막 단어는 부사예요.
-comma|Would you put a comma after this word?|이 단어 뒤에 쉼표를 찍는 게 좋을까요?
+comma|Would you put a comma after this word?|이 단어 뒤에 쉼표를 찍어 주시겠어요?
 digit|The last digit of my student ID is six.|제 학번의 마지막 숫자는 6이에요.|0부터 9까지 한 자리를 나타내는 숫자를 말해요.|a six-digit code · 여섯 자리 코드
 formula calculate|Which formula should I use to calculate the area?|넓이를 구하려면 어떤 공식을 써야 하나요?
 average|The class average was higher than I expected.|반 평균이 예상보다 높았어요.

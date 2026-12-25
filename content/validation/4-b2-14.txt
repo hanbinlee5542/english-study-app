@@ -1,0 +1,163 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@4
+base-measure|조치|0|1qq8osj
+base-seasoning|조미료|0|u0kahe
+base-bland|싱거운|0|1ern8rl
+base-cost|잃게 하다|0|13ttxd4
+base-installment|할부금|0|801a0e
+base-demand|수요|0|cz5n7w
+base-distribute|유통하다|0|1yhsska
+base-drive|추진력|0|143868q
+base-transit|환승|0|1cm13rc
+base-prohibit|금지하다|0|1awh09g
+base-demonstrate|입증하다|0|53twu2
+base-capture|포착하다|0|809996
+base-memorable|기억에 남는|0|1lucmb7
+base-standard|표준|0|apt6ab
+base-insight|통찰|0|ilpj3y
+base-scholar|학자|0|8lb9dj
+base-quotation|인용|0|1fheoud
+base-citation|인용|0|rt5txx
+base-assume|가정하다|0|s5l0sk
+base-indicate|나타내다|0|1rw4ias
+base-determine|결정하다|0|sd4bb5
+base-summarize|요약하다|0|qq1eiq
+base-conclude|결론짓다|0|25dnq8
+base-significant|중요한|0|vgmh2x
+base-comprehensive|포괄적인|0|jb7549
+base-theoretical|이론적인|0|1pxj683
+base-contract|수축하다|0|1gz00lz
+base-executive|경영진의|0|rh15w8
+base-collaborate|협업하다|0|m19z4c
+base-approve|승인하다|0|5704v4
+base-contribute|기여하다|0|1fj02s2
+base-implement|실행하다|0|1arcfsd
+base-prioritize|우선순위를 정하다|0|zvqvcg
+base-productive|생산적인|0|j4w864
+base-accessibility|접근성|0|1gbl6bp
+base-cell|셀|0|jph5lj
+base-remedy|치료법|0|1dtcl8z
+base-obesity|비만|0|gbwvzm
+base-strengthen|강화하다|0|6xg0en
+base-weaken|약해지다|0|1oj09tu
+base-loneliness|외로움|0|1875xf1
+base-tendency|경향|0|1pp5ydm
+base-committed|헌신적인|0|kmqden
+base-loyal|충성스러운|0|1i12xwy
+base-suspicious|의심스러운|0|w23mi
+base-passionate|열정적인|0|sbd0ax
+base-tolerant|관대한|0|coekas
+base-ridiculous|터무니없는|0|qsw0le
+base-seal|인장|0|1tsa9er
+base-association|연상|0|268frt
+base-resentful|분개한|0|1pjpmki
+base-talkative|말이 많은|0|ttgcvx
+base-reserved|내성적인|0|erdmrg
+base-possess|소유하다|0|1k0x0cq
+base-conceal|숨기다|0|1ajdzd8
+base-scoop|특종|0|hk4a22
+base-compelling|설득력 있는|0|6x6wr1
+base-subtle|미묘한|0|15kcxdo
+base-retrospect|회고|0|1f1xap3
+base-dismiss|일축하다|0|11fam82
+base-leverage|협상력|0|tv41so
+base-noncompliance|미준수|0|10e71ex
+base-status|지위|0|1bg3yh1
+base-programming|프로그래밍|0|1wlrynf
+base-coding|코딩|0|1yqxo9c
+base-instance|인스턴스|0|1wc6tqk
+base-compiler|컴파일러|0|rym5sw
+base-runtime|실행 시간|0|1qbu92t
+base-regression|이전 문제의 재발|0|xdrwjj
+base-calibrate|보정하다|0|12jfgnj
+base-digitize|디지털화하다|0|lwu94w
+base-emulate|모방하다|0|lgrthf
+base-iterate|반복하다|0|47l125
+base-migrate|옮기다|0|1afskh9
+base-overload|과부하를 주다|0|19gldmt
+base-reconstruct|복원하다|0|15ejxva
+base-replicate|복제하다|0|1l9je8a
+base-biometric|생체 인식의|0|1jj9v3p
+base-high-definition|고화질의|0|yyhizf
+base-multilingual|여러 언어를 사용하는|0|jt2e0p
+base-optimal|최적의|0|doqplx
+base-parallel|병렬의|0|9nsqgp
+base-periodic|주기적인|0|4pe9uk
+base-unstable|불안정한|0|1y2rsm1
+base-remotely|원격으로|0|15e9xmq
+base-securely|안전하게|0|1p2332b
+base-municipality|지방 자치 단체|0|xfx43h
+base-coalition|연립 정부|0|fmwmeb
+base-opposition|반대|0|1ws9y9c
+base-mandate|권한|0|10r9ax9
+base-nationalism|민족주의|0|15c7hsw
+base-frontier|국경 지대|0|cyqqyo
+base-sanction|제재|0|dnsnzg
+base-hydration|수분 공급|0|11vz0aw
+base-drowsiness|졸림|0|pf8s33
+base-alertness|기민함|0|o3oxra
+base-longing|그리움|0|1p8maev
+base-discouraged|낙담한|0|18pquxk
+base-impressed|감명받은|0|1iojzdc
+base-inspiring|영감을 주는|0|y8kuda
+base-hopefully|바라건대|0|x1wso5
+base-attorney|변호사|0|1ylaafr
+base-plaintiff|원고|0|17usx67
+base-violate|위반하다|0|yj7jsx
+base-abuse|학대하다|0|148fc8l
+base-lawful|합법적인|0|eecptn
+base-unlawful|불법적인|0|oaeoxn
+base-binding|구속력이 있는|0|727pzo
+base-polling|투표|0|3xjnt5
+base-precinct|선거구|0|ybapkl
+base-separation|분리|0|rhsgg3
+base-democrat|민주주의자|0|1o859qv
+base-homeland|조국|0|8vlfxk
+base-eligibility|자격|0|olvh1q
+base-refusal|거절|0|c3tyk7
+base-demolition|철거|0|fzl8wj
+base-preserve|보존하다|0|1w8d8cl
+base-publicize|알리다|0|qnpg4r
+base-rally|집회|0|1iygw6x
+base-recess|휴회|0|1p429yp
+base-significantly|상당히|0|na2713
+base-notably|특히|0|140xu17
+base-strategist|전략가|0|1q2qmuq
+base-proofreader|교정자|0|1i6o4j8
+base-optician|안경사|0|wtqwqn
+base-simplify|단순화하다|0|1sx5tg4
+base-latter|후자의|0|uo23ou
+base-considerable|상당한|0|waktg2
+base-outstanding|뛰어난|0|1rh8274
+base-annually|매년|0|1nk319h
+base-quarterly|분기마다|0|1osyohw
+base-proportionally|비례하여|0|18xcjsv
+base-category|범주|0|5v8p5s
+base-evaluation|평가|0|19dtp82
+base-taxable|과세 대상인|0|eh2le8
+base-circulate|돌리다|0|92f6x8
+base-legacy|유산|0|h3bsss
+base-multiplayer|여러 명이 함께 하는|0|1wpoh2c
+base-necessarily|반드시|0|1tr547j
+base-sleet|얼음 알갱이로 내리는 비|0|brwabb
+base-gale|강풍|0|crna5q
+base-whirlwind|회오리바람|0|1u0shzv
+base-heatwave|폭염|0|1a2g18c
+base-sunspot|흑점|0|ff08pe
+base-blazing|타오르는|0|aiq2x0
+base-tidal|조수의|0|v7utmu
+base-seabed|해저|0|g5v0jv
+base-delta|삼각주|0|t8gpj7
+base-sandbank|모래톱|0|qbc8e0
+base-fertile|비옥한|0|15qcdg4
+base-barren|척박한|0|1h8g2ap
+base-daffodil|수선화|0|2xd1va
+base-fertilizer|비료|0|73h6h0
+base-irrigation|관개|0|1rwhhjb
+base-gosling|새끼 거위|0|1esvczg
+base-porcupine|호저|0|17lj9p2
+base-antelope|영양|0|1j9l3li
+base-sealant|밀봉제|0|vbwo50
+base-masonry|벽돌 공사|0|6buu21
+base-quill|가시|0|1sa1hnw
+base-penmanship|글씨 쓰는 솜씨|0|iwdqjt

@@ -1,5 +1,6 @@
 import {test,expect,type Page} from '@playwright/test'
-import {readFile} from 'node:fs/promises'
+import {readFile,writeFile,unlink,mkdir} from 'node:fs/promises'
+import {randomUUID} from 'node:crypto'
 import {initialProfile,emptyMeta,type Profile} from '../src/domain/model'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
 const user={id:'00000000-0000-4000-8000-000000000001',email:'sample@dayling-test.invalid',app_metadata:{provider:'email'},user_metadata:{},aud:'authenticated'}
@@ -834,4 +835,16 @@ test('A05 — two offline answers to the same question reconnect in reverse orde
   await page.context().setOffline(false)
   await phone.close()
  }
+})
+test('D02 development server keeps the operator workspace private',async({request})=>{
+ await mkdir('.local',{recursive:true})
+ const file='.local/test-visibility-'+randomUUID()+'.txt'
+ const sample='local-only-'+randomUUID()
+ await writeFile(file,sample,{flag:'wx'})
+ try{
+  const response=await request.get('/'+file)
+  expect([403,404]).toContain(response.status())
+  expect(await response.text()).not.toContain(sample)
+  expect((await request.get('/')).status()).toBe(200)
+ }finally{await unlink(file)}
 })

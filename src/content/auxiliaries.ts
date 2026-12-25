@@ -1,17 +1,17 @@
 import {formCandidates} from './forms'
 
 const subjects=new Set('i we you he she they it anyone someone everyone anybody somebody everybody nobody anything something everything nothing'.split(' '))
-const modifiers=new Set('not never always already both also recently completely still probably certainly nearly almost finally suddenly ever just really previously once often even originally only actually'.split(' '))
-const participles=new Set('been become begun bent bitten blown bought broken brought built caught chosen come cost cut dealt done drawn driven eaten fallen fed felt found flown forgotten forgiven frozen given gone got gotten grown had heard held hidden hit hung kept known left lent let lost made meant met paid proofread put read ridden risen run said seen sent set reset rewritten shown shrunk shut slept sold spent stood stolen stuck sung swept swum taken taught thought thrown told torn understood woken won worn written'.split(' '))
-const passive=new Set('allowed approved asked assigned brought canceled cancelled changed charged chosen collected completed covered damaged delayed delivered designed discovered divided filled finished found given held included installed invited launched made mentioned moved offered opened organized paid picked postponed prepared provided published released repaired replaced requested required returned saved scheduled selected sent served shared shown signed sold stored stolen taken tested told trained updated used washed weighed written'.split(' '))
-const progressiveExceptions=new Set('amazing annoying boring challenging confusing disappointing embarrassing encouraging exciting exhausting fascinating freezing frightening frustrating interesting missing moving outstanding relaxing rewarding shocking surprising tiring willing'.split(' '))
+const modifiers=new Set('not never always already both also recently completely still probably certainly nearly almost finally suddenly ever just really previously once often even originally only actually highly significantly'.split(' '))
+const participles=new Set('been become begun bent bitten blown bought broken brought built caught chosen come cost cut dealt done drawn driven eaten fallen fed felt found flown forgotten forgiven frozen given gone got gotten grown had heard held hidden hit hung kept known left lent let lost made meant met misunderstood paid proofread put read ridden risen run said seen sent set reset rewritten shown shrunk shut slept sold spent stood stolen stuck sung swept swum taken taught thought thrown told torn understood woken won worn written'.split(' '))
+const passive=new Set('adjourned allocated disclosed displaced introduced obtained overridden presumed redrawn rescinded stifled suppressed allowed approved asked assigned brought canceled cancelled changed charged chosen collected completed covered damaged delayed delivered designed discovered divided filled finished found given held included installed invited launched made mentioned moved offered opened organized paid picked postponed praised prepared provided published released repaired replaced requested required respected returned saved scheduled selected sent served shared shown signed sold stored stolen taken tested told trained updated used washed weighed written'.split(' '))
+const progressiveExceptions=new Set('amazing annoying astonishing boring challenging confusing disappointing embarrassing encouraging exciting exhausting fascinating freezing frightening frustrating interesting missing reassuring moving outstanding relaxing rewarding shocking surprising tiring willing'.split(' '))
 const questionStart=new Set('what when where why how who which often long much many time else usually exactly well'.split(' '))
 const determiners=new Set('the a an my our your his her its their this these that those each both any some one two three'.split(' '))
 const subjectNumbers=new Set('two three four five six seven eight nine ten'.split(' '))
 const symptomObjects=new Set(['a cold','a cough','a fever','a headache','an earache','a toothache','a sore throat',
  'a stomachache','a stuffy nose','a runny nose','a stiff neck','back pain',
  'a bruise on my arm','a blister on my foot','a rash on my hand','a cramp in my leg','a slight chill',
- 'heartburn','a dry cough','a hoarse voice','dizziness'])
+ 'heartburn','a dry cough','a hoarse voice','dizziness','a ringing in my ears'])
 const modalPerfect=new Map([
  ['would','과거에 대한 가정'],['could','과거의 가능성'],['may','과거의 가능성'],['might','과거의 가능성'],
  ['should','과거에 대한 후회'],['must','과거에 대한 추측'],['will','미래완료']
@@ -23,7 +23,7 @@ function base(word:string){
 function ongoing(word:string){
  return !!word&&word.endsWith('ing')&&!progressiveExceptions.has(word)&&formCandidates(word).some(i=>i.pos==='동사'&&i.en!==word)
 }
-const feelingWords=new Set('annoying boring disappointing embarrassing exciting frightening frustrating shocking surprising'.split(' '))
+const feelingWords=new Set('annoying astonishing boring disappointing embarrassing exciting frightening frustrating reassuring shocking surprising'.split(' '))
 const objectStarts=new Set('me you him her it us them someone everyone people children the my our his its your their a an'.split(' '))
 function inMotion(words:string[],verb:number,subject:number){
  // “It was frightening” describes the noise. “It was frightening me”
@@ -42,6 +42,9 @@ function completed(words:string[],index:number){
  if(!word.endsWith('ed'))return false
  const entries=formCandidates(word)
  if(!entries.some(i=>i.pos==='동사'&&i.en!==word))return false
+ // In "has significantly reduced travel time", reduced is the verb.
+ // Compare "have reduced hours", which describes the hours themselves.
+ if(word==='reduced'&&words[index-1]==='significantly')return true
  // Keep "have mixed feelings" and "have fried chicken" out of perfect forms.
  if(words[index+1]&&!(word==='experienced'&&['back','chest','pain','nausea','dizziness','heartburn','fatigue'].includes(words[index+1]))&&formCandidates(words[index+1]).some(i=>i.pos==='명사')&&
     (entries.some(i=>i.pos==='형용사')||['fried','boiled','grilled','baked','roasted','mixed','scrambled','steamed'].includes(word)))return false
@@ -74,6 +77,7 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
  // "How do the two stories differ?" has a number inside its subject.
  if(first>start&&subjectNumbers.has(words[first]))first++
  // The subject can include a participial modifier or a serving size.
+ if(words[first]==='number'&&subjectNumbers.has(words[first+1])&&accept(first+2))return first+2
  if(words[first]==='checked'&&['bag','bags'].includes(words[first+1])&&words[first+2]==='included'&&accept(first+2))return first+2
  if(words[first]==='breakfast'&&words[first+1]==='for'&&subjectNumbers.has(words[first+2])&&words[first+3]==='included'&&accept(first+3))return first+3
  if(words[first]==='sound'&&words[first+1]==='of'&&determiners.has(words[first+2])&&
@@ -148,7 +152,7 @@ function infinitiveEnd(words:string[],i:number){
   const transport=words[n+1]==='on'&&vehicles.has(words[n+2+Number(determiners.has(words[n+2]))])
   if(transport||!['on','with','for','as','through'].includes(words[n+1]))return
  }
- if(before==='start'&&verb==='finish'&&words[i-2]==='from')return
+ if(words[i-2]==='from'&&(before===verb||before==='start'&&verb==='finish'))return
  if((verb==='account'&&words[n+1]==='for')||(verb==='sum'&&words[n+1]==='up'))return n+1
  if(base(verb))return n
 }
@@ -165,6 +169,9 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
  if(i===0&&form==='there'&&["wasn't","weren't","isn't","aren't"].includes(next))
   return {name:'존재 표현',lemma:'be',end:i+1,skip:[i+1]}
  if(form==='to'){
+  if(next==='complete'&&words[i+2]==='strangers')return
+  // Disruption to train services affects transport. “Learn to train staff” stays a verb.
+  if(next==='train'&&words[i+2]==='services'&&words[i-1]==='disruption')return
   const end=infinitiveEnd(words,i)
   if(end!==undefined)return {name:'부정사',lemma:'to',end}
   return
@@ -183,24 +190,35 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
   if(verb==='being'&&passive.has(words[n+1]))return {name:'진행 수동태',lemma:'be',end:n+1,skip:[n]}
   if(verb==='used'&&words[n+1]==='to'&&infinitiveEnd(words,n+1)===undefined)
    return {name:'익숙해지는 과정',lemma:'be',end:n+1,skip:[n,n+1]}
-  if(passive.has(verb))return {name:'수동태',lemma:'be',end:n}
+  if(passive.has(verb)||(verb==='broken'&&words[n+1]==='by')||(verb==='lost'&&words[i-1]==='detail'))return {name:'수동태',lemma:'be',end:n}
+  if(verb==='deeply'&&words[n+1]==='disappointed'&&words[n+2]==='by')return {name:'수동태',lemma:'be',end:n+1}
   if(form==='be'){
    const {modal,start}=precedingModal(words,i)
    if(modal==='will'&&ongoing(verb))return {name:'미래진행형',lemma:'be',start,end:n}
    return
   }
-  if(verb==='going'&&words[n+1]==='to'&&infinitiveEnd(words,n+1)!==undefined)return {name:past?'과거의 계획':'미래 표현',lemma:'be',end:n+1,skip:[n,n+1]}
+  if(verb==='going'&&words[n+1]==='to'&&infinitiveEnd(words,n+1)!==undefined)return {name:past?(words[n+2]==='faint'?'과거 시점의 예상':'과거의 계획'):'미래 표현',lemma:'be',end:n+1,skip:[n,n+1]}
   if(verb==='being'&&words[n+1]==='able'&&words[n+2]==='to')return {name:'동명사',lemma:'be',end:n+2}
-  const preference=words[0]==='what'&&words[3]==='most'&&
+  // In "What helped me most when I was trying … was having …", only
+  // the main clause links its subject to a gerund. The other verb is ongoing.
+  const preference=words[0]==='what'&&words[3]==='most'&&!subjects.has(words[i-1])&&
    (words[1]==='helped'||['enjoy','enjoys','love','loves','like','likes','miss','misses'].includes(words[2]))
   const whatClause=i===4&&words[0]==='what'&&words[1]==='made'&&words[2]==='me'&&words[3]==='proud'
   if(ongoing(verb)&&(preference||whatClause||
      ['hobby','hobbies','pastime'].includes(words[i-1])))return {name:'동명사',lemma:'be',end:n}
   if(question&&inverted===undefined&&(productAt(words,n)||verb==='parking'&&words[n+1]==='available'))return
+  // "It’s entertaining to watch" describes the experience. There is no
+  // object being entertained, unlike "She is entertaining her guests".
+  if(verb==='overwhelming'&&!words[n+1])return
+  if(verb==='promising'&&words[n+1]==='but')return
+  if(verb==='entertaining'&&words[n+1]==='to'&&base(words[n+2]))return
   if(ongoing(verb)||inMotion(words,n,(inverted??i)-1))return {name:past?'과거진행형':'현재진행형',lemma:'be',end:n}
  }
  if(['do','does','did'].includes(form)){
   const inverted=afterQuestionSubject(words,i,question,n=>base(words[n]))
+  // "When did you last have …?" uses last as an adverb.
+  if(inverted!==undefined&&words[inverted]==='last'&&words[i-1]==='when'&&base(words[inverted+1]))
+   return {name:'일반동사 의문문',lemma:'do',end:inverted+1}
   if(inverted!==undefined)return {name:'일반동사 의문문',lemma:'do',end:inverted}
   if(negative||next==='not'){
    const n=afterAdverbs(words,i+1)
@@ -214,10 +232,13 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
  if(!['have','has','had','having'].includes(form))return
  if((form==='have'||form==='has')&&next==='got'&&symptomObjects.has(words.slice(i+2).join(' ')))
   return {name:'증상 말하기',lemma:'have',end:i+1,skip:[i+1]}
+ // The incentive is the object of "have". "To participate" describes
+ // the incentive, not an obligation to take part.
+ if(form==='have'&&question&&words[0]==='what'&&words[1]==='incentive'&&words[2]==='do'&&next==='to')return
  if(next==='to'&&base(words[i+2]))return {name:'의무와 필요',lemma:'have',end:i+2,skip:[i+1]}
  if(next==='yet'&&words[i+2]==='to'&&base(words[i+3]))return {name:'아직 하지 않은 일',lemma:'have',end:i+3,skip:[i+2]}
  if(form==='having')return i===0&&completed(words,i+1)?{name:'완료 분사구문',lemma:'have',end:i+1}:undefined
- const conditional=i===0&&form==='had'&&words.some(w=>['would','could','might'].includes(w))&&!words.includes('if')
+ const conditional=i===0&&form==='had'&&words.some(w=>/^(would|could|might)(?:n't)?$/.test(w))&&!words.includes('if')
  if(conditional&&next==='the'&&formCandidates(words[i+2]??'').some(item=>item.pos==='명사')){
   const part=afterAdverbs(words,i+3)
   if(completed(words,part))return {name:'가정법 도치',lemma:'have',end:part}

@@ -1,0 +1,113 @@
+rewarding|Teaching can be deeply rewarding.|가르치는 일은 큰 보람을 줄 수 있어요.
+touching|He gave a touching speech.|그는 감동적인 연설을 했어요.
+stunned|Everyone was stunned by the announcement.|발표에 모두가 깜짝 놀랐어요.
+jurisdiction|Which court has jurisdiction over the case?|이 사건의 관할권은 어느 법원에 있나요?
+litigation mediation|They chose mediation to avoid costly litigation.|그들은 비용이 많이 드는 소송을 피하려고 조정을 택했어요.|litigation은 법원에서 분쟁을 다투는 절차를 가리켜요.
+statute|The lawyer cited a recent statute.|변호사는 최근에 제정된 법률을 인용했어요.
+ordinance|The city passed a noise ordinance.|시에서 소음에 관한 조례를 통과시켰어요.
+decree|The government issued a new decree.|정부는 새 법령을 공포했어요.
+magistrate|The magistrate heard the case.|치안 판사가 그 사건을 심리했어요.
+counsel|We asked our legal counsel for advice.|법률 고문에게 조언을 구했어요.
+solicitor barrister|My solicitor arranged a meeting with a barrister.|제 사무 변호사가 법정 변호사와의 면담을 주선했어요.
+amendment|The committee proposed an amendment to the bill.|위원회가 법안 수정안을 제안했어요.
+provision|The contract includes a provision on refunds.|계약서에 환불에 관한 조항이 있어요.
+directive|We received a written directive.|우리는 서면 지시를 받았어요.
+nuisance|The constant noise became a nuisance.|끊이지 않는 소음이 골칫거리가 됐어요.
+pardon|He applied for a pardon.|그는 사면을 신청했어요.
+allegation|She denied the allegation of fraud.|그녀는 사기 혐의를 부인했어요.
+misdemeanor felony|Is the offense a misdemeanor or a felony?|그 범죄는 경범죄인가요, 중범죄인가요?
+precedent|The decision set a precedent.|그 결정은 선례를 남겼어요.
+acquittal|The trial ended in an acquittal.|재판은 무죄 판결로 끝났어요.
+indictment|The prosecutor announced the indictment.|검사는 기소 사실을 발표했어요.
+defamation|The actor sued the newspaper for defamation.|그 배우는 명예 훼손으로 신문사를 고소했어요.
+negligence|The inquiry found evidence of negligence.|조사에서 과실의 증거가 발견됐어요.
+breach|They sued the supplier for breach of contract.|그들은 계약 위반으로 공급업체에 소송을 제기했어요.
+testament|She signed her last will and testament.|그녀는 유언장에 서명했어요.|last will and testament는 유언장을 가리키는 관용적인 표현이에요.
+inheritance|He received a small inheritance.|그는 적은 유산을 상속받았어요.
+executor|She named her brother as executor of her will.|그녀는 남동생을 유언 집행인으로 지정했어요.
+lawmaker|A local lawmaker proposed the bill.|지역 의원이 법안을 발의했어요.
+advocacy|The group is known for its advocacy of workers' rights.|그 단체는 노동자 권익 옹호 활동으로 유명해요.
+deliberation|After careful deliberation, the jury reached a verdict.|배심원단은 신중한 논의 끝에 평결을 내렸어요.
+interference|We made the decision without outside interference.|우리는 외부 간섭 없이 결정했어요.
+amnesty|The government granted amnesty to political prisoners.|정부가 정치범들을 사면했어요.
+injunction|The residents sought an injunction to stop construction.|주민들이 공사를 중단시키려고 법원에 금지 명령을 신청했어요.
+impartiality transparency|The process requires impartiality and transparency.|그 절차에는 공정성과 투명성이 필요해요.
+obstruction|They were accused of obstruction of justice.|그들은 사법 방해 혐의를 받았어요.
+disobedience|The protest was an act of civil disobedience.|그 시위는 시민 불복종의 한 형태였어요.
+repeal|Voters called for the repeal of the law.|유권자들은 그 법의 폐지를 요구했어요.
+abduction|Police are investigating the abduction of a child.|경찰은 아동 유괴 사건을 수사하고 있어요.
+prohibition|The council lifted the prohibition on street trading.|의회는 노점 영업 금지 조치를 해제했어요.
+detention|He spent three days in detention.|그는 사흘 동안 구금됐어요.
+surveillance|The building was under constant surveillance.|그 건물은 끊임없이 감시받고 있었어요.
+lobbyist|The lobbyist met with several lawmakers.|로비스트가 의원 여러 명과 만났어요.
+allege|Prosecutors allege that he altered the records.|검찰은 그가 기록을 조작했다고 주장해요.
+acquit:acquitted|The jury acquitted her of all charges.|배심원단은 모든 혐의에 대해 그녀에게 무죄 평결을 내렸어요.
+indict:indicted|A grand jury indicted him on charges of fraud.|대배심이 사기 혐의로 그를 기소했어요.
+overturn:overturned|The court overturned the earlier decision.|법원이 이전 결정을 뒤집었어요.
+deport|The authorities decided not to deport him.|당국은 그를 추방하지 않기로 했어요.
+extradite|The country agreed to extradite the suspect.|그 나라는 용의자의 신병을 인도하는 데 동의했어요.
+seize:seized|Police seized the documents.|경찰이 문서를 압수했어요.
+confiscate:confiscated|Officials confiscated the counterfeit goods.|관계자들이 위조 상품을 몰수했어요.
+amend|We agreed to amend the contract.|우리는 계약을 수정하기로 합의했어요.
+enact|The government plans to enact a new law.|정부는 새 법률을 제정할 계획이에요.
+abolish|They voted to abolish the tax.|그들은 표결로 그 세금을 폐지하기로 했어요.
+regulate|The city wants to regulate short-term rentals.|시는 단기 임대를 규제하려고 해요.
+legislate|Parliament voted to legislate on the issue.|의회는 그 문제에 관한 법을 제정하기로 표결했어요.
+condemn:condemned|The leaders condemned the attack.|지도자들은 공격을 규탄했어요.
+withhold|The committee decided to withhold approval.|위원회는 승인을 보류하기로 했어요.
+defer|Can we defer the decision until Friday?|결정을 금요일까지 미뤄도 될까요?
+mediate|She agreed to mediate the dispute.|그녀는 분쟁을 중재하기로 했어요.
+initiate|The union plans to initiate talks.|노조는 협상을 시작할 계획이에요.
+obstruct|Do not obstruct the entrance.|입구를 막지 마세요.
+plead:pleaded|The lawyer pleaded her client's case.|변호사는 의뢰인을 위해 변론했어요.
+unconstitutional|The court declared the law unconstitutional.|법원이 그 법에 위헌 결정을 내렸어요.
+statutory|The statutory deadline is approaching.|법정 기한이 다가오고 있어요.
+impartial|We need an impartial judge.|공정한 판사가 필요해요.
+legitimate|That is a legitimate concern.|그건 충분히 할 만한 걱정이에요.
+questionable|The accuracy of the figures is questionable.|수치의 정확성이 의심스러워요.
+unjust|They protested against an unjust law.|그들은 부당한 법에 항의했어요.
+procedural|The appeal raised a procedural issue.|항소 과정에서 절차상의 문제가 제기됐어요.
+compensatory punitive|The court awarded compensatory damages but not punitive damages.|법원은 손해를 보전하는 배상은 인정했지만 징벌적 배상은 인정하지 않았어요.
+arbitrary|The choice seemed arbitrary.|그 선택은 자의적으로 보였어요.
+alleged|The alleged attacker denied the charge.|폭행 혐의를 받는 사람이 혐의를 부인했어요.
+liable|Who is liable for the damage?|손해에 대해 누가 법적 책임을 지나요?
+fraudulent|The bank flagged a fraudulent transaction.|은행에서 사기 거래를 발견해 표시했어요.
+negligent|The report described the conduct as negligent.|보고서는 그 행동을 부주의했다고 평가했어요.
+permissible|Is it permissible to take photographs here?|이곳에서는 사진 촬영이 허용되나요?
+diplomatic|The two countries restored diplomatic relations.|두 나라는 외교 관계를 회복했어요.
+administrative|An administrative error caused the delay.|행정상의 실수로 지연이 생겼어요.
+constituent|A constituent wrote to her representative.|지역구 주민 한 명이 담당 의원에게 편지를 썼어요.
+incumbent|The incumbent won a second term.|현직자가 재선에 성공했어요.
+pollster|A pollster asked voters about the election.|여론 조사원이 유권자들에게 선거에 관해 물었어요.
+runoff|The two candidates will face each other in a runoff.|두 후보가 결선 투표에서 맞붙을 거예요.
+dissent|Several members voiced their dissent.|몇몇 구성원이 반대 의견을 밝혔어요.
+backlash|The proposal triggered a public backlash.|그 제안은 대중의 반발을 불러일으켰어요.
+upheaval|The country experienced a period of political upheaval.|그 나라는 정치적 격변기를 겪었어요.
+ratification|The treaty awaits ratification.|그 조약은 비준을 기다리고 있어요.
+deadlock|The new proposal broke the deadlock.|새 제안이 교착 상태를 풀었어요.
+polarization|The debate revealed deep political polarization.|토론에서 심각한 정치적 양극화가 드러났어요.
+disparity|The report highlights the income disparity between regions.|보고서는 지역 간 소득 격차를 부각해요.
+redistribution|The candidates debated the redistribution of wealth.|후보들은 부의 재분배에 관해 토론했어요.
+prosperity|The city enjoyed a period of prosperity.|그 도시는 한동안 번영을 누렸어요.
+cohesion|Shared activities can strengthen social cohesion.|함께하는 활동은 사회적 결속력을 강화할 수 있어요.
+unrest|Economic uncertainty fueled social unrest.|경제의 불확실성이 사회 불안을 키웠어요.
+exodus|The company faced an exodus of skilled workers.|회사에서 숙련 노동자들이 대거 떠나는 사태가 벌어졌어요.
+displacement|The documentary explores the displacement of families by war.|다큐멘터리는 전쟁으로 인한 가족들의 강제 이주를 다뤄요.
+eviction redevelopment|Many tenants faced eviction during the redevelopment.|재개발 과정에서 많은 세입자가 강제 퇴거 위기에 놓였어요.
+hardship|The flood caused severe hardship for local families.|홍수로 지역 주민 가정이 큰 어려움을 겪었어요.
+inequity|The study exposed inequity in access to education.|연구를 통해 교육 기회가 불공평하다는 사실이 드러났어요.
+sexism|She spoke out against sexism at work.|그녀는 직장 내 성차별에 반대하는 목소리를 냈어요.
+segregation|The museum documents the history of racial segregation.|박물관은 인종 분리의 역사를 기록해요.
+dominance|The company lost its dominance in the market.|그 회사는 시장에서 우위를 잃었어요.
+credibility|The error damaged the newspaper's credibility.|그 오류로 신문사의 신뢰성이 떨어졌어요.
+neutrality|The country maintained its neutrality.|그 나라는 중립을 유지했어요.
+oppression|The movement resisted oppression.|그 운동은 억압에 맞섰어요.
+repression imprisonment|Many writers faced imprisonment during the period of political repression.|정치적 탄압이 이어지던 시기에 많은 작가가 수감될 위기에 놓였어요.
+defiance|They marched in defiance of the ban.|그들은 금지 조치에 맞서 행진했어요.
+autocracy|The class compared democracy and autocracy.|수업에서는 민주 정치와 독재 정치를 비교했어요.
+suffrage|They campaigned for women's suffrage.|그들은 여성 참정권을 위해 운동했어요.
+dictator|The novel describes life under a dictator.|소설은 독재자 아래에서의 삶을 묘사해요.
+controversy|The decision sparked controversy.|그 결정이 논쟁을 일으켰어요.
+redistribute|We need to redistribute the workload.|업무량을 재분배해야 해요.
+discriminate|The policy must not discriminate against older workers.|그 정책이 고령 노동자를 차별해서는 안 돼요.
+segregate|The plan would segregate students by income.|그 계획대로라면 학생들이 소득에 따라 분리될 거예요.

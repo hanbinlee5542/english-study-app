@@ -1,0 +1,86 @@
+frustration frustrate|Long delays frustrate everyone, and I share your frustration.|기다리는 시간이 길어지면 누구나 답답하죠. 저도 그 답답한 마음을 알아요.
+tension embarrassment|A little humor helped break the tension and ease my embarrassment.|가벼운 농담 덕분에 긴장이 풀리고 민망함도 덜해졌어요.
+horror|We watched in horror as the river swept the car away.|우리는 강물에 차가 휩쓸려 가는 모습을 공포에 질려 지켜봤어요.
+rage disgust|The news of the cruel treatment filled her with rage and disgust.|잔인한 대우를 받았다는 소식에 그녀는 격분했고 혐오감을 느꼈어요.
+loneliness|Joining the club helped me deal with loneliness.|동아리 활동을 하면서 외로움을 이겨 내는 데 도움을 받았어요.
+jealousy betray|I didn't want to betray a friend out of jealousy.|질투심 때문에 친구를 배신하고 싶지는 않았어요.
+affection admiration|He spoke of his first teacher with affection and admiration.|그는 애정과 존경을 담아 자신의 첫 선생님 이야기를 했어요.
+gratitude generosity|We wrote a letter expressing our gratitude for her generosity.|그녀의 너그러움에 감사하는 마음을 편지에 담았어요.
+sympathy|She offered her sympathy to the family.|그녀는 그 가족에게 위로의 마음을 전했어요.
+empathy compassion|The story taught me the value of empathy and compassion.|그 이야기를 통해 공감과 연민의 소중함을 배웠어요.
+loyalty|His loyalty to the team never changed.|팀을 향한 그의 충성심은 한결같았어요.
+curiosity intention|I opened the letter out of curiosity, with no intention of hurting anyone.|누구에게도 상처를 줄 의도 없이 호기심에 편지를 열었어요.
+determination overcome|It took determination to overcome my fear of heights.|높은 곳에 대한 두려움을 극복하려면 굳은 결심이 필요했어요.
+optimism pessimism|Her optimism was a welcome contrast to my pessimism.|비관적인 저와 달리 그녀가 낙관적이어서 참 좋았어요.
+awareness|The campaign raised awareness of the problem.|그 캠페인으로 문제에 대한 인식이 높아졌어요.
+self-esteem criticism|Constant criticism damaged his self-esteem.|끊임없는 비판에 그의 자존감이 상했어요.
+judgment preference|Your personal preference shouldn't affect your judgment.|개인적인 선호가 판단에 영향을 줘서는 안 돼요.
+tendency|I have a tendency to worry about small things.|저는 사소한 일에도 걱정하는 경향이 있어요.
+satisfy|The explanation didn't satisfy the audience.|그 설명은 청중을 만족시키지 못했어요.
+disturb|Please don't disturb anyone who's studying.|공부 중인 사람들을 방해하지 마세요.
+bother|I didn't want to bother you on your day off.|쉬는 날 귀찮게 하고 싶지 않았어요.
+offend|Did my joke offend you?|제 농담에 기분이 상하셨나요?
+accuse|It's unfair to accuse her of lying without proof.|증거도 없이 그녀가 거짓말을 한다고 비난하는 건 부당해요.
+threaten|These cuts threaten hundreds of jobs.|이런 감축은 수백 명의 일자리를 위협해요.
+intimidate|Don't let the size of the crowd intimidate you.|사람이 많다고 겁먹지 마세요.
+resist|I couldn't resist the urge to look inside.|안을 들여다보고 싶은 충동을 참을 수가 없었어요.
+regard|I regard her as a close friend.|저는 그녀를 친한 친구로 여겨요.
+tolerate|I can tolerate the noise, but the smell is too much.|소음은 참을 수 있지만 냄새는 도저히 못 참겠어요.
+cope|How do you cope with the pressure of performing live?|무대에서 직접 공연할 때 느끼는 부담에 어떻게 대처하세요?
+endure miserable|We had to endure three miserable days in the rain.|사흘 동안 비를 맞으며 비참한 시간을 견뎌야 했어요.
+hesitate admit|She didn't hesitate to admit her mistake.|그녀는 자신의 실수를 인정하는 데 주저하지 않았어요.
+confess|I must confess that I was jealous of him.|사실 그를 질투했다고 고백해야겠어요.
+deny furious|I can't deny that I was furious at the time.|그때 몹시 화가 났던 건 부인할 수 없어요.
+convince|What would convince you that I'm telling the truth?|제가 진실을 말한다는 걸 어떻게 하면 확신하시겠어요?
+persuade supportive|My supportive friends helped persuade me to try again.|힘이 되어 준 친구들이 저를 설득해서 다시 도전하게 됐어요.
+assure satisfied|I can assure you that we're satisfied with the results.|저희가 결과에 만족하고 있다고 확실히 말씀드릴 수 있어요.
+reassure desperate|I was desperate to reassure my family that I was safe.|무사하다고 가족을 안심시키고 싶은 마음이 간절했어요.
+motivate enthusiastic|An enthusiastic coach can motivate the entire team.|열정적인 코치는 팀 전체에 동기를 부여할 수 있어요.
+amuse fascinate|These stories amuse young children and fascinate adults.|이 이야기들은 어린아이들을 즐겁게 하고 어른들을 매료시켜요.
+burst weep|I burst into tears when I saw him weep.|그가 우는 걸 보자 저도 울음이 터졌어요.
+sigh:sighed frustrated|She sighed and looked frustrated when the computer froze again.|컴퓨터가 또 멈추자 그녀는 한숨을 쉬며 답답해했어요.
+whisper:whispered nod:nodded|He whispered something to her, and she nodded.|그가 그녀에게 뭔가를 속삭이자 그녀가 고개를 끄덕였어요.
+stare|It's rude to stare at strangers.|낯선 사람을 빤히 쳐다보는 건 무례해요.
+grin:grinned frown:frowned|I grinned when I saw the photo, but my brother frowned.|사진을 보고 저는 활짝 웃었는데 동생은 얼굴을 찌푸렸어요.
+exhausted overwhelmed|By the end of the day I felt exhausted and overwhelmed.|하루가 끝나갈 무렵 저는 기진맥진했고 모든 게 버겁게 느껴졌어요.
+optimistic pessimistic|I'm optimistic about the long term but pessimistic about this year.|장기적으로는 낙관하지만 올해 전망은 비관적이에요.
+ambitious determined|Our goal is ambitious, but we're determined to reach it.|우리 목표는 야심 차지만 반드시 달성하겠다는 결심이 확고해요.
+committed loyal|We depend on committed volunteers and loyal supporters.|우리는 헌신적인 자원봉사자들과 변함없이 지지해 주는 분들에게 의지해요.
+modest|Despite her success, she remains modest about her achievements.|그녀는 성공을 거뒀지만 자신의 성과에 대해 여전히 겸손해요.
+humble genuine|What I admire most about him is his genuine desire to stay humble.|제가 그를 가장 존경하는 이유는 겸손함을 잃지 않으려는 진심 어린 마음이에요.
+sincere considerate|It was considerate of you to send such a sincere note.|진심 어린 편지를 보내 주신 배려에 감사드려요.
+charming outgoing|Our host was charming and outgoing.|우리를 맞아 준 사람은 매력적이고 사교적이었어요.
+awkward confusing|The confusing instructions led to an awkward silence.|혼란스러운 지시가 나오자 어색한 침묵이 흘렀어요.
+suspicious|There was something suspicious about the way he kept looking back.|그가 자꾸 뒤를 돌아보는 모습이 어딘가 수상했어요.
+aggressive stubborn|He can be stubborn without being aggressive.|그는 공격적이지는 않아도 고집이 셀 때가 있어요.
+arrogant cruel|I thought his remarks were arrogant and cruel.|그의 발언은 오만하고 잔인하게 느껴졌어요.
+emotional romantic|I often get emotional when I watch romantic movies.|저는 로맨스 영화를 보면 감정이 북받칠 때가 많아요.
+decisive|Our new manager is calm and decisive under pressure.|새 관리자는 압박을 받아도 침착하고 결단력이 있어요.
+passionate tolerant|She's passionate about her beliefs but tolerant of other views.|그녀는 자신의 신념에 열정적이지만 다른 견해에도 관대해요.
+ridiculous resentful|They felt resentful about having to follow such a ridiculous rule.|그들은 그렇게 터무니없는 규칙을 따라야 한다는 데 분개했어요.
+restless|The children grew restless during the long wait.|기다리는 시간이 길어지자 아이들이 안절부절못하기 시작했어요.
+blunt inconsiderate|His blunt reply struck me as inconsiderate.|그의 직설적인 대답은 배려가 없게 느껴졌어요.
+sympathetic|My supervisor was sympathetic when I explained my situation.|사정을 설명하자 상사가 제 처지를 이해해 줬어요.
+empathetic observant|An observant teacher noticed the problem and gave an empathetic response.|관찰력이 좋은 선생님이 문제를 알아차리고 공감 어린 반응을 보여 주셨어요.
+talkative reserved|I'm usually reserved, but I get talkative around old friends.|저는 보통 내성적이지만 오랜 친구들과 있으면 말이 많아져요.
+outspoken|She was outspoken about the problems at work.|그녀는 직장 내 문제에 대해 거침없이 이야기했어요.
+impulsive|Buying the ticket was an impulsive decision.|표를 산 건 충동적인 결정이었어요.
+bossy moody|I get moody when I'm tired, and I can be a bit bossy.|저는 피곤하면 기분이 오락가락하고 남에게 좀 이래라저래라 하기도 해요.
+perseverance|Learning to play the violin takes patience and perseverance.|바이올린을 배우려면 인내심과 끈기가 필요해요.
+dignity|Everyone deserves to be treated with dignity.|누구나 한 사람으로서 존엄성을 존중받아야 해요.
+humility integrity|People respect her for her humility and integrity.|사람들은 그녀의 겸손함과 진실성을 존경해요.
+assertiveness|The course helped me develop the assertiveness to say no.|그 강좌 덕분에 필요할 때 분명하게 거절할 수 있게 됐어요.
+possess|The museum claims to possess the only copy of the letter.|박물관은 그 편지의 유일한 사본을 소장하고 있다고 밝혔어요.
+consent|Did everyone consent to the recording?|모두 녹음에 동의했나요?
+conceal subtle|A subtle change in his voice made it hard to conceal his fear.|목소리가 미묘하게 달라져 그는 두려움을 감추기 어려웠어요.
+repel|Like poles of two magnets repel each other.|두 자석의 같은 극끼리는 서로 밀어내요.
+withstand|Can this roof withstand strong winds?|이 지붕은 강풍을 견딜 수 있나요?
+axis|The Earth spins on its axis.|지구는 자전축을 중심으로 돌아요.
+compelling|She made a compelling case for keeping the library open.|그녀는 도서관 운영을 계속해야 한다는 설득력 있는 주장을 펼쳤어요.
+invaluable|Your advice was invaluable when I started my first job.|첫 직장 생활을 시작했을 때 해 주신 조언이 큰 도움이 됐어요.
+unacceptable|The long delay was unacceptable.|그렇게 오래 지연된 건 받아들일 수 없었어요.
+incur|We may incur extra costs if we change the date.|날짜를 바꾸면 추가 비용이 발생할 수 있어요.
+walkability|Wider sidewalks improved the walkability of the neighborhood.|인도가 넓어져 동네를 걸어 다니기 편해졌어요.
+preparedness|The drill tested our emergency preparedness.|이번 훈련에서 비상사태 대비 태세를 점검했어요.
+forestry|My uncle has worked in forestry for twenty years.|삼촌은 20년째 임업에 종사하고 계세요.
+stormwater|The garden collects stormwater from the roof.|그 정원은 지붕에서 흘러내리는 빗물을 모아요.

@@ -24,6 +24,9 @@ export function expressionAt(words:string[],index:number):Match|undefined{
  const rules=phraseMatches(words[index])
  if(!rules)return
  const adjacent=adjacentExpression(words,index)
+ // “Come up with an idea” takes an object. The shorter “come up”
+ // (arise, be mentioned) would give a different reading.
+ if(adjacent?.entry.en==='come up'&&words[index+adjacent.parts.length]==='with')return
  // In "look up at the stars", up indicates the direction of the gaze.
  if(adjacent?.entry.en==='look up'&&words[index+adjacent.parts.length]==='at')return
  // In “this photo was taken on my birthday” the day is not the

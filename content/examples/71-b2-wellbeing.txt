@@ -1,0 +1,47 @@
+diagnosis physician|The physician explained the diagnosis to my family.|의사가 가족에게 진단 내용을 설명해 줬어요.
+diagnose disorder|It took several visits to diagnose the sleep disorder.|수면 장애를 진단하기까지 여러 차례 진료를 받아야 했어요.
+kidney organ|The instructor used a model of a kidney to show the inside of the organ.|강사는 신장 모형으로 이 장기의 내부를 보여 줬어요.
+vein artery|The diagram shows an artery in red and a vein in blue.|그림에서 동맥은 빨간색, 정맥은 파란색으로 표시돼 있어요.
+skull skeleton|A model of a skull stood beside a full skeleton.|두개골 모형이 전신 골격 모형 옆에 있었어요.
+nerve tissue|We studied nerve tissue under a microscope.|현미경으로 신경 조직을 관찰했어요.
+pulse|She checked my pulse twice.|그녀가 제 맥박을 두 번 쟀어요.
+circulation digestion|Today's lesson covers blood circulation and digestion.|오늘 수업에서는 혈액 순환과 소화를 다뤄요.
+movement therapist|The therapist asked me to repeat the movement.|치료사는 같은 동작을 다시 해 보라고 했어요.
+discomfort posture|The chair lets me adjust my posture without discomfort.|이 의자에서는 불편하지 않게 자세를 바꿀 수 있어요.
+strain|I could feel the strain in my shoulders.|어깨가 잔뜩 긴장된 게 느껴졌어요.
+exhaustion|After the race, I could hardly speak from exhaustion.|경주가 끝나고 탈진해서 말도 거의 못 했어요.
+fatigue|The long flight left me with a feeling of fatigue.|장시간 비행을 마치고 피로가 느껴졌어요.
+depression anxiety|The podcast features personal stories about depression and anxiety.|이 팟캐스트에는 우울증과 불안에 관한 개인적인 경험담이 나와요.
+disability|My disability doesn't prevent me from playing sports.|저는 장애가 있어도 운동을 즐길 수 있어요.
+addiction|He spoke openly about his struggle with addiction.|그는 중독을 극복하기 위해 애써 온 이야기를 솔직하게 들려줬어요.
+condition ward|I called the ward to ask about my father's condition.|아버지의 상태를 물어보려고 병동에 전화했어요.
+therapy|She described her first day of physical therapy.|그녀는 처음 물리 치료를 받은 날 이야기를 들려줬어요.
+pharmacist dose medication|I asked the pharmacist about the dose of my new medication.|새로 먹는 약의 복용량을 약사에게 물어봤어요.
+remedy:remedies|My grandfather kept a notebook of old home remedies.|할아버지는 옛날 민간요법을 수첩에 적어 두셨어요.
+prevention epidemic|The conference had a session on epidemic prevention.|학술 대회에는 유행병 예방을 다룬 발표 시간이 있었어요.
+antibiotic prescribe:prescribed|The doctor prescribed an antibiotic.|의사가 항생제를 처방했어요.
+bacterium|The illustration shows a single bacterium.|삽화에는 세균 하나가 그려져 있어요.|하나는 bacterium, 여러 개는 bacteria라고 해요.
+germ:germs hygiene|We watched a cartoon about germs and personal hygiene.|세균과 개인위생에 관한 만화를 봤어요.
+poison|In the novel, the detective finds a bottle marked as poison.|소설에서 탐정은 독극물이라고 표시된 병을 발견해요.
+fracture sprain|I was relieved to hear it was an ankle sprain and not a fracture.|골절이 아니라 발목을 삔 거라고 해서 안심했어요.
+rash swelling|The nurse asked when the rash and swelling had started.|간호사가 발진과 부기가 언제부터 나타났는지 물었어요.
+nausea|I felt a wave of nausea on the boat.|배에서 갑자기 속이 메스꺼웠어요.
+obesity|The researcher discussed changes in childhood obesity rates.|연구자는 아동 비만율의 변화를 설명했어요.
+inject|I looked away as the nurse prepared to inject the medicine.|간호사가 약물을 주사할 준비를 하는 동안 저는 고개를 돌렸어요.
+infect|She was worried she might infect her roommates.|그녀는 룸메이트들에게 병을 옮길까 봐 걱정했어요.
+relieve stiff|I stretched to relieve the tension in my stiff neck.|뻣뻣한 목의 긴장을 풀려고 스트레칭을 했어요.
+ease|The music helped ease my anxiety.|음악을 들으니 불안이 좀 가라앉았어요.
+choke|I nearly started to choke on a piece of bread.|빵 한 조각이 목에 걸려 숨이 막힐 뻔했어요.
+faint vomit|On the ferry I thought I was going to faint or vomit.|여객선에서 기절하거나 토할 것 같았어요.
+swell numb|My hand began to swell, and my fingers felt numb.|손이 붓기 시작하고 손가락에 감각이 없어졌어요.
+inhale exhale|I could hear him inhale and exhale slowly.|그가 천천히 숨을 들이쉬고 내쉬는 소리가 들렸어요.
+strengthen weaken|We discussed how to strengthen ties that had begun to weaken.|약해지기 시작한 유대 관계를 강화할 방법을 논의했어요.
+release toxic|The factory promised not to release toxic waste into the river.|공장은 강으로 유독성 폐기물을 내보내지 않겠다고 약속했어요.
+chronic|My aunt has lived with chronic pain for years.|이모는 여러 해 동안 만성 통증을 겪어 왔어요.
+severe|He described the pain as severe.|그는 통증이 심하다고 했어요.
+fatal|The article described a fatal accident at the mine.|기사는 광산에서 일어난 사망 사고를 다뤘어요.
+immune|In the story, only a few people are immune to the virus.|이야기 속에서는 소수의 사람만 그 바이러스에 면역이 있어요.
+infectious genetic|The book covers both infectious diseases and genetic disorders.|이 책은 감염병과 유전 질환을 모두 다뤄요.
+elderly|I offered my seat to an elderly passenger.|연세가 든 승객에게 자리를 양보했어요.
+overweight|The vet told us our cat was overweight.|수의사는 우리 고양이가 과체중이라고 했어요.
+insufficient beneficial|There was insufficient evidence to show that the change was beneficial.|그 변화가 도움이 됐다고 볼 근거가 충분하지 않았어요.

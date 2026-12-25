@@ -1,0 +1,85 @@
+realistic crucial|A realistic schedule is crucial to the project's success.|프로젝트의 성공에는 현실적인 일정이 매우 중요해요.
+steady rapid|After a year of rapid growth, sales remained steady.|1년간 급성장한 뒤 매출은 안정적으로 유지됐어요.
+considerable outstanding|Her outstanding performance attracted considerable attention.|그녀의 뛰어난 실력에 많은 관심이 쏠렸어요.
+annually quarterly|We review the plan quarterly and update it annually.|계획을 분기마다 검토하고 매년 갱신해요.
+previously|She previously worked at a hotel.|그녀는 전에 호텔에서 근무했어요.
+constantly|I'm constantly looking for better ways to teach.|저는 더 나은 수업 방식을 끊임없이 찾고 있어요.
+approximately typically|A session typically lasts approximately thirty minutes.|한 회차는 보통 30분 정도예요.
+repeatedly properly|We tested the machine repeatedly to make sure it worked properly.|기계가 제대로 작동하는지 여러 번 시험했어요.
+equally|The prize money was divided equally among the winners.|상금은 수상자들에게 똑같이 나눠 줬어요.
+confidentially|You can discuss the matter confidentially with your manager.|이 일은 관리자와 비공개로 상의할 수 있어요.
+promptly briefly|She replied promptly and briefly explained the delay.|그녀는 곧바로 답장을 보내 지연 이유를 간단히 설명했어요.
+proportionally|As sales grew, our costs rose proportionally.|매출이 증가하면서 비용도 그에 비례해 늘었어요.
+lender borrower|The lender sent the borrower a copy of the agreement.|대출 기관은 대출받은 사람에게 계약서 사본을 보냈어요.
+debtor creditor|The debtor asked the creditor for more time.|채무자는 채권자에게 시간을 더 달라고 요청했어요.
+policyholder coverage|The policyholder asked about the extent of the coverage.|보험 계약자는 보장 범위에 관해 물었어요.
+layoff:layoffs headcount|The layoffs reduced our headcount by twenty.|정리 해고로 직원 수가 스무 명 줄었어요.
+payoff|The payoff for months of practice was a perfect score.|몇 달간 연습한 성과로 만점을 받았어요.
+stake stockholder|Our largest stockholder has a twenty percent stake in the company.|우리 회사의 최대 주주는 지분 20퍼센트를 보유하고 있어요.
+overwork|After months of overwork, he needed a break.|몇 달씩 과로한 그는 휴식이 필요했어요.
+timekeeping|We use an app for employee timekeeping.|우리는 앱으로 직원 근무 시간을 관리해요.
+networking mentoring|The program offers mentoring and networking opportunities.|이 프로그램은 멘토링을 받고 인맥을 쌓을 기회를 제공해요.
+standby|A second crew is on standby.|두 번째 작업 팀은 대기 중이에요.
+shipper|The shipper confirmed the weight of the goods.|화주가 화물의 무게를 확인했어요.
+leasing|The company handles equipment leasing.|그 회사는 장비 임대 업무를 맡고 있어요.
+marketplace|Small businesses can sell their goods on this online marketplace.|소규모 업체도 이 온라인 시장에서 상품을 팔 수 있어요.
+bankruptcy downturn|The firm faced bankruptcy during the economic downturn.|그 회사는 경기 침체기에 파산 위기에 놓였어요.
+upturn|Orders picked up during the economic upturn.|경기가 회복되면서 주문이 늘었어요.
+recession|Many shops closed during the recession.|경기 침체기에 많은 가게가 문을 닫았어요.
+renter|Every renter in the building received a notice.|건물의 모든 세입자가 안내문을 받았어요.
+estate|My sister works in real estate.|제 누나는 부동산 업계에서 일해요.|토지와 건물을 가리킬 때는 real estate라고 해요.
+proprietor opening|The proprietor welcomed guests at the opening of the café.|카페 개점 행사에서 주인이 손님들을 맞이했어요.
+negotiator urgency|The negotiator understood the urgency of the situation.|협상가는 상황이 얼마나 긴박한지 이해했어요.
+marketer promotional|The marketer designed a promotional campaign for the festival.|마케팅 담당자가 축제를 위한 홍보 행사를 기획했어요.
+copyright|Who owns the copyright to this photograph?|이 사진의 저작권은 누구에게 있나요?
+tourism|The town depends heavily on tourism.|그 마을은 관광 산업에 크게 의존해요.
+category evaluation|The judges gave each entry an evaluation in its own category.|심사 위원들은 출품작을 각각 해당 부문에서 평가했어요.
+emerge|New problems tend to emerge as a company grows.|회사가 성장하면서 새로운 문제가 생기곤 해요.
+regain|We need to regain our customers' trust.|고객의 신뢰를 되찾아야 해요.
+discontinue|The store will discontinue this product next year.|그 가게는 내년에 이 제품의 판매를 중단할 예정이에요.
+accumulate|The company hopes to accumulate enough cash for a new office.|회사는 새 사무실을 마련할 자금을 충분히 모으길 바라고 있어요.
+deduct|Can you deduct the deposit from the total?|총액에서 보증금을 빼 주실 수 있나요?
+insure|How much would it cost to insure this van?|이 승합차의 보험에 가입하려면 얼마가 들까요?
+bankrupt jobless|When the factory went bankrupt, dozens of workers were left jobless.|공장이 파산하면서 노동자 수십 명이 일자리를 잃었어요.
+taxable|The form has a separate box for taxable income.|서식에는 과세 대상 소득을 적는 칸이 따로 있어요.
+monetary|The students debated the effects of monetary policy.|학생들은 통화 정책의 효과에 대해 토론했어요.
+discounted|Are students eligible for discounted tickets?|학생도 할인된 표를 살 수 있나요?
+wasteful|Throwing away unused paper seems wasteful.|쓰지도 않은 종이를 버리는 건 낭비 같아요.
+renewable|The town invests in renewable energy.|그 마을은 재생 에너지에 투자해요.
+reduced|The library operates on reduced hours in summer.|도서관은 여름에 단축 운영해요.
+combination|This dish has an unusual combination of flavors.|이 요리는 맛의 조합이 독특해요.
+composition|We wrote a short composition about our hometown.|우리는 고향에 관한 짧은 글을 썼어요.
+publication|Our school magazine is a monthly publication.|우리 학교 잡지는 매달 발행되는 출판물이에요.
+encyclopedia illustration|The encyclopedia includes an illustration of the solar system.|백과사전에는 태양계 삽화가 실려 있어요.
+classification|This book explains the classification of plants.|이 책은 식물의 분류 방법을 설명해요.
+adviser|My academic adviser helped me choose my courses.|지도 선생님이 수강 과목을 정하는 걸 도와주셨어요.
+preschool|My youngest child starts preschool in March.|막내가 3월부터 유치원에 다녀요.
+measurement|A small error in measurement changed the result.|작은 측정 오차가 결과를 바꿨어요.
+addition subtraction|Today's exercises cover addition and subtraction.|오늘 연습 문제에서는 덧셈과 뺄셈을 다뤄요.
+multiplication|The children practiced multiplication in pairs.|아이들은 둘씩 짝을 지어 곱셈을 연습했어요.
+algebra calculus|I studied algebra before taking calculus.|저는 미적분학 수업을 듣기 전에 대수학을 공부했어요.
+engineering|She earned a degree in mechanical engineering.|그녀는 기계 공학 학위를 받았어요.
+ecology|He's taking a course in forest ecology.|그는 산림 생태학 수업을 듣고 있어요.
+humanities|The library has a large collection of books on the humanities.|그 도서관에는 인문학 서적이 많아요.
+linguist categorize|The linguist showed us how to categorize speech sounds.|언어학자가 말소리를 분류하는 방법을 보여 줬어요.
+circulate|Could you circulate the draft before the meeting?|회의 전에 초안을 돌려 주시겠어요?
+sampling flaw|We found a flaw in the sampling method.|표본 추출 방식에서 결함을 발견했어요.
+complexity simplicity|The simplicity of the design hides the complexity of the system.|단순한 디자인에 시스템의 복잡성이 가려져 있어요.
+consequence|One unexpected consequence was a rise in attendance.|참석률이 높아진 건 예상 밖의 결과였어요.
+legacy|Her research left a lasting legacy.|그녀의 연구는 오랫동안 이어질 중요한 유산이 됐어요.
+friction|The experiment showed how friction slows a moving object.|실험을 통해 마찰이 움직이는 물체의 속도를 어떻게 늦추는지 알 수 있었어요.
+logic|I don't understand the logic behind that decision.|그 결정을 내린 논리를 이해할 수 없어요.
+overview|The first chapter gives a brief overview of the subject.|첫 장에서는 주제의 개요를 간략히 소개해요.
+microscope|We examined a leaf under a microscope.|현미경으로 나뭇잎을 관찰했어요.
+telescope|We saw the rings of Saturn through a telescope.|망원경으로 토성의 고리를 봤어요.
+detector|The smoke detector went off during dinner.|저녁을 먹는데 연기 감지기가 울렸어요.
+expose limitation|The test helped expose a limitation of the design.|시험을 통해 설계의 한계가 드러났어요.
+distort misleading|A misleading graph can distort the facts.|오해를 불러일으키는 그래프는 사실을 왜곡할 수 있어요.
+multiplayer|We chose a multiplayer game so everyone could join in.|모두가 참여할 수 있도록 여러 명이 함께 하는 게임을 골랐어요.
+apparent illusion|The apparent movement of the lines is an optical illusion.|선이 움직이는 것처럼 보이는 건 착시예요.
+irrelevant|Leave out details that are irrelevant to the question.|질문과 관련이 없는 세부 내용은 빼세요.
+dense|The path led through a dense forest.|길은 울창한 숲을 가로질러 이어졌어요.
+uneven|We walked slowly over the uneven ground.|울퉁불퉁한 땅을 천천히 걸었어요.
+abrupt|The story came to an abrupt end.|이야기가 갑자기 끝났어요.
+dependence|The city wants to reduce its dependence on cars.|시는 자동차 의존도를 낮추려고 해요.
+necessarily|More practice doesn't necessarily mean better results.|연습을 더 많이 한다고 반드시 결과가 더 좋은 건 아니에요.|not necessarily는 ‘반드시 그런 것은 아니다’라는 부분 부정이에요.

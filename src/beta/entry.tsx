@@ -73,6 +73,7 @@ function Login(){
      <small>메일이 안 보이면 스팸함과 초대받은 주소를 확인해 주세요. 최근에 받은 번호만 한 번 쓸 수 있어요.</small>
    </>}
   </form>
+  {!receipt&&<small>Dayling 미디어 음성은 AI로 합성한 학습용 음성이에요.</small>}
   {!receipt&&<details className="entry-install">
     <summary><Smartphone size={18}/>홈 화면에 추가하기<ChevronDown size={16}/></summary>
     <p>휴대폰에 설치하려면 로그인 전에 추가한 뒤 홈 화면 아이콘에서 인증해 주세요.</p>

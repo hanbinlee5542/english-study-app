@@ -1,0 +1,113 @@
+base-ubiquitous|어디에나 있는|iuljWS2aWnqrBv2J
+base-conjecture|추측|PnceR-kwORnY24Nu
+base-nuance|미묘한 차이|-iFNyfU0i4jwNNLx
+base-analogy|유추|MngzBaCY1MqATRq5
+base-axiom|공리|URzsRM0DGPLIegNN
+base-salient|두드러진|fGIhQEZleDATMq0e
+base-arbitration|중재|_ZBjMLh9ZCxL-UnW
+base-remuneration|보수|E4VD2iHC81fGa-NI
+base-indemnity|배상|IHFAHWLZaN45qazG
+base-redundancy|중복성|lh6pX4ChXRsLLES-
+base-portfolio|포트폴리오|thd_-ySLWOJreovS
+base-stipulation|조항|GXWyx0XRKkfJ-lre
+base-impasse|교착 상태|LEayrGf4cYocF9ne
+base-relinquish|포기하다|oM2MLmT891Q7RKS8
+base-renegotiate|재협상하다|ddwbNlXsoDb7Rin6
+base-subsidize|보조금을 주다|MX5n5BR5rn1VuLck
+base-iteration|반복|RJN71ub34ooPJzCz
+base-incremental|점진적인|Mz5R3mAdfNX4jtyi
+base-scalable|확장 가능한|LGKn6I9qQzgivaJ1
+base-pallor|창백함|TzetwUX4AhI8Fa0q
+base-placebo|위약|XXL65SGt8AX7snOB
+base-resuscitation|소생술|33o1hrdUvVwpqyW1
+base-aggravate|악화시키다|Ec97HdQAngTZIyuF
+base-debilitate|쇠약하게 만들다|wGNXgd66cGxd4a3V
+base-recuperate|회복하다|N5r4MdsNDqe2Ex3V
+base-malignant|악성의|AT_9iv3RHF4OuHAT
+base-sedentary|주로 앉아서 지내는|rJIypLTqBFoiWLpa
+base-lethargic|무기력한|h6yX9ij-g2dbwu-9
+base-debilitating|심신을 쇠약하게 하는|-JwonKeCHVRDDTF5
+base-recurrent|재발하는|tcYcrMsI2AnqeGx_
+base-artifact|인위적 오류|lfnt735E9ujaQr6E
+base-incredulous|믿지 못하는|V_FIG7bdMAEx8_Qb
+base-disconcerting|당황스럽게 하는|BPTTu9GdrzLsfs7y
+base-awestruck|경외감에 사로잡힌|YX04_p5z6S3nzptB
+base-tenuous|미약한|FToA-EWFpwY9MFCc
+base-palpable|뚜렷이 느껴지는|dAuF6Cfn2XzUkAcD
+base-reticent|속내를 잘 드러내지 않는|5pg7F1j1LMOMVdO7
+base-unassuming|겸손한|-5qXh-lgh9BE4i3z
+base-unflappable|좀처럼 동요하지 않는|JV8FJ4FaEsZKmVNk
+base-subpoena|소환장|_UI4KV0kgxMuRdnO
+base-litigant|소송 당사자|aLUTx5yuwng8Ng9s
+base-incarceration|투옥|sFEgf0MmBj7H3Gvw
+base-impunity|처벌을 면함|Ltyp2PjFP8htSTsW
+base-exoneration|무죄 입증|1MI7-sJwo9p1yoJY
+base-extradition|범죄인 인도|ceTRGCKRgv9mJhJ0
+base-adjudicate|판결하다|7SUqWr1wsqJsoUdJ
+base-incriminate|범죄에 연루시키다|5GU4U4S6OTyJZOJi
+base-rescind|철회하다|VEvTBWiEe6WGBSfk
+base-abrogate|폐지하다|yzGpjky43WBosZVS
+base-prosecutorial|검찰의|xsQZ98LSeYuvhZgP
+base-discretionary|재량에 맡긴|96wOcedhIpvEYSoz
+base-extrajudicial|재판을 거치지 않은|8_kCaqhCoQ7SrPaw
+base-incontrovertible|논박할 여지가 없는|GbbujHE0Vin5E69V
+base-deterrence|억지력|Zh0q9G38UPVGx8ci
+base-pluralism|다원주의|4h0af6MtNyMu7I70
+base-coercion|강압|psg_1B-U1XJQtBKb
+base-divestment|투자 철회|cENmfN3_A4HogBaF
+base-decentralization|분권화|Nylts0LjpBYFpMQM
+base-centralization|중앙 집권화|2NtrJBZ-EVMSn9o4
+base-patronage|후원|rjwZkIJP-1B_AC1m
+base-dissident|반체제 인사|lYnvPVDiw2jH-x7_
+base-assimilation|동화|5v5p5g3PXbw9zJyd
+base-disparagement|비하|9UdNaQ05JRwTC-8S
+base-incumbency|현직 재임|Wgbc4eQ0sBIn0Tdv
+base-disenfranchise|선거권을 박탈하다|CGOYWKExXvjFGSgs
+base-polarize|양극화하다|FHVJuO98Lfb3TNo0
+base-alienate|소외시키다|ZPCQnesQESyMZRr9
+base-instigate|선동하다|AJtYp07jrJZc8eNd
+base-repudiate|거부하다|KInnAo03bGlxJpH6
+base-redress|바로잡다|yhTZTUcnTal-cWPz
+base-decriminalize|비범죄화하다|BHM_6Ty9jHrmsk46
+base-bicameral|양원제의|B5biM7LxfbmLaklr
+base-pluralistic|다원적인|ZcbNNMXDg-M-7uWh
+base-regressive|역진적인|LSpv1w53daJMxIqv
+base-coercive|강압적인|HMOhdEgsYwjgNiWl
+base-entrenched|뿌리 깊은|Ymk0qQ82olz5L5-B
+base-politicized|정치화된|tWsZJBSQ1v4r21UB
+base-unwarranted|정당한 이유가 없는|7ukBLuCriB4VQM0w
+base-detrimental|해로운|UGsYyhiHQRoLlar9
+base-institutional|제도적인|HwU16ZA-N8jKd33G
+base-redistricting|선거구 재획정|yNSFQGZDb01Klail
+base-levy|부과금|1ZN4jbNQwSSxtxO9
+base-politicization|정치화|0-ya-MGwnN58YKmt
+base-expropriation|토지 수용|a1l2iwJdwM2lVPSR
+base-deference|존중|eSdmHfnovzouS7R7
+base-contention|주장|0X44ZzZG64Jmyy1V
+base-moratorium|일시 중단|QjUxGhMjIjwc1v3J
+base-supersede|대체하다|ojUv8XHAojqJgIoM
+base-erode|침식하다|zpWmm5upurUoAxRK
+base-escalate|확대되다|CLE9N1Y9XOX-TMBl
+base-adjourn|휴회하다|_rrppTbsTNU8J6Fk
+base-denunciation|공개적인 비난|RH1kPdiXwNi4r1JV
+base-compulsion|강제|yoERrtGiyOuzhQWW
+base-contradiction|모순|GGV9HpyC2L8YW5Qn
+base-complicit|공모한|lozPWHaS9eR07urr
+base-acumen|통찰력|9bCoDVJ1-INJf7B8
+base-turnaround|실적 회복|iUGdHRW_SJ5IyHr4
+base-repercussion|여파|iPrONgZGUE45FciF
+base-crunch|위기|jmpgHC9D_dBg_qOT
+base-divestiture|자산 처분|MguwWd4HpHG0HvTf
+base-divest|처분하다|-ZwMMAhWJQu0CE-b
+base-disburse|지출하다|jj-ORd33XV42rVjD
+base-foreclose|담보권을 행사하다|hma6M9hSvjN28Xcb
+base-downsize|규모를 줄이다|OhMAZeQlHM6fqw2w
+base-negligible|무시할 만한|d5VYltlFOWP_ldvq
+base-precarious|불안정한|Tjbpb76gbA9OXKKo
+base-fledgling|신생의|D4z3nJhPnNJaQMm3
+base-protracted|장기화된|cLV3YzcZVeo81PFK
+base-sporadic|산발적인|4C4-BObRupMikd31
+base-opacity|불투명성|0NVmCM4RQXXfyOAH
+base-provenance|출처|0gY-ezql0KUd8yDX
+base-irrecoverable|복구할 수 없는|5-CqQzByY6bGtrdq
+base-latent|잠재된|R-Xoh6kM8TV746kB

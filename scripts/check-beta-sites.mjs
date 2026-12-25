@@ -20,8 +20,12 @@ for(const site of sites){
    throw Error(site+' 공개 파일 확인 실패 '+file+' '+response.status+' '+(expected===digest?'headers':'content'))
   result.public++
  }
+ const fallback=c.source.previous??c.source.priorTrial
+ const releases=fallback?[c.release,fallback.release]:[c.release]
  for(const path of ['/admin','/data/words.bin','/data/lessons.bin','/data/words.tsv','/study.js',
-  '/material.json','/restricted/'+c.release.id+'.zip','/api/access','/api/pack/'+c.release.id]){
+  '/material.json','/api/access',...releases.flatMap(({id})=>[
+   '/restricted/'+id+'.zip','/api/pack/'+id,'/restricted/'+id+'/0.bin','/api/audio/'+id+'/0'
+  ])]){
   const res=await hit(path)
   await res.body?.cancel()
   if(res.status!==(path.startsWith('/api/')?401:404))throw Error(site+' 접근 차단 확인 실패 '+res.status)

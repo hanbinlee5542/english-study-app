@@ -1,0 +1,116 @@
+neurological|The doctor ordered a neurological examination.|의사가 신경계 검사를 지시했어요.
+psychological|The team offers psychological support.|그 팀은 심리적 지원을 제공해요.
+surgical|The nurse counted the surgical instruments.|간호사는 수술 도구의 수를 세었어요.
+dental|I have a dental appointment tomorrow.|내일 치과 진료 예약이 있어요.
+contagious|Is the illness contagious?|그 병은 전염되나요?
+hereditary|She asked whether the condition was hereditary.|그녀는 그 질환이 유전되는지 물었어요.
+intensive|I signed up for an intensive language course.|집중 어학 과정에 등록했어요.
+vulnerable|Young trees are vulnerable to strong winds.|어린 나무는 강풍에 취약해요.
+nutritional|The package lists the nutritional value of each serving.|포장에 1회 제공량당 영양 정보가 적혀 있어요.
+preventive|The program focuses on preventive care.|이 프로그램은 예방 진료에 중점을 둬요.
+scrutiny|The proposal came under close scrutiny.|그 제안은 면밀한 검토를 받았어요.
+protocol|Both devices use the same communication protocol.|두 기기는 같은 통신 규약을 사용해요.
+endpoint|The app sends each request to the same endpoint.|앱은 각 요청을 같은 접속 지점으로 보내요.
+payload|The payload contains the order details.|전송 데이터에는 주문 내역이 들어 있어요.
+gateway|The gateway connects the two networks.|게이트웨이는 두 네트워크를 연결하는 관문이에요.
+topology|The diagram shows the network topology.|이 도표는 네트워크의 연결 구조를 보여 줘요.
+proxy|The browser sends requests through a proxy.|브라우저는 대리 서버를 통해 요청을 보내요.
+virtualization|The course introduces server virtualization.|이 강의는 서버 가상화를 소개해요.
+sandbox|We tested the app in a sandbox.|격리된 실행 환경에서 앱을 시험했어요.
+encapsulation|The instructor used a simple example to explain encapsulation.|강사는 간단한 예로 캡슐화를 설명했어요.
+partition|The disk has a separate partition for backups.|디스크에 백업 전용 분할 영역이 있어요.
+confidentiality|Staff must protect the confidentiality of client records.|직원은 고객 기록의 기밀성을 지켜야 해요.
+usability|We tested the usability of the new menu.|새 메뉴의 사용 편의성을 시험했어요.
+portability|The team values the portability of the code.|팀에서는 코드의 이식성을 중요하게 여겨요.|같은 코드를 다른 환경에 옮겨서 쓰기 쉬운 정도예요.
+extensibility modularity|Modularity improves the extensibility of the system.|모듈성은 시스템의 확장 가능성을 높여 줘요.
+flexibility|The new schedule gives us more flexibility.|새 일정 덕분에 더 유연하게 움직일 수 있어요.
+overlap|There is some overlap between the courses.|두 강의에 겹치는 부분이 좀 있어요.
+trade-off|There is a trade-off between speed and accuracy.|속도와 정확성 사이에는 상충 관계가 있어요.
+bottleneck|The printer became a bottleneck.|프린터 때문에 전체 작업이 지연됐어요.|작업의 흐름을 늦추는 병목 지점을 가리켜요.
+compression decompression|Compression took longer than decompression.|압축하는 데 압축을 푸는 것보다 오래 걸렸어요.
+encoding decoding|The software supports both video encoding and decoding.|이 소프트웨어는 동영상 인코딩과 디코딩을 모두 지원해요.
+compilation|Compilation took less than a minute.|컴파일에 1분도 걸리지 않았어요.
+aggregation|Data aggregation takes place every night.|매일 밤 데이터를 집계해요.
+diagnostics|The technician ran diagnostics on the printer.|기술자가 프린터 진단 절차를 실행했어요.
+workaround|We found a workaround for the display issue.|화면 표시 문제의 임시 해결책을 찾았어요.
+fallback|We kept paper maps as a fallback.|혹시 몰라 대체 수단으로 종이 지도를 챙겨 뒀어요.
+vulnerability|The report highlights the region's vulnerability to floods.|보고서는 그 지역이 홍수에 취약하다는 점을 강조해요.
+mitigation|The budget includes funds for flood mitigation.|예산에 홍수 피해 완화 기금이 포함돼 있어요.
+detection|The system uses motion detection to turn on the lights.|이 시스템은 움직임 감지 기능으로 조명을 켜요.
+remediation|The city paid for soil remediation at the site.|시에서 그 부지의 토양 개선 비용을 냈어요.
+audit|The annual audit starts next week.|연례 감사가 다음 주에 시작돼요.
+governance|The report examines data governance.|그 보고서는 데이터 관리 체계를 살펴봐요.
+aggregate|We aggregate the results by region.|결과를 지역별로 모아요.
+align|Align the text with the left margin.|글을 왼쪽 여백에 맞춰 정렬하세요.
+annotate|Students annotate the text as they read.|학생들은 글을 읽으면서 주석을 달아요.
+approximate|We can approximate the total cost using last year's figures.|작년 수치로 총비용의 근사치를 구할 수 있어요.
+attain|How did you attain that level of accuracy?|어떻게 그 정도의 정확도를 달성했나요?
+augment|She took a second job to augment her income.|그녀는 수입을 늘리려고 부업을 시작했어요.
+concatenate|This function can concatenate two strings.|이 함수로 문자열 두 개를 이어 붙일 수 있어요.
+constrain|Budget limits constrain our choices.|예산 한도가 우리의 선택을 제한해요.
+designate|We need to designate a team leader.|팀장을 지정해야 해요.
+disclose|The company declined to disclose the price.|회사에서는 가격 공개를 거절했어요.
+enforce|Who will enforce the new rules?|누가 새 규칙을 집행할 건가요?
+enumerate:enumerates|The report enumerates the main risks.|보고서는 주요 위험 요소를 열거해요.
+fine-tune|Use the slider to fine-tune the volume.|슬라이더로 음량을 미세 조정하세요.
+generalize|We cannot generalize from one case.|한 가지 사례만으로 일반화할 수 없어요.
+intercept:intercepted|She intercepted the pass and scored.|그녀는 패스를 가로채 득점했어요.
+interoperate|The devices must interoperate with older systems.|기기는 기존 시스템과 연동되어야 해요.
+invalidate|A missing signature may invalidate the agreement.|서명이 빠지면 계약이 무효가 될 수 있어요.
+invoke|Press the button to invoke the function.|버튼을 눌러 함수를 호출하세요.
+mitigate|The city planted trees to mitigate the effects of heat.|시에서는 더위의 영향을 완화하기 위해 나무를 심었어요.
+normalize|We normalize the scores before comparing them.|점수를 비교하기 전에 정규화해요.
+orchestrate|One manager will orchestrate the entire move.|관리자 한 명이 이전 작업 전체를 조율할 거예요.
+parameterize|We can parameterize the curve using time.|시간을 매개변수로 써서 곡선을 나타낼 수 있어요.
+parse|The program failed to parse the expression.|프로그램이 수식의 구문을 분석하지 못했어요.
+reconfigure|I had to reconfigure the printer.|프린터를 다시 설정해야 했어요.
+refactor|We decided to refactor the code before adding features.|기능을 추가하기 전에 코드 구조를 개선하기로 했어요.
+reinitialize|We need to reinitialize the display.|화면을 다시 초기화해야 해요.
+repurpose|We could repurpose the old factory as a library.|옛 공장의 용도를 바꿔 도서관으로 쓸 수 있어요.
+reroute|The city had to reroute traffic around the bridge.|시에서는 차량이 다리를 우회하도록 경로를 바꿔야 했어요.
+serialize|We serialize the data before saving it.|저장하기 전에 데이터를 직렬화해요.
+stabilize|The new policy aims to stabilize prices.|새 정책은 물가 안정을 목표로 해요.
+subdivide|You can subdivide each category into smaller groups.|각 범주를 더 작은 집단으로 세분할 수 있어요.
+truncate|The app may truncate long titles.|앱에서 긴 제목의 뒷부분을 잘라 낼 수 있어요.
+underestimate|Do not underestimate the cost of repairs.|수리 비용을 과소평가하지 마세요.
+utilize|We can utilize the space under the stairs.|계단 아래 공간을 활용할 수 있어요.
+analogous|The process is analogous to sorting mail.|그 과정은 우편물을 분류하는 일과 유사해요.
+auxiliary|The boat has an auxiliary engine.|이 배에는 보조 엔진이 있어요.
+computational|The new method reduces computational costs.|새 방법은 계산 비용을 줄여 줘요.
+concurrent|The service supports a hundred concurrent users.|이 서비스는 사용자 백 명의 동시 접속을 지원해요.
+configurable|The keyboard shortcuts are configurable.|단축키 설정을 바꿀 수 있어요.
+constrained|The team worked with a constrained budget.|팀은 제한된 예산으로 일했어요.
+corresponding|Match each word to the corresponding picture.|각 단어를 그에 맞는 그림과 연결하세요.
+cost-effective|Is this the most cost-effective option?|이게 비용 대비 효과가 가장 좋은 선택인가요?
+data-driven|Our team makes data-driven decisions.|우리 팀은 데이터에 근거해 결정해요.
+decentralized|In a decentralized system, local teams make decisions.|분산된 체계에서는 각 지역 팀이 결정을 내려요.
+dedicated|The lab has a dedicated server.|연구실에 전용 서버가 있어요.
+demographic|The chart shows demographic changes over time.|도표는 시간에 따른 인구 통계상의 변화를 보여 줘요.
+discrete|The project has three discrete stages.|이 프로젝트에는 서로 구분되는 세 단계가 있어요.
+distributed|The company uses a distributed database.|그 회사는 분산 데이터베이스를 써요.
+dual|The room serves a dual purpose.|그 방은 두 가지 용도로 쓰여요.
+exponential|The chart illustrates exponential growth.|도표는 기하급수적인 증가를 보여 줘요.
+finite|We have a finite supply of water.|우리가 쓸 수 있는 물의 양은 한정돼 있어요.
+hierarchical|The organization has a hierarchical structure.|그 조직은 계층 구조를 가지고 있어요.
+hybrid|The school adopted a hybrid model of teaching.|학교는 혼합형 수업 방식을 도입했어요.
+interdependent|The two economies are interdependent.|두 경제는 서로 의존해요.
+interoperable|The two systems are fully interoperable.|두 시스템은 완전히 호환되어 함께 작동할 수 있어요.
+intrinsic|Art has intrinsic value.|예술에는 그 자체로 가치가 있어요.
+iterative|Design is an iterative process.|디자인은 여러 차례 반복하는 과정이에요.
+linear nonlinear|We compared a linear model with a nonlinear model.|선형 모형과 비선형 모형을 비교했어요.
+modular|The modular design makes repairs easier.|모듈식 설계 덕분에 수리가 더 쉬워져요.
+multidimensional|The team analyzed a multidimensional data set.|팀은 다차원 데이터 집합을 분석했어요.
+nominal|Nominal wages rose last year.|지난해 명목 임금이 올랐어요.
+operational|The delay was due to operational issues.|운영상의 문제로 지연됐어요.
+peripheral|I noticed movement in my peripheral vision.|시야 가장자리에서 뭔가 움직이는 게 보였어요.
+persistent|We finally resolved a persistent problem.|계속되던 문제를 마침내 해결했어요.
+precautionary|The closure was a precautionary measure.|이번 폐쇄는 예방을 위한 조치였어요.
+probable|What is the most probable cause?|가장 가능성이 높은 원인이 뭔가요?
+proportional|The fee is proportional to the amount borrowed.|수수료는 빌린 금액에 비례해요.
+randomized|The questions appear in a randomized order.|문제가 무작위로 정해진 순서로 나와요.
+recursive|The example uses a recursive function.|이 예제에서는 재귀 함수를 사용해요.
+selective|She is selective about the projects she accepts.|그녀는 맡을 프로젝트를 신중하게 골라요.
+spatial|The puzzle tests spatial awareness.|이 퍼즐은 공간 지각 능력을 시험해요.
+synchronous|The course includes synchronous online sessions.|이 강의에는 실시간으로 함께하는 온라인 수업이 포함돼요.
+tangible|The policy brought tangible benefits to residents.|그 정책으로 주민들이 실질적인 혜택을 받았어요.
+unprecedented|The event attracted unprecedented interest.|그 행사는 전례 없는 관심을 끌었어요.

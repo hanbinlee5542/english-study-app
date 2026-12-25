@@ -90,7 +90,7 @@ base-residency|거주|0|14knu6q
 base-tolerance|관용|0|rxqbwl
 base-publicly|공개적으로|0|1oxugs6
 base-lease|임대차 계약|0|1cahlqa
-base-setup|준비|0|emnqho
+base-setup|준비|0|97aks
 base-blizzard|눈보라|0|nq1mjp
 base-scorching|찌는 듯이 더운|0|1r5dx3t
 base-mudslide|산사태|0|1c9eb3z

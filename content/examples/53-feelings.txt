@@ -30,7 +30,7 @@ apologize|I called to apologize for missing your show.|네 공연에 못 간 걸
 forgive|Can you forgive me for forgetting your birthday?|네 생일을 잊은 걸 용서해 줄래?
 realize|I didn't realize how late it was until the lights went out.|불이 꺼지고 나서야 시간이 얼마나 늦었는지 깨달았어요.
 ignore|It's hard to ignore a phone that keeps buzzing.|계속 진동하는 휴대폰을 무시하기는 어려워요.
-praise|Try to praise the effort as well as the result.|결과만큼 노력도 칭찬해 보세요.
+praise|Try to praise the effort as well as the result.|결과뿐 아니라 노력도 칭찬해 보세요.
 celebrate|How should we celebrate your first day at work?|네 첫 출근을 어떻게 축하하면 좋을까?|celebrate 뒤에는 기념할 일이나 날을 붙여요.
 congratulate|I wanted to congratulate you on your new job.|새 직장을 구한 걸 축하해 주고 싶었어.|congratulate 뒤에 사람을 바로 쓰고 축하할 일 앞에 on을 붙여요.|congratulate someone on something 누구의 어떤 일을 축하하다
 deserve|You've been cooking all day. You deserve a break.|하루 종일 요리했잖아. 좀 쉬어도 돼.|그동안 한 일을 생각하면 무언가를 누릴 자격이 충분하다는 말이에요.
@@ -91,7 +91,7 @@ unpleasant|There's an unpleasant smell coming from the sink.|싱크대에서 불
 peaceful|The lake is so peaceful just before sunrise.|해 뜨기 직전의 호수는 참 평화로워요.
 hopeful|We're still hopeful that the weather will clear up.|우리는 아직 날이 갤 거라는 희망을 갖고 있어요.
 victim:victims|The neighbors collected clothes for the victims of the flood.|이웃들이 홍수 피해자들을 위해 옷을 모았어요.
-self-assured|She sounded self-assured during her first interview.|첫 면접인데도 목소리에서 자신감이 느껴졌어요.
+self-assured|She sounded self-assured during her first interview.|첫 면접에서 그녀의 목소리에는 자신감이 묻어났어요.
 cowardly|Leaving you to face the problem alone was cowardly of me.|문제를 혼자 감당하게 두다니 제가 비겁했어요.
 courteous|The staff were courteous even during the lunch rush.|점심에 손님이 몰릴 때도 직원들은 손님을 정중하게 대했어요.
 stingy|He's generous with his time but stingy with his money.|그는 시간은 아낌없이 내 주지만 돈 쓰는 데는 인색해요.
@@ -101,7 +101,7 @@ irresponsible|It was irresponsible of us to leave the gate open.|우리가 대�
 indifferent|He seemed indifferent to the result of the vote.|그는 투표 결과에 별 관심이 없어 보였어요.
 diligent|Our most diligent student keeps a daily reading log.|우리 반에서 가장 성실한 학생은 매일 독서 일지를 써요.
 dependent|Without a bus, I'm dependent on my parents for rides.|버스가 없어서 이동할 때마다 부모님께 차를 태워 달라고 해야 해요.|무엇에 의존하는지는 dependent on 뒤에 말해요.
-ungrateful|I don't mean to sound ungrateful, but the shoes are too small.|고마운 줄 모르는 것처럼 들리면 안 되는데, 신발이 너무 작아요.
+ungrateful|I don't mean to sound ungrateful, but the shoes are too small.|고마운 줄 모른다고 생각하실까 봐 조심스럽지만, 신발이 너무 작아요.
 distressed|The boy looked distressed when he couldn't find his dad.|아빠를 찾지 못한 아이가 몹시 괴로워 보였어요.
 adore|My kids adore their new music teacher.|우리 아이들은 새 음악 선생님을 정말 좋아해요.
 discourage|Don't let one bad grade discourage you.|성적이 한 번 안 좋게 나왔다고 기죽지 마.

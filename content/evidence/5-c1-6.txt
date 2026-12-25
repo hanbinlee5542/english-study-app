@@ -1,0 +1,220 @@
+base-inevitable|불가피한|NFeeMe52O_zQUeQo
+base-address|다루다|YWR--SivNfiszajP
+base-perishable|상하기 쉬운|DZ-FqTGluiTxmWbz
+base-palatable|입맛에 맞는|X4e-sKzNj5j8dLQh
+base-delectable|아주 맛있는|xehm6cHUTXfubcUU
+base-incentive|유인책|_7fubPx5017X8CX0
+base-incentive|장려책|fj8ec0hFaOmIlsRk
+base-appraisal|감정|6KC89z-EvovWfuIT
+base-exclusive|독점적인|fGqpgEq288XtdinI
+base-refundable|환불 가능한|7FSpIrJNy9YlRewW
+base-terminal|말기의|IOwaNPHsYMLypCp4
+base-turbulence|난기류|CjKOhqvucoBFT-Lb
+base-altitude|고도|34_W1xv0vHL4ChFm
+base-latitude|위도|6QjQmE3MQk7u_5NQ
+base-longitude|경도|BLccxA6LkELP9zqR
+base-expatriate|국외 거주자|fSfrH2jrPHsEA4UM
+base-embassy|대사관|p6Gp0g4jeMyZgKcy
+base-peninsula|반도|C7AvorLg71ZAbVY5
+base-infrastructure|기반 시설|YJHwkgvJ_L9pd5HB
+base-illustrate|예시하다|ekIY5GK7I46hieuf
+base-article|조항|N45lftILb3ve4MeD
+base-accent|강조하다|Za-j1YCaKIWo3QoK
+base-intelligence|정보|MdRYYcTN3FxE4nKl
+base-estimate|견적|192RMI2MLGYx_gEM
+base-methodology|방법론|VQ9mOpIo_Q5tp53z
+base-coherence|일관성|YgITH7KFHn5qhVnO
+base-consensus|합의|RcsdKez3HRAxzBzf
+base-distinction|구별|LV3Grscvkm32lsHt
+base-constraint|제약|cCpld3L0ELuQsOYz
+base-constraint|제약 조건|nNsGtqZrZpIZs1aZ
+base-validity|타당성|6wzOHKHjIDnkLq08
+base-reliability|신뢰성|YsQaWEn6TPRCWkmE
+base-expertise|전문 지식|DpReWQE0Ho6ciqN7
+base-proficiency|숙련도|oji4J134TJBpmWLu
+base-plagiarism|표절|jIXS7h6jetd-Geuc
+base-syllabus|강의 계획서|rDV3wo_JX-1HhGgh
+base-undergraduate|학부생|YjX_mGwLsR7NXfU5
+base-postgraduate|대학원생|rQWmaQc2ImgVVE9c
+base-enquiry|문의|isGvn_hkJ-x2PHTu
+base-infer|추론하다|bXvpoPG2q46vVa8m
+base-deduce|추론하다|cwxi9cyOr6fQmuYd
+base-derive|얻다|flbCEzegCUUSTFlL
+base-elaborate|상세히 설명하다|M3HtgpwyDEu9wYoa
+base-formulate|정립하다|QqJF1D9_XrRSehqc
+base-contradict|모순되다|mYUtTeGG29kbCK92
+base-acknowledge|인정하다|x5p7BKALZSwno8Zt
+base-facilitate|촉진하다|NhxoJaLna221ZWz0
+base-exceed|초과하다|wj7cZ_5H3gm5YUeX
+base-critique|비평하다|YmjgZPnMs_nk-My9
+base-coherent|일관성 있는|St96QLt7HLK_YrAO
+base-inherent|내재된|MrgZUDCJSwrhfdjG
+base-systematic|체계적인|yZVqsaIjSeibHTDD
+base-preliminary|예비의|h_Jhh0zXvIJHb-lQ
+base-conclusive|결정적인|dbgZw2n0ZexuwitJ
+base-efficient|능률적인|7q3SnjXqJXIsb11N
+base-negotiation|교섭|4nRccrnm0M4EK_Lo
+base-deposit|퇴적물|jjbc7d6T2HUbF1Og
+base-conduct|전도하다|oL-EZ3tN9fGOTbUI
+base-stakeholder|이해관계자|WHWtfYUT2IroUOH0
+base-subsidiary|자회사|hH992aZwMOboQCSu
+base-merger|합병|-O-vySLSn57Yal-E
+base-competitor|경쟁자|8jME__qrwbmakNFY
+base-prospect|전망|8ynAWB6euLt88xJQ
+base-profitability|수익성|Rswh3Hq9pzNdObg1
+base-equity|자기자본|B6TEZgY6FfMTGUGT
+base-equity|형평성|GeBpQLJpgXomPxG0
+base-restriction|제한|Lb3aPjgC7x7faBKB
+base-authorization|승인|OGSCs72ghS4qt1-k
+base-workforce|노동력|8OhpjrsnUdlzXE-K
+base-payroll|급여 명부|9eF-DWZa7hOXukUx
+base-payroll|급여 관리|fH7tv91JtxX8ixSG
+base-payroll|급여 총액|0MfmWXHd8SzesI9i
+base-hierarchy|계층 구조|GyTZUxYa53QS2WYP
+base-coordination|조정|IqsqTrLfgjdZ7HX2
+base-logistics|물류|_eJHD4PFENXtL7-O
+base-procurement|조달|u1jlSBXFacyMUVyz
+base-consistency|일관성|hWteMtqJTdZzY5YI
+base-feasibility|실현 가능성|FWFq4rSBM7c5Iqcf
+base-delegate|위임하다|Nkl-rzCzOW-lgvt9
+base-undertake|맡다|UeKxaN3oxRtvsEK5
+base-notify|통지하다|ZDSZiBi7ETYOG9-z
+base-consolidate|통합하다|96RrVIYrJyZG7m5S
+base-maximize|극대화하다|ODXH_EnjQ1cetR8G
+base-minimize|최소화하다|BM4UwqQoZJC8flee
+base-oversee|감독하다|GQ3DK493gsLlH0KB
+base-streamline|간소화하다|d495hBGn3HevZwJi
+base-compromise|타협하다|CSyVjL5nn_Y57_Vg
+base-mandatory|의무적인|dvJE48t5LzLdtXZo
+base-feasible|실현 가능한|m17_ZWSOeRkmNF8m
+base-pending|미결의|nLT-LZJTzt3r6PyE
+base-eligible|자격이 있는|FR5WhSf4hSpCY8dh
+base-prototype|시제품|qESQ-pR5QXyXinxQ
+base-integration|통합|IW7Yee9DSebk2xTD
+base-repository|저장소|jgrIYtPG_DJbyELy
+base-dependency|의존성|pMpWZtWIFT0IFl71
+base-latency|지연 시간|WuHeYpU-9vrhDDgy
+base-authentication|인증|wsi-3DY89GLQNXhO
+base-encryption|암호화|h-f-0ULtCnAafa9s
+base-deploy|배포하다|gVk6AOvOJC2doSkN
+base-simulate|모의실험하다|s_tVAtVXJV4uCYSX
+base-intuitive|직관적인|KOfSVSBmfFmArUGj
+base-hearing|심리|2owpX2_-6bmkivrN
+base-pelvis|골반|9x78Cgm-aPVugBgh
+base-ligament|인대|Bj8PC0XP_DbEP0Ak
+base-tendon|힘줄|LGcdO9dZYteCgCmR
+base-genetics|유전학|sAiUXlTpTi2_8qDb
+base-antibody|항체|4frIoZgB3nN2_BY4
+base-immunity|면역|oX8TKg-a2jFHqqmO
+base-insomnia|불면증|RNWI5pVnTcXKTDP8
+base-stroke|뇌졸중|5cOJDjBKEeqMv7YC
+base-dementia|치매|8fi6Q_9dshnecLy5
+base-arthritis|관절염|xn7f1qFsb1A6-5-n
+base-vaccination|예방 접종|G5jktLd3LEzPzPVC
+base-screening|검진|VNd2RUUpCvQdJo9L
+base-outbreak|발병|pph0KSb9eXvB9SX3
+base-vitality|활력|PV5-0G1rhDIT5qDD
+base-caregiver|간병인|gioJqt4ldV--hoSn
+base-midwife|조산사|KU7sDf9ZMjSLaLyH
+base-alleviate|완화하다|OBGK93I4rSr2he86
+base-cardiovascular|심혈관의|fKnirBhfBOPeZZhW
+base-respiratory|호흡기의|yD03-zkhKk-fq3Y_
+base-neurological|신경계의|qZ6p80_mjYWUyG7J
+base-surgical|수술의|Rq1wlowKlP8KpTZy
+base-dental|치과의|pn9DfE5PppQlsEMU
+base-intensive|집중적인|99HYg_uMWwW9q4q5
+base-scrutiny|면밀한 조사|VzloylpSyUIS2ibJ
+base-row|말다툼|1X9sHlIWhahoCLev
+base-artifact|유물|0lI6nsPMjtsssz43
+base-protocol|통신 규약|IPZnB2Tw1n4oScXX
+base-endpoint|접속 지점|YeZRssi8DrbvMYze
+base-gateway|관문|h96R0tYZDTANpBsD
+base-proxy|대리 서버|VfLLf0IUcoygWe7M
+base-extensibility|확장 가능성|36B0mL8KPfg0CnFi
+base-modularity|모듈성|RJcVx3ggLOF8359_
+base-overlap|중복|ekrsDuvVtTa53TG1
+base-trade-off|상충 관계|odPn1r8MXG1VgHkW
+base-compression|압축|ZXvjnnG2BExuKKFY
+base-decompression|압축 풀기|irDqI15GOPhsieQ4
+base-compilation|컴파일|_qoKlkZWmf15asN0
+base-diagnostics|진단 절차|iuvc-cctZKj8Xa7V
+base-fallback|대체 수단|tOK47PQ9aA0nxyAo
+base-vulnerability|취약성|w4gJsmOJPnHNKmsg
+base-remediation|개선|mJilC7j-dfQqFpRC
+base-audit|감사|ZVTqCbmvGXf_9g7H
+base-aggregate|모으다|ePcD9TOUQiy0VYVZ
+base-align|정렬하다|A5TxyEUFQ8cFeydB
+base-attain|달성하다|pdj2ApJbKc9lOS5D
+base-constrain|제한하다|KWYk4afROuzA2WY-
+base-disclose|공개하다|YzVUr0N5bmbh6OwR
+base-enforce|적용을 강제하다|teelTFM47Ic1vuvO
+base-enumerate|열거하다|ITZ86i3ZB1EW-KNe
+base-intercept|가로채다|rZ06UEIqdzE8Eg67
+base-invoke|호출하다|VmGoJoErMVK9uBtK
+base-mitigate|완화하다|wXuasxEaVVz1uHr8
+base-orchestrate|조율하다|L9vfwCdLbXzEGibU
+base-reinitialize|다시 초기화하다|tVVjGpRMPedrjHE9
+base-reroute|경로를 바꾸다|pSLK9uAjRiiYVl1m
+base-stabilize|안정시키다|cAlau9ERqkdmQ9N5
+base-subdivide|세분하다|e2P2q7VaFyPSLN0R
+base-computational|계산의|X8gDs7mgHttX10EA
+base-concurrent|동시에 일어나는|R_fFMri7riJJl2Ij
+base-constrained|제한된|UZUYOTO3ZT190kYa
+base-distributed|분산된|QyA0qmo-rhONr-EO
+base-exponential|기하급수적인|Qt04VOQdEQ2OvMoZ
+base-hierarchical|계층적인|349owMi5PJwzEkm8
+base-hybrid|혼합형의|4o6_3osTbLo53-jt
+base-nominal|명목상의|YD1lsPyzjSbiaadD
+base-precautionary|예방을 위한|-Urj894mIKy4uyE6
+base-probable|가능성이 높은|Qh7w8Usy-XZRjltZ
+base-selective|선택적인|jlY_HrEFMONvZaX5
+base-spatial|공간의|yGwYbwfexENRa4g-
+base-synchronous|동기식의|0eKmKYsqMCOef2w2
+base-sanction|승인하다|_jeR7yUppTK7ZYkz
+base-ambivalence|양가감정|cR-GoXnt5TPtOY41
+base-apprehension|불안감|xOEZ4uUqgO0AaiZe
+base-anticipation|기대감|K3RcaADsBnbXudSC
+base-humiliation|굴욕|osnlTU5u7Ze8rGir
+base-devotion|헌신|w_XrRz36H-IfUQf6
+base-obsession|집착|MVYHQk0jXrBS4wOt
+base-adoration|흠모|_qpKHdtzOlhVe0Nd
+base-aversion|혐오감|qg0I9MLowFfZ1k51
+base-solitude|고독|_7OkBOqkYd9b7SXx
+base-alienation|소외감|twRsA3eg0m3z85xI
+base-nostalgia|향수|DehQno26tKhDDVKO
+base-sentiment|정서|2tZYfELAV_0B-YUe
+base-melancholy|우울감|UfyAlLOQM7fFp5-q
+base-dissatisfaction|불만|y3watCZ2ryIwJHSC
+base-skepticism|회의적인 태도|30LMoSmOFnjYiPCp
+base-desperation|절박함|Q8fCYZC0NkQodpdZ
+base-disapproval|못마땅함|I34Aq4hi8lPx0UbC
+base-affinity|친밀감|tPspXK_8iUd9x-28
+base-apathy|무관심|-v2ZCfTk_Jf_CuOo
+base-dread|두려움|CHdCrXQWZTlT5rto
+base-uneasiness|불안감|uMWwU2gSxeyjUZMx
+base-belonging|소속감|fGSVpDkfb_DYUPQT
+base-yearning|갈망|HCTLJczS0sjYVWfv
+base-ambivalent|상반된 감정을 가진|JASiwBpQJLHDnDwQ
+base-irritable|짜증을 잘 내는|Sr9ip4I8qgi15Vlq
+base-defensive|방어적인|R9_hcAxsYknfad3a
+base-defiant|반항적인|2fKsoEBtc-a9EAIy
+base-dismissive|대수롭지 않게 여기는|rmInYMq6pjeANi5K
+base-haunted|불안한 기억에 시달리는|qNUeaB6VdT8Pz99J
+base-overjoyed|매우 기쁜|1kAyGm98O8xnYfsb
+base-humiliated|굴욕감을 느끼는|K0hHhB5rT0F30jGu
+base-endearing|사랑스러운|m41ej9ubs4fSTqOD
+base-intimidating|주눅 들게 하는|Yem5D9fDVmFBxl71
+base-self-conscious|남의 시선을 의식하는|skx1dpDWhh_bZ4h8
+base-self-critical|자기 비판적인|n6B0eYR4iQtmMhLJ
+base-indecisive|결정을 잘 못하는|ZyZm5gyZlnKt_xbo
+base-frank|솔직한|vwnTcszZchD8-mbg
+base-exhilarating|신나는|Q1HUQ0oHDbON-WUl
+base-humiliate|창피를 주다|w2-xz1xdZkrzxxiA
+base-resent|분개하다|OtXX37OjyLtz69Gu
+base-suppress|억누르다|OFXQViY5AznYmU_g
+base-contemplate|곰곰이 생각하다|LuIOgwvbjem5J0VN
+base-reconsider|재고하다|I8XDUFbd5biN8oyQ
+base-cherish|소중히 여기다|YRhE7lQDeuuBrzRT
+base-misinterpret|잘못 해석하다|gcaGu_f4DEeP30Pr
+base-mislead|오해하게 하다|rKzQE0TlBDhyNrh8
+base-manipulate|조종하다|tBqD3nJPsaJpWu7-

@@ -94,6 +94,36 @@ test('V05, V06 — abort microphone on pause and keep transferred hints out of i
   return {saved:p.attempts[p.sessions[id]?.submitted??''],count:Object.keys(p.attempts).length}
  }).toMatchObject({saved:{type:'write',rating:2,hint:true},count:1})
 })
+test('P07 T01 — mobile flow counts the first listen but excludes startup and a failed autoplay',async({page})=>{
+ const q=question(word,'dictate',[word])
+ const s=begin('듣기 시간',[q])
+ await page.addInitScript(()=>{
+  if(location.search!=='?fixture=1')return
+  let clock=performance.now(),requests=0
+  Object.defineProperty(performance,'now',{configurable:true,value:()=>clock})
+  Object.defineProperty(window,'SpeechSynthesisUtterance',{value:class {}})
+  Object.defineProperty(window,'speechSynthesis',{value:{
+   getVoices:()=>[{localService:true,lang:'en-US',voiceURI:'en'}],
+   cancel(){},addEventListener(){},removeEventListener(){},
+   speak(u:{onerror:(e:{error:string})=>void,onstart:()=>void,onend:()=>void}){
+    if(!requests++){clock+=1000;u.onerror({error:'not-allowed'});return}
+    clock+=1800
+    u.onstart()
+    clock+=750
+    u.onend()
+   }
+  }})
+ })
+ await restoreGuest(page,setSession(initialProfile(),s),s.id)
+ await expect(page.getByText(/음성을 재생하지 못했어요/)).toBeVisible()
+ await button(page,'다시 듣기').click()
+ await page.getByLabel('내 답').fill(word.en)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect.poll(async()=>Object.values((await guest(page)).attempts).map(a=>a.duration)).toEqual([.75])
+ const profile=await guest(page)
+ expect(Object.values(profile.seconds).reduce((n,value)=>n+value,0)).toBeCloseTo(.75)
+})
 test('P07 — preserve the retry path when the browser reports an audio failure',async({page})=>{
  const id=await seed(page,'dictate')
  await page.evaluate(()=>{
@@ -237,9 +267,19 @@ test('R02 — suggest Easy, recalculate without a third attempt and preserve the
  await expect(page.locator('.score')).toHaveText('100%')
  await page.goto('/#words')
  await page.locator('.entry-main').click()
+ // R02 specifically measures a second response under four seconds. Model
+ // 1.2 seconds of solving without counting the test driver's scheduling delay.
+ const started=await page.evaluate(()=>{
+  const start=performance.now()
+  Object.defineProperty(performance,'now',{configurable:true,value:()=>start})
+  return start
+ })
  await button(page,'집중 학습').click()
+ await expect(page.getByLabel('내 답')).toBeVisible()
+ await page.evaluate(at=>{Object.defineProperty(performance,'now',{configurable:true,value:()=>at})},started+1200)
  await answer(page,'spelling',true)
  await expect(button(page,'보통')).toHaveAttribute('aria-pressed','true')
+ await page.evaluate(()=>Reflect.deleteProperty(performance,'now'))
  await expect(note).toContainText('‘쉬움’을 추천해요')
  await page.setViewportSize({width:320,height:660})
  await note.scrollIntoViewIfNeeded()
@@ -247,6 +287,7 @@ test('R02 — suggest Easy, recalculate without a third attempt and preserve the
  const before=await guest(page)
  const records=Object.values(before.attempts).sort((a,b)=>a.time-b.time)
  expect(records.map(a=>a.rating)).toEqual([3,3])
+ expect(records[1].duration).toBe(1.2)
  await button(page,'쉬움').click()
  await expect(note).not.toContainText('추천해요')
  await expect(button(page,'쉬움')).toHaveAttribute('aria-pressed','true')
@@ -472,7 +513,6 @@ for(const grade of [0,1,2,3])for(const level of [3,4])test('P11 — choose ten d
  await page.setViewportSize({width:320,height:670})
  await page.goto('/#learn')
  await page.getByRole('button',{name:new RegExp('^Lv. '+level+' ')}).click()
- if(grade>0)await button(page,'검토 중 포함').click()
  await page.getByLabel('어휘 수준').selectOption(String(grade))
  await button(page,'그림 묘사').click()
  for(const task of ['객관식','빈칸 채우기','단어 배열','직접 영작'])await button(page,task).click()

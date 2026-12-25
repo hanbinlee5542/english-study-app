@@ -1,0 +1,190 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@4
+base-internally|내부에서|0|1510rwm
+base-externally|외부에서|0|qx5xxc
+base-permanently|영구적으로|0|xl8srn
+base-temporarily|일시적으로|0|1ej7igl
+base-grant|허가하다|0|cess0g
+base-senate|상원|0|fw8fuo
+base-congressman|하원 의원|0|350a0g
+base-legislature|입법부|0|1pg3mb6
+base-legislator|입법자|0|1b0gqsg
+base-nomination|지명|0|1t5fc2m
+base-constituency|선거구|0|1vuqwam
+base-assembly|의회|0|1eddaay
+base-sovereignty|주권|0|m9e97k
+base-revolution|혁명|0|u0lnd7
+base-intervention|개입|0|1qfgtz8
+base-wellness|건강|0|3lhvax
+base-delight|기쁨|0|1kywadn
+base-hatred|증오|0|1g60l1y
+base-aggression|공격성|0|1kqjqki
+base-hostility|적대감|0|17t2j80
+base-willingness|기꺼이 하려는 마음|0|2kd5j9
+base-calmness|침착함|0|sje9yp
+base-fondness|애정|0|7o01lg
+base-upsetting|속상하게 하는|0|1jxza66
+base-envious|부러워하는|0|11e568h
+base-heartbroken|가슴이 찢어질 듯한|0|z6he6b
+base-unsettle|불안하게 하다|0|y46e7d
+base-grieve|슬퍼하다|0|1t9ymr0
+base-visibly|눈에 띄게|0|1q7mbkk
+base-extremely|극도로|0|rh8zy1
+base-desperately|절박하게|0|1058gl5
+base-roughly|대략|0|abrf89
+base-uncomfortably|불편하게|0|17ksukk
+base-bitterly|몹시|0|1ec0zl5
+base-intense|강렬한|0|10rgyxk
+base-representation|대표성|0|1owo5da
+base-taxation|과세|0|1v69r5e
+base-chairperson|의장|0|17gjqd
+base-enforcement|집행|0|1lnvalh
+base-regulator|규제 기관|0|1ejuu0m
+base-dialogue|대화|0|1205kiy
+base-participation|참여|0|1eumes8
+base-boardroom|이사회 회의실|0|lq1bfc
+base-deputy|부대표|0|1wt11l1
+base-lawsuit|소송|0|1gws149
+base-bail|보석금|0|10om3s9
+base-assault|폭행|0|t6c5y9
+base-detective|형사|0|1kdk24a
+base-burglary|주거 침입 절도|0|116vday
+base-smuggle|밀수하다|0|quoqts
+base-federal|연방의|0|bmw1th
+base-nationwide|전국적인|0|1opup05
+base-proposed|제안된|0|jrfdig
+base-punishable|처벌할 수 있는|0|1oq2wvp
+base-complicated|복잡한|0|yl2spd
+base-campaigner|운동가|0|iqa0z
+base-exclusion|배제|0|inv2pd
+base-republican|공화주의자|0|88eh7b
+base-labor|노동|0|1lit865
+base-nominate|지명하다|0|ys0qmc
+base-commemorate|기념하다|0|g0llk7
+base-structural|구조적인|0|1qaoe1s
+base-collective|집단의|0|7ws0l5
+base-universal|보편적인|0|1wsw7tf
+base-indigenous|토착의|0|f7o19i
+base-commonwealth|연방|0|fggfre
+base-overcrowding|과밀|0|c6hnlb
+base-certify|증명하다|0|jl4c1i
+base-margin|차이|0|j4xumg
+base-ruling|판결|0|mwzxrs
+base-substantially|상당히|0|1tkn67f
+base-officially|공식적으로|0|464gqq
+base-acceptance|수용|0|1hcf8i3
+base-resistance|저항|0|1o8uvka
+base-settler|정착민|0|17dkbgb
+base-surveyor|측량사|0|47c9pd
+base-superintendent|관리 책임자|0|1abli25
+base-craftsman|숙련공|0|mn29ko
+base-choreographer|안무가|0|31fwav
+base-biographer|전기 작가|0|iv2xft
+base-archivist|기록 관리사|0|yajjof
+base-vocation|천직|0|yniqdx
+base-referral|추천|0|63gwoq
+base-supervision|감독|0|1wwd64z
+base-certification|자격 인증|0|15rfkum
+base-machinery|기계류|0|lvb56a
+base-gain|이득|0|a1houf
+base-commerce|상업|0|4kc97
+base-minimum|최솟값|0|1v98wla
+base-maximum|최댓값|0|y96nlk
+base-rearrange|재배치하다|0|1c305qf
+base-managerial|경영의|0|167ip9o
+base-subsequent|그다음의|0|ky1q5f
+base-interim|임시의|0|c46252
+base-unqualified|자격이 없는|0|gydmbk
+base-ongoing|진행 중인|0|1fc7r3y
+base-adequate|충분한|0|1n2g615
+base-achievable|달성할 수 있는|0|18v4jj5
+base-realistic|현실적인|0|11g763v
+base-crucial|중대한|0|11t1vbv
+base-confidentially|비밀리에|0|6b6ph5
+base-payoff|성과|0|1ezv1y8
+base-overwork|과로|0|o6yl39
+base-networking|인맥 형성|0|k5u9hf
+base-mentoring|멘토링|0|pe40mt
+base-upturn|경기 회복|0|h8bx93
+base-renter|세입자|0|1paasrj
+base-deduct|공제하다|0|kbvawc
+base-secondary|이차적인|0|1n7ex2e
+base-combination|조합|0|1907er7
+base-preschool|유치원|0|13ykazq
+base-measurement|측정|0|1rap1aj
+base-addition|덧셈|0|12mveuv
+base-subtraction|뺄셈|0|qdmu3l
+base-algebra|대수학|0|19jgu4x
+base-calculus|미적분학|0|19cylee
+base-ecology|생태학|0|imy482
+base-humanities|인문학|0|1y47b25
+base-linguist|언어학자|0|2t91k7
+base-categorize|분류하다|0|1nzh5l4
+base-overview|개요|0|1mv7xem
+base-expose|드러내다|0|196tgf8
+base-distort|왜곡하다|0|1wl2aba
+base-misleading|오해를 불러일으키는|0|1kcrcj2
+base-irrelevant|관련 없는|0|1a3giyf
+base-dense|빽빽한|0|nb5k6n
+base-limitation|한계|0|3n7vqu
+base-frostbite|동상|0|4ra9rw
+base-slush|질척이는 눈|0|145u96z
+base-evaporation|증발|0|h0u716
+base-wintry|겨울 같은|0|adiy9m
+base-volcanic|화산의|0|1kdkd33
+base-evaporate|증발하다|0|16simz8
+base-ridge|산등성이|0|28gq3h
+base-wetland|습지|0|6ul4qb
+base-marsh|습지|0|1wa2f5f
+base-reservoir|저수지|0|1q0xmho
+base-timber|목재|0|1np47i3
+base-panoramic|탁 트인|0|1xe7951
+base-dandelion|민들레|0|o4izag
+base-sprout|새싹|0|1oitu88
+base-lumber|제재목|0|1fbw97r
+base-plantation|대규모 농장|0|268sdk
+base-plow|쟁기|0|1emgnh5
+base-plow|밭을 갈다|0|17f23x4
+base-hornet|장수말벌류|0|4laoxh
+base-moth|나방|0|g7ups3
+base-agricultural|농업의|0|ok3hql
+base-enclosure|울타리를 친 구역|0|1w5b4t5
+base-prey|먹잇감|0|gi7vcb
+base-camouflage|위장|0|dq3lme
+base-ram|숫양|0|ab2uaz
+base-stallion|종마|0|7fnae9
+base-lynx|스라소니|0|1jxvh0m
+base-gazelle|가젤|0|1xfj5a8
+base-jaguar|재규어|0|1rcj5vd
+base-cougar|퓨마|0|1judod4
+base-hibernate|겨울잠을 자다|0|1rsyffp
+base-endanger|위험에 빠뜨리다|0|199brjz
+base-kernel|알맹이|0|1q1peey
+base-whip|채찍|0|5e78ep
+base-unit|부서|0|1mb6tyj
+base-hamper|방해하다|0|v09fk1
+base-infestation|해충이 들끓음|0|ijulzb
+base-caulk|틈새 충전재|0|1gqmyml
+base-parquet|조각 나무 바닥재|0|840dbx
+base-roofer|지붕 수리공|0|1v6hwb4
+base-strip|벗겨 내다|0|87jo0
+base-pivot|회전축|0|4mva3x
+base-velocity|속도|0|9mrnt7
+base-wavelength|파장|0|1721bws
+base-fireproof|내화성의|0|jsb5qd
+base-debris|잔해|0|1glkr84
+base-reflection|성찰|0|odpiby
+base-relay|전달하다|0|1yjfods
+base-improvisation|즉흥 연주|0|1coiuih
+base-adaptation|적응|0|1n1ngh0
+base-castaway|조난자|0|a27wpp
+base-dub|별명을 붙이다|0|unbgmk
+base-medley|혼영|0|1azgric
+base-tardiness|지각|0|hhes0z
+base-transcript|성적 증명서|0|ku1wuq
+base-ordinal|순서를 나타내는|0|1oxjuu8
+base-ellipsis|줄임표|0|1lpi6f6
+base-metaphor|은유|0|hmtb91
+base-thesaurus|유의어 사전|0|1dm17sf
+base-narrative|이야기|0|wvfuk0
+base-baste|육즙을 끼얹다|0|ogtonv

@@ -1,0 +1,123 @@
+contender|She is a strong contender for the title.|그녀는 유력한 우승 후보예요.
+rejection|The rejection of our proposal was disappointing.|우리 제안이 거절돼서 실망스러웠어요.
+residence|Please provide proof of residence.|거주지 증명서를 제출해 주세요.
+misunderstanding|We cleared up the misunderstanding.|우리는 오해를 풀었어요.
+sentencing|The judge postponed sentencing until Monday.|판사는 형을 선고하는 일을 월요일까지 미뤘어요.|유죄 판결을 받은 사람에게 어떤 형벌을 내릴지 정하는 절차예요.
+severance|The company offered six months of severance pay.|회사는 6개월치 급여를 퇴직 보상금으로 제안했어요.
+termination clause|The contract includes an early termination clause.|계약서에는 조기 해지 조항이 있어요.
+addendum|We signed an addendum to the contract.|우리는 계약서에 추가된 문서에 서명했어요.
+alignment|The project requires close alignment between teams.|이 프로젝트에는 팀 간의 긴밀한 조율이 필요해요.
+takeover|The board rejected the takeover offer.|이사회는 기업 인수 제안을 거부했어요.
+buyout|The partners agreed to a buyout of my shares.|동업자들은 제 지분을 매수하는 데 동의했어요.
+momentum|The campaign gained momentum.|캠페인이 추진력을 얻었어요.
+venture|They invested in a risky new venture.|그들은 위험 부담이 큰 신규 사업에 투자했어요.
+entrepreneurship|The school encourages entrepreneurship.|학교는 기업가 정신을 장려해요.
+monopoly|The firm has a monopoly on local bus services.|그 회사는 지역 버스 운행을 독점하고 있어요.
+royalty|The author receives a royalty on each copy sold.|저자는 책이 한 권 팔릴 때마다 인세를 받아요.
+repayment|Loan repayment begins in June.|대출금 상환은 6월에 시작돼요.
+prepayment|The hotel requires a prepayment of fifty dollars.|그 호텔은 선납금 50달러를 요구해요.
+liquidity|The company sold assets to improve liquidity.|회사는 유동성을 높이기 위해 자산을 매각했어요.
+bond|The bond matures next year.|그 채권은 내년에 만기가 돼요.
+collateral|They used the building as collateral.|그들은 건물을 담보로 제공했어요.
+brokerage|She works in real estate brokerage.|그녀는 부동산 중개업에 종사해요.
+deflation|The economy experienced a period of deflation.|한동안 경제 전반에 물가 하락이 나타났어요.
+financing|We secured financing for the project.|우리는 사업 자금을 확보했어요.
+volatility|Market volatility worried investors.|시장 변동성에 투자자들이 불안해했어요.
+stagnation|The region faced years of economic stagnation.|그 지역은 여러 해 동안 경제 침체를 겪었어요.
+slowdown|We saw a slowdown in sales growth.|매출 증가세가 둔화되는 걸 봤어요.
+downfall|Poor management led to the company's downfall.|부실 경영이 회사의 몰락을 불러왔어요.
+competency|Communication is a core competency for this role.|이 직무에서 의사소통은 핵심 역량이에요.
+franchisee|Each franchisee runs a local store.|가맹점주는 각자 지역 매장을 운영해요.
+conglomerate|The hotel is owned by a large conglomerate.|그 호텔은 대기업 집단 소유예요.
+synergy|The merger created synergy between the teams.|합병으로 팀 간에 상승 효과가 생겼어요.
+liaison|She acts as a liaison between the two offices.|그녀는 두 사무실 사이의 연락 담당자예요.
+outsourcing|We discussed the outsourcing of customer support.|고객 지원을 외부에 위탁하는 방안을 논의했어요.
+suspension|He received a two-week suspension from work.|그는 2주 정직 처분을 받았어요.
+incompetence|The report blamed management incompetence.|보고서는 경영진의 무능을 탓했어요.
+favoritism|The coach denied showing favoritism.|감독은 특정 선수를 편애한 적이 없다고 했어요.
+morale|The victory boosted team morale.|승리로 팀의 사기가 올랐어요.
+trustee|The trustee manages the fund.|수탁자가 기금을 관리해요.
+historian|The historian studied letters from the war.|역사학자는 전쟁 당시의 편지를 연구했어요.
+downsizing|The company announced another round of downsizing.|회사는 추가 감원을 발표했어요.
+grievance|She filed a grievance about unpaid overtime.|그녀는 초과 근무 수당 미지급 문제로 고충을 제기했어요.
+hazard|The loose cable is a safety hazard.|늘어진 전선은 안전을 위협하는 요소예요.
+practitioner|The workshop is led by an experienced practitioner.|경험 많은 실무자가 워크숍을 진행해요.
+workmanship|The cabinet shows excellent workmanship.|수납장에서 뛰어난 제작 솜씨가 드러나요.
+beneficiary|The charity was the main beneficiary of the donation.|그 자선 단체가 기부금의 주된 수혜자였어요.
+consolidation|The consolidation of the two departments took months.|두 부서를 통합하는 데 몇 달이 걸렸어요.
+aspiration|Her aspiration is to run her own studio.|그녀의 포부는 자기 작업실을 운영하는 거예요.
+outlay|The initial outlay was higher than expected.|초기 지출액이 예상보다 많았어요.
+abundance|The island has an abundance of fresh water.|그 섬에는 민물이 풍부해요.
+treasury|The Treasury released its annual report.|재무부가 연례 보고서를 발표했어요.
+multinational|He works for a large multinational.|그는 대형 다국적 기업에서 일해요.
+accrual|The accountant recorded an accrual for unpaid wages.|회계사는 아직 지급하지 않은 임금의 발생액을 기록했어요.
+reallocate|We decided to reallocate funds to training.|교육에 자금을 재배분하기로 했어요.
+restructure|The firm plans to restructure its operations.|회사는 사업 구조를 개편할 계획이에요.
+sustain|Can we sustain this pace of growth?|이 성장 속도를 유지할 수 있을까요?
+yield|The survey may yield useful insights.|설문 조사에서 유용한 통찰을 얻을 수 있어요.
+fluctuate|Prices fluctuate throughout the year.|가격은 일 년 내내 오르내려요.
+rebound:rebounded|Sales rebounded in March.|3월에 매출이 반등했어요.
+offset|The savings offset the extra cost.|절약한 금액이 추가 비용을 상쇄했어요.
+commence|Work will commence in May.|작업은 5월에 시작될 거예요.
+diversify|We plan to diversify our product range.|제품군을 다각화할 계획이에요.
+foresee|Nobody could foresee the sudden drop in demand.|갑작스러운 수요 감소를 아무도 예견하지 못했어요.
+accrue|Unused vacation days continue to accrue.|사용하지 않은 휴가 일수가 계속 쌓여요.
+refinance|They decided to refinance their mortgage.|그들은 주택 담보 대출을 갈아타기로 했어요.
+accommodate|The hall can accommodate two hundred people.|이 홀은 200명을 수용할 수 있어요.
+exempt:exempts|The rule exempts children from the fee.|이 규정에 따라 어린이는 요금이 면제돼요.
+opt|You can opt for a shorter course.|더 짧은 과정을 선택할 수 있어요.
+diminish:diminished|Public interest gradually diminished.|대중의 관심이 점차 줄었어요.
+prosper:prospered|The town prospered as trade grew.|무역이 늘면서 마을이 번영했어요.
+thrive|Small businesses thrive here.|여기서는 소규모 사업체가 번창해요.
+capitalize|The firm chose to capitalize the development costs.|회사는 개발 비용을 자산으로 처리하기로 했어요.|회계에서 지출액을 비용 대신 자산으로 기록하는 경우에 써요.
+innovate|The challenge forced us to innovate.|그 어려움 때문에 우리는 혁신을 시도해야 했어요.
+exploit|The team learned to exploit its strengths.|팀은 강점을 활용하는 법을 배웠어요.
+understaffed|The kitchen was understaffed that evening.|그날 저녁에는 주방 인력이 부족했어요.
+gross|What is your gross monthly income?|공제 전 월 소득이 얼마인가요?
+unprofitable|The airline closed several unprofitable routes.|항공사가 수익이 나지 않는 노선 몇 개를 폐지했어요.
+lucrative|She signed a lucrative contract.|그녀는 수익성이 높은 계약을 체결했어요.
+viable|We finally found a viable alternative.|마침내 실행 가능한 대안을 찾았어요.
+accountable|Managers are accountable for their decisions.|관리자는 자신이 내린 결정에 책임을 져요.
+provisional|We agreed on a provisional schedule.|잠정 일정에 합의했어요.
+foreseeable|The delay was foreseeable.|지연은 예측할 수 있었어요.
+integral|Feedback is an integral part of learning.|피드백은 학습의 핵심 요소예요.
+contractual|The company met its contractual obligations.|회사는 계약상의 의무를 이행했어요.
+respective|They returned to their respective offices.|그들은 각자 사무실로 돌아갔어요.
+short-term|We need a short-term solution.|단기적인 해결책이 필요해요.
+inconsistent|His answers were inconsistent.|그의 답변에는 일관성이 없었어요.
+sustainable|We need a more sustainable business model.|더 지속 가능한 사업 모델이 필요해요.
+measurable|The team set measurable goals.|팀은 측정 가능한 목표를 정했어요.
+negotiable|Is the salary negotiable?|급여는 협상할 수 있나요?
+existing|The discount applies to existing customers.|기존 고객에게 할인이 적용돼요.
+favorable|We secured favorable terms.|우리는 유리한 조건을 확보했어요.
+unauthorized|Unauthorized entry is prohibited.|허가받지 않은 출입은 금지돼요.
+compliant|Our equipment is compliant with the new standards.|우리 장비는 새 기준을 충족해요.
+unforeseen|The repairs took longer due to unforeseen problems.|예상하지 못한 문제로 수리가 더 오래 걸렸어요.
+prosperous|The port grew into a prosperous city.|항구는 번영하는 도시로 성장했어요.
+rational|We need a rational explanation.|합리적인 설명이 필요해요.
+deliberate|It was a deliberate choice.|의도적인 선택이었어요.
+prudent|Waiting seemed like a prudent decision.|기다리는 게 신중한 결정 같았어요.
+adept|She is adept at solving practical problems.|그녀는 실질적인 문제를 해결하는 데 능숙해요.
+degradation|We noticed a gradual degradation in performance.|성능이 서서히 저하되는 걸 확인했어요.
+adoption|The adoption of the new system was gradual.|새 시스템은 단계적으로 도입됐어요.
+anonymity|The survey protects the anonymity of participants.|그 설문은 참여자의 익명성을 보장해요.
+novelty|The novelty soon wore off.|새롭다는 느낌은 곧 사라졌어요.
+standardization|Standardization made the data easier to compare.|표준화로 데이터를 비교하기가 더 쉬워졌어요.
+intrusion|An alarm signaled an intrusion.|경보음이 울려 침입을 알렸어요.
+vibration|I felt a slight vibration in the floor.|바닥에서 약한 진동을 느꼈어요.
+computing|The simulation requires a lot of computing power.|그 모의실험에는 많은 연산 능력이 필요해요.
+computation|The computation took several seconds.|계산에 몇 초가 걸렸어요.
+variance|We calculated the variance of the scores.|점수의 분산을 계산했어요.
+degrade|Performance may degrade over time.|시간이 지나면 성능이 저하될 수 있어요.
+induce|The motion can induce dizziness.|그 움직임은 어지럼증을 유발할 수 있어요.
+skew|Missing data can skew the results.|누락된 데이터가 결과를 왜곡할 수 있어요.
+obscure:obscured|Thick fog obscured the view.|짙은 안개가 시야를 가렸어요.
+correlate|Do the scores correlate with attendance?|점수와 출석률 사이에 상관관계가 있나요?
+traceable|Each payment is traceable to its source.|각 지급액의 출처를 추적할 수 있어요.
+incidental|The budget includes incidental expenses.|예산에 부수적인 지출이 포함돼 있어요.
+brittle|The old plastic became brittle.|오래된 플라스틱은 잘 부러지게 됐어요.
+meaningful|We had a meaningful conversation.|우리는 의미 있는 대화를 나눴어요.
+unpredictable|The weather here is unpredictable.|이곳 날씨는 예측할 수 없어요.
+inherently|The process is inherently complex.|그 과정은 본질적으로 복잡해요.
+partially|The road is partially blocked.|도로가 부분적으로 막혀 있어요.
+cumulative|We measured the cumulative effect of these changes.|이런 변화가 누적되면서 생긴 효과를 측정했어요.

@@ -47,7 +47,6 @@ const handpicked:Item[]=[
    const en=parts.replaceAll('~','')
    const item={id:itemId(en),en,ko,level:+level,grade:+grade,topic,grammar,tip,literal:kParts.replaceAll('~',' / '),
    chunks:parts.split('~').map((v,i)=>[v.trim(),kParts.split('~')[i]] as [string,string])}
-   registerTranslations(item)
    return item
  })
 ]
@@ -59,7 +58,10 @@ for(const [en,grade,topic,pos,gloss,context,example,exampleKo,tip,related] of pa
  const [ko,...meanings]=gloss.split('/')
  item.senses.push({grade:+grade,topic,topics:[topic],pos,ko,meanings,ipa:item.ipa,context,example,exampleKo,tip,related})
 }
-for(const item of handpicked)if(item.level===1)prepareWord(item)
+for(const item of handpicked){
+ if(item.level===1)prepareWord(item)
+ else if(item.level>=3)registerTranslations(item)
+}
 // Recognize inflections for lookup and hints without accepting a different tense as a correct answer.
 for(const [en,...forms] of parse(featuredForms)){
  const expression=handpicked.find(i=>i.en===en&&i.level===2)

@@ -4,18 +4,27 @@ import {resolve,relative} from 'node:path'
 import {loadEnv} from 'vite'
 import {release as content} from './content-version.mjs'
 import {compile,hash,studyArchive} from './beta-compile.mjs'
+import {checkAssetLimit} from './beta-policy.ts'
+import {voicePacks} from './voice-pack.mjs'
+import {carryOver,manifestId} from './beta-previous.ts'
 
 const read=path=>readFileSync(path)
 const object=path=>JSON.parse(read(path).toString())
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',windowsHide:true}).trim()
 const preview=process.argv.includes('--rehearse')
 const scope=process.argv.includes('--all')?'all':'intro'
+const from=process.argv.indexOf('--from')
+const hotfix=process.argv.includes('--hotfix')
+const replacing=process.argv.includes('--replace-trial')
+if(replacing&&(hotfix||from<0||scope!=='intro'))throw Error('기존 초급 시험판 번호와 교체 옵션을 함께 지정해 주세요.')
+if(hotfix&&from<0)throw Error('긴급 수정의 출발 후보가 없어요.')
+if(from>=0&&!/^[0-9a-f]{64}$/.test(process.argv[from+1]??''))throw Error('기존 후보 번호가 필요해요.')
 const commit=git('rev-parse','HEAD')
 const paths=['src','scripts','public','content','tests','supabase','package.json','pnpm-lock.yaml','*.config.ts','tsconfig.json','index.html']
 const dirty=git('status','--porcelain','--untracked-files=all','--',...paths)
 if(dirty&&!preview)throw Error('저장하지 않은 배포 소스가 있어요.')
 const version=object('package.json').version
-const app=version+'-beta.'+commit.slice(0,8)
+const app=version+'-beta.'+commit.slice(0,8)+(scope==='all'?'.all':'')
 for(const name of ['lexicon','lessons']){
  if(object('public/data/'+name+'.json')[name==='lexicon'?'version':'release']!==content)throw Error('자료 버전이 달라요.')
 }
@@ -23,7 +32,7 @@ const env=loadEnv('production',process.cwd(),'VITE_')
 const API=preview?'https://dayling.local-test.invalid':env.VITE_SUPABASE_URL?.replace(/\/$/,'')
 const PUBLISHABLE=preview?'sb_publishable_offline_rehearsal':env.VITE_SUPABASE_PUBLISHABLE_KEY
 if(!preview&&(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(API)||!/^sb_publishable_[\da-zA-Z_-]+$/.test(PUBLISHABLE)))throw Error('프로젝트 공개 설정을 확인해 주세요.')
-const {archive,files,audit}=await studyArchive(scope,{commit,app,content})
+const {archive,files,audit,audio}=await studyArchive(scope,{commit,app,content},material=>voicePacks(material,preview&&!process.argv.includes('--full-audio')))
 const release={id:hash(archive),scope,commit,app,content}
 const entry=await compile('src/beta/entry.tsx','entry',scope,[],{
  'import.meta.env.VITE_SUPABASE_URL':JSON.stringify(API),'import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY':JSON.stringify(PUBLISHABLE)
@@ -42,22 +51,45 @@ const revision=hash(JSON.stringify(inventory)+worker)
 assets['sw.js']=worker.replace('__INVENTORY__',JSON.stringify(inventory)).replace('__REVISION__',JSON.stringify(revision))
 assets['restricted/'+release.id+'.zip']=archive
 const digests=Object.fromEntries(Object.entries(assets).map(([file,data])=>[file,hash(data)]))
-const workerHashes=Object.fromEntries(['scripts/beta-worker.ts','src/beta/release.ts'].map(f=>[f,hash(read(f))]))
+const audioPath='restricted/'+release.id+'/'
+for(const [i,group] of audio.files.entries())digests[audioPath+i+'.bin']=group.digest
+const workerHashes=Object.fromEntries(['scripts/beta-worker.ts','src/beta/release.ts','src/media/pack.ts'].map(f=>[f,hash(read(f))]))
 const environment=hash(JSON.stringify({API,PUBLISHABLE}))
-const localid=hash(JSON.stringify({preview,release,digests,workerHashes,environment,audit,files}))
+const prior=from<0?undefined:carryOver(process.argv[from+1],release,environment,preview,
+ replacing?'replace-trial':hotfix?object('.local/hotfix.json'):{kind:'expand',scope:'all'})
+const previous=prior?.previous,priorTrial=prior?.priorTrial
+const fallback=previous??priorTrial
+if(previous&&(previous.plan.kind==='hotfix')!==hotfix)throw Error('긴급 수정 계획을 확인해 주세요.')
+if(prior)for(const [key,file] of prior.files)digests[key]=file.stamp
+const fileCount=Object.keys(digests).length
+const localid=manifestId({preview,release,digests,workerHashes,environment,audit,files,previous,priorTrial})
 const path='.local/editions/'+localid
-mkdirSync(path+'/assets/restricted',{recursive:true})
+mkdirSync(path+'/assets/'+audioPath,{recursive:true})
 mkdirSync(path+'/assets/licenses',{recursive:true})
 function write(file,value){
+ if(file.startsWith(path+'/assets/'))checkAssetLimit(fileCount,Buffer.byteLength(value))
  if(existsSync(file)){
   if(hash(read(file))!==hash(value))throw Error('기존 후보와 다릅니다. '+file)
  }else writeFileSync(file,value,{flag:'wx'})
 }
 for(const [file,body] of Object.entries(assets))write(path+'/assets/'+file,body)
+for(const [n,group] of audio.files.entries()){
+ const body=read(group.path)
+ if(hash(body)!==group.digest)throw Error('음성 파일 확인 필요')
+ write(path+'/assets/'+audioPath+n+'.bin',body)
+}
+if(prior){
+ mkdirSync(path+'/assets/restricted/'+fallback.release.id,{recursive:true})
+ for(const [key,file] of prior.files){
+  const body=read(file.path)
+  if(hash(body)!==file.stamp)throw Error('복구 대상이 변경됐어요.')
+  write(path+'/assets/'+key,body)
+ }
+}
 const listing=readdirSync(path+'/assets',{recursive:true,withFileTypes:true})
  .filter(e=>e.isFile()).map(e=>relative(resolve(path+'/assets'),resolve(e.parentPath,e.name)).replaceAll('\\','/')).sort()
-if(JSON.stringify(listing)!==JSON.stringify(Object.keys(assets).sort()))throw Error('허용하지 않은 배포 파일')
-const manifest={preview,localid,release,digests,files,workerHashes,environment,audit}
+if(JSON.stringify(listing)!==JSON.stringify(Object.keys(digests).sort()))throw Error('허용하지 않은 배포 파일')
+const manifest={preview,localid,release,digests,files,workerHashes,environment,audit,previous,priorTrial}
 write(path+'/manifest.json',JSON.stringify(manifest,null,2))
 if(!preview){
  if(git('rev-parse','HEAD')!==commit||git('status','--porcelain','--untracked-files=all','--',...paths))throw Error('빌드 중 소스가 변경됐어요.')
@@ -66,10 +98,10 @@ if(!preview){
    name:channel,main:'../../../scripts/beta-worker.ts',compatibility_date:'2026-12-01',
    workers_dev:true,preview_urls:false,send_metrics:false,observability:{enabled:false},
    assets:{binding:'ASSETS',directory:'./assets',run_worker_first:true,html_handling:'none',not_found_handling:'none'},
-   vars:{CHANNEL:channel,ORIGIN:'https://'+channel+'.dayling-study.workers.dev',API,PUBLISHABLE,RELEASES:[release]}
+   vars:{CHANNEL:channel,ORIGIN:'https://'+channel+'.dayling-study.workers.dev',API,PUBLISHABLE,RELEASES:fallback?[release,fallback.release]:[release]}
   }
   write(path+'/'+channel+'.jsonc',JSON.stringify(config,null,2))
  }
 }
 writeFileSync('.local/'+(preview?'rehearsal':'candidate')+'.json',JSON.stringify({localid,path,release},null,2))
-console.log(JSON.stringify({preview,app,content,scope,records:audit.entries,issues:audit.grades.map(r=>r.total-r.complete+r.aliasOpen),size:archive.length,localid}))
+console.log(JSON.stringify({preview,app,content,scope,previous:previous?.localid,priorTrial:priorTrial?.localid,records:audit.entries,issues:audit.grades.map(r=>r.total-r.complete+r.aliasOpen),size:archive.length,localid}))

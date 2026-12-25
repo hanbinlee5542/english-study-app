@@ -1,0 +1,115 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@6
+base-ubiquitous|어디에나 있는|0|1q0at5p
+base-conjecture|추측|0|1un6r5m
+base-nuance|미묘한 차이|0|ukpulb
+base-analogy|유추|0|va6eam
+base-axiom|공리|0|1atjdxc
+base-salient|두드러진|0|fsajvq
+base-arbitration|중재|0|141856s
+base-remuneration|보수|0|ew1zd9
+base-indemnity|배상|0|1fkko37
+base-redundancy|중복성|0|10pvc28
+base-portfolio|포트폴리오|0|67mpaw
+base-stipulation|조항|0|1poa242
+base-impasse|교착 상태|0|qy8qzd
+base-relinquish|포기하다|0|dn5ub0
+base-renegotiate|재협상하다|0|4qhmpk
+base-subsidize|보조금을 주다|0|whte4i
+base-iteration|반복|0|1ciixv1
+base-incremental|점진적인|0|tdok4u
+base-scalable|확장 가능한|0|11oj29x
+base-pallor|창백함|0|1jpc8n5
+base-placebo|위약|0|1aanmbv
+base-resuscitation|소생술|0|1awu7mu
+base-aggravate|악화시키다|0|1x47toa
+base-debilitate|쇠약하게 만들다|0|v23q7p
+base-recuperate|회복하다|0|nj7ci3
+base-malignant|악성의|0|moac20
+base-sedentary|주로 앉아서 지내는|0|1i5yh4e
+base-lethargic|무기력한|0|shmpap
+base-debilitating|심신을 쇠약하게 하는|0|1xfmn2i
+base-recurrent|재발하는|0|fm7oiw
+base-artifact|인위적 오류|0|12brua2
+base-incredulous|믿지 못하는|0|1km4lej
+base-disconcerting|당황스럽게 하는|0|1m39mw5
+base-awestruck|경외감에 사로잡힌|0|79vkqh
+base-tenuous|미약한|0|dyt8an
+base-palpable|뚜렷이 느껴지는|0|1oj1p2y
+base-reticent|속내를 잘 드러내지 않는|0|1dsysb4
+base-unassuming|겸손한|0|nkiwuu
+base-unflappable|좀처럼 동요하지 않는|0|11v77lb
+base-subpoena|소환장|0|hrh776
+base-litigant|소송 당사자|0|1n57lsf
+base-incarceration|투옥|0|13gv6sv
+base-impunity|처벌을 면함|0|rg231d
+base-exoneration|무죄 입증|0|1st85z5
+base-extradition|범죄인 인도|0|5a1nic
+base-adjudicate|판결하다|0|5sttrv
+base-incriminate|범죄에 연루시키다|0|1hp0tz
+base-rescind|철회하다|0|1e44l5x
+base-abrogate|폐지하다|0|yugo54
+base-prosecutorial|검찰의|0|1uzla4t
+base-discretionary|재량에 맡긴|0|shjsr0
+base-extrajudicial|재판을 거치지 않은|0|1qfnpkj
+base-incontrovertible|논박할 여지가 없는|0|1g94tzu
+base-deterrence|억지력|0|uka69t
+base-pluralism|다원주의|0|q1cz92
+base-coercion|강압|0|46wk9n
+base-divestment|투자 철회|0|w1wfzz
+base-decentralization|분권화|0|1g6dtri
+base-centralization|중앙 집권화|0|1kb6956
+base-patronage|후원|0|1o511ca
+base-dissident|반체제 인사|0|a6axuh
+base-assimilation|동화|0|23r0dw
+base-disparagement|비하|0|1n3ho0
+base-incumbency|현직 재임|0|1448753
+base-disenfranchise|선거권을 박탈하다|0|1krgcmq
+base-polarize|양극화하다|0|u97a7w
+base-alienate|소외시키다|0|bwd7nu
+base-instigate|선동하다|0|1u3vvnr
+base-repudiate|거부하다|0|1ygcmzk
+base-redress|바로잡다|0|1jsjfem
+base-decriminalize|비범죄화하다|0|twl1qi
+base-bicameral|양원제의|0|nbsusi
+base-pluralistic|다원적인|0|1byw2xb
+base-regressive|역진적인|0|2grg5j
+base-coercive|강압적인|0|1nnxutd
+base-entrenched|뿌리 깊은|0|1leoh73
+base-politicized|정치화된|0|l471zg
+base-unwarranted|정당한 이유가 없는|0|1p4p5vb
+base-detrimental|해로운|0|eicwg7
+base-institutional|제도적인|0|r7rhs6
+base-redistricting|선거구 재획정|0|1ul37vm
+base-levy|부과금|0|52p5k5
+base-politicization|정치화|0|1uzczm1
+base-expropriation|토지 수용|0|14cjjs3
+base-deference|존중|0|1ooccc5
+base-contention|주장|0|k2cl0m
+base-moratorium|일시 중단|0|g8huo4
+base-supersede|대체하다|0|1v56bp9
+base-erode|침식하다|0|1n3riv9
+base-escalate|확대되다|0|1kb7qx0
+base-adjourn|휴회하다|0|2nrtii
+base-denunciation|공개적인 비난|0|19tlxee
+base-compulsion|강제|0|8vgynm
+base-contradiction|모순|0|1mmo6ze
+base-complicit|공모한|0|t0k690
+base-acumen|통찰력|0|1jhbh8
+base-turnaround|실적 회복|0|v7ajv7
+base-repercussion|여파|0|w3hqgf
+base-crunch|위기|0|14tot3e
+base-divestiture|자산 처분|0|1cnv9xe
+base-divest|처분하다|0|awgiku
+base-disburse|지출하다|0|1ktjk6d
+base-foreclose|담보권을 행사하다|0|2uooca
+base-downsize|규모를 줄이다|0|pmgcqm
+base-negligible|무시할 만한|0|jdyrwm
+base-precarious|불안정한|0|1vk4h0x
+base-fledgling|신생의|0|7cwz5d
+base-protracted|장기화된|0|lu1jtu
+base-sporadic|산발적인|0|18fle9b
+base-opacity|불투명성|0|plnqwi
+base-provenance|출처|0|12izhp
+base-irrecoverable|복구할 수 없는|0|1gippq1
+base-latent|잠재된|0|tjjvkt

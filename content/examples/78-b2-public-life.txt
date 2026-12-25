@@ -1,0 +1,61 @@
+controversial zoning|The new zoning plan proved controversial.|새 용도 지역 지정 계획은 논란을 일으켰어요.
+polling precinct|Our precinct has two polling places.|우리 선거구에는 투표소가 두 곳 있어요.
+census|The latest census revealed a drop in population.|최근 인구 조사에서 인구가 줄어든 것으로 나타났어요.
+separation|The class discussed the separation of powers.|수업에서 권력 분립에 대해 토론했어요.
+allegiance|The soldiers swore allegiance to their country.|군인들은 조국에 충성을 맹세했어요.
+candidacy|She announced her candidacy for mayor.|그녀는 시장 선거에 출마하겠다고 발표했어요.
+campaigner exclusion|The campaigner spoke out against the exclusion of young people from the debate.|그 운동가는 토론에서 젊은이들을 배제하는 데 공개적으로 반대했어요.
+donor|An anonymous donor paid for the new library.|익명의 기부자가 새 도서관 건립 비용을 댔어요.
+liberal conservative|A liberal and a conservative debated the issue on television.|자유주의자와 보수주의자가 텔레비전에서 그 문제를 두고 토론했어요.
+democrat|As a democrat, she believed that every citizen should have a vote.|민주주의자인 그녀는 모든 시민에게 투표권이 있어야 한다고 믿었어요.|소문자로 쓴 democrat는 민주주의를 지지하는 사람을 가리킬 수 있어요.
+republican|He was a republican who wanted an elected head of state.|그는 선출된 국가 원수를 원하는 공화주의자였어요.|공화제를 지지하는 사람을 뜻해요. 특정 정당의 이름으로 쓸 때는 대문자로 시작해요.
+transition electoral|The transition to the new electoral system took a year.|새 선거 제도로 전환하는 데 1년이 걸렸어요.
+labor|The project required months of manual labor.|그 사업에는 여러 달에 걸친 육체노동이 필요했어요.
+closure livelihood:livelihoods|The factory closure threatened hundreds of livelihoods.|공장 폐쇄로 수백 명의 생계가 위협받았어요.
+relocation|The company covered the cost of relocation.|회사가 이전 비용을 부담했어요.
+homeland|She returned to her homeland after twenty years abroad.|그녀는 20년간의 해외 생활을 마치고 조국으로 돌아왔어요.
+appoint|The board will appoint a new director next month.|이사회는 다음 달 새 이사를 임명할 거예요.
+nominate|May I nominate someone for the award?|제가 수상 후보를 한 명 추천해도 될까요?
+commemorate|The town holds a parade to commemorate the event.|마을에서는 그 사건을 기념해 퍼레이드를 열어요.
+occupy vacant|The new offices will occupy two vacant floors.|새 사무실은 비어 있는 두 개 층을 차지하게 돼요.
+evict|The landlord threatened to evict the tenants.|집주인은 세입자들을 내쫓겠다고 위협했어요.
+flee|The villagers had to flee their homes.|마을 사람들은 집을 떠나 피신해야 했어요.
+structural collective|Structural change requires collective action.|구조적인 변화를 이루려면 집단적인 행동이 필요해요.
+competing|The committee considered two competing proposals.|위원회는 서로 경쟁하는 두 제안을 검토했어요.
+influential|She became an influential voice in local politics.|그녀는 지역 정치에서 영향력 있는 인물이 됐어요.
+universal|The story explores the universal desire to belong.|그 이야기는 어딘가에 소속되고 싶은 보편적인 욕구를 다뤄요.
+indigenous|The park protects plants indigenous to the region.|이 공원은 그 지역의 토착 식물을 보호해요.
+eligibility|Check your eligibility for the program before applying.|신청하기 전에 프로그램 참가 자격을 확인하세요.
+absentee:absentees|The teacher made a list of absentees.|선생님이 결석자 명단을 작성했어요.
+commonwealth|The states agreed to form a commonwealth.|여러 주가 연방을 구성하기로 합의했어요.
+slogan|Everyone chanted the same slogan.|모두가 같은 구호를 외쳤어요.
+outlook|The outlook for next year is encouraging.|내년 전망은 희망적이에요.
+refusal|Her refusal to sign the agreement surprised us.|그녀가 합의서 서명을 거부해 우리는 놀랐어요.
+demolition preserve|The group hopes to stop the demolition and preserve the old theater.|그 단체는 철거를 막고 옛 극장을 보존하길 바라요.
+overcrowding|The new line should reduce overcrowding on the subway.|새 노선이 생기면 지하철의 혼잡이 완화될 거예요.
+overrule|Why did the judge overrule the objection?|판사가 왜 그 이의를 기각했나요?
+legalize|The council voted to legalize street vending in the area.|의회는 투표로 그 지역의 노점 영업을 합법화하기로 했어요.
+certify|Who can certify that this is a true copy?|이게 원본과 같은 사본임을 누가 증명해 줄 수 있나요?
+repay pledge:pledged|He pledged to repay the money in full.|그는 돈을 전액 갚겠다고 약속했어요.
+publicize rally|Volunteers worked hard to publicize the rally.|자원봉사자들은 집회를 알리기 위해 애썼어요.
+margin|She won by a margin of just eight votes.|그녀는 불과 여덟 표 차이로 이겼어요.
+mass|A mass of people gathered outside the station.|많은 사람이 역 밖에 모여들었어요.
+innocence confession|Even after the confession, his sister believed in his innocence.|그가 자백한 뒤에도 누나는 그가 결백하다고 믿었어요.
+ruling officially|The court officially announced its ruling on Friday.|법원은 금요일에 판결을 공식 발표했어요.
+spike|We saw a spike in demand after the show.|방송이 끝나자 수요가 급증했어요.
+sharply|Bus fares rose sharply last year.|지난해 버스 요금이 급격히 올랐어요.
+dramatically|The neighborhood has changed dramatically since I was a child.|제가 어릴 때와 비교하면 동네가 몰라보게 달라졌어요.
+substantially|The final cost was substantially lower than expected.|최종 비용은 예상보다 훨씬 적었어요.
+significantly|The new line has significantly reduced travel time.|새 노선 덕분에 이동 시간이 크게 줄었어요.
+partly|The delay was partly my fault.|지연된 데에는 제 잘못도 좀 있었어요.
+primarily|The museum relies primarily on donations.|이 박물관은 주로 기부금에 의존해요.
+notably|Several services have improved, most notably public transportation.|여러 서비스가 개선됐는데 특히 대중교통이 눈에 띄게 좋아졌어요.
+relatively|The city is relatively quiet at night.|이 도시는 밤에 비교적 조용해요.
+widely|This method is widely used in schools.|이 방법은 학교에서 널리 쓰여요.
+steadily|The population has grown steadily since then.|그때부터 인구가 꾸준히 늘었어요.
+menace|The broken fence was a menace to pedestrians.|부서진 울타리는 보행자에게 위협이 됐어요.
+acceptance resistance|Over time, public resistance gave way to acceptance.|시간이 지나면서 대중의 저항은 수용으로 바뀌었어요.
+settler:settlers|The first settlers built their homes near the river.|초기 정착민들은 강 근처에 집을 지었어요.
+withdrawal|The sudden withdrawal of the proposal surprised everyone.|제안이 갑자기 철회돼 모두가 놀랐어요.
+absenteeism|The school is trying to reduce absenteeism.|학교는 학생들이 자주 결석하는 문제를 줄이려고 노력하고 있어요.
+longtime|A longtime resident showed us around the town.|그곳에 오래 산 주민이 우리에게 마을을 안내해 줬어요.

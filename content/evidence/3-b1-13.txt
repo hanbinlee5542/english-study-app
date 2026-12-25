@@ -132,7 +132,7 @@ base-version|버전|ZmPIVfo8WZ8-uCpI
 base-privacy|사생활|DXUD_uAqO7RBMk7w
 base-output|생산량|5zIGAbe1uuI4CcNz
 base-icon|아이콘|G9oOxHmZhDmEbRmV
-base-backup|지원|PvwwuODGv6QUXwff
+base-backup|지원|rBhrDQZyonJD1wUE
 base-tap|수도꼭지|zOAwmI7-dECAfuf6
 base-architecture|설계 구조|WyKYypFM4dLcbKxP
 base-architecture|건축|qiMgt1tcY0nU124g
@@ -204,7 +204,7 @@ base-finding|연구 결과|U64baRfUQZdNYy9V
 base-figure|그림|pLqkrYiElLblPxc2
 base-representative|대표|aie01wg8YN6_5SHH
 base-bronze|동메달|nvIi_aW6sUxeNx6p
-base-engagement|약혼|v9h7KEuxw854PeM8
+base-engagement|약혼|EDcgT__xzqpWKke5
 base-stall|칸|5GCzs5tkBvfl98AP
 base-substitute|대체품|1Hdz3MKvirxPNVqx
 base-knockoff|모조품|-taYX6CHVxMZ6BEN

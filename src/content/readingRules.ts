@@ -12,6 +12,29 @@ function* rows(source:string,count:number,file:string){
  }
 }
 
+// A particular occurrence can be idiomatic even if the same word elsewhere
+// in the sentence is literal. Keep its exact token range with the sentence.
+export function readPhraseNotes(source:string){
+ type Note={start:number,end:number,short:string,long:string}
+ const bySentence=new Map<string,Note[]>()
+ for(const {fields:[marked,long],place} of rows(source,2,'phrase-notes.txt')){
+  const match=/^([^\[\]]*)\[([^\[\]]+)\]([^\[\]]*)$/.exec(marked)
+  if(!match)throw Error(place+' Expected one marked phrase')
+  const [,before,short,after]=match
+  if(short!==short.trim()||/[\p{L}\p{N}'’-]$/u.test(before)||/^[\p{L}\p{N}'’-]/u.test(after))
+   throw Error(place+' Mark whole words only')
+  const sentence=before+short+after
+  // Count separators, since an opening quote may be attached to the word.
+  const start=before.match(/\s+/g)?.length??0
+  const end=start+short.split(/\s+/).length
+  const notes=bySentence.get(sentence)??[]
+  if(notes.some(n=>n.start<end&&start<n.end))throw Error(place+' Overlapping phrase notes')
+  notes.push({start,end,short,long})
+  bySentence.set(sentence,notes)
+ }
+ return bySentence
+}
+
 export function readAssignments(source:string,file:string){
  const rules=new Map<string,Map<string,ReadingCue>>()
  for(const {fields,place} of rows(source,4,file)){

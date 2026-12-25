@@ -294,7 +294,7 @@ base-tablet|정제|4GPwdWgzNxkrHDzE
 base-robot|로봇|GIgG3IoXJDiz4Wnx
 base-technology|기술|uQ-Ab0ymjhQMUpYK
 base-device|기기|NUwt5vpzR4QPky4p
-base-network|네트워크|Y4Ur_dlsYsytvOA4
+base-network|네트워크|IJ9xuKpQe5fcGS6f
 base-software|소프트웨어|exPXnQQxAMNlS28-
 base-hardware|하드웨어|zWKBct5zBVKX744F
 base-data|데이터|4XMsWh68f1ZTCUDo

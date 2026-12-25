@@ -29,7 +29,7 @@ battle|A small museum tells the story of the battle.|작은 박물관에서 그 
 enemy:enemies|The two enemies become friends by the end of the film.|영화가 끝날 무렵에는 적이었던 두 사람이 친구가 돼요.
 defense|The old wall was the city's main line of defense.|그 옛 성벽은 도시의 주된 방어선이었어요.
 navy|My grandfather served in the navy for six years.|할아버지는 해군에서 6년간 복무하셨어요.
-weapon|In the play, the hero refuses to carry a weapon.|그 연극에서 주인공은 무기를 들기를 거부해요.
+weapon|In the play, the hero refuses to carry a weapon.|그 연극의 주인공은 무기를 드는 걸 거부해요.
 violence|This movie contains scenes of violence.|이 영화에는 폭력적인 장면이 나와요.
 policeman|A policeman helped us find the station.|남자 경찰관이 역을 찾도록 도와줬어요.|성별을 따로 말할 필요가 없을 때는 police officer를 써요.
 criminal|The detective caught the criminal in the last episode.|탐정은 마지막 회에서 범인을 잡았어요.
@@ -69,7 +69,7 @@ importance|Our teacher stressed the importance of asking questions.|선생님은
 elect|The club will elect a new president next week.|동아리에서 다음 주에 새 회장을 뽑을 거예요.
 govern|The story is about two sisters who govern a tiny kingdom.|작은 왕국을 다스리는 두 자매에 관한 이야기예요.
 oppose|Why do some residents oppose the new parking rules?|일부 주민들은 왜 새 주차 규정에 반대하나요?|oppose 뒤에는 반대하는 대상을 바로 붙여요. be opposed to로도 표현할 수 있어요.
-defend|The home team fought hard to defend its lead.|홈팀은 앞선 점수를 지키기 위해 열심히 싸웠어요.
+defend|The home team fought hard to defend its lead.|홈팀은 리드를 지키려고 분투했어요.
 arrest:arrested|The police arrested a man near the station.|경찰이 역 근처에서 남자 한 명을 체포했어요.
 steal:stole|Someone stole my bike from outside the store.|누가 가게 앞에서 제 자전거를 훔쳐 갔어요.|steal 뒤에는 도난당한 물건을 써요. 어디서 가져갔는지는 from 뒤에 붙여요.
 rob:robbed|The man who robbed the bank was caught.|은행을 턴 남자가 붙잡혔어요.|rob의 목적어에는 피해를 본 사람이나 장소를 써요. 훔친 물건을 말할 때는 steal을 써요.
@@ -152,7 +152,7 @@ drainage|The playground needs better drainage.|놀이터에 물이 더 잘 빠�
 landfill|The city sends less waste to the landfill now.|요즘 이 도시는 쓰레기 매립지로 보내는 폐기물의 양을 줄였어요.
 dump|We took the broken chairs to the town dump.|우리는 부서진 의자들을 마을 쓰레기장에 가져갔어요.
 renovation|The pool is closed for renovation.|수영장은 개보수 공사로 문을 닫았어요.
-publicity|The festival got a lot of publicity in the local press.|지역 언론에서 축제를 널리 알렸어요.
+publicity|The festival got a lot of publicity in the local press.|그 축제는 지역 언론의 큰 관심을 받았어요.
 evacuation|Our school held an evacuation drill on Friday.|금요일에 학교에서 대피 훈련을 했어요.
 nonprofit|She founded a nonprofit that provides free tutoring.|그녀는 무료로 학습 지도를 제공하는 비영리 단체를 세웠어요.
 outreach|The museum runs an outreach program for rural schools.|박물관은 농촌 지역 학교를 위한 지원 프로그램을 운영해요.

@@ -1,0 +1,66 @@
+intensity|You can adjust the intensity of the workout.|운동 강도를 조절할 수 있어요.
+wellness|The school runs a wellness program for teachers.|학교에서는 교사를 위한 건강 관리 프로그램을 운영해요.
+hydration|The coach gave a short talk about hydration.|코치가 수분 보충에 관해 짧게 설명했어요.
+perspiration|I wiped the perspiration from my forehead.|이마에 흐르는 땀을 닦았어요.
+drowsiness alertness|We recorded changes in alertness and signs of drowsiness.|우리는 주의력의 변화와 졸린 기색을 기록했어요.
+stiffness consultation|I mentioned the stiffness in my neck during the consultation.|상담 중에 목이 뻣뻣한 증상을 이야기했어요.
+unease confusion|The sudden silence caused confusion and unease.|갑자기 조용해져 다들 어리둥절하고 불안했어요.
+reluctance|I understood her reluctance to speak in public.|그녀가 사람들 앞에서 말하기를 꺼리는 이유를 이해했어요.
+homesick|I felt homesick during my first week abroad.|해외에서 첫 주를 보내며 향수병을 앓았어요.
+longing|His longing for home grew stronger as the weeks passed.|몇 주가 지나면서 고향에 대한 그의 그리움이 더 커졌어요.
+delight|To my delight, my friends had saved me a seat.|친구들이 제 자리를 맡아 둬서 무척 기뻤어요.
+temper|My brother has a quick temper.|제 남동생은 성미가 급해요.
+shyness|Acting helped me overcome my shyness.|연기를 하면서 수줍음을 극복할 수 있었어요.
+hatred|Her speech urged people to speak out against hatred.|그녀는 연설에서 증오에 반대하는 목소리를 내 달라고 촉구했어요.
+aggression hostility|He faced open hostility but responded without aggression.|그는 노골적인 적대감에 부딪혔지만 공격적으로 대응하지 않았어요.
+grief disbelief|We listened to the news in grief and disbelief.|우리는 슬픔에 잠겨 믿기지 않는다는 심정으로 소식을 들었어요.
+annoyance impatience|I mistook her impatience for annoyance.|저는 그녀가 조급해하는 걸 짜증을 내는 것으로 오해했어요.
+sorrow|His voice was full of sorrow.|그의 목소리에는 슬픔이 가득했어요.
+willingness calmness|I appreciated her calmness and willingness to help.|그녀가 침착하게 기꺼이 도와주려 해서 고마웠어요.
+fondness|I've always had a fondness for old maps.|저는 예전부터 오래된 지도에 애정이 있었어요.
+irritated|I was irritated by the constant ringing of the phone.|전화벨이 계속 울려서 짜증이 났어요.
+upsetting|I found the last scene quite upsetting.|마지막 장면을 보고 꽤 속상했어요.
+envious|I was envious of her ability to make friends so easily.|그녀가 친구를 쉽게 사귀는 능력이 부러웠어요.
+heartbroken|She was heartbroken when her dog died.|그녀는 반려견이 죽자 가슴이 찢어질 듯 슬펐어요.
+affectionate|My usually quiet uncle gave me an affectionate hug.|평소 말수가 적은 삼촌이 저를 다정하게 안아 주셨어요.
+discouraged|Don't get discouraged if the first attempt fails.|첫 시도에 실패해도 낙담하지 마세요.
+impressed inspiring|I was impressed by her inspiring speech.|영감을 주는 그녀의 연설에 깊은 인상을 받았어요.
+overwhelming|The response to our appeal was overwhelming.|우리의 호소에 대한 반응은 압도적이었어요.
+satisfying|Finishing the puzzle was deeply satisfying.|퍼즐을 다 맞추니 무척 뿌듯했어요.
+offended|Were you offended by my remark?|제 말에 기분이 상하셨나요?
+heartwarming|It's a heartwarming story about two old friends.|오랜 친구 두 명의 이야기를 담은 마음 따뜻해지는 작품이에요.
+inadequate|The instructions were inadequate for beginners.|설명이 초보자가 이해하기에는 부족했어요.
+hesitant|She seemed hesitant to give an answer.|그녀는 대답하기를 망설이는 것 같았어요.
+unsettle|Even a small change in routine can unsettle him.|일상의 작은 변화도 그를 불안하게 할 수 있어요.
+displease|The decision is likely to displease both sides.|이 결정에 양측 모두 기분이 상할 것 같아요.
+perceive|We all perceive color a little differently.|우리는 저마다 색을 조금씩 다르게 인식해요.
+confront|It's time to confront the problem.|이제 문제를 정면으로 마주할 때예요.
+disrespect|I didn't mean to disrespect your family.|가족분들을 무시할 생각은 없었어요.
+abandon|We refused to abandon our original plan.|우리는 원래 계획을 포기하려 하지 않았어요.
+sympathize|I sympathize with anyone who has to work on weekends.|주말에 일해야 하는 분들의 심정에 공감해요.
+grieve|We all need time to grieve after a loss.|소중한 존재를 잃은 뒤에는 누구에게나 슬퍼할 시간이 필요해요.
+intensely|She felt the loss intensely.|그녀는 상실의 아픔을 뼈저리게 느꼈어요.
+emotionally physically mentally|The journey was physically, mentally and emotionally demanding.|그 여정은 신체적으로나 정신적으로나 감정적으로 힘들었어요.
+positively negatively|Some people reacted positively, while others reacted negatively.|긍정적으로 반응한 사람도 있고 부정적으로 반응한 사람도 있었어요.
+frankly absolutely|Frankly, I think you're absolutely right.|솔직히 말하면 전적으로 맞는 말씀이에요.
+terribly|I'm terribly sorry for the delay.|늦어져서 정말 죄송해요.
+highly|Her work is highly respected by her colleagues.|동료들은 그녀의 작업을 매우 높이 평가해요.
+personally|Personally, I'd prefer a quieter place.|개인적으로는 좀 더 조용한 곳이 좋아요.
+visibly|He was visibly nervous before the interview.|면접을 앞두고 긴장한 기색이 역력했어요.
+hopefully|Hopefully, we'll have better luck next time.|다음에는 좀 더 운이 좋으면 좋겠어요.
+regrettably|Regrettably, the event has been canceled.|유감스럽게도 행사가 취소됐어요.
+unexpectedly remarkably|The meeting ended unexpectedly, but everyone remained remarkably calm.|회의가 뜻밖에 끝났지만 모두 놀라울 만큼 침착했어요.
+oddly|Oddly, nobody else noticed the smell.|이상하게도 다른 사람은 아무도 그 냄새를 알아차리지 못했어요.
+extremely desperately|It was extremely hot, and we desperately needed water.|날씨가 몹시 더워서 물이 절실했어요.
+strongly deliberately|He strongly denied that he had done it deliberately.|그는 그 일을 일부러 했다는 주장을 강하게 부인했어요.
+barely|I barely caught the last bus.|막차를 간신히 탔어요.
+slightly somewhat|The second room was slightly larger but somewhat darker.|두 번째 방은 조금 더 넓었지만 다소 어두웠어요.
+roughly|The trip takes roughly two hours.|가는 데 대략 두 시간이 걸려요.
+uncomfortably|We were sitting uncomfortably close to the stage.|우리는 무대가 부담스러울 만큼 가까운 자리에 앉아 있었어요.
+bitterly|She was bitterly disappointed by the result.|그녀는 결과에 몹시 실망했어요.
+gladly respectfully|I'll gladly listen if we can discuss this respectfully.|서로를 존중하며 이야기할 수 있다면 기꺼이 들을게요.
+confidently|He answered each question confidently.|그는 질문마다 자신 있게 대답했어요.
+unfairly|She felt she had been treated unfairly.|그녀는 자신이 부당한 대우를 받았다고 느꼈어요.
+unwillingly|He handed over the keys unwillingly.|그는 마지못해 열쇠를 넘겼어요.
+similarly|The two groups responded similarly to the news.|두 집단은 그 소식에 비슷하게 반응했어요.
+intense|There was intense competition for the last few places.|마지막 몇 자리를 놓고 경쟁이 치열했어요.

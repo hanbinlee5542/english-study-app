@@ -3,7 +3,8 @@ import {ArrowUp,Check,ChevronDown,GraduationCap,Play,SlidersHorizontal, Sparkles
 import {useApp} from '../app'
 import {subtopics} from '../content/subtopics'
 import '../content/forms'
-import {studyConfig} from '../domain/recommendation'
+import {acrossGrades,optionalMaterial,studyConfig} from '../domain/recommendation'
+import {previewNotice} from '../domain/validation'
 import {savedItem} from '../domain/senses'
 import {searchText} from '../domain/search'
 import {betaBuild,gradeLimit,introBuild} from '../beta/edition'
@@ -20,9 +21,13 @@ export function Learn(){
  const {profile:p,bank,items,progress,changePrefs,start,setOverlay,route,active,go}=useApp()
  const actions=useBarHeight<HTMLDivElement>('--actions-height')
  const c=p.prefs.config
- const expanded=!betaBuild&&c.access==='preview'
+ const all=!betaBuild&&acrossGrades(c)
  const estimate=p.prefs.assessed??0
- const effective=useMemo(()=>studyConfig(c,p.prefs.assessed,expanded),[c,p.prefs.assessed,expanded])
+ const grade=all?null:c.grade??estimate
+ const optional=useMemo(()=>betaBuild?undefined:optionalMaterial(bank,c.level,grade),[bank,c.level,grade])
+ const extras=optional?.pending?(optional.personal?'검토 중인 자료와 직접 추가한 표현':'검토 중인 자료'):optional?.personal?'직접 추가한 표현':''
+ const expanded=!!extras&&c.access==='preview'
+ const effective=useMemo(()=>studyConfig(c,p.prefs.assessed,expanded,all),[c,p.prefs.assessed,expanded,all])
  const levelsTitle=useRef<HTMLHeadingElement>(null)
  const settingsTitle=useRef<HTMLHeadingElement>(null)
  const summary=useRef<HTMLDivElement>(null)
@@ -94,9 +99,17 @@ export function Learn(){
  const invalidSize=ownSize&&(!Number.isInteger(+sizeValue)||+sizeValue<1||+sizeValue>200)
  const suggestions=useMemo(()=>invalidSize?[]:suggestChanges(bank,effective,count),[bank,effective,count,invalidSize])
  const extra=useMemo(()=>{
-  if(betaBuild||expanded||invalidSize||count>=(c.size||10))return 0
-  return filterItems(bank,studyConfig(c,p.prefs.assessed,true)).length
- },[bank,c,p.prefs.assessed,expanded,invalidSize,count])
+  if(betaBuild||invalidSize||count>=(c.size||10))return
+  if(!all&&c.grade===null&&!expanded){
+   const total=filterItems(bank,studyConfig(c,p.prefs.assessed,false,true)).length
+   if(total>count)return {total,all:true}
+  }
+  if(!expanded&&extras){
+   const total=filterItems(bank,studyConfig(c,p.prefs.assessed,true,all)).length
+   if(total>count)return {total,all:false}
+  }
+ },[bank,c,p.prefs.assessed,all,expanded,extras,invalidSize,count])
+ const notice=expanded?previewNotice(preview.rows):''
  const applied=undo&&undo.expected===JSON.stringify(c)?undo:undefined
  const unavailable=c.types.filter(t=>!pool.some(i=>useable(i,t)))
  const byType=c.types.filter(t=>!unavailable.includes(t)).map(type=>({
@@ -125,8 +138,12 @@ export function Learn(){
     </button>)}</div>
     <div className="paper level-sample">
      <label>어휘 수준
-      <span className="picker"><select value={c.grade??-1} onChange={e=>change({grade:+e.target.value<0?null:+e.target.value})}>
-       <option value={-1}>{expanded?'전체 수준':'자동 추천'} · {grades[estimate]} {expanded?'우선':'기준'}</option>
+      <span className="picker"><select value={all?-2:c.grade??-1} onChange={e=>{
+       const choice=Number(e.target.value)
+       change({grade:choice<0?null:choice,allGrades:choice===-2,access:'verified'})
+      }}>
+       <option value={-1}>자동 추천 · {grades[estimate]} 기준</option>
+       {!betaBuild&&<option value={-2}>전체 수준 · {grades[estimate]} 우선</option>}
        {grades.map((g,i)=><option key={g} disabled={i>gradeLimit} value={i}>{g} · {i>gradeLimit?'준비 중':gradeLabels[i]}</option>)}
       </select><ChevronDown size={16} aria-hidden="true"/></span>
      </label>
@@ -135,12 +152,12 @@ export function Learn(){
         :<small>{count?`조건에 맞는 표현 ${pool.length}개는 학습에서 확인해요.`:incompatible.length===c.types.length?'이 단계에 맞는 문제 유형을 선택하세요.':'일치하는 문제가 없어요. 주제나 어휘 수준을 조정해 보세요.'}</small>}
      </div>
     </div>
-     {introBuild&&<p className="scope-note">B1~C2는 준비 중이에요. 네 단계의 검증이 모두 끝나면 한 번에 열립니다.</p>}
-     {!betaBuild&&<div className="material-scope" role="group" aria-label="학습 자료 범위">
+     {introBuild&&<p className="scope-note">B1~C2는 준비 중이에요. 다음 업데이트에서 네 단계를 함께 열 예정이에요.</p>}
+     {!!extras&&<div className="material-scope" role="group" aria-label="학습 자료 범위">
       <button type="button" aria-pressed={!expanded} onClick={()=>change({access:'verified'})}>검증 완료만</button>
-      <button type="button" aria-pressed={expanded} onClick={()=>change({access:'preview'})}>검토 중 포함</button>
+      <button type="button" aria-pressed={expanded} onClick={()=>change({access:'preview',allGrades:all})}>{optional?.pending?'검토 중 포함':'내 표현 포함'}</button>
      </div>}
-     {expanded&&<p className="scope-note">검토 중인 자료와 직접 추가한 자료도 연습해요. 홈 추천에는 검증된 자료만 나와요.</p>}
+     {!!extras&&<p className="scope-note">{extras}도 {expanded?'함께 연습해요.':'선택할 수 있어요.'} 홈에서는 검증된 자료만 추천해요.</p>}
    </section>
    <section className="paper pad stack">
     <div className="spread"><h2>문제 유형</h2><button className="text-action accent" onClick={()=>change({types:recommendedTypes(c.level),manualTypes:false})}><Sparkles size={15}/> 추천 구성</button></div>
@@ -167,7 +184,7 @@ export function Learn(){
       const query=e.target.value
       setAdded(undefined)
       change(query.trim()?{query}:{query,queryExact:false})
-     }} aria-label="주제 직접 입력" placeholder="주제나 단어로 검색해 보세요" maxLength={80}/>
+     }} aria-label="주제 직접 입력" placeholder="주제, 단어, 문장으로 검색해 보세요" maxLength={3000}/>
      {!!query&&<div className="study-matches">
       <small ref={resultSummary} tabIndex={-1} aria-live="polite">검색 결과 {pool.length.toLocaleString('ko-KR')}개</small>
       {(c.queryExact||results.exact>0&&results.exact<results.count)&&<button type="button" className="text-action" aria-pressed={!!c.queryExact} onClick={()=>change({queryExact:!c.queryExact})}>
@@ -201,8 +218,8 @@ export function Learn(){
      <Toggle label="엄격하게 채점" note="대소문자와 구두점까지 확인해요." checked={p.prefs.strict} onChange={strict=>changePrefs({strict})}/>
     </div>}
     <div ref={summary} tabIndex={-1} className="preview stack tight" aria-live="polite">
-      <strong>Lv. {c.level} · {levels[c.level-1]}{effective.grade!==null&&' · '+grades[effective.grade]}{group&&' · '+group.label}</strong>
-      {expanded&&<small className="scope-notice">검토 중인 자료 포함</small>}
+      <strong>Lv. {c.level} · {levels[c.level-1]}{' · '+(effective.grade===null?'전체 수준':grades[effective.grade])}{group&&' · '+group.label}</strong>
+      {notice&&<small className="scope-notice">{notice}</small>}
       {invalidSize?<p>1~200 사이의 정수를 입력하세요.</p>:!count?extra?null:<p>일치하는 문제가 없어요.{incompatible.length===c.types.length?' 문제 유형이나 단계를 조정해 보세요.':suggestions.length===0&&' 주제나 어휘 수준을 조정해 보세요.'}</p>:<>
        <p>새 표현 {preview.fresh}개 · 복습 {preview.reviews}개</p>
        {count<c.size&&<small>조건에 맞는 {count}문제만 출제해요.</small>}
@@ -222,9 +239,9 @@ export function Learn(){
        </details>}
        {unavailable.length>0&&<small>출제 불가 · {unavailable.map(taskLabel).join(', ')}</small>}
       </>}
-      {!betaBuild&&extra>count&&<div className="preview-option">
-       <small>{count?'':'이 조건에는 검증된 문제가 없어요. '}{c.grade===null?'전체 수준에서 ':''}검토 중인 자료까지 포함하면 {extra.toLocaleString('ko-KR')}개를 연습할 수 있어요.</small>
-       <button type="button" className="text-action accent" onClick={()=>change({access:'preview'})}>범위 넓히기 <ChevronRight size={16}/></button>
+      {extra&&<div className="preview-option">
+       <small>{count?'':'이 조건에는 검증된 문제가 없어요. '}{extra.all?'전체 수준에서 검증된 표현 ':extras+'까지 포함하면 '}{extra.total.toLocaleString('ko-KR')}개를 연습할 수 있어요.</small>
+       <button type="button" className="text-action accent" onClick={()=>change(extra.all?{access:'verified',allGrades:true}:{access:'preview',allGrades:all})}>{extra.all?'범위 넓히기':optional?.pending?'검토 중인 자료까지 연습':'직접 추가한 표현까지 연습'} <ChevronRight size={16}/></button>
       </div>}
       {applied&&!invalidSize&&<div className="applied-suggestion spread"><small>{applied.label} 적용</small>
        <button className="text-action accent" onClick={()=>change(applied.change)}>되돌리기</button></div>}

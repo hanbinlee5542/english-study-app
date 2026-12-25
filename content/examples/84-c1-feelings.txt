@@ -1,0 +1,119 @@
+volatile|Fuel prices remain volatile.|연료 가격은 여전히 변동이 심해요.
+ambivalence|I felt some ambivalence about moving abroad.|해외로 이사하는 일에 대해 상반된 감정이 들었어요.
+apprehension anticipation|I waited for the results with a mixture of anticipation and apprehension.|기대감과 불안감이 뒤섞인 채 결과를 기다렸어요.
+irritation|She could barely hide her irritation.|그녀는 간신히 짜증을 감췄어요.
+indifference|He reacted to the news with indifference.|그는 소식에 무관심한 반응을 보였어요.
+animosity|There was no animosity between the rivals.|두 경쟁자 사이에는 적의가 없었어요.
+resentment|The unfair decision caused deep resentment.|부당한 결정은 깊은 분노를 불러일으켰어요.
+bitterness|I still remember the bitterness of defeat.|아직도 패배의 쓰라림이 기억나요.
+outrage|The announcement sparked public outrage.|그 발표로 대중이 격분했어요.
+remorse|He expressed genuine remorse for his actions.|그는 자신의 행동을 진심으로 뉘우쳤어요.
+humiliation|Losing in front of everyone was a humiliation.|모두가 보는 앞에서 진 건 굴욕이었어요.
+despair|I nearly gave up in despair.|절망한 나머지 하마터면 포기할 뻔했어요.
+devotion|I admire her devotion to her students.|학생들을 향한 그녀의 헌신이 존경스러워요.
+obsession|His interest in chess became an obsession.|체스에 대한 그의 관심은 집착으로 변했어요.
+adoration|She spoke of her mentor with adoration.|그녀는 스승에 대한 흠모를 담아 이야기했어요.
+aversion|He has a strong aversion to violence.|그는 폭력에 강한 혐오감을 느껴요.
+reassurance|I just needed a few words of reassurance.|그저 안심이 되는 말 몇 마디가 필요했어요.
+intimacy|Sharing our stories created a sense of intimacy.|서로 이야기를 나누면서 친밀감이 생겼어요.
+solitude|She enjoys the solitude of early mornings.|그녀는 이른 아침의 고독을 즐겨요.
+alienation|Moving to a new city left me with a sense of alienation.|새 도시로 이사하고 나서 소외감을 느꼈어요.
+hesitation|He accepted the offer without hesitation.|그는 망설임 없이 제안을 받아들였어요.
+uncertainty|There is still uncertainty about the schedule.|일정에는 아직 불확실한 부분이 있어요.
+nostalgia|The old photos filled me with nostalgia.|옛 사진을 보니 그리운 마음이 가득해졌어요.
+sentiment|Public sentiment has shifted.|대중의 정서가 달라졌어요.
+melancholy|I felt a touch of melancholy as summer ended.|여름이 끝나갈 무렵 조금 울적했어요.
+misery|The war brought misery to countless families.|전쟁은 수많은 가정에 불행을 안겼어요.
+indignation|She reacted with indignation to the accusation.|그녀는 그 비난에 분개했어요.
+dissatisfaction|Several customers expressed dissatisfaction with the service.|몇몇 고객이 서비스에 불만을 나타냈어요.
+temptation|I resisted the temptation to check my phone.|휴대폰을 확인하고 싶은 유혹을 참았어요.
+skepticism|The proposal met with skepticism.|사람들은 제안에 회의적인 태도를 보였어요.
+desperation|In desperation, I called my old boss.|절박한 마음에 예전 상사에게 전화했어요.
+disapproval|He shook his head in disapproval.|그는 못마땅하다는 듯 고개를 저었어요.
+dismay|To my dismay, the file was empty.|당황스럽게도 파일이 비어 있었어요.
+awe|We stared at the mountains in awe.|우리는 경외감에 산들을 바라봤어요.
+affinity|I felt an immediate affinity with her.|그녀에게 곧바로 친밀감을 느꼈어요.
+apathy|Voter apathy worried the candidates.|유권자의 무관심에 후보들이 걱정했어요.
+dread|I felt a sense of dread as the phone rang.|전화가 울리자 두려움이 밀려왔어요.
+uneasiness|I could sense his uneasiness.|그가 불안해하는 게 느껴졌어요.
+emptiness|After the concert, I felt a strange emptiness.|공연이 끝나자 묘한 공허함이 느껴졌어요.
+contentment|A quiet evening at home gives me a sense of contentment.|집에서 조용히 저녁을 보내면 만족감이 들어요.
+belonging|The club gave me a sense of belonging.|동아리에서 소속감을 느꼈어요.
+yearning|She felt a deep yearning for home.|그녀는 집에 돌아가고 싶은 간절한 마음이 들었어요.
+self-doubt|Even experienced writers struggle with self-doubt.|경험 많은 작가도 자기 능력에 대한 의심으로 힘들어해요.
+ambivalent|I'm ambivalent about accepting the offer.|제안을 받아들일지 마음이 반반이에요.
+irritable|I get irritable when I'm hungry.|배가 고프면 짜증을 잘 내요.
+nostalgic|This song makes me nostalgic for my school days.|이 노래를 들으면 학창 시절이 그리워져요.
+compassionate|She was a compassionate listener.|그녀는 따뜻한 마음으로 이야기를 들어 주는 사람이었어요.
+defensive|He became defensive when I mentioned the delay.|지연된 일을 언급하자 그가 방어적인 태도를 보였어요.
+defiant|The child gave me a defiant look.|아이가 반항적인 눈빛으로 저를 쳐다봤어요.
+dismissive|She was dismissive of my concerns.|그녀는 제 걱정을 대수롭지 않게 여겼어요.
+insensitive|That was an insensitive remark.|그건 무신경한 말이었어요.
+indignant|He was indignant at the unfair treatment.|그는 부당한 대우에 분개했어요.
+sentimental|I get sentimental when I read old letters.|옛 편지를 읽으면 감상적이 돼요.
+devastated|The team was devastated by the defeat.|팀은 패배에 큰 충격을 받았어요.
+haunted|He was still haunted by memories of the fire.|그는 여전히 화재 당시의 기억에 시달리고 있었어요.
+overjoyed|We were overjoyed to see her again.|그녀를 다시 만나서 정말 기뻤어요.
+disheartened|I felt disheartened after another rejection.|또 거절당하니 낙담이 됐어요.
+disillusioned|She grew disillusioned with politics.|그녀는 정치에 환멸을 느끼게 됐어요.
+humiliated|I felt humiliated when everyone laughed.|모두가 웃자 굴욕감을 느꼈어요.
+enraged|He was enraged by the accusation.|그는 그 비난에 격분했어요.
+astonishing|The speed of her recovery was astonishing.|그녀의 회복 속도는 놀라웠어요.
+striking|There is a striking contrast between the two photos.|두 사진은 눈에 띄게 대조돼요.
+alarming|Prices are rising at an alarming rate.|물가가 걱정스러울 만큼 빠르게 오르고 있어요.
+endearing|His shy smile was endearing.|그의 수줍은 미소가 사랑스러웠어요.
+intimidating|Speaking in public can be intimidating.|사람들 앞에서 말할 때 주눅이 들 수 있어요.
+self-conscious|I felt self-conscious about my accent.|제 억양이 남들에게 어떻게 들릴지 신경 쓰였어요.
+self-critical|She tends to be too self-critical.|그녀는 자신에게 지나치게 비판적인 편이에요.
+self-confident|He sounded more self-confident this time.|이번에는 그의 말에서 더 자신감이 느껴졌어요.
+self-centered|That was a self-centered decision.|그건 자기중심적인 결정이었어요.
+selfless|Her selfless act inspired us.|그녀의 사심 없는 행동이 우리에게 감동을 줬어요.
+indecisive|I can be indecisive about small things.|저는 사소한 일에 결정을 잘 못 내릴 때가 있어요.
+regretful|He sounded regretful about leaving.|그의 말투에서 떠난 걸 후회하는 마음이 느껴졌어요.
+frank|We had a frank discussion about money.|우리는 돈에 대해 솔직한 대화를 나눴어요.
+outraged|Residents were outraged by the decision.|주민들은 그 결정에 격분했어요.
+reassuring|I found her explanation reassuring.|그녀의 설명을 들으니 안심이 됐어요.
+unreasonable|That seems like an unreasonable demand.|그건 불합리한 요구 같아요.
+uneventful|The flight was uneventful.|비행 중에는 별일이 없었어요.
+exhilarating|The ride was exhilarating.|그 놀이기구를 타니 짜릿했어요.
+calming|The sound of rain has a calming effect.|빗소리에는 마음을 진정시키는 효과가 있어요.
+wary|Be wary of offers that sound too good to be true.|믿기 어려울 만큼 좋아 보이는 제안은 조심하세요.
+witty|Her witty reply made everyone laugh.|그녀의 재치 있는 대답에 모두가 웃었어요.
+elated|The players were elated after their victory.|선수들은 승리를 거두고 의기양양했어요.
+humiliate|I never meant to humiliate you.|당신에게 창피를 줄 생각은 전혀 없었어요.
+enrage:enraged|The unfair ruling enraged the fans.|부당한 판정에 팬들이 몹시 화가 났어요.
+devastate:devastated|The news devastated his family.|그 소식은 그의 가족에게 큰 충격을 줬어요.
+dishearten|Don't let one mistake dishearten you.|한 번 실수했다고 낙담하지 마세요.
+disillusion:disillusioned|The scandal disillusioned many voters.|그 추문은 많은 유권자에게 환멸을 안겼어요.
+bewilder:bewildered|The conflicting instructions bewildered us.|서로 모순되는 지시에 우리는 어리둥절했어요.
+resent|I resent being treated like a child.|아이 취급을 받으면 화가 나요.
+empathize|I can empathize with your frustration.|얼마나 답답하실지 공감해요.
+overestimate|We tend to overestimate our abilities.|우리는 자신의 능력을 과대평가하는 경향이 있어요.
+provoke|The article may provoke a lively debate.|그 기사가 활발한 논쟁을 불러일으킬 수 있어요.
+disregard|Please disregard my previous message.|앞서 보낸 메시지는 무시해 주세요.
+suppress|I tried to suppress a laugh.|웃음을 참으려고 했어요.
+contemplate|I needed time to contemplate the offer.|제안을 곰곰이 생각할 시간이 필요했어요.
+reconsider|Would you reconsider your decision?|결정을 다시 생각해 주시겠어요?
+cherish|I cherish the time we spend together.|우리가 함께 보내는 시간을 소중히 여겨요.
+misjudge:misjudged|I misjudged the distance to the shore.|해안까지의 거리를 잘못 판단했어요.
+misinterpret:misinterpreted|She misinterpreted my silence as agreement.|그녀는 제 침묵을 동의로 잘못 받아들였어요.
+mislead|The headline could mislead readers.|제목 때문에 독자들이 오해할 수 있어요.
+deceive|He tried to deceive us.|그는 우리를 속이려고 했어요.
+manipulate|She refused to let him manipulate her.|그녀는 그가 자신을 마음대로 조종하지 못하게 했어요.
+evoke:evokes|The scent evokes memories of childhood.|그 향기는 어린 시절의 기억을 불러일으켜요.
+applaud:applauded|The audience applauded the dancers.|관객이 무용수들에게 박수를 보냈어요.
+crave|Sometimes I crave a little peace and quiet.|가끔은 조용히 쉬고 싶은 마음이 간절해요.
+soothe:soothed|Her gentle voice soothed the baby.|그녀의 부드러운 목소리가 아기를 달래 줬어요.
+impose|Don't impose your views on others.|자기 생각을 남에게 강요하지 마세요.
+disguise|He tried to disguise his disappointment.|그는 실망한 기색을 감추려 했어요.
+exaggerate|She tends to exaggerate the risks.|그녀는 위험을 과장하는 경향이 있어요.
+exhaust:exhausted|The long journey exhausted us.|긴 여행으로 우리는 기진맥진했어요.
+dismayed|We were dismayed by the sudden change.|갑작스러운 변화에 우리는 당혹스러웠어요.
+bittersweet|Graduation was a bittersweet moment.|졸업은 기쁘면서도 아쉬운 순간이었어요.
+tactful|She found a tactful way to decline.|그녀는 상대의 기분을 상하지 않게 거절할 방법을 찾았어요.
+overdue|My library books are overdue.|도서관 책 반납 기한이 지났어요.
+inclined|I'm inclined to agree with you.|당신 의견에 동의하는 쪽으로 마음이 기울어요.
+perplexed|He looked perplexed by the question.|그는 질문을 듣고 난감해 보였어요.
+withdrawn|She was quiet and withdrawn at school.|그녀는 학교에서 조용하고 내성적이었어요.
+receptive|The team was receptive to new ideas.|그 팀은 새로운 아이디어를 잘 받아들였어요.
+vivid|I have a vivid memory of that afternoon.|그날 오후의 기억이 생생해요.

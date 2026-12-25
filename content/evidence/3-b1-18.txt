@@ -1,0 +1,68 @@
+base-material|자료|WIbEFIyyMVaq9EsB
+base-chain|체인점|j7XlWYPNEk7gQkyj
+base-match|어울리다|iS-PHyruE101FasR
+base-reception|수신 상태|3Df1KNtwQ5ycwEuh
+base-officer|공무원|dy2mOjrDMY3zV0Pm
+base-officer|장교|gwkBNVovZbnUni3_
+base-transfer|송금|4qCCusZhnEbGQP_3
+base-connection|관계|EsKnPwZW62JyD0U-
+base-harbor|항구|UheTJk6Y0vOadwA-
+base-request|요청하다|EAqrIbJUqF6E-vfH
+base-wander|돌아다니다|0OW-UNG-vN3aT6-q
+base-contest|대회|EBKfU5doInPpv5vk
+base-prize|상|4MOO-YQTui3rcXvk
+base-ability|능력|LnrcYuUJ0Ls7MzL4
+base-publish|게시하다|6gtWV_Pu5RxjPQa2
+base-subject|주어|1442MQa72_D6tdVH
+base-term|용어|PWhEAI7ypppmJxal
+base-present|현재의|EV9GnavuPS1gdpIM
+base-diploma|졸업장|GC8IrGb5rn_JPVR2
+base-improvement|향상|t170ZvNFypMWB8B0
+base-behavior|행동|PmwWutn3GsO4SdYp
+base-theory|이론|sUQymUpWuhj9tPt0
+base-experiment|실험|YIA1S2RfYTDWeC7Y
+base-statement|진술|SCeHHU4agg-QiedH
+base-idiom|관용구|vJuZtzEzg7WVUzfV
+base-tense|시제|RlGNhe3H_PeLhDf7
+base-period|마침표|hYUM1qTs9UeZFgnt
+base-formal|격식을 갖춘|D7SMUwSK2McVBGsG
+base-informal|격식 없는|W8F8adHkWKVIO4ci
+base-complex|복잡한|rZB3a2fmIzxaJ-ul
+base-head|본부장|aW2fp39bPEaqXqnX
+base-designer|디자이너|wskhe9KktVdZJ8z9
+base-client|고객|b6IgSAaoAZJsgFyF
+base-contact|연락|86jGcWl36uGax3ZZ
+base-current|현재의|0e0B7Rs_5SVuLf7l
+base-junior|하급의|uRtrupIEkxBrs_aD
+base-power|권력|R87Bkr8O56BwgIfh
+base-database|데이터베이스|YLLsfvF35bVxvQo6
+base-tap|톡 누르다|KixMsyl3Tgz7yPGN
+base-secure|안전한|4T03Ehw6IWKaM0bO
+base-fist|주먹|Xo8Wftn9QM40KMl2
+base-infection|감염|LidxZ-fMAO2qfzk8
+base-mark|자국|8vUyLzYIbl_scB9D
+base-lawn|잔디밭|vKp82TOBIWNTpDOp
+base-democracy|민주주의|GIRoYThncDpOweTO
+base-navy|해군|xtPqZLX7mJ0Lc4Dt
+base-robbery|강도 사건|u5c1UpwtEQbv92ns
+base-robber|강도|PpzLG4TaoPtnz9BK
+base-stamp|도장을 찍다|DUF5ojZVZ1wPRnp1
+base-relation|관계|qw5g103jd8jL58Lh
+base-adulthood|성인기|nIiLpa5SpZaZprmi
+base-ungrateful|감사할 줄 모르는|73ae_0hFixqlqnyt
+base-devote|바치다|M4QHeEzoTaihoLeL
+base-panel|조작판|x7e3RZRrw_blA4qb
+base-visibility|공개 범위|UfKkdoglWuaIlw7p
+base-prompt|지시문|kcE0G-CwuuPx1TIu
+base-protected|보호된|5Y-eUpVo7tneaIFV
+base-bore|지루한 사람|-ov_laLGa7rB7JWi
+base-trainee|연수생|unmZiOU3ECF0iPQX
+base-unreliable|믿을 수 없는|IDKtC2oKepLx9yyC
+base-riverbank|강둑|FcqlmDy-TGyzX4Sz
+base-boulder|큰 바위|Rwe8QNRrHia3Oe75
+base-lean|기대다|ufZ-l8TWEF5f-fmz
+base-swarm|무리|7VTDu9jwfewDOkVv
+base-kicker|공을 차는 선수|5X0giUaD3od5x0z7
+base-squad|선수단|bs4e79J5edGUyFmC
+base-counterclockwise|시계 반대 방향으로|3UJ4F0ppq9YPl2Vk
+base-declaration|신고|FXRkBycIKeZr-SLl

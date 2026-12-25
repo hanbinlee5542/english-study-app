@@ -1,0 +1,152 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@6
+base-pragmatic|실용적인|0|1lccn4k
+base-anomaly|이례적인 현상|0|1v93ziu
+base-fallacy|오류|0|idn71u
+base-paradox|역설|0|s151te
+base-dichotomy|이분법|0|ywizp
+base-discourse|담론|0|he1z1i
+base-paraphrase|바꾸어 쓴 표현|0|5mfogq
+base-substantiate|입증하다|0|7sn1sy
+base-corroborate|뒷받침하다|0|mglv0a
+base-refute|반박하다|0|1lhcfbq
+base-elucidate|명료하게 설명하다|0|1n4zuki
+base-delineate|윤곽을 그리다|0|1nkghcs
+base-contextualize|맥락 속에서 설명하다|0|10x0mpk
+base-unequivocal|명백한|0|v83mnn
+base-convoluted|복잡하게 얽힌|0|4a3pro
+base-inconclusive|결론이 나지 않은|0|14wmhgf
+base-pedagogical|교육학적인|0|1mdxxty
+base-counterintuitive|직관에 어긋나는|0|2pfbbt
+base-insolvency|지급 불능|0|utiioz
+base-attrition|자연 감소|0|5aobv6
+base-discretion|재량|0|yfdb2t
+base-discretion|신중함|0|1tjwkf7
+base-prerogative|특권|0|1mcezly
+base-counterpart|상대방|0|u6mk8r
+base-stipulate|명시하다|0|17erhx1
+base-expedite|신속히 처리하다|0|p7x1ts
+base-outsource|외부에 위탁하다|0|18djmta
+base-undermine|약화시키다|0|1tn2bai
+base-surpass|능가하다|0|1efbos7
+base-interoperability|상호 운용성|0|y0zqhe
+base-disruption|중단|0|rbhto6
+base-granularity|세분성|0|1ybsgj6
+base-proprietary|독점적인|0|teuqz3
+base-intermittent|간헐적인|0|16kpzyi
+base-obsolete|구식의|0|wyx7sr
+base-prognosis|예후|0|18etyrt
+base-pathogen|병원체|0|dtp6
+base-remission|증상 완화|0|1b04psu
+base-ailment|질환|0|1l6l69
+base-convalescence|회복기|0|1xmkrdo
+base-relapse|재발|0|140ibx2
+base-exacerbate|악화시키다|0|1asizfw
+base-dormant|휴면 상태의|0|1orege9
+base-unfazed|동요하지 않는|0|umxgf0
+base-inconsolable|위로할 수 없을 만큼 슬픈|0|1xszmzg
+base-nonchalant|태연한|0|tinivi
+base-poignant|가슴을 저미는|0|125dszk
+base-wistful|아쉬워하는|0|rdj8jp
+base-contrite|뉘우치는|0|jeyhw1
+base-aloof|냉담한|0|967bow
+base-culpability|과실 책임|0|h9ksle
+base-constitutionality|합헌성|0|kzc68y
+base-recourse|의지할 수단|0|nv4dgr
+base-arbitrariness|자의성|0|1e5t07h
+base-admissibility|증거 능력|0|1wcapqn
+base-hearsay|전해 들은 말|0|1tluqgr
+base-perjury|위증|0|1wyasey
+base-codification|성문화|0|r5wz80
+base-exonerate|무죄임을 밝히다|0|1xivdjp
+base-vindicate|정당성을 입증하다|0|1rzw0n8
+base-codify|법으로 명문화하다|0|p3f9sk
+base-annul|무효로 하다|0|1uh64f
+base-infringe|침해하다|0|13ox13h
+base-contravene|위반하다|0|grt08v
+base-admissible|증거로 인정되는|0|1nmxa29
+base-inadmissible|증거로 인정되지 않는|0|1j1eiez
+base-vested|기득권이 있는|0|u1xv8k
+base-remedial|구제를 위한|0|1fn1ngi
+base-retroactive|소급 적용되는|0|vtv2b6
+base-legislative|입법의|0|wy60ug
+base-gentrification|젠트리피케이션|0|2a91qa
+base-unanimity|만장일치|0|giz6a5
+base-quorum|의사 정족수|0|l9sma4
+base-disillusionment|환멸|0|i02seo
+base-patriotism|애국심|0|1eyaw3m
+base-grassroots|풀뿌리 대중|0|1xwon9s
+base-impeachment|탄핵|0|1noihwx
+base-intolerance|불관용|0|1fr7nz
+base-legitimacy|정당성|0|1mgmayr
+base-disarmament|군축|0|ci206f
+base-amplification|증폭|0|1nsn0ri
+base-resettlement|재정착|0|1nqvsc1
+base-disclosure|공개|0|u5kbp5
+base-marginalize|소외시키다|0|9r4sp3
+base-arbitrate|중재하다|0|cn2ipc
+base-preclude|불가능하게 하다|0|nr5sv
+base-stigmatize|낙인을 찍다|0|tmff67
+base-encroach|침범하다|0|1qgp2sl
+base-curtail|축소하다|0|1dhkcdm
+base-deter|억제하다|0|tplpha
+base-entrench|확고히 하다|0|1t61rqb
+base-safeguard|보호하다|0|1ajpqf0
+base-convene|소집하다|0|19koc8y
+base-devolve|권한을 이양하다|0|1cvs1t
+base-dismantle|해체하다|0|1dpacay
+base-egalitarian|평등주의의|0|1qo5vd
+base-bilateral|양측의|0|zmkd1f
+base-multilateral|다자간의|0|phdsj3
+base-exclusionary|배제하는|0|1p91edi
+base-disproportionate|불균형한|0|zp0yir
+base-authoritative|권위 있는|0|spnvkd
+base-discriminatory|차별적인|0|1s5eo8b
+base-incitement|선동|0|1g6ackr
+base-presumption|추정|0|4bj3uw
+base-purview|권한 범위|0|x0lqoz
+base-proportionality|비례성|0|1uik3xj
+base-enforceability|집행 가능성|0|vdbd12
+base-complacency|안주|0|3i8juk
+base-impede|방해하다|0|oswa
+base-preempt|선수를 치다|0|1m0isfv
+base-stifle|억누르다|0|15yqebq
+base-subvert|전복하다|0|50i2sn
+base-outweigh|능가하다|0|wig961
+base-consequential|중대한|0|1v41pws
+base-onerous|부담이 큰|0|9s2mqh
+base-abstention|기권|0|1d16ee9
+base-foreclosure|담보권 실행|0|15lcz2s
+base-backlog|밀린 일|0|11rcrvi
+base-rebuttal|반박|0|gvrphq
+base-justification|정당화|0|1nmkefe
+base-repudiation|거부|0|vo35x1
+base-assertion|주장|0|ereqw4
+base-irreversible|돌이킬 수 없는|0|1y9w91g
+base-unfounded|근거 없는|0|z22ssm
+base-arbitrage|차익 거래|0|bw44t3
+base-amortization|분할 상환|0|88elie
+base-stewardship|관리 책임|0|9mnutx
+base-macroeconomics|거시 경제학|0|1o33zqh
+base-microeconomics|미시 경제학|0|ps6u62
+base-irregularity|부정 행위|0|1ps6g7r
+base-misappropriation|부정 사용|0|sxtodl
+base-speculation|투기|0|1c75kev
+base-stalemate|교착 상태|0|i8jegk
+base-overstate|과장하다|0|1rr2d6b
+base-understate|축소해서 말하다|0|1mdn0h4
+base-circumvent|우회하다|0|wp6xmh
+base-reap|거두다|0|10qwcj9
+base-retrench|지출을 줄이다|0|o55tqz
+base-stringent|엄격한|0|199c57j
+base-meritocratic|능력주의의|0|1djq16s
+base-untenable|유지하기 어려운|0|q5cc8n
+base-imperative|반드시 필요한|0|mddwbe
+base-imminent|임박한|0|skwwyx
+base-fidelity|충실도|0|1ns6414
+base-imperceptible|알아차리기 어려운|0|19t1es
+base-downstream|후속 단계의|0|19kagd9
+base-intrusive|침해적인|0|fmj6gt
+base-spurious|허위의|0|jqwauo
+base-pupa|번데기|0|1vrmobp
+base-afforestation|조림|0|14tkfum

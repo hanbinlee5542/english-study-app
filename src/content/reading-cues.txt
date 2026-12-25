@@ -1053,7 +1053,7 @@ statement|성명|issued/released a @;official/public/joint @
 statement|명세서|bank/card/monthly @
 clerk|점원|store/sales @;the @ told/helped
 clerk|사무원|desk/office/bank/court @
-original|원래의|@ receipt/price/form/plan/packaging
+original|원래의|@ receipt/price/form/plan/packaging;keep/lost/have the @ receipt/price/form/plan/packaging
 original|독창적인|@ idea/ideas/song/story/design
 original|원본|keep/lost/have the @;the @ and a
 tag|꼬리표|price on the @;price @;remove the @
@@ -5023,3 +5023,3746 @@ heat|데우다|^ can i @ this up in
 heat|더위|in the sweltering @ $
 orange|오렌지|i put the @ peel in the;you like some @ marmalade on your
 shipping|배송|we'll refund the @ fee $;you charge for @ and handling $
+reading|읽기|^ the @ material is available;more time to @ $
+national|전국적인|part of a @ chain $
+national|국가의|he made the @ squad $
+tie|넥타이|^ does this @ match my shirt
+tie|묶다|the wall to @ his shoe $
+cell|셀|edit a protected @ in this spreadsheet
+customs|세관|^ a @ officer checked my;i submit my @ declaration $
+bank|은행|^ the @ transfer went through;hurt in the @ robbery $
+event|사건|between the two @=events $
+fishing|낚시|^ @ boats were coming
+fish|낚시하다|two boys were @=fishing on the riverbank
+copy|사본|can request a @ by email $;please stamp both @=copies of the form
+narrow|좁은|wandered through the @ streets after dinner;boulder blocked the @ path $
+second|두 번째|^ i won @ prize in a
+post|게시물|can publish the @ now $;visibility of my @=posts $
+sentence|문장|subject of this @ $;end of the @ $
+mean|의미하다|this technical term @ $
+mean|의도하다|^ i don't @ to sound ungrateful
+well|잘|present system works @ $
+address|주소|to my new @ $;what's your current @ $
+writing|쓰기|improvement in your @ $;^ read the @ prompt carefully $
+discuss|논의하다|^ we @=discussed how children learn;^ we @=discussed what democracy means
+test|시험하다|an experiment to @ the theory $
+witness|목격자|^ the @ gave a statement;^ the @ described the jacket
+past|과거|verb in the @ tense $
+past|지나서|of bees flew @ us $
+greeting|인사|^ is this @ formal or informal
+department|부서|head of our @ $;week in each @ $
+sketch|스케치|designer sent three @=sketches to the client
+still|여전히|^ we're @ in contact $;is my name @ in your database
+party|정당|^ the @ came to power
+party|파티|real bore at @=parties $
+button|버튼|tap the blue @ to continue $;^ the @=buttons are on the
+connection|연결|^ is this @ secure $;^ the internet @ here is unreliable
+hand|손|slowly open your @ $;^ move your @ counterclockwise $
+miss|놓치다|^ i @=missed the concert because;^ the kicker @=missed a field goal
+leave|남기다|^ the strap @=left a red mark;^ someone @=left a red ball
+rock|바위|ankle on those @=rocks $;grew on the @=rocks $
+record|기록|of my medical @=records $
+debate|토론|^ the @ was about the;came to the @ $
+meeting|회의|to the town @ $
+fan|선풍기|coming from the @ $
+fan|팬|^ @=fans gathered to mourn
+call|전화하다|i should have @=called you sooner $
+later|나중에|would call me @ $;airborne an hour @ $
+rent|빌리다|^ she @=rents a small flat;^ i @=rented a paddleboard at;^ we @=rented tableware for the
+rent|임대료|sharp rise in @ $
+cabin|오두막|and reached the @ at dusk $
+pool|수영장|^ the @=pool's depth is marked;^ the municipal @ opens in june
+lead|이어지다|a stone pathway @=leads to the pond
+high|높이|the koala slept @ up in a
+high|높은|accessories is surprisingly @ $;soprano sang the @=highest part $
+cloud|구름|^ dark @=clouds gathered over the
+spot|발견하다|patterns easier to @ $;^ we @=spotted an alligator near
+ring|반지|gave me a @ made of pure;^ the @ came in a
+building|건물|visited the parliament @ $;family donated the @ to the town
+own|자신의|to choose my @ hours $;story in your @ words $
+raise|모금하다|^ we're @=raising money for charity
+raise|올리다|^ @ the pitch of
+player|선수|^ the @=players showed great team;^ two @=players tackled the runner
+hidden|숨겨진|map to a @ treasure $;the beach was @ behind the sand
+point|점|team is two @=points ahead $;he won the @ with a volley
+warm|따뜻한|gave me a @ greeting at the;^ @ air comes through
+hope|희망하다|^ i @ i didn't seem;^ i sincerely @ you'll visit us
+leave|떠나다|machine before it @=leaves the factory $
+leaf|잎|is full of @=leaves $
+charge|요금|prices exclude delivery @=charges $
+report|보고서|i'll proofread your @ after lunch $;^ the final @ is due on
+backup|백업|folder from yesterday's @ $
+key|핵심적인|she was a @ figure in the
+key|열쇠|close-up of a @ $
+ask|요청하다|^ the importer @=asked the exporter for
+refund|환불하다|when will you @ the overpayment $
+refund|환불|and get a @ for the difference
+order|주문|i cancel the @ without a penalty
+order|순서|names in reverse @ $
+port|항구|inspection at the @ $;area near the @ $
+lining|안감|^ is the @ nylon or polyester
+ticket|표|queue up for @=tickets $;gave the unused @=tickets to our friends
+better|더 좋은|the playground needs @ drainage $;this room needs @ ventilation $
+tour|관광|but the afternoon @ is voluntary $
+course|강좌|which of these @=courses are required $;in the evening @ $
+too|너무|^ it was @ gusty to play;is a bit @ touristy for me
+wave|파도|^ a @ splashed seawater onto
+park|공원|^ a @ ranger showed us
+hot|뜨거운|noodles in a @ wok $;burner is still @ $
+bronze|청동|^ @ contains copper and;^ @ is an alloy
+open|열린|keep the door @ $;the botanical garden @ today $
+match|어울리다|the blue bedspread @=matches the curtains $
+match|경기|to win the @ $
+trip|여행|duration of the @ $;was a spontaneous @ with friends $
+drive|저장 장치|photos on this @ $
+broadcast|방송|watching a live @ $
+confusing|혼란을 주는|find the story @ $
+net|그물|bird from the @ $
+bin|쓰레기통|goes in this @ $
+upset|속상한|appears to be @ $
+share|나누다|you like to @ an appetizer $;^ we @=shared a plate of
+rise|오르다|^ steam @=rose from my cup
+late|늦게|avoid eating too @ at night $
+fries|감자튀김|^ the @ are crispy on
+application|신청서|^ your @ is under review
+pants|바지|^ wide @ are a popular
+sound|소리|^ @ travels through the
+other|다른|need to explore @ possibilities $
+gap|차이|^ the @ between the teams
+identity|신원|^ the @ of the artist
+close|닫다|^ @ the application and
+coding|코딩|the school added @ to the curriculum
+campaign|캠페인|^ the new @ produced a great
+draft|초안|on my first @ $
+term|용어|definition of this @ $
+short|짧은|argument for a @=shorter workweek $
+issue|쟁점|we'll debate the @ tomorrow $
+circle|원|let's form a @ $
+process|과정|step in the @ $
+storage|저장 공간|the lack of @ space $
+contract|계약|copy of the @ $
+may|~일지도 모른다|^ prices @ increase next year
+request|요청|i handle customer @=requests $
+goal|목표|over our financial @=goals for the year
+impact|영향|at the economic @ of the festival
+home|집|on working from @ $
+check|수표|i deposit this @ here $
+memory|기억|between sleep and @ $
+account|계정|^ link your @ to the app
+decline|거절하다|^ they @=declined to comment on
+spanish|스페인어|native speaker of @ $
+game|게임|at a small @ studio $
+review|후기|replied to my @ $
+switch|스위치|function of this @ $
+repair|수리|the warranty cover @=repairs $
+recognize|알아보다|i almost didn't @ you without your
+draw|그리다|^ the surgeon @=drew a diagram for
+pack|짐을 싸다|^ did you @ the thermometer $
+right|오른쪽의|can't bend my @ knee all the
+safe|안전한|to hear you're @ $
+serve|제공하다|an hour before @=serving $
+swimming|수영|^ which @ stroke do you
+ending|결말|^ the @ might shock you
+when|할 때|twins behave differently @ they're apart $
+voice|목소리|^ a cheerful @ greeted me at
+view|전망|^ the @ from our hotel
+bright|밝은|are sensitive to @ light $
+counter|조리대|tray on the @ $
+improve|개선하다|the new bridge @=improved the flow of
+low|낮은|the beach at @ tide $
+ground|땅|hole in the @ $
+like|처럼|robot waved just @ a human $
+play|놀다|young chimpanzee was @=playing with a stick
+pick|따다|^ we @=picked peaches at a
+error|오류|i checked the @ log $
+sole|신발 밑창|^ the @=soles of these boots
+field|들판|middle of the @ $
+final|결승전|nation watched the @ $
+expression|표현|origin of this @ $
+officer|경찰관|^ two @=officers guard the entrance
+refuse|거절하다|play the hero @=refuses to carry a
+question|질문하다|^ the police @=questioned a suspect $
+report|신고하다|^ i @=reported the theft of
+near|근처에|for affordable housing @ campus $
+shelter|피난처|donation to the @ $
+return|돌아오다|the sailor's spirit @=returns each winter $
+interview|인터뷰하다|a local journalist @=interviewed the shop owner
+sink|싱크대|out of the @ $
+detail|세부 사항|out any unnecessary @=details $
+sound|들리다|^ his apology @=sounded insincere to me
+smile|미소|to fake a @ $
+major|주요한|didn't reveal any @ problems $
+scale|규모|to comprehend the @ of the problem
+glasses|안경|i left my @ right here $
+priest|사제|^ the @ blessed the couple
+interview|인터뷰|^ our @=interviews became the basis
+file|제출하다|^ i @=filed an insurance claim
+original|원래의|to see the @ invoices $
+speaker|발표자|moderator gave each @ two minutes $
+award|상|students won an @ for their civic
+support|지지|proposal received widespread @ $
+stick|막대기|a bundle of @=sticks $
+regular|정기적인|he's been a @ patron of this
+handling|취급|for shipping and @ $
+place|주문하다|^ can i @ a preorder for
+sale|할인 판매|during a big @ $
+belt|허리띠|^ the wide @ changes the silhouette
+filling|속재료|^ the @ is made of
+drink|음료|you put these @=drinks on my tab
+leak|누수|you see a @ $
+reduce|줄이다|^ heavy fog @=reduced visibility on the
+thanks|감사|a gesture of @ $
+fail|실패하다|^ the upload @=failed because of a
+secret|비밀의|our leader by @ ballot $
+journal|일지|i kept a @ under my bed
+downtown|도심의|moved from a @ apartment to a
+organize|정리하다|^ the students @=organized a discussion on
+access|접근|report highlights unequal @ to education $
+lower|낮추다|was unwilling to @ the rent $
+empty|비어 있는|train was surprisingly @ for a friday
+missing|빠진|news of the @ dog $
+present|선물|eagerly opened their @=presents $
+character|등장인물|^ the @ spends a night
+waste|폐기물|^ plastic @ is a threat
+fund|기금|^ the @ provides school supplies
+clean|청소하다|a maid to @ the house $
+law|법|typist at a @ firm $
+fast|빠른|makes data entry @=faster $
+picture|사진|to describe a @ $
+host|진행자|^ the @ heard the director's
+shell|껍데기|^ we collected @=shells along the seashore
+save|구하다|^ a lifeguard @=saved the boy from
+several|몇몇의|we drove through @ small inland towns
+help|돕다|fulfilled when i @ new students settle
+top|맨 위|is in the @ drawer $
+rush|서두르다|rice when i @ $
+pack|포장하다|^ i @=packed a bowl of
+stairs|계단|^ the @ creak when i
+board|판|hole in the @ $
+setting|설정|who changed the @ on the thermostat
+deck|야외 나무 바닥|plank on the @ $
+globe|지구본|^ a @ is a sphere
+slip|슬쩍 넣다|^ i @=slipped the envelope through
+case|케이스|^ the @ is lined with
+label|라벨|^ the @ left some adhesive
+log|통나무|^ the @=logs went straight to
+protest|시위|^ the @ ended peacefully $
+tie|묶다|^ she @=tied the ribbon in
+travel|여행하다|have you ever @=traveled solo $
+teamwork|팀워크|classic example of @ $
+display|표시하다|^ the gallery @=displays artwork by local
+joke|농담|scriptwriter added a @ to the scene
+next|다음의|baton to the @ runner $
+exercise|운동|repetitions of this @ $
+finish|마치다|^ please @ your classwork before
+measure|측정하다|^ @ this angle with
+chair|의자|we moved the @=chairs into a semicircle
+meaning|의미|to change the @ of the word
+trust|신뢰|^ @ is at the
+smell|냄새가 나다|^ the potatoes @ of garlic and
+smoke|훈제하다|you ever tried @=smoked herring $
+rest|나머지|we used the @ of the meatloaf
+never|결코 ~않다|^ @ leave your bags
+bill|계산서|included in the @ $
+area|지역|the passenger drop-off @ $
+explore|탐험하다|went ashore to @ the village $
+wake up|잠에서 깨다|i @ to the sound of cows
+put on|입다|@ my name tag
+turn down|낮추다|@ the bass
+experience|경험|do you have @ in sales $
+sales|영업|have experience in @ $;of experience in @ $
+that|그|ready to take @ risk $;^ @ video appeared in;^ @ long walk gave;^ @ last goal gave
+risk|위험|to take that @ $
+regular|일반적인|this truck take @ gas $
+gas|휘발유|truck take regular @ $
+can|할 수 있다|^ @ this computer run;only the captain @ order us to;lack of sleep @ lead to mistakes
+program|프로그램|computer run the @ $
+captain|선장|^ only the @ can order us
+stop|멈추다|order us to @ $
+picture|사진|^ the @ is clear even;we took this @ at a family
+even|심지어|picture is clear @ in low light
+low|낮은|clear even in @ light $
+light|빛|even in low @ $
+video|영상|^ that @ appeared in my;made a short @ to promote the
+appear|나타나다|^ that video @=appeared in my feed
+get|주문하다|^ can i @ tofu instead of
+chicken|닭고기|tofu instead of @ $
+label|라벨|^ the @ lists the amount
+list|나열하다|^ the label @=lists the amount of
+show|보여주다|^ the menu @=shows how many calories
+dish|요리|are in each @ $
+walk|산책|^ that long @ gave me quite
+keep|보관하다|^ we @ oats and barley
+separate|분리된|and barley in @ jars $;and private lives @ $
+have|먹다|^ i @=had a warm biscuit
+warm|따뜻한|i had a @ biscuit with butter
+butter|버터|spread a little @ on each slice
+slice|얇은 조각|butter on each @ of bread $
+run|이어지다|^ a river @=runs across the plain
+across|가로질러|a river runs @ the plain $
+game|경기|we tied the @ in the last
+last|마지막의|game in the @ minute $;^ that @ goal gave us
+one|하나|^ i need @ more credit to;we still have @ more option $;our stay by @ night $;space counts as @ character $;^ let's read @ more chapter before
+more|더|i need one @ credit to graduate;still have one @ option $;let's read one @ chapter before bed
+spend|쓰다|^ we @ very little on
+very|매우|^ we spend @ little on advertising
+little|조금의|we spend very @ on advertising $
+get|받다|^ do i @ cashback on online
+order|주문|cashback on online @=orders too $
+too|역시|on online orders @ $
+have|있다|^ we still @ one more option;^ we @ another round of
+bike|자전거|came off my @ again $;for a used @ $
+should|해야 한다|^ where @ we advertise the
+sale|할인 판매|we advertise the @ $
+short|짧은|we made a @ video to promote;putting on a @ ballet for their
+event|행사|to promote the @ $
+could|해도 될까요|^ @ i reserve a;^ @ we extend our
+window|창문|table by the @ $;us by the @ $
+that|저것|^ @ seems like a
+glasses|안경|^ are those @ still fashionable $
+still|여전히|are those glasses @ fashionable $;^ my grandparents @ farm this land
+could|해 주시겠어요|^ @ you seat us
+land|땅|still farm this @ $
+first|첫 번째의|^ the @ flowers are a;lost in the @ round of the;team handle its @ defeat $;to publish her @ novel in may
+spring|봄|a sign of @ $
+save|저장하다|^ @ a copy on
+copy|사본|^ save a @ on an external
+use|사용하다|^ we @ gas for cooking;^ i'll @ a map to
+cook|요리하다|use gas for @=cooking $
+have|경험이 있다|^ she @=has five years of
+mistake|실수|can lead to @=mistakes $;^ the @ damaged public trust
+keep|유지하다|^ he @=keeps his public and
+life|삶|public and private @=lives separate $
+her|그녀의|^ @ post is public;my opponent changed @ strategy halfway through;plan to publish @ first novel in
+post|게시물|^ her @ is public $
+trust|신뢰|mistake damaged public @ in the bank
+bank|은행|trust in the @ $
+answer|대답|^ round your @ to the nearest
+near|가까운|answer to the @=nearest whole number $
+another|또 하나의|^ we have @ round of interviews
+interview|면접|another round of @=interviews next week $
+run|운영하다|does the hotel @ a free airport
+free|무료인|hotel run a @ airport shuttle $
+have|갖추다|^ the resort @=has a spa with
+natural|천연의|a spa with @ hot springs $
+hot|뜨거운|spa with natural @ springs $
+spring|샘|with natural hot @=springs $
+cover|부담하다|the travel insurance @ lost luggage $
+lose|잃다|travel insurance cover @=lost luggage $
+old|오래된|ran into an @ acquaintance at the;^ we used @ maps to decorate
+rent|빌리다|^ can we @ camping equipment here
+camping|캠핑|can we rent @ equipment here $
+terminal|터미널|^ which @ handles domestic flights
+handle|처리하다|^ which terminal @=handles domestic flights $
+trip|여행|^ the actual @ took longer than
+take|걸리다|the actual trip @=took longer than we
+seat|좌석|^ the @ was so uncomfortable;to upgrade my @ $
+change|변하다|^ the landscape @=changed as we drove
+as|하면서|the landscape changed @ we drove north
+cost|비용이 들다|much would it @ to upgrade my
+after|후에|^ @ years of traveling
+travel|여행하다|after years of @=traveling they settled in
+identity|정체성|about race and @ $
+join|참여하다|^ my dad @=joined a cycling club
+cycling|자전거 타기|dad joined a @ club $
+space|공간|^ each @ counts as one
+as|로서|each space counts @ one character $
+hold|열다|^ we @=held a collection for
+shelter|피난처|collection for the @ $
+debate|토론|part in the @ $
+lose|지다|the defending champion @=lost in the first
+national|전국적인|is hosting the @ swimming championship this
+swimming|수영|hosting the national @ championship this year
+change|바꾸다|^ my opponent @=changed her strategy halfway
+match|경기|halfway through the @ $
+goal|골|^ that last @ gave us a
+narrow|좁은|gave us a @ victory $
+handle|대처하다|did the team @ its first defeat
+climbing|등반|^ @ takes both strength
+take|필요로 하다|^ climbing @=takes both strength and
+next|다음의|^ my @ challenge is to
+finish|마치다|challenge is to @ a marathon $
+put on|공연하다|the kids are @ a short ballet
+hard|어려운|the plot was @ to follow $
+follow|따라가다|was hard to @ $
+have|품다|a child i @=had a fantasy about
+about|관하여|had a fantasy @ living on the
+live|살다|a fantasy about @=living on the moon
+leave|남기다|^ the ending @=leaves room for a
+room|공간|the ending leaves @ for a sequel
+ending|결말|^ the @ leaves room for
+take|사진을 찍다|^ we @=took this picture at
+could|할 수도 있다|^ the festival @ attract more visitors
+more|더 많은|festival could attract @ visitors this year
+room|방|to decorate the @ $
+plan|계획하다|^ we @ to publish her
+may|5월|first novel in @ $
+point|요점|to illustrate my @ $
+that|그|^ finishing @ project was a;math changed after @ class $;i disagree with @ statement $;^ i'd recognize @ voice anywhere $
+can|할 수 있다|^ fast speech @ be hard to;a quiet conversation @ break my concentration;^ @ a single test;the word walk @ be a verb;^ everyone @ benefit from a
+keep|보관하다|^ i @=kept my old grammar;my duty to @ these records safe
+last|마지막의|attention to the @ sentence $
+one|하나|^ there's @ detail missing from;a scale of @ to five $;can we add @ more item to;we still have @ issue to discuss;^ @ advantage of working
+more|더|^ i feel @ confident speaking in;we add one @ item to the;need to invest @ in staff training
+have|있다|^ our bank @=has a branch in;^ we still @ one issue to;^ i don't @ permission to edit
+should|해야 한다|^ which formula @ i use to
+short|짧은|handed down a @ prison sentence $;assignment is a @ essay about home;editor suggested a @=shorter title $;here is the @ commute $
+window|창문|arrangement by the @ $
+could|해 주시겠어요|^ @ you raise the
+first|첫 번째의|she was the @ queen to rule;^ our @ assignment is a;it was our @ loss of the
+spring|봄|bills decrease in @ $
+use|사용하다|formula should i @ to calculate the;^ i @ different colors to
+mistake|실수|communication helps prevent @=mistakes $
+her|그녀의|^ @ attitude toward math;the speaker by @ voice alone $;the candidate began @ campaign in may
+bank|은행|^ our @ has a branch
+answer|대답|around the correct @ $
+interview|면접|for a second @ $
+old|오래된|i kept my @ grammar book for
+trip|여행|curious about your @ $
+seat|좌석|you raise the @ a little $
+change|변하다|attitude toward math @=changed after that class
+after|후에|toward math changed @ that class $;put a comma @ this word $
+next|다음의|rule to the @ problem $
+finish|마치다|certificate when you @ the course $
+hard|어려운|speech can be @ to follow $;her father was @ for her $
+follow|따라가다|be hard to @ $
+about|관하여|a short essay @ home $;^ i'm curious @ your trip $
+more|더 많은|but i need @ practice $
+may|5월|contract ends in @ but they've offered;her campaign in @ $
+judge|판사|^ the @ handed down a
+country|나라|to rule the @ $
+fast|빠른|^ @ speech can be
+home|집|short essay about @ $
+course|강좌|you finish the @ $;end of the @ $;^ the @ covers the basics
+finish|끝내다|^ @=finishing that project was;you manage to @ so quickly $
+project|과제|^ finishing that @ was a real;an independent study @ $
+class|학급|achievement for our @ $
+fair|박람회|^ the @ was a success
+break|깨뜨리다|quiet conversation can @ my concentration $
+class|수업|changed after that @ $;^ this @ focuses on clear;taking a night @ $
+single|하나의|^ can a @ test measure intelligence
+test|시험|can a single @ measure intelligence $
+measure|측정하다|a single test @ intelligence $
+missing|빠진|there's one detail @ from the booking;^ find the @ angle in this
+booking|예약|missing from the @ $
+article|기사|summary of the @ in three sentences;^ the @ explains the scientific
+sentence|문장|article in three @=sentences $
+clear|분명한|class focuses on @ argumentation in academic;^ @ communication helps prevent
+writing|쓰기|argumentation in academic @ $;me develop my @ skills $
+book|책|my old grammar @ for reference $
+practice|연습|i need more @ $
+that|라는 것|from his expression @ he was worried;can you prove @ the two sides
+worried|걱정하는|that he was @ $
+would|해 주시겠어요|^ @ you put a
+find|찾다|^ @ the missing angle;^ i @=found a fish scale
+draw|그리다|^ @ a rectangle around
+around|주위에|draw a rectangle @ the correct answer
+correct|올바른|rectangle around the @ answer $
+rate|평가하다|^ @ it on a
+fish|생선|i found a @ scale on the
+rule|규칙|^ apply this @ to the next
+hope|희망하다|what do you @ to achieve by
+so|그렇게|manage to finish @ quickly $
+note|필기|to organize my @=notes $
+side|변|that the two @=sides are equal $
+equal|같다|two sides are @ $
+statement|진술|disagree with that @ $
+speaker|화자|you identify the @ by her voice
+voice|목소리|i'd recognize that @ anywhere $
+anywhere|어디든|recognize that voice @ $
+reading|읽기|^ @ every day helped
+would|하시겠어요|^ @ you consider taking
+ask|묻다|^ she @=asked an intelligent question
+question|질문|asked an intelligent @ about the data
+term|용어|method in simple @=terms $
+credit|학점|you can earn @ for an independent
+group|집단|front of a @ now $
+save|절약하다|^ good teamwork @=saved us time $
+time|시간|teamwork saved us @ $
+season|시즌|loss of the @ $
+review|검토하다|a consultant to @ our hiring process
+process|과정|review our hiring @ $
+title|제목|suggested a shorter @ $
+top|최고의|we invited the @ three candidates back
+back|뒤로|top three candidates @ for a second
+present|발표하다|ten minutes to @ a project $
+project|사업|to present a @ $;the basics of @ management $
+record|기록|to keep these @=records safe $
+safe|안전한|keep these records @ $
+work|일하다|paid extra for @=working overtime $;one advantage of @=working here is the
+have|가지다|^ we @ an arrangement to
+share|공유하다|an arrangement to @ the office $
+love|사랑하다|^ i @ the flower arrangement
+have|시간이 있다|^ we @ until friday to
+until|까지|^ we have @ friday to make
+discuss|논의하다|one issue to @ $
+get|~하게 하다|^ @=getting the store open
+open|열린|getting the store @ on time is
+last|마지막으로|when did you @ have your blood
+have|~하게 하다|did you last @ your blood pressure
+check|검사하다|your blood pressure @=checked $
+sales|매출|hours have on @ $;big impact on @ $
+cover|다루다|^ the course @=covers the basics of
+help|돕다|^ clear communication @=helps prevent mistakes $
+several|몇몇의|their wealth over @ generations $
+break|쉬는 시간|from a short @ $
+heating|난방|^ our @ bills decrease in
+plant|식물|^ these @=plants depend on rain
+rain|비|plants depend on @ $
+training|훈련|more in staff @ $
+last|지난|you quit your @ job $
+job|일자리|quit your last @ $
+most|가장|you seen the @ recent sales report
+report|보고서|most recent sales @ $
+club|동호회|^ the @ welcomes senior members
+member|회원|club welcomes senior @=members of the community
+contract|계약|^ my @ ends in may
+end|끝나다|^ my contract @=ends in may but
+position|직책|me a permanent @ $
+file|파일|to edit this @ $
+recycling|재활용|school launched a @ campaign $
+have|갖추다|^ the city @=has a large rail;^ this phone @=has a faster chip
+rail|철도|has a large @ network $
+take|받다|^ this function @=takes two numbers as
+as|로서|takes two numbers @ input $
+input|입력|two numbers as @ $
+have|지니다|^ the twins @ very similar facial;does your dog @ a good sense;look alike but @ very different personalities;^ the dentist @=has a very gentle
+very|매우|the twins have @ similar facial features;alike but have @ different personalities $;dentist has a @ gentle touch $;an ape with @ long arms $
+setting|설정|check your privacy @=settings before you post;to its factory @=settings $
+post|게시하다|settings before you @ $
+bike|자전거|tested the new @ lights for safety;rib in a @ accident last spring
+design|디자인|input on the @ $
+use|사용하다|^ we @ the space under;^ @ your camera to
+space|공간|we use the @ under the stairs
+stairs|계단|space under the @ for storage $
+before|전에|make a backup @ the update $;hands always shake @ a performance $;excitement the night @ the trip $;made it home @ the storm $;so peaceful just @ sunrise $;shined my shoes @ the interview $
+second|초|audio is a @ behind the video
+video|영상|second behind the @ $;dog joined the @ call $;we saw a @ of a tornado;watched a short @ about gravity on
+enter|들어가다|^ the boat @=entered a narrow channel
+narrow|좁은|boat entered a @ channel $;we explored a @ waterway by canoe
+phone|전화기|^ this @ has a faster
+fast|빠른|phone has a @=faster chip $;struggle to follow @ conversations $
+little|작은|^ this @ invention saves me
+save|절약하다|this little invention @=saves me a lot
+time|시간|a lot of @ $
+tablet|태블릿|to reset my @ to its factory
+down|아래로|^ scroll @ to see the;^ pull @ the blind to
+rest|나머지|to see the @ of the photos
+code|코드|to scan the @ $
+first|첫 번째의|who was the @ person to invent;^ the @ snowfall of the
+like|처럼|invent a machine @ this $;distant galaxy shaped @ a spiral $
+manage|해내다|^ we @=managed to secure funding
+funding|자금 지원|managed to secure @ for another year
+another|또 하나의|secure funding for @ year $
+coach|코치|^ the @ asked about my;^ our @ is strict about
+ask|묻다|^ the coach @=asked about my physical;^ she @=asked if we could
+have|있다|^ he @=has a small star;^ the museum @=has an exhibit on;^ i still @ a scar from;^ the museum @=has an old engine
+left|왼쪽의|just above his @ eyebrow $
+get|얻다|how did you @ that bruise on;how the virus @=got its name $
+that|그|did you get @ bruise on your;a scar from @ fall $;could you scratch @ itch on my;^ @ gate is made
+break|부러뜨리다|^ i @=broke a rib in
+last|지난|a bike accident @ spring $
+spring|봄|bike accident last @ $
+could|할 수 있었다|^ i @ hear my own;^ you @ hear the emotion;^ the kids @ hardly sleep with;^ we @ see colorful coral
+own|자신의|could hear my @ heartbeat in the;comfort of my @ bed $
+research|연구|of heart disease @ $;money for cancer @ $
+article|기사|^ the @ explains how the
+run|운영하다|^ my aunt @=runs a support group
+raise|모금하다|^ we @=raised money for cancer
+lose|잃다|^ my grandfather @=lost his sight in
+one|하나|his sight in @ eye $;the lobster raised @ large claw $
+have|~하게 하다|^ we @=had our hearing checked
+check|검사하다|had our hearing @=checked $
+smell|냄새|good sense of @ $;there's an unpleasant @ coming from the
+could|해 주시겠어요|^ @ you scratch that
+help|돕다|ahead of time @=helps lessen the stress
+last|마지막으로|asked when i @ took a painkiller
+take|복용하다|when i last @=took a painkiller $
+performance|공연|shake before a @ $
+run|달리다|lot when you @ $
+throughout|내내|i was conscious @ the procedure $
+procedure|시술|conscious throughout the @ $
+breathing|호흡|from his steady @ i could tell
+draw|그리다|^ she @=drew the bird with;science class we @=drew the layers of;my little sister @=drew an ape with
+single|하나의|bird with a @ stroke $;^ a @ sunbeam fell across
+take|걸리다|^ trust @=takes time to build
+build|구축하다|takes time to @ $
+room|방|^ the @ was cool and;^ the @ filled with laughter
+cool|시원한|the room was @ and pleasant $
+her|그녀의|the emotion in @ voice $;^ i appreciated @ honesty even though
+look|~해 보이다|^ the twins @ alike but have
+help|도움|to ask for @ in front of
+class|학급|of the whole @ $
+miss|그리워하다|^ i @ the comfort of
+appreciate|고마워하다|^ i @=appreciated her honesty even
+hard|어려운|the truth was @ to hear $
+mistake|실수|blame for the @ $;^ a careless @ cost us the;team for my @ $
+say|말하다|^ i regret @=saying that $
+that|저것|i regret saying @ $
+leave|남기다|the mess i'd @=left $
+her|그녀를|when i saw @ waiting alone $;wanted to compliment @ on her speech;when i called @ by the wrong
+alone|혼자|saw her waiting @ $
+trip|여행|night before the @ $
+join|합류하다|when the dog @=joined the video call
+share|공유하다|^ we @ the belief that
+that|라는 것|share the belief @ every child can;we're still hopeful @ the weather will
+can|할 수 있다|that every child @ learn to read;^ heavy rain @ cause delays on
+have|품다|^ i @ a strong desire
+travel|여행하다|strong desire to @ $
+miss|놓치다|to apologize for @=missing your show $;feel guilty about @=missing your birthday $
+show|공연|for missing your @ $
+late|늦은|didn't realize how @ it was until
+until|할 때까지|late it was @ the lights went
+that|~하는|ignore a phone @ keeps buzzing $;an old engine @ ran on coal
+keep|계속하다|a phone that @=keeps buzzing $
+result|결과|well as the @ $
+speech|연설|her on her @ $
+cook|요리하다|^ you've been @=cooking all day you
+break|쉬는 시간|you deserve a @ $
+best|최고의|i wore my @ suit to impress
+suit|정장|wore my best @ to impress the
+sign|표지판|put up a @ to warn people
+step|계단|about the loose @ $
+follow|따라가다|still struggle to @ fast conversations $
+get|~해지다|the kids were @=getting impatient in the;^ i @=got confused when the;my little brother @=gets jealous when i
+line|줄을 선 사람들|in the long @ $
+name|이름|when the street @=names changed $;by the wrong @ $
+change|변하다|the street names @=changed $
+about|관하여|i feel guilty @ missing your birthday;coach is strict @ being on time;i feel awful @ forgetting our lunch;a short video @ gravity on the
+wave|흔들다|was embarrassing to @ at a complete
+complete|완전한|wave at a @ stranger by mistake
+home|집으로|we made it @ before the storm
+play|놀다|jealous when i @ with the dog
+switch|바꾸다|be willing to @ seats with me
+seat|좌석|willing to switch @=seats with me $;save me a @ $
+find|여기다|^ i @ it relaxing to
+rain|비|to watch the @ $;^ @ beat against the;^ heavy @ can cause delays
+tip|팁|was a generous @ for such a
+short|짧은|for such a @ ride $;we watched a @ video about gravity
+take|가져가다|of me to @ the last slice
+last|마지막의|to take the @ slice $
+slice|얇은 조각|take the last @ $
+game|경기|cost us the @ $
+blame|탓하다|it's unfair to @ the whole team
+temperature|기온|^ the @ dropped to negative
+degree|도|to negative five @=degrees $
+issue|쟁점|talked about social @=issues in class $
+class|수업|social issues in @ $;^ in science @ we drew the
+plan|계획|forgetting our lunch @=plans $
+sink|싱크대|coming from the @ $
+so|그렇게|the lake is @ peaceful just before
+still|여전히|^ we're @ hopeful that the
+key|열쇠|this is the @ that opens the
+gate|대문|that opens the @ $;^ that @ is made of
+meet|만나다|if we could @ on friday $
+beat|두드리다|^ rain @ against the window
+window|창문|beat against the @ $
+have|가지다|^ the company @=has stores throughout the
+store|상점|the company has @=stores throughout the country
+country|나라|stores throughout the @ $;stretches across two @=countries $
+around|주위에|wind the string @ the stick $
+stick|막대기|string around the @ $
+water|물|^ @ flows from a
+flow|흐르다|^ water @=flows from a spring
+join|참여하다|across the globe @=joined the event $
+event|행사|globe joined the @ $
+interview|면접|shoes before the @ $
+across|가로질러|single sunbeam fell @ my pillow $;mountain range stretches @ two countries $;a hare raced @ the snowy field
+early|일찍|the year came @ $
+cross|건너다|of a tornado @=crossing a field $
+field|들판|tornado crossing a @ $;across the snowy @ $
+smoke|연기|^ @ from a nearby
+orange|주황색의|turned the sky @ $
+high|높은|^ the @=highest peak was still
+cover|덮다|peak was still @=covered in snow $
+snow|눈|still covered in @ $
+cloud|구름|^ @=clouds hid the mountaintop
+fishing|낚시|^ @ boats were returning
+return|돌아오다|fishing boats were @=returning to the bay
+explore|탐험하다|^ we @=explored a narrow waterway
+old|오래된|museum has an @ engine that ran;swing from an @ oak tree $
+engine|엔진|has an old @ that ran on
+earth|지구|the layers of @=earth's atmosphere $
+picture|사진|^ the @ shows a distant
+show|보여주다|^ the picture @=shows a distant galaxy
+park|공원|^ the @ is home to
+several|몇몇의|is home to @ endangered species $
+endangered|멸종 위기에 처한|home to several @ species $
+branch|나뭇가지|beaver dragging a @ across the stream
+across|건너서|dragging a branch @ the stream $
+warm|따뜻한|resting on a @ rock $
+rock|바위|on a warm @ $
+raise|올리다|^ the lobster @=raised one large claw
+glass|유리|coral through the @ bottom of the
+gray|회색의|^ a @ fin broke the
+love|사랑하다|^ i @ the smell of
+rain|비가 오다|trees after it @=rains $
+hang|걸다|^ we @=hung a swing from
+delay|지연|rain can cause @=delays on this train
+other|다른|do you think @ planets like ours;availability at your @ stores $
+like|처럼|think other planets @ ours exist $
+down|아래로|paper boats float @ the stream $
+stream|시내|float down the @ $
+like|좋아하다|^ our team @=likes to attack from
+warm|따뜻한|thick curtains trap @ air inside the;feet to keep @ $
+room|방|air inside the @ $;museum has a @ devoted to the;^ the @ is unavailable until;sun filled the @ with golden light;^ does the @ have a kitchenette;^ the @ feels stuffy can;receiver across the @ $
+class|학급|^ the @ discussed the environmental;^ our @ watched a debate;punish the whole @ for one mistake;made the whole @ laugh $
+discuss|논의하다|^ the class @=discussed the environmental impact
+impact|영향|discussed the environmental @ of fast fashion
+too|너무|^ it's @ humid for the;the sea was @ rough for a;the punishment was @ harsh $;the movie was @ violent for my;is saying yes @ often $;the handle feels @ flimsy for such
+dry|말리다|the towels to @ outside $
+trip|여행|for a boat @ $
+learn|배우다|^ we @=learned about poisonous plants;^ we @=learned about the laws
+about|관하여|^ we learned @ poisonous plants in;the survey asked @ access to healthcare;called the landlord @ a broken window;the old saying @ practice right $;a small disagreement @ where to eat;^ i'm cautious @ sharing photos of;calling to inquire @ your training courses
+plant|식물|learned about poisonous @=plants in class $
+class|수업|poisonous plants in @ $;library offers language @=classes for new immigrants
+wave|파도|^ powerful @=waves shook the little
+little|작은|waves shook the @ boat $;^ what's that @ gadget on your
+motion|움직임|the laws of @ $
+live|살다|of my family @ under one roof;follows a family @=living in poverty $
+one|하나|family live under @ roof $;whole class for @ mistake $;^ don't let @ bad grade discourage;long fringe along @ edge $;of packaging for @ pen $;^ i have @ gigabyte of data;differ by just @ byte $;external drive holds @ terabyte of data;two files into @ $
+her|그녀의|^ @ kindness restored my;^ she hooked @ bag over the;^ @ article appeared in;sounded self-assured during @ first interview $;^ @ opening remark made;^ she fulfilled @ promise to call;my grandmother spent @ youth on an
+faith|믿음|kindness restored my @ in humanity $
+show|보여주다|^ the map @=shows how the country's;^ the dashboard @=shows daily sales by;how do i @ hidden files on
+country|나라|shows how the @=country's territory changed over
+time|시간|territory changed over @ $
+have|있다|^ the museum @=has a room devoted;^ we @=had a small disagreement;a newcomer i @=had a lot of;i figure we @ an hour left;^ the shawl @=has a long fringe;^ do you @ a spare controller;^ i @ one gigabyte of;my browser still @=had the old photo
+vote|투표하다|you going to @ in the next
+next|다음의|vote in the @ election $;your file is @ in the print
+meet|만나다|the education minister @=met with parents and;any possibility of @=meeting a little earlier;^ let's @ at the usual
+parent|학부모|minister met with @=parents and teachers $
+debate|토론|class watched a @ in congress $
+join|합류하다|^ i @=joined the committee that;^ we @=joined a local wildlife
+that|~하는|joined the committee @ plans our summer;a browser add-on @ reads articles aloud
+plan|계획하다|the committee that @=plans our summer festival;^ the city @=plans to ban cars
+have|가지다|^ who @=has the authority to;^ do you @ any proof that;^ my cousin @=has curly blond hair;^ many workers @ insecure jobs $;the downtown store @=has a wider selection
+change|변화|to approve this @ $;aware of the @ in plans $;analyst spotted a @ in shopping habits
+close|닫다|the local authorities @=closed the bridge for
+repair|수리|the bridge for @=repairs $
+club|동아리|^ the @ organized a workshop;to choose our @ leader $;we make our @ more inclusive $
+organize|정리하다|^ the club @=organized a workshop on
+player|선수|^ some @=players questioned the fairness
+question|의문을 제기하다|^ some players @=questioned the fairness of
+rule|규칙|of the new @=rules $;the new parking @=rules $;capricious that the @=rules changed every week;^ the @=rules forbid the use
+get|얻다|^ @=getting my first job;^ i @=got a cut on
+first|첫 번째의|^ getting my @ job gave me;self-assured during her @ interview $;dates in the @ column $
+job|일자리|getting my first @ gave me a;workers have insecure @=jobs $;^ i switched @=jobs for a better
+old|오래된|^ the @ wall was the;you know the @ saying about practice;carefully cleaned the @ painting $;the preservation of @ photographs $;restoration of the @ station took three;still had the @ photo in its;redirect from the @ website $
+line|선|the city's main @ of defense $
+find|찾다|guard helped me @ the right entrance;^ the translator @=found a clever way;when he couldn't @ his dad $;^ i @=found a browser add-on
+right|올바른|me find the @ entrance $
+catch|잡다|^ the detective @=caught the criminal in;the bank was @=caught $
+last|마지막의|criminal in the @ episode $;me at the @ second $
+film|영화|^ the @ follows a former;^ the @ follows a family;^ the @ is about the
+follow|따라가다|^ the film @=follows a former prisoner;^ the film @=follows a family living;^ the filmmaker @=followed the team for
+as|하면서|a former prisoner @ he starts a
+start|시작하다|prisoner as he @=starts a new life
+think|생각하다|^ the children @=thought the punishment was;^ i @=thought the free offer;at first i @=thought the necklace was
+that|라는 것|have any proof @ the package arrived;^ it's unlikely @ we'll finish before;you a dollar @ he'll be late
+raise|모금하다|^ we @=raised money to fight
+fight|싸우다|raised money to @ hunger in our
+ask|묻다|^ the survey @=asked about access to;^ we @=asked a meteorologist how
+call|전화하다|^ the tenant @=called the landlord about;^ i'm @=calling to inquire about
+window|창문|about a broken @ $;i open a @ $;closer to the @ $
+goal|목표|^ our fundraising @ is to build;^ a common @ can unite people
+build|짓다|goal is to @ a new playground
+travel|여행하다|^ we @=traveled home for our
+home|집으로|^ we traveled @ for our grandfather's
+joke|농담|to explain the @ $
+offer|제공하다|^ the library @=offers language classes for;the free version @=offers limited customization $
+live|실시간의|we watched a @ broadcast of the
+game|경기|broadcast of the @ $
+parking|주차|oppose the new @ rules $
+hard|열심히|home team fought @ to defend its
+bank|은행|who robbed the @ was caught $
+mistake|실수|class for one @ $
+square|광장|cars from the @ $
+can|할 수 있다|a common goal @ unite people from;a sudden shutdown @ corrupt an open;^ this tool @ transform a table
+have|지니다|^ the neighbors @ different political views;^ this jacket @=has a slim straight;^ every neighborhood @=has its own unique;^ the watch @=has a timeless elegant
+view|견해|have different political @=views $
+process|과정|used a democratic @ to choose our
+trade|무역|about the illegal @ in rare animals
+rare|희귀한|illegal trade in @ animals $
+display|표시하다|^ the museum @=displays objects used in
+object|물체|the museum displays @=objects used in religious
+taste|취향|violent for my @ $
+single|하나의|attention with a @ video $
+video|영상|with a single @ $
+join|참여하다|^ people @ the club for;^ @=joining a walking group
+club|동호회|people join the @ for various reasons
+could|해 주시겠어요|^ @ you forward that;^ @ you possibly call;^ @ you do me;^ @ you double-check the;^ @ you engrave my
+that|그|could you forward @ email to me;look handsome in @ suit $;^ @ short jacket looks;^ what's @ little gadget on;^ @ extra step slowed
+email|이메일|you forward that @ to me $
+back|뒤로|possibly call me @ $
+best|최고의|^ it's the @ meal i've ever
+have|먹다|meal i've ever @=had $
+chair|의자|back of the @ $;we loaded the @=chairs into a pickup
+bulb|전구|^ the @ doesn't fit this
+fit|맞다|the bulb doesn't @ this socket $
+keep|유지하다|our feet to @ warm $
+article|기사|^ her @ appeared in a;add-on that reads @=articles aloud $
+appear|나타나다|^ her article @=appeared in a medical;the company's trademark @=appears on the inside
+earlier|더 일찍|meeting a little @ $
+hold|잡다|a favor and @ the door $
+say|말하다|biggest weakness is @=saying yes too often
+free|무료인|i thought the @ offer was a;^ @ gift wrapping is
+practice|연습|old saying about @ right $
+right|그렇지|saying about practice @ $
+question|질문|a lot of @=questions $
+get|~해지다|^ the market @=gets lively after dark;^ my desk @=gets messy fast but;^ i @=got flustered and forgot
+after|후에|market gets lively @ dark $;^ @ careful consideration i
+look|~해 보이다|^ you @ handsome in that;but yours always @=looks neat $;^ the boy @=looked distressed when he;that short jacket @=looks very chic on
+straight|똑바른|has a slim @ cut $
+hair|머리카락|has curly blond @ $
+finish|끝내다|unlikely that we'll @ before lunch $
+until|까지|room is unavailable @ friday $
+plan|계획|the change in @=plans $
+place|장소|at the usual @ $
+own|자신의|neighborhood has its @ unique character $;and forgot my @ phone number $
+character|성격|its own unique @ $
+fast|빨리|desk gets messy @ but yours always
+set|지다|^ the @=setting sun filled the
+sun|태양|^ the setting @ filled the room
+light|빛|room with golden @ $
+sound|들리다|^ she @=sounded self-assured during her
+interview|면접|during her first @ $
+leave|남기다|^ @=leaving you to face
+face|직면하다|leaving you to @ the problem alone
+alone|혼자|face the problem @ was cowardly of
+share|공유하다|i'm cautious about @=sharing photos of my;your post before @=sharing it $
+gate|대문|to leave the @ open $
+open|열린|leave the gate @ $;the library hosts @ meetings to encourage;can corrupt an @ file $
+result|결과|indifferent to the @ of the vote
+vote|투표|result of the @ $
+most|가장|^ our @ diligent student keeps;do you use @ often $;which metric matters @ to your team
+keep|기록하다|most diligent student @=keeps a daily reading
+reading|읽기|keeps a daily @ log $
+log|일지|a daily reading @ $
+ride|차편|my parents for @=rides $
+detail|세부 사항|attentive to every @ of the event
+event|행사|detail of the @ $
+change|변하다|that the rules @=changed every week $
+love|사랑하다|^ my parents @ to spoil their;^ i @ the delicate embroidery
+grade|성적|let one bad @ discourage you $
+training|훈련|inquire about your @ courses $
+course|강좌|about your training @=courses $
+design|디자인|we alter the @ without changing the;a timeless elegant @ $
+cost|비용|without changing the @ $
+second|두 번째|to seek a @ opinion $;^ the @ test was considerably
+press|누르다|^ @ here to detach;^ @ the shutter button
+tablet|태블릿|keyboard from the @ $;^ put the @ back on the
+use|사용|rules forbid the @ of phones during
+phone|전화기|the use of @=phones during the exam
+late|늦은|that he'll be @ $
+date|날짜|you double-check the @ on my booking;^ enter the @=dates in the first
+booking|예약|date on my @ $
+loss|상실|^ the sudden @ of funding caused
+funding|자금 지원|sudden loss of @ caused a crisis
+load|싣다|^ we @=loaded the chairs into
+have|갖추다|does the room @ a kitchenette $;^ the bus @=has a ramp for;^ this jacket @=has a soft fleece;^ this cable @=has a different connector
+less|덜|teacher takes a @ conventional approach to
+approach|접근법|a less conventional @ to grammar $
+test|시험|^ the second @ was considerably harder
+hard|어려운|test was considerably @=harder than the first
+laugh|웃다|the whole class @ $
+major|전공|to change my @ $
+promise|약속|she fulfilled her @ to call every
+left|남은|have an hour @ $;gigabyte of data @ this month $
+spot|발견하다|^ our analyst @=spotted a change in
+exit|출구|checked the emergency @=exits $
+painting|그림|cleaned the old @ $;^ the @ went to the
+form|형성하다|meteorologist how storms @ $
+season|시즌|for a whole @ $
+better|더 좋은|jobs for a @ work-life balance $
+order|주문|the number of @=orders doubled in may
+may|5월|orders doubled in @ $
+ticket|표|^ the new @ machine left me
+disagree|의견이 다르다|^ we @=disagreed but the conversation
+stay|상태를 유지하다|but the conversation @=stayed respectful $
+coach|코치|we wrote our @ a letter to;^ our @ rewards hard work
+letter|편지|our coach a @ to show our
+group|모임|joining a walking @ helped ease my
+so|그래서|a muggy night @ we left the
+fan|선풍기|we left the @ on $
+spend|보내다|^ my grandmother @=spent her youth on
+enter|입력하다|^ @ the dates in
+limited|제한된|for passengers with @ mobility $;free version offers @ customization $
+host|주최하다|^ the library @=hosts open meetings to
+work|일하다|^ she @=works on the preservation
+photograph|사진|preservation of old @=photographs $
+group|집단|local wildlife conservation @ $
+take|걸리다|the old station @=took three years $
+more|더|make our club @ inclusive $
+sit|앉다|^ the children @=sat around a circular
+around|주위에|the children sat @ a circular table;a little snug @ the shoulders $
+table|탁자|around a circular @ $
+directly|직접|^ we buy @ from a wholesaler
+high|높은|went to the @=highest bidder $
+fast|빠른|^ @=faster delivery could improve
+could|할 수도 있다|^ faster delivery @ improve our competitiveness
+improve|향상시키다|faster delivery could @ our competitiveness $
+store|상점|at your other @=stores $;^ the downtown @ has a wider;daily sales by @ $
+downtown|도심의|^ the @ store has a
+recognize|알아보다|charge i didn't @ $;my phone didn't @ the voice command
+wrapping|포장|^ free gift @ is a nice
+raise|올리다|the new tariff @=raised the cost of
+import|수입하다|the cost of @=imported steel $
+sale|할인 판매|^ the warehouse @ helped us clear
+pair|한 쌍|on a good @ of running shoes
+running|달리기|good pair of @ shoes $
+stock|재고|to replenish our @ before the weekend
+before|전에|replenish our stock @ the weekend $;saved my work @ the scheduled shutdown
+back|뒤쪽|initials on the @ $
+end|끝|^ pull this @ to tighten the;connector at each @ $
+belt|허리띠|to tighten the @ $
+second|초|at the last @ $
+cut|베인 상처|i got a @ on the sole
+collar|옷깃|embroidery on the @ $
+lining|안감|a soft fleece @ $
+label|라벨|on the inside @ $
+short|짧은|^ that @ jacket looks very;^ this @ note takes up
+very|매우|short jacket looks @ chic on you
+watch|손목시계|^ the @ has a timeless
+one|것|or an opaque @ $
+that|저것|^ @ seems like an
+use|사용하다|appliance do you @ most often $;app should i @ to decompress this
+across|건너서|to a receiver @ the room $
+close|가까운|moved the antenna @=closer to the window
+charge|충전하다|back on the @=charging dock $
+play|놀다|so we can @ together $
+button|버튼|press the shutter @ halfway to focus
+file|파일|^ the two @=files differ by just;^ save both @=files in the same;^ your @ is next in;corrupt an open @ $;to decompress this @ $;merge these two @=files into one $;overwrite the original @ $;i show hidden @=files on my laptop
+hold|담을 수 있다|this external drive @=holds one terabyte of
+key|키|^ use this @ to toggle between
+post|게시물|can preview your @ before sharing it
+before|하기 전에|preview your post @ sharing it $
+save|저장하다|^ @ both files in;^ i @=saved my work before
+still|여전히|^ my browser @ had the old
+latest|최신의|^ the @ update improved the
+improve|개선하다|the latest update @=improved the app's stability
+should|해야 한다|how much downtime @ we expect during;^ which app @ i use to
+voice|목소리|didn't recognize the @ command $
+sales|매출|dashboard shows daily @ by store $
+matter|중요하다|^ which metric @=matters most to your
+step|단계|^ that extra @ slowed down our
+original|원래의|this overwrite the @ file $
+table|표|can transform a @ into a graph
+account|계정|^ my @ has been inactive
+since|이후로|has been inactive @ june $
+page|쪽|^ two @=pages are missing from;leave the last @ blank $
+file|파일|missing from the @ $
+play|재생하다|^ the app @=plays songs in random
+order|순서|songs in random @ $
+show|보여주다|does this map @ real-time traffic updates;^ the chart @=shows pay differences by
+update|최신 정보|show real-time traffic @=updates $
+draw|그리다|^ @ two parallel lines;who loves to @ $
+line|선|draw two parallel @=lines $
+first|첫 번째의|thrill of my @ ride $;outsider at my @ team lunch $;showed me his @ drawing $;i spent my @ paycheck on a;i learned in @ grade $;we watched the @ stars appear at
+keep|보관하다|^ i @ my pens in
+desk|책상|pens in a @ organizer $
+recycling|재활용|household received a @ guide $
+guide|안내서|received a recycling @ $
+like|처럼|^ i felt @ an outsider at;these potatoes smell @ fresh rosemary $
+several|몇몇의|^ @ retirees volunteer at;we walked past @ places of worship;^ @ shops closed early;raised money for @ charitable organizations $;the school uses @ methods of language
+volunteer|자원하다|^ several retirees @ at the museum
+article|기사|^ the @ describes how a
+spend|쓰다|how a pensioner @=spends her money $;^ i @=spent my first paycheck
+her|그녀의|a pensioner spends @ money $;^ @ cheery voice always;^ i enjoyed @ companionship on the
+parent|부모 중 한 사람|^ a @ or guardian can
+can|할 수 있다|parent or guardian @ join the tour
+join|참여하다|or guardian can @ the tour $
+love|사랑하다|an orphan who @=loves to draw $
+still|여전히|the painter's descendants @ live here $;the company's founder @ answers customer emails
+live|살다|painter's descendants still @ here $
+pay|급여|the chart shows @ differences by gender
+place|장소|walked past several @=places of worship $
+play|연극|^ the @ explores prejudice against
+explore|탐구하다|^ the play @=explores prejudice against newcomers;^ the novel @=explores the limits of
+about|관하여|a familiar stereotype @ older people $;have mixed feelings @ leaving home $;^ we learned @ circles in geometry
+old|나이 든|familiar stereotype about @=older people $
+class|학급|^ our @ learned to look
+learn|배우다|^ our class @=learned to look for;^ we @=learned about circles in;the poem i @=learned in first grade
+group|집단|^ the @ campaigns against discrimination;from different ethnic @=groups $;together a diverse @ of artists $
+campaign|운동을 벌이다|^ the group @=campaigns against discrimination in
+against|반대하여|the group campaigns @ discrimination in the;players spoke out @ racism in sports
+player|선수|^ the @=players spoke out against
+limit|한도|novel explores the @=limits of personal liberty
+close|닫다|^ several shops @=closed early in solidarity
+early|일찍|several shops closed @ in solidarity with
+that|~하는|toured a plant @ treats sewage $;founded a nonprofit @ provides free tutoring
+less|더 적은|the city sends @ waste to the
+waste|폐기물|city sends less @ to the landfill
+take|가져가다|^ we @=took the broken chairs
+chair|의자|took the broken @=chairs to the town;he pushed his @ back angrily and;you'll find extra @=chairs in the storeroom
+pool|수영장|^ the @ is closed for
+closed|닫힌|the pool is @ for renovation $
+get|받다|^ the festival @=got a lot of
+press|언론|in the local @ $
+free|무료인|nonprofit that provides @ tutoring $
+job|직업|^ my @ comes with a
+travel|여행|with a monthly @ allowance $
+run|운영하다|^ the museum @=runs an outreach program
+program|프로그램|runs an outreach @ for rural schools
+plan|계획하다|^ we @ to adopt a
+building|건물|everyone evacuated the @ during the drill
+drill|훈련|building during the @ $
+project|사업|^ the @ brought together a;how much the @ would cost $
+before|하기 전에|for three months @ finding this job
+find|찾다|three months before @=finding this job $;^ you'll @ extra chairs in;^ i @=found an error in;^ we @=found an educational video;^ i @=found your job listing
+job|일자리|before finding this @ $;i found your @ listing online $
+less|덜|to take a @ passive role in
+class|수업|passive role in @ $;circles in geometry @ $
+should|해야 한다|^ when @ i use the
+use|사용하다|when should i @ the passive voice;okay if i @ a voice recorder;^ the school @=uses several methods of;^ @ a funnel to;^ can i @ margarine instead of
+raise|모금하다|^ the concert @=raised money for several
+back|뒤로|pushed his chair @ angrily and stood
+drawing|그림|me his first @ $
+watch|보다|^ @ closely as i
+as|하면서|^ watch closely @ i fold the;courtroom fell silent @ the judge entered;records each payment @ it comes in;old door squeaked @ i opened it
+talk|이야기하다|^ we can @ openly about our
+mistake|실수|openly about our @=mistakes here $
+stop|멈추다|we had to @ for lack of;until the rain @=stopped $
+time|시간|for lack of @ $
+may|~해도 된다|^ @ i make a
+reading|읽기|suggestion about the @ list $
+could|할 수 있었다|^ i @ hear the worry;clear that i @ see the riverbed
+worry|걱정|could hear the @ in his tone
+have|지니다|^ this guitar @=has a warm tone
+warm|따뜻한|guitar has a @ tone $
+leave|떠나다|mixed feelings about @=leaving home $
+home|집|feelings about leaving @ $;^ working from @ suits my lifestyle
+voice|목소리|^ her cheery @ always makes me;i use a @ recorder during class
+train|기차|still unsure which @ to take $
+take|타다|which train to @ $
+better|더 좋은|union asked for @ working conditions $;gave me a @ understanding of local
+judge|판사|silent as the @ entered $
+enter|들어가다|as the judge @=entered $
+would|할 것이다|much the project @ cost $
+cost|비용이 들다|the project would @ $
+join|합류하다|^ she @=joined the sales division
+sales|영업|she joined the @ division last year
+answer|대답하다|company's founder still @=answers customer emails $
+email|이메일|still answers customer @=emails $
+issue|발급하다|us how to @ a refund $
+refund|환불|to issue a @ $
+call|전화하다|^ the recruiter @=called to ask when
+could|~할 수 있는지|ask when i @ start $
+start|시작하다|when i could @ $
+set|정하다|a freelancer i @ my own hours
+own|자신의|i set my @ hours $
+leave|휴가|^ the @ policy is in
+policy|정책|^ the leave @ is in the
+have|갖추다|^ each workstation @=has two monitors $;^ the aquarium @=has separate tanks for
+monitor|모니터|workstation has two @=monitors $
+record|기록하다|^ our bookkeeper @=records each payment as
+error|오류|i found an @ in the last
+last|마지막의|error in the @ entry $;please leave the @ page blank $;^ scrape the @ bit of sauce;^ the @ cashew in the
+suit|적합하다|working from home @=suits my lifestyle $
+heading|제목|section a short @ $
+circle|원|we learned about @=circles in geometry class
+trip|여행|^ the @ gave me a;on the long @ $
+volunteer|자원봉사자|^ two @=volunteers instruct beginners in
+basic|기초적인|instruct beginners in @ carpentry $
+leave|남기다|^ please @ the last page;^ a sandstorm @=left a layer of
+video|영상|found an educational @ about the solar
+old|오래된|plays on an @ camcorder $;front of the @ library $;^ the @ door squeaked as
+appear|나타나다|the first stars @ at twilight $
+camp|캠프|get back to @ before sundown $
+before|전에|back to camp @ sundown $
+high|높은|^ the @ humidity made the;their livestock to @=higher ground $
+room|방|humidity made the @ feel hotter $;to the next @ $
+hot|더운|the room feel @=hotter $
+keep|유지하다|enough moisture to @ the soil moist
+window|창문|sand on every @ $
+point|가리키다|a compass to @ north and showed
+globe|지구본|pole on a @ $
+clear|맑은|water was so @ that i could
+build|짓다|^ the town @=built a dam across
+across|가로질러|built a dam @ the river $;^ we dashed @ the yard to
+spend|보내다|^ we @=spent three days hiking
+hike|도보 여행을 하다|spent three days @=hiking in the wilderness
+follow|따라가다|^ seabirds @=followed the fishing boat
+fishing|낚시|seabirds followed the @ boat back to
+bank|강둑|river overflowed its @=banks after two days
+after|후에|overflowed its banks @ two days of
+rain|비|two days of @ $;out of the @ $;and watched the @ $
+ground|땅|^ the @ begins to thaw;livestock to higher @ $
+march|3월|to thaw in @ $
+aquarium|수족관|^ the @ has separate tanks
+separate|분리된|the aquarium has @ tanks for freshwater
+fish|물고기|freshwater and saltwater @ $
+cover|덮다|^ ivy @=covered the front of
+home|집으로|brought a pinecone @ from the park
+park|공원|home from the @ $
+spot|발견하다|^ can you @ the grasshopper on
+that|그|the grasshopper on @ leaf $
+dry|마른|^ the @ soil took a
+take|걸리다|the dry soil @=took a while to
+next|옆에|boxes to the @ room $
+adjust|조정하다|^ i @=adjusted the handlebars on
+bike|자전거|handlebars on my @ $
+separate|분리하다|^ @ the yolk from
+egg|달걀|yolk from the @ white $
+narrow|좁은|to fill this @ bottle $
+bit|조금|scrape the last @ of sauce out
+smell|냄새가 나다|^ these potatoes @ like fresh rosemary
+cut|자르다|^ @ the scallion into
+ring|고리|scallion into thin @=rings $
+butter|버터|margarine instead of @ $
+one|하나|^ @ meatball rolled off;^ @ drape is longer
+roll|구르다|^ one meatball @=rolled off my plate
+off|에서 떨어져|one meatball rolled @ my plate $
+have|먹다|^ i @=had a chicken drumstick
+chicken|닭고기|i had a @ drumstick and some
+mine|나의 것|the bag was @ $
+little|작은|^ the @ bungalow has no
+have|있다|the little bungalow @=has no stairs $
+stairs|계단|bungalow has no @ $
+look|~해 보이다|^ the interior @=looks brighter with white
+bright|밝은|the interior looks @=brighter with white walls
+sit|앉다|^ we @=sat on the veranda
+until|할 때까지|the store's awning @ the rain stopped
+water|물|^ i heard @ running through the
+lift|들어 올리다|^ @ the latch to
+gate|대문|to open the @ $
+other|나머지 하나|longer than the @ $
+too|너무|is a little @ short $
+short|짧은|a little too @ $;i watched a @ tutorial on how
+sink|싱크대|fixture above the @ needs repair $;someone unclog the @ $
+repair|수리|the sink needs @ $;^ the @ shop replaced a
+ask|묻다|^ we @=asked about the cost
+waste|폐기물|the cost of @ disposal $
+hair|머리카락|^ @ can clog the;gray in her @ $
+can|할 수 있다|^ hair @ clog the shower;only one vessel @ enter the harbor
+could|해 주시겠어요|^ @ someone unclog the
+gate|대문|^ the @ has a rusty
+have|있다|^ the gate @=has a rusty hinge;^ the floor @=has a slight slant;^ these glasses @ a thin titanium;^ the museum @=has an old army;^ she @=has a streak of;^ one billion @=has nine zeros $;your last name @ a hyphen $;^ they @ a separate list;^ the museum @=has an old jetliner;the beachfront hotel @=has a small pool
+one|하나|^ @ screw is missing;a thickness of @ inch $;see themselves as @ nation despite the;the band played @ more song as;acrobat stood on @ hand $;each contestant gets @ minute $;a remainder of @ $;^ @ billion has nine;^ @ windshield wiper stopped;^ only @ vessel can enter
+missing|빠진|one screw is @ from the shelf
+pass|건네다|^ @ me that pair
+pair|한 쌍|pass me that @ of pliers please
+crack|금|^ there's a @ in one of
+floor|바닥|one of the @ tiles $;^ the @ has a slight
+mix|섞다|^ the workers @=mixed cement with sand
+water|물|with sand and @ $
+draw|그리다|^ @ a horizontal line;^ @ a spiral from;on how to @ a horse $;^ can you @ a pentagon inside
+across|가로질러|a horizontal line @ the page $;diagonal stripe runs @ the flag $;bright meteor streak @ the sky $;used to hitchhike @ the country $
+page|쪽|line across the @ $;center of the @ $;you copy the @=pages $
+run|이어지다|a diagonal stripe @=runs across the flag;the bike path @=runs alongside the river
+tank|탱크|^ the @ holds two cubic
+hold|담을 수 있다|^ the tank @=holds two cubic meters
+circle|원|^ this @ has a radius;circumference of a @ $;pentagon inside the @ $
+have|가지다|^ this circle @=has a radius of
+measure|측정하다|how do i @ the circumference of
+can|캔|^ a soup @ is shaped like
+like|처럼|can is shaped @ a cylinder $
+page|웹페이지|^ the @ takes a long
+time|시간|takes a long @ to load $
+pack|짐을 싸다|^ i @=packed a lightweight jacket;prohibited items before @=packing $
+trip|여행|jacket for the @ $
+frame|틀|^ a rigid @ holds the tent
+wool|양모|^ this @ feels coarse against
+skin|피부|coarse against my @ $
+glasses|안경|^ these @ have a thin
+run|달리다|^ she @=ran to first base
+first|첫 번째의|she ran to @ base $;they opened their @ store in the;training for her @ triathlon $;we lost the @ qualifier $;^ the @ fish i caught
+meet|만나다|^ my grandparents @=met in the late
+late|늦은|met in the @ forties $
+temperature|기온|^ the @ fell into the
+fall|떨어지다|^ the temperature @=fell into the fifties
+after|후에|into the fifties @ dark $;use the infinitive @ this verb $;see the cockpit @ landing $
+store|상점|opened their first @ in the early
+early|이른|store in the @ seventies $
+keep|보관하다|where do you @ your camping gear
+camping|캠핑|you keep your @ gear $
+as|로서|they see themselves @ one nation despite
+nation|민족|themselves as one @ despite the border
+allocate|배분하다|we need to @ funds fairly $
+fund|기금|need to allocate @=funds fairly $
+old|오래된|museum has an @ army tank $;museum has an @ jetliner on display
+bright|밝은|i saw a @ meteor streak across;this cantaloupe is @ orange $
+gray|회색의|a streak of @ in her hair
+her|그녀의|of gray in @ hair $;violinist picked up @ bow $;the tambourine above @ head $;she's training for @ first triathlon $;the barbell above @ head $;a travelogue about @ year abroad $
+cost|비용이 들다|^ the hardcover @=costs five dollars more
+more|더|costs five dollars @ $;band played one @ song as an
+basic|기초적인|game to practice @ arithmetic $
+cut|자르다|^ she @ the corn off
+off|에서 떨어져|cut the corn @ the cob $
+have|지니다|^ the clarinet @=has a warm sound;^ the hotel @=has a high rating;^ a nectarine @=has smooth skin $
+bike|자전거|^ the @ path runs alongside
+forward|앞으로|the soloist stepped @ to take a
+head|머리|tambourine above her @ $;barbell above her @ $
+warm|따뜻한|clarinet has a @ sound $;^ they served @ cornbread with the
+sound|소리|has a warm @ $;hear the rhythmic @ of the drums;picture and the @ $
+could|할 수 있었다|^ i @ hear the rhythmic
+sit|앉다|^ can we @ in a booth
+window|창문|booth by the @ $
+hand|손|stood on one @ $
+get|얻다|^ we @=got tickets to the
+ticket|표|^ we got @=tickets to the world;park with this @ $
+film|영화|discussion about the @ $
+ending|결말|^ the @ kept us in
+keep|유지하다|^ the ending @=kept us in suspense;^ @ the sauce separate
+high|높은|hotel has a @ rating $
+join|참여하다|^ he @=joined a literary club;^ i @=joined the art club
+club|동아리|joined a literary @ at school $;joined the art @ as a freshman
+would|하시겠어요|^ @ you ever try
+ever|언젠가|^ would you @ try skydiving $
+train|훈련하다|^ she's @=training for her first
+last|마지막의|curling on the @ day of the;she cleared the @ hurdle easily $
+game|경기|day of the @=games $;he missed two @=games because of a
+spend|쓰다|^ the school @=spends a lot on
+pin|핀|knocked down every @ $
+best|최고의|^ our @ hitter came up
+get|받다|^ each contestant @=gets one minute $
+lose|지다|^ we @=lost the first qualifier
+find|찾다|^ we @=found seats high up;test helps us @ the right class;learned how to @ cholesterol on a
+seat|좌석|^ we found @=seats high up in
+high|높이|we found seats @ up in the
+before|전에|we did lunges @ our run $;made an announcement @ landing $
+run|달리기|lunges before our @ $
+game|게임|^ this @ tests your speed
+test|시험하다|^ this game @=tests your speed and
+speed|속도|game tests your @ and agility $
+miss|놓치다|^ he @=missed two games because
+player|선수|^ the @=players shuffled from side
+picture|그림|preschooler i loved @ books $
+book|책|i loved picture @=books $
+copy|복사하다|staple before you @ the pages $
+test|시험|^ the placement @ helps us find
+right|올바른|us find the @ class for you
+class|수업|find the right @ for you $
+leave|남기다|divided by four @=leaves a remainder of
+play|놀이를 하다|^ we @=played a game to
+practice|연습하다|a game to @ basic arithmetic $
+turn|돌리다|^ @ the arrow clockwise
+arrow|화살표|^ turn the @ clockwise $
+sentence|문장|join the two @=sentences $
+better|더 좋은|^ @ is the comparative
+form|형태|is the comparative @ of this adjective;to its possessive @ $
+use|사용하다|^ @ the infinitive after
+read|읽다|^ i enjoy @=reading nonfiction about nature
+about|관하여|enjoy reading nonfiction @ nature $;wrote a travelogue @ her year abroad
+nature|자연|reading nonfiction about @ $
+end|끝나다|^ the story @=ends with an exclamation
+surprise|놀람|an exclamation of @ $
+change|바꾸다|^ @ each noun to
+party|파티|we had a @ for his fortieth
+separate|분리된|they have a @ list of nonalcoholic;keep the sauce @ so the fries
+list|목록|have a separate @ of nonalcoholic drinks
+skin|껍질|nectarine has smooth @ $
+orange|주황색|cantaloupe is bright @ $
+orange|오렌지|^ i like @ juice with lots
+lot|많음|orange juice with @=lots of pulp $
+fish|물고기|^ the first @ i caught was
+catch|잡다|first fish i @=caught was a catfish
+serve|제공하다|^ they @=served the flounder with;^ they @=served warm cornbread with
+butter|버터|flounder with lemon @ $
+fries|감자튀김|separate so the @ don't get soggy
+get|~해지다|the fries don't @ soggy $
+love|사랑하다|^ i @ the buttery smell
+smell|냄새|love the buttery @ of fresh bread
+dip|살짝 담그다|of flatbread to @ in the sauce
+would|해 주시겠어요|^ @ you carve the
+learn|배우다|^ we @=learned how to find
+landing|착륙|the cockpit after @ $;an announcement before @ $
+before|하기 전에|of prohibited items @ packing $
+pool|수영장|has a small @ $
+take|타다|^ @ a southbound train
+train|기차|take a southbound @ for three stops
+work|작동하다|windshield wiper stopped @=working $
+country|나라|hitchhike across the @ $
+enter|들어가다|one vessel can @ the harbor at
+park|공원|i reenter the @ with this ticket
+risk|위험을 감수하다|rather than @ missing something important
+miss|놓치다|rather than risk @=missing something important
+missing|빠진|i'd already added the @ citations
+first|먼저|when i @ heard their proposal
+that|그|i heard @ claim
+claim|주장|i heard that @
+after|후에|@ what had just happened
+ask|요청하다|so i @=asked the cashier to check
+room|방|the last available @ had already
+seat|좌석|the last available @ had already
+bike|자전거|the last available @ had already
+table|탁자|the last available @ had already
+room|방|to book a single/quiet/wheelchair-accessible/pet-friendly @ the last available
+bike|자전거|to book a rental @ the last available
+delay|지연|account for the @ $
+hope|희망하다|i @ i didn't come across
+may|5월|turned a profit in @=may $
+must|해야 한다|we @ comply with
+rule|규칙|comply with the new @=rules
+shell|껍데기|break out of its @
+sentence|형벌|handed down a @ $
+argument|주장|their @ rests on
+one|하나|rests on @ assumption
+failure|실패|call it a @ $
+design|디자인|chose the @ on the basis
+decline|거절하다|i @=declined because the terms
+report|보고서|i send the final @ $
+arrange|정리하다|would have @=arranged my schedule
+that|~하는|restaurant @ my neighbor recommended
+exhausted|기진맥진한|still feel @ $;i'm still @ $
+improve|나아지다|stamina has @=improved
+may|~해도 된다|^ @ i speak with the pharmacist;^ @ i have a copy
+discuss|논의하다|we @=discussed anxiety
+swelling|부기|the @ has decreased;the @ had already gone down
+exercise|운동|me a new @ $
+improve|개선하다|trying to @ my posture;working on @=improving my posture
+back|등|strain in my @ $
+start|시작하다|nutrition class @=starts next week
+race|경주|this @ puts your endurance
+after|후에|my pulse @ each/every run $
+run|달리기|my pulse after each/every @ $
+record|기록하다|^ i @ my pulse
+energy|활력|my @ level varies/changes
+change|변하다|energy level @=changes from day to day
+have|받다|may i @ a copy of my test
+practice|연습|take breaks during @ $
+sit|앉다|time i spent @=sitting each;how long i @=sat each
+ask|묻다|therapist @=asked me how long
+late|늦게|letting you know so @ $
+until|까지|postponing/postpone our dinner @ friday;put off our dinner @ friday
+could|해도 될까요|^ @ we postpone our dinner;^ @ we move our dinner
+so|그렇게|sound @ rude
+sound|들리다|intend to @ so rude
+emergency|위급 상황|in case of @=emergencies $;in case of an @ $
+that|라는 것|assumed @ you were free
+ahead|미리|if you called @ $
+before|하기 전에|notice @ someone comes over;day @ someone comes to;notice @ anyone comes to
+would|해 주시겠어요|^ @ you be able to give us
+anyone|누구든지|notice before @ comes to
+lease|임대차 계약|to renew my @
+increase|증가하다|the rent will @ next
+rise|오르다|the rent will @ next
+view|보다|asked to @ the apartment
+cross|건너다|without @=crossing a single busy street
+well|잘|i like @=best about this place;i remember @=best from our trip
+one|하나|only/just @ chair in the living room;we only ordered @ to share;but @ actually ran underneath
+chair|의자|one @ in the living room
+listing|매물 정보|though the @ said the apartment
+look|~해 보이다|melons @=looked nearly identical
+frozen|냉동된|rather buy @ berries
+that|라는 것|pears suggested @ i leave;i didn't notice @ the heat
+cut|자르다|for us to @ it without
+keep|유지하다|and @ all the other toppings
+other|다른|all the @ toppings
+think|생각하다|but i @=thought the price;but i @=thought a refill
+could|해 주시겠어요|^ @ you use half the usual
+use|사용하다|could you @ half the usual
+ask|묻다|got up to @ $
+miss|놓치다|must have @=missed you calling
+get|도착하다|we @=got to the platform
+should|해야 한다|ticket office said we @ keep
+run|이어지다|one actually @=ran underneath
+other|나머지 하나|ran underneath the @ $
+place|장소|the @ i remember best
+little|작은|is the @ village where
+better|더 좋은|we negotiated a @ price $
+low|낮은|sing in a @=lower key $
+rule|규칙|^ the @ places a heavy
+plan|계획|^ does this @ meet our needs;to cancel our @=plans for a city;board approved the @ $;object to the @ $
+book|책|is the very @ i wanted $
+wave|파도|we watched the @=waves break on the
+one|하나|^ he owns @ share in the;is twelve to @ $;automation is only @ example of innovation
+french|프랑스의|blends korean and @ cuisine $
+show|보여주다|^ the chart @=shows how much of;^ the diagram @=shows an artery in
+list|나열하다|^ the menu @=lists shellfish as a
+artificial|인공의|this syrup contain @ flavoring $
+top|맨 위|chopped nuts on @ as a garnish
+until|할 때까지|the meat simmer @ it's tender $
+fish|생선|then marinate the @ in the mixture
+filling|속재료|^ the @ is savory without
+leaf|잎|^ the @=leaves are both edible
+turn|변하다|^ we @=turned the stale bread;the young entrepreneur @=turned a small shop
+ticket|표|you can purchase @=tickets online $;issue a new @ $
+first|첫 번째의|^ select the @ option on the;spoke of his @ teacher with affection
+cover|이용 범위에 포함하다|does the warranty @ defects in the
+update|업데이트하다|^ the retailer @=updates the inventory every
+get|받다|^ i @=got a free trial;^ we @=got a free upgrade
+appear|나타나다|the new logo @=appears on all our
+fast|빨리|demand has grown @=faster than supply $
+like|처럼|lamp which seemed @ a bargain $
+before|하기 전에|browse the shelves @ choosing a book
+point|적립 포인트|i redeem these @=points for a train
+class|학급|worksheets to the @ $
+letter|편지|to withdraw a @ $
+application|신청서|to withdraw my @ $
+share|나누다|^ we @ the domestic chores
+short|짧은|itinerary includes a @ excursion to a
+learn|배우다|the expedition team @=learned the basics of
+across|건너서|^ the voyage @ the atlantic lasted
+off|에서 떨어져|the pedestrian stepped @ the curb to
+think|생각하다|^ we @=thought the detour was
+trip|여행|to postpone the @ because the border
+separate|분리된|^ there's a @ compartment for laptops
+warm|따뜻한|you for your @ hospitality during our
+guide|안내원|^ a @ will accompany you
+gate|탑승구|to the next @ $
+error|오류|overlook a small @ $
+customs|세관|these gifts at @ $
+early|이른|^ it's too @ to draw a
+sentence|문장|^ rewrite this @ in the active
+result|결과|you publish the @=results $
+that|저것|can you illustrate @ with an example
+ask|묻다|^ let's @ a professional $;the ward to @ about my father's;^ i @=asked the pharmacist about
+final|최종의|conductor after the @ rehearsal $
+voice|목소리|chorus of young @=voices filled the hall
+perfect|완벽한|singers performed in @ harmony $
+film|영화|^ the @ critic rarely writes
+own|자신의|story of their @ life $
+as|로서|they cast him @ the king $;described the pain @ severe $
+vote|표|i cast my @ $
+play|연극|him in a @ $
+painting|그림|^ the @ depicts a dramatic
+entertaining|재미있는|^ it's @ to watch him
+very|매우|my brother is @ competitive $
+offer|제공하다|^ we @ competitive prices $
+judge|판사|^ the @ will sentence him
+have|있다|^ the kingdom @=had a new ruler;^ the school @=has a code of;does your school @ a dress code;^ the conference @=had a session on
+change|바꾸다|^ the ship @=changed course to avoid
+second|두 번째|mayor won a @ term $
+delay|지연|reason for the @ $;us for the @ $
+captain|대위|the rank of @ $
+before|전에|i felt tense @ the exam $;i often awake @ dawn $
+parent|부모 중 한 사람|^ my @=parents manage a small
+patient|환자|^ the @ is in critical
+point|가리키다|^ our analysis @=points to a different
+support|지지하다|^ our observations @ the hypothesis $
+limit|제한하다|^ the instructor @=limited enrollment to twenty
+plan|계획하다|^ we @ to survey local;^ residents @ to campaign for;^ we @ to launch the;^ they @ to launch a;^ they @ to appeal the
+general|일반적인|exception to this @ principle $
+course|강좌|^ the @ combines psychology and;can download the @ content here $
+flat|평평한|dimension to a @ image $
+live|살다|of the students @ on campus $
+format|형식|specify a particular @ for the report
+draft|초안|please revise your @ before you submit
+copy|베끼다|deadline doesn't justify @=copying someone else's work
+point|요점|that's a valid @ $
+project|사업|^ the @ requires technical expertise;you finance the @ $;manager to this @ $
+latest|최신의|you read the @ issue of the
+take|걸리다|the whole process @=takes a few seconds;^ it @=took years to establish
+program|프로그램|businesses fund the @ $;to modify the @ $
+after|후에|^ @ retirement he lived
+engine|엔진|efficiency of two @=engines $
+refund|환불|for requesting a @ $
+clear|분명한|^ i received @ instructions in response
+report|보고서|contains the full @ $
+have|가지다|^ i @ a strong attachment
+job|일자리|to protect local @=jobs $;to my new @ $
+close|가까운|^ we're @ to reaching our
+firm|회사|^ the @=firm's annual turnover doubled
+building|건물|^ the @ is an asset
+damage|손상|compensation for the @ to their property
+sales|매출|^ @ are in decline
+major|주요한|rice is a @ export of this;coffee is a @ import here $
+meet|만나다|^ the executives @=met in private $
+share|주식|investor who buys @=shares in a company
+work|일하다|^ she @=works in the retail
+shift|교대 근무|supervise the night @ $;after a long @ $
+contract|계약|of your previous @ $
+design|디자인|colleague about the @ $
+can|할 수 있다|^ the app @ generate a report;^ @ the app function;^ @ the sensor detect;tale a song @ cure the prince
+spring|봄|a survey every @ $
+file|파일|can access your @=files from any device
+more|더 많은|new interface allows @ interaction between students
+storage|저장 공간|^ what's the @ capacity of this
+most|가장|battery is the @ expensive component of;do you desire @ in life $
+search|검색|structure of the @ algorithm $
+video|영상|^ lowering the @ resolution reduces the
+energy|에너지|motors convert electrical @ into mechanical energy
+connection|접속|a stable internet @ $
+hold|열다|^ the city @=held a public hearing
+cover|다루다|^ today's lesson @=covers blood circulation and;^ the book @=covers both infectious diseases
+could|할 수 있었다|^ i @ feel the strain;^ i @ hear him inhale
+about|관하여|he spoke openly @ his struggle with;watched a cartoon @ germs and personal
+her|그녀의|^ she described @ first day of;when i saw @ studio $
+search|찾다|the story they @ for a cure
+relieved|안도한|^ i was @ to hear it
+swelling|부기|the rash and @ had started $
+waste|폐기물|to release toxic @ into the river
+find|찾다|^ can you @ an acute angle
+have|증상이 있다|^ he @=had a minor injury
+reply|답장|waiting for a @ $
+smile|미소|me an innocent @ $
+wake up|잠에서 깨다|^ i @ in a panic
+as|하면서|watched in horror @ the river swept
+her|그녀를|cruel treatment filled @ with rage and;^ i regard @ as a close
+value|가치|taught me the @ of empathy and
+date|날짜|^ the @=dates conflict with my
+joke|농담|^ did my @ offend you $
+case|사건|will judge the @ $
+look|바라보다|the urge to @ inside $
+smell|냄새|noise but the @ is too much
+live|실시간의|pressure of performing @ $
+rain|비|days in the @ $
+would|할 것이다|^ what @ convince you that
+that|라는 것|reassure my family @ i was safe
+bright|밝은|^ @ colors appeal to
+help|도움|to everyone for @ $
+tear|눈물|i burst into @=tears when i saw
+her|그녀에게|whispered something to @ and she nodded
+energy|에너지|energy into mechanical @ $
+overwhelmed|압도된|felt exhausted and @ $
+exhausted|기진맥진한|day i felt @ and overwhelmed $
+determined|결심이 굳은|ambitious but we're @ to reach it
+desire|욕구|is his genuine @ to stay humble
+host|주인|^ our @ was charming and
+think|생각하다|^ i @=thought his remarks were
+get|~해지다|^ i often @ emotional when i;^ i @ moody when i'm
+sound|들리다|strange as it @=sounds the story is
+repair|수리|the cost of @=repairs $;the cost of @=repairs was prohibitive $;the service during @=repairs $
+name|이름|bears the maker's @ $;computer selects a @ randomly $
+have|있다|^ this equation @=has two roots $;this programmable camera @=has an optical zoom;^ the museum @=has an exhibit about
+find|찾다|^ the study @=found an association between;^ we @=found indirect evidence of;^ the investigator @=found no evidence of
+clearly|분명하게|state your reason @ $
+lose|잃다|^ we risk @=losing the data if
+miss|놓치다|i suspect we @=missed the last train
+lead|이끌다|^ the priest @=led a ceremony in
+should|해야 한다|^ how @ i frame the
+around|주위에|studied the bones @ the eye socket
+take|필요로 하다|play the violin @=takes patience and perseverance
+course|강좌|^ the @ helped me develop
+recording|녹음|consent to the @ $
+can|할 수 있다|^ @ this roof withstand;^ students @ apply for an
+earth|지구|^ the @ spins on its
+delay|지연|^ the long @ was unacceptable $;analysis of bus @=delays $;sorry for the @ $
+improve|개선하다|^ wider sidewalks @=improved the walkability of
+work|일하다|my uncle has @=worked in forestry for;^ she @=works in the city's
+thanks|감사|token of our @ $
+project|사업|^ the @ encourages intergenerational friendships
+design|디자인|whether the new @ is an improvement;^ @ isn't my domain;us refine the @ $
+love|사랑하다|^ i @ the understated elegance
+several|몇몇의|^ @ local leaders agreed;the report exposed @ corrupt officials $
+concern|우려|^ your @=concerns have been duly
+vote|투표|to stall the @ $
+end|끝|was a fitting @ to a great
+her|그녀의|^ she started @ career in fashion;an extract from @ new novel $;^ i understood @ reluctance to speak;^ i mistook @ impatience for annoyance;^ @ work is highly
+deal|거래|signed an endorsement @ with a shoe
+one|하나|their counteroffer included @ important concession $;^ @ company tried to;^ color is @ attribute of an;^ @ node in the;^ @ juror took notes
+show|보여주다|^ the report @=shows the car's depreciation
+ticket|표|the scarcity of @=tickets drove prices up
+rent|임대료|^ @ makes up most
+loss|손실|sought restitution for @=losses caused by the
+room|방|size of the @ $;^ the second @ was slightly larger
+fake|가짜의|the seller used @ bids to inflate
+old|오래된|dispose of an @ battery $;story about two @ friends $
+rule|규칙|^ the new @=rules bar cars from
+have|가지다|^ she @=has an excellent command;^ my brother @=has a quick temper
+ask|요청하다|^ @ the administrator to
+command|명령|syntax of each @ $
+value|값|we stored the @ of pi as
+enter|입력하다|^ @ an integer rather
+program|프로그램|i paused the @ in the debugger;part of the @ $
+fast|빠른|the database query @=faster $
+table|표|schema defines the @=tables and their relationships
+step|단계|is the first @ in our pipeline;as a first @ toward reunification $
+account|계정|default for new @=accounts $
+plan|계획|sets out a @ for the data;^ the @ is technically possible;abandon our original @ $;the new zoning @ proved controversial $
+shock|충격을 주다|of the company @=shocked us $
+speed|속도|compute the average @ $
+voice|목소리|between the two @=voices $
+performance|성능|need to enhance @ to outperform the
+report|보고서|between the two @=reports $
+error|오류|you trace the @ back to its
+adjust|조정하다|the adaptive system @=adjusts the lesson to;^ you can @ the intensity of
+use|사용하다|^ the lab @=uses a cutting-edge camera;^ our team @=uses open-source software $
+lighting|조명|life with dynamic @ $
+update|최신 정보|version requires frequent @=updates $
+look|~해 보이다|the two devices @ identical $
+file|파일|the primary data @ is read-only $
+filter|걸러 내다|the app automatically @=filters out unwanted messages
+column|열|separates the two @=columns $
+draw|그리다|^ the artist @=drew the entire scene
+form|양식|we submitted the @=forms electronically $
+label|라벨|the scanner reads @=labels accurately and efficiently
+learn|배우다|^ the students @=learned how to work
+would|하곤 했다|initially the screen @ go dark almost
+recording|녹화|both cameras started @ simultaneously $
+drill|드릴|^ use this @ to bore a
+plan|계획하다|^ we @ to poll local
+approach|접근법|adopt a new @ $
+compete|경쟁하다|three candidates are @=competing for the presidency
+lead|이어지다|months of diplomacy @=led to a peace;the new tax @=led to an armed
+country|나라|^ the two @=countries formed an alliance;allegiance to their @ $
+bill|법안|chamber rejected the @ $
+desk|책상|^ the @ requires some assembly
+create|생성하다|the new administration @=created an agency to
+shift|변화|book traces the @ from monarchy to
+form|형태|we compared different @=forms of socialism and
+gain|얻다|^ the region @=gained greater autonomy over
+mark|표시하다|^ the river @=marks the boundary between
+ship|선박|^ @=ships carried goods from
+capital|수도|rebellion reached the @ $
+close|닫다|^ many shops @=closed after the riot
+trade|무역|government lifted the @ embargo $
+home|집으로|the troops returned @ in winter $
+side|편|casualties on both @=sides $;^ the two @=sides agreed to a;to displease both @=sides $
+take|걸리다|of the city @=took decades $
+act|연기하다|^ @=acting helped me overcome
+first|첫 번째의|homesick during my @ week abroad $
+hug|포옹|me an affectionate @ $
+finish|마치다|^ @=finishing the puzzle was
+answer|대답|to give an @ $
+experience|경험|i lack the @ for this role
+time|시간|^ it's @ to confront the
+loss|상실|she felt the @ intensely $
+right|올바른|think you're absolutely @ $
+place|장소|prefer a quieter @ $
+event|행사|^ regrettably the @ has been canceled
+smell|냄새|else noticed the @ $
+that|라는 것|he strongly denied @ he had done
+discuss|논의하다|if we can @ this respectfully $
+question|질문|he answered each @ confidently $
+key|열쇠|handed over the @=keys unwillingly $
+group|집단|^ the two @=groups responded similarly to;spokesperson denied the @=group's involvement $
+hold|열다|^ the protesters @=held a peaceful demonstration
+question|질문하다|^ the prosecutor @=questioned the defendant $
+suspect|용의자|^ the @ remained in police
+judge|판사|^ the @ sentenced him to
+uncover|드러내다|^ the investigation @=uncovered evidence of fraud
+official|공무원|the report described @ misconduct but the;to bribe an @ $
+report|신고하다|^ they @=reported a violation of
+tackle|해결하려고 노력하다|committee promised to @ corruption $
+about|관하여|investigated a complaint @ workplace harassment $
+kidnapping|납치|report on the @ confirmed that the
+smuggling|밀수|was involved in @ $
+letter|편지|inmate received a @ $
+witness|목격자|^ the @ feared prosecution $;^ the @ asked to remain
+trial|재판|testify at the @ $
+authority|당국|^ the @=authorities decided to prosecute
+attempt|시도|school won't tolerate @=attempts to harass other
+cover|다루다|^ the lecture @=covered judicial independence and
+latest|최신의|^ the @ census revealed a
+her|그녀의|^ she announced @ candidacy for mayor;the artisan taught @ apprentice to shape;^ @ local knowledge was;used lard in @ pie crust $;the singer thanked @ accompanist $;^ @ name was on
+issue|쟁점|conservative debated the @ on television $
+take|걸리다|new electoral system @=took a year $;will these pears @ to ripen $;^ it @=took months to tame
+board|이사회|^ the @ will appoint a
+floor|층|occupy two vacant @=floors $
+voice|목소리|became an influential @ in local politics
+judge|판사|why did the @ overrule the objection
+rise|오르다|^ bus fares @=rose sharply last year
+delay|지연|^ the @ was partly my;briefly explained the @ $
+since|이후로|has grown steadily @ then $
+broken|고장 난|^ the @ fence was a
+surprise|놀라게 하다|of the proposal @=surprised everyone $;car's sudden acceleration @=surprised me $
+desk|책상|like your new @ setup $
+address|주소|to the wrong @ $
+window|창문|to install the @=windows $;outside the kitchen @ $;chirped outside my @ $
+material|재료|tested the new @ in the lab
+take|데리고 가다|^ the fisherman @=took us out on
+check|확인하다|^ the rancher @=checked on the cattle
+finish|마치다|^ the bricklayer @=finished the wall before
+arrange|준비하다|helped the family @ the funeral $
+book|책|for the children's @ $
+task|업무|the laborers their @=tasks for the day
+room|방|bags to the @ $;three guests per @ $;and asked for @ twelve $
+plan|계획하다|nutritionist helped us @ the school menu;^ we @ to reopen the
+pick up|데리러 가다|^ the nanny @ the twins after
+time|시간|gave the interviewee @ to think $
+change|바꾸다|guidance when i @=changed careers $
+offer|제공하다|^ the company @=offers childcare for employees
+meet|만나다|^ we're @=meeting in preparation for
+application|신청서|acknowledgment of my @ by email $
+lose|잃다|^ the magazine @=lost its largest advertiser
+limited|제한된|accomplish with such @ resources $
+project|사업|myself to the @ $
+show|보여주다|^ the chart @=shows the company's organizational;^ the map @=shows the path of;^ the maps @ the extent of;the new screen @=shows a crisp image
+sales|매출|of rapid growth @ remained steady $
+better|더 좋은|constantly looking for @ ways to teach
+ask|요청하다|^ the debtor @=asked the creditor for
+ask|묻다|^ the policyholder @=asked about the extent
+reduce|줄이다|^ the layoffs @=reduced our headcount by
+have|가지다|our largest stockholder @=has a twenty percent;^ the fox @=has a thick coat;^ this island @=has a subtropical climate;^ both fractions @ the same denominator
+use|사용하다|^ we @ an app for;^ @ a small number
+second|두 번째|^ a @ crew is on
+handle|처리하다|^ the company @=handles equipment leasing $
+can|할 수 있다|^ small businesses @ sell their goods
+firm|회사|^ the @ faced bankruptcy during
+close|닫다|^ many shops @=closed during the recession
+work|일하다|^ my sister @=works in real estate
+opening|개점|guests at the @ of the café
+campaign|캠페인|designed a promotional @ for the festival
+photograph|사진|copyright to this @ $
+depend|의존하다|^ the town @=depends heavily on tourism
+trust|신뢰|regain our customers @ $
+hope|희망하다|^ the company @=hopes to accumulate enough
+cost|비용이 들다|much would it @ to insure this
+policy|정책|effects of monetary @ $
+ticket|표|eligible for discounted @=tickets $
+operate|운영하다|^ the library @=operates on reduced hours
+leaf|잎|^ @=leaves crunched under my;trees shed their @=leaves in the fall
+short|짧은|we wrote a @ composition about our;panting after the @ run $
+plant|식물|the classification of @=plants $
+course|강좌|me choose my @=courses $
+find|찾다|^ we @=found a flaw in;^ we @=found small fossils in;^ we @=found wild violets along;^ i @=found an earthworm under
+design|디자인|simplicity of the @ hides the complexity
+one|하나|^ @ unexpected consequence was;^ @ and two are
+object|물체|slows a moving @ $
+that|그|the logic behind @ decision $
+ring|고리|we saw the @=rings of saturn through
+line|선|movement of the @=lines is an optical;goes above the @ $
+ground|땅|over the uneven @ $
+end|끝|to an abrupt @ $
+rain|비|summer monsoon brings @ to the valley;^ after the @=rains the hills were;outside in the @ $
+name|이름을 짓다|^ can you @ a constellation you;^ can you @ a homophone of
+leave|남기다|^ an asteroid @=left a huge crater;^ the movers @=left a dent in
+keep|보관하다|^ we @ the tools in;^ we @ posters in cylindrical
+report|보고하다|^ the company @=reported a data leak
+press|언론|report to the @ $
+narrow|좁은|^ a @ strip of sand;^ a @ strait separates the
+high|높은|sits on a @ plateau $
+forest|숲|^ the @ gradually gave way;filtered through the @ canopy $
+mine|광산|ore left the @ at noon $
+lead|이끌다|^ the farmer @=led the cows out
+across|가로질러|stone sent ripples @ the pond $;a weasel darted @ the path $
+wind|감다|^ the path @=winds along a rugged
+pot|화분|into a larger @ $
+crack|금|out of a @ in the stone
+smell|냄새가 나다|^ the closet @=smells of cedar $
+that|저것|^ is @ mold on the
+class|학급|^ our @ made a model
+follow|따라가다|^ the documentary @=follows a bird species
+most|가장|do you see @ often in your
+set|정하다|^ the city @ a new target
+cut|자르다|^ i @ a prune into
+heat|더위|wilt in the @ $
+water|물|designed to conserve @ $;^ @ poured out of
+old|오래된|^ the @ fence had started;lake on an @ steamer $;^ the @ linoleum in the
+have|있다|^ the hospital @=has a helipad on;^ the book @=has a chapter on
+one|것|was the last @ on the carousel
+spring|봄|the island in @ $
+training|훈련|up for obedience @ $
+step|계단|whimpering under the @=steps $
+run|달리다|when the puppy @=ran in $;the young colt @=ran beside its mother
+keep|계속하다|someone behind me @=kept sniffling during the
+mouse|생쥐|^ a @ is a small
+clean|청소하다|^ we helped @ the pond at
+pair|한 쌍|^ a @ of oxen pulled
+like|좋아하다|my friend's ferret @=likes to hide socks
+several|몇몇의|^ @ bison were resting
+camp|캠프|hyena outside the @ $
+sit|앉다|^ a baboon @=sat in the middle
+around|주위에|wrapped its tail @ its body $
+spot|발견하다|a while to @ the sloth in
+hot|뜨거운|clove to the @ cider $
+fish|생선|can broil the @ in the oven
+egg|달걀|to poach an @ $
+help|돕다|^ the marinade @=helps tenderize the meat
+bite|물다|^ i @=bit into a whole
+warm|따뜻한|nutmeg to the @ milk $
+taste|맛보다|^ i can @ the cumin in
+smoke|훈제하다|^ i sprinkled @=smoked paprika on the;a plate of @=smoked brisket $
+single|하나의|i put a @ chive on top
+batter|묽은 반죽|puree into the @ $
+butter|버터|artichoke leaf in @ $
+get|주문하다|^ can i @ quinoa instead of
+may|5월|for occupancy in @ $
+build|짓다|^ a bird @=built a nest on;^ he @=built the shelves from
+another|또 하나의|the shelf needs @ bracket in the
+cover|덮다|kitchen floor is @=covered in vinyl $
+fall|떨어지다|^ some plaster @=fell from the ceiling
+gray|회색의|the tiles is @ $
+label|라벨|^ the @ says the liquid
+engine|엔진|part for the @ $
+rest|나머지|me to the @ of the crew
+keep|유지하다|an extra brace @=keeps the shelf steady
+catch|잡다|^ we @=caught a bass in
+play|연극|^ the entire @ is written in
+save|구하다|was instrumental in @=saving the theater $
+learn|배우다|^ the dancers @=learned the choreography in;^ we @=learned how to solve
+work|일|hard to juggle @ and school $
+fan|팬|^ some @=fans jeered at the
+club|동호회|snooker at the @ $
+her|그녀를|the magazine named @ sportswoman of the
+miss|놓치다|^ the team @=missed the postseason last
+result|결과|us analyze the @=results $
+first|첫 번째의|coefficient of the @ term $
+circle|동그라미를 치다|^ @ the two parallel
+form|형성하다|the two halves @ a symmetrical pattern
+date|날짜|^ put the @ in parentheses $
+report|보고서|end of your @ $
+room|방|can picture the @ clearly $;^ the @=rooms overlook a small
+clearly|분명하게|picture the room @ $
+empty|비어 있는|^ two @ cups sit on
+counter|조리대|sit on the @ $
+snow|눈|^ @ closed the mountain
+close|닫다|^ snow @=closed the mountain pass
+learn|배우다|^ we @=learned about nutrition and;^ he @=learned a trade after
+about|관하여|^ we learned @ nutrition and how;the book is @ social class $;features personal stories @ depression and anxiety;she remains modest @ her achievements $
+cook|요리하다|^ rinse the @=cooking utensils under running
+that|그|tag me in @ picture $;^ losing @ client was a
+picture|사진|me in that @ $
+keep|보관하다|^ please @ the original and
+copy|사본|and send a @ $;recovered a partial @ of the file
+place|놓다|^ she @=placed the highest bid
+high|높은|she placed the @=highest bid at the
+work|효과가 있다|^ this approach @=works well for beginners
+well|잘|this approach works @ for beginners $
+most|대부분의|^ @ commuters pay the
+pay|지불하다|^ most commuters @ the bridge toll
+most|가장|^ the hotel's @ popular amenity is
+pool|수영장|is its rooftop @ $
+park|공원|overlook a small @ $;biodiversity in urban @=parks $;the allocation for @=parks $
+take|걸리다|^ it @=takes time to adjust
+job|일자리|to a new @ $;threaten hundreds of @=jobs $;started my first @ $
+seat|좌석|i adjust the @ height $;i offered my @ to an elderly
+height|높이|adjust the seat @ $
+tour|관광|we reschedule the @ for next friday
+next|다음의|the tour for @ friday $
+update|최신 정보|^ the @ improved battery performance
+improve|향상시키다|^ the update @=improved battery performance $;workshop is to @ your writing $;good leadership can @ team productivity $;the new process @=improved efficiency $;^ these labels @ the traceability of
+measure|측정하다|^ this instrument @=measures temperature $;^ the survey @=measures biodiversity in urban;an embedded sensor @=measures the temperature $
+temperature|온도|this instrument measures @ $;sensor measures the @ $
+player|선수|^ the amateur @=players showed real enthusiasm
+game|경기|enthusiasm for the @ $
+run|달리다|^ @=running a marathon takes
+take|필요로 하다|running a marathon @=takes endurance $;^ it @=takes artistic skill to;^ it @=took several visits to;^ it @=took determination to overcome
+swim|수영하다|^ i've been @=swimming twice a week
+film|영화|^ the @ has english subtitles;music for a @ $
+have|있다|^ the film @=has english subtitles $;^ do you @ any relevant experience;ensure that everyone @=has a chance to;^ the program @=has a graphical user;^ each ticket @=has a sequential number
+time|시간|^ you need @ to appreciate the;furious at the @ $;we measured travel @=times for each segment;study at different @=times $
+detail|세부 사항|to appreciate the @=details $
+collection|수집품|exhibit an impressive @ of photographs $
+photograph|사진|impressive collection of @=photographs $
+social|사회의|book is about @ class $
+several|몇몇의|the police questioned @ witnesses $;^ it took @ visits to diagnose;^ we received @ unsolicited offers for
+witness|목격자|police questioned several @=witnesses $
+first|첫 번째의|^ the @ term has a;i started my @ job $
+have|가지다|the first term @=has a coefficient of;^ the council @=has control over spending
+judge|판사|^ the @ will rule on
+request|요청|rule on the @ today $
+rise|오르다|^ sales @=rose in the last
+last|지난|rose in the @ quarter $
+get|~해지다|^ the pupil @=gets smaller in bright
+bright|밝은|gets smaller in @ light $
+project|사업|^ the @ should progress quickly;maintainer of the @ fixed the issue
+should|할 것이다|^ the project @ progress quickly now;the new equipment @ accelerate the process
+power|전력|^ a @ failure stopped the
+stop|멈추다|a power failure @=stopped the machines $;transmission of data @=stopped without warning $;the machine operator @=stopped the line $
+award|상|^ the @ recognizes her contribution
+her|그녀의|the award recognizes @ contribution to education;^ @ thesis includes a;^ @ resignation brought our;^ @ main contribution was;^ @ answer was a;she might infect @ roommates $;our gratitude for @ generosity $;^ she offered @ sympathy to the;^ @ optimism was a;hesitate to admit @ mistake $;^ despite @ success she remains;she arrived at @ valuation of the
+one|하나|^ accuracy is @ criterion we use;^ attendance is @ indicator of interest
+use|사용하다|one criterion we @ in the assessment;^ the chart @=uses precise measurements to
+writing|쓰기|to improve your @ $
+single|하나의|rests on a @ assumption $;illustration shows a @ bacterium $;build produced a @ artifact $
+review|검토하다|its faculty to @ the new policy
+policy|정책|review the new @ $
+complete|완성하다|^ please @ this short survey
+short|짧은|please complete this @ survey $;please append a @ summary to the
+cover|다루다|class in statistics @=covered probability $
+statistics|통계학|first class in @ covered probability $
+run|운영하다|^ the library @=runs a literacy program
+program|프로그램|runs a literacy @ for adults $;^ the @ has a graphical;^ the @ got stuck in
+reading|읽기|^ @ aloud can help
+can|할 수 있다|^ reading aloud @ help with both;^ good leadership @ improve team productivity;an enthusiastic coach @ motivate the entire;drop in temperature @ trigger an immediate;a static image @ still be visually
+title|제목|to make the @ more appropriate $
+more|더|make the title @ appropriate $
+first|먼저|analyze the data @ and then interpret
+result|결과|then interpret the @=results $;^ the survey @=results reflect the views;satisfied with the @=results $;researchers published the @=results of the clinical;^ the @=results of the two;^ the @=results followed a predictable
+could|해 주시겠어요|^ @ you clarify that
+point|점|you clarify that @ with a specific
+that|라는 것|the authors emphasize @ practice is essential;can we ensure @ everyone has a;evidence to show @ the change was;i must confess @ i was jealous;i can't deny @ i was furious
+practice|연습|authors emphasize that @ is essential $;follow ethical business @=practices $
+view|견해|results reflect the @=views of local residents
+scale|규모|to convey the @ of the project
+experience|경험|have any relevant @ $
+after|후에|learned a trade @ high school $
+privacy|개인 정보 보호|^ @ is a major
+major|주요한|privacy is a @ concern for our
+glass|유리|^ the @ broke on impact
+break|부서지다|^ the glass @=broke on impact $
+delay|지연|how will the @ impact our plans;^ long @=delays frustrate everyone and;cause of the @ $
+plan|계획|delay impact our @=plans $;implementation of the @ $;^ the @ includes unlimited storage
+report|신고하다|^ she @=reported a conflict of
+conflict|갈등|she reported a @ of interest $
+spending|지출|has control over @ $
+show|보여주다|^ the chart @=shows an increase in;^ the illustration @=shows a single bacterium;^ the app @=shows the points available;^ the graph @=shows fluctuations in the;^ the diagram @=shows the sequence of
+sales|매출|an increase in @ $
+track|추적하다|^ the report @=tracks changes in employment
+change|변화|the report tracks @=changes in employment and;show that the @ was beneficial $
+start|시작하다|our summer internship @=starts in march $
+march|3월|internship starts in @ $
+end|끝|collaboration to an @ $
+process|과정|^ the new @ improved efficiency $
+board|이사회|we need the @=board's approval before we
+ask|요청하다|^ i @=asked my parents for
+parent|부모 중 한 사람|i asked my @=parents for permission $
+ticket|표|^ revenue from @ sales exceeded our;^ each @ has a sequential
+sale|판매|revenue from ticket @=sales exceeded our expectations;commission on each @ $
+charge|청구하다|^ the agent @=charges a small commission
+account|계좌|debit from my @ covers the mortgage
+cover|부담하다|from my account @=covers the mortgage payment
+work|일하다|^ she @=works for a law
+law|법|works for a @ firm $
+answer|대답|^ her @ was a firm
+before|하기 전에|i studied economics @ moving into marketing
+move into|~에 진출하다|studied economics before @ marketing $
+position|직책|resign from his @ as director $
+as|로서|from his position @ director $;a bottle marked @ poison $
+qualified|자격이 있는|^ a @ technician will assist
+setup|설치|you with the @ $
+job|직업|^ it's our @ to maintain a
+file|파일|list of confidential @=files $;summary to the @ $;copy of the @ $
+plan|계획하다|^ we @ to expand our
+network|네트워크|to expand our @ of potential buyers
+support|지지하다|sufficient evidence to @ the claim $
+claim|주장|to support the @ $
+should|해야 한다|how much time @ i allocate to
+task|업무|allocate to each @ $;to automate routine @=tasks $
+comment|의견|^ your @=comments gave us valuable
+design|디자인|on the overall @ $
+lower|낮추다|is trying to @ its input costs
+cost|비용|lower its input @=costs $;against the actual @=costs $;may incur extra @=costs if we change
+get|받다|our newsletter to @ a notification when
+course|강좌|notification when the @ opens $;^ an asynchronous @ lets students study
+warning|경고|data stopped without @ $
+find|찾다|^ we @=found an innovative way;novel the detective @=finds a bottle marked;still need to @ the underlying cause
+display|진열|^ the interactive @ lets visitors interact;parties and conspicuous @=displays of wealth $
+guide|안내원|with a virtual @ $
+chair|의자|^ the @ lets me adjust
+adjust|조정하다|chair lets me @ my posture without;^ you can @ the lights individually
+race|경주|^ after the @ i could hardly
+could|할 수 있었다|the race i @ hardly speak from
+leave|남기다|the long flight @=left me with a
+feeling|감정|me with a @ of fatigue $
+feature|출연시키다|^ the podcast @=features personal stories about;^ the website @=features a testimonial from
+raise|모금하다|^ they @=raised money for flood
+flood|홍수|raised money for @ relief $
+as|하면서|i looked away @ the nurse prepared
+worried|걱정하는|^ she was @ she might infect
+article|기사|^ the @ described a fatal
+mine|광산|accident at the @ $
+offer|제공하다|^ i @=offered my seat to;^ she @=offered her sympathy to
+share|공유하다|everyone and i @ your frustration $
+letter|편지|we wrote a @ expressing our gratitude;i opened the @ out of curiosity
+never|결코 ~않다|to the team @ changed $
+change|변하다|the team never @=changed $
+anyone|누구든지|intention of hurting @ $
+fear|두려움|to overcome my @ of heights $
+welcome|환영받는|optimism was a @ contrast to my
+campaign|캠페인|^ the @ raised awareness of
+raise|올리다|^ the campaign @=raised awareness of the
+her|그녀를|unfair to accuse @ of lying without;^ people respect @ for her humility
+lie|거짓말하다|accuse her of @=lying without proof $
+cut|자르다|^ these @=cuts threaten hundreds of
+mistake|실수|to admit her @ $
+must|해야 한다|^ i @ confess that i
+satisfied|만족한|you that we're @ with the results;testimonial from a @ customer $
+coach|코치|^ an enthusiastic @ can motivate the
+game|게임|^ the @ has a wide
+have|지니다|^ the game @=has a wide appeal
+look|~해 보이다|she sighed and @=looked frustrated when the
+frustrated|좌절한|sighed and looked @ when the computer
+confusing|혼란을 주는|^ the @ instructions led to
+lead|이어지다|the confusing instructions @=led to an awkward;a failed deployment @=led to a rollback
+estimate|견적|we checked our @=estimates against the actual
+lose|잃다|^ @=losing that client was
+publish|발표하다|^ the researchers @=published the results of
+reply|답장|^ his blunt @ struck me as
+respect|존중하다|^ people @ her for her
+may|~일지도 모른다|^ we @ incur extra costs
+drill|훈련|^ the @ tested our emergency
+emergency|위급 상황|drill tested our @ preparedness $
+argument|논쟁|remark sparked an @ and the host
+host|진행자|argument and the @ had to intervene
+form|양식|^ the @ includes a waiver
+refund|환불|right to a @ $
+point|적립 포인트|app shows the @=points available for redemption
+painting|그림|valuation of the @ $;to authenticate the @ and appraise its
+rate|비율|fluctuations in the @ of inflation $
+increase|늘리다|deficit the council @=increased the allocation for
+handle|처리하다|the new warehouse @=handles order fulfillment for
+order|주문|new warehouse handles @ fulfillment for our
+label|라벨|^ these @=labels improve the traceability
+casual|편안한|versatile enough for @ outings yet refined
+refined|세련된|casual outings yet @ enough for dinner
+party|파티|for its lavish @=parties and conspicuous displays
+order|주문하다|^ he @=ordered a bespoke suit
+suit|정장|ordered a bespoke @ for the wedding
+follow|따르다|company promised to @ ethical business practices;^ the results @=followed a predictable pattern
+offer|제안|received several unsolicited @=offers for the house
+value|가치|and appraise its @ $
+manage|해내다|^ the team @=managed to procure the
+missing|빠진|to procure the @ parts $
+interest|관심|one indicator of @ $
+issue|쟁점|project fixed the @ $
+line|선|operator stopped the @ $
+value|값|^ a boolean @ is either true
+either|둘 중 하나|boolean value is @ true or false
+travel|여행|^ we measured @ times for each
+hold|맡아 두다|^ the buffer @=holds data until the
+until|할 때까지|buffer holds data @ the printer is
+step|단계|the sequence of @=steps during execution $
+fail|실패하다|^ a @=failed deployment led to
+build|구축하다|^ the @ produced a single
+process|처리 과정|should accelerate the @ $
+video|동영상|i embed a @ in the page
+page|웹페이지|video in the @ $
+bar|막대|we used steel @=bars to reinforce the
+frame|틀|to reinforce the @ $
+access|접근|^ we restrict @ to the archive
+archive|보관소|access to the @ to registered users
+format|형식|to standardize the @ of our reports
+report|보고서|format of our @=reports $
+temperature|기온|sudden drop in @ can trigger an
+test|시험|of the two @=tests are comparable $
+have|갖추다|^ the classroom @=has an integrated multimedia;^ the door @=has a magnetic lock
+integrated|통합된|classroom has an @ multimedia system $
+lock|자물쇠|has a magnetic @ $
+striking|눈에 띄는|still be visually @ $
+storage|저장 공간|plan includes unlimited @ $
+turn|돌리다|lights individually by @=turning each dial manually
+her|그녀의|remains modest about @ achievements $;respect her for @ humility and integrity
+get|~해지다|^ the program @=got stuck in an
+before|하기 전에|the product internally @ sharing it externally;measured the land @ construction began $;i studied algebra @ taking calculus $
+share|공유하다|product internally before @=sharing it externally $
+close|닫다|^ the exhibit @=closed temporarily in may
+may|5월|closed temporarily in @ and permanently in
+can|할 수 있다|only the manager @ grant access $;change in routine @ unsettle him $;a misleading graph @ distort the facts;^ plastic waste @ endanger marine life;^ repeated tardiness @ affect your grade
+access|접근|manager can grant @ $
+hope|희망하다|^ the congressman @=hopes to win a
+seat|의석|to win a @ in the senate
+state|주|^ the @ legislature passed the;^ the @=states agreed to form
+pass|지나가다|the state legislature @=passed the budget $;^ the assembly @=passed the bill $
+meet|만나다|^ the legislator @=met with voters in;and her deputy @=met in the boardroom
+her|그녀의|with voters in @ constituency $;^ she accepted @ party's nomination for;^ i appreciated @ calmness and willingness;was envious of @ ability to make;was heartbroken when @ dog died $;the president and @ deputy met in;^ she found @ true vocation in
+party|정당|she accepted her @=party's nomination for president
+bill|법안|assembly passed the @ $
+recognize|인정하다|^ the agreement @=recognizes the island nation's
+nation|국가|recognizes the island @=nation's sovereignty $
+debate|토론|^ the @ focused on foreign;^ the @ focused on political;people from the @ $
+conflict|갈등|intervention in the @ $
+run|운영하다|^ the school @=runs a wellness program
+program|프로그램|runs a wellness @ for teachers $;^ the @ offers mentoring and
+save|저장하다|my friends had @=saved me a seat
+seat|좌석|saved me a @ $
+speech|연설|^ her @ urged people to
+face|직면하다|^ he @=faced open hostility but
+open|열린|^ he faced @ hostility but responded;the chairperson encouraged @ dialogue among members;in through the @ window $
+appreciate|고마워하다|^ i @=appreciated her calmness and
+have|가지다|^ i've always @=had a fondness for;^ the library @=has a large collection;^ the penguins @ a pool in;colors of light @ different wavelengths $
+old|오래된|a fondness for @ maps $;craftsman restored the @ desk $;^ the @ whip hung on;i strip the @ paint off this
+find|여기다|^ i @=found the last scene
+last|마지막의|i found the @ scene quite upsetting;competition for the @ few places $
+so|그렇게|to make friends @ easily $
+when|할 때|she was heartbroken @ her dog died
+change|변화|even a small @ in routine can;seen the proposed @=changes to the rules;^ structural @ requires collective action
+time|시간|we all need @ to grieve after;^ over @ public resistance gave;the cart over @ $
+loss|상실|grieve after a @ $
+before|전에|was visibly nervous @ the interview $
+interview|면접|nervous before the @ $
+hot|더운|it was extremely @ and we desperately
+water|물|we desperately needed @ $;^ @ evaporates faster in;the dam supplies @ to three towns
+trip|여행|^ the @ takes roughly two
+take|걸리다|^ the trip @=takes roughly two hours
+sit|앉다|^ we were @=sitting uncomfortably close to
+close|가까운|were sitting uncomfortably @ to the stage;the machinery under @ supervision $
+disappointed|실망한|she was bitterly @ by the result
+result|결과|disappointed by the @ $;measurement changed the @ $
+public|대중의|political representation and @ participation $;^ over time @ resistance gave way
+disagree|의견이 다르다|^ the candidates @=disagreed about the taxation
+land|땅|the taxation of @ $;surveyor measured the @ before construction began;was once agricultural @ $
+member|회원|open dialogue among @=members $
+rule|규칙|enforcement of the @=rules $;changes to the @=rules $
+file|제출하다|^ the residents @=filed a lawsuit against
+against|맞서|filed a lawsuit @ the company $
+judge|판사|^ the @ set bail at
+set|정하다|^ the judge @ bail at five;^ let's @ an achievable goal
+witness|목격자|^ a @ reported the assault;detective interviewed two @=witnesses to the burglary
+report|신고하다|^ a witness @=reported the assault to
+interview|인터뷰하다|^ the detective @=interviewed two witnesses to
+follow|따라가다|^ the story @=follows a gang that;^ we @=followed the ridge to
+that|~하는|follows a gang @ tries to smuggle;leave out details @ are irrelevant to
+launch|출시하다|a federal agency @=launched a nationwide survey
+survey|조사|launched a nationwide @ $
+minor|경미한|story even a @ offense is punishable
+fine|벌금|punishable by a @ $
+case|사건|^ the @ turned out to
+more|더|out to be @ complicated than we
+project|사업|^ the @ required months of;crucial to the @=project's success $
+require|요구하다|^ the project @=required months of manual
+may|~해도 된다|^ @ i nominate someone
+award|상|someone for the @ $
+hold|열다|^ the town @=holds a parade to
+event|사건|to commemorate the @ $
+action|행동|change requires collective @ $
+explore|탐구하다|^ the story @=explores the universal desire
+desire|욕구|explores the universal @ to belong $
+park|공원|^ the @ protects plants indigenous
+plant|식물|the park protects @=plants indigenous to the
+form|형성하다|states agreed to @ a commonwealth $;the three dots @ an ellipsis $
+line|노선|^ the new @ should reduce overcrowding
+should|할 것이다|the new line @ reduce overcrowding on
+that|라는 것|who can certify @ this is a
+copy|사본|is a true @ $
+just|단지|a margin of @ eight votes $
+vote|표|of just eight @=votes $
+court|법원|^ the @ officially announced its
+ruling|판결|officially announced its @ on friday $
+final|최종의|^ the @ cost was substantially;choreographer changed the @ dance sequence $
+cost|비용|^ the final @ was substantially lower;^ @ was a secondary
+first|첫 번째의|^ the @ settlers built their;^ the @ chapter gives a
+build|짓다|the first settlers @=built their homes near;the cabin was @=built from local timber;we need to @ the deck $;^ the castaway @=built a shelter on
+building|건물|^ the @ superintendent arranged for;renter in the @ received a notice;^ the @ has a fireproof
+arrange|마련하다|the building superintendent @=arranged for the repairs
+desk|책상|restored the old @ $;we rearrange the @=desks to make more
+dance|춤|changed the final @ sequence $
+find|찾다|helped the biographer @ the letters $;^ she @=found her true vocation;^ the ranger @=found cougar tracks in;^ the roofer @=found a small leak;^ i @=found a better word
+letter|편지|biographer find the @=letters $
+get|얻다|^ i @=got the job through
+job|일자리|i got the @ through a referral
+operate|작동시키다|^ trainees @ the machinery under
+position|직책|^ this @ requires professional certification;unqualified for the @ $
+professional|전문적인|this position requires @ certification $
+fund|기금|^ the @ reported a small
+report|보고하다|^ the fund @=reported a small gain;^ the tenants @=reported a mouse infestation
+port|항구|^ the @ became a major
+major|주요한|port became a @ center of commerce
+enter|입력하다|^ @ the minimum and
+column|열|maximum for each @ $
+more|더 많은|desks to make @ space $
+experience|경험|^ without managerial @ i felt unqualified
+meeting|회의|^ the initial @ was short but
+short|짧은|initial meeting was @ but subsequent meetings;^ write a @ narrative about your
+serve|역할을 하다|^ she @=served as interim director
+as|로서|^ she served @ interim director for
+funding|자금 지원|is there adequate @ for the ongoing
+research|연구|for the ongoing @ $;she leads our @ unit $
+goal|목표|set an achievable @ for this month
+schedule|일정|^ a realistic @ is crucial to
+discuss|상의하다|^ you can @ the matter confidentially
+matter|문제|can discuss the @ confidentially with your
+practice|연습|for months of @ was a perfect
+score|점수|was a perfect @ $
+after|후에|^ @ months of overwork;^ @ some reflection i
+break|쉬는 시간|he needed a @ $
+offer|제공하다|^ the program @=offers mentoring and networking;the top floor @=offers a panoramic view
+order|주문|^ @=orders picked up during
+notice|통지|building received a @ $
+deposit|보증금|you deduct the @ from the total
+total|합계|deposit from the @ $
+concern|관심사|was a secondary @ for us $
+dish|요리|^ this @ has an unusual
+have|있다|^ this dish @=has an unusual combination;^ the building @=has a fireproof door
+start|시작하다|my youngest child @=starts preschool in march
+march|3월|starts preschool in @ $
+error|오류|^ a small @ in measurement changed
+exercise|연습 문제|^ today's @=exercises cover addition and
+cover|다루다|^ today's exercises @ addition and subtraction
+take|받다|studied algebra before @=taking calculus $;^ he's @=taking a course in
+forest|산림|a course in @ ecology $
+collection|수집품|has a large @ of books on
+speech|말|how to categorize @ sounds $
+sound|소리|to categorize speech @=sounds $
+subject|주제|overview of the @ $
+test|시험|^ the @ helped expose a
+design|디자인|limitation of the @ $
+misleading|오해를 불러일으키는|^ a @ graph can distort
+detail|세부 사항|^ leave out @=details that are irrelevant
+lead|이어지다|^ the path @=led through a dense
+forest|숲|through a dense @ $
+have|증상이 있다|was like to @ frostbite in his
+snow|눈|^ the @ turned to slush;camouflage in the @ $;^ heavy @ could hamper deliveries
+turn|변하다|^ the snow @=turned to slush by
+fast|빨리|^ water evaporates @=faster in a breeze
+wind|바람|^ a wintry @ blew across the
+across|가로질러|wintry wind blew @ the lake $;pulled the plow @ the field $
+cover|덮다|of volcanic ash @=covered the fields $
+field|들판|ash covered the @=fields $;plow across the @ $;to plow the @ next week $;prey in the @ $
+next|다음의|ridge to the @ peak $
+protected|보호된|^ the @ wetlands include several
+several|몇몇의|protected wetlands include @ salt marshes $
+supply|공급하다|behind the dam @=supplies water to three
+cabin|오두막|^ the @ was built from
+view|전망|offers a panoramic @ of the bay
+blow|불다|^ she @=blew the seeds off
+off|에서 떨어져|blew the seeds @ a dandelion $;of corn fell @ the cob $;the old paint @ this door $
+appear|나타나다|tiny green sprout @=appeared in the pot
+pot|화분|appeared in the @ $
+deck|야외 나무 바닥|to build the @ $
+stop|들르다|^ we @=stopped at a tea
+down|아래로|on the way @ the mountain $
+plan|계획하다|^ we @ to plow the
+window|창문|through the open @ $
+keep|계속하다|^ a moth @=kept circling the porch
+light|빛|circling the porch @ $;different colors of @ have different wavelengths
+once|한 번|the town was @ agricultural land $
+pool|수영장|penguins have a @ in their enclosure
+spot|발견하다|^ the owl @=spotted its prey in
+fur|털|the rabbit's white @ provides camouflage in;^ thick @ is an adaptation
+horn|뿔|ram with curved @=horns stood by the
+gate|대문|stood by the @ $
+lead|이끌다|^ she @=led the stallion out;^ she @=leads our research unit
+stable|마구간|out of the @ $
+guide|안내원|^ our @ pointed out the
+track|자취|pointed out the @=tracks of a lynx;ranger found cougar @=tracks in the mud
+fall|떨어지다|leaped over a @=fallen branch $;kernel of corn @=fell off the cob
+branch|나뭇가지|over a fallen @ $
+catch|잡다|^ the camera @=caught a jaguar crossing
+cross|건너다|caught a jaguar @=crossing the river $
+all|모든|^ do @ bears hibernate in
+bear|곰|^ do all @=bears hibernate in winter
+waste|폐기물|^ plastic @ can endanger marine
+hang|걸려 있다|the old whip @=hung on the wall
+could|할 수도 있다|^ heavy snow @ hamper deliveries $
+mouse|생쥐|tenants reported a @ infestation $
+around|주위에|^ the caulk @ the tub has;the board turns @ a central pivot
+crack|깨다|has started to @ $
+love|사랑하다|^ i @ the pattern on
+floor|바닥|on this parquet @ $
+leak|누수|found a small @ above the kitchen
+board|판|^ the @ turns around a
+show|보여주다|^ the graph @=shows the velocity of
+leave|남기다|^ the storm @=left debris all over;^ jazz often @=leaves room for improvisation
+mind|마음|i changed my @ $
+could|해 주시겠어요|^ @ you relay the
+her|그녀에게|the message to @ $
+room|공간|jazz often leaves @ for improvisation $
+cold|추운|adaptation to the @ $
+shelter|피난처|castaway built a @ on the island
+fan|팬|^ @=fans dubbed her the
+her|그녀를|^ fans dubbed @ the queen of
+use|사용하다|the medley relay @=uses a different stroke;^ the poet @=uses winter as a;^ @ a spoon to
+grade|성적|can affect your @ $
+official|공식적인|please send an @ transcript with your
+application|신청서|transcript with your @ $
+first|첫 번째|^ @ and second are
+second|두 번째|^ first and @ are ordinal numbers
+dot|점|^ the three @=dots form an ellipsis
+better|더 좋은|i found a @ word in the
+about|관하여|a short narrative @ your first day
+chicken|닭고기|to baste the @ with its juices
+pass|지나가다|^ the measure @=passed by one vote;as the weeks @=passed $
+one|하나|measure passed by @ vote $;comprehensive report in @ page $;^ @ side of the;^ @ mistake can cost
+vote|표|passed by one @ $
+taste|맛이 나다|^ the sauce @=tasted bland so i
+more|더 많은|so i added @ seasoning $;plan to attract @ customers $;offer gave us @ leverage in the;^ @ practice doesn't necessarily
+seasoning|조미료|i added more @ $
+final|최종의|^ my @ installment on the;^ your @ project will determine
+due|기한이 된|the loan is @ in may $
+may|5월|is due in @ $;rose sharply in @ $
+bike|자전거|demand for electric @=bikes rose sharply in
+rise|오르다|for electric bikes @=rose sharply in may
+book|책|^ they distribute @=books across the country
+have|있다|^ she @=has the drive to;^ our precinct @=has two polling places;^ the form @=has a separate box
+finish|끝내다|the drive to @ this project $
+project|사업|to finish this @ $
+should|해야 한다|^ transit passengers @ follow the blue;^ we @ respect people regardless;that every citizen @ have a vote
+follow|따라가다|transit passengers should @ the blue signs;line of goslings @=followed the goose $
+sign|표지판|follow the blue @=signs $
+park|공원|^ the @ rules prohibit camping;runs through a @ $
+rule|규칙|^ the park @=rules prohibit camping near;such a ridiculous @ $;for breaking the @=rules $
+camping|캠핑|park rules prohibit @ near the lake
+result|결과|^ the @=results demonstrate that the;necessarily mean better @=results $
+that|라는 것|the results demonstrate @ the method works;model let's assume @ prices never change;you to conclude @ the experiment had;periodic checks revealed @ the connection was;the union argued @ the cuts would;democrat she believed @ every citizen should
+work|효과가 있다|that the method @=works $
+manage|해내다|^ the photographer @=managed to capture the
+most|가장|to capture the @ memorable moment of;services have improved @ notably public transportation
+race|경주|moment of the @ $
+set|정하다|^ the school @=sets a high standard;^ each municipality @=sets its own schedule
+high|높은|school sets a @ standard for writing
+writing|쓰기|high standard for @ $
+so|~하도록|needs a citation @ readers can find;a multiplayer game @ everyone could join
+can|할 수 있다|citation so readers @ find the source;collaborate each member @ contribute new ideas;^ the software @ emulate an old;^ this tool @ replicate a database;^ @ this screen display;^ parallel processing @ save time $;^ our staff @ work remotely and;^ the league @ impose a sanction;^ one mistake @ cost you the;requests at once @ overload the server
+find|찾다|so readers can @ the source $;^ the audit @=found several cases of;^ the divers @=found an old anchor
+never|결코 ~않다|assume that prices @ change $
+change|변하다|that prices never @ $
+figure|수치|^ these @=figures indicate a significant
+change|변화|indicate a significant @ in reading habits;the researcher discussed @=changes in childhood obesity;^ a subtle @ in his voice;^ we recorded @=changes in alertness and
+reading|읽기|significant change in @ habits $
+project|과제|^ your final @ will determine half
+grade|성적|half of your @ $
+report|보고서|summarize this comprehensive @ in one page
+page|쪽|report in one @ $
+lead|이끌다|^ what @=led you to conclude
+fail|실패하다|the experiment had @=failed $;the first attempt @=fails $
+most|대부분의|^ @ metals contract as
+as|하면서|most metals contract @ they cool $;home grew stronger @ the weeks passed;^ @ sales grew our;into several channels @ it enters the
+cool|식다|contract as they @ $
+board|이사회|^ the @ reviewed executive pay;^ the @ must approve the;expand and the @ prefers the latter
+review|검토하다|^ the board @=reviewed executive pay $;^ we @ the plan quarterly
+pay|급여|board reviewed executive @ $
+when|할 때|^ @ teams collaborate each
+member|회원|teams collaborate each @ can contribute new
+must|해야 한다|^ the board @ approve the plan
+plan|계획|must approve the @ before we implement;opposition to the @ $;strategist outlined a @ to attract more;we review the @ quarterly and update
+have|경험이 있다|^ i @ a more productive
+more|더|i have a @ productive day when
+task|업무|i prioritize my @=tasks $
+caption|자막|^ adding @=captions improved the accessibility
+improve|향상시키다|^ adding captions @=improved the accessibility of
+video|동영상|accessibility of the @=videos $;screen display high-definition @ $
+type|타이핑하다|^ @ the total in
+total|합계|^ type the @ in the last
+last|마지막의|total in the @ cell $
+keep|기록하다|^ my grandfather @=kept a notebook of
+old|오래된|a notebook of @ home remedies $;can emulate an @ game console $;divers found an @ anchor on the;^ the @ irrigation canal now;get talkative around @ friends $;to digitize the @ photographs and reconstruct;and preserve the @ theater $
+discuss|논의하다|^ the researcher @=discussed changes in childhood;^ we @=discussed how to strengthen;^ the class @=discussed the separation of
+rate|비율|in childhood obesity @=rates $
+tie|넥타이|how to strengthen @=ties that had begun
+that|~하는|to strengthen ties @ had begun to;caught an error @ might have appeared
+join|참여하다|^ @=joining the club helped;so everyone could @ in $
+club|동아리|^ joining the @ helped me deal
+deal|다루다|club helped me @ with loneliness $
+have|가지다|^ i @ a tendency to;^ i @ happy associations with;^ hopefully we'll @ better luck next;^ the council @=has a clear mandate;every citizen should @ a vote $
+worry|걱정하다|a tendency to @ about small things
+about|관하여|tendency to worry @ small things $;they felt resentful @ having to follow;a short talk @ hydration $;^ she's passionate @ her beliefs but
+depend|의지하다|^ we @ on committed volunteers
+volunteer|자원봉사자|depend on committed @=volunteers and loyal supporters;^ @=volunteers worked hard to
+committed|헌신적인|we depend on @ volunteers and loyal
+keep|계속하다|the way he @=kept looking back $
+follow|따르다|about having to @ such a ridiculous
+letter|편지|^ the @ bears the city's;copy of the @ $;^ the scholar's @=letters offer insight into
+bear|지니다|^ the letter @=bears the city's official
+official|공식적인|bears the city's @ seal $
+that|그|happy associations with @ smell $
+smell|냄새|associations with that @ $
+claim|주장하다|^ the museum @=claims to possess the
+copy|사본|possess the only @ of the letter
+hard|어려운|voice made it @ to conceal his
+fear|두려움|to conceal his @ $
+get|얻다|the young reporter @=got her first scoop
+her|그녀의|young reporter got @ first scoop $;^ don't dismiss @ idea just because;was impressed by @ inspiring speech $;plaintiff spoke with @ attorney before the;she returned to @ homeland after twenty;^ @ refusal to sign;^ @ outstanding performance attracted;^ @ research left a;^ @ penmanship improved with;she's passionate about @ beliefs but tolerant;offer insight into @ early work $
+first|첫 번째의|reporter got her @ scoop $;discouraged if the @ attempt fails $;^ the @ daffodils came up;court found the @ search lawful and;^ my @ programming class included
+case|경우|made a compelling @ for keeping the;audit found several @=cases of noncompliance with
+keep|유지하다|compelling case for @=keeping the library open
+open|열린|keeping the library @ $;the pool stayed @ late during the
+should|했어야 했다|in retrospect we @ have waited for
+better|더 좋은|waited for a @ offer $;hopefully we'll have @ luck next time;doesn't necessarily mean @ results $
+offer|제안|for a better @ $
+just|단지|dismiss her idea @ because it sounds
+sound|들리다|just because it @=sounds unusual $
+several|몇몇의|the audit found @ cases of noncompliance;the phone offers @ biometric login options;^ @ services have improved;a gale blew @ tiles off the;the photo shows @ sunspots on the;river splits into @ channels as it
+respect|존중하다|^ we should @ people regardless of
+social|사회의|regardless of their @ status $
+program|프로그램|^ the @ creates a new;^ the @ will iterate over;eligibility for the @ before applying $
+create|생성하다|^ the program @=creates a new instance
+class|수업|instance of the @ $;^ the @ discussed the separation;my first programming @ included a short
+test|시험|^ the @ caught a regression
+catch|잡다|^ the test @=caught a regression in;^ the compiler @=caught an error that
+search|검색|regression in the @ feature $;found the first @ lawful and the
+use|사용하다|^ we @ a standard weight
+standard|표준|we use a @ weight to calibrate
+scale|저울|to calibrate the @ $
+game|게임|emulate an old @ console $;chose a multiplayer @ so everyone could
+row|행|iterate over the @=rows in the table
+table|표|rows in the @ $
+plan|계획하다|^ we @ to migrate our
+file|파일|to migrate our @=files to a new
+server|서버|to a new @ $;database on another @ $;can overload the @ $
+another|또 다른|a database on @ server $;^ having @ offer gave us
+offer|제공하다|^ the phone @=offers several biometric login;^ we @ multilingual support by;the scholar's letters @ insight into her
+option|옵션|several biometric login @=options $
+display|표시하다|can this screen @ high-definition video $
+support|지원하다|we offer multilingual @ by phone $
+phone|전화기|multilingual support by @ $
+setting|설정|are the optimal @=settings for recording speech
+record|녹음하다|optimal settings for @=recording speech $
+speech|말|settings for recording @ $
+save|절약하다|parallel processing can @ time $
+time|시간|processing can save @ $;significantly reduced travel @ $
+check|확인|^ periodic @=checks revealed that the
+connection|연결|revealed that the @ was unstable $
+work|일하다|our staff can @ remotely and share;^ volunteers @=worked hard to publicize
+share|공유하다|work remotely and @ documents securely $
+rule|다스리다|^ the @=ruling coalition faced strong
+face|직면하다|the ruling coalition @=faced strong opposition to
+course|강좌|^ the @ explores the rise
+explore|탐구하다|^ the course @=explores the rise of
+rise|증가|course explores the @ of nationalism in
+appear|나타나다|small trading posts @=appeared along the northern;that might have @=appeared at runtime $
+break|어기다|a sanction for @=breaking the rules $
+coach|코치|^ the @ gave a short
+short|짧은|coach gave a @ talk about hydration;judge called a @ recess $;^ a @=shorter form would simplify;class included a @ coding exercise $
+record|기록하다|^ we @=recorded changes in alertness
+sign|표지|in alertness and @=signs of drowsiness $
+home|집|his longing for @ grew stronger as
+get|~해지다|^ don't @ discouraged if the;reserved but i @ talkative around old
+inspiring|영감을 주는|impressed by her @ speech $
+speech|연설|by her inspiring @ $
+impressed|감명받은|^ i was @ by her inspiring
+time|번|better luck next @ $
+before|전에|with her attorney @ the hearing $;circulate the draft @ the meeting $
+hearing|심리|attorney before the @ $
+shelter|피난처|^ the @ helps pets whose
+help|돕다|^ the shelter @=helps pets whose owners
+pet|반려동물|the shelter helps @=pets whose owners abuse
+place|장소|has two polling @=places $
+polling|투표|precinct has two @ places $
+power|권력|the separation of @=powers $
+return|돌아오다|^ she @=returned to her homeland
+after|후에|to her homeland @ twenty years abroad
+before|하기 전에|for the program @ applying $
+apply|신청하다|the program before @=applying $
+sign|서명하다|her refusal to @ the agreement surprised
+surprise|놀라게 하다|sign the agreement @=surprised us $
+hard|열심히|^ volunteers worked @ to publicize the
+judge|판사|^ the @ called a short;^ the @=judges gave each entry
+call|부르다|^ the judge @=called a short recess
+improve|나아지다|several services have @=improved most notably public;^ her penmanship @=improved with daily practice
+attract|끌어들이다|a plan to @ more customers $;her outstanding performance @=attracted considerable attention $
+spot|발견하다|^ the proofreader @=spotted a mistake in
+mistake|실수|proofreader spotted a @ in the title;^ one @ can cost you
+title|제목|mistake in the @ $
+adjust|조정하다|^ the optician @=adjusted the frames of
+frame|틀|optician adjusted the @=frames of my glasses
+glasses|안경|frames of my @ $
+could|할 수도 있다|^ we @ move or expand
+option|선택 항목|prefers the latter @ $
+performance|성과|^ her outstanding @ attracted considerable attention
+update|업데이트하다|plan quarterly and @ it annually $
+sales|매출|^ as @ grew our costs
+cost|비용|sales grew our @=costs rose proportionally $
+entry|출품작|judges gave each @ an evaluation in
+own|자신의|evaluation in its @ category $;municipality sets its @ schedule for waste
+form|양식|^ the @ has a separate;^ a shorter @ would simplify the
+separate|분리된|form has a @ box for taxable;fertilizer in a @ shed $
+could|해 주시겠어요|^ @ you circulate the
+draft|초안|you circulate the @ before the meeting
+research|연구|^ her @ left a lasting
+leave|남기다|^ her research @=left a lasting legacy
+tap|가볍게 두드리다|we heard sleet @=tapping against the window
+against|~에 부딪쳐|heard sleet tapping @ the window $
+window|창문|tapping against the @ $;sealant around the @ is peeling off;masonry around the @ needs repair $
+blow|불다|^ a gale @=blew several tiles off
+off|에서 떨어져|blew several tiles @ the roof $;lifted dry leaves @ the ground $
+dry|마른|small whirlwind lifted @ leaves off the
+leaf|잎|whirlwind lifted dry @=leaves off the ground
+pool|수영장|^ the @ stayed open late
+late|늦게|pool stayed open @ during the heatwave
+show|보여주다|^ the photo @=shows several sunspots on;^ the picture @=shows a porcupine with
+sun|태양|surface of the @ $;of the blazing @ through the window
+could|할 수 있었다|^ we @ feel the heat;game so everyone @ join in $
+heat|더위|could feel the @ of the blazing
+fish|물고기|^ small @ swam in a
+pool|웅덩이|in a tidal @ among the rocks
+rock|바위|pool among the @=rocks $
+anchor|닻|found an old @ on the seabed
+other|나머지 하나|fertile but the @ was barren $
+march|3월|came up in @ $
+keep|보관하다|^ we @ the bags of
+shed|창고|in a separate @ $
+run|이어지다|irrigation canal now @=runs through a park
+line|한 줄|^ a @ of goslings followed
+goose|거위|goslings followed the @ $
+picture|그림|^ the @ shows a porcupine
+raise|올리다|with its quills @=raised $
+run|달리다|herd of antelope @=ran across the plain
+across|가로질러|of antelope ran @ the plain $
+plain|평야|ran across the @ $
+around|주위에|^ the sealant @ the window is;the brick masonry @ the window needs;i get talkative @ old friends $
+repair|수리|the window needs @ $
+practice|연습|improved with daily @ $;^ more @ doesn't necessarily mean
+game|경기|cost you the @ $
+other|다른|but tolerant of @ views $
+view|견해|tolerant of other @=views $
+reserved|내성적인|^ i'm usually @ but i get
+have|받다|^ @=having another offer gave
+negotiation|협상|leverage in the @=negotiations $
+error|오류|compiler caught an @ that might have
+hope|희망하다|^ we @ to digitize the;^ the group @=hopes to stop the
+photograph|사진|digitize the old @=photographs and reconstruct the
+missing|빠진|and reconstruct the @ parts $
+request|요청|^ too many @=requests at once can
+schedule|일정|sets its own @ for waste collection
+waste|폐기물|own schedule for @ collection $
+clear|분명한|council has a @ mandate to improve
+improve|개선하다|clear mandate to @ public transport $
+transport|교통|to improve public @ $
+cut|자르다|argued that the @=cuts would violate a
+would|할 거라고|that the cuts @ violate a binding
+binding|구속력이 있는|would violate a @ agreement $
+find|여기다|^ the court @=found the first search
+second|두 번째|lawful and the @ unlawful $
+vote|투표|should have a @ $
+group|집단|^ the @ hopes to stop
+stop|멈추다|group hopes to @ the demolition and
+line|노선|^ the new @ has significantly reduced
+reduce|줄이다|line has significantly @=reduced travel time $
+would|할 것이다|a shorter form @ simplify the process
+process|과정|would simplify the @ $
+channel|채널|splits into several @=channels as it enters
+enter|들어가다|channels as it @=enters the delta $
+early|이른|insight into her @ work $
+work|일|into her early @ $
+coding|코딩|included a short @ exercise $
+exercise|연습 문제|a short coding @ $
+programming|프로그래밍|^ my first @ class included a
+mean|의미하다|practice doesn't necessarily @ better results $
+after|후에|become an expert @ practicing singing for
+mistake|실수|it was a @ $
+estimate|견적|^ our @ didn't account for
+change|변화|didn't account for @=changes in rent $
+rent|임대료|for changes in @ $
+appreciate|감사하다|^ i @ your thoughtful consideration
+vote|투표|council postponed the @ to give residents
+proposed|제안된|implications of the @ changes $
+change|변화|of the proposed @=changes $
+volunteer|자원봉사자|^ had the @=volunteers not noticed that
+that|라는 것|volunteers not noticed @ the river was
+rise|오르다|the river was @=rising unusually fast the
+fast|빨리|was rising unusually @ the nearby village
+very|매우|might have had @ little time to
+flood|홍수|prepare for the @ $
+report|신고하다|that users had @=reported it introduced a
+delay|지연|introduced a subtle @ that was particularly
+old|오래된|particularly noticeable on @=older devices $
+her|그녀의|^ @ tone sounded dismissive
+tone|어조|^ her @ sounded dismissive $
+that|라는 것|it was obvious @ i was hesitating
+her|그녀의|^ @ resentment grew $
+her|그녀의|^ @ resentment grew stronger
+promise|약속|wary of making @=promises $
+about|관하여|^ i'm cautious @ making promises $
+promise|약속|cautious about making @=promises $
+reassuring|안심이 되는|calm voice was @ $
+that|그|^ @ song makes me
+her|그녀의|^ i mistook @ silence for indifference
+think|생각하다|^ i @=thought her silence meant
+her|그녀의|^ i thought @ silence meant she
+mean|의미하다|thought her silence @=meant she didn't care
+care|신경 쓰다|meant she didn't @ $
+sound|들리다|^ his apology @=sounded remarkably frank $
+so|그렇게|please don't be @ self-critical $
+so|그렇게|^ don't be @ hard on yourself
+so|그렇게|^ don't be @ self-critical $
+about|관하여|have mixed feelings @ moving overseas $
+about|관하여|^ i'm ambivalent @ moving abroad $
+her|그녀의|^ i admire @ compassion for complete
+show|보여주다|the compassion she @=shows to complete strangers
+about|관하여|^ he spoke @ his childhood with
+surprising|놀라운|his childhood with @ bitterness $
+disappoint|실망시키다|i was deeply @=disappointed by their lack
+disappoint|실망시키다|of empathy deeply @=disappointed me $
+regret|후회하다|^ what i @ most is how
+most|가장|what i regret @ is how dismissive
+regret|후회하다|^ i @ how dismissive i
+video|영상|i saw the @ $
+video|영상|i saw the @ that i realized
+overwhelmed|압도된|when you feel @ without worrying about
+overwhelmed|압도된|when you feel @ you can tell
+argument|논쟁|wrote about the @ in my journal
+discouraged|낙담한|you ever feel @ give me a
+discouraged|낙담한|you ever feel @ call me and
+relieved|안도한|we both felt @ when the meeting
+relieved|안도한|we both felt @ but for completely
+surprised|놀란|^ i was @ by how easily
+fall|떨어지다|^ turnout @=fell dramatically $
+rent|임대료|^ @=rents soared downtown $
+downtown|시내로|^ rents soared @ $
+downtown|도심의|^ @ rents soared $
+rent|임대료|^ downtown @=rents soared $
+rent|임대료|^ @=rents downtown went up
+downtown|도심의|^ rents @ went up sharply
+all|모든|attendance mandatory for @ staff $
+all|모든|^ do @ staff members have
+require|요구하다|^ is attendance @=required for all staff
+all|모든|attendance required for @ staff $
+forecast|예측|short of our @=forecasts $
+question|의문을 제기하다|^ we @=questioned whether expanding overseas
+far|먼|^ we anticipate @=further delays in delivery
+delay|지연|we anticipate further @=delays in delivery $
+far|먼|^ we expect @=further delays in delivery
+delay|지연|we expect further @=delays in delivery $
+delay|지연|anticipate additional delivery @=delays $
+proposed|제안된|^ the @ merger requires shareholder
+must|해야 한다|^ shareholders @ approve the proposed
+proposed|제안된|must approve the @ merger $
+proposed|제안된|^ the @ merger needs shareholder
+fund|기금|have put aside @=funds for unexpected expenses
+plan|계획|have a contingency @ for delays $
+delay|지연|contingency plan for @=delays $
+plan|계획|got a contingency @ for delays $
+have|가지다|^ do we @ a backup plan
+delay|지연|in case of @=delays $
+must|해야 한다|^ suppliers @ comply with our
+follow|따르다|our suppliers must @ our safety guidelines
+all|모든|^ please notify @ applicants of the
+all|모든|^ please inform @ applicants of the
+all|모든|^ please let @ applicants know about
+policy|정책|^ the new @ places a substantial
+policy|정책|^ the new @ puts a substantial
+policy|정책|^ the new @ places a significant
+place|부과하다|the new policy @=places a significant burden
+either|둘 중 어느 한쪽이든|^ @ party may terminate
+either|둘 중 어느 한쪽이든|^ @ party can terminate
+can|~해도 되다|^ either party @ terminate the agreement
+either|둘 중 어느 한쪽이든|^ @ party may end
+may|~해도 된다|^ either party @ end the agreement
+end|끝나다|either party may @ the agreement in
+open|열린|the offer remains @ pending final approval
+until|까지|will remain open @ final approval $
+plan|계획하다|^ the company @=plans to expand its
+plan|계획하다|^ the company @=plans to increase its
+increase|늘리다|company plans to @ its workforce by
+increase|증가하다|^ revenue has @=increased for three consecutive
+quarter|분기|grown for three @=quarters in a row
+uncover|드러내다|^ the audit @=uncovered a discrepancy between
+find|찾다|^ the audit @=found a discrepancy between
+that|라는 것|unpacked every box @ the spare key
+after|한 뒤에|it was only @ unpacking every box
+building|건물|mentioned that the @ had no elevator
+think|생각하다|we might have @=thought twice about renting
+about|관하여|have thought twice @ renting an apartment
+building|건물|elevator in the @ we might have
+about|관하여|have thought twice @ renting a fifth-floor
+rent|빌리다|thought twice about @=renting a fifth-floor apartment
+building|건물|told us the @ had no elevator
+better|더 좋은|was actually the @ deal $
+would|했을 것이다|portions were we @ have shared a
+share|나누다|we would have @=shared a main course
+order|주문하다|course instead of @=ordering one each $
+one|하나|instead of ordering @ each $
+one|하나|packed everything in @ suitcase $
+would|할 거라고|the local train @ get us there
+would|할 거라고|a different location @ nearly double the
+get|도착하다|the time we @ to the pier
+right|바로|would have walked @ past it thinking
+that|라는 것|journal that night @ i understood my
+that|~하는|of the issues @ users had reported;a subtle delay @ was particularly noticeable
+that|라는 것|saw the video @ i realized how
+about|관하여|easily we spoke @ things we had
+one|하나|would have ordered @ main course to;instead of getting @ each $
+delay|지연|^ some @=delays were inevitable $;to address the @ today $;i mentioned the @ $
+store|저장하다|^ @ perishable food in
+more|더|made the soup @ palatable $;new system is @ efficient $
+serve|제공하다|^ they @ a delectable lemon
+offer|제안하다|^ the company @=offered a cash incentive
+participate|참여하다|people have to @ $
+painting|그림|appraisal of the @ $
+have|가지다|^ the shop @=has exclusive rights to;^ we @ twenty people on;^ the organization @=has a hierarchical structure;^ he @=has a strong aversion;^ we @=had a frank discussion
+deposit|보증금|^ is the @ fully refundable $
+about|관하여|the novel is @ a man with;to my doctor @ insomnia $;felt some ambivalence @ moving abroad $;^ i'm ambivalent @ accepting the offer;can be indecisive @ small things $
+change|바꾸다|^ the pilot @=changed altitude to avoid
+enter|입력하다|^ @ the latitude and
+live|살다|^ many expatriates @ in this neighborhood
+capital|수도|is in the @ $
+narrow|좁은|^ a @ peninsula extends into
+transport|교통|city invested in @ infrastructure $
+figure|수치|^ these @=figures illustrate the difference
+rule|규칙|three explains the @=rules for voting $;on the new @=rules $;syllabus explains the @=rules on plagiarism $;enforce the new @=rules $
+second|두 번째|^ accent the @ syllable of the
+share|공유하다|governments agreed to @ intelligence $
+get|받다|^ could i @ a written estimate
+research|연구|report explains our @ methodology $
+lack|부족하다|^ the essay @=lacks coherence $
+matter|중요하다|fact and opinion @=matters $
+time|시간|^ @ is our biggest;^ i needed @ to contemplate the;i cherish the @ we spend together
+key|핵심적인|limit is a @ constraint $
+test|시험|reliability of the @ $
+design|디자인|your expertise in @ $
+measure|측정하다|^ the exam @=measures proficiency in english
+her|그녀를|^ i met @ as an undergraduate;immediate affinity with @ $;overjoyed to see @ again $;let him manipulate @ $
+course|강좌|enquiry about the @ $;an intensive language @ $;overlap between the @=courses $;^ the @ includes synchronous online
+title|제목|infer from the @ $
+answer|대답|can deduce the @ from these clues
+reading|읽기|great pleasure from @ $
+could|해 주시겠어요|^ @ you elaborate on
+clear|분명한|to formulate a @ strategy $
+statement|진술|^ his @ contradicts the evidence
+limit|한도|author acknowledged the @=limits of the study;^ budget @=limits constrain our choices
+group|집단|^ small @=groups facilitate discussion $;category into smaller @=groups $
+argument|주장|presented a coherent @ $
+job|직업|inherent in the @ $
+approach|접근법|need a systematic @ to the problem
+result|결과|^ the preliminary @=results are promising but;we aggregate the @=results by region $;waited for the @=results with a mixture
+follow|따르다|^ the agreement @=followed months of negotiation
+find|찾다|^ they @=found a deposit of
+most|대부분의|^ @ metals conduct electricity
+have|있다|^ each stakeholder @=had a chance to;^ the region @=has a skilled workforce;^ i @ a dental appointment
+discuss|논의하다|^ we @=discussed a possible merger
+attract|끌어들이다|of greater profitability @=attracted investors $
+rise|오르다|the company's equity @=rose last year $;our monthly payroll @=rose by five percent;^ nominal wages @=rose last year $
+parking|주차|city lifted the @ restrictions $
+bank|은행|^ the @ requires written authorization
+handle|처리하다|^ who @=handles payroll here $
+show|보여주다|^ the diagram @=shows the company hierarchy;^ the diagram @=shows the bones of;^ the diagram @=shows the respiratory system
+close|가까운|^ @ coordination between teams;proposal came under @ scrutiny $
+manage|관리하다|^ he @=manages procurement and logistics
+text|글|editor checked the @ for consistency $;^ align the @ with the left
+project|사업|feasibility of the @ $;selective about the @=projects she accepts $;to sanction the @ $
+task|업무|i delegate routine @=tasks to my team
+task|과업|to undertake the @ $
+change|변화|us of any @=changes $
+plan|계획하다|^ we @ to consolidate the
+waste|낭비|profit and minimize @ $
+work|일|oversee the construction @ $
+process|과정|streamline the hiring @ $
+side|편|^ both @=sides were willing to
+training|훈련|^ is the @ mandatory for new
+plan|계획|^ is the @ financially feasible $
+application|신청서|^ my @ is still pending
+refund|환불|eligible for a @ $
+build|구축하다|^ we @=built a prototype of
+take|걸리다|the two systems @=took a month $;^ compression @=took longer than decompression;^ compilation @=took less than a
+public|공개된|is in a @ repository $
+update|최신 정보|^ the @ removed an unnecessary;will deploy the @ tonight $
+network|네트워크|we measured the @ latency $;connects the two @=networks $
+access|접근|^ @ requires authentication $
+use|사용하다|^ the app @=uses encryption to protect;^ both devices @ the same communication;^ the company @=uses a distributed database
+test|시험하다|simulate traffic to @ the new road;^ the puzzle @=tests spatial awareness $
+control|통제권|^ the @=controls are simple and
+judge|판사|^ the @ scheduled a hearing
+her|그녀의|a ligament in @ ankle $;^ @ dancing was full;^ i admire @ devotion to her;she spoke of @ mentor with adoration
+injure|다치게 하다|^ he @=injured a tendon in
+article|기사|^ the @ explains what antibodies
+question|질문|the students asked @=questions about immunity $;midwife answered our @=questions $
+have|증상이 있다|^ my grandfather @=had a stroke last;^ my grandfather @=has arthritis in both
+support|지원하다|^ the center @=supports caregivers of people;^ the service @=supports a hundred concurrent
+record|기록|bring your vaccination @ $
+free|무료인|the clinic offers @ health screening $
+report|보고하다|^ the school @=reported an outbreak of
+measure|조치|^ they introduced @=measures to alleviate poverty;was a precautionary @ $
+talk|강연|^ the @ focused on cardiovascular
+order|명령하다|^ the doctor @=ordered a neurological examination
+instrument|기구|counted the surgical @=instruments $
+have|경험이 있다|^ they @=had a row over
+display|표시하다|^ the museum @=displays artifacts from ancient
+request|요청|app sends each @ to the same;the browser sends @=requests through a proxy
+improve|향상시키다|^ modularity @=improves the extensibility of
+speed|속도|a trade-off between @ and accuracy $
+run|실행하다|^ the technician @=ran diagnostics on the
+keep|보관하다|^ we @=kept paper maps as
+flood|홍수|region's vulnerability to @=floods $
+site|현장|remediation at the @ $
+start|시작하다|the annual audit @=starts next week $
+that|그|did you attain @ level of accuracy
+decline|거절하다|^ the company @=declined to disclose the
+risk|위험|enumerates the main @=risks $
+pass|패스|she intercepted the @ and scored $
+function|함수|to invoke the @ $
+heat|더위|the effects of @ $
+one|하나|^ @ manager will orchestrate
+display|진열|to reinitialize the @ $
+around|주위에|to reroute traffic @ the bridge $
+policy|정책|^ the new @ aims to stabilize
+cost|비용|method reduces computational @=costs $
+work|일하다|^ the team @=worked with a constrained
+illustrate|예시하다|^ the chart @=illustrates exponential growth $
+adopt|채택하다|^ the school @=adopted a hybrid model
+most|가장|what is the @ probable cause $
+lose|지다|^ @=losing in front of
+interest|관심|^ his @ in chess became
+early|이른|the solitude of @ mornings $
+old|오래된|^ the @ photos filled me;i called my @ boss $
+public|대중의|^ @ sentiment has shifted
+as|하면서|touch of melancholy @ summer ended $;sense of dread @ the phone rang
+several|몇몇의|^ @ customers expressed dissatisfaction
+worry|걱정하다|^ voter apathy @=worried the candidates $
+could|할 수 있었다|^ i @ sense his uneasiness
+club|동아리|^ the @ gave me a
+home|집|deep yearning for @ $
+get|~해지다|^ i @ irritable when i'm
+concern|우려|dismissive of my @=concerns $
+memory|기억|still haunted by @=memories of the fire
+when|할 때|i felt humiliated @ everyone laughed $
+smile|미소|^ his shy @ was endearing $
+can|할 수 있다|speaking in public @ be intimidating $
+accent|억양|self-conscious about my @ $
+too|너무|tends to be @ self-critical $
+never|결코 ~않다|^ i @ meant to humiliate
+like|처럼|resent being treated @ a child $
+laugh|웃음|to suppress a @ $
+would|해 주시겠어요|^ @ you reconsider your
+as|로서|misinterpreted my silence @ agreement $
+could|할 수도 있다|^ the headline @ mislead readers $
+have|있다|incentive do people @ to participate $
+her|그녀의|her devotion to @ students $
+memory|추억|the scent evokes @=memories of childhood $
+look|~해 보이다|^ he @=looked perplexed by the
+can|할 수 있다|^ teaching @ be deeply rewarding;^ the hall @ accommodate two hundred
+speech|연설|gave a touching @ $
+announcement|발표|stunned by the @ $
+case|사건|magistrate heard the @ $
+arrange|마련하다|^ my solicitor @=arranged a meeting with;^ the coordinator @=arranged the meeting $
+judge|판사|^ the @ denied the motion;need an impartial @ $;subsequently became a @ $
+offense|위반|^ is the @ a misdemeanor or
+trial|재판|^ the @ ended in an
+contract|계약|for breach of @ $;to amend the @ $;addendum to the @ $;signed a lucrative @ $
+group|집단|^ the @ is known for
+after|후에|^ @ careful deliberation the
+project|사업|^ the @ needs independent oversight;instability delayed the @ $
+stop|멈추다|an injunction to @ construction $
+process|과정|^ the @ requires impartiality and;^ the @ is inherently complex
+spend|보내다|^ he @=spent three days in
+building|건물|^ the @ was under constant;caretaker unlocked the @ $
+meet|만나다|^ the lobbyist @=met with several lawmakers
+that|라는 것|^ prosecutors allege @ he altered the
+early|이른|court overturned the @=earlier decision $
+must|해야 한다|^ we @ uphold the rights
+authority|당국|^ the @=authorities decided not to
+plan|계획하다|^ the government @=plans to enact a;^ residents @ to lobby for
+issue|쟁점|legislate on the @ $;^ the @ is politically sensitive
+attack|공격|leaders condemned the @ $
+until|까지|defer the decision @ friday $
+concern|우려|is a legitimate @ $
+figure|수치|accuracy of the @=figures is questionable $
+damage|손상|liable for the @ $
+bank|은행|^ the @ flagged a fraudulent
+country|나라|^ the two @=countries restored diplomatic relations;^ the @ maintained its neutrality
+ask|묻다|^ a pollster @=asked voters about the
+face|직면하다|two candidates will @ each other in;^ the company @=faced an exodus of;^ many tenants @=faced eviction during the;^ many writers @=faced imprisonment during the;^ the region @=faced years of economic
+public|대중의|proposal triggered a @ backlash $
+break|깨뜨리다|the new proposal @=broke the deadlock $
+debate|토론|^ the @ revealed deep political;^ the @ became increasingly partisan
+party|정당|divisions within the @ $
+social|사회의|economic uncertainty fueled @ unrest $
+explore|탐구하다|^ the documentary @=explores the displacement of
+flood|홍수|^ the @ caused severe hardship;^ the @=floods displaced hundreds of
+access|접근|exposed inequity in @ to education $
+against|반대하여|she spoke out @ sexism at work;^ people protested @ the oppressive regime
+lose|잃다|^ the company @=lost its dominance in
+error|오류|^ the @ damaged the newspaper's
+class|수업|^ the @ compared democracy and
+volunteer|자원봉사자|the city mobilized @=volunteers after the storm
+guard|경비원|^ a @ tried to restrain
+assembly|의회|^ the @ voted to impeach
+offer|제공하다|^ the school @=offers a secular education
+more|더|we want a @ equitable distribution of;we need a @ sustainable business model
+force|힘|became the dominant @ in the industry
+gesture|표시|^ the @ was largely symbolic
+set aside|잠시 제쳐 두다|^ they @ their ideological differences
+vote|투표|filibuster delayed the @ $
+policy|정책|government announced a @ of austerity $;critic of the @ $
+her|그녀를|^ people remember @ as a humanitarian
+rent|임대료|^ @ became a financial
+share|공유하다|invited everyone to @ an idea $
+witness|목격하다|^ did you @ the incident $
+delay|지연|^ the @ exposed the inefficiency;^ the @ was foreseeable $
+plan|계획|faction opposed the @ $;to approve the @ $;^ the @ remains largely unchanged
+state|명시하다|^ please @ your name and
+deal|거래|^ the @ needs regulatory approval
+have|갖추다|^ do you @ the proper equipment
+park|공원|adjacent to the @ $
+binding|구속력이 있는|the agreement legally @ $
+act|행동하다|workers decided to @ collectively $
+positive|긍정적인|response was overwhelmingly @ $
+official|공무원|^ the @ allegedly accepted gifts
+change|변화|^ the @ affected us indirectly;effect of these @=changes $
+review|검토하다|^ we @=reviewed the evidence systematically
+discuss|논의하다|^ residents @=discussed local policing $
+legal|법률의|^ the @ proceedings lasted a
+offer|제안|received a conditional @ $
+last|지난|food prices soared @ winter $
+order|명령|they defied the @ to leave $
+sales|매출|^ @ plummeted in january;a slowdown in @ growth $
+mistake|실수|^ @=mistakes will inevitably occur
+course|강좌|^ the @ teaches students to
+cost|비용|based solely on @ $;offset the extra @ $
+serious|심각한|identified a potentially @ problem $
+her|그녀의|she consistently meets @ deadlines $;a sow and @ piglets lay in
+rain|비|^ heavy @ halted construction $
+may|~일지도 모른다|the new market @ revive the neighborhood;^ the survey @ yield useful insights
+court|법원|^ the @ compelled him to
+create|생성하다|^ the secrecy @=created mistrust $;^ the merger @=created synergy between the
+surprise|놀라게 하다|of the decision @=surprised us $
+title|우승|contender for the @ $
+disappointing|실망스러운|our proposal was @ $
+improve|개선하다|sold assets to @ liquidity $
+work|일하다|^ she @=works in real estate;^ he @=works for a large
+experience|경험하다|^ the economy @=experienced a period of
+worry|걱정하다|^ market volatility @=worried investors $
+lead|초래하다|^ poor management @=led to the company's
+core|핵심|communication is a @ competency for this
+run|운영하다|^ each franchisee @=runs a local store
+coach|코치|^ the @ denied showing favoritism
+letter|편지|the historian studied @=letters from the war
+show|보여주다|^ the cabinet @=shows excellent workmanship $;^ the chart @=shows the average monthly
+charity|자선 단체|^ the @ was the main
+initial|처음의|^ the @ outlay was higher
+have|있다|^ the island @=has an abundance of
+report|보고서|released its annual @ $
+record|기록하다|^ the accountant @=recorded an accrual for
+could|할 수 있었다|^ nobody @ foresee the sudden
+rule|규칙|^ the @ exempts children from
+learn|배우다|^ the team @=learned to exploit its;^ the children @=learned to mold clay
+that|그|kitchen was understaffed @ evening $;^ @ blue hydrangea was
+schedule|일정|on a provisional @ $
+meet|충족하다|^ the company @=met its contractual obligations
+answer|대답|^ his @=answers were inconsistent $
+set|정하다|^ the team @ measurable goals $
+apply|적용하다|^ the discount @=applies to existing customers
+port|항구|^ the @ grew into a
+like|처럼|^ waiting seemed @ a prudent decision
+performance|성능|gradual degradation in @ $
+floor|바닥|vibration in the @ $
+power|힘|lot of computing @ $
+score|점수|variance of the @=scores $;^ do the @=scores correlate with attendance
+view|전망|fog obscured the @ $
+old|오래된|^ the @ plastic became brittle;^ an @ elm shaded the
+have|가지다|^ we @=had a meaningful conversation
+spring|봄|begins on the @ equinox $
+warm|따뜻한|the painter chose @ autumnal colors $
+stream|시내|^ the @ is part of
+before|하기 전에|miles of flatland @ reaching the hills
+open|열린|grazed on the @ steppe $
+rise|오르다|^ magma @=rose toward the surface
+ground|땅|crosses the swampy @ $
+window|창문|magnolia outside my @ is in full
+room|방|eucalyptus filled the @ $
+table|탁자|bought a secondhand @ made of teak
+around|주위에|layer of mulch @ the trees $;the town grew @ a copper smelter
+drawing|그림|textbook includes a @ of the parasite
+own|자신의|photosynthesis in your @ words $
+draw|그리다|^ the children @=drew the larvae they
+spot|발견하다|^ we @=spotted an iguana resting;^ we @=spotted a platypus near
+across|가로질러|a wallaby hopped @ the grass $
+appear|나타나다|^ a bobcat @=appeared on our trail
+supplies|용품|yaks carried our @ over the pass
+update|최신 정보|^ the @ includes a new
+chance|기회|i relish the @ to learn something
+watch|손목시계|he bought the @ out of vanity
+bolt|볼트|torque on each @ $
+find|찾다|a calculator to @ the logarithm $
+damage|손상|court awarded compensatory @=damages but not punitive;but not punitive @=damages $
+high|높은|^ @=higher sales do not;always translate into @=higher profits $
+about|관하여|^ he's meticulous @ details $;filed a grievance @ unpaid overtime $
+detail|세부 사항|he's meticulous about @=details $;contains the order @=details $
+result|결과|used the survey @=results to counter his;draw from these @=results $;can skew the @=results $
+argument|주장|to counter his @ $;^ the @ rests on a
+butter|버터|^ the @ smelled rancid $
+smell|냄새가 나다|^ the butter @=smelled rancid $
+all|모든|^ @ clearance merchandise is;rule applicable to @ students $
+back|뒤쪽|is on the @ shelf $
+major|주요한|coffee is a @ export commodity $
+export|수출|is a major @ commodity $
+spot|발견하다|how can i @ a counterfeit watch
+watch|손목시계|spot a counterfeit @ $
+near|가까운|i called the @=nearest consulate for help
+help|도움|nearest consulate for @ $
+next|다음의|disembark at the @ port $
+port|항구|at the next @ $
+plan|계획하다|^ the company @=plans to relocate its;^ we @ to incorporate your;^ the union @=plans to initiate talks;^ we @ to diversify our
+sale|판매|^ higher @=sales do not always;campaign helped boost @=sales $
+draw|도출하다|inference can we @ from these results
+question|의문을 제기하다|^ i @=questioned the relevance of;^ we @=questioned the financial viability
+that|그|the relevance of @ example to our
+last|지난|completed his dissertation @ spring $;total cost using @ year's figures $
+spring|봄|his dissertation last @ $
+one|하나|to focus on @ field $;cannot generalize from @ case $;^ don't let @ mistake dishearten you
+field|분야|focus on one @ $
+her|그녀의|struggled to articulate @ concerns $;^ @ rehabilitation took six;trying to perfect @ technique $;could barely hide @ irritation $;the speed of @ recovery was astonishing;^ @ selfless act inspired;^ i found @ explanation reassuring $;^ @ witty reply made;^ @ gentle voice soothed;^ she signed @ last will and;the lawyer pleaded @ client's case $;constituent wrote to @ representative $;fought to reclaim @ land $;^ i appreciate @ openness to criticism
+concern|우려|to articulate her @=concerns $
+regular|정기적인|^ @ review helps us
+course|강좌|^ the @ encompasses both theory;^ the @ covers concurrency in;^ the @ introduces server virtualization;for a shorter @ $
+practice|연습|both theory and @ $
+hard|어려운|^ it is @ to quantify the
+benefit|혜택|to quantify the @=benefits $;policy brought tangible @=benefits to residents $
+have|있다|^ do we @ empirical evidence for;^ the lab @=has a dedicated server;sound of rain @=has a calming effect;of the district @=has a name $
+claim|주장|evidence for this @ $
+permission|허가|we need explicit @ to publish the
+publish|게시하다|explicit permission to @ the photos $
+keep|유지하다|implicit agreement to @ the matter private
+matter|문제|to keep the @ private $;she handles personnel @=matters $
+set|정하다|^ we @ a tentative date
+date|날짜|set a tentative @ for the meeting
+design|디자인|^ every @ undergoes rigorous testing;suggestions into the @ $;need a robust @ for outdoor use;^ @ is an iterative;^ the modular @ makes repairs easier
+testing|검사|design undergoes rigorous @ $
+rule|규칙|^ is the @ applicable to all;^ the @ empowers staff to;^ the new @=rules are less restrictive
+repair|수리|^ the @=repairs required a substantial;modular design makes @=repairs easier $
+require|요구하다|^ the repairs @=required a substantial investment
+call|전화하다|the initiative and @=called the client $
+launch|출시하다|^ the city @=launched a recycling initiative
+recycling|재활용|city launched a @ initiative $
+sales|매출|^ our @ projections were too;^ @ rebounded in march
+too|너무|sales projections were @ optimistic $
+public|공공의|^ @ expenditure on housing
+increase|증가하다|expenditure on housing @=increased $
+building|건물|ownership of the @ changed last year;^ this @ was formerly a;they used the @ as collateral $
+change|변하다|of the building @=changed last year $
+handle|처리하다|^ she @=handles personnel matters $
+use|사용|to optimize the @ of space $;design for outdoor @ $
+space|공간|the use of @ $;can utilize the @ under the stairs
+campaign|캠페인|^ the @ helped boost sales;^ the @ gained momentum $
+network|네트워크|engineers monitor the @ around the clock;diagram shows the @ topology $
+trust|신뢰|^ @ requires mutual respect
+respect|존경|trust requires mutual @ $
+chip|칩|^ the two @=chips use the same
+use|사용하다|the two chips @ the same architecture;^ the museum @=uses a sophisticated lighting;^ the system @=uses motion detection to;^ @ the slider to;^ the example @=uses a recursive function;^ the farmers @ rainwater to irrigate
+check|확인하다|^ @ compatibility with your;^ the nurse @=checked for signs of
+before|하기 전에|with your phone @ buying $;the technical specifications @ ordering $;compress the files @ sending them $;normalize the scores @ comparing them $;serialize the data @ saving it $
+reduce|줄이다|^ image optimization @=reduced the page size;^ we @=reduced our reliance on
+page|웹페이지|optimization reduced the @ size $
+order|주문하다|technical specifications before @=ordering $
+clear|분명한|^ @ documentation helps new;asked for a @ answer $
+help|돕다|^ clear documentation @=helps new developers $;^ the center @=helps rehabilitate injured athletes;^ the fund @=helps students from disadvantaged
+cover|다루다|^ the course @=covers concurrency in software
+file|파일|^ @ synchronization is complete;^ compress the @=files before sending them;my dismay the @ was empty $
+complete|완전한|file synchronization is @ $
+instrument|기구|^ the @ measures distance with
+measure|측정하다|^ the instrument @=measures distance with great
+lighting|조명|uses a sophisticated @ system $
+support|지원하다|^ the app @=supports simultaneous calls $;^ the charity @=supports underprivileged children $
+call|통화|app supports simultaneous @=calls $
+point|가리키다|^ he @=pointed to his lower
+low|낮은|pointed to his @=lower abdomen $;net pay is @=lower this month $
+list|나열하다|^ the report @=lists several hormones $;^ the package @=lists the nutritional value
+several|몇몇의|the report lists @ hormones $;had to undergo @ tests $;^ @ members voiced their;the airline closed @ unprofitable routes $;the computation took @ seconds $
+test|시험|^ the @ revealed an iron;to undergo several @=tests $
+iron|철|test revealed an @ deficiency $
+take|걸리다|^ her rehabilitation @=took six months $;the two departments @=took months $;^ the computation @=took several seconds $
+show|보여주다|^ the chart @=shows changes in infant;^ the diagram @=shows the network topology;^ the chart @=shows demographic changes over
+change|변화|the chart shows @=changes in infant mortality;calls for sweeping @=changes $
+injured|다친|center helps rehabilitate @ athletes $
+can|할 수 있다|a scratched lens @ impair visibility $;^ this function @ concatenate two strings;^ the motion @ induce dizziness $;^ missing data @ skew the results
+visibility|가시성|lens can impair @ $
+have|경험이 있다|^ she @=has ten years of
+experience|경험|years of clinical @ $;welcome regardless of @ $
+offer|제공하다|^ the team @=offers psychological support $
+support|지지|team offers psychological @ $;bill received bipartisan @ $
+value|가치|lists the nutritional @ of each serving;art has intrinsic @ $
+program|프로그램|^ the @ focuses on preventive;sustainability of the @ $
+care|돌봄|focuses on preventive @ $
+spend|보내다|^ she @=spent years trying to
+order|주문|payload contains the @ details $
+server|서버|the course introduces @ virtualization $;has a dedicated @ $
+must|해야 한다|^ staff @ protect the confidentiality;^ the devices @ interoperate with older
+record|기록|confidentiality of client @=records $;copy of my @=records $
+value|소중히 여기다|^ the team @=values the portability of
+code|코드|portability of the @ $;to refactor the @ before adding features
+schedule|일정|^ the new @ gives us more
+more|더 많은|schedule gives us @ flexibility $
+fund|기금|the budget includes @=funds for flood mitigation;^ the @ helps students from;into the missing @=funds $;trustee manages the @ $;decided to reallocate @=funds to training $
+flood|홍수|includes funds for @ mitigation $
+motion|움직임|the system uses @ detection to turn;^ the @ can induce dizziness
+text|글|students annotate the @ as they read
+as|하면서|annotate the text @ they read $;the town prospered @ trade grew $
+figure|수치|using last year's @=figures $
+function|함수|^ this @ can concatenate two;uses a recursive @ $
+volume|음량|to fine-tune the @ $
+case|경우|generalize from one @ $
+old|오래된|must interoperate with @=older systems $;could repurpose the @ factory as a
+missing|빠진|^ a @ signature may invalidate;inquiry into the @ funds $
+may|~일지도 모른다|a missing signature @ invalidate the agreement;^ the app @ truncate long titles;^ the governor @ veto the bill
+score|점수|we normalize the @=scores before comparing them
+curve|곡선|can parameterize the @ using time $
+time|시간|the curve using @ $;demographic changes over @ $
+feature|기능|code before adding @=features $
+could|할 수도 있다|^ we @ repurpose the old
+save|저장하다|the data before @=saving it $
+title|제목|may truncate long @=titles $
+stairs|계단|space under the @ $
+process|과정|^ the @ is analogous to;is an iterative @ $
+mail|우편|analogous to sorting @ $
+have|갖추다|^ the boat @=has an auxiliary engine
+engine|엔진|has an auxiliary @ $
+match|맞추다|^ @ each word to
+picture|그림|to the corresponding @ $
+most|가장|is this the @ cost-effective option $
+option|선택 항목|the most cost-effective @ $
+project|사업|^ the @ has three discrete;^ the @ requires close alignment;financing for the @ $
+have|가지다|^ the project @=has three discrete stages;^ we @ a finite supply;^ the firm @=has a monopoly on
+room|방|^ the @ serves a dual
+serve|역할을 하다|^ the room @=serves a dual purpose
+supply|공급|have a finite @ of water $
+have|지니다|^ art @=has intrinsic value $
+appear|나타나다|^ the questions @ in a randomized
+order|순서|in a randomized @ $
+policy|정책|^ the @ brought tangible benefits;the new fiscal @ $
+could|할 수 있었다|^ she @ barely hide her
+announcement|발표|^ the @ sparked public outrage
+public|대중의|the announcement sparked @ outrage $;^ @ interest gradually diminished
+share|나누다|^ @=sharing our stories created
+create|생성하다|sharing our stories @=created a sense of
+empty|비어 있는|the file was @ $
+even|심지어|^ @ experienced writers struggle
+experienced|경험이 많은|^ even @ writers struggle with;led by an @ practitioner $
+after|후에|i felt disheartened @ another rejection $;players were elated @ their victory $
+another|또 하나의|felt disheartened after @ rejection $;the company announced @ round of downsizing
+speed|속도|^ the @ of her recovery;takes precedence over @ $
+rise|오르다|^ prices are @=rising at an alarming
+rate|비율|at an alarming @ $
+act|행동|^ her selfless @ inspired us $;protest was an @ of civil disobedience
+find|여기다|^ i @=found her explanation reassuring
+rain|비|the sound of @ has a calming
+reply|답장|^ her witty @ made everyone laugh
+player|선수|^ the @=players were elated after
+ruling|판결|^ the unfair @ enraged the fans;to uphold the @ $
+fan|팬|ruling enraged the @=fans $
+mistake|실수|don't let one @ dishearten you $
+voice|목소리|^ her gentle @ soothed the baby
+find|찾다|^ she @=found a tactful way;^ we finally @=found a viable alternative
+decline|거절하다|tactful way to @ $
+ask|요청하다|^ we @=asked our legal counsel;^ i @=asked the registrar for
+legal|법률의|we asked our @ counsel for advice
+propose|제안하다|^ the committee @=proposed an amendment to;a local lawmaker @=proposed the bill $
+bill|법안|amendment to the @ $;lawmaker proposed the @ $;may veto the @ $;^ the @ received bipartisan support
+contract|계약|^ the @ includes a provision;^ the @ includes an early
+refund|환불|a provision on @=refunds $;staff to approve @=refunds $
+better|더 좋은|^ we advocate @ access to public
+protest|시위|^ the @ was an act
+law|법|repeal of the @ $;court declared the @ unconstitutional $;against an unjust @ $;^ the new @ closed a loophole
+judge|판사|^ the @=judges voted to uphold;^ the @ postponed sentencing until
+country|나라|^ the @ agreed to extradite;^ the @ experienced a period
+suspect|용의자|to extradite the @ $
+talk|회담|plans to initiate @=talks $
+case|사건|pleaded her client's @ $
+court|법원|^ the @ declared the law;^ the @ awarded compensatory damages
+against|반대하여|^ they protested @ an unjust law
+conduct|행동|report described the @ as negligent $
+as|로서|described the conduct @ negligent $;used the building @ collateral $
+take|사진을 찍다|it permissible to @ photographs here $
+photograph|사진|permissible to take @=photographs here $
+error|실수|^ an administrative @ caused the delay
+delay|지연|error caused the @ $
+representative|대표|wrote to her @ $
+second|두 번째|incumbent won a @ term $
+term|임기|won a second @ $
+member|회원|^ several @=members voiced their dissent;^ the @=members agreed to dissolve;^ two @=members decided to abstain
+experience|경험하다|^ the country @=experienced a period of
+plan|계획|^ the @ would segregate students;viability of the @ $;shortcoming of the @ is its cost
+would|할 것이다|^ the plan @ segregate students by
+more|더|^ the @ cautious view prevailed
+view|견해|the more cautious @ prevailed $
+association|협회|to dissolve the @ $
+land|땅|to reclaim her @ $
+group|집단|^ the @ called for radical;^ the two @=groups clashed over funding
+charity|자선 단체|^ the @ supports underprivileged children
+play|연기하다|^ she @=played a pivotal role
+negotiation|협상|role in the @=negotiations $
+take|차지하다|^ safety @=takes precedence over speed
+import|수입하다|our reliance on @=imported fuel $
+side|편|^ both @=sides wanted to avoid
+far|먼|wanted to avoid @=further escalation $
+debate|토론|^ the @ focused on the
+minister|장관|^ the @ outlined the new
+less|덜|new rules are @ restrictive $
+close|닫다|the new law @=closed a loophole $;^ the airline @=closed several unprofitable routes
+vote|투표|abstain from the @ $
+welcome|환영받는|^ everyone is @ regardless of experience
+bank|은행|was formerly a @ $
+answer|대답|for a clear @ $
+funding|자금 지원|groups clashed over @ $
+appreciate|고마워하다|^ i @ her openness to
+cost|비용|plan is its @ $;capitalize the development @=costs $
+name|이름|district has a @ $
+until|까지|judge postponed sentencing @ monday $
+offer|제안하다|^ the company @=offered six months of
+pay|급여|months of severance @ $;^ my net @ is lower this
+early|이른|contract includes an @ termination clause $
+close|가까운|the project requires @ alignment between teams
+board|이사회|^ the @ rejected the takeover
+offer|제안|rejected the takeover @ $
+partner|동업자|^ the @=partners agreed to a
+share|주식|buyout of my @=shares $
+gain|얻다|^ the campaign @=gained momentum $
+firm|회사|^ the @ has a monopoly;^ the @ chose to capitalize
+secure|확보하다|^ we @=secured financing for the;^ we @=secured favorable terms $
+discuss|논의하다|^ we @=discussed the outsourcing of
+manage|관리하다|^ the trustee @=manages the fund $
+round|한 차례|company announced another @ of downsizing $
+file|제출하다|^ she @=filed a grievance about
+lead|이끌다|the workshop is @=led by an experienced
+department|부서|of the two @=departments took months $
+training|훈련|reallocate funds to @ $
+march|3월|sales rebounded in @ $
+work|일|^ @ will commence in
+may|5월|will commence in @ $
+range|범위|diversify our product @ $
+short|짧은|opt for a @=shorter course $
+interest|관심|^ public @ gradually diminished $
+trade|무역|town prospered as @ grew $
+alternative|대안|found a viable @ $
+term|조건|we secured favorable @=terms $
+entry|입장|^ unauthorized @ is prohibited $
+prohibited|금지된|unauthorized entry is @ $
+after|한 뒤에|to study meteorology @ tracking a hurricane
+track|추적하다|study meteorology after @=tracking a hurricane for
+explore|탐구하다|^ the exhibit @=explores our place in
+place|장소|exhibit explores our @ in the cosmos
+cold|차가운|condenses on the @ glass $
+glass|유리잔|on the cold @ $
+plant|식물|^ a small @ grew in a
+rock|바위|crevice in the @ $
+field|들판|rains flooded the @=fields on the floodplain;to irrigate their @=fields $
+work|일하다|the farmers are @=working together to slow;^ the school @=worked with parents to
+slow|느려지다|working together to @ desertification in this
+hold|열다|^ the garden @=holds a festival every
+fall|가을|a festival every @ to celebrate chrysanthemums
+row|행|we planted a @ of orange marigolds
+orange|주황색의|a row of @ marigolds by the
+single|하나의|^ a @ cypress stood beside
+gate|대문|stood beside the @ $
+fall|넘어지다|fungi on a @=fallen log $
+log|통나무|on a fallen @ $
+return|돌아오다|^ we @=returned to see how
+forest|숲|see how the @ was regenerating after;through a deciduous @ $
+lead|이어지다|^ the trail @=leads through a deciduous
+slip|미끄러지다|^ a mink @=slipped into the stream
+stream|시내|slipped into the @ $
+call|부르다|heard a jackal @ just before dawn
+before|전에|jackal call just @ dawn $
+slip|슬쩍 넣다|^ she @=slipped the bridle over
+head|머리|over the horse's @ $
+around|주위에|a cat prowled @ the barn after
+parent|학부모|school worked with @=parents to reduce truancy
+draw|그리다|^ @ a tangent to
+circle|원|tangent to the @ at this point
+her|그녀의|^ @ aspiration is to;is to run @ own studio $
+change|바꾸다|^ @ one parameter at
+one|하나|^ change @ parameter at a;^ @ implication of the;each delegate has @ vote $;gibbon swung from @ branch to another
+that|라는 것|the study is @ timing matters $
+matter|중요하다|is that timing @=matters $
+demonstrate|보여 주다|^ she @=demonstrated her technical competence
+her|그녀의|^ she demonstrated @ technical competence during;job to augment @ income $
+interview|면접|competence during the @ $
+class|수업|^ the @ discussed executive power
+discuss|논의하다|^ the class @=discussed executive power $
+power|권력|class discussed executive @ $
+firm|회사|^ the @ handles the distribution;^ the @ plans to restructure
+handle|처리하다|^ the firm @=handles the distribution of
+book|책|the distribution of @=books $
+have|있다|^ we @ a legal obligation;^ the disk @=has a separate partition;^ the park @=has a list of;^ the shelter @=has a quiet room
+legal|법률의|we have a @ obligation to report
+report|신고하다|legal obligation to @ the incident $;^ the witnesses @=reported acts of intimidation
+use|사용하다|^ we @ last year's sales
+last|지난|^ we use @ year's sales as
+sales|매출|use last year's @ as a benchmark
+have|가지다|^ each delegate @=has one vote $;^ i @ a vivid memory;^ which court @=has jurisdiction over the;the old dog @=had a gray muzzle
+vote|표|delegate has one @ $
+all|모든|^ @ visitors must comply;acquitted her of @ charges $
+must|해야 한다|^ all visitors @ comply with the
+rule|규칙|comply with the @=rules $
+side|편|^ either @ may terminate the
+may|~해도 된다|^ either side @ terminate the contract
+contract|계약|may terminate the @ $;^ the @ explicitly states the
+take|사용하다|^ she @=took a proactive approach
+approach|접근 방식|took a proactive @ to training $
+training|훈련|proactive approach to @ $
+could|할 수 있었다|^ the app @ not retrieve my
+save|저장하다|not retrieve my @=saved notes $
+note|필기|retrieve my saved @=notes $
+step|단계|^ this @ helps eliminate errors
+help|돕다|^ this step @=helps eliminate errors $
+error|오류|step helps eliminate @=errors $
+could|할 수도 있다|^ heavy snow @ disrupt train services
+train|기차|snow could disrupt @ services $
+separate|분리된|disk has a @ partition for backups
+backup|백업|separate partition for @=backups $
+support|지원하다|^ the software @=supports both video encoding
+video|동영상|software supports both @ encoding and decoding
+decoding|디코딩|video encoding and @ $
+encoding|인코딩|supports both video @ and decoding $
+find|찾다|^ we @=found a workaround for
+program|프로그램|^ the @ failed to parse
+fail|실패하다|^ the program @=failed to parse the
+expression|수식|to parse the @ $
+delay|지연|^ the @ was due to
+issue|쟁점|due to operational @=issues $;raised a procedural @ $;^ the @ led to a
+event|행사|^ the @ attracted unprecedented interest
+attract|마음을 끌다|^ the event @=attracted unprecedented interest $
+interest|관심|event attracted unprecedented @ $
+plan|계획|^ the @ has the board's
+have|받다|^ the plan @=has the board's sanction
+board|이사회|plan has the @=board's sanction $;^ the @ may sanction teams
+get|~해지다|^ i @ sentimental when i
+old|오래된|when i read @ letters $;^ the @ barometer still hangs
+letter|편지|i read old @=letters $
+sound|들리다|^ he @=sounded more self-confident this;^ he @=sounded regretful about leaving;of offers that @ too good to
+more|더|^ he sounded @ self-confident this time
+about|관하여|he sounded regretful @ leaving $;a short film @ pollination $
+leave|떠나다|sounded regretful about @=leaving $
+article|기사|^ the @ may provoke a
+may|~일지도 모른다|^ the article @ provoke a lively;^ performance @ degrade over time;^ the board @ sanction teams that
+debate|토론|provoke a lively @ $;to a parliamentary @ $
+memory|기억|have a vivid @ of that afternoon
+that|그|vivid memory of @ afternoon $;the key in @ field was like
+court|법원|^ which @ has jurisdiction over
+case|사건|jurisdiction over the @ $
+name|선정하다|^ she @=named her brother as
+as|로서|named her brother @ executor of her
+her|그녀를|the jury acquitted @ of all charges
+charge|혐의|her of all @=charges $
+appeal|항소|^ the @ raised a procedural
+raise|올리다|^ the appeal @=raised a procedural issue
+shared|공유되는|^ @ activities can strengthen
+can|할 수 있다|^ shared activities @ strengthen social cohesion;^ several witnesses @ attest to what;^ the computer @ execute several tasks
+social|사회의|activities can strengthen @ cohesion $
+lead|이어지다|^ the issue @=led to a parliamentary
+course|강좌|^ the @ covers professional ethics
+cover|다루다|^ the course @=covers professional ethics $
+professional|전문적인|the course covers @ ethics $
+witness|목격자|^ the @=witnesses reported acts of;^ several @=witnesses can attest to
+act|행동|the witnesses reported @=acts of intimidation $
+state|명시하다|the contract explicitly @=states the terms $
+term|조건|explicitly states the @=terms $
+several|몇몇의|^ @ witnesses can attest;computer can execute @ tasks at once
+run|운영하다|aspiration is to @ her own studio
+own|자신의|to run her @ studio $
+plan|계획하다|^ the firm @=plans to restructure its
+operation|작동|to restructure its @=operations $
+repair|수리|^ the @=repairs took longer due
+take|걸리다|^ the repairs @=took longer due to
+performance|성능|^ @ may degrade over
+still|여전히|the old barometer @ hangs by the
+hang|걸려 있다|old barometer still @=hangs by the kitchen
+keep|계속하다|afternoon the wind @=kept blowing my hat
+blow|불다|the wind kept @=blowing my hat off
+off|떨어져|blowing my hat @ $
+film|영화|^ the @ follows a herd
+follow|따라가다|^ the film @=follows a herd of
+across|가로질러|herd of reindeer @ the tundra $
+display|표시하다|^ the museum @=displays tools once used
+once|한 번|museum displays tools @ used to cut
+cut|자르다|once used to @ peat $
+class|학급|^ the @ watched a short
+short|짧은|class watched a @ film about pollination
+sign|표지판|^ the @ lists some of
+list|나열하다|^ the sign @=lists some of the
+that|~하는|of the pollinators @ visit this garden;about the microbes @ live in soil;may sanction teams @ break the rules;wary of offers @ sound too good
+club|동아리|^ our @ joined a reforestation
+join|참여하다|^ our club @=joined a reforestation project
+project|사업|joined a reforestation @ after the fire
+read|읽다|^ i'm @=reading a book about
+live|살다|the microbes that @ in soil $
+park|공원|^ the @ has a list
+plant|식물|list of invasive @=plants on its website
+old|나이 든|^ the @ dog had a;not discriminate against @=older workers $
+gray|회색의|dog had a @ muzzle $
+swing|흔들리다|^ a gibbon @=swung from one branch
+branch|나뭇가지|swung from one @ to another $
+shelter|피난처|^ the @ has a quiet
+room|방|has a quiet @ for its feline
+open|열다|^ @=opening our first store
+first|첫 번째의|^ opening our @ store was a
+store|상점|opening our first @ was a major
+major|주요한|store was a @ milestone $
+task|과업|can execute several @=tasks at once $
+operation|수술|^ the @ took place under
+general|일반적인|took place under @ anesthesia $
+break|어기다|sanction teams that @ the rules $
+offer|제안|be wary of @=offers that sound too
+too|너무|offers that sound @ good to be
+policy|정책|^ the @ must not discriminate
+against|반대하여|must not discriminate @ older workers $
+game|경기|^ the @ was called off
+rain|비|because of torrential @ $
+key|열쇠|^ finding the @ in that field
+field|들판|key in that @ was like looking
+like|처럼|that field was @ looking for a
+should|해야 한다|same token we @ listen to them
+public|대중의|proposal sparked widespread @ scrutiny $
+initial|처음의|researchers revised their @ hypothesis after discovering
+after|한 뒤에|their initial hypothesis @ discovering an anomaly
+that|~하는|discovering an anomaly @ conventional models could
+appreciate|감사하다|the public fully @ the extent to
+original|원래의|to which the @ estimates had understated
+estimate|견적|which the original @=estimates had understated the
+understate|축소해서 말하다|original estimates had @=understated the cost of
+project|사업|cost of the @ $
+have|가지다|^ we didn't @ a quorum $
+her|그녀의|the witnesses corroborated @ account $
+witness|목격자|^ the @=witnesses backed up her
+her|그녀의|witnesses backed up @ account $
+negotiation|협상|^ @=negotiations reached an impasse
+negotiation|협상|^ @=negotiations came to a
+judge|판사|^ the @ found the restriction
+judge|판사|^ the @ ruled that the
+that|라는 것|the judge ruled @ the restriction was
+override|무효화하다|governor's veto was @=overridden by the legislature
+vote|투표|abstained from the @ $
+break|깨뜨리다|^ a runoff @=broke the deadlock $
+break|깨뜨리다|the deadlock was @=broken by a runoff
+policy|정책|^ the @ perpetuates housing inequality
+policy|정책|^ the @ keeps housing inequality
+keep|유지하다|^ the policy @=keeps housing inequality in
+apply|적용하다|presumption of innocence @=applies to every defendant
+innocent|무죄인|defendant is presumed @ $
+that|그|witness could substantiate @ allegation $
+witness|목격자|none of the @=witnesses could substantiate that
+could|할 수 있었다|of the witnesses @ substantiate that allegation
+that|그|witnesses could substantiate @ allegation $
+question|의문을 제기하다|^ the committee @=questioned whether the levy
+legal|합법적인|the levy was @ $
+more|더 많은|gave local councils @ control over spending
+spending|지출|more control over @ $
+spending|지출|greater control over @ $
+that|라는 것|the court ruled @ the confession was
+as|로서|confession was inadmissible @ evidence $
+as|로서|the confession inadmissible @ evidence $
+little|조금의|^ consent means @ when it is
+mean|의미하다|obtained through coercion @=means very little $
+very|매우|through coercion means @ little $
+little|조금의|coercion means very @ $
+notice|통지|been introduced without @ $
+several|몇몇의|^ @ legislators abstained because
+proposed|제안된|^ the @ boundaries would give
+one|하나|boundaries would give @ district disproportionate influence
+influence|영향|one district disproportionate @ $
+one|하나|^ @ district would have
+would|할 것이다|^ one district @ have disproportionate influence
+have|가지다|one district would @ disproportionate influence under
+influence|영향|would have disproportionate @ under the proposed
+proposed|제안된|influence under the @ boundaries $
+too|너무|board was filled @ few members attended
+member|회원|filled too few @=members attended to form
+form|형성하다|members attended to @ a quorum $
+that|~하는|had heard testimony @ should have been
+should|했어야 했다|heard testimony that @ have been excluded
+should|했어야 했다|heard testimony that @ have been left
+discretion|재량|was how much @ local judges should
+judge|판사|much discretion local @=judges should have in
+should|해야 한다|discretion local judges @ have in sentencing
+sentencing|양형|should have in @ $
+disagree|의견이 다르다|^ the candidates @=disagreed over how much
+discretion|재량|over how much @ local judges should
+proposed|제안된|^ the @ amendment would curb
+register|등록하다|allowing residents to @ on election day
+proposed|제안된|^ the @ amendment would reduce
+would|할 것이다|the proposed amendment @ reduce voter disenfranchisement
+register|등록하다|by letting residents @ on election day
+that|라는 것|the chair discover @ three residents who
+that|라는 것|meeting was adjourned @ three residents who
+before|전에|conflict of interest @ the vote the
+vote|투표|interest before the @ the public might
+more|더 많은|might have had @ confidence in the
+allocate|배분하다|the funds were @=allocated across the city's
+across|가로질러|funds were allocated @ the city's poorest
+could|해도 될까요|^ @ we renegotiate the
+could|해 주시겠어요|^ @ you expedite the
+pay|급여|^ is executive @ disclosed $
+firm|회사|^ the @ is facing insolvency
+control|통제권|who gave up @ $
+appear|~인 것 같다|^ liquidation @=appeared inevitable $
+never|결코 ~않다|^ @ conflate numerical precision
+never|결코 ~않다|^ @ confuse numerical precision
+could|할 수도 있다|^ @ sampling bias account
+mean|의미하다|does not necessarily @ lower latency $
+increase|늘리다|^ @=increasing throughput doesn't always
+can|할 수 있다|^ repeated compression @ degrade audio fidelity
+anyone|누구든지|audio fidelity without @ noticing $
+may|~일지도 모른다|^ repeated compression @ reduce audio fidelity
+alone|혼자|^ removing names @ is no guarantee
+alone|혼자|^ removing names @ does not guarantee
+format|형식|reliance on proprietary @=formats has undermined interoperability
+format|형식|dependence on proprietary @=formats has undermined interoperability
+lose|잃다|spatial detail is @=lost when the sensor
+lose|잃다|detail do we @ when the sensor
+estimate|견적|^ the @ does not account
+estimate|견적|^ the @ does not take
+like|처럼|^ what looked @ a sudden shift
+shift|변화|like a sudden @ in demand turned
+change|변화|be a sudden @ in demand turned
+archive|보관소|^ had the @ relied on a
+format|형식|on a proprietary @ much of the
+material|자료|much of the @ might now be
+archive|보관소|^ if the @ had relied on
+original|원래의|we compared the @ recordings did we
+recording|녹음|compared the original @=recordings did we detect
+original|원래의|we compared the @ recordings $
+recording|녹음|compared the original @=recordings $
+speed|속도|the system for @ the less resilient
+change|변화|became to abrupt @=changes in demand $
+speed|속도|the system for @ the less able
+handle|대처하다|it was to @ sudden changes in
+change|변화|to handle sudden @=changes in demand $
+little|조금의|standard has done @ to resolve the
+little|조금의|standard has done @ to address the
+address|다루다|done little to @ the underlying problems
+delay|지연|^ an individual @ may be imperceptible
+can|할 수 있다|the cumulative effect @ undermine the illusion
+experience|경험|of a seamless @ $
+single|하나의|^ a @ delay may be
+delay|지연|^ a single @ may be hard
+hard|어려운|delay may be @ to notice but
+notice|알아차리다|be hard to @ but the cumulative
+can|할 수 있다|the cumulative effect @ break the illusion
+break|깨뜨리다|cumulative effect can @ the illusion of
+benefit|혜택|^ whether the @=benefits of automation outweigh
+benefit|혜택|question whether the @=benefits of automation outweigh
+would|할 것이다|to sensor drift @ mean overlooking the
+mean|의미하다|sensor drift would @ overlooking the limitations
+network|네트워크|^ wireless @=networks are ubiquitous $
+account|설명|^ his @ of the meeting
+original|원래의|nuance of the @ poem $;some of the @ data was irrecoverable
+draw|도출하다|^ he @=drew an analogy between
+single|하나의|relies on a @ axiom $
+most|가장|summary highlights the @ salient differences $
+party|당사자|^ the @=parties agreed to settle
+list|나열하다|^ the report @=lists each director's annual
+contract|계약|^ the @ includes an indemnity
+mind|마음|with redundancy in @ $
+her|그녀의|designer showed us @ portfolio $;refused to relinquish @ voting rights $;seemed to aggravate @ headache $;a diary of @ recurrent headaches $;^ despite @ fame she was;^ @ main contention is;is known for @ business acumen $
+one|하나|the offer with @ stipulation $
+break|깨뜨리다|a compromise helped @ the impasse $
+lease|임대차 계약|to renegotiate the @ $
+plan|계획하다|^ the city @=plans to subsidize bus;^ the company @=plans to downsize its
+design|디자인|iteration of the @ solved a different
+change|변화|we made incremental @=changes to the schedule
+as|하면서|a scalable solution @ demand grows $
+face|얼굴|pallor of his @ $
+article|기사|^ the @ explains the placebo;^ the @ examines the advantages
+course|강좌|^ the @ includes a lecture
+can|할 수 있다|a long illness @ debilitate even a;^ constant interruptions @ be detrimental to
+trip|여행|recuperate after the @ $
+as|로서|described the tumor @ malignant $;described the pain @ debilitating $;the new tax @ regressive $;regarded the criticism @ unwarranted $
+job|일자리|^ my new @ is largely sedentary
+line|선|^ the @ in the image
+look|바라보다|me an incredulous @ $
+find|여기다|^ i @=found the long silence
+before|전에|we stood awestruck @ the vast canyon
+event|사건|between the two @=events is tenuous $
+room|방|tension in the @ was palpable $
+about|관하여|he was reticent @ his childhood $
+throughout|내내|pilot remained unflappable @ the storm $
+witness|목격자|^ the @ received a subpoena
+explore|탐구하다|^ the book @=explores alternatives to incarceration;^ the novel @=explores the pressure to
+break|어기다|be able to @ the rules with
+lead|이어지다|^ new evidence @=led to his exoneration
+request|요청|court denied the @ for extradition $
+panel|심사단|^ an independent @ will adjudicate the
+that|라는 것|^ he feared @ his testimony might;^ i move @ we adjourn until
+early|이른|to rescind its @=earlier decision $
+country|나라|^ the two @=countries agreed to abrogate
+use|사용|inquiry examined the @ of prosecutorial discretion;objected to the @ of coercive tactics
+spending|지출|for some discretionary @ $
+several|몇몇의|the report documented @ extrajudicial killings $
+photograph|사진|^ the @=photographs provided incontrovertible proof
+limit|한도|focused on the @=limits of deterrence $
+side|편|^ both @=sides denied using coercion;^ both @=sides hoped to avoid
+debate|토론|^ the @ shifted from centralization;^ the @ descended into personal
+once|한 번|^ the orchestra @ relied on royal
+spend|보내다|^ the dissident @=spent years in exile
+could|할 수도 있다|such a requirement @ disenfranchise thousands of;^ the decision @ alienate longtime supporters;^ the dispute @ escalate into a
+issue|쟁점|^ the @ continues to polarize;^ the @ has become highly
+speaker|발표자|^ the @ denied trying to;deference to the @ $
+group|집단|^ the @ voted to repudiate;^ the @ decided to divest
+program|프로그램|^ the @ seeks to redress
+offense|위반|to decriminalize the @ $
+society|사회|of a pluralistic @ $
+hard|어려운|entrenched habits are @ to change $
+review|검토|^ the @ identified institutional barriers
+plan|계획|released its redistricting @ $
+stay|숙박|levy on hotel @=stays $
+research|연구|the politicization of @ $
+land|땅|expropriation of their @ $
+permit|허가증|moratorium on new @=permits $
+old|오래된|will supersede the @ ones $
+wave|파도|^ @=waves gradually erode the
+speech|연설|^ the @ ended with a
+participate|참여하다|^ they @=participated without compulsion $
+statement|진술|between the two @=statements $
+senior|상급의|inquiry examined whether @ officials were complicit
+report|보고하다|^ the company @=reported a sharp turnaround
+have|가지다|^ the decision @=had unexpected repercussions $
+close|닫다|the store to @ $
+deal|거래|^ the @ involved the divestiture
+fund|기금|will disburse the @=funds in june $
+bank|은행|^ the @ threatened to foreclose
+cost|비용|the difference in @ was negligible $
+position|위치|a precarious financial @ $
+grant|보조금|^ the @ helped a fledgling
+update|최신 정보|received only sporadic @=updates $
+painting|그림|provenance of each @ $
+class|수업|demand for evening @=classes $
+take|사용하다|^ let's @ a pragmatic approach
+approach|접근 방식|take a pragmatic @ $
+that|라는 것|fallacy to assume @ silence means agreement;it is imperative @ we act now;the rules stipulate @ applicants must be;the paradox is @ having more choices
+mean|의미하다|assume that silence @=means agreement $
+article|기사|^ the @ presents a false
+present|발표하다|^ the article @=presents a false dichotomy
+account|설명|records corroborate his @ of the evening;^ her @ was based entirely
+single|하나의|^ a @ counterexample is enough
+claim|주장|to refute the @ $;rebuttal of his @=claims $;you substantiate that @ with figures $
+may|~일지도 모른다|^ a diagram @ help elucidate the;^ the result @ seem counterintuitive at;lack of space @ preclude further expansion;^ high fees @ deter people from;^ these figures @ understate the true;this year's sales @ surpass last year's
+help|돕다|a diagram may @ elucidate the relationship;^ the letters @ contextualize the author's
+her|그녀의|^ @ answer was an;novel begins when @ illness is in;^ @ apology sounded genuinely;^ @ account was based;seemed to vindicate @ decision $;spoke openly about @ disillusionment with politics;consequential decision of @ career $;^ @ fears proved unfounded;the recording captured @ voice with remarkable;^ @ essays helped shape;a paraphrase of @ argument not a;our director met @ counterpart at the;up drawing during @ convalescence $;discretion when discussing @ situation $
+answer|대답|^ her @ was an unequivocal
+too|너무|the instructions were @ convoluted to follow
+follow|따르다|too convoluted to @ $
+result|결과|^ the @=results of the second;^ the @ may seem counterintuitive;^ the @=results seemed to vindicate;annul the election @=results $
+second|두 번째|results of the @ study were inconclusive
+sales|매출|sudden drop in @ pushed the firm;^ this year's @ may surpass last
+firm|회사|sales pushed the @ to the brink;to a local @ $;^ the @ has a vested;at the other @ $;^ the @ claims to have
+cut|자르다|^ the company @ its workforce through
+natural|자연스러운|its workforce through @ attrition $
+date|날짜|^ choosing the @ is the chair's
+chair|의장|date is the @=chair's prerogative $;^ the @ will convene an
+could|해 주시겠어요|^ @ you expedite my
+application|신청서|you expedite my @ $
+format|형식|^ a common @ improves interoperability between;in a proprietary @ $
+improve|향상시키다|a common format @=improves interoperability between systems
+repair|수리|^ @=repairs caused a brief
+adjust|조정하다|^ we can @ the granularity of
+entry|항목|data by grouping @=entries by day or
+file|파일|^ the @=files are stored in
+rain|비|^ intermittent @ delayed the match
+match|경기|rain delayed the @ $
+standard|표준|^ the new @ made the old
+old|오래된|standard made the @ equipment obsolete $
+discuss|논의하다|^ the doctor @=discussed the prognosis with;^ the class @=discussed the presumption of;^ the teachers @=discussed the pedagogical value;use discretion when @=discussing her situation $
+patient|환자|prognosis with the @ $
+as|로서|defines a pathogen @ something that can
+that|~하는|pathogen as something @ can cause disease
+when|할 때|the novel begins @ her illness is;please use discretion @ discussing her situation
+cough|기침|he dismissed the @ as a minor
+minor|경미한|cough as a @ ailment $
+after|후에|^ @ months of recovery
+character|등장인물|of recovery the @ suffers a relapse
+change|변화|by the sudden @ of plans $;^ these @=changes would contravene the;committee proposed legislative @=changes $;^ the @ in pitch was;^ the @ could further entrench
+plan|계획|sudden change of @=plans $;costs made the @ untenable $;the town's afforestation @ calls for a
+after|한 뒤에|boy was inconsolable @ losing his dog
+lose|잃다|was inconsolable after @=losing his dog $
+sound|들리다|she tried to @ nonchalant about the;^ her apology @=sounded genuinely contrite $
+award|상|nonchalant about the @ $
+film|영화|^ the @ ends with a
+end|끝나다|^ the film @=ends with a poignant
+smile|미소|gave a wistful @ as the train
+as|하면서|a wistful smile @ the train pulled;residents to move @ gentrification spread $
+just|단지|but he was @ shy $
+official|공무원|inquiry examined each @=official's degree of culpability
+degree|정도|examined each official's @ of culpability $
+judge|판사|^ the @=judges debated the constitutionality;^ the @ considered the admissibility;^ @=judges have some discretion;^ the @ found the recording;^ the @ questioned the proportionality
+law|법|constitutionality of the @ $
+have|있다|^ we @=had no recourse but;^ the firm @=has a vested interest
+clear|분명한|^ @ criteria can reduce;vote was a @ repudiation of the
+can|할 수 있다|^ clear criteria @ reduce the arbitrariness;^ poor communication @ impede progress $;^ rigid rules @ stifle creativity $;a small sample @ produce a spurious;at this stage @ affect downstream processes;having more choices @ make us less
+recording|녹음|admissibility of the @ $;^ the @ could exonerate the;^ the @ captured her voice;judge found the @ admissible but the
+witness|목격자|^ the @ was charged with
+charge|기소하다|the witness was @=charged with perjury $
+custom|관습|codification of local @=customs took decades $
+take|걸리다|of local customs @=took decades $
+could|할 수도 있다|^ the recording @ exonerate the driver;^ the policy @ marginalize small businesses;^ repeated delays @ undermine public trust;the proposed restrictions @ infringe on individual;^ the change @ further entrench existing
+court|법원|^ the @ agreed to annul;^ the @ considered whether the
+would|할 것이다|^ these changes @ contravene the agreement;^ the proposal @ dismantle the existing;^ another delay @ exacerbate the shortage;^ the bill @ codify existing practices
+pay|급여|^ the @ increase was retroactive
+increase|증가|^ the pay @ was retroactive to
+propose|제안하다|^ the committee @=proposed legislative changes $;^ the agency @=proposed several remedial measures
+board|이사회|^ the @ failed to reach;^ the @ is responsible for
+fail|실패하다|^ the board @=failed to reach unanimity
+early|일찍|the meeting ended @ because we no;released the figures @ to preempt criticism
+have|가지다|we no longer @=had a quorum $;^ judges @ some discretion in;paradox is that @=having more choices can
+about|관하여|she spoke openly @ her disillusionment with
+explore|탐구하다|^ the essay @=explores the meaning of;^ the novel @=explores an attempt to
+meaning|의미|essay explores the @ of patriotism $
+support|지지|^ @ for the campaign
+campaign|캠페인|support for the @ came from the
+hold|열다|^ the committee @=held a hearing on
+hearing|청문회|committee held a @ on impeachment $
+speech|연설|^ the @ condemned religious intolerance;considered whether the @ amounted to incitement
+religious|종교의|the speech condemned @ intolerance $
+talk|회담|^ the @=talks on disarmament resumed;^ bilateral @=talks were followed by
+may|5월|disarmament resumed in @ $
+require|요구하다|the small hall @=required no sound amplification
+sound|소리|hall required no @ amplification $
+fund|기금|^ the @ supports the resettlement;misappropriation of public @=funds $;stewardship of public @=funds $
+support|지원하다|^ the fund @=supports the resettlement of
+group|집단|^ the @ called for full;^ the @ challenged the club's;^ a small @ held disproportionate power
+policy|정책|^ the @ could marginalize small;found the hiring @ discriminatory $
+party|당사자|^ both @=parties asked an independent;clearly delineate each @=party's duties $
+ask|요청하다|^ both parties @=asked an independent expert
+work|일|we shouldn't let @ encroach on family
+time|시간|encroach on family @ $
+program|프로그램|to curtail the @ $
+rule|규칙|^ the new @=rules aim to safeguard;^ rigid @=rules can stifle creativity;to circumvent the @=rules $;^ the @=rules stipulate that applicants;the club's exclusionary @=rules $
+privacy|사생활|to safeguard the @ of children $
+existing|기존의|would dismantle the @ system $;to subvert the @ order $;could further entrench @ divisions $
+more|더|they envisioned a @ egalitarian society $
+society|사회|a more egalitarian @ $
+guide|안내서|is an authoritative @ to the subject
+subject|주제|guide to the @ $
+class|수업|^ the @ discussed the presumption
+that|그|^ @ decision falls outside;what evidence supports @ assertion $;can you substantiate @ claim with figures
+early|이른|^ @ success led to
+lead|초래하다|^ early success @=led to complacency $
+progress|진전|communication can impede @ $
+figure|수치|she released the @=figures early to preempt;that claim with @=figures $;^ these @=figures may understate the
+benefit|혜택|^ do the @=benefits outweigh the costs;to overstate the @=benefits $;will reap the @=benefits of the new
+cost|비용|benefits outweigh the @=costs $;^ the mounting @=costs made the plan;understate the true @ $
+most|가장|it was the @ consequential decision of
+find|여기다|^ small firms @=found the reporting requirements;^ many users @=found the constant alerts;^ the judge @=found the recording admissible;^ the review @=found the hiring policy
+report|보고하다|firms found the @=reporting requirements onerous $
+face|직면하다|^ the family @=faced foreclosure on their
+home|집|foreclosure on their @ $
+late|늦게|^ we worked @ to clear the
+clear|치우다|worked late to @ the backlog $
+publish|발표하다|^ she @=published a detailed rebuttal
+offer|제공하다|^ he @=offered no justification for
+delay|지연|justification for the @ $;^ repeated @=delays could undermine public;^ another @ would exacerbate the
+vote|투표|^ the @ was a clear;legitimacy of the @ $
+support|지지하다|^ what evidence @=supports that assertion $
+damage|손상|^ the @ to the painting
+painting|그림|damage to the @ was irreversible $
+fear|두려움|^ her @=fears proved unfounded $
+course|강좌|^ the @ covers arbitrage in
+cover|다루다|^ the course @=covers arbitrage in currency
+review|검토하다|^ we @=reviewed the amortization schedule
+schedule|일정|reviewed the amortization @ for the loan
+before|하기 전에|she studied microeconomics @ taking a course
+uncover|드러내다|^ the audit @=uncovered a serious accounting
+serious|심각한|audit uncovered a @ accounting irregularity $
+public|공공의|the misappropriation of @ funds $;the stewardship of @ funds $
+link|연결하다|^ the report @=links rising prices to
+rise|오르다|the report links @=rising prices to property;^ @=rising rents forced some
+offer|제안|^ a last-minute @ broke the stalemate
+break|깨뜨리다|a last-minute offer @=broke the stalemate $
+should|해야 한다|^ we @ be careful not
+attempt|시도|committee rejected the @ to circumvent the
+rail|철도|of the new @ line $
+fall|떨어지다|^ @=falling revenues forced the
+department|부서|revenues forced the @ to retrench $
+must|해야 한다|^ the factory @ meet stringent quality;stipulate that applicants @ be over eighteen;^ the agreement @ clearly delineate each
+meet|충족하다|the factory must @ stringent quality standards
+act|행동하다|imperative that we @ now $
+announcement|발표|^ an @ appears imminent $
+appear|~인 것 같다|^ an announcement @=appears imminent $
+pitch|음높이|the change in @ was almost imperceptible
+alert|알림|found the constant @=alerts intrusive $
+produce|생산하다|small sample can @ a spurious correlation
+picture|그림|^ the @ shows a butterfly
+show|보여주다|^ the picture @=shows a butterfly emerging
+one|하나|^ @ unusually high reading;motion passed with @ abstention $
+shape|모양을 만들다|her essays helped @ public discourse on
+public|대중의|essays helped shape @ discourse on housing
+argument|주장|paraphrase of her @ not a direct
+value|가치|discussed the pedagogical @ of games $
+game|게임|pedagogical value of @=games $
+case|사건|discretion in these @=cases $
+other|다른|counterpart at the @ firm $
+trust|신뢰|could undermine public @ $
+draw|그리다|she took up @=drawing during her convalescence
+another|또 하나의|^ @ delay would exacerbate
+lie|놓여 있다|^ the seeds @ dormant until spring
+until|까지|seeds lie dormant @ spring $
+spring|봄|lie dormant until @ $
+proposed|제안된|^ the @ restrictions could infringe
+individual|개별적인|could infringe on @ rights $
+several|몇몇의|the agency proposed @ remedial measures $
+measure|조치|proposed several remedial @=measures $
+rent|임대료|^ rising @=rents forced some residents
+space|공간|a lack of @ may preclude further
+label|라벨|^ @=labels like that can
+high|높은|^ @ fees may deter
+apply|신청하다|deter people from @=applying $
+plan|계획하다|^ the government @=plans to devolve more
+more|더 많은|plans to devolve @ power to local;is that having @ choices can make
+power|권력|to devolve more @ to local councils;group held disproportionate @ $
+negotiation|협상|followed by multilateral @=negotiations $
+club|동호회|group challenged the @=club's exclusionary rules $
+hold|잡다|a small group @=held disproportionate power $
+review|검토|^ the @ found the hiring
+question|의문을 제기하다|^ the judge @=questioned the proportionality of;^ both sides @=questioned the enforceability of
+penalty|벌칙|proportionality of the @ $
+side|편|^ both @=sides questioned the enforceability
+contract|계약|enforceability of the @ $
+order|질서|subvert the existing @ $
+motion|동의안|^ the @ passed with one
+claim|주장하다|^ the firm @=claims to have a
+have|갖추다|firm claims to @ a meritocratic promotion
+error|오류|^ an @ at this stage
+process|처리 과정|can affect downstream @=processes $
+clearly|분명하게|the agreement must @ delineate each party's
+duty|의무|delineate each party's @=duties $
+letter|편지|^ the @=letters help contextualize the
+use|사용하다|^ please @ discretion when discussing
+last|지난|sales may surpass @ year's total $
+total|합계|surpass last year's @ $
+bill|법안|^ the @ would codify existing
+responsible|책임이 있는|the board is @ for the stewardship
+forest|숲|for a new @ on unused land
+land|땅|forest on unused @ $
+division|분열|further entrench existing @=divisions $
+less|덜|can make us @ satisfied $
+satisfied|만족한|make us less @ $

@@ -120,12 +120,12 @@ tie|2|일상|동사|묶다/매다|신발 끈|Can you tie your shoes?|신발 끈�
 delay|2|여행|명사|지연/연기/늦어짐|기차 운행|There was a short delay.|잠시 지연됐어요.
 delay|3|직장/여행|동사|미루다/지연시키다/연기하다|출발 시간|We had to delay our departure.|우리는 출발을 미뤄야 했어요.
 contract|3|직장|명사|계약/계약서|서명|I haven't signed the contract yet.|아직 계약서에 서명하지 않았어요.|ˈkɑntɹækt
-contract|4|자연|동사|수축하다/줄어들다|온도에 따른 부피 변화|Most metals contract as they cool.|대부분의 금속은 식으면서 수축해요.|kənˈtrækt
+contract|4|자연|동사|수축하다/줄어들다|온도에 따른 부피 변화|Most metals contract as they cool.|대부분의 금속은 식으면서 수축해요.|kənˈtɹækt
 decline|4|직장/사회|명사|감소/하락|매출 추세|Sales are in decline.|매출이 줄고 있어요.
 decline|3|일상/직장|동사|거절하다/사양하다|초대나 제안|I had to decline the invitation.|초대를 거절해야 했어요.
 decline|4|사회|동사|감소하다/하락하다|수치 변화|The population began to decline.|인구가 줄어들기 시작했어요.
 ruin|3|사회|명사|폐허/유적|옛 건물|The castle is now a ruin.|그 성은 지금 폐허가 됐어요.
-ruin|3|일상|동사|망치다/엉망으로 만들다|계획|I don't want to ruin the surprise.|깜짝 선물을 망치고 싶지 않아요.
+ruin|3|일상|동사|망치다/엉망으로 만들다|계획|I don't want to ruin the surprise.|깜짝 이벤트를 망치고 싶지 않아요.
 separate|3|일상|형용사|분리된/별개의/따로 떨어진|서로 다른 공간|We work in separate rooms.|우리는 각자 다른 방에서 일해요.|ˈsɛpəɹət
 separate|3|일상|동사|분리하다/나누다|빨래 정리|Separate the towels from the clothes.|수건과 옷을 분리하세요.|ˈsɛpəɹeɪt
 beat|2|취미|동사|이기다/물리치다/꺾다/패배시키다|상대 팀|We beat the other team by two points.|우리는 상대 팀을 2점 차로 이겼어요.
@@ -497,9 +497,9 @@ participate|3|학교/사회|동사|참여하다/참가하다/동참하다|회의
 professional|2|직장|형용사|전문적인/직업적인/전문/전문적/전문적이다|숙련된 기술|This job requires professional training.|이 일에는 전문 교육이 필요해요.
 professional|4|취미|명사|전문가/전문인/프로|숙련된 사람|Let's ask a professional.|전문가에게 물어봐요.
 demonstrate|4|취미|동사|보여 주다/시연하다/시범을 보이다|작동 방식 소개|Let me demonstrate how this camera works.|카메라가 어떻게 작동하는지 보여 드릴게요.
-demonstrate|4|학교|동사|입증하다/증명하다/보여주다|결과를 뒷받침하는 근거|The results demonstrate that the method works.|결과가 이 방법이 효과적이라는 것을 입증해요.
-appreciate|4|취미|동사|감사하다/고마워하다/감사히 여기다|도움을 받은 뒤|I really appreciate your help.|도와주셔서 정말 감사해요.
-appreciate|4|감정|동사|고마워하다/감사하다/고맙게 여기다|작은 배려를 받았을 때|I appreciate you taking the time to call.|시간 내서 전화해 주셔서 고마워요.
+demonstrate|4|학교|동사|입증하다/증명하다/보여주다|결과를 뒷받침하는 근거|The results demonstrate that the method works.|이 결과는 그 방법이 효과적임을 입증해요.
+appreciate|4|취미|동사|감사하다/고마워하다/감사히 여기다/고맙게 여기다|도움을 받은 뒤|I really appreciate your help.|도와주셔서 정말 감사해요.
+appreciate|4|감정|동사|고마워하다/감사하다/고맙게 여기다/감사히 여기다|작은 배려를 받았을 때|I appreciate you taking the time to call.|시간 내서 전화해 주셔서 고마워요.
 competitive|4|취미|형용사|경쟁적인/승부욕이 강한/경쟁심이 강한|승부에 민감한 성격|My brother is very competitive.|우리 남동생은 승부욕이 강해요.
 competitive|4|직장|형용사|경쟁력이 있는/경쟁력 있는/경쟁적인|다른 제품과 가격 비교|We offer competitive prices.|저희는 경쟁력 있는 가격을 제시해요.
 sentence|1|학교|명사|문장|글쓰기의 기본 단위|Read the last sentence aloud.|마지막 문장을 소리 내서 읽으세요.
@@ -562,10 +562,10 @@ abstract|4|학교|명사|초록/요약/요약문|논문을 읽기 전|Read the a
 abstract|4|학교|형용사|추상적인/추상적/추상의|개념과 실체|Freedom is an abstract concept.|자유는 추상적인 개념이에요.|ˈæbstɹækt
 estimate|4|학교|동사|추정하다/어림잡다/예상하다/추산하다|수량을 가늠할 때|Can you estimate the number of guests?|손님 수를 어림잡을 수 있나요?|ˈɛstəˌmeɪt
 estimate|5|직장|명사|견적/견적서/추산/추정|수리 전에 받는 문서|Could I get a written estimate?|서면 견적을 받을 수 있을까요?|ˈɛstəmət
-relevant|4|학교|형용사|관련 있는/관련된/적절한/관계있는|수업 주제와 맞닿은 내용|Choose a relevant example.|관련 있는 예시를 고르세요.
-relevant|4|직장|형용사|관련된/관련 있는/관련/관계있는|직무에 적합한 경험|Do you have any relevant experience?|관련 경험이 있으신가요?
-reliable|4|학교/기술|형용사|신뢰할 수 있는/믿을 수 있는/믿을 만한/신뢰성 있는|출처의 정확성|Is this a reliable source?|이건 신뢰할 수 있는 출처인가요?
-reliable|4|직장/감정|형용사|믿을 수 있는/믿을 만한/신뢰할 수 있는/신뢰할 만한|동료의 성실성|We need someone reliable.|우리는 믿을 만한 사람이 필요해요.
+relevant|4|학교|형용사|관련 있는/관련된/적절한/관계있는/관련|수업 주제와 맞닿은 내용|Choose a relevant example.|관련 있는 예시를 고르세요.
+relevant|4|직장|형용사|관련된/관련 있는/관련/관계있는/적절한|직무에 적합한 경험|Do you have any relevant experience?|관련 경험이 있으신가요?
+reliable|4|학교/기술|형용사|신뢰할 수 있는/믿을 수 있는/믿을 만한/신뢰성 있는/신뢰할 만한|출처의 정확성|Is this a reliable source?|이건 신뢰할 수 있는 출처인가요?
+reliable|4|직장/감정|형용사|믿을 수 있는/믿을 만한/신뢰할 수 있는/신뢰할 만한/신뢰성 있는|동료의 성실성|We need someone reliable.|우리는 믿을 만한 사람이 필요해요.
 application|4|기술/학교|명사|응용/적용/활용|이론을 실제로 쓸 때|This is a practical application of the theory.|이것은 이론을 실제로 응용한 사례예요.
 memory|2|감정|명사|추억/기억|어린 시절 이야기|What's your favorite childhood memory?|어릴 적 추억 중에 뭐가 가장 좋아요?
 scale|3|직장|명사|규모/범위|사업의 크기|We underestimated the scale of the project.|우리는 사업 규모를 너무 작게 잡았어요.
@@ -574,8 +574,8 @@ manage|3|직장|동사|해내다/어떻게든 해내다/성공하다|어려운 �
 support|2|학교/직장|동사|지원하다/돕다/도와주다/뒷받침하다|도움이 필요할 때|We're here to support our students.|저희는 학생들을 돕기 위해 이곳에 있어요.
 alternative|4|학교|형용사|대안의/대체할 수 있는/다른/대체의|도로가 막혔을 때|We need an alternative route.|다른 경로가 필요해요.
 alternative|4|직장|명사|대안/대체 수단/다른 방법/대체안|첫 계획이 어려울 때|Is there an alternative to driving?|운전 말고 다른 방법이 있나요?
-constraint|5|학교/직장|명사|제약/제약 조건/제한/한계|시간과 예산을 고려할 때|Time is our biggest constraint.|시간이 우리에게 가장 큰 제약이에요.
-constraint|5|기술|명사|제약 조건/제약/제한 조건/한계|설계 시 지켜야 할 요건|The size limit is a key constraint.|크기 제한이 중요한 제약 조건이에요.
+constraint|5|학교/직장|명사|제약/제약 조건/제한/제한 조건/한계|시간과 예산을 고려할 때|Time is our biggest constraint.|시간이 우리에게 가장 큰 제약이에요.
+constraint|5|기술|명사|제약 조건/제약/제한 조건/제한/한계|설계 시 지켜야 할 요건|The size limit is a key constraint.|크기 제한이 중요한 제약 조건이에요.
 expertise|4|직장|명사|전문성/전문 지식/전문 기술|숙련된 기술 수준|The project requires technical expertise.|이 사업에는 기술 전문성이 필요해요.
 expertise|5|학교|명사|전문 지식/전문성/전문 기술|특정 분야의 실력|We need your expertise in design.|디자인 분야에서 당신의 전문 지식이 필요해요.
 job|1|직장/사회|명사|직업/일/직장|생계 수단|What's your job?|직업이 뭐예요?

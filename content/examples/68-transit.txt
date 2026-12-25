@@ -28,7 +28,7 @@ unclaimed|Where do you keep unclaimed luggage?|주인이 찾아가지 않은 짐
 prohibited|I checked the list of prohibited items before packing.|짐을 싸기 전에 금지 물품 목록을 확인했어요.
 unattended|Never leave your bags unattended.|짐을 두고 자리를 비우지 마세요.
 onboard|The onboard Wi-Fi isn't working.|기내 와이파이가 작동하지 않아요.|명사 앞에서 기내 설비를 나타내요. 비행기에 탑승했다는 뜻으로는 on board를 써요.
-airborne|We were finally airborne an hour later.|한 시간 뒤에야 비행기가 드디어 이륙했어요.
+airborne|We were finally airborne an hour later.|한 시간 뒤에야 우리가 탄 비행기가 이륙했어요.
 downgrade|Can I downgrade my ticket and get a refund for the difference?|표 등급을 낮추고 차액을 환불받을 수 있나요?
 overbook|Did the airline overbook this flight?|항공사에서 이 항공편에 초과 예약을 받았나요?
 motel|We stayed at a motel near the highway.|우리는 고속도로 근처 모텔에서 묵었어요.
@@ -103,7 +103,7 @@ valuables|We left our valuables in the hotel safe.|우리는 귀중품을 호텔
 relaxation|For me, a quiet walk is the best form of relaxation.|저에게는 조용히 산책하는 게 가장 좋은 휴식이에요.
 recreation|What do people here do for recreation?|이곳 사람들은 여가에 뭘 하나요?
 unplanned|We made an unplanned stop at a small beach.|계획에 없었지만 작은 해변에 잠시 들렀어요.
-touristy|This street is a bit too touristy for me.|이 거리는 제 취향에는 관광객이 좀 많아요.|관광객을 지나치게 의식한 느낌이 든다는 말로도 써요.
+touristy|This street is a bit too touristy for me.|이 거리는 제가 보기엔 너무 관광객 위주예요.|관광객을 지나치게 의식한 느낌이 든다는 말로도 써요.
 spontaneous|It was a spontaneous trip with friends.|친구들과 즉흥적으로 떠난 여행이었어요.
 botanical|Is the botanical garden open today?|오늘 식물원 문 여나요?|식물원은 botanical garden이라고 해요.
 trek|Our trek through the mountains took three days.|산을 걸어서 넘는 데 사흘이 걸렸어요.

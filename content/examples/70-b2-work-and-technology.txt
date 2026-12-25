@@ -1,0 +1,65 @@
+obvious integrate|There was an obvious need to integrate the two systems.|두 시스템을 통합할 필요가 있다는 점은 분명했어요.
+intellectual|I enjoy the intellectual challenge of playing chess.|저는 체스를 둘 때 느끼는 지적 자극을 좋아해요.
+employment unemployment|The report tracks changes in employment and unemployment.|이 보고서는 고용과 실업의 변화를 추적해요.
+recruitment internship|Recruitment for our summer internship starts in March.|여름 인턴 채용은 3월에 시작해요.
+resignation collaboration|Her resignation brought our collaboration to an end.|그녀가 사직하면서 우리 협업도 끝났어요.
+retirement pension|After retirement, he lived on a small pension.|그는 은퇴 후 적은 연금으로 생활했어요.
+leadership productivity|Good leadership can improve team productivity.|뛰어난 지도력은 팀의 생산성을 높일 수 있어요.
+partnership approval|We need the board's approval before we enter into a partnership.|동업을 시작하려면 먼저 이사회의 승인이 필요해요.
+response instruction:instructions|I received clear instructions in response to my email.|이메일에 대한 답장으로 명확한 지시를 받았어요.
+commitment|The company made a commitment to protect local jobs.|회사는 지역 일자리를 지키겠다고 약속했어요.
+expectation:expectations revenue|Revenue from ticket sales exceeded our expectations.|티켓 판매 매출이 예상을 뛰어넘었어요.
+target|We're close to reaching our sales target.|매출 목표 달성이 눈앞에 다가왔어요.
+contribution implementation|Her main contribution was to oversee the implementation of the plan.|그녀가 가장 크게 기여한 부분은 계획의 실행을 총괄한 일이에요.
+turnover|The firm's annual turnover doubled in three years.|그 회사의 연간 매출액은 3년 만에 두 배가 됐어요.|영국식 영어에서 회사의 매출액을 뜻할 수 있어요. 직원이 자주 바뀌는 현상도 turnover라고 해요.
+invoice supplier|The supplier sent us an invoice for the parts.|공급 업체가 부품 대금 청구서를 보내 왔어요.
+asset liability|The building is an asset, but the loan is a liability.|건물은 자산이지만 대출금은 부채예요.
+property compensation|They received compensation for the damage to their property.|그들은 재산 피해에 대한 보상을 받았어요.
+commission|The agent charges a small commission on each sale.|그 중개인은 판매할 때마다 소액의 수수료를 받아요.
+bonus savings|I put my entire bonus into my savings account.|상여금을 전부 저축 계좌에 넣었어요.
+mortgage debit|A monthly debit from my account covers the mortgage payment.|주택 담보 대출 상환금이 매달 제 계좌에서 빠져나가요.
+reduction manufacturer|The manufacturer announced a reduction in prices.|제조업체가 가격 인하를 발표했어요.
+distributor corporation|The corporation appointed a local distributor for its products.|그 주식회사는 자사 제품을 유통할 현지 업체를 선정했어요.
+enterprise entrepreneur|The young entrepreneur turned a small shop into a thriving enterprise.|그 젊은 기업가는 작은 가게를 번창하는 기업으로 키웠어요.
+shareholder investor|An investor who buys shares in a company becomes a shareholder.|회사의 주식을 산 투자자는 주주가 돼요.
+sector retail|She works in the retail sector.|그녀는 소매 부문에서 일해요.
+economics marketing|I studied economics before moving into marketing.|저는 경제학을 공부한 뒤 마케팅 분야에 진출했어요.
+recruit supervise|We need to recruit someone to supervise the night shift.|야간 근무를 감독할 사람을 모집해야 해요.
+resign|He decided to resign from his position as director.|그는 이사직에서 물러나기로 했어요.
+represent corporate|Who will represent our team at the corporate retreat?|회사 워크숍에 누가 우리 팀을 대표해서 참석하나요?
+assist qualified|A qualified technician will assist you with the setup.|자격을 갖춘 기술자가 설치를 도와드릴 거예요.
+cooperate resolve|Both sides agreed to cooperate to resolve the dispute.|양측은 분쟁을 해결하기 위해 협력하기로 했어요.
+collaborate contribute|When teams collaborate, each member can contribute new ideas.|여러 팀이 협업하면 팀원 각자가 새로운 아이디어를 보탤 수 있어요.
+assign capable|Let's assign a capable manager to this project.|이 사업에는 유능한 관리자를 배정합시다.
+propose strategic|I propose a strategic partnership with the university.|그 대학과 전략적 제휴를 맺을 것을 제안합니다.
+approve implement|The board must approve the plan before we implement it.|계획을 실행하려면 먼저 이사회에서 승인해야 해요.
+attach previous|Please attach a copy of your previous contract.|이전 계약서 사본을 첨부해 주세요.
+consult|I'll consult a colleague about the design.|디자인에 관해 동료와 상의할게요.
+maintain confidential|It's our job to maintain a list of confidential files.|기밀 파일 목록을 유지하고 관리하는 게 우리 일이에요.
+expand potential|We plan to expand our network of potential buyers.|잠재 구매자 네트워크를 넓힐 계획이에요.
+establish|It took years to establish the company.|회사를 설립하는 데 몇 년이 걸렸어요.
+compensate|The airline agreed to compensate us for the delay.|항공사는 지연에 대해 보상해 주기로 했어요.
+obtain sufficient|Did you obtain sufficient evidence to support the claim?|주장을 뒷받침할 충분한 증거를 확보했나요?
+adapt flexible|Flexible hours helped me adapt to my new job.|유연한 근무 시간 덕분에 새 직장에 적응하기 쉬웠어요.
+prioritize productive|I have a more productive day when I prioritize my tasks.|할 일의 우선순위를 정하면 하루를 더 생산적으로 보내요.
+ensure|How can we ensure that everyone has a chance to speak?|모두에게 발언 기회가 돌아가도록 하려면 어떻게 해야 할까요?
+valuable overall|Your comments gave us valuable feedback on the overall design.|의견을 보내 주신 덕분에 디자인 전반에 관한 귀중한 피드백을 얻었어요.
+interface interaction|The new interface allows more interaction between students.|새 인터페이스에서는 학생들끼리 더 많이 소통할 수 있어요.
+innovation automation|Automation is only one example of innovation in the factory.|자동화는 이 공장에서 이뤄진 혁신의 한 사례일 뿐이에요.
+capacity|What's the storage capacity of this device?|이 기기의 저장 용량은 얼마나 되나요?
+component|The battery is the most expensive component of the device.|이 기기에서 가장 비싼 부품은 배터리예요.
+structure algorithm|We studied the structure of the search algorithm.|검색 알고리즘의 구조를 공부했어요.
+simulation configuration|We tested the new configuration in a simulation.|모의실험으로 새 구성을 시험했어요.
+installation maintenance|The price includes installation and a year of maintenance.|가격에는 설치비와 1년간의 유지 보수 비용이 포함돼요.
+notification subscribe|Subscribe to our newsletter to get a notification when the course opens.|수강 신청이 시작되면 알림을 받을 수 있도록 소식지를 구독하세요.
+accessibility|Adding captions improved the accessibility of the videos.|자막을 추가하자 동영상의 접근성이 좋아졌어요.
+resolution bandwidth|Lowering the video resolution reduces the amount of bandwidth you need.|영상 해상도를 낮추면 필요한 대역폭이 줄어요.
+sensor detect|Can the sensor detect movement in the dark?|이 감지기는 어두운 곳에서도 움직임을 감지할 수 있나요?
+processor compatible|Is this processor compatible with my computer?|이 프로세서가 제 컴퓨터와 호환되나요?
+framework modify|The framework makes it easier to modify the program.|이 체계 덕분에 프로그램을 수정하기가 더 쉬워요.
+transmission|The transmission of data stopped without warning.|예고 없이 데이터 전송이 멈췄어요.
+automate innovative|We found an innovative way to automate routine tasks.|반복 업무를 자동화할 혁신적인 방법을 찾았어요.
+configure|I'll show you how to configure your printer.|프린터 설정 방법을 알려 드릴게요.
+convert electrical mechanical|Motors convert electrical energy into mechanical energy.|모터는 전기 에너지를 기계 에너지로 바꿔요.
+transmit communicate|The devices communicate by using radio waves to transmit data.|이 기기들은 전파로 데이터를 전송하며 서로 통신해요.
+interact interactive|The interactive display lets visitors interact with a virtual guide.|관람객은 대화형 화면으로 가상 안내원과 상호작용할 수 있어요.

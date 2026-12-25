@@ -8,6 +8,8 @@ const editions=new WeakMap<Item,{index:number,versions:Item[]}>()
 // Backups can be inspected without a catalog. Only registered bundled
 // sentence IDs can carry an edition without a word or phrase sense.
 const bundledTranslations=new Map<string,string[]>(introBuild?[]:[
+ ['base-the-proposal-sparked-widespread-public-scrutiny',['그 제안은 광범위한 대중의 검증을 촉발했어요.']],
+ ['base-that-makes-sense',['그 말이 일리가 있어요.']],
  ['base-i-was-worried-that-i-wouldn-t-know-anyone-at-the-event-but-a-woman-i-met-at-the-door-introduced-me-to-her-friends',
   ['행사에 아는 사람이 없을까 봐 걱정했는데 입구에서 만난 분이 친구들을 소개해 줬어요.']]
 ])

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.12.25.17",
+  "version": "2026.12.26.305",
   "source": "Dayling",
   "usage": "이 앱의 공용 연습 자료",
   "review": "원본 선정 및 자동 형식 검사",
@@ -23,16 +23,16 @@
   },
   "missingPhonetics": 0,
   "examples": {
-    "spellings": 6077,
-    "pairs": 6895,
+    "spellings": 8466,
+    "pairs": 8886,
     "missingByGrade": [
       0,
       0,
       0,
       0,
-      1213,
-      844,
-      332
+      0,
+      0,
+      0
     ]
   }
 }

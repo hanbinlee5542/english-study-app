@@ -286,3 +286,181 @@ for(const revised of [false,true])test('M05, D05 — mobile flow resumes the '+(
  expect(attempt.answer).toBe(entry.en)
  expect(attempt.edition).toBe(q.edition)
 })
+test('V01, V06 — mobile flow keeps a first answer when a speech retry fails and releases playback before recording',async({page})=>{
+ const id=await seed(page,'repeat')
+ await page.evaluate(()=>{
+  const audioSession={type:'auto'}
+  Object.defineProperty(navigator,'audioSession',{value:audioSession,configurable:true})
+  type Fake={
+   onresult?:(e:{results:{transcript:string}[][]})=>void
+   onerror?:(e:{error:string})=>void
+   onend?:()=>void
+   start():void
+   stop():void
+  }
+  let calls=0
+  const w=window as unknown as {SpeechRecognition:{prototype:Fake}}
+  w.SpeechRecognition.prototype.stop=()=>{}
+  w.SpeechRecognition.prototype.start=function(){
+   document.body.dataset.micSession=audioSession.type
+   if(++calls===1){
+    this.onresult?.({results:[[{transcript:'I like coffee.'}]]})
+    this.onend?.()
+   }else if(calls===2)this.onerror?.({error:'no-speech'})
+   else if(calls===4)this.onresult?.({results:[[{transcript:'I like tea.'}]]})
+  }
+  Object.defineProperty(window.speechSynthesis,'speak',{value:(u:SpeechSynthesisUtterance)=>{
+   document.body.dataset.ttsSession=audioSession.type
+   u.onstart?.({} as SpeechSynthesisEvent)
+  }})
+ })
+ const mic=button(page,'말하기 시작')
+ const stop=button(page,'말하기 중지')
+ const check=button(page,'확인')
+ const output=page.locator('.speech')
+ await page.locator('.prompt').getByRole('button',{name:'발음 듣기'}).click()
+ await expect(page.locator('body')).toHaveAttribute('data-tts-session','playback')
+ await mic.click()
+ await button(page,'동의하고 말하기').click()
+ await expect(page.locator('body')).toHaveAttribute('data-mic-session','auto')
+ await expect(output).toContainText(sentence.en)
+ await mic.click()
+ await expect(output).toContainText('말소리를 듣지 못했어요')
+ await expect(output).toContainText(sentence.en)
+ await expect(check).toBeEnabled()
+ await mic.click()
+ await expect(stop).toBeVisible()
+ await expect(check).toBeDisabled()
+ await stop.blur()
+ await page.keyboard.press('Enter')
+ await expect(check).toBeDisabled()
+ await stop.click()
+ await expect(output).toContainText('이전 답을 유지했어요.')
+ await expect(check).toBeEnabled()
+ await expect.poll(async()=>(await guest(page)).sessions[id].draft).toBe(sentence.en)
+ await mic.click()
+ await expect(output).toContainText('I like tea.')
+ await expect(check).toBeEnabled()
+ await expect.poll(async()=>(await guest(page)).sessions[id].draft).toBe('I like tea.')
+ expect(Object.keys((await guest(page)).attempts)).toHaveLength(0)
+})
+test('V06 P10 — mobile flow survives an aborted start, keeps the transcript editable and ignores late callbacks',async({page})=>{
+ const id=await seed(page,'speak')
+ await page.evaluate(()=>{
+  type Fake={
+   onstart?:(()=>void)|null
+   onresult?:(e:{results:{transcript:string}[][]})=>void
+   onerror?:(e:{error:string})=>void
+   start():void
+  }
+  const w=window as unknown as {SpeechRecognition:{prototype:Fake},late?:()=>void}
+  let n=0
+  w.SpeechRecognition.prototype.onstart=null
+  w.SpeechRecognition.prototype.start=function(){
+   const current=++n
+   document.body.dataset.starts=String(n)
+   if(current!==2){
+    const previous=this.onresult
+    w.late=()=>previous?.({results:[[{transcript:'Late recognition.'}]]})
+    this.onerror?.({error:'aborted'})
+   }else{
+    this.onstart?.()
+    this.onresult?.({results:[[{transcript:'I like tea.'}]]})
+    this.onerror?.({error:'aborted'})
+   }
+  }
+ })
+ const start=button(page,'말하기 시작')
+ await start.click()
+ await button(page,'동의하고 말하기').click()
+ const output=page.locator('.speech')
+ await expect(output).toContainText('인식이 중단됐어요')
+ await expect(output).not.toContainText('접근이 꺼져')
+ await expect(button(page,'확인')).toBeDisabled()
+ await expect(page.locator('.exercise')).not.toContainText(sentence.en)
+ await start.click()
+ await expect(output).toContainText('I like tea.')
+ await start.click()
+ await expect(output).toContainText('이전 답을 유지했어요')
+ await button(page,'입력 문제로 바꾸기').click()
+ await page.evaluate(()=>{(window as unknown as {late:()=>void}).late()})
+ const box=page.getByRole('textbox',{name:'내 답'})
+ await expect(box).toHaveValue('I like tea.')
+ await expect(page.locator('body')).toHaveAttribute('data-starts','3')
+ await expect.poll(async()=>(await guest(page)).sessions[id].draft).toBe('I like tea.')
+ expect(Object.keys((await guest(page)).attempts)).toHaveLength(0)
+ await box.fill(sentence.en)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect.poll(async()=>Object.values((await guest(page)).attempts)).toMatchObject([{type:'write',result:'correct',answer:sentence.en}])
+})
+test('V06 P10 — mobile flow on Apple can start after a spoken cue, cancel it and keep a failed retry out of scores',async({page})=>{
+ const id=await seed(page,'speak')
+ await page.evaluate(()=>{
+  Object.defineProperty(navigator,'userAgent',{value:'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 Version/27.2 Mobile/15E148 Safari/604.1',configurable:true})
+  const audioSession={type:'auto'}
+  Object.defineProperty(navigator,'audioSession',{value:audioSession,configurable:true})
+  const w=window as unknown as {
+   SpeechRecognition:{prototype:{
+    onstart?:(()=>void)|null
+    onresult?:(e:{results:{transcript:string}[][]})=>void
+    onerror?:(e:{error:string})=>void
+    onend?:()=>void
+    start():void
+   }}
+   releaseCue:()=>void
+  }
+  let tries=0
+  window.speechSynthesis.speak=(u)=>{
+   document.body.dataset.prompt=u.text
+   u.onstart?.({} as SpeechSynthesisEvent)
+   w.releaseCue=()=>u.onend?.({} as SpeechSynthesisEvent)
+  }
+  w.SpeechRecognition.prototype.onstart=null
+  w.SpeechRecognition.prototype.start=function(){
+   document.body.dataset.starts=String(++tries)
+   document.body.dataset.capture=audioSession.type
+   if(tries===1){this.onerror?.({error:'aborted'});return}
+   this.onstart?.()
+   this.onresult?.({results:[[{transcript:'I like coffee.'}]]})
+   this.onend?.()
+  }
+ })
+ const mic=button(page,'말하기 시작')
+ const stop=button(page,'말하기 중지')
+ const retry=button(page,'‘Ready’ 안내 후 다시 말하기')
+ const release=()=>page.evaluate(()=>(window as unknown as {releaseCue:()=>void}).releaseCue())
+ const body=page.locator('body')
+ await mic.click()
+ await expect(retry).toHaveCount(0)
+ await button(page,'동의하고 말하기').click()
+ await expect(page.locator('.speech')).toContainText('인식이 중단')
+ await retry.click()
+ await expect(body).toHaveAttribute('data-prompt','Ready.')
+ await expect(body).toHaveAttribute('data-starts','1')
+ await expect(button(page,'확인')).toBeDisabled()
+ await expect(page.locator('.exercise')).not.toContainText(sentence.en)
+ await stop.click()
+ await release()
+ await expect(body).toHaveAttribute('data-starts','1')
+ await retry.click()
+ await expect(stop).toBeVisible()
+ await release()
+ await expect(body).toHaveAttribute('data-starts','2')
+ await expect(body).toHaveAttribute('data-capture','auto')
+ await expect(button(page,'확인')).toBeEnabled()
+ await expect.poll(async()=>(await guest(page)).sessions[id].draft).toBe(sentence.en)
+ await retry.click()
+ await page.evaluate(()=>window.dispatchEvent(new Event('pagehide')))
+ await release()
+ await expect(body).toHaveAttribute('data-starts','2')
+ await expect(page.locator('.speech')).toContainText('이전 답을 유지했어요.')
+ await retry.click()
+ await button(page,'입력 문제로 바꾸기').click()
+ await release()
+ await expect(body).toHaveAttribute('data-starts','2')
+ await expect(page.getByLabel('내 답')).toHaveValue(sentence.en)
+ expect(Object.keys((await guest(page)).attempts)).toHaveLength(0)
+ await button(page,'확인').click()
+ await expect.poll(async()=>Object.values((await guest(page)).attempts)).toMatchObject([{type:'write',answer:sentence.en,result:'correct'}])
+})

@@ -88,7 +88,7 @@ base-residency|거주|AgQ7YPCbVqoX5oOo
 base-tolerance|관용|kUiq4vAiBxbTyePI
 base-publicly|공개적으로|RlB6E1oqwMqHKXcJ
 base-lease|임대차 계약|Co3VL584zRjW8vKH
-base-setup|준비|nHdv27X-1EQilYZ2
+base-setup|준비|2n4vKM2biciq4yq5
 base-blizzard|눈보라|b138sawK-k06IqBf
 base-scorching|찌는 듯이 더운|Jy_j22n1yGMMEIES
 base-mudslide|산사태|5ZvgUOiJUPeSoEDE

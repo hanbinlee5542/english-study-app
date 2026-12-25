@@ -134,7 +134,7 @@ base-version|버전|0|acklm8
 base-privacy|사생활|0|atkzpm
 base-output|생산량|0|11fkk6j
 base-icon|아이콘|0|ciwthk
-base-backup|지원|0|1ldcyw
+base-backup|지원|0|f8jeoi
 base-tap|수도꼭지|0|wribjn
 base-architecture|설계 구조|0|1ssio0u
 base-architecture|건축|0|1vyhezq
@@ -206,7 +206,7 @@ base-finding|연구 결과|0|i0ybe3
 base-figure|그림|0|1v0cr8m
 base-representative|대표|0|1aswngl
 base-bronze|동메달|0|15lxi0t
-base-engagement|약혼|0|14y2xao
+base-engagement|약혼|0|66j8j5
 base-stall|칸|0|16ws46f
 base-substitute|대체품|0|cs9o88
 base-knockoff|모조품|0|ck64wv

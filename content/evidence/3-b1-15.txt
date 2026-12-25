@@ -16,7 +16,7 @@ base-chop|잘게 썰다|17XW_-O66s29jN_0
 base-weigh|무게를 재다|vpcf-CwZw3YtoNXJ
 base-smooth|매끄러운|SYn1NP_G5gPczaFs
 base-suit|적합하다|ewDB8AHBkLaI446U
-base-credit|공로|tstndqx5A46EA1Bd
+base-credit|공로|0e3S6dnoX4LLR6mz
 base-purchase|구매|RsNFZbh4654ogKUH
 base-fee|수수료|4N46H-XiBYbsEKl7
 base-advertising|광고|xPOZDzItO2RNYA_k
@@ -24,7 +24,7 @@ base-stock|재고|PBv6y2wLHAgHxtYh
 base-review|검토하다|SXC36PU78KUxuujm
 base-clerk|점원|xGTT9V9H2V87GzqX
 base-promote|승진시키다|BznAJIrhcox-Gm9-
-base-original|원래의|a5p5aulc40WI5yhg
+base-original|원래의|Y9oedXYA2HXCuOHi
 base-port|연결 단자|uSx0qXTrlKkvSpVn
 base-bank|강둑|6i7NiBJr74NSDmC4
 base-search|검색|xpIGYGrKhrDF6jHU
@@ -46,7 +46,7 @@ base-inspiration|영감|KQjTTSNbo3EXvVz4
 base-stretch|늘리다|X_PONIK1P2UR7eCa
 base-advanced|첨단의|RUIp18O1Rz0wmKQ2
 base-task|과업|1_7Vva6YGav9zf_d
-base-admission|입장|8OfCZwgMFVMziFr3
+base-admission|입장|FZqkuDbVxquPF63s
 base-attendance|출석|LrJ--8iVA8in6ryn
 base-rank|순위|RsVMnv11G9bl3eUS
 base-object|목적어|x2bn5qVsWlXXPnD6
@@ -85,7 +85,7 @@ base-cover|다루다|o0ZYdYRgCYkBtqe3
 base-lung|폐|iNcNoFKHyBnAd_8-
 base-liver|간|5vrPcDkGWPxvIZ7I
 base-joint|관절|Bf9QMLmz-gqpYF5d
-base-breathing|호흡|nNTW16K2FbkQQq-X
+base-breathing|호흡|AUDU7lkgTBhN7EfM
 base-symptom|증상|bd1yHXsT-SBrVwbv
 base-sunscreen|자외선 차단제|5BSFvArJa2qiAkZT
 base-painful|아픈|_Cmdb0PO5T5f_XoJ
@@ -181,7 +181,7 @@ base-flattering|잘 어울리는|hR4hScYCsb7KTs6b
 base-economical|경제적인|_Ou3HzMWQRNYxwgh
 base-megabyte|메가바이트|T-tJZWup376uQAgk
 base-roaming|로밍|WA-S9ifyHBpeLS0R
-base-directory|목록|x4RwFtLoaDz3NQal
+base-directory|목록|h_NVy2eoxhhfR8BS
 base-row|노를 젓다|eTY9eANWK4Be-NBq
 base-statistic|통계 수치|vi1f8fUSrAkP4oXm
 base-percentage|백분율|abcK5KQZ8z-14mNi
@@ -200,7 +200,7 @@ base-gently|부드럽게|9XEJIgIjShePmrS5
 base-acceptable|받아들일 수 있는|IX_Z928aauJ5j_aW
 base-stressful|스트레스가 많은|bo_YOqg-4aaYvfEI
 base-crossing|횡단|f6ntUOt1t-RzU3Og
-base-setup|설치|Mv3pH2jh8Mo6xe0f
+base-setup|설치|-Be4cy-Mm3nHKwvV
 base-memo|메모|b9j9REA5QcAPiapz
 base-manufacture|제조하다|5KPwnfUi_3bYVerr
 base-organized|정리를 잘하는|BlJ-Py9hO9YTkBfY

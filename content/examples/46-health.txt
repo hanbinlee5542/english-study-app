@@ -1,7 +1,7 @@
-forehead eyebrow|He has a small star on his forehead just above his left eyebrow.|그는 이마의 왼쪽 눈썹 바로 위에 작은 별 무늬가 있어요.
+forehead eyebrow|He has a small star on his forehead just above his left eyebrow.|그의 이마에는 왼쪽 눈썹 바로 위에 작은 별 모양이 있어요.
 eyelid blink|I felt my left eyelid twitch every time I tried to blink.|눈을 깜박이려고 할 때마다 왼쪽 눈꺼풀이 파르르 떨리는 게 느껴졌어요.
 eyelash|There's an eyelash on your cheek.|뺨에 속눈썹이 하나 붙어 있어요.
-mustache|I almost didn't recognize you without your mustache.|콧수염을 깎으니 거의 못 알아볼 뻔했어요.
+mustache|I almost didn't recognize you without your mustache.|콧수염이 없으니 하마터면 못 알아볼 뻔했어요.
 heel rub|These shoes rub against my heel.|이 신발을 신으면 뒤꿈치가 쓸려요.
 shin bruise|How did you get that bruise on your shin?|정강이에 어쩌다 그렇게 멍이 들었어요?
 hip thigh|The pocket runs from my hip to the middle of my thigh.|주머니가 엉덩이에서 허벅지 중간까지 내려와요.
@@ -43,7 +43,7 @@ stress lessen|Planning our meals ahead of time helps lessen the stress of a busy
 fat|How much fat is in a serving of this yogurt?|이 요구르트 1회 제공량에는 지방이 얼마나 들어 있나요?
 recovery surgery|How's your recovery going after the surgery?|수술 후 회복은 잘되고 있어요?|명사 recovery는 ‘회복’, 동사 recover는 ‘회복하다’라는 뜻이에요.
 treatment|She travels to the city twice a month for treatment.|그분은 치료를 받으러 한 달에 두 번 도시로 가요.
-surgeon|The surgeon drew a diagram for us.|외과 의사 선생님이 우리에게 그림을 그려 설명해 주셨어요.
+surgeon|The surgeon drew a diagram for us.|외과 의사가 우리를 위해 도해를 그려 줬어요.
 specialist|Do I need a referral to see a specialist?|전문의 진료를 받으려면 의뢰서가 필요한가요?
 prescription|Can I pick up my prescription after work?|퇴근하고 처방약을 찾으러 와도 될까요?|처방전 자체와 그 처방에 따라 조제한 약을 모두 가리킬 수 있어요.|fill a prescription · 처방에 따라 약을 조제하다
 drug|I can't remember the name of the drug.|그 약 이름이 기억나지 않아요.

@@ -1,0 +1,120 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-rod|막대|0|1a21553
+base-fixture|고정 설비|0|15hlmd7
+base-disposal|처리|0|th3n85
+base-clog|막히다|0|18p089u
+base-unclog|막힌 것을 뚫다|0|ch1z6t
+base-rusty|녹슨|0|17nt0f8
+base-screw|나사|0|1pv43yc
+base-pliers|펜치|0|1r36fj9
+base-fuse|퓨즈|0|133pw6g
+base-tile|타일|0|1dviobb
+base-cement|시멘트|0|1jp3ye9
+base-horizontal|수평의|0|1y51vwa
+base-diagonal|대각선의|0|6l03fd
+base-cubic|세제곱의|0|4ddyyf
+base-radius|반지름|0|1xmxtxe
+base-circumference|원주|0|1d94wox
+base-thickness|두께|0|653p00
+base-cylinder|원기둥|0|g1c9ma
+base-spiral|나선|0|12ff2rr
+base-slant|기울기|0|18y6rsf
+base-load|불러오다|0|1qwlu71
+base-lightweight|가벼운|0|1vt9wbp
+base-rigid|단단한|0|4s14dz
+base-coarse|거친|0|11z1411
+base-titanium|티타늄|0|axoxsk
+base-mesh|망|0|1ysvrbw
+base-base|베이스|0|1n2xhqv
+base-forties|40년대|0|l6qk7f
+base-fifties|50도대|0|oodpva
+base-seventies|70년대|0|yaabca
+base-gear|장비|0|1uln8en
+base-despite|~에도 불구하고|0|13bgslc
+base-fairly|공정하게|0|glfkv1
+base-shawl|숄|0|1t5xuy0
+base-tank|전차|0|mjc05b
+base-streak|쏜살같이 지나가다|0|1n35fdj
+base-streak|줄무늬|0|1h2mei1
+base-hardcover|양장본|0|tagg0e
+base-carpentry|목공|0|j30607
+base-buzz|윙윙거리다|0|pxf4gc
+base-found|설립하다|0|1fj2v15
+base-cob|옥수수 속대|0|1bl1fkz
+base-facial|얼굴의|0|x3m2hl
+base-alongside|~의 옆에|0|18zxtzh
+base-soloist|독주자|0|45mnix
+base-violinist|바이올린 연주자|0|1b1ojae
+base-tambourine|탬버린|0|pnc8g
+base-clarinet|클라리넷|0|1vkvarr
+base-rhythmic|리듬감 있는|0|u53lqp
+base-booth|칸막이 좌석|0|1icqe15
+base-encore|앙코르|0|1iuz4h4
+base-acrobat|곡예사|0|wzxpeb
+base-premiere|초연|0|kg568r
+base-animated|활기찬|0|1oaedxe
+base-suspense|긴장감|0|1j07tv6
+base-rating|평점|0|extxbh
+base-literary|문학의|0|1qqdik7
+base-skydiving|스카이다이빙|0|1cw6lma
+base-triathlon|철인 3종 경기|0|1xi5l49
+base-curling|컬링|0|cn3tut
+base-athletics|운동 경기|0|141vs84
+base-bowler|볼링 선수|0|mqmt4x
+base-hitter|타자|0|1nznsk8
+base-hurdle|장애물|0|ugbgqp
+base-contestant|참가자|0|133gzzy
+base-qualifier|예선전|0|1th4tam
+base-bleachers|야외 관람석|0|wayind
+base-barbell|역기|0|z8bx0j
+base-lunge|런지|0|u4lg0h
+base-agility|민첩성|0|j0aipy
+base-concussion|뇌진탕|0|1e3sl7g
+base-shuffle|발을 끌며 걷다|0|1ce0m9b
+base-freshman|신입생|0|tfpk1c
+base-preschooler|미취학 아동|0|1yqm2ll
+base-staple|스테이플러 심|0|10uuify
+base-tutorial|단계별 설명|0|1c7eiab
+base-placement|배정|0|12z1pn0
+base-remainder|나머지|0|cvwcsx
+base-arithmetic|산수|0|1ydc6f4
+base-pentagon|오각형|0|1eqnmvg
+base-billion|십억|0|1ngglfm
+base-clockwise|시계 방향으로|0|1x9hdcc
+base-semicolon|세미콜론|0|1raf4ob
+base-hyphen|하이픈|0|9nexle
+base-comparative|비교급|0|1ugqtu3
+base-infinitive|부정사|0|14ruxio
+base-nonfiction|논픽션|0|ntfwye
+base-exclamation|감탄|0|1u2ir49
+base-possessive|소유를 나타내는|0|mlo9z7
+base-fortieth|마흔 번째|0|uevckn
+base-sixtieth|예순 번째|0|lxp1vs
+base-nonalcoholic|무알코올의|0|1fwugyz
+base-nectarine|천도복숭아|0|86fy23
+base-cantaloupe|캔털루프 멜론|0|1qv8c74
+base-pulp|과육|0|2twd40
+base-catfish|메기|0|7w3or1
+base-flounder|가자미|0|1kxbhyg
+base-soggy|눅눅한|0|zulpz2
+base-buttery|버터 맛이 나는|0|1nsfk21
+base-flatbread|납작한 빵|0|60vh1d
+base-cornbread|옥수수빵|0|kw7rkc
+base-carve|고기를 썰다|0|y5e0xn
+base-calcium|칼슘|0|d7a6b5
+base-cholesterol|콜레스테롤|0|1unb2by
+base-cockpit|조종석|0|1r323em
+base-copilot|부조종사|0|1ey0in8
+base-jetliner|제트 여객기|0|1phcwls
+base-prohibited|금지된|0|1ei6x1k
+base-beachfront|해변 바로 앞의|0|l4hku0
+base-southbound|남쪽으로 가는|0|pxutq
+base-bypass|우회 도로|0|1dt3fgq
+base-travelogue|여행기|0|1x5kmug
+base-accelerator|가속 페달|0|1rje3i1
+base-wiper|와이퍼|0|1j6k6i6
+base-hitchhike|히치하이크하다|0|1av7gzw
+base-vessel|선박|0|1l1twor
+base-lag|지연|0|1u3oovk
+base-reenter|다시 들어가다|0|1r0e31a

@@ -1,4 +1,4 @@
-base-syllable|음절|CaRK3sLR0PlgKHxW
+base-syllable|음절|L7A0bP5FOVU1aL79
 base-magnet|자석|hEKKxp1_Sf8jQSP7
 base-greek|그리스어|poaTgJY5owWvf7Pj
 base-greek|그리스의|HqeNCX9iVGA15Du5
@@ -14,7 +14,7 @@ base-popcorn|팝콘|0rs-1HAkK5OYyotm
 base-alcohol|술|D26Z3qlZfGh8fNjp
 base-flip|뒤집다|cP3PEET-F1vVx9gC
 base-gum|껌|hgYVowDKULUXXn0X
-base-bow|인사|ZBAK8RXBnPxoMvmE
+base-bow|인사|o6TnEQTjNpWskFao
 base-bow|절하다|JKt0AY2uhlugIrVB
 base-whistle|호루라기|B98S2h_-Amg2e4IB
 base-whistle|휘파람을 불다|gzxDFRyO4fhycHpV

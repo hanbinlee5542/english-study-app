@@ -15,7 +15,6 @@ test('mobile flow — tap through a custom lesson, resume the order offline and 
  await page.evaluate(()=>navigator.serviceWorker.ready)
  await snapshot(page,'home')
  await page.getByRole('link',{name:'학습',exact:true}).tap()
- await button(page,'검토 중 포함').tap()
  await page.getByLabel('어휘 수준').selectOption('1')
  await page.getByRole('button',{name:/Lv\. 3/}).tap()
  const section=page.locator('section').filter({has:page.getByRole('heading',{name:'문제 유형'})})

@@ -7,7 +7,7 @@ hilltop|We had lunch on the hilltop.|우리는 언덕 꼭대기에서 점심을 
 dive:dove|She dove into the pool.|그녀는 수영장으로 뛰어들었어요.|미국에서는 과거형으로 dove와 dived를 둘 다 써요. 과거분사는 dived예요.|dive into a book 책에 푹 빠지다
 seashore|We collected shells along the seashore.|우리는 바닷가를 따라 걸으며 조개껍데기를 모았어요.
 shoreline|The trail follows the shoreline of the lake.|산책로가 호숫가를 따라 이어져요.|바다뿐 아니라 호수와 육지가 맞닿는 경계에도 쓸 수 있어요.
-seawater splash:splashed|A wave splashed seawater onto my shoes.|파도가 내 신발에 바닷물을 튀겼어요.|splash 뒤에는 튀긴 액체를, onto 뒤에는 그 액체가 닿은 곳을 말해요.
+seawater splash:splashed|A wave splashed seawater onto my shoes.|파도가 쳐서 제 신발에 바닷물이 튀었어요.|splash 뒤에는 튀긴 액체를, onto 뒤에는 그 액체가 닿은 곳을 말해요.
 creek|A narrow bridge crosses the creek.|좁은 다리가 개울 위로 놓여 있어요.|미국에서 작은 하천을 가리킬 때 흔히 써요.
 brook|We could hear a brook behind the cottage.|오두막 뒤에서 시냇물 소리가 들렸어요.
 riverbank|Two boys were fishing on the riverbank.|남자아이 두 명이 강둑에서 낚시하고 있었어요.

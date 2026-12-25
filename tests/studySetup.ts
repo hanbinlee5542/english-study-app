@@ -43,6 +43,8 @@ export async function seed(page:Page,type:Task,item=getItem(type),lead?:Task|{it
   }})
  })
  await restoreGuest(page,profile,s.id)
+ // Loading the local word and lesson packs precedes the exercise itself.
+ await page.locator('.badges').waitFor({state:'visible',timeout:20000})
  await expect(page.locator('.badges')).toContainText(taskLabel(first?.type??type))
  return s.id
 }

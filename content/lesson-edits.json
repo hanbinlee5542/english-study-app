@@ -372,5 +372,35 @@
       "id": "housing-roommate",
       "ko": "저는 같이 사는 사람과 매달 공과금을 나눠 내요."
     }
+  ],
+  [
+    {
+      "id": "well-anxiety",
+      "tip": "talk about 뒤에 대화 주제를 붙여요. discuss 뒤에는 about 없이 주제를 바로 적어요."
+    },
+    {
+      "id": "well-habit",
+      "tip": "try to 뒤에는 하려고 노력하는 행동을 동사원형으로 써요. work on 뒤에는 improving처럼 동명사를 써요."
+    },
+    {
+      "id": "well-track",
+      "ko": "달리기를 마칠 때마다 맥박을 기록해요."
+    },
+    {
+      "id": "well-week",
+      "ko": "저는 날마다 기운이 달라요."
+    },
+    {
+      "id": "well-feeling",
+      "tip": "be surprised by 뒤에 놀란 이유를 써요. intensity of the workout은 운동 강도를 말해요."
+    },
+    {
+      "id": "well-chat",
+      "tip": "물어본 내용을 전할 때는 how much time 뒤에 I spent 순서로 써요. spend time 뒤에는 sitting처럼 동명사를 붙여요."
+    },
+    {
+      "id": "housing-notice",
+      "ko": "집을 점검하러 오실 분이 있으면 적어도 하루 전에 저희에게 알려 주실 수 있을까요?"
+    }
   ]
 ]

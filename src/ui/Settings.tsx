@@ -7,6 +7,8 @@ import {useOffline,refreshOffline,useStandalone} from '../storage/offline'
 import {reminderPermission} from '../storage/reminders'
 import {mergeBackup} from '../storage/merge'
 import {preferredVoice,say,silence,voices} from '../voice'
+import {appleMobile,hasMedia,mediaVoice,usesMedia} from '../media/clips'
+import {sampleLine} from '../media/lines'
 import {Dialog,LinkRow,Toggle} from './primitives'
 import {DeviceDetails} from '../beta/Details'
 import {betaBuild} from '../beta/edition'
@@ -73,13 +75,14 @@ function Sound(){
  const [preview,setPreview]=useState(false)
  const supported=!!(window.speechSynthesis&&window.SpeechSynthesisUtterance)
  const selected=preferredVoice(list,prefs.voice,online)
- const option=list.some(v=>v.voiceURI===prefs.voice)?prefs.voice:''
+ const media=hasMedia(),useClips=usesMedia(prefs.voice)
+ const option=useClips?mediaVoice:list.some(v=>v.voiceURI===prefs.voice)?prefs.voice:''
  const voiceLabel=(v:SpeechSynthesisVoice)=>v.name+(v.localService?' · 기기 내장':' · 온라인')
  function sample(){
    setError('')
    if(preview){silence();return}
    setPreview(true)
-   void say('Take your time.',prefs,{once:true}).catch(()=>setError('미국식 영어 음성을 사용할 수 없어요. 기기의 음성 설정을 확인해 주세요.')).finally(()=>setPreview(false))
+   void say(sampleLine,prefs,{once:true}).catch(()=>setError('음성을 재생할 수 없어요. 연결 상태와 기기 음성을 확인해 주세요.')).finally(()=>setPreview(false))
  }
  const [error,setError]=useState('')
  useEffect(()=>{
@@ -89,21 +92,26 @@ function Sound(){
  },[])
  return <section className="paper pad stack">
    <h2 tabIndex={-1} id="setting-sound"><Headphones/>음성</h2>
-   {list.length>1?<label>미국식 영어 음성<select value={option} onChange={e=>{
+   {list.length>1||media?<label>미국식 영어 음성<select value={option} onChange={e=>{
      silence()
      setError('')
      changePrefs({voice:e.target.value})
-   }}><option value="">기기 추천 음성</option>
+   }}>
+    {media&&<option value={mediaVoice}>Dayling 미디어 음성</option>}
+    {!usesMedia('')&&<option value="">기기 추천 음성</option>}
     {list.map(v=><option value={v.voiceURI} key={v.voiceURI} disabled={!online&&!v.localService}>{voiceLabel(v)}</option>)}
    </select></label>:<div className="stack tight"><strong>미국식 영어 음성</strong>
     {list.length===1?<p>{voiceLabel(list[0])}</p>:<small>{!supported?'이 브라우저는 음성 재생을 지원하지 않아요.':'목록을 불러오지 못하면 기기의 기본 설정으로 재생을 시도해요.'}</small>}
    </div>}
-   {list.length>0&&!selected?<small role="status">오프라인에서 사용할 수 있는 미국식 영어 음성이 없어요.</small>:
+   {useClips&&prefs.voice&&prefs.voice!==mediaVoice&&<small role="status">저장한 목소리를 사용할 수 없어 이 기기에서는 미디어 음성으로 재생해요.</small>}
+   {useClips?<small>기본 학습 자료는 AI로 합성한 음성을 미디어 볼륨으로 재생해요. 개인 단어나 연결이 어려울 때는 기기 음성을 사용해요.</small>:
+    list.length>0&&!selected?<small role="status">오프라인에서 사용할 수 있는 미국식 영어 음성이 없어요.</small>:
      selected&&prefs.voice&&selected.voiceURI!==prefs.voice?<small role="status">저장된 음성을 사용할 수 없어 {selected.name} 음성으로 재생해요.</small>:null}
+   {media&&appleMobile()&&!useClips&&<small>기기 음성은 무음 모드에서 들리지 않을 수 있어요. 미디어 볼륨을 쓰려면 Dayling 미디어 음성을 선택해 주세요.</small>}
    {selected&&!selected.localService&&<small>온라인 음성은 재생할 텍스트를 기기의 음성 서비스로 전송할 수 있어요.</small>}
    <label>재생 속도 · {prefs.audioRate.toFixed(1)}배<input type="range" value={prefs.audioRate} onChange={e=>changePrefs({audioRate:+e.target.value})} min=".5" max="1.5" step=".1"/></label>
    <div className="spread wrap"><span>반복 재생</span><div className="chips">{[1,2,3,4,5].map(n=><button key={n} aria-pressed={prefs.repeats===n} onClick={()=>changePrefs({repeats:n})}>{n}회</button>)}</div></div>
-   <button className="secondary" disabled={!supported||list.length>0&&!selected} onClick={sample}><Volume2 size={18}/>{preview?'미리 듣기 중지':'미리 듣기'}</button>
+   <button className="secondary" disabled={!useClips&&(!supported||list.length>0&&!selected)} onClick={sample}><Volume2 size={18}/>{preview?'미리 듣기 중지':'미리 듣기'}</button>
    {error&&<p role="alert" className="danger">{error}</p>}
    <hr/>
    <Toggle label="문제 자동 재생" note="영어가 보이는 문제에서 발음을 들려줘요." checked={prefs.playQuestion} onChange={playQuestion=>changePrefs({playQuestion})}/>

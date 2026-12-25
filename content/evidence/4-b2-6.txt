@@ -1,0 +1,89 @@
+base-on-short-notice|갑작스러운 통보로|j1Ts2SVONk01-lsJ
+base-that-makes-sense||qHauBjwuvdt7hnCT
+base-i-find-it-compelling||LBE_m85ox2hWFPpu
+base-i-completely-forgot-about-our-appointment||p3HQHR065DAikUgn
+base-i-declined-because-the-terms-were-unacceptable||2l7jP37z2jLx2YYv
+base-could-you-let-me-know-whether-you-re-available-for-a-quick-call-before-i-send-the-final-report||MZX6o-yafDbcW2RL
+base-if-i-d-known-that-the-meeting-would-be-moved-to-friday-i-would-have-arranged-my-schedule-so-i-could-attend-in-person||BWWVW1dgyy8Ll3bT
+base-the-little-restaurant-that-my-neighbor-recommended-was-so-popular-that-we-had-to-wait-nearly-an-hour-even-though-we-arrived-before-noon||GqjhGxUTga1RU1UV
+base-what-surprised-me-most-about-changing-my-morning-routine-was-how-much-easier-it-became-to-concentrate-on-my-work-throughout-the-day||OO0FbO844Ya2cDCz
+phrase:account-for|설명하다|9o0FGZ7Q_oDaCGxU
+phrase:account-for|차지하다|s5O-Gdr8fbMvS7pd
+phrase:take-office|취임하다|NlLXmUAf64aO3kqX
+phrase:come-across|인상을 주다|bUcmczSZlwRCmUHt
+phrase:fall-short-of|~에 미치지 못하다|s4SJ8QKH14RropiO
+phrase:turn-a-profit|이익을 내다|Gd0TN_qEBICVaHYS
+phrase:comply-with|~을 준수하다|jhc5DYhLo6zmP_uK
+phrase:break-down|결렬되다|yQuUx2_WLHSBBJdp
+phrase:take-off|급성장하다|7jilSXu3d3Dtr57j
+phrase:break-out-of|~을 깨고 나오다|y3HrdEbe9Ec7o9of
+phrase:have-little-choice-but-to|~할 수밖에 없다|QtFonuX76FzjwkzX
+phrase:move-into|~에 진출하다|xklpgw8MysCenotl
+phrase:hand-down|선고하다|NbMYEzhxMRpm1oBc
+phrase:on-the-brink-of|~하기 직전인|27D2KmJrPqJ5vObm
+phrase:rest-on|~에 근거하다|sBdbBXc6SS0ngVej
+phrase:go-so-far-as-to|심지어 ~하기까지 하다|Bue1qDP3U4DX0eK-
+phrase:on-the-basis-of|~을 근거로|SB3u5O-4JA0BsvsN
+lesson:well-fatigue||ZFcIjQ50R2xnkkN9
+lesson:well-stamina||1cL7CPfJPEvS44Rg
+lesson:well-pulse||CJaly8iYe5EFvkZb
+lesson:well-ward||n0LVgFDxSCj4JttS
+lesson:well-posture||2LNoK5xObe7O79U5
+lesson:well-pharmacy||CvMDbdFbtiupOzS2
+lesson:well-discomfort||Y1XSThXpWNAXT8LU
+lesson:well-anxiety||2dStg4mHos9iF9wj
+lesson:well-rest||Zdw3LuiQrkbMGPHl
+lesson:well-rehab||tK1IE3oWoYWEm_Ga
+lesson:well-habit||djeZ0361ZPbFhSD2
+lesson:well-strain||8H6K_7F01vh9u1MH
+lesson:well-record||jypt8_LhGusjCBWK
+lesson:well-class||Tra32XlL5HaGpriR
+lesson:well-endurance||F0-hz_m1YcK7gpNP
+lesson:well-track||yOVouPVLhvF3ai4K
+lesson:well-week||_FNk6E5uaL7TEm1L
+lesson:well-notes||4ZADDv69Jz927L2R
+lesson:well-hour||zhQ4r0vE6Ab8AMPR
+lesson:well-feeling||E-O66ITaofLPL66d
+lesson:well-recall||oS0msmMQQD3O1O26
+lesson:well-energy||nwT2vtcxoEvr3uSD
+lesson:well-cancel||2vxBEkb4dtQ-yWFU
+lesson:well-chat||xEZTpG8wdNuIxKF7
+lesson:well-window||Dt6G4h7SKwX8G2cF
+lesson:kind-notice||VxXkEyhwSPumbCOX
+lesson:kind-schedule||UYs9V519u_D_zAVH
+lesson:kind-keep||iR4oh2WyBZGYLDXr
+lesson:kind-rude||zvTrqpiB_C6z5N3o
+lesson:kind-key||l36WRXsSZsGxSj5P
+lesson:kind-hesitate||DQMtS_pNqkPtKzBS
+lesson:kind-assume||OX7TV1UMz8Wjsj7a
+lesson:kind-warning||3gIAYCnozU96f-O7
+lesson:kind-late||sYNjOkol6m_KlGfd
+lesson:kind-step||FU6DMeVuXNM1QFkd
+lesson:housing-notice||z9CNDrpnGdj9siVF
+lesson:housing-renew||7grAV8S4J4mqvB0p
+lesson:housing-warn||33qTMO9PDgUZDQ2_
+lesson:housing-route||fWTuKu_D2YZKfnGF
+lesson:housing-ad||mBLYga8k6VMZG0To
+lesson:market-smell||t2EA_oHTVyKDYycm
+lesson:market-freezer||6DmHd79OEanr8fDk
+lesson:market-heavy||PcaZ4H8gYTpYr8kU
+lesson:market-pears||jgmlaCdnueXYjVVy
+lesson:kitchen-waste||0mJzQyeeGhhzBLnL
+lesson:kitchen-watched||0sNmz3nDeGY011R3
+lesson:kitchen-timing||D3r_1RBk8eyirbHv
+lesson:kitchen-burnt||k1Z2PyZlCmxfKIUo
+lesson:order-late||zso5OpjDg3Ks_QCL
+lesson:order-ask||ORNimVFHVFzflNfZ
+lesson:order-skip||fl1jmzci88U2KzdW
+lesson:order-double||EYyCjLUzvKDCTSwy
+lesson:cafe-charge||z88yAcF5kwgalsZZ
+lesson:cafe-syrup||AhzP72PDFu6O-H6z
+lesson:cafe-table||NXdwut4Ga0-KbG16
+lesson:cafe-name||u8uOjVywoNQI6wOg
+lesson:gate-clear||CfbBSkNkp3kmRmTl
+lesson:stay-change||GDO9cW8iZ9RA0Hul
+lesson:rail-connection||Umue6kjLqmRIB5Fp
+lesson:road-deduction||FiTDT00Si5xhjf54
+lesson:port-return||S8MI6wn6NeSURWM7
+lesson:route-confusing||6mifb7jJBdDMAe9X
+lesson:tour-best||LoIG3fb_yht_ik34

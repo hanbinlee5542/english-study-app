@@ -1,4 +1,6 @@
 import type {StudyMaterial} from './material'
+import {courseLines} from '../media/lines'
+import {registerClips} from '../media/clips'
 
 declare global {
  var daylingMaterial:StudyMaterial|undefined
@@ -11,3 +13,11 @@ function read(){
  return data
 }
 export const material=read()
+if(material.audio&&globalThis.daylingAccess?.audio){
+ // The reading index can consume material.notes during startup. Retain
+ // its original order until the first use of the optional media player.
+ const source={items:material.items,grammar:material.grammar,scenes:material.scenes,notes:material.notes}
+ const load=globalThis.daylingAccess.audio
+ const {count,uses}=material.audio
+ registerClips(()=>courseLines(source,uses),count,load,globalThis.daylingAccess.canListen)
+}

@@ -237,6 +237,18 @@ const contextPairs:[RegExp,string][]=[
  [/\bmoved in (across the street)(?=\.$)/gi,'길 건너편에'],
  [/\blooking at our phones(?=\.$)/gi,'휴대폰을 보는 것'],
  [/\bone last time(?=\.$)/gi,'마지막으로 한 번 더'],
+ [/\bwho (brought up)(?= .+ at the meeting\?$)/gi,'화제로 꺼내다'],
+ [/\bwhat it's like(?= to be (?:a|an) )/gi,'어떤 경험인지'],
+ [/\bover the years(?=\.$)/gi,'여러 해에 걸쳐'],
+ [/\bfrom my hometown(?=\.$)/gi,'내 고향 출신인'],
+ [/\bsocial worker\b/gi,'사회복지사'],
+ [/\bphysical therapist\b/gi,'물리치료사'],
+ [/\brescue diver\b/gi,'구조 잠수사'],
+ [/\bmanagement consultant\b/gi,'경영 컨설턴트'],
+ [/\bcity planning\b/gi,'도시 계획'],
+ [/\bair quality\b/gi,'대기질'],
+ [/\bwater quality\b/gi,'수질'],
+ [/\bstreet lighting\b/gi,'가로등 조명'],
  [/\bmove on to(?= the next step\b)/gi,'~로 넘어가다'],
  [/\bmeeting minutes\b/gi,'회의록'],
  [/\bprice quote\b/gi,'견적서'],
@@ -364,6 +376,8 @@ function repeatedPart(source:Item,en:string):Repeated|undefined{
 // one of its registered answers. They never change a free example.
 function openingSense(pattern:string|undefined,word:string,index:number,reviewed:boolean){
  if(!reviewed)return
+ if(pattern==='debate-recommend'&&word==='article')return {lemma:'article',gloss:'기사'}
+ if((pattern==='debate-subject'||pattern==='debate-suggest')&&word==='about')return {lemma:'about',gloss:'관하여'}
  if((pattern==='office-by'||pattern==='task-mind')&&index===0&&word==='could')return {lemma:'could',gloss:'해 주시겠어요'}
  if(index!==2)return
  if((pattern==='order-instead'&&word==='get')||(pattern==='menu-to-go'&&word==='have'))
@@ -424,6 +438,20 @@ const usageByFrame=new Map<string,Map<string,string>>([
  ['partner-place',new Map([['where','앞의 장소를 설명하는 말'],['week','몇 주']])],
  ['craft-supply',new Map([['would','~할까요']])],
  ['craft-class',new Map([['who','앞의 사람을 설명하는 말'],['idea','아이디어'],['me','저에게'],['for','~에 관한']])],
+ ['debate-recommend',new Map([['on','~에 관한']])],
+ ['debate-missing',new Map([['in','~에'],['mention','언급하다']])],
+ ['debate-enough',new Map([['on','~에'],['into','~에 관한'],['much','많이']])],
+ ['debate-views',new Map([['on','~에 대한'],['move','이사하다']])],
+ ['debate-agree',new Map([['to','~의 말에']])],
+ ['debate-reason',new Map([['join','가입하다']])],
+ ['debate-location',new Map([['hold','개최하다']])],
+ ['debate-notice',new Map([['carefully','찬찬히'],['notice','안내문']])],
+ ['people-job',new Map([['who','앞의 사람을 설명하는 말']])],
+ ['people-choice',new Map([['work','노력'],['do','의문문을 만드는 조동사'],['it','앞에서 말한 직업을 갖는 일']])],
+ ['people-advice',new Map([['what','어떤'],['who','앞의 사람을 설명하는 말'],['would','~하시겠어요'],['be','~이 되다']])],
+ ['people-books',new Map([['career','진로'],['with','~와 나눈']])],
+ ['people-cv',new Map([['us','저희에게'],['please','~해 주세요'],['your','본인의']])],
+ ['people-shadow',new Map([['project','과제'],['job','하는 일']])],
 ])
 function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boolean){
  const gloss=usageByFrame.get(pattern)?.get(lemma)
@@ -544,7 +572,11 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
   }
   // A reviewed main verb still has its own dictionary entry when
   // a note explains the entire phrase, e.g. “clean out the fridge”.
-  if(explained.has(index)&&index!==action?.offset)continue
+  // "water quality" and "street lighting" also have a reviewed literal noun.
+  const within=repeated&&index>=repeated.start&&index<repeated.end
+  const assigned=within?slotRules.get(repeated.slot):inserted
+  const literalNoun=(slot==='river-quality'&&word==='water')||(slot==='street-lighting'&&word==='lighting')
+  if(explained.has(index)&&index!==action?.offset&&!(literalNoun&&assigned?.has(word)))continue
   const pair=pairedSpelling(word,words[index+1])
   if(pair&&(!action||action.offset!==index&&action.offset!==index+1)){
    add(pair,token+' '+raw[++index])
@@ -561,8 +593,6 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
   if(candidates.length===1){add(candidates[0],token,undefined,index);continue}
   const adjective=adjectiveAt(item,index)===word?inState(item,word,candidates):undefined
   // Never assume a repeated token in the frame means the same thing as the inserted one.
-  const within=repeated&&index>=repeated.start&&index<repeated.end
-  const assigned=within?slotRules.get(repeated.slot):inserted
   const rule=openingSense(pattern,word,index,!!reviewed)??fixed?.get(word)??(assigned?.has(word)&&words.indexOf(word)===words.lastIndexOf(word)?assigned.get(word):undefined)
   const sense=rule?candidates.find(i=>i.en===rule.lemma&&i.ko===rule.gloss):undefined
   const selected=adjective??sense??(range?candidates.find(i=>i.ko===range.gloss):byCue(candidates,words,index))
@@ -594,6 +624,12 @@ function equivalentPattern(item:Item,en:string){
  if(item.pattern==='body-less'&&item.alt?.includes(en)&&en===item.en.replace(" doesn't hurt "," does not hurt "))return item.pattern
  if(item.pattern==='task-done'&&item.alt?.includes(en)&&en.startsWith('Have you ')&&en.endsWith(' yet?'))return item.pattern
  if(item.pattern==='task-mind'&&item.alt?.includes(en)&&en.startsWith('Could you ')&&en.endsWith(' before you leave?'))return item.pattern
+ if(item.alt?.includes(en)){
+  if(item.pattern==='debate-suggest'&&en===item.en.replace(/^Let's discuss /,"Let's talk about "))return item.pattern
+  if(item.pattern==='debate-subject'&&en===item.en.replace(/^It's /,'It is '))return item.pattern
+  if(item.pattern==='debate-recommend'&&en===item.en.replace('an article about ','an article on '))return item.pattern
+  if(item.pattern==='debate-missing'&&en===item.en.replace("wasn't mentioned",'was not mentioned'))return item.pattern
+ }
  if(item.pattern==='travel-phrase'&&item.example===en&&en==='Can I '+item.en+'?')return item.pattern
  if(item.pattern==='way-near'&&item.example===en&&en.toLowerCase()==="let's meet "+item.en.toLowerCase()+'.')return item.pattern
  if(item.pattern==='order-phrase'&&item.example===en&&en.toLowerCase()===item.en.toLowerCase()+', please.')return item.pattern

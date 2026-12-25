@@ -1238,3 +1238,26 @@ it('checks B1 hobbies including each previous watercolor prompt after a second c
  expect(latest.ko).toContain('특히 그리워요')
  expect(sentenceReading(water,'I walked across the street.').notes.some(n=>n.long==='길 건너편에')).toBe(false)
 })
+it('ties B1 topics and job descriptions to the right role, recipient and alternative',()=>{
+ const rows=entries.filter(i=>i.grade===3&&/^(debate|people)-/.test(i.pattern??''))
+ expect(rows).toHaveLength(1386)
+ for(const i of rows){
+  const links=wordLinks(i)
+  const readings=[links,...(i.alt??[]).map(en=>sentenceReading(i,en).links)]
+  if(i.slot==='clean-water')expect(i.ko).toContain('깨끗한 물을 쓸 수 있는 환경')
+  if(i.pattern==='people-ask'){
+   expect(i.ko).toMatch(/^저를 .+ 한 분께 소개해 주실 수 있나요\?$/)
+   expect(links.find(l=>l.token==='me')?.usage?.gloss).toBe('저를')
+  }
+  for(const ls of readings){
+   expect(ls.filter(l=>l.ambiguous).map(l=>l.token),i.id).toEqual([])
+   if(i.pattern==='debate-missing')expect(ls.find(l=>l.grammar==='수동태')?.token).toMatch(/mentioned$/)
+   if(i.pattern==='debate-recommend')expect(ls.find(l=>l.token==='article')?.item.ko).toBe('기사')
+   if(i.slot==='volunteer-work')expect(ls.find(l=>l.token.toLowerCase()==='volunteering')?.usage?.gloss).toBe('자원봉사')
+   if(i.slot==='job-security')expect(ls.find(l=>l.token==='security')?.usage?.gloss).toBe('안정성')
+   if(i.slot==='river-quality')expect(ls.find(l=>l.token.toLowerCase()==='water')?.item.ko).toBe('물')
+   if(i.slot==='street-lighting')expect(ls.find(l=>l.token==='lighting')?.item.ko).toBe('조명')
+  }
+ }
+ expect(sentenceReading(word('apple'),'It is about five dollars.').links.find(l=>l.token==='about')?.item.ko).not.toBe('관하여')
+})

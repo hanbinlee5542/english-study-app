@@ -971,3 +971,62 @@ sport-learn|play-ball play-soccer play-tennis play-golf play-base play-hockey pl
 sport-learn|play-ball play-soccer play-tennis play-golf play-base play-hockey play-table play-volley play-pickle play-badminton play-catch play-soft play-throw play-beach play-squash play-pool out-bowling out-gym out-skates out-climb out-bike out-snow out-ski out-board out-horse out-trail out-water out-canoe out-surf out-sail fit-walk fit-run fit-jog fit-swim fit-yoga fit-lift fit-skip fit-pilates fit-stretch fit-workout fit-push fit-squat fit-class fit-zumba fit-meditate|literal|계속 다시|한동안 다시
 partner-place|play-ball play-soccer play-tennis play-golf play-base play-hockey play-table play-volley play-pickle play-badminton play-soft play-beach play-squash play-pool game-chess game-board game-darts game-clue game-karaoke|ko|몇 주 전부터|몇 주 전에 미리
 craft-class|art-paint art-watercolor art-portrait art-comic art-sketch art-sculpt art-flowers art-jewelry art-knit art-sewing art-candle art-model art-fold art-camera art-film art-cut art-poem art-story art-song art-guitar art-piano art-drums art-violin art-practice art-lamp|ko|아이디어를 보내 주세요.|아이디어를 보내 주고 계세요.
+@20
+debate-recommend|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-raise|clean-water|ko|깨끗한 물을 이용할 권리 이야기|깨끗한 물을 쓸 수 있는 환경에 관한 이야기
+debate-missing|clean-water|ko|깨끗한 물을 이용할 권리 이야기|깨끗한 물을 쓸 수 있는 환경에 관한 이야기
+debate-enough|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경에 관한
+debate-views|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-next|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-agree|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-reason|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-council|clean-water|ko|깨끗한 물을 이용할 권리를|깨끗한 물을 쓸 수 있는 환경을
+debate-location|clean-water|ko|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+debate-notice|clean-water|ko literal|깨끗한 물을 이용할 권리|깨끗한 물을 쓸 수 있는 환경
+people-surprise|role-electrician role-pharmacist role-florist role-translator role-interpreter role-paramedic role-worker role-therapist role-diver role-conductor role-product role-copywriter role-producer role-analyst role-stage role-sound role-consultant|ko|그분이 제게|그분이 제게 자신은
+people-shadow|role-teacher role-doctor role-nurse role-farmer role-cook role-artist role-singer role-driver role-baker role-pilot role-firefighter role-dentist role-police role-writer role-actor role-musician role-mechanic role-vet role-librarian role-reporter role-scientist role-photographer role-barista role-carpenter role-mail role-guide role-chef role-coach role-builder role-engineer role-architect role-plumber role-designer role-electrician role-pharmacist role-florist role-translator role-interpreter role-paramedic role-worker role-therapist role-lawyer role-attendant role-salon role-diver role-conductor role-sales role-accountant role-developer role-editor role-product role-copywriter role-producer role-assistant role-receptionist role-analyst role-stage role-sound role-consultant|ko|학교 과제 때문에|학교 과제를 위해
+people-shadow|role-teacher role-doctor role-nurse role-farmer role-cook role-artist role-singer role-driver role-baker role-pilot role-firefighter role-dentist role-police role-writer role-actor role-musician role-mechanic role-vet role-librarian role-reporter role-scientist role-photographer role-barista role-carpenter role-mail role-guide role-chef role-coach role-builder role-engineer role-architect role-plumber role-designer role-electrician role-pharmacist role-florist role-translator role-interpreter role-paramedic role-worker role-therapist role-lawyer role-attendant role-salon role-diver role-conductor role-sales role-accountant role-developer role-editor role-product role-copywriter role-producer role-assistant role-receptionist role-analyst role-stage role-sound role-consultant|ko|오후 시간을 보내며 그 일이 세월이 흐르는 동안|오후를 함께 보내며 그 일이 지난 몇 년간
+people-shadow|role-teacher role-doctor role-nurse role-farmer role-cook role-artist role-singer role-driver role-baker role-pilot role-firefighter role-dentist role-police role-writer role-actor role-musician role-mechanic role-vet role-librarian role-reporter role-scientist role-photographer role-barista role-carpenter role-mail role-guide role-chef role-coach role-builder role-engineer role-architect role-plumber role-designer role-electrician role-pharmacist role-florist role-translator role-interpreter role-paramedic role-worker role-therapist role-lawyer role-attendant role-salon role-diver role-conductor role-sales role-accountant role-developer role-editor role-product role-copywriter role-producer role-assistant role-receptionist role-analyst role-stage role-sound role-consultant|literal|한나절을 보냈다|오후를 보냈다
+people-ask|role-electrician|ko|전기 기사 한 분을 소개해 주실 수 있나요?|저를 전기 기사 한 분께 소개해 주실 수 있나요?
+people-ask|role-pharmacist|ko|약사 한 분을 소개해 주실 수 있나요?|저를 약사 한 분께 소개해 주실 수 있나요?
+people-ask|role-florist|ko|플로리스트 한 분을 소개해 주실 수 있나요?|저를 플로리스트 한 분께 소개해 주실 수 있나요?
+people-ask|role-translator|ko|번역가 한 분을 소개해 주실 수 있나요?|저를 번역가 한 분께 소개해 주실 수 있나요?
+people-ask|role-interpreter|ko|통역사 한 분을 소개해 주실 수 있나요?|저를 통역사 한 분께 소개해 주실 수 있나요?
+people-ask|role-paramedic|ko|응급 구조사 한 분을 소개해 주실 수 있나요?|저를 응급 구조사 한 분께 소개해 주실 수 있나요?
+people-ask|role-worker|ko|사회복지사 한 분을 소개해 주실 수 있나요?|저를 사회복지사 한 분께 소개해 주실 수 있나요?
+people-ask|role-therapist|ko|물리치료사 한 분을 소개해 주실 수 있나요?|저를 물리치료사 한 분께 소개해 주실 수 있나요?
+people-ask|role-diver|ko|구조 잠수사 한 분을 소개해 주실 수 있나요?|저를 구조 잠수사 한 분께 소개해 주실 수 있나요?
+people-ask|role-conductor|ko|오케스트라 지휘자 한 분을 소개해 주실 수 있나요?|저를 오케스트라 지휘자 한 분께 소개해 주실 수 있나요?
+people-ask|role-product|ko|제품 디자이너 한 분을 소개해 주실 수 있나요?|저를 제품 디자이너 한 분께 소개해 주실 수 있나요?
+people-ask|role-copywriter|ko|광고 문안 작성자 한 분을 소개해 주실 수 있나요?|저를 광고 문안 작성자 한 분께 소개해 주실 수 있나요?
+people-ask|role-producer|ko|라디오 프로듀서 한 분을 소개해 주실 수 있나요?|저를 라디오 프로듀서 한 분께 소개해 주실 수 있나요?
+people-ask|role-analyst|ko|데이터 분석가 한 분을 소개해 주실 수 있나요?|저를 데이터 분석가 한 분께 소개해 주실 수 있나요?
+people-ask|role-stage|ko|무대 감독 한 분을 소개해 주실 수 있나요?|저를 무대 감독 한 분께 소개해 주실 수 있나요?
+people-ask|role-sound|ko|음향 엔지니어 한 분을 소개해 주실 수 있나요?|저를 음향 엔지니어 한 분께 소개해 주실 수 있나요?
+people-ask|role-consultant|ko|경영 컨설턴트 한 분을 소개해 주실 수 있나요?|저를 경영 컨설턴트 한 분께 소개해 주실 수 있나요?
+debate-enough|bus-service|ko|운행 연구에 얼마를 썼는지 아세요?|운행에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|road-safety school-safety online-safety|ko|안전 연구에 얼마를 썼는지 아세요?|안전에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|city-planning|ko|계획 연구에 얼마를 썼는지 아세요?|계획에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|school-lunches library-funding arts-funding|ko|예산 연구에 얼마를 썼는지 아세요?|예산에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|waste-collection|ko|수거 연구에 얼마를 썼는지 아세요?|수거에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|public-art|ko|미술 연구에 얼마를 썼는지 아세요?|미술에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|childcare elder-care after-school-care|ko|돌봄 연구에 얼마를 썼는지 아세요?|돌봄에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|town-housing|ko|공급 연구에 얼마를 썼는지 아세요?|공급에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|public-space|ko|활용 연구에 얼마를 썼는지 아세요?|활용에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|street-lighting park-upkeep|ko|관리 연구에 얼마를 썼는지 아세요?|관리에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|youth-jobs|ko|고용 연구에 얼마를 썼는지 아세요?|고용에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|city-wifi|ko|와이파이 연구에 얼마를 썼는지 아세요?|와이파이에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|work-life|ko|균형 연구에 얼마를 썼는지 아세요?|균형에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|job-security|ko|안정 연구에 얼마를 썼는지 아세요?|안정에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|equal-pay|ko|임금 연구에 얼마를 썼는지 아세요?|임금에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|paid-leave|ko|휴가 연구에 얼마를 썼는지 아세요?|휴가에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|cost-of-living|ko|생활비 연구에 얼마를 썼는지 아세요?|생활비에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|education-costs|ko|교육비 연구에 얼마를 썼는지 아세요?|교육비에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|volunteer-work|ko|자원봉사 연구에 얼마를 썼는지 아세요?|자원봉사에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|river-quality|ko|수질 연구에 얼마를 썼는지 아세요?|수질에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|air-quality|ko|대기질 연구에 얼마를 썼는지 아세요?|대기질에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|community-garden|ko|가꾸기 연구에 얼마를 썼는지 아세요?|가꾸기에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|solar-development|ko|발전 연구에 얼마를 썼는지 아세요?|발전에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|wildlife-protection|ko|보호 연구에 얼마를 썼는지 아세요?|보호에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|tree-planting|ko|심기 연구에 얼마를 썼는지 아세요?|심기에 관한 연구에 얼마를 썼는지 아세요?
+debate-enough|local-recycling|ko|재활용 연구에 얼마를 썼는지 아세요?|재활용에 관한 연구에 얼마를 썼는지 아세요?

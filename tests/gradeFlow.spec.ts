@@ -1375,3 +1375,6 @@ checkReviewedWriting('G40 — mobile flow distinguishes moving in from crossing 
  'drill:play-together:play-ball',7,
  "The next time we play basketball, let's invite the neighbors who just moved in across the street.",
  ['이사 왔다','길 건너편에','다음에 ~할 때'])
+checkReviewedWriting('G41 — mobile flow reviews the topic of a meeting about employment',
+ 'drill:debate-raise:job-security',5,'Who brought up job security at the meeting?',
+ ['화제로 꺼내다','security · 안정성','고용 안정'])

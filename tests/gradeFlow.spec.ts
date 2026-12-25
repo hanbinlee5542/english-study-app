@@ -1435,3 +1435,4 @@ checkReviewedWord('G49 — mobile flow finds the verb bug through its doubled co
 checkReviewedWord('G49b — mobile flow shows how a friend was treated in the ashamed example',3,"ashamed","base-ashamed","부끄러워하는","부끄러워하는","I'm ashamed of the way I treated my friend.","대하다")
 checkReviewedWord('G50 — mobile flow keeps working on as practice when describing a forehand',3,"forehand","base-forehand","포핸드","포핸드","I'm working on my forehand.","연습하고 있다")
 checkReviewedWord('G51 — mobile flow checks a purchase on the way to work',3,"pastry","base-pastry","페이스트리","페이스트리","I picked up a pastry on my way to work.","샀다")
+checkReviewedWord('G52 — mobile flow distinguishes running out of gasoline from running',3,"gasoline","base-gasoline","휘발유","휘발유","The car ran out of gasoline just outside town.","다 떨어졌다")

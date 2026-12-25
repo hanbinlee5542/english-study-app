@@ -69,7 +69,7 @@ contestant|Each contestant gets one minute.|참가자에게는 각자 1분이 �
 timekeeper|The timekeeper stopped the clock.|시간 기록원이 시계를 멈췄어요.
 squad|He made the national squad.|그는 국가 대표팀에 뽑혔어요.|make the squad는 선수로 선발되다는 뜻이에요.
 roster|My name is on the team roster.|팀 명단에 제 이름이 있어요.
-lineup|The coach announced the starting lineup.|코치가 선발 명단을 발표했어요.|이 명사는 한 단어로 써요. 동사 line up은 줄을 서다는 뜻이에요.
+lineup|The coach announced the starting lineup.|코치가 선발 명단을 발표했어요.|이 명사는 한 단어로 써요. 동사 line up은 ‘줄을 서다’라는 뜻이에요.
 rival|My closest rival is also my best friend.|제 가장 강력한 경쟁자는 제일 친한 친구이기도 해요.
 biker|A biker in a black jacket parked his motorcycle here.|검은 재킷을 입은 바이커가 여기에 오토바이를 세웠어요.
 kayaker|A kayaker waved from the river.|강에서 카약을 타던 사람이 손을 흔들었어요.

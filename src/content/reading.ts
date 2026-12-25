@@ -51,6 +51,18 @@ const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')
 // Restrict literal-looking pairs to the object or situation that explains them.
 // When a capture group is present only that part receives the note.
 const contextPairs:[RegExp,string][]=[
+ [/\bran into(?= a former colleague\b)/gi,'우연히 만났다'],
+ [/\bran out of(?= gasoline just outside town\b)/gi,'~이 다 떨어졌다'],
+ [/\bran(?= my hand along the smooth banister\b)/gi,'움직였다'],
+ [/\bcaught(?= its claw in the rug\b)/gi,'~이 걸렸다'],
+ [/\bcaught on(?= my sleeve\b)/gi,'~에 걸렸다'],
+ [/\bcalls for(?= a celebration\b)/gi,'~할 만하다'],
+ [/\bpanel of (judges)\b/gi,'심사 위원들'],
+ [/\bsign in(?= on multiple devices\b)/gi,'로그인하다'],
+ [/\brust on the (handle)\b/gi,'손잡이'],
+ [/\bbrass (handles) on the cabinet\b/gi,'손잡이'],
+ [/\bclay pot(?= beneath the floor\b)/gi,'토기'],
+ [/\bchip(?= on the rim of my cup\b)/gi,'이가 나간 부분'],
  [/\bbecause of(?= an emergency\b)/gi,'~ 때문에'],
  [/\bgrew up(?= in the same province\b)/gi,'자랐다'],
  [/\bthe flame (went out)\b/gi,'꺼졌다'],

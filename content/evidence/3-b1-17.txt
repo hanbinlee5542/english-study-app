@@ -1,0 +1,130 @@
+base-key|비결|uSG9-E2w_FhRHMEo
+base-take|차지하다|amCeq2SXIOoG0OHQ
+base-lie|놓여 있다|rdAsLkTB9B8rceak
+base-high|최고 기온|YW_3dRR6qCcfT9DX
+base-low|최저 기온|nB3OrjoyiKqK_dTG
+base-dip|찍어 먹는 소스|LsFvNUMK-v3JRBHo
+base-microwave|전자레인지|qkfjd5VVbfd-rQU9
+base-peel|껍질|dXEg1UOZ5pJYg6PT
+base-refund|환불하다|T2QlmpQp42ShAKyE
+base-method|방법|F-MsXOzWJwZE1_Wg
+base-description|설명|KNfbXMK66QR2gjNP
+base-explanation|설명|YJJNYZ4SFjksqrRF
+base-scale|규모|1SeQ_NT6vEWYoTem
+base-apply|바르다|6Y84SE1W_RF4Ua4_
+base-disagree|의견이 다르다|DCysE4c_t3rOCcIK
+base-accurate|정확한|_8MLSaG7saHfm4ii
+base-logical|논리적인|q9JpQFbQbbHr-WKh
+base-effective|효과적인|yjVpaqNNWlLoyL06
+base-trade|교환하다|qqHjdIo70S-lmjIA
+base-occupation|직업|rKzNrgk1mIPFZbDp
+base-contact|연락하다|hSr_GvFZWTeXLKk3
+base-require|요구하다|qhwripejGJe8EceW
+base-operate|운영하다|81ac_hdyo1h1PLEn
+base-former|이전의|kdGZJZIcnkcc0PaJ
+base-resource|자원|xtLQ4uAw5fWm-B_4
+base-bug|가벼운 질병|j0_1s_HjWHpEaijU
+base-reset|초기화|UMvNxZoKN9xgrwzx
+base-prevent|예방하다|8M4ErVMOU1zshLAr
+base-palm|손바닥|AkmAuxFuFdeZji2M
+base-mark|문장 부호|nWhOc9ELDGJZ8YKL
+base-treatment|치료|YYOr7qnTE24_40Eh
+base-bleed|피가 나다|XCm_OPwZYQvvNHhj
+base-celebrate|축하하다|FhzWDsZaqb4lT54D
+base-depressed|우울한|V_5Qi2WiFE3iccXv
+base-surprising|놀라운|yYt6gfJ3dw9qaGkv
+base-must|했음이 틀림없다|X5pBN4sFPCnF47z6
+base-shell|등딱지|CoiSvRC05yAbovRT
+base-flood|침수시키다|AD8IU7PgOKbCZmUq
+base-ranch|목장|mwWfPs0EAusCBeLQ
+base-clay|점토|0YCDeDUJKYRppsrH
+base-gasoline|휘발유|KpzPOEROIf4hVu-6
+base-moose|무스|kQ3RrVB9Ev53PLss
+base-rhino|코뿔소|wdng6y0hlIaU8QRm
+base-claw|발톱|hcIOz4j3MkATaD4n
+base-web|거미줄|CIMGkqGF5oTlPuEY
+base-cactus|선인장|wIqZnGUt3xgxqeny
+base-polar|극지의|JZMnFGncECPevILN
+base-sandy|모래로 된|AydDn0l__OSZ4x-c
+base-damp|축축한|6MttnFC2nUiCSbrO
+base-silent|조용한|RCxGM3OQmhppvhvr
+base-celebration|축하|whJRQ99tGiAArj39
+base-case|사건|vomHrio8j6eULkcM
+base-announcement|발표|BVXNpw4u9T8fe8lw
+base-warning|경고|xG2_N_R4dI9twp-p
+base-obey|따르다|Cs6cwpVpiSL5pEDk
+base-thread|글타래|pHfkxvK2ApkEtrK2
+base-appearance|외모|Lmc9rKbOMi_Z-gfz
+base-entire|전체의|OM9EZTEaL6CZEO-e
+base-mad|제정신이 아닌|dB3rtAx8yXeq7rna
+base-fake|가짜|jjLigG33Cb2C2IMA
+base-trustworthy|믿을 만한|htHANSs3NMBGqgNv
+base-uncover|드러내다|M8Gm-nByib1GYZ57
+base-irritate|짜증 나게 하다|SPBnmULQFJbZF3Cx
+base-rebuild|다시 짓다|Qg-OdhDWB4l5Q_CC
+base-furnish|가구를 비치하다|c-W80MPqv2r_5Y7-
+base-archaeologist|고고학자|gcvF5tIppHGoQ3NN
+base-sweltering|푹푹 찌는|XoB_oXpC_8g9eAJc
+base-panel|심사단|KIhnRRQU5Qhax00g
+base-reseller|재판매업자|WJ3QcZIiLX1UP6jG
+base-retention|고객 유지|3XWSM8-s4ROHyBz_
+base-handling|취급|LiQPbWOi2CHh3C8t
+base-brooch|브로치|rrAu6mTGA_Wz2-oA
+base-clasp|걸쇠|uteUIGyUlusXTC_y
+base-unisex|남녀 공용의|5S7VVqaJOJXYBss-
+base-motherboard|메인보드|rkDh-hJ8UAbEFiqB
+base-joystick|조이스틱|0L3RqeXFxEZm_n2E
+base-lens|렌즈|V-QjZABJuuHE2_jg
+base-personalization|개인화|WxD_CsHBBlm3vvRn
+base-redirect|다른 곳으로 보내다|-DqP_TuNGemX5ixQ
+base-prompt|신속한|iNMKgkxQBdcX3VGs
+base-decode|해독하다|GFGAg_0TWzhPEmEh
+base-override|우선 적용하다|Qk3l_zhmfAEQphNR
+base-reorganize|재구성하다|vAXQ1VDSPGVofSDw
+base-automated|자동화된|EuU79Q5ZHSEaogHF
+base-downloadable|내려받을 수 있는|ZIRb6lul392ymO6g
+base-multiple|다수의|JIFFoKEyt0JQKPVj
+base-residency|거주|AgQ7YPCbVqoX5oOo
+base-tolerance|관용|kUiq4vAiBxbTyePI
+base-publicly|공개적으로|RlB6E1oqwMqHKXcJ
+base-lease|임대차 계약|Co3VL584zRjW8vKH
+base-setup|준비|nHdv27X-1EQilYZ2
+base-blizzard|눈보라|b138sawK-k06IqBf
+base-scorching|찌는 듯이 더운|Jy_j22n1yGMMEIES
+base-mudslide|산사태|5ZvgUOiJUPeSoEDE
+base-thorn|가시|AdJIIbmTG4fSa2Jl
+base-willow|버드나무|bs9vvJKBXIaPmlXn
+base-firefly|반딧불이|EQgb3RKydvn0LdBX
+base-hammock|해먹|I_EBweq3IWmvodQx
+base-mow|잔디를 깎다|KyM_M2Edx2T3L12Q
+base-shed|창고|NU0908w0ABlS9CWW
+base-rim|가장자리|ohkl-6Ur6OGwaisW
+base-whip|거품을 내다|9C2sX3I0S6zBRrZ-
+base-marmalade|마멀레이드|TkVtfOPEQtamf4o_
+base-cluttered|어수선한|XiRkTRrvpJuZRfQ0
+base-banister|계단 난간|sfRUfDA-wu6g1b_w
+base-ornament|장식품|xHWZe4t8MFCNc1Kv
+base-rust|녹|61_IJ0MjpH1hpX8W
+base-frequency|빈도|1KOKQiTCl2qFtEdT
+base-brass|황동|qGlsuWi_ZpIhAftu
+base-twenties|20도대|-YaFEIy--TeHBTz4
+base-thirties|30도대|D_BcCQUtXJy1bxjj
+base-eighties|80도대|y5M1kMJO5Wgt63Bl
+base-beneath|~ 아래에|IYyqM3vjsyLUq5cc
+base-poke|쑥 내밀다|BAqYG0sD15GswXLi
+base-tilt|기울이다|6jt6we9pAcEusz9y
+base-timing|시기|3JFls2u6fBxfLm5g
+base-windowsill|창턱|bySowkOXvZKIGYRH
+base-woodcutter|나무꾼|rESeGeFmsYh2bIY_
+base-gum|잇몸|yhde6wrgkeXdUwfu
+base-acoustic|전자 증폭을 하지 않는|jO7lIEGgNbGckSQz
+base-classic|고전적인|GbW3_8OHgb2CX9fo
+base-lacrosse|라크로스|Gcl-_JNu78k-S1ah
+base-lineup|선발 명단|WatazKf_m_QsPvTf
+base-substitution|선수 교체|nTM2uZOPMwKen3WG
+base-tackle|해결하려고 노력하다|t1bBKf-zSgiQ4Tk2
+base-yearbook|졸업 앨범|P-yDPgqJqiGodAE2
+base-suffix|접미사|6k7HaE4gMjZv9gft
+base-preposition|전치사|VP8Vo87rGce70Qaw
+base-hatchback|해치백|CZ0htUV_kcVMSs3C
+base-taillight|후미등|a7VkYAx36qOIabWL

@@ -1466,3 +1466,16 @@ it('checks B1 senses for family, travel, work and sports without duplicating ali
   if(i.en==='report'&&i.ko==='보도하다')expect(ls.find(l=>l.token==='station')?.usage?.gloss).toBe('방송국')
  }
 })
+it('validates B1 uses of run, catch and temperatures',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-17')
+ expect(rows).toHaveLength(130)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(['twenties','thirties','eighties'].includes(i.en))expect(i.exampleKo).toContain('화씨')
+  if(i.en==='former')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'ran into',long:'우연히 만났다'})
+  if(i.en==='gasoline')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'ran out of',long:'~이 다 떨어졌다'})
+  if(i.en==='multiple')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'sign in',long:'로그인하다'})
+ }
+})

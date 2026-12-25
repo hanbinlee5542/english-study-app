@@ -1,0 +1,132 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-key|비결|0|11711lf
+base-take|차지하다|0|17pm9z4
+base-lie|놓여 있다|0|1owhuoq
+base-high|최고 기온|0|1hpa073
+base-low|최저 기온|0|2xu3nn
+base-dip|찍어 먹는 소스|0|1wewddp
+base-microwave|전자레인지|0|gn4slz
+base-peel|껍질|0|3bslsl
+base-refund|환불하다|0|1if1sj2
+base-method|방법|0|cus70x
+base-description|설명|0|usq1su
+base-explanation|설명|0|1ccogkt
+base-scale|규모|0|1pip4pi
+base-apply|바르다|0|12fcakq
+base-disagree|의견이 다르다|0|bwcdob
+base-accurate|정확한|0|1il2iv1
+base-logical|논리적인|0|1diuwjg
+base-effective|효과적인|0|gotyum
+base-trade|교환하다|0|tbmh4n
+base-occupation|직업|0|12tg9s4
+base-contact|연락하다|0|1n17xwf
+base-require|요구하다|0|1d0jyk2
+base-operate|운영하다|0|1t0c6xb
+base-former|이전의|0|18jzsm3
+base-resource|자원|0|1pjt54m
+base-bug|가벼운 질병|0|1loz7cg
+base-reset|초기화|0|9o6l1r
+base-prevent|예방하다|0|38e5ys
+base-palm|손바닥|0|10takho
+base-mark|문장 부호|0|1sacnlr
+base-treatment|치료|0|1997xrl
+base-bleed|피가 나다|0|1vc5eu0
+base-celebrate|축하하다|0|wvn15s
+base-depressed|우울한|0|3ktluu
+base-surprising|놀라운|0|1g4oaw5
+base-must|했음이 틀림없다|0|xg8lli
+base-shell|등딱지|0|oj6ram
+base-flood|침수시키다|0|c3kjm7
+base-ranch|목장|0|o6p6bs
+base-clay|점토|0|1bd8zzw
+base-gasoline|휘발유|0|1asi7ep
+base-moose|무스|0|1unt4zh
+base-rhino|코뿔소|0|cxk5iq
+base-claw|발톱|0|1j44yq6
+base-web|거미줄|0|w79pdl
+base-cactus|선인장|0|y2kox3
+base-polar|극지의|0|1fapiye
+base-sandy|모래로 된|0|1v10yc7
+base-damp|축축한|0|1bl8gju
+base-silent|조용한|0|1yttvck
+base-celebration|축하|0|12bj85z
+base-case|사건|0|hy0lf
+base-announcement|발표|0|1uh2pt6
+base-warning|경고|0|12b2t5
+base-obey|따르다|0|1vj6fub
+base-thread|글타래|0|1jfe1xc
+base-appearance|외모|0|1ka1zkn
+base-entire|전체의|0|1kjunud
+base-mad|제정신이 아닌|0|1u5f5jv
+base-fake|가짜|0|17e983w
+base-trustworthy|믿을 만한|0|igwr9c
+base-uncover|드러내다|0|9n4axa
+base-irritate|짜증 나게 하다|0|1p80qrz
+base-rebuild|다시 짓다|0|1jhtkcw
+base-furnish|가구를 비치하다|0|1s7pjfo
+base-archaeologist|고고학자|0|18puikz
+base-sweltering|푹푹 찌는|0|vyrvz3
+base-panel|심사단|0|1jl48pn
+base-reseller|재판매업자|0|1mj4lf
+base-retention|고객 유지|0|9asj68
+base-handling|취급|0|atsvus
+base-brooch|브로치|0|1121udn
+base-clasp|걸쇠|0|8uge0i
+base-unisex|남녀 공용의|0|1i0mu3t
+base-motherboard|메인보드|0|1bb9faa
+base-joystick|조이스틱|0|rtkasu
+base-lens|렌즈|0|k4j16d
+base-personalization|개인화|0|10zts3l
+base-redirect|다른 곳으로 보내다|0|r7dpwo
+base-prompt|신속한|0|1q81s4
+base-decode|해독하다|0|16jh9to
+base-override|우선 적용하다|0|10jc7tg
+base-reorganize|재구성하다|0|1bvhskj
+base-automated|자동화된|0|ngr82r
+base-downloadable|내려받을 수 있는|0|12yff4s
+base-multiple|다수의|0|npmpph
+base-residency|거주|0|14knu6q
+base-tolerance|관용|0|rxqbwl
+base-publicly|공개적으로|0|1oxugs6
+base-lease|임대차 계약|0|1cahlqa
+base-setup|준비|0|emnqho
+base-blizzard|눈보라|0|nq1mjp
+base-scorching|찌는 듯이 더운|0|1r5dx3t
+base-mudslide|산사태|0|1c9eb3z
+base-thorn|가시|0|1yz701n
+base-willow|버드나무|0|153740d
+base-firefly|반딧불이|0|2lqfmg
+base-hammock|해먹|0|ogap7v
+base-mow|잔디를 깎다|0|330z9h
+base-shed|창고|0|qtzufg
+base-rim|가장자리|0|si41yy
+base-whip|거품을 내다|0|tg4ojj
+base-marmalade|마멀레이드|0|ql6z26
+base-cluttered|어수선한|0|1y82ax8
+base-banister|계단 난간|0|p6w6r5
+base-ornament|장식품|0|12pyjuw
+base-rust|녹|0|165aiw7
+base-frequency|빈도|0|3l26nj
+base-brass|황동|0|16lbtlj
+base-twenties|20도대|0|fb3z2w
+base-thirties|30도대|0|ndgmoh
+base-eighties|80도대|0|lwinld
+base-beneath|~ 아래에|0|7ql8bp
+base-poke|쑥 내밀다|0|1iqcdes
+base-tilt|기울이다|0|18p1eiz
+base-timing|시기|0|1lf7dam
+base-windowsill|창턱|0|19a8wab
+base-woodcutter|나무꾼|0|1otfrvo
+base-gum|잇몸|0|10vk6e8
+base-acoustic|전자 증폭을 하지 않는|0|dr9q4a
+base-classic|고전적인|0|dbuvyt
+base-lacrosse|라크로스|0|fhzl32
+base-lineup|선발 명단|0|tja4mg
+base-substitution|선수 교체|0|tpci4q
+base-tackle|해결하려고 노력하다|0|1rh85ng
+base-yearbook|졸업 앨범|0|bh62wm
+base-suffix|접미사|0|10xadm7
+base-preposition|전치사|0|1300lxy
+base-hatchback|해치백|0|12nr6w9
+base-taillight|후미등|0|18cft1t

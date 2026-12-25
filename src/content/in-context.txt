@@ -2583,3 +2583,4 @@ create|만들다|@ a timeline
 remain|남은|the @=remaining stock
 read|읽다 · /rɛd/|whether i @ the first/next;remember if i @ the first/next;haven't @ the first/next;had already @ the first/next;as soon as you've @ the first/next
 proofread|교정하다 · /ˈpruːfrɛd/|whether i @ the draft;remember if i @ the draft;haven't @ the draft;had already @ the draft;as soon as you've @ the draft;i've already @ the draft;i already @ the draft;have you @ the draft
+phone|휴대폰|on a @ $

@@ -212,7 +212,14 @@ const contextPairs:[RegExp,string][]=[
  [/\b(?:set|sets|setting) up(?= the chairs\b)/gi,'배치하다'],
  [/\b(?:set|sets|setting) up(?= the registration desk\b)/gi,'설치하다'],
  [/\bare we (supposed to)\b/gi,'~하기로 되어 있는'],
- [/\b(let me know)(?= as soon as\b)/gi,'제게 알려 주다'],
+ [/\b(let me know)(?= as soon as\b| once it's done\b)/gi,'제게 알려 주다'],
+ [/\bonce it's done\b/gi,'일이 끝나면'],
+ [/\bout of the office(?=\?$)/gi,'사무실을 비운 상태'],
+ [/\bfresh in our minds\b/gi,'기억에 생생한'],
+ [/\bgive me a minute(?= while\b)/gi,'잠시만 기다려 주세요'],
+ [/\bthe next time(?= I need to\b)/gi,'다음에 ~할 때'],
+ [/\bcame in(?= early this morning\b)/gi,'출근했다'],
+ [/\beveryone else(?= arrived\b)/gi,'다른 사람들 모두'],
  [/\bmove on to(?= the next step\b)/gi,'~로 넘어가다'],
  [/\bmeeting minutes\b/gi,'회의록'],
  [/\bprice quote\b/gi,'견적서'],
@@ -369,6 +376,16 @@ function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boo
  if(pattern==='task-early'&&lemma==='no')return '~이 없는'
  if(pattern==='task-early'&&lemma==='need')return '필요'
  if(pattern==='task-check'&&lemma==='please')return '~해 주세요'
+ if(pattern==='class-assign'&&lemma==='by')return '~까지'
+ if(pattern==='class-assign'&&lemma==='so')return '그래서'
+ if(pattern==='class-teach'&&lemma==='tell')return '~하라고 지시하다'
+ if(pattern==='class-teach'&&lemma==='us')return '우리에게'
+ if(pattern==='class-rubric'&&lemma==='it')return '뒤의 how절을 대신하는 주어'
+ if(pattern==='office-person'&&lemma==='it')return '뒤의 to부정사를 대신하는 주어'
+ if((pattern==='device-office'||pattern==='office-switch')&&lemma==='this')return '오늘'
+ if(pattern==='digital-button'&&lemma==='which')return '어떤'
+ if(pattern==='campus-step'&&lemma==='me')return '제게'
+ if((pattern==='campus-step'||pattern==='help-write')&&lemma==='need')return '~해야 하다'
  if((pattern==='task-done'||pattern==='office-anyone')&&lemma==='yet'&&question)return '이제, 지금쯤'
  if((pattern==='order-please'||pattern==='order-phrase')&&lemma==='please')return '~ 주세요'
  if(lemma==='it'&&weatherFrames.has(pattern))return pattern==='day-forecast'?'날씨를 나타내는 말':'날씨를 나타내는 주어'

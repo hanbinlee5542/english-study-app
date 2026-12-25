@@ -721,3 +721,82 @@ task-done|doc-compress doc-restore doc-export doc-import device-contrast device-
 task-manager|doc-compress doc-restore doc-export doc-import device-contrast device-layout device-privacy device-clipboard study-edit study-outline study-evidence study-compare study-sources study-quote study-equation study-area study-timeline study-research study-feedback campus-apply work-minutes work-brief work-edit work-contract work-draft work-confirm work-sales work-promo work-manual work-customers work-pr work-posting work-budget work-actual work-invoice work-inventory work-calc work-trends work-survey work-shipment work-priority work-supplier work-totals work-bind work-station|ko|그분이 제게|그녀가 제게
 task-must task-forgot task-mind task-check task-early task-clear task-decide|work-pay|ko|입금 내역|결제 내역
 task-early task-clear task-decide|work-pay|literal|입금 내역|결제 내역
+@16
+office-anyone|work-minutes work-brief work-edit work-contract work-draft work-confirm work-sales work-promo work-manual work-customers work-pr work-posting work-budget work-actual work-invoice work-inventory work-calc work-trends work-survey work-shipment work-priority work-supplier work-totals work-bind work-station|ko|혹시 벌써|혹시
+office-favor|work-pay|ko|입금 내역|결제 내역
+office-cover|work-pay|ko|입금 내역|결제 내역
+office-person|work-pay|ko|입금 내역|결제 내역
+office-cal|work-pay|ko|입금 내역|결제 내역
+office-free|work-pay|ko literal|입금 내역|결제 내역
+office-switch|work-pay|ko literal|입금 내역|결제 내역
+help-stuck|doc-save|ko|저장하려고 해 보고 있어요.|저장해 보고 있어요.
+help-stuck|doc-open|ko|열려고 해 보고 있어요.|열어 보고 있어요.
+help-stuck|doc-attach|ko|첨부하려고 해 보고 있어요.|첨부해 보고 있어요.
+help-stuck|doc-print|ko|인쇄하려고 해 보고 있어요.|인쇄해 보고 있어요.
+help-stuck|doc-upload|ko|올리려고 해 보고 있어요.|올려 보고 있어요.
+help-stuck|doc-download|ko|내려받으려고 해 보고 있어요.|내려받아 보고 있어요.
+help-stuck|doc-scan device-qr|ko|스캔하려고 해 보고 있어요.|스캔해 보고 있어요.
+help-stuck|doc-delete|ko|지우려고 해 보고 있어요.|지워 보고 있어요.
+help-stuck|doc-compress|ko|압축하려고 해 보고 있어요.|압축해 보고 있어요.
+help-stuck|doc-create|ko|만들려고 해 보고 있어요.|만들어 보고 있어요.
+help-stuck|doc-rename device-desktop device-text device-language device-layout|ko|바꾸려고 해 보고 있어요.|바꿔 보고 있어요.
+help-stuck|doc-transfer|ko|옮기려고 해 보고 있어요.|옮겨 보고 있어요.
+help-stuck|doc-backup|ko|백업하려고 해 보고 있어요.|백업해 보고 있어요.
+help-stuck|doc-restore|ko|복원하려고 해 보고 있어요.|복원해 보고 있어요.
+help-stuck|doc-sort|ko|정리하려고 해 보고 있어요.|정리해 보고 있어요.
+help-stuck|doc-share device-share|ko|공유하려고 해 보고 있어요.|공유해 보고 있어요.
+help-stuck|doc-export|ko|내보내려고 해 보고 있어요.|내보내 보고 있어요.
+help-stuck|doc-import|ko|가져오려고 해 보고 있어요.|가져와 보고 있어요.
+help-stuck|doc-copy|ko|복사하려고 해 보고 있어요.|복사해 보고 있어요.
+help-stuck|doc-paste|ko|넣으려고 해 보고 있어요.|넣어 보고 있어요.
+help-stuck|doc-record|ko|녹음하려고 해 보고 있어요.|녹음해 보고 있어요.
+help-stuck|doc-edit|ko|편집하려고 해 보고 있어요.|편집해 보고 있어요.
+help-stuck|device-screen|ko|캡처하려고 해 보고 있어요.|캡처해 보고 있어요.
+help-stuck|device-install wire-home|ko|설치하려고 해 보고 있어요.|설치해 보고 있어요.
+help-stuck|device-update|ko|업데이트하려고 해 보고 있어요.|업데이트해 보고 있어요.
+help-stuck|device-app|ko|실행하려고 해 보고 있어요.|실행해 보고 있어요.
+help-stuck|device-calendar|ko|동기화하려고 해 보고 있어요.|동기화해 보고 있어요.
+help-stuck|device-settings device-email|ko|확인하려고 해 보고 있어요.|확인해 보고 있어요.
+help-stuck|device-volume|ko|낮추려고 해 보고 있어요.|낮춰 보고 있어요.
+help-stuck|device-brightness|ko|조절하려고 해 보고 있어요.|조절해 보고 있어요.
+help-stuck|device-notices|ko|끄려고 해 보고 있어요.|꺼 보고 있어요.
+help-stuck|device-contrast device-video wire-desk|ko|켜려고 해 보고 있어요.|켜 보고 있어요.
+help-stuck|device-alert|ko|맞추려고 해 보고 있어요.|맞춰 보고 있어요.
+help-stuck|device-privacy|ko|검토하려고 해 보고 있어요.|검토해 보고 있어요.
+help-stuck|device-mark device-list|ko|추가하려고 해 보고 있어요.|추가해 보고 있어요.
+help-stuck|device-program|ko|닫으려고 해 보고 있어요.|닫아 보고 있어요.
+help-stuck|device-clipboard|ko|비우려고 해 보고 있어요.|비워 보고 있어요.
+help-stuck|device-wifi wire-monitor|ko|연결하려고 해 보고 있어요.|연결해 보고 있어요.
+help-stuck|device-tablet|ko|페어링하려고 해 보고 있어요.|페어링해 보고 있어요.
+help-stuck|device-mic|ko|음소거하려고 해 보고 있어요.|음소거해 보고 있어요.
+help-stuck|device-audio wire-bluetooth|ko|테스트하려고 해 보고 있어요.|테스트해 보고 있어요.
+help-stuck|device-join|ko|참여하려고 해 보고 있어요.|참여해 보고 있어요.
+help-stuck|device-log|ko|로그아웃하려고 해 보고 있어요.|로그아웃해 보고 있어요.
+help-stuck|device-reset|ko|재설정하려고 해 보고 있어요.|재설정해 보고 있어요.
+help-stuck|device-number|ko|입력하려고 해 보고 있어요.|입력해 보고 있어요.
+help-stuck|device-info|ko|수정하려고 해 보고 있어요.|수정해 보고 있어요.
+help-stuck|wire-power|ko|꽂으려고 해 보고 있어요.|꽂아 보고 있어요.
+help-stuck|wire-cable|ko|교체하려고 해 보고 있어요.|교체해 보고 있어요.
+help-stuck|wire-battery|ko|충전하려고 해 보고 있어요.|충전해 보고 있어요.
+help-stuck|wire-print|ko|설정하려고 해 보고 있어요.|설정해 보고 있어요.
+help-stuck|wire-router|ko|시작하려고 해 보고 있어요.|시작해 보고 있어요.
+help-stuck|wire-laptop|ko|종료하려고 해 보고 있어요.|종료해 보고 있어요.
+office-by|work-minutes work-contract work-survey|ko|검토할 수 있어요?|검토해 주실 수 있나요?
+office-by|work-brief|ko|쓸 수 있어요?|써 주실 수 있나요?
+office-by|work-edit work-confirm work-actual|ko|확인할 수 있어요?|확인해 주실 수 있나요?
+office-by|work-draft|ko|작성할 수 있어요?|작성해 주실 수 있나요?
+office-by|work-sales work-pr|ko|준비할 수 있어요?|준비해 주실 수 있나요?
+office-by|work-promo work-budget|ko|수정할 수 있어요?|수정해 주실 수 있나요?
+office-by|work-manual|ko|개정할 수 있어요?|개정해 주실 수 있나요?
+office-by|work-customers|ko|답변할 수 있어요?|답변해 주실 수 있나요?
+office-by|work-posting|ko|올릴 수 있어요?|올려 주실 수 있나요?
+office-by|work-invoice|ko|보낼 수 있어요?|보내 주실 수 있나요?
+office-by|work-inventory|ko|셀 수 있어요?|세 주실 수 있나요?
+office-by|work-calc|ko|계산할 수 있어요?|계산해 주실 수 있나요?
+office-by|work-trends|ko|분석할 수 있어요?|분석해 주실 수 있나요?
+office-by|work-shipment|ko|조회할 수 있어요?|조회해 주실 수 있나요?
+office-by|work-priority|ko|정할 수 있어요?|정해 주실 수 있나요?
+office-by|work-supplier|ko|비교할 수 있어요?|비교해 주실 수 있나요?
+office-by|work-totals|ko|재확인할 수 있어요?|재확인해 주실 수 있나요?
+office-by|work-bind|ko|정리할 수 있어요?|정리해 주실 수 있나요?
+office-by|work-station|ko|설치할 수 있어요?|설치해 주실 수 있나요?

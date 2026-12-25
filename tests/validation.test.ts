@@ -1115,3 +1115,33 @@ it('keeps the action, the object and the type of clause in B1 work and study que
  }
  expect(wordLinks(task('must:study-page')).find(v=>v.token==='read')?.usage).toBeUndefined()
 })
+it('reads B1 deadlines, class instructions and office requests in their own contexts',()=>{
+ const items=entries.filter(i=>i.grade===3&&/^(help|digital|device|class|campus|office)-/.test(i.pattern??''))
+ expect(items).toHaveLength(1207)
+ for(const item of items){
+  const links=wordLinks(item)
+  for(const row of [links,...(item.alt??[]).map(en=>sentenceReading(item,en).links)]){
+   expect(row.filter(l=>l.ambiguous).map(l=>l.token),item.id).toEqual([])
+  }
+  if(item.pattern==='class-assign'){
+   expect(links.find(l=>l.token==='by')?.usage?.gloss).toBe('~까지')
+   expect(links.find(l=>l.token==='so')?.usage?.gloss).toBe('그래서')
+  }
+  if(item.pattern==='class-study')expect(sentenceReading(item,item.en).notes).toContainEqual({short:'fresh in our minds',long:'기억에 생생한'})
+  if(item.pattern==='office-free')expect(sentenceReading(item,item.en).notes).toContainEqual({short:'let me know',long:'제게 알려 주다'})
+  if(item.slot==='work-pay')expect([item.ko,item.literal].join(' ')).not.toContain('입금 내역')
+  if(item.pattern==='help-stuck')expect(item.ko).not.toContain('려고 해 보고')
+  if(item.pattern==='office-by'){
+   expect(item.ko).toMatch(/주실 수 있나요\?$/)
+   expect(askedItem(item,{...question(item,'write',baseItems),edition:undefined}).ko).toMatch(/수 있어요\?$/)
+  }
+ }
+ expect(sentenceReading(word('apple'),'She stood by the window.').links.find(l=>l.token==='by')?.item.ko).toBe('옆에')
+})
+it('applies the mobile phone cue to the device, not the phone number being entered',()=>{
+ const mobile=units.get('drill:digital-phone:doc-save|')!
+ const number=units.get('drill:digital-phone:device-number|')!
+ expect(wordLinks(mobile).find(l=>l.token==='phone')?.usage?.gloss).toBe('휴대폰')
+ expect(wordLinks(number).find(l=>l.token==='phone')?.usage).toBeUndefined()
+ expect(number.en).toContain('phone number on this device')
+})

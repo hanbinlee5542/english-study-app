@@ -1307,3 +1307,17 @@ test('G36 — mobile flow keeps the B1 save action in a paraphrase and after off
  expect((await current(page)).queue[0]).toEqual(q)
  await viewport(page)
 })
+test('G37 — mobile flow distinguishes the deadline from physical proximity in a B1 assignment',async({page})=>{
+ const target="I missed the last part of class, so I'm not sure whether we have to read the first page by Friday."
+ await startTyped(page,3,7,target,'drill:class-assign:study-page')
+ await page.getByLabel('내 답').fill(target)
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await button(page,'자세한 해설').click()
+ const body=page.locator('.explain-body').first()
+ await expect(body).toContainText('금요일까지')
+ await expect(body).toContainText('by · ~까지')
+ await expect(body).toContainText('so · 그래서')
+ await expect(body.locator('.word-links').first()).not.toContainText('옆에')
+ await viewport(page)
+})

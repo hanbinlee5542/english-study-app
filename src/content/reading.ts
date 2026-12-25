@@ -249,6 +249,12 @@ const contextPairs:[RegExp,string][]=[
  [/\bair quality\b/gi,'대기질'],
  [/\bwater quality\b/gi,'수질'],
  [/\bstreet lighting\b/gi,'가로등 조명'],
+ [/\b(let me know)(?= when this .+ goes on sale\.$)/gi,'제게 알려 주다'],
+ [/\bgoes on sale(?=\.$)/gi,'할인 판매를 시작하다'],
+ [/\balong with(?= the box\.$)/gi,'~와 함께'],
+ [/\bjust as(?= I was about to leave,)/gi,'막 ~하려는 바로 그때'],
+ [/\b(?:I didn't have|I had) my .+ (with me)(?= when I went through security,|\.$)/gi,'내가 지니고'],
+ [/\bbe back(?= to pick it up tomorrow\?)/gi,'다시 오다'],
  [/\bmove on to(?= the next step\b)/gi,'~로 넘어가다'],
  [/\bmeeting minutes\b/gi,'회의록'],
  [/\bprice quote\b/gi,'견적서'],
@@ -452,6 +458,22 @@ const usageByFrame=new Map<string,Map<string,string>>([
  ['people-books',new Map([['career','진로'],['with','~와 나눈']])],
  ['people-cv',new Map([['us','저희에게'],['please','~해 주세요'],['your','본인의']])],
  ['people-shadow',new Map([['project','과제'],['job','하는 일']])],
+ ['shop-last',new Map([['if','~인지']])],
+ ['shop-buyer',new Map([['what','~하는 것']])],
+ ['shop-stock',new Map([['please','~해 주세요'],['when','~할 때']])],
+ ['shop-refund',new Map([['back','다시'],['you','판매자에게']])],
+ ['shop-website',new Map([['in person','실제로 보면'],['from','~와 비교해'],['way','모습'],['in','~에서'],['on','~에'],['your','판매자 측의']])],
+ ['shop-cart',new Map([['online','온라인으로']])],
+ ['shop-gift-slip',new Map([['who','앞의 친구를 설명하는 말'],['for','~에 대한'],['to','~에게']])],
+ ['shop-power',new Map([['can','~해 주실 수 있나요']])],
+ ['shop-warranty',new Map([['cover','보증 범위에 포함하다'],['by','~에 의해'],['for','~에 대한']])],
+ ['shop-door',new Map([['fit','크기가 맞아 들어가다']])],
+ ['shop-space',new Map([['fit','크기가 맞아 들어가다'],['need','~해야 하다']])],
+ ['object-distract',new Map([['leave','두고 오다'],['for','~의 값으로'],['to','~와']])],
+ ['object-found',new Map([['leave','놓아두다'],['where','~한 곳에'],['search','뒤지다'],['for','~을 찾으려고']])],
+ ['object-assist',new Map([['them','그 사람에게']])],
+ ['object-disappeared',new Map([['security','보안 검색대'],['go','지나다']])],
+ ['object-talk',new Map([['leave','두고 가다']])],
 ])
 function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boolean){
  const gloss=usageByFrame.get(pattern)?.get(lemma)
@@ -625,6 +647,7 @@ function equivalentPattern(item:Item,en:string){
  if(item.pattern==='task-done'&&item.alt?.includes(en)&&en.startsWith('Have you ')&&en.endsWith(' yet?'))return item.pattern
  if(item.pattern==='task-mind'&&item.alt?.includes(en)&&en.startsWith('Could you ')&&en.endsWith(' before you leave?'))return item.pattern
  if(item.alt?.includes(en)){
+  if(item.pattern==='shop-power'&&en===item.en.replace(/turn (this .+) on\?$/,'turn on $1?'))return item.pattern
   if(item.pattern==='debate-suggest'&&en===item.en.replace(/^Let's discuss /,"Let's talk about "))return item.pattern
   if(item.pattern==='debate-subject'&&en===item.en.replace(/^It's /,'It is '))return item.pattern
   if(item.pattern==='debate-recommend'&&en===item.en.replace('an article about ','an article on '))return item.pattern

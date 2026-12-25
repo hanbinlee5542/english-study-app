@@ -1378,3 +1378,6 @@ checkReviewedWriting('G40 — mobile flow distinguishes moving in from crossing 
 checkReviewedWriting('G41 — mobile flow reviews the topic of a meeting about employment',
  'drill:debate-raise:job-security',5,'Who brought up job security at the meeting?',
  ['화제로 꺼내다','security · 안정성','고용 안정'])
+checkReviewedWriting('G42 — mobile flow distinguishes an actual product from how it looks on the website',
+ 'drill:shop-website:shop-fan',7,'This fan looks a little different in person from the way it looked in the photos on your website.',
+ ['in person · 실제로 보면','way · 모습','fan · 선풍기'])

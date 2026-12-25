@@ -10,7 +10,7 @@ turn on||it;them;light;lights;tv;television;phone;fan;laptop;computer;radio;musi
 turn off||it;them;light;lights;tv;television;phone;fan;computer;radio;music;heater;oven;camera;microphone;air conditioner;notifications
 shut down||it;them;computer;computers;laptop;system;device
 plug in||it;them;phone;charger;laptop;computer;cable;device
-try on||it;them;shoes;coat;dress;shirt;hat;jacket;sweater;jeans;pants;skirt;boots;suit;new shoes;t-shirt;hoodie;uniform;raincoat;baseball cap;cap;belt;ring;watch;scarf;tie;cardigan;vest;blouse;swimsuit;apron;helmet;necklace;bracelet
+try on||it;them;shoes;coat;dress;shirt;hat;jacket;sweater;jeans;pants;skirt;boots;suit;new shoes;t-shirt;hoodie;uniform;raincoat;baseball cap;cap;belt;ring;watch;scarf;tie;cardigan;vest;blouse;swimsuit;apron;helmet;necklace;bracelet;parka;blazer;turtleneck;windbreaker
 look up||it;them;word;words;name;number;address;meaning;phrase;new words
 turn in||it;them;paper;papers;essay;essay draft;homework;assignment;assignments;report;forms;form
 point out||it;them;mistake;mistakes;error;errors;problem

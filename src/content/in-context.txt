@@ -2591,3 +2591,4 @@ volunteer|자원봉사|@=volunteering matters;about @=volunteering;on @=voluntee
 florist|플로리스트|a @
 sound|음향|a @ engineer
 resume|이력서 · /ˈrɛzəmeɪ/|us your @ $
+this|이|@ parka/blazer/turtleneck/windbreaker;@ air purifier

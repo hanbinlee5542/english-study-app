@@ -1261,3 +1261,33 @@ it('ties B1 topics and job descriptions to the right role, recipient and alterna
  }
  expect(sentenceReading(word('apple'),'It is about five dollars.').links.find(l=>l.token==='about')?.item.ko).not.toBe('관하여')
 })
+it('checks B1 shop and lost property prompts including particles on either side of the noun',()=>{
+ const rows=entries.filter(i=>i.grade===3&&/^(shop|object)-/.test(i.pattern??''))
+ expect(rows).toHaveLength(1191)
+ for(const i of rows){
+  const primary=wordLinks(i)
+  for(const ls of [primary,...(i.alt??[]).map(en=>sentenceReading(i,en).links)]){
+   expect(ls.filter(l=>l.ambiguous).map(l=>l.token),i.id).toEqual([])
+   if(i.pattern==='shop-try')expect(ls.some(l=>l.item.en==='try on'&&l.item.ko==='입어 보다')).toBe(true)
+   if(i.pattern==='shop-power'){
+    expect(ls.some(l=>l.item.en==='turn on'&&l.item.ko==='켜다')).toBe(true)
+    expect(ls.find(l=>l.token==='Can')?.usage?.gloss).toBe('~해 주실 수 있나요')
+   }
+  }
+  const gloss=(token:string)=>primary.find(l=>l.token===token)?.usage?.gloss
+  if(i.pattern==='shop-last')expect(gloss('if')).toBe('~인지')
+  if(i.pattern==='shop-website'){
+   expect(gloss('in person')).toBe('실제로 보면')
+   expect(gloss('way')).toBe('모습')
+  }
+  if(i.pattern==='object-found'){
+   expect(i.ko).toContain('여기저기 샅샅이')
+   expect(i.literal).toContain('여기저기 샅샅이')
+   expect(gloss('left')).toBe('놓아두다')
+  }
+  if(i.pattern==='object-assist')expect(gloss('them')).toBe('그 사람에게')
+ }
+ const key=lookup.get('drill:object-found:mine-key')!
+ expect(askedItem(key,{...question(key,'write',baseItems),edition:undefined}).ko).toContain('온 곳을 뒤진')
+ expect(sentenceReading(key,'Please come with me.').notes.some(n=>n.long==='내가 지니고')).toBe(false)
+})

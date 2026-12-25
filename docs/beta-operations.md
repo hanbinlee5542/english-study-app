@@ -34,6 +34,8 @@
 
 이미 만든 후보가 있으면 `pnpm run beta:status`부터 실행한다. 기존 결과는 `.local/candidate.json`이 가리키는 `.local/editions/<후보 식별자>/results`에 있다. 현재 Git HEAD가 문서 작성으로 바뀌어도 배포 대상 소스와 파일이 같으면 그 후보를 유지한다. 실제 코드·설정·자료를 변경했을 때만 새 후보를 만든다.
 
+판정 도구만 변경했다면 `scripts/beta-candidate.mjs`의 `reviewFiles` 네 파일 안에서 커밋된 변경인지 확인한다. 이때 앱 빌드는 그대로 두고 `pnpm run beta:verify unit`으로 판정 도구 변경분이 반영된 전체 단위·통합 시험을 다시 실행한다. 변경된 판정 도구와 일치하는 `review` 값이 없으면 이전 시험 기록은 인정하지 않는다. 앱, 배포 파일, 콘텐츠, Worker, 정책이나 빌드 입력이 바뀐 경우에는 이 절차로 기존 후보에 대한 검사를 대체할 수 없다.
+
 ```powershell
 pnpm run beta:build
 pnpm run beta:verify
@@ -79,15 +81,29 @@ node scripts/check-beta-browsers.mjs
 | `check-https`, `beta-https` | `pnpm run beta:sites`가 두 실제 주소를 재점검하고 생성한다. |
 | `external-mail` | 지정한 외부 메일 수신, 요청한 창의 1회 인증 성공, 실수신 시간과 받은편지함 분류 |
 | `invited-study` | 지정 계정이 시험판에서 학습을 시작하고 문제를 푼 뒤 재실행해 진도와 저장·전송을 확인한다. 정상 계정의 초대 관리 접근 차단도 확인한다. |
-| `two-device-sync` | 같은 계정의 PC·휴대폰으로 각각 오프라인에서 풀이 후 역순 연결, 재동기화, 미전송 0건과 최초 성적·오답·진도·메모의 누락 및 중복 여부 |
+| `two-device-sync` | 기본 시험은 PC·휴대폰에서 각각 오프라인으로 풀이한 뒤 역순으로 연결해 최초 성적·오답·진도·메모의 누락 및 중복 여부를 확인한다. 이번 첫 베타는 아래의 실기기 시험 범위를 적용한다. |
+| `two-device-online` | 같은 계정으로 PC → 휴대폰과 휴대폰 → PC 양방향을 확인한다. 각 방향의 실제 기기 표시와 서버 집계를 대조하고 `pcToPhone`, `phoneToPc` 둘 다 확인해야 한다. |
+| `offline-deferral` | 운영자가 명시적으로 실기기 오프라인 시험을 미룬 사실과 대상 후보를 기록한다. 이 기록에는 통과 표시를 넣지 않는다. |
 | `operator` | 운영자 로그인, 실제 등록한 대상의 상태, 명단 관리와 권한 거절 확인. 중복·회수·재초대는 승인된 시험 대상에서만 추가로 확인한다. |
 | `free-tier` | 계정의 무료 사용 상태, 발송 가능 상태, 메일·요청·저장·전송량의 잔여 한도 확인 |
-| `iphone-browser`, `iphone-installed` | 실제 iPhone Safari와 홈 화면 설치판 각각의 기기·OS 및 아래 여섯 동작 |
-| `android-browser`, `android-installed` | 실제 Android Chrome과 홈 화면 설치판 각각의 기기·OS 및 아래 여섯 동작 |
+| `iphone-browser`, `iphone-installed` | 실제 iPhone Safari와 홈 화면 앱 각각의 기기·OS 및 해당 범위의 필수 동작 |
+| `android-browser`, `android-installed` | 실제 Android Chrome과 홈 화면 앱 각각의 기기·OS 및 해당 범위의 필수 동작 |
 
-실기기에서는 로그인, 대표 학습, 듣기, 마이크 권한 거부 후 대체 학습, 화면 잠금 후 복귀, 기기 저장 완료 후 오프라인 재실행을 확인한다. 사용자가 지원할 수 없는 기기는 미확인으로 남긴다. 두 기기 시험은 동일한 시험 계정을 쓰고 로컬 개발 기록을 자동 이관하지 않는다.
+### 첫 베타의 실기기 시험 범위
 
-[판정 코드](../scripts/beta-eligibility.ts)는 결과 폴더의 같은 이름을 가진 원본과 JSON을 짝지어 검사한다. 자동 시험은 `.log`, 나머지는 `.txt`이다. JSON 필드는 `candidate`(후보 식별자), `at`(확인 시각 UTC), `passed`, `hash`(원본 바이트의 SHA-256)다. 자동 시험에는 `tests`를 추가한다. 실기기는 `model`, `os`, `browser`, `installed`, `signIn`, `study`, `listening`, `deniedMic`, `resume`, `offline`을 함께 기록한다. `installed`는 실제 실행 방식에 따라 달라진다. 다른 후보에서 확인한 기록은 복사하지 않는다.
+2026-12-25 운영자가 첫 지인 베타의 T06 중 오프라인 재실행과 T07 중 오프라인 역순 병합을 실제로 이용할 때까지 미뤘다. 이 결정은 두 시험의 실기기 시행 시점에만 적용한다. T08의 권한 유효기간, 회수 차단, 미전송 기록 보존과 자동 회귀 시험은 유지한다.
+
+실기기 네 환경에서 로그인, 대표 학습, 듣기, 마이크 권한 거부 후 대체 학습, 화면 잠금 후 복귀를 각각 확인한다. iPhone이 없으면 두 환경 모두 미확인으로 남겨 개방을 보류한다. 같은 시험 계정으로 실제 PC와 휴대폰 사이의 온라인 양방향 동기화를 확인한다. 개발용 기록은 자동 이관하지 않는다.
+
+미룬 항목은 `offline-deferral.txt`와 짝을 이룬 JSON에 `candidate`, `at`, `hash`, `status="deferred"`, `scope="first-intro"`, `checks=["offline-reopen","two-device-sync"]`로 기록한다. 이 기록이 유효할 때만 첫 베타의 온라인 범위를 적용한다. `beta:status`의 `deferred`는 미실시 목록이다. 이전에 실제 오프라인 재실행까지 끝난 기기는 기존 근거를 유지한다. 보류 기록이 없거나 후속 배포라면 기본 여섯 동작과 오프라인 역순 병합을 검사한다.
+
+[판정 코드](../scripts/beta-eligibility.ts)는 결과 폴더의 같은 이름을 가진 원본과 JSON을 짝지어 검사한다. 자동 시험은 `.log`, 나머지는 `.txt`이다. 시험 JSON 필드는 `candidate`(후보 식별자), `at`(확인 시각 UTC), `passed`, `hash`(원본 바이트의 SHA-256)다. 자동 시험에는 `tests`를 추가한다. 실기기는 `model`, `os`, `browser`, `installed`, `signIn`, `study`, `listening`, `deniedMic`, `resume`, `offline`을 함께 기록한다. 온라인 다섯 동작만 통과한 경우 `scope="online"`과 `offline="deferred"`를 함께 적는다. `installed`는 실제 실행 방식에 따라 달라진다. 다른 후보에서 확인한 기록은 복사하지 않는다.
+
+### 첫 인증과 기록 확인
+
+지인용 주소에서 초대된 이메일로 인증한다. 홈 화면에 설치할 사람은 아이콘으로 연 뒤 인증하면 같은 앱에서 로그인 상태를 이어 쓰기 쉽다. 같은 브라우저나 앱에서는 저장된 로그인을 자동 갱신하면서 서버에서 초대 권한을 확인한다. 로그아웃, 앱·사이트 데이터 삭제, 로그인 갱신 실패 또는 저장소가 분리된 환경에서는 다시 인증해야 할 수 있다. 168시간은 마지막 권한 확인 이후 오프라인으로 학습할 수 있는 상한이다.
+
+풀이·진도·복습 기록·메모는 기기에 먼저 저장하고 연결되면 계정별로 동기화한다. 설정 → 계정에서 ‘미전송 0건’과 마지막 완료 시각을 확인한다. 다른 기기에서 이어갈 때는 같은 이메일을 사용한다. 미전송이 남으면 인터넷에 연결해 ‘지금 동기화’를 실행하고 저장 완료 전까지 앱 데이터를 지우지 않는다.
 
 ## 4. 실제 개방과 복구
 

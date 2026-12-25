@@ -702,7 +702,7 @@
 3	음식	명사	vitamin	비타민	ˈvaɪtəmən		Which vitamins are in this juice?	이 주스에는 어떤 비타민이 들어 있나요?
 3	음식	명사	calorie	열량/칼로리	ˈkælɚi		The menu shows how many calories are in each dish.	메뉴에 음식마다 열량이 표시돼 있어요.
 3	음식	명사	appetite	식욕	ˈæpəˌtaɪt		That long walk gave me quite an appetite.	한참 걸었더니 입맛이 확 도네요.	work up an appetite도 몸을 움직여 배가 고파졌다는 표현이에요.
-3	음식	명사	vegetarian	채식주의자	ˌvɛdʒəˈtɛˌɹiən		I'm a vegetarian, and my sister is a vegan.	저는 채식주의자이고 여동생은 완전 채식주의자예요.	사람을 말할 때는 두 단어 모두 앞에 a를 붙일 수 있어요.
+3	음식	명사	vegetarian	채식주의자	ˌvɛdʒəˈtɛɹiən		I'm a vegetarian, and my sister is a vegan.	저는 채식주의자이고 여동생은 완전 채식주의자예요.	사람을 말할 때는 두 단어 모두 앞에 a를 붙일 수 있어요.
 3	음식	명사	vegan	완전 채식주의자	ˈviɡən		I'm a vegetarian, and my sister is a vegan.	저는 채식주의자이고 여동생은 완전 채식주의자예요.
 3	음식	명사	blender	믹서기	ˈblɛndɚ		Use a blender to make the soup smooth.	수프가 부드러워지도록 믹서기로 갈아 주세요.	make 뒤에 대상을 말하고 그 결과를 형용사로 붙여요.
 3	음식	명사	microwave	전자레인지	ˈmaɪkɹəˌweɪv		Can I heat this up in the microwave?	이거 전자레인지에 데워도 될까요?	heat it up은 음식을 데운다는 말이에요.
@@ -885,7 +885,7 @@
 3	쇼핑	명사	aisle	통로	aɪl		Which aisle is the cereal in?	시리얼은 몇 번 통로에 있나요?	마트에서는 진열대 사이의 통로를 뜻해요. 비행기에서는 aisle seat가 통로 쪽 좌석이에요.
 3	쇼핑	명사	cashback	현금 환급	ˈkæʃˌbæk		Do I get cashback on online orders too?	온라인 주문도 현금으로 일부 돌려받나요?
 3	쇼핑/직장	명사	option	선택권/선택지/대안/선택 사항	ˈɑpʃən	[["3","쇼핑/직장","명사","선택권/선택지/대안/선택 사항","가능한 여러 가지 방법","We still have one more option.","아직 선택지가 하나 더 있어요.",""],["3","기술","명사","옵션/선택 사항/선택지","제품의 추가 기능","A larger battery is an option.","더 큰 배터리는 선택할 수 있는 옵션이에요.",""],["4","기술","명사","선택 항목/선택지/옵션/항목","설정 화면","Select the first option on the menu.","메뉴에서 첫 번째 항목을 선택하세요.",""]]
-2	학교	동사	review	복습하다/다시 공부하다/다시 살펴보다	ˌɹiˈvju	[["2","학교","동사","복습하다/다시 공부하다/다시 살펴보다","시험을 준비할 때","Let's review yesterday's lesson.","어제 배운 내용을 복습해요.",""],["3","쇼핑","명사","후기/리뷰/사용 후기/평가","상품 사용 경험","I wrote a review of the headphones.","헤드폰 사용 후기를 썼어요.",""],["3","직장","동사","검토하다/살펴보다/확인하다","계약서에 서명하기 전","Could you review the agreement?","합의서를 검토해 주시겠어요?",""],["3","직장","명사","검토/검토 과정/심사","처리 중인 서류","Your application is under review.","신청서를 검토하고 있어요.",""]]
+2	학교	동사	review	복습하다/다시 공부하다/다시 살펴보다	ɹɪˈvju	[["2","학교","동사","복습하다/다시 공부하다/다시 살펴보다","시험을 준비할 때","Let's review yesterday's lesson.","어제 배운 내용을 복습해요.",""],["3","쇼핑","명사","후기/리뷰/사용 후기/평가","상품 사용 경험","I wrote a review of the headphones.","헤드폰 사용 후기를 썼어요.",""],["3","직장","동사","검토하다/살펴보다/확인하다","계약서에 서명하기 전","Could you review the agreement?","합의서를 검토해 주시겠어요?",""],["3","직장","명사","검토/검토 과정/심사","처리 중인 서류","Your application is under review.","신청서를 검토하고 있어요.",""]]
 3	쇼핑	명사	quantity	수량	ˈkwɑntəti		How do I change the quantity in my cart?	장바구니에 담은 상품의 수량을 어떻게 바꾸나요?
 3	쇼핑	명사	trend	추세/유행	tɹɛnd		Wide pants are a popular trend this year.	올해는 통이 넓은 바지가 유행이에요.
 3	쇼핑	명사	goods	상품/물품	ɡʊdz		The store sells handmade leather goods.	그 가게에서는 수제 가죽 제품을 팔아요.	상품을 뜻할 때는 goods처럼 복수형으로 써요.
@@ -1327,7 +1327,7 @@
 2	취미	명사	episode	회차/에피소드/한 회/한 편	ˈɛpəˌsoʊd		Have you seen the first episode of this series?	이 시리즈의 첫 회를 보셨어요?
 2	취미	명사	drama	드라마/연극/극/연극 작품	ˈdɹɑmə		She played the main role in a TV drama.	그녀는 TV 드라마에서 주연을 맡았어요.
 2	취미	명사	comedy	코미디/희극	ˈkɑmədi		Let's watch a comedy tonight.	오늘 밤에는 코미디 영화 보자.
-2	취미	명사	act	연기/공연	ækt	[["2","취미","명사","연기/공연","무대에서 보여 주는 재주","Their comedy act made everyone laugh.","그들의 코미디 연기를 보고 다들 웃었어요.",""],["2","취미","동사","연기하다/출연하다/배역을 맡다/연기를 하다","연극에서 배역을 맡을 때","I'd like to act in a play.","연극에 출연하고 싶어요.",""],["3","사회/감정","명사","행동/행위","선의를 보이는 일","It was a small act of kindness.","작은 친절을 베푼 행동이었어요.",""],["3","일상/사회","동사","행동하다/조치를 취하다","필요한 일에 바로 나설 때","We have to act quickly.","우리는 빨리 조치를 취해야 해요.",""],["4","사회","명사","법률/법/법령","의회가 통과시킨 규정","Congress passed a new act last year.","의회는 작년에 새 법률을 통과시켰어요.",""]]
+2	취미	명사	act	연기/공연	ækt	[["2","취미","명사","연기/공연","무대에서 보여 주는 재주","Their comedy act made everyone laugh.","그들의 코미디 연기를 보고 다들 웃었어요.",""],["2","취미","동사","연기하다/출연하다/배역을 맡다/연기를 하다","연극에서 배역을 맡을 때","I'd like to act in a play.","연극에 출연하고 싶어요.",""],["3","사회/감정","명사","행동/행위","선의를 보이는 일","It was a small act of kindness.","작은 친절을 베푼 거였어요.",""],["3","일상/사회","동사","행동하다/조치를 취하다","필요한 일에 바로 나설 때","We have to act quickly.","우리는 빨리 조치를 취해야 해요.",""],["4","사회","명사","법률/법/법령","의회가 통과시킨 규정","Congress passed a new act last year.","의회는 작년에 새 법률을 통과시켰어요.",""]]
 0	취미/자연	명사	star	별/인기인	stɑɹ		We saw the moon and the stars.	우리는 달과 별을 봤어요.
 2	취미/감정	명사	talent	재능/소질/재주	ˈtælənt		She showed musical talent at an early age.	그녀는 어린 나이에 음악적 재능을 보였어요.
 2	취미	명사	musician	음악가/음악인/뮤지션	mjuˈzɪʃən		Local musicians perform here every Friday.	지역 음악가들이 금요일마다 이곳에서 공연해요.
@@ -1991,7 +1991,7 @@
 3	직장	명사	shift	교대 근무/근무 시간/근무조	ʃɪft	[["3","직장","명사","교대 근무/근무 시간/근무조","야간 또는 주간 근무","I'm on the night shift this week.","이번 주에는 야간 근무예요.",""],["3","사회","명사","변화/전환/이동","여론이나 흐름의 차이","We noticed a shift in public opinion.","우리는 여론의 변화를 알아차렸어요.",""],["3","사회/직장","동사","바뀌다/바꾸다/이동하다/옮기다","관점이나 방향이 달라질 때","Public opinion can shift quickly.","여론은 빠르게 바뀔 수 있어요.",""]]
 3	직장	명사	workload	업무량	ˈwɝˌkloʊd		Can we split the workload more evenly?	업무량을 좀 더 고르게 나눌 수 있을까요?
 3	직장	명사	overtime	초과 근무	ˈoʊvɚˌtaɪm		Do you get paid extra for working overtime?	초과 근무를 하면 수당을 따로 받으세요?	work overtime은 정해진 시간보다 더 일한다는 뜻이에요.	overtime pay 초과 근무 수당
-3	직장	명사	contract	계약/계약서	ˈkɑntrækt	[["3","직장","명사","계약/계약서","서명","I haven't signed the contract yet.","아직 계약서에 서명하지 않았어요.","ˈkɑntrækt"],["4","자연","동사","수축하다/줄어들다","온도에 따른 부피 변화","Most metals contract as they cool.","대부분의 금속은 식으면서 수축해요.","kənˈtrækt"]]
+3	직장	명사	contract	계약/계약서	ˈkɑntɹækt	[["3","직장","명사","계약/계약서","서명","I haven't signed the contract yet.","아직 계약서에 서명하지 않았어요.","ˈkɑntɹækt"],["4","자연","동사","수축하다/줄어들다","온도에 따른 부피 변화","Most metals contract as they cool.","대부분의 금속은 식으면서 수축해요.","kənˈtrækt"]]
 3	직장	명사	agreement	합의/협정	əˈɡɹimənt		We finally reached an agreement on the price.	마침내 가격에 합의했어요.	합의한 사안은 on 뒤에, 상대방은 with 뒤에 넣어요.
 3	직장/여행	명사	arrangement	준비/주선/준비 사항	ɚˈeɪndʒmənt	[["3","직장/여행","명사","준비/주선/준비 사항","출장 전 항공편과 숙소를 정할 때","I'll make the travel arrangements.","출장 준비는 제가 할게요.",""],["3","직장/일상","명사","합의/약속/협의","두 사람이 정한 조건","We have an arrangement to share the office.","우리는 사무실을 함께 쓰기로 합의했어요.",""],["3","취미/일상","명사","배열/배치/장식","꽃을 보기 좋게 꾸며 놓은 것","I love the flower arrangement by the window.","창가의 꽃꽂이 장식이 정말 마음에 들어요.",""]]
 3	직장	명사	agenda	의제/안건	əˈdʒɛndə		Can we add one more item to the agenda?	회의 안건을 하나 더 추가해도 될까요?	안건에 올라 있는 내용은 on the agenda라고 해요.
@@ -2556,7 +2556,7 @@
 3	건강	명사	itch	가려움	ɪtʃ		Could you scratch that itch on my back?	등이 가려운데 좀 긁어 주실래요?
 3	건강/감정	명사	stress	스트레스	stɹɛs		Planning our meals ahead of time helps lessen the stress of a busy week.	식단을 미리 짜 두면 바쁜 한 주의 스트레스를 덜 수 있어요.
 3	건강	명사	fat	지방	fæt		How much fat is in a serving of this yogurt?	이 요구르트 1회 제공량에는 지방이 얼마나 들어 있나요?
-3	건강	명사	recovery	회복	ɹɪˈkʌvɹi		How's your recovery going after the surgery?	수술 후 회복은 잘되고 있어요?	recovery는 회복이라는 명사이고 recover는 회복하다는 동사예요.
+3	건강	명사	recovery	회복	ɹɪˈkʌvɚi		How's your recovery going after the surgery?	수술 후 회복은 잘되고 있어요?	명사 recovery는 ‘회복’, 동사 recover는 ‘회복하다’라는 뜻이에요.
 3	건강	명사	treatment	치료	ˈtɹitmənt		She travels to the city twice a month for treatment.	그분은 치료를 받으러 한 달에 두 번 도시로 가요.
 2	건강/감정	명사	care	돌봄/보살핌/관리/간호	kɛɹ	[["2","건강/감정","명사","돌봄/보살핌/관리/간호","아픈 동물의 회복","The puppy needs special care.","강아지에게 특별한 돌봄이 필요해요.",""],["2","감정/사회","동사","신경 쓰다/관심을 갖다/중요하게 생각하다/마음에 두다/관심을 가지다/중시하다","상대의 의견을 가볍게 넘기지 않을 때","I care about your opinion.","나는 네 의견을 중요하게 생각해.",""],["2","일상/건강","동사","돌보다/보살피다/간호하다/챙기다/돌봐 주다","가족과 함께 지낼 때","I care for my father at home.","저는 집에서 아버지를 돌봐요.",""]]
 3	건강	명사	surgery	수술/외과	ˈsɝdʒɚi		How's your recovery going after the surgery?	수술 후 회복은 잘되고 있어요?
@@ -2567,7 +2567,7 @@
 3	건강	명사	painkiller	진통제	ˈpeɪnˌkɪlɚ		The nurse asked when I last took a painkiller.	간호사 선생님이 마지막으로 진통제를 먹은 게 언제냐고 물어보셨어요.
 3	건강	명사	vaccine	백신	ˌvækˈsin		Is the flu vaccine available here?	여기서 독감 백신을 맞을 수 있나요?
 3	건강	명사	injection	주사	ˌɪnˈdʒɛkʃən		I looked away during the injection.	주사를 맞는 동안 고개를 돌렸어요.
-3	건강	명사	checkup	건강 검진/검진	ˈtʃɛˌkʌp		I'd like to schedule my annual checkup.	정기 건강 검진을 예약하고 싶어요.	명사 checkup은 붙여 써요. 상태를 확인하다는 동사 표현은 check up on으로 띄어 써요.
+3	건강	명사	checkup	건강 검진/검진	ˈtʃɛkʌp		I'd like to schedule my annual checkup.	연례 건강 검진을 예약하고 싶어요.	명사 checkup은 붙여 쓰고, ‘상태를 확인하다’라는 뜻의 check up on은 띄어 써요.
 3	건강	명사	thermometer	체온계/온도계	θɚˈmɑmətɚ		Did you pack the thermometer?	체온계 챙겼어요?
 3	건강	명사	wheelchair	휠체어	ˈwilˌtʃɛɹ		Is there enough room here for a wheelchair?	여기 휠체어가 들어갈 공간이 충분한가요?
 2	건강/자연	명사	daylight	햇빛/일광/낮의 햇빛/낮의 빛	ˈdeɪˌlaɪt		There's still enough daylight for a walk.	아직 날이 밝아서 산책할 수 있어요.
@@ -2837,7 +2837,7 @@
 3	감정/사회	명사	truth	진실/사실	tɹuθ		I appreciated her honesty even though the truth was hard to hear.	진실을 듣기는 힘들었지만 솔직하게 말해 줘서 고마웠어요.
 3	감정	명사	fault	잘못/결점	fɔlt		It's my fault that we missed the bus.	버스를 놓친 건 제 잘못이에요.	잘못한 사람을 나타낼 때는 my fault, your fault처럼 소유격을 붙여요.
 3	감정	명사	blame	책임/비난/잘못	bleɪm	[["3","감정","명사","책임/비난/잘못","실수 뒤의 대응","I'll take the blame for the mistake.","그 실수에 대한 책임은 제가 질게요.",""],["3","감정","동사","탓하다/비난하다/나무라다","누구의 잘못인지 따질 때","Don't blame yourself.","자기 탓을 하지 마세요.",""]]
-3	감정	명사	apology	사과	əˈpɑləˌdʒi		I owe you an apology for what I said yesterday.	어제 한 말에 대해 너한테 사과해야 해.	owe someone an apology는 자기 잘못을 인정하며 말을 꺼낼 때 유용해요.
+3	감정	명사	apology	사과	əˈpɑlədʒi		I owe you an apology for what I said yesterday.	어제 한 말에 대해 너한테 사과해야 해.	owe someone an apology는 자기 잘못을 인정하며 말을 꺼낼 때 유용해요.
 3	감정	명사	regret	후회/유감/아쉬움	ɹəˈɡɹɛt	[["3","감정","명사","후회/유감/아쉬움","지난 일을 돌아볼 때","My only regret is leaving early.","일찍 자리를 뜬 게 유일하게 후회돼요.",""],["3","감정","동사","후회하다/유감으로 여기다/뉘우치다","돌이키고 싶은 일","I regret saying that.","그 말을 한 게 후회돼요.",""]]
 3	감정	명사	doubt	의심/의문/의구심	daʊt	[["3","감정","명사","의심/의문/의구심","확실함을 표현할 때","There's no doubt about it.","그건 의심의 여지가 없어요.",""],["3","감정","동사","의심하다/의문을 갖다/미심쩍어하다","가능성을 낮게 볼 때","I doubt he'll be on time.","그가 제시간에 올지 의심스러워요.",""]]
 3	감정	명사	shock	충격/놀라움	ʃɑk	[["3","감정","명사","충격/놀라움","뜻밖의 소식에 대한 반응","The news came as a shock.","그 소식은 충격으로 다가왔어요.",""],["3","감정","동사","충격을 주다/놀라게 하다/충격에 빠뜨리다","예상 밖의 반응을 일으킬 때","The ending might shock you.","결말을 보고 충격을 받을지도 몰라요.",""]]
@@ -3615,7 +3615,7 @@
 3	사회	명사	citizen	시민/국민	ˈsɪtəzən		Every citizen was invited to the town meeting.	시민 모두가 마을 회의에 초대받았어요.	every 뒤에는 단수 명사를 쓰고 동사도 단수에 맞춰요.
 3	사회	명사	resident	주민/거주자	ˈɹɛzɪdənt		Local residents grow vegetables in the community garden.	지역 주민들은 공동 텃밭에서 채소를 길러요.
 3	사회	명사	generation	세대	ˌdʒɛnɚˈeɪʃən		Three generations of my family live under one roof.	우리 가족은 세 세대가 한집에서 살아요.	live under one roof는 한집에 산다는 뜻이에요.
-3	사회/감정	명사	identity	정체성/자아	aɪˈdɛntɪˌti	[["3","사회/감정","명사","정체성/자아","내가 어떤 사람인지 스스로 이해하는 방식","Music is a big part of my identity.","음악은 제 정체성의 큰 부분을 차지해요.",""],["3","사회/기술","명사","신원/신분","본인인지 확인할 때","Please show your passport to confirm your identity.","신원을 확인할 수 있도록 여권을 보여 주세요.",""]]
+3	사회/감정	명사	identity	정체성/자아	aɪˈdɛntəti	[["3","사회/감정","명사","정체성/자아","내가 어떤 사람인지 스스로 이해하는 방식","Music is a big part of my identity.","음악은 제 정체성의 큰 부분을 차지해요.",""],["3","사회/기술","명사","신원/신분","본인인지 확인할 때","Please show your passport to confirm your identity.","신원을 확인할 수 있도록 여권을 보여 주세요.",""]]
 3	사회	명사	individual	개인/개개인	ˌɪndəˈvɪdʒəwəl	[["3","사회","명사","개인/개개인","조직을 구성하는 한 사람","Each individual has a different role.","개인마다 맡은 역할이 달라요.",""],["4","학교/기술/사회","형용사","개별적인/각각의/개인의","하나씩 따로 볼 때","We checked the individual parts.","부품을 하나씩 따로 확인했어요.",""]]
 3	사회	명사	humanity	인류/인간애	hjuˈmænɪti		Her kindness restored my faith in humanity.	그분의 친절 덕에 사람에 대한 믿음이 되살아났어요.
 3	사회	명사	origin	기원/출신	ˈɔɹədʒən		Do you know the origin of this expression?	이 표현이 어디에서 비롯됐는지 아세요?
@@ -4162,7 +4162,7 @@
 2	여행/직장	명사	confirmation	확인/확정/확인 연락/예약 확정	ˌkɑnfɚˈmeɪʃən	[["2","여행/직장","명사","확인/확정/확인 연락/예약 확정","일정이 결정되었다는 연락을 기다릴 때","We're waiting for confirmation of the date.","날짜가 확정됐다는 연락을 기다리고 있어요.",""],["2","여행/쇼핑","명사","확인서/예약 확인서/확인 메일/확인 문서/예약 확인 메일","호텔 프런트에서 보여 줄 예약 증빙","Show your booking confirmation at the front desk.","프런트에서 예약 확인서를 보여 주세요.",""]]
 2	여행	명사	carry-on	기내 반입 수하물/기내 수하물/기내 반입 가방/기내용 가방/휴대 수하물/기내 반입 짐	ˈkæɹiˌɑn		Is this bag small enough to be a carry-on?	이 가방은 기내에 들고 탈 수 있을 만큼 작은가요?	비행기에 직접 들고 타는 짐을 말해요. 항공사에 맡기는 짐은 checked baggage예요.	a carry-on bag 기내용 가방
 2	여행	명사	rail	철도/철로/기차/열차/철도 교통	ɹeɪl	[["2","여행","명사","철도/철로/기차/열차/철도 교통","역에서 출발해 선로를 따라가는 교통수단","We traveled across Canada by rail.","우리는 기차로 캐나다를 횡단했어요.",""],["2","일상/여행","명사","난간/손잡이/난간 손잡이","계단에서 손으로 잡는 부분","He held the rail as he walked down the stairs.","그는 난간을 잡고 계단을 내려갔어요.",""]]
-2	여행	명사	sleeper	침대칸/침대 열차/침대차/침대 객차/침대칸 열차	ˈslipɚ	[["2","여행","명사","침대칸/침대 열차/침대차/침대 객차/침대칸 열차","밤에 누워서 이동하는 기차","We booked a sleeper for the trip north.","북쪽으로 가는 여행길에 침대칸을 예약했어요.",""],["3","건강/일상","명사","자는 사람/잠을 자는 사람","어떤 식으로 잠드는지 설명할 때","I'm a light sleeper.","저는 잠귀가 밝아요.","","","평소 얼마나 깊이 자는지 앞에 형용사를 붙여 말할 수 있어요.","a heavy sleeper 잠귀가 어두운 사람"]]
+2	여행	명사	sleeper	침대칸/침대 열차/침대차/침대 객차/침대칸 열차	ˈslipɚ	[["2","여행","명사","침대칸/침대 열차/침대차/침대 객차/침대칸 열차","밤에 누워서 이동하는 기차","We booked a sleeper for the trip north.","북쪽으로 가는 여행길에 침대칸을 예약했어요.",""],["3","건강/일상","명사","자는 사람/잠을 자는 사람","잠이 깊은지 얕은지 설명할 때","I'm a light sleeper.","저는 잠귀가 밝아요.","","","평소 얼마나 깊이 자는지 앞에 형용사를 붙여 말할 수 있어요.","a heavy sleeper 잠귀가 어두운 사람"]]
 2	여행/일상	명사	spot	장소/자리/지점/곳	spɑt	[["2","여행/일상","명사","장소/자리/지점/곳","소풍을 하기 좋은 위치","This is a great spot for a picnic.","여기는 소풍하기 참 좋은 곳이에요.",""],["2","일상","명사","얼룩/반점/점/자국/얼룩점","셔츠에 무언가 튀어 색이 달라졌을 때","There's a dark spot on your shirt.","셔츠에 짙은 얼룩이 있어요.",""],["2","여행/쇼핑","명사","빈자리/자리/남은 자리/남은 좌석/빈 좌석","예약을 마감하기 전에 남은 인원을 확인할 때","Is there still a spot on the tour?","그 투어에 아직 한 명 더 참가할 수 있나요?",""],["2","건강","명사","부위/지점/곳/부분","통증이 어디에 있는지 가리킬 때","Show me the spot where it hurts.","어디가 아픈지 짚어 보세요.",""],["3","여행/일상","동사","발견하다/알아보다/찾아내다","많은 사람 사이에서 친구를 찾을 때","Can you spot me in this photo?","이 사진에서 저를 찾아낼 수 있나요?",""]]
 2	여행/직장	명사	slot	시간대/예약 시간/시간/예약 시간대/예약 가능 시간	slɑt	[["2","여행/직장","명사","시간대/예약 시간/시간/예약 시간대/예약 가능 시간","예약 가능한 때를 고를 때","Is the morning slot still open?","오전 시간대에 아직 자리가 있나요?",""],["3","일상/기술","명사","투입구/홈/좁은 구멍/슬롯","기계에 카드를 끼우는 가느다란 부분","Please insert your card into the slot.","카드를 투입구에 넣어 주세요.",""]]
 2	여행	명사	waterfront	물가/해안가/수변/물가 지역	ˈwɔtɚˌfɹʌnt		Our hotel is right on the waterfront.	우리 호텔은 바로 물가에 있어요.	도시에서 바다나 호수, 강과 맞닿아 있는 지역이에요.
@@ -4517,7 +4517,7 @@
 3	쇼핑	명사	variety	다양성	vɚˈaɪəti		This market offers a wide variety of fresh fruit.	이 시장에는 신선한 과일이 아주 다양하게 나와요.
 2	취미	명사	substitute	교체 선수/후보 선수/대체 선수/교체 투입 선수/교체 요원	ˈsʌbstəˌtut	[["2","취미","명사","교체 선수/후보 선수/대체 선수/교체 투입 선수/교체 요원","경기 중 다른 선수를 대신해 투입되는 사람","He came on as a substitute.","그는 교체 선수로 들어갔어요.",""],["3","쇼핑","명사","대체품","원래 제품 대신 쓸 수 있는 물건이나 재료","Is there a cheaper substitute for this part?","이 부품을 대신할 더 저렴한 제품이 있나요?",""]]
 3	쇼핑	명사	imitation	모조품/모방	ˌɪməˈteɪʃən		At first I thought the necklace was an imitation.	처음에는 그 목걸이가 모조품인 줄 알았어요.
-3	쇼핑	명사	knockoff	모조품/복제품	ˈnɑˌkɔf		How can I tell if this bag is a knockoff?	이 가방이 가짜인지 어떻게 알 수 있나요?	일상 대화에서 유명 제품을 흉내 낸 물건을 가리켜요.
+3	쇼핑	명사	knockoff	모조품/복제품	ˈnɑkɑf		How can I tell if this bag is a knockoff?	이 가방이 가짜인지 어떻게 알 수 있나요?	일상 대화에서 유명 제품을 흉내 낸 물건을 가리켜요.
 3	쇼핑	명사	replica	복제품	ˈɹɛplɪkə		The gift shop sells a small replica of the statue.	기념품 가게에서 그 조각상을 작게 복제한 모형을 팔아요.
 3	쇼핑	명사	authenticity	진품 여부/진정성	ˌɔθənˈtɪsɪti		The seller provided a certificate of authenticity.	판매자가 정품 인증서를 제공했어요.
 3	쇼핑	명사	durability	내구성	dɚəˈbɪlɪti		I bought this backpack for its durability.	튼튼해서 이 배낭을 샀어요.	얼마나 잘 견디는지를 나타내는 명사예요. 형용사는 durable이에요.
@@ -7247,7 +7247,7 @@
 2	음식	명사	apricot	살구	ˈeɪpɹɪkɑt		She spread apricot jam on her toast.	그녀는 토스트에 살구 잼을 발랐어요.
 2	음식	명사	fig	무화과	fɪɡ		I cut a fresh fig in half.	생무화과 한 개를 반으로 잘랐어요.
 2	음식	명사	tangerine	귤/감귤/밀감	ˌtændʒɚˈin		I peeled a tangerine for my little brother.	남동생에게 귤을 하나 까 줬어요.
-3	음식	명사	marinade	재우는 양념/양념장	ˈmɛɹəneɪd		We made a simple marinade with lemon juice and oil.	레몬즙과 기름으로 간단한 양념장을 만들었어요.	재우는 양념은 marinade, 고기 등을 양념에 재우는 동사는 marinate예요.
+3	음식	명사	marinade	재우는 양념/양념장	ˌmɛɹɪˈneɪd		We made a simple marinade with lemon juice and oil.	레몬즙과 기름으로 간단한 양념장을 만들었어요.	재우는 양념은 marinade, 고기 등을 양념에 재우는 동사는 marinate예요.
 3	음식	명사	oregano	오레가노	ˌɔˈɹɛɡəˌnoʊ		I added dried oregano to the tomato sauce.	토마토소스에 말린 오레가노를 넣었어요.
 3	음식	명사	rosemary	로즈메리	ˈɹoʊzˌmɛɹi		These potatoes smell like fresh rosemary.	이 감자에서는 신선한 로즈메리 향이 나요.
 3	음식	명사	scallion	실파/쪽파/파	ˈskæljən		Cut the scallion into thin rings.	쪽파를 얇고 동그랗게 썰어 주세요.	미국에서 green onion이라고도 부르는 파예요.
@@ -7580,10 +7580,10 @@
 4	기술	명사	brace	버팀대/지지대	bɹeɪs		An extra brace keeps the shelf steady.	버팀대를 하나 더 대니 선반이 흔들리지 않아요.
 2	일상	명사	twenties	20대/이십 대	ˈtwɛntiz	[["2","일상","명사","20대/이십 대","사람의 나이를 열 살 단위로 말할 때","My sister is in her early twenties.","제 여동생은 20대 초반이에요.",""],["3","사회","명사","20년대/이십 년대","한 세기 안에서 어느 시기인지 말할 때","They built this theater in the twenties.","이 극장은 20년대에 지었어요.",""],["3","자연","명사","20도대/20~29도/20도에서 29도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","The temperature dropped into the twenties overnight.","밤사이 기온이 20도대로 떨어졌어요.",""]]
 2	일상	명사	thirties	30대/삼십 대	ˈθɝtiz	[["2","일상","명사","30대/삼십 대","사람의 나이를 열 살 단위로 말할 때","He learned to swim in his thirties.","그는 30대에 수영을 배웠어요.",""],["3","사회","명사","30년대/삼십 년대","한 세기 안에서 어느 시기인지 말할 때","The movie is set in the thirties.","이 영화는 30년대가 배경이에요.",""],["3","자연","명사","30도대/30~39도/30도에서 39도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","Temperatures will stay in the thirties today.","오늘은 기온이 30도대에 머물 거예요.",""]]
-2	일상	명사	forties	40대/사십 대	ˈfɔɹtiz	[["2","일상","명사","40대/사십 대","사람의 나이를 열 살 단위로 말할 때","She went back to school in her forties.","그녀는 40대에 다시 학교에 다니기 시작했어요.",""],["3","사회","명사","40년대/사십 년대","한 세기 안에서 어느 시기인지 말할 때","My grandparents met in the late forties.","조부모님은 40년대 후반에 처음 만났어요.",""],["3","자연","명사","40도대/40~49도/40도에서 49도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","Lows will be in the forties tonight.","오늘 밤 최저 기온은 40도대일 거예요.",""]]
+2	일상	명사	forties	40대/사십 대	ˈfɔɹtiz	[["2","일상","명사","40대/사십 대","사람의 나이를 열 살 단위로 말할 때","She went back to school in her forties.","그녀는 40대에 다시 학교에 다니기 시작했어요.",""],["3","사회","명사","40년대/사십 년대","한 세기 안에서 어느 시기인지 말할 때","My grandparents met in the late forties.","조부모님은 40년대 후반에 처음 만났어요.",""],["3","자연","명사","40도대/40~49도/40도에서 49도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","Lows will be in the forties tonight.","오늘 밤 최저 기온은 화씨 40도대일 거예요.",""]]
 2	일상	명사	fifties	50대/오십 대	ˈfɪftiz	[["2","일상","명사","50대/오십 대","사람의 나이를 열 살 단위로 말할 때","My aunt started a business in her fifties.","이모는 50대에 사업을 시작하셨어요.",""],["3","사회","명사","50년대/오십 년대","한 세기 안에서 어느 시기인지 말할 때","This radio is from the fifties.","이 라디오는 50년대에 나온 거예요.",""],["3","자연","명사","50도대/50~59도/50도에서 59도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","The temperature fell into the fifties after dark.","해가 지고 나서 기온이 50도대로 내려갔어요.",""]]
-2	일상	명사	sixties	60대/육십 대	ˈsɪkstiz	[["2","일상","명사","60대/육십 대","사람의 나이를 열 살 단위로 말할 때","My parents are both in their sixties.","부모님은 두 분 다 60대세요.",""],["3","사회","명사","60년대/육십 년대","한 세기 안에서 어느 시기인지 말할 때","My dad collects records from the sixties.","아빠는 60년대 음반을 모으세요.",""],["3","자연","명사","60도대/60~69도/60도에서 69도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","We expect highs in the sixties this week.","이번 주에는 최고 기온이 60도대일 것으로 예상해요.",""]]
-2	일상	명사	seventies	70대/칠십 대	ˈsɛvəntiz	[["2","일상","명사","70대/칠십 대","사람의 나이를 열 살 단위로 말할 때","She still runs races in her seventies.","그녀는 70대인 지금도 달리기 대회에 참가해요.",""],["3","사회","명사","70년대/칠십 년대","한 세기 안에서 어느 시기인지 말할 때","They opened their first store in the early seventies.","그들은 70년대 초반에 첫 가게를 열었어요.",""],["3","자연","명사","70도대/70~79도/70도에서 79도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","The water temperature is in the seventies.","수온은 70도대예요.",""]]
+2	일상	명사	sixties	60대/육십 대	ˈsɪkstiz	[["2","일상","명사","60대/육십 대","사람의 나이를 열 살 단위로 말할 때","My parents are both in their sixties.","부모님은 두 분 다 60대세요.",""],["3","사회","명사","60년대/육십 년대","한 세기 안에서 어느 시기인지 말할 때","My dad collects records from the sixties.","아빠는 60년대 음반을 모으세요.",""],["3","자연","명사","60도대/60~69도/60도에서 69도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","We expect highs in the sixties this week.","이번 주에는 최고 기온이 화씨 60도대일 것으로 예상해요.",""]]
+2	일상	명사	seventies	70대/칠십 대	ˈsɛvəntiz	[["2","일상","명사","70대/칠십 대","사람의 나이를 열 살 단위로 말할 때","She still runs races in her seventies.","그녀는 70대인 지금도 달리기 대회에 참가해요.",""],["3","사회","명사","70년대/칠십 년대","한 세기 안에서 어느 시기인지 말할 때","They opened their first store in the early seventies.","그들은 70년대 초반에 첫 가게를 열었어요.",""],["3","자연","명사","70도대/70~79도/70도에서 79도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","The water temperature is in the seventies.","수온은 화씨 70도대예요.",""]]
 2	일상	명사	eighties	80대/팔십 대	ˈeɪtiz	[["2","일상","명사","80대/팔십 대","사람의 나이를 열 살 단위로 말할 때","My neighbor is in his late eighties.","이웃 어르신은 80대 후반이세요.",""],["3","사회","명사","80년대/팔십 년대","한 세기 안에서 어느 시기인지 말할 때","I love music from the eighties.","저는 80년대 음악을 좋아해요.",""],["3","자연","명사","80도대/80~89도/80도에서 89도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","Temperatures reached the eighties by noon.","정오가 되자 기온이 80도대에 이르렀어요.",""]]
 2	일상	명사	nineties	90대/구십 대	ˈnaɪntiz	[["2","일상","명사","90대/구십 대","사람의 나이를 열 살 단위로 말할 때","My grandmother lived well into her nineties.","할머니는 아흔을 훌쩍 넘겨 사셨어요.",""],["3","사회","명사","90년대/구십 년대","한 세기 안에서 어느 시기인지 말할 때","I grew up in the nineties.","저는 90년대에 자랐어요.",""],["3","자연","명사","90도대/90~99도/90도에서 99도","미국 일기 예보에서 화씨 온도의 범위를 말할 때","Highs could reach the nineties tomorrow.","내일은 최고 기온이 90도대까지 오를 수 있어요.",""]]
 3	사회	명사	decade	10년/십 년/10년간	ˈdɛkeɪd		My aunt lived in Rome for a decade.	이모는 로마에서 10년 동안 사셨어요.	a decade는 어느 때부터든 10년 동안을 가리킬 수 있어요.	for over a decade · 10년 넘게

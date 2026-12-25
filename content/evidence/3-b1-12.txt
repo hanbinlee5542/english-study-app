@@ -56,7 +56,7 @@ base-asthma|천식|c_ZQq6X2-71QfS5I
 base-backache|요통|JgGSnjP9fnIEVuiS
 base-vision|시력|zlZDKVybqDgRP6oe
 base-fat|지방|L4_bi9tkBtUxD34B
-base-surgery|수술|8oocb7f-o9aWveo0
+base-surgery|수술|ixNmYSyuz2obRPjJ
 base-specialist|전문의|9Jhwy4i2pkXAgR4d
 base-drug|약|qlxMC3-1y8VOePr9
 base-vaccine|백신|Gwt_6o2au_g-c80t

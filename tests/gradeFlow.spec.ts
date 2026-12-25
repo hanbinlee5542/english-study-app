@@ -1430,3 +1430,4 @@ function checkReviewedWord(title:string,grade:number,topic:string,id:string,sens
  })
 }
 checkReviewedWord('G47 — mobile flow shows the American vowel of rainforest and restores the noun',3,"rainforest","base-rainforest","열대 우림","열대 우림","We listened to the sounds of a tropical rainforest.","ˈɹeɪnˌfɔɹəst")
+checkReviewedWord('G48 — mobile flow keeps the meaning of light in the sleeper example',3,"잠이 깊은지 얕은지","base-sleeper","자는 사람","잠을 자는 사람","I'm a light sleeper.","잠이 얕은")

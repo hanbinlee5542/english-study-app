@@ -21,7 +21,7 @@ confirmation|2|여행/쇼핑|명사|확인서/예약 확인서/확인 메일/확
 rail|2|여행|명사|철도/철로/기차/열차/철도 교통|역에서 출발해 선로를 따라가는 교통수단|We traveled across Canada by rail.|우리는 기차로 캐나다를 횡단했어요.
 rail|2|일상/여행|명사|난간/손잡이/난간 손잡이|계단에서 손으로 잡는 부분|He held the rail as he walked down the stairs.|그는 난간을 잡고 계단을 내려갔어요.
 sleeper|2|여행|명사|침대칸/침대 열차/침대차/침대 객차/침대칸 열차|밤에 누워서 이동하는 기차|We booked a sleeper for the trip north.|북쪽으로 가는 여행길에 침대칸을 예약했어요.
-sleeper|3|건강/일상|명사|자는 사람/잠을 자는 사람|어떤 식으로 잠드는지 설명할 때|I'm a light sleeper.|저는 잠귀가 밝아요.
+sleeper|3|건강/일상|명사|자는 사람/잠을 자는 사람|잠이 깊은지 얕은지 설명할 때|I'm a light sleeper.|저는 잠귀가 밝아요.
 spot|2|여행/일상|명사|장소/자리/지점/곳|소풍을 하기 좋은 위치|This is a great spot for a picnic.|여기는 소풍하기 참 좋은 곳이에요.
 spot|2|일상|명사|얼룩/반점/점/자국/얼룩점|셔츠에 무언가 튀어 색이 달라졌을 때|There's a dark spot on your shirt.|셔츠에 짙은 얼룩이 있어요.
 spot|3|여행/일상|동사|발견하다/알아보다/찾아내다|많은 사람 사이에서 친구를 찾을 때|Can you spot me in this photo?|이 사진에서 저를 찾아낼 수 있나요?

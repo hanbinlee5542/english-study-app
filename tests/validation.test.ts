@@ -1400,3 +1400,17 @@ it('checks B1 nouns and US pronunciation across nature, food, sports and work',(
   if(i.en==='opera')expect(ls.find(l=>l.token==='in person')?.usage?.gloss).toBe('직접')
  }
 })
+it('keeps contextual B1 noun readings separate from unrelated literal meanings',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-13')
+ expect(rows).toHaveLength(352)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='deadline')expect(ls.find(l=>l.token==='met')?.usage?.gloss).toBe('지키다')
+  if(i.en==='adventure')expect(ls.find(l=>l.token==='there')?.item.ko).toBe('거기')
+  if(i.en==='sleeper')expect(ls.find(l=>l.token==='light')?.usage?.gloss).toBe('잠이 얕은')
+  if(i.en==='marinade')expect(i.ipa).toBe('ˌmɛɹɪˈneɪd')
+  if(['forties','sixties','seventies'].includes(i.en))expect(i.exampleKo).toContain('화씨')
+ }
+})

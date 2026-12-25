@@ -21,7 +21,7 @@
 1|2|자연|weather|날씨||What's the weather like outside?|밖에 날씨가 어때요?|날씨를 물을 때는 What's the weather like?가 자연스러워요.|ˈweðər|명사|warm weather 따뜻한 날씨
 1|3|감정|relieved|안도한|안심한,마음이 놓인|I was relieved to hear the news.|그 소식을 듣고 안심했어요.|be relieved to 뒤에 안심하게 된 계기를 붙여요.|rɪˈliːvd|형용사|feel relieved 안도감을 느끼다
 1|3|일상|convenient|편리한|편한,편리하다|Is Friday convenient for you?|금요일이 편하세요?|시간이나 장소가 적절할 때도 써요.|kənˈviːniənt|형용사|convenient for ~에게 편한
-1|3|직장|deadline|마감일|기한,마감,마감 기한|We met the deadline.|우리는 마감일을 지켰어요.|마감일을 지키다는 meet the deadline이에요.|ˈdedlaɪn|명사|miss a deadline 마감을 놓치다
+1|3|직장|deadline|마감일|기한,마감,마감 기한|We met the deadline.|우리는 마감일을 지켰어요.|‘마감일을 지키다’는 meet the deadline이라고 해요.|ˈdɛdlaɪn|명사|miss a deadline 마감을 놓치다
 1|3|여행|recommend|추천하다|권하다,추천|Can you recommend a good café?|괜찮은 카페를 추천해 줄 수 있나요?|recommend 뒤에는 명사 또는 동명사를 쓸 수 있어요.|ˌrekəˈmend|동사|highly recommend 강력히 추천하다
 1|4|직장|negotiate|협상하다|교섭하다,협의하다|We negotiated a better price.|협상해서 더 좋은 가격을 받았어요.|negotiate with 뒤에는 협상 상대를 써요.|nɪˈɡoʊʃieɪt|동사|negotiate a contract 계약을 협상하다
 1|4|감정|reluctant|내키지 않는|꺼리는,주저하는|She seemed reluctant to leave.|그녀는 떠나기 내키지 않는 것 같았어요.|행동을 꺼릴 때 reluctant to 뒤에 동사원형을 써요.|rɪˈlʌktənt|형용사|be reluctant to ~하기를 꺼리다

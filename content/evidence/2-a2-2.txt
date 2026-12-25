@@ -183,7 +183,7 @@ base-lovely|사랑스러운|0n4vswhXyWVcGqzx
 base-lovely|아름다운|VcOvcoik0CmtCKaH
 base-tax|세금|SanKr8bftISljPPK
 base-advertisement|광고|_ieo12-t_JX-DBab
-base-review|복습하다|u1uIXNix9U0ALRHx
+base-review|복습하다|Uq_BmbvB5RVXMWfL
 base-complain|불평하다|uCnExgkfBjg6c-ED
 base-match|경기|0Wxgo6PbLYavBHU_
 base-match|일치하다|Ti6UuLWHfN25lKeC

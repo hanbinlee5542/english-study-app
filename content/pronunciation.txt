@@ -268,7 +268,7 @@ casserole ˈkæsəɹoʊl
 guacamole ˌɡwɑkəˈmoʊli
 barbecue ˈbɑɹbəkju
 gnocchi ˈnjɑki
-marinade ˈmɛɹəneɪd
+marinade ˌmɛɹɪˈneɪd
 placemat ˈpleɪsˌmæt
 quinoa kɪnˈwɑ
 housemate ˈhaʊsmeɪt
@@ -615,3 +615,10 @@ chestnut ˈtʃɛsnʌt
 marina məˈɹinə
 meadow ˈmɛdoʊ
 footwear ˈfʊtwɛɹ
+vegetarian ˌvɛdʒəˈtɛɹiən
+review ɹɪˈvju
+recovery ɹɪˈkʌvɚi
+apology əˈpɑlədʒi
+identity aɪˈdɛntəti
+checkup ˈtʃɛkʌp
+knockoff ˈnɑkɑf

@@ -119,7 +119,7 @@ tie|1|쇼핑|명사|넥타이|정장 차림|He wore a blue tie.|그는 파란색
 tie|2|일상|동사|묶다/매다|신발 끈|Can you tie your shoes?|신발 끈을 묶을 수 있어요?
 delay|2|여행|명사|지연/연기/늦어짐|기차 운행|There was a short delay.|잠시 지연됐어요.
 delay|3|직장/여행|동사|미루다/지연시키다/연기하다|출발 시간|We had to delay our departure.|우리는 출발을 미뤄야 했어요.
-contract|3|직장|명사|계약/계약서|서명|I haven't signed the contract yet.|아직 계약서에 서명하지 않았어요.|ˈkɑntrækt
+contract|3|직장|명사|계약/계약서|서명|I haven't signed the contract yet.|아직 계약서에 서명하지 않았어요.|ˈkɑntɹækt
 contract|4|자연|동사|수축하다/줄어들다|온도에 따른 부피 변화|Most metals contract as they cool.|대부분의 금속은 식으면서 수축해요.|kənˈtrækt
 decline|4|직장/사회|명사|감소/하락|매출 추세|Sales are in decline.|매출이 줄고 있어요.
 decline|3|일상/직장|동사|거절하다/사양하다|초대나 제안|I had to decline the invitation.|초대를 거절해야 했어요.

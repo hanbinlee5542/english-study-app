@@ -185,7 +185,7 @@ base-lovely|사랑스러운|0|16wcp7w
 base-lovely|아름다운|0|1bwybe1
 base-tax|세금|0|tbh2bk
 base-advertisement|광고|0|16kdpsa
-base-review|복습하다|0|1lj98zh
+base-review|복습하다|0|1p2kvb4
 base-complain|불평하다|0|pmr6g
 base-match|경기|0|bsa4jz
 base-match|일치하다|0|se1b6n

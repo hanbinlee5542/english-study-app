@@ -74,10 +74,10 @@ nineties|2|일상|명사|90대/구십 대|사람의 나이를 열 살 단위로 
 nineties|3|사회|명사|90년대/구십 년대|한 세기 안에서 어느 시기인지 말할 때|I grew up in the nineties.|저는 90년대에 자랐어요.
 twenties|3|자연|명사|20도대/20~29도/20도에서 29도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The temperature dropped into the twenties overnight.|밤사이 기온이 20도대로 떨어졌어요.
 thirties|3|자연|명사|30도대/30~39도/30도에서 39도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Temperatures will stay in the thirties today.|오늘은 기온이 30도대에 머물 거예요.
-forties|3|자연|명사|40도대/40~49도/40도에서 49도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Lows will be in the forties tonight.|오늘 밤 최저 기온은 40도대일 거예요.
+forties|3|자연|명사|40도대/40~49도/40도에서 49도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Lows will be in the forties tonight.|오늘 밤 최저 기온은 화씨 40도대일 거예요.
 fifties|3|자연|명사|50도대/50~59도/50도에서 59도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The temperature fell into the fifties after dark.|해가 지고 나서 기온이 50도대로 내려갔어요.
-sixties|3|자연|명사|60도대/60~69도/60도에서 69도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|We expect highs in the sixties this week.|이번 주에는 최고 기온이 60도대일 것으로 예상해요.
-seventies|3|자연|명사|70도대/70~79도/70도에서 79도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The water temperature is in the seventies.|수온은 70도대예요.
+sixties|3|자연|명사|60도대/60~69도/60도에서 69도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|We expect highs in the sixties this week.|이번 주에는 최고 기온이 화씨 60도대일 것으로 예상해요.
+seventies|3|자연|명사|70도대/70~79도/70도에서 79도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|The water temperature is in the seventies.|수온은 화씨 70도대예요.
 eighties|3|자연|명사|80도대/80~89도/80도에서 89도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Temperatures reached the eighties by noon.|정오가 되자 기온이 80도대에 이르렀어요.
 nineties|3|자연|명사|90도대/90~99도/90도에서 99도|미국 일기 예보에서 화씨 온도의 범위를 말할 때|Highs could reach the nineties tomorrow.|내일은 최고 기온이 90도대까지 오를 수 있어요.
 high|1|일상/자연|형용사|높은/높다|바닥에서 물건까지의 거리를 설명할 때|The shelf is too high and the chair is too low.|선반은 너무 높고 의자는 너무 낮아요.

@@ -51,6 +51,14 @@ const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')
 // Restrict literal-looking pairs to the object or situation that explains them.
 // When a capture group is present only that part receives the note.
 const contextPairs:[RegExp,string][]=[
+ [/\bpayment (go through)(?=\?$)/gi,'정상적으로 처리되다'],
+ [/\blook at(?= the architecture of the system\b)/gi,'살펴보다'],
+ [/\blook at(?= the washer\b)/gi,'점검하다'],
+ [/\blet us know(?= if you need assistance\b)/gi,'저희에게 알려 주세요'],
+ [/\bmake up(?= most of my wardrobe\b)/gi,'~을 차지하다'],
+ [/\bfolds out(?= into a bed\b)/gi,'펼쳐지다'],
+ [/\bratings (went up)(?= last week\b)/gi,'올랐다'],
+ [/\bgive it a shot(?=\?$)/gi,'시도해 보다'],
  [/\bat all(?= when my windows are closed\b)/gi,'전혀'],
  [/\bbring our tickets (with us)(?=\.?$)/gi,'함께 챙겨서'],
  [/\bat first(?=[, ]+(?:but now|i felt lonely)\b)/gi,'처음에는'],

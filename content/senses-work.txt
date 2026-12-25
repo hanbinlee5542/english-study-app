@@ -7,7 +7,7 @@ form|2|학교/사회|명사|형태/방식/형식|어떤 것의 한 종류를 말
 form|3|일상/학교|동사|형성하다/만들다/이루다|사람들이 모여 둥글게 설 때|Let's form a circle.|다 같이 원을 만들어요.
 trade|2|직장/사회|명사|무역/교역|국가 간에 상품을 사고팔 때|Trade between the two countries grew last year.|지난해 두 나라 사이의 무역이 늘었어요.
 trade|3|일상/쇼핑|동사|교환하다/바꾸다|둘이 서로 가진 물건을 주고받을 때|Can I trade seats with you?|저랑 자리를 바꾸실래요?
-trade|3|직장/사회|동사|거래하다/무역하다|다른 나라와 물건을 사고팔 때|Many small companies trade with Japan.|많은 작은 회사가 일본과 거래해요.
+trade|3|직장/사회|동사|거래하다/무역하다|다른 나라와 물건을 사고팔 때|Many small companies trade with Japan.|많은 소규모 회사가 일본과 거래해요.
 trade|4|직장|명사|기능직/기술직/생업|손기술을 익혀 하는 일|He learned a trade after high school.|그는 고등학교를 마친 뒤 기능직 일을 배웠어요.
 loss|2|직장|명사|손실/적자/손해|비용이 매출보다 많을 때|The shop ran at a loss for two months.|그 가게는 두 달 동안 적자로 운영됐어요.
 loss|2|여행/일상|명사|분실/잃어버림|가방이 사라진 일을 신고할 때|I reported the loss of my bag.|가방 분실을 신고했어요.

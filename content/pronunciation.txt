@@ -482,7 +482,7 @@ one-way ˌwʌnˈweɪ
 downgrade ˌdaʊnˈɡɹeɪd
 duty-free ˌdutiˈfɹi
 e-ticket ˈiˌtɪkɪt
-long-haul ˈlɔŋhɑl
+long-haul ˈlɑŋhɑl
 hairdryer ˈhɛɹˌdɹaɪɚ
 minibar ˈmɪnibɑɹ
 nonsmoking nɑnˈsmoʊkɪŋ
@@ -622,3 +622,16 @@ apology əˈpɑlədʒi
 identity aɪˈdɛntəti
 checkup ˈtʃɛkʌp
 knockoff ˈnɑkɑf
+replace ɹɪˈpleɪs
+remove ɹɪˈmuv
+enable ɪˈneɪbəl
+overpay ˌoʊvɚˈpeɪ
+pretend pɹɪˈtɛnd
+intend ɪnˈtɛnd
+responsible ɹɪˈspɑnsəbəl
+ancient ˈeɪnʃənt
+genuinely ˈdʒɛnjuɪnli
+refreshed ɹɪˈfɹɛʃt
+fiftieth ˈfɪftiəθ
+eightieth ˈeɪtiəθ
+ninetieth ˈnaɪntiəθ

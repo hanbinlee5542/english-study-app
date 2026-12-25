@@ -4,6 +4,7 @@ import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 import {baseItems,loadLessons,loadLexicon} from '../src/content/bank'
 import {decodeLessons,decodeTextPack} from '../src/content/lessons'
 import {wordLinks,sentenceReading} from '../src/content/reading'
+import {formCandidates} from '../src/content/forms'
 import {allMeanings,bookmark,inSense,savedItem} from '../src/domain/senses'
 import {asWords,check,solutions} from '../src/domain/grade'
 import {fitsBlank} from '../src/domain/blank'
@@ -1412,5 +1413,23 @@ it('keeps contextual B1 noun readings separate from unrelated literal meanings',
   if(i.en==='sleeper')expect(ls.find(l=>l.token==='light')?.usage?.gloss).toBe('잠이 얕은')
   if(i.en==='marinade')expect(i.ipa).toBe('ˌmɛɹɪˈneɪd')
   if(['forties','sixties','seventies'].includes(i.en))expect(i.exampleKo).toContain('화씨')
+ }
+})
+it('checks B1 verb forms, particles, modifiers, and similar words in their examples',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-14')
+ expect(rows).toHaveLength(488)
+ for(const i of rows){
+  expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
+  const ls=sentenceReading(i,i.example!).links
+  expect(ls.filter(l=>l.ambiguous||l.item.id===i.id).map(l=>l.token),unitKey(i)).toEqual([])
+  if(i.en==='bug'){
+   expect(i.variants).toBe('bugs · bugged · bugging')
+   for(const form of ['bugged','bugging'])expect(formCandidates(form).some(c=>c.id===i.id&&c.ko===i.ko)).toBe(true)
+   for(const form of ['buged','buging'])expect(formCandidates(form).some(c=>c.id===i.id)).toBe(false)
+  }
+  if(i.en==='freeze'||i.en==='frozen')expect(ls.find(l=>l.token==='have')?.item.ko).toBe('가지다')
+  if(i.en==='injure')expect(sentenceReading(i,i.example!).notes).toContainEqual({short:'in the fall',long:'넘어질 때'})
+  if(['annoy','bloom','haggle'].includes(i.en))expect(ls.some(l=>l.grammar==='일반동사 의문문')).toBe(true)
+  if(i.en==='ashamed')expect(ls.find(l=>l.token==='treated')?.usage?.gloss).toBe('대하다')
  }
 })

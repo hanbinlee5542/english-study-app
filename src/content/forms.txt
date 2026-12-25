@@ -25,6 +25,7 @@ shine:광을_내다 shines shined shining
 override overrides overrode overridden overriding
 overwrite overwrites overwrote overwritten overwriting
 troubleshoot troubleshoots troubleshot troubleshooting
+bug bugs bugged bugging
 debug debugs debugged debugging
 embed embeds embedded embedding
 ship ships shipped shipping

@@ -168,7 +168,7 @@ instrumental|4|직장/사회|형용사|중요한 역할을 하는/결정적인/�
 pitch|3|취미|명사|음높이/음의 높낮이/음정|소리가 얼마나 높고 낮은지 설명할 때|Raise the pitch of your voice a little.|목소리 높이를 조금 올려 보세요.
 pitch|3|취미|명사|투구/던진 공|야구에서 투수가 타자 쪽으로 보낸 공|He hit the first pitch.|그가 초구를 쳤어요.
 pitch|3|직장|명사|제안/영업 설명/홍보/판매 설명|상품이나 아이디어를 짧게 소개해 상대를 설득할 때|We practiced our sales pitch together.|우리는 함께 영업 설명을 연습했어요.
-pitch|3|직장|동사|제안하다/설득하려고 설명하다/홍보하다|새 사업 아이디어를 투자자에게 내놓는 동작|We pitched the idea to our boss.|우리는 상사에게 아이디어를 제안했어요.
+pitch|3|직장|동사|제안하다/설득하려고 설명하다/홍보하다|새 사업 아이디어를 상대에게 제안할 때|We pitched the idea to our boss.|우리는 상사에게 아이디어를 제안했어요.
 verse|3|취미|명사|절/노래의 절|노래에서 후렴이 나오기 전에 가사가 달라지는 부분|I only remember the first verse of the song.|저는 노래 1절만 기억해요.
 verse|4|취미/학교|명사|운문/시/시구|산문과 구별되는 글의 형식|The entire play is written in verse.|그 연극은 전체가 운문으로 쓰였어요.
 gig|3|취미|명사|공연/연주회/무대|밴드가 관객 앞에서 연주하는 일정|Our band has a gig on Saturday.|우리 밴드는 토요일에 공연이 있어요.
@@ -387,7 +387,7 @@ total|2|직장/쇼핑/여행|형용사|전체의/총/모두 합한/총계의/합
 catch|2|여행|동사|시간에 맞춰 타다/놓치지 않고 타다/타다/시간 맞춰 타다|출발 전에 역이나 공항에 도착해야 하는 상황|We need to hurry to catch the last train.|막차를 타려면 서둘러야 해요.
 take|2|여행/쇼핑|동사|받다/결제 수단으로 받다/취급하다|카드로 결제할 수 있는지 물을 때|Does the machine take credit cards?|이 기계에서 신용카드를 받나요?
 take|3|여행/기술|동사|사용하다/연료로 쓰다/쓰다|차에 어떤 기름을 넣을지 물을 때|Does this truck take regular gas?|이 트럭은 일반 휘발유를 쓰나요?
-run|3|여행/일상|동사|이어지다/나 있다/뻗어 있다/지나가다|도로가 강을 따라 놓인 방향을 설명할 때|A narrow road runs along the coast.|좁은 길이 해안을 따라 나 있어요.
+run|3|여행/일상|동사|이어지다/나 있다/뻗어 있다/지나가다|도로가 해안을 따라 뻗은 모습을 설명할 때|A narrow road runs along the coast.|좁은 길이 해안을 따라 나 있어요.
 meet|3|여행/자연|동사|맞닿다/교차하다/만나다/합쳐지다|길이나 강이 한 지점에 모일 때|The two roads meet at the bridge.|두 길은 다리에서 만나요.
 claim|3|직장/여행|동사|청구하다/비용을 신청하다/요청하다|회사에 출장비를 돌려받기 위한 서류를 낼 때|How do I claim my travel expenses?|출장 경비는 어떻게 청구하나요?
 board|2|여행|명사|안내판/전광판/운항 안내판/출발 안내판|공항에서 출발 시각을 한눈에 보여 주는 화면|Our flight just appeared on the departure board.|출발 안내판에 우리 항공편이 방금 떴어요.

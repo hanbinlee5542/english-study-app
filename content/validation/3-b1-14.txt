@@ -1,0 +1,490 @@
+# ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
+@3
+base-relieved|안도한|0|1nggf4k
+base-convenient|편리한|0|18j8g4s
+base-recommend|추천하다|0|1rlw68j
+base-key|핵심적인|0|1jbtf6
+base-slow|느려지다|0|1nxgvwm
+base-light|불을 붙이다|0|f59h4o
+base-place|주문하다|0|p4blwr
+base-have|품다|0|1266vd1
+base-get|~하게 하다|0|s1ksx1
+base-take|필요로 하다|0|1gqx786
+base-take|시간을 들이다|0|13qwq0e
+base-take|곁들여 마시다|0|1s7jcdx
+base-meet|맞닿다|0|bm1gj0
+base-play|연기하다|0|b40tqs
+base-run|운영하다|0|1337lhj
+base-run|이어지다|0|z2a8sx
+base-turn|변하다|0|au8k6h
+base-hold|열다|0|n2evx7
+base-last|지속되다|0|uhei8e
+base-weak|힘이 없는|0|1mc3btx
+base-warm|따뜻해지다|0|mgictu
+base-still|고요한|0|1p13u94
+base-exit|나가다|0|1fdy0zu
+base-shape|모양을 만들다|0|19tumbk
+base-square|제곱의|0|d6qvp
+base-top|최고의|0|uv6kcs
+base-break|어기다|0|h8nl8g
+base-build|구축하다|0|15zxzds
+base-catch|걸리다|0|ev7x8y
+base-mean|의도하다|0|12c09d9
+base-certain|확신하는|0|qdvzc4
+base-clear|비우다|0|1lr4sko
+base-fair|적당한|0|1ewjg9u
+base-pair|페어링하다|0|1vhisg4
+base-serve|봉사하다|0|1ki50jt
+base-peel|껍질을 벗기다|0|1glv79v
+base-season|양념하다|0|peehf4
+base-roll|굴리다|0|mbabzu
+base-roast|굽다|0|1rzhuar
+base-freeze|얼다|0|phcllk
+base-steam|찌다|0|1gl1tm0
+base-combine|합치다|0|qoq37n
+base-split|나누다|0|u5nkay
+base-crunchy|아삭아삭한|0|n1qes0
+base-ripe|익은|0|5gifng
+base-frozen|냉동된|0|p3x221
+base-homemade|집에서 만든|0|1wdi6gk
+base-tasty|맛있는|0|163481f
+base-plain|담백한|0|qcdl6x
+base-plain|평범한|0|4n0mu7
+base-plain|분명한|0|1q29a46
+base-artificial|인공적인|0|127hmqd
+base-rotten|썩은|0|7sz6vr
+base-check|검사하다|0|1tbep12
+base-deal|다루다|0|et3vl1
+base-design|설계하다|0|16k8hm8
+base-charge|청구하다|0|16iy2cw
+base-charge|충전하다|0|1kcpm1b
+base-display|표시하다|0|sch0no
+base-afford|살 여유가 있다|0|mwup8k
+base-replace|교체하다|0|1t4hgvy
+base-reduce|줄이다|0|bn16ip
+base-match|맞추다|0|x5uvv5
+base-worth|~의 가치가 있는|0|2svxh6
+base-affordable|가격이 적당한|0|nlrirq
+base-stylish|세련된|0|3egfvi
+base-supply|공급하다|0|xb6pxy
+base-train|훈련하다|0|15czp01
+base-train|훈련시키다|0|s2mgld
+base-guide|안내하다|0|16c9rgn
+base-track|추적하다|0|h11kj5
+base-track|기록하다|0|1u145kv
+base-speed|과속하다|0|v9bgm3
+base-delay|미루다|0|e7i5gg
+base-downtown|도심의|0|1ecri54
+base-view|보다|0|1kixyzb
+base-experience|경험하다|0|cyj7wn
+base-direct|지시하다|0|19suguj
+base-transfer|환승하다|0|1kctc61
+base-host|주최하다|0|i5kdhq
+base-confirm|확인하다|0|g4d7ft
+base-transport|운송하다|0|1ptqa12
+base-escape|탈출하다|0|112gt8t
+base-disappear|사라지다|0|2pkl5c
+base-ancient|고대의|0|slgbaz
+base-suitable|적합한|0|w0bui1
+base-familiar|익숙한|0|17oxwol
+base-rural|시골의|0|1diuct7
+base-urban|도시의|0|1f4q20y
+base-remote|외딴|0|1wxfrss
+base-draw|끌다|0|xcpuju
+base-sound|울리다|0|1th8hvl
+base-score|득점하다|0|1k7lzzt
+base-coach|지도하다|0|t1owa9
+base-act|행동하다|0|yooyo4
+base-pop|터지다|0|ftxev0
+base-create|생성하다|0|1fd5tnz
+base-active|능동의|0|l39k3c
+base-award|수여하다|0|1xrb8gk
+base-sketch|스케치하다|0|8x3tt2
+base-illustrate|삽화를 그리다|0|1jh4l6t
+base-participate|참여하다|0|1fxn057
+base-cheer|응원하다|0|a5b014
+base-question|의문을 제기하다|0|1ks6of6
+base-grade|채점하다|0|181mmce
+base-mistake|착각하다|0|155ipr
+base-research|연구하다|0|a41jc6
+base-present|발표하다|0|1czwv9c
+base-major|주요한|0|1t14ohc
+base-focus|집중하다|0|oqwwm0
+base-attend|참석하다|0|1w95jkn
+base-support|지지하다|0|81teu8
+base-concentrate|집중하다|0|1nmekpt
+base-relate|관련시키다|0|hl9age
+base-respond|응답하다|0|s7a5vo
+base-mention|언급하다|0|1i43cfe
+base-predict|예측하다|0|1gd72bn
+base-suggest|제안하다|0|163eo4s
+base-memorize|암기하다|0|47meeo
+base-multiply|곱하다|0|6o60s1
+base-subtract|빼다|0|66uzr7
+base-exact|정확한|0|11jr681
+base-critical|비판적인|0|1xtvrg6
+base-practical|실용적인|0|c7bx3h
+base-technical|기술적인|0|1n9kd7j
+base-natural|천연의|0|cfwij3
+base-curious|호기심이 많은|0|rji35x
+base-related|관련된|0|19rtbll
+base-responsible|책임이 있는|0|16obqz7
+base-responsible|책임감 있는|0|nrepeg
+base-fluent|유창한|0|1isuv57
+base-tutor|개인 지도를 하다|0|152vosm
+base-examine|조사하다|0|1lz8o6f
+base-trade|거래하다|0|rt6vdu
+base-step|발을 내딛다|0|1dduypo
+base-hire|고용하다|0|gqhwdv
+base-employ|고용하다|0|7dxwto
+base-provide|제공하다|0|1psx731
+base-refuse|거절하다|0|1jr05md
+base-control|통제하다|0|h24dcw
+base-operate|작동시키다|0|z4gw06
+base-raise|모금하다|0|1v061lg
+base-raise|기르다|0|7m48s9
+base-handle|대처하다|0|y4xsje
+base-depend|의지하다|0|cr4agd
+base-owe|빚지다|0|15p2e58
+base-own|소유하다|0|1r7htcb
+base-likely|가능성이 있는|0|1igj5u5
+base-typical|전형적인|0|1ben46t
+base-efficient|효율적인|0|bf0o6t
+base-additional|추가적인|0|1cmownz
+base-senior|상급의|0|11vpvki
+base-decline|거절하다|0|feesye
+base-code|코딩하다|0|c2zyea
+base-feature|출연시키다|0|15ow4ir
+base-bug|귀찮게 하다|0|1puy492
+base-input|입력하다|0|12usfl4
+base-disconnect|연결을 끊다|0|14ivshs
+base-remove|제거하다|0|17shxpp
+base-restart|다시 시작하다|0|h3ell7
+base-scan|훑어보다|0|wgevg1
+base-enable|가능하게 하다|0|x34v8n
+base-enable|활성화하다|0|vrhaip
+base-disable|비활성화하다|0|x6xdrr
+base-limit|제한하다|0|1udd96i
+base-wireless|무선의|0|14ua6rl
+base-secure|단단히 고정하다|0|10vfi1k
+base-portable|휴대용의|0|pkz2ai
+base-face|직면하다|0|4vfjlj
+base-tear|찢다|0|eyuai
+base-patient|참을성 있는|0|1d280vn
+base-pale|연한|0|q0q9gd
+base-upset|속상하게 하다|0|1fzye4s
+base-recover|회복하다|0|aaa4eg
+base-suffer|고통받다|0|kn83jy
+base-injure|다치게 하다|0|6eqex
+base-yawn|하품하다|0|tiv8ks
+base-blink|눈을 깜박이다|0|141tx1a
+base-dizzy|어지러운|0|1xrt20i
+base-unconscious|의식을 잃은|0|15h25vc
+base-serious|심각한|0|mcr53n
+base-pregnant|임신한|0|m6fond
+base-allergic|알레르기가 있는|0|bsvoa9
+base-awake|깨어 있는|0|xw299s
+base-mind|신경 쓰다|0|1kr6kwd
+base-respect|존중하다|0|b4m3sv
+base-blame|탓하다|0|1j20tv8
+base-doubt|의심하다|0|v46fm0
+base-forgive|용서하다|0|e6vy5h
+base-annoy|짜증 나게 하다|0|1b24ujv
+base-disappoint|실망시키다|0|szjioq
+base-embarrass|당황하게 하다|0|632sa3
+base-confuse|혼란스럽게 하다|0|1apd3cm
+base-scare|겁주다|0|1f21nj
+base-pretend|척하다|0|1vtrxql
+base-influence|영향을 미치다|0|tel5ja
+base-affect|영향을 미치다|0|1bhsu5i
+base-succeed|성공하다|0|rk7vlh
+base-anxious|불안한|0|g0sq74
+base-annoyed|짜증 난|0|1evshmr
+base-ashamed|부끄러워하는|0|1hrfrdr
+base-guilty|유죄인|0|knovej
+base-innocent|무죄인|0|csu0gb
+base-frightened|겁먹은|0|t7gio4
+base-terrified|몹시 무서워하는|0|1fudcfk
+base-amazed|놀란|0|1f5fqoz
+base-positive|양의|0|1yyyura
+base-judge|판단하다|0|1c5l0c4
+base-would|하곤 했다|0|1v1s951
+base-would|했을 것이다|0|1rbib6
+base-as|~처럼|0|1cgdqsi
+base-bear|견디다|0|1t5m7z5
+base-shade|그늘을 드리우다|0|la82f0
+base-stream|스트리밍하다|0|gxetid
+base-wave|흔들다|0|6eghpe
+base-bat|타석에 서다|0|1udbkkw
+base-seal|밀봉하다|0|1hy2v2f
+base-litter|쓰레기를 버리다|0|1spz4dv
+base-blow|코를 풀다|0|19lgdje
+base-orbit|궤도를 돌다|0|19ifmtf
+base-harvest|수확하다|0|1mzpweg
+base-bark|짖다|0|yqeh3r
+base-log|기록하다|0|l7oze4
+base-shelter|보호하다|0|150lks0
+base-observe|관찰하다|0|13yqih6
+base-roar|으르렁거리다|0|18e8qmj
+base-sting|쏘다|0|1fc5kfw
+base-hatch|부화하다|0|mree3g
+base-bloom|꽃이 피다|0|faoqev
+base-gather|모으다|0|115ah17
+base-global|세계적인|0|1ld3n7c
+base-solar|태양의|0|1luvigv
+base-lunar|달의|0|qaoihh
+base-tropical|열대의|0|dyw6e8
+base-northern|북쪽의|0|1jnrxv5
+base-southern|남쪽의|0|100xv4e
+base-eastern|동쪽의|0|1mibv32
+base-coastal|해안의|0|18ly4ro
+base-muddy|진흙투성이의|0|1wfl3a5
+base-icy|얼음으로 뒤덮인|0|10557kc
+base-rare|살짝 익힌|0|1cyzhrz
+base-extinct|멸종된|0|111zfaj
+base-tiny|아주 작은|0|m55dm5
+base-wooden|나무로 된|0|10lh1g0
+base-volunteer|자원하다|0|1gi1ux7
+base-welcome|환영하다|0|1vypc6e
+base-vote|투표하다|0|kc121r
+base-military|군사의|0|1z0acf8
+base-force|강요하다|0|1m5qqhd
+base-witness|목격하다|0|1csi17c
+base-broadcast|방송하다|0|cncjkw
+base-govern|통치하다|0|ol6pb2
+base-arrest|체포하다|0|cot0jo
+base-permit|허락하다|0|1ofhv2f
+base-belong|속하다|0|8iykyh
+base-marry|결혼하다|0|luhka3
+base-pray|기도하다|0|15upbeg
+base-bury|묻다|0|1avoa3j
+base-legal|합법적인|0|53dw0m
+base-religious|독실한|0|1vzirwe
+base-native|토박이의|0|1t3w7ko
+base-native|자생하는|0|1v3ll5x
+base-clearly|분명히|0|yczucd
+base-altogether|전적으로|0|ogiztb
+base-thread|실을 꿰다|0|oo0gf6
+base-matter|중요하다|0|w2htcg
+base-good-looking|잘생긴|0|12kjm1l
+base-bald|대머리의|0|q4vp1x
+base-elder|나이가 더 많은|0|1lno5fz
+base-married|결혼한|0|1ddgc6m
+base-unknown|알려지지 않은|0|1bh5fw7
+base-separate|분리하다|0|1w1pl9f
+base-spare|여분의|0|1a9vltj
+base-perfect|완벽한|0|u5jrwl
+base-useless|쓸모없는|0|114adv8
+base-tough|힘든|0|ttwhcz
+base-sharp|날카로운|0|1e444lc
+base-dull|무딘|0|nta88d
+base-broken|고장 난|0|1qf74yy
+base-courteous|공손한|0|tkrfx3
+base-adaptable|적응력이 좋은|0|145qc7t
+base-competent|유능한|0|1jj4fhy
+base-adore|아주 좋아하다|0|16kk52z
+base-recall|기억해 내다|0|1jtmx24
+base-worsen|악화되다|0|1mvqx59
+base-swing|흔들리다|0|17jfyiu
+base-awaken|깨우다|0|10x67rw
+base-weave|짜다|0|kww70m
+base-strike|치다|0|cqqdyf
+base-arise|발생하다|0|6doonu
+base-activate|활성화하다|0|1a3004b
+base-unwind|긴장을 풀다|0|1i4ofyl
+base-brew|우리다|0|1nxgqcp
+base-punch|구멍을 뚫다|0|r0hv2s
+base-punch|주먹으로 치다|0|1c8jlbd
+base-tart|새콤한|0|1hrlfwc
+base-spot|발견하다|0|1a3tzaz
+base-wheelchair-accessible|휠체어로 접근할 수 있는|0|1gdvfok
+base-demanding|힘이 드는|0|1n0llwx
+base-real-world|실생활의|0|puufv6
+base-precisely|정확히|0|nisvfl
+base-adequately|적절히|0|1gjghqw
+base-genuinely|진심으로|0|jhqc6x
+base-advance|나아가다|0|13ez3po
+base-expire|만료되다|0|c40xq9
+base-persist|계속되다|0|fgpgiz
+base-fade|색이 바래다|0|179h0s6
+base-isolate|고립시키다|0|1bvxwhu
+base-refresh|기분을 상쾌하게 하다|0|1ut8q8z
+base-manual|수동의|0|k79t17
+base-claim|주장하다|0|up17iq
+base-claim|찾다|0|8w5fkt
+base-claim|청구하다|0|117mw5d
+base-double|이중의|0|wge7ld
+base-overhead|머리 위로|0|1s0kj3p
+base-haggle|가격을 흥정하다|0|9heztf
+base-underpay|제값보다 적게 지불하다|0|1ilbvrr
+base-overpay|너무 많이 지불하다|0|lxh1nk
+base-renew|갱신하다|0|1j6sukc
+base-customize|맞춤 제작하다|0|1mvswup
+base-personalize|개인에 맞추다|0|1v4kduy
+base-shorten|짧게 하다|0|mntyyn
+base-lengthen|늘이다|0|12458q2
+base-outgrow|자라서 맞지 않게 되다|0|1nl2juj
+base-outsell|더 많이 팔다|0|1r36r0u
+base-lace|끈을 매다|0|11rv8xt
+base-clutch|꽉 쥐다|0|1jfb7sj
+base-sole|유일한|0|1111752
+base-casual|가벼운|0|1lgk7l1
+base-fancy|~하고 싶다|0|2ua9sq
+base-stretchy|잘 늘어나는|0|22jtdt
+base-durable|내구성이 좋은|0|6csjdy
+base-fragile|깨지기 쉬운|0|1j4q2oh
+base-sturdy|튼튼한|0|1hyeqh4
+base-biodegradable|생분해되는|0|1jjy7os
+base-recyclable|재활용할 수 있는|0|16yc796
+base-nonrefundable|환불되지 않는|0|kggdd9
+base-faulty|결함이 있는|0|bzr99v
+base-sensible|합리적인|0|7dj1r2
+base-optional|선택 사항인|0|1xkgj2a
+base-alert|정신을 바짝 차린|0|1dix6mn
+base-clip|집게로 고정하다|0|134np9w
+base-archive|보관하다|0|4a2ahu
+base-gesture|손짓하다|0|1wkpz0o
+base-assemble|모으다|0|t4kgen
+base-collapse|접다|0|1b3rc1n
+base-compile|모아 정리하다|0|a7plqh
+base-duplicate|복제하다|0|18j3rkz
+base-duplicate|중복된|0|skeh57
+base-extract|추출하다|0|tbf0ki
+base-fetch|가져오다|0|10ohbbc
+base-reverse|되돌리다|0|1pqc6sx
+base-troubleshoot|문제의 원인을 찾아 고치다|0|1ievjkg
+base-migrate|이동하다|0|8wumzi
+base-customizable|맞춤 설정할 수 있는|0|5dmefr
+base-functional|작동하는|0|1divraa
+base-invalid|유효하지 않은|0|bcuway
+base-latest|최신의|0|1ul1zee
+base-sunlit|햇빛이 비치는|0|1i6uoqt
+base-roam|돌아다니다|0|8i0ql6
+base-boycott|불매하다|0|1wf3r5p
+base-immigrate|이민 오다|0|1qtzev0
+base-emigrate|이민 가다|0|190pjcn
+base-reform|개혁하다|0|x1yrel
+base-residential|주거용의|0|zym3cu
+base-multicultural|다문화의|0|11q8t1f
+base-retired|은퇴한|0|ia7v1c
+base-calmly|차분하게|0|1b83ufj
+base-politely|공손하게|0|1th4193
+base-honestly|솔직히|0|ss2fk3
+base-kindly|친절하게|0|1y6wq2u
+base-patiently|참을성 있게|0|gnprtl
+base-cheerfully|쾌활하게|0|acha7f
+base-softly|부드럽게|0|at1fi0
+base-sue|소송을 제기하다|0|ht3p24
+base-intend|의도하다|0|o7fnx8
+base-gain|얻다|0|or8tx4
+base-gain|늘다|0|1rhhgwa
+base-misread|잘못 읽다|0|ohtxle
+base-due|예정인|0|o6ky7
+base-secondary|중등의|0|qkvhmc
+base-bilingual|두 언어를 사용하는|0|v0ygdi
+base-sudden|갑작스러운|0|84hlf9
+base-endless|끝없는|0|mtyap2
+base-leak|새다|0|13viex9
+base-mountainous|산이 많은|0|n4w3qq
+base-trim|다듬다|0|12yl6ee
+base-scatter|흩뿌리다|0|tkn0n
+base-fragrant|향기로운|0|qvwcym
+base-refreshed|상쾌한|0|1g8id8x
+base-isolated|고립된|0|1t5p8bc
+base-drip|똑똑 떨어지다|0|otynm
+base-flicker|깜박이다|0|x4lv9e
+base-hover|공중에 떠 있다|0|26y48u
+base-erupt|분출하다|0|1tvdpnp
+base-crawl|기다|0|19o3uiq
+base-underwater|물속에서|0|1svkg77
+base-underwater|수중의|0|b8s4z3
+base-leaky|물이 새는|0|11jb2m8
+base-stray|길을 잃은|0|1uwrdoj
+base-tame|길들여진|0|ibqvlo
+base-curl|웅크리다|0|1i3nmer
+base-snuggle|파고들다|0|2gq2o0
+base-tug|잡아당기다|0|6g1de2
+base-whine|낑낑거리다|0|1ki0fpo
+base-sneak|살금살금 가다|0|15xgo0i
+base-growl|으르렁거리다|0|h7l1rp
+base-hiss|쉭쉭거리다|0|ghu3x3
+base-peck|쪼다|0|z1hpdb
+base-neigh|히힝 울다|0|u6vqud
+base-nibble|조금씩 베어 먹다|0|99dlzr
+base-dice|깍둑썰기하다|0|4yww33
+base-shred|잘게 채 썰다|0|1r56s7p
+base-stir-fry|센 불에 볶다|0|8vvkly
+base-soften|부드럽게 하다|0|13oi4fm
+base-preheat|미리 데우다|0|1h9xmp
+base-overcook|너무 익히다|0|18aoqsf
+base-slurp|후루룩 먹다|0|mfpjdi
+base-munch|아작아작 씹다|0|15gutgk
+base-renovate|개조하다|0|vhdtvw
+base-remodel|구조를 바꾸다|0|5371rx
+base-declutter|잡동사니를 치우다|0|60qhmc
+base-soundproof|방음이 되는|0|guyzp6
+base-bedside|침대 옆의|0|1brcd1z
+base-moldy|곰팡이가 핀|0|ljb3mn
+base-rusty|실력이 녹슨|0|bz6dcu
+base-solid|탄탄한|0|6rs1bm
+base-hollow|속이 빈|0|oi5q2j
+base-anchor|닻을 내리다|0|1j9tlc6
+base-base|근거를 두다|0|13b2sa0
+base-aboard|~에 타고|0|mf7d78
+base-brake|브레이크를 밟다|0|168gi2y
+base-honk|경적을 울리다|0|7kqycw
+base-pave|포장하다|0|gcz50e
+base-via|~을 경유하여|0|65xfzk
+base-via|~을 통해|0|1wamftm
+base-self-service|셀프서비스의|0|1fur0pt
+base-upper|위쪽의|0|1wd8y8n
+base-aim|겨누다|0|1p016s8
+base-slam|쾅 닫다|0|bhwr1g
+base-stuff|잔뜩 채우다|0|2cg9f1
+base-upright|똑바로 선|0|3hkif1
+base-dart|쏜살같이 움직이다|0|9ak76j
+base-rustle|바스락거리다|0|d6juoe
+base-snap|뚝 부러지다|0|1c6yvbx
+base-snap|재빨리 찍다|0|c2mahg
+base-span|가로지르다|0|1qaj91x
+base-crumble|부스러지다|0|11e1h3z
+base-stainless|녹슬지 않는|0|1rsz01h
+base-dine|식사하다|0|ddd9y9
+base-alongside|~와 함께|0|v909fu
+base-rap|랩을 하다|0|krm8fv
+base-pitch|제안하다|0|if4xnf
+base-pitch|투구하다|0|xwdfmh
+base-instrumental|기악의|0|a51nzh
+base-backstage|무대 뒤에서|0|1bjhekb
+base-juggle|저글링하다|0|1e0kwib
+base-dub|더빙하다|0|p0unsg
+base-twinkle|반짝이다|0|wfkc91
+base-wrestle|레슬링을 하다|0|17xo1sd
+base-offside|오프사이드인|0|11x3ac6
+base-dunk|덩크 슛을 하다|0|t0odrh
+base-boo|야유하다|0|87qpft
+base-sidestep|옆으로 비키다|0|a5j8tr
+base-keen|열성적인|0|xcjgr6
+base-odd|이상한|0|65p48g
+base-trillion|일조|0|1bekc9y
+base-mispronounce|발음을 틀리다|0|1vpeb6s
+base-misspell|철자를 틀리다|0|12ayv6r
+base-fiftieth|쉰 번째|0|4lqqvf
+base-eightieth|여든 번째|0|pcw622
+base-ninetieth|아흔 번째|0|1ypn61b
+base-hundredth|백 번째|0|1csxk7s
+base-thousandth|천 번째|0|luhyqn
+base-quench|갈증을 풀다|0|196osxy
+base-starve|굶주리다|0|17kh11k
+base-tangy|새콤한|0|o8hsd4
+base-nutty|견과류 맛이 나는|0|1nbnhxz
+base-mince|잘게 다지다|0|1fqwyvv
+base-refrigerate|냉장 보관하다|0|2b0web
+base-sizzle|지글거리다|0|1eczt2r
+base-finely|곱게|0|vz8s76
+base-long-haul|장거리의|0|e8xp3i
+base-overbook|초과 예약을 받다|0|1elfz3u
+base-oceanfront|바다 바로 앞의|0|s7iwsz
+base-northbound|북쪽으로 가는|0|15km67z
+base-unbuckle|버클을 풀다|0|bg5xtn
+base-excess|초과한|0|nbkso

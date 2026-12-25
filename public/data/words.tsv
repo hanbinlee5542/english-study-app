@@ -212,7 +212,7 @@
 1	일상	동사	finish	끝내다/마치다/다 먹다	ˈfɪnɪʃ	[["1","일상","동사","끝내다/마치다/다 먹다","남은 음식과 식사","I couldn't finish my soup.","수프를 다 먹지 못했어요.",""],["2","학교","동사","마치다/끝내다/완성하다/마무리하다","과제 제출 전","Please finish the report by Friday.","금요일까지 보고서를 마무리해 주세요.",""]]
 1	일상	동사	wait	기다리다	weɪt		Our guests are waiting inside.	손님들이 안에서 기다리고 계세요.
 1	일상/건강/자연	동사	walk	걷다/걸어가다	wɔk	[["1","일상/건강/자연","동사","걷다/걸어가다","발로 이동하는 동작","Let's walk down this street.","이 길을 따라 걸어요.",""],["1","일상/건강","명사","산책/걷기","기분 전환 삼아 걸어 다니는 활동","Let's go for a walk after lunch.","점심 먹고 산책하자.",""],["2","일상/여행","명사","걸어서 가는 거리/도보 거리/걸어갈 거리/도보로 가는 거리/걸어서 갈 수 있는 거리","목적지까지 걸어가는 데 드는 시간이나 거리","It's a ten-minute walk from here.","여기서 걸어서 10분 거리예요.",""]]
-1	일상/건강/취미	동사	run	달리다/뛰다	ɹʌn	[["1","일상/건강/취미","동사","달리다/뛰다","아침 운동","I run in the park before breakfast.","아침을 먹기 전에 공원에서 달려요.",""],["1","건강/취미","명사","달리기/조깅/한 번 달리기","운동을 하러 한 차례 밖에 나갔다 올 때","Let's go for a run in the park.","공원에 달리러 가요.",""],["3","직장","동사","운영하다/경영하다","가게 관리","They run a small bakery.","그들은 작은 빵집을 운영해요.",""],["3","기술","동사","실행하다/구동하다","컴퓨터 프로그램","Can this computer run the program?","이 컴퓨터로 그 프로그램을 실행할 수 있을까요?",""],["3","여행/일상","동사","이어지다/나 있다/뻗어 있다/지나가다","도로가 강을 따라 놓인 방향을 설명할 때","A narrow road runs along the coast.","좁은 길이 해안을 따라 나 있어요.",""]]
+1	일상/건강/취미	동사	run	달리다/뛰다	ɹʌn	[["1","일상/건강/취미","동사","달리다/뛰다","아침 운동","I run in the park before breakfast.","아침을 먹기 전에 공원에서 달려요.",""],["1","건강/취미","명사","달리기/조깅/한 번 달리기","운동을 하러 한 차례 밖에 나갔다 올 때","Let's go for a run in the park.","공원에 달리러 가요.",""],["3","직장","동사","운영하다/경영하다","가게 관리","They run a small bakery.","그들은 작은 빵집을 운영해요.",""],["3","기술","동사","실행하다/구동하다","컴퓨터 프로그램","Can this computer run the program?","이 컴퓨터로 그 프로그램을 실행할 수 있을까요?",""],["3","여행/일상","동사","이어지다/나 있다/뻗어 있다/지나가다","도로가 해안을 따라 뻗은 모습을 설명할 때","A narrow road runs along the coast.","좁은 길이 해안을 따라 나 있어요.",""]]
 1	일상	동사	sit	앉다/앉아 있다	sɪt	[["1","일상","동사","앉다/앉아 있다","의자나 바닥에 자리를 잡을 때","Please sit down here.","여기 앉아 주세요.",""],["4","일상/여행","동사","놓여 있다/자리하다/위치하다","물건이나 건물이 한곳에 있는 상태","Two empty cups sit on the counter.","빈 컵 두 개가 조리대 위에 놓여 있어요.",""]]
 1	일상	동사	stand	서다	stænd		You can stand next to me.	제 옆에 서도 돼요.
 1	일상/건강	동사	lie	눕다/누워 있다	laɪ	[["1","일상/건강","동사","눕다/누워 있다","잠깐 쉴 때","Can I lie down for a minute?","잠깐 누워도 될까요?",""],["2","일상/감정","동사","거짓말하다/거짓말을 하다","사실과 다른 말","Please don't lie to me.","나한테 거짓말하지 말아 줘요.",""],["2","일상","명사","거짓말","사실과 다른 말","That was a lie.","그건 거짓말이었어요.",""],["3","일상/여행","동사","놓여 있다/위치하다/자리하다","물건이나 장소가 있는 위치","The keys lie beside the phone.","열쇠는 전화기 옆에 놓여 있어요.",""]]
@@ -892,7 +892,7 @@
 3	쇼핑/음식	명사	chain	체인점/체인/연쇄점	tʃeɪn	[["3","쇼핑/음식","명사","체인점/체인/연쇄점","같은 상호로 여러 곳에서 영업할 때","This bakery is part of a national chain.","이 빵집은 전국 체인점 중 하나예요.",""],["3","일상/취미","명사","사슬/쇠사슬/체인","자전거의 페달과 뒷바퀴를 잇는 부품","The chain came off my bike again.","자전거 체인이 또 빠졌어요.",""]]
 3	쇼핑	명사	clerk	점원/판매원	klɝk	[["3","쇼핑","명사","점원/판매원","매장에서 손님에게 물건을 찾아 줄 때","The clerk helped me find the right size.","점원이 알맞은 사이즈를 찾아줬어요.",""],["3","직장/여행","명사","사무원/직원/담당 직원","시설의 접수 창구에서 일하는 사람","The desk clerk gave us a map of the hotel.","프런트 직원이 호텔 안내도를 줬어요.",""]]
 3	쇼핑/직장	동사	afford	살 여유가 있다/감당하다	əˈfɔɹd		We can't afford a new couch on this budget.	이 예산으로는 새 소파를 살 여유가 없어요.
-3	쇼핑/기술	동사	replace	교체하다/대체하다	ˌɹiˈpleɪs		Will you replace the faulty charger for free?	불량 충전기를 무료로 교체해 주실 수 있나요?	replace A with B는 A를 빼고 B로 바꾼다는 뜻이에요.
+3	쇼핑/기술	동사	replace	교체하다/대체하다	ɹɪˈpleɪs		Will you replace the faulty charger for free?	불량 충전기를 무료로 교체해 주실 수 있나요?	replace A with B는 A를 빼고 B로 바꾼다는 뜻이에요.
 3	쇼핑/직장/자연	동사	reduce	줄이다/감소시키다	ɹəˈdus		We're trying to reduce our electricity consumption.	우리는 전기 사용량을 줄이려고 해요.
 3	쇼핑/사회	동사	advertise	광고하다	ˈædvɚˌtaɪz		Where should we advertise the sale?	이번 할인 행사를 어디에 광고하면 좋을까요?
 3	쇼핑/직장	동사	promote	홍보하다/판촉하다/광고하다	pɹəˈmoʊt	[["3","쇼핑/직장","동사","홍보하다/판촉하다/광고하다","새 상품을 널리 알릴 때","We made a short video to promote the event.","행사를 홍보하려고 짧은 영상을 만들었어요.",""],["3","직장","동사","승진시키다/진급시키다","더 높은 직책을 맡길 때","They decided to promote her to manager.","그녀를 관리자로 승진시키기로 했어요.",""],["4","건강/사회","동사","촉진하다/장려하다/증진하다","바람직한 변화나 발전을 도울 때","The program aims to promote healthy eating.","이 프로그램은 건강한 식습관을 장려하는 게 목표예요.",""]]
@@ -1161,7 +1161,7 @@
 3	여행/사회	형용사	domestic	국내의/국내선의/국내	dəˈmɛstɪk	[["3","여행/사회","형용사","국내의/국내선의/국내","한 나라 안에서 이동하는 항공편","Which terminal handles domestic flights?","국내선은 어느 터미널에서 타나요?","","","국내선은 domestic flights, 국제선은 international flights라고 해요.",""],["4","일상/사회","형용사","가정의/가정 내의/집안의","집에서 가족이 생활하는 일과 관련될 때","We share the domestic chores.","우리는 집안일을 나눠서 해요.",""],["4","자연","형용사","가축으로 기르는/사람이 기르는/길들여진","야생 동물과 구분하는 말","A dog is a domestic animal.","개는 사람이 기르는 동물이에요.",""]]
 2	여행/사회	형용사	traditional	전통적인/전통의	tɹəˈdɪʃənəl		The festival features traditional dances.	축제에서는 전통 춤을 선보여요.
 2	여행/사회	형용사	historical	역사와 관련된/역사적인/역사의/역사에 관한	hɪˈstɔɹɪkəl		The tour takes us past several historical monuments.	이 관광 코스는 역사적인 기념물 여러 곳을 지나가요.
-3	여행/사회	형용사	ancient	고대의/아주 오래된	ˈeɪntʃənt		We visited the ruins of an ancient city.	우리는 고대 도시의 유적을 방문했어요.
+3	여행/사회	형용사	ancient	고대의/아주 오래된	ˈeɪnʃənt		We visited the ruins of an ancient city.	우리는 고대 도시의 유적을 방문했어요.
 3	여행	형용사	suitable	적합한	ˈsutəbəl		Is this trail suitable for beginners?	이 산책로는 초보자가 걷기에도 적당한가요?	be suitable for 뒤에 알맞은 대상이나 목적을 이어요.
 3	여행/자연	형용사	unusual	특이한	ənˈjuˌʒuəl		Is it unusual to see snow here in April?	여기는 4월에 눈이 오는 게 드문가요?
 3	여행/감정/사회	형용사	familiar	익숙한/친숙한	fəˈmɪljɚ		This street looks familiar.	이 거리, 어디서 본 것 같아요.	무엇이 익숙해 보일 때 look familiar라고 해요.
@@ -1728,7 +1728,7 @@
 3	학교/직장/감정/사회	형용사	independent	독립적인	ˌɪndɪˈpɛndənt		You can earn credit for an independent study project.	독립 연구 과제로 학점을 받을 수 있어요.
 3	학교/직장/사회	형용사	successful	성공적인	səkˈsɛsfəl		Our first online workshop was surprisingly successful.	첫 온라인 워크숍이 예상외로 성공적이었어요.
 3	학교/감정	형용사	confident	자신 있는/확신하는	ˈkɑnfədənt		I feel more confident speaking in front of a group now.	이제 여러 사람 앞에서 말하는 데 자신감이 좀 더 생겼어요.
-3	학교/직장/사회	형용사	responsible	책임이 있는/담당하는/책임을 지는/책임지는	ɹiˈspɑnsəbəl	[["3","학교/직장/사회","형용사","책임이 있는/담당하는/책임을 지는/책임지는","담당자를 찾을 때","Who's responsible for the budget?","예산 담당자는 누구인가요?",""],["3","감정","형용사","책임감 있는/책임감이 있는/믿을 만한","동료를 평가할 때","She's a responsible team leader.","그녀는 책임감 있는 팀장이에요.",""]]
+3	학교/직장/사회	형용사	responsible	책임이 있는/담당하는/책임을 지는/책임지는	ɹɪˈspɑnsəbəl	[["3","학교/직장/사회","형용사","책임이 있는/담당하는/책임을 지는/책임지는","담당자를 찾을 때","Who's responsible for the budget?","예산 담당자는 누구인가요?",""],["3","감정","형용사","책임감 있는/책임감이 있는/믿을 만한","동료를 평가할 때","She's a responsible team leader.","그녀는 책임감 있는 팀장이에요.",""]]
 3	학교	형용사	fluent	유창한	ˈfluənt		Is your brother fluent in Spanish?	형은 스페인어를 유창하게 구사해요?	능숙한 언어 앞에는 in을 써요.	be fluent in two languages · 두 언어에 능통하다
 4	학교	명사	analysis	분석	əˈnæləsəs
 4	학교	명사	assessment	평가	əˈsɛsmənt
@@ -1959,7 +1959,7 @@
 2	직장	명사	reply	답장/대답/회신/답변	ɹɪˈplaɪ	[["2","직장","명사","답장/대답/회신/답변","이메일을 기다릴 때","I haven't received a reply yet.","아직 답장을 못 받았어요.",""],["2","직장","동사","답장하다/대답하다/회신하다/답하다/답변하다","메일을 보낼 때","I'll reply to your email tonight.","오늘 밤에 이메일에 답장할게요.",""]]
 2	직장/사회	명사	future	미래/앞날/장래	ˈfjutʃɚ		I'd like to run my own cafe in the future.	나중에 제 카페를 운영하고 싶어요.
 2	직장	명사	solution	해결책/해법/해결 방법/해결 방안/해결법	səˈluʃən		We found a simple solution to the problem.	우리는 그 문제에 대한 간단한 해결책을 찾았어요.	해결할 문제 앞에는 to를 붙여요.
-2	직장/사회	명사	trade	무역/교역	tɹeɪd	[["2","직장/사회","명사","무역/교역","국가 간에 상품을 사고팔 때","Trade between the two countries grew last year.","지난해 두 나라 사이의 무역이 늘었어요.",""],["3","일상/쇼핑","동사","교환하다/바꾸다","둘이 서로 가진 물건을 주고받을 때","Can I trade seats with you?","저랑 자리를 바꾸실래요?",""],["3","직장/사회","동사","거래하다/무역하다","다른 나라와 물건을 사고팔 때","Many small companies trade with Japan.","많은 작은 회사가 일본과 거래해요.",""],["4","직장","명사","기능직/기술직/생업","손기술을 익혀 하는 일","He learned a trade after high school.","그는 고등학교를 마친 뒤 기능직 일을 배웠어요.",""]]
+2	직장/사회	명사	trade	무역/교역	tɹeɪd	[["2","직장/사회","명사","무역/교역","국가 간에 상품을 사고팔 때","Trade between the two countries grew last year.","지난해 두 나라 사이의 무역이 늘었어요.",""],["3","일상/쇼핑","동사","교환하다/바꾸다","둘이 서로 가진 물건을 주고받을 때","Can I trade seats with you?","저랑 자리를 바꾸실래요?",""],["3","직장/사회","동사","거래하다/무역하다","다른 나라와 물건을 사고팔 때","Many small companies trade with Japan.","많은 소규모 회사가 일본과 거래해요.",""],["4","직장","명사","기능직/기술직/생업","손기술을 익혀 하는 일","He learned a trade after high school.","그는 고등학교를 마친 뒤 기능직 일을 배웠어요.",""]]
 2	직장/기술/사회	명사	industry	산업/업계/산업 분야	ˈɪndəstɹi		She works in the film industry.	그녀는 영화 산업에 종사해요.	어떤 산업 분야에서 일한다고 할 때 in을 써요.
 2	직장	명사	profit	이익/수익/이윤	ˈpɹɑfət		The store made a small profit last month.	지난달 그 가게는 약간의 이익을 냈어요.	비용을 뺀 뒤에 남는 돈을 말해요.	make a profit 이익을 내다
 2	직장	명사	loss	손실/적자/손해	lɔs	[["2","직장","명사","손실/적자/손해","비용이 매출보다 많을 때","The shop ran at a loss for two months.","그 가게는 두 달 동안 적자로 운영됐어요.",""],["2","여행/일상","명사","분실/잃어버림","가방이 사라진 일을 신고할 때","I reported the loss of my bag.","가방 분실을 신고했어요.",""],["3","취미","명사","패배/패전","경기에서 졌을 때","It was our first loss of the season.","이번 시즌 첫 패배였어요.",""],["3","감정","명사","상실/사별","가까운 사람을 떠나보낸 상황","The loss of her father was hard for her.","그녀는 아버지를 잃고 힘들어했어요.",""]]
@@ -2327,7 +2327,7 @@
 2	음식/일상	명사	chip	조각/작은 조각/칩	tʃɪp	[["2","음식/일상","명사","조각/작은 조각/칩","쿠키 안에 든 작은 초콜릿 덩어리","I baked some chocolate chip cookies.","초콜릿 칩 쿠키를 좀 구웠어요.",""],["2","음식","명사","감자칩/감자 과자/칩 과자","감자를 얇게 썰어 튀긴 간식","Let's share a bag of potato chips.","감자칩 한 봉지 나눠 먹자.",""],["3","기술","명사","칩/반도체 칩/전자 칩","전자 기기에 들어가는 작은 부품","This phone has a faster chip.","이 휴대폰에는 더 빠른 칩이 들어 있어요.",""]]
 3	기술	명사	invention	발명/발명품	ˌɪnˈvɛnʃən		This little invention saves me a lot of time.	이 작은 발명품 덕분에 시간이 많이 절약돼요.
 3	기술	동사	disconnect	연결을 끊다	dɪskəˈnɛkt		Did you mean to disconnect the call?	일부러 통화를 끊으신 건가요?	기기에서 연결을 끊는 대상 앞에는 from을 써요.	disconnect from the network 네트워크 연결을 끊다
-3	기술	동사	remove	제거하다	ɹiˈmuv		How do I remove a photo from this album?	이 앨범에서 사진을 어떻게 지우나요?	remove A from B는 B에서 A를 빼거나 지운다는 뜻이에요.
+3	기술	동사	remove	제거하다	ɹɪˈmuv		How do I remove a photo from this album?	이 앨범에서 사진을 어떻게 지우나요?	remove A from B는 B에서 A를 빼거나 지운다는 뜻이에요.
 3	기술	동사	restart	다시 시작하다	ɹiˈstɑɹt		I had to restart my laptop twice this morning.	오늘 아침에 노트북을 두 번이나 껐다 켜야 했어요.
 2	기술/일상	동사	reset	재설정하다/다시 설정하다/다시 맞추다/리셋하다/새로 설정하다	ˌɹiˈsɛt	[["2","기술/일상","동사","재설정하다/다시 설정하다/다시 맞추다/리셋하다/새로 설정하다","잊어버린 암호를 새로 정할 때","How do I reset my password?","비밀번호를 어떻게 재설정하나요?","ˌɹiˈsɛt"],["3","기술","동사","초기화하다/원래 상태로 되돌리다","기기를 처음 상태로 되돌릴 때","I had to reset my tablet to its factory settings.","태블릿을 공장 초기화해야 했어요.","ˌɹiˈsɛt"],["3","기술","명사","초기화/재설정","기기를 처음 상태로 되돌리는 작업","A factory reset erased my settings.","공장 초기화를 하니 설정이 지워졌어요.","ˈɹisɛt"]]
 2	일상	동사	tap	가볍게 두드리다/톡톡 치다/톡 치다/두드리다/살짝 두드리다	tæp	[["2","일상","동사","가볍게 두드리다/톡톡 치다/톡 치다/두드리다/살짝 두드리다","뒤에서 상대방의 주의를 끌 때","Someone tapped me on the shoulder.","누가 제 어깨를 톡톡 쳤어요.",""],["3","기술","동사","톡 누르다/가볍게 누르다/탭하다/누르다","앱에서 손가락으로 항목을 선택할 때","Tap the blue button to continue.","계속하려면 파란 버튼을 누르세요.",""],["3","일상/음식","명사","수도꼭지/꼭지","주방에서 물이 나오는 곳","I forgot to turn off the tap.","수도꼭지 잠그는 걸 깜빡했어요.",""]]
@@ -2336,7 +2336,7 @@
 3	학교	동사	scan	훑어보다/빠르게 살피다	skæn	[["3","학교","동사","훑어보다/빠르게 살피다","글에서 정보를 빨리 찾을 때","Scan the list for your name.","목록을 훑어보고 이름을 찾으세요.",""],["3","기술","동사","스캔하다/읽어 들이다","휴대폰 카메라나 복합기","Use your camera to scan the code.","카메라로 코드를 스캔하세요.",""]]
 2	기술/자연/사회	동사	protect	보호하다/지키다/보호해 주다	pɹəˈtɛkt		This case protects my phone from scratches.	이 케이스는 휴대전화에 흠집이 나는 걸 막아 줘요.	protect 뒤에는 보호할 대상, from 뒤에는 피하려는 위험을 말해요.
 3	기술/건강	동사	prevent	예방하다/막다	pɹɪˈvɛnt		Can we prevent the door from closing so quickly?	문이 너무 빨리 닫히지 않게 할 수 있을까요?	prevent A from -ing는 A가 어떤 일을 하지 못하게 막는다는 뜻이에요.
-3	기술/학교	동사	enable	가능하게 하다/할 수 있게 하다	ɛˈneɪbəl	[["3","기술/학교","동사","가능하게 하다/할 수 있게 하다","새로운 능력이나 기회","These tools enable us to work remotely.","이 도구들 덕분에 우리는 원격으로 일할 수 있어요.",""],["3","기술","동사","활성화하다/켜다/사용하도록 설정하다","설정에서 기능을 선택할 때","You can enable dark mode here.","여기서 다크 모드를 켤 수 있어요.",""]]
+3	기술/학교	동사	enable	가능하게 하다/할 수 있게 하다	ɪˈneɪbəl	[["3","기술/학교","동사","가능하게 하다/할 수 있게 하다","새로운 능력이나 기회","These tools enable us to work remotely.","이 도구들 덕분에 우리는 원격으로 일할 수 있어요.",""],["3","기술","동사","활성화하다/켜다/사용하도록 설정하다","설정에서 기능을 선택할 때","You can enable dark mode here.","여기서 다크 모드를 켤 수 있어요.",""]]
 3	기술	동사	disable	비활성화하다/기능을 끄다	dɪˈseɪbəl		Can I disable these notifications at night?	밤에는 이 알림을 끌 수 있나요?
 3	기술	동사	invent	발명하다	ˌɪnˈvɛnt		Who was the first person to invent a machine like this?	이런 기계를 최초로 발명한 사람은 누구예요?	새로운 것을 만들어 내는 건 invent, 이미 있는 것을 처음 찾아내는 건 discover예요.
 2	일상/여행	명사	limit	한도/제한/한계	ˈlɪmət	[["2","일상/여행","명사","한도/제한/한계","도로에서 허용되는 최고 속도","What's the speed limit on this road?","이 도로의 제한 속도는 얼마인가요?",""],["3","기술/건강","동사","제한하다/한도를 정하다","정해 놓은 시간만 화면을 보려 할 때","I try to limit screen time before bed.","자기 전에는 화면을 보는 시간을 줄이려고 해요.",""]]
@@ -2873,10 +2873,10 @@
 3	감정	동사	frighten	겁주다/놀라게 하다	ˈfɹaɪtən		Loud noises can frighten a new puppy.	큰 소리가 갓 데려온 강아지를 놀라게 할 수 있어요.
 3	감정	동사	scare	겁주다	skɛɹ		Sorry, I didn't mean to scare you.	미안해, 놀라게 할 생각은 없었어.
 3	감정	동사	tease	놀리다/장난치다	tiz		My friends tease me about how early I go to bed.	친구들이 제가 너무 일찍 잔다고 놀려요.	무엇을 두고 놀리는지는 about 뒤에 붙여요.
-3	감정	동사	pretend	척하다/가장하다	pɹiˈtɛnd		Let's pretend we're on a spaceship.	우리가 우주선에 타고 있는 척하자.	뒤에 문장을 붙이거나 pretend to sleep처럼 to와 동사를 붙여요.
+3	감정	동사	pretend	척하다/가장하다	pɹɪˈtɛnd		Let's pretend we're on a spaceship.	우리가 우주선에 타고 있는 척하자.	뒤에 문장을 붙이거나 pretend to sleep처럼 to와 동사를 붙여요.
 3	감정/사회	동사	warn	경고하다	wɔɹn		We put up a sign to warn people about the loose step.	흔들리는 계단을 조심하라고 안내문을 붙였어요.
 3	감정/사회	동사	influence	영향을 미치다/영향을 주다/좌우하다	ˈɪnfluəns	[["3","감정/사회","동사","영향을 미치다/영향을 주다/좌우하다","선택을 바꿀 수 있는 요인","Prices influence our choices.","가격은 우리의 선택에 영향을 미쳐요.",""],["3","사회","명사","영향/영향력/영향을 준 사람","삶에 변화를 준 사람","My grandmother was a big influence on me.","할머니는 제게 큰 영향을 주셨어요.",""]]
-3	감정/자연	동사	affect	영향을 미치다	əˈfɛkt		Does the weather affect your mood?	날씨가 기분에 영향을 주나요?	동사 affect와 명사 effect를 구분하세요. have an effect on도 영향을 주다는 뜻이에요.
+3	감정/자연	동사	affect	영향을 미치다	əˈfɛkt		Does the weather affect your mood?	날씨가 기분에 영향을 주나요?	동사 affect와 명사 effect를 구분하세요. have an effect on도 ‘~에 영향을 주다’라는 뜻이에요.
 3	감정	동사	react	반응하다	ɹiˈækt		How did your parents react to the news?	그 소식에 부모님은 어떻게 반응하셨어요?
 3	감정	동사	behave	행동하다	bɪˈheɪv		The twins behave differently when they're apart.	쌍둥이는 떨어져 있을 때 행동이 달라요.
 3	감정	동사	struggle	고군분투하다/애쓰다	ˈstɹʌɡəl		I still struggle to follow fast conversations.	아직 빠른 대화를 따라가기가 힘들어요.	하기 힘든 일은 struggle to 뒤에 동사원형으로 적어요.
@@ -3943,7 +3943,7 @@
 3	일상	형용사	slim	날씬한	slɪm		This jacket has a slim, straight cut.	이 재킷은 폭이 좁고 일자로 떨어지는 디자인이에요.	옷의 폭이나 물건의 두께가 얇을 때도 써요.
 3	일상	형용사	curly	곱슬곱슬한	ˈkɝli		My cousin has curly blond hair.	제 사촌은 금발에 곱슬머리예요.	머리 모양을 먼저 말하고 그 뒤에 색을 붙여요.
 3	일상	형용사	blond	금발의	blɑnd		My cousin has curly blond hair.	제 사촌은 금발에 곱슬머리예요.
-3	일상	형용사	bald	대머리의	bɔld		My uncle went bald in his thirties.	삼촌은 서른이 넘어서 머리가 벗겨졌어요.	go bald는 머리카락이 빠져 대머리가 되다는 뜻이에요.
+3	일상	형용사	bald	대머리의	bɔld		My uncle went bald in his thirties.	삼촌은 30대에 머리가 벗겨졌어요.	go bald는 ‘머리카락이 빠져 대머리가 되다’라는 뜻이에요.
 3	일상	형용사	elder	나이가 더 많은/손위의	ˈɛldɚ		I'm the elder of the two sisters.	자매 둘 중 제가 언니예요.	가족 중 나이가 더 많은 쪽을 나타내요. 일상에서는 older도 자주 써요.
 3	일상	형용사	married	결혼한/기혼의	ˈmɛɹid		How long have you been married?	결혼하신 지 얼마나 됐어요?	기간을 물을 때는 결혼한 상태를 나타내는 be married를 써요.	get married 결혼하다
 3	일상	형용사	unlikely	가능성이 낮은	ənˈlaɪkli		It's unlikely that we'll finish before lunch.	점심 전에 끝낼 가능성은 낮아요.	It’s unlikely that 뒤에 일어날 가능성이 낮은 일을 말해요.
@@ -3959,7 +3959,7 @@
 3	일상	형용사	unique	독특한/유일한	juˈnik		Every neighborhood has its own unique character.	동네마다 나름의 독특한 분위기가 있어요.
 3	일상	형용사	spare	여분의/남는	spɛɹ		Do you have a spare key?	혹시 여분의 열쇠 있어요?	시간과 함께 쓰면 여가를 뜻해요.	in my spare time 여가 시간에
 3	일상	형용사	entire	전체의	ɪnˈtaɪɚ		We spent the entire day at the beach.	우리는 하루 종일 해변에 있었어요.	the entire day와 the whole day는 비슷한 뜻이에요.
-3	일상	형용사	perfect	완벽한/더할 나위 없는	ˈpɝfɛkt	[["3","일상","형용사","완벽한/더할 나위 없는","조건이 모두 맞을 때","It's a perfect day for a picnic.","소풍 가기에 더없이 좋은 날이에요.","ˈpɝfɛkt","","형용사는 첫 음절에 힘을 줘요. 기술을 다듬다는 뜻의 동사는 뒤쪽에 힘을 줘요.",""],["5","학교/취미","동사","완성하다/완벽하게 다듬다/숙달하다","기술을 계속 연습할 때","She spent years trying to perfect her technique.","그녀는 기술을 완벽하게 다듬으려고 여러 해 동안 노력했어요.","pɚˈfɛkt"]]
+3	일상	형용사	perfect	완벽한/더할 나위 없는	ˈpɝfɛkt	[["3","일상","형용사","완벽한/더할 나위 없는","조건이 모두 맞을 때","It's a perfect day for a picnic.","소풍 가기에 더없이 좋은 날이에요.","ˈpɝfɛkt","","형용사는 첫 음절에 힘을 줘요. ‘기술을 다듬다’라는 뜻의 동사는 두 번째 음절에 힘을 줘요.",""],["5","학교/취미","동사","완성하다/완벽하게 다듬다/숙달하다","기술을 계속 연습할 때","She spent years trying to perfect her technique.","그녀는 기술을 완벽하게 다듬으려고 여러 해 동안 노력했어요.","pɚˈfɛkt"]]
 3	일상	형용사	useless	쓸모없는	ˈjusləs		This remote is useless without batteries.	이 리모컨은 건전지가 없으면 쓸모가 없어요.
 3	일상	형용사	tough	힘든/질긴	tʌf		It's been a tough week.	이번 주는 참 힘들었어요.	어려운 일을 겪는 사람에게 That sounds tough라고 공감할 수 있어요.
 3	일상	형용사	ideal	이상적인	aɪˈdil		Sunday morning would be ideal for me.	저는 일요일 아침이 가장 좋겠어요.	원하는 시간이나 조건을 부드럽게 제안할 때 쓸 수 있어요.
@@ -4235,7 +4235,7 @@
 2	일상	부사	seriously	진지하게/심각하게	ˈsɪɹiəsli		Please take this seriously.	이 문제를 진지하게 받아들여 주세요.	take와 seriously 사이에 중요하게 여길 대상을 넣어요.
 2	일상	부사	unusually	평소와 달리/유난히/이례적으로/유달리/평소보다/특이하게	ənˈjuˌʒuəli		The bus was unusually quiet today.	오늘 버스 안은 평소와 달리 조용했어요.	보통 때와 다른 정도를 강조해요.
 2	일상	부사	fully	완전히/충분히/다/온전히/전적으로	ˈfʊli		Is your phone fully charged?	휴대폰 충전 다 됐어요?	fully charged는 충전이 끝난 상태예요.
-3	일상	부사	genuinely	진심으로/진정으로	ˈdʒɛnjəwənli		I'm genuinely happy for you.	일이 잘돼서 저도 진심으로 기뻐요.	다른 사람에게 좋은 일이 생겼을 때 happy for you라고 해요.
+3	일상	부사	genuinely	진심으로/진정으로	ˈdʒɛnjuɪnli		I'm genuinely happy for you.	일이 잘돼서 저도 진심으로 기뻐요.	다른 사람에게 좋은 일이 생겼을 때 happy for you라고 해요.
 1	일상	동사	suppose	생각하다/추측하다/짐작하다/가정하다	səˈpoʊz		I suppose you're right.	네 말이 맞는 것 같아.	단정하지 않고 조심스럽게 의견을 말할 때 I suppose를 써요.
 1	일상	동사	rely	의존하다/의지하다/기대다/믿다	ɹɪˈlaɪ		You can rely on me.	저를 믿고 의지해도 돼요.	의지하는 대상은 rely on 뒤에 놓아요.
 2	일상/학교/기술	명사	advance	발전/진보/전진/진전/발달	ədˈvæns	[["2","일상/학교/기술","명사","발전/진보/전진/진전/발달","기술이 한 단계 나아질 때","This is a big advance in battery design.","이건 배터리 설계에서 큰 진전이에요.",""],["3","일상/취미","동사","나아가다/진출하다/전진하다","경기에서 다음 단계로 갈 때","The winners advance to the final.","승자들은 결승에 진출해요.",""]]
@@ -4585,7 +4585,7 @@
 3	쇼핑	동사	splurge	돈을 펑펑 쓰다/큰맘 먹고 돈을 쓰다	splɝdʒ		I decided to splurge on a good pair of running shoes.	큰맘 먹고 좋은 러닝화 한 켤레를 사기로 했어요.
 3	쇼핑	동사	overspend	과소비하다/예산을 초과해 쓰다	ˈoʊvɚˌspɛnd		It's easy to overspend during a big sale.	대규모 할인 행사 때는 예산을 넘겨 쓰기 쉬워요.
 3	쇼핑	동사	underpay	제값보다 적게 지불하다	ˌʌndɚˈpeɪ		I just realized I underpaid you by five dollars.	방금 보니 제가 5달러를 덜 드렸네요.
-3	쇼핑	동사	overpay	너무 많이 지불하다/초과 지급하다	ˈoʊvɚˌpeɪ		I think I overpaid for this jacket.	이 재킷을 너무 비싸게 산 것 같아요.	overpay for 뒤에 값을 많이 치른 물건을 붙여요.
+3	쇼핑	동사	overpay	너무 많이 지불하다/초과 지급하다	ˌoʊvɚˈpeɪ		I think I overpaid for this jacket.	이 재킷을 너무 비싸게 산 것 같아요.	overpay for 뒤에 값을 많이 치른 물건을 붙여요.
 3	쇼핑	동사	renew	갱신하다/연장하다	ɹɪˈnu		Will my subscription renew automatically?	구독이 자동으로 갱신되나요?
 3	쇼핑	동사	waive	면제하다/포기하다	weɪv		Could you waive the delivery fee?	배송료를 면제해 주실 수 있나요?
 3	쇼핑	동사	replenish	보충하다/다시 채우다	ɹiˈplɛnɪʃ		We need to replenish our stock before the weekend.	주말이 오기 전에 재고를 채워야 해요.
@@ -6253,7 +6253,7 @@
 3	직장	명사	memo	메모/공지/전달 사항	ˈmɛˌmoʊ		Did you get the memo about the office move?	사무실 이전에 관한 공지 받으셨어요?	직장에서는 짧은 사내 공지나 전달 사항을 가리킬 때도 써요.
 3	직장	명사	canteen	구내식당	kænˈtin		The factory canteen serves breakfast until nine.	공장 구내식당에서는 9시까지 아침 식사를 제공해요.
 3	직장	명사	freelancer	자유 계약자	ˈfɹiˌlænsɚ		As a freelancer, I set my own hours.	프리랜서라서 근무 시간을 직접 정해요.
-3	직장	동사	intend	의도하다/작정하다/할 생각이다	ˌɪnˈtɛnd		How long do you intend to stay?	얼마나 머무실 생각인가요?
+3	직장	동사	intend	의도하다/작정하다/할 생각이다	ɪnˈtɛnd		How long do you intend to stay?	얼마나 머무실 생각인가요?
 3	직장	동사	manufacture	제조하다	ˌmænjəˈfæktʃɚ		We manufacture parts for electric bikes.	저희는 전기 자전거 부품을 제조해요.
 3	직장	형용사	hourly	시간당의/매시간의	ˈaʊɹli		What's the hourly rate for this job?	이 일은 시급이 얼마예요?
 3	직장	형용사	required	필수의	ɹiˈkwaɪɚd		Which of these courses are required?	이 강좌들 중 어떤 게 필수인가요?
@@ -6999,7 +6999,7 @@
 6	자연	명사	pupa	번데기	ˈpjupə		The picture shows a butterfly emerging from its pupa.	그림에는 나비가 번데기에서 나오는 모습이 담겨 있어요.
 6	자연	명사	afforestation	조림/숲이 없던 땅에 숲을 만드는 일	əˌfɔɹəˈsteɪʃən		The town's afforestation plan calls for a new forest on unused land.	마을의 조림 계획에는 유휴지에 새 숲을 만드는 내용이 들어 있어요.
 3	감정	형용사	fulfilled	성취감을 느끼는/보람을 느끼는/만족감을 느끼는	fʊlˈfɪld		I feel fulfilled when I help new students settle in.	신입생들이 적응하도록 도울 때 보람을 느껴요.
-3	감정	형용사	refreshed	상쾌한/기운을 되찾은/개운한	ɹiˈfɹɛʃt		I felt refreshed after a short walk.	잠깐 산책하고 나니 개운했어요.
+3	감정	형용사	refreshed	상쾌한/기운을 되찾은/개운한	ɹɪˈfɹɛʃt		I felt refreshed after a short walk.	잠깐 산책하고 나니 개운했어요.
 3	감정	형용사	isolated	고립된/소외된/외톨이가 된	ˈaɪsəˌleɪtəd		It's easy to feel isolated when you work from home.	재택근무를 하다 보면 소외감을 느끼기 쉬워요.
 3	감정	형용사	trapped	갇힌/꼼짝 못 하는/옴짝달싹 못 하는	tɹæpt		I felt trapped in a job I didn't enjoy.	즐겁지 않은 일에 발이 묶인 기분이었어요.
 3	일상	명사	faucet	수도꼭지/수전	ˈfɔsət		Could you turn off the faucet for me?	수도꼭지 좀 잠가 주시겠어요?	미국에서는 수도꼭지를 주로 faucet이라고 해요. 물을 틀고 잠글 때는 turn on과 turn off를 써요.
@@ -7754,7 +7754,7 @@
 3	취미	명사	harmonica	하모니카	hɑɹˈmɑnɪkə		He took a harmonica out of his pocket.	그는 주머니에서 하모니카를 꺼냈어요.	두 번째 음절에 강세를 줘요.
 3	취미	명사	accordion	아코디언	əˈkɔɹdiən		The man at the station was playing the accordion.	역에 있던 남자가 아코디언을 연주하고 있었어요.	양손으로 늘였다 줄였다 하며 연주하는 악기예요.
 3	취미	명사	chord	화음/코드	kɔɹd		The last chord sounded strange.	마지막 화음이 이상하게 들렸어요.	첫 두 글자 ch를 /k/로 읽어요.
-3	취미	명사	pitch	음높이/음의 높낮이/음정	pɪtʃ	[["3","취미","명사","음높이/음의 높낮이/음정","소리가 얼마나 높고 낮은지 설명할 때","Raise the pitch of your voice a little.","목소리 높이를 조금 올려 보세요.",""],["3","취미","명사","투구/던진 공","야구에서 투수가 타자 쪽으로 보낸 공","He hit the first pitch.","그가 초구를 쳤어요.",""],["3","직장","명사","제안/영업 설명/홍보/판매 설명","상품이나 아이디어를 짧게 소개해 상대를 설득할 때","We practiced our sales pitch together.","우리는 함께 영업 설명을 연습했어요.",""],["3","직장","동사","제안하다/설득하려고 설명하다/홍보하다","새 사업 아이디어를 투자자에게 내놓는 동작","We pitched the idea to our boss.","우리는 상사에게 아이디어를 제안했어요.",""],["3","취미","동사","투구하다/공을 던지다/던지다","야구에서 타자 쪽으로 공을 보낼 때","Can you pitch for us on Sunday?","일요일에 우리 팀 투수를 맡아 줄 수 있어요?",""]]
+3	취미	명사	pitch	음높이/음의 높낮이/음정	pɪtʃ	[["3","취미","명사","음높이/음의 높낮이/음정","소리가 얼마나 높고 낮은지 설명할 때","Raise the pitch of your voice a little.","목소리 높이를 조금 올려 보세요.",""],["3","취미","명사","투구/던진 공","야구에서 투수가 타자 쪽으로 보낸 공","He hit the first pitch.","그가 초구를 쳤어요.",""],["3","직장","명사","제안/영업 설명/홍보/판매 설명","상품이나 아이디어를 짧게 소개해 상대를 설득할 때","We practiced our sales pitch together.","우리는 함께 영업 설명을 연습했어요.",""],["3","직장","동사","제안하다/설득하려고 설명하다/홍보하다","새 사업 아이디어를 상대에게 제안할 때","We pitched the idea to our boss.","우리는 상사에게 아이디어를 제안했어요.",""],["3","취미","동사","투구하다/공을 던지다/던지다","야구에서 타자 쪽으로 공을 보낼 때","Can you pitch for us on Sunday?","일요일에 우리 팀 투수를 맡아 줄 수 있어요?",""]]
 3	취미	명사	verse	절/노래의 절	vɝs	[["3","취미","명사","절/노래의 절","노래에서 후렴이 나오기 전에 가사가 달라지는 부분","I only remember the first verse of the song.","저는 노래 1절만 기억해요.",""],["4","취미/학교","명사","운문/시/시구","산문과 구별되는 글의 형식","The entire play is written in verse.","그 연극은 전체가 운문으로 쓰였어요.",""]]
 3	취미	명사	gig	공연/연주회/무대	ɡɪɡ	[["3","취미","명사","공연/연주회/무대","밴드가 관객 앞에서 연주하는 일정","Our band has a gig on Saturday.","우리 밴드는 토요일에 공연이 있어요.",""],["3","직장","명사","단기 일자리/일거리/단기 일/임시 일자리","짧은 기간만 맡아 하는 일","I got a weekend gig at a cafe.","카페에서 주말에 일할 자리를 구했어요.",""]]
 3	취미	명사	symphony	교향곡/심포니	ˈsɪmfəni		The orchestra played a short symphony.	오케스트라가 짧은 교향곡을 연주했어요.	관현악단을 위해 쓴 여러 악장으로 된 곡을 주로 가리켜요.
@@ -8129,11 +8129,11 @@
 2	일상	수사	twentieth	스무 번째/스무째/20번째/이십 번째/20일/스물째	ˈtwɛntiəθ		Today is our twentieth wedding anniversary.	오늘은 우리의 결혼 20주년이에요.
 2	일상	수사	thirtieth	서른 번째/서른째/30번째/삼십 번째/30일	ˈθɝtiəθ		The class ends on the thirtieth of April.	그 수업은 4월 30일에 끝나요.
 3	일상	수사	fortieth	마흔 번째/마흔째/40번째	ˈfɔɹtiɪθ		We had a party for his fortieth birthday.	그의 마흔 번째 생일을 축하하는 파티를 열었어요.
-3	일상	수사	fiftieth	쉰 번째/쉰째/50번째	ˈfɪftiɪθ		The store is celebrating its fiftieth anniversary.	그 가게는 개점 50주년을 기념하고 있어요.
+3	일상	수사	fiftieth	쉰 번째/쉰째/50번째	ˈfɪftiəθ		The store is celebrating its fiftieth anniversary.	그 가게는 개점 50주년을 기념하고 있어요.
 3	일상	수사	sixtieth	예순 번째/예순째/60번째	ˈsɪkstiɪθ		My dad took a trip for his sixtieth birthday.	아버지는 예순 번째 생일을 기념해 여행을 가셨어요.
 3	일상	수사	seventieth	일흔 번째/일흔째/70번째	ˈsɛvəntiɪθ		Her seventieth birthday is next week.	그분의 일흔 번째 생일이 다음 주예요.
-3	일상	수사	eightieth	여든 번째/여든째/80번째	ˈeɪtiɪθ		We planted a tree on his eightieth birthday.	그분의 여든 번째 생일에 나무를 심었어요.
-3	일상	수사	ninetieth	아흔 번째/아흔째/90번째	ˈnaɪntiɪθ		She scored in the ninetieth minute.	그 선수가 경기 90분에 골을 넣었어요.
+3	일상	수사	eightieth	여든 번째/여든째/80번째	ˈeɪtiəθ		We planted a tree on his eightieth birthday.	그분의 여든 번째 생일에 나무를 심었어요.
+3	일상	수사	ninetieth	아흔 번째/아흔째/90번째	ˈnaɪntiəθ		She scored in the ninetieth minute.	그 선수가 경기 90분에 골을 넣었어요.
 3	일상	수사	hundredth	백 번째/백째/100번째	ˈhʌndɹətθ		This is my hundredth English lesson.	이번이 제 백 번째 영어 수업이에요.
 3	일상	수사	thousandth	천 번째/천째/1000번째	ˈθaʊzənθ		The museum welcomed its thousandth visitor today.	박물관은 오늘 천 번째 관람객을 맞이했어요.
 1	음식	명사	bun	둥근 빵/작고 둥근 빵/번/빵	bʌn		The burger comes on a soft bun.	그 햄버거에는 부드럽고 둥근 빵을 써요.
@@ -8294,7 +8294,7 @@
 3	여행	명사	jetliner	제트 여객기/제트여객기/제트식 여객기	ˈdʒɛtˌlaɪnɚ		The museum has an old jetliner on display.	그 박물관에는 옛 제트 여객기가 전시돼 있어요.
 3	여행	명사	taxiway	유도로/항공기 유도로	ˈtæksiweɪ		Our plane waited on the taxiway for ten minutes.	우리 비행기는 유도로에서 10분간 기다렸어요.	비행기가 지상에서 활주로와 탑승구 사이를 이동하는 길이에요.
 3	여행	명사	inconvenience	불편/불편함/번거로움	ˌɪnkənˈvinjəns		We apologize for the inconvenience caused by the delay.	지연으로 불편을 드려 죄송합니다.
-3	여행	형용사	long-haul	장거리의/장거리/장거리 운항의	ˈlɔŋhɑl		I prefer an aisle seat on long-haul flights.	저는 장거리 비행 때 통로 쪽 좌석을 선호해요.
+3	여행	형용사	long-haul	장거리의/장거리/장거리 운항의	ˈlɑŋhɑl		I prefer an aisle seat on long-haul flights.	저는 장거리 비행 때 통로 쪽 좌석을 선호해요.
 3	여행	형용사	unclaimed	주인이 찾아가지 않은/찾아가지 않은/주인이 나타나지 않은	ənˈkleɪmd		Where do you keep unclaimed luggage?	주인이 찾아가지 않은 짐은 어디에 보관하나요?
 3	여행	형용사	prohibited	금지된/금지된 것/허용되지 않는	pɹoʊˈhɪbətəd		I checked the list of prohibited items before packing.	짐을 싸기 전에 금지 물품 목록을 확인했어요.
 3	여행	형용사	unattended	방치된/돌보는 사람이 없는/지키는 사람이 없는/관리되지 않는	ənəˈtɛndɪd		Never leave your bags unattended.	짐을 두고 자리를 비우지 마세요.

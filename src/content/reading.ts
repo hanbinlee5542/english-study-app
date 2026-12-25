@@ -51,6 +51,18 @@ const compoundPattern=new RegExp('\\b(?:'+[...compoundNotes.keys()].join('|')+')
 // Restrict literal-looking pairs to the object or situation that explains them.
 // When a capture group is present only that part receives the note.
 const contextPairs:[RegExp,string][]=[
+ [/\binjure your shoulder (in the fall)(?=\?$)/gi,'넘어질 때'],
+ [/\bthis (remote)(?= is useless without batteries\b)/gi,'리모컨'],
+ [/\bcalm (under pressure)(?=\.?$)/gi,'압박을 받는 상황에서'],
+ [/\bwarm the soup (up)\b/gi,'warm up의 일부 · 데우다'],
+ [/\bcheer you (on)\b/gi,'cheer on의 일부 · 응원하다'],
+ [/\bwith the tv on\b/gi,'텔레비전이 켜져 있는 상태로'],
+ [/\blet me know(?= if any problems arise\b)/gi,'제게 알려 주세요'],
+ [/\bif the problem persists, please (let us know)\b/gi,'저희에게 알려 주세요'],
+ [/\bsat down(?= to lace up\b)/gi,'자리에 앉았다'],
+ [/\blace (up)(?= my boots\b)/gi,'lace up의 일부 · 끈을 매다'],
+ [/\bcurled (up)(?= beside the heater\b)/gi,'curl up의 일부 · 웅크리다'],
+ [/\bsnuggled (up to)(?= me on the couch\b)/gi,'~에게 바싹 붙어'],
  [/\bpayment (go through)(?=\?$)/gi,'정상적으로 처리되다'],
  [/\blook at(?= the architecture of the system\b)/gi,'살펴보다'],
  [/\blook at(?= the washer\b)/gi,'점검하다'],

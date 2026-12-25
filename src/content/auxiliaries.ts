@@ -35,6 +35,9 @@ function inMotion(words:string[],verb:number,subject:number){
 function completed(words:string[],index:number){
  const word=words[index]
  if(!word)return false
+ // In "I always have frozen fruit for smoothies", have means keep on hand.
+ if(word==='frozen'&&words[index-1]==='have'&&words[index-2]==='always'&&
+    words[index+1]==='fruit'&&words[index+2]==='for')return false
  if(participles.has(word))return true
  if(!word.endsWith('ed'))return false
  const entries=formCandidates(word)
@@ -73,6 +76,10 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
  // The subject can include a participial modifier or a serving size.
  if(words[first]==='checked'&&['bag','bags'].includes(words[first+1])&&words[first+2]==='included'&&accept(first+2))return first+2
  if(words[first]==='breakfast'&&words[first+1]==='for'&&subjectNumbers.has(words[first+2])&&words[first+3]==='included'&&accept(first+3))return first+3
+ if(words[first]==='sound'&&words[first+1]==='of'&&determiners.has(words[first+2])&&
+    words[first+3]==='typing'&&accept(first+4))return first+4
+ if(words[first]==='pink'&&words[first+1]==='roses'&&words[first+2]==='usually'&&accept(first+3))return first+3
+ if(words[first]==='people'&&words[first+1]==='usually'&&accept(first+2))return first+2
  if(productAt(words,first)){
   const verb=afterAdverbs(words,first+2)
   return accept(verb)?verb:undefined

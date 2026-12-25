@@ -9,7 +9,7 @@
 | Pre-A1 | 510 / 510 (100.00%) | 264 | 23 | 223 | 0 | 0 | 0 |
 | A1 | 4,002 / 4,002 (100.00%) | 1,079 | 370 | 2,553 | 0 | 0 | 0 |
 | A2 | 14,649 / 14,649 (100.00%) | 2,571 | 828 | 11,250 | 0 | 0 | 0 |
-| B1 | 10,711 / 13,045 (82.11%) | 3,001 | 246 | 9,798 | 0 | 0 | 2,334 |
+| B1 | 11,199 / 13,045 (85.85%) | 3,001 | 246 | 9,798 | 0 | 0 | 1,846 |
 | B2 | 0 / 6,872 (0.00%) | 1,847 | 96 | 4,929 | 0 | 0 | 6,872 |
 | C1 | 0 / 3,191 (0.00%) | 1,009 | 33 | 2,149 | 0 | 0 | 3,191 |
 | C2 | 0 / 734 (0.00%) | 343 | 15 | 376 | 0 | 0 | 734 |
@@ -423,6 +423,14 @@
 - 문맥 또는 사용 설명이 있는 명사 352건의 뜻과 허용 답, 예문, 번역, 발음, 복수형을 확인했다. 화씨 기온과 잠의 깊이를 분명히 하고 마감일을 지킬 때의 met, 결제 처리, 세제곱근, 가사와 시청률을 문맥에 맞췄다.
 - [Cambridge의 marinade 명사](https://dictionary.cambridge.org/pronunciation/english/marinade)와 [review](https://dictionary.cambridge.org/us/pronunciation/english/review) 등 미국식 발음과 강세를 확인했다. 같은 발음 표기를 쓰는 A2 복습하다와 회복 예문의 B1 수술도 다시 확인했다.
 - B1 누적 95,085개 유형 조합과 자동 시험 270건 및 빌드가 통과했다. G48 PC Chrome 및 Chrome·WebKit 모바일 모사 3건에서 동의어 입력과 잠의 깊이에 관한 해설, 음성 요청, 오프라인 새로고침을 확인했다.
+
+### 14차 · 동사와 수식어의 활용 및 문장 해설 · 2026.12.25.14
+
+[문항과 교정판](../content/validation/3-b1-14.txt) · [해설과 연결 근거](../content/evidence/3-b1-14.txt)
+
+- 동사 299건과 형용사·부사·조동사·수사 등 189건을 검토했다. bugged와 bugging을 바로잡고 [Cambridge의 replace](https://dictionary.cambridge.org/pronunciation/english/replace), [overpay](https://dictionary.cambridge.org/dictionary/english/overpay), [ancient](https://dictionary.cambridge.org/us/pronunciation/english/ancient) 등을 바탕으로 발음 표기를 정리했다.
+- 냉동 과일을 보관한다는 문장에서 완료시제 오인을 고쳤다. 부상, 친구를 대하는 방식, 경기, 이사, 의문문 조동사의 설명도 수정했다. 같은 예문을 공유하는 근무일 1건을 다시 확인했다.
+- B1 누적 98,501개 유형 조합, 자동 시험 271건 및 빌드 통과. G49와 G49b는 활용형 검색과 동의어 채점, 해설과 예문 재생 요청, 새로고침 후 답 복원까지 PC Chrome과 Chrome·WebKit 모바일 모사에서 6건 통과했다.
 
 ## 검증 기록을 앱에서 읽는 과정
 

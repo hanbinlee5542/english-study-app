@@ -167,7 +167,7 @@ base-homelessness|노숙 문제|fm-1CLPnVd9IglrA
 base-famine|기근|ClgyPRIY3oAzG72W
 base-harm|피해|3l6RwMUhQUEjMCno
 base-locksmith|자물쇠 수리공|nhRpn9sukE2TV66k
-base-workday|근무일|AzYRnJ5DzBM5-XEF
+base-workday|근무일|32oF1x1ooMFHJ7M_
 base-timesheet|근무 시간 기록표|Bw0VvFUKKDvgq9sN
 base-daycare|어린이집|dhJfy3q2nWeResVn
 base-checkbook|수표책|KB04ywUPQz4CmZxR

@@ -45,7 +45,7 @@ scare|Sorry, I didn't mean to scare you.|미안해, 놀라게 할 생각은 없�
 tease|My friends tease me about how early I go to bed.|친구들이 제가 너무 일찍 잔다고 놀려요.|무엇을 두고 놀리는지는 about 뒤에 붙여요.
 pretend|Let's pretend we're on a spaceship.|우리가 우주선에 타고 있는 척하자.|뒤에 문장을 붙이거나 pretend to sleep처럼 to와 동사를 붙여요.
 warn|We put up a sign to warn people about the loose step.|흔들리는 계단을 조심하라고 안내문을 붙였어요.
-affect|Does the weather affect your mood?|날씨가 기분에 영향을 주나요?|동사 affect와 명사 effect를 구분하세요. have an effect on도 영향을 주다는 뜻이에요.
+affect|Does the weather affect your mood?|날씨가 기분에 영향을 주나요?|동사 affect와 명사 effect를 구분하세요. have an effect on도 ‘~에 영향을 주다’라는 뜻이에요.
 react|How did your parents react to the news?|그 소식에 부모님은 어떻게 반응하셨어요?
 behave|The twins behave differently when they're apart.|쌍둥이는 떨어져 있을 때 행동이 달라요.
 struggle|I still struggle to follow fast conversations.|아직 빠른 대화를 따라가기가 힘들어요.|하기 힘든 일은 struggle to 뒤에 동사원형으로 적어요.

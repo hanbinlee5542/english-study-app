@@ -186,7 +186,8 @@ export function auxiliaryAt(words:string[],i:number,expansion?:string,question=f
   if(verb==='being'&&words[n+1]==='able'&&words[n+2]==='to')return {name:'동명사',lemma:'be',end:n+2}
   const preference=words[0]==='what'&&words[3]==='most'&&
    (words[1]==='helped'||['enjoy','enjoys','love','loves','like','likes','miss','misses'].includes(words[2]))
-  if(ongoing(verb)&&(preference||
+  const whatClause=i===4&&words[0]==='what'&&words[1]==='made'&&words[2]==='me'&&words[3]==='proud'
+  if(ongoing(verb)&&(preference||whatClause||
      ['hobby','hobbies','pastime'].includes(words[i-1])))return {name:'동명사',lemma:'be',end:n}
   if(question&&inverted===undefined&&(productAt(words,n)||verb==='parking'&&words[n+1]==='available'))return
   if(ongoing(verb)||inMotion(words,n,(inverted??i)-1))return {name:past?'과거진행형':'현재진행형',lemma:'be',end:n}

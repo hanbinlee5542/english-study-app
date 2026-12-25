@@ -1,4 +1,5 @@
 import type { Item, Sense } from '../domain/model'
+import {registerTranslations} from '../domain/editions'
 import {collectFrom} from '../domain/collection'
 import {indexRelations} from '../domain/relations'
 import links from './relations.txt?raw'
@@ -44,8 +45,10 @@ const handpicked:Item[]=[
  })),
  ...parse(long).map(([level,grade,topic,parts,ko,kParts,grammar,tip])=>{
    const en=parts.replaceAll('~','')
-   return {id:itemId(en),en,ko,level:+level,grade:+grade,topic,grammar,tip,literal:kParts.replaceAll('~',' / '),
+   const item={id:itemId(en),en,ko,level:+level,grade:+grade,topic,grammar,tip,literal:kParts.replaceAll('~',' / '),
    chunks:parts.split('~').map((v,i)=>[v.trim(),kParts.split('~')[i]] as [string,string])}
+   registerTranslations(item)
+   return item
  })
 ]
 for(const [en,grade,topic,pos,gloss,context,example,exampleKo,tip,related] of parse(secondary)){

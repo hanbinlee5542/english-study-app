@@ -1404,3 +1404,6 @@ test('G44 — mobile flow shows who receives a standing ovation and requests the
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
  expect((await current(page)).queue[0]).toEqual(q)
 })
+checkReviewedWriting('G45 — mobile flow keeps the object of an introduction in a long sentence',
+ 'base-i-was-worried-that-i-wouldn-t-know-anyone-at-the-event-but-a-woman-i-met-at-the-door-introduced-me-to-her-friends',8,
+ "I was worried that I wouldn't know anyone at the event, but a woman I met at the door introduced me to her friends.",['저를 자기 친구들에게 소개해 줬어요.','introduced → introduce · 소개하다','her · 그녀의'])

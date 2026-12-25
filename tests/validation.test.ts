@@ -1337,3 +1337,30 @@ it('checks every standalone B1 expression in its own sense and spoken example',(
  }
  expect(rows.filter(i=>i.en==='take out').map(i=>i.ko).sort()).toEqual(['대출을 받다','데리고 나가다'].sort())
 })
+it('checks B1 everyday sentences, illustrated descriptions, alternatives and prior translations',()=>{
+ const rows=entries.filter(i=>i.grade===3&&i.level>2&&!i.pattern&&receipts.get(unitKey(i))?.batch==='3-b1-10')
+ expect(rows).toHaveLength(84)
+ expect(rows.filter(i=>i.picture)).toHaveLength(20)
+ for(const i of rows){
+  const main=wordLinks(i)
+  for(const ls of [main,...(i.alt??[]).map(en=>sentenceReading(i,en).links)]){
+   expect(ls.filter(l=>l.ambiguous).map(l=>l.token),i.id).toEqual([])
+   if(i.id==='lesson:mood-change')expect(ls.filter(l=>l.token==='that').map(l=>l.item.ko)).toEqual(['라는 것','그'])
+  }
+  if(i.id==='lesson:mood-race')expect(main.find(l=>l.token==='was seeing')?.grammar).toBe('동명사')
+  if(i.id==='base-i-ll-get-back-to-you-tomorrow')expect(main.find(l=>l.token==='get back')?.usage?.gloss).toBe('다시 연락하다')
+ }
+ const intro=lookup.get('base-i-was-worried-that-i-wouldn-t-know-anyone-at-the-event-but-a-woman-i-met-at-the-door-introduced-me-to-her-friends')!
+ const q=question(intro,'write',baseItems)
+ expect(q.edition).toBe(1)
+ const restored=(edition:number|undefined)=>{
+  const s=begin('소개 방향 복원',[{...q,edition}])
+  const payload=JSON.parse(JSON.stringify(setSession(initialProfile(),s)))
+  const restored=verify(verify(payload),lookup)
+  return askedItem(intro,restored.sessions[s.id].queue[0])
+ }
+ expect(restored(undefined).ko).toContain('친구들을 소개해')
+ expect(restored(1).ko).toContain('저를 자기 친구들에게 소개해')
+ expect(()=>restored(2)).toThrow()
+ expect(sentenceReading(intro,'I was seeing a friend that evening.').links.find(l=>l.token==='was seeing')?.grammar).toBe('과거진행형')
+})

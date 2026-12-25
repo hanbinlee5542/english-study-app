@@ -1,9 +1,20 @@
 import type {Item,Question} from './model'
 import {recordedSense} from './legacySenses'
+import {introBuild} from '../beta/edition'
 
 // Keep old wording out of search and scheduling. Only issued questions can
 // open it. Backups from before the first edit have no edition number.
 const editions=new WeakMap<Item,{index:number,versions:Item[]}>()
+// Backups can be inspected without a catalog. Only registered bundled
+// sentence IDs can carry an edition without a word or phrase sense.
+const bundledTranslations=new Map<string,string[]>(introBuild?[]:[
+ ['base-i-was-worried-that-i-wouldn-t-know-anyone-at-the-event-but-a-woman-i-met-at-the-door-introduced-me-to-her-friends',
+  ['행사에 아는 사람이 없을까 봐 걱정했는데 입구에서 만난 분이 친구들을 소개해 줬어요.']]
+])
+export function registerTranslations(item:Item){
+ const previous=bundledTranslations.get(item.id)
+ if(previous)registerEditions(item,previous.map(ko=>({...item,ko})))
+}
 
 export function registerEditions(current:Item,previous:Item[]){
  const versions=[...previous,current]
@@ -43,6 +54,10 @@ export function withdrawnAnswer(item:Item,match:(value:string)=>boolean){
 
 export function validEdition({item,edition,sense}:Pick<Question,'item'|'edition'|'sense'>,current?:Item){
  if(edition===undefined)return true
+ if(!sense&&bundledTranslations.has(item)){
+  const latest=current?editions.get(current)?.index:bundledTranslations.get(item)?.length
+  return (!current||item===current.id)&&latest!==undefined&&edition<=latest
+ }
  if(item.startsWith('drill:')||item.startsWith('lesson:'))return !current||edition<=(editions.get(current)?.index??0)
  return !!sense&&edition<=(oldAnswers.get(item+'|'+sense)?.length??0)
 }

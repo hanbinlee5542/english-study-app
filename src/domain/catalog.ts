@@ -47,7 +47,6 @@ const soundKey=(ipa?:string)=>ipa?.replace(/[ˈˌː.]/g,'')??''
 function index(bank:Item[]){
  const groups=new Map<string,Item[]>()
  const sounds=new Map<string,Item[]>()
- const ambiguities=new Map<string,Set<string>>()
  function add(group:string,i:Item){
   if(!groups.has(group))groups.set(group,[])
   groups.get(group)!.push(i)
@@ -56,12 +55,6 @@ function index(bank:Item[]){
   if(!canStudy(i))continue
   for(const group of optionGroups(i))add(group,i)
   if(i.level>2)continue
-  const word=i.en.toLowerCase()
-  for(const gloss of allMeanings(i)){
-   const id=i.level+':'+key(gloss)
-   if(!ambiguities.has(id))ambiguities.set(id,new Set())
-   ambiguities.get(id)!.add(word)
-  }
   if(i.level===1&&!i.id.startsWith('user-')){
     add('T'+i.grade,i)
     const seen=new Set<string>()
@@ -74,7 +67,7 @@ function index(bank:Item[]){
     }
   }
  }
- return {groups,ambiguities,sounds,length:bank.length,tail:bank.at(-1)}
+ return {groups,sounds,length:bank.length,tail:bank.at(-1)}
 }
 const catalogs=new WeakMap<Item[],ReturnType<typeof index>>()
 function catalog(bank:Item[]){
@@ -170,36 +163,4 @@ export function pickOptions(item:Item,bank:Item[],listening=false){
   }
  }
  return []
-}
-
-const phraseClues=new Map([
- ['phrase:there-is','문 옆에 벤치 하나가 있는 상황'],
- ['phrase:there-are','탁자에 컵 세 개가 있는 상황'],
- ['phrase:a-little','양이나 정도를 나타낼 때'],
- ['phrase:a-few','셀 수 있는 명사의 복수형 앞에 쓸 때']
-])
-export function spellingCue(item:Item,bank:Item[]){
- if(item.level>2)return
- const clue=item.level===2&&phraseClues.get(item.id)
- if(clue)return clue
- const words=catalog(bank).ambiguities.get(item.level+':'+key(item.ko))
- if(!words||words.size<2)return
- const target=item.en.toLowerCase()
- const others=[...words].filter(w=>w!==target&&!item.alt?.some(form=>form.toLowerCase()===w))
- if(!others.length)return
- if(item.level===2){
-  const lengths=(w:string)=>w.split(/\s+/).map(part=>part.length).join(' · ')
-  const same=others.filter(w=>lengths(w)===lengths(target))
-  const count=target.split(/\s+/).length+'단어'
-  if(!same.length)return count+' ('+lengths(target)+'글자)'
-  const first=target.split(/\s+/).map((w,i)=>{
-   const n=same.some(s=>s.split(/\s+/)[i]!==w)?1:0
-   return w.slice(0,n)+'_'.repeat(w.length-n)
-  }).join(' ')
-  return count+' · '+first
- }
- let n=0
- while(n<target.length-1&&others.some(w=>w.length===target.length&&w.slice(0,n)===target.slice(0,n)))n++
- if(!n)return target.length+'글자'
- return item.en.slice(0,n)+'… · '+target.length+'글자'
 }

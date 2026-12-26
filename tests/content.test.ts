@@ -333,8 +333,12 @@ it('P01–03 recognizes dictionary placeholder marks and supplies a clue for amb
  const find=baseItems.find(i=>i.en==='find out')!
  const figure=baseItems.find(i=>i.en==='figure out')!
  expect(find.ko).toBe(figure.ko)
- expect(question(find,'spelling',baseItems).cue).toMatch(/4 · 3글자/)
- expect(question(figure,'spelling',baseItems).cue).toMatch(/6 · 3글자/)
+ for(const item of [find,figure]){
+  const prompt=question(item,'spelling',baseItems)
+  expect(prompt.cue).toBeUndefined()
+  expect(prompt.item).toBe(item.id)
+  expect(check(item,prompt,item.en)).toBe('correct')
+ }
  for(const [form,head] of [['zipped','zip'],['overspent','overspend'],['outgrown','outgrow'],['resold','resell'],['outbidding','outbid']]){
   expect(findWord(form)?.en).toBe(head)
  }
@@ -537,7 +541,7 @@ it('F03 allows a spelling example without giving away the word or an inflected f
  expect(maskedExample({...child,example:'I have a pencil.'})).toBe('')
  const holiday=inSense(findWord('book')!,'예약하다')
  expect(maskedExample(holiday)).toBe("I'd like to _____ a room for two nights.")
- expect(hintsFor(holiday,question(holiday,'spelling',baseItems)).example).toBe('')
+ expect(hintsFor(holiday,question(holiday,'spelling',baseItems)).example).toBe("I'd like to _____ a room for two nights.")
  expect(hintsFor(holiday,question(holiday,'choice',baseItems)).example).toBe('')
  const pickup=baseItems.find(i=>i.en==='pick up')!
  expect(maskedExample({...pickup,example:'I picked up the tickets.'})).toBe('I _____ the tickets.')

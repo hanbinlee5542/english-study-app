@@ -145,6 +145,14 @@ it('unions all affected paths and cannot hide an earlier gap through a subsequen
  expect(checks.impact!.devices['android-browser'].reused).toContain('typedFallback')
  expect(checks.history.devices['iphone-installed']!.items.offline?.candidate).toBe(next.localid)
 })
+it('limits the P02 hint review to the exact inspected changes and keeps later planning edits unclassified',()=>{
+ const before='0377ace0c5f6ccd95a4a6fd8bd66a2a32af6a1ec',after='b2e3164df00bbc097ea17ad68a5d500715891340'
+ expect(affectedFile('src/domain/plan.ts',before,after)).toEqual(['hints'])
+ expect(affectedFile('src/domain/plan.ts',before,'b'.repeat(40))).toEqual(['all'])
+ expect(affectedFile('src/domain/plan.ts','a'.repeat(40),after)).toEqual(['all'])
+ expect(affectedFile('src/domain/catalog.ts',before,after)).toEqual(['all'])
+})
+
 it('uses narrow classifications only for reviewed edits, with conservative defaults for unknown or cross-cutting changes',()=>{
  expect(affectedFile('src/ui/Study.tsx','x','y')).toContain('sync')
  expect(affectedFile('src/domain/hints.ts','x','y')).toEqual(['hints'])

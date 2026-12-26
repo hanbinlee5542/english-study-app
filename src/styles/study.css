@@ -10,6 +10,7 @@
 .prompt{min-height:92px;display:grid;align-content:center;gap:12px;margin:8px 0 14px;line-height:1.5}
 .prompt [lang=en],.solution strong[lang=en]{font-size:clamp(1.45rem,2vw,1.85rem);font-weight:720;letter-spacing:-.025em}
 .prompt>p{font-size:1.4rem;font-weight:640}
+.exercise .spelling-prompt{font-size:clamp(1.65rem,4vw,2rem);line-height:1.4;font-weight:720;letter-spacing:-.025em;text-wrap:balance;overflow-wrap:anywhere}
 .example-text{min-width:0;overflow-wrap:anywhere}
 .example-text mark{background:transparent;color:var(--strong);font-weight:760}
 .context-clue{display:grid;gap:6px;margin-top:-16px;line-height:1.55;color:var(--muted)}

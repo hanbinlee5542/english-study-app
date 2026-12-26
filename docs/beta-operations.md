@@ -6,13 +6,23 @@
 >
 > 명령과 주소에 있는 `beta`는 기존 저장 경로와 로그인 상태를 유지하기 위한 내부 이름이다. 버전은 `package.json`에서 읽는다. 최초 정식판은 `v1.0.0`이고 이후에는 더 높은 정식 버전을 사용한다.
 
-### 현재 후보의 실기기 판정
+### P02 자동 힌트 수정판의 지정 계정 시험
+
+운영자가 이번 교체에 한해 변경 범위 검사로 시험 계정에 반영하기로 했다. 출발 후보는 `556be4773abc`(앱 `c9dbb4d6`)다. 지인용 첫 개방은 여전히 전체 검사와 실제 서비스·실기기 근거가 필요하다.
+
+1. 아래 2절의 시험판 교체 빌드로 직전 자료를 보존한다. [교체 전용 도구](../ops/first-release/p02-trial.mjs)를 `node ops/first-release/p02-trial.mjs run`으로 실행한다. 이 단계에서는 기존 8묶음을 재실행하지 않는다. [선정 근거](../ops/first-release/p02-proof.mjs)는 직전 8개 로그, 5개 앱 파일의 정확한 변경, 자료·음성·접근 규칙의 동일성을 확인한다.
+2. 자료와 채점 등 단위 검사, PC 온라인과 휴대폰 모사의 출제·힌트·복습·혼합 학습, 초대 전용 앱의 판본 표시·문제·교체를 12개 대상으로 나눠 확인한다. `node ops/first-release/p02-trial.mjs status`로 대상과 결과, 실패·미실행, 전체 묶음별 제외 사유를 조회한다. 개별 결과는 후보의 `results/focused`에 따로 둔다. 유형 검사와 격리 DB 시험은 별도다.
+3. 전부 통과하면 2절에 따라 시험 주소를 갱신하고 두 HTTPS 주소의 파일·거절 응답을 확인한다. 지인용 주소는 닫아 둔다. `node ops/first-release/p02-test.mjs --assembled`로 같은 교체문을 격리 DB에서 시험한다. 기존 풀이 보존·추가 저장, 잘못된 판본과 누락된 결과 거절, 지인 개방 차단을 확인한다.
+4. `node ops/first-release/p02-trial.mjs migration`과 `node ops/first-release/p02-trial.mjs trial`은 각각 서버 판정 변경과 시험판 교체 SQL만 출력한다. 검토한 순서대로 적용한다. [서버 판정](../ops/first-release/p02-server.mjs)은 기존 판정 함수 본문과 출발·도착 판본, 결과별 해시, 직전 집계와 현재 한도를 대조한다. 첫 개방 판정 함수는 유지한다. 교체 후 `live`가 비어 있고 `trial`과 `report`가 같은 새 후보인지, 계정과 기록이 유지되는지 확인한다.
+5. `dayling-p02-trial-v1`은 시험 전용이다. 전체 묶음 통과 목록은 빈 배열이며 부분 검사만 별도 표시한다. 이전의 기기 면제를 새 관찰로 세지 않는다. iPhone 확인은 사용자가 준비된 뒤에 진행한다. 첫 개방 전에는 같은 후보에서 전체 검사와 실서비스·기기 근거를 갖추고 기존 첫 출시 절차로 시험 현황부터 갱신한다. 이때 시험 계정의 교체 당시 풀이 기준값은 보존된다.
+
+### 직전 후보의 실기기 판정
 
 [운영자 결정](../04_지인전용_정식출시_요구사항정의서.md#수정-후-다시-확인할-범위)에 따라 `556be4773abc`의 갤럭시 두 환경은 완료다. 각 환경의 영작 힌트 재시험은 `ownerWaived`로 구분한다. 실측 원문이나 이전판의 기록을 바꾸지 않는다. 이 결정은 다른 후보와 iPhone에 적용되지 않는다.
 
-1. 현재 후보는 [출시 판정 도구](../ops/first-release/decision.mjs)로 확인한다. `node ops/first-release/decision.mjs status` 또는 `node ops/verification/verify.mjs status`를 사용한다. `pnpm run beta:status`는 면제 전의 원본만 표시하므로 두 힌트가 미관찰로 남는다.
+1. 직전 후보는 [출시 판정 도구](../ops/first-release/decision.mjs)로 확인한다. `node ops/first-release/decision.mjs status` 또는 `node ops/verification/verify.mjs status`를 사용한다. `pnpm run beta:status`는 면제 전의 원본만 표시하므로 두 힌트가 미관찰로 남는다.
 2. [이 판본의 서버 규칙](../ops/first-release/supabase/migrations/20261226064645_dayling_galaxy_hint_decision.sql)을 기존 영향 판정 다음에 적용했다. 원래의 8묶음과 검사 계획은 그대로 둔다. [격리 시험](../ops/first-release/self-check.mjs)은 `node ops/first-release/self-check.mjs`로 실행한다.
-3. 요청을 받은 뒤 iPhone Safari와 홈 화면 앱의 실측 원문을 따로 기록한다. 아래 일반 명령표의 판정·보고 갱신·첫 개방은 이 판본에서만 이 절을 우선한다. `node ops/first-release/decision.mjs refresh`가 출력한 SQL로 **같은 시험판**의 현황만 갱신한다. 이미 일치하면 변경은 0행이다.
+3. 이 절의 명령은 직전 후보에만 적용된다. P02 교체 이후에는 사용하지 않는다. 아래 일반 명령표의 판정·보고 갱신·첫 개방은 이 판본에서만 이 절을 우선한다. `node ops/first-release/decision.mjs refresh`가 출력한 SQL로 **같은 시험판**의 현황만 갱신한다. 이미 일치하면 변경은 0행이다.
 4. 두 환경 확인과 나머지 필수 조건을 충족한 뒤 같은 판본, 초대 명단과 무료 한도를 확인한다. `node ops/first-release/decision.mjs publish`로 발행문을 만들고 같은 프로젝트에 적용한다. 직전 갱신 결과가 다르거나 새 풀이가 없으면 적용하지 않는다. 적용 뒤 4절의 확인과 필요시 중지 절차를 따른다. 후속판에서는 갤럭시 면제를 실기기 관찰로 가져올 수 없다.
 
 ### 첫 정식 출시 준비

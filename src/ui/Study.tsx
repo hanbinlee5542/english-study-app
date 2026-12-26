@@ -10,7 +10,7 @@ import {uid,grades,gradeLabels,type Session,taskLabel,type Item,taskPrompt,type 
 import {blankPrompt} from '../domain/blank'
 import {issuedPersonal} from '../domain/personal'
 import {asWords} from '../domain/grade'
-import {hintsFor,maskedExample} from '../domain/hints'
+import {hintsFor} from '../domain/hints'
 import {recordedItem} from '../domain/senses'
 import {question,useable} from '../domain/plan'
 import {previewNotice} from '../domain/validation'
@@ -92,7 +92,8 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const region=useRef<HTMLDivElement>(null)
  const feedbackId=useId()
  const textarea=useRef<HTMLTextAreaElement>(null)
- const masked=q.type==='spelling'&&item.context?maskedExample(item):''
+ const spelling=q.type==='spelling'
+ const promptId=useId()
  const choice=q.type==='choice'||q.type==='listen'
  const listening=q.type==='dictate'||q.type==='listen'
  const sample=listening?pronunciationExample(item):undefined
@@ -237,7 +238,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
    <article className="exercise paper" onPointerDownCapture={e=>{
     if(!submitButton.current?.contains(e.target as Node))submittedAt.current=-Infinity
    }}>
-    <div className="badges"><span className="tag">{assessment?'어휘 진단':q.retry===1?'다시 연습':q.retry===2?'마무리 복습':'Lv. '+item.level}</span>
+    <div className="badges">{(!spelling||a||!!q.retry)&&<span className="tag">{assessment?'어휘 진단':q.retry===1?'다시 연습':q.retry===2?'마무리 복습':'Lv. '+item.level}</span>}
     <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}
      {reviewing&&<FeedbackScroll region={region} id={feedbackId}/>}
     </div>
@@ -247,20 +248,20 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
      {s.draft&&<div><small>작성 중인 답</small><p lang="en">{s.draft}</p></div>}
      <button className="secondary" disabled={leaving} onClick={event=>void saveAndExit(event.currentTarget)}>{leaving?'저장 중…':'채점 없이 나가기'}</button>
     </div>:<>
-     <h1>{q.type==='blank'&&q.gapLength?'빈칸에 들어갈 표현을 쓰세요':sample&&q.type==='dictate'?'들린 단어 하나를 쓰세요':taskPrompt[q.type]}</h1>
+     {spelling?<h1 className="prompt spelling-prompt" id={promptId}>{item.ko}</h1>:
+      <h1>{q.type==='blank'&&q.gapLength?'빈칸에 들어갈 표현을 쓰세요':sample&&q.type==='dictate'?'들린 단어 하나를 쓰세요':taskPrompt[q.type]}</h1>}
      {sample&&<div className="listening-range" role="group" aria-label="듣기 범위">
        <button type="button" aria-label="단어로 듣기" aria-pressed={!inExample} onClick={()=>{setInExample(false);play(1,false)}}>단어</button>
        <button type="button" aria-label="예문으로 듣기" aria-pressed={inExample} disabled={!heard} onClick={()=>{setInExample(true);play(1,true)}}>예문</button>
      </div>}
      {listening?<div className="audio-prompt center-row"><button className="speak" aria-label={playing?'재생 중지':'다시 듣기'} onClick={()=>playing?silence():play()}>{playing?<Pause/>:<Volume2 size={32}/>}</button><button className="icon slow" onClick={()=>play(.65)} aria-label="느리게 듣기"><Turtle/></button></div>:
-      q.type==='describe'?<Picture name={item.picture}/>:<div className="prompt">
+      spelling?null:q.type==='describe'?<Picture name={item.picture}/>:<div className="prompt">
        {visible?<div className="center-row"><span lang="en">{item.en}</span>{!assessment&&<Listen phrase={item.en} ipa={item.ipa}/>}</div>:q.type==='blank'?<>
        <div lang="en">{blankPrompt(words,q,'______')}</div><p>{item.ko}</p></>:<p>{item.ko}</p>}
       </div>}
      {soundCue&&<div className="context-clue" role="status"><small>{sample?'받아쓸 단어의 뜻':'같은 소리 구분'} · {soundCue}</small></div>}
-     {item.level<=2&&(item.senses||item.context||q.cue)&&q.type!=='dictate'&&<div className="context-clue">
+     {!spelling&&item.level<=2&&(item.senses||item.context||q.cue)&&q.type!=='dictate'&&<div className="context-clue">
        <small>{[item.pos,item.context||item.topic,q.cue].filter(Boolean).join(' · ')}</small>
-       {masked&&masked.includes('_____')&&<span lang="en">{masked}</span>}
        {visible&&item.example&&<ExampleText item={item}/>}
       </div>}
      {audioError&&<p role="status" className="sub">{audioError==='interrupted'?'재생이 중단됐어요. 듣기 버튼을 눌러 다시 들어 보세요.':listening?'음성을 재생하지 못했어요. 다시 시도하거나 입력 문제로 바꿔 주세요.':'음성을 재생하지 못했어요. 듣기 버튼을 눌러 다시 시도할 수 있어요.'}</p>}
@@ -271,6 +272,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
        <div className="word-pool">{q.words.map(i=><button key={i} disabled={s.order.includes(i)} onClick={()=>save({order:[...s.order,i]})}>{words[i]}</button>)}
        <button className="undo" onClick={()=>save({order:[]})} aria-label="다시 배열하기"><Undo2 size={17}/></button></div>
       </div>:spoken?<Speak paused={!!modal||!!overlay} answer={s.draft} record={draft} fallback={fallback} onCapture={setCapturing}/>:<textarea rows={item.level>5?4:2} ref={textarea} enterKeyHint="done" className="answer" spellCheck={false} autoComplete="off" autoCorrect="off" autoCapitalize="off" lang={q.type==='meaning'?'ko':'en'} aria-label="내 답" maxLength={3000} value={s.draft} onChange={e=>draft(e.target.value)}
+       aria-describedby={spelling?promptId:undefined}
        onCompositionStart={()=>{composing.current=true}} onCompositionEnd={()=>{composing.current=false}} onBlur={()=>{composing.current=false}}
        placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
      {!spoken&&!choice&&q.type!=='meaning'&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(s.draft)&&<small className="sub" role="status">영어로 답하는 문제예요. 키보드의 한/영 또는 지구본 버튼으로 바꿀 수 있어요.</small>}
@@ -345,7 +347,7 @@ function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Que
    </div>
    {audio==='blocked'&&<small role="status">소리를 재생하지 못해 힌트 사용으로 기록하지 않았어요. 다시 눌러 보세요.</small>}
    {audio==='interrupted'&&<small role="status">재생이 중간에 끊겼어요. 다시 들을 수 있어요.</small>}
-   {!!more&&!!hint.letters.length&&<p>{hint.letters[Math.min(more,hint.letters.length)-1]}…</p>}{has('길이')&&!!hint.length&&<p>공백 포함 {hint.length}글자</p>}
+   {!!more&&!!hint.letters.length&&<p>{hint.letters[Math.min(more,hint.letters.length)-1]}…</p>}{has('길이')&&!!hint.length&&<p>{q.type!=='spelling'&&'공백 포함 '}{hint.length}글자</p>}
    {!!words&&!!hint.words.length&&<p>{hint.words.slice(0,words).join(' ')}…</p>}
    {has('뜻')&&hint.meaning&&<p>{hint.meaning}</p>}
    {has('문법')&&hint.grammar&&<p>{hint.grammar}</p>}

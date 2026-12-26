@@ -5,6 +5,12 @@ import {planExclusions} from './beta-verification.ts'
 // A narrow review is tied to BOTH blob IDs. A later change to the same
 // component cannot silently reuse this classification.
 const reviewed=new Map<string,Area[]>([
+ // P02 removes only implicit spelling clues, not eligibility, grading or storage.
+ ['src/domain/catalog.ts d4275b58c449ff51085fcb2472cd756f8776e459 2071fc3754b5d8576d055cfb9b7a791bf8b20274',['hints']],
+ ['src/domain/plan.ts 0377ace0c5f6ccd95a4a6fd8bd66a2a32af6a1ec b2e3164df00bbc097ea17ad68a5d500715891340',['hints']],
+ ['src/ui/Study.tsx c659788620ee60be3589b212eca1231f34324e58 de16c2f8f5bd710d2f7664f314e664959e6edb97',['hints']],
+ ['src/styles/study.css 5739f7c1aeed1c2f969a784b8dbc5244f3506d1e 0ff4a6ba8e2e103e0402d3e5493448c27ba6faab',['hints']],
+
  // Stable labels on the letter and audio controls, no grading code changes.
  ['src/ui/Study.tsx c14ff8fddce39d76deb30f596d894f73cd7bd16e c659788620ee60be3589b212eca1231f34324e58',['hints']],
  ['src/styles/study.css 005366398a2a5e54de37790769968453c54e48ec 5739f7c1aeed1c2f969a784b8dbc5244f3506d1e',['hints']],

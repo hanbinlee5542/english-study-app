@@ -5,7 +5,7 @@ import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } f
 import { type Progress, type Track } from './progress'
 import {diverseFresh} from './selection'
 import {gradeLimit} from '../beta/edition'
-import {pickOptions,chooseForTest,spellingCue,dictationCue} from './catalog'
+import {pickOptions,chooseForTest,dictationCue} from './catalog'
 import {forTopic,inSense,matchingSenses,nextSense,senseSnapshot,type SenseScope} from './senses'
 import {recordedSense} from './legacySenses'
 import {chooseBlank} from './blank'
@@ -55,7 +55,7 @@ export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:nu
  const blank=type==='blank'?chooseBlank(item,parts,previousGap===undefined?undefined:{gap:previousGap,...(gapLength?{gapLength}:{})}):{gap:0}
  const choices=['choice','listen'].includes(type)?pickOptions(item,access==='verified'?verifiedBank(bank,item.grade):bank,type==='listen'):[]
  if(['choice','listen'].includes(type)&&choices.length!==4)throw new Error('보기 네 개를 만들 수 없어요. 다른 유형을 골라 주세요.')
- const cue=type==='spelling'?spellingCue(item,bank):type==='dictate'?dictationCue(item,bank):undefined
+ const cue=type==='dictate'?dictationCue(item,bank):undefined
  return {...prompt(item,type,retry),...(cue?{cue}:{}),choices,words,...blank}
 }
 export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}

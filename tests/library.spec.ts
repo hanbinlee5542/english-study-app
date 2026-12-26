@@ -432,7 +432,7 @@ test('C06 — search a separated phrasal verb and save the meaning indicated by 
  await expect(first).toContainText('데리러 가다')
 })
 
-test('C03 — combine search, type and grade filters and launch the exact dictionary sense',async({page})=>{
+test('C03, P02 — combine search, type and grade filters and launch the exact dictionary sense',async({page})=>{
  await page.setViewportSize({width:320,height:760})
  await page.goto('/#words')
  await button(page,'전체 자료').click()
@@ -488,9 +488,13 @@ test('C03 — combine search, type and grade filters and launch the exact dictio
  await page.screenshot({path:'.local/dictionary320.png',animations:'disabled'})
  await words.first().click()
  await button(page,'집중 학습').click()
- await expect(page.locator('.context-clue')).toContainText('강가에서')
+ await expect(page.locator('.prompt')).toHaveText('강둑')
+ await expect(page.locator('.context-clue')).toHaveCount(0)
+ await page.getByLabel('내 답').fill('bank')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
 })
-test('F03 — a masked plural example counts as a hint and survives a refresh',async({page})=>{
+test('F03, P02 — a masked plural example counts as a hint and survives a refresh',async({page})=>{
  await page.setViewportSize({width:390,height:820})
  await page.goto('/#words')
  await button(page,'전체 자료').click()

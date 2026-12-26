@@ -43,6 +43,28 @@ const batches=grades.map((name,g)=>{
   aliases:rows.length-all.length,aliasOpen:rows.length-all.length-(issued-complete),issued}
 })
 
+it('P02 keeps every previously available word sense and phrase, with no automatic hint',()=>{
+ const identity=(i:typeof entries[number])=>[i.id,i.ko]
+ // This is the eligibility rule from the all-grade trial before the UI change.
+ const before=entries.filter(i=>i.level<=2&&canStudy(i))
+ const after=entries.filter(i=>useable(i,'spelling'))
+ expect(after.map(identity)).toEqual(before.map(identity))
+ for(const item of after){
+  const q=question(item,'spelling',baseItems)
+  if(q.cue!==undefined||q.choices.length||q.words.length||q.gap||q.gapLength||
+   q.item!==item.id||askedItem(item,q).ko!==item.ko)throw Error(unitKey(item)+' · P02 prompt')
+ }
+ for(const id of ['base-apple','base-apology','base-jump','base-leap','phrase:there-is','phrase:there-are']){
+  const item=lookup.get(id)!
+  const config={...initialConfig,level:item.level,grade:item.grade,query:item.en,queryExact:true}
+  expect(filterItems(baseItems,{...config,types:['spelling']}).map(i=>i.id)).toContain(id)
+ }
+ if(process.env.DAYLING_P02_AUDIT==='1'){
+  mkdirSync('.local/p02',{recursive:true})
+  writeFileSync('.local/p02/current-questions.json',JSON.stringify(after.map(identity)))
+ }
+})
+
 it('counts each sense and issued lesson only once, with no stale or orphaned review records',()=>{
  expect(entries.length).toBe(units.size)
  expect(batches.map(v=>v.total+v.aliases)).toEqual([510,4004,14651,13048,6874,3194,734])
@@ -600,10 +622,10 @@ it('restores a published lesson and phrase at the edition first issued, includin
   const bad=setSession(initialProfile(),begin('없는 교정판',[{...latest,edition:2}]))
   expect(()=>verify(bad,lookup)).toThrow(/버전/)
  }
- for(const [id,clue] of [['there-is','하나'],['there-are','세 개'],['a-few','복수형'],['a-little','정도']]){
+ for(const id of ['there-is','there-are','a-few','a-little']){
   const q=question(lookup.get('phrase:'+id)!,'spelling',baseItems)
-  expect(q.cue).toContain(clue)
-  expect(q.cue).not.toMatch(/[a-z]/i)
+  expect(q.item).toBe('phrase:'+id)
+  expect(q.cue).toBeUndefined()
  }
  const location=lookup.get('lesson:routine-breakfast')!
  for(const en of [location.en,...location.alt!]){

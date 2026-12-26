@@ -1,9 +1,10 @@
 import {expect,test,type Page} from '@playwright/test'
 import {readFileSync,readdirSync} from 'node:fs'
-import {button,guest,seed} from './studySetup'
+import {button,guest,restoreGuest,seed} from './studySetup'
 import {studyConnection,waitForOfflinePack} from './offline'
 import {readReceipts} from '../src/domain/validation'
-import {grades,type Question} from '../src/domain/model'
+import {grades,initialProfile,type Question} from '../src/domain/model'
+import {begin,setSession} from '../src/domain/session'
 
 const dir='content/validation/'
 const approvals=readReceipts(Object.fromEntries(readdirSync(dir).filter(f=>f.endsWith('.txt')).map(f=>[f,readFileSync(dir+f,'utf8')])))
@@ -436,7 +437,168 @@ test('G11 — mobile flow plays the full A1 shopping prompt at both rates and ex
  expect((await current(page)).queue[0]).toEqual(q)
 })
 
-test('G12 — mobile flow uses quantity to disambiguate the A1 spelling prompt and retry',async({page,context})=>{
+async function storedSpelling(page:Page,item='base-jump',sense='뛰어오르다',draft='',type:Question['type']='spelling'){
+ await page.setViewportSize({width:390,height:844})
+ const entry:Question={id:'issued',type,item,sense,choices:[],words:[],gap:0,retry:0,
+  ...(type==='spelling'?{cue:'j… · 4글자'}:{})}
+ const s=begin('단어 연습',[entry])
+ const p=setSession(initialProfile(),{...s,draft})
+ p.prefs.playQuestion=true
+ p.prefs.playAnswer=true
+ await restoreGuest(page,p,s.id)
+ await expect(page.locator('.badges')).toBeVisible()
+ return s.id
+}
+const noClues=async(page:Page,gloss:string)=>{
+ await expect(page.locator('.prompt')).toHaveText(gloss)
+ await expect(page.getByRole('heading',{name:gloss,exact:true})).toBeVisible()
+ await expect(page.getByLabel('내 답')).toHaveAccessibleDescription(gloss)
+ await expect(page.locator('.exercise .context-clue,.exercise .example-text,.exercise .sound,.hint-box p')).toHaveCount(0)
+ await expect(page.getByLabel('내 답')).toHaveAttribute('autocomplete','off')
+ const tree=await page.locator('.exercise').ariaSnapshot()
+ expect(tree).not.toMatch(/취미|동사|단어 수|\d글자|\d단어|[_…]|토끼|jump|leap|spring|find out|figure out|숙소나 표|cup|컵 세 개/i)
+ await viewport(page)
+}
+
+const evidence=async(page:Page,name:string)=>page.screenshot({
+ path:'.local/p02/hints-'+name+'-'+(test.info().project.name||'desktop')+'.png',scale:'css',animations:'disabled',
+})
+
+test('P02 — legacy cues stay hidden with autoplay, keyboard navigation and a menu-only submission',async({page})=>{
+ const speech=await recordSpeech(page)
+ const id=await storedSpelling(page)
+ await noClues(page,'뛰어오르다')
+ await evidence(page,'prompt')
+ const input=page.getByLabel('내 답')
+ await input.fill('ju')
+ await page.keyboard.press('Alt+p')
+ await page.keyboard.press('Alt+h')
+ await expect(button(page,'힌트 닫기')).toBeVisible()
+ await noClues(page,'뛰어오르다')
+ await button(page,'힌트 닫기').click()
+ await expect(input).toHaveValue('ju')
+ await expect.poll(async()=> (await guest(page)).sessions[id].draft).toBe('ju')
+ expect((await guest(page)).sessions[id].hints).toEqual([])
+ expect(await speech()).toEqual([])
+ await page.reload()
+ await expect(input).toHaveValue('ju')
+ await input.fill('jump')
+ await input.press('Enter')
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect(page.locator('.solution strong').first()).toHaveText('jump')
+ await expect.poll(speech).toEqual([{text:'jump',lang:'en-US',rate:1}])
+ await expect.poll(async()=>Object.values((await guest(page)).attempts)).toMatchObject([
+  {item:'base-jump',answer:'jump',result:'correct',hint:false},
+ ])
+ await button(page,'다음').click()
+ await expect(page.locator('.results .score')).toHaveText('100%')
+})
+
+for(const [name,key,result] of [['첫 글자','글자','j…'],['글자 수','길이','4글자']]){
+ test('P02 — only '+name+' survives resuming a draft and counts once',async({page})=>{
+  const speech=await recordSpeech(page)
+  const id=await storedSpelling(page)
+  await button(page,'힌트 보기').click()
+  await button(page,name).click()
+  const offered=page.locator('.hint-box p')
+  await expect(offered).toHaveText([result])
+  await page.getByLabel('내 답').fill('ju')
+  await button(page,'학습 나가기').click()
+  await button(page,'저장하고 나가기').click()
+  await button(page,'이어서 학습하기').click()
+  await expect(page.getByLabel('내 답')).toHaveValue('ju')
+  await noClues(page,'뛰어오르다')
+  await page.getByRole('button',{name:/힌트 보기.*사용함/}).click()
+  await expect(offered).toHaveText([result])
+  expect((await guest(page)).sessions[id].hints).toEqual([key])
+  expect(await speech()).toEqual([])
+  await page.getByLabel('내 답').fill('jump')
+  await button(page,'확인').click()
+  await expect(page.locator('.result-label')).toHaveText('힌트와 함께 맞혔어요!')
+  await expect.poll(async()=>Object.values((await guest(page)).attempts)).toMatchObject([
+   {item:'base-jump',answer:'jump',result:'correct',hint:true},
+  ])
+ })
+}
+
+test('P02 — a misspelling, final retry and wrong-answer review all use the same unclued prompt',async({page})=>{
+ await recordSpeech(page)
+ await storedSpelling(page)
+ await page.setViewportSize({width:320,height:665})
+ await button(page,'힌트 보기').click()
+ await button(page,'첫 글자').click()
+ await page.getByLabel('내 답').fill('jmup')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ await expect(page.locator('.letter-diff small')).toContainText('2번째')
+ await button(page,'다음').click()
+ await expect(page.locator('.badges')).toContainText('마무리 복습')
+ await page.reload()
+ await noClues(page,'뛰어오르다')
+ await button(page,'힌트 보기').click()
+ await noClues(page,'뛰어오르다')
+ await page.getByLabel('내 답').fill('jump')
+ await button(page,'확인').click()
+ await button(page,'다음').click()
+ await expect(page.locator('.score-grid')).toContainText('재도전 성공1')
+ await button(page,'홈으로').click()
+ await page.getByRole('link',{name:'복습',exact:true}).click()
+ await button(page,'오답노트').click()
+ await button(page,'이 문제 복습').click()
+ await noClues(page,'뛰어오르다')
+ await page.getByLabel('내 답').fill('walk')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ await expect(page.locator('.answered')).toContainText('walk')
+ await expect(page.locator('.solution strong').first()).toHaveText('jump')
+})
+
+for(const [id,gloss,answer] of [
+ ['phrase:find-out','알아내다','find out'],['phrase:figure-out','알아내다','figure out'],
+ ['base-apple','사과','apple'],['base-apology','사과','apology'],
+]){
+ test('P02 — keep '+answer+' without disclosing its spelling or context',async({page})=>{
+  const speech=await recordSpeech(page)
+  await storedSpelling(page,id,gloss)
+  await noClues(page,gloss)
+  await button(page,'힌트 보기').click()
+  await noClues(page,gloss)
+  expect(await speech()).toEqual([])
+  await page.getByLabel('내 답').fill(answer)
+  await button(page,'확인').click()
+  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ })
+}
+
+test('P02 — a change to input resets the hint menu and reveals a masked example only by request',async({page})=>{
+ const speech=await recordSpeech(page)
+ await storedSpelling(page,'base-book','예약하다','','dictate')
+ await expect.poll(speech).not.toHaveLength(0)
+ await button(page,'힌트 보기').click()
+ await button(page,'입력 문제로 바꾸기').click()
+ await expect(page.locator('.badges')).toContainText('한국어 → 영어')
+ await noClues(page,'예약하다')
+ await button(page,'힌트 보기').click()
+ await noClues(page,'예약하다')
+ await button(page,'예문').click()
+ await expect(page.locator('.hint-box p')).toHaveText(["I'd like to _____ a room for two nights."])
+ await page.getByLabel('내 답').fill('book')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('힌트와 함께 맞혔어요!')
+})
+
+test('P02 — a blocked audio hint does not count',async({page})=>{
+ await page.addInitScript(()=>Object.defineProperty(window,'speechSynthesis',{value:undefined}))
+ await storedSpelling(page)
+ await button(page,'힌트 보기').click()
+ await button(page,'발음 듣기').click()
+ await expect(page.locator('.hint-box')).toContainText('사용으로 기록하지 않았어요')
+ await page.getByLabel('내 답').fill('jump')
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+})
+
+test('G12, P02 — mobile flow hides quantity cues on the A1 spelling prompt and retry',async({page,context})=>{
  await page.setViewportSize({width:320,height:660})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
@@ -448,7 +610,7 @@ test('G12 — mobile flow uses quantity to disambiguate the A1 spelling prompt a
  const entry=(await current(page)).queue[0]
  confirmed(entry,1)
  expect(entry).toMatchObject({type:'spelling',item:'phrase:there-are'})
- await expect(page.locator('.context-clue')).toContainText('컵 세 개')
+ await noClues(page,'~이 있다')
  await studyConnection(context)
  await page.getByLabel('내 답').fill('there is')
  await button(page,'확인').click()
@@ -456,7 +618,7 @@ test('G12 — mobile flow uses quantity to disambiguate the A1 spelling prompt a
  await button(page,'다음').click()
  await expect(page.locator('.badges')).toContainText('마무리 복습')
  await page.reload()
- await expect(page.locator('.context-clue')).toContainText('컵 세 개')
+ await noClues(page,'~이 있다')
  await page.screenshot({path:'.local/grade-plural-320.png',animations:'disabled',scale:'css'})
  await page.getByLabel('내 답').fill('there are')
  await button(page,'확인').click()

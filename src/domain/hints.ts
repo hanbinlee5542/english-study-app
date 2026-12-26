@@ -79,7 +79,7 @@ export function hintsFor(item:Item,q:Question){
  const translate=['repeat','dictate','describe'].includes(q.type)&&!(q.type==='dictate'&&q.cue)
  const hasContext=item.level<=2&&!!(item.senses||item.context||q.cue)
  const alreadyShown=hasContext&&['meaning','choice','repeat'].includes(q.type)
- const example=q.type==='spelling'?item.context?'':maskedExample(item):
+ const example=q.type==='spelling'?maskedExample(item):
    item.example&&!conceal&&!alreadyShown&&!mightReveal(item.example)?item.example:''
  const tip=item.tip&&!conceal&&!mightReveal(item.tip)?item.tip:''
  const short=hintPrefixes(item.ko).letters

@@ -1,9 +1,9 @@
 import {test,expect} from '@playwright/test'
 import {upgrade} from './releaseServer'
 import {button,seed,guest} from './studySetup'
-import {waitForOfflinePack} from './offline'
+import {setPhoneOffline,waitForOfflinePack} from './offline'
 
-test('M08, U06 — mobile flow identifies a home screen app and distinguishes missing files from sync',async({page,context})=>{
+test('M08, U06 — mobile flow identifies a home screen app and distinguishes missing files from sync', {tag:'@phone-offline'},async({page,context})=>{
  await page.setViewportSize({width:390,height:844})
  await page.goto('/#settings')
  const status=page.locator('.offline-info')
@@ -17,7 +17,7 @@ test('M08, U06 — mobile flow identifies a home screen app and distinguishes mi
  await expect(status).toContainText('오프라인 학습 준비 완료')
  await expect(link).toHaveCount(0)
  await expect(button(page,'앱 설치하기')).toHaveCount(0)
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  await page.getByRole('link',{name:'홈',exact:true}).click()
  const message=page.locator('.connection-note')
  await expect(message).toContainText('저장된 문제로 학습할 수 있어요.')
@@ -39,12 +39,12 @@ test('M08, U06 — mobile flow identifies a home screen app and distinguishes mi
  await expect(page).toHaveURL(/#settings\/data$/)
  await expect(status).toContainText('학습 자료 1개가 기기에 없어요.')
  await expect(status.getByRole('button')).toBeDisabled()
- await context.setOffline(false)
+ await setPhoneOffline(context,false)
  await button(page,'다시 준비하기').click()
  await expect(status).toContainText('오프라인 학습 준비 완료')
  await page.getByRole('link',{name:'홈',exact:true}).click()
  await expect(message).toHaveCount(0)
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  await expect(message).toContainText('저장된 문제로 학습할 수 있어요.')
  await expect(message).not.toContainText('동기화')
 })
@@ -72,7 +72,7 @@ test('M08 — mobile flow follows a change in the window display mode',async({pa
  await expect(link).toBeVisible()
 })
 
-upgrade('M08, M12, U06 — mobile flow finishes an offline exercise across a waiting build without a forced reload',async({page,context,release})=>{
+upgrade('M08, M12, U06 — mobile flow finishes an offline exercise across a waiting build without a forced reload',{tag:'@phone-offline'},async({page,context,release})=>{
  upgrade.setTimeout(50000)
  await context.addInitScript(()=>Object.defineProperty(navigator,'standalone',{value:true,configurable:true}))
  await page.setViewportSize({width:390,height:844})
@@ -86,7 +86,7 @@ upgrade('M08, M12, U06 — mobile flow finishes an offline exercise across a wai
  const field=page.getByLabel('내 답')
  await field.fill('cof')
  await expect.poll(async()=>(await guest(page)).sessions[id].draft).toBe('cof')
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  release.block(true)
  await page.reload()
  await expect(field).toHaveValue('cof')
@@ -94,7 +94,7 @@ upgrade('M08, M12, U06 — mobile flow finishes an offline exercise across a wai
  await expect(marker).toHaveAttribute('content','previous')
  expect(await page.evaluate(()=>caches.keys())).toEqual([previous])
  release.block(false)
- await context.setOffline(false)
+ await setPhoneOffline(context,false)
  await page.evaluate(()=>{
   document.documentElement.dataset.same='same-document'
   navigator.serviceWorker.addEventListener('controllerchange',()=>{delete document.documentElement.dataset.same})
@@ -130,7 +130,7 @@ upgrade('M08, M12, U06 — mobile flow finishes an offline exercise across a wai
  // Keep a blank tab so that the browser context survives the last app window.
  const fresh=await context.newPage()
  await fresh.setViewportSize({width:390,height:844})
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  release.block(true)
  await page.close()
  await fresh.goto(release.url)

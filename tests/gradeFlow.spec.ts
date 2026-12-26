@@ -1,7 +1,7 @@
 import {expect,test,type Page} from '@playwright/test'
 import {readFileSync,readdirSync} from 'node:fs'
 import {button,guest,seed} from './studySetup'
-import {waitForOfflinePack} from './offline'
+import {studyConnection,waitForOfflinePack} from './offline'
 import {readReceipts} from '../src/domain/validation'
 import {grades,type Question} from '../src/domain/model'
 
@@ -21,7 +21,7 @@ async function current(page:Page){
 const level=(page:Page,n:number)=>page.getByRole('button',{name:new RegExp('^Lv. '+n+' ')})
 const viewport=async(page:Page)=>expect(await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth)).toBeLessThanOrEqual(1)
 
-test('G01 — mobile flow repeats a saved Pre-A1 error offline without changing its sense',async({page,context})=>{
+test('G01 — mobile flow repeats a saved Pre-A1 error without changing its sense',async({page,context})=>{
  await page.setViewportSize({width:320,height:680})
  await page.goto('/')
  await waitForOfflinePack(page)
@@ -45,7 +45,7 @@ test('G01 — mobile flow repeats a saved Pre-A1 error offline without changing 
  await button(page,'자세한 해설').click()
  await expect(page.locator('.example-text').first()).toBeVisible()
  await viewport(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  await expect(page.locator('.solution')).toContainText(q.sense!)
  await button(page,'다음').click()
@@ -70,7 +70,7 @@ test('G01 — mobile flow repeats a saved Pre-A1 error offline without changing 
  await viewport(page)
 })
 
-test('G02 — mobile flow caps seven verified entries and never expands an offline endless queue to a different grade',async({page,context})=>{
+test('G02 — mobile flow caps seven verified entries and never expands an endless queue to a different grade',async({page,context})=>{
  await page.setViewportSize({width:320,height:670})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
@@ -90,7 +90,7 @@ test('G02 — mobile flow caps seven verified entries and never expands an offli
  expect(initial.queue.length).toBe(7)
  const allowed=new Set(initial.queue.map(q=>q.item))
  expect(allowed.size).toBe(7)
- await context.setOffline(true)
+ await studyConnection(context)
  for(let step=0;step<8;step++){
   const s=await current(page)
   const q=s.queue[step]
@@ -131,7 +131,7 @@ test('G03 — mobile flow widens to verified grades separately from preview and 
  await expect(page.getByLabel('어휘 수준')).toHaveValue('-2')
  await expect(button(page,'10문제 시작하기')).toBeEnabled()
  await page.getByLabel('어휘 수준').selectOption('2')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  await expect(page.getByLabel('어휘 수준')).toHaveValue('2')
  await expect(page.getByRole('group',{name:'학습 자료 범위'})).toHaveCount(0)
@@ -171,7 +171,7 @@ for(const [name,n] of [['단어 암기',1],['듣기',1],['말하기',3],['영작
   await viewport(page)
  })
 }
-test('G09 — mobile flow restores the corrected dream answer key after reloading offline',async({page,context})=>{
+test('G09 — mobile flow restores the corrected dream answer key after reloading',async({page,context})=>{
  await page.setViewportSize({width:320,height:640})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
@@ -184,7 +184,7 @@ test('G09 — mobile flow restores the corrected dream answer key after reloadin
  confirmed(entry,1)
  expect(entry).toMatchObject({item:'base-dream',type:'meaning',sense:'꿈',edition:1})
  await expect(page.locator('.exercise')).toContainText('잠자는 동안')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill('희망')
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
@@ -218,7 +218,7 @@ test('G08 — mobile flow explains take a trip without saving a guessed sense of
  const entry=(await current(page)).queue[0]
  confirmed(entry,1)
  expect(entry.item).toBe('base-vacation')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.locator('.choices button').nth(entry.choices.indexOf('휴가')).click()
  await button(page,'확인').click()
  await button(page,'자세한 해설').click()
@@ -244,7 +244,7 @@ test('G08 — mobile flow explains take a trip without saving a guessed sense of
  await expect(page.locator('.solution')).toContainText('휴가')
  expect((await guest(page)).meta['base-take']?.saved).toBeFalsy()
 })
-test('G07 — mobile flow keeps the A1 sense of home through a wrong answer, retry and offline review',async({page,context})=>{
+test('G07 — mobile flow keeps the A1 sense of home through a wrong answer, retry and review',async({page,context})=>{
  await page.setViewportSize({width:320,height:648})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
@@ -260,7 +260,7 @@ test('G07 — mobile flow keeps the A1 sense of home through a wrong answer, ret
  expect(s.criteria).toMatchObject({grade:1,access:'verified'})
  expect(s.queue[0]).toMatchObject({item:'base-home',sense:'집으로',type:'meaning'})
  await expect(page.locator('.exercise')).toContainText('퇴근 후의 이동')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill('집')
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
@@ -290,7 +290,7 @@ test('G07 — mobile flow keeps the A1 sense of home through a wrong answer, ret
  await viewport(page)
 })
 
-test('G05 — mobile flow shows the contextual reading and saves the dictionary meaning offline',async({page,context})=>{
+test('G05 — mobile flow shows the contextual reading and saves the dictionary meaning',async({page,context})=>{
  await page.setViewportSize({width:320,height:640})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
@@ -300,7 +300,7 @@ test('G05 — mobile flow shows the contextual reading and saves the dictionary 
  await page.locator('.choices button').first().click()
  await button(page,'확인').click()
  await button(page,'자세한 해설').click()
- await context.setOffline(true)
+ await studyConnection(context)
  await page.locator('.word-links').getByRole('button',{name:'on · ~에 타고'}).click()
  const sheet=page.getByRole('dialog',{name:'표현 상세'})
  await expect(sheet.locator('.usage-here')).toContainText('~에 타고')
@@ -318,7 +318,7 @@ test('G05 — mobile flow shows the contextual reading and saves the dictionary 
 for(const [grade,label] of grades.entries()){
  const keys=Array.from(approvals).filter(([key,r])=>r.grade===grade&&!r.reason&&key.startsWith('base-')&&key.split('|')[1])
  if(keys.length<10)continue
- test('G06 — mobile flow starts a checked '+label+' set from home and restores it offline',async({page,context})=>{
+ test('G06 — mobile flow starts a checked '+label+' set from home and restores it',async({page,context})=>{
   await page.setViewportSize({width:320,height:675})
   await page.goto('/#learn')
   await waitForOfflinePack(page)
@@ -334,7 +334,7 @@ for(const [grade,label] of grades.entries()){
   await page.locator('.choices button').nth(entry.choices.indexOf(entry.sense!)).click()
   await button(page,'확인').click()
   await expect(page.locator('.result-label')).toHaveText('정답이에요!')
-  await context.setOffline(true)
+  await studyConnection(context)
   await button(page,'다음').click()
   await expect(page.locator('.study-nav strong')).toHaveText(/2 \/ 10/)
   await page.reload()
@@ -344,7 +344,7 @@ for(const [grade,label] of grades.entries()){
  })
 }
 
-test('G10 — mobile flow preserves the A1 sense of save across a written alternative and offline replay',async({page,context})=>{
+test('G10 — mobile flow preserves the A1 sense of save across a written alternative and replay',async({page,context})=>{
  await page.setViewportSize({width:320,height:656})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
@@ -356,7 +356,7 @@ test('G10 — mobile flow preserves the A1 sense of save across a written altern
  const q=(await current(page)).queue[0]
  confirmed(q,1)
  expect(q).toMatchObject({item:'drill:task-fail:doc-save',type:'write'})
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill('I was unable to save the file.')
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -407,7 +407,7 @@ test('G11 — mobile flow plays the full A1 shopping prompt at both rates and ex
  await page.getByLabel('주제 직접 입력').fill(target)
  await button(page,'받아쓰기').click()
  for(const name of ['객관식','빈칸 채우기','단어 배열','직접 영작'])await button(page,name).click()
- await context.setOffline(true)
+ await studyConnection(context)
  await button(page,'1문제 시작하기').click()
  const q=(await current(page)).queue[0]
  confirmed(q,1)
@@ -436,7 +436,7 @@ test('G11 — mobile flow plays the full A1 shopping prompt at both rates and ex
  expect((await current(page)).queue[0]).toEqual(q)
 })
 
-test('G12 — mobile flow uses quantity to disambiguate the A1 spelling prompt and retry offline',async({page,context})=>{
+test('G12 — mobile flow uses quantity to disambiguate the A1 spelling prompt and retry',async({page,context})=>{
  await page.setViewportSize({width:320,height:660})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
@@ -449,7 +449,7 @@ test('G12 — mobile flow uses quantity to disambiguate the A1 spelling prompt a
  confirmed(entry,1)
  expect(entry).toMatchObject({type:'spelling',item:'phrase:there-are'})
  await expect(page.locator('.context-clue')).toContainText('컵 세 개')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill('there is')
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
@@ -463,7 +463,7 @@ test('G12 — mobile flow uses quantity to disambiguate the A1 spelling prompt a
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
  await viewport(page)
 })
-test('G13 — mobile flow restores a corrected A1 coffee order and reads its aligned phrases offline',async({page,context})=>{
+test('G13 — mobile flow restores a corrected A1 coffee order and reads its aligned phrases',async({page,context})=>{
  const speech=await recordSpeech(page)
  const target="I'd like two cups of coffee, one with milk and one without milk."
  const revised='커피 두 잔 주세요. 한 잔에는 우유를 넣고 다른 한 잔에는 넣지 말아 주세요.'
@@ -479,7 +479,7 @@ test('G13 — mobile flow restores a corrected A1 coffee order and reads its ali
  confirmed(entry,1)
  expect(entry).toMatchObject({type:'write',item:'lesson:share-two',edition:1})
  await expect(page.locator('.exercise')).toContainText(revised)
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill("I'd like two coffees, one with milk and one without.")
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -500,7 +500,7 @@ test('G13 — mobile flow restores a corrected A1 coffee order and reads its ali
  await viewport(page)
  expect((await current(page)).queue[0]).toEqual(entry)
 })
-test('G24 — mobile flow reuses an A2 order as the spoken example for a menu name offline',async({page,context})=>{
+test('G24 — mobile flow reuses an A2 order as the spoken example for a menu name',async({page,context})=>{
  const speech=await recordSpeech(page)
  await page.setViewportSize({width:320,height:660})
  await page.goto('/#learn')
@@ -514,7 +514,7 @@ test('G24 — mobile flow reuses an A2 order as the spoken example for a menu na
  const q=(await current(page)).queue[0]
  confirmed(q,2)
  expect(q).toMatchObject({item:'drill:order-phrase:decaf',type:'spelling'})
- await context.setOffline(true)
+ await studyConnection(context)
  await expect(page.locator('.exercise')).not.toContainText(/decaf coffee/i)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
@@ -549,7 +549,7 @@ test('G24 — mobile flow switches both alternatives for a takeout order and sav
  const q=(await current(page)).queue[0]
  confirmed(q,2)
  expect(q).toMatchObject({item:'drill:menu-to-go:veggie-wrap',type:'write'})
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -598,10 +598,10 @@ test('G24 — mobile flow switches both alternatives for a takeout order and sav
  expect((await guest(page)).meta['base-have']?.sense).toBe('주문하다')
  await viewport(page)
 })
-test('G23 — mobile flow keeps the bow used on stage, its IPA and its own example offline',async({page,context})=>{
+test('G23 — mobile flow keeps the bow used on stage, its IPA and its own example',async({page,context})=>{
  const speech=await recordSpeech(page)
  const q=await startMeaning(page,2,'공연이 끝나고 무대에서','base-bow','인사')
- await context.setOffline(true)
+ await studyConnection(context)
  await expect(page.locator('.context-clue')).toContainText('관객에게 예를 표할 때')
  await page.getByLabel('내 답').fill('절')
  await button(page,'확인').click()
@@ -626,7 +626,7 @@ test('G23 — mobile flow keeps the bow used on stage, its IPA and its own examp
 })
 test('G22 — mobile flow retries the adjective solid without replacing it with the noun',async({page,context})=>{
  const q=await startMeaning(page,2,'힘을 줘도 쉽게','base-solid','단단한')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill('고체')
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
@@ -649,10 +649,10 @@ test('G22 — mobile flow retries the adjective solid without replacing it with 
  await page.screenshot({path:'.local/grade-solid-320.png',animations:'disabled',scale:'css'})
  expect((await current(page)).queue[0]).toEqual(q)
 })
-test('G21 — mobile flow keeps the invoice sense of figure and its example offline',async({page,context})=>{
+test('G21 — mobile flow keeps the invoice sense of figure and its example',async({page,context})=>{
  const speech=await recordSpeech(page)
  const q=await startMeaning(page,2,'계산서에 적힌 값을','base-figure','수치')
- await context.setOffline(true)
+ await studyConnection(context)
  await expect(page.locator('.context-clue')).toContainText('계산서에 적힌 값을 확인할 때')
  await page.getByLabel('내 답').fill('금액')
  await button(page,'확인').click()
@@ -691,10 +691,10 @@ async function startMeaning(page:Page,grade:number,topic:string,item:string,sens
  return q
 }
 
-test('G20 — mobile flow saves the frame sense and plays its example with the coat of paint note offline',async({page,context})=>{
+test('G20 — mobile flow saves the frame sense and plays its example with the coat of paint note',async({page,context})=>{
  const speech=await recordSpeech(page)
  const q=await startMeaning(page,2,'창문을 둘러싸는','base-frame','틀')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill('창틀')
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -729,7 +729,7 @@ test('G14 — mobile flow separates booking a room for two nights from the Pre-A
  confirmed(entry,2)
  expect(entry).toMatchObject({item:'base-book',sense:'예약하다',type:'meaning'})
  await expect(page.locator('.context-clue')).toContainText('숙소나 표')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill('책')
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
@@ -768,7 +768,7 @@ test('G15 — mobile flow accepts a different description of an A2 picture witho
  await page.getByLabel('주제 직접 입력').fill('The phone is charging.')
  await button(page,'그림 묘사').click()
  for(const task of ['객관식','빈칸 채우기','단어 배열','직접 영작'])await button(page,task).click()
- await context.setOffline(true)
+ await studyConnection(context)
  await button(page,'1문제 시작하기').click()
  const entry=(await current(page)).queue[0]
  confirmed(entry,2)
@@ -799,7 +799,7 @@ test('G16 — mobile flow switches from the A2 verb to its example during dictat
  await page.getByLabel('주제 직접 입력').fill('공장의 제품')
  await button(page,'받아쓰기').click()
  for(const task of ['객관식','한국어 → 영어','영어 → 한국어'])await button(page,task).click()
- await context.setOffline(true)
+ await studyConnection(context)
  await button(page,'1문제 시작하기').click()
  const entry=(await current(page)).queue[0]
  confirmed(entry,2)
@@ -842,7 +842,7 @@ test('G17 — mobile flow reopens a revised A2 code prompt and keeps the six-dig
  const entry=(await current(page)).queue[0]
  confirmed(entry,2)
  expect(entry).toMatchObject({item:'base-code',type:'meaning',sense:'번호',edition:1})
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill('비밀번호')
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
@@ -880,7 +880,7 @@ test('G18 — mobile flow announces pending material before opening due reviews 
  await wrong.first().click()
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
- await context.setOffline(true)
+ await studyConnection(context)
  await page.goto('/?fixture=1#stats')
  await expect(button(page,'오답 1문제 복습하기')).toBeVisible()
  await expect(page.locator('#focus-notice')).toHaveCount(pending?1:0)
@@ -913,7 +913,7 @@ test('G18 — mobile flow announces pending material before opening due reviews 
  await expect(page.locator('.solution')).toContainText('뇌')
  await viewport(page)
 })
-test('G19 — mobile flow keeps the A2 adjective and its example about reading after an offline reload',async({page,context})=>{
+test('G19 — mobile flow keeps the A2 adjective and its example about reading after a reload',async({page,context})=>{
  await page.setViewportSize({width:320,height:680})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
@@ -921,7 +921,7 @@ test('G19 — mobile flow keeps the A2 adjective and its example about reading a
  await page.getByLabel('주제 직접 입력').fill('시력을 잃었거나')
  await button(page,'객관식').click()
  await button(page,'한국어 → 영어').click()
- await context.setOffline(true)
+ await studyConnection(context)
  await button(page,'1문제 시작하기').click()
  const entry=(await current(page)).queue[0]
  confirmed(entry,2)
@@ -962,11 +962,11 @@ async function startTyped(page:Page,grade:number,lv:number,target:string,id:stri
  return q
 }
 
-test('G25 — mobile flow shows the exact accepted market spelling and retains it offline',async({page,context})=>{
+test('G25 — mobile flow shows the exact accepted market spelling and retains it',async({page,context})=>{
  const target='toward the farmers market'
  const answer="towards the farmers' market"
  const q=await startTyped(page,2,2,target,'drill:way-toward:city-farmers')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -986,7 +986,7 @@ test('G25 — mobile flow distinguishes a text message from the action on arriva
  const target='Text me when you get to the concert hall.'
  const answer='Send me a text when you get to the concert hall.'
  const q=await startTyped(page,2,6,target,'drill:way-arrive:city-concert')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1015,12 +1015,12 @@ test('G25 — mobile flow distinguishes a text message from the action on arriva
  await viewport(page)
 })
 
-test('G26 — mobile flow retains the computer mouse sense in an offline past-tense answer',async({page,context})=>{
+test('G26 — mobile flow retains the computer mouse sense in a past-tense answer',async({page,context})=>{
  const speech=await recordSpeech(page)
  const target="I've already tested the wireless mouse."
  const answer='I already tested the wireless mouse.'
  const q=await startTyped(page,2,4,target,'drill:task-already:wire-bluetooth')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1047,11 +1047,11 @@ test('G26 — mobile flow retains the computer mouse sense in an offline past-te
  await viewport(page)
 })
 
-test('G27 — mobile flow hears a whole forecast duration and retains the sentence offline',async({page,context})=>{
+test('G27 — mobile flow hears a whole forecast duration and retains the sentence',async({page,context})=>{
  const speech=await recordSpeech(page)
  const target="They say it'll be stormy for the next few days."
  const q=await startTyped(page,2,6,target,'drill:day-report:weather-storm')
- await context.setOffline(true)
+ await studyConnection(context)
  await expect(page.locator('.exercise')).toContainText('앞으로 며칠간은 폭풍우가 칠 거래요.')
  await page.getByLabel('내 답').fill(target)
  await button(page,'확인').click()
@@ -1079,7 +1079,7 @@ test('G28 — mobile flow reads the game Go in a registered hobby answer and kee
  const target='Have you tried playing Go?'
  const other='Have you ever tried playing Go?'
  const q=await startTyped(page,2,4,target,'drill:play-once:game-go')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(other)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1106,7 +1106,7 @@ test('G29 — mobile flow explains a mail carrier in a contracted and expanded a
  const target="We're reading a story about a mail carrier."
  const answer='We are reading a story about a mail carrier.'
  const q=await startTyped(page,2,5,target,'drill:people-reading:role-mail')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1134,7 +1134,7 @@ test('G30 — mobile flow treats a frying pan as one product in both price quest
  const target='How much is this frying pan?'
  const answer='How much does this frying pan cost?'
  const q=await startTyped(page,2,3,target,'drill:shop-price:shop-pan')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1160,7 +1160,7 @@ test('G31 — mobile flow reads a transit card correctly after moving the if cla
  const target='If you find my transit card, please call me.'
  const answer='Please call me if you find my transit card.'
  const q=await startTyped(page,2,6,target,'drill:object-call:mine-transit')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1187,7 +1187,7 @@ test('G32 — mobile flow reads back pain as a symptom and persists the contract
  const target='I have back pain.'
  const answer="I've got back pain."
  const q=await startTyped(page,2,3,target,'drill:symptom-state:symptom-back')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1212,7 +1212,7 @@ test('G33 — mobile flow distinguishes the two-night stay from two guests in on
  const speech=await recordSpeech(page)
  const target='How much would two nights in a room for two cost?'
  const q=await startTyped(page,2,5,target,'drill:stay-two:book-room')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(target)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1234,11 +1234,11 @@ test('G33 — mobile flow distinguishes the two-night stay from two guests in on
  await viewport(page)
 })
 
-test('G34 — mobile flow explains by heart as a unit and keeps a phrase answer offline',async({page,context})=>{
+test('G34 — mobile flow explains by heart as a unit and keeps a phrase answer',async({page,context})=>{
  const speech=await recordSpeech(page)
  const target='theme song'
  const q=await startTyped(page,2,2,target,'phrase:theme-song')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(target)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1264,7 +1264,7 @@ test('G35 — mobile flow keeps a two-clause Lv.7 question with its alternative 
  const target='Does this bus stop at the museum, or do I need to change buses downtown?'
  const answer='Does this bus stop at the museum, or do I have to change buses downtown?'
  const q=await startTyped(page,2,7,target,'lesson:voyage-bus')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1289,12 +1289,12 @@ test('G35 — mobile flow keeps a two-clause Lv.7 question with its alternative 
  expect((await current(page)).queue[0]).toEqual(q)
  await viewport(page)
 })
-test('G36 — mobile flow keeps the B1 save action in a paraphrase and after offline restore',async({page,context})=>{
+test('G36 — mobile flow keeps the B1 save action in a paraphrase and after restoring the lesson',async({page,context})=>{
  const speech=await recordSpeech(page)
  const target="I can't remember whether I saved the file or not."
  const answer="I don't remember if I saved the file."
  const q=await startTyped(page,3,6,target,'drill:task-forgot:doc-save')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(answer)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1342,7 +1342,7 @@ test('G38 — mobile flow puts a side dish on one of two separate checks',async(
  await expect(body).toContainText('hers · 그분의 계산서')
  await expect(body).toContainText('나머지 전부')
  await viewport(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  expect((await current(page)).queue[0]).toEqual(q)
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1372,7 +1372,7 @@ function checkReviewedWriting(title:string,id:string,lv:number,target:string,det
   const body=page.locator('.explain-body').first()
   for(const text of details)await expect(body).toContainText(text)
   await viewport(page)
-  await context.setOffline(true)
+  await studyConnection(context)
   await page.reload()
   expect((await current(page)).queue[0]).toEqual(q)
   await expect(page.locator('.result-label')).toHaveText('정답이에요!')
@@ -1408,7 +1408,7 @@ test('G44 — mobile flow shows who receives a standing ovation and requests the
  await expect(group).toContainText('관객들이 그녀에게 기립 박수를 보냈어요.')
  await expect(group).toContainText('her · 그녀에게')
  await viewport(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
  expect((await current(page)).queue[0]).toEqual(q)
@@ -1432,7 +1432,7 @@ function checkReviewedWord(title:string,grade:number,topic:string,id:string,sens
   await button(page,'예문 단어 보기').click()
   await expect(page.locator('main')).toContainText(detail)
   await viewport(page)
-  await context.setOffline(true)
+  await studyConnection(context)
   await page.reload()
   await expect(page.locator('.solution')).toContainText(sense)
   expect((await current(page)).queue[0]).toEqual(q)

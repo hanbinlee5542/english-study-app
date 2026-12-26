@@ -1,5 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
-import {waitForOfflinePack} from './offline'
+import {setPhoneOffline,studyConnection,waitForOfflinePack} from './offline'
 
 const button=(page:Page,name:string)=>page.getByRole('button',{name,exact:true})
 
@@ -107,7 +107,7 @@ test('V04 — a broken Korean voice falls back to text, then continues the Engli
  await expect(page.locator('.study-nav small')).toContainText('2 /')
  await expect(button(page,'일시 정지')).toBeVisible()
 })
-test('V01 — show the only voice, preview once and keep the preferred voice across offline use',async({page,context})=>{
+async function chooseOnlineVoice(page:Page){
  await page.setViewportSize({width:320,height:740})
  await page.addInitScript(()=>{
    const us=(name:string,localService:boolean)=>({name,voiceURI:name,lang:'en-US',localService})
@@ -144,19 +144,35 @@ test('V01 — show the only voice, preview once and keep the preferred voice acr
  await expect(page.getByText(/온라인 음성은 재생할 텍스트/)).toBeVisible()
  await button(page,'미리 듣기').click()
  await expect.poll(()=>sounds(page)).toEqual(['Ava','Taylor'])
- await context.setOffline(true)
+ return select
+}
+test('V01 — show the only voice, preview once and keep the preferred voice after reopening',async({page})=>{
+ const select=await chooseOnlineVoice(page)
+ await expect(select).toHaveValue('Taylor')
+ await page.reload()
+ await expect(page.getByText('Ava · 기기 내장')).toBeVisible()
+ await page.evaluate(()=>(window.speechSynthesis as unknown as {addNetwork:()=>void}).addNetwork())
+ await expect(select).toHaveValue('Taylor')
+ await expect(page.getByText(/Ava 음성으로 재생해요/)).toHaveCount(0)
+ await button(page,'미리 듣기').click()
+ await expect.poll(()=>sounds(page)).toEqual(['Taylor'])
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320)
+})
+test('V01 — a phone falls back to a device voice offline and restores the chosen voice on reconnect',{tag:'@phone-offline'},async({page,context})=>{
+ const select=await chooseOnlineVoice(page)
+ await setPhoneOffline(context,true)
  try{
    await expect(page.getByText(/Ava 음성으로 재생해요/)).toBeVisible()
    await button(page,'미리 듣기').click()
    await expect.poll(()=>sounds(page)).toEqual(['Ava','Taylor','Ava'])
- }finally{await context.setOffline(false)}
+ }finally{await setPhoneOffline(context,false)}
  await expect(select).toHaveValue('Taylor')
  await expect(page.getByText(/Ava 음성으로 재생해요/)).toHaveCount(0)
  await button(page,'미리 듣기').click()
  await expect.poll(()=>sounds(page)).toEqual(['Ava','Taylor','Ava','Taylor'])
  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(320)
 })
-test('C03, V04 — resume flashcards and listening independently after an offline reload',async({page,context})=>{
+test('C03, V04 — resume flashcards and listening independently after a reload',async({page,context})=>{
  await page.setViewportSize({width:320,height:690})
  await page.goto('/#words')
  await button(page,'표현 추가').click()
@@ -175,7 +191,7 @@ test('C03, V04 — resume flashcards and listening independently after an offlin
  await expect(card).toContainText('영어 보기')
  const secondBack=await word.innerText()
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  await expect(position).toHaveText('2 / 3')
  await expect(word).toHaveText(secondBack)
@@ -231,5 +247,5 @@ test('C03, V04 — resume flashcards and listening independently after an offlin
  await button(page,'카드').click()
  await expect(position).toHaveText('1 / 3')
  await expect(card).toContainText('뜻 보기')
- await context.setOffline(false)
+ await studyConnection(context,true)
 })

@@ -1,4 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
+import {setPhoneOffline} from './offline'
 
 const button=(page:Page,name:string)=>page.getByRole('button',{name,exact:true})
 const snapshot=async(page:Page,name:string)=>{
@@ -7,7 +8,7 @@ const snapshot=async(page:Page,name:string)=>{
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true)
 }
 
-test('mobile flow — tap through a custom lesson, resume the order offline and submit once',async({page,context})=>{
+test('mobile flow — tap through a custom lesson, resume the order offline and submit once',{tag:'@phone-offline'},async({page,context})=>{
  const errors:string[]=[]
  page.on('pageerror',e=>errors.push(e.message))
  await page.goto('/')
@@ -35,7 +36,7 @@ test('mobile flow — tap through a custom lesson, resume the order offline and 
  await expect(answer.getByRole('button')).toHaveCount(0)
  await add('I')
  await add('like')
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  try{
   await page.reload()
   await expect(answer.getByRole('button')).toHaveText(['I','like'])
@@ -55,7 +56,7 @@ test('mobile flow — tap through a custom lesson, resume the order offline and 
   await button(page,'홈으로').tap()
   await expect(page.getByText('1문제',{exact:true})).toBeVisible()
   expect(errors).toEqual([])
- }finally{await context.setOffline(false)}
+ }finally{await setPhoneOffline(context,false)}
 })
 
 test('mobile flow — touch targets remain usable after rotating the screen and opening a detail',async({page})=>{

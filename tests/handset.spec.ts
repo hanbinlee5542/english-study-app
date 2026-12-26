@@ -1,5 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
-import {waitForOfflinePack} from './offline'
+import {studyConnection,waitForOfflinePack} from './offline'
 import {seed,button,guest,coffee,sentence,wrong} from './studySetup'
 import type {Item} from '../src/domain/model'
 
@@ -56,7 +56,7 @@ test('M04 — mobile flow closes the top sheet then returns to the same reading 
  await page.setViewportSize({width:320,height:590})
  const session=await seed(page,'dictate',sentence,'dictate')
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await expect(button(page,'힌트 보기')).toBeVisible()
  await page.getByLabel('내 답').fill(wrong)
  await button(page,'확인').click()
@@ -117,7 +117,7 @@ test('M02, M05 — mobile flow keeps a draft and replays once after interrupted 
  const session=await seed(page,'dictate',sentence,'dictate')
  await expect(button(page,'힌트 보기')).toBeVisible()
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  const field=page.getByLabel('내 답')
  await field.fill('I like')
  await field.dispatchEvent('compositionstart')
@@ -408,7 +408,7 @@ test('U04, M02, M05 — mobile flow rotates mid-draft and retains the caret and 
   window.dispatchEvent(new Event('pageshow'))
  })
  await expect.poll(async()=>(await guest(page)).sessions[id].hints).toEqual(['길이'])
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  await expect(field).toHaveValue('맛있는 커피')
  await expect(page.locator('.hint-box')).toContainText('사용함')

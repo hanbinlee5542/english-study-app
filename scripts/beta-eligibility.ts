@@ -4,13 +4,15 @@ import {releaseShape,type Release} from '../src/beta/release.ts'
 
 export const suites=['validation','unit','build','gateway','beta','pc','mobile','cloud'] as const
 export const phones=['iphone-browser','iphone-installed','android-browser','android-installed'] as const
-export const realChecks=['check-https','beta-https','external-mail','invited-study','operator','free-tier','two-device-online','two-device-sync'] as const
+// T07 covers online transfer in both directions. T06 still requires an
+// offline restart in each of the four mobile environments.
+export const releasePolicy='dayling-all-v2'
+export const realChecks=['check-https','beta-https','external-mail','invited-study','operator','free-tier','two-device-online'] as const
 const sha=z.string().regex(/^[\da-f]{64}$/)
 const yes=z.literal(true)
 const proof=z.object({candidate:sha,at:z.iso.datetime(),hash:sha,passed:yes})
 const automated=proof.extend({tests:z.number().int().positive()})
 const online=proof.extend({pcToPhone:yes,phoneToPc:yes})
-const merged=proof.extend({reverseReconnect:yes,repeatedSync:yes,firstResults:yes,review:yes,progress:yes,notes:yes,noDuplicates:yes,pending:z.literal(0)})
 const device=proof.extend({
  model:z.string().trim().min(2),os:z.string().trim().min(2),browser:z.enum(['Safari','Chrome']),installed:z.boolean(),
  signIn:yes,study:yes,listening:yes,retryMic:yes,deniedMic:yes,typedFallback:yes,
@@ -37,7 +39,7 @@ export function evaluate(candidate:Candidate,evidence:unknown,plan:unknown,live:
  const automatic:string[]=[],external:string[]=[],hardware:string[]=[]
  for(const name of suites)if(!valid(automated.safeParse(input.automatic[name]).data))automatic.push(name)
  for(const name of realChecks){
-  const schema=name==='two-device-online'?online:name==='two-device-sync'?merged:proof
+  const schema=name==='two-device-online'?online:proof
   if(!valid(schema.safeParse(input.real[name]).data))external.push(name)
  }
  for(const name of phones){

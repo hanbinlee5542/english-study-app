@@ -28,14 +28,15 @@ export async function betaFixture(legacyTrial?:{localid:string,release:object}){
   create function auth.jwt() returns jsonb language sql stable as $$ select jsonb_build_object('session_id',current_setting('request.session_id',true)) $$;
   grant usage on schema auth to authenticated;
  `)
- for(const name of ['20261223133039_dayling_account_sync','20261223233643_dayling_exchange_page','20261224145000_invite_only_beta']){
+ for(const name of ['20261223133039_dayling_account_sync','20261223233643_dayling_exchange_page','20261224161959_invite_only_beta']){
   await db.exec(await readFile('supabase/migrations/'+name+'.sql','utf8'))
  }
  if(legacyTrial){
   await db.query("update dayling_private.beta_settings set trial=$1::jsonb,report=$2::jsonb",
    [JSON.stringify(legacyTrial.release),JSON.stringify({candidateId:legacyTrial.localid,deviceChecks:'online',deferred:['two-device-sync']})])
  }
- await db.exec(await readFile('supabase/migrations/20261226010724_dayling_formal_release.sql','utf8'))
+ await db.exec(await readFile('supabase/migrations/20261226012422_dayling_formal_release.sql','utf8'))
+ await db.exec(await readFile('supabase/migrations/20261226025137_dayling_mobile_offline_checks.sql','utf8'))
  const value=async<T=unknown>(sql:string,params:unknown[]=[]) =>
   (await db.query<{v:T}>('select '+sql+' as v',params)).rows[0]?.v
  async function set(actor:Actor|'service_role'|'anon'|'root'){

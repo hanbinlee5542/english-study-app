@@ -1,4 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
+import {setPhoneOffline} from './offline'
 import {existsSync,readFileSync} from 'node:fs'
 import {unzipSync} from 'fflate'
 import {packTrack,tracksPerFile} from '../src/media/pack'
@@ -83,7 +84,7 @@ async function install(page:Page,s=state(),account=person){
    return ok({session})
   }
   if(!s.allowed||!route.request().headers().authorization)return ok({allowed:false},403)
-  if(url.pathname==='/api/access')return ok({allowed:true,release:s.opened?s.upgrade??release:null,admin:s.admin,channel:'beta',user:account.id,session:sid,now:Date.now()})
+  if(url.pathname==='/api/access')return ok({allowed:true,release:s.opened?s.upgrade??release:null,admin:s.admin,channel:url.hostname==='localhost'?'check':'beta',user:account.id,session:sid,now:Date.now()})
   const selected=s.upgrade??release
   const prefix='/api/audio/'+selected.id+'/'
   if(url.pathname.startsWith('/api/audio/')&&!url.pathname.startsWith(prefix)){
@@ -147,8 +148,8 @@ async function install(page:Page,s=state(),account=person){
  await webkitTransport(page)
  return s
 }
-async function requestCode(page:Page,email=person.email){
- await page.goto('/')
+async function requestCode(page:Page,email=person.email,start='/'){
+ await page.goto(start)
  await page.getByLabel('이메일',{exact:true}).fill(email)
  await button(page,'인증번호 받기').click()
 }
@@ -163,6 +164,24 @@ async function enter(page:Page,email=person.email){
  // the settings button can appear. Keep ordinary interactions on the short wait.
  await expect(button(page,'설정')).toBeVisible({timeout:25000})
 }
+test('T01 T06 the check account can identify the active build even if the version number is unchanged',async({page,baseURL})=>{
+ // On loopback, localhost selects the same role as the check address.
+ const site=new URL(baseURL!)
+ site.hostname='localhost'
+ const s=await install(page)
+ await requestCode(page,person.email,site.href)
+ await expect(page.getByText('기기 시험용',{exact:true})).toBeVisible()
+ await code(page)
+ await expect(button(page,'설정')).toBeVisible({timeout:25000})
+ await button(page,'설정').click()
+ const account=page.locator('#account')
+ await expect(account).toContainText('Dayling 시험용 · '+release.app+' ('+release.id.slice(0,8)+')')
+ await expect(account).not.toContainText(release.id)
+ await expect(button(page,'초대 관리')).toHaveCount(0)
+ await page.reload()
+ await expect(account).toContainText('('+release.id.slice(0,8)+')',{timeout:25000})
+ expect(s.requests).toBe(2)
+})
 test('V01 T04 media preview decodes MP3 or reports the Windows WebKit media limitation',async({page},info)=>{
  const s=await install(page)
  await page.addInitScript(()=>{
@@ -404,12 +423,87 @@ test('T05 verified grade range and selectors, private cache and no preview or ad
  await expect(page.getByText('이메일로 로그인',{exact:true})).toHaveCount(0)
  await expect(page.getByText('오프라인 이용 기한',{exact:false})).toBeVisible()
  await expect(page.locator('#account')).toContainText('Dayling 정식판 · '+release.app)
+ await expect(page.locator('#account')).not.toContainText(release.id.slice(0,8))
  await expect(page.locator('#account')).toContainText('Pre-A1 ~ C2')
 })
 
+// Use the packaged app, isolated accounts and a simulated speech API. These
+// runs exercise fallback and persistence, never the hardware evidence files.
+for(const retry of [false,true]){
+ test('T06 installed phone keeps one typed answer after '+(retry?'two transcripts and denial':'first-use denial'),{tag:'@phone-only'},async({page})=>{
+  test.setTimeout(90000)
+  await page.addInitScript(two=>{
+   const query=window.matchMedia.bind(window)
+   window.matchMedia=text=>query(text==='(display-mode: standalone)'?'(min-width: 1px)':text)
+   let calls=0
+   class Voice {
+    onstart?:()=>void
+    onresult?:(event:{results:{transcript:string}[][]})=>void
+    onerror?:(event:{error:string})=>void
+    onend?:()=>void
+    abort(){}
+    stop(){this.onend?.()}
+    start(){
+     const n=++calls
+     setTimeout(()=>{
+      if(!two||n>2){this.onerror?.({error:'not-allowed'});return}
+      this.onstart?.()
+      this.onresult?.({results:[[{transcript:n===1?'Hello':'Good morning'}]]})
+      this.onend?.()
+     },30)
+    }
+   }
+   Object.defineProperty(window,'SpeechRecognition',{value:Voice,configurable:true})
+  },retry)
+  const s=await install(page)
+  const attempts=()=>Object.keys(s.documents).filter(k=>k.startsWith('attempts/'))
+  await enter(page)
+  await button(page,'설정').click()
+  await expect(page.getByText('홈 화면 앱으로 실행 중',{exact:true})).toBeVisible()
+  await page.getByRole('link',{name:'홈',exact:true}).click()
+  await button(page,'말하기').click()
+  const mic=button(page,'말하기 시작')
+  await mic.click()
+  await button(page,'동의하고 말하기').click()
+  if(retry){
+   await expect(page.locator('.speech p')).toHaveText('Hello')
+   await mic.click()
+   await expect(page.locator('.speech p')).toHaveText('Good morning')
+   await mic.click()
+  }
+  await expect(page.locator('.speech p')).toContainText('마이크 접근이 꺼져')
+  await button(page,'입력 문제로 바꾸기').click()
+  const answer=page.locator('.exercise textarea')
+  await expect(answer).toHaveValue(retry?'Good morning':'')
+  expect(attempts()).toEqual([])
+  await answer.fill('An example sentence.')
+  await button(page,'확인').click()
+  const label=page.locator('.result-label')
+  await expect(label).toBeVisible()
+  const result=await label.innerText()
+  await page.evaluate(()=>{
+   window.dispatchEvent(new Event('pagehide'))
+   window.dispatchEvent(new Event('pageshow'))
+  })
+  await expect(label).toHaveText(result)
+  await expect.poll(attempts).toHaveLength(1)
+  const ids=attempts()
+  await page.reload({waitUntil:'domcontentloaded'})
+  await expect(label).toHaveText(result,{timeout:25000})
+  await button(page,'학습 나가기').click()
+  await button(page,'저장하고 나가기').click()
+  await expect(page.getByText('1문제',{exact:true})).toBeVisible()
+  await button(page,'설정').click()
+  await button(page,'지금 동기화').click()
+  await expect(page.locator('#account')).toContainText('미전송 0건')
+  expect(attempts()).toEqual(ids)
+  expect(s.requests).toBe(2)
+ })
+}
+
 async function offline(page:Page,s:State,value=true){
  s.offline=value
- await page.context().setOffline(value)
+ await setPhoneOffline(page.context(),value)
  await expect.poll(()=>page.evaluate(()=>navigator.onLine)).toBe(!value)
 }
 async function packageTime(page:Page){
@@ -429,7 +523,7 @@ async function packageTime(page:Page){
 async function ready(page:Page){
  await expect.poll(()=>page.evaluate(()=>globalThis.daylingAccess?.status().ready)).toBe(true)
 }
-test('T04 T08 installed entry reopens offline for 167h59 but blocks at 168h and leaves local input',async({page})=>{
+test('T04 T08 installed entry reopens offline for 167h59 but blocks at 168h and leaves local input', {tag:'@phone-offline'},async({page})=>{
  const s=await install(page)
  await enter(page)
  await ready(page)
@@ -453,7 +547,7 @@ test('T04 T08 installed entry reopens offline for 167h59 but blocks at 168h and 
  await expect(choice).toBeHidden()
  expect(await packageTime(page)).toBe(since)
 })
-test('T08 reconnect checks permission before uploading offline work, locks on refusal',async({page})=>{
+test('T08 reconnect checks permission before uploading offline work, locks on refusal', {tag:'@phone-offline'},async({page})=>{
  const s=await install(page)
  await enter(page)
  await ready(page)
@@ -640,7 +734,73 @@ test('T05 diagnostic respects the current release ceiling and avoids repeats',as
  await expect(ceiling).toHaveCount(0)
  expect(s.requests).toBe(2)
 })
-test('T07 two isolated browsers submit offline then reconnect in reverse order and preserve notes and first score',async({page,browser})=>{
+// Keep a real bidirectional round trip in the online desktop suite. No
+// connectivity override is applied to either browser context in this test.
+test('T07 PC and phone transfer a score and a note back and forth online without duplicating either',{tag:'@pc-online'},async({page,browser})=>{
+ test.setTimeout(100000)
+ const phone=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true})
+ const s=state()
+ const sync=async(p:Page)=>{
+  expect(await p.evaluate(()=>navigator.onLine)).toBe(true)
+  await button(p,'설정').click()
+  const before=s.syncs
+  await button(p,'지금 동기화').click()
+  await expect.poll(()=>s.syncs).toBeGreaterThan(before)
+  await expect(p.locator('#account')).toContainText('미전송 0건')
+  await expect(button(p,'지금 동기화')).toBeEnabled()
+  await p.getByRole('link',{name:'홈',exact:true}).click()
+ }
+ const openNote=async(p:Page)=>{
+  await p.getByRole('link',{name:'단어장',exact:true}).click()
+  await expect(p.locator('.entry-main')).toHaveCount(1)
+  await p.locator('.entry-main').click()
+ }
+ const oneScore=async(p:Page)=>{
+  await expect(p.getByText('1문제',{exact:true})).toBeVisible()
+  await expect(p.locator('.hero')).toContainText('1문제 완료')
+ }
+ try{
+  await install(page,s)
+  await enter(page)
+  await button(page,'학습 시작하기').click()
+  await expect(page.locator('.choices button')).toHaveCount(4)
+  const q=await currentWord(page)
+  const wrong=q.choices.findIndex(v=>v!==q.sense)
+  expect(wrong).toBeGreaterThanOrEqual(0)
+  await page.locator('.choices button').nth(wrong).click()
+  await button(page,'확인').click()
+  await button(page,'단어장에 저장').click()
+  await button(page,'학습 나가기').click()
+  await button(page,'저장하고 나가기').click()
+  await sync(page)
+  await install(phone,s)
+  await enter(phone)
+  await oneScore(phone)
+  await openNote(phone)
+  await phone.getByRole('button',{name:/폴더 · 메모 편집/}).click()
+  await phone.getByLabel('개인 메모').fill('휴대폰에서 저장한 메모')
+  await phone.getByRole('dialog').getByRole('button',{name:'단어장에 저장',exact:true}).last().click()
+  await sync(phone)
+  for(const p of [page,phone,page]){
+   await sync(p)
+   await oneScore(p)
+   await openNote(p)
+   await expect(p.getByText('휴대폰에서 저장한 메모',{exact:true})).toHaveCount(1)
+   await button(p,'닫기').click()
+   await p.getByRole('link',{name:'복습',exact:true}).click()
+   await button(p,'오답노트').click()
+   await expect(p.locator('.entry-main')).toHaveCount(1)
+   await expect(p.locator('.entry-main')).toContainText(q.sense)
+   await p.getByRole('link',{name:'홈',exact:true}).click()
+  }
+  const entries=(prefix:string)=>Object.entries(s.documents).filter(([k])=>k.startsWith(prefix+'/')).map(([,v])=>v)
+  expect(entries('attempts')).toMatchObject([{result:'wrong',item:q.item}])
+  expect(entries('meta')).toMatchObject([{memo:'휴대폰에서 저장한 메모'}])
+  expect(s.offline).toBe(false)
+ }finally{await phone.close()}
+})
+
+test('T07 two simulated phones submit offline then reconnect in reverse order and preserve notes and first score', {tag:'@phone-offline'},async({page,browser})=>{
  test.setTimeout(100000)
  const other=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true})
  const s=state()
@@ -913,7 +1073,7 @@ test('T04 T05 restores mixed backups without exposing reserved meanings, URL set
  await expect.poll(()=>JSON.stringify(s.documents)).toContain('나중에 다시 볼 메모')
  await expect.poll(()=>JSON.stringify(s.documents)).toContain('시험용 비공개 보기')
 })
-test('T04 T08 refuses a backward offline clock and does not expose a signed-out profile to a different user',async({page})=>{
+test('T04 T08 refuses a backward offline clock and does not expose a signed-out profile to a different user', {tag:'@phone-offline'},async({page})=>{
  const s=await install(page)
  await enter(page)
  await ready(page)

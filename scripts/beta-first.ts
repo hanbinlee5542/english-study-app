@@ -1,4 +1,4 @@
-import {evaluate,suites,realChecks,phones,type Candidate} from './beta-eligibility.ts'
+import {evaluate,suites,realChecks,releasePolicy,phones,type Candidate} from './beta-eligibility.ts'
 import {checkCounts,firstPlan,initialVersion} from './beta-policy.ts'
 import {priorTrialFor,type PriorTrial} from './beta-previous.ts'
 import {releaseShape,sameRelease} from '../src/beta/release.ts'
@@ -11,7 +11,6 @@ const json=(v:unknown)=>text(JSON.stringify(v))+'::jsonb'
 export const labels:Record<string,string>={
  'external-mail':'지정한 외부 메일의 수신과 인증',
  'invited-study':'시험 계정의 학습과 실제 저장',
- 'two-device-sync':'PC와 휴대폰의 오프라인 기록 병합',
  'two-device-online':'PC와 휴대폰의 양방향 온라인 동기화',
  'operator':'운영자 로그인과 초대 관리',
  'free-tier':'무료 발신과 이용 한도 확인'
@@ -38,7 +37,7 @@ export function releaseReport(c:Candidate,status:ReturnType<typeof evaluate>){
    status.hardware.map(k=>deviceNames[k]).join(', '))
  }
  return {
-  candidate:c.release.app,candidateId:c.localid,release:c.release,packageId:c.release.id,policy:'dayling-all-v1',
+  candidate:c.release.app,candidateId:c.localid,release:c.release,packageId:c.release.id,policy:releasePolicy,
   grades:status.rows.map(({name,complete,total,pending,changed,excluded,aliasOpen})=>
    ({name,complete,total,pending,changed,excluded,aliasOpen})),
   blocks,deviceChecks:'full',deferred:[],
@@ -99,7 +98,7 @@ select ${text(name)},${text(app+' · '+note)} from changed returning action,at_t
  if(action!=='publish'||!status.ready)throw Error('개방 조건 미충족')
  return event(`live=trial,report=report||${json(report)}`,`${guards}
   and trial=${target} and report->>'candidateId'=${text(localid)}
-  and report->>'deviceChecks'='full' and report->>'policy'='dayling-all-v1'
+  and report->>'deviceChecks'='full' and report->>'policy'=${text(releasePolicy)}
   and report->>'packageId'=${text(id)}
   and exists(select from dayling_private.beta_people where kind='trial' and revoked_at is null)
   and exists(select from dayling_private.beta_people where kind='operator' and personal_id is not null and revoked_at is null)

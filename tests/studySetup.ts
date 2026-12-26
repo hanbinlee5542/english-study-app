@@ -1,5 +1,5 @@
 import { expect,type Page } from '@playwright/test'
-import {waitForOfflinePack} from './offline'
+import {studyConnection,waitForOfflinePack} from './offline'
 import {unpack} from '../src/storage/parts'
 import { begin,setSession } from '../src/domain/session'
 import { emptyMeta,initialProfile,taskLabel,type Item,type Task,type Profile } from '../src/domain/model'
@@ -49,7 +49,7 @@ export async function seed(page:Page,type:Task,item=getItem(type),lead?:Task|{it
  return s.id
 }
 
-export async function restoreGuest(page:Page,profile:Profile,id:string,offlineStart=false){
+export async function restoreGuest(page:Page,profile:Profile,id:string,restoreStudy=false){
  await page.goto('/')
  await page.locator('.dashboard').waitFor()
  await page.evaluate(async(p)=>{
@@ -66,7 +66,7 @@ export async function restoreGuest(page:Page,profile:Profile,id:string,offlineSt
  // Replacing the whole document is how this fixture injects a lesson.
  // In the app the equivalent transition is a hash change in the same tab.
  await waitForOfflinePack(page)
- if(offlineStart)await page.context().setOffline(true)
+ if(restoreStudy)await studyConnection(page.context())
  await page.goto('/?fixture=1#study/'+id)
 }
 

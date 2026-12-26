@@ -6,12 +6,13 @@ import {checkAssetLimit,checkCounts,firstPlan,initialVersion} from './beta-polic
 import {releaseShape} from '../src/beta/release.ts'
 import {manifestId,previousPlan,priorTrialFor,workerReleases} from './beta-previous.ts'
 import {suites,phones,realChecks,evaluate} from './beta-eligibility.ts'
+import {currentLog,planExclusions,verificationId} from './beta-verification.ts'
 
 export const hash=x=>createHash('sha256').update(x).digest('hex')
 export const read=file=>readFileSync(file,'utf8')
 const json=file=>JSON.parse(read(file))
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',windowsHide:true}).trim()
-const sourcePaths=['src','scripts','public','content','tests','supabase','package.json','pnpm-lock.yaml','*.config.ts','tsconfig.json','index.html']
+const sourcePaths=['src','scripts','public','content','tests','supabase','package.json','pnpm-lock.yaml','*.config.ts','tsconfig.json','index.html',...planExclusions]
 export function candidate(){
  const {localid,path}=json('.local/candidate.json')
  if(!/^[0-9a-f]{64}$/.test(localid)||path!=='.local/editions/'+localid)throw Error('잘못된 후보 경로')
@@ -28,9 +29,9 @@ export function candidate(){
  if(fallback&&(!/^[0-9a-f]{64}$/.test(fallback.localid)||digests['restricted/'+fallback.release.id+'.zip']!==fallback.release.id))
   throw Error('기존 배포판이 포함되지 않았어요.')
  if(git('status','--porcelain','--untracked-files=all','--',...sourcePaths))throw Error('후보와 현재 소스가 달라요.')
- // Any change to app, release tooling or acceptance tests requires a new
- // candidate. Documentation-only commits do not alter the packaged sources.
- if(git('diff','--name-only',release.commit,'HEAD','--',...sourcePaths))throw Error('후보와 현재 소스가 달라요.')
+ // Changed package inputs always require a rebuild. Verification-only
+ // changes require fresh logs tied to the same immutable candidate.
+ if(git('diff','--no-renames','--name-only',release.commit,'HEAD','--',...sourcePaths))throw Error('후보와 현재 소스가 달라요.')
  const inventory=readdirSync(path+'/assets',{recursive:true,withFileTypes:true})
  for(const entry of inventory)if(!entry.isFile()&&!entry.isDirectory())throw Error('잘못된 배포 파일')
  const actual=inventory.filter(e=>e.isFile()).map(e=>relative(resolve(path+'/assets'),resolve(e.parentPath,e.name)).replaceAll('\\','/')).sort()
@@ -55,11 +56,12 @@ export function candidate(){
  }
  const folder=path+'/results'
  mkdirSync(folder,{recursive:true})
- return {source,folder,path,localid,release}
+ return {source,folder,path,localid,release,verification:verificationId()}
 }
 export function writeResult(c,name,tests,log){
  if(!suites.includes(name)||!Number.isSafeInteger(tests)||tests<1)throw Error('시험 결과 없음')
- const proof={candidate:c.localid,at:new Date().toISOString(),passed:true,tests,hash:hash(readFileSync(log))}
+ if(!currentLog(read(log).split('\n',1)[0],c.localid,c.verification,name))throw Error('시험 로그의 대상이 달라요.')
+ const proof={candidate:c.localid,verification:c.verification,at:new Date().toISOString(),passed:true,tests,hash:hash(readFileSync(log))}
  writeFileSync(c.folder+'/'+name+'.json',JSON.stringify(proof,null,2))
 }
 export function receipts(c){
@@ -68,7 +70,8 @@ export function receipts(c){
   const file=folder+'/'+name+'.json',evidence=folder+'/'+name+ext
   if(!existsSync(file)||!existsSync(evidence))return []
   const record=json(file),bytes=readFileSync(evidence)
-  if(ext==='.log'&&!bytes.toString('utf8',0,65).startsWith(c.localid+' '))return []
+  if(ext==='.log'&&(record.verification!==c.verification||
+    !currentLog(bytes.toString('utf8',0,256).split('\n',1)[0],c.localid,c.verification,name)))return []
   return bytes.length&&record.hash===hash(bytes)?[[name,record]]:[]
  }))
  const prior=c.source.previous

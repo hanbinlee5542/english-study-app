@@ -28,7 +28,7 @@ pnpm run dev
 
 [개발 화면 열기](http://localhost:3000/) · 계정 연결용 환경 변수가 없어도 게스트 학습이 가능합니다.
 
-설치와 오프라인 사용을 확인하려면 다음 명령으로 설치용 빌드를 엽니다.
+설치용 화면을 확인하려면 다음 명령으로 설치용 빌드를 엽니다.
 
 ```sh
 pnpm run build
@@ -53,9 +53,9 @@ pnpm run preview
 | `pnpm run typecheck` | 앱 코드와 테스트의 TypeScript 타입 검사 |
 | `pnpm test` | 채점, 복습, 저장, 자료 검수, 로컬 데이터베이스 권한 |
 | `pnpm run build` | 검수와 타입 검사, 설치용 코드와 오프라인 파일 목록 생성 |
-| `pnpm run e2e` | Chrome에서 가입 없는 학습, 단어장, 복습, 접근성, 오프라인 재개 |
-| `pnpm run test:mobile` | Chrome과 WebKit의 휴대폰 화면 및 터치 시나리오 |
-| `pnpm run test:cloud` | 모의 인증과 동기화, 두 기기의 변경, 로그아웃, 계정 분리 |
+| `pnpm run e2e` | PC Chrome 온라인 학습, 단어장, 복습, 접근성, 재실행 |
+| `pnpm run test:mobile` | Chrome과 WebKit의 휴대폰 화면, 터치, 오프라인 재실행 |
+| `pnpm run test:cloud` | 모의 인증과 동기화, 휴대폰 기록 병합, 로그아웃, 계정 분리 |
 | `pnpm run test:connection` | 설정된 Supabase의 인증 서비스 응답과 게스트 접근 제한 |
 
 브라우저 테스트에는 Chrome이 필요합니다. 모바일 테스트용 WebKit은 `pnpm exec playwright install webkit`으로 준비합니다. `e2e`와 `test:mobile`은 빌드 후 미리보기 서버를 종료한 상태에서 차례로 실행합니다. 두 테스트 모두 자체 서버를 시작합니다.

@@ -6,15 +6,17 @@
 
 ## 사용자 흐름
 
+**시험 환경**  PC에서는 인터넷 연결을 유지한다. 아래에서 연결을 끊거나 오프라인에서 재실행하는 단계는 휴대폰에만 적용한다. 공통 학습·저장 검사에서 PC는 온라인으로 다시 연다. 자동 검사 결과와 실기기 관찰은 [지인 전용 출시 기준](beta-operations.md)에 따라 구분한다.
+
 | 번호 | 확인할 결과 | 자동 검사 |
 | --- | --- | --- |
 | A01 | 새 브라우저에서 홈의 학습 버튼을 누른다. 두 번째 문제의 임시 답안과 힌트는 다시 시작해도 남고 네 번째 문제에서 새로고침하면 같은 위치로 돌아온다. | [journey.spec.ts](../tests/journey.spec.ts) |
 | A02 | 10개 중 두 번 틀리고 한 번 힌트를 쓰면 최초 정답률은 70%다. 틀린 두 문제를 보충해도 분모는 10이고 재도전 성공은 2회다. | [learning.test.ts](../tests/learning.test.ts), [report.test.ts](../tests/report.test.ts) |
 | A03 | 같은 단어에서도 듣기만 틀리면 해당 영역을 복습한다. 이후 별도 세트에서 두 차례 독립적으로 맞히면 졸업하고 다시 틀리면 오답노트로 돌아간다. | [practice.spec.ts](../tests/practice.spec.ts), [learning.test.ts](../tests/learning.test.ts) |
 | A04 | 재생이 막히거나 마이크를 거절해도 오답으로 남지 않는다. 연속 듣기가 중단되면 마지막 위치에서 다시 듣는다. | [voice.test.ts](../tests/voice.test.ts), [player.spec.ts](../tests/player.spec.ts), [practice.spec.ts](../tests/practice.spec.ts) |
-| A05 | 두 브라우저가 같은 계정으로 한 문제를 열고 연결을 끊는다. 서로 다른 답을 낸 뒤 나중에 답한 쪽부터 연결한다. 두 응답이 모두 남고 첫 답만 집계된다. 여러 번 다시 동기화해도 같다. | 모의 인증과 기기 전송은 [cloud.spec.ts](../tests/cloud.spec.ts), 로컬 SQL과 병합은 [sync.test.ts](../tests/sync.test.ts) |
+| A05 | 같은 계정으로 PC와 휴대폰에서 온라인으로 풀이를 주고받는다. 다시 동기화해도 오답과 진도가 중복되지 않고 양쪽 모두 미전송 0건이다. | [정식판 온라인 왕복](../tests/beta.e2e.ts), [휴대폰 모의 병합](../tests/cloud.spec.ts), [저장 및 병합 규칙](../tests/sync.test.ts) |
 | A06 | 메모가 있는 항목을 공유 미리보기에서 확인하고 다른 계정으로 가져온다. 메모와 진도가 전송되지 않고 사본 편집은 원본에 영향을 주지 않는다. | [library.spec.ts](../tests/library.spec.ts), [cloud.spec.ts](../tests/cloud.spec.ts) |
-| A07 | 준비한 영작 문제를 중단하고 인터넷을 끊는다. 새로고침 후 다시 풀고 백업한다. 테스트 프로필을 초기화하고 백업을 복원하면 풀이와 세트 기록이 일치한다. | [journey.spec.ts](../tests/journey.spec.ts), [preferences.spec.ts](../tests/preferences.spec.ts) |
+| A07 | 휴대폰에서 준비한 영작 문제를 중단하고 연결을 끊는다. 새로고침 후 다시 풀고 백업한다. 테스트 프로필을 초기화하고 백업을 복원하면 풀이와 세트 기록이 일치한다. | [journey.spec.ts](../tests/journey.spec.ts), [preferences.spec.ts](../tests/preferences.spec.ts) |
 | A08 | 320px 화면에서 다크 모드와 200% 글자 크기로 장문을 풀고 키보드로 다음 문제까지 이동한다. 문장과 버튼이 잘리지 않고 결과가 글자로도 보인다. | [accessibility.spec.ts](../tests/accessibility.spec.ts), [journey.spec.ts](../tests/journey.spec.ts), [stats.spec.ts](../tests/stats.spec.ts) |
 | A09 | 11종의 문제에서 첫 답과 재도전을 확인한다. 사전 등록되지 않은 유사 표현은 스스로 비교할 수 있다. 선택형 기기 모델의 의견은 점수를 바꾸지 않는다. | [practice.spec.ts](../tests/practice.spec.ts), [comparison.test.ts](../tests/comparison.test.ts), [hints.test.ts](../tests/hints.test.ts) |
 
@@ -120,6 +122,6 @@ pnpm run test:cloud
 ## 출시 전에 직접 확인할 항목
 
 - **A04**는 iPhone Safari와 Android Chrome에서 설치 전후 각각 [마이크와 음성 시험](audio.md)을 진행한다. 실제 키보드, 잠금 화면에서의 음성 중단과 재개, 홈 화면 설치, 운영체제 알림과 [오프라인 자료](offline.md)를 확인한다.
-- **A05**는 [계정 연결](cloud.md)을 마친 시험용 계정으로 PC와 휴대폰에서 반복한다. 이메일을 실제로 받고 로그인한 뒤 개인 자료가 없는 세트를 사용한다. 메모도 두 기기에서 다르게 편집해 사본이 보존되는지 확인한다.
+- **A05**는 [계정 연결](cloud.md)을 마친 시험용 계정으로 온라인에서 PC → 휴대폰과 휴대폰 → PC 순서로 진행한다. 각 방향의 학습 수와 미전송 건수, 서버 합계를 확인한다. 메모 충돌과 늦게 도착한 풀이의 병합은 격리된 자동 시험으로 재현한다.
 - **A09**는 [기기 모델을 사용할 수 있는 환경](local-ai.md)에서 선택형 문장 비교를 점검한다. 모델이 없는 환경에서도 직접 비교와 다음 문제 이동이 동작해야 한다.
 - 콘텐츠의 자동 점검으로 번역의 자연스러움이나 실제 학습 난이도를 판정할 수는 없다. 공개 전에는 수준별 문장, 다의어 문맥과 유사 답안을 사람이 읽고 확인한다.

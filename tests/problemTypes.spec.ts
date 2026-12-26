@@ -1,5 +1,5 @@
 import {test,expect,type Locator} from '@playwright/test'
-import {waitForOfflinePack} from './offline'
+import {studyConnection,waitForOfflinePack} from './offline'
 import {button,guest,restoreGuest,seed,sentence} from './studySetup'
 import {begin,setSession} from '../src/domain/session'
 import {emptyMeta,initialProfile,taskTypes,type Item} from '../src/domain/model'
@@ -63,6 +63,62 @@ for(const type of taskTypes)test('U09, F03 — mobile flow checks available hint
  expect(Object.keys((await guest(page)).attempts)).toHaveLength(1)
 })
 
+test('U09, F03 — mobile flow keeps hint controls still when narration finishes',{tag:'@phone-only'},async({page})=>{
+ await page.setViewportSize({width:390,height:780})
+ const id=await seed(page,'write')
+ // Complete speech precisely between aiming for a tip and touching it.
+ await page.evaluate(async()=>{
+  await document.fonts.ready
+  window.speechSynthesis.speak=u=>{
+   u.onstart?.({} as SpeechSynthesisEvent)
+   window.addEventListener('finish-hint',()=>u.onend?.({} as SpeechSynthesisEvent),{once:true})
+  }
+ })
+ await button(page,'힌트 보기').tap()
+ const chips=page.locator('.hint-box .chips button')
+ const layout=()=>chips.evaluateAll(buttons=>buttons.map(b=>{
+  const r=b.getBoundingClientRect()
+  return [r.x+scrollX,r.y+scrollY,r.width,r.height]
+ }))
+ const first=await layout()
+ await button(page,'첫 글자').tap()
+ await expect(button(page,'다음 글자')).toBeVisible()
+ const next=await layout()
+ for(const label of ['다음 글자','글자 수','단어 공개'])await button(page,label).tap()
+ const tip=button(page,'학습 팁')
+ const listen=button(page,'발음 듣기')
+ const stop=button(page,'힌트 재생 중지')
+ for(const width of [390,320,360,375,412,430]){
+  await page.setViewportSize({width,height:780})
+  const initial=await layout()
+  await listen.tap()
+  await expect(stop).toBeVisible()
+  await expect(listen).toHaveCount(0)
+  if(width===390)await button(page,'문법').tap()
+  const playing=await layout()
+  const point=await tip.evaluate(el=>{
+   const r=el.getBoundingClientRect()
+   return {x:r.left+r.width/2,y:r.top+r.height/2}
+  })
+  await page.evaluate(()=>window.dispatchEvent(new Event('finish-hint')))
+  await expect(listen).toBeVisible()
+  await expect(stop).toHaveCount(0)
+  if(width===390){
+   const target=await page.evaluate(({x,y})=>document.elementFromPoint(x,y)?.closest('button')?.innerText,point)
+   expect(target).toBe('학습 팁')
+   await page.touchscreen.tap(point.x,point.y)
+   await expect.poll(async()=>(await guest(page)).sessions[id].hints.at(-1)).toBe('팁')
+  }
+  expect(playing).toEqual(initial)
+  expect(await layout()).toEqual(initial)
+ }
+ expect(next).toEqual(first)
+ expect(Object.keys((await guest(page)).attempts)).toHaveLength(0)
+ await expect(page.locator('.result-label')).toHaveCount(0)
+ await button(page,'정답 보기').tap()
+ await expect.poll(async()=>Object.values((await guest(page)).attempts)).toMatchObject([{result:'revealed'}])
+})
+
 test('P03, M06, U09 — mobile flow can read and select the last long answer at 200% text',async({page})=>{
  await page.setViewportSize({width:320,height:680})
  const options=[
@@ -120,7 +176,7 @@ test('P05, M05, U04 — mobile flow treats repeated words separately on resume a
  await expect.poll(async()=>(await guest(page)).sessions[id].order.length).toBe(4)
  const before=(await guest(page)).sessions[id].order
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  await expect(chosen.getByRole('button')).toHaveText(['I','that','you','know'])
  expect((await guest(page)).sessions[id].order).toEqual(before)
@@ -154,7 +210,7 @@ test('P11, U09 — mobile flow never grades an unavailable picture and can save 
  await button(page,'채점 없이 나가기').click()
  await expect(button(page,'이어서 학습하기')).toBeVisible()
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  await button(page,'이어서 학습하기').click()
  await button(page,'입력 문제로 바꾸기').click()
@@ -258,7 +314,7 @@ test('U05, P08, V06 — mobile flow cannot score an unheard choice, and can swit
  await expect.poll(async()=>Object.values((await guest(page)).attempts).map(a=>a.type)).toEqual(['choice','choice'])
  expect((await guest(page)).sessions[id].queue[1].backup).toBe('listen')
 })
-for(const revised of [false,true])test('M05, D05 — mobile flow resumes the '+(revised?'revised':'original')+' word order after a lesson edit offline',async({page})=>{
+for(const revised of [false,true])test('M05, D05 — mobile flow resumes the '+(revised?'revised':'original')+' word order after a lesson edit',async({page})=>{
  await page.setViewportSize({width:320,height:660})
  const entry:Item={id:'drill:task-next:study-chapter',level:4,grade:2,topic:'학교',
   en:revised?"I'll read the next chapter after that.":"I'll read the next chapter next.",

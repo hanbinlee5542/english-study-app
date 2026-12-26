@@ -1,5 +1,7 @@
 import {expect,it} from 'vitest'
+import {readdirSync,readFileSync} from 'node:fs'
 import {evaluate,realChecks,suites,phones,type Candidate} from '../scripts/beta-eligibility'
+import {currentLog,planExclusions,verificationId} from '../scripts/beta-verification'
 import {gradeNames} from '../scripts/beta-policy'
 import {betaFixture} from './betaFixture'
 import {firstStatement} from '../scripts/beta-first'
@@ -13,6 +15,31 @@ const candidate={
   pending:0,changed:0,excluded:0,aliases:0,aliasOpen:0,issued:10}))}
 } satisfies Candidate
 const legacy={...candidate,localid:'e'.repeat(64),release:{...candidate.release,scope:'intro' as const,id:'b'.repeat(64),app:'0.1.0-beta.previous'}}
+it('T06 T07 keeps every browser connectivity switch inside the phone guard',()=>{
+ const files=readdirSync('tests',{recursive:true,encoding:'utf8'}).filter(name=>/\.[cm]?[jt]sx?$/.test(name))
+ // Include custom fixtures such as the service-worker upgrade workflow.
+ const direct=files.filter(name=>/\.setOffline\s*\(/.test(readFileSync('tests/'+name,'utf8')))
+ expect(direct).toEqual(['offline.ts'])
+})
+it('T01 binds each automatic result to the exact package, suite and verification plan',()=>{
+ const same=verificationId()
+ const changed=verificationId(key=>Buffer.from(key+'/changed'))
+ expect(same).not.toBe(changed)
+ const fake=(key:string)=>Buffer.from(key)
+ const base=verificationId(fake)
+ const paths=planExclusions.map(path=>path.replace(':(top,exclude,literal)',''))
+ expect(new Set(paths).size).toBe(paths.length)
+ for(const name of paths){
+  expect(name).toMatch(/^(?:scripts\/(?:beta-(?:candidate|regression|eligibility|first|verification)|check-beta-browsers)\.(?:ts|mjs)|supabase\/migrations\/\d+_dayling_mobile_offline_checks\.sql|tests\/[A-Za-z]+(?:\.(?:e2e|spec|test))?\.ts|playwright(?:\.[a-z]+)?\.config\.ts)$/)
+  expect(verificationId(key=>fake(key+(key===name?' edited':'')))).not.toBe(base)
+ }
+ const log=[localid,'2026-01-01T00:00:00.000Z','unit',same].join(' ')
+ expect(currentLog(log,localid,same,'unit')).toBe(true)
+ expect(currentLog(log,localid,same,'pc')).toBe(false)
+ expect(currentLog(log,localid,changed,'unit')).toBe(false)
+ expect(currentLog(log,legacy.localid,same,'unit')).toBe(false)
+ expect(currentLog(log.split(' ').slice(0,3).join(' '),localid,same,'unit')).toBe(false)
+})
 it('T01 accepts a distinct closed trial from either scope only when staging an all-grade v1.0.0',()=>{
  const prior={localid,release:candidate.release}
  const next={...candidate.release,id:'a'.repeat(64)}
@@ -26,15 +53,13 @@ it('T01 accepts a distinct closed trial from either scope only when staging an a
 const proof={candidate:localid,at:'2020-01-01T00:00:00.000Z',passed:true,hash:'3'.repeat(64)}
 const verified={
  automatic:Object.fromEntries(suites.map(k=>[k,{...proof,tests:10}])),
- real:Object.fromEntries(realChecks.map(k=>[k,{...proof,...k==='two-device-online'?{pcToPhone:true,phoneToPc:true}:
-   k==='two-device-sync'?{reverseReconnect:true,repeatedSync:true,firstResults:true,review:true,progress:true,notes:true,noDuplicates:true,pending:0}:{}}])),
+ real:Object.fromEntries(realChecks.map(k=>[k,{...proof,...k==='two-device-online'?{pcToPhone:true,phoneToPc:true}:{}}])),
  devices:Object.fromEntries(phones.map(k=>[k,{...proof,model:'fixture',os:'fixture',browser:k.startsWith('iphone')?'Safari':'Chrome',
   installed:k.endsWith('installed'),signIn:true,study:true,listening:true,retryMic:true,deniedMic:true,typedFallback:true,
   resume:true,offline:true,silentMedia:k.startsWith('iphone')}]))
 }
 function onlineEvidence(){
  const real:Record<string,unknown>={...verified.real,'offline-deferral':{...proof,status:'deferred',scope:'first-intro'}}
- delete real['two-device-sync']
  return {...verified,real,devices:{...verified.devices,'iphone-installed':{...verified.devices['iphone-installed'],offline:'deferred'}}}
 }
 it('T01 rejects partial, mislabeled, rounded and out-of-date inventory before the server is changed',()=>{
@@ -49,10 +74,10 @@ it('T01 rejects partial, mislabeled, rounded and out-of-date inventory before th
   expect(()=>firstStatement('publish',test,verified)).toThrow()
  }
 })
-it('T06 T07 requires offline, bidirectional sync, mic retry, fallback and iPhone silent media on the current candidate',()=>{
+it('T06 T07 requires mobile offline restarts, online transfers, mic retry, fallback and iPhone silent media',()=>{
  const old=evaluate(candidate,onlineEvidence(),first,null)
  expect(old.ready).toBe(false)
- expect(old.external).toContain('two-device-sync')
+ expect(old.external).toEqual([])
  expect(old.hardware).toContain('iphone-installed')
  for(const name of phones){
   for(const key of ['signIn','study','listening','retryMic','deniedMic','typedFallback','resume','offline',
@@ -62,13 +87,29 @@ it('T06 T07 requires offline, bidirectional sync, mic retry, fallback and iPhone
    expect(evaluate(candidate,evidence,first,null).hardware).toEqual([name])
   }
  }
- for(const name of ['two-device-sync','two-device-online']){
-  for(const key of Object.keys(verified.real[name]).filter(k=>!(k in proof))){
-   const evidence=structuredClone(verified)
-   Object.assign(evidence.real[name],{[key]:key==='pending'?1:false})
-   expect(evaluate(candidate,evidence,first,null).external).toEqual([name])
-  }
+ expect(realChecks).toEqual(['check-https','beta-https','external-mail','invited-study','operator','free-tier','two-device-online'])
+ for(const key of ['pcToPhone','phoneToPc']){
+  const evidence=structuredClone(verified)
+  Object.assign(evidence.real['two-device-online'],{[key]:false})
+  // A retired service record cannot stand in for a missing online direction.
+  Object.assign(evidence.real,{'two-device-sync':proof})
+  expect(evaluate(candidate,evidence,first,null).external).toEqual(['two-device-online'])
+  expect(()=>firstStatement('publish',candidate,evidence)).toThrow()
  }
+})
+it('T06 T07 retains real Galaxy evidence while both iPhone environments stay mandatory',()=>{
+ const devices={'android-browser':verified.devices['android-browser']}
+ const result=evaluate(candidate,{...verified,devices},first,null)
+ expect(result).toMatchObject({ready:false,automatic:[],external:[],hardware:['iphone-browser','iphone-installed','android-installed']})
+ const trial=firstStatement('trial',candidate,{...verified,devices})
+ expect(trial).not.toMatch(/two-device-sync|오프라인 기록 병합/)
+ expect(trial).toContain('휴대폰 종합 시험 1 / 4')
+ expect(trial).toContain('dayling-all-v2')
+ expect(()=>firstStatement('publish',candidate,{...verified,devices})).toThrow()
+ const phonesPending={...devices,'android-installed':verified.devices['android-installed']}
+ expect(evaluate(candidate,{...verified,devices:phonesPending},first,null).hardware).toEqual(['iphone-browser','iphone-installed'])
+ expect(()=>firstStatement('publish',candidate,{...verified,devices:phonesPending})).toThrow()
+ expect(firstStatement('publish',candidate,verified)).not.toContain('two-device-sync')
 })
 it('T01 requires affirmative evidence matching all builds, actual devices and live services',()=>{
  const decide=(evidence:unknown)=>evaluate(candidate,evidence,first,null)
@@ -344,7 +385,7 @@ it('T01 a report with an omitted grade, deferral, missing service or new identit
   await set('root')
   await db.query(firstStatement('trial',candidate,verified))
   const report=await value<Record<string,unknown>>('(select report from dayling_private.beta_settings)')
-  expect(report).toMatchObject({policy:'dayling-all-v1',deviceChecks:'full',deferred:[],candidateId:localid})
+  expect(report).toMatchObject({policy:'dayling-all-v2',deviceChecks:'full',deferred:[],candidateId:localid,services:realChecks})
   const grades=report.grades as {name:string,total:number,complete:number}[]
   const bad=[
    {candidateId:'f'.repeat(64)},{candidate:'v1.0.1'},{packageId:'f'.repeat(64)},
@@ -352,8 +393,11 @@ it('T01 a report with an omitted grade, deferral, missing service or new identit
    ...['pending','changed','excluded'].map(k=>({grades:grades.map(r=>r.name==='A1'?{...r,[k]:1}:r)})),
    {grades:grades.map(r=>r.name==='B1'?{...r,total:0,complete:0}:r)},
    {deviceChecks:'online'},{deferred:['two-device-sync']},{devices:phones.slice(0,3)},
-   {services:realChecks.slice(0,-1)},{automatic:suites.slice(0,-1)},{blocks:['휴대폰 확인']},
-   {policy:'legacy'}
+   ...phones.map(key=>({devices:phones.filter(k=>k!==key)})),
+   ...realChecks.map(key=>({services:realChecks.filter(k=>k!==key)})),
+   {services:[...realChecks,'two-device-sync']},{services:[...realChecks.slice(0,-1),'free-tier']},
+   {automatic:suites.slice(0,-1)},{blocks:['휴대폰 확인']},
+   {policy:'dayling-all-v1'},{policy:'legacy'}
   ]
   for(const change of bad){
    await expect(db.query('update dayling_private.beta_settings set live=trial,report=$1::jsonb',
@@ -361,6 +405,44 @@ it('T01 a report with an omitted grade, deferral, missing service or new identit
   }
   expect(await value('(select live is null from dayling_private.beta_settings)')).toBe(true)
   expect(await value("(select count(*)::int from dayling_private.beta_events where action='publish')")).toBe(0)
+ }finally{await db.close()}
+},40000)
+
+it('T07 refreshes the same closed trial under the new policy without moving its initial score or enrolment',async()=>{
+ const {db,set,enter,owner,tester,exchange,manage,person,access,value,code}=await betaFixture()
+ const partial={...verified,devices:{'android-browser':verified.devices['android-browser']}}
+ const stage=firstStatement('trial',candidate,partial),open=firstStatement('publish',candidate,verified)
+ const student=person('held@example.test')
+ const run=async(sql:string)=>{
+  await set('root')
+  return (await db.query<{action:string}>(sql)).rows.map(row=>row.action)
+ }
+ try{
+  await enter(owner)
+  await manage('enroll',student.name)
+  expect(await run(stage)).toEqual(['trial'])
+  await enter(tester)
+  await exchange(tester,{'attempts/first':{n:1}})
+  await set('root')
+  const settings='dayling_private.beta_settings'
+  const proof=await value<Record<string,unknown>>('(select report from '+settings+')')
+  expect(proof).toMatchObject({beforeAttempts:0,devices:['android-browser'],services:realChecks})
+  // A report from before the checklist change remains closed until refreshed.
+  const old={...proof,policy:'dayling-all-v1',blocks:['old report']}
+  await db.query('update '+settings+' set report=$1::jsonb',[JSON.stringify(old)])
+  expect(await run(open)).toEqual([])
+  expect(await run(stage)).toEqual(['trial'])
+  expect(await value('(select report from '+settings+')')).toEqual(proof)
+  expect(await value('(select live is null from '+settings+')')).toBe(true)
+  expect(await value('(select count(*)::int from dayling_private.dayling_documents)')).toBe(1)
+  for(const role of ['anon','authenticated']){
+   expect(await value("has_function_privilege($1::name,'dayling_private.dayling_release_ready(jsonb,jsonb,boolean)','execute')",[role])).toBe(false)
+  }
+  expect(await code('begin',student,student.id)).toBe('denied')
+  expect(await run(firstStatement('trial',candidate,verified))).toEqual(['trial'])
+  expect(await run(open)).toEqual(['publish'])
+  await enter(student)
+  expect((await access(student)).release).toEqual(candidate.release)
  }finally{await db.close()}
 },40000)
 

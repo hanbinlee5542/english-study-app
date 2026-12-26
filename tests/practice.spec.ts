@@ -1,5 +1,5 @@
 import { test,expect,type Page } from '@playwright/test'
-import {waitForOfflinePack} from './offline'
+import {studyConnection,waitForOfflinePack} from './offline'
 import {scenes} from '../src/content/scenes'
 import {seed,button,restoreGuest,guest,word,sentence,getItem,voice,wrong} from './studySetup'
 import { begin,setSession } from '../src/domain/session'
@@ -253,10 +253,10 @@ test('P11, F04 — illustration answer opens a grammar example and keeps the ver
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
  expect(Object.keys((await guest(page)).attempts)).toHaveLength(1)
 })
-test('R02 — suggest Easy, recalculate without a third attempt and preserve the selection offline',async({page,context})=>{
+test('R02 — suggest Easy, recalculate without a third attempt and preserve the selection',async({page,context})=>{
  await seed(page,'spelling')
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await answer(page,'spelling',true)
  await expect(button(page,'보통')).toHaveAttribute('aria-pressed','true')
  const note=page.locator('.review-date')
@@ -441,7 +441,7 @@ test('F02 — local advice is optional and can never change the self review or s
  const trigger=button(page,'이 기기의 AI로 비교')
  await expect(trigger).toBeVisible()
  expect(await calls(page)).toMatchObject({sessions:0,prompts:0})
- await page.context().setOffline(true)
+ await studyConnection(page.context())
  await trigger.click()
  await expect(page.locator('.on-device')).toContainText('핵심 뜻이 비슷해 보여요')
  expect(await calls(page)).toMatchObject({sessions:1,prompts:1,destroyed:1})
@@ -666,7 +666,7 @@ for(const type of ['spelling','write'] as const)test('C03 — bookmark folder fr
  expect(p.meta[item.id]).toMatchObject({saved:true,folder:'기본'})
  expect(Object.keys(p.attempts)).toHaveLength(1)
 })
-test('C06, D01 — legacy meanings survive dictionary updates, offline study, flashcards and an explicit change',async({page})=>{
+test('C06, D01 — legacy meanings survive dictionary updates, study, flashcards and an explicit change',async({page})=>{
  await page.setViewportSize({width:320,height:697})
  const item:Item={id:'base-dip',en:'dip',ko:'찍어 먹는 소스',level:1,topic:'음식',grade:3}
  const q=question(item,'meaning',[item])
@@ -703,12 +703,12 @@ test('C06, D01 — legacy meanings survive dictionary updates, offline study, fl
  expect(after.sessions[session.id].queue[0].sense).toBeUndefined()
 })
 
-test('F04, C06 — example dictionary shows only after submission, saves another sense and restores the reader offline',async({page,context})=>{
+test('F04, C06 — example dictionary shows only after submission, saves another sense and restores the reader',async({page,context})=>{
  await page.setViewportSize({width:320,height:696})
  const child:Item={id:'base-child',en:'child',ko:'아이',level:1,grade:0,topic:'일상'}
  await seed(page,'spelling',child)
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await expect(button(page,'예문 단어 보기')).toHaveCount(0)
  await page.getByLabel('내 답').fill('child')
  await button(page,'확인').click()
@@ -763,12 +763,12 @@ test('F04, C06 — example dictionary shows only after submission, saves another
  expect(Object.values(profile.attempts)).toHaveLength(1)
 })
 
-test('F04, C06 — alternate answers retain the submitted text, grammar and reading position offline',async({page,context})=>{
+test('F04, C06 — alternate answers retain the submitted text, grammar and reading position',async({page,context})=>{
  const home:Item={id:'lesson:housing-walk',en:"It's a ten-minute walk to the nearest subway station.",ko:'가장 가까운 지하철역까지 걸어서 10분이에요.',level:5,grade:3,topic:'일상'}
  await page.setViewportSize({width:320,height:690})
  await seed(page,'write',home)
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  const answer='The nearest subway station is a 10-minute walk away.'
  const alt=answer.replace('10','ten')
  await page.getByLabel('내 답').fill(answer)
@@ -823,12 +823,12 @@ test('F04, C06 — alternate answers retain the submitted text, grammar and read
  expect(Object.values(stored.attempts)).toHaveLength(1)
 })
 
-test('F04, C06 — save the contextual sense of get from a menu and reopen it offline',async({page,context})=>{
+test('F04, C06 — save the contextual sense of get from a menu and reopen it',async({page,context})=>{
  const latte:Item={id:'drill:order-get:iced-latte',en:'Can I get an iced latte?',ko:'아이스 라테 한 잔 주문할 수 있을까요?',level:4,topic:'음식',grade:1}
  await page.setViewportSize({width:320,height:675})
  const session=await seed(page,'write',latte)
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await answer(page,'write',true,latte)
  await button(page,'자세한 해설').click()
  await page.locator('.word-links').getByRole('button',{name:'get · 주문하다'}).click()
@@ -866,10 +866,10 @@ test('F04, C06 — save the contextual sense of get from a menu and reopen it of
  expect(Object.keys(p.attempts)).toHaveLength(1)
 })
 
-test('C03, F04 — open the saved word inside a sentence and return to the same feedback offline',async({page,context})=>{
+test('C03, F04 — open the saved word inside a sentence and return to the same feedback',async({page,context})=>{
  const session=await seed(page,'write')
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await answer(page,'write',true)
  await button(page,'단어장에 저장').click()
  await button(page,'폴더 변경').click()
@@ -908,7 +908,7 @@ for(const type of ['dictate','listen'] as const)test('P07, P08 — play an examp
  await page.setViewportSize({width:320,height:760})
  const id=await seed(page,type,bow)
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  const example=button(page,'예문으로 듣기')
  const single=button(page,'단어로 듣기')
  await expect(single).toHaveAttribute('aria-pressed','true')
@@ -1018,14 +1018,14 @@ for(const type of ['repeat','speak'] as const)test('V05, P09, P10 — recognized
  expect(attempts[0]).toMatchObject({result:'self',rating:3,selfOK:true,answer:'see'})
 })
 
-test('P07, F01 — contrast the changed amount and keep a correct date aligned after an offline reload',async({page,context})=>{
+test('P07, F01 — contrast the changed amount and keep a correct date aligned after a reload',async({page,context})=>{
  await page.setViewportSize({width:320,height:710})
  const amount:Item={
   id:'user-visits',en:'We counted two million three hundred thousand visits by June first.',
   ko:'우리는 6월 1일까지 방문 횟수가 230만 회인 것을 확인했어요.',level:6,topic:'내 자료',grade:3,
  }
  const id=await seed(page,'dictate',amount)
- await context.setOffline(true)
+ await studyConnection(context)
  await expect(page.locator('.exercise')).not.toContainText('two million')
  const first='We counted 2,500,000 visits by June 1.'
  await page.getByLabel('내 답').fill(first)
@@ -1060,12 +1060,12 @@ test('P07, F01 — contrast the changed amount and keep a correct date aligned a
   return [p.sessions[id].finished>0,Object.values(p.attempts).map(a=>a.result).sort()]
  }).toEqual([true,['correct','wrong']])
 })
-test('F04, C06 — mobile flow opens an infinitive and its own verb offline without moving the answer',async({page,context},testInfo)=>{
+test('F04, C06 — mobile flow opens an infinitive and its own verb without moving the answer',async({page,context},testInfo)=>{
  const flight:Item={id:'lesson:gate-layover',en:'Will an hour be enough to catch our connecting flight?',ko:'연결편을 타려면 한 시간이면 충분할까요?',level:6,grade:3,topic:'여행'}
  await page.setViewportSize({width:320,height:660})
  await seed(page,'write',flight)
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await page.getByLabel('내 답').fill(flight.en)
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')

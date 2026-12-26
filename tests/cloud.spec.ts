@@ -1,4 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
+import {setPhoneOffline} from './offline'
 import {readFile,writeFile,unlink,mkdir} from 'node:fs/promises'
 import {randomUUID} from 'node:crypto'
 import {initialProfile,emptyMeta,type Profile} from '../src/domain/model'
@@ -48,7 +49,7 @@ async function signin(page:Page,account=user){
  await page.getByLabel('인증 코드',{exact:true}).fill('123456')
  await button(page,'로그인').click()
 }
-test('D02–04 consent, isolated guest, two devices, offline recovery and logout',async({page,browser})=>{
+test('D02–04 consent, isolated guest, two phones, offline recovery and logout', {tag:'@phone-offline'},async({page,browser})=>{
  test.setTimeout(60000)
  const install=mockCloud()
  await install(page)
@@ -57,21 +58,21 @@ test('D02–04 consent, isolated guest, two devices, offline recovery and logout
  await signin(page)
  await button(page,'계정에 합치기').click()
  await expect(page.getByText(/미전송 0건/)).toBeVisible()
- const second=await browser.newPage()
+ const second=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true})
  await install(second)
  await second.goto('/')
  await signin(second)
  await expect(second.getByText(/미전송 0건/)).toBeVisible()
  await second.getByRole('link',{name:'단어장'}).click()
  await expect(second.locator('.entry-main')).toHaveCount(1)
- await second.context().setOffline(true)
+ await setPhoneOffline(second.context(),true)
  await second.locator('.entry-main').click()
  await second.getByRole('button',{name:/폴더 · 메모 편집/}).click()
  await second.getByLabel('개인 메모').fill('offline draft')
  await second.getByRole('dialog').getByRole('button',{name:'단어장에 저장',exact:true}).last().click()
  await button(second,'설정').click()
  await expect(second.getByText(/오프라인 ·/)).toBeVisible()
- await second.context().setOffline(false)
+ await setPhoneOffline(second.context(),false)
  await expect(second.getByText(/미전송 0건/)).toBeVisible()
  await button(page,'지금 동기화').click()
  await expect(page.getByText(/미전송 0건/)).toBeVisible()
@@ -756,7 +757,7 @@ test('D01, D02 — a delayed refresh opens an isolated guest and returns when th
  await expect(page.locator('.entry-main')).toHaveCount(1)
 })
 
-test('A05 — two offline answers to the same question reconnect in reverse order and round-trip without double counting',async({page,browser})=>{
+test('D03 — two simulated phones answering the same question offline reconnect in reverse order and round-trip without double counting', {tag:'@phone-offline'},async({page,browser})=>{
  test.setTimeout(60000)
  const phone=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true})
  const install=mockCloud()
@@ -801,7 +802,7 @@ test('A05 — two offline answers to the same question reconnect in reverse orde
    await goHome(p)
    await button(p,'이어서 학습하기').click()
    await expect(p.locator('.choices button')).toHaveCount(4)
-   await p.context().setOffline(true)
+   await setPhoneOffline(p.context(),true)
    await expect.poll(()=>p.evaluate(()=>navigator.onLine)).toBe(false)
   }
   expect(await phone.locator('.choices button').allTextContents()).toEqual(await page.locator('.choices button').allTextContents())
@@ -818,7 +819,7 @@ test('A05 — two offline answers to the same question reconnect in reverse orde
   expect(first.time).toBeLessThan(second.time)
   expect(first.answer).not.toBe(second.answer)
   for(const p of [phone,page]){
-   await p.context().setOffline(false)
+   await setPhoneOffline(p.context(),false)
    await synced(p)
   }
   for(const p of [phone,page,phone]){
@@ -832,7 +833,7 @@ test('A05 — two offline answers to the same question reconnect in reverse orde
    await expect(p.getByText('1문제',{exact:true})).toBeVisible()
   }
  }finally{
-  await page.context().setOffline(false)
+  await setPhoneOffline(page.context(),false)
   await phone.close()
  }
 })

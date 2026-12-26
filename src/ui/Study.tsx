@@ -298,6 +298,11 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
    {modal==='help'&&<Dialog title="키보드 단축키" close={()=>setModal(null)}><div className="stack">{[['답 확인 · 다음','Enter'],['보기 선택','1 – 4'],['음성 다시 듣기','Alt + P'],['힌트 열기','Alt + H'],['학습 나가기','Esc']].map(([a,b])=><div key={b} className="spread">{a}<kbd>{b}</kbd></div>)}<p className="sub">진단 중에는 힌트와 음성을 사용할 수 없어요.</p></div></Dialog>}
  </main>
 }
+// Size the control for either label, including at large text sizes. An
+// audio completion must never move “정답 보기” under a tap aimed at a hint.
+function hintLabel(active:boolean,idle:string,changed:string){
+ return <span className="hint-label" data-alternate={active?idle:changed}><span>{active?changed:idle}</span></span>
+}
 function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Question,expanded:boolean,setExpanded:(open:boolean)=>void,reveal:()=>void}){
  const {update,profile:p}=useApp()
  const hint=hintsFor(item,q)
@@ -328,10 +333,10 @@ function Hints({s,item,q,expanded,setExpanded,reveal}:{s:Session,item:Item,q:Que
  return <div className="hint-box">
   <button className="text-action" onClick={()=>setExpanded(!expanded)} aria-expanded={expanded}><Lightbulb size={17}/> {expanded?'힌트 닫기':'힌트 보기'}{s.hints.length>0&&' · 사용함'}</button>
   {expanded&&<div className="stack tight"><div className="chips">
-    {!!hint.letters.length&&<button onClick={()=>useHint('글자')} disabled={more>=hint.letters.length}>{more?'다음 글자':'첫 글자'}</button>}
+    {!!hint.letters.length&&<button onClick={()=>useHint('글자')} disabled={more>=hint.letters.length}>{hintLabel(more>0,'첫 글자','다음 글자')}</button>}
     {!!hint.length&&<button onClick={()=>useHint('길이')} disabled={has('길이')}>글자 수</button>}
     {!!hint.words.length&&<button onClick={()=>useHint('단어')} disabled={words>=hint.words.length}>단어 공개</button>}
-    {hint.audio&&<button onClick={playHint}>{audio==='playing'?'힌트 재생 중지':'발음 듣기'}</button>}
+    {hint.audio&&<button onClick={playHint}>{hintLabel(audio==='playing','발음 듣기','힌트 재생 중지')}</button>}
     {hint.meaning&&<button onClick={()=>useHint('뜻')} disabled={has('뜻')}>일부 뜻</button>}
     {hint.grammar&&<button onClick={()=>useHint('문법')} disabled={has('문법')}>문법</button>}
     {hint.example&&<button onClick={()=>useHint('예문')} disabled={has('예문')}>예문</button>}

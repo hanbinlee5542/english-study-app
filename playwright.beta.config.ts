@@ -7,9 +7,9 @@ export default defineConfig({
  outputDir:'.local/beta-results',expect:{timeout:9000},
  use:{baseURL:url,locale:'ko-KR',timezoneId:'Asia/Seoul',actionTimeout:12000,screenshot:'only-on-failure'},
  projects:[
-  {name:'desktop',use:{channel:'chrome'}},
-  {name:'phone',use:{...devices['Pixel 7'],browserName:'chromium',channel:'chrome'}},
-  {name:'safari-engine',use:{...devices['iPhone 15'],browserName:'webkit'}}
+  {name:'desktop',grepInvert:/@phone-(?:offline|only)/,use:{channel:'chrome'}},
+  {name:'phone',grepInvert:/@pc-online/,use:{...devices['Pixel 7'],browserName:'chromium',channel:'chrome'}},
+  {name:'safari-engine',grepInvert:/@pc-online/,use:{...devices['iPhone 15'],browserName:'webkit'}}
  ],
  globalSetup:'./scripts/test-beta-shell.mjs',reporter:'list'
 })

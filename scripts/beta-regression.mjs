@@ -12,11 +12,11 @@ const failures=[]
 if(run.some(key=>!suites.includes(key)))throw Error('지정한 시험이 없어요.')
 const executable=process.env.npm_execpath
 if(!executable)throw Error('pnpm run beta:verify 로 실행해 주세요.')
-console.log('Candidate',c.localid,c.release.app)
+console.log('Candidate',c.localid,c.release.app,'verification',c.verification)
 for(const name of run){
  const log=c.folder+'/'+name+'.log'
  const start=new Date().toISOString()
- writeFileSync(log,c.localid+' '+start+' '+name+'\n')
+ writeFileSync(log,c.localid+' '+start+' '+name+' '+c.verification+'\n')
  console.log('Start',name,start)
  const args=['run',commands[name]]
  const runner=/\.[cm]?js$/i.test(executable)?[process.execPath,executable]:[executable]
@@ -30,7 +30,8 @@ for(const name of run){
   child.stderr.on('data',chunk=>appendFileSync(log,chunk))
   child.on('close',resolve)
  })
- if(candidate().localid!==c.localid)throw Error('시험 중 후보 변경')
+ const now=candidate()
+ if(now.localid!==c.localid||now.verification!==c.verification)throw Error('시험 중 후보 또는 검사 계획 변경')
  const output=read(log).replace(/\x1B\[[0-9;]*m/g,'')
  const total=Number(output.match(/Running (\d+) tests using/)?.[1])
  const count=name==='build'?Number(code===0):Number(output.match(total?/^\s+(\d+) passed(?:\s+\(|\s*$)/m:/^\s*Tests\s+(\d+) passed(?:\s+\(|\s*$)/m)?.[1])
@@ -38,7 +39,7 @@ for(const name of run){
  if(!passed){
   failures.push(name)
   console.log('Hold',name,code)
-  if(name==='build'||name==='validation')break
+  if(name==='build'||name==='validation'||name==='unit')break
   continue
  }
  writeResult(c,name,count,log)

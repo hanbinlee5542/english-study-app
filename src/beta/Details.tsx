@@ -31,7 +31,9 @@ export function DeviceDetails(){
  const date=new Date(current.until).toLocaleString('ko-KR',{dateStyle:'medium',timeStyle:'short'})
  return <div className="stack tight">
   <hr/>
-  <strong>Dayling {current.channel==='check'?'시험용':'정식판'} · {current.version.app}</strong>
+  <strong>Dayling {current.channel==='check'?'시험용':'정식판'} · {current.version.app}
+   {current.channel==='check'&&<small> ({current.version.id.slice(0,8)})</small>}
+  </strong>
   <small>학습 자료 {current.version.content} · {current.version.scope==='intro'?'Pre-A1 ~ A2':'Pre-A1 ~ C2'}</small>
   <small>{current.ready?'오프라인 학습 준비 완료':'오프라인 저장 확인 필요'} · 미전송 {cloud.pending}건</small>
   <small>오프라인 이용 기한 {date}까지</small>

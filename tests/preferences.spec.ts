@@ -1,5 +1,5 @@
 import {test,expect,type Page} from '@playwright/test'
-import {waitForOfflinePack} from './offline'
+import {studyConnection,waitForOfflinePack} from './offline'
 import {readFile} from 'node:fs/promises'
 import {initialProfile,emptyMeta} from '../src/domain/model'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
@@ -157,7 +157,7 @@ test('L04 — show exact options for an empty set and undo a single filter chang
  await expect(search).toHaveValue('강기슭')
  await expect(button(page,'1문제 시작하기')).toBeEnabled()
 })
-test('L04, L05 — mobile flow previews the mix and rotates three tasks on one sense offline',async({page,context})=>{
+test('L04, L05 — mobile flow previews the mix and rotates three tasks on one sense',async({page,context})=>{
  await page.setViewportSize({width:320,height:685})
  await page.goto('/#learn/settings')
  await page.getByLabel('어휘 수준').selectOption('-2')
@@ -180,7 +180,7 @@ test('L04, L05 — mobile flow previews the mix and rotates three tasks on one s
  await page.evaluate(()=>{document.documentElement.style.fontSize='200%'})
  expect(await grouping.evaluate(el=>el.scrollWidth-el.clientWidth)).toBeLessThanOrEqual(1)
  await page.evaluate(()=>{document.documentElement.style.fontSize=''})
- await context.setOffline(true)
+ await studyConnection(context)
  await button(page,'무제한 시작하기').click()
  for(let n=0;n<4;n++){
    const task=n%3
@@ -340,7 +340,7 @@ test('mobile flow — jump between settings sections, keep account edits and ret
  await page.setViewportSize({width:1280,height:850})
  await expect(nav).toBeHidden()
 })
-test('L03, L04 — mobile flow keeps a selected subtopic, direct search and vocabulary band offline',async({page,context})=>{
+test('L03, L04 — mobile flow keeps a selected subtopic, direct search and vocabulary band',async({page,context})=>{
  await page.setViewportSize({width:320,height:720})
  await page.goto('/#learn')
  await page.getByLabel('어휘 수준').selectOption('-2')
@@ -366,7 +366,7 @@ test('L03, L04 — mobile flow keeps a selected subtopic, direct search and voca
  await button(page,'객관식').click()
  await button(page,'한국어 → 영어').click()
  await expect(button(page,'1문제 시작하기')).toBeEnabled()
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  await expect(branch).toHaveValue('취미/축구')
  await expect(grade).toHaveValue('2')
@@ -411,7 +411,7 @@ test('L04 — mobile flow can go up one topic and undo without resetting the oth
  await expect(branch).toHaveCount(0)
  await expect(button(page,'여행')).toHaveAttribute('aria-pressed','false')
 })
-test('L04, L05 — mobile flow narrows a fullwidth query to the reviewed form, then resumes offline',async({page,context})=>{
+test('L04, L05 — mobile flow narrows a fullwidth query to the reviewed form, then resumes',async({page,context})=>{
  await page.setViewportSize({width:320,height:720})
  await page.goto('/#learn')
  await page.getByLabel('어휘 수준').selectOption('-2')
@@ -433,7 +433,7 @@ test('L04, L05 — mobile flow narrows a fullwidth query to the reviewed form, t
  await expect(exact).toHaveAttribute('aria-pressed','true')
  await search.fill('  ＢＯＯＫＥＤ  ')
  await expect(page.locator('.study-matches')).toContainText('검색 결과 1개')
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  await expect(search).toHaveValue('  ＢＯＯＫＥＤ  ')
  await expect(exact).toHaveAttribute('aria-pressed','true')
@@ -458,7 +458,7 @@ test('L04, C03 — mobile flow saves a missing search in place, preserving filte
  await page.goto('/#learn')
  await page.getByLabel('어휘 수준').selectOption('-2')
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await studyConnection(context)
  await button(page,'취미').click()
  const branch=page.getByLabel('세부 주제')
  await branch.selectOption('취미/축구')
@@ -502,7 +502,7 @@ test('L04, C03 — mobile flow saves a missing search in place, preserving filte
 for(const lesson of [
  {id:'kitchen',topic:'음식',branch:'조리와 주방',query:'chill',clue:'냉장고',wrong:'오한',right:'차갑게 식히다',alternate:'냉장하다'},
  {id:'hotel',topic:'여행',branch:'호텔과 숙박',query:'safe',clue:'여권',wrong:'안전한',right:'금고',alternate:'귀중품 보관함'},
-])test('L04, R06 — mobile flow keeps the '+lesson.id+' meaning through an offline mistake, final recall and review',async({page,context})=>{
+])test('L04, R06 — mobile flow keeps the '+lesson.id+' meaning through a mistake, final recall and review',async({page,context})=>{
  await page.setViewportSize({width:320,height:640})
  await page.goto('/#learn')
  await page.getByLabel('어휘 수준').selectOption('-2')
@@ -516,7 +516,7 @@ for(const lesson of [
  const exact=page.getByRole('button',{name:/정확히 일치/})
  if(await exact.isVisible())await exact.click()
  await expect(button(page,'1문제 시작하기')).toBeEnabled()
- await context.setOffline(true)
+ await studyConnection(context)
  await page.reload()
  await expect(branch).toHaveValue(lesson.topic+'/'+lesson.branch)
  await button(page,'1문제 시작하기').click()

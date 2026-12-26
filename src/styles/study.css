@@ -44,6 +44,9 @@ textarea.answer{background:var(--soft);padding:17px;resize:vertical;font-size:1.
 .hint-box{display:grid;place-items:center}
 .hint-box .stack{padding:19px 0 0}
 .hint-box .chips{justify-content:center}
+.hint-label{display:grid;place-items:center;min-width:0}
+.hint-label>span,.hint-label::after{grid-area:1/1}
+.hint-label::after{content:attr(data-alternate);visibility:hidden;pointer-events:none}
 .study-footer{border-top:1px solid var(--line);padding-top:23px;display:flex;flex-direction:column;gap:13px}
 .submit-actions{display:flex;gap:10px}
 .badges:has(.feedback-scroll){flex-wrap:wrap;gap:4px 8px}

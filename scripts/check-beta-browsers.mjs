@@ -35,14 +35,16 @@ for(const [kind,engine,options,device] of [['pc',chromium,{channel:'chrome'},{}]
    assert.deepEqual(facts.paths,publicPaths)
    assert.ok(facts.secure&&!facts.overflow)
    await page.screenshot({path:c.folder+'/login-'+site+'-'+kind+'.png',fullPage:true})
-   await context.setOffline(true)
+   const mobile=device.isMobile===true&&device.hasTouch===true
+   assert.equal(mobile,kind!=='pc')
+   if(mobile)await context.setOffline(true)
    await page.reload({waitUntil:'domcontentloaded',timeout:13000})
    await page.getByRole('heading',{name:'초대받은 이메일로 시작해요'}).waitFor({timeout:10000})
    assert.equal(await page.locator('input[type="email"]').inputValue(),'')
    assert.equal(await page.getByRole('heading',{name:/초대 관리|운영자 화면/}).count(),0)
    assert.deepEqual(other,[])
    assert.deepEqual(errors,[])
-   const result={candidate:c.localid,at:new Date().toISOString(),site,kind,version:browser.version(),online:true,offline:true,publicCache:facts.paths.length,submissions:0,errors:0}
+   const result={candidate:c.localid,at:new Date().toISOString(),site,kind,version:browser.version(),online:true,...(mobile?{offline:true}:{}),publicCache:facts.paths.length,submissions:0,errors:0}
    console.log(JSON.stringify(result))
    results.push(result)
    await context.close()

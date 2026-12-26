@@ -1,8 +1,8 @@
 import {test,expect,type Page} from '@playwright/test'
-import {waitForOfflinePack} from './offline'
+import {setPhoneOffline,studyConnection,waitForOfflinePack} from './offline'
 import {readFile} from 'node:fs/promises'
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
-test('A01, A07 — start immediately, keep a draft offline, finish and return home',async({page})=>{
+test('A01, A07 — start immediately, keep a draft, finish and return home',async({page})=>{
  const errors:string[]=[]
  page.on('pageerror',e=>errors.push(e.message))
  await page.goto('/')
@@ -18,7 +18,7 @@ test('A01, A07 — start immediately, keep a draft offline, finish and return ho
  await page.getByLabel('내 답').fill('partially typed')
  await button(page,'힌트 보기').click()
  await button(page,'첫 글자').click()
- await page.context().setOffline(true)
+ await studyConnection(page.context())
  await page.reload()
  await expect(page.getByLabel('내 답')).toHaveValue('partially typed')
  await expect(page.getByText(/힌트 보기 · 사용함/)).toBeVisible()
@@ -121,10 +121,10 @@ test('L02 — 14 interactive adaptive questions, direct selection and keeping a 
  await expect(page.locator('.hero')).toContainText('진단 결과 '+grade)
  await expect(button(page,'실력 진단')).toHaveCount(0)
 })
-test('D01 — reopen an advanced lesson from the offline pack and read its chunk glosses',async({page,context})=>{
+test('D01 — reopen an advanced lesson from the offline pack and read its chunk glosses', {tag:'@phone-offline'},async({page,context})=>{
  await page.goto('/#learn')
  await waitForOfflinePack(page)
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  await page.reload()
  await expect(page.getByText('오프라인',{exact:true})).toBeVisible()
  await expect(page.locator('.warning')).toHaveCount(0)
@@ -149,7 +149,7 @@ test('D01 — reopen an advanced lesson from the offline pack and read its chunk
  await expect(page.locator('.chunk')).toHaveCount(4)
  await expect(page.locator('.chunk').nth(2)).toContainText('아이스 라테 한 잔 값이 두 번 청구되지 않았는지')
 })
-test('D01, A07 — withhold offline readiness until the worker controls the current tab',async({page,context})=>{
+test('D01, A07 — withhold offline readiness until the worker controls the current tab', {tag:'@phone-offline'},async({page,context})=>{
  // Hold the controller change back independently of the real install/activation.
  await page.addInitScript(()=>{
    Object.defineProperty(navigator.serviceWorker,'controller',{configurable:true,value:null})
@@ -167,11 +167,11 @@ test('D01, A07 — withhold offline readiness until the worker controls the curr
  await waitForOfflinePack(page)
  await page.evaluate(()=>navigator.serviceWorker.dispatchEvent(new Event('controllerchange')))
  await expect(status).toContainText('오프라인 학습 준비 완료')
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  await page.getByRole('link',{name:'단어장',exact:true}).click()
  await expect(page.getByRole('searchbox',{name:'단어장 검색'})).toBeVisible()
 })
-test('D01, A07 — persist settings before reopening a tab that missed its first controller',async({page,context})=>{
+test('D01, A07 — persist settings before reopening a tab that missed its first controller', {tag:'@phone-offline'},async({page,context})=>{
  await page.addInitScript(()=>{
    if(!sessionStorage.getItem('first-tab')){
     sessionStorage.setItem('first-tab','1')
@@ -182,20 +182,20 @@ test('D01, A07 — persist settings before reopening a tab that missed its first
  const status=page.locator('.offline-info')
  const retry=button(page,'저장하고 다시 열기')
  await expect(retry).toBeEnabled({timeout:12000})
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  await expect(retry).toBeDisabled()
  await expect(status).toContainText('인터넷 연결을 확인해 주세요')
- await context.setOffline(false)
+ await setPhoneOffline(context,false)
  await button(page,'다크').click()
  await retry.click()
  await expect(status).toContainText('오프라인 학습 준비 완료',{timeout:12000})
  await expect(retry).toHaveCount(0)
  await expect(page.locator('html')).toHaveAttribute('data-theme','dark')
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  await page.getByRole('link',{name:'단어장',exact:true}).click()
  await expect(page.getByRole('searchbox',{name:'단어장 검색'})).toBeVisible()
 })
-test('D01, D06 — verify the installed pack, repair a missing asset and reopen offline',async({page,context})=>{
+test('D01, D06 — verify the installed pack, repair a missing asset and reopen offline', {tag:'@phone-offline'},async({page,context})=>{
  await page.goto('/#settings')
  const status=page.locator('.offline-info')
  await expect(status).toContainText('오프라인 학습 준비 완료',{timeout:12000})
@@ -211,14 +211,14 @@ test('D01, D06 — verify the installed pack, repair a missing asset and reopen 
    return {packed,exportCopy,deleted:await cache.delete('./data/lessons.bin')}
  })
  expect(removed).toEqual({packed:true,exportCopy:false,deleted:true})
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  await button(page,'설정').click()
  await expect(status).toContainText('학습 자료 1개가 기기에 없어요.')
  await expect(status.getByRole('button')).toBeDisabled()
- await context.setOffline(false)
+ await setPhoneOffline(context,false)
  await button(page,'다시 준비하기').click()
  await expect(status).toContainText('오프라인 학습 준비 완료')
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  await page.reload()
  await expect(status).toContainText('오프라인 학습 준비 완료')
  await expect(page.locator('html')).toHaveAttribute('data-theme','dark')
@@ -228,7 +228,7 @@ test('D01, D06 — verify the installed pack, repair a missing asset and reopen 
  await page.getByRole('button',{name:/Lv. 8/}).click()
  await expect(page.locator('.launchbar button')).toBeEnabled()
 })
-test('D01, A07 — recover a failed route offline only while the active cache is complete',async({page,context})=>{
+test('D01, A07 — recover a failed route offline only while the active cache is complete', {tag:'@phone-offline'},async({page,context})=>{
  await page.setViewportSize({width:320,height:680})
  await page.goto('/#settings')
  await expect(page.locator('.offline-info')).toContainText('오프라인 학습 준비 완료',{timeout:12000})
@@ -248,7 +248,7 @@ test('D01, A07 — recover a failed route offline only while the active cache is
   if(!await pack.delete(target))throw Error('Could not isolate test page')
   return {name,url:target.url}
  })
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  await page.getByRole('link',{name:'학습',exact:true}).click()
  const warning=page.getByRole('alert')
  const retry=button(page,'화면 다시 열기')
@@ -277,7 +277,7 @@ test('D01, A07 — recover a failed route offline only while the active cache is
  await page.getByRole('link',{name:'단어장',exact:true}).click()
  await expect(page.locator('.entry-main')).toHaveCount(1)
 })
-test('D01, A07 — a missing lazy page offline offers a local backup and a safe route home',async({page,context})=>{
+test('D01, A07 — a missing lazy page offline offers a local backup and a safe route home', {tag:'@phone-offline'},async({page,context})=>{
  await page.goto('/#settings')
  await expect(page.locator('.offline-info')).toContainText('오프라인 학습 준비 완료',{timeout:12000})
  await page.getByRole('link',{name:'홈',exact:true}).click()
@@ -290,7 +290,7 @@ test('D01, A07 — a missing lazy page offline offers a local backup and a safe 
   return found&&cache.delete(found)
  })
  expect(removed).toBe(true)
- await context.setOffline(true)
+ await setPhoneOffline(context,true)
  // Capture the target before the worker's reply. A late second line used to
  // move the backup button away from a finger that was already pressing down.
  await page.evaluate(async()=>{
@@ -320,7 +320,7 @@ test('D01, A07 — a missing lazy page offline offers a local backup and a safe 
  expect(Object.keys(profile.meta)).toHaveLength(1)
  await button(page,'홈으로 돌아가기').click()
  await expect(button(page,'학습 시작하기')).toBeVisible()
- await context.setOffline(false)
+ await setPhoneOffline(context,false)
  await page.getByRole('link',{name:'학습',exact:true}).click()
  await button(page,'화면 다시 열기').click()
  await expect(page.locator('.launchbar button')).toBeEnabled()
@@ -416,7 +416,7 @@ test('A08 — a linked phrase wraps alongside its audio button at 200% text on a
  await expect(page.getByRole('dialog')).toContainText('피크닉을 하다')
 })
 
-test('A07 — complete a saved lesson, export, reset and recover the exact result without a connection',async({page,context})=>{
+test('A07 — complete a saved lesson, export, reset and recover the exact result after reloading',async({page,context})=>{
  await page.goto('/#learn')
  await waitForOfflinePack(page)
  await page.getByRole('button',{name:/Lv\. 3/}).click()
@@ -437,7 +437,7 @@ test('A07 — complete a saved lesson, export, reset and recover the exact resul
   await page.getByRole('button',{name:/전체 기록 백업/}).click()
   return readFile(await (await download).path())
  }
- await context.setOffline(true)
+ await studyConnection(context)
  try{
   await page.reload()
   await button(page,'이어서 학습하기').click()
@@ -465,7 +465,7 @@ test('A07 — complete a saved lesson, export, reset and recover the exact resul
   const restored=JSON.parse((await backup()).toString('utf8'))
   expect(restored.attempts).toEqual(data.attempts)
   expect(restored.sessions).toEqual(data.sessions)
- }finally{await context.setOffline(false)}
+ }finally{await studyConnection(context,true)}
 })
 test('F05, A01 — accept a shortcut as soon as the choices appear, then submit a clicked option with Enter',async({page})=>{
  await page.goto('/')

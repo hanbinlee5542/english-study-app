@@ -30,7 +30,7 @@ it('T01 binds each automatic result to the exact package, suite and verification
  const paths=planExclusions.map(path=>path.replace(':(top,exclude,literal)',''))
  expect(new Set(paths).size).toBe(paths.length)
  for(const name of paths){
-  expect(name).toMatch(/^(?:scripts\/(?:beta-(?:candidate|regression|eligibility|first|verification)|check-beta-browsers)\.(?:ts|mjs)|supabase\/migrations\/\d+_dayling_mobile_offline_checks\.sql|tests\/[A-Za-z]+(?:\.(?:e2e|spec|test))?\.ts|playwright(?:\.[a-z]+)?\.config\.ts)$/)
+  expect(name).toMatch(/^(?:scripts\/(?:beta-(?:candidate|regression|eligibility|first|transition|verification|impact|impact-files)|check-beta-browsers)\.(?:ts|mjs)|supabase\/migrations\/\d+_dayling_(?:mobile_offline_checks|impact_review)\.sql|tests\/[A-Za-z]+(?:\.(?:e2e|spec|test))?\.ts|playwright(?:\.[a-z]+)?\.config\.ts)$/)
   expect(verificationId(key=>fake(key+(key===name?' edited':'')))).not.toBe(base)
  }
  const log=[localid,'2026-01-01T00:00:00.000Z','unit',same].join(' ')
@@ -53,10 +53,10 @@ it('T01 accepts a distinct closed trial from either scope only when staging an a
 const proof={candidate:localid,at:'2020-01-01T00:00:00.000Z',passed:true,hash:'3'.repeat(64)}
 const verified={
  automatic:Object.fromEntries(suites.map(k=>[k,{...proof,tests:10}])),
- real:Object.fromEntries(realChecks.map(k=>[k,{...proof,...k==='two-device-online'?{pcToPhone:true,phoneToPc:true}:{}}])),
+ real:Object.fromEntries(realChecks.map(k=>[k,{...proof,...k==='two-device-online'?{pcToPhone:true,phoneToPc:true}:k==='external-mail'?{delivered:true,authenticated:true}:{}}])),
  devices:Object.fromEntries(phones.map(k=>[k,{...proof,model:'fixture',os:'fixture',browser:k.startsWith('iphone')?'Safari':'Chrome',
   installed:k.endsWith('installed'),signIn:true,study:true,listening:true,retryMic:true,deniedMic:true,typedFallback:true,
-  resume:true,offline:true,silentMedia:k.startsWith('iphone')}]))
+  resume:true,offline:true,hints:{stable:true,tip:true,hidden:true,ungraded:true},silentMedia:k.startsWith('iphone')}]))
 }
 function onlineEvidence(){
  const real:Record<string,unknown>={...verified.real,'offline-deferral':{...proof,status:'deferred',scope:'first-intro'}}
@@ -104,7 +104,7 @@ it('T06 T07 retains real Galaxy evidence while both iPhone environments stay man
  const trial=firstStatement('trial',candidate,{...verified,devices})
  expect(trial).not.toMatch(/two-device-sync|오프라인 기록 병합/)
  expect(trial).toContain('휴대폰 종합 시험 1 / 4')
- expect(trial).toContain('dayling-all-v2')
+ expect(trial).toContain('dayling-all-v3')
  expect(()=>firstStatement('publish',candidate,{...verified,devices})).toThrow()
  const phonesPending={...devices,'android-installed':verified.devices['android-installed']}
  expect(evaluate(candidate,{...verified,devices:phonesPending},first,null).hardware).toEqual(['iphone-browser','iphone-installed'])
@@ -385,7 +385,7 @@ it('T01 a report with an omitted grade, deferral, missing service or new identit
   await set('root')
   await db.query(firstStatement('trial',candidate,verified))
   const report=await value<Record<string,unknown>>('(select report from dayling_private.beta_settings)')
-  expect(report).toMatchObject({policy:'dayling-all-v2',deviceChecks:'full',deferred:[],candidateId:localid,services:realChecks})
+  expect(report).toMatchObject({policy:'dayling-all-v3',deviceChecks:'full',deferred:[],candidateId:localid,services:realChecks})
   const grades=report.grades as {name:string,total:number,complete:number}[]
   const bad=[
    {candidateId:'f'.repeat(64)},{candidate:'v1.0.1'},{packageId:'f'.repeat(64)},
@@ -397,7 +397,7 @@ it('T01 a report with an omitted grade, deferral, missing service or new identit
    ...realChecks.map(key=>({services:realChecks.filter(k=>k!==key)})),
    {services:[...realChecks,'two-device-sync']},{services:[...realChecks.slice(0,-1),'free-tier']},
    {automatic:suites.slice(0,-1)},{blocks:['휴대폰 확인']},
-   {policy:'dayling-all-v1'},{policy:'legacy'}
+   {policy:'dayling-all-v1'},{policy:'dayling-all-v2'},{policy:'legacy'}
   ]
   for(const change of bad){
    await expect(db.query('update dayling_private.beta_settings set live=trial,report=$1::jsonb',

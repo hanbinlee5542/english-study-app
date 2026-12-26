@@ -1,7 +1,7 @@
 import {evaluate,type Candidate} from './beta-eligibility.ts'
 import {checkCounts} from './beta-policy.ts'
 import {previousPlan,type Previous} from './beta-previous.ts'
-import {releaseReport,pauseFields,testerAttempts} from './beta-first.ts'
+import {releaseReport,pauseFields,testerAttempts,stagedPlan} from './beta-first.ts'
 
 type Update=Candidate&{previous?:Previous}
 const quote=(value:string)=>"'"+value.replaceAll("'","''")+"'"
@@ -70,6 +70,7 @@ select ${quote(name)},${quote(release.app+' · '+note)} from changed returning a
  return change(`live=trial,report=(report-'upcoming'-'rollback'-'paused')||${json(report)}||
    case when live is null then '{}'::jsonb else jsonb_build_object('rollback',report-'quotaBlocked'-'upcoming'-'rollback') end`,
    `${guard} and trial=${target} and report->'upcoming'->>'candidateId'=${quote(localid)}
+   and ${stagedPlan(true,report)}
    and ${testerAttempts}>(report->'upcoming'->>'beforeAttempts')::bigint
    and exists(select from dayling_private.beta_people where kind='operator' and personal_id is not null and revoked_at is null)`,
    'publish',title)

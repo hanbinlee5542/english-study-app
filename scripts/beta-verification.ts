@@ -8,7 +8,9 @@ import {releasePolicy} from './beta-eligibility.ts'
 // A plan edit invalidates *every* automatic log, never a real device event.
 const planFiles=[
  'scripts/beta-verification.ts','scripts/beta-candidate.mjs','scripts/beta-regression.mjs',
- 'scripts/beta-eligibility.ts','scripts/beta-first.ts','scripts/check-beta-browsers.mjs',
+ 'scripts/beta-eligibility.ts','scripts/beta-first.ts','scripts/beta-transition.ts','scripts/check-beta-browsers.mjs',
+ 'scripts/beta-impact.ts','scripts/beta-impact-files.ts','tests/betaImpact.test.ts',
+ 'supabase/migrations/20261226054308_dayling_impact_review.sql',
  'supabase/migrations/20261226025137_dayling_mobile_offline_checks.sql',
  'playwright.config.ts','playwright.beta.config.ts','playwright.cloud.config.ts','playwright.mobile.config.ts',
  'tests/betaEligibility.test.ts','tests/betaFixture.ts','tests/beta.e2e.ts','tests/cloud.spec.ts',

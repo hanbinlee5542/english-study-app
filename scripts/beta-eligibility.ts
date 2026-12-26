@@ -1,28 +1,21 @@
 import {z} from 'zod'
 import {checkCounts,checkPlan,initialVersion,releasePlan,stableVersion} from './beta-policy.ts'
-import {releaseShape,type Release} from '../src/beta/release.ts'
+import {releaseShape} from '../src/beta/release.ts'
+import {coverage,proof,Review,type Edition} from './beta-impact.ts'
+export {phones,realChecks} from './beta-impact.ts'
 
 export const suites=['validation','unit','build','gateway','beta','pc','mobile','cloud'] as const
-export const phones=['iphone-browser','iphone-installed','android-browser','android-installed'] as const
-// T07 covers online transfer in both directions. T06 still requires an
-// offline restart in each of the four mobile environments.
-export const releasePolicy='dayling-all-v2'
-export const realChecks=['check-https','beta-https','external-mail','invited-study','operator','free-tier','two-device-online'] as const
+export const releasePolicy='dayling-all-v3'
 const sha=z.string().regex(/^[\da-f]{64}$/)
-const yes=z.literal(true)
-const proof=z.object({candidate:sha,at:z.iso.datetime(),hash:sha,passed:yes})
 const automated=proof.extend({tests:z.number().int().positive()})
-const online=proof.extend({pcToPhone:yes,phoneToPc:yes})
-const device=proof.extend({
- model:z.string().trim().min(2),os:z.string().trim().min(2),browser:z.enum(['Safari','Chrome']),installed:z.boolean(),
- signIn:yes,study:yes,listening:yes,retryMic:yes,deniedMic:yes,typedFallback:yes,
- resume:yes,offline:yes,silentMedia:z.boolean().optional()
+const observations=z.object({
+ automatic:z.record(z.string(),z.unknown()),devices:z.record(z.string(),z.unknown()),
+ real:z.record(z.string(),z.unknown()),review:z.instanceof(Review).optional()
 })
-const observations=z.object({automatic:z.record(z.string(),z.unknown()),devices:z.record(z.string(),z.unknown()),real:z.record(z.string(),z.unknown())})
-export type Candidate={localid:string,preview:boolean,release:Release,audit:{grades:unknown}}
+export type Candidate=Edition&{audit:{grades:unknown}}
 
-// Evidence belongs to the exact packaged build. No earlier deferral or
-// simulated browser run can replace sign-off on a physical device.
+// Automated results always belong to this candidate and verification plan.
+// Only independently verified, unaffected observations can be retained.
 export function evaluate(candidate:Candidate,evidence:unknown,plan:unknown,live:unknown){
  const reasons=checkPlan(plan,live)
  const requested=releasePlan.safeParse(plan)
@@ -36,20 +29,11 @@ export function evaluate(candidate:Candidate,evidence:unknown,plan:unknown,live:
  function valid(value:{candidate:string,at:string}|undefined){
   return value?.candidate===candidate.localid&&Date.parse(value.at)<=Date.now()
  }
- const automatic:string[]=[],external:string[]=[],hardware:string[]=[]
+ const automatic:string[]=[]
  for(const name of suites)if(!valid(automated.safeParse(input.automatic[name]).data))automatic.push(name)
- for(const name of realChecks){
-  const schema=name==='two-device-online'?online:proof
-  if(!valid(schema.safeParse(input.real[name]).data))external.push(name)
- }
- for(const name of phones){
-  const d=device.safeParse(input.devices[name]).data
-  const apple=name.startsWith('iphone')
-  if(!d||!valid(d)||d.installed!==name.endsWith('installed')||d.browser!==(apple?'Safari':'Chrome')||
-   (apple&&d.silentMedia!==true))hardware.push(name)
- }
+ const {external,hardware,impact}=coverage(candidate,input)
  if(automatic.length)reasons.push('회귀 시험 대기 '+automatic.join(', '))
  if(external.length)reasons.push('실제 서비스 확인 대기 '+external.join(', '))
  if(hardware.length)reasons.push('실기기 확인 대기 '+hardware.join(', '))
- return {ready:reasons.length===0,reasons,rows,automatic,external,hardware}
+ return {ready:reasons.length===0,reasons,rows,automatic,external,hardware,...(impact?{impact}:{})}
 }

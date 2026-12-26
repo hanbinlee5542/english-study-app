@@ -4,7 +4,9 @@ import {relative,resolve} from 'node:path'
 import {createHash} from 'node:crypto'
 import {checkAssetLimit,checkCounts,firstPlan,initialVersion} from './beta-policy.ts'
 import {releaseShape} from '../src/beta/release.ts'
-import {manifestId,previousPlan,priorTrialFor,workerReleases} from './beta-previous.ts'
+import {Review,coverage} from './beta-impact.ts'
+import {difference} from './beta-impact-files.ts'
+import {archivedRelease,manifestId,previousPlan,priorTrialFor,workerReleases} from './beta-previous.ts'
 import {suites,phones,realChecks,evaluate} from './beta-eligibility.ts'
 import {currentLog,planExclusions,verificationId} from './beta-verification.ts'
 
@@ -64,20 +66,44 @@ export function writeResult(c,name,tests,log){
  const proof={candidate:c.localid,verification:c.verification,at:new Date().toISOString(),passed:true,tests,hash:hash(readFileSync(log))}
  writeFileSync(c.folder+'/'+name+'.json',JSON.stringify(proof,null,2))
 }
-export function receipts(c){
- const {folder}=c
- const tracked=(keys,ext)=>Object.fromEntries(keys.flatMap(name=>{
+// A missing record can be matched with an unaffected past check. An
+// explicit failure or a broken pair cannot be hidden by an older success.
+function tracked(folder,keys,ext,c){
+ return Object.fromEntries(keys.flatMap(name=>{
   const file=folder+'/'+name+'.json',evidence=folder+'/'+name+ext
-  if(!existsSync(file)||!existsSync(evidence))return []
-  const record=json(file),bytes=readFileSync(evidence)
+  if(!existsSync(file)&&!existsSync(evidence))return []
+  const invalid=ext==='.log'?[]:[[name,null]]
+  if(!existsSync(file)||!existsSync(evidence))return invalid
+  let record
+  try{record=json(file)}catch{return invalid}
+  const bytes=readFileSync(evidence)
+  if(!record||!bytes.length||record.hash!==hash(bytes))return invalid
+  if(ext==='.txt'&&(record.candidate!==c.localid||!bytes.includes(c.localid)))return invalid
   if(ext==='.log'&&(record.verification!==c.verification||
     !currentLog(bytes.toString('utf8',0,256).split('\n',1)[0],c.localid,c.verification,name)))return []
-  return bytes.length&&record.hash===hash(bytes)?[[name,record]]:[]
+  return [[name,record]]
  }))
+}
+// Walk only manifest-linked editions. Never copy a former receipt into
+// the new directory. Every edge is reviewed separately, so an untested
+// change cannot disappear behind a later, unrelated patch.
+export function observationsFor(source,folder,seen=new Set()){
+ const result={devices:tracked(folder,phones,'.txt',source),real:tracked(folder,realChecks,'.txt',source)}
+ const link=source.priorTrial??source.previous
+ if(!link||link.release.scope!=='all')return result
+ if(seen.has(source.localid))throw Error('판본 기록이 순환해요.')
+ seen.add(source.localid)
+ const {old,folder:prior}=archivedRelease(link.localid,source.environment,false)
+ const areas=difference(old,source)
+ const earlier=areas.includes('all')?{devices:{},real:{}}:observationsFor(old,prior+'/results',seen)
+ const {history}=coverage(old,earlier)
+ return {...result,review:new Review(source,history,areas)}
+}
+export function receipts(c){
  const prior=c.source.previous
  // A release update or hotfix must have its matching fallback actually packaged.
  const {plan,live}=prior?previousPlan(prior.release,c.release,prior.plan):{plan:firstPlan,live:null}
- const evidence={automatic:tracked(suites,'.log'),devices:tracked(phones,'.txt'),real:tracked(realChecks,'.txt')}
+ const evidence={automatic:tracked(c.folder,suites,'.log',c),...observationsFor(c.source,c.folder)}
  return {evidence,plan,live}
 }
 export function decision(c){

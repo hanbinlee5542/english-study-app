@@ -37,6 +37,7 @@ export async function betaFixture(legacyTrial?:{localid:string,release:object}){
  }
  await db.exec(await readFile('supabase/migrations/20261226012422_dayling_formal_release.sql','utf8'))
  await db.exec(await readFile('supabase/migrations/20261226025137_dayling_mobile_offline_checks.sql','utf8'))
+ await db.exec(await readFile('supabase/migrations/20261226054308_dayling_impact_review.sql','utf8'))
  const value=async<T=unknown>(sql:string,params:unknown[]=[]) =>
   (await db.query<{v:T}>('select '+sql+' as v',params)).rows[0]?.v
  async function set(actor:Actor|'service_role'|'anon'|'root'){

@@ -3,6 +3,7 @@ import {execFileSync} from 'node:child_process'
 import {writeFileSync,existsSync} from 'node:fs'
 import {suites} from '../../scripts/beta-eligibility.ts'
 import {candidate,receipts,decision} from '../../scripts/beta-candidate.mjs'
+import {acceptance} from '../first-release/decision.mjs'
 import {assess,review,begin,finish} from './proof.mjs'
 import {migration} from './server.mjs'
 import {statement} from './update.mjs'
@@ -44,7 +45,7 @@ function summary(c,p){
  output(report)
 }
 function describe(c,p){
- const status=decision(c)
+ const status=p.first?acceptance(c):decision(c)
  const common={candidate:c.localid,version:c.release.app,verification:c.verification,base:c.source.previous?.localid,
   mode:p.mode,reason:p.why,areas:p.areas,files:p.entries,material:p.delta,servicesWaiting:status.external,
   deviceChecks:status.impact?.devices??status.hardware}

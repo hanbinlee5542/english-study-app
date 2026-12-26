@@ -6,6 +6,15 @@
 >
 > 명령과 주소에 있는 `beta`는 기존 저장 경로와 로그인 상태를 유지하기 위한 내부 이름이다. 버전은 `package.json`에서 읽는다. 최초 정식판은 `v1.0.0`이고 이후에는 더 높은 정식 버전을 사용한다.
 
+### 현재 후보의 실기기 판정
+
+[운영자 결정](../04_지인전용_정식출시_요구사항정의서.md#수정-후-다시-확인할-범위)에 따라 `556be4773abc`의 갤럭시 두 환경은 완료다. 각 환경의 영작 힌트 재시험은 `ownerWaived`로 구분한다. 실측 원문이나 이전판의 기록을 바꾸지 않는다. 이 결정은 다른 후보와 iPhone에 적용되지 않는다.
+
+1. 현재 후보는 [출시 판정 도구](../ops/first-release/decision.mjs)로 확인한다. `node ops/first-release/decision.mjs status` 또는 `node ops/verification/verify.mjs status`를 사용한다. `pnpm run beta:status`는 면제 전의 원본만 표시하므로 두 힌트가 미관찰로 남는다.
+2. [이 판본의 서버 규칙](../ops/first-release/supabase/migrations/20261226064645_dayling_galaxy_hint_decision.sql)을 기존 영향 판정 다음에 적용했다. 원래의 8묶음과 검사 계획은 그대로 둔다. [격리 시험](../ops/first-release/self-check.mjs)은 `node ops/first-release/self-check.mjs`로 실행한다.
+3. 요청을 받은 뒤 iPhone Safari와 홈 화면 앱의 실측 원문을 따로 기록한다. 아래 일반 명령표의 판정·보고 갱신·첫 개방은 이 판본에서만 이 절을 우선한다. `node ops/first-release/decision.mjs refresh`가 출력한 SQL로 **같은 시험판**의 현황만 갱신한다. 이미 일치하면 변경은 0행이다.
+4. 두 환경 확인과 나머지 필수 조건을 충족한 뒤 같은 판본, 초대 명단과 무료 한도를 확인한다. `node ops/first-release/decision.mjs publish`로 발행문을 만들고 같은 프로젝트에 적용한다. 직전 갱신 결과가 다르거나 새 풀이가 없으면 적용하지 않는다. 적용 뒤 4절의 확인과 필요시 중지 절차를 따른다. 후속판에서는 갤럭시 면제를 실기기 관찰로 가져올 수 없다.
+
 ### 첫 정식 출시 준비
 
 - [서버의 정식판 검사](../supabase/migrations/20261226012422_dayling_formal_release.sql), [휴대폰 오프라인 범위](../supabase/migrations/20261226025137_dayling_mobile_offline_checks.sql), [변경 영향 판정](../supabase/migrations/20261226054308_dayling_impact_review.sql) 순서로 적용한다. 마지막 변경은 출시 근거를 확인하는 함수와 발행 시 비교 대상을 확인하는 트리거를 추가한다. 초대 권한, 학습 기록, 로그인 상태와 168시간 제한을 유지한다.
@@ -178,7 +187,7 @@ node scripts/check-beta-browsers.mjs
 
 #### 이번 판본의 범위
 
-- `c9dbb4d6`은 `a763f722`의 힌트 버튼 위치를 수정하고 설정에 시험판 번호를 추가했다. 갤럭시의 Chrome과 홈 화면 앱은 각각 영작에서 ‘발음 듣기’가 끝나도 버튼이 그 자리에 있고, ‘학습 팁’을 누르면 팁만 열리며 정답이 보이거나 채점되지 않는지 확인한다. 그 외 동작은 원본이 확인된 이전 기록을 유지한다.
+- `c9dbb4d6`은 `a763f722`의 힌트 버튼 위치를 수정하고 설정에 시험판 번호를 추가했다. 운영자 결정으로 갤럭시 S24+ · Android 17의 Chrome과 홈 화면 앱은 각각 이전 8개 동작을 유지하고 영작 힌트 재시험만 면제해 완료 처리했다. 문제 제보가 들어오면 해당 환경에서 재현하고 수정한다.
 - iPhone Safari와 홈 화면 앱은 전 등급판의 첫 종합 확인이 남았다. 기기 확인 요청 전에는 보류한다.
 
 T07은 같은 계정으로 PC와 휴대폰의 양방향 온라인 동기화를 확인하고 양쪽 풀이 수, 진도, 미전송 0건과 서버 집계를 대조한다. 관련 동작에 변화가 없으면 두 방향을 모두 확인한 기록을 유지한다. 네트워크 중단과 역순 전송은 격리된 휴대폰 모사 환경과 로컬 DB에서 자동 검사한다.
@@ -188,7 +197,7 @@ T07은 같은 계정으로 PC와 휴대폰의 양방향 온라인 동기화를 �
 [판정 코드](../scripts/beta-candidate.mjs)는 같은 이름의 원문과 JSON을 짝지어 읽는다. 원문에 전체 후보 번호를 기록한다. JSON에는 `candidate`, `at`(UTC), `passed`, `hash`(원문 바이트의 SHA-256)를 넣는다. 자동 시험은 `.log`의 첫 줄에 후보·시각·묶음·계획 번호를 기록하고 JSON에 `tests`와 `verification`도 넣는다.
 
 - 실측은 개인 정보를 뺀 `.txt`에 남긴다. 기기별 JSON에는 `model`, `os`, `browser`, `installed`와 이번에 직접 확인한 항목만 넣는다. 각 동작의 키는 `signIn`, `study`, `listening`, `retryMic`, `deniedMic`, `typedFallback`, `resume`, `offline`, `hints`다. iPhone은 `silentMedia`도 확인한다.
-- 힌트는 `hints.stable`(위치 유지), `hints.tip`(팁 표시), `hints.hidden`(정답 비공개), `hints.ungraded`(미채점)를 전부 관찰해야 한다. 수정판의 갤럭시에서는 이 네 가지를 한 동작으로 확인한다. 이전의 8개 동작을 새 파일에 써 넣지 않는다.
+- 힌트는 `hints.stable`(위치 유지), `hints.tip`(팁 표시), `hints.hidden`(정답 비공개), `hints.ungraded`(미채점)를 전부 관찰해야 한다. 이번 판본의 갤럭시 두 환경에는 이 항목의 실측 기록을 만들지 않는다. 이전의 8개 동작을 새 파일에 써 넣지 않는다.
 - 파일이 한쪽만 있거나 해시가 맞지 않으면 해당 근거를 쓰지 않는다. 새 실패나 보류가 확인되면 현재 기록에 남겨 이전 결과가 이를 덮지 않게 한다. 외부 서비스 설정이 달라지면 해당 확인을 보류 처리하고 실제 확인 뒤 다시 기록한다.
 
 ### 첫 인증과 기록 확인

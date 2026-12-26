@@ -1,6 +1,10 @@
 import type {SupabaseClient} from '@supabase/supabase-js'
 import type {Release,Channel} from './release'
 
+// The entry and the study bundle share a session through the guarded
+// runtime. An optional development endpoint never owns this session.
+export const betaAuthKey='dayling.member'
+
 export type DeviceStatus={
  ready:boolean,bytes:number,until:number,update:boolean,connected:boolean,
  admin:boolean,version:Release,channel:Channel,issue?:string

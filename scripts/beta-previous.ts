@@ -2,7 +2,7 @@ import {createHash} from 'node:crypto'
 import {lstatSync,readFileSync} from 'node:fs'
 import {z} from 'zod'
 import {releaseShape,type Release} from '../src/beta/release.ts'
-import {checkCounts,checkPlan,releasePlan} from './beta-policy.ts'
+import {checkCounts,checkPlan,releasePlan,initialVersion,newerVersion} from './beta-policy.ts'
 
 // Only the target and its immediate predecessor belong on the Worker.
 // Keeping one unchanged origin is important for the installed app's local data.
@@ -15,22 +15,30 @@ type Manifest={
  preview:boolean,release:Release,digests:Record<string,string>,workerHashes:Record<string,string>,
  environment:string,audit:{grades:unknown},files:unknown,previous?:Previous,priorTrial?:PriorTrial
 }
+// A previous trial remains selectable only on the check URL. A previous
+// formal version, when present, may serve both channels during a cutover.
+export function workerReleases({release,previous,priorTrial}:Pick<Manifest,'release'|'previous'|'priorTrial'>,channel:'check'|'beta'){
+ const fallback=previous??(channel==='check'?priorTrial:undefined)
+ return fallback?[release,fallback.release]:[release]
+}
 export function manifestId({preview,release,digests,workerHashes,environment,audit,files,previous,priorTrial}:Manifest){
  // JSON omits absent options so earlier manifests keep their exact identity.
  return digest(JSON.stringify({preview,release,digests,workerHashes,environment,audit,files,previous,priorTrial}))
 }
-// An existing trial is not a public rollout. Only its introductory files
-// stay available until the server selects the new trial for the tester.
+// The check URL may still be serving a legacy trial. Keep its exact bytes
+// until the protected switch. This never creates a live or rollback release.
 export function priorTrialFor(prior:PriorTrial,next:Release):PriorTrial{
  if(!sha.test(prior.localid)||!releaseShape(prior.release)||!releaseShape(next)||
-    prior.release.scope!=='intro'||next.scope!=='intro'||prior.release.id===next.id)
-  throw Error('교체할 초급 시험판을 확인해 주세요.')
+    next.scope!=='all'||next.app!==initialVersion||prior.release.id===next.id)
+  throw Error('교체할 시험판과 최초 정식 후보을 확인해 주세요.')
  return {localid:prior.localid,release:prior.release}
 }
 export function previousPlan(old:Release,next:Release,raw:unknown){
+ if(!releaseShape(old)||!releaseShape(next)||old.id===next.id||!newerVersion(old.app,next.app))
+  throw Error('직전 정식판보다 높은 버전이 필요해요.')
  const live={scope:old.scope,commit:old.commit}
  const plan=releasePlan.safeParse(raw)
- if(!releaseShape(old)||!releaseShape(next)||old.id===next.id||!plan.success||
+ if(!plan.success||
     plan.data.kind==='first'||plan.data.scope!==next.scope||checkPlan(plan.data,live).length)
   throw Error('기존 배포판과 업데이트 범위가 맞지 않아요.')
  return {plan:plan.data,live}

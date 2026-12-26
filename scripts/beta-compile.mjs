@@ -50,7 +50,10 @@ export async function restoreStudy(data){
   const {baseItems,resolved}=await load('beta/bank')
   const {materialState,unitKey}=await load('domain/validation')
   const {inSense}=await load('domain/senses')
-  const {wordLinks,sentenceReading}=await load('beta/reading')
+  const {wordLinks,sentenceReading,contextualIpa}=await load('beta/reading')
+  for(const [n,token,ipa] of material.wordAudio??[]){
+   if(!baseItems[n]||contextualIpa(baseItems[n],token)!==ipa)throw Error('문장 속 발음 연결 오류')
+  }
   const {grammarIndex,grammarFor}=await load('beta/grammar')
   const {pictureData}=await load('beta/scenes')
   let index=0

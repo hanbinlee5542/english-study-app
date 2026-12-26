@@ -113,3 +113,14 @@ it('T12 keeps all personal and private fields out of feedback, even for a custom
  expect(feedbackText(release,{...item,grade:3},'listen')).toBeUndefined()
  expect(feedbackText(release,{...item,id:'base-river\nprivate'},'listen')).toBeUndefined()
 })
+it('T01 T11 an old trial or non-final version can never reach friends through a stale access reply',async()=>{
+ const env={...workerEnv(),CHANNEL:'beta' as const}
+ for(const r of [release,{...release,app:'v1.0.0'},{...release,scope:'all' as const,app:'0.1.0-beta.abcd.all'}]){
+  env.RELEASES=[r]
+  vi.stubGlobal('fetch',vi.fn(async()=>Response.json({...data,channel:'beta',release:r})))
+  for(const route of ['/api/access',pack,'/api/audio/'+release.id+'/0']){
+   expect((await worker.fetch(new Request(origin+route,{headers}),env)).status).toBe(403)
+  }
+  expect(env.ASSETS.fetch).not.toHaveBeenCalled()
+ }
+})

@@ -20,6 +20,7 @@ BASE = Path(".local/voice-cache/f1-1")
 MODEL = Path(".local/voice-model")
 
 
+CUE_VOICES = {"en": "F1", "en-F2": "F2", "en-F5": "F5"}
 KOREAN_SPEEDS = {"ko": 1.0, "ko-short": .84, "ko-90": .90, "ko-92": .92, "ko-94": .94}
 engine = speaker = reader = None
 
@@ -41,7 +42,9 @@ def speak(lang: str, text: str):
     # Same seed per utterance makes interrupted builds reproducible.
     np.random.seed(88)
     # Playback rate is independent of the duration used to synthesize a line.
-    samples, _ = engine.synthesize(text, voice, lang="ko" if lang in KOREAN_SPEEDS else lang,
+    style = CUE_VOICES.get(lang, "F1")
+    selected = voice if style == "F1" else engine.get_voice_style(style)
+    samples, _ = engine.synthesize(text, selected, lang="ko" if lang in KOREAN_SPEEDS else "en",
                                    total_steps=5, speed=KOREAN_SPEEDS.get(lang, 1.0))
     return samples.flatten(), engine.sample_rate
 
@@ -89,7 +92,8 @@ def render(row):
         if verify:
             raise ValueError("missing")
         lang, text = key.split(":", 1)
-        if (lang not in KOREAN_SPEEDS and lang not in ("en", "ipa", "ipa2", "ipa3", "us2", "us3")) or not text.strip():
+        supported = lang in KOREAN_SPEEDS or lang in CUE_VOICES or lang in ("ipa", "ipa2", "ipa3", "us2", "us3")
+        if not supported or not text.strip():
             raise ValueError("invalid text")
         if lang in KOREAN_SPEEDS:
             text = re.sub(r"[~～…]", "", text).strip()
@@ -174,6 +178,7 @@ def main():
                 if hashlib.sha256((root / filename).read_bytes()).hexdigest() != checksum:
                     raise RuntimeError("model mismatch: " + filename)
     def includes(source: str):
+        word = source.startswith(("ipa:", "ipa2:", "ipa3:")) or source.partition(":")[0] in CUE_VOICES
         if args.part == "english":
             return source.startswith(("us2:", "us3:"))
         if args.part == "korean":
@@ -183,9 +188,9 @@ def main():
         if args.part == "short":
             return source.startswith("ko-short:")
         if args.part == "words":
-            return source.startswith(("ipa:", "ipa2:", "ipa3:"))
+            return word
         if args.part == "sentences":
-            return not source.startswith(("ipa:", "ipa2:", "ipa3:"))
+            return not word
         return True
 
     requested = [(row[0], row[-1], args.verify) for row in rows if includes(row[-1])]

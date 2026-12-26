@@ -1,4 +1,4 @@
-import {permissionShape,releaseShape,sameRelease,type Channel,type Release} from '../src/beta/release'
+import {permissionShape,releaseShape,sameRelease,stableVersion,type Channel,type Release} from '../src/beta/release'
 import {packTrack,tracksPerFile} from '../src/media/pack'
 
 type Environment={
@@ -97,10 +97,11 @@ async function serve(req:Request,env:Environment){
  const data=await response.json() as {allowed?:boolean}
  if(data?.allowed===false)return deny(403)
  if(!permissionShape(data,env.CHANNEL))return deny(503)
- if(file==='api/access')return json(data)
  const release=data.release
+ if(release&&env.CHANNEL==='beta'&&(release.scope!=='all'||!stableVersion(release.app)))return deny(403)
+ if(release&&!env.RELEASES.some(r=>releaseShape(r)&&sameRelease(r,release)))return deny(503)
+ if(file==='api/access')return json(data)
  if(!release||(audio?audio[1]!==release.id:file!=='api/pack/'+release.id))return deny(403)
- if(!env.RELEASES.some(r=>releaseShape(r)&&sameRelease(r,release)))return deny(503)
  if(audio){
   const index=Number(audio[2])
   const group=await asset(env,'restricted/'+release.id+'/'+Math.floor(index/tracksPerFile)+'.bin')

@@ -1,5 +1,5 @@
 import {betaBuild} from '../beta/edition'
-import {runtime} from '../beta/runtime'
+import {betaAuthKey,runtime} from '../beta/runtime'
 import type {SupabaseClient} from '@supabase/supabase-js'
 import {useCallback,useEffect,useMemo,useRef,useState,type RefObject} from 'react'
 import {initialProfile,type Profile} from '../domain/model'
@@ -12,8 +12,10 @@ import {changes,emptyStamp,exchange,mergeProfiles,pendingCounter,type SyncResult
 const integration=import.meta.env.MODE==='integration'
 const endpoint=integration?'https://dayling-test.invalid':import.meta.env.VITE_SUPABASE_URL as string|undefined
 const publishable=integration?'sb_publishable_local_test':import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string|undefined
-export const enabled=integration||!!(endpoint&&/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/i.test(endpoint)&&publishable?.startsWith('sb_publishable_'))
-const authKey=enabled?'dayling.session.'+new URL(endpoint!).hostname:''
+// Beta uses runtime().client from the sign-in screen. Rehearsals
+// intentionally have no development Supabase configuration.
+export const enabled=betaBuild||integration||!!(endpoint&&/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/i.test(endpoint)&&publishable?.startsWith('sb_publishable_'))
+const authKey=betaBuild?betaAuthKey:enabled?'dayling.session.'+new URL(endpoint!).hostname:''
 const requested=authKey+'.pending'
 export let loginWarning=''
 let instance:SupabaseClient|undefined

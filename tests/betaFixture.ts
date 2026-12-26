@@ -1,13 +1,15 @@
 import {PGlite} from '@electric-sql/pglite'
 import {readFile} from 'node:fs/promises'
 import {randomUUID} from 'node:crypto'
+import {gradeNames} from '../scripts/beta-policy'
+import {releaseReport} from '../scripts/beta-first'
 
 // A private, throwaway Postgres instance. No Supabase credentials or actual
 // addresses are used. The same migrations run in publication order.
-export const firstRelease={scope:'intro',id:'a'.repeat(64),commit:'b'.repeat(40),content:'2026.12.24.8',app:'0.1.0'}
-export const allRelease={...firstRelease,scope:'all',id:'c'.repeat(64),app:'0.2.0'}
+export const firstRelease={scope:'all' as const,id:'a'.repeat(64),commit:'b'.repeat(40),content:'2026.12.26.305',app:'v1.0.0'}
+export const allRelease={...firstRelease,id:'c'.repeat(64),app:'v1.0.1'}
 export type Actor={name:string,id:string,session:string,channel:'beta'|'check'}
-export async function betaFixture(){
+export async function betaFixture(legacyTrial?:{localid:string,release:object}){
  const db=new PGlite()
  await db.exec(`
   create role anon;
@@ -29,6 +31,11 @@ export async function betaFixture(){
  for(const name of ['20261223133039_dayling_account_sync','20261223233643_dayling_exchange_page','20261224145000_invite_only_beta']){
   await db.exec(await readFile('supabase/migrations/'+name+'.sql','utf8'))
  }
+ if(legacyTrial){
+  await db.query("update dayling_private.beta_settings set trial=$1::jsonb,report=$2::jsonb",
+   [JSON.stringify(legacyTrial.release),JSON.stringify({candidateId:legacyTrial.localid,deviceChecks:'online',deferred:['two-device-sync']})])
+ }
+ await db.exec(await readFile('supabase/migrations/20261226010724_dayling_formal_release.sql','utf8'))
  const value=async<T=unknown>(sql:string,params:unknown[]=[]) =>
   (await db.query<{v:T}>('select '+sql+' as v',params)).rows[0]?.v
  async function set(actor:Actor|'service_role'|'anon'|'root'){
@@ -48,7 +55,28 @@ export async function betaFixture(){
  await db.query("insert into dayling_private.beta_people(email,kind) values ($1,'operator'),($2,'trial')",[owner.name,tester.name])
  const setRelease=async(channel:Actor['channel'],release:object|null=firstRelease)=>{
   await set('root')
-  await db.query('update dayling_private.beta_settings set '+(channel==='beta'?'live':'trial')+'=$1::jsonb',[release?JSON.stringify(release):null])
+  // Identity tests need deterministic open/closed states. Drive the real
+  // database guard with a synthetic local report, never a real receipt.
+  const {live,report}=await value<{live:typeof firstRelease|null,report:Record<string,unknown>}>(
+   "(select jsonb_build_object('live',live,'report',report) from dayling_private.beta_settings)")
+  if(release===null){
+   await db.exec("update dayling_private.beta_settings set report=jsonb_build_object('paused',jsonb_build_object('release',live)),trial=null,live=null")
+   return
+  }
+  if(live&&release===firstRelease&&report.rollback){
+   await db.exec("update dayling_private.beta_settings set live=report->'rollback'->'release',trial=report->'rollback'->'release',report=report->'rollback'")
+   return
+  }
+  const r=release as typeof firstRelease
+  const rows=gradeNames.map(name=>({name,total:1,complete:1,word:1,phrase:0,sentence:0,
+    pending:0,changed:0,excluded:0,aliases:0,aliasOpen:0,issued:1}))
+  const verified=releaseReport({localid:r.id,release:r,preview:false,audit:{grades:rows}},
+   {ready:true,rows,reasons:[],external:[],hardware:[],automatic:[]})
+  const staged=live||report.paused?{...report,upcoming:{...verified,kind:live?'update':'hotfix'}}:verified
+  await db.query('update dayling_private.beta_settings set trial=$1::jsonb,report=$2::jsonb',
+   [JSON.stringify(r),JSON.stringify(staged)])
+  if(channel==='beta')await db.query('update dayling_private.beta_settings set live=trial,report=$1::jsonb',
+   [JSON.stringify(live?{...verified,rollback:report}:verified)])
  }
  async function provision(a:Actor,confirmed=true){
   await set('root')

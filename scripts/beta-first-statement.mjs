@@ -9,7 +9,7 @@ if(process.argv.length!==(action==='replace-trial'?4:3))throw Error('작업과 �
 if(c.source.previous)throw Error('첫 배포 전용 명령입니다.')
 if(action==='trial'||action==='replace-trial'||action==='publish'){
  const data=receipts(c)
- if(data.plan.kind!=='first'||data.plan.scope!=='intro'||data.live!==null)throw Error('첫 배포 전용 명령입니다.')
+ if(data.plan.kind!=='first'||data.plan.scope!=='all'||data.live!==null)throw Error('첫 배포 전용 명령입니다.')
  const prior=action==='replace-trial'?archivedRelease(process.argv[3],c.source.environment,false).old:undefined
  console.log(firstStatement(action,c.source,data.evidence,prior))
 }else console.log(firstStatement(action,c.source,null))

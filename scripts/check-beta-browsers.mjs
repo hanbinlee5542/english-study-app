@@ -22,7 +22,7 @@ for(const [kind,engine,options,device] of [['pc',chromium,{channel:'chrome'},{}]
    assert.equal(response.status(),200)
    await page.getByRole('heading',{name:'초대받은 이메일로 시작해요'}).waitFor({timeout:15000})
    assert.equal(await page.getByLabel('이메일',{exact:true}).count(),1)
-   assert.equal(await page.getByText(site==='check'?'기기 시험용':'지인 전용 베타',{exact:true}).count(),1)
+   assert.equal(await page.getByText(site==='check'?'기기 시험용':'초대 전용',{exact:true}).count(),1)
    await page.locator('summary').click()
    await page.getByText('로그인 전에 추가한 뒤',{exact:false}).waitFor({timeout:5000})
    await page.waitForFunction(()=>!!navigator.serviceWorker?.controller,null,{timeout:35000})
@@ -39,7 +39,7 @@ for(const [kind,engine,options,device] of [['pc',chromium,{channel:'chrome'},{}]
    await page.reload({waitUntil:'domcontentloaded',timeout:13000})
    await page.getByRole('heading',{name:'초대받은 이메일로 시작해요'}).waitFor({timeout:10000})
    assert.equal(await page.locator('input[type="email"]').inputValue(),'')
-   assert.equal(await page.getByRole('heading',{name:'베타 관리'}).count(),0)
+   assert.equal(await page.getByRole('heading',{name:/초대 관리|운영자 화면/}).count(),0)
    assert.deepEqual(other,[])
    assert.deepEqual(errors,[])
    const result={candidate:c.localid,at:new Date().toISOString(),site,kind,version:browser.version(),online:true,offline:true,publicCache:facts.paths.length,submissions:0,errors:0}

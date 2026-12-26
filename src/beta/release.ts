@@ -2,6 +2,7 @@ export type Channel='check'|'beta'
 export type Release={id:string,scope:'intro'|'all',app:string,content:string,commit:string}
 export type Permission={allowed:true,admin:boolean,channel:Channel,user:string,session:string,now:number,release:Release|null}
 
+export const stableVersion=(s:string)=>/^v[1-9]\d{0,5}\.(?:0|[1-9]\d{0,5})\.(?:0|[1-9]\d{0,5})$/.test(s)
 const text=(value:unknown)=>typeof value==='string'&&/^[0-9A-Za-z._-]{1,70}$/.test(value)
 export function releaseShape(v:unknown):v is Release{
  const data=v as Release

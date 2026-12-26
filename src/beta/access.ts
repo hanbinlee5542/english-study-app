@@ -2,7 +2,7 @@ import {createClient,type Session} from '@supabase/supabase-js'
 import {forgetPackages,getBinding,observe,readVersion,saveVersion,validateFiles,versions,type Identity,type LocalVersion} from './archives'
 import {grant,offlineAccess} from './lease'
 import {permissionShape,sameRelease,type Channel,type Permission,type Release} from './release'
-import type {AccessRuntime,DeviceStatus} from './runtime'
+import {betaAuthKey as authKey,type AccessRuntime,type DeviceStatus} from './runtime'
 import type {StudyMaterial} from './material'
 import {maxTrackBytes} from '../media/pack'
 
@@ -11,7 +11,6 @@ type Gate={view:View,message:string,reauth?:boolean}
 type Unpacked=Awaited<ReturnType<typeof validateFiles>>
 declare global{var daylingMaterial:StudyMaterial|undefined}
 const root=document.getElementById('root')!
-const authKey='dayling.member'
 const deviceKey='dayling.installation'
 const denyKey='dayling.disabled'
 const pin='dayling.reading'

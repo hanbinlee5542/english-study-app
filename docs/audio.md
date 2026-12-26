@@ -2,10 +2,11 @@
 
 ## iPhone 무음 모드와 미디어 볼륨
 
-미디어 파일을 포함한 개발판과 지인용 앱에서 iPhone과 iPad의 기본 선택은 **Dayling 미디어 음성**이다. 영어 단어·구절·문장에는 [Kokoro 미국식 영어 음성](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX)을, 한국어 뜻과 번역에는 [Supertonic 3](https://huggingface.co/Supertone/supertonic-3)을 사용한다. 공용 자료를 준비하는 PC에서 AI로 합성한다. 사용자 녹음과 메모를 합성에 사용하지 않는다. 지정해 둔 기기 목소리로 계속 듣거나 설정의 ‘미국식 영어 음성’에서 미디어 음성으로 바꿀 수 있다. 미디어 음성은 기기의 벨소리, 무음 스위치, 미디어 볼륨, 출력 장치를 바꾸지 않는다.
+미디어 파일을 포함한 개발판과 지인용 앱에서 iPhone과 iPad의 기본 선택은 **Dayling 미디어 음성**이다. 영어 단어·구절·문장에는 [Kokoro 미국식 영어 음성](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX)을, 뜻이 흐려지기 쉬운 일부 영어 단어와 한국어 뜻·번역에는 [Supertonic 3](https://huggingface.co/Supertone/supertonic-3)을 사용한다. 공용 자료를 준비하는 PC에서 AI로 합성한다. 사용자 녹음과 메모를 합성에 사용하지 않는다. 지정해 둔 기기 목소리로 계속 듣거나 설정의 ‘미국식 영어 음성’에서 미디어 음성으로 바꿀 수 있다. 미디어 음성은 기기의 벨소리, 무음 스위치, 미디어 볼륨, 출력 장치를 바꾸지 않는다.
 
 - 영어 단어는 [발음기호 변환표](https://github.com/hexgrad/misaki/blob/main/EN_PHONES.md)에 맞춰 사전의 미국식 발음기호를 합성 입력으로 변환한다. 같은 철자의 단어라도 명사와 동사의 강세가 달라지거나 문장 해설에 과거형 발음이 지정되어 있으면 해당 소리를 따로 연결한다. `page`, `change`와 같은 단어를 따로 읽을 때 /dʒ/ 끝소리가 약해지는 경우를 확인해, 단독 재생에서는 두 소리의 순서를 보존해 합성한다. `sheep`, `thick`, `choose`처럼 단독 발음에서 첫 음이나 끝소리가 흐린 경우에는 비교 청취한 미국식 보조 음성을 연결한다. `lawyer`는 이중모음이 분명하게 들리도록 단어와 문장에 같은 읽기를 적용한다. 자동 검사와 표본 청취는 전체 음성의 정확성을 보증하지 않는다.
 - 문장에서는 예문과 해설에 연결된 뜻과 발음, 어형과 문맥을 순서대로 확인한다. 예를 들어 `read`의 현재·과거와 `resume`의 이력서·재개하다를 구분한다. 날짜, 시각과 수량 표현은 화면에 표시된 원문을 그대로 두고 읽는 소리만 변환한다. 문장 끝의 마침표를 유지하고 변환하지 못한 숫자·기호·단어가 있으면 생성을 중단한다. 한국어는 ‘일곱 시’, ‘유월’, ‘시월’ 등 읽는 방법을 지정하고 문장 부호가 없는 짧은 한국어 뜻과 구절은 끝음절이 잘리는 현상을 줄이기 위해 기본 0.84배 속도로 합성한다. 긴 문장까지 포함한 [한국어 198개 문구](../scripts/korean-speech.ts)에는 개별 속도를 지정했다. 이 중 68개가 첫 세 등급에 포함된다. ‘이 후드 티의 가격’과 ‘항구 유람선 관광 예약하기’는 전후 음성을 들어 끝말을 확인했다.
+- [단독 재생 보정](../scripts/isolated-reading.ts)은 표제어의 철자와 합성 입력을 함께 확인한다. `approve`와 `give`의 끝소리, `fence`와 `sketch`의 첫소리, `thigh`와 `sigh`의 구분을 확인했다. `steak`는 합성기에서 같은 소리인 `stake`로 읽고 화면과 채점의 철자는 유지한다. `live`의 두 읽기는 원래의 발음기호에 맞춰 서로 다른 음성으로 저장한다. 보정은 같은 철자라도 발음이 바뀌거나 다른 문장에 포함되면 자동으로 적용되지 않는다.
 - 지원하는 브라우저에서는 듣기를 누를 때 [Audio Session의 playback](https://www.w3.org/TR/audio-session/)을 요청한다. 음성 인식 시작 또는 재생 종료 때 사용 전 상태로 되돌린다. [WebKit의 별도 합성음 처리](https://github.com/WebKit/WebKit/commit/561aa7408385) 때문에 브라우저 기본 음성만으로 무음 상태의 출력은 보장하기 어렵다.
 - 기본 속도에서 사용 가능한 경우 재생 전용 Web Audio로 MP3를 직접 해독한다. 감속과 배속에는 음높이를 유지하는 미디어 플레이어를 사용한다. 같은 플레이어에서 실제 파일을 준비하는 짧은 시간과 재생 대기는 학습 시간에서 제외한다. 단어별 시간 정보가 없는 파일은 재생 중인 문구를 표시한다. 연속 듣기에서 긴 문장과 일치하는 구절 파일이 모두 있으면 순서대로 재생하며 해당 부분을 강조한다. 구절 도중 연결이 끊기면 처음부터 자동으로 다시 읽지 않고 수동 재생을 기다린다. 사용자가 선택한 끊어 듣기 구절과 문법 해설에서 강조한 영어 표현도 별도 문구로 재생한다. 연속 듣기는 영어 → 한국어 → 영어를 같은 재생 세션에서 이어 간다. 일시 정지, 화면 이동, 마이크 시작이나 로그아웃으로 끝난 재생은 늦게 도착한 파일로 다시 시작하지 않는다.
 - 지인용 앱에서는 현재 로그인과 초대 권한, 판본에 맞는 번호로 하나씩 요청한다. 원문이나 메모를 음성 요청에 넣지 않는다. 최근 24개만 탭 메모리에 보관하며 권한 재검사로 화면을 가리거나 페이지를 닫을 때 지운다. 기기 저장 자료 크기에는 내려받는 MP3가 포함되지 않는다.
@@ -43,12 +44,12 @@ python -m venv .local/audio-engine
 .local/audio-engine/Scripts/python.exe -m pip install -r scripts/voice-requirements.txt
 .local/audio-engine/Scripts/python.exe -B tests/voice_renderer_test.py
 node scripts/voice-model.mjs
-node scripts/voice-catalog.mjs
-.local/audio-engine/Scripts/python.exe scripts/render-voice.py
-.local/audio-engine/Scripts/python.exe scripts/render-voice.py --verify
+node scripts/voice-catalog.mjs --all
+.local/audio-engine/Scripts/python.exe scripts/render-voice.py --all
+.local/audio-engine/Scripts/python.exe scripts/render-voice.py --all --verify
 ```
 
-- 첫 세 등급에서 검증한 문구만 준비한다. 일곱 등급을 함께 배포할 때는 목록 생성과 두 번의 음성 명령에 각각 `--all`을 붙인다. 새 문구는 추가로 만들고 같은 문구는 기존 결과를 재사용한다. `--jobs`로 작업 수를 조절할 수 있다. `--part words`는 단어 발음, `--part english`는 나머지 영어, `--part korean`은 한국어에 해당한다. `--part sentences`는 단어 발음을 뺀 두 언어 전체다. 첫 세 등급과 전체 목록이 모두 준비되어 있으면 `--all --additional`로 첫 목록에 없는 입력만 합성할 수 있다. `--offset`은 중복 제거 후 선택한 그룹에서 건너뛸 합성 입력 수다. 작업을 나눴더라도 마지막에는 첫 목록은 `--verify`, 전체 목록은 `--all --verify`만 지정해 모두 검사한다. 합성 파일을 풀어 길이, 모노 채널, 소리 유무를 검사한다. 이 검사는 발음과 뜻의 일치나 실기기 출력을 판정하지 않는다.
+- 정식판은 모든 등급의 음성을 준비한다. 음성 목록을 만들 때와 생성·검사할 때 모두 `--all`을 지정한다. 새 문구는 추가로 만들고 같은 문구는 기존 결과를 재사용한다. `--jobs`로 작업 수를 조절할 수 있다. `--part words`는 단독 재생 보정을 포함한 단어 발음, `--part english`는 나머지 영어, `--part korean`은 한국어에 해당한다. `--part sentences`는 단어 발음을 뺀 두 언어 전체다. 첫 세 등급과 전체 목록이 모두 준비되어 있으면 `--all --additional`로 첫 목록에 없는 입력만 합성할 수 있다. `--offset`은 중복 제거 후 선택한 그룹에서 건너뛸 합성 입력 수다. 작업을 나눴더라도 마지막에는 첫 목록은 `--verify`, 전체 목록은 `--all --verify`만 지정해 모두 검사한다. 합성 파일을 풀어 길이, 모노 채널, 소리 유무를 검사한다. 이 검사는 발음과 뜻의 일치나 실기기 출력을 판정하지 않는다.
 - 영어 문장에는 원본 정밀도의 ONNX 모델을 사용한다. [ONNX Runtime의 GPU 실행 환경](https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html)이 따로 준비된 컴퓨터에서는 영어 문장에만 `--part english --cuda --jobs 2`를 사용할 수 있다. GPU에서 긴 작업은 합성 입력 1,024개마다 모델을 다시 열고, 메모리 할당 실패 건만 한 번씩 다시 시도한다. 이후에도 오류가 있으면 최종 파일 검사를 통과할 수 없다. 일반 설치에서는 위의 CPU 명령을 그대로 쓴다. 모델과 목소리는 고정한 버전과 파일별 SHA-256을 대조한다.
 - 검사 보조로 [영어와 한국어를 받아쓰는 모델](https://huggingface.co/Systran/faster-whisper-small)을 로컬에서 사용했다. 원문과 다르게 인식된 표본을 다시 듣고 숫자 표기나 동음어, 끝소리 누락을 구분한다. 받아쓰기가 일치해도 발음 검수 완료로 집계하지 않는다. 마이크 녹음과 개인 단어는 검사 대상에 포함하지 않는다.
 - 자료가 준비된 PC의 `pnpm dev`에서는 로컬 전용 경로로 음성을 확인한다. 지인판은 32개 단위로 묶어 해당 후보 폴더에만 두고 파일 하나의 크기와 개수를 검사한다. 실배포 후보는 전체 검사로 기록한 음성 수, 총 바이트 수와 파일별 합성 입력 및 MP3의 순서별 확인값이 모두 일치해야 빌드할 수 있다. 같은 길이의 파일도 내용이나 순서가 바뀌면 다시 검사한다. 모의 빌드 `node scripts/build-beta.mjs --rehearse`는 첫 묶음이나 미리 듣기 표본만 사용한다. `--full-audio`를 더하면 사전 검사를 마친 전체 음성을 묶어 로그인부터 오늘의 표현과 재생 종료까지 실제 파일로 시험한다. 모델, 변환 캐시, 지인용 앱의 보호된 학습 음성은 공개 저장소에 올리지 않는다. 설정 미리 듣기용 짧은 표본 `src/media/preview.mp3`는 합성한 “Take your time.” 한 문장이다.
@@ -98,3 +99,14 @@ node scripts/voice-catalog.mjs
 - 받아쓰기는 단어 하나만 채점한다. 한국어 뜻은 첫 재생 뒤에 표시한다. 예문 음성은 기기 음성의 발음 차이를 보완하는 재생 방법이며 별도 힌트로 기록하지 않는다. 듣고 뜻을 고르는 문제에서는 기존의 품사와 문맥을 유지한다.
 - 단어 하나만 전달받은 음성 엔진은 문맥에 맞는 발음을 선택하지 못할 수 있다. 같은 철자의 다른 발음과 소리가 겹치는 단어도 듣기 오답 보기에서 제외한다. 말하기에서 이 단어로 인식되면 직접 확인한다. 사전의 동음어 목록은 선택한 뜻의 발음만 기준으로 삼는다.
 - 자동 시험은 재생한 문구, 정답 가림, 기기 저장과 채점을 검증한다. 실제 기기에서는 선택한 영어 음성으로 단어와 문장을 번갈아 듣고 예문의 목표 단어와 표시된 발음 기호가 일치하는지 확인한다.
+
+### 문장 안의 단어만 들을 때
+
+해설의 **단어별로 듣기**에서는 검토된 발음 기호를 먼저 찾는다. 사전에서 동사의 원형만 연결했거나 숙어 안에 묶인 단어라면 [문맥별 발음 규칙](../src/content/contextVoice.ts)으로 해당 문항의 소리를 고른다. 이 규칙은 단어장 뜻, 채점과 복습 일정을 바꾸지 않는다.
+
+- 이미 읽었다는 문장의 `read`와 교정을 마쳤는지 묻는 문장의 `proofread`는 끝을 /rɛd/로 읽는다. 앞으로 읽을 때 쓰는 원형은 /riːd/를 유지한다.
+- [live action](https://dictionary.cambridge.org/us/pronunciation/english/live-action)의 첫 단어는 /laɪv/로 재생한다. [update](https://dictionary.cambridge.org/dictionary/english/update)는 명사의 첫 음절과 동사의 둘째 음절에 강세를 둔다.
+- [lives](https://dictionary.cambridge.org/dictionary/english/lives)가 생활을 뜻하는 복수형이면 /laɪvz/를 사용한다. 사람이 어디에 산다는 문장에서는 /lɪvz/를 유지한다.
+- [used to](https://dictionary.cambridge.org/pronunciation/english/used-to)로 과거 습관을 말하거나 [get used to](https://dictionary.cambridge.org/dictionary/english/be-used-to)로 익숙해진다고 말할 때는 문장과 같은 무성음을 쓴다. 도구를 사용했다는 문장의 동사는 /juːzd/를 유지한다.
+
+해당 판본에 포함된 자료의 행 번호와 해당 단어, 발음 기호만 함께 묶는다. 새 소리는 목록 끝에 추가한다. 기기 자체 음성으로 재생할 때는 운영체제의 발음 선택에 따라 다르게 들릴 수 있다.

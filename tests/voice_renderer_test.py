@@ -28,6 +28,25 @@ class PronunciationTest(unittest.TestCase):
                 self.assertEqual((len(samples), rate), (10, 24000))
                 model.synthesize.assert_called_with("한국어", "F1", lang="ko", total_steps=5, speed=pace)
 
+    def test_retake_styles_keep_english_and_korean_separate(self):
+        from unittest.mock import Mock
+        function = renderer["speak"]
+        engine = Mock(sample_rate=24000)
+        engine.get_voice_style.side_effect = lambda name: name
+        engine.synthesize.return_value = (np.ones(2500), None)
+        with patch.dict(function.__globals__, {"engine": engine, "voice": "F1"}):
+            for key, style, lang in [("en-F2", "F2", "en"), ("ko", "F1", "ko"), ("en-F5", "F5", "en"), ("en", "F1", "en")]:
+                function(key, "word")
+                engine.synthesize.assert_called_with("word", style, lang=lang, total_steps=5, speed=1.0)
+
+    def test_retakes_reject_unlisted_speakers(self):
+        render = renderer["render"]
+        with tempfile.TemporaryDirectory() as folder:
+            with patch.dict(render.__globals__, {"BASE": Path(folder)}):
+                key = "en-F0:Focus."
+                digest = hashlib.sha256(key.encode()).hexdigest()
+                self.assertIn("invalid text", render((digest, key, False))[2][1])
+
     def test_sentence_variants_use_the_pinned_speaker(self):
         from unittest.mock import Mock
         speak = renderer["speak"]

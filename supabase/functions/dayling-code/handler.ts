@@ -70,7 +70,7 @@ async function deliver(rt:Runtime,a:Attempt){
   },'generate')
   const code=data.email_otp
   if(typeof code!=='string'||!otp.test(code)||data.email?.trim().toLowerCase()!==a.email)throw new ProviderError('invalid_challenge',0)
-  const note=a.channel==='check'?'Dayling 시험 환경':'Dayling 지인 베타'
+  const note=a.channel==='check'?'Dayling 시험 환경':'Dayling 하루 영어'
   await post(rt,'https://api.brevo.com/v3/smtp/email',{'Content-Type':'application/json','api-key':c.mailKey,accept:'application/json'},{
    sender:{name:'Dayling',email:c.sender},to:[{email:a.email}],
    subject:note+' 로그인 인증번호',

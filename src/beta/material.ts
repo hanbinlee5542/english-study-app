@@ -10,6 +10,7 @@ export type Reading=[key:string,links:Link[]]
 export type Notes=[text:string,values:{short:string,long:string}[]]
 export type StudyMaterial={
  maxGrade:2|6
+ wordAudio?:[number,string,string][]
  audio?:{count:number,digest:string,uses?:string[]}
  items:Item[]
  stamps:string[]

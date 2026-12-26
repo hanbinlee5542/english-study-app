@@ -1,12 +1,11 @@
-import {evaluate,type Candidate} from './beta-eligibility.ts'
-import {checkCounts} from './beta-policy.ts'
+import {evaluate,suites,realChecks,phones,type Candidate} from './beta-eligibility.ts'
+import {checkCounts,firstPlan,initialVersion} from './beta-policy.ts'
 import {priorTrialFor,type PriorTrial} from './beta-previous.ts'
 import {releaseShape,sameRelease} from '../src/beta/release.ts'
 
 // First rollout only. The generated statement has no credentials and makes
 // no network calls. A project operator applies it to the designated database.
 // The event and release change succeed together, or both affect zero rows.
-const plan={kind:'first',scope:'intro'}
 const text=(s:string)=>"'"+s.replaceAll("'","''")+"'"
 const json=(v:unknown)=>text(JSON.stringify(v))+'::jsonb'
 export const labels:Record<string,string>={
@@ -30,10 +29,28 @@ export function pauseFields(candidate:Candidate,note:string,security:boolean){
  const paused={candidateId:candidate.localid,release:candidate.release,security}
  return `live=null,trial=null,report=(report-'candidateId'-'upcoming'-'beforeAttempts'-'rollback')||${json({paused,blocks:[note+' 점검 중']})}`
 }
+// Only an aggregate, de-identified checklist goes to the operator screen.
+// Individual devices, account addresses and raw evidence stay outside SQL.
+export function releaseReport(c:Candidate,status:ReturnType<typeof evaluate>){
+ const blocks=status.external.map(k=>labels[k]??k)
+ if(status.hardware.length){
+  blocks.push('휴대폰 종합 시험 '+(phones.length-status.hardware.length)+' / '+phones.length+' · '+
+   status.hardware.map(k=>deviceNames[k]).join(', '))
+ }
+ return {
+  candidate:c.release.app,candidateId:c.localid,release:c.release,packageId:c.release.id,policy:'dayling-all-v1',
+  grades:status.rows.map(({name,complete,total,pending,changed,excluded,aliasOpen})=>
+   ({name,complete,total,pending,changed,excluded,aliasOpen})),
+  blocks,deviceChecks:'full',deferred:[],
+  automatic:suites.filter(s=>!status.automatic.includes(s)),
+  services:realChecks.filter(s=>!status.external.includes(s)),
+  devices:phones.filter(s=>!status.hardware.includes(s))
+ }
+}
 export type Step='trial'|'replace-trial'|'publish'|keyof typeof reasons
 export function firstStatement(action:Step,c:Candidate & {priorTrial?:PriorTrial},evidence:unknown,prior?:Pick<Candidate,'release'|'localid'|'preview'>){
  const {localid,release}=c
- if(!/^[0-9a-f]{64}$/.test(localid)||c.preview!==false||!releaseShape(release)||release.scope!=='intro')
+ if(!/^[0-9a-f]{64}$/.test(localid)||c.preview!==false||!releaseShape(release)||release.scope!=='all'||release.app!==initialVersion)
   throw Error('첫 배포 후보를 확인해 주세요.')
  if(action!=='replace-trial'&&prior)throw Error('교체 전용 명령을 사용해 주세요.')
  const {app,id,scope,commit,content}=release
@@ -50,37 +67,29 @@ select ${text(name)},${text(app+' · '+note)} from changed returning action,at_t
   return event(pauseFields(c,note,action==='security'),
    `live=${target} and report->>'candidateId'=${text(localid)}`,'pause',note)
  }
- const status=evaluate(c,evidence,plan,null)
+ const status=evaluate(c,evidence,firstPlan,null)
  if(status.automatic.length||status.external.some(name=>name.endsWith('-https'))||
-    checkCounts(c.audit.grades,'intro').issues.length)
+    checkCounts(c.audit.grades,'all').issues.length)
   throw Error('후보와 공통 시험 결과를 먼저 확인해 주세요.')
  const guards=`live is null and not (report ? 'paused')
   and coalesce(report->>'quotaBlocked','false')='false'
   and (select count(*) from dayling_private.beta_messages where requested>clock_timestamp()-interval '24 hours')<daily_messages
   and (select count(*) from dayling_private.beta_people where kind='friend' and revoked_at is null)<=max_friends`
- const blocks=status.external.map(k=>labels[k])
- const mode=status.onlineOnly?'online':'full'
- if(status.hardware.length){
-  const count=Object.keys(deviceNames).length
-  const label=status.onlineOnly?'휴대폰 온라인 확인':'휴대폰 설치 전후 확인'
-  blocks.push(label+' '+(count-status.hardware.length)+' / '+count+' · '+status.hardware.map(k=>deviceNames[k]).join(', '))
- }
- const report={candidate:app,candidateId:localid,grades:status.rows.map(({name,complete,total,changed})=>({name,complete,total,changed})),blocks,
-  deviceChecks:mode,deferred:status.deferred}
+ const report=releaseReport(c,status)
  if(action==='trial'||action==='replace-trial'){
   const same=`trial=${target} and report->>'candidateId'=${text(localid)}`
-  let guard=`trial is null or (${same})`
+  let guard=c.priorTrial?same:`trial is null or (${same})`
   let note='지정 계정 시험 준비'
   if(action==='replace-trial'){
    if(!prior||prior.preview!==false||!c.priorTrial||prior.localid===localid||
     prior.localid!==c.priorTrial.localid||!releaseShape(c.priorTrial.release)||
-    !sameRelease(priorTrialFor(prior,release).release,c.priorTrial.release))throw Error('교체할 초급 시험판을 포함해 다시 빌드해 주세요.')
+    !sameRelease(priorTrialFor(prior,release).release,c.priorTrial.release))throw Error('교체할 시험판을 포함해 다시 빌드해 주세요.')
    guard=`trial=${json(prior.release)} and report->>'candidateId'=${text(prior.localid)}`
    note='지정 계정 시험판 교체 · 기존 '+prior.release.app
   }
   // Keep a stable baseline while refreshing pending checks. A previous
   // version's answers alone cannot authorize the replacement.
-  return event(`trial=${target},report=(report-'upcoming'-'rollback')||${json(report)}||
+  return event(`trial=${target},report=(case when report ? 'quotaBlocked' then jsonb_build_object('quotaBlocked',report->'quotaBlocked') else '{}'::jsonb end)||${json(report)}||
   jsonb_build_object('beforeAttempts',case when ${same} and report ? 'beforeAttempts'
     then (report->>'beforeAttempts')::bigint else ${testerAttempts} end)`,`${guards}
   and (${guard})
@@ -90,7 +99,9 @@ select ${text(name)},${text(app+' · '+note)} from changed returning action,at_t
  if(action!=='publish'||!status.ready)throw Error('개방 조건 미충족')
  return event(`live=trial,report=report||${json(report)}`,`${guards}
   and trial=${target} and report->>'candidateId'=${text(localid)}
-  and coalesce(report->>'deviceChecks','full')=${text(mode)}
+  and report->>'deviceChecks'='full' and report->>'policy'='dayling-all-v1'
+  and report->>'packageId'=${text(id)}
+  and exists(select from dayling_private.beta_people where kind='trial' and revoked_at is null)
   and exists(select from dayling_private.beta_people where kind='operator' and personal_id is not null and revoked_at is null)
-  and ${testerAttempts}>(report->>'beforeAttempts')::bigint`,'publish','첫 배포 필수 시험 통과')
+  and ${testerAttempts}>(report->>'beforeAttempts')::bigint`,'publish','전 등급 첫 정식 출시')
 }

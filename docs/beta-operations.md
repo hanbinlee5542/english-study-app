@@ -4,13 +4,13 @@
 
 > **2026.12.26 변경**  첫 출시 대상은 Pre-A1~C2 전 등급 v1.0.0이다. 지정 계정으로만 시험하고, 모든 검사를 통과하면 같은 후보를 초대 명단에 바로 개방한다. A2까지의 초급판은 지인에게 열지 않는다.
 >
-> **구현 전 주의**  커밋 `5666dfc1`의 최초 개방 명령은 초급판만 지원한다. 아래 기존 명령과 주소에 남은 `beta`는 내부 이름이다. 전 등급 최초 배포 절차를 구현하고 검증한 뒤에만 정식판에 적용한다. 기존 초급판의 발행 명령이나 운영 이력을 이용해 이 제한을 우회하지 않는다.
+> 명령과 주소에 있는 `beta`는 기존 저장 경로와 로그인 상태를 유지하기 위한 내부 이름이다. 버전은 `package.json`에서 읽는다. 최초 정식판은 `v1.0.0`이고 이후에는 더 높은 정식 버전을 사용한다.
 
-### 전 등급 최초 출시를 위해 변경할 부분
+### 첫 정식 출시 준비
 
-- 운영판이 없는 상태에서 전 등급 후보로 첫 시험과 개방을 허용하고, 일부 등급만 담은 최초 배포는 차단한다. [배포 정책](../scripts/beta-policy.ts), [후보 판정](../scripts/beta-candidate.mjs), [첫 배포](../scripts/beta-first.ts)와 서버 측 조건을 함께 확인한다.
-- [빌드](../scripts/build-beta.mjs)와 [시험판 교체](../scripts/beta-previous.ts)에서 기존 초급 시험판을 전 등급 시험판으로 안전하게 교체한다. 운영판은 비워 둔다. 이전 기록은 보존하고 검증 결과는 새 후보에 맞춰 다시 수집한다.
-- 초대 안내·인증·관리·학습 화면과 버전 표시를 정식판에 맞춘다. [후속 배포](../scripts/beta-transition.ts)는 전 등급판에서 다음 전 등급판으로 일반 업데이트와 긴급 수정을 모두 지원해야 한다.
+- [서버의 정식판 검사](../supabase/migrations/20261226010724_dayling_formal_release.sql)를 적용한다. 기존 초급 시험판이나 사용자 자료는 변경하지 않는다. 일곱 등급의 건별 집계, 현재 지정 시험판, 후보 번호, 온라인·오프라인과 네 환경의 실제 결과가 맞는 경우만 개방한다.
+- [후보 조립](../scripts/build-beta.mjs)은 전 등급으로 고정했다. [이전 판본](../scripts/beta-previous.ts)의 자료를 함께 보관해도 초급판은 시험 주소에서 전환을 마칠 때까지만 쓸 수 있다. 지인용 주소의 허용 목록에는 넣지 않는다.
+- [서버 발행](../scripts/beta-first.ts)과 [후속 전환](../scripts/beta-transition.ts)은 한 문장으로 적용할 SQL을 만든다. 첫 출시, 일반 업데이트, 긴급 수정의 판정 근거를 섞지 않는다.
 
 ### 기존 초급 후보 보관
 
@@ -44,21 +44,22 @@
 
 ## 2. 같은 후보로 시험하기
 
-이미 만든 후보가 있으면 `pnpm run beta:status`부터 실행한다. 기존 결과는 `.local/candidate.json`이 가리키는 `.local/editions/<후보 식별자>/results`에 있다. 현재 Git HEAD가 문서 작성으로 바뀌어도 배포 대상 소스와 파일이 같으면 그 후보를 유지한다. 실제 코드·설정·자료를 변경했을 때만 새 후보를 만든다.
+현재 운영판이 없는 최초 출시 단계에서는 먼저 두 실제 주소의 상태와 `trial`, `live`, `report.candidateId`를 확인한다. 기존 시험판의 `.local/candidate.json`과 해당 폴더를 보관한다. 새로 만든 정식 후보의 `.local/candidate.json`은 `.local/editions/<후보 식별자>`와 그 안의 `results`를 가리킨다.
 
-판정 도구만 변경했다면 `scripts/beta-candidate.mjs`의 `reviewFiles` 네 파일 안에서 커밋된 변경인지 확인한다. 이때 앱 빌드는 그대로 두고 `pnpm run beta:verify unit`으로 판정 도구 변경분이 반영된 전체 단위·통합 시험을 다시 실행한다. 변경된 판정 도구와 일치하는 `review` 값이 없으면 이전 시험 기록은 인정하지 않는다. 앱, 배포 파일, 콘텐츠, Worker, 정책이나 빌드 입력이 바뀐 경우에는 이 절차로 기존 후보에 대한 검사를 대체할 수 없다.
+후보를 만든 뒤 앱, 콘텐츠, 배포 설정, 판정 도구 또는 시험 코드가 바뀌면 배포를 보류한다. 수정한 소스가 저장된 다음 다시 빌드하고 새 후보의 모든 검사를 진행한다. 문서만 변경된 경우에는 기존 소스와 파일이 동일한지 확인한다.
 
 새 빌드는 [미디어 음성 준비](audio.md#미디어-음성-준비)를 먼저 실행한다. 이미 고정한 후보에는 음성을 따로 덧붙이지 않는다. 초대 권한과 현재 판본을 요청마다 확인하며, 한 번에 해당 문구의 MP3만 내려보낸다. 음성 묶음의 직접 접근과 권한 회수 후 재생 요청도 배포 검사에 포함한다.
 
-기존 빌드·검사 명령의 구성은 다음과 같다. 아래 기본 빌드는 초급판을 만들므로 v1.0.0의 최초 배포에 그대로 사용하지 않는다.
+기존 시험판이 있으면 첫 명령 전에 `.local/candidate.json`의 `localid`를 서버의 후보 번호와 대조한다. 기존 시험판이 없는 첫 설치에서만 `--replace-trial --from $previous`를 생략한다.
 
 ```powershell
-pnpm run beta:build
+$previous = (Get-Content -Raw -Encoding utf8 .local/candidate.json | ConvertFrom-Json).localid
+pnpm run beta:build --replace-trial --from $previous
 pnpm run beta:verify
 pnpm run beta:status
 ```
 
-- 기존 초급 시험판 교체 방식인 `--replace-trial --from <기존_시험_후보_ID>`는 초급판끼리만 전환할 수 있었다. 정식판에서는 기존 후보 폴더와 `.local/candidate.json`의 `localid`를 보존하고 지인용 `live`가 비어 있을 때만 지정 계정의 `trial`을 교체한다. 두 주소를 검사한 후 전환한다.
+- `--replace-trial`은 운영판이 비어 있는 상태에서만 적용한다. 변경 전 시험판 자료의 원본 파일과 배포 환경이 일치해야 한다. 이전 시험용 앱이 열려 있으면 풀이를 저장하고 모든 창을 닫았다가 다시 연다. 서버에 운영 이력을 만들지 않는다.
 - `beta:build`는 검증 집계와 현재 소스를 대조한다. 정상 판정된 뜻과 예문, 문장, 필요한 과거 이력만 복원해 검사하고 전용 파일을 만든다. 모의 후보나 개발 빌드 `dist/`는 게시하지 않는다.
 - `beta:verify`는 자료 재검사, 단위·통합 시험, 개발판 빌드, 로컬 Cloudflare 실행 시험, 초대 전용 브라우저 시험, 기존 PC·모바일 모사·모의 동기화 시험을 실행한다. 나눠 실행할 때는 `validation unit build gateway beta pc mobile cloud` 중 시험 이름을 인수로 준다. 가상 API와 임시 DB로 시험한 결과를 실제 수신·실기기 증거로 쓰지 않는다.
 - [로컬 Worker 시험](../scripts/check-beta-runtime.mjs)은 두 환경에서 실제 라우팅, 권한 거절 후 재확인, 허가 시 파일 해시, 메일 응답 형식과 리디렉션 거절을 검사한다. 권한 서버와 메일 서버는 127.0.0.1로 대체한다.
@@ -83,7 +84,7 @@ node scripts/check-beta-browsers.mjs
 
 ## 3. 시험 계정과 실제 증거
 
-아래는 기존 [첫 배포 명령](../scripts/beta-first-statement.mjs)의 동작이다. 전 등급 최초 출시 지원 여부를 확인하기 전에는 발행에 사용하지 않는다. 명령은 SQL만 출력한다. 대상은 기존 영어 앱 Supabase 프로젝트 하나다. 후보와 DB 상태가 바뀌지 않았음을 확인하고 출력된 한 문장을 그 프로젝트에 적용한다. 성공하면 이벤트 한 행이 반환된다. 0행이면 상태가 달라졌으므로 현재 판본·명단·메일 한도·증거부터 다시 검사한다.
+[첫 배포 명령](../scripts/beta-first-statement.mjs)은 SQL을 출력한다. 대상은 기존 영어 앱 Supabase 프로젝트 하나다. 후보와 DB 상태가 바뀌지 않았음을 확인하고 출력된 한 문장을 그 프로젝트에 적용한다. 성공하면 이벤트 한 행이 반환된다. 0행이면 현재 판본·명단·메일 한도·증거를 다시 확인한다.
 
 | 단계 | 명령 | 결과 |
 |---|---|---|
@@ -99,9 +100,8 @@ node scripts/check-beta-browsers.mjs
 | `check-https`, `beta-https` | `pnpm run beta:sites`가 두 실제 주소를 재점검하고 생성한다. |
 | `external-mail` | 지정한 외부 메일 수신, 요청한 창의 1회 인증 성공, 실수신 시간과 받은편지함 분류 |
 | `invited-study` | 지정 계정이 시험판에서 학습을 시작하고 문제를 푼 뒤 재실행해 진도와 저장·전송을 확인한다. 정상 계정의 초대 관리 접근 차단도 확인한다. |
-| `two-device-sync` | PC·휴대폰에서 각각 오프라인으로 풀이한 뒤 역순으로 연결해 최초 성적·오답·진도·메모의 누락 및 중복 여부를 확인한다. |
+| `two-device-sync` | 두 기기에서 오프라인으로 풀고 역순으로 연결한다. `reverseReconnect`, `repeatedSync`, `firstResults`, `review`, `progress`, `notes`, `noDuplicates`를 관찰한 뒤 모두 참이고 `pending`이 숫자 0일 때 통과한다. |
 | `two-device-online` | 같은 계정으로 PC → 휴대폰과 휴대폰 → PC 양방향을 확인한다. 각 방향의 실제 기기 표시와 서버 집계를 대조하고 `pcToPhone`, `phoneToPc` 둘 다 확인해야 한다. |
-| `offline-deferral` | 과거 초급 시험판에만 사용한 보류 기록이다. 정식판의 오프라인 재실행·역순 병합을 생략하는 근거로 사용할 수 없다. |
 | `operator` | 운영자 로그인, 실제 등록한 대상의 상태, 명단 관리와 권한 거절 확인. 중복·회수·재초대는 승인된 시험 대상에서만 추가로 확인한다. |
 | `free-tier` | 계정의 무료 사용 상태, 발송 가능 상태, 메일·요청·저장·전송량의 잔여 한도 확인 |
 | `iphone-browser`, `iphone-installed` | 실제 iPhone Safari와 홈 화면 앱 각각의 기기·OS 및 해당 범위의 필수 동작 |
@@ -115,7 +115,7 @@ iPhone Safari, Android Chrome과 각각의 홈 화면 앱에서 로그인, 대�
 
 PC와 휴대폰에서 같은 계정으로 온라인 양방향 동기화를 확인한다. 두 기기에서 각각 오프라인으로 풀이하고 역순으로 다시 연결해 최초 성적, 진도, 오답과 메모가 중복되거나 사라지지 않았는지 확인한다. 개발용 기록은 자동 이관하지 않는다.
 
-[판정 코드](../scripts/beta-eligibility.ts)는 결과 폴더의 같은 이름을 가진 원본과 JSON을 짝지어 검사한다. 자동 시험은 `.log`, 나머지는 `.txt`이다. 시험 JSON 필드는 `candidate`(후보 식별자), `at`(확인 시각 UTC), `passed`, `hash`(원본 바이트의 SHA-256)다. 자동 시험에는 `tests`를 추가한다. 실기기는 `model`, `os`, `browser`, `installed`, `signIn`, `study`, `listening`, `deniedMic`, `resume`, `offline`을 함께 기록한다. 오프라인을 확인하지 못하면 해당 환경은 미완료로 남긴다. `installed`는 실제 실행 방식에 따라 달라진다. 다른 후보에서 확인한 기록은 복사하지 않는다.
+[판정 코드](../scripts/beta-eligibility.ts)는 같은 이름의 원본과 JSON을 짝지어 검사한다. 자동 시험은 후보 번호로 시작하는 `.log`, 나머지는 개인 정보를 뺀 관찰 기록 `.txt`를 보관한다. 기록에는 `candidate`(후보 식별자), `at`(UTC), `passed`, `hash`(원본 바이트의 SHA-256)를 넣는다. 자동 시험에는 `tests`를 기록한다. 실기기 결과에는 `model`, `os`, `browser`, `installed`와 실제 확인한 `signIn`, `study`, `listening`, `retryMic`, `deniedMic`, `typedFallback`, `resume`, `offline`을 기록한다. iPhone 두 환경은 `silentMedia`도 필요하다. 기기에서 실행하지 않은 항목은 미확인으로 남긴다. 기존 시험판의 보류 기록으로 통과할 수 없다.
 
 ### 첫 인증과 기록 확인
 
@@ -133,14 +133,14 @@ PC와 휴대폰에서 같은 계정으로 온라인 양방향 동기화를 확�
 
 ### 후속 배포와 긴급 수정
 
-1. 운영 중인 전 등급 후보의 64자리 `localid`와 폴더를 보관한다. `release.id`는 학습 파일의 확인값이라 후보 번호와 다르다. 일반 개선은 현재 전 등급판을 기준으로 다음 전 등급판을 준비한다. 예전 `--all --from`은 초급판을 확장하는 방식이므로 일반 업데이트 구현과 시험을 먼저 마친다. 이전 판본과 새 판본의 ZIP·음성 파일을 대조한다.
-2. 긴급 수정은 보안·기록 유실·학습 장애·명백한 오답에 한정한다. 운영 커밋을 기준으로 고친 뒤 `.local/hotfix.json`에 `kind`를 `hotfix`로, `scope`를 운영 중인 `all`로 넣는다. `reason`은 `security`, `lost-progress`, `blocked-study`, `incorrect-answer` 중 하나다. `baseCommit`에 기존 40자리 커밋, `detail`에 원인과 영향, `changeReport`에 수정 전후 결과를 남긴다. 기존 전 등급 긴급 수정 명령은 `pnpm run beta:build --hotfix --all --from <운영_후보_ID>`이다.
+1. 직전 정식판의 64자리 `localid`와 폴더를 보관한다. `release.id`는 학습 파일의 확인값이므로 후보 번호와 다르다. `package.json`의 버전을 올리고 일반 개선은 `pnpm run beta:build --from <운영_후보_ID>`로 조립한다. 이전 판본과 새 판본의 ZIP 및 음성 파일을 대조한다. 새 버전은 일곱 등급을 모두 포함해야 하며 시험판 교체 명령을 사용하지 않는다.
+2. 긴급 수정은 보안·기록 유실·학습 장애·명백한 오답에 한정한다. 운영 커밋을 기준으로 고친 뒤 `.local/hotfix.json`에 `kind`를 `hotfix`로, `scope`를 운영 중인 `all`로 넣는다. `reason`은 `security`, `lost-progress`, `blocked-study`, `incorrect-answer` 중 하나다. `baseCommit`에 기존 40자리 커밋, `detail`에 원인과 영향, `changeReport`에 수정 전후 결과를 남긴다. 긴급 수정 명령은 `pnpm run beta:build --hotfix --from <운영_후보_ID>`이다.
 3. `pnpm run beta:verify`와 `pnpm run beta:status`를 실행한다. 새 후보의 `previous`에 포함된 운영 범위와 계획을 기준으로 판정한다. 결과 폴더의 별도 계획 파일로 바꾸지 않는다. 두 주소의 새 Worker가 직전과 새 판본을 모두 허용하는지 배포 전 확인한다. 새 파일은 닫힌 상태로 두고 기존 운영 판본을 유지한 채 위의 두 주소 점검을 반복한다.
 4. `node scripts/beta-transition-statement.mjs trial`로 시험판만 전환한다. 다음 명령들도 SQL을 출력한다. 적용 시 기존 판본과 식별자, 한도, 시험 계정이 일치해야 한다. 운영자 화면의 ‘다음 배포’에서 남은 시험을 확인한다. 최초 출시와 마찬가지로 미실시 항목을 통과로 기록하지 않는다.
 5. 이상이 있으면 `cancel-trial`로 시험 전환을 취소한다. 통과한 후보는 `publish`를 적용하고 두 주소의 접근·저장·동기화를 확인한다. 운영 중인 버전이 예상과 다르거나 새 풀이가 없으면 전환하지 않는다. 문제가 생겨 안전한 직전 판본으로 돌아갈 때만 `rollback`을 사용한다. 현재 파일·초대·풀이와 새 버전에서 생성된 기록을 삭제하지 않는다.
 6. 안전한 복귀가 어려우면 `pause`, 보안 문제라면 `pause-security`를 적용한다. 첫 배포는 위의 첫 배포 전용 중지 사유를 쓴다. 시험·지인 학습을 모두 닫고 중지한 판본을 보존한다. 이 판본을 출발점으로 같은 등급의 긴급 수정만 시험할 수 있다. 보안으로 중지했다면 보안 수정만 가능하다. 새로 시험하고 발행한 뒤에도 중지한 버전으로 되돌릴 수 없다.
 
-기존 초급판에서 전 등급판으로 전환하던 모의 시험은 과거 동작의 확인용으로만 남긴다. 정식판은 운영판이 없는 상태의 최초 개방과 전 등급판 사이의 업데이트·복구를 각각 연습한다. 연습용 번호와 실제 후보 번호는 서로 바꿔 쓸 수 없다.
+로컬 연습은 `node scripts/build-beta.mjs --rehearse --full-audio`, `node scripts/check-beta-runtime.mjs --rehearse`, `pnpm exec playwright test --config=playwright.beta.config.ts` 순으로 실행한다. 모의 계정과 가상 서버 응답을 사용한다. 첫 정식 후보에서 모의 후속 전 등급판으로 바꿨다가 되돌리는 시험과, 실제 교체 대상이 있는 경우 해당 시험판에서 정식 후보로 넘어가는 시험을 구분한다. 후속 업데이트는 복구할 실제 직전 판본으로 확인한다. 연습 기록은 배포 증거로 사용하지 않는다.
 
 ## 5. 무료 운용 점검
 

@@ -5,13 +5,13 @@ import {packTrack,tracksPerFile} from '../src/media/pack'
 import {courseLines,mediaKey} from '../src/media/lines'
 import type {StudyMaterial} from '../src/beta/material'
 import {randomUUID} from 'node:crypto'
-import {initialProfile,emptyMeta} from '../src/domain/model'
+import {grades,initialProfile,emptyMeta} from '../src/domain/model'
 import {begin} from '../src/domain/start'
 import type {Release} from '../src/beta/release'
 
 const pointer=process.env.DAYLING_CANDIDATE?'.local/candidate.json':'.local/rehearsal.json'
 const {release,path}=JSON.parse(readFileSync(pointer,'utf8')) as {release:Release,path:string}
-const intro=release.scope==='intro'
+if(release.scope!=='all'||!/^v[1-9]\d*\.\d+\.\d+$/.test(release.app))throw Error('Expected one formal release for all seven grades')
 const {priorTrial}=JSON.parse(readFileSync(path+'/manifest.json','utf8')) as {priorTrial?:{release:Release}}
 const audioPack=(index:number,id=release.id)=>path+'/assets/restricted/'+id+'/'+Math.floor(index/tracksPerFile)+'.bin'
 const switchPath=()=>'.local/switch-fixture/'+path.split('/').at(-1)
@@ -128,7 +128,7 @@ async function install(page:Page,s=state(),account=person){
    }else if(op==='revoke'&&member){member.status='revoked';member.version++;member.revoked=new Date().toISOString()}
    else if(op==='restore'&&member){member.status=s.opened?'waiting':'closed';member.version++;member.revoked=undefined}
    return reply({release:s.opened?release:null,checked:new Date().toISOString(),members,events:[],offlineHours:168,maxFriends:10,mailLimit:120,reserved:0,failed:0,
-    report:{grades:[{name:'A2',total:5,complete:5,changed:0}],blocks:s.opened?[]:['기기 확인'],
+    report:{grades:grades.map(name=>({name,total:5,complete:5,changed:0})),blocks:s.opened?[]:['기기 확인'],
      paused:s.paused?{security:false}:undefined,
      upcoming:s.opened||s.paused?{title:'학습 장애 긴급 수정',candidate:'next-test',
       grades:[{name:'A2',total:6,complete:5,changed:1}],blocks:['설치판 확인']}:undefined}})
@@ -324,7 +324,8 @@ test('T02 prelaunch operator enrolls, searches, revokes and explicitly restores 
  s.opened=false
  await requestCode(page)
  await code(page)
- await expect(page.getByRole('heading',{name:'베타 관리'})).toBeVisible()
+ await expect(page.getByRole('heading',{name:'운영자 화면',level:1})).toBeVisible()
+ await expect(page.getByRole('heading',{name:'초대 관리',level:2})).toBeVisible()
  const inbox=page.getByLabel('초대할 이메일')
  await inbox.fill('Friend@Example.invalid')
  await button(page,'등록').click()
@@ -355,6 +356,8 @@ test('T02 T10 operator sees the live and staged versions separately without chan
  const live=page.locator('section').filter({has:page.getByRole('heading',{name:'배포 현황'})})
  const pending=page.getByRole('region',{name:'다음 배포'})
  await expect(live).toContainText(release.app)
+ await expect(live.locator('tbody tr')).toHaveCount(7)
+ await expect(live).toContainText('Pre-A1 ~ C2')
  await expect(live).toContainText('5 / 5 · 100.00%')
  await expect(live).not.toContainText('설치판 확인')
  await expect(pending).toContainText('학습 장애 긴급 수정 · next-test')
@@ -366,7 +369,9 @@ test('T02 T10 operator sees the live and staged versions separately without chan
  await page.evaluate(()=>{Object.defineProperty(navigator,'clipboard',{value:undefined})})
  await button(page,'초대 안내 복사').click()
  const message=await page.getByLabel('지인에게 공유할 안내').inputValue()
- expect(message).toContain(intro?'A2까지':'C2까지')
+ expect(message).toContain('입문부터 고급까지')
+ expect(message).toContain('진단')
+ expect(message).not.toMatch(/베타|A2까지|준비 중/)
  expect(message).not.toMatch(/@|next-test/)
  await page.screenshot({path:'.local/transition-'+info.project.name+'.png',fullPage:true})
  s.paused=true
@@ -390,14 +395,16 @@ test('T05 verified grade range and selectors, private cache and no preview or ad
  const select=page.locator('select').filter({has:page.locator('option[value="6"]')}).first()
  for(let n=0;n<7;n++){
   const option=select.locator('option[value="'+n+'"]')
-  if(intro&&n>2){await expect(option).toBeDisabled();await expect(option).toContainText('준비 중')}
-  else await expect(option).toBeEnabled()
+  await expect(option).toBeEnabled()
+  await expect(option).not.toContainText('준비 중')
  }
  await expect(page.getByText(/검토 중 포함/)).toHaveCount(0)
  await button(page,'설정').click()
  await expect(page.getByText('초대 관리')).toHaveCount(0)
  await expect(page.getByText('이메일로 로그인',{exact:true})).toHaveCount(0)
  await expect(page.getByText('오프라인 이용 기한',{exact:false})).toBeVisible()
+ await expect(page.locator('#account')).toContainText('Dayling 정식판 · '+release.app)
+ await expect(page.locator('#account')).toContainText('Pre-A1 ~ C2')
 })
 
 async function offline(page:Page,s:State,value=true){
@@ -521,40 +528,116 @@ test('T12 service failure retains unsent changes, the same account retries',asyn
  await expect.poll(()=>JSON.stringify(s.documents)).toContain('저장 확인')
 })
 
+async function currentWord(page:Page){
+ return await page.evaluate(async()=>{
+  await globalThis.daylingAccess!.flush?.()
+  const open=indexedDB.open('dayling')
+  return await new Promise<{item:string,sense:string,choices:string[]}>((resolve,reject)=>{
+   open.onerror=reject
+   open.onsuccess=()=>{
+    const read=open.result.transaction('profiles').objectStore('profiles').getAll()
+    read.onsuccess=()=>{
+     open.result.close()
+     const id=decodeURIComponent(location.hash.split('/')[1])
+     const pieces=read.result.filter(row=>row.id===id&&(row.kind==='session'||row.kind==='questions'))
+     const data=Object.assign({},...pieces.map(row=>row.data))
+     if(pieces.length!==2||!data.queue?.[data.cursor])return reject(Error('현재 학습 세트가 없어요.'))
+     resolve(data.queue[data.cursor])
+    }
+   }
+  })
+ })
+}
+let packaged:StudyMaterial|undefined
+function packagedMaterial(){
+ if(packaged)return packaged
+ const zip=unzipSync(readFileSync(path+'/assets/restricted/'+release.id+'.zip'),{filter:f=>f.name==='material.json'})
+ packaged=JSON.parse(new TextDecoder().decode(zip['material.json'])) as StudyMaterial
+ return packaged
+}
+for(const [grade,name] of grades.entries()){
+ test('T05 '+name+' opens an approved meaning, grades it and keeps the same review and notebook entry',async({page})=>{
+  test.setTimeout(95000)
+  const s=await install(page)
+  await enter(page)
+  const link=(name:string)=>page.getByRole('link',{name,exact:true})
+  if(grade>=3){
+   await button(page,'설정').click()
+   await page.getByLabel('미국식 영어 음성').selectOption({label:'Dayling 미디어 음성'})
+  }
+  await link('학습').click()
+  await page.getByLabel('어휘 수준').selectOption(String(grade))
+  await link('홈').click()
+  if(grade!==0)await expect(page.locator('.hero')).toContainText('직접 선택한 '+name)
+  await button(page,'학습 시작하기').click()
+  await expect(page.locator('.choices button')).toHaveCount(4)
+  const word=await currentWord(page)
+  const item=packagedMaterial().items.find(i=>i.id===word.item)!
+  expect(item?.level).toBe(1)
+  const meaning=(item.senses??[item]).find(i=>i.ko===word.sense)
+  expect(meaning?.grade??(meaning?item.grade:undefined)).toBe(grade)
+  const wrong=word.choices.findIndex(v=>v!==word.sense)
+  expect(wrong).toBeGreaterThanOrEqual(0)
+  await page.locator('.choices button').nth(wrong).click()
+  await button(page,'확인').click()
+  await expect(page.locator('.solution')).toContainText(word.sense)
+  await button(page,'단어장에 저장').click()
+  await button(page,'자세한 해설').click()
+  await expect(page.locator('.example-text').first()).toBeVisible()
+  await button(page,'해설 닫기').click()
+  await button(page,'학습 나가기').click()
+  await button(page,'저장하고 나가기').click()
+  await link('단어장').click()
+  const row=page.locator('.entry[data-list-row="'+item.id+'"]')
+  await expect(row.locator('.entry-main')).toContainText(word.sense)
+  await page.getByText('전체 자료',{exact:true}).first().click()
+  await page.getByLabel('단어장 검색').fill(item.en)
+  await expect(row.locator('.entry-main strong')).toHaveText(item.en)
+  if((process.env.DAYLING_CANDIDATE||existsSync(audioPack(tracksPerFile)))&&grade>=3){
+   const before=s.clips??0
+   await row.getByRole('button',{name:'발음 듣기',exact:true}).click()
+   await expect.poll(()=>s.clips??0).toBeGreaterThan(before)
+  }
+  await link('복습').click()
+  await button(page,'오답노트').click()
+  await expect(page.locator('.entry-main')).toContainText(word.sense)
+  await button(page,'이 문제 복습').click()
+  await expect(page.locator('.choices button')).toHaveCount(4)
+  const retry=await currentWord(page)
+  expect(retry).toMatchObject({item:item.id,sense:word.sense})
+  const correct=retry.choices.indexOf(word.sense)
+  expect(correct).toBeGreaterThanOrEqual(0)
+  await expect(page.locator('.choices button').nth(correct)).toContainText(word.sense)
+  await page.locator('.choices button').nth(correct).click()
+  await button(page,'확인').click()
+  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+  await page.evaluate(()=>globalThis.daylingAccess!.flush?.())
+  await page.reload()
+  await expect(page.locator('.result-label')).toHaveText('정답이에요!',{timeout:25000})
+  await expect.poll(()=>Object.keys(s.documents).filter(k=>k.startsWith('attempts/')).length).toBe(2)
+  expect(s.requests).toBe(2)
+ })
+}
+
 test('T05 diagnostic respects the current release ceiling and avoids repeats',async({page})=>{
  const s=await install(page)
  await enter(page)
  await button(page,'실력 진단').click()
- await expect(page.getByRole('dialog')).toContainText(intro?'베타에서 확인할 수 있는 최고 수준은 A2예요':'검증된 어휘만 포함해요.')
+ await expect(page.getByRole('dialog')).toContainText('검증된 어휘만 포함해요.')
  await page.getByRole('button',{name:/진단 시작하기/}).click()
  const seen=new Set<string>()
  for(let i=0;i<14;i++){
   await expect(page.locator('.study-nav strong')).toHaveText((i+1)+' / 14')
   await expect(page.locator('.choices button')).toHaveCount(4)
-  const question=await page.evaluate(async()=>{
-   await globalThis.daylingAccess!.flush?.()
-   const open=indexedDB.open('dayling')
-   return await new Promise<{item:string,sense:string}>((resolve,reject)=>{
-    open.onerror=reject
-    open.onsuccess=()=>{
-     const read=open.result.transaction('profiles').objectStore('profiles').getAll()
-     read.onsuccess=()=>{
-      open.result.close()
-      const data=Object.assign({},...read.result.filter(row=>row.kind==='session'||row.kind==='questions').map(row=>row.data))
-      resolve(data.queue[data.cursor])
-     }
-    }
-   })
-  })
+  const question=await currentWord(page)
   expect(seen.has(question.item)).toBe(false)
   seen.add(question.item)
   await page.locator('.choices button').filter({hasText:new RegExp('^\\s*\\d\\s*'+question.sense.replace(/[.*+?^$()|[\]\\]/g,'\\$&')+'\\s*$')}).click()
   await button(page,'확인').click()
  }
- await expect(page.locator('.score')).toHaveText(intro?'A2':'C2')
+ await expect(page.locator('.score')).toHaveText('C2')
  const ceiling=page.getByText(/베타에서 확인할 수 있는 최고 수준은 A2예요/)
- if(intro)await expect(ceiling).toBeVisible()
- else await expect(ceiling).toHaveCount(0)
+ await expect(ceiling).toHaveCount(0)
  expect(s.requests).toBe(2)
 })
 test('T07 two isolated browsers submit offline then reconnect in reverse order and preserve notes and first score',async({page,browser})=>{
@@ -634,7 +717,7 @@ test('T07 two isolated browsers submit offline then reconnect in reverse order a
  }finally{await other.close()}
 })
 
-test('T10 stages all four selectors together, survives a failed update and rolls back without losing a draft',async({page})=>{
+test('T10 keeps all seven grades together, survives a failed update and rolls back without losing a draft',async({page})=>{
  test.setTimeout(90000)
  const s=await install(page)
  await enter(page)
@@ -681,7 +764,8 @@ test('T10 stages all four selectors together, survives a failed update and rolls
  await button(page,'저장하고 나가기').click()
  await page.getByRole('link',{name:'학습',exact:true}).click()
  const select=page.locator('select').filter({has:page.locator('option[value="6"]')}).first()
- for(let n=3;n<7;n++)await expect(select.locator('option[value="'+n+'"]')).toBeEnabled({enabled:prior.scope==='all'})
+ expect(prior.scope).toBe('all')
+ for(let n=0;n<7;n++)await expect(select.locator('option[value="'+n+'"]')).toBeEnabled()
  await page.getByRole('link',{name:'홈',exact:true}).click()
  await button(page,'이어서 학습하기').click()
  await page.locator('.choices button').last().click()
@@ -694,7 +778,7 @@ test('T10 stages all four selectors together, survives a failed update and rolls
  expect(s.staleClips??0).toBe(0)
 })
 
-if(priorTrial)test('T10 a staged introductory trial retains a real earlier package, sign-in, score and draft',async({page})=>{
+if(priorTrial)test('T10 a replacement trial retains a real earlier package, sign-in, score and draft',async({page})=>{
  test.setTimeout(90000)
  const s=await install(page)
  s.upgrade=priorTrial.release
@@ -735,7 +819,7 @@ if(priorTrial)test('T10 a staged introductory trial retains a real earlier packa
  expect(attempts()).toContainEqual(first[0])
 })
 
-if(!intro)test('T10 retains a graded C2 answer through a rollback, a new sync and reopening all grades',async({page})=>{
+test('T10 retains a graded C2 answer through a rollback, a new sync and reopening all grades',async({page})=>{
  test.setTimeout(100000)
  const s=await install(page)
  await enter(page)
@@ -777,17 +861,10 @@ if(!intro)test('T10 retains a graded C2 answer through a rollback, a new sync an
  }
  const prior=JSON.parse(readFileSync(switchPath()+'/test.json','utf8')) as Release
  await swap(prior)
- if(prior.scope==='intro'){
-  await expect(page.getByText('학습 기록을 찾지 못했어요')).toBeVisible()
-  await expect(label).toHaveCount(0)
-  await button(page,'홈으로').click()
-  await expect(page.getByText('이어서 학습하기')).toHaveCount(0)
-  await expect(page.locator('.hero')).not.toContainText('직접 선택한 C2')
- }else{
-  await expect(label).toHaveText(result)
-  await button(page,'학습 나가기').click()
-  await button(page,'저장하고 나가기').click()
- }
+ expect(prior.scope).toBe('all')
+ await expect(label).toHaveText(result)
+ await button(page,'학습 나가기').click()
+ await button(page,'저장하고 나가기').click()
  await button(page,'설정').click()
  await page.getByLabel('표시 이름').fill('이전 버전에서 저장')
  await button(page,'이름 저장').click()

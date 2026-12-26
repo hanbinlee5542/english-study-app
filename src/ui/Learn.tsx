@@ -7,7 +7,7 @@ import {acrossGrades,optionalMaterial,studyConfig} from '../domain/recommendatio
 import {previewNotice} from '../domain/validation'
 import {savedItem} from '../domain/senses'
 import {searchText} from '../domain/search'
-import {betaBuild,gradeLimit,introBuild} from '../beta/edition'
+import {betaBuild,gradeLimit} from '../beta/edition'
 import {grades,gradeLabels,levels,taskLabel,taskTypes,type Config,type Task,topics,initialConfig} from '../domain/model'
 import {exampleForSet} from '../domain/selection'
 import {filterItems,plan,recommendedTypes,typesForLevel,useable} from '../domain/plan'
@@ -144,7 +144,7 @@ export function Learn(){
       }}>
        <option value={-1}>자동 추천 · {grades[estimate]} 기준</option>
        {!betaBuild&&<option value={-2}>전체 수준 · {grades[estimate]} 우선</option>}
-       {grades.map((g,i)=><option key={g} disabled={i>gradeLimit} value={i}>{g} · {i>gradeLimit?'준비 중':gradeLabels[i]}</option>)}
+       {grades.map((g,i)=><option key={g} disabled={i>gradeLimit} value={i}>{g} · {gradeLabels[i]}</option>)}
       </select><ChevronDown size={16} aria-hidden="true"/></span>
      </label>
      <div className="example">
@@ -152,7 +152,6 @@ export function Learn(){
         :<small>{count?`조건에 맞는 표현 ${pool.length}개는 학습에서 확인해요.`:incompatible.length===c.types.length?'이 단계에 맞는 문제 유형을 선택하세요.':'일치하는 문제가 없어요. 주제나 어휘 수준을 조정해 보세요.'}</small>}
      </div>
     </div>
-     {introBuild&&<p className="scope-note">B1~C2는 준비 중이에요. 다음 업데이트에서 네 단계를 함께 열 예정이에요.</p>}
      {!!extras&&<div className="material-scope" role="group" aria-label="학습 자료 범위">
       <button type="button" aria-pressed={!expanded} onClick={()=>change({access:'verified'})}>검증 완료만</button>
       <button type="button" aria-pressed={expanded} onClick={()=>change({access:'preview',allGrades:all})}>{optional?.pending?'검토 중 포함':'내 표현 포함'}</button>

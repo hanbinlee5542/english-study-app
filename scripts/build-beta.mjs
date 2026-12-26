@@ -4,19 +4,23 @@ import {resolve,relative} from 'node:path'
 import {loadEnv} from 'vite'
 import {release as content} from './content-version.mjs'
 import {compile,hash,studyArchive} from './beta-compile.mjs'
-import {checkAssetLimit} from './beta-policy.ts'
+import {checkAssetLimit,initialVersion,stableVersion} from './beta-policy.ts'
 import {voicePacks} from './voice-pack.mjs'
-import {carryOver,manifestId} from './beta-previous.ts'
+import {carryOver,manifestId,workerReleases} from './beta-previous.ts'
 
 const read=path=>readFileSync(path)
 const object=path=>JSON.parse(read(path).toString())
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',windowsHide:true}).trim()
 const preview=process.argv.includes('--rehearse')
-const scope=process.argv.includes('--all')?'all':'intro'
+const scope='all'
+const args=process.argv.slice(2)
+const valueOf=args.indexOf('--from')+1
+if(args.some((value,n)=>!(valueOf&&n===valueOf)&&!['--all','--rehearse','--from','--hotfix','--replace-trial','--full-audio'].includes(value))||
+   args.length!==new Set(args).size)throw Error('전 등급 정식판 빌드 옵션을 확인해 주세요.')
 const from=process.argv.indexOf('--from')
 const hotfix=process.argv.includes('--hotfix')
 const replacing=process.argv.includes('--replace-trial')
-if(replacing&&(hotfix||from<0||scope!=='intro'))throw Error('기존 초급 시험판 번호와 교체 옵션을 함께 지정해 주세요.')
+if(replacing&&(hotfix||from<0))throw Error('기존 시험판 번호와 교체 옵션을 함께 지정해 주세요.')
 if(hotfix&&from<0)throw Error('긴급 수정의 출발 후보가 없어요.')
 if(from>=0&&!/^[0-9a-f]{64}$/.test(process.argv[from+1]??''))throw Error('기존 후보 번호가 필요해요.')
 const commit=git('rev-parse','HEAD')
@@ -24,7 +28,9 @@ const paths=['src','scripts','public','content','tests','supabase','package.json
 const dirty=git('status','--porcelain','--untracked-files=all','--',...paths)
 if(dirty&&!preview)throw Error('저장하지 않은 배포 소스가 있어요.')
 const version=object('package.json').version
-const app=version+'-beta.'+commit.slice(0,8)+(scope==='all'?'.all':'')
+const app='v'+version
+if(!stableVersion(app)||((from<0||replacing)&&app!==initialVersion))
+ throw Error('최초 출시는 v1.0.0, 이후에는 더 높은 정식 버전이 필요해요.')
 for(const name of ['lexicon','lessons']){
  if(object('public/data/'+name+'.json')[name==='lexicon'?'version':'release']!==content)throw Error('자료 버전이 달라요.')
 }
@@ -56,7 +62,7 @@ for(const [i,group] of audio.files.entries())digests[audioPath+i+'.bin']=group.d
 const workerHashes=Object.fromEntries(['scripts/beta-worker.ts','src/beta/release.ts','src/media/pack.ts'].map(f=>[f,hash(read(f))]))
 const environment=hash(JSON.stringify({API,PUBLISHABLE}))
 const prior=from<0?undefined:carryOver(process.argv[from+1],release,environment,preview,
- replacing?'replace-trial':hotfix?object('.local/hotfix.json'):{kind:'expand',scope:'all'})
+ replacing?'replace-trial':hotfix?object('.local/hotfix.json'):{kind:'update',scope:'all'})
 const previous=prior?.previous,priorTrial=prior?.priorTrial
 const fallback=previous??priorTrial
 if(previous&&(previous.plan.kind==='hotfix')!==hotfix)throw Error('긴급 수정 계획을 확인해 주세요.')
@@ -98,7 +104,7 @@ if(!preview){
    name:channel,main:'../../../scripts/beta-worker.ts',compatibility_date:'2026-12-01',
    workers_dev:true,preview_urls:false,send_metrics:false,observability:{enabled:false},
    assets:{binding:'ASSETS',directory:'./assets',run_worker_first:true,html_handling:'none',not_found_handling:'none'},
-   vars:{CHANNEL:channel,ORIGIN:'https://'+channel+'.dayling-study.workers.dev',API,PUBLISHABLE,RELEASES:fallback?[release,fallback.release]:[release]}
+   vars:{CHANNEL:channel,ORIGIN:'https://'+channel+'.dayling-study.workers.dev',API,PUBLISHABLE,RELEASES:workerReleases(manifest,channel)}
   }
   write(path+'/'+channel+'.jsonc',JSON.stringify(config,null,2))
  }

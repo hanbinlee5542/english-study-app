@@ -8,7 +8,7 @@ import {homophones,matchingHomophone,pronunciationExample} from '../domain/catal
 import {exampleRuns} from '../domain/hints'
 import {inSense} from '../domain/senses'
 import {canStudy,materialState} from '../domain/validation'
-import {notation,sentenceReading,tokensOf,wordLinks,type Usage,type WordLink} from '../content/reading'
+import {notation,sentenceReading,tokensOf,wordLinks,contextualIpa,type Usage,type WordLink} from '../content/reading'
 import {phraseFor} from '../content/anchors'
 import {variantsOf} from '../content/forms'
 import {silence} from '../voice'
@@ -166,7 +166,7 @@ export function Explanation({item,panel,onInspect,position,preferred=0}:{item:It
  const found=open?wordLinks(item):[]
  function readingFor(token:string){
   const link=found.find(l=>!l.ambiguous&&l.token===token)
-  return usageReading(link?.usage?.gloss)??(link?.item.en===token.toLowerCase()?link.item.ipa:undefined)
+  return usageReading(link?.usage?.gloss)??contextualIpa(item,token)??(link?.item.en===token.toLowerCase()?link.item.ipa:undefined)
  }
  const phrase=phraseFor(item)
  // Move a shared note beside the sentence being read. Closing the

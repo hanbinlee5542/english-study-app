@@ -18,7 +18,7 @@ export function usageReading(gloss?:string|null){
 // Grammar popovers also play the exact words highlighted in the lesson.
 // Collect these before the reader consumes the link index. Only official
 // lesson text and pronunciation overrides belong in the media library.
-export function readingMediaKeys(readings:StudyMaterial['readings']){
+export function readingMediaKeys(readings:StudyMaterial['readings'],wordAudio:StudyMaterial['wordAudio']=[]){
  const extras=new Set<string>()
  for(const [,links] of readings){
   for(const [,token,,grammar,gloss] of links){
@@ -27,6 +27,7 @@ export function readingMediaKeys(readings:StudyMaterial['readings']){
    if(ipa)extras.add(mediaKey(token,false,ipa))
   }
  }
+ for(const [,token,ipa] of wordAudio)extras.add(mediaKey(token,false,ipa))
  return extras
 }
 

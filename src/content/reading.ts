@@ -1,4 +1,5 @@
 import type {Item} from '../domain/model'
+export {contextualIpa} from './contextVoice'
 import {inSense} from '../domain/senses'
 import {contractions} from '../domain/grade'
 import {decadeRange,measureModifier} from '../domain/quantities'

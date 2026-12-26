@@ -85,7 +85,7 @@ function Login(){
 function Gate(){
  const {view,message,reauth}=useSyncExternalStore(subscribe,snapshot)
  useEffect(()=>{
-  if(view!=='open')document.title=(view==='admin'?'초대 관리':channel==='check'?'기기 시험':'지인 전용 베타')+' · Dayling'
+  if(view!=='open')document.title=(view==='admin'?'운영자 화면':channel==='check'?'기기 시험':'초대 전용')+' · Dayling'
  },[view])
  const [issue,setIssue]=useState('')
  if(view==='open')return null
@@ -93,7 +93,7 @@ function Gate(){
  return <main className={'entry-page'+(admin?' entry-wide':'')}>
   <div className="entry-body">
    <header className="entry-head"><div className="entry-brand"><img src="/mark.svg" alt="" width="34" height="34"/>Dayling</div>
-    {admin?<button className="entry-link" onClick={()=>void logout()}><LogOut size={16}/>로그아웃</button>:<span className="entry-badge">{channel==='check'?'기기 시험용':'지인 전용 베타'}</span>}
+    {admin?<button className="entry-link" onClick={()=>void logout()}><LogOut size={16}/>로그아웃</button>:<span className="entry-badge">{channel==='check'?'기기 시험용':'초대 전용'}</span>}
    </header>
    {admin?<Admin/>:<section className="entry-card">
     {view==='login'?<Login/>:view==='locked'?<>

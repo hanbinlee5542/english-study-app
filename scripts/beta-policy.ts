@@ -1,6 +1,8 @@
 // This module runs only in the release tools. Runtime clients never decide
 // whether a new release is approved.
 import {z} from 'zod'
+import {stableVersion} from '../src/beta/release.ts'
+export {stableVersion}
 
 export const gradeNames=['Pre-A1','A1','A2','B1','B2','C1','C2'] as const
 // Both the serving and rollback versions share the static asset quota.
@@ -46,14 +48,26 @@ export function checkCounts(summary:unknown,scope:Scope){
  return {rows,issues}
 }
 
+// Only a historical trial may have an introductory scope. A public
+// release always covers all seven grades, including urgent repairs.
+export const firstPlan={kind:'first',scope:'all'} as const
+export const initialVersion='v1.0.0'
+export function newerVersion(before:string,next:string){
+ if(!stableVersion(before)||!stableVersion(next))return false
+ const prior=before.slice(1).split('.').map(Number)
+ for(const [n,part] of next.slice(1).split('.').map(Number).entries()){
+  if(part!==prior[n])return part>prior[n]
+ }
+ return false
+}
 const reason=z.enum(['security','lost-progress','blocked-study','incorrect-answer'])
 export const releasePlan=z.discriminatedUnion('kind',[
- z.object({kind:z.literal('first'),scope:z.literal('intro')}).strict(),
- z.object({kind:z.literal('expand'),scope:z.literal('all')}).strict(),
- z.object({kind:z.literal('hotfix'),scope:z.enum(['intro','all']),reason,detail:z.string().trim().min(1),
+ z.object({kind:z.literal('first'),scope:z.literal('all')}).strict(),
+ z.object({kind:z.literal('update'),scope:z.literal('all')}).strict(),
+ z.object({kind:z.literal('hotfix'),scope:z.literal('all'),reason,detail:z.string().trim().min(1),
   baseCommit:z.string().regex(/^[0-9a-f]{40}$/),changeReport:z.string().trim().min(1)}).strict()
 ])
-export const activeVersion=z.object({commit:z.string().regex(/^[0-9a-f]{40}$/),scope:z.enum(['intro','all'])}).strict()
+export const activeVersion=z.object({commit:z.string().regex(/^[0-9a-f]{40}$/),scope:z.literal('all')}).strict()
 export function checkPlan(raw:unknown,live:unknown){
  const parsed=releasePlan.safeParse(raw)
  if(!parsed.success)return ['허용되지 않은 배포 범위나 변경 사유예요.']
@@ -61,6 +75,6 @@ export function checkPlan(raw:unknown,live:unknown){
  if(plan.kind==='first')return live===null?[]:['최초 배포는 운영 중인 버전이 없어야 해요.']
  const current=activeVersion.safeParse(live)
  if(!current.success)return ['현재 운영 버전을 확인해야 해요.']
- if(plan.kind==='expand')return current.data.scope==='intro'?[]:['세 등급에서 일곱 등급으로만 전환할 수 있어요.']
+ if(plan.kind==='update')return []
  return current.data.scope===plan.scope&&current.data.commit===plan.baseCommit?[]:['긴급 수정은 현재 운영 버전과 같은 출발점과 등급이어야 해요.']
 }

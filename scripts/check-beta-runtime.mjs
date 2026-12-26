@@ -1,5 +1,7 @@
 // This checks the actual Cloudflare runtime and asset router. Both the
 // identity provider and the broker are replaced with a loopback-only fixture.
+import {stableVersion} from '../src/beta/release.ts'
+import {workerReleases} from './beta-previous.ts'
 import {candidate,hash,read} from './beta-candidate.mjs'
 import {createServer} from 'node:http'
 import {writeFileSync,mkdirSync,readFileSync} from 'node:fs'
@@ -51,7 +53,7 @@ for(const channel of ['check','beta']){
   name:'local-'+channel,main:'../../../scripts/beta-worker.ts',compatibility_date:'2026-12-01',
   workers_dev:false,preview_urls:false,send_metrics:false,observability:{enabled:false},
   assets:{binding:'ASSETS',directory:'./assets',run_worker_first:true,html_handling:'none',not_found_handling:'none'},
-  vars:{CHANNEL:channel,RELEASES:prior?[c.release,prior]:[c.release]}
+  vars:{CHANNEL:channel,RELEASES:workerReleases(c.source,channel)}
  }))
  const opts=JSON.parse(read(config))
  const port=channel==='check'?4629:4630
@@ -144,18 +146,26 @@ for(const channel of ['check','beta']){
    assert.equal((await request('GET',oldZip)).status,403)
    assert.equal((await request('GET',oldClip)).status,403)
    selected=prior
-   assert.equal((await request()).status,403)
-   assert.equal((await request('GET',clip)).status,403)
-   const original=await request('GET',oldZip)
-   assert.equal(original.status,200)
-   assert.equal(hash(new Uint8Array(await original.arrayBuffer())),prior.id)
-   const previousAudio=await request('GET',oldClip)
-   assert.equal(previousAudio.status,hasAudio?200:404)
-   if(hasAudio){
-    assert.equal(previousAudio.headers.get('content-type'),'audio/mpeg')
-    assert.match(previousAudio.headers.get('cache-control'),/no-store/)
-    const sample=new Uint8Array(await previousAudio.arrayBuffer())
-    assert.ok(sample.length>256&&sample[0]===255)
+   if(c.source.priorTrial&&channel==='beta'){
+    // Older trials must never be granted to friends even on a stale reply.
+    const denied=prior.scope==='intro'||!stableVersion(prior.app)?403:503
+    for(const url of ['/api/access',path,clip,oldZip,oldClip]){
+     assert.equal((await request('GET',url)).status,denied)
+    }
+   }else{
+    assert.equal((await request()).status,403)
+    assert.equal((await request('GET',clip)).status,403)
+    const original=await request('GET',oldZip)
+    assert.equal(original.status,200)
+    assert.equal(hash(new Uint8Array(await original.arrayBuffer())),prior.id)
+    const previousAudio=await request('GET',oldClip)
+    assert.equal(previousAudio.status,hasAudio?200:404)
+    if(hasAudio){
+     assert.equal(previousAudio.headers.get('content-type'),'audio/mpeg')
+     assert.match(previousAudio.headers.get('cache-control'),/no-store/)
+     const sample=new Uint8Array(await previousAudio.arrayBuffer())
+     assert.ok(sample.length>256&&sample[0]===255)
+    }
    }
    selected=c.release
    assert.equal((await request('GET',oldClip)).status,403)
@@ -175,7 +185,7 @@ for(const channel of ['check','beta']){
   assert.equal((await request()).status,403)
   assert.equal((await request('HEAD')).status,403)
   assert.equal((await request('GET',clip)).status,403)
-  assert.equal(accessCalls,prior?18:10)
+  assert.equal(accessCalls,c.source.priorTrial&&channel==='beta'?19:prior?18:10)
   const result={candidate:c.localid,rehearsal,at:new Date().toISOString(),channel,local:true,mock:true,bytes:bytes.length,clips:count,accessCalls,deniedAfterRevoke:true,previous:prior?.id}
   records.push(result)
   console.log(JSON.stringify(result))

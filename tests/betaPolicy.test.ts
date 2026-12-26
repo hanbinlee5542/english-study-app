@@ -31,16 +31,18 @@ it('T01 checks counts, every duplicate and exactly the requested scope regardles
  expect(checkCounts(later,'all').issues).toContain('B1 미확인 1건')
  expect(()=>gradesFor('B2' as 'all')).toThrow()
 })
-it('T09 separates initial release, urgent fixes and the single all-level update',()=>{
- const commit='a'.repeat(40),live={commit,scope:'intro'}
- const fix={kind:'hotfix',baseCommit:commit,scope:'intro',reason:'incorrect-answer',detail:'accepted writing',changeReport:'before-after.json'}
+it('T09 only all-grade editions can open, update or receive an urgent fix',()=>{
+ const commit='a'.repeat(40),live={commit,scope:'all'}
+ const fix={kind:'hotfix',baseCommit:commit,scope:'all',reason:'incorrect-answer',detail:'accepted writing',changeReport:'before-after.json'}
  for(const reason of ['security','lost-progress','blocked-study','incorrect-answer'])expect(checkPlan({...fix,reason},live)).toEqual([])
- for(const change of [{reason:'design'},{scope:'all'},{scope:'B1'},{baseCommit:'b'.repeat(40)},{detail:' '},{changeReport:undefined}])
+ for(const change of [{reason:'design'},{scope:'intro'},{scope:'B1'},{baseCommit:'b'.repeat(40)},{detail:' '},{changeReport:undefined}])
   expect(checkPlan({...fix,...change},live)).toHaveLength(1)
- expect(checkPlan({kind:'first',scope:'intro'},null)).toEqual([])
- expect(checkPlan({kind:'first',scope:'intro'},live)).toHaveLength(1)
- expect(checkPlan({kind:'first',scope:'all'},null)).toHaveLength(1)
- expect(checkPlan({kind:'expand',scope:'all'},live)).toEqual([])
- expect(checkPlan({kind:'expand',scope:'all'},null)).toHaveLength(1)
- expect(checkPlan({kind:'expand',scope:'B2'},live)).toHaveLength(1)
+ expect(checkPlan({kind:'first',scope:'intro'},null)).toHaveLength(1)
+ expect(checkPlan({kind:'first',scope:'all'},live)).toHaveLength(1)
+ expect(checkPlan({kind:'first',scope:'all'},null)).toEqual([])
+ expect(checkPlan({kind:'update',scope:'all'},live)).toEqual([])
+ expect(checkPlan({kind:'expand',scope:'all'},live)).toHaveLength(1)
+ expect(checkPlan({kind:'update',scope:'all'},null)).toHaveLength(1)
+ expect(checkPlan({kind:'update',scope:'all'},{...live,scope:'intro'})).toHaveLength(1)
+ expect(checkPlan({kind:'update',scope:'B2'},live)).toHaveLength(1)
 })

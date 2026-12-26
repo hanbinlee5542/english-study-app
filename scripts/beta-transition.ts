@@ -1,7 +1,7 @@
 import {evaluate,type Candidate} from './beta-eligibility.ts'
 import {checkCounts} from './beta-policy.ts'
 import {previousPlan,type Previous} from './beta-previous.ts'
-import {deviceNames,labels,pauseFields,testerAttempts} from './beta-first.ts'
+import {releaseReport,pauseFields,testerAttempts} from './beta-first.ts'
 
 type Update=Candidate&{previous?:Previous}
 const quote=(value:string)=>"'"+value.replaceAll("'","''")+"'"
@@ -19,13 +19,13 @@ export function transitionStatement(action:string,c:Update,evidence:unknown){
  const target=json(release),old=json(previous.release)
  const running=`live=${old} and report->>'candidateId'=${quote(previous.localid)} and not (report ? 'paused')`
  // Only a matching repair may be staged against a stopped release.
- // Never accept an expansion, a different base or a stale first rollout.
+ // Never accept a routine update, a different base or a stale first rollout.
  const repair=plan.kind==='hotfix'?`live is null and report->'paused'->'release'=${old}
    and report->'paused'->>'candidateId'=${quote(previous.localid)}
    and (report->'paused'->>'security'='false' or ${plan.reason==='security'})`:'false'
  const before=`((${running}) or (${repair}))`
  const current=`live=${target} and report->>'candidateId'=${quote(localid)}`
- const title=plan.kind==='expand'?'B1~C2 일괄 개방':changes[plan.reason]+' 긴급 수정'
+ const title=plan.kind==='update'?'정식판 업데이트':changes[plan.reason]+' 긴급 수정'
  function change(fields:string,where:string,name:string,note:string){
   return `with changed as (
  update dayling_private.beta_settings set ${fields}, last_check=clock_timestamp()
@@ -58,9 +58,7 @@ select ${quote(name)},${quote(release.app+' · '+note)} from changed returning a
   and (select count(*) from dayling_private.beta_messages where requested>clock_timestamp()-interval '24 hours')<daily_messages
   and (select count(*) from dayling_private.beta_people where kind='friend' and revoked_at is null)<=max_friends
   and exists(select from dayling_private.beta_people where kind='trial' and revoked_at is null)`
- const blocks=[...status.external.map(s=>labels[s]??s),...status.hardware.map(s=>deviceNames[s])]
- const report={candidate:release.app,candidateId:localid,grades:status.rows.map(({name,complete,total,changed})=>({name,complete,total,changed})),
-  blocks,deviceChecks:'full',deferred:[]}
+ const report={...releaseReport(c,status),kind:plan.kind,securityFix:plan.kind==='hotfix'&&plan.reason==='security'}
  if(action==='trial'){
   const same=`trial=${target} and report->'upcoming'->>'candidateId'=${quote(localid)}`
   return change(`trial=${target},report=report||jsonb_build_object('upcoming',${json({...report,title})}||

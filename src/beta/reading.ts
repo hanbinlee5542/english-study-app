@@ -1,10 +1,13 @@
 import {material} from './materialSource'
 import {readingKey} from './material'
-import {resolved} from './bank'
+import {baseItems,resolved} from './bank'
 import type {Item} from '../domain/model'
 import type {WordLink} from '../content/reading'
 export {tokensOf} from '../content/tokens'
 
+const cueKey=(i:Pick<Item,'id'|'en'>,token:string)=>i.id+'\n'+i.en+'\n'+token
+const wordAudio=new Map((material.wordAudio??[]).map(([n,token,ipa])=>[cueKey(baseItems[n],token),ipa]))
+export const contextualIpa=(item:Item,token:string)=>wordAudio.get(cueKey(item,token))
 const links=new Map(material.readings)
 const notes=new Map(material.notes)
 material.readings=[]

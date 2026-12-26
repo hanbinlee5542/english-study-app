@@ -67,19 +67,19 @@ export function Admin(){
  const disabled=busy||!!report?.quotaBlocked||!!data&&data.reserved>=data.mailLimit
  const invite=async()=>{
   if(!release)return
-  const message='Dayling 영어 학습 베타에 초대했어요. '+location.origin+'/ 에서 초대받은 이메일로 인증하면 '+
-   (release.scope==='intro'?'입문부터 A2까지 공부할 수 있어요. B1~C2는 다음 업데이트에서 함께 열려요.':'입문부터 C2까지 공부할 수 있어요.')+
+  const message='Dayling 하루 영어에 초대했어요. '+location.origin+'/ 에서 초대받은 이메일로 인증해 주세요. '+
+   '입문부터 고급까지 원하는 난이도를 고르거나 진단을 받아 시작할 수 있어요.'+
    ' 문제가 있으면 앱 버전과 문항 번호를 카톡으로 알려 주세요.'
   try{await navigator.clipboard.writeText(message);setNote('안내를 복사했어요. 등록한 분에게 직접 공유해 주세요.')}
   catch{setManual(message)}
  }
  return <div className="entry-grid">
-  <div className="entry-line"><h1>베타 관리</h1><button className="entry-link" disabled={busy} onClick={()=>void run()}><RefreshCcw size={15}/>새로고침</button></div>
+  <div className="entry-line"><h1>운영자 화면</h1><button className="entry-link" disabled={busy} onClick={()=>void run()}><RefreshCcw size={15}/>새로고침</button></div>
   {!data&&<div role="status" className="entry-notice">{busy?'서버에서 확인 중이에요.':note}</div>}
   {data&&<>
    <section className="entry-card">
     <div className="entry-line"><h2>배포 현황</h2><span className="entry-badge">{release?'운영 중':report?.paused?'일시 중지':'개방 대기'}</span></div>
-    <p>{release?release.app+' · 자료 '+release.content+' · '+(release.scope==='intro'?'Pre-A1 ~ A2':'Pre-A1 ~ C2'):report?.paused?'점검을 마칠 때까지 지인용 학습을 중지했어요. 기존 기록은 유지돼요.':'개방 전에는 등록된 지인도 학습할 수 없어요.'}</p>
+    <p>{release?release.app+' · 자료 '+release.content+' · Pre-A1 ~ C2':report?.paused?'점검을 마칠 때까지 지인용 학습을 중지했어요. 기존 기록은 유지돼요.':'개방 전에는 등록된 지인도 학습할 수 없어요.'}</p>
     <small>{report?.candidate&&'후보 '+report.candidate+' · '}마지막 점검 {date(data.checked)}</small>
     <Readiness report={report}/>
     {release&&<a className="entry-link" href="/" onClick={e=>{e.preventDefault();history.replaceState(null,'','/');location.reload()}}>학습 화면 열기<ArrowRight size={16}/></a>}

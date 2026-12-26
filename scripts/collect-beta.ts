@@ -1,4 +1,5 @@
 import {readFileSync} from 'node:fs'
+import {contextualClips} from '../src/content/contextVoice'
 import {createHash} from 'node:crypto'
 import {baseItems,loadLessons,loadLexicon} from '../src/content/bank'
 import {decodeLessons,decodeTextPack} from '../src/content/lessons'
@@ -112,7 +113,7 @@ export function collect(scope:Scope){
    throw Error('배포 집계 불일치 '+row.name)
  }
  const {relations,replacements}=supplemental(items,entries)
- const material:StudyMaterial={maxGrade,items,stamps:entries.map(contentStamp),prior:[],actions:[],phraseForms:[],
+ const material:StudyMaterial={maxGrade,items,wordAudio:contextualClips(items),stamps:entries.map(contentStamp),prior:[],actions:[],phraseForms:[],
   readings:[],notes:[],relations,grammar:[],topics:[],patterns:[],scenes:{},oldScenes:[]}
  const grammarKeys=new Set<string>()
  const handled=new Set<string>()

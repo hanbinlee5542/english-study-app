@@ -7,7 +7,7 @@ const email='person@example.test'
 const channel='check'
 const token='00000123'
 const access='test.'+btoa(JSON.stringify({session_id:sid})).replace(/=/g,'')+'.test'
-function server(opts:{approved?:boolean,unready?:boolean,failed?:boolean,refused?:boolean,expired?:boolean,invalid?:boolean}={}){
+function server(opts:{approved?:boolean,unready?:boolean,failed?:boolean,refused?:boolean,expired?:boolean,invalid?:boolean}={},channel:'check'|'beta'='check'){
  const events:string[]=[]
  const outgoing:Record<string,unknown>[]=[]
  const tasks:Promise<void>[]=[]
@@ -82,6 +82,15 @@ test('T03 returns the same challenge shape for a denied inbox without invoking A
  expect(s.events).toEqual(['begin'])
  expect(s.outgoing).toEqual([])
  expect((await s.verify(challenge)).status).toBe(400)
+})
+test('T03 keeps the test and official invitations distinct without a beta label',async()=>{
+ for(const channel of ['check','beta'] as const){
+  const s=server({approved:true},channel)
+  await s.ask()
+  expect(s.outgoing).toHaveLength(1)
+  expect(s.outgoing[0].subject).toBe(channel==='check'?'Dayling 시험 환경 로그인 인증번호':'Dayling 하루 영어 로그인 인증번호')
+  expect(JSON.stringify(s.outgoing[0])).not.toMatch(/베타|A2까지|준비 중/)
+ }
 })
 test('T03 delivers a single code and never forwards the internal link or another recipient',async()=>{
  const s=server({approved:true})

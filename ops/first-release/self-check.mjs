@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import {registerHooks} from 'node:module'
-import {acceptedBuild as ids,acceptance,decisionStatement} from './decision.mjs'
+import {acceptedBuild as ids,acceptance,decisionStatement,voiceBuild as voice} from './decision.mjs'
 import {gradeNames,firstPlan} from '../../scripts/beta-policy.ts'
 import {releaseReport} from '../../scripts/beta-first.ts'
 import {phoneCheckSQL,iphoneVoiceSQL} from '../../scripts/beta-verification.ts'
@@ -81,6 +81,67 @@ const ready=(r,opening=true)=>dbTest.value('dayling_private.dayling_release_read
 const state=()=>q('select live,trial,report from dayling_private.beta_settings').then(rows=>rows[0])
 const old=releaseReport(source,original),pending=releaseReport(source,decision),labelled=releaseReport(source,acceptance(c,two))
 let rejected=0
+
+// Separate, synthetic first-release fixture. No fixture is persisted to
+// the device receipt directory or submitted to the remote service.
+async function checkVoiceDecision(){
+ const name='iphone-installed',base={...a,localid:voice.base}
+ const edition={...source,localid:voice.candidate,release:voice.release,
+  priorTrial:{localid:base.localid,release:base.release}}
+ const current={source:edition,verification:voice.verification}
+ const appleModel={model:'iPhone 15 Plus',os:'iOS 27.2.1',browser:'Safari',installed:true}
+ const voiceFixture=()=>{
+  const earlier=coverage(base,{
+   devices:{'iphone-browser':device(voice.base,'iphone-browser'),
+    [name]:{...stamp(voice.base),...appleModel,study:true,listening:true,resume:true,typedFallback:true,
+      hints:{stable:true,tip:true,hidden:true,ungraded:true}}},
+   real:{'external-mail':{...stamp(voice.base),authenticated:true,delivered:true},
+    'two-device-online':{...stamp(voice.base),pcToPhone:true,phoneToPc:true}}})
+  // Those eight checks were carried from the first Android observation.
+  Object.assign(earlier.history.devices,fixture().evidence.review.history.devices)
+  return {plan:firstPlan,live:null,evidence:{
+   automatic:map(suites,()=>({...stamp(voice.candidate),tests:1})),
+   real:map(realChecks.filter(k=>!earlier.history.real[k]),()=>stamp(voice.candidate)),
+   devices:{[name]:{...stamp(voice.candidate),...appleModel,hash:voice.receipt,signIn:true,silentMedia:true,
+    retryMic:false,issue:'aborted-after-permission',excludedManual:['deniedMic']}},
+   review:new Review(edition,earlier.history,['iphoneVoice'])}}
+ }
+ const data=voiceFixture(),before=structuredClone(data.evidence.devices)
+ const raw=evaluate(edition,data.evidence,firstPlan,null)
+ assert.equal(raw.ready,false)
+ const status=acceptance(current,data)
+ assert.equal(status.ready,true)
+ assert.deepEqual(data.evidence.devices,before)
+ assert.deepEqual(status.impact.devices[name].acceptedFailure,['retryMic'])
+ assert.deepEqual(status.impact.devices[name].manualExcluded,['deniedMic'])
+ assert.deepEqual(evaluate(edition,data.evidence,firstPlan,null),raw)
+ const final=releaseReport(edition,status)
+ assert.equal(await ready(final),false)
+ await db.exec(readFileSync(new URL('./supabase/migrations/20261227071614_dayling_v1_device_decision.sql',import.meta.url),'utf8'))
+ assert.equal(await ready(final),true)
+ for(const change of [
+  x=>delete x.devices[name].retryMic,x=>x.devices[name].deniedMic=false,
+  x=>x.devices[name].silentMedia=false,x=>x.devices[name].hash='d'.repeat(64),
+  x=>x.devices[name].excludedManual=[],x=>x.devices[name].issue='unknown',
+  x=>x.devices['android-browser']=null,x=>delete x.review.history.devices[name].items.study,
+  x=>delete x.real.operator,x=>x.real['external-mail']={...stamp(voice.candidate),authenticated:true,delivered:true},
+  ...suites.map(k=>x=>delete x.automatic[k])
+ ]){
+  const bad=voiceFixture();change(bad.evidence)
+  assert.equal(acceptance(current,bad).ready,false,String(change))
+  assert.throws(()=>decisionStatement('publish',current,bad))
+ }
+ for(const change of [
+  x=>x.candidateId='a'.repeat(64),x=>x.release.commit='a'.repeat(40),
+  x=>x.impact.devices[name].acceptedFailure=['deniedMic'],x=>delete x.impact.devices[name].manualExcluded,
+  x=>x.impact.devices[name].current.push('retryMic'),x=>x.impact.devices['iphone-browser'].manualExcluded=[],
+  x=>x.impact.devices['android-installed'].ownerWaived=['study'],x=>x.impact.services.pop(),
+  x=>x.services.pop(),x=>x.blocks.push('hold'),...suites.map(k=>x=>x.automatic=x.automatic.filter(t=>t!==k))
+ ]){
+  const other=structuredClone(final);change(other)
+  assert.equal(await ready(other),false,String(change));rejected++
+ }
+}
 try{
  await dbTest.enter(owner)
  await dbTest.enter(tester)
@@ -94,6 +155,8 @@ try{
  assert.equal(await ready(old,false),true)
  assert.equal(await ready(pending,false),true)
  assert.equal(await ready(pending),false)
+ assert.equal(await ready(labelled),true)
+ await checkVoiceDecision()
  assert.equal(await ready(labelled),true)
  for(const change of [
   x=>x.candidateId='c'.repeat(64),x=>x.release.commit='c'.repeat(40),

@@ -77,7 +77,8 @@ test('G02 — mobile flow caps seven verified entries and never expands an endle
  await waitForOfflinePack(page)
  await expect(page.getByRole('group',{name:'학습 자료 범위'})).toHaveCount(0)
  await expect(page.getByLabel('어휘 수준').locator('option:checked')).toContainText('Pre-A1')
- await expect(page.getByText('출제 가능 261개',{exact:true})).toBeVisible()
+ await expect(page.getByText('출제 가능 264개',{exact:true})).toBeVisible()
+ await expect(page.getByText('같은 표현도 뜻마다 한 문제로 세요.')).toBeVisible()
  await page.screenshot({path:'.local/grade-picker-320.png',scale:'css',animations:'disabled'})
  await button(page,'감정').click()
  await expect(page.locator('.preview')).toContainText('조건에 맞는 7문제만 출제해요.')
@@ -117,12 +118,21 @@ test('G03 — mobile flow widens to verified grades separately from preview and 
  await page.goto('/#learn')
  await waitForOfflinePack(page)
  await level(page,8).click()
+ // There is no Pre-A1 long-form course. Automatic placement uses its first
+ // available grade, but a pinned empty grade must never silently broaden.
+ await expect(page.getByLabel('어휘 수준').locator('option:checked')).toContainText('A1 기준')
+ await expect(button(page,'10문제 시작하기')).toBeEnabled()
+ await page.getByLabel('어휘 수준').selectOption('0')
+ await expect(page.locator('.launchbar button')).toBeDisabled()
+ await page.getByLabel('어휘 수준').selectOption('-1')
+ await page.getByLabel('주제 직접 입력').fill('원두가 다 떨어져')
  await expect(page.locator('.launchbar button')).toBeDisabled()
  await expect(page.locator('.preview')).toContainText('검증된 문제가 없어요.')
  await button(page,'조건 보기').click()
  await expect(button(page,'범위 넓히기')).toBeVisible()
  await page.screenshot({path:'.local/grade-zero-320.png',scale:'css',animations:'disabled'})
  await button(page,'범위 넓히기').click()
+ await page.getByLabel('주제 직접 입력').fill('')
  await expect(page.getByRole('group',{name:'학습 자료 범위'})).toHaveCount(0)
  await expect(button(page,'10문제 시작하기')).toBeEnabled()
  await expect(page.getByLabel('어휘 수준')).toHaveValue('-2')
@@ -553,22 +563,44 @@ test('P02 — a misspelling, final retry and wrong-answer review all use the sam
  await expect(page.locator('.solution strong').first()).toHaveText('jump')
 })
 
-for(const [id,gloss,answer] of [
- ['phrase:find-out','알아내다','find out'],['phrase:figure-out','알아내다','figure out'],
- ['base-apple','사과','apple'],['base-apology','사과','apology'],
+for(const [id,gloss,answer,prompt] of [
+ ['phrase:find-out','알아내다','find out','알아내다(확인해서 사실을 알게 되다)'],
+ ['phrase:figure-out','알아내다','figure out','알아내다(생각해서 해결 방법을 찾다)'],
+ ['base-apple','사과','apple','사과(과일)'],
+ ['base-apology','사과','apology','사과(잘못을 인정하고 용서를 구하는 일)'],
 ]){
- test('P02 — keep '+answer+' without disclosing its spelling or context',async({page})=>{
+ test('P02 — distinguish '+answer+' in Korean without spelling clues',async({page})=>{
   const speech=await recordSpeech(page)
   await storedSpelling(page,id,gloss)
-  await noClues(page,gloss)
+  await page.setViewportSize({width:320,height:665})
+  await noClues(page,prompt)
   await button(page,'힌트 보기').click()
-  await noClues(page,gloss)
+  await noClues(page,prompt)
   expect(await speech()).toEqual([])
   await page.getByLabel('내 답').fill(answer)
   await button(page,'확인').click()
   await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+  await expect(page.locator('.solution')).toContainText(prompt)
+  await expect.poll(async()=>Object.values((await guest(page)).attempts)).toMatchObject([
+   {item:id,sense:gloss,hint:false},
+  ])
  })
 }
+
+test('P02 — show the typed synonym beside the original study expression after resuming',async({page})=>{
+ await recordSpeech(page)
+ await storedSpelling(page,'base-jump','뛰어오르다')
+ await noClues(page,'뛰어오르다')
+ await page.getByLabel('내 답').fill('leap')
+ await button(page,'확인').click()
+ await page.reload()
+ await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+ await expect(page.locator('.answered')).toContainText('내 답')
+ await expect(page.locator('.answered')).toContainText('leap')
+ await expect(page.locator('.solution')).toContainText('이번 학습의 대표 표현')
+ await expect(page.locator('.solution strong').first()).toHaveText('jump')
+ await expect(page.locator('.diff')).toHaveCount(0)
+})
 
 test('P02 — a change to input resets the hint menu and reveals a masked example only by request',async({page})=>{
  const speech=await recordSpeech(page)
@@ -598,7 +630,7 @@ test('P02 — a blocked audio hint does not count',async({page})=>{
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
 })
 
-test('G12, P02 — mobile flow hides quantity cues on the A1 spelling prompt and retry',async({page,context})=>{
+test('G12, P02 — mobile flow keeps the reviewed plural meaning on the A1 spelling prompt and retry',async({page,context})=>{
  await page.setViewportSize({width:320,height:660})
  await page.goto('/#learn')
  await waitForOfflinePack(page)
@@ -610,7 +642,7 @@ test('G12, P02 — mobile flow hides quantity cues on the A1 spelling prompt and
  const entry=(await current(page)).queue[0]
  confirmed(entry,1)
  expect(entry).toMatchObject({type:'spelling',item:'phrase:there-are'})
- await noClues(page,'~이 있다')
+ await noClues(page,'~이 있다(여럿이 있을 때)')
  await studyConnection(context)
  await page.getByLabel('내 답').fill('there is')
  await button(page,'확인').click()
@@ -618,7 +650,7 @@ test('G12, P02 — mobile flow hides quantity cues on the A1 spelling prompt and
  await button(page,'다음').click()
  await expect(page.locator('.badges')).toContainText('마무리 복습')
  await page.reload()
- await noClues(page,'~이 있다')
+ await noClues(page,'~이 있다(여럿이 있을 때)')
  await page.screenshot({path:'.local/grade-plural-320.png',animations:'disabled',scale:'css'})
  await page.getByLabel('내 답').fill('there are')
  await button(page,'확인').click()

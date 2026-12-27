@@ -6,12 +6,14 @@ import type { Item, Question, Task, Attempt } from './model'
 import {withdrawnAnswer} from './editions'
 import {matchingHomophone} from './catalog'
 import {blankAnswers} from './blank'
+import {spellingAnswers} from './p02'
 import { asWords, normalize } from './normalize'
 export { asWords, normalize, tidy, contractions } from './normalize'
 
 export function solutions(item:Item,q:Question){
  const isMeaning=['meaning','listen','choice'].includes(q.type)
  if(isMeaning)return [item.ko,...(item.meanings??[])]
+ if(q.type==='spelling')return spellingAnswers(item)
  if(q.type==='blank')return blankAnswers(item,q)
  if(q.type==='describe')return [...new Set([item.en,...(item.alt??[]),...(pictureData(item.picture)?.examples??[])])]
  return [item.en,...(item.alt??[])]

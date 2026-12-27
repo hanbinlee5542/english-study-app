@@ -11,7 +11,9 @@ import {blankPrompt} from '../domain/blank'
 import {issuedPersonal} from '../domain/personal'
 import {asWords} from '../domain/grade'
 import {hintsFor} from '../domain/hints'
+import {spellingPrompt} from '../domain/p02'
 import {recordedItem} from '../domain/senses'
+import {manuallyCompleted} from '../domain/manualMastery'
 import {question,useable} from '../domain/plan'
 import {previewNotice} from '../domain/validation'
 import {dictationCue,pronunciationExample} from '../domain/catalog'
@@ -23,6 +25,7 @@ import {legacyScene,pictureData} from '../content/scenes'
 import {Picture} from './Picture'
 import {useExplanation,useStudyBack} from './useExplanation'
 import {watchAnswerViewport} from './answerViewport'
+import {PromotionResult} from './PromotionCard'
 
 function FeedbackScroll({region,id}:{region:RefObject<HTMLDivElement|null>,id:string}){
  const [direction,setDirection]=useState<'down'|'up'|null>(null)
@@ -102,6 +105,9 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const visible=['choice','meaning','repeat'].includes(q.type)
  const assessment=s.mode==='test'
  const a=s.submitted?p.attempts[s.submitted]:undefined
+ // Authorize only a new answer for which this prompt showed the disclosure.
+ // Resuming an old result must not upload a historical answer.
+ const [dictionary]=useState(()=>spelling&&!assessment&&!a&&!item.id.startsWith('user-')&&globalThis.daylingAccess?.status().dictionary===true)
  const missingPicture=q.type==='describe'&&!a&&!pictureData(item.picture)
  const reviewing=!!a&&!assessment
  const panel=useExplanation(reviewing?a.id:undefined)
@@ -113,6 +119,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const ready=!capturing&&!missingPicture&&(!listening||heard)&&(q.type==='order'?s.order.length===words.length:!!s.draft.trim())
  const canSubmit=a?(a.result!=='self'||a.selfOK!==undefined):ready
  const idx=s.queue.slice(0,s.cursor).filter(v=>!v.retry).length
+ const total=s.criteria?.remainingTotal??s.total
  const count=idx+(q.retry?0:1)
  const save=(patch:Partial<Session>)=>update(v=>edit(v,s.id,patch))
  const draft=(draft:string)=>save({draft})
@@ -231,8 +238,8 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  return <main className="study-shell">
    <header className="study-nav">
     <button className="icon" onClick={event=>{event.currentTarget.focus({preventScroll:true});paused()}} aria-label={panel.open?'문제로 돌아가기':'학습 나가기'}><X/></button>
-    <div className="progress-track" role="progressbar" aria-label="학습 진행도" aria-valuenow={Math.round((idx+Number(!!a&&!q.retry))/s.total*100)}><span style={{width:((idx+Number(!!a&&!q.retry))/s.total*100)+'%'}}/></div>
-    <strong>{count}{s.mode!=='endless'&&<small> / {s.total}</small>}</strong>
+    <div className="progress-track" role="progressbar" aria-label="학습 진행도" aria-valuenow={Math.round((idx+Number(!!a&&!q.retry))/total*100)}><span style={{width:((idx+Number(!!a&&!q.retry))/total*100)+'%'}}/></div>
+    <strong>{count}{s.mode!=='endless'&&<small> / {total}</small>}</strong>
     <button className="icon" onClick={()=>{silence();setModal('help')}} aria-label="단축키 도움말"><HelpCircle size={21}/></button>
    </header>
    <article className="exercise paper" onPointerDownCapture={e=>{
@@ -242,13 +249,13 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}
      {reviewing&&<FeedbackScroll region={region} id={feedbackId}/>}
     </div>
-    {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId} panel={panel}/>:missingPicture?<div className="stack">
+    {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId} panel={panel} dictionary={dictionary}/>:missingPicture?<div className="stack">
      <h1>이 문제의 그림을 찾지 못했어요</h1>
      <p className="sub">그림 문제는 채점하지 않아요. 같은 표현을 글로 연습하거나 여기서 나갈 수 있어요.</p>
      {s.draft&&<div><small>작성 중인 답</small><p lang="en">{s.draft}</p></div>}
      <button className="secondary" disabled={leaving} onClick={event=>void saveAndExit(event.currentTarget)}>{leaving?'저장 중…':'채점 없이 나가기'}</button>
     </div>:<>
-     {spelling?<h1 className="prompt spelling-prompt" id={promptId}>{item.ko}</h1>:
+     {spelling?<h1 className="prompt spelling-prompt" id={promptId}>{spellingPrompt(item)}</h1>:
       <h1>{q.type==='blank'&&q.gapLength?'빈칸에 들어갈 표현을 쓰세요':sample&&q.type==='dictate'?'들린 단어 하나를 쓰세요':taskPrompt[q.type]}</h1>}
      {sample&&<div className="listening-range" role="group" aria-label="듣기 범위">
        <button type="button" aria-label="단어로 듣기" aria-pressed={!inExample} onClick={()=>{setInExample(false);play(1,false)}}>단어</button>
@@ -276,6 +283,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
        onCompositionStart={()=>{composing.current=true}} onCompositionEnd={()=>{composing.current=false}} onBlur={()=>{composing.current=false}}
        placeholder={q.type==='meaning'?'뜻을 입력하세요':'영어로 입력하세요'}/>}
      {!spoken&&!choice&&q.type!=='meaning'&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(s.draft)&&<small className="sub" role="status">영어로 답하는 문제예요. 키보드의 한/영 또는 지구본 버튼으로 바꿀 수 있어요.</small>}
+     {dictionary&&<small className="sub">내장 사전에 없는 짧은 영어 오답은 Microsoft 사전으로 자동 전송해요. 개인정보는 입력하지 마세요.</small>}
      {listening&&<button className="text-action" onClick={fallback}><Keyboard size={18}/> 입력 문제로 바꾸기</button>}
      {!assessment&&(!listening||heard)&&<Hints s={s} item={item} q={soundCue?{...q,cue:soundCue}:q} expanded={hintPanel} setExpanded={setHintPanel} reveal={()=>confirm(true)}/>}
     </>}
@@ -388,7 +396,7 @@ export function Results(){
  const missed=stats.unresolved.flatMap(a=>{
    const base=items.get(a.item)
    const item=base&&recordedItem(base,a.sense)
-   return item&&useable(item,a.type)?[{item,type:a.type}]:[]
+   return item&&!manuallyCompleted(p.meta,item)&&useable(item,a.type)?[{item,type:a.type}]:[]
  })
  const notice=previewNotice(missed)
  return <main className="study-shell">
@@ -396,6 +404,7 @@ export function Results(){
     <CircleCheck size={52}/>
     <h1>{test?log.length>=s.total?'진단을 마쳤어요':'진단을 종료했어요':'학습을 마쳤어요!'}</h1>
     {test?<AssessmentResult s={s} log={log}/>:<>
+      <PromotionResult session={s}/>
       <p className="sub">첫 시도 정답률</p>
       <strong className="score">{stats.rate===null?'기록 없음':stats.rate+'%'}</strong>
       <div className="score-grid">{[['무힌트 정답',stats.correct+' / '+stats.eligible],['힌트 사용',stats.hinted],['직접 확인',stats.manual],['재도전 성공',stats.fixed],['미해결',stats.unresolved.length]].map(([k,v])=><span key={k}>{k}<strong>{v}</strong></span>)}</div>

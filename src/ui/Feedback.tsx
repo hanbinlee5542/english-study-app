@@ -14,10 +14,12 @@ import {variantsOf} from '../content/forms'
 import {silence} from '../voice'
 import {pictureData,type Description} from '../content/scenes'
 import {blankPrompt} from '../domain/blank'
+import {spellingPrompt} from '../domain/p02'
 import {amountLabel} from '../domain/quantities'
 import {type Diff,asWords,normalize,check,strictFor,alignment,solutions,matchedAlternative,descriptionExamples,imageConcepts,semanticDifference,closestExample} from '../domain/grade'
 import {adjust} from '../domain/session'
 import {nextLabel,suggestEasy} from '../domain/progress'
+import {manualChange,manuallyCompleted} from '../domain/manualMastery'
 import { ComparedText, LocalComparison } from './Comparison'
 import { Picture } from './Picture'
 import { grammarFor } from '../content/grammar'
@@ -25,6 +27,8 @@ import { GrammarLink } from './Grammar'
 import { Save,Listen } from './primitives'
 import type {ExplanationPanel} from './useExplanation'
 import { SavedFolder } from './BookmarkFolder'
+import {AnswerMeaning} from './AnswerMeaning'
+import {wrongSpelling} from '../domain/answerMeaning'
 
 function ReadingComparison({item}:{item:Item}){
  const [open,setOpen]=useState(false)
@@ -339,8 +343,9 @@ function SentenceExamples({item,examples,reader}:{item:Item,examples:([string]|D
  </section>
 }
 
-export function Feedback({item,q,a,region,id,panel}:{panel:ExplanationPanel,item:Item,q:Question,a:Attempt,region:RefObject<HTMLDivElement|null>,id:string}){
- const {profile,update,bank,progress}=useApp()
+export function Feedback({item,q,a,region,id,panel,dictionary}:{panel:ExplanationPanel,item:Item,q:Question,a:Attempt,region:RefObject<HTMLDivElement|null>,id:string,dictionary?:boolean}){
+ const {profile,update,bank,progress,changeMeta}=useApp()
+ const completed=manuallyCompleted(profile.meta,item)
  const track=progress.tracks.get(a.item+'|'+skillOf[a.type])
  const recommend=suggestEasy(track,a)
  const correct=a.result==='correct',personal=a.result==='self',revealed=a.result==='revealed'
@@ -356,6 +361,8 @@ export function Feedback({item,q,a,region,id,panel}:{panel:ExplanationPanel,item
  const alternative=correct?matchedAlternative(item,q,a.answer):-1
  const comparison=personal&&(q.type==='write'||q.type==='speak')?closestExample(a.answer,options,strict):undefined
  const spelling=(letter||phrase)&&!revealed&&options.length>1?closestExample(a.answer,options,strict,letter):undefined
+ const otherExpression=q.type==='spelling'&&spelling&&spelling.example!==item.en&&!item.alt?.includes(spelling.example)
+ const acceptedExpression=correct&&otherExpression
  const acceptedSpelling=correct&&q.type==='spelling'&&item.level===2&&normalize(a.answer)!==normalize(item.en)
  const target=acceptedSpelling?a.answer.trim():comparison?.example??spelling?.example??options[0]
  const reference=comparison?.example??(q.type==='blank'&&target!==options[0]?blankPrompt(asWords(item.en),q,target):item.en)
@@ -381,8 +388,9 @@ export function Feedback({item,q,a,region,id,panel}:{panel:ExplanationPanel,item
    {personal?ambiguousSpeech?'인식된 단어를 확인해 보세요':meaning?'뜻을 직접 비교해 보세요':typo?'철자 한 글자가 달라요':'예문과 비교해 보세요':revealed?'정답을 확인했어요':correct?a.hint?'힌트와 함께 맞혔어요!':'정답이에요!':phrase?'표현을 다시 살펴보세요':letter?'철자를 다시 살펴보세요':'한 번 더 연습해 봐요'}
   </div>
   {scene&&<Picture name={item.picture}/>}
-  {(!correct||scene||alternative>=0)&&!revealed&&<div className="answered"><small>{speech?'인식 결과':'내 답'}</small>
+  {(!correct||scene||alternative>=0||acceptedExpression)&&!revealed&&<div className="answered"><small>{speech?'인식 결과':'내 답'}</small>
     <div><span lang={meaning?'ko':'en'}><ComparedText text={a.answer} diff={highlights} side="from" strict={strict}/></span>
+     {wrongSpelling(a)&&<AnswerMeaning key={a.id} answer={a.answer} bank={bank} enabled={!!dictionary}/>}
      {correct&&descriptions?.translation&&<small>{descriptions.translation}</small>}
     </div>
     {correct&&descriptions?.translation&&<CaptionTools item={item} en={a.answer} title="내 답"/>}
@@ -390,9 +398,10 @@ export function Feedback({item,q,a,region,id,panel}:{panel:ExplanationPanel,item
   <div className="solution">
    {scene&&<small>묘사 예시</small>}
    {alternative>=0&&<small>다른 정답 예시</small>}
+   {acceptedExpression&&<small>이번 학습의 대표 표현</small>}
    {comparison&&target!==item.en&&<small>내 답과 가장 가까운 등록 예문</small>}
    <div className="spread"><strong lang="en"><ComparedText text={reference} diff={highlights} side="to" strict={strict}/></strong><div className="row"><Listen phrase={reference} ipa={reference===item.en?item.ipa:undefined}/><Save item={item}/></div></div>
-   <p>{item.ko}</p>
+   <p>{q.type==='spelling'?spellingPrompt(item):item.ko}</p>
    {compareAmounts?<dl className="amount-comparison" role="group" aria-label="수량 비교">
      <div><dt>내 답</dt><dd lang="en">{typedAmount}</dd></div>
      <div><dt>정답</dt><dd lang="en">{expectedAmount}</dd></div>
@@ -400,7 +409,7 @@ export function Feedback({item,q,a,region,id,panel}:{panel:ExplanationPanel,item
    {!panel.open&&<SavedFolder item={item}/>}
    {q.type==='blank'&&<p className="accent">빈칸 · <span lang="en">{target}</span></p>}
    {q.type==='blank'&&options.length>1&&<p className="sub">다른 정답 · <span lang="en">{options.filter(answer=>answer!==target).join(' / ')}</span></p>}
-   {q.type==='spelling'&&target!==item.en&&<p className="sub">{correct?'입력한 표기도 맞아요':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}
+   {q.type==='spelling'&&target!==item.en&&!acceptedExpression&&<p className="sub">{correct?'입력한 표기도 맞아요':otherExpression?'내 답과 가까운 정답':'내 답과 가까운 표기'} · <span lang="en">{target}</span></p>}
    {heardAs&&<p className="sub">{otherReading?'뜻에 따라 발음이 달라지는 단어예요. 해설에서 두 발음을 비교해 보세요.':speech?'같은 소리의 다른 단어로 인식됐을 수 있어요.':'소리는 같거나 비슷하지만 뜻이 달라요.'} <span lang="en">{heardAs.en}</span> · {heardAs.ko} / <span lang="en">{item.en}</span> · {item.ko}</p>}
    {comparison&&target!==item.en&&<p className="sub">기본 예문 · <span lang="en">{item.en}</span></p>}
    {strictOnly&&<p className="sub">일반 채점에서는 맞는 답이에요. 엄격하게 채점할 때는 등록된 답의 표기와 문장 부호까지 맞춰 주세요.</p>}
@@ -421,14 +430,18 @@ export function Feedback({item,q,a,region,id,panel}:{panel:ExplanationPanel,item
     <p className="sub">자동 채점을 보류했어요. 내 선택은 복습 일정에만 반영돼요.</p>
     <div className="chips"><button aria-pressed={a.selfOK===false} onClick={()=>change(1)}>다시 연습</button><button aria-pressed={a.selfOK===true} onClick={()=>change(3)}>{ambiguousSpeech?'맞게 말했어요':'뜻이 맞아요'}</button></div>
     {comparison&&!ambiguousSpeech&&!strictOnly&&!typo&&<LocalComparison key={a.id+'|'+target} reference={target} answer={a.answer}/>}
-  </div>:correct&&!a.retry&&<div className="difficulty">
+  </div>:correct&&!a.assessment&&<div className="difficulty">
     <div className="spread wrap">
-     <small>체감 난이도</small>
-     <div className="chips" role="group" aria-label="체감 난이도">
-      {([2,3,4] as const).map(r=><button key={r} type="button" aria-pressed={a.rating===r} onClick={()=>change(r)}>{labels[r-1]}</button>)}
+     {!a.retry&&<small>체감 난이도</small>}
+     <div className="chips" role="group" aria-label={a.retry?'암기 상태':'체감 난이도'}>
+      {!a.retry&&([2,3,4] as const).map(r=><button key={r} type="button" aria-pressed={a.rating===r} onClick={()=>change(r)}>{labels[r-1]}</button>)}
+      <button className="complete-meaning" type="button" aria-pressed={completed}
+       onClick={()=>changeMeta(item.id,manualChange(profile.meta[item.id],item,completed?null:4))}>
+       <CircleCheck size={15} aria-hidden="true"/>암기 완료
+      </button>
      </div>
     </div>
-    {track&&<small className="review-date" aria-live="polite" aria-atomic="true">
+    {completed?<small className="review-date" role="status">이 뜻은 자동 출제에서 뺐어요. 다시 누르거나 단어장에서 ‘자동’을 선택하면 되돌릴 수 있어요.</small>:track&&!a.retry&&<small className="review-date" aria-live="polite" aria-atomic="true">
      {recommend&&<span>빠르게 다시 맞혔어요. ‘쉬움’을 추천해요.</span>}
      다음 복습 · {nextLabel(track.card.due)}
     </small>}

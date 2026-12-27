@@ -32,7 +32,7 @@ type Environment=typeof phones[number]
 type Service=typeof realChecks[number]
 type Version={release:Release,localid:string}
 export type Edition=Version & {
- preview:boolean,environment?:string,priorTrial?:Version,previous?:Version
+ preview:boolean,environment?:string,priorTrial?:Version,previous?:Version&{plan?:{kind:string,change?:string}}
 }
 const stamp=z.string().regex(/^[0-9a-f]{64}$/)
 export const proof=z.object({
@@ -40,7 +40,11 @@ export const proof=z.object({
  simulated:z.literal(false).optional(),mock:z.literal(false).optional(),deferred:z.literal(false).optional()
 })
 const mail=proof.extend({delivered:z.literal(true),authenticated:z.literal(true)})
-const online=proof.extend({pcToPhone:z.literal(true),phoneToPc:z.literal(true)})
+const online=proof.extend({mode:z.undefined().optional(),pcToPhone:z.literal(true),phoneToPc:z.literal(true)})
+// The browser pair still has to use the live online service in both
+// directions, with independent storage. It cannot certify a real handset.
+const clients=proof.extend({mode:z.literal('two-clients'),isolated:z.literal(true),pcToPhone:z.undefined().optional(),phoneToPc:z.undefined().optional(),
+ firstToSecond:z.literal(true),secondToFirst:z.literal(true),serverMatched:z.literal(true),pending:z.literal(0)})
 const device=proof.extend({
  model:z.string().trim().min(2),os:z.string().trim().min(2),browser:z.enum(['Safari','Chrome']),installed:z.boolean()
 })
@@ -134,4 +138,27 @@ export function coverage(c:Edition,observations:Observations){
   if(impact)impact.devices[name]={current,reused,missing}
  }
  return {hardware,external,impact,history}
+}
+
+export type Simulation={
+ policy:'routine-v1',baseApp:string,mode:'full'|'focused',sync:'standard'|'two-clients'
+}
+
+// Observations stay in the ledger exactly as captured. Only the release
+// decision can accept a tested routine update without physical handsets.
+export function deviceDecision(c:Edition,observations:Observations,verified:'full'|'focused'|undefined){
+ const {impact,external,hardware}=coverage(c,observations)
+ const prior=c.previous
+ const plan=prior?.plan
+ let simulation:Simulation|undefined
+ if(verified&&plan?.kind==='update'&&plan.change==='routine'&&prior&&impact&&
+    prior.localid===impact.from&&prior.release.app.split('.')[0]===c.release.app.split('.')[0]&&
+    !hardware.some(name=>Object.hasOwn(observations.devices,name))){
+  const pair=clients.safeParse(observations.real['two-device-online']).data
+  const two=!!pair&&valid(pair,c.localid)
+  simulation={policy:'routine-v1',mode:verified,baseApp:prior.release.app,sync:two?'two-clients':'standard'}
+  return {impact,external:two?external.filter(k=>k!=='two-device-online'):external,
+   hardware:[] as typeof hardware,unobserved:hardware,simulation}
+ }
+ return {impact,external,hardware,unobserved:hardware,simulation}
 }

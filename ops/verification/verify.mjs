@@ -2,6 +2,7 @@
 import {execFileSync} from 'node:child_process'
 import {writeFileSync,existsSync} from 'node:fs'
 import {suites} from '../../scripts/beta-eligibility.ts'
+import {deviceDecision} from '../../scripts/beta-impact.ts'
 import {candidate,receipts,decision} from '../../scripts/beta-candidate.mjs'
 import {acceptance} from '../first-release/decision.mjs'
 import {assess,review,begin,finish} from './proof.mjs'
@@ -39,7 +40,9 @@ function summary(c,p){
    '','| 항목 | 실행 대상 건수 | 실행 결과 |','|---|---:|---|',...rows,
    '','## 전체 묶음별 제외 사유','',
    ...(report.excluded.length?report.excluded.map(r=>'- '+r.suite+' · '+r.reason):['전체 묶음이 대상이다.']),
-   '','실제 서비스 대기 '+report.servicesWaiting.length+'개. 실기기는 환경별 기록을 따로 확인한다.','']
+   '','실제 서비스 대기 '+report.servicesWaiting.length+'개.',
+   report.simulation?'일반 업데이트의 기기 요건을 자동·모의 검사로 충족했다. 실제 기기 관찰은 별도로 표시한다.':'실기기 확인은 환경별 기록을 따른다.',
+   ...(report.simulation?.sync==='two-clients'?['서로 다른 두 클라이언트와 실제 서버의 양방향 동기화를 확인했다. 휴대폰 동작은 모의 검사다.']:[]),'']
   writeFileSync(c.folder+'/focused-status.md',md.join('\n'))
  }
  output(report)
@@ -48,7 +51,7 @@ function describe(c,p){
  const status=p.first?acceptance(c):decision(c)
  const common={candidate:c.localid,version:c.release.app,verification:c.verification,base:c.source.previous?.localid,
   mode:p.mode,reason:p.why,areas:p.areas,files:p.entries,material:p.delta,servicesWaiting:status.external,
-  deviceChecks:status.impact?.devices??status.hardware}
+  deviceChecks:status.impact?.devices??status.hardware,simulation:status.simulation}
  if(p.mode==='docs')return {...common,selected:[],passed:[],failed:[],pending:[],
    excluded:suites.map(suite=>({suite,reason:'앱 파일 변경 없음'})),summary:'문서만 확인',automaticComplete:false,ready:false}
  if(p.mode!=='focused'){
@@ -61,9 +64,11 @@ function describe(c,p){
    remainingSuites:status.automatic,ready:status.ready}
  }
  const r=review(c.folder,p.plan)
- return {...common,selected:p.plan.required,passed:r.selected.results,actualTests:r.tests,failed:r.failed,
+ const checked=deviceDecision(c.source,receipts(c).evidence,r.complete?'focused':undefined)
+ return {...common,servicesWaiting:checked.external,simulation:checked.simulation,
+  selected:p.plan.required,passed:r.selected.results,actualTests:r.tests,failed:r.failed,
   pending:r.pending,excluded:r.selected.excluded,summary:'대상 '+p.plan.required.length+'개 중 '+r.selected.results.length+'개 통과',
-  automaticComplete:r.complete,ready:r.complete&&!status.external.length&&!status.hardware.length&&!!status.impact}
+  automaticComplete:r.complete,ready:r.complete&&!checked.external.length&&!checked.hardware.length&&!!checked.impact}
 }
 function verify(){
  const c=candidate(),p=assess(c,weekly)

@@ -10,7 +10,9 @@ import {searchText} from '../domain/search'
 import {betaBuild,gradeLimit} from '../beta/edition'
 import {grades,gradeLabels,levels,taskLabel,taskTypes,type Config,type Task,topics,initialConfig} from '../domain/model'
 import {exampleForSet} from '../domain/selection'
-import {filterItems,plan,recommendedTypes,typesForLevel,useable} from '../domain/plan'
+import {courseTypes,filterItems,plan,suggested,typesForLevel,useable} from '../domain/plan'
+import {promotionFor} from '../domain/promotion'
+import {PromotionCard} from './PromotionCard'
 import {suggestChanges,type Suggestion} from '../domain/suggestions'
 import { Toggle } from './primitives'
 import {useBarHeight} from './barHeight'
@@ -20,14 +22,15 @@ const ImportDialog=lazy(()=>import('./Import').then(m=>({default:m.ImportDialog}
 export function Learn(){
  const {profile:p,bank,items,progress,changePrefs,start,setOverlay,route,active,go}=useApp()
  const actions=useBarHeight<HTMLDivElement>('--actions-height')
- const c=p.prefs.config
+ const c=useMemo(()=>({...p.prefs.config,types:courseTypes(p.prefs.config)}),[p.prefs.config])
  const all=!betaBuild&&acrossGrades(c)
- const estimate=p.prefs.assessed??0
+ const course=promotionFor(bank,progress,c.level,p.prefs.assessed)
+ const estimate=course.grade
  const grade=all?null:c.grade??estimate
  const optional=useMemo(()=>betaBuild?undefined:optionalMaterial(bank,c.level,grade),[bank,c.level,grade])
  const extras=optional?.pending?(optional.personal?'검토 중인 자료와 직접 추가한 표현':'검토 중인 자료'):optional?.personal?'직접 추가한 표현':''
  const expanded=!!extras&&c.access==='preview'
- const effective=useMemo(()=>studyConfig(c,p.prefs.assessed,expanded,all),[c,p.prefs.assessed,expanded,all])
+ const effective=useMemo(()=>studyConfig({...c,autoGrade:c.grade===null&&!all},estimate,expanded,all),[c,estimate,expanded,all])
  const levelsTitle=useRef<HTMLHeadingElement>(null)
  const settingsTitle=useRef<HTMLHeadingElement>(null)
  const summary=useRef<HTMLDivElement>(null)
@@ -49,7 +52,7 @@ export function Learn(){
  const resultSummary=useRef<HTMLElement>(null)
  const change=(fields:Partial<Config>)=>{
   setUndo(undefined)
-  changePrefs({config:{...c,...fields}})
+  changePrefs({config:{...p.prefs.config,...fields}})
  }
  function apply(suggestion:Suggestion){
    const config={...c,...suggestion.change}
@@ -59,11 +62,11 @@ export function Learn(){
  }
  const query=searchText(c.query)
  const results=useMemo(()=>{
-  const all=filterItems(bank,effective.queryExact?{...effective,queryExact:false}:effective)
+  const all=filterItems(bank,effective.queryExact?{...effective,queryExact:false}:effective,p.meta)
   if(!query)return {pool:all,count:all.length,exact:0}
-  const exact=filterItems(all,{...effective,queryExact:true})
+  const exact=filterItems(all,{...effective,queryExact:true},p.meta)
   return {pool:c.queryExact?exact:all,count:all.length,exact:exact.length}
- },[bank,c,effective,query])
+ },[bank,c,effective,query,p.meta])
  const pool=results.pool
  const existing=useMemo(()=>{
   if(!query||pool.length)return
@@ -74,7 +77,7 @@ export function Learn(){
   const item=id&&items.get(id)
   if(item&&p.meta[item.id]?.saved)return savedItem(item,p.meta[item.id])
  },[query,pool,added,items,p.meta])
- const preview=useMemo(()=>plan({pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:c.grade??estimate,scope:effective}),[pool,progress,p.meta,c,effective,estimate])
+ const preview=useMemo(()=>plan({bank,pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:c.grade??estimate,scope:effective}),[bank,pool,progress,p.meta,c,effective,estimate])
  const count=preview.rows.length
  const group=subtopics.get(c.topic)
  const parent=group?.parent??c.topic
@@ -91,7 +94,7 @@ export function Learn(){
  const example=useMemo(()=>exampleForSet(pool,preview.rows,c.grade??estimate,c.grade==null&&p.prefs.assessed==null&&!c.topic&&!c.query.trim()),[pool,preview.rows,c,estimate,p.prefs.assessed])
  const supported=useMemo(()=>new Set(taskTypes.filter(t=>bank.some(i=>i.level===c.level&&useable(i,t)))),[bank,c.level])
  const incompatible=c.types.filter(t=>!supported.has(t))
- const setLevel=(level:number)=>change(typesForLevel(c,level))
+ const setLevel=(level:number)=>change(typesForLevel(p.prefs.config,level))
  const toggle=(type:Task)=>{
   const types=c.types.includes(type)?c.types.filter(t=>t!==type):[...c.types,type]
   if(types.length)change({types,manualTypes:true})
@@ -101,14 +104,14 @@ export function Learn(){
  const extra=useMemo(()=>{
   if(betaBuild||invalidSize||count>=(c.size||10))return
   if(!all&&c.grade===null&&!expanded){
-   const total=filterItems(bank,studyConfig(c,p.prefs.assessed,false,true)).length
+   const total=filterItems(bank,studyConfig(c,estimate,false,true),p.meta).length
    if(total>count)return {total,all:true}
   }
   if(!expanded&&extras){
-   const total=filterItems(bank,studyConfig(c,p.prefs.assessed,true,all)).length
+   const total=filterItems(bank,studyConfig(c,estimate,true,all),p.meta).length
    if(total>count)return {total,all:false}
   }
- },[bank,c,p.prefs.assessed,all,expanded,extras,invalidSize,count])
+ },[bank,c,estimate,p.meta,all,expanded,extras,invalidSize,count])
  const notice=expanded?previewNotice(preview.rows):''
  const applied=undo&&undo.expected===JSON.stringify(c)?undo:undefined
  const unavailable=c.types.filter(t=>!pool.some(i=>useable(i,t)))
@@ -157,9 +160,10 @@ export function Learn(){
       <button type="button" aria-pressed={expanded} onClick={()=>change({access:'preview',allGrades:all})}>{optional?.pending?'검토 중 포함':'내 표현 포함'}</button>
      </div>}
      {!!extras&&<p className="scope-note">{extras}도 {expanded?'함께 연습해요.':'선택할 수 있어요.'} 홈에서는 검증된 자료만 추천해요.</p>}
+    <PromotionCard course={course} limited={!!(query||c.topic||c.manualTypes||grade!==course.grade||expanded)}/>
    </section>
    <section className="paper pad stack">
-    <div className="spread"><h2>문제 유형</h2><button className="text-action accent" onClick={()=>change({types:recommendedTypes(c.level),manualTypes:false})}><Sparkles size={15}/> 추천 구성</button></div>
+    <div className="spread"><h2>문제 유형</h2><button className="text-action accent" onClick={()=>change({types:suggested(c.level),manualTypes:false})}><Sparkles size={15}/> 추천 구성</button></div>
     <div className="chips type-options">{taskTypes.filter(t=>supported.has(t)||c.types.includes(t)).map(t=>{
       const enabled=supported.has(t)||c.types.includes(t)&&c.types.length>1
       return <button key={t} disabled={!enabled} aria-pressed={c.types.includes(t)} onClick={()=>toggle(t)}>{c.types.includes(t)&&<Check size={15}/>}<span>{taskLabel(t)}</span></button>
@@ -205,7 +209,8 @@ export function Learn(){
    <section className="paper pad stack">
     <div className="spread"><h2 ref={settingsTitle} tabIndex={-1}>학습 설정</h2><button className="text-action" onClick={()=>{setUndo(undefined);changePrefs({config:initialConfig});setOwnSize(false);go('learn')}}>초기화</button></div>
     <div className="stack tight">
-    <div className="row spread"><h3>문제 수</h3><small>출제 가능 {pool.length.toLocaleString('ko-KR')}개</small></div>
+    <div className="row spread"><h3>문제 수</h3><small>출제 가능 {(preview.available??pool.length).toLocaleString('ko-KR')}개</small></div>
+    {preview.available!==undefined&&preview.available>pool.length&&<small>같은 표현도 뜻마다 한 문제로 세요.</small>}
     <div className="chips">{[5,10,20,0].map(n=><button key={n} aria-pressed={!ownSize&&c.size===n} onClick={()=>{setOwnSize(false);change({size:n})}}>{n?n+'개':<><InfinityIcon size={16}/>무제한</>}</button>)}
     <button aria-pressed={ownSize} onClick={()=>{setOwnSize(true);setSize(String(c.size||10));change({size:c.size||10})}}>직접 입력</button></div>
     {ownSize&&<input min={1} max={200} type="number" placeholder="1~200" aria-label="문제 수" value={sizeValue} onChange={e=>{setSize(e.target.value);if(+e.target.value>0&&+e.target.value<=200&&Number.isInteger(+e.target.value))change({size:+e.target.value})}}/>}
@@ -213,14 +218,15 @@ export function Learn(){
     <hr/>
     <button className="spread expand" aria-expanded={open} onClick={()=>setOpen(!open)}><SlidersHorizontal size={18}/>세부 설정<ChevronDown size={18}/></button>
     {open&&<div className="stack">
-     <label>복습 비율<select value={c.review} onChange={e=>change({review:+e.target.value})}><option value={-1}>자동 조절 (기본 40%)</option>{Array.from({length:11},(_,i)=><option value={i*10} key={i}>{i*10}%</option>)}</select></label>
+     <label>복습 비율<select value={c.review} onChange={e=>change({review:+e.target.value})}><option value={-1}>자동 조절</option>{Array.from({length:11},(_,i)=><option value={i*10} key={i}>{i*10}%</option>)}</select></label>
+     {c.review===-1&&effective.grade!==null&&!expanded&&<small>새 문제 60% · 현재 복습 20% · 이전 오답 20%를 기준으로 해요. 복습이 부족하면 새 문제로 채워요.</small>}
      <Toggle label="엄격하게 채점" note="대소문자와 구두점까지 확인해요." checked={p.prefs.strict} onChange={strict=>changePrefs({strict})}/>
     </div>}
     <div ref={summary} tabIndex={-1} className="preview stack tight" aria-live="polite">
       <strong>Lv. {c.level} · {levels[c.level-1]}{' · '+(effective.grade===null?'전체 수준':grades[effective.grade])}{group&&' · '+group.label}</strong>
       {notice&&<small className="scope-notice">{notice}</small>}
       {invalidSize?<p>1~200 사이의 정수를 입력하세요.</p>:!count?extra?null:<p>일치하는 문제가 없어요.{incompatible.length===c.types.length?' 문제 유형이나 단계를 조정해 보세요.':suggestions.length===0&&' 주제나 어휘 수준을 조정해 보세요.'}</p>:<>
-       <p>새 표현 {preview.fresh}개 · 복습 {preview.reviews}개</p>
+       <p>새 표현 {preview.fresh}개 · 복습 {preview.reviews-(preview.previous??0)}개{!!preview.previous&&' · 이전 오답 '+preview.previous+'개'}</p>
        {count<c.size&&<small>조건에 맞는 {count}문제만 출제해요.</small>}
        {preview.replaced!==0&&<small>{preview.replaced<0?'복습':'신규'} {Math.abs(preview.replaced)}개를 {preview.replaced<0?'새 표현':'복습'}으로 대체했어요.</small>}
        {!c.size&&<small>조건에 맞는 {pool.length}개 표현을 반복 연습해요.</small>}

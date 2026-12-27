@@ -5,7 +5,7 @@ import {createHash} from 'node:crypto'
 import {checkAssetLimit,checkCounts,firstPlan,initialVersion} from './beta-policy.ts'
 import {releaseShape} from '../src/beta/release.ts'
 import {Review,coverage} from './beta-impact.ts'
-import {difference} from './beta-impact-files.ts'
+import {difference,reviewedMail} from './beta-impact-files.ts'
 import {archivedRelease,manifestId,previousPlan,priorTrialFor,workerReleases} from './beta-previous.ts'
 import {suites,phones,realChecks,evaluate} from './beta-eligibility.ts'
 import {currentLog,planExclusions,verificationId} from './beta-verification.ts'
@@ -97,6 +97,7 @@ export function observationsFor(source,folder,seen=new Set()){
  const areas=difference(old,source)
  const earlier=areas.includes('all')?{devices:{},real:{}}:observationsFor(old,prior+'/results',seen)
  const {history}=coverage(old,earlier)
+ if(reviewedMail(old,source))history.devices={}
  return {...result,review:new Review(source,history,areas)}
 }
 export function receipts(c){

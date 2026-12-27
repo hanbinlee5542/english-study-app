@@ -9,6 +9,7 @@ import {wordLinks,notation,sentenceReading,type WordLink} from '../src/content/r
 import {grammar,grammarFor,patterns,wordTopics} from '../src/content/grammar'
 import {legacySenses} from '../src/domain/legacySenses'
 import {sentenceSpellings,inflectedSpellings} from '../src/content/spelling-data'
+import p02Rows from '../src/content/p02Rows'
 import {inSense} from '../src/domain/senses'
 import {unitKey,materialState,contentStamp,receipts} from '../src/domain/validation'
 import {editionOf,issuedEdition} from '../src/domain/editions'
@@ -33,7 +34,7 @@ export function selectItems(bank:Item[],maxGrade:2|6){
  })
 }
 
-function supplemental(items:Item[],entries:Item[]){
+function supplemental(items:Item[],entries:Item[],scope:Scope){
  const glossary=new Map(items.map(i=>[i.id,i]))
  const usable=(i:Item|undefined,ko?:string)=>!!i&&(!ko||ko===i.ko||i.senses?.some(s=>s.ko===ko))
  const words=new Map(items.filter(i=>i.level===1).map(i=>[i.en.toLowerCase(),i]))
@@ -69,11 +70,16 @@ function supplemental(items:Item[],entries:Item[]){
  }
  const tokens=new Set(entries.flatMap(i=>[i.en,...i.alt??[],i.example??'',i.variants??''].flatMap(en=>en.toLowerCase().split(/[^\p{L}\p{N}'-]+/u))))
  const used=(row:string[])=>row.some(form=>tokens.has(form.toLowerCase()))
+ // An introductory archive must not carry higher-grade prompts or keys.
+ const forms=new Set(entries.filter(i=>i.level<=2).flatMap(i=>[i.en,...i.alt??[]]))
+ const spelling=scope==='all'?p02Rows:p02Rows.flatMap(([id,ko,en,prompt,...answers])=>
+  usable(glossary.get(id),ko)?[[id,ko,en,prompt,...answers.filter(a=>forms.has(a))]]:[])
  const legacy=items.flatMap(i=>{
   const old=legacySenses.get(i.id)
   return old?[[i.id,usable(i,old)?old:'\u0001']]:[]
  })
  const replacements={
+  'src/content/p02Rows.ts':'export default '+JSON.stringify(spelling),
   'src/content/topicRows.ts':'export default '+JSON.stringify(topics.join('\n')),
   'src/content/forms.txt?raw':'export default '+JSON.stringify(verbs('src/content/forms.txt')),
   'content/verb-en.txt?raw':'export default '+JSON.stringify(verbs('content/verb-en.txt')),
@@ -112,7 +118,7 @@ export function collect(scope:Scope){
   if(included.length!==row.issued||regular.length!==row.total||levels.join(',')!==[row.word,row.phrase,row.sentence].join(','))
    throw Error('배포 집계 불일치 '+row.name)
  }
- const {relations,replacements}=supplemental(items,entries)
+ const {relations,replacements}=supplemental(items,entries,scope)
  const material:StudyMaterial={maxGrade,items,wordAudio:contextualClips(items),stamps:entries.map(contentStamp),prior:[],actions:[],phraseForms:[],
   readings:[],notes:[],relations,grammar:[],topics:[],patterns:[],scenes:{},oldScenes:[]}
  const grammarKeys=new Set<string>()

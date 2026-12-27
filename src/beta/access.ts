@@ -5,6 +5,7 @@ import {permissionShape,sameRelease,type Channel,type Permission,type Release} f
 import {betaAuthKey as authKey,type AccessRuntime,type DeviceStatus} from './runtime'
 import type {StudyMaterial} from './material'
 import {maxTrackBytes} from '../media/pack'
+import {dictionaryTerm,type DictionaryReply} from './dictionary'
 
 type View='login'|'checking'|'locked'|'admin'|'open'
 type Gate={view:View,message:string,reauth?:boolean}
@@ -26,6 +27,8 @@ let active:LocalVersion|undefined
 // During an update the on-screen lesson can have a different catalog
 // from the server. Never send an old position against the new catalog.
 let onlineRelease:Release|null=null
+let dictionaryEnabled=false
+let exhaustedMonth=''
 let opening:Promise<void>|undefined
 let wakeAgain=false
 let exiting=false
@@ -147,6 +150,7 @@ async function authorize(who:Identity,again=true):Promise<{record:Permission,tok
  const record:unknown=await res.json()
  if(!permissionShape(record,channel)||record.user!==who.user||record.session!==who.session)throw new Refused()
  current(who)
+ dictionaryEnabled='dictionary' in record&&record.dictionary===true
  return {record,token,start}
 }
 
@@ -188,6 +192,42 @@ async function audio(who:Identity,release:Release,index:number,signal:AbortSigna
  const clip=await response.blob()
  current(who)
  if(usable()&&clip.size>0&&clip.size<=maxTrackBytes)return clip
+}
+
+async function lookup(who:Identity,release:Release,text:string,signal:AbortSignal):Promise<DictionaryReply>{
+ const usable=()=>!signal.aborted&&canTransfer()&&!!active&&sameRelease(release,active.release)&&
+  !!onlineRelease&&sameRelease(release,onlineRelease)
+ if(!dictionaryTerm(text))return {kind:'restricted'}
+ if(!usable())return {kind:'offline'}
+ if(!dictionaryEnabled)return {kind:'unavailable'}
+ const month=new Date().toISOString().slice(0,7)
+ if(exhaustedMonth===month)return {kind:'quota'}
+ const {data}=await client.auth.getSession()
+ const token=data.session?.access_token
+ current(who)
+ if(!token||!usable())return {kind:'error'}
+ const response=await fetch('/api/dictionary',{
+  method:'POST',cache:'no-store',redirect:'error',signal,
+  headers:{Authorization:'Bearer '+token,'X-Dayling-Release':release.id,'Content-Type':'application/json'},
+  body:JSON.stringify({text})
+ })
+ current(who)
+ if(!usable())return {kind:'error'}
+ if(response.status===401||response.status===403){
+  void check()
+  return {kind:'error'}
+ }
+ const reply=await response.json() as DictionaryReply
+ if(!usable())return {kind:'error'}
+ if(response.status===429){
+  if(reply?.kind!=='quota')return {kind:'limited'}
+  exhaustedMonth=month
+  return {kind:'quota'}
+ }
+ if(!response.ok)return {kind:reply?.kind==='unavailable'?'unavailable':'error'}
+ if(reply?.kind==='missing')return reply
+ if(reply?.kind==='found'&&Array.isArray(reply.meanings)&&reply.meanings.length&&reply.meanings.every(m=>typeof m==='string'))return reply
+ return {kind:'error'}
 }
 
 async function cacheInfo(){
@@ -259,12 +299,14 @@ async function start(who:Identity,entry:LocalVersion,connected:boolean,admin:boo
  current(who)
  const wasOnline=status?.connected
  if(data)show('checking','학습 화면을 열고 있어요.')
- status={connected,ready:prepared,admin,channel,version:entry.release,bytes:entry.bytes,until:result.until,issue,update:updateReady}
+ status={connected,ready:prepared,admin,channel,version:entry.release,bytes:entry.bytes,until:result.until,issue,update:updateReady,
+  dictionary:connected&&dictionaryEnabled&&!!onlineRelease&&sameRelease(entry.release,onlineRelease)}
  if(data){
   const email=localIdentity()?.email
   if(!email)throw new Refused()
   const runtime:AccessRuntime={account:{id:who.user,email},client,subscribe,check,logout,
    audio:(index,signal)=>audio(who,entry.release,index,signal),
+   lookup:(text,signal)=>lookup(who,entry.release,text,signal),
    canListen:()=>gate.view==='open'&&!exiting&&!signedOut&&matches(who)&&!!active&&sameRelease(entry.release,active.release)&&!expired(),
    status:()=>status!,administrator:()=>{if(status?.admin){location.hash='manage';location.reload()}}}
   globalThis.daylingAccess=runtime

@@ -29,7 +29,9 @@ const grade=intBetween(0,6)
 const task=z.enum(taskTypes)
 const configSchema=z.object({
  level,grade:z.nullable(grade),allGrades:z.optional(z.boolean()),access:z.optional(z.enum(['verified','preview'])),types:z.array(task).check(z.minLength(1)),manualTypes:z.optional(z.boolean()),topic:text,query:text,queryExact:z.optional(z.boolean()),
- size:intBetween(0,200),review:intBetween(-1,100)
+ size:intBetween(0,200),review:intBetween(-1,100),
+ autoGrade:z.optional(z.boolean()),focus:z.optional(z.enum(['remaining','boost'])),
+ remainingTotal:z.optional(index)
 })
 export type Config=z.infer<typeof configSchema>
 const prefsSchema=z.object({
@@ -55,6 +57,7 @@ export const itemSchema=z.object({
 export type Item=z.infer<typeof itemSchema>
 const metaSchema=z.object({
  updated:time,saved:z.boolean(),favorite:z.boolean(),known:z.boolean(),folder:text,tags:textList,memo:text,
+ manualBySense:z.optional(z.array(z.object({sense:filled,state:intBetween(0,5)}))),
  manual:z.nullable(intBetween(0,5)),sense:z.optional(filled),custom:z.optional(itemSchema),deleted:z.optional(z.boolean())
 })
 export type Meta=z.infer<typeof metaSchema>

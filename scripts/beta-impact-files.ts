@@ -49,7 +49,34 @@ function inventory(s:Snapshot,audio:boolean){
   .filter(([name])=>audio?name.startsWith(prefix):!name.startsWith('restricted/'))
   .map(([k,v])=>[audio?k.slice(prefix.length):k,v]))
 }
+// The v1.1 dictionary added a route and a capability bit to the shell. The
+// request/verify handlers, recipient, template and email function did not
+// change. Limit that review to the exact inspected Git blobs. Do not carry
+// over sync, sign-in UI, handset results or the HTTPS checks on this path.
+export function reviewedMail(before:Snapshot,after:Snapshot){
+ if(before.preview||after.preview||after.environment!==before.environment||
+    before.release.commit!=='c4fd4800769a431cae73474bdb627428d42400c2'||after.release.app!=='v1.1.0'||
+    after.previous?.localid!==before.localid||after.previous?.plan?.change!=='routine')return false
+ const remaining=new Map([
+  ['package.json','44c15d6b24de1bbb10bb3febdad6e2a733468698'],
+  ['scripts/beta-worker.ts','6eae9a9dba42db77cba805f9648e18c370b44748'],
+  ['src/beta/access.ts','4bdda52e7002493c7b759be6e887604617868c2c'],
+  ['src/beta/dictionary.ts','6556a69bfd831602af8d92c214f2108bc8cbc3fc'],
+  ['src/beta/runtime.ts','acb028a7c2b03d346a0d15eb73c984708b6a76fd']
+ ])
+ const parts=execFileSync('git',['diff','--raw','--no-abbrev','--no-renames','-z',before.release.commit,after.release.commit,
+  '--','package.json','pnpm-lock.yaml','index.html','scripts/beta-worker.ts','scripts/entry-worker.js','src/beta',
+  'src/storage/cloud.ts','supabase/functions'],{encoding:'utf8',windowsHide:true}).split('\0')
+ for(let i=0;i<parts.length-1;i+=2){
+  const path=parts[i+1]
+  if(!remaining.has(path)||remaining.get(path)!==parts[i].split(' ')[3])return false
+  remaining.delete(path)
+ }
+ return !remaining.size
+}
+
 export function difference(before:Snapshot,after:Snapshot){
+ if(reviewedMail(before,after))return ['audio','hints','offline','speech','study','sync'] as Area[]
  const groups=new Set<Area>()
  if(before.preview||after.preview||before.environment!==after.environment||
     !same(before.workerHashes,after.workerHashes)||!same(inventory(before,false),inventory(after,false)))

@@ -1,4 +1,5 @@
-import type {Config,Item} from './model'
+import type {Config,Item,Profile} from './model'
+import {manuallyCompleted} from './manualMastery'
 import {inSense} from './senses'
 import {canStudy,materialState} from './validation'
 
@@ -56,8 +57,8 @@ export function verifiedBank(bank:Item[],grade:number):Item[]{
  return items
 }
 
-export function dailyExpression(bank:Item[],grade:number,now:Date){
- const items=verifiedBank(bank,grade)
+export function dailyExpression(bank:Item[],grade:number,now:Date,meta?:Profile['meta']){
+ const items=verifiedBank(bank,grade).filter(item=>!meta||!manuallyCompleted(meta,item))
  const simple=items.filter(i=>i.level===3&&i.tip)
  const extras=simple.length?simple:items.filter(i=>i.level>1&&i.tip)
  const pool=extras.length?extras:items

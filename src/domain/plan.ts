@@ -2,16 +2,20 @@ import {canStudy,type Access} from './validation'
 import {verifiedBank} from './recommendation'
 import {editionOf} from './editions'
 import { type Item,type Question,type Config,type Task,type Meta,uid,skillOf } from './model'
-import { type Progress, type Track } from './progress'
+import { type Track } from './progress'
 import {diverseFresh} from './selection'
 import {gradeLimit} from '../beta/edition'
 import {pickOptions,chooseForTest,dictationCue} from './catalog'
-import {forTopic,inSense,matchingSenses,nextSense,senseSnapshot,type SenseScope} from './senses'
+import {forTopic,inSense,matchingSenses,nextSense,senseSnapshot} from './senses'
+import {coursePlan,type Planning} from './promotionPlan'
 import {recordedSense} from './legacySenses'
+import {manuallyCompleted} from './manualMastery'
 import {chooseBlank} from './blank'
 import { asWords } from './normalize'
 import {searchText} from './search'
 import {hasPicture} from '../content/pictureNames'
+import {rotation,suggested,useable} from './taskSupport'
+export {suggested,useable} from './taskSupport'
 
 export function shuffle<T>(input:T[]){
  const out=input.slice()
@@ -21,23 +25,16 @@ export function shuffle<T>(input:T[]){
  }
  return out
 }
-export const useable=(item:Item,type:Task)=>{
- if(!canStudy(item))return false
- switch(type){
-   case 'order':return asWords(item.en).length>=2
-   case 'write':return item.level>=3
-   case 'describe':return hasPicture(item.picture)
-   case 'spelling':return item.level<=2
-   case 'blank':return item.level>=2&&asWords(item.en).length>=2
-   default:return true
- }
-}
-export function filterItems(items:Item[],config:Config){
+export function filterItems(items:Item[],config:Config,meta?:Record<string,Meta>){
  const search=searchText(config.query)
  const pool:Item[]=[]
  for(const item of items){
   if(item.level!==config.level)continue
-  const projected=forTopic(item,config,search)
+  let projected=forTopic(item,config,search)
+  if(projected&&meta&&manuallyCompleted(meta,projected)){
+   const other=matchingSenses(item,config,search).find(s=>!manuallyCompleted(meta,inSense(item,s.ko)))
+   projected=other&&inSense(item,other.ko)
+  }
   if(projected&&config.types.some(type=>useable(projected,type)))pool.push(projected)
  }
  return pool
@@ -58,36 +55,21 @@ export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:nu
  const cue=type==='dictate'?dictationCue(item,bank):undefined
  return {...prompt(item,type,retry),...(cue?{cue}:{}),choices,words,...blank}
 }
-export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,adjusted:boolean,replaced:number,scheduled:number}
-type Options={pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Record<string,Meta>,grade?:number|null,now?:number,recommended?:boolean,scope?:SenseScope,prior?:Question[]}
+export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,previous?:number,available?:number,adjusted:boolean,replaced:number,scheduled:number}
 
-// Each occurrence gets a turn, including the second choice slot in a beginner
-// recommendation. Reviews use their scheduled task and consume its turn.
-function rotation(types:Task[],prior:Question[],scheduled:Task[]){
- const turns=types.map((type,index)=>({type,next:index}))
- const take=(allowed:(type:Task)=>boolean)=>{
-   let first:typeof turns[number]|undefined
-   for(const entry of turns){
-     if((!first||entry.next<first.next)&&allowed(entry.type))first=entry
-   }
-   if(first)first.next+=turns.length
-   return first?.type
- }
- for(const q of prior)if(!q.retry)take(t=>t===(q.backup??q.type))
- for(const type of scheduled)take(t=>t===type)
- return take
-}
-
-export function plan({pool,types,size,ratio,progress,meta,grade,recommended=false,now=Date.now(),scope,prior=[]}:Options):StudyPlan{
+export function plan(options:Planning):StudyPlan{
+ const course=coursePlan(options)
+ if(course)return course
+ const {pool,types,size,ratio,progress,meta,grade,recommended=false,now=Date.now(),scope,prior=[]}=options
  const source=new Map<string,Item>()
  const allowed=new Map<string,Set<string>>()
  const query=searchText(scope?.query??'')
  for(const i of pool){
    if(!scope||!i.senses?.length){
-    if(canStudy(i,scope?.access)&&(scope?.grade==null||i.grade===scope.grade))source.set(i.id,i)
+    if(canStudy(i,scope?.access)&&(scope?.grade==null||i.grade===scope.grade)&&!manuallyCompleted(meta,i))source.set(i.id,i)
     continue
    }
-   const choices=matchingSenses(i,scope,query)
+   const choices=matchingSenses(i,scope,query).filter(s=>!meta[i.id]||!manuallyCompleted(meta,inSense(i,s.ko)))
    if(!choices.length)continue
    allowed.set(i.id,new Set(choices.map(s=>s.ko)))
    source.set(i.id,nextSense(i,choices,grade,meta[i.id],progress.history.get(i.id)))
@@ -101,6 +83,7 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
    const i=source.get(entry.item)
    if(!i||seen.has(i.id))continue
    const previous=recordedSense(i.id,entry.attempts.at(-1)?.sense)??i.senses?.[0]?.ko
+   if(previous&&manuallyCompleted(meta,inSense(i,previous)))continue
    if(previous&&allowed.has(i.id)&&!allowed.get(i.id)!.has(previous))continue
    const possible=recommended&&useable(i,entry.last)?[entry.last]:selection(i).filter(t=>skillOf[t]===entry.skill)
    if(!possible.length)continue
@@ -166,7 +149,6 @@ export function plan({pool,types,size,ratio,progress,meta,grade,recommended=fals
  const replaced=nr>expected?nr-expected:Math.min(0,target-expected-nf)
  return {rows,fresh:nf,reviews:nr,scheduled:Math.min(nr,due.length),replaced,adjusted:nr!==expected||rows.length!==target}
 }
-export const suggested=(level:number):Task[]=>level===1?['choice','spelling','choice','meaning']:level===2?['choice','order','blank','spelling']:['choice','blank','order','write']
 export function testQuestion(bank:Item[],grade:number,used:string[]):Question{
  const selected=chooseForTest(bank,Math.min(gradeLimit,grade),new Set(used),gradeLimit)
  if(!selected)throw new Error('진단에 쓸 단어가 부족해요.')
@@ -186,12 +168,19 @@ export function testQuestion(bank:Item[],grade:number,used:string[]):Question{
  if(choices.length!==4)throw Error('진단에 쓸 보기가 부족해요. 학습 자료를 다시 받아 주세요.')
  return {...prompt(selected,'choice',0),choices,words:[],gap:0}
 }
-export const recommendedTypes=(level:number)=>[...new Set(suggested(level))]
+export const recommendedTypes=(level:number):Task[]=>level===1?['choice','spelling','meaning']:level===2?['choice','order','blank','spelling']:['choice','blank','order','write']
+
+export function courseTypes(c:Config){
+ const original=recommendedTypes(c.level)
+ const manual=c.manualTypes??(original.length!==c.types.length||!original.every((t,i)=>c.types[i]===t))
+ return !manual&&!c.size&&c.review===-1&&!c.topic&&!c.query.trim()?suggested(c.level):c.types
+}
 
 // A custom choice remains explicit when switching to an incompatible level.
 // Older profiles only stored the list, so keep any non-default selection.
 export function typesForLevel(config:Config,level:number){
  const defaults=recommendedTypes(config.level)
  const manual=config.manualTypes??(defaults.length!==config.types.length||!defaults.every((t,n)=>t===config.types[n]))
- return {level,types:manual?config.types:recommendedTypes(level),manualTypes:manual}
+ const balanced=config.types.includes('speak')&&config.types.includes('listen')
+ return {level,types:manual?config.types:balanced?suggested(level):recommendedTypes(level),manualTypes:manual}
 }

@@ -63,7 +63,7 @@ export function newerVersion(before:string,next:string){
 const reason=z.enum(['security','lost-progress','blocked-study','incorrect-answer'])
 export const releasePlan=z.discriminatedUnion('kind',[
  z.object({kind:z.literal('first'),scope:z.literal('all')}).strict(),
- z.object({kind:z.literal('update'),scope:z.literal('all')}).strict(),
+ z.object({kind:z.literal('update'),scope:z.literal('all'),change:z.optional(z.enum(['routine','structural']))}).strict(),
  z.object({kind:z.literal('hotfix'),scope:z.literal('all'),reason,detail:z.string().trim().min(1),
   baseCommit:z.string().regex(/^[0-9a-f]{40}$/),changeReport:z.string().trim().min(1)}).strict()
 ])

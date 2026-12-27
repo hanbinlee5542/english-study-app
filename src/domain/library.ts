@@ -1,5 +1,7 @@
 import type {Item,Meta,Sense} from './model'
 import {inSense} from './senses'
+import {manualFor} from './manualMastery'
+import {automaticMastery,type Progress} from './progress'
 import {searchText as lower,compactGloss as compact} from './search'
 
 type Entry=Item|Sense
@@ -105,17 +107,18 @@ export function matchingLabel(item:Item,query:string,forms:Item[]){
 
 export type FolderCount={total:number,unseen:number,complete:number}
 export const folderName=(meta:Meta)=>meta.folder.trim()||'기본'
-export const masteryState=(id:string,meta:Record<string,Meta>,states:Map<string,number>)=>meta[id]?.manual??states.get(id)??0
-export function folderCounts(items:Pick<Item,'id'>[],meta:Record<string,Meta>,states:Map<string,number>){
+export const masteryState=(item:Item,meta:Record<string,Meta>,progress:Progress)=>manualFor(meta[item.id],item)??automaticMastery(item,progress)
+export function folderCounts(items:(Item|Pick<Item,'id'>)[],meta:Record<string,Meta>,states:Map<string,number>,history?:Progress['history']){
  const empty=():FolderCount=>({total:0,unseen:0,complete:0})
  const folders=new Map<string,FolderCount>()
  const total=empty()
- for(const {id} of items){
+ for(const item of items){
+  const {id}=item
   const m=meta[id]
   if(!m?.saved||m.deleted)continue
   const name=folderName(m)
   const count=folders.get(name)??empty()
-  const state=masteryState(id,meta,states)
+  const state='ko' in item&&history?manualFor(m,item)??automaticMastery(item,{states,history}):m.manual??states.get(id)??0
   for(const row of [count,total]){
    row.total++
    if(!state)row.unseen++

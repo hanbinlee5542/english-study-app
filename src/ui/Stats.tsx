@@ -2,6 +2,7 @@ import {useListField,useListScroll} from './listView'
 import { ArrowRight, BookOpen, CheckCircle2,ChevronLeft, ChevronRight, ChevronDown, Clock3, Flame, ListChecks, Target, GraduationCap } from 'lucide-react'
 import { useApp } from '../app'
 import { monthDates,monthSelection,periods,statsFor } from '../domain/report'
+import {manuallyCompleted} from '../domain/manualMastery'
 import { grades,dateKey,duration,dateFormat,shift,skills,taskLabel,type Attempt } from '../domain/model'
 import { summarize } from '../domain/progress'
 import {correction} from '../domain/review'
@@ -175,7 +176,7 @@ function Focus({weak,period}:{weak:Report['weak'],period:number}){
  const {setOverlay,profile,start,go}=useApp()
  const [limit,setLimit]=useListField('weak/'+period,5)
  const grammar=[...new Set(weak.slice(0,limit).map(w=>grammarFor(w.item)).filter((s):s is string=>!!s))]
- const practice=weak.filter(({item,selected})=>useable(item,selected.type)).slice(0,10)
+ const practice=weak.filter(({item,selected})=>!manuallyCompleted(profile.meta,item)&&useable(item,selected.type)).slice(0,10)
  const notice=previewNotice(practice)
  const review=()=>start(periods[period]+' 오답 복습',practice.map(({item,selected})=>reviewQuestion(profile,item,selected)))
  return <section className="paper pad stack period-focus">

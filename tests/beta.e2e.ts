@@ -13,7 +13,8 @@ import type {Release} from '../src/beta/release'
 const pointer=process.env.DAYLING_CANDIDATE?'.local/candidate.json':'.local/rehearsal.json'
 const {release,path}=JSON.parse(readFileSync(pointer,'utf8')) as {release:Release,path:string}
 if(release.scope!=='all'||!/^v[1-9]\d*\.\d+\.\d+$/.test(release.app))throw Error('Expected one formal release for all seven grades')
-const {priorTrial}=JSON.parse(readFileSync(path+'/manifest.json','utf8')) as {priorTrial?:{release:Release}}
+const {priorTrial,previous}=JSON.parse(readFileSync(path+'/manifest.json','utf8')) as {priorTrial?:{release:Release},previous?:{release:Release}}
+const earlier=priorTrial??previous
 const audioPack=(index:number,id=release.id)=>path+'/assets/restricted/'+id+'/'+Math.floor(index/tracksPerFile)+'.bin'
 const switchPath=()=>'.local/switch-fixture/'+path.split('/').at(-1)
 const button=(p:Page,name:string)=>p.getByRole('button',{name,exact:true})
@@ -22,7 +23,7 @@ const b64=(value:object)=>Buffer.from(JSON.stringify(value)).toString('base64url
 function token(user:string,sid:string){
  return [b64({alg:'test',typ:'JWT'}),b64({session_id:sid,sub:user,exp:Math.floor(Date.now()/1000)+3600}),b64({local:true})].join('.')
 }
-type State={allowed:boolean,admin:boolean,opened:boolean,paused?:boolean,limit:boolean,offline:boolean,packs:number,syncs:number,requests:number,revision:number,documents:Record<string,unknown>,corrupt:boolean,upgrade?:Release,clips?:number,track?:number,staleClips?:number}
+type State={allowed:boolean,admin:boolean,opened:boolean,paused?:boolean,limit:boolean,offline:boolean,packs:number,syncs:number,requests:number,revision:number,documents:Record<string,unknown>,corrupt:boolean,upgrade?:Release,clips?:number,track?:number,staleClips?:number,dictionary?:unknown[]}
 const state=():State=>({allowed:true,admin:false,opened:true,limit:false,offline:false,packs:0,syncs:0,requests:0,revision:0,documents:{},corrupt:false})
 const contextError=(page:Page)=>page.on('pageerror',error=>console.error('Page error',error.message.slice(0,180)))
 // WebKit may let its service worker handle a fetch before Playwright's
@@ -84,8 +85,13 @@ async function install(page:Page,s=state(),account=person){
    return ok({session})
   }
   if(!s.allowed||!route.request().headers().authorization)return ok({allowed:false},403)
-  if(url.pathname==='/api/access')return ok({allowed:true,release:s.opened?s.upgrade??release:null,admin:s.admin,channel:url.hostname==='localhost'?'check':'beta',user:account.id,session:sid,now:Date.now()})
+  if(url.pathname==='/api/access')return ok({allowed:true,release:s.opened?s.upgrade??release:null,admin:s.admin,channel:url.hostname==='localhost'?'check':'beta',user:account.id,session:sid,now:Date.now(),dictionary:!!s.dictionary})
   const selected=s.upgrade??release
+  if(url.pathname==='/api/dictionary'&&s.dictionary){
+   if(route.request().headers()['x-dayling-release']!==selected.id)return ok({},403)
+   s.dictionary.push(route.request().postDataJSON())
+   return ok({kind:'found',meanings:['원자']})
+  }
   const prefix='/api/audio/'+selected.id+'/'
   if(url.pathname.startsWith('/api/audio/')&&!url.pathname.startsWith(prefix)){
    s.staleClips=(s.staleClips??0)+1
@@ -106,7 +112,7 @@ async function install(page:Page,s=state(),account=person){
   if(s.opened&&url.pathname==='/api/pack/'+(s.upgrade??release).id){
    s.packs++
    if(s.corrupt)return route.fulfill({body:'partial'})
-   const packed=selected.id===release.id||selected.id===priorTrial?.release.id
+   const packed=selected.id===release.id||selected.id===earlier?.release.id
    return route.fulfill({path:packed?path+'/assets/restricted/'+selected.id+'.zip':switchPath()+'/test.zip',contentType:'application/octet-stream'})
   }
   return ok({},404)
@@ -481,6 +487,33 @@ test('T05 P02 the signed-in trial hides spelling clues until a hint is chosen',a
  await button(page,'확인').click()
  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
  await expect(page.locator('.solution strong').first()).toHaveText('jump')
+})
+
+test('T05 P02 and promotion survive packaging, an unlisted wrong answer uses only the disclosed dictionary',async({page})=>{
+ const requests:unknown[]=[]
+ const s=await install(page,{...state(),dictionary:requests})
+ await enter(page)
+ await page.getByRole('link',{name:'학습',exact:true}).click()
+ await expect(page.locator('.promotion-count')).toContainText('0 / 264개')
+ await page.getByLabel('주제 직접 입력').fill('teacher')
+ for(const name of ['객관식','영어 → 한국어'])await button(page,name).click()
+ const exact=page.getByRole('button',{name:/정확히 일치/})
+ if(await exact.isVisible())await exact.click()
+ await button(page,'1문제 시작하기').click()
+ await expect(page.locator('.prompt')).toHaveText('선생님(교사)')
+ await expect(page.locator('.exercise')).toContainText('Microsoft 사전으로 자동 전송')
+ await page.getByLabel('내 답').fill('atom')
+ expect(requests).toEqual([])
+ await button(page,'확인').click()
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ await expect(page.locator('.answer-meaning')).toContainText('원자')
+ await expect(page.locator('.answer-meaning')).toContainText('Microsoft Translator 자동 번역')
+ expect(requests).toEqual([{text:'atom'}])
+ await page.reload()
+ await expect(page.locator('.result-label')).toHaveClass(/incorrect/)
+ await expect(page.locator('.answer-meaning')).not.toContainText('Microsoft Translator')
+ expect(requests).toHaveLength(1)
+ expect(JSON.stringify(s.documents)).not.toContain('원자')
 })
 
 test('T05 verified grade range and selectors, private cache and no preview or admin controls',async({page},info)=>{
@@ -1018,15 +1051,15 @@ test('T10 keeps all seven grades together, survives a failed update and rolls ba
  expect(s.staleClips??0).toBe(0)
 })
 
-if(priorTrial)test('T10 a replacement trial retains a real earlier package, sign-in, score and draft',async({page})=>{
+if(earlier)test('T10 updating from the actual earlier package retains sign-in, score and draft',async({page})=>{
  test.setTimeout(90000)
  const s=await install(page)
- s.upgrade=priorTrial.release
+ s.upgrade=earlier.release
  await enter(page)
  await ready(page)
  const requests=s.requests
  expect(requests).toBe(2)
- expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(priorTrial.release)
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(earlier.release)
  await button(page,'학습 시작하기').click()
  await page.locator('.choices button').first().click()
  await button(page,'확인').click()
@@ -1046,7 +1079,7 @@ if(priorTrial)test('T10 a replacement trial retains a real earlier package, sign
  expect(await page.evaluate(()=>globalThis.daylingAccess!.status().issue)).toContain('이전 버전')
  s.corrupt=false
  await page.evaluate(()=>globalThis.daylingAccess!.check())
- expect(await page.evaluate(()=>globalThis.daylingAccess!.status())).toMatchObject({version:priorTrial.release,update:true})
+ expect(await page.evaluate(()=>globalThis.daylingAccess!.status())).toMatchObject({version:earlier.release,update:true})
  await page.reload()
  await expect(picked).toHaveValue(label,{timeout:25000})
  expect(page.url()).toBe(url)

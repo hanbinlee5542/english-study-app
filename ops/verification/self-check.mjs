@@ -13,7 +13,8 @@ import {migration} from './server.mjs'
 import {statement,focusedReport} from './update.mjs'
 import {gradeNames} from '../../scripts/beta-policy.ts'
 import {phones,realChecks,casesFor,Review,coverage} from '../../scripts/beta-impact.ts'
-import {suites} from '../../scripts/beta-eligibility.ts'
+import {suites,evaluate} from '../../scripts/beta-eligibility.ts'
+import {releaseReport} from '../../scripts/beta-first.ts'
 import {verificationId} from '../../scripts/beta-verification.ts'
 import {transitionStatement} from '../../scripts/beta-transition.ts'
 registerHooks({resolve(name,ctx,next){
@@ -175,6 +176,73 @@ try{
   assert.equal(await ready(damaged),false,String(mutate));summary.invalid++
  }
  await f.enter(owner);await f.enter(tester);await f.set('root')
+ // Both full and selected plans may cover a routine update without a phone.
+ // Leave actual observations empty. Never convert these into handset proof.
+ const routine=structuredClone(update)
+ routine.previous.plan.change='routine'
+ const current={scope:'all',commit:first.release.commit}
+ const facts=observations(routine)
+ facts.devices={}
+ facts.review=new Review(routine,past,['all'])
+ facts.automatic=entries(suites,k=>({candidate:routine.localid,at:'2025-01-01T00:00:00.000Z',hash:digest(k),tests:1,passed:true}))
+ const pair={...facts.real.operator,mode:'two-clients',isolated:true,firstToSecond:true,secondToFirst:true,serverMatched:true,pending:0}
+ delete pair.pcToPhone
+ delete pair.phoneToPc
+ facts.real['two-device-online']=pair
+ const decideRoutine=(c=routine,e=facts)=>evaluate(c,e,c.previous.plan,current)
+ const pass=decideRoutine()
+ assert.equal(pass.ready,true)
+ assert.deepEqual(pass.unobserved,[...phones])
+ assert.deepEqual(pass.hardware,[])
+ const full=releaseReport(routine,pass)
+ const fullReport={...full,kind:'update',securityFix:false}
+ assert.ok(!full.devices.length)
+ assert.equal(full.services.at(-1),'two-client-online')
+ assert.equal(await ready(fullReport),true)
+ const focused=focusedReport(routine,facts,focus)
+ assert.equal(focused.simulation.mode,'focused')
+ assert.equal(await ready(focused),true)
+ for(const mode of [focused,fullReport]){
+  for(const mutate of [
+   r=>delete r.simulation,r=>r.simulation.mode='invalid',r=>r.simulation.policy='other',r=>r.simulation.baseApp='v2.0.0',
+   r=>r.simulation.sync='standard',r=>r.kind='first',r=>r.kind='hotfix',r=>r.securityFix=true,
+   r=>r.services.pop(),r=>r.devices.push('iphone-installed'),r=>r.grades[1].complete=0,
+   r=>r.simulation.extra=true,r=>r.selection?r.selection.results.pop():r.automatic.pop()
+  ]){
+   const invalid=structuredClone(mode);mutate(invalid)
+   assert.equal(await ready(invalid),false,String(mutate));summary.invalid++
+  }
+ }
+ const structural=structuredClone(routine)
+ structural.previous.plan.change='structural'
+ const major={...routine,release:{...routine.release,app:'v2.0.0'}}
+ assert.equal(decideRoutine(structural).ready,false)
+ assert.equal(decideRoutine(major).ready,false)
+ assert.throws(()=>statement('trial',structural,facts,focus))
+ assert.throws(()=>transitionStatement('publish',major,facts))
+ for(const result of [undefined,{...pair,serverMatched:false},{...pair,pending:1},{...pair,mock:true},{...pair,isolated:false},
+  {...pair,pcToPhone:true,phoneToPc:true}]){
+  assert.equal(decideRoutine(routine,{...facts,real:{...facts.real,'two-device-online':result}}).ready,false)
+ }
+ assert.equal(decideRoutine(routine,{...facts,devices:{'iphone-installed':null}}).ready,false)
+ for(const k of suites)assert.equal(decideRoutine(routine,{...facts,automatic:{...facts.automatic,[k]:undefined}}).ready,false)
+ for(const k of realChecks)assert.equal(decideRoutine(routine,{...facts,real:{...facts.real,[k]:undefined}}).ready,false)
+ for(const focused of [true,false]){
+  await db.exec('begin')
+  const step=action=>focused?statement(action,routine,facts,focus):transitionStatement(action,routine,facts)
+  assert.equal((await query(step('trial')))[0].action,'trial')
+  assert.equal((await query(step('publish'))).length,0)
+  await f.set(tester)
+  assert.ok((await f.exchange(tester,{'attempts/routine':{n:1}})).accepted)
+  await f.set('root')
+  assert.equal((await query(step('publish')))[0].action,'publish')
+  assert.deepEqual((await state()).report.devices,[])
+  assert.equal((await state()).report.simulation.mode,focused?'focused':'full')
+  assert.equal((await query(transitionStatement('rollback',routine)))[0].action,'rollback')
+  assert.deepEqual((await state()).live,first.release)
+  await db.exec('rollback')
+ }
+ summary.routine=['full','focused']
  const trial=statement('trial',update,events,focus),publish=statement('publish',update,events,focus)
  assert.equal((await query(publish)).length,0)
  await assert.rejects(query(trial.replaceAll(update.release.app,'v2.0.0')),/Invalid focused trial/)

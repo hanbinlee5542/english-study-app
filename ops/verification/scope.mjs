@@ -188,5 +188,5 @@ export function inspect(c){
  if(!isDeepStrictEqual(old.release,prior.release)||old.release.scope!=='all')throw Error('직전 정식판 불일치')
  const entries=changes(old,c.source)
  const next=c.release.app.slice(1).split('.')[0],previous=old.release.app.slice(1).split('.')[0]
- return {entries,reason:prior.plan.reason,first:false,major:next!==previous,old,folder}
+ return {entries,reason:prior.plan.reason,first:false,major:next!==previous||prior.plan.change==='structural',old,folder}
 }

@@ -1,5 +1,5 @@
 import { createEmptyCard, fsrs, type Card } from 'ts-fsrs'
-import { type Attempt, type Profile, type Task, dateKey, shift, pct, skillOf } from './model'
+import { type Attempt, type Item, type Profile, type Task, dateKey, shift, pct, skillOf } from './model'
 import {recordedSense} from './legacySenses'
 
 const scheduler=fsrs({request_retention:0.9,enable_fuzz:false})
@@ -31,22 +31,26 @@ export function summarize(records:Attempt[]){
  return {primary:primary.length,eligible:eligible.length,correct,rate:pct(correct,eligible.length),
   hinted:primary.filter(a=>a.hint).length, manual:primary.length-eligible.length,retry:retry.length, fixed:fixed.size, unresolved:[...pending.values()]}
 }
-export function masteryOf(entries:Attempt[]){
+export function masteryOf(attempts:Attempt[]){
+ const entries=attempts.filter(a=>first(a)&&(a.result!=='self'||a.selfOK!==undefined))
  if(!entries.length)return 0
  if(entries.slice(-3).filter(a=>a.rating===1).length>=2)return 1
- // A short extra review should not undo a spaced milestone during an
- // unbroken run. Count a set once even when two devices resume it out of order.
- const run=new Set<string>()
+ // Mastery counts local learning dates, including a set resumed on another day.
+ // Familiarity and the long-term milestone still count independent sessions.
+ const run=new Set<string>(),correctDays=new Set<string>()
  let lastTime=0,reached=2
  for(const entry of entries){
    if(!independent(entry)){
     run.clear()
+    correctDays.clear()
     reached=2
-   }else if(!run.has(entry.session)){
+   }else{
+    correctDays.add(dateKey(entry.time))
+    if(correctDays.size>=3)reached=Math.max(reached,4)
+    if(run.has(entry.session))continue
     const days=(entry.time-lastTime)/86400000
     run.add(entry.session)
     if(run.size>=4&&days>=30)reached=5
-    else if(run.size>=3&&days>=7)reached=Math.max(4,reached)
     else if(run.size>=2)reached=Math.max(3,reached)
     lastTime=entry.time
    }
@@ -64,6 +68,13 @@ export function suggestEasy(track:Track|undefined,a:Attempt){
    previous.rating>=3&&independent(previous)
 }
 export type Progress=ReturnType<typeof buildProgress>
+export function automaticMastery(item:Item,progress:Pick<Progress,'states'|'history'>){
+ if(!item.senses?.length)return progress.states.get(item.id)??0
+ const log=progress.history.get(item.id)
+ if(!log)return 0
+ const original=item.senses[0].ko
+ return masteryOf(log.filter(a=>(recordedSense(a.item,a.sense)??original)===item.ko))
+}
 export function buildProgress(records:Profile['attempts']){
  const all=dedupedAttempts(records)
  const history=new Map<string,Attempt[]>(), days=new Set<string>()
@@ -99,7 +110,7 @@ export function buildProgress(records:Profile['attempts']){
  const ordered=[...tracks.values()].sort((a,b)=>a.card.due.getTime()-b.card.due.getTime())
  const wrong=ordered.filter(t=>t.errors.length&&!t.graduated)
  const due=(now=Date.now())=>ordered.filter(t=>t.card.due.getTime()<=now)
- const states=new Map(Array.from(history,([id,entries])=>[id,masteryOf(entries.filter(a=>a.result!=='self'||a.selfOK!==undefined))]))
+ const states=new Map(Array.from(history,([id,entries])=>[id,masteryOf(entries)]))
  return {all,history,tracks,byItem,days,states,ordered,wrong,due}
 }
 export function streak(days:Set<string>,now=Date.now()){

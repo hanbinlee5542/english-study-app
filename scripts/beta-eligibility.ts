@@ -1,7 +1,7 @@
 import {z} from 'zod'
 import {checkCounts,checkPlan,initialVersion,releasePlan,stableVersion} from './beta-policy.ts'
 import {releaseShape} from '../src/beta/release.ts'
-import {coverage,proof,Review,type Edition} from './beta-impact.ts'
+import {deviceDecision,proof,Review,type Edition} from './beta-impact.ts'
 export {phones,realChecks} from './beta-impact.ts'
 
 export const suites=['validation','unit','build','gateway','beta','pc','mobile','cloud'] as const
@@ -31,9 +31,12 @@ export function evaluate(candidate:Candidate,evidence:unknown,plan:unknown,live:
  }
  const automatic:string[]=[]
  for(const name of suites)if(!valid(automated.safeParse(input.automatic[name]).data))automatic.push(name)
- const {external,hardware,impact}=coverage(candidate,input)
+ const routine=requested.success&&requested.data.kind==='update'&&requested.data.change==='routine'
+ const {external,hardware,impact,unobserved,simulation}=deviceDecision(candidate,input,
+  !automatic.length&&routine&&!reasons.length?'full':undefined)
  if(automatic.length)reasons.push('회귀 시험 대기 '+automatic.join(', '))
  if(external.length)reasons.push('실제 서비스 확인 대기 '+external.join(', '))
  if(hardware.length)reasons.push('실기기 확인 대기 '+hardware.join(', '))
- return {ready:reasons.length===0,reasons,rows,automatic,external,hardware,...(impact?{impact}:{})}
+ return {ready:reasons.length===0,reasons,rows,automatic,external,hardware,
+  ...(impact?{impact}:{}),...(simulation?{simulation,unobserved}:{})}
 }

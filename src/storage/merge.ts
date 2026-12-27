@@ -133,6 +133,19 @@ function combineMeta(id:string,m:Meta,r:Meta|undefined,ancestor:Meta|undefined,c
  const changed=(field:keyof Meta)=>!same(m[field],r[field])&&!same(m[field],base[field])&&!same(r[field],base[field])
  const deletion=!!m.deleted!==!!r.deleted||m.saved!==r.saved&&base.saved
  const merged=mergeFields(m,r,base)
+ // Completing two meanings of the same word on different devices must not
+ // discard one of them. A missing entry is also a deliberate return to auto.
+ if(changed('manualBySense')&&!deletion){
+  const states=(meta:Meta)=>new Map(meta.manualBySense?.map(({sense,state})=>[sense,state]))
+  const before=states(base),local=states(m),remote=states(r)
+  const preferred=latest(m,r)===m?local:remote
+  const senses=new Set([...local.keys(),...remote.keys()])
+  merged.manualBySense=[...senses].sort().flatMap(sense=>{
+   const value=before.get(sense),a=local.get(sense),b=remote.get(sense)
+   const state=a===value?b:b===value?a:preferred.get(sense)
+   return state===undefined?[]:[{sense,state}]
+  })
+ }
  if(!changed('memo')&&!changed('custom')&&!deletion)return merged
  const version=deletion?m:{...merged,memo:changed('memo')?m.memo:merged.memo,custom:changed('custom')?m.custom:merged.custom,updated:m.updated}
  const visible=deletion?r:{...merged,memo:changed('memo')?r.memo:merged.memo,custom:changed('custom')?r.custom:merged.custom,updated:r.updated}

@@ -36,7 +36,7 @@ it('T03 compares the requested period, preserving first results and separate cou
   hinted:attempt('hinted',3,{...correct,hint:true,rating:2}),
   assessment:attempt('assessment',3,{assessment:true})}
  p.seconds={'2024-12-24-browser':60,'2024-12-30-phone':5,'2025-01-01-phone':30,'2025-01-01-browser':15,'2025-01-04-phone':20}
- p.meta.bank={...emptyMeta(),manual:4}
+ p.meta.bank={...emptyMeta(),sense:'강둑',manual:4}
  const progress=buildProgress(p.attempts)
  const week=statsFor(p,progress,items,now,1)
  expect(week).toMatchObject({seconds:50,prevSeconds:60,mastered:1,mastery:100,summary:{primary:4,correct:1,eligible:3,rate:33,manual:1,hinted:1,retry:1,fixed:1}})

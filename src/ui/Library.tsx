@@ -4,7 +4,8 @@ import { ArrowLeft,BookMarked, BookOpen,Headphones,Download, Filter, Layers3, Pl
 import { useApp } from '../app'
 import {useListField,useListScroll} from './listView'
 import { emptyMeta, grades,levels,topics,mastery,skills,taskLabel, type Meta,type Item,type Task } from '../domain/model'
-import { nextLabel,summarize } from '../domain/progress'
+import { automaticMastery,nextLabel,summarize } from '../domain/progress'
+import {manualChange,manualFor} from '../domain/manualMastery'
 import {shuffle} from '../domain/plan'
 import {folderCounts,folderName,masteryState,libraryMatches,matchedExcerpt,matchingLabel} from '../domain/library'
 import {formCandidates} from '../content/forms'
@@ -59,7 +60,7 @@ export function Words(){
  }).sort((a,b)=>p.meta[b.id].updated-p.meta[a.id].updated),[p.meta,items])
  const all=tab===1
  const source=useMemo(()=>all?bank.map(i=>i.senses?savedItem(i,p.meta[i.id]):i):saved,[all,bank,saved,p.meta])
- const counts=useMemo(()=>folderCounts(saved,p.meta,progress.states),[saved,p.meta,progress.states])
+ const counts=useMemo(()=>folderCounts(saved,p.meta,progress.states,progress.history),[saved,p.meta,progress])
  const folders=useMemo(()=>Array.from(counts.folders.keys()),[counts])
  const tags=useMemo(()=>[...new Set(saved.flatMap(i=>p.meta[i.id].tags))],[p.meta,saved])
  const folder=folders.includes(folderFilter)?folderFilter:''
@@ -67,12 +68,12 @@ export function Words(){
  const activeFilters=[topic,grade===null?'':grades[grade],level?'Lv. '+level:'',all?folder:'',tag?'#'+tag:'',hide?'암기 완료 숨김':''].filter(Boolean)
  const advanced=activeFilters.length>0
  const constrained=!!(advanced||folder||kind||favorite)
- const state=(id:string)=>masteryState(id,p.meta,progress.states)
+ const state=(item:Item)=>masteryState(item,p.meta,progress)
  const filtered=useMemo(()=>isGrammar?[]:source.filter(i=>{
   const m=p.meta[i.id]
-  return (!folder||m?.saved&&folderName(m)===folder)&&(!tag||m?.tags.includes(tag))&&(!hide||state(i.id)<4)&&
+  return (!folder||m?.saved&&folderName(m)===folder)&&(!tag||m?.tags.includes(tag))&&
    (!kind||(kind===3?i.level>=3:i.level===kind))&&(!level||i.level===level)&&(!favorite||m?.favorite)
- }),[source,p.meta,progress.states,folder,tag,hide,kind,level,favorite,isGrammar])
+ }),[source,p.meta,folder,tag,kind,level,favorite,isGrammar])
  const forms=useMemo(()=>{
   const words=searchText(query).split(' ')
   if(!words[0])return []
@@ -81,10 +82,15 @@ export function Words(){
   const match=expressionAt(words,0)
   return match?.parts.length===words.length?[inSense(match.entry,match.gloss)]:[]
  },[query])
- const matches=useMemo(()=>libraryMatches(filtered,p.meta,query,{allSenses:all,forms,grade,topic}),[filtered,p.meta,query,all,forms,grade,topic])
+ const matches=useMemo(()=>{
+  const result=libraryMatches(filtered,p.meta,query,{allSenses:all,forms,grade,topic})
+  if(!hide)return result
+  const visible=(i:Item)=>state(i)<4
+  return {direct:result.direct.filter(visible),examples:result.examples.filter(visible)}
+ },[filtered,p.meta,query,all,forms,grade,topic,hide,progress])
  const list=useMemo(()=>!matches.direct.length?matches.examples:
   examples?[...matches.direct,...matches.examples]:matches.direct,[matches,examples])
- const complete=useMemo(()=>list.filter(i=>state(i.id)>=4).length,[list,p.meta,progress.states])
+ const complete=useMemo(()=>list.filter(i=>state(i)>=4).length,[list,p.meta,progress])
  function practice(){
   const selected=shuffle(list.filter(i=>canStudy(i))).slice(0,10)
   start('단어장 학습',selected.map((item,index)=>({item,type:index%2===0?'choice':item.level<3?'spelling':'order'})))
@@ -158,7 +164,7 @@ export function Words(){
         <strong lang="en">{m?.favorite&&<Star size={15} color="#ecaa34" fill="#ffbc46"/>}{item.en}</strong>
         <span>{item.ko||'뜻을 추가해 주세요'}{match&&<span className="match-label"> · {match}</span>}</span>
         {excerpt&&<small className="match-excerpt">{excerpt}</small>}
-        <small>{m?.saved?folderName(m):item.topic} · {mastery[state(item.id)]}{status==='pending'?' · 검토 중':status==='excluded'&&!m?.custom?' · 출제 보류':''} {m?.tags.map(t=>' #'+t)}</small>
+        <small>{m?.saved?folderName(m):item.topic} · {mastery[state(item)]}{status==='pending'?' · 검토 중':status==='excluded'&&!m?.custom?' · 출제 보류':''} {m?.tags.map(t=>' #'+t)}</small>
        </button>
        <div className="row entry-tools"><Listen phrase={item.en} ipa={item.ipa}/><Save item={item}/></div>
       </div>
@@ -248,9 +254,10 @@ function WordSheet({item,usage,position,close,inspect,editing,setEditing}:Detail
  const tracks=progress.byItem.get(item.id)??[]
  const log=progress.history.get(item.id)??[]
  const summary=summarize(log)
- const automatic=progress.states.get(item.id)??0
+ const automatic=automaticMastery(item,progress)
+ const manual=manualFor(m,item)
  const folders=[...new Set(Object.values(p.meta).filter(v=>v.saved).map(v=>v.folder))]
- const earliest=tracks.map(t=>t.card.due).sort((a,b)=>+a-+b)[0]
+ const earliest=manual===4?undefined:tracks.map(t=>t.card.due).sort((a,b)=>+a-+b)[0]
  function startEditing(){
    setMemo(m.memo)
    setFolder(m.folder)
@@ -300,9 +307,10 @@ function WordSheet({item,usage,position,close,inspect,editing,setEditing}:Detail
       const rate=summarize(t.attempts).rate
       return <div className="spread wrap" key={t.skill}><span>{skills[t.skill]} · {rate===null?'직접 확인':rate+'%'}</span><button className="minor" disabled={!canStudy(item)} onClick={()=>focus(t.last)}>{taskLabel(t.last)} 연습</button></div>
      })}
-     <label>암기 상태<select value={m.manual??-1} onChange={e=>changeMeta(item.id,{manual:+e.target.value===-1?null:+e.target.value})}>
+     <label>암기 상태<select value={manual??-1} onChange={e=>changeMeta(item.id,manualChange(m,item,+e.target.value===-1?null:+e.target.value))}>
       <option value="-1">자동 · {mastery[automatic]}</option>{mastery.map((v,i)=><option value={i} key={v}>{v}</option>)}
      </select></label>
+     {manual===4&&<small>이 뜻은 자동 출제에서 제외돼요. ‘자동’을 선택하면 학습 기록에 따라 다시 출제돼요.</small>}
      <Toggle label="이미 아는 표현" note="복습 기한은 유지하고 추천 빈도만 줄여요." checked={m.known} onChange={known=>changeMeta(item.id,{known})}/>
      {route.page!=='study'&&<button className="primary" disabled={!canStudy(item)} onClick={()=>focus(item.level<3?'spelling':'write')}>집중 학습</button>}
      {route.page==='words'&&m.custom&&<RemovePersonal target={m} close={close}/>}

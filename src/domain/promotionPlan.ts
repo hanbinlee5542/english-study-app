@@ -1,0 +1,196 @@
+import {type Attempt,type Config,type Item,type Profile,type Question,skillOf,type Task} from './model'
+import {type Area,meetsTarget,promotionFor} from './promotion'
+import {independent,type Progress} from './progress'
+import {unitKey} from './validation'
+import {inSense,matchingSenses,type SenseScope} from './senses'
+import {manuallyCompleted} from './manualMastery'
+import {searchText} from './search'
+import {rotation,useable} from './taskSupport'
+import {diverseFresh} from './selection'
+import {sample} from './catalog'
+import type {StudyPlan} from './plan'
+
+export type CourseScope=SenseScope&Partial<Pick<Config,'level'|'focus'|'autoGrade'|'manualTypes'>>
+export type Planning={
+ pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Profile['meta'],
+ grade?:number|null,now?:number,recommended?:boolean,scope?:CourseScope,prior?:Question[],
+ bank?:Item[],reserved?:Question[]
+}
+type Row=StudyPlan['rows'][number]
+type Priority=Row&{priority:number,time:number,scheduled?:boolean}
+
+// When a course is short of evaluations, practise new item/skill pairs.
+// For a low score, first repair a miss rather than collecting more attempts
+// on the same already correct item.
+function deficit(area:Area){
+ return Math.max(0,area.minimum-area.latest.size,Math.ceil(area.latest.size*.95)-area.correct)
+}
+
+export function coursePlan(options:Planning):StudyPlan|undefined{
+ const {bank,pool,scope,types,progress,meta,prior=[],reserved=[],now=Date.now()}=options
+ const grade=scope?.grade
+ const level=scope?.level??pool[0]?.level
+ if(!level||grade==null||!scope||scope.access!=='verified'||
+   options.ratio!==-1&&!scope.focus||!bank&&!options.recommended)return
+ const stage=promotionFor(bank??pool,progress,level)
+ const record=stage.records[grade]
+ if(!record)return
+ const onlyNew=scope.focus==='remaining'
+ const boost=scope.focus==='boost'
+ const target=options.size||10
+ const query=searchText(scope.query)
+ const narrowed=!!(query||scope.topic)
+ const held=new Set((onlyNew?prior:reserved).map(stage.keyFor))
+ const recent=new Set(prior.slice(-12).map(stage.keyFor))
+ const keys=new Set<string>()
+ const source=new Map<string,Item>()
+ const fresh=new Map<number,Item[]>()
+ const review:Item[]=[]
+ for(const base of pool){
+  if(base.level!==level)continue
+  const senses=base.senses?.length?matchingSenses(base,scope,query):[base]
+  for(const sense of senses){
+   const item=inSense(base,sense.ko)
+   const key=stage.keyFor({item:item.id,sense:item.ko})
+   if(!key||keys.has(key)||held.has(key)||!record.units.has(key)||!types.some(t=>useable(item,t)))continue
+   // Explicit practice of missing items can include a manually marked card.
+   // Marking a card never creates a passing attempt on the learner's behalf.
+   if(!scope.focus&&manuallyCompleted(meta,item))continue
+   keys.add(key)
+   source.set(item.id,item)
+   if(record.seen.has(key)){
+    if(!onlyNew)review.push(item)
+   }else if(!boost){
+    const rank=meta[item.id]?.known?1:0
+    if(!fresh.has(rank))fresh.set(rank,[])
+    fresh.get(rank)!.push(item)
+   }
+  }
+ }
+ const freshPool=diverseFresh(fresh,target,source,progress.all)
+ const tasks=[...new Set(types)]
+ const keyOf=(item:Item)=>stage.keyFor({item:item.id,sense:item.ko})??unitKey(item)
+ const match=(item:Item,skill:number,preferred?:Task)=>{
+  const ok=(t:Task)=>skillOf[t]===skill&&useable(item,t)
+  return preferred&&tasks.includes(preferred)&&ok(preferred)?preferred:tasks.find(ok)
+ }
+ const historical:Priority[]=[]
+ if(!scope.focus&&scope.autoGrade!==false&&!narrowed){
+  for(const previous of stage.records.slice(0,grade)){
+   for(const [key,errors] of previous.errors){
+    const item=previous.units.get(key)!
+    if(held.has(key)||manuallyCompleted(meta,item))continue
+    for(const [skill,miss] of errors){
+     const type=match(item,skill,miss.type)
+     if(!type)continue
+     const latest=previous.areas.find(a=>a.skill===skill)!.latest.get(key)!
+     const seenAgain=latest.time>(previous.passedAt?.time??miss.time)
+     historical.push({item,type,priority:seenAgain?1:0,time:latest.time})
+    }
+   }
+  }
+ }
+ const byPriority=(a:Priority,b:Priority)=>a.priority-b.priority||a.time-b.time
+ historical.sort(byPriority)
+ const used=new Set<string>()
+ const unique=(row:Row)=>{
+  const key=keyOf(row.item)
+  if(used.has(key))return false
+  used.add(key)
+  return true
+ }
+ const old=historical.filter(unique)
+ const full=record.seen.size===record.units.size
+ const gaps=record.areas.filter(a=>!meetsTarget(a)).sort((a,b)=>deficit(b)-deficit(a))
+ const needsWork=boost||full&&!!gaps.length
+ const reviews:Priority[]=[]
+ const due=new Map<string,Attempt[]>()
+ for(const track of progress.due(now)){
+  const a=track.attempts.at(-1)!
+  const key=stage.keyFor(a)
+  if(!key||!keys.has(key))continue
+  const list=due.get(key)??[]
+  list.push(a)
+  due.set(key,list)
+ }
+ for(const item of review){
+  const key=keyOf(item)
+  const scheduled=due.get(key)?.find(a=>match(item,skillOf[a.type],a.type))
+  const previous=record.areas.flatMap(area=>area.latest.get(key)??[]).sort((a,b)=>b.time-a.time)
+  let candidate:Priority|undefined
+  if(needsWork){
+   for(const area of gaps){
+    const priorAnswer=area.latest.get(key)
+    if(!priorAnswer&&area.latest.size>=area.minimum)continue
+    if(priorAnswer&&independent(priorAnswer))continue
+    const type=match(item,area.skill,priorAnswer?.type)
+    if(!type)continue
+    const priority=priorAnswer?0:1
+    if(!candidate||candidate.priority>priority)candidate={item,type,priority,time:priorAnswer?.time??0}
+   }
+  }
+  if(!candidate&&!boost){
+   const last=previous.find(a=>match(item,skillOf[a.type],a.type))
+   const dueOrLast=scheduled??last
+   const type=dueOrLast&&match(item,skillOf[dueOrLast.type],dueOrLast.type)||tasks.find(t=>useable(item,t))
+   if(!type)continue
+   const priority=scheduled?2:last&&!independent(last)?3:4
+   candidate={item,type,priority:priority+Number(recent.has(key))*3,time:dueOrLast?.time??0,scheduled:!!scheduled}
+  }
+  if(candidate)reviews.push(candidate)
+ }
+ reviews.sort(byPriority)
+ // Two independent fifths. If either review pool runs short, give its
+ // seats to fresh senses first. Do not shrink the new share for overdue work.
+ const fifth=Math.floor(target/5)
+ let nOld=Math.min(old.length,fifth)
+ let nCurrent=Math.min(reviews.length,needsWork?target-nOld:fifth)
+ const nNew=Math.min(freshPool.length,target-nOld-nCurrent)
+ nCurrent=Math.min(reviews.length,target-nOld-nNew)
+ nOld=Math.min(old.length,target-nCurrent-nNew)
+ const current=reviews.slice(0,nCurrent)
+ // On a narrow, verified search the very first answer can exhaust the
+ // fresh pool. Continue rotating the selected types on subsequent refills.
+ if(narrowed&&prior.length&&!needsWork){
+  const turn=rotation(tasks,prior,current.filter(row=>row.scheduled).map(row=>row.type))
+  for(const row of current)if(!row.scheduled)row.type=turn(t=>useable(row.item,t))??row.type
+ }
+ const back=old.slice(0,nOld)
+ const counts=new Map(record.areas.map(area=>[area.skill,area.latest.size]))
+ const typeCounts=new Map(tasks.map(t=>[t,0]))
+ const note=(t:Task)=>typeCounts.set(t,(typeCounts.get(t)??0)+1)
+ for(const q of prior)if(!q.retry)note(q.backup??q.type)
+ for(const q of reserved){
+  const key=stage.keyFor(q)
+  const skill=skillOf[q.type]
+  if(!q.retry&&key&&record.units.has(key)&&!record.areas.find(a=>a.skill===skill)?.latest.has(key)){
+   counts.set(skill,(counts.get(skill)??0)+1)
+  }
+ }
+ for(const row of current){
+  const skill=skillOf[row.type]
+  if(!record.areas.find(a=>a.skill===skill)?.latest.has(keyOf(row.item)))counts.set(skill,(counts.get(skill)??0)+1)
+  note(row.type)
+ }
+ // Keep distinct coverage balanced across separate short lessons. A menu
+ // with several task types in one area still counts as one area.
+ const additions:Row[]=[]
+ for(const item of freshPool.slice(0,nNew)){
+  const possible=tasks.filter(t=>useable(item,t))
+  const type=possible.sort((a,b)=>(counts.get(skillOf[a])??0)-(counts.get(skillOf[b])??0)||
+    (typeCounts.get(a)??0)-(typeCounts.get(b)??0))[0]
+  counts.set(skillOf[type],(counts.get(skillOf[type])??0)+1)
+  note(type)
+  additions.push({item,type})
+ }
+ const scheduled=current.filter(r=>r.scheduled).length
+ const rows:Row[]=additions.slice()
+ // Spread reviews through the lesson, leaving a first new prompt first.
+ const checks=(needsWork?[...current,...back]:[...sample([...current,...back])]).map(({item,type})=>({item,type}))
+ for(let i=0;i<checks.length;i++){
+  const at=Math.ceil((i+1)*(nNew+checks.length)/checks.length)-1
+  rows.splice(at,0,checks[i])
+ }
+ return {rows,available:keys.size,fresh:nNew,reviews:nCurrent+nOld,previous:nOld,scheduled,replaced:0,
+  adjusted:rows.length!==target||nCurrent!==fifth||nOld!==fifth}
+}

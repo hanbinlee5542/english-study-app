@@ -14,6 +14,8 @@ const planFiles=[
  'supabase/migrations/20261226025137_dayling_mobile_offline_checks.sql',
  'playwright.config.ts','playwright.beta.config.ts','playwright.cloud.config.ts','playwright.mobile.config.ts',
  'tests/betaEligibility.test.ts','tests/betaFixture.ts','tests/beta.e2e.ts','tests/cloud.spec.ts',
+ 'tests/betaRoutine.test.ts','tests/promotion.test.ts','tests/promotion.spec.ts',
+ 'tests/answerMeaning.test.ts','tests/answerMeaning.spec.ts','tests/manualMastery.test.ts','tests/feedbackFlow.spec.ts',
  'tests/offline.ts','tests/studySetup.ts',
  'tests/gradeFlow.spec.ts','tests/handset.spec.ts','tests/journey.spec.ts','tests/mobile.e2e.ts','tests/player.spec.ts',
  'tests/practice.spec.ts','tests/preferences.spec.ts','tests/problemTypes.spec.ts','tests/update.spec.ts'
@@ -29,7 +31,8 @@ function readSource(file:string){
  return readFileSync(file)
 }
 export function verificationId(read=readSource){
- const files=[...planFiles,phoneCheckSQL,iphoneVoiceSQL].map(file=>[file,createHash('sha256').update(read(file)).digest('hex')])
+ const tools=['server','scope','update','proof','jobs','material','verify','self-check'].map(f=>'ops/verification/'+f+'.mjs')
+ const files=[...planFiles,phoneCheckSQL,iphoneVoiceSQL,'tests/p02.test.ts',...tools].map(file=>[file,createHash('sha256').update(read(file)).digest('hex')])
  return createHash('sha256').update(JSON.stringify([releasePolicy,files])).digest('hex')
 }
 export function currentLog(header:string,localid:string,verification:string,suite:string){

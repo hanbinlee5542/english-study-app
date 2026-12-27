@@ -9,7 +9,8 @@ import {correction,reviewRows} from '../domain/review'
 import {materialState,previewNotice} from '../domain/validation'
 import {reviewQuestion} from '../domain/replay'
 import {useable} from '../domain/plan'
-import {favoriteChange} from '../domain/senses'
+import {favoriteChange,recordedItem} from '../domain/senses'
+import {manuallyCompleted} from '../domain/manualMastery'
 const category=['오늘 복습','오답노트','취약 영역','복습 예정','졸업 기록']
 const destinations=['','wrong','weak','upcoming','graduated']
 const defaults={query:'',filter:false,date:'',level:'',kind:'',skill:'',sort:'due',star:false,max:30}
@@ -22,16 +23,17 @@ export function Review(){
  const {query,filter,date,level,kind,skill,sort,star,max}=byTab[tab]??defaults
  const change=(patch:Partial<typeof defaults>)=>storeFilters(prev=>({...prev,[tab]:{...defaults,...prev[tab],max:30,...patch}}))
  const sorted=progress.ordered.filter(t=>items.has(t.item))
- const due=sorted.filter(t=>+t.card.due<=time)
+ const scheduled=sorted.filter(t=>!manuallyCompleted(profile.meta,recordedItem(items.get(t.item)!,t.attempts.at(-1)?.sense)))
+ const due=scheduled.filter(t=>+t.card.due<=time)
  const graduated=sorted.filter(t=>t.graduated)
- const weak=sorted.filter(t=>t.attempts.slice(-3).some(a=>a.rating<=2)&&!t.graduated)
+ const weak=scheduled.filter(t=>t.attempts.slice(-3).some(a=>a.rating<=2)&&!t.graduated)
  const wrong=sorted.filter(t=>t.errors.length&&!t.graduated)
- const upcoming=sorted.filter(t=>+t.card.due>time)
+ const upcoming=scheduled.filter(t=>+t.card.due>time)
  const groups=[due,wrong,weak,upcoming,graduated]
  const hasFilter=date||level||kind||skill||star
  const rows=reviewRows(groups[tab],profile,items,tab===1||tab===4,{date,kind,level,skill,star,query}).sort((a,b)=>
    sort==='new'?b.selected.time-a.selected.time:sort==='errors'?b.errors.length-a.errors.length:+a.track.card.due-+b.track.card.due)
- const available=rows.filter(r=>useable(r.item,r.selected.type)).slice(0,10)
+ const available=rows.filter(r=>!manuallyCompleted(profile.meta,r.item)&&useable(r.item,r.selected.type)).slice(0,10)
  const notice=previewNotice(available)
  const clear=()=>change({...defaults,filter})
  const review=(entries:typeof rows)=>start(category[tab],entries.map(({item,selected})=>reviewQuestion(profile,item,selected)))
@@ -74,7 +76,7 @@ export function Review(){
        <button className="icon" disabled={!useable(item,selected.type)} onClick={()=>review([row])} aria-label="이 문제 복습" aria-description={status==='pending'?'검토 중인 문제예요.':undefined}><Play size={18}/></button></div>
       </div>
       <div className="row wrap">
-       <small className="row"><Clock3 size={15}/>{nextLabel(t.card.due)}</small>
+       <small className="row"><Clock3 size={15}/>{manuallyCompleted(profile.meta,item)?'암기 완료 · 자동 복습 제외':nextLabel(t.card.due)}</small>
        {!!errors.length&&<Mistakes key={selected.id} item={item} errors={errors}/>}
       </div>
      </div>

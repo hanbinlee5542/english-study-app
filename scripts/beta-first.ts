@@ -57,8 +57,10 @@ export function releaseReport(c:Candidate,status:ReturnType<typeof evaluate>){
   blocks,deviceChecks:impact?'impact':'full',deferred:[],...(impact?{impact}:{}),
   ...(!impact?{safariEntry:status.hardware.includes('iphone-browser')?[]:[...safariEntry]}:{}),
   automatic:suites.filter(s=>!status.automatic.includes(s)),
-  services:realChecks.filter(s=>!status.external.includes(s)),
-  devices:phones.filter(s=>!status.hardware.includes(s))
+  services:realChecks.filter(s=>!status.external.includes(s)).map(s=>
+    s==='two-device-online'&&status.simulation?.sync==='two-clients'?'two-client-online':s),
+  devices:phones.filter(s=>!(status.unobserved??status.hardware).includes(s)),
+  ...(status.simulation?{simulation:status.simulation}:{})
  }
 }
 // A later pass may fill pending cases. Changing the source edition or
@@ -67,6 +69,7 @@ export function stagedPlan(upcoming:boolean,report:ReturnType<typeof releaseRepo
  const field=upcoming?"report->'upcoming'":"report"
  const expected=report.impact
  return field+"->>'policy'="+text(releasePolicy)+" and "+field+"->>'deviceChecks'="+text(report.deviceChecks)+
+   (report.simulation?" and ("+field+"->'simulation') - 'sync' = "+json(report.simulation)+" - 'sync'":" and not ("+field+" ? 'simulation')")+
    (expected?" and "+field+"->'impact'->>'id'="+text(expected.id):" and ("+field+"->'impact') is null")
 }
 export type Step='trial'|'replace-trial'|'publish'|keyof typeof reasons

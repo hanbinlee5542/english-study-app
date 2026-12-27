@@ -1,5 +1,6 @@
 import {permissionShape,releaseShape,sameRelease,stableVersion,type Channel,type Release} from '../src/beta/release'
 import {packTrack,tracksPerFile} from '../src/media/pack'
+import {dictionaryTerm} from '../src/beta/dictionary'
 
 type Environment={
  ASSETS:{fetch(request:Request):Promise<Response>}
@@ -7,6 +8,9 @@ type Environment={
  CHANNEL:Channel
  API:string
  PUBLISHABLE:string
+ AZURE_TRANSLATOR_TIER?:string
+ AZURE_TRANSLATOR_KEY?:string
+ AZURE_TRANSLATOR_REGION?:string
  // A previously approved package may remain in place during an atomic cutover.
  RELEASES:Release[]
 }
@@ -77,11 +81,60 @@ async function code(req:Request,env:Environment){
  return deny(503)
 }
 
+// The operator must verify the dedicated resource is F0 before enabling it.
+// Bind the key only on the Worker. No other translator or paid fallback.
+function dictionaryEnabled(env:Environment,release:Release){
+ // The v1.0 client has no disclosure. Staging or rolling back its package
+ // must not enable an external lookup even if the Worker already has a key.
+ return stableVersion(release.app)&&!release.app.startsWith('v1.0.')&&
+  env.AZURE_TRANSLATOR_TIER==='F0'&&!!env.AZURE_TRANSLATOR_KEY?.trim()
+}
+const dictionaryEndpoint='https://api.cognitive.microsofttranslator.com/dictionary/lookup?api-version=3.0&from=en&to=ko'
+let exhaustedMonth=''
+async function lookup(req:Request,env:Environment,release:Release){
+ if(!dictionaryEnabled(env,release))return json({kind:'unavailable'},503)
+ const input=await readSmall(req)
+ if(!dictionaryTerm(input?.text)||Object.keys(input).length!==1)return deny(400)
+ const month=new Date().toISOString().slice(0,7)
+ if(exhaustedMonth===month)return json({kind:'quota'},429)
+ const headers:Record<string,string>={
+  'Content-Type':'application/json','Ocp-Apim-Subscription-Key':env.AZURE_TRANSLATOR_KEY!
+ }
+ if(env.AZURE_TRANSLATOR_REGION)headers['Ocp-Apim-Subscription-Region']=env.AZURE_TRANSLATOR_REGION
+ const response=await fetch(dictionaryEndpoint,{
+  method:'POST',headers,redirect:'manual',signal:AbortSignal.timeout(4500),
+  body:JSON.stringify([{Text:input.text}])
+ })
+ if(response.status===429)return json({kind:'limited'},429)
+ if(response.status===403){
+  const body=await response.json() as {error?:{code?:number}}
+  if(body?.error?.code===403001){
+   exhaustedMonth=month
+   return json({kind:'quota'},429)
+  }
+ }
+ if(!response.ok)return deny(503)
+ const body=await response.json() as {translations?:{displayTarget?:string}[]}[]
+ const translations=body?.[0]?.translations
+ if(!Array.isArray(translations))return deny(503)
+ if(!translations.length)return json({kind:'missing'})
+ const meanings=[...new Set(translations.flatMap(t=>{
+  const term=t?.displayTarget
+  return typeof term==='string'&&term.trim()&&term.length<=100?[term.trim()]:[]
+ }))].slice(0,5)
+ return meanings.length?json({kind:'found',meanings}):deny(503)
+}
+
 async function serve(req:Request,env:Environment){
  const url=new URL(req.url)
  if(url.origin!==env.ORIGIN||url.search)return deny(404)
  if(url.pathname==='/api/code')return code(req,env)
- if(req.method!=='GET'&&req.method!=='HEAD')return deny(405)
+ const dictionary=url.pathname==='/api/dictionary'
+ if(dictionary){
+  if(req.method!=='POST')return deny(405)
+  if(req.headers.get('origin')!==env.ORIGIN)return deny(403)
+  if(!/^application\/json(?:;|$)/i.test(req.headers.get('content-type')??''))return deny(415)
+ }else if(req.method!=='GET'&&req.method!=='HEAD')return deny(405)
  const file=url.pathname==='/'?'index.html':url.pathname.slice(1)
  if(publicFiles.has(file)){
   const res=await asset(env,file)
@@ -89,7 +142,7 @@ async function serve(req:Request,env:Environment){
   return req.method==='HEAD'?new Response(null,{headers:res.headers}):res
  }
  const audio=/^api\/audio\/([0-9a-f]{64})\/(0|[1-9][0-9]{0,5})$/.exec(file)
- if(!audio&&file!=='api/access'&&!/^api\/pack\/[0-9a-f]{64}$/.test(file))return deny(404)
+ if(!dictionary&&!audio&&file!=='api/access'&&!/^api\/pack\/[0-9a-f]{64}$/.test(file))return deny(404)
  const auth=req.headers.get('Authorization')
  if(!auth||auth.length>8192||!/^Bearer [A-Za-z0-9_.-]+$/.test(auth))return deny(401)
  const response=await post(env,'/rest/v1/rpc/dayling_access',{target:env.CHANNEL},auth)
@@ -100,7 +153,11 @@ async function serve(req:Request,env:Environment){
  const release=data.release
  if(release&&env.CHANNEL==='beta'&&(release.scope!=='all'||!stableVersion(release.app)))return deny(403)
  if(release&&!env.RELEASES.some(r=>releaseShape(r)&&sameRelease(r,release)))return deny(503)
- if(file==='api/access')return json(data)
+ if(file==='api/access')return json(release&&dictionaryEnabled(env,release)?{...data,dictionary:true}:data)
+ if(dictionary){
+  if(!release||req.headers.get('X-Dayling-Release')!==release.id)return deny(403)
+  return lookup(req,env,release)
+ }
  if(!release||(audio?audio[1]!==release.id:file!=='api/pack/'+release.id))return deny(403)
  if(audio){
   const index=Number(audio[2])

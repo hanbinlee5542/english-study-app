@@ -15,11 +15,13 @@ const preview=process.argv.includes('--rehearse')
 const scope='all'
 const args=process.argv.slice(2)
 const valueOf=args.indexOf('--from')+1
-if(args.some((value,n)=>!(valueOf&&n===valueOf)&&!['--all','--rehearse','--from','--hotfix','--replace-trial','--full-audio'].includes(value))||
+if(args.some((value,n)=>!(valueOf&&n===valueOf)&&!['--all','--rehearse','--from','--hotfix','--replace-trial','--full-audio','--structural'].includes(value))||
    args.length!==new Set(args).size)throw Error('전 등급 정식판 빌드 옵션을 확인해 주세요.')
 const from=process.argv.indexOf('--from')
 const hotfix=process.argv.includes('--hotfix')
 const replacing=process.argv.includes('--replace-trial')
+const structural=args.includes('--structural')
+if(structural&&(replacing||hotfix||from<0))throw Error('구조 변경은 운영 중인 판본의 일반 업데이트에서만 지정해 주세요.')
 if(replacing&&(hotfix||from<0))throw Error('기존 시험판 번호와 교체 옵션을 함께 지정해 주세요.')
 if(hotfix&&from<0)throw Error('긴급 수정의 출발 후보가 없어요.')
 if(from>=0&&!/^[0-9a-f]{64}$/.test(process.argv[from+1]??''))throw Error('기존 후보 번호가 필요해요.')
@@ -59,10 +61,10 @@ assets['restricted/'+release.id+'.zip']=archive
 const digests=Object.fromEntries(Object.entries(assets).map(([file,data])=>[file,hash(data)]))
 const audioPath='restricted/'+release.id+'/'
 for(const [i,group] of audio.files.entries())digests[audioPath+i+'.bin']=group.digest
-const workerHashes=Object.fromEntries(['scripts/beta-worker.ts','src/beta/release.ts','src/media/pack.ts'].map(f=>[f,hash(read(f))]))
+const workerHashes=Object.fromEntries(['scripts/beta-worker.ts','src/beta/release.ts','src/beta/dictionary.ts','src/media/pack.ts'].map(f=>[f,hash(read(f))]))
 const environment=hash(JSON.stringify({API,PUBLISHABLE}))
 const prior=from<0?undefined:carryOver(process.argv[from+1],release,environment,preview,
- replacing?'replace-trial':hotfix?object('.local/hotfix.json'):{kind:'update',scope:'all'})
+ replacing?'replace-trial':hotfix?object('.local/hotfix.json'):{kind:'update',scope:'all',change:structural?'structural':'routine'})
 const previous=prior?.previous,priorTrial=prior?.priorTrial
 const fallback=previous??priorTrial
 if(previous&&(previous.plan.kind==='hotfix')!==hotfix)throw Error('긴급 수정 계획을 확인해 주세요.')

@@ -3,11 +3,13 @@ import { ArrowRight,CalendarDays, Check, ChevronRight, Clock3, Flame, ListChecks
 import { useApp } from '../app'
 import { type Task, dateKey, shift,levels,duration,grades,gradeLabels, type Item } from '../domain/model'
 import {recordedItem} from '../domain/senses'
+import {manuallyCompleted} from '../domain/manualMastery'
 import {previewNotice} from '../domain/validation'
 import {reviewQuestion} from '../domain/replay'
 import { plan,suggested,filterItems,useable } from '../domain/plan'
 import { dailyTime,streak } from '../domain/progress'
 import {dailyExpression,studyConfig} from '../domain/recommendation'
+import {promotionFor} from '../domain/promotion'
 import { Listen,Save } from './primitives'
 import { QuickArt } from './Artwork'
 
@@ -22,9 +24,11 @@ export function Home(){
  const {prefs}=p
  const current=active[0]
  const level=prefs.config.level
- const config=useMemo(()=>studyConfig({...prefs.config,types:suggested(level),size:10,topic:'',query:''},prefs.assessed),[prefs.config,prefs.assessed,level])
+ const course=promotionFor(bank,progress,level,prefs.assessed)
+ const config=useMemo(()=>studyConfig({...prefs.config,types:suggested(level),size:10,topic:'',query:'',
+   autoGrade:prefs.config.grade===null},course.grade),[prefs.config,course.grade,level])
  const grade=config.grade!
- const phrase=dailyExpression(bank,grade,new Date(time))
+ const phrase=dailyExpression(bank,grade,new Date(time),p.meta)
  const goal=prefs.goal
  const now=new Date(time)
  const seconds=dailyTime(p.seconds)
@@ -33,15 +37,19 @@ export function Home(){
  const done=progress.all.filter(a=>dateKey(a.time)===dateKey(time)&&!a.retry).length
  const week=Array.from({length:7},(_,i)=>shift(now,i-(now.getDay()+6)%7))
  const {current:days}=streak(progress.days,time)
- const due=progress.due(time).filter(t=>items.has(t.item))
+ const due=progress.due(time).filter(t=>{
+  const base=items.get(t.item)
+  return base&&!manuallyCompleted(p.meta,recordedItem(base,t.attempts.at(-1)?.sense))
+ })
  const rec=useMemo(()=>plan({
-  pool:filterItems(bank,config),progress,types:config.types,grade,meta:p.meta,ratio:config.review,size:10,
+  bank,pool:filterItems(bank,config,p.meta),progress,types:config.types,grade,meta:p.meta,ratio:config.review,size:10,
   recommended:prefs.config.grade===null,now:time,scope:config,
  }),[progress,bank,p.meta,grade,config,prefs.config.grade,due.length])
  const gradeSource=prefs.config.grade!==null?'직접 선택한 '+grades[grade]:
-    prefs.assessed!==null?'진단 결과 '+grades[grade]:'Pre-A1'
+    grade===prefs.assessed?'진단 결과 '+grades[grade]:grades[grade]
  const reason=!rec.rows.length?gradeSource+' · 이 단계에서 검증을 마친 문제가 아직 없어요.':
    rec.rows.length<10?gradeSource+' · 검증된 '+rec.rows.length+'문제만 연습해요.':
+   rec.previous?gradeSource+' · 새 표현 '+rec.fresh+'개, 복습 '+(rec.reviews-rec.previous)+'개, 이전 오답 '+rec.previous+'개':
    rec.scheduled?gradeSource+' · 복습할 표현 '+rec.scheduled+'개를 담았어요.':
    rec.reviews?gradeSource+' · 새 표현 '+rec.fresh+'개와 복습 '+rec.reviews+'개예요.':
    gradeSource+' · 검증된 문제로 연습해요.'
@@ -49,8 +57,9 @@ export function Home(){
  const title=current?.title??(level===1?gradeLabels[grade]+' 단어 익히기':levels[level-1]+' 연습하기')
  function choose(i:number){
    const choice=quick[i]
-   const criteria={...config,level:choice.level,types:choice.types}
-   const set=plan({pool:filterItems(bank,criteria),progress,types:choice.types,grade,meta:p.meta,ratio:config.review,size:10,scope:criteria})
+   const grade=prefs.config.grade??promotionFor(bank,progress,choice.level,prefs.assessed).grade
+   const criteria={...config,grade,level:choice.level,types:choice.types,manualTypes:true}
+   const set=plan({pool:filterItems(bank,criteria,p.meta),progress,types:choice.types,grade,meta:p.meta,ratio:config.review,size:10,scope:criteria})
    if(!set.rows.length){
     notify(grades[grade]+'에서 검증된 '+choice.title+' 문제가 아직 없어요. 다른 단계나 문제 유형을 골라 주세요.')
     go('learn','settings')
@@ -75,7 +84,7 @@ export function Home(){
      <div className="hero-copy">
       <div className="eyebrow"><Sparkles size={15} fill="currentColor"/>{current?'학습 진행 중':'오늘의 추천'}</div>
       <h2>{title}</h2>
-      <div className="hero-meta">{current?<><span>{completed}문제 완료</span><span>{current.mode==='endless'?'무제한':'총 '+current.total+'문제'}</span></>:<>
+      <div className="hero-meta">{current?<><span>{completed}문제 완료</span><span>{current.mode==='endless'?'무제한':'총 '+(current.criteria?.remainingTotal??current.total)+'문제'}</span></>:<>
        <span><BookOpen size={16}/>Lv. {level}</span><span><ListChecks size={17}/>{rec.rows.length}문제</span>{!!rec.rows.length&&<span><Clock3 size={15}/>약 {Math.ceil(rec.rows.length*(level>5?1:.5))}분</span>}</>}</div>
       {!current&&<p className="reason">{reason}</p>}
       <button className="primary start" onClick={()=>current?go('study',current.id):rec.rows.length?start(title,rec.rows,config):go('learn','settings')}>

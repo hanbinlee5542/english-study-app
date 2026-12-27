@@ -9,16 +9,38 @@ import {verificationId} from '../../scripts/beta-verification.ts'
 
 const json=x=>"'"+JSON.stringify(x).replaceAll("'","''")+"'::jsonb"
 function eligibility(){
- // Preserve the common v3 grade, package, site and device predicates verbatim.
+ // Keep the v3 catalog, package, HTTPS, service and impact checks. Only a
+ // complete update plan can replace the physical-device condition.
  // Any change to that migration requires review before generating the next one.
  const src=readFileSync('supabase/migrations/20261226054308_dayling_impact_review.sql','utf8').replaceAll('\r\n','\n')
  if(digest(src)!=='c88ad75050bb3f890e8558982218a610c14825461622888337f554f317c17d81')throw Error('기존 판정 기준을 다시 대조해 주세요.')
  const begin=src.indexOf('create or replace function dayling_private.dayling_release_ready(')
  const base=src.slice(begin,src.indexOf('-- Even a complete',begin))
  const full="proof->'automatic'="+json(suites)
- if(!base.includes(full))throw Error('기존 자동 검사 목록이 달라요.')
+ const phones="proof->'devices'='[\"iphone-browser\",\"iphone-installed\",\"android-browser\",\"android-installed\"]'::jsonb"
+ if(!base.includes(full)||!base.includes(phones))throw Error('기존 자동 검사 목록이 달라요.')
  return base.replace("proof->>'policy'='dayling-all-v3' and proof->'release'=r","proof->'release'=r")
   .replace(full,"((proof->>'policy'='dayling-all-v3' and not (proof ? 'selection') and "+full+") or dayling_private.dayling_focused_ready(proof))")
+  .replace('services constant jsonb','services jsonb')
+  .replace(' item jsonb;\nbegin',()=>` item jsonb;
+ sim jsonb:=proof->'simulation';
+begin
+ if proof ? 'simulation' then
+  if (proof->>'kind'='update' and proof->'securityFix'='false'::jsonb and proof->>'deviceChecks'='impact'
+    and sim->>'policy'='routine-v1' and sim->>'sync' in ('standard','two-clients')
+    and sim->>'mode'=case when proof->>'policy'='dayling-all-v3' then 'full' else 'focused' end
+    and sim->>'baseApp' ~ '^v[1-9][0-9]{0,5}[.](0|[1-9][0-9]{0,5})[.](0|[1-9][0-9]{0,5})$'
+    and split_part(sim->>'baseApp','.',1)=split_part(r->>'app','.',1)
+    and string_to_array(substr(sim->>'baseApp',2),'.')::int[]<string_to_array(substr(r->>'app',2),'.')::int[]
+    and sim-array['policy','baseApp','mode','sync']='{}'::jsonb
+    and not exists(select from jsonb_each(proof->'impact'->'devices') d
+       where d.value ?| array['ownerWaived','manualExcluded','acceptedFailure'])) is not true
+  then return false; end if;
+  if sim->>'sync'='two-clients' then
+   services:=(services-'two-device-online')||'["two-client-online"]'::jsonb;
+  end if;
+ end if;`)
+  .replace(phones,"(sim is not null or "+phones+")")
 }
 export function migration(){
  const tools=policyId(),verification=verificationId()
@@ -83,6 +105,35 @@ declare
  staged jsonb:=old.report->'upcoming';
 begin
  if new.live is null and new.trial is null then return new; end if;
+ -- The approved rollback snapshot keeps its original evidence. A fresh
+ -- simulation must be bound to the live predecessor and to the staged plan.
+ if incoming ? 'simulation' and incoming is distinct from staged then
+  if old.live is null or incoming->'simulation'->>'baseApp' is distinct from old.live->>'app'
+    or incoming->'impact'->>'from' is distinct from old.report->>'candidateId'
+    or new.trial is not distinct from old.live or not dayling_private.dayling_release_ready(new.trial,incoming,false) then
+   raise exception 'Invalid routine trial' using errcode='23514';
+  end if;
+ end if;
+ if new.live is not null and new.live is distinct from old.live and
+   (new.report ? 'simulation' or staged ? 'simulation') then
+  if old.live=old.trial and not (old.report ? 'upcoming') and
+    old.report->'rollback'->'release'=new.live and
+    (new.report-'quotaBlocked')=((old.report->'rollback')-'quotaBlocked') then return new; end if;
+  if old.live is null or new.live is distinct from old.trial or
+    ((staged->'simulation')-'sync') is distinct from ((new.report->'simulation')-'sync')
+    or new.report->'impact'->>'from' is distinct from old.report->>'candidateId'
+    or new.report->'simulation'->>'baseApp' is distinct from old.live->>'app'
+    or new.report->'automatic' is distinct from staged->'automatic'
+    or new.report->'selection' is distinct from staged->'selection'
+    or coalesce(old.report->>'quotaBlocked','false')<>'false'
+    or (select count(*) from dayling_private.beta_people where kind='friend' and revoked_at is null)>old.max_friends
+    or (select count(*) from dayling_private.beta_messages where requested>clock_timestamp()-interval '24 hours')>=old.daily_messages
+    or not exists(select from dayling_private.beta_people where kind='operator' and personal_id is not null and revoked_at is null)
+    or (select count(*) from dayling_private.beta_people p join dayling_private.dayling_documents d on d.owner=p.personal_id
+       where p.kind='trial' and p.revoked_at is null and d.doc_key like 'attempts/%')
+       <=coalesce((staged->>'beforeAttempts')::bigint,9223372036854775807)
+  then raise exception 'A matching trial and live service checks are required' using errcode='23514'; end if;
+ end if;
  -- A full update after a focused one inherits unrelated keys from v3's
  -- merge. Keep the prior selection solely in the rollback snapshot.
  if old.report->>'policy'='${policy}' and new.report->>'policy'='dayling-all-v3'

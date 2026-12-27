@@ -31,6 +31,15 @@ for(const site of sites){
   if(res.status!==(path.startsWith('/api/')?401:404))throw Error(site+' 접근 차단 확인 실패 '+res.status)
   result.denied.push(res.status)
  }
+ // This never submits a dictionary term or a token. A disabled integration
+ // must still require the same origin and invitation as an enabled one.
+ for(const [source,expected] of [[origin,401],['https://dayling.invalid',403]]){
+  const res=await fetch(origin+'/api/dictionary',{method:'POST',redirect:'manual',signal:AbortSignal.timeout(15000),
+   headers:{Origin:source,'Content-Type':'application/json'},body:'{}'})
+  await res.body?.cancel()
+  if(res.status!==expected)throw Error(site+' 사전 접근 차단 확인 실패 '+res.status)
+  result.denied.push(res.status)
+ }
  result.passed=true
  const name=c.folder+'/'+site+'-https'
  const body=JSON.stringify(result,null,2)

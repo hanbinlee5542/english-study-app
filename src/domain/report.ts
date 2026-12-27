@@ -1,6 +1,7 @@
 import { dateKey,shift,skillOf,skills,type Profile,type Item,type Attempt,pct } from './model'
 import {recordedItem} from './senses'
-import { dailyTime,first,type Progress,streak,summarize } from './progress'
+import { automaticMastery,dailyTime,first,type Progress,streak,summarize } from './progress'
+import {manualFor} from './manualMastery'
 
 export const periods=['오늘','주간','월간','연간','전체']
 export function periodBounds(start:number|Date,index:number,n=0){
@@ -51,8 +52,19 @@ export function statsFor(p:Profile,progress:Progress,items:Map<string,Item>,time
   const last=summarize(before.filter(a=>skillOf[a.type]===i))
   return {name,...current,delta:current.rate!==null&&last.rate!==null?current.rate-last.rate:null}
  })
- const learned=[...new Set(log.filter(first).map(a=>a.item))]
- const mastered=learned.filter(id=>(p.meta[id]?.manual??progress.states.get(id)??0)>=4).length
+ const studied=new Map<string,number>()
+ for(const a of log){
+  if(!first(a))continue
+  const base=items.get(a.item)
+  const item=base&&recordedItem(base,a.sense)
+  const key=item?.senses?.length?JSON.stringify([a.item,item.ko]):a.item
+  if(studied.has(key))continue
+  const m=p.meta[a.item]
+  const state=item?manualFor(m,item)??automaticMastery(item,progress):m?.manual??progress.states.get(a.item)??0
+  studied.set(key,state)
+ }
+ const learned=[...studied.keys()]
+ const mastered=learned.filter(key=>studied.get(key)!>=4).length
  const weak=openErrors(progress,items,from,time)
  const streaks=streak(progress.days,time)
  return {summary,prev,days,lastDays,byDay,from,previous,seconds,prevSeconds,skillStats,learned,mastered,

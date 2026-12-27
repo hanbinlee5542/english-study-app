@@ -2,7 +2,7 @@
 import {releaseShape} from '../../src/beta/release.ts'
 import {previousPlan} from '../../scripts/beta-previous.ts'
 import {checkCounts,initialVersion} from '../../scripts/beta-policy.ts'
-import {coverage} from '../../scripts/beta-impact.ts'
+import {deviceDecision} from '../../scripts/beta-impact.ts'
 import {suites} from '../../scripts/beta-eligibility.ts'
 import {releaseReport,testerAttempts} from '../../scripts/beta-first.ts'
 import {isDeepStrictEqual} from 'node:util'
@@ -17,18 +17,19 @@ export function focusedReport(source,evidence,record){
  if(!previous||source.preview!==false||source.priorTrial||release.app===initialVersion||!releaseShape(release)||
     source.audit.scope!=='all'||!record.complete)throw Error('정식 출시 후 검증한 변경만 적용할 수 있어요.')
  const {plan}=previousPlan(previous.release,release,previous.plan)
- if(previous.release.app.split('.')[0]!==release.app.split('.')[0]||
+ if(previous.release.app.split('.')[0]!==release.app.split('.')[0]||plan.change==='structural'||
     plan.kind==='hotfix'&&plan.reason!=='incorrect-answer')throw Error('전체 검사 대상이에요.')
  const {plan:p,results}=record.selected
  if(p.candidate!==localid||p.base!==previous.localid||p.tools!==policyId()||p.verification!==verificationId()||
     !verdict(p,results)||!isDeepStrictEqual(record.selected.excluded,omissions(p,results)))
   throw Error('판본과 선택 검사 결과가 일치하지 않아요.')
  const {rows,issues}=checkCounts(source.audit.grades,'all')
- const {hardware,external,impact}=coverage(source,evidence)
+ const decision=deviceDecision(source,evidence,'focused')
+ const {external,impact}=decision
  if(issues.length||!impact||impact.from!==previous.localid||external.some(n=>n.endsWith('-https')))
   throw Error('내용·이전 판본·두 주소의 확인이 필요해요.')
  // All complete suites are marked absent. Only the named checks are counted.
- const report=releaseReport(source,{rows,external,hardware,impact,automatic:[...suites]})
+ const report=releaseReport(source,{rows,...decision,automatic:[...suites]})
  return {...report,kind:plan.kind,securityFix:false,policy,selection:record.selected}
 }
 export function statement(action,source,evidence,record){

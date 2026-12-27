@@ -2,8 +2,10 @@ import {gradeLimit} from '../beta/edition'
 import {issuedEdition} from './editions'
 import { type Profile, type Session, type Attempt, type Item,type Question,uid } from './model'
 import { recordedItem,senseSnapshot } from './senses'
+import { manuallyCompleted } from './manualMastery'
 import { asWords,check } from './grade'
 import { filterItems,plan,question,shuffle,testQuestion,useable } from './plan'
+import {promotionFor} from './promotion'
 import { buildProgress,dedupedAttempts,independent,summarize } from './progress'
 
 import { setSession } from './start'
@@ -56,11 +58,22 @@ function repeatQuestion(q:Question,retry:number){
 }
 function extend(s:Session,bank:Item[],p:Profile,now:number){
  const config=s.criteria
+ if(config?.access==='verified'&&config.grade!==null&&config.review===-1){
+   const progress=buildProgress(p.attempts)
+   const grade=config.autoGrade&&!config.focus&&!config.topic&&!config.query.trim()
+     ?promotionFor(bank,progress,config.level,p.prefs.assessed).grade:config.grade
+   const scope={...config,grade}
+   const onlyNew=config.focus==='remaining'
+   const pool=filterItems(bank,scope,onlyNew?undefined:p.meta)
+   const result=plan({bank,pool,types:s.types,size:onlyNew?20:10,ratio:-1,grade,
+     meta:p.meta,progress,now,scope,prior:s.queue,reserved:s.queue.slice(s.cursor+1)})
+   return result.rows.map(({item,type})=>question(item,type,bank,0,undefined,undefined,scope.access))
+ }
  let available:Item[]
- if(config)available=filterItems(bank,config)
+ if(config)available=filterItems(bank,config,p.meta)
  else{
    const ids=new Set(s.pool)
-   available=bank.filter(i=>ids.has(i.id)&&s.types.some(t=>useable(i,t))).map(i=>recordedItem(i,s.poolSenses?.[i.id]))
+   available=bank.filter(i=>ids.has(i.id)&&s.types.some(t=>useable(i,t))).map(i=>recordedItem(i,s.poolSenses?.[i.id])).filter(i=>!manuallyCompleted(p.meta,i))
  }
  if(!available.length)return []
  const recent=new Set(available.length===1?[]:s.queue.slice(-Math.min(12,available.length-1)).map(q=>q.item))
@@ -78,6 +91,7 @@ export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.n
  const queue=[...s.queue]
  const q=queue[s.cursor]
  const cursor=s.cursor+1
+ let pruned=false
  let {finalRound,estimate,total}=s
  if(s.mode==='test'){
    const records=recordsFor(p,id)
@@ -91,13 +105,29 @@ export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.n
     p={...p,prefs:{...p.prefs,updated:now,assessed:estimate,assessedAt:now}}
    }
  }else{
-  if(s.mode==='endless'&&queue.length-cursor<=4){
-    const more=extend(s,bank,p,now)
+  const completed=(question:Question)=>{
+   const m=p.meta[question.item]
+   if(!m||m.manual!==4&&!m.manualBySense?.length)return false
+   const base=bank.find(i=>i.id===question.item)
+   return !!base&&manuallyCompleted(p.meta,recordedItem(base,question.sense))
+  }
+  // Never remove answered questions. Prune at advance time so the learner can
+  // still undo completion while looking at the answer.
+  for(let n=queue.length-1;n>=cursor;n--){
+   if((s.mode==='endless'||queue[n].retry)&&completed(queue[n])){
+    if(!queue[n].retry)total--
+    queue.splice(n,1)
+    pruned=true
+   }
+  }
+  const remaining=s.criteria?.focus==='remaining'
+  if((s.mode==='endless'&&queue.length-cursor<=4)||(remaining&&queue.length===cursor&&total<(s.criteria?.remainingTotal??0))){
+    const more=extend(pruned?{...s,queue,total}:s,bank,p,now)
     queue.push(...more)
     total+=more.length
   }
   const failure=a.rating===1
-  if(!q.retry&&failure&&!finalRound){
+  if(!remaining&&!q.retry&&failure&&!finalRound&&!completed(q)){
    let gap=0
    const different=new Set<string>()
    while(different.size<3&&gap<5&&cursor+gap<queue.length){
@@ -106,17 +136,17 @@ export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.n
    }
    if(different.size===3)queue.splice(cursor+gap,0,repeatQuestion(q,1))
   }
-  if(cursor===queue.length&&!finalRound){
+  if(!remaining&&cursor===queue.length&&!finalRound){
     finalRound=true
     const {unresolved}=summarize(recordsFor(p,id))
     for(const missed of unresolved){
       const original=queue.find(t=>t.id===missed.qid)
-      if(!original)continue
+      if(!original||completed(original))continue
       queue.push(repeatQuestion(original,2))
     }
   }
  }
  const done=cursor>=queue.length
- return setSession(p,{...s,updated:now,estimate,queue:queue.length===s.queue.length?s.queue:queue,finalRound,total,
+ return setSession(p,{...s,updated:now,estimate,queue:!pruned&&queue.length===s.queue.length?s.queue:queue,finalRound,total,
    ...(done?{finished:now}:{cursor,draft:'',order:[],hints:[],submitted:null,activeSeconds:0})})
 }

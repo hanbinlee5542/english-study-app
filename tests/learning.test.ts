@@ -311,7 +311,7 @@ it('L05 a continuing set keeps the original grade and topic across reload withou
  expect(p.sessions[s.id].pool).toEqual([])
  expect(p.sessions[s.id].finished).toBe(0)
 })
-it('R04 keeps the best spaced milestone throughout consecutive unaided reviews, without double-counting sessions',async()=>{
+it('R04 counts local learning dates for mastery and independent sessions for long-term memory',async()=>{
  const {masteryOf}=await import('../src/domain/progress')
  const i=bank[0]
  const q=question(i,'spelling',bank),s=begin('run',[q])
@@ -320,7 +320,8 @@ it('R04 keeps the best spaced milestone throughout consecutive unaided reviews, 
  const a=record(1),b=record(3),c=record(10),d=record(40),e=record(41)
  expect([[],[a],[a,b],[a,b,c],[a,b,c,d],[a,b,c,d,e]].map(masteryOf)).toEqual([0,2,3,4,5,5])
  expect(masteryOf([a,b,c,record(11)])).toEqual(4)
- expect(masteryOf([a,b,record(10,'1')])).toEqual(3)
+ expect(masteryOf([a,b,record(10,'1')])).toEqual(4)
+ expect(masteryOf([a,b,c,record(40,'1')])).toEqual(4)
  expect(masteryOf([a,b,c,d,record(41,'41',true),record(42)])).toEqual(2)
  expect(masteryOf([a,b,c,d,{...e,rating:1,result:'wrong'},{...record(42),rating:1,result:'revealed'}])).toBe(1)
 })

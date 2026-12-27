@@ -6,6 +6,7 @@ import {registerHooks} from 'node:module'
 import {acceptedBuild as ids,acceptance,decisionStatement} from './decision.mjs'
 import {gradeNames,firstPlan} from '../../scripts/beta-policy.ts'
 import {releaseReport} from '../../scripts/beta-first.ts'
+import {phoneCheckSQL,iphoneVoiceSQL} from '../../scripts/beta-verification.ts'
 import {suites,phones,realChecks,evaluate} from '../../scripts/beta-eligibility.ts'
 import {coverage,casesFor,Review} from '../../scripts/beta-impact.ts'
 registerHooks({resolve(name,context,next){
@@ -85,8 +86,11 @@ try{
  await dbTest.enter(tester)
  await dbTest.set('root')
  await db.query('update dayling_private.beta_settings set trial=$1::jsonb,report=$2::jsonb',[JSON.stringify(release),JSON.stringify({...old,beforeAttempts:0})])
- assert.equal(await ready(labelled),false)
+ // The archived decision alone cannot authorize the new iPhone checklist.
  await db.exec(input)
+ assert.equal(await ready(labelled),false)
+ await db.exec(readFileSync(phoneCheckSQL,'utf8'))
+ await db.exec(readFileSync(iphoneVoiceSQL,'utf8'))
  assert.equal(await ready(old,false),true)
  assert.equal(await ready(pending,false),true)
  assert.equal(await ready(pending),false)
@@ -131,6 +135,6 @@ try{
  assert.equal((await q(publish)).length,0)
  assert.equal((await q(refresh)).length,0)
  assert.deepEqual((await state()).live,release)
- console.log(JSON.stringify({rejected,appleOmissions:20,priorOmissions:16,rawUnchanged:true,
+ console.log(JSON.stringify({rejected,appleOmissions:apple.reduce((n,k)=>n+casesFor(k).length,0),priorOmissions:16,rawUnchanged:true,
   blockedUntilApple:true,isolatedOpening:true,realDevices:0,remoteRequests:0}))
 }finally{await db.close()}

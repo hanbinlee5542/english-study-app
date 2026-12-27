@@ -46,6 +46,15 @@ let report=build()
 if(assembled){
  const c=candidate(),selected=planFor(c)
  report=trialReport(c,receipts(c).evidence,selected,review(c.folder,selected))
+}else{
+ // Replay the original trial-only migration with its historical *pending*
+ // checklist. Never manufacture or translate an observed phone result.
+ const original=['signIn','study','listening','retryMic','deniedMic','typedFallback','resume','offline','hints','silentMedia']
+ for(const name of ['iphone-browser','iphone-installed']){
+  const row=report.impact.devices[name]
+  assert.deepEqual([row.current,row.reused],[[],[]])
+  row.missing=[...original]
+ }
 }
 const old=releaseReport(before,{rows:report.grades,automatic:[],external:[],hardware:[]})
 assert.deepEqual(old.services,realChecks)

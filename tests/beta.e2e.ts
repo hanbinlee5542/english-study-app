@@ -229,8 +229,7 @@ test('V01 T04 media preview decodes MP3 or reports the Windows WebKit media limi
  expect(s.clips).toBe(1)
  await expect(page.getByRole('alert')).toHaveCount(0)
 })
-test('V01 T04 a playback context decodes the course clip, measures real output and releases the speaker',async({page,browserName})=>{
- const s=await install(page)
+async function applePlayer(page:Page){
  await page.addInitScript(()=>{
   Object.defineProperty(navigator,'userAgent',{value:'iPhone',configurable:true})
   Object.defineProperty(window,'speechSynthesis',{value:undefined,configurable:true})
@@ -273,6 +272,10 @@ test('V01 T04 a playback context decodes the course clip, measures real output a
    AudioContext.prototype.close=function(){body().closed='yes';return close.call(this)}
   }
  })
+}
+test('V01 T04 a playback context decodes the course clip, measures real output and releases the speaker',async({page,browserName})=>{
+ const s=await install(page)
+ await applePlayer(page)
  await enter(page)
  await button(page,'설정').click()
  await button(page,'미리 듣기').click()
@@ -316,6 +319,57 @@ test('V01 T04 a playback context decodes the course clip, measures real output a
   expect(observed.type).toBe('auto')
  }
  await expect(page.getByRole('alert')).toHaveCount(0)
+})
+test('V06 T06 installed Apple Ready reuses the protected clip and releases output before each mic session',{tag:'@phone-only'},async({page,browserName})=>{
+ // A development rehearsal may contain only the first 32 audio clips.
+ test.skip(!process.env.DAYLING_CANDIDATE&&!existsSync(audioPack(tracksPerFile)),'Requires the full media pack')
+ const zip=unzipSync(readFileSync(path+'/assets/restricted/'+release.id+'.zip'),{filter:f=>f.name==='material.json'})
+ const material=JSON.parse(new TextDecoder().decode(zip['material.json'])) as StudyMaterial
+ const readyWord=courseLines(material,material.audio?.uses).get(mediaKey('ready'))
+ expect(readyWord).toBeGreaterThan(0)
+ const s=await install(page)
+ await applePlayer(page)
+ await page.addInitScript(()=>{
+  const query=window.matchMedia.bind(window)
+  window.matchMedia=text=>query(text==='(display-mode: standalone)'?'(min-width: 1px)':text)
+  let count=0
+  class NativeSpeech {
+   onstart:(()=>void)|null=null
+   onerror?:(e:{error:string})=>void
+   onresult?:(e:{results:{transcript:string}[][]})=>void
+   onend?:()=>void
+   start(){
+    const log=document.body.dataset
+    log.starts=String(++count)
+    this.onstart?.()
+    if(count===1){this.onerror?.({error:'aborted'});return}
+    log.recording=[log.closed,(navigator as Navigator&{audioSession:{type:string}}).audioSession.type].join('/')
+    this.onresult?.({results:[[{transcript:count===2?'Hello':'Good morning'}]]})
+    this.onend?.()
+   }
+   abort(){}
+   stop(){this.onend?.()}
+  }
+  Object.defineProperty(window,'SpeechRecognition',{value:NativeSpeech,configurable:true})
+ })
+ await enter(page)
+ await button(page,'말하기').click()
+ await button(page,'말하기 시작').click()
+ await button(page,'동의하고 말하기').click()
+ await expect(page.locator('.speech p')).toContainText('음성 인식을 중단했어요')
+ const retry=button(page,'‘Ready’ 안내 후 다시 말하기')
+ for(const [n,text] of ['Hello','Good morning'].entries()){
+  await page.evaluate(()=>{delete document.body.dataset.closed;delete document.body.dataset.recording})
+  await retry.click()
+  await expect(page.locator('.speech p')).toHaveText(text)
+  await expect(page.locator('body')).toHaveAttribute('data-recording','yes/auto')
+  await expect(page.locator('body')).toHaveAttribute('data-media-role','playback')
+  await expect(page.locator('body')).toHaveAttribute('data-starts',String(n+2))
+  expect(s.track).toBe(readyWord)
+  expect(s.clips).toBe(1)
+  if(browserName==='chromium')expect(await page.evaluate(()=>Number(document.body.dataset.energy))).toBeGreaterThan(.05)
+ }
+ expect(Object.keys(s.documents).filter(k=>k.startsWith('attempts/'))).toHaveLength(0)
 })
 test('T03 T04 guest installation, generic email, wrong code, limit and closed entry',async({page},info)=>{
  const s=await install(page)

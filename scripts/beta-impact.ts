@@ -3,23 +3,29 @@ import {z} from 'zod'
 import {releaseShape,sameRelease,type Release} from '../src/beta/release.ts'
 
 // Human observations are separate from the eight automated suites.
-// Every environment needs complete coverage, including its first run.
+// Safari is the installation route. The installed iPhone app owns the
+// online learning checks, including media in silent mode. iPhone offline
+// scenarios still run in automation. Both Android surfaces retain them.
 export const phones=['iphone-browser','iphone-installed','android-browser','android-installed'] as const
 export const realChecks=['check-https','beta-https','external-mail','invited-study','operator','free-tier','two-device-online'] as const
 const serviceCases=['external-mail','two-device-online'] as const
 const core=['signIn','study','listening','retryMic','deniedMic','typedFallback','resume','offline','hints'] as const
-export const casesFor=(name:string):DeviceCase[]=>name.startsWith('iphone-')?[...core,'silentMedia']:[...core]
-export type DeviceCase=typeof core[number]|'silentMedia'
+export const safariEntry=['siteAccess','homeScreen'] as const
+const iphoneStudy=core.filter(key=>key!=='offline')
+export const casesFor=(name:string):DeviceCase[]=>name==='iphone-browser'?[...safariEntry]:
+ name==='iphone-installed'?[...iphoneStudy,'silentMedia']:[...core]
+export type DeviceCase=typeof core[number]|typeof safariEntry[number]|'silentMedia'
 type Check=DeviceCase|typeof serviceCases[number]
 export const effects={
  hints:['hints'],
  study:['study','hints','typedFallback','resume'],
  speech:['retryMic','deniedMic','typedFallback','study','resume'],
  audio:['listening','silentMedia','hints','retryMic'],
+ iphoneVoice:['retryMic','deniedMic','silentMedia'],
  offline:['offline','resume','signIn','two-device-online'],
  sync:['study','resume','offline','two-device-online'],
- auth:['signIn','resume','offline','external-mail','two-device-online'],
- all:[...core,'silentMedia',...serviceCases]
+ auth:['signIn','resume','offline',...safariEntry,'external-mail','two-device-online'],
+ all:[...core,'silentMedia',...safariEntry,...serviceCases]
 } as const satisfies Record<string,readonly Check[]>
 export type Area=keyof typeof effects
 type Environment=typeof phones[number]
@@ -55,7 +61,6 @@ export class Review {
  readonly target:string
  readonly areas:Area[]
  readonly id:string
- readonly affected:Set<Check>
  readonly history:History
  constructor(next:Edition,history:History,groups:Area[]){
   const prior=history.edition,link=next.priorTrial??next.previous
@@ -69,9 +74,12 @@ export class Review {
   this.target=next.localid
   this.from=prior.localid
   this.areas=[...new Set(groups)].sort()
-  this.affected=new Set(this.areas.flatMap<Check>(a=>effects[a]))
   this.id=createHash('sha256').update(JSON.stringify([this.from,this.target,this.areas])).digest('hex')
   this.history=history
+ }
+ affected(key:Check,environment?:Environment){
+  return this.areas.some(area=>(area!=='iphoneVoice'||environment==='iphone-installed')&&
+   (effects[area] as readonly Check[]).includes(key))
  }
 }
 
@@ -95,7 +103,7 @@ export function coverage(c:Edition,observations:Observations){
   if(now&&valid(now,c.localid)){history.real[name]=origin(now);continue}
   // An explicit failure or a damaged new receipt always takes precedence.
   if(!Object.hasOwn(real,name)&&base&&impact&&(name==='external-mail'||name==='two-device-online')&&
-     !base.affected.has(name)&&base.history.real[name]){
+     !base.affected(name)&&base.history.real[name]){
    history.real[name]=base.history.real[name]
    impact.services.push(name)
   }else external.push(name)
@@ -116,7 +124,7 @@ export function coverage(c:Edition,observations:Observations){
    if(now&&(key==='hints'?hints.safeParse(entry?.hints).success:entry?.[key]===true)){
     current.push(key)
     items[key]=origin(now)
-   }else if(canUse&&base&&!base.affected.has(key)&&old.items[key]&&(!entry||!Object.hasOwn(entry,key))){
+   }else if(canUse&&base&&!base.affected(key,name)&&old.items[key]&&(!entry||!Object.hasOwn(entry,key))){
     reused.push(key)
     items[key]=old.items[key]
    }else missing.push(key)

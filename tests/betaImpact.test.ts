@@ -44,6 +44,25 @@ const targeted=(name:string)=>({...previously(name,next),hints:hint})
 const partial=()=>changes(Object.fromEntries(android.map(k=>[k,targeted(k)])))
 const complete=()=>({...partial(),devices:{...partial().devices,...observed(next,apple)}})
 
+it('T06 separates Safari entry from iPhone app learning and keeps Android offline coverage',()=>{
+ const data={...complete(),devices:observed(next)}
+ const browser=casesFor('iphone-browser')
+ expect(browser).toEqual(['siteAccess','homeScreen'])
+ const app=casesFor('iphone-installed')
+ expect(app).toEqual(['signIn','study','listening','retryMic','deniedMic','typedFallback','resume','hints','silentMedia'])
+ for(const name of android)expect(casesFor(name)).toContain('offline')
+ const observation=(name:string,patch:object)=>check({...data,devices:{...data.devices,
+  [name]:{...data.devices[name],...patch}}})
+ for(const key of browser)expect(observation('iphone-browser',{[key]:false}).hardware).toEqual(['iphone-browser'])
+ expect(observation('iphone-browser',{silentMedia:false,retryMic:false,offline:false}).ready).toBe(true)
+ expect(observation('iphone-installed',{offline:false}).ready).toBe(true)
+ for(const key of app)expect(observation('iphone-installed',{[key]:false}).hardware).toEqual(['iphone-installed'])
+ const mixed=observation('iphone-installed',{retryMic:false,deniedMic:false})
+ expect(mixed.impact!.devices['iphone-installed'].missing).toEqual(['retryMic','deniedMic'])
+ expect(mixed.impact!.devices['iphone-installed'].current).not.toContain('offline')
+ expect(mixed.impact!.devices['iphone-browser'].current).toEqual(browser)
+})
+
 it('keeps only unchanged observations and separates the two Android hint checks from the two first iPhone runs',()=>{
  const result=check(changes())
  expect(result.external).toEqual([])
@@ -62,7 +81,8 @@ it('keeps only unchanged observations and separates the two Android hint checks 
  }
  const stage=releaseReport(next,result)
  expect(stage.blocks.filter(a=>a.includes('영작 힌트만 확인'))).toHaveLength(2)
- expect(stage.blocks.filter(a=>a.includes('종합 확인 대기'))).toHaveLength(2)
+ expect(stage.blocks.filter(a=>a.includes('종합 확인 대기'))).toHaveLength(1)
+ expect(stage.blocks.filter(a=>a.includes('접속과 설치 확인 대기'))).toHaveLength(1)
  expect(JSON.stringify(stage)).not.toContain('OS 1')
  expect(check(partial()).hardware).toEqual(apple)
  expect(check(complete()).ready).toBe(true)
@@ -90,7 +110,7 @@ it('does not accept a former hint, a mismatched environment, a missing check, or
  }
  const priorWithHints=coverage(old,{...base,devices:observed(old)}).history
  const validOld=new Review(next,priorWithHints,['hints'])
- expect(check({...otherwise,devices:{},review:validOld}).hardware).toEqual(phones)
+ expect(check({...otherwise,devices:{},review:validOld}).hardware).toEqual(phones.filter(k=>k!=='iphone-browser'))
  expect(check({...otherwise,review:{...validOld}}).ready).toBe(false)
  for(const bad of [{preview:true},{environment:stamp('d')},{priorTrial:undefined},{localid:old.localid}]){
   expect(()=>new Review({...next,...bad},prior,['hints'])).toThrow()
@@ -141,9 +161,11 @@ it('unions all affected paths and cannot hide an earlier gap through a subsequen
  expect(last.history.devices['android-installed']!.items.listening?.candidate).toBe(old.localid)
  const chain=coverage(next,complete())
  const checks=coverage(latest,{devices:{},real:{},review:new Review(latest,chain.history,['audio'])})
- expect(checks.impact!.devices['iphone-browser'].missing).toEqual(['listening','retryMic','hints','silentMedia'])
+ expect(checks.impact!.devices['iphone-browser'].missing).toEqual([])
+ expect(checks.impact!.devices['iphone-installed'].missing).toEqual(['listening','retryMic','hints','silentMedia'])
  expect(checks.impact!.devices['android-browser'].reused).toContain('typedFallback')
- expect(checks.history.devices['iphone-installed']!.items.offline?.candidate).toBe(next.localid)
+ expect(checks.history.devices['iphone-installed']!.items.offline).toBeUndefined()
+ expect(checks.history.devices['android-installed']!.items.offline?.candidate).toBe(old.localid)
 })
 it('limits the P02 hint review to the exact inspected changes and keeps later planning edits unclassified',()=>{
  const before='0377ace0c5f6ccd95a4a6fd8bd66a2a32af6a1ec',after='b2e3164df00bbc097ea17ad68a5d500715891340'
@@ -151,6 +173,38 @@ it('limits the P02 hint review to the exact inspected changes and keeps later pl
  expect(affectedFile('src/domain/plan.ts',before,'b'.repeat(40))).toEqual(['all'])
  expect(affectedFile('src/domain/plan.ts','a'.repeat(40),after)).toEqual(['all'])
  expect(affectedFile('src/domain/catalog.ts',before,after)).toEqual(['all'])
+})
+it('T06 scopes only the reviewed iPhone capture edits, preserves gaps and takes the union with related changes',()=>{
+ const pairs=[
+  ['src/ui/Speak.tsx','cfc79d531443037fc93ad0f141a128745feb1435','8c67e308da0cf0dd707e25a92593745d7a11aed3'],
+  ['src/voice.ts','72058828e76d7fa4862200ce18c64da185233ad4','c71987a9e05469872f75c7d300d5e9eff1598266'],
+  ['src/media/buffer.ts','61dbd91a4f48bf9c9ae87b6bf7b7db8d8bac5956','62e5c21c9cbd984236468fcbfd133b08b405a03d']
+ ]
+ for(const [file,before,after] of pairs){
+  expect(affectedFile(file,before,after)).toEqual(['iphoneVoice'])
+  expect(affectedFile(file,before,'x')).toContain('speech')
+  expect(affectedFile(file,'x',after)).toContain('audio')
+ }
+ const oldDevices=observed(old)
+ for(const name of android)delete oldDevices[name].hints
+ const previous=coverage(old,{...base,devices:oldDevices}).history
+ function changed(areas:Area[]){
+  return check({...changes(),review:new Review(next,previous,areas)})
+ }
+ const scoped=changed(['iphoneVoice'])
+ expect(scoped.impact!.devices['iphone-browser'].missing).toEqual([])
+ expect(scoped.impact!.devices['iphone-installed'].missing).toEqual(['retryMic','deniedMic','silentMedia'])
+ expect(scoped.external).toEqual([])
+ expect(scoped.ready).toBe(false)
+ for(const name of android){
+  const item=scoped.impact!.devices[name as 'android-browser'|'android-installed']
+  expect(item.reused).toHaveLength(8)
+  expect(item.missing).toEqual(['hints'])
+ }
+ const union=changed(['iphoneVoice','speech','auth'])
+ expect(union.impact!.devices['android-installed'].missing).toContain('deniedMic')
+ expect(union.impact!.devices['iphone-installed'].missing).toContain('silentMedia')
+ expect(union.external).toEqual(carried)
 })
 
 it('uses narrow classifications only for reviewed edits, with conservative defaults for unknown or cross-cutting changes',()=>{
@@ -184,6 +238,25 @@ it('T01 T06 T07 enforces method, provenance and case-level coverage in PostgreSQ
   expect(await checkDb(before,false)).toBe(true)
   expect(await checkDb(before)).toBe(false)
   expect(await checkDb(full)).toBe(true)
+  // A full review has no impact table: retain an explicit Safari entry
+  // scope so a browser audio check cannot stand in for installation.
+  const all=releaseReport(next,check({real:allServices(next),devices:observed(next),automatic:automatic(next)}))
+  expect(await checkDb(all)).toBe(true)
+  for(const safariEntry of [undefined,[],['siteAccess'],['homeScreen'],['study','listening']])
+   expect(await checkDb({...all,safariEntry})).toBe(false)
+  const swapped=structuredClone(full)
+  const ios=swapped.impact!.devices
+  ;[ios['iphone-browser'],ios['iphone-installed']]=[ios['iphone-installed'],ios['iphone-browser']]
+  expect(await checkDb(swapped)).toBe(false)
+  const included=structuredClone(full)
+  included.impact!.devices['iphone-installed'].current.push('offline')
+  expect(await checkDb(included)).toBe(false)
+  for(const key of ['retryMic','deniedMic','silentMedia','typedFallback']){
+   const missing=structuredClone(full)
+   const row=missing.impact!.devices['iphone-installed']
+   row.current=row.current.filter(v=>v!==key)
+   expect(await checkDb(missing)).toBe(false)
+  }
   const bad=[
    {impact:undefined},{impact:null},{deviceChecks:'full'},{policy:'dayling-all-v2'},
    {impact:{...plan,id:stamp('f')}},{impact:{...plan,from:stamp('0')}},
@@ -216,7 +289,8 @@ it('T01 T06 T07 enforces method, provenance and case-level coverage in PostgreSQ
     const modified=structuredClone(valid)
     if(blocked==='external-mail'||blocked==='two-device-online')modified.impact!.services.push(blocked)
     else{
-     const item=modified.impact!.devices['iphone-installed']
+     const item=modified.impact!.devices[blocked==='homeScreen'||blocked==='siteAccess'?'iphone-browser':
+      blocked==='offline'?'android-installed':'iphone-installed']
      item.current=item.current.filter(k=>k!==blocked)
      item.reused.push(blocked)
     }

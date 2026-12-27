@@ -2,7 +2,7 @@ import {afterEach,expect,it,vi} from 'vitest'
 import {findClip,forgetClips,mediaVoice,registerClips,usesMedia} from '../src/media/clips'
 import {courseLines,mediaKey,readingMediaKeys,sampleLine,usageReading} from '../src/media/lines'
 import {initialProfile,type Item} from '../src/domain/model'
-import {say,silence,startPlaylist,endPlaylist,skipTrack} from '../src/voice'
+import {say,silence,startPlaylist,endPlaylist,skipTrack,recognitionCue,prepareRecognition} from '../src/voice'
 
 const {prefs}=initialProfile()
 const voice={...prefs,voice:mediaVoice}
@@ -290,6 +290,80 @@ function webAudio(){
  vi.stubGlobal('AudioContext',Context)
  return {contexts,sources}
 }
+it('V06 iPhone uses the ready word exactly once and waits for the playback context to close',async()=>{
+ const {read,spoken,audioSession}=setup()
+ const {contexts,sources}=webAudio()
+ registerClips(()=>new Map([['en:ready',42]]),43,read)
+ const played=vi.fn()
+ window.addEventListener('dayling-playback',played)
+ const done=vi.fn()
+ const requested=recognitionCue().then(done)
+ await vi.advanceTimersByTimeAsync(0)
+ expect(read.mock.calls.map(([n])=>n)).toEqual([42])
+ expect(audioSession.type).toBe('playback')
+ expect(sources[0].start).toHaveBeenCalledOnce()
+ let shutDown!:()=>void
+ contexts[0].close.mockImplementationOnce(()=>new Promise<void>(resolve=>{shutDown=resolve}))
+ contexts[0].currentTime=1.25
+ sources[0].onended?.()
+ await vi.advanceTimersByTimeAsync(200)
+ expect(audioSession.type).toBe('auto')
+ expect(done).not.toHaveBeenCalled()
+ shutDown()
+ await requested
+ expect(done).toHaveBeenCalledWith(true)
+ expect(played).not.toHaveBeenCalled()
+ expect(spoken).toEqual([])
+ expect(vi.getTimerCount()).toBe(0)
+})
+it('V06 iPhone does not start capture on a cancelled or inaccessible Ready, even with delayed audio callbacks',async()=>{
+ const {read,spoken,audioSession}=setup()
+ const {contexts,sources}=webAudio()
+ let allowed=true
+ registerClips(()=>new Map([['en:ready',5]]),6,read,()=>allowed)
+ const first=recognitionCue()
+ await vi.advanceTimersByTimeAsync(0)
+ const late=sources[0].onended
+ silence()
+ late?.()
+ await expect(first).resolves.toBe(false)
+ expect(contexts[0].close).toHaveBeenCalledOnce()
+ allowed=false
+ await expect(recognitionCue()).resolves.toBe(false)
+ expect(read).toHaveBeenCalledOnce()
+ expect(audioSession.type).toBe('auto')
+ expect(spoken).toEqual([])
+ expect(vi.getTimerCount()).toBe(0)
+})
+it('V06 iPhone times out a stuck speaker release and rejects late readiness after another track starts',async()=>{
+ const {read}=setup()
+ const {contexts,sources}=webAudio()
+ registerClips(()=>new Map([['en:ready',0]]),1,read)
+ const cue=recognitionCue()
+ await vi.advanceTimersByTimeAsync(0)
+ let close!:()=>void
+ contexts[0].close.mockImplementationOnce(()=>new Promise<void>(resolve=>{close=resolve}))
+ contexts[0].currentTime=1.25
+ sources[0].onended?.()
+ await vi.advanceTimersByTimeAsync(1900)
+ expect(await cue).toBe(false)
+ const pending=prepareRecognition()
+ expect(pending).toBeInstanceOf(Promise)
+ silence()
+ close()
+ expect(await pending).toBe(false)
+ expect(vi.getTimerCount()).toBe(0)
+})
+it('V06 only uses the local fixed Ready fallback if the requested Apple clip never became available',async()=>{
+ const {read,spoken,audioSession}=setup()
+ registerClips(()=>new Map([['en:ready',7]]),8,read)
+ read.mockResolvedValueOnce(undefined)
+ expect(await recognitionCue()).toBe(true)
+ expect(spoken).toEqual(['Ready.'])
+ expect(read.mock.calls[0][0]).toBe(7)
+ expect(audioSession.type).toBe('auto')
+ expect(vi.getTimerCount()).toBe(0)
+})
 it('V02 V04 starts the playback session on the iPhone tap and keeps it for English → Korean → English',async()=>{
  const {read,spoken,audioSession}=setup()
  const {contexts,sources}=webAudio()

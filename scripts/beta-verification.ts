@@ -19,13 +19,17 @@ const planFiles=[
  'tests/practice.spec.ts','tests/preferences.spec.ts','tests/problemTypes.spec.ts','tests/update.spec.ts'
 ]
 export const planExclusions=planFiles.map(file=>':(top,exclude,literal)'+file)
+// The release-only SQL lives outside the package input tree, like the
+// earlier one-off checks. Version it without expanding Git exclusions.
+export const phoneCheckSQL='ops/first-release/supabase/migrations/20261227054249_dayling_iphone_home_checks.sql'
+export const iphoneVoiceSQL='ops/first-release/supabase/migrations/20261227061433_dayling_iphone_voice_scope.sql'
 
 function readSource(file:string){
  if(!lstatSync(file).isFile())throw Error('검사 계획 파일의 경로를 확인해 주세요.')
  return readFileSync(file)
 }
 export function verificationId(read=readSource){
- const files=planFiles.map(file=>[file,createHash('sha256').update(read(file)).digest('hex')])
+ const files=[...planFiles,phoneCheckSQL,iphoneVoiceSQL].map(file=>[file,createHash('sha256').update(read(file)).digest('hex')])
  return createHash('sha256').update(JSON.stringify([releasePolicy,files])).digest('hex')
 }
 export function currentLog(header:string,localid:string,verification:string,suite:string){

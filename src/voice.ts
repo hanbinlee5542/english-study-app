@@ -1,6 +1,6 @@
 import type {Prefs} from './domain/model'
-import {releaseBuffer,startBuffer} from './media/buffer'
-import {appleMobile,findClip,playClip,SpeechInterrupted,usesMedia} from './media/clips'
+import {closingOutput,releaseBuffer,startBuffer} from './media/buffer'
+import {appleMobile,findClip,hasMedia,playClip,SpeechInterrupted,usesMedia} from './media/clips'
 export {SpeechInterrupted}
 
 let stopCurrent:(()=>void)|undefined
@@ -40,6 +40,71 @@ function stopTrack(){
 }
 export function silence(){
  try{stopTrack()}finally{restoreOutput()}
+}
+
+// A microphone gesture should not cancel an idle iOS speech service. Keep
+// the first start synchronous when there is no playback to drain.
+export function prepareRecognition(retry=false){
+ if(!appleMobile()){silence();return}
+ const synth=window.speechSynthesis
+ if(stopCurrent||releasePlayback||playlist||synth?.speaking||synth?.pending)silence()
+ const token=playback
+ const closing=waitForOutput(token)
+ if(!retry)return closing
+ if(closing)return closing.then(done=>done&&token===playback&&resetSpeechRoute(token))
+ return resetSpeechRoute(token)
+}
+
+// WebKit 321436: another recognizer may start without receiving audio.
+// On an explicit retry only, finish a short, local synthesis session
+// before creating a new single-shot recognizer. No exercise text, remote
+// voice or mic is used for this step. A missing voice is not an error.
+function resetSpeechRoute(token:number){
+ const synth=window.speechSynthesis
+ if(!synth||!window.SpeechSynthesisUtterance)return true
+ let u:SpeechSynthesisUtterance
+ try{
+  const local=preferredVoice(voices(),'',false)
+  if(!local)return true
+  u=new SpeechSynthesisUtterance('Ready.')
+  if(!('volume' in u))return true
+  u.voice=local
+  u.lang='en-US'
+  u.volume=0
+  u.rate=1.8
+  if(u.volume!==0)return true
+ }catch{return true}
+ return new Promise<boolean>(resolve=>{
+  let done=false
+  const deadline=setTimeout(()=>{
+   if(done)return
+   finish(false)
+   if(token===playback)synth.cancel()
+  },2500)
+  function finish(ok:boolean){
+   if(done)return
+   done=true
+   clearTimeout(deadline)
+   u.onend=u.onerror=null
+   if(token===playback)stopCurrent=undefined
+   resolve(ok&&token===playback)
+  }
+  stopCurrent=()=>finish(false)
+  u.onend=()=>finish(true)
+  u.onerror=e=>finish(e.error!=='interrupted'&&e.error!=='canceled')
+  try{
+   if(synth.paused)synth.resume()
+   synth.speak(u)
+  }catch{finish(true)}
+ })
+}
+function waitForOutput(token:number){
+ const wait=closingOutput()
+ if(!wait)return
+ return new Promise<boolean>(resolve=>{
+  const limit=setTimeout(()=>resolve(false),1800)
+  void wait.then(ok=>{clearTimeout(limit);resolve(ok&&token===playback)})
+ })
 }
 
 // A single tap starts the entire playlist. Reopening Web Audio at each
@@ -173,14 +238,29 @@ export async function say(text:string,prefs:Prefs,opts:SpeechOptions={}){
   if(token===playback&&!opts.playlist)restoreOutput()
  }
 }
-// A user-selected recovery path for WebKit sessions that stop recognizing
-// a second answer. Speak only this fixed cue, not the exercise or its answer.
-// The recognizer must start after the utterance has ended and output is released.
+// This is part of an explicit mic request. say() dispatches a study
+// playback event which would cancel the very request that owns this cue.
 export async function recognitionCue(){
- const synth=window.speechSynthesis
- if(!synth||!window.SpeechSynthesisUtterance)return false
  silence()
  const token=playback
+ const clip=appleMobile()&&hasMedia()?findClip('ready'):undefined
+ if(clip!==undefined){
+  const controller=new AbortController()
+  stopCurrent=()=>controller.abort()
+  releasePlayback=speechOutput()
+  let done:boolean|undefined
+  try{
+   done=await playClip(clip,{signal:controller.signal,rate:1,repeats:1,length:5})
+  }finally{
+   if(token===playback){stopCurrent=undefined;restoreOutput()}
+  }
+  if(token!==playback||done===false)return false
+  const closing=waitForOutput(token)
+  if((closing&&!await closing)||token!==playback)return false
+  if(done)return resetSpeechRoute(token)
+ }
+ const synth=window.speechSynthesis
+ if(!synth||!window.SpeechSynthesisUtterance)return false
  const local=preferredVoice(voices(),'',false)
  releasePlayback=speechOutput()
  try{

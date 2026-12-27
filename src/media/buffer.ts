@@ -2,10 +2,18 @@
 // Resume the playback context at the tap and decode in memory. A recording
 // session must never be reassigned to a speaker-only category.
 let context:AudioContext|undefined
+let closing:Promise<boolean>|undefined
+// Closing an output context is asynchronous on iOS. A later microphone
+// request may arrive before the previous playback route has been released.
+export function closingOutput(){return closing}
 export function releaseBuffer(){
  const old=context
  context=undefined
- if(old&&old.state!=='closed')void old.close().catch(()=>{})
+ if(!old||old.state==='closed')return
+ const pending=old.close().then(()=>true,()=>false)
+ const wait=closing?Promise.all([closing,pending]).then(all=>all.every(Boolean)):pending
+ closing=wait
+ void wait.then(()=>{if(closing===wait)closing=undefined})
 }
 export function startBuffer(){
  try{

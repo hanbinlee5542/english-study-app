@@ -1,7 +1,8 @@
 import {expect,it} from 'vitest'
 import {readdirSync,readFileSync} from 'node:fs'
 import {evaluate,realChecks,suites,phones,type Candidate} from '../scripts/beta-eligibility'
-import {currentLog,planExclusions,verificationId} from '../scripts/beta-verification'
+import {casesFor} from '../scripts/beta-impact'
+import {currentLog,planExclusions,phoneCheckSQL,iphoneVoiceSQL,verificationId} from '../scripts/beta-verification'
 import {gradeNames} from '../scripts/beta-policy'
 import {betaFixture} from './betaFixture'
 import {firstStatement} from '../scripts/beta-first'
@@ -27,6 +28,8 @@ it('T01 binds each automatic result to the exact package, suite and verification
  expect(same).not.toBe(changed)
  const fake=(key:string)=>Buffer.from(key)
  const base=verificationId(fake)
+ expect(verificationId(key=>fake(key+(key===phoneCheckSQL?' edited':'')))).not.toBe(base)
+ expect(verificationId(key=>fake(key+(key===iphoneVoiceSQL?' edited':'')))).not.toBe(base)
  const paths=planExclusions.map(path=>path.replace(':(top,exclude,literal)',''))
  expect(new Set(paths).size).toBe(paths.length)
  for(const name of paths){
@@ -55,12 +58,12 @@ const verified={
  automatic:Object.fromEntries(suites.map(k=>[k,{...proof,tests:10}])),
  real:Object.fromEntries(realChecks.map(k=>[k,{...proof,...k==='two-device-online'?{pcToPhone:true,phoneToPc:true}:k==='external-mail'?{delivered:true,authenticated:true}:{}}])),
  devices:Object.fromEntries(phones.map(k=>[k,{...proof,model:'fixture',os:'fixture',browser:k.startsWith('iphone')?'Safari':'Chrome',
-  installed:k.endsWith('installed'),signIn:true,study:true,listening:true,retryMic:true,deniedMic:true,typedFallback:true,
-  resume:true,offline:true,hints:{stable:true,tip:true,hidden:true,ungraded:true},silentMedia:k.startsWith('iphone')}]))
+  installed:k.endsWith('installed'),...Object.fromEntries(casesFor(k).map(test=>[test,
+    test==='hints'?{stable:true,tip:true,hidden:true,ungraded:true}:true]))}]))
 }
 function onlineEvidence(){
  const real:Record<string,unknown>={...verified.real,'offline-deferral':{...proof,status:'deferred',scope:'first-intro'}}
- return {...verified,real,devices:{...verified.devices,'iphone-installed':{...verified.devices['iphone-installed'],offline:'deferred'}}}
+ return {...verified,real,devices:{...verified.devices,'android-installed':{...verified.devices['android-installed'],offline:'deferred'}}}
 }
 it('T01 rejects partial, mislabeled, rounded and out-of-date inventory before the server is changed',()=>{
  const real=candidate.audit.grades
@@ -74,14 +77,13 @@ it('T01 rejects partial, mislabeled, rounded and out-of-date inventory before th
   expect(()=>firstStatement('publish',test,verified)).toThrow()
  }
 })
-it('T06 T07 requires mobile offline restarts, online transfers, mic retry, fallback and iPhone silent media',()=>{
+it('T06 T07 requires Android offline restarts, online transfers, mic retry, fallback and iPhone app silent media',()=>{
  const old=evaluate(candidate,onlineEvidence(),first,null)
  expect(old.ready).toBe(false)
  expect(old.external).toEqual([])
- expect(old.hardware).toContain('iphone-installed')
+ expect(old.hardware).toContain('android-installed')
  for(const name of phones){
-  for(const key of ['signIn','study','listening','retryMic','deniedMic','typedFallback','resume','offline',
-   ...(name.startsWith('iphone')?['silentMedia']:[])]){
+  for(const key of casesFor(name)){
    const evidence=structuredClone(verified)
    Object.assign(evidence.devices[name],{[key]:false})
    expect(evaluate(candidate,evidence,first,null).hardware).toEqual([name])
@@ -122,7 +124,7 @@ it('T01 requires affirmative evidence matching all builds, actual devices and li
    expect(decide(evidence).ready).toBe(false)
   }
  }
- for(const patch of [{offline:false},{deniedMic:false},{browser:'Chrome'},{installed:false},{model:''},{os:''}]){
+ for(const patch of [{silentMedia:false},{deniedMic:false},{browser:'Chrome'},{installed:false},{model:''},{os:''}]){
   const evidence=structuredClone(verified)
   Object.assign(evidence.devices['iphone-installed'],patch)
   expect(decide(evidence).ready).toBe(false)

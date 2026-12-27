@@ -1,5 +1,5 @@
 import {evaluate,suites,realChecks,releasePolicy,phones,type Candidate} from './beta-eligibility.ts'
-import {casesFor,type DeviceCase} from './beta-impact.ts'
+import {casesFor,safariEntry,type DeviceCase} from './beta-impact.ts'
 import {checkCounts,firstPlan,initialVersion} from './beta-policy.ts'
 import {priorTrialFor,type PriorTrial} from './beta-previous.ts'
 import {releaseShape,sameRelease} from '../src/beta/release.ts'
@@ -17,10 +17,11 @@ export const labels:Record<string,string>={
  'free-tier':'무료 발신과 이용 한도 확인'
 }
 export const deviceNames:Record<string,string>={
- 'iphone-browser':'iPhone Safari','iphone-installed':'iPhone 홈 화면 앱',
+ 'iphone-browser':'iPhone Safari (접속·설치)','iphone-installed':'iPhone 홈 화면 앱',
  'android-browser':'Android Chrome','android-installed':'Android 홈 화면 앱'
 }
 const caseLabels:Record<DeviceCase,string>={
+ siteAccess:'시험 주소 접속',homeScreen:'홈 화면 설치·실행',
  signIn:'로그인',study:'학습',listening:'듣기',retryMic:'음성 인식 재시도',deniedMic:'권한 거부',
  typedFallback:'대체 입력',resume:'잠금 복귀',offline:'휴대폰 오프라인 재실행',hints:'영작 힌트',silentMedia:'무음 중 재생'
 }
@@ -41,7 +42,7 @@ export function releaseReport(c:Candidate,status:ReturnType<typeof evaluate>){
  if(impact){
   for(const name of status.hardware){
    const checks=impact.devices[name].missing
-   const label=checks.length===casesFor(name).length?'종합 확인 대기':
+   const label=checks.length===casesFor(name).length?(name==='iphone-browser'?'접속과 설치 확인 대기':'종합 확인 대기'):
     checks.map(k=>caseLabels[k]).join(', ')+(checks.length===1?'만 확인':' 확인')
    blocks.push(deviceNames[name]+' · '+label)
   }
@@ -54,6 +55,7 @@ export function releaseReport(c:Candidate,status:ReturnType<typeof evaluate>){
   grades:status.rows.map(({name,complete,total,pending,changed,excluded,aliasOpen})=>
    ({name,complete,total,pending,changed,excluded,aliasOpen})),
   blocks,deviceChecks:impact?'impact':'full',deferred:[],...(impact?{impact}:{}),
+  ...(!impact?{safariEntry:status.hardware.includes('iphone-browser')?[]:[...safariEntry]}:{}),
   automatic:suites.filter(s=>!status.automatic.includes(s)),
   services:realChecks.filter(s=>!status.external.includes(s)),
   devices:phones.filter(s=>!status.hardware.includes(s))

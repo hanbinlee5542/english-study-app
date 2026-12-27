@@ -5,6 +5,11 @@ import {planExclusions} from './beta-verification.ts'
 // A narrow review is tied to BOTH blob IDs. A later change to the same
 // component cannot silently reuse this classification.
 const reviewed=new Map<string,Area[]>([
+ // iOS-only mic handoff, signal deadlines and Ready. The shared playback
+ // function, material, grading and typing paths were checked separately.
+ ['src/ui/Speak.tsx cfc79d531443037fc93ad0f141a128745feb1435 8c67e308da0cf0dd707e25a92593745d7a11aed3',['iphoneVoice']],
+ ['src/voice.ts 72058828e76d7fa4862200ce18c64da185233ad4 c71987a9e05469872f75c7d300d5e9eff1598266',['iphoneVoice']],
+ ['src/media/buffer.ts 61dbd91a4f48bf9c9ae87b6bf7b7db8d8bac5956 62e5c21c9cbd984236468fcbfd133b08b405a03d',['iphoneVoice']],
  // P02 removes only implicit spelling clues, not eligibility, grading or storage.
  ['src/domain/catalog.ts d4275b58c449ff51085fcb2472cd756f8776e459 2071fc3754b5d8576d055cfb9b7a791bf8b20274',['hints']],
  ['src/domain/plan.ts 0377ace0c5f6ccd95a4a6fd8bd66a2a32af6a1ec b2e3164df00bbc097ea17ad68a5d500715891340',['hints']],

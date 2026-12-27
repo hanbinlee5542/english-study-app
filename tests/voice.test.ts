@@ -1,5 +1,5 @@
 import {afterEach,it,expect,vi} from 'vitest'
-import {say,silence,speechParts,recognitionCue} from '../src/voice'
+import {say,silence,speechParts,recognitionCue,prepareRecognition} from '../src/voice'
 import {initialProfile} from '../src/domain/model'
 
 const {prefs}=initialProfile()
@@ -18,6 +18,38 @@ function setup(){
 }
 afterEach(()=>{if(typeof window!=='undefined')silence();vi.useRealTimers();vi.unstubAllGlobals()})
 const pulse=(start:number,len:number)=>({charIndex:start,charLength:len,name:'word'} as SpeechSynthesisEvent)
+it('V06 Apple keeps the initial mic gesture direct and resets the speech route only on a requested retry',async()=>{
+ const active=setup()
+ Object.assign(window,{navigator:{userAgent:'iPhone'}})
+ Object.assign(SpeechSynthesisUtterance.prototype,{volume:1})
+ expect(prepareRecognition()).toBeUndefined()
+ expect(window.speechSynthesis.cancel).not.toHaveBeenCalled()
+ expect(active).toHaveLength(0)
+ const next=prepareRecognition(true)
+ expect(active).toHaveLength(1)
+ expect(active[0]).toMatchObject({text:'Ready.',volume:0,lang:'en-US',voice:{localService:true}})
+ active[0].onend!(pulse(0,0))
+ expect(await next).toBe(true)
+ const cancelled=prepareRecognition(true)
+ const late=active[1].onend!.bind(active[1])
+ silence()
+ late(pulse(0,0))
+ expect(await cancelled).toBe(false)
+ const stuck=prepareRecognition(true)
+ await vi.advanceTimersByTimeAsync(2600)
+ expect(await stuck).toBe(false)
+ expect(vi.getTimerCount()).toBe(0)
+})
+it('V06 never uses a network voice for preparing recognition or primes non-Apple microphones',async()=>{
+ const active=setup()
+ Object.assign(SpeechSynthesisUtterance.prototype,{volume:1})
+ Object.assign(window,{navigator:{userAgent:'iPhone'}})
+ Object.assign(window.speechSynthesis,{getVoices:()=>[{lang:'en-US',localService:false,voiceURI:'cloud'}]})
+ expect(await prepareRecognition(true)).toBe(true)
+ Object.assign(window,{navigator:{userAgent:'Android'}})
+ expect(prepareRecognition(true)).toBeUndefined()
+ expect(active).toHaveLength(0)
+})
 it('V02 V04 T01 — read chunks in sequence, highlight words, omit playback waits and count over a minute',async()=>{
  const active=setup()
  const onWord=vi.fn()

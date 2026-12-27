@@ -67,7 +67,7 @@ select ${quote(name)},${quote(release.app+' · '+note)} from changed returning a
    'trial',title+' 시험')
  }
  if(action!=='publish'||!status.ready)throw Error('업데이트 개방 조건 미충족')
- return change(`live=trial,report=(report-'upcoming'-'rollback'-'paused')||${json(report)}||
+ return change(`live=trial,report=(report-'upcoming'-'rollback'-'paused'-'impact'-'safariEntry')||${json(report)}||
    case when live is null then '{}'::jsonb else jsonb_build_object('rollback',report-'quotaBlocked'-'upcoming'-'rollback') end`,
    `${guard} and trial=${target} and report->'upcoming'->>'candidateId'=${quote(localid)}
    and ${stagedPlan(true,report)}

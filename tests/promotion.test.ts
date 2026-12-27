@@ -5,7 +5,8 @@ import '../src/content/forms'
 import {decodeLessons,decodeTextPack} from '../src/content/lessons'
 import {levels,initialConfig,initialProfile,emptyMeta,skillOf,type Attempt,type Item,type Task,type Config,type Profile} from '../src/domain/model'
 import {meetsTarget,promotionFor,rateText} from '../src/domain/promotion'
-import {filterItems,plan,question,suggested} from '../src/domain/plan'
+import {courseTypes,filterItems,plan,question,suggested,typesForLevel} from '../src/domain/plan'
+import {pendingLesson} from '../src/domain/lessonQueue'
 import {begin,edit,next,setSession,submit} from '../src/domain/session'
 import {verify} from '../src/domain/backup'
 import {manualChange} from '../src/domain/manualMastery'
@@ -25,7 +26,7 @@ it('counts each validated sense or sentence once across all eight levels',()=>{
  expect(entries.filter(i=>materialState(i)!=='verified'||receipts.get(unitKey(i))?.stamp!==contentStamp(i))).toHaveLength(0)
  expect(counts[0][0]).toBe(264)
  expect(counts.flat().reduce((n,total)=>n+total,0)).toBe(42999)
- expect(stages[0].current.areas.map(s=>s.skill)).toEqual([0,1,2,3])
+ expect(stages[0].current.areas.map(s=>s.skill)).toEqual([0,1,2])
  expect(stages.map(s=>s.grade)).toEqual([0,0,0,0,1,1,1,1])
  for(const stage of stages){
   for(const record of stage.records){
@@ -47,10 +48,12 @@ function mark(item:Item,type:Task,patch:Partial<Attempt>={}):Attempt{
 }
 const missed={rating:1,result:'wrong'} as const
 const tasks=suggested(1)
+// v1.1.0 issued four-area sets. Preserve those authored histories verbatim.
+const legacyTasks:Task[]=['choice','spelling','listen','speak']
 const ledger=(entries:Attempt[])=>Object.fromEntries(entries.map(a=>[a.id,a]))
 const practised=(entries:Attempt[])=>buildProgress(ledger(entries))
 function round(errors=0,count=264){
- return words.slice(0,count).map((i,n)=>mark(i,tasks[n%4],n<errors*4?missed:{}))
+ return words.slice(0,count).map((i,n)=>mark(i,legacyTasks[n%4],n<errors*4?missed:{}))
 }
 function choose(entries:Attempt[],changes:Partial<Config>={},meta:Profile['meta']={}){
  const config:Config={...initialConfig,grade:0,autoGrade:true,access:'verified',types:tasks,...changes}
@@ -58,7 +61,98 @@ function choose(entries:Attempt[],changes:Partial<Config>={},meta:Profile['meta'
    progress:practised(entries),meta,size:config.size,ratio:config.review,grade:config.grade,now:1e10})
 }
 
-it('requires all 264 senses and 95% separately in every area, ignoring hints and duplicates',()=>{
+it('FB-006 replays 264/264 with zero speech or poor speech, without lowering the listening requirement',()=>{
+ const spoken=round().map((a,n)=>a.type==='speak'?{...a,type:n%8===3?'repeat' as const:'speak' as const,...missed}:a)
+ const noVoice=words.map((i,n)=>mark(i,n<50?'listen':n%2?'choice':'spelling'))
+ for(const entries of [noVoice,spoken]){
+  const progress=practised(entries)
+  const state=promotionFor(baseItems,progress,1)
+  expect(state.records[0].seen.size).toBe(264)
+  expect(state.grade).toBe(1)
+  expect(state.records[0].areas.map(a=>a.skill)).toEqual([0,1,2])
+  expect(progress.all).toEqual(entries)
+  expect(choose(entries,{grade:1}).rows.every(row=>skillOf[row.type]!==3)).toBe(true)
+ }
+ const low=noVoice.map((a,n)=>n<3?{...a,...missed}:a)
+ const blocked=promotionFor(baseItems,practised(low),1)
+ expect(blocked.grade).toBe(0)
+ expect(blocked.current.areas.filter(a=>!meetsTarget(a)).map(a=>[a.skill,a.correct,a.latest.size])).toEqual([[2,47,50]])
+ expect(choose(low,{focus:'boost'}).rows.map(r=>r.type)).toEqual(Array(3).fill('listen'))
+})
+
+it('FB-006 lets the last unseen item complete the course without a microphone',()=>{
+ const config:Config={...initialConfig,grade:0,access:'verified',types:tasks,focus:'remaining',size:1,remainingTotal:1}
+ const entries=words.slice(0,263).map((item,i)=>mark(item,(['choice','spelling','listen'] as const)[i%3]))
+ const {p,id}=start(entries,config)
+ expect(skillOf[p.sessions[id].queue[0].type]).not.toBe(3)
+ const solved=verify(answerThenNext(p,id))
+ expect(promotionFor(baseItems,buildProgress(solved.attempts),1).grade).toBe(1)
+})
+
+it('FB-006 handles stored recommended types and pending speech without editing past answers or explicit speech',()=>{
+ const prefs={...initialConfig,grade:0,types:legacyTasks}
+ expect(courseTypes(prefs)).toEqual(tasks)
+ expect(courseTypes({...prefs,manualTypes:true})).toEqual(legacyTasks)
+ expect(typesForLevel(prefs,2).types).toEqual(suggested(2))
+ const queue=words.slice(0,3).map(i=>question(i,'speak',baseItems))
+ const s=begin('이전 추천',queue,'endless',[],legacyTasks,0)
+ s.criteria={...prefs,access:'verified',size:0,manualTypes:false}
+ const p=submit(edit(setSession(initialProfile(),s),s.id,{draft:words[0].en}),s.id,queue[0].id,words[0])
+ const state=pendingLesson(p.sessions[s.id],p,baseItems,Date.now())
+ expect(state.queue[0]).toEqual(queue[0])
+ expect(state.queue.slice(1).map(q=>[q.type,q.sense])).toEqual(queue.slice(1).map(q=>['spelling',q.sense]))
+ expect(state.types).toEqual(tasks)
+ expect(pendingLesson(state,p,baseItems,Date.now())).toBe(state)
+ const more=verify(next(p,s.id,p.sessions[s.id].submitted!,baseItems))
+ expect(more.sessions[s.id].queue.length).toBeGreaterThan(3)
+ expect(more.sessions[s.id].queue.slice(1).every(q=>skillOf[q.type]!==3)).toBe(true)
+ expect(more.attempts).toEqual(p.attempts)
+ const direct={...s,criteria:{...s.criteria,manualTypes:true}}
+ expect(pendingLesson(direct,p,baseItems,Date.now())).toBe(direct)
+ const selected=choose([],{types:['speak','repeat'],manualTypes:true})
+ expect(selected.rows.map(row=>row.type)).toEqual(Array(5).fill(['speak','repeat']).flat())
+})
+
+it('FB-006 never schedules a due or historical microphone prompt unless explicitly requested',()=>{
+ const past=round().map(a=>a.type==='speak'?{...a,...missed}:a)
+ const missedHere=nextWords.slice(0,10).map(i=>mark(i,'repeat',missed))
+ for(const size of [0,10]){
+  const auto=choose([...past,...missedHere],{grade:1,size,manualTypes:false,types:legacyTasks})
+  expect(auto.previous).toBe(0)
+  expect(auto.rows.length).toBe(10)
+  expect(auto.rows.every(r=>skillOf[r.type]!==3)).toBe(true)
+ }
+ const manualRatio=plan({pool:nextWords.slice(0,10),progress:practised(missedHere),meta:{},size:10,
+  types:tasks,ratio:100,recommended:true,grade:1,now:1e10})
+ expect(manualRatio.rows).toHaveLength(10)
+ expect(manualRatio.rows.every(r=>skillOf[r.type]!==3)).toBe(true)
+})
+
+it('a chosen starting grade advances each level from its own history, independently of a C1 diagnosis',()=>{
+ const first=practised(round())
+ for(const assessed of [0,5]){
+  const course=promotionFor(baseItems,first,1,assessed,0)
+  expect(course).toMatchObject({selected:0,start:0,grade:1,manual:true,advanced:true,automaticGrade:assessed===0?1:5})
+  expect(course.records[0].seen.size).toBe(264)
+  expect(course.current.seen.size).toBe(0)
+  expect(promotionFor(baseItems,first,2,assessed,0).grade).toBe(0)
+  expect(promotionFor(baseItems,first,1,assessed,null).grade).toBe(course.automaticGrade)
+ }
+ const a1=nextWords.map((item,i)=>mark(item,tasks[i%3]))
+ const both=practised([...round(),...a1])
+ expect(promotionFor(baseItems,both,1,5,0).grade).toBe(2)
+ expect(promotionFor(baseItems,both,1,5,1).grade).toBe(2)
+ expect(promotionFor(baseItems,both,1,5,null).grade).toBe(5)
+ expect(promotionFor(baseItems,practised(a1),1,5,0).grade).toBe(0)
+ expect(promotionFor(baseItems,practised(a1),1,5,1).grade).toBe(2)
+ for(const level of [5,6,7,8]){
+  const course=promotionFor(baseItems,both,level,5,0)
+  expect(course).toMatchObject({start:1,selected:0,advanced:false,grade:1})
+  expect(course.records[0].passedAt).toBeUndefined()
+ }
+})
+
+it('requires all 264 senses and 95% separately in every required area, ignoring hints and duplicates',()=>{
  const trials=round(0,263)
  const last=words.at(-1)!
  const stillMissing=[...trials,mark(last,'speak',{retry:1}),mark(last,'speak',{assessment:true}),
@@ -68,25 +162,25 @@ it('requires all 264 senses and 95% separately in every area, ignoring hints and
  expect(incomplete.areas.every(meetsTarget)).toBe(true)
  expect(incomplete.passedAt).toBeUndefined()
  const all=round()
- for(let i=0;i<4;i++)all[i*4+3].hint=true
+ for(let i=0;i<4;i++)all[i*4+2].hint=true
  const state=promotionFor(baseItems,practised(all),1)
  expect(state.grade).toBe(0)
- expect(state.current.areas.map(a=>a.correct)).toEqual([66,66,66,62])
+ expect(state.current.areas.map(a=>a.correct)).toEqual([66,66,62])
  expect(rateText(62,66)).toBe('93.9%')
  expect(rateText(9499,10000)).toBe('94.9%')
  expect(rateText(261,264)).toBe('98.9%')
- expect(choose(all,{focus:'boost'}).rows.map(r=>r.type)).toEqual(Array(4).fill('speak'))
- expect(choose(all).rows.slice(0,4).every(r=>r.type==='speak')).toBe(true)
- const improved=promotionFor(baseItems,practised([...all,mark(words[3],'speak')]),1)
+ expect(choose(all,{focus:'boost'}).rows.map(r=>r.type)).toEqual(Array(4).fill('listen'))
+ expect(choose(all).rows.slice(0,4).every(r=>r.type==='listen')).toBe(true)
+ const improved=promotionFor(baseItems,practised([...all,mark(words[2],'listen')]),1)
  expect(improved.grade).toBe(1)
- expect(improved.records[0].areas[3].correct).toBe(63)
+ expect(improved.records[0].areas[2].correct).toBe(63)
 })
 
 it('a later independent answer replaces the score, not the error history or an earned grade',()=>{
  const entries=round(3)
  const scores=practised(entries)
  const wordsOnly=promotionFor(baseItems,scores,1)
- expect(wordsOnly.records[0].areas.map(a=>[a.correct,a.latest.size])).toEqual(Array(4).fill([63,66]))
+ expect(wordsOnly.records[0].areas.map(a=>[a.correct,a.latest.size])).toEqual(Array(3).fill([63,66]))
  expect(wordsOnly.grade).toBe(1)
  expect(promotionFor(baseItems,scores,2).grade).toBe(0)
  expect(promotionFor(baseItems,scores,3).grade).toBe(0)
@@ -107,7 +201,7 @@ it('requires 20 distinct evaluations per available area and stops at the final g
  const completed=round(0,264).map(a=>({...a,type:'spelling' as const}))
  const state=promotionFor(baseItems,practised(completed),1)
  expect(state.grade).toBe(0)
- expect(state.current.areas.map(s=>s.latest.size)).toEqual([0,264,0,0])
+ expect(state.current.areas.map(s=>s.latest.size)).toEqual([0,264,0])
  const fewer=stages[1].records[6]
  const attempts:Attempt[]=[]
  for(const item of fewer.units.values())for(const type of ['choice','spelling','listen','speak','order'] as const)attempts.push(mark(item,type))
@@ -145,7 +239,7 @@ it('keeps 60:20:20, rotates old errors even after correction, and gives spare se
 it('the last unattempted meaning survives another meaning of hot being due or manually completed',()=>{
  const hot=words.find(i=>i.en==='hot'&&i.ko==='뜨거운')!
  const warm=words.find(i=>i.en==='hot'&&i.ko==='더운')!
- const remaining=words.filter(i=>unitKey(i)!==unitKey(warm)).map((i,n)=>mark(i,tasks[n%4]))
+ const remaining=words.filter(i=>unitKey(i)!==unitKey(warm)).map((i,n)=>mark(i,tasks[n%tasks.length]))
  remaining.push(mark(hot,'spelling',missed))
  const meta={[hot.id]:{...emptyMeta(),...manualChange(undefined,hot,4)}}
  for(const data of [{},meta]){
@@ -172,7 +266,7 @@ it('a sequence of five-question batches reaches every sense and balances actual 
  }
  const completed=promotionFor(baseItems,practised(entries),1)
  expect(completed.records[0].seen.size).toBe(264)
- expect(completed.records[0].areas.map(a=>a.latest.size)).toEqual([66,66,66,66])
+ expect(completed.records[0].areas.map(a=>a.latest.size)).toEqual([88,88,88])
  expect(completed.grade).toBe(1)
 })
 
@@ -240,6 +334,24 @@ it('issues only one page at a time, with no repeat when crossing page boundaries
  expect(new Set(set.queue.map(q=>q.item+'|'+q.sense)).size).toBe(23)
  expect(set.queue.some(q=>q.retry)).toBe(false)
 })
+it('an older manual endless set refills from the promoted grade without changing other levels',()=>{
+ const config:Config={...initialConfig,grade:0,autoGrade:false,access:'verified',types:tasks,size:0}
+ const {id,p}=start(round(),config)
+ p.prefs.config=config
+ p.prefs.assessed=5
+ let state=p
+ for(let n=0;n<10&&state.sessions[id].total===10;n++)state=answerThenNext(state,id)
+ const synced=verify(state)
+ const session=synced.sessions[id]
+ const course=promotionFor(baseItems,buildProgress(synced.attempts),1,5,0)
+ expect(session.criteria).toMatchObject({grade:1,autoGrade:true})
+ const more=session.queue.slice(10)
+ expect(more).toHaveLength(10)
+ expect(more.every(q=>course.current.units.has(course.keyFor(q)!)&&skillOf[q.type]!==3)).toBe(true)
+ expect(synced.prefs.config.grade).toBe(0)
+ expect(synced.prefs.assessed).toBe(5)
+})
+
 it('keeps an endless refill at 6/2/2 even when a failed earlier question triggers an extra retry',()=>{
  const entries=round(3).concat(nextWords.slice(0,20).map(item=>mark(item,'choice')))
  const config:Config={...initialConfig,grade:1,autoGrade:true,access:'verified',types:tasks,size:0}
@@ -270,6 +382,8 @@ it('can deal every verified meaning and sentence exactly once across all 56 stag
    expect(result.rows.length,key).toBe(grade.units.size)
    const unique=new Set(result.rows.map(row=>unitKey(row.item)))
    expect(unique.size,key).toBe(grade.units.size)
+   expect(result.rows.every(row=>skillOf[row.type]!==3),key).toBe(true)
+   expect(grade.areas.every(area=>area.skill!==3),key).toBe(true)
    const issued=new Set<number>()
    for(const row of result.rows){
     const skill=skillOf[row.type]

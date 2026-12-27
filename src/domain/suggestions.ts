@@ -1,4 +1,4 @@
-import { grades, levels, type Config, type Item } from './model'
+import { grades, levels, type Config, type Item, type Profile } from './model'
 import {subtopics} from '../content/subtopics'
 import { filterItems, useable } from './plan'
 
@@ -10,13 +10,13 @@ export type Suggestion = {
 
 // A suggestion changes one condition and never changes the question types. Verify its
 // item count using the same sense-aware filter that will run after the learner selects it.
-export function suggestChanges(bank:Item[], config:Config, available:number):Suggestion[] {
+export function suggestChanges(bank:Item[], config:Config, available:number,meta?:Profile['meta']):Suggestion[] {
   const {level,grade,size,types,query,topic}=config
   if(available>=(size||1))return []
   const current=bank.filter(item=>item.level===level)
   const out:Suggestion[]=[]
   function candidate(label:string,change:Suggestion['change']) {
-    const pool=filterItems('level' in change?bank:current,{...config,...change})
+    const pool=filterItems('level' in change?bank:current,{...config,...change},meta)
     if(pool.length<=available||!types.every(t=>pool.some(i=>useable(i,t))))return
     const count=size?Math.min(size,pool.length):pool.length
     return {label,change,count}

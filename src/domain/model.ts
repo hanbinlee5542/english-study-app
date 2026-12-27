@@ -67,6 +67,7 @@ export function emptyMeta():Meta{
 export const blankLimit=5
 const questionSchema=z.object({
  edition:z.optional(intBetween(1,65535)),
+ practiceCompleted:z.optional(z.literal(true)),
  personal:z.optional(z.object({en:filled,ko:filled})),
  id:key,item:key,sense:optionalText,cue:optionalText,type:task,retry:intBetween(0,2),choices:textList,words:z.array(index),gap:index,gapLength:z.optional(intBetween(2,blankLimit)),backup:z.optional(task)
 })

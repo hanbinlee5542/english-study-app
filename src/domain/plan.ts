@@ -14,7 +14,7 @@ import {chooseBlank} from './blank'
 import { asWords } from './normalize'
 import {searchText} from './search'
 import {hasPicture} from '../content/pictureNames'
-import {rotation,suggested,useable} from './taskSupport'
+import {automaticMix,needsMic,rotation,suggested,useable} from './taskSupport'
 export {suggested,useable} from './taskSupport'
 
 export function shuffle<T>(input:T[]){
@@ -55,9 +55,19 @@ export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:nu
  const cue=type==='dictate'?dictationCue(item,bank):undefined
  return {...prompt(item,type,retry),...(cue?{cue}:{}),choices,words,...blank}
 }
+// Only the particular meaning the learner deliberately reopened is exempt.
+// This flag is never inherited by an automatic retry.
+export function practiceQuestion(q:Question,item:Item,meta:Record<string,Meta>):Question{
+ return manuallyCompleted(meta,item)?{...q,practiceCompleted:true}:q
+}
 export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,previous?:number,available?:number,adjusted:boolean,replaced:number,scheduled:number}
 
 export function plan(options:Planning):StudyPlan{
+ const cfg=options.scope
+ if(options.types.some(needsMic)&&(options.recommended||cfg?.focus||cfg?.manualTypes===false)){
+  const allowed=options.types.filter(t=>!needsMic(t))
+  options={...options,types:allowed.length?allowed:suggested(cfg?.level??options.pool[0]?.level??1)}
+ }
  const course=coursePlan(options)
  if(course)return course
  const {pool,types,size,ratio,progress,meta,grade,recommended=false,now=Date.now(),scope,prior=[]}=options
@@ -85,7 +95,7 @@ export function plan(options:Planning):StudyPlan{
    const previous=recordedSense(i.id,entry.attempts.at(-1)?.sense)??i.senses?.[0]?.ko
    if(previous&&manuallyCompleted(meta,inSense(i,previous)))continue
    if(previous&&allowed.has(i.id)&&!allowed.get(i.id)!.has(previous))continue
-   const possible=recommended&&useable(i,entry.last)?[entry.last]:selection(i).filter(t=>skillOf[t]===entry.skill)
+   const possible=recommended&&!needsMic(entry.last)&&useable(i,entry.last)?[entry.last]:selection(i).filter(t=>skillOf[t]===entry.skill)
    if(!possible.length)continue
    if(previous&&(scope||recommended))source.set(i.id,inSense(i,previous))
    due.push(entry)
@@ -171,6 +181,7 @@ export function testQuestion(bank:Item[],grade:number,used:string[]):Question{
 export const recommendedTypes=(level:number):Task[]=>level===1?['choice','spelling','meaning']:level===2?['choice','order','blank','spelling']:['choice','blank','order','write']
 
 export function courseTypes(c:Config){
+ if(c.types.some(needsMic)&&automaticMix(c))return suggested(c.level)
  const original=recommendedTypes(c.level)
  const manual=c.manualTypes??(original.length!==c.types.length||!original.every((t,i)=>c.types[i]===t))
  return !manual&&!c.size&&c.review===-1&&!c.topic&&!c.query.trim()?suggested(c.level):c.types
@@ -180,7 +191,8 @@ export function courseTypes(c:Config){
 // Older profiles only stored the list, so keep any non-default selection.
 export function typesForLevel(config:Config,level:number){
  const defaults=recommendedTypes(config.level)
- const manual=config.manualTypes??(defaults.length!==config.types.length||!defaults.every((t,n)=>t===config.types[n]))
- const balanced=config.types.includes('speak')&&config.types.includes('listen')
+ const isDefault=defaults.length===config.types.length&&defaults.every((t,n)=>t===config.types[n])
+ const manual=!automaticMix(config)&&(config.manualTypes??!isDefault)
+ const balanced=config.types.includes('listen')
  return {level,types:manual?config.types:balanced?suggested(level):recommendedTypes(level),manualTypes:manual}
 }

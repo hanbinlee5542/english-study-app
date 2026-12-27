@@ -1,4 +1,4 @@
-import {type Item,type Task,type Question} from './model'
+import {type Item,type Task,type Question,type Config} from './model'
 import {canStudy} from './validation'
 import {asWords} from './normalize'
 import {hasPicture} from '../content/pictureNames'
@@ -31,7 +31,19 @@ export const useable=(item:Item,type:Task)=>{
  }
 }
 
-// Only tasks with an automatically scored outcome can establish a skill.
-// Picture descriptions depend on self assessment.
-export const suggested=(level:number):Task[]=>level===1?['choice','spelling','listen','speak']:
- level===2?['choice','spelling','listen','speak','order','blank']:['choice','write','listen','speak','blank','order']
+export const needsMic=(t:Task)=>t==='speak'||t==='repeat'
+
+// Every recommended course and every required promotion skill is available
+// without recording. Speech remains available through explicit practice.
+export const suggested=(level:number):Task[]=>level===1?['choice','spelling','listen']:
+ level===2?['choice','spelling','listen','order','blank']:['choice','write','listen','blank','order']
+
+export function automaticMix(c:Pick<Config,'level'|'types'|'manualTypes'|'focus'>){
+ if(c.focus||c.manualTypes===false)return true
+ if(c.manualTypes===true)return false
+ // Older recommended lists predate the manualTypes flag. Do not change a
+ // custom combination just because it happens to contain a speaking task.
+ const old=suggested(c.level)
+ old.splice(3,0,'speak')
+ return c.types.length===old.length&&old.every((type,n)=>c.types[n]===type)
+}

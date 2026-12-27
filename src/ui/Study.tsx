@@ -14,6 +14,7 @@ import {hintsFor} from '../domain/hints'
 import {spellingPrompt} from '../domain/p02'
 import {recordedItem} from '../domain/senses'
 import {manuallyCompleted} from '../domain/manualMastery'
+import {needsMic} from '../domain/taskSupport'
 import {question,useable} from '../domain/plan'
 import {previewNotice} from '../domain/validation'
 import {dictationCue,pronunciationExample} from '../domain/catalog'
@@ -25,7 +26,7 @@ import {legacyScene,pictureData} from '../content/scenes'
 import {Picture} from './Picture'
 import {useExplanation,useStudyBack} from './useExplanation'
 import {watchAnswerViewport} from './answerViewport'
-import {PromotionResult} from './PromotionCard'
+import {PromotionNotice,PromotionResult} from './PromotionCard'
 
 function FeedbackScroll({region,id}:{region:RefObject<HTMLDivElement|null>,id:string}){
  const [direction,setDirection]=useState<'down'|'up'|null>(null)
@@ -92,6 +93,8 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const submitButton=useRef<HTMLButtonElement>(null)
  const touchPress=useRef(false)
  const submittedAt=useRef(-Infinity)
+ // Exercise is keyed by question. A restored result must not celebrate again.
+ const [submittedHere,setSubmittedHere]=useState(false)
  const region=useRef<HTMLDivElement>(null)
  const feedbackId=useId()
  const textarea=useRef<HTMLTextAreaElement>(null)
@@ -161,7 +164,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   const type=q.type==='listen'?'choice':item.level<3?'spelling':'write'
   // An audio failure must not redraw a different set of answer choices.
   const replacement:Question=q.type==='listen'?{...q,id:uid(),type}:question(item,type,bank,q.retry)
-  const queue=s.queue.map(x=>x.id===q.id?{...replacement,backup:q.type}:x)
+  const queue=s.queue.map(x=>x.id===q.id?{...replacement,backup:q.type,practiceCompleted:q.practiceCompleted}:x)
   // A final transcript is the learner's own answer. Keep it editable on
   // fallback without revealing the prompt or charging a failed attempt.
   save({queue,draft:missingPicture||spoken?s.draft:'',order:[],activeSeconds:0})
@@ -174,6 +177,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     update(v=>next(v,s.id,a.id,bank))
    }else if(ready||reveal){
     submittedAt.current=performance.now()
+    setSubmittedHere(true)
     flushTime()
     update(v=>submit(v,s.id,q.id,item,reveal,Date.now(),bank))
     setHintPanel(false)
@@ -249,7 +253,9 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     <span>{taskLabel(q.type)}</span>{q.backup&&<span>대체 문제</span>}
      {reviewing&&<FeedbackScroll region={region} id={feedbackId}/>}
     </div>
-    {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId} panel={panel} dictionary={dictionary}/>:missingPicture?<div className="stack">
+    {reviewing?<Feedback q={q} item={item} a={a!} region={region} id={feedbackId} panel={panel} dictionary={dictionary}>
+     {submittedHere&&<PromotionNotice level={item.level} answer={a!.id}/>}
+    </Feedback>:missingPicture?<div className="stack">
      <h1>이 문제의 그림을 찾지 못했어요</h1>
      <p className="sub">그림 문제는 채점하지 않아요. 같은 표현을 글로 연습하거나 여기서 나갈 수 있어요.</p>
      {s.draft&&<div><small>작성 중인 답</small><p lang="en">{s.draft}</p></div>}
@@ -380,7 +386,7 @@ function AssessmentResult({s,log}:{s:Session,log:ReturnType<typeof recordsFor>})
   {!done&&<p>{s.total}문제 중 {log.length}문제를 풀었어요. {previous===null?'모두 풀어야 어휘 수준을 확인할 수 있어요.':'이전에 완료한 진단 결과를 유지해요.'}</p>}
   {done&&<p className="sub">단어 이해만 측정한 참고 등급이에요. 듣기와 말하기 실력은 평가하지 않았어요.</p>}
   {current&&(manual===null?<p className="sub">자동 추천에 이 결과를 사용할게요.</p>:<div className="stack tight">
-    <small>직접 선택한 어휘 수준은 {grades[manual]}예요. 자동 추천을 켜면 이번 진단 결과를 사용해요.</small>
+    <small>직접 선택한 시작 등급은 {grades[manual]}입니다. 자동 추천을 켜면 이번 진단 결과를 시작점으로 삼아요. 단계별 승급 기록은 유지돼요.</small>
     <button className="secondary" onClick={recommend}>진단 결과로 자동 추천 받기</button>
   </div>)}
  </>
@@ -396,6 +402,7 @@ export function Results(){
  const missed=stats.unresolved.flatMap(a=>{
    const base=items.get(a.item)
    const item=base&&recordedItem(base,a.sense)
+   if(needsMic(a.type)&&!s.types.some(needsMic))return []
    return item&&!manuallyCompleted(p.meta,item)&&useable(item,a.type)?[{item,type:a.type}]:[]
  })
  const notice=previewNotice(missed)

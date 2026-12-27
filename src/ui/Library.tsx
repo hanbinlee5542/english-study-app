@@ -93,7 +93,7 @@ export function Words(){
  const complete=useMemo(()=>list.filter(i=>state(i)>=4).length,[list,p.meta,progress])
  function practice(){
   const selected=shuffle(list.filter(i=>canStudy(i))).slice(0,10)
-  start('단어장 학습',selected.map((item,index)=>({item,type:index%2===0?'choice':item.level<3?'spelling':'order'})))
+  start('단어장 학습',selected.map((item,index)=>({item,type:index%2===0?'choice':item.level<3?'spelling':'order'})),undefined,true)
  }
  function clearAdvanced(keepFolder=false){
   setMax(25);if(!keepFolder)setFolder('');setTag('');setHide(false)
@@ -272,7 +272,7 @@ function WordSheet({item,usage,position,close,inspect,editing,setEditing}:Detail
    setEditing(null)
    close()
  }
- const focus=(type:Task)=>{close();start('집중 학습',[{item,type}])}
+ const focus=(type:Task)=>{close();start('집중 학습',[{item,type}],undefined,true)}
  if(m.deleted&&!editing)return <div className="stack">
   <p role="status">이미 삭제된 개인 자료예요.</p>
   <button className="secondary" onClick={close}>목록으로</button>

@@ -4,7 +4,7 @@ import {type Progress,first,independent} from './progress'
 import {inSense} from './senses'
 import {recordedSense} from './legacySenses'
 import {receipts,canStudy,unitKey} from './validation'
-import {suggested,useable} from './taskSupport'
+import {needsMic,suggested,useable} from './taskSupport'
 
 export type Area={
  skill:number
@@ -122,16 +122,20 @@ function replay(catalogue:Catalogue,progress:Progress,level:number){
   if(!record)continue
   const skill=skillOf[a.type]
   const area=record.areas.find(s=>s.skill===skill)
-  if(!area)continue
+  // Speech still covers the attempted meaning. It contributes neither a
+  // required score nor an automatic remediation obligation.
+  if(!area&&!needsMic(a.type))continue
   record.seen.add(key)
-  const prior=area.latest.get(key)
-  if(prior&&independent(prior))area.correct--
-  area.latest.set(key,a)
-  if(independent(a))area.correct++
-  if(a.result==='wrong'||a.result==='revealed'){
-   let errors=record.errors.get(key)
-   if(!errors){errors=new Map();record.errors.set(key,errors)}
-   errors.set(skill,a)
+  if(area){
+   const prior=area.latest.get(key)
+   if(prior&&independent(prior))area.correct--
+   area.latest.set(key,a)
+   if(independent(a))area.correct++
+   if(a.result==='wrong'||a.result==='revealed'){
+    let errors=record.errors.get(key)
+    if(!errors){errors=new Map();record.errors.set(key,errors)}
+    errors.set(skill,a)
+   }
   }
   if(!record.passedAt&&record.seen.size===record.units.size&&record.areas.every(meetsTarget)){
    record.passedAt=a
@@ -141,13 +145,21 @@ function replay(catalogue:Catalogue,progress:Progress,level:number){
  return records
 }
 
-export function promotionFor(bank:Item[],progress:Progress,level:number,assessed:number|null=null){
+export function promotionFor(bank:Item[],progress:Progress,level:number,assessed:number|null=null,selected:number|null=null){
  const catalogue=catalogueFor(bank,level)
  const records=replay(catalogue,progress,level)
- const start=Math.min(assessed??0,gradeLimit)
- // A missing opening grade is not a pass. Some longer stages begin at A1.
- const firstAvailable=records.find(r=>r.grade>=start&&r.units.size>0)
- let grade=firstAvailable?.grade??start
- while(grade<gradeLimit&&records[grade].passedAt&&records[grade+1].units.size)grade++
- return {level,grade,current:records[grade],records,keyFor:(row:Logged)=>keyFor(catalogue,row)}
+ // A selection is shared as a starting point, never as an upper bound.
+ // Resolve the track from this level's ledger. Never write a promotion back
+ // into the common preference, which would advance unrelated levels.
+ function track(from:number){
+  const firstGrade=Math.min(from,gradeLimit)
+  const start=records.find(r=>r.grade>=firstGrade&&r.units.size)?.grade??firstGrade
+  let grade=start
+  while(grade<gradeLimit&&records[grade].passedAt&&records[grade+1].units.size)grade++
+  return {start,grade}
+ }
+ const automatic=track(assessed??0)
+ const {start,grade}=selected===null?automatic:track(selected)
+ return {level,grade,start,selected,advanced:grade>start,automaticGrade:automatic.grade,manual:selected!==null,
+  current:records[grade],records,keyFor:(row:Logged)=>keyFor(catalogue,row)}
 }

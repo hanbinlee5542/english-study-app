@@ -4,9 +4,10 @@ import { type Profile, type Session, type Attempt, type Item,type Question,uid }
 import { recordedItem,senseSnapshot } from './senses'
 import { manuallyCompleted } from './manualMastery'
 import { asWords,check } from './grade'
-import { filterItems,plan,question,shuffle,testQuestion,useable } from './plan'
-import {promotionFor} from './promotion'
-import { buildProgress,dedupedAttempts,independent,summarize } from './progress'
+import {testQuestion} from './plan'
+import {independent} from './progress'
+import {autoRetry,completedQuestion,extend,lastRetries,pendingLesson,recordsFor,repeatQuestion} from './lessonQueue'
+export {recordsFor} from './lessonQueue'
 
 import { setSession } from './start'
 export { begin, setSession } from './start'
@@ -29,6 +30,7 @@ export function submit(p:Profile,id:string,qid:string,item:Item,reveal=false,now
  item=askedItem(item,q)
  const value=answer(s,item)
  if(q.id!==qid||q.item!==item.id||(!reveal&&!value))return p
+ if(s.mode!=='test'&&(!q.practiceCompleted||q.retry)&&manuallyCompleted(p.meta,item))return p
  // Two submissions can share a millisecond. The retry must always follow the first attempt.
  if(s.cursor>0){
   const previous=s.queue[s.cursor-1].id
@@ -52,46 +54,15 @@ export function adjust(p:Profile,id:string,rating:Attempt['rating']){
 export function finish(p:Profile,id:string,now=Date.now()){
  return edit(p,id,{finished:now})
 }
-export const recordsFor=(p:Profile,id:string)=>dedupedAttempts(p.attempts).filter(a=>a.session===id)
-function repeatQuestion(q:Question,retry:number){
- return {...q,id:uid(),retry,words:shuffle(q.words),choices:shuffle(q.choices)}
-}
-function extend(s:Session,bank:Item[],p:Profile,now:number){
- const config=s.criteria
- if(config?.access==='verified'&&config.grade!==null&&config.review===-1){
-   const progress=buildProgress(p.attempts)
-   const grade=config.autoGrade&&!config.focus&&!config.topic&&!config.query.trim()
-     ?promotionFor(bank,progress,config.level,p.prefs.assessed).grade:config.grade
-   const scope={...config,grade}
-   const onlyNew=config.focus==='remaining'
-   const pool=filterItems(bank,scope,onlyNew?undefined:p.meta)
-   const result=plan({bank,pool,types:s.types,size:onlyNew?20:10,ratio:-1,grade,
-     meta:p.meta,progress,now,scope,prior:s.queue,reserved:s.queue.slice(s.cursor+1)})
-   return result.rows.map(({item,type})=>question(item,type,bank,0,undefined,undefined,scope.access))
- }
- let available:Item[]
- if(config)available=filterItems(bank,config,p.meta)
- else{
-   const ids=new Set(s.pool)
-   available=bank.filter(i=>ids.has(i.id)&&s.types.some(t=>useable(i,t))).map(i=>recordedItem(i,s.poolSenses?.[i.id])).filter(i=>!manuallyCompleted(p.meta,i))
- }
- if(!available.length)return []
- const recent=new Set(available.length===1?[]:s.queue.slice(-Math.min(12,available.length-1)).map(q=>q.item))
- const notRecent=available.filter(i=>!recent.has(i.id))
- const pool=notRecent.length?notRecent:available
- const result=plan({pool,types:s.types,size:Math.min(pool.length,10),ratio:config?.review??-1,
-     meta:p.meta,grade:s.estimate,progress:buildProgress(p.attempts),now,scope:config,prior:s.queue})
- return result.rows.map(({item,type})=>question(item,type,bank,0,undefined,undefined,config?.access))
-}
 export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.now()):Profile{
- const s=p.sessions[id]
- if(!s||s.finished||s.submitted!==submitted)return p
+ const current=p.sessions[id]
+ if(!current||current.finished||current.submitted!==submitted)return p
+ let s=pendingLesson(current,p,bank,now)
  const a=p.attempts[submitted]
  if(!a||(a.result==='self'&&a.selfOK===undefined))return p
  const queue=[...s.queue]
  const q=queue[s.cursor]
  const cursor=s.cursor+1
- let pruned=false
  let {finalRound,estimate,total}=s
  if(s.mode==='test'){
    const records=recordsFor(p,id)
@@ -105,29 +76,15 @@ export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.n
     p={...p,prefs:{...p.prefs,updated:now,assessed:estimate,assessedAt:now}}
    }
  }else{
-  const completed=(question:Question)=>{
-   const m=p.meta[question.item]
-   if(!m||m.manual!==4&&!m.manualBySense?.length)return false
-   const base=bank.find(i=>i.id===question.item)
-   return !!base&&manuallyCompleted(p.meta,recordedItem(base,question.sense))
-  }
-  // Never remove answered questions. Prune at advance time so the learner can
-  // still undo completion while looking at the answer.
-  for(let n=queue.length-1;n>=cursor;n--){
-   if((s.mode==='endless'||queue[n].retry)&&completed(queue[n])){
-    if(!queue[n].retry)total--
-    queue.splice(n,1)
-    pruned=true
-   }
-  }
   const remaining=s.criteria?.focus==='remaining'
   if((s.mode==='endless'&&queue.length-cursor<=4)||(remaining&&queue.length===cursor&&total<(s.criteria?.remainingTotal??0))){
-    const more=extend(pruned?{...s,queue,total}:s,bank,p,now)
-    queue.push(...more)
-    total+=more.length
+    const batch=extend(s,bank,p,now)
+    if(batch.criteria!==s.criteria)s={...s,criteria:batch.criteria}
+    queue.push(...batch.questions)
+    total+=batch.questions.length
   }
   const failure=a.rating===1
-  if(!remaining&&!q.retry&&failure&&!finalRound&&!completed(q)){
+  if(!remaining&&!q.retry&&failure&&!finalRound&&autoRetry(s,q)&&!completedQuestion(p,q,bank)){
    let gap=0
    const different=new Set<string>()
    while(different.size<3&&gap<5&&cursor+gap<queue.length){
@@ -138,15 +95,10 @@ export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.n
   }
   if(!remaining&&cursor===queue.length&&!finalRound){
     finalRound=true
-    const {unresolved}=summarize(recordsFor(p,id))
-    for(const missed of unresolved){
-      const original=queue.find(t=>t.id===missed.qid)
-      if(!original||completed(original))continue
-      queue.push(repeatQuestion(original,2))
-    }
+    lastRetries(p,id,queue,bank)
   }
  }
  const done=cursor>=queue.length
- return setSession(p,{...s,updated:now,estimate,queue:!pruned&&queue.length===s.queue.length?s.queue:queue,finalRound,total,
+ return setSession(p,{...s,updated:Math.max(now,s.updated),estimate,queue:queue.length===s.queue.length?s.queue:queue,finalRound,total,
    ...(done?{finished:now}:{cursor,draft:'',order:[],hints:[],submitted:null,activeSeconds:0})})
 }

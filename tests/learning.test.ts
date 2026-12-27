@@ -224,7 +224,7 @@ it('L04, L05 preserves scarce picture slots and reports exact substitutions',()=
  expect(plan({...options,pool:items.slice(0,3)})).toMatchObject({fresh:3,reviews:0,replaced:0})
 })
 it('L04, L05 repeats the weighted beginner sequence and balances picture prompts without displacing reviews',()=>{
- const options={pool:bank,progress:buildProgress({}),meta:{},types:suggested(1),size:8,ratio:-1}
+ const options={pool:bank,progress:buildProgress({}),meta:{},types:suggested(1),size:suggested(1).length*2,ratio:-1}
  expect(plan(options).rows.map(r=>r.type)).toEqual([...suggested(1),...suggested(1)])
  const pool=bank.map((item,i)=>({...item,en:item.en+' works.',level:3,picture:i%2?'sun':undefined}))
  const types=['choice' as const,'describe' as const,'order' as const]

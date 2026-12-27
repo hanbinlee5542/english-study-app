@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef,useState } from 'react'
 import { Bell,Check, ChevronRight,Database, Download, GraduationCap, Headphones, Laptop, Moon, Palette, Sun, Timer, Trash2, Upload, UserRound, Volume2 } from 'lucide-react'
-import { useApp } from '../app'
+import { useApp, useCourse } from '../app'
 import {dateKey, initialProfile,grades,type Profile} from '../domain/model'
 import {downloadFile,verify} from '../storage/db'
 import {useOffline,refreshOffline,useStandalone} from '../storage/offline'
@@ -25,6 +25,9 @@ function Appearance(){
 }
 function Schedule(){
  const {profile:{prefs},changePrefs,notifyStored,setOverlay}=useApp()
+ const course=useCourse()
+ const shown=course.advanced?'승급 · '+grades[course.grade]:course.manual?
+   (course.selected===course.grade?'직접 선택 · ':'시작 · ')+grades[course.grade]:prefs.assessed!==null?grades[course.grade]:'진단 전'
  const [error,setError]=useState('')
  const [permission,setPermission]=useState(reminderPermission)
  const [requesting,setRequesting]=useState(false)
@@ -61,7 +64,7 @@ function Schedule(){
  return <section className="paper pad stack">
   <h2 tabIndex={-1} id="setting-study"><Timer/>학습</h2>
   <button className="spread pref-row" onClick={()=>setOverlay({type:'goal'})}>하루 학습 목표 <span>{prefs.goal}분<ChevronRight size={16}/></span></button>
-  <button className="spread pref-row" onClick={()=>setOverlay({type:'diagnosis'})}>어휘 실력 진단 <span>{prefs.assessed!==null?grades[prefs.assessed]:'진단 전'}<GraduationCap size={19}/></span></button>
+  <button className="spread pref-row" onClick={()=>setOverlay({type:'diagnosis'})}>어휘 실력 진단 <span>{shown}<GraduationCap size={19}/></span></button>
   <Toggle label="엄격하게 채점" checked={prefs.strict} note="입력 문제에서 대소문자와 구두점까지 확인해요." onChange={strict=>changePrefs({strict})}/>
   <Toggle label="학습 알림" checked={!!prefs.reminder} disabled={requesting||(!prefs.reminder&&blocked)} note={note} onChange={toggle}/>
   {prefs.reminder&&permission==='default'&&<button className="secondary" disabled={requesting} onClick={()=>toggle(true)}>이 기기에서 알림 허용</button>}

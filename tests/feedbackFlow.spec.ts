@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import { initialProfile, type Question } from '../src/domain/model'
+import { emptyMeta, initialProfile, type Question } from '../src/domain/model'
 import { begin, setSession } from '../src/domain/start'
 import { button, guest, restoreGuest } from './studySetup'
 
@@ -53,17 +53,22 @@ test('P02 — distinguish teacher and sir, accept a synonym and explain a differ
   expect(sent).toEqual([])
 })
 
-test('P02 — marking one meaning complete survives a refresh and skips only that meaning in endless practice', async ({ page }) => {
+for(const endless of [false,true]) {
+const mode=endless?'endless':'normal'
+test('P02 — marking one meaning complete immediately removes pending questions in '+mode, async ({ page }) => {
   const id = await resume(page, [
     ['hot', '뜨거운'], ['hot', '뜨거운'], ['hot', '더운'],
     ['teacher', '선생님'], ['sir', '선생님'], ['coffee', '커피'],
-  ], true)
+  ], endless)
   await answer(page, 'hot')
   const complete = button(page, '암기 완료')
   await complete.click()
   await expect(complete).toHaveAttribute('aria-pressed', 'true')
   await expect.poll(async () => (await guest(page)).meta['base-hot']?.manualBySense)
     .toContainEqual({ sense: '뜨거운', state: 4 })
+  await expect.poll(async () => (await guest(page)).sessions[id].queue.map(q=>q.id))
+    .toEqual(['question-0','question-2','question-3','question-4','question-5'])
+  if(!endless)await expect(page.locator('.study-nav strong')).toHaveText(/1 \/ 5/)
   await page.reload()
   await expect(complete).toHaveAttribute('aria-pressed', 'true')
   await button(page, '다음').click()
@@ -74,3 +79,34 @@ test('P02 — marking one meaning complete survives a refresh and skips only tha
   }).toEqual(['더운'])
   expect(Object.values((await guest(page)).attempts)).toHaveLength(1)
 })
+
+test('P02 — a completed, unsubmitted meaning never opens during '+mode+' resume', async ({page})=>{
+  const profile=initialProfile()
+  const pending=['뜨거운','더운'].map((sense,n):Question=>({
+    id:'old-'+n,item:'base-hot',sense,type:'spelling',retry:0,choices:[],words:[],gap:0,
+  }))
+  const session=begin('기존 학습',pending,endless?'endless':'normal',['base-hot'],['spelling'],0)
+  profile.sessions[session.id]={...session,draft:'old draft',hints:['글자'],activeSeconds:7}
+  profile.meta['base-hot']={...emptyMeta(),updated:session.started+1,manualBySense:[{sense:'뜨거운',state:4}]}
+  await restoreGuest(page,profile,session.id)
+  await expect(page.locator('.prompt')).toContainText('더운')
+  await expect(page.getByLabel('내 답')).toHaveValue('')
+  await expect(button(page,'힌트 보기')).toBeVisible()
+  await expect.poll(async()=> (await guest(page)).sessions[session.id]?.total).toBe(1)
+  await button(page,'학습 나가기').click()
+  await button(page,'저장하고 나가기').click()
+  await expect(button(page,'이어서 학습하기')).toBeVisible()
+  await page.reload()
+  await button(page,'이어서 학습하기').click()
+  await expect(page.locator('.prompt')).toContainText('더운')
+  await answer(page,'hot')
+  await expect(page.locator('.result-label')).toHaveClass(/correct/)
+  await button(page,'암기 완료').click()
+  await expect(button(page,'암기 완료')).toHaveAttribute('aria-pressed','true')
+  await button(page,'다음').click()
+  await expect(page.locator('.results')).toBeVisible()
+  await expect(page.locator('.results')).toContainText('1 / 1')
+  await expect(page.getByRole('button',{name:/미해결 .*문제 연습하기/})).toHaveCount(0)
+  await expect.poll(async()=>Object.keys((await guest(page)).attempts).length).toBe(1)
+})
+}

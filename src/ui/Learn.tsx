@@ -1,6 +1,6 @@
 import {lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react'
 import {ArrowUp,Check,ChevronDown,GraduationCap,Play,SlidersHorizontal, Sparkles, ChevronRight,Infinity as InfinityIcon} from 'lucide-react'
-import {useApp} from '../app'
+import {useApp,useCourse} from '../app'
 import {subtopics} from '../content/subtopics'
 import '../content/forms'
 import {acrossGrades,optionalMaterial,studyConfig} from '../domain/recommendation'
@@ -11,7 +11,6 @@ import {betaBuild,gradeLimit} from '../beta/edition'
 import {grades,gradeLabels,levels,taskLabel,taskTypes,type Config,type Task,topics,initialConfig} from '../domain/model'
 import {exampleForSet} from '../domain/selection'
 import {courseTypes,filterItems,plan,suggested,typesForLevel,useable} from '../domain/plan'
-import {promotionFor} from '../domain/promotion'
 import {PromotionCard} from './PromotionCard'
 import {suggestChanges,type Suggestion} from '../domain/suggestions'
 import { Toggle } from './primitives'
@@ -24,13 +23,13 @@ export function Learn(){
  const actions=useBarHeight<HTMLDivElement>('--actions-height')
  const c=useMemo(()=>({...p.prefs.config,types:courseTypes(p.prefs.config)}),[p.prefs.config])
  const all=!betaBuild&&acrossGrades(c)
- const course=promotionFor(bank,progress,c.level,p.prefs.assessed)
- const estimate=course.grade
- const grade=all?null:c.grade??estimate
+ const course=useCourse()
+ const estimate=course.automaticGrade
+ const grade=all?null:course.grade
  const optional=useMemo(()=>betaBuild?undefined:optionalMaterial(bank,c.level,grade),[bank,c.level,grade])
  const extras=optional?.pending?(optional.personal?'검토 중인 자료와 직접 추가한 표현':'검토 중인 자료'):optional?.personal?'직접 추가한 표현':''
  const expanded=!!extras&&c.access==='preview'
- const effective=useMemo(()=>studyConfig({...c,autoGrade:c.grade===null&&!all},estimate,expanded,all),[c,estimate,expanded,all])
+ const effective=useMemo(()=>studyConfig({...c,grade,autoGrade:!all},estimate,expanded,all),[c,grade,estimate,expanded,all])
  const levelsTitle=useRef<HTMLHeadingElement>(null)
  const settingsTitle=useRef<HTMLHeadingElement>(null)
  const summary=useRef<HTMLDivElement>(null)
@@ -77,7 +76,7 @@ export function Learn(){
   const item=id&&items.get(id)
   if(item&&p.meta[item.id]?.saved)return savedItem(item,p.meta[item.id])
  },[query,pool,added,items,p.meta])
- const preview=useMemo(()=>plan({bank,pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:c.grade??estimate,scope:effective}),[bank,pool,progress,p.meta,c,effective,estimate])
+ const preview=useMemo(()=>plan({bank,pool,progress,meta:p.meta,types:c.types,size:c.size,ratio:c.review,grade:grade??estimate,scope:effective}),[bank,pool,progress,p.meta,c,effective,estimate,grade])
  const count=preview.rows.length
  const group=subtopics.get(c.topic)
  const parent=group?.parent??c.topic
@@ -86,12 +85,12 @@ export function Learn(){
   if(!parent)return []
   const groups=[...subtopics.values()].filter(g=>g.parent===parent)
   if(!groups.length)return []
-  const all=group?filterItems(bank,{...effective,topic:parent}):pool
+  const all=group?filterItems(bank,{...effective,topic:parent},p.meta):pool
   return [{key:parent,label:parent+' 전체',count:all.length},...groups.map(g=>({
-   key:g.key,label:g.label,count:g===group?pool.length:filterItems(all,{...effective,topic:g.key}).length,
+   key:g.key,label:g.label,count:g===group?pool.length:filterItems(all,{...effective,topic:g.key},p.meta).length,
   }))]
- },[bank,c,effective,parent,group,pool])
- const example=useMemo(()=>exampleForSet(pool,preview.rows,c.grade??estimate,c.grade==null&&p.prefs.assessed==null&&!c.topic&&!c.query.trim()),[pool,preview.rows,c,estimate,p.prefs.assessed])
+ },[bank,c,effective,parent,group,pool,p.meta])
+ const example=useMemo(()=>exampleForSet(pool,preview.rows,grade??estimate,c.grade==null&&p.prefs.assessed==null&&!c.topic&&!c.query.trim()),[pool,preview.rows,c,estimate,grade,p.prefs.assessed])
  const supported=useMemo(()=>new Set(taskTypes.filter(t=>bank.some(i=>i.level===c.level&&useable(i,t)))),[bank,c.level])
  const incompatible=c.types.filter(t=>!supported.has(t))
  const setLevel=(level:number)=>change(typesForLevel(p.prefs.config,level))
@@ -100,7 +99,7 @@ export function Learn(){
   if(types.length)change({types,manualTypes:true})
  }
  const invalidSize=ownSize&&(!Number.isInteger(+sizeValue)||+sizeValue<1||+sizeValue>200)
- const suggestions=useMemo(()=>invalidSize?[]:suggestChanges(bank,effective,count),[bank,effective,count,invalidSize])
+ const suggestions=useMemo(()=>invalidSize?[]:suggestChanges(bank,effective,count,p.meta),[bank,effective,count,invalidSize,p.meta])
  const extra=useMemo(()=>{
   if(betaBuild||invalidSize||count>=(c.size||10))return
   if(!all&&c.grade===null&&!expanded){
@@ -108,10 +107,10 @@ export function Learn(){
    if(total>count)return {total,all:true}
   }
   if(!expanded&&extras){
-   const total=filterItems(bank,studyConfig(c,estimate,true,all),p.meta).length
+   const total=filterItems(bank,studyConfig({...c,grade},estimate,true,all),p.meta).length
    if(total>count)return {total,all:false}
   }
- },[bank,c,estimate,p.meta,all,expanded,extras,invalidSize,count])
+ },[bank,c,grade,estimate,p.meta,all,expanded,extras,invalidSize,count])
  const notice=expanded?previewNotice(preview.rows):''
  const applied=undo&&undo.expected===JSON.stringify(c)?undo:undefined
  const unavailable=c.types.filter(t=>!pool.some(i=>useable(i,t)))
@@ -131,7 +130,7 @@ export function Learn(){
   <div className="stack loose">
    {active.length>0&&<div className="paper pad">
     <h2>이어서 학습하기</h2>
-    {active.map(s=><button key={s.id} className="link-row" onClick={()=>go('study',s.id)}><Play size={18}/><span>{s.title}<small>{s.queue.slice(0,s.cursor).filter(q=>!q.retry).length}문제 완료</small></span><ChevronRight size={18}/></button>)}
+    {active.map(s=><button key={s.id} className="link-row" onClick={()=>go('study',s.id)}><Play size={18}/><span>{s.title}<small>{s.criteria?.grade!=null&&!s.criteria.focus&&grades[s.criteria.grade]+' · '}{s.queue.slice(0,s.cursor+Number(!!s.submitted)).filter(q=>!q.retry).length}문제 완료</small></span><ChevronRight size={18}/></button>)}
    </div>}
    <section>
     <div className="section-heading"><h2 ref={levelsTitle} tabIndex={-1}>학습 단계</h2><button className="text-action accent" onClick={()=>setOverlay({type:'diagnosis'})}><GraduationCap size={18}/> 실력 진단</button></div>
@@ -141,7 +140,7 @@ export function Learn(){
     </button>)}</div>
     <div className="paper level-sample">
      <label>어휘 수준
-      <span className="picker"><select value={all?-2:c.grade??-1} onChange={e=>{
+      <span className="picker"><select value={all?-2:course.manual?course.grade:-1} onChange={e=>{
        const choice=Number(e.target.value)
        change({grade:choice<0?null:choice,allGrades:choice===-2,access:'verified'})
       }}>

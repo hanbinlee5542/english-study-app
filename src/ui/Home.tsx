@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import { ArrowRight,CalendarDays, Check, ChevronRight, Clock3, Flame, ListChecks, Pencil, Play, Sparkles, BookOpen, Quote, CircleCheck } from 'lucide-react'
-import { useApp } from '../app'
+import { useApp, useCourse } from '../app'
 import { type Task, dateKey, shift,levels,duration,grades,gradeLabels, type Item } from '../domain/model'
 import {recordedItem} from '../domain/senses'
 import {manuallyCompleted} from '../domain/manualMastery'
@@ -10,6 +10,7 @@ import { plan,suggested,filterItems,useable } from '../domain/plan'
 import { dailyTime,streak } from '../domain/progress'
 import {dailyExpression,studyConfig} from '../domain/recommendation'
 import {promotionFor} from '../domain/promotion'
+import {needsMic} from '../domain/taskSupport'
 import { Listen,Save } from './primitives'
 import { QuickArt } from './Artwork'
 
@@ -22,11 +23,14 @@ const quick:{title:string,types:Task[],level:number}[]=[
 export function Home(){
  const {profile:p,go,active,start,bank,items,time,progress,setOverlay,notify}=useApp()
  const {prefs}=p
- const current=active[0]
  const level=prefs.config.level
- const course=promotionFor(bank,progress,level,prefs.assessed)
- const config=useMemo(()=>studyConfig({...prefs.config,types:suggested(level),size:10,topic:'',query:'',
-   autoGrade:prefs.config.grade===null},course.grade),[prefs.config,course.grade,level])
+ const course=useCourse()
+ // Keep an older lesson under Learn, but don't let it override a newly
+ // chosen grade on Home. Explicit reviews have no course grade.
+ const current=active.find(s=>s.criteria?.grade==null||
+    s.criteria.grade===course.grade)
+ const config=useMemo(()=>studyConfig({...prefs.config,types:suggested(level),manualTypes:false,size:10,topic:'',query:'',
+   grade:course.grade,autoGrade:true},course.grade),[prefs.config,course.grade,level])
  const grade=config.grade!
  const phrase=dailyExpression(bank,grade,new Date(time),p.meta)
  const goal=prefs.goal
@@ -39,15 +43,16 @@ export function Home(){
  const {current:days}=streak(progress.days,time)
  const due=progress.due(time).filter(t=>{
   const base=items.get(t.item)
-  return base&&!manuallyCompleted(p.meta,recordedItem(base,t.attempts.at(-1)?.sense))
+  return base&&!needsMic(t.last)&&!manuallyCompleted(p.meta,recordedItem(base,t.attempts.at(-1)?.sense))
  })
  const rec=useMemo(()=>plan({
   bank,pool:filterItems(bank,config,p.meta),progress,types:config.types,grade,meta:p.meta,ratio:config.review,size:10,
-  recommended:prefs.config.grade===null,now:time,scope:config,
+  recommended:true,now:time,scope:config,
  }),[progress,bank,p.meta,grade,config,prefs.config.grade,due.length])
- const gradeSource=prefs.config.grade!==null?'직접 선택한 '+grades[grade]:
+ const gradeSource=course.advanced?grades[grade]+' 승급':course.manual&&course.start!==course.selected?grades[grade]+'부터 시작':
+    course.manual?'직접 선택한 '+grades[grade]:
     grade===prefs.assessed?'진단 결과 '+grades[grade]:grades[grade]
- const reason=!rec.rows.length?gradeSource+' · 이 단계에서 검증을 마친 문제가 아직 없어요.':
+ const reason=!rec.rows.length?gradeSource+(course.current.units.size?' · 지금 자동으로 낼 문제가 없어요. 학습에서 조건을 바꿀 수 있어요.':' · 이 단계에서 검증을 마친 문제가 아직 없어요.'):
    rec.rows.length<10?gradeSource+' · 검증된 '+rec.rows.length+'문제만 연습해요.':
    rec.previous?gradeSource+' · 새 표현 '+rec.fresh+'개, 복습 '+(rec.reviews-rec.previous)+'개, 이전 오답 '+rec.previous+'개':
    rec.scheduled?gradeSource+' · 복습할 표현 '+rec.scheduled+'개를 담았어요.':
@@ -57,7 +62,7 @@ export function Home(){
  const title=current?.title??(level===1?gradeLabels[grade]+' 단어 익히기':levels[level-1]+' 연습하기')
  function choose(i:number){
    const choice=quick[i]
-   const grade=prefs.config.grade??promotionFor(bank,progress,choice.level,prefs.assessed).grade
+   const grade=promotionFor(bank,progress,choice.level,prefs.assessed,prefs.config.grade).grade
    const criteria={...config,grade,level:choice.level,types:choice.types,manualTypes:true}
    const set=plan({pool:filterItems(bank,criteria,p.meta),progress,types:choice.types,grade,meta:p.meta,ratio:config.review,size:10,scope:criteria})
    if(!set.rows.length){
@@ -86,7 +91,7 @@ export function Home(){
       <h2>{title}</h2>
       <div className="hero-meta">{current?<><span>{completed}문제 완료</span><span>{current.mode==='endless'?'무제한':'총 '+(current.criteria?.remainingTotal??current.total)+'문제'}</span></>:<>
        <span><BookOpen size={16}/>Lv. {level}</span><span><ListChecks size={17}/>{rec.rows.length}문제</span>{!!rec.rows.length&&<span><Clock3 size={15}/>약 {Math.ceil(rec.rows.length*(level>5?1:.5))}분</span>}</>}</div>
-      {!current&&<p className="reason">{reason}</p>}
+      {!current?<p className="reason">{reason}</p>:(course.manual||course.advanced)&&current.criteria?.grade===grade&&<p className="reason">{gradeSource}</p>}
       <button className="primary start" onClick={()=>current?go('study',current.id):rec.rows.length?start(title,rec.rows,config):go('learn','settings')}>
        <Play size={17} fill="currentColor" strokeWidth={1.4}/>{current?'이어서 학습하기':rec.rows.length?'학습 시작하기':'학습 조건 변경'}
       </button>

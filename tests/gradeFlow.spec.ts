@@ -118,12 +118,14 @@ test('G03 — mobile flow widens to verified grades separately from preview and 
  await page.goto('/#learn')
  await waitForOfflinePack(page)
  await level(page,8).click()
- // There is no Pre-A1 long-form course. Automatic placement uses its first
- // available grade, but a pinned empty grade must never silently broaden.
+ // A starting point below the available range explains the first available
+ // grade. It does not count the missing grade as passed or enable preview.
  await expect(page.getByLabel('어휘 수준').locator('option:checked')).toContainText('A1 기준')
  await expect(button(page,'10문제 시작하기')).toBeEnabled()
  await page.getByLabel('어휘 수준').selectOption('0')
- await expect(page.locator('.launchbar button')).toBeDisabled()
+ await expect(page.locator('.promotion')).toContainText('이 단계는 A1부터 자료가 있어요')
+ await expect(page.getByLabel('어휘 수준')).toHaveValue('1')
+ await expect(button(page,'10문제 시작하기')).toBeEnabled()
  await page.getByLabel('어휘 수준').selectOption('-1')
  await page.getByLabel('주제 직접 입력').fill('원두가 다 떨어져')
  await expect(page.locator('.launchbar button')).toBeDisabled()

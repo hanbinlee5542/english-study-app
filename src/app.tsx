@@ -8,10 +8,13 @@ import {baseItems,createLibrary} from './content/bank'
 import {type Prefs,type Item,type Meta,type Config,type Session,uid} from './domain/model'
 import {creditTime,StudyClock,type TimeTarget} from './domain/activity'
 import {buildProgress} from './domain/progress'
+import {promotionFor} from './domain/promotion'
 import {bookmark,isSavedSense} from './domain/senses'
 import {begin,setSession} from './domain/start'
+import {reconcileLessons} from './domain/lessonQueue'
+import {manuallyCompleted} from './domain/manualMastery'
 import {canStudy,materialState} from './domain/validation'
-import {question,testQuestion,type StudyPlan} from './domain/plan'
+import {practiceQuestion,question,testQuestion,type StudyPlan} from './domain/plan'
 import {silence} from './voice'
 import {clearPlaylist,makeList,rememberList,type PlayList} from './storage/player'
 import type {LocalSnapshot} from './storage/db'
@@ -55,7 +58,14 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
  const collect=useMemo(createLibrary,[])
  const bank=useMemo(()=>collect(storedProfile.meta),[collect,storedProfile.meta])
  const items=useMemo(()=>new Map(bank.map(i=>[i.id,i])),[bank])
- const profile=useMemo(()=>betaBuild?releaseView(storedProfile,items):storedProfile,[storedProfile,items])
+ const visible=useMemo(()=>betaBuild?releaseView(storedProfile,items):storedProfile,[storedProfile,items])
+ // Reconcile before mounting a prompt (including its sound and microphone).
+ // Apply the same queue to storage, retaining any records outside this edition.
+ const profile=useMemo(()=>reconcileLessons(visible,bank,items),[visible,bank,items])
+ useLayoutEffect(()=>{
+  if(profile===visible)return
+  update(p=>p!==storedProfile?p:{...p,sessions:{...p.sessions,...profile.sessions}})
+ },[profile,visible,storedProfile,update])
  useLayoutEffect(()=>{
   if(!betaBuild)return
   const access=runtime()
@@ -64,7 +74,13 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   return ()=>{access.flush=undefined;window.removeEventListener('dayling-pause',silence)}
  },[flush])
  const changePrefs=(patch:Partial<Prefs>)=>update(p=>({...p,prefs:{...p.prefs,...patch,updated:Date.now()}}))
- const changeMeta=(id:string,patch:Partial<Meta>,editing?:Meta)=>update(p=>editMeta(p,id,patch,editing))
+ const changeMeta=(id:string,patch:Partial<Meta>,editing?:Meta)=>update(p=>{
+  const changed=editMeta(p,id,patch,editing)
+  if(!('manual' in patch||'manualBySense' in patch))return changed
+  const current=betaBuild?releaseView(changed,items):changed
+  const cleaned=reconcileLessons(current,bank,items)
+  return cleaned===current?changed:{...changed,sessions:{...changed.sessions,...cleaned.sessions}}
+ })
  const notifyStored=(message:string)=>{
    if(temporary){notify('이 창에서만 유지돼요. 나가기 전에 기록을 백업하세요.');return}
    void flush().then(()=>notify(message)).catch(()=>{})
@@ -83,16 +99,18 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
   setOverlay(null)
   go('study',s.id)
  }
- function start(title:string,rows:StudyPlan['rows'],criteria?:Config){
+ function start(title:string,rows:StudyPlan['rows'],criteria?:Config,direct=false){
   try{
-   const eligible=rows.filter(({item})=>canStudy(item,criteria?.access))
+   const explicit=direct||!!criteria?.focus
+   const eligible=rows.filter(({item})=>canStudy(item,criteria?.access)&&(explicit||!manuallyCompleted(profile.meta,item)))
    if(!eligible.length){notify('지금 학습할 수 있는 문제가 없어요. 다른 표현을 골라 주세요.');return}
    const queue=eligible.map(({item,type,gap,gapLength})=>{
     // Even in a mixed review, a verified question has verified options.
     const access=criteria?.access??(materialState(item)==='verified'?'verified':'preview')
-    return question(item,type,bank,0,gap,gapLength,access)
+    const q=question(item,type,bank,0,gap,gapLength,access)
+    return explicit?practiceQuestion(q,item,profile.meta):q
    })
-   const s=begin(title,queue,criteria?.size===0?'endless':'normal',[],criteria?.types,criteria?.grade??profile.prefs.assessed??0)
+   const s=begin(title,queue,criteria?.size===0?'endless':'normal',[],criteria?.types,criteria?.grade??profile.prefs.config.grade??profile.prefs.assessed??0)
    if(criteria)s.criteria=criteria
    if(eligible.length<rows.length)notify('수정 중인 문제를 제외하고 '+queue.length+'문제를 시작해요.')
    launch(s)
@@ -168,6 +186,12 @@ export function Provider({initial,children,user=localAccount,temporary=false}:{i
  const value=useController(initial,user,temporary)
  return <Context.Provider value={value}>{children}</Context.Provider>
 }
+export function useCourse(){
+ const {bank,progress,profile:{prefs}}=useApp()
+ const {level,grade}=prefs.config
+ return useMemo(()=>promotionFor(bank,progress,level,prefs.assessed,grade),[bank,progress,level,prefs.assessed,grade])
+}
+
 export function useApp(){
  const ctx=useContext(Context)
  if(!ctx)throw Error('Missing provider')

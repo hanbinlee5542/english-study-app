@@ -1,9 +1,10 @@
 import {useListField,useListScroll} from './listView'
 import { ArrowRight, BookOpen, CheckCircle2,ChevronLeft, ChevronRight, ChevronDown, Clock3, Flame, ListChecks, Target, GraduationCap } from 'lucide-react'
-import { useApp } from '../app'
+import { useApp, useCourse } from '../app'
 import { monthDates,monthSelection,periods,statsFor } from '../domain/report'
 import {manuallyCompleted} from '../domain/manualMastery'
-import { grades,dateKey,duration,dateFormat,shift,skills,taskLabel,type Attempt } from '../domain/model'
+import {needsMic} from '../domain/taskSupport'
+import { grades,levels,dateKey,duration,dateFormat,shift,skills,taskLabel,type Attempt } from '../domain/model'
 import { summarize } from '../domain/progress'
 import {correction} from '../domain/review'
 import {previewNotice} from '../domain/validation'
@@ -19,6 +20,7 @@ function signed(n:number){return (n>0?'+':'')+n}
 const previousPeriod=['어제','지난주','지난달','지난해']
 export function Stats(){
  const {progress,items,profile:p,setOverlay}=useApp()
+ const course=useCourse()
  useListScroll()
  const [period,setPeriod]=useListField('period',1)
  const now=Date.now()
@@ -62,8 +64,13 @@ export function Stats(){
    <Focus weak={weak} period={period} key={period}/>
    <div className="paper pad stack">
     <h2>어휘 실력</h2>
-    <div className="grade-level"><GraduationCap size={34}/><strong>{p.prefs.assessed===null?'진단 전':grades[p.prefs.assessed]}</strong></div>
-    <p className="sub">{p.prefs.assessedAt?dateFormat(p.prefs.assessedAt)+'에 측정한 ':''}어휘 문제에 기반한 CEFR 참고 등급이에요. 말하기나 듣기 실력은 포함하지 않아요.</p>
+    <div className="grade-level"><GraduationCap size={34}/>
+     <strong>{course.manual||course.advanced||p.prefs.assessed!==null?grades[course.grade]:'진단 전'}</strong>
+     {(course.manual||course.advanced)&&<small>{course.advanced?'승급':'직접 선택'}</small>}
+    </div>
+    {course.selected!==null?<p className="sub">{levels[course.level-1]} 기준이에요. 직접 선택한 시작 등급은 {grades[course.selected]}이고, 단계마다 따로 승급해요. 자동 추천으로 바꾸면 진단과 승급 기록을 반영해요.</p>:
+     course.advanced?<p className="sub">{levels[course.level-1]}에서 {grades[course.start]}부터 시작해 승급한 현재 등급이에요.</p>:
+     <p className="sub">{p.prefs.assessedAt?dateFormat(p.prefs.assessedAt)+'에 측정한 ':''}어휘 문제에 기반한 CEFR 참고 등급이에요. 말하기나 듣기 실력은 포함하지 않아요.</p>}
     <button className="secondary" onClick={()=>setOverlay({type:'diagnosis'})}>{p.prefs.assessed===null?'실력 진단하기':'다시 진단하기'}</button>
    </div>
   </div>
@@ -176,7 +183,7 @@ function Focus({weak,period}:{weak:Report['weak'],period:number}){
  const {setOverlay,profile,start,go}=useApp()
  const [limit,setLimit]=useListField('weak/'+period,5)
  const grammar=[...new Set(weak.slice(0,limit).map(w=>grammarFor(w.item)).filter((s):s is string=>!!s))]
- const practice=weak.filter(({item,selected})=>!manuallyCompleted(profile.meta,item)&&useable(item,selected.type)).slice(0,10)
+ const practice=weak.filter(({item,selected})=>!needsMic(selected.type)&&!manuallyCompleted(profile.meta,item)&&useable(item,selected.type)).slice(0,10)
  const notice=previewNotice(practice)
  const review=()=>start(periods[period]+' 오답 복습',practice.map(({item,selected})=>reviewQuestion(profile,item,selected)))
  return <section className="paper pad stack period-focus">

@@ -1,6 +1,7 @@
+import {answerId} from './courseRecords'
 import {gradeLimit} from '../beta/edition'
 import {issuedEdition} from './editions'
-import { type Profile, type Session, type Attempt, type Item,type Question,uid } from './model'
+import { type Profile, type Session, type Attempt, type Item,type Question } from './model'
 import { recordedItem,senseSnapshot } from './senses'
 import { manuallyCompleted } from './manualMastery'
 import { asWords,check } from './grade'
@@ -39,7 +40,7 @@ export function submit(p:Profile,id:string,qid:string,item:Item,reveal=false,now
  }
  const hint=s.hints.length>0||reveal
  const result=reveal?'revealed':check(item,q,value,p.prefs.strict,bank)
- const a:Attempt={id:uid(),item:q.item,...(q.edition?{edition:q.edition}:{}),...(q.sense?{sense:q.sense}:senseSnapshot(item)),qid,session:id,type:q.type,duration:s.activeSeconds,assessment:s.mode==='test',retry:q.retry,answer:value,time:now,updated:now,result,hint,
+ const a:Attempt={id:answerId(q),item:q.item,...(q.edition?{edition:q.edition}:{}),...(q.sense?{sense:q.sense}:senseSnapshot(item)),qid,session:id,type:q.type,duration:s.activeSeconds,assessment:s.mode==='test',retry:q.retry,answer:value,time:now,updated:now,result,hint,
   rating:result!=='correct'?1:hint?2:3}
  return setSession({...p,attempts:{...p.attempts,[a.id]:a}},{...s,submitted:a.id,updated:now})
 }
@@ -76,7 +77,7 @@ export function next(p:Profile,id:string,submitted:string,bank:Item[],now=Date.n
     p={...p,prefs:{...p.prefs,updated:now,assessed:estimate,assessedAt:now}}
    }
  }else{
-  const remaining=s.criteria?.focus==='remaining'
+  const remaining=s.criteria?.focus==='remaining'||s.criteria?.focus==='carry'
   if((s.mode==='endless'&&queue.length-cursor<=4)||(remaining&&queue.length===cursor&&total<(s.criteria?.remainingTotal??0))){
     const batch=extend(s,bank,p,now)
     if(batch.criteria!==s.criteria)s={...s,criteria:batch.criteria}

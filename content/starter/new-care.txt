@@ -1,0 +1,26 @@
+@1 2 일상 명사
+lipstick|립스틱|I like your red lipstick.|네 빨간 립스틱이 마음에 들어.|입술에 색을 내려고 바르는 화장품이에요.
+lotion|로션|I put lotion on my hands.|나는 손에 로션을 발라요.|피부가 건조하지 않게 바르는 부드러운 액체예요.
+@2 3 일상 명사
+barbershop|이발소|Dad works at a barbershop.|아빠는 이발소에서 일하세요.|주로 머리카락을 짧게 자르거나 수염을 다듬는 곳이에요.
+@2 3 일상 명사
+conditioner|헤어 린스/린스/헤어 컨디셔너|Use conditioner after shampoo.|샴푸 다음에 린스를 쓰세요.|머리카락을 부드럽게 하려고 머리를 감을 때 써요.
+@2 3 일상 명사
+nightmare|악몽/무서운 꿈|I had a nightmare last night.|어젯밤에 무서운 꿈을 꿨어요.|자다가 깜짝 놀라 깰 만큼 무서운 꿈이에요.
+@1 3 일상 명사
+bellybutton|배꼽|The baby touched her bellybutton.|아기가 자기 배꼽을 만졌어요.|배 가운데 있는 작은 자국이에요. 두 단어로 띄어 쓰기도 해요.|ˈbɛliˌbʌtən
+@2 3 건강 명사
+nosebleed|코피|I have a nosebleed.|코피가 나요.|코에서 피가 날 때 have와 함께 쓰는 말이에요.
+@2 3 일상 명사
+mouthwash|구강 청결제/가글액|This mouthwash smells like mint.|이 구강 청결제는 민트 향이 나요.|양치할 때 입 안을 헹구는 액체예요.
+deodorant|데오도란트/땀 냄새 제거제|I need some deodorant.|땀 냄새 제거제가 좀 필요해요.|몸에서 나는 땀 냄새를 줄이기 위해 쓰는 제품이에요.
+@2 3 건강 명사
+crutch|목발|He walks with crutches.|그는 목발을 짚고 걸어요.|다리를 다쳐 걷기 어려울 때 몸을 지탱해 주는 도구예요.
+mole|피부의 점/점|I have a mole on my cheek.|내 뺨에 점이 하나 있어요.|피부에 난 작고 보통 어두운 색의 점을 말해요.
+braces|치아 교정기/교정기|My sister wears braces.|우리 언니는 치아 교정기를 껴요.|이를 가지런하게 만드는 장치예요. 보통 s를 붙인 모습으로 써요.|ˈbɹeɪsɪz
+@3 3 건강 명사
+ointment|연고/바르는 약|The doctor gave me some ointment.|의사 선생님이 연고를 주셨어요.|피부에 바르는 끈적한 약이에요.
+@2 3 건강 명사
+bacteria|박테리아/세균|Some bacteria are good for us.|어떤 세균은 우리 몸에 이로워요.|눈에 보이지 않을 만큼 작은 생물이에요. 이 말은 여러 개를 뜻해요.
+@2 3 건강 형용사
+swollen|부어오른/부은|My ankle is swollen.|발목이 부었어요.|몸의 한 부분이 평소보다 불룩해진 상태예요.

@@ -1,22 +1,14 @@
 # ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
 @3
 base-name|선정하다|0|anipi
-base-march|행진하다|0|1hudy8i
 base-have|~하게 하다|0|5k7jej
-base-hold|담을 수 있다|0|a83ho5
 base-right|권리|0|1oi44x5
 base-well|우물|0|1h4n7bj
 base-back|지지하다|0|oc8wxs
-base-repair|수리하다|0|v9u1ix
-base-butter|버터를 바르다|0|1aqx785
-base-taste|취향|0|wyj4fw
 base-serve|역할을 하다|0|9e9nwu
 base-leftovers|남은 음식|0|681lni
 base-blender|믹서기|0|ph04ht
-base-coconut|코코넛|0|16t0crb
 base-chop|잘게 썰다|0|5i9lng
-base-weigh|무게를 재다|0|14t6bwb
-base-smooth|매끄러운|0|eu8988
 base-suit|적합하다|0|11yhlef
 base-credit|공로|0|1k73vyb
 base-purchase|구매|0|1i7pnrm
@@ -24,12 +16,9 @@ base-fee|수수료|0|6fj4sn
 base-advertising|광고|0|1n2iy8a
 base-stock|재고|0|u9w24s
 base-review|검토하다|0|l3sakb
-base-clerk|점원|0|vb1f6q
 base-promote|승진시키다|0|116g4cy
 base-original|원래의|0|1ieqzrw
-base-port|연결 단자|0|qcxjle
-base-bank|강둑|0|18qjjmu
-base-search|검색|0|m7b4n2
+base-bank|강둑|0|h4vujz
 base-security|보안|0|1w85q9v
 base-runway|활주로|0|1fvs1b9
 base-takeoff|이륙|0|1u8wb3n
@@ -37,7 +26,6 @@ base-stopover|도중 체류|0|195qmnt
 base-approach|접근하다|0|1yfhsc7
 base-distant|먼|0|znibb1
 base-collection|수집|0|rheunl
-base-helmet|헬멧|0|16mpu4q
 base-director|감독|0|j6vo28
 base-studio|작업실|0|cqjh1r
 base-script|대본|0|17ptfdu
@@ -51,38 +39,29 @@ base-task|과업|0|m87qsu
 base-admission|입장|0|1w54m00
 base-attendance|출석|0|146x7ky
 base-rank|순위|0|1gqapra
-base-object|목적어|0|1cohypz
 base-argument|논쟁|0|28qb97
 base-conclusion|결론|0|1y9ui8d
 base-evidence|증거|0|1wn113t
-base-period|교시|0|1izevp1
 base-digit|숫자|0|d0fxx1
-base-average|평균|0|yb2ezr
 base-fraction|분수|0|16tmzqd
 base-define|정의하다|0|1jd43f6
-base-introduce|소개하다|0|d27208
 base-refer|언급하다|0|1nc68a2
-base-pronounce|발음하다|0|1hz5fzi
 base-successful|성공적인|0|l1rnjx
-base-position|자세|0|2nflm4
 base-accountant|회계사|0|oyjei2
 base-shift|바뀌다|0|15okkot
 base-workload|업무량|0|yji7n0
 base-conference|회의|0|1c2zdc1
 base-presentation|발표|0|f62a1c
 base-process|과정|0|1sm7oux
-base-rate|평가하다|0|bf5pxm
 base-remind|상기시키다|0|19oefbr
 base-operate|작동하다|0|s759ba
 base-increase|늘리다|0|3do8lp
 base-depend|달려 있다|0|1dubfsz
-base-retire|은퇴하다|0|h7h0kt
 base-commercial|상업적인|0|1ndgyx6
 base-power|힘|0|6v983a
 base-operation|수술|0|pvhtps
 base-access|접근|0|rtensj
 base-content|만족한|0|1mpvptm
-base-skin|껍질|0|i0ljl9
 base-cover|다루다|0|sirkfu
 base-lung|폐|0|1babewo
 base-liver|간|0|cik64z
@@ -98,19 +77,13 @@ base-comfort|위로|0|snuesy
 base-respect|존경|0|1vam5pf
 base-faith|믿음|0|1lqrm1b
 base-faith|신앙|0|1yjlc2i
-base-fault|잘못|0|1ak9ab2
 base-impression|인상|0|1gao045
-base-situation|상황|0|1kbu4ah
 base-satisfaction|만족|0|2f1s2u
 base-ambition|포부|0|vzxc2t
 base-frighten|겁주다|0|1kluj6z
 base-stressed|스트레스를 받는|0|11izulf
-base-disappointed|실망한|0|s66v8z
 base-shocked|충격받은|0|nap1h2
 base-eager|열망하는|0|71lam0
-base-relaxed|편안한|0|xa168q
-base-positive|긍정적인|0|v1c3ys
-base-negative|부정적인|0|1s8uut
 base-energetic|활기찬|0|16wt7hy
 base-offense|공격|0|959prs
 base-mine|광산|0|1n8gcx1
@@ -126,33 +99,26 @@ base-farmland|농지|0|1ulx9jv
 base-stem|줄기|0|1bd2aho
 base-bark|나무껍질|0|118mk2e
 base-log|통나무|0|19twmym
-base-crash|충돌하다|0|e0otdl
+base-crash|충돌하다|0|xxijb2
 base-steep|가파른|0|k8l8rr
-base-living|살아 있는|0|4trgh2
 base-individual|개인|0|vw6kwg
 base-politician|정치인|0|hbuibx
 base-vote|투표|0|no7caz
 base-justice|정의|0|zfbf69
 base-protest|항의하다|0|vxkxzp
-base-policeman|남자 경찰관|0|lld31e
 base-case|경우|0|1761q0a
 base-manufacturing|제조업|0|gofqqr
 base-rumor|소문|0|gc20dl
-base-steal|훔치다|0|b1rdty
 base-honor|기리다|0|2hk2cn
 base-overseas|해외의|0|18a959a
-base-normally|정상적으로|0|19beasx
 base-pin|고정하다|0|ps0akj
 base-bulb|구근|0|8e386f
 base-wire|송금하다|0|11zv6to
 base-birthplace|출생지|0|12p0tbj
-base-hometown|고향|0|md1vjn
-base-ugly|못생긴|0|1vdyx66
 base-ideal|이상적인|0|ppia
 base-assertive|자기주장이 분명한|0|11371nn
 base-rush|혼잡|0|gr4xof
 base-construct|건설하다|0|d17sdu
-base-shoot|촬영하다|0|mcp6fk
 base-stick|지키다|0|11h6iux
 base-rewrite|다시 쓰다|0|rhc875
 base-draft|초안을 작성하다|0|iirrrp
@@ -184,7 +150,6 @@ base-economical|경제적인|0|d23eun
 base-megabyte|메가바이트|0|1lteqh7
 base-roaming|로밍|0|195e5r7
 base-directory|목록|0|1fwv3s4
-base-row|노를 젓다|0|da2l91
 base-statistic|통계 수치|0|1pwzlum
 base-percentage|백분율|0|1m179xw
 base-initialize|초기화하다|0|wq16dx
@@ -215,7 +180,6 @@ base-correction|교정|0|12p2l06
 base-spoken|구어의|0|14dh6ci
 base-voltage|전압|0|1dm5tt9
 base-circuit|회로|0|eemwbe
-base-recording|녹음|0|1x4j070
 base-harsh|혹독한|0|sc0s4x
 base-brook|시냇물|0|fpx73a
 base-summit|산꼭대기|0|1wp60ij

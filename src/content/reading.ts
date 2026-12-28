@@ -12,12 +12,17 @@ import contexts from './in-context.txt?raw'
 import phraseNotes from './phrase-notes.txt?raw'
 import patternCues from './pattern-cues.txt?raw'
 import slotCues from './slot-cues.txt?raw'
+import exampleCues from './example-cues.txt?raw'
 import {readAssignments,readContexts,readPhraseNotes} from './readingRules'
 const notesBySentence=readPhraseNotes(inlineText(phraseNotes))
 
 // The sentence frame and its inserted phrase may each clarify a different word.
 export const patternRules=readAssignments(patternCues,'pattern-cues.txt')
 export const slotRules=readAssignments(slotCues,'slot-cues.txt')
+export const exampleRules=readAssignments(inlineText(exampleCues),'example-cues.txt')
+export function exampleKey(item:Item){
+ return item.id.slice(5)+'~'+item.ko.replaceAll(' ','_')
+}
 const {rules,cueEntries}=readContexts(inlineText(cues))
 const {rules:usageRules}=readContexts(inlineText(contexts))
 export {cueEntries,usageRules}
@@ -828,7 +833,13 @@ function frameUsage(pattern:string,lemma:string,at:number|undefined,question:boo
  if((pattern==='office-by'||pattern==='device-please'||pattern==='help-learn')&&lemma==='can')return '~해 주실 수 있나요'
 }
 
-function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
+// A short contextual translation need not identify a dictionary sense.
+// For instance, both paying by card and going by bus can use “~로”.
+// Require positive context for these alternatives instead of linking a
+// new definition solely because it accepts the same Korean answer.
+const usageNeedsCue=new Set(['~로','~에 걸쳐','조금이라도','일부','나오다','시내'])
+
+function dictionaryLinks(item:Item,repeated?:Repeated,example?:ReturnType<typeof exampleRules.get>):WordLink[]{
  if(item.level===1)return []
  const action=repeated?.action??actionFor(item)
  const {pattern,slot}=item
@@ -924,12 +935,40 @@ function dictionaryLinks(item:Item,repeated?:Repeated):WordLink[]{
    continue
   }
   const range=decadeRange(words,index)
-  const candidates=formCandidates(range?.lemma??word)
-  if(!candidates.length)continue
+  const all=formCandidates(range?.lemma??word)
+  if(!all.length)continue
+  // An example can require a different verb (found → find). Never let a
+  // decision made for one sense select it in free text or a neighboring card.
+  const pick=example?.get(word)
+  if(pick&&words.indexOf(word)===words.lastIndexOf(word)){
+   const entry=all.find(i=>i.en.toLowerCase()===pick.lemma&&i.ko===pick.gloss)
+   if(entry){add(entry,token,undefined,index);continue}
+  }
+  // An added sense is a search result, not a reason to undo a reviewed
+  // reading in a previously issued sentence. Reuse that reading unless
+  // its actual context selects a new sense. New examples and personal
+  // text keep the full ambiguity when no context is available.
+  const affected=all.length>1&&all.some(c=>c.priorGrade===null)
+  const prior=affected&&item.priorGrade!==null&&!item.id.startsWith('user-')?
+   all.filter(c=>c.priorGrade!==null):[]
+  const candidates=prior.length?prior:all
   if(action&&index===action.offset){
    const lemma=action.phrase.split(' ')[0]
    const verbs=candidates.filter(i=>i.pos==='동사'&&i.en===lemma&&(!action.sense||i.ko===action.sense))
    if(verbs.length===1){add(verbs[0],token,undefined,index);continue}
+  }
+  if(prior.length&&prior.length<all.length){
+   const original=prior[0]
+   const usage=reviewed?frameUsage(pattern,original.en,index,question):undefined
+   const local=usage??usageAt(original,token,words,index)?.gloss
+   const exact=local?all.filter(c=>c.id===original.id&&(c.ko===local||
+    !usageNeedsCue.has(local)&&c.meanings?.includes(local))):[]
+   const cue=byCue(all,words,index)
+   const active=cue??(exact.length===1?exact[0]:undefined)
+   if(active?.priorGrade===null&&!fixed?.has(word)&&!assigned?.has(word)){
+    add(active,token,undefined,index)
+    continue
+   }
   }
   if(candidates.length===1){add(candidates[0],token,undefined,index);continue}
   const adjective=adjectiveAt(item,index)===word?inState(item,word,candidates):undefined
@@ -990,7 +1029,9 @@ export function sentenceReading(item:Item,en:string){
   example.pattern=item.pattern
   setAdjectives(example,5,item.en.slice("I've never felt this ".length,-1))
  }
- const links=dictionaryLinks(example,repeatedPart(item,en)).filter(link=>
+ const assigned=item.level===1&&item.priorGrade===null&&item.example===en?
+  exampleRules.get(exampleKey(item)):undefined
+ const links=dictionaryLinks(example,repeatedPart(item,en),assigned).filter(link=>
   link.grammar||link.item.id!==item.id&&!link.choices?.some(choice=>choice.id===item.id)
  )
  return {links,notes:notation(en)}

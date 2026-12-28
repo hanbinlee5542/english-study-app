@@ -8,11 +8,14 @@ import {notation,sentenceReading,wordLinks} from '../src/content/reading'
 
 // A shared grammar entry, picture caption or reading rule can change while
 // the actual prompt stays the same. Bind the visible result to this review.
-export function evidenceStamp(item:Item){
+// Projecting old grade labels is only used to identify why evidence changed.
+// The release check always uses the actual current links and content stamp.
+type Projection={stamp:string,grade:(i:Item)=>number}
+export function evidenceFields(item:Item,reference?:Projection){
  const scene=pictureData(item.picture)
  const topic=grammarFor(item)
  const manual=topic?grammarIndex.get(topic):undefined
- const row=(i:Item)=>[i.id,i.en,i.ko,i.pos,i.grade]
+ const row=(i:Item)=>[i.id,i.en,i.ko,i.pos,reference?reference.grade(i):i.grade]
  const links=(en:string,main:boolean)=>{
   const reading=main?{links:wordLinks(item),notes:notation(en)}:sentenceReading(item,en)
   return [en,reading.notes,reading.links.map(v=>[
@@ -21,7 +24,10 @@ export function evidenceStamp(item:Item){
  }
  const readings=[item.level===1?null:links(item.en,true),
   ...[item.example,...item.level===1?[]:item.alt??[],...scene?.examples??[]].flatMap(s=>s?[links(s,false)]:[])]
- const value=[contentStamp(item),topic,manual,scene,readings]
+ return [reference?.stamp??contentStamp(item),topic,manual,scene,readings]
+}
+export function evidenceStamp(item:Item,reference?:Projection){
+ const value=evidenceFields(item,reference)
  return createHash('sha256').update(JSON.stringify(value)).digest('base64url').slice(0,16)
 }
 

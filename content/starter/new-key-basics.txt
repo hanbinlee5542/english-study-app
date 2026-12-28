@@ -1,0 +1,41 @@
+@0 2 일상 감탄사
+ah|아/아하/아 그렇구나|Ah, now I see!|아, 이제 알겠다!|몰랐던 것을 알게 되었을 때 짧게 내는 소리예요.|ˈɑː
+@1 2 감정 형용사
+awesome|정말 멋진/아주 멋진/굉장한/최고인/끝내주는|Your bike is awesome!|네 자전거 정말 멋지다!|친구에게 무척 마음에 든다고 말할 때 쓰는 편한 표현이에요.
+@1 2 음식 명사
+cooking|요리하기/요리하는 일/요리/조리|Cooking is fun.|요리는 재미있어요.|음식을 만드는 일 자체를 말해요. 사람을 말할 때는 cook을 써요.
+@1 3 취미 명사
+singing|노래 부르기/노래하는 것/노래하기/노래 부르는 일|I love singing.|나는 노래 부르는 걸 아주 좋아해요.|노래 한 곡은 a song이고 목소리로 노래를 부르는 활동은 singing이에요.
+walking|걷기/걷는 것/걷는 일|Walking is good for you.|걷기는 몸에 좋아요.|두 발로 걷는 활동을 운동처럼 말할 때 써요.
+riding|승마/말 타기|We go riding on Sundays.|우리는 일요일마다 말을 타러 가요.|다른 탈것을 말하지 않고 go riding이라고 하면 말을 타러 간다는 뜻일 수 있어요.
+@1 3 여행 명사
+driving|운전/운전하기/운전하는 것|Driving at night is hard.|밤에 운전하는 건 어려워요.|자동차 같은 탈것을 모는 일을 말해요.
+@2 3 학교 명사
+learning|학습/배움/배우는 일/공부|Learning takes time.|배우는 데는 시간이 걸려요.|새로운 지식이나 방법을 배워 나가는 일을 말해요.
+@1 3 일상 조동사
+cannot|할 수 없다/못하다|I cannot swim.|나는 수영을 못해요.|can을 부정할 때 보통 한 단어로 붙여 쓰고 말할 때는 can't로 줄여요.
+@2 3 일상 부사
+however|하지만/그러나/그렇지만|The sky, however, was clear.|하지만 하늘은 맑았어요.|앞에서 한 말과 대비할 때 써요. 이 예문에서는 쉼표 사이에 들어갔어요.
+definitely|분명히/확실히/틀림없이/꼭|I'll definitely be there.|꼭 갈게요.|할 일이나 판단이 확실하다는 마음을 더해요.
+fortunately|다행히/운 좋게도/다행스럽게도|Fortunately, I had an extra key.|다행히 여분의 열쇠가 있었어요.|걱정했던 상황에서 운이 좋았다고 느낄 때 써요.
+@2 3 일상 전치사
+including|포함하여/~을 포함해서/~을 포함한/포함해서|There are five of us, including me.|저까지 포함해서 다섯 명이에요.|말한 수나 목록 안에 무엇이 들어가는지 덧붙여요.
+@2 3 일상 형용사
+aged|나이가 ~인/~세인/~살인|The class is for children aged five to seven.|이 수업은 다섯 살부터 일곱 살까지의 어린이를 위한 거예요.|나이를 나타내는 숫자 앞에서는 한 음절로 읽어요.
+following|그다음의/다음의|We met again the following day.|우리는 그다음 날 다시 만났어요.|the following day는 앞에서 말한 날 바로 다음 날이에요.
+further|추가적인/더 많은/더 필요한|Please call for further information.|추가 정보가 필요하면 전화해 주세요.|이미 받은 것에 더해 자세한 내용이 있다는 뜻이에요.
+@1 3 일상 명사
+listener|듣는 사람/청취자/이야기를 들어 주는 사람|She's a good listener.|그녀는 남의 말을 잘 들어 줘요.|상대의 말을 주의 깊게 들어 주는 사람은 a good listener라고 해요.
+@2 3 일상 명사
+pity|아쉬운 일/안타까운 일/유감|It's a pity you can't come.|네가 못 온다니 아쉽다.|바라던 대로 되지 않아 아쉬울 때 it's a pity 뒤에 이유를 붙여요.
+washing|세탁/빨래하기/씻기|This shirt needs washing.|이 셔츠는 빨아야 해요.|옷에서 때를 빼는 일을 말해요. needs washing은 빨아야 한다는 뜻이에요.
+@2 3 직장 명사
+teaching|가르치는 일/교직/수업하는 일|She loves teaching.|그녀는 가르치는 일을 무척 좋아해요.|지식이나 기술을 다른 사람에게 알려 주는 일이나 직업을 말해요.
+@2 3 학교 명사
+discovery|발견/발견한 것|The team made a new discovery.|그 팀은 새로운 발견을 했어요.|아직 알려지지 않은 것을 처음 찾아내는 일을 말해요.
+@1 3 취미 명사
+surfboard|서핑 보드/서프보드/파도타기 판|Can I rent a surfboard here?|여기서 서핑 보드를 빌릴 수 있나요?|바다에서 파도를 탈 때 몸을 싣는 길쭉한 판이에요.
+@2 3 여행 명사
+penny|미국의 1센트 동전/1센트 동전/페니|I found a penny on the floor.|바닥에서 1센트짜리 동전을 주웠어요.|미국에서 동전을 셀 때 복수형은 pennies예요. 영국 돈의 단위로는 pence도 써요.
+@2 3 건강 명사
+smoking|흡연/담배 피우기/담배를 피우는 것|Smoking is not allowed here.|이곳에서는 담배를 피울 수 없어요.|No smoking이라고 쓰인 곳은 금연 구역이에요.

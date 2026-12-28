@@ -495,7 +495,7 @@ test('T05 P02 and promotion survive packaging, an unlisted wrong answer uses onl
  const s=await install(page,{...state(),dictionary:requests})
  await enter(page)
  await page.getByRole('link',{name:'학습',exact:true}).click()
- await expect(page.locator('.promotion-count')).toContainText('0 / 264개')
+ await expect(page.locator('.promotion-count')).toContainText('0 / 983개')
  await page.getByLabel('주제 직접 입력').fill('teacher')
  for(const name of ['객관식','영어 → 한국어'])await button(page,name).click()
  const exact=page.getByRole('button',{name:/정확히 일치/})
@@ -996,6 +996,12 @@ test('T10 keeps all seven grades together, survives a failed update and rolls ba
  const s=await install(page)
  await enter(page)
  await ready(page)
+ // B2 and its distractors are present in both editions. A separate
+ // rollback below deliberately uses a word unique to the newer edition.
+ await page.getByRole('link',{name:'학습',exact:true}).click()
+ await page.getByLabel('어휘 수준').selectOption('4')
+ await page.getByRole('link',{name:'홈',exact:true}).click()
+ await expect(page.locator('.hero')).toContainText('직접 선택한 B2')
  await button(page,'학습 시작하기').click()
  const marked=page.locator('.choices button').nth(2)
  await marked.click()
@@ -1050,6 +1056,91 @@ test('T10 keeps all seven grades together, survives a failed update and rolls ba
  await expect(page.locator('.choices button').last()).toHaveAttribute('aria-pressed','true')
  expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(release)
  expect(s.staleClips??0).toBe(0)
+})
+
+// An earlier release must keep an unavailable set in storage without
+// showing a different prompt. Include a completed promotion that can no
+// longer be inferred after the previous client saves a preference.
+test('T10 an added word, an unfinished answer and a chosen promotion survive an old-client settings write',async({page})=>{
+ test.setTimeout(110000)
+ const s=await install(page)
+ await enter(page)
+ await ready(page)
+ const backup=initialProfile()
+ const materials=packagedMaterial().items.filter(i=>i.level===1)
+ const words=materials.flatMap(i=>(i.senses??[i]).filter(s=>s.grade===0).map(s=>({item:i.id,sense:s.ko})))
+ expect(words.length).toBe(983)
+ const tasks=['meaning','dictate','spelling'] as const
+ const done=begin('학습 완료',words.map((word,i)=>({...word,id:'q-'+i,type:tasks[i%3],gap:0,retry:0,choices:[],words:[]})))
+ backup.sessions[done.id]={...done,finished:1,cursor:words.length-1}
+ for(const [i,q] of done.queue.entries()){
+  const id='p2-'+randomUUID()
+  backup.attempts[id]={id,qid:q.id,session:done.id,item:q.item,sense:q.sense,type:q.type,retry:0,
+   answer:'practice',time:i+1,updated:i+1,rating:3,result:'correct',hint:false,duration:1,assessment:false}
+ }
+ backup.prefs.decisions=[{level:1,start:0,grade:0,choice:'advance',carry:[],anchor:Object.keys(backup.attempts).at(-1)!,at:words.length+1}]
+ const previousZip=unzipSync(readFileSync(switchPath()+'/test.zip'),{filter:f=>f.name==='material.json'})
+ const old=JSON.parse(new TextDecoder().decode(previousZip['material.json'])) as StudyMaterial
+ const existing=new Set(old.items.map(i=>i.id))
+ const added=words.find(i=>!existing.has(i.item))
+ if(release.app==='v1.2.0')expect(added).toBeTruthy()
+ const chosen=added??words[0]
+ const draft=begin('저장한 새 단어',[{...chosen,id:'new-word',type:'spelling',retry:0,gap:0,words:[],choices:[]}])
+ draft.draft='unfinished'
+ backup.sessions[draft.id]=draft
+ await button(page,'설정').click()
+ await page.getByLabel('백업 파일').setInputFiles({name:'history.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(backup))})
+ await page.getByText('백업의 설정도 가져오기').click()
+ await button(page,'계정에 합치기').click()
+ const checkChoice=async()=>{
+  await page.getByRole('link',{name:'학습',exact:true}).click()
+  await expect(page.locator('.promotion')).toContainText('단어 · A1')
+ }
+ const sync=async()=>{
+  await button(page,'설정').click()
+  await expect(button(page,'지금 동기화')).toBeEnabled()
+  const n=s.syncs
+  await button(page,'지금 동기화').click()
+  await expect.poll(()=>s.syncs).toBeGreaterThan(n)
+  await expect(page.locator('#account')).toContainText('미전송 0건')
+ }
+ await expect(button(page,'이어서 학습하기')).toBeVisible()
+ await checkChoice()
+ await sync()
+ const snapshot=()=>Object.fromEntries(Object.entries(s.documents).filter(([key])=>/^(?:attempts|sessions|meta)\//.test(key)))
+ const records=structuredClone(snapshot())
+ expect(Object.keys(records).filter(k=>k.startsWith('attempts/'))).toHaveLength(words.length)
+ expect(Object.keys(records).filter(k=>k.startsWith('meta/@dayling-course-'))).toHaveLength(1)
+ const swap=async(edition?:Release)=>{
+  s.upgrade=edition
+  await page.evaluate(()=>globalThis.daylingAccess!.check())
+  expect(await page.evaluate(()=>globalThis.daylingAccess!.status().update)).toBe(true)
+  await page.reload()
+  await ready(page)
+  await expect(page.locator('#account')).toBeVisible()
+  expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(edition??release)
+ }
+ await swap(JSON.parse(readFileSync(switchPath()+'/test.json','utf8')))
+ if(added){
+  await page.evaluate(id=>{location.hash='study/'+id},draft.id)
+  await expect(page.getByText('학습 기록을 찾지 못했어요')).toBeVisible()
+  await expect(page.getByLabel('내 답')).toHaveCount(0)
+  await button(page,'홈으로').click()
+  await expect(button(page,'이어서 학습하기')).toHaveCount(0)
+  await button(page,'설정').click()
+ }
+ await page.getByLabel('표시 이름').fill('이전 앱')
+ await button(page,'이름 저장').click()
+ await sync()
+ await expect.poll(()=>JSON.stringify(s.documents.prefs)).toContain('이전 앱')
+ expect(snapshot()).toEqual(records)
+ await swap()
+ await checkChoice()
+ await page.getByRole('link',{name:'홈',exact:true}).click()
+ await button(page,'이어서 학습하기').click()
+ await expect(page.getByLabel('내 답')).toHaveValue(draft.draft)
+ expect(await currentWord(page)).toMatchObject(chosen)
+ expect(snapshot()).toEqual(records)
 })
 
 // The preview at slot zero is the same after a word-voice update. Compare

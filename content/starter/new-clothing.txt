@@ -1,0 +1,24 @@
+@2 3 일상 형용사
+wavy|물결 모양의/구불구불한/웨이브가 있는|My sister has wavy hair.|우리 언니는 머리카락이 구불구불해요.|파도처럼 부드럽게 굽은 선이나 머리 모양을 말해요.
+@2 3 일상 형용사
+barefoot|맨발인/맨발의/맨발로|The kids are barefoot.|아이들은 맨발이에요.|신발과 양말을 모두 벗은 상태예요.
+@2 3 일상 형용사
+woolen|털실로 만든/양모로 만든/모직의|I need a warm woolen hat.|따뜻한 털모자가 필요해요.|양털로 짠 옷이나 천을 설명하는 말이에요.
+checked|체크무늬가 있는/바둑판무늬의/체크무늬의|He wore a checked jacket.|그는 체크무늬 재킷을 입었어요.|가로세로 선이 만나 네모난 무늬가 있는 옷에 써요.|ˈtʃɛkt
+flowery|꽃무늬가 있는/꽃무늬의|She wore a flowery dress.|그녀는 꽃무늬 원피스를 입었어요.|여기서는 천에 꽃 모양이 많이 그려져 있다는 뜻이에요.
+bare|드러난/맨살의/아무것도 덮지 않은|My bare feet were cold.|맨발이 시렸어요.|몸의 한 부분을 옷이나 신발로 가리지 않았을 때 써요.
+skinny|깡마른/너무 마른|The skinny cat needs food.|저 깡마른 고양이는 먹을 게 필요해요.|사람에게 쓰면 너무 말랐다는 부정적인 느낌을 줄 수 있어요.
+tan|황갈색의/연한 갈색의|I like your tan jacket.|네 연한 갈색 재킷이 마음에 들어.|밝은 갈색 계열의 옷이나 가방 등을 설명할 때 써요.
+@2 3 쇼핑 명사
+jewel|보석/보석 하나|The queen wore a large red jewel.|여왕은 큰 빨간 보석을 달고 있었어요.|다이아몬드처럼 장식으로 쓰는 값비싼 돌 한 개를 말할 수 있어요.
+@3 3 쇼핑 명사
+pullover|머리로 꿰어 입는 스웨터/풀오버|I put on a warm pullover.|따뜻한 풀오버를 입었어요.|앞을 열지 않고 머리부터 넣어 입는 윗옷이에요.|ˈpʊlˌoʊvɚ
+@1 3 일상 명사
+mascara|마스카라|This mascara is black.|이 마스카라는 검은색이에요.|속눈썹을 진하게 보이게 하려고 바르는 화장품이에요.
+@2 3 일상 명사
+bangs|앞머리/이마를 덮는 앞머리|My bangs are too long.|내 앞머리가 너무 길어요.|미국에서 이마 위로 내린 머리를 이렇게 부르고 복수로 써요.
+@3 3 일상 명사
+braid|땋은 머리/땋은 머리카락|Her hair is in a long braid.|그녀는 머리를 길게 땋았어요.|머리카락을 여러 가닥으로 나누어 엮은 모양이에요.
+@2 3 일상 동사
+dye|염색하다/물들이다|I want to dye my hair brown.|머리를 갈색으로 염색하고 싶어요.|머리카락이나 천의 색을 바꾸면서 끝에 새 색을 말할 수 있어요.
+dry-clean|드라이클리닝하다/드라이클리닝을 하다|Please dry-clean this coat.|이 코트를 드라이클리닝해 주세요.|물을 쓰는 일반 세탁 대신 전용 세제로 옷을 세탁해요.|ˈdɹaɪˌkliːn

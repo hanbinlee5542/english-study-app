@@ -263,6 +263,6 @@ base-appeal|호소하다|0|14d3qvk
 base-appeal|항소하다|0|e1ep5g
 base-burst|터지다|0|m7karn
 base-weep|울다|0|1bmse0a
-base-whisper|속삭이다|0|1d025ps
+base-whisper|속삭이다|0|hj6681
 base-desperate|절박한|0|nbdv30
 base-miserable|비참한|0|8jzym

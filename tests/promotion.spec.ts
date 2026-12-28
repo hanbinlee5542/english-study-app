@@ -1,10 +1,15 @@
-import {readFileSync} from 'node:fs'
+import {readFileSync,readdirSync} from 'node:fs'
 import {expect,test,type Page} from '@playwright/test'
 import {initialProfile,type Task,type Question} from '../src/domain/model'
 import {begin} from '../src/domain/start'
 import {button,guest,restoreGuest} from './studySetup'
 
-const entries=readFileSync('content/validation/0-pre-a1-1.txt','utf8').split(/\r?\n/).filter(s=>/^base-[^|]+\|[^|]+\|/.test(s)).map(row=>row.split('|'))
+const legacyEntries=readFileSync('content/validation/0-pre-a1-1.txt','utf8').split(/\r?\n/).filter(s=>/^base-[^|]+\|[^|]+\|/.test(s)).map(row=>row.split('|'))
+const entries=[...legacyEntries,...readdirSync('content/validation').filter(f=>/^starter-0-.+\.txt$/.test(f))
+ .flatMap(f=>readFileSync('content/validation/'+f,'utf8').split(/\r?\n/).filter(s=>/^base-[^|]+\|[^|]+\|/.test(s)).map(row=>row.split('|')))]
+const total=entries.length
+const fmt=(n:number)=>n.toLocaleString('ko-KR')
+const prior=fmt(total-3)+' / '+fmt(total)+'개 풀이 완료'
 const pending=new Set(['base-sun','base-music','base-book'])
 async function prepare(page:Page,full:boolean|'speech-only'=false,diagnosis?:{assessed:number,manual:number|null}){
  const profile=initialProfile()
@@ -13,18 +18,21 @@ async function prepare(page:Page,full:boolean|'speech-only'=false,diagnosis?:{as
   profile.prefs.assessedAt=900
   profile.prefs.config={...profile.prefs.config,grade:diagnosis.manual}
  }
- const items=entries.filter(([id])=>full||!pending.has(id))
- expect(items.length).toBe(full?264:261)
- const tasks:Task[]=['meaning','dictate','speak','spelling']
+ const legacy=full==='speech-only'
+ const items=(legacy?legacyEntries:entries).filter(([id])=>full||!pending.has(id))
+ expect(items.length).toBe(legacy?264:full?total:total-3)
+ const tasks:Task[]=legacy?['meaning','dictate','speak','spelling']:['meaning','dictate','spelling']
+ const listening=Math.ceil(total/3)
+ const mistakes=Math.floor(listening/10)+1
  const queue=items.map(([item,sense],n):Question=>({
-   id:'question-'+n,item,sense,type:tasks[Math.floor(n/66)],gap:0,retry:0,words:[],choices:[]
+   id:'question-'+n,item,sense,type:legacy?tasks[Math.floor(n/66)]:n<listening?'dictate':n<listening*2?'meaning':'spelling',gap:0,retry:0,words:[],choices:[]
  }))
  const historic=begin('기존 학습',queue)
  profile.sessions[historic.id]={...historic,finished:Date.now(),cursor:queue.length-1}
  queue.forEach(({id:qid,item,type,sense},i)=>{
   const id='attempt-'+i
-  const wrong=full==='speech-only'?type==='speak':full&&i>=66&&i<70
-  profile.attempts[id]={id,qid,item,sense,type,session:historic.id,retry:0,duration:2,
+  const wrong=legacy?type==='speak':full&&i<mistakes
+  profile.attempts[id]={id,qid,item,sense,type,policy:legacy?undefined:'choice',session:historic.id,retry:0,duration:2,
    hint:false,assessment:false,result:wrong?'wrong':'correct',rating:wrong?1:3,answer:'practice',time:100+i,updated:100+i}
  })
  await restoreGuest(page,profile,historic.id)
@@ -47,8 +55,8 @@ test('FB-004 mobile flow resumes only the three outstanding senses and advances 
  await prepare(page)
  const panel=page.locator('.promotion')
  await expect(panel).toContainText('단어 · Pre-A1')
- await expect(panel).toContainText('261 / 264개 풀이 완료')
- await expect(panel).toContainText('98.9%')
+ await expect(panel).toContainText(prior)
+ await expect(panel).toContainText(((total-3)*100/total).toFixed(1)+'%')
  await panel.locator('.promotion-main > summary').click()
  await expect(panel.locator('.promotion-area')).toHaveCount(3)
  await expect(panel.locator('.promotion-area').filter({hasText:'말하기'})).toHaveCount(0)
@@ -80,11 +88,13 @@ test('FB-004 mobile flow resumes only the three outstanding senses and advances 
  await answer(page)
  await button(page,'다음').click()
  await expect(page.locator('.study-nav strong')).toHaveText(/3 \/ 3/)
- await expect.poll(async()=>Object.values((await guest(page)).attempts).length).toBe(263)
+ await expect.poll(async()=>Object.values((await guest(page)).attempts).length).toBe(total-1)
  await answer(page)
  await button(page,'다음').click()
+ await expect(page.getByRole('dialog')).toContainText('단어 학습을 A1으로 올릴까요?')
+ await button(page,'예, A1으로 올라갈게요').click()
  await expect(page.locator('.results')).toContainText('단어 · Pre-A1 → A1 승급!')
- await expect.poll(async()=>Object.values((await guest(page)).attempts).length).toBe(264)
+ await expect.poll(async()=>Object.values((await guest(page)).attempts).length).toBe(total)
  const p=await guest(page)
  expect(Object.values(p.sessions)).toHaveLength(2)
  expect(Object.values(p.attempts).filter(a=>a.retry)).toHaveLength(0)
@@ -111,8 +121,8 @@ test('FB-004 mobile flow promotes a manual Pre-A1 to A1 despite C1, keeps other 
   if(n<2)await expect(notice).toHaveCount(0)
   else{
    await expect(notice).toHaveAttribute('role','status')
-   await expect(notice).toContainText('승급을 축하해요!')
-   await expect(notice).toContainText('단어 · Pre-A1 → A1')
+   await expect(notice).toContainText('승급 조건을 채웠어요!')
+   await expect(notice).toContainText('단어 · Pre-A1')
    await expect(notice).toBeInViewport()
    expect(await notice.evaluate(el=>el.scrollWidth-el.clientWidth)).toBeLessThanOrEqual(1)
    await expect(button(page,'다음')).toBeInViewport()
@@ -123,12 +133,18 @@ test('FB-004 mobile flow promotes a manual Pre-A1 to A1 despite C1, keeps other 
   }
   await button(page,'다음').click()
  }
+ await button(page,'아니요, 더 연습할게요').click()
+ await expect(page.locator('.results')).toContainText('A1 승급 선택하기')
+ await page.reload()
+ await expect(page.getByRole('dialog')).toHaveCount(0)
+ await button(page,'A1 승급 선택하기').click()
+ await button(page,'예, A1으로 올라갈게요').click()
  await expect(page.locator('.results')).toContainText('단어 · Pre-A1 → A1 승급!')
  await button(page,'다음 학습').click()
  await page.reload()
  await expect(select).toHaveValue('1')
  await expect(panel).toContainText('단어 · A1')
- await expect(panel).toContainText('0 / 1,079개')
+ await expect(panel).toContainText('0 / 1,506개')
  await expect(panel).toContainText('직접 선택한 Pre-A1')
  expect(await panel.evaluate(el=>el.scrollWidth-el.clientWidth)).toBeLessThanOrEqual(1)
  await page.getByRole('button',{name:/^Lv. 2 /}).click()
@@ -157,18 +173,19 @@ test('FB-004 mobile flow promotes a manual Pre-A1 to A1 despite C1, keeps other 
  await expect.poll(async()=> (await guest(page)).prefs.config.grade).toBe(0)
  const history=await guest(page)
  expect(history.prefs.assessed).toBe(5)
- expect(Object.keys(history.attempts)).toHaveLength(264)
+ expect(Object.keys(history.attempts)).toHaveLength(total)
 })
 
 test('FB-004 mobile flow targets listening at a previously selected Pre-A1 despite a C1 assessment',async({page})=>{
  await prepare(page,true,{assessed:5,manual:0})
  const panel=page.locator('.promotion')
- await expect(panel).toContainText('264 / 264개 풀이 완료')
- await expect(panel).toContainText('93.9%')
+ await expect(panel).toContainText(fmt(total)+' / '+fmt(total)+'개 풀이 완료')
+ const listening=Math.ceil(total/3)
+ await expect(panel).toContainText(((listening-Math.floor(listening/10)-1)*100/listening).toFixed(1)+'%')
  await expect(panel).toContainText('듣기 영역을 더 연습')
  await button(page,'부족한 영역 보충하기').click()
  await expect(page.locator('.badges')).toContainText('듣고 뜻 고르기')
- await expect.poll(async()=>Object.values((await guest(page)).sessions).find(s=>!s.finished)?.queue.map(q=>q.type)).toEqual(Array(4).fill('listen'))
+ await expect.poll(async()=>Object.values((await guest(page)).sessions).find(s=>!s.finished)?.queue.map(q=>q.type)).toEqual(Array(Math.min(10,Math.floor(listening/10)+1)).fill('listen'))
 })
 
 test('FB-006 mobile flow replays prior speech failures at startup and recommends the next grade without a mic',async({page})=>{
@@ -207,7 +224,7 @@ test('FB-004 mobile flow aligns manual Pre-A1 and A1, then restores C1 without l
  await expect(label).toContainText('단어 · C1')
  await selector.selectOption('0')
  await expect(label).toContainText('단어 · Pre-A1')
- await expect(panel).toContainText('261 / 264개 풀이 완료')
+ await expect(panel).toContainText(prior)
  await expect(panel).toContainText('직접 선택')
  await expect.poll(async()=> (await guest(page)).prefs.config.grade).toBe(0)
  await page.reload()
@@ -245,6 +262,6 @@ test('FB-004 mobile flow aligns manual Pre-A1 and A1, then restores C1 without l
  await expect(label).toContainText('단어 · C1')
  const restored=await guest(page)
  expect(restored.prefs).toMatchObject({assessed:5,assessedAt:900})
- expect(Object.keys(restored.attempts)).toHaveLength(261)
+ expect(Object.keys(restored.attempts)).toHaveLength(total-3)
  expect(Object.values(restored.sessions).filter(s=>!s.finished)).toHaveLength(2)
 })

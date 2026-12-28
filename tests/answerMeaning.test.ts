@@ -27,7 +27,7 @@ it('FB-002 matches whole forms, competing meanings and phrase variants in the lo
  expect(find('sir')).toEqual([{base:'',meanings:['선생님(성인 남성을 정중하게 부를 때)']}])
  expect(find('teacher')).toEqual([{base:'',meanings:['선생님(교사)']}])
  expect(find('lent')).toEqual([{base:'lend',meanings:['빌려주다']}])
- expect(find('went')).toEqual([{base:'go',meanings:['가다']}])
+ expect(find('went')).toEqual([{base:'go',meanings:['가다','상태가 변하다','서로 어울리다','진행되다','제자리가 ~이다','~라는 소리가 나다']}])
  expect(find('hot')[0].meanings).toEqual(expect.arrayContaining(['뜨거운','더운']))
  expect(find('picked   up')).toEqual([{base:'pick up',meanings:['찾으러 가다','데리러 가다','줍다']}])
  expect(find('picked up the bicycle')).toEqual([])

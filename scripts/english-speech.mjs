@@ -3,6 +3,7 @@ import {dictionaryIpa} from './american-ipa.mjs'
 // This lexicon is for the speech engine only. It covers inflections, names,
 // contractions and abbreviations in existing questions; no new cards.
 const exceptions=new Map(Object.entries({
+ streetlight:'ˈstɹitˌlaɪt',streetlights:'ˈstɹitˌlaɪts',
  cellphone:'ˈsɛlˌfoʊn',cellphones:'ˈsɛlˌfoʊnz',treehouse:'ˈtɹiˌhaʊs',wi:'waɪ',fi:'faɪ',"moderator's":'ˈmɑdəˌɹeɪtɚz',"cleaner's":'ˈklinɚz',synced:'sɪŋkt',
  bookmarked:'ˈbʊkmɑɹkt',café:'kæˈfeɪ',flossing:'ˈflɔsɪŋ',lattes:'ˈlɑˌteɪz',meditated:'ˈmɛdəˌteɪtɪd',
  counterexample:'ˌkaʊntɚɪɡˈzæmpəl',busan:'buˈsɑn',"rabbit's":'ˈɹæbɪts',syncing:'ˈsɪŋkɪŋ',

@@ -1,0 +1,51 @@
+@0 3 일상 명사
+teddy|곰 인형|My teddy is on my bed.|내 곰 인형은 침대 위에 있어요.|부드러운 곰 인형을 짧게 부르는 말이에요.
+@1 3 일상 명사
+shoebox|신발 상자|My toys are in a shoebox.|내 장난감은 신발 상자에 있어요.|신발 한 켤레가 들어가는 상자예요.|ˈʃuˌbɑks
+@2 3 일상 명사
+bib|턱받이|The baby has a bib on.|아기가 턱받이를 하고 있어요.|음식이 옷에 묻지 않게 아기 목에 둘러요.
+ponytail|하나로 묶은 머리|She has a long ponytail.|그 아이는 긴 머리를 하나로 묶었어요.|머리를 뒤로 모아 묶으면 말의 꼬리처럼 보여요.
+beanie|털모자/비니|Put on your beanie.|털모자를 써요.|머리에 꼭 맞게 쓰는 챙 없는 모자예요.|ˈbini
+@1 3 일상 명사
+granddad|할아버지|My granddad is funny.|우리 할아버지는 재미있어요.|할아버지를 다정하게 부르는 말이에요.
+auntie|이모나 고모를 다정하게 부르는 말/이모/고모|Hi, Auntie!|이모, 안녕하세요!|가까운 이모나 고모의 이름 앞에 붙이기도 해요.
+mailman|남자 우편배달원/우편배달부|The mailman is here.|우편배달원 아저씨가 왔어요.|집으로 편지나 소포를 전해 주는 남자예요.
+@2 3 취미 명사
+playhouse|놀이용 작은 집|We play in our playhouse.|우리는 놀이용 작은 집에서 놀아요.|아이가 직접 들어가 놀 수 있는 작은 집이에요.
+wagon|작은 손수레|Pull the red wagon.|빨간 손수레를 끌어요.|손잡이를 잡고 끌며 장난감 등을 실어 나를 수 있어요.
+hopscotch|사방치기|We play hopscotch at school.|우리는 학교에서 사방치기를 해요.|땅에 칸을 그리고 한 발로 뛰는 놀이예요.
+merry-go-round|회전목마|Let's ride the merry-go-round.|회전목마를 타요.|말 모양의 자리에 앉아 빙글빙글 도는 놀이 기구예요.
+@1 3 취미 명사
+fairy|요정|The fairy can fly.|요정은 날 수 있어요.|이야기 속에서 마법을 부리는 작은 존재예요.
+@2 3 취미 명사
+unicorn|유니콘/일각수|Draw a unicorn.|유니콘을 그려 봐요.|이마에 뿔이 하나 달린 상상 속의 말이에요.
+@1 3 취미 명사
+pirate|해적|I'm a pirate today!|오늘 나는 해적이야!|이야기에서 배를 타고 보물을 빼앗는 사람이에요.
+superhero|슈퍼 영웅/슈퍼히어로|My dad is my superhero.|우리 아빠는 나의 슈퍼 영웅이에요.|특별한 힘으로 다른 사람을 구하는 주인공이에요.|ˈsupɚˌhɪɹoʊ
+@2 3 취미 명사
+mermaid|인어|The mermaid can sing.|인어는 노래를 할 수 있어요.|이야기 속에서 하반신이 물고기 꼬리인 여자예요.
+wizard|남자 마법사/마법사|The wizard has a hat.|마법사에게는 모자가 있어요.|동화에서 마법을 쓰는 남자를 흔히 이렇게 불러요.
+@1 3 취미 명사
+giant|거인|The giant is very tall.|거인은 키가 아주 커요.|보통 사람보다 훨씬 큰 이야기 속 인물이에요.
+@0 2 취미 명사
+monster|괴물|I see a green monster.|초록색 괴물이 보여요.|이야기 속에 나오는 무섭거나 이상한 모습의 존재예요.
+@2 3 자연 명사
+birdhouse|새집/새를 위한 집|A bird is in the birdhouse.|새집 안에 새 한 마리가 있어요.|새가 살도록 사람이 만들어 준 작은 집이에요.
+woodpecker|딱따구리|Listen to the woodpecker.|딱따구리 소리를 들어 봐요.|부리로 나무를 똑똑 두드리는 새예요.
+@2 3 감정 형용사
+grumpy|심술이 난/기분이 언짢은|I feel grumpy today.|오늘은 기분이 언짢아요.|기분이 안 좋아서 작은 일에도 짜증이 나는 상태예요.
+@1 3 감정 형용사
+naughty|말썽을 부리는/장난이 심한|The puppy is naughty.|강아지가 말썽을 부려요.|아이 또는 동물이 장난을 쳐서 문제를 일으킬 때 써요.
+@2 3 일상 형용사
+stinky|고약한 냄새가 나는|These socks are stinky.|이 양말에서 고약한 냄새가 나요.|냄새가 아주 안 좋다고 가볍게 말할 때 써요.
+slimy|미끈거리는|This fish is slimy.|이 물고기는 미끈거려요.|표면에 끈적한 물기가 느껴질 때 써요.
+@2 3 일상 동사
+pat|토닥이다/가볍게 두드리다|Pat the dog gently.|개를 살살 토닥여 줘요.|손바닥으로 부드럽게 두드리는 동작이에요.
+twirl|빙글 돌다/빙글 돌리다|I can twirl around.|나는 빙글 돌 수 있어요.|몸이나 물건을 빠르게 한 바퀴 돌려요.
+@0 3 일상 감탄사
+oops|이런/아차|Oops! I forgot my bag.|아차! 가방을 깜빡했어요.|작은 실수를 알아챘을 때 하는 말이에요.
+@1 2 일상 감탄사
+yay|야호|Yay! It's Friday!|야호! 금요일이다!|기쁜 일이 생겼을 때 짧게 외쳐요.
+yum|음 맛있다/맛있다|Yum! I love this cake.|음, 맛있다! 이 케이크 정말 좋아요.|맛있는 음식을 먹을 때 나는 감탄이에요.
+@1 3 일상 감탄사
+yuck|웩/우웩|Yuck! What's that smell?|웩! 이게 무슨 냄새예요?|좋지 않은 맛이나 냄새에 얼굴을 찡그리며 내는 소리예요.

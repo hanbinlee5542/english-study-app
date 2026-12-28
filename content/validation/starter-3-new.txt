@@ -1,0 +1,115 @@
+# 뜻 단위 검증 기록
+@3
+base-blue|울적한|0|1qs8ln4
+base-light|짐을 가볍게|0|1st29h7
+base-light|잠이 얕은|0|11pqena
+base-paper|학교에 내는 글|0|sbwqb7
+base-look|얼굴 표정|0|xd7u7o
+base-tell|구별하다|0|1sotbz6
+base-open|공석인|0|5apl0k
+base-wait|식당에서 손님을 응대하다|0|103c86b
+base-run|야구에서 낸 한 점|0|qp0vzr
+base-stand|참다|0|11ws5ww
+base-read|~라고 표시되다|0|1gwjqpx
+base-carry|물건을 취급하다|0|lxe6pr
+base-follow|꾸준히 관심을 갖다|0|nhxu7t
+base-strong|실력이 뛰어난|0|1c388zl
+base-low|기분이 처진|0|118r2lq
+base-feel|손으로 더듬다|0|jez051
+base-fix|간단히 차리다|0|htr029
+base-clear|검사를 통과하다|0|y1izxp
+base-fair|피부색이 밝은|0|zwflje
+base-far|훨씬 더|0|e08wmk
+base-heavy|속에 부담이 되는|0|7rwqr
+base-cut|가격 인하|0|1e43rmm
+base-serve|노선이 다니다|0|56fumh
+base-spread|빵에 발라 먹는 식품|0|1jnvgh9
+base-cash|수표를 돈으로 바꾸다|0|b0ax0n
+base-tight|빠듯한|0|1nnk1k8
+base-charge|외상으로 달아 놓다|0|1qmcxu4
+base-flight|계단 한 층|0|15inrat
+base-sign|계약을 맺다|0|m2igmj
+base-drive|집 앞 진입로|0|sazuqc
+base-climb|오르막길|0|a7x2d8
+base-rest|기대어 놓다|0|1h9bctc
+base-draw|커튼을 치다|0|7krdhp
+base-print|정자로 쓰다|0|1ddg2id
+base-school|전교생|0|jq47hn
+base-study|유심히 살피다|0|1l5ghdx
+base-count|점수에 들어가다|0|11yq63w
+base-count|중요하다|0|r8f4je
+base-company|함께 있어 줌|0|1g9x9u
+base-assistant|직책을 보좌하는|0|2fhegz
+base-regular|단골손님|0|w55hiw
+base-operate|수술하다|0|g6x447
+base-post|울타리 기둥|0|5zugyt
+base-press|옷을 다려 펴다|0|89qr0g
+base-shoulder|갓길|0|1g1ky7f
+base-fire|해고하다|0|q5dg01
+base-rich|맛이 진하고 묵직한|0|awsfc6
+base-fold|팔짱을 끼다|0|et7gh6
+base-sharp|톡 쏘는|0|10ggri1
+base-sharp|정각에|0|syq0yf
+base-volume|책 한 권|0|150mjg7
+base-opening|빈 일자리|0|3gjwio
+base-shovel|삽으로 치우다|0|1vm3e4s
+base-curl|곱슬머리 한 가닥|0|sy6stc
+base-bow|현악기의 활|0|ggmwt0
+base-tune|악기를 조율하다|0|dgn02g
+base-rhyme|운이 맞다|0|8t7glq
+base-tadpole|올챙이|0|1meoc0q
+base-anteater|개미핥기|0|t47nb9
+base-bumblebee|뒤영벌|0|1lucoai
+base-mailroom|우편물 관리실|0|q2zzp6
+base-daybreak|동틀 무렵|0|1va2s54
+base-icicle|고드름|0|z6dnxk
+base-lullaby|자장가|0|l598i8
+base-cavity|충치|0|1sl5myh
+base-doze|깜빡 졸다|0|y5rtaa
+base-shrug|어깨를 으쓱하다|0|1e0grex
+base-sob|흐느끼다|0|axhtn0
+base-ointment|연고|0|z4gyci
+base-cubby|개인 사물함 칸|0|1nveete
+base-cutout|오려 낸 모양|0|1echk9e
+base-cursive|필기체의|0|1clz4rs
+base-pullover|머리로 꿰어 입는 스웨터|0|1qvrxbl
+base-braid|땋은 머리|0|1tz6851
+base-braid|땋다|0|1pd2o4b
+base-businessperson|사업을 하는 사람|0|wem34s
+base-mother-in-law|배우자의 어머니|0|fkm1ag
+base-father-in-law|배우자의 아버지|0|67sg2q
+base-daughter-in-law|며느리|0|bxgw5s
+base-son-in-law|사위|0|1ak8zfv
+base-sister-in-law|배우자의 여자 형제나 형제의 아내|0|11tfd3t
+base-brother-in-law|배우자의 남자 형제나 자매의 남편|0|32unzp
+base-newlywed|갓 결혼한 사람|0|16ivh11
+base-housewarming|집들이|0|27pksz
+base-bridesmaid|신부 들러리|0|gal90u
+base-middle-aged|중년의|0|1e1on8x
+base-hurtful|마음에 상처를 주는|0|10p677
+base-carefree|걱정 없이 홀가분한|0|znlnhw
+base-clumsy|동작이 서투른|0|1hxntje
+base-fussy|까다롭게 구는|0|wh1syc
+base-soft-spoken|조용조용 말하는|0|16j00p3
+base-sleigh|말이나 순록이 끄는 썰매|0|1oyu8wg
+base-thinking|생각하는 방식|0|1gh8d5l
+base-unoccupied|사람이 없는|0|1bozedw
+base-sightseer|구경하러 온 관광객|0|u2xqo5
+base-vacationer|휴가객|0|1qgdtnw
+base-aircrew|비행기 승무원 전체|0|1dljxf0
+base-outskirts|도시 외곽|0|1e3ppbp
+base-mitt|야구 글러브|0|e7ct6i
+base-brainstorm|아이디어를 모으다|0|15fad8r
+base-flatmate|아파트를 함께 쓰는 사람|0|1ugo45g
+base-clutter|어질러 놓은 물건들|0|p0jyts
+base-laundromat|셀프 빨래방|0|x7hbh5
+base-carport|지붕이 있는 주차 공간|0|1dgh89z
+base-detached|이웃집과 붙어 있지 않은|0|oz9t2l
+base-flake|얇은 부스러기|0|1t5nf8z
+base-lawnmower|잔디 깎는 기계|0|1untnjc
+base-snowplow|제설차|0|a184ye
+base-homemaker|가사를 전담하는 사람|0|2ju0hq
+base-shoplifter|가게에서 물건을 훔치는 사람|0|v74n5a
+base-worn-out|닳아서 못 쓰게 된|0|1rajjqb
+base-railcar|철도 차량|0|1n3qp83
+base-motorcyclist|오토바이 운전자|0|100stmq

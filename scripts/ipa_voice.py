@@ -59,7 +59,7 @@ class Words:
     def say(self, ipa: str, alternate=False) -> np.ndarray:
         return self.synthesize(phones(ipa, self.sentence), alternate)
 
-    def synthesize(self, symbols: str, alternate=False) -> np.ndarray:
+    def synthesize(self, symbols: str, alternate=False, *, tempo: float | None = None) -> np.ndarray:
         """Run an already phonemized utterance with the same voice and timing."""
         styles = self.styles
         if alternate:
@@ -69,6 +69,7 @@ class Words:
         tokens = [self.symbols[c] for c in symbols]
         if not 1 < len(tokens) < len(styles):
             raise ValueError("invalid phoneme length")
+        speed = tempo if tempo is not None else (0.98 if self.sentence else 0.96)
         data = dict(input_ids=np.array([[0, *tokens, 0]], dtype=np.int64),
-                    style=styles[len(tokens)][None, :], speed=np.array([0.98 if self.sentence else 0.96], dtype=np.float32))
+                    style=styles[len(tokens)][None, :], speed=np.array([speed], dtype=np.float32))
         return self.model.run(None, data)[0].flatten()

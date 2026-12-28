@@ -778,3 +778,106 @@ offer offers
 email emails
 total totals
 board:안내판 boards
+@verb
+pat pats patted patting
+nap naps napped napping
+babysit babysits babysat babysitting
+@noun
+postman postmen
+fireman firemen
+mailman mailmen
+salesman salesmen
+saleswoman saleswomen
+cameraman cameramen
+businessperson businesspeople businesspersons
+father-in-law fathers-in-law
+mother-in-law mothers-in-law
+son-in-law sons-in-law
+daughter-in-law daughters-in-law
+brother-in-law brothers-in-law
+sister-in-law sisters-in-law
+sleep:잠
+paint:물감
+korea
+seoul
+japan
+china
+canada
+america
+london
+paris
+france
+spain
+asia
+england
+germany
+italy
+india
+mexico
+brazil
+europe
+africa
+australia
+vietnam
+thailand
+singapore
+russia
+britain
+hawaii
+chinese
+japanese
+russian
+arabic
+german
+thai
+vietnamese
+portuguese
+italian:이탈리아어
+@noun
+schoolchild schoolchildren
+@verb
+spit spits spat spitting
+shrug shrugs shrugged shrugging
+@noun
+eyesight
+mascara
+@verb
+top tops topped topping
+@noun
+jerky
+applesauce
+@degree
+oily oilier oiliest
+skinny skinnier skinniest
+wavy wavier waviest
+smoky smokier smokiest
+@noun
+cooking
+singing
+walking
+riding
+driving
+learning
+teaching
+washing
+smoking
+babysitting
+penny pennies pence
+@verb
+kid kids kidded kidding
+@noun
+elf elves
+disco
+speaking
+listening
+baking
+thinking
+flying
+@noun
+banking
+laziness
+@degree
+merry merrier merriest
+fat fatter fattest
+@verb
+bag bags bagged bagging

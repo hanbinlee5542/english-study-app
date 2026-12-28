@@ -1,16 +1,12 @@
 # ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
 @3
-base-store|저장하다|0|17t2llf
-base-live|실시간의|0|1v3c1nf
+base-live|실시간의|0|9bv2g9
 base-find|여기다|0|qhhjh8
 base-free|풀어 주다|0|czyncx
 base-waste|폐기물|0|1x9f8oo
 base-appear|~인 것 같다|0|14gj3ip
 base-appetizer|전채 요리|0|uugfxg
-base-steam|증기|0|p7px55
-base-avoid|피하다|0|qj93wk
 base-crispy|바삭바삭한|0|yw6qh2
-base-tag|이름표|0|qlcp1q
 base-review|검토|0|l3b93l
 base-trend|추세|0|7yadzx
 base-travel|전달되다|0|xoexh8
@@ -28,7 +24,6 @@ base-argument|주장|0|fjno0n
 base-debate|토론하다|0|qzf04p
 base-form|형성하다|0|9wni6r
 base-responsibility|책임|0|8qfkmj
-base-step|단계|0|1wa0xzv
 base-disadvantage|단점|0|t2mkjv
 base-debt|빚|0|r95zn6
 base-advise|조언하다|0|1xqatv4
@@ -39,7 +34,6 @@ base-economic|경제의|0|swti1h
 base-policy|정책|0|dm0hr7
 base-deposit|입금하다|0|8705xl
 base-link|연관성|0|95u85m
-base-link|연결하다|0|gwuh93
 base-comment|논평하다|0|nncu8e
 base-speaker|화자|0|12sie4m
 base-programmer|프로그래머|0|hkxote
@@ -50,38 +44,30 @@ base-cover|부담하다|0|186fe7m
 base-mustache|콧수염|0|8sl43d
 base-surgeon|외과 의사|0|lo8g92
 base-thermometer|체온계|0|7uc0q1
-base-bend|굽히다|0|kycu5v
 base-twist|삐다|0|kfpm1
-base-medical|의학의|0|8nkptb
 base-harmful|해로운|0|1t17swm
 base-relief|안도|0|el8k5a
 base-chill|차갑게 식히다|0|1cpdy27
 base-stroke|영법|0|r92f69
-base-joke|농담하다|0|1s5so6o
 base-shock|충격을 주다|0|6k5kuy
 base-humor|유머|0|1fqv9ks
 base-reaction|반응|0|jp6r3m
 base-passion|열정|0|lff2z
 base-behave|행동하다|0|1ts92dk
 base-cheerful|쾌활한|0|1i95y31
-base-disappointing|실망스러운|0|1jzh36l
 base-annoying|짜증 나는|0|f3bp3u
 base-sensitive|민감한|0|olzna8
 base-should|했어야 했다|0|9ioghp
 base-would|할 거라고|0|bblvs3
-base-flat|아파트|0|f44l0c
 base-rise|증가|0|1lkkb0b
-base-set|놓다|0|161ayk7
+base-set|놓다|0|1n6s103
 base-flow|흐름|0|1lfcn6x
 base-dawn|새벽|0|izuodr
 base-dusk|해 질 무렵|0|1lbpocm
 base-tide|조수|0|1nvcoix
 base-depth|깊이|0|1r6a2j0
-base-hole|구멍|0|18d0w1u
 base-pathway|작은 길|0|ver3q6
 base-creature|생물|0|1vdtl8v
-base-human|인간|0|oalj0g
-base-chimpanzee|침팬지|0|1teq841
 base-koala|코알라|0|1dd3omh
 base-alligator|앨리게이터|0|181rdt8
 base-squid|오징어|0|15nxorq
@@ -89,7 +75,6 @@ base-ladybug|무당벌레|0|18pfwd5
 base-moss|이끼|0|3vq0nf
 base-orchard|과수원|0|1pnced
 base-log|일지|0|1p70n5t
-base-rubber|고무|0|14q7qry
 base-vary|달라지다|0|z1rv5d
 base-attack|공격|0|abkdzv
 base-western|서쪽의|0|19aj52e
@@ -111,16 +96,12 @@ base-donation|기부|0|kxpbd8
 base-spirit|정신|0|19qqu4c
 base-spirit|영혼|0|1jhllef
 base-ruin|망치다|0|rqyahz
-base-treasure|보물|0|1m5i6rk
-base-journalist|기자|0|1c0pvi7
 base-wealthy|부유한|0|ic7970
 base-cultural|문화의|0|1vxn94m
 base-historic|역사적으로 중요한|0|8qa2fc
-base-ahead|앞서서|0|ksphp0
 base-plug|마개|0|1bhcub
 base-greeting|인사|0|3559cv
 base-unnecessary|불필요한|0|1fvt91
-base-unfriendly|불친절한|0|1gzxt7m
 base-insincere|진심이 아닌|0|1qod0s5
 base-fake|가장하다|0|xbsvrp
 base-inspect|점검하다|0|12h740r

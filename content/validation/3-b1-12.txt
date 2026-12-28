@@ -10,30 +10,21 @@ base-blueberry|블루베리|0|1q01730
 base-walnut|호두|0|w4cut9
 base-cinnamon|계피|0|gofgr3
 base-vanilla|바닐라|0|1enrdad
-base-silk|비단|0|1k15qzw
 base-fabric|직물|0|1w0hfbf
 base-barcode|바코드|0|1nlhtd0
 base-coupon|할인권|0|zyoafh
-base-quantity|수량|0|lgtic9
-base-continent|대륙|0|bd1oyx
-base-postcard|엽서|0|to6ryv
 base-rental|임대|0|othf6c
 base-referee|심판|0|1mtmlbn
 base-supporter|지지자|0|japxul
-base-medal|메달|0|1l23wc9
-base-routine|일과|0|apl9ra
 base-animation|애니메이션|0|lpxs6l
 base-entertainment|오락|0|10c9v7m
 base-theme|주제|0|13dbjtp
 base-decoration|장식|0|13nyw6x
-base-rhythm|리듬|0|1svghsd
 base-melody|선율|0|1bxqioa
-base-opera|오페라|0|16xptt2
 base-orchestra|오케스트라|0|1ehqob1
 base-choir|합창단|0|1of49mq
 base-opportunity|기회|0|d9vo8
 base-ceremony|의식|0|8ua0nf
-base-costume|의상|0|xxuumr
 base-qualification|자격|0|1ulv6eb
 base-motivation|동기|0|hkwv5i
 base-technique|기술|0|1wsxmve
@@ -53,11 +44,8 @@ base-cooperation|협력|0|15qouoi
 base-eyelid|눈꺼풀|0|ydj9ad
 base-eyelash|속눈썹|0|1mncgw5
 base-spine|척추|0|1uho6yi
-base-allergy|알레르기|0|1wdb6r
 base-asthma|천식|0|6gq4a
-base-backache|요통|0|1w7vokh
 base-vision|시력|0|6aemys
-base-fat|지방|0|eyvymw
 base-surgery|수술|0|co0sbq
 base-specialist|전문의|0|1xyfaev
 base-drug|약|0|1bxtepp
@@ -65,16 +53,12 @@ base-vaccine|백신|0|yv34wa
 base-sunburn|햇볕으로 입은 화상|0|10v13bb
 base-breeze|산들바람|0|ulz4e
 base-hail|우박|0|iqxa7a
-base-thunderstorm|뇌우|0|18iqh0t
 base-hurricane|허리케인|0|qcn7p0
 base-typhoon|태풍|0|yfsyt
 base-volcano|화산|0|656a9k
 base-landslide|산사태|0|1wo8t7b
-base-rainforest|열대 우림|0|1qv96g2
 base-meadow|초원|0|kya2z2
-base-fence|울타리|0|i6ibj1
 base-footprint|발자국|0|134f0kz
-base-diamond|다이아몬드|0|x7py0d
 base-mineral|광물|0|13n3s46
 base-satellite|위성|0|gevydy
 base-reptile|파충류|0|fhazi8
@@ -86,7 +70,6 @@ base-hedgehog|고슴도치|0|s24sfi
 base-toad|두꺼비|0|1vxg4jf
 base-eel|뱀장어|0|a7ggtv
 base-honeybee|꿀벌|0|1mig56m
-base-beetle|딱정벌레|0|131eoho
 base-dragonfly|잠자리|0|1mauyn
 base-caterpillar|애벌레|0|14osirs
 base-herd|무리|0|16uxicy
@@ -108,12 +91,9 @@ base-religion|종교|0|4jqqxx
 base-god|신|0|mdjrsz
 base-mosque|이슬람 사원|0|1b6cpwg
 base-monk|수도사|0|3rnqx3
-base-anniversary|기념일|0|1pszol6
 base-dialect|사투리|0|lhuy1s
 base-refugee|난민|0|2ae7le
 base-headline|표제|0|1sgl36h
-base-stranger|낯선 사람|0|r3jmdv
-base-activity|활동|0|wk5awl
 base-arch|아치|0|1mx1te9
 base-extent|정도|0|iocqu3
 base-cartographer|지도 제작자|0|gmcs91
@@ -167,7 +147,7 @@ base-inclusion|포용|0|dm2z53
 base-unity|단결|0|lvrbu0
 base-homelessness|노숙 문제|0|ut5fum
 base-famine|기근|0|16in0pb
-base-harm|피해|0|1vatflb
+base-harm|피해|0|19ab9lq
 base-locksmith|자물쇠 수리공|0|1h5wt0g
 base-workday|근무일|0|1edc69f
 base-timesheet|근무 시간 기록표|0|wj3utp
@@ -193,7 +173,7 @@ base-lavender|라벤더|0|90flbw
 base-hedge|생울타리|0|7mejin
 base-chestnut|밤|0|1658ag5
 base-farming|농업|0|vz3z8o
-base-shovel|삽|0|l9x9yk
+base-shovel|삽|0|1bidnnj
 base-rake|갈퀴|0|htmrze
 base-hose|호스|0|ovf5pa
 base-treehouse|나무 위의 집|0|10uylh0
@@ -249,7 +229,6 @@ base-trench|도랑|0|965jrk
 base-woodworker|목공|0|1cesb4i
 base-scaffold|작업 발판|0|1wqzyoi
 base-paragliding|패러글라이딩|0|36y7hp
-base-windsurfing|윈드서핑|0|gtougw
 base-freestyle|자유형|0|bv9qih
 base-backstroke|배영|0|l3tq8q
 base-midfielder|미드필더|0|r6xct

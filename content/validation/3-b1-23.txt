@@ -1,7 +1,6 @@
 # ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
 @3
 base-inactive|비활성 상태인|0|1ipo8vk
-base-missing|빠진|0|driol2
 base-random|무작위의|0|3syszu
 base-real-time|실시간의|0|1vtzxi0
 base-parallel|평행한|0|kkmtg8
@@ -66,15 +65,12 @@ base-handbook|안내서|0|181ldqp
 base-workstation|개인 작업대|0|i2us2b
 base-bookkeeper|장부 담당자|0|1tjwxtd
 base-entry|항목|0|9pn1wp
-base-lifestyle|생활 방식|0|13tv26p
 base-section|부분|0|t4vp3r
 base-geometry|기하학|0|tb3c4y
-base-recorder|녹음기|0|suxec
 base-testing|검사|0|1iyishz
 base-understanding|이해|0|sqggka
 base-instruct|가르치다|0|19xg49l
 base-recite|암송하다|0|zv9gqj
-base-blank|빈|0|1d1zhsa
 base-educational|교육의|0|154shol
 base-camcorder|캠코더|0|17jhx6u
 base-downpour|폭우|0|h5xog6
@@ -87,7 +83,6 @@ base-compass|나침반|0|1itkdko
 base-pole|극|0|1ygkz2z
 base-moist|촉촉한|0|riy8p4
 base-riverbed|강바닥|0|1705vcy
-base-dam|댐|0|b3szf1
 base-glacier|빙하|0|18q9o2t
 base-iceberg|빙산|0|w89cl9
 base-wilderness|야생의 땅|0|isw5oe

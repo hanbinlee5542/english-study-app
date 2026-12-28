@@ -1,4 +1,5 @@
 import {createContext, useCallback, useContext, useEffect, useMemo, useLayoutEffect, useRef, useState, type ReactNode} from 'react'
+import {markBridge,assignScope} from './domain/courseRecords'
 import {betaBuild} from './beta/edition'
 import {runtime} from './beta/runtime'
 import {releaseView} from './beta/visibility'
@@ -92,7 +93,7 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
    notifyStored(remove?'단어장에서 뺐어요.':meta?.saved?'단어장에 표시할 뜻을 바꿨어요.':'단어장에 저장했어요.')
  }
 
- const progress=useMemo(()=>buildProgress(profile.attempts),[profile.attempts])
+ const progress=useMemo(()=>buildProgress(profile.attempts,profile.prefs.decisions),[profile.attempts,profile.prefs.decisions])
  const active=useMemo(()=>Object.values(profile.sessions).filter(s=>!s.finished).sort((a,b)=>b.updated-a.updated),[profile.sessions])
  const launch=(s:Session)=>{
   update(p=>setSession(p,s))
@@ -104,14 +105,15 @@ function useController(initial:LocalSnapshot,account:Account,temporary:boolean){
    const explicit=direct||!!criteria?.focus
    const eligible=rows.filter(({item})=>canStudy(item,criteria?.access)&&(explicit||!manuallyCompleted(profile.meta,item)))
    if(!eligible.length){notify('지금 학습할 수 있는 문제가 없어요. 다른 표현을 골라 주세요.');return}
-   const queue=eligible.map(({item,type,gap,gapLength})=>{
+   const queue=eligible.map(({item,type,gap,gapLength,bridge})=>{
     // Even in a mixed review, a verified question has verified options.
     const access=criteria?.access??(materialState(item)==='verified'?'verified':'preview')
     const q=question(item,type,bank,0,gap,gapLength,access)
+    if(bridge)markBridge(q)
     return explicit?practiceQuestion(q,item,profile.meta):q
    })
    const s=begin(title,queue,criteria?.size===0?'endless':'normal',[],criteria?.types,criteria?.grade??profile.prefs.config.grade??profile.prefs.assessed??0)
-   if(criteria)s.criteria=criteria
+   if(criteria)assignScope(s,criteria)
    if(eligible.length<rows.length)notify('수정 중인 문제를 제외하고 '+queue.length+'문제를 시작해요.')
    launch(s)
   }catch(e){notify((e as Error).message)}

@@ -1,118 +1,113 @@
-base-rod|막대|wIRXPDLIX72n4MPs
-base-fixture|고정 설비|UlEamvR7JwYncGkG
-base-disposal|처리|s1PfaTRTrR_M967y
-base-clog|막히다|XVkmQ2glV1P-Ncf6
-base-unclog|막힌 것을 뚫다|ZxMqaGGzvfUV5B4Y
-base-rusty|녹슨|lFll-7TMstNZgWL4
-base-screw|나사|EH-6VC_cJ-D3NTX7
-base-pliers|펜치|Hd17yqvlz4gdBOD-
-base-fuse|퓨즈|GxAyE8bcn7US2DvQ
+base-rod|막대|BaOMQJWSnrvx5N98
+base-fixture|고정 설비|Kh_2KL94_0n8lEeB
+base-disposal|처리|kd4oAb8Xd58DDCTz
+base-clog|막히다|CvLZ4joasejVHTPD
+base-unclog|막힌 것을 뚫다|LRR62YmDdT9hrq3k
+base-rusty|녹슨|D4fp6xWUfN3r0tJ8
+base-pliers|펜치|r9cP1L_kAFIqri6b
+base-fuse|퓨즈|P5oro8ZSeGVwtZQu
 base-tile|타일|fdXSlswJbwAlCwzY
-base-cement|시멘트|_dnNVc-Ji0f4oqQu
-base-horizontal|수평의|y2EdpxS5oZiYoh-b
-base-diagonal|대각선의|K22fWy7Lq2CtD3JG
-base-cubic|세제곱의|7hSrjsE78kJ5xbfh
-base-radius|반지름|5TVNF9oG8Y76mcFo
-base-circumference|원주|ZZ3VGwkSlqd9R6fb
+base-cement|시멘트|XwaMO35JRUXgZtHz
+base-horizontal|수평의|c5S9skKtwNKa3Oi6
+base-diagonal|대각선의|EWHB-DlRvQOt7bjY
+base-cubic|세제곱의|8NiibDEK4hFvv6DW
+base-radius|반지름|JKsqz6ewMJj9gOpW
+base-circumference|원주|toMZrg4heGbRTpUy
 base-thickness|두께|Vw9TBcQCojewM25l
-base-cylinder|원기둥|lJESBWBFoNPVqGt2
+base-cylinder|원기둥|8UC3WcF55B2nGTax
 base-spiral|나선|jWw4T1lPAXik4yRN
 base-slant|기울기|DLuR-e4VPnLUzJuQ
-base-load|불러오다|LcvmukQvyW5JMrkz
-base-lightweight|가벼운|0TL6XV_QQbt1bCDb
-base-rigid|단단한|ZgjyYS0IdyCRBNsR
-base-coarse|거친|hWhHYtiioi1w2Sfq
-base-titanium|티타늄|pk07x9xAZGwSHZL4
+base-lightweight|가벼운|c4eTr1sZp2V4bjhQ
+base-rigid|단단한|SEULPzDHnXQxf19s
+base-coarse|거친|X20sm09I7iIYfTl-
+base-titanium|티타늄|0Ov5CghNhSoXQ5X8
 base-mesh|망|WoHokU64zLXKljAr
-base-base|베이스|QRDBYAFlKwYnA6TX
-base-forties|40년대|8RHBmbW8-gDzY9CO
-base-fifties|50도대|mZynT-6Z9qJ8-Szc
-base-seventies|70년대|WzDhvCrdD1ConNZI
-base-gear|장비|PYbqx-aa80qIls7W
-base-despite|~에도 불구하고|g4cDbSDDg92jSHrL
-base-fairly|공정하게|oaPMa3kB4ac8CUIU
+base-forties|40년대|sxuD49X7MUHGCH95
+base-fifties|50도대|qDydKsZ5kxOlCgXv
+base-seventies|70년대|zqkZRdraKTj6pT0L
+base-gear|장비|mcolD1xOkxHuny1H
+base-despite|~에도 불구하고|l-CUgoMU4l66wyyh
+base-fairly|공정하게|dSN9YL5W_Vs1tEZ3
 base-shawl|숄|wS26lnZqt4veQkq9
 base-tank|전차|1-iwnGSO5MXC1jd8
-base-streak|쏜살같이 지나가다|GPkQR3RU2hM-GDY7
-base-streak|줄무늬|yyqP7BQM4HpdnSIZ
-base-hardcover|양장본|QWluOPFIt3Km0BHD
+base-streak|쏜살같이 지나가다|Zt1dQdwH2OOJ5Ypr
+base-streak|줄무늬|0GCm3n_iOl4LQLdd
+base-hardcover|양장본|7fWDHX5O8LkRc0cA
 base-carpentry|목공|RdjFZ9WnthD3Ffjv
-base-buzz|윙윙거리다|oVLmO0mBJTr9S88q
-base-found|설립하다|t7iIrPPu4N4MWaEQ
-base-cob|옥수수 속대|SqsGIKr0-31Jz1F2
+base-buzz|윙윙거리다|cpDIcwOq7PVk30jH
+base-found|설립하다|Lb0j5N3zv_kOX2iF
+base-cob|옥수수 속대|hnX-0F4eqaNM_KyH
 base-facial|얼굴의|Ga9XtR2PWZaBJsd2
-base-alongside|~의 옆에|FEjLrQctgT7KMCFH
-base-soloist|독주자|HPjc1GlNsVN0CQJv
+base-alongside|~의 옆에|dCERaT4S2Xh01pgY
+base-soloist|독주자|tiXm4bD3RvVE0G6F
 base-violinist|바이올린 연주자|MnTYXdbWeMxbL2vT
-base-tambourine|탬버린|USpsMOf2-r7kv7s1
-base-clarinet|클라리넷|903TFFusAJLQIR0E
-base-rhythmic|리듬감 있는|4fS__9ddZYNayZxD
-base-booth|칸막이 좌석|84x_8viZ4L5p0miu
-base-encore|앙코르|mnidgD21sMXcgf3_
+base-tambourine|탬버린|Cb7IKZyWZqHpC3fL
+base-clarinet|클라리넷|QUMS0P86i4lKMb1p
+base-rhythmic|리듬감 있는|1MQUA-eO5YVTVHUg
+base-booth|칸막이 좌석|YfZ1ah-HpKhosjgZ
+base-encore|앙코르|DLDkBVskCOSqlghq
 base-acrobat|곡예사|sdueJML8FA5SK6XL
-base-premiere|초연|CfBo1kxAOdb2F5WU
-base-animated|활기찬|BIUDuplT3k324mlM
+base-premiere|초연|HxNrdS331uqOjTVH
+base-animated|활기찬|hMzSHsqPYrCtO-hF
 base-suspense|긴장감|M0bBZprq8G6J5VpF
-base-rating|평점|ydEa418ynkojPQEu
-base-literary|문학의|t83k_Yz1z3zepjVM
-base-skydiving|스카이다이빙|zsfXP2zff4qRArU2
-base-triathlon|철인 3종 경기|5UijHJ2uVA-oA_jC
-base-curling|컬링|9tF1tlyqW6UC_HqW
-base-athletics|운동 경기|cgf5JcZItIou6hkt
-base-bowler|볼링 선수|mUj_LqDPFwCfXj7_
-base-hitter|타자|fhipHyspS6mw6X1Z
+base-literary|문학의|qL6Sjx9oAYdqljar
+base-skydiving|스카이다이빙|X7BgVdmi6MhgW62E
+base-triathlon|철인 3종 경기|G2NEv7-S5LuV1da9
+base-curling|컬링|EOMthK16DgUeYuXb
+base-athletics|운동 경기|Y30Ek8il4dDlQFP3
+base-bowler|볼링 선수|qsm7UpKImI6QQnj9
+base-hitter|타자|b1szAKxJvCCtar6C
 base-hurdle|장애물|wyMnhfRPo89a2oEJ
 base-contestant|참가자|Z_c7Hnk-ZrlVdzbi
-base-qualifier|예선전|dY6QasyxTfWEfQeD
-base-bleachers|야외 관람석|Zv0ionv19kxBomfu
-base-barbell|역기|lIcCZmgjYcrFrWho
-base-lunge|런지|2sOPMwl0MqzVvV5-
-base-agility|민첩성|HQxpUCxHKriGKYXS
-base-concussion|뇌진탕|OJBXEfxtXaxuojLb
-base-shuffle|발을 끌며 걷다|hPYOTOEroy-fPgs2
-base-freshman|신입생|t1kfPR7bPWBF3hNO
-base-preschooler|미취학 아동|Unv_dEdQe7DAyV-k
-base-staple|스테이플러 심|iCeTJafDeBHKG94y
-base-tutorial|단계별 설명|kgUO2cy9EabiHPoC
-base-placement|배정|jfG-1bthyWHVgyy1
+base-qualifier|예선전|xX1Im91_fjZFpqc-
+base-bleachers|야외 관람석|CGNv-MRx2ajYFgL2
+base-barbell|역기|fl36JEVQJ5I8M7W_
+base-lunge|런지|k_HI5YXsIjCNhSe0
+base-agility|민첩성|OPrZ2GxBdUk4yMaO
+base-concussion|뇌진탕|fnfQj8KORaB2lTFX
+base-shuffle|발을 끌며 걷다|-jxZbrn23i8xNh8j
+base-freshman|신입생|Q-IlHjvk1uallDf_
+base-preschooler|미취학 아동|akmyT0sb4FqU4cM1
+base-staple|스테이플러 심|s0aYnabtmP3agUao
+base-tutorial|단계별 설명|aPI0-ZveEP5tgoqk
+base-placement|배정|NquY3CqBSV9vNyzg
 base-remainder|나머지|9ZGBORe1obg5Lrlg
-base-arithmetic|산수|aerzSeRm3_MPaZ3x
-base-pentagon|오각형|x7HYHrdwW90qSplL
-base-billion|십억|oZnDdkSUlDPC_QjE
-base-clockwise|시계 방향으로|JI64zQOy9gQxTRXb
-base-semicolon|세미콜론|hxkQoLqYXI1LcWGy
-base-hyphen|하이픈|N0FbPjSC-2V-ylOR
-base-comparative|비교급|21LsnFAbaGVYFKfG
-base-infinitive|부정사|Ytz3f9_cgHw3mzdQ
-base-nonfiction|논픽션|A56NKp9pLlrXgXvM
-base-exclamation|감탄|E07dzB1baHRpIEoH
-base-possessive|소유를 나타내는|ZxwjP9OYRv7ZqN7w
-base-fortieth|마흔 번째|tzaaUhN7X2Ws-clk
-base-sixtieth|예순 번째|HW81-FWsNDP4QK-b
-base-nonalcoholic|무알코올의|7Xg52n9coVOjKIwX
-base-nectarine|천도복숭아|kL5QShB9YkZW0F9c
-base-cantaloupe|캔털루프 멜론|4PJm6vts14uA7nmv
-base-pulp|과육|YOt6LZvz9ldeKu2s
-base-catfish|메기|svru3dmUr8RyWDTi
-base-flounder|가자미|Obw0IUGC6qODdH9-
-base-soggy|눅눅한|aN1oFG8_zWazNOMh
-base-buttery|버터 맛이 나는|brWT9t9lEsBThNlR
-base-flatbread|납작한 빵|_qexOJ8lUOUcXXWS
-base-cornbread|옥수수빵|IzppYY68hzC9AZlZ
+base-arithmetic|산수|FHXHM52JLeXX6uCZ
+base-pentagon|오각형|6x_vfpa0AWBVjS45
+base-clockwise|시계 방향으로|bEuhK0XE5lU3fBgT
+base-semicolon|세미콜론|Qpoe3wQKfwmGHziv
+base-hyphen|하이픈|7L9HWkPtYYjEzoxF
+base-comparative|비교급|eN_Cryjmg3Cj8BDp
+base-infinitive|부정사|vLMbTLTqU6e2YcC1
+base-nonfiction|논픽션|P-uwu-bOpHC-aPxx
+base-exclamation|감탄|PtcNlTFtvOT-vSEs
+base-possessive|소유를 나타내는|aF3sl2YJxU5rQofp
+base-fortieth|마흔 번째|u4Qk2hMtZT4FIOp8
+base-sixtieth|예순 번째|EJPiIZ_ezuVQuWnC
+base-nonalcoholic|무알코올의|58RB7otryXWxVrWz
+base-nectarine|천도복숭아|uyUmLB_JKKI4Ybbk
+base-cantaloupe|캔털루프 멜론|N-IX91zpgKvuO19l
+base-pulp|과육|x3rNe1PJbEyFpOoy
+base-catfish|메기|UX3yLHNvuwZx5dh_
+base-flounder|가자미|ZcrUSDPUm6hLiEBl
+base-soggy|눅눅한|Mo2ssz-O3s3GJgut
+base-buttery|버터 맛이 나는|dX2xnpd2hhhWr8H2
+base-flatbread|납작한 빵|VynrrjmQzcQOtvtl
+base-cornbread|옥수수빵|eNI3Ui7PYWa4EJn6
 base-carve|고기를 썰다|nKM2vQcwJ8p_G0Y7
 base-calcium|칼슘|IP_dhxXUWhtC4brk
-base-cholesterol|콜레스테롤|p9-DGXEku338zK1t
-base-cockpit|조종석|mF4585tvFwlW5kLk
-base-copilot|부조종사|1HAyqpU2jlT0LO2O
+base-cholesterol|콜레스테롤|R0rKSEZUHN_2iqA1
+base-cockpit|조종석|_BtSdyrmu5WZnCqs
+base-copilot|부조종사|u53VHPCWYj2mcClm
 base-jetliner|제트 여객기|78_CwoFWX79gIhfF
-base-prohibited|금지된|I9f9eDIAGh8OcvsT
-base-beachfront|해변 바로 앞의|m86azloKwHLYsyAr
-base-southbound|남쪽으로 가는|lCNT5ec99f3ckUPr
-base-bypass|우회 도로|RtnbRWM9_HDbw2H9
-base-travelogue|여행기|o4cxoKjX4m5yGzO9
+base-prohibited|금지된|DD_1viQJUd5kLu94
+base-beachfront|해변 바로 앞의|ZrdxBHUXL7hxQfS4
+base-southbound|남쪽으로 가는|FhoW7nKux762CYOR
+base-bypass|우회 도로|VzLByaYmKJjg-SLK
+base-travelogue|여행기|07-OKwqLB9_Oo77t
 base-accelerator|가속 페달|UsabLTfm7RiQgxll
-base-wiper|와이퍼|bdOH1FvwS28jm81N
-base-hitchhike|히치하이크하다|DldacqGNLrm76eai
-base-vessel|선박|eu6mh9lMC3p4bv3t
-base-lag|지연|Q6XTyUVo2cJxuxWp
-base-reenter|다시 들어가다|nXXK2ffLQDEDbdbR
+base-wiper|와이퍼|2BXwjaXp8vyUi6Wd
+base-hitchhike|히치하이크하다|iZZwX8kECcO6E_vH
+base-vessel|선박|1T_1EmVgUrF2nMcM
+base-lag|지연|M46gZKzTsPz1b9dD
+base-reenter|다시 들어가다|5RZ-YZ-4vAngpEp7

@@ -8,9 +8,11 @@ import {searchText} from './search'
 import {rotation,useable} from './taskSupport'
 import {diverseFresh} from './selection'
 import {sample} from './catalog'
+import {onBridge} from './courseRecords'
+import {bridgePlan} from './bridgePlan'
 import type {StudyPlan} from './plan'
 
-export type CourseScope=SenseScope&Partial<Pick<Config,'level'|'focus'|'autoGrade'|'manualTypes'>>
+export type CourseScope=SenseScope&Partial<Pick<Config,'level'|'focus'|'autoGrade'|'manualTypes'|'origin'>>
 export type Planning={
  pool:Item[],types:Task[],size:number,ratio:number,progress:Progress,meta:Profile['meta'],
  grade?:number|null,now?:number,recommended?:boolean,scope?:CourseScope,prior?:Question[],
@@ -23,29 +25,30 @@ type Priority=Row&{priority:number,time:number,scheduled?:boolean}
 // For a low score, first repair a miss rather than collecting more attempts
 // on the same already correct item.
 function deficit(area:Area){
- return Math.max(0,area.minimum-area.latest.size,Math.ceil(area.latest.size*.95)-area.correct)
+ return Math.max(0,area.minimum-area.latest.size,Math.ceil(area.latest.size*9/10)-area.correct)
 }
 
-export function coursePlan(options:Planning):StudyPlan|undefined{
+export function coursePlan(options:Planning,skipBridge?:Set<string>):StudyPlan|undefined{
  const {bank,pool,scope,types,progress,meta,prior=[],reserved=[],now=Date.now()}=options
  const grade=scope?.grade
  const level=scope?.level??pool[0]?.level
  if(!level||grade==null||!scope||scope.access!=='verified'||
    options.ratio!==-1&&!scope.focus||!bank&&!options.recommended)return
- const stage=promotionFor(bank??pool,progress,level)
+ const stage=promotionFor(bank??pool,progress,level,null,scope.origin??grade)
  const record=stage.records[grade]
  if(!record)return
- const onlyNew=scope.focus==='remaining'
+ const carryOnly=scope.focus==='carry'
+ const onlyNew=scope.focus==='remaining'||carryOnly
  const boost=scope.focus==='boost'
  const target=options.size||10
  const query=searchText(scope.query)
  const narrowed=!!(query||scope.topic)
- const held=new Set((onlyNew?prior:reserved).map(stage.keyFor))
+ const held=new Set([...(onlyNew?prior:reserved).map(stage.keyFor),...skipBridge??[]])
  const recent=new Set(prior.slice(-12).map(stage.keyFor))
  const keys=new Set<string>()
  const source=new Map<string,Item>()
  const fresh=new Map<number,Item[]>()
- const review:Item[]=[]
+ const review:Item[]=[],untried:Item[]=[]
  for(const base of pool){
   if(base.level!==level)continue
   const senses=base.senses?.length?matchingSenses(base,scope,query):[base]
@@ -56,12 +59,14 @@ export function coursePlan(options:Planning):StudyPlan|undefined{
    // Explicit practice of missing items can include a manually marked card.
    // Marking a card never creates a passing attempt on the learner's behalf.
    if(!scope.focus&&manuallyCompleted(meta,item))continue
+   if(carryOnly&&!stage.carried.get(grade)?.has(key))continue
    keys.add(key)
    source.set(item.id,item)
    if(record.seen.has(key)){
     if(!onlyNew)review.push(item)
-   }else if(!boost){
-    const rank=meta[item.id]?.known?1:0
+   }else if(boost)untried.push(item)
+   else{
+    const rank=(meta[item.id]?.known?10:0)+(grade===0&&level===1&&!narrowed?(item.band??1):0)
     if(!fresh.has(rank))fresh.set(rank,[])
     fresh.get(rank)!.push(item)
    }
@@ -99,8 +104,26 @@ export function coursePlan(options:Planning):StudyPlan|undefined{
   used.add(key)
   return true
  }
- const old=historical.filter(unique)
- const full=record.seen.size===record.units.size
+ const history=historical.filter(unique)
+ const missing:Row[]=[]
+ if(!scope.focus&&scope.autoGrade!==false&&!narrowed){
+  for(const [source,remaining] of stage.carried){
+   if(source>=grade)continue
+   for(const key of remaining){
+    const item=stage.records[source].units.get(key)
+    if(!item||held.has(key)||manuallyCompleted(meta,item))continue
+    const type=tasks.find(t=>useable(item,t))
+    if(type&&unique({item,type}))missing.push({item,type})
+   }
+  }
+ }
+ const old:Row[]=[]
+ // Split the two previous-grade seats. If one queue is empty the other fills both.
+ for(let i=0;i<Math.max(history.length,missing.length);i++){
+  if(missing[i])old.push(missing[i])
+  if(history[i])old.push(history[i])
+ }
+ const full=record.seen.size>=record.required
  const gaps=record.areas.filter(a=>!meetsTarget(a)).sort((a,b)=>deficit(b)-deficit(a))
  const needsWork=boost||full&&!!gaps.length
  const reviews:Priority[]=[]
@@ -139,10 +162,36 @@ export function coursePlan(options:Planning):StudyPlan|undefined{
   }
   if(candidate)reviews.push(candidate)
  }
+ // Small courses can reach 90% coverage before enough distinct items
+ // exist for a required skill. When no seen item can fill the gap, draw
+ // only unseen items that still count toward an unmet area minimum.
+ if(boost&&!reviews.length&&untried.length){
+  const need=gaps.map(area=>({skill:area.skill,left:area.minimum-area.latest.size}))
+  const rows:Row[]=[]
+  for(const item of untried){
+   if(rows.length===target)break
+   const gap=need.find(d=>d.left>0&&match(item,d.skill))
+   if(!gap)continue
+   rows.push({item,type:match(item,gap.skill)!})
+   gap.left--
+  }
+  return {rows,fresh:rows.length,reviews:0,scheduled:0,available:keys.size,replaced:0,adjusted:rows.length!==target}
+ }
  reviews.sort(byPriority)
+ const bridgeIndex=(stage.bridge??100)+reserved.filter(q=>onBridge(q)&&!q.retry).length
+ if(!skipBridge&&bridgeIndex<100&&grade===1&&!scope.focus&&scope.autoGrade!==false&&!narrowed&&!scope.manualTypes){
+  const count=Math.min(100-bridgeIndex,target)
+  const part=bridgePlan({course:stage,position:bridgeIndex,target:count,fresh:[...fresh.values()].flat(),
+     reviews,old,held,meta,types:tasks,reserved})
+  if(count>=target||part.rows.length<count)return part
+  const rest=coursePlan({...options,size:target-count},new Set(part.rows.map(row=>keyOf(row.item))))
+  if(!rest)return part
+  return {...part,rows:part.rows.concat(rest.rows),fresh:part.fresh+rest.fresh,reviews:part.reviews+rest.reviews,
+    scheduled:part.scheduled+rest.scheduled,previous:(part.previous??0)+(rest.previous??0),adjusted:part.adjusted||rest.adjusted}
+ }
  // Two independent fifths. If either review pool runs short, give its
  // seats to fresh senses first. Do not shrink the new share for overdue work.
- const fifth=Math.floor(target/5)
+ const fifth=Math.max(missing.length&&target>=2?1:0,Math.floor(target/5))
  let nOld=Math.min(old.length,fifth)
  let nCurrent=Math.min(reviews.length,needsWork?target-nOld:fifth)
  const nNew=Math.min(freshPool.length,target-nOld-nCurrent)
@@ -177,7 +226,8 @@ export function coursePlan(options:Planning):StudyPlan|undefined{
  const additions:Row[]=[]
  for(const item of freshPool.slice(0,nNew)){
   const possible=tasks.filter(t=>useable(item,t))
-  const type=possible.sort((a,b)=>(counts.get(skillOf[a])??0)-(counts.get(skillOf[b])??0)||
+  const needs=(t:Task)=>(record.areas.find(a=>a.skill===skillOf[t])?.minimum??0)>(counts.get(skillOf[t])??0)
+  const type=possible.sort((a,b)=>Number(needs(b))-Number(needs(a))||(counts.get(skillOf[a])??0)-(counts.get(skillOf[b])??0)||
     (typeCounts.get(a)??0)-(typeCounts.get(b)??0))[0]
   counts.set(skillOf[type],(counts.get(skillOf[type])??0)+1)
   note(type)

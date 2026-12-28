@@ -1,0 +1,36 @@
+@1 2 일상 형용사
+merry|즐겁고 기쁜/즐거운/유쾌한|Merry Christmas, Grandma!|할머니, 즐거운 크리스마스 보내세요!|성탄절 인사에서 ‘즐거운’이라는 뜻으로 써요.
+@1 3 일상 명사
+Santa|산타 할아버지/산타/산타클로스|Santa left me a gift.|산타 할아버지가 내게 선물을 남기셨어요.|크리스마스에 선물을 가져다준다는 이야기 속 인물이에요.
+Easter|부활절|We paint eggs at Easter.|우리는 부활절에 달걀에 그림을 그려요.|봄에 예수의 부활을 기념하는 날이에요. 앞 글자를 크게 써요.
+@1 3 취미 명사
+Olympics|올림픽/올림픽 경기 대회|We watched the Olympics on TV.|우리는 TV로 올림픽을 봤어요.|여러 나라의 선수가 모이는 큰 운동 경기예요. 앞에 the를 붙이고 끝에 s를 써요.
+@2 3 일상 명사
+stepdaughter|의붓딸/배우자가 데려온 딸|My stepdaughter is in college.|내 의붓딸은 대학에 다녀요.|남편이나 아내가 나와 결혼하기 전부터 둔 딸을 말해요.
+stepson|의붓아들/배우자가 데려온 아들|My stepson is a good cook.|내 의붓아들은 요리를 잘해요.|나와 결혼한 사람이 전부터 둔 아들을 말해요.
+great-grandmother|증조할머니/증조모|My great-grandmother taught me this song.|증조할머니가 이 노래를 가르쳐 주셨어요.|할머니나 할아버지의 어머니를 말해요. great 뒤에는 짧은 줄을 넣어요.
+great-grandfather|증조할아버지/증조부|My great-grandfather built this house.|증조할아버지가 이 집을 지으셨어요.|할머니나 할아버지의 아버지를 말해요. great 뒤에는 짧은 줄을 넣어요.
+@2 3 일상 명사
+elf|꼬마 요정/엘프|The elf made a toy train.|꼬마 요정이 장난감 기차를 만들었어요.|옛이야기에 나오는 뾰족한 귀를 가진 작은 요정을 떠올려 보세요. 여럿은 elves예요.
+@3 3 일상 명사
+sleigh|말이나 순록이 끄는 썰매/눈썰매/썰매|Two horses pulled the sleigh.|말 두 마리가 썰매를 끌었어요.|말이나 순록이 눈 위에서 끄는 큰 썰매예요. 끝의 gh는 소리가 나지 않아요.
+@2 3 감정 형용사
+spooky|으스스한/오싹한/무서운|We heard a spooky sound.|우리는 으스스한 소리를 들었어요.|귀신이 나올 것 같아서 살짝 겁이 날 때 써요.
+@1 3 취미 명사
+spy|스파이/첩자/간첩|The spy took a secret photo.|스파이가 몰래 사진을 찍었어요.|남이 모르게 정보를 모으는 사람이에요. 여러 명은 spies라고 써요.
+@1 3 취미 명사
+disco|디스코 음악/디스코|My parents love disco.|우리 부모님은 디스코 음악을 좋아하세요.|춤추기 좋은 규칙적인 박자가 특징인 음악이에요.
+@2 3 여행 명사
+newsstand|신문 가판대/신문 판매대|I bought a magazine at the newsstand.|신문 가판대에서 잡지를 샀어요.|거리나 역 안에서 신문이나 잡지를 파는 작은 가게예요.
+@1 3 여행 명사
+streetlight|가로등|The streetlights came on at six.|여섯 시에 가로등이 켜졌어요.|길이 어두울 때 도로를 비추는 높은 등불이에요.|ˈstɹitˌlaɪt
+@1 3 학교 명사
+listening|듣기/듣기 능력|This game helps with listening.|이 게임은 듣기에 도움이 돼요.|말을 듣고 이해하는 연습을 가리켜요. 가운데 t는 읽지 않아요.
+@1 3 학교 명사
+speaking|말하기/말하기 능력|We have a speaking test today.|오늘은 말하기 시험이 있어요.|입으로 직접 말하는 능력이에요. 시험 이름이나 연습 이름에 붙여요.
+@3 3 학교 명사
+thinking|생각하는 방식/생각하는 것/사고방식|The book changed my thinking.|그 책을 읽고 내 생각이 달라졌어요.|어떤 일에 대해 머릿속으로 판단하는 방식을 말해요.
+@1 3 음식 명사
+baking|빵이나 과자 굽기/베이킹/제빵|Baking is my favorite hobby.|빵과 과자 굽기가 내가 제일 좋아하는 취미예요.|오븐에 빵이나 과자를 굽는 활동을 가리켜요.
+@2 3 학교 명사
+difficulty|어려움/곤란/어려운 점|I have difficulty reading this map.|이 지도를 읽기가 어려워요.|힘이 드는 일을 말할 때 have difficulty 뒤에 reading처럼 ing로 끝나는 말을 넣어요.

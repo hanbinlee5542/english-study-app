@@ -1,0 +1,23 @@
+@1 2 취미 명사
+dancing|춤추기/춤추는 것|I like dancing with friends.|나는 친구들과 춤추는 걸 좋아해요.|음악에 맞추어 몸을 움직이는 활동을 가리켜요.
+stretching|스트레칭/몸 풀기|I do some stretching every morning.|나는 아침마다 스트레칭을 해요.|팔과 다리 같은 몸의 여러 부분을 천천히 쭉 펴는 운동이에요.
+@1 3 취미 명사
+ice-skating|아이스 스케이팅/빙상 스케이트 타기|We go ice-skating in winter.|우리는 겨울에 스케이트를 타러 가요.|날이 달린 신발을 신고 얼음 위를 미끄러지며 움직여요.|ˈaɪsˌskeɪtɪŋ
+@1 3 취미 명사
+biking|자전거 타기/자전거 타는 활동|We went biking by the river.|우리는 강가로 자전거를 타러 갔어요.|자전거를 타고 길을 달리는 활동이에요. bike의 끝 e를 빼고 ing를 붙여요.
+dodgeball|피구|We play dodgeball at school.|우리는 학교에서 피구를 해요.|상대 팀이 던지는 공을 피하거나 잡는 경기예요.|ˈdɑdʒˌbɔl
+racer|경주 선수/레이서|Each racer has a number.|경주 선수마다 번호가 있어요.|누가 더 빠른지 겨루는 경기에 나가는 사람이에요.
+@2 3 취미 형용사
+sporty|운동을 좋아하는/운동을 잘하는|My brother is very sporty.|내 형은 운동을 무척 좋아해요.|운동을 즐겨 하거나 잘하는 사람을 말해요.
+@2 3 취미 명사
+backpacking|배낭여행/배낭을 메고 여행하기|We went backpacking in Europe.|우리는 유럽으로 배낭여행을 갔어요.|필요한 짐을 등에 메고 여러 곳을 다니는 여행이에요.
+rollerblading|인라인스케이트 타기/인라인스케이팅|I go rollerblading with my friends.|나는 친구들과 인라인스케이트를 타러 가요.|바퀴가 한 줄로 달린 신발을 신고 달리는 활동이에요.
+batting|야구에서 공 치기/타격/공 치기|We practiced batting today.|우리는 오늘 타격 연습을 했어요.|야구에서 방망이로 공을 치는 일을 말해요.
+doubles|복식 경기/복식|Let's play doubles today.|오늘은 복식으로 경기해요.|테니스나 배드민턴에서 한쪽에 두 사람씩 짝을 지어 경기해요.
+scorecard|점수 기록표/스코어카드|Write your name on the scorecard.|점수 기록표에 이름을 쓰세요.|경기를 하며 각자의 점수를 적는 표예요.
+@2 3 취미 동사
+surf|파도타기를 하다/서핑하다|I want to learn to surf.|나는 서핑을 배우고 싶어요.|긴 판 위에 올라서서 밀려오는 파도를 타요.
+@1 3 취미 동사
+ice-skate|얼음 위에서 스케이트를 타다/아이스 스케이트를 타다|Can you ice-skate?|얼음 위에서 스케이트 탈 줄 알아요?|얼음 위에서 날이 달린 신발을 신고 미끄러지는 동작이에요.|ˈaɪsˌskeɪt
+@2 3 취미 동사
+roller-skate|롤러스케이트를 타다|I can roller-skate now.|이제 롤러스케이트를 탈 수 있어요.|바퀴가 달린 신발을 신고 바닥을 미끄러지듯 달려요.|ˈɹoʊlɚˌskeɪt

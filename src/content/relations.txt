@@ -1,9 +1,9 @@
 # Members on the same side are near-synonyms. Opposite sides show a contrast in this sense.
 # Multi-sense headwords use their Korean gloss. Spaces in a gloss become underscores.
-happy glad pleased / unhappy sad
+happy:행복한 glad pleased / unhappy sad
 cheerful joyful / gloomy:우울한
 excited thrilled / bored
-calm relaxed / tense:긴장한 nervous
+calm:차분한 relaxed / tense:긴장한 nervous
 comfortable / uncomfortable
 confident self-assured / insecure:자신이_없는
 brave courageous / cowardly
@@ -18,7 +18,7 @@ careful cautious / careless
 responsible:책임감_있는 / irresponsible
 humble modest / arrogant
 wise / foolish
-smart clever intelligent / stupid
+smart:똑똑한 clever intelligent / stupid
 curious:호기심이_많은 / indifferent
 hardworking diligent / lazy
 independent / dependent
@@ -30,42 +30,42 @@ afraid scared frightened
 surprised amazed astonished
 upset:속상한 distressed
 confused puzzled
-quiet silent / loud noisy
-beautiful pretty / ugly
+quiet:조용한 silent:조용한 / loud:시끄러운 noisy
+beautiful pretty:예쁜 / ugly
 young / old:나이_든
-rich wealthy / poor
-healthy / sick ill
+rich:부유한 wealthy / poor:가난한
+healthy / sick:아픈 ill
 well:잘 / badly
 awake:깨어_있는 / asleep
-alive / dead
-strong powerful / weak:약한
-energetic / tired exhausted
-big large / small little:작은
+alive / dead:죽은
+strong:힘이_센 powerful / weak:약한
+energetic / tired:피곤한 exhausted
+big:큰 large:큰 / small:작은 little:작은
 huge enormous / tiny
 tall / short:키가_작은
-long / short:짧은
+long:긴 / short:짧은
 high:높은 / low:낮은
 high:최고_기온 / low:최저_기온
 high:높이 / low:낮게
-wide broad / narrow:좁은
+wide:넓은 broad / narrow:좁은
 thick / thin
-heavy / light:가벼운
-empty:비어_있는 / full
-hard:단단한 / soft
+heavy:무거운 / light:가벼운
+empty:비어_있는 / full:가득_찬
+hard:단단한 / soft:부드러운
 smooth / rough coarse
-deep / shallow
-tight / loose
-sharp / dull
-wet / dry:마른
+deep:깊은 / shallow
+tight:꽉_끼는 / loose:헐렁한
+sharp:날카로운 / dull
+wet:젖은 / dry:마른
 clean:깨끗한 / dirty
 hot:뜨거운 / cold:차가운
 hot:더운 / cold:추운
 warm:따뜻한 / cool:시원한
-bright:밝은 / dark
-sweet / bitter
+bright:밝은 / dark:어두운
+sweet:달콤한 / bitter
 delicious tasty
-fresh / stale
-expensive costly / cheap inexpensive
+fresh:신선한 / stale
+expensive costly / cheap:싼 inexpensive
 easy simple / difficult tough hard:어려운
 possible / impossible
 safe:안전한 / dangerous
@@ -75,34 +75,34 @@ necessary / unnecessary
 common / rare:희귀한
 usual / unusual
 normal ordinary
-correct:올바른 accurate right:올바른 / incorrect wrong
+correct:올바른 accurate right:올바른 / incorrect wrong:틀린
 true / false
 similar alike / different
-same / different
+same:같은 / different
 clear:분명한 obvious / unclear
 real / fake:가짜의
 natural:천연의 / artificial:인공적인
 public:공공의 / private
 open:열린 / closed
 available / unavailable
-busy / free:시간이_있는
-fast:빠른 quick / slow:느린
+busy:바쁜 / free:시간이_있는
+fast:빠른 quick:빠른 / slow:느린
 early:이른 / late:늦은
-new / old:오래된
+new:새로운 / old:오래된
 modern:현대의 / traditional
 first:첫_번째의 / last:마지막의
 next:다음의 / previous
 near:가까운 close:가까운 / far:먼
-local / global
+local:현지의 / global
 indoor / outdoor
-north / south
-east / west
+north:북쪽 / south:남쪽
+east:동쪽 / west:서쪽
 left:왼쪽의 / right:오른쪽의
-inside / outside
-front / back:뒤쪽
-top:맨_위 / bottom
-above / below
-up / down:아래로
+inside:안에 / outside:밖에
+front:앞 / back:뒤쪽
+top:맨_위 / bottom:바닥
+above:위에 / below
+up:위로 / down:아래로
 before:하기_전에 / after:한_뒤에
 always / never:결코_~않다
 often frequently / rarely seldom
@@ -118,19 +118,19 @@ also too:역시
 here / there
 together / apart
 more:더_많은 / less:더_적은
-many / few
-much / little:조금의
+many:많은 / few:거의_없는
+much:많은 / little:조금의
 all:모두 / none
-yes / no
+yes / no:아니요
 considerate / inconsiderate
 reliable:신뢰할_수_있는 trustworthy
 capable competent
 # Verbs
 begin start:시작하다 / finish:끝내다 end:끝나다
 arrive / leave:떠나다 depart
-come / go
-buy purchase:구매하다 / sell
-give / receive get:받다
+come:오다 / go:가다
+buy:사다 purchase:구매하다 / sell
+give:주다 / receive get:받다
 lend / borrow
 send / receive
 accept / refuse:거절하다 reject decline:거절하다
@@ -140,36 +140,36 @@ answer:대답하다 reply:답장하다 respond
 ask:묻다 / answer:대답하다
 appear:나타나다 / disappear
 succeed / fail:실패하다
-win / lose:지다
+win:이기다 / lose:지다
 find:찾다 / lose:잃다
-bring / take:가져가다
+bring:가져오다 / take:가져가다
 build:짓다 construct / destroy
 create:창조하다 produce:생산하다
-fix repair:수리하다
-connect / disconnect
+fix:고치다 repair:수리하다
+connect:연결하다 / disconnect
 open:열다 / close:닫다 shut:닫다
 lock:잠그다 / unlock
 increase:증가하다 rise:오르다 / decrease:감소하다 fall:떨어지다 decline:감소하다
-grow / shrink
+grow:자라다 / shrink
 reduce lessen
 save:저축하다 / spend:쓰다
 earn / spend:쓰다
-add / subtract
+add:더하다 / subtract
 include contain / exclude
 attach / detach
 join:참여하다 / leave:떠나다
 enter:들어가다 / exit:나가다
-push / pull
+push:밀다 / pull:당기다
 raise:올리다 / lower
-lift:들어_올리다 / drop
-stand / sit:앉다
+lift:들어_올리다 / drop:떨어뜨리다
+stand:서다 / sit:앉다
 live:살다 / die
-wake / sleep
-remember recall / forget
-teach / learn
+wake:잠에서_깨다 / sleep:자다
+remember:기억하다 recall / forget
+teach / learn:배우다
 ask:묻다 inquire
 explain clarify
-speak talk:이야기하다
+speak:말하다 talk:이야기하다
 choose select pick:고르다
 decide determine
 check:검사하다 examine inspect
@@ -180,9 +180,9 @@ enjoy like:좋아하다 / dislike
 help:돕다 assist
 protect defend / attack:공격하다
 improve:개선하다 / worsen
-try attempt:시도하다
-want desire:원하다
-need require
+try:시도하다 attempt:시도하다
+want:원하다 desire:원하다
+need:필요로_하다 require
 recommend suggest
 change:바꾸다 alter modify
 delay:미루다 postpone
@@ -201,32 +201,32 @@ respond react
 delete remove
 search:찾다 seek
 get:얻다 obtain
-arrive reach
+arrive reach:도착하다
 understand comprehend
 save:구하다 rescue
 spoil:망치다 ruin:망치다
 discuss:논의하다 debate:토론하다
 call:전화하다 phone:전화하다
 walk:걷다 stroll
-jump leap
-shout yell
+jump:뛰어오르다 leap
+shout:소리치다 yell
 smile:미소_짓다 / frown
-cry weep
+cry:울다 weep
 relax rest:쉬다
-hurry rush:서두르다
+hurry:서두르다 rush:서두르다
 remain stay:머무르다
 own:소유하다 possess
-throw toss
+throw:던지다 toss
 pass:합격하다 / fail:낙제하다
 permit:허락하다 authorize
 provide supply:공급하다
 check:확인하다 confirm
-collect gather
+collect:모으다 gather
 follow:따라가다 / lead:이끌다
 expand / contract:수축하다
-combine mix / separate:분리하다
+combine mix:섞다 / separate:분리하다
 divide split
-win beat:이기다
+win:이기다 beat:이기다
 confirm / deny
 encounter meet:만나다
 admit / deny
@@ -249,7 +249,7 @@ occupation profession
 profit / loss:손실
 victory / loss:패배
 trade:교환하다 exchange:교환하다
-upload / download
+upload / download:내려받다
 install / uninstall
 birth / death
 illness disease
@@ -257,9 +257,9 @@ healthy / unhealthy
 lucky / unlucky
 anger rage
 joy happiness pleasure / sadness
-thanks gratitude
+thanks:감사 gratitude
 ad advertisement
-upstairs / downstairs
+upstairs:위층으로 / downstairs:아래층으로
 indoors / outdoors
 forward:앞으로 / backward
 quietly / loudly
@@ -283,10 +283,10 @@ seaside seashore
 fertile / barren
 highland / lowland
 freshwater / saltwater
-freeze / thaw
+freeze:얼다 / thaw
 shrub bush
 lumber timber
-shovel spade
+shovel:삽 spade
 flowerpot pot:화분
 decay decompose
 deforestation / reforestation
@@ -306,7 +306,7 @@ temporary / permanent
 junior:하급의 / senior:상급의
 lunchroom canteen
 experienced skilled
-additional extra
+additional extra:추가의
 client customer
 activate enable:활성화하다 / deactivate disable
 wired / wireless
@@ -328,11 +328,11 @@ cute adorable
 cuddle hug:껴안다
 predator / prey
 threaten endanger / protect
-get:사다 take:사다 buy
+get:사다 take:사다 buy:사다
 get:도착하다 arrive
-get:가져오다 bring fetch
+get:가져오다 bring:가져오다 fetch
 take:타다 ride:타다
-take:필요로_하다 need
+take:필요로_하다 need:필요로_하다
 get:주문하다 order:주문하다
 starter:전채_요리 appetizer
 serving portion
@@ -355,7 +355,7 @@ lightweight light:가벼운
 horizontal / vertical
 rigid / flexible
 aloud / silently
-beneath under
+beneath under:아래에
 perfectly completely entirely
 lately recently
 familiar / unfamiliar
@@ -396,7 +396,7 @@ addition / subtraction
 multiplication / division:나눗셈
 takeout takeaway
 drink:음료 beverage
-supper dinner
+supper dinner:저녁_식사
 hot:매운 spicy
 fizzy carbonated
 ripe / unripe

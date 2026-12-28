@@ -1,0 +1,16 @@
+@2 3 자연 명사
+ostrich|타조|An ostrich has long legs.|타조는 다리가 길어요.|날지는 못하지만 빠르게 달리는 큰 새예요.|ˈɑstɹɪtʃ
+@3 3 자연 명사
+tadpole|올챙이|A tadpole becomes a frog.|올챙이는 자라서 개구리가 돼요.|개구리가 되기 전에 물에서 꼬리로 헤엄치는 모습이에요.
+@3 3 자연 명사
+anteater|개미핥기|An anteater eats ants.|개미핥기는 개미를 먹어요.|영어 이름 안에 주로 먹는 곤충 ant가 들어 있어요.|ˈæntˌitɚ
+@3 3 자연 명사
+bumblebee|뒤영벌/호박벌|A bumblebee landed on a flower.|뒤영벌이 꽃 위에 앉았어요.|몸에 털이 많고 통통한 벌이에요.
+@1 3 자연 명사
+husky|허스키/허스키 개|Our husky loves the snow.|우리 집 허스키는 눈을 무척 좋아해요.|추운 곳에서 썰매를 끌던 개의 한 종류예요.
+@2 3 자연 동사
+quack|꽥꽥 울다/꽥 하고 울다|The ducks quack loudly.|오리들이 큰 소리로 꽥꽥 울어요.|오리가 내는 소리를 나타내는 말이에요.
+@2 3 자연 동사
+woof|멍멍 짖다/멍 하고 짖다|The dogs woof at the door.|개들이 문 앞에서 멍멍 짖어요.|개가 짖는 소리를 흉내 낸 말이에요.|wʊf
+@2 3 자연 동사
+tweet|짹짹거리다/지저귀다|The birds tweet every morning.|새들이 매일 아침 짹짹거려요.|작은 새들이 짧고 높게 내는 소리를 말해요.

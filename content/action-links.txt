@@ -53,3 +53,25 @@
 그리다|study-graph study-sketch art-portrait art-comic
 요리하다|habit-cook
 기록하다|habit-journal
+열다|doc-open
+인쇄하다|doc-print campus-print work-handout
+닫다|device-program
+읽다|study-page study-chapter
+만들다|study-list study-cards study-list-plan work-copies art-sculpt art-jewelry art-candle art-film
+쓰다|study-outline study-end work-brief art-poem art-story art-song
+게시하다|work-announcement
+세다|work-inventory
+가다|out-bowling out-gym out-skates out-climb out-bike out-snow out-ski out-board out-horse out-trail out-water out-canoe out-surf out-sail fit-walk fit-run fit-jog fit-swim game-concert land-hike land-camp land-fish land-birds land-stars
+하다|fit-yoga fit-pilates fit-stretch fit-push fit-squat art-fold
+보다|game-watch land-sunset land-butterfly land-clouds
+시도하다|game-try
+그림을 그리다|art-paint art-watercolor
+늘리다|habit-stretch
+시작하다|wire-desk
+연결하다|device-wifi wire-monitor
+모으다|study-research work-collect land-shells
+접다|fold-clothes
+자라다|land-herbs land-tomato
+던지다|play-throw
+더하다|device-list study-quote
+페어링하다|device-tablet

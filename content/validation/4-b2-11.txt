@@ -72,7 +72,7 @@ base-proprietor|소유주|0|1i84b00
 base-marketer|마케팅 담당자|0|1auxf7w
 base-copyright|저작권|0|3re6p2
 base-tourism|관광 산업|0|1m3caxu
-base-opening|개점|0|16fjmce
+base-opening|개점|0|1ax94j9
 base-coverage|보장 범위|0|2he7i8
 base-regain|되찾다|0|x0o6pj
 base-accumulate|축적하다|0|1lz2iq2

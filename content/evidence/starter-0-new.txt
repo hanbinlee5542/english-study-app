@@ -1,0 +1,46 @@
+base-bag|봉지|K5GpF91t83DCgIaH
+base-old|나이가 ~인|d3SYAg0wmOeS1HLH
+base-love|아주 좋아하다|cgup4otS_H6V0mux
+base-play|놀이|9tkRe6fWcghee--w
+base-walk|산책시키다|iFUwZMRb2KCoMt-A
+base-sleep|잠|GKuvG7ltFpAv4X9O
+base-brush|이를 닦다|J0L1tMiFFUoPwr5h
+base-color|색칠하다|rYdoj_P019hC6LxS
+base-paint|물감|TqcK6XGw4sPE-x36
+base-fun|즐거움을 주는|qDNluoBmJCF-dFRR
+base-english|영어로 된|jUkEHp5uklG8Uq2-
+base-korean|한국의|Tk8-95VANiAvqZg9
+base-thanks|고마워|0ARYzwWYFZjtrL_q
+base-you|너를|icswqVhmHozwboGl
+base-his|그의 것|Oy0dKOMfNVIExpmo
+base-christmas|크리스마스|iDDDG5GPz0jJOwDR
+base-yeah|응|Y0acmYQgcfFOQ3Ki
+base-nope|아니|4ciWyW4w13Qk8hr_
+base-aha|아하|6VkjmTSmr803zG_0
+base-bye-bye|잘 가요|hSUe57yrzk8UbgYh
+base-ah|아|Tq9lCH5OyjgyD5yQ
+base-cola|콜라|C_n0CP-qOQAfcpar
+base-korea|한국|en5PukNnZjiSJrxB
+base-seoul|서울|N64infDwEgcAAOWT
+base-japan|일본|7dqn5CDio7gObaY2
+base-china|중국|br5kWn-qdOqnnuAV
+base-canada|캐나다|zGZyDUVSExoC4Ia_
+base-america|미국|uGwuED8jgWtRlyN0
+base-london|런던|bii2sOUX1wb6arOG
+base-paris|파리|g0-FKr0J8TLnlz2H
+base-france|프랑스|UV6zgYXtXEIwRu3c
+base-spain|스페인|AFCoSidZA206Ta04
+base-asia|아시아|5yZct4sE9dOYtHtm
+base-sticker|스티커|l4uZfMVvCxK8cdE6
+base-yo-yo|요요|khHFCRAwNaMdRbZN
+base-yummy|정말 맛있는|jD7u8v9G88UHuQNT
+base-ouch|아야|8VlZnFCegcm2n-Qy
+base-hooray|만세|qyAxlB8IGcU-xRj1
+base-hey|저기|0ErJwXzx-8OsatTA
+base-teddy|곰 인형|0mXAPYRDBK8keTMi
+base-monster|괴물|f109xZ0bzk8Ne1D8
+base-oops|이런|ycf1b03r8k2yK3Yi
+base-mama|엄마|sr_c8A9L29NoZ-Za
+base-papa|아빠|XNIzVRxIbmIwVyrE
+base-granny|할머니|41c21LkWp2fkY1Fw
+base-yep|응|xX6Bs1509ZSiDVn2

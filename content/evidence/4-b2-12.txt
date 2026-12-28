@@ -1,237 +1,237 @@
 base-picture|상상하다|6qBQGhSRNYdPflK_
-base-sit|놓여 있다|hkifLp4b-Ssk5Xfe
-base-pass|고개|2QomhOD5plyutyDp
-base-nutrition|영양|_F1YTjOJcnjlV_C_
+base-sit|놓여 있다|cXhNrx9DKiAxqFyl
+base-pass|고개|0iAMkifAXFo-DCW1
+base-nutrition|영양|G6GnQQNGWlyGQhS8
 base-utensil|조리 도구|sNYDxBg1KnO9Ichg
 base-rinse|헹구다|wzAFpUf0q8yVDUwl
-base-digest|소화하다|sMciditLbBqohyPk
-base-tag|태그하다|hSJuqZ6NCOEgWRC4
-base-original|원본|6GrsRTKP5NMadMaa
+base-digest|소화하다|m22qQuEy34Agwt5c
+base-tag|태그하다|VMgm71Xg080_z72u
+base-original|원본|Aucl1bI7XLO_zM7B
 base-bid|입찰|udUiSaWxpqHdNaT7
 base-auction|경매|Qb5vkfkJ6ErcnRXN
-base-approach|접근 방식|xQTyebjym8BE3kUj
-base-toll|통행료|kpJy4HkwQr7wdQfv
-base-commuter|통근자|A2SSACTSSj5T3j5V
-base-amenity|편의 시설|JKwrKjK-A_qQdzhI
-base-overlook|내려다보다|LoWWSM-Nq1zrM8P0
-base-adjust|적응하다|tntiyoxBZAkYIBEc
-base-adjust|조정하다|ePYU-_T3m4lATyY0
-base-reschedule|일정을 변경하다|T6LmxAuxKhwyWMO4
-base-performance|성능|54-plVtFFgId_9rx
+base-approach|접근 방식|Deoa-1HkeH0wbWuo
+base-toll|통행료|dloW44e_2MXNecHW
+base-commuter|통근자|QP1tFPTxwoApeUst
+base-amenity|편의 시설|Grl43VH-bN3c4tdF
+base-overlook|내려다보다|Plh0_w6DTDTfLp0y
+base-adjust|적응하다|r_vmKGLgC8SjaY4e
+base-adjust|조정하다|uk-UoiqhfWKv2im9
+base-reschedule|일정을 변경하다|tWWmfgstKJuOxL1Y
+base-performance|성능|BdTq-rTynI6xREm4
 base-instrument|기구|AEJ4KU8UlWnPpZm2
-base-amateur|아마추어|txNEh1bvuM3RwNW5
-base-enthusiasm|열정|aBI8BwJMCQ4-G4Q5
-base-endurance|지구력|vEPMJcRvv0Dj59Dt
-base-stamina|체력|Y8KZkz3exBjFKfLa
-base-subtitle|자막|04yTziGUF0EG-7y6
-base-compose|작곡하다|YnFf5zKnihOwTaJf
-base-appreciate|감상하다|tB7OUC-sTbIVeQcN
-base-exhibit|전시하다|Bi-qy-eubK1BK5rU
-base-artistic|예술적인|Bu3EGdklxjc0lHVE
-base-impressive|인상적인|YRnSKzigToDKCEeX
-base-class|계층|Bwe5OQJ6Fbq4jjGz
-base-question|질문하다|Sv2yfP8qDaUb4Kq3
-base-term|항|abLbQFrwCDEOp4kB
-base-rule|판결하다|3LjhwZN1pjK06_f3
-base-quarter|분기|VjkYAlERVNGS2VM8
-base-pupil|동공|IsYWUJYDRul2UK8t
+base-amateur|아마추어|d_ZhlfX2TAS8a2_u
+base-enthusiasm|열정|TT3QFssnJWY9eSWI
+base-endurance|지구력|l988zrABeRKpPFPp
+base-stamina|체력|qO43Ao16BdCf9ogg
+base-subtitle|자막|W8mshVVULgfjXXfD
+base-compose|작곡하다|CCk9_rgMcm_khm6m
+base-appreciate|감상하다|jhIwMmFDaBNK5IlJ
+base-exhibit|전시하다|kx0X9CpxrowRTBcC
+base-artistic|예술적인|FZ8CjLJJPkU_JxYh
+base-impressive|인상적인|vWm2F1NoO84NqO_-
+base-class|계층|vOq6w7XJUa3QLAcr
+base-question|질문하다|mwPQhg50B3b0tR5w
+base-term|항|nkUws0u1aCjOzVyU
+base-rule|판결하다|yS1APMKzPVmOxdud
+base-quarter|분기|bg6I6EXLYiqxndtU
+base-pupil|동공|9xRrXXAkhnfjACwb
 base-progress|진행되다|AcK0Uww0n5McOZMa
-base-failure|장애|3cvxVQeVE_xY3yMd
-base-recognize|인정하다|a5x-dbbHzhvlanP3
-base-assessment|평가|-cwz5H2IcqAz-D9T
-base-criterion|기준|W2uZ3NrL5Uz30LWi
-base-objective|목표|EZnXpKwOxFqU-nju
+base-failure|장애|bR5NsDa6wuobGw7o
+base-recognize|인정하다|PKP9106ZXhLKDvFp
+base-assessment|평가|jzO6LVQcE5wug8VL
+base-criterion|기준|EvdiTyeGaGk9iNeW
+base-objective|목표|Gx6rgKYca7KBwwMz
 base-interpretation|해석|dSvp1_lLkL5OVRyJ
 base-assumption|가정|rZyhbmPsc72rkVRi
-base-faculty|교수진|LHoFF2yu1PHkRgOn
-base-workshop|실습 강좌|2D-e9rkzhODZw0DB
-base-institution|기관|MAelktsfEH1mTVHA
+base-faculty|교수진|d0DyJtorae5PnDXG
+base-workshop|실습 강좌|HI0CaZijuAn-awOV
+base-institution|기관|Z2OwSRq3DxM7yLNN
 base-thesis|학위 논문|4oton37EO-TwQYOs
-base-survey|조사|ZqGKCUKdcc1azNCe
+base-survey|조사|WUio3bZHgd0cchHs
 base-comparison|비교|qLQKmVJrAhhblDIO
 base-statistics|통계학|maUJe1bdULQ6Ezma
 base-probability|확률|JPCm7MU5NsIevTm3
-base-literacy|문해력|ZzoWaP2flR_hkl4z
-base-comprehension|이해|0fE-u0imXR_qGCVB
-base-fluency|유창함|Y2oQxWX1H_J-LUit
-base-revision|수정|ZiOj8zejD1x1F4O5
-base-analyze|분석하다|Fee4Rsq7aorVfIF4
-base-interpret|해석하다|2osrvRF0vVBJNof0
-base-clarify|명확히 하다|f2fOWg0FaHwQgzm_
-base-emphasize|강조하다|hwrt534-H5AHN5Ww
-base-reflect|반영하다|TXZnE5S7j-7f1z6g
-base-convey|전달하다|ku7la_mVgLabkoZ0
-base-relevant|관련된|ILtd39mzDmuPR3Hu
-base-precise|정밀한|XDJb95jlDRNDpjjj
-base-appropriate|적절한|0A3YzSlRX0P4_bxy
-base-essential|필수적인|BgfOoUazgfdTiCul
-base-specific|구체적인|hcjm_Hh74H1k7id7
-base-trade|기능직|DfciKrRTUt_ucS4V
-base-concern|관심사|CmmtO__TxC_yYVNI
-base-impact|충격|rAcSiqYHVlFch_dR
-base-impact|영향을 미치다|3ioCJ1LAbQrtvCsk
+base-literacy|문해력|x4j1PDDfd4bWk36V
+base-comprehension|이해|Y-gFmx7JJ7GVscy-
+base-fluency|유창함|xrHAb4zsDMYWPSpS
+base-revision|수정|TqIzMIXB1nJeiGSa
+base-analyze|분석하다|Ll68x-IRLXVmlX7d
+base-interpret|해석하다|_OeR_H-I7nrDlh4r
+base-clarify|명확히 하다|_vZ9z0b2w0304OXy
+base-emphasize|강조하다|e0AZmongeyNByjH0
+base-reflect|반영하다|XwRmUk4MmopcGpNT
+base-convey|전달하다|GCXoyjLjlS4OkTVW
+base-relevant|관련된|V5CbHcoQ32K4rS81
+base-precise|정밀한|gGA3PDE9yKm8NzDs
+base-appropriate|적절한|169rC0FQWMmFz6md
+base-essential|필수적인|FwIN6zauGWcJTaOl
+base-specific|구체적인|3knR53GKysdUCaSe
+base-trade|기능직|3n49xDz5xMUWIo5J
+base-concern|관심사|upCsmwL0UfRoopUR
+base-impact|충격|Kdh6k9Ql2166ZiJS
+base-impact|영향을 미치다|r84zl5ItAeJxK7BF
 base-interest|이해관계|4uXaNF3-VoVzna7g
-base-control|통제권|fmqaup6Sv1NhSpaF
-base-increase|증가|qu-OqyBQFab8oKxV
-base-employment|고용|k6p3XAs1F4q1nPYP
-base-unemployment|실업|_FVHxhm4cS96WeL0
-base-recruitment|채용|HCW3MoWLwx_X62jV
+base-control|통제권|K3dji5EBwMnrDfk5
+base-increase|증가|k1eRCSmuWqiD3v0T
+base-employment|고용|855usQrKUU0e-d4j
+base-unemployment|실업|Jyr-YyQnFNQK8WXV
+base-recruitment|채용|cz5ewOpnUo8EcN1_
 base-resignation|사직|bOIqEwV5WlIDMeie
-base-internship|인턴 근무|aNJUUSt1I9GMC3Me
-base-leadership|지도력|DPhEQAJB74cRsZ6P
-base-productivity|생산성|mDSaWvQrw2xwlm3e
+base-internship|인턴 근무|w1pYOFIoRl3Xjv3F
+base-leadership|지도력|Iefj5pNH8I7k6Y-W
+base-productivity|생산성|NrkLLkEAPulyfs5w
 base-efficiency|효율성|1rAj4o1a4fZfSMyT
 base-collaboration|협업|lXKYFvjGPXwh84JH
-base-partnership|동업 관계|YufYAqK3j_lRtoMQ
-base-approval|승인|-7QWSqS1GpvpnbPZ
-base-permission|허가|a4vPXx0nlwUSM7AC
-base-expectation|기대|wYyj_sEKPcBAsAru
-base-contribution|기여|HCgfbyQoRMOZqGkr
-base-implementation|실행|399JNo7m3b85nm_z
-base-revenue|매출|APxtCozdxr2H02-x
+base-partnership|동업 관계|HeA_BOR2C1iU5LfX
+base-approval|승인|Q6ih-dKCAbk_fx_o
+base-permission|허가|ilBmtGrOOeyq3I3N
+base-expectation|기대|CbXb7BE1RRitQPUj
+base-contribution|기여|Imj6uWrGU-TZRrTK
+base-implementation|실행|rJ2KfwwTxOOtD7WT
+base-revenue|매출|yQ9WKi-qNZeIe5NE
 base-commission|수수료|xZobmPmmHSu3LpeR
-base-mortgage|주택 담보 대출|sG63gjcOdZI5tMBo
-base-debit|계좌 인출|-xzkRt-hi0hiL3MV
-base-firm|회사|r2IBW7g9sySjgOu3
-base-firm|단호한|5ftJG3RHffNMDJGg
-base-economics|경제학|VaOPmRg_nWTbekut
-base-marketing|마케팅|xz8b3VxAUhxcIN6v
-base-resign|사직하다|SE4VJTksSs4mZRY6
-base-assist|돕다|NEpPBvhtnr8UFEYY
-base-maintain|유지하다|xIY87n9rtXPA2EpY
-base-expand|확장하다|bIKFXHMYDlRVK8RR
-base-obtain|얻다|u-V6XDwgYGGjum1a
-base-allocate|할당하다|L3q33aZfOxS0RbOX
-base-ensure|보장하다|waEnJZmM60DUeHX5
-base-qualified|자격이 있는|GkCVoE8IV5fL2A8g
-base-sufficient|충분한|P8XRFKBK_vV-oelu
-base-confidential|기밀의|VFA9OzMRI1D4EAyN
-base-valuable|가치 있는|-yEaWOOTnTkvpJQK
-base-potential|잠재적인|_FLR7WLvqU85mTAt
-base-overall|전반적인|9iJlT4IOEbyRpwog
-base-input|투입|-YKUFdJKdSZ7h1PM
-base-notification|알림|XdvIrmQSwWUx8Dwk
-base-transmission|전송|Hz_Oeibpw2oqmqa6
-base-automate|자동화하다|kDkb3b7tCJJiHMki
-base-subscribe|구독하다|pbKGGJiYhHHKQrkJ
-base-interact|상호작용하다|-zIco6BuqlsEqJUH
-base-interactive|상호작용하는|3qER63mGC6E0-0wQ
-base-innovative|혁신적인|GctgKm5OtW3CkExV
-base-diagnose|진단하다|TRXLIVpZhvmtNLkL
-base-discomfort|불편함|K54XWOsq60-y9m5q
-base-posture|자세|BANeKwU0zMeczv-n
-base-exhaustion|탈진|H6z-3c9DpTxVKNzb
+base-mortgage|주택 담보 대출|JViKihbveWsc4fJp
+base-debit|계좌 인출|CqJ-jYBaHqVFlsCh
+base-firm|회사|j1s0Hdf3czITuPbp
+base-firm|단호한|TI4vzNtb1LRA82Mk
+base-economics|경제학|gAhSuMbMSSjkcr2o
+base-marketing|마케팅|dlPqoR6Qw6v4uWcu
+base-resign|사직하다|5f4pekra6nABdRfr
+base-assist|돕다|OUkuQSFEJ3IbbINs
+base-maintain|유지하다|8SL0Tlbf4IxTcT4t
+base-expand|확장하다|WYJLCvhL9gXzm4IE
+base-obtain|얻다|zT1Bg4GpITpbT3LK
+base-allocate|할당하다|Ggy9Ao2ap7rU0yhM
+base-ensure|보장하다|u_i_cv7S7RaS4ov7
+base-qualified|자격이 있는|AtHz9rcLYQQ4cSoM
+base-sufficient|충분한|641rA1TcnLVw7kur
+base-confidential|기밀의|F1Q6cgwWEmulnixU
+base-valuable|가치 있는|cqCWHwluEbPFoD56
+base-potential|잠재적인|sDdzz_qgAAKcBg57
+base-overall|전반적인|DpSwoXC-kXvevYz0
+base-input|투입|-r5iCJK5Dki1JGyC
+base-notification|알림|BLTeeA1SJZwxnlQu
+base-transmission|전송|3m-HGFct90hkBffr
+base-automate|자동화하다|yZQg0iq9-_oEiGN_
+base-subscribe|구독하다|fnKBWU5POtS1dSv0
+base-interact|상호작용하다|NyYUA2C0wb9yA5bM
+base-interactive|상호작용하는|6ZgHul6vGNhbq7w3
+base-innovative|혁신적인|qbn-r2umCnLxZxqt
+base-diagnose|진단하다|UtJk-bRs0bK3V-95
+base-discomfort|불편함|YEhInp7qbwc7vf2M
+base-posture|자세|1GG_kZv1szOFbNbJ
+base-exhaustion|탈진|h1eaEY1_y5HybRew
 base-fatigue|피로|Y0dmEXxCkozs9vce
-base-disorder|장애|C_D6A7ULEF55mBUX
-base-depression|우울증|QS4WhXTmGNMHS_hh
-base-anxiety|불안|7KbHGTTGqI4GJPOK
+base-disorder|장애|EWkdRXkCyVFgetL_
+base-depression|우울증|v4z1Ql1aGWz0JZRJ
+base-anxiety|불안|yk8t44zW7x5Jg0_f
 base-relief|구호|ouias4Pf5VPLYy-z
-base-bacterium|세균|qQoeNJdqkBaMSlhg
-base-poison|독|0r1WeFNgAkzF_P7T
-base-inject|주사하다|fJ4wj8N7x8tfq6b5
-base-infect|감염시키다|1PSfbABwS34mGgfl
+base-bacterium|세균|TpIwJgCQuMQsbxrE
+base-poison|독|Yq1OUwmj3YeZ8wmG
+base-inject|주사하다|Lc0W8dxO9KlmorRU
+base-infect|감염시키다|bDSCGzATr8pL1lYJ
 base-fatal|치명적인|wLELq-3Nyt4Ndnx0
 base-elderly|연세가 든|MUseBVYHp0xOGS2t
-base-insufficient|부족한|MLhNIjDCfIyveN3W
-base-beneficial|유익한|VLdHs-83qIjz_rRD
+base-insufficient|부족한|cKXTI3VO-hvJys-R
+base-beneficial|유익한|p6bSgak4ZQpGzsZj
 base-frustration|좌절감|-AK0F0TF0e6-u6u3
-base-gratitude|감사|aTx0Jb90iQNcm4Rg
+base-gratitude|감사|hslwI1qJO7f8pQ9T
 base-sympathy|동정|shwJUl9hgrxIKBUc
-base-loyalty|충성심|nPNb1RO1JAFgLJ6x
-base-generosity|관대함|gYSiBNzWpd-uceeX
-base-curiosity|호기심|DTpHa-itX_Mqu7Cu
+base-loyalty|충성심|NT8XItBuT9BMbi7B
+base-generosity|관대함|DoGs2RU1xO5v2qYr
+base-curiosity|호기심|3q2ojAhm5a2UknIF
 base-determination|결심|KKNsKlwoe7b6p92M
-base-optimism|낙관주의|fdJQCqcKNz4p9yNV
-base-pessimism|비관주의|tP2E6P_w4fs5_E0e
-base-intention|의도|KbSqHv4GjfLQ3ZkZ
-base-awareness|인식|dLjxm2EIzqzRu3uU
+base-optimism|낙관주의|YxUAC5stp9z9KR87
+base-pessimism|비관주의|xeFxulV5UI_5Gek5
+base-intention|의도|ole3lQP4JN-xNDyP
+base-awareness|인식|eouIbt9w3tKjOvFh
 base-frustrate|좌절시키다|P1ih8KuPumCsH3hh
-base-accuse|비난하다|MSw87QdLDw4aFSdG
-base-threaten|위협하다|UErdUZisq8RWn3EP
+base-accuse|비난하다|AH4iQe-DwftPA3_d
+base-threaten|위협하다|RvckAJbfYYoUU0_d
 base-overcome|극복하다|BiDd1NVwjwwBj-Gf
-base-hesitate|망설이다|Jgvt7JYaaW2cL74A
-base-admit|인정하다|vxXM4Cx8z-Xr01na
-base-confess|고백하다|Tv-Vm5tR68m4ln59
-base-deny|부인하다|vXAmuKHQFuYUDHXj
-base-assure|확언하다|kKyY9GXm7b5VU0ar
-base-motivate|동기를 부여하다|vr8bAk554i_NulJF
-base-appeal|매력|r0DhW44BCq6MbH46
-base-sigh|한숨 쉬다|isKU-5W3-PIgbog4
-base-frustrated|좌절한|fdvZYvvl6MZ6HlP_
-base-furious|몹시 화난|sC5XC4TpzFF2DdJD
-base-satisfied|만족한|rWbAR22_cM6CzMC3
-base-enthusiastic|열정적인|kHSSc752i4kKxrvR
-base-modest|겸손한|dyTBeAInp8FD_ihd
-base-awkward|어색한|UoUbys7V3Oxdp5B8
-base-confusing|혼란을 주는|24rlH-loFWr9_MCM
-base-against|대조하여|KwAt6rEo5Q1tyuOY
-base-blow|타격|qQMQf1cq1Zsg1dXX
-base-trial|시험|lvQYz-VjE4IL3cgk
-base-blunt|직설적인|cU6Adbj5Rv1EELlb
-base-inconsiderate|배려가 없는|XOwIWFtR9WORmEWF
-base-humility|겸손|9V0H-2IDHPyPB1gq
-base-integrity|진실성|n7P9QC4a6_JcEKaV
-base-invaluable|매우 귀중한|sxWhjXF6IIyCCn-U
-base-incur|비용을 부담하게 되다|5HtFWIj3YkC4n3pP
+base-hesitate|망설이다|Dxbe8FV-x3bJerYL
+base-admit|인정하다|DLkDj4xTnFiJpEGk
+base-confess|고백하다|eFtahA3r7uPDOTBa
+base-deny|부인하다|AgM-zUv8NpTeR-W-
+base-assure|확언하다|QD05up67vDImpAd-
+base-motivate|동기를 부여하다|YeyaJtdWpa-G5LWz
+base-appeal|매력|0Rbs6Uk_4R6JmfN8
+base-sigh|한숨 쉬다|6603hQP8bBScoQ74
+base-frustrated|좌절한|K1Zu0GgcldczjW5y
+base-furious|몹시 화난|z3cqheAZ75RYlNGv
+base-satisfied|만족한|j1yNvJsiy9iDvCza
+base-enthusiastic|열정적인|TcykIrQZu8KQLzl7
+base-modest|겸손한|kockQFSKIWgTw-MC
+base-awkward|어색한|959L9lTPPjqC4nSF
+base-confusing|혼란을 주는|DhfFXPXz_Qda7U0-
+base-against|대조하여|VTyOcZxPFqvUivK1
+base-blow|타격|UDxvk0I6-iihBr46
+base-trial|시험|iAwWsADLjnTjZH01
+base-blunt|직설적인|3Pjm4gfciuG4Wa5O
+base-inconsiderate|배려가 없는|gcLhhNW5A4H-T5_g
+base-humility|겸손|-JjfDIRkJSvLDcRV
+base-integrity|진실성|gcNXOHCIdrtdAoWc
+base-invaluable|매우 귀중한|hpf_vVJ23sB26OXa
+base-incur|비용을 부담하게 되다|ScsrZmhcjkUbZJDN
 base-preparedness|대비 태세|DwgmvmHdAKPof-97
-base-biodiversity|생물 다양성|smjZtTG0ZLOG6Epy
-base-intervene|개입하다|DlcjpLskJsErwthO
-base-spark|촉발하다|LLWJfVN_4_TFZCej
+base-biodiversity|생물 다양성|BDgI6eTyFy1z_qxh
+base-intervene|개입하다|84nIFmmSzb9MnxgR
+base-spark|촉발하다|3bQu8PIp3f83kWyj
 base-testimonial|사용 후기|hTWcUeeWYAX1nkGH
 base-waiver|권리 포기|UWZE_UdOp7Iv1MdW
-base-redemption|교환|mM6gHNomts5uTAIk
-base-appraiser|감정인|9zcvHPAXcz6H0s-_
-base-inflation|물가 상승|zejRwfJ2VasZ5nYp
-base-fluctuation|변동|D-l7OqhewgFi5nh6
-base-valuation|가치 평가|J_kuV1zVGP5v389v
-base-allocation|할당|2xxK-ocJ6qxTeRbS
-base-deficit|적자|rodfQ_DLcbByAlcj
-base-fulfillment|주문 이행|Iw5WFOV8RgSdB9I9
+base-redemption|교환|N35LhN23vX_ZGOMg
+base-appraiser|감정인|3nUavYwBC6r6cIi2
+base-inflation|물가 상승|eudM5TNeJ2L_a9fs
+base-fluctuation|변동|UankKAWkivQ23w-F
+base-valuation|가치 평가|O1r5sCg6iIquZnrX
+base-allocation|할당|029nGljjY8A3Ppow
+base-deficit|적자|9dYiYjvl0gQfSisN
+base-fulfillment|주문 이행|Fm4N5ySUJxPpPrF5
 base-traceability|이력 추적 가능성|8QS-MrCpn4HKseMv
-base-versatile|다용도의|FE2CrQPkB0ucuCt1
-base-lavish|호화로운|eHFB8_d9pp8ssXKM
-base-refined|세련된|uVKAVR6TDD30ITQP
-base-conspicuous|눈에 띄는|pZCSasJ0mclSYHah
-base-bespoke|주문 제작한|8R9tjLqU3KU9Gkdr
-base-ethical|윤리적인|Qp_GsAuQiySXV-zh
+base-versatile|다용도의|M6G7oR_tSGyDQwS4
+base-lavish|호화로운|Rqe3mXCF6nupu_-5
+base-refined|세련된|kG1a4OlIQ-V0Ko2T
+base-conspicuous|눈에 띄는|BbHgLy6-PiIpFcPd
+base-bespoke|주문 제작한|fTn39hr1USElAv59
+base-ethical|윤리적인|qYYswnoxJo2wD4yy
 base-unsolicited|요청하지 않은|3mYzMUla_7vdfhVz
-base-appraise|가치를 매기다|YQwvwxfkF46gbvRk
-base-authenticate|진품임을 확인하다|dXAhH3o1IjtdfsyH
-base-procure|조달하다|Ynbnio0V9Eu6pamf
-base-indicator|지표|2iGfowlfqqafWSIL
-base-maintainer|유지 관리 담당자|kzCFBArYj37Oufnp
-base-operator|조작원|dlnoJ-Tgj2fOoWRP
-base-boolean|불리언|L_WK6U0zZF9Uw1ne
-base-segment|구간|se3YJciLmFgJQHn1
-base-buffer|완충 장치|9KN5g7Frx3f5OeJc
-base-sequence|순서|dLjevNg7XMirScCw
-base-interval|간격|F3vSO93_Az8mWD5t
-base-execution|실행|qjiON_Y1nNpD3k3X
-base-deployment|배포|qCPLwtQrtlV3C6tc
-base-rollback|이전 상태로 복구|VUebp33N3TiPpF22
+base-appraise|가치를 매기다|0ylvg0ZoL-t6-hJ5
+base-authenticate|진품임을 확인하다|uCEZEPJk2AFkuQtW
+base-procure|조달하다|TFKO-XMLOq35GVkB
+base-indicator|지표|-eGPQzwrAQwZ9aRJ
+base-maintainer|유지 관리 담당자|35zRn0hNIWys8ROn
+base-operator|조작원|gbds9BR4LwWC--VJ
+base-boolean|불리언|Eh9dtv0JcwP1OqB0
+base-segment|구간|VHteJoeqAayEM2OA
+base-buffer|완충 장치|JpseKVvPOuKGaBy6
+base-sequence|순서|6yZ2xwS_jTIDcRfI
+base-interval|간격|xXP05ZEjLQzb52Fo
+base-execution|실행|5G4huzCTATf_C1PF
+base-deployment|배포|fbQpcUZ46hMadEqq
+base-rollback|이전 상태로 복구|tB0eM6X4hViFAQYA
 base-artifact|결과물|SqoQaBr583O1wBb-
-base-accelerate|가속하다|0qLPD_GTYev9y-_j
-base-append|덧붙이다|zK4m3Hxz5iB9jAm0
+base-accelerate|가속하다|_4lGV2UtlHZWyMQW
+base-append|덧붙이다|eDGgPIldG9AKwTYw
 base-embed|삽입하다|6DGNs_TmKu7ApPBX
-base-reinforce|강화하다|VG6H4tqDfVRfuIVo
-base-restrict|제한하다|p5zyeinM3DmCV8BC
-base-standardize|표준화하다|fHypxbaFPQ_MDV1G
-base-trigger|촉발하다|qbLFerqZ4F104t08
-base-asynchronous|비동기식의|2pBGl9eEY0X7Smex
-base-comparable|비교할 만한|fHOWiWh303oK327y
+base-reinforce|강화하다|t27hFISzhfp2Rvwj
+base-restrict|제한하다|5_bPyCI7C0RT-Gdw
+base-standardize|표준화하다|Y92qnsjztB1Zo542
+base-trigger|촉발하다|d1lYCK-vtErZ12eU
+base-asynchronous|비동기식의|EaJYu_mG_SJJ62yt
+base-comparable|비교할 만한|6T4oCWwfHLc0dgCj
 base-embedded|내장된|9aZZi1aVqRvVC9Gq
-base-graphical|그래픽의|_ICTPpjmrlN5zOhC
-base-immediate|즉각적인|T-Iuu9xbqYqxAxr9
-base-infinite|무한한|knrnpmiUBdXvutyD
-base-integrated|통합된|Aa-xyrVFVAecNhTg
+base-graphical|그래픽의|ju95fYp9D_8Llsme
+base-immediate|즉각적인|2CkqKOsuN1h4binO
+base-infinite|무한한|w8DZxUPrJOH-hT7o
+base-integrated|통합된|e368vTo2qxf2lqiz
 base-magnetic|자성의|DBHZZ7jVgu1oH2Xs
-base-multimedia|멀티미디어의|8-9FcGKOEuXzVc-e
-base-partial|부분적인|J2XlujoYFFrEecAE
-base-predictable|예측할 수 있는|mPAkg9mbUijG9uKj
-base-sequential|순차적인|0Aj4at0opYwHY_IZ
-base-static|정적인|rCD1FN2hZREg7qQp
-base-underlying|근본적인|ITdSMWiQwX1wfj2W
-base-unlimited|무제한의|Gt9nSAjSBx5toL7w
-base-manually|수동으로|2fRzBOJeIrtoIfkO
-base-individually|개별적으로|sblJDbr-ns8sNGIM
-base-visually|시각적으로|dinc-FwvjemKQbP_
+base-multimedia|멀티미디어의|tO7LmMqAUHv4kQJ8
+base-partial|부분적인|fTTumOvBprFBC10B
+base-predictable|예측할 수 있는|Z4j2ZL6oeMSpvMz1
+base-sequential|순차적인|Jk_5gIXeq0nKdT20
+base-static|정적인|9pXcGoZPgjBF0RJT
+base-underlying|근본적인|jYX7apCS-xyaB3my
+base-unlimited|무제한의|E8ndHaF4injj32ef
+base-manually|수동으로|2QYqHj9lbs4jW5GZ
+base-individually|개별적으로|n2t5kDrwkVA3-8OX
+base-visually|시각적으로|35N37sxHDI96Q35c

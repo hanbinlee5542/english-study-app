@@ -1,0 +1,411 @@
+# 뜻 단위 검증 기록
+@2
+base-receipt|영수증|0|1pig41r
+base-convenient|편리한|0|1o8qubl
+base-recommend|추천하다|0|1l2x9gg
+base-slow|느려지다|0|1yzu3e1
+base-light|불을 붙이다|0|3du8dd
+base-store|저장하다|0|6gdhc
+base-march|행진|0|zzp5ww
+base-march|행진하다|0|za57ua
+base-talk|강연|0|paduss
+base-play|연기하다|0|1p5mk41
+base-run|운영하다|0|zewb8f
+base-run|실행하다|0|l7ydvi
+base-turn|변하다|0|1hvxlkh
+base-hold|열다|0|1w6mey5
+base-hold|담을 수 있다|0|qlprwx
+base-last|지속되다|0|pvgd9g
+base-fine|벌금|0|hhggk3
+base-high|최고 기온|0|1u17lxg
+base-low|최저 기온|0|cro0ff
+base-exit|나가다|0|9nbfdb
+base-furniture|가구|0|33ag6j
+base-drawer|서랍|0|eymcuo
+base-sink|가라앉다|0|18l74kn
+base-repair|수리하다|0|15wa021
+base-shape|모양을 만들다|0|1ogfwm8
+base-neighborhood|동네|0|1f8pgz2
+base-invitation|초대|0|1t099v9
+base-notice|통지|0|rzkdwe
+base-certain|확신하는|0|1x1ntre
+base-clear|선명한|0|1mv20bb
+base-cut|베인 상처|0|1px0ddu
+base-butter|버터를 바르다|0|18bo9sk
+base-toast|건배|0|2es8w3
+base-flavor|맛|0|1gx3elv
+base-taste|취향|0|1qf69f1
+base-lid|뚜껑|0|1nn30ut
+base-pair|페어링하다|0|at3pev
+base-dozen|열두 개|0|1v0sg2c
+base-lettuce|상추|0|aw1quo
+base-spinach|시금치|0|gk3o73
+base-broccoli|브로콜리|0|1pvgm19
+base-seafood|해산물|0|h6f3h1
+base-turkey|칠면조|0|1nojpxb
+base-serve|제공하다|0|1iq883h
+base-chew|씹다|0|c3nzx3
+base-raw|날것의|0|nd6ir1
+base-dressing|드레싱|0|162kqgb
+base-biscuit|비스킷|0|1qjgn80
+base-stir|휘젓다|0|12mwkpe
+base-spread|펴 바르다|0|l0cyzj
+base-roll|굴리다|0|3i7jr9
+base-roast|굽다|0|1gaiyzk
+base-steam|찌다|0|1try0z7
+base-steam|증기|0|1jzqxm
+base-weigh|무게를 재다|0|29qeos
+base-avoid|피하다|0|1b3n0w9
+base-split|나누다|0|a7qdj
+base-smooth|매끄러운|0|1cfffpg
+base-frozen|냉동된|0|1fup9r8
+base-cashier|계산원|0|ph86gk
+base-check|검사하다|0|198tv50
+base-label|라벨|0|59xj8n
+base-exchange|환전|0|1jvliop
+base-loose|헐렁한|0|yfe3p8
+base-payment|지불|0|888nmd
+base-charge|충전하다|0|1e7i7g0
+base-display|진열|0|1nyqflp
+base-display|표시하다|0|h9a1ew
+base-material|재료|0|47hywg
+base-material|자료|0|eya4uu
+base-silk|비단|0|10919ze
+base-wool|양모|0|nc24a9
+base-tag|꼬리표|0|df4nqu
+base-aisle|통로|0|t30t1b
+base-option|옵션|0|o4x1ab
+base-review|후기|0|1e05gsi
+base-quantity|수량|0|1334j8c
+base-chain|체인점|0|1y8txpr
+base-chain|사슬|0|1w3pfa0
+base-clerk|점원|0|1dckxj2
+base-replace|교체하다|0|konakh
+base-advertise|광고하다|0|4lfl3x
+base-match|어울리다|0|1q9ev07
+base-train|훈련하다|0|1l8ibqw
+base-train|훈련시키다|0|1fp41j
+base-pool|포켓볼|0|1upa7db
+base-port|연결 단자|0|1eblhu0
+base-farm|농사를 짓다|0|loqoym
+base-guide|안내하다|0|1scuv04
+base-drive|저장 장치|0|poa1mc
+base-location|위치|0|1sjkb1
+base-platform|승강장|0|l381uw
+base-track|추적하다|0|u32rn4
+base-engine|엔진|0|euo5e6
+base-tire|타이어|0|oir43x
+base-gas|도시가스|0|1rwaoz1
+base-speed|과속하다|0|h7y9al
+base-lane|레인|0|1su6iof
+base-escalator|에스컬레이터|0|1lqq1v2
+base-downtown|도심의|0|8hit9l
+base-experience|경험하다|0|1tb0xjr
+base-search|검색|0|t7ztef
+base-public|공개된|0|1kexzsk
+base-transportation|교통수단|0|y4xb7k
+base-airline|항공사|0|105wjez
+base-tram|전차|0|1pjieq5
+base-continent|대륙|0|18d7f3h
+base-scenery|경치|0|1tsg9ap
+base-postcard|엽서|0|10hecd3
+base-adventure|모험|0|5h72ge
+base-cruise|유람선 여행|0|1bt3y7f
+base-license|면허|0|wtsloc
+base-host|진행자|0|773n0v
+base-equipment|장비|0|1bpcfvt
+base-statue|조각상|0|1b7up6k
+base-escape|탈출하다|0|11m166z
+base-disappear|사라지다|0|zj4vx2
+base-unusual|특이한|0|14isis7
+base-familiar|익숙한|0|1u7eh4i
+base-uncomfortable|불편한|0|yp4ll
+base-score|득점하다|0|1xozb03
+base-coach|지도하다|0|io75fj
+base-coach|장거리 버스|0|dub0bq
+base-athlete|운동선수|0|zi2ssx
+base-title|직함|0|tcyrdv
+base-character|등장인물|0|1g33syn
+base-role|역할|0|el7gp5
+base-program|프로그래밍하다|0|deblv9
+base-pop|터지다|0|1mnzs78
+base-record|기록하다|0|1vsx8y2
+base-create|생성하다|0|1gtq2uq
+base-outdoor|야외의|0|1h5znle
+base-contest|대회|0|ex9f9n
+base-prize|상|0|16e4vpf
+base-award|상|0|jnl5hv
+base-medal|메달|0|em9rxm
+base-background|배경|0|11978rx
+base-challenge|도전|0|1qbefd0
+base-routine|일과|0|4zfn91
+base-surfing|서핑|0|1hb86zw
+base-chapter|장|0|1i7zesl
+base-rhythm|리듬|0|q6tyx6
+base-opera|오페라|0|rbqoqj
+base-leisure|여가|0|b90nbg
+base-cheer|응원하다|0|zz1axb
+base-costume|의상|0|10k5qlm
+base-subject|주어|0|o6c887
+base-grade|채점하다|0|1f53mi1
+base-speech|말|0|8qhum6
+base-article|관사|0|125pf7s
+base-symbol|상징|0|k80vhq
+base-locker|사물함|0|s4hioi
+base-partner|동반자|0|16rwpx5
+base-improve|향상시키다|0|pwezh1
+base-final|기말고사|0|qfvu7o
+base-similar|비슷한|0|4os7cp
+base-essay|에세이|0|4dk9so
+base-task|업무|0|oy1yb3
+base-lecture|강의|0|hyfyfq
+base-major|전공|0|i1ql9f
+base-result|결과|0|jikv2d
+base-attention|주의|0|y44k7o
+base-focus|집중하다|0|1r2yyvf
+base-object|물체|0|1ykze0o
+base-object|목적어|0|1vhrbi2
+base-introduction|소개|0|1d1q7nd
+base-summary|요약|0|vhykif
+base-expression|표현|0|ulwkr
+base-verb|동사|0|iuy56g
+base-noun|명사|0|zrkx3b
+base-adjective|형용사|0|7ixtw2
+base-period|마침표|0|b0xoeo
+base-period|교시|0|m70cu9
+base-average|평균|0|2f713s
+base-scale|저울|0|807pwq
+base-attend|참석하다|0|19t02gq
+base-manage|관리하다|0|1wl9oqn
+base-organize|정리하다|0|my7783
+base-support|지지하다|0|14vgru
+base-disagree|동의하지 않다|0|1j9t68u
+base-recognize|알아보다|0|zhkzqt
+base-introduce|소개하다|0|1mncrtn
+base-pronounce|발음하다|0|1jgypc5
+base-natural|천연의|0|1t6jhah
+base-mechanic|정비사|0|1wdd7n5
+base-position|자세|0|3bgibs
+base-branch|지점|0|k1v9y2
+base-designer|디자이너|0|15ht7p6
+base-editor|편집자|0|f955j
+base-decision|결정|0|11kxq5w
+base-step|단계|0|mpr7ka
+base-step|발을 내딛다|0|swe4j
+base-contact|연락|0|5j9k2d
+base-contact|연락하다|0|yfn62k
+base-rate|요금|0|1pfw1wf
+base-rate|평가하다|0|b9081t
+base-raise|올리다|0|avsqnw
+base-raise|기르다|0|lgpiw7
+base-own|소유하다|0|2xkcmd
+base-retire|은퇴하다|0|wjwjvj
+base-quit|그만두다|0|1v8hrqw
+base-permission|권한|0|2kbc18
+base-device|기기|0|1ywtrjc
+base-code|코딩하다|0|13u8nss
+base-link|연결하다|0|12fydow
+base-error|오류|0|8rcykm
+base-bug|버그|0|1ebtqke
+base-audio|음향|0|1n2ehvh
+base-chip|칩|0|ztkbe9
+base-invention|발명|0|1hm5two
+base-remove|제거하다|0|sxpgi6
+base-tap|톡 누르다|0|p0r2hp
+base-tap|수도꼭지|0|16jren8
+base-invent|발명하다|0|1dih4cg
+base-skin|껍질|0|1vxtaw5
+base-wrist|손목|0|wvp4qm
+base-ankle|발목|0|1k3y0f3
+base-tear|찢다|0|3c5bho
+base-patient|환자|0|1o1b976
+base-pharmacy|약국|0|8kla3n
+base-ambulance|구급차|0|rv6zua
+base-bandage|붕대|0|fp6m13
+base-temperature|체온|0|talrvm
+base-breathe|숨 쉬다|0|1uswc6t
+base-sneeze|재채기하다|0|1voxj4b
+base-sore|아픈|0|1vgcbq2
+base-blind|앞을 볼 수 없는|0|tts4vk
+base-upset|속이 불편한|0|zqzwrc
+base-forehead|이마|0|qm6rf7
+base-fist|주먹|0|lj81va
+base-virus|바이러스|0|9hzfsl
+base-allergy|알레르기|0|dz3uvj
+base-backache|요통|0|1dug6mn
+base-sight|시력|0|1fiyfya
+base-sense|감각|0|pz16yu
+base-mark|문장 부호|0|1jf2qx8
+base-fat|지방|0|11re7j3
+base-wheelchair|휠체어|0|ogxng
+base-shake|떨다|0|1dumsnl
+base-bend|굽히다|0|1dzflve
+base-sweat|땀을 흘리다|0|1nf0bok
+base-dizzy|어지러운|0|1uhobx8
+base-medical|의학의|0|1eney09
+base-serious|심각한|0|1qp3ff
+base-pregnant|임신한|0|12juvvf
+base-asleep|잠든|0|iztmuv
+base-mind|신경 쓰다|0|1yjrkjy
+base-trouble|문제|0|1imxcd1
+base-joke|농담하다|0|rhc9j
+base-chance|기회|0|3imq57
+base-chance|우연|0|3xg7os
+base-honest|솔직한|0|1pm5aye
+base-interested|관심 있는|0|1gvxzit
+base-pleasant|쾌적한|0|1wxvf31
+base-mood|기분|0|1bs72i7
+base-personality|성격|0|fi81lh
+base-fault|잘못|0|v8tqwt
+base-situation|상황|0|mqvx19
+base-apologize|사과하다|0|15xwc8p
+base-celebrate|축하하다|0|ryqm9h
+base-disappointed|실망한|0|1lr2w80
+base-confused|혼란스러운|0|vgpgaj
+base-surprising|놀라운|0|c3o12k
+base-disappointing|실망스러운|0|1sllvzr
+base-relaxed|편안한|0|1i86iw8
+base-relaxing|편안하게 해 주는|0|1qacuxl
+base-strict|엄격한|0|syw16b
+base-unfair|불공평한|0|70htjf
+base-positive|긍정적인|0|1dnpq2f
+base-negative|부정적인|0|s59j0t
+base-awful|끔찍한|0|nv7ljb
+base-peaceful|평화로운|0|zg1uy3
+base-ourselves|우리 자신|0|1utngvm
+base-yourselves|너희 자신|0|yqt2x2
+base-themselves|그들 자신|0|rlucne
+base-either|둘 중 하나|0|6tuzds
+base-several|몇몇|0|962c8k
+base-since|이후로|0|teeiz4
+base-sunset|일몰|0|7ap4s8
+base-lightning|번개|0|2fh77z
+base-stream|스트리밍하다|0|l3exek
+base-trunk|나무줄기|0|nvhfzc
+base-squirrel|다람쥐|0|2h4z6b
+base-rhinoceros|코뿔소|0|699sz8
+base-seagull|갈매기|0|xlorcl
+base-feather|깃털|0|19mdjmf
+base-paw|동물의 발|0|1jobo8t
+base-seal|바다표범|0|1a3nug
+base-shell|등딱지|0|7137bv
+base-mosquito|모기|0|kdadu4
+base-astronaut|우주 비행사|0|1w1bkn3
+base-litter|쓰레기|0|1hwwc98
+base-recycling|재활용|0|1d9d1z4
+base-firefighter|소방관|0|1pzot62
+base-freezing|몹시 추운|0|hy115h
+base-stormy|폭풍우가 치는|0|d60e4v
+base-flat|아파트|0|111duoz
+base-blow|코를 풀다|0|ym5ft4
+base-thunderstorm|뇌우|0|1tsvx8r
+base-rainforest|열대 우림|0|1h7dg8w
+base-length|길이|0|138rvgp
+base-hole|구멍|0|1g19snh
+base-fence|울타리|0|1h34cxu
+base-diamond|다이아몬드|0|1uoacjy
+base-human|인간|0|on98vl
+base-chimpanzee|침팬지|0|1335b99
+base-lizard|도마뱀|0|d0x7q0
+base-beetle|딱정벌레|0|yqaifj
+base-web|거미줄|0|ga7g9i
+base-harvest|수확하다|0|irrirx
+base-rubber|고무|0|ouzo80
+base-float|뜨다|0|1kj4s8p
+base-bloom|꽃이 피다|0|1acypbt
+base-sandy|모래로 된|0|lzgd7m
+base-living|살아 있는|0|19naz33
+base-wooden|나무로 된|0|a5cp2x
+base-volunteer|자원봉사자|0|j673d
+base-childhood|어린 시절|0|41b1l
+base-kingdom|왕국|0|ylau99
+base-vote|투표하다|0|1yzkze4
+base-captain|선장|0|1sp94vh
+base-captain|기장|0|qymkru
+base-guard|경비원|0|1vufzws
+base-policeman|남자 경찰관|0|1vdrvvr
+base-anniversary|기념일|0|10z58ym
+base-journalist|기자|0|13yhckn
+base-steal|훔치다|0|tj56p7
+base-belong|속하다|0|cpyf2
+base-marry|결혼하다|0|y7o4e2
+base-pray|기도하다|0|1kqck5t
+base-ahead|앞으로|0|h648b1
+base-ahead|앞서서|0|1gceko3
+base-forward|전달하다|0|13u7ck1
+base-backward|뒤로|0|19d72zc
+base-anyway|어쨌든|0|1r3idp1
+base-normally|정상적으로|0|n117eu
+base-suddenly|갑자기|0|1tih45r
+base-clearly|분명히|0|xbmod5
+base-frame|프레임|0|zjoo81
+base-porch|현관|0|1f9txq0
+base-stamp|도장을 찍다|0|7kr6jf
+base-dishwasher|식기세척기|0|18r1zkp
+base-sweep|쓸다|0|1dc510f
+base-favor|부탁|0|1gdjdm
+base-silence|침묵|0|12aqlzg
+base-matter|중요하다|0|yrsgp2
+base-bride|신부|0|y0n4nn
+base-hometown|고향|0|82pk39
+base-stranger|낯선 사람|0|108gcji
+base-appearance|외모|0|9bmxay
+base-activity|활동|0|i78eky
+base-lively|활기찬|0|sr0cv9
+base-handsome|잘생긴|0|1tz6ed1
+base-good-looking|잘생긴|0|20rvkg
+base-unknown|알려지지 않은|0|g6u10b
+base-unfriendly|불친절한|0|vdxwfe
+base-separate|분리된|0|1yekbbp
+base-separate|분리하다|0|u0t0is
+base-usual|평소의|0|1f6w3ev
+base-spare|여분의|0|x7b6hu
+base-perfect|완벽한|0|4dnwiq
+base-broken|고장 난|0|1pie12j
+base-golden|금빛의|0|1k7l8f8
+base-colorful|다채로운|0|vr0r0y
+base-wise|현명한|0|13olntz
+base-shoot|촬영하다|0|1nn2eab
+base-double|이중의|0|1mkb31l
+base-double|두 배가 되다|0|xu6w5
+base-column|열|0|rv4g77
+base-sleeve|소매|0|13awt0j
+base-typo|오타|0|1xx2t6z
+base-row|행|0|6wq0qe
+base-row|노를 젓다|0|1oztzn0
+base-latest|최신의|0|1j2qamf
+base-missing|빠진|0|1oqanf8
+base-retired|은퇴한|0|l2eqya
+base-recess|쉬는 시간|0|1vch6nv
+base-lifestyle|생활 방식|0|1wl7h4b
+base-recorder|녹음기|0|halrpt
+base-blank|빈|0|1v5tt1r
+base-recording|녹음|0|kfxlzs
+base-recording|녹화|0|rnszfw
+base-dam|댐|0|1tdpd93
+base-cricket|크리켓|0|1bga0vt
+base-underwater|물속에서|0|8na99d
+base-underwater|수중의|0|xlf43y
+base-fluffy|보송보송한|0|1wr1u07
+base-cub|새끼|0|18zoxdu
+base-piglet|새끼 돼지|0|1032hgy
+base-chirp|짹짹거리다|0|1cvnvpp
+base-unit|단위|0|sxa5so
+base-showerhead|샤워기 헤드|0|7sefm5
+base-screw|나사|0|190utkt
+base-drill|드릴|0|zrmmyb
+base-load|불러오다|0|cysgh0
+base-base|베이스|0|3butxr
+base-brake|브레이크를 밟다|0|1ljnau1
+base-rap|랩을 하다|0|1f3q4a6
+base-rating|평점|0|6s0m23
+base-classic|고전적인|0|gekg9v
+base-windsurfing|윈드서핑|0|1807pev
+base-homeroom|담임 교실|0|1gc9zpr
+base-kindergarten|유치원|0|eezh7p
+base-sharpener|연필깎이|0|1p6l028
+base-oval|타원|0|14sqej9
+base-billion|십억|0|14o4ssf
+base-vowel|모음|0|1tlxwhp
+base-motorway|고속도로|0|844kly
+base-hop|깡충 뛰다|0|2ikqh1

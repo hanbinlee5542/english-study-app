@@ -1,0 +1,17 @@
+@1 3 직장 명사
+cop|경찰관/경찰/경관|My uncle is a cop.|우리 삼촌은 경찰관이에요.|미국에서 일상 대화에 쓰는 편한 말이에요. 공식적인 자리에서는 police officer라고 해요.
+trucker|트럭 운전사/화물차 운전사|My dad is a trucker.|우리 아빠는 트럭 운전사예요.|미국에서 짐을 나르는 큰 트럭을 운전하는 사람을 부르는 말이에요.
+@2 3 직장 명사
+inventor|발명가/발명자|Who was the inventor of the telephone?|전화를 발명한 사람은 누구였나요?|새로운 물건이나 만드는 방법을 처음 생각해 낸 사람이에요.
+@3 3 직장 명사
+homemaker|가사를 전담하는 사람/전업주부/살림을 맡은 사람|My father was a homemaker.|아버지는 집안일을 맡아 하셨어요.|주로 가정을 돌보는 사람을 성별에 상관없이 가리켜요.
+@2 3 직장 명사
+housewife|주부/가정주부/살림을 맡은 기혼 여성|My grandmother was a housewife.|우리 할머니는 가정주부셨어요.|결혼한 여성이 주로 집안일을 하는 경우에 쓰는 전통적인 표현이에요.|ˈhaʊsˌwaɪf
+pad|종이 묶음/메모지 묶음/메모장|I need a pad of paper.|메모지 한 묶음이 필요해요.|여기서는 종이를 한 장씩 뜯어서 쓰도록 한쪽을 붙여 놓은 묶음이에요.
+babysitting|아이 돌보는 일/아이를 잠시 돌보는 일/아이 돌보기|I earn money by babysitting.|나는 아이를 돌봐 주고 돈을 벌어요.|보호자가 자리를 비운 동안 잠시 아이를 맡아 주는 일이에요.
+@2 3 직장 형용사
+paid|보수를 받는/유급의/돈을 받는|Is this a paid position?|이 자리는 보수를 받나요?|일한 대가로 돈을 주는 일자리를 설명할 때 써요.|ˈpeɪd
+working|일하는/직장에 다니는|The club is for working parents.|그 모임은 일하는 부모를 위한 거예요.|직업이 있어서 일을 하는 사람을 나타낼 때 써요.
+employed|고용된/취업한/일자리가 있는|Are you employed now?|지금 직장에 다니시나요?|누군가에게 고용되어 일을 하고 있는 상태예요.
+@2 3 일상 명사
+daydream|공상/즐거운 상상|A phone call ended my daydream.|전화가 와서 공상에서 깨어났어요.|깨어 있으면서 즐거운 일을 상상하는 거예요.

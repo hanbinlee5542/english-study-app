@@ -1,0 +1,29 @@
+@2 3 일상 형용사
+untidy|정돈되지 않은/어질러진/지저분한|My room is untidy again.|내 방은 또 어질러져 있어요.|물건이 제자리에 있지 않아 정리가 필요한 상태예요.|ʌnˈtaɪdi
+@2 3 일상 형용사
+unkind|친절하지 않은/불친절한/매정한|That was an unkind thing to say.|그건 참 매정한 말이었어요.|다른 사람의 마음을 생각하지 않고 한 말이나 행동에 써요.|ʌnˈkaɪnd
+@1 2 일상 형용사
+super|아주 멋진/아주 훌륭한|That's a super idea!|정말 멋진 생각이네요!|말할 때 아주 좋다고 힘주어 칭찬하는 표현이에요.
+@2 3 건강 형용사
+unwell|몸이 좋지 않은/몸이 안 좋은/몸이 불편한|I feel a little unwell.|몸이 조금 안 좋아요.|어디가 아픈지 구체적으로 말하지 않아도 몸 상태가 좋지 않다고 알릴 수 있어요.|ʌnˈwɛl
+@2 3 감정 형용사
+horrible|끔찍한/형편없는/아주 불쾌한|What a horrible smell!|정말 지독한 냄새예요!|참기 힘들 만큼 나쁘다는 느낌이에요.
+@3 3 감정 형용사
+hurtful|마음에 상처를 주는/남의 마음을 아프게 하는|Those words were hurtful.|그 말들은 마음에 상처를 줬어요.|말이나 행동 때문에 다른 사람이 마음 아파할 때 써요.
+@2 3 감정 형용사
+hopeless|희망이 없는/가망이 없는/절망적인|The situation looks hopeless.|상황이 절망적으로 보여요.|좋아질 가능성이 전혀 없어 보인다는 말이에요.
+@3 3 감정 형용사
+carefree|걱정 없이 홀가분한/근심 없는/태평한|We had a carefree summer.|우리는 걱정 없는 여름을 보냈어요.|해야 할 일이나 걱정거리에 매이지 않고 편안해요.
+@2 3 일상 형용사
+forgetful|잘 잊어버리는/건망증이 있는|I'm getting forgetful these days.|요즘 깜빡깜빡 잘 잊어버려요.|열쇠를 어디에 뒀는지 자주 잊는 사람에게 쓸 수 있어요.
+@3 3 일상 형용사
+clumsy|동작이 서투른/덜렁거리는/몸놀림이 어설픈|I'm so clumsy with chopsticks.|나는 젓가락질이 참 서툴러요.|손이나 몸을 잘 다루지 못해 자꾸 실수할 때 써요.
+@3 3 일상 형용사
+fussy|까다롭게 구는/까탈스러운/까다로운|My brother is fussy about food.|내 남동생은 입맛이 까다로워요.|작은 것까지 신경 써서 쉽게 만족하지 않는다는 뜻이에요.
+@2 3 일상 형용사
+unhelpful|도움이 되지 않는/비협조적인|The directions were unhelpful.|그 길 안내는 도움이 되지 않았어요.|문제를 해결하는 데 별로 쓸모가 없을 때 써요.|ʌnˈhɛlpfəl
+well-known|잘 알려진/유명한|She's a well-known writer.|그분은 잘 알려진 작가예요.|많은 사람이 이미 알고 있다는 뜻이에요. 명사 앞에서는 두 말을 붙임표로 이어요.|ˌwɛlˈnoʊn
+@3 3 일상 형용사
+soft-spoken|조용조용 말하는/말소리가 부드러운|Our new teacher is soft-spoken.|새 선생님은 조용조용 말씀하세요.|평소 목소리가 크지 않고 차분하게 말하는 사람이에요.|ˌsɔftˈspoʊkən
+@2 3 감정 부사
+sweetly|다정하게/상냥하게|She smiled sweetly at me.|그 애는 나를 보고 다정하게 웃었어요.|말하거나 웃는 모습이 부드럽고 사랑스러워요.

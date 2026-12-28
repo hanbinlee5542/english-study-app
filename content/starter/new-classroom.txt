@@ -1,0 +1,22 @@
+@1 2 학교 명사
+schoolboy|남학생/학교에 다니는 남자아이|The schoolboy has a blue bag.|그 남학생은 파란 가방이 있어요.|학교에 다니는 남자아이를 가리켜요.
+schoolgirl|여학생/학교에 다니는 여자아이|The schoolgirl is on the bus.|그 여학생은 버스에 타고 있어요.|학교에 다니는 여자아이를 가리켜요.
+@1 2 학교 명사
+paperclip|종이 클립/서류 클립/클립|Can I have a paperclip?|종이 클립 하나 줄래요?|종이 여러 장을 끼워서 묶는 작은 도구예요.|ˈpeɪpɚˌklɪp
+@2 3 학교 명사
+schoolchild|학교에 다니는 아이/학생/어린 학생|Every schoolchild needs a pencil.|학생이라면 누구나 연필이 필요해요.|학교에 다니는 어린이를 말해요. 여럿일 때는 schoolchildren이라고 해요.
+@1 3 학교 명사
+crossword|십자말풀이/가로세로 낱말 퍼즐|We did a crossword together.|우리는 함께 십자말풀이를 했어요.|힌트를 읽고 가로세로로 낱말을 채우는 퍼즐이에요.|ˈkɹɔsˌwɝd
+@2 3 학교 명사
+atlas|지도책/지도 모음집|Find India in the atlas.|지도책에서 인도를 찾아보세요.|도시나 나라의 위치를 알려 주는 지도를 모아 놓은 책이에요.
+@1 3 학교 형용사
+colored|색깔이 있는/색을 입힌|I need some colored pencils.|나는 색연필이 좀 필요해요.|종이나 연필 같은 물건 앞에서 색이 있다는 걸 알려 줘요.
+@2 3 학교 명사
+ballpoint|볼펜|Write your name with a ballpoint.|볼펜으로 이름을 쓰세요.|끝에 작은 구슬이 있어 종이 위에서 돌아가며 잉크가 묻어나는 펜이에요.
+felt-tip|사인펜/펠트펜|I drew a star with a felt-tip pen.|나는 사인펜으로 별을 그렸어요.|끝이 부드러운 섬유로 되어 있어 색이 선명하게 나오는 펜이에요.|ˈfɛltˌtɪp
+@3 3 학교 명사
+cubby|개인 사물함 칸/작은 수납칸|Put your lunchbox in your cubby.|네 사물함 칸에 도시락을 넣어.|교실에서 각자 소지품을 넣어 두는 작은 칸이에요.|ˈkʌbi
+@3 3 학교 명사
+cutout|오려 낸 모양/오려 낸 그림|We made a paper cutout of a star.|우리는 종이에서 별 모양을 오려 냈어요.|그림을 따라 종이나 판지를 잘라 낸 모양이에요.|ˈkʌtaʊt
+@3 3 학교 형용사
+cursive|필기체의/글자를 이어 쓰는|Can you read cursive writing?|이어 쓴 필기체를 읽을 수 있어요?|손으로 글자를 쓸 때 획을 서로 이어서 쓰는 모양이에요.|ˈkɝsɪv

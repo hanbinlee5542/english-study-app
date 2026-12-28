@@ -1,275 +1,256 @@
-base-store|저장하다|8cCdbV6ejgrogRDS
-base-live|실시간의|lOGA4MulXAuQWFxI
+base-live|실시간의|NV_LLiiOKLhlYZNa
 base-find|여기다|iazttRqVjX9pTA-X
-base-free|풀어 주다|QH7xm5Fw7LIJkaFI
-base-waste|폐기물|x0q2x4GdSRehVwXn
-base-appear|~인 것 같다|sUKRCpdeG8rx8Wm_
-base-appetizer|전채 요리|4EA-YE3-jpldmRmt
-base-steam|증기|oJqzEstZz-CNmPzY
-base-avoid|피하다|GW2pdJF_SgqdYzSD
-base-crispy|바삭바삭한|ZELrShaa2eenthcD
-base-tag|이름표|ifXzjO9o2w807l9a
-base-review|검토|DnI2ofgDNrBP6pfa
-base-trend|추세|WmJL5d1KAUPoyICw
-base-travel|전달되다|6QcH3zjRQWiP5Qsu
-base-explore|탐구하다|XglfahX_Nv2lE_tc
-base-narrow|좁히다|bjmvwMl2DXB77Hz0
-base-unexpected|예상 밖의|YRqS2xffI_auGxrH
-base-mystery|수수께끼|0B9sA9XkKV8XKjkr
-base-accent|강세|d5qxYhtsHejg6nC_
-base-application|응용 프로그램|rMN7GTlHgpSUUcmR
-base-curriculum|교육과정|AqR-zVCKN3gsmmzz
-base-result|성과|RUKGhYehMm9KZqKX
-base-feedback|의견|lVL39df6744Q-nAi
-base-definition|정의|Nfc3IotHy-q3h5kE
-base-argument|주장|INS761QN23zhIACg
+base-free|풀어 주다|s59MpITmThuWs4iN
+base-waste|폐기물|g7dfeKX4D5gXt5IX
+base-appear|~인 것 같다|tee39ScIWNLxx40L
+base-appetizer|전채 요리|RqbsrYmeiPHo-NFg
+base-crispy|바삭바삭한|3g1DJwnYxs9Ftxjm
+base-review|검토|OKVXs9S7xGdQbW5o
+base-trend|추세|KImkXyEVHcMvvXBZ
+base-travel|전달되다|T34fBU1vWMnOawkD
+base-explore|탐구하다|_l89YvVLz9epg_nv
+base-narrow|좁히다|pNgINhZb9gpUEjRI
+base-unexpected|예상 밖의|d0cSMeyj0ARKftji
+base-mystery|수수께끼|9g0LH-8TOmqvxi2u
+base-accent|강세|lKwf7NfXaMImGoAO
+base-application|응용 프로그램|TTBn9UM84QJ82EJF
+base-curriculum|교육과정|bqaECasvghDLtGtf
+base-result|성과|UrFclJpE8b1P7KOQ
+base-feedback|의견|Wbp00xQtNhIpbQDn
+base-definition|정의|PKye_WwK0LnQYoIb
+base-argument|주장|RxU8_Gz-h1LYMVNz
 base-debate|토론하다|-cg0FU4HFQGMHGVD
-base-form|형성하다|8hzgDD4Q8lqUgR9I
+base-form|형성하다|8enLCEpbhDNZNr3X
 base-responsibility|책임|_lUEGH6OXkgHs7T-
-base-step|단계|JswKY9tVzqcpJ3c1
-base-disadvantage|단점|fwAZVfyqSWxmuvUC
+base-disadvantage|단점|uo5NrrV68kG8c4lS
 base-debt|빚|jm4E0XznHZYS_ODV
 base-advise|조언하다|kdckoiD8Vdz1s9Zm
-base-increase|증가하다|G-ukHMCC9fkzT2qv
+base-increase|증가하다|7oGNBzP83J_lKcRn
 base-handle|처리하다|JU1W6yfhGQdk3hEj
-base-financial|재정의|cut8PjbAaFmzjwlD
+base-financial|재정의|jCjCeRtYuJaFqXqa
 base-economic|경제의|d-5-qMPZkOjFRVCV
-base-policy|정책|8hWWO3AjQqltXp5s
+base-policy|정책|Z4t3v4BLv9-kfQRt
 base-deposit|입금하다|Cg0dPWq5MKDxcnTQ
-base-link|연관성|CieJgfGW-0XvWK-V
-base-link|연결하다|qRJ80n9rQ-rbj9ls
-base-comment|논평하다|41PIFqwoTNftQaNE
+base-link|연관성|2N7VNs2LKwd1iTu7
+base-comment|논평하다|dJPAWyOSQbbDv8Da
 base-speaker|화자|oY0kpI4lQ3V0IK7y
-base-programmer|프로그래머|0ymQdrGZHrE_Kgsr
-base-developer|개발자|a2KFEbLx9XSfkKtj
-base-function|기능|jvnnmtkqx_AKpltq
-base-storage|저장 공간|YgDHscI6mWTLNlW7
-base-cover|부담하다|fpUkNPaP7OIWZ-EV
-base-mustache|콧수염|Xj2qK5MpAMV-Gf_H
+base-programmer|프로그래머|P1H7LSB_ikFQ0VOw
+base-developer|개발자|vLvv-Zhe1gk1Ucom
+base-function|기능|PvyRBraRgXA8v2b4
+base-storage|저장 공간|GENsvEPkOJ3cuL-d
+base-cover|부담하다|bU7nOgfx8krvbn1d
+base-mustache|콧수염|BCORn3LSBRUkxqpR
 base-surgeon|외과 의사|XiJZjrTjvEpIhI2p
-base-thermometer|체온계|GCtN1OXmzrzzT5QG
-base-bend|굽히다|kphmQMcJ0L5hn6DB
-base-twist|삐다|EPt7hO_RAyxN4qbf
-base-medical|의학의|hgKJ_4BDdiGQm7A1
-base-harmful|해로운|EJMN3yL8GlGIZyWk
-base-relief|안도|N5eIOn5hgKyeKTGq
-base-chill|차갑게 식히다|tml_x5XwiFdQs8a7
-base-stroke|영법|5LwrCB40QB43fJnx
-base-joke|농담하다|L7iWhcY5c9l-9gFv
+base-thermometer|체온계|42L8xOurvW4BlEpO
+base-twist|삐다|KQRFm84KD4NfI48J
+base-harmful|해로운|MvXuZC7tv5bLQr-E
+base-relief|안도|8F8ZKJsRXwl3GaTD
+base-chill|차갑게 식히다|lms_fTY1uLf7MEJx
+base-stroke|영법|JuDPPZevDpalPXSi
 base-shock|충격을 주다|nKzkLTfTBBHDbVzn
-base-humor|유머|FMZw1herdgzQTd3T
-base-reaction|반응|fYH98TXKYtUb0twP
-base-passion|열정|mgC7bHKMkj6tU44k
+base-humor|유머|BUoYLNcBPr0gZn-2
+base-reaction|반응|tHts6r8dtzSX46IM
+base-passion|열정|HWmPVttLOq1GBzjO
 base-behave|행동하다|BmQ6cHA7Q9wY6Uiv
-base-cheerful|쾌활한|53Mca_liJuwjMxRf
-base-disappointing|실망스러운|xKi6W4TvEClyDc2X
-base-annoying|짜증 나는|7c0t-0fyJdantqQ7
-base-sensitive|민감한|buYnKPLb-hBBlnuV
-base-should|했어야 했다|BZGOGVN4b-h2C6oQ
-base-would|할 거라고|ojL3PGcnrJ4_nEIu
-base-flat|아파트|oTXtH7AsIvR8Qdq3
+base-cheerful|쾌활한|PWm0phcToKqvFp5d
+base-annoying|짜증 나는|1W6Y2S_kObmrXyS9
+base-sensitive|민감한|HXbLX7XFQfZgnzpB
+base-should|했어야 했다|OFPZKaByS62eS5Z4
+base-would|할 거라고|tvBouS9GL2p7aYux
 base-rise|증가|myiUVbMxvSUsALrm
-base-set|놓다|4xdNM2sHA-4zN_51
-base-flow|흐름|nED9FmlQxx-ot2pI
-base-dawn|새벽|F3xHL_u4NqVtvpJD
-base-dusk|해 질 무렵|VmUqAc37_s9tAA6X
-base-tide|조수|QGZ7yBUc9MY1pA4L
-base-depth|깊이|5tSz4R0oJwY5pIoE
-base-hole|구멍|avMJmymVv9kabpVc
-base-pathway|작은 길|SxgQVh-FiER6m7nv
-base-creature|생물|HlCl-CQI9j2PGz0D
-base-human|인간|ovFBgO_A3lNfICoA
-base-chimpanzee|침팬지|zjFdekJay_hCkCBg
-base-koala|코알라|Jmf_nUSd1VnKaP2q
-base-alligator|앨리게이터|CYDkEU0Z-eRmpN31
-base-squid|오징어|rIhAoxA-IqptoQ3v
-base-ladybug|무당벌레|HzKho3jCh1mpBwqP
-base-moss|이끼|e3RyBVJsQFRA3hQ6
-base-orchard|과수원|J7gD8Mggfge_A-yv
-base-log|일지|0arIH9Imq6hWFx7z
-base-rubber|고무|pPxIkbzAwwNkhH2-
+base-set|놓다|CHM5kMxy2-bEQAYE
+base-flow|흐름|QxfIJylFTYpABu5R
+base-dawn|새벽|nrmx1sfqyHXsgCbe
+base-dusk|해 질 무렵|8EOiGT3AFly-FkD9
+base-tide|조수|q8EGvhFQBjVG81Hv
+base-depth|깊이|bRQxiMKqXIwL-PHS
+base-pathway|작은 길|3OF_b1oEzXOBJ3sY
+base-creature|생물|No0iCXpg6iqiQcb2
+base-koala|코알라|0cbZY_g_6p2itluh
+base-alligator|앨리게이터|ahGSURajLYjm3VVJ
+base-squid|오징어|qaowtK6lwizAMcOS
+base-ladybug|무당벌레|61NNa6W_dsj5en4U
+base-moss|이끼|0SuLZslL8UqCpsRf
+base-orchard|과수원|sBJ88p0xmnR1l4wp
+base-log|일지|SJa-SzB0Wqy_3XtD
 base-vary|달라지다|F4AVwWmS9X8VZb4J
-base-attack|공격|684mc46ejSSGQ6QM
-base-western|서쪽의|24VbhLaFv1livgxW
-base-pure|순수한|XuJvQY6-dtOMZScj
-base-enormous|막대한|ozfdSXp8ALGpnLAw
-base-nation|국민|eDMLCG4S-N1E0Vk_
-base-citizen|시민|f4MJ_rPm_57Q1v64
-base-origin|기원|iOobyaQ_0mOwuppa
-base-parliament|의회|ttgUSZcqB683sxOO
-base-voter|유권자|Ko0vs-XJAhw8y0UW
-base-freedom|자유|wqFMwo9bGWi5t9RQ
-base-guard|지키다|JhrQCFMWvcg2aGFa
-base-weapon|무기|UDTXifc8vcBuL1wf
-base-suspect|용의자|wl4ksFKXNrbzKeq9
-base-theft|절도|LcF_d2JTGNouvsRl
-base-housing|주거|uHqPe4IibgQbnnTB
-base-charity|자선|-spKy5O8_snm4xCb
-base-donation|기부|DAy7SQkwtoRw_zak
-base-spirit|정신|J1p9RqZT3Ji6tJJC
-base-spirit|영혼|vTllqA-0ndnFFMj1
-base-ruin|망치다|_cx7nSzBJuDP-Fl9
-base-treasure|보물|d5eMK5CIgRNwS2O4
-base-journalist|기자|VmaRMsxImzx_0S6k
-base-wealthy|부유한|JRFTRFn7XtmVhZpO
-base-cultural|문화의|MCNJ2lHNwzQ1WyIz
-base-historic|역사적으로 중요한|LwlUaoecMCYJVnbl
-base-ahead|앞서서|82nrErW23EMP4AEm
-base-plug|마개|wKLVOdH6VKTOQmGz
-base-greeting|인사|qFyHjyazBM5H6Aur
+base-attack|공격|zDzKcTyiN5pLqX88
+base-western|서쪽의|NWSGr7QsUhRyvbty
+base-pure|순수한|WjU2JJA2_iIBprGB
+base-enormous|막대한|HRqxgyj-1jSCQnsv
+base-nation|국민|Dse_xjLED9pzqSP0
+base-citizen|시민|81HPrCl5l7R69dsl
+base-origin|기원|_HtoVLqss7PgQDUc
+base-parliament|의회|w2O69YQ6oYmSlGuk
+base-voter|유권자|avd0W0sugFXltmZO
+base-freedom|자유|m0eQWGeXz8ojTwe4
+base-guard|지키다|ar7HotdCptf_nBaK
+base-weapon|무기|tU1DZPIYDIM2P1-6
+base-suspect|용의자|VV4Y8bNgqbCRibf8
+base-theft|절도|-_5--dZqWNGsG7B3
+base-housing|주거|KZBOPIRBJZGNs6N4
+base-charity|자선|itSbVbz4M2zlZWZV
+base-donation|기부|GersVhz_OYdxMhbx
+base-spirit|정신|tGnH9Q3o7pwR0JU0
+base-spirit|영혼|UqGPXUdENrvMVSam
+base-ruin|망치다|urQmUZZ2Icx9T58Z
+base-wealthy|부유한|Y2_AHW2VGlURrN34
+base-cultural|문화의|9pWksOKMw7rvC4P-
+base-historic|역사적으로 중요한|obcvfRta-Ht5pZJg
+base-plug|마개|02WloDIoLKv4nhW8
+base-greeting|인사|CsMGZVgVOJM6YrzK
 base-unnecessary|불필요한|LxE5d5aBTmWp6pBc
-base-unfriendly|불친절한|vrPbmgojYj2tPYRy
 base-insincere|진심이 아닌|EmFqTimuU4NGAKlq
-base-fake|가장하다|A6NNpfGTcZrfb8fQ
-base-inspect|점검하다|JVZ5phE5YcdCi5tq
-base-reveal|드러내다|bDVqqUyc9fe6TUA9
-base-exclude|제외하다|NPKybAu3m0s-zhlO
-base-comprehend|이해하다|HEC7lNY1j5ktCnFe
-base-swear|맹세하다|tB9EZb44BZVI6dLY
-base-bless|축복하다|CKTzYxqaQNmK3pMz
-base-retell|다시 이야기하다|PBLHGZqv-n1wp4s0
-base-proofread|교정하다|SA_asN7UOjHYs0c0
-base-restore|복원하다|Kgc8oHw3F6oz1L6X
+base-fake|가장하다|eZoZdsHCFdK15qN4
+base-inspect|점검하다|Jlx1l4Jgv4XBwIaF
+base-reveal|드러내다|COJN_2yvW8gGH1iW
+base-exclude|제외하다|Lof2u-2HIYW_XVE9
+base-comprehend|이해하다|DvDMHQ0ascTKmBMQ
+base-swear|맹세하다|kjJzSMYRnS2TojpQ
+base-bless|축복하다|RhO2YRuji-fU4ssb
+base-retell|다시 이야기하다|mf9b7i25A822QE81
+base-proofread|교정하다|f87NInBteQTOFu6X
+base-restore|복원하다|TVHPves5_ng288Ut
 base-basis|기초|EoySoQMN7TPM4Y1q
 base-claim|청구|hbbaFDPVe5jQkK1Y
-base-figure|인물|W0fyHfyxac7mYGt1
+base-figure|인물|cuPpSyFv6Gvg71-9
 base-copywriter|광고 문안 작성자|jaHr3Bu8yC7Aj7Pe
-base-auditor|회계 감사인|ub6ruQ913_BLLbBp
-base-marine|바다의|K8uOetmL8YLfh7Ce
-base-moderator|사회자|RJxfMYayGP0aQV08
-base-civic|시민의|26oltStJ_rCxDY6f
+base-auditor|회계 감사인|8QOtwb8TdcYk2GgW
+base-marine|바다의|GnMQDGkZL5yI2_rU
+base-moderator|사회자|URBkZWes7zree3CI
+base-civic|시민의|wKQ5N8af4jfIlmAy
 base-widespread|널리 퍼진|a0rY8SZVY3x_RZYY
-base-bundle|묶음|vGVbQVaDYEiwiY2v
-base-markdown|가격 인하|QTnOQMqBgfxle479
-base-markup|가격 인상분|g36snnwQi8KXcBAA
-base-importer|수입업자|o-cdiGvIE6oc7Db1
-base-exporter|수출업자|NeITUQuHWu41apkp
-base-patron|단골손님|aZnY1sr6wohQzggE
-base-overpayment|초과 지급액|aidpsY5knJohOxT4
-base-penalty|위약금|O8fkJHGos9j_5tVR
-base-postage|우편 요금|23WF8yf5vGClZ4qg
-base-shipping|배송|AtIOa1LMz3LQ6YKg
+base-bundle|묶음|9D-8nRhjQkwqm-2W
+base-markdown|가격 인하|XeMiZVi1whZXFkB6
+base-markup|가격 인상분|LJRpCndMkrPOvI_I
+base-importer|수입업자|ua2OUSxd9FMSnnw1
+base-exporter|수출업자|a-TmjVMlIxEzjC6l
+base-patron|단골손님|Joh0DQScWHTyViO7
+base-overpayment|초과 지급액|3HcP286FTE5WpaiV
+base-penalty|위약금|zVbdevRhRT70D3EU
+base-postage|우편 요금|K5vWSuryjIaQpKR_
+base-shipping|배송|U84ehZk7Wz0plLJn
 base-preorder|예약 주문|4WBP71EHe3EQQ2O5
-base-inspection|검사|hGYWWvAhH6lDaf54
-base-overspend|과소비하다|RFdDOWU-f1htG0aS
+base-inspection|검사|PJzqIciBS-dOhZIt
+base-overspend|과소비하다|pbp3sE8k_nnovFEf
 base-widen|넓히다|-H8nAszy1RMXczI7
-base-velvet|벨벳|-OO6DbEfBAC69Byq
-base-nylon|나일론|ciH075UGnuxpc6He
-base-polyester|폴리에스터|w-FyiBpHTiw4NkLP
-base-silhouette|윤곽|2wuEssm6vZELdv2o
-base-synthetic|합성의|iPBaRvc9PVM8m-jC
-base-pointer|조언|i90njSHSHukZtOoM
-base-tab|계산서|-WRymHiSVUGFfJBf
-base-alert|알리다|m0QuQ2YQepCthDU-
-base-visibility|가시성|-Bu9v_OyTRIdTnCT
-base-gesture|표시|VQFvuAxFincL7HiY
-base-queue|줄을 서다|PEiUn9BkZ7SDSQ9O
-base-timeout|시간 초과|a_7rdz_F4iWU7eS0
-base-visualization|시각화|rErzBYkBcCupQt5g
-base-reverse|반대의|ow0vX65Hd65ZuTYG
-base-ballot|투표|dl4DcCNVZAJgRJsw
+base-velvet|벨벳|RV3MGxilpwnrIFyz
+base-nylon|나일론|4at5-dDFI99_5l3C
+base-polyester|폴리에스터|RmZXS8IcLdAMNiXE
+base-silhouette|윤곽|qENPE6UzyyF4__2A
+base-synthetic|합성의|evWTRZt3JfAkRGvN
+base-pointer|조언|Jmd9ZZShLu8JuiA_
+base-tab|계산서|iJX5lQCGRzTyosm-
+base-alert|알리다|WfEQsDun1e4bbB22
+base-visibility|가시성|m8ei5q59COmcSR1X
+base-gesture|표시|qciH0QlmXMmTXCk8
+base-queue|줄을 서다|ciGtmCa_aEpOmKcm
+base-timeout|시간 초과|b1GVbn5dMFzj2t_6
+base-visualization|시각화|GShMlhiqAh9lePQX
+base-reverse|반대의|QMYMGsjvhCNjLaLR
+base-ballot|투표|vHPZTFzW9HV76tjW
 base-adolescent|청소년|gtYjzpbUlY4_oO0Y
-base-drainage|배수|KDPBVA8gZEcZyLpW
-base-mourn|애도하다|3cNbuFXyN_JLoinl
-base-suburban|교외의|nIg-s4xNVVxkntX-
-base-municipal|시립의|hafO7FMdHXsYWHb3
-base-industrial|산업의|NfqaYqfnqMVPcn5v
-base-racial|인종의|ZP-IaIP85nwiMfXU
+base-drainage|배수|uIRYtpc0unrXrLWR
+base-mourn|애도하다|k5U1ua4FyyWzolCh
+base-suburban|교외의|Qs910qp05hxlK49E
+base-municipal|시립의|htLIDa9qF-6lme73
+base-industrial|산업의|ji_bgYztExppr_1n
+base-racial|인종의|XqMc79tUVz7y8wyL
 base-unequal|불평등한|fXSHTUsmbMgsOwqC
-base-voluntary|자발적인|-QFjtCrtj7fTCPYA
-base-compulsory|의무적인|qmdgRWejB4GoTcta
-base-unwilling|꺼리는|TgxB2SQT2Y-fsiH-
-base-surprisingly|놀랍게도|FxXaJ1igsGVQ5PhT
-base-nervously|긴장한 채로|93P1bz-KrP7stt_t
-base-anxiously|초조하게|g7BZXFQsIs_TOhlM
-base-eagerly|간절히|CHhCC4ccXS3FO-B5
-base-sincerely|진심으로|TYJNITUkCa9MqdEp
+base-voluntary|자발적인|TBx-6tKp8VDeXdFT
+base-compulsory|의무적인|FV_b7hT7gMO1if2E
+base-unwilling|꺼리는|L2eTzESy77Zm5uV2
+base-surprisingly|놀랍게도|h69X1fpRVrSpUuHb
+base-nervously|긴장한 채로|HOQxXTiK0Pe5hSGS
+base-anxiously|초조하게|VTkjolCsRsEWNHVW
+base-eagerly|간절히|pD0Heg0onJAX877m
+base-sincerely|진심으로|c2PrmEebk5g0oNO2
 base-jail|감옥|F0qSRSNW0VR7LcgA
-base-threat|위협|Gba-UpK_fU2ZzFgu
+base-threat|위협|P0N_T2z6ey5GQse_
 base-needy|형편이 어려운|_M_WFH33f0lZ-hac
-base-maid|가사 도우미|0mrAEbJtTT7xh_l2
-base-typist|타자원|XSUd84YbP4iEmA9-
-base-required|필수의|ufJXDkGpXXrOyA4k
-base-entry|입력|hxVHDFoS59eE65KM
-base-examiner|시험관|MfBM8aPsnV65Jlnp
-base-enroll|등록하다|ndEUDyQUwEKtUTwY
-base-due|기한이 된|PcCr5mu0U5LQeLGc
-base-earpiece|이어폰|gnON8ua4xp8qmaPU
-base-generator|발전기|lNFTr0GQFz6x7LC3
-base-gusty|돌풍이 부는|3wNXRvgz3FQ-weRy
-base-seashore|바닷가|g0ccD5s8ILkZNGK7
-base-seawater|바닷물|n80vFdxUeuQnDwrh
-base-dune|모래 언덕|sk6B7zGfskUpXa9x
-base-ranger|공원 관리원|vYh7dYPlRPibexa0
-base-lookout|전망대|xyZhoFyrReXgXIDM
+base-maid|가사 도우미|ogq3-qaxlofjSr9_
+base-typist|타자원|pL-r7Q72ZzmYCAzV
+base-required|필수의|O2tT-GZquRdQ_emc
+base-entry|입력|18Zkuz4gFA9se2aX
+base-examiner|시험관|P9QPnyuZvJTfZdNY
+base-enroll|등록하다|q8iosfrsebOB0C2o
+base-due|기한이 된|_IZMgFEueR7B2jVa
+base-earpiece|이어폰|24qng_6wCaFI6MoT
+base-generator|발전기|iD9L0RXAeDQ-OscM
+base-gusty|돌풍이 부는|PcI1j1EyC5u5tekP
+base-seashore|바닷가|X1VwcR31bDoSlo4j
+base-seawater|바닷물|JUXYv1lovQozZgQw
+base-dune|모래 언덕|tva6gbnT5gu-N69b
+base-ranger|공원 관리원|KBJoZOoK8dVmneKx
+base-lookout|전망대|71mj8ATahZcrQJl3
 base-drown|물에 빠져 죽다|gaah7-cQEQ3m7fQb
-base-splash|물을 튀기다|tkPjLvo_O-RuPVS3
-base-inland|내륙의|eI4TJ9RulreI2Bcv
-base-fulfilled|성취감을 느끼는|YDNM54rD_Gi5moxT
-base-moo|음매 하고 울다|FtMDkh0_iQnrkDhb
-base-wok|웍|YlSBMHnhxNXTPE6O
-base-silverware|식사용 나이프와 포크류|DI93eZqiq1oFbBJE
-base-burner|화구|ggxwB0HovcizCKvG
+base-splash|물을 튀기다|54Dqvk1FRivAO-Lz
+base-inland|내륙의|iSTo7_liEG6zFdy_
+base-fulfilled|성취감을 느끼는|cRC4IpC-DUCzLBxQ
+base-moo|음매 하고 울다|BqTSx_C6wxB_W3B4
+base-wok|웍|1cwX_f4jpOekuusI
+base-silverware|식사용 나이프와 포크류|J582mmXCEZq1VJF_
+base-burner|화구|F1G3L7zXa_bH2lmI
 base-tin|주석|XEZnHV2BMzIRFbuj
 base-undercook|덜 익히다|cY4A5dN9IRyCooIY
-base-lentil|렌틸콩|V6aP2b19I0qBZA1w
-base-gutter|빗물받이|r9tGvZRAdeDc6Z93
-base-doorstop|문 고정 장치|rU6hYaOoYFLsjc3S
-base-bedspread|침대 덮개|LXfyaiYNKlcMX61Q
-base-creak|삐걱거리다|C9Z0Dbgk4cGo2z1v
-base-drill|구멍을 뚫다|QoBu0yj5kf1IfSSn
-base-thermostat|온도 조절기|MXkW9xDzVWjx51ou
-base-ventilation|환기|Dz_CjNkmlfJUdryE
-base-plank|널빤지|N8-duvduCURN3TC9
-base-sphere|구|Jc4jGAcUOieo577f
+base-lentil|렌틸콩|bqfsHPuUy48_IygK
+base-gutter|빗물받이|bjT4cAhV-3eiceCX
+base-doorstop|문 고정 장치|THROfFiGlGjb1TJT
+base-bedspread|침대 덮개|5iOVDkSf3MMTTjKE
+base-creak|삐걱거리다|irE0XBdFsnh8m_yp
+base-drill|구멍을 뚫다|H62GHKKUZcMwZhyw
+base-thermostat|온도 조절기|gLctqvAzRprvWytx
+base-ventilation|환기|QkPUC6nVVlwpb-0l
+base-plank|널빤지|_G4UEgOHSYumXIIM
+base-sphere|구|6ms1t-lECtmkd4O6
 base-slit|가늘고 긴 틈|FTc2ytTL0kibDwrQ
-base-foam|발포 고무|SRpNFwWL91gJGcbU
-base-alloy|합금|5fHrJSuYjHynIVsB
-base-adhesive|접착제|q4tkHtw8KJ5SztoZ
-base-duct|관|7SEZw7vR68XapBXf
+base-foam|발포 고무|zdXoAymJZwW9_HKD
+base-alloy|합금|Cete5ROSxGiHyIni
+base-adhesive|접착제|Xf-DHM1SSUrsWduE
+base-duct|관|fpWnB2cw1xNuM_Hl
 base-sawmill|제재소|6KQ4mNwtOpE03-xS
-base-sixties|60년대|t5hiY2FyDlILbMU_
-base-peacefully|평화롭게|Yz0LGvSykDw1JSNx
-base-unfamiliar|낯선|nrwpRrcUmkr9tNlm
-base-unused|사용하지 않는|-NxbCnLsz3AUILt6
-base-sift|체로 치다|niyL_dRD2DvZ8b-a
-base-bow|나비매듭|M34JnLGC9wPYDhbb
-base-solo|혼자서|95BPPQCufRJaO6tw
-base-vocalist|보컬|SiRp4xdWfplmU3t-
+base-sixties|60년대|mISS5XLPE86xeA4Z
+base-peacefully|평화롭게|dS68cO7vZUONLyrN
+base-unfamiliar|낯선|Rx749hw9AmnRCoxX
+base-unused|사용하지 않는|tlTUKhlRCPVkUCFJ
+base-sift|체로 치다|9XHottzIqaeBwJ3T
+base-bow|나비매듭|e81dhQqOVebBVDNh
+base-solo|혼자서|Q48YqxObhq4KYCZd
+base-vocalist|보컬|VpuqNNTONomJalYq
 base-bass|저음|s4G3Ed708R38p9sq
-base-pitch|음높이|L3PxBrFEmDKH15yn
-base-soprano|소프라노|_b6IxVVcJn1TgFNJ
-base-improvise|즉흥적으로 연주하다|HXXVc63ZJeI4e-Jt
+base-pitch|음높이|AphXvAb5Bw4YZoUk
+base-soprano|소프라노|B_dwvjZ-2vDx2yT-
+base-improvise|즉흥적으로 연주하다|tJP2f-8uRJuExCXy
 base-close-up|클로즈업|jyW3q438Gf-zpALS
-base-classic|전형적인|5WjhmuqWy5H6ff1a
-base-artwork|예술 작품|znHF4PbMg8iKVGbs
-base-scriptwriter|대본 작가|4PFO0vjE20rCh4pq
+base-classic|전형적인|_IWWrsOJD3j_KeQ8
+base-artwork|예술 작품|mV-kIWj9xFJUj7Ix
+base-scriptwriter|대본 작가|y2GPpieAZ-n6bKRS
 base-umpire|심판|UTvW9-_D4Og7uq5v
-base-rival|경쟁자|WfAuCrqAyBzyEEVf
-base-volley|발리|QIC8Ore82nH26ZAB
-base-ace|서브 에이스|4Ea2T29ujINr5T3b
-base-tackle|태클하다|Q_dF_B8tKchEodrF
-base-baton|배턴|PWc5kLQoPqxvbRkf
-base-paddleboard|패들보드|GWr2TCAZzhmZgIrv
-base-repetition|반복|lrM0Jcn77749jA_d
-base-classwork|수업 중 과제|5ObOZ7Oa0pKsE3AV
+base-rival|경쟁자|cDtYjVmoTw8pzJgT
+base-volley|발리|gpaPOUWtmWVMsO98
+base-ace|서브 에이스|jBIBRnL02TbE3X_M
+base-tackle|태클하다|1twp553ELL-BMR21
+base-baton|배턴|cK3_bJfSlQW0jBgH
+base-paddleboard|패들보드|5lqegukBY3eZcNWU
+base-repetition|반복|u4URqw8ayH20Bfwj
+base-classwork|수업 중 과제|I8QVMwIm82KY_CKz
 base-protractor|각도기|WVwD3kSlY2XK52J8
-base-semicircle|반원|v0J-Kih7TK30A7yn
-base-prefix|접두사|OEK0Q28AW33UBO3u
-base-core|핵심|lynWl8zpUylYKVS9
-base-thyme|타임|2xvwzmhC0K_vZLGK
-base-herring|청어|EIDDFlinp5Z1i037
-base-prawn|새우|zbMsloc5qMXWzcY9
-base-meatloaf|미트로프|ck7pgjyq7CVlsUnC
-base-tableware|식기|22fsIZMWZBJE0QBh
+base-semicircle|반원|vN1Zp_UEeJuOqCVs
+base-prefix|접두사|JgfzYqFizOFUXFkN
+base-core|핵심|9hqywhZu5TZ87gHN
+base-thyme|타임|OKQAe4PbqBK-xmb-
+base-herring|청어|-iIJ6MlCF1i-Mshf
+base-prawn|새우|VIrWlvhzuln5r5eg
+base-meatloaf|미트로프|FRtMYWtOFLVIJZvd
+base-tableware|식기|OZiYnGfxu9onpNvM
 base-unattended|방치된|xv4Xv6_WJQriVsOX
-base-airborne|비행 중인|w6h-zlnb_7dfEDWf
-base-downgrade|등급을 낮추다|NrR4NVDgylkxA6_l
-base-gratuity|팁|nz5XfQ2vXVakCIdd
-base-turnstile|회전식 개찰구|C5EuxLj6zTq9X-_R
-base-drop-off|내려 주는 곳|HmM1xUelatGnB6oi
-base-duration|지속 시간|nwyqZ77i_gRaSMaS
-base-touristy|관광객이 많은|dTFfmIHZ8Yl-peG9
-base-spontaneous|즉흥적인|-8eRZJODZwLKV9jt
-base-botanical|식물의|xFDbOpMYblvCJMAo
-base-ashore|해안으로|2t99YZF0D0-hrPIR
+base-airborne|비행 중인|I7inu3mdCj8VQSsx
+base-downgrade|등급을 낮추다|c9PR7wwp1Gen6-vA
+base-gratuity|팁|vtoIG_EBhUUa-0Ak
+base-turnstile|회전식 개찰구|SRglfiG75SvjXJOl
+base-drop-off|내려 주는 곳|60odl6DZhWwP3nlM
+base-duration|지속 시간|2cXEMqcqn8uDZFwo
+base-touristy|관광객이 많은|c3CX9xWKcBkz7-Ju
+base-spontaneous|즉흥적인|LdgNHL-z4NRUaj5C
+base-botanical|식물의|MNo8qNMVTBOPzClz
+base-ashore|해안으로|tIwtngGfyxyvJz0R

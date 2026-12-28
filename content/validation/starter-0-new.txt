@@ -1,0 +1,48 @@
+# 뜻 단위 검증 기록
+@0
+base-bag|봉지|0|17x248h
+base-old|나이가 ~인|0|kqrm31
+base-love|아주 좋아하다|0|jkjbc6
+base-play|놀이|0|1gg3kya
+base-walk|산책시키다|0|12f1rjp
+base-sleep|잠|0|2wjrm8
+base-brush|이를 닦다|0|1e07eg0
+base-color|색칠하다|0|m0itlv
+base-paint|물감|0|1c5tonv
+base-fun|즐거움을 주는|0|13sl1fy
+base-english|영어로 된|0|a2it5p
+base-korean|한국의|0|la9tg1
+base-thanks|고마워|0|il6qbm
+base-you|너를|0|1cbkh3b
+base-his|그의 것|0|rzvw60
+base-christmas|크리스마스|0|6at3u5
+base-yeah|응|0|goppjg
+base-nope|아니|0|1te690k
+base-aha|아하|0|dc53g3
+base-bye-bye|잘 가요|0|1kihkz
+base-ah|아|0|11xigv1
+base-cola|콜라|0|cxygg
+base-korea|한국|0|1a0xk0u
+base-seoul|서울|0|12y4wz3
+base-japan|일본|0|q48wdw
+base-china|중국|0|1vdqcl6
+base-canada|캐나다|0|etkcjk
+base-america|미국|0|1wyedwh
+base-london|런던|0|1xv2gno
+base-paris|파리|0|10ludtw
+base-france|프랑스|0|rmnteh
+base-spain|스페인|0|1imj8xk
+base-asia|아시아|0|72xlm
+base-sticker|스티커|0|1qq069x
+base-yo-yo|요요|0|1o8a3r6
+base-yummy|정말 맛있는|0|1p734ty
+base-ouch|아야|0|nwm81v
+base-hooray|만세|0|gldjih
+base-hey|저기|0|d68h5y
+base-teddy|곰 인형|0|1kc0tnu
+base-monster|괴물|0|1a4duyq
+base-oops|이런|0|1wwgvhb
+base-mama|엄마|0|79toe4
+base-papa|아빠|0|joic9h
+base-granny|할머니|0|1rftl6t
+base-yep|응|0|1e4omu0

@@ -49,6 +49,73 @@ recipes.set('wi','ipa3-phones:wˈiː.')
 recipes.set('pɝk','ipa3-phones:pˌɜːɹk')
 recipes.set('ɛlk','ipa3-phones:ˌɛlk')
 
+// New individual readings are scoped by spelling and sound. A future entry
+// with the same IPA cannot change an already installed word by accident.
+const targeted=new Map<string,string>([
+ ['en:mitt|mɪt','ipa3-first:mɪt'],
+ ['en:flush|flʌʃ','ipa3-second:flʌʃ'],
+ ['en:whoa|woʊ','ipa3-phones:wˈOʊ!'],
+ ['en:unbutton|ənˈbʌtən','ipa3-phones:ʌnbˈʌtən.'],
+ ['en:unfold|ənˈfoʊld','ipa3-phones:ˌʌnfˈOld.'],
+ ['en:chessboard|ˈtʃɛsˌbɔɹd','ipa3-phones:tʃˈɛsbˌɔɹd.'],
+ ['en:stepson|ˈstɛpˌsʌn','ipa3-phones:stˈɛp sʌn.'],
+ ['en:elf|ɛlf','ipa3-second:ɛlf'],
+ ['en:newsstand|ˈnuzˌstænd','ipa3-phones:nˈuz stænd.'],
+ ['en:greedy|ˈɡɹidi','ipa3-phones:ɡɹˈidi'],
+ ['en:spooky|ˈspuki','ipa3-phones:spˈuːki!'],
+ ['en:aged|eɪdʒd','ipa3-phones:ˈAdʒd.'],
+ ['en:pity|ˈpɪti','ipa3-phones:pˈɪɾi.'],
+ ['en:penny|ˈpɛni','ipa3-phones:pˈɛni'],
+ ['en:beige|beɪʒ','ipa3-phones:bˈA ʒ.'],
+ ['en:ah|ˈɑː','ipa3-after-us:ˈɑː'],
+ ['en:spit|spɪt','ipa3-phones:spˈɪt,'],
+ ['en:hiccup|ˈhɪkəp','ipa3-phones:hˈɪkəp'],
+ ['en:freckle|ˈfɹɛkəl','ipa3-phones:fɹˈɛkəl…'],
+ ['en:shrug|ʃɹʌɡ','ipa3-phones:ʃɹˈʌɡ!'],
+ ['en:jewel|ˈdʒuəl','ipa3-phones:ʤˈuəl…'],
+ ['en:woolen|ˈwʊlən','ipa3-phones:wˈʊlən!'],
+ ['en:shoebox|ˈʃuˌbɑks','ipa3-phones:ʃˈuːbˌɑks.'],
+ ['en:aha|ɑˈhɑ','ipa3-phones:ˌɑːhˈɑː!'],
+ ['en:e-book|ˈiˌbʊk','ipa3-after-us:ˈiˌbʊk'],
+ ['en:tweet|twit','ipa3-after-word:twit'],
+ ['en:yep|jɛp','ipa3-phones:jˌɛp.'],
+ ['en:dustbin|ˈdʌstbɪn','ipa3-phones:… dˈʌstbɪn.'],
+ ['en:schoolmate|ˈskulˌmeɪt','ipa3-phones:skˈulmˌAt…'],
+ ['en:undershirt|ˈʌndɚˌʃɝt','ipa3-phones:ˈʌndəɹʃˌɜɹt!'],
+ ['en:zip-up|ˈzɪpˌʌp','ipa3-phones:zˈɪpˌʌp'],
+ ['en:check-in|ˈtʃɛkˌɪn','ipa3-phones:ʧˈɛkˌɪn…'],
+ ['en:touchpad|ˈtʌtʃˌpæd','ipa3-phones:tˈʌʧ pˌæd.'],
+ ['en:ice-skate|ˈaɪsˌskeɪt','ipa3-phones:ˈIs—skˌAt.'],
+ ['en:ballpoint|ˈbɔlpɔɪnt','ipa3-phones:bˈɔlpˌYnt.'],
+ ['en:rowboat|ˈɹoʊˌboʊt','ipa3-phones:ɹˈO—bˌOt.'],
+ ['en:uh-oh|ˌʌˈoʊ','ipa3-phones:ˌʌ. ˈO!'],
+ ['en:anteater|ˈæntˌitɚ','ipa3-phones:ˈænt—ˌitəɹ.'],
+ ['en:papa|ˈpɑpə','ipa3-after-word:ˈpɑpə'],
+ ['en:beehive|ˈbiˌhaɪv','ipa3-after-us:ˈbiˌhaɪv'],
+ ['en:CD|ˌsiˈdi','ipa3-after-us:ˌsiˈdi'],
+ ['en:batting|ˈbætɪŋ','ipa3-first:ˈbætɪŋ'],
+ ['en:bib|bɪb','ipa3-after-word:bɪb'],
+ ['en:cola|ˈkoʊlə','ipa3-second:ˈkoʊlə'],
+ ['en:earplug|ˈɪɹˌplʌɡ','ipa3-after-us:ˈɪɹˌplʌɡ'],
+ ['en:felt-tip|ˈfɛltˌtɪp','ipa3-after-word:ˈfɛltˌtɪp'],
+ ['en:fishbowl|ˈfɪʃˌboʊl','ipa3-f:ˈfɪʃˌboʊl'],
+ ['en:flip-flop|ˈflɪpˌflɑp','ipa3-phones:flˈɪpflˌɑp…'],
+ ['en:footstep|ˈfʊtˌstɛp','ipa3-f:ˈfʊtˌstɛp'],
+ ['en:hooray|həˈɹeɪ','ipa3-phones:həɹˈA…'],
+ ['en:hopscotch|ˈhɑpˌskɑtʃ','ipa3-after-word:ˈhɑpˌskɑtʃ'],
+ ['en:huh|hʌ','ipa3-phones:hˈʌ…'],
+ ['en:mayo|ˈmeɪoʊ','ipa3-phones:, mˈAO.'],
+ ['en:ouch|aʊtʃ','ipa3-phones:ˈWʧ!'],
+ ['en:rewatch|ˌɹiˈwɑtʃ','ipa3-phones:ɹˌiwˈɑtʃ.'],
+ ['en:schoolboy|ˈskulˌbɔɪ','ipa3-after-us:ˈskulˌbɔɪ'],
+ ['en:seesaw|ˈsiˌsɔ','ipa3-phones:sˈisˌɔ'],
+ ['en:soybean|ˈsɔɪˌbin','ipa3-after-us:ˈsɔɪˌbin'],
+ ['en:tick|tɪk','ipa3-after-word:tɪk'],
+ ['en:tickle|ˈtɪkəl','ipa3-second:ˈtɪkəl'],
+ ['en:toenail|ˈtoʊˌneɪl','ipa3-second:ˈtoʊˌneɪl'],
+ ['en:toothpick|ˈtuθˌpɪk','ipa3-after-us:ˈtuθˌpɪk'],
+])
+
 export function isolatedReading(key:string,source:string){
  if(!key.startsWith('en:')||!singleWord.test(key.slice(3).split('|',1)[0]))return source
  const match=/^(ipa[23]?|us[23]):(.+)$/.exec(source)
@@ -57,5 +124,5 @@ export function isolatedReading(key:string,source:string){
  // own terminal stop after applying stress and final-consonant rules.
  const phones=match[1].startsWith('us')?match[2].replace(/\.$/,''):match[2]
  if(!phones.trim())throw Error('단독 단어의 발음 기호가 비어 있어요.')
- return recipes.get(phones)??'ipa3:'+phones
+ return targeted.get(key+'|'+phones)??recipes.get(phones)??'ipa3:'+phones
 }

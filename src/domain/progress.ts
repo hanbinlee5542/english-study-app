@@ -75,7 +75,7 @@ export function automaticMastery(item:Item,progress:Pick<Progress,'states'|'hist
  const original=item.senses[0].ko
  return masteryOf(log.filter(a=>(recordedSense(a.item,a.sense)??original)===item.ko))
 }
-export function buildProgress(records:Profile['attempts']){
+export function buildProgress(records:Profile['attempts'],decisions:Profile['prefs']['decisions']=[]){
  const all=dedupedAttempts(records)
  const history=new Map<string,Attempt[]>(), days=new Set<string>()
  const improving=new Map<string,string>()
@@ -111,7 +111,7 @@ export function buildProgress(records:Profile['attempts']){
  const wrong=ordered.filter(t=>t.errors.length&&!t.graduated)
  const due=(now=Date.now())=>ordered.filter(t=>t.card.due.getTime()<=now)
  const states=new Map(Array.from(history,([id,entries])=>[id,masteryOf(entries)]))
- return {all,history,tracks,byItem,days,states,ordered,wrong,due}
+ return {all,history,tracks,byItem,days,states,ordered,wrong,due,decisions}
 }
 export function streak(days:Set<string>,now=Date.now()){
  let d=days.has(dateKey(now))?new Date(now):shift(now,-1)

@@ -1,9 +1,8 @@
 # ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
 @3
 base-exist|존재하다|0|nfe0au
-base-float|뜨다|0|1kbas05
 base-attack|공격하다|0|1f2kh7a
-base-trap|가두다|0|1sc0dpj
+base-trap|가두다|0|1yjg85b
 base-environmental|환경의|0|1joa28y
 base-humid|습한|0|1cyhnam
 base-rough|거친|0|9josqk
@@ -14,7 +13,6 @@ base-law|법칙|0|15uvz22
 base-generation|세대|0|1amdh5f
 base-humanity|인류|0|12cq9wp
 base-territory|영토|0|160ntuc
-base-kingdom|왕국|0|125an6k
 base-empire|제국|0|bkg0et
 base-election|선거|0|pq6bq8
 base-minister|장관|0|9oy7gk
@@ -26,7 +24,6 @@ base-equality|평등|0|xpe4s2
 base-fairness|공정성|0|s2qhmx
 base-independence|독립|0|1lw0fgg
 base-defense|방어|0|m04a6z
-base-guard|경비원|0|ycvsi0
 base-criminal|범죄자|0|r064ur
 base-prisoner|죄수|0|7oj6mr
 base-punishment|벌|0|b9ubyz
@@ -54,7 +51,6 @@ base-religious|종교의|0|w814y2
 base-violent|폭력적인|0|1imv2hc
 base-worldwide|전 세계의|0|1bxfbuy
 base-various|다양한|0|jw7e3i
-base-forward|전달하다|0|a782c6
 base-possibly|혹시|0|1upyx3q
 base-ever|지금까지|0|17ds1tw
 base-hook|걸다|0|vslr1q
@@ -62,25 +58,18 @@ base-socket|소켓|0|13de4u2
 base-stamp|발을 구르다|0|1ilmlx8
 base-journal|학술지|0|52z57i
 base-possibility|가능성|0|13kmkoc
-base-favor|부탁|0|sfr34v
 base-weakness|약점|0|cc6toc
 base-trick|속임수|0|47q0qq
 base-saying|속담|0|kgkucm
 base-disagreement|의견 차이|0|l55jrw
 base-newcomer|새로 온 사람|0|1hqkh7d
-base-lively|활기찬|0|1ygnbac
-base-handsome|잘생긴|0|uftu63
 base-slim|날씬한|0|odx5a1
-base-curly|곱슬곱슬한|0|r055dl
-base-blond|금발의|0|iloc5i
 base-unlikely|가능성이 낮은|0|185q7k4
 base-unavailable|이용할 수 없는|0|38ghv3
 base-aware|알고 있는|0|8nktzd
-base-usual|평소의|0|f4zss2
 base-unique|독특한|0|gek8qo
 base-messy|지저분한|0|2ek6gg
 base-neat|깔끔한|0|a3kxqh
-base-golden|금빛의|0|1f5b1lr
 base-insecure|불안정한|0|vk3gqb
 base-self-assured|자신감 있는|0|1hcxywh
 base-cowardly|비겁한|0|zfli6f
@@ -117,7 +106,6 @@ base-conservator|보존 전문가|0|4zcero
 base-meteorologist|기상학자|0|rjhv72
 base-filmmaker|영화 제작자|0|157nslf
 base-work-life|일과 삶의|0|1uta6uk
-base-double|두 배가 되다|0|sm0dd8
 base-flustered|당황한|0|1m34m4d
 base-bewildered|어리둥절한|0|sd65tq
 base-respectful|공손한|0|1r2uqx3
@@ -126,7 +114,6 @@ base-isolation|고립|0|a8dt2q
 base-muggy|후텁지근한|0|j0adow
 base-stuffy|답답한|0|11p1gfs
 base-youth|젊은 시절|0|1nvv58n
-base-column|열|0|1espc9p
 base-funding|자금 지원|0|1c2j4et
 base-mobility|이동성|0|17x7hbu
 base-engagement|참여|0|1r9nfky

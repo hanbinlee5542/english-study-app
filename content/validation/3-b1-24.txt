@@ -6,7 +6,6 @@ base-disposal|처리|0|th3n85
 base-clog|막히다|0|18p089u
 base-unclog|막힌 것을 뚫다|0|ch1z6t
 base-rusty|녹슨|0|17nt0f8
-base-screw|나사|0|1pv43yc
 base-pliers|펜치|0|1r36fj9
 base-fuse|퓨즈|0|133pw6g
 base-tile|타일|0|1dviobb
@@ -20,13 +19,11 @@ base-thickness|두께|0|653p00
 base-cylinder|원기둥|0|g1c9ma
 base-spiral|나선|0|12ff2rr
 base-slant|기울기|0|18y6rsf
-base-load|불러오다|0|1qwlu71
 base-lightweight|가벼운|0|1vt9wbp
 base-rigid|단단한|0|4s14dz
 base-coarse|거친|0|11z1411
 base-titanium|티타늄|0|axoxsk
 base-mesh|망|0|1ysvrbw
-base-base|베이스|0|1n2xhqv
 base-forties|40년대|0|l6qk7f
 base-fifties|50도대|0|oodpva
 base-seventies|70년대|0|yaabca
@@ -55,7 +52,6 @@ base-acrobat|곡예사|0|wzxpeb
 base-premiere|초연|0|kg568r
 base-animated|활기찬|0|1oaedxe
 base-suspense|긴장감|0|1j07tv6
-base-rating|평점|0|extxbh
 base-literary|문학의|0|1qqdik7
 base-skydiving|스카이다이빙|0|1cw6lma
 base-triathlon|철인 3종 경기|0|1xi5l49
@@ -80,7 +76,6 @@ base-placement|배정|0|12z1pn0
 base-remainder|나머지|0|cvwcsx
 base-arithmetic|산수|0|1ydc6f4
 base-pentagon|오각형|0|1eqnmvg
-base-billion|십억|0|1ngglfm
 base-clockwise|시계 방향으로|0|1x9hdcc
 base-semicolon|세미콜론|0|1raf4ob
 base-hyphen|하이픈|0|9nexle

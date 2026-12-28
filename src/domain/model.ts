@@ -30,23 +30,35 @@ const task=z.enum(taskTypes)
 const configSchema=z.object({
  level,grade:z.nullable(grade),allGrades:z.optional(z.boolean()),access:z.optional(z.enum(['verified','preview'])),types:z.array(task).check(z.minLength(1)),manualTypes:z.optional(z.boolean()),topic:text,query:text,queryExact:z.optional(z.boolean()),
  size:intBetween(0,200),review:intBetween(-1,100),
- autoGrade:z.optional(z.boolean()),focus:z.optional(z.enum(['remaining','boost'])),
+ autoGrade:z.optional(z.boolean()),focus:z.optional(z.enum(['remaining','boost','carry'])),origin:z.optional(grade),
  remainingTotal:z.optional(index)
 })
 export type Config=z.infer<typeof configSchema>
+// One monotonic decision per course and starting path. Carry stores only
+// outstanding definition keys at the instant of an affirmative answer.
+export const decisionSchema=z.object({
+ level,start:grade,grade:intBetween(0,5),at:time,anchor:key,choice:z.enum(['advance','stay']),
+ carry:z.array(filled)
+}).check(z.refine(d=>d.start<=d.grade&&((d.choice==='advance'&&d.grade>=2)||!d.carry.length)&&
+ new Set(d.carry).size===d.carry.length&&d.carry.every(k=>k.includes('|'))))
+export type Decision=z.infer<typeof decisionSchema>
 const prefsSchema=z.object({
+ decisions:z.optional(z.array(decisionSchema).check(z.refine(a=>new Set(a.map(d=>[d.level,d.start,d.grade].join('/'))).size===a.length))),
  updated:time,name:text,theme:z.enum(['light','dark','system']),goal:intBetween(1,720),
  audioRate:z.number().check(z.gte(.4),z.lte(2)),voice:text,repeats:intBetween(1,5),playQuestion:z.boolean(),playAnswer:z.boolean(),
  strict:z.boolean(),config:configSchema,assessed:z.nullable(grade),assessedAt:time,
  reminder:z.string().check(z.regex(/^([01]\d|2[0-3]):[0-5]\d$|^$/)),bilingual:z.boolean()
 })
 export type Prefs=z.infer<typeof prefsSchema>
+const placement={priorGrade:z.optional(z.nullable(grade)),band:z.optional(intBetween(1,4))}
 const senseSchema=z.object({
+ ...placement,
  en:z.optional(filled),alt:optionalList,grade,topic:text,topics:textList,ko:filled,meanings:textList,pos:text,ipa:text,
  context:optionalText,example:optionalText,exampleKo:optionalText,tip:optionalText,related:optionalText,variants:optionalText
 })
 export type Sense=z.infer<typeof senseSchema>
 export const itemSchema=z.object({
+ ...placement,
  senses:z.optional(z.array(senseSchema)),context:optionalText,pattern:z.optional(key),slot:z.optional(key),
  id:key,en:filled,ko:text,topic:text,topics:optionalList,grade,level,
  alt:optionalList,meanings:optionalList,example:optionalText,exampleKo:optionalText,
@@ -66,6 +78,7 @@ export function emptyMeta():Meta{
 }
 export const blankLimit=5
 const questionSchema=z.object({
+ bridge:z.optional(z.literal(true)),
  edition:z.optional(intBetween(1,65535)),
  practiceCompleted:z.optional(z.literal(true)),
  personal:z.optional(z.object({en:filled,ko:filled})),
@@ -73,6 +86,8 @@ const questionSchema=z.object({
 })
 export type Question=z.infer<typeof questionSchema>
 const attemptSchema=z.object({
+ // Optional on imported histories. New answers persist the policy in the immutable ID.
+ policy:z.optional(z.enum(['choice','bridge'])),
  edition:z.optional(intBetween(1,65535)),
  id:key,session:key,qid:key,item:key,sense:optionalText,type:task,retry:intBetween(0,2),time,updated:time,answer:text,
  result:z.enum(['correct','wrong','self','revealed']),hint:z.boolean(),rating:z.union([z.literal(1),z.literal(2),z.literal(3),z.literal(4)]),
@@ -98,7 +113,7 @@ export type Profile=z.infer<typeof profileSchema>
 export const initialConfig:Config={level:1,grade:null,types:['choice','spelling','meaning'],topic:'',query:'',size:10,review:-1}
 export function initialProfile():Profile{
  return {version:1,prefs:{updated:0,name:'',theme:'light',goal:30,audioRate:1,voice:'',repeats:1,playQuestion:false,playAnswer:false,
- strict:false,config:initialConfig,assessed:null,assessedAt:0,reminder:'',bilingual:false},
+ strict:false,config:{...initialConfig,types:[...initialConfig.types]},assessed:null,assessedAt:0,reminder:'',bilingual:false},
  meta:{},attempts:{},sessions:{},seconds:{},conflicts:{}}
 }
 export const uid=()=>crypto.randomUUID()

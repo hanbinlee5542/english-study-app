@@ -6,6 +6,7 @@ import {collectStudy,hash} from './beta-compile.mjs'
 import {englishSpeech} from './english-speech.mjs'
 import {renderKey} from './voice-text.ts'
 import {isolatedReading} from './isolated-reading.ts'
+import {connectedReading} from './connected-reading.mjs'
 
 export const voiceCache='.local/voice-cache/f1-1'
 export const clipPath=id=>voiceCache+'/'+id.slice(0,2)+'/'+id+'.mp3'
@@ -35,7 +36,7 @@ export async function catalog(material,uses=[]){
      const source=isolatedReading(key,renderKey('ipa:'+ipa))
      return [hash(source),key,source]
     }
-    const source=isolatedReading(key,renderKey('us2:'+english(renderKey(key).slice(3))))
+    const source=connectedReading(key,isolatedReading(key,renderKey('us2:'+english(renderKey(key).slice(3)))))
     return [hash(source),key,source]
    }
    const source=renderKey(key)

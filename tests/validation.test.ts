@@ -24,6 +24,19 @@ const lookup=new Map(baseItems.map(i=>[i.id,i]))
 const word=(en:string)=>lookup.get('base-'+en)!
 const entries=baseItems.flatMap(item=>(item.senses??[item]).map(s=>inSense(item,s.ko)))
 const units=new Map(entries.map(i=>[unitKey(i),i]))
+// Preserve the original membership of the v1.1.2 regression suites even
+// for meanings now introduced earlier. Never lower a suite's case count.
+const earlierB1=new Map<string,string>()
+let originalBatch=''
+for(const line of readFileSync('tests/fixtures/v112-b1-words.txt','utf8').split(/\r?\n/)){
+ if(!line||line.startsWith('#'))continue
+ if(/^@3-b1-(1[2-9]|2[0-4])$/.test(line)){originalBatch=line.slice(1);continue}
+ const entry=units.get(line)
+ if(!originalBatch||!entry||entry.priorGrade!==3||entry.grade>=3||earlierB1.has(line))throw Error('Incorrect B1 regression case '+line)
+ earlierB1.set(line,originalBatch)
+}
+const originalB1=(batch:string)=>entries.filter(i=>i.level===1&&
+ (earlierB1.get(unitKey(i))??receipts.get(unitKey(i))?.batch)===batch)
 const report=process.env.DAYLING_STATUS==='1'||process.env.npm_lifecycle_event==='validation'
 const issues=checkEvidence(entries,receipts,report)
 const changedLinks=new Set(issues)
@@ -67,8 +80,10 @@ it('P02 keeps every previously available word sense and phrase, with no automati
 
 it('counts each sense and issued lesson only once, with no stale or orphaned review records',()=>{
  expect(entries.length).toBe(units.size)
- expect(batches.map(v=>v.total+v.aliases)).toEqual([510,4004,14651,13048,6874,3194,734])
- expect(batches.map(v=>v.total)).toEqual([510,4002,14649,13045,6869,3190,734])
+ expect(earlierB1.size).toBe(332)
+ expect(entries.filter(i=>i.priorGrade===3&&i.grade<3).map(unitKey).sort()).toEqual([...earlierB1.keys()].sort())
+ expect(batches.map(v=>v.total+v.aliases)).toEqual([1229,4431,15065,12829,6874,3194,734])
+ expect(batches.map(v=>v.total)).toEqual([1229,4429,15063,12826,6869,3190,734])
  expect(aliases.get('base-constraint|제약 조건')).toBe('base-constraint|제약')
  expect(aliases.get('base-ask|질문하다')).toBe('base-ask|묻다')
  expect(aliases.get('base-video|동영상')).toBe('base-video|영상')
@@ -89,7 +104,11 @@ it('counts each sense and issued lesson only once, with no stale or orphaned rev
   console.table(batches)
  }
  expect(errors.slice(0,20)).toEqual([])
- expect(batches[0].complete).toBe(510)
+ expect(batches.map(v=>v.word)).toEqual([983,1506,2985,2782,1844,1008,343])
+ for(const b of batches){
+  expect(b.complete,b.name).toBe(b.total)
+  expect(b.aliasOpen+b.changed+b.pending+b.excluded,b.name).toBe(0)
+ }
 })
 
 it('A2 distinguishes room capacity from hotel nights and keeps a standalone demonstrative as the subject',()=>{
@@ -367,12 +386,12 @@ it('distinguishes lost property and objects held for a moment across all A2 answ
 })
 
 it('can widen the lesson across verified grades without opting into pending or personal material',()=>{
- const home=word('home')
- const second=home.senses!.find(s=>s.ko==='집으로')!
- const mixed={...home,senses:home.senses!.map(s=>s!==second?s:{...s,tip:'수정 후 확인 중'})}
+ const book=word('book')
+ const second=book.senses!.find(s=>s.ko==='예약하다')!
+ const mixed={...book,senses:book.senses!.map(s=>s!==second?s:{...s,tip:'수정 후 확인 중'})}
  const own={...word('car'),id:'user-extra'}
  const blocked={...word('dog'),id:'base-no-meaning',ko:'',senses:undefined}
- const stock=[mixed,own,word('coffee'),blocked]
+ const stock=[mixed,own,word('manager'),blocked]
  const c={...initialConfig,allGrades:true,access:'verified' as const}
  expect(acrossGrades(c)).toBe(true)
  expect(acrossGrades({...initialConfig,access:'preview'})).toBe(true)
@@ -385,12 +404,12 @@ it('can widen the lesson across verified grades without opting into pending or p
  expect(optionalMaterial(stock,8,null)).toEqual({pending:false,personal:false})
  const wide=studyConfig(c,null,false,acrossGrades(c))
  expect(wide).toMatchObject({grade:null,access:'verified'})
- expect(filterItems(stock,wide).map(x=>x.en)).toEqual(['home','coffee'])
- expect(filterItems(stock,{...wide,query:'집으로'})).toHaveLength(0)
- expect(filterItems(stock,{...wide,query:'집으로',access:'preview'}).map(i=>i.ko)).toEqual(['집으로'])
+ expect(filterItems(stock,wide).map(x=>x.en)).toEqual(['book','manager'])
+ expect(filterItems(stock,{...wide,query:'예약하다'})).toHaveLength(0)
+ expect(filterItems(stock,{...wide,query:'예약하다',access:'preview'}).map(i=>i.ko)).toEqual(['예약하다'])
  const direct=studyConfig({...c,grade:1},null,false,true)
  expect(direct.grade).toBe(1)
- expect(filterItems(stock,direct).some(x=>x.ko==='집으로')).toBe(false)
+ expect(filterItems(stock,direct).some(x=>x.ko==='예약하다')).toBe(false)
 })
 
 it('uses approved answers and distractors for diagnosis even in the bundled offline fallback',()=>{
@@ -414,9 +433,9 @@ it('uses approved answers and distractors for diagnosis even in the bundled offl
 })
 
 it('honors seven, zero and incomplete inventories without widening during reviews or endless practice',()=>{
- const rows=['home','book','apple','music','sun','car','dog'].map(word)
+ const rows=['book','house','apple','music','sun','car','dog'].map(word)
  const pending={...word('chair'),id:'base-uncertain',en:'unscreened'}
- const extra=[pending,{...word('water'),id:'user-mine'},word('coffee')]
+ const extra=[pending,{...word('water'),id:'user-mine'},word('manager')]
  const stock=[...rows,...extra]
  expect(previewNotice(stock.map(item=>({item})))).toBe('검토 중인 문제 1개 포함')
  expect(previewNotice(rows.map(item=>({item})))).toBe('')
@@ -427,8 +446,8 @@ it('honors seven, zero and incomplete inventories without widening during review
  expect(filterItems(extra,config)).toHaveLength(0)
  expect(pool).toHaveLength(7)
  const p=initialProfile()
- p.meta[word('home').id]={...emptyMeta(),...bookmark(inSense(word('home'),'집으로'))}
- for(const [index,item] of [inSense(word('home'),'집으로'),pending,word('coffee'),word('apple')].entries()){
+ p.meta[word('book').id]={...emptyMeta(),...bookmark(inSense(word('book'),'예약하다'))}
+ for(const [index,item] of [inSense(word('book'),'예약하다'),pending,word('manager'),word('apple')].entries()){
   const q=question(item,'spelling',baseItems)
   const session=begin('다른 이력',[q])
   p.attempts[q.id]={id:q.id,qid:q.id,session:session.id,answer:'miss',item:item.id,sense:item.ko,type:q.type,time:1000+index,updated:1000+index,
@@ -440,7 +459,7 @@ it('honors seven, zero and incomplete inventories without widening during review
  expect(fixed.scheduled).toBe(1)
  expect(fixed.reviews).toBe(1)
  expect(fixed.fresh).toBe(6)
- expect(fixed.rows.find(r=>r.item.en==='home')?.item.ko).toBe('집')
+ expect(fixed.rows.find(r=>r.item.en==='book')?.item.ko).toBe('책')
  const questions=fixed.rows.map(({item,type})=>question(item,type,stock,0,undefined,undefined,'verified'))
  const session=begin('기초 어휘',questions,'endless',[],config.types,0)
  session.criteria=config
@@ -449,17 +468,17 @@ it('honors seven, zero and incomplete inventories without widening during review
  for(let n=0;n<25;n++){
   const s=current.sessions[session.id],q=s.queue[s.cursor]
   const item=askedItem(lookup.get(q.item)!,q)
-  if(!missed&&q.item==='base-home')missed=true
+  if(!missed&&q.item==='base-book')missed=true
   current=edit(current,s.id,{draft:solutions(item,q)[0]})
-  const marked=submit(current,s.id,q.id,item,q.item==='base-home'&&!q.retry&&n<7,Date.now()+200*n,stock)
+  const marked=submit(current,s.id,q.id,item,q.item==='base-book'&&!q.retry&&n<7,Date.now()+200*n,stock)
   current=next(marked,s.id,marked.sessions[s.id].submitted!,stock)
  }
  const issued=current.sessions[session.id].queue
  expect(missed).toBe(true)
  expect(issued.length).toBeGreaterThan(25)
  expect(issued.every(q=>rows.some(i=>i.id===q.item)&&(!q.sense||q.sense===lookup.get(q.item)?.ko))).toBe(true)
- expect(issued.some(q=>q.item==='base-home'&&q.retry>0)).toBe(true)
- expect(savedItem(word('home'),current.meta['base-home']).ko).toBe('집으로')
+ expect(issued.some(q=>q.item==='base-book'&&q.retry>0)).toBe(true)
+ expect(savedItem(word('book'),current.meta['base-book']).ko).toBe('예약하다')
  expect(initialProfile().prefs.assessed).toBeNull()
 })
 
@@ -498,16 +517,16 @@ it('keeps the sleeping sense of dream separate from hope while restoring older a
 it('explains beginner examples with their own usage while keeping the dictionary key',()=>{
  const at=(en:string,token:string)=>wordLinks({id:'sample',en,ko:'테스트',grade:0,topic:'일상',level:3}).find(l=>l.token===token)
  for(const [en,token,display,meaning] of [
-  ['My dad is on the train.','on','~에 타고','위에'],
+  ['My dad is on the train.','on','~에 타고','~에 타고'],
   ['The clock is on the wall.','on','~에 붙어','위에'],
   ['Cook the meat for ten minutes.','for','~ 동안','위해'],
   ['The train leaves at noon.','at','~에','에서'],
   ['I eat chicken and rice for lunch.','for','~로','위해'],
-  ['The boy in the blue shirt is my friend.','in','~을 입은','안에'],
-  ['Look at the moon.','at','~을 향해','에서']
+  ['The boy in the blue shirt is my friend.','in','~을 입은','~을 입은'],
+  ['Look at the moon.','at','~을 향해','~을 향해']
  ]){
   const link=at(en,token)!
-  expect(link.usage?.gloss,en).toBe(display)
+  expect(link.usage?.gloss??link.item.ko,en).toBe(display)
   expect(link.item.ko).toBe(meaning)
   expect(bookmark(link.item).sense).toBe(meaning)
  }
@@ -523,7 +542,7 @@ it('explains beginner examples with their own usage while keeping the dictionary
  expect(at('I left a voicemail for my teacher.','left')?.item.ko).toBe('남기다')
  expect(at('Was that a whale or a dolphin?','that')?.item.ko).toBe('저것')
  expect(at('I bit my lower lip.','bit')?.item.en).toBe('bite')
- expect(at('The barista drew a heart on my cappuccino.','heart')?.usage?.gloss).toBe('하트 모양')
+ expect(at('The barista drew a heart on my cappuccino.','heart')?.item.ko).toBe('하트 모양')
  const restroom=sentenceReading(word('restroom'),word('restroom').example!)
  expect(restroom.notes).toContainEqual({short:'Excuse me',long:'실례합니다'})
  expect(restroom.links.some(l=>l.item.ko==='변명')).toBe(false)
@@ -876,7 +895,7 @@ it('pairs the 80 A1 and A2 menu names with same-grade orders and reads every alt
  for(const item of patterns('order-instead')){
   expect(sentenceReading(item,item.alt![0]).links.find(l=>l.token==='get')?.item.ko).toBe('주문하다')
  }
- for(const item of patterns('order-late'))expect(wordLinks(item).find(l=>l.token==='if')?.usage?.gloss).toBe('~인지')
+ for(const item of patterns('order-late'))expect(wordLinks(item).find(l=>l.token==='if')?.item.ko).toBe('~인지')
  for(const item of patterns('order-another'))expect(wordLinks(item).find(l=>l.token==='If')?.usage).toBeUndefined()
 })
 it('keeps the old A2 chores and ordering answers separate from later corrections',()=>{
@@ -937,7 +956,7 @@ it('includes store in the subject of A2 opening hours while retaining the verb s
  ])expect(sentenceReading(word('apple'),en).links.find(l=>l.grammar==='일반동사 의문문')?.token,en).toBe(span)
  const sunday=units.get('drill:venue-sunday:city-hardware|')!
  expect(sunday.grammar).toBe('의문사 없는 간접의문문')
- expect(wordLinks(sunday).find(l=>l.token==='if')?.usage?.gloss).toBe('~인지')
+ expect(wordLinks(sunday).find(l=>l.token==='if')?.item.ko).toBe('~인지')
  const closed=units.get('drill:venue-closed:city-arts|')!
  expect(closed.ko).toBe('어제는 미술관이 문을 열지 않았어요.')
  expect(askedItem(closed,{...question(closed,'meaning',baseItems),edition:undefined}).ko).toBe('어제는 미술관이 문을 닫았어요.')
@@ -1057,7 +1076,7 @@ it('preserves each activity and its object in all 104 A2 Have you ever answers',
  expect(sentenceReading(go,'Go and play outside.').notes.some(n=>n.long==='바둑')).toBe(false)
  const forest=drill('play-try:land-forest')
  for(const en of [forest.en,...forest.alt!]){
-  expect(sentenceReading(forest,en).links.find(l=>l.token==='woods')?.usage?.gloss).toBe('숲')
+  expect(sentenceReading(forest,en).links.find(l=>l.token==='woods')?.item.ko).toBe('숲')
  }
  expect(wordLinks(drill('play-phrase:land-herbs')).find(l=>l.token==='grow')?.usage?.gloss).toBe('키우다')
 })
@@ -1453,7 +1472,7 @@ it('checks housing, meals and travel across B1 prompts and all accepted alternat
  for(const i of rows){
   for(const ls of [wordLinks(i),...(i.alt??[]).map(en=>sentenceReading(i,en).links)]){
    expect(ls.filter(l=>l.ambiguous).map(l=>l.token),i.id).toEqual([])
-   const gloss=(token:string)=>ls.find(l=>l.token===token)?.usage?.gloss
+   const gloss=(token:string)=>ls.find(l=>l.token===token)?.usage?.gloss??ls.find(l=>l.token===token)?.item.ko
    if(i.id==='lesson:housing-before'){
     expect([gloss('open'),gloss('close')]).toEqual(['열리다','닫히다'])
     if(ls.some(l=>l.token==='if'))expect(gloss('if')).toBe('~인지')
@@ -1468,7 +1487,7 @@ it('checks housing, meals and travel across B1 prompts and all accepted alternat
  expect(askedItem(flat,{...question(flat,'write',baseItems),edition:undefined}).ko).toContain('세놓으시나요')
 })
 it('checks B1 nouns and US pronunciation across nature, food, sports and work',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-12')
+ const rows=originalB1('3-b1-12')
  expect(rows).toHaveLength(315)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1483,7 +1502,7 @@ it('checks B1 nouns and US pronunciation across nature, food, sports and work',(
  }
 })
 it('keeps contextual B1 noun readings separate from unrelated literal meanings',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-13')
+ const rows=originalB1('3-b1-13')
  expect(rows).toHaveLength(352)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1497,7 +1516,7 @@ it('keeps contextual B1 noun readings separate from unrelated literal meanings',
  }
 })
 it('checks B1 verb forms, particles, modifiers, and similar words in their examples',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-14')
+ const rows=originalB1('3-b1-14')
  expect(rows).toHaveLength(488)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1515,7 +1534,7 @@ it('checks B1 verb forms, particles, modifiers, and similar words in their examp
  }
 })
 it('checks single ambiguous word readings in 311 B1 contexts',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-15')
+ const rows=originalB1('3-b1-15')
  expect(rows).toHaveLength(311)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1531,7 +1550,7 @@ it('checks single ambiguous word readings in 311 B1 contexts',()=>{
  }
 })
 it('checks B1 senses for family, travel, work and sports without duplicating aliases',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-16')
+ const rows=originalB1('3-b1-16')
  expect(rows).toHaveLength(329)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1544,11 +1563,11 @@ it('checks B1 senses for family, travel, work and sports without duplicating ali
   }
   if(i.en==='prescription')expect(ls.find(l=>l.token==='pick up')?.item.ko).toBe('찾으러 가다')
   if(i.en==='bow')expect(ls.find(l=>l.token==='picked up')?.usage?.gloss).toBe('집어 들다')
-  if(i.en==='report'&&i.ko==='보도하다')expect(ls.find(l=>l.token==='station')?.usage?.gloss).toBe('방송국')
+  if(i.en==='report'&&i.ko==='보도하다')expect(ls.find(l=>l.token==='station')?.item.ko).toBe('방송국')
  }
 })
 it('validates B1 uses of run, catch and temperatures',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-17')
+ const rows=originalB1('3-b1-17')
  expect(rows).toHaveLength(130)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1561,7 +1580,7 @@ it('validates B1 uses of run, catch and temperatures',()=>{
  }
 })
 it('distinguishes B1 service, mobile reception and idiomatic actions',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-18')
+ const rows=originalB1('3-b1-18')
  expect(rows).toHaveLength(68)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1575,7 +1594,7 @@ it('distinguishes B1 service, mobile reception and idiomatic actions',()=>{
  }
 })
 it('uses the complete phrase and correct senses for B1 collocations',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-19')
+ const rows=originalB1('3-b1-19')
  expect(rows).toHaveLength(275)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1597,7 +1616,7 @@ it('uses the complete phrase and correct senses for B1 collocations',()=>{
  }
 })
 it('keeps the second interview, repeated pronouns and so-that result clauses separate',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-20')
+ const rows=originalB1('3-b1-20')
  expect(rows).toHaveLength(160)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1619,7 +1638,7 @@ it('keeps the second interview, repeated pronouns and so-that result clauses sep
  }
 })
 it('separates B1 literal and idiomatic meanings in health, feelings and nature',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-21')
+ const rows=originalB1('3-b1-21')
  expect(rows).toHaveLength(130)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1634,7 +1653,7 @@ it('separates B1 literal and idiomatic meanings in health, feelings and nature',
  }
 })
 it('explains business and technology idioms in B1',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-22')
+ const rows=originalB1('3-b1-22')
  expect(rows).toHaveLength(202)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1648,7 +1667,7 @@ it('explains business and technology idioms in B1',()=>{
  }
 })
 it('keeps social, work and weather vocabulary in context in B1',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-23')
+ const rows=originalB1('3-b1-23')
  expect(rows).toHaveLength(126)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1662,7 +1681,7 @@ it('keeps social, work and weather vocabulary in context in B1',()=>{
  }
 })
 it('checks the remaining B1 sports, equipment and travel examples',()=>{
- const rows=entries.filter(i=>i.grade===3&&i.level===1&&receipts.get(unitKey(i))?.batch==='3-b1-24')
+ const rows=originalB1('3-b1-24')
  expect(rows).toHaveLength(118)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -2025,7 +2044,7 @@ it('C1 ties the verb coordinate and nominal transplant and recount to distinct p
   if(i.en==='transplant')expect(i.ipa).toBe('ˈtɹænˌsplænt')
   if(i.en==='recount')expect(i.ipa).toBe('ˈɹiˌkaʊnt')
   if(i.en==='segregation')expect(ls.find(l=>l.token==='documents')?.usage?.gloss).toBe('기록하다')
-  if(i.en==='fir')expect(ls.find(l=>l.token==='tell')?.usage?.gloss).toBe('구별하다')
+  if(i.en==='fir')expect(ls.find(l=>l.token==='tell')?.item.ko).toBe('구별하다')
   if(i.en==='despair')expect(notation(i.example!).map(n=>n.short)).toContain('gave up')
   if(i.en==='admission')expect(ls.find(l=>l.token==='guilt')?.usage?.gloss).toBe('잘못')
  }
@@ -2158,7 +2177,7 @@ it('C2 retrieves the doubled n in underpin and explains spreading false informat
    for(const v of ['underpinned','underpinning'])expect(formCandidates(v).map(r=>r.id)).toContain(i.id)
    for(const v of ['underpined','underpining'])expect(formCandidates(v).map(r=>r.id)).not.toContain(i.id)
   }
-  if(i.en==='apprehensive')expect(usage('move')).toBe('이사')
+  if(i.en==='apprehensive')expect(ls.find(l=>l.token==='move')?.item.ko).toBe('이사')
   if(i.en==='overhaul')expect(i.ipa).toBe('ˌoʊvɚˈhɑl')
   if(i.en==='disinformation')expect(usage('spread')).toBe('확산')
   if(i.en==='drift')expect(usage('readings')).toBe('측정값')

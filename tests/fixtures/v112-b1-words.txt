@@ -1,0 +1,347 @@
+# v1.1.2 때 B1 예문 검사를 받은 후에 난이도를 조정한 뜻
+# 아래 키와 변경되지 않은 검수 묶음을 합쳐 이전 회귀 검사를 유지한다.
+@3-b1-12
+base-activity|활동
+base-allergy|알레르기
+base-anniversary|기념일
+base-backache|요통
+base-beetle|딱정벌레
+base-continent|대륙
+base-costume|의상
+base-diamond|다이아몬드
+base-fat|지방
+base-fence|울타리
+base-medal|메달
+base-opera|오페라
+base-postcard|엽서
+base-quantity|수량
+base-rainforest|열대 우림
+base-rhythm|리듬
+base-routine|일과
+base-silk|비단
+base-stranger|낯선 사람
+base-thunderstorm|뇌우
+base-windsurfing|윈드서핑
+@3-b1-13
+base-adventure|모험
+base-airline|항공사
+base-aisle|통로
+base-article|관사
+base-bride|신부
+base-captain|선장
+base-chance|우연
+base-chat|잡담
+base-coach|장거리 버스
+base-cut|베인 상처
+base-display|진열
+base-dressing|드레싱
+base-drill|드릴
+base-error|오류
+base-exchange|환전
+base-expression|표현
+base-final|기말고사
+base-hair|털
+base-host|진행자
+base-introduction|소개
+base-lane|레인
+base-lecture|강의
+base-license|면허
+base-major|전공
+base-march|행진
+base-material|재료
+base-mood|기분
+base-motorway|고속도로
+base-notice|통지
+base-option|옵션
+base-payment|지불
+base-pool|포켓볼
+base-rate|요금
+base-recording|녹화
+base-result|결과
+base-review|후기
+base-row|행
+base-scale|저울
+base-scenery|경치
+base-set|세트
+base-statue|조각상
+base-surfing|서핑
+base-symbol|상징
+base-tag|꼬리표
+base-talk|강연
+base-tap|수도꼭지
+base-toast|건배
+base-tram|전차
+base-unit|단위
+base-wool|양모
+@3-b1-14
+base-attend|참석하다
+base-awake|깨어 있는
+base-belong|속하다
+base-bloom|꽃이 피다
+base-blow|코를 풀다
+base-brake|브레이크를 밟다
+base-broken|고장 난
+base-catch|걸리다
+base-certain|확신하는
+base-charge|충전하다
+base-check|검사하다
+base-cheer|응원하다
+base-clearly|분명히
+base-coach|지도하다
+base-code|코딩하다
+base-convenient|편리한
+base-create|생성하다
+base-disappear|사라지다
+base-display|표시하다
+base-dizzy|어지러운
+base-double|이중의
+base-downtown|도심의
+base-escape|탈출하다
+base-exit|나가다
+base-experience|경험하다
+base-familiar|익숙한
+base-focus|집중하다
+base-frightened|겁먹은
+base-frozen|냉동된
+base-good-looking|잘생긴
+base-grade|채점하다
+base-guide|안내하다
+base-harvest|수확하다
+base-hold|열다
+base-last|지속되다
+base-latest|최신의
+base-light|불을 붙이다
+base-married|결혼한
+base-marry|결혼하다
+base-matter|중요하다
+base-mind|신경 쓰다
+base-natural|천연의
+base-own|소유하다
+base-pair|페어링하다
+base-perfect|완벽한
+base-play|연기하다
+base-pop|터지다
+base-pray|기도하다
+base-pregnant|임신한
+base-raise|기르다
+base-rap|랩을 하다
+base-recommend|추천하다
+base-remove|제거하다
+base-replace|교체하다
+base-retired|은퇴한
+base-roast|굽다
+base-roll|굴리다
+base-run|운영하다
+base-score|득점하다
+base-separate|분리하다
+base-serious|심각한
+base-shape|모양을 만들다
+base-slow|느려지다
+base-spare|여분의
+base-speed|과속하다
+base-split|나누다
+base-steam|찌다
+base-step|발을 내딛다
+base-stream|스트리밍하다
+base-support|지지하다
+base-tasty|맛있는
+base-tear|찢다
+base-track|추적하다
+base-train|훈련시키다
+base-train|훈련하다
+base-turn|변하다
+base-underwater|물속에서
+base-underwater|수중의
+base-unknown|알려지지 않은
+base-vote|투표하다
+base-wave|흔들다
+base-weak|힘이 없는
+base-welcome|환영하다
+base-wooden|나무로 된
+@3-b1-15
+base-average|평균
+base-butter|버터를 바르다
+base-clerk|점원
+base-coconut|코코넛
+base-disappointed|실망한
+base-fault|잘못
+base-helmet|헬멧
+base-hold|담을 수 있다
+base-hometown|고향
+base-introduce|소개하다
+base-living|살아 있는
+base-march|행진하다
+base-negative|부정적인
+base-normally|정상적으로
+base-object|목적어
+base-period|교시
+base-policeman|남자 경찰관
+base-port|연결 단자
+base-position|자세
+base-positive|긍정적인
+base-pronounce|발음하다
+base-rate|평가하다
+base-recording|녹음
+base-relaxed|편안한
+base-repair|수리하다
+base-retire|은퇴하다
+base-row|노를 젓다
+base-search|검색
+base-shoot|촬영하다
+base-situation|상황
+base-skin|껍질
+base-smooth|매끄러운
+base-steal|훔치다
+base-taste|취향
+base-ugly|못생긴
+base-weigh|무게를 재다
+@3-b1-16
+base-adjective|형용사
+base-award|상
+base-background|배경
+base-bug|버그
+base-captain|기장
+base-colorful|다채로운
+base-cricket|크리켓
+base-cruise|유람선 여행
+base-fine|벌금
+base-frame|프레임
+base-friendly|친절한
+base-leisure|여가
+base-length|길이
+base-manage|관리하다
+base-object|물체
+base-partner|동반자
+base-program|프로그래밍하다
+base-record|기록하다
+base-separate|분리된
+base-silence|침묵
+base-sink|가라앉다
+base-stir|휘젓다
+base-title|직함
+base-transportation|교통수단
+base-unusual|특이한
+base-wheelchair|휠체어
+@3-b1-17
+base-appearance|외모
+base-celebrate|축하하다
+base-classic|고전적인
+base-contact|연락하다
+base-high|최고 기온
+base-low|최저 기온
+base-mark|문장 부호
+base-sandy|모래로 된
+base-shell|등딱지
+base-surprising|놀라운
+base-web|거미줄
+@3-b1-18
+base-chain|체인점
+base-contact|연락
+base-contest|대회
+base-designer|디자이너
+base-fist|주먹
+base-match|어울리다
+base-material|자료
+base-period|마침표
+base-prize|상
+base-stamp|도장을 찍다
+base-subject|주어
+base-tap|톡 누르다
+@3-b1-19
+base-ahead|앞서서
+base-avoid|피하다
+base-bend|굽히다
+base-chimpanzee|침팬지
+base-disappointing|실망스러운
+base-flat|아파트
+base-hole|구멍
+base-human|인간
+base-joke|농담하다
+base-journalist|기자
+base-link|연결하다
+base-medical|의학의
+base-rubber|고무
+base-steam|증기
+base-step|단계
+base-store|저장하다
+base-tag|이름표
+base-treasure|보물
+base-unfriendly|불친절한
+@3-b1-20
+base-advertise|광고하다
+base-attention|주의
+base-biscuit|비스킷
+base-branch|지점
+base-chain|사슬
+base-challenge|도전
+base-chapter|장
+base-clear|선명한
+base-decision|결정
+base-disagree|동의하지 않다
+base-drive|저장 장치
+base-editor|편집자
+base-equipment|장비
+base-essay|에세이
+base-farm|농사를 짓다
+base-gas|도시가스
+base-noun|명사
+base-organize|정리하다
+base-permission|권한
+base-public|공개된
+base-quit|그만두다
+base-raise|올리다
+base-recognize|알아보다
+base-run|실행하다
+base-speech|말
+base-spread|펴 바르다
+base-summary|요약
+base-uncomfortable|불편한
+base-verb|동사
+@3-b1-21
+base-apologize|사과하다
+base-asleep|잠든
+base-audio|음향
+base-awful|끔찍한
+base-chip|칩
+base-confused|혼란스러운
+base-forehead|이마
+base-invention|발명
+base-invent|발명하다
+base-lizard|도마뱀
+base-peaceful|평화로운
+base-personality|성격
+base-pleasant|쾌적한
+base-relaxing|편안하게 해 주는
+base-sense|감각
+base-shake|떨다
+base-sight|시력
+base-strict|엄격한
+base-sweat|땀을 흘리다
+base-unfair|불공평한
+base-virus|바이러스
+@3-b1-22
+base-blond|금발의
+base-column|열
+base-curly|곱슬곱슬한
+base-double|두 배가 되다
+base-favor|부탁
+base-float|뜨다
+base-forward|전달하다
+base-golden|금빛의
+base-guard|경비원
+base-handsome|잘생긴
+base-kingdom|왕국
+base-lively|활기찬
+base-usual|평소의
+@3-b1-23
+base-blank|빈
+base-dam|댐
+base-lifestyle|생활 방식
+base-missing|빠진
+base-recorder|녹음기
+@3-b1-24
+base-base|베이스
+base-billion|십억
+base-load|불러오다
+base-rating|평점
+base-screw|나사

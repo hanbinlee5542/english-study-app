@@ -4,6 +4,8 @@ Dayling에서 사용하는 영문과 우리말 뜻, 예문, 해설은 이 앱을
 
 ## 어휘
 
+뜻을 추가하거나 단계 사이에서 옮길 때 [입문자 난이도 기준](starter-levels.md)과 [일괄 제작·검사 절차](batch.md)를 적용한다. 새 뜻과 이동한 뜻, 예문·영작·음성·채점에 영향받은 기존 자료를 구분해 기록한다.
+
 - `content/words/`의 각 묶음에 어휘 등급, 주제, 품사를 지정한다. 0~6은 Pre-A1, A1, A2, B1, B2, C1, C2 참고 구분이다. 공식 CEFR 평가나 등급 인증을 받은 자료는 아니다.
 - `src/content/featured.txt`에는 예문과 팁이 있는 선별 항목을 둔다. 같은 철자를 여러 번 등록해도 한 단어로 묶는다. `content/families.txt`에서 기본형과 활용형을 연결해 수량을 계산한다. 하나의 표제어가 여러 수준에 속하면 가장 낮은 수준으로 한 번만 센다. 초기 목표의 기초 범위는 B1까지로 정했다.
 - `src/content/forms.txt`의 `@noun`에 명사 기본형만 적으면 복수형에 자동으로 s를 붙이지 않는다. [moose](https://dictionary.cambridge.org/dictionary/english/moose), [sheep](https://dictionary.cambridge.org/dictionary/english/sheep), [deer](https://dictionary.cambridge.org/dictionary/english/deer)에 이 규칙을 적용했다. [hoof](https://dictionary.cambridge.org/us/dictionary/english/hoof), [cactus](https://dictionary.cambridge.org/dictionary/english/cactus), [volcano](https://dictionary.cambridge.org/dictionary/english/volcano), [buffalo](https://www.collinsdictionary.com/us/dictionary/english/buffalo)는 여러 복수 표기를 한 표제어에 연결한다. [starfish](https://dictionary.cambridge.org/dictionary/english/starfish)와 [species](https://dictionary.cambridge.org/us/dictionary/english/species), [radius](https://dictionary.cambridge.org/us/dictionary/english/radius)의 복수 용례는 단어별 예문과 팁에서 확인한다.

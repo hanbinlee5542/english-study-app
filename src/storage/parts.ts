@@ -1,3 +1,4 @@
+import {forStorage} from '../domain/courseRecords'
 import {initialProfile,type Profile,type Session} from '../domain/model'
 import {verify} from '../domain/backup'
 
@@ -63,6 +64,8 @@ function modifiedBlocks(kind:Collection,user:string,before:Profile|undefined,aft
  }
 }
 export function planWrites(user:string,after:Profile,before?:Profile){
+ after=forStorage(after)
+ if(before)before=forStorage(before)
  const ops:PartOperation[]=[]
  if(!before||before.prefs!==after.prefs)ops.push({key:[user,'prefs'],data:{kind:'prefs',data:after.prefs}})
  for(const kind of collections)modifiedBlocks(kind,user,before,after,ops)

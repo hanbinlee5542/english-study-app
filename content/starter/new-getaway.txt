@@ -1,0 +1,21 @@
+@1 2 여행 명사
+rooftop|옥상/지붕 위|We ate on the rooftop.|우리는 옥상에서 먹었어요.|건물 꼭대기의 바깥 공간을 말해요.
+@2 3 여행 형용사
+left-hand|왼편에 있는/왼쪽에 있는|Use the left-hand door.|왼편에 있는 문을 쓰세요.|문이나 길처럼 왼편에 있는 것을 가리켜요.|ˈlɛftˌhænd
+@2 3 여행 형용사
+right-hand|오른편에 있는/오른쪽에 있는|Take the right-hand path.|오른편에 있는 길로 가세요.|두 갈래 중에서 오른쪽 길을 알려 줄 때 써요.|ˈɹaɪtˌhænd
+@2 3 여행 형용사
+half-hour|30분짜리/30분간의|We took a half-hour break.|우리는 30분 동안 쉬었어요.|한 시간의 절반만큼 걸려요. 명사 앞에서는 hour에 s를 붙이지 않아요.|ˌhæfˈaʊɚ
+occupied|사용 중인/이미 자리가 찬|This seat is occupied.|이 자리는 이미 다른 분이 쓰고 있어요.|사람이 앉아 있거나 먼저 자리를 잡았다는 뜻이에요.
+@3 3 여행 형용사
+unoccupied|사람이 없는/비어 있는|The room is unoccupied.|방에 아무도 없어요.|누군가 쓰고 있지 않은 자리나 방을 말해요.
+@3 3 여행 명사
+sightseer|구경하러 온 관광객/관광객|A sightseer took my picture.|관광객 한 명이 제 사진을 찍어 줬어요.|경치나 유명한 곳을 보러 다니는 사람이에요.|ˈsaɪtˌsiɚ
+@3 3 여행 명사
+vacationer|휴가객/휴가를 보내는 사람|A vacationer asked for directions.|휴가객이 길을 물었어요.|일이나 학교를 쉬고 다른 곳에서 휴가를 즐기는 사람이에요.
+@3 3 여행 명사
+aircrew|비행기 승무원 전체/항공 승무원|The aircrew welcomed us.|항공 승무원들이 우리를 맞이했어요.|조종사를 포함해 비행기 안에서 일하는 사람들을 함께 가리켜요.
+@3 3 여행 명사
+outskirts|도시 외곽/변두리|We live on the outskirts of town.|우리는 마을 외곽에 살아요.|도시의 가장자리로, 여러 곳을 묶어 보통 복수로 써요.
+@2 3 일상 형용사
+half-day|반나절짜리/반일의|It's a half-day trip.|반나절짜리 여행이에요.|아침부터 점심때까지처럼 하루 중 절반만 걸려요.|ˌhæfˈdeɪ

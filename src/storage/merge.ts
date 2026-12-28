@@ -1,5 +1,7 @@
+import {forStorage} from '../domain/courseRecords'
 import { emptyMeta,initialProfile, type Attempt, type Meta, type Prefs, type Session, type Profile, type Conflict } from '../domain/model'
 import { verify } from './db'
+import {preserveDecisions} from '../domain/promotionDecisions'
 import {uploadBatches} from './uploads'
 import { compare } from '../domain/progress'
 export type SyncStamp={revision:number,base:Profile,at:number}
@@ -48,6 +50,8 @@ function differences(type:Group,base:Profile,p:Profile,patch?:Patch){
  return count
 }
 export function changes(base:Profile,p:Profile){
+ base=forStorage(base)
+ p=forStorage(p)
  const patch:Patch={}
  if(!same(base.prefs,p.prefs))patch.prefs=p.prefs
  for(const type of groups)differences(type,base,p,patch)
@@ -55,8 +59,10 @@ export function changes(base:Profile,p:Profile){
 }
 // Reuse counts for immutable sections. A typed letter changes one session, not the vocabulary.
 export function pendingCounter(base:Profile){
+ base=forStorage(base)
  const cache=new Map<Group,{value:unknown,extra:unknown,count:number}>()
  return (p:Profile)=>{
+   p=forStorage(p)
    let total=Number(!same(base.prefs,p.prefs))
    for(const type of groups){
     const previous=cache.get(type)
@@ -72,6 +78,7 @@ export function pendingCounter(base:Profile){
  }
 }
 export function applyPatch(base:Profile,patch:Patch){
+ base=forStorage(base)
  const merged={...base,conflicts:{...base.conflicts},meta:{...base.meta},sessions:{...base.sessions},attempts:{...base.attempts},seconds:{...base.seconds}}
  for(const c of Object.values(base.conflicts)){
    if(Object.hasOwn(patch,'meta/'+c.item))delete merged.conflicts[c.id]
@@ -184,13 +191,14 @@ export function mergeProfiles(local:Profile,remote:Profile,base:Profile):Profile
  for(const [id,m] of Object.entries(local.meta)){
    meta[id]=combineMeta(id,m,meta[id],base.meta[id],conflicts)
  }
- return {version:1,prefs:mergeFields(local.prefs,remote.prefs,base.prefs),attempts,sessions,seconds,meta,conflicts}
+ const prefs=preserveDecisions(mergeFields(local.prefs,remote.prefs,base.prefs),local.prefs,remote.prefs,base.prefs)
+ return {version:1,prefs,attempts,sessions,seconds,meta,conflicts}
 }
 // Import into an existing account appends history. Account settings stay in place
 // unless explicitly selected, and simultaneous edits remain available as copies.
 export function mergeBackup(current:Profile,imported:Profile,settings=false):Profile{
  const combined=mergeProfiles(imported,current,initialProfile())
- combined.prefs=settings?{...imported.prefs,updated:Date.now()}:current.prefs
+ combined.prefs=preserveDecisions(settings?{...imported.prefs,updated:Date.now()}:current.prefs,combined.prefs)
  return verify(combined)
 }
 export function resolveConflict(p:Profile,c:Conflict,useMine:boolean):Profile{

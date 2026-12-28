@@ -1,3 +1,4 @@
+import {onBridge,markBridge} from '../domain/courseRecords'
 import {CopyDetails} from '../beta/Details'
 import {betaBuild} from '../beta/edition'
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react'
@@ -26,7 +27,8 @@ import {legacyScene,pictureData} from '../content/scenes'
 import {Picture} from './Picture'
 import {useExplanation,useStudyBack} from './useExplanation'
 import {watchAnswerViewport} from './answerViewport'
-import {PromotionNotice,PromotionResult} from './PromotionCard'
+import {PromotionDialog,PromotionNotice,PromotionResult} from './PromotionCard'
+import {promotionFor,type Promotion} from '../domain/promotion'
 
 function FeedbackScroll({region,id}:{region:RefObject<HTMLDivElement|null>,id:string}){
  const [direction,setDirection]=useState<'down'|'up'|null>(null)
@@ -75,7 +77,7 @@ function Missing(){
  return <div className="center paper"><Empty icon={<BookOpen/>} title="학습 기록을 찾지 못했어요" note="이 기기에서 새로운 학습을 시작해 보세요."><button className="primary" onClick={()=>go('home')}>홈으로</button></Empty></div>
 }
 function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
- const {profile:p,update,go,bank,overlay,saveError,flush,retrySave,temporary,tick}=useApp()
+ const {profile:p,progress,update,go,bank,overlay,saveError,flush,retrySave,temporary,tick}=useApp()
  const {prefs}=p
  const [audioError,setAudioError]=useState<'interrupted'|'blocked'|null>(null)
  const composing=useRef(false)
@@ -85,6 +87,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const [inExample,setInExample]=useState(false)
  const playback=useRef(0)
  const [modal,setModal]=useState<'exit'|'help'|null>(null)
+ const [offer,setOffer]=useState<Promotion>()
  const [leaving,setLeaving]=useState(false)
  const [hintPanel,setHintPanel]=useState(false)
  const askToExit=useCallback(()=>{silence();setModal('exit')},[])
@@ -164,6 +167,7 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
   const type=q.type==='listen'?'choice':item.level<3?'spelling':'write'
   // An audio failure must not redraw a different set of answer choices.
   const replacement:Question=q.type==='listen'?{...q,id:uid(),type}:question(item,type,bank,q.retry)
+  if(onBridge(q))markBridge(replacement)
   const queue=s.queue.map(x=>x.id===q.id?{...replacement,backup:q.type,practiceCompleted:q.practiceCompleted}:x)
   // A final transcript is the learner's own answer. Keep it editable on
   // fallback without revealing the prompt or charging a failed attempt.
@@ -172,8 +176,14 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
  const confirm=(reveal=false)=>{
    if(composing.current||missingPicture)return
    if(a) {
-    if(!canSubmit)return
+    if(!canSubmit||offer)return
     flushTime()
+    const course=promotionFor(bank,progress,item.level,prefs.assessed,prefs.config.grade)
+    if(!assessment&&!course.deferred&&course.canAdvance&&course.current.eligibleAt?.id===a.id){
+     silence()
+     setOffer(course)
+     return
+    }
     update(v=>next(v,s.id,a.id,bank))
    }else if(ready||reveal){
     submittedAt.current=performance.now()
@@ -304,6 +314,11 @@ function Exercise({s,item,q}:{s:Session,item:Item,q:Question}){
     </footer>
    </article>
    {s.mode==='endless'&&<button onClick={end} className="text-action">학습 끝내고 결과 보기</button>}
+   {offer&&a&&<PromotionDialog course={offer} finish={()=>{
+    setOffer(undefined)
+    update(v=>next(v,s.id,a.id,bank))
+    window.scrollTo(0,0)
+   }}/>}
    {modal==='exit'&&<Dialog title="학습을 잠시 멈출까요?" close={()=>setModal(null)} busy={leaving}><div className="stack">
     <p>{temporary?'이 창에서만 이어갈 수 있어요. 창을 닫거나 새로고침하면 기록이 사라져요.':saveError?'이 기기에 저장하지 못했어요. 저장 공간을 확보한 뒤 다시 시도해 주세요.':'현재 문제와 작성 중인 답까지 저장해 두고 홈에서 이어갈 수 있어요.'}</p>
     <button className="primary" disabled={leaving} onClick={()=>setModal(null)}><Play size={16}/> 계속 학습하기</button>

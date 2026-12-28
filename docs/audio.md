@@ -4,7 +4,7 @@
 
 미디어 파일을 포함한 개발판과 지인용 앱에서 iPhone과 iPad의 기본 선택은 **Dayling 미디어 음성**이다. 다른 기기에서는 설정 → 미국식 영어 음성 → Dayling 미디어 음성을 선택해 들을 수 있다. 직접 지정한 기기 음성은 유지한다. 공용 영어는 [Kokoro 미국식 영어 음성](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX), 한국어 뜻과 번역은 [Supertonic 3](https://huggingface.co/Supertone/supertonic-3)으로 제작한다. 합성은 자료를 준비하는 PC에서 수행한다. 사용자 녹음이나 메모를 합성에 사용하지 않으며, 앱은 기기의 무음 스위치나 볼륨을 바꾸지 않는다.
 
-- v1.1.2부터 모든 등급의 단독 영어 단어와 활용형은 K3로 재생한다. 비교 화면에서 선택한 [미국식 영어 화자 af_bella](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)와 [고정된 모델](../scripts/ipa-model.json)을 사용한다. 단어용 양자화 모델에 발음 기호와 강세를 입력하고 속도 0.96으로 합성한 뒤 모노 24 kHz, 40 kbps MP3로 만든다. 학습자가 선택한 재생 속도는 재생 시점에 적용한다. 설정의 ‘미리 듣기’는 기존 문장 “Take your time.”을 재생한다. 단어 발음은 단어장 → 전체 자료에서 `bike` 등을 검색해 확인한다.
+- v1.1.2에서 전 등급의 단독 영어 단어와 활용형에 K3를 적용했고, v1.2.0에서 문장과 나머지 영어도 같은 화자로 맞췄다. 비교 화면에서 선택한 [미국식 영어 화자 af_bella](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)와 [고정된 모델](../scripts/ipa-model.json)을 사용한다. 단어용 양자화 모델에 발음 기호와 강세를 입력하고 속도 0.96으로 합성한 뒤 모노 24 kHz, 40 kbps MP3로 만든다. 학습자가 선택한 재생 속도는 재생 시점에 적용한다. 설정의 ‘미리 듣기’는 기존 문장 “Take your time.”을 재생한다. 단어 발음은 단어장 → 전체 자료에서 `bike` 등을 검색해 확인한다.
 - 문장에서는 예문과 해설에 연결된 뜻과 발음, 어형과 문맥을 순서대로 확인한다. 예를 들어 `read`의 현재·과거와 `resume`의 이력서·재개하다를 구분한다. 날짜, 시각과 수량 표현은 화면에 표시된 원문을 그대로 두고 읽는 소리만 변환한다. 문장 끝의 마침표를 유지하고 변환하지 못한 숫자·기호·단어가 있으면 생성을 중단한다. 한국어는 ‘일곱 시’, ‘유월’, ‘시월’ 등 읽는 방법을 지정하고 문장 부호가 없는 짧은 한국어 뜻과 구절은 끝음절이 잘리는 현상을 줄이기 위해 기본 0.84배 속도로 합성한다. 긴 문장까지 포함한 [한국어 198개 문구](../scripts/korean-speech.ts)에는 개별 속도를 지정했다. 이 중 68개가 첫 세 등급에 포함된다. ‘이 후드 티의 가격’과 ‘항구 유람선 관광 예약하기’는 전후 음성을 들어 끝말을 확인했다.
 - [단어 제작 규칙](../scripts/isolated-reading.ts)은 단독 재생할 단어와 [발음 기호](../scripts/ipa_voice.py)를 확인한다. `live`의 두 발음과 `record`의 강세처럼 표기가 같아도 다른 소리는 다른 파일로 유지한다. `page`, `change`의 끝소리 /dʒ/는 기존 처리를 유지한다. 문장에서 따로 누르는 단어와 `ready` 안내음도 단어용 음원을 사용한다. 구절과 문장 전체를 읽을 때는 기존 음원을 쓴다.
 - 일부 발음은 [같은 화자로 다시 제작](../scripts/render-voice.py)했다. `face`처럼 처음에 /v/로 들리는 잡음이 섞이면 /f/ 구간에서 저주파 성분을 줄인다. `ever`처럼 앞에 자음이 덧붙으면 합성할 때만 강세의 세기를 조절한다. `hear`, `he` 등은 두 단어를 이어서 합성하고 80ms 이상 뚜렷하게 분리된 곳에서 목표 단어 하나만 남긴다. 경계가 모호하면 해당 파일 생성을 중단한다. 각 방식은 합성 파일의 식별자에 포함한다. 화면에 표시하는 철자, 뜻, 발음 기호와 채점에는 영향을 주지 않는다.
@@ -22,6 +22,24 @@
 
 - 개발판에서 Chrome의 사용자 에이전트와 오디오 세션만 iPhone처럼 설정했다. 기기 기본 음성을 끄고 홈의 “This chair looks nice.”를 두 번 눌렀다. 화면 내용과 일치하는 원본 MP3 7,560바이트를 한 번 받았고 두 번 모두 1.512초, 출력 최댓값 약 0.72로 해독했다. 매번 세션이 `playback`에서 `auto`로 돌아왔다. “This table looks nice.”와 “Take your time.”도 파일로 따로 들었다.
 - 2026.12.26.114 모의 베타에서 실제 32개 묶음의 미리 듣기, 감속, 재생 종료 시험을 PC와 모바일 Chrome에서 통과했다. Windows WebKit에서는 대체 안내와 재생 순서만 시험했다. 기기 무음 스위치와 실제 스피커 출력은 이 시험에 포함되지 않는다.
+
+### v1.2.0 영어 문장과 새 단어
+
+| 점검 대상 | 연결 수 | 확인한 내용 |
+| --- | ---: | --- |
+| 기존 K3 단어·활용형 | 10,006 | 기존 MP3와 바이트 단위 일치 |
+| 기존 영어 중 나머지 | 65,432 | 문장, 숙어, 구절, 예문, 설명, 설정 미리 듣기까지 K3 적용 |
+| 기존 한국어 | 41,635 | 원본 바이트 유지 |
+| 새 자료로 늘어난 연결 | 3,222 | 영어 2,017개와 한국어 1,205개 |
+| 최종 목록 | 120,295 | 서로 다른 합성 입력 119,656개, MP3 해독 실패와 연결 누락 0건 |
+
+- 영어는 단어·활용형 10,536개와 나머지 66,919개, 한국어는 42,840개다. 같은 녹음을 여러 곳에 연결해도 화면의 각 쓰임을 검토한다. 중복을 뺀 제작 입력과 배포 연결을 구분한다. 지인용 앱은 학습할 때 필요한 묶음을 받아 저장한다.
+- [문장 발음](../scripts/connected-reading.mjs), [확정한 읽기](../scripts/selected-readings.mjs)와 [합성기](../scripts/render-voice.py)에서 단어용과 문장용 모델을 구분한다. 문장에도 af_bella 음색과 0.96 속도를 적용하되 약하게 읽는 부분, 강세와 구두점은 문장 단위로 처리한다. 단어 소리를 잘라 이어 붙이지 않는다.
+- [자동 음질 검사](../scripts/batch/hearing.py)에서 보통 속도, 0.9배, 0.65배의 길이·시작과 끝 여백·음량을 점검하고, [두 속도의 인식 결과](../scripts/batch/transcripts.py)를 원문과 대조한다. 최종 영어 77,455개 가운데 두 속도에서 동일한 71,837개 외에도 표기 차이, 한 속도만 일치, 양쪽 불일치 등이 있다. 최종 조립의 별도 경고는 2,881개로, 인식 불일치·첫소리나 끝소리·제보 등 여러 조건이 겹친다. 이 숫자는 오발음 확정 건수나 재생 실패 건수가 아니다.
+- AI가 발음 차이가 큰 후보를 골라 MP3를 듣고 일부 읽기를 고쳤다. 전체를 사람이 듣거나 이번 판본을 실제 휴대폰으로 검수한 이력은 없다. 기존 K3 보존 대상인 `kick`이 `tick`처럼 들린다는 제보는 비교 대상으로 유지한다. 기존 파일은 교체하지 않았다.
+- 새 단어의 강세·음절·첫소리를 확인할 때 Cambridge Dictionary의 미국식 발음과 대조했다. 예를 들어 [Portuguese](https://dictionary.cambridge.org/pronunciation/english/portuguese), [left-hand](https://dictionary.cambridge.org/pronunciation/english/left-hand), [housewife](https://dictionary.cambridge.org/pronunciation/english/housewife), [cartoonist](https://dictionary.cambridge.org/pronunciation/english/cartoonist), [cutout](https://dictionary.cambridge.org/pronunciation/english/cutout), [uh-oh](https://dictionary.cambridge.org/us/pronunciation/english/uh-oh)가 있다. 사전 녹음은 앱에 포함하지 않는다.
+
+[로컬 제작과 중단 후 재개](batch.md)에서 연결 목록과 검사 원장을 확인하는 절차를 설명한다.
 
 ### v1.1.2 단어 음원 교체
 

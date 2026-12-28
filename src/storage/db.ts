@@ -1,3 +1,4 @@
+import {forStorage,fromStorage} from '../domain/courseRecords'
 import { openDB } from 'idb'
 import type {SyncStamp} from './merge'
 import { initialProfile,uid,type Profile } from '../domain/model'
@@ -64,7 +65,7 @@ export async function readStamp(user:string):Promise<SyncStamp|undefined>{
  const tx=(await db()).transaction('sync','readonly')
  const [saved,header,head]=await Promise.all([tx.store.get(user),tx.store.get(cloudHead(user)),tx.store.get(headKey(user)),tx.done])
  if(head?.erased||!saved)return
- return header&&header.revision===saved.revision?{...saved,at:header.at}:saved
+ return {...saved,base:fromStorage(saved.base),at:header?.revision===saved.revision?header.at:saved.at}
 }
 export function saveStamp(user:string,value:SyncStamp){
  return writeLocal(async tx=>{
@@ -73,7 +74,7 @@ export function saveStamp(user:string,value:SyncStamp){
   const previous:CloudHead|undefined=await store.get(cloudHead(user))??await store.get(user)
   // Late responses never roll the reference profile back in another tab.
   if(previous&&(value.revision<previous.revision||value.revision===previous.revision&&previous.at>=value.at))return false
-  if(!previous||value.revision!==previous.revision)await store.put(value,user)
+  if(!previous||value.revision!==previous.revision)await store.put({...value,base:forStorage(value.base)},user)
   await store.put({revision:value.revision,at:value.at},cloudHead(user))
   return true
  })

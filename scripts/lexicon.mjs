@@ -4,6 +4,7 @@ import { gzipSync } from 'node:zlib'
 import { readdir,readFile,writeFile,mkdir } from 'node:fs/promises'
 import {readAssignments,readContexts,readPhraseNotes} from '../src/content/readingRules.ts'
 import {release} from './content-version.mjs'
+import {parsePlacements,parseStarter} from '../src/content/starterRules.ts'
 
 // Fail before writing the downloadable packs if contextual links are malformed.
 readPhraseNotes(await readFile('src/content/phrase-notes.txt','utf8'))
@@ -142,6 +143,32 @@ for(const file of (await readdir(dir)).filter(f=>f.endsWith('.txt')).sort()){
   }
  }
 }
+const starterBands=new Map()
+const placements=parsePlacements(await readFile('content/starter/placement.txt','utf8'))
+const extraSenses=new Set(),extraWords=new Set()
+const starterFiles=(await readdir('content/starter')).filter(f=>/^(new|extra)-[a-z0-9-]+\.txt$/.test(f)).sort((a,b)=>Number(a.startsWith('extra-'))-Number(b.startsWith('extra-'))||a.localeCompare(b,'en'))
+for(const file of starterFiles){
+ const rows=parseStarter(await readFile('content/starter/'+file,'utf8'))
+ for(const r of rows){
+  const term=r.en.toLowerCase()
+  if(file.startsWith('extra-')){
+   const key=term+'|'+r.ko
+   if(!seen.has(term)||!r.context||extraSenses.has(key))throw Error('Unknown or duplicate extra sense '+key)
+   extraSenses.add(key)
+   extraWords.add(term)
+   rememberExample(term,r.example,r.exampleKo)
+   continue
+  }
+  if(seen.has(term))throw Error('New spelling already on file: '+term)
+  const ipa=r.ipa||pronunciation(term)
+  if(!ipa||!/([aeiuæɑɔəɚɛɝɪʊʌ])/.test(ipa))throw Error('Missing US reading '+term)
+  seen.set(term,file)
+  starterBands.set(term,r.band)
+  index.set(term,{word:r.en,variants:[[String(r.grade),r.topic,r.pos,[r.ko,...r.meanings].join('/'),'','','',ipa]]})
+  examples.set(term,[r.example,r.exampleKo,r.tip,'',r.context])
+  rememberExample(term,r.example,r.exampleKo)
+ }
+}
 for(const [term,{word,variants}] of index){
  const primaryGlosses=variants.map(s=>split(s[3])[0].replaceAll(' ',''))
  if(new Set(primaryGlosses).size!==variants.length)throw Error('Repeated meaning, review topic/part of speech for '+term)
@@ -161,8 +188,9 @@ for(const [term,{word,variants}] of index){
  }
  const extra=variants.length>1||variants[0][4] ? JSON.stringify(variants):''
  for(const variant of variants)if(variant[5])rememberExample(term,variant[5],variant[6])
- terms.push([level,topic,part,word,ko,ipa,extra,...(examples.get(term)??[])])
- skills[+level]++
+ terms.push([level,topic,part,word,ko,ipa,extra,...(examples.get(term)??[]),...(starterBands.has(term)?[starterBands.get(term)]:[])])
+ const placed=placements.get('base-'+term+'|'+split(ko)[0])
+ skills[placed?.grade??+level]++
 }
 const family=new Map()
 for(const row of await source('families')){
@@ -178,7 +206,10 @@ for(const word of corrections.keys())if(!index.has(word))throw Error('Unknown pr
 const primaryGrade=new Map()
 for(const word of seen.keys()){
  const id=family.get(word)??word
- const level=Number(index.get(word)?.variants[0][0]??samples.find(s=>s.split('|')[3]===word)?.split('|')[1])
+ const variant=index.get(word)?.variants[0]
+ const record=variant?null:samples.find(s=>s.split('|')[3]===word)?.split('|')
+ const gloss=variant?split(variant[3])[0]:record?.[4]
+ const level=placements.get('base-'+word+'|'+gloss)?.grade??Number(variant?.[0]??record?.[1])
  if(!Number.isInteger(level)||level<0||level>6)throw Error('Missing level '+word)
  primaryGrade.set(id,Math.min(primaryGrade.get(id)??6,level))
 }
@@ -193,6 +224,9 @@ for(const row of extraExamples){
  rememberExample(term,en,ko)
 }
 const contextual={words:multi.length+extraTerms,meanings:multi.reduce((n,item)=>n+item.variants.length,0)+extraTerms+extraExamples.length}
+const originals=new Set([...multi.map(entry=>entry.word.toLowerCase()),...extraExamples.map(s=>s.split('|')[0])])
+contextual.meanings+=extraSenses.size
+for(const term of extraWords)if(!originals.has(term)){contextual.words++;contextual.meanings++}
 const report={schema:1,version:release,source:'Dayling',usage:'이 앱의 공용 연습 자료',review:'원본 선정 및 자동 형식 검사',phonetics:'CMUdict + Dayling',spellings:seen.size,headwords,basic,byGrade,contextual,missingPhonetics:missing.length}
 const uncovered=terms.filter(row=>!withExamples.has(row[3].toLowerCase()))
 report.examples={spellings:withExamples.size,pairs:pairs.size,missingByGrade:skills.map((_,g)=>uncovered.filter(row=>+row[0]===g).length)}

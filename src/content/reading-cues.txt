@@ -8766,3 +8766,100 @@ land|땅|forest on unused @ $
 division|분열|further entrench existing @=divisions $
 less|덜|can make us @ satisfied $
 satisfied|만족한|make us less @ $
+# 초급 어휘 확장. 동사와 명사의 쓰임을 문장 안에서 확인한 조건
+color|색|the/a/same/different/another/what/its/yellow/golden/favorite/any/artificial/warm/bright/used/autumnal @;by/and @ $;change in @;change @ in;^ @ is
+color|색칠하다|^ @ the apple
+shop|가게|the/this/that/his/small/repair/gift/local/flower/bike/little/most/few/two/several/many @
+shop|쇼핑하다|we/i/you @=shop at/for/on
+shopping|쇼핑|grocery @;@ habits/mall/plaza
+sleep|자다|i/we/they/you/usually/often/couldn't/can't/to/not/hardly/hamster @;@=sleeps during
+sleep|잠|lack of @;between @ and;enough/some @;@ disorder/deprivation
+visit|방문하다|to/would/we/you'll/that/and/parents/tutor @;@=visits twice;@=visits our
+visit|진료|several @=visits to diagnose;@ to the doctor
+visit|방문|a/the/your/several @
+number|전화번호|phone @;his/her @;calls from this/the @;calls from the same @;unblock this @;what's your @ $
+number|숫자|one/two/the/ordinal/cardinal/room/sequential/gate/ticket/a/whole/customer/positive/tracking/every/small @;@ of;this @ is only
+dress|원피스|pink/black/a/the/this/first @=dress;@=dress fitting
+dress|옷을 입다|@ myself/yourself/herself/himself
+dressing|드레싱|the @ on the side
+bell|종|the/a/big/ringing/golden/gold/yellow/to @;@ rings
+bell|초인종|ring/rang the @
+comb|빗|my/your/a/the @
+comb|빗질하다|@ my/your hair
+foot|발|my/left/your/one/her/our/webbed/both @;singular of @;@=feet is
+foot|피트|@ long/wide/tall/high
+swim|수영하다|can/could/to/usually/duck/she/opponent @;@=swims well
+swim|수영하기|a @=swim
+star|별|five/the/first/small/a @
+star|인기 스타|movie/pop/soccer @
+shower|샤워|a/the/separate @
+shower|샤워하다|i @ every
+jump|뛰어오르다|deer/rabbit/can @
+jump|점프|one more @
+clap|박수 치다|you @ the
+clap|손뼉 한 번|one loud @
+wake|깨우다|earthquake/door/wouldn't @ the;^ @ me
+paint|그림을 그리다|to @ the sky;often @ city;to @ flowers
+paint|페인트를 칠하다|to @ the fence;let's @ the old door
+paint|페인트|old @ off;the white @ is dry
+paint|물감|need blue @
+paint|그림을 그리다|@ pictures;@ with watercolors;@ a map;@ my portrait;@ the harbor
+paint|페인트를 칠하다|@ the walls;@ the wooden fence;@ the exterior
+visit|방문하다|usually @ my parents
+color|색|perceive @ a little
+foot|발|feet is @ $
+italian|이탈리아의|@ restaurant/food
+italian|이탈리아어|study @ $
+english|영어|speaking/speak/speaks/in/to/into/my/plain/spoken @;@ is;@ class/lesson/alphabet
+english|영어로 된|@ book/captions/subtitles
+korean|한국어|studies/learning/in/into @;@ your native
+korean|한국의|@ cinema/food/market;@ and french cuisine
+korean|한국인|a @ living
+german|독일어|in @ $
+german|독일의|a @ car
+american|미국의|@ music
+american|미국인|an @ $
+canadian|캐나다의|@ team
+canadian|캐나다인|a @ on
+chinese|중국어|read @ $
+chinese|중국의|@ food
+japanese|일본어|speak @ at
+japanese|일본의|@ restaurant
+see|만나다|@ you tomorrow/soon/later/after;@ my friends at
+know|아는 사이이다|@ my sister;@ each other;do you @ him/her $
+try|먹어 보다|@ this soup;@ the soup/cake/pizza/food;@ a bite
+answer|전화를 받다|@ the/my/your/his/her phone;@ my calls
+write|편지를 쓰다|@ to me soon;@ to my/his/your parents
+have|시간을 보내다|@ a good day/time;@ a nice weekend/day
+need|필요|there's no @;there is no @;a real @
+try|한 번의 시도|it a @
+guess|어림짐작|a @ $;just a @
+wait|기다리는 시간|the @ $;a long/short @
+look|한번 보기|have/take a @;a closer @
+fun|즐거움을 주는|a @ day/game/way
+sweet|마음씨가 다정한|so @ of
+sick|속이 메스꺼운|feel @ on the bus
+funny|이상한|smells/tastes @
+poor|불쌍한|that @ dog
+bad|상한|went/gone/goes @ $
+pretty|꽤|@ cold/good/well/busy/sure/much/close/easy/hard
+better|더 잘|swim/sing/play @
+sure|물론이죠|^ @ you can
+okay|알겠어요|^ @ let's
+great|잘됐네요|^ @ see you
+well|글쎄요|^ @ i'm not sure
+name|이름을 짓다|we @ him/her
+named|~라는 이름의|a cat @ kitty
+dress|옷을 입다|@=dressed myself
+dressed|옷을 입은|are you @ yet
+locked|잠긴|door is @
+engaged|약혼한|they're @ now
+milk|우유|oat/soy/almond/coconut/rice @
+milk|젖을 짜다|@ the/our cows;@ a/the cow/goat
+topping|토핑|pizza @
+gardening|정원 가꾸기|hobbies are @;hobby is @
+in|~어로|@ english/spanish/german/korean/french/chinese/japanese;@ plain english
+by|~을 타고|@ train/bus/car/bike/subway/plane/boat/taxi/bicycle/rail
+by|~을 이용하여|pay/paid @ check;@ credit/debit card;@ text/email
+with|~을 써서|pay/paid @ my/a card;@ a credit card;paint/painting @ watercolors;@ my camera/smartphone;@ this paper;@ glass beads;@ the hammer;@ chopsticks;@ a piece of string;@ its trunk;@ the same ticket;@ your email;@ figures $
+over|~동안에|@ several generations;@ five/fifty years

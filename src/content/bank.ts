@@ -14,6 +14,7 @@ import long from './long.txt?raw'
 
 import {installReceipts,receipts,type Receipt} from '../domain/validation'
 import {inlineText} from './pack'
+import {prepareStarter} from './starter'
 
 const reviews=import.meta.glob<string>('../../content/validation/*.txt',{query:'?raw',import:'default',eager:true})
 installReceipts(Object.fromEntries(Object.entries(reviews).map(([file,data])=>[file,inlineText(data)])))
@@ -26,6 +27,7 @@ function itemId(en:string){
  return 'base-'+en.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
 }
 function prepareWord(entry:Item){
+ prepareStarter(entry)
  indexStudyTopics(entry)
  const rule=spellings.get(entry.en.toLowerCase())
  if(!rule)return entry
@@ -97,10 +99,11 @@ export function loadLessons(lessons:Item[],verified?:Map<string,Receipt>){
 }
 function parseTsv(text:string):Item[]{
  return text.trim().split(/\r?\n/).filter(Boolean).map(line=>{
-  const [grade,topic,pos,en,gloss,ipa,data,example,exampleKo,tip,related,context]=line.split('\t')
+  const [grade,topic,pos,en,gloss,ipa,data,example,exampleKo,tip,related,context,band]=line.split('\t')
   const [ko,...meanings]=gloss.split('/')
   const topics=topic.split('/')
-  const item={id:itemId(en),grade:Number(grade),topic:topics[0],topics,pos,en,ko,meanings,ipa,level:1}
+  const item={id:itemId(en),grade:Number(grade),topic:topics[0],topics,pos,en,ko,meanings,ipa,level:1,
+   ...(band?{priorGrade:null,band:Number(band)}:{})}
   if(!data)return prepareWord(example?{...item,example,exampleKo,tip,related,context}:item)
   const rows:string[][]=JSON.parse(data)
   const senses:Sense[]=rows.map(([g,t,p,k,context,example,exampleKo,pron,spelling,tip,related])=>{

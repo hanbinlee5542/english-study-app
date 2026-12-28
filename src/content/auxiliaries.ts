@@ -92,6 +92,13 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
   const entries=formCandidates(words[j])
   if(entries.some(item=>item.pos==='명사')){
    const verb=afterAdverbs(words,j+1)
+   // In "Does oat milk cost extra?", milk belongs to the subject.
+   // A verb sense of "top" must not turn "pizza topping" into an action.
+   if((words[verb]==='milk'&&['oat','soy','almond','coconut','rice'].includes(words[j]))||
+      (words[verb]==='topping'&&words[j]==='pizza')){
+    const action=afterAdverbs(words,verb+1)
+    return accept(action)?action:undefined
+   }
    // In "Is gift wrapping included?" the -ing noun is still part of
    // the subject. A following passive verb distinguishes this reading.
    if(ongoing(words[verb])&&passive.has(words[verb+1])&&accept(verb+1)&&
@@ -99,9 +106,9 @@ function afterQuestionSubject(words:string[],i:number,question:boolean,accept:(i
    // “Is a room overlooking the river still available?” has one
    // long subject. The participle describes the room.
    if(words[verb]==='overlooking'&&['room','rooms','hotel','hotels'].includes(words[j])&&words.at(-1)==='available')return
-   // In a question about opening hours, “store” ends the subject
+   // In questions about opening hours, “store” or “shop” ends the subject
    // even though it is also a verb (“Does this device store files?”).
-   if(words[verb]==='store'&&['open','close'].includes(words[verb+1])&&
+   if(['store','shop'].includes(words[verb])&&['open','close'].includes(words[verb+1])&&
       (!words[verb+2]||['time','when'].includes(words[i-1])||['today','tomorrow','early','late','at','on'].includes(words[verb+2]))&&
       accept(verb+1))return verb+1
    if(accept(verb))return verb

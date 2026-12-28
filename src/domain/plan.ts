@@ -60,7 +60,7 @@ export function question(item:Item,type:Task,bank:Item[],retry=0,previousGap?:nu
 export function practiceQuestion(q:Question,item:Item,meta:Record<string,Meta>):Question{
  return manuallyCompleted(meta,item)?{...q,practiceCompleted:true}:q
 }
-export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number}[],fresh:number,reviews:number,previous?:number,available?:number,adjusted:boolean,replaced:number,scheduled:number}
+export type StudyPlan={rows:{item:Item,type:Task,gap?:number,gapLength?:number,bridge?:true}[],fresh:number,reviews:number,previous?:number,available?:number,adjusted:boolean,replaced:number,scheduled:number}
 
 export function plan(options:Planning):StudyPlan{
  const cfg=options.scope

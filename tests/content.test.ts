@@ -266,7 +266,8 @@ it('P11 offers a named illustration, concept prompts and picture-only answers fo
  expect(descriptionExamples(coffee,'This is my coffee.').translation).toBeUndefined()
 })
 it('C04, C06 groups irregular forms, keeps exact headwords and rejects ambiguous guesses',()=>{
- expect(extractForms(['went','go','gone','children','opened','opens','churches','dogs','walking','coffee','coffee'].map(x=>[x,''])).map(([w])=>w)).toEqual(['go','child','open',findWord('church')?'church':'churches',findWord('dog')?'dog':'dogs','walk','coffee'])
+ expect(extractForms(['went','go','gone','children','opened','opens','churches','dogs','walking','coffee','coffee'].map(x=>[x,''])).map(([w])=>w)).toEqual(['go','child','open',findWord('church')?'church':'churches',findWord('dog')?'dog':'dogs','walking','coffee'])
+ expect(formCandidates('walking').map(i=>[i.en,i.ko,i.pos])).toEqual(expect.arrayContaining([['walking','걷기','명사'],['walk','걷다','동사']]))
  for(const singular of ['moose','sheep','deer','reindeer','bison','cattle','livestock']){
   expect(findWord(singular)?.en).toBe(singular)
   expect(findWord(singular+'s')).toBeUndefined()
@@ -841,6 +842,10 @@ it('F04 links auxiliary constructions to the grammar of this sentence and keeps 
   ['Does the airfare include a checked bag?', 'Does the airfare include','일반동사 의문문','include'],
   ['Does the nightly rate include breakfast?', 'Does the nightly rate include','일반동사 의문문','include'],
   ['Does this car take diesel?', 'Does this car take','일반동사 의문문','take'],
+  ['Does oat milk cost extra?', 'Does oat milk cost','일반동사 의문문','cost'],
+  ['Do they milk the cows?', 'Do they milk','일반동사 의문문','milk'],
+  ['Is he topping the soup with cheese?', 'Is he topping','현재진행형','top'],
+  ['Her hobbies are gardening and photography.','are gardening','동명사','gardening'],
   ['What time does boarding start?', 'does boarding start','일반동사 의문문','start'],
   ['Did your friends arrive?', 'Did your friends arrive','일반동사 의문문','arrive'],
   ['Are photos allowed inside?', 'Are photos allowed','수동태','allow'],
@@ -938,6 +943,13 @@ it('F04 distinguishes actions, destinations, takeout and past habits without hid
  expect(grammar('I used to.')).toEqual([['used to','예전의 습관과 상태']])
  expect(grammar("I'm used to driving.")).toEqual([["I'm used to",'익숙해지는 과정']])
  expect(grammar('This knife is used to slice bread.')).toEqual([['is used','수동태'],['to slice','부정사']])
+ expect(grammar("What's your favorite pizza topping?")).toEqual([])
+ for(const [line,token,ko] of [
+  ["What's your favorite pizza topping?",'topping','토핑'],
+  ['Does oat milk cost extra?','milk','우유'],
+  ['Do they milk the cows?','milk','젖을 짜다'],
+  ['Her hobbies are gardening and photography.','gardening','정원 가꾸기'],
+ ])expect(inspect(line).find(l=>l.token===token&&!l.grammar)?.item.ko,line).toBe(ko)
  expect(grammar('I am going to work.')).toEqual([['am going','현재진행형']])
  expect(grammar('I am going to visit them.')).toEqual([['am going to','미래 표현']])
  expect(inspect('I am going to visit them.').map(l=>l.token)).not.toContain('going')
@@ -1460,6 +1472,32 @@ it('F04, P01 links every mood and weather slot to the adjective or complete expr
  expect(seen.size).toBe(slots.size)
  expect(count).toBeGreaterThanOrEqual(2269)
 })
+it('F04 preserves context when a new sense shares only a short Korean translation',()=>{
+ const inspect=(en:string,token:string)=>wordLinks({id:'lesson:reading',en,ko:'',level:4,grade:1,topic:'일상'})
+  .find(l=>l.token.toLowerCase()===token)
+ for(const [line,token,ko] of [
+  ['I go to school by bus.','by','~을 타고'],
+  ['Can I pay by credit card?','by','~을 이용하여'],
+  ['I got a six-digit code by text.','by','~을 이용하여'],
+  ['Do you offer tours in English?','in','~어로'],
+  ['Take a photo with my camera.','with','~을 써서'],
+  ['It took several visits to diagnose the sleep disorder.','visits','진료'],
+  ['His family built up their wealth over several generations.','over','~동안에'],
+ ])expect(inspect(line,token)?.item.ko,line).toBe(ko)
+ for(const [line,token,gloss,other] of [
+  ['Some people argue that the park should stay open.','some','일부','조금'],
+  ['Warm air comes through this duct.','comes','나오다','상품이 나오다'],
+  ['Is there any bread left?','any','조금이라도','조금이라도 더'],
+  ['Do you have this in blue?','in','~로','~한 목소리로'],
+  ['She hooked her bag over the back of the chair.','over','~에 걸쳐','~동안에'],
+  ['Nine divided by four leaves a remainder of one.','by','~로','~을 타고'],
+  ['The film ends with a poignant farewell.','with','~로','~을 써서'],
+ ]){
+  const reading=inspect(line,token)
+  expect(reading?.usage?.gloss,line).toBe(gloss)
+  expect(reading?.item.ko,line).not.toBe(other)
+ }
+})
 it('F04 leaves uncertain word links open instead of inventing a translation',()=>{
  const missing=new Map<string,number>()
  const unresolved=new Map<string,number>(),problems:string[]=[]
@@ -1614,6 +1652,8 @@ it('F01, F04 distinguishes auxiliary verbs, city names and possessives',()=>{
 it('L03–05, R01 rotates meanings between reviews and only schedules a matching sense',()=>{
  const entry=findWord('bank')!
  const natural=inSense(entry,'강둑')
+ const bankGrade=inSense(entry,'은행').grade
+ expect(bankGrade).toBe(0)
  const fixed=Date.UTC(2026,10,12,13)
  function exercise(p:Profile,when:number,opts:Partial<typeof initialConfig>={},estimate=1){
    const scope={...initialConfig,...opts}
@@ -1634,19 +1674,19 @@ it('L03–05, R01 rotates meanings between reviews and only schedules a matching
  const actual=exercise(p,due+1)
  expect(actual.rows[0].item.ko).toBe('강둑')
  expect(actual.scheduled).toBe(1)
- for(const opts of [{grade:1},{topic:'여행'},{query:'은행'}]){
+ for(const opts of [{grade:bankGrade},{topic:'여행'},{query:'은행'}]){
   const result=exercise(p,due+1,opts)
   expect(result.scheduled).toBe(0)
   expect(result.rows[0].item.ko).toBe('은행')
   expect(result.fresh).toBe(0)
  }
- expect(exercise(p,due+1,{grade:1,topic:'자연'}).rows).toHaveLength(0)
+ expect(exercise(p,due+1,{grade:bankGrade,topic:'자연'}).rows).toHaveLength(0)
  const wrong=attempt('강둑','은행')
  expect(exercise(wrong,fixed+1).rows[0].item.ko).toBe('강둑')
  const pref=initialProfile()
  pref.meta[entry.id]={...emptyMeta(),saved:true,sense:natural.ko}
  expect(exercise(pref,fixed).rows[0].item.ko).toBe('강둑')
- expect(exercise(pref,fixed,{grade:1}).rows[0].item.ko).toBe('은행')
+ expect(exercise(pref,fixed,{grade:bankGrade}).rows[0].item.ko).toBe('은행')
  const retry=exercise(attempt('은행','은행'),fixed+1)
  expect(retry.rows[0].item.ko).toBe('강둑')
  expect(retry.fresh).toBe(0)

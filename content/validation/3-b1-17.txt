@@ -3,10 +3,8 @@
 base-key|비결|0|11711lf
 base-take|차지하다|0|17pm9z4
 base-lie|놓여 있다|0|1owhuoq
-base-high|최고 기온|0|1hpa073
-base-low|최저 기온|0|2xu3nn
 base-dip|찍어 먹는 소스|0|1wewddp
-base-microwave|전자레인지|0|gn4slz
+base-microwave|전자레인지|0|12ny7iz
 base-peel|껍질|0|3bslsl
 base-refund|환불하다|0|1if1sj2
 base-method|방법|0|cus70x
@@ -20,7 +18,6 @@ base-logical|논리적인|0|1diuwjg
 base-effective|효과적인|0|gotyum
 base-trade|교환하다|0|tbmh4n
 base-occupation|직업|0|12tg9s4
-base-contact|연락하다|0|1n17xwf
 base-require|요구하다|0|1d0jyk2
 base-operate|운영하다|0|1t0c6xb
 base-former|이전의|0|18jzsm3
@@ -29,14 +26,10 @@ base-bug|가벼운 질병|0|1loz7cg
 base-reset|초기화|0|9o6l1r
 base-prevent|예방하다|0|38e5ys
 base-palm|손바닥|0|10takho
-base-mark|문장 부호|0|1sacnlr
 base-treatment|치료|0|1997xrl
 base-bleed|피가 나다|0|1vc5eu0
-base-celebrate|축하하다|0|wvn15s
 base-depressed|우울한|0|3ktluu
-base-surprising|놀라운|0|1g4oaw5
 base-must|했음이 틀림없다|0|xg8lli
-base-shell|등딱지|0|oj6ram
 base-flood|침수시키다|0|c3kjm7
 base-ranch|목장|0|o6p6bs
 base-clay|점토|0|1bd8zzw
@@ -44,19 +37,16 @@ base-gasoline|휘발유|0|1asi7ep
 base-moose|무스|0|1unt4zh
 base-rhino|코뿔소|0|cxk5iq
 base-claw|발톱|0|1j44yq6
-base-web|거미줄|0|w79pdl
 base-cactus|선인장|0|y2kox3
 base-polar|극지의|0|1fapiye
-base-sandy|모래로 된|0|1v10yc7
 base-damp|축축한|0|1bl8gju
-base-silent|조용한|0|1yttvck
+base-silent|조용한|0|tlp6y7
 base-celebration|축하|0|12bj85z
 base-case|사건|0|hy0lf
 base-announcement|발표|0|1uh2pt6
 base-warning|경고|0|12b2t5
 base-obey|따르다|0|1vj6fub
 base-thread|글타래|0|1jfe1xc
-base-appearance|외모|0|1ka1zkn
 base-entire|전체의|0|1kjunud
 base-mad|제정신이 아닌|0|1u5f5jv
 base-fake|가짜|0|17e983w
@@ -120,7 +110,6 @@ base-windowsill|창턱|0|19a8wab
 base-woodcutter|나무꾼|0|1otfrvo
 base-gum|잇몸|0|10vk6e8
 base-acoustic|전자 증폭을 하지 않는|0|dr9q4a
-base-classic|고전적인|0|dbuvyt
 base-lacrosse|라크로스|0|fhzl32
 base-lineup|선발 명단|0|tja4mg
 base-substitution|선수 교체|0|tpci4q

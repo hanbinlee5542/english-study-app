@@ -8,7 +8,7 @@ import {exactStudyMatch,matchesStudyText} from './search'
 export function inSense(item:Item,gloss?:string):Item{
  if(!gloss||gloss===item.ko)return item
  const sense=item.senses?.find(s=>s.ko===gloss)
- return sense?{...item,alt:undefined,related:undefined,tip:undefined,variants:undefined,...sense}:item
+ return sense?{...item,priorGrade:undefined,band:undefined,alt:undefined,related:undefined,tip:undefined,variants:undefined,...sense}:item
 }
 
 // Apply defaults only when reading history. New searches and fresh questions

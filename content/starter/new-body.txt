@@ -1,0 +1,32 @@
+@1 3 건강 명사
+tummy|배/배 부분|My tummy hurts.|배가 아파요.|주로 아이들이나 아이에게 말하는 어른들이 쓰는 친근한 말이에요.
+@2 3 건강 명사
+eyesight|시력/눈으로 보는 능력|My dad has good eyesight.|아빠는 시력이 좋아요.|가깝거나 먼 물건이 얼마나 잘 보이는지 말할 때 써요.
+@3 3 건강 명사
+cavity|충치/충치로 생긴 구멍|The dentist found a cavity.|치과 의사가 충치를 하나 발견했어요.|이가 썩어서 생긴 구멍을 말해요.
+@2 3 건강 명사
+capsule|캡슐약/캡슐/캡슐 형태의 약|Is this medicine a capsule?|이 약은 캡슐인가요?|작은 껍질 안에 약을 넣은 형태를 말해요.
+cane|지팡이/보행 지팡이|He walks with a cane.|그는 지팡이를 짚고 걸어요.|걸을 때 한 손으로 잡고 바닥을 짚어 몸을 받쳐요.
+hiccup|딸꾹질/딸꾹질 한 번|The baby gave a little hiccup.|아기가 작게 딸꾹질을 한 번 했어요.|여러 번 계속되면 보통 the hiccups라고 해요.
+earplugs|귀마개/소음 차단용 귀마개|I wear earplugs on the plane.|나는 비행기에서 귀마개를 껴요.|큰 소리를 줄이려고 귀에 하나씩 넣어요. 한쪽만 말할 때는 earplug예요.
+pimple|뾰루지/여드름 하나/여드름|I have a pimple on my nose.|코에 뾰루지가 났어요.|피부에 작고 볼록하게 올라온 것 하나를 셀 때 써요.
+freckle|주근깨/주근깨 하나|I have a freckle on my cheek.|볼에 주근깨가 하나 있어요.|햇빛을 받는 얼굴이나 팔에 보이는 작은 갈색 점이에요.
+@2 3 건강 형용사
+sunburned|햇볕에 빨갛게 탄/햇볕에 덴/햇볕에 탄|My shoulders are sunburned.|어깨가 햇볕에 빨갛게 탔어요.|햇볕을 많이 받아 살갗이 빨개지거나 따가운 상태예요.
+breathless|숨이 찬/숨이 가쁜|I'm breathless after that run.|그렇게 달리고 나니 숨이 차요.|달리거나 계단을 오른 뒤처럼 숨이 가쁠 때 써요.
+@2 3 일상 동사
+snore|코를 골다|Do I snore at night?|나 밤에 코 골아?|잠을 자면서 숨을 쉴 때 큰 소리가 나는 거예요.
+shiver|몸을 떨다/벌벌 떨다/떨다|I shiver in the cold.|추우면 몸이 떨려요.|춥거나 무서울 때 몸이 저절로 잘게 움직이는 거예요.
+@3 3 일상 동사
+doze|깜빡 졸다/졸다/선잠을 자다|I sometimes doze on the bus.|나는 버스에서 가끔 졸아요.|짧은 시간 동안 얕은 잠에 드는 걸 말해요.
+@3 3 일상 동사
+shrug|어깨를 으쓱하다/어깨를 으쓱거리다|I shrug when I have no idea.|나는 전혀 모를 때 어깨를 으쓱해요.|잘 모르거나 별로 상관없다는 뜻으로 양쪽 어깨를 살짝 올려요.
+@2 3 일상 동사
+spit|뱉다/침을 뱉다|Please don't spit here.|여기에 침을 뱉지 마세요.|입안의 침이나 음식 등을 밖으로 내보내는 거예요.
+stomp|발을 구르다/쿵쿵 밟다|Stomp your feet to the music.|음악에 맞춰 발을 굴러 보세요.|발로 바닥을 세게 내리딛을 때 써요.
+@1 3 일상 동사
+pose|자세를 취하다/포즈를 취하다|Let's pose for a photo.|사진 찍게 포즈를 취해 보자.|사진을 찍을 때 잠시 몸을 원하는 모양으로 두는 거예요.
+@3 3 감정 동사
+sob|흐느끼다/흐느껴 울다|The child began to sob.|아이가 흐느껴 울기 시작했어요.|숨을 들이켜며 울 때 나는 소리를 생각해 보세요.
+@1 3 일상 명사
+gel|젤/젤 형태의 물질|Do you use hair gel?|헤어 젤을 써요?|액체보다 걸쭉해 모양이 조금 잡히는 물질이에요.

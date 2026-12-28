@@ -30,7 +30,7 @@ export function Home(){
  const current=active.find(s=>s.criteria?.grade==null||
     s.criteria.grade===course.grade)
  const config=useMemo(()=>studyConfig({...prefs.config,types:suggested(level),manualTypes:false,size:10,topic:'',query:'',
-   grade:course.grade,autoGrade:true},course.grade),[prefs.config,course.grade,level])
+   grade:course.grade,origin:course.start,autoGrade:true},course.grade),[prefs.config,course.grade,course.start,level])
  const grade=config.grade!
  const phrase=dailyExpression(bank,grade,new Date(time),p.meta)
  const goal=prefs.goal
@@ -54,7 +54,7 @@ export function Home(){
     grade===prefs.assessed?'진단 결과 '+grades[grade]:grades[grade]
  const reason=!rec.rows.length?gradeSource+(course.current.units.size?' · 지금 자동으로 낼 문제가 없어요. 학습에서 조건을 바꿀 수 있어요.':' · 이 단계에서 검증을 마친 문제가 아직 없어요.'):
    rec.rows.length<10?gradeSource+' · 검증된 '+rec.rows.length+'문제만 연습해요.':
-   rec.previous?gradeSource+' · 새 표현 '+rec.fresh+'개, 복습 '+(rec.reviews-rec.previous)+'개, 이전 오답 '+rec.previous+'개':
+   rec.previous?gradeSource+' · 새 표현 '+rec.fresh+'개, 복습 '+(rec.reviews-rec.previous)+'개, 이전 등급 '+rec.previous+'개':
    rec.scheduled?gradeSource+' · 복습할 표현 '+rec.scheduled+'개를 담았어요.':
    rec.reviews?gradeSource+' · 새 표현 '+rec.fresh+'개와 복습 '+rec.reviews+'개예요.':
    gradeSource+' · 검증된 문제로 연습해요.'

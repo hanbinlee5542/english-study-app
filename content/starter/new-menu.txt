@@ -1,0 +1,27 @@
+@0 2 음식 명사
+cola|콜라|Can I have a cola?|콜라 한 잔 주시겠어요?|톡 쏘는 맛이 나는 갈색 탄산음료예요.
+@2 3 음식 명사
+popsicle|막대 아이스크림/아이스바/막대 얼음과자|The red popsicle is cold.|빨간 막대 아이스크림이 차가워요.|막대를 잡고 먹는 얼음과자예요.
+@1 2 음식 명사
+mayo|마요네즈|No mayo, please.|마요네즈는 빼 주세요.|샌드위치를 주문할 때 마요네즈를 짧게 부르는 말이에요.
+@1 3 음식 명사
+cornflakes|콘플레이크/옥수수 시리얼|I eat cornflakes with milk.|나는 콘플레이크에 우유를 부어 먹어요.|옥수수를 얇게 눌러 바삭하게 만든 아침 식사용 시리얼이에요.|ˈkɔɹnˌfleɪks
+teabag|티백/차를 우려내는 작은 봉지|Put a teabag in the cup.|컵에 티백 하나를 넣어요.|찻잎이 물에 흩어지지 않도록 작은 봉지에 담은 거예요.|ˈtiˌbæɡ
+@2 3 음식 명사
+sundae|아이스크림 선데/시럽을 얹은 아이스크림|We shared a chocolate sundae.|우리는 초콜릿 선데를 나눠 먹었어요.|아이스크림 위에 달콤한 소스나 과일을 올린 후식이에요.
+@2 3 음식 명사
+soybean|대두/메주콩/콩|Tofu is made from soybeans.|두부는 콩으로 만들어요.|두유나 두부를 만들 때 쓰는 콩이에요.
+gingerbread|생강 과자/생강빵/진저브레드|We made a gingerbread house.|우리는 생강 과자로 집을 만들었어요.|생강을 넣고 구워 향긋한 과자나 빵이에요.
+@3 3 음식 명사
+flake|얇은 부스러기/얇은 조각|A flake of chocolate fell off the cake.|케이크에서 얇은 초콜릿 조각 하나가 떨어졌어요.|얇게 벗겨져 나온 작은 조각을 말해요.
+@1 3 음식 형용사
+fried|기름에 튀긴/튀긴/기름에 부친|I like fried chicken.|나는 프라이드치킨을 좋아해요.|뜨거운 기름으로 익힌 음식 앞에 써요.|ˈfɹaɪd
+grilled|불판에 구운/석쇠에 구운/그릴에 구운|I'll have the grilled fish.|저는 생선구이로 할게요.|석쇠나 불판 위에서 구운 요리를 말해요.|ˈɡɹɪld
+baked|오븐에 구운/오븐에 익힌|Do you want a baked potato?|오븐에 구운 감자 먹을래요?|오븐 안의 뜨거운 공기로 익힌 요리예요.|ˈbeɪkt
+@2 3 음식 형용사
+dried|말린/건조시킨|I put dried fruit in my cereal.|나는 시리얼에 말린 과일을 넣어요.|오래 보관하려고 물기를 없앤 식품을 말해요.|ˈdɹaɪd
+pickled|식초나 소금에 절인/절인|Try the pickled onions.|절인 양파를 먹어 봐요.|채소 등을 식초나 소금물에 담가서 만든 음식이에요.
+sugary|설탕이 많이 든/당분이 많은/지나치게 단|I try to avoid sugary drinks.|나는 설탕이 많이 든 음료를 피하려고 해요.|단맛이 날 만큼 설탕이 많이 들어 있는 음식에 써요.
+sugarless|설탕을 넣지 않은/무설탕의|Do you have sugarless gum?|무설탕 껌이 있나요?|설탕을 넣지 않았다는 말이에요. 다른 재료로 단맛을 낼 수도 있어요.|ˈʃʊɡɚləs
+ready-made|미리 만들어 놓은/기성품인|I bought a ready-made meal.|나는 바로 먹을 수 있게 만들어 놓은 음식을 샀어요.|직접 만들 필요 없이 완성된 상태로 파는 것을 말해요.|ˌɹɛdiˈmeɪd
+whole-grain|통곡물로 만든/통곡물의|We buy whole-grain bread.|우리는 통곡물로 만든 빵을 사요.|곡식의 겉겨만 벗기고 씨눈과 속껍질까지 써서 만들었어요.|ˌhoʊlˈɡɹeɪn

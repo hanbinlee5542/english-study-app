@@ -1,0 +1,54 @@
+@1 2 일상 명사
+buddy|단짝 친구/단짝|He's my buddy.|그 애는 내 단짝 친구예요.|가깝게 지내는 친구를 편하게 부르는 말이에요.
+@2 3 일상 명사
+playmate|놀이 친구|My playmate is here.|같이 노는 친구가 여기 왔어요.|함께 어울려 노는 친구예요.
+@1 3 일상 명사
+grown-up|다 자란 사람/어른|Ask a grown-up.|어른에게 물어봐요.|아이들이 다 자란 사람을 가리킬 때 써요.|ˈɡɹoʊnˌʌp
+babysitter|아이 돌보는 사람/아이를 돌보는 사람|Our babysitter is kind.|우리를 돌봐 주는 분은 친절해요.|부모님이 자리를 비울 때 아이를 봐 주는 사람이에요.
+playroom|놀이방|The playroom is big.|놀이방이 커요.|장난감을 두고 놀 수 있는 방이에요.
+dollhouse|인형의 집/인형 집|Look at my dollhouse.|내 인형의 집을 봐요.|인형을 넣고 노는 작은 모형 집이에요.
+playtime|노는 시간|It's playtime now.|지금은 노는 시간이에요.|공부나 일을 쉬고 노는 때예요.|ˈpleɪˌtaɪm
+@0 2 학교 명사
+sticker|스티커|I want a star sticker.|별 스티커를 갖고 싶어요.|떼어서 공책 같은 곳에 붙이는 그림이나 글자예요.
+@1 3 학교 명사
+storybook|이야기책/동화책|Read me a storybook.|이야기책을 읽어 줘요.|이야기가 담긴 책이에요.
+@2 3 학교 명사
+schoolmate|같은 학교 친구|She's my schoolmate.|그 애는 나와 같은 학교에 다녀요.|같은 반이 아니어도 학교가 같으면 이렇게 불러요.
+@2 3 취미 명사
+tricycle|세발자전거|I ride a red tricycle.|나는 빨간 세발자전거를 타요.|바퀴가 세 개 달린 자전거예요.|ˈtɹaɪsəkəl
+@1 3 취미 명사
+seesaw|시소|Let's ride the seesaw.|시소를 타요.|양쪽에 앉아서 번갈아 오르내리는 놀이 기구예요.
+@0 3 취미 명사
+yo-yo|요요|My yo-yo is blue.|내 요요는 파란색이에요.|줄을 감아 위아래로 움직이는 장난감이에요.|ˈjoʊˌjoʊ
+@2 3 자연 명사
+peacock|수컷 공작/공작새|The peacock has a long tail.|수컷 공작은 꼬리가 길어요.|부채처럼 큰 꼬리깃을 펼치는 새예요.
+flamingo|홍학/플라밍고|That flamingo is pink.|저 홍학은 분홍색이에요.|목과 다리가 아주 긴 물새예요.
+sparrow|참새|A sparrow is in the tree.|나무에 참새 한 마리가 있어요.|집 근처에서 흔히 보는 작은 갈색 새예요.
+bluebird|파랑새|I see a bluebird.|파랑새 한 마리가 보여요.|등에 파란 깃털이 있는 북아메리카의 새예요.
+@1 2 자연 명사
+kitty|야옹이|Come here, kitty!|이리 와, 야옹아!|고양이를 귀엽게 부를 때 쓰는 말이에요.
+@1 3 자연 명사
+piggy|꿀꿀이|Look at that little piggy!|저 꼬마 돼지 좀 봐!|돼지를 귀엽게 가리킬 때 써요.
+@1 3 건강 명사
+belly|배/복부|My belly is full.|배가 불러요.|가슴 아래에 있는 몸의 앞부분이에요.
+pinky|새끼손가락|Show me your pinky.|새끼손가락을 보여 줘요.|손에서 가장 작은 손가락이에요.
+@1 2 음식 명사
+cracker|얇고 바삭한 과자/크래커|Have a cracker.|크래커 하나 먹어요.|얇게 구운 바삭한 과자예요.
+@1 3 음식 명사
+lollipop|막대사탕|I like this lollipop.|이 막대사탕이 좋아요.|막대를 잡고 먹는 사탕이에요.
+@0 3 음식 형용사
+yummy|정말 맛있는/아주 맛있는|This soup is yummy!|이 수프 정말 맛있어요!|맛있다는 말을 귀엽고 신나게 표현해요.
+@2 3 감정 동사
+giggle|킥킥 웃다|We giggle together.|우리는 같이 킥킥 웃어요.|작은 소리로 가볍게 웃는 모습이에요.
+@1 3 감정 동사
+wink|윙크하다/한쪽 눈을 깜박이다|I wink at Dad.|나는 아빠에게 윙크해요.|한쪽 눈만 살짝 감았다 뜨는 동작이에요.
+@2 3 일상 동사
+peek|살짝 엿보다/살짝 보다|Don't peek!|몰래 보지 마!|안 보이는 곳에서 잠깐 들여다보는 행동이에요.
+tickle|간지럼을 태우다/간지럽히다|Don't tickle me!|간지럼 태우지 마!|몸을 살살 건드려 웃음이 나게 해요.
+wiggle|꼼지락거리다|Wiggle your toes.|발가락을 꼼지락거려 봐요.|작은 부분을 이리저리 짧게 움직여요.
+@0 3 일상 감탄사
+ouch|아야|Ouch! My foot!|아야! 내 발!|갑자기 아플 때 내는 소리예요.
+@0 4 일상 감탄사
+hooray|만세|Hooray! We won!|만세! 우리가 이겼어요!|좋은 일이 생겨서 기쁠 때 외쳐요.|həˈɹeɪ
+@0 3 일상 감탄사
+hey|저기/이봐|Hey, look at me!|저기, 나 좀 봐!|가까운 사람의 주의를 끌 때 써요.

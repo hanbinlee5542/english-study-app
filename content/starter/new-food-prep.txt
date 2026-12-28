@@ -1,0 +1,21 @@
+@1 3 음식 형용사
+cooked|익힌/조리된/익은|I like cooked carrots.|저는 익힌 당근을 좋아해요.|여기서는 생으로 먹는 게 아니라 불이나 열로 익혔다는 말이에요.|ˈkʊkt
+@2 3 음식 형용사
+steamed|찐/쪄 낸/증기로 익힌|We had steamed fish for lunch.|우리는 점심으로 생선찜을 먹었어요.|물이 끓을 때 나는 뜨거운 김으로 익힌 음식을 말해요.|ˈstimd
+boiled|삶은/끓인|Can I have a boiled egg?|삶은 달걀 하나 주실 수 있나요?|달걀이나 감자를 뜨거운 물에 넣어 익혔을 때 써요.|ˈbɔɪld
+roasted|구운/불에 구운/볶은|The roasted vegetables smell good.|구운 채소에서 좋은 냄새가 나요.|채소나 고기를 오븐이나 불에 구웠을 때 써요.
+salted|소금을 넣은/소금으로 간한/소금에 절인|Do you use salted butter?|소금을 넣은 버터를 쓰세요?|버터나 견과류 등에 소금을 더했을 때 써요.
+unsalted|소금을 넣지 않은/무염의|I need unsalted butter for this cake.|이 케이크에는 무염 버터가 필요해요.|앞에 un이 붙으면 소금으로 간을 하지 않았다는 뜻이 돼요.|ʌnˈsɔltɪd
+oily|기름진/기름기가 많은/기름기 있는|These fries are too oily.|이 감자튀김은 너무 기름져요.|음식에 기름기가 많이 남아 있을 때 써요.
+seedless|씨가 없는/씨 없는|Are these grapes seedless?|이 포도는 씨가 없나요?|과일 이름 앞에 붙여도 돼요. seedless grapes는 씨 없는 포도예요.|ˈsiːdləs
+smoky|연기 향이 나는/훈연 향이 나는/훈제 향이 나는|I love the smoky flavor of this cheese.|이 치즈의 훈제 향이 정말 좋아요.|나무 연기에 그을린 것처럼 느껴지는 맛이나 향을 말해요.
+@1 3 음식 명사
+mealtime|식사 시간/밥때|We put our phones away at mealtime.|우리는 식사 시간에 휴대폰을 치워 둬요.|아침이나 점심처럼 평소에 밥 먹는 시간을 가리켜요.
+@2 3 음식 명사
+crepe|크레페/얇은 팬케이크|I had a crepe with fresh fruit.|생과일을 곁들인 크레페를 먹었어요.|종잇장처럼 얇게 구운 반죽에 과일 등을 넣고 접어 먹어요.
+jerky|육포/말린 고기|Do you like beef jerky?|소고기 육포 좋아해요?|고기를 가늘거나 얇게 잘라 말린 간식이에요.
+applesauce|사과 소스/애플소스|I made applesauce with these apples.|이 사과들로 사과 소스를 만들었어요.|사과를 익혀서 으깬 부드러운 음식이에요.
+creamer|커피용 크림/커피 크림/커피에 넣는 크림|Would you like some creamer?|커피에 크림을 넣으시겠어요?|커피 맛을 부드럽게 해 주는 가루나 액체를 말해요.
+cooler|아이스박스/보냉 상자/보냉함|Put the cold drinks in the cooler.|시원한 음료를 아이스박스에 넣어 두세요.|소풍을 갈 때 음식을 차갑게 보관할 수 있는 상자예요.
+@2 3 일상 명사
+weeknight|평일 저녁/평일 밤|Let's meet on a weeknight.|평일 저녁에 만나자.|평일의 저녁이나 밤을 가리켜요. 앞에는 on을 써요.|ˈwiːkˌnaɪt

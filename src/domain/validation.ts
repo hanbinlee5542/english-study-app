@@ -18,6 +18,7 @@ export function contentStamp(i:Item){
   i.id,i.level,i.grade,i.topic,i.topics,i.en,i.ko,i.pos,i.context,i.ipa,i.meanings,i.alt,
   i.example,i.exampleKo,i.tip,i.grammar,i.related,i.variants,i.synonym,i.opposite,
   i.literal,i.chunks,i.picture,i.keywords,i.pattern,i.slot,editionOf(i),
+  ...(i.band!=null||i.priorGrade!==undefined?[i.band,i.priorGrade]:[]),
  ])
  let stamp=2166136261
  for(let n=0;n<text.length;n++)stamp=Math.imul(stamp^text.charCodeAt(n),16777619)

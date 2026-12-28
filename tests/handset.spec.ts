@@ -156,6 +156,14 @@ test('M02, M05 — mobile flow keeps a draft and replays once after interrupted 
  await page.keyboard.down('Enter')
  await page.keyboard.up('Enter')
  await expect(page.locator('.study-nav strong')).toContainText('2 / 2')
+ // React can paint question two before WebKit commits the async IDB write.
+ // Require both the grade and the new cursor, then verify them after reload.
+ await expect.poll(async()=>{
+  const p=await guest(page)
+  return [Object.keys(p.attempts).length,p.sessions[session].cursor]
+ }).toEqual([1,1])
+ await page.reload()
+ await expect(page.locator('.study-nav strong')).toContainText('2 / 2')
  expect(Object.keys((await guest(page)).attempts)).toHaveLength(1)
 })
 test('M02, A08 — mobile flow reads a long prompt and returns to the caret at 200% with a keyboard',async({page})=>{

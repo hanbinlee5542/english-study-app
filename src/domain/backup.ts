@@ -1,3 +1,4 @@
+import {fromStorage} from './courseRecords'
 import {issuedEdition,validEdition} from './editions'
 import {profileSchema,type Profile,type Question,type Meta,type Item} from './model'
 import {fitsBlank} from './blank'
@@ -38,7 +39,7 @@ function validateQuestion(q:Question,entry?:Item){
 // Public content may be updated or unavailable offline. Preserve its identifiers and
 // validate cross-references inside the user's own records independently of downloads.
 export function verify(data:unknown,catalog?:ReadonlyMap<string,Item>):Profile{
- const p=profileSchema.parse(data)
+ const p=fromStorage(profileSchema.parse(data))
  const questions=new Map<string,{owner:string,question:Question}>()
  const entry=(id:string)=>{
    if(id.startsWith('user-')){

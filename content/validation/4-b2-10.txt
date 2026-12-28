@@ -1,6 +1,6 @@
 # ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
 @4
-base-nod|고개를 끄덕이다|0|17mr5ad
+base-nod|고개를 끄덕이다|0|1fkhuoi
 base-exhausted|기진맥진한|0|13t7s52
 base-overwhelmed|압도된|0|3wyybv
 base-optimistic|낙관적인|0|lucdec

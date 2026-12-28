@@ -2,16 +2,11 @@
 @3
 base-deadline|마감일|0|syyxlr
 base-party|정당|0|1eds1pe
-base-march|행진|0|9ozfry
 base-date|대추야자|0|1yy6rt1
-base-talk|강연|0|720242
 base-square|제곱|0|4aiwbq
 base-mean|평균|0|1e4isau
-base-notice|통지|0|8rc1cl
 base-order|명령|0|15s0v3t
 base-return|귀환|0|1itqn3
-base-cut|베인 상처|0|1i0ndrw
-base-toast|건배|0|1s18u8g
 base-portion|한 사람 몫|0|i1frmy
 base-beverage|음료|0|1wca2k9
 base-broth|육수|0|7hcw9k
@@ -19,37 +14,24 @@ base-dairy|유제품|0|42nn7l
 base-herb|허브|0|6cg0qv
 base-dough|반죽|0|1lrubiz
 base-crust|빵 껍질|0|ki8gbs
-base-filling|속재료|0|o3by14
-base-dressing|드레싱|0|qiq5ie
+base-filling|속재료|0|122clxs
 base-groceries|식료품|0|1vy8tv9
 base-produce|농산물|0|12xo9ns
-base-vegetarian|채식주의자|0|1dmthdn
+base-vegetarian|채식주의자|0|f11v00
 base-spatula|뒤집개|0|1t9ysbh
 base-avocado|아보카도|0|10ejseh
 base-raspberry|라즈베리|0|1d5gu8t
-base-exchange|환전|0|hzngke
 base-refund|환불|0|6q7iep
-base-payment|지불|0|1m6xezk
 base-budget|예산|0|1r0nhx6
-base-charge|요금|0|1sxd6zw
+base-charge|요금|0|19zjz91
 base-value|값|0|oij6yo
-base-display|진열|0|zqlk7a
-base-material|재료|0|wtclsm
-base-wool|양모|0|1h71h96
 base-wool|양털|0|1fi0r1w
-base-tag|꼬리표|0|apr6vk
-base-aisle|통로|0|p7yea0
-base-option|옵션|0|1etsss
-base-review|후기|0|11acrc1
 base-goods|상품|0|mupv5c
-base-pool|포켓볼|0|vgq702
 base-gas|기체|0|lks6hk
-base-lane|레인|0|13boohx
 base-view|견해|0|1crvkq4
 base-destination|목적지|0|m44wgr
 base-accommodation|숙소|0|h1e3wo
 base-terminal|터미널|0|53jg7s
-base-airline|항공사|0|145hino
 base-crew|승무원|0|vfl0f3
 base-cabin|객실|0|2cunt9
 base-landing|착륙|0|q0iuj9
@@ -57,55 +39,38 @@ base-transfer|이동 서비스|0|s7lw0q
 base-connection|연결|0|de599h
 base-seatbelt|안전벨트|0|xmdmku
 base-boarding|탑승|0|11h79cu
-base-tram|전차|0|uxpzo8
 base-intersection|교차로|0|1d2uqvy
 base-district|구역|0|jdyeos
 base-border|국경|0|3rkob3
 base-landmark|명소|0|ao8w3g
-base-scenery|경치|0|1cqvd02
 base-souvenir|기념품|0|xt7ymq
-base-adventure|모험|0|1dj5fl1
-base-license|면허|0|1fw8yft
 base-host|주인|0|7hirj
-base-host|진행자|0|w1xm8t
 base-headquarters|본부|0|icueic
-base-statue|조각상|0|16g6c5f
 base-approach|접근법|0|1c4r1p5
 base-score|악보|0|1l8tizp
 base-point|시점|0|q9wxch
-base-coach|장거리 버스|0|gqlqp0
 base-field|분야|0|198y1g7
 base-title|우승|0|ll2zv1
 base-character|성격|0|l7x3w4
 base-performance|성과|0|1v8t7fl
 base-act|행동|0|bk7r9t
-base-surfing|서핑|0|bkoslj
 base-setting|배경|0|1tkq7uq
 base-setting|설정|0|1utuj6n
 base-sketch|스케치|0|1c3wajh
 base-event|사건|0|av0qfd
 base-event|경기 종목|0|fv96b5
 base-class|등급|0|145tkbi
-base-article|관사|0|1p58weg
-base-symbol|상징|0|1uup1oh
 base-partner|동업자|0|i8l13n
 base-graduate|졸업생|0|1io3azc
-base-final|기말고사|0|17tj2vn
 base-general|장군|0|umt0zj
-base-lecture|강의|0|14wu70f
-base-major|전공|0|a2y6b8
 base-degree|학위|0|1cxd7y9
 base-application|신청서|0|10k4e4u
-base-result|결과|0|1v4gj2c
 base-progress|진전|0|n353dh
 base-failure|실패|0|1uvlbog
 base-focus|초점|0|gpprx6
 base-debate|토론|0|1royg8j
-base-introduction|소개|0|1h2lb7y
 base-introduction|서론|0|1bkhupb
-base-expression|표현|0|d3rnn8
 base-period|생리|0|1gh2oik
-base-scale|저울|0|1xhz0p0
 base-position|입장|0|1oa6rye
 base-supervisor|관리자|0|2qbo2i
 base-duty|근무|0|1yzcp51
@@ -118,7 +83,6 @@ base-update|최신 정보|0|1c4u7bx
 base-development|개발|0|1w7bfpz
 base-loan|대출|0|a8xrxe
 base-interest|이자|0|cpg7ga
-base-rate|요금|0|1wdpsei
 base-commercial|광고|0|umfdg1
 base-current|물살|0|18fxj3j
 base-senior|4학년생|0|ja9txq
@@ -128,24 +92,19 @@ base-deposit|예약금|0|a8fya0
 base-comment|의견|0|1c6ovtk
 base-press|언론|0|3hn6iq
 base-browser|브라우저|0|xyj2s8
-base-error|오류|0|7j6i2i
 base-error|실수|0|1rshd07
 base-version|버전|0|acklm8
 base-privacy|사생활|0|atkzpm
 base-output|생산량|0|11fkk6j
 base-icon|아이콘|0|ciwthk
 base-backup|지원|0|f8jeoi
-base-tap|수도꼭지|0|wribjn
 base-architecture|설계 구조|0|1ssio0u
 base-architecture|건축|0|1vyhezq
-base-hair|털|0|2omp4o
 base-chest|궤짝|0|imo05q
 base-wound|상처|0|1yqgcej
 base-recovery|회복|0|xujd56
 base-checkup|건강 검진|0|c4gixp
 base-relief|완화|0|1cq48tu
-base-chance|우연|0|85u667
-base-mood|기분|0|1o9ykde
 base-confidence|자신감|0|192zpp7
 base-patience|인내심|0|174kr3w
 base-apology|사과|0|13bavz9
@@ -160,7 +119,6 @@ base-nature|본성|0|135gsge
 base-root|거듭제곱근|0|1dyz7qv
 base-wing|건물의 한쪽 부분|0|orskag
 base-fur|모피|0|pu95vd
-base-set|세트|0|17yz40q
 base-horizon|수평선|0|1gqohzt
 base-mist|엷은 안개|0|t692wd
 base-carbon|탄소|0|1vzj7wg
@@ -178,7 +136,6 @@ base-protest|시위|0|1xfwszr
 base-military|군대|0|go3jxl
 base-force|힘|0|1cp2ncr
 base-captain|대위|0|1cjqtyk
-base-captain|선장|0|5qxa6w
 base-risk|위험|0|zqxbv7
 base-witness|목격자|0|195joui
 base-trial|재판|0|1r2xzpf
@@ -188,11 +145,9 @@ base-priest|사제|0|1o0dwr9
 base-ruin|폐허|0|rnssp2
 base-wardrobe|옷가지|0|1b4thgu
 base-occasion|경우|0|tkrpr9
-base-excuse|변명|0|ejchwy
-base-chat|잡담|0|64nn3p
+base-excuse|변명|0|1iu66g5
 base-matter|문제|0|x56x4f
 base-surroundings|주위 환경|0|71zlrd
-base-bride|신부|0|6vo6s0
 base-groom|신랑|0|1gye8s5
 base-honeymoon|신혼여행|0|v9r6gw
 base-expert|전문가|0|gu96md
@@ -228,7 +183,6 @@ base-orientation|오리엔테이션|0|kbgz8y
 base-queue|줄|0|1a2hj9g
 base-startup|시작|0|1s7pjt8
 base-startup|신생 기업|0|1rtn1uu
-base-row|행|0|p0gmbg
 base-duplicate|사본|0|xm86yx
 base-extract|추출물|0|1vdyzgh
 base-bulletin|속보|0|13q6a4h
@@ -241,7 +195,6 @@ base-repairman|수리 기사|0|x89x85
 base-payslip|급여 명세서|0|akfid9
 base-earnings|수입|0|13du1kh
 base-lecturer|강사|0|1n3t17g
-base-recording|녹화|0|3uynr9
 base-snowstorm|눈보라|0|1basws5
 base-dew|이슬|0|b2pof0
 base-forecaster|예보관|0|2uq1m3
@@ -270,7 +223,6 @@ base-starter|선발 선수|0|1nz16b9
 base-entree|주 요리|0|e0rn1p
 base-condominium|콘도미니엄|0|18e53yf
 base-unit|한 세대|0|1teb78a
-base-unit|단위|0|1g46e94
 base-listing|매물 정보|0|l5sagj
 base-deck|갑판|0|mpmsgc
 base-deck|카드 한 벌|0|d5ax60
@@ -281,7 +233,6 @@ base-roach|바퀴벌레|0|1ydr0s7
 base-plumbing|배관|0|1u4immh
 base-handyman|집수리 기사|0|zthalu
 base-wrench|렌치|0|b4qcbd
-base-drill|드릴|0|1l6vji6
 base-breaker|차단기|0|jt3od4
 base-diameter|지름|0|59rdd7
 base-arc|호|0|1yxp0xw
@@ -348,7 +299,6 @@ base-glassware|유리 그릇|0|zxl6qa
 base-taxiway|유도로|0|1pn32xr
 base-concierge|호텔 안내 담당자|0|1aw8kgn
 base-valet|주차 대행 직원|0|pqgnhi
-base-motorway|고속도로|0|1ss4wad
 base-viewpoint|관점|0|f0ejjl
 base-attraction|매력|0|uuqguc
 base-mileage|주행 거리|0|qn651o

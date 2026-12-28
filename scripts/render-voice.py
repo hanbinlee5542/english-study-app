@@ -88,9 +88,14 @@ def single_take(samples: np.ndarray, second: bool) -> np.ndarray:
 
 def speak(lang: str, text: str):
     global engine, voice, speaker, reader
-    if lang in ("us2", "us3"):
+    if lang in ("us2", "us3", "us4"):
         if reader is None:
             reader = Words(sentence=True)
+        if lang == "us4":
+            # Retain the contextual US pronunciation, weak forms, stress and
+            # punctuation. Use the selected K3 speaker with the full sentence
+            # model. Do not split a phrase into isolated dictionary readings.
+            return reader.synthesize(phones(text, True), alternate=True, tempo=.96), 24000
         return reader.say(text, alternate=lang == "us3"), 24000
     if lang in WORD_VOICES:
         if speaker is None:
@@ -125,16 +130,22 @@ def speak(lang: str, text: str):
     return samples.flatten(), engine.sample_rate
 
 
-def encode(samples: np.ndarray, rate: int) -> bytes:
+def encode(samples: np.ndarray, rate: int, *, clear=False, ceiling=.77) -> bytes:
     if not np.all(np.isfinite(samples)):
         raise ValueError("invalid samples")
     peak = np.max(np.abs(samples))
     if peak < 0.012:
         raise ValueError("inaudible")
-    audible = np.flatnonzero(np.abs(samples) > peak * 0.018)
-    samples = samples[max(0, audible[0] - int(rate * 0.070)):audible[-1] + int(rate * 0.155)]
+    audible = np.flatnonzero(np.abs(samples) > peak * (.007 if clear else .018))
+    if clear:
+        # Retain weak /t/, /k/, /s/ releases and breathy onsets. Reserve
+        # guard samples even when a model has emitted no natural silence.
+        samples = samples[max(0, audible[0]-int(rate*.096)):audible[-1]+int(rate*.185)+1]
+        samples = np.pad(samples, (int(rate*.045), int(rate*.065)))
+    else:
+        samples = samples[max(0, audible[0] - int(rate * 0.070)):audible[-1] + int(rate * 0.155)]
     # Scale the clip, never the user's device volume.
-    pcm = (samples * (0.77 / peak) * 32767).astype("<i2")
+    pcm = (samples * (ceiling / peak) * 32767).astype("<i2")
     codec = lameenc.Encoder()
     codec.set_in_sample_rate(rate)
     codec.set_out_sample_rate(24000)
@@ -142,6 +153,18 @@ def encode(samples: np.ndarray, rate: int) -> bytes:
     codec.set_bit_rate(40)
     codec.set_quality(2)
     return bytes(codec.encode(pcm.tobytes()) + codec.flush())
+
+
+def sound_bytes(lang: str, text: str):
+    samples, rate = speak(lang, text)
+    clear = lang == "us4"
+    data = encode(samples, rate, clear=clear)
+    if clear:
+        decoded, _ = sf.read(io.BytesIO(data), dtype="float32")
+        peak = float(np.max(np.abs(decoded)))
+        if peak > .929:
+            data = encode(samples, rate, clear=True, ceiling=.77*.88/peak)
+    return data
 
 
 def check(mp3: bytes, *, word=False):
@@ -167,18 +190,18 @@ def render(row):
         if file.exists():
             if verify:
                 data = file.read_bytes()
-                return len(data), check(data, word=key.startswith(("ipa3:", "ipa3-"))), None, hashlib.sha256(data).digest()
+                return len(data), check(data, word=key.startswith(("ipa3:", "ipa3-", "us4:"))), None, hashlib.sha256(data).digest()
             return file.stat().st_size, 0, None, None
         if verify:
             raise ValueError("missing")
         lang, text = key.split(":", 1)
-        supported = lang in KOREAN_SPEEDS or lang in CUE_VOICES or lang in WORD_VOICES or lang in ("us2", "us3")
+        supported = lang in KOREAN_SPEEDS or lang in CUE_VOICES or lang in WORD_VOICES or lang in ("us2", "us3", "us4")
         if not supported or not text.strip():
             raise ValueError("invalid text")
         if lang in KOREAN_SPEEDS:
             text = re.sub(r"[~～…]", "", text).strip()
-        mp3 = encode(*speak(lang, text))
-        duration = check(mp3, word=key.startswith(("ipa3:", "ipa3-")))
+        mp3 = sound_bytes(lang, text)
+        duration = check(mp3, word=key.startswith(("ipa3:", "ipa3-", "us4:")))
         file.parent.mkdir(parents=True, exist_ok=True)
         temp = file.with_suffix("." + str(os.getpid()) + ".tmp")
         temp.write_bytes(mp3)
@@ -198,7 +221,7 @@ def render_rows(rows, jobs, cuda=False, batch_size=1024):
         with ProcessPoolExecutor(max_workers=jobs) as pool:
             yield from pool.map(render, rows, chunksize=6)
         return
-    if any(verify or not key.startswith(("us2:", "us3:")) for _, key, verify in rows):
+    if any(verify or not key.startswith(("us2:", "us3:", "us4:")) for _, key, verify in rows):
         raise ValueError("GPU batches are only for English synthesis")
     # Long phrases have different activation sizes. Release the shared GPU
     # arena between batches so it cannot fragment over a whole catalog.
@@ -260,7 +283,7 @@ def main():
     def includes(source: str):
         word = source.partition(":")[0] in WORD_RENDERERS
         if args.part == "english":
-            return source.startswith(("us2:", "us3:"))
+            return source.startswith(("us2:", "us3:", "us4:"))
         if args.part == "korean":
             return source.partition(":")[0] in KOREAN_SPEEDS
         if args.part == "long-ko":

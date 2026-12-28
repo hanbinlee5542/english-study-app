@@ -29,7 +29,7 @@ export function Learn(){
  const optional=useMemo(()=>betaBuild?undefined:optionalMaterial(bank,c.level,grade),[bank,c.level,grade])
  const extras=optional?.pending?(optional.personal?'검토 중인 자료와 직접 추가한 표현':'검토 중인 자료'):optional?.personal?'직접 추가한 표현':''
  const expanded=!!extras&&c.access==='preview'
- const effective=useMemo(()=>studyConfig({...c,grade,autoGrade:!all},estimate,expanded,all),[c,grade,estimate,expanded,all])
+ const effective=useMemo(()=>studyConfig({...c,grade,origin:course.start,autoGrade:!all},estimate,expanded,all),[c,grade,course.start,estimate,expanded,all])
  const levelsTitle=useRef<HTMLHeadingElement>(null)
  const settingsTitle=useRef<HTMLHeadingElement>(null)
  const summary=useRef<HTMLDivElement>(null)
@@ -218,14 +218,14 @@ export function Learn(){
     <button className="spread expand" aria-expanded={open} onClick={()=>setOpen(!open)}><SlidersHorizontal size={18}/>세부 설정<ChevronDown size={18}/></button>
     {open&&<div className="stack">
      <label>복습 비율<select value={c.review} onChange={e=>change({review:+e.target.value})}><option value={-1}>자동 조절</option>{Array.from({length:11},(_,i)=><option value={i*10} key={i}>{i*10}%</option>)}</select></label>
-     {c.review===-1&&effective.grade!==null&&!expanded&&<small>새 문제 60% · 현재 복습 20% · 이전 오답 20%를 기준으로 해요. 복습이 부족하면 새 문제로 채워요.</small>}
+     {c.review===-1&&effective.grade!==null&&!expanded&&<small>{preview.rows.some(r=>r.bridge)?'A1 첫 100문제는 입문 복습을 섞고 쉬운 단어부터 시작해요.':'새 문제 60% · 현재 복습 20% · 이전 등급 20%를 기준으로 해요. 이전 오답과 남은 문제를 섞고, 부족하면 새 문제로 채워요.'}</small>}
      <Toggle label="엄격하게 채점" note="대소문자와 구두점까지 확인해요." checked={p.prefs.strict} onChange={strict=>changePrefs({strict})}/>
     </div>}
     <div ref={summary} tabIndex={-1} className="preview stack tight" aria-live="polite">
       <strong>Lv. {c.level} · {levels[c.level-1]}{' · '+(effective.grade===null?'전체 수준':grades[effective.grade])}{group&&' · '+group.label}</strong>
       {notice&&<small className="scope-notice">{notice}</small>}
       {invalidSize?<p>1~200 사이의 정수를 입력하세요.</p>:!count?extra?null:<p>일치하는 문제가 없어요.{incompatible.length===c.types.length?' 문제 유형이나 단계를 조정해 보세요.':suggestions.length===0&&' 주제나 어휘 수준을 조정해 보세요.'}</p>:<>
-       <p>새 표현 {preview.fresh}개 · 복습 {preview.reviews-(preview.previous??0)}개{!!preview.previous&&' · 이전 오답 '+preview.previous+'개'}</p>
+       <p>새 표현 {preview.fresh}개 · 복습 {preview.reviews-(preview.previous??0)}개{!!preview.previous&&' · 이전 등급 '+preview.previous+'개'}</p>
        {count<c.size&&<small>조건에 맞는 {count}문제만 출제해요.</small>}
        {preview.replaced!==0&&<small>{preview.replaced<0?'복습':'신규'} {Math.abs(preview.replaced)}개를 {preview.replaced<0?'새 표현':'복습'}으로 대체했어요.</small>}
        {!c.size&&<small>조건에 맞는 {pool.length}개 표현을 반복 연습해요.</small>}

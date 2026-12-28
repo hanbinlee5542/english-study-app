@@ -1,0 +1,113 @@
+base-blue|울적한|4FIyfpBq9wN6C0pK
+base-light|짐을 가볍게|6qYg0Imw43-kS3IO
+base-light|잠이 얕은|yzREdp3Tw46vVkqN
+base-paper|학교에 내는 글|z5Q56L1q5fx7Mllt
+base-look|얼굴 표정|bpUKsYn0obPwzTQ9
+base-tell|구별하다|xudEUYR5PS5M6ZAi
+base-open|공석인|y8nD5P96Gu02g9oC
+base-wait|식당에서 손님을 응대하다|kSeSjkh-hhQOwxYa
+base-run|야구에서 낸 한 점|aMGNb5VF3tDhbvWW
+base-stand|참다|FtzGRGtprqItiz2M
+base-read|~라고 표시되다|EdOMnbiCElJCSWPa
+base-carry|물건을 취급하다|PPDkHu5mOzjTRmD7
+base-follow|꾸준히 관심을 갖다|N6dnykmusjcUuTSZ
+base-strong|실력이 뛰어난|k4y3thoOPdrK45vO
+base-low|기분이 처진|4ydHoC1ItBuwkko_
+base-feel|손으로 더듬다|pPYnxX8RH1CH8UR5
+base-fix|간단히 차리다|xZ-uBU3drWpdK2I5
+base-clear|검사를 통과하다|RK9XSxmXA9zcXhCJ
+base-fair|피부색이 밝은|li7iedxJhTgOPa7N
+base-far|훨씬 더|DdrAWKi__jvAauD5
+base-heavy|속에 부담이 되는|YSvopIaQgQv27Non
+base-cut|가격 인하|00cKI8oEqYJNI2cY
+base-serve|노선이 다니다|k4oH5Fc2w3P5-mxg
+base-spread|빵에 발라 먹는 식품|CdRS43Ll0dp6VPJF
+base-cash|수표를 돈으로 바꾸다|QKHrU_-Z6cP9YHWL
+base-tight|빠듯한|7zDEodZOcSfjbWJM
+base-charge|외상으로 달아 놓다|lI6zZnCsEq2et8ia
+base-flight|계단 한 층|zUylcRyWxDgvZPQP
+base-sign|계약을 맺다|nYvFhtS9w1Zv7ruN
+base-drive|집 앞 진입로|SjOFbSQECAMYc4qP
+base-climb|오르막길|gb0dgiWknMFyYVsY
+base-rest|기대어 놓다|rRCCM96tc9LXydTq
+base-draw|커튼을 치다|eKm1Cxlp7AofbBY4
+base-print|정자로 쓰다|Y0l5XW595FfzfWZr
+base-school|전교생|93bil3ve7F1h6l9W
+base-study|유심히 살피다|Ibr1ngID-fS6Plr4
+base-count|점수에 들어가다|8v6hK0PFu9LDurma
+base-count|중요하다|lZz2dYN2fgpXZY8f
+base-company|함께 있어 줌|syO_xYhsHhCZH8I-
+base-assistant|직책을 보좌하는|OEwrRvs7ds6lS7pc
+base-regular|단골손님|VVN02S6hoiq9Eq7B
+base-operate|수술하다|S04ufxHcx_3lQRrY
+base-post|울타리 기둥|fUCu975FaFssw4QE
+base-press|옷을 다려 펴다|S-h_7DyMhvYZVv8X
+base-shoulder|갓길|rCT77NZylrTJsTtn
+base-fire|해고하다|BsMEhwlpViKWcnHq
+base-rich|맛이 진하고 묵직한|qX_s3HvLHluYREoq
+base-fold|팔짱을 끼다|6SiRIZ75tezIc58t
+base-sharp|톡 쏘는|3bEZxk-J8aXYiGyL
+base-sharp|정각에|tmv-HQcd7jpRZQay
+base-volume|책 한 권|7HTe_r4aMULtTNY4
+base-opening|빈 일자리|etbo0XKsKh9R2QSF
+base-shovel|삽으로 치우다|2RWdVfbyp4-l3Ghi
+base-curl|곱슬머리 한 가닥|gE0zaT9se9Vn6BX4
+base-bow|현악기의 활|270h9abQm6LyiAoj
+base-tune|악기를 조율하다|Z6YJ6h_bgUd4J6ma
+base-rhyme|운이 맞다|PdLJm8GOC9LeqqT1
+base-tadpole|올챙이|kZVBMNyGJ-l5NlkE
+base-anteater|개미핥기|xQ6pTzC-ld322DQK
+base-bumblebee|뒤영벌|JNvuFusq1CC3jkSg
+base-mailroom|우편물 관리실|HpBMjH6y3NWMYLzn
+base-daybreak|동틀 무렵|1DkbYTuL86j7NxZX
+base-icicle|고드름|q60cVmmx1OFhj6mk
+base-lullaby|자장가|Qfnwe6K2-Cpj7rgJ
+base-cavity|충치|pak-MbiB72zzTvD7
+base-doze|깜빡 졸다|K04UA64M5Tvyud9C
+base-shrug|어깨를 으쓱하다|h9QAmDXVgL73fJf5
+base-sob|흐느끼다|4ES9POz3xkgeVAzp
+base-ointment|연고|bv0s3QQwigI25OTC
+base-cubby|개인 사물함 칸|J-2hFHJGGj_TXtzU
+base-cutout|오려 낸 모양|n2FQsLykecJdSKez
+base-cursive|필기체의|D4fCdGl1Uuc4pxAz
+base-pullover|머리로 꿰어 입는 스웨터|BYSN8OdJcnrXWo1h
+base-braid|땋은 머리|Hjt3-W4OPflDa8xY
+base-braid|땋다|IlsKVxgtzgM0xIzk
+base-businessperson|사업을 하는 사람|j75E4T-NncNpCs8A
+base-mother-in-law|배우자의 어머니|Q5ecJTSkENJk8Zep
+base-father-in-law|배우자의 아버지|CblASlzgT1NmoMnp
+base-daughter-in-law|며느리|TjzwN3ijkqtxCbRW
+base-son-in-law|사위|R95wwC3kycbSLled
+base-sister-in-law|배우자의 여자 형제나 형제의 아내|UHi5xjJ_KWTXdxwa
+base-brother-in-law|배우자의 남자 형제나 자매의 남편|Ntf2yNUByilsUwWE
+base-newlywed|갓 결혼한 사람|CawvZpxIk49VXaSz
+base-housewarming|집들이|o_B5L1X4lzlEIY8E
+base-bridesmaid|신부 들러리|sEzEV8C_UStkbBMf
+base-middle-aged|중년의|kw4bdVo4x_NUEugJ
+base-hurtful|마음에 상처를 주는|0FyJXYB1j6JKRbDK
+base-carefree|걱정 없이 홀가분한|k-Ar4iIQ6RJdyHOx
+base-clumsy|동작이 서투른|58A2Z-jVBrAdL-yi
+base-fussy|까다롭게 구는|ebeLDqlFXEIso_mx
+base-soft-spoken|조용조용 말하는|bR2XnFG8vdsUErbM
+base-sleigh|말이나 순록이 끄는 썰매|5dGnIwjSc8lc_8gB
+base-thinking|생각하는 방식|X613Sg9iOgkVqNv2
+base-unoccupied|사람이 없는|Ii4I1AL1emoUHI2x
+base-sightseer|구경하러 온 관광객|j67OfJ0d_8IiCb_Z
+base-vacationer|휴가객|O0UmGZQhMsYp_CfJ
+base-aircrew|비행기 승무원 전체|-QYMZrHEXS2vRZpY
+base-outskirts|도시 외곽|Z5WLt6kKUNVDPwvP
+base-mitt|야구 글러브|wjIIhG4_2Oi7EDWm
+base-brainstorm|아이디어를 모으다|hTPRJhr8jWOJM4sK
+base-flatmate|아파트를 함께 쓰는 사람|qWDcoy6a7n24hjtg
+base-clutter|어질러 놓은 물건들|I7kMQiTCD6PvPcFZ
+base-laundromat|셀프 빨래방|_BerbB_ZAIIUf7z6
+base-carport|지붕이 있는 주차 공간|mFk6L55xmB0RNd0b
+base-detached|이웃집과 붙어 있지 않은|4cZ0ljh3ekZm0-79
+base-flake|얇은 부스러기|_DBvJPS_Wh7d565J
+base-lawnmower|잔디 깎는 기계|v3IdBBOKmQq9uBe7
+base-snowplow|제설차|kXQ0MAjATfmwqoW2
+base-homemaker|가사를 전담하는 사람|G_bajlJmBWx9plGV
+base-shoplifter|가게에서 물건을 훔치는 사람|fmwmLnNqGP9IncgH
+base-worn-out|닳아서 못 쓰게 된|9qQ8nD6Of95llPU1
+base-railcar|철도 차량|WKdJOyztV_i5oK92
+base-motorcyclist|오토바이 운전자|Qp8YHJOM1DD6njfN

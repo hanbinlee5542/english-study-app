@@ -107,7 +107,7 @@ function Sound(){
     {list.length===1?<p>{voiceLabel(list[0])}</p>:<small>{!supported?'이 브라우저는 음성 재생을 지원하지 않아요.':'목록을 불러오지 못하면 기기의 기본 설정으로 재생을 시도해요.'}</small>}
    </div>}
    {useClips&&prefs.voice&&prefs.voice!==mediaVoice&&<small role="status">저장한 목소리를 사용할 수 없어 이 기기에서는 미디어 음성으로 재생해요.</small>}
-   {useClips?<small>기본 학습 자료는 AI로 합성한 음성을 미디어 볼륨으로 재생해요. 개인 단어나 연결이 어려울 때는 기기 음성을 사용해요.</small>:
+   {useClips?<small>AI로 합성한 음성을 미디어 볼륨으로 재생해요. 영어 단어는 K3로, 미리 듣기는 문장 음성으로 들려요. 개인 단어나 연결이 어려울 때는 기기 음성을 사용해요.</small>:
     list.length>0&&!selected?<small role="status">오프라인에서 사용할 수 있는 미국식 영어 음성이 없어요.</small>:
      selected&&prefs.voice&&selected.voiceURI!==prefs.voice?<small role="status">저장된 음성을 사용할 수 없어 {selected.name} 음성으로 재생해요.</small>:null}
    {media&&appleMobile()&&!useClips&&<small>기기 음성은 무음 모드에서 들리지 않을 수 있어요. 미디어 볼륨을 쓰려면 Dayling 미디어 음성을 선택해 주세요.</small>}

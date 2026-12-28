@@ -1,6 +1,6 @@
 import {afterEach,expect,it,vi} from 'vitest'
 import {findClip,forgetClips,mediaVoice,registerClips,usesMedia} from '../src/media/clips'
-import {courseLines,mediaKey,readingMediaKeys,sampleLine,usageReading} from '../src/media/lines'
+import {courseLines,mediaKey,readingMediaKeys,sampleLine,usageReading,withSpellingReadings} from '../src/media/lines'
 import {initialProfile,type Item} from '../src/domain/model'
 import {say,silence,startPlaylist,endPlaylist,skipTrack,recognitionCue,prepareRecognition} from '../src/voice'
 
@@ -242,6 +242,39 @@ it('V01 selects a distinct clip by sense and a reviewed contextual pronunciation
  expect(read.mock.calls.map(([id])=>id)).toEqual(ids.slice(0,2))
  expect(spoken).toEqual([])
 })
+it('reuses the reviewed headword for same-IPA spelling variants without changing pack numbers',async()=>{
+ const {read,spoken}=setup()
+ const entry=(en:string,other:string,ipa:string,alternate=ipa):Item=>{
+  const sense={en,grade:1,topic:'일상',topics:['일상'],meanings:[],ko:'기본',pos:'명사',ipa}
+  return {id:'base-'+en,level:1,...sense,senses:[sense,{...sense,en:other,ko:'별도',ipa:alternate}]}
+ }
+ const items=[entry('March','march','mɑɹtʃ'),entry('pin','PIN','pɪn')]
+ const packed=courseLines({items,grammar:[],scenes:{},notes:[]})
+ const lookup=withSpellingReadings(new Map(packed),items)
+ registerClips(()=>lookup,packed.size,read)
+ for(const item of items){
+  const sense=item.senses![1],word=sense.en!,index=packed.get(mediaKey(item.en))
+  expect(packed.has(mediaKey(word))).toBe(false)
+  expect(findClip(word)).toBeUndefined()
+  expect(findClip(word,true,sense.ipa)).toBeUndefined()
+  expect(findClip(word,false,'other')).toBeUndefined()
+  expect(findClip(word,false,sense.ipa)).toBe(index)
+  const pending=say(word,voice,{ipa:sense.ipa,speed:.65})
+  await vi.advanceTimersByTimeAsync(0)
+  Media.last.complete()
+  expect(await pending).toBe(true)
+  expect(read.mock.calls.at(-1)?.[0]).toBe(index)
+ }
+ expect(spoken).toEqual([])
+ expect([...packed].every(([key,index])=>lookup.get(key)===index)).toBe(true)
+ const other=entry('us','US','ʌs','juɛs')
+ expect([...withSpellingReadings(new Map([['en:us',0]]),[other])]).toEqual([['en:us',0]])
+ const protectedKey=mediaKey('PIN',false,'pɪn')
+ const preferred=withSpellingReadings(new Map([['en:pin',0],[protectedKey,1]]),items)
+ expect(preferred.get(protectedKey)).toBe(1)
+ expect(withSpellingReadings(new Map([['en:pin',0]]),[{...items[1],id:'user-pin'}]).size).toBe(1)
+})
+
 it('V01 keeps multiword grammar cues on the same iPhone media path after the link index is consumed',async()=>{
  const {read,spoken}=setup()
  const cue='had already left'

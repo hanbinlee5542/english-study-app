@@ -14,7 +14,7 @@ import time
 import lameenc
 import numpy as np
 import soundfile as sf
-from ipa_voice import Words
+from ipa_voice import Words, phones
 
 BASE = Path(".local/voice-cache/f1-1")
 MODEL = Path(".local/voice-model")
@@ -22,7 +22,68 @@ MODEL = Path(".local/voice-model")
 
 CUE_VOICES = {"en": "F1", "en-F2": "F2", "en-F5": "F5"}
 KOREAN_SPEEDS = {"ko": 1.0, "ko-short": .84, "ko-90": .90, "ko-92": .92, "ko-94": .94}
+# An isolated onset can disappear or acquire a consonant. The lead-in
+# affects prosody only. Keep the reviewed side of the gap, never the cue.
+PAIRS = {"ipa3-first": None, "ipa3-second": None, "ipa3-after-word": "wɝd", "ipa3-after-us": "ʌs"}
+WORD_VOICES = {"ipa", "ipa2", "ipa3", "ipa3-f", "ipa3-light", "ipa3-phones", *PAIRS}
+WORD_RENDERERS = WORD_VOICES | CUE_VOICES.keys()
 engine = speaker = reader = None
+
+
+def unvoice_f(samples: np.ndarray) -> np.ndarray:
+    """Remove a voiced buzz before /f/ on reviewed 24 kHz word takes only."""
+    # Find the quiet interval between the false onset and the vowel, in 5 ms bins.
+    # Never guess the boundary on a different recording.
+    peak = np.max(np.abs(samples))
+    active = np.flatnonzero(np.abs(samples) > peak * .018)
+    if not len(active) or len(samples) < active[0] + 5040:
+        raise ValueError("invalid /f/ audio")
+    start = active[0]
+    raw = samples[:start + 5760].astype("float64")
+    width = 2 * 1400 / 24000
+    kernel = width * np.sinc(width * np.arange(-48, 49)) * np.hamming(97)
+    low = np.convolve(raw, kernel / kernel.sum(), "same")
+    bins = low[start:start + 5040].reshape(-1, 120)
+    level = np.sqrt(np.mean(bins * bins, axis=1)) / peak
+    edges = []
+    for i in range(8, 33):
+        before, after = level[i-2:i].max(), level[i+1:i+6].mean()
+        if after > .09 and after > before * 3 and level[:i-1].max() > .035:
+            edges.append((after / (before + .01), i))
+    if not edges:
+        raise ValueError("no /f/ boundary")
+    edge = start + 120 * max(edges)[1]
+    # Keep the fricative. Fade back to the untouched waveform over 11 ms.
+    fade = np.clip((edge - np.arange(edge)) / 264, 0, 1)
+    fade = (1 - np.cos(np.pi * fade)) * .5
+    result = samples.copy()
+    result[:edge] = raw[:edge] + fade * (2 * (raw[:edge] - low[:edge]) - raw[:edge])
+    return result
+
+
+def single_take(samples: np.ndarray, second: bool) -> np.ndarray:
+    """Keep one word of a two-word prompt only across a clear silence."""
+    # Both sides must contain speech and be comparable in duration. There must
+    # be a single central silence >= 80 ms. Never ship a repeated or cut word.
+    bins = samples[:len(samples) // 120 * 120].reshape(-1, 120)
+    levels = np.max(np.abs(bins), axis=1)
+    peak = np.max(np.abs(samples))
+    active = np.flatnonzero(levels > peak * .018)
+    if len(active) < 24 or not np.isfinite(samples).all() or peak <= .012:
+        raise ValueError("invalid repeated word")
+    start, stop = int(active[0]), int(active[-1] + 1)
+    quiet = np.flatnonzero(levels < peak * .006)
+    runs = np.split(quiet, np.flatnonzero(np.diff(quiet) > 1) + 1)
+    gaps = [(r[0], r[-1] + 1) for r in runs if len(r) >= 16
+            and abs((r[0] + r[-1] + 1) / 2 - (start + stop) / 2) < (stop - start) * .19]
+    if len(gaps) != 1:
+        raise ValueError("no unique pause between words")
+    left, right = gaps[0]
+    lengths = (left - start, stop - right)
+    if min(lengths) < 20 or max(lengths) > 1.9 * min(lengths):
+        raise ValueError("unbalanced word takes")
+    middle = (left + right) * 120 // 2
+    return samples[middle:] if second else samples[:middle]
 
 
 def speak(lang: str, text: str):
@@ -31,9 +92,24 @@ def speak(lang: str, text: str):
         if reader is None:
             reader = Words(sentence=True)
         return reader.say(text, alternate=lang == "us3"), 24000
-    if lang in ("ipa", "ipa2", "ipa3"):
+    if lang in WORD_VOICES:
         if speaker is None:
             speaker = Words()
+        if lang == "ipa3-phones":
+            return speaker.synthesize(text, alternate=True), 24000
+        if lang == "ipa3-f":
+            if not phones(text).startswith("fˈ"):
+                raise ValueError("expected initial /f/")
+            return unvoice_f(speaker.say(text, alternate=True)), 24000
+        if lang == "ipa3-light":
+            word = phones(text)
+            if word.count("ˈ") != 1 or "ˌ" in word:
+                raise ValueError("expected a single stress")
+            return speaker.synthesize(word.replace("ˈ", "ˌ"), alternate=True), 24000
+        if lang in PAIRS:
+            lead = phones(PAIRS[lang] or text)
+            pair = speaker.synthesize(lead + " " + phones(text), alternate=True)
+            return single_take(pair, lang != "ipa3-first"), 24000
         return speaker.say(text, alternate=lang == "ipa3"), 24000
     if engine is None:
         from supertonic import TTS
@@ -68,13 +144,17 @@ def encode(samples: np.ndarray, rate: int) -> bytes:
     return bytes(codec.encode(pcm.tobytes()) + codec.flush())
 
 
-def check(mp3: bytes):
+def check(mp3: bytes, *, word=False):
     # Decode the actual MP3, including the first and last frames, before saving.
     data, rate = sf.read(io.BytesIO(mp3), dtype="float32")
     if rate != 24000 or data.ndim != 1 or not 0.10 < len(data) / rate < 90:
         raise ValueError("unexpected duration or format")
     if not np.all(np.isfinite(data)) or np.max(np.abs(data)) < 0.10 or np.mean(data ** 2) < 0.00001:
         raise ValueError("empty decoded audio")
+    # Lossy encoding can raise a peak above full scale even after normalizing
+    # the input. Inspect the decoded word on both generation and verification.
+    if word and np.max(np.abs(data)) >= 1.0:
+        raise ValueError("word exceeds full scale after encoding")
     return len(data) / rate
 
 
@@ -87,18 +167,18 @@ def render(row):
         if file.exists():
             if verify:
                 data = file.read_bytes()
-                return len(data), check(data), None, hashlib.sha256(data).digest()
+                return len(data), check(data, word=key.startswith(("ipa3:", "ipa3-"))), None, hashlib.sha256(data).digest()
             return file.stat().st_size, 0, None, None
         if verify:
             raise ValueError("missing")
         lang, text = key.split(":", 1)
-        supported = lang in KOREAN_SPEEDS or lang in CUE_VOICES or lang in ("ipa", "ipa2", "ipa3", "us2", "us3")
+        supported = lang in KOREAN_SPEEDS or lang in CUE_VOICES or lang in WORD_VOICES or lang in ("us2", "us3")
         if not supported or not text.strip():
             raise ValueError("invalid text")
         if lang in KOREAN_SPEEDS:
             text = re.sub(r"[~～…]", "", text).strip()
         mp3 = encode(*speak(lang, text))
-        duration = check(mp3)
+        duration = check(mp3, word=key.startswith(("ipa3:", "ipa3-")))
         file.parent.mkdir(parents=True, exist_ok=True)
         temp = file.with_suffix("." + str(os.getpid()) + ".tmp")
         temp.write_bytes(mp3)
@@ -178,7 +258,7 @@ def main():
                 if hashlib.sha256((root / filename).read_bytes()).hexdigest() != checksum:
                     raise RuntimeError("model mismatch: " + filename)
     def includes(source: str):
-        word = source.startswith(("ipa:", "ipa2:", "ipa3:")) or source.partition(":")[0] in CUE_VOICES
+        word = source.partition(":")[0] in WORD_RENDERERS
         if args.part == "english":
             return source.startswith(("us2:", "us3:"))
         if args.part == "korean":

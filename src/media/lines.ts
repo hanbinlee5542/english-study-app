@@ -9,6 +9,24 @@ export function mediaKey(text:string,ko=false,ipa?:string){
  return (ko?'ko:':'en:')+normalized
 }
 
+// Some reviewed senses vary only in case (March/march, pin/PIN). Their
+// headword already has the required sound. Populate a playback-only lookup
+// after numbering the pack, without folding unrelated words like US and us.
+export function withSpellingReadings(lines:Map<string,number>,items:readonly Item[]){
+ for(const item of items){
+  if(item.level!==1||!item.ipa||!item.senses||item.id.startsWith('user-'))continue
+  const index=lines.get(mediaKey(item.en))
+  if(index===undefined)continue
+  for(const sense of item.senses){
+   if(!sense.en||sense.en===item.en||sense.ipa!==item.ipa||
+      sense.en.toLowerCase()!==item.en.toLowerCase()||lines.has(mediaKey(sense.en)))continue
+   const key=mediaKey(sense.en,false,sense.ipa)
+   if(!lines.has(key))lines.set(key,index)
+  }
+ }
+ return lines
+}
+
 // The player and pack builder enumerate the exact same restricted material.
 // Only ordinal numbers travel over the network. Never add user entries here.
 export function usageReading(gloss?:string|null){

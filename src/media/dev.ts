@@ -1,4 +1,6 @@
 import {registerClips} from './clips'
+import {baseItems} from '../content/bank'
+import {withSpellingReadings} from './lines'
 
 export async function loadDevMedia(){
  try{
@@ -6,7 +8,7 @@ export async function loadDevMedia(){
   if(!res.ok)return
   const lines:unknown=await res.json()
   if(!Array.isArray(lines)||lines.some(s=>typeof s!=='string'))return
-  registerClips(()=>new Map(lines.map((key,i)=>[key,i])),lines.length,async(index,signal)=>{
+  registerClips(()=>withSpellingReadings(new Map(lines.map((key,i)=>[key,i])),baseItems),lines.length,async(index,signal)=>{
    const clip=await fetch('/__local-speech/'+index,{signal,cache:'no-store',redirect:'error'})
    if(clip.ok&&clip.headers.get('content-type')==='audio/mpeg')return clip.blob()
   })

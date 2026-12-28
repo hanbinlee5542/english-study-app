@@ -215,6 +215,7 @@ test('V01 T04 media preview decodes MP3 or reports the Windows WebKit media limi
  if(info.project.name==='safari-engine')await expect(voice).toHaveValue('dayling:course-media')
  else await voice.selectOption('dayling:course-media')
  await expect(page.getByText(/AI로 합성한 음성/)).toBeVisible()
+ await expect(page.getByText(/영어 단어는 K3로, 미리 듣기는 문장 음성/)).toBeVisible()
  const listen=button(page,'미리 듣기')
  await listen.click()
  if(process.platform==='win32'&&info.project.name==='safari-engine'&&await page.evaluate(()=>typeof AudioContext==='undefined')){
@@ -1051,6 +1052,20 @@ test('T10 keeps all seven grades together, survives a failed update and rolls ba
  expect(s.staleClips??0).toBe(0)
 })
 
+// The preview at slot zero is the same after a word-voice update. Compare
+// the bytes of the following vocabulary track on both sides of the switch.
+// A minimal rehearsal without a voice cache contains only the preview.
+async function checkEditionAudio(page:Page,edition:Release){
+ const group=Uint8Array.from(readFileSync(audioPack(0,edition.id))).buffer
+ const index=packTrack(group,1)?1:0
+ if(process.env.DAYLING_CANDIDATE)expect(index).toBe(1)
+ const expected=packTrack(group,index)!
+ const actual=await page.evaluate(async slot=>{
+  const clip=await globalThis.daylingAccess!.audio!(slot,new AbortController().signal)
+  return clip&&Array.from(new Uint8Array(await clip.arrayBuffer()))
+ },index)
+ expect(actual).toEqual(Array.from(new Uint8Array(expected)))
+}
 if(earlier)test('T10 updating from the actual earlier package retains sign-in, score and draft',async({page})=>{
  test.setTimeout(90000)
  const s=await install(page)
@@ -1060,6 +1075,7 @@ if(earlier)test('T10 updating from the actual earlier package retains sign-in, s
  const requests=s.requests
  expect(requests).toBe(2)
  expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(earlier.release)
+ await checkEditionAudio(page,earlier.release)
  await button(page,'학습 시작하기').click()
  await page.locator('.choices button').first().click()
  await button(page,'확인').click()
@@ -1084,7 +1100,7 @@ if(earlier)test('T10 updating from the actual earlier package retains sign-in, s
  await expect(picked).toHaveValue(label,{timeout:25000})
  expect(page.url()).toBe(url)
  expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(release)
- expect(await page.evaluate(async()=>(await globalThis.daylingAccess!.audio!(0,new AbortController().signal))?.size)).toBeGreaterThan(0)
+ await checkEditionAudio(page,release)
  expect(s.staleClips??0).toBe(0)
  expect(s.requests).toBe(requests)
  await button(page,'확인').click()
@@ -1130,6 +1146,9 @@ test('T10 retains a graded C2 answer through a rollback, a new sync and reopenin
   await page.reload()
   await ready(page)
   expect(await page.evaluate(()=>globalThis.daylingAccess!.status().version)).toEqual(edition??release)
+  // The package can be ready before React has mounted the reloaded
+  // settings route. Navigate only after the restored view is available.
+  await expect(page.locator('#account')).toBeVisible()
   await page.evaluate(hash=>{location.hash=hash},lesson)
  }
  const prior=JSON.parse(readFileSync(switchPath()+'/test.json','utf8')) as Release

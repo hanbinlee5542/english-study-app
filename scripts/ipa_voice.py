@@ -57,12 +57,16 @@ class Words:
             raise RuntimeError("CUDA execution provider unavailable")
 
     def say(self, ipa: str, alternate=False) -> np.ndarray:
+        return self.synthesize(phones(ipa, self.sentence), alternate)
+
+    def synthesize(self, symbols: str, alternate=False) -> np.ndarray:
+        """Run an already phonemized utterance with the same voice and timing."""
         styles = self.styles
         if alternate:
             if self.alternate is None:
                 self.alternate = np.fromfile(VOICE / "voices/af_bella.bin", dtype="<f4").reshape(-1, 256)
             styles = self.alternate
-        tokens = [self.symbols[c] for c in phones(ipa, self.sentence)]
+        tokens = [self.symbols[c] for c in symbols]
         if not 1 < len(tokens) < len(styles):
             raise ValueError("invalid phoneme length")
         data = dict(input_ids=np.array([[0, *tokens, 0]], dtype=np.int64),

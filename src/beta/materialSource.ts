@@ -1,5 +1,5 @@
 import type {StudyMaterial} from './material'
-import {courseLines} from '../media/lines'
+import {courseLines,withSpellingReadings} from '../media/lines'
 import {registerClips} from '../media/clips'
 
 declare global {
@@ -19,5 +19,5 @@ if(material.audio&&globalThis.daylingAccess?.audio){
  const source={items:material.items,grammar:material.grammar,scenes:material.scenes,notes:material.notes}
  const load=globalThis.daylingAccess.audio
  const {count,uses}=material.audio
- registerClips(()=>courseLines(source,uses),count,load,globalThis.daylingAccess.canListen)
+ registerClips(()=>withSpellingReadings(courseLines(source,uses),source.items),count,load,globalThis.daylingAccess.canListen)
 }

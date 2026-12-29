@@ -110,7 +110,7 @@ export function PromotionCard({course,limited}:{course:Promotion,limited:boolean
     </details>
    </div>
   </details>
-  {course.selected!==null&&<small>
+  {course.reassessing?<small>이전에 푼 단어도 진도에 포함돼요. 새 기준을 채우면 A1 승급을 선택할 수 있어요.</small>:course.selected!==null&&<small>
    {course.start!==course.selected?'이 단계는 '+grades[course.start]+'부터 자료가 있어요. ':''}
    {course.advanced?'직접 선택한 '+grades[course.selected]+'부터 현재 '+grades[grade]+'까지 올라왔어요.':
     '직접 선택한 시작 등급은 '+grades[course.selected]+'입니다. 단계마다 따로 승급해요.'}

@@ -763,6 +763,60 @@ function packagedMaterial(){
  packaged=JSON.parse(new TextDecoder().decode(zip['material.json'])) as StudyMaterial
  return packaged
 }
+test('T05 T10 a private Pre-A1 word reassessment reaches an existing A1 client without replacing its work',async({page})=>{
+ test.setTimeout(100000)
+ const server=await install(page)
+ const profile=initialProfile()
+ profile.prefs.config.grade=0
+ profile.prefs.assessed=0
+ profile.prefs.updated=Date.now()
+ const vocabulary=packagedMaterial().items.filter(i=>i.level===1)
+ const words=vocabulary.flatMap(i=>(i.senses??[i]).filter(s=>s.grade===0&&s.priorGrade===undefined)
+  .map(s=>({item:i.id,sense:s.ko})))
+ expect(words).toHaveLength(264)
+ const done=begin('이전 단어 학습',words.map((word,n)=>({...word,id:randomUUID(),
+  type:(['meaning','spelling','dictate'] as const)[n%3],retry:0,choices:[],words:[],gap:0})))
+ server.documents.prefs=profile.prefs
+ server.documents['sessions/'+done.id]={...done,cursor:words.length-1,finished:Date.now()}
+ for(const [i,q] of done.queue.entries()){
+  const id=randomUUID()
+  server.documents['attempts/'+id]={id,qid:q.id,session:done.id,item:q.item,sense:q.sense,type:q.type,
+   retry:0,answer:'practice',time:i+1,updated:i+1,rating:3,result:'correct',hint:false,duration:1,assessment:false}
+ }
+ server.documents['meta/'+words[0].item]={...emptyMeta(),updated:1,manual:4,saved:true,memo:'preserve'}
+ server.revision++
+ await enter(page)
+ await ready(page)
+ const learn=page.getByRole('link',{name:'학습',exact:true})
+ const panel=page.locator('.promotion')
+ await learn.click()
+ await expect(panel).toContainText('단어 · A1')
+ await button(page,'설정').click()
+ await expect(button(page,'지금 동기화')).toBeEnabled()
+ const slot='meta/@dayling-course-v1-1-0-0'
+ server.documents[slot]={...emptyMeta(),updated:Date.now(),tags:['stay','@dayling-reassess-words-v2:'+person.id]}
+ const snapshot=structuredClone(server.documents)
+ server.revision++
+ const syncs=server.syncs
+ await button(page,'지금 동기화').click()
+ await expect.poll(()=>server.syncs).toBeGreaterThan(syncs)
+ await expect(page.locator('#account')).toContainText('미전송 0건')
+ await learn.click()
+ const check=async()=>{
+  await expect(panel).toContainText('단어 · Pre-A1')
+  await expect(panel).toContainText('264 / 983개')
+  await expect(panel).toContainText('이전에 푼 단어도 진도에 포함돼요.')
+  await expect(button(page,'A1 승급 선택하기')).toHaveCount(0)
+  await expect(button(page,'남은 719개만 풀기')).toBeVisible()
+ }
+ await check()
+ await page.reload()
+ await ready(page)
+ await check()
+ expect(server.documents).toEqual(snapshot)
+ await button(page,'남은 719개만 풀기').click()
+ await expect(page.getByRole('button',{name:'학습 나가기'})).toBeVisible()
+})
 for(const [grade,name] of grades.entries()){
  test('T05 '+name+' opens an approved meaning, grades it and keeps the same review and notebook entry',async({page})=>{
   test.setTimeout(95000)

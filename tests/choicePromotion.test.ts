@@ -1,4 +1,4 @@
-import {it,expect} from 'vitest'
+import {it,expect,vi} from 'vitest'
 import {readFileSync} from 'node:fs'
 import {baseItems as bank,loadLessons,loadLexicon} from '../src/content/bank'
 import '../src/content/forms'
@@ -334,6 +334,81 @@ it('does not restart the first hundred after earlier A1 practice in the old cour
  expect(status(p)).toMatchObject({grade:1,bridge:100})
  expect(recommend(p).rows.some(r=>r.bridge)).toBe(false)
 })
+
+it('reassesses only the assigned member’s legacy word step across sync, backups and re-promotion',()=>{
+ const id=crypto.randomUUID()
+ const slot='meta/@dayling-course-v1-1-0-0'
+ const assignment={...emptyMeta(),updated:++time,tags:['stay','@dayling-reassess-words-v2:'+id]}
+ let prior=initialProfile()
+ prior.prefs.assessed=0
+ prior.prefs.config.grade=0
+ const old=items[0].filter(i=>(i.priorGrade===undefined?i.grade:i.priorGrade)===0)
+ const moved=items[0].filter(i=>i.priorGrade===1).slice(0,12)
+ expect(old).toHaveLength(264)
+ expect(moved).toHaveLength(12)
+ for(const [n,item] of [...old,...moved].entries())add(prior,item,tasks[n%3],{policy:undefined})
+ add(prior,old[0],'spelling',failure)
+ prior.meta[old[0].id]={...emptyMeta(),saved:true,manual:4,memo:'keep'}
+ prior=history(prior)
+ const original=structuredClone(prior)
+ const incoming=applyPatch(prior,{[slot]:assignment})
+ expect(changes(prior,incoming)).toEqual({[slot]:assignment})
+ const progress=view(incoming)
+ const words=()=>promotionFor(bank,progress,1,0,0)
+ const signIn=(user:string)=>vi.stubGlobal('daylingAccess',{account:{id:user}})
+ try{
+  expect(words().grade).toBe(1)
+  signIn(crypto.randomUUID())
+  expect(words().grade).toBe(1)
+  signIn(id)
+  expect(status(prior).grade).toBe(1)
+  expect(words()).toMatchObject({grade:0,automaticGrade:0,advanced:false,reassessing:true,canAdvance:false,deferred:false})
+  expect(words().current.passedAt).toBeUndefined()
+  expect(words().current.seen.size).toBe(old.length+moved.length)
+  expect(words().current.priorSeen).toBe(old.length)
+  expect(words().current.areas.map(a=>a.minimum)).toEqual([295,295,295])
+  expect(words().current.areas[1].latest.get(unitKey(old[0]))?.result).toBe('wrong')
+  expect(promotionFor(bank,progress,1,0,2).grade).toBe(2)
+  for(let level=2;level<=8;level++){
+   const course=promotionFor(bank,progress,level,0,0)
+   expect(course.reassessing).toBe(false)
+   expect(course.records).toEqual(promotionFor(bank,view(prior),level,0,0).records)
+  }
+  expect(decide(incoming)).toBe(incoming)
+  expect(decide(incoming,false)).toBe(incoming)
+  expect(status(mergeBackup(incoming,prior,true)).grade).toBe(0)
+  const copy=mergeBackup(incoming,prior)
+  for(const p of [copy,mergeProfiles(prior,incoming,prior),mergeProfiles(incoming,prior,prior),verify(JSON.parse(JSON.stringify(incoming)))]){
+   expect(status(p).grade).toBe(0)
+   expect(changes(prior,p)).toEqual({[slot]:assignment})
+   expect(p.meta).toEqual(prior.meta)
+  }
+  const remaining=recommend(copy,{focus:'remaining',size:20})
+  expect(remaining.rows).toHaveLength(20)
+  expect(remaining.rows.every(r=>r.item.grade===0&&!words().current.seen.has(unitKey(r.item)))).toBe(true)
+  for(const [n,item] of items[0].entries())add(copy,item,tasks[n%3],n%3===1&&n<150?failure:{})
+  expect(status(copy)).toMatchObject({grade:0,canAdvance:false})
+  for(let i=1;i<150;i+=3)add(copy,items[0][i],tasks[1])
+  expect(status(copy)).toMatchObject({grade:0,canAdvance:true,deferred:false})
+  const stayed=decide(copy,false)
+  const advanced=decide(stayed)
+  for(const p of [stayed,mergeProfiles(stayed,copy,prior),mergeProfiles(copy,stayed,prior)]){
+   expect(status(p)).toMatchObject({grade:0,canAdvance:true,deferred:true})
+  }
+  for(const p of [advanced,mergeProfiles(advanced,stayed,copy),mergeProfiles(stayed,advanced,copy)]){
+   expect(status(p)).toMatchObject({grade:1,reassessing:false,advanced:true,bridge:12})
+   expect(status(p).records[0].passedAt?.id).toBe(status(copy).current.eligibleAt!.id)
+   expect(p.prefs.decisions).toHaveLength(1)
+   expect(p.prefs.decisions![0].anchor).toBe(status(copy).current.eligibleAt!.id)
+   expect(p.attempts).toEqual(copy.attempts)
+  }
+  signIn(crypto.randomUUID())
+  expect(words().grade).toBe(1)
+  expect(words().current.grade).toBe(1)
+  expect(words().records[0].passedAt).toBeTruthy()
+  expect(prior).toEqual(original)
+ }finally{vi.unstubAllGlobals()}
+},30000)
 
 it('does not turn pre-update answers at 92% into a legacy pass for a different starting path',()=>{
  let p=initialProfile()

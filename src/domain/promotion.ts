@@ -1,7 +1,7 @@
 import {answerPolicy} from './courseRecords'
 import {gradeLimit} from '../beta/edition'
 import {grades,skillOf,type Attempt,type Item,type Question,type Profile,type Decision} from './model'
-import {combineDecisions} from './promotionDecisions'
+import {combineDecisions,isReviewSlot,reassessment} from './promotionDecisions'
 import {type Progress,first,independent,buildProgress} from './progress'
 import {inSense} from './senses'
 import {recordedSense} from './legacySenses'
@@ -197,7 +197,10 @@ function replay(catalogue:Catalogue,progress:Progress,level:number):Replay{
    }
   }
   const pass=anchors.get(a.id)
-  if(pass!==undefined)records[pass].passedAt??=a
+  // An actual Pre-A1 word choice after reassessment is the moment to
+  // celebrate. Earlier A1 practice still counts towards the first 100.
+  if(level===1&&pass===0)records[0].passedAt=a
+  else if(pass!==undefined)records[pass].passedAt??=a
   // A carried item can be the last prerequisite on any device. The
   // attempt belongs to its original grade, including when it was wrong.
   let cleared=false
@@ -217,8 +220,12 @@ function replay(catalogue:Catalogue,progress:Progress,level:number):Replay{
 
 export function promotionFor(bank:Item[],progress:Progress,level:number,assessed:number|null=null,selected:number|null=null){
  const catalogue=catalogueFor(bank,level)
- const {records,bridge,carried,legacyPassed}=replay(catalogue,progress,level)
+ const {records:history,bridge,carried,legacyPassed}=replay(catalogue,progress,level)
  const decisions=progress.decisions.filter(d=>d.level===level)
+ const review=level===1?reassessment(decisions.find(d=>d.start===0&&d.grade===0)):undefined
+ // Keep the replay cache and all scores intact. Only this account's old
+ // Pre-A1 word pass is set aside until an explicit advance replaces the slot.
+ const records=review?[{...history[0],passedAt:undefined},...history.slice(1)]:history
  // Never substitute the preference for a per-level achievement. Start paths
  // keep a choice made at a higher manual grade from skipping another step.
  function track(from:number){
@@ -228,7 +235,8 @@ export function promotionFor(bank:Item[],progress:Progress,level:number,assessed
   while(grade<gradeLimit&&records[grade+1].units.size){
    // An explicit choice may be anchored to an old 90% result. Only
    // the old roster and its own 95% rule earned a legacy promotion.
-   if(!legacyPassed.has(grade)&&!decisions.some(d=>d.start===start&&d.grade===grade&&d.choice==='advance'))break
+   const inherited=legacyPassed.has(grade)&&!(review&&grade===0)
+   if(!inherited&&!decisions.some(d=>d.start===start&&d.grade===grade&&d.choice==='advance'))break
    grade++
   }
   return {start,grade}
@@ -243,7 +251,8 @@ export function promotionFor(bank:Item[],progress:Progress,level:number,assessed
  const complete=grade===6&&!due&&!!current.passedAt
  const entered=level===1&&start===0&&grade===1
  return {level,grade,start,selected,advanced:grade>start,automaticGrade:automatic.grade,manual:selected!==null,
-  current,records,carry,carried,due,canAdvance,complete,deferred:decision?.choice==='stay',
+  current,records,carry,carried,due,canAdvance,complete,reassessing:!!review&&grade===0,
+  deferred:decision?.choice==='stay'&&(!isReviewSlot(decision)||review==='deferred'),
   bridge:entered?Math.min(100,bridge):undefined,keyFor:(row:Logged)=>keyFor(catalogue,row)}
 }
 
@@ -256,7 +265,9 @@ export function decidePromotion(profile:Profile,bank:Item[],target:Pick<Promotio
  if(choice==='stay'&&course.deferred)return profile
  const {level,start,grade,current}=course
  const carry=choice==='advance'&&grade>=2?[...current.units.keys()].filter(k=>!current.seen.has(k)).sort():[]
- const d:Decision={level,start,grade,choice,at,anchor:course.current.eligibleAt.id,carry}
+ const assigned=choice==='stay'&&course.reassessing?progress.decisions.find(d=>reassessment(d)==='assigned'):undefined
+ const anchor=assigned?assigned.anchor+':stay':course.current.eligibleAt.id
+ const d:Decision={level,start,grade,choice,at,anchor,carry}
  const decisions=combineDecisions(prefs.decisions,[d])
  return {...profile,prefs:{...prefs,updated:Math.max(prefs.updated,at),decisions}}
 }

@@ -1,0 +1,70 @@
+import {exercise} from './pair.mjs'
+import {exerciseOnce} from './exercise.mjs'
+async function setInitial(p:Page){
+ await p.getByRole('link',{name:'학습',exact:true}).click()
+ const level=(n:number)=>p.locator('.levels button').nth(n-1)
+ await level(4).click()
+ const modes=p.locator('.type-options')
+ const write=modes.getByRole('button',{name:'직접 영작',exact:true})
+ if(await write.getAttribute('aria-pressed')!=='true')await write.click()
+ for(const text of await modes.locator('button[aria-pressed=true]').allInnerTexts()){
+  if(text.trim()!=='직접 영작')await modes.getByRole('button',{name:text.trim(),exact:true}).click()
+ }
+ await button(p,'20개').click()
+ await level(1).click()
+ await p.getByLabel('어휘 수준').selectOption('6')
+ await p.getByRole('link',{name:'홈',exact:true}).click()
+}
+const pairSid=randomUUID()
+test('script with two separate client stores - only mocked RPC and synthetic user',async({browser})=>{
+ const {digests}=JSON.parse(readFileSync(path+'/manifest.json','utf8'))
+ const url='http://localhost:32919/'
+ const shared={...state(),dictionary:[] as unknown[]}
+ const clean=async(storageState?:any)=>{
+  const ctx=await browser.newContext({locale:'ko-KR',timezoneId:'Asia/Seoul',viewport:{width:1320,height:840},storageState,serviceWorkers:"block"})
+  const p=await ctx.newPage()
+  await p.route('**/*',async route=>{
+   const req=route.request(),address=new URL(req.url())
+   if(address.origin!==new URL(url).origin)return route.abort()
+   const key=address.pathname==='/'?'index.html':address.pathname.slice(1)
+   if(!Object.hasOwn(digests,key)||key.startsWith('restricted/')||req.method()!=='GET')return route.fulfill({status:404})
+   const types:any={js:'text/javascript',html:'text/html',css:'text/css',svg:'image/svg+xml',webmanifest:'application/manifest+json',png:'image/png'}
+   return route.fulfill({contentType:types[key.split('.').at(-1)!]??'text/plain',body:readFileSync(path+'/assets/'+key)})
+  })
+  await install(p,shared)
+  if(!storageState){
+   await requestCode(p,person.email,url)
+   await code(p)
+  }else await p.goto(url)
+  await expect(button(p,'설정')).toBeVisible({timeout:30000})
+  return p
+ }
+ try{
+  const signIn=await clean()
+  await setInitial(signIn)
+  await button(signIn,'설정').click()
+  await button(signIn,'지금 동기화').click()
+  await expect(signIn.locator('#account')).toContainText(/미전송 0건 · 최종 완료/)
+  const origin=new URL(url).origin
+  const member=(await signIn.context().storageState()).origins.find(o=>o.origin===origin)!.localStorage.find(v=>v.name==='dayling.member')!
+  expect(Boolean(member)).toBe(true)
+  await signIn.context().close()
+  const fixture={cookies:[],origins:[{origin,localStorage:[member]}]}
+  const a=await clean(fixture)
+  const b=await clean(fixture)
+  const events=new Map()
+  const ledger={get:(k:string)=>events.get(k),set:(k:string,v:unknown)=>events.set(k,structuredClone(v))}
+  const target={localid:release.id,release,verification:'fixture-only'}
+  const previous=new Date(Date.now()-86400000)
+  previous.setUTCHours(0,0,0,0)
+  const before={db:{today:0,attempts:0,initial:0,at_time:previous.toISOString(),filters:{types:['write'],level:1,grade:6,size:20,repeats:1,manual:true}}}
+  const pass={check:200,production:403,admin:403,dictionary:true}
+  const report=await exerciseOnce(target,ledger,before,pass,(step:any)=>exercise(a,b,release,step),()=>{})
+  expect(report.result).toMatchObject({before:0,onB:1,onA:2,reopened:true,isolated:true,pending:0,restored:true,mediaChecks:56})
+  expect(shared.dictionary).toHaveLength(0)
+  expect(ledger.get('progress').stage).toBe('complete')
+  expect(shared.requests).toBe(2)
+  await a.context().close()
+  await b.context().close()
+ }finally{for(const c of browser.contexts())await c.close()}
+})

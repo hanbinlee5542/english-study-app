@@ -24,8 +24,8 @@ it('counts each validated sense or sentence once across all eight levels',()=>{
  const entries=baseItems.flatMap(item=>(item.senses??[item]).map(s=>inSense(item,s.ko)))
  expect(entries.length).toBe(receipts.size)
  expect(entries.filter(i=>materialState(i)!=='verified'||receipts.get(unitKey(i))?.stamp!==contentStamp(i))).toHaveLength(0)
- expect(counts[0]).toEqual([983,1506,2985,2782,1844,1008,343])
- expect(counts.flat().reduce((n,total)=>n+total,0)).toBe(44340)
+ expect(counts[0]).toEqual([915,1584,2975,2782,1844,1008,343])
+ expect(counts.flat().reduce((n,total)=>n+total,0)).toBe(44760)
  expect(stages[0].current.areas.map(s=>s.skill)).toEqual([0,1,2])
  expect(stages.map(s=>s.grade)).toEqual([0,0,0,0,1,1,1,1])
  for(const stage of stages){
@@ -410,5 +410,5 @@ it('can deal every verified meaning and sentence exactly once across all 56 stag
    total+=unique.size
   }
  }
- expect(total).toBe(44340)
+ expect(total).toBe(44760)
 },30000)

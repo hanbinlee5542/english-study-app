@@ -13,7 +13,7 @@ loss|2|직장|명사|손실/적자/손해|비용이 매출보다 많을 때|The 
 loss|2|여행/일상|명사|분실/잃어버림|가방이 사라진 일을 신고할 때|I reported the loss of my bag.|가방 분실을 신고했어요.
 loss|3|취미|명사|패배/패전|경기에서 졌을 때|It was our first loss of the season.|이번 시즌 첫 패배였어요.
 loss|3|감정|명사|상실/사별|가까운 사람을 떠나보낸 상황|The loss of her father was hard for her.|그녀는 아버지를 잃고 힘들어했어요.
-tablet|2|기술/쇼핑|명사|태블릿/태블릿 컴퓨터/태블릿 PC/태블릿피시|화면에 직접 글을 쓰는 전자 기기|I take notes on my tablet.|저는 태블릿에 필기를 해요.
+tablet|2|기술/쇼핑|명사|태블릿/태블릿 컴퓨터/태블릿 PC/태블릿피시|화면에 직접 글을 쓰는 전자 기기|I read on my tablet.|나는 태블릿으로 책을 읽어요.
 tablet|2|건강|명사|정제/알약|가루를 눌러 둥글거나 납작하게 만든 약|The box contains twelve tablets.|상자에 약이 열두 알 들어 있어요.
 speaker|2|기술/쇼핑|명사|스피커/확성기|음악을 크게 들려주는 장치|Is this portable speaker waterproof?|이 휴대용 스피커는 방수가 되나요?
 speaker|2|학교/직장|명사|발표자/연사/연설자|청중 앞에서 이야기하는 사람|The next speaker is a local artist.|다음 연사는 지역 예술가예요.

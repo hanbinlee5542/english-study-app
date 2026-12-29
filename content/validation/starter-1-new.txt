@@ -82,7 +82,6 @@ base-first|처음으로|0|dvr0p7
 base-same|같은 것|0|17sbpu0
 base-right|오른쪽으로|0|f4nxzp
 base-left|왼쪽으로|0|1incwaz
-base-great|잘됐네요|0|ekfoh0
 base-fine|날씨가 화창한|0|2a9yoh
 base-pretty|꽤|0|y5k7nk
 base-strong|맛이 진한|0|qi7vse
@@ -178,7 +177,6 @@ base-band|띠|0|bef66h
 base-win|상을 받다|0|1ditnco
 base-kick|발차기|0|16zeivw
 base-goal|골대|0|1vef31f
-base-ski|스키를 타다|0|128iv44
 base-star|별 모양|0|a31gqd
 base-star|인기 스타|0|hulgxh
 base-pop|대중음악의|0|tdl349
@@ -208,7 +206,6 @@ base-mark|시험 점수|0|p8f360
 base-fat|통통한|0|movs69
 base-shake|셰이크|0|1xp9wdo
 base-bite|한입|0|1kow1zs
-base-okay|알겠어요|0|1j7y34
 base-this|이번|0|15ejta6
 base-these|이(가까이 있는 여럿)|0|kmym2y
 base-those|저(멀리 있는 여럿)|0|5kx0o0
@@ -267,15 +264,12 @@ base-upstairs|위층의|0|1seb9ki
 base-hurry|서두름|0|1ospuc2
 base-hang|널다|0|jds8ma
 base-chat|가볍게 이야기하다|0|1d3fddh
-base-swing|그네|0|1r0ef0v
-base-slide|미끄럼틀|0|1qpi5fc
 base-slide|발표 화면 한 장|0|8q5952
 base-italian|이탈리아어|0|sr0j9e
 base-zip|지퍼|0|xmb3ze
 base-telephone|전화를 걸다|0|l2demw
 base-magic|마법의|0|mr3krw
 base-husky|허스키|0|1pn3emu
-base-crown|왕관|0|10oa56g
 base-fishbowl|둥근 어항|0|1rszh26
 base-doggy|멍멍이|0|ih1j7t
 base-handshake|악수|0|9xgbzz
@@ -327,8 +321,6 @@ base-anytime|언제든지|0|1mfq65o
 base-forever|영원히|0|1uot5y5
 base-huh|뭐라고|0|jg7caz
 base-gosh|세상에|0|1y623bc
-base-alien|외계인|0|1f2skdp
-base-angel|천사|0|1v1qqo4
 base-done|다 끝낸|0|uma87a
 base-tokyo|도쿄|0|1ja8xfp
 base-atm|현금 인출기|0|11wx5ej
@@ -432,7 +424,6 @@ base-pinky|새끼손가락|0|1bsy7j8
 base-cracker|얇고 바삭한 과자|0|1epm46a
 base-lollipop|막대사탕|0|1qjrkvk
 base-wink|윙크하다|0|1caj7pq
-base-wink|윙크|0|ha6hci
 base-shoebox|신발 상자|0|16nv7tr
 base-granddad|할아버지|0|yf39af
 base-auntie|이모나 고모를 다정하게 부르는 말|0|ndhcny
@@ -442,9 +433,6 @@ base-pirate|해적|0|kuz78d
 base-superhero|슈퍼 영웅|0|19a30u3
 base-giant|거인|0|8160uq
 base-naughty|말썽을 부리는|0|1bze604
-base-yay|야호|0|18tzcnn
-base-yum|음 맛있다|0|1r1hmik
-base-yuck|웩|0|1pu6x0j
 base-miniskirt|미니스커트|0|1i6jhox
 base-necktie|넥타이|0|1nbrt39
 base-headband|머리띠|0|9mynse
@@ -459,7 +447,6 @@ base-dodgeball|피구|0|1teze44
 base-racer|경주 선수|0|1lduqwf
 base-ice-skate|얼음 위에서 스케이트를 타다|0|yelswc
 base-uh-oh|이런|0|yhp57
-base-goodnight|잘 자|0|1pmbtpd
 base-yucky|맛이 고약한|0|1inhrhm
 base-cowboy|카우보이|0|116igjs
 base-cowgirl|여자 카우보이|0|nescm2

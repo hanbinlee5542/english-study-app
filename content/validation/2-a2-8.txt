@@ -217,7 +217,6 @@ base-converter|변환기|0|adrgbi
 base-trolley|짐수레|0|xhcuau
 base-handrail|난간|0|1vrnxx
 base-aircraft|항공기|0|skk5wm
-base-jet|제트기|0|1vn43mj
 base-rebook|다시 예약하다|0|gbghcb
 base-duty-free|면세의|0|vl84yv
 base-first-class|일등석의|0|1pudsd7

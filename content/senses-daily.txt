@@ -22,7 +22,7 @@ text|1|학교|명사|글/본문/텍스트|책에서 읽는 내용|Read the text 
 text|1|기술/일상|명사|문자 메시지/문자|휴대폰에 도착한 짧은 소식|I got a text from my sister.|언니한테서 문자가 왔어요.
 text|2|기술/일상|동사|문자를 보내다/문자하다/문자 메시지를 보내다/문자 보내다|스마트폰으로 도착을 알리는 행동|Text me when you get home.|집에 도착하면 문자해 줘.
 clip|2|기술/취미|명사|짧은 영상/영상 클립/동영상 클립/클립/짧은 동영상/영상 일부|동영상의 한 부분|We watched a clip from the movie.|영화의 한 장면을 봤어요.
-clip|2|일상/학교|명사|클립/집게/종이 클립/서류 클립/종이 집게|종이를 묶어 두는 물건|I need a clip for these papers.|이 서류들을 묶을 클립이 필요해요.
+clip|2|일상/학교|명사|클립/집게/종이 클립/서류 클립/종이 집게|종이를 묶어 두는 물건|I need a paper clip.|종이를 끼울 클립이 필요해요.
 clip|3|일상|동사|집게로 고정하다/끼우다/고정하다|옷깃에 마이크를 달 때|Clip the microphone to your shirt.|마이크를 셔츠에 고정하세요.
 stream|2|자연|명사|시내/개울/시냇물/개천/작은 개울|산길을 따라 물이 흐르는 곳|We crossed a little stream.|작은 개울을 건넜어요.
 stream|3|기술/취미|동사|스트리밍하다/실시간으로 재생하다/온라인으로 재생하다|내려받지 않고 인터넷으로 영상을 볼 때|You can stream the movie here.|여기서 그 영화를 스트리밍할 수 있어요.
@@ -36,7 +36,7 @@ drive|4|감정/직장|명사|추진력/의욕/열정|스스로 목표를 향해 
 link|2|기술|명사|링크/연결 주소/하이퍼링크/웹 링크|클릭하면 다른 웹페이지로 이동|Tap the link in the email.|이메일에 있는 링크를 누르세요.
 link|3|사회/학교|명사|연관성/관련성/관계|두 현상 사이에 공통점이 있을 때|Is there a link between sleep and memory?|수면과 기억력 사이에 연관성이 있을까요?
 link|3|기술/사회|동사|연결하다/관련짓다/연동하다|별도의 두 서비스를 하나로 쓸 때|Link your account to the app.|계정을 앱에 연결하세요.
-feed|1|음식/자연|동사|먹이를 주다/먹이다/밥을 주다|배고픈 반려동물을 돌볼 때|It's my turn to feed the cat.|제가 고양이 밥을 줄 차례예요.
+feed|1|음식/자연|동사|먹이를 주다/먹이다/밥을 주다|배고픈 반려동물을 돌볼 때|I feed my cat.|나는 고양이에게 먹이를 줘요.
 feed|3|기술|명사|게시물 목록/피드/소식란|소셜 미디어에서 새 소식을 훑어볼 때|That video appeared in my feed.|그 영상이 제 피드에 떴어요.
 view|2|여행/자연|명사|전망/경치/풍경/조망|높은 곳에서 멀리 내다볼 때|The room has a view of the river.|방에서 강이 보여요.
 view|3|일상/사회|명사|견해/관점/의견/입장|논의 중 자신의 생각을 밝힐 때|In my view, we need more time.|제 생각에는 시간이 더 필요해요.

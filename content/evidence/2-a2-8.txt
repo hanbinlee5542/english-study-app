@@ -6,70 +6,70 @@ base-spaceship|우주선|xSE8SlHpK0ryuj8p
 base-alphabetical|알파벳순의|4DQjNUUQ7NhkZtot
 base-roman|로마의|0hNYm6DcxL5izMj9
 base-site|사이트|-TEAXG29rbnbsWXP
-base-site|현장|heP5lj6z5aMyjWER
+base-site|현장|JwOaIuRX0buWXLMI
 base-tech|기술|WcGrXqYz27QicniP
 base-same-day|당일의|PRTGOkoKfk5Tri30
 base-first-time|처음인|Z_ES6NsOKlmcctLy
 base-alcohol|술|0Bnz1epsc-O7LuSv
 base-flip|뒤집다|FYcK7hfXK5Ya3LB0
 base-bow|인사|o6TnEQTjNpWskFao
-base-bow|절하다|u-4AzvGFzhDqgufS
+base-bow|절하다|nl_4NpL7Up4oG-gw
 base-whistle|호루라기|kNxS4XjH4MzHzgXT
 base-whistle|휘파람을 불다|UOSUEVWmc1UXH8ZD
-base-teammate|팀 동료|GLW1Je5pteZzoSqk
+base-teammate|팀 동료|YlpH-hBpKhnSkh5r
 base-boxer|권투 선수|lg5LxibPegkEKAbk
 base-drummer|드럼 연주자|UTl6EzzzjHZewGIJ
 base-climber|등반가|CZqZqduJ0mreKqwM
 base-black-and-white|흑백의|WLNvUCQ25ZsSVSId
 base-tune|곡조|EhcmVeMikrImdF4p
-base-blues|블루스|f6Pec2k1cwAYw-nm
+base-blues|블루스|ZDu0EV-Hc-KfKz_K
 base-reggae|레게|EUbrEsodSQUVsGhJ
 base-rap|랩|naJWJWGpK76w2dKV
 base-hip-hop|힙합|2do-t-CIBjYjW_w7
 base-duet|이중창|QxiJTbh-NAmBIzzH
 base-duo|두 사람으로 이루어진 팀|0kAGjPUX3HvSD-Zp
-base-solo|독주|krukFKiFRxDm0BAS
+base-solo|독주|tJYH1Cz1GYRfJykO
 base-solo|단독의|uWB8Bw61NVUFlJvn
 base-performer|공연자|miH3fbdL4srPejwK
 base-rapper|래퍼|cQBLwJsO2GOfMfcu
 base-guitarist|기타 연주자|QPBzaRsszhdsBykF
-base-pianist|피아니스트|ia2mxorfaBAJcYMU
-base-flute|플루트|fiFfelUHvlrQ2D-O
+base-pianist|피아니스트|IhAr5UURMN3k1evU
+base-flute|플루트|b63ninYeIT_78CXX
 base-trumpet|트럼펫|52nePc4_SBrD5laA
-base-saxophone|색소폰|vuOJKukyBLU0s9y0
-base-cello|첼로|iEEDyoqj3J1Pw-Cm
+base-saxophone|색소폰|fzlOi6uk3JWrq_N6
+base-cello|첼로|cmZj_fH9XsoxgOx-
 base-harp|하프|XQ4gjaHK7qD00boW
 base-pedal|페달|DZIU2YgKqvK61-WP
 base-catchy|귀에 쏙 들어오는|vCk6-IA-OrR19ak7
-base-talented|재능 있는|AzA3IrBDwuEn2fXk
+base-talented|재능 있는|8Tx3EfuzuetGEfsi
 base-hum|흥얼거리다|NJapg3FAhCOuOfpi
 base-ballerina|발레리나|mUNQzUveB9JkXaXe
-base-booth|부스|GKN97vXxXcETaUmk
+base-booth|부스|l7gWA0M3Bz4qacRP
 base-carnival|축제|TZmTcUIu2dtvGdbV
 base-applause|박수|khFO2p7eZMrs0uCM
-base-comedian|코미디언|FqMxObzHP07STyE8
+base-comedian|코미디언|AKH26Kxgm5ydUj1v
 base-magician|마술사|9eWsZ-0dBeKzWsJG
-base-showtime|공연 시작 시간|Uj7wKHiK0yO-PJC8
+base-showtime|공연 시작 시간|sKfTAY9NhGCHHDJ_
 base-autograph|사인|1VBpDCzo_LOBnvoK
-base-fright|놀람|i4Kmiv7HvznCQ8Jp
-base-sold-out|매진된|lmInyFYLq8C1m_Sk
-base-graceful|우아한|AHq2P2sVbIdpC2nm
+base-fright|놀람|iu5lB4wDcGG7dH9u
+base-sold-out|매진된|cxCM77sm_qu7HWW_
+base-graceful|우아한|pmtB6m10JIhDMI6j
 base-makeup|화장|xG3qosZwG_0q_TrN
 base-villain|악당|lKWiyitBvSYbzLFp
 base-romance|연애|qmSVsJ6g9uevm15U
-base-thriller|스릴러|Y4g-ovS5ikyNOpxy
+base-thriller|스릴러|v-v_hkzoLwG13xtq
 base-sitcom|시트콤|HmStn5yN5kclzxb_
 base-trailer|예고편|jxnZtEJYQir9hXxK
 base-soundtrack|영화 음악|FviUOs9kAxEhYZcT
-base-fame|명성|IdcTfKgrT4P6Q-So
-base-imagination|상상력|lY9DMtObbUMEVl4T
+base-fame|명성|YjSMZasickdrBZj7
+base-imagination|상상력|qD1zV3R_lMVTmh_q
 base-legend|전설|Jb0wsKwLDbrA7O_z
 base-animated|애니메이션으로 만든|VsFVBkyl9ImaTk-C
 base-shot|사진|5cTKzBQ-TaQdSsvE
 base-shot|슛|tuvr6pvWO-BG9vR6
 base-shot|주사|TZoklOB3AT1ou82-
 base-firework|불꽃|LsEXrDa9UAmmvIsC
-base-loudspeaker|확성기|pPDl95SCe5ByhYPw
+base-loudspeaker|확성기|HHIHujsjC3qKFp8M
 base-lighting|조명|QhLNHjJ8BcLD_uKx
 base-sailing|요트 타기|g9WzrDhh71ZXJbN6
 base-rowing|조정|ri6g0lm559BcivI_
@@ -84,26 +84,26 @@ base-cheerleading|치어리딩|CKzwemR_27li-iEO
 base-snorkeling|스노클링|eVrVwyrG0YH3-gEW
 base-sledding|썰매 타기|d-Tw5ahBxwmdW1ng
 base-aerobics|에어로빅|T1Nnr3ilJRi0mrIJ
-base-ping-pong|탁구|pOuVMakrKTX263Uu
+base-ping-pong|탁구|6A2_-TOPAtxjs2o-
 base-goalkeeper|골키퍼|rnieame7W2HZYHMS
-base-goalie|골키퍼|q012-5zIHpu6J7Br
+base-goalie|골키퍼|xkx4FvDO8K1qWq-U
 base-defender|수비수|TyJWLXfAZESY37RS
-base-striker|공격수|UMJu1o91KzsZDEJp
+base-striker|공격수|p5IXPv4v-QA27mkY
 base-catcher|포수|pbbSToomxcmtDTkS
 base-scorer|득점자|Tp4Mj8z5L8p1ApY9
 base-pro|프로 선수|pGITQttf4w5u9BY4
-base-wrestler|레슬링 선수|sisPmLPYf2QcIy6w
-base-gymnast|체조 선수|nVPGMGb17SMXyn6s
+base-wrestler|레슬링 선수|6zdVBt8gZg6xJMHT
+base-gymnast|체조 선수|Ltgc8yH-HapiAz0o
 base-snowboarder|스노보드를 타는 사람|d0Cp_D6Lswi9YyWZ
-base-skateboarder|스케이트보드를 타는 사람|ISWIEbAuH9sWsW3y
+base-skateboarder|스케이트보드를 타는 사람|5RcrT0_GV8w28Eo0
 base-cheerleader|응원단원|Jy_eHjRrD4bAtc52
 base-semifinal|준결승|_C1eTFCVxiniefT7
 base-trophy|우승컵|uYx58sYr7KXNp5i8
-base-scoreboard|점수판|-VKVxOD_t5R-wLh7
-base-ranking|순위|1a9z9_nssSG65851
+base-scoreboard|점수판|VgM-1LYXSH9j5i_9
+base-ranking|순위|t6YbHI_gulxCddee
 base-halftime|하프타임|ZTk-3HP5tQa8Va1c
 base-foul|반칙|Mecy4OkjY24OQ0Fz
-base-inning|이닝|N-owWepjM-Co22zI
+base-inning|이닝|MXBADlVkVzY6AyBE
 base-comeback|역전|7OYa12zabxcmDADL
 base-dribble|드리블하다|2qAuoBUQTLDtwkA4
 base-sprint|전력 질주하다|4KO-l2RA3nXAcJe6
@@ -111,7 +111,7 @@ base-hoop|농구 골대의 링|Gvh6galfSRTIr-tg
 base-puck|아이스하키 퍽|ri4kaYCi2DDZkWN-
 base-goalpost|골대 기둥|LgRlIIPj1AH_0Iao
 base-trampoline|트램펄린|gDMCPohhqCLxWT33
-base-stopwatch|초시계|88cHveC_TG0Rg66i
+base-stopwatch|초시계|chfEJrtR7PB6XP8_
 base-skatepark|스케이트보드 공원|lo_f-UUWzHYk5Xdg
 base-swimwear|수영복|jHNJpMlKy_W0toEw
 base-snorkel|스노클|PJF9_qiITTjgPtTg
@@ -132,70 +132,70 @@ base-gymnasium|실내 체육관|TKwBaLuR3KMP6B8q
 base-highlighter|형광펜|5FXBSCW7WN29zTvQ
 base-handwriting|손글씨|jjF453me5OMzrVsz
 base-notepad|메모장|45FfQpW9eLnK4M6m
-base-elementary|초등학교의|Up3szd9So34aVYf5
+base-elementary|초등학교의|AKgy_9pNrS0v9_lD
 base-odd|홀수의|jmTqmdcks1zS-2Or
 base-consonant|자음|JcIYKnhoB6ry5fR1
 base-pronoun|대명사|22sFH_iKtLf0eeM-
 base-plural|복수형|WU3HzMkqHc2IVf2H
 base-singular|단수형|5Ua-0pOB3O4MaTpV
 base-dictation|받아쓰기|z0sTnkiqHJMpNhQp
-base-uppercase|대문자의|8Oh_6h2LxG430Rc4
+base-uppercase|대문자의|058tQPs_6kcnjedG
 base-lowercase|소문자의|80qTLVB0PO8xdZCd
 base-thirteenth|열세 번째|EXHL305vqk-6YczP
 base-fourteenth|열네 번째|ZDpDryB-jF2m2m0z
 base-fifteenth|열다섯 번째|oF9pLb7L2sBjzc-G
 base-sixteenth|열여섯 번째|czlEPfg_40edvO51
-base-seventeenth|열일곱 번째|uvfERawmEBeGB1g7
-base-eighteenth|열여덟 번째|5PvPfe6CwSDP2_Gx
+base-seventeenth|열일곱 번째|XDxFCGp_7rymu8fw
+base-eighteenth|열여덟 번째|shESEmswLk5bUTcI
 base-nineteenth|열아홉 번째|Zk3JOnZjjvvii39G
 base-twentieth|스무 번째|HXPC0qqDsTgUOlfC
 base-thirtieth|서른 번째|yzLItMmc-4Jf8Tra
 base-refill|리필|EmT92tbTem2LW4sq
 base-refill|다시 채우다|twSyhPMbgtEKWCQJ
 base-takeout|포장 음식|7v5L69vB-AFU2r13
-base-potluck|각자 음식을 가져오는 모임|yrEWugNlzgJa27Um
+base-potluck|각자 음식을 가져오는 모임|EUby1y8JaROLWe3S
 base-combo|세트 메뉴|WLNvp_uSK5peckZd
-base-drive-through|드라이브스루|dLJGFSArCvonnpJi
+base-drive-through|드라이브스루|LsTttcDFO73n3tBm
 base-deli|즉석 식품점|MVF-Qq1uSOCAzCP3
 base-steakhouse|스테이크 전문점|W9Apfu6Pv5LcYnJ5
 base-tumbler|텀블러|SWt9jQ4Lp55zpStj
 base-mocha|모카|Sm-eiX2Ap724zVjk
-base-caramel|캐러멜|Gl7HKXCIHwydgaXP
+base-caramel|캐러멜|6muzV9qdhkRKL16-
 base-caffeine|카페인|9R3sXJlUmCLjuYYS
 base-thirst|갈증|BjFHQLfARtpu9ZYN
 base-kale|케일|gfhwPgRfesREPxsJ
-base-chickpea|병아리콩|YPNe__4j0gG1P4Wi
+base-chickpea|병아리콩|yUlYlzZ_oA_n3rNm
 base-mandarin|귤|RaAgvt-GyVDwWe-I
-base-papaya|파파야|xR1ibXVjamPxh5py
+base-papaya|파파야|Yls3HBhw9zkkVpTS
 base-guava|구아바|m3GGwKyDXtM3Mwas
 base-unripe|덜 익은|l0AaEhgthQDhacGP
 base-overripe|너무 익은|2BNngZhu9nALlgE-
-base-homegrown|집에서 기른|Z0mqqW115ZSSmxJU
+base-homegrown|집에서 기른|xLEvkjoEQ2Br2FbN
 base-cod|대구|8U30AZiepy3X11jg
-base-trout|송어|BWTtkKzDSwGldk6s
-base-mackerel|고등어|uxUNvdOQQtZDAhvS
+base-trout|송어|-OxITlhuW98DZp5k
+base-mackerel|고등어|pmWkcUXbQgR9R8Kq
 base-oyster|굴|3uqJvz7ovHYgZcLU
 base-clam|조개|MdBFPfUABtyR9Ri6
 base-kelp|다시마|PefEGM-W7OkKlwcu
 base-undercooked|덜 익힌|Lds4mt8TP9e96nVb
-base-overcooked|너무 익힌|4YAEVHE33U9aesoJ
+base-overcooked|너무 익힌|ya5UnE9kA8LniQbh
 base-coleslaw|코울슬로|2RBF8lgE0gJXfZIi
 base-porridge|죽|Xor85nz-4FQpdb0Z
 base-udon|우동|NxeqZZ6bFSo9aUBh
-base-sashimi|회|aJ0XVfIDcwLWe3Hj
+base-sashimi|회|bV1sf0F1rdrw4yBv
 base-wasabi|고추냉이|bQ7DinqIVArjIrEh
-base-tempura|튀김|CSiYJPBfaInjCIAn
+base-tempura|튀김|-lanCiZwqzXaSM5V
 base-nacho|나초|bXrW5pI8mQDvNAwI
-base-quesadilla|케사디야|ghnmyi3RUEmkDrY4
+base-quesadilla|케사디야|L1HJM_pXg10xTQAm
 base-kebab|케밥|9k8iu-wOVI59S1Po
-base-risotto|리소토|KR3friJNNlmjL1aC
-base-pesto|페스토|IjRwaan72GFeO05b
+base-risotto|리소토|zizaW5wx1QL0OuKl
+base-pesto|페스토|YoZkyEYkfDpyr4Cp
 base-parmesan|파르메산 치즈|RpDelEOp-nR9b2uU
 base-mozzarella|모차렐라|aNpqX8IBMjYR_MOu
 base-cheddar|체더치즈|OkcCXqu1492zihZM
 base-sorbet|소르베|qr5Pp4Qq4R7ATcKi
-base-marshmallow|마시멜로|_iD7oZQYbUeh9YiO
-base-cookbook|요리책|3A-zLxEUoyU-SlfT
+base-marshmallow|마시멜로|7T2tl413QKH8xgBb
+base-cookbook|요리책|WvH8xTD07-UFvf5W
 base-opener|따개|nBYQFq48f4e_nlHM
 base-grinder|분쇄기|TndHfrMRpGjHA8DO
 base-cork|코르크 마개|iD24s-5isv51OKM0
@@ -210,20 +210,19 @@ base-e-ticket|전자 항공권|ZV_4LSDI8aiDh-0G
 base-cancellation|취소|42YsOJ1olUvmjtPV
 base-identification|신분증|FHfLWuNWv0ljsWnB
 base-toiletries|세면도구|fUA4gu78Eo6tLK2a
-base-cosmetics|화장품|6-F_ZE-GAzB3PPFi
+base-cosmetics|화장품|iF4V2ij4HIayFIHg
 base-converter|변환기|BI7Hag6U0FWmnCK4
 base-trolley|짐수레|w0ux_el6OP6-ezBG
 base-handrail|난간|iAkhUqNyw97-psCO
 base-aircraft|항공기|YKB514fG8zEXct4O
-base-jet|제트기|LzxQpKT3O9ELGLxT
 base-rebook|다시 예약하다|lxMc95CI-UAWnC9H
 base-duty-free|면세의|J8ovuOzuOzrjYnV8
 base-first-class|일등석의|QynonLCaYJ0bMdS-
-base-cashless|현금을 쓰지 않는|CsmtKVd3PtGAQOaP
+base-cashless|현금을 쓰지 않는|vy-OlR3CF56DOFk4
 base-contactless|비접촉식의|wQh7-gyhswd3LXpc
 base-prepaid|선불의|D3LK4GfKKtCR0-9-
-base-hideaway|한적한 은신처|9r26_mJRYCCSYfxq
-base-guesthouse|게스트하우스|fCdA7uCtorVo3SMQ
+base-hideaway|한적한 은신처|tA4rxXEtnlixpN08
+base-guesthouse|게스트하우스|iWCoCmUXLUAeScsV
 base-homestay|홈스테이|orgHngpzPALDWYg-
 base-housekeeping|객실 청소|QEa0ZvEmfvM_QjAw
 base-bathrobe|목욕 가운|_3e26-oZKAHRkePG
@@ -231,30 +230,30 @@ base-hairdryer|헤어드라이어|EBuLhafPRZ1ol6kM
 base-minibar|미니바|Yo5BDDGRJ4jCOIRV
 base-doorman|도어맨|McS1UDFBZX9KADVD
 base-bellhop|호텔 짐 운반원|_BMwudKOZMFb9aJP
-base-deluxe|고급의|I-I139DbHobqJqVz
+base-deluxe|고급의|oUudD9s-DDUBmQBD
 base-nonsmoking|금연의|KvTrFgNjI4qtfoAf
-base-nightly|1박당의|R4-epgbT1p6Rf5g8
+base-nightly|1박당의|OSBJUhmdJS6WfviK
 base-timetable|시간표|GQH9DkIrwpeupeqP
-base-metro|지하철|7dQZpPwo4RFH8hUD
+base-metro|지하철|XkcYiyi2JombEyrD
 base-railroad|철도|FgQHT3ZTWsppvrvj
 base-streetcar|노면 전차|7zLlX_4iSJ-fdjzg
 base-minibus|소형 버스|EOK4ogq02y1M8dr5
 base-motorbike|오토바이|EGyKNbVtJg8GZG6j
 base-crossroads|교차로|mTZdoB6m7Ne5KjUW
 base-avenue|대로|OKUICdAI_6EIzFUk
-base-freeway|고속도로|8fYAujLS1Jv0hi5P
-base-expressway|고속도로|fVbG76FWGytNKS22
-base-roundabout|회전 교차로|iNn7jg4gsmw1vOzF
+base-freeway|고속도로|ZvHeaJBFIFtK2PB1
+base-expressway|고속도로|oVMFJ_5bhXl8Y17v
+base-roundabout|회전 교차로|pa-Dp5fM15pUnWVV
 base-briefcase|서류 가방|B5sdZaUuvhUGJMkK
-base-zone|구역|YJR6up9voUgCcimW
-base-underground|지하의|h59MBeDjIoXTuJfC
+base-zone|구역|4U0oRSDZ3yInmzmD
+base-underground|지하의|2419OSn0oK8UVrpM
 base-high-speed|고속의|Rds7gVTLJpDT2dLy
 base-uptown|도시 북쪽으로|5daknYLvBJX7gzRv
 base-northeast|북동쪽|LPpOUXXrGUGnj5Mt
 base-northwest|북서쪽|tfa1rKz3W2h_QnaC
 base-southeast|남동쪽|Edq4h8DRStPLtGor
-base-southwest|남서쪽|lD9GJUsN52CP2da1
-base-getaway|짧은 여행|-uUoWz6Pzo7HEpOS
+base-southwest|남서쪽|DNybo3KQiBEntIdH
+base-getaway|짧은 여행|BMurDrPKDEy6IdGR
 base-reunion|재회|qCc_p8F4d5VcoKM2
 base-staycation|집 근처에서 보내는 휴가|GdHDi78Jci_vfXin
 base-backpacker|배낭여행객|KfKr3amZpAF5T6-A
@@ -265,24 +264,24 @@ base-phrasebook|회화책|SF_nED79S_QZA_x4
 base-pickpocket|소매치기|76ZX1r2U4sRVuMim
 base-belongings|소지품|WN0vQMo5eXC1Dxrz
 base-valuables|귀중품|MHo_KEIqOl1u58IG
-base-relaxation|휴식|NpIk4C6EIBZ3LE1M
-base-recreation|여가 활동|F7Elp1SZC0t8Do3d
+base-relaxation|휴식|FAQNJJJOgVCLWIbL
+base-recreation|여가 활동|P-q_5-9hxZK2YQ5P
 base-unplanned|계획에 없던|HX4kXdOJ-Ahnhr3U
 base-petrol|휘발유|6dtDShp2_LfgSMuR
-base-diesel|경유|2aZ2aUe89cA8vezB
+base-diesel|경유|zzQfuqpjoTYxe8JQ
 base-pump|펌프|ZvmLpHX_1R4D3dyN
 base-windshield|자동차 앞유리|A0tj2IE_50_5M0sd
 base-airbag|에어백|f3p-xCuikOH6DguT
 base-bumper|범퍼|VQCeVprSIKiWPTmX
 base-headlight|전조등|lfMaM10DArcW5FZF
-base-minivan|미니밴|moVhzmcbBIwXoAfT
+base-minivan|미니밴|MFXv6zwVtJFk9Ynj
 base-sedan|세단|_mjTqHZnC-xaFc5t
 base-breakdown|고장|BBWMM7zZPTzH2QJP
-base-automobile|자동차|pPVi-ahKMs-DsUrN
+base-automobile|자동차|U3DV_Zq1bK72mJ33
 base-tow|견인하다|jZ1GkyFSVMVHX75x
 base-yacht|요트|Zi0cR2A6GMzK7YQn
 base-raft|뗏목|k3O9B-i3SXoAgmzt
-base-lifeboat|구명정|FXQkMk-GIBjh5eZ_
+base-lifeboat|구명정|BYNakgqrfRpBJmbV
 base-motorboat|모터보트|msiArOxXp5w5rKRX
 base-speedboat|쾌속정|POMJq7onW6el0h1r
 base-seasick|뱃멀미하는|eRm22y1sg5fpJNqH

@@ -1,25 +1,22 @@
 base-little|조금의|2XRCQLzyldgH9kVD
-base-usually|보통|N_F6C3KyUWJomeP-
+base-usually|보통|0eWOnX3ejgIjIAdN
 base-never|결코 안|ZfzlndyNp_kcE7ZA
 base-already|이미|HgVJXr7khro_E7Q6
-base-just|단지|pmQdSH8wZEIHI4Kp
-base-too|역시|_gUQQviz7ouLfYf0
-base-die|죽다|ppW9Gs7wb10GV0Pk
+base-just|단지|9CYB3LdVDigWFg1U
+base-die|죽다|F1uKwHkFsZp8Yrj5
 base-explain|설명하다|jEI9N3xxj0m9oZM8
 base-fall|떨어지다|A9VHM5wPdHlrBlke
 base-hope|희망|RawKmxQpGLT8iTJc
 base-pass|패스하다|8ukZxaSWRuQE0EbG
-base-pass|건네다|JP5ERfgfgeMk1EzZ
-base-deep|깊은|h1gDX0T_LlSEmsIP
 base-dry|건조한|G_JkaIrubyfqr8UN
 base-dry|말리다|h2O7relUzZDcDVt0
-base-famous|유명한|gVngbDTewj6r0EYH
+base-famous|유명한|mffVHRCj9i27Sadz
 base-near|가까이|mK50U7BVi2Rpn2J0
 base-orange|주황색의|rrk_akYa78P8Zqtz
 base-dish|접시|IJj87bmOm5bIN5Ns
 base-waitress|여자 종업원|_jg03quvgliAyu8G
-base-beer|맥주|SGAfVtHLwU0wwQwI
-base-wine|와인|0jdJ3atjaumJ3Xfm
+base-beer|맥주|gX-mTVcjepkhnCIZ
+base-wine|와인|GsIC9BJpCIWTcG6M
 base-can|~해도 되다|6ORspDMoFQKS8c8-
 base-popular|인기 있는|8oyQv_AWTvyvcZJb
 base-customer|고객|H9rZRP5CNsCVE2qo
@@ -43,23 +40,23 @@ base-capital|수도|49bFYAN5Nhe0L1Ks
 base-church|교회|nNhMR_1wGcohtvvU
 base-rest|휴식|-W08WBw7uwAkpnrc
 base-rest|나머지|e-WfiSlSXjhcakM5
-base-officer|경찰관|IaYD0YXw_OdUrsxe
+base-officer|경찰관|-cqhHm2oJnYomON7
 base-game|경기|Q0NHFonBk9qdFnyW
-base-volleyball|배구|hwo9_fzc69lugtU7
+base-volleyball|배구|hQrbqHc2OTpArYi-
 base-race|경주|-m4cY5DPoM-ILh3E
 base-video|동영상|dLWJJtM80VkrAjBu
 base-concert|공연|Jpiyfuzb1ysk-98D
 base-actress|여배우|rSRQwd-xxhgXCxv9
-base-writer|작가|8meBk9COyz9z801I
-base-runner|달리기 선수|0boEfWfapwuTPL7e
-base-reader|독자|eEdeuuYDeTgV9-ty
-base-bead|구슬|_1530pV9aOcaiDtW
-base-exercise|운동|Igdvf6l8NVol1NVP
+base-writer|작가|SzWUFzmaJTF1RrCC
+base-runner|달리기 선수|CqfdwrrnkiH03Yo2
+base-reader|독자|FZVqN0C5jgg6I4D4
+base-bead|구슬|-7LQ8xFxScn5QQQy
+base-exercise|운동|vvK7M_-KETmJYE1c
 base-field|들판|_oFecG4fdZMexOt_
 base-newspaper|신문|gqi4XEyM86xnmD_a
-base-rock|바위|KfnbRBbKl1zNvAFL
+base-rock|바위|sSf8Ye_DE7llSlC9
 base-boring|지루한|grQcqHwJSqy0_Z6Q
-base-dictionary|사전|FgpGIuOh0MZQOoYw
-base-exam|시험|z3dveqU4m-WgMrX8
+base-dictionary|사전|JkyuX8Ega2CjYSA4
+base-exam|시험|179Z8M3etYybEmHd
 base-text|문자 메시지|514nUKyo3LXGuDLk
-base-bookstore|서점|iftRrovX-Ypvb4Hs
+base-bookstore|서점|nWGITvGwSuc6yHtB

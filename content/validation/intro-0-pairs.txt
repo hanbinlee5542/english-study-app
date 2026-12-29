@@ -1,0 +1,422 @@
+# 뜻 단위 검증 기록
+@0
+base-intro-good-morning|좋은 아침이에요|0|1h5ocl0
+base-intro-good-morning-sentence||0|1sc4iaf
+base-intro-good-night|잘 자요|0|ovwqr0
+base-intro-good-night-sentence||0|1pm776w
+base-intro-hi-there|안녕, 반가워|0|axhzb0
+base-intro-hi-there-sentence||0|17g9qy5
+base-intro-thank-you|감사합니다|0|ij2b5d
+base-intro-thank-you-sentence||0|g3htqy
+base-intro-me-too|나도 그래|0|n5akkf
+base-intro-me-too-sentence||0|4rs4be
+base-intro-yes-please|네, 주세요|0|l7gcry
+base-intro-yes-please-sentence||0|wb3f6g
+base-intro-no-thanks|아니요, 괜찮아요|0|xt5ek9
+base-intro-no-thanks-sentence||0|1iddanr
+base-intro-see-you|또 봐요|0|3d38kc
+base-intro-see-you-sentence||0|1fica1n
+base-intro-bye-for-now|그럼 이만 안녕|0|ek430z
+base-intro-bye-for-now-sentence||0|1m7i0wm
+base-intro-hi-mom|엄마, 안녕|0|6y18aa
+base-intro-hi-mom-sentence||0|g7fbam
+base-intro-good-evening|좋은 저녁이에요|0|ssyqoe
+base-intro-good-evening-sentence||0|ffueqa
+base-intro-say-hello|안부를 전해요|0|1llu6xc
+base-intro-say-hello-sentence||0|1ev72i
+base-intro-nice-to-meet-you|만나서 반가워요|0|pkkldn
+base-intro-nice-to-meet-you-sentence||0|gx3ra6
+base-intro-how-are-you|어떻게 지내요|0|1muspbk
+base-intro-how-are-you-sentence||0|t6euq9
+base-intro-i-m-fine|저는 잘 지내요|0|swb9k5
+base-intro-i-m-fine-sentence||0|zzx8i2
+base-intro-you-re-welcome|천만에요|0|f410fh
+base-intro-you-re-welcome-sentence||0|5sio1v
+base-intro-excuse-me|실례합니다|0|ii8dcb
+base-intro-excuse-me-sentence||0|1a7di5s
+base-intro-after-you|먼저 가세요|0|1chkxej
+base-intro-after-you-sentence||0|16ulazp
+base-intro-come-in|들어오세요|0|tzcsr9
+base-intro-come-in-sentence||0|1t1c9q7
+base-intro-sit-here|여기 앉아요|0|eepqco
+base-intro-sit-here-sentence||0|38xd5y
+base-intro-a-happy-face|행복한 얼굴|0|zjn8qj
+base-intro-a-happy-face-sentence||0|1ptampm
+base-intro-a-sad-song|슬픈 노래|0|1rc7zxg
+base-intro-a-sad-song-sentence||0|iou24f
+base-intro-i-m-sorry|미안해요|0|jp5544
+base-intro-i-m-sorry-sentence||0|trxitb
+base-intro-it-s-okay|괜찮아요|0|i00uzn
+base-intro-it-s-okay-sentence||0|1cdi9xs
+base-intro-well-done|잘했어요|0|4xoe72
+base-intro-well-done-sentence||0|1ck8b0j
+base-intro-good-luck|행운을 빌어요|0|i194rj
+base-intro-good-luck-sentence||0|1bow68d
+base-intro-i-love-you|사랑해요|0|1xkag9k
+base-intro-i-love-you-sentence||0|1smp3jo
+base-intro-very-funny|아주 웃긴|0|1s6bndv
+base-intro-very-funny-sentence||0|12v9tdz
+base-intro-so-cute|정말 귀여운|0|c0ex25
+base-intro-so-cute-sentence||0|pgvdm8
+base-intro-a-big-smile|활짝 웃는 미소|0|bzrzdq
+base-intro-a-big-smile-sentence||0|1fsbzbq
+base-intro-i-m-ready|나는 준비됐어|0|101h1ns
+base-intro-i-m-ready-sentence||0|1x86hl5
+base-intro-not-yet|아직 아니야|0|cq3wyd
+base-intro-not-yet-sentence||0|ai4yty
+base-intro-of-course|그럼요|0|537kir
+base-intro-of-course-sentence||0|5apa0c
+base-intro-all-right|알았어, 좋아|0|1nz10py
+base-intro-all-right-sentence||0|f7x0qd
+base-intro-oh-no|이런, 어떡해|0|1a8yft3
+base-intro-oh-no-sentence||0|zcdac5
+base-intro-i-like-it|그게 마음에 들어요|0|jn2tai
+base-intro-i-like-it-sentence||0|movpnu
+base-intro-no-problem|문제없어요|0|1vegjrh
+base-intro-no-problem-sentence||0|gnwfpg
+base-intro-have-fun|재밌게 놀아요|0|k6pphe
+base-intro-have-fun-sentence||0|cfbn7o
+base-intro-be-happy|행복하세요|0|1z8ku6
+base-intro-be-happy-sentence||0|lrxhbw
+base-intro-don-t-cry|울지 마|0|qrfvfb
+base-intro-don-t-cry-sentence||0|at25mw
+base-intro-a-red-pen|빨간 펜 한 자루|0|1pkkn6j
+base-intro-a-red-pen-sentence||0|s0doyl
+base-intro-a-blue-book|파란 책 한 권|0|myw3kn
+base-intro-a-blue-book-sentence||0|zasncj
+base-intro-two-pens|펜 두 자루|0|nojjgk
+base-intro-two-pens-sentence||0|1cknnzb
+base-intro-one-more-book|책 한 권 더|0|ewgjsp
+base-intro-one-more-book-sentence||0|1rsy3m7
+base-intro-three-bags|가방 세 개|0|1tdx80k
+base-intro-three-bags-sentence||0|k755h1
+base-intro-a-big-box|큰 상자 하나|0|7ouuhq
+base-intro-a-big-box-sentence||0|1hrv7i4
+base-intro-a-small-desk|작은 책상 하나|0|no2u7m
+base-intro-a-small-desk-sentence||0|1kyen9v
+base-intro-in-class|수업 중에|0|9d2324
+base-intro-in-class-sentence||0|e8hy70
+base-intro-look-here|여기를 봐요|0|14q2hh9
+base-intro-look-here-sentence||0|y0ttmn
+base-intro-my-name|내 이름|0|1pp9u9p
+base-intro-my-name-sentence||0|1p1d65v
+base-intro-stand-up|일어서세요|0|1x0ytf0
+base-intro-stand-up-sentence||0|1hp78gq
+base-intro-sit-down|앉으세요|0|16ovodt
+base-intro-sit-down-sentence||0|k6ljzk
+base-intro-read-this|이것을 읽어요|0|124m6ph
+base-intro-read-this-sentence||0|u16gg
+base-intro-write-your-name|이름을 쓰세요|0|1m0v681
+base-intro-write-your-name-sentence||0|1r8vfih
+base-intro-your-turn|네 차례|0|5rnmwx
+base-intro-your-turn-sentence||0|1n7y6iu
+base-intro-my-turn|내 차례|0|ks16aw
+base-intro-my-turn-sentence||0|mxn5va
+base-intro-a-new-pencil|새 연필 한 자루|0|ytjifa
+base-intro-a-new-pencil-sentence||0|1v5nz39
+base-intro-an-eraser|지우개 한 개|0|ctewg3
+base-intro-an-eraser-sentence||0|1b38ctd
+base-intro-some-paper|종이 조금|0|v02c1r
+base-intro-some-paper-sentence||0|fqm82d
+base-intro-some-glue|풀 조금|0|1jvh9qb
+base-intro-some-glue-sentence||0|1yarrkh
+base-intro-two-apples|사과 두 개|0|1a5f9r3
+base-intro-two-apples-sentence||0|16szx31
+base-intro-a-banana|바나나 한 개|0|8nug42
+base-intro-a-banana-sentence||0|16he981
+base-intro-an-egg|달걀 한 개|0|dna905
+base-intro-an-egg-sentence||0|12acapi
+base-intro-some-rice|밥 조금|0|13i5p23
+base-intro-some-rice-sentence||0|1guayxa
+base-intro-cold-milk|차가운 우유|0|jqiaci
+base-intro-cold-milk-sentence||0|1fix46q
+base-intro-hot-tea|뜨거운 차|0|cusudc
+base-intro-hot-tea-sentence||0|hfj00w
+base-intro-more-water|물을 더|0|3mzmtc
+base-intro-more-water-sentence||0|lrxpbb
+base-intro-a-big-cake|큰 케이크 하나|0|aigf3c
+base-intro-a-big-cake-sentence||0|1n0a6j8
+base-intro-a-red-apple|빨간 사과 한 개|0|vqmzk2
+base-intro-a-red-apple-sentence||0|1gqwfz5
+base-intro-eat-up|남김없이 먹어요|0|msx6vu
+base-intro-eat-up-sentence||0|ek8r4z
+base-intro-no-sugar|설탕 없이|0|1j6tq29
+base-intro-no-sugar-sentence||0|4hj86w
+base-intro-apple-juice|사과 주스|0|1k1rlfx
+base-intro-apple-juice-sentence||0|1yjyf62
+base-intro-a-cheese-sandwich|치즈 샌드위치 하나|0|1mpjwgo
+base-intro-a-cheese-sandwich-sentence||0|1vijmnq
+base-intro-hot-soup|뜨거운 수프|0|5c1yva
+base-intro-hot-soup-sentence||0|1yxz9er
+base-intro-a-sweet-peach|달콤한 복숭아 하나|0|1wqwoxe
+base-intro-a-sweet-peach-sentence||0|14blafp
+base-intro-three-eggs|달걀 세 개|0|ynf5cl
+base-intro-three-eggs-sentence||0|cbpouw
+base-intro-a-small-pizza|작은 피자 한 판|0|1703bfo
+base-intro-a-small-pizza-sentence||0|16qqhki
+base-intro-ice-cream|아이스크림|0|1qets6f
+base-intro-ice-cream-sentence||0|b19kqj
+base-intro-green-grapes|청포도|0|s37lzu
+base-intro-green-grapes-sentence||0|14064ud
+base-intro-my-lunch|내 점심|0|1d514ie
+base-intro-my-lunch-sentence||0|4k3gap
+base-intro-a-red-ball|빨간 공 하나|0|vpw61o
+base-intro-a-red-ball-sentence||0|60mh19
+base-intro-a-blue-bus|파란 버스 한 대|0|yfy5v3
+base-intro-a-blue-bus-sentence||0|egkzd7
+base-intro-a-toy-car|장난감 자동차|0|u6y9uo
+base-intro-a-toy-car-sentence||0|1wtvtfy
+base-intro-a-yellow-star|노란 별 하나|0|1flp0jl
+base-intro-a-yellow-star-sentence||0|1w1wp6h
+base-intro-two-dolls|인형 두 개|0|4va1ov
+base-intro-two-dolls-sentence||0|1o45tqp
+base-intro-play-ball|공놀이를 하다|0|1j21si3
+base-intro-play-ball-sentence||0|13kc8ki
+base-intro-a-fun-game|재미있는 게임|0|h638v3
+base-intro-a-fun-game-sentence||0|1l5bcle
+base-intro-sing-with-me|나랑 같이 노래해요|0|1fucd0f
+base-intro-sing-with-me-sentence||0|bn1wip
+base-intro-a-toy-train|장난감 기차|0|14xi9vq
+base-intro-a-toy-train-sentence||0|16l7qk1
+base-intro-a-pink-kite|분홍색 연 하나|0|89xhr2
+base-intro-a-pink-kite-sentence||0|fmebh
+base-intro-a-soccer-ball|축구공 하나|0|1j2t5zu
+base-intro-a-soccer-ball-sentence||0|1cphwbk
+base-intro-sing-a-song|노래 한 곡을 부르다|0|88shmo
+base-intro-sing-a-song-sentence||0|1aohr8v
+base-intro-on-a-bike|자전거를 타고|0|654gir
+base-intro-on-a-bike-sentence||0|q661eh
+base-intro-fly-a-kite|연을 날리다|0|c3besb
+base-intro-fly-a-kite-sentence||0|98jskt
+base-intro-read-a-book|책 한 권을 읽다|0|osme4n
+base-intro-read-a-book-sentence||0|11l82a2
+base-intro-draw-a-cat|고양이를 그리다|0|61tdof
+base-intro-draw-a-cat-sentence||0|o6mnzw
+base-intro-watch-a-movie|영화 한 편을 보다|0|1tcxs6h
+base-intro-watch-a-movie-sentence||0|cuvch
+base-intro-a-small-drum|작은 북 하나|0|16ws5lb
+base-intro-a-small-drum-sentence||0|1xrhau4
+base-intro-clap-your-hands|손뼉을 치세요|0|1w8qggc
+base-intro-clap-your-hands-sentence||0|19xbh99
+base-intro-try-again|다시 해 봐요|0|19tot9g
+base-intro-try-again-sentence||0|1dmorhs
+base-intro-a-big-dog|큰 개 한 마리|0|m52ia1
+base-intro-a-big-dog-sentence||0|13p2lex
+base-intro-a-small-cat|작은 고양이 한 마리|0|zdpzjz
+base-intro-a-small-cat-sentence||0|1x7lbse
+base-intro-two-birds|새 두 마리|0|1jl9a48
+base-intro-two-birds-sentence||0|50ysqh
+base-intro-a-yellow-chick|노란 병아리 한 마리|0|10esq56
+base-intro-a-yellow-chick-sentence||0|1g3hnt5
+base-intro-a-white-hen|하얀 암탉 한 마리|0|d0htc
+base-intro-a-white-hen-sentence||0|b50l0d
+base-intro-a-green-tree|초록색 나무 한 그루|0|8cw3du
+base-intro-a-green-tree-sentence||0|1d79ktv
+base-intro-a-red-rose|빨간 장미 한 송이|0|3xily8
+base-intro-a-red-rose-sentence||0|o3yjao
+base-intro-a-blue-sky|파란 하늘|0|1d1kodb
+base-intro-a-blue-sky-sentence||0|116lzom
+base-intro-three-ducks|오리 세 마리|0|1n9cl2d
+base-intro-three-ducks-sentence||0|1k8v4q
+base-intro-a-baby-cow|아기 소|0|1ap4h8n
+base-intro-a-baby-cow-sentence||0|161iqu4
+base-intro-on-a-leaf|나뭇잎 위에|0|1y0cru8
+base-intro-on-a-leaf-sentence||0|1g2ywso
+base-intro-in-the-pond|연못 안에|0|8jjyvb
+base-intro-in-the-pond-sentence||0|1mqbvx8
+base-intro-in-the-sun|햇볕 속에서|0|146p8f
+base-intro-in-the-sun-sentence||0|q6yg6t
+base-intro-a-black-ant|검은 개미 한 마리|0|6k4oya
+base-intro-a-black-ant-sentence||0|s5fu04
+base-intro-two-fish|물고기 두 마리|0|1ottt6w
+base-intro-two-fish-sentence||0|ca7gjz
+base-intro-a-big-wave|큰 파도|0|hp6arv
+base-intro-a-big-wave-sentence||0|bv4g1w
+base-intro-a-tall-tree|키가 큰 나무|0|shcty8
+base-intro-a-tall-tree-sentence||0|1yimd5d
+base-intro-soft-fur|부드러운 털|0|1txoqua
+base-intro-soft-fur-sentence||0|e63b3q
+base-intro-a-little-bug|작은 벌레 한 마리|0|n0mk6i
+base-intro-a-little-bug-sentence||0|1x7lq49
+base-intro-so-cold|너무 추운|0|tlnlzh
+base-intro-so-cold-sentence||0|1oqlyay
+base-intro-this-way|이쪽으로|0|wx76pu
+base-intro-this-way-sentence||0|1ltoofl
+base-intro-go-left|왼쪽으로 가세요|0|twa78h
+base-intro-go-left-sentence||0|a13e0w
+base-intro-turn-right|오른쪽으로 도세요|0|szbo90
+base-intro-turn-right-sentence||0|1al458l
+base-intro-stop-here|여기서 멈춰요|0|1j01ogr
+base-intro-stop-here-sentence||0|p6w5go
+base-intro-by-bus|버스로|0|4idijc
+base-intro-by-bus-sentence||0|veq52s
+base-intro-by-car|자동차로|0|1acwoi7
+base-intro-by-car-sentence||0|15moe1i
+base-intro-by-train|기차로|0|5s0wwe
+base-intro-by-train-sentence||0|f0uwpq
+base-intro-a-yellow-van|노란 승합차 한 대|0|151wg1c
+base-intro-a-yellow-van-sentence||0|3eazkz
+base-intro-a-taxi|택시 한 대|0|1kl6tjo
+base-intro-a-taxi-sentence||0|1arjx5z
+base-intro-the-bus-stop|그 버스 정류장|0|1jkwb2z
+base-intro-the-bus-stop-sentence||0|8njcep
+base-intro-at-the-zoo|동물원에서|0|1axyhwr
+base-intro-at-the-zoo-sentence||0|1nmb6xl
+base-intro-near-the-park|공원 근처에|0|19usfn3
+base-intro-near-the-park-sentence||0|n5p8as
+base-intro-a-seat|좌석 하나|0|qqnpek
+base-intro-a-seat-sentence||0|1ht6w8m
+base-intro-our-hotel|우리가 묵는 호텔|0|1uvemo4
+base-intro-our-hotel-sentence||0|eq5ivi
+base-intro-the-next-stop|다음 정류장|0|1qu1kww
+base-intro-the-next-stop-sentence||0|e1g89x
+base-intro-two-tickets|표 두 장|0|11y7o42
+base-intro-two-tickets-sentence||0|1v8tsh9
+base-intro-the-red-car|그 빨간 차|0|yivjuj
+base-intro-the-red-car-sentence||0|1umwncm
+base-intro-the-beach|그 해변|0|3msbux
+base-intro-the-beach-sentence||0|16p1mka
+base-intro-in-seoul|서울에|0|19h8uhd
+base-intro-in-seoul-sentence||0|fq3mh7
+base-intro-over-there|저쪽에|0|1aysyfx
+base-intro-over-there-sentence||0|1n26myh
+base-intro-this-one|이것 하나|0|8grp1v
+base-intro-this-one-sentence||0|fcu8bp
+base-intro-that-one|저것 하나|0|z141jv
+base-intro-that-one-sentence||0|1cxblnu
+base-intro-the-blue-one|그 파란 것|0|1gmsn7n
+base-intro-the-blue-one-sentence||0|1yke314
+base-intro-how-much|얼마예요|0|22cg90
+base-intro-how-much-sentence||0|1hvn58s
+base-intro-a-new-hat|새 모자 하나|0|ndjcyt
+base-intro-a-new-hat-sentence||0|ed2cy6
+base-intro-a-pink-bag|분홍 가방 하나|0|1tlt5pi
+base-intro-a-pink-bag-sentence||0|1fg8cyq
+base-intro-two-dollars|2달러|0|1yxr005
+base-intro-two-dollars-sentence||0|1x0dk4t
+base-intro-in-the-cart|카트 안에|0|owhkz6
+base-intro-in-the-cart-sentence||0|6tw4yn
+base-intro-too-big|너무 큰|0|14aecx4
+base-intro-too-big-sentence||0|14oksa9
+base-intro-too-small|너무 작은|0|177z917
+base-intro-too-small-sentence||0|9qitn6
+base-intro-my-head|내 머리|0|ynn8ip
+base-intro-my-head-sentence||0|1ud5sak
+base-intro-my-hands|내 두 손|0|1knefq
+base-intro-my-hands-sentence||0|nug6zn
+base-intro-your-eyes|네 두 눈|0|j8htgb
+base-intro-your-eyes-sentence||0|vnh2ft
+base-intro-your-mouth|네 입|0|1lmg1hi
+base-intro-your-mouth-sentence||0|yf4ltl
+base-intro-his-arm|그의 팔|0|12rp0ug
+base-intro-his-arm-sentence||0|d08j1t
+base-intro-her-knee|그녀의 무릎|0|1kqekry
+base-intro-her-knee-sentence||0|3wxtpd
+base-intro-a-cup-of-water|물 한 컵|0|1rcpwz1
+base-intro-a-cup-of-water-sentence||0|1pasnm4
+base-intro-feel-sick|몸이 아프다|0|1mawh2h
+base-intro-feel-sick-sentence||0|pjpe94
+base-intro-go-to-bed|잠자리에 들다|0|1nm2uib
+base-intro-go-to-bed-sentence||0|eg79zc
+base-intro-a-short-nap|짧은 낮잠|0|r5kjyr
+base-intro-a-short-nap-sentence||0|10p1vol
+base-intro-help-me|나를 도와줘요|0|ue5vny
+base-intro-help-me-sentence||0|1xcwj1v
+base-intro-wait-for-me|나를 기다려요|0|qa4o8x
+base-intro-wait-for-me-sentence||0|1uq7sts
+base-intro-a-little-water|물 조금|0|8cm5cp
+base-intro-a-little-water-sentence||0|hmiww1
+base-intro-open-the-door|문을 열어요|0|19vcsx7
+base-intro-open-the-door-sentence||0|ys8c10
+base-intro-a-soft-pillow|부드러운 베개 하나|0|1hl3edi
+base-intro-a-soft-pillow-sentence||0|k6lni
+base-intro-the-front-door|현관문|0|1cj6bui
+base-intro-the-front-door-sentence||0|17b4mid
+base-intro-at-home|집에서|0|1gp6zhm
+base-intro-at-home-sentence||0|1nd6dvn
+base-intro-on-the-desk|책상 위에|0|3chpoe
+base-intro-on-the-desk-sentence||0|lvkqw9
+base-intro-under-the-bed|침대 밑에|0|vk8k5r
+base-intro-under-the-bed-sentence||0|1vs4tk8
+base-intro-in-the-box|상자 안에|0|jvt5jj
+base-intro-in-the-box-sentence||0|djv8gt
+base-intro-for-lunch|점심으로|0|teo64d
+base-intro-for-lunch-sentence||0|a2y95a
+base-intro-a-glass-of-milk|우유 한 잔|0|16c7nb1
+base-intro-a-glass-of-milk-sentence||0|12whz9s
+base-intro-a-bowl-of-soup|수프 한 그릇|0|527scz
+base-intro-a-bowl-of-soup-sentence||0|13qlant
+base-intro-some-bread|빵 좀|0|ue3j6y
+base-intro-some-bread-sentence||0|1960ii8
+base-intro-an-apple-and-a-pear|사과 한 개와 배 한 개|0|tm9pc
+base-intro-an-apple-and-a-pear-sentence||0|l96vp9
+base-intro-a-piece-of-cake|케이크 한 조각|0|154rbf8
+base-intro-a-piece-of-cake-sentence||0|1ilkci7
+base-intro-a-hot-dog|핫도그 하나|0|6svnsb
+base-intro-a-hot-dog-sentence||0|1ueopxg
+base-intro-on-the-plate|접시 위에|0|10ii40
+base-intro-on-the-plate-sentence||0|b3rrkz
+base-intro-in-the-oven|오븐 안에|0|1jvpp56
+base-intro-in-the-oven-sentence||0|x9bn28
+base-intro-with-milk|우유를 넣어서|0|11pmw89
+base-intro-with-milk-sentence||0|2ko1pl
+base-intro-open-your-book|책을 펴세요|0|1jl1cr4
+base-intro-open-your-book-sentence||0|1pfkydc
+base-intro-in-my-bag|내 가방 안에|0|83ht7i
+base-intro-in-my-bag-sentence||0|1ndxilo
+base-intro-on-the-board|칠판에|0|2mcs78
+base-intro-on-the-board-sentence||0|whmk52
+base-intro-your-teacher|너희 선생님|0|1dx2ebz
+base-intro-your-teacher-sentence||0|1cytv9d
+base-intro-how-many|몇 개나|0|yt2v5q
+base-intro-how-many-sentence||0|4j1dyy
+base-intro-a-green-pencil|초록색 연필 한 자루|0|1wrmjwj
+base-intro-a-green-pencil-sentence||0|1wk76qq
+base-intro-next-to-me|내 옆에|0|1hnbos4
+base-intro-next-to-me-sentence||0|2kkyiv
+base-intro-a-new-student|새로 온 학생|0|sm2zmh
+base-intro-a-new-student-sentence||0|7hmprf
+base-intro-my-school|내가 다니는 학교|0|quiq2y
+base-intro-my-school-sentence||0|11r8nt7
+base-intro-your-pen|네 펜|0|4l6ibs
+base-intro-your-pen-sentence||0|1bel2e
+base-intro-in-the-sky|하늘에|0|1it7vw
+base-intro-in-the-sky-sentence||0|19ddett
+base-intro-at-the-farm|농장에서|0|1ffbvry
+base-intro-at-the-farm-sentence||0|ldjys
+base-intro-in-the-tree|나무 위에|0|rut6gz
+base-intro-in-the-tree-sentence||0|5a23s3
+base-intro-a-little-frog|작은 개구리 한 마리|0|5tcqv6
+base-intro-a-little-frog-sentence||0|s3prku
+base-intro-a-long-tail|긴 꼬리|0|1go7sga
+base-intro-a-long-tail-sentence||0|1elvg3z
+base-intro-two-white-ducks|하얀 오리 두 마리|0|10zl1pr
+base-intro-two-white-ducks-sentence||0|1dbsx6y
+base-intro-under-a-tree|나무 한 그루 아래에|0|8jl1p6
+base-intro-under-a-tree-sentence||0|tsahdd
+base-intro-in-the-water|물속에|0|31j5rd
+base-intro-in-the-water-sentence||0|rxer3t
+base-intro-at-night|밤에|0|c90rzu
+base-intro-at-night-sentence||0|12ul9pd
+base-intro-a-baby-bird|아기 새 한 마리|0|2vt2x2
+base-intro-a-baby-bird-sentence||0|1i8t5xy
+base-intro-a-new-game|새로운 게임 하나|0|pwcgs5
+base-intro-a-new-game-sentence||0|1gykw30
+base-intro-with-my-friends|내 친구들과 함께|0|q9i9o3
+base-intro-with-my-friends-sentence||0|x4sgag
+base-intro-your-bike|네 자전거|0|idg5gp
+base-intro-your-bike-sentence||0|1r5orxn
+base-intro-a-toy-robot|장난감 로봇 하나|0|17xf7pa
+base-intro-a-toy-robot-sentence||0|1bzc4fn
+base-intro-kick-the-ball|공을 차세요|0|1fr5aug
+base-intro-kick-the-ball-sentence||0|1z06idj
+base-intro-a-funny-movie|웃긴 영화 한 편|0|6t64we
+base-intro-a-funny-movie-sentence||0|10v4jp7
+base-intro-my-team|내가 속한 팀|0|1ee3499
+base-intro-my-team-sentence||0|rh5jjf
+base-intro-your-song|네 노래|0|tjkx6b
+base-intro-your-song-sentence||0|nvcp4h
+base-intro-a-picture-of-a-cat|고양이 그림 한 장|0|rith0f
+base-intro-a-picture-of-a-cat-sentence||0|1ohglek
+base-intro-a-lot-of-fun|정말 큰 재미|0|jh97a0
+base-intro-a-lot-of-fun-sentence||0|1d4x9m7

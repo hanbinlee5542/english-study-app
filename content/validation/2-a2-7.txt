@@ -128,7 +128,6 @@ base-pickle|피클|0|19rgpom
 base-soy|콩|0|10dmzzs
 base-sesame|참깨|0|1dhjbxs
 base-powder|가루|0|10wz9b1
-base-cocoa|코코아|0|1mnneac
 base-celery|셀러리|0|1l5gd5l
 base-radish|무|0|94y4el
 base-grapefruit|자몽|0|111s3hs

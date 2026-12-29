@@ -76,8 +76,22 @@ pwsh -NoProfile -File $runner -Action voice -Name work-words -Plan .local/work/c
 pwsh -NoProfile -File $runner -Action voice -Name work-korean -Plan .local/work/clips/korean-plan.json -Jobs 2
 ```
 
+### 예문을 교체할 때
+
+기존 `clip-plan`은 사라진 음성이 하나라도 있으면 `changes.json`을 남기고 멈춘다. 기존 영어 예문을 실제로 바꿔 더 이상 쓰지 않는 녹음만 아래 순서로 확인한다. 두 폴더에는 각각 검수 완료 시점의 자료와 연결 정보가 있어야 한다.
+
+```powershell
+& $py -B scripts/batch/example_clips.py .local/work/before .local/work/after .local/work/guard.json .local/work/clips/changes.json .local/work/examples.json
+node scripts/batch/clip-plan.mjs .local/work/examples.json .local/work/clips-final --verified
+```
+
+사라진 각 녹음의 이전 주소와 원래 예문 또는 관련 구절, 같은 뜻의 새 예문을 함께 대조한다. 교체 목록을 읽고 원래 뜻과 새 예문이 맞는지 확인한 뒤 새 계획을 사용한다. 합본의 `guard`에는 `examples.json`, `candidate`에는 `clips-final/plan.json`을 넣는다. 기존 단어·한국어 음성 변경, 설명되지 않은 누락, 교체 목록 변경은 중단한다. 교체한 예문의 예전 파일은 기존 판본에 유지한다.
+
+### 합본과 검증
+
 - `voice`는 발화별 제작과 자동 검사를 순서대로 처리한다. 같은 입력은 한 번만 만들되 표기가 다른 연결은 각각 점검한다. 모델·설정·도구와 파일 내용이 동일한 유효 결과만 재사용한다. 음성 제보가 들어오면 계획의 `issues`에 해당 음성 ID와 새 제보 번호를 넣는다. `recheck`는 `issued`와 `guard` 경로를 받은 뒤 기존 단어의 해시를 확인하고 그 파일을 재검사한다.
 - 합본 계획에는 `guard`, `issued`, `candidate`의 경로, `out` 결과 폴더, `batches`에 기존 결과와 새 작업의 이름, `issues`에 제보 번호를 넣는다. 이전 검사 원장도 함께 보존해야 변경분만 검증할 수 있다. 공유 음원에 검사가 더 필요하면 `alias-plan.json`을 `-Action aliases`에 지정해 완료한 다음 합본 계획에 그 작업 이름을 추가한다. `unresolved.json`이 비고 `complete`가 참이 될 때까지 합본을 확정하지 않는다.
+- 공유 녹음 검사는 `-Action aliases -Engine sentence-engine`으로 실행한다. 이 환경에는 MP3 처리와 음성 인식 의존성이 모두 있어야 한다. 이전 검사 도구와 현재 도구가 일치해야 한다. 파이썬 소스 파일 전체의 줄 끝 표기가 LF와 CRLF로만 다른 경우 원래 해시와 두 표기를 대조한다. 다른 글자나 공백이 달라진 경우, 모델·녹음·원장 파일의 바이트가 달라진 경우에는 이전 근거를 쓰지 않는다.
 - `transcripts.py`의 계획에는 `jobs`로 확인할 작업 이름 배열, `catalog`에 최종 `plan.json` 경로, `out`에 결과 폴더를 지정한다. `differences.jsonl`과 `triage.jsonl`을 검토한다. 새로 녹음할 때는 [같은 문장과 원래 발음이 일치할 때만 적용하는 규칙](../scripts/connected-reading.mjs)을 사용한다. 표기 차이, 동음이의어, 반복 인식은 소리와 문맥을 확인한다. 인식 점수만으로 원문이나 정답을 고치지 않는다.
 - `--stage`는 검사한 음원을 기존 캐시에 추가한다. 다른 파일이 같은 주소를 차지하면 중지한다. 캐시의 순서별 검증 결과와 합본 `digest`가 일치해야 한다. 캐시를 갱신해도 이전 정식판의 패키지는 바뀌지 않는다.
 

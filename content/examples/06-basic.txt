@@ -26,7 +26,8 @@ if|Call me if you need help.|도움이 필요하면 전화하세요.
 while|I read while I waited.|기다리는 동안 책을 읽었어요.|while 뒤에는 I waited처럼 주어와 동사가 와요. 여기서 read는 과거형이라 /rɛd/로 읽어요.
 over river|The plane flew over the river.|비행기가 강 위를 날아갔어요.
 by lake|We sat by the lake.|우리는 호수 옆에 앉았어요.
-into out|She ran out of the house and into the yard.|그녀는 집 밖으로 뛰어나와 마당으로 갔어요.
+out|The dog runs out.|개가 밖으로 달려 나가요.
+into|She ran out of the house and into the yard.|그녀는 집 밖으로 뛰어나와 마당으로 갔어요.
 through|We drove through a tunnel.|우리는 차를 타고 터널을 통과했어요.
 along|Let's walk along the river.|강을 따라 걸어요.
 afterward picnic|We had a picnic and went swimming afterward.|우리는 소풍을 즐긴 뒤에 수영하러 갔어요.

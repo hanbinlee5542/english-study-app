@@ -8,21 +8,21 @@ base-take-your-time||NszIFkNGJ3VMcJF_
 base-i-m-happy||F7p7qYGPRsQRFwwH
 base-i-m-hungry||jeG__stjehWoU87z
 base-i-like-coffee||AtidFyiMXHITDt7V
-base-i-play-tennis||lr1m5fAJe_VWWQfg
+base-i-play-tennis||8ZhqkqpI9xySGT6O
 base-i-m-lost||BtgKee-yciU0qGS2
-base-it-s-raining||i3CDvlGoUr7Thz2J
-base-i-m-home||3eSg-qE7UZ-Heduc
+base-it-s-raining||wTFGFyFUGdDCBRaZ
+base-i-m-home||Zl_O4AQ4I8mR7gBP
 base-don-t-worry||aAeVYm1GQM_XHuX3
-base-i-understand||fPF0tajnvTZ6CCM3
+base-i-understand||VRpkZJuFJRhLxhtM
 base-i-drink-coffee-every-morning||zqg2kI3FP1TKoarA
 base-the-sun-is-shining||I5q0aQaFGvE18Yv1
 base-my-bag-is-blue||0hWGOt5ejfO9oOnO
 base-there-are-two-apples||Czn_bUbteLD4C6pW
 base-the-door-is-open||G06jRI_xk2ffH_9i
 base-i-m-glad-you-re-here||0HfjyQxmL4XFQDA7
-base-my-head-hurts-today||8Fewsk5YZIo52tOm
+base-my-head-hurts-today||fevfwVhAphE62Ikx
 base-what-time-is-it||Vn2GT0QSfnMPuc3f
-base-it-s-snowing||VNadDhleZ9jjIFRl
+base-it-s-snowing||J2EoS-b-awFK6-WN
 base-it-s-windy||5TYyVTs-A3zMIA2-
 base-the-moon-is-bright||fI9sS0LIXylPxkps
 base-the-dog-is-sleeping||ASWS8ZZ3ZTcKX2D-
@@ -33,45 +33,43 @@ base-the-duck-is-swimming||Ci4U72yzXasPG3gT
 base-a-yellow-umbrella-is-open||b0X89fxU6nlOV3FC
 base-the-cat-is-under-the-chair||Jb5yl9zPs7HfNUzY
 base-the-cup-is-on-the-table||vA8JhQ2g8m-g6jzr
-base-a-red-ball-is-in-the-box||FX6hPUgvdZOtk_U1
+base-a-red-ball-is-in-the-box||Jl5UYZlisHxJOKjQ
 base-three-fish-are-swimming||3UmsICf2J9G3ALsx
 base-it-s-three-o-clock-now||9fRCOHrR38LOChG5
 base-the-bus-is-at-the-stop||NfA2m0vBe0ElHQCS
 base-the-coffee-is-hot||VJ1-MRQBmpSqXWqq
 base-i-see-a-tennis-racket||HYBZK1yY-AJ5nqiN
 base-the-backpack-is-blue||JtkxyYelxHW9I-vx
-base-home|집에|RwNoL4rlnhgd8INV
-base-floor|층|6qR4CuWlmieLecoR
-base-time|번|lqRfNGg0YcnU4ehM
+base-floor|층|mCA_K9SfIKdxnlxD
+base-time|번|-8N6ldD37ZXS31Oq
 base-time|시각|AKxwiBAIggyvzcln
-base-dress-up|분장|lur0mjmPKZDdxyJJ
+base-dress-up|분장|-IOny02_ktKalYfT
 base-ring|울리다|w9W8mamTiWH4a-kq
 base-life|삶|kp1bmXrULCbURk8z
 base-country|시골|o9dKfYG13FXV5EtW
-base-part|부분|ukLvFYrZx5ONSZcB
-base-have|있다|EDRYKadPG5pU7t-s
-base-have|시간이 있다|J1_7XSqNKchhiNzU
+base-part|부분|HEdC4yaQgpPuu3Pa
+base-have|있다|IzB53BRRXv0PgXR1
+base-have|시간이 있다|Es_KB6SrHu0XWKrv
 base-have|먹다|eeDpd1my0gXKyzf5
-base-have|증상이 있다|BOyWa6QhASncvvem
-base-get|받다|qaEiWeWnuE23KaXO
+base-have|증상이 있다|frXwdlHEq8tSlwML
+base-get|받다|bRTl0lZ81QXTYBQ9
 base-get|도착하다|SQCKa60YE40gt7qA
 base-get|사다|C3c9XasPFDya3ENv
-base-take|타다|Q5NGBC3k_HQoBGXD
 base-take|걸리다|FGAzcuOstmdiYEUd
-base-take|사다|TggzsPUnl5PonhYu
+base-take|사다|CrCXXHZ7EvhU1KQa
 base-look|~해 보이다|99WpkuVQsbwceunj
-base-ask|질문하다|JLl71TiMof6Y8DnR
+base-ask|질문하다|9cDBVmrtNgp99Wbu
 base-like|처럼|8cRHA0dgjV6L2Zub
-base-call|부르다|zvVMolUPWjLyeJFz
+base-call|부르다|E66K4dYoOAWcVfLj
 base-work|직장|aQC-_7TMgqVA_AnP
 base-play|놀이를 하다|BNQLTkFEru56yc9B
 base-turn|방향을 바꾸다|211AOzFyZPt0hd3J
 base-lose|지다|HvIvcp67_auMqYfI
 base-keep|보관하다|lollj7d7woSC4S-N
-base-free|시간이 있는|h9UD_LrH0RvTtYeS
-base-late|늦게|1weAq_Ab7nbDivJz
+base-free|시간이 있는|vE_hditHgfUUSfJT
+base-late|늦게|sXC32YLGQK7QNvu1
 base-early|일찍|MaDhSyWjpE0q9_6r
-base-first|첫 번째|Kncd9ZpQQlG8tTii
+base-first|첫 번째|TRKjCOnx-GPIPIAM
 base-first|먼저|YhfGvvBN-qdaK2wH
 base-last|마지막으로|deqQ6sD4hOEYP2qk
 base-last|지난|Fqkhw9bbvoFp98At

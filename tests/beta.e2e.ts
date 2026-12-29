@@ -495,7 +495,7 @@ test('T05 P02 and promotion survive packaging, an unlisted wrong answer uses onl
  const s=await install(page,{...state(),dictionary:requests})
  await enter(page)
  await page.getByRole('link',{name:'학습',exact:true}).click()
- await expect(page.locator('.promotion-count')).toContainText('0 / 983개')
+ await expect(page.locator('.promotion-count')).toContainText('0 / 915개')
  await page.getByLabel('주제 직접 입력').fill('teacher')
  for(const name of ['객관식','영어 → 한국어'])await button(page,name).click()
  const exact=page.getByRole('button',{name:/정확히 일치/})
@@ -804,17 +804,17 @@ test('T05 T10 a private Pre-A1 word reassessment reaches an existing A1 client w
  await learn.click()
  const check=async()=>{
   await expect(panel).toContainText('단어 · Pre-A1')
-  await expect(panel).toContainText('264 / 983개')
+  await expect(panel).toContainText('264 / 915개')
   await expect(panel).toContainText('이전에 푼 단어도 진도에 포함돼요.')
   await expect(button(page,'A1 승급 선택하기')).toHaveCount(0)
-  await expect(button(page,'남은 719개만 풀기')).toBeVisible()
+  await expect(button(page,'남은 651개만 풀기')).toBeVisible()
  }
  await check()
  await page.reload()
  await ready(page)
  await check()
  expect(server.documents).toEqual(snapshot)
- await button(page,'남은 719개만 풀기').click()
+ await button(page,'남은 651개만 풀기').click()
  await expect(page.getByRole('button',{name:'학습 나가기'})).toBeVisible()
 })
 for(const [grade,name] of grades.entries()){
@@ -1123,7 +1123,7 @@ test('T10 an added word, an unfinished answer and a chosen promotion survive an 
  const backup=initialProfile()
  const materials=packagedMaterial().items.filter(i=>i.level===1)
  const words=materials.flatMap(i=>(i.senses??[i]).filter(s=>s.grade===0).map(s=>({item:i.id,sense:s.ko})))
- expect(words.length).toBe(983)
+ expect(words.length).toBe(915)
  const tasks=['meaning','dictate','spelling'] as const
  const done=begin('학습 완료',words.map((word,i)=>({...word,id:'q-'+i,type:tasks[i%3],gap:0,retry:0,choices:[],words:[]})))
  backup.sessions[done.id]={...done,finished:1,cursor:words.length-1}

@@ -38,7 +38,6 @@ base-surprise|놀라게 하다|0|1ggwbgr
 base-anger|분노|0|16sboj7
 base-kindness|친절|0|1igyyzd
 base-secret|비밀의|0|1ha69wt
-base-hug|껴안다|0|1oo4q9b
 base-chance|가능성|0|38o9uk
 base-trust|믿다|0|3jbcn6
 base-scream|비명을 지르다|0|t6cjhs

@@ -1,4 +1,4 @@
-base-parameter|매개변수|XDTQIypigrkQMdJ9
+base-parameter|매개변수|Cg-a5TF-SsItW2aK
 base-implication|함의|wXsMHK5L3WDMOOla
 base-competence|역량|SoJIpYVSq3t_nmXm
 base-executive|행정의|h9rrY24hjXM4E2lx
@@ -7,7 +7,7 @@ base-obligation|의무|UpedJUQK0dGteVdU
 base-milestone|주요 단계|7U8P8RoAzEmtjm0u
 base-benchmark|기준점|J8IanpGK1o9svSCa
 base-delegate|대표|Hy9ICk62JWKiUV8n
-base-comply|따르다|UZX5ycAr8eWUtL51
+base-comply|따르다|Ndi3400ZfRnSAorc
 base-terminate|종료하다|oBspLcVayxmQSUgX
 base-proactive|주도적인|7yJokVdLtZYfvQ6g
 base-retrieve|불러오다|Htly4AdnBgrJNoiF
@@ -16,8 +16,8 @@ base-eliminate|제거하다|ffaLlJRbwj7GCI1q
 base-disrupt|중단시키다|xfYj5e0sSVAihxpF
 base-anesthesia|마취|KSs_vDVgJsilI10h
 base-partition|분할 영역|fWuTu_Mcfx1wUKRx
-base-encoding|인코딩|hvB-5yydhvrvwF-4
-base-decoding|디코딩|SJBpQHJfz39SaHPW
+base-encoding|인코딩|zCYc8ni6_63Vf13s
+base-decoding|디코딩|BRkNSgxTZYngRVOu
 base-workaround|임시 해결책|syUxFHwLbPFvp4Xq
 base-augment|늘리다|3cFOqxNiuF7ZXWdX
 base-parse|구문을 분석하다|36A0ljAhfmzWdaLb
@@ -27,11 +27,11 @@ base-sanction|승인|_eqM-7JmxDMnp-TA
 base-sanction|제재하다|BzDKhe_VvxaAsmc3
 base-sentimental|감상적인|-YEM8tJTX4VSZ5fw
 base-self-confident|자신감 있는|bZt1Ozny4HFm4trb
-base-regretful|후회하는|DRFlb77RwrrwMEcB
-base-wary|조심하는|fRD8DzRrNix_EVdY
+base-regretful|후회하는|hXLHNIYNvZkDK9m0
+base-wary|조심하는|BZkQQ9z3RlVUGUd8
 base-provoke|자극하다|JXMiFixtcBTZuJUg
-base-vivid|생생한|Gg2ABrwU7XK27ua7
-base-jurisdiction|관할권|MMG7GBpVQRxI35an
+base-vivid|생생한|EQ5cVS2weeWbRyrS
+base-jurisdiction|관할권|y7bRykcs8xPj9loY
 base-executor|유언 집행인|uMHgkUQne0BtJZa7
 base-acquit|무죄를 선고하다|hiZSBoW7l9PfjXWL
 base-procedural|절차상의|aPOMv-oAJ5EVX6Pb
@@ -44,19 +44,19 @@ base-explicitly|명시적으로|4zYfPIto5FJ4V__G
 base-attest|증언하다|e-dKDVuqL89v010I
 base-aspiration|포부|L7exC7zWv_v8ERFS
 base-restructure|구조를 개편하다|U4tJvFVI719aL7K_
-base-unforeseen|예상하지 못한|UUkeu0syP1YcwuUX
+base-unforeseen|예상하지 못한|gAOcLxrp2Ee_IOHo
 base-degrade|저하되다|V1Cjv3djsV-N_5F-
 base-barometer|기압계|VDPDnTsXHGV9Qmdz
-base-blustery|바람이 거세게 부는|59E0BS-VYW926N4_
+base-blustery|바람이 거세게 부는|pCr8qoaRs2wJuqWd
 base-torrential|억수같이 쏟아지는|yBpvOY85ksKe_w1C
 base-tundra|툰드라|YpyqsjFtBtQECbWT
-base-peat|이탄|PqYcTadsCvVYTSIi
-base-pollination|수분|Vfk1kZce_Ytz7XzS
-base-pollinator|꽃가루 매개자|GYoh7fauTlYpyRsQ
+base-peat|이탄|Eq9rf8l727G8h7RJ
+base-pollination|수분|s-RPexs7TPdEGbAw
+base-pollinator|꽃가루 매개자|sI02jyICAgRFSiEl
 base-reforestation|재조림|vtTXCdrlh7CX3zN9
-base-haystack|건초 더미|3YZy4edfk7BxbUhR
-base-microbe|미생물|NNO-CWxKfjgtxHhx
+base-haystack|건초 더미|mI2-n0y-bug0bcPG
+base-microbe|미생물|eF10yZwRU4__e0qH
 base-invasive|침입성의|-s6lAxKnPkIK9uit
 base-muzzle|동물의 주둥이|Co0aqxj-GvCnbl46
 base-gibbon|긴팔원숭이|qUcOaf3EUTH6Txul
-base-feline|고양이의|nBgnavHcCoAAKfll
+base-feline|고양이의|BAaUnzzmNDYyEhf6

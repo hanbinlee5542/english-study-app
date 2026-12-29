@@ -52,6 +52,7 @@ recipes.set('ɛlk','ipa3-phones:ˌɛlk')
 // New individual readings are scoped by spelling and sound. A future entry
 // with the same IPA cannot change an already installed word by accident.
 const targeted=new Map<string,string>([
+ ['en:eats|ˈits','ipa3-after-us:ˈits'],
  ['en:mitt|mɪt','ipa3-first:mɪt'],
  ['en:flush|flʌʃ','ipa3-second:flʌʃ'],
  ['en:whoa|woʊ','ipa3-phones:wˈOʊ!'],

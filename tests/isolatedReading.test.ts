@@ -2,6 +2,12 @@ import {expect,it} from 'vitest'
 import {isolatedReading} from '../scripts/isolated-reading'
 import {renderKey} from '../scripts/voice-text'
 
+it('keeps the initial vowel in eats without changing other words or readings',()=>{
+ expect(isolatedReading('en:eats','us2:ˈits.')).toBe('ipa3-after-us:ˈits')
+ expect(isolatedReading('en:eats','us2:ˈɛts.')).toBe('ipa3:ˈɛts')
+ expect(isolatedReading('en:eats out','us2:ˈits ˈaʊt.')).toBe('us2:ˈits ˈaʊt.')
+})
+
 it('V01 gives each comparison word the approved K3 word voice',()=>{
  for(const [word,ipa] of [['bike','baɪk'],['bite','baɪt'],['back','bæk'],['bat','bæt'],['pick','pɪk'],['pit','pɪt']]){
   expect(isolatedReading('en:'+word,renderKey('ipa:'+ipa))).toBe('ipa3:'+ipa)

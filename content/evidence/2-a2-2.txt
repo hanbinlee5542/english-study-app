@@ -1,58 +1,57 @@
-base-cook|익다|HX1cPrZRATgo5Y3L
+base-cook|익다|yI7qFp3Fn0dWPqBN
 base-bill|지폐|tBl2q-wKb8MD_iOD
 base-pepper|고추|uHf48g3trNI-HHbg
-base-toast|빵을 굽다|s09Kdd-5P5Nd6VVK
-base-ingredient|재료|-___Y95VFRR9BfkM
-base-taste|맛보다|Ylbu0gWByKxZ2lPM
+base-toast|빵을 굽다|9FORmulVnVRAP623
+base-ingredient|재료|SZ4uUeUwOYP7-KAt
+base-taste|맛보다|ShJSUHkxKbVqijAF
 base-taste|맛이 나다|V_PVvR7xtvTBb-Iz
 base-smell|냄새가 나다|cCrziQlsjaCqPdRN
 base-service|서비스|ILOhwY7ssOM9wyoW
 base-reservation|예약|nbRrFOkNFpVpQXsg
-base-tip|조언|6wEENN7v6iq82l86
+base-tip|조언|u3fUJ3nmzlyZPbAf
 base-counter|계산대|PAFWVYblqaW7hNfs
 base-counter|조리대|VttNASJbBKYmwiFj
 base-pot|화분|WV3N9AIcwc1_HuSO
-base-pot|주전자|vEn0WdtwZ69zI4S1
+base-pot|주전자|NlD-UosWiuBjI52u
 base-container|용기|F7e9KTwFtVDVyrCR
 base-packet|작은 봉지|qEtx0Ulk5K1Kjqzt
 base-slice|얇게 썰다|DqeG6XBKn_l12Ttu
 base-pair|쌍|N2JFg2qmoBH5dVJY
 base-pound|파운드|yuL-OQqPi0eFd2EU
 base-ginger|생강|H5HA87XkdkYPmxDg
-base-chili|고추|i--KW3vyuLj8k0oY
+base-chili|고추|kI6VecTXFjZ32exO
 base-olive|올리브|cQFBASLm5S3PREOJ
 base-grain|곡물|OUgJApdXZyUa9ImQ
 base-lamb|양고기|Hv_VVyW1OyUQyWEG
-base-lamb|새끼 양|ZttHcGfzq1SNpQuy
 base-vinegar|식초|5i34QrMpNbjAIMos
 base-mustard|겨자|5z-h_o7oaaLe-FNY
-base-mayonnaise|마요네즈|dCvBCzln7pufq-Xo
+base-mayonnaise|마요네즈|KA9GxqmgRQIX70Yu
 base-spice|향신료|T7rhDi1X0Ct4KtO5
 base-boil|끓다|3_uDbsrsgRv-k0oq
-base-boil|삶다|Nka7srjNoQBUIde5
+base-boil|삶다|obOe61VndFlJw_4o
 base-grill|그릴에 굽다|1GIqk719FgVIcdIf
 base-grill|그릴|zEutPAOeQQChuh66
-base-serve|서브하다|MDl6b4K9Q4AjNHpb
+base-serve|서브하다|JrgYlROIopCdQHa1
 base-serve|서브|TP1GxHp7W8TpDH09
 base-prepare|준비하다|WV6fM2XJ6As2RRJQ
-base-swallow|삼키다|HO93BtQYltsov3OH
-base-smoke|훈제하다|NReqO2pwlVOGoqvW
+base-swallow|삼키다|RXhEqqxIM3gCxrwn
+base-smoke|훈제하다|gnrY6lvtuQJtgNMF
 base-smoke|연기|naa7EXtSNC2AWV3O
-base-smoke|담배를 피우다|dtFJKH29rx1H9F_q
+base-smoke|담배를 피우다|88gIXMLzbXtnR7IZ
 base-heat|데우다|6bT0fNOrDGOOO0-L
-base-heat|더위|bzLRiB-k1O8YXjaq
+base-heat|더위|iQUZ4YDFivm3fyLk
 base-heat|난방|ivM5wuVwrdSGHM_r
-base-heat|불|P-OsVjzLgUq1jAY7
-base-pack|짐을 싸다|5wkbQbdTvjsDgVE9
+base-heat|불|yjIhgOYNvR-Ru932
+base-pack|짐을 싸다|NsNV0QoLkFKrYdUQ
 base-pack|묶음|opFCwAiPtWGeGrSL
 base-bitter|쓴|9FL9ncnCtKQoFlt8
 base-juicy|즙이 많은|A8TzsmZZiRgTgclD
-base-personal|개인적인|ZmYGM4xhQmeZ09ZV
+base-personal|개인적인|z4hIcvz3xLtCcUSK
 base-dip|살짝 담그다|BWIsNlsV2vjHhNp0
 base-produce|생산하다|UelprVqS15YpdXzE
 base-wheat|밀|NH7iSJWuePwyImM2
 base-season|시즌|skUjT8rY94JkJRSD
-base-roll|말다|Nop7Iu216zvpjZL6
+base-roll|말다|-Q1bdM1rfwkB1vpv
 base-roll|구르다|eAuwQvGh3A_doT0C
 base-suit|어울리다|2oyyruWYaVNzth-A
 base-tie|묶다|xSyHEwkJylZoPnEp
@@ -66,27 +65,27 @@ base-check|확인|uzBmuPGqW7mEcHkE
 base-check|짐을 부치다|Tsrqm7YlXlSwMIim
 base-credit|신용|gEjoNLO8wfjPpEJm
 base-deal|거래|7uRGYgdIxRA6Qtz-
-base-deal|가격 조건|W31UDRn22IO8K2GF
-base-delivery|배달|iabQCvyyfcysJ1wa
+base-deal|가격 조건|u4DCYpvLXPgzD1e6
+base-delivery|배달|gtDA6UbjrDPUI35p
 base-quality|품질|hqiu1FqiGY7JApLQ
 base-perfume|향수|BjiOYBo675yh76kQ
 base-fashion|패션|YcXqd8Q9z1pLsyvE
 base-style|스타일|f5ybNcXpiKexXeiz
 base-pattern|무늬|R79bSRvSXRhnYUrV
 base-design|디자인|e-LfaeN5lgQGsiuX
-base-shopper|쇼핑객|Gu2V8W72vaqRUZ89
+base-shopper|쇼핑객|2iH7PkG13xGc42F4
 base-label|라벨을 붙이다|SxK74RSUJHLpZoSQ
 base-weight|무게|gbdMNSoXP0IYduzB
 base-amount|양|yazj0dzmETeRFSlc
-base-department|부서|4Vpas3aYkXdwNOY1
-base-department|매장|Xj2VNOqdUi6pn87G
+base-department|부서|ysWWrYtIH_gLy_mv
+base-department|매장|2DwMZrXz_zZCs7By
 base-exchange|교환하다|tePPpu0X8mWdth6A
 base-exchange|환전하다|eBR7iComO2LPwn99
 base-fit|맞다|jRi3LC_P_Vsai0yw
 base-fit|건강한|zqO_2ALUg-QRKSYL
 base-compare|비교하다|gxDDqjuC0MsAqQTc
 base-deliver|배달하다|M56bv_LBTQVO6CLg
-base-select|선택하다|OnW1eEdIOYAI_JT5
+base-select|선택하다|ZhMlLUgZ1w_3EMfE
 base-rent|빌리다|_C4FS38HiBdxtGrS
 base-rent|임대료|STq3miHSsplf5lXe
 base-medium|중간의|Mbf5QrqkCpG6SFfM
@@ -94,92 +93,92 @@ base-lovely|아름다운|x7X4B05PBU4uGfO0
 base-tax|세금|6z_Ld9gObFSL4i2I
 base-advertisement|광고|FTxxKJTU80-TQ5W7
 base-review|복습하다|m6BqRCTND080yMKq
-base-complain|불평하다|WR-us7-vP-xbmxEI
+base-complain|불평하다|VV66vB0aVyCSmnWZ
 base-match|경기|uPIKWjlhilHO6a3E
 base-match|일치하다|GCqTIv4TQJI2iMdC
-base-trip|발이 걸리다|g3kw2QSOkELDEu7J
+base-trip|발이 걸리다|qSpQwcDfj4DZfXf9
 base-ship|발송하다|4IdgJyxJlP-EgyWE
 base-pool|웅덩이|IzGOY57XRlFCujD2
 base-sign|서명하다|DjFMR9odhCbYK0xB
-base-sign|기호|7tcasyEuEVLuaxU5
+base-sign|기호|ygfdszJwRN-5rT9-
 base-guide|안내서|3E_BbIVGFcqwtMs4
 base-tour|둘러보다|aoR0cTss5GkXTEAf
 base-drive|드라이브|WwKQPXVTWDyE7X3B
-base-ride|차편|Gge9ndM-qRizCkmT
+base-ride|차편|nL5EmL58pRVpuyaq
 base-ride|타고 가는 길|-n94kkWhJMPggLuy
 base-fly|파리|xXyGfHOu75l_AY_n
 base-sightseeing|관광|qdkVBKiP9oN81CsT
 base-capital|대문자의|2H0g3ZOTU_KBS9RG
-base-direction|방향|npt6ucUxaD5-ACJ9
-base-distance|거리|x3HA_VWSeX5zN0MA
-base-kilometer|킬로미터|XRbpSIBNHKwcZTEr
-base-route|노선|VMWg3nH9-5uNAf3H
-base-railway|철도|L5pqvle06QmLRi_x
+base-direction|방향|_3HbX9G4WgoCvWw0
+base-distance|거리|YD9zFqVpXrTPtF_0
+base-kilometer|킬로미터|dwm3vqZlHTqH1rlo
+base-route|노선|yBUdiX8XJlmX7Xgl
+base-railway|철도|pVje13Tz3CrvA2hW
 base-track|선로|dSGyWTQqEfXy_SPo
 base-track|자취|xJg6rn6aqCcaBfGW
-base-track|트랙|y-EJ2HCWdTMBfeqP
-base-vehicle|차량|jbBlicXBFPD-yxWJ
+base-track|트랙|EHG40avZi3XnqaGX
+base-vehicle|차량|Q0si8uRoChj33-dX
 base-engine|동력 장치|TxA5W__wMK1WNhga
 base-fuel|연료|glyHo3bQhV4_jRpE
 base-lane|차선|wc9xhBGdnMC8LKbA
 base-lane|골목길|k7l8QetmYd-tZSHu
 base-crosswalk|횡단보도|Ghnj4DsMOAoHsfLK
 base-signal|신호|0dJxwKXWXYEVrfEH
-base-accident|사고|GZ1RBNWleHXvBEbM
+base-accident|사고|KAoLaiOJbJ5UdAq8
 base-arrival|도착|4qT2RbDFVzg45akv
 base-departure|출발|V7OZmzlI7XC5gUsw
 base-delay|지연|kGtSl4csXGu2MgQt
-base-information|정보|IfGFZTBfbyZRMVnY
+base-information|정보|cEEwQ49LOwQoV3QK
 base-reception|안내 데스크|i7ockb_BfezVXRbc
-base-hostel|호스텔|soHNls7J19e5U9qC
+base-hostel|호스텔|5W5QZpWA2QqgSvPk
 base-schedule|일정|yc57p56OkNURJ-Sm
-base-schedule|일정을 잡다|Uns3V_MXehUJGyll
-base-lift|승강기|c1vNlZ3oLeCUeuml
-base-lift|태워 주기|mkBiEmlT16hdrqUK
-base-downtown|도심|d0Jeaz9n9HKpoJee
-base-downtown|시내로|lnDWtr6CL6aVawLi
+base-schedule|일정을 잡다|PaKBWFxdolex7vBk
+base-lift|승강기|eFGNonx1I8lA0Din
+base-lift|태워 주기|VH5dpLStHyR5u-Lg
+base-downtown|도심|ACXok5U8rAglpyan
+base-downtown|시내로|tLC2p3MMurIumomc
 base-block|구획|8JRyUnQUkEKgsZuU
 base-block|막다|tZBdatSFKZ9TjcS_
-base-palace|궁전|Ylw20hMTFnwSO6Ed
+base-palace|궁전|Js2wzgV_i5Dtet8q
 base-gallery|미술관|nV_p-LYyVcFFKB4_
 base-festival|축제|hHTEKFl_fvY3Nm8e
 base-monument|기념물|0_tJExQFl2kR1jqG
-base-checklist|점검표|-JB763Cd7cvGSto7
+base-checklist|점검표|m-tT9lGdwMWFklfg
 base-view|전망|aOB1mOYgcfr5VPUx
-base-experience|경험|5Q6pWe9NHYjQm3xL
-base-culture|문화|vVVV3njgg6i5kO_s
+base-experience|경험|6sRWwq9I16DZRxp9
+base-culture|문화|4UB9GEO-R2zbIfVT
 base-foreigner|외국인|PHzxTEDN3JPp4wGQ
 base-nationality|국적|6ZlD3nvK40mu9wi4
 base-visa|비자|ou8G8t3JRvTPlSvI
 base-baggage|수하물|g4_OJk2wCNvRj-uT
 base-customs|세관|ch8ov2M8ByP6yoWu
 base-fare|교통 요금|0QwvjyExqgFzl1l2
-base-land|착륙하다|mnZQePxd6J_xLLdH
+base-land|착륙하다|0Q8jJuGqXW5Csi23
 base-land|땅|LE69c51GtzIrGQoD
 base-enter|들어가다|pHNPDCpgkgBS7kR3
 base-enter|입력하다|cOVyjU5DnoSB_EUi
 base-board|탑승하다|0bP45dwZaf53e0Hf
 base-board|게시판|vpUao9y9YzxHy4cH
-base-board|판|_CZFvAlNnWzzYtE3
-base-board|안내판|CH09nSwYKkXBQGdv
+base-board|판|o-VBHBTdOK1cmmky
+base-board|안내판|SFXj8hFg4MRfeylc
 base-depart|출발하다|2pLxE4OyHbbgaLul
 base-explore|탐험하다|v7ty1a1ZXnmVLzr4
-base-discover|발견하다|1B4thucz20DIokYk
-base-sail|항해하다|SJgFRHcMTHBFjnuk
+base-discover|발견하다|urk5XdHEZuWjhcOZ
+base-sail|항해하다|d_4mIsdkLJh4IUBf
 base-search|찾다|sNE1kvA9MnPLeY5K
 base-search|검색하다|P-SA470POVdI54BX
-base-unpack|짐을 풀다|6M1P8k6ywTrcvYZH
+base-unpack|짐을 풀다|hTjhaXk1Xzpj5FhI
 base-direct|안내하다|lV89PkJM0DO_Zeqa
 base-direct|직행의|sZaQBgjhNd0sCZ5I
 base-lead|이끌다|nvdZSHA0oDNZrlYX
-base-lead|이어지다|QZ6NXYB_LAkB_wmI
+base-lead|이어지다|a3OuCiUS5xP6qXhF
 base-foreign|외국의|6HqJRLeg_zhhp9a-
 base-international|국제적인|YFRT2DE6WM3DIQaE
 base-public|공공의|4A45jaK429Ib2s6i
 base-public|대중|YeRE4p7ZHX7VSwT8
-base-private|사적인|5z_5BPgQ-yhMgpLu
+base-private|사적인|MRUdHBoZoj8j6PSM
 base-central|중심의|q4Z0om-Xdc531BjQ
-base-nearby|가까운|_N0w8XFiqWxU3K9e
+base-nearby|가까운|W4erpypyC5geqKhg
 base-round|주위를 돌아|bLiHfag7TKzaCJk7
 base-round|라운드|nZD1UwjoaX8nqTIy
 base-straight|똑바른|ZAfm7VEAF426hRqd
@@ -192,12 +191,12 @@ base-region|지역|AoHZrss2LHWKez6a
 base-valley|계곡|KHeLi82DkoKUSByU
 base-cliff|절벽|s4w5xoyDKrK59fJn
 base-desert|사막|pjnuD7v3uydkBJwW
-base-tradition|전통|6D6c_0-vuspt0C2Z
+base-tradition|전통|kRlnQbrrpvXIyQEv
 base-custom|관습|wkKKZjn3hWTfbhNp
-base-arrange|준비하다|WsxtgOWEXOMfBX3e
+base-arrange|준비하다|GEZM40fOD_-o-Hj8
 base-arrange|정리하다|I36Cso-CZWdOkKef
 base-transport|교통|Kj6HUEa4B1NSv33x
-base-report|보고서|WuKksYOstk2V3lgN
+base-report|보고서|-LzjSJ5hlxj6JYMF
 base-report|신고하다|BAF-SzBMPmNCieI_
 base-traditional|전통적인|4wCBIEW0T2geiRgt
 base-historical|역사와 관련된|s-Hzp9Bb626TzKUm

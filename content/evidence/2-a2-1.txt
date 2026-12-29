@@ -8,39 +8,39 @@ base-let-s-go||ALdkaZVcD3vTzI2q
 base-just-looking||Bn2dMp24UgoEUUR9
 base-i-m-coming||90Lu38Kb6sa9nU1I
 base-can-i-sit-here||BRPxdqwafj2ITwqQ
-base-how-much-is-this||GO16WM_IWREA12-X
-base-where-is-the-station||cUXPgge023YbBY8P
-base-i-have-a-question||HIjrRivW4lWnbHOF
+base-how-much-is-this||02bWX2KvDfzX834U
+base-where-is-the-station||7TY0zw4LtzSHzD3j
+base-i-have-a-question||xzf0fqNm32YS_jlu
 base-i-usually-drink-coffee-before-work||oDdLJddmvYKJlwhz
 base-i-d-like-a-seat-by-the-window||MnjyKw-4csEW_FUm
 base-do-you-have-this-in-blue||oT-KUhr1T_EhNZfE
-base-i-m-so-excited-about-the-trip||CUWB6bJWNHyidEYs
-base-i-try-to-walk-every-day||P5tDGKMbBQm2jvLu
-base-i-skipped-coffee-today-because-i-was-late||JUQcHUZGLELzc2xl
+base-i-m-so-excited-about-the-trip||ojdMkvk-I25p_vwP
+base-i-try-to-walk-every-day||9d87S3oFrRY4hzfo
+base-i-skipped-coffee-today-because-i-was-late||t-9rXLE1-CL5Nv7m
 base-i-hope-you-feel-better-soon||XMjyj4R0Z28FNStB
 base-call-me-when-you-get-there||h8tXhrqjGobuTjOc
-base-can-i-return-this-if-it-doesn-t-fit||6bFYZGkwpLBgjhGp
+base-can-i-return-this-if-it-doesn-t-fit||s0mbxnupL0fUS95L
 base-the-sun-is-setting||tYMT-L52uZM6WHbW
-base-the-butterfly-is-flying||lyH8TjTBqo5CcR8y
+base-the-butterfly-is-flying||C9LGFwblq25VWcnp
 base-the-bench-is-next-to-the-tree||ZKC_EyjG4-z5P8Vd
-base-a-red-bike-is-by-the-fence||oaOEvZGQE0DccNdW
+base-a-red-bike-is-by-the-fence||wspbEn-eFFw4plvY
 base-a-boat-is-on-the-lake||15KAJ70kb2VSCYQa
 base-a-sandcastle-is-on-the-beach||HoxF2vr3SPU8VC2w
-base-pink-flowers-are-in-the-vase||PaYzL8_n_Xfimo3r
-base-a-bridge-crosses-the-river||j5jc5iCg7zt1UVDN
-base-the-soup-is-boiling||RfBe_fEuoZ36x-H-
+base-pink-flowers-are-in-the-vase||6AeiVjpAZmQ-XEoL
+base-a-bridge-crosses-the-river||adI6UsaOSNIksNg7
+base-the-soup-is-boiling||s7rwjCJ5DzQUdqr6
 base-the-phone-is-charging||ryIg4wuWjKhznC4U
-base-a-ladder-is-against-the-wall||ijdLWyyIkgb1oOH8
-base-there-are-strawberries-in-the-basket||4FWZZAoJNcmEH20l
-base-the-leaves-are-falling||9ZW-Hs-jm_ItXG_B
+base-a-ladder-is-against-the-wall||qzFpgOJKG9ZN4knU
+base-there-are-strawberries-in-the-basket||n5UgSUK7ue2zuBlI
+base-the-leaves-are-falling||pcyC5Jru1UPeiBXn
 base-the-snowman-is-melting||Uw2p-0bbtFfnmeL2
 base-the-bell-is-ringing||-ehk9BAtRt5UF3Cn
-base-the-rocket-is-rising||rPGgICRmh8q6xOlW
+base-the-rocket-is-rising||rCCBzK2lmfNPkOjv
 base-the-baby-is-laughing||xXpzNdAKLJX3znho
 base-a-turtle-is-swimming||_yQ84mboEp0UcNXU
-base-a-crab-is-between-two-shells||r4Q95DYnLCj3Tvca
+base-a-crab-is-between-two-shells||faMTzV4tJPFMRbjO
 base-a-tent-stands-beside-the-river||qZXOrst4h4j_yq1l
-base-room|공간|M7Pt0MbRJpoNcrgw
+base-room|공간|r_IG3QBH2gRVpKhD
 base-table|표|GuseZ_fsGfgRjY_I
 base-name|이름을 짓다|k6FjvmEx-SnVNJ1D
 base-short|부족한|0NTSGlaEAhV8yVsB
@@ -49,8 +49,8 @@ base-light|신호등|nlpkak-WTeY0CjsZ
 base-page|웹페이지|pSc6qFT9Sj-kyqql
 base-ring|고리|-ryKCjtreTDF9oIJ
 base-parent|학부모|u1GBtQ_TwaH0oy28
-base-country|컨트리 음악|gWIT3bHdoUNbWjdz
-base-place|놓다|y_g9cdelEQi0UAXE
+base-country|컨트리 음악|Lnp87GSVHc8u25Kl
+base-place|놓다|7xZxMlFUrQRUdM4M
 base-may|~일지도 모른다|uT2Op7zZNPXdRPhW
 base-may|~해도 된다|TUIqwaDYjDSzjaFS
 base-date|데이트|FbSKhEZrCPLzNaxt
@@ -63,10 +63,10 @@ base-get|주문하다|mVDCJWjw2AmlRaYj
 base-get|가져오다|iaUMpVGCpQkOH7A4
 base-get|~해지다|v5GNotG4LDrfypsL
 base-get|이해하다|Uwqa6hrO0o5MBA2d
-base-get|타다|4tfbhy_qLm-cEoM3
-base-get|데려다주다|lhuhm9Sg6_XxuhFn
+base-get|타다|kujLGK67_IAY3LPD
+base-get|데려다주다|pIYKiOTi-A9cQadS
 base-take|이용하다|wDIO4kMzAImmgKPT
-base-take|복용하다|dmkzLkwQ5mDf-gUw
+base-take|복용하다|HIeK0uGLCHJwQPS1
 base-take|잡다|BoF_jCvc9RNT_zW3
 base-take|받다|JACRmdNRapi7jnKB
 base-like|원하다|7pC4i3ArXqIC_aI8
@@ -74,18 +74,18 @@ base-work|작동하다|Rzn3ohNO3jNyceMo
 base-work|효과가 있다|Ckeme530KlJGvpPJ
 base-use|사용|w5pQFGfX2izWzPJ2
 base-stop|들르다|5jzZVCJXPV8VH59R
-base-finish|마치다|S0pViLNlUfdFNLcK
+base-finish|마치다|BP0GSOz610P5_qXE
 base-walk|걸어서 가는 거리|dOy9iv7DpikSwPep
 base-lie|거짓말하다|Sz2uJl2AM79n39ZM
 base-lie|거짓말|RErDn2zuxocQGUBn
 base-pay|급여|WVVc9a_dtOFESbW-
-base-turn|회전|YjuM7xa6hiCYNqQH
-base-turn|~살이 되다|YRyOsvThZv4YXAq6
+base-turn|회전|VZ25lmpYPkm3pfiv
+base-turn|~살이 되다|G01PJGYbNT5xbIhQ
 base-stay|숙박|HeTgL2sSbdUZBrl7
 base-stay|상태를 유지하다|rnSirrygx_YbL5d4
-base-leave|남기다|x1TTMoXY2mXxdZAs
+base-leave|남기다|CckLxGmsd9m6V8-A
 base-hold|맡아 두다|tiE_ccAYcbCaxMH_
-base-follow|팔로우하다|GBod1DtXyvJhhwE4
+base-follow|팔로우하다|oi695oXV_EYELnSH
 base-follow|따르다|hsoL1WRkzMHCOPN3
 base-change|변화|RwFXzapsSs0veWUw
 base-change|변하다|hc0toe4Nrh3OIIHL
@@ -93,56 +93,56 @@ base-change|거스름돈|JJQwo4kTjdnkrZwc
 base-keep|계속하다|G97GA8qkPWPzcatk
 base-keep|약속을 지키다|iqfe5SN6uCic5bh7
 base-keep|기록하다|Q2JsVx9rexz3UD_q
-base-hard|단단한|BpeDHYcPhxcCZ2ac
-base-hard|열심히|H6ZZlc7ldOonjtA1
-base-free|자유로운|_ZWPfXj8aI8T1aev
+base-hard|단단한|AiGvBnotgHWXJwIk
+base-hard|열심히|-lARGeX_cYZhhqjK
+base-free|자유로운|gQOyERlXKhdx38UP
 base-free|비어 있는|gAUPEXetAPHgCX8E
 base-next|옆에|rzohwrkzjt4S9g0Y
 base-left|남은|S0yCdJvdTIl_HgOU
 base-empty|비우다|B_4iAycRZIS0w0Q1
-base-cool|서늘한|Kjc1gG7LCb4-h_vR
+base-cool|서늘한|6yXBp2ygoh8BZSvv
 base-bright|영리한|SxNRAdfgBM2ZAL-w
 base-high|높이|fNg7w3ebK6SfcJCp
-base-low|낮게|M6tWkUBDMVoYxLIy
+base-low|낮게|VDILzvIPjcZeYSxK
 base-just|바로|1VkaGvCFU05xa9wy
 base-down|울적한|AlqTbyvEvXywtIVG
 base-back|뒤쪽|fzVtHabeEduISFkv
 base-gate|탑승구|vcGthHYsXhO-nCJj
-base-brush|솔질하다|bNCMimOS__xj12RH
+base-brush|솔질하다|UzBt4T213nyAguOi
 base-dryer|건조기|XNvJGHlU65XRJzBQ
 base-washer|세탁기|Y5AhED8YeRzzGLAf
 base-machine|기계|XA8EslTkBn4OuhJA
 base-lock|자물쇠|2KOl67n1f7jcbm3h
-base-rubbish|쓰레기|NCLLkIHRxL3wX3fp
+base-rubbish|쓰레기|QaIHQDILPy3xLfNb
 base-waste|낭비|LdimJlgr5zjQ0Yi6
 base-waste|낭비하다|MgwALQm4vM8CY972
-base-chore|집안일|gBJ-TwIUfAFcmzXc
-base-repair|수리|zrriUilawBHR9JET
+base-chore|집안일|bpLY4JvcKd2lyBt3
+base-repair|수리|AcJ7ydJuJgSOBi-j
 base-string|끈|GD27VrvqaXe-Uzuu
-base-plastic|플라스틱|qYUoTtVB5Kdd7JoS
-base-metal|금속|jg-vH65Iu0DjXpqX
+base-plastic|플라스틱|j7jchgU2qCV56YTm
+base-metal|금속|wrvMCGnlPWm__nsF
 base-square|광장|YAdkzl7DZA6QS-w5
-base-line|한 줄|AB2Bv6Oj2315q27p
-base-line|노선|VlnbPGuQtmsQOfgb
+base-line|한 줄|BXL2ogUtZN0JXtVx
+base-line|노선|5mw9GUyxAwwZhFpb
 base-side|변|ESvva_Zb2V3wNCuR
 base-side|곁들임 요리|cn7yztF78BrnAKvi
 base-space|우주|nlBrFB4qC4MtLtZ9
 base-area|넓이|ngDKRl0XEQZzSoKK
 base-relative|친척|OQNfKXNefXloN1hm
 base-marriage|결혼|uf6c_4CRfwxTVZoa
-base-conversation|대화|7BVB3dw5s5VctScS
-base-allow|허락하다|uja-TPBdSu5pfYL6
+base-conversation|대화|PJtkN-geeg_JZl8P
+base-allow|허락하다|oy54SiyfgjMCLQKB
 base-appear|나타나다|S9J_QSi5OdRXU8uL
 base-become|~이 되다|RUevfPZZp4hSaEyS
 base-break|부러뜨리다|Xf31F5edd1X0EP-n
 base-break|고장 내다|cNZh4ifv2vryM2Bj
-base-break|고장 나다|j8wAkt1LxrxKa6St
+base-break|고장 나다|DXiNUwqL7IT-oBmt
 base-catch|시간에 맞춰 타다|R05oVzKA_uoQWUnU
-base-continue|계속하다|Cp6IV2emil64ANPA
+base-continue|계속하다|8h82-NS6y6Cx4Ejr
 base-describe|묘사하다|rpe76PljxpRqpknU
 base-expect|예상하다|98XuvTVdZqJXXdDM
 base-join|합류하다|RqDVlZ2BMGLUvATp
-base-mean|못된|zcIq1Z61DcMmVak6
+base-mean|못된|0Q7bwpr1D2opNO8q
 base-miss|놓치다|YrH5Qw-Ylb0FS-Bb
 base-offer|제안하다|GOlUhEFkysuknmTY
 base-offer|제공하다|Nt0SYNQUon9Ct5_T
@@ -151,28 +151,28 @@ base-order|순서|4xgKNMS2jNjLarNh
 base-pass|지나가다|_q_-ShNWRUhVpAAF
 base-pass|합격하다|WPSOXCsduZho9tZi
 base-pass|패스|51r5EsTbqweqO09b
-base-pass|이용권|goSUrKsacDCgdt3F
-base-prefer|더 좋아하다|SMTv46SGfwv7p3He
+base-pass|이용권|FO68xGMbImVfCIAJ
+base-prefer|더 좋아하다|Guf7NphO1hzwGXjt
 base-promise|약속하다|OgogK99mGRjvknjC
 base-promise|약속|J3fs9enwr-ScTHvG
 base-receive|받다|sY22BDi-CfMf7oRH
-base-return|반납하다|QoinXW94fXDvmdEW
+base-return|반납하다|axHF1XcrSet3pcnZ
 base-return|반품하다|CzJ3hTjDCdnazQyP
-base-return|돌아오는|w1dpHR52dK3NUHTt
+base-return|돌아오는|gdIMNha_0VFwaUyE
 base-save|저축하다|VB56CFC_2ak4fGZf
-base-save|저장하다|CvfZAcMDLrtMJWbQ
-base-save|절약하다|na6lR223EPWWp8eg
+base-save|저장하다|sLPADbVlh9Mz7DZx
+base-save|절약하다|hMN7o5V90Tv3ITNG
 base-seem|~인 것 같다|hELGgiClpL_-x880
 base-share|공유하다|x_2m1ehiBX8GK5tU
-base-spend|보내다|9aA2DgQYMA_2GuZa
+base-spend|보내다|z3kiEYE1J0ieENsu
 base-wish|소원|LpR3FGfCiIqj9Vqk
 base-wonder|궁금해하다|oacuZg86IOjt3I_n
 base-worry|걱정|dkU0Ii33rk0oRdvG
 base-available|이용 가능한|paPcnPYlZV4v54Dx
 base-basic|기초적인|tpM5HSI0P85K9l4u
 base-basic|기초|iapSw0ZIhwrRRTC8
-base-certain|확실한|XiKsPWisdHX-XAOT
-base-certain|어떤|lF3aGcb6O3qc3sV7
+base-certain|확실한|oE9Ri7DgYlKzDnOv
+base-certain|어떤|m0S31jrxYDl-oADD
 base-clear|맑은|Rc0AR1xsIKa_0ngH
 base-clear|치우다|i76jpVg4rGIvyKgq
 base-comfortable|편안한|eGQY5GbcV3heI2ny
@@ -182,16 +182,16 @@ base-correct|고치다|QfWkBhWKEKmLKHTv
 base-excellent|훌륭한|FJRJkzCw98sheE9j
 base-fair|공정한|gWV1h2eGAZwJjbhv
 base-fair|박람회|i0JFhdCTDrpGj_ii
-base-far|먼|pQJT-DxncZFlWoTy
+base-far|먼|i3EPnadvsrfJGIyB
 base-kind|종류|lCG_gTVOD3ClN4qg
-base-local|현지의|4YEaCh-UM9vfpzNB
+base-local|현지의|pmnn9FVDzPlgkWgg
 base-modern|현대의|mxYyjJUF0t0h2jks
 base-modern|현대적인|arxqDE1buUo3vzHH
 base-near|가까운|P6RgavSfidHRc25c
-base-necessary|필요한|40bwc0gW5THnoB41
-base-possible|가능한|wiZhfV9Ccxb_UHHV
+base-necessary|필요한|tQtGLyJyDK4NT-FM
+base-possible|가능한|MbB3dLopvsJn8tug
 base-safe|금고|Yglz4icqg_mhPjFv
 base-single|하나의|9CywzX2Vzx9dqUiI
 base-single|일인용의|4vFragZFz1Vp-Vof
-base-single|독신인|BZ7UXYDnov1-W2qM
+base-single|독신인|TvURiXH7kEE6gA_m
 base-strange|이상한|VXjfSDWXvgkNc2HU

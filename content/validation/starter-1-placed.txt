@@ -5,8 +5,6 @@ base-luggage|수하물|0|1mawgs4
 base-practice|연습|0|1rth4h6
 base-borrow|빌리다|0|8u5ihe
 base-entrance|입구|0|12ztcjr
-base-exit|출구|0|1eziqyv
-base-gate|대문|0|1aff9jv
 base-roof|지붕|0|vsx5f3
 base-ceiling|천장|0|8gidqt
 base-stairs|계단|0|qh3qiv
@@ -15,34 +13,23 @@ base-corner|모퉁이|0|16owb4g
 base-basement|지하실|0|19ogkfm
 base-garage|차고|0|1n22h4d
 base-balcony|발코니|0|1r2fmkb
-base-shelf|선반|0|1vs2qgh
-base-carpet|카펫|0|19x187v
 base-curtain|커튼|0|rc6s7y
-base-pillow|베개|0|pexuyb
 base-blanket|담요|0|o4l90f
 base-sheet|시트|0|1eoi5o8
 base-closet|벽장|0|1wmgvx9
-base-basket|바구니|0|2b5ai7
 base-brush|솔|0|ufnszs
-base-comb|빗|0|mefac8
 base-toothbrush|칫솔|0|1oqfu9a
 base-toothpaste|치약|0|17591qk
 base-refrigerator|냉장고|0|11whj5g
 base-freezer|냉동고|0|m64t2c
-base-oven|오븐|0|uav3gb
 base-stove|조리용 화로|0|ewhx6t
 base-alarm|경보기|0|1rfqroc
 base-battery|건전지|0|2el0pt
 base-charger|충전기|0|1hax4fs
-base-trash|쓰레기|0|1bp3aql
-base-dust|먼지|0|1oy6fk5
 base-laundry|세탁물|0|8chgcs
 base-tool|도구|0|1j465g3
-base-hammer|망치|0|ntuflr
 base-nail|못|0|1qx0v8v
-base-rope|밧줄|0|1e44r3r
 base-glass|유리|0|31fvh1
-base-square|정사각형|0|1qcxz1t
 base-side|옆|0|18guwyr
 base-top|맨 위|0|1s1vgcm
 base-bottom|바닥|0|zdg0e1
@@ -69,7 +56,6 @@ base-happen|일어나다|0|196754r
 base-hide|숨기다|0|1q3buve
 base-invite|초대하다|0|1cugqx2
 base-join|참여하다|0|joqol5
-base-knock|두드리다|0|b8v03e
 base-lend|빌려주다|0|s2i1mb
 base-let|~하게 두다|0|1an8sqp
 base-mean|의미하다|0|ngzbpo
@@ -78,7 +64,6 @@ base-order|주문하다|0|5jn1pq
 base-plan|계획하다|0|1f8jsal
 base-reach|도착하다|0|vr6sn3
 base-return|돌아오다|0|h2y586
-base-share|나누다|0|axuay7
 base-shout|소리치다|0|1728ymz
 base-spend|쓰다|0|3pr0j5
 base-wish|바라다|0|1a4x5o
@@ -93,13 +78,11 @@ base-dangerous|위험한|0|1tnmfae
 base-heavy|무거운|0|yrndu5
 base-helpful|도움이 되는|0|tsfqyr
 base-huge|거대한|0|11xm60d
-base-lucky|운이 좋은|0|1jrgb2k
 base-main|주요한|0|zdatv0
 base-normal|보통의|0|1g2k1w6
 base-quick|빠른|0|n4jpsk
 base-safe|안전한|0|rbd70j
 base-simple|간단한|0|1u8qgdr
-base-soft|부드러운|0|4r3cvb
 base-useful|유용한|0|1jerz06
 base-wide|넓은|0|8thl7q
 base-wonderful|멋진|0|1g3hct2
@@ -109,9 +92,7 @@ base-taste|맛|0|odzcip
 base-smell|냄새|0|1ppxltq
 base-choice|선택|0|16uimph
 base-tip|팁|0|5kvtzc
-base-tray|쟁반|0|1k0ge77
 base-straw|빨대|0|h3fyki
-base-pot|냄비|0|1ci9gh4
 base-kettle|주전자|0|gnva39
 base-jar|병|0|105tsct
 base-slice|얇은 조각|0|1f64tsy
@@ -119,39 +100,29 @@ base-piece|조각|0|toxl4n
 base-pair|한 쌍|0|58tcxy
 base-liter|리터|0|1v4qs0j
 base-garlic|마늘|0|vbr06y
-base-pea|완두콩|0|1j1g30h
 base-cabbage|양배추|0|hptoue
 base-cucumber|오이|0|8vtx6c
-base-pumpkin|호박|0|kq6lvq
 base-plum|자두|0|16dmlqo
 base-berry|베리|0|1eya9fo
 base-nut|견과|0|z72yp0
 base-almond|아몬드|0|e6zowt
-base-seed|씨앗|0|1afdopt
 base-salmon|연어|0|1ddfs5t
 base-tuna|참치|0|1ymjvci
 base-shrimp|새우|0|d2fnmi
-base-steak|스테이크|0|a9k7oh
 base-flour|밀가루|0|1ibzlk9
-base-sauce|소스|0|1xbe5xy
 base-add|더하다|0|118u1hz
-base-mix|섞다|0|n3wfmq
 base-boil|끓이다|0|ufrq1q
 base-fry|튀기다|0|1cd718a
-base-bake|굽다|0|o4nyco
 base-pour|붓다|0|m2nomu
 base-pack|포장하다|0|163d0hz
-base-spicy|매운|0|9ogq1h
 base-thin|얇은|0|89v51a
 base-thick|두꺼운|0|1ps0a6t
 base-roll|롤빵|0|1d5853
 base-discount|할인|0|91h9zn
-base-cart|카트|0|1upudmp
 base-zipper|지퍼|0|9ncmuy
 base-sunglasses|선글라스|0|xz9dco
 base-cotton|면|0|13dlapo
 base-leather|가죽|0|1vsmszz
-base-gold|금|0|1hnk1bi
 base-silver|은|0|vnamu5
 base-package|소포|0|11m27im
 base-necklace|목걸이|0|1nk8ozx
@@ -167,7 +138,6 @@ base-mile|마일|0|m45qpk
 base-meter|미터|0|pi2uls
 base-ferry|페리|0|1mbg2f5
 base-motorcycle|오토바이|0|1e5l3yn
-base-van|승합차|0|uj3ag8
 base-helicopter|헬리콥터|0|1wqpw8x
 base-wheel|바퀴|0|zslstr
 base-gas|휘발유|0|p4rlya
@@ -175,13 +145,11 @@ base-speed|속도|0|cs1cl0
 base-highway|고속도로|0|1ya833j
 base-parking|주차|0|1apriay
 base-sidewalk|인도|0|12lz8ai
-base-tunnel|터널|0|1iwci36
 base-elevator|엘리베이터|0|5zfiaq
 base-temple|사원|0|1l7ynmv
 base-castle|성|0|45nz24
 base-tower|탑|0|invsq5
 base-theater|극장|0|1xnp7k9
-base-round|둥근|0|dfvcpk
 base-lost|길을 잃은|0|1g11220
 base-daily|매일의|0|s7mi46
 base-score|점수|0|1tiim10
@@ -207,7 +175,6 @@ base-pop|대중음악|0|1d8q1gz
 base-jazz|재즈|0|1n4w7st
 base-photograph|사진|0|1jnpts7
 base-painter|화가|0|iw63vs
-base-skate|스케이트를 타다|0|j3y6ql
 base-hike|도보 여행을 하다|0|zwla69
 base-relax|긴장을 풀다|0|i23t1m
 base-print|인쇄하다|0|15mz6c3
@@ -237,7 +204,6 @@ base-hallway|복도|0|qnzj35
 base-pupil|학생|0|1efuqg4
 base-partner|짝|0|ipagj7
 base-scissors|가위|0|u648vr
-base-glue|풀|0|q1tgbs
 base-folder|파일철|0|dhv30l
 base-fail|실패하다|0|1cxm47q
 base-solve|풀다|0|zvla6t
@@ -251,7 +217,6 @@ base-weekly|매주의|0|x40q00
 base-advice|조언|0|1m0t5bv
 base-step|걸음|0|1eragsm
 base-contact|연락처|0|1x22luh
-base-printer|프린터|0|1nqkd68
 base-link|링크|0|1kupm4u
 base-user|사용자|0|9hqwzz
 base-comment|댓글|0|1j0ade5
@@ -259,7 +224,6 @@ base-speaker|스피커|0|1g4od1e
 base-headphones|헤드폰|0|15is6hm
 base-microphone|마이크|0|m8ov0m
 base-cable|케이블|0|vyrxwh
-base-click|클릭하다|0|7hqvsw
 base-type|타이핑하다|0|1bnis1e
 base-download|내려받다|0|kl7gml
 base-online|온라인의|0|17c1lgz
@@ -269,10 +233,8 @@ base-chest|가슴|0|xnm2hk
 base-throat|목구멍|0|9r626x
 base-stomachache|복통|0|p79bkv
 base-toothache|치통|0|1apc5xi
-base-elbow|팔꿈치|0|oikkfl
 base-thumb|엄지손가락|0|166hdph
 base-waist|허리|0|1brsykh
-base-bone|뼈|0|zzazrs
 base-blood|피|0|15fmkc
 base-chin|턱|0|s7kdpe
 base-cheek|볼|0|fpvfpc
@@ -294,7 +256,6 @@ base-sadness|슬픔|0|e5jrzk
 base-secret|비밀|0|j9bzuu
 base-joke|농담|0|18hql3l
 base-peace|평화|0|90v7iu
-base-thank|감사하다|0|1j7yatq
 base-fight|싸우다|0|17tl5gj
 base-worried|걱정하는|0|1dt86dc
 base-nervous|긴장한|0|jprxye
@@ -330,52 +291,32 @@ base-shadow|그림자|0|1p787l6
 base-shade|그늘|0|1fgqam6
 base-storm|폭풍|0|3viryn
 base-thunder|천둥|0|y4woth
-base-fog|안개|0|15mhuck
-base-snowball|눈덩이|0|494byg
 base-jungle|정글|0|ahz8ki
 base-waterfall|폭포|0|1ma23t5
-base-pond|연못|0|cfgtoh
 base-stream|시내|0|2ee3c5
 base-shore|물가|0|lhcsym
-base-wave|파도|0|vo6kt8
-base-cave|동굴|0|1t1dddy
 base-soil|흙|0|clp2ic
-base-mud|진흙|0|4usuys
 base-root|뿌리|0|essnxp
 base-bush|덤불|0|g9827c
 base-lily|백합|0|12f4vfl
-base-tulip|튤립|0|1f7r0gg
 base-sunflower|해바라기|0|13hvd56
 base-calf|송아지|0|d13znb
 base-bull|황소|0|1bt2fwm
 base-donkey|당나귀|0|mq2rab
-base-pony|조랑말|0|1h8cbw2
-base-goose|거위|0|ja7t1k
-base-hen|암탉|0|1vlugjm
 base-rooster|수탉|0|7mqa32
-base-chick|병아리|0|19s9hc2
-base-hamster|햄스터|0|1j7rlhb
-base-goldfish|금붕어|0|1r3ba2l
 base-rat|쥐|0|nkyojk
-base-camel|낙타|0|vj53pq
 base-gorilla|고릴라|0|1eoafn9
 base-crocodile|악어|0|1mnqw79
 base-dinosaur|공룡|0|1wv2wr8
 base-eagle|독수리|0|16j13ns
-base-swan|백조|0|k8uan4
 base-pigeon|비둘기|0|qqtttg
 base-crow|까마귀|0|kx48el
-base-nest|둥지|0|1e7wday
-base-fur|털|0|je0qm5
 base-octopus|문어|0|5dy93x
 base-jellyfish|해파리|0|fsi8gr
 base-shell|껍데기|0|1okzlz7
 base-worm|벌레|0|lv73qd
-base-snail|달팽이|0|1pqdx4y
 base-planet|행성|0|1pteu25
-base-rocket|로켓|0|1cxaew8
 base-globe|지구본|0|18yxy0y
-base-bin|쓰레기통|0|ovuqnm
 base-garbage|쓰레기|0|19zdblm
 base-noise|소음|0|1qk5ctz
 base-danger|위험|0|rkgsfn
@@ -385,7 +326,6 @@ base-flat|평평한|0|ak2gww
 base-noisy|시끄러운|0|1qa99kg
 base-shine|빛나다|0|i3zil3
 base-blow|불다|0|18gf2e0
-base-dig|파다|0|116krtv
 base-hunt|사냥하다|0|7z44b5
 base-rise|오르다|0|kwydmo
 base-web|웹|0|1hqln2
@@ -415,10 +355,7 @@ base-sadly|슬프게|0|o6saw5
 base-hurry|서두르다|0|qfbfcy
 base-hook|걸이|0|efrfyw
 base-cushion|쿠션|0|1eeik92
-base-mat|깔개|0|19y7ua4
 base-sponge|스펀지|0|i8wf4o
-base-bucket|양동이|0|vvzarw
-base-ladder|사다리|0|1piew6y
 base-needle|바늘|0|1iioieu
 base-pin|핀|0|1da9wd2
 base-hanger|옷걸이|0|1632ejb
@@ -432,7 +369,6 @@ base-heater|난방기|0|1mbtggj
 base-stamp|우표|0|1w00qqp
 base-mail|우편|0|15vakkh
 base-mailbox|우편함|0|d4uqhk
-base-toaster|토스터|0|wqyhf0
 base-teaspoon|찻숟가락|0|17fu7on
 base-vase|꽃병|0|ttb2fj
 base-pajamas|잠옷|0|1soffpr
@@ -448,7 +384,6 @@ base-greet|인사하다|0|fhz1sh
 base-mad|화가 난|0|13u858g
 base-dislike|싫어하다|0|o1jkxd
 base-sum|합계|0|13v06d9
-base-ribbon|리본|0|eyiltj
 base-mitten|벙어리장갑|0|170otl1
 base-username|사용자 이름|0|2uyh86
 base-login|로그인|0|safmx3
@@ -462,22 +397,16 @@ base-seaside|바닷가|0|od4ydn
 base-barn|헛간|0|zkz052
 base-tractor|트랙터|0|aigp33
 base-duckling|새끼 오리|0|10jmpyv
-base-bubble|거품|0|84g4yu
-base-vet|수의사|0|ms80t7
 base-lick|핥다|0|zivsc0
 base-meow|야옹거리다|0|1wvm7zp
 base-raisin|건포도|0|2dxy0f
 base-eggplant|가지|0|1q26vdc
-base-lime|라임|0|1ueg7ll
 base-stew|스튜|0|fmxum6
 base-oatmeal|오트밀|0|13judx2
-base-tub|욕조|0|e4bj8f
 base-cube|정육면체|0|1tnjg0l
 base-shiny|빛나는|0|gl07n6
 base-magic|마술|0|5hnm8i
-base-puppet|인형극 인형|0|8uh8xx
 base-circus|서커스|0|nr2xcq
-base-clown|광대|0|1h4qzjc
 base-bounce|튀다|0|1066aqv
 base-schoolwork|학업|0|4xqke0
 base-chalkboard|칠판|0|1o44xko
@@ -515,7 +444,6 @@ base-play|연극|0|19eebr6
 base-close|가까운|0|f8nt6s
 base-close|친한|0|vwsrj
 base-lie|눕다|0|14oc1le
-base-turn|차례|0|cqryfw
 base-show|공연|0|womiwa
 base-pick|고르다|0|1ogh1pj
 base-pick|따다|0|aogbr5
@@ -527,7 +455,6 @@ base-same|같은|0|2lfl
 base-right|바로|0|iv52vt
 base-weak|약한|0|1nge2aw
 base-weak|힘이 없는|0|l44q6q
-base-little|작은|0|hv9akf
 base-sure|확신하는|0|1ukmj1s
 base-never|결코 ~않다|0|zkplu
 base-still|여전히|0|153zj9u
@@ -558,22 +485,15 @@ base-fish|낚시하다|0|l90xhb
 base-waiter|남자 종업원|0|1u1s2qs
 base-knife|칼|0|5wnpk
 base-chopsticks|젓가락|0|aunjct
-base-pepper|후추|0|xjvza6
-base-mushroom|버섯|0|1x5jpa2
 base-cereal|시리얼|0|1mgj4ur
-base-sour|신|0|3as72a
 base-smell|냄새를 맡다|0|h2dlhz
-base-feed|먹이를 주다|0|apl4ya
 base-extra|추가의|0|etsiuo
-base-coconut|코코넛|0|9uey9t
 base-tasty|맛있는|0|syvfwe
 base-cent|센트|0|p3eh96
 base-sale|판매|0|waf8cz
-base-button|단추|0|5cbp2e
 base-expensive|비싼|0|15vx23i
 base-cost|비용이 들다|0|179sn8h
 base-model|모델|0|sz1eg2
-base-tag|이름표|0|12g6ey6
 base-bike|자전거를 타다|0|1j6v525
 base-flight|항공편|0|1yjt38r
 base-island|섬|0|1qul53i
@@ -584,14 +504,11 @@ base-camp|야영하다|0|14njgcd
 base-lift|들어 올리다|0|d8qvif
 base-language|언어|0|1mc9rax
 base-straight|곧장|0|3yvtcb
-base-pet|쓰다듬다|0|1s2ajg0
 base-club|동아리|0|1n9hp8j
-base-comic|만화|0|1cfldbm
 base-exercise|운동하다|0|1unom7r
 base-goal|골|0|e1tn86
 base-field|운동장|0|xh8fs6
 base-copy|베끼다|0|1415ze9
-base-helmet|헬멧|0|e9c7aq
 base-example|예|0|1nlpg0h
 base-idea|생각|0|ppqay5
 base-grade|학년|0|173n7b2
@@ -609,7 +526,6 @@ base-medicine|약|0|lgl851
 base-cough|기침하다|0|fah5qc
 base-awake|깨어 있는|0|1f4683k
 base-feeling|감정|0|1jinxnf
-base-luck|운|0|1xjtqct
 base-kiss|입맞추다|0|255uv2
 base-frightened|겁먹은|0|1uuj28k
 base-thousand|천|0|jjzn5o
@@ -633,18 +549,15 @@ base-earth|지구|0|1dszhjk
 base-ocean|대양|0|4xixdu
 base-plant|심다|0|1sun0sm
 base-autumn|가을|0|xql07i
-base-cloudy|흐린|0|11qb75l
 base-grow|자라다|0|199f0dt
 base-wave|흔들다|0|4f5rtl
 base-bat|방망이|0|11maegy
 base-set|세트|0|bpsere
-base-welcome|환영하다|0|2yd4f6
 base-treasure|보물|0|fm5bvr
 base-grandson|손자|0|k2uxau
 base-granddaughter|손녀|0|b7h1ec
 base-twin|쌍둥이|0|bx1ps1
 base-broom|빗자루|0|1bqjnrs
-base-mop|대걸레|0|6dserb
 base-sneaker|운동화|0|15g3isg
 base-chat|잡담|0|1wkxpth
 base-ugly|못생긴|0|1tazxl5
@@ -655,9 +568,204 @@ base-swing|흔들다|0|spm6p
 base-slide|미끄러지다|0|672psc
 base-paintbrush|그림붓|0|13epnhc
 base-hoodie|후드 티|0|1pgfq5
-base-net|그물|0|v4ccue
 base-sixth|여섯 번째|0|1703zg7
 base-seventh|일곱 번째|0|1w6tmc3
 base-eighth|여덟 번째|0|cy6eu5
 base-ninth|아홉 번째|0|nwsqnt
 base-tenth|열 번째|0|g6x6af
+base-quiet|조용한|0|yguehl
+base-weather|날씨|0|dgupdj
+base-picture|사진|0|1qyah85
+base-old|나이가 ~인|0|xe9e1l
+base-apartment|아파트|0|1xx5kp2
+base-building|건물|0|1ni5zx0
+base-television|텔레비전|0|1jjw63a
+base-holiday|휴일|0|ktr9su
+base-clothes|옷|0|ouftxz
+base-sweater|스웨터|0|1a2gapr
+base-glasses|안경|0|sg7f8h
+base-grandmother|할머니|0|1xb3cnv
+base-grandfather|할아버지|0|1uob7fz
+base-parent|부모 중 한 사람|0|x1bkwx
+base-aunt|이모|0|1hiy5tq
+base-uncle|삼촌|0|x6p82p
+base-cousin|사촌|0|cgma4i
+base-husband|남편|0|t1f924
+base-wife|아내|0|ycvjb1
+base-person|사람|0|rp8pq4
+base-people|사람들|0|f8dcz9
+base-neighbor|이웃|0|i4a4fm
+base-guest|손님|0|4uy7ik
+base-address|주소|0|l8v1sr
+base-world|세계|0|1tbo5ep
+base-country|나라|0|1307s6z
+base-thing|것|0|vfi20h
+base-start|시작|0|m3ww21
+base-sunday|일요일|0|hndfwq
+base-monday|월요일|0|hnipk1
+base-tuesday|화요일|0|1ebl1yz
+base-wednesday|수요일|0|yjc3sz
+base-thursday|목요일|0|26dsb5
+base-friday|금요일|0|jthkfq
+base-saturday|토요일|0|1kemzqc
+base-weekend|주말|0|1v622gw
+base-afternoon|오후|0|1md4ltg
+base-evening|저녁|0|1hkuk0f
+base-answer|대답하다|0|1ib7t77
+base-love|아주 좋아하다|0|1yd135o
+base-play|경기하다|0|s90bzw
+base-play|연주하다|0|wm6lcs
+base-play|놀이|0|szn016
+base-begin|시작하다|0|12yi5mo
+base-finish|끝내다|0|14h69hk
+base-walk|산책시키다|0|1rumhiz
+base-bring|가져오다|0|nxvmqv
+base-carry|나르다|0|izuock
+base-remember|기억하다|0|zqyn7p
+base-forget|잊다|0|184e5og
+base-change|바꾸다|0|rj48hf
+base-difficult|어려운|0|1mr3g16
+base-early|이른|0|eajzao
+base-different|다른|0|kxapue
+base-right|올바른|0|1wm5x3t
+base-beautiful|아름다운|0|si3vcc
+base-best|최고의|0|1mamnm1
+base-better|더 좋은|0|yi5mob
+base-wrong|틀린|0|d6hpi9
+base-true|사실인|0|1lbcmvz
+base-real|진짜의|0|1om4eed
+base-special|특별한|0|xhltlr
+base-always|항상|0|yfhas5
+base-often|자주|0|2jcsoj
+base-sometimes|가끔|0|1m80ljh
+base-just|방금|0|qxjjtt
+base-also|또한|0|1gbl9hm
+base-really|정말로|0|1c5u74i
+base-well|건강한|0|1q4x6fl
+base-together|함께|0|1d6f1j9
+base-inside|안에|0|kkd6lv
+base-outside|밖에|0|ibf1py
+base-only|오직|0|1otsr6a
+base-message|메시지|0|1vd84df
+base-choose|고르다|0|dxhbhx
+base-throw|던지다|0|ttubru
+base-touch|만지다|0|fjolcj
+base-visit|방문하다|0|97tajt
+base-correct|올바른|0|18lc11
+base-favorite|가장 좋아하는|0|w8q2bx
+base-friendly|친근한|0|jtcctw
+base-breakfast|아침 식사|0|1baut08
+base-restaurant|식당|0|6w1f25
+base-vegetable|채소|0|14zjhh9
+base-delicious|맛있는|0|xlt43b
+base-thirsty|목마른|0|23zp0d
+base-sausage|소시지|0|e2z4s9
+base-lemonade|레모네이드|0|89z5xn
+base-healthy|건강한|0|z5einv
+base-season|계절|0|1hptxwx
+base-supermarket|슈퍼마켓|0|blph9z
+base-travel|여행|0|1ygqbc6
+base-trip|여행|0|1tf631r
+base-vacation|휴가|0|1pgxjra
+base-airport|공항|0|hksgb2
+base-station|역|0|m2wuxq
+base-subway|지하철|0|142p2kt
+base-bicycle|자전거|0|bl52uq
+base-driver|운전사|0|dg7su7
+base-village|마을|0|1v4bya
+base-north|북쪽|0|1jmci5f
+base-south|남쪽|0|wijkll
+base-east|동쪽|0|1ni42pd
+base-west|서쪽|0|12lqvbw
+base-arrive|도착하다|0|10ucs7y
+base-airplane|비행기|0|1byw5r5
+base-football|미식축구|0|e4fvt9
+base-painting|그림|0|l8d3gl
+base-drawing|그림|0|h0lqud
+base-artist|예술가|0|yc0ty7
+base-enjoy|즐기다|0|1t0w23h
+base-classroom|교실|0|y473ss
+base-question|질문|0|1ywo806
+base-sentence|문장|0|165whqw
+base-alphabet|알파벳|0|154ntgi
+base-english|영어로 된|0|1eefqv7
+base-korean|한국의|0|5gjuzd
+base-science|과학|0|2r5w9j
+base-classmate|반 친구|0|6qecjm
+base-problem|문제|0|6byswo
+base-understand|이해하다|0|7j45wu
+base-repeat|반복하다|0|13c1paj
+base-guess|추측하다|0|hrhrdo
+base-meeting|회의|0|19cd3bp
+base-police|경찰|0|k1m5qu
+base-dentist|치과 의사|0|1ag4diq
+base-keyboard|키보드|0|ivw922
+base-shoulder|어깨|0|1ahsluz
+base-hospital|병원|0|1k4fpad
+base-headache|두통|0|1j4r4iv
+base-laugh|웃음|0|1xz0sow
+base-scared|겁먹은|0|vme409
+base-excited|신이 난|0|g4zsef
+base-thanks|감사|0|1erejd9
+base-her|그녀에게|0|ot2bwg
+base-that|그|0|1wmd9ua
+base-his|그의 것|0|m8a07q
+base-thirteen|열셋|0|1sis6w4
+base-fourteen|열넷|0|ypercd
+base-fifteen|열다섯|0|kr4lvr
+base-sixteen|열여섯|0|vpkpgm
+base-seventeen|열일곱|0|gaz2av
+base-eighteen|열여덟|0|6i02bi
+base-nineteen|열아홉|0|1dkv132
+base-thirty|서른|0|edtguc
+base-forty|마흔|0|19imzxf
+base-fifty|쉰|0|2otqqq
+base-sixty|예순|0|uwcyw3
+base-seventy|일흔|0|1w92reb
+base-eighty|여든|0|u4xqmw
+base-ninety|아흔|0|w6ttia
+base-hundred|백|0|qwk85g
+base-second|두 번째|0|3jnprm
+base-third|세 번째|0|lyt2t
+base-fourth|네 번째|0|o1npnp
+base-fifth|다섯 번째|0|1kx8nfc
+base-mine|나의 것|0|1ci6058
+base-yours|너의 것|0|iu5ikl
+base-hers|그녀의 것|0|723p5k
+base-ours|우리의 것|0|zf54q
+base-theirs|그들의 것|0|10flcs3
+base-which|어느 것|0|1l7xu9u
+base-whose|누구의|0|12qk1yx
+base-every|모든|0|1iw6nj9
+base-another|또 하나의|0|1bxgdko
+base-both|둘 다|0|17h4wj2
+base-much|많은|0|1q0rfbl
+base-will|할 것이다|0|14omqfs
+base-must|해야 한다|0|1h12n6m
+base-because|왜냐하면|0|wpipvp
+base-if|만약|0|1765w04
+base-before|하기 전에|0|zuqsx
+base-after|한 뒤에|0|1xnwms
+base-about|관하여|0|gpzx0h
+base-over|위에|0|ub65wz
+base-behind|뒤에|0|cc6r58
+base-between|사이에|0|7vnp0g
+base-into|안으로|0|1wrhs83
+base-around|주위에|0|5sbe90
+base-once|한 번|0|1puma8f
+base-twice|두 번|0|1b1fpry
+base-ground|땅|0|1es1pje
+base-giraffe|기린|0|o5m9ur
+base-butterfly|나비|0|5tlism
+base-princess|공주|0|6dzt9h
+base-fridge|냉장고|0|1sg8g7m
+base-telephone|전화기|0|1nv82c6
+base-japan|일본|0|r5rm57
+base-china|중국|0|11mdheh
+base-canada|캐나다|0|q1bqtv
+base-america|미국|0|eqi9mx
+base-london|런던|0|1rl9n0u
+base-paris|파리|0|1taziyc
+base-france|프랑스|0|14jca1j
+base-spain|스페인|0|17m0mh4
+base-asia|아시아|0|1mfp36k

@@ -1,105 +1,105 @@
-phrase:take-care-of|돌보다|tkZydibDZPl8BbXf
+phrase:take-care-of|돌보다|Dqze8ovyJOMku9Vj
 phrase:take-care-of|맡아서 처리하다|i20f1wNSa2ZyqRIa
 phrase:as-soon-as|~하자마자|rCH4oT3Pqzg4rCvU
-phrase:get-off|내리다|zuuhhOVn7X1Xgg81
+phrase:get-off|내리다|vBnHu4eqQxYaXc20
 phrase:put-it-off|그 일을 미루다|Ib5bP2xS1Kkt4FmL
-phrase:drop-me-off|나를 내려 주다|NpU65WXpMFQD3OPT
+phrase:drop-me-off|나를 내려 주다|dlhDbsx63pdJIRPs
 phrase:would-like-to|~하고 싶다|uj1nMQYhbi3eMYlF
 phrase:would-like|원하다|rJV2yxoUl4WXugXN
 phrase:would-you-mind|~해 주시겠어요|2poOcGqm_TYfAvlc
 phrase:how-about|~는 어때|eqPZI8VeJKvG4PUi
 phrase:what-about|~는요|RXv0aJAvPeHi6nXV
 phrase:in-advance|미리|OE4kP28hV-EPFNI_
-phrase:as-usual|평소처럼|a1fPL8LB6CF19elw
+phrase:as-usual|평소처럼|Pi5VFhzBmLw9J-Ht
 phrase:in-stock|재고가 있는|PuovMZfe7aOW6c4G
-phrase:out-of-stock|품절된|PxENAznRUBB7DwI_
+phrase:out-of-stock|품절된|3ZH28rJhuXMPsApQ
 phrase:on-sale|할인 중인|pr-bWHX6s-HQ_AxM
 phrase:try-on|입어 보다|T7g8DCd5SK6yiiWi
 phrase:in-the-meantime|그동안에|GKTIAKMLvmGQJG5w
 phrase:check-in|체크인하다|KnANZMR5P7EagzjH
 phrase:check-out|체크아웃하다|GajrUVZhnquwA4Pp
-phrase:check-out|살펴보다|eLIOD5llBLj1W_E0
+phrase:check-out|살펴보다|A2uq9vx2cUbngzpX
 phrase:find-out|알아내다|bXR7m6FQy3XWgSop
 phrase:pick-up|찾으러 가다|5hNQWEksZ8iJrG_g
-phrase:pick-up|데리러 가다|aCkl1rxSTnhOxsJs
-phrase:pick-up|줍다|UG2HyFpctHRTcGbe
+phrase:pick-up|데리러 가다|zkWhQ7kp21fvHQpK
+phrase:pick-up|줍다|VQhXjZVXiGAtRXKQ
 phrase:shoulder-blade|날개뼈|uLhBA_u51JQemWnl
 phrase:figure-out|알아내다|j5e0uzAiuY8wIhdX
 phrase:be-supposed-to|~하기로 되어 있다|ECctd41pX18rVyWi
 phrase:point-out|짚어 주다|deLjgzUMsgF9QMfk
 phrase:look-up|찾아보다|5NVZCt7UD7Jta-hq
-phrase:turn-in|제출하다|5AstMp3ZFXKkAVLV
-phrase:work-out|운동하다|IyEoLIHJ-0512jyN
+phrase:turn-in|제출하다|6Yru-ENguGLI4SGY
+phrase:work-out|운동하다|8ji22wFEPQkx4Uqc
 phrase:instead-of|~ 대신에|Ma6-Wh6X5OG6qpJn
 phrase:get-together|모이다|210mE8tGqYmw5Atn
 phrase:back-up|백업하다|Fx-VffaAdhSqkAsz
-phrase:log-out|로그아웃하다|laUobhrmdcsAWNhz
+phrase:log-out|로그아웃하다|9xu3d-LWT5MHZfU4
 phrase:shut-down|종료하다|9XcO91W2rWKf3HeN
 phrase:plug-in|꽂다|4pONv12elPpAuLv9
 phrase:qr-code|큐알 코드|aDSWCBrrHNZzyEft
-phrase:log-in|로그인하다|gTuLr5uL2dTOF8Wp
+phrase:log-in|로그인하다|Pv1e8BnH-tUFaxFL
 phrase:credit-card|신용 카드|jv2f3eg9LEbKAJY1
 phrase:gift-card|상품권|pMQcHCZQS5jmiHPN
 phrase:baggage-claim-ticket|수하물 확인표|vqftl9JpC-PY7z5X
-phrase:car-rental|렌터카 대여|jqE8AFcuNGRr2YQz
+phrase:car-rental|렌터카 대여|uh2TctmsyHwYktSY
 phrase:could-i-have|~을 주시겠어요|fanXUH2-T2T40z1n
 phrase:set-out|출발하다|k5nOLQPEcVg9mQJH
 phrase:break-room|휴게실|d2NoMFaJ3aplgS9c
 phrase:vocabulary-notebook|단어장|pdt93FNU3g3YZM3-
-phrase:write-down|적어 두다|IeuUZhv2XgmDi6DQ
+phrase:write-down|적어 두다|yGzARf81d_qoWlDa
 phrase:take-notes|필기하다|8uhymlnlRsaypFBb
-phrase:look-for|찾다|7P0gBhxH9JWrmnIy
+phrase:look-for|찾다|oOQdWuWKHDsDAqLl
 phrase:ask-for|요청하다|tBkUxuPSw-51Bol4
 phrase:look-forward-to|기대하다|RCjCyqnJFSZydvi2
-phrase:break-down|고장 나다|Qlx41rOKMO1zT_8N
+phrase:break-down|고장 나다|Wg2xyLUfturcU1tG
 phrase:turn-down|낮추다|hRqwHTCzecz3kNvo
 phrase:come-over|놀러 오다|ItiSVm2JFXnBIPUm
 phrase:come-up|생기다|-sNXGP3HEybBX3-w
-phrase:put-off|미루다|Q5d55rjkVoaZDg5q
+phrase:put-off|미루다|7rM6TXEoNzQFkRfx
 phrase:wake-up|깨우다|mPV8GhPQE_oIzVzF
-phrase:eat-out|외식하다|yqctPO7DRzuxsW7b
+phrase:eat-out|외식하다|ENJ3oBeveu2X1X3y
 phrase:in-person|직접 만나서|I1hDEoxMUM1PyREw
 phrase:in-front-of|~앞에|gM_BqolMkm45rOXJ
 phrase:on-the-way|가는 길에|yxeCneMTYZmRyesZ
 phrase:for-the-first-time|처음으로|4lTO-EqAGMLrF3uw
 phrase:bowling-alley|볼링장|IA-47dzchac_oUea
 phrase:ice-rink|아이스링크|d1gnkPSAtqiSyEtW
-phrase:flight-attendant|승무원|WrLtjk3CLFcDqS51
+phrase:flight-attendant|승무원|U0Igy8Z99gel-rYb
 phrase:double-bed|더블 침대|fEkG4jB-upy_anWT
 phrase:double-room|2인실|Pr_3PA9dGgEl_3YH
 phrase:registration-desk|접수처|8fjdFSzjMtdOY6y8
-phrase:kickoff-meeting|첫 회의|0dqObAELXLRtmkyh
+phrase:kickoff-meeting|첫 회의|PC17ccjSOqKqhpOH
 phrase:follow-up-meeting|후속 회의|T0wDEU7lAQtQkZzQ
 phrase:airplane-mode|비행기 모드|NLHU6eYM8lGhxbAY
 phrase:dark-mode|다크 모드|KvZvtFy5UAIAYBNs
 phrase:a-slip-of-paper|종이 한 조각|R6sN5taE38RbGFsS
 phrase:first-aid-kit|구급상자|0HQURzGTEHb0Qzd6
-phrase:sporting-goods|스포츠용품|8ioCew-_bqz1afrJ
-phrase:a-piece-of-jewelry|장신구 한 점|_zDi9R16LUuG-hUr
+phrase:sporting-goods|스포츠용품|GNeuMZi0zV6heRRG
+phrase:a-piece-of-jewelry|장신구 한 점|Vz3aHYnReqvSaOg4
 phrase:in-pairs|둘씩|c0fC2GSBKSRjXM_6
 phrase:by-mistake|실수로|tgdjMbBTpEq2k_lY
 phrase:give-me-a-hint|힌트를 주다|x8_S3YZ-08zCh0Vs
 phrase:set-a-reminder|알림을 설정하다|fIFquDtF_kS497aZ
-phrase:study-for-a-test|시험을 준비하다|I3fWzA-jQ6OyZ5Y-
+phrase:study-for-a-test|시험을 준비하다|tkrjdiIrRy4-taGh
 phrase:take-off|이륙하다|zb206QY898d_di19
 phrase:take-off|벗다|qphp4RRJUuGXlRIn
-phrase:put-on|입다|nYIV4Ni8NXTdy5ze
+phrase:put-on|입다|cwc-8xVw-KXYSV-I
 phrase:put-on|틀다|NAzWxfNIdyavxvG6
 phrase:take-out|꺼내다|pWHUOeptdWnZCRF-
-phrase:take-out|내다 버리다|hyOms7jIEslfc053
-phrase:at-ease|마음이 편한|nyGSoMdiUBQ-9gDi
+phrase:take-out|내다 버리다|l_wSywm10EPoT4Xt
+phrase:at-ease|마음이 편한|Y7ZBItcXsawDtm7J
 phrase:cold-brew|콜드브루|OchTTpOi1dDNZ3B9
 phrase:dry-cleaner-s|세탁소|VKYZxs_1O273NGHE
 phrase:dry-cough|마른기침|C7nh9jPYgGh3739s
-phrase:go-down|지다|X9Nxlk51lOhKFy4b
+phrase:go-down|지다|Qa_RQloj1Cx2yCB9
 phrase:go-down|가라앉다|pcKTESHnz2GiRrdB
-phrase:go-down|떨어지다|2LhpcyOyzg0BqjbD
+phrase:go-down|떨어지다|1aE0qXTdfFPD_Cax
 phrase:boarding-pass|탑승권|1xGWSdXrm9q-HIgW
 phrase:stop-by|잠깐 들르다|REBuVScoKSwOV8WV
-phrase:get-started|시작하다|-pwauWGBRXp-_URH
-phrase:get-out-of|~에서 나오다|iZs4EkYXpYs_cF_A
+phrase:get-started|시작하다|t4VDgX1ZSm_r_2Hm
+phrase:get-out-of|~에서 나오다|VV8n_n6utHAa0ztc
 phrase:get-some-exercise|운동을 좀 하다|Vbd77Hx68nB6ZW9y
-phrase:take-a-deep-breath|숨을 깊이 들이쉬다|ymXPwBXqfI0sSaUu
+phrase:take-a-deep-breath|숨을 깊이 들이쉬다|cUUPVPWZVRSlpBND
 phrase:take-away|치우다|7MDE2_7a5iCpwEzv
 phrase:have-a-moment|잠깐 시간이 나다|sdYfvcI4dIhAjTSy
 phrase:have-a-signal|신호가 잡히다|E1xZarRQMTw6DNhD
@@ -110,16 +110,16 @@ phrase:bed-frame|침대 틀|CHhbw4p2Rk-wKYfe
 phrase:bunk-bed|이층 침대|nw5TK57Mv-WQMhoy
 phrase:power-outage|정전|zWdY2jehTpsVJEjr
 phrase:smoke-detector|연기 감지기|9ZGJbwpu2S88g-eE
-phrase:for-rent|임대 중|fwjI5lA5khmHshOS
+phrase:for-rent|임대 중|EjQXIwkM2w-0_4S0
 phrase:move-into|~에 이사하다|MMHorC1R3ADa_iru
 phrase:move-into|~로 이동하다|mEQDBLz_KtNahd8M
 phrase:move-out-of|~에서 이사 나가다|lyXCB4zQDuWX_-ca
 phrase:move-out-of|~에서 벗어나다|OPO7V91MTowqANH1
 phrase:walking-tour|도보 여행|cXa2ThIP-xZqIXA9
 phrase:hand-out|나눠 주다|M4S9QC-cKE4OHoi7
-phrase:pop-up|갑자기 나타나다|Ur5Mg4kzAyc_RF52
+phrase:pop-up|갑자기 나타나다|xT2D-XdiPQky3m9N
 phrase:wait-in-line|줄 서서 기다리다|kVM8g6kS4aJCZ39f
-phrase:time-slot|시간대|49M1S4V8eK2fa-kr
+phrase:time-slot|시간대|o2auhJWljmb_Az2r
 phrase:screen-time|화면을 보는 시간|Fq2Re_3403PAfxlv
 phrase:fairy-tale|동화|seQjh-9Z_kdceO8x
 phrase:teddy-bear|곰 인형|VyUb_IonARBoyX3N
@@ -137,20 +137,20 @@ phrase:sell-out|매진되다|H8kOXF1j9pJ8mZih
 phrase:stage-fright|무대 공포증|BrUHBw1NMAfzQElh
 phrase:opening-night|첫 공연일|kJClKg7jjOqp2iPS
 phrase:theme-song|주제가|iUiNVaYJqD499Rw4
-phrase:special-effects|특수 효과|Z_eJY3F9m1A0KCr6
+phrase:special-effects|특수 효과|Ggq23w4FGlk-WeMi
 phrase:warm-up|몸을 풀다|7_lyBgfxIJ59tzx1
 phrase:cool-down|몸을 식히다|mk_R8SkggsT9zlIn
 phrase:home-run|홈런|YHrYhR1mbKbNjmIY
-phrase:free-throw|자유투|ITTikJqcm7o1eWxx
+phrase:free-throw|자유투|ZyGAqZ51J87OAWzb
 phrase:in-the-lead|앞서서|8Z7BR48_-_I7QUE-
 phrase:take-the-lead|선두에 나서다|KuheVwcxlPtajfF5
 phrase:personal-best|개인 최고 기록|1M6AT-3UiDeS9xFo
-phrase:in-shape|몸 상태가 좋은|WEzv7YxI89AcN5Za
-phrase:scuba-diving|스쿠버 다이빙|-WgWuSzt6UJ1FKNs
+phrase:in-shape|몸 상태가 좋은|-FfWjq20Nonlz7M7
+phrase:scuba-diving|스쿠버 다이빙|xlHhG9skjxxY-1eY
 phrase:martial-arts|무술|wUEGL7v2VqGUJmNr
 phrase:track-and-field|육상|RHCXsYqa852q_XWG
 phrase:training-session|훈련|tq9DlQZ7WtORVqGD
-phrase:line-up|줄을 서다|gSE-wH99UJNlaXs6
+phrase:line-up|줄을 서다|KmxsGq_LAB-u8gkX
 phrase:club-sandwich|클럽 샌드위치|loYqdkbQV1-xSsTX
 phrase:welcome-kit|환영 선물 세트|E_xK5BBTPOw479G1
 phrase:office-supplies|사무용품|-hOV3ESsmdbbiFd9
@@ -162,7 +162,7 @@ phrase:even-though|비록 ~이지만|cVBK2G9-MxnPkvBy
 phrase:even-if|설령 ~하더라도|k_eOAaqvZY3BRNRO
 phrase:even-when|~할 때조차|Gckxf_cwIvu0tat5
 phrase:exclamation-point|느낌표|sZ2aLnSciEgZmeDx
-phrase:quotation-mark|따옴표|9u5dj8TRy9fbJAFr
+phrase:quotation-mark|따옴표|TQNl8d4gTVpyvbUQ
 phrase:capital-letter|대문자|KL4sVInWwd5IqwQv
 phrase:final-exam|기말고사|Dt_JMMJKvN87yTKy
 phrase:school-supplies|학용품|a8mjZqMSLikTSocr
@@ -185,23 +185,23 @@ phrase:go-bad|상하다|lTLT5W_z9IELgV9W
 phrase:heat-up|데우다|8qzfAV3YUcIuiM3K
 phrase:leave-out|빼다|e--gSJL6Pm15PPuv
 phrase:ground-beef|다진 소고기|V40piXk9vCinqgtw
-phrase:cutting-board|도마|B37C-9Y8dmwFWv_K
+phrase:cutting-board|도마|eOLDT-tuS6wYvCYC
 phrase:by-weight|무게에 따라|p6_9uiICextQ9hqp
 phrase:in-season|제철인|Ls0SZ1TWHxlg88jZ
 phrase:throw-away|버리다|alDoRActzB3rbTKS
 phrase:in-half|반으로|GnyJpDsIU95oTn7y
 phrase:left-over|남은|CQ1sHGRpTt4p0z1H
 phrase:set-menu|세트 메뉴|8hoVQfqpSRJvb4Px
-phrase:run-late|예정보다 늦다|l14q9hW7bhpwBmv2
+phrase:run-late|예정보다 늦다|JnjWuLP5iy3V73XE
 phrase:is-it-all-right-if|해도 괜찮을까요|ihKt4jSCmlajFVjS
 phrase:jet-lag|시차 적응 문제|Ptqol2Nywg3ypVko
 phrase:time-zone|시간대|F2w1RzVj2gpYIidF
 phrase:boarding-time|탑승 시간|LU_uo7BO8DhuZLnP
-phrase:cabin-crew|객실 승무원|xIETTcwN1vVxuN0O
+phrase:cabin-crew|객실 승무원|z9u_QArQmh3TFZ9U
 phrase:duty-free-shop|면세점|4pMjC8vz5tPunsn_
 phrase:connecting-flight|연결편|IbuKK45rdOzhX-tR
 phrase:travel-insurance|여행자 보험|lWZe0jzuI2jb_KKX
-phrase:overhead-bin|기내 선반|knsDJBmFwYktjYEv
+phrase:overhead-bin|기내 선반|Od2ePZFwELeLDpdh
 phrase:economy-class|일반석|FkylHG5qKRKLfO58
 phrase:business-class|비즈니스석|ylaOvsCCFp5YVNDu
 phrase:room-service|룸서비스|X-h6uq9aqU0WCKDV
@@ -221,46 +221,46 @@ phrase:toll-road|유료 도로|tm7_8DN0ocsBoCmj
 phrase:parking-ticket|주차 위반 딱지|VFn3gq9tpVuNcTWI
 phrase:public-transportation|대중교통|tSp3B5FOI4Bg72GI
 phrase:express-train|급행열차|ch4K3ByeJR1drT-E
-phrase:local-train|완행열차|S5LpUu0mLflNwhkZ
+phrase:local-train|완행열차|OJ9Zv0gO7EQ2VY0G
 phrase:bike-lane|자전거 전용 차로|fGV7pCc_k43bX6TJ
 phrase:speed-limit|제한 속도|c7ntlnr_RRa4y5X_
 phrase:go-through-customs|세관을 통과하다|ovjmEC8gxz8iUZHO
 phrase:on-board|탑승한|bTfk5LQzFDDivFMe
 phrase:go-ashore|배에서 내리다|fUZdEbHWulT3fULD
-phrase:pull-over|길가에 차를 세우다|cdLT-UcKUXnu0jJX
+phrase:pull-over|길가에 차를 세우다|pN2uMVPYXnzFIjAM
 phrase:run-out-of-gas|기름이 떨어지다|1wGYkoC0vDNMwM9j
 phrase:slow-down|속도를 줄이다|QiMah3Lmjlf8tHe5
-phrase:speed-up|속도를 높이다|2W1jTdvkcUVzzBef
+phrase:speed-up|속도를 높이다|WWIFO7gU_Ggs2RKo
 phrase:rearview-mirror|룸미러|U0sgUKkeV44-GuV9
 phrase:checked-bag|위탁 수하물|UvDrgGDH3PiKoabf
 phrase:departure-board|출발 안내판|R16jLYDU9XE-1M0e
-phrase:change-trains|기차를 갈아타다|yZ6uriLkceL0azI_
+phrase:change-trains|기차를 갈아타다|F8B4e4ByFpBCxMON
 phrase:on-the-way-back|돌아오는 길에|fmmdBT41t-EaJn0-
 phrase:fill-up|가득 채우다|hK9IG8Q7t4bp78hS
 phrase:make-sure|확인하다|W2C6DF6kA37dSGCC
 phrase:had-better|~하는 게 좋겠다|lG6nMrXFlOppssRZ
-phrase:so-that|~하도록|c2hl6kEoyFV--pxm
-phrase:how-long|얼마나 오래|hdOa0IJuDSSAVCms
+phrase:so-that|~하도록|ZzxU6xwTGVTIirBy
+phrase:how-long|얼마나 오래|OwvQUoo7lfh3om4_
 phrase:on-the-right-track|올바른 방향으로 가는|CUOFpRQ3DmzrpK1-
-phrase:be-able-to|~할 수 있다|lq7rm1_Vk-blR0JE
+phrase:be-able-to|~할 수 있다|PgETRZ2bk5fjXJDm
 phrase:rather-than|~하기보다는|PipkKqwoB7PRjNIi
 phrase:turn-into|~로 변하다|eQjY3Yy6eLt7aeBi
 phrase:ever-since|그때부터 줄곧|JeEr5Ucbt27EHhl3
 phrase:on-my-own|혼자서|4VYfmA_9q_C-qVOw
 phrase:no-longer|더 이상 ~않다|CR1JeLffpeaHIjDZ
-phrase:as-a-group|다 같이|_UL-hplPiu0yY0VP
+phrase:as-a-group|다 같이|XOThnPvPTm2RPP7v
 phrase:by-the-end-of|~이 끝날 때까지|r1hFVEfIchqwZsG3
 phrase:at-the-end-of|~의 끝에|dpyBCfR2N5KUxb4t
-phrase:ahead-of|~보다 앞에|Qf6Ap3wjSlSEFOc8
+phrase:ahead-of|~보다 앞에|YBKnL_IrNjWV6iUI
 phrase:guided-tour|가이드 투어|zP_nO9uM1dQ0ziU4
 phrase:full-refund|전액 환불|AFFp-0oDw61BX0rq
-phrase:at-the-same-time|동시에|Dojy4kX9h4w9ERgX
+phrase:at-the-same-time|동시에|HKC9x4IgFBsveaGW
 phrase:feel-better|상태가 나아지다|UbyJw2kWGbYVvRDg
 phrase:look-through|훑어보다|grfyw1_tGsKp78AU
-phrase:head-out|나서다|CzEb7D0qAhKyiQIX
+phrase:head-out|나서다|StehjDV20Er1kzZi
 phrase:make-a-note-of|메모해 두다|5mNEzhXinNtaJ2w-
 phrase:confirmation-email|확인 이메일|3uWDbcWEcYMiXVQP
 phrase:focus-on|~에 집중하다|Zdz_q8wO2ULKn5jE
-phrase:dull-ache|묵직한 통증|WsGe9KYqit3uydzy
+phrase:dull-ache|묵직한 통증|Gi5WMQRLxoDwZ1iQ
 phrase:show-around|곳곳을 안내하다|iYkEMc_cULuW3135
-phrase:find-time|시간을 내다|b0PjUzRHurGeK23x
+phrase:find-time|시간을 내다|6rKXq5X_bb_QPbrN

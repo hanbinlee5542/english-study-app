@@ -1,9 +1,9 @@
 handball|Our school has a handball team.|우리 학교에는 핸드볼 팀이 있어요.
 rugby|My brother plays rugby on Fridays.|제 남동생은 금요일마다 럭비를 해요.
-boxing|My first boxing lesson was hard.|첫 권투 수업은 힘들었어요.
+boxing|I like boxing.|나는 권투를 좋아해요.
 karate|Do you take karate lessons?|가라테 수업을 받으세요?
 taekwondo|I started taekwondo when I was six.|여섯 살 때 태권도를 시작했어요.|종목을 할 때는 do taekwondo, 배울 때는 learn taekwondo라고 해요.
-judo|Judo taught me how to fall.|유도를 하면서 넘어지는 법을 배웠어요.
+judo|I do judo.|나는 유도를 해요.
 climbing|We went climbing at an indoor gym.|실내 체육관에 클라이밍을 하러 갔어요.
 sailing|We went sailing on the lake.|우리는 호수에서 요트를 탔어요.|go sailing은 여가로 배를 타러 간다는 뜻이에요.
 rowing|My friend joined the rowing team.|친구가 조정 팀에 들어갔어요.

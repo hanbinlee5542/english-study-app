@@ -1,0 +1,233 @@
+# @입문 순서 문장 단계 주제
+# 짧은 표현|뜻|표현을 사용한 문장|해석|풀이|문법|표현 이형(선택)|문장 이형(선택)
+@1 3 일상
+Good morning|좋은 아침이에요|Good morning, Dad!|아빠, 좋은 아침이에요!|아침에 만났을 때 하는 인사예요. 뒤에 부르는 사람을 덧붙여도 돼요.|감탄문
+Good night|잘 자요|Good night, Mom!|엄마, 잘 자요!|밤에 헤어지거나 잠들기 전 인사예요. 두 단어로 쓸 수 있어요.|감탄문
+Hi there|안녕, 반가워|Hi there, little bird!|안녕, 작은 새야!|여기서 there는 장소를 가리키지 않고 인사를 더 친근하게 해 줘요.|감탄문
+Thank you|감사합니다|Thank you for the book.|책을 주셔서 감사해요.|고마운 이유를 덧붙일 때는 for 뒤에 그 대상을 넣어요.|전치사
+Me too|나도 그래|Me too! I like it.|나도 그래! 나도 그게 좋아.|상대의 긍정적인 말에 나도 그렇다고 짧게 답해요.|인칭대명사
+Yes, please|네, 주세요|Yes, please. One is fine.|네, 하나면 돼요.|상대가 무언가를 권했을 때 정중하게 받아들이는 말이에요.|요청 표현
+No, thanks|아니요, 괜찮아요|No, thanks. I'm full.|아니요, 괜찮아요. 배가 불러요.|권하는 것을 사양할 때 no에 감사의 말을 붙이면 부드러워요.|형용사|No, thank you
+See you|또 봐요|See you at school!|학교에서 봐요!|헤어질 때 학교처럼 다시 만날 곳을 at 뒤에 붙여요.|전치사
+Bye for now|그럼 이만 안녕|Bye for now, Dad!|아빠, 그럼 이만 안녕!|곧 다시 이야기할 사람과 잠시 작별할 때 for now를 붙여요.|부사
+Hi, Mom|엄마, 안녕|Hi, Mom! I'm home.|엄마, 안녕! 나 왔어.|집에 돌아왔다고 알릴 때는 home 앞에 at을 넣지 않아도 돼요.|be동사
+@2 3 일상
+Good evening|좋은 저녁이에요|Good evening, everyone!|여러분, 안녕하세요!|저녁에 사람을 처음 만날 때 해요. 잠자리에 들기 전에는 Good night을 써요.|감탄문
+Say hello|안부를 전해요|Say hello to Mom.|어머니께 안부를 전해 주세요.|안부를 전할 사람은 to 뒤에 두세요.|명령문|Say hi|Say hi to Mom.
+Nice to meet you|만나서 반가워요|It's nice to meet you.|만나서 반갑습니다.|처음 소개받은 사람에게 쓰는 인사예요. 앞의 It's를 빼도 뜻이 통해요.|부정사
+How are you|어떻게 지내요|How are you today?|오늘은 어떻게 지내요?|상대의 기분이나 안부를 물을 때 how를 맨 앞에 놓아요.|의문문
+I'm fine|저는 잘 지내요|I'm fine, thank you.|잘 지내요, 고마워요.|안부에 답할 때 I am을 짧게 줄여서 말할 수 있어요.|be동사|I'm doing well
+You're welcome|천만에요|You're welcome, Dad.|아빠, 천만에요.|고맙다는 말을 들었을 때 쓰는 대답이에요. You're는 You are를 줄인 말이에요.|be동사
+Excuse me|실례합니다|Excuse me, can I sit here?|실례합니다, 여기 앉아도 될까요?|모르는 사람에게 말을 걸기 전 먼저 양해를 구해요.|의문문
+After you|먼저 가세요|After you, Mom.|엄마, 먼저 가세요.|문 앞에서 상대에게 길을 양보할 때 쓰는 말이에요.|전치사
+Come in|들어오세요|Come in, please.|안으로 들어오세요.|문 안쪽으로 들어오라는 말이에요. please를 앞에 두어도 돼요.|명령문||Please come in.
+Sit here|여기 앉아요|Sit here with me.|나랑 여기 앉아요.|앉을 곳은 sit 뒤에, 함께할 사람은 with 뒤에 말해요.|명령문
+@1 3 감정
+a happy face|행복한 얼굴|Draw a happy face.|행복한 얼굴을 그려 보세요.|행복한 표정은 얼굴을 뜻하는 face 앞에 happy를 붙여 말해요.|형용사
+a sad song|슬픈 노래|That's a sad song.|저건 슬픈 노래예요.|슬픈 느낌을 주는 노래를 말할 때도 sad를 쓸 수 있어요.|형용사
+I'm sorry|미안해요|I'm sorry, Dad.|아빠, 미안해요.|사과할 때 sorry 앞에 I am을 붙여 정중히 말할 수 있어요.|be동사
+It's okay|괜찮아요|It's okay, Mom.|엄마, 괜찮아요.|사과하는 사람을 안심시킬 때 쓰는 말이에요. okay는 OK로도 적어요.|be동사|It's OK|It's OK, Mom.
+Well done|잘했어요|Well done, everyone!|여러분, 잘했어요!|어떤 일을 잘 해낸 사람에게 건네는 칭찬이에요.|감탄문
+Good luck|행운을 빌어요|Good luck today!|오늘 행운을 빌어요!|시험이나 경기를 앞둔 사람을 응원할 때 해요.|감탄문
+I love you|사랑해요|I love you, Mom.|엄마, 사랑해요.|누가 사랑하는지 먼저 말하고 love 뒤에 사랑하는 사람을 놓아요.|문장 구조
+very funny|아주 웃긴|This is very funny.|이건 정말 웃겨요.|funny 앞에 very를 넣어 웃긴 정도를 더 강하게 말해요.|부사
+so cute|정말 귀여운|Your dog is so cute!|너희 집 개가 정말 귀여워!|여기서 so는 귀엽다는 느낌을 강조해요.|형용사
+a big smile|활짝 웃는 미소|Give me a big smile!|나를 보고 활짝 웃어 봐!|big은 미소의 크기를 말해요. 사진을 찍을 때 활짝 웃어 달라고 할 수 있어요.|명령문
+@2 3 감정
+I'm ready|나는 준비됐어|I'm ready now.|나 이제 준비됐어.|준비된 상태는 be동사 뒤에 ready를 놓아 말해요.|be동사
+Not yet|아직 아니야|Not yet. Please wait.|아직 아니야. 기다려 줘.|될 때를 기다리는 상황에서 아직은 아니라는 뜻이에요.|부사
+Of course|그럼요|Of course you can.|물론 해도 돼요.|부탁을 흔쾌히 허락할 때 쓸 수 있어요.|조동사
+All right|알았어, 좋아|All right, let's go!|좋아, 가자!|제안에 동의한 뒤 같이 할 일을 말해요. all right는 두 단어예요.|권유 표현|Alright
+Oh no|이런, 어떡해|Oh no! My hat is wet.|이런! 모자가 젖었어.|예상하지 못한 나쁜 일에 놀랐을 때 써요.|감탄문
+I like it|그게 마음에 들어요|I like it a lot.|그게 정말 마음에 들어요.|이미 말한 물건을 it으로 가리켜요. a lot은 좋아하는 정도를 강조해요.|인칭대명사
+No problem|문제없어요|That's no problem.|그건 문제없어요.|부탁을 받고 어렵지 않다고 답할 때 써요.|조동사
+Have fun|재밌게 놀아요|Have fun at the park!|공원에서 재밌게 놀아요!|상대에게 즐거운 시간을 보내라고 할 때는 have fun을 한 덩어리로 말해요.|명령문
+Be happy|행복하세요|Be happy, my friend.|친구야, 행복하렴.|상대가 어떤 상태이길 바랄 때는 be 뒤에 형용사를 붙여요.|명령문
+Don't cry|울지 마|Don't cry, baby.|아가야, 울지 마.|하지 말라는 말은 Don't 뒤에 동사의 기본형을 써요.|명령문
+@1 3 학교
+a red pen|빨간 펜 한 자루|I have a red pen.|빨간 펜 한 자루가 있어요.|펜 하나를 말할 때 a와 pen 사이에 색을 넣어요.|관사
+a blue book|파란 책 한 권|It's a blue book.|그건 파란 책이에요.|색을 말하는 blue를 책을 뜻하는 book 앞에 두세요.|명사구
+two pens|펜 두 자루|I need two pens.|펜이 두 자루 필요해요.|두 자루이므로 pen 끝에 s를 붙여요.|수량 표현
+one more book|책 한 권 더|Take one more book.|책을 한 권 더 가져가세요.|하나 더 달라고 할 때는 one 뒤에 more를 붙이고 물건 이름을 말해요.|수량 표현
+three bags|가방 세 개|I see three bags.|가방이 세 개 보여요.|수량을 먼저 말하고 물건 이름은 복수로 써요.|수량 표현
+a big box|큰 상자 하나|Open a big box.|큰 상자 하나를 여세요.|크기를 말하는 big은 상자 이름 앞에 와요.|명령문
+a small desk|작은 책상 하나|I have a small desk.|작은 책상 하나가 있어요.|크기를 설명하는 small은 물건의 이름 앞에 놓아요.|형용사
+in class|수업 중에|We read in class.|우리는 수업 중에 책을 읽어요.|수업을 듣는 중이라는 뜻으로 class 앞에 in을 써요.|전치사
+Look here|여기를 봐요|Look here, please.|여기를 봐 주세요.|보라는 동작을 말한 후 볼 곳을 붙여요.|명령문||Please look here.
+My name|내 이름|Can you say my name?|내 이름을 말해 볼래요?|내 이름을 가리킬 때는 name 앞에 my를 붙여요.|소유 표현
+@2 3 학교
+Stand up|일어서세요|Stand up, please.|일어서 주세요.|앉은 자리에서 일어나라는 말이에요. please를 앞에 놓아도 돼요.|명령문||Please stand up.
+Sit down|앉으세요|Please sit down here.|여기에 앉아 주세요.|앉는 동작은 sit down으로 말해요. 장소는 뒤에 덧붙여요.|명령문||Sit down here, please.
+Read this|이것을 읽어요|Read this with me.|나와 함께 이것을 읽어요.|가까이 있는 글을 가리킬 때 this를 써요.|지시 표현
+Write your name|이름을 쓰세요|Write your name here.|여기에 이름을 쓰세요.|자기 이름을 써 달라고 할 때 듣는 사람을 가리키는 your를 써요.|명령문
+your turn|네 차례|It's your turn now.|이제 네 차례야.|번갈아 할 때 누구 차례인지 turn 앞에 말해요.|소유 표현
+My turn|내 차례|Is it my turn?|내 차례인가요?|내 차례인지 물을 때는 is를 문장 앞으로 옮겨요.|의문문
+a new pencil|새 연필 한 자루|I need a new pencil.|새 연필이 필요해요.|새 물건을 말할 때 이름 앞에 new를 붙여요.|형용사
+an eraser|지우개 한 개|Do you have an eraser?|지우개가 있나요?|eraser는 모음 소리로 시작하므로 a 대신 an을 써요.|관사
+some paper|종이 조금|We need some paper.|우리는 종이가 좀 필요해요.|여기서 paper는 재료를 뜻해요. 양을 말할 때 some을 붙여요.|셀 수 없는 명사
+some glue|풀 조금|I need some glue.|풀이 조금 필요해요.|풀을 얼마나 쓸지 정해지지 않았다면 glue 앞에 some을 붙여요.|셀 수 없는 명사
+@1 3 음식
+two apples|사과 두 개|I have two apples.|사과 두 개가 있어요.|두 개일 때는 apple 끝에 s를 붙여요. 숫자는 사과 앞에 둬요.|수량 표현
+a banana|바나나 한 개|Do you want a banana?|바나나 하나 먹을래요?|한 개를 권할 때 banana 앞에 a를 붙여요.|의문문
+an egg|달걀 한 개|I want an egg.|달걀 하나를 먹고 싶어요.|egg의 첫소리가 모음이라 an을 써요.|관사
+some rice|밥 조금|Can I have some rice?|밥 좀 주실래요?|밥알을 세지 않고 밥을 조금 달라고 할 때 some을 써요.|셀 수 없는 명사
+cold milk|차가운 우유|I like cold milk.|나는 차가운 우유를 좋아해요.|우유의 온도는 milk 앞에서 설명해요. 우유 자체를 말할 때는 a를 빼요.|셀 수 없는 명사
+hot tea|뜨거운 차|Dad drinks hot tea.|아빠는 뜨거운 차를 마셔요.|아빠 한 사람이 평소에 하는 일이라 drink에 s를 붙여요.|현재 시제
+more water|물을 더|More water, please.|물 좀 더 주세요.|지금보다 더 필요한 것을 more 뒤에 말하고 please로 부탁해요.|요청 표현
+a big cake|큰 케이크 하나|Let's make a big cake.|우리 큰 케이크를 만들자.|무언가 같이 만들고 싶을 때는 Let's make 다음에 만들 것을 말해요.|권유 표현
+a red apple|빨간 사과 한 개|She eats a red apple.|그녀는 빨간 사과를 먹어요.|apple 앞에 red가 오므로 an 대신 a를 써요.|관사
+Eat up|남김없이 먹어요|Eat up, kids!|얘들아, 남김없이 먹어!|eat 뒤의 up이 다 먹는다는 뜻을 더해 줘요.|구동사
+@2 3 음식
+no sugar|설탕 없이|No sugar for me, please.|저는 설탕 빼 주세요.|no 뒤에 빼고 싶은 재료를 말해요. for me는 내 몫을 가리켜요.|요청 표현
+apple juice|사과 주스|Do you like apple juice?|사과 주스를 좋아해요?|과일 이름을 juice 앞에 두면 어떤 과일로 만든 주스인지 알 수 있어요.|의문문
+a cheese sandwich|치즈 샌드위치 하나|She wants a cheese sandwich.|그녀는 치즈 샌드위치를 하나 원해요.|무엇을 넣은 샌드위치인지 sandwich 앞에 말해요.|명사구
+hot soup|뜨거운 수프|Be careful with hot soup.|뜨거운 수프를 조심하세요.|조심하라는 말 뒤에 with를 넣고 무엇을 조심할지 말해요.|명령문
+a sweet peach|달콤한 복숭아 하나|Here is a sweet peach.|여기 달콤한 복숭아가 하나 있어요.|맛을 설명하는 sweet를 과일 이름 앞에 두세요.|형용사
+three eggs|달걀 세 개|We need three eggs.|달걀이 세 개 필요해요.|달걀이 세 개라서 egg 뒤에 s를 붙여요.|수량 표현
+a small pizza|작은 피자 한 판|Let's share a small pizza.|작은 피자 한 판을 나눠 먹어요.|같이 하자고 제안할 때 Let's 뒤에 share처럼 동사의 기본형을 써요.|권유 표현
+ice cream|아이스크림|I love ice cream!|나는 아이스크림을 정말 좋아해요!|ice와 cream을 띄어 써요. 음식을 무척 좋아할 때도 love를 써요.|현재 시제
+green grapes|청포도|These green grapes are sweet.|이 청포도는 달아요.|포도 여러 알을 가리킬 때 these와 복수형 grapes를 함께 써요.|지시 표현
+My lunch|내 점심|Where is my lunch?|내 점심은 어디 있지?|물건의 위치를 물을 때는 Where is 뒤에 찾는 것을 말해요.|의문문
+@1 3 취미
+a red ball|빨간 공 하나|I see a red ball.|빨간 공 하나가 보여요.|공이 하나라 a를 먼저 써요. 공의 색은 ball 바로 앞에 놓아요.|명사구
+a blue bus|파란 버스 한 대|Draw a blue bus.|파란 버스 한 대를 그려요.|그릴 대상을 draw 뒤에 말해요. 버스 한 대는 a bus예요.|명령문
+a toy car|장난감 자동차|It's a toy car.|이건 장난감 자동차예요.|toy를 car 앞에 두면 놀이에 쓰는 작은 차가 돼요.|명사구
+a yellow star|노란 별 하나|I draw a yellow star.|나는 노란 별 하나를 그려요.|별 하나의 색깔은 a와 star 사이에 말해요.|명사구
+two dolls|인형 두 개|She has two dolls.|그녀는 인형이 두 개 있어요.|한 사람이 가지고 있다고 할 때는 have 대신 has를 써요.|현재 시제
+play ball|공놀이를 하다|Let's play ball!|우리 공놀이하자!|play ball은 공을 가지고 노는 것을 말해요. 같이 하자고 할 때 Let's를 붙여요.|권유 표현
+a fun game|재미있는 게임|It's a fun game.|재미있는 게임이에요.|즐거움을 주는 놀이에는 fun을 바로 앞에 붙일 수 있어요.|형용사
+Sing with me|나랑 같이 노래해요|Please sing with me.|나랑 같이 노래해 주세요.|함께할 사람은 with 뒤에 말해요. 나를 가리킬 때는 me를 써요.|명령문||Sing with me, please.
+a toy train|장난감 기차|He has a toy train.|그는 장난감 기차가 있어요.|여기서 train은 기차이고 toy는 가지고 노는 물건이라는 뜻이에요.|명사구
+a pink kite|분홍색 연 하나|I want a pink kite.|분홍색 연 하나를 갖고 싶어요.|원하는 물건을 말할 때 I want 뒤에 물건을 붙여요.|문장 구조
+@2 3 취미
+a soccer ball|축구공 하나|We need a soccer ball.|우리는 축구공 하나가 필요해요.|공의 종류는 ball 앞에 말해요. 축구공은 soccer ball이에요.|명사구
+sing a song|노래 한 곡을 부르다|Can you sing a song?|노래 한 곡 불러 줄래요?|부탁할 때는 Can you 뒤에 할 일을 말해요.|요청 표현
+on a bike|자전거를 타고|He's on a bike.|그는 자전거를 타고 있어요.|자전거 위에 타고 있을 때는 bike 앞에 on을 써요.|전치사
+fly a kite|연을 날리다|Let's fly a kite.|같이 연을 날리자.|연을 날리자고 할 때 fly 뒤에 연을 뜻하는 a kite를 붙여요.|권유 표현
+read a book|책 한 권을 읽다|Let's read a book.|우리 책을 한 권 읽자.|읽는 동작을 말한 뒤 무엇을 읽을지 말해요.|권유 표현
+draw a cat|고양이를 그리다|Can you draw a cat?|고양이를 그릴 수 있어요?|그림을 그린다는 뜻으로 draw를 쓰고 그릴 대상을 붙여요.|조동사
+watch a movie|영화 한 편을 보다|Let's watch a movie.|우리 영화 한 편 보자.|움직이는 화면을 볼 때는 watch를 써요. 한 편은 a movie예요.|권유 표현
+a small drum|작은 북 하나|I have a small drum.|나는 작은 북이 하나 있어요.|북 한 개는 a drum이에요. 크기를 말할 때는 그 사이에 small을 넣어요.|명사구
+Clap your hands|손뼉을 치세요|Clap your hands with me.|나랑 같이 손뼉을 쳐요.|손 두 개를 마주치므로 hand를 복수로 써요.|명령문
+Try again|다시 해 봐요|Let's try again!|우리 다시 해 보자!|같은 일을 한 번 더 하려면 동작 뒤에 again을 붙여요.|권유 표현
+@1 3 자연
+a big dog|큰 개 한 마리|I see a big dog.|큰 개가 한 마리 보여요.|동물 한 마리도 a로 나타내요. 크기는 동물 이름 앞에 놓아요.|관사
+a small cat|작은 고양이 한 마리|It's a small cat.|작은 고양이예요.|동물의 몸집이 작다고 말할 때 small을 써요.|형용사
+two birds|새 두 마리|Two birds fly by.|새 두 마리가 날아가요.|두 마리이므로 bird에 s를 붙여요. fly by는 옆을 날아 지나간다는 말이에요.|현재 시제
+a yellow chick|노란 병아리 한 마리|I see a yellow chick.|노란 병아리가 한 마리 보여요.|어린 닭을 chick이라고 해요. 노란색은 chick 앞에 말해요.|명사구
+a white hen|하얀 암탉 한 마리|That's a white hen.|저건 하얀 암탉이에요.|조금 떨어진 동물을 가리킬 때는 That is를 줄여서 말할 수 있어요.|지시 표현
+a green tree|초록색 나무 한 그루|Draw a green tree.|초록색 나무 한 그루를 그려 보세요.|나무 한 그루를 영어로 말할 때는 tree 앞에 a를 써요.|명령문
+a red rose|빨간 장미 한 송이|Here is a red rose.|여기 빨간 장미가 한 송이 있어요.|장미 한 송이를 내밀며 Here is로 말문을 열어요.|명사구
+a blue sky|파란 하늘|I see a blue sky.|파란 하늘이 보여요.|눈앞에 보이는 하늘의 모습을 묘사할 때 a blue sky라고 할 수 있어요.|관사
+three ducks|오리 세 마리|Three ducks are swimming.|오리 세 마리가 헤엄치고 있어요.|오리가 여러 마리라서 지금 하는 동작을 are와 swimming으로 말해요.|현재진행형
+a baby cow|아기 소|I see a baby cow!|아기 소 한 마리가 보여요!|어린 동물을 쉽게 말할 때 baby를 동물 이름 앞에 붙여요.|명사구
+@2 3 자연
+on a leaf|나뭇잎 위에|The ant is on a leaf.|개미가 나뭇잎 위에 있어요.|나뭇잎 표면에 닿아 있으면 on을 써요.|위치를 나타내는 전치사
+in the pond|연못 안에|Fish swim in the pond.|물고기들이 연못에서 헤엄쳐요.|물고기 여러 마리도 보통 fish라고 해요. 물속에 있을 때는 in을 써요.|전치사
+in the sun|햇볕 속에서|We play in the sun.|우리는 햇볕을 받으며 놀아요.|햇볕을 직접 쬐고 있으면 in the sun이라고 해요.|전치사
+a black ant|검은 개미 한 마리|There's a black ant!|검은 개미 한 마리가 있어요!|무언가 하나 있다고 알릴 때 There's를 써요.|존재 표현
+two fish|물고기 두 마리|I have two fish.|나는 물고기 두 마리를 키워요.|여기서는 두 마리라도 fish에 s를 붙이지 않아요.|수량 표현
+a big wave|큰 파도|Here comes a big wave!|큰 파도가 밀려와요!|다가오는 것에 시선을 끌 때 Here comes 뒤에 그 이름을 붙여요.|도치
+a tall tree|키가 큰 나무|We see a tall tree.|키가 큰 나무가 보여요.|사람이나 나무처럼 위로 길게 자라는 대상에는 tall을 써요.|형용사
+soft fur|부드러운 털|My dog has soft fur.|우리 개는 털이 부드러워요.|동물의 털 전체를 말할 때는 fur에 a를 붙이지 않아요.|셀 수 없는 명사
+a little bug|작은 벌레 한 마리|I see a little bug.|작은 벌레가 한 마리 보여요.|작은 생물을 말할 때는 little을 동물 이름 앞에 붙여요.|형용사
+so cold|너무 추운|It's so cold today!|오늘은 정말 추워요!|주변 날씨를 말할 때는 It is부터 시작해요.|be동사
+@2 3 여행
+This way|이쪽으로|Come this way, please.|이쪽으로 와 주세요.|길을 안내할 때 this way로 가까운 쪽을 가리켜요.|명령문||Please come this way.
+Go left|왼쪽으로 가세요|Go left here.|여기서 왼쪽으로 가세요.|어느 방향으로 갈지 go 뒤에 덧붙여요.|방향과 장소를 나타내는 부사
+Turn right|오른쪽으로 도세요|Turn right at the park.|공원에서 오른쪽으로 도세요.|방향을 먼저 말한 뒤 at으로 어디서 도는지 알려 줘요.|명령문
+Stop here|여기서 멈춰요|Let's stop here.|우리 여기서 멈추자.|멈출 위치는 stop 뒤에 말해요. 같이 하자고 할 때는 Let's로 시작해요.|권유 표현
+by bus|버스로|We go by bus.|우리는 버스로 가요.|교통수단을 나타내는 by 뒤에는 bus 앞에 a를 넣지 않아요.|전치사
+by car|자동차로|We go home by car.|우리는 자동차로 집에 가요.|어떻게 움직이는지 덧붙일 때는 by 뒤에 교통수단을 붙여요.|현재 시제
+by train|기차로|Do you go by train?|기차를 타고 가세요?|기차를 타고 가는 방법을 말할 때는 by 뒤에 바로 train을 넣어요.|의문문
+a yellow van|노란 승합차 한 대|We have a yellow van.|우리에게는 노란 승합차가 한 대 있어요.|여러 사람이 함께 탈 수 있는 차를 van이라고 해요. 색은 바로 앞에 놓아요.|명사구
+a taxi|택시 한 대|Let's take a taxi.|우리 택시 타자.|교통수단을 이용할 때는 take 뒤에 탈 것을 말해요.|권유 표현
+the bus stop|그 버스 정류장|Where is the bus stop?|버스 정류장은 어디예요?|여기서 stop은 멈추는 동작이 아니라 버스가 서는 곳이에요.|의문문
+@3 3 여행
+at the zoo|동물원에서|We're at the zoo.|우리는 동물원에 있어요.|동물원을 지금 있는 지점으로 가리킬 때는 at을 써요.|위치를 나타내는 전치사
+near the park|공원 근처에|I live near the park.|나는 공원 근처에 살아요.|가까운 장소를 말할 때는 near 다음에 바로 장소를 써요.|전치사
+a seat|좌석 하나|I need a seat.|앉을 자리가 하나 필요해요.|앉을 자리 하나를 가리킬 때 seat 앞에 a를 써요.|관사
+Our hotel|우리가 묵는 호텔|This is our hotel.|여기가 우리가 묵는 호텔이에요.|나와 일행이 묵는 곳을 소개할 때 our를 붙일 수 있어요.|소유 표현
+the next stop|다음 정류장|Is this the next stop?|여기가 다음 정류장인가요?|바로 다음으로 오는 것을 말할 때 next를 이름 앞에 붙여요.|의문문
+two tickets|표 두 장|Two tickets to Seoul, please.|서울행 표 두 장 주세요.|표의 장수를 먼저 말하고 to 뒤에 목적지를 말해요.|요청 표현
+the red car|그 빨간 차|Find the red car.|그 빨간 차를 찾아보세요.|서로 어떤 차인지 아는 상황에서는 색깔 앞에 the를 붙여요.|관사
+the beach|그 해변|We love the beach.|우리는 해변을 정말 좋아해요.|여기서 the는 서로 알고 있는 해변을 가리켜요.|관사
+in Seoul|서울에|Our home is in Seoul.|우리 집은 서울에 있어요.|도시 이름 앞에는 in을 써요. 도시 이름은 대문자로 시작해요.|전치사
+over there|저쪽에|The bus is over there.|버스는 저쪽에 있어요.|멀리 있는 곳을 가리킬 때 over there를 함께 써요.|방향과 장소를 나타내는 부사
+@2 3 쇼핑
+This one|이것 하나|I want this one.|이걸로 하나 주세요.|눈앞에서 고른 물건을 이름 대신 one으로 말해요.|지시 표현
+That one|저것 하나|Can I see that one?|저것 좀 볼 수 있을까요?|조금 떨어진 물건 하나는 that one으로 가리켜요.|지시 표현
+the blue one|그 파란 것|I'll take the blue one.|파란 걸로 살게요.|이미 어떤 물건인지 알 때는 이름을 반복하지 않고 색 뒤에 one을 써요.|지시 표현
+How much|얼마예요|How much is it?|그거 얼마예요?|하나의 가격을 물을 때 How much 다음에 is를 붙여요.|의문문
+a new hat|새 모자 하나|She wants a new hat.|그녀는 새 모자를 원해요.|한 사람이 원하는 것을 말할 때 wants를 써요.|현재 시제
+a pink bag|분홍 가방 하나|I need a pink bag.|분홍색 가방이 하나 필요해요.|가방 하나는 a bag이에요. 가운데에 색을 넣을 수 있어요.|명사구
+two dollars|2달러|It's two dollars.|그건 2달러예요.|가격이 2달러면 dollar 뒤에 s를 붙여요.|수량 표현
+in the cart|카트 안에|It's in the cart.|그건 카트 안에 있어요.|장바구니처럼 안에 물건을 담을 수 있는 곳에는 in을 써요.|위치를 나타내는 전치사
+too big|너무 큰|This hat is too big.|이 모자는 너무 커요.|알맞은 정도를 넘어설 때는 형용사 앞에 too를 붙여요.|부사
+too small|너무 작은|These shoes are too small.|이 신발은 너무 작아요.|신발 두 짝을 말할 때는 shoes와 are를 함께 써요.|주어와 동사
+@3 3 건강
+My head|내 머리|I touch my head.|나는 내 머리를 만져요.|머리 전체는 head이고 머리카락은 hair예요.|소유 표현
+My hands|내 두 손|I wash my hands.|나는 손을 씻어요.|손 두 개를 가리킬 때는 hands라고 해요. 손의 주인도 함께 밝혀요.|소유 표현
+your eyes|네 두 눈|Close your eyes.|눈을 감으세요.|눈 두 개를 가리키므로 eye 뒤에 s를 더해요.|명령문
+your mouth|네 입|Open your mouth, please.|입을 벌려 주세요.|입을 벌리라는 말은 open 뒤에 your mouth를 놓아요.|명령문||Please open your mouth.
+his arm|그의 팔|His arm is strong.|그의 팔은 힘이 세요.|남자 한 사람의 팔을 가리킬 때 his를 붙여요.|소유 표현
+her knee|그녀의 무릎|Her knee hurts.|그녀는 무릎이 아파요.|무릎은 knee예요. 앞에 있는 k는 소리 내지 않아요.|증상 말하기
+a cup of water|물 한 컵|Drink a cup of water.|물 한 컵을 마셔요.|물의 양을 잴 때 컵 수를 먼저 말하고 of 뒤에 water를 붙여요.|수량 표현
+Feel sick|몸이 아프다|I feel sick today.|오늘 몸이 안 좋아요.|몸 상태가 어떻다고 느끼는지 feel 뒤에 말해요.|증상 말하기
+Go to bed|잠자리에 들다|Let's go to bed.|우리 자러 가자.|자러 가는 일과를 말할 때는 bed 앞에 the를 붙이지 않아요.|권유 표현
+a short nap|짧은 낮잠|I need a short nap.|나는 낮잠을 잠깐 자야겠어요.|낮잠 한 번을 a nap이라고 해요. 짧은 시간은 short로 나타내요.|명사구
+@2 4 일상
+Help me|나를 도와줘요|Can you help me, please?|저를 좀 도와주실 수 있나요?|도움을 부탁할 때는 Can you 다음에 help를 써요. 누구를 도울지 바로 뒤에 붙여요.|요청 표현||Can you please help me?
+Wait for me|나를 기다려요|Please wait for me here.|여기서 저를 기다려 주세요.|기다릴 사람을 말하려면 wait 다음에 for를 붙여요.|명령문||Wait for me here, please.
+a little water|물 조금|Can I have a little water?|물을 조금 마셔도 될까요?|양이 조금이라는 뜻일 때는 a와 little을 함께 써요.|셀 수 없는 명사
+Open the door|문을 열어요|Can you open the door for me?|문을 좀 열어 주실 수 있나요?|부탁하는 말 끝에 for me를 넣으면 나를 위해 해 달라는 뜻이에요.|요청 표현
+a soft pillow|부드러운 베개 하나|I sleep on a soft pillow.|나는 부드러운 베개를 베고 자요.|베개 위에 머리를 대므로 sleep 뒤에 on을 붙여요.|전치사
+the front door|현관문|Please close the front door.|현관문을 닫아 주세요.|집 앞쪽으로 드나드는 문을 front door라고 해요.|명령문||Close the front door, please.
+at home|집에서|Are you at home now?|지금 집에 있어요?|현재 있는 장소가 집인지 물을 때 at home을 써요.|의문문
+on the desk|책상 위에|My key is on the desk.|내 열쇠는 책상 위에 있어요.|책상 표면 위에 놓여 있음을 말할 때 on을 써요.|위치를 나타내는 전치사
+under the bed|침대 밑에|The cat is under the bed.|고양이는 침대 밑에 있어요.|아래에 있는 대상을 먼저 말한 뒤 under로 기준이 되는 물건을 이어요.|위치를 나타내는 전치사
+in the box|상자 안에|Is the ball in the box?|공이 상자 안에 있나요?|공이 어디 있는지 확인하려면 Is the ball로 질문을 시작해요.|의문문
+@3 4 음식
+for lunch|점심으로|We eat rice for lunch.|우리는 점심으로 밥을 먹어요.|어느 끼니로 먹는지 말할 때는 for 뒤에 끼니 이름을 붙여요.|전치사
+a glass of milk|우유 한 잔|I'd like a glass of milk.|우유 한 잔 주세요.|유리잔 한 잔 분량은 a glass of라고 해요. 주문할 때는 I'd like로 말해요.|요청 표현
+a bowl of soup|수프 한 그릇|I want a bowl of soup.|수프 한 그릇을 먹고 싶어요.|그릇에 담아 세는 음식은 a bowl of 뒤에 이름을 붙여요.|수량 표현
+some bread|빵 좀|Can I have some bread, please?|빵 좀 주시겠어요?|빵을 몇 개라고 정하지 않고 부탁할 때는 some bread라고 해요.|정중한 부탁||Can I please have some bread?
+an apple and a pear|사과 한 개와 배 한 개|I have an apple and a pear.|사과 한 개와 배 한 개가 있어요.|apple 앞에는 an을, pear 앞에는 a를 써요. 둘은 and로 이어요.|접속사
+a piece of cake|케이크 한 조각|Do you want a piece of cake?|케이크 한 조각 먹을래요?|여기서는 케이크 전체가 아니라 잘라 놓은 한 조각을 권해요.|수량 표현
+a hot dog|핫도그 하나|Can I have a hot dog?|핫도그 하나 주실래요?|소시지를 빵 사이에 넣은 음식이에요. 영어로는 두 단어로 써요.|요청 표현
+on the plate|접시 위에|The egg is on the plate.|달걀은 접시 위에 있어요.|평평한 접시에 올려 둔 음식에는 on을 써요.|위치를 나타내는 전치사
+in the oven|오븐 안에|The cake is in the oven.|케이크가 오븐 안에 있어요.|오븐 안쪽이라는 뜻으로 in을 써요. 표면 위라면 on이에요.|위치를 나타내는 전치사
+with milk|우유를 넣어서|I drink my tea with milk.|나는 차에 우유를 넣어 마셔요.|음료에 함께 넣는 재료를 with 뒤에 말해요.|전치사
+@3 4 학교
+Open your book|책을 펴세요|Please open your book now.|지금 책을 펴 주세요.|교실에서 책을 펴라고 할 때도 open을 써요. your는 듣는 사람의 책이라는 뜻이에요.|명령문||Open your book now, please.
+in my bag|내 가방 안에|My pencil is in my bag.|내 연필은 가방 안에 있어요.|물건을 담는 가방의 안쪽이라서 in을 써요.|위치를 나타내는 전치사
+on the board|칠판에|Write it on the board.|그걸 칠판에 쓰세요.|무언가를 쓰는 표면 앞에는 on을 써요.|명령문
+your teacher|너희 선생님|Is she your teacher?|저분이 너희 선생님인가요?|여러 명에게 물어볼 때도 your를 써요. 의문문에서는 is가 앞으로 가요.|의문문
+How many|몇 개나|How many pens do you have?|펜이 몇 자루 있어요?|수를 물을 때 How many 다음에 셀 수 있는 물건의 복수형을 붙여요.|수량 표현
+a green pencil|초록색 연필 한 자루|Do you have a green pencil?|초록색 연필 하나 있어요?|연필을 갖고 있는지 물을 때 Do you have로 시작해요.|의문문
+Next to me|내 옆에|Please sit next to me.|제 옆에 앉아 주세요.|누구의 바로 옆인지 next to 뒤에 말해요. 나를 가리킬 때는 me예요.|위치를 나타내는 전치사||Sit next to me, please.
+a new student|새로 온 학생|We have a new student today.|오늘 새로 온 학생이 있어요.|처음 온 사람을 소개할 때 student처럼 사람을 가리키는 말 앞에 new를 붙일 수 있어요.|문장 구조
+My school|내가 다니는 학교|My school is near the park.|내가 다니는 학교는 공원 근처에 있어요.|위치를 말할 때 near 다음에 가까운 장소를 붙여요.|전치사
+your pen|네 펜|Can I use your pen?|네 펜을 써도 될까?|상대의 물건을 사용해도 되는지 물을 때 Can I use로 시작해요.|가능성과 허락
+@3 4 자연
+in the sky|하늘에|I see a bird in the sky.|하늘에 새 한 마리가 보여요.|새가 하늘에 있다고 할 때 sky 앞에는 in the를 써요.|전치사
+at the farm|농장에서|We saw a cow at the farm.|우리는 농장에서 소를 한 마리 봤어요.|이미 본 것을 말하면 see가 saw로 바뀌어요.|과거 시제
+in the tree|나무 위에|Two birds sit in the tree.|새 두 마리가 나무 위에 앉아 있어요.|나뭇가지 사이에 앉아 있는 새는 in the tree로 표현해요.|위치를 나타내는 전치사
+a little frog|작은 개구리 한 마리|Can you see a little frog?|작은 개구리 한 마리가 보이나요?|보이는지 물을 때는 Can you see 다음에 찾는 동물을 붙여요.|조동사
+a long tail|긴 꼬리|My cat has a long tail.|우리 고양이는 꼬리가 길어요.|동물 한 마리의 생김새를 말할 때 has 뒤에 신체 부위를 이어요.|현재 시제
+two white ducks|하얀 오리 두 마리|There are two white ducks.|하얀 오리가 두 마리 있어요.|수량을 먼저 말한 뒤 색과 동물 이름을 붙여요. 두 마리이므로 are를 써요.|존재 표현
+under a tree|나무 한 그루 아래에|We sit under a tree.|우리는 나무 한 그루 아래에 앉아요.|어느 나무인지 정하지 않을 때는 under a tree라고 말해요.|전치사
+in the water|물속에|The fish are in the water.|물고기들이 물속에 있어요.|여러 마리도 fish라고 하므로 여기서는 are를 보고 여러 마리임을 알 수 있어요.|주어와 동사
+at night|밤에|I see the moon at night.|나는 밤에 달을 봐요.|밤에 하는 일을 말할 때는 보통 at night을 써요.|전치사
+a baby bird|아기 새 한 마리|There's a baby bird in the nest.|둥지에 아기 새 한 마리가 있어요.|무엇이 한 마리 있다고 말한 뒤 in으로 장소를 이어 줘요.|존재 표현
+@3 4 취미
+a new game|새로운 게임 하나|Let's play a new game.|우리 새 게임을 해 보자.|어떤 게임을 할지 말할 때 play 뒤에 게임을 붙여요.|권유 표현
+with my friends|내 친구들과 함께|I swim with my friends.|나는 친구들과 함께 수영해요.|함께하는 사람은 with 뒤에 말해요. 친구가 여럿이라 friends를 써요.|전치사
+your bike|네 자전거|Can I ride your bike?|네 자전거를 타 봐도 돼?|Can I 뒤에 하고 싶은 일을 말해 허락을 구해요.|가능성과 허락
+a toy robot|장난감 로봇 하나|My brother has a toy robot.|내 남동생은 장난감 로봇이 있어요.|형이나 남동생 한 명을 말할 때는 has를 써요. toy가 로봇의 종류를 설명해요.|현재 시제
+Kick the ball|공을 차세요|Kick the ball to me.|나한테 공을 차 주세요.|공을 차 보내는 상대는 to 뒤에 말해요.|명령문
+a funny movie|웃긴 영화 한 편|We watched a funny movie.|우리는 웃긴 영화 한 편을 봤어요.|이미 본 영화라서 watch에 ed를 붙여요. funny는 웃음을 주는 느낌이에요.|과거 시제
+My team|내가 속한 팀|Do you want to join my team?|우리 팀에 들어올래요?|팀에 들어갈 때는 join 뒤에 바로 팀을 말해요.|부정사
+your song|네 노래|Can you sing your song again?|네 노래를 한 번 더 불러 줄래?|한 번 더 부탁할 때는 again을 끝에 붙일 수 있어요.|요청 표현
+a picture of a cat|고양이 그림 한 장|Draw a picture of a cat.|고양이 그림을 그려 보세요.|그림에 무엇이 있는지 picture of 뒤에 붙여요.|명령문
+a lot of fun|정말 큰 재미|We had a lot of fun!|우리는 정말 재미있게 놀았어요!|즐거운 시간을 보냈다고 할 때는 had fun을 써요. a lot of로 정도를 더해요.|과거 시제

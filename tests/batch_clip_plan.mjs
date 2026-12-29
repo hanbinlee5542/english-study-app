@@ -2,10 +2,24 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
-import {split} from '../scripts/batch/clip-plan.mjs'
+import {split,confirmExamples} from '../scripts/batch/clip-plan.mjs'
 
 const row=(id,recipe)=>[createHash('sha256').update(recipe).digest('hex'),id,recipe]
 const baseline=[row('en:deer','ipa3:dɪɹ'),row('ko:후에','ko:후에'),row('en:I read.','us2:aɪ ɹid.')]
+test('ties every removed English example to its original recipe and its current sense',()=>{
+ const prev=row('en:I run.','us4:a'),next=row('en:We run.','us4:b')
+ const old=[...baseline.slice(0,2),prev]
+ const current=[...baseline.slice(0,2),next]
+ const bank=[{level:1,id:'base-run',senses:[{ko:'달리다',example:'We run.'}]}]
+ const ok=[prev[1],prev[0],'base-run|달리다',next[1]]
+ const validate=rows=>confirmExamples(old,current,[prev[1]],bank,rows)
+ validate([ok])
+ for(const change of [[],[ok,ok],[[prev[1],next[0],...ok.slice(2)]],
+   [[...ok.slice(0,2),'base-run|운영하다',next[1]]],[[...ok.slice(0,3),prev[1]]]])
+  assert.throws(()=>validate(change))
+ for(const r of baseline.slice(0,2))
+  assert.throws(()=>confirmExamples(old,[next],[r[1]],bank,[[r[1],r[0],...ok.slice(2)]]))
+})
 test('plans only new and changed work, distinguishes spoken aliases from spellings',()=>{
  const current=[...baseline.slice(0,2),row('en:I read.','us4:aɪ ɹid.'),
   row('en:dear','ipa3:dɪɹ'),row('ko:~ 후에','ko:후에'),row('en:We read.','us4:wi ɹid.')]

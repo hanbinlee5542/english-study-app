@@ -1,44 +1,44 @@
 # 영문 ID(앞의 base-는 생략) | 대표 뜻 | 이전 등급 | 현재 등급 | 내부 출제 구간
 ask|묻다|1|0|1
-be|~이다|1|0|1
-close|닫다|1|0|1
+be|~이다|1|0|2
+close|닫다|1|0|2
 come|오다|1|0|1
 do|하다|1|0|1
-find|찾다|1|0|1
-friend|친구|1|0|1
-get|얻다|1|0|1
-give|주다|1|0|1
+find|찾다|1|0|2
+friend|친구|1|0|2
+get|얻다|1|0|2
+give|주다|1|0|2
 go|가다|1|0|1
 happy|행복한|1|0|1
-have|가지다|1|0|1
-hear|듣다|1|0|1
-hungry|배고픈|1|0|1
-know|알다|1|0|1
-like|좋아하다|1|0|1
-listen|귀 기울여 듣다|1|0|1
-live|살다|1|0|1
+have|가지다|1|0|3
+hear|듣다|1|0|3
+hungry|배고픈|1|0|2
+know|알다|1|0|2
+like|좋아하다|1|0|2
+listen|귀 기울여 듣다|1|0|3
+live|살다|1|0|2
 look|바라보다|1|0|1
 love|사랑하다|1|0|1
-make|만들다|1|0|1
-play|놀다|1|0|1
+make|만들다|1|0|2
+play|놀다|1|0|2
 put|놓다|1|0|1
 read|읽다|1|0|1
 run|달리다|1|0|1
 say|말하다|1|0|1
 see|보다|1|0|1
 sit|앉다|1|0|1
-sleep|자다|1|0|1
-smile|미소 짓다|1|0|1
-speak|말하다|1|0|1
-stand|서다|1|0|1
+sleep|자다|1|0|2
+smile|미소 짓다|1|0|3
+speak|말하다|1|0|2
+stand|서다|1|0|3
 stop|멈추다|1|0|1
-take|가져가다|1|0|1
-tell|말해 주다|1|0|1
-walk|걷다|1|0|1
-wash|씻다|1|0|1
-wear|입다|1|0|1
-write|쓰다|1|0|1
-address|주소|1|0|2
+take|가져가다|1|0|2
+tell|말해 주다|1|0|2
+walk|걷다|1|0|3
+wash|씻다|1|0|2
+wear|입다|1|0|3
+write|쓰다|1|0|3
+address|주소|1|1|3
 age|나이|1|0|2
 air|공기|1|0|2
 all|모든|0|0|2
@@ -47,31 +47,31 @@ arrow|화살|1|0|2
 band|밴드|1|0|2
 bank|은행|1|0|2
 bath|목욕|1|0|2
-bathroom|욕실|1|0|2
+bathroom|욕실|1|0|3
 bedroom|침실|1|0|2
 beef|소고기|1|0|2
 bell|종|1|0|2
 bench|벤치|1|0|2
-birthday|생일|1|0|2
+birthday|생일|1|0|4
 boot|장화|1|0|2
 bowl|그릇|1|0|2
 burger|햄버거|1|0|2
 but|하지만|0|0|2
 cafe|카페|1|0|2
-cake|케이크|1|0|2
+cake|케이크|1|0|1
 camera|카메라|1|0|2
 chalk|분필|1|0|2
 cherry|체리|2|0|2
 city|도시|1|0|2
-clap|박수 치다|2|0|2
-class|학급|1|0|2
-classroom|교실|1|0|2
-cloud|구름|1|0|2
-coffee|커피|1|0|2
-color|색|2|0|2
-computer|컴퓨터|1|0|2
+clap|박수 치다|2|0|4
+class|학급|1|0|3
+classroom|교실|1|1|3
+cloud|구름|1|0|3
+coffee|커피|1|0|4
+color|색|2|0|3
+computer|컴퓨터|1|0|4
 corn|옥수수|1|0|2
-dance|춤추다|1|0|2
+dance|춤추다|1|0|3
 date|날짜|1|0|2
 deer|사슴|1|0|2
 dish|요리|1|0|2
@@ -79,36 +79,36 @@ dot|점|1|0|2
 dream|꿈|1|0|2
 drum|북|1|0|2
 dry|마른|1|0|2
-fall|가을|1|0|2
+fall|가을|1|0|3
 fan|선풍기|1|0|2
 fever|열|1|0|2
 fine|괜찮은|1|0|2
-finger|손가락|1|0|2
+finger|손가락|1|0|3
 fire|불|1|0|2
 fork|포크|1|0|2
 fox|여우|1|0|2
-fries|감자튀김|1|0|2
+fries|감자튀김|1|0|4
 frog|개구리|1|0|2
 fun|재미|1|0|2
-garden|정원|1|0|2
+garden|정원|1|0|3
 gift|선물|1|0|2
-glass|유리잔|2|0|2
+glass|유리잔|2|0|3
 goat|염소|1|0|2
 group|모임|1|0|2
-guest|손님|1|0|2
+guest|손님|1|1|2
 gum|껌|2|0|2
 ham|햄|2|0|2
-headache|두통|1|0|2
+headache|두통|1|1|3
 heart|심장|1|0|2
 her|그녀를|0|0|2
-her|그녀의|0|0|2
+her|그녀의|0|0|3
 hill|언덕|1|0|2
 him|그를|0|0|2
 hint|힌트|2|0|2
-hippo|하마|2|0|2
+hippo|하마|2|0|4
 hobby|취미|1|0|2
-honey|꿀|1|0|2
-hospital|병원|1|0|2
+honey|꿀|1|0|3
+hospital|병원|1|1|3
 how|어떻게|0|0|2
 hug|포옹|2|0|2
 ink|잉크|1|0|2
@@ -117,40 +117,40 @@ its|그것의|0|0|2
 jam|잼|1|0|2
 kimchi|김치|1|0|2
 kiss|입맞춤|2|0|2
-kitchen|부엌|1|0|2
+kitchen|부엌|1|0|3
 kite|연|1|0|2
 kiwi|키위|1|0|2
 knee|무릎|1|0|2
 lake|호수|1|0|2
 lamp|전등|1|0|2
-laugh|웃음|1|0|2
+laugh|웃음|1|1|3
 leaf|잎|1|0|2
 lemon|레몬|1|0|2
-lemonade|레모네이드|2|0|2
-lesson|수업|1|0|2
-letter|글자|1|0|2
+lemonade|레모네이드|2|1|3
+lesson|수업|1|0|3
+letter|글자|1|0|3
 letter|편지|1|0|2
-light|빛|1|0|2
-lip|입술|1|0|2
+light|빛|1|0|3
+lip|입술|1|0|3
 list|목록|1|0|2
-love|사랑|1|0|2
-mask|마스크|2|0|2
-math|수학|1|0|2
-me|나를|0|0|2
+love|사랑|1|0|3
+mask|마스크|2|0|3
+math|수학|1|0|4
+me|나를|0|0|1
 melon|멜론|1|0|2
 menu|메뉴|1|0|2
 mint|민트|1|0|2
 minus|빼기 기호|1|0|2
-minute|분|0|0|2
+minute|분|0|0|4
 month|달|0|0|2
 more|더|0|0|2
-mouse|생쥐|1|0|2
-mug|머그잔|2|0|2
+mouse|생쥐|1|0|3
+mug|머그잔|2|0|3
 nap|낮잠|2|0|2
 napkin|냅킨|2|0|2
-neck|목|1|0|2
-neighbor|이웃|1|0|2
-noodle|국수|1|0|2
+neck|목|1|0|4
+neighbor|이웃|1|1|3
+noodle|국수|1|0|4
 oil|기름|1|0|2
 onion|양파|1|0|2
 or|또는|0|0|2
@@ -160,137 +160,137 @@ pan|프라이팬|2|0|2
 panda|판다|1|0|2
 paper|종이|1|0|2
 park|공원|1|0|2
-parrot|앵무새|2|0|2
+parrot|앵무새|2|0|3
 party|파티|1|0|2
 pasta|파스타|1|0|2
 peach|복숭아|1|0|2
 pear|배|1|0|2
-people|사람들|1|0|2
-person|사람|1|0|2
+people|사람들|1|1|3
+person|사람|1|1|3
 photo|사진|1|0|2
 pie|파이|1|0|2
-pizza|피자|1|0|2
+pizza|피자|1|0|1
 place|장소|1|0|2
-plant|식물|1|0|2
+plant|식물|1|0|4
 plate|접시|1|0|2
 plus|더하기 기호|1|0|2
 popcorn|팝콘|2|0|2
 pork|돼지고기|1|0|2
-poster|포스터|2|0|2
-potato|감자|1|0|2
+poster|포스터|2|0|3
+potato|감자|1|0|3
 present|선물|1|0|2
 puppy|강아지|1|0|2
-purple|보라색의|0|0|2
-quiet|조용한|1|0|2
-rain|비가 오다|1|0|2
+purple|보라색의|0|0|4
+quiet|조용한|1|1|3
+rain|비가 오다|1|0|3
 ring|반지|1|0|2
 river|강|1|0|2
 robot|로봇|2|0|2
 ruler|자|1|0|2
 salt|소금|1|0|2
 sand|모래|1|0|2
-season|계절|1|0|2
-shampoo|샴푸|1|0|2
+season|계절|1|1|3
+shampoo|샴푸|1|0|4
 shark|상어|1|0|2
 shop|가게|1|0|2
-sink|싱크대|2|0|2
+sink|싱크대|2|0|3
 skin|피부|1|0|2
-smile|미소|1|0|2
+smile|미소|1|0|3
 snack|간식|1|0|2
-snake|뱀|1|0|2
-snow|눈이 오다|1|0|2
+snake|뱀|1|0|4
+snow|눈이 오다|1|0|3
 so|그렇게|0|0|2
-soccer|축구|1|0|2
+soccer|축구|1|0|3
 sock|양말|1|0|2
 soda|탄산음료|1|0|2
 sofa|소파|1|0|2
-some|약간의|0|0|2
-sound|소리|1|0|2
-spoon|숟가락|1|0|2
+some|약간의|0|0|3
+sound|소리|1|0|3
+spoon|숟가락|1|0|3
 sport|스포츠|1|0|2
-spring|봄|1|0|2
+spring|봄|1|0|4
 street|거리|1|0|2
 tail|꼬리|1|0|2
 tape|테이프|2|0|2
 tent|텐트|2|0|2
 test|시험|1|0|2
 text|글|1|0|2
-their|그들의|0|0|2
+their|그들의|0|0|4
 them|그들을|0|0|2
 then|그때|0|0|2
-these|이것들|0|0|2
-they|그들|0|0|2
-thing|것|1|0|2
-thirsty|목마른|1|0|2
-those|저것들|0|0|2
+these|이것들|0|0|3
+they|그들|0|0|3
+thing|것|1|1|3
+thirsty|목마른|1|1|3
+those|저것들|0|0|4
 toe|발가락|1|0|2
 town|마을|1|0|2
-toy|장난감|1|0|2
-turtle|거북이|1|0|2
-umbrella|우산|1|0|2
-us|우리를|0|0|2
+toy|장난감|1|0|1
+turtle|거북이|1|0|4
+umbrella|우산|1|0|4
+us|우리를|0|0|3
 video|영상|1|0|2
-violin|바이올린|1|0|2
+violin|바이올린|1|0|4
 waffle|와플|1|0|2
-watch|손목시계|1|0|2
+watch|손목시계|1|0|3
 way|길|1|0|2
 we|우리|0|0|2
-weather|날씨|2|0|2
+weather|날씨|2|1|3
 whale|고래|1|0|2
 when|언제|0|0|2
-where|어디|0|0|2
-why|왜|0|0|2
-wife|아내|1|0|2
+where|어디|0|0|3
+why|왜|0|0|3
+wife|아내|1|1|3
 wind|바람|1|0|2
 window|창문|1|0|2
 wolf|늑대|1|0|2
 yard|마당|1|0|2
-yesterday|어제|0|0|2
-yogurt|요구르트|1|0|2
+yesterday|어제|0|0|4
+yogurt|요구르트|1|0|4
 zebra|얼룩말|1|0|2
 actor|배우|1|0|3
 afraid|두려워하는|1|0|3
-after|한 뒤에|1|0|3
-afternoon|오후|1|0|3
+after|한 뒤에|1|1|3
+afternoon|오후|1|1|3
 again|다시|1|0|3
-airplane|비행기|2|0|3
+airplane|비행기|2|1|3
 album|앨범|2|0|3
-alphabet|알파벳|1|0|3
-always|항상|1|0|3
-answer|대답하다|1|0|3
-ant|개미|1|0|3
-apartment|아파트|1|0|3
+alphabet|알파벳|1|1|3
+always|항상|1|1|3
+answer|대답하다|1|1|2
+ant|개미|1|0|1
+apartment|아파트|1|1|3
 art|미술|2|0|3
-artist|예술가|1|0|3
+artist|예술가|1|1|3
 bacon|베이컨|2|0|3
 bakery|빵집|1|0|3
-baseball|야구|1|0|3
+baseball|야구|1|0|4
 bathtub|욕조|1|0|3
-bee|벌|1|0|3
-before|하기 전에|1|0|3
+bee|벌|1|0|1
+before|하기 전에|1|1|3
 bored|지루해하는|1|0|3
-bowling|볼링|1|0|3
-bring|가져오다|1|0|3
-building|건물|1|0|3
+bowling|볼링|1|0|4
+bring|가져오다|1|1|3
+building|건물|1|1|3
 bunny|토끼|1|0|3
 butter|버터|1|0|3
 call|전화하다|1|0|3
 camp|캠프|2|0|3
 can|캔|2|0|3
 carrot|당근|1|0|3
-change|바꾸다|1|0|3
+change|바꾸다|1|1|3
 chef|요리사|1|0|3
-chicken|닭|1|0|3
-chocolate|초콜릿|1|0|3
-classmate|반 친구|1|0|3
+chicken|닭|1|0|4
+chocolate|초콜릿|1|0|4
+classmate|반 친구|1|1|3
 clean|청소하다|1|0|3
 closed|닫힌|2|0|3
-clothes|옷|1|0|3
+clothes|옷|1|1|3
 coin|동전|1|0|3
-cool|시원한|1|0|3
+cool|시원한|1|0|2
 couch|소파|1|0|3
 count|세다|1|0|3
-country|나라|1|0|3
+country|나라|1|1|3
 crab|게|2|0|3
 cream|크림|1|0|3
 cry|울다|1|0|3
@@ -303,61 +303,61 @@ donut|도넛|1|0|3
 down|아래로|1|0|3
 dragon|용|2|0|3
 drink|음료|1|0|3
-early|이른|1|0|3
-eighteen|열여덟|1|0|3
-eighty|여든|1|0|3
-elephant|코끼리|0|0|3
+early|이른|1|1|3
+eighteen|열여덟|1|1|3
+eighty|여든|1|1|3
+elephant|코끼리|0|0|4
 eleven|열하나|0|0|3
 empty|비어 있는|1|0|3
-evening|저녁|1|0|3
-every|모든|1|0|3
-excited|신이 난|1|0|3
+evening|저녁|1|1|3
+every|모든|1|1|3
+excited|신이 난|1|1|3
 far|멀리|1|0|3
-fifteen|열다섯|1|0|3
-fifth|다섯 번째|1|0|3
-fifty|쉰|1|0|3
+fifteen|열다섯|1|1|3
+fifth|다섯 번째|1|1|3
+fifty|쉰|1|1|3
 film|영화|1|0|3
-finish|끝내다|1|0|3
+finish|끝내다|1|1|3
 first|첫 번째의|1|0|3
 fish|생선|1|0|3
-football|미식축구|1|0|3
+football|미식축구|1|1|3
 for|위해|0|0|3
 forest|숲|1|0|3
-forget|잊다|1|0|3
-forty|마흔|1|0|3
-fourteen|열넷|1|0|3
-fourth|네 번째|1|0|3
+forget|잊다|1|1|3
+forty|마흔|1|1|3
+fourteen|열넷|1|1|3
+fourth|네 번째|1|1|3
 fresh|신선한|1|0|3
-fridge|냉장고|1|0|3
+fridge|냉장고|1|1|3
 from|부터|0|0|3
 full|가득 찬|1|0|3
-giraffe|기린|1|0|3
+giraffe|기린|1|1|3
 glad|기쁜|1|0|3
-glasses|안경|1|0|3
+glasses|안경|1|1|3
 gray|회색의|1|0|3
 great|훌륭한|1|0|3
-ground|땅|1|0|3
-guess|추측하다|1|0|3
+ground|땅|1|1|3
+guess|추측하다|1|1|3
 hamburger|햄버거|1|0|3
 hard|어려운|1|0|3
 hate|싫어하다|1|0|3
-her|그녀에게|1|0|3
+her|그녀에게|1|1|3
 hockey|하키|1|0|3
-holiday|휴일|1|0|3
-homework|숙제|1|0|3
-hundred|백|1|0|3
-hurt|아프다|1|0|3
-husband|남편|1|0|3
+holiday|휴일|1|1|3
+homework|숙제|1|0|4
+hundred|백|1|1|3
+hurt|아프다|1|0|4
+husband|남편|1|1|3
 ice|얼음|1|0|3
 ill|아픈|1|0|3
-inside|안에|1|0|3
+inside|안에|1|1|3
 jacket|재킷|1|0|3
 jelly|젤리|1|0|3
-just|방금|1|0|3
-kangaroo|캥거루|1|0|3
+just|방금|1|1|3
+kangaroo|캥거루|1|0|4
 ketchup|케첩|1|0|3
-keyboard|키보드|2|0|3
-kick|차다|1|0|3
+keyboard|키보드|2|1|3
+kick|차다|1|0|2
 kind|친절한|1|0|3
 kitten|새끼 고양이|1|0|3
 late|늦은|1|0|3
@@ -368,137 +368,137 @@ left|왼쪽의|1|0|3
 library|도서관|1|0|3
 lock|잠그다|1|0|3
 lose|잃다|1|0|3
-lunchbox|도시락통|1|0|3
+lunchbox|도시락통|1|0|4
 mango|망고|1|0|3
 marker|마커펜|1|0|3
 meet|만나다|1|0|3
-message|메시지|1|0|3
-milkshake|밀크셰이크|1|0|3
+message|메시지|1|1|3
+milkshake|밀크셰이크|1|0|4
 mirror|거울|1|0|3
 miss|그리워하다|1|0|3
 monkey|원숭이|0|0|3
-morning|아침|1|0|3
-mountain|산|0|0|3
+morning|아침|1|0|2
+mountain|산|0|0|4
 next|다음의|1|0|3
-nineteen|열아홉|1|0|3
-ninety|아흔|1|0|3
+nineteen|열아홉|1|1|3
+ninety|아흔|1|1|3
 noon|정오|1|0|3
 notebook|공책|1|0|3
 number|숫자|1|0|3
 of|의|0|0|3
-often|자주|1|0|3
+often|자주|1|1|3
 okay|괜찮은|1|0|3
 old|나이 든|1|0|3
-once|한 번|1|0|3
+once|한 번|1|1|3
 orange|주황색|1|0|3
-outside|밖에|1|0|3
+outside|밖에|1|1|3
 pancake|팬케이크|1|0|3
 pants|바지|1|0|3
 peanut|땅콩|2|0|3
-penguin|펭귄|1|0|3
+penguin|펭귄|1|0|4
 piano|피아노|1|0|3
-picture|사진|1|0|3
-pineapple|파인애플|2|0|3
-play|경기하다|1|0|3
-play|연주하다|1|0|3
+picture|사진|1|1|3
+pineapple|파인애플|2|0|4
+play|경기하다|1|1|3
+play|연주하다|1|1|3
 player|선수|1|0|3
 pretty|예쁜|1|0|3
-problem|문제|1|0|3
+problem|문제|1|1|3
 pull|당기다|2|0|3
 push|밀다|2|0|3
 puzzle|퍼즐|1|0|3
-question|질문|1|0|3
+question|질문|1|1|3
 radio|라디오|1|0|3
-rainbow|무지개|1|0|3
+rainbow|무지개|1|0|4
 ramen|라면|1|0|3
-real|진짜의|1|0|3
+real|진짜의|1|1|3
 right|오른쪽의|1|0|3
-right|올바른|1|0|3
+right|올바른|1|1|3
 rose|장미|2|0|3
 run|달리기|1|0|3
 salad|샐러드|1|0|3
 salty|짠|1|0|3
-sandwich|샌드위치|1|0|3
-schoolbag|책가방|1|0|3
-science|과학|1|0|3
-second|두 번째|1|0|3
+sandwich|샌드위치|1|0|4
+schoolbag|책가방|1|0|4
+science|과학|1|1|3
+second|두 번째|1|1|3
 send|보내다|1|0|3
-sentence|문장|1|0|3
-seventeen|열일곱|1|0|3
-seventy|일흔|1|0|3
-shoulder|어깨|1|0|3
+sentence|문장|1|1|3
+seventeen|열일곱|1|1|3
+seventy|일흔|1|1|3
+shoulder|어깨|1|1|3
 show|보여주다|1|0|3
 shower|샤워|1|0|3
 shy|수줍은|1|0|3
 singer|가수|1|0|3
-sixteen|열여섯|1|0|3
-sixty|예순|1|0|3
+sixteen|열여섯|1|1|3
+sixty|예순|1|1|3
 skirt|치마|1|0|3
 snowy|눈이 오는|1|0|3
 soap|비누|2|0|3
-sometimes|가끔|1|0|3
-sorry|미안한|1|0|3
+sometimes|가끔|1|1|3
+sorry|미안한|1|0|2
 spell|철자를 쓰다|1|0|3
 spider|거미|1|0|3
-start|시작|1|0|3
+start|시작|1|1|3
 stay|머무르다|1|0|3
 stone|돌|1|0|3
-strawberry|딸기|1|0|3
+strawberry|딸기|1|0|4
 study|공부하다|1|0|3
 sugar|설탕|1|0|3
 summer|여름|1|0|3
 sunny|화창한|0|0|3
 sushi|초밥|1|0|3
-sweater|스웨터|1|0|3
+sweater|스웨터|1|1|3
 talk|이야기하다|1|0|3
 teach|가르치다|1|0|3
 team|팀|1|0|3
 tennis|테니스|1|0|3
 think|생각하다|1|0|3
-third|세 번째|1|0|3
-thirteen|열셋|1|0|3
-thirty|서른|1|0|3
+third|세 번째|1|1|3
+thirteen|열셋|1|1|3
+thirty|서른|1|1|3
 ticket|표|1|0|3
 tiger|호랑이|0|0|3
 toast|토스트|1|0|3
 tomato|토마토|1|0|3
-tonight|오늘 밤|1|0|3
-touch|만지다|2|0|3
-true|사실인|1|0|3
+tonight|오늘 밤|1|0|4
+touch|만지다|2|1|2
+true|사실인|1|1|3
 try|시도하다|1|0|3
 turn|돌리다|1|0|3
 twelve|열둘|0|0|3
 twenty|스물|1|0|3
-twice|두 번|1|0|3
-uncle|삼촌|1|0|3
+twice|두 번|1|1|3
+uncle|삼촌|1|1|2
 under|아래에|0|0|3
 up|위로|1|0|3
-use|사용하다|1|0|3
-vegetable|채소|1|0|3
+use|사용하다|1|0|2
+vegetable|채소|1|1|3
 wait|기다리다|1|0|3
 wake|잠에서 깨다|1|0|3
 walk|산책|1|0|3
 want|원하다|1|0|3
 warm|따뜻한|1|0|3
 watch|보다|1|0|3
-watermelon|수박|1|0|3
-weekend|주말|1|0|3
+watermelon|수박|1|0|4
+weekend|주말|1|1|3
 wet|젖은|1|0|3
 win|이기다|1|0|3
 winter|겨울|1|0|3
-with|함께|0|0|3
+with|함께|0|0|4
 work|일하다|1|0|3
-world|세계|1|0|3
-wrong|틀린|1|0|3
-about|관하여|1|0|4
-airport|공항|1|0|4
-also|또한|1|0|4
-another|또 하나의|1|0|4
+world|세계|1|1|3
+wrong|틀린|1|1|3
+about|관하여|1|1|3
+airport|공항|1|1|3
+also|또한|1|1|3
+another|또 하나의|1|1|3
 answer|대답|1|0|4
 app|앱|1|0|4
-around|주위에|1|0|4
-arrive|도착하다|1|0|4
-aunt|이모|1|0|4
+around|주위에|1|1|3
+arrive|도착하다|1|1|3
+aunt|이모|1|1|3
 back|뒤로|1|0|4
 back|등|1|0|4
 backpack|배낭|1|0|4
@@ -508,99 +508,99 @@ basketball|농구|1|0|4
 bat|박쥐|2|0|4
 beach|해변|1|0|4
 bean|콩|2|0|4
-beautiful|아름다운|1|0|4
-because|왜냐하면|1|0|4
-begin|시작하다|1|0|4
-behind|뒤에|1|0|4
+beautiful|아름다운|1|1|3
+because|왜냐하면|1|1|3
+begin|시작하다|1|1|3
+behind|뒤에|1|1|3
 belt|허리띠|1|0|4
-best|최고의|1|0|4
-better|더 좋은|1|0|4
-between|사이에|1|0|4
-bicycle|자전거|1|0|4
+best|최고의|1|1|3
+better|더 좋은|1|1|3
+between|사이에|1|1|3
+bicycle|자전거|1|1|3
 bill|계산서|1|0|4
 board|칠판|1|0|4
 bookcase|책장|1|0|4
-both|둘 다|1|0|4
-breakfast|아침 식사|1|0|4
+both|둘 다|1|1|3
+breakfast|아침 식사|1|1|3
 bridge|다리|1|0|4
 bright|밝은|1|0|4
 brown|갈색의|1|0|4
 busy|바쁜|1|0|4
-butterfly|나비|1|0|4
+butterfly|나비|1|1|3
 buy|사다|1|0|4
 cap|챙이 있는 모자|1|0|4
 card|카드|1|0|4
-carry|나르다|1|0|4
+carry|나르다|1|1|3
 cartoon|만화|1|0|4
 cash|현금|1|0|4
 catch|잡다|2|0|4
 cheap|싼|1|0|4
 check|확인하다|1|0|4
-choose|고르다|2|0|4
+choose|고르다|2|1|3
 circle|원|2|0|4
 clean|깨끗한|2|0|4
 cold|감기|1|0|4
 cook|요리사|1|0|4
 cool|멋진|1|0|4
-correct|올바른|2|0|4
-cousin|사촌|1|0|4
+correct|올바른|2|1|3
+cousin|사촌|1|1|3
 crayon|크레용|0|0|4
 cross|건너다|1|0|4
 daddy|아빠|0|0|4
-delicious|맛있는|1|0|4
-dentist|치과 의사|1|0|4
-different|다른|1|0|4
-difficult|어려운|1|0|4
+delicious|맛있는|1|1|3
+dentist|치과 의사|1|1|3
+different|다른|1|1|3
+difficult|어려운|1|1|3
 dinner|저녁 식사|1|0|4
 dirty|더러운|1|0|4
 doctor|의사|1|0|4
 dollar|달러|1|0|4
-drawing|그림|1|0|4
+drawing|그림|1|1|3
 drive|운전하다|1|0|4
-driver|운전사|1|0|4
-east|동쪽|1|0|4
+driver|운전사|1|1|3
+east|동쪽|1|1|3
 easy|쉬운|1|0|4
-egg|알|1|0|4
+egg|알|1|0|3
 email|이메일|1|0|4
 end|끝|1|0|4
 end|끝나다|2|0|4
 english|영어|1|0|4
-enjoy|즐기다|1|0|4
+enjoy|즐기다|1|1|3
 fan|팬|1|0|4
 farm|농장|1|0|4
 farmer|농부|1|0|4
 fast|빨리|1|0|4
-favorite|가장 좋아하는|2|0|4
+favorite|가장 좋아하는|2|1|3
 feel|느끼다|1|0|4
 file|파일|1|0|4
 fishing|낚시|2|0|4
 flag|깃발|1|0|4
 fly|날다|1|0|4
 free|무료인|1|0|4
-friday|금요일|1|0|4
-friendly|친근한|1|0|4
+friday|금요일|1|1|3
+friendly|친근한|1|1|3
 funny|웃긴|1|0|4
 glove|장갑|1|0|4
 golf|골프|1|0|4
 gram|그램|2|0|4
-grandfather|할아버지|1|0|4
-grandmother|할머니|1|0|4
+grandfather|할아버지|1|1|3
+grandmother|할머니|1|1|3
 grandparent|조부모 중 한 사람|0|0|4
 guitar|기타|1|0|4
-healthy|건강한|1|0|4
-help|돕다|1|0|4
-hers|그녀의 것|1|0|4
+healthy|건강한|1|1|3
+help|돕다|1|0|3
+hers|그녀의 것|1|1|3
 high|높은|1|0|4
 hit|치다|2|0|4
 hold|잡다|1|0|4
 home|집으로|1|0|4
 horn|뿔|2|0|4
-if|만약|1|0|4
+if|만약|1|1|3
 internet|인터넷|1|0|4
-into|안으로|1|0|4
+into|안으로|1|1|3
 jeans|청바지|1|0|4
 job|직업|1|0|4
-king|왕|1|0|4
+king|왕|1|0|1
 korean|한국어|1|0|4
 lady|숙녀|0|0|4
 laptop|노트북 컴퓨터|1|0|4
@@ -614,51 +614,51 @@ many|많은|1|0|4
 market|시장|1|0|4
 maybe|아마|1|0|4
 meal|식사|1|0|4
-meeting|회의|1|0|4
-mine|나의 것|1|0|4
+meeting|회의|1|1|3
+mine|나의 것|1|1|3
 mommy|엄마|0|0|4
-monday|월요일|1|0|4
+monday|월요일|1|1|3
 mouse|마우스|1|0|4
 move|움직이다|1|0|4
-much|많은|1|0|4
-must|해야 한다|1|0|4
+much|많은|1|1|3
+must|해야 한다|1|1|3
 near|근처에|1|0|4
 need|필요로 하다|1|0|4
-north|북쪽|1|0|4
+north|북쪽|1|1|3
 nurse|간호사|1|0|4
 office|사무실|1|0|4
-only|오직|1|0|4
+only|오직|1|1|3
 open|열린|1|0|4
-ours|우리의 것|1|0|4
+ours|우리의 것|1|1|3
 out|밖으로|1|0|4
-over|위에|1|0|4
+over|위에|1|1|3
 owl|부엉이|2|0|4
-painting|그림|1|0|4
-parent|부모 중 한 사람|1|0|4
+painting|그림|1|1|3
+parent|부모 중 한 사람|1|1|3
 passport|여권|1|0|4
 pay|지불하다|1|0|4
 picnic|소풍|1|0|4
 pilot|조종사|1|0|4
-please|부디|1|0|4
+please|부디|1|0|3
 pocket|주머니|2|0|4
-police|경찰|1|0|4
+police|경찰|1|1|3
 pool|수영장|1|0|4
 price|가격|1|0|4
 prince|왕자|1|0|4
-princess|공주|1|0|4
+princess|공주|1|1|3
 queen|여왕|1|0|4
 quiz|쪽지 시험|1|0|4
 rainy|비가 오는|0|0|4
 ready|준비된|1|0|4
-really|정말로|1|0|4
-remember|기억하다|1|0|4
-repeat|반복하다|1|0|4
+really|정말로|1|1|3
+remember|기억하다|1|1|3
+repeat|반복하다|1|1|3
 rest|쉬다|1|0|4
-restaurant|식당|1|0|4
+restaurant|식당|1|1|3
 ride|타다|1|0|4
-saturday|토요일|1|0|4
-sausage|소시지|2|0|4
-scared|겁먹은|1|0|4
+saturday|토요일|1|1|3
+sausage|소시지|2|1|3
+scared|겁먹은|1|1|3
 scarf|목도리|1|0|4
 scary|무서운|2|0|4
 screen|화면|1|0|4
@@ -676,116 +676,116 @@ smart|똑똑한|1|0|4
 smartphone|스마트폰|2|0|4
 snowman|눈사람|2|0|4
 soon|곧|1|0|4
-south|남쪽|1|0|4
-special|특별한|1|0|4
+south|남쪽|1|1|3
+special|특별한|1|1|3
 start|시작하다|2|0|4
-station|역|1|0|4
+station|역|1|1|3
 stop|정류장|1|0|4
 store|상점|1|0|4
 strong|힘이 센|1|0|4
-subway|지하철|1|0|4
-sunday|일요일|1|0|4
-supermarket|슈퍼마켓|1|0|4
+subway|지하철|1|1|3
+sunday|일요일|1|1|3
+supermarket|슈퍼마켓|1|1|3
 sweet|달콤한|1|0|4
 t-shirt|티셔츠|1|0|4
 tablet|태블릿|2|0|4
-taxi|택시|1|0|4
-telephone|전화기|1|0|4
-television|텔레비전|1|0|4
-thanks|감사|2|0|4
-that|그|1|0|4
-theirs|그들의 것|1|0|4
-throw|던지다|2|0|4
-thursday|목요일|1|0|4
-together|함께|1|0|4
+taxi|택시|1|0|1
+telephone|전화기|1|1|3
+television|텔레비전|1|1|3
+thanks|감사|2|1|3
+that|그|1|1|3
+theirs|그들의 것|1|1|3
+throw|던지다|2|1|3
+thursday|목요일|1|1|3
+together|함께|1|1|3
 toilet|화장실|1|0|4
 too|너무|1|0|4
 towel|수건|2|0|4
-travel|여행|1|0|4
-trip|여행|1|0|4
+travel|여행|1|1|2
+trip|여행|1|1|2
 truck|트럭|1|0|4
-tuesday|화요일|1|0|4
+tuesday|화요일|1|1|3
 tv|텔레비전|1|0|4
-understand|이해하다|1|0|4
-vacation|휴가|1|0|4
-village|마을|1|0|4
-visit|방문하다|1|0|4
+understand|이해하다|1|1|3
+vacation|휴가|1|1|3
+village|마을|1|1|3
+visit|방문하다|1|1|2
 wallet|지갑|1|0|4
-wednesday|수요일|1|0|4
-well|건강한|1|0|4
+wednesday|수요일|1|1|3
+well|건강한|1|1|3
 well|잘|1|0|4
-west|서쪽|1|0|4
-which|어느 것|1|0|4
-whose|누구의|1|0|4
-will|할 것이다|1|0|4
+west|서쪽|1|1|3
+which|어느 것|1|1|3
+whose|누구의|1|1|3
+will|할 것이다|1|1|3
 windy|바람이 부는|1|0|4
 wing|날개|2|0|4
-yours|너의 것|1|0|4
+yours|너의 것|1|1|3
 zoo|동물원|1|0|4
 add|더하다|2|1|2
 adult|어른|2|1|2
 agree|동의하다|2|1|2
-bake|굽다|2|1|2
-basket|바구니|2|1|2
+bake|굽다|2|0|2
+basket|바구니|2|0|4
 beer|맥주|1|1|2
 blond|금발의|3|1|2
 brush|솔|2|1|2
 build|짓다|2|1|2
-cab|택시|1|1|2
+cab|택시|1|0|2
 church|교회|1|1|2
-coconut|코코넛|3|1|2
+coconut|코코넛|3|0|4
 copy|복사하다|2|1|2
 curly|곱슬곱슬한|3|1|2
-deep|깊은|1|1|2
+deep|깊은|1|0|3
 diary|일기|2|1|2
 doorbell|초인종|1|1|2
 everything|모든 것|1|1|2
 exam|시험|1|1|2
-exit|출구|2|1|2
+exit|출구|2|0|3
 field|운동장|2|1|2
 fix|고치다|2|1|2
-fog|안개|2|1|2
+fog|안개|2|0|2
 front|앞|2|1|2
-fur|털|2|1|2
+fur|털|2|0|3
 garlic|마늘|2|1|2
 gas|휘발유|2|1|2
-gate|대문|2|1|2
-glue|풀|2|1|2
+gate|대문|2|0|2
+glue|풀|2|0|2
 goal|골|2|1|2
 goal|목표|2|1|2
 grade|학년|2|1|2
 gym|체육관|2|1|2
 half|절반|2|1|2
 handbag|핸드백|2|1|2
-helmet|헬멧|3|1|2
+helmet|헬멧|3|0|4
 help|도움|2|1|2
-hen|암탉|2|1|2
+hen|암탉|2|0|2
 hide|숨기다|2|1|2
-hop|깡충 뛰다|2|2|3
+hop|깡충 뛰다|2|0|3
 hot|매운|2|1|2
 job|일자리|2|1|2
 join|참여하다|2|1|2
 joke|농담|2|1|2
 key|키|2|1|2
-knock|두드리다|2|1|2
+knock|두드리다|2|0|4
 late|늦게|1|1|2
 lazy|게으른|2|1|2
 light|가벼운|2|1|2
 login|로그인|2|1|2
-lucky|운이 좋은|2|1|2
+lucky|운이 좋은|2|0|2
 mail|우편|2|1|2
 middle|가운데|2|1|2
-mix|섞다|2|1|2
+mix|섞다|2|0|2
 model|모델|2|1|2
-mud|진흙|2|1|2
+mud|진흙|2|0|2
 nothing|아무것도 없음|1|1|2
 nut|견과|2|1|2
 order|주문하다|2|1|2
 pack|포장하다|2|1|2
 pair|한 쌍|2|1|2
-pea|완두콩|2|1|2
+pea|완두콩|2|0|2
 pill|알약|2|1|2
-pot|냄비|2|1|2
+pot|냄비|2|0|2
 quick|빠른|2|1|2
 race|경주|1|1|2
 roof|지붕|2|1|2
@@ -793,18 +793,18 @@ rule|규칙|2|1|2
 runner|달리기 선수|1|1|2
 safe|안전한|2|1|2
 set|세트|3|1|2
-share|나누다|2|1|2
-shelf|선반|2|1|2
+share|나누다|2|0|4
+shelf|선반|2|0|4
 shout|소리치다|2|1|2
 sign|표지판|1|1|2
 simple|간단한|2|1|2
 smell|냄새|2|1|2
-snowball|눈덩이|2|1|2
-soft|부드러운|2|1|2
+snowball|눈덩이|2|0|3
+soft|부드러운|2|0|2
 someone|누군가|1|1|2
 something|무언가|1|1|2
 space|공간|2|1|2
-square|정사각형|2|1|2
+square|정사각형|2|0|4
 sunglasses|선글라스|2|1|2
 swing|흔들다|1|1|2
 thin|얇은|2|1|2
@@ -813,7 +813,7 @@ tip|팁|2|1|2
 top|맨 위|2|1|2
 ugly|못생긴|3|1|2
 usually|보통|1|1|2
-van|승합차|2|1|2
+van|승합차|2|0|2
 voice|목소리|2|1|2
 wheel|바퀴|2|1|2
 wild|야생의|1|1|2
@@ -852,7 +852,7 @@ autumn|가을|1|1|3
 awake|깨어 있는|3|1|3
 away|멀리|1|1|3
 badly|나쁘게|1|1|3
-bagel|베이글|1|1|3
+bagel|베이글|1|0|2
 balcony|발코니|2|1|3
 barn|헛간|2|1|3
 basement|지하실|2|1|3
@@ -866,7 +866,7 @@ below|아래에|2|1|3
 berry|베리|2|1|3
 beside|옆에|1|1|3
 bike|자전거를 타다|2|1|3
-bin|쓰레기통|2|1|3
+bin|쓰레기통|2|0|2
 bit|조금|1|1|3
 bite|물다|2|1|3
 blackboard|칠판|2|1|3
@@ -874,12 +874,12 @@ blanket|담요|2|1|3
 blood|피|2|1|3
 blow|불다|2|1|3
 boil|끓이다|2|1|3
-bone|뼈|2|1|3
+bone|뼈|2|0|2
 book|예약하다|2|1|3
 borrow|빌리다|2|1|3
 bottom|바닥|2|1|3
 bounce|튀다|2|1|3
-boxing|권투|1|1|3
+boxing|권투|1|0|3
 bra|브래지어|1|1|3
 brain|뇌|2|1|3
 brave|용감한|2|1|3
@@ -888,14 +888,14 @@ break|쉬는 시간|2|1|3
 brick|벽돌|2|1|3
 broom|빗자루|1|1|3
 brush|붓|2|1|3
-bubble|거품|2|1|3
-bucket|양동이|2|1|3
+bubble|거품|2|0|3
+bucket|양동이|2|0|3
 bull|황소|2|1|3
-bun|둥근 빵|1|1|3
+bun|둥근 빵|1|0|2
 bunch|송이|1|1|3
 burn|데다|2|1|3
 bush|덤불|2|1|3
-button|단추|1|1|3
+button|단추|1|0|3
 by|옆에|1|1|3
 cabbage|양배추|2|1|3
 cable|케이블|2|1|3
@@ -903,7 +903,7 @@ calendar|달력|1|1|3
 calf|송아지|2|1|3
 call|통화|2|1|3
 calm|차분한|2|1|3
-camel|낙타|2|1|3
+camel|낙타|2|0|3
 camp|야영하다|2|1|3
 camping|캠핑|2|1|3
 can|~해도 되다|1|1|3
@@ -911,12 +911,12 @@ candle|양초|2|1|3
 care|돌봄|2|1|3
 careful|조심하는|2|1|3
 carefully|조심스럽게|1|1|3
-carpet|카펫|2|1|3
-cart|카트|2|1|3
+carpet|카펫|2|0|3
+cart|카트|2|0|2
 castle|성|2|1|3
 catch|걸리다|3|1|3
 catch|캐치볼|2|1|3
-cave|동굴|2|1|3
+cave|동굴|2|0|3
 ceiling|천장|2|1|3
 cent|센트|1|1|3
 cereal|시리얼|1|1|3
@@ -928,7 +928,7 @@ chat|잡담|3|1|3
 cheek|볼|2|1|3
 chess|체스|2|1|3
 chest|가슴|2|1|3
-chick|병아리|2|1|3
+chick|병아리|2|0|2
 chilly|쌀쌀한|2|1|3
 chimney|굴뚝|1|1|3
 chin|턱|2|1|3
@@ -941,20 +941,20 @@ circus|서커스|2|1|3
 cleaner|청소부|2|1|3
 clear|분명한|2|1|3
 clever|영리한|2|1|3
-click|클릭하다|2|1|3
+click|클릭하다|2|0|2
 climb|오르다|1|1|3
 clinic|의원|2|1|3
 close|가까운|2|1|3
 close|친한|2|1|3
 closet|벽장|2|1|3
 clothing|의류|1|1|3
-cloudy|흐린|1|1|3
-clown|광대|2|1|3
+cloudy|흐린|1|0|4
+clown|광대|2|0|3
 club|동아리|1|1|3
 coach|코치|2|1|3
 collect|모으다|2|1|3
-comb|빗|2|1|3
-comic|만화|1|1|3
+comb|빗|2|0|4
+comic|만화|1|0|3
 comment|댓글|2|1|3
 common|흔한|2|1|3
 contact|연락처|2|1|3
@@ -975,14 +975,14 @@ cucumber|오이|2|1|3
 curtain|커튼|2|1|3
 cushion|쿠션|2|1|3
 daily|매일의|2|1|3
-dancer|무용수|1|1|3
+dancer|무용수|1|0|3
 danger|위험|2|1|3
 dangerous|위험한|2|1|3
 december|12월|1|1|3
 decide|결정하다|2|1|3
 dessert|후식|2|1|3
 die|죽다|1|1|3
-dig|파다|2|1|3
+dig|파다|2|0|2
 dinosaur|공룡|2|1|3
 dirt|흙|2|1|3
 discount|할인|2|1|3
@@ -995,7 +995,7 @@ dress-up|분장|1|1|3
 drop|떨어뜨리다|2|1|3
 duckling|새끼 오리|2|1|3
 during|동안|1|1|3
-dust|먼지|2|1|3
+dust|먼지|2|0|3
 each|각각의|1|1|3
 eagle|독수리|2|1|3
 earring|귀걸이|2|1|3
@@ -1003,7 +1003,7 @@ earth|지구|1|1|3
 easily|쉽게|1|1|3
 eggplant|가지|2|1|3
 eighth|여덟 번째|1|1|3
-elbow|팔꿈치|2|1|3
+elbow|팔꿈치|2|0|3
 elevator|엘리베이터|2|1|3
 eleventh|열한 번째|1|1|3
 else|그 밖에|2|1|3
@@ -1026,7 +1026,7 @@ fail|실패하다|2|1|3
 fall|넘어지다|2|1|3
 false|거짓의|2|1|3
 february|2월|1|1|3
-feed|먹이를 주다|1|1|3
+feed|먹이를 주다|1|0|3
 feeling|감정|1|1|3
 ferry|페리|2|1|3
 few|거의 없는|1|1|3
@@ -1056,9 +1056,9 @@ garage|차고|2|1|3
 garbage|쓰레기|2|1|3
 glass|유리|2|1|3
 globe|지구본|2|1|3
-gold|금|2|1|3
-goldfish|금붕어|2|1|3
-goose|거위|2|1|3
+gold|금|2|0|2
+goldfish|금붕어|2|0|3
+goose|거위|2|0|3
 gorilla|고릴라|2|1|3
 grade|성적|2|1|3
 grammar|문법|2|1|3
@@ -1070,8 +1070,8 @@ hair|털|3|1|3
 haircut|이발|1|1|3
 hall|복도|2|1|3
 hallway|복도|2|1|3
-hammer|망치|2|1|3
-hamster|햄스터|2|1|3
+hammer|망치|2|0|3
+hamster|햄스터|2|0|4
 hand|건네다|2|1|3
 hang|걸다|2|1|3
 hanger|옷걸이|2|1|3
@@ -1114,7 +1114,7 @@ jellyfish|해파리|2|1|3
 jog|가볍게 뛰다|1|1|3
 journey|여행|2|1|3
 joy|기쁨|2|1|3
-judo|유도|1|1|3
+judo|유도|1|0|2
 july|7월|1|1|3
 june|6월|1|1|3
 jungle|정글|2|1|3
@@ -1125,7 +1125,7 @@ keep|유지하다|1|1|3
 kettle|주전자|2|1|3
 kiss|입맞추다|2|1|3
 knife|칼|1|1|3
-ladder|사다리|2|1|3
+ladder|사다리|2|0|3
 language|언어|1|1|3
 last|마지막으로|1|1|3
 last|마지막의|1|1|3
@@ -1140,12 +1140,12 @@ lie|눕다|1|1|3
 life|삶|1|1|3
 lift|들어 올리다|2|1|3
 lily|백합|2|1|3
-lime|라임|2|1|3
+lime|라임|2|0|2
 line|선|2|1|3
 line|줄을 선 사람들|1|1|3
 link|링크|2|1|3
 liter|리터|2|1|3
-little|작은|1|1|3
+little|작은|1|0|3
 lobby|로비|1|1|3
 logout|로그아웃|2|1|3
 lonely|외로운|2|1|3
@@ -1153,7 +1153,7 @@ look|~해 보이다|1|1|3
 lost|길을 잃은|2|1|3
 loudly|큰 소리로|2|1|3
 lovely|사랑스러운|2|1|3
-luck|운|1|1|3
+luck|운|1|0|2
 luggage|수하물|2|1|3
 mad|화가 난|2|1|3
 magazine|잡지|2|1|3
@@ -1163,7 +1163,7 @@ main|주요한|2|1|3
 maker|만드는 사람|1|1|3
 march|3월|1|1|3
 married|결혼한|3|1|3
-mat|깔개|2|1|3
+mat|깔개|2|0|2
 matcha|말차|1|1|3
 may|5월|1|1|3
 mean|의미하다|2|1|3
@@ -1181,12 +1181,12 @@ mistake|실수|2|1|3
 mitten|벙어리장갑|2|1|3
 mobile|이동식의|2|1|3
 moonlight|달빛|2|1|3
-mop|대걸레|1|1|3
-more|더 많은|1|1|3
+mop|대걸레|1|0|2
+more|더 많은|1|0|4
 most|대부분의|1|1|3
 motorcycle|오토바이|2|1|3
 museum|박물관|1|1|3
-mushroom|버섯|1|1|3
+mushroom|버섯|1|0|4
 musician|음악가|2|1|3
 myself|나 자신|2|1|3
 nail|못|2|1|3
@@ -1195,8 +1195,8 @@ necklace|목걸이|2|1|3
 needle|바늘|2|1|3
 nephew|남자 조카|1|1|3
 nervous|긴장한|2|1|3
-nest|둥지|2|1|3
-net|그물|2|1|3
+nest|둥지|2|0|3
+net|그물|2|0|2
 never|결코 ~않다|1|1|3
 news|소식|1|1|3
 ninth|아홉 번째|1|1|3
@@ -1221,7 +1221,7 @@ online|온라인의|2|1|3
 order|주문|2|1|3
 other|다른|1|1|3
 outdoors|야외에서|2|1|3
-oven|오븐|2|1|3
+oven|오븐|2|0|2
 own|자신의|2|1|3
 owner|주인|2|1|3
 package|소포|2|1|3
@@ -1237,16 +1237,16 @@ pass|패스하다|1|1|3
 past|지나서|2|1|3
 path|길|1|1|3
 peace|평화|2|1|3
-pepper|후추|1|1|3
+pepper|후추|1|0|3
 perhaps|아마|1|1|3
-pet|쓰다듬다|2|1|3
+pet|쓰다듬다|2|0|3
 phone|전화하다|2|1|3
 photograph|사진|2|1|3
 pick|고르다|1|1|3
 pick|따다|2|1|3
 piece|조각|2|1|3
 pigeon|비둘기|2|1|3
-pillow|베개|2|1|3
+pillow|베개|2|0|4
 pin|핀|2|1|3
 pipe|관|2|1|3
 plan|계획|2|1|3
@@ -1261,8 +1261,8 @@ plug|플러그|2|1|3
 plum|자두|2|1|3
 poem|시|2|1|3
 polite|예의 바른|2|1|3
-pond|연못|2|1|3
-pony|조랑말|2|1|3
+pond|연못|2|0|2
+pony|조랑말|2|0|3
 pop|대중음악|2|1|3
 port|항구|1|1|3
 post|게시물|2|1|3
@@ -1271,14 +1271,14 @@ pour|붓다|2|1|3
 practice|연습|2|1|3
 practice|연습하다|2|1|3
 print|인쇄하다|2|1|3
-printer|프린터|2|1|3
+printer|프린터|2|0|3
 program|프로그램|2|1|3
 project|과제|2|1|3
 proud|자랑스러운|2|1|3
 puddle|물웅덩이|2|1|3
-pumpkin|호박|2|1|3
+pumpkin|호박|2|0|3
 pupil|학생|2|1|3
-puppet|인형극 인형|2|1|3
+puppet|인형극 인형|2|0|3
 purse|핸드백|1|1|3
 quarter|사분의 일|2|1|3
 quietly|조용히|2|1|3
@@ -1297,16 +1297,16 @@ reply|답장|2|1|3
 reporter|기자|2|1|3
 restroom|화장실|1|1|3
 return|돌아오다|2|1|3
-ribbon|리본|2|1|3
+ribbon|리본|2|0|3
 right|바로|2|1|3
 rise|오르다|2|1|3
 rock|바위|1|1|3
-rocket|로켓|2|1|3
+rocket|로켓|2|0|3
 roll|롤빵|2|1|3
 rooster|수탉|2|1|3
 root|뿌리|2|1|3
-rope|밧줄|2|1|3
-round|둥근|2|1|3
+rope|밧줄|2|0|3
+round|둥근|2|0|3
 rude|무례한|2|1|3
 rugby|럭비|1|1|3
 running|달리기|1|1|3
@@ -1315,7 +1315,7 @@ sadness|슬픔|2|1|3
 sale|판매|1|1|3
 salmon|연어|2|1|3
 same|같은|1|1|3
-sauce|소스|2|1|3
+sauce|소스|2|0|4
 save|구하다|1|1|3
 schoolwork|학업|2|1|3
 scissors|가위|2|1|3
@@ -1324,7 +1324,7 @@ scooter|스쿠터|2|1|3
 score|점수|2|1|3
 seaside|바닷가|2|1|3
 secret|비밀|2|1|3
-seed|씨앗|2|1|3
+seed|씨앗|2|0|3
 september|9월|1|1|3
 seventh|일곱 번째|1|1|3
 shade|그늘|2|1|3
@@ -1345,14 +1345,14 @@ sidewalk|인도|2|1|3
 silly|어리석은|2|1|3
 silver|은|2|1|3
 sixth|여섯 번째|1|1|3
-skate|스케이트를 타다|2|1|3
+skate|스케이트를 타다|2|0|3
 skiing|스키 타기|1|1|3
 sled|썰매|1|1|3
 slice|얇은 조각|2|1|3
 slide|미끄러지다|1|1|3
 slowly|천천히|1|1|3
 smell|냄새를 맡다|2|1|3
-snail|달팽이|2|1|3
+snail|달팽이|2|0|3
 sneaker|운동화|1|1|3
 snowflake|눈송이|2|1|3
 soil|흙|2|1|3
@@ -1360,20 +1360,20 @@ soldier|군인|2|1|3
 solve|풀다|2|1|3
 somebody|누군가|1|1|3
 somewhere|어딘가에|2|1|3
-sour|신|1|1|3
+sour|신|1|0|3
 spanish|스페인어|1|1|3
 speaker|스피커|2|1|3
 speed|속도|2|1|3
 spelling|철자|2|1|3
 spend|쓰다|2|1|3
-spicy|매운|2|1|3
+spicy|매운|2|0|3
 sponge|스펀지|2|1|3
 staff|직원|2|1|3
 stage|무대|2|1|3
 stair|계단 한 단|1|1|3
 stairs|계단|2|1|3
 stamp|우표|2|1|3
-steak|스테이크|2|1|3
+steak|스테이크|2|0|3
 step|걸음|2|1|3
 step|계단|2|1|3
 stew|스튜|2|1|3
@@ -1398,10 +1398,10 @@ suppose|생각하다|1|1|3
 sure|확신하는|1|1|3
 surprise|놀람|2|1|3
 surprised|놀란|2|1|3
-swan|백조|2|1|3
+swan|백조|2|0|3
 swimsuit|수영복|2|1|3
 switch|스위치|2|1|3
-tag|이름표|3|1|3
+tag|이름표|3|0|4
 take|데리고 가다|2|1|3
 take|사진을 찍다|2|1|3
 taste|맛|2|1|3
@@ -1413,7 +1413,7 @@ teenager|십 대 청소년|2|1|3
 temple|사원|2|1|3
 tenth|열 번째|1|1|3
 than|보다|2|1|3
-thank|감사하다|2|1|3
+thank|감사하다|2|0|2
 theater|극장|2|1|3
 thick|두꺼운|2|1|3
 thief|도둑|2|1|3
@@ -1426,7 +1426,7 @@ tidy|정리하다|2|1|3
 tie|넥타이|1|1|3
 tight|꽉 끼는|2|1|3
 title|제목|2|1|3
-toaster|토스터|2|1|3
+toaster|토스터|2|0|3
 tongue|혀|2|1|3
 tool|도구|2|1|3
 toothache|치통|2|1|3
@@ -1438,16 +1438,16 @@ tote|토트백|1|1|3
 tourist|관광객|2|1|3
 tower|탑|2|1|3
 tractor|트랙터|2|1|3
-trash|쓰레기|2|1|3
+trash|쓰레기|2|0|3
 traveler|여행자|2|1|3
-tray|쟁반|2|1|3
+tray|쟁반|2|0|2
 treasure|보물|3|1|3
 trousers|바지|1|1|3
-tub|욕조|2|1|3
-tulip|튤립|2|1|3
+tub|욕조|2|0|2
+tulip|튤립|2|0|3
 tuna|참치|2|1|3
-tunnel|터널|2|1|3
-turn|차례|2|1|3
+tunnel|터널|2|0|3
+turn|차례|2|0|2
 type|타이핑하다|2|1|3
 unhappy|불행한|2|1|3
 unlock|열쇠로 열다|2|1|3
@@ -1458,8 +1458,8 @@ user|사용자|2|1|3
 username|사용자 이름|2|1|3
 vase|꽃병|2|1|3
 veggie|채소|1|1|3
-vest|조끼|1|1|3
-vet|수의사|2|1|3
+vest|조끼|1|0|2
+vet|수의사|2|0|2
 villa|별장|1|1|3
 visitor|방문객|2|1|3
 waist|허리|2|1|3
@@ -1467,7 +1467,7 @@ waiter|남자 종업원|1|1|3
 waitress|여자 종업원|1|1|3
 water|물을 주다|2|1|3
 waterfall|폭포|2|1|3
-wave|파도|2|1|3
+wave|파도|2|0|2
 wave|흔들다|3|1|3
 weak|약한|1|1|3
 weak|힘이 없는|3|1|3
@@ -1476,7 +1476,7 @@ wedding|결혼식|2|1|3
 weekday|평일|1|1|3
 weekly|매주의|2|1|3
 welcome|환영받는|2|1|3
-welcome|환영하다|3|1|3
+welcome|환영하다|3|0|4
 while|하는 동안|1|1|3
 whiteboard|화이트보드|2|1|3
 whole|전체의|2|1|3
@@ -1687,7 +1687,7 @@ play|연기하다|3|2|3
 pleasant|쾌적한|3|2|3
 policeman|남자 경찰관|3|2|3
 pool|포켓볼|3|2|3
-pop|터지다|3|2|3
+pop|터지다|3|0|4
 port|연결 단자|3|2|3
 position|자세|3|2|3
 positive|긍정적인|3|2|3
@@ -1810,3 +1810,153 @@ wheelchair|휠체어|3|2|3
 windsurfing|윈드서핑|3|2|3
 wooden|나무로 된|3|2|3
 wool|양모|3|2|3
+angry|화난|0|0|2
+animal|동물|0|0|2
+an|하나의|0|0|2
+arm|팔|0|0|2
+at|에서|0|0|2
+a|하나의|0|0|2
+bad|나쁜|0|0|2
+banana|바나나|0|0|2
+bear|곰|0|0|2
+black|검은|0|0|3
+body|몸|0|0|2
+bottle|병|0|0|2
+bread|빵|0|0|2
+brother|남자 형제|0|0|3
+bug|벌레|2|0|3
+candy|사탕|0|0|2
+can|할 수 있다|0|0|2
+chair|의자|0|0|2
+cheese|치즈|0|0|2
+chicken|닭고기|0|0|4
+child|아이|0|0|3
+class|수업|0|0|2
+clip|클립|2|0|3
+clock|시계|0|0|3
+cocoa|코코아|2|0|2
+cold|차가운|0|0|2
+cold|추운|0|0|3
+cookie|쿠키|0|0|2
+cook|요리하다|0|0|2
+cupcake|컵케이크|1|0|2
+cut|자르다|0|0|2
+dance|춤|0|0|2
+daughter|딸|0|0|4
+desk|책상|0|0|2
+draw|그리다|0|0|2
+dress|원피스|0|0|3
+drink|마시다|0|0|3
+eat|먹다|0|0|2
+eraser|지우개|0|0|4
+eye|눈|0|0|2
+face|얼굴|0|0|2
+family|가족|0|0|4
+fast|빠른|0|0|2
+father|아버지|0|0|3
+floor|바닥|0|0|4
+flower|꽃|0|0|3
+foot|발|0|0|2
+fruit|과일|0|0|3
+game|게임|0|0|3
+girl|소녀|0|0|2
+goodbye|안녕히 가세요|0|0|3
+grandma|할머니|0|0|4
+grandpa|할아버지|0|0|4
+grape|포도|0|0|4
+grass|풀|0|0|2
+green|초록색의|0|0|2
+hair|머리카락|0|0|2
+head|머리|0|0|2
+hello|안녕하세요|0|0|2
+here|여기|0|0|2
+he|그|0|0|2
+his|그의|0|0|2
+home|집에|1|0|4
+horse|말|0|0|3
+hotel|호텔|0|0|2
+hot|더운|0|0|3
+hour|한 시간|0|0|2
+house|주택|0|0|3
+hug|껴안다|2|0|3
+in|안에|0|0|2
+jet|제트기|2|0|3
+juice|주스|0|0|3
+jump|뛰어오르다|0|0|2
+lamb|새끼 양|2|0|4
+lion|사자|0|0|4
+long|긴|0|0|2
+money|돈|0|0|3
+mother|어머니|0|0|3
+mouth|입|0|0|4
+movie|영화|0|0|2
+muffin|머핀|1|0|3
+music|음악|0|0|2
+new|새로운|0|0|2
+nice|좋은|0|0|2
+night|밤|0|0|3
+nose|코|0|0|2
+not|아니다|0|0|2
+now|지금|0|0|2
+old|오래된|0|0|2
+on|위에|0|0|2
+open|열다|0|0|3
+orange|오렌지|0|0|3
+page|쪽|0|0|3
+paint|그림을 그리다|0|0|2
+pass|건네다|1|0|4
+paw|동물의 발|2|0|3
+pencil|연필|0|0|2
+phone|전화기|0|0|4
+picture|그림|0|0|2
+pink|분홍색의|0|0|2
+plane|비행기|0|0|3
+pudding|푸딩|1|0|4
+rabbit|토끼|0|0|4
+rain|비|0|0|3
+road|도로|0|0|2
+room|방|0|0|2
+school|학교|0|0|2
+sheep|양|0|0|4
+she|그녀|0|0|2
+shirt|셔츠|0|0|4
+shoe|신발|0|0|2
+short|짧은|0|0|2
+sick|아픈|0|0|3
+sing|노래하다|0|0|2
+sister|여자 형제|0|0|2
+slow|느린|0|0|2
+small|작은|0|0|2
+soup|수프|0|0|2
+story|이야기|0|0|2
+student|학생|0|0|2
+swim|수영하다|0|0|2
+table|탁자|0|0|3
+taco|타코|1|0|3
+take|타다|1|0|4
+tall|키가 큰|0|0|2
+teacher|선생님|0|0|2
+that|저것|0|0|3
+there|거기|0|0|3
+the|그|0|0|2
+time|시간|0|0|2
+tired|피곤한|0|0|4
+today|오늘|0|0|2
+tomorrow|내일|0|0|4
+tooth|이|0|0|2
+too|역시|1|0|4
+to|로|0|0|2
+train|기차|0|0|3
+very|매우|0|0|3
+wall|벽|0|0|2
+week|주|0|0|3
+what|무엇|0|0|3
+white|흰|0|0|3
+who|누구|0|0|3
+woman|여자|0|0|3
+word|단어|0|0|3
+year|해|0|0|3
+yellow|노란|0|0|2
+yoga|요가|2|0|3
+young|어린|0|0|2
+your|너의|0|0|2

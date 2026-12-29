@@ -82,8 +82,8 @@ it('counts each sense and issued lesson only once, with no stale or orphaned rev
  expect(entries.length).toBe(units.size)
  expect(earlierB1.size).toBe(332)
  expect(entries.filter(i=>i.priorGrade===3&&i.grade<3).map(unitKey).sort()).toEqual([...earlierB1.keys()].sort())
- expect(batches.map(v=>v.total+v.aliases)).toEqual([1229,4431,15065,12829,6874,3194,734])
- expect(batches.map(v=>v.total)).toEqual([1229,4429,15063,12826,6869,3190,734])
+ expect(batches.map(v=>v.total+v.aliases)).toEqual([1581,4509,15055,12829,6874,3194,734])
+ expect(batches.map(v=>v.total)).toEqual([1581,4507,15053,12826,6869,3190,734])
  expect(aliases.get('base-constraint|제약 조건')).toBe('base-constraint|제약')
  expect(aliases.get('base-ask|질문하다')).toBe('base-ask|묻다')
  expect(aliases.get('base-video|동영상')).toBe('base-video|영상')
@@ -104,7 +104,7 @@ it('counts each sense and issued lesson only once, with no stale or orphaned rev
   console.table(batches)
  }
  expect(errors.slice(0,20)).toEqual([])
- expect(batches.map(v=>v.word)).toEqual([983,1506,2985,2782,1844,1008,343])
+ expect(batches.map(v=>v.word)).toEqual([915,1584,2975,2782,1844,1008,343])
  for(const b of batches){
   expect(b.complete,b.name).toBe(b.total)
   expect(b.aliasOpen+b.changed+b.pending+b.excluded,b.name).toBe(0)
@@ -1609,7 +1609,13 @@ it('uses the complete phrase and correct senses for B1 collocations',()=>{
    expect(notes).toContainEqual({short:'from season to season',long:'계절에 따라'})
    expect(ls.some(l=>l.grammar==='부정사')).toBe(false)
   }
-  if(i.en==='tag')expect(ls.find(l=>l.token==='put on')?.usage?.gloss).toBe('달다')
+  if(i.en==='tag'){
+   expect(i.ko).toBe('이름표')
+   expect(i.example).toBe('Here is your name tag.')
+   expect(ls.find(l=>l.token==='name')?.item.ko).toBe('이름')
+   const previous=sentenceReading(i,'I forgot to put on my name tag.').links
+   expect(previous.find(l=>l.token==='put on')?.usage?.gloss).toBe('달다')
+  }
   if(i.en==='chimpanzee')expect(i.ipa).toBe('ˌtʃɪmpænˈzi')
   if(i.en==='historic')expect(notes).toContainEqual({short:'opening',long:'개통'})
   if(i.en==='widen')expect(notes).toContainEqual({short:'opening',long:'입구'})

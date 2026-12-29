@@ -1,49 +1,49 @@
-base-reception|수신 상태|rLbNuYKFnUIgbevI
+base-reception|수신 상태|MQa0f68HI99aPW7k
 base-officer|공무원|yyqHuvNSRTk6Nphn
 base-officer|장교|gwkBNVovZbnUni3_
 base-transfer|송금|muxVE02Fjl0he_QY
-base-connection|관계|ExIsxpSocIV9kksP
-base-harbor|항구|wQwUDosphzwCVmT-
+base-connection|관계|w8RXjso-w5sF7ahw
+base-harbor|항구|LQkMBeyMEZ_rruFc
 base-request|요청하다|XCJD93NxeDp6LjKX
 base-wander|돌아다니다|ejpTWW9d8carp2iJ
 base-ability|능력|LnrcYuUJ0Ls7MzL4
 base-publish|게시하다|m0UkxRCN_kcTTlpT
 base-term|용어|Uo6FbeKPT43xf5ur
 base-present|현재의|2VLuVcZGaMmu6RNB
-base-diploma|졸업장|w7ZPx9IjxZLy8DLc
+base-diploma|졸업장|GC8IrGb5rn_JPVR2
 base-improvement|향상|FskE1yoe722ePeRs
 base-behavior|행동|oC1ovBfaNDM7HVke
 base-theory|이론|sUQymUpWuhj9tPt0
 base-experiment|실험|YIA1S2RfYTDWeC7Y
-base-statement|진술|WRLE_2iR1I4jhVig
+base-statement|진술|WnMFE-2hgcQQMcPN
 base-idiom|관용구|Ab-J0uOArVgfyled
 base-tense|시제|uQSACww2uqP6hk1b
 base-formal|격식을 갖춘|i8ty9f8UIck8OJ4q
 base-informal|격식 없는|YtkhqrN2C3D59p9Z
-base-complex|복잡한|pzWK8BgNBeVNW7x0
+base-complex|복잡한|rZB3a2fmIzxaJ-ul
 base-head|본부장|aW2fp39bPEaqXqnX
 base-client|고객|8mj0WtSoJ7CXf0Ap
-base-current|현재의|atUGR6MO9dl-E3qg
+base-current|현재의|0e0B7Rs_5SVuLf7l
 base-junior|하급의|uRtrupIEkxBrs_aD
 base-power|권력|UoLNAjaiQvyRgR6n
 base-database|데이터베이스|brFxgGVVSvZ2Rkel
 base-secure|안전한|QSpPy7romVb_Aut1
-base-infection|감염|zdYDPIqgF-PDiUHt
-base-mark|자국|uDejYm0I_Myxi-1c
+base-infection|감염|LidxZ-fMAO2qfzk8
+base-mark|자국|8vUyLzYIbl_scB9D
 base-lawn|잔디밭|i6MnL3w_x0zT2KfF
 base-democracy|민주주의|R8EoQG-TNvQi2-G2
-base-navy|해군|EF7hdfNMNKXCU-eT
+base-navy|해군|xtPqZLX7mJ0Lc4Dt
 base-robbery|강도 사건|A6FxAUXrns1phiU_
 base-robber|강도|7xhGkAz23n7_whcX
-base-relation|관계|kS9U8SlsHN5N90Yr
+base-relation|관계|R28DfVX_b1NLpRhV
 base-adulthood|성인기|X7IsMcBrwsKYXCCC
 base-ungrateful|감사할 줄 모르는|_Pv6MiqLD7bi02Z0
-base-devote|바치다|HBIN9kW2ilmXHqSJ
+base-devote|바치다|QL8P0iGpa2sE44k4
 base-panel|조작판|RBDN17qZmTCCopHP
-base-visibility|공개 범위|qFqf_uEl1IAbKSfX
+base-visibility|공개 범위|nSkdTyjNd29qzlTV
 base-prompt|지시문|Ctx46TrBcAFNY5vD
 base-protected|보호된|5Y-eUpVo7tneaIFV
-base-bore|지루한 사람|kSBKpxvIGDDqAeg7
+base-bore|지루한 사람|MloOBb0jmOfxTGYp
 base-trainee|연수생|unmZiOU3ECF0iPQX
 base-unreliable|믿을 수 없는|P6fjXSgSvnqQwptg
 base-riverbank|강둑|stUvwGZPLLk-2ZQj

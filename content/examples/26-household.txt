@@ -3,12 +3,12 @@ clap:clapped|Everyone clapped when the show ended.|공연이 끝나자 모두가
 contain:contains|This soup contains milk.|이 수프에는 우유가 들어 있어요.|무엇이 안에 들어 있는지 말할 때 용기나 음식이 주어가 돼요.|contain nuts 견과류가 들어 있다
 hurry|There's no need to hurry.|서두를 필요 없어요.|There's no need to 뒤에 동사원형을 쓰면 그럴 필요가 없다는 뜻이에요.|Take your time. 천천히 하세요.
 cushion:cushions|We put two new cushions on the sofa.|소파에 새 쿠션 두 개를 놓았어요.
-mat|Please wipe your feet on the mat.|매트에 신발 바닥을 닦아 주세요.|문 앞에 두는 발판은 doormat이라고도 해요.
+mat|Stand on the mat.|깔개 위에 서세요.|문 앞에 두는 발판은 doormat이라고도 해요.
 cloth|Wipe the screen with a soft cloth.|부드러운 천으로 화면을 닦아 주세요.|천 한 장은 a cloth, 입는 옷은 clothes라고 해요.
 rag|I used an old shirt as a rag.|낡은 셔츠를 걸레로 썼어요.
 sponge|Do you have a sponge for the dishes?|설거지할 때 쓸 수세미 있어요?
-bucket|He filled the bucket with water.|그는 양동이에 물을 가득 채웠어요.|a bucket of 뒤에 담은 물건을 이어 말해요.|a bucket of ice 얼음 한 통
-ladder|We need a taller ladder to reach the roof.|지붕에 닿으려면 더 높은 사다리가 필요해요.
+bucket|Fill the bucket with water.|양동이에 물을 채우세요.|a bucket of 뒤에 담은 물건을 이어 말해요.|a bucket of ice 얼음 한 통
+ladder|We need a ladder.|우리는 사다리가 필요해요.
 needle|I found a needle in the sewing box.|반짇고리에서 바늘 하나를 찾았어요.|바늘의 실을 꿰는 구멍은 eye라고 해요.|the eye of a needle 바늘귀
 hanger|Can you put this jacket on a hanger?|이 재킷을 옷걸이에 걸어 줄래요?|바닥에 두지 않고 거는 도구를 말해요.|a coat hanger 옷걸이
 doorway|Someone was standing in the doorway.|누군가가 출입구에 서 있었어요.|문을 열고 오갈 수 있는 공간을 가리켜요.
@@ -26,7 +26,7 @@ mailbox|I check the mailbox every morning.|저는 아침마다 우편함을 확�
 parcel|A parcel arrived for you this morning.|오늘 아침에 당신 앞으로 소포가 왔어요.|미국에서는 물건을 포장해 보낸 소포를 package라고도 해요.
 mess|Sorry about the mess in the kitchen.|주방이 어질러져 있어서 미안해요.|어질러진 상태는 a mess로 나타낼 수 있어요.|My room is a mess. 내 방이 엉망이야.
 dishwasher|It's your turn to empty the dishwasher.|네가 식기세척기에서 그릇을 꺼낼 차례야.|그릇을 넣는 동작은 load를 써요.|load the dishwasher 식기세척기에 그릇을 넣다
-toaster|I put two slices of bread in the toaster.|토스터에 식빵 두 장을 넣었어요.
+toaster|The bread is in the toaster.|빵은 토스터 안에 있어요.
 teaspoon|Add a teaspoon of sugar.|설탕을 한 작은술 넣으세요.|조리법에서 teaspoon은 흔히 tsp로 줄여 써요.
 tablespoon:tablespoons|We need two tablespoons of olive oil.|올리브유 두 큰술이 필요해요.|조리법에서 큰술은 보통 tbsp로 줄여 써요.
 vase|The flowers look lovely in that vase.|저 꽃병에 꽃을 꽂으니 정말 예쁘네요.

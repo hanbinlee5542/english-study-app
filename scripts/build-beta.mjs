@@ -6,6 +6,7 @@ import {release as content} from './content-version.mjs'
 import {compile,hash,studyArchive} from './beta-compile.mjs'
 import {checkAssetLimit,initialVersion,stableVersion} from './beta-policy.ts'
 import {voicePacks} from './voice-pack.mjs'
+import {linkPack} from './batch/link-pack.mjs'
 import {carryOver,manifestId,workerReleases} from './beta-previous.ts'
 
 const read=path=>readFileSync(path)
@@ -14,8 +15,9 @@ const git=(...args)=>execFileSync('git',args,{encoding:'utf8',windowsHide:true})
 const preview=process.argv.includes('--rehearse')
 const scope='all'
 const args=process.argv.slice(2)
+const linkAudio=args.includes('--link-audio-cache')
 const valueOf=args.indexOf('--from')+1
-if(args.some((value,n)=>!(valueOf&&n===valueOf)&&!['--all','--rehearse','--from','--hotfix','--replace-trial','--full-audio','--structural'].includes(value))||
+if(args.some((value,n)=>!(valueOf&&n===valueOf)&&!['--all','--rehearse','--from','--hotfix','--replace-trial','--full-audio','--structural','--link-audio-cache'].includes(value))||
    args.length!==new Set(args).size)throw Error('전 등급 정식판 빌드 옵션을 확인해 주세요.')
 const from=process.argv.indexOf('--from')
 const hotfix=process.argv.includes('--hotfix')
@@ -78,6 +80,8 @@ function write(file,value){
  if(file.startsWith(path+'/assets/'))checkAssetLimit(fileCount,Buffer.byteLength(value))
  if(existsSync(file)){
   if(hash(read(file))!==hash(value))throw Error('기존 후보와 다릅니다. '+file)
+ }else if(linkAudio&&file.startsWith(path+'/assets/restricted/')&&file.endsWith('.bin')){
+  linkPack('.local/voice-groups',file,value)
  }else writeFileSync(file,value,{flag:'wx'})
 }
 for(const [file,body] of Object.entries(assets))write(path+'/assets/'+file,body)

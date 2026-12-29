@@ -3,7 +3,8 @@ recipe ingredient:ingredients|This recipe calls for only three ingredients.|이 
 flavor garlic add:adds|Garlic adds flavor to the soup.|마늘을 넣으면 수프에 풍미가 더해져요.
 service|We left a tip for the excellent service.|서비스가 훌륭해서 팁을 남겼어요.
 reservation|I have a reservation for two under Kim.|김 씨 이름으로 두 자리 예약했어요.|여기서 for two는 두 명, under Kim은 김 씨 이름으로 예약했다는 뜻이에요.|make a reservation 예약하다
-napkin tray|I put a napkin on each tray.|쟁반마다 냅킨을 하나씩 놓았어요.
+tray|The cup is on the tray.|컵은 쟁반 위에 있어요.
+napkin|I put a napkin on each tray.|쟁반마다 냅킨을 하나씩 놓았어요.
 straw extra|Could I get an extra straw?|빨대 하나 더 주시겠어요?|여기서 straw는 음료를 마시는 빨대예요. 마른 곡식 줄기인 짚을 뜻하기도 해요.
 pan fry|Fry the potatoes in a large pan.|큰 팬에 기름을 두르고 감자를 익혀 주세요.|pan은 주로 손잡이가 달린 낮은 팬을 가리켜요.
 kettle|Boil some water in the kettle.|주전자에 물을 좀 끓이세요.
@@ -19,14 +20,18 @@ gram:grams flour|We need two hundred grams of flour.|밀가루 200그램이 필�
 pound cherry:cherries|I'd like a pound of cherries.|체리 1파운드 주세요.|미국 가게에서 식품의 무게를 잴 때 자주 쓰는 단위예요.
 ginger|I put fresh ginger in my tea.|차에 신선한 생강을 넣었어요.
 bean:beans|We had rice and black beans for dinner.|저녁으로 밥과 검은콩을 먹었어요.
-pea:peas mix|Mix the peas with the rice.|완두콩을 밥과 섞으세요.
+pea:peas|I like green peas.|나는 초록색 완두콩을 좋아해요.
+mix|Mix the peas with the rice.|완두콩을 밥과 섞으세요.
 cabbage|Cut the cabbage in half.|양배추를 반으로 자르세요.
 lettuce cucumber|My sandwich has lettuce and cucumber in it.|제 샌드위치에는 상추와 오이가 들어 있어요.
 spinach raw|I like raw spinach in salads.|저는 샐러드에 생시금치가 들어간 게 좋아요.
 broccoli|We had chicken with steamed broccoli.|찐 브로콜리를 곁들여 닭고기를 먹었어요.
-pumpkin seed:seeds|Save the seeds from the pumpkin.|호박에서 나온 씨를 따로 두세요.
-chili spicy|One red chili made the soup too spicy.|빨간 고추 하나 때문에 국이 너무 매워졌어요.
-pineapple juicy|This pineapple is sweet and juicy.|이 파인애플은 달고 과즙이 많아요.
+pumpkin|Look at this big pumpkin!|이 큰 호박 좀 봐요!
+seed|I plant a seed.|나는 씨앗 하나를 심어요.
+spicy|This soup is spicy.|이 수프는 매워요.
+chili|One red chili made the soup too spicy.|빨간 고추 하나 때문에 국이 너무 매워졌어요.
+pineapple|This pineapple is sweet.|이 파인애플은 달아요.
+juicy|This pineapple is sweet and juicy.|이 파인애플은 달고 과즙이 많아요.
 plum:plums|The plums are ready to eat.|자두가 먹기 좋게 익었어요.
 berry:berries|We picked wild berries along the trail.|우리는 산길을 따라가며 산딸기 같은 열매를 땄어요.
 nut:nuts almond:almonds|Do you like nuts such as almonds?|아몬드 같은 견과류를 좋아하세요?
@@ -40,10 +45,10 @@ shrimp crab|Would you prefer shrimp or crab?|새우와 게 중에 어떤 게 더
 turkey prepare|We helped prepare the turkey for dinner.|우리는 저녁 식사로 먹을 칠면조를 준비하는 걸 도왔어요.
 sausage:sausages|He cooked three sausages for breakfast.|그는 아침으로 소시지 세 개를 익혔어요.
 bacon|I'd like two strips of bacon.|베이컨 두 줄 주세요.|길고 납작하게 자른 베이컨은 strip으로 세요.
-steak|How would you like your steak cooked?|스테이크를 어떻게 익혀 드릴까요?|굽기 정도를 묻는 질문이에요. medium이나 well done처럼 답할 수 있어요.
+steak|I like steak.|나는 스테이크를 좋아해요.|두툼하게 썰어 구운 고기예요. ea를 cake의 a처럼 읽어요.
 vinegar|We serve the salad with oil and vinegar.|저희는 샐러드에 기름과 식초를 곁들여 내요.
-sauce|Could I have the sauce on the side?|소스를 따로 주시겠어요?|on the side는 소스 등을 음식에 붓지 말고 따로 담아 달라는 뜻이에요.
+sauce|I like this sauce.|나는 이 소스가 좋아요.|음식에 뿌리거나 찍어 먹는 양념이에요.
 spice:spices|I keep my spices next to the stove.|향신료는 가스레인지 옆에 둬요.
-bake|I bake bread every Sunday.|저는 일요일마다 빵을 구워요.|오븐의 열로 빵이나 케이크를 구울 때 써요.
+bake|We bake bread.|우리는 빵을 구워요.|오븐의 열로 빵이나 케이크를 구울 때 써요.
 chew swallow|Chew each bite before you swallow.|한입 먹을 때마다 씹은 다음 삼키세요.
 bitter|The coffee tastes a little bitter.|커피 맛이 조금 써요.|taste 뒤에 형용사를 붙여 어떤 맛이 나는지 말해요.

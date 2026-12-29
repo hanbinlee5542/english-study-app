@@ -19,13 +19,19 @@ shark|The shark swam past the boat.|상어가 배 옆을 헤엄쳐 지나갔어�
 fox wild|I've never seen a wild fox.|야생 여우를 본 적이 없어요.
 deer|Two deer crossed the road.|사슴 두 마리가 길을 건넜어요.|deer는 한 마리든 여러 마리든 모양이 같아요.
 wolf|A gray wolf looked back at us.|회색 늑대가 우리를 돌아봤어요.
-bee butterfly|A bee and a butterfly landed on the same flower.|벌과 나비가 같은 꽃에 내려앉았어요.
-insect ant spider|An ant is an insect, but a spider isn't.|개미는 곤충이지만 거미는 아니에요.
-cloudy windy|It was cloudy and windy at the beach.|해변은 흐리고 바람이 불었어요.
+bee|A bee is on the flower.|꽃 위에 벌이 한 마리 있어요.
+butterfly|A bee and a butterfly landed on the same flower.|벌과 나비가 같은 꽃에 내려앉았어요.
+ant|I see an ant.|개미가 한 마리 보여요.
+spider|I see a spider.|거미가 한 마리 보여요.
+insect|An ant is an insect, but a spider isn't.|개미는 곤충이지만 거미는 아니에요.
+cloudy|It is cloudy today.|오늘은 날이 흐려요.
+windy|It was cloudy and windy at the beach.|해변은 흐리고 바람이 불었어요.
 snowy|I stay indoors on snowy days.|저는 눈이 오는 날에는 실내에 있어요.
 # 가족과 이웃
-king queen|The king and queen sat by the window.|왕과 왕비가 창가에 앉았어요.
-prince princess|The prince and the princess lived in a castle.|왕자와 공주는 성에 살았어요.
+king|The king has a crown.|왕은 왕관이 있어요.
+queen|The king and queen sat by the window.|왕과 왕비가 창가에 앉았어요.
+prince|The prince has a horse.|왕자는 말을 한 마리 키워요.
+princess|The prince and the princess lived in a castle.|왕자와 공주는 성에 살았어요.
 president flag|The president stood next to the flag.|대통령은 국기 옆에 서 있었어요.
 rich poor|The story is about a rich man and a poor man.|부자와 가난한 사람에 관한 이야기예요.
 grandson granddaughter|They have one grandson and one granddaughter.|그들에게는 손자와 손녀가 한 명씩 있어요.

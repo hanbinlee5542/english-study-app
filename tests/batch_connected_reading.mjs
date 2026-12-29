@@ -2,7 +2,7 @@ import test from 'node:test'
 import {mkdirSync,mkdtempSync,writeFileSync,readFileSync,rmSync} from 'node:fs'
 import {combine} from '../scripts/batch/phrases.mjs'
 import assert from 'node:assert/strict'
-import {connectedReading,takes} from '../scripts/connected-reading.mjs'
+import {connectedReading,shortTakes,takes} from '../scripts/connected-reading.mjs'
 import {alternatives,connectedAlternatives,matchedReading,adjust,readingStamp} from '../scripts/clarity.mjs'
 import {focus} from '../scripts/selected-readings.mjs'
 
@@ -50,6 +50,20 @@ test('a join needs one matching phrase in text and speech, plus its own decoder 
  for(const change of [{id:'en:I want today.'},{id:'en:I want to want to.'},{diff:[[],[]]},
    {recipe:'us4:ˈaɪ ˈwɑnt tu ˈliv.'},{recipe:'ipa3:ˈwɑnt tə'},{id:'ko:want to'}])
   assert.deepEqual(connectedAlternatives({...sample,...change}),[])
+})
+test('a short phrase uses the complete K3 take only for the reviewed text and reading',()=>{
+ assert.equal(connectedReading('en:Eat up','us2:ˈit ˈʌp.'),'ipa3-after-us:ˈit ˈʌp')
+ for(const [key,[source,recipe]] of shortTakes){
+  assert.equal(takes.has(key),false)
+  assert.match(recipe,/^ipa3-(?:after-us|phones):.+/)
+  for(const stage of ['us2:','us3:']){
+   assert.equal(connectedReading(key,stage+source),recipe)
+   assert.notEqual(connectedReading(key,stage+source+'!'),recipe)
+   assert.notEqual(connectedReading(key+'?',stage+source),recipe)
+  }
+  assert.equal(connectedReading(key,'us4:'+source),'us4:'+source)
+  assert.equal(connectedReading(key,recipe),recipe)
+ }
 })
 test('a changed word, pronunciation, or renderer never inherits a previous take',()=>{
  for(const [key,[expected,actual]]of takes){

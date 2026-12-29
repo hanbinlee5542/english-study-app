@@ -46,7 +46,7 @@ original|3|쇼핑/일상|형용사|원래의/최초의/본래의|바뀌기 전�
 original|3|취미/학교|형용사|독창적인/참신한|다른 작품과 달리 새로운 아이디어가 돋보일 때|What an original idea for a play!|연극 소재로 정말 참신한 생각이네요!
 original|4|학교/직장|명사|원본/원작|복사본과 대조할 때|Please keep the original and send a copy.|원본은 보관하고 사본을 보내 주세요.
 tag|3|쇼핑|명사|꼬리표/가격표/태그|옷에 금액이 적힌 작은 종이가 달려 있을 때|The price on the tag is different.|가격표에 적힌 금액이 달라요.
-tag|3|일상/직장|명사|이름표/명찰/표찰|행사장에서 사람을 알아보려고 달 때|I forgot to put on my name tag.|깜빡하고 이름표를 안 달았어요.
+tag|3|일상/직장|명사|이름표/명찰/표찰|행사장에서 사람을 알아보려고 달 때|Here is your name tag.|여기 이름표가 있어요.
 tag|4|기술|동사|태그하다/태그를 달다/표시하다|인터넷 사진에 함께 찍은 사람의 계정을 연결할 때|Can you tag me in that picture?|저 사진에 저를 태그해 주실래요?
 chain|3|쇼핑/음식|명사|체인점/체인/연쇄점|같은 상호로 여러 곳에서 영업할 때|This bakery is part of a national chain.|이 빵집은 전국 체인점 중 하나예요.
 chain|3|일상/취미|명사|사슬/쇠사슬/체인|자전거의 페달과 뒷바퀴를 잇는 부품|The chain came off my bike again.|자전거 체인이 또 빠졌어요.

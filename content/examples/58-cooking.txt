@@ -65,11 +65,11 @@ soy|I use soy milk in my coffee.|저는 커피에 두유를 넣어 마셔요.|so
 sesame|Sprinkle sesame seeds on the rice.|밥 위에 참깨를 뿌리세요.|참깨는 sesame seeds, 참기름은 sesame oil이라고 해요.
 powder|Mix the powder with a little water.|가루에 물을 조금 넣어 섞어 주세요.
 raisin|There was one raisin left in the box.|상자에 건포도가 하나 남아 있었어요.
-cocoa|We had hot cocoa after skating.|스케이트를 타고 나서 따뜻한 코코아를 마셨어요.
+cocoa|I like hot cocoa.|나는 따뜻한 코코아를 좋아해요.
 eggplant|We grilled slices of eggplant for lunch.|점심으로 얇게 썬 가지를 구웠어요.|미국 영어에서는 eggplant, 영국 영어에서는 aubergine이 흔해요.
 celery|Chop the celery for the soup.|수프에 넣을 셀러리를 썰어 주세요.
 radish|I added a thin slice of radish to each taco.|타코마다 얇게 썬 무를 한 조각씩 넣었어요.
-lime|Squeeze a little lime juice over the fish.|생선 위에 라임즙을 조금 짜세요.
+lime|This lime is green.|이 라임은 초록색이에요.
 grapefruit|Would you like half a grapefruit?|자몽 반 개 드실래요?
 blackberry|This blackberry is sweeter than it looks.|이 블랙베리는 보기보다 달아요.
 apricot|She spread apricot jam on her toast.|그녀는 토스트에 살구 잼을 발랐어요.
@@ -114,7 +114,7 @@ turnip|Peel the turnip before you cut it up.|순무는 썰기 전에 껍질을 �
 artichoke|We dipped each artichoke leaf in butter.|아티초크 잎을 한 장씩 버터에 찍어 먹었어요.
 quinoa|Can I get quinoa instead of rice in this bowl?|이 덮밥에 밥 대신 퀴노아를 넣어 주실 수 있나요?
 waffle|I put strawberries on my waffle.|와플 위에 딸기를 올렸어요.
-pudding|The kids made chocolate pudding for dessert.|아이들이 후식으로 초콜릿 푸딩을 만들었어요.
+pudding|I like chocolate pudding.|나는 초콜릿 푸딩을 좋아해요.
 barbecue|We're having a barbecue in the backyard on Sunday.|일요일에 뒷마당에서 바비큐 파티를 할 거예요.|음식을 구워 먹는 모임을 가리킬 때 have a barbecue라고 해요.|BBQ 바비큐
 brunch|Are you free for brunch this Sunday?|이번 일요일에 브런치 먹을 시간 있어요?|breakfast와 lunch를 합친 말이에요.
 stew|The beef stew tastes even better the next day.|소고기 스튜는 다음 날 먹으면 더 맛있어요.

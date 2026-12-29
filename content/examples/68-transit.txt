@@ -10,7 +10,7 @@ converter|Do you sell a voltage converter for this charger?|이 충전기에 쓸
 trolley|We put our suitcases on a luggage trolley.|여행 가방을 수하물 카트에 실었어요.
 handrail|She held the handrail on the way down.|그녀는 내려가는 길에 난간을 잡았어요.
 aircraft|Two aircraft are waiting to take off.|항공기 두 대가 이륙을 기다리고 있어요.|한 대도 aircraft, 여러 대도 aircraft예요.
-jet|A small jet flew over the town.|작은 제트기 한 대가 마을 위로 날아갔어요.
+jet|I see a jet.|제트기 한 대가 보여요.
 rebook|Can I rebook my flight for tomorrow?|내일 비행기로 예약을 변경할 수 있을까요?
 duty-free|Where is the duty-free shop?|면세점은 어디에 있나요?
 first-class|Does a first-class ticket include a meal?|일등석 표에 식사도 포함되나요?

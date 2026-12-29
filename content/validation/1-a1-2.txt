@@ -5,14 +5,11 @@ base-usually|보통|0|1ufaef
 base-never|결코 안|0|1673q0b
 base-already|이미|0|5p3o9y
 base-just|단지|0|k32xcy
-base-too|역시|0|e4lt0o
 base-die|죽다|0|zajtzg
 base-explain|설명하다|0|htfuen
 base-fall|떨어지다|0|119nci
 base-hope|희망|0|1ieu4nk
 base-pass|패스하다|0|3p5h3w
-base-pass|건네다|0|1nsvpwi
-base-deep|깊은|0|1xa1bh6
 base-dry|건조한|0|4h01ej
 base-dry|말리다|0|r5zg92
 base-famous|유명한|0|1y2gw97

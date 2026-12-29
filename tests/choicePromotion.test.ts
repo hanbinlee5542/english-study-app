@@ -58,7 +58,7 @@ function history(p:Profile){
 
 it('uses exact cutoffs for populations, per-area evaluations and display',()=>{
  expect(stages.map(r=>[r.units.size,r.required,r.areas[0].minimum])).toEqual([
-  [983,983,295],[1506,1506,452],[2985,2687,896],[2782,2504,835],
+  [915,915,275],[1584,1584,476],[2975,2678,893],[2782,2504,835],
   [1844,1660,554],[1008,908,303],[343,343,103],
  ])
  expect(stages.map(r=>r.priorTotal)).toEqual([264,1079,2571,3001,1844,1008,343])
@@ -158,6 +158,29 @@ it('holds the A2 remainder at acceptance, not at eligibility, with a one-attempt
  expect(status(p).current.seen.size).toBe(covered)
  expect(status(decide(p))).toMatchObject({grade:4})
 },30000)
+
+it('keeps an A2 carry playable once when its precise meaning moves to Pre-A1',()=>{
+ const moved=items[0].find(i=>i.en==='bug'&&i.ko==='벌레')!
+ expect(moved).toBeDefined()
+ const key=unitKey(moved)
+ const p=initialProfile()
+ p.prefs.config.grade=2
+ const anchor=add(p,items[2][0],'choice')
+ p.prefs.decisions=[{level:1,start:2,grade:2,at:++time,anchor:anchor.id,choice:'advance',carry:[key]}]
+ const focus={focus:'carry',grade:2,autoGrade:false} as const
+ const saved=verify(history(p))
+ expect(status(saved)).toMatchObject({grade:3,due:1})
+ expect(recommend(saved,focus).rows.map(row=>unitKey(row.item))).toEqual([key])
+ expect(recommend(saved).rows.filter(row=>unitKey(row.item)===key)).toHaveLength(1)
+ expect(recommend(saved,{...focus,query:'extra'}).rows).toHaveLength(0)
+ saved.meta[moved.id]={...emptyMeta(),...manualChange(undefined,moved,4)}
+ expect(recommend(saved).rows.some(row=>unitKey(row.item)===key)).toBe(false)
+ expect(recommend(saved,focus).rows.map(row=>unitKey(row.item))).toEqual([key])
+ add(saved,moved,'spelling',failure)
+ const result=status(applyPatch(p,changes(p,history(saved))))
+ expect(result).toMatchObject({grade:3,due:0})
+ expect(result.records.map(r=>r.seen.has(key))).toEqual([true,false,false,false,false,false,false])
+})
 
 it('finishes C2 only after discharging the C1 balance, never invents lower demands at a direct start',()=>{
  let p=initialProfile()
@@ -366,7 +389,7 @@ it('reassesses only the assigned member’s legacy word step across sync, backup
   expect(words().current.passedAt).toBeUndefined()
   expect(words().current.seen.size).toBe(old.length+moved.length)
   expect(words().current.priorSeen).toBe(old.length)
-  expect(words().current.areas.map(a=>a.minimum)).toEqual([295,295,295])
+  expect(words().current.areas.map(a=>a.minimum)).toEqual([275,275,275])
   expect(words().current.areas[1].latest.get(unitKey(old[0]))?.result).toBe('wrong')
   expect(promotionFor(bank,progress,1,0,2).grade).toBe(2)
   for(let level=2;level<=8;level++){

@@ -8,6 +8,7 @@ import {readFrameEdits} from './frame-edits.ts'
 import {reviewedEditions} from './review.ts'
 import {release} from './content-version.mjs'
 import {practiceReviews} from './inline-text.ts'
+import {introPairs} from '../src/content/intro.ts'
 
 const lines=async path=>(await readFile(path,'utf8')).split(/\r?\n/).filter(s=>s.trim()&&!s.startsWith('#'))
 const groups=async (name,handle)=>{
@@ -251,6 +252,16 @@ for(const file of (await readdir('content/reviewed')).filter(name=>name.endsWith
 }
 const corrections=JSON.parse(await readFile('content/lesson-edits.json','utf8'))
 const {sources,items:edited,previous:issued}=reviewedEditions(publications,subjects,new Set([...reserve,...alternatives]),key,corrections)
+// Validate additions last. They must not silently replace an issued drill.
+const occupied=new Set([...reserve,...alternatives,...edited.flatMap(i=>[i.en,...i.alt??[]].map(key))])
+for(const item of introPairs(await readFile('content/starter/intro.txt','utf8'))){
+ assert(subjects.includes(item.topic),'Unknown introductory topic '+item.topic)
+ for(const en of [item.en,...item.alt??[]]){
+  assert(!occupied.has(key(en)),'Repeated introductory answer '+en)
+  occupied.add(key(en))
+ }
+ curated.push(item)
+}
 metadata.previousLessons=issued
 metadata.reviews=practiceReviews()
 const overview=[...curated,...edited,...generated]

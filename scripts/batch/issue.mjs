@@ -72,7 +72,8 @@ export function prepare(folder,apply=false){
    continue
   }
   const change=!r.batch||(r.receiptGrade??r.priorGrade??r.grade)!==r.grade
-  const batch=change?'starter-'+r.grade+'-'+(r.batch?'placed':'new'):r.batch
+  const batch=!change?r.batch:r.iid?.startsWith('base-intro-')?'intro-'+r.grade+'-pairs':
+   'starter-'+r.grade+'-'+(r.batch?'placed':'new')
   if(!/^[-a-z0-9]+$/i.test(batch))throw Error('Invalid target')
   work.set(r.id,{r,batch})
   if(change){

@@ -29,7 +29,7 @@ common|That's a common mistake.|그건 흔히 하는 실수예요.
 crowded|The bus gets crowded after school.|학교가 끝나면 버스가 붐벼요.
 excellent|You did an excellent job.|정말 훌륭하게 해냈어요.
 favorite|What's your favorite song?|가장 좋아하는 노래가 뭐예요?
-lucky|We were lucky to get tickets.|우리는 운 좋게 표를 구했어요.
+lucky|You are lucky!|넌 운이 좋구나!
 necessary|Is a passport necessary for this trip?|이번 여행에는 여권이 필요한가요?
 normal|The train is running at its normal speed.|기차가 평소 속도로 달리고 있어요.
 possible|Is it possible to change the date?|날짜를 바꿀 수 있을까요?

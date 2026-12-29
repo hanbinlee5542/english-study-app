@@ -1,7 +1,7 @@
 base-ubiquitous|어디에나 있는|PFdzQFICgf_S-XVy
-base-conjecture|추측|eThtmw0v-lEQ9WRC
-base-nuance|미묘한 차이|keBW8ZNtdmn1bROu
-base-analogy|유추|yHMBdUSHvwbjrl4P
+base-conjecture|추측|svbnYIggr_hQia7X
+base-nuance|미묘한 차이|yyweyh4JZJR1wNGz
+base-analogy|유추|ZesnyV_XEbT1n4ZX
 base-axiom|공리|URzsRM0DGPLIegNN
 base-salient|두드러진|_BjMetulM0DiuD1w
 base-arbitration|중재|gfpgqbgxam_mo-K6
@@ -14,27 +14,27 @@ base-impasse|교착 상태|Y7mtzM9ANlFBM6oO
 base-relinquish|포기하다|oM2MLmT891Q7RKS8
 base-renegotiate|재협상하다|xMLDHWUsVMevIVYq
 base-subsidize|보조금을 주다|VCc1zY92VvLEWHz5
-base-iteration|반복|7gqgpXVR1Xp3uzgE
+base-iteration|반복|ZpSLiInxN5n3wI-C
 base-incremental|점진적인|9oZFrMWBJ637Nr12
 base-scalable|확장 가능한|Gc4HSjd2mwimsNjP
 base-pallor|창백함|8KY1tVqRT5-c_4A6
 base-placebo|위약|XXL65SGt8AX7snOB
 base-resuscitation|소생술|6JgtJvhpuk50Gcy5
-base-aggravate|악화시키다|d25Xou8MKXTEjzj_
+base-aggravate|악화시키다|H8BZNn2lazmuAYaU
 base-debilitate|쇠약하게 만들다|wGNXgd66cGxd4a3V
-base-recuperate|회복하다|O0DW3_q0hineHNqT
+base-recuperate|회복하다|jpj54oceq9NbdgqH
 base-malignant|악성의|AT_9iv3RHF4OuHAT
 base-sedentary|주로 앉아서 지내는|SV-XJAaHPgOeLhIe
 base-lethargic|무기력한|iBpgjzi-ld8t5uyV
 base-debilitating|심신을 쇠약하게 하는|8rSKIKR5m2sTUkTR
-base-recurrent|재발하는|TwqtPQ6fFY9g_LUq
+base-recurrent|재발하는|63FxYuGneLIpn3LA
 base-artifact|인위적 오류|n0LjPxE6fD7slRtc
 base-incredulous|믿지 못하는|QYMzgJ1Rghd5jgh_
 base-disconcerting|당황스럽게 하는|4_YB_jZzV-6spGPx
 base-awestruck|경외감에 사로잡힌|AieuEo6MuFLn9U8m
-base-tenuous|미약한|48n-FKhFk1sBFDxA
+base-tenuous|미약한|HHSFilmQbKODvPUH
 base-palpable|뚜렷이 느껴지는|mUTRVIJLV2w0bYgu
-base-reticent|속내를 잘 드러내지 않는|RvtIBnVazEqCHMGa
+base-reticent|속내를 잘 드러내지 않는|MGvOWkOL1puZr_50
 base-unassuming|겸손한|4nF0JzG3S4o710wA
 base-unflappable|좀처럼 동요하지 않는|1LXm6IQko4mpWSFb
 base-subpoena|소환장|_UI4KV0kgxMuRdnO
@@ -43,23 +43,23 @@ base-incarceration|투옥|sFEgf0MmBj7H3Gvw
 base-impunity|처벌을 면함|vCcOIFGneP5jd3If
 base-exoneration|무죄 입증|1MI7-sJwo9p1yoJY
 base-extradition|범죄인 인도|ceTRGCKRgv9mJhJ0
-base-adjudicate|판결하다|oWftV3-bv9nQXT_K
+base-adjudicate|판결하다|7SUqWr1wsqJsoUdJ
 base-incriminate|범죄에 연루시키다|5GU4U4S6OTyJZOJi
-base-rescind|철회하다|-Gv7SPPqu4rlXkpa
-base-abrogate|폐지하다|xkwDg_XKiQ9z1IhL
+base-rescind|철회하다|7UH12UxcswEaROIx
+base-abrogate|폐지하다|8j5vgLa5pGThbO34
 base-prosecutorial|검찰의|xsQZ98LSeYuvhZgP
 base-discretionary|재량에 맡긴|96wOcedhIpvEYSoz
 base-extrajudicial|재판을 거치지 않은|8_kCaqhCoQ7SrPaw
 base-incontrovertible|논박할 여지가 없는|PTXGHFTcmixewJGY
 base-deterrence|억지력|Zh0q9G38UPVGx8ci
 base-pluralism|다원주의|mjmwCtiz9zfD7MtC
-base-coercion|강압|hEHaGUrfym1A-_xQ
+base-coercion|강압|Gu4bWGFdpC_9fuCu
 base-divestment|투자 철회|cENmfN3_A4HogBaF
 base-decentralization|분권화|Nylts0LjpBYFpMQM
 base-centralization|중앙 집권화|2NtrJBZ-EVMSn9o4
-base-patronage|후원|heunyCCowa_cj5e9
+base-patronage|후원|rjwZkIJP-1B_AC1m
 base-dissident|반체제 인사|lYnvPVDiw2jH-x7_
-base-assimilation|동화|V9TT0jrMxgVNMqg4
+base-assimilation|동화|87J2m4zdoKYsse3e
 base-disparagement|비하|9UdNaQ05JRwTC-8S
 base-incumbency|현직 재임|Wgbc4eQ0sBIn0Tdv
 base-disenfranchise|선거권을 박탈하다|CGOYWKExXvjFGSgs
@@ -67,13 +67,13 @@ base-polarize|양극화하다|FHVJuO98Lfb3TNo0
 base-alienate|소외시키다|qTWszlKv39DvW22R
 base-instigate|선동하다|7tHuQEf1wuoVO-qG
 base-repudiate|거부하다|633Qqm-gs6FgmykO
-base-redress|바로잡다|Hxuk30AlPkZnDtba
+base-redress|바로잡다|cZaex8SHYopDWWRl
 base-decriminalize|비범죄화하다|BHM_6Ty9jHrmsk46
 base-bicameral|양원제의|B5biM7LxfbmLaklr
 base-pluralistic|다원적인|Hme3gaGMaK7VEzHY
 base-regressive|역진적인|LSpv1w53daJMxIqv
 base-coercive|강압적인|HMOhdEgsYwjgNiWl
-base-entrenched|뿌리 깊은|B9BVo4Lal4fwL8mO
+base-entrenched|뿌리 깊은|Fmm212R4H5yN8-f8
 base-politicized|정치화된|2qdqR-oFKl8_p6P_
 base-unwarranted|정당한 이유가 없는|7ukBLuCriB4VQM0w
 base-detrimental|해로운|NEdOVXH3qN_XPmUh
@@ -85,13 +85,13 @@ base-expropriation|토지 수용|9FNoiEReKG3bL4ol
 base-deference|존중|8Uj4aHOa5TLBclwQ
 base-contention|주장|Y5mfNALjpjhR0v28
 base-moratorium|일시 중단|Z8L8TGUiI2zKRx_x
-base-supersede|대체하다|vBvHFK6ZBT7FQhQh
-base-erode|침식하다|mCkoxb1HvU1ghhrV
-base-escalate|확대되다|7EO4ICS0ORNH1SHr
+base-supersede|대체하다|ojUv8XHAojqJgIoM
+base-erode|침식하다|xeYjuBznC5uvJ-7L
+base-escalate|확대되다|CLE9N1Y9XOX-TMBl
 base-adjourn|휴회하다|K2AGOOWbhM04Zrli
 base-denunciation|공개적인 비난|WKsW3RVQYbmqx5Iy
 base-compulsion|강제|yoERrtGiyOuzhQWW
-base-contradiction|모순|eFadm1KyhhOPSM9Y
+base-contradiction|모순|GGV9HpyC2L8YW5Qn
 base-complicit|공모한|qi_D1YOHIftiqp2n
 base-acumen|통찰력|9bCoDVJ1-INJf7B8
 base-turnaround|실적 회복|iUGdHRW_SJ5IyHr4
@@ -99,15 +99,15 @@ base-repercussion|여파|odY4zY0PodPVZmIh
 base-crunch|위기|wGT5HMqDeRU6kaLN
 base-divestiture|자산 처분|MguwWd4HpHG0HvTf
 base-divest|처분하다|G5ceXqC987NR3A4Z
-base-disburse|지출하다|8M-RjyDscddSmdzg
+base-disburse|지출하다|jj-ORd33XV42rVjD
 base-foreclose|담보권을 행사하다|C9LFB5M8E5aAjS3o
 base-downsize|규모를 줄이다|htqTk5j-wXrDTgcN
 base-negligible|무시할 만한|jyomUhzERyBEpoBv
 base-precarious|불안정한|Le-rC-BLhYATQgKN
 base-fledgling|신생의|WglYd8FtUJQUK70N
-base-protracted|장기화된|nNbHLNwfd38BjTLe
-base-sporadic|산발적인|0OYsXac5C2IROx6W
+base-protracted|장기화된|A7xyp0J_ff5L_158
+base-sporadic|산발적인|4C4-BObRupMikd31
 base-opacity|불투명성|69pe0clbc6PD1rHT
-base-provenance|출처|fvXRTHKuxZ4a-W0I
+base-provenance|출처|0gY-ezql0KUd8yDX
 base-irrecoverable|복구할 수 없는|aTc0AyTLaqCOPbsu
-base-latent|잠재된|XpWtBsMtJVHT39hT
+base-latent|잠재된|R-Xoh6kM8TV746kB

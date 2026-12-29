@@ -1,13 +1,14 @@
 talent|She showed musical talent at an early age.|그녀는 어린 나이에 음악적 재능을 보였어요.
 musician:musicians perform|Local musicians perform here every Friday.|지역 음악가들이 금요일마다 이곳에서 공연해요.
 jazz|I listen to pop in the morning and jazz at night.|아침에는 팝을 듣고 밤에는 재즈를 들어요.
-album fantastic|Their new album sounds fantastic.|그들의 새 앨범은 정말 듣기 좋아요.
+album|I love this album.|이 앨범이 정말 좋아요.
+fantastic|Their new album sounds fantastic.|그들의 새 앨범은 정말 듣기 좋아요.
 photographer creative|The photographer found a creative way to use the light.|사진가는 빛을 창의적으로 활용할 방법을 찾아냈어요.
 poster print|Let's print a poster for the concert.|공연 포스터를 인쇄하자.
 painter|My favorite painter often paints city streets.|제가 가장 좋아하는 화가는 도시의 거리를 자주 그려요.
 craft|We learned the traditional craft of basket making.|우리는 전통 공예인 바구니 짜기를 배웠어요.
 compete|Eight teams will compete for the prize.|여덟 팀이 상을 놓고 겨룰 거예요.|상대 앞에는 against, 얻으려는 것 앞에는 for를 써요.
-skate|Can you teach me how to skate?|스케이트 타는 법을 가르쳐 줄래요?
+skate|I can skate on ice.|나는 얼음 위에서 스케이트를 탈 수 있어요.
 cycle|I cycle to work twice a week.|저는 일주일에 두 번 자전거로 출근해요.
 hike:hiked|We hiked through the forest to a lake.|우리는 숲을 가로질러 호수까지 걸어갔어요.
 imagine|Can you imagine living on the moon?|달에서 사는 모습을 상상할 수 있나요?|어떤 행동을 상상한다고 할 때 imagine 뒤에 동명사를 써요.
@@ -42,7 +43,8 @@ hallway locker|My locker is at the end of the hallway.|제 사물함은 복도 �
 campus|Do you live on campus?|학교 안에서 살고 있나요?|대학 안에서 지내거나 활동하는 경우 on campus라고 해요.|off campus 학교 밖에서
 beginner:beginners|This class is for beginners.|이 수업은 초보자를 위한 거예요.
 scissors|These scissors are sharp.|이 가위는 날이 잘 들어요.|가위 한 자루를 말할 때도 scissors는 복수로 써요.|a pair of scissors 가위 한 자루
-glue tape|You can use tape instead of glue.|풀 대신 테이프를 써도 돼요.
+glue|I need glue.|나는 풀이 필요해요.
+tape|I need some tape.|테이프가 좀 필요해요.
 folder|Keep your drawings in this folder.|그림은 이 파일철에 보관하세요.
 solve|We worked together to solve the puzzle.|우리는 힘을 합쳐 퍼즐을 풀었어요.
 divide|Divide the class into three groups.|반 학생들을 세 모둠으로 나누세요.|하나를 여러 부분으로 나눌 때 divide 다음에 대상을 쓰고 into로 결과를 연결해요.

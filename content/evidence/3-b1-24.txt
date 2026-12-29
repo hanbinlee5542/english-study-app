@@ -1,13 +1,13 @@
 base-rod|막대|BaOMQJWSnrvx5N98
 base-fixture|고정 설비|Kh_2KL94_0n8lEeB
-base-disposal|처리|kd4oAb8Xd58DDCTz
+base-disposal|처리|BXgMB0Bh5UCTtiNF
 base-clog|막히다|CvLZ4joasejVHTPD
 base-unclog|막힌 것을 뚫다|LRR62YmDdT9hrq3k
-base-rusty|녹슨|D4fp6xWUfN3r0tJ8
-base-pliers|펜치|r9cP1L_kAFIqri6b
+base-rusty|녹슨|fqbju4TTRoyzueBo
+base-pliers|펜치|Y0FCrGPNZsNj6Lo1
 base-fuse|퓨즈|P5oro8ZSeGVwtZQu
 base-tile|타일|fdXSlswJbwAlCwzY
-base-cement|시멘트|XwaMO35JRUXgZtHz
+base-cement|시멘트|SRYRLMfXy1jSBLrl
 base-horizontal|수평의|c5S9skKtwNKa3Oi6
 base-diagonal|대각선의|EWHB-DlRvQOt7bjY
 base-cubic|세제곱의|8NiibDEK4hFvv6DW
@@ -17,14 +17,14 @@ base-thickness|두께|Vw9TBcQCojewM25l
 base-cylinder|원기둥|8UC3WcF55B2nGTax
 base-spiral|나선|jWw4T1lPAXik4yRN
 base-slant|기울기|DLuR-e4VPnLUzJuQ
-base-lightweight|가벼운|c4eTr1sZp2V4bjhQ
+base-lightweight|가벼운|CRaVK21qrSnymmIv
 base-rigid|단단한|SEULPzDHnXQxf19s
 base-coarse|거친|X20sm09I7iIYfTl-
-base-titanium|티타늄|0Ov5CghNhSoXQ5X8
+base-titanium|티타늄|66Vm8zhBrlgiAIWk
 base-mesh|망|WoHokU64zLXKljAr
 base-forties|40년대|sxuD49X7MUHGCH95
-base-fifties|50도대|qDydKsZ5kxOlCgXv
-base-seventies|70년대|zqkZRdraKTj6pT0L
+base-fifties|50도대|mZynT-6Z9qJ8-Szc
+base-seventies|70년대|lEhAp5c-noOTUgkr
 base-gear|장비|mcolD1xOkxHuny1H
 base-despite|~에도 불구하고|l-CUgoMU4l66wyyh
 base-fairly|공정하게|dSN9YL5W_Vs1tEZ3
@@ -45,18 +45,18 @@ base-tambourine|탬버린|Cb7IKZyWZqHpC3fL
 base-clarinet|클라리넷|QUMS0P86i4lKMb1p
 base-rhythmic|리듬감 있는|1MQUA-eO5YVTVHUg
 base-booth|칸막이 좌석|YfZ1ah-HpKhosjgZ
-base-encore|앙코르|DLDkBVskCOSqlghq
+base-encore|앙코르|BoFAz2UC_GbbB3Z7
 base-acrobat|곡예사|sdueJML8FA5SK6XL
-base-premiere|초연|HxNrdS331uqOjTVH
-base-animated|활기찬|hMzSHsqPYrCtO-hF
+base-premiere|초연|ecWx-WrEPGZR-Zhq
+base-animated|활기찬|mjeEDVHwpAB7vkId
 base-suspense|긴장감|M0bBZprq8G6J5VpF
 base-literary|문학의|qL6Sjx9oAYdqljar
 base-skydiving|스카이다이빙|X7BgVdmi6MhgW62E
 base-triathlon|철인 3종 경기|G2NEv7-S5LuV1da9
 base-curling|컬링|EOMthK16DgUeYuXb
 base-athletics|운동 경기|Y30Ek8il4dDlQFP3
-base-bowler|볼링 선수|qsm7UpKImI6QQnj9
-base-hitter|타자|b1szAKxJvCCtar6C
+base-bowler|볼링 선수|CsbzmcFeGdDKhnQj
+base-hitter|타자|fhipHyspS6mw6X1Z
 base-hurdle|장애물|wyMnhfRPo89a2oEJ
 base-contestant|참가자|Z_c7Hnk-ZrlVdzbi
 base-qualifier|예선전|xX1Im91_fjZFpqc-
@@ -64,35 +64,35 @@ base-bleachers|야외 관람석|CGNv-MRx2ajYFgL2
 base-barbell|역기|fl36JEVQJ5I8M7W_
 base-lunge|런지|k_HI5YXsIjCNhSe0
 base-agility|민첩성|OPrZ2GxBdUk4yMaO
-base-concussion|뇌진탕|fnfQj8KORaB2lTFX
+base-concussion|뇌진탕|OJBXEfxtXaxuojLb
 base-shuffle|발을 끌며 걷다|-jxZbrn23i8xNh8j
 base-freshman|신입생|Q-IlHjvk1uallDf_
-base-preschooler|미취학 아동|akmyT0sb4FqU4cM1
-base-staple|스테이플러 심|s0aYnabtmP3agUao
+base-preschooler|미취학 아동|Qmq12gZxwY7fCnPl
+base-staple|스테이플러 심|IWPRRDV17dS8B9SO
 base-tutorial|단계별 설명|aPI0-ZveEP5tgoqk
-base-placement|배정|NquY3CqBSV9vNyzg
+base-placement|배정|cAfLLFoyVA-2CBmY
 base-remainder|나머지|9ZGBORe1obg5Lrlg
 base-arithmetic|산수|FHXHM52JLeXX6uCZ
-base-pentagon|오각형|6x_vfpa0AWBVjS45
+base-pentagon|오각형|Fbb2khzk1aSjgNm4
 base-clockwise|시계 방향으로|bEuhK0XE5lU3fBgT
-base-semicolon|세미콜론|Qpoe3wQKfwmGHziv
+base-semicolon|세미콜론|Fg0ZuLZG3bjPawPe
 base-hyphen|하이픈|7L9HWkPtYYjEzoxF
-base-comparative|비교급|eN_Cryjmg3Cj8BDp
+base-comparative|비교급|8LtkbkRQsehd5mJx
 base-infinitive|부정사|vLMbTLTqU6e2YcC1
-base-nonfiction|논픽션|P-uwu-bOpHC-aPxx
+base-nonfiction|논픽션|fb8mb7uSILF08fIa
 base-exclamation|감탄|PtcNlTFtvOT-vSEs
-base-possessive|소유를 나타내는|aF3sl2YJxU5rQofp
+base-possessive|소유를 나타내는|RzarnBxdxckQDARI
 base-fortieth|마흔 번째|u4Qk2hMtZT4FIOp8
 base-sixtieth|예순 번째|EJPiIZ_ezuVQuWnC
 base-nonalcoholic|무알코올의|58RB7otryXWxVrWz
 base-nectarine|천도복숭아|uyUmLB_JKKI4Ybbk
-base-cantaloupe|캔털루프 멜론|N-IX91zpgKvuO19l
+base-cantaloupe|캔털루프 멜론|Blr9ruZDIDiOIxpd
 base-pulp|과육|x3rNe1PJbEyFpOoy
 base-catfish|메기|UX3yLHNvuwZx5dh_
 base-flounder|가자미|ZcrUSDPUm6hLiEBl
-base-soggy|눅눅한|Mo2ssz-O3s3GJgut
+base-soggy|눅눅한|slGFL3aO1WWXVO48
 base-buttery|버터 맛이 나는|dX2xnpd2hhhWr8H2
-base-flatbread|납작한 빵|VynrrjmQzcQOtvtl
+base-flatbread|납작한 빵|Ol8KDH9nNrjUDzxm
 base-cornbread|옥수수빵|eNI3Ui7PYWa4EJn6
 base-carve|고기를 썰다|nKM2vQcwJ8p_G0Y7
 base-calcium|칼슘|IP_dhxXUWhtC4brk
@@ -100,14 +100,14 @@ base-cholesterol|콜레스테롤|R0rKSEZUHN_2iqA1
 base-cockpit|조종석|_BtSdyrmu5WZnCqs
 base-copilot|부조종사|u53VHPCWYj2mcClm
 base-jetliner|제트 여객기|78_CwoFWX79gIhfF
-base-prohibited|금지된|DD_1viQJUd5kLu94
+base-prohibited|금지된|dycqjsjeAVorbpD6
 base-beachfront|해변 바로 앞의|ZrdxBHUXL7hxQfS4
-base-southbound|남쪽으로 가는|FhoW7nKux762CYOR
+base-southbound|남쪽으로 가는|D7LnuZ7hKY17oib8
 base-bypass|우회 도로|VzLByaYmKJjg-SLK
-base-travelogue|여행기|07-OKwqLB9_Oo77t
+base-travelogue|여행기|fes6zoxO6PrIUdIA
 base-accelerator|가속 페달|UsabLTfm7RiQgxll
 base-wiper|와이퍼|2BXwjaXp8vyUi6Wd
-base-hitchhike|히치하이크하다|iZZwX8kECcO6E_vH
-base-vessel|선박|1T_1EmVgUrF2nMcM
-base-lag|지연|M46gZKzTsPz1b9dD
+base-hitchhike|히치하이크하다|jcWvTg6jnnn9Nk1N
+base-vessel|선박|eu6mh9lMC3p4bv3t
+base-lag|지연|7MXynqBey-DtbW_g
 base-reenter|다시 들어가다|5RZ-YZ-4vAngpEp7

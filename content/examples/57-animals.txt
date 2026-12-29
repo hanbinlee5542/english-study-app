@@ -1,4 +1,4 @@
-vet|I'm taking my cat to the vet this afternoon.|오늘 오후에 고양이를 데리고 동물 병원에 가요.|일상 대화에서는 veterinarian을 줄여 vet이라고 해요.|take a pet to the vet 반려동물을 동물 병원에 데려가다
+vet|My mom is a vet.|우리 엄마는 수의사예요.|일상 대화에서는 veterinarian을 줄여 vet이라고 해요.|take a pet to the vet 반려동물을 동물 병원에 데려가다
 leash|Please keep your dog on a leash in the park.|공원에서는 반려견에게 계속 목줄을 채워 두세요.|목줄을 채운 상태는 on a leash, 풀어 놓은 상태는 off the leash라고 해요.
 companion|My dog has been my walking companion for years.|우리 개는 몇 년째 저와 함께 산책하는 친구예요.|여행이나 산책을 함께하는 사람이나 동물에게 쓸 수 있어요.
 doghouse|Dad built a doghouse in the yard.|아빠가 마당에 개집을 지으셨어요.

@@ -1,4 +1,4 @@
-dancer:dancers|The dancers bow to the audience.|무용수들이 관객에게 허리를 숙여 인사해요.|무대에서 춤을 추는 사람을 말해요.|a ballet dancer · 발레 무용수
+dancer|My sister is a dancer.|내 언니는 무용수예요.|무대에서 춤을 추는 사람을 말해요.|a ballet dancer · 발레 무용수
 ballerina|The ballerina stood on one foot.|발레리나가 한 발로 섰어요.|발레를 전문적으로 추는 여성 무용수를 가리켜요.
 blues|My uncle plays the blues on his guitar.|삼촌은 기타로 블루스를 연주하세요.|음악 장르를 말할 때 the blues라고 해요.
 reggae|We heard a reggae band at the festival.|축제에서 레게 밴드의 연주를 들었어요.|앞 음절에 강세를 두고 끝은 /ɡeɪ/로 읽어요.
@@ -53,9 +53,9 @@ talented|She is a talented young artist.|그녀는 재능 있는 젊은 예술�
 comedian|The comedian told a funny story about his family.|그 코미디언은 가족에 관한 재미있는 이야기를 했어요.|사람들을 웃기는 것을 직업으로 하는 사람이에요.
 magic|Can you show us a magic trick?|우리에게 마술 하나 보여 줄래요?|마술 하나를 셀 때는 a magic trick이라고 해요.
 magician|The magician made a coin disappear.|마술사가 동전 하나를 사라지게 했어요.|가운데 음절에 강세를 두고 끝을 /ʃən/으로 읽어요.
-puppet|She made a puppet from an old sock.|그녀는 낡은 양말로 인형극에 쓸 인형을 만들었어요.|손이나 줄로 움직이는 인형을 말해요.|a puppet show · 인형극
+puppet|This puppet can talk.|이 인형극 인형은 말을 할 수 있어요.|손이나 줄로 움직이는 인형을 말해요.|a puppet show · 인형극
 circus|We saw a clown at the circus.|우리는 서커스에서 광대를 봤어요.|곡예와 여러 묘기를 보여 주는 공연을 가리켜요.
-clown|The clown carried three red balloons.|광대가 빨간 풍선 세 개를 들고 갔어요.|사람들을 웃기려고 익살스럽게 분장한 연기자예요.
+clown|The clown has a red nose.|광대는 코가 빨개요.|사람들을 웃기려고 익살스럽게 분장한 연기자예요.
 acrobat|The acrobat stood on one hand.|곡예사가 한 손으로 물구나무를 섰어요.|몸을 움직여 어려운 동작을 보여 주는 사람이에요.
 spectacle|The fireworks were quite a spectacle.|불꽃놀이는 정말 장관이었어요.|크고 인상적인 볼거리를 가리킬 때 써요.
 showtime|We arrived ten minutes before showtime.|우리는 공연 시작 10분 전에 도착했어요.|영화가 시작되는 시각에도 써요.

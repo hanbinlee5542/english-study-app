@@ -25,7 +25,6 @@ base-chili|고추|0|ay9ral
 base-olive|올리브|0|s1nji
 base-grain|곡물|0|1vy7cw
 base-lamb|양고기|0|12m1xfu
-base-lamb|새끼 양|0|19jsf86
 base-vinegar|식초|0|1ghxpfe
 base-mustard|겨자|0|1mfuzbn
 base-mayonnaise|마요네즈|0|15nzz7d

@@ -1,50 +1,50 @@
-base-negotiate|협상하다|XvlOeNuKkgJScnel
+base-negotiate|협상하다|1sydSGHHnN7jqx1w
 base-key|조|V3OqEBTvXcgonY08
 base-place|부과하다|nEgfooDG9uqUX3wj
 base-meet|충족하다|UGZXySQkaiw3f0Vg
 base-very|바로 그|QGYhhdLx5EVBR2ez
-base-break|부서지다|1Nac371fKifIl_EA
+base-break|부서지다|6XJtyc_TemV01htD
 base-share|주식|rTuxG_1Yz-dsLfcE
-base-cuisine|요리 방식|KHOL7KELYAVjDxSm
-base-nutrient|영양소|SxBOIqErZ9Dr-wDg
+base-cuisine|요리 방식|CU0yML32f0tGL7w8
+base-nutrient|영양소|NReliRxyrPdjgI6g
 base-allergen|알레르기 유발 물질|O1uPp-_4_yNitKRB
 base-flavoring|향료|ZzmKQkdi4Vu1XltF
 base-garnish|고명|ksp5_AYaM063q24W
-base-condiment|양념|3Hz61Ubn2a0TrcaN
+base-condiment|양념|hsgeCvqK9hO5IEQz
 base-syrup|시럽|VpJouqaBGoH2HFy1
 base-shellfish|조개류|-KqcnuFGhveHHm9a
 base-simmer|약한 불로 끓이다|Szu5Y0Wqw-TtfuV4
-base-marinate|양념에 재우다|jKbb6qIwGg0GPabA
+base-marinate|양념에 재우다|quRAoAJRfEEs5TTj
 base-sprinkle|뿌리다|295qx77M1TAgZ9zp
-base-whisk|거품기로 젓다|Y-tqs-eMxxbO6W8f
-base-consume|섭취하다|JLipDJbvUshAx8OG
+base-whisk|거품기로 젓다|TAEfOyKgjQmbj2_t
+base-consume|섭취하다|EPfVt_nVoqMT1MAo
 base-savory|감칠맛이 나는|WwpNpkgk17ATOt0R
 base-tender|부드러운|0ggOrgfp_0sfZ378
 base-greasy|기름진|EEoEIcMXhi2EyE_F
-base-edible|먹을 수 있는|wWAbxfXLnwn0S_K4
-base-nutritious|영양가 있는|Cq8mJHM4F1kG5TcX
-base-stale|신선하지 않은|nAbcMNHU5n5NCiLz
+base-edible|먹을 수 있는|Mt8COakVB7wE-1ME
+base-nutritious|영양가 있는|qwLgOL3Rpuy4j5ox
+base-stale|신선하지 않은|RWPnGe6sG0KpL3Oa
 base-purchase|구매하다|Sdg-xapsVDSreMpc
 base-option|선택 항목|YeTyvo1zsQqYgxdh
 base-warranty|보증|BxJ0uHSZgfRMawU_
-base-retailer|소매업자|aBJYAPqLc5jAiwN8
-base-inventory|재고 목록|J_QPRavs6mnHMBjO
+base-retailer|소매업자|ZzzIDWQByJQBSuVN
+base-inventory|재고 목록|joX1W8H-BjByj4ou
 base-promotion|판촉|7ukkD74u7XP57Kf9
 base-subscription|구독|x9fpHEmuE62L2vBV
 base-packaging|포장재|pC_MIEBxQz2hGAko
 base-logo|로고|nWU_UX8HwRfIXK1W
 base-supply|공급|tb3C7mTmDqqpf4YL
 base-defect|결함|VzuFIUhKMwSgQmLP
-base-bargain|싸게 산 물건|TndDqCMk5aKyzuH3
-base-vendor|판매자|t5Ba5F8hpQM0PXxw
-base-browse|둘러보다|x9FG4CUvm5mBmZDx
+base-bargain|싸게 산 물건|-oPQHFvUKPhjczGe
+base-vendor|판매자|5jyUzKdyLDWqzU5H
+base-browse|둘러보다|4eOyQjRaMOC7uPge
 base-redeem|교환하다|uZkgyQ5rBI268fw-
 base-distribute|배포하다|c1eCC9T-Z90VB5_1
 base-withdraw|빼내다|GzRTYWbQt-xRUgNE
 base-withdraw|철회하다|kEw_tKOYWLvU5WVf
 base-cancel|취소하다|2eyoiT6UNyG_YtrQ
 base-board|이사회|krnd3tx9cqyUscEx
-base-domestic|가정의|XXMx-Jint3EDAuAH
+base-domestic|가정의|CgzXhQFQNVF8IsdH
 base-itinerary|여행 일정|SKScVzLohcwQJYep
 base-layover|경유 대기 시간|jiJ-uOnwNdPaXc8Z
 base-immigration|출입국 심사|KxpU2FKBZK-HHl15
@@ -56,19 +56,19 @@ base-pedestrian|보행자|sq8q2S3CUagtW5mK
 base-detour|우회로|zh5c9293GbXDj8aB
 base-shortcut|지름길|-sP2_7Ha3kX3-q_7
 base-curb|연석|W18RLq4cwV_Ix58V
-base-checkpoint|검문소|ODe4OcF7QjuBIm-T
+base-checkpoint|검문소|dD2uHt_wT7Ra9bYJ
 base-compartment|칸|Ayzykf2t080EY2as
 base-upgrade|등급 향상|QOBDtr-P_i-DYvyn
-base-hospitality|환대|-KISmBs5N5Wl3V0r
-base-accompany|동행하다|nd-cN_ugdgqchvZR
+base-hospitality|환대|Wwk1ZYy4CyB5zDjJ
+base-accompany|동행하다|TDzcbFkcT7HJZ8de
 base-proceed|계속 나아가다|dJY-2-rGUQKb1c7U
 base-overlook|간과하다|7G7ATRxlgb9_dGLz
-base-postpone|미루다|T8VOup8ZHq2chHRn
+base-postpone|미루다|X73wAmeTEwrRcl8P
 base-declare|신고하다|vfx_bPCJ3lyur0rF
-base-draw|도출하다|Bpzn02CPi_jU_eiS
+base-draw|도출하다|ukW_Am0KEW6L5OtI
 base-act|법률|NjMJp9HzYH9pCZQq
-base-voice|태|c33mryn8HEjOfhb6
-base-publish|발표하다|rBYpTptdqryuuNaZ
+base-voice|태|oFCADx20zoFBSQxz
+base-publish|발표하다|0ESn0pPqF3eXm6gV
 base-illustrate|예를 들어 설명하다|y1R_xMfxDyIGenU7
 base-professional|전문가|gMsqqdjjewoyeA3L
 base-rehearsal|리허설|0wNwoZhU92TYXY4z
@@ -76,35 +76,35 @@ base-composer|작곡가|kpXOcNbCcbF4kyyg
 base-conductor|지휘자|cxA7qvID6oPxRR1-
 base-chorus|합창|F0-QrJwXUr4dax2R
 base-harmony|조화|VDYw6TcMIHzLJDK4
-base-genre|장르|FupUZGHGGoyDENAF
-base-critic|평론가|HyDPf1XmCFpZWGeZ
+base-genre|장르|ylOBF8f8F04U-jWZ
+base-critic|평론가|v46vg8u_5ERtYNBq
 base-autobiography|자서전|tsXQ2KG5hdzzl2Nm
 base-narrator|서술자|JpsvEfkTDXi7CXpj
 base-cast|출연진|4mhoHOQhIbmh93m0
 base-cast|배역을 맡기다|UpEIo2N34SIr1cDs
 base-cast|던지다|FVtop4ByhhrG35mC
-base-inspire|영감을 주다|oePTBQSDay1OLGVs
-base-portray|묘사하다|HnqWDKwjvN98pcyD
-base-depict|그리다|mQEQO7jjFkCjtT3i
+base-inspire|영감을 주다|yI5WST6AoXN8r5NB
+base-portray|묘사하다|sxXwa5drXkimbB5Y
+base-depict|그리다|ZytbbBgbOonBo34o
 base-imitate|모방하다|fV4eOB2sOpfycFX1
-base-dramatic|극적인|oLvX3HUc2CIN2ZQe
+base-dramatic|극적인|tRNJbLTaajYdSbY9
 base-competitive|경쟁적인|wzoKj-JMdh-S4nQ0
 base-competitive|경쟁력이 있는|YtNNFwgjLDryeTNa
 base-entertaining|재미있는|vMraCIvQoFQUqJKE
-base-sentence|형을 선고하다|jzKdPSVB_pgp69iK
+base-sentence|형을 선고하다|tUszSU3ORrvSYtcU
 base-ruler|통치자|Nhw6Mf0UaiQQUe73
-base-course|항로|vn5y1BNEACIDVSpR
+base-course|항로|YNrk_jlp7g2v0oh6
 base-term|임기|P2qhp1BK3_8msPka
 base-principal|주된|8_s9aSw-XBGtdFin
 base-rank|계급|V2TIdYwtIBU6x6OF
-base-object|반대하다|y7S8Ic8xjm-7rtNA
+base-object|반대하다|LI193yChJ6tyXx6I
 base-tense|긴장한|DGlRsra2JOmI1tqt
-base-manage|운영하다|17afE8bAdqHa8YTi
+base-manage|운영하다|PQS-QOU_Dbz0YHAj
 base-critical|위독한|ASKk1s7REQnuqK-1
-base-analysis|분석|RW_P7Y1vqplAmGGV
+base-analysis|분석|1kCihO-lZb9Zz826
 base-hypothesis|가설|sqdN7s44Buqyhi57
 base-observation|관찰|gBhuu8fhtQGqOU-R
-base-outcome|결과|Q4T230skcfQmwFTK
+base-outcome|결과|Dli5RsUU0x2do9i4
 base-instructor|강사|LgpgwqzpyQ7vLb_o
 base-enrollment|등록|UCE6ZLIQ8ow6uW-n
 base-survey|설문 조사하다|rr9LQrIPejodWuo9
@@ -112,13 +112,13 @@ base-exception|예외|5gOU7pI-HQDeNH06
 base-principle|원칙|fXZetg6jBZUxeYk7
 base-psychology|심리학|4lPA9TUQO4zd-ikC
 base-linguistics|언어학|z_F5xcU_2tpFRLSU
-base-dimension|차원|7ISY2tZOKNKl3Hk0
+base-dimension|차원|AJx_Br3vejSrxaSI
 base-proportion|비율|958Gd9uo63aLLvJK
 base-ratio|비율|OM-5naCYcu8Pwi2z
 base-specify|명시하다|ht5ukkkNYFLPr7A7
-base-revise|수정하다|C4n7AwVbssXzUBTi
+base-revise|수정하다|Rg8Azh3xLrPDmoqZ
 base-justify|정당화하다|A8YjszAlo_AXDSrE
-base-submit|제출하다|akaCwpodQ6CjBJQh
+base-submit|제출하다|fQYagWxUTw5cPOAl
 base-valid|타당한|li_bKXX0arMNSY6g
 base-particular|특정한|PC1O4jbkn9iVzQpm
 base-expertise|전문성|Px3BpnKGNSbhIYaD
@@ -126,7 +126,7 @@ base-issue|호|qnczp4nLreA6zKTo
 base-issue|발급하다|ppHGbFQIpNEgjtio
 base-process|처리 과정|zp76iM5dI90qZQpo
 base-fund|자금을 대다|Gvve2iUt7EB4jDEn
-base-finance|자금을 조달하다|um3dNlLqbSnCqbrq
+base-finance|자금을 조달하다|r7hEf2E6tRQgpD2S
 base-retirement|은퇴|prP02FVsDYf_QMOt
 base-efficiency|효율|rp_YY5rF7NCPpM2o
 base-procedure|절차|43I6bJm_IY--QX76
@@ -137,19 +137,19 @@ base-instruction|지시|gSutPLx5QyxJM-Lr
 base-commitment|약속|eatiAeE0ZeMQpkud
 base-target|목표|WZQcznea0v1pNXLk
 base-turnover|매출액|gMrGhzFHE6x5WqDt
-base-asset|자산|OomqpGAxG0-K0L5_
-base-liability|부채|Sm2518bQhII10lMA
+base-asset|자산|fbk-DTIn8MdPx5Vt
+base-liability|부채|6sC3Fmd94xAPwa1S
 base-property|재산|Nvc8r-jiEOPIUJVS
 base-compensation|보상|lEx_nd3EXuPXulS4
 base-pension|연금|SHZSrPVtpQ1eSZXA
 base-decline|감소|b4RALUm4GqT4zDLT
 base-export|수출|hDsvKBTxhIggOBa7
 base-import|수입|CeJ98jtteaJDRhr5
-base-enterprise|기업|yVv6VdUxqmUHqmU3
+base-enterprise|기업|4U6pJsE_53ffWafy
 base-executive|경영진|GkYF7cGhk-ugnDeu
 base-shareholder|주주|Aonxb9_qzSpwx0Wx
 base-investor|투자자|hxk0rccCjhI-xtOu
-base-entrepreneur|기업가|25XDqRc4RAwUkf0x
+base-entrepreneur|기업가|R91EvLenmTiLhfTz
 base-sector|부문|mkq2K5qg-FFIU7QK
 base-retail|소매|7eVwW4VS5gzoZPxW
 base-campaign|운동을 벌이다|eguCUjCuADWX4rN_
@@ -157,7 +157,7 @@ base-recruit|모집하다|BygokkPLEaHp7VqB
 base-supervise|감독하다|AEweFUK6_F7xJ3sD
 base-assign|배정하다|tGcC3iONtOM23hBY
 base-attach|첨부하다|8cT3V72XFeVojR9U
-base-consult|상담하다|GK4aG-xQG1U_XYEk
+base-consult|상담하다|AjruQu48ex9vuidz
 base-generate|발생시키다|0PNghnI060cS4DrW
 base-generate|생성하다|tMWvb84W4uEfv_oP
 base-establish|설립하다|P-QtEwa2iCML4xck
@@ -165,7 +165,7 @@ base-launch|출시하다|UTgKA9gJKV6dBbeP
 base-launch|발사하다|NPDmQcusdX_3QHsj
 base-compensate|보상하다|Y10hI_fXtD8qScZi
 base-adapt|적응하다|BfTAfFAR3cns9Tzx
-base-conduct|수행하다|y1vscL1Lu4nVZBgO
+base-conduct|수행하다|z1CDiNVAS0W7Hfsp
 base-conduct|행동|em5rvtUEncbWa8B8
 base-flexible|유연한|LcQAbRjnS3s_LCYZ
 base-capable|유능한|QYm8fz0nBBPFV_Qb
@@ -173,10 +173,10 @@ base-previous|이전의|Jk1iQclAyx_AZPVq
 base-code|규정|rFoRiGmbxD5JzVxc
 base-function|기능하다|CckkAK4Lt0iZHw9V
 base-access|접근하다|3WQAdojMCKZvn3gP
-base-interface|인터페이스|I_kmtcIc9XjDLVRu
-base-interaction|상호작용|GQdvJNI7tIpTS9jH
-base-innovation|혁신|-IDGUmc-9qQECm1u
-base-automation|자동화|h65A4QF5lhUIlRTD
+base-interface|인터페이스|mMVJqvfw85IQR15H
+base-interaction|상호작용|kwnvgACYlM44tZbG
+base-innovation|혁신|rdbNV_BnSjPkXPUi
+base-automation|자동화|jnEnRxpUU1szwimv
 base-capacity|용량|0A39fYQg8P9BQ-iq
 base-component|구성 요소|sPPKGSHPVwvU6BHu
 base-structure|구조|5WTAVjEWVJn--J8a
@@ -188,48 +188,48 @@ base-sensor|감지기|Ca6Av_m3CMeAqHWZ
 base-framework|체계|PmGo7y6ut21_UbFM
 base-modify|수정하다|WE8p5Uup8S4P1nBo
 base-detect|감지하다|PON-uXlWZNCXuqm2
-base-convert|변환하다|CymZQqlVzB8GIK1w
+base-convert|변환하다|HRj_q26qExjvNO7M
 base-transmit|전송하다|ePdVBbj15gTfQp8-
 base-communicate|소통하다|rsTrsvVG2Sw0-GHJ
-base-electrical|전기와 관련된|-JEm1Fjg9dtZSccv
-base-mechanical|기계의|yFRYTNLC-2r48qjg
+base-electrical|전기와 관련된|Jd-4gTawqWbYkd3y
+base-mechanical|기계의|rx2ALiT6RJ_v_kbN
 base-stable|안정적인|7d9PV0-36W1Rn_P9
 base-hearing|공청회|iZPT_4LoO6qgk9bl
 base-ache|쑤시다|hPqANG6Y7TU9aTMb
-base-awake|잠에서 깨다|tixmqjssS7D9pq6P
+base-awake|잠에서 깨다|_DWQxPtM5qo5BnYN
 base-vein|정맥|VK8dc64bYGnk6dcL
 base-artery|동맥|5738wseLo2UxY5p3
 base-circulation|순환|zpZJnmcXDw-GtpR7
 base-digestion|소화|Ur2eGyoTXtDGbvAI
-base-strain|긴장|ovi1j-oYfZNzj3tE
+base-strain|긴장|2ImzPV79-juNGj3g
 base-disability|장애|yAiaHlgS9FLwBcFq
-base-addiction|중독|uYOREIK9sKGa5kO7
-base-condition|건강 상태|ExfUM0mINWq_6SXy
+base-addiction|중독|SjyaAV4Smp32HWLr
+base-condition|건강 상태|eHY9pC-BTJIdDLSz
 base-therapy|치료|4wuYKGQBzuHzdx9X
-base-pharmacist|약사|7dNb88F1SJcPVz19
-base-ward|병동|oIk5wShkoAPNUvow
-base-dose|복용량|RaMJ-waoZH8uO5_y
+base-pharmacist|약사|Ve5wb29mYGpicjKe
+base-ward|병동|cjcdijJ8KNLrJDlB
+base-dose|복용량|Jfti6jOBhOPLLC8f
 base-cure|치료법|YKlOfaPRuc0zQEsA
 base-cure|치료하다|22IHwgfdABso4aVD
 base-prevention|예방|HP7YCSym8nUOe2C5
-base-medication|약물|w0RJgfkn-yh9Cqsi
-base-germ|세균|Fl1eOjxKQodMCjnc
+base-medication|약물|KKh4fNuHLV1FWlTO
+base-germ|세균|9Ilmt3VKPq46SMbs
 base-epidemic|유행병|s12T4FOQT9VDc8Y-
 base-fracture|골절|87qKJ0SejTELgPxQ
 base-sprain|삠|RaLQFnb2lvAwX_sr
 base-rash|발진|oVBNoKyh8WWuHvOp
 base-swelling|부기|a3InRNBqrN9OFggQ
 base-nausea|메스꺼움|JOr-hlcBnnKOr_sd
-base-hygiene|위생|VhHEtgwHUvRHXuj5
+base-hygiene|위생|vgUiH1dLB9sxgkhS
 base-inhale|들이마시다|-qv1myyoeiyCRAYk
 base-exhale|내쉬다|dx0ypmg83SHPKvVI
-base-release|방출하다|9k-Z93tTurla5N76
+base-release|방출하다|wneG44uwMMZgPkA6
 base-acute|예각의|MVaxDHeeFvhL5LWz
 base-severe|심한|RMW7TL7_GehITs2k
 base-minor|경미한|n5TmYFkxHkRTwRFB
-base-infectious|전염성의|wwZp3FC0ZtYXV4Cq
-base-genetic|유전적인|k7c62vxFr1XWLY1d
-base-toxic|유독한|39ZJ93FQLTz3S0V-
+base-infectious|전염성의|Pb3eA8oEvDL9jVb5
+base-genetic|유전적인|YKemVfUp3HqqubvH
+base-toxic|유독한|eCHjAZxI2n-K48QQ
 base-desire|원하다|yCOZmV5lv7HvTHaN
 base-anxious|초조한|d2sMx4GnN76jqow5
 base-innocent|순수한|NwkX3nJNb6MkM5QD
@@ -248,8 +248,8 @@ base-conflict|상충하다|Ypb4eLYFpw9TqLXF
 base-insult|모욕|6ww2Lal5fo0ya2RZ
 base-bother|귀찮게 하다|6mkVbOpdcASUQs1Y
 base-offend|기분을 상하게 하다|plLhyq-SbuphYwg2
-base-judge|재판하다|1809sxB6BjOmVm4P
-base-resist|저항하다|vyhmJBvE86zbBtpN
+base-judge|재판하다|d8xy6z-UbeUrEcdo
+base-resist|저항하다|nLLdilw2mpwRAU78
 base-regard|여기다|JgrgPv4yeEkKusvv
 base-tolerate|참다|ZvwDlT3bsyr84Z3k
 base-cope|대처하다|8TeKUMOKgED5EK_s
@@ -261,6 +261,6 @@ base-appeal|호소하다|GnIOf3QZnHr7dRG4
 base-appeal|항소하다|5xzm61excdQ5blUt
 base-burst|터지다|KVXlTvjDgaHGcOqo
 base-weep|울다|olKDSqYU9U04EOgN
-base-whisper|속삭이다|ObF7TL5bALxfUlc0
+base-whisper|속삭이다|rjkAQyCdXKnZTO8j
 base-desperate|절박한|pVuiNeJCTCZKyFwV
 base-miserable|비참한|gkt58UqBqbWYP-xW

@@ -1,5 +1,5 @@
-bun|The burger comes on a soft bun.|그 햄버거에는 부드럽고 둥근 빵을 써요.
-cupcake|I put a candle on her cupcake.|그 아이의 컵케이크에 초를 하나 꽂았어요.
+bun|I eat a warm bun.|나는 따뜻한 둥근 빵을 먹어요.
+cupcake|This cupcake is for you.|이 컵케이크는 네 거야.
 supper|What are we having for supper?|우리 저녁으로 뭘 먹어요?|저녁에 먹는 식사를 가리켜요. 미국에서는 dinner도 많이 써요.
 teacup|Your teacup is on the tray.|네 찻잔은 쟁반 위에 있어.
 takeout|Let's get takeout instead of cooking tonight.|오늘 저녁에는 요리하는 대신 음식을 포장해 오자.|미국에서 음식을 포장해 갈 때 쓰는 말이에요. 주문할 때는 to go라고 해도 돼요.

@@ -29,7 +29,7 @@ avocado ripe|How can I tell if this avocado is ripe?|이 아보카도가 익었�
 raspberry blueberry|I'd like a raspberry muffin and a blueberry muffin.|라즈베리 머핀 하나와 블루베리 머핀 하나 주세요.|과일 이름으로 머핀의 종류를 나타낼 때는 단수형을 써요.
 walnut:walnuts|Would you like walnuts on your salad?|샐러드에 호두를 올려 드릴까요?
 cinnamon vanilla|I added a little cinnamon to the vanilla ice cream.|바닐라 아이스크림에 계피를 조금 뿌렸어요.
-coconut|Do you use coconut milk in this curry?|이 카레에 코코넛 밀크가 들어가나요?
+coconut|Can you open this coconut?|이 코코넛을 열어 줄래요?
 biscuit|I had a warm biscuit with butter and honey.|따뜻한 비스킷에 버터와 꿀을 곁들여 먹었어요.|미국에서 biscuit은 겉이 노릇하고 속이 부드러운 작은 빵을 뜻하기도 해요.
 stir melt:melts|Stir until the butter melts.|버터가 녹을 때까지 저어 주세요.|until 뒤에 어디까지 계속할지를 문장으로 말해요.
 chop|Could you chop the onion into small pieces?|양파를 잘게 썰어 줄래요?|chop 뒤에 재료를, into 뒤에 썰어 낼 모양이나 크기를 말해요.

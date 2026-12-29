@@ -22,7 +22,6 @@ base-hiking|하이킹|0|tj9iul
 base-skating|스케이트 타기|0|1ren5yy
 base-ski|스키|0|ih1ohf
 base-snowboard|스노보드|0|1thy44c
-base-yoga|요가|0|1tul8yc
 base-swimmer|수영하는 사람|0|nsw0wl
 base-cycling|자전거 타기|0|xy4d78
 base-poet|시인|0|1b89jdg
@@ -224,7 +223,6 @@ base-electric|전기의|0|46d5wc
 base-electronic|전자식의|0|kj9a4c
 base-automatic|자동의|0|1pc2tml
 base-feature|기능|0|1q92wbk
-base-bug|벌레|0|lcye2u
 base-server|식당 직원|0|joi26f
 base-channel|채널|0|1vzb8h4
 base-media|매체|0|1g6m9f0

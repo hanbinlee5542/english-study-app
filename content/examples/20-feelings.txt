@@ -8,7 +8,7 @@ trouble|I'm having trouble finding your office.|사무실을 찾는 데 애를 �
 thanks|Many thanks for the invitation.|초대해 주셔서 정말 고맙습니다.|감사하는 이유는 for 뒤에 써요.
 peace|The two countries have lived in peace for years.|두 나라는 여러 해 동안 평화롭게 지내 왔어요.
 scream|The sudden noise made me scream.|갑자기 소리가 나서 비명을 질렀어요.
-thank|I want to thank you for your help.|도와주신 데 대해 감사드리고 싶어요.|고마운 사람을 thank 바로 뒤에 두고 이유는 for로 연결해요.|thank someone for coming 와 주신 것에 감사하다
+thank|Thank you for your help.|도와주셔서 감사합니다.|고마운 사람을 thank 바로 뒤에 두고 이유는 for로 연결해요.|thank someone for coming 와 주신 것에 감사하다
 worried|I'm worried about my first day at work.|첫 출근이 걱정돼요.|걱정이 되는 일이나 사람을 about 뒤에 말해요.
 nervous|I get nervous before a big game.|큰 경기를 앞두면 긴장돼요.|get nervous는 긴장하기 시작하는 변화를 표현해요.
 lonely|I felt lonely when I first moved here.|처음 이곳으로 이사 왔을 때 외로웠어요.|혼자 있는 상태는 alone, 외로움을 느끼는 상태는 lonely라고 해요.

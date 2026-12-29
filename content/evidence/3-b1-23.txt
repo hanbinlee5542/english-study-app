@@ -2,20 +2,20 @@ base-inactive|비활성 상태인|pRdqnNHuDZhd7KNu
 base-random|무작위의|zBAa2S25TmoaDX2q
 base-real-time|실시간의|ris6eUtoD_gD-y5q
 base-parallel|평행한|r9yf4X-ZyVBgee-t
-base-thrill|짜릿함|D4cX7bnfq-5TwMrj
+base-thrill|짜릿함|WkqC9mBalN1NACCk
 base-organizer|정리함|V5kyL882V9_TPLf9
 base-household|가구|EWVI0ZDXWqiyYmoi
 base-outsider|외부인|U-OGHeKwFQqTs6Jp
 base-toddler|걸음마를 배우는 아이|hhwXTaDTJEOQhXeF
 base-retiree|은퇴자|H0MT9w7f73ydNFFv
 base-pensioner|연금 수령자|SsqBKnNRWeSmvzNH
-base-guardian|보호자|qm2DB8BOpoD9ucCW
+base-guardian|보호자|BwFx_c05pGy-ArFN
 base-orphan|고아|mhJIcdYmOLcD3Pkm
 base-descendant|후손|z8LvRPCQjvGhychU
 base-gender|성별|CVhsK-hNToe1f70j
 base-worship|예배|o87xthV0_ol7cntt
 base-prejudice|편견|CY8j2C91qVlxng5U
-base-stereotype|고정관념|xe_MjPoxdSb5dfjA
+base-stereotype|고정관념|5kCPZMCidWqk1bfg
 base-bias|편향|mTtoE6xbm9nqYUSN
 base-discrimination|차별|0DkpY4e_muUy6qnO
 base-racism|인종 차별|k4wBySjJcD0Pip-k
@@ -27,32 +27,32 @@ base-dump|쓰레기장|D13xeMJUXELF2MVA
 base-renovation|개보수|7JkZ67xRf-y0V84S
 base-publicity|홍보|4k3ml_ock6s1BNt0
 base-nonprofit|비영리 단체|2SjLQNte4d-Vv0yX
-base-allowance|수당|A29pMrmTfL_xBrEu
+base-allowance|수당|Q30sLr552TjHR3Q2
 base-outreach|지역 사회 지원 활동|dyXEPEGbou41ehal
 base-adopt|입양하다|wZgKCxYibJvpQ1Sl
-base-evacuate|대피하다|WaQliZdlkSGWrX7m
-base-ethnic|민족의|TYqcfLAuryCQZaZ2
-base-diverse|다양한|dwfdXsKNlcTc0gkB
-base-unemployed|실업 상태인|4qrZcNx5rAjm24XW
+base-evacuate|대피하다|Pcb5auNSP6bclkTf
+base-ethnic|민족의|I3zpZO_JR_FVA8SR
+base-diverse|다양한|iyRCuVFCrXruz-9z
+base-unemployed|실업 상태인|Go4C7OTEZGn5_j5N
 base-passive|수동적인|_iUPbwHxfx5QZa70
 base-passive|수동의|EZNNbLZYwa3JfCDn
 base-charitable|자선의|gGFBzNuESXBdZ1Cm
 base-angrily|화를 내며|zYfs9jrbW6mUxNZu
-base-proudly|자랑스럽게|T8O_bYIataqII1v_
+base-proudly|자랑스럽게|WFJHNSBlQ01rKUMK
 base-closely|주의 깊게|k24ymwpBK8Nyw3_C
-base-openly|솔직하게|aOkYm9ca16gsgLVf
+base-openly|솔직하게|d2r5pP_GdOiGZx1Q
 base-lack|부족|hvUTApEGpS4X14vi
-base-suggestion|제안|iRRhBgemgBNmWuJh
+base-suggestion|제안|LiWii6-RidFokPE5
 base-tone|어조|eDnMr734jIm5SHvN
 base-tone|음색|Dvx7GZct4MP9WL2v
-base-mixed|복잡한|JhYMl2Y59r2Iwpt1
-base-cheery|명랑한|Ll3EugIGe4CMygTS
-base-unsure|확신이 없는|tdkb8RBgmxv4Nonx
-base-union|노조|lE7aDo4YLOVzcn4U
+base-mixed|복잡한|15YdZqUsvf8ChmRZ
+base-cheery|명랑한|L7mAp_nRfTyuOVNp
+base-unsure|확신이 없는|i-x2A6wcNb8arVmy
+base-union|노조|hZf5ZBGkTfRlHd1u
 base-courtroom|법정|knvQ9lXmMjF6Adeg
-base-taxpayer|납세자|LS5vGwHZq9eE3Z4b
+base-taxpayer|납세자|Pr-yluY9itqifFoy
 base-division|사업부|RiVsTFYnQYXH3JOQ
-base-founder|설립자|1L9CJrd6_P8Vymwh
+base-founder|설립자|wuFPdUhCx9yiafxd
 base-trainer|교육 담당자|vstLPkIT2RuS-yEq
 base-recruiter|채용 담당자|aHX0CJ6xFh8lgn5i
 base-storeroom|창고|7Wv7hxMG8mqXWYct
@@ -64,21 +64,21 @@ base-workstation|개인 작업대|ddwYMZa0PXWzaJV9
 base-bookkeeper|장부 담당자|pjoDKcfdNzzpyfwo
 base-entry|항목|iiYFRDppH4MOFa-I
 base-section|부분|1sJfziYsKjkQNyDs
-base-geometry|기하학|0OtLPuc718Cq461f
+base-geometry|기하학|FOyS-f3A4BZMtNBu
 base-testing|검사|2hdjYijP6TG51Ffx
-base-understanding|이해|vzzWKSdyVdrLGO-l
+base-understanding|이해|o5i40_zr_o7Ybf5S
 base-instruct|가르치다|1HY_rtHPuoPZp24M
 base-recite|암송하다|DHxgvlkhWUF0Mmto
-base-educational|교육의|6_D5yYnD0FNnO4D6
+base-educational|교육의|ZZDySOK8EX-2itIf
 base-camcorder|캠코더|VO5hFcrh9Gl0nJmi
 base-downpour|폭우|XTCjIxLvAnLjQFAl
 base-twilight|황혼|BS6JsUs-uRgbG_BK
 base-sundown|해 질 녘|8LmqXaUeRXa1zdeo
 base-humidity|습도|KgDJJJOyoU4RpX-K
 base-moisture|수분|b4U4wjsfeLdATLGC
-base-sandstorm|모래 폭풍|Sl32BFDrIV-8ySGl
-base-compass|나침반|ggxV3H-nPs4Ozkqc
-base-pole|극|NHG87OB2n1M0TjIz
+base-sandstorm|모래 폭풍|70PbCYmThiS7KWVV
+base-compass|나침반|pl4rT_PoKaw8i5B3
+base-pole|극|ahbt-iAFp4HGWcze
 base-moist|촉촉한|ywwuo55FzsC0zvtG
 base-riverbed|강바닥|tvGmJsUKQY5WMbmP
 base-glacier|빙하|DKE0ne4Xi4R80PBv
@@ -86,36 +86,36 @@ base-iceberg|빙산|IhpUmI7iN_TAlNxH
 base-wilderness|야생의 땅|Io7gIaTz8KZskGWM
 base-seabird|바닷새|2LQemU-7EM6tM9IN
 base-overflow|넘치다|TlADLmuutPkfKmdv
-base-thaw|녹다|OQyc3TS3UXDdGKb_
+base-thaw|녹다|zeWsA9n2LJTZMp6l
 base-freshwater|민물의|-KxekzqkekqC_MZo
 base-saltwater|바닷물의|3-Iw_fqtUSoDvywg
 base-ivy|담쟁이덩굴|xGtnZ0ds0-RPCvXo
-base-pinecone|솔방울|iIcl3BLFBfGbBGRW
-base-grasshopper|메뚜기|ZBNk59Uz2UeXPqL8
+base-pinecone|솔방울|2Ue1nXodhKGtyuAn
+base-grasshopper|메뚜기|tL09t-szWzYFHsfq
 base-absorb|흡수하다|122zGPUy5w2m4tWS
-base-conveyor|컨베이어|lEq9V-6P2BRSkWhe
+base-conveyor|컨베이어|OVHTE3UNZ7toUCl6
 base-handlebars|자전거 핸들|sAaOLuBHRlL4g2g_
 base-yolk|노른자|UEf1J_9Ywl8heQtY
-base-companionship|동료애|HJdPK2xUdlGoUqJC
+base-companionship|동료애|jDbVKQPcc0PH58qf
 base-dash|내달리다|wNJGGDTN6mWk8Nv1
 base-foal|망아지|sz-BaxKhxpuI21qV
-base-livestock|가축|EjiSd6CASLkch4r4
-base-den|동물의 굴|zd4a2tkTbIdIFc7T
+base-livestock|가축|4QLR4TLhtGnt-tiE
+base-den|동물의 굴|G3HLlc1QW3V9dRNh
 base-squeak|찍찍거리다|xKQNLVIcN4SaSCVN
 base-funnel|깔때기|mUqnQtWTL9PVQNco
 base-chunk|덩어리|cBtguq1VoDujU3HE
-base-scrape|긁어내다|hOuRSqzepch805US
+base-scrape|긁어내다|ZSeP2JfKJ4jrYpwq
 base-rosemary|로즈메리|1v32OZAvarIPTVzk
-base-scallion|실파|YsAHdCn-GNbnOiGF
+base-scallion|실파|sxJAW1zeHGOFBh8D
 base-margarine|마가린|zU6ty1RKq_VY_BYE
 base-meatball|미트볼|hyp25sMAtbB8NADw
 base-drumstick|닭다리|FrzAy60zVv3NuWef
-base-cashew|캐슈너트|tdVOC94CKOJnukyA
-base-bungalow|단층집|Zl9vtg5aRxY5M3MR
+base-cashew|캐슈너트|_biQVtT9A0nY1C3f
+base-bungalow|단층집|0k9wJY62cZ0yCoIM
 base-listing|채용 공고|JTaMJRhWbmnu6eKj
 base-interior|내부|-GpUO67vTase7HMB
 base-veranda|베란다|qc8mXnzCpiRlBLMA
 base-awning|차양|ygdKKRhJRi7oDVIJ
 base-drainpipe|배수관|6-sAQgLbmzzR2DtM
-base-latch|빗장|YdkwLaEUmju4R-2z
+base-latch|빗장|OFXStqDZkEhOv4QX
 base-drape|커튼|BZA3I46uPbaIg4nl

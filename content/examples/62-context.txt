@@ -53,7 +53,7 @@ rosebush|We planted a rosebush by the gate.|우리는 대문 옆에 장미나무
 stump|The woodcutter rested his ax against a stump.|나무꾼은 도끼를 나무 그루터기에 기대어 놓았어요.|나무를 베고 난 뒤 뿌리에 붙어 남은 부분이에요.
 woodcutter|The woodcutter carried an ax into the forest.|나무꾼은 도끼를 들고 숲으로 들어갔어요.|나무를 베어 장작이나 목재를 마련하는 사람이에요.
 quill:quills|The picture shows a porcupine with its quills raised.|그림에는 가시를 세운 호저가 보여요.|호저 등 동물의 몸에 난 길고 단단한 가시를 가리켜요.
-hop:hopped|A rabbit hopped across the grass.|토끼 한 마리가 풀밭을 깡충깡충 뛰어갔어요.|한 번 깡충 뛰거나 한 발로 뛰는 동작이에요. 과거형에서는 p를 하나 더 써요.
+hop|Rabbits can hop.|토끼는 깡충 뛸 수 있어요.|한 번 깡충 뛰거나 한 발로 뛰는 동작이에요. 과거형에서는 p를 하나 더 써요.
 sparkle:sparkled|A tiny diamond sparkled in the ring.|반지에 박힌 작은 다이아몬드가 반짝였어요.|빛이 여러 군데에서 반짝이는 모습이에요.
 dart:darted|A tiny gecko darted up the wall.|작은 도마뱀붙이 한 마리가 재빨리 벽을 타고 올라갔어요.|사람이나 동물이 한쪽으로 재빨리 움직이는 모습을 묘사해요.
 rustle:rustled|The wind rustled through the treetops.|나무 꼭대기 사이로 바람이 불어 나뭇잎이 바스락거렸어요.|나뭇잎이나 종이가 서로 스치며 내는 가벼운 소리예요.
@@ -81,7 +81,7 @@ found:founded|She founded a nonprofit that provides free tutoring.|그녀는 무
 same-day|Is there a surcharge for same-day delivery?|당일 배송을 받으려면 추가 요금이 있나요?|주문이나 신청을 한 바로 그날 처리되는 경우에 써요.|same-day delivery · 당일 배송
 first-time|First-time buyers get a discount.|처음 구매하는 고객은 할인을 받아요.|명사 앞에 붙여 어떤 일을 처음 해 보는 사람을 나타내요.|a first-time buyer · 처음 구매하는 사람
 sermon|The minister gave a short sermon.|목사님이 짧은 설교를 하셨어요.|종교 의식에서 신자들에게 가르침을 전하는 말을 가리켜요.
-popcorn|We shared a bag of popcorn at the movies.|우리는 영화관에서 팝콘 한 봉지를 나눠 먹었어요.|영화관에서 먹는 팝콘을 한 통 단위로 셀 때는 a tub of popcorn이라고 해요.
+popcorn|I like popcorn.|나는 팝콘을 좋아해요.|영화관에서 먹는 팝콘을 한 통 단위로 셀 때는 a tub of popcorn이라고 해요.
 alcohol|She ordered a fruit cocktail without alcohol.|그녀는 알코올을 넣지 않은 과일 칵테일을 주문했어요.|술에 들어 있는 성분이나 술 자체를 가리켜요.
 custard|Each guest got a small ramekin of custard.|손님마다 작은 라메킨에 담긴 커스터드를 받았어요.|주로 우유와 달걀, 설탕으로 만든 부드러운 디저트나 소스예요.
 cob|She cut the corn off the cob.|그녀는 칼로 옥수수 알을 속대에서 잘라 냈어요.|옥수수 알이 붙어 있는 가운데 단단한 부분이에요.|corn on the cob · 통옥수수

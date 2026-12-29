@@ -1,10 +1,11 @@
 @0 3 여행 명사
 Korea|한국|I'm from Korea.|저는 한국에서 왔어요.|어느 나라에서 왔는지 말할 때 나라 이름을 넣어요.|ˌkɔˈɹiə
 Seoul|서울|I live in Seoul.|나는 서울에 살아요.|사는 도시를 말할 때 도시 이름 앞에 in을 써요.|ˈsoʊl
+@1 3 여행 명사
 Japan|일본|We go to Japan in May.|우리는 5월에 일본에 가요.|뒤쪽을 힘주어 읽고, 첫 글자는 대문자로 써요.
 China|중국|My friend lives in China.|내 친구는 중국에 살아요.|첫 부분을 ‘차이’에 가깝게 읽어요.
 Canada|캐나다|Is it cold in Canada?|캐나다는 추워요?|첫 부분에 힘을 주고 뒤는 가볍게 읽어요.
-@0 4 여행 명사
+@1 3 여행 명사
 America|미국|My aunt lives in America.|이모는 미국에 살아요.|일상 대화에서 미국을 이렇게 부르기도 해요.
 London|런던|It's raining in London.|런던에 비가 오고 있어요.|영국의 수도를 부르는 말이에요.
 Paris|파리|We are in Paris now.|우리는 지금 파리에 있어요.|프랑스의 수도예요. 영어로는 끝의 s도 소리 내요.

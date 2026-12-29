@@ -1,24 +1,24 @@
-base-i-go-to-school-by-bus||4BgxvsfBjBEZjMDt
+base-i-go-to-school-by-bus||7m_8z-vwqbsScyJJ
 base-i-like-milk-in-my-tea||xHlUxh9PNNkqs6e4
-base-i-play-soccer-with-my-friends||YYRFTlUX558y8Ib6
+base-i-play-soccer-with-my-friends||0k5BkW9Mh0F2iSlW
 base-my-keys-are-on-the-table||41I47WimuhcNCu0c
-base-i-stayed-home-because-it-rained||l_z2rHRNH0CMgv_b
+base-i-stayed-home-because-it-rained||V53pRMv8u61QA25A
 base-i-m-hungry-but-dinner-isn-t-ready||104XQKCYw4hDtVb5
 base-i-sing-when-i-m-happy||5-BKy1sckNg7OHD6
-base-i-get-up-at-seven-eat-breakfast-with-my-family-and-walk-to-school-with-my-brother||-Vs8mVMGUEDUHDBK
-base-we-have-some-bread-and-milk-but-we-need-to-buy-eggs-for-breakfast-tomorrow||HUvxWiX6_QssrHWP
-base-when-i-get-home-from-school-i-put-my-bag-in-my-room-and-help-my-dad-make-dinner-before-we-all-sit-down-to-eat||F8VXvlREzOt1GzVT
+base-i-get-up-at-seven-eat-breakfast-with-my-family-and-walk-to-school-with-my-brother||Eirtsn3JuePJxYAM
+base-we-have-some-bread-and-milk-but-we-need-to-buy-eggs-for-breakfast-tomorrow||gAvmPD2mXo8wSGcU
+base-when-i-get-home-from-school-i-put-my-bag-in-my-room-and-help-my-dad-make-dinner-before-we-all-sit-down-to-eat||bHNyvzqGuQWrKqdT
 phrase:would-you-like|~하시겠어요|NG_PynwMlIWdnWG6
 phrase:a-little|조금|ngSq3jzXESu5_p45
 phrase:a-few|몇 개의|W9nXGivPIqv9pTm4
-phrase:at-least|적어도|Md5ODo72eusGYrah
+phrase:at-least|적어도|yxQrxohrudeUrWiF
 phrase:most-of|~의 대부분|RQ9uAu3h93Spop3r
-phrase:one-of|~ 중 하나|cYz4CfrDC6PkXA71
+phrase:one-of|~ 중 하나|ISkG39rAyiQs_u0f
 phrase:all-over-again|처음부터 다시|4sT0SvWaEqMbd6mT
 phrase:for-free|무료로|g-JNm68Eq6RkrPZK
 phrase:next-to|~ 옆에|MKaEhy5t1BJgojp4
 phrase:across-from|~ 맞은편에|J7DkbVqj8h76CR0y
-phrase:on-the-right|오른쪽에|VUXPYb64eo4BM0Zi
+phrase:on-the-right|오른쪽에|b39EtalQ8pR3Mgs_
 phrase:get-back|돌아오다|_UoJ2PFsl8NfpQMd
 phrase:go-back|돌아가다|C2GJf09TWbTQga1V
 phrase:on-foot|걸어서|AYmX9DuZF_OCCTJY
@@ -32,7 +32,7 @@ phrase:each-other|서로|6bHo6GSOwxhgf2t2
 phrase:get-up|일어나다|sAIx-PXLmYajXrrf
 phrase:wake-up|잠에서 깨다|zoX4wO511GJ5gntD
 phrase:hot-chocolate|핫초코|aXh0Y-kojY5zwIXf
-phrase:there-is|~이 있다|_e4cQxes2LoWkD3n
+phrase:there-is|~이 있다|zQiVsooofk1m9lhx
 phrase:there-are|~이 있다|_q3w8eRvZFeYf0bo
 phrase:bus-stop|버스 정류장|VpJBLUXZBConh6rd
 phrase:get-home|집에 도착하다|riMLNcEOLgCY72xY
@@ -41,7 +41,7 @@ phrase:take-a-break|잠깐 쉬다|GBBJGwVLsMqIwpPO
 phrase:take-a-look-at|~을 살펴보다|Ado9v0qoz5bRXBvI
 phrase:have-time|시간이 있다|pN0X8tWqJ3lxeHhZ
 phrase:living-room|거실|S_L_eCKY7TyLzIVW
-phrase:washing-machine|세탁기|PqR_74xbGWzFvQtH
+phrase:washing-machine|세탁기|DiKaSy9cXEsn6Whg
 phrase:trash-can|쓰레기통|hCgA4b0JTnVbX4lU
 phrase:light-switch|전등 스위치|OK-NV4hDKNfxcYH0
 phrase:air-conditioner|에어컨|A6ZDZ5XXDoGESOjp
@@ -59,35 +59,35 @@ phrase:question-mark|물음표|7R7_jg2hw698g357
 phrase:coffee-to-go|포장할 커피|CQtGQ6unCtlf_xLP
 phrase:for-here-or-to-go|매장에서 드시나요 아니면 포장하시나요|uTrAxNFdP9TBAGpD
 phrase:fast-food|패스트푸드|pJ6lGsttXMKMWgF6
-phrase:table-tennis|탁구|uuk_O2b-w7jg-Geg
+phrase:table-tennis|탁구|QjGBtrnGSeVVsTed
 phrase:window-seat|창가 자리|Ufh7CRpaqVgGtNu-
 phrase:aisle-seat|통로 쪽 자리|BBdx6GyeJW-NUhPn
 phrase:one-way-ticket|편도 표|8w2SIw48DzjuXZSU
 phrase:round-trip-ticket|왕복 표|KsPClpSFgKTjToE2
-phrase:front-desk|프런트|8EQbVb6t0PzBkg11
+phrase:front-desk|프런트|lttQqS6DsdrVRUlt
 phrase:key-card|카드 키|rzaz4e6VhnioRXKg
 phrase:traffic-jam|교통 체증|QCdUUEt_bwu9JNRB
 phrase:traffic-light|신호등|yGZ88-Xn24hVsN_d
 phrase:gas-station|주유소|b-2YsgzZXlM0xNaJ
-phrase:taxi-stand|택시 승강장|hbzkv7NnKlmH8zN2
+phrase:taxi-stand|택시 승강장|kPnv3AEg0FZfgM3d
 phrase:parking-lot|주차장|jPa7C0ZoZGkQlaV-
 phrase:rental-car|렌터카|crkzR1P_l4bE3rGz
-phrase:subway-line|지하철 노선|CMAsKsktql3GiOYJ
+phrase:subway-line|지하철 노선|9I91dwH72914xV1O
 phrase:road-trip|자동차 여행|TJbRWjK4z83NJVDa
-phrase:take-a-taxi|택시를 타다|usqPDWzSwwlkk6Ox
+phrase:take-a-taxi|택시를 타다|IoBY_WdI9aEJQ7E8
 phrase:get-on-the-bus|버스에 타다|k8ZE4xiaGQhvp9Ye
 phrase:get-in-the-car|차에 타다|bbn5MizdktBIrwAv
 phrase:go-straight|직진하다|IMGD2MC1WA1zZhpL
 phrase:ticket-office|매표소|HxgUqAiF094T7Rte
-phrase:how-far|얼마나 멀리|yYGoRDYz6PqZCwvl
+phrase:how-far|얼마나 멀리|lRmNBD1uxmWMJ2ZP
 phrase:to-go|포장해서|KhiOVUcqVMJ-VHDZ
 phrase:best-friend|가장 친한 친구|unrvdzzgworo_mXe
 phrase:would-love-to|정말 ~하고 싶다|HC5BCMudNrtj-dow
-phrase:study-group|스터디 모임|MPjZErZ0ljZy5uts
+phrase:study-group|스터디 모임|iQSj7NVwEWjiuUkc
 phrase:cooking-class|요리 수업|6WHMWZcuCKWpasWF
 phrase:after-that|그다음에|ACkAMRiuRf1S8Ylv
-lesson:how-often-run||FTv2XWlCFwNnaP7G
-lesson:home-exercise||a0CK5S4Le1eKxVvq
+lesson:how-often-run||c5pQFqHKeho1hWvl
+lesson:home-exercise||EyjpDYBA4tHg2F7I
 lesson:cheaper-shirt||UmPvcuWq2hegcv0q
 lesson:health-training||aOy4Jh55P7-n1-Rb
 lesson:health-slow||469Eo3PUkcRw3I-G
@@ -97,95 +97,95 @@ lesson:shopping-stock||ALiXMPZoamGdUSdO
 lesson:nature-snake||2mM-wpwHtzIvyLFY
 lesson:nature-lake||y3Joe_Bl2yhPOy-b
 lesson:nature-flowers||bz56PzwURXn6W-Q7
-lesson:nature-beach||tbr2Ujd6GBSX_7NZ
-lesson:nature-sun||iYqNMIVwKDRPynrh
-lesson:life-fridays||863spk_s3tubQY5u
+lesson:nature-beach||X4sOgnUS5ZYPRRSd
+lesson:nature-sun||yfmoIvPnhzGN3CXL
+lesson:life-fridays||SKPy_UayrJl74JM8
 lesson:life-twins||6FayMaBYXzS6498i
 lesson:life-toast||xZ3wUQQ0JTR9ZF3T
-lesson:life-duet||wPQa8C366R5h7hPj
+lesson:life-duet||Z6ykxjUUEmEpTBGU
 lesson:life-door||f1eDu-Bmdqyd3z2R
-lesson:life-glasses||wrWbClqXAKfpGZPV
-lesson:life-cross||ESwjmT5GifL1mbxm
-lesson:life-snow||fe0Q3Seffw-CF5Fq
-lesson:life-message||fCjjHP15EFT_Tb3i
+lesson:life-glasses||jq6mtORqRaCtjOr9
+lesson:life-cross||VdfnPYLmezW2w0h_
+lesson:life-snow||lG-0wRwEvxTFaaDt
+lesson:life-message||10aquZhDZzBOiZZm
 lesson:life-cycle||7N-XHC3izXiHaIxR
-lesson:life-key||sVHHx7ZW_ZFCDdJo
-lesson:life-visit||aDf_WnvlBcuYEvPG
+lesson:life-key||Elm88GvGazwc0ysa
+lesson:life-visit||AvQnT10c4PJTtfhb
 lesson:meal-ice||mzSSAhx9epuLR7pr
 lesson:meal-eggs||rWFMKpBhLcrf8f8H
 lesson:meal-choice||CriWcxrHKXHSdWJs
 lesson:meal-orange||jjJA8cOJO06n2BDr
-lesson:meal-bottle||zeKQRjAxQClEq6WP
+lesson:meal-bottle||yN-ZwF45zCxpLt_T
 lesson:meal-clock||fO6j1Njo670GrnBI
-lesson:meal-hot||inGNb9KkC0pgfVQm
+lesson:meal-hot||aqTKTUnnuCodtclu
 lesson:meal-banana||3OmGSbXgu9hi0B5N
-lesson:meal-salad||FUJuGnqZlBPXCVKJ
-lesson:play-water||FymlZxjpC5aTZAl6
-lesson:play-park||S0HLkp1BZVXPLnh6
+lesson:meal-salad||2M27H0ghxudJkVzy
+lesson:play-water||eAFCUPmrSIt06sWg
+lesson:play-park||6qNqYUXmjF7kXqmI
 lesson:play-picture||CFVMM4k1BRLE5ovx
-lesson:play-song||pAHFVajl3E5sOJNe
+lesson:play-song||mmd2I1LZOzlo7mWi
 lesson:play-library||VUqOvSElxhiukq_u
-lesson:play-ball||0kHxnBwsvSG54kTE
-lesson:play-photo||vG1W0MiXHoUn0rhe
-lesson:play-skate||ry_SQywRJoHAUkTV
-lesson:play-show||vP7_OYTcJ19qsO_I
-lesson:day-dog||mI92OE-R_LGf6CRV
+lesson:play-ball||nJhciYe4jhnVq_c6
+lesson:play-photo||xkHwDhAENR06oAgi
+lesson:play-skate||_vslFzE3j287YWyQ
+lesson:play-show||-uy54IaZ7v44-FgN
+lesson:day-dog||mJow_OUp_UPotUcP
 lesson:day-hat||uwTkgkZ6dPIXbHYV
-lesson:day-late||mmax9yXgjn0bJ9d7
-lesson:day-laundry||gjYfKzIJwA4gcRcg
-lesson:day-room||RrezulbwT7hKSZmr
-lesson:day-sofa||NURr-_SgQNXoy9Ji
-lesson:day-visit||DCjwm9YFr87KE2wg
-lesson:day-shop||Mz1YLurquZXE8mpj
-lesson:day-rain||996KSTmxKrmmMnBl
-lesson:share-bread||-sZbcl7DaObPYeXx
+lesson:day-late||8EAUsjJhFVsHJJyo
+lesson:day-laundry||IctTDHoteyGI5b67
+lesson:day-room||MbOeNQTYe-UZLavH
+lesson:day-sofa||5m6yUsdNU7w9401q
+lesson:day-visit||RsvmXm4OJlMKhcXF
+lesson:day-shop||dHdcr03pR9ecWOXV
+lesson:day-rain||7qitXKfedubFgpVL
+lesson:share-bread||oxiQ0H16ct8kxRiR
 lesson:share-colors||DoBeT1w2MTUqBhPk
 lesson:share-two||us1Dm6Bxr2Q60Xjj
 lesson:share-dish||jHJPglHIW3p2Cdp-
-lesson:share-little||eOL0LB_4R7WaPukq
+lesson:share-little||XEh55dtqB63E0euD
 lesson:share-park||-uMuVKeosgZ4BxJV
 lesson:share-cake||JwU41UwzZ9EwLaW9
 lesson:share-order||TyvJ_paxdPTIlsGm
-lesson:share-salt||6i7eQtAQh-JfK2G0
-lesson:routine-breakfast||mYPVZ9xRtQUTL1j4
-lesson:routine-kitchen||7E6tE2GQPnKghybi
-lesson:routine-town||H8EuW0HymRfbYQtO
-lesson:routine-library||a5SHOdJ7qEvWL5Lq
-lesson:routine-clean||XweNK4035HKwBgls
-lesson:routine-bus||77_k8AJGn4OiNyVh
-lesson:routine-window||yM_-nvYTWtBuDLlN
+lesson:share-salt||wndwiJ4JF2t-Vx8p
+lesson:routine-breakfast||_CdiTZVUIG_K8va7
+lesson:routine-kitchen||5jsDxHpXSzzx8hdR
+lesson:routine-town||ZTNnzHOJyfxMcnLf
+lesson:routine-library||mKpWI_wGGb45FK6M
+lesson:routine-clean||1kQ19t0EKnjqYD_w
+lesson:routine-bus||2eV0OxGjjlo1L1C0
+lesson:routine-window||c9mNbnBEkMySiiCY
 lesson:routine-sleep||N0ws_9aevH8NvwEw
-lesson:routine-parents||J31BzgbPdIqlVK5O
-lesson:housing-rent||7vMpavjYIJ8h9SPF
+lesson:routine-parents||8DgIeH7luCp49qKZ
+lesson:housing-rent||_m_EaGHV90k8JUWf
 lesson:housing-keys||5Ybt3z6GsUIkHg27
-lesson:housing-tour||8s23wzW_Y04Sz9Op
-lesson:housing-floor||parQN3ePDXXBJ8ui
+lesson:housing-tour||rpnIhk9ehEcigfv8
+lesson:housing-floor||2NiP1-PrTmXUQNwZ
 lesson:market-ripe||CUT6T4pzNVMIJkNi
 lesson:market-onions||IQVmKHEgyJeOQmLE
-lesson:market-sour||TQlDrFVjQJ-GgnH5
+lesson:market-sour||zYNKdMeSdpTbXB-y
 lesson:market-sold||6b5anZa5DbU9K-0y
-lesson:market-price||_nAGphIPbcGp4Ygd
+lesson:market-price||Gbnb_1Ecq8N7o7qM
 lesson:market-carton||e_96wSgenEiVBHSG
 lesson:kitchen-soup||mzawiij-KH7wFcaV
-lesson:kitchen-salt||eyCMcjVZkJjEFhrW
-lesson:kitchen-stir||3ai3G-B7Ap1M7Dea
+lesson:kitchen-salt||F1WI4GaavDwM-aOW
+lesson:kitchen-stir||lvSxorJdhNM2Rd5N
 lesson:kitchen-plates||DAcP9X_yPkqIAtOy
-lesson:kitchen-oven||Ro9mZrcyl1yNB4e-
+lesson:kitchen-oven||bihL4LljSBahdx7D
 lesson:kitchen-wash||3cvdy1WOmJU9BRIa
-lesson:order-minutes||9K7AjMpt_GPoBRln
+lesson:order-minutes||OPxoRFPJzQb2Qyve
 lesson:order-check||9sJYq7YObQ3B9ztx
 lesson:cafe-sweet||Jj9RlGLaPJqAQN_i
 lesson:cafe-decaf||8gkVw2mQZGWe0ncV
 lesson:cafe-cup||OQmJlnrh5RidFvE6
 lesson:cafe-to-go||EI1g54cPTSnfYJ9k
-lesson:gate-zone||WeecyIRaduqnW4Om
+lesson:gate-zone||KgdZChv4LzQE3Udj
 lesson:gate-aisle||hF1iS-2XDMrcfie0
 lesson:stay-front||3xYiVAwE_TtGJrj0
 lesson:stay-card||E_py_20RLo2UR8HI
-lesson:stay-towels||hmxFc95CPqe38u3d
-lesson:rail-platform||ufEMC5SFNuOQcu1i
+lesson:stay-towels||4B44vEnDY95Roc0s
+lesson:rail-platform||tWjEGIUuggOAJz4g
 lesson:rail-ticket||oD0rNbyloBvNEhNq
-lesson:rail-stops||40HuTK76SUO3FZNG
+lesson:rail-stops||PA-UM5wXBBsLH11a
 lesson:road-park||YW2BBK3AG5sYGPlj
 lesson:road-tire||JybWoSO8Qs9LjX7A
 lesson:road-car||Yq2QE_rsK09YAdOE
@@ -193,7 +193,7 @@ lesson:port-sail||djfsZthnnq_GOImY
 lesson:port-island||39s3T0M4Wxhv3MRI
 lesson:route-bridge||q7kUC3iuwC7wHhPR
 lesson:route-distance||6JpreTGxxTpn9F6X
-lesson:route-light||wfP4zHL_oAqLZhfl
-lesson:tour-camera||Jb12up4LilYD4rE0
-lesson:tour-view||bCQG8Nrl0Km5gaJw
+lesson:route-light||077u5OegcA_3H0pw
+lesson:tour-camera||krB24mJ_R1NORBRw
+lesson:tour-view||oJPHIxTcuOqg2VTX
 lesson:tour-guided||o7r24xu0cNllv6yF

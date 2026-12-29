@@ -49,6 +49,9 @@ export function coursePlan(options:Planning,skipBridge?:Set<string>):StudyPlan|u
  const source=new Map<string,Item>()
  const fresh=new Map<number,Item[]>()
  const review:Item[]=[],untried:Item[]=[]
+ // A saved carry decision identifies the old course and the precise
+ // meaning. Its current spelling/meaning can now live in a different grade.
+ const carriedItem=(key:string)=>stage.records.find(r=>r.units.has(key))?.units.get(key)
  for(const base of pool){
   if(base.level!==level)continue
   const senses=base.senses?.length?matchingSenses(base,scope,query):[base]
@@ -66,11 +69,22 @@ export function coursePlan(options:Planning,skipBridge?:Set<string>):StudyPlan|u
     if(!onlyNew)review.push(item)
    }else if(boost)untried.push(item)
    else{
-    const rank=(meta[item.id]?.known?10:0)+(grade===0&&level===1&&!narrowed?(item.band??1):0)
+    const rank=(meta[item.id]?.known?10:0)+(grade===0&&!narrowed?(item.band??(level===1?1:2)):0)
     if(!fresh.has(rank))fresh.set(rank,[])
     fresh.get(rank)!.push(item)
    }
   }
+ }
+ // Keep the original carry button and any unfinished carry session usable.
+ // Only that explicit action may draw outside the filtered grade here.
+ if(carryOnly&&!narrowed)for(const key of stage.carried.get(grade)??[]){
+  if(held.has(key)||keys.has(key)||record.units.has(key))continue
+  const item=carriedItem(key)
+  if(!item||!types.some(t=>useable(item,t)))continue
+  keys.add(key)
+  source.set(item.id,item)
+  if(!fresh.has(0))fresh.set(0,[])
+  fresh.get(0)!.push(item)
  }
  const freshPool=diverseFresh(fresh,target,source,progress.all)
  const tasks=[...new Set(types)]
@@ -110,7 +124,7 @@ export function coursePlan(options:Planning,skipBridge?:Set<string>):StudyPlan|u
   for(const [source,remaining] of stage.carried){
    if(source>=grade)continue
    for(const key of remaining){
-    const item=stage.records[source].units.get(key)
+    const item=carriedItem(key)
     if(!item||held.has(key)||manuallyCompleted(meta,item))continue
     const type=tasks.find(t=>useable(item,t))
     if(type&&unique({item,type}))missing.push({item,type})

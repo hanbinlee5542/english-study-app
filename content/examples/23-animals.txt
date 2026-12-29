@@ -1,35 +1,38 @@
 bull|A black bull stood by the fence.|검은 황소 한 마리가 울타리 옆에 서 있었어요.|다 자란 수소를 말해요. 암소는 cow예요.
 donkey|The donkey carried two bags up the hill.|당나귀가 가방 두 개를 지고 언덕을 올라갔어요.
-pony|My son rode a pony for the first time.|아들이 처음으로 조랑말을 탔어요.|다 자라도 몸집이 작은 말이에요.
-hen chick:chicks|The hen led her chicks across the yard.|암탉이 병아리들을 이끌고 마당을 가로질렀어요.|다 자란 암탉을 가리켜요.|lay an egg 알을 낳다
+pony|Can I ride the pony?|그 조랑말을 타도 될까요?|다 자라도 몸집이 작은 말이에요.
+hen|I see a hen.|암탉이 한 마리 보여요.|다 자란 암탉을 가리켜요.|lay an egg 알을 낳다
+chick|The chick is yellow.|병아리는 노란색이에요.
 rooster|A rooster woke us up at five.|수탉 한 마리가 다섯 시에 우리를 깨웠어요.|영어에서는 수탉이 우는 것을 crow라고 해요.|a rooster crows 수탉이 울다
-hamster|My hamster sleeps during the day.|우리 햄스터는 낮에 자요.
-goldfish|There are two goldfish in the tank.|어항에 금붕어가 두 마리 있어요.|보통 한 마리든 여러 마리든 goldfish로 써요.
+hamster|My hamster is sleeping.|내 햄스터는 자고 있어요.
+goldfish|My goldfish is small.|내 금붕어는 작아요.|보통 한 마리든 여러 마리든 goldfish로 써요.
 squirrel|A squirrel hid a nut under the leaves.|다람쥐가 나뭇잎 밑에 견과류 한 알을 숨겼어요.
 rat|We saw a rat near the garbage cans.|쓰레기통 근처에서 쥐 한 마리를 봤어요.|보통 mouse보다 몸집이 큰 쥐를 가리켜요.
 rhinoceros|The rhinoceros rolled in the mud.|코뿔소가 진흙 속에서 뒹굴었어요.|일상 대화에서는 짧게 rhino라고도 해요.
-camel|We crossed the desert on a camel.|우리는 낙타를 타고 사막을 건넜어요.
+camel|The camel has long legs.|낙타는 다리가 길어요.
 gorilla|A baby gorilla rode on its mother's back.|아기 고릴라가 어미 등에 업혀 있었어요.
-hippo|I could only see the hippo in the water.|물속에 있는 하마만 보였어요.|hippopotamus를 짧게 부르는 말이에요.
+hippo|The hippo is in the water.|하마가 물속에 있어요.|hippopotamus를 짧게 부르는 말이에요.
 crocodile|A crocodile lay still on the riverbank.|악어 한 마리가 강둑에 가만히 누워 있었어요.
 dinosaur|We saw a huge dinosaur skeleton at the museum.|박물관에서 거대한 공룡 뼈대를 봤어요.
-dragon|In this story, a dragon guards a bridge.|이 이야기에서는 용이 다리를 지켜요.
+dragon|Look at the big dragon!|저 큰 용 좀 봐요!
 parrot|Our parrot can say my name.|우리 앵무새는 제 이름을 말할 줄 알아요.
 owl hunt:hunts|The owl hunts at night.|그 올빼미는 밤에 사냥해요.|첫소리가 모음이라 an owl이라고 해요.
 eagle|An eagle flew over our heads.|독수리 한 마리가 우리 머리 위로 날아갔어요.
-swan:swans|Two swans swam across the pond.|백조 두 마리가 연못을 헤엄쳐 건넜어요.
+swan|I see a white swan.|하얀 백조 한 마리가 보여요.
 pigeon:pigeons|Please don't feed the pigeons.|비둘기에게 먹이를 주지 말아 주세요.
-crow nest|A crow built a nest in our tree.|까마귀가 우리 집 나무에 둥지를 틀었어요.
+nest|The bird is in its nest.|새가 둥지 안에 있어요.
+crow|A crow built a nest in our tree.|까마귀가 우리 집 나무에 둥지를 틀었어요.
 seagull|A seagull stole one of my fries.|갈매기 한 마리가 제 감자튀김을 하나 낚아챘어요.
 feather|I found a soft white feather on the beach.|해변에서 부드러운 흰 깃털 하나를 발견했어요.
-paw:paws|The puppy put its muddy paws on my jeans.|강아지가 진흙 묻은 발을 제 청바지 위에 올렸어요.|개나 고양이처럼 발바닥에 살이 도톰한 동물의 발이에요.
+paw|The dog lifts one paw.|개가 한쪽 발을 들어요.|개나 고양이처럼 발바닥에 살이 도톰한 동물의 발이에요.
 octopus|The octopus hid under a rock.|문어가 바위 아래에 숨었어요.|여러 마리를 가리킬 때 octopuses라고 해요.
 jellyfish|A jellyfish floated past us.|해파리 한 마리가 우리 옆을 둥둥 떠갔어요.|끝에 fish가 붙지만 물고기는 아니에요.
 worm|The bird pulled a worm out of the ground.|새가 땅에서 지렁이 한 마리를 끌어냈어요.|땅속에 사는 지렁이는 earthworm이라고도 해요.
 mosquito:mosquitoes|There are too many mosquitoes out here.|밖에는 모기가 너무 많아요.|여러 마리일 때 mosquitoes와 mosquitos를 모두 써요.
-snail|A snail moved slowly across a leaf.|달팽이 한 마리가 잎사귀 위를 천천히 기어갔어요.
+snail|The snail is on a leaf.|달팽이가 나뭇잎 위에 있어요.
 planet|Which planet would you like to visit?|어느 행성에 가 보고 싶어요?|여럿 중 하나를 고르게 할 때 which 뒤에 이처럼 단수 명사를 쓸 수 있어요.
-astronaut rocket|The astronaut waved before getting into the rocket.|우주 비행사는 로켓에 타기 전에 손을 흔들었어요.
+rocket|The rocket goes up.|로켓이 위로 올라가요.
+astronaut|The astronaut waved before getting into the rocket.|우주 비행사는 로켓에 타기 전에 손을 흔들었어요.
 pollution|Air pollution is a problem in our city.|우리 도시에서는 대기 오염이 문제예요.|앞에 공기나 물을 나타내는 말을 붙여 오염의 종류를 설명해요.|water pollution 수질 오염
 recycling|Put the empty bottles in the recycling bin.|빈 병은 재활용 수거함에 넣어 주세요.|recycling이 bin 앞에서 어떤 용도의 통인지 알려 줘요.
 garbage|Can you take out the garbage tonight?|오늘 저녁에 쓰레기 좀 내놓을래요?|미국에서는 garbage와 trash를 모두 많이 써요.|take out the trash 쓰레기를 내놓다
@@ -42,7 +45,7 @@ freezing|It's freezing in here. Can we close the window?|여기 너무 추워요
 foggy|It was too foggy to see the bridge.|안개가 너무 짙어서 다리가 보이지 않았어요.
 stormy|The ferry stayed in port because of the stormy weather.|폭풍우가 쳐서 여객선이 항구에 머물렀어요.
 noisy|This café is too noisy for a meeting.|이 카페는 회의하기에 너무 시끄러워요.|명사 noise에서 e를 빼고 y를 붙인 형용사예요.
-dig:dug|Our dog dug a hole in the garden.|우리 개가 정원에 구덩이를 팠어요.|과거형과 과거분사는 모두 dug예요.|dig a hole 구덩이를 파다
+dig|Dogs like to dig.|개들은 땅을 파는 걸 좋아해요.|과거형과 과거분사는 모두 dug예요.|dig a hole 구덩이를 파다
 kill:killed|The cold killed all my tomato plants.|추위 때문에 제가 기르던 토마토가 전부 죽었어요.|죽는 대상이 주어일 때는 die를 써요.|My plants died. 식물이 죽었어요.
 recycle|Can we recycle these paper cups?|이 종이컵들은 재활용할 수 있나요?
 pollute|Waste from the factory could pollute the river.|공장에서 나온 폐기물이 강을 오염시킬 수도 있어요.|어떤 것을 오염시키는지 동사 바로 뒤에 써요.

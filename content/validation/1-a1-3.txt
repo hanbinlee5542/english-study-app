@@ -19,7 +19,6 @@ base-cloud|클라우드|0|18wdkv
 base-dream|희망|0|1hw0avh
 base-when|할 때|0|1un0fvy
 base-so|그래서|0|nxs5sl
-base-more|더 많은|0|1kmhrdn
 base-second|초|0|1w7dv8b
 base-everybody|모두|0|17k30f6
 base-anyone|누구든지|0|1r8m3fq
@@ -100,20 +99,16 @@ base-americano|아메리카노|0|1n0bl0z
 base-chai|차이|0|1wtpdbo
 base-matcha|말차|0|v5b0jb
 base-cider|사과 음료|0|dpkbq6
-base-bagel|베이글|0|wi8ycs
 base-omelet|오믈렛|0|1iqkq5e
 base-burrito|부리토|0|25r4f2
 base-cheeseburger|치즈버거|0|q8bihm
-base-taco|타코|0|18rnh1n
 base-spaghetti|스파게티|0|1utqamz
 base-dumpling|만두|0|u1e9ei
 base-brownie|브라우니|0|1gdkrws
 base-cheesecake|치즈케이크|0|19gknc8
-base-muffin|머핀|0|5dq3d
 base-croissant|크루아상|0|15c678n
 base-scone|스콘|0|9d8hf1
 base-iced|얼음을 넣은|0|y4nqcp
-base-cab|택시|0|1kci9j8
 base-id|신분증|0|8gvytd
 base-guidebook|안내서|0|121ugkh
 base-cottage|시골집|0|1wct8x5
@@ -141,7 +136,6 @@ base-florist|꽃집 주인|0|191lqfz
 base-hairdresser|미용사|0|17uf318
 base-diver|잠수부|0|1rnu9kc
 base-cardigan|카디건|0|1q7lcmn
-base-vest|조끼|0|1lr1jfh
 base-blouse|블라우스|0|jf3a0d
 base-parka|파카|0|1r7m136
 base-apron|앞치마|0|3v2grr
@@ -216,7 +210,6 @@ base-jug|물병|0|tytcvi
 base-teapot|찻주전자|0|1aamq6j
 base-tablecloth|식탁보|0|82enta
 base-bunch|송이|0|1jolx5d
-base-pudding|푸딩|0|1qw6hh1
 base-barbecue|바비큐|0|xu32of
 base-brunch|브런치|0|1woa3is
 base-dorm|기숙사|0|pva0r4
@@ -238,13 +231,10 @@ base-spanish|스페인어|0|1p7712s
 base-spanish|스페인의|0|14nd5lz
 base-arrow|화살표|0|1ep8d7a
 base-bookshop|서점|0|4zs0zu
-base-dancer|무용수|0|1a68qf4
 base-handball|핸드볼|0|ozobn2
 base-rugby|럭비|0|18qc4pq
-base-boxing|권투|0|17y9hia
 base-karate|가라테|0|ln4dh7
 base-taekwondo|태권도|0|cz22y5
-base-judo|유도|0|8zj0r
 base-climbing|등반|0|1bqcjyz
 base-skier|스키를 타는 사람|0|1855z8l
 base-skater|스케이트를 타는 사람|0|p31tg2
@@ -261,8 +251,6 @@ base-kilogram|킬로그램|0|1hv6cct
 base-million|백만|0|16lqxmy
 base-eleventh|열한 번째|0|xz8885
 base-twelfth|열두 번째|0|8sijr
-base-bun|둥근 빵|0|1h258le
-base-cupcake|컵케이크|0|c1rjwq
 base-supper|저녁 식사|0|1lyzqyo
 base-teacup|찻잔|0|12awjdt
 base-pretzel|프레첼|0|788tws

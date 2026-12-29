@@ -25,12 +25,17 @@ def checked_rows(plan):
     return rows
 
 
-def check_upgrade(old, current):
+def check_upgrade(old, current, examples=()):
     original = {key[1]:key for key in old}
     latest = {key[1]:key for key in current}
     if len(latest)!=len(current) or len(old)!=len(original):
         raise ValueError("duplicate voice ID")
-    missing = sorted(set(original)-set(latest))
+    missing = set(original)-set(latest)
+    for name, sha, key, replacement in examples:
+        if name not in missing or original[name][0] != sha or not original[name][-1].startswith("us4:") or \
+                "|" not in key or replacement not in latest or not latest[replacement][-1].startswith("us4:"):
+            raise ValueError("invalid example replacement " + name)
+        missing.remove(name)
     changed, skipped = [], []
     for key, r in original.items():
         if key not in latest:
@@ -40,7 +45,15 @@ def check_upgrade(old, current):
                 changed.append(key)
         elif not latest[key][-1].startswith("us4:"):
             skipped.append(key)
-    return dict(missing=missing,protected=changed,notUpgraded=skipped)
+    return dict(missing=sorted(missing),protected=changed,notUpgraded=skipped)
+
+
+def planned_changes(old, current, plan, candidate):
+    examples = plan.get("examples", []) if not candidate.get("preview") else []
+    if examples or candidate.get("examplesHash"):
+        if candidate.get("examplesHash") != digest(examples) or candidate.get("replaced") != len(examples):
+            raise ValueError("retired example plan has changed")
+    return check_upgrade(old, current, examples)
 
 
 def run(flow):
@@ -95,8 +108,9 @@ def run(flow):
     put(flow.home/"issued.json",dict(catalog=plan["sha256"],checksum=chain.hexdigest(),counts=counts,
                                      bytes=size,files=files))
     if plan.get("candidate"):
-        current = checked_rows(read(local(plan["candidate"])))
-        issues = check_upgrade(before,current)
+        candidate = read(local(plan["candidate"]))
+        current = checked_rows(candidate)
+        issues = planned_changes(before, current, plan, candidate)
         put(flow.home/"reports/guard.json",issues)
         if any(issues.values()):
             raise RuntimeError("missing or changed protected clips")

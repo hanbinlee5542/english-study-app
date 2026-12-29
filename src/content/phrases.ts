@@ -68,7 +68,9 @@ export function indexPhrases(bank:Item[]){
  for(const item of bank){
    if(item.level!==2)continue
    phrases.set(item.en,item)
-   if(item.pattern)continue
+   // A free combination such as "a red ball" still has three separate
+   // dictionary links, even when it has its own introductory exercise.
+   if(item.pattern||item.id.startsWith('base-intro-'))continue
    for(const spelling of [item.en,...(phraseForms.get(item)??[])]){
     const parts=spelling.toLowerCase().replaceAll('’',"'").split(' ')
     if(!expressionIndex.has(parts[0]))expressionIndex.set(parts[0],[])

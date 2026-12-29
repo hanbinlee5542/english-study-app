@@ -1,4 +1,4 @@
-@1 3 취미 명사
+@0 3 취미 명사
 crown|왕관|The king has a gold crown.|왕은 금으로 만든 왕관이 있어요.|왕이나 여왕이 머리에 쓰는 반짝이는 장식이에요.
 @1 2 일상 명사
 fishbowl|둥근 어항/작은 어항/어항|I see a fish in the fishbowl.|어항에 물고기 한 마리가 보여요.|작은 물고기를 키우는 둥근 유리그릇이에요.

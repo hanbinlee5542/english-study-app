@@ -1,13 +1,13 @@
 base-earache|귀 통증|yH_ObQNys8UDh0Q6
 base-muscle|근육|Qz9krTVpOPgIKofr
 base-height|키|7y2Y6KkrKoz2jR0M
-base-height|높이|ZhjlYDnoy5YFKtPj
+base-height|높이|Oamb1gu5U5kTGCt5
 base-breath|숨|6TA5IIxffenxxOeq
 base-illness|질병|J2pW944soAU7QaXv
 base-emergency|응급 상황|edSUcSGL9RkNkTy1
 base-diet|식단|PZoubtD7olW71oRd
-base-dream|꿈꾸다|vN_w-OVjeFUK0yk1
-base-temperature|기온|dhn_D4KOokYWdKNI
+base-dream|꿈꾸다|fKmuT4OS89GS_Nr-
+base-temperature|기온|XrOKzDILEOTsYU_r
 base-temperature|온도|bumRsPppSd-NdnZ4
 base-mask|가면|v5IE2I503btRvvfS
 base-burn|타다|052KA6WTUgWTs5yN
@@ -15,56 +15,55 @@ base-burn|태우다|Et3MKa-8YEo7qQdp
 base-cover|덮다|gybAzDZm0FoJKWK6
 base-cover|표지|t1K6AkEaCiJDrUMG
 base-pale|창백한|Ny6hU1wv7oauNE1K
-base-deaf|귀가 안 들리는|lLg-eu1R8lZS5RwA
-base-alive|살아 있는|E4ej_7BryFtnptin
+base-deaf|귀가 안 들리는|Zjq299-rYtQCT-ZJ
+base-alive|살아 있는|FyrJsF6R9-UJz8_W
 base-dead|죽은|SCa__QkQLUgj1BHX
-base-unhealthy|건강에 해로운|0nVHxpUw8APX2dU7
-base-upset|속상한|oyxtllFKEE9B-H7N
+base-unhealthy|건강에 해로운|4mBWcDzAwwA1DtTX
+base-upset|속상한|7CgH0wY-5E7f71zU
 base-birth|출생|IDiz6zV_K43vIIFY
 base-death|죽음|M5yQpJyk9KmaPYEX
 base-mark|표시하다|gAZUMkshZYRIyhhw
-base-care|신경 쓰다|7m-oyIIh4iegXCfW
+base-care|신경 쓰다|8XEro6oRxdvAaHZ-
 base-care|돌보다|kUj4Vvpf20ulF5xU
 base-daylight|햇빛|XWQd6D_hdkvoIyg_
 base-scratch|긁힌 자국|6GOrBo1mMHGTShBq
 base-serious|진지한|OEFcRCcBNLBfnyw4
 base-mind|마음|7A8qPeElyFuuhCW4
-base-mind|꺼리다|0mdZCc91_PafVGi2
+base-mind|꺼리다|ppvteW9xhBgyhSos
 base-fear|두려움|-c_uBMtEehJWNr24
-base-fear|두려워하다|XMZN7eKRWYWYJv2o
+base-fear|두려워하다|ki13dIqf-ILW2oyX
 base-surprise|놀라게 하다|mZhGasRHg-MfsYQE
 base-anger|분노|ZDap_QkzLmI7jN93
-base-kindness|친절|_ywLUHrGjkfhiLZM
-base-secret|비밀의|5DudbHNS_D7v_Smi
-base-hug|껴안다|-KzbvXyO2IkxP5xH
+base-kindness|친절|BDwgPRDm7T83ElB1
+base-secret|비밀의|ss4MHwmpvBJkPOfs
 base-chance|가능성|mamIAQKUOa0QdIfQ
 base-trust|믿다|1YLmwwprMF5WUa5h
 base-scream|비명을 지르다|iHRZz5sgqThXd_Ub
 base-fight|싸움|HwW5jS-h1Zd7Yioe
-base-crazy|열광하는|PWLvQr3gjI4bIalw
+base-crazy|열광하는|yLHGY99mPsq8YSEZ
 base-crazy|말도 안 되는|Qqg7ah8_5WBd6CH_
 base-stupid|어리석은|gRr__jVQF0tEK4Y5
-base-unlucky|운이 없는|ADcE1eBmveFtBk2D
+base-unlucky|운이 없는|FrCL9ud-7xvRxrl8
 base-loving|다정한|LXiz0QCgnIZPQqNz
-base-terrible|끔찍한|li55cQ111hpIw8D_
-base-pleasant|즐거운|7nU41DSjmnNOCUYP
+base-terrible|끔찍한|-CJT05Xs1zWHfXrX
+base-pleasant|즐거운|hFFC_oz5u5EIoSTE
 base-pleased|기쁜|xFk3Hlib9EhBpN8b
-base-social|사교적인|baOqGgJf4lcsImo2
+base-social|사교적인|h7WnbZ9fG4JO4Nve
 base-that|라는 것|PvHWAjw8_3XAMDyo
 base-all|모두|u7xx1S1XA9e0pui-
 base-so|~하도록|nb2jJYRHc7z0pu9Z
-base-one|것|4KDQ7rG1z_IWmTH2
+base-one|것|vMionyaXcSHIu3_8
 base-one|한 사람|gSeTB7ZKjrovcCPy
 base-anyone|아무나|JLpeJ03XCJLcfiSt
 base-another|또 하나|Hahm0-RqU0b1drbD
 base-another|또 다른|rYl07x6tECKOPtg3
 base-other|나머지 하나|1B0n5Qz5Hrw-Hg4n
 base-most|가장|E5K1lWAniIec9uts
-base-most|가장 많은|phlnc0fc5tAbxxY1
-base-must|임에 틀림없다|cm8s44msxmBIj-rc
+base-most|가장 많은|xkJ2MLkukmjTny8D
+base-must|임에 틀림없다|cvHjWdB7pZRtnvVf
 base-could|해도 될까요|w2cShBfXKJ8i4C_4
 base-could|할 수도 있다|66v-o_qDqLWP3n5Z
-base-should|할 것이다|XPTTrmXhqsucU8y5
+base-should|할 것이다|Ce6MTOSh5JqubUOV
 base-would|해 주시겠어요|-Mj2nTS8fDBAJ3Ar
 base-would|하시겠어요|f3nyRJ5G9Dtz2Xac
 base-about|막 ~하려는|LsG_KKMIwoNQNycD
@@ -77,22 +76,22 @@ base-off|에서 떨어져|uiLZTWJLkqL2H4Ng
 base-either|둘 중 하나의|3aVwRHopP0SdxgDh
 base-either|둘 중 어느 한쪽이든|o6HebbaijRgmuI9v
 base-neither|둘 다 아님|2y8ejjyn0Gmjb7_6
-base-neither|둘 다 아닌|27bmWCGgpk-gf6cr
+base-neither|둘 다 아닌|fAdt63rb5ghBs61J
 base-neither|둘 다 하지 않다|NicF2YTBY89I2Qeh
 base-several|몇몇의|sT22SJllSZKeEy9C
-base-whatever|무엇이든지|rnZ5cl1ARjTEzSyP
-base-underneath|바로 밑에|2vsAqa19Qjttwv-K
+base-whatever|무엇이든지|2fvL3NN-mERO8kKI
+base-underneath|바로 밑에|OcbjTeefWA0xl7NC
 base-against|반대하여|3QZfuevcuE3bTWMX
 base-against|기대어|jp6NOjTuIQasUr7I
-base-against|맞서|SDSF2iFip40vdQFl
+base-against|맞서|FdSwbi04BKaJJlAp
 base-among|사이에|1lGXHTPbQ47qsG7m
 base-opposite|맞은편에|FwOBDwcqmvQaGYlZ
 base-beyond|너머에|qUomweZnVW173sF1
 base-past|과거|QxvQTRbtFKU68hHn
-base-throughout|내내|ZvWf8k3bUI8rp4EZ
+base-throughout|내내|zXWJDa6KX2gnbAtp
 base-toward|쪽으로|0LI_VBC07HYUu7ug
 base-onto|위로|Oj3GkCWzDgSwOhIv
-base-except|제외하고|w4vykDlIFtmEPoc3
+base-except|제외하고|JWIFi8O2urB69ZDR
 base-since|한 이후로|DoUAU44p0HelW7dO
 base-since|이므로|6AkTch4aCu5oLemB
 base-within|이내에|pEMn95SZwPpLKl04
@@ -101,31 +100,31 @@ base-as|하면서|T1BXXcZre343SOKw
 base-as|이므로|3oYzVRjEb1X4Ox2a
 base-as|~만큼|JuHsFX5PvRS13Zbu
 base-upon|위에|LnyGiC8Ju-sgGqMF
-base-per|마다|aKEGl_2c-3kTIIo4
+base-per|마다|5jVuQVkJyvxdt3aE
 base-although|비록 그럴지라도|XIk3oGh1bJmKSkoq
-base-though|비록 이지만|x1RZlCYGkbJ7jmK1
+base-though|비록 이지만|urPDuaLb5gs31Gb6
 base-unless|하지 않는 한|hYJRmj2YfcREjOrI
 base-whether|인지 아닌지|r-loyhpoZqnFDIXR
-base-whenever|할 때마다|h55PssQeGTLaKzOc
+base-whenever|할 때마다|KNJa-M9ON9U7uGXE
 base-wherever|어디에서든|W58TMR74ZAGcIXUv
 base-might|일지도 모른다|KUyYgHlw5e76WMvx
 base-shall|할까요|Adr_CdNw20nd8VRg
 base-such|그러한|pVo-mijMhJHUngOK
 base-less|더 적은|dOdC_E_uwXTLeZD-
 base-less|덜|8I6ZPC03jEGhcWWc
-base-least|가장 적은|ikFhAYqek97qaeuu
-base-earth|흙|1InG9c_V-_stp0dA
+base-least|가장 적은|VtfSHi_7Yc-9Gx7H
+base-earth|흙|YxnOk5qTIjfjmPHh
 base-forest|산림|oePcA4cm4-EhgWFW
 base-gray|흐린|dvjqY1sy868K7nzp
-base-environment|환경|0WgB6LYE82S2e5KU
+base-environment|환경|yXj44Uv4CRahf3RK
 base-climate|기후|TpCEV-sJbBoJ9TmK
 base-shade|색조|SlbPqJMHqd2OYtM2
 base-raincoat|비옷|iHM_WTGOM_NiQ6I6
-base-surface|표면|3LfkfoL0bOMsjOlA
-base-woodland|삼림 지대|RekMpEfmuyYqucbE
+base-surface|표면|vw67FihJQgALhwEk
+base-woodland|삼림 지대|QP5U-4BOE3P9AYjk
 base-trunk|트렁크|P7JfmyIJ-SQEUwCT
 base-trunk|코끼리 코|HHBNrOp90ymVzCgI
-base-wildlife|야생 동물|qQviulKrWFRTfhEj
+base-wildlife|야생 동물|3raBAWHJKPKHSDqa
 base-calf|종아리|uz5Bk6n-IE3gUBMd
 base-goose|기러기|TtOzot8x8SKjdqF-
-base-horn|경적|yXhm7J9qkFzQ4C_r
+base-horn|경적|cNvxWFUG1hbmKCm7

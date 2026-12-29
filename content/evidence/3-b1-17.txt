@@ -1,22 +1,22 @@
 base-key|비결|JI9Sq7Ki4KqGG_jR
 base-take|차지하다|weNh6mx8HjVzHUk5
 base-lie|놓여 있다|rdAsLkTB9B8rceak
-base-dip|찍어 먹는 소스|qmVp2uCZJQLSIdgm
+base-dip|찍어 먹는 소스|1WoUaUS0YO_0Bvlw
 base-microwave|전자레인지|V4-sqZDc5Et2RObD
-base-peel|껍질|o1VfYJe6GkXT_kDW
+base-peel|껍질|oU4OkayoLZcPYGBo
 base-refund|환불하다|T2QlmpQp42ShAKyE
-base-method|방법|mo1uNRAAbdKjefOa
-base-description|설명|kBoejMpAzuB2dRxH
+base-method|방법|lZAUUsk4Oo5F43No
+base-description|설명|g8tBZngqffRoWnvK
 base-explanation|설명|gz65M9FIwmj8mcuR
 base-scale|규모|1SeQ_NT6vEWYoTem
 base-apply|바르다|k_k9xhKjFLiqzb5h
-base-disagree|의견이 다르다|BgwtzXCNGg4iFcBT
-base-accurate|정확한|lTtruSjPHW74FKxb
+base-disagree|의견이 다르다|DCysE4c_t3rOCcIK
+base-accurate|정확한|POYqCoyU35SpiQnw
 base-logical|논리적인|1bSRH-8Y29Dnb_B9
-base-effective|효과적인|w7423CJoUNpICPg7
+base-effective|효과적인|zvr5RXnkSEcShJQE
 base-trade|교환하다|J9g_MEtehY5LUg_s
 base-occupation|직업|ekRItFM5n02xx-6B
-base-require|요구하다|REbkY8Z7CjxcNKC2
+base-require|요구하다|SCrjLz0t5NaEgC9z
 base-operate|운영하다|F4Eh4rHnZ7zXqOX7
 base-former|이전의|kdGZJZIcnkcc0PaJ
 base-resource|자원|k3ojTr0n8Gb-di0t
@@ -24,72 +24,72 @@ base-bug|가벼운 질병|jH1f9276lp79yDHr
 base-reset|초기화|UMvNxZoKN9xgrwzx
 base-prevent|예방하다|VVf2VuYh-Aym7uhN
 base-palm|손바닥|8ZrEWP2lx7WpyZSb
-base-treatment|치료|IZptZMI29AdBOKzb
-base-bleed|피가 나다|_I-dK4GZxkT2HC3T
-base-depressed|우울한|yaZ5OL9gMIeZqJ03
+base-treatment|치료|qK4WskjgN5fV0ZiW
+base-bleed|피가 나다|XCm_OPwZYQvvNHhj
+base-depressed|우울한|jhXBFeFNFBK59sqJ
 base-must|했음이 틀림없다|-OA5Tf77JWCqknIC
 base-flood|침수시키다|jzQSNvJ8aTKPAPOL
-base-ranch|목장|uj_WCOlf857xE_UC
-base-clay|점토|nVV3Zk_2fMjmu7o4
-base-gasoline|휘발유|LNiNjwxg41Uy5nUN
+base-ranch|목장|XtW3MMdiUC5tItEu
+base-clay|점토|jHyb_ABv14pmEfMS
+base-gasoline|휘발유|2QqY0im9SuM3UIGz
 base-moose|무스|tUHoF5ZSdhcbGJ2N
 base-rhino|코뿔소|wdng6y0hlIaU8QRm
 base-claw|발톱|hcIOz4j3MkATaD4n
-base-cactus|선인장|IRslBlK3vahzlf6Y
+base-cactus|선인장|A7B80XAMqvPHvc7R
 base-polar|극지의|JZMnFGncECPevILN
 base-damp|축축한|DRw2w2PWj_AS8wEg
 base-silent|조용한|isBvj5W-jhgwgZ2i
 base-celebration|축하|whJRQ99tGiAArj39
 base-case|사건|ZaIpc4mW7nDnk0Ln
-base-announcement|발표|HpMF6s3GpnKcXhMB
+base-announcement|발표|gNH_J7hS5IaalvIP
 base-warning|경고|EaI8nPU9oDjQYEks
-base-obey|따르다|HTgwYk_-xqcBLOq8
-base-thread|글타래|91r9kLYvLIgZAiTF
+base-obey|따르다|Cs6cwpVpiSL5pEDk
+base-thread|글타래|Z9SxG1fcAKKQ_LYy
 base-entire|전체의|bNwWMW46j-R8l__E
-base-mad|제정신이 아닌|d41u_0mL8_f-JB2Z
-base-fake|가짜|yxL20XO3NgwHwP_Z
+base-mad|제정신이 아닌|SGcnNzNxhcFjZ3gP
+base-fake|가짜|Db0wWGqX3A36KBhP
 base-trustworthy|믿을 만한|Fu_ZWJIAUMt9wm7w
-base-uncover|드러내다|YRzAAvJQFMPvu_IR
-base-irritate|짜증 나게 하다|30YtZOgSyAwbo7Y1
+base-uncover|드러내다|XXq8cftJ8ZSlsow2
+base-irritate|짜증 나게 하다|dyN2OmbbGAtuF2cs
 base-rebuild|다시 짓다|HWGt3-9Nt5R4GstH
-base-furnish|가구를 비치하다|55DtUOdziLXJwbJ_
+base-furnish|가구를 비치하다|aMGs8ZGnwNRLK4XE
 base-archaeologist|고고학자|oVGpIJSQnkSWG-lR
 base-sweltering|푹푹 찌는|RVU0Kte3vCtxVky6
-base-panel|심사단|rmD3VIANnN5MHYr3
+base-panel|심사단|huQPzrpdhHZX_cQj
 base-reseller|재판매업자|f84btl0kv_rrjXZx
-base-retention|고객 유지|lqCS9y5FSymRTVrY
-base-handling|취급|C-k0DUi5Izo1kfSP
+base-retention|고객 유지|3XWSM8-s4ROHyBz_
+base-handling|취급|dnLDWoHbF0GHmnFu
 base-brooch|브로치|jmiutKSJX-DZV24D
 base-clasp|걸쇠|EHmG971oNZ2QRFJZ
 base-unisex|남녀 공용의|u9XVYvuEKODbveQq
-base-motherboard|메인보드|LHbwyBTk20gHAO1O
+base-motherboard|메인보드|W2o_XoPpgMSiAfdC
 base-joystick|조이스틱|DCe5HEoePLzgqxdj
 base-lens|렌즈|rkyjBWUgZCfu5eAM
 base-personalization|개인화|WxD_CsHBBlm3vvRn
 base-redirect|다른 곳으로 보내다|kP0Pd5R3jHdaAoGH
-base-prompt|신속한|IjP1-iM8h_TfPb4v
+base-prompt|신속한|bKQ9rqjQ73yEyC9Y
 base-decode|해독하다|Vz_HnPj6cpUxwAZv
 base-override|우선 적용하다|Qk3l_zhmfAEQphNR
 base-reorganize|재구성하다|FxdpP1AsXm2Uv_1V
 base-automated|자동화된|LPtTgjgYrYSkn9Kz
 base-downloadable|내려받을 수 있는|ntxLPc8z39ORHuPu
 base-multiple|다수의|JIFFoKEyt0JQKPVj
-base-residency|거주|WXWrVdPKroRNvIqD
-base-tolerance|관용|Ne9H-87I1IggkUJY
-base-publicly|공개적으로|htCU48PMrAvtPmfS
+base-residency|거주|AgQ7YPCbVqoX5oOo
+base-tolerance|관용|9EPcaPjZLV4Md5kK
+base-publicly|공개적으로|8V9TVZ6dNmuWBSW6
 base-lease|임대차 계약|udk6IH4ScVAPpKfC
 base-setup|준비|w2EaMzffJ_HRMScW
-base-blizzard|눈보라|3Yt5dxcuYIA9z7ZP
-base-scorching|찌는 듯이 더운|-__9fxhywZIoftv8
+base-blizzard|눈보라|BxxkX_USDXX8kpPr
+base-scorching|찌는 듯이 더운|q6LqB2dUA1dynPGM
 base-mudslide|산사태|qElQUz2U8s-v4Ofg
 base-thorn|가시|AdJIIbmTG4fSa2Jl
-base-willow|버드나무|IGF9QOUfkkIo4Gt9
-base-firefly|반딧불이|RMhd3iRlq13CoDWI
-base-hammock|해먹|30xeoea3CPweoXuX
-base-mow|잔디를 깎다|1v5JT4Ev5KZmMGrZ
+base-willow|버드나무|kY5j-iXelWxOYHMz
+base-firefly|반딧불이|6yLzqJsD-SDO4FLm
+base-hammock|해먹|y23LmSvQ5Hz7E-mA
+base-mow|잔디를 깎다|Q-LnRbUfoLH7VUH9
 base-shed|창고|viLk1bvZNh3myFV1
 base-rim|가장자리|ohkl-6Ur6OGwaisW
-base-whip|거품을 내다|V2bFadBgUo6dwy49
+base-whip|거품을 내다|BM8qcAbPjDi96krS
 base-marmalade|마멀레이드|NOtTppfx0c3eEX21
 base-cluttered|어수선한|XiRkTRrvpJuZRfQ0
 base-banister|계단 난간|bp7sruonIVRJDSoG
@@ -97,23 +97,23 @@ base-ornament|장식품|GmJC60j4XHxE8K89
 base-rust|녹|_rjgDqGHGxdiLHHj
 base-frequency|빈도|e5M_5OA4gWSTUsDv
 base-brass|황동|qGlsuWi_ZpIhAftu
-base-twenties|20도대|TK6nKhuS5-9srzdS
-base-thirties|30도대|q4sa_7nGAYeBBBh3
+base-twenties|20도대|rJFNUPJjvulI6QWy
+base-thirties|30도대|pM94JO7d4OUZAHD5
 base-eighties|80도대|3N0qQkw9nbmB788A
 base-beneath|~ 아래에|RZ5X7ohfg3AxPoxu
-base-poke|쑥 내밀다|_JeoNRrhq8r4XuzF
+base-poke|쑥 내밀다|PePNPKgGbmQes43_
 base-tilt|기울이다|bi6m470Seh389ruj
 base-timing|시기|IEXqQwRv-MQT9uad
-base-windowsill|창턱|DlhvqYL1wCoUNB8T
-base-woodcutter|나무꾼|epYLwzNah3RQj9t_
-base-gum|잇몸|pekvpIpUhfBlvikD
+base-windowsill|창턱|WkDOUaoAuTqVZu9I
+base-woodcutter|나무꾼|4IGCRBWUog3yQ6sm
+base-gum|잇몸|yhde6wrgkeXdUwfu
 base-acoustic|전자 증폭을 하지 않는|mHwMVoHQkw4iGXoE
 base-lacrosse|라크로스|GhMwpY5c8Eu3A7Fk
 base-lineup|선발 명단|R2bEY07wI28412hk
 base-substitution|선수 교체|O08oXPWFMrOfYaNt
-base-tackle|해결하려고 노력하다|NpNJsNSoNQ-6AgY1
-base-yearbook|졸업 앨범|kDPjEzdJ6CG-I4ag
-base-suffix|접미사|rt9EojhVzI0wBaRQ
-base-preposition|전치사|eWKiBgI9oMPVxwmH
+base-tackle|해결하려고 노력하다|t1bBKf-zSgiQ4Tk2
+base-yearbook|졸업 앨범|P-yDPgqJqiGodAE2
+base-suffix|접미사|ciilvFNS40lWHLQM
+base-preposition|전치사|2rj6IXK35ONtpoeS
 base-hatchback|해치백|CZ0htUV_kcVMSs3C
 base-taillight|후미등|ktNwFvJGcPC74E1g

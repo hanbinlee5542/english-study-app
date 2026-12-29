@@ -15,7 +15,7 @@ from collections import Counter, namedtuple
 from contextlib import ExitStack
 from pathlib import Path
 
-from guard import checked_rows, check_upgrade
+from guard import checked_rows, planned_changes
 from ledger import Ledger, digest, exclusive, file_sha, packed, put, read
 from voice import file_for, group, local, SCRIPTS
 
@@ -23,15 +23,31 @@ Proof = namedtuple("Proof", "sha path receipt flags")
 EMPTY = ""
 
 
+def python_source_matches(path, expected):
+    """Python reads LF and CRLF as the same source, including in string literals.
+
+    Only allow an exact file or a uniform Git checkout newline conversion.
+    The original digest is still part of each signed batch dependency.
+    """
+    raw = path.read_bytes()
+    if hashlib.sha256(raw).hexdigest() == expected:
+        return True
+    lf = raw.replace(b"\r\n", b"\n")
+    crlf = lf.replace(b"\n", b"\r\n")
+    if b"\r" in lf or raw not in (lf, crlf):
+        return False
+    return hashlib.sha256(crlf if raw == lf else lf).hexdigest() == expected
+
+
 def model_rules(task, rules):
     if task.startswith("check-"):
-        if (rules.get("version")!="triage-1" or rules["inspection"]!=file_sha(SCRIPTS/"batch/hearing.py")
+        if (rules.get("version")!="triage-1" or not python_source_matches(SCRIPTS/"batch/hearing.py", rules["inspection"])
                 or rules["speeds"]!=[.9,.65] or not rules["asr"] or
                 rules["asr"]!=read(local(".local/voice-inspect/model/index.json"))["files"]):
             raise ValueError("stale clip checks")
         return
-    if (rules.get("engine")!="offline-clip-1" or rules["ipa"]!=file_sha(SCRIPTS/"ipa_voice.py")
-            or rules["render"]!=file_sha(SCRIPTS/"render-voice.py") or not rules["model"]):
+    if (rules.get("engine")!="offline-clip-1" or not python_source_matches(SCRIPTS/"ipa_voice.py", rules["ipa"])
+            or not python_source_matches(SCRIPTS/"render-voice.py", rules["render"]) or not rules["model"]):
         raise ValueError("stale renderer")
     meta=read(SCRIPTS/("voice-model.json" if task=="make-korean" else "ipa-model.json"))["files"]
     expected=set(meta) if task=="make-korean" else {
@@ -244,7 +260,7 @@ def run(plan, stage=False):
         raise ValueError("voice plan targets a different previous edition")
     base=checked_rows(issuer)
     after=checked_rows(candidate)
-    changes=check_upgrade(base,after)
+    changes=planned_changes(base,after,issuer,candidate)
     if candidate["preview"]:
         changes.pop("missing")
     if any(changes.values()) or len(after)!=candidate["links"]:
@@ -267,6 +283,7 @@ def run(plan, stage=False):
             if not version or key not in proofs or "reported" not in proofs[key].flags:
                 problems.append((key,"unexamined feedback"))
         report["missing"]=len(problems)
+        report["replacedExamples"]=candidate.get("replaced",0)
         complete=not problems and not aliases and report["linked"]==report["total"]
         if complete and stage:
             with exclusive(cache):

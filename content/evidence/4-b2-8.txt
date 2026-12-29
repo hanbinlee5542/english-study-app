@@ -1,5 +1,5 @@
-base-encrypted|암호화된|xlym-WNDoIVR7SMc
-base-generic|일반적인|czJn5IKlb_lYezCL
+base-encrypted|암호화된|kzDk4PuB4Ih-Mu8J
+base-generic|일반적인|Yygvs_8sKx-aB33K
 base-incompatible|호환되지 않는|hNW3aUE1m8IglsGu
 base-resistant|잘 견디는|NoQgWRCJBc3q9z8o
 base-statistically|통계적으로|WzoJPE6XxOpxsQKf
@@ -10,7 +10,7 @@ base-fundraiser|모금 활동가|fM7DlcClJBhQsmw_
 base-commissioner|위원|QdSBGh5wydP5tll2
 base-ambassador|대사|UmEFJjO-_2pEfQiO
 base-diplomat|외교관|yrwDJuPZvTeSoW8Q
-base-nominee|지명자|g3FWFn6CDZcXs0Vm
+base-nominee|지명자|_cdwOegPMRkI7VyF
 base-electorate|유권자 전체|XUV_wVDq1WQ_jFQF
 base-referendum|국민 투표|uh5sKG72W3wroVqY
 base-turnout|투표율|U-220_ZAWJbgvORd
@@ -18,10 +18,10 @@ base-constitution|헌법|qG69GzBSa6tPvQSL
 base-regime|정권|SoKODnPyX72AZrxF
 base-ideology|이념|1Vv-Z3ayqZW-9LSe
 base-dynasty|왕조|ve4w2UPeGP_nP6bF
-base-monarch|군주|ynQlNuR8VHEJSfo8
-base-reign|통치 기간|-a-7_Ixcif0aqVAl
+base-monarch|군주|mByp3gEZJYa9yORH
+base-reign|통치 기간|jb41Y9MR3nYyD-Ug
 base-invasion|침공|NeSSZMqpE_2TOcFa
-base-veteran|참전 군인|xjX1JCWIlrnv6LmC
+base-veteran|참전 군인|Vpz3we5jjNvGx_xH
 base-civilian|민간인|SVQeuXScZX-McuO9
 base-perspiration|땀|bSQCkBakWDVd0Dtz
 base-stiffness|뻣뻣함|arjNmI4bGoXod8fi
@@ -36,22 +36,22 @@ base-offended|기분이 상한|H8KFDILLO3sjD9z0
 base-inadequate|부족한|Uv9pmO7KTucdvF5k
 base-perceive|인식하다|zwCupCoM24z3PyhM
 base-disrespect|무시하다|chzzWhad1dS8MqTA
-base-sympathize|공감하다|c-zFanEDbjkHG3jL
+base-sympathize|공감하다|m-pMuxLgUrtTHYXH
 base-emotionally|감정적으로|HetFyNFpjgw4lCUo
 base-physically|신체적으로|GxBDSraxG7QVS-sI
 base-mentally|정신적으로|GnxuIpfQ-qT9pnOI
-base-positively|긍정적으로|ZKmHHzuMri1F25eP
-base-negatively|부정적으로|3b_wfyAzU-sUnV5O
-base-unexpectedly|뜻밖에|jHMmwkcnnjDeI3zM
-base-remarkably|놀라울 정도로|LBicGbrjy7p_4l4r
+base-positively|긍정적으로|4-LaC1ujQi0fM4kG
+base-negatively|부정적으로|Pn-rMvL6kaLa2QNR
+base-unexpectedly|뜻밖에|UF7KzpB6sWEPmDvy
+base-remarkably|놀라울 정도로|dZ3AdU62qoFcCZ4K
 base-barely|간신히|NnD4B7W4vtZBA1ha
 base-unfairly|부당하게|ZhEqriqx6ZNTlIy1
 base-subsidy|보조금|SxgHUulpkCe3uhC1
-base-settlement|합의|t8WwaL4wyS-6Zr6N
+base-settlement|합의|zA47VkYEbrv_LIzW
 base-parole|가석방|57SjOjEy1ot_nmtG
-base-murder|살인|hxBgOLKojUBzIU9K
+base-murder|살인|uVL7FK28pxThfjd5
 base-convict|유죄를 선고하다|kLbwm8jCYabsx6FN
-base-detain|구금하다|AJ0hrc9b2pMJicof
+base-detain|구금하다|-lPmkUBEU3-kbSL3
 base-kidnap|납치하다|_KRdF3qRhYQmMtFM
 base-civil|시민의|mdg42sRhz1yBjBBd
 base-provincial|지방의|Oh-K4sXJs8sih4aS
@@ -69,46 +69,46 @@ base-outlook|전망|44LMOvbJr5tiohv1
 base-legalize|합법화하다|686nQfk1CXce2UcM
 base-repay|상환하다|V1-LbjrKiyNqcM8u
 base-pledge|약속하다|ZHP-UhSOGH5C7zR4
-base-mass|대규모 집단|Ztj81HJsjJkYORJa
+base-mass|대규모 집단|dSuYhx90Soj6E4lW
 base-innocence|결백|oZEiNvFRwfL7qMm6
 base-spike|급증|qipUelP71lLSFo0W
 base-lease|임차하다|24cb7XOGxRUrTAKx
 base-dramatically|극적으로|wlBaYqISz8S5tbYQ
 base-primarily|주로|Jkt8x-2r1oboV_BY
-base-relatively|비교적|vU_XToNJfbLKPxS6
+base-relatively|비교적|c7tBWm-vcpjyVA1V
 base-widely|널리|3d-ppe9OVos75ygv
 base-confession|자백|xdzTD6AcaREbhV1u
 base-absenteeism|잦은 결석|3xJ2xLToz7XSufs1
 base-longtime|오랜|Sgb5XcDgp3MGat0l
 base-consultancy|컨설팅 회사|6iMBkPSW32eoCN7F
 base-economist|경제학자|QPEFXnsBQc6Kc6lt
-base-observer|관찰자|5uYlA4IyUILkL7gn
-base-accountancy|회계 업무|E3y5Z5tnbLaZoVXm
+base-observer|관찰자|cQiWEyXI3Ycy8Lo2
+base-accountancy|회계 업무|XvJJz89kQW84utL2
 base-beekeeper|양봉업자|_5Lw3GheJw6MGykn
 base-brewer|양조업자|5pFLuYmy95Yt6f8a
 base-gardener|정원사|mDVxv6Z1oP2ovWQA
-base-miner|광부|eU1K5QMvnqQZ_WzU
+base-miner|광부|hwThqf0cG8hX6TFV
 base-housekeeper|가사 관리인|2HqfGEIbFgW-7mu5
-base-columnist|칼럼니스트|2R7SJuV-sCjst_ch
-base-novelist|소설가|y4LReSDVPeWPHCJF
+base-columnist|칼럼니스트|hiIWEtf6I-h2J6tu
+base-novelist|소설가|HUnWwkxthyZa204F
 base-butcher|정육점 주인|9cL1-l4oIPA9xHzl
-base-janitor|건물 관리인|ibiV3bV1xMonC6Wa
+base-janitor|건물 관리인|JO5-F0aygSuJm0T_
 base-bartender|바텐더|e9LmuoynUiWRiz0j
 base-bodyguard|경호원|cR3Y1O9JEZ7EckGY
 base-apprenticeship|도제 훈련|4-5YRvI01NWA0FBk
 base-punctuality|시간 엄수|pAH3UWtVnt_ygTQk
 base-sponsorship|후원|VxdBJJUL9O_o52Un
-base-expansion|확장|yaIfDH8OxgOOPG_C
-base-factor|요인|b1FzW0bWd9N8Tvct
+base-expansion|확장|B2MCgrQNu647bTXo
+base-factor|요인|VaUHwLMmUrLrEG6r
 base-await|기다리다|5vKbshjvQvWWsgoF
 base-specialize|전문으로 하다|DVxFN_OcS_VNKxNq
-base-cease|중단하다|6rRPJXtbfwRg0FkA
-base-punctual|시간을 잘 지키는|oIbhTSWykysIrooN
+base-cease|중단하다|x2Z6ko24MXeVeIQl
+base-punctual|시간을 잘 지키는|Hakums_-NTXaG9Vq
 base-unpaid|무급의|E0Jqq7mk8zN7V51h
 base-worthwhile|가치가 있는|V759ahlFDNZkUj3I
 base-previously|이전에|MSZkFUhZ1oeHAvKB
-base-approximately|대략|V5CIaAZZ5IOS_fEK
-base-typically|일반적으로|KYBngqCPcgp0kD7Q
+base-approximately|대략|NaycLUuewg70lhJe
+base-typically|일반적으로|8cOWu5mH9IBb2aYk
 base-repeatedly|반복해서|N5Xlj6AC9husrqZ-
 base-properly|제대로|tspydonXLoaaU9OM
 base-equally|동등하게|JnYHzRrGcl37w4eX
@@ -116,10 +116,10 @@ base-entry|출품작|FJFoLLmjacclVlJv
 base-lender|대출 기관|bcQu5VNmeDI-1YZo
 base-borrower|대출받는 사람|HJuRbp7y4Ybd-cyC
 base-shipper|화주|abaD-C1aX2-CZpnS
-base-negotiator|협상가|qSckXsXEpJwZdRbi
-base-urgency|긴급성|V92yEngbBwleF4rA
-base-emerge|나타나다|dkL39SxmQDladHaf
-base-discontinue|중단하다|rG2GF9jDhBRTFaqG
+base-negotiator|협상가|QSc5j-9ByddZlQn0
+base-urgency|긴급성|k3X3jinCeN4tneGP
+base-emerge|나타나다|GRDG3Yh7SQOUZw4i
+base-discontinue|중단하다|IQTu5XOtKXhFlv7J
 base-bankrupt|파산한|aGyeJHeniot5PQ3P
 base-jobless|무직인|Hx_Q7zHkuyvxdVV-
 base-wasteful|낭비가 심한|wwE_osTPZNErQsdV
@@ -134,101 +134,101 @@ base-dependence|의존|wKLGrjfPMGeXHIDO
 base-thundercloud|뇌운|8x9Rrx5W30666oNw
 base-thunderbolt|벼락|o0yVKKdcfDbCnI7E
 base-meteor|유성|luK6_CMMuMfU3OtJ
-base-meteorite|운석|zSudqxL-ddKjOXeO
+base-meteorite|운석|CEr8imI91fwA9gai
 base-equator|적도|elgsDztYfhqo-jmj
 base-hemisphere|반구|-LE19V21ARw1WThB
-base-avalanche|눈사태|XpRcLUGpwBL7heTJ
+base-avalanche|눈사태|RYoae51_PMd_44rT
 base-basin|분지|XHgnjqlQG5f5qmfU
-base-inlet|작은 만|h1cdhP0fecMttifT
+base-inlet|작은 만|dGNSSjRwkPHwFXSQ
 base-gorge|협곡|d9TFrLbSRslmB8ih
 base-highland|고지대|EJFO50nwp2iXDHvt
 base-lowland|저지대|tvX2NmD6VA9hDsn9
 base-prairie|대초원|CVik3FRBRqL9-m3I
-base-foothill|산기슭의 작은 언덕|qLGBAoQ6VvKiYZOl
+base-foothill|산기슭의 작은 언덕|eRtNipcqDY6FgJXy
 base-orchid|난초|nEYbFLb6TvdCNht7
 base-poppy|양귀비꽃|hao28EQcFRMJPCvX
 base-clover|클로버|WzylkzrSAXRPgZKW
 base-carnation|카네이션|Z3tSzCUGvTlCoMg5
 base-jasmine|재스민|cL1cB-G1oMi1YQyj
-base-sprout|싹이 트다|EyUWyP-qWV_WKLuc
+base-sprout|싹이 트다|YkbAdt_48RgdeKPA
 base-shrub|관목|udU9HeiZcDyaPTvj
 base-vineyard|포도밭|DhCWwtXY--1qvXW_
 base-grove|작은 숲|3TkuL_n8jxl7M9ki
 base-treetop|나무 꼭대기|dpULhvU-wB_iTf7A
 base-birch|자작나무|vd4Qqhh8DaTgPmAf
 base-redwood|레드우드|ew2QnJd04nWDzAj2
-base-reed|갈대|IX9U4PgGG8dTI0x-
-base-mold|틀|ankZzi2xVk1mYEis
+base-reed|갈대|9j7plPu06L_2_uGz
+base-mold|틀|sKYqRyRoHpIe8TXD
 base-sap|나무 수액|DFO-n4mmE-Pu83eK
 base-compost|퇴비|RzIhQQLbx9qPDGMe
 base-pesticide|농약|7u8lIqECTEMwHGEf
 base-grower|재배 농가|fWlboo_T1GdQnxrH
-base-vegetation|초목|UtyjD0hEfdJZhv5V
+base-vegetation|초목|-7LjrEFlvU22lr3h
 base-hive|벌집|3U2woZl_VELsfNXA
 base-tortoise|육지거북|8bTdxo7Gr0ubaZem
 base-wheelbarrow|외바퀴 손수레|8Avjca5kbmpkQESf
-base-spade|원예용 삽|CLTD83CUGhvSL3zr
+base-spade|원예용 삽|OmKkIawY-TUzDp5r
 base-ax|도끼|VjmB6SG7bgQ59oMf
 base-shears|큰가위|UOXKv5b5duSBHqip
-base-cultivate|재배하다|t-0fdKaGsM293-Eo
-base-sow|씨를 뿌리다|ybO5o7zkBn52U72b
+base-cultivate|재배하다|06HY6vxFWvpAxvkD
+base-sow|씨를 뿌리다|SFlMzcz9zwQ1ZYNW
 base-prune|가지치기하다|S9iazBrmuoeXtFU3
 base-inhabit|서식하다|tpEITC4fRJUJgNrR
 base-fertilize|비료를 주다|v5I5u4BzBC7pQ8Tx
 base-graze|풀을 뜯다|QE6RiPPE2-hzW9hY
 base-nurture|키우다|edMV185yXFggTrzx
 base-thorny|가시가 많은|qk5usiN1Ds9Sq5BO
-base-carousel|회전목마|jEwTgEdVmmdZRkei
+base-carousel|회전목마|74V2wLnkFTm_XO6J
 base-bolt|번개 한 줄기|wE6kQnpKsykevfwV
 base-bolt|볼트|f-OpgTenixHEgq6T
-base-breed|사육하다|5IySSjyrgBzu6z_x
+base-breed|사육하다|jHC3sR5IZ4IUry1J
 base-muzzle|입마개|zWskB7ppcxFdP0Ae
 base-yelp|깽깽거리다|XOBIALWyMiA-R_pG
 base-wriggle|꿈틀거리다|yTJ7KKOyQAsEXg82
 base-twitch|씰룩거리다|2pQMmsEOCbbM3vkc
 base-carnivore|육식 동물|uCvBnxaogso6KETl
 base-herbivore|초식 동물|W7jNRHj5djty4KCC
-base-predator|포식자|kWE64aAP-MDNXJQa
-base-badger|오소리|Vhj-uC_Qmp20PTOq
+base-predator|포식자|rF7b-e-Fs2o0Q3QA
+base-badger|오소리|yC1wQoYShJf5c82R
 base-elk|엘크|IiYY1ZGMAIHG4wqU
 base-orangutan|오랑우탄|GJkP1v_iYk7p9BPr
-base-llama|라마|zlNdz9aukVqY3Jgu
+base-llama|라마|jgsmjxYaiwsm7Mik
 base-armadillo|아르마딜로|_89WlhSKv07APN-z
 base-nocturnal|야행성의|MX5U979eXWEY7QiC
-base-venomous|독이 있는|hIqd0UGn2O61OyiF
+base-venomous|독이 있는|avcMgdnC5WMM_Ud7
 base-webbed|물갈퀴가 있는|fDnIfcPAJUfaXfm2
 base-gnaw|갉아먹다|Elh7sBv_7TsEiUV9
 base-stalk|몰래 뒤쫓다|aT95SqcKeDVpMKn8
-base-domesticate|가축화하다|MVZgDFFsf9tPpmjb
+base-domesticate|가축화하다|WJ5wf08RF9LOdg-Y
 base-mixer|친목 모임|temJr2dbKGCawEDR
 base-broiler|오븐의 윗불 구이 장치|4OVPawX92qd2pgi4
 base-colander|물 빠지는 바구니|VRSy1sUCZI3N3XVY
 base-sieve|고운 체|fH5xmU_9KcmjUsu1
-base-ramekin|작은 오븐용 그릇|cYPgz3ozPbuI7ld0
+base-ramekin|작은 오븐용 그릇|y1T1adO0vGq6bgAh
 base-sprig|작은 가지|KmLYRGzD6sSuA8Uz
 base-poach|밀렵하다|VbCIBJDqrP9ffEb3
 base-turmeric|강황|u3o7ASkkYS4fpo_W
-base-veal|송아지 고기|gwsT5C8-oCOC35Ru
+base-veal|송아지 고기|5zibbwrt0Eo6bjLY
 base-yam|얌|z-Vu0fG5HgO41yNH
 base-okra|오크라|thVIE6hhoqHngD4E
 base-tortellini|토르텔리니|_a9BxAEPNQLS4ogZ
 base-dwelling|주거지|jGcDuyBD6WhCbl5h
 base-beam|활짝 웃다|LcjwzEPWwCKsTM92
 base-conservatory|유리 온실|eTp1j5o3r0YFymoi
-base-laminate|합판형 마감재|NNwGwV25p1Vu2mQW
+base-laminate|합판형 마감재|Ar21zgorc7cLMJkC
 base-perpendicular|수직인|5qYnTcaAxgtnxeEu
 base-spherical|구형의|Oq5U_fZzbUcULtDW
 base-frequency|주파수|ZaeYrdOU77hxkvsx
 base-contraction|수축|WOLYnWGtsURQbAbu
-base-intact|온전한|QBGhfJ8LFh8jsgyt
+base-intact|온전한|3mW3t-XNGey6c5WT
 base-heatproof|내열성의|_4TWkK2jv5GnOKYy
 base-stationary|움직이지 않는|qR853U55vcIoCzS0
 base-resin|수지|k8XzeuQ0f4npMIYt
 base-asphalt|아스팔트|qgq_mix3_OWIG3dT
-base-mortar|모르타르|2qsr7lqOjWFVwivE
+base-mortar|모르타르|zl-tIe9ZAF9o2Rxx
 base-slab|두꺼운 판|fFPc1uUp4410vgCG
 base-craftswoman|여성 장인|yEAHEI83-0YZFJS1
-base-refinery|정제소|qU2vYVwDEc2sA-pL
+base-refinery|정제소|_C8sMQeDh_Rg8fVN
 base-foundry|주조 공장|jFfaIf99YiTI9oxJ
 base-dot|점점이 들어서다|5WCjn74G2yqTkH__
 base-resistor|저항기|1TxkMZZkwNJBlvS3
@@ -242,21 +242,21 @@ base-legend|범례|Qmx1uAfWcjwlQH44
 base-essayist|수필가|zZUqDo_qZ709yxvk
 base-cameo|카메오 출연|-1T9u3GWF2JX1msz
 base-pyrotechnics|불꽃놀이 기술|NRasdxvvi8WEDohP
-base-parkour|파쿠르|uDTSrNNUsNSJfPZz
+base-parkour|파쿠르|Q4KTxvgJbIi61SRm
 base-kayaker|카약을 타는 사람|jf-7wgSWBzf1qwXQ
 base-sportsman|남자 운동선수|TnRUfQqyNGEx9QhC
 base-bunt|번트|9r8W_fkHZhv01oGu
-base-dean|학장|8R2jkVWoGXml0MlL
+base-dean|학장|NjjQZ6n4NkMxdZJN
 base-fieldwork|현장 조사|uwB5A8AudBlbUssY
-base-extracurricular|정규 수업 외의|GJIooxqxhcntY2HN
+base-extracurricular|정규 수업 외의|aXduSqTV-I8Vhr0A
 base-divisor|나누는 수|jmC0Y8mUMlwmrkH6
 base-quotient|몫|MMdHXcmxtdV2BCTp
 base-theorem|정리|SvpR_zW3m5JQgW-6
-base-polygon|다각형|sjEIiZ2oOpZ2D_VF
-base-approximation|근삿값|JFQ8Jg2cS5TlRul1
+base-polygon|다각형|wENy7YZjwJOD3Kc9
+base-approximation|근삿값|PxXIgAKOG6-iazfN
 base-absolute|절대적인|5Lt-Wti824L-DggM
 base-obtuse|둔각의|ZF_CD9xZdQfrP7Yl
 base-participle|분사|hhgJ5tLCONqaUPKj
 base-reflexive|재귀의|KNEExWrF4wVB7D7a
 base-rhubarb|루바브|DWk0-YXVUUBX54jy
-base-shave|얇게 저미다|GdvzAgnrodYE4ITC
+base-shave|얇게 저미다|jDWJqchuJGULMi_7

@@ -88,7 +88,7 @@ reset|2|기술/일상|동사|재설정하다/다시 설정하다/다시 맞추�
 limit|3|기술/건강|동사|제한하다/한도를 정하다|정해 놓은 시간만 화면을 보려 할 때|I try to limit screen time before bed.|자기 전에는 화면을 보는 시간을 줄이려고 해요.
 limit|2|일상/여행|명사|한도/제한/한계|도로에서 허용되는 최고 속도|What's the speed limit on this road?|이 도로의 제한 속도는 얼마인가요?
 bug|3|기술|명사|버그/프로그램 오류/소프트웨어 오류|앱이 예상과 다르게 동작하는 원인|We found a bug in the app.|앱에서 버그를 발견했어요.
-bug|2|자연/일상|명사|벌레/곤충|창문으로 날아 들어온 작은 생물|There's a little bug on your sleeve.|소매에 작은 벌레가 붙어 있어요.
+bug|2|자연/일상|명사|벌레/곤충|창문으로 날아 들어온 작은 생물|A bug is on my arm.|팔에 벌레가 있어요.
 bug|3|건강|명사|가벼운 질병/유행병/병/감염증|주변 사람들이 앓는 병을 옮았을 때|I think I caught a stomach bug.|아무래도 장염에 걸린 것 같아요.
 bug|3|감정/일상|동사|귀찮게 하다/거슬리다/성가시게 하다|같은 말을 자꾸 해서 신경 쓰이게 할 때|Sorry to bug you again.|또 귀찮게 해서 미안해요.
 error|3|기술|명사|오류/에러|프로그램에 문제가 있다는 안내|An error message popped up on the screen.|화면에 오류 메시지가 떴어요.

@@ -98,6 +98,23 @@ export function split(before,after,preview=false){
   added:added.length,changed:changed.length,missing:missing.length,protectedChanges:protectedChanges.length},work}
 }
 
+// A retired example must identify the exact old recording, the unchanged
+// definition ID and the new recording that this edition will actually play.
+export function confirmExamples(before,after,missing,items,examples=[]){
+ if(!Array.isArray(examples)||examples.length!==missing.length)throw Error('Unaccounted example change')
+ if(!examples.length)return
+ const removed=new Set(missing)
+ const old=new Map(before.map(r=>[r[1],r])),next=new Map(after.map(r=>[r[1],r]))
+ const active=new Map()
+ for(const i of items)if(i.level===1)for(const s of i.senses??[i])active.set(i.id+'|'+s.ko,'en:'+s.example)
+ for(const [name,sha,id,replacement] of examples){
+  const ref=old.get(name)
+  if(!removed.delete(name)||!ref||ref[0]!==sha||!ref.at(-1).startsWith('us4:')||
+    !next.get(replacement)?.at(-1).startsWith('us4:')||active.get(id)!==replacement)
+   throw Error('Unverified example replacement '+name)
+ }
+}
+
 export async function prepare(guard,folder,preview=false){
  if(!local(guard)||!local(folder))throw Error('Use project-local files')
  const issued=read(guard)
@@ -109,7 +126,12 @@ export async function prepare(guard,folder,preview=false){
  mkdirSync(folder,{recursive:true})
  const info={preview,issued:issued.sha256,...counts,...summary(after)}
  put(folder+'/changes.json',{...info,missing,changed,protectedChanges})
- if(missing.length||protectedChanges.length)throw Error('Protected audio differs, inspect '+folder+'/changes.json')
+ if(protectedChanges.length||missing.length&&!issued.examples)throw Error('Protected audio differs, inspect '+folder+'/changes.json')
+ if(!preview&&issued.examples){
+  confirmExamples(source,after,missing,material.items,issued.examples)
+  info.replaced=missing.length
+  info.examplesHash=hash(JSON.stringify(issued.examples))
+ }
  const inputs={}
  for(const [name,rows] of Object.entries(work)){
   if(!rows.length)continue

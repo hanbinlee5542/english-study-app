@@ -15,6 +15,8 @@ import long from './long.txt?raw'
 import {installReceipts,receipts,type Receipt} from '../domain/validation'
 import {inlineText} from './pack'
 import {prepareStarter} from './starter'
+import {introPairs} from './intro'
+import introductory from '../../content/starter/intro.txt?raw'
 
 const reviews=import.meta.glob<string>('../../content/validation/*.txt',{query:'?raw',import:'default',eager:true})
 installReceipts(Object.fromEntries(Object.entries(reviews).map(([file,data])=>[file,inlineText(data)])))
@@ -50,7 +52,8 @@ const handpicked:Item[]=[
    const item={id:itemId(en),en,ko,level:+level,grade:+grade,topic,grammar,tip,literal:kParts.replaceAll('~',' / '),
    chunks:parts.split('~').map((v,i)=>[v.trim(),kParts.split('~')[i]] as [string,string])}
    return item
- })
+ }),
+ ...introPairs(inlineText(introductory))
 ]
 for(const [en,grade,topic,pos,gloss,context,example,exampleKo,tip,related] of parse(secondary)){
  const item=handpicked.find(i=>i.en===en&&i.level===1)

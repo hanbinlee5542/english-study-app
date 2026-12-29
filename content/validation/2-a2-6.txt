@@ -291,7 +291,6 @@ base-graphics|그래픽|0|pqbw3v
 base-filter|필터|0|5at8ne
 base-filter|사진 필터|0|k4ss9j
 base-clip|짧은 영상|0|1b5rypd
-base-clip|클립|0|crib13
 base-archive|보관소|0|1ofwbsi
 base-junk|쓸모없는 것|0|fryftp
 base-spam|스팸|0|18earoy

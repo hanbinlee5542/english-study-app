@@ -5,6 +5,31 @@ import {focus} from './selected-readings.mjs'
 // its existing contextual reading. Do not alter the displayed IPA, grading,
 // or the source of an already shipped isolated word.
 export const takes=new Map([
+ ["en:After you, Mom.",["ˈæftɚ ˈju, ˈmɑm.","ˈæftɚ ju, ˈmɑm."]],
+ ["en:Fill the bucket with water.",["ˈfɪl ðə ˈbʌkət wɪð ˈwɔtɚ.","ˈfffɪl ðə ˈbʌkət wɪð ˈwɔtɚ."]],
+ ["en:His vest is green.",["hɪz ˈvɛst ɪz ˈɡɹin.","hɪz ˈvvɛst ɪz ˈɡɹin."]],
+ ["en:I draw a yellow star.",["ˈaɪ ˈdɹɔ ə ˈjɛloʊ ˈstɑɹ.","ˈaɪ ˈdɹɔ ˌə ˈjɛloʊ ˈstɑɹ."]],
+ ["en:I eat rice.",["ˈaɪ ˈit ˈɹaɪs.","ˈaɪ ˈitt ˈɹaɪs."]],
+ ["en:I need a short nap.",["ˈaɪ ˈnid ə ˈʃɔɹt ˈnæp.","ˈaɪ ˈnid ə ˈʃʃɔɹt ˈnæp."]],
+ ["en:I plant a seed.",["ˈaɪ ˈplænt ə ˈsid.","ˈaɪ ˈplæntt ə ˈsid."]],
+ ["en:I read on my tablet.",["ˈaɪ ˈɹid ɑn maɪ ˈtæblət.","ˈaɪ ˈɹid ˈɑn maɪ ˈtæblət."]],
+ ["en:I see a hen.",["ˈaɪ ˈsi ə ˈhɛn.","ˈaɪ ˈsi ə ˌhɛnn."]],
+ ["en:I sleep on a soft pillow.",["ˈaɪ ˈslip ɑn ə ˈsɑft ˈpɪloʊ.","ˈaɪ ˈslip ˈɑn ə ˈsɑft ˈpɪloʊ."]],
+ ["en:Is she your teacher?",["ɪz ʃi jɔɹ ˈtitʃɚ?","ɪz ˈʃi jɔɹ ˈtitʃɚ?"]],
+ ["en:Look at that big wave!",["ˈlʊk æt ˈðæt ˈbɪɡ ˈweɪv!","ˈlʊk æt ˈðæt ˈbɪɡ ˈweɪvv!"]],
+ ["en:My bed is big.",["maɪ ˈbɛd ɪz ˈbɪɡ.","maɪ ˌbɛd ɪz ˈbɪɡ."]],
+ ["en:My cat has soft fur.",["maɪ ˈkæt hæz ˈsɑft ˈfɝ.","maɪ ˈkæt ˈhæz ˈsɑft ˈfɝ."]],
+ ["en:My dog has soft fur.",["maɪ ˈdɔɡ hæz ˈsɑft ˈfɝ.","maɪ ˈdɔɡ ˈhæz ˈsɑft ˈfɝ."]],
+ ["en:Oh no",["ˈoʊ ˈnoʊ.","ˌoʊ ˈnoʊʊ."]],
+ ["en:We have a yellow van.",["wi hæv ə ˈjɛloʊ ˈvæn.","wi hæv ə ˈjɛloʊ ˈvænn."]],
+ ["en:We live on a farm.",["wi ˈlɪv ɑn ə ˈfɑɹm.","wi ˈlɪv ˈɑn ə ˈfɑɹm."]],
+ ["en:We saw a cow at the farm.",["wi ˈsɔ ə ˈkaʊ æt ðə ˈfɑɹm.","wi ˈsɔ ˌə ˈkaʊ æt ðə ˈfɑɹm."]],
+ ["en:Write it on the board.",["ˈɹaɪt ɪt ɑn ðə ˈbɔɹd.","ˈɹaɪt ˌɪt ˈɑn ðə ˈbɔɹd."]],
+ ["en:a big wave",["ə ˈbɪɡ ˈweɪv.","ə ˈbɪɡ ˈweɪvv."]],
+ ["en:a red pen",["ə ˈɹɛd ˈpɛn.","ə ˈɹɛd ˌpɛn."]],
+ ["en:a seat",["ə ˈsit.","ə ˈsitt."]],
+ ["en:on a leaf",["ɑn ə ˈlif.","ɑn ə ˈliff."]],
+ ["en:two pens",["ˈtu ˈpɛnz.","ˈtu ˌpɛnz."]],
  ["en:Although the pain in my thumb",["ˌɔlˈðoʊ ðə ˈpeɪn ɪn maɪ ˈθʌm.","ˌɔlˈðoʊ ðə ˈpeɪn ɪn maɪ ˈθθʌm."]],
  ["en:Are you a librarian?",["ɑɹ ju ə laɪˈbɹɛˌɹiən?","ɑɹ ju ˌə laɪˈbɹɛɹiən?"]],
  ["en:Could I get a refill on my coffee?",["kʊd ˈaɪ ˈɡɛt ə ˈɹifɪl ɑn maɪ ˈkɔːfi?","kʊd ˈaɪ ˈɡɛt ə ˈɹiˌfɪl ɑn maɪ ˈkɔːfi?"]],
@@ -156,9 +181,25 @@ export const takes=new Map([
  ["en:turned to",["ˈtɝnd ˈtu.","ˈtɝnd, ˈtu."]],
 ])
 
+// Render the complete short utterance in one K3 take. Carrier takes use
+// only the part after the break. Require the exact original reading.
+export const shortTakes=new Map([
+ ["en:Eat up",["ˈit ˈʌp.","ipa3-after-us:ˈit ˈʌp"]],
+ ["en:Hi there",["ˈhaɪ ˈðɛɹ.","ipa3-after-us:ˈhaɪ ˈðɛɹ"]],
+ ["en:It's a blue book.",["ˈɪts ə ˈblu ˈbʊk.","ipa3-phones:ˈɪts ə blˈu bʊk ."]],
+ ["en:a big cake",["ə ˈbɪɡ ˈkeɪk.","ipa3-after-us:ə ˈbɪɡ ˈkeɪk"]],
+ ["en:a blue book",["ə ˈblu ˈbʊk.","ipa3-phones:ə blˌu bʊk."]],
+ ["en:a cup of",["ə ˈkʌp ˈʌv.","ipa3-after-us:ə ˈkʌp əv"]],
+ ["en:a white hen",["ə ˈwaɪt ˈhɛn.","ipa3-after-us:ə ˈwaɪt hɛn"]],
+ ["en:her knee",["hɚ ˈni.","ipa3-after-us:hɚ ˈni"]],
+ ["en:your mouth",["jɔɹ ˈmaʊθ.","ipa3-after-us:jɔɹ ˈmaʊθ"]],
+])
+
 export function connectedReading(key,source){
  if(!key.startsWith('en:')||!/^us[23]:/.test(source))return source
  const text=key.slice(3),input=source.slice(4)
+ const short=shortTakes.get(key)
+ if(short&&short[0]===input)return short[1]
  const pair=takes.get(key)
  if(pair&&pair[0]===input)return 'us4:'+pair[1]
  let value=input

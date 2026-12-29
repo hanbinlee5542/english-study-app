@@ -16,7 +16,7 @@ challenge marathon|My next challenge is to finish a marathon.|제 다음 도전�
 ballet|The kids are putting on a short ballet for their parents.|아이들이 부모님을 위해 짧은 발레 공연을 선보일 거예요.
 routine|A short walk is part of my morning routine.|아침마다 하는 일 중 하나가 짧은 산책이에요.
 surfing|We went surfing before breakfast.|아침을 먹기 전에 서핑하러 갔어요.|활동을 하러 간다는 뜻으로 go 뒤에 surfing을 붙여요.|go cycling · 자전거를 타러 가다
-helmet|I left my bike helmet in the locker room.|자전거 헬멧을 탈의실에 두고 왔어요.
+helmet|Put on your helmet.|헬멧을 쓰세요.
 stretch|Take a moment to stretch your legs.|잠시 다리를 쭉 펴 보세요.|오래 앉아 있다가 잠깐 걸으며 몸을 풀자는 뜻으로도 써요.
 cheer|We came to cheer you on.|너를 응원하러 왔어.|cheer on 사이에 응원할 사람을 넣을 수 있어요. 대명사는 꼭 가운데에 놓아요.|cheer them on · 그들을 응원하다
 opportunity|This is a great opportunity to try a new sport.|새로운 운동을 해 볼 좋은 기회예요.

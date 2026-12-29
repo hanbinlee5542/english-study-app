@@ -128,7 +128,6 @@ base-title|직함|0|tcyrdv
 base-character|등장인물|0|1g33syn
 base-role|역할|0|el7gp5
 base-program|프로그래밍하다|0|deblv9
-base-pop|터지다|0|1mnzs78
 base-record|기록하다|0|1vsx8y2
 base-create|생성하다|0|1gtq2uq
 base-outdoor|야외의|0|1h5znle
@@ -286,7 +285,6 @@ base-squirrel|다람쥐|0|2h4z6b
 base-rhinoceros|코뿔소|0|699sz8
 base-seagull|갈매기|0|xlorcl
 base-feather|깃털|0|19mdjmf
-base-paw|동물의 발|0|1jobo8t
 base-seal|바다표범|0|1a3nug
 base-shell|등딱지|0|7137bv
 base-mosquito|모기|0|kdadu4
@@ -408,4 +406,3 @@ base-oval|타원|0|14sqej9
 base-billion|십억|0|14o4ssf
 base-vowel|모음|0|1tlxwhp
 base-motorway|고속도로|0|844kly
-base-hop|깡충 뛰다|0|2ikqh1

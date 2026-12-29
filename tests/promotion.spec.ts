@@ -144,7 +144,7 @@ test('FB-004 mobile flow promotes a manual Pre-A1 to A1 despite C1, keeps other 
  await page.reload()
  await expect(select).toHaveValue('1')
  await expect(panel).toContainText('단어 · A1')
- await expect(panel).toContainText('0 / 1,506개')
+ await expect(panel).toContainText('0 / 1,584개')
  await expect(panel).toContainText('직접 선택한 Pre-A1')
  expect(await panel.evaluate(el=>el.scrollWidth-el.clientWidth)).toBeLessThanOrEqual(1)
  await page.getByRole('button',{name:/^Lv. 2 /}).click()

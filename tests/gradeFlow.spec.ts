@@ -77,7 +77,7 @@ test('G02 — mobile flow caps five verified entries and never expands an endles
  await waitForOfflinePack(page)
  await expect(page.getByRole('group',{name:'학습 자료 범위'})).toHaveCount(0)
  await expect(page.getByLabel('어휘 수준').locator('option:checked')).toContainText('Pre-A1')
- await expect(page.getByText('출제 가능 983개',{exact:true})).toBeVisible()
+ await expect(page.getByText('출제 가능 915개',{exact:true})).toBeVisible()
  await expect(page.getByText('같은 표현도 뜻마다 한 문제로 세요.')).toBeVisible()
  await page.screenshot({path:'.local/grade-picker-320.png',scale:'css',animations:'disabled'})
  await button(page,'사회').click()

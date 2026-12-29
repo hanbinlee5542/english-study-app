@@ -1,31 +1,31 @@
 base-run-out-of-time|시간이 다 되다|DnLfqpd1930JkYEV
 base-a-bit-nervous|조금 긴장한|xGr5gSynPJr-wFaA
-base-every-now-and-then|가끔씩|IfAOCNyXF0a9obJ8
+base-every-now-and-then|가끔씩|dzTrLBSpTKEbQgJE
 phrase:be-about-to|막 ~하려고 하다|1PYwzAsKbBN4PIjz
 phrase:get-back|되찾다|Gt6a7G77OFP49o95
 phrase:rib-cage|흉곽|7_OBgRQg-Gb_dmoy
 phrase:gift-receipt|선물용 영수증|N0E3MeQKjYDwgdPC
-phrase:cover-for|대신 일하다|C_ezJZdFljmiHGLE
-phrase:hold-up|유지되다|vzPyrupfTSavpTI7
+phrase:cover-for|대신 일하다|jrnZsPdQ5zB3r1am
+phrase:hold-up|유지되다|RbZEc1yS9bErnXUI
 phrase:hold-up|지연시키다|Wo6Fpo4MugAThTTt
 phrase:type-up|문서로 정리하다|-mqgv4p5esT7r5aN
 phrase:solar-power|태양광 발전|SnUcIy7rPqjJsv-1
 phrase:come-across|우연히 발견하다|B7lb8G0_Fmx1WRXt
-phrase:set-aside|따로 떼어 놓다|IOHs0bhTmk3MG-_b
+phrase:set-aside|따로 떼어 놓다|O65T8HLDfb3FiBs-
 phrase:set-aside|잠시 제쳐 두다|NftyPEqyLLP6iNjX
 phrase:would-rather|차라리 ~하겠다|7fk7CM-h3x2UF4uJ
 phrase:in-writing|서면으로|J-mZUxDJu1X7C0YD
-phrase:break-down|나누어 설명하다|-LlIal0-0CWUf5eX
+phrase:break-down|나누어 설명하다|UrOhJ8b_jv_xK5_Y
 phrase:turn-down|거절하다|zt0m34ost8EUleYc
-phrase:come-up|언급되다|Ao1Rksr6LBtJfkcv
+phrase:come-up|언급되다|msFE2FSdIzrLlGux
 phrase:come-up|표시되다|GpERtvuUUQmMy3ls
 phrase:in-case-of|~에 대비해|-oZvujYdhtVXJpD_
 phrase:just-in-time|때맞춰|0-8VWWb1AWDT-NoS
-phrase:take-off|쉬다|e4n133jhFYRpXuCp
+phrase:take-off|쉬다|RJmtULQTtsiQc04A
 phrase:put-on|공연하다|8en6O1vQZ3Ug7mUl
 phrase:take-out|데리고 나가다|4hVrFnBRTr8JRSKK
-phrase:take-out|대출을 받다|i708n6MJ4HwISl6r
-phrase:worn-out|기진맥진한|PGSoJjn1I8A5bJbK
+phrase:take-out|대출을 받다|dTaml0X1qcBwlFTE
+phrase:worn-out|기진맥진한|cz8Ph6waJrJBx0jy
 phrase:conveyor-belt|컨베이어 벨트|TH-qzA-C_MsHYfss
 phrase:solar-panel|태양광 패널|qKhZ5yzvM4oAinXa
 phrase:back-and-forth|앞뒤로|2SgQ9HJURvOisDIi
@@ -33,39 +33,39 @@ phrase:pull-up-to|~에 다가가 서다|xkD3CmHtuHIAcU0R
 phrase:get-used-to|~에 익숙해지다|SW-j-y7Maw5m5nPe
 phrase:take-it-seriously|진지하게 받아들이다|Drg3TJ-ma2GAE1D-
 phrase:take-questions|질문을 받다|lnL1voa0pzp7Pcwy
-phrase:take-the-time-to|시간을 내어 ~하다|P8L5VAE7kTlHntLQ
-phrase:take-on|맡다|nZ3f0l6JhQ6xGLjP
-phrase:have-no-way-to|~할 방법이 없다|YG9mAuOIaM51ir8e
-phrase:security-deposit|보증금|dgo4DzImJPHYOOKu
+phrase:take-the-time-to|시간을 내어 ~하다|lYHyZBIAytB0Ecx3
+phrase:take-on|맡다|hfWF65C90OQ_Ctep
+phrase:have-no-way-to|~할 방법이 없다|q9vCrd8dJCEwWdgn
+phrase:security-deposit|보증금|n3H-q2TOj82RuKKc
 phrase:utility-bill|공과금 고지서|-rPZ7kVChznaECwg
-phrase:open-house|집 공개 행사|CPYHWP0wjsV9AzqK
+phrase:open-house|집 공개 행사|13WVmudpoFHwMaCu
 phrase:real-estate-agent|부동산 중개인|iQAZRWUofZ8pvom5
 phrase:circuit-breaker|회로 차단기|p1IbwqhTOgH7oGe3
 phrase:garbage-disposal|음식물 쓰레기 분쇄기|U-HE6bNPIFLE7AkV
 phrase:extension-cord|연장선|0k84WBBQ9OIfjz7J
 phrase:according-to|~에 따르면|LiJ4P0pfynFOJIf0
 phrase:walk-me-through|나에게 차근차근 설명하다|P6ZhEqoFYspgGuGe
-phrase:hand-down|물려주다|yPRr2UsA2UDRt6bx
+phrase:hand-down|물려주다|UD4BN5ZhMKBuug1a
 phrase:line-of-work|직종|e00wOrX84ZADtxyx
 phrase:stainless-steel|스테인리스강|I0amQlN86uPMM25n
-phrase:paving-stone|포장용 돌|8NLYGGy_WH5sjJoZ
-phrase:live-action|실사|Ur9myRxkwoU9hD-F
-phrase:standing-ovation|기립 박수|uJaOs1TeXAXHq3na
+phrase:paving-stone|포장용 돌|erZcZrd6i6CyCBX7
+phrase:live-action|실사|g5KnhRkQ4Ju2pbWI
+phrase:standing-ovation|기립 박수|Y2HgChKnd1XA-TDy
 phrase:on-stage|무대에서|VAkz8Cr4xDLpVyT9
 phrase:pass-the-baton|배턴을 넘기다|HXFTcfURAoONB5FW
-phrase:square-root|제곱근|bcFjpz8JvCfuu5he
-phrase:active-voice|능동태|fSbALGoFxy0aUvVa
-phrase:passive-voice|수동태|neIgp_bhoJGH54rE
+phrase:square-root|제곱근|iUD2eTvUx4O5khQw
+phrase:active-voice|능동태|J9FbzJ7Cnzh11XHV
+phrase:passive-voice|수동태|1EWH59dpXqEv99Bt
 phrase:past-participle|과거분사|NV0ioPrKgrlcS_h8
-phrase:present-participle|현재분사|wxXVXIEB01jKgPvg
+phrase:present-participle|현재분사|qGUeHLAwW9hJgmw0
 phrase:cut-down-on|줄이다|ahbwmBQq45ypWxRv
-phrase:bring-the-water-to-a-boil|물을 끓이다|BavBZp0JvedWQ55R
-phrase:lobster-roll|랍스터 롤|aqJNk34zRwTrMys0
-phrase:medium-rare|미디엄 레어로|6Bm6sKU30JNSiUrN
+phrase:bring-the-water-to-a-boil|물을 끓이다|eLfvbHIYR1m9oBLM
+phrase:lobster-roll|랍스터 롤|RZv7RcwWf2sHPegJ
+phrase:medium-rare|미디엄 레어로|IqCIbGQfE_38DpvW
 phrase:hold-back|막다|L2DjHPCKQ8amPeEB
-phrase:excess-baggage|초과 수하물|blOT_UoDnomxGBlP
-phrase:die-down|잦아들다|MgU-_amv4aP0rEdH
-phrase:by-the-time|~할 때쯤에는|grqz2sFaIan-kIS-
+phrase:excess-baggage|초과 수하물|i_30zuZMKzYh1E8t
+phrase:die-down|잦아들다|SJx4s1auQH_iGZpV
+phrase:by-the-time|~할 때쯤에는|ndn8DL9PCC5RdYUQ
 phrase:as-if|마치 ~인 것처럼|IUYgTYdyV7XKTZAR
 phrase:sum-up|요약하다|FfCgJK-1NJ7fJLIB
 phrase:turn-out|~로 밝혀지다|IBDqWi0LQt0XL6Kk

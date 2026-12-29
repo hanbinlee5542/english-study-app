@@ -7,6 +7,7 @@ import {Review,coverage} from '../../scripts/beta-impact.ts'
 import {sameRelease} from '../../src/beta/release.ts'
 import {requireThat} from './vault.mjs'
 import {journal} from './journal.mjs'
+import {identicalLoginFiles,reviewedMaterialChanges} from './material-review.mjs'
 
 const mail='external-mail'
 const groups=['audio','hints','offline','speech','study','sync']
@@ -17,7 +18,7 @@ function versionOnly(id){
  return value
 }
 // Only lesson inputs, reviewed presentation surfaces and non-shipping files.
-// A new route, database migration, SDK, build tool, worker or entry asset
+// A new route, database migration, SDK, unreviewed build tool, worker or entry asset
 // invalidates mail reuse. An unchanged dependency list alone is insufficient.
 export function lessonOnly(file){
  return /^(?:src\/(?:domain|content|media|styles)\/|content\/|tests\/|docs\/)/.test(file)||
@@ -25,17 +26,20 @@ export function lessonOnly(file){
   /^src\/ui\/illustrations\/[\w-]+\.tsx$/.test(file)||
   /^(?:README|0[1-9]_[^/]+)\.md$/.test(file)||/^ops\/trial-session\/[\w.-]+$/.test(file)
 }
-function unchangedCode(oldId,newId){
+function unchangedCode(oldId,newId,old,next){
  if(![oldId,newId].every(s=>/^[a-f0-9]{40}$/.test(s)))return false
  const tokens=git('diff','--raw','--no-renames','--no-abbrev','-z',oldId,newId,'--').split('\0')
  if(tokens.pop()!==''||tokens.length%2!==0)return false
+ const materials=[]
  for(let i=0;i<tokens.length;i+=2){
   const file=tokens[i+1]
   if(!/^:(?:100644|000000) (?:100644|000000) [a-f0-9]{40} [a-f0-9]{40} [MAD]$/.test(tokens[i]))return false
   if(file==='package.json'&&isDeepStrictEqual(versionOnly(oldId),versionOnly(newId)))continue
-  if(!lessonOnly(file))return false
+  if(!lessonOnly(file))materials.push([file,...tokens[i].split(' ').slice(2)])
  }
- return true
+ if(!materials.length)return true
+ return reviewedMaterialChanges(materials,old.release.content,next.release.content,id=>git('cat-file','blob',id))&&
+  identicalLoginFiles(old,next)
 }
 function entry(source){
  return Object.fromEntries(Object.entries(source.digests).filter(([file])=>!file.startsWith('restricted/')))
@@ -55,7 +59,7 @@ export function sameMail(old,next,code=unchangedCode,config=workerConfig){
   old.release.app.split('.')[0]===next.release.app.split('.')[0]&&
   ['index.html','entry.js','sw.js'].every(k=>!!old.digests[k])&&!!old.workerHashes['scripts/beta-worker.ts']&&
   isDeepStrictEqual(entry(old),entry(next))&&isDeepStrictEqual(old.workerHashes,next.workerHashes)&&
-  isDeepStrictEqual(config(old),config(next))&&code(old.release.commit,next.release.commit)
+  isDeepStrictEqual(config(old),config(next))&&code(old.release.commit,next.release.commit,old,next)
 }
 export function direct(source,real){
  if(!Object.hasOwn(real,mail))return null

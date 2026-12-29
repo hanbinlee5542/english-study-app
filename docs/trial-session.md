@@ -62,6 +62,8 @@ Invoke-DaylingTrialCheck plan
 
 - `received`는 사용자 수신 확인과 해당 시험 계정의 실제 인증 시각이 있는 원본이다. 도입 시 이미 발행된 판본은 기존 원본과 동일한 설정을 대조한 뒤 `anchor`로 한 번 연결한다. `anchor` 자체는 메일을 요청하지 않는다.
 - `reused`는 이전 실제 근거의 후보, 시각, 해시를 표시한다. 원본까지 모든 연결에서 환경·발신 설정 이력·배포 함수·서버 권한 함수·시험 좌석·로그인 화면·Worker·의존성과 관련 Git 변경을 확인한다. 새 판본에 과거 수신 파일을 복사하지 않는다. 전체 검사와 실제 양방향 동기화 요건은 그대로다.
+- 학습 자료를 교체했다면 [추가 대조](../ops/trial-session/material-review.mjs)를 수행한다. 자료 버전은 이전·다음 명세에서 읽은 번호만 바뀌어야 한다. 생성 자료는 지정한 세 파일의 수정만 허용한다. 실행 도구까지 달라지면 검토한 오프라인 제작 도구의 이전·이후 Git 파일 식별자와 변경 종류가 **전체 목록과 일치**해야 한다. 이번 검토에는 보호된 음성 묶음의 저장 방식만 바꾼 빌드 변경이 포함된다. 로그인 전 공개 파일 14개를 이전과 현재 두 폴더에서 읽어 각각 검사하고, 보호된 패키지 구성과 Worker 설정도 비교한다. 누락, 그 밖의 도구 변경, 인증·발송·의존성 변경은 이전 수신 기록으로 통과할 수 없다.
+- 앱 로그인 연결, 실제 메일 수신, 외부 서비스 관리 계정은 따로 확인한다. `dictionaryF0BindingChecked`는 두 Worker의 전용 키·등급 설정과 시험 계정에서 허용된 무료 사전 경로를 가리킨다. Azure 포털의 요금제나 월 잔여량은 별도 조회 결과로만 보고한다.
 - `required`는 새 확인이 필요하다는 뜻이다. 사용자가 가능할 때만 `node ops/trial-session/cli.mjs reconnect`를 실행한다. 새 창에서 사용자가 직접 인증하고 실제로 받은편지함에 도착했다고 확인한 뒤, 새 집계로 `confirm-inbox`를 실행한다. 기존 미확인 항목이 남아 있어도 독립 시험은 이어간다. 손상된 증거가 있으면 그 원인을 먼저 조사한다.
 - `reauthentication`이면 시험판 전환 전에는 `connect-before`, 전환 후에는 `connect`로 다시 연결한다. 네트워크 오류나 429·5xx 응답은 복구 후 같은 단계에서 재개한다. 권한 회수, 운영 채널 노출, 권한 판정 불일치가 있으면 발행을 중지한다. 설정을 변경해 접근 제한을 풀지 않는다.
 - 후보별 진행 상태는 `.local/editions/<후보>/results/trial-session/`에 남는다. 제출 전 중단은 재개할 수 있다. 이미 끝난 두 풀이를 재전송하지 않는다. `reconcile`은 전송 여부가 불명확하거나 서버 집계가 달라졌다는 뜻이다. 전송 시각과 건수, 두 방향 동기화 완료 여부를 확인하기 전에는 재제출하거나 기록을 지우지 않는다. 실제로 관찰하지 못한 방향을 통과 처리하지 않는다.
@@ -70,7 +72,7 @@ Invoke-DaylingTrialCheck plan
 ## 도구 자체 점검
 
 ```powershell
-node --test ops/trial-session/session.test.mjs ops/trial-session/policy.test.mjs ops/trial-session/exercise.test.mjs
+node --test ops/trial-session/session.test.mjs ops/trial-session/policy.test.mjs ops/trial-session/material-review.test.mjs ops/trial-session/exercise.test.mjs
 node ops/trial-session/mock.mjs
 ```
 

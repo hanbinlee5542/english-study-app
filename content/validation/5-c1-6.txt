@@ -1,6 +1,5 @@
 # ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
 @5
-base-inevitable|불가피한|0|19upj0
 base-address|다루다|0|1p9ztuz
 base-perishable|상하기 쉬운|0|10zry8g
 base-palatable|입맛에 맞는|0|twe91s
@@ -16,7 +15,6 @@ base-altitude|고도|0|3uur1o
 base-latitude|위도|0|1978gr5
 base-longitude|경도|0|1anror1
 base-expatriate|국외 거주자|0|1vx019p
-base-embassy|대사관|0|7lc3sa
 base-peninsula|반도|0|1ks7d48
 base-infrastructure|기반 시설|0|12gelzw
 base-illustrate|예시하다|0|v0di7t
@@ -45,7 +43,6 @@ base-derive|얻다|0|11jt0ev
 base-elaborate|상세히 설명하다|0|89dcam
 base-formulate|정립하다|0|1etgy3h
 base-contradict|모순되다|0|1tyaudy
-base-acknowledge|인정하다|0|nw92pd
 base-facilitate|촉진하다|0|yxqg87
 base-exceed|초과하다|0|1fxxt18
 base-critique|비평하다|0|1k3750p
@@ -61,7 +58,6 @@ base-conduct|전도하다|0|1ss3qct
 base-stakeholder|이해관계자|0|140mwa4
 base-subsidiary|자회사|0|j0yu73
 base-merger|합병|0|ailaw2
-base-competitor|경쟁자|0|4rmelp
 base-prospect|전망|0|dp7k87
 base-profitability|수익성|0|16huv3q
 base-equity|자기자본|0|1ae237i
@@ -83,7 +79,6 @@ base-undertake|맡다|0|fdgsp0
 base-notify|통지하다|0|e5qxf2
 base-consolidate|통합하다|0|784c53
 base-maximize|극대화하다|0|2mafz1
-base-minimize|최소화하다|0|1rd61va
 base-oversee|감독하다|0|ejqmxb
 base-streamline|간소화하다|0|a4er81
 base-compromise|타협하다|0|rcd7pj
@@ -105,14 +100,12 @@ base-hearing|심리|0|c3s290
 base-pelvis|골반|0|dktju7
 base-ligament|인대|0|19rdkni
 base-tendon|힘줄|0|1adbt4
-base-genetics|유전학|0|181llgo
 base-antibody|항체|0|1enmd85
 base-immunity|면역|0|gg14en
 base-insomnia|불면증|0|xq7u76
 base-stroke|뇌졸중|0|19gm0lp
 base-dementia|치매|0|tuz3pl
 base-arthritis|관절염|0|17fncsr
-base-vaccination|예방 접종|0|1xmr97u
 base-screening|검진|0|nh19e9
 base-outbreak|발병|0|vtgyqe
 base-vitality|활력|0|e9bzei
@@ -123,7 +116,6 @@ base-cardiovascular|심혈관의|0|a47vux
 base-respiratory|호흡기의|0|1mcuasq
 base-neurological|신경계의|0|1ecnnkj
 base-surgical|수술의|0|p8i5t6
-base-dental|치과의|0|18bnbdy
 base-intensive|집중적인|0|squ7rc
 base-scrutiny|면밀한 조사|0|57ssqc
 base-row|말다툼|0|1t124fb
@@ -168,7 +160,6 @@ base-hierarchical|계층적인|0|lszg9v
 base-hybrid|혼합형의|0|slbies
 base-nominal|명목상의|0|az73ft
 base-precautionary|예방을 위한|0|p4jlog
-base-probable|가능성이 높은|0|1ktdjn6
 base-selective|선택적인|0|yk8v83
 base-spatial|공간의|0|j2roxf
 base-synchronous|동기식의|0|rxvtxn
@@ -218,5 +209,4 @@ base-contemplate|곰곰이 생각하다|0|10dpdnc
 base-reconsider|재고하다|0|1skdo2g
 base-cherish|소중히 여기다|0|aszr4v
 base-misinterpret|잘못 해석하다|0|myzwo6
-base-mislead|오해하게 하다|0|1ek0aij
 base-manipulate|조종하다|0|1r4ljxk

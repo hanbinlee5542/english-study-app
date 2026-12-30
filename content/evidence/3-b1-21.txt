@@ -7,8 +7,8 @@ base-input|의견|0fNGqMfkHCZWUmDm
 base-storage|보관|gTeD5iFlInpFnyVE
 base-backup|백업|m122fMAri-hqIOQV
 base-channel|해협|kFgs3YgC1O2OBkK1
-base-reset|초기화하다|RyMKax72Z1jtMiYA
-base-scroll|스크롤하다|I36750CRksvmV6Rp
+base-reset|초기화하다|SMrOmkxxsT1vX7Xx
+base-scroll|스크롤하다|ugdCLP0RATLc4ljh
 base-scan|스캔하다|boZftEzzhT2-aAmk
 base-virtual|가상의|hgkIAQTBJLBM8Nbh
 base-secure|확보하다|dKordS7iqQho_Xxg
@@ -35,7 +35,7 @@ base-disabled|장애가 있는|gtiywC7UxUVfiX-D
 base-stroke|획|7nkUBhQyGA4DMgCY
 base-trust|신뢰|SdOgIOgs-NmWm9-_
 base-emotion|감정|RsWLZPf3Kwh_moyy
-base-courage|용기|9aVGO1Sh4fOOMush
+base-courage|용기|GGIVhDHln6xN8rVx
 base-comfort|편안함|UfusznaGLNsgklJt
 base-honesty|정직|1Im2iHH8iQru0SO0
 base-truth|진실|V3e8_a4IG8SRQd44
@@ -81,13 +81,13 @@ base-wind|감다|u9om03YP9xEIZ7d1
 base-spring|샘|DfsOo_RK1gquJlFF
 base-globe|지구|qEU5Vn7OH-ODORKs
 base-shine|광을 내다|7Y5jh42CuYFuh6Wb
-base-sunbeam|햇살 한 줄기|EC2GKIqO3hZHLzD1
+base-sunbeam|햇살 한 줄기|7g2IyWmvrOW3_Sxj
 base-snowfall|강설량|2_c9Gxv86wYEgPe5
-base-tornado|토네이도|A2T90zQT8tvuREwb
+base-tornado|토네이도|WIn9br4nif2xxumR
 base-wildfire|산불|wAorcHPKTb5ljmSj
 base-peak|산봉우리|6XL55yj85LkNWj6q
 base-mountaintop|산꼭대기|4HYL2QdKfWW5ZcSg
-base-range|산맥|zwQkCtFwW1TLykt4
+base-range|산맥|soJERrVOVpOvh4-k
 base-range|범위|vOC9zjLk_GUkd8xv
 base-bay|만|FcDWm_Z9Xa0dSN3B
 base-waterway|수로|HsJXY_NiKmT3U7_c
@@ -98,7 +98,7 @@ base-galaxy|은하|uoY7hYA_ZxMztcRV
 base-gravity|중력|PoGcDvc1PNnx7aOY
 base-species|종|TE5lUNWv9ynmg9Kz
 base-ape|유인원|LB9WE47AE3mpEWGj
-base-beaver|비버|dNsgGNFzsZIU-cMY
+base-beaver|비버|FX6NNFPetGCb3bdh
 base-hare|산토끼|bvt8qqDYYd6zk6Or
 base-lobster|바닷가재|NnXAU63FnW35Qwwm
 base-coral|산호|yc82HBauCO3X0F-s

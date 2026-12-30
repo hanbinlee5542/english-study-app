@@ -256,7 +256,6 @@ base-stretchy|잘 늘어나는|0|22jtdt
 base-durable|내구성이 좋은|0|6csjdy
 base-fragile|깨지기 쉬운|0|1j4q2oh
 base-sturdy|튼튼한|0|1hyeqh4
-base-biodegradable|생분해되는|0|1jjy7os
 base-recyclable|재활용할 수 있는|0|16yc796
 base-nonrefundable|환불되지 않는|0|kggdd9
 base-faulty|결함이 있는|0|bzr99v
@@ -326,10 +325,8 @@ base-whine|낑낑거리다|0|1ki0fpo
 base-sneak|살금살금 가다|0|15xgo0i
 base-growl|으르렁거리다|0|h7l1rp
 base-hiss|쉭쉭거리다|0|ghu3x3
-base-peck|쪼다|0|z1hpdb
 base-neigh|히힝 울다|0|u6vqud
 base-nibble|조금씩 베어 먹다|0|99dlzr
-base-dice|깍둑썰기하다|0|4yww33
 base-shred|잘게 채 썰다|0|1r56s7p
 base-stir-fry|센 불에 볶다|0|8vvkly
 base-soften|부드럽게 하다|0|13oi4fm

@@ -13,13 +13,13 @@ base-barley|보리|KCtDVuSQTvMj3W2y
 base-plain|평야|GtIOCcuwpktRo8yG
 base-tie|동점을 만들다|nUpEbLNzAo7spc-w
 base-credit|학점|5KewS9Yh7Btl5Vm7
-base-advertising|광고 활동|NOqGJA9arE7IoL7E
-base-cashback|현금 환급|kGyBaJ4WkjaPcyG6
+base-advertising|광고 활동|KCjqNCQS-E4pzdE1
+base-cashback|현금 환급|z93Kn9VP_tudG6GE
 base-option|선택권|k2_1LgwaRi1PVpF8
 base-promote|홍보하다|i82X71YaEyI_eAvW
 base-reserve|예약하다|CCRpHI2iN4CNK7oB
 base-reasonable|합리적인|wgrFsTE2ViB6QLF5
-base-fashionable|유행하는|UO-UXb4WKSR6R1M8
+base-fashionable|유행하는|Nh3huxO2jaxGzdbh
 base-seat|앉히다|3PN2-XeneYS_jFZX
 base-sign|표지|HpvSGKCEJeHVxg51
 base-experience|경력|rlg-m3uPxDhbWFfl
@@ -48,19 +48,17 @@ base-champion|챔피언|za2CHRUtdzP_6QmS
 base-championship|선수권 대회|0XruhaJ2kiYvBeJb
 base-tournament|토너먼트|3fOtxEJaYR49uPlg
 base-opponent|상대|A_8pwSEwfNzQPJR_
-base-victory|승리|IQ9zuLZP4NeeStaN
-base-defeat|패배|kbU67t0ttNRb2Y0K
+base-victory|승리|NH3NlyiT0MiWMHE3
+base-defeat|패배|lj81dUWSrJIfB5d9
 base-strength|힘|ord461kSv2ZINMJP
 base-strategy|전략|c4zEpoIFXKCuTTOJ
 base-balance|균형|U5UGnpI60XcTCcIl
-base-ballet|발레|F-3QV8_FyoN-e8ZJ
-base-marathon|마라톤|izrrzVX07vfN3BAI
+base-ballet|발레|IoRzR7UsBz-2Eqvj
 base-plot|줄거리|ICYv1RS69PiV7vhD
 base-fantasy|공상|tFg6MLLDICYu6Nl4
-base-ending|결말|ZvBHkRZmHGjfUcpG
-base-sequel|속편|gPMr8SFWx3ytlhn8
+base-sequel|속편|5orE1qsYlM_ppJn_
 base-gathering|모임|hIb2ljXq8BLynmx4
-base-attract|끌어들이다|Cz0ngxiljiChlNXP
+base-attract|끌어들이다|h-5TBMqmDKvhPHvJ
 base-decorate|장식하다|s96oQyl04WQt8KVC
 base-publish|출판하다|tZ4k5f1a9EuSs9vN
 base-illustrate|설명하다|b-NMwlgbI1rcKsy4
@@ -69,34 +67,32 @@ base-rule|다스리다|PR1TGQKhx9hqIaoZ
 base-assignment|과제|qv-WG9PW_XLzqjAW
 base-certificate|증명서|nHJDTiB_xkgpYIat
 base-admission|입학|dfpPp8tmEQgWblwp
-base-achievement|성취|OUIf0wK4RiHoFuvR
-base-success|성공|Q52BmQUDxX04btOy
-base-effort|노력|LUXla6enL2FNvOkh
+base-achievement|성취|ivYro9oL8rK1w5AA
+base-effort|노력|Hxxl31TzOMrbZCHu
 base-concentration|집중|yAMIney7PlQPq_er
 base-attitude|태도|rW-AA1KVpWrzx9Zy
 base-intelligence|지능|Vvkm0Dtz6ljWzulr
 base-detail|세부 정보|MoHGrzU8s3TjRS8l
 base-argumentation|논증|UYmpjJDSzcVrsnmM
 base-reference|참고 자료|fo-3pkYsFux9MtdL
-base-concept|개념|ypG_ySQA0Qd3vMo7
-base-expression|표정|b-3nYyMRCOt-fCqJ
+base-concept|개념|SdKArWvkHL7yiPB4
+base-expression|표정|IMVQ5cGE0CkPTYnu
 base-comma|쉼표|z-_cr_IKq-rQU_GL
 base-formula|공식|5cK11fxP30J9zakK
-base-angle|각도|DDSmVKVvpWjEs6TK
-base-triangle|삼각형|YS4wzYYxrA9ZrDxh
+base-angle|각도|MF7FL-5FaobclZUl
 base-rectangle|직사각형|n4ctfINLpjF0AZp6
 base-scale|척도|UuEA6JKV7ERmkabw
 base-scale|비늘|n1eraAVhREXuWlbh
 base-apply|적용하다|aFawF7GfKHmlzhiN
 base-achieve|성취하다|K25Fi6qoLWHjQbSR
 base-manage|해내다|3cNGRQyg5mREJSR8
-base-prove|증명하다|rP-tTW397s07XOcJ
+base-prove|증명하다|T5aC4NDFWcR_wv3G
 base-identify|확인하다|YxpYCulqpkvGOJxV
 base-develop|발전시키다|G0t06AOjNItppPbK
 base-consider|고려하다|ourl2uuBNGKYKv0V
 base-calculate|계산하다|CCQBcrGv0iAABYDI
-base-intelligent|지적인|EHnhvgcpK_eeHhVq
-base-scientific|과학적인|71Rxj0JEXQs1ftKz
+base-intelligent|지적인|2UP_M0MCMBFaDSXq
+base-scientific|과학적인|P7pxOwOz1UQQm5Mm
 base-curious|호기심 많은|PQrxfRx321nIJd99
 base-independent|독립적인|7rXBRDdQdp8HbET1
 base-confident|자신 있는|TPcZ4vK2FJCw0P2V
@@ -104,9 +100,9 @@ base-teamwork|협업|TiWE8t1wS1Y9edfh
 base-loss|패배|4HIaXToLl2Zq4x5y
 base-loss|상실|FJ2lttVff16zl1cK
 base-consultant|상담가|8qkHTEq-4hGss2Ve
-base-candidate|후보자|P0mj0j2Y2x7RbmiA
+base-candidate|후보자|NJP38yVXlgQzvGZz
 base-applicant|지원자|e_xV_Kia25qfzv32
-base-duty|의무|nPMd_vR-ohdPH8Sq
+base-duty|의무|rRGcmKWTnnTRdvgv
 base-overtime|초과 근무|ZdH_-qLXTwcXYsrM
 base-arrangement|합의|ulYJIcUk6ujhv5Eh
 base-arrangement|배열|LO1WuWnP-sbAqHJD
@@ -114,17 +110,15 @@ base-agenda|의제|_tqvcOmJ6df2p0ee
 base-issue|쟁점|pMH4CSD-RBMfQjfs
 base-priority|우선순위|vFQuuUMTbHKjvRWM
 base-pressure|압력|BatdbPmh2qAZS8ht
-base-effect|효과|t_pSEEcsJCJliYYG
 base-impact|영향|NXDrMnPvQzmFZGB7
 base-advantage|이점|-zeEU10KK-EtnNt1
 base-management|경영|LGPSlw_Ob8okW8U1
 base-communication|의사소통|Fy16Eu7l2erFbv64
-base-wealth|부|Ka4TnKRW5NkQ23oJ
+base-wealth|부|_OEBJFyx7rjFPCgq
 base-benefit|도움이 되다|xLZDoh-UQy-1clZ8
 base-decrease|감소하다|xNDLtoGClrI5f_P7
 base-depend|의존하다|snviEcTAtV2-PR2C
 base-invest|투자하다|WrjaXProh8uEyCr7
-base-recent|최근의|3fo7xDGFHyqrUWH_
 base-senior|연장자의|G6LsFJt-djgAyi4U
 base-permanent|영구적인|2m4KLhq__h9TUh1-
 base-campaign|캠페인|GhswxLBmMgsqblLp

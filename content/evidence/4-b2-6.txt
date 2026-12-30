@@ -11,17 +11,17 @@ phrase:account-for|설명하다|9o0FGZ7Q_oDaCGxU
 phrase:account-for|차지하다|RwNur26vpcdOVY4Y
 phrase:take-office|취임하다|NlLXmUAf64aO3kqX
 phrase:come-across|인상을 주다|FQJ0gJt4uv5RATeP
-phrase:fall-short-of|~에 미치지 못하다|s4SJ8QKH14RropiO
+phrase:fall-short-of|~에 미치지 못하다|lp_u9dhZgGNXMCOM
 phrase:turn-a-profit|이익을 내다|6cu1ZIoMc_fYvQ8z
 phrase:comply-with|~을 준수하다|zqXY2hWPOFfO7Nz-
 phrase:break-down|결렬되다|yQuUx2_WLHSBBJdp
 phrase:take-off|급성장하다|7jilSXu3d3Dtr57j
-phrase:break-out-of|~을 깨고 나오다|aYm7JpIe628BtbME
-phrase:have-little-choice-but-to|~할 수밖에 없다|QtFonuX76FzjwkzX
+phrase:break-out-of|~을 깨고 나오다|t_QC9PCzaFV613lc
+phrase:have-little-choice-but-to|~할 수밖에 없다|rKl3eNuvbHsd84-n
 phrase:move-into|~에 진출하다|aCdXZ0t5ShvZrEWv
 phrase:hand-down|선고하다|NbMYEzhxMRpm1oBc
 phrase:on-the-brink-of|~하기 직전인|QK7W94nEg_N2UR4U
-phrase:rest-on|~에 근거하다|sBdbBXc6SS0ngVej
+phrase:rest-on|~에 근거하다|HGAz-ZVRT46v-6vv
 phrase:go-so-far-as-to|심지어 ~하기까지 하다|Bue1qDP3U4DX0eK-
 phrase:on-the-basis-of|~을 근거로|d-0jGRbXPNnYWYeQ
 lesson:well-fatigue||zXOyigM4GIFWba7I
@@ -35,18 +35,18 @@ lesson:well-anxiety||hONv_qIw7Zj3mhcE
 lesson:well-rest||kCC8POa2dPSP7KGQ
 lesson:well-rehab||KjGkAgbK0dloYxYE
 lesson:well-habit||fzp5WI7InD8O3Jx5
-lesson:well-strain||PRRivw7mn9jcVYZY
+lesson:well-strain||nWUOj-S-42OMdLMh
 lesson:well-record||mDEItqeSDpuRudbR
 lesson:well-class||UliV4lNvkgxqAJLH
 lesson:well-endurance||F0-hz_m1YcK7gpNP
-lesson:well-track||Yp_HxZ3q96Ocx60m
-lesson:well-week||_FNk6E5uaL7TEm1L
+lesson:well-track||fHVGHWCVM0z-VeYI
+lesson:well-week||shgB7Pk0TCbGowwi
 lesson:well-notes||g7UbRncQdhkeQIBV
 lesson:well-hour||zFr9sdYLA38xunP2
 lesson:well-feeling||-7hWGkZCm0NxOmV3
 lesson:well-recall||loKomgh5nUS3qJ-8
 lesson:well-energy||x3SjLXnF-aaRatIv
-lesson:well-cancel||Dnh7DUpFZiG7iLWq
+lesson:well-cancel||uxEsTO084KU6E7-6
 lesson:well-chat||vCsx5RhZi6GyeETi
 lesson:well-window||xeuOVLG4F7A6DRS7
 lesson:kind-notice||Kqos96Be4eztb_wo
@@ -54,16 +54,16 @@ lesson:kind-schedule||UYy_VpzvR8nW8_br
 lesson:kind-keep||iR4oh2WyBZGYLDXr
 lesson:kind-rude||ImI6tgkwUNXXMIWe
 lesson:kind-key||EWnPDkpPldwSBS_A
-lesson:kind-hesitate||wy_T3NjruCjb6bc_
+lesson:kind-hesitate||HXhkwV36JtMjsWZ8
 lesson:kind-assume||ed1J9P64y4-YmqYv
-lesson:kind-warning||0nVnYkfamtCwzDwJ
+lesson:kind-warning||1QGlfGQr4Rbk7zUQ
 lesson:kind-late||Lx9Cqitb6fjQxbA-
 lesson:kind-step||Eakuzqz9LvcFn9xf
 lesson:housing-notice||gZHK6kUJUxiCeSor
 lesson:housing-renew||kg49TyNVCPWC-MFN
 lesson:housing-warn||wm7hd2nBZfbelin6
-lesson:housing-route||0HWnn9MYawtxpxX2
-lesson:housing-ad||qXE090huTczxZ2hq
+lesson:housing-route||xXw8PmHUKxnvFgFm
+lesson:housing-ad||55Cc0-Ygte_8xvqr
 lesson:market-smell||JFWOGna6AVDgXuol
 lesson:market-freezer||_zkb8inoYuZXTKu5
 lesson:market-heavy||9lAo5tJTohi84d03
@@ -73,9 +73,9 @@ lesson:kitchen-watched||XKWfFP67N8tgLg4z
 lesson:kitchen-timing||LB1GDobi91IiboEH
 lesson:kitchen-burnt||92_wOc5DsVs2ZH2Y
 lesson:order-late||nMBs24JVyuKtTN8e
-lesson:order-ask||zDJuxYZzuOfxTloA
-lesson:order-skip||wgc36EbdnqKactUg
-lesson:order-double||24X50MnmvTEwfVSt
+lesson:order-ask||hfXxZJ_snMAXwjDN
+lesson:order-skip||Pz1seIHLy4c_5Vdp
+lesson:order-double||oVGO07XrCfv39Pzc
 lesson:cafe-charge||o8j4-dmB8aYuMYUJ
 lesson:cafe-syrup||tFcusyWkVqVTrJ8r
 lesson:cafe-table||XcGKgWJ_RCJ1inqW
@@ -84,6 +84,6 @@ lesson:gate-clear||XafB2S0LiuI1yTaS
 lesson:stay-change||Ww6B1OiNHa4XWFr1
 lesson:rail-connection||Qg7w52mgj4b0HOle
 lesson:road-deduction||G9xX0QQO3KhvlJgB
-lesson:port-return||AGx92hYCjpK-ILgc
+lesson:port-return||ODPfI_-B5C5m-9kU
 lesson:route-confusing||GOCZoo7mj97r0bWk
 lesson:tour-best||bXsKE5aVSRhxSsfG

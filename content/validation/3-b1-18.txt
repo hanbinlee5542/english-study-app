@@ -8,7 +8,6 @@ base-connection|관계|0|12q1anp
 base-harbor|항구|0|1jwlzap
 base-request|요청하다|0|1078k1q
 base-wander|돌아다니다|0|1t59kj9
-base-ability|능력|0|auellt
 base-publish|게시하다|0|g228up
 base-term|용어|0|18hiiny
 base-present|현재의|0|1rnqvq1
@@ -49,7 +48,6 @@ base-bore|지루한 사람|0|oyswak
 base-trainee|연수생|0|cb0okt
 base-unreliable|믿을 수 없는|0|1dnwr7m
 base-riverbank|강둑|0|15go3rb
-base-boulder|큰 바위|0|yjxtj4
 base-lean|기대다|0|dpovtp
 base-swarm|무리|0|11q0agr
 base-kicker|공을 차는 선수|0|1jnvwyq

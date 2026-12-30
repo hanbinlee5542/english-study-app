@@ -8,7 +8,6 @@ base-ingredient|재료|0|zgwzh8
 base-taste|맛보다|0|12e1d43
 base-taste|맛이 나다|0|14lb0df
 base-smell|냄새가 나다|0|1ofb0rw
-base-service|서비스|0|1ok4czn
 base-reservation|예약|0|1pwcw1c
 base-tip|조언|0|6mk113
 base-counter|계산대|0|wvqwj9

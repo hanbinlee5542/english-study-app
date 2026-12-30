@@ -25,18 +25,18 @@ const word=(en:string)=>lookup.get('base-'+en)!
 const entries=baseItems.flatMap(item=>(item.senses??[item]).map(s=>inSense(item,s.ko)))
 const units=new Map(entries.map(i=>[unitKey(i),i]))
 // Preserve the original membership of the v1.1.2 regression suites even
-// for meanings now introduced earlier. Never lower a suite's case count.
-const earlierB1=new Map<string,string>()
+// for meanings that move in either direction. Never lower a suite's case count.
+const movedWords=new Map<string,string>()
 let originalBatch=''
 for(const line of readFileSync('tests/fixtures/v112-b1-words.txt','utf8').split(/\r?\n/)){
  if(!line||line.startsWith('#'))continue
- if(/^@3-b1-(1[2-9]|2[0-4])$/.test(line)){originalBatch=line.slice(1);continue}
+ if(/^@(3-b1-(1[2-9]|2[0-4])|4-b2-([7-9]|1[0-4])|5-c1-[5-9]|6-c2-[3-5])$/.test(line)){originalBatch=line.slice(1);continue}
  const entry=units.get(line)
- if(!originalBatch||!entry||entry.priorGrade!==3||entry.grade>=3||earlierB1.has(line))throw Error('Incorrect B1 regression case '+line)
- earlierB1.set(line,originalBatch)
+ if(!originalBatch||!entry||entry.level!==1||entry.priorGrade!==Number(originalBatch[0])||movedWords.has(line))throw Error('Incorrect original regression case '+line)
+ movedWords.set(line,originalBatch)
 }
-const originalB1=(batch:string)=>entries.filter(i=>i.level===1&&
- (earlierB1.get(unitKey(i))??receipts.get(unitKey(i))?.batch)===batch)
+const originalWords=(batch:string)=>entries.filter(i=>i.level===1&&
+ (movedWords.get(unitKey(i))??receipts.get(unitKey(i))?.batch)===batch)
 const report=process.env.DAYLING_STATUS==='1'||process.env.npm_lifecycle_event==='validation'
 const issues=checkEvidence(entries,receipts,report)
 const changedLinks=new Set(issues)
@@ -80,10 +80,10 @@ it('P02 keeps every previously available word sense and phrase, with no automati
 
 it('counts each sense and issued lesson only once, with no stale or orphaned review records',()=>{
  expect(entries.length).toBe(units.size)
- expect(earlierB1.size).toBe(332)
- expect(entries.filter(i=>i.priorGrade===3&&i.grade<3).map(unitKey).sort()).toEqual([...earlierB1.keys()].sort())
- expect(batches.map(v=>v.total+v.aliases)).toEqual([1581,4509,15055,12829,6874,3194,734])
- expect(batches.map(v=>v.total)).toEqual([1581,4507,15053,12826,6869,3190,734])
+ expect(movedWords.size).toBe(554)
+ expect(entries.filter(i=>i.level===1&&(i.priorGrade??0)>=3&&receipts.get(unitKey(i))?.batch.startsWith('starter-')).map(unitKey).sort()).toEqual([...movedWords.keys()].sort())
+ expect(batches.map(v=>v.total+v.aliases)).toEqual([1439,4436,15066,13142,6893,3197,717])
+ expect(batches.map(v=>v.total)).toEqual([1439,4434,15064,13139,6888,3193,717])
  expect(aliases.get('base-constraint|제약 조건')).toBe('base-constraint|제약')
  expect(aliases.get('base-ask|질문하다')).toBe('base-ask|묻다')
  expect(aliases.get('base-video|동영상')).toBe('base-video|영상')
@@ -104,7 +104,7 @@ it('counts each sense and issued lesson only once, with no stale or orphaned rev
   console.table(batches)
  }
  expect(errors.slice(0,20)).toEqual([])
- expect(batches.map(v=>v.word)).toEqual([915,1584,2975,2782,1844,1008,343])
+ expect(batches.map(v=>v.word)).toEqual([773,1511,2986,3095,1863,1011,326])
  for(const b of batches){
   expect(b.complete,b.name).toBe(b.total)
   expect(b.aliasOpen+b.changed+b.pending+b.excluded,b.name).toBe(0)
@@ -1487,7 +1487,7 @@ it('checks housing, meals and travel across B1 prompts and all accepted alternat
  expect(askedItem(flat,{...question(flat,'write',baseItems),edition:undefined}).ko).toContain('세놓으시나요')
 })
 it('checks B1 nouns and US pronunciation across nature, food, sports and work',()=>{
- const rows=originalB1('3-b1-12')
+ const rows=originalWords('3-b1-12')
  expect(rows).toHaveLength(315)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1502,7 +1502,7 @@ it('checks B1 nouns and US pronunciation across nature, food, sports and work',(
  }
 })
 it('keeps contextual B1 noun readings separate from unrelated literal meanings',()=>{
- const rows=originalB1('3-b1-13')
+ const rows=originalWords('3-b1-13')
  expect(rows).toHaveLength(352)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1516,7 +1516,7 @@ it('keeps contextual B1 noun readings separate from unrelated literal meanings',
  }
 })
 it('checks B1 verb forms, particles, modifiers, and similar words in their examples',()=>{
- const rows=originalB1('3-b1-14')
+ const rows=originalWords('3-b1-14')
  expect(rows).toHaveLength(488)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1534,7 +1534,7 @@ it('checks B1 verb forms, particles, modifiers, and similar words in their examp
  }
 })
 it('checks single ambiguous word readings in 311 B1 contexts',()=>{
- const rows=originalB1('3-b1-15')
+ const rows=originalWords('3-b1-15')
  expect(rows).toHaveLength(311)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1550,7 +1550,7 @@ it('checks single ambiguous word readings in 311 B1 contexts',()=>{
  }
 })
 it('checks B1 senses for family, travel, work and sports without duplicating aliases',()=>{
- const rows=originalB1('3-b1-16')
+ const rows=originalWords('3-b1-16')
  expect(rows).toHaveLength(329)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1567,7 +1567,7 @@ it('checks B1 senses for family, travel, work and sports without duplicating ali
  }
 })
 it('validates B1 uses of run, catch and temperatures',()=>{
- const rows=originalB1('3-b1-17')
+ const rows=originalWords('3-b1-17')
  expect(rows).toHaveLength(130)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1580,7 +1580,7 @@ it('validates B1 uses of run, catch and temperatures',()=>{
  }
 })
 it('distinguishes B1 service, mobile reception and idiomatic actions',()=>{
- const rows=originalB1('3-b1-18')
+ const rows=originalWords('3-b1-18')
  expect(rows).toHaveLength(68)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1594,7 +1594,7 @@ it('distinguishes B1 service, mobile reception and idiomatic actions',()=>{
  }
 })
 it('uses the complete phrase and correct senses for B1 collocations',()=>{
- const rows=originalB1('3-b1-19')
+ const rows=originalWords('3-b1-19')
  expect(rows).toHaveLength(275)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1622,7 +1622,7 @@ it('uses the complete phrase and correct senses for B1 collocations',()=>{
  }
 })
 it('keeps the second interview, repeated pronouns and so-that result clauses separate',()=>{
- const rows=originalB1('3-b1-20')
+ const rows=originalWords('3-b1-20')
  expect(rows).toHaveLength(160)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1644,7 +1644,7 @@ it('keeps the second interview, repeated pronouns and so-that result clauses sep
  }
 })
 it('separates B1 literal and idiomatic meanings in health, feelings and nature',()=>{
- const rows=originalB1('3-b1-21')
+ const rows=originalWords('3-b1-21')
  expect(rows).toHaveLength(130)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1659,7 +1659,7 @@ it('separates B1 literal and idiomatic meanings in health, feelings and nature',
  }
 })
 it('explains business and technology idioms in B1',()=>{
- const rows=originalB1('3-b1-22')
+ const rows=originalWords('3-b1-22')
  expect(rows).toHaveLength(202)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1673,7 +1673,7 @@ it('explains business and technology idioms in B1',()=>{
  }
 })
 it('keeps social, work and weather vocabulary in context in B1',()=>{
- const rows=originalB1('3-b1-23')
+ const rows=originalWords('3-b1-23')
  expect(rows).toHaveLength(126)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1687,7 +1687,7 @@ it('keeps social, work and weather vocabulary in context in B1',()=>{
  }
 })
 it('checks the remaining B1 sports, equipment and travel examples',()=>{
- const rows=originalB1('3-b1-24')
+ const rows=originalWords('3-b1-24')
  expect(rows).toHaveLength(118)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1819,7 +1819,7 @@ it('retains issued B2 prompts and explains prices, assumptions and changes to a 
  }
 })
 it('B2 keeps prediction, US verb stress and rising price notes in word examples',()=>{
- const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-7')
+ const rows=originalWords('4-b2-7')
  expect(rows).toHaveLength(260)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1832,7 +1832,7 @@ it('B2 keeps prediction, US verb stress and rising price notes in word examples'
  }
 })
 it('B2 checks irregular repayment, digging in a yard and an educated adjective',()=>{
- const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-8')
+ const rows=originalWords('4-b2-8')
  expect(rows).toHaveLength(262)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1851,7 +1851,7 @@ it('B2 checks irregular repayment, digging in a yard and an educated adjective',
  }
 })
 it('B2 distinguishes learned as a verb, radio waves and an adjective after it is',()=>{
- const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-9')
+ const rows=originalWords('4-b2-9')
  expect(rows).toHaveLength(266)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1864,7 +1864,7 @@ it('B2 distinguishes learned as a verb, radio waves and an adjective after it is
  }
 })
 it('B2 links a litter of kittens, the past tense of read and a passive with highly',()=>{
- const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-10')
+ const rows=originalWords('4-b2-10')
  expect(rows).toHaveLength(241)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1878,7 +1878,7 @@ it('B2 links a litter of kittens, the past tense of read and a passive with high
  }
 })
 it('B2 resolves winds along a coast, open grassland and quadratic equations',()=>{
- const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-11')
+ const rows=originalWords('4-b2-11')
  expect(rows).toHaveLength(234)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1896,7 +1896,7 @@ it('B2 resolves winds along a coast, open grassland and quadratic equations',()=
  }
 })
 it('B2 reads first class as a lesson while preserving first-class travel and both senses of her',()=>{
- const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-12')
+ const rows=originalWords('4-b2-12')
  expect(rows).toHaveLength(237)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1912,7 +1912,7 @@ it('B2 reads first class as a lesson while preserving first-class travel and bot
  }
 })
 it('B2 separates relay from a race, and distinguishes training, public policy and nomination',()=>{
- const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-13')
+ const rows=originalWords('4-b2-13')
  expect(rows).toHaveLength(188)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -1928,7 +1928,7 @@ it('B2 separates relay from a race, and distinguishes training, public policy an
  }
 })
 it('B2 explains pet abuse, overload and a reduction in travel time',()=>{
- const rows=entries.filter(i=>i.grade===4&&i.level===1&&receipts.get(unitKey(i))?.batch==='4-b2-14')
+ const rows=originalWords('4-b2-14')
  expect(rows).toHaveLength(161)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -2037,7 +2037,7 @@ it('C1 keeps passive verbs, feelings, and extra baggage separate from time',()=>
  }
 })
 it('C1 ties the verb coordinate and nominal transplant and recount to distinct pronunciations',()=>{
- const rows=entries.filter(i=>i.grade===5&&i.level===1&&receipts.get(unitKey(i))?.batch==='5-c1-5')
+ const rows=originalWords('5-c1-5')
  expect(rows).toHaveLength(297)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -2056,7 +2056,7 @@ it('C1 ties the verb coordinate and nominal transplant and recount to distinct p
  }
 })
 it('C1 distinguishes an incentive from an obligation, promising as an adjective and the verb elaborate',()=>{
- const rows=entries.filter(i=>i.grade===5&&i.level===1&&receipts.get(unitKey(i))?.batch==='5-c1-6')
+ const rows=originalWords('5-c1-6')
  expect(rows).toHaveLength(220)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -2078,7 +2078,7 @@ it('C1 distinguishes an incentive from an obligation, promising as an adjective 
  }
 })
 it('C1 separates legal hearings, contractual obligations and learned from physical senses',()=>{
- const rows=entries.filter(i=>i.grade===5&&i.level===1&&receipts.get(unitKey(i))?.batch==='5-c1-7')
+ const rows=originalWords('5-c1-7')
  expect(rows).toHaveLength(204)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -2097,7 +2097,7 @@ it('C1 separates legal hearings, contractual obligations and learned from physic
  }
 })
 it('C1 distinguishes legal damages, computer strings and around-the-clock operations',()=>{
- const rows=entries.filter(i=>i.grade===5&&i.level===1&&receipts.get(unitKey(i))?.batch==='5-c1-8')
+ const rows=originalWords('5-c1-8')
  expect(rows).toHaveLength(229)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -2115,7 +2115,7 @@ it('C1 distinguishes legal damages, computer strings and around-the-clock operat
  }
 })
 it('C1 teaches the two uses of sanction and the spelling of acquitted',()=>{
- const rows=entries.filter(i=>i.grade===5&&i.level===1&&receipts.get(unitKey(i))?.batch==='5-c1-9')
+ const rows=originalWords('5-c1-9')
  expect(rows).toHaveLength(62)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -2170,7 +2170,7 @@ it('C2 reads passive, comparative and negative clauses in independent items and 
  }
 })
 it('C2 retrieves the doubled n in underpin and explains spreading false information',()=>{
- const rows=entries.filter(i=>i.grade===6&&i.level===1&&receipts.get(unitKey(i))?.batch==='6-c2-3')
+ const rows=originalWords('6-c2-3')
  expect(rows).toHaveLength(80)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -2190,7 +2190,7 @@ it('C2 retrieves the doubled n in underpin and explains spreading false informat
  }
 })
 it('C2 resolves a formal motion, barriers to change, and a case for pluralism',()=>{
- const rows=entries.filter(i=>i.grade===6&&i.level===1&&receipts.get(unitKey(i))?.batch==='6-c2-4')
+ const rows=originalWords('6-c2-4')
  expect(rows).toHaveLength(113)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()
@@ -2211,7 +2211,7 @@ it('C2 resolves a formal motion, barriers to change, and a case for pluralism',(
  }
 })
 it('C2 distinguishes train services, court transcripts and career promotions and handles annulled',()=>{
- const rows=entries.filter(i=>i.grade===6&&i.level===1&&receipts.get(unitKey(i))?.batch==='6-c2-5')
+ const rows=originalWords('6-c2-5')
  expect(rows).toHaveLength(150)
  for(const i of rows){
   expect(i.example&&i.exampleKo&&i.ipa,unitKey(i)).toBeTruthy()

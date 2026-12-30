@@ -1,7 +1,6 @@
 # ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
 @3
 base-exist|존재하다|0|nfe0au
-base-attack|공격하다|0|1f2kh7a
 base-trap|가두다|0|1yjg85b
 base-environmental|환경의|0|1joa28y
 base-humid|습한|0|1cyhnam
@@ -80,7 +79,6 @@ base-diligent|부지런한|0|c52usm
 base-dependent|의존하는|0|ow2486
 base-distressed|괴로워하는|0|1thsp03
 base-attentive|세심한|0|bgnv9n
-base-capricious|변덕스러운|0|12f4kw9
 base-spoil|응석받이로 키우다|0|1r63no1
 base-discourage|의욕을 꺾다|0|22qwli
 base-inquire|문의하다|0|ygs37q
@@ -102,8 +100,6 @@ base-fulfill|이행하다|0|wurreq
 base-figure|생각하다|0|17w02pq
 base-analyst|분석가|0|2d6jr8
 base-inspector|검사관|0|gjqu7e
-base-conservator|보존 전문가|0|4zcero
-base-meteorologist|기상학자|0|rjhv72
 base-filmmaker|영화 제작자|0|157nslf
 base-work-life|일과 삶의|0|1uta6uk
 base-flustered|당황한|0|1m34m4d
@@ -135,7 +131,6 @@ base-perk|특전|0|1a3u7ha
 base-tariff|관세|0|16t288x
 base-overstock|과잉 재고|0|u9f7ly
 base-splurge|돈을 펑펑 쓰다|0|1aeaj2g
-base-replenish|보충하다|0|1l4f7cp
 base-engrave|새기다|0|3hht8g
 base-tighten|조이다|0|15lvucv
 base-outbid|더 높은 값을 부르다|0|138ba3u
@@ -151,7 +146,6 @@ base-snug|꼭 맞는|0|10xc15q
 base-flimsy|엉성한|0|z62qp
 base-delicate|섬세한|0|1euaiel
 base-transparent|투명한|0|1thmj4z
-base-opaque|불투명한|0|1ufhuaw
 base-excessive|과도한|0|e3xnjj
 base-gadget|소형 기기|0|1xftlro
 base-appliance|가전제품|0|kqo4d7

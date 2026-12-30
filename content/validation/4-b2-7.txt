@@ -32,11 +32,7 @@ base-promote|촉진하다|0|414j0h
 base-guarantee|보장|0|5k2e76
 base-guarantee|보장하다|0|115drxq
 base-merchant|상인|0|7i0nls
-base-consumer|소비자|0|17xzt5v
 base-transaction|거래|0|196x1j
-base-luxury|사치|0|hopogf
-base-currency|통화|0|1bnzlo1
-base-complaint|불만|0|fzljsw
 base-shortage|부족|0|1gx5jx0
 base-overcharge|과다 청구하다|0|1214k3k
 base-withdraw|인출하다|0|1k9m92r
@@ -48,7 +44,6 @@ base-transfer|전송하다|0|xt450m
 base-transfer|이동|0|321tqb
 base-connection|접속|0|1kfjaow
 base-arrange|마련하다|0|jh35rz
-base-request|요청|0|p720qb
 base-domestic|가축으로 기르는|0|el5riq
 base-congestion|혼잡|0|gp7kh1
 base-collision|충돌|0|xs0lq6
@@ -65,7 +60,6 @@ base-member|의원|0|clxsap
 base-court|궁정|0|c7i3z7
 base-attract|마음을 끌다|0|9lcuy
 base-lyric|노랫말|0|h8iht2
-base-celebrity|유명인|0|g7y1uq
 base-masterpiece|걸작|0|1lh7jg2
 base-edition|판|0|1lt08bd
 base-biography|전기|0|y59028
@@ -74,13 +68,10 @@ base-audition|오디션|0|1t5ig5x
 base-creativity|창의력|0|9nvm6i
 base-rehearse|연습하다|0|oxl53k
 base-demonstrate|보여 주다|0|hsf1pk
-base-appreciate|감사하다|0|hvgghc
 base-appreciate|고마워하다|0|1dg6b8f
-base-classical|고전적인|0|1ghqb6a
 base-remarkable|주목할 만한|0|1f3wjsd
 base-athletic|운동을 잘하는|0|1ayxdwd
 base-imaginative|상상력이 풍부한|0|tpisgs
-base-incredible|믿기 힘든|0|1ngrxz6
 base-term|조건|0|1oqofah
 base-application|응용|0|y85atr
 base-rank|순위를 매기다|0|1s6rmvi
@@ -89,15 +80,10 @@ base-statement|명세서|0|af5gpx
 base-expression|수식|0|1ik1b2o
 base-critical|중대한|0|1m29js9
 base-discipline|훈육|0|1g5xfxr
-base-seminar|세미나|0|1swaa6w
-base-tutor|개인 교사|0|180j2s6
 base-questionnaire|설문지|0|12ygulm
-base-sample|표본|0|7cq4qv
 base-contrast|대조|0|rfpub1
 base-abstract|초록|0|opake2
 base-abstract|추상적인|0|8rlhi2
-base-researcher|연구자|0|zx2n4k
-base-mathematics|수학|0|k62j3r
 base-philosophy|철학|0|26qx5p
 base-variable|변수|0|1of9j8
 base-accuracy|정확성|0|d58jrp
@@ -106,7 +92,6 @@ base-evaluate|평가하다|0|1qcdncq
 base-investigate|조사하다|0|nisrgv
 base-estimate|추정하다|0|3kmvk8
 base-distinguish|구별하다|0|6y11dd
-base-reject|거부하다|0|zbpfdk
 base-qualify|자격을 얻다|0|pbxxkb
 base-criticize|비판하다|0|imka57
 base-highlight|강조하다|0|1ugbjdl
@@ -129,7 +114,6 @@ base-negotiation|협상|0|qq6lo1
 base-policy|보험 증권|0|f3nyis
 base-invoice|송장|0|1gj17d0
 base-deposit|예금|0|golucg
-base-bonus|상여금|0|4swgf6
 base-savings|저축|0|1th2t1m
 base-decline|감소하다|0|15ny5wr
 base-reduction|감소|0|13putus

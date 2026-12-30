@@ -31,31 +31,30 @@ base-door|문|0|fpzq05
 base-wall|벽|0|14uio4h
 base-floor|바닥|0|16n5ggr
 base-chair|의자|0|z9ksad
-base-table|탁자|0|a5dp85
+base-table|탁자|0|1r97zym
 base-bed|침대|0|2psovx
 base-bag|가방|0|10g4amo
 base-box|상자|0|ubl5kg
 base-cup|컵|0|943ni9
-base-bottle|병|0|g8id9e
+base-bottle|병|0|1mys99g
 base-key|열쇠|0|h6mq2
-base-phone|전화기|0|iinu38
+base-phone|전화기|0|1e0dglu
 base-clock|시계|0|prkvdl
 base-ball|공|0|178xchf
 base-hat|모자|0|dhkvjk
 base-shoe|신발|0|ieqcs
 base-shirt|셔츠|0|hha66u
-base-coat|외투|0|1dkpcsk
+base-coat|외투|0|1t8nr4v
 base-dress|원피스|0|i4rm0x
-base-family|가족|0|1gglaey
+base-family|가족|0|11u9hz0
 base-mom|엄마|0|1a40eqf
 base-dad|아빠|0|1ybblpc
-base-mother|어머니|0|1g4tiw1
-base-father|아버지|0|1akk6bx
+base-mother|어머니|0|hy50re
+base-father|아버지|0|10yghye
 base-baby|아기|0|1hgl665
-base-brother|남자 형제|0|6d62eg
+base-brother|남자 형제|0|vhkbvr
 base-sister|여자 형제|0|s8d167
-base-son|아들|0|ixnlbv
-base-daughter|딸|0|yare4y
+base-son|아들|0|1y5abgu
 base-boy|소년|0|iprj6d
 base-girl|소녀|0|z4fu7s
 base-man|남자|0|1moumel
@@ -68,24 +67,24 @@ base-night|밤|0|g6ipke
 base-time|시간|0|17boh66
 base-year|해|0|uhvvmv
 base-today|오늘|0|1u1jvlc
-base-tomorrow|내일|0|14ympv0
-base-yesterday|어제|0|seb7kk
+base-tomorrow|내일|0|1d2uzsh
+base-yesterday|어제|0|1yh5u6x
 base-week|주|0|1gewney
-base-month|달|0|1hda98n
-base-hour|한 시간|0|f9x8sv
+base-month|달|0|1g4xtt1
+base-hour|한 시간|0|qkkwnh
 base-minute|분|0|1wwyqkb
 base-money|돈|0|1cj1wct
 base-picture|그림|0|1q5tlxf
 base-big|큰|0|1rn3wcr
-base-small|작은|0|4pmv2j
+base-small|작은|0|wsik1q
 base-good|좋은|0|1p47zev
-base-bad|나쁜|0|ewkksg
+base-bad|나쁜|0|1v3mycf
 base-red|빨간|0|c1kkzy
 base-blue|파란|0|4yp51g
 base-green|초록색의|0|1itt6gv
 base-yellow|노란|0|1fbvd6r
-base-black|검은|0|x6b5w1
-base-white|흰|0|7qbre6
+base-black|검은|0|d4mxmy
+base-white|흰|0|ecc0b9
 base-pink|분홍색의|0|jimixy
 base-purple|보라색의|0|szfwpy
 base-old|오래된|0|19hycb0
@@ -96,7 +95,7 @@ base-cold|차가운|0|69ygc6
 base-cold|추운|0|1sd3mfo
 base-long|긴|0|jk9xsl
 base-short|짧은|0|1xpbm9x
-base-tall|키가 큰|0|w9b7na
+base-tall|키가 큰|0|4zvz8d
 base-fast|빠른|0|16zngev
 base-slow|느린|0|uixxie
 base-nice|좋은|0|1jym3ik
@@ -116,21 +115,21 @@ base-egg|달걀|0|my78o
 base-rice|밥|0|5hqo52
 base-fish|물고기|0|17c7g00
 base-meat|고기|0|1ote4r2
-base-chicken|닭고기|0|1x9yvzs
+base-chicken|닭고기|0|1fzhqad
 base-cheese|치즈|0|1ap1ju5
-base-banana|바나나|0|1ng7dpy
-base-orange|오렌지|0|9j95ad
+base-banana|바나나|0|1imeklf
+base-orange|오렌지|0|g40iam
 base-grape|포도|0|1583hl3
-base-juice|주스|0|rsbe0e
+base-juice|주스|0|z32rpx
 base-tea|차|0|1v2owmd
 base-soup|수프|0|suodug
 base-fruit|과일|0|u0flqb
 base-cookie|쿠키|0|2j2kja
 base-candy|사탕|0|7g9hy2
 base-eat|먹다|0|jeejx7
-base-drink|마시다|0|1bq3tgx
+base-drink|마시다|0|1bnv1gq
 base-cut|자르다|0|1h5p4sx
-base-cook|요리하다|0|8cb01m
+base-cook|요리하다|0|1ph205d
 base-can|할 수 있다|0|tovx9f
 base-duck|오리|0|1lzrsi0
 base-car|자동차|0|1j9ap7r
@@ -144,7 +143,7 @@ base-map|지도|0|kxwn7o
 base-hotel|호텔|0|13435ix
 base-song|노래|0|11xjlow
 base-dance|춤|0|p8en5y
-base-game|게임|0|fg9v1g
+base-game|게임|0|eat6kz
 base-movie|영화|0|oivpze
 base-dog|개|0|1238r3p
 base-cat|고양이|0|1p9hvyt
@@ -152,12 +151,11 @@ base-bird|새|0|cmsb08
 base-pet|반려동물|0|13gizrk
 base-sing|노래하다|0|oz7ev1
 base-swim|수영하다|0|2so7fd
-base-draw|그리다|0|1n3s894
-base-paint|그림을 그리다|0|1kifv6e
+base-draw|그리다|0|77dvt3
 base-jump|뛰어오르다|0|122wvrq
 base-story|이야기|0|19bln9j
 base-star|별|0|jk25xz
-base-school|학교|0|1ucw2v7
+base-school|학교|0|5ku0m
 base-student|학생|0|nuiyn
 base-teacher|선생님|0|w40f2r
 base-class|수업|0|1aocwl4
@@ -173,7 +171,7 @@ base-eye|눈|0|ivkw4h
 base-ear|귀|0|1x47i2
 base-nose|코|0|dg1xdq
 base-mouth|입|0|19tiah5
-base-tooth|이|0|a13g5f
+base-tooth|이|0|avyfmh
 base-hand|손|0|9aap5o
 base-foot|발|0|pk3b0o
 base-leg|다리|0|15w3fo3
@@ -191,33 +189,28 @@ base-we|우리|0|1lxb4qb
 base-they|그들|0|1sqeo05
 base-me|나를|0|1dzwdxp
 base-him|그를|0|1nnvjy1
-base-her|그녀를|0|oks4p2
-base-her|그녀의|0|nmc1rn
-base-us|우리를|0|1e90rwa
-base-them|그들을|0|19x3kqf
+base-her|그녀를|0|64l32o
+base-her|그녀의|0|bkd7gi
+base-us|우리를|0|pv559n
+base-them|그들을|0|1vv89hx
 base-this|이것|0|1hd25q3
 base-that|저것|0|mt0ik8
-base-these|이것들|0|1iivkuv
-base-those|저것들|0|72ossr
-base-who|누구|0|jgqqh1
-base-what|무엇|0|dfkh46
+base-who|누구|0|q1i3ha
+base-what|무엇|0|1lvdk25
 base-my|나의|0|1v9rs45
 base-your|너의|0|iy4biz
 base-his|그의|0|1oaa7oe
 base-our|우리의|0|1w6jb8q
-base-their|그들의|0|1vtap05
-base-its|그것의|0|1qt2a4c
-base-some|약간의|0|1f0agjg
 base-all|모든|0|1c04tqb
-base-a|하나의|0|1ymd9f
-base-an|하나의|0|19zfcsp
-base-the|그|0|1yv11ga
+base-a|하나의|0|1e9fe0p
+base-an|하나의|0|82804z
+base-the|그|0|10lvm8s
 base-not|아니다|0|o84e08
 base-yes|예|0|c5r90n
 base-no|아니요|0|1gumec5
-base-where|어디|0|f4360m
+base-where|어디|0|7u5lgd
 base-when|언제|0|1qazrnm
-base-why|왜|0|ls1pv0
+base-why|왜|0|1rbdr8b
 base-how|어떻게|0|1g8zh5a
 base-then|그때|0|swcqdo
 base-so|그렇게|0|cvwx23
@@ -227,16 +220,16 @@ base-or|또는|0|9gwnce
 base-but|하지만|0|6n8e3o
 base-in|안에|0|4l7fwj
 base-on|위에|0|l7ckyg
-base-at|에서|0|yvza3
-base-to|로|0|tf6u0t
+base-at|에서|0|x9fqnl
+base-to|로|0|6jbkzj
 base-from|부터|0|zx5jl7
 base-for|위해|0|bvgtip
 base-with|함께|0|17hpnoe
 base-of|의|0|zea64n
 base-under|아래에|0|1qvy5ws
-base-hello|안녕하세요|0|121q8ng
+base-hello|안녕하세요|0|6wjqz9
 base-hi|안녕|0|jcow8r
-base-goodbye|안녕히 가세요|0|1cgsf25
+base-goodbye|안녕히 가세요|0|rlihee
 base-bye|잘 가|0|18y3qmh
 base-wow|와|0|1uzb4l4
 base-oh|오|0|hefyov
@@ -248,7 +241,7 @@ base-four|넷|0|1ama2nn
 base-five|다섯|0|14z3ep0
 base-six|여섯|0|13q6920
 base-seven|일곱|0|owom6v
-base-eight|여덟|0|n8o5yq
+base-eight|여덟|0|q1f13d
 base-nine|아홉|0|1e1y4cc
 base-ten|열|0|1w1goql
 base-eleven|열하나|0|1y81btx
@@ -259,31 +252,25 @@ base-rain|비|0|sxcrig
 base-snow|눈|0|352ir8
 base-tree|나무|0|1nzqfn1
 base-flower|꽃|0|71r0oe
-base-grass|풀|0|m4sgsq
+base-grass|풀|0|erk3nw
 base-sea|바다|0|dvf2so
-base-mountain|산|0|fnhuwi
 base-animal|동물|0|1347zoo
 base-cow|소|0|j0j57e
 base-pig|돼지|0|dzl5h2
-base-rabbit|토끼|0|1cdcotv
+base-rabbit|토끼|0|f9fzih
 base-horse|말|0|1rvz3wl
-base-sheep|양|0|1vejf1w
 base-bear|곰|0|9borna
-base-lion|사자|0|1q8d3rv
-base-tiger|호랑이|0|q7j2xb
+base-lion|사자|0|agu6ei
+base-tiger|호랑이|0|1pizsds
 base-elephant|코끼리|0|xohdqs
 base-monkey|원숭이|0|5p7zz
 base-sunny|화창한|0|1ay12kn
-base-rainy|비가 오는|0|15qyv56
-base-grandma|할머니|0|tpztc0
-base-grandpa|할아버지|0|khcvg4
-base-grandparent|조부모 중 한 사람|0|1ufiy6v
-base-mommy|엄마|0|1bsgc5c
-base-daddy|아빠|0|1sy16tb
-base-sir|선생님|0|qyc3qf
+base-rainy|비가 오는|0|4vw9sr
+base-grandma|할머니|0|a9b3vh
+base-grandpa|할아버지|0|epe115
+base-mommy|엄마|0|1ir9671
+base-daddy|아빠|0|1ccrj4m
 base-lady|숙녀|0|91oaos
-base-balloon|풍선|0|1vzerk0
-base-crayon|크레용|0|1oobak2
 drill:play-like:fit-walk||0|1dvr3hs
 drill:people-like:role-teacher||0|1mzvcko
 drill:people-like:role-doctor||0|1vh6l4h

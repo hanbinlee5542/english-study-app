@@ -1132,3 +1132,4 @@ I like it [a lot].|아주 많이
 [Can you] help me, please?|도와줄 수 있나요?
 [Can you] please help me?|도와줄 수 있나요?
 Drink [a cup of] water.|한 컵 분량의
+I cooked. Meanwhile, [Tom] set the table.|톰(사람 이름)

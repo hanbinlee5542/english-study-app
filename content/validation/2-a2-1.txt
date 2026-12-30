@@ -45,19 +45,15 @@ base-a-tent-stands-beside-the-river||0|79few
 base-room|공간|0|mrnr7r
 base-table|표|0|1q8rzzy
 base-name|이름을 짓다|0|1ryaq40
-base-short|부족한|0|o978ks
 base-desk|안내대|0|gnbp3g
 base-light|신호등|0|1kdhgi6
-base-page|웹페이지|0|1exeret
 base-ring|고리|0|r9c6je
 base-parent|학부모|0|rtshwn
 base-country|컨트리 음악|0|x0onm2
 base-place|놓다|0|3gvmui
 base-may|~일지도 모른다|0|1zib98
 base-may|~해도 된다|0|ucvol4
-base-date|데이트|0|19vaj7
 base-have|주문하다|0|1gucy6e
-base-have|취급하다|0|3qot2g
 base-have|지니다|0|ct01y
 base-have|받다|0|1emkrui
 base-have|갖추다|0|sutnmg
@@ -121,12 +117,10 @@ base-waste|낭비하다|0|3e2ebg
 base-chore|집안일|0|tx2fjv
 base-repair|수리|0|527orc
 base-string|끈|0|its5n9
-base-plastic|플라스틱|0|1b1uk4k
 base-metal|금속|0|1m5dr7n
 base-square|광장|0|b47qv6
 base-line|한 줄|1|ob8t6k
 base-line|노선|0|1xgv91p
-base-side|변|0|1acabd
 base-side|곁들임 요리|0|1o1rwoy
 base-space|우주|0|lkbrm7
 base-area|넓이|0|zppta8

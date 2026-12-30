@@ -1,4 +1,3 @@
-base-inevitable|불가피한|bEq8l5QUg1zvZFHz
 base-address|다루다|tr57JKgKsjwYLF-o
 base-perishable|상하기 쉬운|FvQAFB7cdr-_QdKN
 base-palatable|입맛에 맞는|6bjNJxBSG_nfhA16
@@ -14,12 +13,11 @@ base-altitude|고도|pZEVbdksCQmcphmy
 base-latitude|위도|6QjQmE3MQk7u_5NQ
 base-longitude|경도|BLccxA6LkELP9zqR
 base-expatriate|국외 거주자|ec9oVTypiUQRigQ5
-base-embassy|대사관|YBpFmJ5oxLycgMgq
 base-peninsula|반도|C7AvorLg71ZAbVY5
 base-infrastructure|기반 시설|loAiiBxP2KMZ05w2
-base-illustrate|예시하다|ekIY5GK7I46hieuf
+base-illustrate|예시하다|HuJcbte6cFXo_Q4F
 base-article|조항|2dXWbJWGJWoCFpH5
-base-accent|강조하다|Za-j1YCaKIWo3QoK
+base-accent|강조하다|4DUeeADKVlNo1ghS
 base-intelligence|정보|yRMPq6ineqvwVjxm
 base-estimate|견적|192RMI2MLGYx_gEM
 base-methodology|방법론|VQ9mOpIo_Q5tp53z
@@ -38,17 +36,16 @@ base-undergraduate|학부생|XJM3lE0h1_fUlZnu
 base-postgraduate|대학원생|yaBLLPVKOtnqst5w
 base-enquiry|문의|SmcyftEFbQbLACz4
 base-infer|추론하다|sxI3oSaNl476LeqK
-base-deduce|추론하다|DShtt94t-qI1cbaQ
+base-deduce|추론하다|k-QgjY32JmGzUMs3
 base-derive|얻다|-9YxotxDFZDxwi5N
 base-elaborate|상세히 설명하다|M3HtgpwyDEu9wYoa
 base-formulate|정립하다|QfTIqvmP-E83_FZG
 base-contradict|모순되다|mYUtTeGG29kbCK92
-base-acknowledge|인정하다|c069wIECMRONTeEK
 base-facilitate|촉진하다|NhxoJaLna221ZWz0
 base-exceed|초과하다|WB3-nWbD9CtIq2WR
 base-critique|비평하다|VJ2osuYstsJQ-_ck
 base-coherent|일관성 있는|St96QLt7HLK_YrAO
-base-inherent|내재된|NamcHov4VqaP5jx1
+base-inherent|내재된|4Q52K8R2le_Kgk1h
 base-systematic|체계적인|dJ52bXbzdd_YlGMm
 base-preliminary|예비의|-uyXHM2Hhvz5G2Bt
 base-conclusive|결정적인|rY7p4SGAoZ7z8sAn
@@ -58,8 +55,7 @@ base-deposit|퇴적물|N5Vf8Q_9dVTkTSgc
 base-conduct|전도하다|oL-EZ3tN9fGOTbUI
 base-stakeholder|이해관계자|QmAx_dZG4hzQWGF6
 base-subsidiary|자회사|hH992aZwMOboQCSu
-base-merger|합병|-O-vySLSn57Yal-E
-base-competitor|경쟁자|8jME__qrwbmakNFY
+base-merger|합병|ArLWSXAVBE8WtvZP
 base-prospect|전망|EhzxxJC6PoQMtTjr
 base-profitability|수익성|qIQVdwh_AT0sPF4N
 base-equity|자기자본|C8PsMRGkWn-i8fSL
@@ -71,7 +67,7 @@ base-payroll|급여 명부|rwFRRpyRvdqtxHTv
 base-payroll|급여 관리|fH7tv91JtxX8ixSG
 base-payroll|급여 총액|HFrKWEJOwkO5tdKk
 base-hierarchy|계층 구조|o4pYFtvgO1WtSqAv
-base-coordination|조정|rMfkw9cL3rNCI828
+base-coordination|조정|4ykPQFDHXBjpKLZL
 base-logistics|물류|TmK79y5p9n8GKGVG
 base-procurement|조달|kfypQwvdPB7taCAJ
 base-consistency|일관성|qH1Wj4bfeoZbZ8Z6
@@ -80,8 +76,7 @@ base-delegate|위임하다|PZwWtU_4JZWo0ppl
 base-undertake|맡다|gNHEudLMvwcEkJKR
 base-notify|통지하다|yGtwdnOkSVW1NuEh
 base-consolidate|통합하다|kYCy69yayyzAUZEO
-base-maximize|극대화하다|ODXH_EnjQ1cetR8G
-base-minimize|최소화하다|BM4UwqQoZJC8flee
+base-maximize|극대화하다|JE2m7DJ2etVx-s1g
 base-oversee|감독하다|kYWa4z0s1c-iymv_
 base-streamline|간소화하다|-9dAtm54VCL26Mz6
 base-compromise|타협하다|a7c077XMQP8p2aRC
@@ -103,14 +98,12 @@ base-hearing|심리|2owpX2_-6bmkivrN
 base-pelvis|골반|9qSpSgoy9Q_oMhlB
 base-ligament|인대|0Hlb2iLjiLgFAyuz
 base-tendon|힘줄|LGcdO9dZYteCgCmR
-base-genetics|유전학|sAiUXlTpTi2_8qDb
 base-antibody|항체|gCd_dQpYZEuEaeaC
 base-immunity|면역|oX8TKg-a2jFHqqmO
 base-insomnia|불면증|AsCeHnYsO8FxvuAG
-base-stroke|뇌졸중|5cOJDjBKEeqMv7YC
+base-stroke|뇌졸중|Gs8bK6i2GCpN_WXE
 base-dementia|치매|8fi6Q_9dshnecLy5
-base-arthritis|관절염|xn7f1qFsb1A6-5-n
-base-vaccination|예방 접종|67tmvUgjUDVgKW27
+base-arthritis|관절염|ykQ_RpSS6-55bVq4
 base-screening|검진|WR_Nv-MUefvQ4HH9
 base-outbreak|발병|PxFYR2mM62fZO3lz
 base-vitality|활력|4DkEXbMZVfHmGXhV
@@ -121,19 +114,18 @@ base-cardiovascular|심혈관의|e791VWRhXg8HdJKI
 base-respiratory|호흡기의|PZ7X5EfoTP7OfAQb
 base-neurological|신경계의|4Bd-ldhn0TKra0vk
 base-surgical|수술의|MogpjRDwyigtlbtl
-base-dental|치과의|0Gs8DpIhEQUlzhnK
 base-intensive|집중적인|qzWmzLZeS2BdHi1e
 base-scrutiny|면밀한 조사|_FjMBOkKIEovcBlq
-base-row|말다툼|x2gT6upLAOPs_i3Y
+base-row|말다툼|8eVoiZG_MloNwAUe
 base-artifact|유물|kyQVNBMR0F1YQg4G
 base-protocol|통신 규약|XafFIOR5rn8-Bu9j
-base-endpoint|접속 지점|JYD7tkxdKSMNccNS
+base-endpoint|접속 지점|sauoYH9tkF7oiKnl
 base-gateway|관문|h96R0tYZDTANpBsD
-base-proxy|대리 서버|iZZXsm3tFOY_lEhz
+base-proxy|대리 서버|-0ZdozlGYDsdacsu
 base-extensibility|확장 가능성|36B0mL8KPfg0CnFi
 base-modularity|모듈성|RJcVx3ggLOF8359_
-base-overlap|중복|UVOZzrItD6i_7gGJ
-base-trade-off|상충 관계|R-q170EASsll2URG
+base-overlap|중복|mkJqr8f0safxcdt7
+base-trade-off|상충 관계|NdsQHcl6RgTM27ux
 base-compression|압축|dEFma_BQ-GG8RSrj
 base-decompression|압축 풀기|pTzNsjMliSISJIDQ
 base-compilation|컴파일|GptqZAvJTYuoJufO
@@ -144,21 +136,21 @@ base-remediation|개선|cyggyBwhm9ox_7E2
 base-audit|감사|EsnEagGranoIQ28n
 base-aggregate|모으다|cH1yuUNVL7Rp9S4H
 base-align|정렬하다|nCubVU1OOjkchmEW
-base-attain|달성하다|BBOyW5cLdvqBqqeu
+base-attain|달성하다|koueAnD2Eu0NC1ZW
 base-constrain|제한하다|upmDaX_wXOdcebbq
 base-disclose|공개하다|GBScY8bIR3oz4oro
 base-enforce|적용을 강제하다|vfdCrQsZg2Ibhtkb
 base-enumerate|열거하다|HnUGtc7lbFXfTYnS
 base-intercept|가로채다|_0AYNM75psfOuu7i
-base-invoke|호출하다|VmGoJoErMVK9uBtK
-base-mitigate|완화하다|xchxv0FI_Ne0IRKw
+base-invoke|호출하다|HoZL7iJNRY-RMYN1
+base-mitigate|완화하다|2MZBPyJW1lNZWoie
 base-orchestrate|조율하다|9Z_-b-CYRhW7vfnv
 base-reinitialize|다시 초기화하다|X4yapFIbjjfJ_w-I
 base-reroute|경로를 바꾸다|5tXurAGa1HuqcimF
 base-stabilize|안정시키다|hccIRq7FUQX3qFQo
-base-subdivide|세분하다|e2P2q7VaFyPSLN0R
-base-computational|계산의|X8gDs7mgHttX10EA
-base-concurrent|동시에 일어나는|GsRa6rmjWw5_TSYh
+base-subdivide|세분하다|9uFIGnfnFbVNDt5j
+base-computational|계산의|bwYTbmgzZ_ZVwmts
+base-concurrent|동시에 일어나는|d5DvaMo-JNnIkcuX
 base-constrained|제한된|FFb2CestKQxC7gT7
 base-distributed|분산된|dl-NSd2dD1b47dA4
 base-exponential|기하급수적인|smIaeUqvrcZ06rtl
@@ -166,12 +158,11 @@ base-hierarchical|계층적인|1lhx2A4Bo6Argmb3
 base-hybrid|혼합형의|4o6_3osTbLo53-jt
 base-nominal|명목상의|iAq-mh296aKZ4qgL
 base-precautionary|예방을 위한|-Yi8UN3eHL8QMRMf
-base-probable|가능성이 높은|Jv3Hkfv2IzZ_gmn3
 base-selective|선택적인|i26JB5o_EFnLJt3N
 base-spatial|공간의|iWI4T7NySltan609
 base-synchronous|동기식의|lpWSsq8EhMe_pWVs
 base-sanction|승인하다|cMFPrq0fU7S1uNbN
-base-ambivalence|양가감정|Ztm24UjbibIoMLR_
+base-ambivalence|양가감정|KgUCMX7AO9dOX04r
 base-apprehension|불안감|Vf6lCNHRyFkLBSpq
 base-anticipation|기대감|sQFjNqkxIh474AQj
 base-humiliation|굴욕|tx1eU_pDuaiaXlng
@@ -184,7 +175,7 @@ base-alienation|소외감|aEoxrzKjk8CzZxs1
 base-nostalgia|향수|1s87F4NQw14KVWLt
 base-sentiment|정서|tVrAyJSlU93H8Gdj
 base-melancholy|우울감|Mqd0muoo1kpspKiV
-base-dissatisfaction|불만|y3watCZ2ryIwJHSC
+base-dissatisfaction|불만|QrRQpYBP_XciJghO
 base-skepticism|회의적인 태도|30LMoSmOFnjYiPCp
 base-desperation|절박함|yHKXWXPKbvtD69KN
 base-disapproval|못마땅함|I34Aq4hi8lPx0UbC
@@ -216,5 +207,4 @@ base-contemplate|곰곰이 생각하다|RCBziBHkAP11CEGd
 base-reconsider|재고하다|ajZNqizV051fQr6Y
 base-cherish|소중히 여기다|YRhE7lQDeuuBrzRT
 base-misinterpret|잘못 해석하다|62JxiXqlBIgBVPF_
-base-mislead|오해하게 하다|rKzQE0TlBDhyNrh8
 base-manipulate|조종하다|OZhetADgHkBBWNyL

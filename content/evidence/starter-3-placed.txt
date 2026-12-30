@@ -1,0 +1,351 @@
+base-ball|무도회|TalzkdY-TsXfRISg
+base-green|환경을 생각하는|z4qUru7Wgh0B242Z
+base-short|부족한|HCXL4c2yiAbGphXQ
+base-party|함께 온 일행|U6S2Xh0cI63TCWVv
+base-have|취급하다|hffAVXN_p1Gbd2c8
+base-do|머리를 손질하다|G_7siTQNwLGjfpUM
+base-go|제자리가 ~이다|TOPnGLfuCOQYDSEH
+base-go|~라는 소리가 나다|OYz_3CasZnckITqw
+base-put|쓰다|TQSxo0sxj19L-H_R
+base-say|~라고 쓰여 있다|SvpjVpbIwchUmiJv
+base-answer|문을 열어 주다|8mJl5-DeNyUhZ0Qf
+base-want|~이 필요하다|AFzWjBBxuhg80g7D
+base-try|새로운 곳에 가 보다|6LI9sn_YfeBC5l33
+base-close|아슬아슬한|9jkK-Xkm3Y7vIpu3
+base-bring|불러오다|2aYVuEwP4El54mYO
+base-move|게임에서 두는 수|KexM84EbmA1DMZ7c
+base-leave|직장을 그만두다|mp4dWZ4CIVlZxL7N
+base-show|안내해서 데려가다|g3Nd1VUqrEXInSDo
+base-side|변|RNsq8IS6AgD08FX_
+base-collect|찾아가다|HPjuH8npOcGQsHpY
+base-return|받은 전화에 답하다|rGa5FE8KUqEAHLXd
+base-visit|진료|bYc5AR9EeVP5U91L
+base-local|각 역에 서는|8vH_-At6ja7iD2Uc
+base-mix|미리 섞어 놓은 가루|H8MqwTGEnniLnVAU
+base-option|선택 항목|4Ag2_7GNuuliCSIG
+base-consumer|소비자|7QIIGsLah-I1JHQj
+base-logo|로고|6l8a4El8Xqhv6hMN
+base-luxury|사치|Imy8DLFS5dFYcNMU
+base-currency|통화|uq1whVNZUASg2cGl
+base-complaint|불만|7AHJl2X6vid5V_A7
+base-cancel|취소하다|TZwBEQzvrG6izgsv
+base-speed|과속하다|aVaLh7RDFMyVKvtm
+base-request|요청|mCXqRI8x46zqB882
+base-story|건물의 층|m-fXWp_4fK9G_9sO
+base-celebrity|유명인|lefNvcP_7-b6jQXz
+base-subtitle|자막|5f-4mboqznDf_7Aa
+base-appreciate|감사하다|_4iojDieIm7MrkK9
+base-classical|고전적인|yZ-iWrHuh8AKO-Xb
+base-impressive|인상적인|-tGmusM-01jiEx45
+base-incredible|믿기 힘든|lska_irSBrGnGHvt
+base-word|짧은 대화|UAM075nDl7bSV9HR
+base-word|노래 가사|HqC7UcKCn4j-Gjh1
+base-study|서재|6n6LcnTZfoWIxcol
+base-smart|말쑥한|_9cuTZbBZTvkL3A0
+base-tense|긴장한|XOlLcbMNs2g6T6Qs
+base-instructor|강사|5fzH98CLbWXgPKBP
+base-seminar|세미나|OBElAJyHWWfz5_tj
+base-tutor|개인 교사|C1ncjhxwrhDd4kUo
+base-survey|조사|nsMSLGVUqG_oZj_y
+base-sample|표본|0wy6tON3Wf9aC0kp
+base-comparison|비교|ChdEmUkmt0CYndBC
+base-researcher|연구자|vY2NBWhGXk-1Yxvw
+base-mathematics|수학|b8IRbCb0_hVhiUrr
+base-reject|거부하다|YTAYSDOgMJ8fSl4l
+base-essential|필수적인|iOW-ZsAmkHi2Tufx
+base-head|한 통|aVmhP_KKjImwN9UN
+base-response|응답|HJxUYG9F98EwmKxf
+base-target|목표|uNCzhdoekiIeJ2Uz
+base-bonus|상여금|LScQlw-qasnuI3_T
+base-marketing|마케팅|Z9Zaa051YaIcBgeJ
+base-assist|돕다|Jb40V8NB9FMT41ZR
+base-attach|첨부하다|SiKYdC4gW18Co2NP
+base-valuable|가치 있는|bXS-B5HJPtcFjGnu
+base-previous|이전의|M80Zts7BdvxeQwzH
+base-tablet|정제|m2onMEl3Ebp01j05
+base-communicate|소통하다|jC02Er6o2i2hD3QV
+base-mouth|동굴이나 병의 입구|kAGpiHzLesmtruxu
+base-poison|독|kJy3-qsFHyFuXN9M
+base-horror|공포|Y6DY2E1gkY583icu
+base-whisper|속삭이다|eWQ8__7YIsOOTEKl
+base-nod|고개를 끄덕이다|bKMtOwP81Y5d_6vl
+base-romantic|낭만적인|299Y9mSz6qb5sVaD
+base-but|~을 제외하고|RfrxyFvUAUlKwi0F
+base-in|~한 목소리로|A-4fUtDIVWb_CMsR
+base-at|~의 속도로|0ztg6iVKkS8m2fNM
+base-from|~을 원료로|PKMTMzwYfqDmucZ1
+base-for|~의 값으로|jfniCLO6O7iiOQBL
+base-should|할 것이다|-b-4WpgJqy8bpCTD
+base-after|~를 뒤쫓아|6Gn8K8SCI4p4A5q7
+base-over|~을 두고|xkW6-cVB0RlEM-Lu
+base-by|~ 단위로|hFiYyDQ71bbrwtgg
+base-by|~ 차이로|L0-7qqI3-YQ_LXzf
+base-woodland|삼림 지대|mLX-XuKVDXGdf5DB
+base-calf|종아리|Eh9fBA4ejL2h-Wko
+base-goose|기러기|Juzape-lAzR6GBxr
+base-squirrel|다람쥐|gMgyk4cy_IHhltWg
+base-rainforest|열대 우림|_ogyv9lG0Mr7qtTX
+base-knit|뜨개질하다|PvYP1No5ZEqG3Ggz
+base-courageous|용기 있는|ry2pugDR3MzUJdw0
+base-astonished|깜짝 놀란|-zqP3DfLIcPigHJ8
+base-occasionally|가끔|BrTSjA279ONrVOFf
+base-creep|살금살금 움직이다|5JSCJEL4fys6nD2W
+base-kneel|무릎을 꿇다|mX4UyRQBmsBfto9Q
+base-floss|치실을 사용하다|avO1LVBrKkx46ZyM
+base-floss|치실|6soEOFctBO4SYG7D
+base-meditate|명상하다|K0zUukmG56_KWRvE
+base-hummus|후무스|nkU0JkvIZ0Hpyi3G
+base-pita|피타 빵|9MfsaNFldaq6MNQX
+base-platter|큰 접시|TSW1OIBA6ut0DRSv
+base-platter|모둠 요리|Z28nZZmbYCfbeoYE
+base-sampler|모둠 시식 세트|DT6tdvXoQJfSHbYF
+base-parfait|파르페|TmDs5dQOQ8Lybxle
+base-cranberry|크랜베리|TFzaZwqKLd69iuHw
+base-frothy|거품이 이는|7j-gE2VJanOkfSWI
+base-slot|시간대|HwRH8n1lEraKyQPe
+base-waterfront|물가|5JG_mxHh1WkM1ODU
+base-footbridge|보행자용 다리|9uiT4UjgvNXGwvoL
+base-furnished|가구가 딸린|58E0qhdvbGxdqytW
+base-elective|선택 과목|2jOg6i1vBtqN0xQ-
+base-skip|깡충깡충 뛰어가다|6BuQ0w5RW5oI_lVo
+base-differ|다르다|i3uwUJ2x7FmiNyZX
+base-noticeable|눈에 띄는|Jlypolorrr-iLafX
+base-spreadsheet|스프레드시트|ACPZCVTNR_4WsXOH
+base-kickoff|시작|HmEJnAd3o8LaDhwF
+base-follow-up|후속 조치|1CCTCJw7ImBTRAOV
+base-veterinarian|수의사|yiWcOZwowUDrtM54
+base-electrician|전기 기사|hCwLQCLZEU_lSTFx
+base-turtleneck|목폴라|__f1LDE1I9TSX2LL
+base-pickleball|피클볼|JDN65zumdUzjvo43
+base-origami|종이접기|6VevfeQVumH6Golj
+base-birdwatching|조류 관찰|VhPHxXFqwuTrfv_V
+base-stargazing|별 관찰|bnpORGjtd3-c_mJX
+base-riddle|수수께끼|svP52nXg4ooIPbr6
+base-trivia|잡학|qngeM4neFunlCH8e
+base-planetarium|천체 투영관|yDaVxO-FyWrEkHFX
+base-apologetic|미안해하는|Gg8T35dn9swI328B
+base-breezy|산들바람이 부는|5rZqVWBG5M7Ryiun
+base-overcast|흐린|LmKE8_FQRWyX0twM
+base-heartburn|속쓰림|J3wVPClTZuNF4rHs
+base-dizziness|어지러움|4ZXhx40JZhXPEHN5
+base-blister|물집|YomUxLxIHS120Ikd
+base-hoarse|목이 쉰|VSo_Hg9pEHgF_QcO
+base-storekeeper|가게 주인|3jn-Sa_3efa9sWB_
+base-discounter|할인점|Z8dZ6YIGU40yCQwU
+base-stall|노점|9MgqvMF1nJSQghfr
+base-kiosk|매점|s-7r6gpAEkVfjmpC
+base-mannequin|마네킹|oQmTcGchpTerSQvb
+base-fitting|가봉|NH0253NhnMIFNe7U
+base-leaflet|전단|nbMRN9-6oGDuVUUY
+base-circular|광고 전단|bltj2vQAHhEkII9T
+base-signage|안내 표지|LLrfNaivNEn3kv1q
+base-freebie|무료 증정품|tXsr_kLhAOOEWe0y
+base-giveaway|경품|gJvfyV2Zq-v4SRwk
+base-rebate|환급금|f1xqDC7mipPShQee
+base-subtotal|소계|4M0hBkDgrCDvKQT9
+base-cardholder|카드 소지자|uJ5cGh-WX41cYgV8
+base-expiry|만료|wqCNxfnpFSxrCL3b
+base-expiration|만료|N0shjveX1xzWzBDV
+base-stockroom|재고 보관실|7o_KxmqGB2mFj1hI
+base-carton|종이 상자|UCfA87YBzAhbhZeu
+base-carton|팩|ypeHGW4jHE8QTWVh
+base-substitute|교체 선수|VK5UkIXYpZcLSDNT
+base-vend|판매하다|kKog0Uczvs4okNTy
+base-restock|재고를 다시 채우다|ENK93Gkp-wSylL5v
+base-unfasten|풀다|Sfc7A8coay3ENY2M
+base-collar|목걸이|gHoCt5dgWutzYa7l
+base-cuff|소맷부리|4o7MI2Ed3siHRnEX
+base-seam|솔기|LQVf_uUmWFNpNyLF
+base-hem|옷단|rEw8gfrMF452hJJO
+base-waistband|허리 밴드|lKMJNUmJ10D6XG6C
+base-handkerchief|손수건|B-w4ztF92IYMeqI8
+base-overalls|멜빵바지|WidhuQ_cH81318IH
+base-poncho|판초|vUDmECDmLxB3sxcb
+base-high-tops|발목을 덮는 운동화|RsSMO3ahLOCGJpjB
+base-loafer|로퍼|ZR-yUDhi51aAOa66
+base-wrinkled|구겨진|717A13LJqpdSuITw
+base-disposable|일회용의|Qb8HqL0aYvcB3frM
+base-refillable|다시 채울 수 있는|G5erTmvW2AIGFJe3
+base-adjustable|조절 가능한|o9vriP9d3HOaL6JM
+base-bulky|부피가 큰|Z0CSNzg2ozfUcaAV
+base-luxurious|호화로운|FkbHcDZJgMZWcsqB
+base-stylus|터치펜|ayABEpKkHXrqAKy5
+base-sidebar|사이드바|Ye_Rb6QNA0-o0E8K
+base-caption|설명 문구|JbpdLCFg3F0Cqi91
+base-archive|보관소|ZfevWpbLHM5at9Rt
+base-typo|오타|DhmfCmukU50LO0aH
+base-unsubscribe|구독을 해지하다|B2LXYy_qeQimobxR
+base-deactivate|비활성화하다|XpKySmCw2S75gVDX
+base-water-resistant|생활 방수가 되는|y1mqUY9RVsqq5jW-
+base-pixelated|화소가 깨져 보이는|KczFAQFRmoaguRqh
+base-user-friendly|사용하기 쉬운|Ii3vNdWct1q4XZTQ
+base-responsive|반응이 빠른|RB53Bp3YqZOcbGla
+base-slider|슬라이더|6IKgcew0XMwwe3hD
+base-toggle|전환 버튼|dVFZkNbPT7IuVZaB
+base-indicator|표시기|TqdlTXM1EVHJDAVF
+base-orientation|방향|bwWrIObVIPIvlT0w
+base-timestamp|시간 표시|BP0sFBQMdXL1icf0
+base-coding|코딩|KelpSXFVusoNgAfZ
+base-automatically|자동으로|fwceCKCiPpp9ysIN
+base-astonish|깜짝 놀라게 하다|FXFRO5eqvTPq5dNw
+base-township|소도시|Zxh1ikft6D0mm3Up
+base-synagogue|유대교 회당|xrjmW3c9T9ajeNwe
+base-cemetery|공동묘지|GFKuCWbSNq7Fk7Bd
+base-auditorium|강당|8K5h2ZKFJRpVdmlN
+base-spectator|관중|BLGCUKCEt8sdppZT
+base-bulletin|공지|ITpKIy159oFaPW7P
+base-ballot|투표용지|gxYP3cXcy-d8e8RX
+base-extremely|극도로|88o5MOFGMHfd_8Wf
+base-strongly|강하게|ASKmqK9PkhqpqlHa
+base-slightly|약간|yRUZ-ZoRwts3PK1Y
+base-detective|형사|7OgNZv20_PlJQgXj
+base-slogan|구호|YLYJJOfy5ShKMhA6
+base-nameplate|명패|uEAkA-DLyks35TuN
+base-photocopier|복사기|Pz2zODImQy8qp3ei
+base-bodyguard|경호원|Mqe-J7D5920zav5G
+base-tourism|관광 산업|kafMvxBVXJH6P7vA
+base-category|범주|-Uj1Fjy02hMgyKI5
+base-addition|덧셈|n0R6DDOE0wuQh966
+base-pebble|조약돌|njHeXdxc_6mWQg2E
+base-companion|동반자|W2T8xYZEDrZ9jTnY
+base-sniff|킁킁거리다|ScC-eCQdwyBL5U07
+base-cuddle|껴안다|toaaXOMiCQmSqz_e
+base-whisker|동물의 수염|HsfDJBItu4rnkHU6
+base-purr|가르랑거리다|WCvR7O_dOAQLXDj4
+base-chirp|짹짹거리다|7ll6W8v4X1I3HWZx
+base-saucepan|편수 냄비|BHjc9NoyXjHN8cUh
+base-ladle|국자|JoDZM91WkADcir20
+base-mixer|전동 거품기|HJm7CgSkD6Lezflo
+base-grater|강판|q_4V5YDcELRGUFAf
+base-peeler|껍질 벗기는 도구|QIVor0ilqjgc35hu
+base-tongs|집게|NpDlhhk3u1gO8l0Y
+base-dishcloth|행주|QMPktI27dgotePo-
+base-coaster|롤러코스터|hKu76YfQpWwQi-Xz
+base-celery|셀러리|n9yJL1pNMo1p5Cc7
+base-radish|무|NOC6JS--W7920hbg
+base-apricot|살구|nQKLf1iwXPmGGNhi
+base-fig|무화과|t9pljxSQK9VJJL_B
+base-tangerine|귤|d5rOmGjC2OzQz-uV
+base-batter|타자|jacQ41MFLsAvipfY
+base-baguette|바게트|k6h-ezzxepDFpFAO
+base-chewy|쫄깃한|aFap8O5FJmirCihf
+base-townhouse|연립 주택|N6vpVjACs_LJn3fD
+base-spacious|넓은|rHnpmPFFJy2pbgm0
+base-roomy|넉넉한|iYHy8AFUqA146Sv9
+base-unfurnished|가구가 없는|F6stl70QVfFmHRom
+base-spotless|티 없이 깨끗한|EWlhyca4iX6rVriW
+base-cellar|지하 저장실|Ahswq46Czuz8eHy4
+base-doorframe|문틀|TFwdsfJ8VlQcYPd7
+base-doorknob|둥근 문손잡이|ZWkc_qq-wHPg3AnE
+base-padlock|자물쇠|mjcoQqczwP4MgSIr
+base-lampshade|전등갓|KISBVd0lEDv3K3Hr
+base-bookend|책꽂이 받침|-l3EmON86DGF_ue_
+base-comforter|두꺼운 이불|9e3mqI0GFt6U5lTo
+base-quilt|누비이불|tbU3pdACwnEZ6fC0
+base-washcloth|세수 수건|dedSdZTllJ-1ruPz
+base-nightstand|침대 옆 탁자|dxiuwDPkMaUvum4p
+base-recliner|등받이가 젖혀지는 의자|f90OgYxsO4Bp2EW-
+base-dispenser|자동 공급기|I56FUhqu29SMTsKt
+base-detergent|세제|1YzejxCXpXczv5GO
+base-softener|유연제|0eeCI78wJBMIqAe8
+base-hamper|빨래 바구니|Ghc7WcC9A7JXooaj
+base-clothesline|빨랫줄|J_JlRbRgdZRUNMak
+base-clothespin|빨래집게|U7Rr-bv1nHre2RHQ
+base-duster|먼지떨이|3wdz62NOEOlBq268
+base-calculation|계산|mLMUAB-iMPg8XUET
+base-triangular|삼각형의|VUCs-mbNxQu55cCR
+base-rectangular|직사각형의|exDNE7NnGzF1SCxq
+base-barrier|장벽|KIsjepL_qPsOuI3b
+base-knot|매듭|-PaXlHVhdd7DCoLG
+base-bouquet|꽃다발|-vWPKFDJYm73bO8D
+base-syllable|음절|anow2pIcGNiRNw99
+base-reggae|레게|40i5IcR5gNks4y0G
+base-archery|양궁|FsaCiap0PZ2ydxzm
+base-cheerleading|치어리딩|0qYKl98kj4QjWR9c
+base-goalie|골키퍼|qYRFz5PFetTzftve
+base-catcher|포수|umvuboXr4UbLx2oL
+base-gymnast|체조 선수|EYyDKoi0WEzDndf0
+base-skateboarder|스케이트보드를 타는 사람|9YfgMpgJeyID-sDK
+base-sprint|전력 질주하다|o1sKhnjnZyzBPY3N
+base-wetsuit|잠수복|s62N5QKF4ZhawX4J
+base-treadmill|러닝머신|98DeInTHB76CTetI
+base-cooldown|정리 운동|K_vuzC-BFDkNTv8p
+base-shuffle|섞다|KDMn5z88PrbQHAZ_
+base-gymnasium|실내 체육관|CecfggSRtFVmBhjb
+base-vowel|모음|is-9dr9SDNrd5X75
+base-consonant|자음|IV4cns2Kh-iM8uA-
+base-pronoun|대명사|MQEvtdCgfV5SSUdG
+base-lowercase|소문자의|zhQ9Q9fJgmhzaTwz
+base-potluck|각자 음식을 가져오는 모임|pA-N1y4b_FCcP4MQ
+base-kale|케일|Rzv24T6aLr0_x8Df
+base-chickpea|병아리콩|vfV8DDhyTg2q0Zmu
+base-guava|구아바|AFI1jKq56W9YgKZQ
+base-overripe|너무 익은|Gzwc09czhHJW2KGY
+base-homegrown|집에서 기른|iOAnppVQ2pRa7zv7
+base-coleslaw|코울슬로|nLbJ_tAMCHdphyPh
+base-porridge|죽|ebroUg7-tqXJl1uJ
+base-tempura|튀김|nMbrmJTKeeM_tKpI
+base-quesadilla|케사디야|6IonNom9Vkxm86Ik
+base-risotto|리소토|Kmk5WJkmSQrWWcDt
+base-pesto|페스토|A2RzurIlkauU4czl
+base-parmesan|파르메산 치즈|jCFEnrK8oD9OTcEk
+base-mozzarella|모차렐라|VTzkBPESRxv6NRFK
+base-sorbet|소르베|CPxhTm4pUdJS00vr
+base-plant-based|식물성의|9_VAbQxAiUOFE8RE
+base-toiletries|세면도구|IB9sgIm9xkwipc6C
+base-converter|변환기|nm9GXT42IGIXxM4q
+base-contactless|비접촉식의|Ywu1t44_KNAzmemf
+base-hideaway|한적한 은신처|55YjV9nWQp6l1g1h
+base-bathrobe|목욕 가운|3y5swFM5aOMvUnMH
+base-bellhop|호텔 짐 운반원|sHQSeNkE8bFPDNwz
+base-briefcase|서류 가방|Ykbyr0PAgwXSgjI_
+base-getaway|짧은 여행|LpJujJQ52Imc-upl
+base-staycation|집 근처에서 보내는 휴가|J5snV0cnLYvV0ZnT
+base-viewpoint|전망대|SBRcboX6ADkrlGGm
+base-phrasebook|회화책|a7SZSZobbr6SXkd_
+base-pickpocket|소매치기|kenm0NkDNsRhDPyr
+base-belongings|소지품|m4S_3KwbQyLfhqnp
+base-recreation|여가 활동|_l9rhwDN2EQgjy8T
+base-windshield|자동차 앞유리|zW9I8iX-PYi-ydyr
+base-breakdown|고장|Es5qsKTJsVXHNwX5
+base-automobile|자동차|fyooakUb6KNt-Pq7
+base-cheekbone|광대뼈|CvmziV7u4FVjpqgF
+base-bookworm|책벌레|l5IfMcCc-s9S0OUB
+base-suntan|햇볕에 그을린 피부색|QxZJPJax1y_qB17y
+base-hiccup|딸꾹질|81HnzoEBJuUw3lHO
+base-freckle|주근깨|6BfWdy0y35zjvHsa
+base-breathless|숨이 찬|5BH_SM39yOBAoPEP
+base-sleepover|친구 집에서 자는 모임|IByg82Txh_5h6EzA
+base-swollen|부어오른|sLCCbLpNY4dYm5uC
+base-felt-tip|사인펜|EZE80fTVae9P3_D7
+base-stepsister|의붓자매|hDG1L0k8ue9B-liD
+base-dime|미국의 10센트 동전|mfdzRrYeHzuSnwnP
+base-wastebasket|휴지통|QarRkeF6ceZFbIim
+base-handstand|물구나무서기|n1jdmH2pfcoA3sy6
+base-stepfather|새아버지|wYiAxohd5VTlWlCn
+base-stepmother|새어머니|xhb-VICLFHv1yaby
+base-stepbrother|의붓형제|LL8K8br__EJFh_e2
+base-triplet|세쌍둥이 중 한 명|8HNM--7UMRoUEQej
+base-applesauce|사과 소스|6hPluJsrcYnUDkkS
+base-creamer|커피용 크림|PXigVpIT1YbaVxry
+base-stepdaughter|의붓딸|IDtxF0cvxu7_yLjn
+base-stepson|의붓아들|zXYxOJ1z0AtcLh2N
+base-dustpan|쓰레받기|pOIUTA5M-A_b63vJ
+base-popsicle|막대 아이스크림|HG-qIvsGoEoXiHot
+base-gingerbread|생강 과자|VdCQ29Pa0UmqwwtC
+base-whole-grain|통곡물로 만든|AT6GrHN22f7zXWds
+base-seahorse|해마|e6sedNciJU7BdAlr
+base-earmuffs|귀마개|ZYBkjXxrX5-35fKA
+base-beehive|벌집|vqGvL4076LKM_Ou0
+base-tricycle|세발자전거|ZwH7Jt37I4T2lOyy
+base-sparrow|참새|2jX1FJ39ZNZ_oNeb
+base-bib|턱받이|7UWduWEftk9_z1Xp
+base-hopscotch|사방치기|QGUaRiaZbqyCgbwE
+base-merry-go-round|회전목마|bmA7jZ_wEGJiYnyS
+base-woodpecker|딱따구리|hOtWcaUAsY82CK89
+base-sweatpants|운동복 바지|csw03Jf0mCqzcHqV
+base-tracksuit|운동복 한 벌|V8SD890zzJbYxbq1
+base-flip-flop|발가락에 끼우는 슬리퍼|zRgJu6JXPF1MVceg
+base-buttonhole|단춧구멍|VXqb2IQBbmstqRVu
+base-rollerblading|인라인스케이트 타기|ClkiTi1CTaFGhVPf
+base-motorhome|캠핑카|pHYuSsnA2wXuP37N

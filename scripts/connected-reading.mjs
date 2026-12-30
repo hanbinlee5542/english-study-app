@@ -5,6 +5,12 @@ import {focus} from './selected-readings.mjs'
 // its existing contextual reading. Do not alter the displayed IPA, grading,
 // or the source of an already shipped isolated word.
 export const takes=new Map([
+ ["en:I like gelato.",["ˈaɪ ˈlaɪk dʒəˈlɑtoʊ.","ˈaɪ ˈlaɪk dʒəˈlɑˌtoʊ."]],
+ ["en:I doodle on paper.",["ˈaɪ ˈdudəl ɑn ˈpeɪpɚ.","ˈaɪ ˈdudəl ˈɑn ˈpeɪpɚ."]],
+ ["en:They live on a houseboat.",["ðeɪ ˈlɪv ɑn ə ˈhaʊsˌboʊt.","ðeɪ ˈlɪv ˈɑn ə ˈhaʊsˌboʊt."]],
+ ["en:Unlike me, my brother likes tea.",["ənˈlaɪk ˈmi, maɪ ˈbɹʌðɚ ˈlaɪks ˈti.","ˌʌnˈlaɪk ˈmi, maɪ ˈbɹʌðɚ ˈlaɪks ˈti."]],
+ ["en:I saw an anthill in the yard.",["ˈaɪ ˈsɔ ən ˈæntˌhɪl ɪn ðə ˈjɑɹd.","ˈaɪ ˈsɔ ən ˈænthɪl ɪn ðə ˈjɑɹd."]],
+ ["en:This slime is green.",["ˈðɪs ˈslaɪm ɪz ˈɡɹin.","ˈðɪs ˈsslaɪm ɪz ˈɡɹin."]],
  ["en:After you, Mom.",["ˈæftɚ ˈju, ˈmɑm.","ˈæftɚ ju, ˈmɑm."]],
  ["en:Fill the bucket with water.",["ˈfɪl ðə ˈbʌkət wɪð ˈwɔtɚ.","ˈfffɪl ðə ˈbʌkət wɪð ˈwɔtɚ."]],
  ["en:His vest is green.",["hɪz ˈvɛst ɪz ˈɡɹin.","hɪz ˈvvɛst ɪz ˈɡɹin."]],

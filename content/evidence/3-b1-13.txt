@@ -1,4 +1,3 @@
-base-deadline|마감일|xY5DEoROFAgLQyHF
 base-party|정당|-wDyuYKgCbNqNgLi
 base-date|대추야자|F251AP6Vwk3zDEzc
 base-square|제곱|zuXTQZI-AaOgIr-F
@@ -7,26 +6,25 @@ base-order|명령|NxW0nPJNZ-uDOA5M
 base-return|귀환|NmxvhuObzaaXjar9
 base-portion|한 사람 몫|nSb_JeuEpLLO2WhJ
 base-beverage|음료|rw2q-ZVDtbHcwlMR
-base-broth|육수|Itie_Z7o_8XbmnF0
+base-broth|육수|OOmGO-dvZqgXf7I5
 base-dairy|유제품|8bmIjvzAJuWldPOp
 base-herb|허브|xv86mi5RmU9U2aSS
 base-dough|반죽|yOn1tZ7YP-qrX5Jf
 base-crust|빵 껍질|1zMTmTc6lxjuVDTc
-base-filling|속재료|EM2n8EcoVEdtSoEu
+base-filling|속재료|mZ2_kJWyVJrGraJs
 base-groceries|식료품|XuG5Os3Pa8EYQPl8
 base-produce|농산물|GcfCLCzyHS08PMuD
 base-vegetarian|채식주의자|kAHSki61yz-fjJ38
 base-spatula|뒤집개|qKXibOUAv8mfAbUD
-base-avocado|아보카도|C-Z0V6t3bIqBc0Hb
-base-raspberry|라즈베리|hDa3DlRtOCbJFP0U
+base-raspberry|라즈베리|asXXoBsd9bY_8kHe
 base-refund|환불|fdS776GSzIbnScwL
-base-budget|예산|3PEsP3vH1HhJ7pi-
+base-budget|예산|ne5naTh4Qrva7TbT
 base-charge|요금|fkHMloFzg1ftw8zA
 base-value|값|ZWCyAtMma3mVsMh3
-base-wool|양털|382exfMTB95VWdwe
+base-wool|양털|P9XAkIBUoDG98-Kw
 base-goods|상품|Vus6tRt-9uktgVW5
 base-gas|기체|VPXkX4PUskJekoRu
-base-view|견해|QV3XqUf-5pA7Zujc
+base-view|견해|2m_7oxOdnqRDHGap
 base-destination|목적지|HsxTBPCMbj5ySVTp
 base-accommodation|숙소|zG2TFW1g0SDMvx93
 base-terminal|터미널|ZMpfSgL3xwgMtKyV
@@ -35,15 +33,14 @@ base-cabin|객실|mDU7pnN4Fy8jjujS
 base-landing|착륙|dcWuAUvEDbuqTtJE
 base-transfer|이동 서비스|Qzq6qZ9PECCD1HoU
 base-connection|연결|rz4AmaJWQCQ5vfkz
-base-seatbelt|안전벨트|klhsv9FjlyXQ5dic
 base-boarding|탑승|wBleRFhX503zPCEf
 base-intersection|교차로|HzQzTrqhqEuOChs7
 base-district|구역|w-jioQ8LXbR-qWM8
-base-border|국경|TG4B0FJGYSQRYxhX
+base-border|국경|EDeBLd2vf0vK15MR
 base-landmark|명소|EVFBcFGXD3UlPN3w
 base-souvenir|기념품|KA53giKk4U3xb1bl
 base-host|주인|4KxezLJXy79OxzXh
-base-headquarters|본부|4zC7fHW62-uCs3ii
+base-headquarters|본부|or50Hz2DLkwGQyQx
 base-approach|접근법|IOwfWK5oWqC2GMQd
 base-score|악보|hyJ9RvZm3Sr_5lda
 base-point|시점|dG2HX8EAulmxoEEp
@@ -59,7 +56,7 @@ base-event|사건|kYxnTeGPzq4zlIL-
 base-event|경기 종목|fdVOksr6--ilCMSX
 base-class|등급|gCs6xvOsZb10SriJ
 base-partner|동업자|Ts2V6aX-O8azowQL
-base-graduate|졸업생|l__UJYagWSAJifCv
+base-graduate|졸업생|c1T1gwUqC2I4J2QT
 base-general|장군|MuQyfmzXLYe7Dbep
 base-degree|학위|ctNupSkTSyiTgnts
 base-application|신청서|ENemISFD6IcKCaeq
@@ -89,20 +86,17 @@ base-deposit|보증금|7rbnASzYdxpFkk9h
 base-deposit|예약금|R7jubj6UVVUGnku9
 base-comment|의견|3e21SIksSWTPY9U0
 base-press|언론|px6JdlUw0wl2BkRv
-base-browser|브라우저|viPkAdWfNSEbZfqS
-base-error|실수|LIo_k-pwCVaVHiQN
+base-error|실수|vpATOOH-Bh5ctaYh
 base-version|버전|DomDGv_W7HCpiBRu
 base-privacy|사생활|GC4aS8IaBCiAsSaR
-base-output|생산량|eJsmCnHvcM9hqt9m
-base-icon|아이콘|yWidzHYKoX1Dsg9z
+base-output|생산량|MgNE8reSzqSgOxMX
 base-backup|지원|XauCsalw3oSgBdot
-base-architecture|설계 구조|WyKYypFM4dLcbKxP
-base-architecture|건축|g4hfqPBa4sX8zUxu
+base-architecture|건축|GIGWe91RGAJxcdKC
 base-chest|궤짝|1ZJjZe8tux8wHXXm
-base-wound|상처|MB5h8ZdHBl6WDoHe
+base-wound|상처|poB2YMbN7PCESC8L
 base-recovery|회복|dW-3Dr23XyosrZYc
 base-checkup|건강 검진|oevOfH1IFiIq17NV
-base-relief|완화|7i_rr-9DuzgsAiW9
+base-relief|완화|e1odiia8qq66cC4p
 base-confidence|자신감|uCke1uG4FDNsH8lT
 base-patience|인내심|spQ_tQJLFxAs_uVw
 base-apology|사과|mptESNgvPwb2MY02
@@ -114,27 +108,26 @@ base-conflict|갈등|pZrcw1XM4LnmCkFB
 base-offense|모욕|J1JQwOe8Gobp3p_Q
 base-judge|판사|u9IZ3fgtVZNSUNMb
 base-nature|본성|wNENi65rzW1Y6-jp
-base-root|거듭제곱근|__QxyMx5uYX3Tl0A
 base-wing|건물의 한쪽 부분|Pe5X-uZLxtdFFk7p
 base-fur|모피|ceLhD3blL5V1Ee3v
 base-horizon|수평선|tF0uG6lu4sT0PklB
 base-mist|엷은 안개|EogqsjA_lg1dqQKt
-base-carbon|탄소|hfRsnZRfBIhskKrS
+base-carbon|탄소|uy7uPPxzfpbcEurD
 base-orbit|궤도|TFsR3REKF0dtL10P
 base-mammal|포유류|_deXuESZs3cXWtlF
-base-buffalo|물소|6dWifcMOhTYFoaqo
+base-buffalo|물소|neTRWEzndYwzYHHp
 base-flock|새 떼|3WhnIuTFNDSWsjqJ
 base-harvest|수확|1l4T7F8M-qrljfq7
 base-blossom|꽃|3KL9xnIlBpCTh2cN
 base-cinema|영화|jEFGSy43nTGF9b54
 base-law|법학|rIifALI-Jo4Su1wW
 base-identity|정체성|CxnOA9qb9OCMcvZz
-base-territory|영역|H0QR8MN5gDxfMyvm
+base-territory|영역|vVcs1vsuD01EPdkj
 base-protest|시위|8IfGkCMtXKdBtUwE
 base-military|군대|OtT-9JB1hPrQSUyH
 base-force|힘|pvhCcMNtjErDhY7d
 base-captain|대위|z_zNv4hEs1xSl8Wy
-base-risk|위험|t8Pb2x6scly9A1Ez
+base-risk|위험|5VDhERRT2sHBwtK8
 base-witness|목격자|Iwc60qhzu77ztl9o
 base-trial|재판|wub8L8YHkTNxJ7jR
 base-trial|체험|JheFi2vXwMLJdGEw
@@ -148,43 +141,39 @@ base-matter|문제|1dBBVbEgLu9XlAIM
 base-surroundings|주위 환경|cEirJ7Sv7CNYbefd
 base-groom|신랑|9uKimkcO83mbcuLm
 base-honeymoon|신혼여행|i8gtrKTEaFWEiXV-
-base-expert|전문가|N0R2_sirJDYUFzrl
-base-beauty|아름다움|xa6ymixGzQ9Qo8wv
 base-draft|초안|EzVFy6keSXJj4LaK
 base-punch|주먹질|3LIaZOTLpWDbfC5J
 base-sleeper|자는 사람|_DZCF70_1k_9cB9c
 base-slot|투입구|c7N8EwCWq2_zH-PH
 base-extension|연장|Hk5YIFkqSynEHPy6
-base-finding|연구 결과|U64baRfUQZdNYy9V
+base-finding|연구 결과|n3DofeE5lDjTjfSf
 base-figure|그림|uJ7EYWzernTs2bPc
 base-representative|대표|9TcUkHilz-4GJxB-
 base-bronze|동메달|Uxs-xCCv6P4r15vE
-base-engagement|약혼|t0-LQadI4hIZlD0V
-base-stall|칸|JfrhIE7Buopc29-Y
+base-engagement|약혼|HnTg-aiL4Wxz6Qp8
+base-stall|칸|6cJCc7N5xOdfddsT
 base-substitute|대체품|lm7GCGn5j1qoqsD_
-base-knockoff|모조품|H0Knc95OSyEa8lmQ
-base-durability|내구성|udM_zDtXACs2T5pv
+base-knockoff|모조품|wWVL3E_VhOG9jpN1
+base-durability|내구성|Gji3ujPl0no2MeZy
 base-dispatch|발송|Q6N4QOmPFMFdBT5H
 base-tracking|추적|qtxiIuXe42VjWSMh
 base-backorder|재입고 대기 주문|YwiD0p7muPSobH2d
 base-apparel|의복|tPepPXhj1jYIoUUq
-base-attire|복장|wyVgepPccnKXPTwD
 base-crease|접힌 자국|Z2D2rrPYYixe2McY
 base-tab|손잡이|jLTvaUiGhqEGYsTK
 base-follower|추종자|dscqSkjt5OOHUKEB
 base-hotspot|인기 명소|yUC01KJPY9P7U3oO
-base-amplifier|증폭기|eTul-1zpRiY0FMRh
 base-dock|부두|4q3aVqwqMc8IvjKD
 base-outage|서비스 중단|GApNPqfnv2wLIo-k
 base-verification|확인|fb56PWS47RPDPdtR
 base-orientation|오리엔테이션|BTr3QMpRxb6K3t6v
 base-queue|줄|5RpOL1g5ZjlPaGYA
-base-startup|시작|6TlwIK2UpQnb3Qgf
+base-startup|시작|82KjFLyU9Z97YqiD
 base-startup|신생 기업|LHRXlEoI6ixUtEcU
 base-duplicate|사본|63DgotTJqrlcgIcb
-base-extract|추출물|0agjGFVr8gsDCmya
+base-extract|추출물|4fqRYZ_9sVjtbGPA
 base-bulletin|속보|aTq77VCWQmkQclFL
-base-minority|소수 집단|pBt42b4wxLw80hHh
+base-minority|소수 집단|sSVTr_eQaLaV_8hq
 base-utility|공공 서비스|fAP0hoEAx901ZNya
 base-foundation|재단|86911iif4NagiWWk
 base-foundation|기초|wvUUkkEeQBkX1N4p
@@ -197,20 +186,20 @@ base-snowstorm|눈보라|fSM0VewiDLs1fPv_
 base-dew|이슬|V3STyA_Un4sFB-8l
 base-forecaster|예보관|q6qV5ywOhFpWrdZH
 base-eclipse|일식이나 월식|KxKeZX5eqKgkG9bI
-base-creek|개울|9P9Ck-y1UmEtMK9b
+base-creek|개울|7zpGRRXph4x0BKj-
 base-hillside|언덕 비탈|N1reIKpGsYUzUhGh
 base-gravel|자갈|DU2YX0A_lvdBPuaK
 base-oasis|오아시스|d9fE7aGTrTuP3cAv
 base-leak|누수|VHUCdoNWYerb8OaX
 base-faucet|수도꼭지|9n5NZ_MQeidieMEi
-base-harness|가슴줄|7beyXcqM_WWBm0QR
+base-harness|가슴줄|6s8vkJdpHpLjcKD0
 base-kennel|개집|Ok2P7KC8LVW9qI8i
 base-breed|품종|MFB-h-m416QNfUor
-base-cattle|소|MfsjDf0sYpffxji-
+base-cattle|소|IiUDudD1LaK4DBNb
 base-burrow|땅굴|LfRVjy7FecvOr0eM
-base-steamer|찜기|3sb8O1-dI-_FlxCR
+base-steamer|찜기|e49CPMG2rA6XbuPb
 base-pit|과일 씨|GgSjg3io5Z7Fyla0
-base-pit|구덩이|Ebh1fnZezNETj_jp
+base-pit|구덩이|B0132PU1Zy19gneo
 base-marinade|재우는 양념|wX1F4MbLZdyFEQxY
 base-batter|묽은 반죽|84C3RtEOFqy0v0WK
 base-drumstick|북채|xIzSd_tJrXGAlM2a
@@ -221,17 +210,17 @@ base-starter|선발 선수|aSGAZC2Ftq2WfaZj
 base-entree|주 요리|5lA4zrPQja_ndA9j
 base-condominium|콘도미니엄|FmbqT7EozRydDLMI
 base-unit|한 세대|zrpB78scYXvlm8Ff
-base-listing|매물 정보|F_M9A3BgeZJ1dhlH
+base-listing|매물 정보|vZ8hFDkn7khLoJWo
 base-deck|갑판|1LK3OUIQKcy5fkKq
 base-deck|카드 한 벌|qZQ1xSWwdAXm5BXl
 base-beam|빛줄기|AoUyJoQdzHNuZFs_
 base-pavement|포장 도로|sgKaSjf5_Krot-8z
 base-futon|요|y8S6i7ca5NNpMmgw
-base-roach|바퀴벌레|GGiLVcuKLSDJdjBJ
+base-roach|바퀴벌레|1UtJJmPS0lInJA4P
 base-plumbing|배관|i6tx60plFyjDzMT5
 base-handyman|집수리 기사|G6aioV8mpc_sQ2Jy
 base-wrench|렌치|ajsXZ7qgzBE8akup
-base-breaker|차단기|jMDzc7aqKBo0_-jr
+base-breaker|차단기|TXUx8TCJsYzHlxgk
 base-diameter|지름|T9XpB1pliWMDPgHg
 base-arc|호|lHRD9fLsID6n2Lf0
 base-gap|공백|yd7Kt3U5XD8lRrUA
@@ -240,7 +229,7 @@ base-load|하중|nBS_T644XBghrgCD
 base-density|밀도|OC1R9UGDW-lr2SEW
 base-contraction|축약형|ahu8cN1rVVjHruHA
 base-nickel|니켈|YBjc8y0MK6kREj2r
-base-mill|제분소|3heXuwQ23NxR6Rd0
+base-mill|제분소|sOq3kqxM7AQqzMkE
 base-forties|40도대|DLqmzZu5uOlFqk4g
 base-fifties|50년대|wGl_0AH5DjJOHnFI
 base-sixties|60도대|T-flm41gns7RoANL
@@ -251,8 +240,7 @@ base-roadwork|도로 공사|jQ5fFV_8lV_gBfUg
 base-hood|보닛|oBjAL7iNDQ5ybagK
 base-mover|이삿짐 운반원|_eANAdWsj7FABbPG
 base-vapor|증기|0uUjbhppDbcBAYA5
-base-reflection|비친 모습|zZSsgMvEaFX_yqX1
-base-binoculars|쌍안경|-OOfSBHnOo4goNFx
+base-reflection|비친 모습|xM13dFn_33E_crGA
 base-paddle|노|8zFU5KELcO3QIdUZ
 base-streak|연속 기록|_ZGxRCtls6qg16_r
 base-braille|점자|uQ6x8TAjmEx6gJDB
@@ -265,7 +253,7 @@ base-soul|영혼|ltDrPTLOWmS6Sx5l
 base-soul|소울|HUxA5PdiQQTn7ya4
 base-quartet|4중주단|rHS_z_2_WtFBW5g5
 base-trio|3인조|APXDvwCvEDZ14BSL
-base-songwriter|작사 작곡가|DTFc2X-yzsqqL1Ng
+base-songwriter|작사 작곡가|pcnFq7cHbxgpOZUr
 base-bassist|베이스 연주자|g3hNpMh8CwwlNUda
 base-percussion|타악기|WHLogPS0Q258v1GY
 base-cymbal|심벌즈|PTq4HjoOBGh5Vdf1
@@ -277,10 +265,10 @@ base-sax|색소폰|IiXqhZywS1nZSjI-
 base-tenor|테너|SypO99zH5YCEYei4
 base-hum|윙윙거리는 소리|aOYVOv14WzVCwpdW
 base-spotlight|주목|-9lVMOIOH7KSJPtr
-base-mime|마임|fxTZXrfYvV3rynay
+base-mime|마임|5oFFgRZwC-uA5pQ6
 base-trailer|트레일러|VQekEWsZIakkYxip
 base-legend|전설적인 인물|FEHhS5A2TutynNiE
-base-climax|절정|kAoS9E0_zAJhyW7g
+base-climax|절정|ER_dFxWVTK9NuS5S
 base-rating|시청률|EhU2kgZrTal69mN1
 base-broadcaster|방송인|SVbd9OZ7Zy7lbW_H
 base-shot|시도|fPjPT2xrP2CGRtvN
@@ -291,8 +279,6 @@ base-billiards|당구|YLF3VKgmvrxv153g
 base-curveball|커브|-b8YcEZckGfipbG-
 base-sideline|경기장 옆줄|5uU8PnUymjsavzyI
 base-rep|운동 동작 한 번|aCUX-6rdYb1dqiJu
-base-cilantro|고수|8yZpwM77vberD3Mi
-base-coriander|고수|mSWzCRmZpZik-Bt9
 base-glassware|유리 그릇|iLJY_TIQt16D8w03
 base-taxiway|유도로|Vfxg0HgFfVPI-Xgp
 base-concierge|호텔 안내 담당자|vAuu_1oVZYkFSc9d

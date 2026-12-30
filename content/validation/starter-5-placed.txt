@@ -1,0 +1,51 @@
+# 뜻 단위 검증 기록
+@5
+base-paradox|역설|0|k8dzue
+base-paradigm|사고의 틀|0|k7ucr9
+base-nuance|미묘한 차이|0|tva3uj
+base-analogy|유추|0|1ss6dp0
+base-paraphrase|바꾸어 쓴 표현|0|146l6f0
+base-refute|반박하다|0|2eyhys
+base-hypothetical|가상의|0|12oz91m
+base-portfolio|포트폴리오|0|1y8kxbg
+base-outsource|외부에 위탁하다|0|nmh3gw
+base-resilient|회복력이 있는|0|ujf04u
+base-obsolete|구식의|0|1a29xff
+base-placebo|위약|0|7ga6h3
+base-depreciation|가치 하락|0|9c4l8m
+base-noncompliance|미준수|0|n4u1dn
+base-restitution|배상|0|1hsj4lm
+base-misrepresentation|허위 진술|0|vegn7k
+base-decimal|소수|0|1gzy6ha
+base-asynchronous|비동기식의|0|1y1ldqv
+base-legislature|입법부|0|186wrn8
+base-legislator|입법자|0|1weysuy
+base-referendum|국민 투표|0|1exfs0e
+base-constituency|선거구|0|w7jjae
+base-infringement|침해|0|1o0wy1l
+base-infringe|침해하다|0|12tgyv3
+base-patriotism|애국심|0|lrdkjc
+base-disclosure|공개|0|5dbj3z
+base-safeguard|보호하다|0|ewqacm
+base-outweigh|능가하다|0|2mfp9d
+base-coincide|동시에 일어나다|0|193gg8l
+base-justification|정당화|0|lo5ko6
+base-contradiction|모순|0|14ohplu
+base-insider|내부자|0|knp7kw
+base-flourish|번창하다|0|4ozacw
+base-downsize|규모를 줄이다|0|1owxct0
+base-imminent|임박한|0|1fvxe1n
+base-quinoa|퀴노아|0|u0bzzs
+base-caulk|틈새 충전재|0|s2pm69
+base-laminate|합판형 마감재|0|jdm7lu
+base-linoleum|리놀륨|0|11kkve0
+base-pivot|회전축|0|12kbdnp
+base-truss|트러스|0|1o26whq
+base-pyrotechnics|불꽃놀이 기술|0|dl6gyb
+base-divisor|나누는 수|0|13y8zhv
+base-numerator|분자|0|vkyt2t
+base-denominator|분모|0|514t91
+base-coefficient|계수|0|30vnyp
+base-trapezoid|사다리꼴|0|15gbi0h
+base-ellipsis|줄임표|0|34w32i
+base-rhubarb|루바브|0|1kspjke

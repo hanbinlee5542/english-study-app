@@ -1,0 +1,8 @@
+base-encapsulation|캡슐화|RT5dmhCRkNdMRLNK
+base-concatenate|이어 붙이다|72tMvqKwwTZyOlA6
+base-parameterize|매개변수로 나타내다|zn5JMUq2o_dYnZz-
+base-interoperable|상호 운용이 가능한|LdGIOFZZJeRDKwBq
+base-jurisdiction|관할권|uACAwk22vOMtq07S
+base-misdemeanor|경범죄|5XXmeYcqMzlrirWP
+base-filibuster|의사진행 방해|CcwNNH5ZB6XfQSR_
+base-logarithm|로그|NzGN5ADhkV7JWs2W

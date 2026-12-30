@@ -7,10 +7,7 @@ base-temporarily|일시적으로|0|1ej7igl
 base-grant|허가하다|0|cess0g
 base-senate|상원|0|fw8fuo
 base-congressman|하원 의원|0|350a0g
-base-legislature|입법부|0|1pg3mb6
-base-legislator|입법자|0|1b0gqsg
 base-nomination|지명|0|1t5fc2m
-base-constituency|선거구|0|1vuqwam
 base-assembly|의회|0|1eddaay
 base-sovereignty|주권|0|m9e97k
 base-revolution|혁명|0|u0lnd7
@@ -29,7 +26,6 @@ base-heartbroken|가슴이 찢어질 듯한|0|z6he6b
 base-unsettle|불안하게 하다|0|y46e7d
 base-grieve|슬퍼하다|0|1t9ymr0
 base-visibly|눈에 띄게|0|1q7mbkk
-base-extremely|극도로|0|rh8zy1
 base-desperately|절박하게|0|1058gl5
 base-roughly|대략|0|abrf89
 base-uncomfortably|불편하게|0|17ksukk
@@ -47,7 +43,6 @@ base-deputy|부대표|0|1wt11l1
 base-lawsuit|소송|0|1gws149
 base-bail|보석금|0|10om3s9
 base-assault|폭행|0|t6c5y9
-base-detective|형사|0|1kdk24a
 base-burglary|주거 침입 절도|0|116vday
 base-smuggle|밀수하다|0|quoqts
 base-federal|연방의|0|bmw1th
@@ -112,7 +107,6 @@ base-secondary|이차적인|0|1n7ex2e
 base-combination|조합|0|1907er7
 base-preschool|유치원|0|13ykazq
 base-measurement|측정|0|1rap1aj
-base-addition|덧셈|0|12mveuv
 base-subtraction|뺄셈|0|qdmu3l
 base-algebra|대수학|0|19jgu4x
 base-calculus|미적분학|0|19cylee
@@ -164,11 +158,9 @@ base-whip|채찍|0|5e78ep
 base-unit|부서|0|1mb6tyj
 base-hamper|방해하다|0|v09fk1
 base-infestation|해충이 들끓음|0|ijulzb
-base-caulk|틈새 충전재|0|1gqmyml
 base-parquet|조각 나무 바닥재|0|840dbx
 base-roofer|지붕 수리공|0|1v6hwb4
 base-strip|벗겨 내다|0|87jo0
-base-pivot|회전축|0|4mva3x
 base-velocity|속도|0|9mrnt7
 base-wavelength|파장|0|1721bws
 base-fireproof|내화성의|0|jsb5qd
@@ -183,7 +175,6 @@ base-medley|혼영|0|1azgric
 base-tardiness|지각|0|hhes0z
 base-transcript|성적 증명서|0|ku1wuq
 base-ordinal|순서를 나타내는|0|1oxjuu8
-base-ellipsis|줄임표|0|1lpi6f6
 base-metaphor|은유|0|hmtb91
 base-thesaurus|유의어 사전|0|1dm17sf
 base-narrative|이야기|0|wvfuk0

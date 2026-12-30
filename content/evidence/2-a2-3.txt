@@ -4,7 +4,7 @@ base-player|연주자|N2SXPrVu3C5xwwwc
 base-player|재생기|Q6CphvmlxWL_l_lB
 base-film|촬영하다|h_q8hqPFW1W1fKIp
 base-sound|들리다|YnzjtYDPKpbCmrfw
-base-exercise|연습 문제|qzOruX5OOgKU6dko
+base-exercise|연습 문제|9NO-Zb2dt_cSIqQM
 base-point|점|1YzVbBLd3Qd6j-TC
 base-point|요점|cMirT2aHBQ8J_EtU
 base-point|가리키다|39T5cIEc6C47oTvm
@@ -15,11 +15,10 @@ base-competition|대회|bdDL_2S6zd6OZiwu
 base-competition|경쟁|2-jPNsNNkEAacsD5
 base-court|코트|dXZgMQnJQhpeTUW8
 base-stadium|경기장|aWL27OR-Hel8AN_q
-base-training|훈련|Af4JElhFaz5F-6sO
-base-hiking|하이킹|xMIz9UWVE6a47GTF
+base-training|훈련|S0gc8GJSamvodS3_
+base-hiking|하이킹|jbGN42ESzeQJgNlP
 base-skating|스케이트 타기|cRfX_RTxllZR_66c
-base-ski|스키|bVHctDEutUaexQ7g
-base-snowboard|스노보드|qHozxJuHtibOVI4d
+base-snowboard|스노보드|375lNuuuUEmINGvN
 base-swimmer|수영하는 사람|qSlkN7dgonNrbs8P
 base-cycling|자전거 타기|Q_AiCEi_ivazYw49
 base-poet|시인|rHwyAe9MGhibtR9z
@@ -29,16 +28,14 @@ base-audience|관객|9knn-qHgEkj-x2EC
 base-series|시리즈|3Dv9Otw3fnYYsdtb
 base-program|계획|qzppmiX37rWhcI9e
 base-episode|회차|bq8IiY6d4TWD90c_
-base-drama|드라마|S4OFQCfIrG5cFgcO
 base-comedy|코미디|vFtbf5lIp3Rep899
-base-act|연기|QS6LHMdnIfixVCEd
+base-act|연기|fpgb2vDSiPnOi5YR
 base-act|연기하다|MzPfTWvN4UNmLvpm
 base-talent|재능|QqN4eELmbpWhK6Zy
 base-instrument|악기|m3I4L3HLhN8V942K
-base-rock|록 음악|am93fCTmHXKL_YoC
 base-collection|수집품|0M8wkAKJxpwCvtTf
 base-collection|수거|hDbbeJjDDUtt2zD3
-base-photograph|사진을 찍다|pNOSgthYliiGqBhQ
+base-photograph|사진을 찍다|Cyoz6kBFuggKsqtm
 base-photographer|사진가|cWWL_3a8bh8mznTX
 base-craft|공예|vkXL6RZo_VfAtWEL
 base-compete|경쟁하다|0TNU2NMxMvpAGIiq
@@ -53,30 +50,29 @@ base-copy|사본|oWvOmi4YMlC0mhaU
 base-express|표현하다|e4H-_-tVlMfTsuw_
 base-express|급행의|Vje3tRpJkkgfOd2s
 base-creative|창의적인|PJZLeYZMLhytGNNN
-base-fantastic|환상적인|KIZiB-xTmre-6wyV
+base-fantastic|환상적인|cNBQg-Vx_gFD1pyc
 base-musical|음악의|HbpLs7VNIq2sTl1f
 base-musical|뮤지컬|hwY0U-iNFIcXZmmQ
 base-indoor|실내의|-lSW5aZ4l5iSx3XO
 base-skill|기술|gyuogMrJjVQBCshF
-base-injury|부상|jYn-qCeoKJgUW-7K
+base-injury|부상|tBAJgUSPetdxtzjP
 base-fitness|체력|Bxkv0v9ZfPXuJVCF
 base-trail|오솔길|QrWm6ePUxTKPjsWD
 base-image|이미지|pUnCpy6DKh3y4ptV
 base-exhibition|전시회|bRfbnO6vlI8X5nTv
 base-event|행사|HOUxdvrPVI1UAuBu
 base-professional|전문적인|qR4RlcIlCnQHNPxx
-base-test|시험하다|Yxas7pHNzVA4FWOj
+base-test|시험하다|WtfjoTPinY9PFHWw
 base-text|문자를 보내다|oKfoSeXepdHwBcqz
 base-list|나열하다|oxaJIfHjrw-9021t
 base-group|집단|3STc6Wv_MqPj6jCA
 base-subject|주제|3xJ--FyshaZsAmFt
-base-level|수준|YtDDq5SR9IRyzxj8
 base-term|학기|qG3RD_mlm7zfu1hJ
 base-semester|학기|izGyfEvDWFAMdnhF
 base-project|사업|U862dplrNbeCaI22
 base-opinion|의견|SV6VXwNQ_bf_AUxz
 base-reason|이유|gmXzvRH0DZUpoh7Q
-base-education|교육|rS81x0iPGDx4camT
+base-education|교육|cPgxItFe1FC7OroQ
 base-research|연구|9XKv5M20rHh__cby
 base-knowledge|지식|FrV4FxjTNdjz8EJ0
 base-discussion|토론|pxHGiV93TRtCRxDe
@@ -87,8 +83,7 @@ base-vocabulary|어휘|A5BamiU5uBZ8ax-F
 base-pronunciation|발음|lgN9dwZDLwQEmRdJ
 base-accent|억양|sCpRigMeAZw35-cT
 base-translation|번역|FJH1RLx-mPXU7VyJ
-base-symbol|기호|irBDq4_28MLl15Hg
-base-graph|그래프|beyYHsqxIUNsG1bb
+base-symbol|기호|dgknMwf-2p0WYr36
 base-total|합계|MgMuknUCf-Cf8ABY
 base-total|전체의|rg7YyZ2BBkXPpMOi
 base-quarter|15분|Yrptre_PyFRZXUx2
@@ -104,14 +99,14 @@ base-headteacher|교장|4saP32h0zUhy45jp
 base-laboratory|실험실|xnY8PDa_Thx_1mHu
 base-campus|교정|DBi4HreoVaGCYRSL
 base-beginner|초보자|xZRJlPOQT3NxvslO
-base-improve|개선하다|GlatjRb7Cf0NjfvS
+base-improve|개선하다|XcV6t_QArEtrQ6Na
 base-improve|나아지다|bePIrU9ybOXYmB8k
 base-translate|번역하다|dOArLjTaOPvc_J-u
 base-discuss|논의하다|bDSM0dDpN-95GVCx
 base-discuss|상의하다|4G6dP9e5ljtsSgqG
 base-fail|낙제하다|Af2a60Fa9IV7nNlc
 base-underline|밑줄을 긋다|6nmfVXDAH4YTwtHd
-base-divide|나누다|nO_wrER6EhLwDGM_
+base-divide|나누다|OoVLaZM-6shr4VPF
 base-include|포함하다|02mRSrGBS9wdbWH5
 base-graduate|졸업하다|oU-dx2ZQc-C32rCf
 base-absent|결석한|oiwYU4LlW7mPvToV
@@ -126,14 +121,14 @@ base-general|일반적인|PO_zm-HnpCGxpeO3
 base-degree|도|yYB42nHgtzM0UXS6
 base-habit|습관|xjzKNm1ff7KXQfRD
 base-memory|기억|xMdJZFVhU8C_clse
-base-memory|기억 장치|rmqYvY6PStNACI98
+base-memory|기억 장치|c4-QwvvRw_uBMpYG
 base-memory|추억|X9ndpgxNKq1XBHB0
 base-system|체계|5YcT6NOhFF_jEBFc
 base-purpose|목적|Y7ZloWH74n21yucl
 base-apply|신청하다|UJBSoT8j3pqp2YeV
-base-support|지지|hlhlNBUcvDDzq0Q0
+base-support|지지|tghPrYuqkGs32BiS
 base-support|지원하다|t2VIGTx7nHZ1q-OM
-base-argue|주장하다|J34bJKEdWBum17m8
+base-argue|주장하다|K5q4tLprZVJMwM_P
 base-argue|다투다|3W7l8sT0IqAFxXOi
 base-connect|연결하다|w9vS144XS30EsOEc
 base-natural|자연스러운|ojDy-cjf-5ru1BYu
@@ -146,7 +141,7 @@ base-architect|건축가|trazU-yLmifLgj84
 base-secretary|비서|sd1kKdniSgup166q
 base-builder|건축업자|aAzBkZjqDIlidHjJ
 base-cleaner|세제|Pw7NJOSqFLC62WOf
-base-cleaner|청소기|qrbhOK1Fj42DR-a_
+base-cleaner|청소기|YwDY56iAZlEnrEg2
 base-cleaner|세탁소|k_GdhRgVnKzVZo4e
 base-assistant|조수|EtjB9KsapgjQ4ght
 base-employee|직원|TOMgeEMAXaZkZrbc
@@ -155,7 +150,7 @@ base-colleague|동료|UIYwlPMy7dBkPQdw
 base-teamwork|팀워크|y4D09Zs_kgr2VYke
 base-interview|면접|6I0PG8KiOpY0vR7S
 base-interview|면접하다|QD2HmyeDiAAQqFfW
-base-interview|인터뷰하다|sskAjjrCcurH_jw5
+base-interview|인터뷰하다|FO_qX0erirVR4Q-u
 base-interview|인터뷰|MuWFDuAAHQWlKc2O
 base-resume|이력서|R3F9UH9m37kfDuJT
 base-salary|급여|zziBNQqfjJCmkhFq
@@ -170,7 +165,7 @@ base-organization|조직|qwMwSAa9hXxix61o
 base-reply|답장하다|32equqT9_U16UsX5
 base-solution|해결책|kOw1dIbOn33C3Orl
 base-trade|무역|O9LaiREClGGkSp5S
-base-industry|산업|wYitQhbfYehgY9rm
+base-industry|산업|Jkxl8_A-cnqjd85V
 base-profit|이익|a4zUYtvrE-Yn6Ld1
 base-loss|손실|ht7L4JRg1c9nNW3g
 base-loss|분실|cS9ypardoYtqXig8
@@ -182,7 +177,7 @@ base-full-time|전일제의|IC3sM_SFWQrSNK1v
 base-part-time|시간제의|OXBYocbfyZJ2Wq3i
 base-monthly|매달의|a2HhfN1YBXDjqNPF
 base-annual|연간의|xsRcOS2aoxoRqoV8
-base-regular|정기적인|z2n626JrodCnzE1q
+base-regular|정기적인|m5oPH-2JaXt9ZLRN
 base-regular|일반적인|DZiXNsxy-LhRXF4K
 base-position|직책|Zd4N2NemZnAELsDD
 base-position|위치|OSY4OA7EGqgY9RCT
@@ -192,40 +187,36 @@ base-update|업데이트하다|PIalXnKo5eesWd1N
 base-relationship|관계|gd6IufkeyAUu06kt
 base-account|계좌|upZD8GtwL0_kOTF_
 base-account|계정|Su_09KiZ82bSriQ8
-base-interest|관심|N1ehIYMlRBWe8zGP
+base-interest|관심|WFAarWXRVMxs3wQv
 base-official|공식적인|tIpxsOBYVZjJrDAZ
 base-forecast|예보|Pa2Qp2_D8DOgiRIZ
 base-monitor|모니터|CmESkjOuEK8qXajb
-base-tablet|정제|cgywJUGPxVwQ_Q43
 base-technology|기술|wMiPSYyqqG8vhjw1
 base-network|네트워크|JRcLJd6p1mN7SbKH
 base-software|소프트웨어|0Fo-s_JMwUL-u_ye
 base-hardware|하드웨어|nJZmhyv_WJEMW1gx
-base-data|데이터|P3jQZlL-zyxxxIvr
 base-code|코드|LNmmmlEO0rl5G9et
 base-code|번호|dUhYJSlD8nR8jJby
-base-profile|프로필|NrcQW161xEL100uS
+base-profile|프로필|bp4GzaKgLZ2hUXuB
 base-speaker|발표자|TmbEHbUwNksy1MwP
 base-earphone|이어폰|k8te7SyPyhw5p7HZ
 base-electricity|전기|AkfJ_gY2Ru5C93aN
 base-power|전력|djwE8_EtpqDB3y5U
-base-energy|에너지|2Vo4qQbqyFUNVoiq
 base-energy|활력|66eYs5bEcflhlsZe
-base-press|누르다|zZTnStgzVHXZBopf
+base-press|누르다|hlZ5_FDhZyzbypNI
 base-type|종류|RCn8NWJeR1i-Ighe
 base-upload|올리다|LttjhiPqGpUbBqP8
 base-delete|삭제하다|Jx8ZMDDCGwnw_d5H
 base-install|설치하다|oBv1JPZAyxRfaLuL
-base-digital|디지털의|6HPvNm9Wong6V6T8
 base-electric|전기의|HET2aJvgkNgabAsz
 base-electronic|전자식의|aOKvHRI2NvVCRXEU
 base-automatic|자동의|uAxrbzhMbXWFcn9Z
 base-feature|기능|StA7vq9XUqfLjG17
-base-server|식당 직원|ErMUMzpWCEwjboB5
+base-server|식당 직원|B6v4ImL3XMh6cHmG
 base-channel|채널|O4WyptOLv0yBfJIE
 base-media|매체|RMQ6PHwdfRTD4Dg9
-base-chip|조각|AIXgWCJhZlLI6TVO
-base-chip|감자칩|Ea5T0OBXDueU8QSf
+base-chip|조각|wi00vPxTNGgFnFpw
+base-chip|감자칩|thaO94ZzrxmWuCi3
 base-reset|재설정하다|kpHtZMp2OOwZQrhz
 base-tap|가볍게 두드리다|-LJNjcJcQeuCmKc_
 base-protect|보호하다|BAeMGcp74MMALR9D

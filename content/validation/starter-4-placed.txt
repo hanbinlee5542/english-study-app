@@ -1,0 +1,88 @@
+# 뜻 단위 검증 기록
+@4
+base-inevitable|불가피한|0|18zjd1j
+base-embassy|대사관|0|11sc0xn
+base-phenomenon|현상|0|1tb0tl6
+base-classify|분류하다|0|1omwh09
+base-acknowledge|인정하다|0|ql0usi
+base-acquire|습득하다|0|5cnt65
+base-competitor|경쟁자|0|1ur614m
+base-regulation|규정|0|xlo68x
+base-obligation|의무|0|1wz1bz
+base-minimize|최소화하다|0|1p5o1yd
+base-boost|촉진하다|0|px9bu8
+base-mutual|상호 간의|0|cctnsy
+base-architecture|설계 구조|0|1iq00hn
+base-eliminate|제거하다|0|2xrxgk
+base-genetics|유전학|0|1yocqsj
+base-gene|유전자|0|ji27wl
+base-vaccination|예방 접종|0|1fhwj4l
+base-psychological|심리적인|0|x7jqeb
+base-dental|치과의|0|q5oix
+base-root|거듭제곱근|0|t3aumq
+base-capricious|변덕스러운|0|1w5z43m
+base-cartographer|지도 제작자|0|qafvxm
+base-conservator|보존 전문가|0|v4u9z5
+base-meteorologist|기상학자|0|um5ckx
+base-clientele|고객층|0|j3633l
+base-replenish|보충하다|0|oapooy
+base-attire|복장|0|19u3ft2
+base-seamstress|재봉사|0|1let5a8
+base-opaque|불투명한|0|1nf9mjt
+base-biodegradable|생분해되는|0|14uojyj
+base-amplifier|증폭기|0|1qc51aw
+base-probable|가능성이 높은|0|bjc5tv
+base-asylum|망명|0|y2hloq
+base-solidarity|연대|0|17v97ks
+base-uncertainty|불확실성|0|x3uv2g
+base-mislead|오해하게 하다|0|193yxqw
+base-vivid|생생한|0|an6l55
+base-inquiry|조사|0|1f14z29
+base-incident|사건|0|nltaci
+base-proper|적절한|0|d5fz1o
+base-legally|법적으로|0|g8t2dc
+base-indirectly|간접적으로|0|1ccjeq2
+base-ultimately|궁극적으로|0|j7qsih
+base-specifically|구체적으로|0|pzx0wy
+base-apparently|보아하니|0|cnnfpw
+base-increasingly|점점 더|0|qctg4s
+base-misunderstanding|오해|0|1ejovnt
+base-bookkeeper|장부 담당자|0|y255uq
+base-historian|역사학자|0|1og9ddx
+base-hazard|위험 요소|0|15rjhsx
+base-short-term|단기적인|0|1j3jagy
+base-sustainable|지속 가능한|0|mfqmcz
+base-appendix|부록|0|2y5c60
+base-meaningful|의미 있는|0|1s4hdk7
+base-unpredictable|예측할 수 없는|0|ue6uvi
+base-boulder|큰 바위|0|m25vyb
+base-willow|버드나무|0|has33m
+base-foal|망아지|0|96w7fo
+base-antler|사슴뿔|0|d3j8dw
+base-coyote|코요테|0|vxywnu
+base-peck|쪼다|0|p2h1w0
+base-cutlery|나이프와 포크류|0|1nnjwhz
+base-dice|깍둑썰기하다|0|2dutws
+base-leek|리크|0|1e4togh
+base-foyer|현관 홀|0|vpwfsa
+base-awning|차양|0|gojira
+base-dehumidifier|제습기|0|19qvnxy
+base-circumference|원주|0|1hnsmfu
+base-brass|황동|0|14vbife
+base-binoculars|쌍안경|0|v3txr3
+base-acrobat|곡예사|0|1ker3fs
+base-quarterback|쿼터백|0|ul14ph
+base-roster|명단|0|yq3i5i
+base-protractor|각도기|0|1850522
+base-apostrophe|아포스트로피|0|15yf9aw
+base-cilantro|고수|0|1339sb
+base-coriander|고수|0|zxau45
+base-arugula|루콜라|0|1615izs
+base-saffron|사프란|0|63xg8m
+base-flounder|가자미|0|125pnzp
+base-anchovy|멸치|0|1mjqnk6
+base-sourdough|사워도우|0|13s0sy5
+base-canola|카놀라|0|16xc1tt
+base-airborne|비행 중인|0|uff9a8
+base-gratuity|팁|0|13qadtg
+base-odometer|주행 거리계|0|1xve57c

@@ -27,14 +27,12 @@ base-edible|먹을 수 있는|0|iwtyls
 base-nutritious|영양가 있는|0|gp4uwx
 base-stale|신선하지 않은|0|1110ldz
 base-purchase|구매하다|0|19wc0mf
-base-option|선택 항목|0|1cc868i
 base-warranty|보증|0|pqsjtt
 base-retailer|소매업자|0|qahdnr
 base-inventory|재고 목록|0|ml164i
 base-promotion|판촉|0|hjyp42
 base-subscription|구독|0|1oqv6sk
 base-packaging|포장재|0|5nkenb
-base-logo|로고|0|1vm7722
 base-supply|공급|0|rus8yx
 base-defect|결함|0|3ztthe
 base-bargain|싸게 산 물건|0|sx1tkb
@@ -44,7 +42,6 @@ base-redeem|교환하다|0|9lutj1
 base-distribute|배포하다|0|1w1jwz9
 base-withdraw|빼내다|0|132wufu
 base-withdraw|철회하다|0|1mw65s4
-base-cancel|취소하다|0|1pe323j
 base-board|이사회|0|1f7z3qc
 base-domestic|가정의|0|zbsq3n
 base-itinerary|여행 일정|0|1rp44uy
@@ -100,14 +97,12 @@ base-term|임기|0|57pwxo
 base-principal|주된|0|1mn6cjf
 base-rank|계급|0|9s1u0n
 base-object|반대하다|0|1wq8a5j
-base-tense|긴장한|0|1lr4v3v
 base-manage|운영하다|0|19074z0
 base-critical|위독한|0|1f9h5wf
 base-analysis|분석|0|191lfpp
 base-hypothesis|가설|0|e7fdzb
 base-observation|관찰|0|1qkodxz
 base-outcome|결과|0|cw6xvs
-base-instructor|강사|0|7m1lta
 base-enrollment|등록|0|1cq2ckf
 base-survey|설문 조사하다|0|4cgv79
 base-exception|예외|0|1clg29h
@@ -132,12 +127,10 @@ base-finance|자금을 조달하다|0|984dv3
 base-retirement|은퇴|0|oif3pi
 base-efficiency|효율|0|195bnbj
 base-procedure|절차|0|1s91yap
-base-response|응답|0|ynuyfq
 base-attachment|첨부 파일|0|1iq8ybd
 base-attachment|애착|0|1jlxkmc
 base-instruction|지시|0|cfj8wl
 base-commitment|약속|0|dgncl1
-base-target|목표|0|sc6sn4
 base-turnover|매출액|0|bgcidm
 base-asset|자산|0|12mvlcp
 base-liability|부채|0|12zzybd
@@ -158,7 +151,6 @@ base-campaign|운동을 벌이다|0|gf0xnn
 base-recruit|모집하다|0|1brtm41
 base-supervise|감독하다|0|1vdbskb
 base-assign|배정하다|0|d8v6c0
-base-attach|첨부하다|0|186ajfs
 base-consult|상담하다|0|1rql19r
 base-generate|발생시키다|0|18azste
 base-generate|생성하다|0|1qkkpu4
@@ -171,7 +163,6 @@ base-conduct|수행하다|0|1qhd9n3
 base-conduct|행동|0|9gq7w9
 base-flexible|유연한|0|111aj3v
 base-capable|유능한|0|bq1ebx
-base-previous|이전의|0|phbjug
 base-code|규정|0|1d16sfw
 base-function|기능하다|0|d50cos
 base-access|접근하다|0|1ef0opy
@@ -192,7 +183,6 @@ base-modify|수정하다|0|j6emx6
 base-detect|감지하다|0|1codznm
 base-convert|변환하다|0|881h9e
 base-transmit|전송하다|0|1otd6b1
-base-communicate|소통하다|0|1yluhcf
 base-electrical|전기와 관련된|0|uv7uw9
 base-mechanical|기계의|0|vwwri6
 base-stable|안정적인|0|10zpsbr
@@ -237,7 +227,6 @@ base-anxious|초조한|0|z0gwuf
 base-innocent|순수한|0|lauf4z
 base-tension|긴장|0|2fgsjb
 base-panic|공황|0|1yzup4s
-base-horror|공포|0|1rkro4x
 base-rage|격분|0|1ydi2oi
 base-disgust|혐오감|0|g2k8gq
 base-embarrassment|당혹감|0|iovs4g
@@ -263,6 +252,5 @@ base-appeal|호소하다|0|14d3qvk
 base-appeal|항소하다|0|e1ep5g
 base-burst|터지다|0|m7karn
 base-weep|울다|0|1bmse0a
-base-whisper|속삭이다|0|hj6681
 base-desperate|절박한|0|nbdv30
 base-miserable|비참한|0|8jzym

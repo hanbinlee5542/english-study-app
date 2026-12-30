@@ -1,4 +1,4 @@
-base-window|창|ucAbfcVmED8ecwtC
+base-window|창|mD6NPRYvRRA01bXr
 base-ticket|딱지|f8Az-SOwiQJvzFiJ
 base-on-my-way|가는 중|J_5EAcu5lQooBSQi
 base-around-the-corner|모퉁이를 돌면|arHqKYMC-FzbaKVJ
@@ -13,7 +13,7 @@ base-where-is-the-station||7TY0zw4LtzSHzD3j
 base-i-have-a-question||xzf0fqNm32YS_jlu
 base-i-usually-drink-coffee-before-work||oDdLJddmvYKJlwhz
 base-i-d-like-a-seat-by-the-window||MnjyKw-4csEW_FUm
-base-do-you-have-this-in-blue||oT-KUhr1T_EhNZfE
+base-do-you-have-this-in-blue||ZmR1SHMU5Wbr69yL
 base-i-m-so-excited-about-the-trip||ojdMkvk-I25p_vwP
 base-i-try-to-walk-every-day||9d87S3oFrRY4hzfo
 base-i-skipped-coffee-today-because-i-was-late||t-9rXLE1-CL5Nv7m
@@ -26,38 +26,34 @@ base-the-bench-is-next-to-the-tree||ZKC_EyjG4-z5P8Vd
 base-a-red-bike-is-by-the-fence||wspbEn-eFFw4plvY
 base-a-boat-is-on-the-lake||15KAJ70kb2VSCYQa
 base-a-sandcastle-is-on-the-beach||HoxF2vr3SPU8VC2w
-base-pink-flowers-are-in-the-vase||6AeiVjpAZmQ-XEoL
-base-a-bridge-crosses-the-river||adI6UsaOSNIksNg7
+base-pink-flowers-are-in-the-vase||PaYzL8_n_Xfimo3r
+base-a-bridge-crosses-the-river||ysr0iZthbegdDP-o
 base-the-soup-is-boiling||s7rwjCJ5DzQUdqr6
-base-the-phone-is-charging||ryIg4wuWjKhznC4U
-base-a-ladder-is-against-the-wall||qzFpgOJKG9ZN4knU
-base-there-are-strawberries-in-the-basket||n5UgSUK7ue2zuBlI
+base-the-phone-is-charging||qZHIcM2rxxwV1-GF
+base-a-ladder-is-against-the-wall||ijdLWyyIkgb1oOH8
+base-there-are-strawberries-in-the-basket||_BXh4rxmae-NvI8M
 base-the-leaves-are-falling||pcyC5Jru1UPeiBXn
 base-the-snowman-is-melting||Uw2p-0bbtFfnmeL2
 base-the-bell-is-ringing||-ehk9BAtRt5UF3Cn
 base-the-rocket-is-rising||rCCBzK2lmfNPkOjv
-base-the-baby-is-laughing||xXpzNdAKLJX3znho
+base-the-baby-is-laughing||AMuQJMP0MCnwm8KD
 base-a-turtle-is-swimming||_yQ84mboEp0UcNXU
-base-a-crab-is-between-two-shells||faMTzV4tJPFMRbjO
+base-a-crab-is-between-two-shells||QQ0yroI_JmOJ6_NQ
 base-a-tent-stands-beside-the-river||qZXOrst4h4j_yq1l
-base-room|공간|r_IG3QBH2gRVpKhD
+base-room|공간|zZDJtpGbz-tu88Uj
 base-table|표|GuseZ_fsGfgRjY_I
 base-name|이름을 짓다|k6FjvmEx-SnVNJ1D
-base-short|부족한|0NTSGlaEAhV8yVsB
 base-desk|안내대|WiKuqiv23h_UxHrV
 base-light|신호등|nlpkak-WTeY0CjsZ
-base-page|웹페이지|pSc6qFT9Sj-kyqql
 base-ring|고리|-ryKCjtreTDF9oIJ
 base-parent|학부모|u1GBtQ_TwaH0oy28
 base-country|컨트리 음악|Lnp87GSVHc8u25Kl
 base-place|놓다|7xZxMlFUrQRUdM4M
 base-may|~일지도 모른다|uT2Op7zZNPXdRPhW
 base-may|~해도 된다|TUIqwaDYjDSzjaFS
-base-date|데이트|FbSKhEZrCPLzNaxt
 base-have|주문하다|ot76oJU1qKOKi8gL
-base-have|취급하다|HK598xIkIufbT8Vj
-base-have|지니다|PRqVm-IJNbk_rcdC
-base-have|받다|b3Ovs6Hw4_9AtwaB
+base-have|지니다|P2SVdrXut6U1Ts0M
+base-have|받다|vGjRJwWn0n5Hh6E1
 base-have|갖추다|23CsLZwetVpayM8R
 base-get|주문하다|mVDCJWjw2AmlRaYj
 base-get|가져오다|iaUMpVGCpQkOH7A4
@@ -69,7 +65,7 @@ base-take|이용하다|wDIO4kMzAImmgKPT
 base-take|복용하다|HIeK0uGLCHJwQPS1
 base-take|잡다|BoF_jCvc9RNT_zW3
 base-take|받다|JACRmdNRapi7jnKB
-base-like|원하다|7pC4i3ArXqIC_aI8
+base-like|원하다|vpB8Y5_tgN8Impop
 base-work|작동하다|Rzn3ohNO3jNyceMo
 base-work|효과가 있다|Ckeme530KlJGvpPJ
 base-use|사용|w5pQFGfX2izWzPJ2
@@ -108,23 +104,21 @@ base-just|바로|1VkaGvCFU05xa9wy
 base-down|울적한|AlqTbyvEvXywtIVG
 base-back|뒤쪽|fzVtHabeEduISFkv
 base-gate|탑승구|vcGthHYsXhO-nCJj
-base-brush|솔질하다|UzBt4T213nyAguOi
+base-brush|솔질하다|bNCMimOS__xj12RH
 base-dryer|건조기|XNvJGHlU65XRJzBQ
 base-washer|세탁기|Y5AhED8YeRzzGLAf
 base-machine|기계|XA8EslTkBn4OuhJA
 base-lock|자물쇠|2KOl67n1f7jcbm3h
-base-rubbish|쓰레기|QaIHQDILPy3xLfNb
+base-rubbish|쓰레기|NCLLkIHRxL3wX3fp
 base-waste|낭비|LdimJlgr5zjQ0Yi6
 base-waste|낭비하다|MgwALQm4vM8CY972
 base-chore|집안일|bpLY4JvcKd2lyBt3
 base-repair|수리|AcJ7ydJuJgSOBi-j
 base-string|끈|GD27VrvqaXe-Uzuu
-base-plastic|플라스틱|j7jchgU2qCV56YTm
-base-metal|금속|wrvMCGnlPWm__nsF
+base-metal|금속|DIxBgrHevN9wrWXx
 base-square|광장|YAdkzl7DZA6QS-w5
 base-line|한 줄|BXL2ogUtZN0JXtVx
 base-line|노선|5mw9GUyxAwwZhFpb
-base-side|변|ESvva_Zb2V3wNCuR
 base-side|곁들임 요리|cn7yztF78BrnAKvi
 base-space|우주|nlBrFB4qC4MtLtZ9
 base-area|넓이|ngDKRl0XEQZzSoKK
@@ -152,7 +146,7 @@ base-pass|지나가다|_q_-ShNWRUhVpAAF
 base-pass|합격하다|WPSOXCsduZho9tZi
 base-pass|패스|51r5EsTbqweqO09b
 base-pass|이용권|FO68xGMbImVfCIAJ
-base-prefer|더 좋아하다|Guf7NphO1hzwGXjt
+base-prefer|더 좋아하다|lBdS2M7nh8nNxUKu
 base-promise|약속하다|OgogK99mGRjvknjC
 base-promise|약속|J3fs9enwr-ScTHvG
 base-receive|받다|sY22BDi-CfMf7oRH
@@ -184,11 +178,11 @@ base-fair|공정한|gWV1h2eGAZwJjbhv
 base-fair|박람회|i0JFhdCTDrpGj_ii
 base-far|먼|i3EPnadvsrfJGIyB
 base-kind|종류|lCG_gTVOD3ClN4qg
-base-local|현지의|pmnn9FVDzPlgkWgg
+base-local|현지의|f-CJDa9AQYOPPnD7
 base-modern|현대의|mxYyjJUF0t0h2jks
 base-modern|현대적인|arxqDE1buUo3vzHH
 base-near|가까운|P6RgavSfidHRc25c
-base-necessary|필요한|tQtGLyJyDK4NT-FM
+base-necessary|필요한|Bo-uE6O4ZdmlXxdl
 base-possible|가능한|MbB3dLopvsJn8tug
 base-safe|금고|Yglz4icqg_mhPjFv
 base-single|하나의|9CywzX2Vzx9dqUiI

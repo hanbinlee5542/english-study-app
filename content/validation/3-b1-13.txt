@@ -1,6 +1,5 @@
 # ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
 @3
-base-deadline|마감일|0|syyxlr
 base-party|정당|0|1eds1pe
 base-date|대추야자|0|1yy6rt1
 base-square|제곱|0|4aiwbq
@@ -19,7 +18,6 @@ base-groceries|식료품|0|1vy8tv9
 base-produce|농산물|0|12xo9ns
 base-vegetarian|채식주의자|0|f11v00
 base-spatula|뒤집개|0|1t9ysbh
-base-avocado|아보카도|0|10ejseh
 base-raspberry|라즈베리|0|1d5gu8t
 base-refund|환불|0|6q7iep
 base-budget|예산|0|1r0nhx6
@@ -37,7 +35,6 @@ base-cabin|객실|0|2cunt9
 base-landing|착륙|0|q0iuj9
 base-transfer|이동 서비스|0|s7lw0q
 base-connection|연결|0|de599h
-base-seatbelt|안전벨트|0|xmdmku
 base-boarding|탑승|0|11h79cu
 base-intersection|교차로|0|1d2uqvy
 base-district|구역|0|jdyeos
@@ -91,14 +88,11 @@ base-deposit|보증금|0|1ldk1d7
 base-deposit|예약금|0|a8fya0
 base-comment|의견|0|1c6ovtk
 base-press|언론|0|3hn6iq
-base-browser|브라우저|0|xyj2s8
 base-error|실수|0|1rshd07
 base-version|버전|0|acklm8
 base-privacy|사생활|0|atkzpm
 base-output|생산량|0|11fkk6j
-base-icon|아이콘|0|ciwthk
 base-backup|지원|0|f8jeoi
-base-architecture|설계 구조|0|1ssio0u
 base-architecture|건축|0|1vyhezq
 base-chest|궤짝|0|imo05q
 base-wound|상처|0|1yqgcej
@@ -116,7 +110,6 @@ base-conflict|갈등|0|6116t7
 base-offense|모욕|0|gwm6gt
 base-judge|판사|0|ydxzko
 base-nature|본성|0|135gsge
-base-root|거듭제곱근|0|1dyz7qv
 base-wing|건물의 한쪽 부분|0|orskag
 base-fur|모피|0|pu95vd
 base-horizon|수평선|0|1gqohzt
@@ -150,8 +143,6 @@ base-matter|문제|0|x56x4f
 base-surroundings|주위 환경|0|71zlrd
 base-groom|신랑|0|1gye8s5
 base-honeymoon|신혼여행|0|v9r6gw
-base-expert|전문가|0|gu96md
-base-beauty|아름다움|0|1rjkprk
 base-draft|초안|0|zcnqow
 base-punch|주먹질|0|8s2ihi
 base-sleeper|자는 사람|0|d14qan
@@ -170,12 +161,10 @@ base-dispatch|발송|0|h7t321
 base-tracking|추적|0|l0eygt
 base-backorder|재입고 대기 주문|0|1qfcqqg
 base-apparel|의복|0|7cdc5d
-base-attire|복장|0|5lz9z1
 base-crease|접힌 자국|0|16mlup8
 base-tab|손잡이|0|fsbmv
 base-follower|추종자|0|1fdg3dg
 base-hotspot|인기 명소|0|o1ahye
-base-amplifier|증폭기|0|1qjqpqp
 base-dock|부두|0|tncg0z
 base-outage|서비스 중단|0|y2s8p7
 base-verification|확인|0|tmw6yh
@@ -254,7 +243,6 @@ base-hood|보닛|0|1r33ubb
 base-mover|이삿짐 운반원|0|1tm1s62
 base-vapor|증기|0|1kakrrh
 base-reflection|비친 모습|0|5bqzkm
-base-binoculars|쌍안경|0|1fd52qi
 base-paddle|노|0|t8ix4x
 base-streak|연속 기록|0|cvk0q7
 base-braille|점자|0|3fgcj5
@@ -293,8 +281,6 @@ base-billiards|당구|0|sv9ag4
 base-curveball|커브|0|1937l7y
 base-sideline|경기장 옆줄|0|g8jhc4
 base-rep|운동 동작 한 번|0|j6fgf3
-base-cilantro|고수|0|r6eo3u
-base-coriander|고수|0|1jzpx7o
 base-glassware|유리 그릇|0|zxl6qa
 base-taxiway|유도로|0|1pn32xr
 base-concierge|호텔 안내 담당자|0|1aw8kgn

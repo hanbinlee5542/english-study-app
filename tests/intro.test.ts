@@ -1,5 +1,6 @@
 import {readFileSync} from 'node:fs'
 import {expect,it} from 'vitest'
+import {parsePlacements,parseStarter} from '../src/content/starterRules'
 import {introPairs} from '../src/content/intro'
 import {baseItems as bank,loadLexicon,loadLessons} from '../src/content/bank'
 import {decodeLessons,decodeTextPack} from '../src/content/lessons'
@@ -60,13 +61,14 @@ it('offers registered answers in the real question types without an unintended h
 it('uses concrete everyday meanings and starts each introductory step with the easier material',()=>{
  const words=[...course(1).units.values()]
  const first=words.filter(i=>(i.band??1)===1)
- expect(first).toHaveLength(102)
- expect(first.every(i=>i.example&&i.example.split(/\s+/).length<=6)).toBe(true)
- for(const [en,ko] of [['soft','부드러운'],['glue','풀'],['chick','병아리'],['hen','암탉'],['van','승합차']])
+ expect(first).toHaveLength(100)
+ expect(first.filter(i=>!i.example||i.example.split(/\s+/).length>6).map(i=>i.example))
+  .toEqual(["There's a small bed in my room."])
+ for(const [en,ko] of [['soft','부드러운'],['bingo','빙고 게임'],['webtoon','웹툰'],['jump','뛰어오르다']])
   expect(words.some(i=>i.en===en&&i.ko===ko),en).toBe(true)
- for(const en of ['neighbor','whose','theirs','ours','favorite','correct','fifth'])
+ for(const en of ['glue','chick','hen','van','neighbor','whose','theirs','ours','favorite','correct','fifth'])
   expect(words.some(i=>i.en===en),en).toBe(false)
- for(const [level,size,min] of [[1,915,275],[2,233,70],[3,321,97],[4,112,34]]){
+ for(const [level,size,min] of [[1,773,232],[2,233,70],[3,321,97],[4,112,34]]){
   const r=course(level)
   expect(r.units.size).toBe(size)
   expect(r.required).toBe(size)
@@ -88,4 +90,33 @@ it('teaches in-context meanings while keeping free combinations available word b
  const tokens=sentenceReading(ball,ball.en).links.map(l=>l.token)
  expect(tokens).toContain('red')
  expect(tokens).toContain('ball')
+})
+
+it('applies each reviewed placement to its own meaning and keeps the 114 additions distinct',()=>{
+ const moves=parsePlacements(readFileSync('content/starter/regraded.txt','utf8'),true)
+ const added=parseStarter(readFileSync('content/starter/new-recall.txt','utf8'))
+ const records=promotionFor(bank,progress,1,null,0).records
+ const words=new Map(bank.filter(i=>i.level===1).flatMap(i=>(i.senses??[i]).map(s=>[i.id+'|'+s.ko,inSense(i,s.ko)] as const)))
+ expect(moves.size).toBe(1201)
+ expect([...moves.values()].filter(m=>m.from!==m.grade)).toHaveLength(981)
+ for(const [key,m] of moves){
+  expect(words.get(key),key).toMatchObject({grade:m.grade,band:m.band})
+ }
+ expect(new Set(added.map(i=>i.en.toLowerCase())).size).toBe(114)
+ expect(records.map(r=>added.filter(i=>i.grade===r.grade).length)).toEqual([4,15,49,39,7,0,0])
+ for(const a of added){
+  const key='base-'+a.en.toLowerCase()+'|'+a.ko
+  const item=records[a.grade].units.get(key)!
+  expect(item,key).toMatchObject({example:a.example,exampleKo:a.exampleKo,priorGrade:null})
+  expect(item.ipa).toBeTruthy()
+  expect(check(item,question(item,'spelling',bank),a.en)).toBe('correct')
+ }
+ for(const answer of ['catnap','a short nap']){
+  for(const term of ['a short nap','catnap']){
+   const item=bank.find(i=>i.en===term)!
+   expect(check(item,question(item,'spelling',bank),answer)).toBe('correct')
+  }
+ }
+ for(const bad of ['jump|뛰어오르다|0|2|3','a|한|6|7|3','a|한|4|3|1','b|나|2|1|4'])
+  expect(()=>parsePlacements(bad,true)).toThrow()
 })

@@ -39,7 +39,6 @@ base-membership|회원 자격|0|1dbjav1
 base-league|연맹|0|nbo1vg
 base-producer|제작자|0|1vc3p2j
 base-documentary|다큐멘터리|0|fo5riz
-base-fiction|소설|0|129lvnk
 base-sculpture|조각품|0|t11e62
 base-entertain|즐겁게 하다|0|iwqc1e
 base-admire|감탄하다|0|1uk82jb
@@ -163,7 +162,6 @@ base-hazy|안개가 낀|0|10d90nh
 base-unsettled|변덕스러운|0|1if9s9x
 base-giveaway|무료 배포 행사|0|qu43jb
 base-crack|깨다|0|g4kzgq
-base-clientele|고객층|0|ztst5o
 base-franchise|가맹점|0|jlqoe9
 base-popularity|인기|0|m3330l
 base-shortfall|부족분|0|1wl54tk
@@ -192,7 +190,6 @@ base-reverse|후진하다|0|1r08n1h
 base-shared|공유되는|0|17aionk
 base-depress|우울하게 하다|0|1cm56j0
 base-sponsor|후원하다|0|1apd3e4
-base-asylum|망명|0|1oodm3t
 base-ancestry|혈통|0|117f5f4
 base-ethnicity|민족적 배경|0|kcxon0
 base-welfare|복지|0|o9xrsd
@@ -249,7 +246,6 @@ base-rattle|달그락거리다|0|drz3yv
 base-radiator|라디에이터|0|5l6xod
 base-furnace|난방로|0|719t8n
 base-vent|통풍구|0|atf0fs
-base-dehumidifier|제습기|0|17ll2n7
 base-curve|휘다|0|gcwlej
 base-gap|차이|0|1ngidq6
 base-moat|해자|0|1bhhn5m
@@ -284,7 +280,6 @@ base-wristband|손목 밴드|0|ixro0d
 base-setback|차질|0|1g0upvr
 base-conversion|환산|0|18ma4om
 base-rhyme|운|0|1pscxsa
-base-apostrophe|아포스트로피|0|1j9rin3
 base-slash|빗금|0|1r8vngy
 base-antonym|반의어|0|1m78qg
 base-intermediate|중급의|0|1wict78

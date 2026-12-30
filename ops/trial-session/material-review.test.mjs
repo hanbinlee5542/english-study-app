@@ -61,3 +61,21 @@ test('recheck the installed shell bytes in both archives including the service w
   assert.ok(passes())
  }
 })
+
+test('accept only the full 307 to 308 offline tool review for this version pair',()=>{
+ const updated='2026.12.30.308'
+ const changes=[
+  ['scripts/batch/level-audit.mjs','7fa6911c88a2df4e622d20d31d31b0372209dd0c','7b6a0f56e5c5a931b710863d314444e3ac3a5403','M'],
+  ['scripts/check-course-update.mjs','982130e490320b9cd7a9a03dad1872050898340d','c99b0f5654e98a566358bac98aaacd7a5bd212ae','M'],
+  ['scripts/connected-reading.mjs','b1cc7651b746d8f59dc2bc53641654631fa2c03b','5d589e5ecd23d12d07736cf6e08576ccb3e66adc','M'],
+  ['scripts/english-speech.mjs','a8657d5391e646e2e344afdbdf886b199a382333','3762de149e37bc92a3e9f0fe6a15f020e66f2d71','M'],
+  ['scripts/isolated-reading.ts','748bff425b10e231a6da7c86b2ad548233404e30','22b3db69d416012228a8c5d7f8e992c28f0afb10','M'],
+  ['scripts/lexicon.mjs','8398052f3197c7f082d619bd70cbcf026cf31267','aeb07663174357bf938c8b4ab57493b5934117ce','M']
+ ]
+ const decide=rows=>reviewedMaterialChanges([...files,...rows],next,updated,id=>source(id==='before'?next:updated))
+ assert.ok(decide(changes))
+ assert.ok(!decide(changes.slice(1)))
+ assert.ok(!decide([...changes.slice(1),[changes[0][0],changes[0][1],'f'.repeat(40),'M']]))
+ assert.ok(!decide([...changes,['scripts/build-beta.mjs','ea18d4d5dd9323cba946a2224f3d2dd9089e3097','d2f735ab65f9a511bd0d4947ea1a9772de85031a','M']]))
+ assert.ok(!reviewedMaterialChanges([...files,...changes],old,next,read))
+})

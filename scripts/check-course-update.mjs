@@ -116,7 +116,10 @@ for(const [key,old] of before.items){
  assert(item,'lost definition '+key)
  for(const name of ['id','en','ko','level','ipa'])assert.equal(item[name],old[name],key+' '+name)
  assert.equal(old.priorGrade===undefined?old.grade:old.priorGrade,item.priorGrade===undefined?item.grade:item.priorGrade,key)
- assert.deepEqual(before.tests.get(key),after.tests.get(key),key)
+ if(key==='base-intro-a-short-nap|짧은 낮잠'&&before.tests.get(key)?.length===1){
+  assert.deepEqual(before.tests.get(key),['a short nap'])
+  assert.deepEqual(after.tests.get(key),['a short nap','short nap','cat nap','catnap'])
+ }else assert.deepEqual(before.tests.get(key),after.tests.get(key),key)
  if(item.grade!==old.grade){
   assert.equal(item.level,1)
   moved.push(old)
@@ -169,7 +172,7 @@ for(const i of moved){
  assert.equal(owners[0].grade,after.items.get(k).grade)
 }
 const legacy=sample(before,1)
-const prior=[...legacy.state.units.values()].filter(i=>(i.priorGrade===undefined?i.grade:i.priorGrade)===0)
+const prior=before.course(legacy.p,1).records.flatMap(r=>[...r.units.values()]).filter(i=>(i.priorGrade===undefined?i.grade:i.priorGrade)===0)
 for(const [j,item] of prior.entries())submit(before,legacy,item,before.suggested(1)[j%3],null)
 assert.equal(before.course(legacy.p,1).grade,1)
 assert.equal(after.course(unchanged(legacy.p),1).grade,1)

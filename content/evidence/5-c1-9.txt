@@ -3,7 +3,6 @@ base-implication|함의|wXsMHK5L3WDMOOla
 base-competence|역량|SoJIpYVSq3t_nmXm
 base-executive|행정의|h9rrY24hjXM4E2lx
 base-distribution|유통|mOrEBbGEaq63jEKR
-base-obligation|의무|UpedJUQK0dGteVdU
 base-milestone|주요 단계|7U8P8RoAzEmtjm0u
 base-benchmark|기준점|J8IanpGK1o9svSCa
 base-delegate|대표|Hy9ICk62JWKiUV8n
@@ -12,7 +11,6 @@ base-terminate|종료하다|oBspLcVayxmQSUgX
 base-proactive|주도적인|7yJokVdLtZYfvQ6g
 base-retrieve|불러오다|Htly4AdnBgrJNoiF
 base-execute|실행하다|2CM8MUce9fhSPD7m
-base-eliminate|제거하다|ffaLlJRbwj7GCI1q
 base-disrupt|중단시키다|xfYj5e0sSVAihxpF
 base-anesthesia|마취|KSs_vDVgJsilI10h
 base-partition|분할 영역|fWuTu_Mcfx1wUKRx
@@ -30,8 +28,6 @@ base-self-confident|자신감 있는|bZt1Ozny4HFm4trb
 base-regretful|후회하는|hXLHNIYNvZkDK9m0
 base-wary|조심하는|BZkQQ9z3RlVUGUd8
 base-provoke|자극하다|JXMiFixtcBTZuJUg
-base-vivid|생생한|EQ5cVS2weeWbRyrS
-base-jurisdiction|관할권|y7bRykcs8xPj9loY
 base-executor|유언 집행인|uMHgkUQne0BtJZa7
 base-acquit|무죄를 선고하다|hiZSBoW7l9PfjXWL
 base-procedural|절차상의|aPOMv-oAJ5EVX6Pb
@@ -43,20 +39,20 @@ base-intimidation|협박|Z7jaUWBLnrvpd3fa
 base-explicitly|명시적으로|4zYfPIto5FJ4V__G
 base-attest|증언하다|e-dKDVuqL89v010I
 base-aspiration|포부|L7exC7zWv_v8ERFS
-base-restructure|구조를 개편하다|U4tJvFVI719aL7K_
+base-restructure|구조를 개편하다|Jbyj9bBJQ60RnUtV
 base-unforeseen|예상하지 못한|gAOcLxrp2Ee_IOHo
 base-degrade|저하되다|V1Cjv3djsV-N_5F-
 base-barometer|기압계|VDPDnTsXHGV9Qmdz
-base-blustery|바람이 거세게 부는|pCr8qoaRs2wJuqWd
+base-blustery|바람이 거세게 부는|owcQOVsD9Nocn5r0
 base-torrential|억수같이 쏟아지는|yBpvOY85ksKe_w1C
-base-tundra|툰드라|YpyqsjFtBtQECbWT
+base-tundra|툰드라|2GmzxEainVK0mLQn
 base-peat|이탄|Eq9rf8l727G8h7RJ
-base-pollination|수분|s-RPexs7TPdEGbAw
-base-pollinator|꽃가루 매개자|sI02jyICAgRFSiEl
+base-pollination|수분|eNxYj_aILVlVudC_
+base-pollinator|꽃가루 매개자|C97BkLy8wkjRJtRM
 base-reforestation|재조림|vtTXCdrlh7CX3zN9
-base-haystack|건초 더미|mI2-n0y-bug0bcPG
+base-haystack|건초 더미|0T6eFdUmBOUxX-do
 base-microbe|미생물|eF10yZwRU4__e0qH
-base-invasive|침입성의|-s6lAxKnPkIK9uit
+base-invasive|침입성의|cLt3zJ1Uru09nhPN
 base-muzzle|동물의 주둥이|Co0aqxj-GvCnbl46
 base-gibbon|긴팔원숭이|qUcOaf3EUTH6Txul
-base-feline|고양이의|BAaUnzzmNDYyEhf6
+base-feline|고양이의|_AtnQ2tnQ4w3Qk0y

@@ -11,7 +11,12 @@ test('B1 boundary cases retain the same placement gate without counting as A2',(
  const input='@3 3 자연 명사\nleaf|잎|Here is a leaf.|여기 잎이 있어요.|나무에 달려요.'
  assert.equal(parseStarter(input)[0].grade,3)
  assert.throws(()=>parseStarter(input.replace('@3 3','@3 1')))
- assert.throws(()=>parseStarter(input.replace('@3 3','@4 3')))
+ assert.equal(parseStarter(input.replace('@3 3','@4 3'))[0].grade,4)
+ assert.throws(()=>parseStarter(input.replace('@3 3','@4 2')))
+ assert.throws(()=>parseStarter(input.replace('@3 3','@5 3')))
+ const upper=inspect([{...entry,grade:4,band:3,priorGrade:null}],null)
+ assert.equal(upper.summary.newB2,1)
+ assert.equal(upper.rows[0].id,entry.id)
  const row={...entry,grade:3,band:3,priorGrade:null}
  const b=inspect([row],null)
  assert.equal(b.rows[0].id,entry.id)

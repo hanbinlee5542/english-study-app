@@ -2,21 +2,16 @@
 @3
 base-yeast|효모|0|1mmxm2e
 base-crumb|부스러기|0|1s3r74n
-base-vitamin|비타민|0|rhh12d
 base-vegan|완전 채식주의자|0|1ep8fyf
 base-parsley|파슬리|0|uklmgg
 base-basil|바질|0|1a6s66s
-base-blueberry|블루베리|0|1q01730
 base-walnut|호두|0|w4cut9
 base-cinnamon|계피|0|gofgr3
 base-vanilla|바닐라|0|1enrdad
 base-fabric|직물|0|1w0hfbf
-base-barcode|바코드|0|1nlhtd0
-base-coupon|할인권|0|zyoafh
 base-rental|임대|0|othf6c
 base-referee|심판|0|1mtmlbn
 base-supporter|지지자|0|japxul
-base-animation|애니메이션|0|lpxs6l
 base-entertainment|오락|0|10c9v7m
 base-theme|주제|0|13dbjtp
 base-decoration|장식|0|13nyw6x
@@ -58,7 +53,6 @@ base-typhoon|태풍|0|yfsyt
 base-volcano|화산|0|656a9k
 base-landslide|산사태|0|1wo8t7b
 base-meadow|초원|0|kya2z2
-base-footprint|발자국|0|134f0kz
 base-mineral|광물|0|13n3s46
 base-satellite|위성|0|gevydy
 base-reptile|파충류|0|fhazi8
@@ -96,7 +90,6 @@ base-refugee|난민|0|2ae7le
 base-headline|표제|0|1sgl36h
 base-arch|아치|0|1mx1te9
 base-extent|정도|0|iocqu3
-base-cartographer|지도 제작자|0|gmcs91
 base-curator|전시 기획자|0|12z0p22
 base-biologist|생물학자|0|m8qzeb
 base-insecurity|불안감|0|s473ut
@@ -131,7 +124,6 @@ base-elastic|고무줄|0|1e58j96
 base-yarn|뜨개실|0|15l6uxe
 base-microchip|마이크로칩|0|8jm5fp
 base-cartridge|카트리지|0|1ty6aod
-base-drone|드론|0|1hxr4pl
 base-pixel|화소|0|1dwbccl
 base-tripod|삼각대|0|1vcgz07
 base-malfunction|오작동|0|ygb4a4
@@ -172,7 +164,6 @@ base-twig|잔가지|0|11l66kq
 base-lavender|라벤더|0|90flbw
 base-hedge|생울타리|0|7mejin
 base-chestnut|밤|0|1658ag5
-base-farming|농업|0|vz3z8o
 base-shovel|삽|0|1bidnnj
 base-rake|갈퀴|0|htmrze
 base-hose|호스|0|ovf5pa
@@ -181,11 +172,9 @@ base-breeder|사육자|0|y6wlp0
 base-mare|암말|0|1146nkg
 base-saddle|안장|0|1lwx1mr
 base-mane|갈기|0|1ifg5vq
-base-antler|사슴뿔|0|1vysfiv
 base-mule|노새|0|12c1csy
 base-skunk|스컹크|0|ykdrdl
 base-chipmunk|다람쥐|0|1e2hqo1
-base-coyote|코요테|0|w375eh
 base-boar|멧돼지|0|14z8e24
 base-fryer|튀김기|0|13a7af7
 base-strainer|거름망|0|113d9j6
@@ -206,7 +195,6 @@ base-guacamole|과카몰리|0|k9yvhn
 base-exterior|외부|0|19o146r
 base-lodging|숙소|0|1trkg9e
 base-lodge|산장|0|s6ih8v
-base-foyer|현관 홀|0|1uisp0t
 base-skylight|천창|0|wvlk0s
 base-intercom|인터폰|0|y255hk
 base-hinge|경첩|0|10xkt64
@@ -232,12 +220,10 @@ base-paragliding|패러글라이딩|0|36y7hp
 base-freestyle|자유형|0|bv9qih
 base-backstroke|배영|0|l3tq8q
 base-midfielder|미드필더|0|r6xct
-base-quarterback|쿼터백|0|puormi
 base-finalist|결승 진출자|0|1895655
 base-medalist|메달 수상자|0|xgz87g
 base-underdog|약체|0|122kqc4
 base-challenger|도전자|0|znphc5
-base-roster|명단|0|5ys8vl
 base-biker|오토바이를 타는 사람|0|hki051
 base-quarterfinal|8강전|0|1d6l3a3
 base-playoff|플레이오프|0|bestmi
@@ -263,17 +249,13 @@ base-flesh|속살|0|1wsqrbk
 base-zest|감귤류의 겉껍질|0|1ynxlsc
 base-shallot|샬롯|0|1u26ack
 base-watercress|물냉이|0|xvbww8
-base-arugula|루콜라|0|14b80wn
-base-saffron|사프란|0|1pti5e5
 base-pecan|피칸|0|1uh6tl5
 base-sardine|정어리|0|1ygxz0g
-base-anchovy|멸치|0|19n1j5f
 base-mussel|홍합|0|ro1iox
 base-chowder|차우더|0|1wzmvs2
 base-tenderloin|안심|0|1cga76e
 base-salami|살라미|0|14o7k0y
 base-vinaigrette|비네그레트|0|1l3olgt
-base-sourdough|사워도우|0|190q04q
 base-frosting|케이크에 바르는 크림|0|6otwug
 base-icing|장식용 설탕 크림|0|18u90id
 base-truffle|송로버섯|0|s9hhyf

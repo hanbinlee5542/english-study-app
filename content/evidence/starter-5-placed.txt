@@ -1,0 +1,49 @@
+base-paradox|역설|qI0i4hphbk345z7_
+base-paradigm|사고의 틀|l_0J4T2_oSogfY3R
+base-nuance|미묘한 차이|nK3ty2cK_FbuUjCZ
+base-analogy|유추|wtu_i2UTkt2-v9iC
+base-paraphrase|바꾸어 쓴 표현|u180vo9xYmC41yst
+base-refute|반박하다|vaXB_pPVgVAdra80
+base-hypothetical|가상의|wUO23uJ_AGGaiPcK
+base-portfolio|포트폴리오|jN-VMYbngBo80dPl
+base-outsource|외부에 위탁하다|oL-LrlzO925g2dMm
+base-resilient|회복력이 있는|vP5LQvwIV1MEVR3q
+base-obsolete|구식의|-k48yb7Q1PG51njh
+base-placebo|위약|cWeJlMfBE3lS2ygw
+base-depreciation|가치 하락|qPRirOzX_6HzckgE
+base-noncompliance|미준수|cVu64ZYh0wjgedHY
+base-restitution|배상|Z1IZnD9mJXb03HA1
+base-misrepresentation|허위 진술|SYjyl4-KFUJZ39TV
+base-decimal|소수|OhGiKESLObmZYxF5
+base-asynchronous|비동기식의|fWBxB9tgzy24TAab
+base-legislature|입법부|qQ53_rHbFf11eQ1H
+base-legislator|입법자|9Plb7BD--4iqPj-M
+base-referendum|국민 투표|K1HNyKT419SiMDYo
+base-constituency|선거구|2qdjmVH6yAoxHSsp
+base-infringement|침해|LPmzyX8wLaEfyaEv
+base-infringe|침해하다|Kvk8VDHs4SasXFS0
+base-patriotism|애국심|EieYl_M-cG4d-RK4
+base-disclosure|공개|Uv9oGQJqBpwEGL6Z
+base-safeguard|보호하다|R6sB1WyJo1w6PLXu
+base-outweigh|능가하다|T0lRFWQ1yj0sgqxB
+base-coincide|동시에 일어나다|8AN7NA6d7MiUUeL1
+base-justification|정당화|xiaMVRVFJZpbgNS0
+base-contradiction|모순|-PFMEjjJZfIpttWd
+base-insider|내부자|z2yRvw2EkybyJvfR
+base-flourish|번창하다|kbbNTyGK6F6GInsO
+base-downsize|규모를 줄이다|U6oME4uIiX8wvw4R
+base-imminent|임박한|7I6-52V7sIA66SrL
+base-quinoa|퀴노아|HRF8tApELDCHgaLW
+base-caulk|틈새 충전재|r0-FlXgYTWXxMnR8
+base-laminate|합판형 마감재|MzipdG824eJi-rxE
+base-linoleum|리놀륨|2NdgkKw55m2T6IzD
+base-pivot|회전축|sTVHct9Iusz33YOe
+base-truss|트러스|ikULlPUN4VQxXNVf
+base-pyrotechnics|불꽃놀이 기술|ofQdNtRfHMyUM8BI
+base-divisor|나누는 수|cfPiHRq-ALus4Bd5
+base-numerator|분자|mqjKG0yZy2dRtI5E
+base-denominator|분모|zTdqxOJNL5FPto1y
+base-coefficient|계수|2ZAcVE5zVj7ftPxO
+base-trapezoid|사다리꼴|Ogs0D3uaqUIZRe0j
+base-ellipsis|줄임표|NBLrJVotfjoW5DfG
+base-rhubarb|루바브|kSrK-tyBrBOo85NC

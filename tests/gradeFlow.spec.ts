@@ -77,7 +77,7 @@ test('G02 — mobile flow caps five verified entries and never expands an endles
  await waitForOfflinePack(page)
  await expect(page.getByRole('group',{name:'학습 자료 범위'})).toHaveCount(0)
  await expect(page.getByLabel('어휘 수준').locator('option:checked')).toContainText('Pre-A1')
- await expect(page.getByText('출제 가능 915개',{exact:true})).toBeVisible()
+ await expect(page.getByText('출제 가능 773개',{exact:true})).toBeVisible()
  await expect(page.getByText('같은 표현도 뜻마다 한 문제로 세요.')).toBeVisible()
  await page.screenshot({path:'.local/grade-picker-320.png',scale:'css',animations:'disabled'})
  await button(page,'사회').click()
@@ -1646,7 +1646,7 @@ function checkReviewedWord(title:string,grade:number,topic:string,id:string,sens
   expect((await current(page)).queue[0]).toEqual(q)
  })
 }
-checkReviewedWord('G47 — mobile flow shows the American vowel of rainforest and restores the noun',2,"rainforest","base-rainforest","열대 우림","열대 우림","We listened to the sounds of a tropical rainforest.","ˈɹeɪnˌfɔɹəst")
+checkReviewedWord('G47 — mobile flow shows the American vowel of rainforest and restores the noun',3,"rainforest","base-rainforest","열대 우림","열대 우림","We listened to the sounds of a tropical rainforest.","ˈɹeɪnˌfɔɹəst",true)
 checkReviewedWord('G48 — mobile flow keeps the meaning of light in the sleeper example',3,"잠이 깊은지 얕은지","base-sleeper","자는 사람","잠을 자는 사람","I'm a light sleeper.","잠이 얕은")
 checkReviewedWord('G49 — mobile flow finds the verb bug through its doubled consonant form',3,"bugging","base-bug","귀찮게 하다","성가시게 하다","Sorry to bug you again.","bugged")
 checkReviewedWord('G49b — mobile flow shows how a friend was treated in the ashamed example',3,"ashamed","base-ashamed","부끄러워하는","부끄러워하는","I'm ashamed of the way I treated my friend.","대하다")

@@ -476,18 +476,27 @@ test('T05 P02 the signed-in trial hides spelling clues until a hint is chosen',a
  await page.getByLabel('주제 직접 입력').fill('jump')
  for(const name of ['객관식','영어 → 한국어'])await button(page,name).click()
  await button(page,'정확히 일치 · 1개').click()
- await button(page,'1문제 시작하기').click()
- await expect(page.locator('.prompt')).toHaveText('뛰어오르다')
- const exercise=page.locator('.exercise')
- await expect(exercise).not.toContainText(/jump|leap|취미|동사|글자|j…/i)
- await button(page,'힌트 보기').click()
- await expect(exercise.locator('.hint-box p')).toHaveCount(0)
- await button(page,'힌트 닫기').click()
- expect(s.clips??0).toBe(0)
- await page.getByLabel('내 답').fill('jump')
- await button(page,'확인').click()
- await expect(page.locator('.result-label')).toHaveText('정답이에요!')
- await expect(page.locator('.solution strong').first()).toHaveText('jump')
+ // The search count is one spelling. Both senses now belong to Pre-A1.
+ await button(page,'2문제 시작하기').click()
+ const remaining=new Set(['뛰어오르다','점프'])
+ for(let n=0;n<2;n++){
+  const before=n?(s.clips??0):0
+  if(n)await button(page,'다음').click()
+  const prompt=page.locator('.prompt')
+  await expect(prompt).toHaveText(/^(뛰어오르다|점프)$/)
+  expect(remaining.delete((await prompt.innerText()).trim())).toBe(true)
+  const exercise=page.locator('.exercise')
+  await expect(exercise).not.toContainText(/jump|leap|취미|동사|명사|글자|j…/i)
+  await button(page,'힌트 보기').click()
+  await expect(exercise.locator('.hint-box p')).toHaveCount(0)
+  await button(page,'힌트 닫기').click()
+  expect(s.clips??0).toBe(before)
+  await page.getByLabel('내 답').fill('jump')
+  await button(page,'확인').click()
+  await expect(page.locator('.result-label')).toHaveText('정답이에요!')
+  await expect(page.locator('.solution strong').first()).toHaveText('jump')
+ }
+ expect(remaining.size).toBe(0)
 })
 
 test('T05 P02 and promotion survive packaging, an unlisted wrong answer uses only the disclosed dictionary',async({page})=>{
@@ -495,7 +504,7 @@ test('T05 P02 and promotion survive packaging, an unlisted wrong answer uses onl
  const s=await install(page,{...state(),dictionary:requests})
  await enter(page)
  await page.getByRole('link',{name:'학습',exact:true}).click()
- await expect(page.locator('.promotion-count')).toContainText('0 / 915개')
+ await expect(page.locator('.promotion-count')).toContainText('0 / 773개')
  await page.getByLabel('주제 직접 입력').fill('teacher')
  for(const name of ['객관식','영어 → 한국어'])await button(page,name).click()
  const exact=page.getByRole('button',{name:/정확히 일치/})
@@ -771,7 +780,7 @@ test('T05 T10 a private Pre-A1 word reassessment reaches an existing A1 client w
  profile.prefs.assessed=0
  profile.prefs.updated=Date.now()
  const vocabulary=packagedMaterial().items.filter(i=>i.level===1)
- const words=vocabulary.flatMap(i=>(i.senses??[i]).filter(s=>s.grade===0&&s.priorGrade===undefined)
+ const words=vocabulary.flatMap(i=>(i.senses??[i]).filter(s=>(s.priorGrade===undefined?s.grade:s.priorGrade)===0)
   .map(s=>({item:i.id,sense:s.ko})))
  expect(words).toHaveLength(264)
  const done=begin('이전 단어 학습',words.map((word,n)=>({...word,id:randomUUID(),
@@ -804,17 +813,17 @@ test('T05 T10 a private Pre-A1 word reassessment reaches an existing A1 client w
  await learn.click()
  const check=async()=>{
   await expect(panel).toContainText('단어 · Pre-A1')
-  await expect(panel).toContainText('264 / 915개')
+  await expect(panel).toContainText('251 / 773개')
   await expect(panel).toContainText('이전에 푼 단어도 진도에 포함돼요.')
   await expect(button(page,'A1 승급 선택하기')).toHaveCount(0)
-  await expect(button(page,'남은 651개만 풀기')).toBeVisible()
+  await expect(button(page,'남은 522개만 풀기')).toBeVisible()
  }
  await check()
  await page.reload()
  await ready(page)
  await check()
  expect(server.documents).toEqual(snapshot)
- await button(page,'남은 651개만 풀기').click()
+ await button(page,'남은 522개만 풀기').click()
  await expect(page.getByRole('button',{name:'학습 나가기'})).toBeVisible()
 })
 for(const [grade,name] of grades.entries()){
@@ -1050,12 +1059,12 @@ test('T10 keeps all seven grades together, survives a failed update and rolls ba
  const s=await install(page)
  await enter(page)
  await ready(page)
- // B2 and its distractors are present in both editions. A separate
+ // Use C2 because the new B2 additions need not exist on rollback. A separate
  // rollback below deliberately uses a word unique to the newer edition.
  await page.getByRole('link',{name:'학습',exact:true}).click()
- await page.getByLabel('어휘 수준').selectOption('4')
+ await page.getByLabel('어휘 수준').selectOption('6')
  await page.getByRole('link',{name:'홈',exact:true}).click()
- await expect(page.locator('.hero')).toContainText('직접 선택한 B2')
+ await expect(page.locator('.hero')).toContainText('직접 선택한 C2')
  await button(page,'학습 시작하기').click()
  const marked=page.locator('.choices button').nth(2)
  await marked.click()
@@ -1123,7 +1132,7 @@ test('T10 an added word, an unfinished answer and a chosen promotion survive an 
  const backup=initialProfile()
  const materials=packagedMaterial().items.filter(i=>i.level===1)
  const words=materials.flatMap(i=>(i.senses??[i]).filter(s=>s.grade===0).map(s=>({item:i.id,sense:s.ko})))
- expect(words.length).toBe(915)
+ expect(words.length).toBe(773)
  const tasks=['meaning','dictate','spelling'] as const
  const done=begin('학습 완료',words.map((word,i)=>({...word,id:'q-'+i,type:tasks[i%3],gap:0,retry:0,choices:[],words:[]})))
  backup.sessions[done.id]={...done,finished:1,cursor:words.length-1}
@@ -1137,7 +1146,7 @@ test('T10 an added word, an unfinished answer and a chosen promotion survive an 
  const old=JSON.parse(new TextDecoder().decode(previousZip['material.json'])) as StudyMaterial
  const existing=new Set(old.items.map(i=>i.id))
  const added=words.find(i=>!existing.has(i.item))
- if(release.app==='v1.2.0')expect(added).toBeTruthy()
+ if(['v1.2.0','v1.4.0'].includes(release.app))expect(added).toBeTruthy()
  const chosen=added??words[0]
  const draft=begin('저장한 새 단어',[{...chosen,id:'new-word',type:'spelling',retry:0,gap:0,words:[],choices:[]}])
  draft.draft='unfinished'

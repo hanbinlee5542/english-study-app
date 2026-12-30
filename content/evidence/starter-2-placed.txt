@@ -23,10 +23,10 @@ base-drawer|서랍|8wWKJTnSjZWB2zpr
 base-sink|가라앉다|7caxuuUDkWnfw0VJ
 base-repair|수리하다|egWbMd_34xlgl0S-
 base-shape|모양을 만들다|94prATgNi9AULfxc
-base-neighborhood|동네|oYBuuhoWfym61geK
+base-neighborhood|동네|imivYsuFwJSVfNZP
 base-invitation|초대|ny8IV7iZS1JP_5Zd
 base-notice|통지|_AaIDsqlMha93n3T
-base-certain|확신하는|ZeSUcMQLd93XS0kS
+base-certain|확신하는|KVLVBt8evWX5Zrt0
 base-clear|선명한|z_oDpUYGlwvL9phW
 base-cut|베인 상처|THGCAHhHxS-g6Pfn
 base-butter|버터를 바르다|4DaVK6qAY-AA2SkS
@@ -34,9 +34,9 @@ base-toast|건배|ozqATn793q3dGEnP
 base-flavor|맛|Lt1ULPzQ29c9mY1J
 base-taste|취향|igDu05n34xXiazgo
 base-lid|뚜껑|vzl4cLbpGasawjjS
-base-pair|페어링하다|4IXJOSImTLz7L8Qg
+base-pair|페어링하다|b1atvb_r296k9zv7
 base-dozen|열두 개|iKbzARfOav2bR5Kv
-base-lettuce|상추|cMjdcIP-0B_g8klb
+base-lettuce|상추|8TPBOMcAQY8WxSr-
 base-spinach|시금치|_CLmCeilIWxjcJfK
 base-broccoli|브로콜리|3AKIpT1banJtcVcc
 base-seafood|해산물|FcrHBFfYQJ7_CLph
@@ -52,7 +52,7 @@ base-roll|굴리다|cMU877cORlcgYZf1
 base-roast|굽다|NcluopkoZ0qccCk_
 base-steam|찌다|Tksp6S6vb_U0fDzr
 base-steam|증기|yVTrrIsXHEsIGsnH
-base-weigh|무게를 재다|dNQ-qv2xOsJLp4sW
+base-weigh|무게를 재다|bDQHlnTdROM4lYB0
 base-avoid|피하다|DWCcA0o6bIEnqVjC
 base-split|나누다|RuYxLqTrAJLJhtNd
 base-smooth|매끄러운|27aY0Qd3MQDMbKrO
@@ -60,8 +60,8 @@ base-frozen|냉동된|vdv8IQ_xrpCmOAel
 base-cashier|계산원|2G5Oj51syqlANKKf
 base-check|검사하다|mwY8lW0oaYY9eNRM
 base-label|라벨|iSnGsyxpzMOoSpOZ
-base-exchange|환전|MUU7TVeyjkgW7yiq
-base-loose|헐렁한|Bhf1cmEygEIHMgsg
+base-exchange|환전|ZEqzXlkwLpUQJMAK
+base-loose|헐렁한|iK2lDBxn1_qDjDiQ
 base-payment|지불|gVIPJsJjBm3SWIPF
 base-charge|충전하다|bSAF8t-HHFECPZkH
 base-display|진열|0uG13c0Lb0mwqd9j
@@ -84,8 +84,8 @@ base-match|어울리다|ZWkoJtzCL4noggdr
 base-train|훈련하다|KHtgs6mwxfI2YMsu
 base-train|훈련시키다|roqHWRPDIUgdlCkM
 base-pool|포켓볼|qFOtSUhxSfJNZjni
-base-port|연결 단자|g_uXtkWNVdO5SNmL
-base-farm|농사를 짓다|zvMQXgNydjSviaDy
+base-port|연결 단자|JLya0hJUveiER34v
+base-farm|농사를 짓다|lDo4kTu39QmmbeoF
 base-guide|안내하다|1sUl05aAL2dBj-8P
 base-drive|저장 장치|yJTW9XpZRXd35pJN
 base-location|위치|2Gpg3j_ljxK4oqps
@@ -94,7 +94,6 @@ base-track|추적하다|4pVDcD841VwsjLNj
 base-engine|엔진|fmlaE3O4HrdvFAOJ
 base-tire|타이어|uPqYq7iUDuK2EiaD
 base-gas|도시가스|BeZZAnvtmTt_UO4M
-base-speed|과속하다|1n3T1lxho-rnesWl
 base-lane|레인|achzrFKfChA7hmcK
 base-escalator|에스컬레이터|jmldEqYSZa4TqcFv
 base-downtown|도심의|e1JZqg4BnUjRxBll
@@ -103,7 +102,7 @@ base-search|검색|R8OejtvR_UxpTF9M
 base-public|공개된|_20csy7t5Z4T69k1
 base-transportation|교통수단|_0-LCd448CE-rOfY
 base-airline|항공사|NlqDVzSY1etmBw9a
-base-tram|전차|OsFxep0F1RkE0q-7
+base-tram|전차|niwDRBLcllyXi6E2
 base-continent|대륙|RKZE7Xk6HMiHXXvR
 base-scenery|경치|Bh2oCrg07oFJubnA
 base-postcard|엽서|CKtBTucPEnnIxZwO
@@ -111,10 +110,10 @@ base-adventure|모험|riyPw7Dtbc-RxfEm
 base-cruise|유람선 여행|FKKkgrd35s_-uOhw
 base-license|면허|isjx7Z7vTqCozl4W
 base-host|진행자|kgy1qvZsb_FFrN3B
-base-equipment|장비|EVAX7cQds5BY1Xuc
+base-equipment|장비|9xNIMsO-a_DDXjbT
 base-statue|조각상|pNLOup_fvqkXMrCX
-base-escape|탈출하다|eRMtus6ZvQgLTrPa
-base-disappear|사라지다|tdpan4TSmSxKI1_P
+base-escape|탈출하다|lG5rN6brOtTq0_y7
+base-disappear|사라지다|4YI4D5x4rnLufkf9
 base-unusual|특이한|BO9bDzNcCymf8RWv
 base-familiar|익숙한|ij0OzzJK9EBeVOvj
 base-uncomfortable|불편한|LSEYXbyjXrYSHYad
@@ -124,17 +123,17 @@ base-coach|장거리 버스|zSB9V0kxvQE4bnXY
 base-athlete|운동선수|BxOAFZhndfV6taGT
 base-title|직함|e7A9dZ4yv_tYaT9d
 base-character|등장인물|PGiI0gZSgfiOsPfZ
-base-role|역할|PYdJT6FWaRQEi7h5
+base-role|역할|30s2-C8cuSeYwgYz
 base-program|프로그래밍하다|QvRycv-OJSTeKpwg
 base-record|기록하다|rBKAqm9v2UbyoIVg
 base-create|생성하다|XNNiXQp5jmndqBgx
 base-outdoor|야외의|d-r1d6uOAHflkiMF
 base-contest|대회|DhuGJBeLuu6aAEBb
 base-prize|상|ObsI-214g5GYycXX
-base-award|상|_Xdw7GGSEdlPLsg7
+base-award|상|ybDvI9CfVREf1u8Z
 base-medal|메달|dOW_GdDM-Ty3U1sL
 base-background|배경|uVBpkUkbEgS_ib-L
-base-challenge|도전|39_B8rw2rDOT7q1r
+base-challenge|도전|NHkR2Cwxv0gremV5
 base-routine|일과|qyzQ-9xy3NjCAk1J
 base-surfing|서핑|zC87GAnZsHWfvyIr
 base-chapter|장|BWZnvF11O3VSzh47
@@ -144,11 +143,11 @@ base-leisure|여가|GCJpK_RWwdMXGUnp
 base-cheer|응원하다|sVqeVSRv_zPiUwKc
 base-costume|의상|W8KYpf35S6c_BVma
 base-subject|주어|oz0mP1O352nWpUA0
-base-grade|채점하다|FwWI8yv9teJhUsHi
+base-grade|채점하다|nKVIlZVPrML6di9B
 base-speech|말|Q1KCHzWFBECrIKxJ
 base-article|관사|PO3cLe_xcmHjLf_e
 base-symbol|상징|qtBlsP_gcwzcbqX1
-base-locker|사물함|MQnVEMp15Mr9Xb2p
+base-locker|사물함|uPLQ3i6rhnJsV3uc
 base-partner|동반자|8KkYaUYi3Dbk5tIQ
 base-improve|향상시키다|3AY20lnMA1nsiJuj
 base-final|기말고사|CBq9QVWn9fReEizO
@@ -170,7 +169,7 @@ base-noun|명사|ajbGK3G_9ta7XbR5
 base-adjective|형용사|j1yvR3cCkVKlL7fG
 base-period|마침표|8TZ7rWH9M8apnsxw
 base-period|교시|hfLvmLQ8FuEkx68T
-base-average|평균|KVN9caLxWXQb2Wr5
+base-average|평균|a75v6MVQ-srRlFrQ
 base-scale|저울|KFERpzcQgktDmH3w
 base-attend|참석하다|BPH020TpdfAWnsa8
 base-manage|관리하다|mU6HBHG9IX-t44jU
@@ -178,7 +177,7 @@ base-organize|정리하다|cdCL3X9Sfl2-9a0h
 base-support|지지하다|bBdRo46J7BUujnzR
 base-disagree|동의하지 않다|-KiB6OVHuFBuPuRB
 base-recognize|알아보다|LJTZlHRKENz-IUP8
-base-introduce|소개하다|NS2Mjnw2RvshZalv
+base-introduce|소개하다|OxKSGDUNB4AFIbW8
 base-pronounce|발음하다|m4_GJpFEb3hWmJoV
 base-natural|천연의|I7DDJVzY5Qon1tj6
 base-mechanic|정비사|s54DP_rPfmowqPY_
@@ -192,7 +191,7 @@ base-step|발을 내딛다|FvrPJsWpsRLXaGyz
 base-contact|연락|I3t1QP4Z6__DJR4B
 base-contact|연락하다|z9Q4RCeRYo-40JLF
 base-rate|요금|tPqBHGCQ6OFofI3u
-base-rate|평가하다|ViKweqQx3fM_t_K4
+base-rate|평가하다|odrwURgfeUAqcjR-
 base-raise|올리다|5mdxzDqAMu9uJWMS
 base-raise|기르다|EH1R99gRAdFIYjxF
 base-own|소유하다|tTgrs6N1x2BX-nUc
@@ -208,7 +207,7 @@ base-audio|음향|vOTmWvxD9lH_Nvrd
 base-chip|칩|ZnwgNEuZrocPEYpZ
 base-invention|발명|NOa0GKk9H-VVKtgV
 base-remove|제거하다|ouq5l5-gbzP8QzOd
-base-tap|톡 누르다|7psY28ezOU3rBD8k
+base-tap|톡 누르다|W0fXb63soYRWdXFH
 base-tap|수도꼭지|-nJhdUYNKNdVwR1J
 base-invent|발명하다|dkvr_-MCjySquxwI
 base-skin|껍질|Hm6W83N4VrsQ2bkn
@@ -218,31 +217,31 @@ base-tear|찢다|Lt7r9pwl5UXu0wh7
 base-patient|환자|xETwYVAG8U1wijqt
 base-pharmacy|약국|oWLVYivVXEKOCACK
 base-ambulance|구급차|m5c76E7DC2EOMzX3
-base-bandage|붕대|6POKTpC-HgMfnxlo
-base-temperature|체온|Rk_Xd3y1_VOmYSRF
+base-bandage|붕대|D3GIXhQT7kDeZwA3
+base-temperature|체온|Rc-zXZ9KOg6GVaIM
 base-breathe|숨 쉬다|vv9nqLGBk-RJtJ6C
-base-sneeze|재채기하다|BsPDo74CMQ_T7VPl
+base-sneeze|재채기하다|17ouYb8Hal29qqtq
 base-sore|아픈|CmmdCqi9uXT5VoZj
 base-blind|앞을 볼 수 없는|hwIFQhy9uomsGf43
 base-upset|속이 불편한|P9hS-kVmK6XC4rM3
 base-forehead|이마|PResqOlKxlernmvQ
 base-fist|주먹|SPNetPD3aqh51lB9
-base-virus|바이러스|x2p2jCfmHKRhG4Wv
-base-allergy|알레르기|-ZYHmAWLsp44b8Uy
+base-virus|바이러스|Zb57K9K4mfr3_Wxw
+base-allergy|알레르기|sKIRDJo7CFw1aPOH
 base-backache|요통|UTuw4li0lugW6c_L
 base-sight|시력|ABE5Ay9hsr3W3hVn
 base-sense|감각|sGznHrHRid9JMob8
 base-mark|문장 부호|iBRm9LKy2VxNJxux
-base-fat|지방|tp_kiMQyAmXxkTce
+base-fat|지방|Ic-2IucrPAOKjucx
 base-wheelchair|휠체어|INWhMKwNr5YCoYUg
 base-shake|떨다|JmEo_GLHiVKTKGYX
-base-bend|굽히다|mlFBuHXbLZr8Gpym
+base-bend|굽히다|FVDhfUdeEiw8O3m6
 base-sweat|땀을 흘리다|0Lh-cVCHjJtgZv9K
 base-dizzy|어지러운|1YUXeSMtVQsRnMM_
 base-medical|의학의|mJOjRfZNk05Hi2Of
 base-serious|심각한|MvfRxJrhHlfDvPjC
 base-pregnant|임신한|EyH3kojp5-cGpRov
-base-asleep|잠든|rlvB1yHhcO1H-ttJ
+base-asleep|잠든|OJHYDvRflhl-xyaW
 base-mind|신경 쓰다|ZYrKltpOKumF5tJr
 base-trouble|문제|8s-FTcaiVKyTe9gx
 base-joke|농담하다|QzCd-9pen61s3Yy1
@@ -265,13 +264,13 @@ base-relaxed|편안한|Q68M9fiU1lqweWlD
 base-relaxing|편안하게 해 주는|Kjp9QQT-hJknT7QA
 base-strict|엄격한|QI2HavgyjqDWrlln
 base-unfair|불공평한|WluHNuiCG8_kualn
-base-positive|긍정적인|qTGT9MU0C82VhyaU
-base-negative|부정적인|4IkeMlKAKY2nWCHK
+base-positive|긍정적인|6jMIQsRJNLUhrqnw
+base-negative|부정적인|iXsKjmuipkjVgJY-
 base-awful|끔찍한|YpZCh_i_fw7QEUuT
 base-peaceful|평화로운|CVUeLPNw2xTXsDSl
 base-ourselves|우리 자신|FcfN9O5IJGS4USdr
 base-yourselves|너희 자신|sbIJOcDZFpkEyuYQ
-base-themselves|그들 자신|up3HofNMxFYHRJne
+base-themselves|그들 자신|wvYn-Bp3Vd3ce_62
 base-either|둘 중 하나|YDgiT75DtF5RSM9O
 base-several|몇몇|msNquQ2nBZjvQISd
 base-since|이후로|RnCH1Ef864YeZq2u
@@ -279,23 +278,21 @@ base-sunset|일몰|KhWd6hR2DajEGIYL
 base-lightning|번개|flyXc8wWHwkaLEvW
 base-stream|스트리밍하다|DwKzNU4KgP9BPNXY
 base-trunk|나무줄기|PImW5BtCmK5RpBMo
-base-squirrel|다람쥐|WPQzEiHGFgt_5GmR
-base-rhinoceros|코뿔소|QBcEnoh7ivSkFx7Y
+base-rhinoceros|코뿔소|VWVVM6M01LTxbu32
 base-seagull|갈매기|0ZUtTmrTwAOefjwZ
 base-feather|깃털|6aFC5akNuCnRkB0O
 base-seal|바다표범|HtkoDNrem8638KMD
-base-shell|등딱지|nNH9unVNj0DPOmo5
+base-shell|등딱지|FU6C-Qw7pfVUABoO
 base-mosquito|모기|564_elqs6FZrGyAi
 base-astronaut|우주 비행사|IRrphK0Khvfm_1JP
 base-litter|쓰레기|83Hu2d4caK3tRZAU
-base-recycling|재활용|vok0rqecpgIkiBkQ
+base-recycling|재활용|QNDy4ql7KBUGx2Uq
 base-firefighter|소방관|bAtCr3Kxw1fB1Bqq
 base-freezing|몹시 추운|k6jE1YlgPSfUWbce
 base-stormy|폭풍우가 치는|lCCyYbb-nG1SbWpS
 base-flat|아파트|xptcTD0cRhGv-qUB
 base-blow|코를 풀다|noHmEKTVGFTjmnft
 base-thunderstorm|뇌우|a-ixyTXJ61D86VPt
-base-rainforest|열대 우림|ReCAdcgbtbfZFAzw
 base-length|길이|NiXwvH78iMHRZDEV
 base-hole|구멍|iQm4IOOnAOjGlp2J
 base-fence|울타리|BHU7rV3k47AnPZ_D
@@ -306,11 +303,11 @@ base-lizard|도마뱀|i1DaL4XJHPwgLHLn
 base-beetle|딱정벌레|xF-EGOwupY29Dy9t
 base-web|거미줄|mxv7Dk8lO6sMRgKW
 base-harvest|수확하다|GVkXUXjJmDUGJdYA
-base-rubber|고무|jrlIyLsQADeg5JFA
-base-float|뜨다|nK8RpXxreA096GAU
+base-rubber|고무|0r1GH7YHxo5pu4K5
+base-float|뜨다|Uf45JWE8qJqvJaiv
 base-bloom|꽃이 피다|5c068KqCbQqo8fMq
 base-sandy|모래로 된|J8m056NkNP6rR2Mq
-base-living|살아 있는|fREhS7zdkFuVjxfS
+base-living|살아 있는|9BAqjHcXNR2R5lqt
 base-wooden|나무로 된|xeVHrbPaxJ8Q-MzV
 base-volunteer|자원봉사자|NZU3DMQHC-5Cgd7o
 base-childhood|어린 시절|6YpzPt8sp9_7gDcw
@@ -329,23 +326,23 @@ base-pray|기도하다|4h_TrcHi3T6qO7oc
 base-ahead|앞으로|PqgTqANCUBwTBzAU
 base-ahead|앞서서|P-hf5OxZLdbTAnbZ
 base-forward|전달하다|P1VBKo72J-h0Vckf
-base-backward|뒤로|xqe5N9q7f0UAYRC3
+base-backward|뒤로|lpVHwGGhHCu7SV81
 base-anyway|어쨌든|imduurRPzj_2MYAN
 base-normally|정상적으로|Znb7H9IDWJ5JdmEn
 base-suddenly|갑자기|aQuPfhcQs3sCDTFh
-base-clearly|분명히|z6Ax8CANmNfN_kmX
+base-clearly|분명히|LcEHCvk4VZxsLKcX
 base-frame|프레임|JvfbGFzBR1heTboG
 base-porch|현관|jeZ0BRV8TXD5NoXA
 base-stamp|도장을 찍다|PKrHqRfURqwW5u6m
-base-dishwasher|식기세척기|wgw3AXBTQsL_TRpe
+base-dishwasher|식기세척기|_nXYMDFNC_J5XjuP
 base-sweep|쓸다|_wI6rA4pUj5U1kOU
-base-favor|부탁|7sbmXz7a3YHlerHi
+base-favor|부탁|cPOQhE3FuZWGlNHx
 base-silence|침묵|5tH_4B_yA5nqU8SS
 base-matter|중요하다|Xd25N9GpC-wuyQNH
 base-bride|신부|ykZUb3FHqdtC0MuI
 base-hometown|고향|KXdUbkLlnpNchaoK
 base-stranger|낯선 사람|H42n9IhyMyTeA8Vq
-base-appearance|외모|vVFUOAProdt2T1Iw
+base-appearance|외모|5TAYzI0T2GuEt3uA
 base-activity|활동|U-CWgXGOXo02jG2d
 base-lively|활기찬|olkg8YRv3KKeG3PH
 base-handsome|잘생긴|djmQVtoBVQTZeI1r
@@ -360,13 +357,12 @@ base-perfect|완벽한|UMz1yjltsDeeYbcS
 base-broken|고장 난|VI2Gvnquq6gnxnG4
 base-golden|금빛의|NvL39a2EqmGPxs_E
 base-colorful|다채로운|-41R_-0GUsQk_q6O
-base-wise|현명한|YnvcaQz1VSoVkwyi
+base-wise|현명한|2e6TNXqN0N2b8RBb
 base-shoot|촬영하다|c1Zz2okHiXeiTVjC
 base-double|이중의|dma9a3uy0mBjF6i_
 base-double|두 배가 되다|CDngUMgmh96zGdxv
 base-column|열|t6QMs1eX3fp0mlhO
-base-sleeve|소매|UbjDkjnYck0OkM8d
-base-typo|오타|JwGZujykA3qk2SMd
+base-sleeve|소매|ffo22KLgxbo8vGGV
 base-row|행|QdAgxs-PrnoVu9hJ
 base-row|노를 젓다|8LnyP7iL0wERe1WP
 base-latest|최신의|d00SuebAruXQ-Z5b
@@ -383,14 +379,13 @@ base-cricket|크리켓|RJulf2Gby4ZOxgOL
 base-underwater|물속에서|kCBe-NzzGH8BzVEy
 base-underwater|수중의|-D3wI8CnMlmIuBsB
 base-fluffy|보송보송한|k3aOWVUvvTAMFCzB
-base-cub|새끼|C-e72bzQKzGJO6dy
-base-piglet|새끼 돼지|_fMZ21WaNsCUfzhO
-base-chirp|짹짹거리다|GPT-kmoISszoehJa
+base-cub|새끼|H3Ull9cfKvxZBLEq
+base-piglet|새끼 돼지|7z6LmBMqjP2FwyhO
 base-unit|단위|ECcQBli_9VUTkc64
 base-showerhead|샤워기 헤드|f3FL59hF4bVhRiZO
-base-screw|나사|CS0gPmVeCzsURkWY
+base-screw|나사|7E2YrP9EYiANtta_
 base-drill|드릴|1tbfG9tVJEJJqqmV
-base-load|불러오다|Qf2pg3XhWBuaGTtt
+base-load|불러오다|F8gLak1oROnTxrWU
 base-base|베이스|6DGS53Z8A9aaLngd
 base-brake|브레이크를 밟다|FsznIo05INTkZ3hL
 base-rap|랩을 하다|ZQLkL_JLzemwe3f0
@@ -402,5 +397,292 @@ base-kindergarten|유치원|hIR0t1yx34ez0fAj
 base-sharpener|연필깎이|OdNAICW0-vKsTBCP
 base-oval|타원|a2Vd8cfiEKfDC98a
 base-billion|십억|66Y7VqHafmI5Ctkk
-base-vowel|모음|8UfEhjSXc8YqYb6F
 base-motorway|고속도로|YatdWhKI9OFyRuwR
+base-deadline|마감일|tqscTTlhcN2TAGMw
+base-home|고향|x1IWaLzP3YT3dbnq
+base-box|네모 칸|3ZmWa5s82GQIAzNx
+base-bad|심한|VGr30t4sYChmhJFJ
+base-bad|상한|0Wk_QEusZCZAE8_6
+base-bad|잘 못하는|L_lNkO6-jCOTZOvi
+base-light|색이 연한|XjTDTVMQvfdXqafo
+base-watch|잠시 돌보다|h2PW2_55vQCdei_e
+base-dress-up|분장|hQldL5Gf0dwKh1hy
+base-have|증상이 있다|cp5Z5kAy-JH9Licr
+base-do|풀다|SFrTsGa9tnQ5AHEY
+base-come|부르는 쪽으로 가다|djRDa51piheLTM3b
+base-come|시기가 다가오다|hzRRjccWATlkhK5H
+base-take|사다|WFXo2z0UER7EpABc
+base-see|진료를 받다|KZbxsQOq9CRuRgKt
+base-ask|초대하다|T6WOIH4vRJFScT1P
+base-know|아는 사이이다|UZy7Q3pkyepZolcE
+base-live|생방송으로|MUiOFrtIWWd5LtkA
+base-hold|안다|SQly4chvWWyTZwlw
+base-late|끝 무렵의|9VTrtiUV9MnptJjr
+base-right|그렇지|LS64Z99hPbb5NoGu
+base-right|바로|zAmpwqJHx_HCjbkB
+base-pretty|꽤|CJh6IKbS_Xy6dGRW
+base-strong|맛이 진한|p_hIQhR2tvKQ9QhS
+base-strong|거센|cFm55ePFAJUeRGVl
+base-weak|맛이 연한|1B7ORR2rIcSacaGK
+base-full|일정이 꽉 찬|6XhjZUITYuu5_2p7
+base-little|조금의|NVZWOFiJP9LtzZaO
+base-little|나이가 어린|o2xF0-u88DtDe7C8
+base-special|오늘의 특선 요리|e41ehC78Dj-EAUiY
+base-up|~을 올라|Ukpe73tVRHTyTbBN
+base-sheet|시트|_h8weTrmY1VB8MaT
+base-closet|벽장|NvJKC5hUs5kF_-PP
+base-comb|빗질하다|oyrmEoZD3v5gXazg
+base-laundry|세탁물|uDq2tq6_QyNLQuj0
+base-circle|동그라미를 치다|OYVLaZBqip6CZciy
+base-catch|캐치볼|vrBt4wr_LxvKiVe1
+base-catch|걸리다|nfb8cUHSBHRIK1Lx
+base-catch|공을 잡는 동작|FxBn_mAujUQh-Y5I
+base-miss|빠지다|K4GHnm5dK13tcLNW
+base-pass|시간이 흐르다|lcS0rSCDHifPeihk
+base-cut|깎다|syZHLloMMrF5KTah
+base-jam|교통 체증|UIGKE7EWgQnE0NAN
+base-sweet|마음씨가 다정한|ITbkTWxIzTo9CDtZ
+base-kettle|주전자|IT4znkNZuROFsowH
+base-cucumber|오이|kGn7i-E06E42U8dg
+base-plum|자두|lXnUxEQ5qDgPGsKO
+base-salmon|연어|lU26W78P_mf3Jbpp
+base-flour|밀가루|OBrYYF_yqOJwhSGM
+base-vitamin|비타민|0mErina_24NFDVi1
+base-avocado|아보카도|gHAH8Y_MtOxiTMAD
+base-blueberry|블루베리|VOMIElJdOLxvBoA9
+base-roll|롤빵|T1dsqOhMVSOmRCt4
+base-advertising|광고|wLk-BxM27U2Pr6yL
+base-tag|술래잡기|N3bguoVATk51zMzA
+base-barcode|바코드|grSvRu0TnSauvE1y
+base-coupon|할인권|iJQU2hJndhAidMSo
+base-vacancy|빈방|9wCr1M0N4bAVwugG
+base-rest|나머지|7uXvK36frckuI8--
+base-seatbelt|안전벨트|6J-qmQpr_HL179VL
+base-band|띠|G1ZCCUTTK3XiA0OS
+base-bead|구슬|fongoMkWql0-hoR-
+base-funny|이상한|0nJMkoh0Dz5k_7XK
+base-ability|능력|2SHAICk5ZcsKvQPB
+base-marathon|마라톤|ZpQQnq0xxKh2UaXe
+base-director|감독|WmWPkcW2681ebdz9
+base-animation|애니메이션|8UBPcUv_IjR2jGtw
+base-fiction|소설|FF6sTLFoIA7JiK0W
+base-ending|결말|1nKlHvoaXg8vODl-
+base-smart|인터넷에 연결되는|OeKR1Id84w6lLLSO
+base-hallway|복도|TAvbfzHGv6plsbSz
+base-pupil|학생|XShLNoVrgER_FRIS
+base-glue|풀로 붙이다|sIXXAC3Ia7CZ1Mt5
+base-success|성공|DNRH0LpNw-NHnZxK
+base-method|방법|mv0fhmC2z2jaaFzf
+base-triangle|삼각형|22_NWv7aF5OQWuUz
+base-salesperson|판매원|FoRUUVJvKBYAc88j
+base-effect|효과|xl5AuROFJZTtvMDv
+base-recent|최근의|oo3rwsG8z3Ab6UVR
+base-click|딸깍 소리|5UedJ43oPL1dyiee
+base-browser|브라우저|3OV0xQup_eIjq2d7
+base-icon|아이콘|kXcXoOA4OYYqlfCr
+base-hair|털|K5GwKlIiGuO42yPO
+base-hand|건네다|eepFh8VCaamb6GTv
+base-leg|가구의 다리|AkBjUtj5MWtY2qru
+base-sick|속이 메스꺼운|_kMeCJa48RlTp4Wg
+base-stomachache|복통|O6qOd1ntIWiTVykC
+base-waist|허리|Hup_ZyDydFM_yxsF
+base-chin|턱|L9voS092IkDoeJC2
+base-tongue|혀|RF3hBB2DREDYJ9mx
+base-beard|턱수염|MM7HRjaxBAUbzHH0
+base-dream|희망|cnflh_twVt_rgK_x
+base-frightened|겁먹은|BAJpFIsVhxeS-oOc
+base-on|~을 통해 보고 듣는|YjWjs6JQeEcIp6mW
+base-for|~에게는|1K2pJRurq1JxSO7i
+base-for|~해 줘서|sgm5eKKxmTtFEgf5
+base-with|~이 딸린|78Y0zRdYoTDSyE6t
+base-under|~ 미만인|gr6QMIHbykJ4qCbh
+base-many|많은 사람들|MNzAmAi_aBQuSakN
+base-through|~ 내내|rBpPBadyx-M3i_94
+base-afterward|나중에|8o71L5HekkwbG5XV
+base-off|떨어져|AD6QPm3NLL0ZRrXq
+base-flower|꽃이 피다|PKtWvvIIkY2Tkhnr
+base-giraffe|기린|ai2rjNuwhoi9q1Jb
+base-stream|시내|r-JP7ggIhEItXS_9
+base-shore|물가|BFbt2nBz2kj-5DSH
+base-calf|송아지|U1mwiRW-8CHkqmXm
+base-bull|황소|h7DZ6CG5WA3Iaj7e
+base-rooster|수탉|SwVFl7rAQE1oTOB7
+base-crocodile|악어|92W1a1uCzTPtossn
+base-pigeon|비둘기|S6BCRUymxI6sbVg6
+base-crow|까마귀|IM6TxFV5oT8lhbNI
+base-octopus|문어|KQH1kiEi4IR6R3oF
+base-jellyfish|해파리|EFtRixc-ZbpSTgal
+base-shell|껍데기|X15mzqy9N1JeMYo9
+base-worm|벌레|6tX3HPKaZ4rmQoxP
+base-globe|지구본|fPnl5aDzx-NJfNiW
+base-chilly|쌀쌀한|0T0CLxY8b3X3SEkf
+base-footprint|발자국|LL89zxDNo5i3vIsi
+base-koala|코알라|METH_Maur9MeeK_W
+base-attack|공격하다|uy1amU1kvjIwtFQu
+base-attack|공격|2y_pYX1gTcCC3IxL
+base-thief|도둑|vMPL2PUx4hpY4Sm3
+base-grandson|손자|Vg7p00SrfqiMVmHQ
+base-granddaughter|손녀|CB8kVde5cM1973gO
+base-nephew|남자 조카|9B-GusYljrSzij8n
+base-niece|여자 조카|D1eUd6kMLer_G0Vk
+base-midday|정오|AmthSTWVYeiyqszB
+base-attic|다락방|BGh2EwnK84q2oCSY
+base-rug|깔개|yfDQYjocg5bU6jeP
+base-stool|등받이 없는 의자|Lhkf0U7rspLUTk7A
+base-cupboard|찬장|PVs7hQhhvmSRUMEI
+base-cabinet|수납장|wEj0p76fZ8HVYm2P
+base-broom|빗자루|6Pp0a1Z2dCAHs_lX
+base-trousers|바지|eGh539ZBjOYGVTYn
+base-breadstick|막대 빵|WQBo1ikWe8qow4dT
+base-hook|걸이|mys1ihc-I_saxGvw
+base-needle|바늘|HlqAhOQabivvoWPo
+base-teaspoon|찻숟가락|GhZazNpc4HmCbcdp
+base-wipe|닦다|oYr_v5PFBEWno-Cv
+base-tidy|정리하다|xE6Tg3BaKH3YFQFS
+base-expert|전문가|Eiby1AIg6QFmycMl
+base-beauty|아름다움|A_iEKzxOMnQnTtIV
+base-curly|곱슬곱슬한|mzh7nLHdHDU3bVa9
+base-veggie|채소|zcaJjrNHuCVbPMkQ
+base-chai|차이|yranRXhc68qLinw0
+base-matcha|말차|j66Zq2EqHHIUNKBi
+base-cider|사과 음료|UauyHQOSgW4FaWLk
+base-omelet|오믈렛|gy0AMnRKJufKPhsO
+base-burrito|부리토|g4Q93vC6e3QAmfPb
+base-spaghetti|스파게티|jifiw9R2l2kI8nq4
+base-dumpling|만두|hSmvu6Z83SPEnMSH
+base-croissant|크루아상|2tJcvC08EYgKTAmJ
+base-scone|스콘|4mckskM71iaoGbTo
+base-cottage|시골집|rVZk08a8IkfHc6C6
+base-calculator|계산기|C7RR3zttSBK5-ZwY
+base-worksheet|학습지|STyrsiUHXnqmuptH
+base-flashcard|낱말 카드|PJuqtHzDCK5-Ouf6
+base-sketchbook|스케치북|P9cQ_fLyg6DRjv0p
+base-suppose|생각하다|5IDDDRNYNYXEJlTB
+base-rely|의존하다|JlSgMWfkrXmr_fIT
+base-manual|설명서|pKQLYzpWRMdAzvXD
+base-carpenter|목수|cyh1Gci9dNkywdO3
+base-florist|꽃집 주인|PC6ux2D_v66cZ0qB
+base-hairdresser|미용사|wMTwlVY0JFguANnq
+base-cardigan|카디건|axlShNK9kD66-T8g
+base-parka|파카|wHDOLl2nk5Rf3kdF
+base-bracelet|팔찌|u8E4moelxXQe_lu8
+base-tote|토트백|8HIwvXzbaxsB7KUW
+base-grocery|식료품|N1_sWlzfnGJ-EFnD
+base-softball|소프트볼|TTxcRRGjUhfy6ncY
+base-skateboarding|스케이트보드 타기|EfpGc_fwjSO9PpuJ
+base-photography|사진 촬영|vYl2GZRSqVAIMR-0
+base-frisbee|원반|O_Ash6RXxkn_X5Zb
+base-seashell|조개껍데기|Y7PM6QYoVnYBGX-I
+base-wildflower|야생화|mdpVvfnnrcd8d-JZ
+base-dresser|서랍장|5hUuVkYApSUPcsIh
+base-cooker|조리 기구|XOvHeaHVXWhYVOau
+base-purifier|정화기|ON3w1x3RCROZRGy3
+base-storefront|가게 앞면|0Hk_0d2h7Ug2_fPJ
+base-checkout|계산대|5RaskFyckqMryA6a
+base-superstore|대형 매장|cZ_0tCAXvrBE7b5T
+base-boutique|옷 가게|yI03xkgjw7KfS177
+base-sweatshirt|맨투맨 셔츠|2NgOH-fhSBX5RjQI
+base-overcoat|외투|k-kCyuqpZFY2dUBV
+base-stripe|줄무늬|Xq_NqJOE8Ypk6Ery
+base-denim|데님|sjAtkQQ9tzVF3BPM
+base-mitten|벙어리장갑|MOuNZ7ogH8z4Zslb
+base-striped|줄무늬가 있는|XmmXvqC3jjIFOuPo
+base-spotted|반점이 있는|1G0-RMd0QTYu5I5d
+base-polka-dot|물방울무늬의|mYTpxzsuYBaWsKzU
+base-earbud|이어버드|PI7oLAjJ9_KSOrWE
+base-handset|전화기|xgUU0pGFFEMPLq8F
+base-console|게임기|ySwK8tNjaF7vdMlp
+base-stereo|스테레오 음향 기기|AhOxgr59xpyqctoC
+base-cord|전선|bl---n8IOn7SzgCn
+base-voicemail|음성 사서함|F_Tuyyl8_s4x6gGo
+base-ringtone|벨소리|ClN2_kAGNjMNw20-
+base-dial|전화를 걸다|G0-9rKvIWV4X_TND
+base-drone|드론|FX28cVkymhvrL4AV
+base-puddle|물웅덩이|VN-FxsfnwV0yZRtj
+base-snowflake|눈송이|0aasRNmIQpx4pVyH
+base-barn|헛간|fzOtQon257KJWvf4
+base-farming|농업|xivQr_HNG4JM4TbE
+base-duckling|새끼 오리|c2yhiAS8FCguu_Gh
+base-lick|핥다|CtcyqIM3ZAGD1XZm
+base-meow|야옹거리다|Uq9b2bK5PZlubK6l
+base-jug|물병|Nb6ld93-dWfZ6sZm
+base-teapot|찻주전자|n6kpvzu-qzOl8_RX
+base-tablecloth|식탁보|2jM8n-DaAj6tP52g
+base-raisin|건포도|nFJ0wWjD7A3DPgKo
+base-eggplant|가지|EaTkFlQgV8P1JZio
+base-stew|스튜|yDrn1zobkoFdbFQk
+base-oatmeal|오트밀|ggRnHvUG93Xwr7fk
+base-dorm|기숙사|gcdrjBEQruRi9G5t
+base-fireplace|벽난로|5SWmQsdqICQfC4pr
+base-chimney|굴뚝|oUuAsTO1HfsB8ErY
+base-arrow|화살표|tuyNl42A1DAezthP
+base-karate|가라테|aBkWHtTaXWlcYcwa
+base-taekwondo|태권도|3iJyF4yKkit122jB
+base-skier|스키를 타는 사람|LSblmpltxYQpQDZ2
+base-bounce|튀다|QpV_NKjeLYlUS60U
+base-jersey|운동복 상의|Bb7oDItK3DqSuxBA
+base-sled|썰매|iyEqapJLkXcK0tTt
+base-goggles|고글|yh14SCcfJ01_UuPw
+base-chalkboard|칠판|02cQlkBFGHFGJNRt
+base-pretzel|프레첼|k6ukH8lP2eNEvQUb
+base-macaroni|마카로니|FkZln2GjH-THqYrC
+base-inn|여관|XNk0vudlzNM05AVY
+base-husky|허스키|ap9DM6kTKUcEUepc
+base-fishbowl|둥근 어항|AvHn2ixRqFy4A7eR
+base-doggy|멍멍이|-TkM9DxKuEkCD-qp
+base-keyhole|열쇠 구멍|hvm8wBzoBFaPMfvl
+base-toothpick|이쑤시개|pPbMwkXFMZhiLdY8
+base-schoolbook|학교 교과서|APbVkh4lH2bGU_6Y
+base-washroom|화장실|lhk5pO45KhDu4RV0
+base-tummy|배|3BVyM0K6gRMVCtpP
+base-naptime|낮잠 시간|VF37GZTC_oxHIE-v
+base-wintertime|겨울철|USP3OOm30H70JgUE
+base-bellybutton|배꼽|4-ZDGomday871TGe
+base-schoolboy|남학생|uIY_-rQhzeq_9TH5
+base-schoolgirl|여학생|jwAu7Tr1759u_Ru6
+base-paperclip|종이 클립|dZqmTjWSW69Obrx9
+base-crossword|십자말풀이|Fh97ZGEIaJfjKdHK
+base-mascara|마스카라|x6G0YUMEF2dvOmxE
+base-pal|친구|j4pTxGpqkGypobbf
+base-sweetie|자기야|Avtj57Ra3TjIHAIc
+base-grandkid|손주|Qo8fuGlqH_iMKdpi
+base-streetlight|가로등|Bi2boL8PeZGCq5rN
+base-rooftop|옥상|0xEmYBzrGhJumMot
+base-bedsheet|침대 시트|goYG6nqDPEc57I6g
+base-bathwater|목욕물|36-PR-ScG3sWCPOs
+base-surfboard|서핑 보드|lAmalS_dHAOrvFsO
+base-mayo|마요네즈|Lg8eqp11odOqvwUw
+base-cornflakes|콘플레이크|V0FP1CsEiKaOwz-i
+base-grilled|불판에 구운|XGy43rMK5WfDB4MG
+base-touchpad|터치패드|X9ePbz-SqnLjmflD
+base-trucker|트럭 운전사|dlottZXeyY_BcNtk
+base-russian|러시아어|7CDiAy5fjc001RnF
+base-thai|태국어|AI8KDR2-wCdO4l2d
+base-vietnamese|베트남의|NWqqakktqNtSm46h
+base-canadian|캐나다의|4jSoUIB4Jj2oQl0l
+base-canadian|캐나다인|FnF92iRYZZtuOvJB
+base-european|유럽의|ANZEPVxGjC0zP0U7
+base-australian|호주의|ePyWykycyTvdV45s
+base-mexican|멕시코의|beq5ftRr-iAav6dY
+base-buddy|단짝 친구|8PiMKEDufcEpVD7a
+base-grown-up|다 자란 사람|r2au8DuGModYFYFV
+base-babysitter|아이 돌보는 사람|rxVHD2XPC6V5Lnlc
+base-seesaw|시소|oV4tJ7H8NgpC13vX
+base-kitty|야옹이|Zsjz2VTfVuVyeS3-
+base-piggy|꿀꿀이|u6eYILRIr-6l7LHB
+base-belly|배|aUf7YOE0HduN6aQO
+base-pinky|새끼손가락|EmKyA8IYMlgLdELq
+base-granddad|할아버지|UXBneWjaCRxVwn_o
+base-auntie|이모나 고모를 다정하게 부르는 말|tCwkasVNmPmrrykB
+base-pirate|해적|mqfDIDmZdVnhUYpO
+base-naughty|말썽을 부리는|RBW-3s86EhhwUUQe
+base-headband|머리띠|uYuSgmXVpbSeWsSJ
+base-hairpin|실핀|VkuJ3NFxyNzJNjc6
+base-dodgeball|피구|T_2h70R7Fd8_wTFN
+base-uh-oh|이런|cgOi7N34srbUbDX0
+base-yucky|맛이 고약한|DjfT0r09RJW9V2Ef
+base-cowboy|카우보이|drJq2jlOajhzFTX8
+base-cowgirl|여자 카우보이|9ohEI3InL-seJtaF
+base-beige|연한 갈색의|R0qjQO6LI7KuQmKv
+base-stoplight|교통 신호등|v2FwHcNXcfEJQITq
+base-surname|성씨|_UCD1ck5lOUyYo8G

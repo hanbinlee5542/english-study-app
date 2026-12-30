@@ -1,30 +1,19 @@
 base-bag|봉지|K5GpF91t83DCgIaH
-base-sleep|잠|nTwF7_15e7-E_NW0
+base-sleep|잠|CoYC2Rt7DhmP63sO
 base-brush|이를 닦다|y9Ur9LYhmbIO_o6O
 base-color|색칠하다|rYdoj_P019hC6LxS
 base-paint|물감|E39ohDy7JIeK06nt
 base-fun|즐거움을 주는|qDNluoBmJCF-dFRR
-base-thanks|고마워|0ARYzwWYFZjtrL_q
-base-you|너를|C--5rCEtqEZsQAkt
-base-christmas|크리스마스|iDDDG5GPz0jJOwDR
+base-thanks|고마워|SpU4yE2m8Ww_9B6S
+base-you|너를|4-gP9U11sg3DP1v1
 base-yeah|응|Y0acmYQgcfFOQ3Ki
-base-nope|아니|SrYlatDb9jKNHodE
-base-aha|아하|6VkjmTSmr803zG_0
-base-bye-bye|잘 가요|hSUe57yrzk8UbgYh
-base-ah|아|Tq9lCH5OyjgyD5yQ
 base-cola|콜라|C_n0CP-qOQAfcpar
-base-korea|한국|en5PukNnZjiSJrxB
+base-korea|한국|hIZFeIQjUU2MBuN4
 base-seoul|서울|N64infDwEgcAAOWT
-base-sticker|스티커|l4uZfMVvCxK8cdE6
-base-yo-yo|요요|khHFCRAwNaMdRbZN
-base-yummy|정말 맛있는|jD7u8v9G88UHuQNT
-base-ouch|아야|8VlZnFCegcm2n-Qy
-base-hooray|만세|qyAxlB8IGcU-xRj1
-base-hey|저기|0ErJwXzx-8OsatTA
-base-teddy|곰 인형|0mXAPYRDBK8keTMi
-base-monster|괴물|f109xZ0bzk8Ne1D8
-base-oops|이런|URCEi6WlKZF_4A88
-base-mama|엄마|sr_c8A9L29NoZ-Za
-base-papa|아빠|XNIzVRxIbmIwVyrE
-base-granny|할머니|41c21LkWp2fkY1Fw
-base-yep|응|xX6Bs1509ZSiDVn2
+base-sticker|스티커|6gYF3tLNKkHvA0K6
+base-hey|저기|_qqRIPL69Uz8LNwD
+base-monster|괴물|En9zXlgPxQnmEjtR
+base-bingo|빙고 게임|iSReZLsdrsv09wQy
+base-bravo|브라보! (잘했다는 감탄)|t24bXvIXbOzdhV7r
+base-dj|음악을 골라 틀어 주는 디제이|Vuo6yAN7cmQZY17p
+base-webtoon|웹툰|EcXb15q9BSbukBuW

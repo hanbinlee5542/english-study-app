@@ -466,8 +466,10 @@ test('C03, P02 — combine search, type and grade filters and launch the exact d
  await expect(riverBank).toContainText('강둑')
  await page.screenshot({path:'.local/library-filters320.png',animations:'disabled'})
  await page.getByRole('combobox',{name:'어휘 수준',exact:true}).selectOption({label:'A1'})
- // No A1 nature headword matches. The newly graded crocodile example
- // contains "riverbank", so the dictionary offers this separate fallback.
+ await expect(words).toHaveCount(0)
+ await expect(page.getByRole('heading',{name:'일치하는 표현이 없어요'})).toBeVisible()
+ // The crocodile example moved to A2. "riverbank" is an example-only hit.
+ await page.getByRole('combobox',{name:'어휘 수준',exact:true}).selectOption({label:'A2'})
  await expect(page.getByText('예문·해설 검색 결과 1개',{exact:true})).toBeVisible()
  await expect(words.locator('strong')).toHaveText(['crocodile'])
  await expect(words).toContainText('riverbank')

@@ -11,16 +11,15 @@ base-retiree|은퇴자|H0MT9w7f73ydNFFv
 base-pensioner|연금 수령자|SsqBKnNRWeSmvzNH
 base-guardian|보호자|BwFx_c05pGy-ArFN
 base-orphan|고아|mhJIcdYmOLcD3Pkm
-base-descendant|후손|z8LvRPCQjvGhychU
+base-descendant|후손|pz3NeKgVdaKfMUlI
 base-gender|성별|CVhsK-hNToe1f70j
 base-worship|예배|o87xthV0_ol7cntt
 base-prejudice|편견|CY8j2C91qVlxng5U
 base-stereotype|고정관념|5kCPZMCidWqk1bfg
-base-bias|편향|mTtoE6xbm9nqYUSN
+base-bias|편향|tNaoGQEUtI8TQqfn
 base-discrimination|차별|0DkpY4e_muUy6qnO
 base-racism|인종 차별|k4wBySjJcD0Pip-k
 base-liberty|자유|muHoRPPmW7f4Z778
-base-solidarity|연대|qG-Oz8NU2bNDaZ4q
 base-sewage|하수|xtQkEm3nrKpJYxlq
 base-landfill|쓰레기 매립지|x9DwDPdH7Q0niw6G
 base-dump|쓰레기장|D13xeMJUXELF2MVA
@@ -37,7 +36,7 @@ base-unemployed|실업 상태인|Go4C7OTEZGn5_j5N
 base-passive|수동적인|_iUPbwHxfx5QZa70
 base-passive|수동의|EZNNbLZYwa3JfCDn
 base-charitable|자선의|gGFBzNuESXBdZ1Cm
-base-angrily|화를 내며|zYfs9jrbW6mUxNZu
+base-angrily|화를 내며|bjK88x40dg34XsSo
 base-proudly|자랑스럽게|WFJHNSBlQ01rKUMK
 base-closely|주의 깊게|k24ymwpBK8Nyw3_C
 base-openly|솔직하게|d2r5pP_GdOiGZx1Q
@@ -47,7 +46,7 @@ base-tone|어조|eDnMr734jIm5SHvN
 base-tone|음색|Dvx7GZct4MP9WL2v
 base-mixed|복잡한|15YdZqUsvf8ChmRZ
 base-cheery|명랑한|L7mAp_nRfTyuOVNp
-base-unsure|확신이 없는|i-x2A6wcNb8arVmy
+base-unsure|확신이 없는|afNaiNcozcJszMPA
 base-union|노조|hZf5ZBGkTfRlHd1u
 base-courtroom|법정|knvQ9lXmMjF6Adeg
 base-taxpayer|납세자|Pr-yluY9itqifFoy
@@ -58,14 +57,13 @@ base-recruiter|채용 담당자|aHX0CJ6xFh8lgn5i
 base-storeroom|창고|7Wv7hxMG8mqXWYct
 base-booking|예약|8-j0er4WNDMHMe1W
 base-freelancer|자유 계약자|DIC-c05yZf7naHkw
-base-paycheck|급여|eg_sasa2KZNBXjSj
+base-paycheck|급여|8tRr60N-WLZLrb6R
 base-handbook|안내서|z5EjqIMSXiNrtybF
 base-workstation|개인 작업대|ddwYMZa0PXWzaJV9
-base-bookkeeper|장부 담당자|pjoDKcfdNzzpyfwo
 base-entry|항목|iiYFRDppH4MOFa-I
 base-section|부분|1sJfziYsKjkQNyDs
 base-geometry|기하학|FOyS-f3A4BZMtNBu
-base-testing|검사|2hdjYijP6TG51Ffx
+base-testing|검사|3GMDfQPW8izzbu26
 base-understanding|이해|o5i40_zr_o7Ybf5S
 base-instruct|가르치다|1HY_rtHPuoPZp24M
 base-recite|암송하다|DHxgvlkhWUF0Mmto
@@ -77,15 +75,15 @@ base-sundown|해 질 녘|8LmqXaUeRXa1zdeo
 base-humidity|습도|KgDJJJOyoU4RpX-K
 base-moisture|수분|b4U4wjsfeLdATLGC
 base-sandstorm|모래 폭풍|70PbCYmThiS7KWVV
-base-compass|나침반|pl4rT_PoKaw8i5B3
-base-pole|극|ahbt-iAFp4HGWcze
+base-compass|나침반|wX930zsOxT0uMPL1
+base-pole|극|N-3gTpRGb4gqQuBj
 base-moist|촉촉한|ywwuo55FzsC0zvtG
 base-riverbed|강바닥|tvGmJsUKQY5WMbmP
 base-glacier|빙하|DKE0ne4Xi4R80PBv
 base-iceberg|빙산|IhpUmI7iN_TAlNxH
 base-wilderness|야생의 땅|Io7gIaTz8KZskGWM
-base-seabird|바닷새|2LQemU-7EM6tM9IN
-base-overflow|넘치다|TlADLmuutPkfKmdv
+base-seabird|바닷새|ijqjzLKegK-OmZ5G
+base-overflow|넘치다|01GnWJh37YZdBRTT
 base-thaw|녹다|zeWsA9n2LJTZMp6l
 base-freshwater|민물의|-KxekzqkekqC_MZo
 base-saltwater|바닷물의|3-Iw_fqtUSoDvywg
@@ -97,25 +95,23 @@ base-conveyor|컨베이어|OVHTE3UNZ7toUCl6
 base-handlebars|자전거 핸들|sAaOLuBHRlL4g2g_
 base-yolk|노른자|UEf1J_9Ywl8heQtY
 base-companionship|동료애|jDbVKQPcc0PH58qf
-base-dash|내달리다|wNJGGDTN6mWk8Nv1
-base-foal|망아지|sz-BaxKhxpuI21qV
-base-livestock|가축|4QLR4TLhtGnt-tiE
-base-den|동물의 굴|G3HLlc1QW3V9dRNh
+base-dash|내달리다|o6Sz8pkVXPpBh8i8
+base-livestock|가축|9_XCM5hE8BaldVfu
+base-den|동물의 굴|aSZPWP_OPF-cYooy
 base-squeak|찍찍거리다|xKQNLVIcN4SaSCVN
 base-funnel|깔때기|mUqnQtWTL9PVQNco
 base-chunk|덩어리|cBtguq1VoDujU3HE
 base-scrape|긁어내다|ZSeP2JfKJ4jrYpwq
-base-rosemary|로즈메리|1v32OZAvarIPTVzk
+base-rosemary|로즈메리|J6v-coNyzpL1aaSj
 base-scallion|실파|sxJAW1zeHGOFBh8D
 base-margarine|마가린|zU6ty1RKq_VY_BYE
 base-meatball|미트볼|hyp25sMAtbB8NADw
-base-drumstick|닭다리|FrzAy60zVv3NuWef
+base-drumstick|닭다리|QN9uKafy9RpMWiso
 base-cashew|캐슈너트|_biQVtT9A0nY1C3f
 base-bungalow|단층집|0k9wJY62cZ0yCoIM
 base-listing|채용 공고|JTaMJRhWbmnu6eKj
-base-interior|내부|-GpUO67vTase7HMB
+base-interior|내부|gCg_c8M8rldoWDZt
 base-veranda|베란다|qc8mXnzCpiRlBLMA
-base-awning|차양|ygdKKRhJRi7oDVIJ
 base-drainpipe|배수관|6-sAQgLbmzzR2DtM
 base-latch|빗장|OFXStqDZkEhOv4QX
 base-drape|커튼|BZA3I46uPbaIg4nl

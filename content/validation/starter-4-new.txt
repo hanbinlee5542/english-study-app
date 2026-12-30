@@ -1,0 +1,9 @@
+# 뜻 단위 검증 기록
+@4
+base-insist|강하게 주장하다|0|sz2av7
+base-motive|행동의 동기|0|shr49x
+base-recognition|공로에 대한 인정|0|1s5ijbv
+base-circumstance|상황에 영향을 미치는 사정|0|1fv5uf0
+base-associate|연관 짓다|0|1x3lyph
+base-substance|물질|0|1bftlal
+base-engage|참여시키다|0|zotam5

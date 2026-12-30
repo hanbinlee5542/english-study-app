@@ -1,47 +1,76 @@
-# v1.1.2 때 B1 예문 검사를 받은 후에 난이도를 조정한 뜻
-# 아래 키와 변경되지 않은 검수 묶음을 합쳐 이전 회귀 검사를 유지한다.
+# v1.1.2의 B1~C2 검수 묶음에서 나중에 난이도를 조정한 뜻. 원래 회귀 검사 대상은 유지한다.
 @3-b1-12
 base-activity|활동
 base-allergy|알레르기
+base-anchovy|멸치
+base-animation|애니메이션
 base-anniversary|기념일
+base-antler|사슴뿔
+base-arugula|루콜라
 base-backache|요통
+base-barcode|바코드
 base-beetle|딱정벌레
+base-blueberry|블루베리
+base-cartographer|지도 제작자
 base-continent|대륙
 base-costume|의상
+base-coupon|할인권
+base-coyote|코요테
 base-diamond|다이아몬드
+base-drone|드론
+base-farming|농업
 base-fat|지방
 base-fence|울타리
+base-footprint|발자국
+base-foyer|현관 홀
 base-medal|메달
 base-opera|오페라
 base-postcard|엽서
 base-quantity|수량
+base-quarterback|쿼터백
 base-rainforest|열대 우림
 base-rhythm|리듬
+base-roster|명단
 base-routine|일과
+base-saffron|사프란
 base-silk|비단
+base-sourdough|사워도우
 base-stranger|낯선 사람
 base-thunderstorm|뇌우
+base-vitamin|비타민
 base-windsurfing|윈드서핑
 @3-b1-13
 base-adventure|모험
 base-airline|항공사
 base-aisle|통로
+base-amplifier|증폭기
+base-architecture|설계 구조
 base-article|관사
+base-attire|복장
+base-avocado|아보카도
+base-beauty|아름다움
+base-binoculars|쌍안경
 base-bride|신부
+base-browser|브라우저
 base-captain|선장
 base-chance|우연
 base-chat|잡담
+base-cilantro|고수
 base-coach|장거리 버스
+base-coriander|고수
 base-cut|베인 상처
+base-deadline|마감일
 base-display|진열
 base-dressing|드레싱
 base-drill|드릴
 base-error|오류
 base-exchange|환전
+base-expert|전문가
 base-expression|표현
 base-final|기말고사
 base-hair|털
 base-host|진행자
+base-icon|아이콘
 base-introduction|소개
 base-lane|레인
 base-lecture|강의
@@ -59,9 +88,11 @@ base-rate|요금
 base-recording|녹화
 base-result|결과
 base-review|후기
+base-root|거듭제곱근
 base-row|행
 base-scale|저울
 base-scenery|경치
+base-seatbelt|안전벨트
 base-set|세트
 base-statue|조각상
 base-surfing|서핑
@@ -77,6 +108,7 @@ base-wool|양모
 base-attend|참석하다
 base-awake|깨어 있는
 base-belong|속하다
+base-biodegradable|생분해되는
 base-bloom|꽃이 피다
 base-blow|코를 풀다
 base-brake|브레이크를 밟다
@@ -91,6 +123,7 @@ base-coach|지도하다
 base-code|코딩하다
 base-convenient|편리한
 base-create|생성하다
+base-dice|깍둑썰기하다
 base-disappear|사라지다
 base-display|표시하다
 base-dizzy|어지러운
@@ -118,6 +151,7 @@ base-mind|신경 쓰다
 base-natural|천연의
 base-own|소유하다
 base-pair|페어링하다
+base-peck|쪼다
 base-perfect|완벽한
 base-play|연기하다
 base-pop|터지다
@@ -159,21 +193,28 @@ base-weak|힘이 없는
 base-welcome|환영하다
 base-wooden|나무로 된
 @3-b1-15
+base-advertising|광고
+base-appendix|부록
 base-average|평균
 base-butter|버터를 바르다
+base-canola|카놀라
 base-clerk|점원
 base-coconut|코코넛
+base-cutlery|나이프와 포크류
+base-director|감독
 base-disappointed|실망한
 base-fault|잘못
 base-helmet|헬멧
 base-hold|담을 수 있다
 base-hometown|고향
 base-introduce|소개하다
+base-leek|리크
 base-living|살아 있는
 base-march|행진하다
 base-negative|부정적인
 base-normally|정상적으로
 base-object|목적어
+base-odometer|주행 거리계
 base-period|교시
 base-policeman|남자 경찰관
 base-port|연결 단자
@@ -186,6 +227,7 @@ base-relaxed|편안한
 base-repair|수리하다
 base-retire|은퇴하다
 base-row|노를 젓다
+base-seamstress|재봉사
 base-search|검색
 base-shoot|촬영하다
 base-situation|상황
@@ -197,13 +239,18 @@ base-ugly|못생긴
 base-weigh|무게를 재다
 @3-b1-16
 base-adjective|형용사
+base-apostrophe|아포스트로피
+base-asylum|망명
 base-award|상
 base-background|배경
 base-bug|버그
 base-captain|기장
+base-clientele|고객층
 base-colorful|다채로운
 base-cricket|크리켓
 base-cruise|유람선 여행
+base-dehumidifier|제습기
+base-fiction|소설
 base-fine|벌금
 base-frame|프레임
 base-friendly|친절한
@@ -224,17 +271,22 @@ base-unusual|특이한
 base-wheelchair|휠체어
 @3-b1-17
 base-appearance|외모
+base-brass|황동
 base-celebrate|축하하다
 base-classic|고전적인
 base-contact|연락하다
 base-high|최고 기온
 base-low|최저 기온
 base-mark|문장 부호
+base-method|방법
 base-sandy|모래로 된
 base-shell|등딱지
 base-surprising|놀라운
 base-web|거미줄
+base-willow|버드나무
 @3-b1-18
+base-ability|능력
+base-boulder|큰 바위
 base-chain|체인점
 base-contact|연락
 base-contest|대회
@@ -249,17 +301,22 @@ base-subject|주어
 base-tap|톡 누르다
 @3-b1-19
 base-ahead|앞서서
+base-airborne|비행 중인
+base-attack|공격
 base-avoid|피하다
 base-bend|굽히다
 base-chimpanzee|침팬지
 base-disappointing|실망스러운
 base-flat|아파트
+base-gratuity|팁
 base-hole|구멍
 base-human|인간
 base-joke|농담하다
 base-journalist|기자
+base-koala|코알라
 base-link|연결하다
 base-medical|의학의
+base-protractor|각도기
 base-rubber|고무
 base-steam|증기
 base-step|단계
@@ -280,21 +337,27 @@ base-decision|결정
 base-disagree|동의하지 않다
 base-drive|저장 장치
 base-editor|편집자
+base-effect|효과
+base-ending|결말
 base-equipment|장비
 base-essay|에세이
 base-farm|농사를 짓다
 base-gas|도시가스
+base-marathon|마라톤
 base-noun|명사
 base-organize|정리하다
 base-permission|권한
 base-public|공개된
 base-quit|그만두다
 base-raise|올리다
+base-recent|최근의
 base-recognize|알아보다
 base-run|실행하다
 base-speech|말
 base-spread|펴 바르다
+base-success|성공
 base-summary|요약
+base-triangle|삼각형
 base-uncomfortable|불편한
 base-verb|동사
 @3-b1-21
@@ -320,8 +383,11 @@ base-sweat|땀을 흘리다
 base-unfair|불공평한
 base-virus|바이러스
 @3-b1-22
+base-attack|공격하다
 base-blond|금발의
+base-capricious|변덕스러운
 base-column|열
+base-conservator|보존 전문가
 base-curly|곱슬곱슬한
 base-double|두 배가 되다
 base-favor|부탁
@@ -332,16 +398,187 @@ base-guard|경비원
 base-handsome|잘생긴
 base-kingdom|왕국
 base-lively|활기찬
+base-meteorologist|기상학자
+base-opaque|불투명한
+base-replenish|보충하다
 base-usual|평소의
 @3-b1-23
+base-awning|차양
 base-blank|빈
+base-bookkeeper|장부 담당자
 base-dam|댐
+base-foal|망아지
 base-lifestyle|생활 방식
 base-missing|빠진
 base-recorder|녹음기
+base-solidarity|연대
 @3-b1-24
+base-acrobat|곡예사
 base-base|베이스
 base-billion|십억
+base-circumference|원주
+base-flounder|가자미
 base-load|불러오다
 base-rating|평점
 base-screw|나사
+@4-b2-7
+base-appreciate|감사하다
+base-bonus|상여금
+base-celebrity|유명인
+base-classical|고전적인
+base-complaint|불만
+base-consumer|소비자
+base-currency|통화
+base-incredible|믿기 힘든
+base-luxury|사치
+base-mathematics|수학
+base-reject|거부하다
+base-request|요청
+base-researcher|연구자
+base-sample|표본
+base-seminar|세미나
+base-tutor|개인 교사
+@4-b2-8
+base-bodyguard|경호원
+base-divisor|나누는 수
+base-laminate|합판형 마감재
+base-pyrotechnics|불꽃놀이 기술
+base-referendum|국민 투표
+base-rhubarb|루바브
+base-slogan|구호
+@4-b2-9
+base-attach|첨부하다
+base-cancel|취소하다
+base-communicate|소통하다
+base-horror|공포
+base-instructor|강사
+base-logo|로고
+base-option|선택 항목
+base-previous|이전의
+base-response|응답
+base-target|목표
+base-tense|긴장한
+base-whisper|속삭이다
+@4-b2-10
+base-automatically|자동으로
+base-decimal|소수
+base-depreciation|가치 하락
+base-misrepresentation|허위 진술
+base-nod|고개를 끄덕이다
+base-restitution|배상
+base-romantic|낭만적인
+base-slightly|약간
+base-strongly|강하게
+@4-b2-11
+base-coefficient|계수
+base-denominator|분모
+base-linoleum|리놀륨
+base-numerator|분자
+base-quinoa|퀴노아
+base-tourism|관광 산업
+base-trapezoid|사다리꼴
+base-truss|트러스
+@4-b2-12
+base-assist|돕다
+base-asynchronous|비동기식의
+base-comparison|비교
+base-essential|필수적인
+base-impressive|인상적인
+base-marketing|마케팅
+base-poison|독
+base-subtitle|자막
+base-survey|조사
+base-valuable|가치 있는
+@4-b2-13
+base-addition|덧셈
+base-caulk|틈새 충전재
+base-constituency|선거구
+base-detective|형사
+base-ellipsis|줄임표
+base-extremely|극도로
+base-legislator|입법자
+base-legislature|입법부
+base-pivot|회전축
+@4-b2-14
+base-category|범주
+base-coding|코딩
+base-noncompliance|미준수
+@5-c1-5
+base-acquire|습득하다
+base-apparently|보아하니
+base-classify|분류하다
+base-encapsulation|캡슐화
+base-gene|유전자
+base-hazard|위험 요소
+base-increasingly|점점 더
+base-interoperable|상호 운용이 가능한
+base-phenomenon|현상
+base-regulation|규정
+base-short-term|단기적인
+base-ultimately|궁극적으로
+base-uncertainty|불확실성
+base-unpredictable|예측할 수 없는
+@5-c1-6
+base-acknowledge|인정하다
+base-competitor|경쟁자
+base-dental|치과의
+base-embassy|대사관
+base-genetics|유전학
+base-inevitable|불가피한
+base-minimize|최소화하다
+base-mislead|오해하게 하다
+base-probable|가능성이 높은
+base-vaccination|예방 접종
+@5-c1-7
+base-filibuster|의사진행 방해
+base-historian|역사학자
+base-incident|사건
+base-indirectly|간접적으로
+base-legally|법적으로
+base-logarithm|로그
+base-meaningful|의미 있는
+base-misdemeanor|경범죄
+base-misunderstanding|오해
+base-proper|적절한
+base-specifically|구체적으로
+base-sustainable|지속 가능한
+@5-c1-8
+base-boost|촉진하다
+base-concatenate|이어 붙이다
+base-inquiry|조사
+base-mutual|상호 간의
+base-parameterize|매개변수로 나타내다
+base-psychological|심리적인
+@5-c1-9
+base-eliminate|제거하다
+base-jurisdiction|관할권
+base-obligation|의무
+base-vivid|생생한
+@6-c2-3
+base-coincide|동시에 일어나다
+base-flourish|번창하다
+base-hypothetical|가상의
+base-infringement|침해
+base-insider|내부자
+base-paradigm|사고의 틀
+base-resilient|회복력이 있는
+@6-c2-4
+base-analogy|유추
+base-contradiction|모순
+base-downsize|규모를 줄이다
+base-nuance|미묘한 차이
+base-placebo|위약
+base-portfolio|포트폴리오
+@6-c2-5
+base-disclosure|공개
+base-imminent|임박한
+base-infringe|침해하다
+base-justification|정당화
+base-obsolete|구식의
+base-outsource|외부에 위탁하다
+base-outweigh|능가하다
+base-paradox|역설
+base-paraphrase|바꾸어 쓴 표현
+base-patriotism|애국심
+base-refute|반박하다
+base-safeguard|보호하다

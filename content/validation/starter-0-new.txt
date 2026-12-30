@@ -6,27 +6,16 @@ base-brush|이를 닦다|0|1e07eg0
 base-color|색칠하다|0|m0itlv
 base-paint|물감|0|6mhnak
 base-fun|즐거움을 주는|0|13sl1fy
-base-thanks|고마워|0|il6qbm
-base-you|너를|0|m67doo
-base-christmas|크리스마스|0|6at3u5
+base-thanks|고마워|0|fthguh
+base-you|너를|0|14r9kyt
 base-yeah|응|0|goppjg
-base-nope|아니|0|1te690k
-base-aha|아하|0|dc53g3
-base-bye-bye|잘 가요|0|1kihkz
-base-ah|아|0|11xigv1
 base-cola|콜라|0|cxygg
-base-korea|한국|0|1a0xk0u
+base-korea|한국|0|13g670l
 base-seoul|서울|0|12y4wz3
-base-sticker|스티커|0|1qq069x
-base-yo-yo|요요|0|1o8a3r6
-base-yummy|정말 맛있는|0|1p734ty
-base-ouch|아야|0|nwm81v
-base-hooray|만세|0|gldjih
+base-sticker|스티커|0|1qyt2la
 base-hey|저기|0|d68h5y
-base-teddy|곰 인형|0|1kc0tnu
-base-monster|괴물|0|1a4duyq
-base-oops|이런|0|1wwgvhb
-base-mama|엄마|0|79toe4
-base-papa|아빠|0|joic9h
-base-granny|할머니|0|1rftl6t
-base-yep|응|0|1e4omu0
+base-monster|괴물|0|16nxgp5
+base-bingo|빙고 게임|0|tbxf86
+base-bravo|브라보! (잘했다는 감탄)|0|1pj593p
+base-dj|음악을 골라 틀어 주는 디제이|0|19j7jvt
+base-webtoon|웹툰|0|1w31xok

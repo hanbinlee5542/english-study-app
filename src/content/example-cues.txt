@@ -567,3 +567,99 @@ toilet|toilet|변기|flush~변기_물을_내리다
 turn|turn|돌리다|dial~조절_손잡이
 menu|menu|선택 항목 목록|home~첫_화면
 tap|tap|톡 누르다|home~첫_화면
+# v1.4
+arm|arm|팔|itchy~가려운
+at|at|~을 향해|gaze~한동안_가만히_바라보다
+at|at|에서|salon~미용실 teahouse~차를_전문으로_파는_찻집
+bag|bag|가방|repack~짐을_다시_싸다
+ball|ball|공|bouncy~잘_튀어_오르는
+bear|bear|곰|mascot~마스코트
+big|big|큰|bulldog~불도그 starship~별_사이를_여행하는_우주선
+blue|blue|파란|watchband~손목시계_줄
+bowl|bowl|그릇|mixture~섞어_만든_혼합물
+can|can|할 수 있다|ninja~닌자
+chair|chair|의자|comfy~몸이_편한 wobbly~흔들거리는
+change|changed|바꾸다|circumstance~상황에_영향을_미치는_사정
+come|come|오다|cookout~야외에서_음식을_구워_먹는_모임
+do|did|하다|bravo~브라보!_(잘했다는_감탄)
+draw|draw|그리다|smiley~웃는_얼굴_그림
+empty|empty|비어 있는|breadbox~빵_보관함
+fast|fast|빠른|racehorse~경주마
+feel|feel|~한 기분이 들다|blush~얼굴을_붉히다
+feel|feels|만져 보니 ~하다|silky~비단처럼_매끄러운
+fun|fun|즐거움을 주는|maze~미로
+funny|funny|웃긴|meme~인터넷에서_유행하는_밈
+game|game|게임|engage~참여시키다 streamer~인터넷_생방송_진행자
+give|give|주다|high-five~하이파이브
+glass|glass|유리잔|thumbprint~엄지손가락_지문
+go|go|가다|ballpark~야구장
+green|green|초록색의|slime~놀이용_슬라임
+group|group|모임|rejoin~다시_합류하다
+gum|gum|껌|minty~민트_맛이_나는
+hair|hair|머리카락|silky~비단처럼_매끄러운
+have|has|있다|mascot~마스코트 playdate~아이들끼리_놀기로_한_약속
+have|have|있다|dimple~보조개
+have|have|가지다|hairband~머리카락을_고정하는_머리띠 wig~가발
+hear|hear|듣다|echo~메아리
+help|helps|돕다|sheepdog~양을_모는_개
+her|her|그녀의|motive~행동의_동기 silky~비단처럼_매끄러운
+hot|hot|더운|sauna~사우나
+see|saw|보다|moonbeam~한_줄기_달빛
+in|in|안에|farmhouse~농장에_있는_집
+in|in|~한 상태로|gasp~숨을_헉_들이쉬다
+into|into|안으로|mixture~섞어_만든_혼합물
+key|key|열쇠|mission~임무
+later|later|나중에|rejoin~다시_합류하다
+like|likes|좋아하다|unlike~~와_달리
+live|live|살다|farmhouse~농장에_있는_집 houseboat~집으로_쓰는_배
+make|made|만들다|honeycomb~육각형_칸이_모인_벌집판
+more|more|더 많은|birdseed~새에게_주는_모이용_씨앗
+more|more|더|nugget~치킨_너겟_한_조각
+need|need|필요로 하다|birdseed~새에게_주는_모이용_씨앗 repack~짐을_다시_싸다
+night|night|밤|glow~은은하게_빛나다
+number|number|전화번호|redial~같은_번호로_다시_전화하다
+on|on|~에 타고|chatter~재잘거리다 houseboat~집으로_쓰는_배
+on|on|위에|doodle~낙서하다 thumbprint~엄지손가락_지문
+one|one|하나|circumstance~상황에_영향을_미치는_사정 domino~도미노_패_한_개 nugget~치킨_너겟_한_조각
+paper|paper|종이|doodle~낙서하다
+past|past|지나서|tiptoe~발끝으로_살금살금_걷다
+plan|plan|계획|reality~현실
+plan|plans|계획|circumstance~상황에_영향을_미치는_사정
+play|play|놀이를 하다|bingo~빙고_게임 pinball~핀볼_게임
+play|played|경기하다|kickball~발야구
+please|please|부디|fax~팩스 recheck~다시_확인하다 redial~같은_번호로_다시_전화하다 reread~다시_읽다 resend~다시_보내다 unroll~둘둘_말린_것을_펴다
+rule|rules|규칙|basically~기본적으로
+same|same|같은|basically~기본적으로
+see|saw|보다|anthill~개미가_쌓은_흙더미
+school|school|학교 수업|kickball~발야구
+see|see|보다|demo~시연 domino~도미노_패_한_개
+set|set|상을 차리다|meanwhile~그사이에
+small|small|작은|poodle~푸들
+so|so|그렇게|cuddly~꼭_안고_싶을_만큼_포근한
+speak|speak|말하다|naturally~자연스럽게
+string|string|끈|snip~가위로_싹둑_자르다
+surprise|surprise|놀람|gasp~숨을_헉_들이쉬다
+test|test|시험|retake~시험을_다시_치르다
+that|that|라는 것|insist~강하게_주장하다
+that|that|그|racehorse~경주마
+this|this|이것|bouncy~잘_튀어_오르는 macaron~마카롱 maze~미로 minty~민트_맛이_나는 remix~새롭게_편집한_버전의_곡 slime~놀이용_슬라임
+time|time|시각|recheck~다시_확인하다
+to|to|로|ballpark~야구장 cookout~야외에서_음식을_구워_먹는_모임
+too|too|너무|watery~물기가_너무_많은
+toy|toy|장난감|cuddly~꼭_안고_싶을_만큼_포근한
+try|try|시도하다|naturally~자연스럽게
+use|used|사용하다|laser~레이저
+use|uses|사용하다|ai~인공지능
+at|at|~을 향해|glance~힐끗_보다
+can|can|할 수 있다|ton~무게_단위_톤
+carry|carry|나르다|ton~무게_단위_톤
+her|her|그녀의|imaginary~상상_속의
+please|please|부디|cheat~시험에서_부정행위를_하다
+want|want|원하다|gummy~쫄깃한_젤리_사탕 nugget~치킨_너겟_한_조각 wafer~얇은_층이_겹친_바삭한_과자
+water|water|물|substance~물질
+with|with|함께|associate~연관_짓다
+yard|yard|마당|anthill~개미가_쌓은_흙더미
+you|you|너|bravo~브라보!_(잘했다는_감탄)
+you|you|너를|totally~완전히
+every|every|모든|engage~참여시키다
+this|this|이것|associate~연관_짓다

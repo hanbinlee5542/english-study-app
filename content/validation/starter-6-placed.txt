@@ -1,0 +1,10 @@
+# 뜻 단위 검증 기록
+@6
+base-encapsulation|캡슐화|0|1g6fpfs
+base-concatenate|이어 붙이다|0|o6nzn7
+base-parameterize|매개변수로 나타내다|0|1sbz9gv
+base-interoperable|상호 운용이 가능한|0|vxe6u5
+base-jurisdiction|관할권|0|pcsavg
+base-misdemeanor|경범죄|0|1rz2wc
+base-filibuster|의사진행 방해|0|5x7rtu
+base-logarithm|로그|0|tmk9yv

@@ -8,14 +8,14 @@ base-savor|음미하다|QjGwwKnP4Yuh7Uu1
 base-aromatic|향긋한|2R9K4AkLPGr7qDb1
 base-succulent|즙이 많고 맛있는|lxK5ZON4scsSb2iE
 base-reimbursement|비용 상환|DB03CM8XaDLXKkA6
-base-surplus|잉여|gGMJwdeT4l-b7uRr
+base-surplus|잉여|2cKslGwlUJn1VH55
 base-defective|결함이 있는|Wa5lIdzcS8oIMSdJ
 base-complimentary|무료로 제공되는|EkoV_0_n9hP5vDLk
 base-overpriced|지나치게 비싼|tO4xH0SgtBOWwq1m
 base-wholesale|도매의|ScFP_OOamQxeuTVc
 base-archipelago|군도|PamZyi0jtPU4nJEE
 base-archaeology|고고학|o1kE-5SJk6iuFhz5
-base-deviate|벗어나다|GWdEtV-_0PcPUDeb
+base-deviate|벗어나다|gWCUc0qFP-mobRTR
 base-reimburse|비용을 상환하다|JDvBoJk5GGphBsHX
 base-admission|인정|yiEsew_gg7cbQUGD
 base-ambiguity|모호성|cmePJ7dVZfSfw7d0
@@ -23,26 +23,22 @@ base-correlation|상관관계|thOXi7kcWKg95lQM
 base-causation|인과관계|ClvIn8Nc9RVP09-3
 base-distortion|왜곡|LTuQ5PgBoIVg7Dyu
 base-discrepancy|불일치|mybsceU4vsny_qq0
-base-phenomenon|현상|b2xXVwo37LT8N-l9
 base-acquisition|습득|iWL6Ac6OWY_SSGuV
 base-acquisition|인수|jVdKAdV8ZIwNBC7i
 base-imply|암시하다|v2gAW5YsRT0zdBcQ
-base-validate|검증하다|Of2E2rGR_ZV5P09J
+base-validate|검증하다|R7g7EeDwBhlNdbfE
 base-verify|확인하다|7TdHoYs8UTtJnzZ7
-base-classify|분류하다|phjo6i0EeOxFlpI0
 base-cite|인용하다|7-RCR_3W91vfxVho
-base-acquire|습득하다|kj9jlEZVY4JUK_vp
 base-plausible|그럴듯한|iGuHlKYVcpqh1icb
-base-qualitative|질적인|b71iCyt9kir4yZVW
-base-quantitative|양적인|Xoxxr3ApBHFYM26a
+base-qualitative|질적인|Bjv8U73sGNbeGioy
+base-quantitative|양적인|imGhq-Rlj5-3CZe7
 base-equivalent|동등한|qX1iquCYkOBdDSWm
 base-redundant|불필요한|nGvNk3SZbZBJn_-i
 base-refuse|쓰레기|71yxmqfO2QI44TZJ
 base-procedure|시술|B8eXeeqPSMZ2Re-5
 base-allocate|배분하다|wrN4fjDFSapmCqEs
-base-dividend|배당금|ZZEJX8ts8fYLNnRr
-base-compliance|준수|Bz3w1FqtuIi3ceaV
-base-regulation|규정|Faie5uxN7hHWnqyG
+base-dividend|배당금|ODooW84M8l93pc4_
+base-compliance|준수|NqmGTIyImTQw_hPl
 base-guideline|지침|Sv2wQT_Sl27QwgB9
 base-delegation|대표단|7Hwr6jQZnyn3e_AK
 base-accountability|책무|nvsNZfqmp-6pZpwq
@@ -53,17 +49,16 @@ base-anticipate|예상하다|zawDAY5dK7w1WdSe
 base-profitable|수익성이 있는|SqyNCDtGdOvAzEPz
 base-prospective|장래의|Fi6fxbN1iDewoQv1
 base-consecutive|연속적인|Qjv_Sw7pUSUhQsNG
-base-mechanism|작동 원리|OSpwxlJSitKkV5kv
+base-mechanism|작동 원리|sHJNAZwky-95NrSm
 base-scalability|확장성|oBqVkGj6nCHLh3zq
 base-synchronize|동기화하다|jjgS5wA9PFV0TysL
 base-render|화면에 그리다|rZpXXZ5ZFvPUK1hi
 base-autonomous|자율적인|Jmx7Tto3TFCVAhvr
 base-seamless|매끄러운|t0Rj1oHK3YAnq62Z
 base-anatomy|해부학|Q-MEr1b52OFOqokC
-base-cartilage|연골|R-Sw_0iWxFO03h54
+base-cartilage|연골|KO9nfdkx8O2cCflv
 base-marrow|골수|E6CLrUy10cEElR_N
 base-metabolism|신진대사|3ZHagwdrVBrQR8_0
-base-gene|유전자|jFB1PTclThB4K_I-
 base-trauma|외상|Iyn7OiTomYTr3cKg
 base-complication|합병증|bq6GQHmK2X7Vlb_e
 base-malnutrition|영양실조|hCThvFRLb7-Dk9b6
@@ -71,11 +66,11 @@ base-tumor|종양|nkps8Cp1Tk5HNMet
 base-transplant|이식|0b05mqrg_cRPEOiy
 base-sanitation|공중위생|ARqY8F6LoG5EmsKk
 base-quarantine|격리|5Um_BLKoO1eWCmI7
-base-longevity|장수|bgJ9FkMJ5cXUNhLH
+base-longevity|장수|IVo1yIgoE2NCGbKj
 base-paramedic|응급 구조사|0-pec_usO9P3yBTi
 base-pediatrician|소아과 의사|z64GpVPzV_rwKYD8
 base-administer|투여하다|BNM0a9ubLBrRng20
-base-vaccinate|예방 접종을 하다|TAxsmEGg2bLTq804
+base-vaccinate|예방 접종을 하다|0yVb6BsmbG239hrj
 base-deteriorate|악화되다|XRhjeSnxnKO1t1rw
 base-contaminate|오염시키다|_i_p71E1UiechWaX
 base-stimulate|자극하다|mnu4qI3nChuprElC
@@ -83,12 +78,11 @@ base-contagious|전염되는|LaIECZkjL1MOhe_Q
 base-hereditary|유전되는|kEMmOA3srqwUdtfa
 base-vulnerable|취약한|hEdRuVeZfxFrQQEd
 base-furnish|제공하다|meZN_Ms7f-N07Fte
-base-attribute|원인을 돌리다|nN8JNqC66U-I8hKs
+base-attribute|원인을 돌리다|1jNrVAsP1AOXQrVP
 base-sandbox|격리된 실행 환경|xgAPJdgD9BgFqvw5
-base-encapsulation|캡슐화|vhMgFQEaFn3Xam1F
 base-usability|사용 편의성|IjNlQLFM-7ZjK6V3
 base-bottleneck|병목|1HYn2M5-tc1A7el-
-base-governance|관리 체계|Evp4NaNkc9kU8vlb
+base-governance|관리 체계|A7K593ssIY0ULRvE
 base-override|무효화하다|2BsI7_5t01vKEzGm
 base-designate|지정하다|lvEbQaRPnIkf07RX
 base-reconfigure|재설정하다|InehEXGq_7i45R-T
@@ -97,7 +91,6 @@ base-configurable|설정을 바꿀 수 있는|VyKbXYSGxjJiRfOJ
 base-data-driven|데이터에 근거한|Get9iNUkLgqPax4V
 base-decentralized|분산된|mHHFh6M3yws2cWyV
 base-interdependent|상호 의존적인|Eee_5kNaa6M71lHr
-base-interoperable|상호 운용이 가능한|hoTGGtVUEwjWOe81
 base-linear|선형의|tkDZLQJuMh5M8Rfv
 base-multidimensional|다차원의|8NxKrHJcSa64K8Gf
 base-nonlinear|비선형의|NYTUuI1dfohNIc7n
@@ -113,11 +106,10 @@ base-remorse|깊은 후회|LAGZA5TZXB7enZaP
 base-despair|절망|LYIMGGKsI68nmqOn
 base-reassurance|안심시키는 말|VzuEsnaNqD5nWcRb
 base-hesitation|망설임|DwAlH5SYXcwfUYp0
-base-uncertainty|불확실성|AuIy1vCKnI9k1csA
 base-misery|불행|k43qg5lnQIQ_yLn7
 base-indignation|분개|eDrO-eGEnvnPsJHt
 base-temptation|유혹|DC7mScTRK1sSod3X
-base-awe|경외감|qho9aFjFKOPiPlwI
+base-awe|경외감|zfLw5hCLJwxZ9oET
 base-emptiness|공허함|WEl_xVo9BGNPwP4h
 base-contentment|만족감|Mhb2gjFoHkN3h84b
 base-nostalgic|향수를 느끼는|Cd9Q4HxGEY0muISS
@@ -136,9 +128,9 @@ base-devastate|큰 충격을 주다|H8YscIUrNJXS4ogx
 base-disillusion|환멸을 느끼게 하다|-1KOBckATTBmmz59
 base-bewilder|어리둥절하게 하다|ch32uPLNBzmYwUNw
 base-empathize|공감하다|e5Tf_TPz5wKBT6nc
-base-overestimate|과대평가하다|M62w-A0z04uMk0RF
-base-disregard|무시하다|-n5By43x0-cEOasm
-base-misjudge|잘못 판단하다|b-eu4jw38juMrF0W
+base-overestimate|과대평가하다|_eJM1b7q7LKUbAVC
+base-disregard|무시하다|4yhlnLq5dVu9QM93
+base-misjudge|잘못 판단하다|8v4WRzqX4j8Ny8sO
 base-deceive|속이다|crvgR0GNimgROkN5
 base-applaud|박수를 보내다|oYvE-k08Dl6xPjzQ
 base-crave|간절히 원하다|3XiDfDmvULLtqk9G
@@ -152,9 +144,9 @@ base-overdue|기한이 지난|EUcVJETSz6HGV1Gn
 base-inclined|마음이 기우는|tEKuzdnbYfmaE6-4
 base-withdrawn|내성적인|2ln7cANHQfym_K88
 base-receptive|잘 받아들이는|7b4UzGSeQlc1aS75
-base-convict|유죄 판결을 받은 사람|zHqvWEUfgyHw-Gsn
+base-convict|유죄 판결을 받은 사람|FE-V22rI1MlaJ6bQ
 base-litigation|소송|R6dK0QrQx35JOzDU
-base-statute|성문법|5A2h5y6NsddgIqf0
+base-statute|성문법|ccF8WCLi6qTR6Lrm
 base-decree|법령|0SApOZu5TA252eDE
 base-motion|동의안|hx97E2V3gUMF0Mfu
 base-directive|지시|nKoM_WrQw7EM9hm2
@@ -165,7 +157,7 @@ base-conviction|유죄 판결|TJDktxbtl8awCkAx
 base-conviction|확신|chjO1VWT-Jp4W9Cs
 base-indictment|기소|Lz6IVwv_3YmSDoXh
 base-defamation|명예 훼손|tVC8sYvl7lItSUfR
-base-negligence|과실|J158YjT63y30cRnL
+base-negligence|과실|_I_OSz6HbRTs5gUI
 base-inheritance|상속|niS0DU6j5dP2jc3b
 base-mediation|중재|wgaCW0PyV-dBn30e
 base-advocate|옹호자|xrgn2s9b2iSzd9B5
@@ -177,11 +169,11 @@ base-indict|기소하다|TyxJm5onJoQG6rpe
 base-seize|압수하다|VailvhBLpKTQ9WU8
 base-confiscate|몰수하다|575mBTfkdZLLiFNh
 base-abolish|폐지하다|-0laPiZ4S4mhRVOf
-base-regulate|규제하다|RtXBYQkW3d3iBM2Q
+base-regulate|규제하다|oulfqN_OrJxvBUVi
 base-withhold|보류하다|Y4L6xGhuh4eUgowG
 base-mediate|중재하다|_ons9i9rei_TFN5L
 base-obstruct|방해하다|FV6H7Kbv5_iVcAXt
-base-statutory|법률로 정한|ymcdv6X6I6-yF6HZ
+base-statutory|법률로 정한|Z8VtmAwC-902G6Id
 base-arbitrary|자의적인|jzmJEq_3WgjrqOF8
 base-alleged|혐의를 받는|d0uOHI8NCHfFUh_p
 base-ratification|비준|zuFmiY2Oiw13HOeU
@@ -196,14 +188,14 @@ base-suffrage|참정권|J57EoLKLEGQ3ueRV
 base-dictator|독재자|g3hDOG5Jv2XP5RsI
 base-controversy|논쟁|rk-Cc9e6LtwMm7oP
 base-redistribute|재분배하다|GvbhI8uhbB-sVxBB
-base-interfere|간섭하다|K6GIEgKfjYZ_J0gc
+base-interfere|간섭하다|oe-qfT71oYTQoJh5
 base-preside|주재하다|URuPjTVVtLxI4u9v
 base-denounce|규탄하다|CwKn3jsEt-C0wZRd
 base-unanimous|만장일치의|-YSaD4gAuu3rv6yC
 base-authoritarian|권위주의적인|2mVCFXHo1r3uwxN9
 base-systemic|제도 전반에 걸친|vpJLbPCP9NiF16l-
 base-privileged|특권을 가진|mUt401O1RDRh751H
-base-liberation|해방|BTYy-4yxJiArAjJb
+base-liberation|해방|P1JOsqqxsl_22JVO
 base-complicity|공모|UuHf1pAiGjSlxWRj
 base-adherence|준수|SIOyHJD3CyDT49K9
 base-suppression|억압|-TbokLpReyRo39BL
@@ -214,11 +206,8 @@ base-impending|임박한|FwbPVXxpuPLoeK_u
 base-arbitrator|중재인|ivW_KgUiitqRQki5
 base-characterize|특징을 이루다|UT-_N5A6ROwXMuPD
 base-narrowly|간발의 차로|6tg6Tn6J1W5M0A9I
-base-ultimately|궁극적으로|w9Q_FPpnYiP5KoR3
 base-reportedly|전하는 바에 따르면|wU5PpphaJEOfwcys
-base-controversially|논란을 일으키며|iroI5ItQAWNjj7Ir
-base-apparently|보아하니|hF7aa0JPWsv8zs_k
-base-increasingly|점점 더|0PBrCi0Vj6rjCfKZ
+base-controversially|논란을 일으키며|J2dXoqHvTAz7xXlL
 base-fundamentally|근본적으로|kncX62NMQPsO1vRx
 base-standstill|정지|pK33zHRLyT4_Eb8i
 base-recount|재검표|I8OE8DeWvVhzBF-k
@@ -236,32 +225,29 @@ base-bond|채권|UqJcJlg8qmcCn9S-
 base-conglomerate|복합 기업|bRjHL_jV9daDJlcY
 base-suspension|정직|kK5JPhWSxsIoHVhv
 base-incompetence|무능|pJayOncJ8GzFX2Nk
-base-morale|사기|x1hIIbk-gZpNpepG
-base-hazard|위험 요소|YF5qFB-UBhOWgfjV
+base-morale|사기|Nvvg-EwN74Fa0jHW
 base-sustain|유지하다|8LVswY0v0VyIBXSg
 base-fluctuate|오르내리다|_UopbI-SHzG4US84
 base-accrue|쌓이다|5nQliqTznUqPgEoq
-base-refinance|대출을 갈아타다|foOmYJYwAOsQklsc
+base-refinance|대출을 갈아타다|74RasQrgnFuKeFyY
 base-thrive|번창하다|MuMpSBTR-vTo2-UL
 base-innovate|혁신하다|IcIjSQGrR8Ay50Bm
-base-steer|이끌다|Q9ts-b6agu6ddrls
+base-steer|이끌다|BALSbJLhXeI_27d3
 base-gross|공제 전의|cSzvzyFmGgSeIUNp
-base-accountable|책임이 있는|0mTNKTJAtD4rNIFq
+base-accountable|책임이 있는|faowQlbQ37h5jMd2
 base-integral|핵심적인|x5nYuh9kl8s5zbkX
-base-respective|각각의|sOA9djL_63g8zjh4
-base-short-term|단기적인|mYdcwJGcATwFDC9-
+base-respective|각각의|WUnHLJ5Y_ZoCJxzD
 base-negotiable|협상 가능한|rRFs0mTNuBFx5nDv
 base-compliant|규정을 준수하는|r6dqxPDJ3e0Qx_Gi
 base-rational|합리적인|Km-YHoAMzWk8t65w
 base-deliberate|의도적인|mJAZqXeA2B6iFJ6n
 base-adept|능숙한|SeQGuyu9v5krZWBC
 base-adoption|도입|2Chv6Hv86pVvCKwR
-base-anonymity|익명성|mB_Ov_eApzYwBzTU
-base-standardization|표준화|h1XwSDOBu0EqY6hT
+base-anonymity|익명성|DdYtOGBxkmN4qc9c
+base-standardization|표준화|l0p4egc519W2bvNY
 base-intrusion|침입|AzbEPwUEqxj2Xwq0
-base-traceable|추적 가능한|X8RGhLV96_NSpUfx
+base-traceable|추적 가능한|XXF8PwCHafGEkBLx
 base-incidental|부수적인|Tr_VRcQM-Up0SkM2
-base-unpredictable|예측할 수 없는|Qa79nzNY2HUZiXlb
 base-partially|부분적으로|E7WkYrPwps2nrGgS
 base-solstice|동지나 하지|TGdICfk2sTFPkU8a
 base-frigid|몹시 추운|zC90lu09EpmxJNLJ
@@ -270,7 +256,7 @@ base-thunderous|우레 같은|kzyYCuWeQZ5RPYLj
 base-estuary|강어귀|6MP_Z2cXoDrx5Avy
 base-headland|곶|aBuvLMR3M_g6LNg1
 base-ravine|깊은 골짜기|Q7B5eIiWZiqjJhfn
-base-peony|모란|VjVugykgfNdkT-Mr
+base-peony|모란|bN-2DsJWQl6hBgOw
 base-spruce|가문비나무|c1iUu9FUOvj-kq9K
 base-fir|전나무|c1q6Me0ZwnPg9bNx
 base-conifer|침엽수|1stQ_zZQl9AIervA
@@ -282,16 +268,16 @@ base-amphibian|양서류|Y6rGZNXDiib5FDUu
 base-trowel|모종삽|DbX1vQMl7Vwnq_BD
 base-hoe|괭이|H_RLc2pZkXRpCqQT
 base-pollinate|수분시키다|DO7CPfphIPPm0Hcs
-base-germinate|발아하다|AFH3ca-1qpQRBmty
+base-germinate|발아하다|SfF0RZKAXV2MN3M6
 base-decompose|분해되다|U5__6cLf_vwj7l11
-base-spew|내뿜다|2VTrP_bNCwMuTgwE
+base-spew|내뿜다|bUS7FAWyLnL7HJx5
 base-omnivore|잡식 동물|elS9Avok_hi4xUiP
-base-marsupial|유대류|fmHy1r8kZi0NplnQ
+base-marsupial|유대류|e9N-YsbYyRxKuRc-
 base-opossum|주머니쥐|J9tiQJipxBqtBS5G
 base-stirrup|등자|tqYF2y7R0-sxGjba
 base-stampede|떼 지어 내달림|8hSX-RSwrSuKYSfj
 base-snare|올가미|2T8dKELrbldOOHEV
-base-canine|개의|XXZVpuwJc_2tEpSg
-base-forage|먹이를 찾아다니다|MYOpASMW_xO_oZE7
+base-canine|개의|qb7_7IhjcPQLoysk
+base-forage|먹이를 찾아다니다|QUGbnliLOVb04XvT
 base-kernel|핵심|fZSi-u-Cd3-rNW_6
 base-polynomial|다항식|fM7-412flnKNw03e

@@ -10,7 +10,6 @@ base-magistrate|치안 판사|0|5anl6y
 base-solicitor|사무 변호사|0|19wyl87
 base-barrister|법정 변호사|0|1txr96b
 base-motion|신청|0|alt967
-base-misdemeanor|경범죄|0|ex6ty1
 base-felony|중범죄|0|4ib9mh
 base-precedent|선례|0|ke0xwr
 base-acquittal|무죄 판결|0|1lyomyo
@@ -73,27 +72,22 @@ base-dominant|지배적인|0|1sslm13
 base-symbolic|상징적인|0|2a1064
 base-oppressive|억압적인|0|3ov2jb
 base-ideological|이념적인|0|p73otv
-base-filibuster|의사진행 방해|0|i4m241
 base-austerity|긴축 정책|0|1rwrpv7
 base-humanitarian|인도주의자|0|1u6k0ol
 base-burden|부담|0|ht8qgc
 base-facilitator|진행자|0|1yy49yh
-base-incident|사건|0|swv2i9
 base-inefficiency|비효율|0|1lsajfi
 base-faction|파벌|0|ka2wji
 base-affiliation|소속|0|dsw7ip
 base-regulatory|규제의|0|ibrdjz
-base-proper|적절한|0|1jdwd6r
 base-vocal|목소리를 높이는|0|urbt0f
 base-adjacent|인접한|0|19ept5y
 base-politically|정치적으로|0|13zp9n7
-base-legally|법적으로|0|1hzb9n1
 base-collectively|집단으로|0|1xxkaok
 base-unanimously|만장일치로|0|oc8fze
 base-overwhelmingly|압도적으로|0|18qttlf
 base-allegedly|알려진 바에 따르면|0|d4cyai
 base-disproportionately|불균형하게|0|12ihb9y
-base-indirectly|간접적으로|0|1ygjv3b
 base-systematically|체계적으로|0|1x79lkh
 base-policing|치안 유지 활동|0|1wpi4jz
 base-proceedings|소송 절차|0|iz84iu
@@ -107,7 +101,6 @@ base-largely|대체로|0|1e8r1iz
 base-inevitably|불가피하게|0|1pjt8gh
 base-critically|비판적으로|0|1v3f5pt
 base-solely|오로지|0|13syw4d
-base-specifically|구체적으로|0|1wszwbj
 base-subsequently|그 후에|0|6x1i84
 base-potentially|잠재적으로|0|zieb6k
 base-consistently|일관되게|0|hmqovz
@@ -120,7 +113,6 @@ base-mistrust|불신|0|5y5e79
 base-reversal|번복|0|1939mud
 base-contender|경쟁자|0|15z6qxx
 base-rejection|거절|0|1hg2w79
-base-misunderstanding|오해|0|rf15p8
 base-addendum|추가 조항|0|bgmhgd
 base-royalty|저작권 사용료|0|tx8ysr
 base-liquidity|유동성|0|1p087rn
@@ -135,7 +127,6 @@ base-franchisee|가맹점주|0|15yfjny
 base-synergy|상승 효과|0|17ba5lk
 base-liaison|연락 담당자|0|r2xj4y
 base-favoritism|편애|0|2d19s0
-base-historian|역사학자|0|6bpeba
 base-workmanship|솜씨|0|10by9kf
 base-beneficiary|수혜자|0|q4n1ew
 base-outlay|지출액|0|r02swz
@@ -155,7 +146,6 @@ base-provisional|잠정적인|0|oqvgav
 base-foreseeable|예측할 수 있는|0|f8mbdq
 base-contractual|계약상의|0|18kohtm
 base-inconsistent|일관성 없는|0|12x13be
-base-sustainable|지속 가능한|0|j8xlea
 base-measurable|측정 가능한|0|x0ebq8
 base-existing|기존의|0|d6o3uw
 base-prosperous|번영하는|0|1isvjt2
@@ -168,7 +158,6 @@ base-variance|분산|0|1qj92lc
 base-obscure|가리다|0|vtlf82
 base-correlate|상관관계가 있다|0|ysxwva
 base-brittle|잘 부러지는|0|rhu40v
-base-meaningful|의미 있는|0|mqtzp8
 base-inherently|본질적으로|0|1228lcx
 base-cumulative|누적되는|0|h662oe
 base-precipitation|강수|0|1bh3pyt
@@ -203,4 +192,3 @@ base-lobby|로비하다|0|f88a0v
 base-vanity|허영심|0|t99235
 base-torque|회전력|0|1inlf6u
 base-smelter|제련소|0|c2273w
-base-logarithm|로그|0|dvylhc

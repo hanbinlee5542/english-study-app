@@ -1,11 +1,10 @@
-base-key|비결|JI9Sq7Ki4KqGG_jR
+base-key|비결|qSrRQKju1VUv5h1_
 base-take|차지하다|weNh6mx8HjVzHUk5
 base-lie|놓여 있다|rdAsLkTB9B8rceak
 base-dip|찍어 먹는 소스|1WoUaUS0YO_0Bvlw
 base-microwave|전자레인지|V4-sqZDc5Et2RObD
-base-peel|껍질|oU4OkayoLZcPYGBo
+base-peel|껍질|o1VfYJe6GkXT_kDW
 base-refund|환불하다|T2QlmpQp42ShAKyE
-base-method|방법|lZAUUsk4Oo5F43No
 base-description|설명|g8tBZngqffRoWnvK
 base-explanation|설명|gz65M9FIwmj8mcuR
 base-scale|규모|1SeQ_NT6vEWYoTem
@@ -13,17 +12,17 @@ base-apply|바르다|k_k9xhKjFLiqzb5h
 base-disagree|의견이 다르다|DCysE4c_t3rOCcIK
 base-accurate|정확한|POYqCoyU35SpiQnw
 base-logical|논리적인|1bSRH-8Y29Dnb_B9
-base-effective|효과적인|zvr5RXnkSEcShJQE
+base-effective|효과적인|0HJxQeDF9ERwqHvS
 base-trade|교환하다|J9g_MEtehY5LUg_s
 base-occupation|직업|ekRItFM5n02xx-6B
 base-require|요구하다|SCrjLz0t5NaEgC9z
 base-operate|운영하다|F4Eh4rHnZ7zXqOX7
 base-former|이전의|kdGZJZIcnkcc0PaJ
 base-resource|자원|k3ojTr0n8Gb-di0t
-base-bug|가벼운 질병|jH1f9276lp79yDHr
+base-bug|가벼운 질병|o_J43KF465gmu2nU
 base-reset|초기화|UMvNxZoKN9xgrwzx
 base-prevent|예방하다|VVf2VuYh-Aym7uhN
-base-palm|손바닥|8ZrEWP2lx7WpyZSb
+base-palm|손바닥|AkmAuxFuFdeZji2M
 base-treatment|치료|qK4WskjgN5fV0ZiW
 base-bleed|피가 나다|XCm_OPwZYQvvNHhj
 base-depressed|우울한|jhXBFeFNFBK59sqJ
@@ -34,7 +33,7 @@ base-clay|점토|jHyb_ABv14pmEfMS
 base-gasoline|휘발유|2QqY0im9SuM3UIGz
 base-moose|무스|tUHoF5ZSdhcbGJ2N
 base-rhino|코뿔소|wdng6y0hlIaU8QRm
-base-claw|발톱|hcIOz4j3MkATaD4n
+base-claw|발톱|QuaDikP7HgLfscuD
 base-cactus|선인장|A7B80XAMqvPHvc7R
 base-polar|극지의|JZMnFGncECPevILN
 base-damp|축축한|DRw2w2PWj_AS8wEg
@@ -76,34 +75,32 @@ base-downloadable|내려받을 수 있는|ntxLPc8z39ORHuPu
 base-multiple|다수의|JIFFoKEyt0JQKPVj
 base-residency|거주|AgQ7YPCbVqoX5oOo
 base-tolerance|관용|9EPcaPjZLV4Md5kK
-base-publicly|공개적으로|8V9TVZ6dNmuWBSW6
+base-publicly|공개적으로|8HdYKHhkzjfs5kT8
 base-lease|임대차 계약|udk6IH4ScVAPpKfC
 base-setup|준비|w2EaMzffJ_HRMScW
 base-blizzard|눈보라|BxxkX_USDXX8kpPr
 base-scorching|찌는 듯이 더운|q6LqB2dUA1dynPGM
-base-mudslide|산사태|qElQUz2U8s-v4Ofg
+base-mudslide|산사태|4wPjT7RngcG54gwa
 base-thorn|가시|AdJIIbmTG4fSa2Jl
-base-willow|버드나무|kY5j-iXelWxOYHMz
 base-firefly|반딧불이|6yLzqJsD-SDO4FLm
-base-hammock|해먹|y23LmSvQ5Hz7E-mA
-base-mow|잔디를 깎다|Q-LnRbUfoLH7VUH9
+base-hammock|해먹|-7PIgXLyEA4aTt1J
+base-mow|잔디를 깎다|t9T5jR4JowOt02lz
 base-shed|창고|viLk1bvZNh3myFV1
 base-rim|가장자리|ohkl-6Ur6OGwaisW
 base-whip|거품을 내다|BM8qcAbPjDi96krS
-base-marmalade|마멀레이드|NOtTppfx0c3eEX21
+base-marmalade|마멀레이드|mGHihK0aUB9nZchj
 base-cluttered|어수선한|XiRkTRrvpJuZRfQ0
 base-banister|계단 난간|bp7sruonIVRJDSoG
 base-ornament|장식품|GmJC60j4XHxE8K89
 base-rust|녹|_rjgDqGHGxdiLHHj
 base-frequency|빈도|e5M_5OA4gWSTUsDv
-base-brass|황동|qGlsuWi_ZpIhAftu
 base-twenties|20도대|rJFNUPJjvulI6QWy
 base-thirties|30도대|pM94JO7d4OUZAHD5
 base-eighties|80도대|3N0qQkw9nbmB788A
 base-beneath|~ 아래에|RZ5X7ohfg3AxPoxu
-base-poke|쑥 내밀다|PePNPKgGbmQes43_
-base-tilt|기울이다|bi6m470Seh389ruj
-base-timing|시기|IEXqQwRv-MQT9uad
+base-poke|쑥 내밀다|Jw7q8KZub5GwpTyN
+base-tilt|기울이다|8_MnxtnX-8c-ISXe
+base-timing|시기|2uIFFa24bzKGYuq2
 base-windowsill|창턱|WkDOUaoAuTqVZu9I
 base-woodcutter|나무꾼|4IGCRBWUog3yQ6sm
 base-gum|잇몸|yhde6wrgkeXdUwfu

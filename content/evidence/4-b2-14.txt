@@ -1,14 +1,14 @@
 base-measure|조치|D1cCHjRkUGxZmxsW
-base-seasoning|조미료|pL9doa3FiNs-7ZNg
-base-bland|싱거운|Rfe3_-LEdQR9aLvD
+base-seasoning|조미료|ZIvbU8ffEpTO2XuY
+base-bland|싱거운|yQi8s_43CgASczW_
 base-cost|잃게 하다|UMLtJT_rx1Rdnphw
 base-installment|할부금|d59Ot3ju12RwOMkq
 base-demand|수요|HlvsSFMXHcxpRXuo
 base-distribute|유통하다|8__tDCCvHzRABBTN
 base-drive|추진력|Ur2a-oCt1KXQDvgo
 base-transit|환승|ZwtyioSnLBooUpji
-base-prohibit|금지하다|W5wI2GogmT3XFhOW
-base-demonstrate|입증하다|UbpaNh-O7WsWUgwq
+base-prohibit|금지하다|FfPoMoF1_WmE4Mc1
+base-demonstrate|입증하다|jT3xtBd7mxEM787O
 base-capture|포착하다|lS5vxXls_0vS5r_m
 base-memorable|기억에 남는|vDm_D-RbKALqOucg
 base-standard|표준|HTYhlrIv8APB7y-J
@@ -17,11 +17,11 @@ base-scholar|학자|YiZ_JrZoRpKTvz5p
 base-quotation|인용|cC1fm1P2T9Zty3bx
 base-citation|인용|zniJUM-mA2WJ7dLS
 base-assume|가정하다|Y-RG80-ARJE38gKv
-base-indicate|나타내다|LVjR5y9rM5DYDZ-D
+base-indicate|나타내다|EWLQFhenCsZ2y0I7
 base-determine|결정하다|Zn5OG_LMJimOkDtp
 base-summarize|요약하다|PTB7QiP9DgYJe0Z4
 base-conclude|결론짓다|2p22kbW_B1hKdzTB
-base-significant|중요한|f0DgLJ54tb5csXF5
+base-significant|중요한|HgS1_xglvCu80BFj
 base-comprehensive|포괄적인|NDGxxOvJ2VgqnYoC
 base-theoretical|이론적인|-Hs3MQ3g4ujPSCHw
 base-contract|수축하다|ompxGZR2H9DW3QYm
@@ -35,7 +35,7 @@ base-productive|생산적인|wR1QqUiUkIXAsuMU
 base-accessibility|접근성|1gn1Ai1LLBFMpONf
 base-cell|셀|wZamZ2ZkmU9bzUGi
 base-remedy|치료법|pQyO9JWpHwmQwwTo
-base-obesity|비만|DIXKDR9IuAT5ZmIj
+base-obesity|비만|zQ2TBUmakH1w48Qg
 base-strengthen|강화하다|5LQq3_6_dsz1OJNn
 base-weaken|약해지다|uMgYe_gR_AogPDly
 base-loneliness|외로움|5Sb_5DK-kG1f5rwV
@@ -58,24 +58,22 @@ base-compelling|설득력 있는|0Sjgd7v7dcrMIJtB
 base-subtle|미묘한|cxGWKbeG2B4H_C3q
 base-retrospect|회고|JKSyK6Jbej-ZGT0i
 base-dismiss|일축하다|nCkc2QbiAiAPbM_w
-base-leverage|협상력|65CR0vNOC0M7NARw
-base-noncompliance|미준수|O0bfUe22XOFH-4c7
-base-status|지위|TWFmKg3zRyjebQH9
-base-programming|프로그래밍|edD3vSuC3nJi1DVY
-base-coding|코딩|kLQuqgGiF9Kj5Zx4
+base-leverage|협상력|WvrXPSTwATAnWakB
+base-status|지위|Ub7gmiz9yLdWB76C
+base-programming|프로그래밍|0rK5e1Mp5NyXjzzo
 base-instance|인스턴스|tDFfoxydUc2X8yYp
 base-compiler|컴파일러|aerhcOajyy9Zkefo
 base-runtime|실행 시간|WrrICzR20tPRdt2p
 base-regression|이전 문제의 재발|_liRV8Djfz8Q9DcJ
 base-calibrate|보정하다|9Wc1KW0-M_BSt5Z2
 base-digitize|디지털화하다|xsS2xUNg4Q_pHleX
-base-emulate|모방하다|BtCnIkk5tDXHKLZO
+base-emulate|모방하다|ysur6gr9FqCEclnj
 base-iterate|반복하다|U7TApNzjLnBHlp-5
 base-migrate|옮기다|7UrdqXmOuYWziFRp
-base-overload|과부하를 주다|g_24yF5iq7_rHfVD
+base-overload|과부하를 주다|HRlNxPBx_Pjx5hKo
 base-reconstruct|복원하다|FoolcKVfyZ8k92DX
 base-replicate|복제하다|q10GS6MJHmtV6gZi
-base-biometric|생체 인식의|2GIVEKpRGYh8_ucS
+base-biometric|생체 인식의|RID3no5nMP3lUCf3
 base-high-definition|고화질의|qzb01hdttCga1VrW
 base-multilingual|여러 언어를 사용하는|irHXI7LT3jViICIb
 base-optimal|최적의|P74fdJ6JvzeaMXNn
@@ -84,9 +82,9 @@ base-periodic|주기적인|abAw3DdtJE8IeI9N
 base-unstable|불안정한|Rnt1T1hBYWzlzpar
 base-remotely|원격으로|d71Gi2-YalP27o2D
 base-securely|안전하게|KZltziWlmqy0AIBV
-base-municipality|지방 자치 단체|4EkeKJ1BTMLbzD6k
-base-coalition|연립 정부|rkF8JWgFaZQt0_nz
-base-opposition|반대|p5MJ-AtCr_QuZUza
+base-municipality|지방 자치 단체|CVrM4KnJ1CfrwZAs
+base-coalition|연립 정부|HiUfRcNgubUGqVO5
+base-opposition|반대|c6Oc7srzbx4KYc1Y
 base-mandate|권한|Fp90aSaSos8Y9LPh
 base-nationalism|민족주의|qf2xpjEfid5QBDmr
 base-frontier|국경 지대|LwAnoM1wy2TqqRRv
@@ -119,24 +117,23 @@ base-publicize|알리다|rfJlYWuiLIqwibND
 base-rally|집회|H_23F6H8Xn9o_tsQ
 base-recess|휴회|L4Hfeo4LaPNey-bQ
 base-significantly|상당히|5hWQJb7P3IpRAv0w
-base-notably|특히|h1nD-5Tv1oy78Xpg
-base-strategist|전략가|MmI-NsS_IdmbmsG1
+base-notably|특히|KmxMYkqH8jPwNMx3
+base-strategist|전략가|xEvnTGsPkD9eIW85
 base-proofreader|교정자|okPVmxzRoYR5qC4i
 base-optician|안경사|JWnsyafQ15ldTItV
 base-simplify|단순화하다|lSAaNi2yIl6jMyXD
-base-latter|후자의|LkJBGBtSbuGsa29K
+base-latter|후자의|wPz5ouVPs_5NuxDo
 base-considerable|상당한|GWIDJi129U_FJbdW
 base-outstanding|뛰어난|tu1yb8tKhFMtrmZF
 base-annually|매년|Mey0tV9ozLKB4GnK
 base-quarterly|분기마다|N0HXOkRPc7coYFFN
 base-proportionally|비례하여|_Vh3VTcBcBqCsRgR
-base-category|범주|Kfy4Q-CQ0I6imo7D
-base-evaluation|평가|aHRf9bXV1Hdlgs0m
+base-evaluation|평가|894DAAmDsLrsNved
 base-taxable|과세 대상인|_ELXVDR13qtQ_zPI
 base-circulate|돌리다|6KOADpUhTE5OSW-G
 base-legacy|유산|EwNECIl-By2eZ9g0
 base-multiplayer|여러 명이 함께 하는|eXizatRi2NNDM1qH
-base-necessarily|반드시|CaVkMIH3IVIrLTlt
+base-necessarily|반드시|V0tBrlWXVJShvJHQ
 base-sleet|얼음 알갱이로 내리는 비|A2WNYzQl87MfTasT
 base-gale|강풍|tcJr9GHfNsxs0lcr
 base-whirlwind|회오리바람|dI_S0IouuWZ9q_04
@@ -152,10 +149,10 @@ base-barren|척박한|ZGzOO-PpmCeSiiC9
 base-daffodil|수선화|hZ0Z9b1oh324Kxsi
 base-fertilizer|비료|1to5F0NoKsWVFJC3
 base-irrigation|관개|Yd8O3OSegq6QPuvO
-base-gosling|새끼 거위|5tbZ-nWJiexqC_1p
-base-porcupine|호저|DG2M1L_RGQNdalHn
+base-gosling|새끼 거위|iWSIlRabvObkWgWn
+base-porcupine|호저|36884evwfYHRkI8A
 base-antelope|영양|ZtcVAKCmndVamBvG
 base-sealant|밀봉제|msaU8e98jEmEVbZa
 base-masonry|벽돌 공사|3uUIIcUvC5lalbFj
-base-quill|가시|htiKbewvPWy8IR3E
+base-quill|가시|XU3y0HVaAtkUs83a
 base-penmanship|글씨 쓰는 솜씨|FAzDiEm4L9NSMTfl

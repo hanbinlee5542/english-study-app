@@ -13,7 +13,6 @@ base-suit|적합하다|0|11yhlef
 base-credit|공로|0|1k73vyb
 base-purchase|구매|0|1i7pnrm
 base-fee|수수료|0|6fj4sn
-base-advertising|광고|0|1n2iy8a
 base-stock|재고|0|u9w24s
 base-review|검토하다|0|l3sakb
 base-promote|승진시키다|0|116g4cy
@@ -26,7 +25,6 @@ base-stopover|도중 체류|0|195qmnt
 base-approach|접근하다|0|1yfhsc7
 base-distant|먼|0|znibb1
 base-collection|수집|0|rheunl
-base-director|감독|0|j6vo28
 base-studio|작업실|0|cqjh1r
 base-script|대본|0|17ptfdu
 base-poetry|시|0|zdxvxt
@@ -138,7 +136,6 @@ base-resell|되팔다|0|1up80b
 base-undercut|더 싼 값에 팔다|0|cmg66n
 base-reorder|다시 주문하다|0|gccnz
 base-garment|의류|0|basuok
-base-seamstress|재봉사|0|pr3v35
 base-alteration|수선|0|1qyfy6c
 base-stitch|바늘땀|0|13oi6jw
 base-wrinkle|주름|0|lrtz0k
@@ -174,7 +171,6 @@ base-organized|정리를 잘하는|0|okacw0
 base-workweek|주당 근무 시간|0|iqtt28
 base-businesswoman|여성 기업인|0|4ubril
 base-workbench|작업대|0|1xvif8p
-base-appendix|부록|0|be30sh
 base-punctuation|문장 부호|0|1iytqtv
 base-correction|교정|0|12p2l06
 base-spoken|구어의|0|14dh6ci
@@ -192,11 +188,9 @@ base-firewood|땔감|0|1guk097
 base-houseplant|실내 화초|0|j2yvjz
 base-huddle|옹기종기 모이다|0|1jyp5on
 base-tusk|엄니|0|vthbuc
-base-cutlery|나이프와 포크류|0|hn46x0
 base-quart|쿼트|0|1madcw1
 base-clove|마늘 한 쪽|0|ndfoe9
 base-gulp|꿀꺽 삼키다|0|1o3ms5s
-base-leek|리크|0|1gq660s
 base-asparagus|아스파라거스|0|14ru47m
 base-diner|식사하는 손님|0|jxqbz0
 base-duplex|두 가구용 주택|0|1ya0owi
@@ -260,7 +254,6 @@ base-craving|강한 욕구|0|57zz4e
 base-mouthful|한입|0|13phf2c
 base-decaffeinated|카페인을 제거한|0|659sgv
 base-sirloin|등심|0|17upqih
-base-canola|카놀라|0|yebji6
 base-sweetener|감미료|0|18t6z1l
 base-sodium|나트륨|0|1c93bu7
 base-unclaimed|주인이 찾아가지 않은|0|1859ykb
@@ -271,7 +264,6 @@ base-underpass|지하도|0|19y1441
 base-trek|도보 여행|0|1prhqoc
 base-keepsake|기념품|0|1tpsuvg
 base-puncture|타이어 구멍|0|1q45i4c
-base-odometer|주행 거리계|0|15yk7f
 base-roadblock|도로 봉쇄|0|10vdnl0
 base-decelerate|감속하다|0|1bvn3lo
 base-rearview|뒤를 보는|0|l2omtj

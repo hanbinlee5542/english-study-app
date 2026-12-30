@@ -32,7 +32,7 @@ it('P02 covers every shared primary gloss without changing the original keys, ot
  expect(legacy.length).toBe(11737)
  expect(createHash('sha256').update(legacy.join('\n')).digest('hex')).toBe(
   '623d6066b99cfd9015d28db537676c07a69812d1068ba83d7f2f06816670d5b3')
- expect(senses.length).toBe(13288)
+ expect(senses.length).toBe(13402)
  const singleLegacy:string[]=[]
  let singleNew=0
  expect(rules.size).toBe(rows.length)
@@ -70,7 +70,7 @@ it('P02 covers every shared primary gloss without changing the original keys, ot
  expect(singleLegacy).toHaveLength(727)
  expect(createHash('sha256').update(singleLegacy.sort().join('\n')).digest('hex')).toBe(
   'bcd07692bdc3f012cc059ca3100080b75a5b3e0b17aaabc6c770b22f9a8ebb13')
- expect([grouped,reviewed,singleNew]).toEqual([1226,4455,971])
+ expect([grouped,reviewed,singleNew]).toEqual([1227,4515,1028])
  expect(reviewed).toBe(rows.length)
 })
 
@@ -105,7 +105,7 @@ it.each([false,true])('P02 checks every directed pair including explicit alterna
    if(approved)allowed++
   }
  }
- expect({pairs,allowed}).toEqual({pairs:3814,allowed:1493})
+ expect({pairs,allowed}).toEqual({pairs:3824,allowed:1498})
 })
 
 it('P02 separates other meanings and permits complete phrases only in the approved sense',()=>{

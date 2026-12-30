@@ -5,7 +5,6 @@ base-implication|함의|0|17wn8u1
 base-competence|역량|0|2r4d38
 base-executive|행정의|0|cj68nk
 base-distribution|유통|0|te3mve
-base-obligation|의무|0|mcyhqk
 base-milestone|주요 단계|0|1ynw28n
 base-benchmark|기준점|0|qcna4a
 base-delegate|대표|0|8elpkl
@@ -14,7 +13,6 @@ base-terminate|종료하다|0|5lawxv
 base-proactive|주도적인|0|9r0h6h
 base-retrieve|불러오다|0|12e35nt
 base-execute|실행하다|0|19qjazt
-base-eliminate|제거하다|0|x4puvj
 base-disrupt|중단시키다|0|r6a94l
 base-anesthesia|마취|0|wa6nlb
 base-partition|분할 영역|0|hh79mk
@@ -32,8 +30,6 @@ base-self-confident|자신감 있는|0|j8jv2r
 base-regretful|후회하는|0|1lvr7m8
 base-wary|조심하는|0|hx1x9p
 base-provoke|자극하다|0|hqtpv4
-base-vivid|생생한|0|1i5ku68
-base-jurisdiction|관할권|0|1a59075
 base-executor|유언 집행인|0|1etp5zi
 base-acquit|무죄를 선고하다|0|y9ee95
 base-procedural|절차상의|0|onhhsb

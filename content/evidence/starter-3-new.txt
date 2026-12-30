@@ -25,7 +25,7 @@ base-spread|빵에 발라 먹는 식품|CdRS43Ll0dp6VPJF
 base-cash|수표를 돈으로 바꾸다|QKHrU_-Z6cP9YHWL
 base-tight|빠듯한|7zDEodZOcSfjbWJM
 base-charge|외상으로 달아 놓다|lI6zZnCsEq2et8ia
-base-flight|계단 한 층|zUylcRyWxDgvZPQP
+base-flight|계단 한 층|-_6-rpEKMSUZy-hl
 base-sign|계약을 맺다|nYvFhtS9w1Zv7ruN
 base-drive|집 앞 진입로|SjOFbSQECAMYc4qP
 base-climb|오르막길|gb0dgiWknMFyYVsY
@@ -33,21 +33,21 @@ base-rest|기대어 놓다|yN8LZbGMPXnXm0jZ
 base-draw|커튼을 치다|eKm1Cxlp7AofbBY4
 base-print|정자로 쓰다|Y0l5XW595FfzfWZr
 base-school|전교생|93bil3ve7F1h6l9W
-base-study|유심히 살피다|Ibr1ngID-fS6Plr4
+base-study|유심히 살피다|I_InWIiSh0OeXoOf
 base-count|점수에 들어가다|8v6hK0PFu9LDurma
 base-count|중요하다|DBdIdqtSb-Vepy1o
 base-company|함께 있어 줌|syO_xYhsHhCZH8I-
 base-assistant|직책을 보좌하는|OEwrRvs7ds6lS7pc
 base-regular|단골손님|VVN02S6hoiq9Eq7B
 base-operate|수술하다|UiWuQ3DYTOFP2KqG
-base-post|울타리 기둥|IEx-_Rtwlp4rYYWu
+base-post|울타리 기둥|fUCu975FaFssw4QE
 base-press|옷을 다려 펴다|S-h_7DyMhvYZVv8X
 base-shoulder|갓길|rCT77NZylrTJsTtn
 base-fire|해고하다|BsMEhwlpViKWcnHq
-base-rich|맛이 진하고 묵직한|qX_s3HvLHluYREoq
+base-rich|맛이 진하고 묵직한|ckOKZEzBJnBzR21U
 base-fold|팔짱을 끼다|6SiRIZ75tezIc58t
 base-sharp|톡 쏘는|3bEZxk-J8aXYiGyL
-base-sharp|정각에|tmv-HQcd7jpRZQay
+base-sharp|정각에|7GEKgx9ar7v8cjOv
 base-volume|책 한 권|_hZZi0xKe5I6gAXJ
 base-opening|빈 일자리|etbo0XKsKh9R2QSF
 base-shovel|삽으로 치우다|2RWdVfbyp4-l3Ghi
@@ -60,14 +60,14 @@ base-anteater|개미핥기|xQ6pTzC-ld322DQK
 base-bumblebee|뒤영벌|JNvuFusq1CC3jkSg
 base-mailroom|우편물 관리실|HpBMjH6y3NWMYLzn
 base-daybreak|동틀 무렵|1DkbYTuL86j7NxZX
-base-icicle|고드름|q60cVmmx1OFhj6mk
+base-icicle|고드름|h7hZPvihVYRIaHa8
 base-lullaby|자장가|Qfnwe6K2-Cpj7rgJ
 base-cavity|충치|cRpUn8ijjOcYGrCs
 base-doze|깜빡 졸다|KsBk-gDUflBmERdF
 base-shrug|어깨를 으쓱하다|h9QAmDXVgL73fJf5
 base-sob|흐느끼다|T4_oeEYVpMNFlJjl
-base-ointment|연고|bv0s3QQwigI25OTC
-base-cubby|개인 사물함 칸|J-2hFHJGGj_TXtzU
+base-ointment|연고|xtdT1_5u0hWM6h5A
+base-cubby|개인 사물함 칸|5ga5WAUHc3ewKo5S
 base-cutout|오려 낸 모양|n2FQsLykecJdSKez
 base-cursive|필기체의|D4fCdGl1Uuc4pxAz
 base-pullover|머리로 꿰어 입는 스웨터|BYSN8OdJcnrXWo1h
@@ -97,7 +97,7 @@ base-vacationer|휴가객|O0UmGZQhMsYp_CfJ
 base-aircrew|비행기 승무원 전체|vC-Rm3oakj25BVNV
 base-outskirts|도시 외곽|Z5WLt6kKUNVDPwvP
 base-mitt|야구 글러브|wjIIhG4_2Oi7EDWm
-base-brainstorm|아이디어를 모으다|hTPRJhr8jWOJM4sK
+base-brainstorm|아이디어를 모으다|WWCgmVu1A0-L1jQr
 base-flatmate|아파트를 함께 쓰는 사람|qWDcoy6a7n24hjtg
 base-clutter|어질러 놓은 물건들|I7kMQiTCD6PvPcFZ
 base-laundromat|셀프 빨래방|_BerbB_ZAIIUf7z6
@@ -111,3 +111,42 @@ base-shoplifter|가게에서 물건을 훔치는 사람|fmwmLnNqGP9IncgH
 base-worn-out|닳아서 못 쓰게 된|9qQ8nD6Of95llPU1
 base-railcar|철도 차량|WKdJOyztV_i5oK92
 base-motorcyclist|오토바이 운전자|nxoFL1UKFJQG_f0A
+base-doodle|낙서하다|nyPxDyiFvNLg41MV
+base-dimple|보조개|K2Gdn9W8P9lY-Ii3
+base-glow|은은하게 빛나다|_2PepW8ttKXB907t
+base-breadbox|빵 보관함|tZLVQ-vCVcIEhOI0
+base-ballpark|야구장|ZES4R79L4StqJoi-
+base-airship|비행선|9kFWScMfoZVUXivP
+base-starship|별 사이를 여행하는 우주선|Xq101wNbGhZT2RSH
+base-kickball|발야구|11rYuDnAHXybaIOg
+base-playdate|아이들끼리 놀기로 한 약속|_ApGnyiVZt2S5Hqk
+base-cookout|야외에서 음식을 구워 먹는 모임|gaBsJTU-Vf29IPpt
+base-sleepyhead|잠꾸러기|PIQXwuWyynRDN3Bb
+base-catnap|짧은 낮잠|CiLtxCQ42w3JMppI
+base-moonbeam|한 줄기 달빛|0JyJJyuAjQMCY79E
+base-anthill|개미가 쌓은 흙더미|NTHMYMaccV0CJO7M
+base-birdseed|새에게 주는 모이용 씨앗|Is7oZfoOgF8R5MCE
+base-flagpole|깃대|4SsLS01fuLaMjBMM
+base-sheepdog|양을 모는 개|czJ-Iw7ssA_Cc8CW
+base-houseboat|집으로 쓰는 배|JMHroa31la1YyNsa
+base-wobbly|흔들거리는|7VYHw_6KAV9sngOk
+base-cuddly|꼭 안고 싶을 만큼 포근한|vcPv2C08EsfLsB8y
+base-snip|가위로 싹둑 자르다|E-a3DGEs2phrKZCS
+base-chatter|재잘거리다|CaA_OUu3u-OLMPgK
+base-thumbprint|엄지손가락 지문|FeZ_G3YpuizUYSMh
+base-honeycomb|육각형 칸이 모인 벌집판|oApAMHJTihaiQ7bq
+base-blush|얼굴을 붉히다|ez5KGNaIBgcw_qXW
+base-glance|힐끗 보다|WSOUB-LB5_jHE5V_
+base-gaze|한동안 가만히 바라보다|_yW05wAyJPDIOH0o
+base-gasp|숨을 헉 들이쉬다|96srUvKWKqh6UQAu
+base-tiptoe|발끝으로 살금살금 걷다|mR7lE6AzOXd8Zfga
+base-mixture|섞어 만든 혼합물|GfZ0VfO9703odHhl
+base-unlike|~와 달리|5iS08lpOG_TDhnXL
+base-meanwhile|그사이에|tXfdj6TEw8LzIsVP
+base-basically|기본적으로|Ilxfgkbbd2X6XU1V
+base-totally|완전히|uL5HsLd1tFYHotCF
+base-reality|현실|3Z6pKy8ArMSc56zk
+base-imaginary|상상 속의|neDDoHnfBSJkCD8v
+base-naturally|자연스럽게|U5-LWMtig-7-H1VQ
+base-chemical|화학 물질|SwkvWntb2jtKdxnn
+base-therefore|그러므로|hLclgagf1k6nFLtO

@@ -1,4 +1,3 @@
-base-nod|고개를 끄덕이다|4yzRqrYa9N_05HW0
 base-exhausted|기진맥진한|w5scD-dwZSTHpSGL
 base-overwhelmed|압도된|INNsQ7XaU4h8VXYU
 base-optimistic|낙관적인|fC_n3epuhwNkYrJY
@@ -13,8 +12,7 @@ base-charming|매력적인|uECOg1PNU-e7JRdx
 base-outgoing|사교적인|YR0W0qsm57lz_j8L
 base-arrogant|오만한|YK-FFY0NsmkblgxU
 base-cruel|잔인한|UXJEZh1G7NUnwNpS
-base-emotional|감정적인|cgvKu4Vgi2uaWyHV
-base-romantic|낭만적인|HBeJ1GSL7pbyayBG
+base-emotional|감정적인|gV_SicjE0eN_apGm
 base-as|비록 이지만|Kh2AoLamzEPJ0Op_
 base-bear|부담하다|LgJE2dIARWOFb0fk
 base-bear|지니다|EXAvCjMbIuuNyiP6
@@ -22,7 +20,7 @@ base-root|근|zaly0cR2o5t4HjWs
 base-litter|한배의 새끼|HrMjXzK2IXkXMa9T
 base-association|연관성|0P9_WqOx0IdnPD50
 base-state|명시하다|W0z1dcS0uN-vwpRc
-base-risk|위험을 감수하다|oAGqcwZpxrGp5ap5
+base-risk|위험을 감수하다|iNW6NPQOG3MWRS6l
 base-suspect|의심하다|gyVBbCIjyUFyvFMk
 base-priest|제사장|C-IfOlOjJw4jXmpb
 base-frame|표현하다|OjBtnIx-sej_z20_
@@ -34,7 +32,7 @@ base-assertiveness|자기주장이 분명한 태도|Np1_failNbDtPxNt
 base-consent|동의하다|9X-774QwNC0gNXqL
 base-repel|밀어내다|R30n8pxwKfui9chr
 base-withstand|견디다|u8Gp3-Kk4jRCHMnl
-base-axis|축|6_fSlBCsojlmprN1
+base-axis|축|EF3sJnezJfq8S-cA
 base-unacceptable|받아들일 수 없는|lZm6-wHOVY17KqV9
 base-column|기둥|gqAZi4tnWCrMd1LN
 base-walkability|보행 편의성|w3HHlTgeH3NJtjJy
@@ -52,13 +50,10 @@ base-fitting|알맞은|2iwM6UrnO96AEGHh
 base-merchandising|상품 기획|pxnLYmwFAHBMUoYY
 base-endorsement|홍보 모델 활동|Y1CCotUUPZ4rzMY0
 base-exemption|면제|5itSJrZLUG8WJoFp
-base-counteroffer|역제안|kvoOplThZC8w308r
-base-concession|양보|aIQsSSkXUspuD49Q
-base-depreciation|가치 하락|HO1wwTotuuSm767e
+base-counteroffer|역제안|mDgefZ-DXP7Oz7sZ
+base-concession|양보|t_UuoZQkCV3E-RiT
 base-scarcity|희소성|PRJq7ejAAklQFM7t
 base-overhead|간접비|gWZn_VPAkr711Tx0
-base-restitution|배상|0KkP7eNGJ2pQD6Yk
-base-misrepresentation|허위 진술|5lvvGdFzKxIKipis
 base-exorbitant|터무니없이 비싼|NGUzgX9yH2haJS2t
 base-prohibitive|너무 비싸서 엄두가 안 나는|4uBDZC4O9lZwOJ3H
 base-deceptive|속이는|PXHG7a-ZR_rmgt21
@@ -71,31 +66,30 @@ base-command|구사력|0_ZsJImLrd4pBw_a
 base-administrator|관리자|o-p67Dw6X0qiUQV6
 base-syntax|구문|hYH5nigQR-erdWKw
 base-constant|상수|Z7s5cFHoIe596c5y
-base-integer|정수|wm61sMldoD2jXFil
-base-decimal|소수|zbLfkhkjQ2ov3tHr
+base-integer|정수|i3nK8bD7Dc3aLuvz
 base-attribute|속성|zg7tQC8DSaowY5LO
 base-debugger|디버거|nIWwHxRVV3QpuSD8
 base-query|질의|E-zlI4-I1GEf4qfU
-base-schema|구조 정의|J-Mz9N4YuU5_VqCp
+base-schema|구조 정의|WWR6xnC3icWI7jD7
 base-index|색인|oVLRMscqCUKGw2qa
 base-cluster|군집|XoXsHU-bHeyWOiNl
 base-node|노드|mw86Wi_PiSYY4Onp
-base-pipeline|처리 단계|QWetWO-FQp96DHPX
+base-pipeline|처리 단계|WouzhWqBNj9UwcJz
 base-default|기본 설정|hv1RjXMX0rZunkET
-base-validation|유효성 검사|vF513OjM7Pv4OGsY
-base-migration|이전|NOxPqP3u0KJLgZkd
-base-roadmap|단계별 계획|2GD3IIj5dSwl9c_w
+base-validation|유효성 검사|r8vCCl4A80CojTcu
+base-migration|이전|1WC6wTwKGNtUi5SY
+base-roadmap|단계별 계획|hSg0Mrb6wHF806jU
 base-collapse|붕괴|VRqddxkkOiNZCG27
 base-corrupt|부패한|AbSL7puBkNVaBxQF
 base-extract|발췌문|ZJq7IMjYCNAcQNd_
-base-compute|계산하다|90Sp_7BVqIYtq1rr
+base-compute|계산하다|7qjemFTVR13uo8QQ
 base-debug|오류를 찾아 고치다|Of4jbwweYDxujCvl
 base-differentiate|구별하다|sA56syONkw2Ei8Gz
-base-enhance|향상시키다|-hnwjnssEQxqMdTJ
-base-outperform|능가하다|4OSyR_owhM0Ef2zK
+base-enhance|향상시키다|qg0Eo7dNgEGXln8h
+base-outperform|능가하다|lJ7oEDYJdMt4EZv_
 base-reconcile|조정하다|1Or60rB-jLsQxet6
 base-refine|개선하다|L_5zDAIWt7wOZe4J
-base-suspend|중단하다|AZ6oD-jQMcmpaKrh
+base-suspend|중단하다|jBCx59ilGabu5Y-s
 base-trace|추적하다|MbAr1VCXqSzTgM1h
 base-adaptive|적응형의|86DA5UnYJXHRioLE
 base-continuous|연속적인|LH05xFgkx4lT25dj
@@ -109,19 +103,18 @@ base-indirect|간접적인|378nWQO6on89Y-8x
 base-miniature|아주 작은|lBhxVeWzmhN-hIsG
 base-open-source|오픈 소스의|bbYrVUHrB0T5uGOi
 base-optical|광학의|oO2q7PYzYuWyYEuw
-base-primary|주요한|dNHQ8Ug-GnYLa1jX
+base-primary|주요한|Z-Sc9ET88grJjME4
 base-programmable|프로그래밍이 가능한|l7rqD2KQy0Na8OMw
-base-read-only|읽기 전용의|gqooTHqaKQBjn8tS
+base-read-only|읽기 전용의|EH187RcOwx3Z_XIb
 base-statistical|통계의|mgH4INn3erPWlYBP
-base-unwanted|원치 않는|ZLgqc2p0Pgb4E2hj
+base-unwanted|원치 않는|6M2l_ChnqoMZ7L0A
 base-vertical|수직의|VpzFa0bv7e9_oAiE
-base-automatically|자동으로|kASYgLyCuIjjTZC-
 base-digitally|디지털 방식으로|qevuvGqgp8yIa1Nt
 base-electronically|전자적으로|MvTKbqaRRdHqXvVy
 base-accurately|정확하게|DI90O3i4KDmjPrVQ
 base-efficiently|효율적으로|0tqqrkZi640rzdkf
-base-effectively|효과적으로|kRPseXWBiIMxjnaz
-base-independently|독립적으로|VdS8HWiEM_R8r1RO
+base-effectively|효과적으로|cfIQ7wv4D8EFfrH-
+base-independently|독립적으로|DJq5OOCON6Y7NHfq
 base-initially|처음에|ciKARgQTlIahJ_Wn
 base-instantly|즉시|Rujd8_ZyEsuR8cO2
 base-randomly|무작위로|n-eg0XHm220EcL7d
@@ -136,10 +129,10 @@ base-presidency|대통령직|lCpxy6L1GyVtJfW8
 base-diplomacy|외교|JriY4UEJED9Cbjgp
 base-treaty|조약|J2hDLY5b3YZ2uQ4B
 base-alliance|동맹|PcbUYc-xo594SGKr
-base-chamber|의회|wMSOAAO1ZiNR6X_k
-base-assembly|조립|j0VCnG32aFdB2xaH
-base-agency|기관|DvR54UIU_9iKCWqc
-base-administration|행정부|YjgTsleG4FKIICuk
+base-chamber|의회|a2p3sbPPnf8o-p-M
+base-assembly|조립|jnp8jIn232RPlIrS
+base-agency|기관|XSdDx3ZocvFuZMt_
+base-administration|행정부|5w3h0gy3S1eR7-hF
 base-bureau|부서|WArMQrJ9Fz21qJ7t
 base-bureaucracy|관료제|_SkhXQwEtiu-jsE3
 base-monarchy|군주제|sEXSIVXz1mzQSXme
@@ -170,7 +163,7 @@ base-annoyance|짜증|S5ORXm-_GJhvFTqg
 base-impatience|조급함|lgUD5rJndk7wjecE
 base-homesick|향수병에 걸린|2JUxzDo-JofGqp_d
 base-affectionate|다정한|lfsEHpQJvLZO5p4l
-base-overwhelming|압도적인|M5CavFfPz3po5hdg
+base-overwhelming|압도적인|J2idverVxkv4xJcf
 base-satisfying|만족스러운|AdIvqalcC7NyaEVb
 base-heartwarming|마음이 따뜻해지는|R_F19kFepC5JQSTY
 base-hesitant|망설이는|GzGRluRF-Aw8A8ET
@@ -184,16 +177,14 @@ base-absolutely|전적으로|qxAYoYbrHtoVllV8
 base-terribly|몹시|hTgX3ObXTLyirWzj
 base-highly|대단히|JmVVjPZSYHPGCVt9
 base-personally|개인적으로|wE-FUBPoJEkFC86A
-base-regrettably|유감스럽게도|iYkmSI8J4IDHScX2
+base-regrettably|유감스럽게도|zMOnJqaiB_kBLAvA
 base-oddly|이상하게도|zk60xmtTAOOORAnx
-base-strongly|강하게|jrgd6NO6frd0DV5n
-base-deliberately|일부러|3jGzEOsueoID1bsI
-base-slightly|약간|dh-hNv-kdN8qYMz_
-base-somewhat|다소|nE3K8j3cCZZZHtSH
+base-deliberately|일부러|JbsUpBOBdn54yTup
+base-somewhat|다소|-IhK-UfiBx4ymDAH
 base-gladly|기꺼이|5q8i1wO7Y-lTb578
 base-respectfully|정중하게|Do0GvkDTOUFOMqGF
 base-confidently|자신 있게|hUXFhG0zA180_fEj
-base-unwillingly|마지못해|Uv5u5jk7myXxFiOw
+base-unwillingly|마지못해|zMukEzYLlfR3nLLM
 base-similarly|비슷하게|WJ952lk0OQv9Slcn
 base-legislation|법률|BXqGLMJUKzeBE1fj
 base-demonstration|시위|Sl__G6o6ikllWs3M
@@ -218,7 +209,7 @@ base-violation|위반|Dbh8TlMKufu-3UpH
 base-corruption|부패|kixzCHB9fV0s7_kV
 base-investigation|조사|due10X7v6UJiwHLU
 base-objection|이의|Waw2hJ15VMxYD8Nr
-base-harassment|괴롭힘|EYhIRTiSV_qTdOR9
+base-harassment|괴롭힘|VQUBcYQ8F-iGL3JP
 base-hostage|인질|100VBa69fkPwmWXc
 base-kidnapping|납치|lQjgX7PyxViFzL-1
 base-bribery|뇌물 수수|65GOlpq-oXzXUIK1
@@ -237,5 +228,5 @@ base-constitutional|헌법의|kZcljiKKCz0UwcD1
 base-anonymous|익명의|MXuKUOzq1BMoCmuU
 base-controversial|논란이 많은|kE9OUpH1jn25fmSv
 base-census|인구 조사|0UsWMOgxSoiQYC0d
-base-allegiance|충성|wAEtG29ztHW3ve0u
+base-allegiance|충성|b47oLajHtAOs2kuw
 base-zoning|용도 지역 지정|rTnQH-5qgtXWWlz7

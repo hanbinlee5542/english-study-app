@@ -2,15 +2,12 @@
 @6
 base-ubiquitous|어디에나 있는|0|1q0at5p
 base-conjecture|추측|0|1un6r5m
-base-nuance|미묘한 차이|0|ukpulb
-base-analogy|유추|0|va6eam
 base-axiom|공리|0|1atjdxc
 base-salient|두드러진|0|fsajvq
 base-arbitration|중재|0|141856s
 base-remuneration|보수|0|ew1zd9
 base-indemnity|배상|0|1fkko37
 base-redundancy|중복성|0|10pvc28
-base-portfolio|포트폴리오|0|67mpaw
 base-stipulation|조항|0|1poa242
 base-impasse|교착 상태|0|qy8qzd
 base-relinquish|포기하다|0|dn5ub0
@@ -20,7 +17,6 @@ base-iteration|반복|0|1ciixv1
 base-incremental|점진적인|0|tdok4u
 base-scalable|확장 가능한|0|11oj29x
 base-pallor|창백함|0|1jpc8n5
-base-placebo|위약|0|1aanmbv
 base-resuscitation|소생술|0|1awu7mu
 base-aggravate|악화시키다|0|1x47toa
 base-debilitate|쇠약하게 만들다|0|v23q7p
@@ -93,7 +89,6 @@ base-escalate|확대되다|0|1kb7qx0
 base-adjourn|휴회하다|0|2nrtii
 base-denunciation|공개적인 비난|0|19tlxee
 base-compulsion|강제|0|8vgynm
-base-contradiction|모순|0|1mmo6ze
 base-complicit|공모한|0|t0k690
 base-acumen|통찰력|0|1jhbh8
 base-turnaround|실적 회복|0|v7ajv7
@@ -103,7 +98,6 @@ base-divestiture|자산 처분|0|1cnv9xe
 base-divest|처분하다|0|awgiku
 base-disburse|지출하다|0|1ktjk6d
 base-foreclose|담보권을 행사하다|0|2uooca
-base-downsize|규모를 줄이다|0|pmgcqm
 base-negligible|무시할 만한|0|jdyrwm
 base-precarious|불안정한|0|1vk4h0x
 base-fledgling|신생의|0|7cwz5d

@@ -24,8 +24,8 @@ it('counts each validated sense or sentence once across all eight levels',()=>{
  const entries=baseItems.flatMap(item=>(item.senses??[item]).map(s=>inSense(item,s.ko)))
  expect(entries.length).toBe(receipts.size)
  expect(entries.filter(i=>materialState(i)!=='verified'||receipts.get(unitKey(i))?.stamp!==contentStamp(i))).toHaveLength(0)
- expect(counts[0]).toEqual([915,1584,2975,2782,1844,1008,343])
- expect(counts.flat().reduce((n,total)=>n+total,0)).toBe(44760)
+ expect(counts[0]).toEqual([773,1511,2986,3095,1863,1011,326])
+ expect(counts.flat().reduce((n,total)=>n+total,0)).toBe(44874)
  expect(stages[0].current.areas.map(s=>s.skill)).toEqual([0,1,2])
  expect(stages.map(s=>s.grade)).toEqual([0,0,0,0,1,1,1,1])
  for(const stage of stages){
@@ -39,7 +39,7 @@ it('counts each validated sense or sentence once across all eight levels',()=>{
 
 const allWords=[...stages[0].current.units.values()]
 const oldGrade=(i:Item)=>i.priorGrade===undefined?i.grade:i.priorGrade
-const words=allWords.filter(i=>oldGrade(i)===0)
+const words=stages[0].records.flatMap(r=>[...r.units.values()]).filter(i=>oldGrade(i)===0)
 const previousA1=stages[0].records.flatMap(r=>[...r.units.values()].filter(i=>oldGrade(i)===1))
 const phrases=[...stages[1].current.units.values()]
 const nextWords=[...stages[0].records[1].units.values()]
@@ -70,7 +70,8 @@ it('FB-006 replays 264/264 with zero speech or poor speech, without lowering the
  for(const entries of [noVoice,spoken]){
   const progress=practised(entries)
   const state=promotionFor(baseItems,progress,1)
-  expect(state.records[0].seen.size).toBe(264)
+  expect(state.records[0].priorSeen).toBe(264)
+  expect(state.records[0].seen.size).toBe(251)
   expect(state.grade).toBe(1)
   expect(state.records[0].areas.map(a=>a.skill)).toEqual([0,1,2])
   expect(progress.all).toEqual(entries)
@@ -143,8 +144,9 @@ it('a chosen starting grade advances each level from its own history, independen
  for(const assessed of [0,5]){
   const course=promotionFor(baseItems,first,1,assessed,0)
   expect(course).toMatchObject({selected:0,start:0,grade:1,manual:true,advanced:true,automaticGrade:assessed===0?1:5})
-  expect(course.records[0].seen.size).toBe(264)
-  expect(course.current.seen.size).toBe(0)
+  expect(course.records[0].priorSeen).toBe(264)
+  expect(course.records[0].seen.size).toBe(251)
+  expect(course.current.seen.size).toBe(13)
   expect(promotionFor(baseItems,first,2,assessed,0).grade).toBe(0)
   expect(promotionFor(baseItems,first,1,assessed,null).grade).toBe(course.automaticGrade)
  }
@@ -168,7 +170,8 @@ it('requires all 264 senses and 95% separately in every required area, ignoring 
  const stillMissing=[...trials,mark(last,'speak',{retry:1}),mark(last,'speak',{assessment:true}),
    mark(last,'speak',{result:'self',selfOK:true}),mark(words[0],'listen'),mark(last,'speak',{qid:trials[0].qid})]
  const incomplete=promotionFor(baseItems,practised(stillMissing),1).current
- expect(incomplete.seen.size).toBe(263)
+ expect(incomplete.priorSeen).toBe(263)
+ expect(incomplete.seen.size).toBe(251)
  expect(incomplete.areas.every(a=>a.latest.size>=20&&a.correct===a.latest.size)).toBe(true)
  expect(incomplete.areas.some(a=>!meetsTarget(a))).toBe(true)
  expect(incomplete.passedAt).toBeUndefined()
@@ -176,7 +179,7 @@ it('requires all 264 senses and 95% separately in every required area, ignoring 
  for(let i=0;i<4;i++)all[i*4+2].hint=true
  const state=promotionFor(baseItems,practised(all),1)
  expect(state.grade).toBe(0)
- expect(state.current.areas.map(a=>a.correct)).toEqual([66,66,62])
+ expect(state.current.areas.map(a=>a.correct)).toEqual([63,63,59])
  expect(rateText(62,66)).toBe('93.9%')
  expect(rateText(8999,10000)).toBe('89.9%')
  expect(rateText(9499,10000)).toBe('95%')
@@ -184,14 +187,14 @@ it('requires all 264 senses and 95% separately in every required area, ignoring 
  expect(choose(all,{focus:'boost'}).rows.slice(0,4).map(r=>r.type)).toEqual(Array(4).fill('listen'))
  const improved=promotionFor(baseItems,practised([...all,mark(words[2],'listen')]),1)
  expect(improved.grade).toBe(1)
- expect(improved.records[0].areas[2].correct).toBe(63)
+ expect(improved.records[0].areas[2].correct).toBe(60)
 })
 
 it('a later independent answer replaces the score, not the error history or an earned grade',()=>{
  const entries=round(3)
  const scores=practised(entries)
  const wordsOnly=promotionFor(baseItems,scores,1)
- expect(wordsOnly.records[0].areas.map(a=>[a.correct,a.latest.size])).toEqual(Array(3).fill([63,66]))
+ expect(wordsOnly.records[0].areas.map(a=>[a.correct,a.latest.size])).toEqual(Array(3).fill([60,63]))
  expect(wordsOnly.grade).toBe(1)
  expect(promotionFor(baseItems,scores,2).grade).toBe(0)
  expect(promotionFor(baseItems,scores,3).grade).toBe(0)
@@ -202,7 +205,7 @@ it('a later independent answer replaces the score, not the error history or an e
  const both=practised(next)
  const paid=promotionFor(baseItems,both,1)
  expect(paid.grade).toBe(1)
- expect(paid.records[0].areas[0].correct).toBe(62)
+ expect(paid.records[0].areas[0].correct).toBe(59)
  expect(paid.records[0].errors.get(unitKey(words[0]))?.get(0)?.result).toBe('wrong')
  expect(promotionFor(baseItems,both,2).grade).toBe(1)
  expect(promotionFor(baseItems,both,3).grade).toBe(0)
@@ -212,7 +215,7 @@ it('requires 20 distinct evaluations per available area and stops at the final g
  const completed=round(0,264).map(a=>({...a,type:'spelling' as const}))
  const state=promotionFor(baseItems,practised(completed),1)
  expect(state.grade).toBe(0)
- expect(state.current.areas.map(s=>s.latest.size)).toEqual([0,264,0])
+ expect(state.current.areas.map(s=>s.latest.size)).toEqual([0,251,0])
  const fewer=stages[1].records[6]
  const attempts:Attempt[]=[]
  for(const item of fewer.units.values())for(const type of ['choice','spelling','listen','speak','order'] as const)attempts.push(mark(item,type))
@@ -410,5 +413,5 @@ it('can deal every verified meaning and sentence exactly once across all 56 stag
    total+=unique.size
   }
  }
- expect(total).toBe(44760)
+ expect(total).toBe(44874)
 },30000)

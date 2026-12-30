@@ -6,7 +6,6 @@ base-connection|관계|w8RXjso-w5sF7ahw
 base-harbor|항구|LQkMBeyMEZ_rruFc
 base-request|요청하다|XCJD93NxeDp6LjKX
 base-wander|돌아다니다|ejpTWW9d8carp2iJ
-base-ability|능력|LnrcYuUJ0Ls7MzL4
 base-publish|게시하다|m0UkxRCN_kcTTlpT
 base-term|용어|Uo6FbeKPT43xf5ur
 base-present|현재의|2VLuVcZGaMmu6RNB
@@ -36,18 +35,17 @@ base-navy|해군|xtPqZLX7mJ0Lc4Dt
 base-robbery|강도 사건|A6FxAUXrns1phiU_
 base-robber|강도|7xhGkAz23n7_whcX
 base-relation|관계|R28DfVX_b1NLpRhV
-base-adulthood|성인기|X7IsMcBrwsKYXCCC
+base-adulthood|성인기|OLYMHzRU2VTe5DnW
 base-ungrateful|감사할 줄 모르는|_Pv6MiqLD7bi02Z0
-base-devote|바치다|QL8P0iGpa2sE44k4
-base-panel|조작판|RBDN17qZmTCCopHP
+base-devote|바치다|HBIN9kW2ilmXHqSJ
+base-panel|조작판|Xqy42IRZbGhWXBYJ
 base-visibility|공개 범위|nSkdTyjNd29qzlTV
 base-prompt|지시문|Ctx46TrBcAFNY5vD
-base-protected|보호된|5Y-eUpVo7tneaIFV
+base-protected|보호된|O8HzERHkWttRbpKz
 base-bore|지루한 사람|MloOBb0jmOfxTGYp
 base-trainee|연수생|unmZiOU3ECF0iPQX
 base-unreliable|믿을 수 없는|P6fjXSgSvnqQwptg
 base-riverbank|강둑|stUvwGZPLLk-2ZQj
-base-boulder|큰 바위|-bO82_-yO-CSDdj0
 base-lean|기대다|ufZ-l8TWEF5f-fmz
 base-swarm|무리|LYn5G6L0C1tGMw6x
 base-kicker|공을 차는 선수|5X0giUaD3od5x0z7

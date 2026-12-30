@@ -68,7 +68,6 @@ base-tide|조수|0|1nvcoix
 base-depth|깊이|0|1r6a2j0
 base-pathway|작은 길|0|ver3q6
 base-creature|생물|0|1vdtl8v
-base-koala|코알라|0|1dd3omh
 base-alligator|앨리게이터|0|181rdt8
 base-squid|오징어|0|15nxorq
 base-ladybug|무당벌레|0|18pfwd5
@@ -76,7 +75,6 @@ base-moss|이끼|0|3vq0nf
 base-orchard|과수원|0|1pnced
 base-log|일지|0|1p70n5t
 base-vary|달라지다|0|z1rv5d
-base-attack|공격|0|abkdzv
 base-western|서쪽의|0|19aj52e
 base-pure|순수한|0|1iyfe2a
 base-enormous|막대한|0|v1n9v
@@ -236,7 +234,6 @@ base-baton|배턴|0|13tgvhu
 base-paddleboard|패들보드|0|9w3j6z
 base-repetition|반복|0|1ddvgx4
 base-classwork|수업 중 과제|0|4fg053
-base-protractor|각도기|0|1jn6wz7
 base-semicircle|반원|0|d02ed4
 base-prefix|접두사|0|xi0kbu
 base-core|핵심|0|16u73i8
@@ -246,9 +243,7 @@ base-prawn|새우|0|h5mjus
 base-meatloaf|미트로프|0|1o98qe1
 base-tableware|식기|0|1ndvi08
 base-unattended|방치된|0|1cmutx2
-base-airborne|비행 중인|0|15tcgxf
 base-downgrade|등급을 낮추다|0|xa6mbz
-base-gratuity|팁|0|1qp1ebx
 base-turnstile|회전식 개찰구|0|5siceo
 base-drop-off|내려 주는 곳|0|18ylgvs
 base-duration|지속 시간|0|2a8x4r

@@ -14,7 +14,7 @@ base-set|정하다|YVqjbxPLEFA3v-tx
 base-flow|흐르다|-DYWAmKJaW-PSmgY
 base-recycle|재활용하다|nXZAcJVv9bHG4cfR
 base-pollute|오염시키다|L4d6fi1YP8KSkcl9
-base-destroy|파괴하다|RV6V4EHS3dpt6yYy
+base-destroy|파괴하다|Yj_YCAfvvHhEtsAA
 base-iron|다리미|zNN95-4tBOXDdx_a
 base-iron|다림질하다|AieKVmMRWucrkAK5
 base-living|생계|m-mjLYyuQvh5HhDG
@@ -27,8 +27,8 @@ base-difference|차이|WZRi4CxwZPbj8lEL
 base-state|주|spyFN47qApS-cRpS
 base-nation|국가|nHxmLgQlzPsWkhnD
 base-government|정부|AFk557ZAukRXLiG-
-base-law|법|CJdIC_AgZofCgIEb
-base-war|전쟁|SWNW0G571isjQjvd
+base-law|법|3HyCWNGAKXWQQ_62
+base-war|전쟁|XdvfGd4C-wQK75Hc
 base-army|군대|flaJKQV0D4_uyER9
 base-crime|범죄|VKoqhie2x5i-YncX
 base-prison|교도소|bxVDqlYKGgjhSTPe
@@ -39,7 +39,7 @@ base-national|전국적인|y_6rbdWNUiG_kRrp
 base-ordinary|평범한|quIJLIdI5pxwj0xg
 base-impossible|불가능한|OPemg_m_8tGy-IJM
 base-homeless|집이 없는|93zfWTiG9cba5UnZ
-base-captain|주장|wDNB7WdYLgtEurgF
+base-captain|주장|752fO3arjLzy0a28
 base-case|케이스|d-sE46Qm7rBbmZlJ
 base-announcement|안내 방송|5OsKRAb8r4c_dfr3
 base-lot|부지|AVCNqsPvxd68GlJA
@@ -48,7 +48,7 @@ base-anywhere|어딘가에|Ts0cVakaU5WZkPW9
 base-anywhere|아무 데도|c8okksZziB7AV6q2
 base-ahead|미리|Fy179SM4lXHP8ty3
 base-apart|떨어져|3xFuC4dEWvIclJZr
-base-instead|대신에|ygV1zG0pbWDSlw6y
+base-instead|대신에|7MUg2z0a7nJrQyNq
 base-anyway|그래도|12R9MUCvR4WVSVOp
 base-actually|사실은|MPpElgYJcBQwyfqu
 base-actually|실제로|BVVItH5YbUD5I8cm
@@ -64,7 +64,7 @@ base-mostly|주로|0eXhaFb4bwjoQ-nR
 base-generally|일반적으로|voTtm7pHPEhy3QsB
 base-recently|최근에|yQw7ZnqAOYzGjWh9
 base-immediately|즉시|VIOFT5ippM6SnBY6
-base-ever|언젠가|hsPOcp_ag0WIhEbO
+base-ever|언젠가|xZA6p2tZ_uaC-e5G
 base-ever|한 번이라도|jukh4I4d_PHVEFTS
 base-hardly|거의 안|R_4ux_RLkXR3KYkT
 base-completely|완전히|TX0fEqdWsPPAPTmi
@@ -78,7 +78,7 @@ base-correctly|정확하게|Lx-kHO70padSXbKS
 base-clearly|분명하게|xj-S-VoO5wtMtqCE
 base-simply|간단히|CDmgb-UwnfP3X-ih
 base-simply|단지|h1ljo5A6bkVWEBxo
-base-sadly|안타깝게도|RpmTSA1zGipW4bGZ
+base-sadly|안타깝게도|mvW76N8kf-ow74BG
 base-luckily|다행히|6iIVbDR3L94auAjn
 base-unfortunately|불행하게도|URbFQAW5hDXt0qYB
 base-frequently|자주|2Q-iDSu13OeI8VM0
@@ -89,9 +89,9 @@ base-contain|포함하다|NDEtxEbybeSz0QTN
 base-frame|틀|KtVeKdO2aV67oUjI
 base-frame|액자|OB9NlG4VxZ0DyJHi
 base-hook|갈고리|JIWnaiTSyFRhQPwr
-base-cloth|천|upfXPQGm74HcAOvd
+base-cloth|천|c9XOPvGYs-DrV2Z3
 base-rag|걸레|k8w_Ffa405bFSe9f
-base-thread|실|4TDP6ndcZtUsjqxf
+base-thread|실|C6Algacolq20V6Lt
 base-pin|비밀번호|yN8q9ATfg66IjsHK
 base-wardrobe|옷장|PSYGxQQoJ-xAZnZO
 base-doorway|출입구|sCg937Zks2DOpIQ2
@@ -100,26 +100,25 @@ base-patio|야외 테라스|FDIc2FVhMDouuqzK
 base-plug|꽂다|UpKss830l00r7CVh
 base-switch|바꾸다|e0wt5SpUo_tZjZ6T
 base-lightbulb|전구|OmOUFBvS-7aLSg58
-base-bulb|전구|aN9ftLPpupNEgZxj
+base-bulb|전구|wKPlzz5xSb51mFe2
 base-socket|콘센트|kFPOJOQhYPb7MiiL
 base-wire|전선|6X1LYtqCuYWtMN6M
 base-wire|철사|bgO5Ne4l8FFeUUpK
 base-envelope|봉투|guq-nbX9Ber8vSyJ
-base-stamp|도장|1DnW0GR8HqH25Wwv
+base-stamp|도장|i-CmvcMFQRlq0rJI
 base-mail|부치다|151JIH3vGECAHa_3
 base-parcel|소포|0wnT0hx_pTPZ53wa
 base-journal|일지|7emJBJMKJTeZVH0C
 base-mess|엉망|Mr6IfHMRX3cWCBFA
 base-vacuum|진공|JRe973O7CsKoFRhZ
-base-vacuum|진공청소기|iHCGBsrp5x-fEWF0
-base-vacuum|진공청소기로 청소하다|E0lCQ6dx0yUwisGZ
+base-vacuum|진공청소기|pJWIulJM35s9XBJM
+base-vacuum|진공청소기로 청소하다|IWoOqWgcJEdLYiwG
 base-tablespoon|큰술|RB_4UOrm0Fd1sum_
 base-underwear|속옷|9H2UQK3VdKK_RBUP
 base-eyeglasses|안경|xtUwsDPucVDhrtyf
 base-hang|걸려 있다|k4FOsyv-YL67n97-
-base-untie|풀다|vnrVX6rZi73amyh0
+base-untie|풀다|xzOMUNpnuYi_4Zws
 base-sew|바느질하다|NYR1IgeM4ydQt59o
-base-knit|뜨개질하다|CAj9PV1nOeJ6CLW1
 base-sort|분류하다|6h8VW4kgnWbKrImj
 base-sort|종류|8OubplccdmXLShCh
 base-tidy|깔끔한|caP4DjDpAJSQJxSn
@@ -130,14 +129,12 @@ base-gloomy|우울한|pWnkkT4sie5p9z-j
 base-gloomy|어둑한|umIBs91VZ6Pmi8r6
 base-thrilled|아주 신이 난|FpeXpZa0RQlFBJAi
 base-insecure|자신이 없는|t2AVPe69sB7VcOrR
-base-courageous|용기 있는|DtZ1KtvOgnDKE5KH
 base-impolite|예의 없는|zPSbH1kXcJdxhoMh
 base-caring|자상한|Y3lwsExcz_Vr8vkS
 base-truthful|정직한|XYdV78hqr6Ov7THm
 base-dishonest|정직하지 않은|wulU1zsKnxl4MX1P
 base-foolish|어리석은|43t59x8FalqgiqMg
 base-hardworking|부지런한|OmEINH1bdGM1kUBp
-base-astonished|깜짝 놀란|WQI589vEbGxD91hz
 base-puzzled|어리둥절한|sJj2pJClhj2mR-3N
 base-costly|비용이 많이 드는|C5dPZYrtbkhlSQDO
 base-inexpensive|저렴한|uurachBV4m6nSjMI
@@ -147,7 +144,6 @@ base-incorrect|틀린|sePP6dh1JU53i8Bz
 base-alike|비슷한|iytMPuBIiBiZMeXU
 base-unclear|분명하지 않은|xEMqfhm8IuopT0PU
 base-seldom|좀처럼 ~않는|Ww_a5cRuC8AmkJYw
-base-occasionally|가끔|jKvYDeqXXtbXgGDb
 base-truly|정말로|G_gAp7GNX-KxMUf-
 base-eventually|결국|eyWAE6y6na6ktCxS
 base-rapidly|빠르게|6vGYeFulw9wwbqEx
@@ -156,7 +152,7 @@ base-shrink|줄어들다|LIzYOoINKFFswyou
 base-lower|낮추다|aLdXxqWYnVRcr7N3
 base-pause|잠깐 멈추다|vHPIczGyNpVzzDSN
 base-pause|잠깐의 멈춤|PYbj7dbehfCBx6xZ
-base-attempt|시도하다|aOC_1bZRzwsksLR1
+base-attempt|시도하다|wc_LYgzxD0KjP1W-
 base-attempt|시도|CnpR3vJgwi1y6Jzx
 base-spoil|망치다|APdMAI_Kd1_bStYc
 base-spoil|상하다|Z1LtiVA7IlL9gHBD
@@ -169,40 +165,27 @@ base-toss|가볍게 던지다|mHj699H-HPMoE0zF
 base-uncover|덮개를 벗기다|olYY4W1h803kK1_l
 base-stick|붙이다|YKqM3EO6auObvSI2
 base-stick|막대기|GIvh4AFx25w0mjYw
-base-creep|살금살금 움직이다|ltoD5fAbiCQ-YwRs
 base-grind|갈다|ZstpagvMRqTsrX3Y
-base-kneel|무릎을 꿇다|k4T0-K56xLbLa27z
 base-stink|악취가 나다|OzE1Wnd8D5cqvpZF
 base-misunderstand|오해하다|UriqWYpgvFpXmmSd
 base-rename|이름을 바꾸다|7navq1CglzR6NMv1
-base-paste|붙여 넣다|orKW2GFSeMcd99sA
-base-paste|반죽|euZqsPogXzOD7f1k
+base-paste|붙여 넣다|5Yelrky4Vay0F-X8
+base-paste|반죽|YLvlO6jC4kLktUoJ
 base-mute|음소거하다|CeFwtmdwZvslSoCC
 base-mute|음소거|XGcQXjruqkDMTphS
-base-bookmark|책갈피에 추가하다|dXtQ4bShSnyNn7G3
+base-bookmark|책갈피에 추가하다|Xpn8MVTHKyqywEoX
 base-bookmark|책갈피|6bmomEbzw5fr0Hkz
-base-sync|동기화하다|_oQZ3W8wXuivRjV8
-base-floss|치실을 사용하다|K3MbcABnEyykz9MY
-base-floss|치실|jDdNtuJdWX2_vTyW
-base-meditate|명상하다|qszsiQT8Gn_B-XQ6
+base-sync|동기화하다|JUFHbJiFLkQB2KKm
 base-loaf|빵 한 덩이|TB1YHkAHKhNnpXAB
 base-decaf|디카페인 커피|EMUnM7SDRTbs_892
 base-brew|우려낸 음료|CKaJ8drXkx66w27p
 base-punch|과일 펀치|efimSC062G9meP9V
-base-pepperoni|페퍼로니|DZ8Cah5PBF3d1asg
-base-hummus|후무스|72LXTmT4lmFTVkg3
-base-pita|피타 빵|_YPLuPXzDEPcRLIF
-base-platter|큰 접시|R3gY2FCHvwqqDjsd
-base-platter|모둠 요리|9B_DVfEmeiEgP5Iw
+base-pepperoni|페퍼로니|RfpG5RpZdekdFsyK
 base-tart|타르트|0kQ1GF_7f1DokkGq
 base-scoop|한 스쿱|zK1M7GKJA2WTUU1q
 base-scoop|뜨다|XfiTLhU_9y2vktAn
-base-sampler|모둠 시식 세트|Ynv3xrZl2jNRj6uq
-base-parfait|파르페|4FRYVOPFoDV9obvh
-base-cranberry|크랜베리|C8_xHeeMl-dIa8UP
 base-mac|마카로니|XzmnASRraQ8UIbOr
-base-herbal|허브의|IrDYxoYrcK_QvuHz
-base-frothy|거품이 이는|D7NN4byIRQZx5Amy
+base-herbal|허브의|VxrZ3MhRDASM1M6n
 base-sparkling|탄산이 든|NhHlYU9aPquDOX7Q
 base-pickup|픽업|oJ1QfSs6HYsmXTtI
 base-pickup|수거|HxBqv_8XU42iQSCO
@@ -210,7 +193,7 @@ base-confirmation|확인|Vrsvv0Dxe3MH5wKB
 base-confirmation|확인서|FDE0CiHyQ-g35lfC
 base-carry-on|기내 반입 수하물|gGUXkH0t0pJt7GrC
 base-rail|철도|WP_Gn2Vcs--WT4iz
-base-rail|난간|clV1N7xAY1vV0aNx
+base-rail|난간|SHT4rTzRzCKetKGS
 base-sleeper|침대칸|osHDbKvwx_CgDWsj
 base-spot|장소|rztfSBZO_j_ugEna
 base-spot|얼룩|P46E4RaJoxFHqX8f

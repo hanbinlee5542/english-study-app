@@ -1,5 +1,4 @@
-base-little|조금의|2XRCQLzyldgH9kVD
-base-usually|보통|0eWOnX3ejgIjIAdN
+base-usually|보통|bXIQNQpPgeV3bFdn
 base-never|결코 안|ZfzlndyNp_kcE7ZA
 base-already|이미|HgVJXr7khro_E7Q6
 base-just|단지|9CYB3LdVDigWFg1U
@@ -20,13 +19,12 @@ base-wine|와인|GsIC9BJpCIWTcG6M
 base-can|~해도 되다|6ORspDMoFQKS8c8-
 base-popular|인기 있는|8oyQv_AWTvyvcZJb
 base-customer|고객|H9rZRP5CNsCVE2qo
-base-sale|할인 판매|3O3RF2OAyhGJoZIe
+base-sale|할인 판매|0_jEdFiNBwouon18
 base-suit|정장|U2S7Y-yA6lpjnGfB
 base-uniform|제복|osWfZJ2zAVcCcyMy
 base-uniform|유니폼|iZyAKcUsFI7i1oGR
-base-button|버튼|Oq5VPSIwCYCbUG6K
 base-tie|넥타이|jNxTWCdKqWm1mbII
-base-travel|여행하다|0BSZ4qTWCU80TUa1
+base-travel|여행하다|td2N-zZuxJ0rVUk6
 base-passenger|승객|a0lwa-NWUFsawk9-
 base-port|항구|5uho6z0AT_FSodhh
 base-center|중심|I59IxfNB32S0JgOX
@@ -35,22 +33,19 @@ base-sign|표지판|eKA4gc4ZrEjTnq_Z
 base-path|길|mZh4TQE3hjR9Ajtx
 base-guide|안내원|3J6BSgt_7X7oRj-t
 base-tour|관광|hkoef-HA4yVu2upi
-base-vacancy|빈방|6NRz2wfie1clSUYB
 base-capital|수도|49bFYAN5Nhe0L1Ks
 base-church|교회|nNhMR_1wGcohtvvU
 base-rest|휴식|-W08WBw7uwAkpnrc
-base-rest|나머지|e-WfiSlSXjhcakM5
 base-officer|경찰관|-cqhHm2oJnYomON7
 base-game|경기|Q0NHFonBk9qdFnyW
 base-volleyball|배구|hQrbqHc2OTpArYi-
 base-race|경주|-m4cY5DPoM-ILh3E
 base-video|동영상|dLWJJtM80VkrAjBu
 base-concert|공연|Jpiyfuzb1ysk-98D
-base-actress|여배우|rSRQwd-xxhgXCxv9
+base-actress|여배우|dbQBibURWUYhFgpG
 base-writer|작가|SzWUFzmaJTF1RrCC
 base-runner|달리기 선수|CqfdwrrnkiH03Yo2
 base-reader|독자|FZVqN0C5jgg6I4D4
-base-bead|구슬|-7LQ8xFxScn5QQQy
 base-exercise|운동|vvK7M_-KETmJYE1c
 base-field|들판|_oFecG4fdZMexOt_
 base-newspaper|신문|gqi4XEyM86xnmD_a

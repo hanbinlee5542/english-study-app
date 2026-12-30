@@ -65,7 +65,6 @@ base-most|가장 많은|0|1wnhgrz
 base-must|임에 틀림없다|0|1ebd4xk
 base-could|해도 될까요|0|16m4kfy
 base-could|할 수도 있다|0|17hvs9m
-base-should|할 것이다|0|198li55
 base-would|해 주시겠어요|0|mx8uut
 base-would|하시겠어요|0|8rhg37
 base-about|막 ~하려는|0|un9g3b
@@ -123,10 +122,7 @@ base-climate|기후|0|1rc2hsj
 base-shade|색조|0|fnd22f
 base-raincoat|비옷|0|48ldbp
 base-surface|표면|0|1s0thpm
-base-woodland|삼림 지대|0|hrvn7y
 base-trunk|트렁크|0|17iz3lo
 base-trunk|코끼리 코|0|1immw4s
 base-wildlife|야생 동물|0|a7nl9l
-base-calf|종아리|0|g2160e
-base-goose|기러기|0|1wy6t3
 base-horn|경적|0|psi80u

@@ -22,7 +22,6 @@ base-bias|편향|0|1ra2jyh
 base-discrimination|차별|0|1vyru0e
 base-racism|인종 차별|0|15on2en
 base-liberty|자유|0|7ft5yx
-base-solidarity|연대|0|iz8fu7
 base-sewage|하수|0|1ebwg7v
 base-landfill|쓰레기 매립지|0|tvjx71
 base-dump|쓰레기장|0|13o7cn6
@@ -63,7 +62,6 @@ base-freelancer|자유 계약자|0|8u7inp
 base-paycheck|급여|0|15vokfe
 base-handbook|안내서|0|181ldqp
 base-workstation|개인 작업대|0|i2us2b
-base-bookkeeper|장부 담당자|0|1tjwxtd
 base-entry|항목|0|9pn1wp
 base-section|부분|0|t4vp3r
 base-geometry|기하학|0|tb3c4y
@@ -100,7 +98,6 @@ base-handlebars|자전거 핸들|0|14s4j3k
 base-yolk|노른자|0|1ibt3h2
 base-companionship|동료애|0|8ogyql
 base-dash|내달리다|0|1vqpjo6
-base-foal|망아지|0|2lyo1b
 base-livestock|가축|0|9urraf
 base-den|동물의 굴|0|15vrbaa
 base-squeak|찍찍거리다|0|11n5y1y
@@ -117,7 +114,6 @@ base-bungalow|단층집|0|munseq
 base-listing|채용 공고|0|171s8ij
 base-interior|내부|0|1wi5c8r
 base-veranda|베란다|0|1n034z7
-base-awning|차양|0|1u8akfp
 base-drainpipe|배수관|0|1eof98t
 base-latch|빗장|0|4mxb1y
 base-drape|커튼|0|i9hmef

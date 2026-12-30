@@ -36,9 +36,7 @@ base-expenditure|지출|0|lwsx80
 base-ownership|소유권|0|ino2i2
 base-personnel|인사|0|4tbx90
 base-optimize|최적화하다|0|plcz7q
-base-boost|촉진하다|0|t7k9fz
 base-monitor|감시하다|0|1ioz1p8
-base-mutual|상호 간의|0|e35u99
 base-architecture|구조|0|1khcu8p
 base-compatibility|호환성|0|15o0y0y
 base-optimization|최적화|0|79x482
@@ -64,7 +62,6 @@ base-undergo|겪다|0|qkg3se
 base-rehabilitate|재활시키다|0|nir3zf
 base-impair|손상시키다|0|1ggilx
 base-clinical|임상의|0|2r7noe
-base-psychological|심리적인|0|1xitf8g
 base-nutritional|영양의|0|10kf7yc
 base-preventive|예방의|0|1mv8b4b
 base-perfect|완성하다|0|xjassv
@@ -79,13 +76,11 @@ base-mitigation|완화|0|ry3qq4
 base-detection|감지|0|1upzwz3
 base-annotate|주석을 달다|0|1pnbb7k
 base-approximate|근사치를 내다|0|lt3bd2
-base-concatenate|이어 붙이다|0|1sngxvc
 base-fine-tune|미세 조정하다|0|xyltm3
 base-generalize|일반화하다|0|n77m7r
 base-interoperate|상호 운용되다|0|1q32x7i
 base-invalidate|무효화하다|0|hbklki
 base-normalize|정규화하다|0|pezuzk
-base-parameterize|매개변수로 나타내다|0|1o6rjfo
 base-refactor|코드 구조를 개선하다|0|1cwfglx
 base-repurpose|용도를 바꾸다|0|1aaujv2
 base-serialize|직렬화하다|0|1cvyiah
@@ -159,7 +154,6 @@ base-disadvantaged|불리한 처지의|0|zo82fl
 base-sweeping|전면적인|0|nihkq
 base-pivotal|핵심적인|0|4qyt5l
 base-precedence|우선권|0|ocrp0c
-base-inquiry|조사|0|ty310i
 base-reliance|의존|0|12t6ukx
 base-escalation|확대|0|1u2axt0
 base-sustainability|지속 가능성|0|1ehprw

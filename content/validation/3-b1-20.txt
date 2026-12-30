@@ -56,10 +56,8 @@ base-strength|힘|0|14wey5j
 base-strategy|전략|0|j62xvt
 base-balance|균형|0|107pwzu
 base-ballet|발레|0|wq0w4m
-base-marathon|마라톤|0|1ww2q7w
 base-plot|줄거리|0|188vx33
 base-fantasy|공상|0|1ta219c
-base-ending|결말|0|11dznp5
 base-sequel|속편|0|2px61j
 base-gathering|모임|0|1jc0xug
 base-attract|끌어들이다|0|15f9wdj
@@ -72,7 +70,6 @@ base-assignment|과제|0|xnhyp5
 base-certificate|증명서|0|837loe
 base-admission|입학|0|1et21k4
 base-achievement|성취|0|1bh9tex
-base-success|성공|0|1818hp
 base-effort|노력|0|17rop1j
 base-concentration|집중|0|t9h4l0
 base-attitude|태도|0|1v4zio4
@@ -85,7 +82,6 @@ base-expression|표정|0|1gaz2cz
 base-comma|쉼표|0|1ghfwio
 base-formula|공식|0|l46ron
 base-angle|각도|0|1e235cj
-base-triangle|삼각형|0|crpk5g
 base-rectangle|직사각형|0|df7ibu
 base-scale|척도|0|dqzys6
 base-scale|비늘|0|62n845
@@ -116,7 +112,6 @@ base-agenda|의제|0|dw26u8
 base-issue|쟁점|0|15p9nto
 base-priority|우선순위|0|1atj38b
 base-pressure|압력|0|1fqh2ve
-base-effect|효과|0|wxqg6z
 base-impact|영향|0|1igltm8
 base-advantage|이점|0|12ng0k6
 base-management|경영|0|1586eqf
@@ -126,7 +121,6 @@ base-benefit|도움이 되다|0|412tyn
 base-decrease|감소하다|0|1fzh39a
 base-depend|의존하다|0|1ajuz2w
 base-invest|투자하다|0|hf7am7
-base-recent|최근의|0|1yu9btn
 base-senior|연장자의|0|1jeh72b
 base-permanent|영구적인|0|3j1aex
 base-campaign|캠페인|0|46n5w3

@@ -4,8 +4,9 @@ import {initialProfile,type Task,type Question} from '../src/domain/model'
 import {begin} from '../src/domain/start'
 import {button,guest,restoreGuest} from './studySetup'
 
-const legacyEntries=readFileSync('content/validation/0-pre-a1-1.txt','utf8').split(/\r?\n/).filter(s=>/^base-[^|]+\|[^|]+\|/.test(s)).map(row=>row.split('|'))
-const entries=[...legacyEntries,...readdirSync('content/validation').filter(f=>/^starter-0-.+\.txt$/.test(f))
+const retained=readFileSync('content/validation/0-pre-a1-1.txt','utf8').split(/\r?\n/).filter(s=>/^base-[^|]+\|[^|]+\|/.test(s)).map(row=>row.split('|'))
+const legacyEntries=readFileSync('tests/fixtures/v112-pre-a1.txt','utf8').trim().split(/\r?\n/).map(s=>s.split('|'))
+const entries=[...retained,...readdirSync('content/validation').filter(f=>/^starter-0-.+\.txt$/.test(f))
  .flatMap(f=>readFileSync('content/validation/'+f,'utf8').split(/\r?\n/).filter(s=>/^base-[^|]+\|[^|]+\|/.test(s)).map(row=>row.split('|')))]
 const total=entries.length
 const fmt=(n:number)=>n.toLocaleString('ko-KR')
@@ -144,7 +145,7 @@ test('FB-004 mobile flow promotes a manual Pre-A1 to A1 despite C1, keeps other 
  await page.reload()
  await expect(select).toHaveValue('1')
  await expect(panel).toContainText('단어 · A1')
- await expect(panel).toContainText('0 / 1,584개')
+ await expect(panel).toContainText('0 / 1,511개')
  await expect(panel).toContainText('직접 선택한 Pre-A1')
  expect(await panel.evaluate(el=>el.scrollWidth-el.clientWidth)).toBeLessThanOrEqual(1)
  await page.getByRole('button',{name:/^Lv. 2 /}).click()

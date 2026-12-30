@@ -7,6 +7,7 @@ import featuredForms from './featured-forms.txt?raw'
 import {indexPhrases,setPhraseForms} from './anchors'
 import {spellings} from './spelling'
 import {indexStudyTopics} from './subtopics'
+import fallback from './diagnostic.txt?raw'
 import words from './featured.txt?raw'
 import secondary from './featured-senses.txt?raw'
 import phrases from './sentences.txt?raw'
@@ -73,7 +74,9 @@ for(const [en,...forms] of parse(featuredForms)){
  if(!expression||!forms.length)throw Error('Missing expression or forms for '+en)
  setPhraseForms(expression,forms)
 }
-export const baseItems=[...handpicked]
+// Extra B1 question while the full pack loads. loadLexicon replaces it
+// with the identical entry and keeps its original saved ID.
+export const baseItems=[...handpicked,...parseTsv(inlineText(fallback))]
 indexPhrases(baseItems)
 // Optional dictionary features register when the study or library view loads.
 const indexes=new Set<(items:Item[])=>void>()

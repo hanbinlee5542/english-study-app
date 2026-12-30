@@ -1,0 +1,86 @@
+base-inevitable|불가피한|EdimM6WnIwvLKeGb
+base-embassy|대사관|4suUMxCOVZeDWJPq
+base-phenomenon|현상|Zk4J6xcgoKzedQib
+base-classify|분류하다|lwKoO2iA7XBJrdTG
+base-acknowledge|인정하다|tj3RBSIKQzey7JR7
+base-acquire|습득하다|YPf9ukI74d92yBU2
+base-competitor|경쟁자|Xw427c7PvqSW803P
+base-regulation|규정|UNck7gJ4uC_0Uic_
+base-obligation|의무|TOuGDAQUBR606luG
+base-minimize|최소화하다|cje1LOQBZWxCAvE8
+base-boost|촉진하다|ZJnBBGUeBvkK_5z5
+base-mutual|상호 간의|pSxh_1RDitePNLT8
+base-architecture|설계 구조|pqNStpWAIH0SWhCx
+base-eliminate|제거하다|v2Ylu-y6BK6F1weF
+base-genetics|유전학|kGMytkY1tjL0t8j0
+base-gene|유전자|bENMyOd2S7MqoSL8
+base-vaccination|예방 접종|12u1qO7ScujoncF3
+base-psychological|심리적인|MQSL0jNjnHsVacch
+base-dental|치과의|Rn6JyauOGvymW8MK
+base-root|거듭제곱근|ZNYHPpF-nclxUXCJ
+base-capricious|변덕스러운|NqTvKsD_aoI1uwyF
+base-cartographer|지도 제작자|zqOgcA8Oii_d2I5N
+base-conservator|보존 전문가|lqO5MpiF4OF_78Pz
+base-meteorologist|기상학자|IFtnMNnVMY0s0ftR
+base-clientele|고객층|A4tjUHqHw16oHtAw
+base-replenish|보충하다|KOuZSq05RLqvyZew
+base-attire|복장|RsACmDoBpMXI6ZVK
+base-seamstress|재봉사|zL6ZZcyGFvWyK0ai
+base-opaque|불투명한|yZtaqnR8Ri8QI7IE
+base-biodegradable|생분해되는|SdtJZhnRKUIamDkA
+base-amplifier|증폭기|yFlWy2DQwRgGNIWk
+base-probable|가능성이 높은|yqKRwPyP1biD_oDN
+base-asylum|망명|ga123qto_KkgBSuT
+base-solidarity|연대|JruQCyBz6mhH1Co-
+base-uncertainty|불확실성|QAT0_PyHqnqjNCD5
+base-mislead|오해하게 하다|5bnx47DWe-bGtACC
+base-vivid|생생한|yPgLYRlcR-kDiduq
+base-inquiry|조사|QzgJmEnOVjySVaKN
+base-incident|사건|xfd36ep0sWD8Ci9Q
+base-proper|적절한|CtCrbt4SUOLHhkZc
+base-legally|법적으로|DT8WHDOgbtRvqVJa
+base-indirectly|간접적으로|RYYz_6YDLMsgJU85
+base-ultimately|궁극적으로|q158pshnuklxCio4
+base-specifically|구체적으로|6KLlsEDb28g_yMTb
+base-apparently|보아하니|Rjw5Swhmq-GwWblD
+base-increasingly|점점 더|xPzvzBjx1amBjjng
+base-misunderstanding|오해|j4l4sXUkPm9HDK2l
+base-bookkeeper|장부 담당자|siEgew7eZ_J5h4vc
+base-historian|역사학자|QAzSw797qjjoUmLv
+base-hazard|위험 요소|xeSK5x3fBan6h_rI
+base-short-term|단기적인|1iXZsIdO5I1tpi3c
+base-sustainable|지속 가능한|4PFYW47uKRU6kP07
+base-appendix|부록|UjSq74orBaKWSkw3
+base-meaningful|의미 있는|BQS9AbjCJuiTGIBO
+base-unpredictable|예측할 수 없는|cLH6RxsOg5IpfQGO
+base-boulder|큰 바위|NfrkvDFvIupssoLk
+base-willow|버드나무|hJGjKh46PfD4feqx
+base-foal|망아지|_wp2MnQ0Oy89LQVh
+base-antler|사슴뿔|cZAE5D41gnTuG8HR
+base-coyote|코요테|4win6r10h7tQTpZX
+base-peck|쪼다|SOxh3LF-mm1DQf9S
+base-cutlery|나이프와 포크류|9pgGvDKRy6d9L7PB
+base-dice|깍둑썰기하다|gWwqrx82KTsY7sVv
+base-leek|리크|YkbafC0wJuNWi6Tj
+base-foyer|현관 홀|BXv5JbTUo7JP99jo
+base-awning|차양|OZUUXIvd_eGkA1zu
+base-dehumidifier|제습기|zUkm8g6SNvuoP9US
+base-circumference|원주|53TWz12GT5ZJBK_3
+base-brass|황동|sY_LXmZVWK1QE19q
+base-binoculars|쌍안경|9Z1Lbkg62ds9Xpwh
+base-acrobat|곡예사|Iy90eb2JUu7JQtHE
+base-quarterback|쿼터백|pLGtUW1LrwE7N-2U
+base-roster|명단|ASqvPvIJP0NyEMEt
+base-protractor|각도기|wQGY_Pxtu0oJCEi_
+base-apostrophe|아포스트로피|d-8OV9rmdsbB0PMM
+base-cilantro|고수|3xWTmYU3jh4aQcIk
+base-coriander|고수|3LWqeEEklt8Pewdj
+base-arugula|루콜라|mvpAW1mOlvbgZfds
+base-saffron|사프란|8aCLBeYX0ksm6FYt
+base-flounder|가자미|sp1BorDEFHXb25K8
+base-anchovy|멸치|XPpCU4Yuq0dMPehc
+base-sourdough|사워도우|08rXu9ua7U7AO7e9
+base-canola|카놀라|o0lCzUJ39CLOU3gQ
+base-airborne|비행 중인|xtlYlEQqwBLHoAzW
+base-gratuity|팁|02zP7RJnlDvj_iLS
+base-odometer|주행 거리계|d3RfOvnzDy8lDHhB

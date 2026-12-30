@@ -1,9 +1,9 @@
 base-live|실시간의|NV_LLiiOKLhlYZNa
 base-find|여기다|iazttRqVjX9pTA-X
-base-free|풀어 주다|GcQaGxDj3dO6SRVM
-base-waste|폐기물|fevsEigS3M5ai8R0
+base-free|풀어 주다|s59MpITmThuWs4iN
+base-waste|폐기물|g7dfeKX4D5gXt5IX
 base-appear|~인 것 같다|tee39ScIWNLxx40L
-base-appetizer|전채 요리|56F3ALZznJXXacr4
+base-appetizer|전채 요리|RqbsrYmeiPHo-NFg
 base-crispy|바삭바삭한|a--TReQpcWkSgQex
 base-review|검토|OKVXs9S7xGdQbW5o
 base-trend|추세|KImkXyEVHcMvvXBZ
@@ -12,11 +12,11 @@ base-explore|탐구하다|_l89YvVLz9epg_nv
 base-narrow|좁히다|jJzbRPdoJFL_VqYu
 base-unexpected|예상 밖의|d0cSMeyj0ARKftji
 base-mystery|수수께끼|xCt-tFrkxDIXtrjl
-base-accent|강세|lKwf7NfXaMImGoAO
+base-accent|강세|kYgyiaVYiEeNpFLz
 base-application|응용 프로그램|TTBn9UM84QJ82EJF
-base-curriculum|교육과정|bqaECasvghDLtGtf
+base-curriculum|교육과정|zCvapFkQRYxLGIhM
 base-result|성과|UrFclJpE8b1P7KOQ
-base-feedback|의견|Wbp00xQtNhIpbQDn
+base-feedback|의견|HD0RTQAFKlDFyxKB
 base-definition|정의|PKye_WwK0LnQYoIb
 base-argument|주장|RxU8_Gz-h1LYMVNz
 base-debate|토론하다|-cg0FU4HFQGMHGVD
@@ -26,7 +26,7 @@ base-disadvantage|단점|uo5NrrV68kG8c4lS
 base-debt|빚|jm4E0XznHZYS_ODV
 base-advise|조언하다|kdckoiD8Vdz1s9Zm
 base-increase|증가하다|7oGNBzP83J_lKcRn
-base-handle|처리하다|JU1W6yfhGQdk3hEj
+base-handle|처리하다|6bulX4EMhcrtK77u
 base-financial|재정의|jCjCeRtYuJaFqXqa
 base-economic|경제의|d-5-qMPZkOjFRVCV
 base-policy|정책|Z4t3v4BLv9-kfQRt
@@ -42,19 +42,19 @@ base-cover|부담하다|bU7nOgfx8krvbn1d
 base-mustache|콧수염|BCORn3LSBRUkxqpR
 base-surgeon|외과 의사|XiJZjrTjvEpIhI2p
 base-thermometer|체온계|42L8xOurvW4BlEpO
-base-twist|삐다|KQRFm84KD4NfI48J
-base-harmful|해로운|lv9KnPxQEWx3kr2N
+base-twist|삐다|AkxwmBLh8W93JcpX
+base-harmful|해로운|vjLqenH_4bCUaKsW
 base-relief|안도|8F8ZKJsRXwl3GaTD
 base-chill|차갑게 식히다|lms_fTY1uLf7MEJx
 base-stroke|영법|IhId_Nrtx3XfBFOx
-base-shock|충격을 주다|nKzkLTfTBBHDbVzn
+base-shock|충격을 주다|f6w06uPdKVNaeqHy
 base-humor|유머|BUoYLNcBPr0gZn-2
 base-reaction|반응|tHts6r8dtzSX46IM
 base-passion|열정|Rp_1SRC2EoHId4ro
 base-behave|행동하다|BmQ6cHA7Q9wY6Uiv
 base-cheerful|쾌활한|PWm0phcToKqvFp5d
 base-annoying|짜증 나는|1W6Y2S_kObmrXyS9
-base-sensitive|민감한|HXbLX7XFQfZgnzpB
+base-sensitive|민감한|-PgwUjNFfV0vjCm4
 base-should|했어야 했다|OFPZKaByS62eS5Z4
 base-would|할 거라고|tvBouS9GL2p7aYux
 base-rise|증가|myiUVbMxvSUsALrm
@@ -64,18 +64,16 @@ base-dawn|새벽|nrmx1sfqyHXsgCbe
 base-dusk|해 질 무렵|8EOiGT3AFly-FkD9
 base-tide|조수|q8EGvhFQBjVG81Hv
 base-depth|깊이|bRQxiMKqXIwL-PHS
-base-pathway|작은 길|IkZv8OLNvZ0XgJt6
+base-pathway|작은 길|3OF_b1oEzXOBJ3sY
 base-creature|생물|No0iCXpg6iqiQcb2
-base-koala|코알라|0cbZY_g_6p2itluh
 base-alligator|앨리게이터|ahGSURajLYjm3VVJ
 base-squid|오징어|qaowtK6lwizAMcOS
-base-ladybug|무당벌레|61NNa6W_dsj5en4U
+base-ladybug|무당벌레|So68wCaZ0LoSzReV
 base-moss|이끼|CUYIZql3LYZ-JNau
 base-orchard|과수원|sBJ88p0xmnR1l4wp
 base-log|일지|SJa-SzB0Wqy_3XtD
 base-vary|달라지다|F4AVwWmS9X8VZb4J
-base-attack|공격|zDzKcTyiN5pLqX88
-base-western|서쪽의|DLAyP13iqn46arV9
+base-western|서쪽의|Up977yvKvPvjceL3
 base-pure|순수한|1Vy4P-B4i5nbUcHP
 base-enormous|막대한|HRqxgyj-1jSCQnsv
 base-nation|국민|Dse_xjLED9pzqSP0
@@ -103,10 +101,10 @@ base-unnecessary|불필요한|LxE5d5aBTmWp6pBc
 base-insincere|진심이 아닌|EmFqTimuU4NGAKlq
 base-fake|가장하다|eZoZdsHCFdK15qN4
 base-inspect|점검하다|oMRGVl5hLEYjOlnv
-base-reveal|드러내다|2-kexXzwjydh8QCU
-base-exclude|제외하다|Lof2u-2HIYW_XVE9
+base-reveal|드러내다|bDk-hxoIlEjx2Ov9
+base-exclude|제외하다|ef0iXK0kRSBh9LR_
 base-comprehend|이해하다|HEC7lNY1j5ktCnFe
-base-swear|맹세하다|-1IIVsgLsHytycmZ
+base-swear|맹세하다|tB9EZb44BZVI6dLY
 base-bless|축복하다|RhO2YRuji-fU4ssb
 base-retell|다시 이야기하다|mf9b7i25A822QE81
 base-proofread|교정하다|f87NInBteQTOFu6X
@@ -114,20 +112,20 @@ base-restore|복원하다|TVHPves5_ng288Ut
 base-basis|기초|EoySoQMN7TPM4Y1q
 base-claim|청구|hbbaFDPVe5jQkK1Y
 base-figure|인물|cuPpSyFv6Gvg71-9
-base-copywriter|광고 문안 작성자|jaHr3Bu8yC7Aj7Pe
+base-copywriter|광고 문안 작성자|CVh0f6lyaJCXJT1k
 base-auditor|회계 감사인|8QOtwb8TdcYk2GgW
 base-marine|바다의|GnMQDGkZL5yI2_rU
 base-moderator|사회자|URBkZWes7zree3CI
-base-civic|시민의|wKQ5N8af4jfIlmAy
+base-civic|시민의|LmZ4tzGQD9eJ-Es7
 base-widespread|널리 퍼진|a0rY8SZVY3x_RZYY
 base-bundle|묶음|vGVbQVaDYEiwiY2v
 base-markdown|가격 인하|XeMiZVi1whZXFkB6
-base-markup|가격 인상분|LJRpCndMkrPOvI_I
+base-markup|가격 인상분|MI-PYcbrkoh1WHfc
 base-importer|수입업자|ua2OUSxd9FMSnnw1
 base-exporter|수출업자|a-TmjVMlIxEzjC6l
 base-patron|단골손님|Joh0DQScWHTyViO7
 base-overpayment|초과 지급액|aidpsY5knJohOxT4
-base-penalty|위약금|zVbdevRhRT70D3EU
+base-penalty|위약금|onQQCpRZYeSPrQgs
 base-postage|우편 요금|K5vWSuryjIaQpKR_
 base-shipping|배송|B7C3niLlXIaIB00z
 base-preorder|예약 주문|4WBP71EHe3EQQ2O5
@@ -140,9 +138,9 @@ base-polyester|폴리에스터|RmZXS8IcLdAMNiXE
 base-silhouette|윤곽|tZP94J1qiUd_psO-
 base-synthetic|합성의|evWTRZt3JfAkRGvN
 base-pointer|조언|Jmd9ZZShLu8JuiA_
-base-tab|계산서|iJX5lQCGRzTyosm-
+base-tab|계산서|vcKxZmevT8a7gGi0
 base-alert|알리다|89uW_zBymFHnckE5
-base-visibility|가시성|U38mAP0e65rvk1xr
+base-visibility|가시성|m8ei5q59COmcSR1X
 base-gesture|표시|U6ZRW3j9REA5ydYt
 base-queue|줄을 서다|ciGtmCa_aEpOmKcm
 base-timeout|시간 초과|Z9qeQoZb51rJLBf0
@@ -163,28 +161,28 @@ base-unwilling|꺼리는|L2eTzESy77Zm5uV2
 base-surprisingly|놀랍게도|bCBPHcVyV3bp-fe4
 base-nervously|긴장한 채로|PDR8Ic421t14Dtmf
 base-anxiously|초조하게|VTkjolCsRsEWNHVW
-base-eagerly|간절히|pD0Heg0onJAX877m
+base-eagerly|간절히|dK4-nZuB01alv7QU
 base-sincerely|진심으로|28aiLaaUJ5uOafc2
 base-jail|감옥|F0qSRSNW0VR7LcgA
-base-threat|위협|P0N_T2z6ey5GQse_
+base-threat|위협|3Xp4vp9cn2EbAAsr
 base-needy|형편이 어려운|_M_WFH33f0lZ-hac
 base-maid|가사 도우미|ogq3-qaxlofjSr9_
 base-typist|타자원|ofJofYC47I_uLv6r
-base-required|필수의|1DOv95TvGSd3v8JM
-base-entry|입력|18Zkuz4gFA9se2aX
+base-required|필수의|BwjTXwIAHlGeY1DF
+base-entry|입력|9_E1nEdrtG8pp_Yk
 base-examiner|시험관|bOudw2JttpyeUiI2
 base-enroll|등록하다|wocOO7uxgATG218g
 base-due|기한이 된|pmTylszRpUkpY5Oq
-base-earpiece|이어폰|24qng_6wCaFI6MoT
+base-earpiece|이어폰|rKdHGkrmLKe2P_DT
 base-generator|발전기|iD9L0RXAeDQ-OscM
 base-gusty|돌풍이 부는|kpx2jBBjc2Sc4Qn5
-base-seashore|바닷가|X1VwcR31bDoSlo4j
-base-seawater|바닷물|h5Slu6GAORllGk9D
+base-seashore|바닷가|820IWthb9H36_WDa
+base-seawater|바닷물|JUXYv1lovQozZgQw
 base-dune|모래 언덕|BRI6GDKJPDeSYE3V
 base-ranger|공원 관리원|KBJoZOoK8dVmneKx
 base-lookout|전망대|71mj8ATahZcrQJl3
 base-drown|물에 빠져 죽다|gaah7-cQEQ3m7fQb
-base-splash|물을 튀기다|7IjsRv6nJED2UMlC
+base-splash|물을 튀기다|54Dqvk1FRivAO-Lz
 base-inland|내륙의|iSTo7_liEG6zFdy_
 base-fulfilled|성취감을 느끼는|cRC4IpC-DUCzLBxQ
 base-moo|음매 하고 울다|BqTSx_C6wxB_W3B4
@@ -202,18 +200,18 @@ base-drill|구멍을 뚫다|H62GHKKUZcMwZhyw
 base-thermostat|온도 조절기|MXkW9xDzVWjx51ou
 base-ventilation|환기|iAe-0jReV27RwBsD
 base-plank|널빤지|_G4UEgOHSYumXIIM
-base-sphere|구|6ms1t-lECtmkd4O6
+base-sphere|구|VVreEHp1MGgASqKv
 base-slit|가늘고 긴 틈|FTc2ytTL0kibDwrQ
 base-foam|발포 고무|zdXoAymJZwW9_HKD
 base-alloy|합금|Cete5ROSxGiHyIni
-base-adhesive|접착제|Xf-DHM1SSUrsWduE
+base-adhesive|접착제|Cn3qkaU6pAVdFht2
 base-duct|관|fpWnB2cw1xNuM_Hl
 base-sawmill|제재소|6KQ4mNwtOpE03-xS
 base-sixties|60년대|mISS5XLPE86xeA4Z
 base-peacefully|평화롭게|dS68cO7vZUONLyrN
 base-unfamiliar|낯선|Rx749hw9AmnRCoxX
 base-unused|사용하지 않는|tlTUKhlRCPVkUCFJ
-base-sift|체로 치다|9XHottzIqaeBwJ3T
+base-sift|체로 치다|niyL_dRD2DvZ8b-a
 base-bow|나비매듭|lIm9yXyQkSEV2JhS
 base-solo|혼자서|Q48YqxObhq4KYCZd
 base-vocalist|보컬|VpuqNNTONomJalYq
@@ -227,26 +225,23 @@ base-artwork|예술 작품|mV-kIWj9xFJUj7Ix
 base-scriptwriter|대본 작가|y2GPpieAZ-n6bKRS
 base-umpire|심판|UTvW9-_D4Og7uq5v
 base-rival|경쟁자|qJCsbfE8lsDvFHhE
-base-volley|발리|FgA3cLMbliw019gx
+base-volley|발리|gpaPOUWtmWVMsO98
 base-ace|서브 에이스|jBIBRnL02TbE3X_M
 base-tackle|태클하다|1twp553ELL-BMR21
 base-baton|배턴|cK3_bJfSlQW0jBgH
 base-paddleboard|패들보드|5lqegukBY3eZcNWU
 base-repetition|반복|u4URqw8ayH20Bfwj
 base-classwork|수업 중 과제|YYm4GB-aR3BP0j2b
-base-protractor|각도기|WVwD3kSlY2XK52J8
 base-semicircle|반원|-RyKjaYDyf_dLuXl
 base-prefix|접두사|0FnvcmuRCYEx0Ngm
 base-core|핵심|9hqywhZu5TZ87gHN
 base-thyme|타임|OKQAe4PbqBK-xmb-
 base-herring|청어|-iIJ6MlCF1i-Mshf
-base-prawn|새우|o5HSXL4GP_tQ_KwN
-base-meatloaf|미트로프|FRtMYWtOFLVIJZvd
+base-prawn|새우|VIrWlvhzuln5r5eg
+base-meatloaf|미트로프|0sbvqJJNAkfODgK3
 base-tableware|식기|OZiYnGfxu9onpNvM
 base-unattended|방치된|xv4Xv6_WJQriVsOX
-base-airborne|비행 중인|I7inu3mdCj8VQSsx
 base-downgrade|등급을 낮추다|c9PR7wwp1Gen6-vA
-base-gratuity|팁|vtoIG_EBhUUa-0Ak
 base-turnstile|회전식 개찰구|SRglfiG75SvjXJOl
 base-drop-off|내려 주는 곳|60odl6DZhWwP3nlM
 base-duration|지속 시간|nwyqZ77i_gRaSMaS

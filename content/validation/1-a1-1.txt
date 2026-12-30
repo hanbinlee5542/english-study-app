@@ -45,7 +45,6 @@ base-the-backpack-is-blue||0|ibmqb
 base-floor|층|0|1p67gzo
 base-time|번|0|127d9rk
 base-time|시각|0|2ka0k8
-base-dress-up|분장|0|1t9mkt4
 base-ring|울리다|0|1rj1ood
 base-life|삶|0|3fb716
 base-country|시골|0|1kevtuu
@@ -53,12 +52,10 @@ base-part|부분|0|jotw3p
 base-have|있다|0|saihjf
 base-have|시간이 있다|0|1hv0wgo
 base-have|먹다|0|d735lm
-base-have|증상이 있다|0|m067ph
 base-get|받다|0|15aw4f1
 base-get|도착하다|0|16n1nyt
 base-get|사다|0|n7o4ht
 base-take|걸리다|0|12hwnu2
-base-take|사다|0|1qzyfda
 base-look|~해 보이다|0|1ju7qti
 base-ask|질문하다|0|14q7wnw
 base-like|처럼|0|fkvgo6
@@ -75,5 +72,4 @@ base-first|첫 번째|0|rakm26
 base-first|먼저|0|88o1zj
 base-last|마지막으로|0|uitgbh
 base-last|지난|0|1safzk4
-base-next|다음에|0|upqmd5
-base-right|그렇지|0|3wrqgm
+base-next|다음에|0|16mp6a8

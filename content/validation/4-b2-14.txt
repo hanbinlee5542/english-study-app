@@ -61,10 +61,8 @@ base-subtle|미묘한|0|15kcxdo
 base-retrospect|회고|0|1f1xap3
 base-dismiss|일축하다|0|11fam82
 base-leverage|협상력|0|tv41so
-base-noncompliance|미준수|0|10e71ex
 base-status|지위|0|1bg3yh1
 base-programming|프로그래밍|0|1wlrynf
-base-coding|코딩|0|1yqxo9c
 base-instance|인스턴스|0|1wc6tqk
 base-compiler|컴파일러|0|rym5sw
 base-runtime|실행 시간|0|1qbu92t
@@ -132,7 +130,6 @@ base-outstanding|뛰어난|0|1rh8274
 base-annually|매년|0|1nk319h
 base-quarterly|분기마다|0|1osyohw
 base-proportionally|비례하여|0|18xcjsv
-base-category|범주|0|5v8p5s
 base-evaluation|평가|0|19dtp82
 base-taxable|과세 대상인|0|eh2le8
 base-circulate|돌리다|0|92f6x8

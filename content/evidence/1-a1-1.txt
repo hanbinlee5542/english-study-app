@@ -15,23 +15,23 @@ base-i-m-home||Zl_O4AQ4I8mR7gBP
 base-don-t-worry||aAeVYm1GQM_XHuX3
 base-i-understand||VRpkZJuFJRhLxhtM
 base-i-drink-coffee-every-morning||zqg2kI3FP1TKoarA
-base-the-sun-is-shining||I5q0aQaFGvE18Yv1
+base-the-sun-is-shining||QQvDU4wI5dLPe7Bv
 base-my-bag-is-blue||0hWGOt5ejfO9oOnO
-base-there-are-two-apples||Czn_bUbteLD4C6pW
+base-there-are-two-apples||BDLEGQ36FV6lbluv
 base-the-door-is-open||G06jRI_xk2ffH_9i
 base-i-m-glad-you-re-here||0HfjyQxmL4XFQDA7
-base-my-head-hurts-today||fevfwVhAphE62Ikx
+base-my-head-hurts-today||7Y2BO58hgnx1NmpM
 base-what-time-is-it||Vn2GT0QSfnMPuc3f
 base-it-s-snowing||J2EoS-b-awFK6-WN
 base-it-s-windy||5TYyVTs-A3zMIA2-
-base-the-moon-is-bright||fI9sS0LIXylPxkps
+base-the-moon-is-bright||TQgb7CXeR2HEDfex
 base-the-dog-is-sleeping||ASWS8ZZ3ZTcKX2D-
 base-it-s-toast||vR07pvSqjcsB1vGk
 base-the-kite-is-red||iBJDOgv4qhkNW_vN
-base-i-see-three-books||Hp5Nq1Pzn8gwbzvL
+base-i-see-three-books||3oBtIRKIXDH2Uq2A
 base-the-duck-is-swimming||Ci4U72yzXasPG3gT
 base-a-yellow-umbrella-is-open||b0X89fxU6nlOV3FC
-base-the-cat-is-under-the-chair||Jb5yl9zPs7HfNUzY
+base-the-cat-is-under-the-chair||qcvP0vnCH520KHHr
 base-the-cup-is-on-the-table||vA8JhQ2g8m-g6jzr
 base-a-red-ball-is-in-the-box||Jl5UYZlisHxJOKjQ
 base-three-fish-are-swimming||3UmsICf2J9G3ALsx
@@ -43,24 +43,21 @@ base-the-backpack-is-blue||JtkxyYelxHW9I-vx
 base-floor|층|mCA_K9SfIKdxnlxD
 base-time|번|-8N6ldD37ZXS31Oq
 base-time|시각|AKxwiBAIggyvzcln
-base-dress-up|분장|-IOny02_ktKalYfT
 base-ring|울리다|w9W8mamTiWH4a-kq
 base-life|삶|kp1bmXrULCbURk8z
-base-country|시골|o9dKfYG13FXV5EtW
+base-country|시골|fZE7Gi1QMP3GXwoO
 base-part|부분|HEdC4yaQgpPuu3Pa
 base-have|있다|IzB53BRRXv0PgXR1
 base-have|시간이 있다|Es_KB6SrHu0XWKrv
 base-have|먹다|eeDpd1my0gXKyzf5
-base-have|증상이 있다|frXwdlHEq8tSlwML
 base-get|받다|bRTl0lZ81QXTYBQ9
 base-get|도착하다|SQCKa60YE40gt7qA
 base-get|사다|C3c9XasPFDya3ENv
 base-take|걸리다|FGAzcuOstmdiYEUd
-base-take|사다|CrCXXHZ7EvhU1KQa
 base-look|~해 보이다|99WpkuVQsbwceunj
 base-ask|질문하다|9cDBVmrtNgp99Wbu
 base-like|처럼|8cRHA0dgjV6L2Zub
-base-call|부르다|E66K4dYoOAWcVfLj
+base-call|부르다|zvVMolUPWjLyeJFz
 base-work|직장|aQC-_7TMgqVA_AnP
 base-play|놀이를 하다|BNQLTkFEru56yc9B
 base-turn|방향을 바꾸다|211AOzFyZPt0hd3J
@@ -73,5 +70,4 @@ base-first|첫 번째|TRKjCOnx-GPIPIAM
 base-first|먼저|YhfGvvBN-qdaK2wH
 base-last|마지막으로|deqQ6sD4hOEYP2qk
 base-last|지난|Fqkhw9bbvoFp98At
-base-next|다음에|k90LjcKNVv2wAUsQ
-base-right|그렇지|ROXlqZVKeLbBaQxx
+base-next|다음에|uuqLy7GjH60Xpn9z

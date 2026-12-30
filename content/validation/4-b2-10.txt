@@ -1,6 +1,5 @@
 # ID | 대표 뜻(단어·표현) | 교정 이력 번호 | 내용 확인값 | 출제 제외 사유(선택)
 @4
-base-nod|고개를 끄덕이다|0|1fkhuoi
 base-exhausted|기진맥진한|0|13t7s52
 base-overwhelmed|압도된|0|3wyybv
 base-optimistic|낙관적인|0|lucdec
@@ -16,7 +15,6 @@ base-outgoing|사교적인|0|qxlg5p
 base-arrogant|오만한|0|10v6zif
 base-cruel|잔인한|0|1o7axge
 base-emotional|감정적인|0|ufmuob
-base-romantic|낭만적인|0|mfmbbj
 base-as|비록 이지만|0|a6gp1e
 base-bear|부담하다|0|qj4m1p
 base-bear|지니다|0|8y6ucf
@@ -56,11 +54,8 @@ base-endorsement|홍보 모델 활동|0|a0lu9w
 base-exemption|면제|0|63ldq
 base-counteroffer|역제안|0|1xijlwf
 base-concession|양보|0|15lzqih
-base-depreciation|가치 하락|0|4tm90w
 base-scarcity|희소성|0|1vlcbd4
 base-overhead|간접비|0|1xn3t54
-base-restitution|배상|0|1sl4g4k
-base-misrepresentation|허위 진술|0|1xnynl2
 base-exorbitant|터무니없이 비싼|0|lff8qw
 base-prohibitive|너무 비싸서 엄두가 안 나는|0|rce21s
 base-deceptive|속이는|0|a9pv37
@@ -74,7 +69,6 @@ base-administrator|관리자|0|151viab
 base-syntax|구문|0|17ki999
 base-constant|상수|0|1tjeupc
 base-integer|정수|0|9gpqyk
-base-decimal|소수|0|1eouct2
 base-attribute|속성|0|18e5m0r
 base-debugger|디버거|0|lotrs0
 base-query|질의|0|7i3pl0
@@ -117,7 +111,6 @@ base-read-only|읽기 전용의|0|5xqrss
 base-statistical|통계의|0|1py37cj
 base-unwanted|원치 않는|0|3eyndq
 base-vertical|수직의|0|1rk7xt1
-base-automatically|자동으로|0|g7hsx7
 base-digitally|디지털 방식으로|0|1w1315g
 base-electronically|전자적으로|0|1s8ivip
 base-accurately|정확하게|0|lmotim
@@ -188,9 +181,7 @@ base-highly|대단히|0|60c4du
 base-personally|개인적으로|0|1kg00wy
 base-regrettably|유감스럽게도|0|ev71f4
 base-oddly|이상하게도|0|12hbo8c
-base-strongly|강하게|0|1wczwlt
 base-deliberately|일부러|0|kjneiz
-base-slightly|약간|0|12cgseo
 base-somewhat|다소|0|zv2zbe
 base-gladly|기꺼이|0|1jnzhl4
 base-respectfully|정중하게|0|1a7puap

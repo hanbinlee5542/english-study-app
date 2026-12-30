@@ -14,7 +14,6 @@ base-ambassador|대사|0|vxj1dk
 base-diplomat|외교관|0|91liky
 base-nominee|지명자|0|1fsfqmv
 base-electorate|유권자 전체|0|o3q5nx
-base-referendum|국민 투표|0|b67eko
 base-turnout|투표율|0|128yybb
 base-constitution|헌법|0|1khm927
 base-regime|정권|0|64rog7
@@ -66,7 +65,6 @@ base-evict|퇴거시키다|0|uayk6q
 base-flee|달아나다|0|1r76hc
 base-competing|경쟁하는|0|1wffigy
 base-absentee|결석자|0|1a7aapa
-base-slogan|구호|0|8ehtzp
 base-outlook|전망|0|gd551k
 base-legalize|합법화하다|0|rjynxf
 base-repay|상환하다|0|qkpf2v
@@ -96,7 +94,6 @@ base-novelist|소설가|0|1hmieqf
 base-butcher|정육점 주인|0|1jp48q4
 base-janitor|건물 관리인|0|1nebg7p
 base-bartender|바텐더|0|10z6om0
-base-bodyguard|경호원|0|dh51fv
 base-apprenticeship|도제 훈련|0|14657zz
 base-punctuality|시간 엄수|0|w0tgfn
 base-sponsorship|후원|0|fh8f4o
@@ -217,7 +214,6 @@ base-tortellini|토르텔리니|0|1m7hu1g
 base-dwelling|주거지|0|1poak3b
 base-beam|활짝 웃다|0|n2kaq
 base-conservatory|유리 온실|0|wzp011
-base-laminate|합판형 마감재|0|1xjiin4
 base-perpendicular|수직인|0|11f5xi1
 base-spherical|구형의|0|jgcd20
 base-frequency|주파수|0|awawm
@@ -243,7 +239,6 @@ base-makeup|구성|0|1ydyxeb
 base-legend|범례|0|1s96ypk
 base-essayist|수필가|0|pw60e2
 base-cameo|카메오 출연|0|1tjffba
-base-pyrotechnics|불꽃놀이 기술|0|eiwxkv
 base-parkour|파쿠르|0|sxm6iv
 base-kayaker|카약을 타는 사람|0|1565j8p
 base-sportsman|남자 운동선수|0|101mefc
@@ -251,7 +246,6 @@ base-bunt|번트|0|yq0m89
 base-dean|학장|0|ylday7
 base-fieldwork|현장 조사|0|1bpbdpw
 base-extracurricular|정규 수업 외의|0|v50qz9
-base-divisor|나누는 수|0|1hj336z
 base-quotient|몫|0|1cwqr95
 base-theorem|정리|0|1jz8ib9
 base-polygon|다각형|0|29kiy2
@@ -260,5 +254,4 @@ base-absolute|절대적인|0|17vd251
 base-obtuse|둔각의|0|fpwgde
 base-participle|분사|0|1gzy8i2
 base-reflexive|재귀의|0|nkxwxu
-base-rhubarb|루바브|0|1qs1y2a
 base-shave|얇게 저미다|0|19114zn

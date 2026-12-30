@@ -113,3 +113,42 @@ base-shoplifter|가게에서 물건을 훔치는 사람|0|v74n5a
 base-worn-out|닳아서 못 쓰게 된|0|1rajjqb
 base-railcar|철도 차량|0|1n3qp83
 base-motorcyclist|오토바이 운전자|0|100stmq
+base-doodle|낙서하다|0|12wsgde
+base-dimple|보조개|0|17nxvg1
+base-glow|은은하게 빛나다|0|1i67r9e
+base-breadbox|빵 보관함|0|2j43dj
+base-ballpark|야구장|0|wzo3h4
+base-airship|비행선|0|1am2ais
+base-starship|별 사이를 여행하는 우주선|0|hupdsa
+base-kickball|발야구|0|40ad5h
+base-playdate|아이들끼리 놀기로 한 약속|0|1gfr1o4
+base-cookout|야외에서 음식을 구워 먹는 모임|0|8pr315
+base-sleepyhead|잠꾸러기|0|1t7xowl
+base-catnap|짧은 낮잠|0|1962x2d
+base-moonbeam|한 줄기 달빛|0|1hpoia1
+base-anthill|개미가 쌓은 흙더미|0|1dac0sc
+base-birdseed|새에게 주는 모이용 씨앗|0|yichk2
+base-flagpole|깃대|0|11xwh47
+base-sheepdog|양을 모는 개|0|1cd0nyi
+base-houseboat|집으로 쓰는 배|0|otxm1u
+base-wobbly|흔들거리는|0|1kcdupk
+base-cuddly|꼭 안고 싶을 만큼 포근한|0|1u3y9cm
+base-snip|가위로 싹둑 자르다|0|19wmtty
+base-chatter|재잘거리다|0|49quze
+base-thumbprint|엄지손가락 지문|0|e47r1e
+base-honeycomb|육각형 칸이 모인 벌집판|0|14vubk4
+base-blush|얼굴을 붉히다|0|eswdnn
+base-glance|힐끗 보다|0|k4h79y
+base-gaze|한동안 가만히 바라보다|0|1gdh249
+base-gasp|숨을 헉 들이쉬다|0|j9n0x2
+base-tiptoe|발끝으로 살금살금 걷다|0|h3w3nf
+base-mixture|섞어 만든 혼합물|0|o6o1a5
+base-unlike|~와 달리|0|1ryf273
+base-meanwhile|그사이에|0|w4x2o8
+base-basically|기본적으로|0|1m3856z
+base-totally|완전히|0|1acm0im
+base-reality|현실|0|x8btwo
+base-imaginary|상상 속의|0|h43kfk
+base-naturally|자연스럽게|0|eu82mt
+base-chemical|화학 물질|0|kuk7va
+base-therefore|그러므로|0|r03z8m

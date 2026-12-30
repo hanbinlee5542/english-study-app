@@ -71,7 +71,6 @@ base-estate|부동산|0|2wpxai
 base-proprietor|소유주|0|1i84b00
 base-marketer|마케팅 담당자|0|1auxf7w
 base-copyright|저작권|0|3re6p2
-base-tourism|관광 산업|0|1m3caxu
 base-opening|개점|0|1ax94j9
 base-coverage|보장 범위|0|2he7i8
 base-regain|되찾다|0|x0o6pj
@@ -184,7 +183,6 @@ base-lard|돼지기름|0|kqyt0e
 base-brisket|소의 양지머리|0|67m60f
 base-turnip|순무|0|hgav6u
 base-artichoke|아티초크|0|1ax1bzp
-base-quinoa|퀴노아|0|1arg9fi
 base-gnocchi|뇨키|0|172y13n
 base-crisp|선명한|0|1rin5wa
 base-occupancy|입주|0|t0cacc
@@ -195,7 +193,6 @@ base-beam|들보|0|1u0o2he
 base-bracket|받침대|0|e2nxw2
 base-switchboard|배전반|0|1combet
 base-vinyl|비닐|0|15615qo
-base-linoleum|리놀륨|0|ris68g
 base-plywood|합판|0|14xuecg
 base-plaster|회반죽|0|175stit
 base-drywall|석고 보드|0|1080rto
@@ -207,7 +204,6 @@ base-base|기지|0|196f731
 base-machinist|기계공|0|2kwf6j
 base-forewoman|여성 작업반장|0|142yhr8
 base-girder|대들보|0|lbqo9j
-base-truss|트러스|0|1aqwm54
 base-brace|버팀대|0|ozbvxr
 base-bass|농어|0|ap5p7m
 base-verse|운문|0|ng89r
@@ -222,11 +218,7 @@ base-snooker|스누커|0|wl2boq
 base-sportswoman|여자 운동선수|0|1u9cwu6
 base-postseason|정규 시즌 이후 경기|0|1p1oj57
 base-statistician|통계학자|0|yk6585
-base-numerator|분자|0|1e11hkh
-base-denominator|분모|0|q1th0f
-base-coefficient|계수|0|12y1fb9
 base-exponent|지수|0|1cgnfk4
-base-trapezoid|사다리꼴|0|acdtgh
 base-symmetry|대칭|0|13ssyf2
 base-cardinal|개수를 나타내는|0|1hsgauu
 base-quadratic|이차의|0|mtfea0

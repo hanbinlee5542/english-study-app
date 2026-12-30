@@ -26,15 +26,16 @@ const tokens=s=>[...s.matchAll(/[a-z]+(?:-[a-z]+)*/gi)].map(m=>key(m[0]))
 export function inspect(rows,signals){
  const words=rows.filter(i=>i.level===1&&!i.alias)
  const byEn=multimap(words,i=>key(i.en)),byPrompt=multimap(words,i=>norm(i.prompt))
- const output=[], counts={}, bands={},totals=[0,0,0],newCounts=[0,0,0],deferred=[]
+ const output=[], counts={}, bands={},totals=[0,0,0],newCounts=[0,0,0],deferred=[],upper=[]
  for(const item of words){
   const {grade,band,priorGrade,example,en,ko}=item
   if(levels.includes(grade)){
    totals[grade]++
    if(priorGrade===null)newCounts[grade]++
-  }else if(grade===3&&priorGrade===null){
-   // Still review every newly authored B1 sense. Never count it in the A2 total.
-   deferred.push(item.id)
+  }else if((grade===3||grade===4)&&priorGrade===null){
+   // Higher additions have a separate count and the same sense-level checks.
+   if(grade===3)deferred.push(item.id)
+   else upper.push(item.id)
   }else continue
   increase(bands,grade+'/'+(band??(grade===0?1:3)))
   if(priorGrade===undefined&&band==null)continue
@@ -57,7 +58,7 @@ export function inspect(rows,signals){
   if(initial&&same.length>1&&same[0].ko!==ko)flags.push('other-sense')
   if(initial&&['전치사','접속사','조동사','관사','한정사'].includes(item.part))flags.push('grammar')
   if(initial&&!['감탄사','명사','수사','대명사'].includes(item.part)&&item.topic==='사회')flags.push('abstract')
-  if(priorGrade===null&&(segment.length>[7,10,14,16][grade]||harder.length))flags.push('example')
+  if(priorGrade===null&&(segment.length>[7,10,14,16,18][grade]||harder.length))flags.push('example')
   if(alternatives.length)flags.push('ambiguous')
   if(priorGrade===null&&same.some(i=>i.id!==item.id&&i.meanings.some(m=>item.meanings.some(g=>norm(g)===norm(m)))))flags.push('duplicate-gloss')
   if(grade===2&&sourceGrades[0]===0&&same.length===1)flags.push('earlier-list')
@@ -73,7 +74,7 @@ export function inspect(rows,signals){
  }
  const score=({flags})=>flags.reduce((n,f)=>n+(['ambiguous','duplicate-gloss'].includes(f)?100:1),0)
  output.sort((a,b)=>score(b)-score(a)||a.grade-b.grade||a.id.localeCompare(b.id,'en'))
- return {rows:output,summary:{version,hasSignals:!!signals,totals,newCounts,newB1:deferred.length,bands,affected:output.length,counts}}
+ return {rows:output,summary:{version,hasSignals:!!signals,totals,newCounts,newB1:deferred.length,newB2:upper.length,bands,affected:output.length,counts}}
 }
 export function audit(folder,reference){
  if(!local.test(folder)||folder.endsWith('/..')||reference&&(!local.test(reference)||!reference.endsWith('.json')))throw Error('Use project-local snapshot and signals')

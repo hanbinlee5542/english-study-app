@@ -8,7 +8,7 @@ import {join} from 'node:path'
 // The serializer change below only hard-links verified restricted audio
 // groups. The login shell, compiler, API route and Worker have no exception.
 const added='0'.repeat(40)
-const tools=new Map([
+const introTools=new Map([
  ['scripts/batch/assemble.py',['dfd52d7fad59f7a610ac54a84bb4a9e90b00c74c','e5853c7c8c4ab6de0f6b08d9569cbe8a0c27b9e0']],
  ['scripts/batch/clip-plan.mjs',['5c9dac11ac22737cdf3185f8d44d2fc674af0499','7b222ec1dfc36c2d34c48d3971c4479a770e268a']],
  ['scripts/batch/example_clips.py',[added,'647cd7f242387003afe37a71aa81171c0dbee53b']],
@@ -20,6 +20,15 @@ const tools=new Map([
  ['scripts/connected-reading.mjs',['b1fca25bdc2ef2b2fe594bba9793114dcad6b6f6','b1cc7651b746d8f59dc2bc53641654631fa2c03b']],
  ['scripts/isolated-reading.ts',['ca9a141da6f78838dc6aeed46d78dff4a352f4c2','748bff425b10e231a6da7c86b2ad548233404e30']],
  ['scripts/lessons.mjs',['cf8ca13f4eb9ae6d13e3b0ed78f5e0a74ba693e8','5b2a65513344d5c4816078eaaea7fca9bf28267d']]
+])
+// 307 -> 308. Only vocabulary placement, pronunciation and offline migration checks.
+const recallTools=new Map([
+ ['scripts/batch/level-audit.mjs',['7fa6911c88a2df4e622d20d31d31b0372209dd0c','7b6a0f56e5c5a931b710863d314444e3ac3a5403']],
+ ['scripts/check-course-update.mjs',['982130e490320b9cd7a9a03dad1872050898340d','c99b0f5654e98a566358bac98aaacd7a5bd212ae']],
+ ['scripts/connected-reading.mjs',['b1cc7651b746d8f59dc2bc53641654631fa2c03b','5d589e5ecd23d12d07736cf6e08576ccb3e66adc']],
+ ['scripts/english-speech.mjs',['a8657d5391e646e2e344afdbdf886b199a382333','3762de149e37bc92a3e9f0fe6a15f020e66f2d71']],
+ ['scripts/isolated-reading.ts',['748bff425b10e231a6da7c86b2ad548233404e30','22b3db69d416012228a8c5d7f8e992c28f0afb10']],
+ ['scripts/lexicon.mjs',['8398052f3197c7f082d619bd70cbcf026cf31267','aeb07663174357bf938c8b4ab57493b5934117ce']]
 ])
 const dataFiles=new Set(['public/data/lexicon.json','public/data/words.tsv','public/data/lessons.json'])
 const releaseFile='scripts/content-version.mjs'
@@ -33,6 +42,8 @@ function versionSource(stamp){
 }
 export function reviewedMaterialChanges(rows,previous,next,readVersion){
  if(previous===next||![previous,next].every(v=>/^\d{4}\.\d\d\.\d\d\.\d+$/.test(v)))return false
+ const tools=previous==='2026.12.30.307'&&next==='2026.12.30.308'?recallTools:
+  previous==='2026.12.28.306'&&next==='2026.12.30.307'?introTools:new Map()
  const seen=new Set()
  let count=0
  for(const [file,from,to,status]of rows){

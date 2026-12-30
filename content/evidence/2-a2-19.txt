@@ -49,7 +49,7 @@ phrase:vocabulary-notebook|단어장|pdt93FNU3g3YZM3-
 phrase:write-down|적어 두다|yGzARf81d_qoWlDa
 phrase:take-notes|필기하다|8uhymlnlRsaypFBb
 phrase:look-for|찾다|oOQdWuWKHDsDAqLl
-phrase:ask-for|요청하다|tBkUxuPSw-51Bol4
+phrase:ask-for|요청하다|N3GCsSkm0V4X93go
 phrase:look-forward-to|기대하다|RCjCyqnJFSZydvi2
 phrase:break-down|고장 나다|Wg2xyLUfturcU1tG
 phrase:turn-down|낮추다|hRqwHTCzecz3kNvo
@@ -64,7 +64,7 @@ phrase:on-the-way|가는 길에|yxeCneMTYZmRyesZ
 phrase:for-the-first-time|처음으로|4lTO-EqAGMLrF3uw
 phrase:bowling-alley|볼링장|IA-47dzchac_oUea
 phrase:ice-rink|아이스링크|d1gnkPSAtqiSyEtW
-phrase:flight-attendant|승무원|U0Igy8Z99gel-rYb
+phrase:flight-attendant|승무원|zKkV53cM2Xi3xiwk
 phrase:double-bed|더블 침대|fEkG4jB-upy_anWT
 phrase:double-room|2인실|Pr_3PA9dGgEl_3YH
 phrase:registration-desk|접수처|8fjdFSzjMtdOY6y8
@@ -72,7 +72,7 @@ phrase:kickoff-meeting|첫 회의|PC17ccjSOqKqhpOH
 phrase:follow-up-meeting|후속 회의|T0wDEU7lAQtQkZzQ
 phrase:airplane-mode|비행기 모드|NLHU6eYM8lGhxbAY
 phrase:dark-mode|다크 모드|KvZvtFy5UAIAYBNs
-phrase:a-slip-of-paper|종이 한 조각|R6sN5taE38RbGFsS
+phrase:a-slip-of-paper|종이 한 조각|di-j6mcUR_HN7aJi
 phrase:first-aid-kit|구급상자|0HQURzGTEHb0Qzd6
 phrase:sporting-goods|스포츠용품|GNeuMZi0zV6heRRG
 phrase:a-piece-of-jewelry|장신구 한 점|Vz3aHYnReqvSaOg4
@@ -84,13 +84,13 @@ phrase:study-for-a-test|시험을 준비하다|tkrjdiIrRy4-taGh
 phrase:take-off|이륙하다|zb206QY898d_di19
 phrase:take-off|벗다|qphp4RRJUuGXlRIn
 phrase:put-on|입다|cwc-8xVw-KXYSV-I
-phrase:put-on|틀다|NAzWxfNIdyavxvG6
+phrase:put-on|틀다|0BEo_v328namhnil
 phrase:take-out|꺼내다|pWHUOeptdWnZCRF-
 phrase:take-out|내다 버리다|l_wSywm10EPoT4Xt
 phrase:at-ease|마음이 편한|Y7ZBItcXsawDtm7J
 phrase:cold-brew|콜드브루|OchTTpOi1dDNZ3B9
 phrase:dry-cleaner-s|세탁소|VKYZxs_1O273NGHE
-phrase:dry-cough|마른기침|C7nh9jPYgGh3739s
+phrase:dry-cough|마른기침|ZLRaUUXRMy1LyARK
 phrase:go-down|지다|Qa_RQloj1Cx2yCB9
 phrase:go-down|가라앉다|pcKTESHnz2GiRrdB
 phrase:go-down|떨어지다|1aE0qXTdfFPD_Cax
@@ -113,18 +113,18 @@ phrase:smoke-detector|연기 감지기|9ZGJbwpu2S88g-eE
 phrase:for-rent|임대 중|EjQXIwkM2w-0_4S0
 phrase:move-into|~에 이사하다|MMHorC1R3ADa_iru
 phrase:move-into|~로 이동하다|mEQDBLz_KtNahd8M
-phrase:move-out-of|~에서 이사 나가다|lyXCB4zQDuWX_-ca
+phrase:move-out-of|~에서 이사 나가다|rIdy161Dkh9NDpL1
 phrase:move-out-of|~에서 벗어나다|OPO7V91MTowqANH1
 phrase:walking-tour|도보 여행|cXa2ThIP-xZqIXA9
-phrase:hand-out|나눠 주다|M4S9QC-cKE4OHoi7
+phrase:hand-out|나눠 주다|8qES2bQA43jc-Q4a
 phrase:pop-up|갑자기 나타나다|xT2D-XdiPQky3m9N
 phrase:wait-in-line|줄 서서 기다리다|kVM8g6kS4aJCZ39f
 phrase:time-slot|시간대|o2auhJWljmb_Az2r
 phrase:screen-time|화면을 보는 시간|Fq2Re_3403PAfxlv
 phrase:fairy-tale|동화|seQjh-9Z_kdceO8x
-phrase:teddy-bear|곰 인형|VyUb_IonARBoyX3N
+phrase:teddy-bear|곰 인형|ZgoifymT14PUyWm7
 phrase:flea-market|벼룩시장|bsuNbL56YK1XMmHM
-phrase:corn-on-the-cob|통옥수수|12tXMY1IHS7AWb10
+phrase:corn-on-the-cob|통옥수수|YYD5KmOXKpgvEIn6
 phrase:four-leaf-clover|네잎클로버|-S09Cw1nHrfq_TrB
 phrase:lower-back|허리|qcsY950MsKkrVW4w
 phrase:roller-coaster|롤러코스터|vFA4x97Gmba2-pgP
@@ -174,7 +174,7 @@ phrase:on-the-house|가게에서 무료로|8yce-PZ_aexwTVXz
 phrase:split-the-bill|각자 나눠 내다|tuBD4EVUGMgHSzi8
 phrase:separate-checks|개별 계산서|XFkmDs_x2JxZ7nsD
 phrase:grab-a-bite|간단히 먹다|nl-6loBjv8Y5JFx6
-phrase:help-yourself-to|마음껏 드세요|crC9m-OesJhR1IcS
+phrase:help-yourself-to|마음껏 드세요|ug8nKoJZLN1erj2G
 phrase:order-ahead|미리 주문하다|2dfIuNf6Ujeh2zO2
 phrase:dig-in|먹기 시작하다|K5iiuEaO5wyJgn9w
 phrase:pay-the-bill|계산하다|2aCm91r2t9DvO7i9
@@ -184,13 +184,13 @@ phrase:room-temperature|실온|xZUOCJeci0UKEAo3
 phrase:go-bad|상하다|lTLT5W_z9IELgV9W
 phrase:heat-up|데우다|8qzfAV3YUcIuiM3K
 phrase:leave-out|빼다|e--gSJL6Pm15PPuv
-phrase:ground-beef|다진 소고기|V40piXk9vCinqgtw
+phrase:ground-beef|다진 소고기|dTaF29w_B_W4H4ZU
 phrase:cutting-board|도마|eOLDT-tuS6wYvCYC
 phrase:by-weight|무게에 따라|p6_9uiICextQ9hqp
 phrase:in-season|제철인|Ls0SZ1TWHxlg88jZ
 phrase:throw-away|버리다|alDoRActzB3rbTKS
 phrase:in-half|반으로|GnyJpDsIU95oTn7y
-phrase:left-over|남은|CQ1sHGRpTt4p0z1H
+phrase:left-over|남은|eU_aI8ZkVPMIst5f
 phrase:set-menu|세트 메뉴|8hoVQfqpSRJvb4Px
 phrase:run-late|예정보다 늦다|JnjWuLP5iy3V73XE
 phrase:is-it-all-right-if|해도 괜찮을까요|ihKt4jSCmlajFVjS
@@ -221,7 +221,7 @@ phrase:toll-road|유료 도로|tm7_8DN0ocsBoCmj
 phrase:parking-ticket|주차 위반 딱지|VFn3gq9tpVuNcTWI
 phrase:public-transportation|대중교통|tSp3B5FOI4Bg72GI
 phrase:express-train|급행열차|ch4K3ByeJR1drT-E
-phrase:local-train|완행열차|OJ9Zv0gO7EQ2VY0G
+phrase:local-train|완행열차|S5LpUu0mLflNwhkZ
 phrase:bike-lane|자전거 전용 차로|fGV7pCc_k43bX6TJ
 phrase:speed-limit|제한 속도|c7ntlnr_RRa4y5X_
 phrase:go-through-customs|세관을 통과하다|ovjmEC8gxz8iUZHO

@@ -7,7 +7,6 @@ base-dip|찍어 먹는 소스|0|1wewddp
 base-microwave|전자레인지|0|12ny7iz
 base-peel|껍질|0|3bslsl
 base-refund|환불하다|0|1if1sj2
-base-method|방법|0|cus70x
 base-description|설명|0|usq1su
 base-explanation|설명|0|1ccogkt
 base-scale|규모|0|1pip4pi
@@ -85,7 +84,6 @@ base-blizzard|눈보라|0|nq1mjp
 base-scorching|찌는 듯이 더운|0|1r5dx3t
 base-mudslide|산사태|0|1c9eb3z
 base-thorn|가시|0|1yz701n
-base-willow|버드나무|0|153740d
 base-firefly|반딧불이|0|2lqfmg
 base-hammock|해먹|0|ogap7v
 base-mow|잔디를 깎다|0|330z9h
@@ -98,7 +96,6 @@ base-banister|계단 난간|0|p6w6r5
 base-ornament|장식품|0|12pyjuw
 base-rust|녹|0|165aiw7
 base-frequency|빈도|0|3l26nj
-base-brass|황동|0|16lbtlj
 base-twenties|20도대|0|fb3z2w
 base-thirties|30도대|0|ndgmoh
 base-eighties|80도대|0|lwinld

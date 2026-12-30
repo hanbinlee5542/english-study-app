@@ -10,7 +10,7 @@ base-beet|비트|bVy8q0GcjKPHscFf
 base-melt|녹다|APD4kwj3ipjUYWD_
 base-measure|측정하다|PBDOGlSNaIrFKzDK
 base-squeeze|짜다|RHW33zY9qo_-Uwl2
-base-organic|유기농의|Sl-VIi4-70uzIZZG
+base-organic|유기농의|tsEr18NfY0nvlcIJ
 base-belt|운반 벨트|yufVuGXpwSjadRnQ
 base-style|양식|dt_FQ30H3I9soC-_
 base-rent|임대하다|mtaEbEkyBxdU12yk
@@ -22,7 +22,7 @@ base-outlet|콘센트|SpZP8qgm4lwI5b1I
 base-clerk|사무원|cCgAPuDQu4ZQRT7B
 base-original|독창적인|fWz3byzBZ9U361PP
 base-reception|피로연|djaTPd2k0TkCfxvs
-base-direct|연출하다|V_56QJWID4o1zTBq
+base-direct|연출하다|p-mAxYYT0v2kLwUO
 base-transfer|환승|3gwSb5c0JwWdvcOS
 base-suburb|교외|sWcc6uXxZSbsvGqI
 base-fountain|분수|Uiwh9G27kluj9BmG
@@ -37,7 +37,6 @@ base-membership|회원 자격|IDUINGbLHAvAHYhW
 base-league|연맹|b3wMQUfFuCju7ywc
 base-producer|제작자|UFM9D9MsOV842AYF
 base-documentary|다큐멘터리|EJdZsK8Szw4wOaQt
-base-fiction|소설|McIxFQdwwzkqSbcn
 base-sculpture|조각품|tfGjhUqOZUbw1N9d
 base-entertain|즐겁게 하다|0zj0oilMepGYP9r_
 base-admire|감탄하다|pazTS3MWUqQU3cJE
@@ -45,7 +44,7 @@ base-edit|편집하다|6DPHNiduQlQv5WFm
 base-participate|참가하다|nJtGxcUfc7vQr66z
 base-course|코스|fyXffu3S3Bpp5mKQ
 base-note|유의하다|k3t4F3ZujNc1Huw4
-base-degree|정도|e9ZNVfa95bv7ABoN
+base-degree|정도|o74AiDiVnCiavz3f
 base-scholarship|장학금|RAl1PJH6XfXL8wIw
 base-tuition|수업료|EvP-3KtLPUKhmNC-
 base-requirement|요건|i3IOKBYCCyyZhV9i
@@ -60,7 +59,7 @@ base-fund|기금|6Lpip9P5_f7MZ8cL
 base-finance|재정|2NXyR0iXyFX5OJyy
 base-rate|비율|lvLB68qtLKNcSOIY
 base-benefit|혜택|9zFs6cA01y41Ugmp
-base-economy|경제|iyKsGGzhBcA5Gg9i
+base-economy|경제|qj-8sbB6LhA4Gbwt
 base-hire|신입 사원|eyItQdOHWDgbATo1
 base-inform|알리다|ZdDbSv4f8Unuxwuy
 base-announce|발표하다|y7hsIcdTaAanwX-j
@@ -85,16 +84,16 @@ base-stable|마구간|yt3g50K7GX4efpAM
 base-skin|가죽|6DmVkp9KXanNOXvJ
 base-emergency|위급 상황|ZD58urMo-pXL-erH
 base-cover|이용 범위에 포함하다|2I_IaaqeXE8D9xve
-base-heel|발꿈치|K0cJFsNEm_W7hos-
+base-heel|발꿈치|7wybmakw4NHZkhgb
 base-hip|엉덩이|chsI_sLOuHcU2K9-
 base-thigh|허벅지|dh47mQIvl2eJX04X
 base-fingernail|손톱|ahE5nU_Wd5yQ3FjI
-base-oxygen|산소|UTio7h6eQjFi7X0F
+base-oxygen|산소|wCpOHRumXrUJORfa
 base-ache|쑤시는 통증|QxCQbBDkjBVN7_cb
 base-prescription|처방전|Qpc50XfxlKRLyekx
 base-injection|주사|ujhS7MY-CxT-IPrM
 base-heal|낫다|lrW7PPWzwDc27bQw
-base-rub|문지르다|ajW0i6i33Jley4Ai
+base-rub|문지르다|aky_72Wq5CGtjgQk
 base-rescue|구조하다|xuPEqGNULqwXy7kU
 base-minor|사소한|dMmBjadix9mYTZwW
 base-regret|후회|1fCBJ3qw_JxBdCjW
@@ -114,27 +113,27 @@ base-coastline|해안선|5RjR9hsszuHuGHdK
 base-width|너비|fbY2g5v8aAxJxwgt
 base-copper|구리|8AaMonPZNTQgerCV
 base-universe|우주|ydiWaS-u3ZqKHEEI
-base-starfish|불가사리|7V6BV94vvNKTxoHN
-base-beak|부리|qbbFGbHfpbVVuvhk
+base-starfish|불가사리|acY-pMDwl_fI0PCU
+base-beak|부리|o0ErDBQuTuVvm1bl
 base-maple|단풍나무|R53jVn0VV57qhdI6
 base-reuse|재사용하다|b_mc4HjmLzmtjgab
 base-remain|남다|sFvarK_8WX-TNe-n
 base-shelter|피난처|dxaV230u7s1GYvCY
 base-chase|쫓다|h6tEJxGaJMCEbCWy
-base-lay|알을 낳다|zWJwytOQJNpCvU6A
-base-shallow|얕은|Z2R_F4MBtlhA-5_F
+base-lay|알을 낳다|55PF3q1IkXy82LMN
+base-shallow|얕은|gr-zd-Jz2svS9ue7
 base-rocky|바위가 많은|EKZVoXJSyL5frOYG
 base-rare|희귀한|egM201dZISsxE1yj
 base-society|학회|IqV-YOXKXSc1ErAN
 base-state|상태|5JLQVm3sMELr2owd
-base-identity|신원|6TWy4JmquxGS691-
+base-identity|신원|lxtN1-4KVMVnJjW1
 base-province|지방|e74upn0GJvE9HjUy
 base-politics|정치|J8KfZB-QkGvDpKuz
 base-mayor|시장|L7g1WEkdH1UZcMG9
 base-minister|목사|z1yN-GW6ZZanthnR
 base-council|의회|IoLdInX3H8d4nlGx
 base-vote|표|k2MDNMpTbGCbkv7F
-base-enemy|적|4p0P3_QHSSDu9a2e
+base-enemy|적|9Utq4s7i1m6j4kKV
 base-charity|자선 단체|QMTBF4FPgPD9X7Sw
 base-prayer|기도|_bdZXwr-N7BxTMAE
 base-viewer|시청자|Oszh9DvvF-XyzXin
@@ -155,13 +154,12 @@ base-shoot|새싹|rOGPS5uxUozMJLHJ
 base-cling|달라붙다|HjQKhq2MHifY_7o8
 base-bind|묶다|vwx2tXuE42EIvTG5
 base-draft|외풍|SXh8Mt1OP3RXw65e
-base-suite|프로그램 모음|DZHNEcZozCptC30d
+base-suite|프로그램 모음|JYdgzi4xa-8iesY9
 base-slip|슬쩍 넣다|NLhZfWMQ87IKuwZP
-base-hazy|안개가 낀|T9FSFN5bVP2zASPt
-base-unsettled|변덕스러운|6KiD_otXF3owzV6G
+base-hazy|안개가 낀|YD0C8Ehiu6EcYlmc
+base-unsettled|변덕스러운|MqrDkAu_h9mNrqHp
 base-giveaway|무료 배포 행사|I3N8wvNSIK0b4fgL
 base-crack|깨다|k3Tvlr9k3UUel6BC
-base-clientele|고객층|I3D9nbv8z7A_Gh1P
 base-franchise|가맹점|hQ-4CX4yl5sgUQg6
 base-popularity|인기|ztJIld1_MhpF9lW2
 base-shortfall|부족분|-g4plJgTQAl9Ehci
@@ -190,9 +188,8 @@ base-reverse|후진하다|jDpQtQGUltNcdzdx
 base-shared|공유되는|xHAFOBXz5PWLKjxB
 base-depress|우울하게 하다|Ifwc-ofO_WX7UqTC
 base-sponsor|후원하다|BkLwaQUNJQx0-uC-
-base-asylum|망명|vRKHqVxjojYfvNWl
-base-ancestry|혈통|GZd1omQyQSSCazHz
-base-ethnicity|민족적 배경|VLBWEOQR9T59cMRi
+base-ancestry|혈통|TCVvuW4Bwwj_jRJl
+base-ethnicity|민족적 배경|M9k-vVDmt2ebmpHs
 base-welfare|복지|AdQXjPpLGI00gg_G
 base-evacuation|대피|9JwrspZNhPqiuzVr
 base-fundraiser|모금 행사|Hj_XJiA6Ph9c_e2Y
@@ -214,7 +211,7 @@ base-hailstorm|우박이 쏟아지는 폭풍|h2DPS6V-Tivi9ddW
 base-astronomer|천문학자|ntdfBax2NnugvLji
 base-astronomy|천문학|P8i_5GxefSBjOzav
 base-humidifier|가습기|NbfaCgQjMjW37C5Q
-base-cloudless|구름 한 점 없는|k5Yv6g8aB6y5pjke
+base-cloudless|구름 한 점 없는|U5yIVxIXQqJuqgxJ
 base-shoreline|물가의 경계선|DsViXHg0dH1iW9Mb
 base-reef|암초|n9I4iOhlFv1XyjKi
 base-hilly|언덕이 많은|WudT7xlmnpns8Kx-
@@ -229,7 +226,7 @@ base-cracked|금이 간|KczHCx3ocG3dvD82
 base-bubble|보글보글 끓다|phJHbNrCnv-EwpEw
 base-obedient|말을 잘 듣는|L1vNTRaPbaaN0TWn
 base-coop|닭장|6CA77sMR26qkjtPA
-base-snout|주둥이|GIwTWPaNsCAgtMeQ
+base-snout|주둥이|4vSvjC6O1eHZk1qX
 base-reindeer|순록|pLNOEUja_9-JTMjb
 base-fierce|사나운|1k6p0yppHisjVJTD
 base-skillet|프라이팬|J1nhBd763b6zx3CL
@@ -241,48 +238,46 @@ base-crisp|상쾌한|DOvbMULBEDpnnniq
 base-disassemble|분해하다|PDDYSvW92TIP9LPH
 base-drafty|외풍이 드는|Za3BeVFDo7NbBrgj
 base-planter|화분|gTO3UW69xRQZgpLB
-base-headboard|침대 머리판|JULMwaXP0zb535kW
+base-headboard|침대 머리판|Nb1Dwi0FBLRkJSKp
 base-duvet|이불|kecue_xXpjYZk3uB
 base-rattle|달그락거리다|e97mlxADx1QYmXCs
 base-radiator|라디에이터|n4HxCMqq_zPHS8mQ
 base-furnace|난방로|NhNMglsUQwa6fV8N
 base-vent|통풍구|L-YQmDypULFsAsbo
-base-dehumidifier|제습기|UZD4t6buJtvpwRMM
 base-curve|휘다|OctbubMlQLflDPNq
 base-gap|차이|U3dpzZroLXJX6Zaf
-base-moat|해자|nsEnilj3BMcJIF-A
+base-moat|해자|cvQ4y_slN7BLX1yI
 base-mason|석공|NC6NovTxJ_tceEkH
 base-blacksmith|대장장이|V6JteHnioBD4DIS-
 base-twenties|20년대|iDbQ8_dtjuhbxG8T
 base-thirties|30년대|z_OVXXR_5_lCTVZT
 base-eighties|80년대|bLxFs4lUrxOFCvGF
-base-prop|받쳐 놓다|N82FuRd0bo0YYGb8
-base-certainty|확실성|VKLjMXmrrkHoOCyA
+base-prop|받쳐 놓다|6NYzIK77OSHD49_w
+base-certainty|확실성|4gBqrsPDMy-nvOhP
 base-tabletop|탁자 윗면|dieTChq4-_pYVUbz
 base-rosebush|장미 덤불|VyIwrdaST_qyjDjG
 base-stump|나무 그루터기|Q4rxlqPrQDn2JCej
 base-marble|대리석|6WqhL-oX6CltOw70
 base-marble|구슬|9Vl_c37Q60ymtHiI
-base-bow|활|5cVDy6365KPLovPq
+base-bow|활|UwXM1TNn0vJiM8NU
 base-cellist|첼로 연주자|5DdzLfKQ_uJNirpC
 base-pitch|제안|8R8E9HAYFCVLufTh
 base-symphony|교향곡|GipQJwZ9RXdAwDU5
 base-spotlight|집중 조명|1xbr1DIWMGdp1Qv7
 base-matinee|낮 공연|jx7lV_PKOz8ji0iC
-base-adaptation|각색|Z8waLObVtbTF99Ii
+base-adaptation|각색|lVpQmF-2iAFlTz2m
 base-screenwriter|영화 각본가|EAPTouova8EBM4uA
 base-mountaineering|등산|KdGSEBppYoKBoi9e
 base-breaststroke|평영|LbQv6JkQBvxlUlKA
-base-skydive|스카이다이빙을 하다|e5WelLcyiqZfn2zc
+base-skydive|스카이다이빙을 하다|rGDNm5K2Km4XxTIo
 base-timekeeper|시간 기록원|XfFOOM7aLI4dndcr
 base-sportsmanship|스포츠맨십|YboPrA-CQrW8l8wK
 base-racetrack|경주로|-f9WwAICkz3bCA_U
-base-cleat|운동화 바닥의 징|Jzo1DXCsQJhMVxYI
+base-cleat|운동화 바닥의 징|GY0xe4dny5THLwAs
 base-wristband|손목 밴드|JHP7PmASXCH1okee
 base-setback|차질|YZiai3ewV_joFIWa
 base-conversion|환산|8z7lzM3aUYIDkCN6
 base-rhyme|운|-I2jynthUeHrBxLx
-base-apostrophe|아포스트로피|m7BPJtFPRqKFyibh
 base-slash|빗금|WHfpoibKHHOatX0y
 base-antonym|반의어|Bl0cXmjVJrzE24FK
 base-intermediate|중급의|-vfKg844PppqYwPp

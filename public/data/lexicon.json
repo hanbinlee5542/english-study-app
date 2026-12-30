@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "version": "2026.12.30.307",
+  "version": "2026.12.30.308",
   "source": "Dayling",
   "usage": "이 앱의 공용 연습 자료",
   "review": "원본 선정 및 자동 형식 검사",
   "phonetics": "CMUdict + Dayling",
-  "spellings": 9040,
-  "headwords": 8706,
-  "basic": 5951,
+  "spellings": 9154,
+  "headwords": 8820,
+  "basic": 6055,
   "byGrade": [
-    828,
-    1120,
-    1926,
-    2077,
-    1511,
-    911,
-    333
+    698,
+    1095,
+    1927,
+    2335,
+    1533,
+    914,
+    318
   ],
   "contextual": {
     "words": 1412,
@@ -23,8 +23,8 @@
   },
   "missingPhonetics": 0,
   "examples": {
-    "spellings": 9040,
-    "pairs": 10337,
+    "spellings": 9154,
+    "pairs": 10451,
     "missingByGrade": [
       0,
       0,

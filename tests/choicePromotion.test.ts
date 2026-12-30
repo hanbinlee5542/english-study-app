@@ -58,8 +58,8 @@ function history(p:Profile){
 
 it('uses exact cutoffs for populations, per-area evaluations and display',()=>{
  expect(stages.map(r=>[r.units.size,r.required,r.areas[0].minimum])).toEqual([
-  [915,915,275],[1584,1584,476],[2975,2678,893],[2782,2504,835],
-  [1844,1660,554],[1008,908,303],[343,343,103],
+  [773,773,232],[1511,1511,454],[2986,2688,896],[3095,2786,929],
+  [1863,1677,559],[1011,910,304],[326,326,98],
  ])
  expect(stages.map(r=>r.priorTotal)).toEqual([264,1079,2571,3001,1844,1008,343])
  expect([0,12,20,23,67,1000,1500,3000,3001,1844,1008,343].map(areaMinimum))
@@ -252,7 +252,7 @@ it('keeps every existing promotion and refuses to manufacture a new one on an en
  expect(saved.prefs.decisions).toBeUndefined()
  expect(status(saved).complete).toBe(false)
  const newcomer=initialProfile()
- for(const item of items[0].filter(i=>i.priorGrade===undefined))add(newcomer,item,tasks[Object.keys(newcomer.attempts).length%3])
+ for(const item of items.flat().filter(i=>(i.priorGrade===undefined?i.grade:i.priorGrade)===0))add(newcomer,item,tasks[Object.keys(newcomer.attempts).length%3])
  expect(status(newcomer)).toMatchObject({grade:0,canAdvance:false})
 },30000)
 
@@ -343,7 +343,7 @@ it('offers a choice at every populated step only when the distinct area minima a
 
 it('does not restart the first hundred after earlier A1 practice in the old course',()=>{
  let p=initialProfile()
- for(const [n,item] of items[0].filter(i=>i.priorGrade===undefined).entries())add(p,item,tasks[n%3],{policy:undefined})
+ for(const [n,item] of items.flat().filter(i=>(i.priorGrade===undefined?i.grade:i.priorGrade)===0).entries())add(p,item,tasks[n%3],{policy:undefined})
  expect(status(p)).toMatchObject({grade:1,bridge:0})
  const priorA1=items.flat().filter(i=>(i.priorGrade===undefined?i.grade:i.priorGrade)===1)
  for(const item of priorA1.slice(0,35))add(p,item,'choice',{policy:undefined})
@@ -365,7 +365,7 @@ it('reassesses only the assigned member’s legacy word step across sync, backup
  let prior=initialProfile()
  prior.prefs.assessed=0
  prior.prefs.config.grade=0
- const old=items[0].filter(i=>(i.priorGrade===undefined?i.grade:i.priorGrade)===0)
+ const old=items.flat().filter(i=>(i.priorGrade===undefined?i.grade:i.priorGrade)===0)
  const moved=items[0].filter(i=>i.priorGrade===1).slice(0,12)
  expect(old).toHaveLength(264)
  expect(moved).toHaveLength(12)
@@ -387,9 +387,9 @@ it('reassesses only the assigned member’s legacy word step across sync, backup
   expect(status(prior).grade).toBe(1)
   expect(words()).toMatchObject({grade:0,automaticGrade:0,advanced:false,reassessing:true,canAdvance:false,deferred:false})
   expect(words().current.passedAt).toBeUndefined()
-  expect(words().current.seen.size).toBe(old.length+moved.length)
+  expect(words().current.seen.size).toBe(old.filter(i=>i.grade===0).length+moved.length)
   expect(words().current.priorSeen).toBe(old.length)
-  expect(words().current.areas.map(a=>a.minimum)).toEqual([275,275,275])
+  expect(words().current.areas.map(a=>a.minimum)).toEqual([232,232,232])
   expect(words().current.areas[1].latest.get(unitKey(old[0]))?.result).toBe('wrong')
   expect(promotionFor(bank,progress,1,0,2).grade).toBe(2)
   for(let level=2;level<=8;level++){

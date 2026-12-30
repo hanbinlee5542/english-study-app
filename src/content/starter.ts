@@ -1,10 +1,12 @@
 import type {Item,Sense} from '../domain/model'
 import {inlineText} from './pack'
 import placement from '../../content/starter/placement.txt?raw'
+import revision from '../../content/starter/regraded.txt?raw'
 import primary from '../../content/starter/primary-contexts.txt?raw'
 import {parsePlacements,parsePrimaryContexts,parseStarter,parseStarterTips} from './starterRules'
 
 const places=parsePlacements(inlineText(placement))
+const revisions=parsePlacements(inlineText(revision),true)
 const primaryContexts=parsePrimaryContexts(inlineText(primary))
 const notes=import.meta.glob<string>('../../content/starter/notes-*.txt',{query:'?raw',import:'default',eager:true})
 export const starterTips=parseStarterTips(Object.values(notes).map(inlineText))
@@ -32,7 +34,7 @@ function place(id:string,s:Item|Sense){
  s.band=next.band
 }
 
-export function prepareStarter(item:Item){
+function attachStarter(item:Item){
  place(item.id,item)
  for(const s of item.senses??[])place(item.id,s)
  const add=extras.get(item.id)
@@ -49,4 +51,22 @@ export function prepareStarter(item:Item){
   if(!row.context||item.senses.some(s=>s.ko===row.ko))throw Error('추가 뜻을 확인해 주세요. '+item.id+' '+row.ko)
   item.senses.push({...row,ipa:row.ipa||item.ipa,topics:[row.topic],priorGrade:null})
  }
+}
+
+// Run after attaching extra senses. priorGrade belongs to the original
+// promotion policy, not to the immediately preceding release. A null value
+// means the sense did not exist then and must remain outside that roster.
+function regrade(id:string,s:Item|Sense){
+ const next=revisions.get(id+'|'+s.ko)
+ if(!next)return
+ if(next.from!==s.grade)throw Error('직전 등급 불일치 '+id+' '+s.ko)
+ if(s.priorGrade===undefined&&s.grade!==next.grade)s.priorGrade=s.grade
+ s.grade=next.grade
+ s.band=next.band
+}
+
+export function prepareStarter(item:Item){
+ attachStarter(item)
+ regrade(item.id,item)
+ for(const s of item.senses??[])regrade(item.id,s)
 }

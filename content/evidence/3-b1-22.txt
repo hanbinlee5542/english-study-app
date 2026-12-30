@@ -1,12 +1,11 @@
 base-exist|존재하다|j91OzYt0lb8cb9lI
-base-attack|공격하다|vdUUtJiGwgeekoST
 base-trap|가두다|dr_MbtZ6FjGPpJWE
-base-environmental|환경의|yT2eW8keWPFVLLKQ
+base-environmental|환경의|1FoYbn5y6St3ykBM
 base-humid|습한|e6SNI8mi_zbs8ixp
 base-rough|거친|UJPQ3HZb7JdOSD0-
 base-endangered|멸종 위기에 처한|XPR4lqQyxzZoRz9B
 base-poisonous|독이 있는|VQ83Zj53YvfLRDmv
-base-powerful|강력한|A1kEjYm2IdH3sNYN
+base-powerful|강력한|IWFMxFpu_ggzEkwo
 base-law|법칙|jSlR7AfwY-GOrooW
 base-generation|세대|X8w6MHvZLVxz-a6Z
 base-humanity|인류|mHCfxeR3RA-3Tc2J
@@ -14,21 +13,21 @@ base-territory|영토|NMH6z2IxPRrpNZ55
 base-empire|제국|1PcyMg512boTX37Q
 base-election|선거|DYUGkkPJxReF1dNV
 base-minister|장관|3klwu5nC2R9e87Py
-base-congress|의회|6pcn3c4go16S51Cw
+base-congress|의회|rKr3Kja24EUu1Lwn
 base-committee|위원회|8tyUDdpDOz3oXHI8
 base-authority|권한|kGh6C50jCJUV9eQe
 base-authority|당국|LnYc0mZ4PEv5FuMn
 base-equality|평등|ladZ9VjCs-Ij4LTF
-base-fairness|공정성|55zWRQzvtzS-phLA
+base-fairness|공정성|gajlZMIKVoBJD6MJ
 base-independence|독립|3fUIU0huvWlyN-73
 base-defense|방어|AD-qUl5QEd3i4hM8
-base-criminal|범죄자|HPZvkinIHzdVjch_
-base-prisoner|죄수|Rw3i676XF-iForxF
+base-criminal|범죄자|8iU-s3PbT4PqkBPC
+base-prisoner|죄수|NJn-PLw1QQjOCXRe
 base-punishment|벌|3SyJp3tSgr3GoLNb
 base-proof|증명|vxOva1kSr0HOWJcw
-base-poverty|가난|SQO8s3OCYt9RdZLd
+base-poverty|가난|5o-9XW2OpF10d3bl
 base-hunger|배고픔|UaafMTSBUGRmJdW6
-base-healthcare|의료|PINNAzx55R3GdmyD
+base-healthcare|의료|QeqL9fSoNDZ6Avqd
 base-landlord|집주인|o4LvTnLuQmr0OlRK
 base-tenant|세입자|7rpBDm4lBcEVypbx
 base-fundraising|모금 활동|pzCGYLcC_VjX_Jz-
@@ -36,15 +35,15 @@ base-funeral|장례식|9G3BOCWyW6XhfySh
 base-translator|번역가|N5uqS_YZaqisn7Bk
 base-immigrant|이민자|seM7HCTomq5cmhUt
 base-broadcast|방송|WD0aQAQ8q83SFhr1
-base-oppose|반대하다|HKc2bCSOUYjHh1af
-base-defend|방어하다|CwhHiKb89L65zXBD
+base-oppose|반대하다|9sE5BRyNLTA0LUc4
+base-defend|방어하다|FQH_lkKO7zRY5DvI
 base-rob|털다|gTVOW70Y8WqJPf29
-base-punish|처벌하다|BMqigr6KqM9Svnch
+base-punish|처벌하다|vbdUvnHSqBRJeR-A
 base-ban|금지하다|lVyR1j4hjrvM5_aG
 base-unite|하나로 만들다|bwChMqbYQknQ1irz
 base-political|정치의|37An9IevmL9g8LKm
 base-democratic|민주적인|ExS28oRjBgcQN9qX
-base-illegal|불법적인|VAj5j6wyUa4vtg7O
+base-illegal|불법적인|H8pgZ20v5kLEkN7m
 base-religious|종교의|VdLdwNG74NMJ5UeF
 base-violent|폭력적인|2Zkzh4DqzCwfU4vX
 base-worldwide|전 세계의|4TmrmXLtKr2Gv0cr
@@ -58,14 +57,14 @@ base-journal|학술지|QCvZtQJSEM2UjO65
 base-possibility|가능성|UtXiIfSnZcH04qGk
 base-weakness|약점|h_oo0h11dToz__Ob
 base-trick|속임수|bYAqIpA4097HysiC
-base-saying|속담|MzY7_uQpEzSuVHAO
+base-saying|속담|CHBuBC_ura-M5-9Y
 base-disagreement|의견 차이|qUg5y8uk6Lkfx3u1
 base-newcomer|새로 온 사람|uqCmClptpCFMD6Wi
 base-slim|날씬한|gJsqv4VCrloppi98
 base-unlikely|가능성이 낮은|W7eLW_AM8PZBd-Za
 base-unavailable|이용할 수 없는|WZni84oSC1bRCIJT
 base-aware|알고 있는|_L5egBg1WxAO9byd
-base-unique|독특한|OolBfpdW7pk-BN-t
+base-unique|독특한|KbNs62Um5QI2Yzgj
 base-messy|지저분한|xC5ECkcX-9NGGkLL
 base-neat|깔끔한|2hGHIqD2Ci6U7hgd
 base-insecure|불안정한|NPFdkPVtNcai0OvD
@@ -78,8 +77,7 @@ base-diligent|부지런한|4TlGhP2Zjko-JUja
 base-dependent|의존하는|Vm9tIKGevSkDJKrm
 base-distressed|괴로워하는|Jpc83BX9zBmLaW8l
 base-attentive|세심한|U86-OmO0UPI0l3z3
-base-capricious|변덕스러운|kNIimEjL1qeGIM-B
-base-spoil|응석받이로 키우다|Pad1Phri9K0ACcTX
+base-spoil|응석받이로 키우다|T5mcCBw2AI2vxXWo
 base-discourage|의욕을 꺾다|88knh7QLK62OVt77
 base-inquire|문의하다|Hmv_I2DS0IN_3Ut0
 base-alter|바꾸다|H8vLhMtqkh1MM2Kt
@@ -94,14 +92,12 @@ base-pickup|픽업트럭|f9Dd9WgobUG48vvK
 base-kitchenette|간이 주방|YMyDGYx2Fb99UOZ0
 base-conventional|전통적인|8dy7SBhj85wqKeLV
 base-considerably|상당히|VDx39SKqk2ZPdxjo
-base-remark|발언|GZW9CmIP6A9ZvEYd
+base-remark|발언|ygqsu4OUv5vymjnF
 base-consideration|고려|d6YUdLToNbW-9Iqh
 base-fulfill|이행하다|gQE0NMfXzAdjhdua
 base-figure|생각하다|L-q2KY3bX7P1N2YA
-base-analyst|분석가|Nvoab84Sqb9p359K
+base-analyst|분석가|cI0nM_pv8kLOK1tC
 base-inspector|검사관|LEqzDQUWCBPMShx3
-base-conservator|보존 전문가|tYMX1fnMQr2TmB02
-base-meteorologist|기상학자|D6uLHvnExzsIWhaM
 base-filmmaker|영화 제작자|2bcL5wfI2coVxkUG
 base-work-life|일과 삶의|5o31UwUpqx5Yp-Wt
 base-flustered|당황한|WxD9C23hD7Fv-Hw5
@@ -133,7 +129,6 @@ base-perk|특전|XmJlVtN5UpBOcrt4
 base-tariff|관세|VgMCcJ8ywiV865-a
 base-overstock|과잉 재고|GbMfX-b35w5lfHQN
 base-splurge|돈을 펑펑 쓰다|dZk7rOUvyWO7ugZp
-base-replenish|보충하다|0moVZFEFB6alfnWQ
 base-engrave|새기다|JExpaXS0HezEpvzP
 base-tighten|조이다|xH__4IBo-kEYd2UN
 base-outbid|더 높은 값을 부르다|vHQ7OdJy96EoUbR9
@@ -148,8 +143,7 @@ base-timeless|유행을 타지 않는|q6bAMsSXDhLj9wo4
 base-snug|꼭 맞는|kfmc6ZggKV2W90kl
 base-flimsy|엉성한|It4EO8-AbzHvcZcs
 base-delicate|섬세한|d6YIz8Ryuubq9HCT
-base-transparent|투명한|AZBhpluioY7QXp2i
-base-opaque|불투명한|eDVIgYSBw824k1-r
+base-transparent|투명한|sHQvxzTauRikRxNQ
 base-excessive|과도한|CIEc824ePnJwQso4
 base-gadget|소형 기기|CuS2QWEm3XeqXlKl
 base-appliance|가전제품|qPnYToNFivHWWygu
@@ -157,19 +151,19 @@ base-receiver|수신기|59PHGbDmfC4ZKLvD
 base-transmitter|송신기|1v1cXL11-Ydv2ttY
 base-antenna|안테나|3oGzxhZCpxFVJria
 base-connector|연결 단자|9kjvypSDhtE16xZM
-base-dock|거치대|tMUV62Cr3glelC4b
+base-dock|거치대|mpWBfydrJbB3uOSX
 base-controller|제어 장치|-ELHsVVr8xQiVEPT
-base-shutter|셔터|Gu4y_AGqmTI-N5Yh
-base-gigabyte|기가바이트|QrbVvfcWHpwdnTXC
-base-byte|바이트|S8E_sFXy0Fgvg8q8
+base-shutter|셔터|NJJw7oafopX_heAn
+base-gigabyte|기가바이트|qajNr2dqYQwrfyaw
+base-byte|바이트|u3sVXbmd5a2ecjOG
 base-kilobyte|킬로바이트|dTxKlPBPY-WjJWxb
-base-terabyte|테라바이트|ylOfXI5yiQyUx64A
+base-terabyte|테라바이트|cY320rQzZyfAy3pc
 base-customization|맞춤 설정|ToaRyXCRlItAqwIj
 base-toggle|전환하다|M5aEEm_Q27helF3U
 base-preview|미리 보다|DwZAv9gDl1-o9dhT
-base-add-on|추가 기능|hG8vDl4FiYeq-y0O
+base-add-on|추가 기능|I42skl4hbpLS7yeg
 base-directory|디렉터리|hACmiA-h9AlLXa3M
-base-cache|캐시|-u6Nvtrw9lZV5i3F
+base-cache|캐시|P_5XXUkoQiyDWzFo
 base-queue|대기열|i9tyak7taf2YMdez
 base-redirect|경로 변경|f095vmB1rgtWDO6B
 base-stability|안정성|uqS6zmAVue83LWhY
@@ -184,6 +178,6 @@ base-corrupt|손상시키다|x4Nlrm-XdUv51Ue8
 base-decompress|압축을 풀다|P8WTVNCEn4yPEUAd
 base-merge|합치다|HbT3IZtfqgy3AdCI
 base-overwrite|덮어쓰다|LWyEX79GzJqZLJtA
-base-transform|변환하다|mRaVjgfyTVnAq6IV
-base-external|외부의|ac4_7GklYJWwnuwa
-base-hidden|숨겨진|iBCpKygOfbbmUVnl
+base-transform|변환하다|FU0y99lRi_mafKTK
+base-external|외부의|F6RmA0oK_QMfpK7v
+base-hidden|숨겨진|5vE8BkJS1YPBpjDF

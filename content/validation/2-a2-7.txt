@@ -2,14 +2,9 @@
 @2
 base-checkbox|확인란|0|1oix4tn
 base-drop-down|드롭다운 메뉴|0|1em5uha
-base-slider|슬라이더|0|1vz786p
-base-toggle|전환 버튼|0|ray8ja
-base-indicator|표시기|0|11nouyh
 base-preview|미리 보기|0|16vsplb
 base-template|서식|0|1y40xxn
-base-orientation|방향|0|ofcqtn
 base-gesture|손동작|0|imlb10
-base-timestamp|시간 표시|0|150f15k
 base-status|상태|0|1clepk9
 base-retry|재시도|0|12l1u38
 base-retry|다시 시도하다|0|g27j69
@@ -19,7 +14,6 @@ base-earlier|아까|0|1j17fb9
 base-excite|신나게 하다|0|1dvp939
 base-bore|지루하게 하다|0|taw6to
 base-thrill|설레게 하다|0|1vl586u
-base-astonish|깜짝 놀라게 하다|0|lj7ixu
 base-frightening|무서운|0|z52iqu
 base-shocking|충격적인|0|xel87g
 base-frustrating|답답한|0|15tot6w
@@ -27,34 +21,25 @@ base-kayak|카약|0|1wgg33e
 base-canoe|카누|0|4ekoz5
 base-surround|둘러싸다|0|26ofo6
 base-villager|마을 사람|0|1wlgo6l
-base-township|소도시|0|g97z5h
 base-plaza|광장|0|8y8hlr
 base-plaza|쇼핑 단지|0|cl7ir0
-base-synagogue|유대교 회당|0|1gnan4
 base-chapel|예배당|0|q9nzxs
-base-cemetery|공동묘지|0|1tcryc2
-base-auditorium|강당|0|1wz748m
 base-ministry|부처|0|p8j8hs
 base-policewoman|여성 경찰관|0|1355u8n
 base-helpline|상담 전화|0|1b1wm04
 base-hotline|직통 전화|0|10fgy5r
-base-spectator|관중|0|1xl0kxf
 base-participant|참가자|0|xe5b5d
 base-organizer|주최자|0|14rpioj
 base-sponsor|후원자|0|ga5z2j
-base-bulletin|공지|0|1by8hfq
 base-newsletter|소식지|0|g47fo
 base-publisher|발행인|0|3vwvgj
 base-poll|여론 조사|0|lxuoy0
 base-poll|투표|0|hymmt7
-base-ballot|투표용지|0|1o4v7iy
 base-petition|청원|0|123tpys
 base-allowance|용돈|0|14zz9zx
 base-mixed|여러 가지가 섞인|0|e6tp3x
 base-crossing|횡단보도|0|5vqyi4
 base-division|나눗셈|0|1v5zks5
-base-nameplate|명패|0|51gaip
-base-photocopier|복사기|0|1t575r1
 base-barber|이발사|0|1kgvrka
 base-trainer|운동 지도자|0|c2u104
 base-steer|조종하다|0|vaxrmy
@@ -64,14 +49,12 @@ base-learner|학습자|0|123e2a4
 base-stapler|스테이플러|0|1m1am94
 base-dormitory|기숙사|0|s7ll48
 base-midterm|중간고사|0|16ri9kl
-base-mousepad|마우스 패드|0|1t5qt71
 base-warmth|따뜻함|0|1rovprc
 base-slippery|미끄러운|0|mk2uep
 base-sticky|끈적끈적한|0|dhzdoe
 base-starry|별이 많은|0|17bnczq
 base-misty|안개가 낀|0|bqni45
 base-campground|캠핑장|0|1vxveof
-base-pebble|조약돌|0|l5tro8
 base-seaweed|해조류|0|1bjvphk
 base-ash|재|0|17mido4
 base-hilltop|언덕 꼭대기|0|y6mlad
@@ -81,31 +64,18 @@ base-flowerpot|화분|0|1e4476b
 base-eggshell|달걀 껍데기|0|10wlinv
 base-sailboat|돛단배|0|1u6ftr4
 base-leash|목줄|0|pui35w
-base-companion|동반자|0|98b6b0
 base-doghouse|개집|0|1ca5pgf
 base-playful|장난기 많은|0|7etn2v
 base-adorable|사랑스러운|0|kjsdhy
 base-furry|털이 많은|0|tja0y8
-base-sniff|킁킁거리다|0|bttfpl
 base-wag|흔들다|0|1r7woir
-base-cuddle|껴안다|0|ycd05z
 base-pup|강아지|0|kohimy
-base-whisker|동물의 수염|0|1qclpyy
 base-zookeeper|동물원 사육사|0|1wxcomb
-base-purr|가르랑거리다|0|175h0b6
 base-howl|울부짖다|0|pmi46z
-base-saucepan|편수 냄비|0|2nzryo
-base-ladle|국자|0|1bd32ej
-base-mixer|전동 거품기|0|1ye6k6i
-base-grater|강판|0|jcrc57
-base-peeler|껍질 벗기는 도구|0|113clnq
-base-tongs|집게|0|3n3jhf
 base-saucer|찻잔 받침|0|11n8efd
 base-pitcher|물주전자|0|1ju49bf
 base-pitcher|투수|0|1o6gi0r
-base-dishcloth|행주|0|yq5pqg
 base-pantry|식료품 저장실|0|1f9kxtk
-base-coaster|롤러코스터|0|1mi9wvn
 base-bunch|무리|0|1r0k8b2
 base-bunch|단|0|jjubln
 base-gallon|갤런|0|7nc0hm
@@ -122,34 +92,24 @@ base-soak|담가 두다|0|16hexvh
 base-reheat|다시 데우다|0|pnlbsk
 base-sip|한 모금 마시다|0|22tqn2
 base-dice|주사위|0|1ibkvgc
-base-topping|토핑|0|1d0ubb2
 base-gravy|고기 소스|0|x8lhxw
 base-pickle|피클|0|19rgpom
 base-soy|콩|0|10dmzzs
 base-sesame|참깨|0|1dhjbxs
 base-powder|가루|0|10wz9b1
-base-celery|셀러리|0|1l5gd5l
-base-radish|무|0|94y4el
 base-grapefruit|자몽|0|111s3hs
 base-blackberry|블랙베리|0|1ipya2z
-base-apricot|살구|0|gccys4
-base-fig|무화과|0|vz295h
-base-tangerine|귤|0|vdd2o2
-base-batter|타자|0|106ryi3
 base-diner|간이식당|0|1kvvccv
 base-starter|전채 요리|0|doxk3j
 base-lasagna|라자냐|0|1qdwxfj
-base-baguette|바게트|0|18iit0p
 base-tortilla|토르티야|0|gvi511
 base-salsa|살사 소스|0|bvv5r
 base-granola|그래놀라|0|1ryb7n6
 base-cocktail|칵테일|0|4caehn
 base-creamy|크림처럼 부드러운|0|se81wd
-base-chewy|쫄깃한|0|rg8dmv
 base-crisp|아삭한|0|10qymm
 base-leftover|남은|0|v6tfek
 base-condo|콘도|0|qcyy8q
-base-townhouse|연립 주택|0|ubhh9o
 base-loft|다락|0|15tdd8v
 base-housemate|한집에 사는 사람|0|17itosn
 base-homeowner|주택 소유자|0|1d1tsuf
@@ -162,45 +122,23 @@ base-terrace|테라스|0|wowid9
 base-lounge|휴게실|0|1noq9ga
 base-unit|단원|0|19g1s7x
 base-cozy|아늑한|0|1djo2sd
-base-spacious|넓은|0|1rf3g2c
-base-roomy|넉넉한|0|1m9pjs5
-base-unfurnished|가구가 없는|0|2ttkbw
-base-spotless|티 없이 깨끗한|0|dwql2s
 base-driveway|진입로|0|zalzij
 base-walkway|보행로|0|xbdaqu
 base-stairway|계단|0|e0zqns
 base-railing|난간|0|1dkicwa
 base-deck|야외 나무 바닥|0|dvenkd
 base-courtyard|안뜰|0|y1h995
-base-cellar|지하 저장실|0|17k74aw
 base-entryway|현관|0|1us5q2v
-base-doorframe|문틀|0|9uyqeq
-base-doorknob|둥근 문손잡이|0|g1ibcs
 base-knob|둥근 손잡이|0|1u7p00t
-base-padlock|자물쇠|0|ampfao
 base-doormat|현관 매트|0|q2rp21
 base-lantern|랜턴|0|osgc8q
-base-lampshade|전등갓|0|q37thc
-base-bookend|책꽂이 받침|0|1cpnh5v
 base-pillowcase|베갯잇|0|gvqwbe
 base-bedding|침구|0|1p781xd
-base-comforter|두꺼운 이불|0|10hom11
 base-crib|아기 침대|0|1099s08
 base-cot|간이침대|0|ykoxpa
-base-quilt|누비이불|0|19h3ttz
-base-washcloth|세수 수건|0|z5en2v
-base-nightstand|침대 옆 탁자|0|axziiw
-base-recliner|등받이가 젖혀지는 의자|0|1fd452a
 base-bunk|이층 침대의 한 칸|0|4ilec2
-base-dispenser|자동 공급기|0|1iq6ilf
 base-razor|면도기|0|57qy5h
-base-detergent|세제|0|12kn5dv
 base-bleach|표백제|0|1l0iqny
-base-softener|유연제|0|1xks2x7
-base-hamper|빨래 바구니|0|1lf41ax
-base-clothesline|빨랫줄|0|n6zs2d
-base-clothespin|빨래집게|0|1bqifxn
-base-duster|먼지떨이|0|z510e5
 base-scrub|문질러 닦다|0|kc7rlc
 base-polish|광을 내다|0|15ydoh2
 base-heating|난방|0|12p4jpf
@@ -210,9 +148,6 @@ base-millimeter|밀리미터|0|14ce6yx
 base-cone|원뿔|0|69bsed
 base-curve|곡선|0|tmybq0
 base-pyramid|피라미드|0|x0ww9j
-base-calculation|계산|0|a9et7h
-base-triangular|삼각형의|0|1s4fyar
-base-rectangular|직사각형의|0|1jugc4z
 base-halfway|중간까지|0|1arcxit
 base-gap|틈|0|r1trn4
 base-strip|가늘고 긴 조각|0|1k8ywpf
@@ -231,7 +166,6 @@ base-ramp|경사로|0|33l8k8
 base-canal|운하|0|18c9guz
 base-anchor|닻|0|xditor
 base-base|밑부분|0|cy1pa2
-base-barrier|장벽|0|1u0ziql
 base-twenties|20대|0|rjx73y
 base-thirties|30대|0|imkhs0
 base-forties|40대|0|2k174o
@@ -263,7 +197,6 @@ base-lap|한 바퀴|0|1pv7md
 base-hood|후드|0|1pq2jpt
 base-cardboard|두꺼운 종이|0|ejrgew
 base-layer|층|0|m8aoom
-base-knot|매듭|0|movmgb
 base-action|행동|0|qy8gwf
 base-action|조치|0|te7uzp
 base-plenty|많음|0|17cz9e4
@@ -274,7 +207,6 @@ base-rainwater|빗물|0|31mesm
 base-campfire|모닥불|0|17o2fvb
 base-scent|향기|0|1r1gd2a
 base-farmyard|농장 마당|0|1su27w
-base-bouquet|꽃다발|0|d69ptj
 base-spray|뿌리다|0|12hk0w5
 base-sparkle|반짝이다|0|1mh9413
 base-paddle|물을 젓다|0|16hju0i

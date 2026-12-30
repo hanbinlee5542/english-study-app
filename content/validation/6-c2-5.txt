@@ -3,13 +3,10 @@
 base-pragmatic|실용적인|0|1lccn4k
 base-anomaly|이례적인 현상|0|1v93ziu
 base-fallacy|오류|0|idn71u
-base-paradox|역설|0|s151te
 base-dichotomy|이분법|0|ywizp
 base-discourse|담론|0|he1z1i
-base-paraphrase|바꾸어 쓴 표현|0|5mfogq
 base-substantiate|입증하다|0|7sn1sy
 base-corroborate|뒷받침하다|0|mglv0a
-base-refute|반박하다|0|1lhcfbq
 base-elucidate|명료하게 설명하다|0|1n4zuki
 base-delineate|윤곽을 그리다|0|1nkghcs
 base-contextualize|맥락 속에서 설명하다|0|10x0mpk
@@ -26,7 +23,6 @@ base-prerogative|특권|0|1mcezly
 base-counterpart|상대방|0|u6mk8r
 base-stipulate|명시하다|0|17erhx1
 base-expedite|신속히 처리하다|0|p7x1ts
-base-outsource|외부에 위탁하다|0|18djmta
 base-undermine|약화시키다|0|1tn2bai
 base-surpass|능가하다|0|1efbos7
 base-interoperability|상호 운용성|0|y0zqhe
@@ -34,7 +30,6 @@ base-disruption|중단|0|rbhto6
 base-granularity|세분성|0|1ybsgj6
 base-proprietary|독점적인|0|teuqz3
 base-intermittent|간헐적인|0|16kpzyi
-base-obsolete|구식의|0|wyx7sr
 base-prognosis|예후|0|18etyrt
 base-pathogen|병원체|0|dtp6
 base-remission|증상 완화|0|1b04psu
@@ -62,7 +57,6 @@ base-exonerate|무죄임을 밝히다|0|1xivdjp
 base-vindicate|정당성을 입증하다|0|1rzw0n8
 base-codify|법으로 명문화하다|0|p3f9sk
 base-annul|무효로 하다|0|1uh64f
-base-infringe|침해하다|0|13ox13h
 base-contravene|위반하다|0|grt08v
 base-admissible|증거로 인정되는|0|1nmxa29
 base-inadmissible|증거로 인정되지 않는|0|1j1eiez
@@ -74,7 +68,6 @@ base-gentrification|젠트리피케이션|0|2a91qa
 base-unanimity|만장일치|0|giz6a5
 base-quorum|의사 정족수|0|l9sma4
 base-disillusionment|환멸|0|i02seo
-base-patriotism|애국심|0|1eyaw3m
 base-grassroots|풀뿌리 대중|0|1xwon9s
 base-impeachment|탄핵|0|1noihwx
 base-intolerance|불관용|0|1fr7nz
@@ -82,7 +75,6 @@ base-legitimacy|정당성|0|1mgmayr
 base-disarmament|군축|0|ci206f
 base-amplification|증폭|0|1nsn0ri
 base-resettlement|재정착|0|1nqvsc1
-base-disclosure|공개|0|u5kbp5
 base-marginalize|소외시키다|0|9r4sp3
 base-arbitrate|중재하다|0|cn2ipc
 base-preclude|불가능하게 하다|0|nr5sv
@@ -91,7 +83,6 @@ base-encroach|침범하다|0|1qgp2sl
 base-curtail|축소하다|0|1dhkcdm
 base-deter|억제하다|0|tplpha
 base-entrench|확고히 하다|0|1t61rqb
-base-safeguard|보호하다|0|1ajpqf0
 base-convene|소집하다|0|19koc8y
 base-devolve|권한을 이양하다|0|1cvs1t
 base-dismantle|해체하다|0|1dpacay
@@ -112,14 +103,12 @@ base-impede|방해하다|0|oswa
 base-preempt|선수를 치다|0|1m0isfv
 base-stifle|억누르다|0|15yqebq
 base-subvert|전복하다|0|50i2sn
-base-outweigh|능가하다|0|wig961
 base-consequential|중대한|0|1v41pws
 base-onerous|부담이 큰|0|9s2mqh
 base-abstention|기권|0|1d16ee9
 base-foreclosure|담보권 실행|0|15lcz2s
 base-backlog|밀린 일|0|11rcrvi
 base-rebuttal|반박|0|gvrphq
-base-justification|정당화|0|1nmkefe
 base-repudiation|거부|0|vo35x1
 base-assertion|주장|0|ereqw4
 base-irreversible|돌이킬 수 없는|0|1y9w91g
@@ -142,7 +131,6 @@ base-stringent|엄격한|0|199c57j
 base-meritocratic|능력주의의|0|1djq16s
 base-untenable|유지하기 어려운|0|q5cc8n
 base-imperative|반드시 필요한|0|mddwbe
-base-imminent|임박한|0|skwwyx
 base-fidelity|충실도|0|1ns6414
 base-imperceptible|알아차리기 어려운|0|19t1es
 base-downstream|후속 단계의|0|19kagd9

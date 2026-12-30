@@ -25,12 +25,10 @@ base-amateur|아마추어|0|doj4rn
 base-enthusiasm|열정|0|e3e2ui
 base-endurance|지구력|0|m13dm1
 base-stamina|체력|0|1m219q5
-base-subtitle|자막|0|18eu146
 base-compose|작곡하다|0|3nt4pr
 base-appreciate|감상하다|0|1iloafb
 base-exhibit|전시하다|0|1edk8fq
 base-artistic|예술적인|0|m72nk9
-base-impressive|인상적인|0|1w4m2kk
 base-class|계층|0|1lzg66
 base-question|질문하다|0|1dn57by
 base-term|항|0|1501aap
@@ -49,8 +47,6 @@ base-faculty|교수진|0|1rvyegh
 base-workshop|실습 강좌|0|1avofm5
 base-institution|기관|0|12q38p2
 base-thesis|학위 논문|0|1vijz3f
-base-survey|조사|0|1s8c5bv
-base-comparison|비교|0|1dll2aw
 base-statistics|통계학|0|1vx8py5
 base-probability|확률|0|1g0a7v1
 base-literacy|문해력|0|1nkklvs
@@ -66,7 +62,6 @@ base-convey|전달하다|0|v8y9l
 base-relevant|관련된|0|13qu4wi
 base-precise|정밀한|0|1t1mz4d
 base-appropriate|적절한|0|1dqdh3j
-base-essential|필수적인|0|1kge7e9
 base-specific|구체적인|0|1jywqv
 base-trade|기능직|0|3krjpj
 base-concern|관심사|0|brjr3l
@@ -97,9 +92,7 @@ base-debit|계좌 인출|0|j4fiui
 base-firm|회사|0|1ntz76a
 base-firm|단호한|0|1nsudez
 base-economics|경제학|0|1wra4m
-base-marketing|마케팅|0|1599s97
 base-resign|사직하다|0|4ahqon
-base-assist|돕다|0|1e2fbp9
 base-maintain|유지하다|0|ufx24r
 base-expand|확장하다|0|nsgik5
 base-obtain|얻다|0|1iapm6l
@@ -108,7 +101,6 @@ base-ensure|보장하다|0|1491juv
 base-qualified|자격이 있는|0|1iyr6hg
 base-sufficient|충분한|0|nr5ai
 base-confidential|기밀의|0|1pcyyq1
-base-valuable|가치 있는|0|1slp9ve
 base-potential|잠재적인|0|i6i0qc
 base-overall|전반적인|0|ugezxg
 base-input|투입|0|4px0xt
@@ -129,7 +121,6 @@ base-depression|우울증|0|ra528t
 base-anxiety|불안|0|1e3blxt
 base-relief|구호|0|1nfqaxh
 base-bacterium|세균|0|iljwes
-base-poison|독|0|1v9p8v8
 base-inject|주사하다|0|1jstz13
 base-infect|감염시키다|0|gh7zfp
 base-fatal|치명적인|0|6xe5dx
@@ -219,7 +210,6 @@ base-reinforce|강화하다|0|1qo3gut
 base-restrict|제한하다|0|tisamd
 base-standardize|표준화하다|0|1l5bgy1
 base-trigger|촉발하다|0|1wtsbd5
-base-asynchronous|비동기식의|0|1980zfv
 base-comparable|비교할 만한|0|maagv6
 base-embedded|내장된|0|x1q213
 base-graphical|그래픽의|0|1wgkyd4

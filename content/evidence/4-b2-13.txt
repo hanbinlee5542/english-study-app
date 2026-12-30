@@ -5,10 +5,7 @@ base-temporarily|일시적으로|N25YZmEogmTHdBqC
 base-grant|허가하다|aZOWzeyWmvCSZjCV
 base-senate|상원|e5i-e5egAVvpb49W
 base-congressman|하원 의원|yXsYUQXUbWhPGeXe
-base-legislature|입법부|-CS6rQ19EmVYzIgR
-base-legislator|입법자|yBju2OLngyShp6Nr
 base-nomination|지명|Bpcw-9GVoEdoKAhy
-base-constituency|선거구|bb3kcKaNrmgpLsMb
 base-assembly|의회|cSgCogrdHEYHluJL
 base-sovereignty|주권|prOSYeqEycL-f3hg
 base-revolution|혁명|bTPBylOv_V395wi1
@@ -22,13 +19,12 @@ base-willingness|기꺼이 하려는 마음|H_LzRqc47j95GsUx
 base-calmness|침착함|QD0zbA-LO7Nkn0LJ
 base-fondness|애정|5pXjzyZxWO68Fxgz
 base-upsetting|속상하게 하는|je57wAi1toaP6xgA
-base-envious|부러워하는|Bso8EuC-bfZc5W98
+base-envious|부러워하는|PWKNf91e5rpMQjLn
 base-heartbroken|가슴이 찢어질 듯한|vq5p1IORV7k8-Yg7
 base-unsettle|불안하게 하다|ctKdaaAiDbvh9ewm
 base-grieve|슬퍼하다|lAzgyKHr5nhVOasC
 base-visibly|눈에 띄게|vHtKPVSSeee0f8xY
-base-extremely|극도로|Bt0H4IrWq4WC_qeD
-base-desperately|절박하게|MES05bOEAYf2tZl9
+base-desperately|절박하게|OkjYFe1IE7cpc4WW
 base-roughly|대략|QqBMssFLPDejYs-J
 base-uncomfortably|불편하게|kj7tCnyES-3qWh3v
 base-bitterly|몹시|Xc0_1CTKB3e9VA7H
@@ -45,11 +41,10 @@ base-deputy|부대표|WPH2h9ICUUM5fQLt
 base-lawsuit|소송|x5m_ZfZf3mGgRWbJ
 base-bail|보석금|MYOWpeQKBDCOTSX4
 base-assault|폭행|24fityisdb51OGrI
-base-detective|형사|Viu2lYckA3L5rr8p
-base-burglary|주거 침입 절도|UgUjfEAkiMfIadmm
+base-burglary|주거 침입 절도|CJIdDT58rM4eTBWw
 base-smuggle|밀수하다|f1SK7EjjeuRKKXBe
-base-federal|연방의|h95Ybrzp2tWIMjvy
-base-nationwide|전국적인|n6fDoJWCSX87gFgy
+base-federal|연방의|1kDaOnW8azFa3WSL
+base-nationwide|전국적인|GGHrcdpos3l8n0pt
 base-proposed|제안된|MNOiZYmW3wRum02h
 base-punishable|처벌할 수 있는|2Ftv07MlvlpX5RfS
 base-complicated|복잡한|6YipjgsPfXyy89aT
@@ -64,15 +59,15 @@ base-collective|집단의|zgVP5fx_sfoK1Wps
 base-universal|보편적인|oRSOirBkDEapG76M
 base-indigenous|토착의|xFMVZ17-UIOcu3sZ
 base-commonwealth|연방|qAfSdNxwHeTgtK_T
-base-overcrowding|과밀|m547w1f8r3e_ea3s
+base-overcrowding|과밀|BceHwSpo0tSx6yHe
 base-certify|증명하다|UtaDG7NOr7XMIHoh
 base-margin|차이|1VszSDrtRGHalesk
-base-ruling|판결|oP6nYrChiCP25k1H
+base-ruling|판결|MMT6KedR_GRflD4v
 base-substantially|상당히|cZndkGMCewqYzZb6
-base-officially|공식적으로|dbeN41__zfJdcxN2
+base-officially|공식적으로|pVJEA7E5W3QXPANO
 base-acceptance|수용|MQQ0IENsK_csrGj_
 base-resistance|저항|g1i6DMzakFbdYSUy
-base-settler|정착민|7YaA5uKa4LLKdNzf
+base-settler|정착민|0k3lZjB23-pdCehW
 base-surveyor|측량사|HYA-UAWM71CGVsQO
 base-superintendent|관리 책임자|qkgCSXcRngZt_2Om
 base-craftsman|숙련공|HAh0HYp90wIKrLrh
@@ -88,16 +83,16 @@ base-gain|이득|kTpbGH_LmCTuSXhG
 base-commerce|상업|hB2dAs_zXJIssNM0
 base-minimum|최솟값|uJG6oDkz_x91Beui
 base-maximum|최댓값|paB8h6hdFodszqGn
-base-rearrange|재배치하다|Bo5o_Tdh0elUEfzm
+base-rearrange|재배치하다|OrLkaFiJ8yYVRQrr
 base-managerial|경영의|zP-P6JkEu5y5CCGQ
 base-subsequent|그다음의|lw9DjWm1K1Me0knP
-base-interim|임시의|hU9ZgDN105NkIt0K
+base-interim|임시의|Ly_ApHCeysryef2c
 base-unqualified|자격이 없는|nqeEdGX-PdVk1PEI
 base-ongoing|진행 중인|ZIuCGYkdjFmHxqlA
 base-adequate|충분한|l6ltRxM2VOBJhsEX
 base-achievable|달성할 수 있는|MgIuAmbAYDNh6pAz
-base-realistic|현실적인|ZLW46cut0kiX7Xv3
-base-crucial|중대한|VvMvG1CIVSEToGLQ
+base-realistic|현실적인|2YMjfbYNlfjpPSgm
+base-crucial|중대한|yf3ThgElyUlXJ0mA
 base-confidentially|비밀리에|_-bOWACv3yWI7ABB
 base-payoff|성과|CtCgAOYQ6N51DXuW
 base-overwork|과로|jeUOY5laVv3csuaG
@@ -110,8 +105,7 @@ base-secondary|이차적인|GbaheYUbnVlkIH3R
 base-combination|조합|0s-pXjyq7T5yLQDw
 base-preschool|유치원|Ju5qdmxPdB8tP5tz
 base-measurement|측정|oNpDNWwT3gPINCe7
-base-addition|덧셈|ey3HUVF1yVjzeIUP
-base-subtraction|뺄셈|S_G28D9OYxcGNIDH
+base-subtraction|뺄셈|anGd_71WhcGcRDf_
 base-algebra|대수학|8C6yexoFZoTJX-YS
 base-calculus|미적분학|4_w2F1cfCl-kWcHO
 base-ecology|생태학|mtBHSfP7vb6cYaSw
@@ -120,12 +114,12 @@ base-linguist|언어학자|THV06VhMgUXZN6jv
 base-categorize|분류하다|OJdJDBq3fZlo2T3p
 base-overview|개요|ZhPEoFsJEDkfDlw5
 base-expose|드러내다|u2YteAJfgqWsh9Ch
-base-distort|왜곡하다|RXZemChDgYAJggUD
-base-misleading|오해를 불러일으키는|WA4dwBymv_pa4xZQ
+base-distort|왜곡하다|oZQxnFkHvi21z1A6
+base-misleading|오해를 불러일으키는|rpwndLBm83I-4baH
 base-irrelevant|관련 없는|MWZnomN_d2R9GPEN
 base-dense|빽빽한|2zT_l8njYUxeemcY
 base-limitation|한계|Qa5LoDtACkwT_7Yq
-base-frostbite|동상|Smi5TMd7MctZ8VKO
+base-frostbite|동상|TnRCvhDSz56DXKpz
 base-slush|질척이는 눈|iXPtKL7vdSl7UtC-
 base-evaporation|증발|k1ztUe7ade9am-QI
 base-wintry|겨울 같은|ufffADdVzO95uOEI
@@ -137,52 +131,49 @@ base-marsh|습지|NQaEiaN-r4bC4gTC
 base-reservoir|저수지|szQbO8Vv4Wg9QObx
 base-timber|목재|PKO1qLAWEqiJcNJN
 base-panoramic|탁 트인|HqzEKjg3dgAlaXmS
-base-dandelion|민들레|vUUcOgrFHZn2IfxJ
+base-dandelion|민들레|LI9OLFdFor1LJMDV
 base-sprout|새싹|d-XHjqptZptZQhQm
 base-lumber|제재목|FgYOumHcrpoM_YDp
 base-plantation|대규모 농장|HncDiUNzBDxUa2zf
 base-plow|쟁기|ZZAVdqprta71MrUi
 base-plow|밭을 갈다|K7dkxS4k_oQ2zeWN
 base-hornet|장수말벌류|KIg_GGO14uE8l7HA
-base-moth|나방|HolDo4DnDO8c0r9E
+base-moth|나방|gOGa748usrV3eyCR
 base-agricultural|농업의|QfT5swPud0WPnUol
-base-enclosure|울타리를 친 구역|t5zhuS93UQTdcTXY
-base-prey|먹잇감|OKANzN19MNU0JhJ9
-base-camouflage|위장|E-Y86rxuHwZ81Cxp
-base-ram|숫양|DEDqmzqCMUpIRSQ3
+base-enclosure|울타리를 친 구역|5WaLmiybAF1bROly
+base-prey|먹잇감|hN-Am2B_At0PTjVg
+base-camouflage|위장|ZypZaaI4y7go0OEA
+base-ram|숫양|cBGtDU-xAMNYPTXO
 base-stallion|종마|qV4RKUxkokfqSpDb
 base-lynx|스라소니|8rzFSf62aFPd88NG
 base-gazelle|가젤|04WOJnv0ILEgtMDV
-base-jaguar|재규어|bplEnYLbqpbFxmXa
-base-cougar|퓨마|BYWmkususS7_25D5
+base-jaguar|재규어|LnD1f6NzPooJyk_e
+base-cougar|퓨마|6pbrm1v_wdlGRCye
 base-hibernate|겨울잠을 자다|lVcJ-Gp9X2m-gAq7
-base-endanger|위험에 빠뜨리다|M-j-M1iG_dc_9SkE
+base-endanger|위험에 빠뜨리다|5-9Ex-x_radcxIpi
 base-kernel|알맹이|r-FMMDEPZYb3DIgu
 base-whip|채찍|60Jkl6jtD7MZZC0t
 base-unit|부서|hNrArkRh996XcpiN
 base-hamper|방해하다|kev_Kv8xnlNt9W78
 base-infestation|해충이 들끓음|GP_Reny4kIecQ_k1
-base-caulk|틈새 충전재|L6JLYI_ObSzBTmJs
 base-parquet|조각 나무 바닥재|B-SrGlKS90D0yp9A
 base-roofer|지붕 수리공|6IDRzo7BvNEm50vm
 base-strip|벗겨 내다|gX9NP5Bg5sYFYJ-Z
-base-pivot|회전축|KjqHlVfot6z5unXt
-base-velocity|속도|2ezBSRGWC9Rrbzca
+base-velocity|속도|NHOisI3SUKHjaqIe
 base-wavelength|파장|pOLqne-VwrJDfFGh
 base-fireproof|내화성의|6ihH0sjuf9B6B-C5
 base-debris|잔해|rsGP0xUgnK7SV4Vv
-base-reflection|성찰|Xcdyn2Wowuy-8Gyg
+base-reflection|성찰|aL_fMSShMVTs52TG
 base-relay|전달하다|oCkUdNNeK5UoWoId
 base-improvisation|즉흥 연주|0v8pZY98CmJSm7AF
-base-adaptation|적응|5smMYRHCZg6uBSds
+base-adaptation|적응|lqwt6ck4l58zDADt
 base-castaway|조난자|fn8cNBUf0bTKKgIo
 base-dub|별명을 붙이다|2eD7LRUNtktmNSOA
 base-medley|혼영|PBw_xct6Atncb2XZ
 base-tardiness|지각|GLQPbW9O8V_HI_Ae
 base-transcript|성적 증명서|XlZ4zH99W7jD3oQ-
 base-ordinal|순서를 나타내는|3Xugt7HDcCDgcxJI
-base-ellipsis|줄임표|qMzGrHZqz5Giw96R
 base-metaphor|은유|cqYPkgZmo-i6uGTV
 base-thesaurus|유의어 사전|GVFXeWRg4UZec_ub
 base-narrative|이야기|Oq4hJyatNucvI2_J
-base-baste|육즙을 끼얹다|l-uHE795aSKWPK6P
+base-baste|육즙을 끼얹다|4f4G3Ki3qbFUQmKN

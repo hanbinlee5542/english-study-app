@@ -1,4 +1,4 @@
-base-earache|귀 통증|yH_ObQNys8UDh0Q6
+base-earache|귀 통증|-LZPR6c1IWD18fqT
 base-muscle|근육|Qz9krTVpOPgIKofr
 base-height|키|7y2Y6KkrKoz2jR0M
 base-height|높이|Oamb1gu5U5kTGCt5
@@ -17,9 +17,9 @@ base-cover|표지|t1K6AkEaCiJDrUMG
 base-pale|창백한|Ny6hU1wv7oauNE1K
 base-deaf|귀가 안 들리는|Zjq299-rYtQCT-ZJ
 base-alive|살아 있는|FyrJsF6R9-UJz8_W
-base-dead|죽은|SCa__QkQLUgj1BHX
+base-dead|죽은|SgzwzhTHRGPqMi2Y
 base-unhealthy|건강에 해로운|4mBWcDzAwwA1DtTX
-base-upset|속상한|7CgH0wY-5E7f71zU
+base-upset|속상한|GNCwjmfXVs1WUmVJ
 base-birth|출생|IDiz6zV_K43vIIFY
 base-death|죽음|M5yQpJyk9KmaPYEX
 base-mark|표시하다|gAZUMkshZYRIyhhw
@@ -31,11 +31,11 @@ base-serious|진지한|OEFcRCcBNLBfnyw4
 base-mind|마음|7A8qPeElyFuuhCW4
 base-mind|꺼리다|ppvteW9xhBgyhSos
 base-fear|두려움|-c_uBMtEehJWNr24
-base-fear|두려워하다|ki13dIqf-ILW2oyX
+base-fear|두려워하다|2lYpO-ltLyVSrV1S
 base-surprise|놀라게 하다|mZhGasRHg-MfsYQE
 base-anger|분노|ZDap_QkzLmI7jN93
 base-kindness|친절|BDwgPRDm7T83ElB1
-base-secret|비밀의|ss4MHwmpvBJkPOfs
+base-secret|비밀의|SmM1NTQ-O0xeLg-P
 base-chance|가능성|mamIAQKUOa0QdIfQ
 base-trust|믿다|1YLmwwprMF5WUa5h
 base-scream|비명을 지르다|iHRZz5sgqThXd_Ub
@@ -63,13 +63,12 @@ base-most|가장 많은|xkJ2MLkukmjTny8D
 base-must|임에 틀림없다|cvHjWdB7pZRtnvVf
 base-could|해도 될까요|w2cShBfXKJ8i4C_4
 base-could|할 수도 있다|66v-o_qDqLWP3n5Z
-base-should|할 것이다|Ce6MTOSh5JqubUOV
 base-would|해 주시겠어요|-Mj2nTS8fDBAJ3Ar
-base-would|하시겠어요|f3nyRJ5G9Dtz2Xac
+base-would|하시겠어요|CiildU-3Ed-ERnsI
 base-about|막 ~하려는|LsG_KKMIwoNQNycD
 base-across|가로질러|YJo1dO09ynD-rPNH
 base-around|~쯤|icn_vrfx0PYZVuCZ
-base-until|할 때까지|fo3pY-L8rMcO84P_
+base-until|할 때까지|WOMby2UO5PbLaDkK
 base-once|일단 하면|dwvMD_56pEGMsN9q
 base-even|짝수의|tZfFiWEVCrMuHQCX
 base-off|에서 떨어져|uiLZTWJLkqL2H4Ng
@@ -113,18 +112,15 @@ base-such|그러한|pVo-mijMhJHUngOK
 base-less|더 적은|dOdC_E_uwXTLeZD-
 base-less|덜|8I6ZPC03jEGhcWWc
 base-least|가장 적은|VtfSHi_7Yc-9Gx7H
-base-earth|흙|YxnOk5qTIjfjmPHh
+base-earth|흙|1InG9c_V-_stp0dA
 base-forest|산림|oePcA4cm4-EhgWFW
 base-gray|흐린|dvjqY1sy868K7nzp
 base-environment|환경|yXj44Uv4CRahf3RK
 base-climate|기후|TpCEV-sJbBoJ9TmK
 base-shade|색조|SlbPqJMHqd2OYtM2
 base-raincoat|비옷|iHM_WTGOM_NiQ6I6
-base-surface|표면|vw67FihJQgALhwEk
-base-woodland|삼림 지대|QP5U-4BOE3P9AYjk
+base-surface|표면|3LfkfoL0bOMsjOlA
 base-trunk|트렁크|P7JfmyIJ-SQEUwCT
-base-trunk|코끼리 코|HHBNrOp90ymVzCgI
-base-wildlife|야생 동물|3raBAWHJKPKHSDqa
-base-calf|종아리|uz5Bk6n-IE3gUBMd
-base-goose|기러기|TtOzot8x8SKjdqF-
+base-trunk|코끼리 코|XlJhiHcCYA4MWzoR
+base-wildlife|야생 동물|pOyWPkxTMxOSMVXG
 base-horn|경적|cNvxWFUG1hbmKCm7

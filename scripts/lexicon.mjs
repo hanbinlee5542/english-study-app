@@ -145,6 +145,9 @@ for(const file of (await readdir(dir)).filter(f=>f.endsWith('.txt')).sort()){
 }
 const starterBands=new Map()
 const placements=parsePlacements(await readFile('content/starter/placement.txt','utf8'))
+for(const [key,value] of parsePlacements(await readFile('content/starter/regraded.txt','utf8'),true)){
+ placements.set(key,value)
+}
 const extraSenses=new Set(),extraWords=new Set()
 const starterFiles=(await readdir('content/starter')).filter(f=>/^(new|extra)-[a-z0-9-]+\.txt$/.test(f)).sort((a,b)=>Number(a.startsWith('extra-'))-Number(b.startsWith('extra-'))||a.localeCompare(b,'en'))
 for(const file of starterFiles){
@@ -261,6 +264,9 @@ if(!process.argv.includes('--inspect')){
  await writeChanged('public/data/lexicon.json',JSON.stringify(report,null,2)+'\n')
  const exported=terms.map(row=>row.join('\t').trimEnd()).join('\n')+'\n'
  await writeChanged('public/data/words.tsv',exported)
+ const fallback=terms.find(row=>row[3]==='reality')
+ if(!fallback||Number(fallback[0])!==3)throw Error('Missing B1 diagnostic fallback')
+ await writeChanged('src/content/diagnostic.txt',fallback.join('\t').trimEnd()+'\n')
  const packed=gzipSync(exported,{level:7})
  const target='public/data/words.bin'
  const previous=await readFile(target).catch(()=>null)

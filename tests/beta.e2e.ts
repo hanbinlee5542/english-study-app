@@ -23,7 +23,8 @@ const b64=(value:object)=>Buffer.from(JSON.stringify(value)).toString('base64url
 function token(user:string,sid:string){
  return [b64({alg:'test',typ:'JWT'}),b64({session_id:sid,sub:user,exp:Math.floor(Date.now()/1000)+3600}),b64({local:true})].join('.')
 }
-type State={allowed:boolean,admin:boolean,opened:boolean,paused?:boolean,limit:boolean,offline:boolean,packs:number,syncs:number,requests:number,revision:number,documents:Record<string,unknown>,corrupt:boolean,upgrade?:Release,clips?:number,track?:number,staleClips?:number,dictionary?:unknown[]}
+type InviteLog={ops:string[],attempts:string[],mode?:'failed'|'lost',inviteReserved?:number,reserved?:number,wait?:boolean,maxFriends?:number}
+type State={allowed:boolean,admin:boolean,invites?:InviteLog,opened:boolean,paused?:boolean,limit:boolean,offline:boolean,packs:number,syncs:number,requests:number,revision:number,documents:Record<string,unknown>,corrupt:boolean,upgrade?:Release,clips?:number,track?:number,staleClips?:number,dictionary?:unknown[]}
 const state=():State=>({allowed:true,admin:false,opened:true,limit:false,offline:false,packs:0,syncs:0,requests:0,revision:0,documents:{},corrupt:false})
 const contextError=(page:Page)=>page.on('pageerror',error=>console.error('Page error',error.message.slice(0,180)))
 // WebKit may let its service worker handle a fetch before Playwright's
@@ -71,7 +72,7 @@ async function install(page:Page,s=state(),account=person){
  contextError(page)
  const sid=randomUUID()
  const session={access_token:token(account.id,sid),refresh_token:'fake-refresh',expires_in:3600,expires_at:Math.floor(Date.now()/1000)+3600,token_type:'bearer',user:account}
- const members:{address:string,version:number,status:string,registered:string,invited:string,revoked?:string}[]=[]
+ const members:{address:string,version:number,status:string,registered:string,invited:string,revoked?:string,mail?:string,mailAt?:string}[]=[]
  await transport(page,'entry',async route=>{
   if(s.offline)return route.abort()
   const url=new URL(route.request().url())
@@ -125,6 +126,33 @@ async function install(page:Page,s=state(),account=person){
   if(url.pathname.endsWith('/user'))return reply(account)
   if(url.pathname.endsWith('/token'))return reply(session)
   if(url.pathname.endsWith('/logout'))return reply({})
+  if(url.pathname==='/functions/v1/dayling-invite'){
+   const {op,inbox,expected_generation:generation,request_id:id}=route.request().postDataJSON()
+   const log=s.invites
+   log?.ops.push(op)
+   if(!s.admin||!s.allowed||!s.opened||route.request().headers().authorization!=='Bearer '+session.access_token)return reply({},403)
+   expect(id).toMatch(/^[a-f0-9-]{36}$/)
+   if(log)expect(log.attempts).not.toContain(id)
+   log?.attempts.push(id)
+   let member=members.find(m=>m.address===inbox)
+   const now=new Date().toISOString()
+   if(op==='enroll'){
+    expect(generation).toBeNull()
+    if(member)return reply({error:'duplicate'})
+    member={address:inbox,status:'waiting',version:1,registered:now,invited:now}
+    members.push(member)
+   }else{
+    if(!member||member.version!==Number(generation))return reply({error:'stale'})
+    if(op==='restore'&&member.revoked){
+     member.revoked=undefined;member.version++;member.status='waiting';member.invited=now
+    }else if(op!=='resend'||member.revoked)return reply({error:'invalid'})
+   }
+   member.mailAt=now
+   member.mail=log?.mode==='failed'?'failed':'accepted'
+   if(log?.mode==='lost')return route.abort()
+   return reply({status:member.mail})
+  }
+  if(url.pathname.endsWith('/dayling_invites'))s.invites?.ops.push(route.request().postDataJSON().op==='list'?'list':'edit')
   if(url.pathname.endsWith('/dayling_invites')&&s.admin&&s.allowed){
    const {op,inbox}=route.request().postDataJSON()
    const member=members.find(m=>m.address===inbox)
@@ -134,7 +162,10 @@ async function install(page:Page,s=state(),account=person){
     members.push({address:inbox,status:s.opened?'waiting':'closed',version:1,registered,invited:registered})
    }else if(op==='revoke'&&member){member.status='revoked';member.version++;member.revoked=new Date().toISOString()}
    else if(op==='restore'&&member){member.status=s.opened?'waiting':'closed';member.version++;member.revoked=undefined}
-   return reply({release:s.opened?release:null,checked:new Date().toISOString(),members,events:[],offlineHours:168,maxFriends:10,mailLimit:120,reserved:0,failed:0,
+   return reply({release:s.opened?release:null,checked:new Date().toISOString(),
+    members:members.map(m=>({...m,retryAt:s.invites?.wait?new Date(Date.now()+60000).toISOString():undefined})),
+    events:[],offlineHours:168,maxFriends:s.invites?.maxFriends??10,mailLimit:120,reserved:s.invites?.reserved??0,failed:0,
+    inviteReserved:s.invites?.inviteReserved??0,inviteLimit:20,
     report:{grades:grades.map(name=>({name,total:5,complete:5,changed:0})),blocks:s.opened?[]:['기기 확인'],
      paused:s.paused?{security:false}:undefined,
      upcoming:s.opened||s.paused?{title:'학습 장애 긴급 수정',candidate:'next-test',
@@ -444,7 +475,8 @@ test('T02 T10 operator sees the live and staged versions separately without chan
  await expect(pending).toContainText('5 / 6 · 83.33%')
  await expect(pending).toContainText('설치판 확인')
  await page.getByLabel('초대할 이메일').fill('person@example.invalid')
- await button(page,'등록').click()
+ await button(page,'등록 및 초대 메일 발송').click()
+ await expect(page.getByRole('status')).toContainText('발송이 접수됐어요')
  await expect(button(page,'초대 안내 복사')).toBeEnabled()
  await page.evaluate(()=>{Object.defineProperty(navigator,'clipboard',{value:undefined})})
  await button(page,'초대 안내 복사').click()
@@ -463,6 +495,101 @@ test('T02 T10 operator sees the live and staged versions separately without chan
  await expect(page.getByLabel('지인에게 공유할 안내')).toHaveCount(0)
  await expect(page.getByText('학습 화면 열기')).toHaveCount(0)
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+})
+test('T02 operator registers once, retries just the failed mail, restores an invite and returns to saved study',async({page},info)=>{
+ test.setTimeout(105000)
+ await page.setViewportSize({width:320,height:690})
+ const log:InviteLog={ops:[],attempts:[],mode:'failed',wait:true}
+ const s=await install(page,{...state(),admin:true,invites:log})
+ await enter(page)
+ await button(page,'학습 시작하기').click()
+ await page.locator('.choices button').first().click()
+ await button(page,'확인').click()
+ await button(page,'다음').click()
+ await button(page,'학습 나가기').click()
+ await button(page,'저장하고 나가기').click()
+ await expect(button(page,'이어서 학습하기')).toBeVisible()
+ await button(page,'설정').click()
+ await button(page,'초대 관리').click()
+ const email=page.getByLabel('초대할 이메일')
+ const send=button(page,'등록 및 초대 메일 발송')
+ const roster=page.getByRole('region',{name:'지인 목록'})
+ const status=page.getByRole('status')
+ await email.fill('Friend@Example.invalid')
+ // Two submissions in the same event loop must not produce two requests.
+ await send.evaluate(el=>{(el as HTMLButtonElement).click();(el as HTMLButtonElement).click()})
+ await expect(status).toContainText('메일 발송에 실패했어요')
+ await expect(email).toHaveValue('')
+ await expect(roster.getByText('friend@example.invalid')).toHaveCount(1)
+ await expect(roster).toContainText('첫 로그인 대기')
+ await expect(roster).toContainText('메일 발송 실패')
+ await expect(roster.getByRole('button',{name:/이후 가능/})).toBeDisabled()
+ expect(log.ops).toEqual(['list','enroll','list'])
+ await page.screenshot({path:'.local/invitation-retry-'+info.project.name+'.png',fullPage:true})
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+
+ log.mode=undefined;log.wait=false
+ await button(page,'새로고침').click()
+ await button(page,'메일 재발송').click()
+ await expect(status).toContainText('발송이 접수됐어요')
+ await expect(roster).toContainText('메일 발송 접수')
+ await expect(roster.getByText('friend@example.invalid')).toHaveCount(1)
+ expect(log.ops.filter(op=>op!=='list')).toEqual(['enroll','resend'])
+ await email.fill('friend@example.invalid')
+ await send.click()
+ await expect(status).toContainText('이미 등록')
+ await expect(roster.getByText('friend@example.invalid')).toHaveCount(1)
+ await button(page,'초대 회수').click()
+ await button(page,'회수 확정').click()
+ await button(page,'재초대 및 메일 발송').click()
+ await expect(status).toContainText('이용 권한을 복원했어요')
+ await expect(roster).toContainText('첫 로그인 대기')
+ await expect(roster).toContainText('메일 발송 접수')
+ expect(log.ops.filter(op=>op!=='list')).toEqual(['enroll','resend','enroll','edit','restore'])
+ await page.getByRole('link',{name:'학습 화면 열기'}).click()
+ await expect(button(page,'이어서 학습하기')).toBeVisible({timeout:25000})
+ await expect.poll(()=>Object.keys(s.documents).filter(k=>k.startsWith('attempts/')).length).toBe(1)
+ expect(s.requests).toBe(2)
+})
+test('T02 operator reconciles a lost reply without resending and keeps revocation available at capacity',async({page})=>{
+ const log:InviteLog={ops:[],attempts:[],mode:'lost',maxFriends:1}
+ await install(page,{...state(),admin:true,invites:log})
+ await enter(page)
+ await button(page,'설정').click()
+ await button(page,'초대 관리').click()
+ const email=page.getByLabel('초대할 이메일')
+ const send=button(page,'등록 및 초대 메일 발송')
+ const refresh=button(page,'새로고침')
+ await email.fill('only@example.invalid')
+ await send.click()
+ await expect(page.getByRole('status')).toContainText('발송 결과를 확인하지 못했어요')
+ await expect(page.getByRole('region',{name:'지인 목록'})).toContainText('메일 발송 접수')
+ await expect(send).toBeDisabled()
+ await expect(button(page,'메일 재발송')).toBeEnabled()
+ log.inviteReserved=20;log.maxFriends=10
+ await refresh.click()
+ await expect(page.getByText('20 / 20건')).toBeVisible()
+ await expect(send).toBeDisabled()
+ await expect(button(page,'메일 재발송')).toBeDisabled()
+ log.reserved=119;log.inviteReserved=1
+ await refresh.click()
+ await expect(page.getByText(/로그인용 메일 1건/)).toBeVisible()
+ await expect(send).toBeDisabled()
+ await expect(button(page,'메일 재발송')).toBeDisabled()
+ await expect(button(page,'초대 회수')).toBeEnabled()
+ expect(log.ops.filter(op=>op!=='list')).toEqual(['enroll'])
+})
+test('T02 a learner opening the admin URL sees study without loading any invitation data',async({page})=>{
+ const log:InviteLog={ops:[],attempts:[]}
+ await install(page,{...state(),invites:log})
+ await enter(page)
+ await page.evaluate(()=>history.replaceState(null,'','/#manage'))
+ await page.reload()
+ await expect(button(page,'설정')).toBeVisible({timeout:25000})
+ await button(page,'설정').click()
+ await expect(button(page,'초대 관리')).toHaveCount(0)
+ await expect(page.getByLabel('초대할 이메일')).toHaveCount(0)
+ expect(log.ops).toEqual([])
 })
 test('T05 P02 the signed-in trial hides spelling clues until a hint is chosen',async({page,baseURL})=>{
  const site=new URL(baseURL!)

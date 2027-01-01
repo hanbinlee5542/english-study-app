@@ -40,7 +40,7 @@ export function statement(action,source,evidence,record){
  const title=report.kind==='hotfix'?'오답 교정':'정식판 업데이트'
  const guard=`live=${base} and report->>'candidateId'=${quote(previous.localid)}
   and not (report ? 'paused') and coalesce(report->>'quotaBlocked','false')='false'
-  and (select count(*) from dayling_private.beta_messages where requested>clock_timestamp()-interval '24 hours')<daily_messages
+  and (select reserved from dayling_private.beta_mail_usage(clock_timestamp()))<daily_messages
   and (select count(*) from dayling_private.beta_people where kind='friend' and revoked_at is null)<=max_friends
   and exists(select from dayling_private.beta_people where kind='trial' and revoked_at is null)`
  const same=`trial=${target} and report->'upcoming'->>'candidateId'=${id}`

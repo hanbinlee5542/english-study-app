@@ -6,6 +6,8 @@
 
 ## 한 번 연결하기
 
+이전한 개발 PC에서는 `F:\영어공부 앱`을 저장소 루트로 사용한다. 실행 전 `git rev-parse --show-toplevel`로 확인하고, 이전 경로를 가리키는 의존성이 남았다면 `pnpm install --frozen-lockfile`로 다시 연결한다. 작업 기록과 배포 후보도 새 루트의 `.local` 아래에 둔다.
+
 저장소 루트에서 현재 시험 서버와 같은 전체 등급 후보를 선택한다. Windows, PowerShell 7, 프로젝트에 맞는 Node와 pnpm, 설치된 Chrome이 필요하다.
 
 ```powershell

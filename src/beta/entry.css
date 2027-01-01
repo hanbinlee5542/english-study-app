@@ -50,7 +50,20 @@ body{margin:0}
 .entry-ring{border-radius:50%;border:3px solid #e5dffe;border-top-color:var(--accent);height:22px;width:22px;animation:entry-spin .95s linear infinite}
 @keyframes entry-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.entry-ring{animation:none}}
-.entry-wide{align-items:start}
+.entry-wide{align-items:start;padding-top:calc(18px + env(safe-area-inset-top))}
+.entry-wide .entry-link{min-height:44px}
+.entry-wide .entry-study,.entry-wide .entry-resend{background:#f2efff;padding:8px 14px;border-radius:12px}
+.entry-wide .entry-grid .entry-study{letter-spacing:-.03em}
+.entry-wide .entry-copy{justify-self:start}
+.entry-wide .entry-actions{justify-content:flex-end;gap:6px 20px}
+.entry-counts{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:#f6f7fc;border-radius:14px;padding:12px 0;text-align:center}
+.entry-counts>div{display:grid;gap:2px;font-variant-numeric:tabular-nums}
+.entry-counts>div+div{border-left:1px solid var(--line)}
+.entry-counts span{color:var(--sub);font-size:.83rem}
+.entry-counts b{font-size:1rem}
+.entry-wide .entry-person bdi{font-weight:650}
+.entry-wide .entry-filter{padding-top:0;border-top:0}
+.entry-wide .entry-link svg,.entry-add .entry-primary svg{flex-shrink:0}
 .entry-wide .entry-body{width:min(100%,710px)}
 .entry-wide .entry-grid{gap:16px}
 .entry-wide .entry-card{padding-block:25px}
@@ -69,7 +82,16 @@ body{margin:0}
 .entry-person small{font-variant-numeric:tabular-nums}
 .entry-empty{padding:15px;text-align:center}
 .entry-page .entry-filter select{max-width:145px;padding-right:5px}
+@media(max-width:590px){
+ .entry-wide .entry-add{grid-template-columns:1fr}
+}
 @media(max-width:520px){
+ .entry-wide .entry-body{gap:10px}
+ .entry-wide .entry-grid{gap:12px}
+ .entry-wide .entry-card{padding:16px;gap:10px}
+ .entry-wide .entry-filter{grid-template-columns:minmax(100px,1fr) auto}
+ .entry-wide .entry-filter select{padding-left:9px;font-size:.9rem}
+ .entry-counts b{font-size:.91rem}
  .entry-page{padding-inline:16px}
  .entry-body{gap:18px}
  .entry-card{padding:27px 21px 21px;border-radius:20px}

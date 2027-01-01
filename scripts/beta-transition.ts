@@ -55,7 +55,7 @@ select ${quote(name)},${quote(release.app+' · '+note)} from changed returning a
     checkCounts(c.audit.grades,release.scope).issues.length)throw Error('공통 시험과 실제 주소 확인이 필요해요.')
  const guard=`${before}
   and coalesce(report->>'quotaBlocked','false')='false'
-  and (select count(*) from dayling_private.beta_messages where requested>clock_timestamp()-interval '24 hours')<daily_messages
+  and (select reserved from dayling_private.beta_mail_usage(clock_timestamp()))<daily_messages
   and (select count(*) from dayling_private.beta_people where kind='friend' and revoked_at is null)<=max_friends
   and exists(select from dayling_private.beta_people where kind='trial' and revoked_at is null)`
  const report={...releaseReport(c,status),kind:plan.kind,securityFix:plan.kind==='hotfix'&&plan.reason==='security'}

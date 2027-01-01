@@ -98,7 +98,7 @@ select ${text(name)},${text(app+' · '+note)} from changed returning action,at_t
   throw Error('후보와 공통 시험 결과를 먼저 확인해 주세요.')
  const guards=`live is null and not (report ? 'paused')
   and coalesce(report->>'quotaBlocked','false')='false'
-  and (select count(*) from dayling_private.beta_messages where requested>clock_timestamp()-interval '24 hours')<daily_messages
+  and (select reserved from dayling_private.beta_mail_usage(clock_timestamp()))<daily_messages
   and (select count(*) from dayling_private.beta_people where kind='friend' and revoked_at is null)<=max_friends`
  const report=releaseReport(c,status)
  if(action==='trial'||action==='replace-trial'){

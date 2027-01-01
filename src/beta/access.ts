@@ -114,9 +114,11 @@ const projectKey=String(import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY)
 const guardedFetch:typeof fetch=async(input,init)=>{
  const url=new URL(input instanceof Request?input.url:String(input))
  if(url.origin!==endpoint)throw Error('연결 주소를 확인해 주세요.')
- const rpc=url.pathname.startsWith('/rest/v1/')
+ const invite=url.pathname==='/functions/v1/dayling-invite'
+ const rpc=invite||url.pathname.startsWith('/rest/v1/')
  if(rpc){
-  const admin=url.pathname==='/rest/v1/rpc/dayling_invites'
+  const admin=invite||url.pathname==='/rest/v1/rpc/dayling_invites'
+  if(admin&&(channel!=='beta'||exiting||signedOut||blocked))throw new Refused()
   if(admin?gate.view!=='admin'||!owner||!matches(owner)||!navigator.onLine:!canTransfer())throw Error('접근 확인 대기 중')
  }
  const response=await fetch(input,{...init,signal:init?.signal??timeout(15)})
@@ -129,6 +131,39 @@ const guardedFetch:typeof fetch=async(input,init)=>{
 export const client=createClient(endpoint,projectKey,{
  global:{fetch:guardedFetch},auth:{storageKey:authKey,detectSessionInUrl:false,autoRefreshToken:true,persistSession:true}
 })
+
+type InviteReply={status?:'accepted'|'failed'|'unknown',error?:string}
+let inviting=false
+
+// Registration and delivery form one server-side operation. A connection
+// failure after sending is ambiguous. Never replay a POST automatically.
+export async function sendInvitation(op:'enroll'|'restore'|'resend',inbox:string,expected_generation:number|null):Promise<InviteReply>{
+ if(inviting)return {error:'already'}
+ const who=owner
+ if(!who||gate.view!=='admin'||channel!=='beta')return {error:'denied'}
+ if(!navigator.onLine)return {error:'unavailable'}
+ inviting=true
+ try{
+  const {data}=await client.auth.getSession()
+  current(who)
+  const session=data.session
+  if(!session||session.user.id!==who.user||uuidSession(session.access_token)!==who.session)return {error:'denied'}
+  const reply=await guardedFetch(endpoint+'/functions/v1/dayling-invite',{
+   method:'POST',cache:'no-store',redirect:'error',credentials:'omit',referrerPolicy:'no-referrer',
+   headers:{'Content-Type':'application/json',apikey:projectKey,Authorization:'Bearer '+session.access_token},
+   body:JSON.stringify({op,inbox:inbox.trim().toLowerCase(),expected_generation,request_id:crypto.randomUUID()}),
+   signal:timeout(27)
+  })
+  if(reply.status===401||reply.status===403)return {error:'denied'}
+  if(!reply.ok)return {status:'unknown'}
+  const result=await reply.json()
+  current(who)
+  if(typeof result?.error==='string')return {error:result.error}
+  if(['accepted','failed','unknown'].includes(result?.status))return {status:result.status}
+  return {status:'unknown'}
+ }catch{return {status:'unknown'}}
+ finally{inviting=false}
+}
 
 async function authorize(who:Identity,again=true):Promise<{record:Permission,token:string,start:number}>{
  const {data,error}=await client.auth.getSession()
@@ -308,7 +343,7 @@ async function start(who:Identity,entry:LocalVersion,connected:boolean,admin:boo
    audio:(index,signal)=>audio(who,entry.release,index,signal),
    lookup:(text,signal)=>lookup(who,entry.release,text,signal),
    canListen:()=>gate.view==='open'&&!exiting&&!signedOut&&matches(who)&&!!active&&sameRelease(entry.release,active.release)&&!expired(),
-   status:()=>status!,administrator:()=>{if(status?.admin){location.hash='manage';location.reload()}}}
+   status:()=>status!,administrator:()=>{if(status?.admin&&canTransfer()){history.replaceState(null,'','/#manage');location.reload()}}}
   globalThis.daylingAccess=runtime
   globalThis.daylingMaterial=data.material
   const style=document.createElement('style')

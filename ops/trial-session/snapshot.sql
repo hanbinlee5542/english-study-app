@@ -19,7 +19,7 @@ seat as (
  select count(*) as active_trial, min(granted_at) as granted, min(generation) as generation from trial
 ),
 mail as (
- select count(*) filter(where m.requested>=now()-interval '24 hours') as messages,
+ select (select reserved from dayling_private.beta_mail_usage(now())) as messages,
   count(*) filter(where m.status in ('failed','limited') and m.requested>=now()-interval '24 hours') as failed,
   max(m.requested) filter(where m.status='failed') as last_failure,
   max(m.requested) filter(where m.status='used' and m.channel='check' and t.personal_id is not null and m.generation=t.generation) as last_request,
